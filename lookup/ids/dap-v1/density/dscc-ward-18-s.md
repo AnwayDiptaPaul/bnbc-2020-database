@@ -1,0 +1,1 @@
+- [Area-based FAR · Dhaka central areas · Dhaka South City Corporation and old Dhak](../../../records/f5/f513525db4668a9732eb05ca65f5e26f2c01264156d5e6890fb32c94762c2d73.json) · PDF 489

@@ -1,0 +1,253 @@
+{
+  "bbox": [
+    224.8795,
+    261.7016,
+    486.07657,
+    274.0539
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 15,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.192:at:pdf-0876-line-0015",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.192",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.192",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 876,
+  "raw_line_sha256": "b6d552b8348dfa1c13385033cd2b5ecdc34dd381fbb00586123b8044d2c4fa54",
+  "raw_page": "raw/part-06/page-0876.json",
+  "raw_page_sha256": "730f841e3a1f9aef510adf0dc3824e0010746e2112a276ba3d75f60ca04988c5",
+  "raw_text": "(cid:21)˜(cid:12)™(cid:1)(cid:143)'K”™ (6.10.192)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99873,
+        176.5017,
+        485.90937,
+        186.4617
+      ],
+      "line": 10,
+      "text": "This Section applies to a pair of compressive single-concentrated forces or the compressive"
+    },
+    {
+      "bbox": [
+        125.99873,
+        189.7017,
+        485.99558,
+        199.6617
+      ],
+      "line": 11,
+      "text": "components in a pair of double-concentrated forces, applied at both flanges of a member"
+    },
+    {
+      "bbox": [
+        125.99873,
+        202.9017,
+        208.06379,
+        212.8617
+      ],
+      "line": 12,
+      "text": "at the same location."
+    },
+    {
+      "bbox": [
+        125.99873,
+        222.2217,
+        485.96961,
+        232.1817
+      ],
+      "line": 13,
+      "text": "The available strength for the limit state of web local buckling shall be determined as"
+    },
+    {
+      "bbox": [
+        125.99873,
+        235.4217,
+        158.65025,
+        245.3817
+      ],
+      "line": 14,
+      "text": "follows:"
+    },
+    {
+      "bbox": [
+        224.8795,
+        261.7016,
+        486.07657,
+        274.0539
+      ],
+      "line": 15,
+      "text": "(cid:21)˜(cid:12)™(cid:1)(cid:143)'K”™ (6.10.192)"
+    },
+    {
+      "bbox": [
+        197.99966,
+        273.2739,
+        221.95095,
+        284.3139
+      ],
+      "line": 16,
+      "text": "J(cid:11) ="
+    },
+    {
+      "bbox": [
+        244.5599,
+        277.7738,
+        249.55128,
+        285.8138
+      ],
+      "line": 17,
+      "text": "/"
+    },
+    {
+      "bbox": [
+        207.95999,
+        285.1016,
+        341.83094,
+        295.0616
+      ],
+      "line": 18,
+      "text": "= 0.90 (LRFD) = 1.67 (ASD)"
+    },
+    {
+      "bbox": [
+        198.00005,
+        296.5106,
+        282.19601,
+        307.0706
+      ],
+      "line": 19,
+      "text": "{ Ω"
+    },
+    {
+      "bbox": [
+        125.99412,
+        304.5416,
+        486.02762,
+        314.5016
+      ],
+      "line": 20,
+      "text": "When the pair of concentrated compressive forces to be resisted is applied at a distance"
+    },
+    {
+      "bbox": [
+        125.9961,
+        318.5816,
+        439.30069,
+        328.5416
+      ],
+      "line": 21,
+      "text": "from the member end that is less than /2, shall be reduced by 50 percent."
+    },
+    {
+      "bbox": [
+        278.76129,
+        329.9906,
+        309.33753,
+        340.5506
+      ],
+      "line": 22,
+      "text": "(cid:17) J(cid:11)"
+    },
+    {
+      "bbox": [
+        125.9961,
+        338.0216,
+        486.10674,
+        347.9816
+      ],
+      "line": 23,
+      "text": "When required, a single transverse stiffener, a pair of transverse stiffeners, or a doubler"
+    },
+    {
+      "bbox": [
+        125.99111,
+        351.2216,
+        361.80059,
+        361.1816
+      ],
+      "line": 24,
+      "text": "plate extending the full depth of the web shall be provided."
+    },
+    {
+      "bbox": [
+        125.9961,
+        370.17308,
+        267.9136,
+        380.5016
+      ],
+      "line": 25,
+      "text": "10.10.10.6 Web panel zone shear"
+    },
+    {
+      "bbox": [
+        125.9961,
+        389.8616,
+        486.03016,
+        399.8216
+      ],
+      "line": 26,
+      "text": "This Section applies to double-concentrated forces applied to one or both flanges of a"
+    },
+    {
+      "bbox": [
+        125.9961,
+        403.0616,
+        486.01071,
+        413.0216
+      ],
+      "line": 27,
+      "text": "member at the same location. The available strength of web panel zone for limit state of"
+    },
+    {
+      "bbox": [
+        125.9961,
+        416.2616,
+        309.27309,
+        426.2216
+      ],
+      "line": 28,
+      "text": "shear yielding shall be determined as follows:"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0876-l0015-fe8b5b0d6feb.png",
+    "pdf_page": 876,
+    "pixel_bbox": [
+      367,
+      713,
+      1506,
+      871
+    ],
+    "pixels": [
+      1139,
+      158
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "22afb182974142924ac107a71ee81d2feac4199c4d2d0e4bb814cba700bcc8d5",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    237.7016,
+    501.84,
+    290.0539
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.10.10.4"
+  ],
+  "transcription_status": "not_transcribed"
+}

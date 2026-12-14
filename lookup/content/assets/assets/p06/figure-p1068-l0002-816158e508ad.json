@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    193.9199,
+    514.4215,
+    428.8415,
+    524.3815
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.11.15:at:pdf-1068-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.11.15",
+  "official_reference_id": "bnbc:2020:p06:figure:6.11.15",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1068,
+  "raw_line_sha256": "e0b0513ab45cb77f8ade520ad65655b149e63a34d8a9dfd37e5431cb3107c68e",
+  "raw_page": "raw/part-06/page-1068.json",
+  "raw_page_sha256": "10e61fef1b12bb275cbe4b66945ed8f24fd316ce0aa913fecd73e08934b84a2a",
+  "raw_text": "Figure 6.11.15: Typical arrangement of lamella roofing",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1068-l0002-816158e508ad.png",
+    "pdf_page": 1068,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "a1b3e625f8e223010eeba61c836c1b2c271e9a805a1694fc816f5e090654beeb",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:11:clause:11.17.1"
+  ],
+  "text_offset": 0
+}

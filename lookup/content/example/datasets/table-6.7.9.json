@@ -1,0 +1,47 @@
+{
+  "label": "Table 6.7.9",
+  "pdf_page": 550,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/11/p0550.webp",
+  "columns": [
+    "load-bearing wall mm",
+    "maximum storey height m",
+    "minimum stiffening wall mm at 1–3 storeys",
+    "minimum stiffening wall mm at 4–5 storeys",
+    "maximum spacing m"
+  ],
+  "rows": [
+    [
+      100,
+      3.2,
+      100,
+      null,
+      4.5
+    ],
+    [
+      200,
+      3.2,
+      100,
+      200,
+      6
+    ],
+    [
+      300,
+      3.4,
+      100,
+      200,
+      8
+    ],
+    [
+      ">300",
+      5,
+      100,
+      200,
+      8
+    ]
+  ],
+  "notes": "Storey height and maximum spacing are measured centre to centre. The 100 mm, 4–5 storey cell is a dash.",
+  "reconciled_grid": "layout/11/p0550-grid-01.json",
+  "grid_review": "Restored the missing left and right columns and normalized the multiline interior columns into four aligned rows.",
+  "verification": "Read the full table and its measurement-basis footnote."
+}

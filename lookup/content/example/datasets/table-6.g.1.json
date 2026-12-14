@@ -1,0 +1,51 @@
+{
+  "label": "Table 6.G.1",
+  "pdf_page": 1204,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/25/p1204.webp",
+  "columns": [
+    "soil",
+    "loose phi degrees",
+    "dense phi degrees"
+  ],
+  "rows": [
+    [
+      "uniform rounded sand",
+      27,
+      35
+    ],
+    [
+      "well-graded angular sand",
+      33,
+      45
+    ],
+    [
+      "sandy gravel",
+      35,
+      50
+    ],
+    [
+      "silty sand",
+      [
+        27,
+        30
+      ],
+      [
+        30,
+        34
+      ]
+    ],
+    [
+      "inorganic silt",
+      [
+        27,
+        30
+      ],
+      [
+        30,
+        35
+      ]
+    ]
+  ],
+  "verification": "Checked five soil groups and the two density states and preserved range-valued cells."
+}

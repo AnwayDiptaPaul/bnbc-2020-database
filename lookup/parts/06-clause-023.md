@@ -1,0 +1,36 @@
+- [5.14.1 · Concreting shall be avoided during periods of near freezing weather.](../records/62/62267d31804a251ecc4b8007aaab57dbac0e9a687b928b3ae2ad70d9d585ee8b.json) · PDF 391
+- [5.14.2 · During hot weather, proper attention shall be given to ingredients,](../records/17/17a935aea0c447a103d82c99ac538160ff21695a5626c6a20320152353981f5e.json) · PDF 391
+- [5.14.3 · During rainy weather, proper protection shall be given to ingredients,](../records/4b/4bf07174dcdb648f07321de76c565ffbe87042058ff9862fb2e95bfc1c43284a.json) · PDF 391
+- [5.15 · Surface Finish](../records/6f/6f254af2579514085a3af1a52bab28c6827a0bf16007555a51a5c3bba76ba3c0.json) · PDF 392
+- [5.15.1 · Type of Finish](../records/07/07c00f87efdb8b01e0d0372852573612e4ecf2f8ea6d2fd08b44f558401e9465.json) · PDF 392
+- [5.15.2 · Quality of Finish](../records/01/01b1c32183db638396199d73a04fb417bb728a66a34b2b35ef71d372c966b164.json) · PDF 393
+- [5.15.3 · Type of Surface Finish](../records/18/180e4062ea88a2b72691d435e83f16812a17d6e8092e924d23737de11659a6c7.json) · PDF 393
+- [5.15.4 · Production](../records/b5/b55e5993f992f27a4d99770cc130e24353eef3062892c028d189789a7fd00baa.json) · PDF 394
+- [5.15.5 · Inspection and Making Good](../records/66/66f9cc493b4df096f0c39db5d7e77398d670bd015a422598ca8b3af180d8b4c4.json) · PDF 394
+- [5.15.6 · Protection](../records/93/93a80c034f8ab3aef22735a74e6802a8d6fc36d95cd7e84d4933576d7865a871.json) · PDF 395
+- [5.16 · Formwork](../records/34/34b3ef618f50920be5706f34fa07fe42ae9ec931f2d18c809a4728a60923904b.json) · PDF 395
+- [5.16.1 · Design of Formwork](../records/4d/4d6f112a1d4778a7fb8d0ba4bad51bd912db9728917b36520ebdebb01a5e534d.json) · PDF 395
+- [5.16.1.1 · Forms shall result in a final structure that conforms to shapes, lines, and](../records/3e/3ece334f41d97220d3a0d6cc08fb62636a74d5ff39fecae21c8b6716c6bb8d39.json) · PDF 395
+- [5.16.1.2 · Forms shall be substantial and sufficiently tight to prevent leakage of](../records/a7/a7a860f9562d876cd2d5db403b84bbd0adfcae465648518e568707d30e74367c.json) · PDF 395
+- [5.16.1.3 · Forms shall be properly braced or tied together to maintain position and](../records/27/27605f2f9e774784795ab750b5722c28c69329bbeaa9d78eaa446bf6db84992a.json) · PDF 395
+- [5.16.1.4 · Forms and their supports shall be designed so as not to damage](../records/3d/3dd02781a1a265f72ede1649b1c5006d54b560f3cd368ba0d13c04d058709189.json) · PDF 395
+- [5.16.1.5 · Design of formwork shall include consideration of the following factors:](../records/d9/d943b5334fa880fd8d6fad5d3c9f5f94499ec555275cd7f9d2d41dd913dca541.json) · PDF 395
+- [5.16.1.6 · Forms for prestressed concrete members shall be designed and](../records/a1/a14491d6e62d6a464520fcc543c53c08af705263ff6831efe7e88007187dfe67.json) · PDF 395
+- [5.16.2 · Removal of Forms and Shores](../records/c8/c89cf4287d7fc993d18d4caa1e9b11e99aea39cca350f275619ffcd7d3c07607.json) · PDF 395
+- [5.16.2.1 · No construction loads shall be supported on, nor any shoring removed](../records/26/26d6d7fb8f8e68e591cf0cb7a7c302d8ab15434479be96d79e837c9df37b1492.json) · PDF 395
+- [5.16.2.2 · Sufficient strength shall be demonstrated by structural analysis](../records/a3/a3a478fe9a2ec8536be58dd573f1a5117ae58b584fe62f296583ce5797bc1124.json) · PDF 395
+- [5.16.2.3 · No construction loads exceeding the combinations of superimposed](../records/ab/abee378b5e12a05bddefcc9d4906f4fe45dfd2066ad028364811fd2c98a79c03.json) · PDF 396
+- [5.16.2.4 · Forms shall be removed in such a manner as not to impair safety and](../records/27/27fe2560be7a54344d0428ea5881bf5dac577682e6db1b6e094b072c18035c0e.json) · PDF 396
+- [5.16.2.5 · Forms supporting prestressed concrete members shall not be removed](../records/c2/c202ff47e6b7b6bfba7f4d58ec4595c31ef235f7b4c48a893e16d1bb17be05c0.json) · PDF 396
+- [5.16.3 · Conduits and Pipes Embedded in Concrete](../records/4a/4a61dc008d0d2f50855c0acf70e5962832d9e50e79a77c52c2576d367a56b8e3.json) · PDF 396
+- [5.16.3.1 · Conduits, pipes and sleeves of any materials not harmful to concrete and](../records/b3/b3dd0991f65c5a4f25621cdf5136905a145bcff447c1559718ac3b0d072ca803.json) · PDF 396
+- [5.16.3.2 · Conduits and pipes of aluminium shall not be embedded in structural](../records/5f/5f06b9ed0c243226121af7273f690a66ed4051944082b73660b9ce21b4a5c553.json) · PDF 396
+- [5.16.3.3 · Conduits, pipes, and sleeves passing through a slab, wall, or beam shall](../records/a9/a986a50793ecd94ff40d72560929abc264ddf179b6748db3c28e6292e0a04351.json) · PDF 396
+- [5.16.3.4 · Conduits and pipes, with their fittings, embedded within a column shall](../records/5a/5a70bee4a2702c07d6edcb92c4bccee2be3c4374b4a4cb802832c83b814402eb.json) · PDF 396
+- [5.16.3.5 · Except when drawings for conduits and pipes are approved by the](../records/b6/b612a2fa5e779d09f5dbd13cba23824cd25e345f974c1e8f4568dfba70a9a852.json) · PDF 396
+- [5.16.3.6 · Conduits, pipes and sleeves shall be permitted to be considered as](../records/af/af933d059ca75f883b33e8b87ac4e528fbe4cb8466274c33ea8aa55f9a776490.json) · PDF 396
+- [5.16.3.7 · Pipes and fittings shall be designed to resist effects of the material,](../records/83/8388d499512005b38edb95d63f7a64cb165c47ee79016e7905c69fd5e25f171a.json) · PDF 397
+- [5.16.3.8 · No liquid, gas, or vapour, except water not exceeding 30oC nor 0.3](../records/10/102a66f90fbf9efa743df85015b39bab32637d15d991312d04c9f687bc2fb261.json) · PDF 397
+- [5.16.3.9 · In solid slabs, piping, unless it is for radiant heating, shall be placed](../records/24/24c29b5cb79a3e6d06e9ef6be23055c609eaabe9a6de139d0f27e9df63d18dd9.json) · PDF 397
+- [5.16.3.10 · Concrete cover for pipes, conduits, and fittings shall be not less than 40](../records/86/868d8b06e4600592e64991934b396091c86ca68c841b21b0984902817eb1f5ff.json) · PDF 397
+- [5.16.3.11 · Reinforcement with an area not less than 0.002 times the area of](../records/d9/d957dccc23c738b19362fe019c18c6fb73bf2084a7069fd92c5c6d2b1e668e07.json) · PDF 397

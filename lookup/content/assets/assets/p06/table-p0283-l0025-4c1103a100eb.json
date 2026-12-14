@@ -1,0 +1,467 @@
+{
+  "bbox": [
+    125.9999,
+    497.3815,
+    465.0444,
+    507.3415
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 25,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.3.10b:at:pdf-0283-line-0025-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.3.10b",
+  "official_reference_id": "bnbc:2020:p06:table:6.3.10b",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 283,
+  "raw_line_sha256": "f1849da88bdf8c8d7f290b24091835f8d20b07c623b823fad86c67cb5c4759c0",
+  "raw_page": "raw/part-06/page-0283.json",
+  "raw_page_sha256": "9a3abfd00895b0703abb0cf953abca33568c3b2fe49a6bd9016f6ebec924c05c",
+  "raw_text": "Table 6.3.10b: Guidelines for Investigation, Analysis and Construction Control",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p0283-l0025-4c1103a100eb.png",
+    "pdf_page": 283,
+    "pixel_bbox": [
+      361,
+      1438,
+      1506,
+      1930
+    ],
+    "pixels": [
+      1145,
+      492
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "32e575a098e7277df800fe220f3a5139130d75a0ba3ef9dd168a254064382272",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    479.3815,
+    501.84,
+    643.32473
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:3:clause:3.10.1.18"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.9999,
+        497.3815,
+        150.33777,
+        507.3415
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.88413,
+        497.3815,
+        186.91528,
+        507.3415
+      ],
+      "text": "6.3.10b:"
+    },
+    {
+      "bbox": [
+        192.0052,
+        497.3815,
+        237.28392,
+        507.3415
+      ],
+      "text": "Guidelines"
+    },
+    {
+      "bbox": [
+        239.77708,
+        497.3815,
+        252.71117,
+        507.3415
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        255.25753,
+        497.3815,
+        313.31137,
+        507.3415
+      ],
+      "text": "Investigation,"
+    },
+    {
+      "bbox": [
+        315.86631,
+        497.3815,
+        351.90123,
+        507.3415
+      ],
+      "text": "Analysis"
+    },
+    {
+      "bbox": [
+        354.39428,
+        497.3815,
+        370.48188,
+        507.3415
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        373.11476,
+        497.3815,
+        429.16702,
+        507.3415
+      ],
+      "text": "Construction"
+    },
+    {
+      "bbox": [
+        431.68003,
+        497.3815,
+        465.0444,
+        507.3415
+      ],
+      "text": "Control"
+    },
+    {
+      "bbox": [
+        131.39962,
+        519.1015,
+        151.44091,
+        529.0615
+      ],
+      "text": "Item"
+    },
+    {
+      "bbox": [
+        271.80335,
+        519.2215,
+        295.09109,
+        529.1815
+      ],
+      "text": "Good"
+    },
+    {
+      "bbox": [
+        325.92432,
+        519.2215,
+        358.56878,
+        529.1815
+      ],
+      "text": "Normal"
+    },
+    {
+      "bbox": [
+        389.16593,
+        519.2215,
+        409.78029,
+        529.1815
+      ],
+      "text": "Poor"
+    },
+    {
+      "bbox": [
+        440.16784,
+        519.2215,
+        449.85333,
+        529.1815
+      ],
+      "text": "V."
+    },
+    {
+      "bbox": [
+        452.40816,
+        519.2215,
+        473.02252,
+        529.1815
+      ],
+      "text": "Poor"
+    },
+    {
+      "bbox": [
+        266.76294,
+        532.1815,
+        300.12741,
+        542.1415
+      ],
+      "text": "Control"
+    },
+    {
+      "bbox": [
+        325.56401,
+        532.1815,
+        358.92847,
+        542.1415
+      ],
+      "text": "Control"
+    },
+    {
+      "bbox": [
+        382.80604,
+        532.1815,
+        416.17051,
+        542.1415
+      ],
+      "text": "Control"
+    },
+    {
+      "bbox": [
+        439.9283,
+        532.1815,
+        473.29277,
+        542.1415
+      ],
+      "text": "Control"
+    },
+    {
+      "bbox": [
+        131.3999,
+        550.12273,
+        158.08392,
+        560.00473
+      ],
+      "text": "Proper"
+    },
+    {
+      "bbox": [
+        163.19928,
+        550.12273,
+        193.05762,
+        560.00473
+      ],
+      "text": "Subsoil"
+    },
+    {
+      "bbox": [
+        195.59548,
+        550.12273,
+        247.68324,
+        560.00473
+      ],
+      "text": "Investigation"
+    },
+    {
+      "bbox": [
+        275.63103,
+        550.12273,
+        291.10768,
+        560.00473
+      ],
+      "text": "Yes"
+    },
+    {
+      "bbox": [
+        334.42999,
+        550.12273,
+        349.90664,
+        560.00473
+      ],
+      "text": "Yes"
+    },
+    {
+      "bbox": [
+        391.66902,
+        550.12273,
+        407.14557,
+        560.00473
+      ],
+      "text": "Yes"
+    },
+    {
+      "bbox": [
+        448.78798,
+        550.12273,
+        464.26463,
+        560.00473
+      ],
+      "text": "Yes"
+    },
+    {
+      "bbox": [
+        131.3999,
+        568.96273,
+        158.08392,
+        578.84473
+      ],
+      "text": "Proper"
+    },
+    {
+      "bbox": [
+        160.67937,
+        568.96273,
+        191.08011,
+        578.84473
+      ],
+      "text": "Review"
+    },
+    {
+      "bbox": [
+        193.43872,
+        568.96273,
+        201.88315,
+        578.84473
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        204.35854,
+        568.96273,
+        234.33696,
+        578.84473
+      ],
+      "text": "Subsoil"
+    },
+    {
+      "bbox": [
+        275.63333,
+        575.92273,
+        291.10993,
+        585.80473
+      ],
+      "text": "Yes"
+    },
+    {
+      "bbox": [
+        334.43232,
+        575.92273,
+        349.90888,
+        585.80473
+      ],
+      "text": "Yes"
+    },
+    {
+      "bbox": [
+        391.67136,
+        575.92273,
+        407.1479,
+        585.80473
+      ],
+      "text": "Yes"
+    },
+    {
+      "bbox": [
+        448.79031,
+        575.92273,
+        464.26687,
+        585.80473
+      ],
+      "text": "Yes"
+    },
+    {
+      "bbox": [
+        131.3999,
+        582.88273,
+        158.6214,
+        592.76473
+      ],
+      "text": "Report"
+    },
+    {
+      "bbox": [
+        131.3999,
+        601.48273,
+        179.04758,
+        611.36473
+      ],
+      "text": "Supervision"
+    },
+    {
+      "bbox": [
+        181.55101,
+        601.48273,
+        191.64739,
+        611.36473
+      ],
+      "text": "by"
+    },
+    {
+      "bbox": [
+        194.15561,
+        601.48273,
+        237.93686,
+        611.36473
+      ],
+      "text": "Competent"
+    },
+    {
+      "bbox": [
+        131.3999,
+        615.40273,
+        232.3298,
+        625.28473
+      ],
+      "text": "Geotechnical/Foundation"
+    },
+    {
+      "bbox": [
+        275.63333,
+        615.40273,
+        291.10993,
+        625.28473
+      ],
+      "text": "Yes"
+    },
+    {
+      "bbox": [
+        334.43939,
+        615.40273,
+        349.91593,
+        625.28473
+      ],
+      "text": "Yes"
+    },
+    {
+      "bbox": [
+        391.67943,
+        615.40273,
+        407.15597,
+        625.28473
+      ],
+      "text": "Yes"
+    },
+    {
+      "bbox": [
+        450.4745,
+        615.40273,
+        462.61081,
+        625.28473
+      ],
+      "text": "No"
+    },
+    {
+      "bbox": [
+        131.3999,
+        629.44273,
+        167.32375,
+        639.32473
+      ],
+      "text": "Engineer"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

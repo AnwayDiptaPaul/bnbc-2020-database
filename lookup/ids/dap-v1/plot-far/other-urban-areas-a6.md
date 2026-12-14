@@ -1,0 +1,1 @@
+- [প্লটভিত্তিক FAR সূচক / Plot-based FAR › other urban areas A6 plot-based FAR](../../../records/6d/6dfefde0e0e6792bd1e5f19321d9839fee18ea6d3112e3c10e95ad8de418b715.json) · PDF 486

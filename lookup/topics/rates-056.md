@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 2139 · Earthoil](../records/ad/adce0a66363c62bdb727474429272d292fe6be3527e4ed88380020040d5d63ca.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:5`
+- [PWD item 214 · Water reducing high range retarding admixture in concrete: Type - G](../records/60/6050bcb7a1d97f6c459227c92a6b2ec152afd0387923e301bcbe0f96f96deb14.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0020:table:1:row:36`
+- [PWD item 2140 · 40 mm dia G.I. Socket](../records/5a/5a9c45364039e7b1a5087a6c4822bca23af5477bf15768cf265f600ee380c080.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:6`
+- [PWD item 2141 · 3 gal capacity C. I. Cistern (Not available in market)](../records/fa/fafbba6742561bb1cbb1382641a1b72ace073a545cc69025a49f3d84cd446477.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:7`
+- [PWD item 2142 · 300 long clamp: Iron](../records/1e/1e6052a96d224a65a85aafad64cd058c294b3aaa9ec0503e218c67ea4ab7e19c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:8`
+- [PWD item 2143 · 150 long clamp: Iron](../records/e1/e185f7901babdb8bee5e3dca1f59531324398573c6db045e116a42153a031441.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:9`
+- [PWD item 2144 · Aluminium paint](../records/ac/accf3192eaad670922f6ea3793a44ef6f0c7e21e615942d2b9d771dba20ea869.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:10`
+- [PWD item 2145 · 36 " dia RCC ring for latrine and soak well](../records/70/7056c93609086d9cda8c8f7f598a51b77839555a5cff47c7101a7f075bd6222a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:11`
+- [PWD item 2146 · 36" dia RCC Slab for soak well cover](../records/50/5014c9bfa608f4bb3f5b0458735473ca0fc21583c3006cbc8a797b226b931464.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:12`
+- [PWD item 2147 · 36" dia RCC Slab with ceramic long pan and sanitary seal](../records/c3/c347bbeb3021ed206f0eb4dbba5407f1d7c23e8edad6c113d7542b06493cd453.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:13`
+- [PWD item 2148 · 3" dia RCC post 12'-0" long](../records/6a/6a234af8ef5adbacf679fb391d5203eee5bb6a74e01789f4e1abc9e4056a6335.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:14`
+- [PWD item 2149 · 0.45 mm couragated sheet walling & roofing](../records/69/693bd5a1559b8431f488338bc4e94b353273c517882ef4c4b8938783b3e68792.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:15`
+- [PWD item 215 · Micro fibre for concrete](../records/72/7230a7bcbde1f0ebb6cf0402fa235a37081a0b1fe5513a3ffa9f7ce5680d6880.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0020:table:1:row:37`
+- [PWD item 2150 · Waste bin made of plastic material](../records/7f/7f4150c05df25ff6bead6ce056f8b5647261e3af8b072c4de7bed993bcb19763.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:16`
+- [PWD item 2151 · Plastic low-down cistern](../records/02/0243abbb4afc2a41c92e53e319811c1c499a7e8068094a8806c6ad85f3ded0ab.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:17`
+- [PWD item 2152 · Siphon set for plastic low-down](../records/a8/a8ad713af8c7c8ccf6b9f79293d6fccae9115e9dfe291b569f4dde71ad7b64c9.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:18`
+- [PWD item 2153 · Jarul](../records/1d/1db08ef33506d10c1c38d71231d5d37f89d87099bfac4470a30f658d1f045e0a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:19`
+- [PWD item 2154 · Loha/ Pyiankado](../records/1c/1ca60c6d1a581acc2a00cb1fcc4b13045dc25286ce59a9d1fbc9ccf97c4ba144.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:20`
+- [PWD item 2155 · 25mm dia G.I. Pipe for structural work](../records/11/112446e814d57569cf0c04f646c9eeb8525ef9a0b7549b61d1c225ea23691b00.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:21`
+- [PWD item 2156 · China made spring for rolling shutter](../records/57/57da9e3b17a5662624e7ef48f2818f668c22c02aa589b707986b75e6fadcda43.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:22`
+- [PWD item 2157 · Spring box for rolling shutter](../records/bb/bbba98d67a31bad886ac9a680920abdb4cbd2eab86860666da1bd5959076fc7d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:23`
+- [PWD item 2158 · Scaffolding including safety provision](../records/a7/a7dfc65c7c8f3f9e294ac17de305aaf240909f05580c9195b4a5032037fc9d79.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:24`
+- [PWD item 2159 · Hygienic Gown](../records/b9/b9c5ea4ce206d27e3293ed079ec9cf15f6bb30835387a09c05c1350b2b2c8bd3.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:25`
+- [PWD item 216 · Shutter releasing agent/ form oil](../records/a2/a2c44471cb99652d241b256ba219a5a5b330ff8e4f6b934b36afe8b39098f4d7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0020:table:1:row:38`
+- [PWD item 2160 · Thermometer](../records/88/886a28a066eddbea3ef2ce13cfb0fcd3d3a832e3a6bb3341d171a47da0a35e4a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:26`
+- [PWD item 2161 · Infra- red Thermometer](../records/0f/0f3b56e9ed869ad2e4a1d1e24fa09483a82cb4cece0b9859534b90c4ac76fe92.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:27`
+- [PWD item 2162 · Adhesive dressings pack](../records/ec/ece5aa5f7fc518c7dbb58421befaae1d6a7d39a30e8c027a313de04966b67993.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:28`
+- [PWD item 2163 · Antiseptic Solution 100ml bottle](../records/62/62a626987ffd537b38417a57bc211d0499cd99d85cb9ea0f221569152c955c16.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:29`
+- [PWD item 2164 · Bandages pack](../records/dd/dda992166eabd45cbc6bdb2544622585ac93b217d9e8761acdec60b673ff1b54.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:30`
+- [PWD item 2165 · Cotton balls or Swabs](../records/4e/4e9c9e6a30eda3471fd49678fbd90dcb24af92ffc4a78e2a08a4526c9209e571.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:31`
+- [PWD item 2166 · Emergency blanket](../records/3c/3c92d7a2cbb8f0a7bc60e74c7d2930baa7aaf74402f0b61c51ac9769696de23d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:32`
+- [PWD item 2167 · Gloves (powdered)](../records/6e/6e4f1b86f140b799cfde0dcdec57e962c173623b13c6c19e0f063fc181c636a6.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:33`
+- [PWD item 2168 · Hand Sanitizer 250 ml](../records/29/29f75167c70b1e418bf67186d4ee8a0381f2c2214976747fb40062dda2b79144.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:34`
+- [PWD item 2169 · Hand Sanitizer 100 ml](../records/f7/f715eb8482987e728301e5fb0a2b67c22841c0664f90ac4ff792c26de1b32f15.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:35`
+- [PWD item 217 · Polymer based curing compound](../records/44/44ee15aab4143da56f12b71cf5416ab84fba2e7d8871a2e9f63e5735a7158d9c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0020:table:1:row:39`
+- [PWD item 2170 · Ice bag](../records/2d/2d5ddfa63b3e3d0744edb33238c22bf051884d649e7f78ad136284d422084b50.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:36`
+- [PWD item 2171 · Saline box](../records/41/41f5cbab31392605bb14393dcf2e8f7d4de9f3475aaab6bf1a58f0186c875fde.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:37`
+- [PWD item 2172 · Hand Wash liquid soap](../records/fa/fa066e4d8132d014eb9afa96377d4a03ab19f14181ed0f16f6f2c5586739d324.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:38`
+- [PWD item 2173 · Basin with soap with necessary water supply facility](../records/5a/5a8da9a74e467fea5cd28e6ba5fbc21325df8d39cf263179f81c7f3cbf13dfc7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:39`
+- [PWD item 2174 · Safety Helmet](../records/53/536a1ef980a9c5599bb9ee9ad1fb90a4482a7559d10c5f59245f604f4c815c4a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:40`

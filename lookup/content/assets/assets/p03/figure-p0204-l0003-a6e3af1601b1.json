@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    193.32021,
+    629.3814,
+    418.51094,
+    639.3414
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 3,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.18:at:pdf-0204-line-0003-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.18",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.18",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 204,
+  "raw_line_sha256": "6105c7689b338fd3906098127fe332cf6bc008924c06c1861432b05b31c394e1",
+  "raw_page": "raw/part-03/page-0204.json",
+  "raw_page_sha256": "32686b0e988755bc6a038b6b49620576e6d8dcb3cd930d3d68140bf2a42177d3",
+  "raw_text": "Figure 3.D.18 Plan of right-angled ramp and landing",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0204-l0003-a6e3af1601b1.png",
+    "pdf_page": 204,
+    "pixel_bbox": [
+      390,
+      836,
+      1454,
+      1919
+    ],
+    "pixels": [
+      1064,
+      1083
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "94dca68b3a11da557e2bc09f59a2c2d2ee235575dc2e3ef7e016ad65f47d670c",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    130.08,
+    278.88,
+    484.44,
+    639.3414
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.12.1"
+  ],
+  "text_offset": 0
+}

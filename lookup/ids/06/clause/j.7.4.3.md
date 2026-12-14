@@ -1,0 +1,1 @@
+- [The moment of inertia of the frame members shall be based on the gross](../../../records/dc/dcd8eeedd75f37b43b4ea947148ee0c75b19e0b975bd0864055ed26bfd98a2f2.json) · PDF 1251

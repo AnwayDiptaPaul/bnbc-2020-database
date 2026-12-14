@@ -1,0 +1,1 @@
+- [The minimum size of a combined bathroom and water closet shall be 1.8 m²](../../../records/c8/c84fe9b6aa63375e6c3f7dccdf404335f007f409ef060d2ee55d31801a2b532b.json) · PDF 180

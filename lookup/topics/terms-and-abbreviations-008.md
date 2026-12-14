@@ -1,0 +1,42 @@
+# terms-and-abbreviations
+
+- [BATTEN PLATE](../records/e9/e94a5b8eeb64d848f297ecca768b1983a1435d219bb1292930ab487a066fa5d4.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:batten-plate:pdf-0744-line-0015`
+- [BDS · Bangladesh Standards](../records/e0/e0c75dd6d7276f098ba6f54935dd07cc36b869b26ee2b8bc0a34de80fd18ab49.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:BDS`
+- [BEAM](../records/ab/ab224c5163358e5c650be6cf8f1fe6331516cd29b692973e269460d9ead95e82.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:beam:pdf-0744-line-0018`
+- [BEARING (LOCAL COMPRESSIVE YIELDING)](../records/65/6521b8ae8e076399dbc8a07838e4844401ff5365f26fcadcc2b259d774177ad8.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:bearing-local-compressive-yielding:pdf-0744-line-0024`
+- [BEARING WALL SYSTEM](../records/64/645817f7ee0a7d171d8a56b5dd389f06e92ebabb8aae31ff3dd36d1db2844e4f.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:bearing-wall-system:pdf-0046-line-0004`
+- [BEARING-TYPE CONNECTION](../records/3d/3d91fbd37397f475b52423d5573b55e96c5ba3015c75b922a275fc2f3668049d.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:bearing-type-connection:pdf-0744-line-0027`
+- [BLOCK SHEAR RUPTURE](../records/21/21e049f410a7646064a0b797064ad27c6946c2f5b3dbea510eaf184fafdfb8bc.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:block-shear-rupture:pdf-0744-line-0030`
+- [BNBC · Bangladesh National Building Code](../records/55/55e9eb2290abb2a62042e984b9940c06b416b062b28ef9d4ebc21a50863e5e72.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:BNBC`
+- [BOTTOM CAR CLEARANCE](../records/41/413fe907dacdbc606df02bb51b70c1fc0ec3647b5ef649a64fc8cf71f8ec9554.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:bottom-car-clearance:pdf-0245-line-0007`
+- [BOTTOM CAR RUNBY](../records/3d/3d7806588ccb11db11123b2624ef4df0633634c1ec1879aeb50e366496e09640.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:bottom-car-runby:pdf-0245-line-0013`
+- [BOTTOM COUNTER WEIGHT RUNBY](../records/c1/c1507a5eb3c998557b366d14467446e556fba26c714f3953c290718ef443b166.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:bottom-counter-weight-runby:pdf-0245-line-0016`
+- [BRACED FRAME](../records/28/286eae9a3f4c75c3dcd3189dec26276ce92951f4b37c6b7e368579f7b0437e59.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:braced-frame:pdf-0744-line-0033`
+- [BRACED FRAME](../records/6c/6cc89f051fd0f00a19a761a8be2a36e4584bf4c8c52d27cdcc575e94f1c755e3.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:braced-frame:pdf-0046-line-0006`
+- [BRANCH FACE](../records/f7/f7439ad25be20ddfb0e15e814b4836b7fed2b5294d1913306d7031988f8844dd.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:branch-face:pdf-0744-line-0036`
+- [BRANCH MEMBER](../records/24/24cb401219b9c73c3168359420080ad410953ab455ecd713aa8dd256c7dcb5ed.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:branch-member:pdf-0744-line-0037`
+- [BS · British Standard](../records/be/bee1e80e0bbf572ed3422bcd802c76f2c1421fabf108163a43ae39b26bbdae97.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:BS`
+- [BUCKLING](../records/5c/5cd093724e8a1da6d80fc923e2d22e2db94e300feb673ff3376721b5117d635a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:buckling:pdf-0744-line-0039`
+- [BUCKLING STRENGTH](../records/88/882f0be022d125eac0119f742b20099cd71cb87a4a1bdd7b59b8395c3add864a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:buckling-strength:pdf-0745-line-0002`
+- [BUCKLING-RESTRAINED BRACED FRAME (BRBF)](../records/b8/b8c49c0f5afb0b4859173b3236a8c473ebbeb5d3047d9926406d2fe56211a05d.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:buckling-restrained-braced-frame-brbf:pdf-0745-line-0004`
+- [BUCKLING-RESTRAINING SYSTEM](../records/90/906c5474429a42b624088a10b41ebdf0d3c29d7640e80d4d1ec29f52b6548b6d.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:buckling-restraining-system:pdf-0745-line-0011`
+- [BUFFER](../records/91/9168a4850319954861f18d9a1ad258263b9c88c1b36cfdbfe3aa3adb52fca1da.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:buffer:pdf-0245-line-0019`
+- [BUFFER, OIL](../records/05/05084acb4384e216f8ae74e47748a417392e0df9a67d8f711f9624661d45b9fb.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:buffer-oil:pdf-0245-line-0023`
+- [BUFFER, SPRING](../records/59/596bdea56066a3ba79539d457b23902945d1d4c6309cd49cc560d608e7c1cf4d.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:buffer-spring:pdf-0245-line-0029`
+- [BUILDING](../records/aa/aacea37eea700ab3af4fe20a86f5ca30e74aa83ba1ee7a3e11f97e83e868f6db.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:building`
+- [BUILDING ENVELOPE](../records/2a/2af94affb67ded63072d75ff24f3ef977fccd14d7e1451f47eb34b1a0145ab34.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:building-envelope:pdf-0046-line-0010`
+- [BUILDING FRAME SYSTEM](../records/10/10e382451221b3c9a471059fe4aa4cadbc23dc4f366efaed8a7ae7434372b847.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:building-frame-system:pdf-0047-line-0015`
+- [BUILDING LINE](../records/35/352e42eebab234cd2fb002478be8b89acd9b4ae46beab65f92319ecedd338136.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:building-line`
+- [Building Line](../records/00/00dd2bdafba20a5f56bb95288cb89689d9dcf76fc26903464260741fee32cd4a.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:building-line:pdf-0007-line-0018`
+- [BUILDING OFFICIAL](../records/28/2886b6ba548d37045c253286f8aee1ffc8bbbff0909ebf7e61d83537ad6af59a.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:building-official`
+- [BUILDING OR OTHER STRUCTURE, FLEXIBLE](../records/f6/f66ede6749f65d6db36b5db40e87df1ecf65c1ddd4d1611e3094ac23b07bb36c.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:building-or-other-structure-flexible:pdf-0047-line-0017`
+- [BUILDING OR OTHER STRUCTURE, REGULAR SHAPED](../records/f6/f68c5f1272f788dbcd7dfce4fa4456aaf1e489bc9b3eb64f2fd1a2654ba317bf.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:building-or-other-structure-regular-shaped:pdf-0047-line-0021`
+- [BUILDING OR OTHER STRUCTURES, RIGID](../records/f7/f7dbad4fd6ece7544cb5702ec7603afcd6f38addae379e96c740a6cbbf4abce0.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:building-or-other-structures-rigid:pdf-0047-line-0026`
+- [BUILDING, ENCLOSED](../records/ed/ed582a730d9d9e788b436c05e4729ffc76a9832463a5e778bc94a3bf431a263f.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:building-enclosed:pdf-0046-line-0008`
+- [BUILDING, LOW-RISE](../records/25/25afeda2e6733cf0bcfc0af9a783a631f77df77fb905a64c1762d1d714873d1e.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:building-low-rise:pdf-0046-line-0013`
+- [BUILDING, OPEN](../records/f2/f21869bc665a8dd8df8616bb6f7b3d1e0341af661eb845753137d42d281257da.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:building-open:pdf-0046-line-0018`
+- [BUILDING, PARTIALLY ENCLOSED](../records/84/84a10a1f44eb7e1c23c0fb455663cd02c772cd85a60f24c059206110ecb48ded.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:building-partially-enclosed:pdf-0046-line-0025`
+- [BUILDING, SIMPLE DIAPHRAGM](../records/f1/f1ab483e57dbb9cf30915dbdf9e1bd0f64e2aaa9ea5f0047d6d0d43404d4db58.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:building-simple-diaphragm:pdf-0047-line-0012`
+- [BUILT-UP MEMBER, CROSS-SECTION, SECTION, SHAPE](../records/af/afcc1377eab361661beb67ab66b726f2cc6a0d955794a62b69bd4b3fdcd107d7.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:built-up-member-cross-section-section-shape:pdf-0745-line-0019`
+- [CALL INDICATOR](../records/ec/ec631e2925bf5f6664d0bcdd7d3413bcb5c523cb8bd2b806f8d8f8a675e8c50b.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:call-indicator:pdf-0246-line-0002`
+- [CAMBER](../records/a2/a2ffa64bcb80183b6b5c123174cb8db393b5e468c907c06576a6b79e84c1a581.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:camber:pdf-0745-line-0022`

@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    125.99996,
+    621.1352,
+    485.98855,
+    630.1352
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 7,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 29,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.2.33:at:pdf-0214-line-0029-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.33",
+  "official_reference_id": "bnbc:2020:p06:figure:6.2.33",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 214,
+  "raw_line_sha256": "397db69a4cfd41bc8ba009a83f998d48ff4864f4e32557303e3c6359beb6861a",
+  "raw_page": "raw/part-06/page-0214.json",
+  "raw_page_sha256": "29354edd56343b5a377fa90281fb3f456f015ec17b2008c7af24bccb100c9e02",
+  "raw_text": "Figure 6.2.33 Magnitude and distribution of in ternal pressure in a building due to internal",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0214-l0029-4c9ba37a6639.png",
+    "pdf_page": 214,
+    "pixel_bbox": [
+      377,
+      1324,
+      1461,
+      1891
+    ],
+    "pixels": [
+      1084,
+      567
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "3006a39bd86696796443b81072d1c88e614da47ac6c9e5c8f3d4836937048a72",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    125.99996,
+    441.6,
+    486.72,
+    630.1352
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.6.6.1"
+  ],
+  "text_offset": 0
+}

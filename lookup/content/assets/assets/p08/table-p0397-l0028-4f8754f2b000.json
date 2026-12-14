@@ -1,0 +1,467 @@
+{
+  "bbox": [
+    125.9999,
+    539.1416,
+    383.75865,
+    549.1016
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 28,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p08:table:8.6.19:at:pdf-0397-line-0028-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "8.6.19",
+  "official_reference_id": "bnbc:2020:p08:table:8.6.19",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 8,
+  "pdf_page": 397,
+  "raw_line_sha256": "9b9dd4fabbd313cd07bd9524ea85c677b47f3c6adcdeacf83fe5b2e29daf1347",
+  "raw_page": "raw/part-08/page-0397.json",
+  "raw_page_sha256": "3122a689552bc74dc1dfb36d5b809c134acf697531a46fe3266269850d8b7cc7",
+  "raw_text": "Table 8.6.19: Minimum Vent Stack Size in Bedpan Drainage",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p08/table-p0397-l0028-4f8754f2b000.png",
+    "pdf_page": 397,
+    "pixel_bbox": [
+      361,
+      1563,
+      1506,
+      1905
+    ],
+    "pixels": [
+      1145,
+      342
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "715ab5f394c4adaf91a2d3b8a82e7dff34f5ef44e41e52098624604435e54d9a",
+    "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p08",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "source_region_bbox": [
+    120.4,
+    521.1416,
+    501.84,
+    634.7015
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p08:chapter:6:clause:6.14.3"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.9999,
+        521.1416,
+        154.15097,
+        522.5816
+      ],
+      "text": "washer"
+    },
+    {
+      "bbox": [
+        156.72078,
+        521.1416,
+        175.56834,
+        522.5816
+      ],
+      "text": "shall"
+    },
+    {
+      "bbox": [
+        178.08355,
+        521.1416,
+        187.54239,
+        522.5816
+      ],
+      "text": "be"
+    },
+    {
+      "bbox": [
+        190.08884,
+        521.1416,
+        197.823,
+        522.5816
+      ],
+      "text": "in"
+    },
+    {
+      "bbox": [
+        200.2927,
+        521.1416,
+        245.26753,
+        522.5816
+      ],
+      "text": "accordance"
+    },
+    {
+      "bbox": [
+        247.93396,
+        521.1416,
+        265.62875,
+        522.5816
+      ],
+      "text": "with"
+    },
+    {
+      "bbox": [
+        268.09865,
+        521.1416,
+        290.99659,
+        522.5816
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        293.54305,
+        521.1416,
+        321.10917,
+        522.5816
+      ],
+      "text": "8.6.19."
+    },
+    {
+      "bbox": [
+        125.9999,
+        539.1416,
+        150.33782,
+        549.1016
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.88428,
+        539.1416,
+        181.39528,
+        549.1016
+      ],
+      "text": "8.6.19:"
+    },
+    {
+      "bbox": [
+        183.84502,
+        539.1416,
+        226.57047,
+        549.1016
+      ],
+      "text": "Minimum"
+    },
+    {
+      "bbox": [
+        228.96979,
+        539.1416,
+        249.56069,
+        549.1016
+      ],
+      "text": "Vent"
+    },
+    {
+      "bbox": [
+        252.1305,
+        539.1416,
+        276.01827,
+        549.1016
+      ],
+      "text": "Stack"
+    },
+    {
+      "bbox": [
+        278.41122,
+        539.1416,
+        295.54902,
+        549.1016
+      ],
+      "text": "Size"
+    },
+    {
+      "bbox": [
+        298.09537,
+        539.1416,
+        306.38623,
+        549.1016
+      ],
+      "text": "in"
+    },
+    {
+      "bbox": [
+        308.89925,
+        539.1416,
+        341.66721,
+        549.1016
+      ],
+      "text": "Bedpan"
+    },
+    {
+      "bbox": [
+        344.30019,
+        539.1416,
+        383.75865,
+        549.1016
+      ],
+      "text": "Drainage"
+    },
+    {
+      "bbox": [
+        174.84192,
+        562.9016,
+        187.01267,
+        572.8616
+      ],
+      "text": "No"
+    },
+    {
+      "bbox": [
+        189.60234,
+        562.9016,
+        197.95283,
+        572.8616
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        200.52264,
+        562.9016,
+        233.2906,
+        572.8616
+      ],
+      "text": "Bedpan"
+    },
+    {
+      "bbox": [
+        235.80361,
+        562.9016,
+        269.01817,
+        572.8616
+      ],
+      "text": "Washer"
+    },
+    {
+      "bbox": [
+        352.80715,
+        562.9016,
+        392.62553,
+        572.8616
+      ],
+      "text": "Diameter"
+    },
+    {
+      "bbox": [
+        395.17189,
+        562.9016,
+        418.40357,
+        572.8616
+      ],
+      "text": "(mm)"
+    },
+    {
+      "bbox": [
+        129.9599,
+        584.7415,
+        142.12576,
+        594.7015
+      ],
+      "text": "Up"
+    },
+    {
+      "bbox": [
+        144.72032,
+        584.7415,
+        152.45448,
+        594.7015
+      ],
+      "text": "to"
+    },
+    {
+      "bbox": [
+        155.04415,
+        584.7415,
+        160.01469,
+        594.7015
+      ],
+      "text": "3"
+    },
+    {
+      "bbox": [
+        162.59956,
+        584.7415,
+        191.45552,
+        594.7015
+      ],
+      "text": "bedpan"
+    },
+    {
+      "bbox": [
+        194.04519,
+        584.7415,
+        225.99314,
+        594.7015
+      ],
+      "text": "washers"
+    },
+    {
+      "bbox": [
+        228.48619,
+        584.7415,
+        235.6899,
+        594.7015
+      ],
+      "text": "at"
+    },
+    {
+      "bbox": [
+        238.21001,
+        584.7415,
+        272.65802,
+        594.7015
+      ],
+      "text": "different"
+    },
+    {
+      "bbox": [
+        275.17812,
+        584.7415,
+        298.48923,
+        594.7015
+      ],
+      "text": "floors"
+    },
+    {
+      "bbox": [
+        380.76646,
+        584.7415,
+        390.77714,
+        594.7015
+      ],
+      "text": "50"
+    },
+    {
+      "bbox": [
+        129.9599,
+        602.7415,
+        134.93044,
+        612.7015
+      ],
+      "text": "4"
+    },
+    {
+      "bbox": [
+        137.5201,
+        602.7415,
+        145.25426,
+        612.7015
+      ],
+      "text": "to"
+    },
+    {
+      "bbox": [
+        147.84392,
+        602.7415,
+        152.81445,
+        612.7015
+      ],
+      "text": "6"
+    },
+    {
+      "bbox": [
+        155.27926,
+        602.7415,
+        184.25531,
+        612.7015
+      ],
+      "text": "bedpan"
+    },
+    {
+      "bbox": [
+        186.72501,
+        602.7415,
+        218.79294,
+        612.7015
+      ],
+      "text": "washers"
+    },
+    {
+      "bbox": [
+        380.76646,
+        602.7415,
+        390.77714,
+        612.7015
+      ],
+      "text": "75"
+    },
+    {
+      "bbox": [
+        129.9599,
+        620.7415,
+        134.93044,
+        630.7015
+      ],
+      "text": "7"
+    },
+    {
+      "bbox": [
+        137.5201,
+        620.7415,
+        145.25426,
+        630.7015
+      ],
+      "text": "to"
+    },
+    {
+      "bbox": [
+        147.84392,
+        620.7415,
+        157.85458,
+        630.7015
+      ],
+      "text": "12"
+    },
+    {
+      "bbox": [
+        160.3194,
+        620.7415,
+        189.17538,
+        630.7015
+      ],
+      "text": "bedpan"
+    },
+    {
+      "bbox": [
+        191.76505,
+        620.7415,
+        223.713,
+        630.7015
+      ],
+      "text": "washers"
+    },
+    {
+      "bbox": [
+        378.24626,
+        620.7415,
+        393.29709,
+        630.7015
+      ],
+      "text": "100"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

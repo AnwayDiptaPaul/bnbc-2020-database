@@ -1,0 +1,31 @@
+- [8.5.2.1 · Domestic cooking appliances shall be installed be listed and labeled as](../records/51/510f9f864750698e7ac718522927c9043c3d153a73c7cad923b2376af7bcbf81.json) · PDF 440
+- [8.5.2.2 · Listed cookers/burners when installed on combustible floors shall be set on](../records/89/8995204cc6bf2d9a08cac68b5b1c94ade4b4ebcc5a6b72eef8ddc6f78f1ef414.json) · PDF 440
+- [8.5.2.3 · Unlisted appliances when acceptable with the authority shall be installed with](../records/02/0233049855ce6126ad689e4f0a86158b5f18e0ed9ab8dca308fd1fa0ee9f14ad.json) · PDF 440
+- [8.5.2.4 · Appliances shall have a vertical clearance above the cooking top of not less](../records/70/709d2a8887350b0b1f702f670fb284635a9550fdda71da42a454f0fe4ea1a1fe.json) · PDF 440
+- [8.5.2.5 · Appliances shall be installed so that the top or oven racks are level.](../records/bb/bb6cc014dfb0fe01d4e67d3a9a775c62c08c5e77ba5d06be655f8bbecbff117f.json) · PDF 440
+- [8.5.3 · Illuminating Appliances](../records/7b/7b9499f2c282f4458258703d6ed7f601c06f2ab877bab206b928844a8164cf1a.json) · PDF 441
+- [8.5.3.1 · Listed (labeled) illuminating appliances shall be installed in accordance with](../records/4d/4d24d1d918caa43b599b044f5057af2faf0131036355f2e18bf42fb86847ec92.json) · PDF 441
+- [8.5.3.2 · Unlisted illuminating appliances may be used when acceptable to the Authority](../records/ff/ffa7680a2b1e31931593a54fbf0697e7d66ff62df9555e296caf86d70644dbac.json) · PDF 441
+- [8.5.3.3 · Illuminating appliances designed for wall or ceiling mounting shall be firmly](../records/3c/3c0329feb70e9b5508e284c1c60eee7fcb36fa89a255fafd85880e1ddc73f2ef.json) · PDF 441
+- [8.5.3.4 · Illuminating appliance designed for post mounting shall be firmly attached to a](../records/2e/2e674725f59fc5cc73a0e9d86c4f2e864918c7307679d0534479a463a1ae23aa.json) · PDF 441
+- [8.5.4 · Water Heaters](../records/83/8307fd393dedc84c28bdf6d7ade5864443af0b0ef08c029e87dadcd585af0fb0.json) · PDF 441
+- [8.5.4.1 · Water heater installation in bedrooms and bathrooms shall comply with one of](../records/56/568773a008a202e6ba07b4e546b1cd2a73a798b9ac01f31d74aa6aa2c9aba50f.json) · PDF 441
+- [8.5.4.2 · Water heaters shall be installed in a closet equipped with a weather-stripped](../records/61/6139772b4e11d6d4ccb2e864e411016917943cb8101812eab5890d124b2414e8.json) · PDF 441
+- [8.5.4.3 · Water heater shall be of direct vent type](../records/40/4079a47273f5db13290b745e8949fe5da26a8addaec7dafbbe6d5152ed06fa1c.json) · PDF 441
+- [8.5.4.4 · Listed (labeled) water heaters shall be installed in accordance with their listi](../records/22/2240b5d221ff157b715e59f62969b0bb2695975b56d4f2c7ea27be9610fe373f.json) · PDF 441
+- [8.5.4.5 · Unlisted water heaters shall be installed with a clearance of 300 mm on all](../records/6c/6cb22689d4d8bf858d32c639bc009a3ea5d85f07d95e5f812376372596458ea9.json) · PDF 441
+- [8.5.4.6 · Water heaters shall be connected in a manner to permit observation, inspection,](../records/15/15dffc9f6b37692bcf3ecbbfe0aaa86e608b3a0e01f5da4196a76886bdb2d7bf.json) · PDF 441
+- [8.5.4.7 · Water heaters shall be fitted with limiting switches for pressure and](../records/63/63283c09259946e3b59c30889668514113e52c388d0d3ebd066fd4d6d324a161.json) · PDF 441
+- [8.5.5 · Stationery Gas Engine Generators](../records/82/82abfc29e7fdae5162a115aa72d8a56f07fc22baaddd5bda6906042499dc5470.json) · PDF 442
+- [8.6 · Related Codes and Standards](../records/f1/f1c244abfdd04bec81361772d3bc5ec3ece179cdf8178890866086fdd63654fc.json) · PDF 442
+- [8.7 · List of Related Appendices](../records/22/22b18ad06c849c57b8c141a6013a53ffaae877c27eba655826c364970a838151.json) · PDF 443
+- [O.1 · The sketch of the main lines, risers and branches serving different fixtures wil](../records/6f/6fee029a1ad7eb66dd0e15a0b927fed3a55fbf437c33bc6bfbb410d9c435512e.json) · PDF 472
+- [O.2 · Determine the number and types of fixture that will be required on the basis of](../records/f7/f71c9136397eed8aa403a6e23c282a4d3a2bca94e8554da03e7ef22b347b887b.json) · PDF 472
+- [O.3 · The demand weight of different fixture units may be computed in terms of water](../records/1a/1a9ebf588b8f4a595e7c599b5dc38d4b198ecf5c88c9eea746dd09415e16a961.json) · PDF 472
+- [O.4 · The peak demand load (or maximum probable flow) in liter per minute may be](../records/6e/6e7abad4e025e8f0b2cdeeffe247bb2a79aa7b30e0171e8c87a8fe80b39bb7f8.json) · PDF 472
+- [O.5 · The equivalent length of the main lines, risers and branches will be determined.](../records/35/35ce1bcf2eecfc8866f7322e1be53d90495b35b41dbbec644877ed974b97d34d.json) · PDF 472
+- [O.6 · The pressure loss through water meter may be determined on the basis of their](../records/ce/ce62f9be3ecb2361d07ce6dcde24839062cbef840df652179d617ab2a15e3529.json) · PDF 472
+- [O.7 · The minimum pressure required at different fixtures to produce adequate flow](../records/ba/baca782af2f99cc1ffcf3f291321d6e32bd47e0f2f263f452a583c3ff68049a0.json) · PDF 472
+- [O.8 · The average pressure drop in kPa per meter of equivalent pipe length may be](../records/4b/4b74a5611a9d09b3b10bff569365aa90a33f9cd30b9b41929ff978937bc14c8f.json) · PDF 472
+- [O.9 · The pipe size may also be estimated from Figures 8.0.5 to 8.0.10 for different](../records/a7/a79af380337392ea51f3cd9265b7e9dcb0cfd2505b6dc23d54885ac67ea06928.json) · PDF 473
+- [O.10 · Alternative simple procedure of pipe size computation has also been explained](../records/5d/5da7f1e730a141309786462234ee00617b04341e3953632afd3af2806ff299c1.json) · PDF 473

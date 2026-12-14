@@ -1,0 +1,26 @@
+%% BNBC 2020 Part VIII, Figure 8.F.1, PDF 458. Transcription of the printed diagram.
+flowchart TB
+    subgraph Prep["Preparatory phase"]
+        Scope["Identify the acoustics type in the space · §3.4.1"] --> Targets["Identify planning and design targets, strategy, standards and codes · §3.4.2 and related standards and codes"]
+        Scope --> Survey["Noise survey and noise map · §3.5.3"]
+        Survey --> Targets
+    end
+    subgraph Design["Design phase"]
+        Noise["Background noise control · §3.5 and related standards and codes"]
+        Reverberation["Reverberation time · §3.6 and related standards and codes"]
+        SoundLevel["Sound level · §3.6 and related standards and codes"]
+        Diffusion["Sound diffusion · §3.6 and related standards and codes"]
+        Privacy["Speech privacy · §3.7 and related standards and codes"]
+        Amplification["Sound amplification, if any · §3.8 and related standards and codes"]
+        Compatibility["General design compatibility for safety, energy efficiency and sustainability · §3.4.3 and related standards and codes"]
+    end
+    subgraph Assessment["Assessment phase"]
+        Practice["Standard practice: computational analysis, simulation and prediction · §3.4.3 and related standards and codes"]
+        Review["Assess compatibility and standards compliance for safety, energy efficiency and sustainability · §3.4.3 and related standards and codes"]
+    end
+    Targets --> Design
+    Design <--> Assessment
+    Assessment --> Construction["Construction phase: peer supervision and periodic assessment · §3.4.3 and related standards and codes"]
+    Construction --> Occupancy["Post-construction and post-occupancy: assess and compare against expected results · §3.4.3 and related standards and codes"]
+    Construction -.-> Design
+    Occupancy -.-> Design

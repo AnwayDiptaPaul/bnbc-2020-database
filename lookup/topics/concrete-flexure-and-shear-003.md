@@ -1,0 +1,42 @@
+# concrete-flexure-and-shear
+
+- [A crack shall be assumed to occur along the shear plane considered. The](../records/19/198739b2feff87be64e0f81ecbd08ef89d2485fd8f93e46f8f3eeb8ed5bc97b6.json) · `bnbc:2020:p06:chapter:6:clause:6.4.5.3`
+- [A minimum area of shear reinforcement, A , shall be provided in all](../records/d2/d22c8f257236658523648c238749767d3dfebb07d00988122ad7e404a8ccf2b5.json) · `bnbc:2020:p06:chapter:6:clause:6.4.3.5.1`
+- [A minimum area of torsional reinforcement shall be provided in all](../records/6a/6aeb2d8f650b3c97637d9d238157c4db0a833fbab309e95496810fea62e6bc4c.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.5.1`
+- [A shearhead shall not be deeper than 70 times the web thickness of the](../records/f9/f9057be429f030634ae52238bccb38d323a516ee6bff8db4e2dd76b0a94a0a27.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.4.2`
+- [Adequate shear strength of slabs shall be provided in accordance](../records/b4/b4d7d777a419378c93b3419694a9e632ef4c79879ea2a3fed62126a5289f669b.json) · `bnbc:2020:p06:chapter:6:clause:6.5.9.6.1`
+- [All compression flanges of steel shapes shall be located within 0.3d of](../records/e3/e3bc8e0acb640b8b78eccf8287505a2ac33daf415ef7c94eb5c779300840023c.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.4.4`
+- [All provisions of the Code shall apply to composite concrete flexural](../records/26/26a154b80592c2ac0e4c5c206c2472afda740b533d19e782d312694bdff1f9c4.json) · `bnbc:2020:p06:chapter:6:clause:6.12.1.2`
+- [Application of provisions of Sec 6.4.5 shall be for cases where it is](../records/95/95a48bc722309c8109c146f264b7b4cea4236c1d120e1e92580bf2f99a3a2cc7.json) · `bnbc:2020:p06:chapter:6:clause:6.4.5.1`
+- [Area of primary tension reinforcement A shall not be less than the](../records/f6/f6aece5e06fa318383ac4fd3f2ca6c8cca850bfc3ba36df33708c902928c0f05.json) · `bnbc:2020:p06:chapter:6:clause:6.4.7.3.5`
+- [As stated in Sec 6.3.6.4, flexural tension reinforcement shall be well](../records/02/02e1bf40ade09bc800bee0bc91c16c3290355a6a391171e0f20d1d6959ccc326.json) · `bnbc:2020:p06:chapter:6:clause:6.3.6.3`
+- [at any horizontal section for shear in plane of wall shall not be taken](../records/0e/0e50cb0e6e8cab1196cbe912116b8be561558cbe1750855162f53be8fc35f962.json) · `bnbc:2020:p06:chapter:6:clause:6.4.8.3`
+- [At every section of a flexural member where tensile reinforcement is](../records/ca/cabea80937be789f8819c7ff92a38725e7b3c7bf7f7104db238a1d15f41ace8f.json) · `bnbc:2020:p06:chapter:6:clause:6.3.5.1`
+- [At front face of bracket or corbel, primary tension reinforcement shall be](../records/3d/3d5e1a0eb358b6928c47674afd729a331a7da340481314915a44c518d7c01da1.json) · `bnbc:2020:p06:chapter:6:clause:6.4.7.6`
+- [Axial Loads and Flexure](../records/37/378557e1deb609402cd62fd6023808c2492f50185415840afda8c00857afe729.json) · `bnbc:2020:p06:chapter:6:clause:6.3`
+- [Beam action where each critical section to be investigated extends in a](../records/63/63484c001e9980cd7e6497f3d89abcad82c154a58556fc12c87cf910302c19db.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.1.1`
+- [Bearing area on bracket or corbel neither shall project beyond straight](../records/59/5941bff3e9da5e2bfeedea0cea3274d2634969a647971e33a4710f4df2ce81f4.json) · `bnbc:2020:p06:chapter:6:clause:6.4.7.7`
+- [Brackets and corbels, Figures 6.6.12 and 6.6.13, with a shear span-to-depth](../records/2a/2a37a7f4ce5f5351af0339b7b8f47b3bafa3c79de071907f7584872cddffa495.json) · `bnbc:2020:p06:chapter:6:clause:6.4.7.1`
+- [Cantilever retaining walls are designed according to flexural design](../records/d6/d652114d2ea6f41bee7e594bfde06995c12afa6ffc9fc29d76708bf878482de5.json) · `bnbc:2020:p06:chapter:6:clause:6.6.1.2`
+- [Composite Concrete Flexural Members](../records/8b/8ba48f6c3a9f6bd64fcf097ab5af3681dcc13dd8cd3a641df00b60713c6563a0.json) · `bnbc:2020:p06:chapter:6:clause:6.12`
+- [Computation of maximum at supports in accordance with Sec 6.4.1.3.1](../records/da/dac4b140b7dbba5d366d125d5837ccafdce7092fd93dae9166b7c238fd197498.json) · `bnbc:2020:p06:chapter:6:clause:6.4.1.3`
+- [Computation of slab shear strength on the assumption that load is](../records/3d/3d29327c09072e56accc8586b59f37c15f763d92f2e0815d352c0c77a8492b6e.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.8.4`
+- [Construction of T-beam](../records/3a/3a4d808b0413f34ec9740fe4aa4d52967af546aedce82be2230fa84ecdf83cdf.json) · `bnbc:2020:p06:chapter:6:clause:6.1.13`
+- [Contribution of Concrete to Shear Strength](../records/0c/0c285c7b8cde2d1dc24b9a619cea26825e2cfe7b46519ba7ea066fdb15f6ee3e.json) · `bnbc:2020:p06:chapter:6:clause:6.4.2`
+- [Deep Beams](../records/5d/5daab3c9a4dfe7308d5af49eede2906b701cb05e940002c598504bb79e769d44.json) · `bnbc:2020:p06:chapter:6:clause:6.4.6`
+- [Deep beams shall be designed using provisions of either nonlinear analysis](../records/dc/dcc7eb54ed12da271d83f0eccf2b80bd81f3aff92bdafb8ecb2493659ceb475b.json) · `bnbc:2020:p06:chapter:6:clause:6.4.6.2`
+- [Depth at outside edge of bearing area shall not be less than .](../records/7c/7c8975fef48266f33064b610730f962a4197f90118b05878d0a33cc423317b93.json) · `bnbc:2020:p06:chapter:6:clause:6.4.7.2`
+- [Design for Flexure](../records/97/9760582fb04d782d3cff72a65cb3a1eebf38f0bd01541eb4a162d0284d03432e.json) · `bnbc:2020:p06:chapter:6:clause:6.3.15`
+- [Design for shear shall be in accordance with Sec 6.4.8.](../records/03/037c0a914bc2b22422e4b8548f61876e518b8e4d3c9b3d29b2199217c7243fe2.json) · `bnbc:2020:p06:chapter:6:clause:6.6.2.3`
+- [Design for Torsion](../records/a8/a849b9fa5cce269b88f6b5fa1eefe594fc12cbfe3bccbb0653413069c766d93c.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4`
+- [Design method for shear-friction](../records/0b/0bfb850ca6bc302a1599be4c2e1c57dd66132ff3237cc9e1115c5227982ed192.json) · `bnbc:2020:p06:chapter:6:clause:6.4.5.4`
+- [Design moment strength ¨ph for combined flexure and axial loads at](../records/87/8734bfbcd6335760e761c5d30be3e20dd6705414c187c505cb7503bd255d39b5.json) · `bnbc:2020:p06:chapter:6:clause:6.6.8.3`
+- [Design of cross sections subject to shear transfer as described in Sec 6.4.5.1](../records/bc/bcd26e8cec87afcb858dcf2bfe2eef11cbc39eb5af5acb0811a212349e2f4d83.json) · `bnbc:2020:p06:chapter:6:clause:6.4.5.2`
+- [Design of horizontal section for shear in plane of wall shall be based on](../records/36/367fdd5675a392b071a0ca5448744717b388752564ed044ed915ce031d866e99.json) · `bnbc:2020:p06:chapter:6:clause:6.4.8.2`
+- [Design of Rectangular Beams](../records/1b/1b3322de79a4217042753397dd8f5a7b4c3fcdf1ad52ea72e0c6eb953fd6ea71.json) · `bnbc:2020:p06:chapter:6:clause:6.3.15.1`
+- [Design of shear reinforcement](../records/5a/5a312362ea6613ea57de4508842408300df3afc8448f902e4ec9b9c936b4148f.json) · `bnbc:2020:p06:chapter:6:clause:6.4.3.6`
+- [Design of shear reinforcement for walls](../records/12/128cf4585fdc0228fc5535ff0b37f98326bf49f06125c7c894b2a528cab2c2ae.json) · `bnbc:2020:p06:chapter:6:clause:6.4.8.9`
+- [Design of shear-friction reinforcement,A to resist V shall be in](../records/bb/bb8afec87786b24d6ad6a68afa9fef1ee0127f1f4b598a3c0ab836c1ba982f5e.json) · `bnbc:2020:p06:chapter:6:clause:6.4.7.3.2`
+- [Design of T-Beams](../records/3c/3c572f1320b8ba1834810513bd8013fda8822d67e95c16292d8a5d5a70d18c50.json) · `bnbc:2020:p06:chapter:6:clause:6.3.15.2`
+- [Design of walls for shear forces perpendicular to face of wall shall be in](../records/cd/cd133234c5fec020039a775955a2ab5ba17edbeaffabe3ffb40556e783f84ded.json) · `bnbc:2020:p06:chapter:6:clause:6.4.8.1`
+- [Details of torsional reinforcement](../records/ac/ac514f4da3082415576fcafc4c81285feddbd588116d9862c584c856e539081a.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.4`

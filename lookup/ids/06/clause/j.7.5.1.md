@@ -1,0 +1,1 @@
+- [Gravity Loads: For building frames with reasonably regular outline, not](../../../records/10/10d7df2b0fd607b72e1ddc0d5c1b8124fe2fe4930309ed9d59c67cf13e1e4897.json) · PDF 1251

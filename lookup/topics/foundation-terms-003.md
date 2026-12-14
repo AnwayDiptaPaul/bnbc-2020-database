@@ -1,0 +1,33 @@
+# foundation-terms
+
+- [NET PRESSURE](../records/c9/c977a0b5a60b21b884700c4a55405c0096bdf90960c4436655eb84f3d120562f.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:net-pressure:pdf-0225-line-0029`
+- [NET SAFE BEARING CAPACITY](../records/85/85df93c3b2b53177e477857a1ac44bfb62a80fb26164939a7179c57209942bd6.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:net-safe-bearing-capacity:pdf-0225-line-0032`
+- [NET ULTIMATE BEARING CAPACITY](../records/c4/c4a91df7e40dbb735caac5c515366f5453daef4c49c4ee7fd14dfe00b2b68eb7.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:net-ultimate-bearing-capacity:pdf-0226-line-0002`
+- [ORGANIC SOIL](../records/7a/7a2baeb197bdaf464f3d41a4bbd9f339f07e4d1ae81830f26950d62d0fd46b55.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:organic-soil:pdf-0226-line-0009`
+- [OVERCONSOLIDATION RATIO (OCR)](../records/aa/aa454d8d6ed0e9606c779bace951c36e6f352c912aaf5008f97b1ac7c9263339.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:overconsolidation-ratio-ocr:pdf-0226-line-0012`
+- [PEAT SOIL](../records/1b/1bce3898d483b3d1bbc3de80f26de60afc01fceedf4b860bb1e5692fe70022e4.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:peat-soil:pdf-0226-line-0015`
+- [PILE](../records/27/27ebb7f63c1239582f709d8bcc117f5110f1918db1f1f2d7a321f9ed723a968a.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:pile:pdf-0226-line-0022`
+- [PILE CAP](../records/08/083267842ec2bf7681ce75a7ecee45401e956a23764424eafc272fc2fbb7d020.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:pile-cap:pdf-0226-line-0026`
+- [PILE HEAD](../records/9f/9f00d861ed46f51dd5676250833b780816507de7fe75b68935ac626ff50024db.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:pile-head:pdf-0226-line-0028`
+- [PILE SHOE](../records/4c/4c39c378ae0b66571f960bf2f09971b9b86e9f2598fe4f959aeb56e4d16a485c.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:pile-shoe:pdf-0226-line-0030`
+- [PILE TOE](../records/24/24cccef709c7c989975649b66d3bf3bff573f6317d6e8e6256514d933b029fc3.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:pile-toe:pdf-0226-line-0034`
+- [PORE WATER PRESSURE](../records/bd/bdfbc0d2cf966ef941505e536e9e35135cfc7d237f09850e768acac9fceb1254.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:pore-water-pressure:pdf-0226-line-0035`
+- [PRESUMPTIVE BEARING CAPACITY](../records/82/826ce369c4279ffd5dacceb35fee46bc2113289bc20b1f934afcf041f873a473.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:presumptive-bearing-capacity:pdf-0227-line-0002`
+- [RAFT](../records/df/df5935dd7c8a96a55b8fd316514afbbf50da9ad142ea4ad1ea67fe9f0af4adf4.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:raft:pdf-0227-line-0005`
+- [ROCK](../records/6c/6ccfb6c4b138134eea2abd106cd9237b0c418c6e3f26ea16cce1dddc8aee336e.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:rock:pdf-0227-line-0012`
+- [ROTATION](../records/7e/7e6c049bea46bcda08aedcae9044e71476f5debf0b05aa69007a6c029762bcce.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:rotation:pdf-0227-line-0014`
+- [SAFE BEARING CAPACITY](../records/28/28acc9aa0b08fa644ebc51751b5415db7d79e94557623d6519ea8255b80b4f21.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:safe-bearing-capacity:pdf-0227-line-0018`
+- [SAFE SETTLEMENT PRESSURE](../records/fa/fa13d90a89d09ce0710c78868413cd7387c31f4806f4e2b28d61620982f529f0.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:safe-settlement-pressure:pdf-0227-line-0023`
+- [SAND](../records/31/311e610ebb53af2cd2e7e25d14346d581b3d5648e1fb142e667d2ef6be4be522.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:sand:pdf-0227-line-0029`
+- [SCREW PILE](../records/a9/a954f38903b996f7ded0f04154f300e8f62c9099bbc54c43acd295e36642a3b2.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:screw-pile:pdf-0227-line-0033`
+- [SECONDARY CONSOLDATION SETTLEMENT](../records/8f/8f318d4c3fbc0002f343cd8c3a57dbd83e4899951904aad884196dcaa2bcb2e2.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:secondary-consoldation-settlement:pdf-0227-line-0035`
+- [SERVICE LOAD](../records/96/96a8c94cbb2bea76335f7c25b40c98d2dabdb7f60d3692d60f26aabe80a1671c.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:service-load:pdf-0228-line-0002`
+- [SETTLEMENT](../records/17/17f6c81643ce30665d876b0e4db1b95c0595206de1868d1741250a0a584225b7.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:settlement:pdf-0228-line-0003`
+- [SHAFT RESISTANCE](../records/22/2248920f9cfe145cffd8da699b95d421b7db9d9250811aa448b15ede4f09988a.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:shaft-resistance:pdf-0228-line-0006`
+- [SHALLOW FOUNDATION](../records/cf/cf481d0e694c518844c5f561c0da334a2f87bb6ffd7dddbf481c6b8f49ba1a29.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:shallow-foundation:pdf-0228-line-0010`
+- [SILT](../records/c0/c03d1a2849274229719ef1d8d09ae2437a8e88f37eacb4cee9c0fe66d07b2aab.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:silt:pdf-0228-line-0014`
+- [SOIL](../records/80/806bf36a2ddbd088c81a7bb7206a30bf22d83e3dc92b47f0d614997d7a00911e.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:soil:pdf-0228-line-0016`
+- [SOIL PARTICLE SIZE](../records/86/86d1b4801d4c437bc08b8dbcfa299cc53a22cd350a9b3298a0a515617b4572ca.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:soil-particle-size:pdf-0228-line-0019`
+- [TILT](../records/ff/ff396e5243411196650f23c58fa7ea02a243cd2df597be7ca89446a62b2625c9.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:tilt:pdf-0228-line-0023`
+- [TOTAL SETTLEMENT](../records/62/62043f19ac3f4a43fb14ff20c8cf0c0903d5dee305cd23c87416fac81395ead0.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:total-settlement:pdf-0228-line-0025`
+- [ULTIMATE BEARING CAPACITY](../records/56/565a96f1f55c8a0c4c413ab97de14fc892d51cebc9670da7d2ac255f8d6953ff.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:ultimate-bearing-capacity:pdf-0228-line-0030`

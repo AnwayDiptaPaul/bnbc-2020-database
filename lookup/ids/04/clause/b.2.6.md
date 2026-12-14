@@ -1,0 +1,1 @@
+- [The area of unit vent shall not exceed 2d2, where d is the design depth of the](../../../records/e3/e32b6f6a043844e550888813af1b6ab0bee8909778e4d30b6b00a295214d039e.json) · PDF 95

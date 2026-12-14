@@ -1,0 +1,42 @@
+# related-documents
+
+- [3.5.3.3 বিশেষ ক্ষেত্রসমূ হে ভূ মি ব্যবহার নির্ধারণের শর্তাদি](../records/a5/a5da4a500c9489556f1295e875c6e82356d27b024bb67686c0bcaf6b8993e113.json) · `dap:2022-2035:v1:pdf:0110:region:023`
+- [3.5.4 অঞ্চলভিত্তিক প্রস্তাবিত ভূ মি ব্যবহার](../records/eb/eb49ff34f89b212e34ee10c1012d5dd281741b2f48dd97843d62728dc09b498a.json) · `dap:2022-2035:v1:pdf:0111:region:020`
+- [3.5.4.1 ঢাকা কেন্দ্রীয় অঞ্চলঃ](../records/ed/ed36e36c9ea9ffcc8f9853e433829973b26df1c60069679929b185b69470483c.json) · `dap:2022-2035:v1:pdf:0114`
+- [3.5.4.1 ঢাকা কেন্দ্রীয় অঞ্চলঃ](../records/6e/6e5b918eda1be9ab696912194cba7cda1eed907b3fb38b6bea0b781bbc1a0bf1.json) · `dap:2022-2035:v1:pdf:0114:region:001`
+- [3.5.4.2 সাভার (পশ্চিম) অঞ্চলঃ](../records/cb/cb7b0d33d0d301f0ce535dc37eb74b807b2c651e4d76481bc215b6c8fe18df33.json) · `dap:2022-2035:v1:pdf:0116`
+- [3.5.4.2 সাভার (পশ্চিম) অঞ্চলঃ](../records/f3/f351b04ea9ca1c4ab5611a12f8a16ec29bb056c76763e4162f641e8fb54f3a62.json) · `dap:2022-2035:v1:pdf:0116:region:000`
+- [3.5.4.4 নারায়ণগঞ্জ (দক্ষিন) অঞ্চল](../records/8b/8b885ecd0c8bd3792b87815fa3ccc616c93d3bb8048ffe3b4b25da1f4e59f0ed.json) · `dap:2022-2035:v1:pdf:0120`
+- [3.5.4.4 নারায়ণগঞ্জ (দক্ষিন) অঞ্চল](../records/20/2083f2612cc474f2cfbb59c5f6bed3cf5751e663346856882d3e49f402c4ee8b.json) · `dap:2022-2035:v1:pdf:0120:region:000`
+- [3.5.4.5 রূপগঞ্জ এবং কালীগঞ্জ (পূ র্ব) অঞ্চল](../records/f5/f5e415e362ed73f37254699e6c5f665c3c316df6d1ed7daf527eaea3daae9720.json) · `dap:2022-2035:v1:pdf:0122`
+- [3.5.4.5 রূপগঞ্জ এবং কালীগঞ্জ (পূ র্ব) অঞ্চল](../records/e4/e4da9fb99092a6b2292335662cba81757caa775c77d1445cc301fa607e455cb3.json) · `dap:2022-2035:v1:pdf:0122:region:000`
+- [3.5.4.6 কেরানীগঞ্জ (দক্ষিন-পশ্চিম) অঞ্চল](../records/30/30dd8c416c5ff99627d693085dd36dcf9d6385e4dce950d49b971b37594797d7.json) · `dap:2022-2035:v1:pdf:0124`
+- [3.5.4.6 কেরানীগঞ্জ (দক্ষিন-পশ্চিম) অঞ্চল](../records/60/600d9648eee4d663655fd1df5277361534814bf33e62e850cb194d1b5cd4fdab.json) · `dap:2022-2035:v1:pdf:0124:region:000`
+- [3.6 উন্নয়ন প্রাবল্য/তীব্রতা ব্যবস্থাপনা (DEVELOPMENT INTENSITY MANAGEMENT)](../records/26/264d17915ab49008dd3e1e3dfef5f3dcd4c754da62e149904e8cbc5a5f2b1b02.json) · `dap:2022-2035:v1:pdf:0126`
+- [3.6 উন্নয়ন প্রাবল্য/তীব্রতা ব্যবস্থাপনা (DEVELOPMENT INTENSITY MANAGEMENT)](../records/df/df1a944d14c49481bf513cc6469ac89b0a4bb01897d18f245eb69a06e604257f.json) · `dap:2022-2035:v1:pdf:0126:region:000`
+- [3.6.1 সড়ক](../records/59/59fc64b0d05db247356f7d72092115c2d36d89651e0a6f1c5cfbe412d5f69fa2.json) · `dap:2022-2035:v1:pdf:0126:region:011`
+- [3.6.10 ব্লকভিত্তিক উন্নয়ন](../records/fb/fb04a6fdec1906b33b226b19bdab7a83d25b32beb3f92d36ea272c69f692bf92.json) · `dap:2022-2035:v1:pdf:0139`
+- [3.6.10 ব্লকভিত্তিক উন্নয়ন](../records/2a/2a67df49e54a6e091325c3b4551f61c65a14c51d8bb691436b1d0559bfd4d751.json) · `dap:2022-2035:v1:pdf:0139:region:000`
+- [3.6.11 সাশ্রয়ী আবাসন](../records/c6/c648a27064c7550713712c423de9c88c23f87d8f45bf3c06d6a131c16f0edf7e.json) · `dap:2022-2035:v1:pdf:0141`
+- [3.6.3 ভূ মি আচ্ছাদন (Ground Coverage) ও আবশ্যিক অনাচ্ছাদিত স্থান (Mandatory Open Space)](../records/a6/a63b222606914fadb6ab39ddd1643da26a93c242e65cadcd94670f181e73d21b.json) · `dap:2022-2035:v1:pdf:0127:region:013`
+- [3.6.4 Floor Area Ratio (FAR) সূ চক ও ম�োট মেঝের ক্ষেত্রফল](../records/6b/6b5e1b22ab7e86ab1e403abe32fbc13ec780a0bcb98db492153fb072576ebb58.json) · `dap:2022-2035:v1:pdf:0128`
+- [3.6.4 Floor Area Ratio (FAR) সূ চক ও ম�োট মেঝের ক্ষেত্রফল](../records/fa/faba7c9246d8f0c9518d3a5ba42823555218aadf76893a37b04b9744b40c936f.json) · `dap:2022-2035:v1:pdf:0128:region:004`
+- [3.6.4.1 Floor Area Ratio (FAR) সূ চক নির্ণয়](../records/7c/7c85017572d7fd59e9719ac26b0e5fc3797f17e4e0d1986869574d59801d57bf.json) · `dap:2022-2035:v1:pdf:0129`
+- [3.6.4.2 ম�োট মেঝের ক্ষেত্রফল নির্ণয়](../records/d4/d495a3f1eb889a1ddcbfeb5fc7787e5a17e7ac942e02931033e2f68abf61203d.json) · `dap:2022-2035:v1:pdf:0132`
+- [3.6.6 জনঘনত্ব](../records/84/840a1f8aafee12aea7b96dba57b2a25bee3d59a164143fdbf0c923a1bad9145f.json) · `dap:2022-2035:v1:pdf:0133`
+- [3.6.6 জনঘনত্ব](../records/ac/acdf1295780a8592619be52e2e5a0f618fe03d9a74051cec20c4ac11db5cd7df.json) · `dap:2022-2035:v1:pdf:0133:region:000`
+- [3.6.7 প্লট বিভাজন](../records/c4/c4a217ba34bf367114eb1c6eced356c969d82cc6cbfd2978137c89f714809551.json) · `dap:2022-2035:v1:pdf:0137`
+- [3.7 প্লাবনভূ মি ব্যবস্থাপনা সংক্রান্ত নির্দেশনা](../records/46/46d4665ad33766547e6f1df6f9109cef831a55d8da79b8923a157c56e87bfbdd.json) · `dap:2022-2035:v1:pdf:0144`
+- [3.7 প্লাবনভূ মি ব্যবস্থাপনা সংক্রান্ত নির্দেশনা](../records/94/94d8d07d7fb3bb901e0e755386e66e47f4ac36d7a2eb94d5d9c5bfc7991e9797.json) · `dap:2022-2035:v1:pdf:0144:region:000`
+- [3.7.1 প্রেক্ষাপট](../records/50/5094c664d5f3aff7426607261353feac638bfbc2ee729418847503e3293c83ef.json) · `dap:2022-2035:v1:pdf:0144:region:001`
+- [3.7.2 প্লাবনভূ মি ও কৃ ষি অঞ্চল সংরক্ষণ: অভিপ্রায় ও বাস্তবতা](../records/27/27e85e90463b671f63cceb226daa4e9630398cd2a02145385bc58ca50a5c2566.json) · `dap:2022-2035:v1:pdf:0144:region:007`
+- [3.7.3 প্লাবনভূ মি ও কৃ ষি এলাকা ব্যবস্থাপনা: জলবিদ্যার আল�োকে নির্ধারিত মূ লনীতি](../records/d2/d2b4457c0830cc0da66aa2b5f39d21f7518a4318106ec988b77676ca031edc20.json) · `dap:2022-2035:v1:pdf:0146`
+- [3.7.3 প্লাবনভূ মি ও কৃ ষি এলাকা ব্যবস্থাপনা: জলবিদ্যার আল�োকে নির্ধারিত মূ লনীতি](../records/eb/ebb96eb79f5e1ed7eacc6e1c30440727a6bcc6d82f45f722a2219a4be4c1e2d7.json) · `dap:2022-2035:v1:pdf:0146:region:022`
+- [3.7.4 উন্নয়ন ব্যবস্থাপনা নীতিমালা নির্ধারণে পরিচালিত কর্মকাণ্ড](../records/54/544ed19588dce3c3ee4007a1dd4b2c33177f11faaaeee2c688533f1d78b1f256.json) · `dap:2022-2035:v1:pdf:0147:region:014`
+- [3.7.5 ভূ -প্রাকৃ তিক বৈশিষ্ট্য অনু যায়ী চিহ্নিত ভূ -আচ্ছাদন](../records/ba/ba791ec25e38763bb876d59a931af7d87c592be723b64873634b1d0b00590088.json) · `dap:2022-2035:v1:pdf:0147:region:044`
+- [3.7.5.1 বন্যামু ক্ত গড় এলাকা](../records/26/264abdeaa8868676847da78354b381dd194b20453ff0f88432899a1d3c73477d.json) · `dap:2022-2035:v1:pdf:0148`
+- [3.7.5.1 বন্যামু ক্ত গড় এলাকা](../records/da/daf7ed87440ff1e7c656a9ad39f60efbb31bb799e6f29155f5b3c0eafe05fe6c.json) · `dap:2022-2035:v1:pdf:0148:region:010`
+- [3.7.5.2 প্লাবনভূ মি এলাকা](../records/c9/c97333d667efe9f7ab04125eb2957aee12d4b172e1066e7ad5995b937473d9ba.json) · `dap:2022-2035:v1:pdf:0148:region:014`
+- [3.7.6 জলবিদ্যার আল�োকে উন্নয়ন ব্যবস্থাপনা নির্দেশনা](../records/f0/f0db7298eb8f214ebb206ce62e07aa37c7dc9ed5188104eca7eb3653e3767de9.json) · `dap:2022-2035:v1:pdf:0149`
+- [3.7.6 জলবিদ্যার আল�োকে উন্নয়ন ব্যবস্থাপনা নির্দেশনা](../records/d2/d218821a78bda39e4cdd6fcc58f6465bb381ff4d6f185eeaddfe3a926f19de19.json) · `dap:2022-2035:v1:pdf:0149:region:001`
+- [3.7.6.1 · 3.7.6.1 ভূ মি উন্নয়ন (Land development) ও পানি ব্যবস্থাপনা সংক্রান্ত নির্দেশনা](../records/09/09e8dfdde27893b58a1be25a1417226faf05ec9ba16665fd0b09bee201cf66fd.json) · `dap:2022-2035:v1:pdf:0149:region:007:native-heading:000`

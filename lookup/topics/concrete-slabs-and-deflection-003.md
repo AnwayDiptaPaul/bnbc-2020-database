@@ -1,0 +1,42 @@
+# concrete-slabs-and-deflection
+
+- [A slab system shall be designed by any procedure satisfying conditions of](../records/49/495d12010ed73a7f25a9363bdf8043f432d6dcd527b97fc8362a2b7003f33140.json) · `bnbc:2020:p06:chapter:6:clause:6.5.5.1`
+- [Alternative Design of Two-Way Edge-Supported Slabs](../records/df/dfcf0ea16cd308bb89bb48687a2e709cda67eef2b75414651ca5568328411d61.json) · `bnbc:2020:p06:chapter:6:clause:6.5.8`
+- [Area of reinforcement in each direction for two-way slab systems shall be](../records/6f/6fb3733414aef0a4da88d5811240c2d67186bdf3765bf7a0421d5d269742bd94.json) · `bnbc:2020:p06:chapter:6:clause:6.5.3.1`
+- [At an interior support, supporting elements above and below the slab](../records/7b/7b0629fb7fd0d486b7480a650b7bf94aabc0b9e0b24063d1a3dd4f8e4d6b17d5.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.9.2`
+- [At exterior corners of slabs supported by edge walls or where one or more](../records/c5/c52e882bd89aebedf098ef76778a644c67165f1a93a986514e443c4768141246.json) · `bnbc:2020:p06:chapter:6:clause:6.5.3.6`
+- [Axially Loaded Members Supporting Slab System](../records/46/46654673112fbc5f061670527c415be5bd71c2964931c290ff20bc7b9e24a390.json) · `bnbc:2020:p06:chapter:6:clause:6.3.11`
+- [Columns and walls built integrally with a slab system shall resist](../records/ca/cafc0bf204cb800cddf50ebd360d494d828f1e71020cbf73a76b88c6f51b84bf.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.9.1`
+- [Columns or supports shall be assumed to be attached to slab-beam](../records/db/db1ff645c136b039be9be183af74c4b8d92452e4c90f18c3d7eff8309cf4b03f.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.2.3`
+- [Control of Deflections](../records/0f/0f8170463ed423398274778c25fe2d1b1e97744b536490efe319384ed53ed6fc.json) · `bnbc:2020:p06:chapter:6:clause:6.2.5`
+- [Corner reinforcement in both top and bottom of slab shall be sufficient](../records/0d/0d08a56cad3a7dd43d65bd21eee55e36264eabcdbc9f40a7345f38107a213f9a.json) · `bnbc:2020:p06:chapter:6:clause:6.5.3.6.1`
+- [Deflection](../records/fc/fcfb67ad246ee64bc3be0f6116128bbb07f49fdda61992d0ff34c13b1c2cbdda.json) · `bnbc:2020:p06:chapter:6:clause:6.5.8.5`
+- [Deflection](../records/00/00bc0fa37e94ac46f5c2d69231c2a14b95874ecd19dd8e618c6cb5a57e0e6a9e.json) · `bnbc:2020:p06:chapter:6:clause:6.5.9.4`
+- [Design for transfer of load from slabs to supporting columns or walls](../records/48/48582de5f17ee2ca18f122351cef68da5ac98f947335ad4106276145281a4be1.json) · `bnbc:2020:p06:chapter:6:clause:6.5.5.4`
+- [Design of a slab system for gravity loads, including the slab and beams](../records/cd/cdaecf8e0a8870fa24f71222e131c0f512e3d92add7ec4f4b0c413c9e35b2ccf.json) · `bnbc:2020:p06:chapter:6:clause:6.5.5.1.1`
+- [Design of slab systems by the equivalent frame method shall be based on](../records/af/aff7fd0e7122e322a0b61bfa1c39ba9b7216d53c08703ce1340ad6f61ab4182b.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.1`
+- [Details of reinforcement in slabs without beams](../records/c8/c8439ab4630aaf59f68351479df3c676b842f562f989e5468ece61036077be89.json) · `bnbc:2020:p06:chapter:6:clause:6.5.3.8`
+- [Determination of the moment of inertia of slab-beams at any cross](../records/61/61c850b7d2bc951b1b308f8c7a3f8be9810b54dc1fc204eb1521ca4c63ba75df.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.3.1`
+- [Distribution of moments at critical sections across the slab-beam strip of](../records/90/90e4f528608767cf4327cdddc6b7ae51a0a6f8c9bd4a366debede6942d248ae9.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.7.5`
+- [Each frame shall consist of a row of columns or supports and slab-beam](../records/9c/9c6a993ed9da0ba2506644cbf983f20207fa10576ebf448e72e2b8500d586381.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.2.2`
+- [Effective Stiffness for Determining Lateral Deflections](../records/14/1450805a673311ebb42e7aac005d9c1f2c8671dc41a0a29712c9a8d109fe0bb9.json) · `bnbc:2020:p06:chapter:6:clause:6.1.10`
+- [For a slab system supported by columns or walls, dimensions , , and](../records/36/360a9c092d4253318a07418f5648d4369be4bccd3dde8188673d8c2c91afec42.json) · `bnbc:2020:p06:chapter:6:clause:6.5.1.1`
+- [For slabs with beams between supports, the slab portion of column](../records/87/876195f377b287d721489bfb56cc1f88e1ed6d89fa64168d11be56b6dd2d81b1.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.4.5`
+- [For slabs with unbalanced moments transferred between the slab and](../records/2e/2eca9ce42af87af06d006cdc1c0b225a8f82cc35d21bb30978ce1f5d8ba3ade3.json) · `bnbc:2020:p06:chapter:6:clause:6.5.5.3.3`
+- [If slabs are without interior beams spanning between the supports](../records/8c/8c04a4633f3ce029ffca067cf75485ca8ebc6b8cf62d3ffc69c9213b0e9c4e09.json) · `bnbc:2020:p06:chapter:6:clause:6.2.5.3.2`
+- [In frames where two-way slabs act as primary members resisting lateral](../records/1e/1e1682d1d8ce33f46846743da3e0010e9faa539a3c2f8dcc5ab3df90e3d64cf8.json) · `bnbc:2020:p06:chapter:6:clause:6.5.3.8.4`
+- [In one-way precast floor and roof slabs and in one-way precast,](../records/77/77cfac1781bed45155cee3f9e1849b9943e2c56c5351a6e976a684429e1fc55a.json) · `bnbc:2020:p06:chapter:6:clause:6.10.4.1`
+- [Lateral deflections resulting from factored lateral loads for](../records/a7/a7ecc50a2cab980040f44b828c343f2770819e70421ec915e9552f2df2337416.json) · `bnbc:2020:p06:chapter:6:clause:6.1.10.2`
+- [Lateral deflections resulting from factored lateral loads shall be](../records/4f/4f14275358b59264854a9dede92fc9b66eb188e730debe0c0c7db013f97d17f6.json) · `bnbc:2020:p06:chapter:6:clause:6.1.10.3`
+- [Lateral deflections resulting from service lateral loads for](../records/f6/f6fd5c618b11b4f57119ddb716e1c628651c44e844203a09ad443a2ebbbc45bf.json) · `bnbc:2020:p06:chapter:6:clause:6.1.10.1`
+- [Longitudinal ties parallel to floor or roof slab spans shall be spaced](../records/a8/a83b2014cff3225d7c710a1b6533fd1ae9d4db6954b70a79ed4315587ad26404.json) · `bnbc:2020:p06:chapter:6:clause:6.10.5.2.2`
+- [Maximum out-of-plane deflection, £(cid:4), due to service loads, including](../records/b0/b0d7d4dbd0349ad63f8b9b493247fa52b3b13936449b2b70e16b7fb57474cbab.json) · `bnbc:2020:p06:chapter:6:clause:6.6.8.4`
+- [Measured deflections shall satisfy either Eq. (6.6.101) or (6.6.102):](../records/f1/f12c0de2622f721ad153e047d302035f28e2048ecba4abbc041e6feb600702c2.json) · `bnbc:2020:p06:chapter:6:clause:6.11.5.2`
+- [Minimum thickness of slabs designed in accordance with Sec. 6.5 shall be as](../records/8c/8c41d615c4e4efa9483948932f4030df1398a78609b44144c1bedc093541d39e.json) · `bnbc:2020:p06:chapter:6:clause:6.5.1.2`
+- [Moment of inertia of columns from top to bottom of the slab-beam at a](../records/ae/ae1f4bae4f449342ec26d3c7945a2087da7d4087a9aff377fd812b42a01250fe.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.4.3`
+- [Moment of inertia of slab-beams from center of column to face of](../records/2f/2fcb6742659ec45b36a32d1d2a98771064143d80d7e294e23423477510d21e5d.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.3.3`
+- [Openings in Slab Systems](../records/00/00da202c0a82d34406651e7b12eec0e1b97e2c514fa973d6df1fdadf4ffac1ec.json) · `bnbc:2020:p06:chapter:6:clause:6.5.4`
+- [Reinforcement normal to the ribs shall be provided in the slab as](../records/37/37e1828c3a73afb90f4d2d80eec2996807948dceff432d24e3c2b461af506c59.json) · `bnbc:2020:p06:chapter:6:clause:6.1.14.6.2`
+- [Ribbed and Hollow Slabs](../records/ce/ceb3077fa7c31cdcdb55b0ba6bfd913396ef377c7fb01f2197b8951b5b54c255.json) · `bnbc:2020:p06:chapter:6:clause:6.5.9`
+- [Slab Reinforcement](../records/59/59368b96b0d5a504efd4335160fd6c7d0e873b6d19a3dcf5eb8232995f23b88f.json) · `bnbc:2020:p06:chapter:6:clause:6.5.3`
+- [Slab thickness over permanent fillers shall be not less than 1/12th](../records/62/62586a45314c8e6c58300437950e279a39a811fa3859542a85bac70be24d55ac.json) · `bnbc:2020:p06:chapter:6:clause:6.1.14.5.2`

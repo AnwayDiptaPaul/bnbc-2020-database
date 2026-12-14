@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    219.72049,
+    553.9017,
+    392.20301,
+    563.8617
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 18,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.4:at:pdf-0193-line-0018-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.4",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.4",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 193,
+  "raw_line_sha256": "1f0ff138765e8b04090995d8b1b90d0a02f2132aba03af3fc5ba5d52395375a4",
+  "raw_page": "raw/part-03/page-0193.json",
+  "raw_page_sha256": "ac57c1071b4ba72a129a1a8cbd5fa08e4ea894ede7a94245cbba4781c5c2768c",
+  "raw_text": "Figure 3.D.4 Limit of protruding objects",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0193-l0018-f0c0449375b5.png",
+    "pdf_page": 193,
+    "pixel_bbox": [
+      492,
+      1056,
+      1342,
+      1692
+    ],
+    "pixels": [
+      850,
+      636
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "de44a83c80eb1268238d0d2206785a403ee691217becef880dc46b260a34630b",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    164.16,
+    352.2,
+    447.12,
+    563.8617
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.5.2"
+  ],
+  "text_offset": 0
+}

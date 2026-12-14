@@ -1,0 +1,42 @@
+# concrete-flexure-and-shear
+
+- [In the construction of T-beam, the flange and web shall be built](../records/b8/b8c751aa6c29b6d9269f5cce7c85e73eb81a941e0831f48ae7c42120be4b6747.json) · `bnbc:2020:p06:chapter:6:clause:6.1.13.1`
+- [Limits in spacing for shear reinforcement](../records/fe/fef27043bce7386ed0e7be2425e747dc1931293a1ba320d36e2d4bdd32fbfabf.json) · `bnbc:2020:p06:chapter:6:clause:6.4.3.4`
+- [Location of critical section for shear in accordance with Sec. 6.4 shall be](../records/d7/d75b9ae8278eea7112ba6bedc99dfff4ab93b3df3d9cfd7d436d4afea07138bb.json) · `bnbc:2020:p06:chapter:6:clause:6.8.5.2`
+- [Longitudinal torsion reinforcement shall be developed at both ends.](../records/90/90e8d4026a6dceb2ba189782151fd0f7a95a99dd748f7f9d7d26f77bb2b0f21e.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.4.3`
+- [Minimum area of flexural tension reinforcement, , shall conform to](../records/5c/5c2853e5125c46a53ebac171c12f90a832d7a25c990640fbb0598316c11adeb0.json) · `bnbc:2020:p06:chapter:6:clause:6.3.7.3`
+- [Minimum Reinforcement for Members in Flexure](../records/4f/4ffc86ef386786365927c8be3edb59c1f77c2cbba5ccb358bb2b64b7fce90e23.json) · `bnbc:2020:p06:chapter:6:clause:6.3.5`
+- [Minimum shear reinforcement](../records/19/198a92f130acf6bd62277eac826351a3bd4653636e0d637bca2db46ef8f7c0aa.json) · `bnbc:2020:p06:chapter:6:clause:6.4.3.5`
+- [Minimum shear reinforcement requirements of Sec 6.4.3.5.1 shall be](../records/00/001167a247df26f56864fd4f0576db7bf1959ec07edbaaae5d7ee2e26b436821.json) · `bnbc:2020:p06:chapter:6:clause:6.4.3.5.2`
+- [Minimum torsion reinforcement](../records/97/97c975a19cc71dfd5830bde94417cc8153222ba15a8b52eaa1e541d995429cd3.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.5`
+- [Moment resistance M contributed to each slab column strip by a](../records/c9/c99efb87cf279509f388c76932b2a09c6a84e557466d2402d03938cae4b22162.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.4.9`
+- [Net tension across shear plane shall be resisted by additional reinforcement.](../records/18/18cb374c83267d867652ecedb22759ad74f56d16845e491286bc8b70956bef46.json) · `bnbc:2020:p06:chapter:6:clause:6.4.5.7`
+- [Only the center three-fourths of the inclined portion of any longitudinal](../records/9d/9d2399b89190a468a279a455e03344e60cdca1ca21aab013ff7b45239c1394e6.json) · `bnbc:2020:p06:chapter:6:clause:6.4.3.6.7`
+- [Openings in slabs](../records/d2/d20394dcebad44423788a6f120e028d86eed0b35bf1d8dcee0713c319ffb84eb.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.6`
+- [Plastic moment strength, M ,required for each arm of the shearhead](../records/cb/cb3d9bc97f7af4a2f32a9247740c27ed897033f5dba1bbe5538bee0b7ad4aac3.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.4.6`
+- [Provisions for Brackets and Corbels](../records/ca/ca252ea3ddee55905f36dd93c7e1a2f16d773cd1936f17bf86270d0ab1de3bfb.json) · `bnbc:2020:p06:chapter:6:clause:6.4.7`
+- [Provisions for Walls](../records/d0/d02c133617d91fe79947751f988eefb32c499e23f68b6ea03401c18ada09b4c6.json) · `bnbc:2020:p06:chapter:6:clause:6.4.8`
+- [Provisions of Sections 6.4.5.5 to 6.4.5.10 shall apply for all calculations](../records/c0/c08868488892040cca97fc34c97c85b08ddc9cccb44554c65ccfb43b791880f8.json) · `bnbc:2020:p06:chapter:6:clause:6.4.5.3.1`
+- [Ratio of horizontal shear reinforcement area to gross concrete area of](../records/52/52fb7218ab0d67b6bb6373cd26071d9b508322af92ddb5ea0f68d099925749ac.json) · `bnbc:2020:p06:chapter:6:clause:6.4.8.9.2`
+- [Ratio of vertical shear reinforcement area to gross concrete area of](../records/7e/7e870c11d137e6dfdd6e68690c15809d9511cbd9e4c34a46a1a97b1346f1f202.json) · `bnbc:2020:p06:chapter:6:clause:6.4.8.9.4`
+- [Redistribution of Moments in Continuous Flexural Members](../records/fe/feaf0926bfc238594d591332f06401c9f962dcb32d1545984ec05fffc63e1125.json) · `bnbc:2020:p06:chapter:6:clause:6.1.5`
+- [Reinforced concrete members subjected to flexure shall be designed to](../records/95/95510ac5e4946d17883207bf194c13c959f1eb109b4e9e4756378f95215c1019.json) · `bnbc:2020:p06:chapter:6:clause:6.2.5.1`
+- [Reinforcement An to resist factored tensile force Nucshall be](../records/ab/abd7a2a32a57ff07315c940e645faa04afa17c13c54b41381b0f2c57df5bce4b.json) · `bnbc:2020:p06:chapter:6:clause:6.4.7.3.4`
+- [Reinforcement for shear and bending moments about axes in the plane](../records/30/30a2195288abd4b9bec704797ed1bf5e45e80536ffa329a5129043d559d893f6.json) · `bnbc:2020:p06:chapter:6:clause:6.9.4.4`
+- [Reinforcement required for torsion shall be added to that required for](../records/f5/f51992723fbc64a07e7a6aac0056d032fdc0c2b124ae725d4df1032a80277015.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.3.8`
+- [ReinforcementA](../records/61/61d410e603e45d74c5b3be5023ec737fc101be514de1fe320e9ba076c2f5ef02.json) · `bnbc:2020:p06:chapter:6:clause:6.4.7.3.3`
+- [Rules for distribution of flexural reinforcement to control flexural cracking](../records/4f/4fa3f896266e042f3c44a3ef241eba5fecf8e95316d947b33017dcfbd8f7d668.json) · `bnbc:2020:p06:chapter:6:clause:6.3.6.1`
+- [Section at face of support shall be designed to resist simultaneously , a](../records/9d/9d64dcfb3fe6dc45d619feca4748fa8163e738dcb910b94203e3da799436c870.json) · `bnbc:2020:p06:chapter:6:clause:6.4.7.3`
+- [Sections located closer than a distance d from the face of a support shall](../records/67/67abd1c0828f221ef6ce0407f386add8cdc498e123d00c27e57d465472022dd0.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.2.4`
+- [Sections located closer to wall base than a distance eâ or one-half the wall](../records/78/7843d1cf6db862958aaff68e7b8077c49cfeaa686ccddb835fbca79fbf55bcb2.json) · `bnbc:2020:p06:chapter:6:clause:6.4.8.7`
+- [Sections located less than a distance d from face of support shall be](../records/a1/a1d9e7dd48081bf783981672c3c9cc16a1019c9ce5a94d4355cab83795238e92.json) · `bnbc:2020:p06:chapter:6:clause:6.4.1.3.1`
+- [shall be computed by provisions of Sections 6.4.2.1.1 to 6.4.2.1.3, unless](../records/38/38bac7a420dd052f1afbeab07e98fd6c0ecdbac9103b5716a984527fb985c10d.json) · `bnbc:2020:p06:chapter:6:clause:6.4.2.1`
+- [Shear](../records/c2/c2135786a13308933cecea877d9765479e3ca334bc2856549adb92e861c089eb.json) · `bnbc:2020:p06:chapter:6:clause:6.5.9.3`
+- [Shear and Torsion](../records/55/557b5784ce93a7a854d0d6f5e05a739b6512d244df601fc0ecadab86db1e85a5.json) · `bnbc:2020:p06:chapter:6:clause:6.4`
+- [Shear on Supporting Beam](../records/e9/e9d3547722f3d4190411984f95d8cdf971acb1a84840d6c8542127c2837dfa63.json) · `bnbc:2020:p06:chapter:6:clause:6.5.8.4`
+- [Shear reinforcement consisting of structural steel I- or channel-shaped](../records/55/5529fa9b9eec01268658fa30540b978b3e05ae19bcf55bfd262985fbc127b506.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.4`
+- [Shear reinforcement shall be fully anchored into interconnected](../records/4b/4b3dbcbca4c01529ecaf662c718346c5f57b03832b75466e920b21631d055d52.json) · `bnbc:2020:p06:chapter:6:clause:6.12.4.2`
+- [Shear requirements of Sec 6.4.10.6 shall be satisfied.](../records/ea/eac74e52be61be68dea6758c9c9e15a1d6143147ba2f8fd53a7bebcdc0c161dd.json) · `bnbc:2020:p06:chapter:6:clause:6.5.4.2.4`
+- [Shear Strength](../records/1c/1ca9c23a9b3c20954fd669a3082eecd4c4178a456bffdc38ed1c5b7f08cc7bc2.json) · `bnbc:2020:p06:chapter:6:clause:6.4.1`
+- [Shear Strength Contribution of Reinforcement](../records/61/612d52ae91779c97df2c2ccc38f980b2dab47c6f570f7b46d1fcd5776bb9e0cd.json) · `bnbc:2020:p06:chapter:6:clause:6.4.3`
+- [Shear strength shall satisfy the requirements of Sec. 6.4.](../records/c6/c6647231fef13463e5ae25f033824f8b68da5dfe649afd34f53b5f90ba313a71.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.8.5`

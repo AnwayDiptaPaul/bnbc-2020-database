@@ -1,0 +1,123 @@
+{
+  "bbox": [
+    198.00077,
+    630.26938,
+    450.05433,
+    644.39338
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 33,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.7.6:at:pdf-0539-line-0033",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.7.6",
+  "official_reference_id": "bnbc:2020:p06:equation:6.7.6",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 539,
+  "raw_line_sha256": "1ad83d48694daba2d5ccfd092fce9406d56cb7967078eeb346c114024da79811",
+  "raw_page": "raw/part-06/page-0539.json",
+  "raw_page_sha256": "0fc78c192bcb7f7c765e078d898158898ab18ecd3d668b4ebe693de4971f490c",
+  "raw_text": "ƒM =0.025(cid:30)(cid:6)f r ≤0.40 N/mm2 (6.7.6)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        143.99682,
+        538.31338,
+        451.91078,
+        548.87338
+      ],
+      "line": 28,
+      "text": "(ii) When shear reinforcement is designed to take entire shear force"
+    },
+    {
+      "bbox": [
+        197.99749,
+        554.18938,
+        450.05513,
+        568.31338
+      ],
+      "line": 29,
+      "text": "ƒM =0.25(cid:30)(cid:6)f r ≤0.75 N/mm2 (6.7.5)"
+    },
+    {
+      "bbox": [
+        125.99789,
+        576.35338,
+        283.02304,
+        586.91338
+      ],
+      "line": 30,
+      "text": "(f) Shear Stress for Shear Walls, ƒM"
+    },
+    {
+      "bbox": [
+        143.99829,
+        595.31338,
+        263.4353,
+        605.87338
+      ],
+      "line": 31,
+      "text": "(i) Unreinforced masonry"
+    },
+    {
+      "bbox": [
+        162.0003,
+        614.26762,
+        228.632,
+        625.30762
+      ],
+      "line": 32,
+      "text": "For clay units:"
+    },
+    {
+      "bbox": [
+        198.00077,
+        630.26938,
+        450.05433,
+        644.39338
+      ],
+      "line": 33,
+      "text": "ƒM =0.025(cid:30)(cid:6)f r ≤0.40 N/mm2 (6.7.6)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0539-l0033-a16b308fd58f.png",
+    "pdf_page": 539,
+    "pixel_bbox": [
+      367,
+      1818,
+      1506,
+      1946
+    ],
+    "pixels": [
+      1139,
+      128
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "e9a306671c38e8cafdb3e86c2f35a46fd4eb026f99b9f778e9b174368557fd7e",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    606.26938,
+    501.84,
+    648.39338
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.3.5"
+  ],
+  "transcription_status": "not_transcribed"
+}

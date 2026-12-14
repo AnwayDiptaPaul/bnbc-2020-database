@@ -1,0 +1,1 @@
+- [Area of shear reinforcement shall not be less than 0.0015 , and s shall](../../../records/9c/9ce9e43ad9ace08fdf709903b352ff292b5d3d0d07a6dc2bd6aea202a00b3d76.json) · PDF 1253

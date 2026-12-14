@@ -1,0 +1,1186 @@
+{
+  "clean_text": "4556 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n(d) SDB is used to represent Sub- Distribution Board. This board is located in the\nsame floor of a building and connected to the DB. Usually more than one SDB\nare needed. The BDBs get feed from SDB.\n(e) BDB stands for Branch-Distribution Board located in the same floor of a\nbuilding and connected to the SDB. Usually more than one BDB are needed.\n(f) EDB, EFDF, ESDB, EBDB Sections of DB, FDB, SDB, BDB receiving feed\nfrom the Emergency Bus-bar which in turn is getting feed from standby\ngenerator through changeover switch. These may be separate DBs placed by the\ncorresponding normal supply DBs.\nEach of these distribution boards must have busbars for Line, neutral and\nearthing for a single phase box. A 3-phase distribution board must have busbars\nfor Line 1, Line 2, and Line 3, neutral and earthing.\nThese boxes shall be made with sheet steel of not less than 18 SWG thicknesses\nand must be appropriately paint finished to match the wall paint.\n1.3.4.3 Circuit wiring\n(a) Separate branch circuits for separate control\nSeparate branch circuits shall be provided for different parts of a building area which\nneed to be separately controlled. A branch circuit should be independently working and\nshould not be affected due to the failure of another branch circuit.\nThe number of final circuits (also termed as sub-circuits or circuits) required and the\npoints supplied by any final circuits shall comply with\n(i) the requirement of over-current protection,\n(ii) the requirement for isolation and switching, and\n(iii) the selection of cables and conductors.\nAll final circuits shall be wired using loop wiring system; no joint box shall be used.\nSufficient number of 18 SWG sheet steel made (painted with two coats of grey synthetic\nenamel paint) pull boxes, with ebonite/perspex sheet cover plate, must be given on the\nwalls near the ceiling. If brick walls are not available, pull boxes must be given in the\nceilings.\n(b) For domestic and office buildings\n5A Light/Fan Circuits must be used for all Domestic and Residential buildings. 5A\nLight/Fan Circuits are also to be used for Office and commercial Buildings. The\ncorresponding circuit wire in the BDB/ SDB/ DB then shall be not less than 1.5 mm2.\nBNBC 2020 Part VIII Chapter 1",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25666,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25666,
+            83.8923
+          ],
+          "font": "AWUHVB+SutonnyMJ",
+          "size": 12.0,
+          "text": "4556evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "AWUHVB+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "4556 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        143.99964,
+        99.1014,
+        486.02975,
+        109.0614
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99964,
+            99.1014,
+            486.02975,
+            109.0614
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "(d)SDBisusedtorepresentSub-DistributionBoard.Thisboardislocatedinthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "(d) SDB is used to represent Sub- Distribution Board. This board is located in the"
+    },
+    {
+      "bbox": [
+        162.00037,
+        113.1414,
+        485.94568,
+        123.1017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00037,
+            113.1414,
+            485.94568,
+            123.1017
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "samefloorofabuildingandconnectedtotheDB.UsuallymorethanoneSDB"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "same floor of a building and connected to the DB. Usually more than one SDB"
+    },
+    {
+      "bbox": [
+        162.00063,
+        127.0617,
+        333.33422,
+        137.0217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00063,
+            127.0617,
+            333.33422,
+            137.0217
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "areneeded.TheBDBsgetfeedfromSDB."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "are needed. The BDBs get feed from SDB."
+    },
+    {
+      "bbox": [
+        143.9999,
+        147.1017,
+        486.01188,
+        157.0617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            147.1017,
+            486.01188,
+            157.0617
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "(e)BDBstandsforBranch-DistributionBoardlocatedinthesamefloorofa"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "(e) BDB stands for Branch-Distribution Board located in the same floor of a"
+    },
+    {
+      "bbox": [
+        161.99564,
+        161.1417,
+        469.31946,
+        171.1017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99564,
+            161.1417,
+            469.31946,
+            171.1017
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "buildingandconnectedtotheSDB.UsuallymorethanoneBDBareneeded."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "building and connected to the SDB. Usually more than one BDB are needed."
+    },
+    {
+      "bbox": [
+        143.9999,
+        181.0617,
+        485.95389,
+        191.0217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            181.0617,
+            485.95389,
+            191.0217
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "(f)EDB,EFDF,ESDB,EBDBSectionsofDB,FDB,SDB,BDBreceivingfeed"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "(f) EDB, EFDF, ESDB, EBDB Sections of DB, FDB, SDB, BDB receiving feed"
+    },
+    {
+      "bbox": [
+        162.00063,
+        195.1017,
+        486.07876,
+        205.0617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00063,
+            195.1017,
+            486.07876,
+            205.0617
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "fromtheEmergencyBus-barwhichinturnisgettingfeedfromstandby"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "from the Emergency Bus-bar which in turn is getting feed from standby"
+    },
+    {
+      "bbox": [
+        162.00063,
+        209.1417,
+        485.88849,
+        219.1017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00063,
+            209.1417,
+            485.88849,
+            219.1017
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "generatorthroughchangeoverswitch.ThesemaybeseparateDBsplacedbythe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "generator through changeover switch. These may be separate DBs placed by the"
+    },
+    {
+      "bbox": [
+        162.00063,
+        223.0617,
+        302.01674,
+        233.0217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00063,
+            223.0617,
+            302.01674,
+            233.0217
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "correspondingnormalsupplyDBs."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "corresponding normal supply DBs."
+    },
+    {
+      "bbox": [
+        162.00063,
+        243.1017,
+        485.85271,
+        253.0617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00063,
+            243.1017,
+            485.85271,
+            253.0617
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "EachofthesedistributionboardsmusthavebusbarsforLine,neutraland"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "Each of these distribution boards must have busbars for Line, neutral and"
+    },
+    {
+      "bbox": [
+        162.00063,
+        257.1417,
+        486.06582,
+        267.1017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00063,
+            257.1417,
+            486.06582,
+            267.1017
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "earthingforasinglephasebox.A3-phasedistributionboardmusthavebusbars"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "earthing for a single phase box. A 3-phase distribution board must have busbars"
+    },
+    {
+      "bbox": [
+        162.00063,
+        271.0617,
+        367.90265,
+        281.0217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00063,
+            271.0617,
+            367.90265,
+            281.0217
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "forLine1,Line2,andLine3,neutralandearthing."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 43,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "for Line 1, Line 2, and Line 3, neutral and earthing."
+    },
+    {
+      "bbox": [
+        162.00063,
+        291.1017,
+        486.06242,
+        301.0617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00063,
+            291.1017,
+            486.06242,
+            301.0617
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "Theseboxesshallbemadewithsheetsteelofnotlessthan18SWGthicknesses"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "These boxes shall be made with sheet steel of not less than 18 SWG thicknesses"
+    },
+    {
+      "bbox": [
+        162.00063,
+        305.1417,
+        420.0165,
+        315.1017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00063,
+            305.1417,
+            420.0165,
+            315.1017
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "andmustbeappropriatelypaintfinishedtomatchthewallpaint."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 55,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "and must be appropriately paint finished to match the wall paint."
+    },
+    {
+      "bbox": [
+        126.00016,
+        324.5907,
+        218.35031,
+        335.1507
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00016,
+            324.5907,
+            155.01512,
+            335.1507
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 10.56,
+          "text": "1.3.4.3"
+        },
+        {
+          "bbox": [
+            162.00063,
+            325.0617,
+            218.35031,
+            335.0217
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "Circuitwiring"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 7,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "1.3.4.3 Circuit wiring"
+    },
+    {
+      "bbox": [
+        125.9999,
+        344.23988,
+        332.5491,
+        355.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            344.23988,
+            138.29925,
+            354.79988
+          ],
+          "font": "PCMBOR+Calibri",
+          "size": 10.56,
+          "text": "(a)"
+        },
+        {
+          "bbox": [
+            143.9999,
+            345.1016,
+            332.5491,
+            355.0616
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "Separatebranchcircuitsforseparatecontrol"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 40,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 3,
+          "font": "PCMBOR+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "(a) Separate branch circuits for separate control"
+    },
+    {
+      "bbox": [
+        125.9999,
+        365.1416,
+        485.98799,
+        375.1016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            365.1416,
+            485.98799,
+            375.1016
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "Separatebranchcircuitsshallbeprovidedfordifferentpartsofabuildingareawhich"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "Separate branch circuits shall be provided for different parts of a building area which"
+    },
+    {
+      "bbox": [
+        125.9999,
+        379.0616,
+        485.98382,
+        389.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            379.0616,
+            485.98382,
+            389.0216
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "needtobeseparatelycontrolled.Abranchcircuitshouldbeindependentlyworkingand"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "need to be separately controlled. A branch circuit should be independently working and"
+    },
+    {
+      "bbox": [
+        125.9999,
+        393.1016,
+        388.68472,
+        403.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            393.1016,
+            388.68472,
+            403.0616
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "shouldnotbeaffectedduetothefailureofanotherbranchcircuit."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "should not be affected due to the failure of another branch circuit."
+    },
+    {
+      "bbox": [
+        125.9999,
+        413.1416,
+        486.02692,
+        423.1016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            413.1416,
+            486.02692,
+            423.1016
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "Thenumberoffinalcircuits(alsotermedassub-circuitsorcircuits)requiredandthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "The number of final circuits (also termed as sub-circuits or circuits) required and the"
+    },
+    {
+      "bbox": [
+        125.99591,
+        427.0616,
+        343.17242,
+        437.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99591,
+            427.0616,
+            343.17242,
+            437.0216
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "pointssuppliedbyanyfinalcircuitsshallcomplywith"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 47,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "points supplied by any final circuits shall comply with"
+    },
+    {
+      "bbox": [
+        144.00163,
+        447.1016,
+        333.23689,
+        457.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00163,
+            447.1016,
+            333.23689,
+            457.0616
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "(i)therequirementofover-currentprotection,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 42,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "(i) the requirement of over-current protection,"
+    },
+    {
+      "bbox": [
+        144.00063,
+        467.1416,
+        353.84882,
+        477.1016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00063,
+            467.1416,
+            353.84882,
+            477.1016
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "(ii)therequirementforisolationandswitching,and"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 46,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "(ii) the requirement for isolation and switching, and"
+    },
+    {
+      "bbox": [
+        144.00063,
+        487.0616,
+        316.4294,
+        497.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00063,
+            487.0616,
+            316.4294,
+            497.0216
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "(iii)theselectionofcablesandconductors."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 39,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "(iii) the selection of cables and conductors."
+    },
+    {
+      "bbox": [
+        125.9999,
+        507.1016,
+        463.83715,
+        517.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            507.1016,
+            463.83715,
+            517.0616
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "Allfinalcircuitsshallbewiredusingloopwiringsystem;nojointboxshallbeused."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "All final circuits shall be wired using loop wiring system; no joint box shall be used."
+    },
+    {
+      "bbox": [
+        125.9999,
+        527.1416,
+        485.89981,
+        537.1016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            527.1416,
+            485.89981,
+            537.1016
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "Sufficientnumberof18SWGsheetsteelmade(paintedwithtwocoatsofgreysynthetic"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "Sufficient number of 18 SWG sheet steel made (painted with two coats of grey synthetic"
+    },
+    {
+      "bbox": [
+        125.9999,
+        541.0616,
+        486.02026,
+        551.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            541.0616,
+            486.02026,
+            551.0216
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "enamelpaint)pullboxes,withebonite/perspexsheetcoverplate,mustbegivenonthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "enamel paint) pull boxes, with ebonite/perspex sheet cover plate, must be given on the"
+    },
+    {
+      "bbox": [
+        125.9999,
+        555.1016,
+        486.03066,
+        565.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            555.1016,
+            486.03066,
+            565.0616
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "wallsneartheceiling.Ifbrickwallsarenotavailable,pullboxesmustbegiveninthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "walls near the ceiling. If brick walls are not available, pull boxes must be given in the"
+    },
+    {
+      "bbox": [
+        125.9999,
+        569.1416,
+        159.45668,
+        579.1016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            569.1416,
+            159.45668,
+            579.1016
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "ceilings."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "ceilings."
+    },
+    {
+      "bbox": [
+        125.9999,
+        588.19978,
+        288.23976,
+        599.0215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            588.19978,
+            138.77926,
+            598.75978
+          ],
+          "font": "PCMBOR+Calibri",
+          "size": 10.56,
+          "text": "(b)"
+        },
+        {
+          "bbox": [
+            143.9999,
+            589.0615,
+            288.23976,
+            599.0215
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "Fordomesticandofficebuildings"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 3,
+          "font": "PCMBOR+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "(b) For domestic and office buildings"
+    },
+    {
+      "bbox": [
+        125.9999,
+        609.1015,
+        486.16763,
+        619.0615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            609.1015,
+            486.16763,
+            619.0615
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "5ALight/FanCircuitsmustbeusedforallDomesticandResidentialbuildings.5A"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "5A Light/Fan Circuits must be used for all Domestic and Residential buildings. 5A"
+    },
+    {
+      "bbox": [
+        125.9999,
+        623.1415,
+        486.0258,
+        633.1015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            623.1415,
+            486.0258,
+            633.1015
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "Light/FanCircuitsarealsotobeusedforOfficeandcommercialBuildings.The"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "Light/Fan Circuits are also to be used for Office and commercial Buildings. The"
+    },
+    {
+      "bbox": [
+        125.9999,
+        636.3133,
+        467.72539,
+        647.0215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            637.0615,
+            462.1098,
+            647.0215
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "correspondingcircuitwireintheBDB/SDB/DBthenshallbenotlessthan1.5mm"
+        },
+        {
+          "bbox": [
+            462.00028,
+            636.3133,
+            465.23413,
+            642.7933
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 6.48,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            465.24012,
+            637.0615,
+            467.72539,
+            647.0215
+          ],
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96,
+          "text": "."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 6.48
+        },
+        {
+          "characters": 67,
+          "font": "LVIKTS+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "corresponding circuit wire in the BDB/ SDB/ DB then shall be not less than 1.5 mm2."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIIIChapter1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 35,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VIII Chapter 1"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 8,
+  "pdf_page": 52,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "4556 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021  (d) SDB is used to represent Sub- Distribution Board. This board is located in the same floor of a building and connected to the DB. Usually more than one SDB are needed. The BDBs get feed from SDB. (e) BDB stands for Branch-Distribution Board located in the same floor of a building and connected to the SDB. Usually more than one BDB are needed. (f) EDB, EFDF, ESDB, EBDB Sections of DB, FDB, SDB, BDB receiving feed from the Emergency Bus-bar which in turn is getting feed from standby generator through changeover switch. These may be separate DBs placed by the corresponding normal supply DBs. Each of these distribution boards must have busbars for Line, neutral and earthing for a single phase box. A 3-phase distribution board must have busbars for Line 1, Line 2, and Line 3, neutral and earthing.  These boxes shall be made with sheet steel of not less than 18 SWG thicknesses and must be appropriately paint finished to match the wall paint. 1.3.4.3 Circuit wiring (a) Separate branch circuits for separate control  Separate branch circuits shall be provided for different parts of a building area which need to be separately controlled. A branch circuit should be independently working and should not be affected due to the failure of another branch circuit.  The number of final circuits (also termed as sub-circuits or circuits) required and the points supplied by any final circuits shall comply with (i) the requirement of over-current protection, (ii) the requirement for isolation and switching, and (iii) the selection of cables and conductors. All final circuits shall be wired using loop wiring system; no joint box shall be used.  Sufficient number of 18 SWG sheet steel made (painted with two coats of grey synthetic enamel paint) pull boxes, with ebonite/perspex sheet cover plate, must be given on the walls near the ceiling. If brick walls are not available, pull boxes must be given in the ceilings. (b) For domestic and office buildings  5A Light/Fan Circuits must be used for all Domestic and Residential buildings. 5A Light/Fan Circuits are also to be used for Office and commercial Buildings. The corresponding circuit wire in the BDB/ SDB/ DB then shall be not less than 1.5 mm2.   BNBC 2020Part VIIIChapter 1",
+  "raw_text": "4556 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n(d) SDB is used to represent Sub- Distribution Board. This board is located in the\nsame floor of a building and connected to the DB. Usually more than one SDB\nare needed. The BDBs get feed from SDB.\n(e) BDB stands for Branch-Distribution Board located in the same floor of a\nbuilding and connected to the SDB. Usually more than one BDB are needed.\n(f) EDB, EFDF, ESDB, EBDB Sections of DB, FDB, SDB, BDB receiving feed\nfrom the Emergency Bus-bar which in turn is getting feed from standby\ngenerator through changeover switch. These may be separate DBs placed by the\ncorresponding normal supply DBs.\nEach of these distribution boards must have busbars for Line, neutral and\nearthing for a single phase box. A 3-phase distribution board must have busbars\nfor Line 1, Line 2, and Line 3, neutral and earthing.\nThese boxes shall be made with sheet steel of not less than 18 SWG thicknesses\nand must be appropriately paint finished to match the wall paint.\n1.3.4.3 Circuit wiring\n(a) Separate branch circuits for separate control\nSeparate branch circuits shall be provided for different parts of a building area which\nneed to be separately controlled. A branch circuit should be independently working and\nshould not be affected due to the failure of another branch circuit.\nThe number of final circuits (also termed as sub-circuits or circuits) required and the\npoints supplied by any final circuits shall comply with\n(i) the requirement of over-current protection,\n(ii) the requirement for isolation and switching, and\n(iii) the selection of cables and conductors.\nAll final circuits shall be wired using loop wiring system; no joint box shall be used.\nSufficient number of 18 SWG sheet steel made (painted with two coats of grey synthetic\nenamel paint) pull boxes, with ebonite/perspex sheet cover plate, must be given on the\nwalls near the ceiling. If brick walls are not available, pull boxes must be given in the\nceilings.\n(b) For domestic and office buildings\n5A Light/Fan Circuits must be used for all Domestic and Residential buildings. 5A\nLight/Fan Circuits are also to be used for Office and commercial Buildings. The\ncorresponding circuit wire in the BDB/ SDB/ DB then shall be not less than 1.5 mm2.\nBNBC 2020 Part VIII Chapter 1",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p08",
+  "source_pdf": "Sources/BNBC_2020_Part-VIII.pdf",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "width": 612.0
+}

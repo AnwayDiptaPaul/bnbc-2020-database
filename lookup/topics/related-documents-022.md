@@ -1,0 +1,42 @@
+# related-documents
+
+- [DAP Appendix 6.1 water-retention schedule · DCSR-003](../records/47/475dedd4b75152d1a7efb18dd389368acf68215ff5b30a157063404795491f26.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-003`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-004](../records/2e/2ed3f4c111c1b44fcb37bff11cd4ac341fb409afe6c0e25d2fe9c460ce9152f3.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-004`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-005](../records/2a/2aec20ab9b642e720f09b4a1aed196a78327299565bb9373194d0b01911f422a.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-005`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-006](../records/94/94370becfd7692f76396792fb1b3f62ede2e61aad347d923cf210a30e4059bfc.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-006`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-007](../records/d8/d88093df1e8eabaa73adbe7e3122b5dcab8301b9ac1cf7beb3782f16ce719dde.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-007`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-008](../records/a0/a0e459a9933dc379feaf2e4fa2a8ff786c8824db9c6fcc187e6812b0f0525915.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-008`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-009](../records/c9/c9e4c4938a4cc91a46efa7714ecb905c56a606aafbfd3ddb4d52e2dc5cff4f34.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-009`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-010](../records/e8/e8ce4faf2d91f9215b9d30fd8f8cf20ff1fb792fbfbb01d122e15e828cd74993.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-010`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-011](../records/8f/8fe61e597e76cd791f781e7c7e99df24ec971838546f70ef81f4fdc53aef0d76.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-011`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-012](../records/fb/fb61e5a9e23f0af08ec9bfd04c43728a970e365a134008aa5db2f546235ccfef.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-012`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-013](../records/68/6875e79697ef632c6f52f409abc5d6113f0b600ba4491ebcd43efc485763b951.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-013`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-014](../records/b3/b3f44fa0f4667be265e56a05e98d379c63464cefbe6bade4c65c614b77e87150.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-014`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-015](../records/0f/0f54106365652f8cbf3a651c1e8666fe0443668a2dd4038592b0a5d3e80b0110.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-015`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-016](../records/27/27a2225ae9ff52d373fcf721376af0b195fe6bb7d1009bd2050c75c0c5d54cfe.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-016`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-017](../records/1a/1acdc556b80385364977c5083d8a9767b7685febc723265654b36b14c82dd92d.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-017`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-018](../records/ef/ef81d9025c34f06b01b61b88c1604f001f391831f2fbe0c686d3f4c417e884da.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-018`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-019](../records/58/58ac9f42c8bdb07d09cb144119c13489527231d682fcd597b2b48c865dc7bc91.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-019`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-020](../records/8d/8d19b5a28becc721f47722176b9984a9b198f9eb22ebcb957bce64810eb9bc36.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-020`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-021](../records/1e/1e29adaeb0befc48c877f1b330f7554633389acf8987a49a070548133f10112e.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-021`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-022](../records/39/39676b5030192025f629a0ff7f736698dc4e48c7f2067c44cfb378d79ea0bd17.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-022`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-023](../records/a4/a498e672e63868a4dd1ce7af748858d47daa4edfd538286bd245eed2c55cf46a.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-023`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-024](../records/bf/bf7bbcb4d3af24284bf45f6a32442560052c2d3c7a984c4b6ba3cadd7a7348b2.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-024`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-025](../records/e7/e7e8aaa17acbf0f33386ec87d32c42e2a5833f2d4d2145dc5b4bd48e30beaa53.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-025`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-026](../records/80/80f49f68081043ebcbae1d593e0cf21ccfed5ec552f8bdeadf8e312ed93ce795.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-026`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-Restricted Area](../records/b4/b4e82213526305879a1a1e03581d15dfef5a4b2ba791e1b9aefa7265409e7f65.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-restricted-area`
+- [DAP Appendix 6.1 water-retention schedule · ESR-001](../records/ad/ad37f527738c1f69115e8c2cfe7aff556fca2f02520dc47dccb59cbdd4c16323.json) · `dap:2022-2035:v1:appendix:6.1:retention:esr-001`
+- [DAP Appendix 6.1 water-retention schedule · ESR-002](../records/b7/b72e4bacfadfd469a0bc810dbf28d0c80ff34978bfa6844cfd36512755ef220e.json) · `dap:2022-2035:v1:appendix:6.1:retention:esr-002`
+- [DAP Appendix 6.1 water-retention schedule · ESR-003](../records/8e/8eb7cb2b6837c111eac6f6dec33aaca5c8c2a9764c192f3211a4d59a95825c8d.json) · `dap:2022-2035:v1:appendix:6.1:retention:esr-003`
+- [DAP Appendix 6.1 water-retention schedule · ESR-004](../records/e0/e0d24f78ba8c1328d8d84d26ba48242310fbf03707f73793eac22529b11b65bf.json) · `dap:2022-2035:v1:appendix:6.1:retention:esr-004`
+- [DAP Appendix 6.1 water-retention schedule · ESR-005](../records/15/15f297bc16ec7b6d8ac7eaa38f68e8cefce23b7f3c95a4b1ee1296968fb2fb3f.json) · `dap:2022-2035:v1:appendix:6.1:retention:esr-005`
+- [DAP Appendix 6.1 water-retention schedule · ESR-006](../records/a2/a2e0524e5bab81af2c6698c75e98ac961151e4bb33f90681bfff04aa0df53fb4.json) · `dap:2022-2035:v1:appendix:6.1:retention:esr-006`
+- [DAP Appendix 6.1 water-retention schedule · ESR-007](../records/5d/5dadefc679b0791d36d1355bf30d230e1db63956c0673bc055af091b2a38b5da.json) · `dap:2022-2035:v1:appendix:6.1:retention:esr-007`
+- [DAP Appendix 6.1 water-retention schedule · ESR-008](../records/40/40cd0616372d060b3af8c089736bb1257b7a15cf227d7a738a9370263bcaba02.json) · `dap:2022-2035:v1:appendix:6.1:retention:esr-008`
+- [DAP Appendix 6.1 water-retention schedule · ESR-009](../records/25/25c47110a58db75f9a0bd677a896c68fea1d06d2251758faf4217514ee91c5b6.json) · `dap:2022-2035:v1:appendix:6.1:retention:esr-009`
+- [DAP Appendix 6.1 water-retention schedule · NSR-001](../records/a3/a3769e1c1e91d8184480f1e97a75e62f7d5e6e35adf4601e045aa0263c360b45.json) · `dap:2022-2035:v1:appendix:6.1:retention:nsr-001`
+- [DAP Appendix 6.1 water-retention schedule · NSR-002](../records/2f/2f24465646f1a1341b3adc1666124e87776621a2539143352c58fe236b970fcd.json) · `dap:2022-2035:v1:appendix:6.1:retention:nsr-002`
+- [DAP Appendix 6.1 water-retention schedule · NSR-003](../records/f0/f0b1d6d7bf8eef0c5aa87c54b7111927cf61488e1dd4f63a6222ff895c2b3f22.json) · `dap:2022-2035:v1:appendix:6.1:retention:nsr-003`
+- [DAP Appendix 6.1 water-retention schedule · NSR-004](../records/85/85e733f454e4b0aa9064b27dc9e13cd18a533f220d4224c536c396065057520f.json) · `dap:2022-2035:v1:appendix:6.1:retention:nsr-004`
+- [DAP Appendix 6.1 water-retention schedule · NSR-005](../records/f3/f33caf8fdd12e5747a9c2d9c101ac714f4e7635a9cd7d6ad8a867089dd1117a4.json) · `dap:2022-2035:v1:appendix:6.1:retention:nsr-005`
+- [DAP Appendix 6.1 water-retention schedule · NSR-006](../records/71/712056eb405cf4fdcf27ebe8bb0394aefee94185842c99a64728b7be4966abc1.json) · `dap:2022-2035:v1:appendix:6.1:retention:nsr-006`

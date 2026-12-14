@@ -1,0 +1,42 @@
+# concrete-materials
+
+- [Construction Joints](../records/f2/f2780e7a9d3e56094687426e2edc3b9c77b2486dcc3628147569ceec954b9862.json) · `bnbc:2020:p06:chapter:5:clause:5.16.4`
+- [Construction joints in floors shall be located within the middle third of](../records/4e/4e111028b953ec4c24ff7e6e9da55ea32b4d5213dcdc38d791a36f926adc11ef.json) · `bnbc:2020:p06:chapter:5:clause:5.16.4.4`
+- [Construction joints shall be so made and located as not to impair the](../records/e4/e41a19cd6a0a971e4a4e7cc58c4588e87579dcff48479c6482aa298778e6ab79.json) · `bnbc:2020:p06:chapter:5:clause:5.16.4.3`
+- [Conveying](../records/bd/bddf1d9921ada8b834071107baccdfc87bdf6cf0b2d779c2e4d8223533222b79.json) · `bnbc:2020:p06:chapter:5:clause:5.9`
+- [Conveying equipment shall be capable of providing a supply of concrete to](../records/85/85b55aa7833537e67d83be1615fe5926f4eff39125096814dc0b5fac68e82bc3.json) · `bnbc:2020:p06:chapter:5:clause:5.9.2`
+- [Corrosion of Reinforcement](../records/5d/5d02bb8c800c7a79660830bb81c2b006cd1b78064f05f8b91e52f300d6e32b72.json) · `bnbc:2020:p06:chapter:5:clause:5.5.3`
+- [Creep](../records/53/5373a01d1d48f05d21b03bf9a789e6a252eedd7be98551d3dc80ebf704f41546.json) · `bnbc:2020:p06:chapter:5:clause:5.13.3`
+- [Curing](../records/be/be178a213ed92167a707d9bc884bba14cc6793fa7442805f99eb6049b99d9efa.json) · `bnbc:2020:p06:chapter:5:clause:5.11`
+- [Curing](../records/2e/2e7365fad694e1721b71572f571bf6533637d90ff1561a236b996665865a19c9.json) · `bnbc:2020:p06:chapter:5:clause:5.17.9`
+- [Curing by high pressure steam, steam at atmospheric pressure, heat and](../records/6f/6fc5f43da1cfbf9d049864243bfbedad9e332f7ac59017b55144d61ded5147a8.json) · `bnbc:2020:p06:chapter:5:clause:5.11.3.1`
+- [Curing process shall be such as to produce concrete with a durability at](../records/be/be580d9bbf6f4476c727920f927876cee99d3957086c4e8e051e35b4b36ab35f.json) · `bnbc:2020:p06:chapter:5:clause:5.11.3.3`
+- [Cylinders for strength tests shall be moulded and laboratory cured in](../records/dd/dd209e456b1fa1f27d203462db8c97d76415e2b901705ffe9c1a6c1a8f6c47c5.json) · `bnbc:2020:p06:chapter:5:clause:5.12.3.2`
+- [Damage](../records/85/85acba5ebf82c6819f12da4232d5122fe6e786bbffce26e6418e751dc57ddccb.json) · `bnbc:2020:p06:chapter:5:clause:5.17.8`
+- [Deformed Reinforcement](../records/c7/c7684bba7e541df382e02e9ad22527d7996ac5f816299ee3db69aac9b0073fb2.json) · `bnbc:2020:p06:chapter:5:clause:5.3.2`
+- [Deformed reinforcing bars shall conform to one of the following](../records/a4/a464d0f7572d3a861492aea7cef516d22c31f54ac610470c2474fd97f8975fbb.json) · `bnbc:2020:p06:chapter:5:clause:5.3.2.1`
+- [Deformed reinforcing bars with a specified yield strength exceeding 420](../records/23/2361b60f7f9b5071841da6a05c3ebb554e92bcd463188f09bf402356864444e1.json) · `bnbc:2020:p06:chapter:5:clause:5.3.2.2`
+- [Depositing](../records/ff/ffe854d8502039e7cd26a5360e6a47e364a9acf05c60f5af4a91fddd66d9b301.json) · `bnbc:2020:p06:chapter:5:clause:5.10`
+- [Design of Formwork](../records/4d/4d6f112a1d4778a7fb8d0ba4bad51bd912db9728917b36520ebdebb01a5e534d.json) · `bnbc:2020:p06:chapter:5:clause:5.16.1`
+- [Design of formwork shall include consideration of the following factors:](../records/d9/d943b5334fa880fd8d6fad5d3c9f5f94499ec555275cd7f9d2d41dd913dca541.json) · `bnbc:2020:p06:chapter:5:clause:5.16.1.5`
+- [Documentation of average strength](../records/db/db018cba3b8940df0e25341f5b2ee505993b1b9878965fb6e94cb707bb536f9c.json) · `bnbc:2020:p06:chapter:5:clause:5.6.2.3`
+- [Durability Of Concrete](../records/2f/2f0220536db3506de0889f67f95369e18e10a5b03cb5ad56ca728f182069ca18.json) · `bnbc:2020:p06:chapter:5:clause:5.5`
+- [During hot weather, proper attention shall be given to ingredients,](../records/17/17a935aea0c447a103d82c99ac538160ff21695a5626c6a20320152353981f5e.json) · `bnbc:2020:p06:chapter:5:clause:5.14.2`
+- [During rainy weather, proper protection shall be given to ingredients,](../records/4b/4bf07174dcdb648f07321de76c565ffbe87042058ff9862fb2e95bfc1c43284a.json) · `bnbc:2020:p06:chapter:5:clause:5.14.3`
+- [Equipment](../records/bc/bcb7bac09230a34082772cfc270c340cec2419314a7348b8bc39ab163f1caf82.json) · `bnbc:2020:p06:chapter:5:clause:5.17.12`
+- [Evaluation and Acceptance of Concrete](../records/e6/e6b83a9dc86a37e1937c840eacff96481f243a4e45570dcf9fe45f414d1c4e99.json) · `bnbc:2020:p06:chapter:5:clause:5.12`
+- [Except when drawings for conduits and pipes are approved by the](../records/b6/b612a2fa5e779d09f5dbd13cba23824cd25e345f974c1e8f4568dfba70a9a852.json) · `bnbc:2020:p06:chapter:5:clause:5.16.3.5`
+- [Field cured cylinders shall be cured under field conditions in accordance](../records/58/58cc698ed5551f03fee86bdcb3d3502a478f1037310468e39c6739bf18010375.json) · `bnbc:2020:p06:chapter:5:clause:5.12.4.2`
+- [Field Cured Specimens](../records/bf/bf85ef75c2770a614576a207b6add5263bf4acc16e899ee330d57c87959be2e2.json) · `bnbc:2020:p06:chapter:5:clause:5.12.4`
+- [Field cured test cylinders shall be moulded at the same time and from](../records/ad/ad4f749d3c88607a99a574c8f7585cdf0fc77feaaf03c4ca5bc0558ead7d0ac7.json) · `bnbc:2020:p06:chapter:5:clause:5.12.4.3`
+- [Fly ash or other pozzolans used as admixtures shall conform to "Standard](../records/36/3622082cdddc14b89718c0409373eb24e51b4c56981188374b10a9994312ba3a.json) · `bnbc:2020:p06:chapter:5:clause:5.2.4.6`
+- [For concrete intended to have low permeability when exposed to water, the](../records/74/74c24675b380b74d1b04891fb835dac3612d0372da8d48fa0fe2c578db8631ea.json) · `bnbc:2020:p06:chapter:5:clause:5.5.1.1`
+- [For concrete wherein aluminium members will be embedded, mixing](../records/30/305d1a4e5f54e2180e14205315f03eebb4b50483aa04bc67b6e026bf85d4e447.json) · `bnbc:2020:p06:chapter:5:clause:5.2.3.2`
+- [For corrosion protection of reinforced concrete exposed to brackish water,](../records/a2/a2895c554627be22cb823d3625c5613e0cbd9c1e063ff50c5b24c0ab00c47fa7.json) · `bnbc:2020:p06:chapter:5:clause:5.5.1.2`
+- [For corrosion protection, maximum water soluble chloride ion](../records/16/1631b131cc5b7c900fe3870549cfda56861fc6bd60ca7d40cf59834071b3de99.json) · `bnbc:2020:p06:chapter:5:clause:5.5.3.1`
+- [Forms and their supports shall be designed so as not to damage](../records/3d/3dd02781a1a265f72ede1649b1c5006d54b560f3cd368ba0d13c04d058709189.json) · `bnbc:2020:p06:chapter:5:clause:5.16.1.4`
+- [Forms for prestressed concrete members shall be designed and](../records/a1/a14491d6e62d6a464520fcc543c53c08af705263ff6831efe7e88007187dfe67.json) · `bnbc:2020:p06:chapter:5:clause:5.16.1.6`
+- [Forms shall be properly braced or tied together to maintain position and](../records/27/27605f2f9e774784795ab750b5722c28c69329bbeaa9d78eaa446bf6db84992a.json) · `bnbc:2020:p06:chapter:5:clause:5.16.1.3`
+- [Forms shall be removed in such a manner as not to impair safety and](../records/27/27fe2560be7a54344d0428ea5881bf5dac577682e6db1b6e094b072c18035c0e.json) · `bnbc:2020:p06:chapter:5:clause:5.16.2.4`
+- [Forms shall be substantial and sufficiently tight to prevent leakage of](../records/a7/a7a860f9562d876cd2d5db403b84bbd0adfcae465648518e568707d30e74367c.json) · `bnbc:2020:p06:chapter:5:clause:5.16.1.2`
+- [Forms shall result in a final structure that conforms to shapes, lines, and](../records/3e/3ece334f41d97220d3a0d6cc08fb62636a74d5ff39fecae21c8b6716c6bb8d39.json) · `bnbc:2020:p06:chapter:5:clause:5.16.1.1`

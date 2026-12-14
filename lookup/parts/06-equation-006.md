@@ -1,0 +1,36 @@
+- [6.6.18 · Magnified factored moment for a nonsway concrete compression member](../records/b2/b20697dd23e3ae4f03b99e6e1c3effbe4071bc0cd73e57a47d59c89f878d8ff7.json) · PDF 446
+- [6.6.19 · Moment magnifier for a nonsway concrete compression member](../records/f8/f89cce827c2e6683274b19da29de60e4018134ecc26a94a3ba81a5803efee09a.json) · PDF 447
+- [6.6.20 · Critical load for concrete column moment magnification](../records/c2/c2371a5783f0fb6164f7a6a935a93fd882048e9b4bcb2fac958060ac032b5923.json) · PDF 447
+- [6.6.21 · Effective stiffness including reinforcing steel for nonsway moment magnification](../records/98/988599feb300ce01ff5d34a252dadc16c39af3cf965c7b770db87b3aedb12325.json) · PDF 447
+- [6.6.22 · Simplified effective stiffness for nonsway moment magnification](../records/65/65fa1bc3dde4e3e48e04ad92f8448d6a42bad1b699d6a57075f1bcdb18e5e3bc.json) · PDF 447
+- [6.6.23 · Equivalent moment factor for nonsway concrete compression members](../records/9f/9f32a8c0cab99b1bfc2abbfb862566667daffe1b5558d397dd5e18918291d22d.json) · PDF 447
+- [6.6.24 · Minimum factored moment for nonsway concrete compression members](../records/70/706a5cf0a619ad27b36ac47b05467a5bf2c1ebe3791e939d6c377e03464d4902.json) · PDF 447
+- [6.6.25 · Magnified first end moment for a sway concrete compression member](../records/db/db327ee895f0f4d4fa6f87597bd1cc4e8282c8f481b529873a531d581ae36fcd.json) · PDF 447
+- [6.6.26 · Magnified second end moment for a sway concrete compression member](../records/6e/6e9606f4c3e942fa34054b0e12588e1866cbe329c08e394f9f7b9e90fd1fb57a.json) · PDF 447
+- [6.6.27 · Sway moment magnifier from the story stability index](../records/b7/b763be209865199c26b59b138dad50a0402768547efb31bcae03881dc6a855e8.json) · PDF 448
+- [6.6.28 · Sway moment magnifier from story axial and critical loads](../records/ff/ff544e56bed7929eb05e2566b234c846b796a901cc30def087b2df278faea510.json) · PDF 448
+- [6.6.29 · Radius of gyration for slenderness of a composite compression member](../records/9e/9e9eb52d01d4e2f5d7fcd94bde223f2a51ee1c74d7e995b5ec4873fdff80b456.json) · PDF 449
+- [6.6.30 · Alternative stiffness for critical load of a composite compression member](../records/29/290824bb21e8d1e3266e33c492d40ea1585d05863bd1f5596b8c5aca03d49b1b.json) · PDF 449
+- [6.6.31 · Singly reinforced rectangular beam tension steel area](../records/32/3232f7b43e3de8ecc13aed8123e3ff39a11af8733f29b84288efc20ffa0f7f4a.json) · PDF 451
+- [6.6.32 · Equivalent stress-block depth in a singly reinforced rectangular beam](../records/a9/a9b79c3ded2dec8fa41eb7ba5e97d6a888ef1fc433f7a0049a626b46a1b5e485.json) · PDF 451
+- [6.6.33 · Maximum tension steel ratio for singly reinforced rectangular beams](../records/08/08f06fb768a00f6f7d897be2ef7bb24de9c3ee9d96b1804916388d851391050d.json) · PDF 452
+- [6.6.34 · Tension reinforcement ratio at 0.005 strain for double reinforcement check](../records/27/279e5fd8911acf36457cb15e2cbcf13df06d263a7329317c78bb84185478e9a1.json) · PDF 452
+- [6.6.35 · Singly reinforced beam strength for the doubly reinforced beam check](../records/49/49b72bd6222ccfab74048c1406b1b92b4d595f8fe7222bc667713fffdaa8faba.json) · PDF 452
+- [6.6.36 · Additional design moment for a doubly reinforced beam](../records/bc/bc4c9774ef655b74518c01929248b69b132a19d28d4a6063ea5851085097c6dd.json) · PDF 452
+- [6.6.37 · Compression steel yielding threshold for a doubly reinforced beam](../records/88/88f7bddd0c37a8e7289a4a3a8061f85f6bb27fa7e07a2a1b30304857d7347190.json) · PDF 453
+- [6.6.38 · Initial tensile reinforcement estimate for a concrete T-beam](../records/a1/a1c80c443b209573a1dfd5e10306a82110e22fbf374ddc547bc289ee054125f4.json) · PDF 453
+- [6.6.39 · T-beam reinforcement component balanced by the flange overhang](../records/bf/bf984c0c59157f81720789af973ca42c91b7d38aad8134463255de23e83d1063.json) · PDF 453
+- [6.6.40 · Nominal moment resisted by the T-beam flange component](../records/fc/fcf617adac43357b3e6d2a7863e0c7fc0f3304bdbc6ebc4f8791751508e4f243.json) · PDF 453
+- [6.6.41 · Remaining nominal moment resisted by the T-beam web component](../records/cc/cce3417c90bf662d7d4f054bb1e503edd3d59f3bc8fab7ad1c2a4763dc0eeb8a.json) · PDF 453
+- [6.6.42 · T-beam reinforcement component for the remaining web moment](../records/8e/8e8c0fdd38fdaac555106c49b1a5140bb80441a70427c31b048649a326ca3cc7.json) · PDF 453
+- [6.6.43 · Concrete T-beam equivalent compression-block depth in the web](../records/e3/e316c3a3c2fd76bf2bee9d61f67f01ecd28cf87723a9f57a710247d4bb732f24.json) · PDF 453
+- [6.6.44 · T-beam total tensile reinforcement ratio based on web width](../records/c3/c32d68129b4eac9462666060135620f6de450cc9d1a2910aa265b292ac433a83.json) · PDF 454
+- [6.6.45 · Maximum T-beam reinforcement ratio based on web width](../records/0f/0f34ae38fca1d997fc341a220bee11c259af01f4b05532f24dd17a0fd29bbcd0.json) · PDF 454
+- [6.6.46 · T-beam flange component reinforcement ratio](../records/22/22e1ba5d3440f91ddc4b782ced4d6b9be2f6878ace9b1e132529b359faf2c7e0.json) · PDF 454
+- [6.6.47 · Design shear strength check for a concrete cross section](../records/8f/8f562f1d1b623c15974bc2467261c854142430d51a53043f11f8aaaff4b51d69.json) · PDF 454
+- [6.6.48 · Nominal concrete member shear resistance from concrete and reinforcement](../records/7b/7b922363a3d753249d56bc32a7f1229511ecf7575839dc69a77fe1eb0874f69b.json) · PDF 454
+- [6.6.49 · Concrete shear contribution for members in shear and flexure only](../records/43/437876fb8ea867ff3ff7e7c262672d4dde8fdf2f6094a4ae9537b7fc8e88977b.json) · PDF 455
+- [6.6.50 · Concrete shear contribution for members under axial compression](../records/cc/ccc7c1e8e52e479d15e287c0141d71ecdf2ac3dea2a7110dc1b126a0f82dedab.json) · PDF 455
+- [6.6.51 · Detailed concrete shear contribution under shear and flexure](../records/a7/a726eafa858caeacb839898322ecbcb27152217cd172de4ef9f68de46aace53d.json) · PDF 455
+- [6.6.52 · Modified moment for detailed concrete shear strength with axial compression](../records/1d/1d4a96400dd453cefdcad09ad9bb8c88a77e63d2d1fc78baa0c5b426e68ff72a.json) · PDF 456
+- [6.6.53 · Upper bound on detailed concrete shear contribution under axial compression](../records/a2/a268cc886ca6e408d0d6e91176f7d418d0884822742294e9e19c80d62fc7d426.json) · PDF 456

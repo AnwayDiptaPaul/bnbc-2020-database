@@ -1,0 +1,1 @@
+- [The transverse reinforcement required by Sec I.3.3 shall be anchored in](../../../records/cb/cba69893b318f742cb4e2b9bccaa557af438e20b09e7426f6ca95d8ac922b2f2.json) · PDF 1226

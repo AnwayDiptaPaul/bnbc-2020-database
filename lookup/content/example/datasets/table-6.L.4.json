@@ -1,0 +1,64 @@
+{
+  "label": "Table 6.L.4",
+  "pdf_page": 1303,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/27/p1303.webp",
+  "columns": [
+    "nominal diameter mm",
+    "nominal cross-sectional area mm²",
+    "nominal mass kg/m",
+    "permissible mass deviation ±%"
+  ],
+  "rows": [
+    [
+      6,
+      28.3,
+      0.222,
+      8
+    ],
+    [
+      8,
+      50.3,
+      0.395,
+      8
+    ],
+    [
+      10,
+      78.5,
+      0.617,
+      5
+    ],
+    [
+      12,
+      113,
+      0.888,
+      5
+    ],
+    [
+      14,
+      154,
+      1.21,
+      5
+    ],
+    [
+      16,
+      201,
+      1.58,
+      5
+    ],
+    [
+      20,
+      314,
+      2.47,
+      5
+    ],
+    [
+      22,
+      380,
+      2.98,
+      5
+    ]
+  ],
+  "notes": "Area An = 0.7854 d². Mass per unit length = 0.00785 An. Tolerance applies to a single bar.",
+  "verification": "Checked all eight rows, both printed formulas and three footnotes."
+}

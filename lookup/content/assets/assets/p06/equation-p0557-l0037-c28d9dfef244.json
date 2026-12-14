@@ -1,0 +1,133 @@
+{
+  "bbox": [
+    201.72111,
+    614.5845,
+    450.05355,
+    634.7045
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 37,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.7.28:at:pdf-0557-line-0037",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.7.28",
+  "official_reference_id": "bnbc:2020:p06:equation:6.7.28",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 557,
+  "raw_line_sha256": "8a6e5f701e0cce76758c46f646f30235f0eb245f91cd9b37e97f17a45e92b758",
+  "raw_page": "raw/part-06/page-0557.json",
+  "raw_page_sha256": "4ce5f4a05b90677eab523a40f34bbe45f2411ff4c9fc5edff47328e8b39a224c",
+  "raw_text": "f b  bd 2    jk    (6.7.28)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        126.11828,
+        523.07338,
+        370.77402,
+        533.63338
+      ],
+      "line": 31,
+      "text": "7.6.5 Design of Members Subjected to Flexural Stress"
+    },
+    {
+      "bbox": [
+        125.99851,
+        541.31338,
+        266.61383,
+        551.87338
+      ],
+      "line": 32,
+      "text": "7.6.5.1 Rectangular elements"
+    },
+    {
+      "bbox": [
+        125.99779,
+        559.55338,
+        486.10782,
+        570.11338
+      ],
+      "line": 33,
+      "text": "Rectangular flexural elements shall be designed in accordance with the"
+    },
+    {
+      "bbox": [
+        125.99779,
+        571.91338,
+        462.72364,
+        582.47338
+      ],
+      "line": 34,
+      "text": "following equations or other methods based on the simplified assumptions."
+    },
+    {
+      "bbox": [
+        149.99811,
+        590.15338,
+        333.14491,
+        600.71338
+      ],
+      "line": 35,
+      "text": "(a) Compressive stress in the masonry:"
+    },
+    {
+      "bbox": [
+        225.36111,
+        608.1045,
+        265.61393,
+        618.3845
+      ],
+      "line": 36,
+      "text": "M  2 "
+    },
+    {
+      "bbox": [
+        201.72111,
+        614.5845,
+        450.05355,
+        634.7045
+      ],
+      "line": 37,
+      "text": "f b  bd 2    jk    (6.7.28)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0557-l0037-c28d9dfef244.png",
+    "pdf_page": 557,
+    "pixel_bbox": [
+      367,
+      1771,
+      1506,
+      1917
+    ],
+    "pixels": [
+      1139,
+      146
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "94246de4fb55022943d866cb1b7836ec50a4567928cecbe818399f397b1ded47",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    590.5845,
+    501.84,
+    638.7045
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.6.5.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

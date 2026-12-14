@@ -1,0 +1,59 @@
+{
+  "label": "Table 6.9.7",
+  "pdf_page": 699,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/14/p0699.webp",
+  "columns": [
+    "performance",
+    "action γf",
+    "structural analysis γa",
+    "material γm",
+    "member γb"
+  ],
+  "rows": [
+    [
+      "structural safety",
+      [
+        1,
+        1.6
+      ],
+      [
+        1,
+        1.1
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        1,
+        1.3
+      ]
+    ],
+    [
+      "serviceability (user comfort)",
+      1,
+      1,
+      [
+        1,
+        1.05
+      ],
+      1
+    ],
+    [
+      "durability (fatigue resistance)",
+      [
+        1,
+        1.1
+      ],
+      1,
+      1,
+      [
+        1,
+        1.1
+      ]
+    ]
+  ],
+  "scope": "Ranges and scalar values are dimensionless. Apply the §9.18.3 selection criteria.",
+  "verification": "Read all four factor columns and their Greek subscripts in the image."
+}

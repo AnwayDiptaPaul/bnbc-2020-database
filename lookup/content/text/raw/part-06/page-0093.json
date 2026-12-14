@@ -1,0 +1,1783 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3141\n2.4.11.4 Components and cladding.\nLow-Rise Buildings and Buildings with ℎ ≤ 18.3 m: Design wind pressures on\ncomponent and cladding elements of low-rise buildings and buildings with ℎ ≤\n18.3 m shall be determined from the following equation:\n(cid:15)\nW 5X3àÔ,(cid:30)!Õ−Ô,(cid:30)!(cid:11)Õá (kN⁄m ) (6.2.24)\nWhere,\nX3 5 Velocity pressure evaluated at mean roof height ℎ using exposure\ndefined in Sec 2.4.6.5\n,(cid:30)! 5 External pressure coefficients given in Figures 6.2.11 to 6.2.16\n,(cid:30)!(cid:11) 5 Internal pressure coefficient given in Figure 6.2.5\nBuildings with ℎ>18.3 m: Design wind pressures on components and cladding\nfor all buildings with ℎ > 18.3 m shall be determined from the following\nequation:\n(cid:15)\nW 5XÔ,(cid:30)!Õ−X(cid:11)Ô,(cid:30)!(cid:11)Õ (kN/m ) (6.2.25)\nWhere,\nX 5X /for windward walls calculated at height 4above the ground\nX 5X 3for leeward walls, side walls, and roofs, evaluated at height ℎ\nX(cid:11) 5X3 for windward walls, side walls, leeward walls, and roofs of\nenclosed buildings and for negative internal pressure evaluation in\npartially enclosed buildings\nX(cid:11) 5X/ for positive internal pressure evaluation in partially enclosed\nbuildings where height 4is defined as the level of the highest opening in\nthe building that could affect the positive internal pressure. For\nbuildings sited in wind-borne debris regions, glazing that is not impact\nresistant or protected with an impact-resistant covering, shall be\ntreated as an opening in accordance with Sec 2.4.9.3. For positive\ninternal pressure evaluation,q i may conservatively be evaluated at\nheight ℎ (X(cid:11) 5X3)\nÔ,(cid:30)!Õ5 external pressure coefficient from Figure 6.2.17.\nÔ,(cid:30)!(cid:11)Õ5 internal pressure coefficient given in Figure 6.2.5. X and X(cid:11)\nshall be evaluated using exposure defined in Sec 2.4.6.3.\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        486.06907,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            486.06907,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213141"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3141"
+    },
+    {
+      "bbox": [
+        125.9999,
+        113.20032,
+        286.44612,
+        123.76032
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            113.20032,
+            286.44612,
+            123.76032
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.4.11.4Componentsandcladding."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "2.4.11.4 Components and cladding."
+    },
+    {
+      "bbox": [
+        125.9989,
+        133.24032,
+        486.0036,
+        144.55518
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            133.24032,
+            303.65969,
+            143.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Low-RiseBuildingsandBuildingswith"
+        },
+        {
+          "bbox": [
+            307.08019,
+            133.51518,
+            348.34748,
+            144.55518
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04,
+          "text": "ℎ≤18.3"
+        },
+        {
+          "bbox": [
+            351.7199,
+            133.24062,
+            486.0036,
+            143.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "m:Designwindpressureson"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 6,
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Low-Rise Buildings and Buildings with ℎ ≤ 18.3 m: Design wind pressures on"
+    },
+    {
+      "bbox": [
+        125.99775,
+        147.16062,
+        485.97685,
+        158.47518
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99775,
+            147.16062,
+            465.54207,
+            157.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "componentandcladdingelementsoflow-risebuildingsandbuildingswith"
+        },
+        {
+          "bbox": [
+            468.36002,
+            147.43518,
+            485.97685,
+            158.47518
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04,
+          "text": "ℎ≤"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "component and cladding elements of low-rise buildings and buildings with ℎ ≤"
+    },
+    {
+      "bbox": [
+        125.99575,
+        161.20062,
+        379.22342,
+        172.51518
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99575,
+            161.47518,
+            146.62047,
+            172.51518
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04,
+          "text": "18.3"
+        },
+        {
+          "bbox": [
+            148.7999,
+            161.20062,
+            379.22342,
+            171.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "mshallbedeterminedfromthefollowingequation:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 43,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 4,
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "18.3 m shall be determined from the following equation:"
+    },
+    {
+      "bbox": [
+        341.75858,
+        175.68462,
+        346.1275,
+        183.24462
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            341.75858,
+            175.68462,
+            346.1275,
+            183.24462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "(cid:15)"
+    },
+    {
+      "bbox": [
+        198.00024,
+        180.88062,
+        450.05183,
+        191.80062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00024,
+            181.24062,
+            223.36473,
+            191.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "W5X"
+        },
+        {
+          "bbox": [
+            223.0795,
+            181.68462,
+            227.77289,
+            189.24462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            228.47922,
+            181.24062,
+            250.25109,
+            191.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "àÔ,(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)"
+        },
+        {
+          "bbox": [
+            249.71879,
+            181.68462,
+            254.46499,
+            189.24462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "!"
+        },
+        {
+          "bbox": [
+            254.99874,
+            181.24062,
+            290.08715,
+            191.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Õ−Ô,(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)"
+        },
+        {
+          "bbox": [
+            289.55895,
+            181.68462,
+            297.00757,
+            189.24462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "!(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            297.59864,
+            180.88062,
+            450.05183,
+            191.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Õá(kN⁄m)(6.2.24)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 42,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "W 5X3àÔ,(cid:30)!Õ−Ô,(cid:30)!(cid:11)Õá (kN⁄m ) (6.2.24)"
+    },
+    {
+      "bbox": [
+        125.99776,
+        201.16052,
+        158.2747,
+        211.72052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99776,
+            201.16052,
+            158.2747,
+            211.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        161.99823,
+        221.20052,
+        486.10524,
+        232.51508
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99823,
+            221.20052,
+            167.67925,
+            231.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "X"
+        },
+        {
+          "bbox": [
+            167.39995,
+            221.64452,
+            172.09333,
+            229.20452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            175.68018,
+            221.20052,
+            405.08902,
+            231.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5Velocitypressureevaluatedatmeanroofheight"
+        },
+        {
+          "bbox": [
+            407.99994,
+            221.47508,
+            414.11549,
+            232.51508
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04,
+          "text": "ℎ"
+        },
+        {
+          "bbox": [
+            417.2398,
+            221.20052,
+            486.10524,
+            231.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "usingexposure"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 56,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "X3 5 Velocity pressure evaluated at mean roof height ℎ using exposure"
+    },
+    {
+      "bbox": [
+        161.99768,
+        235.24052,
+        256.27868,
+        245.80052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99768,
+            235.24052,
+            256.27868,
+            245.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "definedinSec2.4.6.5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 19,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "defined in Sec 2.4.6.5"
+    },
+    {
+      "bbox": [
+        161.99768,
+        255.16052,
+        471.32816,
+        265.72052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99768,
+            255.16052,
+            175.37132,
+            265.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ",(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)"
+        },
+        {
+          "bbox": [
+            174.84024,
+            255.60452,
+            179.58644,
+            263.16452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "!"
+        },
+        {
+          "bbox": [
+            182.87993,
+            255.16052,
+            471.32816,
+            265.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5ExternalpressurecoefficientsgiveninFigures6.2.11to6.2.16"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": ",(cid:30)! 5 External pressure coefficients given in Figures 6.2.11 to 6.2.16"
+    },
+    {
+      "bbox": [
+        161.99968,
+        275.20052,
+        416.1284,
+        285.76052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99968,
+            275.20052,
+            175.37354,
+            285.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ",(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)"
+        },
+        {
+          "bbox": [
+            174.84024,
+            275.64452,
+            182.16878,
+            283.20452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "!(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            185.64068,
+            275.20052,
+            416.1284,
+            285.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5InternalpressurecoefficientgiveninFigure6.2.5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 55,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": ",(cid:30)!(cid:11) 5 Internal pressure coefficient given in Figure 6.2.5"
+    },
+    {
+      "bbox": [
+        126.00018,
+        295.24052,
+        486.17516,
+        306.55508
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00018,
+            295.24052,
+            191.33489,
+            305.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Buildingswith"
+        },
+        {
+          "bbox": [
+            193.55982,
+            295.51508,
+            245.93136,
+            306.55508
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04,
+          "text": "ℎ>18.3m"
+        },
+        {
+          "bbox": [
+            245.88023,
+            295.24052,
+            486.17516,
+            305.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ":Designwindpressuresoncomponentsandcladding"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 7,
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "Buildings with ℎ>18.3 m: Design wind pressures on components and cladding"
+    },
+    {
+      "bbox": [
+        125.99859,
+        309.16052,
+        486.16507,
+        320.47508
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99859,
+            309.16052,
+            227.9366,
+            319.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "forallbuildingswith"
+        },
+        {
+          "bbox": [
+            233.1596,
+            309.43508,
+            286.01112,
+            320.47508
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04,
+          "text": "ℎ>18.3m"
+        },
+        {
+          "bbox": [
+            296.63756,
+            309.16052,
+            486.16507,
+            319.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "shallbedeterminedfromthefollowing"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 52,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 7,
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "for all buildings with ℎ > 18.3 m shall be determined from the following"
+    },
+    {
+      "bbox": [
+        125.99859,
+        323.20052,
+        168.62289,
+        333.76052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99859,
+            323.20052,
+            168.62289,
+            333.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "equation:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "equation:"
+    },
+    {
+      "bbox": [
+        335.88015,
+        337.68452,
+        340.24907,
+        345.24452
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            335.88015,
+            337.68452,
+            340.24907,
+            345.24452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "(cid:15)"
+    },
+    {
+      "bbox": [
+        197.99962,
+        342.88052,
+        450.05009,
+        353.80052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99962,
+            343.24052,
+            241.73897,
+            353.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "W5XÔ,(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)"
+        },
+        {
+          "bbox": [
+            241.20038,
+            343.68452,
+            245.94659,
+            351.24452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "!"
+        },
+        {
+          "bbox": [
+            246.48033,
+            343.24052,
+            269.19848,
+            353.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Õ−X"
+        },
+        {
+          "bbox": [
+            268.92062,
+            343.68452,
+            271.56913,
+            351.24452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            272.28022,
+            343.24052,
+            290.45159,
+            353.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Ô,(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)"
+        },
+        {
+          "bbox": [
+            289.92064,
+            343.68452,
+            297.24929,
+            351.24452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "!(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            297.96034,
+            342.88052,
+            450.05009,
+            353.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Õ(kN/m)(6.2.25)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 41,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "W 5XÔ,(cid:30)!Õ−X(cid:11)Ô,(cid:30)!(cid:11)Õ (kN/m ) (6.2.25)"
+    },
+    {
+      "bbox": [
+        125.99757,
+        363.16052,
+        158.27451,
+        373.72052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99757,
+            363.16052,
+            158.27451,
+            373.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        161.99804,
+        383.20052,
+        459.3302,
+        393.76052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99804,
+            383.20052,
+            187.36296,
+            393.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "X5X"
+        },
+        {
+          "bbox": [
+            187.08029,
+            383.64452,
+            191.07194,
+            391.20452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "/"
+        },
+        {
+          "bbox": [
+            193.9199,
+            383.20052,
+            459.3302,
+            393.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "forwindwardwallscalculatedatheight4abovetheground"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 52,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "X 5X /for windward walls calculated at height 4above the ground"
+    },
+    {
+      "bbox": [
+        161.99801,
+        404.08052,
+        465.93149,
+        414.64052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99801,
+            404.08052,
+            187.36296,
+            414.64052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "X5X"
+        },
+        {
+          "bbox": [
+            187.08026,
+            404.52452,
+            191.77365,
+            412.08452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            194.6399,
+            404.08052,
+            465.93149,
+            414.64052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "forleewardwalls,sidewalls,androofs,evaluatedatheightℎ"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 56,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "X 5X 3for leeward walls, side walls, and roofs, evaluated at height ℎ"
+    },
+    {
+      "bbox": [
+        161.9999,
+        425.08042,
+        486.0683,
+        435.64042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.9999,
+            425.08042,
+            167.68093,
+            435.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "X"
+        },
+        {
+          "bbox": [
+            167.39962,
+            425.52442,
+            170.04814,
+            433.08442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            173.63974,
+            425.08042,
+            190.12013,
+            435.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5X"
+        },
+        {
+          "bbox": [
+            189.8399,
+            425.52442,
+            194.53329,
+            433.08442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            197.51739,
+            425.08042,
+            486.0683,
+            435.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "forwindwardwalls,sidewalls,leewardwalls,androofsof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 53,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "X(cid:11) 5X3 for windward walls, side walls, leeward walls, and roofs of"
+    },
+    {
+      "bbox": [
+        161.9999,
+        440.08042,
+        486.13287,
+        450.64042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.9999,
+            440.08042,
+            486.13287,
+            450.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "enclosedbuildingsandfornegativeinternalpressureevaluationin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "enclosed buildings and for negative internal pressure evaluation in"
+    },
+    {
+      "bbox": [
+        162.00018,
+        455.08042,
+        285.69469,
+        465.64042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00018,
+            455.08042,
+            285.69469,
+            465.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "partiallyenclosedbuildings"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "partially enclosed buildings"
+    },
+    {
+      "bbox": [
+        162.00018,
+        476.08042,
+        486.09805,
+        486.64042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00018,
+            476.08042,
+            167.6812,
+            486.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "X"
+        },
+        {
+          "bbox": [
+            167.3999,
+            476.52442,
+            170.04841,
+            484.08442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            173.64002,
+            476.08042,
+            190.12041,
+            486.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5X"
+        },
+        {
+          "bbox": [
+            189.84018,
+            476.52442,
+            193.83182,
+            484.08442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "/"
+        },
+        {
+          "bbox": [
+            197.9999,
+            476.08042,
+            486.09805,
+            486.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "forpositiveinternalpressureevaluationinpartiallyenclosed"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 59,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "X(cid:11) 5X/ for positive internal pressure evaluation in partially enclosed"
+    },
+    {
+      "bbox": [
+        161.99943,
+        491.08042,
+        486.00676,
+        501.64042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99943,
+            491.08042,
+            486.00676,
+            501.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "buildingswhereheight4isdefinedasthelevelofthehighestopeningin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "buildings where height 4is defined as the level of the highest opening in"
+    },
+    {
+      "bbox": [
+        161.99923,
+        506.08042,
+        486.17055,
+        516.64042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99923,
+            506.08042,
+            486.17055,
+            516.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "thebuildingthatcouldaffectthepositiveinternalpressure.For"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "the building that could affect the positive internal pressure. For"
+    },
+    {
+      "bbox": [
+        161.99923,
+        521.08042,
+        486.08353,
+        531.64042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99923,
+            521.08042,
+            486.08353,
+            531.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "buildingssitedinwind-bornedebrisregions,glazingthatisnotimpact"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "buildings sited in wind-borne debris regions, glazing that is not impact"
+    },
+    {
+      "bbox": [
+        161.99923,
+        536.08042,
+        486.11067,
+        546.64042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99923,
+            536.08042,
+            486.11067,
+            546.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "resistantorprotectedwithanimpact-resistantcovering,shallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "resistant or protected with an impact-resistant covering, shall be"
+    },
+    {
+      "bbox": [
+        161.99923,
+        551.08042,
+        486.1103,
+        561.64042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99923,
+            551.08042,
+            486.1103,
+            561.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "treatedasanopeninginaccordancewithSec2.4.9.3.Forpositive"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "treated as an opening in accordance with Sec 2.4.9.3. For positive"
+    },
+    {
+      "bbox": [
+        161.99923,
+        563.74666,
+        486.08524,
+        576.64042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99923,
+            566.08042,
+            297.84482,
+            576.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "internalpressureevaluation,"
+        },
+        {
+          "bbox": [
+            297.81436,
+            566.08038,
+            307.18369,
+            576.64031
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993,
+          "text": "q"
+        },
+        {
+          "bbox": [
+            305.76222,
+            563.74666,
+            309.77231,
+            570.22666
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.48,
+          "text": "i"
+        },
+        {
+          "bbox": [
+            315.7199,
+            566.08042,
+            486.08524,
+            576.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "mayconservativelybeevaluatedat"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 57,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "internal pressure evaluation,q i may conservatively be evaluated at"
+    },
+    {
+      "bbox": [
+        161.99853,
+        580.72042,
+        242.93386,
+        591.64042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99853,
+            580.72042,
+            211.11986,
+            591.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "heightℎ(X"
+        },
+        {
+          "bbox": [
+            210.83955,
+            581.52442,
+            213.48807,
+            589.08442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            217.07967,
+            581.08042,
+            233.44009,
+            591.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5X"
+        },
+        {
+          "bbox": [
+            233.16006,
+            581.52442,
+            237.85345,
+            589.08442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            238.55978,
+            580.72042,
+            242.93386,
+            591.28042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ")"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 12,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "height ℎ (X(cid:11) 5X3)"
+    },
+    {
+      "bbox": [
+        161.99853,
+        602.08042,
+        420.36582,
+        612.64042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99853,
+            602.08042,
+            180.04963,
+            612.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Ô,(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)"
+        },
+        {
+          "bbox": [
+            179.52017,
+            602.52442,
+            184.26638,
+            610.08442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "!"
+        },
+        {
+          "bbox": [
+            184.80012,
+            602.08042,
+            420.36582,
+            612.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Õ5externalpressurecoefficientfromFigure6.2.17."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 56,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "Ô,(cid:30)!Õ5 external pressure coefficient from Figure 6.2.17."
+    },
+    {
+      "bbox": [
+        161.99964,
+        623.08042,
+        485.28844,
+        633.64042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99964,
+            623.08042,
+            180.05123,
+            633.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Ô,(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)"
+        },
+        {
+          "bbox": [
+            179.52029,
+            623.52442,
+            186.96831,
+            631.08442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "!(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            187.55998,
+            623.08042,
+            482.93223,
+            633.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Õ5internalpressurecoefficientgiveninFigure6.2.5.XandX"
+        },
+        {
+          "bbox": [
+            482.63993,
+            623.52442,
+            485.28844,
+            631.08442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 17,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 63,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "Ô,(cid:30)!(cid:11)Õ5 internal pressure coefficient given in Figure 6.2.5. X and X(cid:11)"
+    },
+    {
+      "bbox": [
+        161.99631,
+        638.08042,
+        411.48195,
+        648.64042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99631,
+            638.08042,
+            411.48195,
+            648.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "shallbeevaluatedusingexposuredefinedinSec2.4.6.3."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 49,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "shall be evaluated using exposure defined in Sec 2.4.6.3."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 35,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 93,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3141       2.4.11.4 Components and cladding. Low-Rise Buildings and Buildings with ℎ≤18.3 m: Design wind pressures on component and cladding elements of low-rise buildings and buildings with ℎ≤18.3 m shall be determined from the following equation: W5X3àÔ,(cid:30)!Õ−Ô,(cid:30)!(cid:11)Õá (kNm(cid:15)⁄) (6.2.24) Where, X35 Velocity pressure evaluated at mean roof height ℎ using exposure defined in Sec 2.4.6.5 ,(cid:30)!5 External pressure coefficients given in Figures 6.2.11 to 6.2.16 ,(cid:30)!(cid:11)5 Internal pressure coefficient given in Figure 6.2.5 Buildings with ℎ>18.3 m: Design wind pressures on components and cladding for all buildings with ℎ>18.3 m  shall be determined from the following equation: W5XÔ,(cid:30)!Õ−X(cid:11)Ô,(cid:30)!(cid:11)Õ (kN/m(cid:15))  (6.2.25) Where, X5X/ for windward walls calculated at height 4 above the ground X5X3 for leeward walls, side walls, and roofs, evaluated at height ℎ X(cid:11)5X3 for windward walls, side walls, leeward walls, and roofs of enclosed buildings and for negative internal pressure evaluation in partially enclosed buildings X(cid:11)5X/ for positive internal pressure evaluation in partially enclosed buildings where height 4 is defined as the level of the highest opening in the building that could affect the positive internal pressure. For buildings sited in wind-borne debris regions, glazing that is not impact resistant or protected with an impact-resistant covering, shall be treated as an opening in accordance with Sec 2.4.9.3. For positive internal pressure evaluation, qi may conservatively be evaluated at height ℎ (X(cid:11)5X3) Ô,(cid:30)!Õ5  external pressure coefficient from Figure 6.2.17. Ô,(cid:30)!(cid:11)Õ5  internal pressure coefficient given in Figure 6.2.5. X and X(cid:11) shall be evaluated using exposure defined in Sec 2.4.6.3. BNBC 2020Part VIChapter 2",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3141\n2.4.11.4 Components and cladding.\nLow-Rise Buildings and Buildings with ℎ ≤ 18.3 m: Design wind pressures on\ncomponent and cladding elements of low-rise buildings and buildings with ℎ ≤\n18.3 m shall be determined from the following equation:\n(cid:15)\nW 5X3àÔ,(cid:30)!Õ−Ô,(cid:30)!(cid:11)Õá (kN⁄m ) (6.2.24)\nWhere,\nX3 5 Velocity pressure evaluated at mean roof height ℎ using exposure\ndefined in Sec 2.4.6.5\n,(cid:30)! 5 External pressure coefficients given in Figures 6.2.11 to 6.2.16\n,(cid:30)!(cid:11) 5 Internal pressure coefficient given in Figure 6.2.5\nBuildings with ℎ>18.3 m: Design wind pressures on components and cladding\nfor all buildings with ℎ > 18.3 m shall be determined from the following\nequation:\n(cid:15)\nW 5XÔ,(cid:30)!Õ−X(cid:11)Ô,(cid:30)!(cid:11)Õ (kN/m ) (6.2.25)\nWhere,\nX 5X /for windward walls calculated at height 4above the ground\nX 5X 3for leeward walls, side walls, and roofs, evaluated at height ℎ\nX(cid:11) 5X3 for windward walls, side walls, leeward walls, and roofs of\nenclosed buildings and for negative internal pressure evaluation in\npartially enclosed buildings\nX(cid:11) 5X/ for positive internal pressure evaluation in partially enclosed\nbuildings where height 4is defined as the level of the highest opening in\nthe building that could affect the positive internal pressure. For\nbuildings sited in wind-borne debris regions, glazing that is not impact\nresistant or protected with an impact-resistant covering, shall be\ntreated as an opening in accordance with Sec 2.4.9.3. For positive\ninternal pressure evaluation,q i may conservatively be evaluated at\nheight ℎ (X(cid:11) 5X3)\nÔ,(cid:30)!Õ5 external pressure coefficient from Figure 6.2.17.\nÔ,(cid:30)!(cid:11)Õ5 internal pressure coefficient given in Figure 6.2.5. X and X(cid:11)\nshall be evaluated using exposure defined in Sec 2.4.6.3.\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

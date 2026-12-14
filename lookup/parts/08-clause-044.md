@@ -1,0 +1,36 @@
+- [8.3.3.12 · All joints between manifold headers and cylinder connectors shall be readily](../records/3b/3bdf30a60084fc77166eb86abb2290f931489874175fb8e42f5b64452185eab6.json) · PDF 437
+- [8.3.3.13 · Pressure regulators and other devices used to control the gas shall comply with](../records/e5/e5c29040df25ef6bacef6fdb535c797d68cea36fd4d6d8a5d6288192a624afd6.json) · PDF 437
+- [8.3.3.14 · Care shall be taken that safety of a metal vent pipe connected to the safety](../records/60/6016c6c27ad52c71bf6d6712df34dce7f89902de3a000667f0c484adcdcc2c6f.json) · PDF 437
+- [8.3.3.15 · If the regulator is fitted with a relief valve, care should be taken in position](../records/f7/f7b3dc8a99c9748c1d4a8a730003e8fc33ffa27db5c38b840d306703fa8219b3.json) · PDF 437
+- [8.3.3.16 · Pressure regulators and other control devices shall be adequately supported.](../records/31/31c85669146842460cf3b859e1604496104560986bc27002a846b18f775f6bde.json) · PDF 437
+- [8.3.3.17 · Instructions to Consumers: Necessary instructions dealing with the following](../records/f7/f7291cf1f64902c82581882316b68d2c484619947eaac61003b4c73075b5c9ec.json) · PDF 437
+- [8.3.3.18 · Operation of the whole system;](../records/e5/e5f389156b96853ab9ff00ed2e6ad1c772af72219571513b396adee1ed79ac2b.json) · PDF 437
+- [8.3.3.19 · How to recognize and detect gas leakage;](../records/29/29417e30f680f72474fdc80dd6412922fc313fc586899a6948fc1262656dc8a4.json) · PDF 437
+- [8.3.3.20 · Action to be taken in case of leakage;](../records/4b/4bdf806edf2a40d41724f29a7667ef9e0bc4c1677e640643a5f6f3bd6d1c8982.json) · PDF 438
+- [8.3.3.21 · Action to be taken in case of fire; and](../records/25/254d278874db340196488db3ba98e6e660213958f3a6400c94a421a3e999cbb8.json) · PDF 438
+- [8.3.3.22 · Action to be taken in case of damage to, or failure of any part of the](../records/df/df73dc1f0526836d211ccc02e6405563113a4e5a0b80a55e93c2818b32a3e94d.json) · PDF 438
+- [8.3.3.23 · For detailed information regarding installation of LPG cylinders in commercial,](../records/52/520633b449482091d12ceb2f26e0939045ad66f360c82258d0719700a09acfa1.json) · PDF 438
+- [8.4 · LPG Bulk Storage Installations](../records/7b/7bda297f61cf117265efa959eb5d9cc09ff251f495bfcd39e9a1d3a536b05d85.json) · PDF 438
+- [8.5 · Installation of Specific Appliances](../records/3d/3dbd18ab576aed10667746026c4990a5782994ece5fe8b9271371143d62716df.json) · PDF 439
+- [8.5.1 · General](../records/50/50c90783d3dcb1fb44da7f100b00fcdca664956204f67ec56e8af13a122aeb1a.json) · PDF 439
+- [8.5.1.1 · Gas appliances, accessories, and equipment shall be "Approved". Listed and](../records/30/30d3366c6558c995337e9300fd73f332ce99745464a95eb67cd6b4a105b90229.json) · PDF 439
+- [8.5.1.2 · It shall be determined whether the appliance has been designed for use with the](../records/74/74a7fd20386a9b00cd13837524bdf260fed3fc177e802187a20c1e290cd044c2.json) · PDF 439
+- [8.5.1.3 · Safety shutoff devices of the complete shutoff type shall be installed on](../records/58/58bceeb1ccbad2a08ba4b948a9132cffa53818e8b054fa4a626f72d339a0ddf7.json) · PDF 439
+- [8.5.1.4 · Gas appliances shall not be installed in any location where flammable vapours](../records/f5/f5cfdab8197ccee64710a569974b26e573a6e9b6b3303298005ac6118e41863a.json) · PDF 439
+- [8.5.1.5 · Appliances shall be vented in accordance with the instructions of their](../records/78/78c536c2fca6a804b59cf69f48c160a959a180b0b14236d04531f800c0df2785.json) · PDF 439
+- [8.5.1.6 · Gas appliances shall be firmly supported. They shall not exert undue strain on](../records/86/8632a490df54c031378ee0c74e5727928da9dd9519f8938576d73d2e2679f337.json) · PDF 439
+- [8.5.1.7 · The installing agency shall conform to the appliance manufacturer's specific](../records/b5/b525be6a90af97a6d5e9eb5c54279bceb772cdcd75febca401ac1ce80c6da292.json) · PDF 439
+- [8.5.1.8 · All appliances shall be located with respect to building construction and other](../records/d2/d28a9d04c9ca1e7e4764488962546825b607e0ff2160ac175dff045d18acea48.json) · PDF 439
+- [8.5.1.9 · Connecting Appliances and Equipment: Appliances and equipment shall be](../records/0d/0d19c10371dd1e88aef80a3b80384caee73416149281fc5a7f44f2e275246f2f.json) · PDF 439
+- [8.5.1.10 · Rigid metallic pipe and fittings](../records/d3/d3efc1a63730d13f9750cff0e785970ce351656d935c24865f4e85ee49e13f93.json) · PDF 439
+- [8.5.1.11 · Semi-rigid metallic tubing and metallic fittings. Aluminum-alloy tubing shall](../records/4d/4d73b995b38f9a62785b90674df0a889aed9002a853769747aa5a2c2f74a584e.json) · PDF 439
+- [8.5.1.12 · Listed appliance connectors and only one connector shall be used per appliance](../records/e7/e783a08db5f0bd60701f8c2cc4a5dbaf25434c4082ff8f003c6392587cd92231.json) · PDF 439
+- [8.5.1.13 · Semi-rigid tubing in lengths up to 2 m that are in the same room as the](../records/d0/d0d02ed8bea8bcb3918ed614c425307e535c018ec861e19a54a5953e978b873d.json) · PDF 439
+- [8.5.1.14 · Listed gas hose connectors to be used as approved.](../records/a0/a08d6e71b5fc8986a50ce4594e910985ecf1f1f98906decbf1758668581241c2.json) · PDF 440
+- [8.5.1.15 · The connector or tubing shall be protected against physical and thermal](../records/6d/6de55cca9cce1895d83940366007b2580dbfb07e309f48ea239fcc657e954f97.json) · PDF 440
+- [8.5.1.16 · Aluminum-alloy tubing and connectors shall be factory coated to protect](../records/94/94de26f19074f932ea35180ca2ca7c118c3c4f12916f1e2813fc457adb1d61f0.json) · PDF 440
+- [8.5.1.17 · Any appliance connected to a piping system shall have an accessible approved](../records/f2/f2db08b07a96632c6bef0f0a68aca1e21ea96620ee8624dfd80b16bf996773bd.json) · PDF 440
+- [8.5.1.18 · Appliance connectors may be connected to building piping by a listed quick](../records/e0/e09aa4794bcbe94023083091d3b887fbdf9c48ffdfc53dd6a4fa1179f5660bf0.json) · PDF 440
+- [8.5.1.19 · Electrical connection between gas appliances and the building wiring shall](../records/50/5049a3788598e5f77877d18cfcc958d55a8e65c42210d69bb2ba7cb281772cd7.json) · PDF 440
+- [8.5.1.20 · No devices using or dependent upon electricity shall be used to control or ignit](../records/95/95509e88a0f44259272ddcd118e93553cfae02aaafc960a5fafde0e8befe231e.json) · PDF 440
+- [8.5.2 · Cookers/Burners](../records/52/52a19f5c16883092bb0a24e7c3e5d3c87f2e13e534becadab610f85984b011ed.json) · PDF 440

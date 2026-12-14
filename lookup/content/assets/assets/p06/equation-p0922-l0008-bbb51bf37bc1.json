@@ -1,0 +1,263 @@
+{
+  "bbox": [
+    444.36512,
+    176.1416,
+    486.07765,
+    186.1017
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 8,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.263:at:pdf-0922-line-0008",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.263",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.263",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 922,
+  "raw_line_sha256": "e2860aee0b759efe2b22003fb0b95dc9ce6897e97d01db7cb8f27c36fb2090cd",
+  "raw_page": "raw/part-06/page-0922.json",
+  "raw_page_sha256": "0d34faedcf390a202c215da8f219ff12de85425f75b89153ac340ab35dde967d",
+  "raw_text": "(6.10.263)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        143.99964,
+        100.1814,
+        485.90199,
+        110.1414
+      ],
+      "line": 2,
+      "text": "For all cases, it is permissible to use the assumed out-of-plumbness geometry in the"
+    },
+    {
+      "bbox": [
+        143.99964,
+        114.7014,
+        485.86879,
+        124.6617
+      ],
+      "line": 3,
+      "text": "analysis of the structure in lieu of applying a notional load or a minimum lateral load"
+    },
+    {
+      "bbox": [
+        143.9999,
+        129.2217,
+        213.57059,
+        139.1817
+      ],
+      "line": 4,
+      "text": "as defined above."
+    },
+    {
+      "bbox": [
+        125.99917,
+        149.7417,
+        277.1654,
+        159.7017
+      ],
+      "line": 5,
+      "text": "(3) A reduced flexural stiffness, ,"
+    },
+    {
+      "bbox": [
+        270.71967,
+        156.2907,
+        274.36422,
+        163.8507
+      ],
+      "line": 6,
+      "text": "∗"
+    },
+    {
+      "bbox": [
+        259.79946,
+        161.1507,
+        270.39413,
+        171.7107
+      ],
+      "line": 7,
+      "text": "(cid:31):"
+    },
+    {
+      "bbox": [
+        444.36512,
+        176.1416,
+        486.07765,
+        186.1017
+      ],
+      "line": 8,
+      "text": "(6.10.263)"
+    },
+    {
+      "bbox": [
+        208.80054,
+        182.6067,
+        212.15584,
+        189.5667
+      ],
+      "line": 9,
+      "text": "∗"
+    },
+    {
+      "bbox": [
+        197.99811,
+        187.3467,
+        258.04744,
+        197.3067
+      ],
+      "line": 10,
+      "text": "(cid:31): =0.8 (cid:2)(cid:31):"
+    },
+    {
+      "bbox": [
+        238.68066,
+        192.43626,
+        243.23368,
+        202.39626
+      ],
+      "line": 11,
+      "text": ">"
+    },
+    {
+      "bbox": [
+        143.99696,
+        205.1816,
+        485.85209,
+        215.1416
+      ],
+      "line": 12,
+      "text": "shall be used for all members whose flexural stiffness is considered to contribute to"
+    },
+    {
+      "bbox": [
+        143.99696,
+        222.2216,
+        283.91812,
+        232.1816
+      ],
+      "line": 13,
+      "text": "the lateral stability of the structure,"
+    },
+    {
+      "bbox": [
+        143.99696,
+        248.7416,
+        173.12303,
+        258.7016
+      ],
+      "line": 14,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        168.83967,
+        274.3934,
+        375.83363,
+        285.1016
+      ],
+      "line": 15,
+      "text": "= moment of inertia about the axis of bending, mm4"
+    },
+    {
+      "bbox": [
+        161.99969,
+        286.5506,
+        165.99432,
+        297.1106
+      ],
+      "line": 16,
+      "text": ":"
+    },
+    {
+      "bbox": [
+        174.47993,
+        300.4616,
+        209.35201,
+        310.4216
+      ],
+      "line": 17,
+      "text": "= 1.0 for"
+    },
+    {
+      "bbox": [
+        166.79955,
+        311.8706,
+        269.96339,
+        322.4306
+      ],
+      "line": 18,
+      "text": "(cid:2) iH(cid:29)/H% —0.5"
+    },
+    {
+      "bbox": [
+        161.99969,
+        317.26676,
+        166.82698,
+        327.82676
+      ],
+      "line": 19,
+      "text": ">"
+    },
+    {
+      "bbox": [
+        161.99769,
+        326.9816,
+        287.35043,
+        336.9416
+      ],
+      "line": 20,
+      "text": "= for"
+    },
+    {
+      "bbox": [
+        170.16015,
+        338.0306,
+        348.20276,
+        348.9506
+      ],
+      "line": 21,
+      "text": "4ðiH(cid:29)⁄H%Ã1−iH(cid:29)⁄H%Äò iH(cid:29)/H% >0.5"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0922-l0008-bbb51bf37bc1.png",
+    "pdf_page": 922,
+    "pixel_bbox": [
+      367,
+      456,
+      1506,
+      607
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "a29e8e89d5adc38bcf2bc61daaf55db2d23e2bcc5077517e5f751d15b290f8dd",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    152.1416,
+    501.84,
+    202.1017
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.14.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

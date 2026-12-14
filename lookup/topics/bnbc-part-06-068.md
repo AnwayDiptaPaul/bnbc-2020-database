@@ -1,0 +1,42 @@
+# bnbc-part-06
+
+- [Table 6.2.13](../records/ee/ee1424328033f7867168dfee688873b032267a307c32825c1ffbb84f6c2c5b70.json) · `example:bnbc:2020:p06:SEISMIC-SITE-CLASSIFICATION`
+- [Table 6.2.13 · suggested grid](../records/56/562950cbef1b81a4eac6e74d1de538a72961f32f7c81f4586653b3bcc78f4cda.json) · `grids:bnbc:2020:p06:table:6.2.13:at:pdf-0142-line-0021-char-0000:unreviewed`
+- [Table 6.2.14](../records/23/23da50b542e13263ae6bc4be895931ef0f482208578fbb770c57bf09395cad2d.json) · `example:bnbc:2020:p06:SEISMIC-ZONES`
+- [Table 6.2.15](../records/b0/b092e76e8dfef8c9faa0d6197ba6f414157f7e991f7e1456d3508b17e05e1f8f.json) · `example:bnbc:2020:p06:SEISMIC-TOWN-COEFFICIENTS`
+- [Table 6.2.16 · suggested grid](../records/7b/7b7eac2b7783c7904b64e54ebd08e7812a63111429100359ee9fa5460f351425.json) · `grids:bnbc:2020:p06:table:6.2.16:at:pdf-0149-line-0002-char-0000:unreviewed`
+- [Table 6.2.17](../records/a5/a580dbc8331805a89d78f86218c7bd44c41c7e769628247e5f6f690a7b3f65fe.json) · `example:bnbc:2020:p06:SEISMIC-IMPORTANCE`
+- [Table 6.2.18](../records/c9/c977fd3ebcb9f48c137691c033f3adb19cbd1f2834c1e9505885fc488afa9a89.json) · `example:bnbc:2020:p06:SEISMIC-DESIGN-CATEGORY`
+- [Table 6.2.18 · suggested grid](../records/b8/b8f40e2d1fe64f71ffb143884be903ffc446eef743cfaa6c5277805353defb30.json) · `grids:bnbc:2020:p06:table:6.2.18:at:pdf-0150-line-0008-char-0000:unreviewed`
+- [Table 6.2.19](../records/4f/4f59f712b3c3349aac9b6e4b47ca297dd3402aa935987f24ec7cf1d38f84d21e.json) · `example:bnbc:2020:p06:BNBC-SEISMIC-FORCE-RESISTING-SYSTEM-FACTORS`
+- [Table 6.2.2](../records/13/1347ebb3e9a3b84a6d887a2312b4f8362c9f9e363a681aeb41093b52e8835c97.json) · `example:bnbc:2020:p06:CONSTRUCTION-MATERIAL-WEIGHTS-PER-AREA`
+- [Table 6.2.2 · suggested grid](../records/cf/cf17f963d80215a144da2a2ede8afbb33d1ea51ba6b28f9fe6e18265a2d65b58.json) · `grids:bnbc:2020:p06:table:6.2.2:at:pdf-0063-line-0013-char-0000:unreviewed`
+- [Table 6.2.20](../records/c6/c65fab47cfd64e8aa346ede970bfae2527a766fa367cc4a4f52716d376c90cc0.json) · `example:bnbc:2020:p06:APPROXIMATE-SEISMIC-PERIOD`
+- [Table 6.2.20 · suggested grid](../records/76/76e27b5cd294986f387eba9acc8b27147eb451463371ccf2e875a7df0b10079e.json) · `grids:bnbc:2020:p06:table:6.2.20:at:pdf-0161-line-0011-char-0000:unreviewed`
+- [Table 6.2.21](../records/41/412280a5f3352e223d4e5f3a41c553acfc6c962ab607409c4b324ad110a163de.json) · `example:bnbc:2020:p06:ALLOWABLE-STOREY-DRIFT`
+- [Table 6.2.21 · suggested grid](../records/54/541636fce3ebd2795d395721cf15f81f3a47c62ac933dda3d4ed3f5b7ca099e2.json) · `grids:bnbc:2020:p06:table:6.2.21:at:pdf-0181-line-0003-char-0000:unreviewed`
+- [Table 6.2.22](../records/9f/9fecfb4ec54d222b8f44401a380958a09ff38653f8e9f16dfff0ca56ffceaade.json) · `example:bnbc:2020:p06:ARCHITECTURAL-SEISMIC-COMPONENT-FACTORS`
+- [Table 6.2.22 · suggested grid](../records/c2/c21dc4ddaef50cfec004fff7f0143b352326def8795f80f40dfd50417ecdf83a.json) · `grids:bnbc:2020:p06:table:6.2.22:at:pdf-0187-line-0023-char-0000:unreviewed`
+- [Table 6.2.23](../records/69/69219cadaece098cae5967639e11fe682f8d3650cd2fd6d6a47b76c54c954e43.json) · `example:bnbc:2020:p06:MECHANICAL-ELECTRICAL-SEISMIC-COMPONENT-FACTORS`
+- [Table 6.2.23 · suggested grid](../records/7c/7c42eb6209d7fec4e5e332181d3b7abac7af407a6fcc6fdc8b4c419578d4c601.json) · `grids:bnbc:2020:p06:table:6.2.23:at:pdf-0189-line-0002-char-0000:unreviewed`
+- [Table 6.2.24](../records/48/48c5ac0e90f8c0a076016d3cc898b26ac2faf3dc1796e0f1578dcec295ff0508.json) · `example:bnbc:2020:p06:SEISMIC-ISOLATION-DAMPING-COEFFICIENTS`
+- [Table 6.2.24 · suggested grid](../records/b9/b9cb23541427adb9a6088a506ce52c27fa6063c627b3d28dc0f4a47704d2681e.json) · `grids:bnbc:2020:p06:table:6.2.24:at:pdf-0192-line-0026-char-0000:unreviewed`
+- [Table 6.2.25](../records/38/38755ac8ae7682d7d6e81b234f6432e5128bf00ae5a599ffcff4a1a8963eccf0.json) · `example:bnbc:2020:p06:COASTAL-STORM-SURGE-HEIGHTS`
+- [Table 6.2.25 · suggested grid](../records/8d/8da40ae2092960e6192238fba6f4d5353f1edeb47b2a6b8b3f125b1c30b76d94.json) · `grids:bnbc:2020:p06:table:6.2.25:at:pdf-0203-line-0029-char-0000:unreviewed`
+- [Table 6.2.26](../records/05/05036133089fe4bf265e59e995f69a70efe84acaca0f216a03b4efe564c156c5.json) · `example:bnbc:2020:p06:COASTAL-MONSOON-TIDE-LEVELS`
+- [Table 6.2.26 · suggested grid](../records/40/40dac5b0efe43eebb4b88ab5391489dc811de8de21074a5f698c410da2bd08b2.json) · `grids:bnbc:2020:p06:table:6.2.26:at:pdf-0204-line-0008-char-0000:unreviewed`
+- [Table 6.2.27](../records/69/69b4b05356147bdeb66e0cc3055f0419bb7fb54accdb1da6e72fd6c508c3e19f.json) · `example:bnbc:2020:p06:IMPULSE-DURATION-RESPONSE-RATIO`
+- [Table 6.2.27 · suggested grid](../records/56/568148122f3c8af94b5925f152bd83227259da273e0e7679040bbd2972b074d6.json) · `grids:bnbc:2020:p06:table:6.2.27:at:pdf-0212-line-0004-char-0000:unreviewed`
+- [Table 6.2.28 · suggested grid](../records/01/018a01836153c5ae62d96cc189c63992c167c41f3ca047aef7afa67a4f446c3e.json) · `grids:bnbc:2020:p06:table:6.2.28:at:pdf-0215-line-0028-char-0000:unreviewed`
+- [Table 6.2.3](../records/ef/efed7aa628adcd32c0d09c3449e632bdb49f96291d6898aa4d6e92a51a098fbb.json) · `example:bnbc:2020:p06:MINIMUM-UNIFORM-AND-CONCENTRATED-LIVE-LOADS`
+- [Table 6.2.4](../records/79/79aa7ff80b19d46813d3ca20d05dece67a43fc0056ef438438730d9581954b43.json) · `example:bnbc:2020:p06:MINIMUM-ROOF-LIVE-LOAD`
+- [Table 6.2.4 · suggested grid](../records/c0/c0c769742ffa7e6a9bfdff3d752a267c19a9d5089404dcb534645697709f1fb8.json) · `grids:bnbc:2020:p06:table:6.2.4:at:pdf-0072-line-0010-char-0000:unreviewed`
+- [Table 6.2.5](../records/88/88982e92e4c9b88a2c3d49b2177a16864f9017d560252c5c337f31b427a54bd1.json) · `example:bnbc:2020:p06:BARRIER-LIVE-LOADS`
+- [Table 6.2.5 · suggested grid](../records/df/dfed3ca54c38f01c13125e550df9f7762de9939405db84fc6d54231205f91cc3.json) · `grids:bnbc:2020:p06:table:6.2.5:at:pdf-0073-line-0026-char-0000:unreviewed`
+- [Table 6.2.6 · suggested grid](../records/1a/1a1838f1bd2d350962f3886e0cd1f4ca757a4dd387ad8a12dbe2186a6ad33183.json) · `grids:bnbc:2020:p06:table:6.2.6:at:pdf-0074-line-0017-char-0000:unreviewed`
+- [Table 6.2.7](../records/c0/c0435d64011a22d11208c70ea81d0a819a4927be4ff9f5f7387f3d3a53893fca.json) · `example:bnbc:2020:p06:LIVE-LOAD-ELEMENT-FACTOR`
+- [Table 6.2.7 · suggested grid](../records/6b/6bf2bf6d539ac7dcc43608613524e05e162ed9fba89a343688ab5738adaf462d.json) · `grids:bnbc:2020:p06:table:6.2.7:at:pdf-0075-line-0034-char-0000:unreviewed`
+- [Table 6.2.8 · suggested grid](../records/e6/e62d7b08d010846fd27b847645406128de55ddb8640960513379e3f2e9ad81d7.json) · `grids:bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:unreviewed`
+- [Table 6.2.9](../records/87/87d5c939bf4540c18cd0d0e702112d943da7b5d9063ac34b79b201f9992a5c09.json) · `example:bnbc:2020:p06:WIND-IMPORTANCE`
+- [Table 6.2.9 · suggested grid](../records/bb/bbd22eb01cff511dea5a61bbe3d498bc97e5cd89cfe994d96ac5145d7adbd095.json) · `grids:bnbc:2020:p06:table:6.2.9:at:pdf-0134-line-0033-char-0000:unreviewed`
+- [Table 6.3.1](../records/62/6209ceea25d96fd2cba7db423e95eb6620a151c84541e1a5c3577e4600c5cefd.json) · `example:bnbc:2020:p06:SOIL-PARTICLE-SIZE-BANDS`

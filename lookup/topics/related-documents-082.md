@@ -1,0 +1,42 @@
+# related-documents
+
+- [6.2.2.3 গণপরিবহন ব্যবস্থা](../records/3d/3d65a62d098568c063a07a3f425d29bdd8b2d23566ea86b51b3bd9f0b887a4c7.json) · `dap:2022-2035:v1:pdf:0350`
+- [6.2.2.3 গণপরিবহন ব্যবস্থা](../records/40/408317afc41262d187bdc25fa5ff7b131ec09a26fd49c4b643f5e6e86a5e7e07.json) · `dap:2022-2035:v1:pdf:0350:region:000`
+- [6.2.2.4 সড়ক নেটওয়ার্ক পরিকল্পনা](../records/a1/a1e89f507f62194a2c20346e023acda3ae2487833f90c6c7db0b9d978d6cbcd0.json) · `dap:2022-2035:v1:pdf:0359`
+- [6.2.2.4 সড়ক নেটওয়ার্ক পরিকল্পনা](../records/4c/4cceb9ab3477ae910e62cf334ac405d4a507f222b741dfe6bf4ec9d92ca37f43.json) · `dap:2022-2035:v1:pdf:0359:region:000`
+- [6.2.3 ন�ৌপথের সমন্বয়ে ব্লু নেটওয়ার্ক (Blue Network) প্রতিষ্ঠা](../records/b1/b1d8ec35ceccfe70b26c9a9dd2b673b4fa8879fdaa8ac3a57d875075fec9a59b.json) · `dap:2022-2035:v1:pdf:0373`
+- [6.2.3 ন�ৌপথের সমন্বয়ে ব্লু নেটওয়ার্ক (Blue Network) প্রতিষ্ঠা](../records/2e/2e4c8d04288558a3dce0910eec30949abb208feadc1244f161da75f68b35e25a.json) · `dap:2022-2035:v1:pdf:0373:region:000`
+- [6.2.3.1 বৃ ত্তাকার ন�ৌপথ](../records/1c/1c63aa95d031ab3b77087c014bd57f0d1586c8c452c1ede91cb4b9d86cb7b911.json) · `dap:2022-2035:v1:pdf:0375`
+- [6.2.3.1 বৃ ত্তাকার ন�ৌপথ](../records/c5/c5bce453d5bed47cfff237bedd1971538787d777d6f817381beff1c305834f2b.json) · `dap:2022-2035:v1:pdf:0375:region:000`
+- [6.2.3.2 ন�ৌপথের বাস্তবায়ন পর্ব](../records/1e/1e08dd0d87e39fd3525b64e6a2b8321e84f17eee88d6dded3c6ec5003633005a.json) · `dap:2022-2035:v1:pdf:0377`
+- [6.2.3.2 ন�ৌপথের বাস্তবায়ন পর্ব](../records/9f/9f863885436a699cac75d0ad5f746c4cb83d5642c3902d30eb098b7eb8d06677.json) · `dap:2022-2035:v1:pdf:0377:region:000`
+- [6.2.4 রেলপথ](../records/d9/d9c5a824d2b492705bea8fd402aa3da2b787c23210b4db20cb459bbe91c5d45c.json) · `dap:2022-2035:v1:pdf:0379`
+- [6.2.4 রেলপথ](../records/af/af5a8fec658acc137f38bee3346ec45b4b0b64b30abf4671f58d8367e4fac06f.json) · `dap:2022-2035:v1:pdf:0379:region:001`
+- [6.2.4.1 ঢাকা-মাওয়া রেলপথ](../records/e6/e612d8c283b52841c055399c9ced9c0ad3e8e2c2917655ae4da7143ee88045a9.json) · `dap:2022-2035:v1:pdf:0379:region:007`
+- [6.2.4.2 ঢাকা-আরিচা রেলপথ](../records/0c/0c73f63cfa0b1ae201c3f315e32784afac5be3e111ad751e845e05ee5fa23891.json) · `dap:2022-2035:v1:pdf:0379:region:005`
+- [6.22 প্রস্তাবিত এলিভেটেড এক্সপ্রেসওয়ে ও বিদ্যমান উড়াল সড়ক](../records/af/afc96fb52b99b74b20394d44112a3aad012776a5f27bf03914b76fee891619f0.json) · `dap:2022-2035:v1:pdf:0370`
+- [6.22 প্রস্তাবিত এলিভেটেড এক্সপ্রেসওয়ে ও বিদ্যমান উড়াল সড়ক](../records/da/daf02926f28710340912d0c3f719322940da0732e64bd835ea180e4c1b1b5b4f.json) · `dap:2022-2035:v1:pdf:0370:region:001`
+- [6.23 রাজউক পরিকল্পনা এলাকায় প্রস্তাবিত রাস্তার বাস্তবায়ন পর্ব](../records/40/40b93bb79a89bdd9a6b2094f0089d22e09d2b51542b6b9a0b554246f516aaf89.json) · `dap:2022-2035:v1:pdf:0372`
+- [6.23 রাজউক পরিকল্পনা এলাকায় প্রস্তাবিত রাস্তার বাস্তবায়ন পর্ব](../records/37/378295c8069db03209de689bc5f8d2ef6086e9f7c7ddbd2827cbf55306a37d88.json) · `dap:2022-2035:v1:pdf:0372:region:001`
+- [6.24 রাজউক পরিকল্পনা এলাকায় প্রস্তাবিত ন�ৌপথের (ব্লু নেটওয়ার্ক)](../records/ac/ac41d72823d41a9294b42ebea7041065206bd5c2eeb88514987c036baec98eac.json) · `dap:2022-2035:v1:pdf:0374`
+- [6.24 রাজউক পরিকল্পনা এলাকায় প্রস্তাবিত ন�ৌপথের (ব্লু নেটওয়ার্ক)](../records/29/29f04490114cf5586d7b626a2440b4d0f4256f3828903653b9dd00e95869bcd9.json) · `dap:2022-2035:v1:pdf:0374:region:001`
+- [6.25 প্রস্তাবিত বৃ ত্তাকার ন�ৌপথ](../records/e6/e63a4e13c4e3e02942a818a709f3c08e96e7323c604c8529c5157f7adc8fb210.json) · `dap:2022-2035:v1:pdf:0376`
+- [6.25 প্রস্তাবিত বৃ ত্তাকার ন�ৌপথ](../records/c0/c04862228f02baee84e76643a6cc80e7fd8498a131255bc80b4afd1086ddfb52.json) · `dap:2022-2035:v1:pdf:0376:region:001`
+- [6.27 রাজউক পরিকল্পনা এলাকায় প্রস্তাবিত রেল পথ](../records/2e/2e876a741dbfed4be9fbd52ca7b49722d3196f4867e022551f034ac45b5ccc77.json) · `dap:2022-2035:v1:pdf:0380`
+- [6.27 রাজউক পরিকল্পনা এলাকায় প্রস্তাবিত রেল পথ](../records/fc/fc2daf0cc798bd708dc33009deaef17c33734f629db3f6bd7d347908c4798316.json) · `dap:2022-2035:v1:pdf:0380:region:001`
+- [6.29 নিম্ন ও নিম্ন মধ্যবিত্তের আবাসন ব্যবস্থা উন্নয়নের সম্ভাব্য স্থান](../records/d8/d8a2631b197f1caf571ca4536c5b74526acf202b3331e7dea0faa6bf165764f1.json) · `dap:2022-2035:v1:pdf:0386`
+- [6.3 রাজউক আওতাধীন এলাকায় প্রস্তাবিত পার্ক](../records/73/7344aef84aec9802bfcfb5504c3ded474e22f598efdcc687f29db54bc0cb64e4.json) · `dap:2022-2035:v1:pdf:0326`
+- [6.3 রাজউক আওতাধীন এলাকায় প্রস্তাবিত পার্ক](../records/cd/cdff5a894b96ee637210e4e852f86c294fcb4ac1864284a6d7f669913c9bc790.json) · `dap:2022-2035:v1:pdf:0326:region:001`
+- [6.3 শিল্পকারখানার জন্য নির্দেশনা](../records/77/777578f20807d243ceb2bcba3695cb03eb9b2591318bb9bbcd54e4eb150d89f5.json) · `dap:2022-2035:v1:pdf:0381`
+- [6.3 শিল্পকারখানার জন্য নির্দেশনা](../records/a4/a44f7f1c33fc2f5fb1cb8aa017bcb7badeeb746a461a5288f5b5afc7c0489713.json) · `dap:2022-2035:v1:pdf:0381:region:000`
+- [6.4 সাশ্রয়ী আবাসন উন্নয়ন](../records/69/69b40e591ae93844cafe34f5c30e038b5b5fd121b8fdaea4aee308895da917dc.json) · `dap:2022-2035:v1:pdf:0383`
+- [6.4 সাশ্রয়ী আবাসন উন্নয়ন](../records/df/df47668170943cb8934bcaee11432765b682262d0a9dae6d150fc50e81094de0.json) · `dap:2022-2035:v1:pdf:0383:region:000`
+- [6.5 বিদ্যমান ও প্রস্তাবিত পয়ঃবর্জ্য পরিশ�োধন প্ল্যান্টের অবস্থান](../records/92/92af83ec92dac47b71591c4254242d24791a2bf189032edc5097eee7e46ec704.json) · `dap:2022-2035:v1:pdf:0330`
+- [6.5 বিদ্যমান ও প্রস্তাবিত পয়ঃবর্জ্য পরিশ�োধন প্ল্যান্টের অবস্থান](../records/92/92c56fb7c6efa5aa7c6e503e1c9814bd817b069c765eaefbe0d2039c4e9631cf.json) · `dap:2022-2035:v1:pdf:0330:region:001`
+- [7.0 বাস্তবায়ন পরিকল্পনা](../records/66/66a2a6a47b4c19a62698211d0b36a8937fcd265266778552e09c13e8cec353aa.json) · `dap:2022-2035:v1:pdf:0041`
+- [7.0 বাস্তবায়ন পরিকল্পনা](../records/b0/b0a75196202ce2a3c0c0c74376a6dcd6bd58515e4aaac91e992444f6b467e41a.json) · `dap:2022-2035:v1:pdf:0041:region:000`
+- [7.1 বিদ্যমান অবস্থা বিশ্লেষণ এবং সমন্বয়](../records/ae/ae04c069872dcc350405a95b90acdd909749277b05745ff1e126e57de0f22fe3.json) · `dap:2022-2035:v1:pdf:0390`
+- [7.1 বিদ্যমান অবস্থা বিশ্লেষণ এবং সমন্বয়](../records/da/da35c2f14ecb69d127207680cdc8ba40fcf36a755c352f0dc78ba4e8c4f6bf55.json) · `dap:2022-2035:v1:pdf:0390:region:000`
+- [7.1.1 সমন্বয় (Coordination)](../records/a0/a0a9f9d9c4c8ff6e5e73ad49daa736c53d5b12b9eb8b03f6603f983533a11b88.json) · `dap:2022-2035:v1:pdf:0390:region:001`
+- [7.2 পরিকল্পনা, প্রচার, প্রসার, সমন্বয় ও হালনাগাদকরণ](../records/da/da20b5043ec9c722f701091e028a022569c028ae2d085e0bc4f4fba23b9906d0.json) · `dap:2022-2035:v1:pdf:0390:region:008`
+- [7.2.1 পরিকল্পনার প্রচার, প্রসার এবং সমন্বয় (Plan Dissemination)](../records/6a/6af2727b4adf2bd29faea187481fe21102bdab86941e846d75b6c8a32c8ed3d0.json) · `dap:2022-2035:v1:pdf:0390:region:010`

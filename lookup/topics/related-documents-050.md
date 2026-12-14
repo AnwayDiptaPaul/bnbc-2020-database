@@ -1,0 +1,42 @@
+# related-documents
+
+- [Proposed civic facilities · Educational Institution + playground](../records/7b/7bbf999cf97ef9671d9aff974ecced9dbd0226cef12ab2babe8c25e5d2b507f7.json) · `dap:2022-2035:v1:table:5.26:band:31`
+- [Proposed civic facilities · Eidgah](../records/cf/cfc42e93cfb4372bd9dfc42bba45b2e48f5d7165657168944515b90fe8c58637.json) · `dap:2022-2035:v1:table:5.26:band:9`
+- [Proposed civic facilities · Graveyard](../records/06/06c9923532c2c62cbb4d99d5e1238d9db2042c3449d73720f1f3357116fb0026.json) · `dap:2022-2035:v1:table:5.26:band:7`
+- [Proposed civic facilities · Green fringe area for cultivation](../records/d7/d7af3efee57d98bf78ebb5cfe7e38b165f867ccc47b9b66788ad3630ab5a0c92.json) · `dap:2022-2035:v1:table:5.26:band:21`
+- [Proposed civic facilities · Hotel/Motel](../records/88/887ab092af43d0083d1674ac000528651ad2e15acca5edfb8f947b6bac71037b.json) · `dap:2022-2035:v1:table:5.26:band:16`
+- [Proposed civic facilities · Katcha Bazar + Slaughter House](../records/90/90caca53777e9c74044903581ee3c82c6394332adfd889c82b15894d3eb17091.json) · `dap:2022-2035:v1:table:5.26:band:14`
+- [Proposed civic facilities · Kutcha Bazar](../records/b3/b3b7af8e1a93b00d49d589fabc0642c929337fa4ed916f035f3cca2b804559fb.json) · `dap:2022-2035:v1:table:5.26:band:25`
+- [Proposed civic facilities · Land Conserve for water Pump/Electricity substation](../records/93/93697dd391f8c0df1759a14c2592f3d27a393e5d61f70594ce35d40b9b3ee004.json) · `dap:2022-2035:v1:table:5.26:band:30`
+- [Proposed civic facilities · Market/Shopping Complex/ Multiplex](../records/58/581d413fbe4d3e0239fee3d63b3403a20532b94199b65fe4d01d80e90ce78d07.json) · `dap:2022-2035:v1:table:5.26:band:26`
+- [Proposed civic facilities · Monument](../records/86/860f727c4d7b6d0cf23f5f237c1ce675c58fed5311a7fefc3d7946dd30163fcd.json) · `dap:2022-2035:v1:table:5.26:band:1`
+- [Proposed civic facilities · Mosque](../records/46/463994537b7577e9d96fbf2e9a6e878fa97a1270053ed735b976a35b1a032d75.json) · `dap:2022-2035:v1:table:5.26:band:10`
+- [Proposed civic facilities · Other Spaces](../records/04/0413ef569759bc86d37b956d63b3a5b44831129dc430236b034cc7981e3191f0.json) · `dap:2022-2035:v1:table:5.26:band:35`
+- [Proposed civic facilities · Park + green area](../records/bf/bf56b391b78094bad9a7b6c5b8333e6f8b425a1b1064c422c0300d840533ee69.json) · `dap:2022-2035:v1:table:5.26:band:23`
+- [Proposed civic facilities · Permanent Cattle Market](../records/15/15f72d18d74004daac81933053b527aa781cec24aa96bb386a9ffca219980368.json) · `dap:2022-2035:v1:table:5.26:band:34`
+- [Proposed civic facilities · Plantation](../records/4e/4ecf6948b12be8a408385b3d673b6c075e9281ef3762a047e58c207d1fa870ed.json) · `dap:2022-2035:v1:table:5.26:band:22`
+- [Proposed civic facilities · Public Toilet](../records/3e/3e92bad93474e0dc9cc057183980a2a5b5c070a35e8c56e274debc90bc737502.json) · `dap:2022-2035:v1:table:5.26:band:29`
+- [Proposed civic facilities · Resources Recovery Facility](../records/f7/f75e836e622684dc2bd2f1357e85b22a17669a0b390e9bea1ebb3133f2f05115.json) · `dap:2022-2035:v1:table:5.26:band:19`
+- [Proposed civic facilities · Secondary Transfer Station (STS)](../records/36/363e41a068d0c6ff34d6e4fd203d5f4f6c4edd97819f948eec373e5731d7441a.json) · `dap:2022-2035:v1:table:5.26:band:18`
+- [Proposed civic facilities · Space for Poor/Street Children](../records/a6/a64569530c19c8a024c1eecf1e20de3707dc7fe2f0b42a04e23c876b02755851.json) · `dap:2022-2035:v1:table:5.26:band:28`
+- [Proposed civic facilities · Specialized Hospital](../records/e8/e8a756ce574859f4fe449e600f80f0a6048be9e0876db51180aca89e7ea75cd7.json) · `dap:2022-2035:v1:table:5.26:band:15`
+- [Proposed civic facilities · Staff Quarter](../records/ef/ef2fca05a936ed0132979385fb34e69eb0ed642a061719ac008c8c15a6ecd23c.json) · `dap:2022-2035:v1:table:5.26:band:4`
+- [Proposed civic facilities · Sweeper Colony](../records/46/46e6c461003e1042685d4a31edce64745ecca72c22b299442f07ec033db0f6bc.json) · `dap:2022-2035:v1:table:5.26:band:5`
+- [Proposed civic facilities · Total](../records/b2/b270c8f91a92bddd564e23d6dfed33313d3510d6d23768117d6188b21a3fec3e.json) · `dap:2022-2035:v1:table:5.26:band:36`
+- [Proposed civic facilities · Truck/Bus Terminal/Railway Station](../records/96/966eb4400b9655b61cb0b696485d980e756f7ca271e071f2df28b961de75b5be.json) · `dap:2022-2035:v1:table:5.26:band:32`
+- [Proposed civic facilities · Urban Primary Health Care/ EPI Center](../records/ae/ae44c8f22f1b3f6542205145a95ee00e8abf89156945e6de83aa0b08ac7c1ab8.json) · `dap:2022-2035:v1:table:5.26:band:12`
+- [Proposed civic facilities · Veterinary Hospital](../records/49/490c049a39d386105a6f1064047d820a0204381027c36e88f10d9cd8ce08cd55.json) · `dap:2022-2035:v1:table:5.26:band:17`
+- [Proposed civic facilities · Ward Office](../records/cb/cbb291b0b92e6f1e20e8aeef0ba1f01d97c3f757c12804137ae69d829cae4e7e.json) · `dap:2022-2035:v1:table:5.26:band:3`
+- [Proposed civic facilities · Waste Collection Points](../records/fb/fbfc9dfb630fdf56916f2d025cd085b64cef91117f40232c97627c28d86c1d1e.json) · `dap:2022-2035:v1:table:5.26:band:20`
+- [Proposed civic facilities · Zonal Health Center](../records/8b/8b2383a10d413ebb95b1085b799b537d1a8d70019e12499f52bd2c90d635ea9b.json) · `dap:2022-2035:v1:table:5.26:band:13`
+- [Proposed civic facilities · Zone Office](../records/c5/c50bb24a47454fd0f2b920ddd356075387dd6696c434852389a1df95e98e975f.json) · `dap:2022-2035:v1:table:5.26:band:2`
+- [Proposed regional, water-based and ecological parks · আটিবাজার (শেখ রাসেল) জলকেন্দ্রিক বিনোদনমলকূ পার্ক](../records/06/0608ebc596d78c00d49100c460050a19fb0af4d1eff91fb1698b3d624f490ad4.json) · `dap:2022-2035:v1:table:6.12:band:28`
+- [Proposed regional, water-based and ecological parks · আমিন বাজার পার্ক](../records/31/3142e3bc21d6e4dabf135b49c6d493f1b9a9e6f100d4aa3839d23f1f38a28946.json) · `dap:2022-2035:v1:table:6.12:band:87`
+- [Proposed regional, water-based and ecological parks · আলিরটেক জলকেন্দ্রিক বিনোদনমলকূ পার্ক](../records/e5/e53ea0c5dc3e913420a6467347f5a1b0a246db6fec6d1e4f9afc41bd444a1572.json) · `dap:2022-2035:v1:table:6.12:band:39`
+- [Proposed regional, water-based and ecological parks · উত্তরখান জলকেন্দ্রিক ইক�োপার্ক](../records/5f/5fe78411ac43f7936b0be5498904c34e11c57b39fb0a6a1751c6b29a436261b0.json) · `dap:2022-2035:v1:table:6.12:band:65`
+- [Proposed regional, water-based and ecological parks · উত্তরখান জলকেন্দ্রিক বিনোদনমলকূ পার্ক](../records/6e/6ecddcff79943330d20dda4db012ee590cb676394fa39ada7d125d05e50b85cc.json) · `dap:2022-2035:v1:table:6.12:band:46`
+- [Proposed regional, water-based and ecological parks · কলতাসুতি জলকেন্দ্রিক বিনোদনমলকূ পার্ক](../records/e6/e6bfa1fe0f2badc4b723831af76a9ffeea29d74c0c1adda9cb827524bf461d2f.json) · `dap:2022-2035:v1:table:6.12:band:36`
+- [Proposed regional, water-based and ecological parks · কলাতিয়া-তারানগর জলকেন্দ্রিক (সিরাজনগর বিল) বিনোদনমলকূ পার্ক](../records/91/91e238958a8ec8f33873e191e0ce5b72bba4fd42ccd4eab5a5483a0b5df8c21e.json) · `dap:2022-2035:v1:table:6.12:band:25`
+- [Proposed regional, water-based and ecological parks · কল্যাণপরু জলকেন্দ্রিক বিনোদনমলকূ পার্ক](../records/98/98c1ed393d143eaa29c48aa2ea2a6d6dc59bfb94c5f26aa9d2c6fe4cb33e2a66.json) · `dap:2022-2035:v1:table:6.12:band:20`
+- [Proposed regional, water-based and ecological parks · কাউন্দিয়া কেন্দ্রীয় পার্ক](../records/18/181e6290a0fe1afc517f5a839c70bbe32e2196db52df4bb45684b64209961427.json) · `dap:2022-2035:v1:table:6.12:band:85`
+- [Proposed regional, water-based and ecological parks · কাউন্দিয়া জলকেন্দ্রিক বিনোদনমলকূ পার্ক](../records/82/82121e236f05d15660cbf998b3ccf9245f91a200763d546743c1167ead134da9.json) · `dap:2022-2035:v1:table:6.12:band:31`

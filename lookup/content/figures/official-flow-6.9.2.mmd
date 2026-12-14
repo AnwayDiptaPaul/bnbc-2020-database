@@ -1,0 +1,12 @@
+%% BNBC 2020 Part VI, Figure 6.9.2, PDF 698. Transcription of the printed diagram.
+flowchart TB
+    Start["Verification of Safety"] --> Resistance["Design Resistance R"]
+    Start --> Action["Design Action Effect"]
+    Resistance --> Material["Characteristic value of material strength: f_k, γ_m"]
+    Material --> Limit["Resistance: R(f_d), γ_b"]
+    Limit --> DesignResistance["Design resistance: R_d = R(f_d)/γ_b"]
+    Action --> Characteristic["Characteristic value of action: F_k, γ_f"]
+    Characteristic --> Effect["Action effect: S(F_d), γ_a"]
+    Effect --> DesignAction["Design action effect: S_d = γ_a S(F_d)"]
+    DesignResistance --> Check["Verification: γ_i S_d / R_d ≤ 1.0"]
+    DesignAction --> Check

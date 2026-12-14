@@ -1,0 +1,20 @@
+%% Derived from BNBC 2020 Part VI §§6.2.5.3.1–6.2.5.3.4, PDF 434–436.
+flowchart TD
+    A{"Nonprestressed two-way construction designed under §6.5 and meeting §6.5.6.1.2? · §6.2.5.3.1, PDF 434"}
+    A -->|Yes| B{"Use the explicitly permitted calculated-deflection route?"}
+    A -->|No or unknown| M["Establish the applicable provisions before using this workflow"]
+    B -->|Yes| C["Compute deflection for panel shape and size, support conditions and edge restraints. Use the concrete modulus, effective inertia and long-term provisions in §6.2.5.3.4 · PDF 436"]
+    C --> N{"Do all applicable computed deflections meet the Table 6.6.2 limits and notes? · PDF 435"}
+    N -->|Yes| O["The calculated-deflection route permits a thickness below the usual minimum · §6.2.5.3.4, PDF 436"]
+    N -->|No or unknown| P["The thinner slab has not met the conditions for this route. Revise the design or check the applicable minimum-thickness provisions"]
+    B -->|No| D{"Do beams span between supports on all sides?"}
+    D -->|No| K{"Is the long-to-short span ratio at most 2? · §6.2.5.3.2, PDF 434"}
+    D -->|Yes| F{"Mean beam stiffness ratio α_fm · §6.2.5.3.3, PDF 436"}
+    F -->|At most 0.2| K
+    F -->|Over 0.2 through 2.0| G["Apply Eq. 6.6.5 and the printed 125 mm minimum · PDF 436"]
+    F -->|Over 2.0| H["Apply Eq. 6.6.6 and the printed 90 mm minimum · PDF 436"]
+    G --> I["At discontinuous edges provide an edge beam with stiffness ratio at least 0.80 or increase the required thickness by at least 10 percent · PDF 436"]
+    H --> I
+    K -->|Yes| E["Apply Table 6.6.3 with its panel, beam, steel and span notes · PDF 434–436"]
+    K -->|No| L["Stop the Table 6.6.3 route and check the applicable provisions for the project · §6.2.5.3.1–.2, PDF 434"]
+    E --> J["Also check the §6.2.5.3.2 absolute minimum. The lower minimum applies only to drop panels defined by §6.5.2.5 · PDF 434"]

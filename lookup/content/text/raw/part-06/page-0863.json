@@ -1,0 +1,2114 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3911\n10.10.3.6 Tension and shear strength of bolts and threaded parts\nThe design tension or shear strength, R and the allowable tension or shear strength, R /,\nn n\nof a snug-tightened or pretensioned high-strength bolt or threaded part shall be determined\naccording to the limit states of tensile rupture and shear rupture as follows:\n(6.10.168)\nJ(cid:11) = (cid:11)(cid:1)(cid:2)\n= 0.75 (LRFD) = 2.00 (ASD)\n{ Ω\nWhere,\n= nominal tensile stress , or shear stress, from Table 6.10.10, MPa\n(cid:11) (cid:11)(cid:12) (cid:11)(cid:13)\n= nominal unthreaded body area of bolt or threaded part (for upset rods, see\n(cid:1)(cid:2)\nfootnote d, Table 6.10.10, mm2\nThe required tensile strength shall include any tension resulting from prying\naction produced by deformation of the connected parts.\n10.10.3.7 Combined tension and shear in bearing-type connection\nThe available tensile strength of a bolt subjected to combined tension and shear shall be\ndetermined according to the limit states of tension and shear rupture as follows:\n(6.10.169)\n*\nJ(cid:11) = (cid:11)(cid:12)(cid:1)(cid:2)\n= 0.75 (LRFD) = 2.00 (ASD)\n{ Ω\nWhere,\n= nominal tensile stress modified to include the effects of shearing stress, MPa\n*\n(cid:11)(cid:12)\n(6.10.170a)\n* K¨›\n(cid:11)(cid:12) = 1.3 (cid:11)(cid:12) − W(cid:13) — (cid:11)(cid:12)( )\n(cid:6) K¨ø LRFD\n(6.10.170b)\n* (cid:14) K¨›\n(cid:11)(cid:12) = 1.3 (cid:11)(cid:12) − W(cid:13) — (cid:11)(cid:12)(A )\n(cid:6) K¨ø SD\n= nominal tensile stress from Table 6.10.10, MPa\n(cid:11)(cid:12)\n= nominal shear stress from Table 6.10.10, MPa\n(cid:11)(cid:13)\n= the required shear stress, MPa\nW(cid:13)\nThe available shear stress of the fastener shall equal or exceed the required shear strength\nper unit area, .\nW(cid:13)\nBNBC 2020 Part VI Chapter 10",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.95318,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.95318,
+            83.8923
+          ],
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213911"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3911"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.05288,
+        387.17721,
+        107.3817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            97.05288,
+            163.92089,
+            107.01288
+          ],
+          "font": "MVZVLT+Calibri",
+          "size": 9.96,
+          "text": "10.10.3.6"
+        },
+        {
+          "bbox": [
+            171.00123,
+            97.4214,
+            387.17721,
+            107.3817
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Tensionandshearstrengthofboltsandthreadedparts"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "MVZVLT+Calibri",
+          "size": 9.96
+        },
+        {
+          "characters": 46,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "10.10.3.6 Tension and shear strength of bolts and threaded parts"
+    },
+    {
+      "bbox": [
+        125.9999,
+        121.4217,
+        485.84489,
+        131.3817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            121.4217,
+            270.34407,
+            131.3817
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Thedesigntensionorshearstrength,"
+        },
+        {
+          "bbox": [
+            272.4042,
+            121.4217,
+            277.5835,
+            131.3817
+          ],
+          "font": "ORLDDM+Symbol",
+          "size": 9.96,
+          "text": ""
+        },
+        {
+          "bbox": [
+            277.56438,
+            121.4217,
+            475.68312,
+            131.3817
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Randtheallowabletensionorshearstrength,R/"
+        },
+        {
+          "bbox": [
+            475.68312,
+            121.4217,
+            483.31786,
+            131.3817
+          ],
+          "font": "ORLDDM+Symbol",
+          "size": 9.96,
+          "text": ""
+        },
+        {
+          "bbox": [
+            483.35962,
+            121.4217,
+            485.84489,
+            131.3817
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": ","
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "ORLDDM+Symbol",
+          "size": 9.96
+        },
+        {
+          "characters": 74,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "The design tension or shear strength, R and the allowable tension or shear strength, R /,"
+    },
+    {
+      "bbox": [
+        284.15982,
+        125.1135,
+        472.91351,
+        131.5935
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            284.15982,
+            125.1135,
+            472.91351,
+            131.5935
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 6.48,
+          "text": "nn"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "n n"
+    },
+    {
+      "bbox": [
+        125.98992,
+        138.9417,
+        485.97914,
+        148.9017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98992,
+            138.9417,
+            485.97914,
+            148.9017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ofasnug-tightenedorpretensionedhigh-strengthboltorthreadedpartshallbedetermined"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 79,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "of a snug-tightened or pretensioned high-strength bolt or threaded part shall be determined"
+    },
+    {
+      "bbox": [
+        125.99022,
+        156.2217,
+        425.33255,
+        166.1817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99022,
+            156.2217,
+            425.33255,
+            166.1817
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "accordingtothelimitstatesoftensileruptureandshearruptureasfollows:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "according to the limit states of tensile rupture and shear rupture as follows:"
+    },
+    {
+      "bbox": [
+        444.36516,
+        180.9416,
+        486.07846,
+        190.9017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            444.36516,
+            180.9416,
+            486.07846,
+            190.9017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.168)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "(6.10.168)"
+    },
+    {
+      "bbox": [
+        198.00014,
+        192.5139,
+        247.08666,
+        203.5539
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00014,
+            192.5139,
+            205.01926,
+            203.5539
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "J"
+        },
+        {
+          "bbox": [
+            204.84012,
+            193.7739,
+            210.04817,
+            201.8139
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            213.72022,
+            192.5139,
+            221.95143,
+            203.5539
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "="
+        },
+        {
+          "bbox": [
+            229.44029,
+            193.7739,
+            234.64834,
+            201.8139
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            235.3201,
+            192.5139,
+            242.29514,
+            203.5539
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            242.27985,
+            193.7739,
+            247.08666,
+            201.8139
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 9,
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "J(cid:11) = (cid:11)(cid:1)(cid:2)"
+    },
+    {
+      "bbox": [
+        171.95894,
+        205.6616,
+        303.3098,
+        215.6216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            171.95894,
+            205.6616,
+            303.3098,
+            215.6216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=0.75(LRFD)=2.00(ASD)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "= 0.75 (LRFD) = 2.00 (ASD)"
+    },
+    {
+      "bbox": [
+        161.999,
+        217.0706,
+        246.19497,
+        227.6306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.999,
+            217.0706,
+            246.19497,
+            227.6306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "{Ω"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "{ Ω"
+    },
+    {
+      "bbox": [
+        125.99454,
+        229.3016,
+        155.12409,
+        239.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99454,
+            229.3016,
+            155.12409,
+            239.2616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        178.55951,
+        250.4216,
+        470.37891,
+        260.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.55951,
+            250.4216,
+            470.37891,
+            260.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=nominaltensilestress,orshearstress,fromTable6.10.10,MPa"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "= nominal tensile stress , or shear stress, from Table 6.10.10, MPa"
+    },
+    {
+      "bbox": [
+        166.43955,
+        262.9706,
+        367.02259,
+        270.5306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            166.43955,
+            262.9706,
+            367.02259,
+            270.5306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 40,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "(cid:11) (cid:11)(cid:12) (cid:11)(cid:13)"
+    },
+    {
+      "bbox": [
+        178.56011,
+        271.9016,
+        486.01105,
+        281.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.56011,
+            271.9016,
+            486.01105,
+            281.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=nominalunthreadedbodyareaofboltorthreadedpart(forupsetrods,see"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "= nominal unthreaded body area of bolt or threaded part (for upset rods, see"
+    },
+    {
+      "bbox": [
+        161.99903,
+        283.3106,
+        173.23908,
+        293.8706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99903,
+            283.3106,
+            168.67081,
+            293.8706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            168.71924,
+            284.4506,
+            173.23908,
+            292.0106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 7,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "(cid:1)(cid:2)"
+    },
+    {
+      "bbox": [
+        161.99903,
+        288.6734,
+        286.91315,
+        299.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99903,
+            289.4216,
+            283.62789,
+            299.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "footnoted,Table6.10.10,mm"
+        },
+        {
+          "bbox": [
+            283.67931,
+            288.6734,
+            286.91315,
+            295.1534
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 6.48,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 6.48
+        },
+        {
+          "characters": 25,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "footnote d, Table 6.10.10, mm2"
+    },
+    {
+      "bbox": [
+        161.99595,
+        309.7016,
+        485.98053,
+        319.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99595,
+            309.7016,
+            485.98053,
+            319.6616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Therequiredtensilestrengthshallincludeanytensionresultingfromprying"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "The required tensile strength shall include any tension resulting from prying"
+    },
+    {
+      "bbox": [
+        161.99671,
+        326.9816,
+        383.02597,
+        336.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99671,
+            326.9816,
+            383.02597,
+            336.9416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "actionproducedbydeformationoftheconnectedparts."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 47,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "action produced by deformation of the connected parts."
+    },
+    {
+      "bbox": [
+        125.99524,
+        356.13308,
+        394.27161,
+        366.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99524,
+            356.13308,
+            163.91623,
+            366.09308
+          ],
+          "font": "MVZVLT+Calibri",
+          "size": 9.96,
+          "text": "10.10.3.7"
+        },
+        {
+          "bbox": [
+            170.99657,
+            356.5016,
+            394.27161,
+            366.4616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Combinedtensionandshearinbearing-typeconnection"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "MVZVLT+Calibri",
+          "size": 9.96
+        },
+        {
+          "characters": 47,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "10.10.3.7 Combined tension and shear in bearing-type connection"
+    },
+    {
+      "bbox": [
+        125.99524,
+        379.6616,
+        486.03319,
+        389.6216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99524,
+            379.6616,
+            486.03319,
+            389.6216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Theavailabletensilestrengthofaboltsubjectedtocombinedtensionandshearshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "The available tensile strength of a bolt subjected to combined tension and shear shall be"
+    },
+    {
+      "bbox": [
+        125.99524,
+        396.9416,
+        444.29831,
+        406.9016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99524,
+            396.9416,
+            444.29831,
+            406.9016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "determinedaccordingtothelimitstatesoftensionandshearruptureasfollows:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "determined according to the limit states of tension and shear rupture as follows:"
+    },
+    {
+      "bbox": [
+        444.36518,
+        421.4215,
+        486.07814,
+        431.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            444.36518,
+            421.4215,
+            486.07814,
+            431.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.169)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "(6.10.169)"
+    },
+    {
+      "bbox": [
+        232.08029,
+        427.8938,
+        234.9371,
+        435.9338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            232.08029,
+            427.8938,
+            234.9371,
+            435.9338
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "*"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "*"
+    },
+    {
+      "bbox": [
+        198.00017,
+        432.9938,
+        251.76678,
+        444.0338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00017,
+            432.9938,
+            205.01929,
+            444.0338
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "J"
+        },
+        {
+          "bbox": [
+            204.84015,
+            434.2538,
+            210.04819,
+            442.2938
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            213.72024,
+            432.9938,
+            221.95146,
+            444.0338
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "="
+        },
+        {
+          "bbox": [
+            230.40049,
+            434.3738,
+            239.21148,
+            442.4138
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)"
+        },
+        {
+          "bbox": [
+            240.00022,
+            432.9938,
+            246.97526,
+            444.0338
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            246.95997,
+            434.2538,
+            251.76678,
+            442.2938
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 9,
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "J(cid:11) = (cid:11)(cid:12)(cid:1)(cid:2)"
+    },
+    {
+      "bbox": [
+        207.95909,
+        446.3815,
+        339.30995,
+        456.3415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            207.95909,
+            446.3815,
+            339.30995,
+            456.3415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=0.75(LRFD)=2.00(ASD)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "= 0.75 (LRFD) = 2.00 (ASD)"
+    },
+    {
+      "bbox": [
+        197.99915,
+        457.7905,
+        282.19512,
+        468.3505
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99915,
+            457.7905,
+            282.19512,
+            468.3505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "{Ω"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "{ Ω"
+    },
+    {
+      "bbox": [
+        125.99323,
+        470.0215,
+        155.12268,
+        479.9815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99323,
+            470.0215,
+            155.12268,
+            479.9815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        170.04038,
+        491.0215,
+        484.71177,
+        500.9815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            170.04038,
+            491.0215,
+            484.71177,
+            500.9815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=nominaltensilestressmodifiedtoincludetheeffectsofshearingstress,MPa"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "= nominal tensile stress modified to include the effects of shearing stress, MPa"
+    },
+    {
+      "bbox": [
+        162.84008,
+        497.4505,
+        165.52633,
+        505.0105
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.84008,
+            497.4505,
+            165.52633,
+            505.0105
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "*"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "*"
+    },
+    {
+      "bbox": [
+        161.28005,
+        503.6905,
+        169.51961,
+        511.2505
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.28005,
+            503.6905,
+            169.51961,
+            511.2505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "(cid:11)(cid:12)"
+    },
+    {
+      "bbox": [
+        439.92127,
+        514.3015,
+        486.07501,
+        524.2615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            439.92127,
+            514.3015,
+            486.07501,
+            524.2615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.170a)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "(6.10.170a)"
+    },
+    {
+      "bbox": [
+        205.20033,
+        518.3737,
+        284.70089,
+        528.8137
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            205.20033,
+            518.3737,
+            278.14451,
+            528.8137
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "*K"
+        },
+        {
+          "bbox": [
+            277.08149,
+            519.5233,
+            284.70089,
+            526.0033
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "¨›"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "* K¨›"
+    },
+    {
+      "bbox": [
+        203.52052,
+        525.8737,
+        363.85367,
+        536.9137
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            203.52052,
+            527.2537,
+            212.33151,
+            535.2937
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)"
+        },
+        {
+          "bbox": [
+            216.00077,
+            525.8737,
+            241.78709,
+            536.9137
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "=1.3"
+        },
+        {
+          "bbox": [
+            247.32114,
+            527.1337,
+            256.01216,
+            535.1737
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)"
+        },
+        {
+          "bbox": [
+            259.08076,
+            525.8737,
+            296.46036,
+            536.9137
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "−W"
+        },
+        {
+          "bbox": [
+            294.36036,
+            527.1337,
+            298.89433,
+            535.1737
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        },
+        {
+          "bbox": [
+            302.52083,
+            525.8737,
+            310.77408,
+            536.9137
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "—"
+        },
+        {
+          "bbox": [
+            319.32085,
+            527.1337,
+            328.13183,
+            535.1737
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)"
+        },
+        {
+          "bbox": [
+            328.8008,
+            525.8737,
+            363.85367,
+            536.9137
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "()"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 9,
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "(cid:11)(cid:12) = 1.3 (cid:11)(cid:12) − W(cid:13) — (cid:11)(cid:12)( )"
+    },
+    {
+      "bbox": [
+        269.64165,
+        530.3737,
+        359.2577,
+        542.55514
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            269.64165,
+            534.48214,
+            275.77254,
+            542.52214
+          ],
+          "font": "VPRKZL+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            276.00155,
+            530.3737,
+            281.02502,
+            538.4137
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            279.96201,
+            531.5233,
+            288.24111,
+            538.0033
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "¨ø"
+        },
+        {
+          "bbox": [
+            333.36112,
+            531.51514,
+            359.2577,
+            542.55514
+          ],
+          "font": "VPRKZL+CambriaMath",
+          "size": 11.04,
+          "text": "LRFD"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 7,
+          "font": "VPRKZL+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 4,
+          "font": "VPRKZL+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "(cid:6) K¨ø LRFD"
+    },
+    {
+      "bbox": [
+        439.32241,
+        542.9815,
+        486.07528,
+        552.9415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            439.32241,
+            542.9815,
+            486.07528,
+            552.9415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.170b)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "(6.10.170b)"
+    },
+    {
+      "bbox": [
+        205.19966,
+        547.0537,
+        287.81929,
+        559.20214
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            205.19966,
+            549.4537,
+            208.05646,
+            557.4937
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "*"
+        },
+        {
+          "bbox": [
+            270.00031,
+            551.16214,
+            276.09107,
+            559.20214
+          ],
+          "font": "VPRKZL+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)"
+        },
+        {
+          "bbox": [
+            276.24043,
+            547.0537,
+            281.2639,
+            555.0937
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            280.19989,
+            548.2033,
+            287.81929,
+            554.6833
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "¨›"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 8,
+          "font": "VPRKZL+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "* (cid:14) K¨›"
+    },
+    {
+      "bbox": [
+        203.51986,
+        554.5537,
+        357.61355,
+        565.5937
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            203.51986,
+            555.9337,
+            212.33085,
+            563.9737
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)"
+        },
+        {
+          "bbox": [
+            216.0001,
+            554.5537,
+            241.78643,
+            565.5937
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "=1.3"
+        },
+        {
+          "bbox": [
+            247.32048,
+            555.8137,
+            256.0115,
+            563.8537
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)"
+        },
+        {
+          "bbox": [
+            259.08009,
+            554.5537,
+            296.46036,
+            565.5937
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "−W"
+        },
+        {
+          "bbox": [
+            294.36036,
+            555.8137,
+            298.89433,
+            563.8537
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        },
+        {
+          "bbox": [
+            302.52083,
+            554.5537,
+            310.77408,
+            565.5937
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "—"
+        },
+        {
+          "bbox": [
+            319.32085,
+            555.8137,
+            328.13183,
+            563.8537
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)"
+        },
+        {
+          "bbox": [
+            328.8008,
+            554.5537,
+            357.61355,
+            565.5937
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "(A)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 10,
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "(cid:11)(cid:12) = 1.3 (cid:11)(cid:12) − W(cid:13) — (cid:11)(cid:12)(A )"
+    },
+    {
+      "bbox": [
+        269.63999,
+        559.0537,
+        353.01492,
+        571.23514
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            269.63999,
+            563.16214,
+            275.77088,
+            571.20214
+          ],
+          "font": "VPRKZL+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            275.99989,
+            559.0537,
+            281.02336,
+            567.0937
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            279.96035,
+            560.2033,
+            288.23945,
+            566.6833
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "¨ø"
+        },
+        {
+          "bbox": [
+            340.2011,
+            560.19514,
+            353.01492,
+            571.23514
+          ],
+          "font": "VPRKZL+CambriaMath",
+          "size": 11.04,
+          "text": "SD"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 7,
+          "font": "VPRKZL+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 2,
+          "font": "VPRKZL+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "(cid:6) K¨ø SD"
+    },
+    {
+      "bbox": [
+        178.5594,
+        568.1815,
+        376.55999,
+        578.1415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.5594,
+            568.1815,
+            376.55999,
+            578.1415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=nominaltensilestressfromTable6.10.10,MPa"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "= nominal tensile stress from Table 6.10.10, MPa"
+    },
+    {
+      "bbox": [
+        167.27897,
+        580.7305,
+        175.51912,
+        588.2905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            167.27897,
+            580.7305,
+            175.51912,
+            588.2905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "(cid:11)(cid:12)"
+    },
+    {
+      "bbox": [
+        178.67917,
+        585.3415,
+        371.62892,
+        595.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.67917,
+            585.3415,
+            371.62892,
+            595.3015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=nominalshearstressfromTable6.10.10,MPa"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 39,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "= nominal shear stress from Table 6.10.10, MPa"
+    },
+    {
+      "bbox": [
+        166.43857,
+        597.8905,
+        175.62193,
+        605.4505
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            166.43857,
+            597.8905,
+            175.62193,
+            605.4505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "(cid:11)(cid:13)"
+    },
+    {
+      "bbox": [
+        178.19878,
+        602.3815,
+        306.58654,
+        612.3415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.19878,
+            602.3815,
+            306.58654,
+            612.3415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=therequiredshearstress,MPa"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 43,
+      "margin_candidate": null,
+      "text": "= the required shear stress, MPa"
+    },
+    {
+      "bbox": [
+        161.99902,
+        613.7905,
+        169.98222,
+        624.3505
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99902,
+            613.7905,
+            167.79599,
+            624.3505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "W"
+        },
+        {
+          "bbox": [
+            165.71894,
+            614.9305,
+            169.98222,
+            622.4905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 44,
+      "margin_candidate": null,
+      "text": "W(cid:13)"
+    },
+    {
+      "bbox": [
+        125.99755,
+        618.7015,
+        485.98051,
+        628.6615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99755,
+            618.7015,
+            485.98051,
+            628.6615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Theavailableshearstressofthefastenershallequalorexceedtherequiredshearstrength"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 45,
+      "margin_candidate": null,
+      "text": "The available shear stress of the fastener shall equal or exceed the required shear strength"
+    },
+    {
+      "bbox": [
+        125.99389,
+        636.8215,
+        194.36564,
+        646.7815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99389,
+            636.8215,
+            178.41251,
+            646.7815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "perunitarea,"
+        },
+        {
+          "bbox": [
+            191.88037,
+            636.8215,
+            194.36564,
+            646.7815
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 12,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 46,
+      "margin_candidate": null,
+      "text": "per unit area, ."
+    },
+    {
+      "bbox": [
+        180.83779,
+        648.2305,
+        188.82369,
+        658.7905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            180.83779,
+            648.2305,
+            186.63476,
+            658.7905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "W"
+        },
+        {
+          "bbox": [
+            184.5604,
+            649.3705,
+            188.82369,
+            656.9305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 47,
+      "margin_candidate": null,
+      "text": "W(cid:13)"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 48,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 10"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 863,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3911  10.10.3.6 Tension and shear strength of bolts and threaded parts The design tension or shear strength, Rn  and the allowable tension or shear strength, Rn/, of a snug-tightened or pretensioned high-strength bolt or threaded part shall be determined according to the limit states of tensile rupture and shear rupture as follows: J(cid:11)= (cid:11)(cid:1)(cid:2) (6.10.168) { = 0.75 (LRFD)   Ω = 2.00 (ASD) Where,  (cid:11)   = nominal tensile stress (cid:11)(cid:12), or shear stress,  (cid:11)(cid:13) from Table 6.10.10, MPa (cid:1)(cid:2)  = nominal unthreaded body area of bolt or threaded part (for upset rods, see footnote d, Table 6.10.10, mm2  The required tensile strength shall include any tension resulting from prying action produced by deformation of the connected parts. 10.10.3.7 Combined tension and shear in bearing-type connection The available tensile strength of a bolt subjected to combined tension and shear shall be determined according to the limit states of tension and shear rupture as follows: J(cid:11)= (cid:11)(cid:12)*(cid:1)(cid:2) (6.10.169) { = 0.75 (LRFD)   Ω = 2.00 (ASD) Where,  (cid:11)(cid:12)*= nominal tensile stress modified to include the effects of shearing stress, MPa   (cid:11)(cid:12)*=1.3 (cid:11)(cid:12)−K¨›(cid:6)K¨øW(cid:13)— (cid:11)(cid:12)(LRFD) (6.10.170a)  (cid:11)(cid:12)*=1.3 (cid:11)(cid:12)−(cid:14)K¨›(cid:6)K¨øW(cid:13)— (cid:11)(cid:12)(ASD) (6.10.170b)  (cid:11)(cid:12) = nominal tensile stress from Table 6.10.10, MPa  (cid:11)(cid:13) = nominal shear stress from Table 6.10.10, MPa W(cid:13)   = the required shear stress, MPa The available shear stress of the fastener shall equal or exceed the required shear strength per unit area, W(cid:13) . BNBC 2020Part VIChapter 10",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3911\n10.10.3.6 Tension and shear strength of bolts and threaded parts\nThe design tension or shear strength, R and the allowable tension or shear strength, R /,\nn n\nof a snug-tightened or pretensioned high-strength bolt or threaded part shall be determined\naccording to the limit states of tensile rupture and shear rupture as follows:\n(6.10.168)\nJ(cid:11) = (cid:11)(cid:1)(cid:2)\n= 0.75 (LRFD) = 2.00 (ASD)\n{ Ω\nWhere,\n= nominal tensile stress , or shear stress, from Table 6.10.10, MPa\n(cid:11) (cid:11)(cid:12) (cid:11)(cid:13)\n= nominal unthreaded body area of bolt or threaded part (for upset rods, see\n(cid:1)(cid:2)\nfootnote d, Table 6.10.10, mm2\nThe required tensile strength shall include any tension resulting from prying\naction produced by deformation of the connected parts.\n10.10.3.7 Combined tension and shear in bearing-type connection\nThe available tensile strength of a bolt subjected to combined tension and shear shall be\ndetermined according to the limit states of tension and shear rupture as follows:\n(6.10.169)\n*\nJ(cid:11) = (cid:11)(cid:12)(cid:1)(cid:2)\n= 0.75 (LRFD) = 2.00 (ASD)\n{ Ω\nWhere,\n= nominal tensile stress modified to include the effects of shearing stress, MPa\n*\n(cid:11)(cid:12)\n(6.10.170a)\n* K¨›\n(cid:11)(cid:12) = 1.3 (cid:11)(cid:12) − W(cid:13) — (cid:11)(cid:12)( )\n(cid:6) K¨ø LRFD\n(6.10.170b)\n* (cid:14) K¨›\n(cid:11)(cid:12) = 1.3 (cid:11)(cid:12) − W(cid:13) — (cid:11)(cid:12)(A )\n(cid:6) K¨ø SD\n= nominal tensile stress from Table 6.10.10, MPa\n(cid:11)(cid:12)\n= nominal shear stress from Table 6.10.10, MPa\n(cid:11)(cid:13)\n= the required shear stress, MPa\nW(cid:13)\nThe available shear stress of the fastener shall equal or exceed the required shear strength\nper unit area, .\nW(cid:13)\nBNBC 2020 Part VI Chapter 10",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

@@ -1,0 +1,42 @@
+# concrete-columns
+
+- [A panel is bounded by column, beam, or wall centerlines on all sides.](../records/a2/a250e892e925449904f5daf676576615ef1e7f805f0a5ba1fd198e824f671956.json) · `bnbc:2020:p06:chapter:6:clause:6.5.2.3`
+- [All bottom bars or wires within the column strip, in each direction, shall](../records/a7/a760f37434701ae1605959314cd9d1629615b0a83867b560d6e89f2d8f85da05.json) · `bnbc:2020:p06:chapter:6:clause:6.5.3.8.5`
+- [Clear span l shall extend from face to face of columns, capitals,](../records/24/24f05167281f8212e3a74dec2792df4a3f7a4fb3973b2dcd26e8a8d3840866f2.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.2.5`
+- [Column Load Transmission through Floor System](../records/0d/0d3807c16a2e1921950080d5dd566fb9216e948a3d5fbaaf76bff17381cc03b5.json) · `bnbc:2020:p06:chapter:6:clause:6.3.12`
+- [Column strip is a design strip with a width on each side of a column](../records/f7/f7c810fa1d90339603a1bf006931cd02abd41188348b77347da979b374e86afa.json) · `bnbc:2020:p06:chapter:6:clause:6.5.2.1`
+- [Column strips shall be proportioned to resist the portions in percent of](../records/ea/eae744864f8d83147bf082812f22b129babfd6141c7c5038bac2b5bffddac904.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.4.1`
+- [Column strips shall be proportioned to resist the portions in percent of](../records/35/35c61f17855f470c94618d0843acad28fc5d0bc698f8086ca3047fc7ce9b160f.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.4.2`
+- [Column strips shall be proportioned to resist the portions in percent of](../records/f1/f12b3c2b271eebb2a52252c8ab9d8b1ff690d36f5a7e3ba7313345d44187ef6e.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.4.4`
+- [Columns](../records/e8/e810a31d2fec7d275ac33d788d0ec1b433cc6b99216f363052597acfa6c2d7b0.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.4`
+- [Columns shall be designed to resist the axial forces from factored loads](../records/74/741734d301501eedd6ecfd4c635a421798e72b91698b02650c56c3989c2d5a35.json) · `bnbc:2020:p06:chapter:6:clause:6.1.11.1`
+- [Composite Compression Members](../records/2e/2e7ea542afb108b1858f5ed8fd1de2e185d5f773a87bef89a095817435a2f4ed.json) · `bnbc:2020:p06:chapter:6:clause:6.3.13`
+- [Compression members built integrally with walls shall conform to Sec](../records/12/12036f14cc59b7ee6fb18491a32849a5d49f0b7271e4b0ee2e54d3b836f203b3.json) · `bnbc:2020:p06:chapter:6:clause:6.6.2.5`
+- [Concentration of reinforcement over the column by closer spacing or](../records/4e/4ed9ce252637f88d31103453a46536b72069a3199dc34c527bc3804b50130b01.json) · `bnbc:2020:p06:chapter:6:clause:6.5.5.3.4`
+- [Concrete of strength specified for the column shall be placed in the floor at](../records/3d/3d711129cea80626afd59698bae444e9670edfa9dad893c1202ca9a9826d579a.json) · `bnbc:2020:p06:chapter:6:clause:6.3.12.1`
+- [Connection between precast columns or pedestals and supporting](../records/43/4346af2afe25899bf6d845374773a0553863ff5f1900573a47cfc164002e50e0.json) · `bnbc:2020:p06:chapter:6:clause:6.8.8.3.1`
+- [Considerations for Columns](../records/e7/e76a8ba9815a3c96cda02080db7a3d131b57c2ae94b32361f149c135dafaaf4f.json) · `bnbc:2020:p06:chapter:6:clause:6.1.11`
+- [Design Dimensions for Compression Members](../records/77/7700def073eb2b68d4ee9023d142e3b87ff37630a5393c57da6219765abf1689.json) · `bnbc:2020:p06:chapter:6:clause:6.3.8`
+- [Design of Walls as Compression Members](../records/0a/0ac5e641d68d23f237a4fba24610363a2faf320f448fc6bcb1391a3dea432089.json) · `bnbc:2020:p06:chapter:6:clause:6.6.4`
+- [Determination of the moment of inertia of columns at any cross section](../records/2d/2d117123e4a37985acae2558ede6dd80c1f8e4d85efabc586f23d9e464559f2b.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.4.1`
+- [Equivalent circular compression member replacing other shapes](../records/2d/2dbb409d1a5c6f37e63410b5e732908b52e42dc470fd2a27368440d01a8b3bb2.json) · `bnbc:2020:p06:chapter:6:clause:6.3.8.3`
+- [Factored moments in column strips](../records/e5/e5a7820a07e40a7b48025b662f7c42a549c1ef18c24b834cf333a1f370f6be77.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.4`
+- [Factored moments in columns and walls](../records/4e/4e397570181f17ec228a18a4165524576069cf12155691a18634b3b94a8eaaf2.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.9`
+- [For cast-in-place columns and pedestals, area of reinforcement](../records/9f/9f6cdf8c1ad9788b38cc6f5a8722e8df80b58f7c60154505f0efbe00e59addbc.json) · `bnbc:2020:p06:chapter:6:clause:6.8.8.2.1`
+- [For columns laterally supported on four sides by beams of approximately](../records/58/583585851e0df3d4df1f096fe9c4d97cc834c1d84277d59b6e651f745b07738f.json) · `bnbc:2020:p06:chapter:6:clause:6.3.12.3`
+- [For compression members, design axial strength shall not be taken](../records/a0/a001b32b8d154e802eb94b131fa03e2b160d3a74fefe82e1ca250d3f3eed1b6e.json) · `bnbc:2020:p06:chapter:6:clause:6.3.3.6`
+- [For evaluation of slenderness effects, radius of gyration, , of a composite](../records/3a/3a22864f82cba3a3fc67d1d26c5d87f91578baf96ae7ece184d749845b5423a5.json) · `bnbc:2020:p06:chapter:6:clause:6.3.13.5`
+- [For noncomposite compression members, the area of longitudinal](../records/67/67c455e643e2b2e40e4dcf20bad654a72f239db8a1b03561305865a56fb89545.json) · `bnbc:2020:p06:chapter:6:clause:6.3.9.1`
+- [For values of α l 2 /l 1 between 1.0 and zero, proportion of column strip](../records/66/668bedc95bcca3ce0dcfbdbab66b0009c05fa345f61980785e8cad8dea22d835.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.5.2`
+- [Force Transfer at Base of Column, Wall, or Reinforced Pedestal](../records/22/22b11cb3740aea1e35791de98f796527b95f38b7446ba28e221aee2df65c0fc7.json) · `bnbc:2020:p06:chapter:6:clause:6.8.8`
+- [Forces and moments at base of column, wall, or pedestal shall be](../records/61/61205c626405db41a457da2cc1cf4afbb0e7f1d42326c8f474f3562e94bd2735.json) · `bnbc:2020:p06:chapter:6:clause:6.8.8.1`
+- [In the area common to intersecting column strips, not more than one-](../records/fe/feca0e5a3a929c49d5c513323a2eb674a7558f0bf2772637e9d1ef14546fa00f.json) · `bnbc:2020:p06:chapter:6:clause:6.5.4.2.2`
+- [In the area common to one column strip and one middle strip, not more](../records/79/7927d9449518302bb982e6c8cda9d76731d702781c4b64171ba52629a7ddb20a.json) · `bnbc:2020:p06:chapter:6:clause:6.5.4.2.3`
+- [Isolated compression member with multiple spirals](../records/50/50f128a2783d819afcfe3d77c8fc3d6f2b34a4c15135ea2f0a50ae78bb4a4430.json) · `bnbc:2020:p06:chapter:6:clause:6.3.8.1`
+- [Limits of Reinforcement for Compression Members](../records/dc/dc3f494d2cf41c28d7c6ed3a6ef0b48c1bd50fbe47784d3244244faace932d7a.json) · `bnbc:2020:p06:chapter:6:clause:6.3.9`
+- [Middle strip is a design strip bounded by two column strips.](../records/2a/2ab3c1074759d6f49e26936ede711a4419419e962f22e7bbbb0627888abc525a.json) · `bnbc:2020:p06:chapter:6:clause:6.5.2.2`
+- [Minimum number of longitudinal bars in compression members shall be 4](../records/a6/a62eef6e2b4af34dbfa11ba9adf4dcdc42d26190d0e7fd4c81d4b5681da0051e.json) · `bnbc:2020:p06:chapter:6:clause:6.3.9.2`
+- [Monolithically built compression member with wall](../records/f1/f1cfce4f74363fbb62e042d01533e058a4d654af0ea45f8921231db954aea94c.json) · `bnbc:2020:p06:chapter:6:clause:6.3.8.2`
+- [Offset of columns by a maximum of 10 percent of the span (in direction](../records/a8/a8b1afc486c694a296477371f7902477c89784d5358b5a4c10e7e078d5734f5a.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.1.4`
+- [Slenderness Effects in Compression Members](../records/e7/e72afbc74de5706b1b0b2481c68d8ef90fc29535cb33ca73d79371df7938f186.json) · `bnbc:2020:p06:chapter:6:clause:6.3.10`
+- [Strength of a column through a floor system shall be based on the lower](../records/78/7869860b00fae6ab947641db5da3a6c615e4eafdb8b6e0297ba9a3d8a6f79e60.json) · `bnbc:2020:p06:chapter:6:clause:6.3.12.2`

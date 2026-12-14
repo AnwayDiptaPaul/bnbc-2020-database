@@ -1,0 +1,1682 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3873\n10.7 Design Of Members For Shear\nThis Section addresses webs of singly or doubly symmetric members subject to shear in\nthe plane of the web, single angles and HSS sections, and shear in the weak direction of\nsingly or doubly symmetric shapes.\n10.7.1 General Provisions\nTwo methods of calculating shear strength are presented below. The method presented in\nSec 10.7.2 does not utilize the post buckling strength of the member (tension field action).\nThe method presented in Sec 10.7.3 utilizes tension field action.\nThe design shear strength, and the allowable shear strength, , shall be\ndetermined as follows. {(cid:13)R(cid:11) R(cid:11)⁄Ω(cid:13)\nFor all provisions in this Section except Sec 10.7.2.1(a):\n0.90 (LRFD) (ASD)\n{(cid:13) = Ω(cid:13) =1.67\n10.7.2 Members with Unstiffened or Stiffened Webs\n10.7.2.1 Nominal shear strength\nThis Section applies to webs of singly or doubly symmetric members and channels subject\nto shear in the plane of the web.\nThe nominal shear strength, , of unstiffened or stiffened webs, according to the limit\nR(cid:11)\nstates of shear yielding and shear buckling, is\n(6.10.136)\nR(cid:11) =0.6 %(cid:1)(cid:16)(cid:25)(cid:16)\n(a) For webs of rolled I-shaped members with\nℎ⁄(cid:18)(cid:16) —2.24(cid:143)(cid:31)⁄ %\n1.00 (LRFD) (ASD)\n∅(cid:13) = Ω(cid:13) =1.50\nAnd,\n(6.10.137)\n(cid:25)(cid:13) = 1.0\n(b) For webs of all other doubly symmetric shapes and singly symmetric shapes and\nchannels, except round HSS, the web shear coefficient, , is determined as follows:\n(cid:25)(cid:13)\n(i) For\nℎ⁄(cid:18)(cid:16) —1.10(cid:143)[(cid:13)(cid:31)⁄ %\n(6.10.138)\n(cid:25)(cid:13) = 1.0\nBNBC 2020 Part VI Chapter 10",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.90178,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.90178,
+            83.8923
+          ],
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213873"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3873"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.5414,
+        293.14238,
+        107.5014
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            97.5414,
+            293.14238,
+            107.5014
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "10.7DesignOfMembersForShear"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "10.7 Design Of Members For Shear"
+    },
+    {
+      "bbox": [
+        125.9999,
+        121.5417,
+        485.96555,
+        131.5017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            121.5417,
+            485.96555,
+            131.5017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ThisSectionaddresseswebsofsinglyordoublysymmetricmemberssubjecttoshearin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "This Section addresses webs of singly or doubly symmetric members subject to shear in"
+    },
+    {
+      "bbox": [
+        125.9999,
+        136.5417,
+        486.0073,
+        146.5017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            136.5417,
+            486.0073,
+            146.5017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "theplaneoftheweb,singleanglesandHSSsections,andshearintheweakdirectionof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "the plane of the web, single angles and HSS sections, and shear in the weak direction of"
+    },
+    {
+      "bbox": [
+        125.9999,
+        151.5417,
+        267.94333,
+        161.5017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            151.5417,
+            267.94333,
+            161.5017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "singlyordoublysymmetricshapes."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "singly or doubly symmetric shapes."
+    },
+    {
+      "bbox": [
+        125.9999,
+        172.7817,
+        243.28015,
+        182.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            172.7817,
+            243.28015,
+            182.7417
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "10.7.1GeneralProvisions"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "10.7.1 General Provisions"
+    },
+    {
+      "bbox": [
+        125.9989,
+        191.5017,
+        486.08821,
+        201.4617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            191.5017,
+            486.08821,
+            201.4617
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Twomethodsofcalculatingshearstrengtharepresentedbelow.Themethodpresentedin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "Two methods of calculating shear strength are presented below. The method presented in"
+    },
+    {
+      "bbox": [
+        125.9989,
+        204.4617,
+        485.91171,
+        214.4217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            204.4617,
+            485.91171,
+            214.4217
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Sec10.7.2doesnotutilizethepostbucklingstrengthofthemember(tensionfieldaction)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Sec 10.7.2 does not utilize the post buckling strength of the member (tension field action)."
+    },
+    {
+      "bbox": [
+        125.9989,
+        217.4217,
+        382.57092,
+        227.3817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            217.4217,
+            382.57092,
+            227.3817
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ThemethodpresentedinSec10.7.3utilizestensionfieldaction."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "The method presented in Sec 10.7.3 utilizes tension field action."
+    },
+    {
+      "bbox": [
+        125.9989,
+        236.5017,
+        485.86304,
+        246.4617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            236.5017,
+            485.86304,
+            246.4617
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Thedesignshearstrength,andtheallowableshearstrength,,shallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "The design shear strength, and the allowable shear strength, , shall be"
+    },
+    {
+      "bbox": [
+        125.99192,
+        247.5507,
+        444.42414,
+        259.4217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99192,
+            249.4616,
+            216.69388,
+            259.4217
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "determinedasfollows."
+        },
+        {
+          "bbox": [
+            244.08012,
+            247.9107,
+            251.2789,
+            258.4707
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "{"
+        },
+        {
+          "bbox": [
+            250.9201,
+            249.0507,
+            255.18338,
+            256.6107
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        },
+        {
+          "bbox": [
+            255.83973,
+            247.9107,
+            262.42719,
+            258.4707
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "R"
+        },
+        {
+          "bbox": [
+            259.8002,
+            249.0507,
+            264.69731,
+            256.6107
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            417.48003,
+            247.9107,
+            424.06749,
+            258.4707
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "R"
+        },
+        {
+          "bbox": [
+            421.56027,
+            249.0507,
+            426.45738,
+            256.6107
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            427.08076,
+            247.5507,
+            440.11718,
+            258.4707
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "⁄Ω"
+        },
+        {
+          "bbox": [
+            440.16086,
+            249.0507,
+            444.42414,
+            256.6107
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 5,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 20,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "determined as follows. {(cid:13)R(cid:11) R(cid:11)⁄Ω(cid:13)"
+    },
+    {
+      "bbox": [
+        125.99077,
+        270.4616,
+        350.78605,
+        280.4216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99077,
+            270.4616,
+            350.78605,
+            280.4216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ForallprovisionsinthisSectionexceptSec10.7.2.1(a):"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 50,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "For all provisions in this Section except Sec 10.7.2.1(a):"
+    },
+    {
+      "bbox": [
+        184.4405,
+        288.7016,
+        361.03279,
+        298.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            184.4405,
+            288.7016,
+            361.03279,
+            298.6616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "0.90(LRFD)(ASD)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "0.90 (LRFD) (ASD)"
+    },
+    {
+      "bbox": [
+        162.00022,
+        300.1106,
+        332.12362,
+        310.6706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00022,
+            300.1106,
+            169.19899,
+            310.6706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "{"
+        },
+        {
+          "bbox": [
+            168.8402,
+            301.2506,
+            173.10348,
+            308.8106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        },
+        {
+          "bbox": [
+            176.52058,
+            300.1106,
+            293.83749,
+            310.6706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "=Ω"
+        },
+        {
+          "bbox": [
+            293.88117,
+            301.2506,
+            298.14445,
+            308.8106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        },
+        {
+          "bbox": [
+            301.68132,
+            300.1106,
+            332.12362,
+            310.6706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "=1.67"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "{(cid:13) = Ω(cid:13) =1.67"
+    },
+    {
+      "bbox": [
+        125.99576,
+        312.5816,
+        354.9977,
+        322.5416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99576,
+            312.5816,
+            354.9977,
+            322.5416
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "10.7.2MemberswithUnstiffenedorStiffenedWebs"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 43,
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "10.7.2 Members with Unstiffened or Stiffened Webs"
+    },
+    {
+      "bbox": [
+        125.99291,
+        335.49308,
+        264.29527,
+        345.8216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99291,
+            335.49308,
+            158.7537,
+            345.45308
+          ],
+          "font": "MVZVLT+Calibri",
+          "size": 9.96,
+          "text": "10.7.2.1"
+        },
+        {
+          "bbox": [
+            170.99025,
+            335.8616,
+            264.29527,
+            345.8216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Nominalshearstrength"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "MVZVLT+Calibri",
+          "size": 9.96
+        },
+        {
+          "characters": 20,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "10.7.2.1 Nominal shear strength"
+    },
+    {
+      "bbox": [
+        125.9939,
+        359.0216,
+        486.04306,
+        368.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9939,
+            359.0216,
+            486.04306,
+            368.9816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ThisSectionappliestowebsofsinglyordoublysymmetricmembersandchannelssubject"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "This Section applies to webs of singly or doubly symmetric members and channels subject"
+    },
+    {
+      "bbox": [
+        125.9939,
+        376.3016,
+        253.7733,
+        386.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9939,
+            376.3016,
+            253.7733,
+            386.2616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "toshearintheplaneoftheweb."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "to shear in the plane of the web."
+    },
+    {
+      "bbox": [
+        125.9939,
+        400.4216,
+        485.92012,
+        410.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9939,
+            400.4216,
+            485.92012,
+            410.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Thenominalshearstrength,,ofunstiffenedorstiffenedwebs,accordingtothelimit"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "The nominal shear strength, , of unstiffened or stiffened webs, according to the limit"
+    },
+    {
+      "bbox": [
+        244.19989,
+        411.8306,
+        253.17724,
+        422.3906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            244.19989,
+            411.8306,
+            250.78735,
+            422.3906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "R"
+        },
+        {
+          "bbox": [
+            248.28012,
+            412.9706,
+            253.17724,
+            420.5306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "R(cid:11)"
+    },
+    {
+      "bbox": [
+        125.9979,
+        418.0616,
+        307.49347,
+        428.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9979,
+            418.0616,
+            307.49347,
+            428.0216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "statesofshearyieldingandshearbuckling,is"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 40,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "states of shear yielding and shear buckling, is"
+    },
+    {
+      "bbox": [
+        444.36314,
+        442.5415,
+        486.0774,
+        452.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            444.36314,
+            442.5415,
+            486.0774,
+            452.5016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.136)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "(6.10.136)"
+    },
+    {
+      "bbox": [
+        197.99912,
+        454.1138,
+        273.92331,
+        465.1538
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99912,
+            454.1138,
+            204.88601,
+            465.1538
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "R"
+        },
+        {
+          "bbox": [
+            202.3189,
+            455.3738,
+            207.52695,
+            463.4138
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            211.199,
+            454.1138,
+            236.86534,
+            465.1538
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "=0.6"
+        },
+        {
+          "bbox": [
+            241.43943,
+            455.3738,
+            246.51908,
+            463.4138
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "%"
+        },
+        {
+          "bbox": [
+            247.19946,
+            454.1138,
+            254.17451,
+            465.1538
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            254.15922,
+            455.3738,
+            260.72344,
+            463.4138
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)"
+        },
+        {
+          "bbox": [
+            261.47928,
+            454.1138,
+            268.05764,
+            465.1538
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)"
+        },
+        {
+          "bbox": [
+            267.35909,
+            455.3738,
+            273.92331,
+            463.4138
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 20,
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "R(cid:11) =0.6 %(cid:1)(cid:16)(cid:25)(cid:16)"
+    },
+    {
+      "bbox": [
+        125.99548,
+        470.3815,
+        313.98087,
+        480.3415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99548,
+            470.3815,
+            313.98087,
+            480.3415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(a)ForwebsofrolledI-shapedmemberswith"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 37,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "(a) For webs of rolled I-shaped members with"
+    },
+    {
+      "bbox": [
+        314.03952,
+        481.4305,
+        399.81571,
+        493.1905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            314.03952,
+            481.4305,
+            330.08617,
+            492.3505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "ℎ⁄(cid:18)(cid:18)(cid:18)(cid:18)(cid:18)(cid:18)(cid:18)(cid:18)"
+        },
+        {
+          "bbox": [
+            329.99914,
+            482.9305,
+            336.17147,
+            490.4905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)"
+        },
+        {
+          "bbox": [
+            339.59886,
+            481.4305,
+            390.67887,
+            493.1905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "—2.24(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)⁄"
+        },
+        {
+          "bbox": [
+            395.03932,
+            482.9305,
+            399.81571,
+            490.4905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "%"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 33,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "ℎ⁄(cid:18)(cid:16) —2.24(cid:143)(cid:31)⁄ %"
+    },
+    {
+      "bbox": [
+        184.20049,
+        496.1815,
+        360.79278,
+        506.1415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            184.20049,
+            496.1815,
+            360.79278,
+            506.1415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "1.00(LRFD)(ASD)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "1.00 (LRFD) (ASD)"
+    },
+    {
+      "bbox": [
+        161.99975,
+        507.5905,
+        331.8839,
+        518.1505
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99975,
+            507.5905,
+            168.61883,
+            518.1505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "∅"
+        },
+        {
+          "bbox": [
+            168.60018,
+            508.7305,
+            172.86347,
+            516.2905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        },
+        {
+          "bbox": [
+            176.40033,
+            507.5905,
+            293.59748,
+            518.1505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "=Ω"
+        },
+        {
+          "bbox": [
+            293.64115,
+            508.7305,
+            297.90444,
+            516.2905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        },
+        {
+          "bbox": [
+            301.32153,
+            507.5905,
+            331.8839,
+            518.1505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "=1.50"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "∅(cid:13) = Ω(cid:13) =1.50"
+    },
+    {
+      "bbox": [
+        143.99602,
+        516.8215,
+        163.64074,
+        526.7815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99602,
+            516.8215,
+            163.64074,
+            526.7815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "And,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "And,"
+    },
+    {
+      "bbox": [
+        444.36623,
+        541.5415,
+        486.07873,
+        551.5015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            444.36623,
+            541.5415,
+            486.07873,
+            551.5015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.137)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "(6.10.137)"
+    },
+    {
+      "bbox": [
+        198.00022,
+        553.1137,
+        237.94748,
+        564.1537
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00022,
+            553.1137,
+            204.57857,
+            564.1537
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)"
+        },
+        {
+          "bbox": [
+            203.9998,
+            554.3737,
+            208.53376,
+            562.4137
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        },
+        {
+          "bbox": [
+            212.16026,
+            553.1137,
+            237.94748,
+            564.1537
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "=1.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 12,
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "(cid:25)(cid:13) = 1.0"
+    },
+    {
+      "bbox": [
+        125.99681,
+        565.4215,
+        485.96336,
+        575.3815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99681,
+            565.4215,
+            485.96336,
+            575.3815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(b)Forwebsofallotherdoublysymmetricshapesandsinglysymmetricshapesand"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "(b) For webs of all other doubly symmetric shapes and singly symmetric shapes and"
+    },
+    {
+      "bbox": [
+        143.99754,
+        583.5415,
+        482.78036,
+        593.5015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99754,
+            583.5415,
+            482.78036,
+            593.5015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "channels,exceptroundHSS,thewebshearcoefficient,,isdeterminedasfollows:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "channels, except round HSS, the web shear coefficient, , is determined as follows:"
+    },
+    {
+      "bbox": [
+        367.07988,
+        594.9505,
+        377.1032,
+        605.5105
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            367.07988,
+            594.9505,
+            373.37222,
+            605.5105
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)"
+        },
+        {
+          "bbox": [
+            372.83991,
+            596.0905,
+            377.1032,
+            603.6505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "(cid:25)(cid:13)"
+    },
+    {
+      "bbox": [
+        143.99355,
+        609.5815,
+        175.74284,
+        619.5415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99355,
+            609.5815,
+            175.74284,
+            619.5415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(i)For"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "(i) For"
+    },
+    {
+      "bbox": [
+        178.19943,
+        620.6305,
+        276.33513,
+        632.3905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.19943,
+            620.6305,
+            194.24608,
+            631.5505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "ℎ⁄(cid:18)(cid:18)(cid:18)(cid:18)(cid:18)(cid:18)(cid:18)(cid:18)"
+        },
+        {
+          "bbox": [
+            194.15905,
+            622.1305,
+            200.33138,
+            629.6905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)"
+        },
+        {
+          "bbox": [
+            203.75878,
+            620.9905,
+            247.85698,
+            632.3905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "—1.10(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)["
+        },
+        {
+          "bbox": [
+            247.79897,
+            622.1305,
+            252.06225,
+            629.6905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        },
+        {
+          "bbox": [
+            254.27863,
+            620.6305,
+            267.07751,
+            631.5505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)⁄"
+        },
+        {
+          "bbox": [
+            271.55874,
+            622.1305,
+            276.33513,
+            629.6905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "%"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 17,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 34,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "ℎ⁄(cid:18)(cid:16) —1.10(cid:143)[(cid:13)(cid:31)⁄ %"
+    },
+    {
+      "bbox": [
+        444.36564,
+        635.9815,
+        486.07873,
+        645.9415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            444.36564,
+            635.9815,
+            486.07873,
+            645.9415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.138)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "(6.10.138)"
+    },
+    {
+      "bbox": [
+        197.99963,
+        647.5537,
+        237.946,
+        658.5937
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99963,
+            647.5537,
+            204.57799,
+            658.5937
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)"
+        },
+        {
+          "bbox": [
+            203.99921,
+            648.8137,
+            208.53318,
+            656.8537
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        },
+        {
+          "bbox": [
+            212.15968,
+            647.5537,
+            237.946,
+            658.5937
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "=1.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 12,
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "(cid:25)(cid:13) = 1.0"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 38,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 10"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 825,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3873  10.7 Design Of Members For Shear This Section addresses webs of singly or doubly symmetric members subject to shear in  the plane of the web, single angles and HSS sections, and shear in the weak direction of  singly or doubly symmetric shapes. 10.7.1 General Provisions Two methods of calculating shear strength are presented below. The method presented in Sec 10.7.2 does not utilize the post buckling strength of the member (tension field action). The method presented in Sec 10.7.3 utilizes tension field action. The design shear strength, {(cid:13)R(cid:11) and the allowable shear strength, R(cid:11)Ω(cid:13)⁄, shall be determined as follows. For all provisions in this Section except Sec 10.7.2.1(a): {(cid:13)=0.90 (LRFD)                    Ω(cid:13)=1.67 (ASD) 10.7.2 Members with Unstiffened or Stiffened Webs 10.7.2.1 Nominal shear strength This Section applies to webs of singly or doubly symmetric members and channels subject to shear in the plane of the web. The nominal shear strength, R(cid:11), of unstiffened or stiffened webs, according to the limit states of shear yielding and shear buckling, is R(cid:11)=0.6 %(cid:1)(cid:16)(cid:25)(cid:16) (6.10.136) (a) For webs of rolled I-shaped members withℎ(cid:18)(cid:16)—2.24(cid:143)(cid:31) % ⁄⁄ ∅(cid:13)=1.00 (LRFD)                    Ω(cid:13)=1.50 (ASD) And, (cid:25)(cid:13)=1.0 (6.10.137) (b) For webs of all other doubly symmetric shapes and singly symmetric shapes and channels, except round HSS, the web shear coefficient, (cid:25)(cid:13), is determined as follows: (i) For ℎ(cid:18)(cid:16)—1.10(cid:143)[(cid:13)(cid:31) % ⁄⁄ (cid:25)(cid:13)=1.0 (6.10.138) BNBC 2020Part VIChapter 10",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3873\n10.7 Design Of Members For Shear\nThis Section addresses webs of singly or doubly symmetric members subject to shear in\nthe plane of the web, single angles and HSS sections, and shear in the weak direction of\nsingly or doubly symmetric shapes.\n10.7.1 General Provisions\nTwo methods of calculating shear strength are presented below. The method presented in\nSec 10.7.2 does not utilize the post buckling strength of the member (tension field action).\nThe method presented in Sec 10.7.3 utilizes tension field action.\nThe design shear strength, and the allowable shear strength, , shall be\ndetermined as follows. {(cid:13)R(cid:11) R(cid:11)⁄Ω(cid:13)\nFor all provisions in this Section except Sec 10.7.2.1(a):\n0.90 (LRFD) (ASD)\n{(cid:13) = Ω(cid:13) =1.67\n10.7.2 Members with Unstiffened or Stiffened Webs\n10.7.2.1 Nominal shear strength\nThis Section applies to webs of singly or doubly symmetric members and channels subject\nto shear in the plane of the web.\nThe nominal shear strength, , of unstiffened or stiffened webs, according to the limit\nR(cid:11)\nstates of shear yielding and shear buckling, is\n(6.10.136)\nR(cid:11) =0.6 %(cid:1)(cid:16)(cid:25)(cid:16)\n(a) For webs of rolled I-shaped members with\nℎ⁄(cid:18)(cid:16) —2.24(cid:143)(cid:31)⁄ %\n1.00 (LRFD) (ASD)\n∅(cid:13) = Ω(cid:13) =1.50\nAnd,\n(6.10.137)\n(cid:25)(cid:13) = 1.0\n(b) For webs of all other doubly symmetric shapes and singly symmetric shapes and\nchannels, except round HSS, the web shear coefficient, , is determined as follows:\n(cid:25)(cid:13)\n(i) For\nℎ⁄(cid:18)(cid:16) —1.10(cid:143)[(cid:13)(cid:31)⁄ %\n(6.10.138)\n(cid:25)(cid:13) = 1.0\nBNBC 2020 Part VI Chapter 10",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

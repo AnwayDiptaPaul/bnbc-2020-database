@@ -1,0 +1,42 @@
+# related-documents
+
+- [নারায়ণগঞ্জ উপ-অঞ্চল ০৪ এর বিদ্যমান ভূমি ব্যবহার](../records/2a/2a69831ba70b90cf36afba948e4edad8c56da4ec5f740c8ac98fdd97e7d15cfd.json) · `dap:2022-2035:v2:pages-0393-0400:tables/6`
+- [নারায়ণগঞ্জ উপ-অঞ্চল ০৪ এর বিদ্যমান রাস্তা নেটওয়ার্ক](../records/7f/7f6cebdb252d1c609a6f5a0d7afbd119087e13965767531cfdb948ed42f28196.json) · `dap:2022-2035:v2:pages-0393-0400:tables/7`
+- [নারায়ণগঞ্জ উপ-অঞ্চল ০৮ এর বিদ্যমান এবং ২০২৫ সাল পর্যন্ত সম্ভাব্য জনসংখ্যা](../records/ba/ba262cccd47b17bf836d87f3c4479c29a1298c9f1b361542210a27494c05437f.json) · `dap:2022-2035:v2:pages-0401-0408:tables/3`
+- [নির্মাণ ও নির্মাণ অনুমোদন সংশ্লিষ্ট সাধারণ বিষয় · General construction approval provisions](../records/71/71ca0977fef337495958ec813b64af415ec54e8402a4066ee36c5fe91e78d4be.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:24`
+- [নির্মিত ইমারতের নির্মাণ নকশা · As-built architectural drawings](../records/fc/fc6f495c7e3b820da8cd4d691b0d5af13fb85d1cb281a4e3927b763281a30e38.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:20`
+- [পরিবেশগত সংবেদনশীল এলাকা · Industry near an environmentally sensitive area](../records/9f/9f657100fd1d2b9d3156402fbed11a81fcc0848b382d4304c08a507d4e758f5f.json) · `dap:2022-2035:v1:pdf:0172:region:000`
+- [পাইকপাড়া, নারায়ণগঞ্জ · DAP affordable housing site 57](../records/84/84003d123b1ae7492303c8fa68a19b92c3f737d917cc47e465b29cb83704e55a.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:57`
+- [পাগলা, নারায়ণগঞ্জ · DAP affordable housing site 52](../records/5a/5a8661a859d42bf1f41ee5ee070ea4f84342d9450d2902574ce94cd51c7e1c87.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:52`
+- [প্রতিবেশগত সংকটাপন্ন এলাকা · Ecologically Critical Areas](../records/49/497b6884c9136377a3075943d1519c434e3f29f3467766b5625ce2c74e97a693.json) · `dap:2022-2035:v1:pdf:0169:region:006`
+- [প্রয়োগ ও প্রবর্তন · Scope and commencement](../records/06/06c89aa8dff8cc0ffb0eee9a0bd9dcc9ecbd7272c865ff1daf0a7160f992b342.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:1`
+- [প্লট একত্রীকরণ](../records/b8/b8c28f9d316403e5c3ece1f10c5e7691c85b19062b3792be04cbd7b7835b787d.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:49`
+- [প্লট বিভাজন](../records/4c/4cd70159bfec00a65bb53576703b7d4f22a8116af613a50850afcce97ef6c994.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:48`
+- [প্লটভিত্তিক FAR সূচক / Plot-based FAR › central Dhaka A1 plot-based FAR](../records/9e/9e86cc4022a8b17a1af7f76f14b0f1de29921fd1585dc243a036518914bb15b4.json) · `dap:2022-2035:v1:pages-0481-0488:tables/3:source-row:001`
+- [প্লটভিত্তিক FAR সূচক / Plot-based FAR › central Dhaka A2 plot-based FAR](../records/23/233568b32875268cb80422fbeef47aa87a9b6f26fe62e89078dbba8156cf1489.json) · `dap:2022-2035:v1:pages-0481-0488:tables/3:source-row:002`
+- [প্লটভিত্তিক FAR সূচক / Plot-based FAR › central Dhaka A3 plot-based FAR](../records/bd/bd391cb93489b4a4c046e40053cd9cdebc54a11487f003634cf0c96c333d161c.json) · `dap:2022-2035:v1:pages-0481-0488:tables/3:source-row:003`
+- [প্লটভিত্তিক FAR সূচক / Plot-based FAR › central Dhaka A4 plot-based FAR](../records/ca/ca4619164269ac1275ef2fb69e040ae86224f41ba55c862be801adb2350f8de7.json) · `dap:2022-2035:v1:pages-0481-0488:tables/3:source-row:004`
+- [প্লটভিত্তিক FAR সূচক / Plot-based FAR › central Dhaka A5 plot-based FAR](../records/ff/ffa9123864473ffdf670716789f9f072be4a919ae4d42972df84f84665267d00.json) · `dap:2022-2035:v1:pages-0481-0488:tables/3:source-row:005`
+- [প্লটভিত্তিক FAR সূচক / Plot-based FAR › central Dhaka A6 plot-based FAR](../records/d8/d849ebb1f735943ec92b036738de07b24bb284ea0a97ff693d21442fbbc6ba49.json) · `dap:2022-2035:v1:pages-0481-0488:tables/3:source-row:006`
+- [প্লটভিত্তিক FAR সূচক / Plot-based FAR › other urban areas A1 plot-based FAR](../records/63/635a52c0dff39013c6568b6438f0e7c090910229c1da1ed74624327ab3978ee1.json) · `dap:2022-2035:v1:pages-0481-0488:tables/3:source-row:013`
+- [প্লটভিত্তিক FAR সূচক / Plot-based FAR › other urban areas A2 plot-based FAR](../records/93/932c9f4efcccea310eb22d1c368a7f2b98c9c73e23fabb08f501050072cb4087.json) · `dap:2022-2035:v1:pages-0481-0488:tables/3:source-row:014`
+- [প্লটভিত্তিক FAR সূচক / Plot-based FAR › other urban areas A3 plot-based FAR](../records/76/76fadf3a65c304873cad211a46412d662201fc5d7b89f8d4a79d4eac124542a3.json) · `dap:2022-2035:v1:pages-0481-0488:tables/3:source-row:015`
+- [প্লটভিত্তিক FAR সূচক / Plot-based FAR › other urban areas A4 plot-based FAR](../records/70/7081eb9ec8dd94b71742e9b69782037e28d0405250dfe85fdf3929e649ba13fd.json) · `dap:2022-2035:v1:pages-0481-0488:tables/3:source-row:016`
+- [প্লটভিত্তিক FAR সূচক / Plot-based FAR › other urban areas A5 plot-based FAR](../records/e9/e9cb5b2599919b01ed9d8193f287643dd911b2716d6de57646dcf10c2ae1dc8e.json) · `dap:2022-2035:v1:pages-0481-0488:tables/3:source-row:017`
+- [প্লটভিত্তিক FAR সূচক / Plot-based FAR › other urban areas A6 plot-based FAR](../records/6d/6dfefde0e0e6792bd1e5f19321d9839fee18ea6d3112e3c10e95ad8de418b715.json) · `dap:2022-2035:v1:pages-0481-0488:tables/3:source-row:018`
+- [প্লটভিত্তিক FAR সূচক / Plot-based FAR › outer city A1 plot-based FAR](../records/a7/a7c0aaa3f322b1b7d63c91138f7d4c2722c540bff1917a8a7b40047961fc0750.json) · `dap:2022-2035:v1:pages-0481-0488:tables/3:source-row:007`
+- [প্লটভিত্তিক FAR সূচক / Plot-based FAR › outer city A2 plot-based FAR](../records/64/64ed87f32e61885d902e9813b14a7803ac8a9d93e6967e25d33d29cb164ed9c5.json) · `dap:2022-2035:v1:pages-0481-0488:tables/3:source-row:008`
+- [প্লটভিত্তিক FAR সূচক / Plot-based FAR › outer city A3 plot-based FAR](../records/fe/fef4e726a91e991a44e032f75228c94cb46efbda04b23b7b942ee69d573a3614.json) · `dap:2022-2035:v1:pages-0481-0488:tables/3:source-row:009`
+- [প্লটভিত্তিক FAR সূচক / Plot-based FAR › outer city A4 plot-based FAR](../records/e0/e067cdfc2f29cd097e71a8d254817a101d1775f348fe75bfddb6c1404b23461f.json) · `dap:2022-2035:v1:pages-0481-0488:tables/3:source-row:010`
+- [প্লটভিত্তিক FAR সূচক / Plot-based FAR › outer city A5 plot-based FAR](../records/d1/d1c32b151447de6f8921b76cb1f25d96eba35a59b370fc96a0b3e1cb805923c0.json) · `dap:2022-2035:v1:pages-0481-0488:tables/3:source-row:011`
+- [প্লটভিত্তিক FAR সূচক / Plot-based FAR › outer city A6 plot-based FAR](../records/70/707ffc27c593d60e053990a2f8239b942700bfe9de09f62d020845a37faf45c7.json) · `dap:2022-2035:v1:pages-0481-0488:tables/3:source-row:012`
+- [প্লটের সম্মুখ, পার্শ্ব ও পশ্চাৎ নির্ধারণ · Plot front, side and rear boundaries](../records/e0/e012f92721da36e2e6046d3fb0fc4214856aacfbc6028e4b70fa09274d39b0c7.json) · `dap:2022-2035:v1:appendix:3.4`
+- [বাইপাইল, ঢাকা ইপিজেড সংলগ্ন · DAP affordable housing site 26](../records/c7/c71e32cd16e90c0759a8dbc8fe01877fd38ef3618963f9c6b867ca69426c08b6.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:26`
+- [বাউনিয়া, বেড়ি বাঁধ সংলগ্ন, মিরপুর সেকশন-১১ · DAP affordable housing site 03](../records/df/dfee7c71ae23443868cf374af18f1c3c64739dc66f23fa383c01dc02e058935b.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:03`
+- [বাসন সড়কের পাশে, বাসন, গাজীপুর · DAP affordable housing site 23](../records/11/11d5a71bac5837759b6c812c860444809b529486e93452f19fd1e6bcd978bc60.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:23`
+- [বিধি ৫১ · সর্বোচ্চ অনুমোদনযোগ্য FAR](../records/dc/dc4ac0172ed68a232f03b75d58d7562922ab33aade4873f12384f23ab3be3afd.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:51`
+- [বিমান উড্ডয়ন সংক্রান্ত উচ্চতা নিয়ন্ত্রণ এলাকা](../records/5c/5c71d02ee88ddf9eaed9351b16a3e54e37d60b602b6a59b18eb40a6fb73681f5.json) · `dap:2022-2035:v1:pdf:0166:region:001`
+- [বিশেষ এলাকার উন্নয়ন স্বত্ব বিক্রির প্রক্রিয়া](../records/ef/ef45442c6f065c78f053917ef70187edb0c2f437e89b801239e95ed606ee334f.json) · `dap:2022-2035:v1:pdf:0396:region:011`
+- [বিশেষ নিয়ন্ত্রণ · Special controls and height limits](../records/6c/6ca779e5162c7987dc409af140e1247d63a73e24b054ee7771b2a9a6b367ad68.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:63`
+- [বিশেষ প্রকল্প ছাড়পত্র · Special project clearance](../records/4f/4fe39692609a687410cf55fe4a7d1d43e65c9934d28a730532bac3fa031d4e95.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:8`
+- [বিশেষ প্রকল্প ছাড়পত্র বাতিল · Cancellation of special project clearance](../records/43/437cb15ae11b0a497978c3216091d46516df067da57b4fc1ceb81bfe321ad52a.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:11`

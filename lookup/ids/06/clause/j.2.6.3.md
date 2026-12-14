@@ -1,0 +1,1 @@
+- [Formulae for Doubly Reinforced Beams : If the beam shall be](../../../records/6a/6afb0570bc16fa77793fa4f43ddb6328613901275d2a41d839e387512c86b353.json) · PDF 1237

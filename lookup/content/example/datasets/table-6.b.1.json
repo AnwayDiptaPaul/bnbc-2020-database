@@ -1,0 +1,67 @@
+{
+  "label": "Table 6.B.1",
+  "pdf_page": 1146,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/23/p1146.webp",
+  "source_pages": [
+    1146,
+    1147
+  ],
+  "columns": [
+    "date",
+    "name",
+    "epicentre",
+    "magnitude as printed",
+    "effects"
+  ],
+  "rows": [
+    [
+      "1762-04-02",
+      null,
+      "near Chittagong",
+      ">7.0",
+      "Coastal landform changes and liquefaction."
+    ],
+    [
+      "1869-01-10",
+      "Cachar",
+      "Cachar, Assam",
+      7.5,
+      "Damage in Sylhet."
+    ],
+    [
+      "1885-07-14",
+      "Bengal",
+      "Bogra",
+      7.0,
+      "Severe damage to houses in Sirajganj and Sherpur (Bogra)."
+    ],
+    [
+      "1897-06-12",
+      "Great Indian",
+      "Shillong, Assam",
+      8.1,
+      "Worst damage to railway and buildings in Rangpur. Ground fissures and vents in Mymensingh, Jamalpur and Sylhet. Masonry damage over a wide area, including Dhaka."
+    ],
+    [
+      "1918-07-08",
+      "Srimangal",
+      "Srimangal, Sylhet",
+      7.6,
+      "Collapse or severe damage in Srimangal. Building damage in Habiganj and Moulvibazar."
+    ],
+    [
+      "1930-07-02",
+      "Dhubri",
+      "Garo hills",
+      7.1,
+      "Railway track damage in Lalmonirhat and building damage in Lalmonirhat and Rangpur."
+    ]
+  ],
+  "reconciled_grid": "layout/23/p1146-grid-01.json",
+  "additional_reconciled_grids": [
+    "layout/23/p1147-grid-01.json"
+  ],
+  "grid_review": "Paired the four leading events with the two rows on the next page and retained the inequality on the earliest magnitude.",
+  "verification": "Matched each date, name, location, magnitude and effects against the two printed grids."
+}

@@ -1,0 +1,42 @@
+# bnbc-part-03
+
+- [Bathroom and Water Closet](../records/87/874c6526d30e9d7fe9963986a0191e9ebb63cbc07dd3daa91f510e89eb693261.json) · `bnbc:2020:p03:appendix:B:clause:B.4.6`
+- [Biological Hazard Buildings (J3)](../records/a6/a6c81a875540efaeafbd69bdf67bf3e9caa9cea296bea21da925c6db204697e9.json) · `bnbc:2020:p03:chapter:2:clause:2.1.14.3`
+- [Block Development as a Group Housing](../records/7a/7a5c1f99d776181db15ef4035f70494e09a1611c0d1ba3e80413e37b77490793.json) · `bnbc:2020:p03:appendix:B:clause:B.2.3`
+- [Boundary Wall](../records/73/7382cd445ac8e6b9cf8265f7b1cdb270b49d03a29c53019644e56b506cfa259e.json) · `bnbc:2020:p03:chapter:1:clause:1.5.4`
+- [Braille and Pictographs](../records/4b/4be2c959a4510e182926379f43c468a7d9a186266771b0761348daa2c6c7ccf4.json) · `bnbc:2020:p03:appendix:D:clause:D.27.6`
+- [BUILDING ENVELOPE](../records/d9/d95cb08699a9b4ef590c56bfe69e826bae93810dcd1dde4fcaf7fb6c693ffb7e.json) · `bnbc:2020:p03:chapter:4:clause:4.4`
+- [Buildings and Areas of Historical or Architectural Value](../records/8a/8af245e3458271987f48725eadca858d0810087bac1021829060172aa1906ed5.json) · `bnbc:2020:p03:chapter:1:clause:1.18`
+- [Buildings and areas of Historical value are part of our heritage and cultural](../records/e1/e1aae5660fd24aa7ef4fd11d89c2d7383e6e9f2714387487ca80aa5566733062.json) · `bnbc:2020:p03:chapter:1:clause:1.18.1`
+- [Buildings of all occupancies other than A, shall use Solar or other renewable](../records/32/3252f85b580ec14a2f2aae6ab539df0432b61611938b05c13fd00e6e92d2a1a7.json) · `bnbc:2020:p03:chapter:4:clause:4.5.6.2`
+- [Buildings of occupancy A shall use Solar or other renewable sources of energy](../records/73/73a195f61fc6d23766cf291818cde701c5549b79c8309b1669ccfe497952b0a3.json) · `bnbc:2020:p03:chapter:4:clause:4.5.6.1`
+- [Buildings of Occupancy B situated outside the jurisdiction of any municipality](../records/c1/c1bfc64616c90577f662a829ad589d5b27aaae9004c4b197ac4139d8a90abd0e.json) · `bnbc:2020:p03:chapter:2:clause:2.6.1.3`
+- [Buildings of total floor area > 4000 m2 shall have its own rain water harvesting](../records/a3/a39094b219d06ca1ed95ad57ebe177b0fce498ac788bf4c4b98a2edb1acabe9b.json) · `bnbc:2020:p03:chapter:4:clause:4.3.5.1`
+- [Buildings or parts thereof classified as Occupancy A shall be limited to the](../records/f4/f4c6ab0bebe6102ab3a97b60a47f421fbb1fcbfc6c0685eda75b330ce42d556e.json) · `bnbc:2020:p03:chapter:2:clause:2.5.1.1`
+- [Business and Mercantile Plots](../records/1a/1aaced809e482593918f35386be59be7ee39234a60a13707f645a7e2e0c8660f.json) · `bnbc:2020:p03:appendix:A:clause:A.6.5`
+- [Cabins or Chambers](../records/d1/d1e0f0912be26d368dde6a05abe4061fef2f298de2b89572eaa65f0ed8a676ae.json) · `bnbc:2020:p03:chapter:1:clause:1.14.8`
+- [Cabins or Chambers created by removable partitions on open floor shall have](../records/55/55ab6b76c7951b7baec8b0d768b92afc274365e324e75173a2ee6d4054522582.json) · `bnbc:2020:p03:chapter:1:clause:1.14.8.1`
+- [Cantilever canopy at a clear height of at least 2.5 m above the formation level](../records/24/2495360ac38017e7adcb6d16528f61cb596a834c4aaeb377f4aee3f6de03fbad.json) · `bnbc:2020:p03:chapter:1:clause:1.8.11.5`
+- [Carriageway ramp gradient](../records/6e/6ee3a3bcb1d9948314630d37f1ae8c2338e9c6425bbedec9846f94b73fc9547e.json) · `bnbc:2020:p03:appendix:F:clause:F.7.3.2`
+- [Ceiling heights](../records/f2/f232d8753417808e2303121154c7bf07b74b183b60fa9bce7edecc339376acc9.json) · `bnbc:2020:p03:chapter:1:clause:1.14.2.1`
+- [Ceiling/ Wall Mounted Fans](../records/fc/fc1842e0cb5a92ea2cb154f49904c3c38a7682690575e0d05175e12966ae757f.json) · `bnbc:2020:p03:chapter:4:clause:4.5.4`
+- [Change in Level](../records/d7/d75fa2dcc35b2022e0315262e3999fe9dd7d6155687d7d3ebf93caa69ff69765.json) · `bnbc:2020:p03:appendix:D:clause:D.5.2`
+- [Chemical Hazard Buildings (J2)](../records/51/51e55477a9e827fe2740dcede54235055604d1de0ecf00fc51375d027c1df5b0.json) · `bnbc:2020:p03:chapter:2:clause:2.1.14.2`
+- [Chimneys and vents and ventilation ducts shall be of noncombustible](../records/d8/d8c23be1532f0569379078ff4240ec3c8aaee4917e3789646eaa25343ab610e8.json) · `bnbc:2020:p03:chapter:2:clause:2.16.7.2`
+- [Classification by Type of Construction](../records/f7/f78d34a19aaa2fe267d6d9b6ee075354375cbeeea18aa21d2e2edac24a9c1b3f.json) · `bnbc:2020:p03:chapter:3:clause:3.1.1`
+- [Clear passages at least 0.75 m wide (or as stipulated in Part 4) shall be](../records/51/5126f07ba5d5f26c18d9e570551862636b7c863941f1f6ec90e5f17817508f70.json) · `bnbc:2020:p03:chapter:1:clause:1.14.8.2`
+- [Clearance from Overhead Electric Lines](../records/22/22894ae5195e272f5ce8b304de8794e341dc279c6dd012da6982ddb5fe7acf99.json) · `bnbc:2020:p03:chapter:1:clause:1.5.2`
+- [Cluster Housing](../records/7c/7ca8243f58f1cd3792bd4eea9344d3f28cb0359aa7f01a1885ca4fa73ce67c90.json) · `bnbc:2020:p03:appendix:B:clause:B.2.4`
+- [Cluster Type Development](../records/90/902961f56aecd6af94c4e1b1b6626f908bdd81d8474e1f49b0a7eec7466427a2.json) · `bnbc:2020:p03:appendix:C:clause:C.2.1`
+- [Cluster Typology](../records/62/62e36d97b0b8f6499e8e27bd633cd764d2becb44fa13bdd840a709e916ca6449.json) · `bnbc:2020:p03:appendix:C:clause:C.2`
+- [Common walls in semi-detached or row type development shall not have any](../records/e4/e4fc3eeacf10fdc3ae4b3e63a5bdedf21c2df014137e00c2dc575c22038165e1.json) · `bnbc:2020:p03:chapter:2:clause:2.4.3.2`
+- [Community Facilities](../records/13/130a2b54c34fdaa24e17f5e60159020cb243df033216b20924f4b01220d1e30d.json) · `bnbc:2020:p03:appendix:C:clause:C.2.4`
+- [Community facilities consist of two components :](../records/1b/1b36a22f9c98ae9d0deecdcc29712778793a51d6b86c5197c0a516632f877100.json) · `bnbc:2020:p03:appendix:B:clause:B.3.3.3`
+- [Community Open Space And Amenities](../records/f3/f3564e0a66599723dc85724b46e2a0b96eb7d01f1c9ec5aa47223f9c639c0c76.json) · `bnbc:2020:p03:appendix:A:clause:A.5`
+- [Community Open Space And Amenities](../records/03/03b1c6e8cc9f92d424da8736486eb2a300d5f06c1ef35c9d9c87318917341621.json) · `bnbc:2020:p03:chapter:1:clause:1.12`
+- [Community Open Space and Amenities in Area Layouts](../records/2c/2c6f621dfcdfa43dfefe000744406275ff18e599b779c913206580dce7081b19.json) · `bnbc:2020:p03:appendix:A:clause:A.5.2`
+- [Community Space for a Single Tall Building or Group of Buildings In a](../records/09/095a69c1279bda272f30c4c75c5f557cdfe99681b50e49fb75f4e1f531c16a1c.json) · `bnbc:2020:p03:appendix:A:clause:A.5.1`
+- [Construction](../records/c6/c6ca6c25245110fc2f8019c9ab89a58ce906d2f60bf17c753bfcf8d60bd6a51b.json) · `bnbc:2020:p03:chapter:2:clause:2.4.5.3`
+- [Construction of a boundary wall shall be capable to resist collapsing as per](../records/38/3882bf454d324cc126f2422fa15f6a798ad9e4d040e7a50ba49d2b8f03b5d70e.json) · `bnbc:2020:p03:chapter:1:clause:1.5.4.2`
+- [Construction Type I-A](../records/57/57569ac9a6c210d50aa2a9174f97c28638d6ecdcc479b240b76579c9b679cabd.json) · `bnbc:2020:p03:chapter:3:clause:3.1.2.1`
+- [Construction Type I-B](../records/94/94afd40b8ba24fbf5875aa201455c3e12ec3db9441a1e514a749c8eeb05e2149.json) · `bnbc:2020:p03:chapter:3:clause:3.1.2.2`

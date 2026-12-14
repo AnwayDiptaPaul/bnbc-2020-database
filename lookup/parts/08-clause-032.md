@@ -1,0 +1,36 @@
+- [5.18 · Protection of Potable Water Supply](../records/c9/c9cac17445c7da80727a5e7ef1c6fa64c8b9e944a7b3bf668488d0b6fb191a69.json) · PDF 340
+- [5.18.1 · Cross-connection](../records/74/74ef02eb44536243f132f486f174b8fc01993fe12841093eff872e4d93c08b79.json) · PDF 340
+- [5.18.2 · Submerged outlet](../records/c7/c76e013c3220d0997983f25297b486f89be07467a29ca17b22a5e1930eb3d50a.json) · PDF 340
+- [5.18.3 · Cooling water](../records/ec/ecc76ded55297129945fb78a1334f2310110507cdd846ba1f271313152ca3174.json) · PDF 341
+- [5.18.4 · Back flow](../records/82/82c580ab78e8b395d63f066d9a94fe55b75558009b3bfd2526c9b65168b2e127.json) · PDF 341
+- [5.18.5 · Back flow Protections](../records/ef/ef2db6cc604022e8193bc6cece07dc087691b88303f04471a368030bd5eb4141.json) · PDF 341
+- [5.18.6 · Air Gap](../records/c8/c8b3eeaf348a04f1d215aecc581714426814f7a3c08250613145930c6ae1bfe3.json) · PDF 341
+- [5.18.7 · Potable water supply connection to any cistern or apparatus containing](../records/30/302fffcd83f9760fd786c75f3cd6937d43162ed6084f2ba1886dbc604355a990.json) · PDF 341
+- [5.18.8 · All piping and fitting shall be designed, installed and maintained as to be and ](../records/94/943fd0aae751d2c0a8358a45943c16c9376bec0265d0640e6633639aaa15a361.json) · PDF 341
+- [5.18.9 · Non-potable water supply system shall have to be painted and marked by a tag.](../records/ec/ec1546ff45440d73d3ed8239bc77211cd478db72d3cc25e1042431db9b583cd7.json) · PDF 341
+- [5.18.10 · Flushing valve operated water closets when installed in any building shall be](../records/75/75b575c1b50a31373938e51db19b3f9f1ac37bc616c54f21e4089bd19ffd1a86.json) · PDF 341
+- [5.19 · Health Care Water Supply](../records/89/89b46b530453b96960f3a4d6d9c22b81fa0bf878a35762eb3835e105aef6cf13.json) · PDF 342
+- [5.19.1 · General Requirement](../records/00/0048625284f96109927e8f0684d88106158820969eeaaeccd04f32c0302e5847.json) · PDF 342
+- [5.19.2 · Hot Water Supply](../records/58/58c4e46a62fef8b8c47ae0e95749cef1ec05275c4977a3302bd555455bc16c68.json) · PDF 342
+- [5.19.3 · Water Supply Protection](../records/38/38d9324950e7e7c2d21255bc3da49f5c0be41c730ec4dc042e1892d7d9cc4ee5.json) · PDF 342
+- [5.20 · Cleaning and Disinfecting the System](../records/41/413b0bb9af109e51c19ac7a50cb6eb559639a2082632fe83605af1e7f7476305.json) · PDF 342
+- [5.20.1 · General](../records/26/2601aa042ccce0427d506ad1ba39baae0e2b87e15d95ba449557a7a43e01631c.json) · PDF 342
+- [5.20.2 · Disinfection Procedure](../records/9f/9f3cd08189cf031a21cc86f1f2a24ab2a9d105434e182ea70bf20bab6f462c16.json) · PDF 342
+- [5.21 · Inspection, Testing and Completion Certificate](../records/19/196c110fa5a523a9fa7c095f93f846b3d0af6510217d375eef54e7d45024da9e.json) · PDF 343
+- [5.21.1 · Inspection](../records/b0/b0749f58a170dbce7eede35da14e61c5a9a8ecc4ccc9a4a18178e90f43b110e7.json) · PDF 343
+- [5.21.2 · Testing](../records/5a/5a39f68471c8e40fbb187655fc5f0754d1f091698945e7292cb9c05135f5d072.json) · PDF 343
+- [5.21.3 · Completion Certificate](../records/2b/2bea4b1695acdbaca480a002726735d675de45a9a32f5817d7ee94a87e9dba67.json) · PDF 343
+- [5.22 · Guide to Maintenance](../records/bd/bd214148adcd7b383b666c984b457b90a036e310e16eb7b3bc97d3ae36136606.json) · PDF 343
+- [5.22.1 · Frequency of Cleaning](../records/76/76c1d894788f9067826cc717e97798614975e0b7b0877e03b68e72f3752325f3.json) · PDF 343
+- [5.22.2 · Over flow Pipe](../records/9b/9be04d05af59518c2d22c1ea211bf6ae269ca0de08254ebbe37e88d320f18672.json) · PDF 344
+- [5.22.3 · Water Quality](../records/a9/a98b899ee513f5cb256080fa54ff176e781a5a1bb8764d34c5f290f897ac8ebb.json) · PDF 344
+- [5.23 · Individual Water Supply System](../records/f5/f5e62e40ac59fb002d54da0812dd06419c2d8955f750df617c51df3b3e3ced3e.json) · PDF 344
+- [5.23.1 · General](../records/be/be81feb03f99cb0cd3a474206cf8e461a7225d405dd19145c500e2fde6574eac.json) · PDF 344
+- [5.23.2 · Water Requirements](../records/0d/0df9b769fbf863d23a7bed6090786011dddb92b577354a8a9d7ba0184e1e505a.json) · PDF 344
+- [5.23.3 · Quality of Water](../records/75/75062e3360d8210d5563b76da12610aafc9e0be466fd0c245df16e40fa7ca1ff.json) · PDF 344
+- [5.23.4 · Chlorination](../records/e4/e491196924a426aa07c22fcb51fbdd7ad3507caa47f0638746c83d5283cecd19.json) · PDF 344
+- [5.23.5 · Location of Water Source](../records/de/deea34bbc750591b6f608255d9501d459cb56467a597029c97a850d7099bc874.json) · PDF 344
+- [5.23.6 · Well Construction](../records/8a/8a6ff6f554fa34f4f7b537e7d5fb3e48c426d1eafa6f00f396005e0756bd43f4.json) · PDF 345
+- [5.23.6.1 · Location of water table](../records/86/8662eada35bf76dcd5c8d3bac5b7c13bcb7b31ba1bc186a2c6927eec24e99e81.json) · PDF 345
+- [5.23.6.2 · Outside casing](../records/56/56e8d4ff61a8c7ba07e6ef45212d5e3a4abbe77b02dd0445fc8dd987cf55ebb5.json) · PDF 345
+- [5.23.6.3 · Well cover](../records/8c/8c181227e4d5525a4ba70404ba4f99d839a791c0f8f511df5c618747379f893d.json) · PDF 345

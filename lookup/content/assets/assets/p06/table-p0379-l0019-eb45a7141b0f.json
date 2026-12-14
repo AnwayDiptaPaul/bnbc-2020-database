@@ -1,0 +1,566 @@
+{
+  "bbox": [
+    125.9999,
+    360.1106,
+    440.23201,
+    370.6706
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 19,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.5.3:at:pdf-0379-line-0019-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.5.3",
+  "official_reference_id": "bnbc:2020:p06:table:6.5.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 379,
+  "raw_line_sha256": "126dc590754983504d8be1e0ce831c0e562f70ce8e336541105b55c8a5d95e97",
+  "raw_page": "raw/part-06/page-0379.json",
+  "raw_page_sha256": "1ec0efc09c5c4f5db0bc6a7370398c5cc6ed6ddcff078bc242d99f6d10b16c5d",
+  "raw_text": "Table 6.5.3: Maximum Chloride-ion Content for Corrosion Protection",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p0379-l0019-eb45a7141b0f.png",
+    "pdf_page": 379,
+    "pixel_bbox": [
+      361,
+      1026,
+      1506,
+      1577
+    ],
+    "pixels": [
+      1145,
+      551
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "225386205e8ffe80e5b4300c96aa45ad66f5469ad7f23ed7db1538adfcf221df",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    342.1106,
+    501.84,
+    525.3505
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:5:clause:5.5.2.2"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        134.87957,
+        342.1106,
+        149.25365,
+        342.2216
+      ],
+      "text": "Sea"
+    },
+    {
+      "bbox": [
+        151.92008,
+        342.1106,
+        173.83443,
+        342.2216
+      ],
+      "text": "water"
+    },
+    {
+      "bbox": [
+        125.9999,
+        360.1106,
+        151.79978,
+        370.6706
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        154.43476,
+        360.1106,
+        178.93469,
+        370.6706
+      ],
+      "text": "6.5.3:"
+    },
+    {
+      "bbox": [
+        181.42486,
+        360.1106,
+        228.125,
+        370.6706
+      ],
+      "text": "Maximum"
+    },
+    {
+      "bbox": [
+        230.62035,
+        360.1106,
+        287.96197,
+        370.6706
+      ],
+      "text": "Chloride-ion"
+    },
+    {
+      "bbox": [
+        290.50193,
+        360.1106,
+        326.77192,
+        370.6706
+      ],
+      "text": "Content"
+    },
+    {
+      "bbox": [
+        329.37716,
+        360.1106,
+        342.81689,
+        370.6706
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        345.3369,
+        360.1106,
+        390.91721,
+        370.6706
+      ],
+      "text": "Corrosion"
+    },
+    {
+      "bbox": [
+        393.57195,
+        360.1106,
+        440.23201,
+        370.6706
+      ],
+      "text": "Protection"
+    },
+    {
+      "bbox": [
+        171.95941,
+        382.0616,
+        193.53366,
+        392.0216
+      ],
+      "text": "Type"
+    },
+    {
+      "bbox": [
+        196.08012,
+        382.0616,
+        204.4306,
+        392.0216
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        206.88034,
+        382.0616,
+        243.45512,
+        392.0216
+      ],
+      "text": "Member"
+    },
+    {
+      "bbox": [
+        294.3624,
+        382.1816,
+        338.76602,
+        392.1416
+      ],
+      "text": "Maximum"
+    },
+    {
+      "bbox": [
+        341.28557,
+        382.1816,
+        368.50013,
+        392.1416
+      ],
+      "text": "Water"
+    },
+    {
+      "bbox": [
+        371.04649,
+        382.1816,
+        402.58822,
+        392.1416
+      ],
+      "text": "Soluble"
+    },
+    {
+      "bbox": [
+        405.13457,
+        382.1816,
+        442.91643,
+        392.1416
+      ],
+      "text": "Chloride"
+    },
+    {
+      "bbox": [
+        445.46279,
+        382.1816,
+        459.87026,
+        392.1416
+      ],
+      "text": "Ion"
+    },
+    {
+      "bbox": [
+        462.38327,
+        381.4334,
+        481.15,
+        392.1416
+      ],
+      "text": "(Cl-)"
+    },
+    {
+      "bbox": [
+        294.83499,
+        395.1416,
+        303.12585,
+        405.1016
+      ],
+      "text": "in"
+    },
+    {
+      "bbox": [
+        305.63956,
+        395.1416,
+        347.00788,
+        405.1016
+      ],
+      "text": "Concrete,"
+    },
+    {
+      "bbox": [
+        352.08282,
+        395.1416,
+        384.79403,
+        405.1016
+      ],
+      "text": "Percent"
+    },
+    {
+      "bbox": [
+        387.36384,
+        395.1416,
+        397.85452,
+        405.1016
+      ],
+      "text": "by"
+    },
+    {
+      "bbox": [
+        402.9643,
+        395.1416,
+        433.99898,
+        405.1016
+      ],
+      "text": "Weight"
+    },
+    {
+      "bbox": [
+        436.56879,
+        395.1416,
+        444.91937,
+        405.1016
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        447.48918,
+        395.1416,
+        480.56035,
+        405.1016
+      ],
+      "text": "Cement"
+    },
+    {
+      "bbox": [
+        129.9599,
+        416.6215,
+        174.8951,
+        426.5815
+      ],
+      "text": "Prestressed"
+    },
+    {
+      "bbox": [
+        177.48477,
+        416.6215,
+        211.30303,
+        426.5815
+      ],
+      "text": "concrete"
+    },
+    {
+      "bbox": [
+        379.08666,
+        416.6215,
+        396.65762,
+        426.5815
+      ],
+      "text": "0.06"
+    },
+    {
+      "bbox": [
+        129.9599,
+        435.5815,
+        174.2951,
+        445.5415
+      ],
+      "text": "Reinforced"
+    },
+    {
+      "bbox": [
+        176.88477,
+        435.5815,
+        210.70293,
+        445.5415
+      ],
+      "text": "concrete"
+    },
+    {
+      "bbox": [
+        213.24929,
+        435.5815,
+        245.94138,
+        445.5415
+      ],
+      "text": "exposed"
+    },
+    {
+      "bbox": [
+        248.53105,
+        435.5815,
+        256.26521,
+        445.5415
+      ],
+      "text": "to"
+    },
+    {
+      "bbox": [
+        379.08666,
+        442.1815,
+        396.65762,
+        452.1415
+      ],
+      "text": "0.15"
+    },
+    {
+      "bbox": [
+        129.9599,
+        448.6615,
+        162.70163,
+        458.6215
+      ],
+      "text": "chloride"
+    },
+    {
+      "bbox": [
+        165.24799,
+        448.6615,
+        172.98214,
+        458.6215
+      ],
+      "text": "in"
+    },
+    {
+      "bbox": [
+        175.45184,
+        448.6615,
+        203.7498,
+        458.6215
+      ],
+      "text": "service"
+    },
+    {
+      "bbox": [
+        129.9599,
+        467.6215,
+        174.29506,
+        477.5815
+      ],
+      "text": "Reinforced"
+    },
+    {
+      "bbox": [
+        176.88473,
+        467.6215,
+        210.70299,
+        477.5815
+      ],
+      "text": "concrete"
+    },
+    {
+      "bbox": [
+        213.24935,
+        467.6215,
+        228.13681,
+        477.5815
+      ],
+      "text": "that"
+    },
+    {
+      "bbox": [
+        230.77688,
+        467.6215,
+        246.26446,
+        477.5815
+      ],
+      "text": "will"
+    },
+    {
+      "bbox": [
+        248.77968,
+        467.6215,
+        258.23851,
+        477.5815
+      ],
+      "text": "be"
+    },
+    {
+      "bbox": [
+        260.78546,
+        467.6215,
+        274.15619,
+        477.5815
+      ],
+      "text": "dry"
+    },
+    {
+      "bbox": [
+        276.50532,
+        467.6215,
+        284.8559,
+        477.5815
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        379.08666,
+        474.1015,
+        396.65761,
+        484.0615
+      ],
+      "text": "1.00"
+    },
+    {
+      "bbox": [
+        129.95491,
+        480.5815,
+        167.21815,
+        490.5415
+      ],
+      "text": "protected"
+    },
+    {
+      "bbox": [
+        169.80782,
+        480.5815,
+        189.18228,
+        490.5415
+      ],
+      "text": "from"
+    },
+    {
+      "bbox": [
+        191.64848,
+        480.5815,
+        226.54316,
+        490.5415
+      ],
+      "text": "moisture"
+    },
+    {
+      "bbox": [
+        229.08952,
+        480.5815,
+        236.82367,
+        490.5415
+      ],
+      "text": "in"
+    },
+    {
+      "bbox": [
+        239.29337,
+        480.5815,
+        267.59133,
+        490.5415
+      ],
+      "text": "service"
+    },
+    {
+      "bbox": [
+        129.9599,
+        499.6615,
+        152.59444,
+        509.6215
+      ],
+      "text": "Other"
+    },
+    {
+      "bbox": [
+        155.16425,
+        499.6615,
+        196.25927,
+        509.6215
+      ],
+      "text": "reinforced"
+    },
+    {
+      "bbox": [
+        198.84894,
+        499.6615,
+        232.6672,
+        509.6215
+      ],
+      "text": "concrete"
+    },
+    {
+      "bbox": [
+        235.21356,
+        499.6615,
+        284.5967,
+        509.6215
+      ],
+      "text": "construction"
+    },
+    {
+      "bbox": [
+        379.08666,
+        499.6615,
+        396.65761,
+        509.6215
+      ],
+      "text": "0.30"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    131.39999,
+    635.7685,
+    438.42716,
+    643.8085
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 49,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.6.12:at:pdf-0467-line-0049-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.6.12",
+  "official_reference_id": "bnbc:2020:p06:figure:6.6.12",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 467,
+  "raw_line_sha256": "d616bfc726f7070ba43f5753aaa61083e7c34f7dce4da4c2bc8299a872dd4fba",
+  "raw_page": "raw/part-06/page-0467.json",
+  "raw_page_sha256": "5bcd7fc4e2b3c700966115ab757e86ddd63417c3f11a4c1680fb9eae95dc67ff",
+  "raw_text": "Figure 6.6.12 Structural action of a corbel Figure 6.6.13 Notation used in Section 6.4.7",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0467-l0049-a93a1652d60b.png",
+    "pdf_page": 467,
+    "pixel_bbox": [
+      394,
+      1432,
+      1316,
+      1932
+    ],
+    "pixels": [
+      922,
+      500
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "23eedbe796e0d474fc431a125132f98b24bdd2bf692a4911dd6e9baaee7ad952",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    131.39999,
+    477.48,
+    438.42716,
+    643.8085
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.4.7.3.3"
+  ],
+  "text_offset": 0
+}

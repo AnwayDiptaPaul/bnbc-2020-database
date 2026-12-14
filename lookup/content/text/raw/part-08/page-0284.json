@@ -1,0 +1,1341 @@
+{
+  "clean_text": "4788 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nTable 8.4.9: Car Speed for Lift in Different Kinds of Usage\nBuilding Type Rise (m) Minimum Building Type Rise (m) Minimum\nCar Speed Car Speed\n(m/s) (m/s)\nOffice Building 0 to 40 2.0 Hospital (contd.) 31 to 40 1.6\n41 to 70 2.5 41 to 55 2.0\n71 to 85 3.6 56 to 75 2.5\n86 to 115 4.0 Above 75 3.6\nAbove 115 5.0 Apartments 0 to 25 0.63\nHotels 0 to 40 2.0 26 to 40 1.0\n41 to 70 2.5 41 to 60 1.6\n71 to 85 3.6 Above 60 2.0\n86 to 115 4.0 Stores 0 to 30 1.0\nAbove 115 5.0 31 to 45 1.6\nHospital 0 to 20 0.63 46 to 60 2.0\n21 to 30 1.0 Above 60 2.5\n4.3.1.6 Handling capacity and interval\n(a) The handling capacity, for incoming/up-peak passenger, shall be calculated by\nthe following formula:\n300QN100\nH\nPT\nWhere,\nH = passenger handling capacity of the lift system during five minute peak\nperiod, expressed as the percentage of the estimated total population\nhandled.\nQ = average number of passengers carried in each car per trip,\nN = number of lifts in the system,\nP = total population to be handled during peak period (it is related to the\narea for which a particular bank of lift serves)\nT = average round trip time in seconds, that is, the average time required\nby each lift in taking one full load of passengers from ground floor\ndischarging them in various upper floors and coming back to ground\nfloor for taking fresh passengers for the next trip;\nBNBC 2020 Part VIII Chapter 4",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        73.5603,
+        397.26074,
+        85.5603
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            73.5603,
+            397.26074,
+            85.5603
+          ],
+          "font": "PNZPFQ+SutonnyMJ",
+          "size": 12.0,
+          "text": "4788evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "PNZPFQ+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "4788 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        99.3417,
+        376.55759,
+        109.3017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            99.3417,
+            376.55759,
+            109.3017
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Table8.4.9:CarSpeedforLiftinDifferentKindsofUsage"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 49,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Table 8.4.9: Car Speed for Lift in Different Kinds of Usage"
+    },
+    {
+      "bbox": [
+        131.03931,
+        117.2217,
+        479.36157,
+        127.1817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.03931,
+            117.2217,
+            479.36157,
+            127.1817
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "BuildingTypeRise(m)MinimumBuildingTypeRise(m)Minimum"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 52,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Building Type Rise (m) Minimum Building Type Rise (m) Minimum"
+    },
+    {
+      "bbox": [
+        253.56307,
+        129.3417,
+        480.06017,
+        139.3017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            253.56307,
+            129.3417,
+            480.06017,
+            139.3017
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "CarSpeedCarSpeed"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "Car Speed Car Speed"
+    },
+    {
+      "bbox": [
+        263.64388,
+        141.2217,
+        469.76384,
+        151.1817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            263.64388,
+            141.2217,
+            469.76384,
+            151.1817
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "(m/s)(m/s)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "(m/s) (m/s)"
+    },
+    {
+      "bbox": [
+        129.9599,
+        161.7416,
+        449.33675,
+        171.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            161.7416,
+            449.33675,
+            171.7016
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "OfficeBuilding0to402.0Hospital(contd.)31to401.6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 47,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "Office Building 0 to 40 2.0 Hospital (contd.) 31 to 40 1.6"
+    },
+    {
+      "bbox": [
+        198.3599,
+        179.7416,
+        449.33675,
+        189.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.3599,
+            179.7416,
+            449.33675,
+            189.7016
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "41to702.541to552.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "41 to 70 2.5 41 to 55 2.0"
+    },
+    {
+      "bbox": [
+        198.3599,
+        197.7416,
+        449.33675,
+        207.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.3599,
+            197.7416,
+            449.33675,
+            207.7016
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "71to853.656to752.5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "71 to 85 3.6 56 to 75 2.5"
+    },
+    {
+      "bbox": [
+        198.3599,
+        215.7416,
+        449.33675,
+        225.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.3599,
+            215.7416,
+            449.33675,
+            225.7016
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "86to1154.0Above753.6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "86 to 115 4.0 Above 75 3.6"
+    },
+    {
+      "bbox": [
+        198.3599,
+        233.7416,
+        454.37801,
+        243.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.3599,
+            233.7416,
+            454.37801,
+            243.7016
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Above1155.0Apartments0to250.63"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "Above 115 5.0 Apartments 0 to 25 0.63"
+    },
+    {
+      "bbox": [
+        129.9599,
+        251.7416,
+        449.33854,
+        261.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            251.7416,
+            449.33854,
+            261.7016
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Hotels0to402.026to401.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "Hotels 0 to 40 2.0 26 to 40 1.0"
+    },
+    {
+      "bbox": [
+        198.36169,
+        269.7416,
+        449.33854,
+        279.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.36169,
+            269.7416,
+            449.33854,
+            279.7016
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "41to702.541to601.6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "41 to 70 2.5 41 to 60 1.6"
+    },
+    {
+      "bbox": [
+        198.36169,
+        287.7416,
+        449.33854,
+        297.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.36169,
+            287.7416,
+            449.33854,
+            297.7016
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "71to853.6Above602.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 19,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "71 to 85 3.6 Above 60 2.0"
+    },
+    {
+      "bbox": [
+        198.36169,
+        305.7416,
+        449.33359,
+        315.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.36169,
+            305.7416,
+            449.33359,
+            315.7016
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "86to1154.0Stores0to301.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "86 to 115 4.0 Stores 0 to 30 1.0"
+    },
+    {
+      "bbox": [
+        198.36169,
+        323.7416,
+        449.33359,
+        333.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.36169,
+            323.7416,
+            449.33359,
+            333.7016
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Above1155.031to451.6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "Above 115 5.0 31 to 45 1.6"
+    },
+    {
+      "bbox": [
+        129.9599,
+        341.7416,
+        449.33854,
+        351.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            341.7416,
+            449.33854,
+            351.7016
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Hospital0to200.6346to602.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "Hospital 0 to 20 0.63 46 to 60 2.0"
+    },
+    {
+      "bbox": [
+        198.36169,
+        359.7416,
+        449.33854,
+        369.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.36169,
+            359.7416,
+            449.33854,
+            369.7016
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "21to301.0Above602.5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 19,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "21 to 30 1.0 Above 60 2.5"
+    },
+    {
+      "bbox": [
+        140.9999,
+        385.3016,
+        309.02598,
+        395.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            140.9999,
+            385.3016,
+            309.02598,
+            395.2616
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "4.3.1.6Handlingcapacityandinterval"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "4.3.1.6 Handling capacity and interval"
+    },
+    {
+      "bbox": [
+        144.00019,
+        403.3016,
+        486.09192,
+        413.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00019,
+            403.3016,
+            486.09192,
+            413.2616
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "(a)Thehandlingcapacity,forincoming/up-peakpassenger,shallbecalculatedby"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "(a) The handling capacity, for incoming/up-peak passenger, shall be calculated by"
+    },
+    {
+      "bbox": [
+        161.99992,
+        415.3016,
+        252.50006,
+        425.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99992,
+            415.3016,
+            252.50006,
+            425.2616
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "thefollowingformula:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "the following formula:"
+    },
+    {
+      "bbox": [
+        215.75989,
+        431.68645,
+        273.64969,
+        442.59445
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            215.75989,
+            433.50445,
+            229.36899,
+            442.59445
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.09,
+          "text": "300"
+        },
+        {
+          "bbox": [
+            229.07954,
+            431.68645,
+            234.06046,
+            440.77645
+          ],
+          "font": "INMAYA+Symbol",
+          "size": 9.09,
+          "text": ""
+        },
+        {
+          "bbox": [
+            234.59975,
+            433.50445,
+            241.15026,
+            442.59445
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.09,
+          "text": "Q"
+        },
+        {
+          "bbox": [
+            241.67975,
+            431.68645,
+            246.66068,
+            440.77645
+          ],
+          "font": "INMAYA+Symbol",
+          "size": 9.09,
+          "text": ""
+        },
+        {
+          "bbox": [
+            247.7999,
+            433.50445,
+            253.85141,
+            442.59445
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.09,
+          "text": "N"
+        },
+        {
+          "bbox": [
+            255.11997,
+            431.68645,
+            260.10089,
+            440.77645
+          ],
+          "font": "INMAYA+Symbol",
+          "size": 9.09,
+          "text": ""
+        },
+        {
+          "bbox": [
+            260.0406,
+            433.50445,
+            273.64969,
+            442.59445
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.09,
+          "text": "100"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "INMAYA+Symbol",
+          "size": 9.09
+        },
+        {
+          "characters": 6,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.09
+        },
+        {
+          "characters": 2,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.09
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "300QN100"
+    },
+    {
+      "bbox": [
+        199.55873,
+        437.56645,
+        213.6603,
+        448.47445
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            199.55873,
+            439.38445,
+            206.10924,
+            448.47445
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.09,
+          "text": "H"
+        },
+        {
+          "bbox": [
+            208.67937,
+            437.56645,
+            213.6603,
+            446.65645
+          ],
+          "font": "INMAYA+Symbol",
+          "size": 9.09,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "INMAYA+Symbol",
+          "size": 9.09
+        },
+        {
+          "characters": 1,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.09
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "H"
+    },
+    {
+      "bbox": [
+        235.7999,
+        444.76645,
+        252.36434,
+        455.67445
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            235.7999,
+            446.58445,
+            241.34334,
+            455.67445
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.09,
+          "text": "P"
+        },
+        {
+          "bbox": [
+            242.03986,
+            444.76645,
+            247.02079,
+            453.85645
+          ],
+          "font": "INMAYA+Symbol",
+          "size": 9.09,
+          "text": ""
+        },
+        {
+          "bbox": [
+            247.3199,
+            446.58445,
+            252.36434,
+            455.67445
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.09,
+          "text": "T"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "INMAYA+Symbol",
+          "size": 9.09
+        },
+        {
+          "characters": 2,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.09
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "PT"
+    },
+    {
+      "bbox": [
+        161.99624,
+        464.2615,
+        191.1243,
+        474.2215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99624,
+            464.2615,
+            191.1243,
+            474.2215
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        181.5599,
+        483.3415,
+        486.08382,
+        493.73482
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            181.5599,
+            483.43382,
+            188.98309,
+            493.73482
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 10.301,
+          "text": "H"
+        },
+        {
+          "bbox": [
+            192.72002,
+            483.3415,
+            486.08382,
+            493.3015
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "=passengerhandlingcapacityoftheliftsystemduringfiveminutepeak"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 10.301
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "H = passenger handling capacity of the lift system during five minute peak"
+    },
+    {
+      "bbox": [
+        202.5547,
+        496.3015,
+        486.09698,
+        506.2615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            202.5547,
+            496.3015,
+            486.09698,
+            506.2615
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "period,expressedasthepercentageoftheestimatedtotalpopulation"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "period, expressed as the percentage of the estimated total population"
+    },
+    {
+      "bbox": [
+        202.55869,
+        509.2615,
+        236.60825,
+        519.2215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            202.55869,
+            509.2615,
+            236.60825,
+            519.2215
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "handled."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "handled."
+    },
+    {
+      "bbox": [
+        181.20035,
+        528.3415,
+        434.14327,
+        539.18665
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            181.20035,
+            529.01665,
+            188.52914,
+            539.18665
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 10.17,
+          "text": "Q"
+        },
+        {
+          "bbox": [
+            194.88001,
+            528.3415,
+            434.14327,
+            538.3015
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "=averagenumberofpassengerscarriedineachcarpertrip,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 50,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 10.17
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "Q = average number of passengers carried in each car per trip,"
+    },
+    {
+      "bbox": [
+        182.28029,
+        547.24466,
+        321.34663,
+        557.73566
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            182.28029,
+            547.24466,
+            189.26449,
+            557.73566
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 10.491,
+          "text": "N"
+        },
+        {
+          "bbox": [
+            196.07992,
+            547.3015,
+            321.34663,
+            557.2615
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "=numberofliftsinthesystem,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 10.491
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "N = number of lifts in the system,"
+    },
+    {
+      "bbox": [
+        182.1599,
+        566.2615,
+        486.04242,
+        576.58344
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            182.1599,
+            566.61444,
+            188.23939,
+            576.58344
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.969,
+          "text": "P"
+        },
+        {
+          "bbox": [
+            195.36003,
+            566.2615,
+            486.04242,
+            576.2215
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "=totalpopulationtobehandledduringpeakperiod(itisrelatedtothe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.969
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "P = total population to be handled during peak period (it is related to the"
+    },
+    {
+      "bbox": [
+        202.56003,
+        579.3415,
+        385.65756,
+        589.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            202.56003,
+            579.3415,
+            385.65756,
+            589.3015
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "areaforwhichaparticularbankofliftserves)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 40,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "area for which a particular bank of lift serves)"
+    },
+    {
+      "bbox": [
+        180.9599,
+        597.4615,
+        486.08742,
+        607.78344
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            180.9599,
+            597.81444,
+            186.49213,
+            607.78344
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.969,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            192.84,
+            597.4615,
+            486.08742,
+            607.4215
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "=averageroundtriptimeinseconds,thatis,theaveragetimerequired"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.969
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "T = average round trip time in seconds, that is, the average time required"
+    },
+    {
+      "bbox": [
+        202.55561,
+        609.4615,
+        485.98747,
+        619.4215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            202.55561,
+            609.4615,
+            485.98747,
+            619.4215
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "byeachliftintakingonefullloadofpassengersfromgroundfloor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "by each lift in taking one full load of passengers from ground floor"
+    },
+    {
+      "bbox": [
+        202.5606,
+        621.4615,
+        485.95772,
+        631.4215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            202.5606,
+            621.4615,
+            485.95772,
+            631.4215
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "dischargingtheminvariousupperfloorsandcomingbacktoground"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "discharging them in various upper floors and coming back to ground"
+    },
+    {
+      "bbox": [
+        202.5606,
+        633.4615,
+        402.15138,
+        643.4215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            202.5606,
+            633.4615,
+            402.15138,
+            643.4215
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "floorfortakingfreshpassengersforthenexttrip;"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "floor for taking fresh passengers for the next trip;"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIIIChapter4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 36,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VIII Chapter 4"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 8,
+  "pdf_page": 284,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "4788 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 Table 8.4.9: Car Speed for Lift in Different Kinds of Usage Building Type Rise (m) Minimum Car Speed (m/s) Building Type Rise (m) Minimum Car Speed (m/s) Office Building 0 to 40 41 to 70 71 to 85 86 to 115 Above 115 2.0 2.5 3.6 4.0 5.0 Hospital (contd.) 31 to 40 41 to 55 56 to 75 Above 75 1.6 2.0 2.5 3.6 Apartments 0 to 25 0.63 Hotels 0 to 40 41 to 70 71 to 85 86 to 115 Above 115 2.0 2.5 3.6 4.0 5.0  26 to 40 41 to 60 Above 60 1.0 1.6 2.0 Stores 0 to 30 31 to 45 1.0 1.6 Hospital 0 to 20 21 to 30 0.63 1.0  46 to 60 Above 60 2.0 2.5 4.3.1.6 Handling capacity and interval (a) The handling capacity, for incoming/up-peak passenger, shall be  calculated by the following formula: TPNQH100300 Where, H = passenger handling capacity of the lift system during five minute peak period, expressed as the percentage of the estimated total population handled.   Q  = average number of passengers carried in each car per trip, N = number of lifts in the system, P = total population to be handled during peak period (it is related to the area for which a particular bank of lift serves) T = average round trip time in seconds, that  is, the average time required by each lift in taking one full load of passengers from ground floor discharging them in various upper floors and coming back to ground floor for taking fresh passengers for the next  trip; BNBC 2020Part VIIIChapter 4",
+  "raw_text": "4788 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nTable 8.4.9: Car Speed for Lift in Different Kinds of Usage\nBuilding Type Rise (m) Minimum Building Type Rise (m) Minimum\nCar Speed Car Speed\n(m/s) (m/s)\nOffice Building 0 to 40 2.0 Hospital (contd.) 31 to 40 1.6\n41 to 70 2.5 41 to 55 2.0\n71 to 85 3.6 56 to 75 2.5\n86 to 115 4.0 Above 75 3.6\nAbove 115 5.0 Apartments 0 to 25 0.63\nHotels 0 to 40 2.0 26 to 40 1.0\n41 to 70 2.5 41 to 60 1.6\n71 to 85 3.6 Above 60 2.0\n86 to 115 4.0 Stores 0 to 30 1.0\nAbove 115 5.0 31 to 45 1.6\nHospital 0 to 20 0.63 46 to 60 2.0\n21 to 30 1.0 Above 60 2.5\n4.3.1.6 Handling capacity and interval\n(a) The handling capacity, for incoming/up-peak passenger, shall be calculated by\nthe following formula:\n300QN100\nH\nPT\nWhere,\nH = passenger handling capacity of the lift system during five minute peak\nperiod, expressed as the percentage of the estimated total population\nhandled.\nQ = average number of passengers carried in each car per trip,\nN = number of lifts in the system,\nP = total population to be handled during peak period (it is related to the\narea for which a particular bank of lift serves)\nT = average round trip time in seconds, that is, the average time required\nby each lift in taking one full load of passengers from ground floor\ndischarging them in various upper floors and coming back to ground\nfloor for taking fresh passengers for the next trip;\nBNBC 2020 Part VIII Chapter 4",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p08",
+  "source_pdf": "Sources/BNBC_2020_Part-VIII.pdf",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "width": 612.0
+}

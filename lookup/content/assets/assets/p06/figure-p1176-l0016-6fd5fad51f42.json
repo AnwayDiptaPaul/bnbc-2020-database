@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    162.11259,
+    617.0215,
+    449.85933,
+    626.9815
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 16,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.D.15:at:pdf-1176-line-0016-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.D.15",
+  "official_reference_id": "bnbc:2020:p06:figure:6.D.15",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1176,
+  "raw_line_sha256": "40c8c899f3812a15a4a606e9082d0097312c930d9c415ca4ee097f063192d2d7",
+  "raw_page": "raw/part-06/page-1176.json",
+  "raw_page_sha256": "2c726999981cdeb43d34f327d706a3263ec0d3f7fcfdd24cf03c4e0f049667a7",
+  "raw_text": "Figure 6.D.15 A simplified classification chart (after Douglus, 1984)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1176-l0016-6fd5fad51f42.png",
+    "pdf_page": 1176,
+    "pixel_bbox": [
+      486,
+      1065,
+      1350,
+      1881
+    ],
+    "pixels": [
+      864,
+      816
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "38c62afbba780b1ed5666759e3850dc9ec5b18d286002fba0abebab9078d6f5f",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    162.11259,
+    355.2,
+    449.85933,
+    626.9815
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:D:clause:D.7.13"
+  ],
+  "text_offset": 0
+}

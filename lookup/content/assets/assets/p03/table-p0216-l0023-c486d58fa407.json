@@ -1,0 +1,467 @@
+{
+  "bbox": [
+    125.9999,
+    561.3415,
+    381.89967,
+    571.3015
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 23,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:table:3.D.3:at:pdf-0216-line-0023-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.3",
+  "official_reference_id": "bnbc:2020:p03:table:3.D.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 216,
+  "raw_line_sha256": "61f1e1b14bce14ad8ec53b43f9c7d8e1295d30fc8ab87741ea29c80a60abf3af",
+  "raw_page": "raw/part-03/page-0216.json",
+  "raw_page_sha256": "a284d9980b2d0f367be1d177318f4a4a0620cb3e707d5dce70f162bdba16379c",
+  "raw_text": "Table 3.D.3: Minimum Number of Accessible Parking Stalls",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/table-p0216-l0023-c486d58fa407.png",
+    "pdf_page": 216,
+    "pixel_bbox": [
+      361,
+      1630,
+      1506,
+      1943
+    ],
+    "pixels": [
+      1145,
+      313
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "44a1c5aed30db06558c5b00282aceae04f18d465235054a88f141d5e8edc220d",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    120.4,
+    543.3415,
+    501.84,
+    647.5415
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.24.1"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.9999,
+        543.3415,
+        158.64382,
+        551.6215
+      ],
+      "text": "vehicles"
+    },
+    {
+      "bbox": [
+        161.16398,
+        543.3415,
+        169.4935,
+        551.6215
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        171.95961,
+        543.3415,
+        202.57063,
+        551.6215
+      ],
+      "text": "persons"
+    },
+    {
+      "bbox": [
+        205.21071,
+        543.3415,
+        235.55806,
+        551.6215
+      ],
+      "text": "without"
+    },
+    {
+      "bbox": [
+        238.0921,
+        543.3415,
+        277.76588,
+        551.6215
+      ],
+      "text": "disability."
+    },
+    {
+      "bbox": [
+        125.9999,
+        561.3415,
+        150.33777,
+        571.3015
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.88413,
+        561.3415,
+        178.51514,
+        571.3015
+      ],
+      "text": "3.D.3:"
+    },
+    {
+      "bbox": [
+        180.96478,
+        561.3415,
+        223.8102,
+        571.3015
+      ],
+      "text": "Minimum"
+    },
+    {
+      "bbox": [
+        226.20952,
+        561.3415,
+        261.82493,
+        571.3015
+      ],
+      "text": "Number"
+    },
+    {
+      "bbox": [
+        264.37129,
+        561.3415,
+        272.72187,
+        571.3015
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        275.29168,
+        561.3415,
+        318.95365,
+        571.3015
+      ],
+      "text": "Accessible"
+    },
+    {
+      "bbox": [
+        321.50001,
+        561.3415,
+        355.87488,
+        571.3015
+      ],
+      "text": "Parking"
+    },
+    {
+      "bbox": [
+        358.46465,
+        561.3415,
+        381.89967,
+        571.3015
+      ],
+      "text": "Stalls"
+    },
+    {
+      "bbox": [
+        131.28085,
+        583.0615,
+        166.6555,
+        593.0215
+      ],
+      "text": "Number"
+    },
+    {
+      "bbox": [
+        169.20186,
+        583.0615,
+        177.55244,
+        593.0215
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        180.12215,
+        583.0615,
+        209.50386,
+        593.0215
+      ],
+      "text": "vehicle"
+    },
+    {
+      "bbox": [
+        212.05022,
+        583.0615,
+        232.69788,
+        593.0215
+      ],
+      "text": "park"
+    },
+    {
+      "bbox": [
+        235.09082,
+        583.0615,
+        256.84203,
+        593.0215
+      ],
+      "text": "stalls"
+    },
+    {
+      "bbox": [
+        316.0799,
+        583.0615,
+        351.45455,
+        593.0215
+      ],
+      "text": "Number"
+    },
+    {
+      "bbox": [
+        354.00091,
+        583.0615,
+        362.35149,
+        593.0215
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        364.9213,
+        583.0615,
+        406.54313,
+        593.0215
+      ],
+      "text": "accessible"
+    },
+    {
+      "bbox": [
+        409.08949,
+        583.0615,
+        430.72413,
+        593.0215
+      ],
+      "text": "stalls"
+    },
+    {
+      "bbox": [
+        159.4799,
+        601.6615,
+        173.32983,
+        611.6215
+      ],
+      "text": "For"
+    },
+    {
+      "bbox": [
+        175.92061,
+        601.6615,
+        191.86981,
+        611.6215
+      ],
+      "text": "first"
+    },
+    {
+      "bbox": [
+        194.40386,
+        601.6615,
+        204.38325,
+        611.6215
+      ],
+      "text": "50"
+    },
+    {
+      "bbox": [
+        207.00438,
+        601.6615,
+        227.41024,
+        611.6215
+      ],
+      "text": "stalls"
+    },
+    {
+      "bbox": [
+        370.92868,
+        601.6615,
+        375.86785,
+        611.6215
+      ],
+      "text": "1"
+    },
+    {
+      "bbox": [
+        163.4349,
+        617.6215,
+        182.74658,
+        627.5815
+      ],
+      "text": "Next"
+    },
+    {
+      "bbox": [
+        185.28062,
+        617.6215,
+        200.30025,
+        627.5815
+      ],
+      "text": "400"
+    },
+    {
+      "bbox": [
+        202.92137,
+        617.6215,
+        223.32723,
+        627.5815
+      ],
+      "text": "stalls"
+    },
+    {
+      "bbox": [
+        263.3999,
+        617.6215,
+        268.03977,
+        627.5815
+      ],
+      "text": "1"
+    },
+    {
+      "bbox": [
+        270.48017,
+        617.6215,
+        308.46137,
+        627.5815
+      ],
+      "text": "additional"
+    },
+    {
+      "bbox": [
+        310.8018,
+        617.6215,
+        326.58212,
+        627.5815
+      ],
+      "text": "stall"
+    },
+    {
+      "bbox": [
+        328.91798,
+        617.6215,
+        341.01305,
+        627.5815
+      ],
+      "text": "per"
+    },
+    {
+      "bbox": [
+        343.44311,
+        617.6215,
+        357.5633,
+        627.5815
+      ],
+      "text": "100"
+    },
+    {
+      "bbox": [
+        360.11923,
+        617.6215,
+        389.00454,
+        627.5815
+      ],
+      "text": "parking"
+    },
+    {
+      "bbox": [
+        391.44495,
+        617.6215,
+        410.89545,
+        627.5815
+      ],
+      "text": "stalls"
+    },
+    {
+      "bbox": [
+        413.28583,
+        617.6215,
+        421.17619,
+        627.5815
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        423.60169,
+        617.6215,
+        450.9268,
+        627.5815
+      ],
+      "text": "portion"
+    },
+    {
+      "bbox": [
+        453.48721,
+        617.6215,
+        480.09825,
+        627.5815
+      ],
+      "text": "thereof"
+    },
+    {
+      "bbox": [
+        159.8399,
+        633.5815,
+        186.30684,
+        643.5415
+      ],
+      "text": "Above"
+    },
+    {
+      "bbox": [
+        188.88115,
+        633.5815,
+        203.90067,
+        643.5415
+      ],
+      "text": "450"
+    },
+    {
+      "bbox": [
+        206.52189,
+        633.5815,
+        226.92785,
+        643.5415
+      ],
+      "text": "stalls"
+    },
+    {
+      "bbox": [
+        370.92866,
+        633.5815,
+        375.86783,
+        643.5415
+      ],
+      "text": "6"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

@@ -1,0 +1,36 @@
+- [1.8.7.2 · To determine the separation distance between buildings of same height and](../records/51/51e8fb19900ed6b13ac79a3fe1d4cd2e4b155eb6c693f9a85ea06d346b2a1a94.json) · PDF 19
+- [1.8.7.3 · Exception: Utilities under Occupancy L is incidental to operation in all type of](../records/b8/b8008fccec84c1586a498e8186065e7a7a21ff1131748e948138bda3f738c3c5.json) · PDF 19
+- [1.8.7.4 · When variation in either height or occupancy occurs, the imaginary line](../records/ca/cacdd02ef9dbfeb8f55894561d2eb2d6a79ee637d5776e07e186ed8441f564e0.json) · PDF 19
+- [1.8.7.5 · Due to the common walls, row or semi-detached houses shall be treated](../records/4c/4caa74189b1be185e08e6a3f9c7f02ad172a7f9e03dcb82cca8e7d6d447add44.json) · PDF 20
+- [1.8.8 · Front Open Space for All Buildings](../records/af/afaf8dc5a2a47bd3148ce47f3c5aa29cb0bd53ae651cbc852a2ab5b299f899c0.json) · PDF 20
+- [1.8.8.1 · Irrespective of the height of building frontage open space, as defined in Figure](../records/78/7891b217e0f8f95b6eac4911459a0a47ca11888e518b802fd9c0d16423f112e5.json) · PDF 20
+- [1.8.8.2 · In a corner situation where two frontages of a plot intersects each other and](../records/51/518fe12fd582edfedee3f6964c1feebce4941ea70d891b2381990f804beca980.json) · PDF 20
+- [1.8.9 · Side and Rear Separation Distances](../records/8a/8aa868688028b26defb40b76e9dc717421caacdc73769e5f51e516624407b9e3.json) · PDF 20
+- [1.8.9.1 · The minimum side and rear open space, as defined as Figure 3.1.2,](../records/47/47dd74fb58ee8aface4bb2ec13f6d5f8ae439bcf30cb26792f4147315d80e1d4.json) · PDF 20
+- [1.8.9.2 · For approved row type residential, mercantile or office as may be permitted by](../records/36/36362d5193d8ae60f37cbd1f4a337e608a99137391e323d458cdcbca38f1b905.json) · PDF 21
+- [1.8.9.3 · For semi-detached buildings approved by the city or development authority,](../records/ca/ca20f02f49577a1ca8609deb9b283d410b69aef1b1cf0ac70a9187d7e9bb20d0.json) · PDF 22
+- [1.8.10 · Courtyard and Interior Courtyard](../records/66/66a82549d0db6697c90b1768415e06ff4eebcb6c6406534c006d8e6ea6e4385e.json) · PDF 24
+- [1.8.10.1 · If any room depends entirely on an interior open space for its natural light and](../records/d4/d4c02c23ac4d73fb790309342113721fba91534472c289bb41fc6f59837438bf.json) · PDF 24
+- [1.8.10.2 · The courtyard shall not be interrupted by any form of construction at the](../records/7a/7a20e6d55b90700db6080bd1ee4909e0c586d1f3c80416e0e792257cd7c97ade.json) · PDF 25
+- [1.8.10.3 · If the courtyard is to serve as a component of the means of egress, it shall be](../records/d5/d5503022989786a32c93431f77ce9e3865322262e282127e2b610e67c660e047.json) · PDF 25
+- [1.8.11 · Permitted Construction in the Mandatory Open Space](../records/1a/1a58c1e8d0a0094ac6bc421bc351f0223a53f5faf2befda13e2b00ef0d8ee074.json) · PDF 25
+- [1.8.11.1 · Landscaping, sculpture, walkways, water body shall be permitted in the open](../records/4b/4b5e6a5dcb621a8c512cc391bde7eb168743d7c08323a2ef84ba2c578462b100.json) · PDF 25
+- [1.8.11.2 · A maximum of 50 percent of the open space in a plot required by the](../records/ea/ea0d38158dcbd7de28214b6350d93dabfbd2dee998157605338d90cb8ba1b902.json) · PDF 25
+- [1.8.11.3 · Edges of slope roof or cornice of the building may be projected into the](../records/4d/4dba8fe3aad3aab6a5cc74c78eec59d092c5442d7c26b6b77dd676a3dfd99a6b.json) · PDF 26
+- [1.8.11.4 · Sunshades over exterior doors or windows of the building may extend into the](../records/30/308f22f892150ac694f91bf10ed60224b33b728ce3e55d5eea436052b9109c74.json) · PDF 26
+- [1.8.11.5 · Cantilever canopy at a clear height of at least 2.5 m above the formation level](../records/24/2495360ac38017e7adcb6d16528f61cb596a834c4aaeb377f4aee3f6de03fbad.json) · PDF 26
+- [1.8.11.6 · Balconies at levels higher than 6 m may project into the mandatory open space](../records/a3/a3c16a09f77b8e0fb31834615c105d730a67d12c8d2be1d04235281bc3a51126.json) · PDF 26
+- [1.8.11.7 · Water reservoirs, septic tanks, inspection pits, sewer and other underground or](../records/01/019de752bcdd995c62e400286a50e954685199d22b1b93d67aee4e732187e909.json) · PDF 26
+- [1.9 · General Height and Area Limitations](../records/aa/aa67d786ba2245fd7f0d1bbd43c32648d77ace30946abe6c4a7fff86c4f5fbf3.json) · PDF 26
+- [1.9.1 · Authorities having jurisdiction shall permit the built area and building height ](../records/c1/c12cd06ac5f949f26993aa600a2bac8cf160f4e9071d1e4fd3eccfaa4c079f4b.json) · PDF 26
+- [1.9.2 · Height Limitations Based on Road Width](../records/f9/f9742eba14ae0b8129a94d161f9748aa649dbdcffa3dfd681b880bb68fc2f9b9.json) · PDF 27
+- [1.9.2.1 · The maximum height of any building of Type I-A and Type I-B construction](../records/a9/a90e182e5796ea1d85f81dff29430bf83c29d3a79cdd53019d6905c7b132c22e.json) · PDF 27
+- [1.9.2.2 · For plots having front road width not less than 23 m in an approved residential](../records/c2/c29d83dc746664d497dc0d4a2f2a01fd807a51ab7f2408564a5571a95e27f291.json) · PDF 27
+- [1.9.2.3 · For Type I-C construction, the maximum permissible height of the building](../records/61/613ae3cc3f6730d6c81353c31a73c3a11cbc245865282d4e2b2a30c74e298f95.json) · PDF 27
+- [1.9.2.4 · For Type I-D and I-E of Group I construction and all types of Group II](../records/b1/b113b018e2a5e2d5cb68abe81f6fda7c06bb6a6eea0905cafe242bfb90ef250d.json) · PDF 28
+- [1.9.2.5 · For applying the provisions of Sections 1.9.2.1 to 1.9.2.4, the width of the](../records/26/26fd29b9331b36904f11bb602d3ef34f464ca75d9859b68603daf073d72edd4d.json) · PDF 28
+- [1.9.2.6 · For buildings more than six storeys or 20 m high, the following arrangements](../records/18/182fb94682f612bd37fbf79371862ba9baf51a0e1efaa4e8900587b58c96853f.json) · PDF 28
+- [1.9.2.7 · For buildings in the vicinity of airports or aerodromes, the height shall be](../records/03/0315188a6c4d34ba837f44829378bb0e178f9cd8f6a3d2740d0ccf8522f85cfc.json) · PDF 29
+- [1.9.2.8 · Where more than one construction type is permitted within a building as per](../records/d2/d2559b35b262edf1ce1da14c183ec26cb7ef9d09510107a3ea548c108b659c17.json) · PDF 29
+- [1.9.2.9 · For road width above 8.8 m, the building form shall be contained within the](../records/22/22a506188296ddf2ee5d75662f04b3ef48acdd8ffc205e79b4ac2639da1a4ede.json) · PDF 29
+- [1.9.3 · Area Limitations based on FAR](../records/ed/ed13279674b8344cde7c53599808b893c9f764ff6726fc5309412132d8620ad8.json) · PDF 29

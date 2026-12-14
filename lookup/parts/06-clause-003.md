@@ -1,0 +1,36 @@
+- [1.5.5 · Overturning Requirements](../records/20/20d2e537ac86797b8ec2b92ac3ddb41b8c68ad0c36b0994ba1eac498b898a933.json) · PDF 32
+- [1.5.6 · Drift and Building Separation](../records/53/53ef5e1c3c71321595f466edef68ac9d44baf05f716d726d20b155e5d5c4b8b7.json) · PDF 32
+- [1.5.6.1 · Storey drift limitation](../records/7a/7a3835b7b5489322c119eb2724c2b8bf7e6a96070e74cc8a8a0fc821d89b7f9d.json) · PDF 32
+- [1.5.6.2 · Sway limitation](../records/ae/ae474af1deef00b847aedbe995b318b2622d1c90fdaa3af7407e71652e6f294b.json) · PDF 33
+- [1.5.7 · Building Separation](../records/c8/c824f87fd9318d6ef598d9e13bb81e7e9f405c46ad37a9ff08a7ec40feda8328.json) · PDF 33
+- [1.5.8 · P-Delta Effects](../records/9a/9ac5a42a3a2726a25e03c62f5f48100387c64fb22795c0a06f4b8962ad12194f.json) · PDF 33
+- [1.5.9 · Uplift Effects](../records/ef/ef8ad822e5a0ab516520b94ddef5c600f53646f299df87c75fa942e0db20eb83.json) · PDF 33
+- [1.6 · Design For Miscellaneous Loads](../records/3c/3c294616851723ee0cd0f6fb03c6f7c43a4efbd3e32df4738fb0a97e67f5f1f2.json) · PDF 33
+- [1.6.1 · General](../records/09/0905abd53069a1da54b4880816c28b7b6feac6f0c9ef0b07fb277c22c2ea3b12.json) · PDF 33
+- [1.6.2 · Self-Straining Forces](../records/94/94e664a56a4dfddf86c2d799571369fff34d47bfda9c97dc331172989bf4afd5.json) · PDF 34
+- [1.6.3 · Stress Reversal and Fatigue](../records/20/209923852793488346159757d6132f359df0c387b1624203a5cf22d995c43efa.json) · PDF 34
+- [1.6.4 · Flood, Tidal/Storm Surge and Tsunami](../records/57/57b0262c285d7ad1c9014020443acd160dd7fe3730ddf9be0cb3f536d470803b.json) · PDF 34
+- [1.6.5 · Rain Loads](../records/14/14a3fca02f1d865a06859ee83f14c13ae441fff60480121ced93709bb4e46ae1.json) · PDF 34
+- [1.6.6 · Other Loads](../records/f5/f5f2447b188a3437a446785e5ccad0bbb8cae1e5470cf7ad5a945eb77c72e8ae.json) · PDF 35
+- [1.7 · Detailed Design Requirements](../records/54/54b156d7a1a58d5c5143b4bf84cf4a2bf5a7261017546fc55d9221bd2eb9e0c9.json) · PDF 35
+- [1.7.1 · General](../records/03/03cf2ec1e1b0594436924ccb6e92f54f393642ea85f91c16df2259fce34e18e3.json) · PDF 35
+- [1.7.2 · Structural Framing Systems](../records/f5/f56febfea45c306d93a232fad8a3060e12f220da41183a23b724fdb8de663017.json) · PDF 35
+- [1.7.3 · Detailing Requirements for Combinations of Structural Systems](../records/32/321a466faf464c3a8ed4ce191435395c832202948106d85658755a44b21f93f3.json) · PDF 36
+- [1.7.3.1 · Connections to resist seismic forces](../records/4e/4e2de92c0287ad8f156e84199f05bae40ea8005f7876cfab801a4b2feb9c5001.json) · PDF 36
+- [1.7.3.2 · Deformation compatibility](../records/c3/c32ab76e7a29039435a74ca3ca9b137aea78ef14c970f4e82c84c0325c60f2ff.json) · PDF 36
+- [1.7.3.3 · Ties and continuity](../records/77/77e6742bf96e9945079d260ddbc23e2c5327f129dc619b011197b4305da4e2fa.json) · PDF 37
+- [1.7.3.4 · Collector elements](../records/05/05f0e8f31b1a4bd77a0fec6616c6bf44deb02ffddd4db5e4afc19ea10afdc684.json) · PDF 37
+- [1.7.3.5 · Concrete frames](../records/66/663cc1ae2863cf365bf1e445821aa9fc01f46e262344fb0d5c50fb282213b8fd.json) · PDF 37
+- [1.7.3.6 · Anchorage of concrete and masonry structural walls](../records/32/32de4d06cbe7aeac629b3b1f00cc89e11f68dafbe1aba54e1110c68556b63970.json) · PDF 37
+- [1.7.3.7 · Boundary members](../records/b5/b59cce80f4954906bb324810d74c88eb9f7a6bc7983f2b37a651fba73b940144.json) · PDF 38
+- [1.7.3.8 · Floor and roof diaphragms](../records/ed/edff9217605ccd6c16b657ad58a7c59550f18df8d95c09bb082277271cf37686.json) · PDF 38
+- [1.7.3.9 · Framing below the base](../records/f7/f74754281dc77e423d9e8f44d86491ee3d58e17c4b2a9cb1e71dbd899321402a.json) · PDF 39
+- [1.8 · Foundation Design Requirements](../records/8f/8f140b4358accb8d0667879e420b29b821a395319048b069bb648b6d10150bac.json) · PDF 39
+- [1.8.1 · General](../records/f6/f6794457fc5102a0b7f8e54603983e359510d1529dbad2f69857e8e2592445f0.json) · PDF 39
+- [1.8.2 · Soil Capacities](../records/a7/a7cdc0686de8d909bd254c20333ece08012039199e5fc1411aa3e3963a7cd852.json) · PDF 40
+- [1.8.3 · Superstructure-to-Foundation Connection](../records/3d/3d748a77148fe8a0730238c82e460690e08aa69af39dc0f4fcda8752c3f88d29.json) · PDF 40
+- [1.8.4 · Foundation-Soil Interface](../records/18/18ffcc76a5f57587373547c63b674529a811402f15350e6bb8a5724096642025.json) · PDF 40
+- [1.8.5 · Special Requirements for Footings, Piles and Caissons in Seismic Zones](../records/e2/e22f8f796a9406e7a99f9d82b657a087a44c0a279ee40472a5ed96792c55359b.json) · PDF 40
+- [1.8.5.1 · Piles and caissons](../records/b5/b50dac3291402b49063f0b8f4be246cbc28739162c2da0fbd17a9ce40e37c909.json) · PDF 40
+- [1.8.5.2 · Footing interconnection](../records/6b/6b681ca5bf4cdfb8f3e7d7c67c043653e0109a2e6415c80fb2ce904116b8b1d4.json) · PDF 40
+- [1.8.6 · Retaining wall design](../records/d2/d249e623510c5e55005320c1d711c050b5870a0f8f8835c7ee98bb14bccea18f.json) · PDF 41

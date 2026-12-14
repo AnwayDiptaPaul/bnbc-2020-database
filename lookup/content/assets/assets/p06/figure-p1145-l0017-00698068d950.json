@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    167.99995,
+    608.6217,
+    444.36617,
+    618.5817
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 17,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.B.1:at:pdf-1145-line-0017-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.B.1",
+  "official_reference_id": "bnbc:2020:p06:figure:6.B.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1145,
+  "raw_line_sha256": "148238a65923af4201559a74998cb4ae1d09fe717b41e152791b9b38127189c4",
+  "raw_page": "raw/part-06/page-1145.json",
+  "raw_page_sha256": "10f1ced1f2800a2312af583d1d7d9e2070781b1c7baf8f1312f45e91c59ee2f0",
+  "raw_text": "Figure 6.B.1 Movement of Indian plate relative to Eurasian plate",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1145-l0017-00698068d950.png",
+    "pdf_page": 1145,
+    "pixel_bbox": [
+      503,
+      954,
+      1334,
+      1856
+    ],
+    "pixels": [
+      831,
+      902
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "bd67e13c1a84e98ab852693c3cd149e2fcf6fd740985b8178addfadeca419e11",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    167.99995,
+    318.0,
+    444.36617,
+    618.5817
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:B:clause:B.1.1"
+  ],
+  "text_offset": 0
+}

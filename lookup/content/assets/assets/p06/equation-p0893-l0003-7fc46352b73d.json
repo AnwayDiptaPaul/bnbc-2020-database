@@ -1,0 +1,233 @@
+{
+  "bbox": [
+    444.36286,
+    122.7414,
+    486.07546,
+    132.7017
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 3,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.228:at:pdf-0893-line-0003",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.228",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.228",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 893,
+  "raw_line_sha256": "7e3b2ec9bd81d047d5b13c0eeba256dd5dbf5b93ce70d799b3d014d73a60cdb8",
+  "raw_page": "raw/part-06/page-0893.json",
+  "raw_page_sha256": "bd669a16c8f09814757d90bf395b4cd13a32fa1e4b951e5f4463b8aba5b2fc88",
+  "raw_text": "(6.10.228)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        97.1814,
+        309.73984,
+        107.1414
+      ],
+      "line": 2,
+      "text": "For the limit state of chord wall plastification,"
+    },
+    {
+      "bbox": [
+        444.36286,
+        122.7414,
+        486.07546,
+        132.7017
+      ],
+      "line": 3,
+      "text": "(6.10.228)"
+    },
+    {
+      "bbox": [
+        261.59877,
+        129.2136,
+        323.24953,
+        137.2536
+      ],
+      "line": 4,
+      "text": "(cid:21) Ê.Ì"
+    },
+    {
+      "bbox": [
+        197.99984,
+        134.3136,
+        339.49549,
+        145.4736
+      ],
+      "line": 5,
+      "text": "H(cid:11)sin = %(cid:18) ð9.8 (cid:7)(cid:8)(cid:8)r òI(cid:8)"
+    },
+    {
+      "bbox": [
+        226.07939,
+        139.95504,
+        291.35632,
+        150.99504
+      ],
+      "line": 6,
+      "text": "θ β"
+    },
+    {
+      "bbox": [
+        241.19903,
+        148.9017,
+        375.42987,
+        158.8617
+      ],
+      "line": 7,
+      "text": "(LRFD) (ASD)"
+    },
+    {
+      "bbox": [
+        197.99937,
+        160.3107,
+        346.51913,
+        170.8707
+      ],
+      "line": 8,
+      "text": "{ =0.90 Ω=1.67"
+    },
+    {
+      "bbox": [
+        125.99244,
+        172.5417,
+        315.35626,
+        182.5017
+      ],
+      "line": 9,
+      "text": "For the limit state of shear yielding (punching),"
+    },
+    {
+      "bbox": [
+        444.36149,
+        198.1016,
+        486.07498,
+        208.0617
+      ],
+      "line": 10,
+      "text": "(6.10.229)"
+    },
+    {
+      "bbox": [
+        198.00047,
+        209.6739,
+        356.72257,
+        220.8339
+      ],
+      "line": 11,
+      "text": "H(cid:11)sin = 0.6 %(cid:18)(cid:22)ð2 +m+m(cid:7)F(cid:14)ò"
+    },
+    {
+      "bbox": [
+        226.08002,
+        215.31534,
+        299.01889,
+        226.35534
+      ],
+      "line": 12,
+      "text": "θ η"
+    },
+    {
+      "bbox": [
+        241.19955,
+        224.2616,
+        375.43039,
+        234.2216
+      ],
+      "line": 13,
+      "text": "(LRFD) (ASD)"
+    },
+    {
+      "bbox": [
+        197.99989,
+        235.6706,
+        346.51965,
+        246.2306
+      ],
+      "line": 14,
+      "text": "{ =0.95 Ω=1.58"
+    },
+    {
+      "bbox": [
+        125.99296,
+        248.8616,
+        485.89136,
+        258.8216
+      ],
+      "line": 15,
+      "text": "In the above equation, the effective outside punching parameter shall not"
+    },
+    {
+      "bbox": [
+        389.03881,
+        259.9106,
+        447.85587,
+        270.8306
+      ],
+      "line": 16,
+      "text": "m(cid:7)F(cid:14) =5m⁄r"
+    },
+    {
+      "bbox": [
+        125.99055,
+        268.4216,
+        165.2049,
+        278.3816
+      ],
+      "line": 17,
+      "text": "exceed ."
+    },
+    {
+      "bbox": [
+        156.1174,
+        279.8306,
+        162.5046,
+        290.3906
+      ],
+      "line": 18,
+      "text": "m"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0893-l0003-7fc46352b73d.png",
+    "pdf_page": 893,
+    "pixel_bbox": [
+      367,
+      296,
+      1506,
+      447
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "9e6962e2cacfc71ccf63a1532177ebc2a1d2cac98cacb29ef3bd7140b3d224fa",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    98.7414,
+    501.84,
+    148.7017
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.11.2.3.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,39 @@
+{
+  "label": "Figure 6.2.22",
+  "pdf_page": 132,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/03/p0132.webp",
+  "columns": [
+    "solid area divided by gross area",
+    "flat-sided Cf",
+    "rounded Cf when D√qz ≤ 5.3",
+    "rounded Cf when D√qz > 5.3"
+  ],
+  "rows": [
+    [
+      "<0.1",
+      2.0,
+      1.2,
+      0.8
+    ],
+    [
+      "0.1 to 0.29",
+      1.8,
+      1.3,
+      0.9
+    ],
+    [
+      "0.3 to 0.7",
+      1.6,
+      1.5,
+      1.1
+    ]
+  ],
+  "notes": [
+    "Open signs have openings occupying at least 30% of gross area. Wind force is parallel to wind and uses projected area of the exposed pieces.",
+    "Af is the solid area projected normal to wind. D is the typical round-member diameter in metres and qz is evaluated at height z in N/m². Preserve the printed ratio bands."
+  ],
+  "reconciled_grid": "layout/03/p0132-grid-01.json",
+  "grid_review": "The extracted header corrupts D√qz and the final solidity band and its three coefficients are absent. The dataset restores the header and third row.",
+  "verification": "Read the three bands and nine coefficients, the inclusive rounded-member boundary and the four notes from the image."
+}

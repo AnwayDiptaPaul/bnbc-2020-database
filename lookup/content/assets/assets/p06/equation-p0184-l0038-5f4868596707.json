@@ -1,0 +1,143 @@
+{
+  "bbox": [
+    413.75858,
+    640.24042,
+    450.05326,
+    650.80042
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 38,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.58:at:pdf-0184-line-0038",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.58",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.58",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 184,
+  "raw_line_sha256": "53f46bb3db87faa4f2963dd6b07fcbb208c27d41b05c4546ce93e524af6240de",
+  "raw_page": "raw/part-06/page-0184.json",
+  "raw_page_sha256": "1a52a899ed7d46641c5b70eb4afc93e83c1ac254fd619633ad31f64b7e9a1476",
+  "raw_text": "(6.2.58)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99691,
+        552.04042,
+        227.51847,
+        562.60042
+      ],
+      "line": 31,
+      "text": "limitations shall apply."
+    },
+    {
+      "bbox": [
+        125.99691,
+        572.20042,
+        311.73217,
+        582.76042
+      ],
+      "line": 32,
+      "text": "2.5.15.4 Seismic relative displacements"
+    },
+    {
+      "bbox": [
+        125.99691,
+        592.24042,
+        486.10506,
+        602.80042
+      ],
+      "line": 33,
+      "text": "The relative seismic displacement, #+ for two connection points on the same"
+    },
+    {
+      "bbox": [
+        125.99791,
+        606.16042,
+        486.08862,
+        616.72042
+      ],
+      "line": 34,
+      "text": "structure A, one at a height ℎ(cid:27) and other at height ℎH, for use in component"
+    },
+    {
+      "bbox": [
+        125.99859,
+        620.20042,
+        296.66543,
+        630.76042
+      ],
+      "line": 35,
+      "text": "design shall be determined as follows:"
+    },
+    {
+      "bbox": [
+        199.91999,
+        625.32994,
+        261.08227,
+        636.50993
+      ],
+      "line": 36,
+      "text": "D  "
+    },
+    {
+      "bbox": [
+        207.23922,
+        629.70826,
+        270.53932,
+        638.82826
+      ],
+      "line": 37,
+      "text": "c xA yA"
+    },
+    {
+      "bbox": [
+        413.75858,
+        640.24042,
+        450.05326,
+        650.80042
+      ],
+      "line": 38,
+      "text": "(6.2.58)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0184-l0038-5f4868596707.png",
+    "pdf_page": 184,
+    "pixel_bbox": [
+      367,
+      1848,
+      1506,
+      1965
+    ],
+    "pixels": [
+      1139,
+      117
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "aa7cdb242d96ee063bf09d07f3a4bca6ca15935468b99c044b1587190e25bac8",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    616.24042,
+    501.84,
+    654.80042
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.15.4"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,253 @@
+{
+  "bbox": [
+    197.99571,
+    399.7016,
+    486.0785,
+    410.2088
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 24,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.13:at:pdf-0788-line-0024",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.13",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.13",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 788,
+  "raw_line_sha256": "eac785d0c636bcbd819621c240d7e08b1604cfb9b6a216af9753409f246e4eb6",
+  "raw_page": "raw/part-06/page-0788.json",
+  "raw_page_sha256": "435029162e0baf68300b61cff0b41c7bbf9d5b8282b2b8660b8ef15f177c7178",
+  "raw_text": "Ae = AnU (6.10.13)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99659,
+        300.3416,
+        486.13859,
+        310.3016
+      ],
+      "line": 17,
+      "text": "For slotted HSS welded to a gusset plate, the net area, A , is the gross area minus the product"
+    },
+    {
+      "bbox": [
+        343.31989,
+        304.0334,
+        346.55373,
+        310.5134
+      ],
+      "line": 18,
+      "text": "n"
+    },
+    {
+      "bbox": [
+        125.99359,
+        311.8616,
+        442.58491,
+        321.8216
+      ],
+      "line": 19,
+      "text": "of the thickness and the total width of material that is removed to form the slot."
+    },
+    {
+      "bbox": [
+        125.99377,
+        329.3816,
+        486.08117,
+        339.3416
+      ],
+      "line": 20,
+      "text": "In determining net area across plug or slot welds, the weld metal shall not be considered as"
+    },
+    {
+      "bbox": [
+        125.99377,
+        340.9016,
+        199.77168,
+        350.8616
+      ],
+      "line": 21,
+      "text": "adding to net area."
+    },
+    {
+      "bbox": [
+        125.99377,
+        364.17308,
+        241.4215,
+        374.5016
+      ],
+      "line": 22,
+      "text": "10.4.3.3 Effective net area"
+    },
+    {
+      "bbox": [
+        125.99377,
+        382.0616,
+        406.35777,
+        392.0216
+      ],
+      "line": 23,
+      "text": "The effective area of tension members shall be determined as follows:"
+    },
+    {
+      "bbox": [
+        197.99571,
+        399.7016,
+        486.0785,
+        410.2088
+      ],
+      "line": 24,
+      "text": "Ae = AnU (6.10.13)"
+    },
+    {
+      "bbox": [
+        125.99727,
+        418.4216,
+        377.99647,
+        428.3816
+      ],
+      "line": 25,
+      "text": "Where, is the shear lag factor as obtained from Table 6.10.2."
+    },
+    {
+      "bbox": [
+        157.67996,
+        429.8306,
+        164.94198,
+        440.3906
+      ],
+      "line": 26,
+      "text": "Q"
+    },
+    {
+      "bbox": [
+        125.99927,
+        436.5415,
+        485.9482,
+        446.5016
+      ],
+      "line": 27,
+      "text": "Members such as single angles, double angles and WT sections shall have connections"
+    },
+    {
+      "bbox": [
+        125.99372,
+        448.5415,
+        485.98655,
+        458.5015
+      ],
+      "line": 28,
+      "text": "proportioned such that U is equal to or greater than 0.60. Alternatively, a lesser value of U"
+    },
+    {
+      "bbox": [
+        125.99971,
+        460.5415,
+        485.98314,
+        470.5015
+      ],
+      "line": 29,
+      "text": "is permitted if these tension members are designed for the effect of eccentricity in"
+    },
+    {
+      "bbox": [
+        125.99971,
+        472.5415,
+        303.58113,
+        482.5015
+      ],
+      "line": 30,
+      "text": "accordance with Sections 10.8.1.2 or 10.8.2."
+    },
+    {
+      "bbox": [
+        125.99971,
+        497.3815,
+        242.19644,
+        507.3415
+      ],
+      "line": 31,
+      "text": "10.4.4 Built-Up Members"
+    },
+    {
+      "bbox": [
+        125.99871,
+        516.3415,
+        485.96619,
+        526.3015
+      ],
+      "line": 32,
+      "text": "For limitations on the longitudinal spacing of connectors between elements in continuous"
+    },
+    {
+      "bbox": [
+        125.99871,
+        529.3015,
+        400.55713,
+        539.2615
+      ],
+      "line": 33,
+      "text": "contact consisting of a plate and a shape or two plates, Sec10.10.3.5."
+    },
+    {
+      "bbox": [
+        125.99871,
+        548.3815,
+        486.04366,
+        558.3415
+      ],
+      "line": 34,
+      "text": "Either perforated cover plates or tie plates without lacing are permitted to be used on the"
+    },
+    {
+      "bbox": [
+        125.99871,
+        561.3415,
+        485.99306,
+        571.3015
+      ],
+      "line": 35,
+      "text": "open sides of built-up tension members. Tie plates shall have a length not less than"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0788-l0024-c9c1b2c4be4d.png",
+    "pdf_page": 788,
+    "pixel_bbox": [
+      367,
+      1127,
+      1506,
+      1279
+    ],
+    "pixels": [
+      1139,
+      152
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "fc4ec30cd657b100289442e87c27d8b7904a60d44bdb78cdaa4de077ff63ad37",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    375.7016,
+    501.84,
+    426.2088
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.4.3.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

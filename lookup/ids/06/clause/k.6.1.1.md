@@ -1,0 +1,1 @@
+- [For an anchor in shear, the nominal strength governed by steel, , shall be](../../../records/66/663a7d70ea8bccbe4fc21bff09f594c5bc3e6df798da8c6891d02b17a9bb44a4.json) · PDF 1283

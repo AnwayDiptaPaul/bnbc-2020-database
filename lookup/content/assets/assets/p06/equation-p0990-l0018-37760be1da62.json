@@ -1,0 +1,293 @@
+{
+  "bbox": [
+    444.36234,
+    363.8216,
+    486.0736,
+    375.3416
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 18,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.302:at:pdf-0990-line-0018",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.302",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.302",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 990,
+  "raw_line_sha256": "3fb5b82186b8535a0be3c4381eb04383e92c4cb2a46606f212f7e0e8d836fd71",
+  "raw_page": "raw/part-06/page-0990.json",
+  "raw_page_sha256": "cfb6290ff27d16587b968fbde4b02902f6a93db8ea6907616af7d3ee4bcea6d0",
+  "raw_text": "(6.10.302)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99655,
+        272.1416,
+        485.9493,
+        282.1016
+      ],
+      "line": 12,
+      "text": "10.20.12.2, shall have a required strength based on the appropriate load combinations"
+    },
+    {
+      "bbox": [
+        125.99655,
+        289.4216,
+        485.87088,
+        299.3816
+      ],
+      "line": 13,
+      "text": "in the Code, replacing the earthquake load term E with the lateral loads necessary to"
+    },
+    {
+      "bbox": [
+        125.99655,
+        307.5416,
+        451.15128,
+        317.5016
+      ],
+      "line": 14,
+      "text": "develop the expected vertical shear strength of the special segment (LRFD) or"
+    },
+    {
+      "bbox": [
+        392.75973,
+        318.9506,
+        486.20054,
+        329.5106
+      ],
+      "line": 15,
+      "text": "R(cid:11)(cid:7) R(cid:11)(cid:7)/1.5"
+    },
+    {
+      "bbox": [
+        125.99056,
+        325.1816,
+        313.10298,
+        335.1416
+      ],
+      "line": 16,
+      "text": "(ASD), as appropriate, at mid-length, given as:"
+    },
+    {
+      "bbox": [
+        187.92023,
+        367.6466,
+        287.96396,
+        375.2402
+      ],
+      "line": 17,
+      "text": "×.ËÌ,”\"¨’ )E)á"
+    },
+    {
+      "bbox": [
+        444.36234,
+        363.8216,
+        486.0736,
+        375.3416
+      ],
+      "line": 18,
+      "text": "(6.10.302)"
+    },
+    {
+      "bbox": [
+        161.99159,
+        375.0266,
+        185.02586,
+        384.9866
+      ],
+      "line": 19,
+      "text": "R(cid:11)(cid:7) ="
+    },
+    {
+      "bbox": [
+        202.3199,
+        379.0466,
+        209.12396,
+        386.1602
+      ],
+      "line": 20,
+      "text": ")á"
+    },
+    {
+      "bbox": [
+        226.0799,
+        375.0266,
+        269.92884,
+        384.9866
+      ],
+      "line": 21,
+      "text": "+0.075(cid:31):"
+    },
+    {
+      "bbox": [
+        276.4799,
+        379.0466,
+        283.64324,
+        386.5202
+      ],
+      "line": 22,
+      "text": ")(cid:1)á"
+    },
+    {
+      "bbox": [
+        290.5199,
+        375.0266,
+        394.0445,
+        384.9866
+      ],
+      "line": 23,
+      "text": "+J%(H(cid:11)(cid:12)+0.3H(cid:11)(cid:5))6(cid:19)7i"
+    },
+    {
+      "bbox": [
+        125.99338,
+        403.6616,
+        155.11945,
+        413.6216
+      ],
+      "line": 24,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        166.68093,
+        427.7815,
+        485.99841,
+        437.7416
+      ],
+      "line": 25,
+      "text": "= nominal flexural strength of a chord member of the special segment,"
+    },
+    {
+      "bbox": [
+        144.0001,
+        439.1906,
+        161.13073,
+        449.7506
+      ],
+      "line": 26,
+      "text": "(cid:23)(cid:11)(cid:5)"
+    },
+    {
+      "bbox": [
+        175.5604,
+        445.4215,
+        201.65339,
+        455.3815
+      ],
+      "line": 27,
+      "text": "N-mm"
+    },
+    {
+      "bbox": [
+        478.4398,
+        468.8215,
+        483.37896,
+        478.7815
+      ],
+      "line": 28,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        166.56003,
+        473.3815,
+        478.54215,
+        483.3415
+      ],
+      "line": 29,
+      "text": "= flexural elastic stiffness of a chord member of the special segment, N-mm"
+    },
+    {
+      "bbox": [
+        143.99948,
+        484.7905,
+        154.59415,
+        495.3505
+      ],
+      "line": 30,
+      "text": "(cid:31):"
+    },
+    {
+      "bbox": [
+        166.56058,
+        497.7415,
+        288.73605,
+        507.7015
+      ],
+      "line": 31,
+      "text": "= span length of the truss, mm"
+    },
+    {
+      "bbox": [
+        143.9999,
+        509.1505,
+        149.60715,
+        519.7105
+      ],
+      "line": 32,
+      "text": "="
+    },
+    {
+      "bbox": [
+        166.56073,
+        522.2215,
+        312.4959,
+        532.1815
+      ],
+      "line": 33,
+      "text": "= length of the special segment, mm"
+    },
+    {
+      "bbox": [
+        143.9999,
+        533.6305,
+        153.29225,
+        544.1905
+      ],
+      "line": 34,
+      "text": "=(cid:15)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0990-l0018-37760be1da62.png",
+    "pdf_page": 990,
+    "pixel_bbox": [
+      367,
+      1019,
+      1506,
+      1175
+    ],
+    "pixels": [
+      1139,
+      156
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "bdc633932fd2134273b0657c1d02075904aa98f742c575c391183009f11fa088",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    339.8216,
+    501.84,
+    391.3416
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.20.12.4"
+  ],
+  "transcription_status": "not_transcribed"
+}

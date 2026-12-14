@@ -1,0 +1,28 @@
+# foundations
+
+- [The shear strength of footings and slabs in the vicinity of columns,](../records/85/85676313214e41bd264d81382e54bd9ca0c8b2341fcef2949307451377f17041.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.1`
+- [Thickness of exterior basement walls and foundation walls shall not](../records/02/027aeb7b9e2581ad0badb4b0c9f5f15a3f7b4faaa05745781f1bb24f781c157f.json) · `bnbc:2020:p06:chapter:6:clause:6.6.5.3.2`
+- [Thickness of Footing](../records/b8/b8ccdc472e34b58b2ba37bf743d87c743b993c58869ec5bc22c2034dedf58f67.json) · `bnbc:2020:p06:chapter:3:clause:3.8.3`
+- [Timber](../records/7f/7f665417d7b6629ca962220836ed506a4b4f4081227057546214b902d5a57b39.json) · `bnbc:2020:p06:chapter:3:clause:3.6.3`
+- [Timber Piles and Poles](../records/75/750672953c10ccc9923f343d6a12ff82744b5e2382c765294fefc79c41976794.json) · `bnbc:2020:p07:chapter:2:clause:2.2.3.5`
+- [Tolerable movement of drilled shaft](../records/d0/d09d7983d60388ba05133cb0a7a2c0b9a0104da64f4bd74c2b9c9ca494bf63cb.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.12`
+- [Total settlement](../records/ed/edba0e39524af9d475d908d21a4cf3c2a6a42a140d3da12b938eebb70711b246.json) · `bnbc:2020:p06:chapter:3:clause:3.9.4.1`
+- [Transfer of force to footing at base of wall shall be in accordance with Sec](../records/41/41bea7dd9042836aea11073368fee75f0a0699401d62ba5b8ac3709fc4886237.json) · `bnbc:2020:p06:chapter:6:clause:6.6.2.8`
+- [Transfer of Forces at the Base of Column.](../records/d8/d89525a8c29ddfbfd23151d778b731e909c02b91ae41dbae8c740289ace9a4f1.json) · `bnbc:2020:p06:chapter:3:clause:3.9.6.7`
+- [Tremie first charge and embedment in fresh concrete](../records/4f/4f2d9acb7a891011845ec7b45b124881556de418ea329dedae384f7505459a9c.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.23:tremie-placement`
+- [Tremie pipe diameter, construction and joint testing](../records/25/25e86f4025dcae5b121b1c19b1676185bd84808d89293409a5320b403a4be1b7.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.23:tremie-equipment`
+- [Types of driven piles](../records/4e/4e96f7409dae4b8455d71305f4782a0b3777ea2e11fd8c9df8c121dc193126a1.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.5`
+- [Types of Foundation](../records/41/416d88f32de602bad95e0873f4af1e50d0d8eb2dbba40a3401a69bde0bea2b67.json) · `bnbc:2020:p06:chapter:3:clause:3.7`
+- [Types of machine foundations](../records/7f/7f993d80ff77c4bf2e838eeea59235c43af5a22c6d54cbf5d4bf811ca3bbed7e.json) · `bnbc:2020:p06:chapter:3:clause:3.20.2.1`
+- [Ultimate geotechnical capacity of bored pile for axial load](../records/54/54c244c5e3feb897835340f1b1cc347cc995fe83aed7c70b407af433b36411b3.json) · `bnbc:2020:p06:chapter:3:clause:3.10.4.3`
+- [Ultimate Geotechnical Capacity of Driven Precast Pile for Axial Load](../records/e0/e0be04723d30cb9091beac13e19edbe717ba81be040d743b7b76447687a5c079.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.10`
+- [Undisturbed, representative and disturbed soil samples](../records/bc/bc8b64b996b1e25589d14191668e30bdf547ad9ac194c5b4a6d68d3cbb1cd061.json) · `bnbc:2020:p06:appendix:D:clause:D.3:sample-types`
+- [Uplift loads on drilled shaft](../records/d1/d1e14a1d37dcda90c296391b852973e78dac08182e5644813b021c72b4954b71.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.16`
+- [Vertical and spiral reinforcement](../records/dd/dd5474bde9ccdc224ec9ddf9a71d635995b1b247f76c5e1ee74287c206d5f1b4.json) · `bnbc:2020:p06:chapter:3:clause:3.10.3.3`
+- [Vertical ground movement and negative skin friction in driven precast](../records/c3/c3a1056bb44db0e7cbb77b451f4895a799c9579f8476e62ba070c5497c8222d8.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.22`
+- [Vibration analysis of a machine foundation:](../records/bd/bdcfc57d9694f31622bf0bb7a3e815fde1d451c1914aa9d6a1e69ce19326f2ec.json) · `bnbc:2020:p06:chapter:3:clause:3.20.2.4`
+- [Wall damp-proofing](../records/bd/bd7b84a22e7ce5e7c217fa08d37a26c017de4b2b3f6f361a8fe80df9820e90e7.json) · `bnbc:2020:p06:chapter:3:clause:3.17.1.6`
+- [Wall waterproofing](../records/66/66eb49e4004b346de7e82dcd9b30000b4e61545b24816b1107334a3e8f4af546.json) · `bnbc:2020:p06:chapter:3:clause:3.17.1.3`
+- [Waterproofing and Damp-Proofing](../records/a6/a678186a54f953e17da0fb4bd9fb508e58ab0ea46e8a51e26cd5add981d8be6c.json) · `bnbc:2020:p06:chapter:3:clause:3.17`
+- [Waterproofing where hydrostatic pressure occurs](../records/56/56c59554ed523ee3c2bfdd7b54ef3c14ae2a5cfa70c4899a868fd0e7b796c343.json) · `bnbc:2020:p06:chapter:3:clause:3.17.1.1`
+- [Where the distance between axis of any pile to the axis of the column is](../records/1d/1d3059dc75ba46afba075e1c83de23cdad4aebf9237139919017af948ea15165.json) · `bnbc:2020:p06:chapter:6:clause:6.8.5.3`

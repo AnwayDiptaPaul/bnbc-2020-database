@@ -1,0 +1,223 @@
+{
+  "bbox": [
+    198.00024,
+    180.88062,
+    450.05183,
+    191.80062
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 7,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.24:at:pdf-0093-line-0007",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.24",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.24",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 93,
+  "raw_line_sha256": "aed1fbf9ff2f90210b1f31613870ef14a43ebd580a8c36cfdc45f746f905e9be",
+  "raw_page": "raw/part-06/page-0093.json",
+  "raw_page_sha256": "152ebab035a2615eb1f9dbe0adbed3bc410c15eb76501a8fb3c2c5280ac1632c",
+  "raw_text": "W 5X3àÔ,(cid:30)!Õ−Ô,(cid:30)!(cid:11)Õá (kN⁄m ) (6.2.24)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        113.20032,
+        286.44612,
+        123.76032
+      ],
+      "line": 2,
+      "text": "2.4.11.4 Components and cladding."
+    },
+    {
+      "bbox": [
+        125.9989,
+        133.24032,
+        486.0036,
+        144.55518
+      ],
+      "line": 3,
+      "text": "Low-Rise Buildings and Buildings with ℎ ≤ 18.3 m: Design wind pressures on"
+    },
+    {
+      "bbox": [
+        125.99775,
+        147.16062,
+        485.97685,
+        158.47518
+      ],
+      "line": 4,
+      "text": "component and cladding elements of low-rise buildings and buildings with ℎ ≤"
+    },
+    {
+      "bbox": [
+        125.99575,
+        161.20062,
+        379.22342,
+        172.51518
+      ],
+      "line": 5,
+      "text": "18.3 m shall be determined from the following equation:"
+    },
+    {
+      "bbox": [
+        341.75858,
+        175.68462,
+        346.1275,
+        183.24462
+      ],
+      "line": 6,
+      "text": "(cid:15)"
+    },
+    {
+      "bbox": [
+        198.00024,
+        180.88062,
+        450.05183,
+        191.80062
+      ],
+      "line": 7,
+      "text": "W 5X3àÔ,(cid:30)!Õ−Ô,(cid:30)!(cid:11)Õá (kN⁄m ) (6.2.24)"
+    },
+    {
+      "bbox": [
+        125.99776,
+        201.16052,
+        158.2747,
+        211.72052
+      ],
+      "line": 8,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        161.99823,
+        221.20052,
+        486.10524,
+        232.51508
+      ],
+      "line": 9,
+      "text": "X3 5 Velocity pressure evaluated at mean roof height ℎ using exposure"
+    },
+    {
+      "bbox": [
+        161.99768,
+        235.24052,
+        256.27868,
+        245.80052
+      ],
+      "line": 10,
+      "text": "defined in Sec 2.4.6.5"
+    },
+    {
+      "bbox": [
+        161.99768,
+        255.16052,
+        471.32816,
+        265.72052
+      ],
+      "line": 11,
+      "text": ",(cid:30)! 5 External pressure coefficients given in Figures 6.2.11 to 6.2.16"
+    },
+    {
+      "bbox": [
+        161.99968,
+        275.20052,
+        416.1284,
+        285.76052
+      ],
+      "line": 12,
+      "text": ",(cid:30)!(cid:11) 5 Internal pressure coefficient given in Figure 6.2.5"
+    },
+    {
+      "bbox": [
+        126.00018,
+        295.24052,
+        486.17516,
+        306.55508
+      ],
+      "line": 13,
+      "text": "Buildings with ℎ>18.3 m: Design wind pressures on components and cladding"
+    },
+    {
+      "bbox": [
+        125.99859,
+        309.16052,
+        486.16507,
+        320.47508
+      ],
+      "line": 14,
+      "text": "for all buildings with ℎ > 18.3 m shall be determined from the following"
+    },
+    {
+      "bbox": [
+        125.99859,
+        323.20052,
+        168.62289,
+        333.76052
+      ],
+      "line": 15,
+      "text": "equation:"
+    },
+    {
+      "bbox": [
+        335.88015,
+        337.68452,
+        340.24907,
+        345.24452
+      ],
+      "line": 16,
+      "text": "(cid:15)"
+    },
+    {
+      "bbox": [
+        197.99962,
+        342.88052,
+        450.05009,
+        353.80052
+      ],
+      "line": 17,
+      "text": "W 5XÔ,(cid:30)!Õ−X(cid:11)Ô,(cid:30)!(cid:11)Õ (kN/m ) (6.2.25)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0093-l0007-3327948ae471.png",
+    "pdf_page": 93,
+    "pixel_bbox": [
+      367,
+      470,
+      1506,
+      624
+    ],
+    "pixels": [
+      1139,
+      154
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "7b80c656c6837ba9dbaa2938ce95d96734e1f779352c7d259697bffe0c5aa1d5",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    156.88062,
+    501.84,
+    207.80062
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.4.11.4"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,36 @@
+- [4.2.10.5 · Supply cables and switches](../records/ec/ec0367cb6694c05661dcd9a12fa453f543be00a4b2d24eaf78c911e4e628eb30.json) · PDF 281
+- [4.2.10.6 · Earthing](../records/02/02b0f7efc450f4aa1ca08868208cd907c7171847ed71e278ee14db0725f3a39f.json) · PDF 281
+- [4.3 · Design Considerations](../records/a0/a0dca0edb275129fb0fa461169548a48a7ced00c5a1b9596de09ac57a598634b.json) · PDF 282
+- [4.3.1 · Number of Lifts and Capacity](../records/2a/2a6a18792360ac6f2c347b02c9e19a398513b2a5b5a62b6e79a6447163ddf84e.json) · PDF 282
+- [4.3.1.1 · The number of lifts, car capacity and speed of the lift shall be selected to hav](../records/65/6509ac3ff202c1cb9c8a213e06092c2d2b2c2e56219273805f880bff96c1e747.json) · PDF 282
+- [4.3.1.2 · Average Interval shall not be more than shown in Table 8.4.7. Travel time shall](../records/0b/0b3c18420ed90816c0894fe861eedccb5fba6dbd9a75d1624bee7a1629cd403c.json) · PDF 282
+- [4.3.1.3 · The passenger handling capacity (H) of a lift system for different occupancies i](../records/1c/1c38d37456d5c95957d1deb7fd7e713bc5aefe4f88a83e260498cd6cb579e16b.json) · PDF 282
+- [4.3.1.4 · For the purpose of population estimation, the density of people shall be based](../records/f6/f6be888f1205e34e9504d9e035c2326e249e19ccf84f44848559f35e9caa6b1c.json) · PDF 282
+- [4.3.1.5 · Car speed and acceleration](../records/5c/5c5b126a521360485d8e7ac2d348efd93d31541cd6e442cf315158182d79a58c.json) · PDF 282
+- [4.3.1.6 · Handling capacity and interval](../records/ae/ae0487d1ef44ea110c0a295ed7572640753b44f2b8e8bb0c72fd496a2a4daff4.json) · PDF 284
+- [4.3.2 · Shape and Size of Lifts](../records/70/70d30776cfc818eb19e4f65e8f5c3a095fb1e2145d0ca7f12cb39195d3df7d88.json) · PDF 285
+- [4.3.2.1 · Careful analysis shall be performed during selection of shape and size of lifts ](../records/66/66e906494cb0799441d2c9db083b5593a5bc741926773444de9e802ac687b538.json) · PDF 285
+- [4.3.2.2 · The dimensions of the car platform shall be such that the car will not exceed it](../records/8a/8a5b01ddc80412cf9e6dd2fe6127c8f5a8382a7336fc7324d3156ae818febd7a.json) · PDF 285
+- [4.3.3 · Location and Arrangement of Lifts](../records/f1/f117c6054f8690e9150551efa2d621a9df15100f2f0696f0476dbdb171b9d53d.json) · PDF 285
+- [4.3.3.1 · A thorough investigation shall be carried out for assessing the most suitable](../records/03/0330d1667bd100cfbe6e46d760eb166028a6d6764b2b35805feb5a8d4f6645cf.json) · PDF 285
+- [4.3.3.2 · The lifts shall be easily accessible from all entrances to the building. For](../records/c2/c22e260d0498fcab5e7403ed333715af5b1b52383385169f6b7ed7c8a8ef0087.json) · PDF 285
+- [4.3.3.3 · Arrangement of lifts](../records/50/50d7b4266786973ab0d2c73602113c0e3c35f0964ffaa3b6bacf77781a191ba1.json) · PDF 285
+- [4.3.4 · Location of Machine Room](../records/46/46efd5273b9040cf5e23f17414fe740fc233a412293fa2d82adde70a0606c3ed.json) · PDF 286
+- [4.3.4.1 · The machine room shall, as far as practicable, be placed immediately above the](../records/5a/5ab61f1396dfe44bfaf7c46b1d9df845e61f661ded012ae61ef81267c164289a.json) · PDF 286
+- [4.3.4.2 · If a machine room on the lift well is impracticable for architectural or other](../records/51/510c695b0f6689705a129fc78bd970e0a7a01a4976d30941810f874a999078d6.json) · PDF 289
+- [4.3.4.3 · High speed lifts with gearless machine shall, in all cases, have machine room](../records/bd/bdde0a6fa8ea32d769e9aa3a12e3e37dc69e10967e8f7a8db74ad514b2526e05.json) · PDF 289
+- [4.3.4.4 · Machine room shall not be located adjacent to or above sleeping rooms (bed](../records/13/133ff7a727e814f793e9fc9e9e3383a0defbb95c0cdb1b87e72852ba53b3a818.json) · PDF 289
+- [4.3.5 · Structural Considerations](../records/cb/cb29c8466df501de7e7f41e0a44141a007ce82cdd5c29af621101f054aac4cac.json) · PDF 289
+- [4.3.5.1 · Lift well enclosures, lift pits, machine rooms and machine supports, besides](../records/b4/b494a5c6847bc02ff74ae517f3ae81c475f25cbf1c79fd9f67e258243b63f89c.json) · PDF 289
+- [4.3.5.2 · Machine room](../records/2a/2a8a9a5dad8d29d9d18a24f95ef5b7e32c366a84c4db3e7b4b14b4588768b3bd.json) · PDF 289
+- [4.3.5.3 · The total load on overhead beams and their supporting structural members shall](../records/45/45ab414c65f3307c5c2f745d6f15a4e75c62a3ff5f76b67ab94e961ab9aee372.json) · PDF 290
+- [4.3.5.4 · The deflection of the overhead beams under the minimum static load calculated](../records/38/38c72cdf957740d6cda6ff0c086eb2df0886cef729af85601146c9e798260467.json) · PDF 290
+- [4.3.5.5 · Beams at all other floor slabs which correspond to the beam at machine room](../records/84/84dab7b22e0f1fde591d49c86872965432721b85aebe521a639ded188e50b1f7.json) · PDF 290
+- [4.3.5.6 · Suitable lifting beams may be provided immediately below the machine room](../records/dd/ddede214975d5fb0582dcad8cb2c964cdb3c4361a393013a498e035d5c11a1e9.json) · PDF 290
+- [4.3.5.7 · The roof of the machine room shall be strong enough to take up the pulley](../records/7b/7b6f01348d7fd5071fc97d8d0cb5b73cefd7ce5906dd3a832e3919c072d9a000.json) · PDF 290
+- [4.3.5.8 · The equivalent dead loads imposed upon the building by the lift installations](../records/d0/d0b5cc2a43d6b544b84a9166569ab18e17620d8b5efb1e8bed44fb24344a24d6.json) · PDF 290
+- [4.3.6 · Control System](../records/0e/0e5e581586c963aa596eb341283bd3013edd50bd8971ed3816fa74cce8750735.json) · PDF 290
+- [4.3.6.1 · The control of operation of the lift system, leveling, door opening and closing,](../records/c8/c8a9f2559b61984d74a8ffaff825638c293f67209e31027616e0d3367284b37d.json) · PDF 290
+- [4.3.6.2 · The control system shall be capable of accelerating the car smoothly to full](../records/59/59bddf9105a948b96f5748e400390619775faa940c6285cf7508ec1ce78de22b.json) · PDF 290
+- [4.3.6.3 · Variation in speed of the lift between no load and full load conditions shall no](../records/e2/e29b1f883ea8e9fae1703ba27c70c79907852c19f29acc56ab5de24aa30b4da8.json) · PDF 290
+- [4.3.6.4 · It shall have facility to level or re-level the lift car within  13 mm. The lev](../records/aa/aa5e23bf9bf63593125edb454785c60799064965c3a7a949ac865855aec4da75.json) · PDF 290

@@ -1,0 +1,36 @@
+- [10.13.4.10 · Drain holes](../records/71/7179fd4b7d236216c74d843e840ea1d22af5fd9d6530038c48313b0f602d820d.json) · PDF 917
+- [10.13.4.11 · Requirements for galvanized members](../records/49/49905b82072442f37a2430f26e59136940d908b470e173d81497a804a83b13c1.json) · PDF 917
+- [10.13.5 · Shop Painting](../records/58/58bad2613143e603999acf156900420ebfcaa2439c42f58f7c30fade8c681ab6.json) · PDF 917
+- [10.13.5.1 · General requirements](../records/6d/6de12813d459e47540604558dd63b51f4ef626200e2c9e9311753edaa7ed6887.json) · PDF 917
+- [10.13.5.2 · Inaccessible surfaces](../records/fd/fd62ca9be14acd64b2e28f81942adb8d3628a374a0ee55ffebb879572855d89d.json) · PDF 917
+- [10.13.5.3 · Contact surfaces](../records/0a/0aa32becd00cbab4b407a70187d6b4a249e43a9ea61144f0d99d0bd60404fd08.json) · PDF 917
+- [10.13.5.4 · Finished surfaces](../records/96/9688f0a5d9fe54bb0546d9e9cdcb0e8cb98171e272db019679eacaf3e05e4585.json) · PDF 918
+- [10.13.5.5 · Surfaces adjacent to field welds](../records/42/42a307dca8127c1222926050a558f015872b713657aa7ccdbe8e921fbf5d1725.json) · PDF 918
+- [10.13.6 · Erection](../records/0f/0fd9cfeafdade95136cefae8d074f427c4a278676442e034ba8047590230e2a3.json) · PDF 918
+- [10.13.6.1 · Alignment of column bases](../records/1b/1b26ebe7c9e306fc7eb74b16d22564bbe2edd922176a0b02945705c80cbdee25.json) · PDF 918
+- [10.13.6.2 · Bracing](../records/a1/a1ff859d3b3063e8cdc82f78928cdd800373f64cc04a1cd50fd283229c0caae3.json) · PDF 918
+- [10.13.6.3 · Alignment of structural elements](../records/93/93f0e530c7d0a2d517445e06cfe9136353f5724c373a18222e00ce5187d6eaef.json) · PDF 918
+- [10.13.6.4 · Fit of column compression joints and base plates](../records/76/76c9afedb24bda0b88267a327449a007f7be439f8cafb1f0a2e16cfc557c2244.json) · PDF 918
+- [10.13.6.5 · Field welding](../records/a9/a90b0a7083e7449558717b2f70e28d0293426a0ea60d19f4349ed40142c9a48d.json) · PDF 918
+- [10.13.6.6 · Field painting](../records/c8/c80091644d0126dbfa2d0e59f9c4f143bacdc212d0c5e61e4d3cb0e2d89c5140.json) · PDF 919
+- [10.13.6.7 · Connections](../records/fc/fc9ad5c931556294f57789742e784412c076997354c572e4c4e6e4e8056a9c3c.json) · PDF 919
+- [10.13.7 · Quality Control](../records/6e/6eaa4c106609c6f40a7664d377ed2d42c0fb5c1356cf01c8121860a5affff333.json) · PDF 919
+- [10.13.7.1 · Cooperation](../records/90/90f06917104ec904620612ada410f3609b8c51f673dfdf503920cb8de1572519.json) · PDF 919
+- [10.13.7.2 · Rejections](../records/9b/9bbbefb14549efc39dbf14b225f3f55c74b71bbad527212459904e2fe89c037b.json) · PDF 919
+- [10.13.7.3 · Inspection of welding](../records/de/de81114b689dd5828226db9f508415f2c4b940633fe85d01bace39ecb3fd3c49.json) · PDF 919
+- [10.13.7.4 · Inspection of slip-critical high-strength bolted connections](../records/3a/3a78229acdac0832f93c8bd90a3f84a62ad9de50f6744623453af962485f490e.json) · PDF 920
+- [10.13.7.5 · Identification of steel](../records/05/053ac525d342e83a964875f66bc6c4f08630feb9af0d9fc643bdbe91f85cee7d.json) · PDF 920
+- [10.14 · Direct Analysis Method](../records/a6/a6807535527e00c378b9918f619d2f0037bfed76d7a0a9e7d5437d7c31b8611b.json) · PDF 920
+- [10.14.1 · General Requirements](../records/d7/d73a1dee9513e741406c4a67a0a6b2345c1119ba8921a758b0f2db4160edab63.json) · PDF 920
+- [10.14.2 · Notional Loads](../records/09/099b9ca031f47b00ef299ad93e731a9577d3c59eca9539c3e97d70d138a3ff9c.json) · PDF 920
+- [10.14.3 · Design-Analysis Constraints](../records/ec/ec8c90e50ccafc6ef881479a3ab6a567c1d9846343cb42154d373e8d2f2dd08c.json) · PDF 920
+- [10.15 · Inelastic Analysis and Design](../records/f1/f167540bf1b08facab37ac42ad0651446fe05fdd721c453571126014f8ac45cf.json) · PDF 923
+- [10.15.1 · General Provisions](../records/0f/0f3cce674e17b6e8499d1cc1e7c43e81fc3c6f151d2091924602dae7f9ff8a67.json) · PDF 923
+- [10.15.2 · Materials](../records/7c/7c02fde938e2bd343e44aa292f772193080b2cfc8963b6368f97adc9cbfb4392.json) · PDF 923
+- [10.15.3 · Moment Redistribution](../records/fc/fc09808b21559ff9ce98d5dc6ec7dfbb640e8e6e0334f4b35a38ca579a6ac2a0.json) · PDF 923
+- [10.15.4 · Local Buckling](../records/82/82004deca5197a6ac6ac54c2552af73a47d7d10ac5809a2b4ae045a7c1bdf3f6.json) · PDF 923
+- [10.15.5 · Stability and Second-Order Effects](../records/2d/2d939a7af051c985cf87bbaf928c50706bc29bbd67cac7dd58d9aa95893562c9.json) · PDF 925
+- [10.15.5.1 · Braced frames](../records/f5/f5d44da58536b59b1f98a758e68029b3d95f3f01a7ff181bf6fff200d7a15559.json) · PDF 925
+- [10.15.5.2 · Moment frames](../records/fe/fe44904ea941bb794e77b77c5214b4cb5418577eedffafc999f9f80204cf391a.json) · PDF 925
+- [10.15.6 · Columns and Other Compression Members](../records/99/99384c1e7a07b5db7f56a2f0bfb70ae3307aac9445159a184576f00d4406ea23.json) · PDF 925
+- [10.15.7 · Beams and Other Flexural Members](../records/51/5154769d073d9cc8f4ca25e36c696ca04ff46f59f3fa4cf55fd09d57f8a4662a.json) · PDF 926

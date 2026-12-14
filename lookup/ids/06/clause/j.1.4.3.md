@@ -1,0 +1,1 @@
+- [In the design for wind and earthquake loads, integral structural parts shall be](../../../records/a5/a598c9080185597461a3189216f79e0cd01a327347d73590765ef0e5c7f5c5bb.json) · PDF 1232

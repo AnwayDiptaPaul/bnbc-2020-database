@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    216.71967,
+    273.3414,
+    395.27608,
+    283.3014
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.22:at:pdf-0206-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.22",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.22",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 206,
+  "raw_line_sha256": "61ee909c4a9b1225bad787d4a79d4d6b0b5791f92aaf6a7e3c46d5646aaba7f0",
+  "raw_page": "raw/part-03/page-0206.json",
+  "raw_page_sha256": "2fb3841aa3a89d295960bf87e0882db6a4c17a35524ecb925b29d09f7ed8fe4f",
+  "raw_text": "Figure 3.D.22 Tactile warning in staircase",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0206-l0002-ea4de3205d70.png",
+    "pdf_page": 206,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "fc8b127a61fbe4622187bb0b9f0a888e8252b78559863a5b7196cab1a2d44f3f",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.12.3"
+  ],
+  "text_offset": 0
+}

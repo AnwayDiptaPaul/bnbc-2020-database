@@ -1,0 +1,36 @@
+- [3.7.1 · Shallow Foundations](../records/e6/e6863eb47ccaa28411d5ae2c726a48262e2a1a095a756e1c1b43330639186ce7.json) · PDF 254
+- [3.7.2 · Footing](../records/4e/4e55741774207d85de014728d2a57d6ca1b13ad17d8c66f0a5c30949db29eef8.json) · PDF 254
+- [3.7.3 · Raft/Mat](../records/0e/0e2ed111ea001862928a03a25cef5c2cfd4cc320417f8baef492d40bc75819d2.json) · PDF 254
+- [3.7.4 · Deep Foundations](../records/d9/d95e85c9fb368d7b67f139e27dfa68fff2beb673c47ea224a02e8f8446ec09f8.json) · PDF 254
+- [3.7.5 · Driven Piles](../records/f6/f6df0ff2e449020b5e830712212193ba27932bd4b8a7abe8656790f7faf177e0.json) · PDF 254
+- [3.7.6 · Bored Piles/Cast-in-Situ Piles](../records/ff/ff20321e70729d14826cb6cb623c88102495cac578fc369e45f687804ff35ffa.json) · PDF 255
+- [3.7.7 · Drilled Pier/Drilled Shafts](../records/5c/5cdddd47781d09e10a21c536ed5d88203e0d5bd6aa529499b26d72c9faafacb6.json) · PDF 255
+- [3.7.8 · Caisson/Well](../records/46/461a29b6e840bcd1d9c86a3ab6c97cbdb2ae8f8825f979180b13bdd36cb3c1e6.json) · PDF 255
+- [3.8 · Shallow Foundation](../records/07/079bd509114dd430279b73c77481527cb875956ba49c61c68aea7a57ce0b456c.json) · PDF 256
+- [3.8.1 · Distribution of Bearing Pressure](../records/3d/3d5bfdea4041e1c5f6ffe47610dfabbff26566ae4bb83fb0f5819d3e3d91b7e6.json) · PDF 256
+- [3.8.2 · Dimension of Footings](../records/d1/d1161f5ad798acb2fc32d8c366612457a2630b0ffc76e69a8271740aff72dc28.json) · PDF 256
+- [3.8.3 · Thickness of Footing](../records/b8/b8ccdc472e34b58b2ba37bf743d87c743b993c58869ec5bc22c2034dedf58f67.json) · PDF 257
+- [3.8.4 · Footings in Fill Soil](../records/7d/7d5770039bb9014abc776d4d7304fdcddf1f807f33440d84ec02149168d9a1d8.json) · PDF 257
+- [3.8.5 · Soil and Rock Property Selection](../records/c9/c9aa094adc7d0e11ae3192eaaffcace1f3501c56ea3dc7bcf152efc8eafaf391.json) · PDF 257
+- [3.8.6 · Minimum Depth of Foundation](../records/1a/1a90f3ed3e7b79d24ff5d7e40c7d5bc4308fc60a1f181b29b00fae45f62d21a7.json) · PDF 258
+- [3.8.7 · Scour](../records/cd/cd2e76af3a224f368b9e19f775e96cacb460f82b7eb4db9b5fcea9ef5ce061a4.json) · PDF 258
+- [3.8.8 · Mass Movement of Ground in Unstable Areas](../records/ec/ec154296674998cab9fb0d2b3cb52ec38f2fe45d1a297d6f68e04202b1eb8a36.json) · PDF 258
+- [3.8.9 · Foundation Excavation](../records/84/84a8d55a396be46b50fda60b54b8bf6c31da8a0e9d481e2468132f37e3768f23.json) · PDF 258
+- [3.8.10 · Design Considerations for Raft foundation](../records/95/95d374315c61cc633c0728b1a22c227c74bd2e43c4754b3bfd4f99fbe1b62a95.json) · PDF 259
+- [3.8.10.1 · Dimensioning](../records/0d/0d709e2541747359f94162a7fa71271b9776ad43b0e8462a59f03e0ff7e90290.json) · PDF 259
+- [3.8.10.2 · Eccentricity](../records/fd/fd4dda4598d9ab682ac95435b32cdeca9cbb9d1811b3af1491e2622e12911139.json) · PDF 259
+- [3.8.10.3 · Rigidity of Foundation](../records/bc/bc9d9a641936663624b688eb70c35f12649decc1fff27e1607a17f52245401ee.json) · PDF 259
+- [3.8.10.4 · Methods of Analysis](../records/af/af220c991e5b426b17bad2ee7c8de79c0869002d1f75c755bfe21bd2d02563bc.json) · PDF 259
+- [3.9 · Geotechnical Design of Shallow Foundations](../records/07/0717bcdc4e74d66ab4049b6777c12d18a94e776ad2a8864fe41404dd314dfe3d.json) · PDF 260
+- [3.9.1 · General](../records/f6/f60e00fcd1a49af8475f5bd9d291760ec5bc1384429563853ef278f01fc03b3c.json) · PDF 260
+- [3.9.2 · Design Load](../records/2d/2deed5cc5b48f92e0ea55457bbe3f101d1eec73db5cff1097ee21c4dcd7f045e.json) · PDF 260
+- [3.9.3 · Bearing Capacity of Shallow Foundations](../records/55/5511956dd947a3b30c5532c3a381ce7967d8a0a72dffe857d359bd86f2e83183.json) · PDF 260
+- [3.9.3.1 · Presumptive bearing capacity for preliminary design](../records/a6/a659eee2e41e6b46d309270fb27569f936ae16a417a05b7f7f4af976b19cedef.json) · PDF 261
+- [3.9.3.2 · Allowable increase of bearing pressure due to wind and earthquake forces](../records/5d/5dadc3e7e4c1cfb825c48c4218e96e81e1d1d321a6d7268067317c95526c6ee9.json) · PDF 261
+- [3.9.4 · Settlement of Shallow Foundation](../records/3a/3aa9ae2c455624ad7df53eaf7de8b445e0fc27609437eb966ee90eef5e10414b.json) · PDF 262
+- [3.9.4.1 · Total settlement](../records/ed/edba0e39524af9d475d908d21a4cf3c2a6a42a140d3da12b938eebb70711b246.json) · PDF 263
+- [3.9.4.2 · Elastic/distortion settlement](../records/ab/ab613a97f1469673974fcc3d70c7e6bf980b6122e46e517080798d280755b819.json) · PDF 263
+- [3.9.4.3 · Immediate settlement/short term settlement](../records/f4/f4fbe924a019ef7c86bfddd49d17a689a043fdec604820e4ad61b4961bec4e98.json) · PDF 264
+- [3.9.4.4 · Primary consolidation settlement](../records/42/42c9108d9876aca3e550591e5d5875c68354a8d92b3b0f99c387179945f05890.json) · PDF 264
+- [3.9.4.5 · Secondary consolidation settlement](../records/25/250f4669d4295988742ef34f780a786cfd73dffd333e3bb177e3643290a84096.json) · PDF 264
+- [3.9.4.6 · Differential settlement](../records/b7/b74dccc0e523a0f9b2f26458df61298e4d62e9822f18f7e90ac1df91ad9a6adf.json) · PDF 264

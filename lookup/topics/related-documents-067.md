@@ -1,0 +1,42 @@
+# related-documents
+
+- [বিশেষ প্রকল্প ছাড়পত্রের আপিল · Special project clearance appeal](../records/02/0235b73ceda692783b1857a727e0161497abb56858cf6cbcd6d9f089d2ef8461.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:12`
+- [বিশেষ প্রকল্প ছাড়পত্রের বৈধতা · Special project clearance validity](../records/80/80b5e0b4660f36ab5c72d7c09f2aec77924174995b7f03550138c4606438e947.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:10`
+- [বিশেষ প্রকল্প ছাড়পত্রের সিদ্ধান্ত · Special project clearance decision](../records/02/020aa73c8e8d6b3a483fb4f3d3e3c23feeaa62e708f9d0bdacaba4411a783b51.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:9`
+- [বৃহদায়তন বা বিশেষ প্রকল্প অনুমোদন কমিটি · Large or Special Project Approval Committee](../records/1b/1baeff061fdb85789bac00ea1f3bdbee3894d172d8e3de507d58419d686ddc10.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:32`
+- [ভাদাইল, ঢাকা ইপিজেড সংলগ্ন · DAP affordable housing site 27](../records/4b/4baef77e7d94cfc83f415514be05450f737fa1d08883ea007ecd5cca250372f2.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:27`
+- [ভাসানটেকের বিপরীত পাশে, দামালকোট, মিরপুর সেকশন-১৪ · DAP affordable housing site 14](../records/22/2279f2c5e6d015f83dbe6db04e3e07fd8e90059325d2f463f8f84dd2080e6599.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:14`
+- [ভূমি-ব্যবহার ছাড়পত্র · Land-use clearance](../records/27/276821695b80d373a9bf56f0520b6b335cb92da2c4c5e373e7eb214c5374c9aa.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:4`
+- [ভূমি-ব্যবহার ছাড়পত্রের বৈধতাকাল · Land-use clearance validity](../records/86/86d25f42f8a618aa4ad999572d93e9f3ea88ba7327fa4ee64b3e267cd649a208.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:7`
+- [ভূমি-ব্যবহার ছাড়পত্রের শর্ত · Effect of land-use clearance](../records/3b/3b6f78671d226d3fb71ac028f6208c1705a4b4e5528761c5ea64abdb6da97bb8.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:5`
+- [ভূমি-ব্যবহার ছাড়পত্রের সিদ্ধান্ত ও আপিল · Land-use clearance decision and appeal](../records/06/068fe6530a6bd276cbc3c7a0222fe6c6f5aa31dc8e19b57a97b31a73f5242639.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:6`
+- [মধ্য বাড্ডা, ঢাকা উত্তর সিটি কর্পোরেশন · DAP affordable housing site 46](../records/97/9728876dc9e35e208a33574babca8978171c03a60286d16b5a63a83b59d31f8f.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:46`
+- [মহাখালী বস্তি-১, ঢাকা উত্তর সিটি কর্পোরেশন · DAP affordable housing site 43](../records/ba/ba923be253d363dd525ab00db06fb60d9e2508a26b85d84be81f09d9d3a7aae0.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:43`
+- [মহাখালী বস্তি-২, ঢাকা উত্তর সিটি কর্পোরেশন · DAP affordable housing site 44](../records/60/60b3d08f5a5802f242111f4a425557306a80836fa996b00f469dcee40a52dd28.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:44`
+- [মহাখালী বস্তি-৩, ঢাকা উত্তর সিটি কর্পোরেশন · DAP affordable housing site 45](../records/8f/8ff5fa251d11764e276dcd5a2f1278c5e4cc7d56cb156a15ee5fc2cb06719c12.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:45`
+- [মহাসড়ক সংলগ্ন এলাকা · National highway construction clearance](../records/b0/b0f63644914e039869aedc9c2bf2a1176c8a6ca937d2fd5c2bf6ff8ebf576f4c.json) · `dap:2022-2035:v1:pdf:0177:region:003`
+- [মাজার রোড, শহীদ বুদ্ধিজীবী কবরস্থানের পাশে, মিরপুর সেকশন-১ · DAP affordable housing site 18](../records/22/22cdd01d4907e2f549274fbfff154a42a19950d6c47d7f5becdc6f516eed5567.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:18`
+- [মানিক নগর, ওয়ার্ড নং ৪৯, ঢাকা দক্ষিণ সিটি কর্পোরেশন · DAP affordable housing site 48](../records/c3/c3a542102ecf89e3e899c39624cc890b0219c1250d4382ec893c723e5cbe42d8.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:48`
+- [মালিবাগ বস্তি, মালিবাগ, ঢাকা উত্তর সিটি কর্পোরেশন · DAP affordable housing site 47](../records/78/7817eb98031d1018544563e63c7e7edac62f7b4b6479b07020bf8e5c2402f8c2.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:47`
+- [মিরপুর ক্যান্টনমেন্ট এর পাশে, মিরপুর সেকশন-১২ · DAP affordable housing site 13](../records/67/678561cb3430eb2bd84bef0ff9ea40776a70bc5b33835e05389034a7ac2e5eed.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:13`
+- [মিরপুর ডিওএইচএস এর পাশে · DAP affordable housing site 12](../records/22/225feaf1a15887913a6bb1e021798bbe48d0fce97c43eeccfe6bf3a185b20913.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:12`
+- [মিরপুর সিরামিক রোডের পাশে · DAP affordable housing site 11](../records/83/834c1aaab993ed7fd69254d58cba5e3ae21433cbe53e82f06fdccb30f0288011.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:11`
+- [মিরপুর সেকশন-১১ · DAP affordable housing site 07](../records/a9/a99f690dbc182e7ca36e2a4bb3327026f45de52268f1f95978a395799bfdde2d.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:07`
+- [মিরপুর সেকশন-১১ · DAP affordable housing site 08](../records/e6/e694ac286e9f957a858445591282ee74aad5084994b732ee0bb4bbb429d1bb23.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:08`
+- [মিরপুর সেকশন-১১ · DAP affordable housing site 09](../records/f2/f2c429831db36c3d5b80fa4f5b72ae93762e5f7ffa89f5a95877947d7ac241cb.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:09`
+- [মিরপুর সেকশন-১১ · DAP affordable housing site 10](../records/e3/e3b4152776d90c6af5fadf1c8c8994a68cde93b8b00ddd6b17f80a518cfec1cc.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:10`
+- [মিশ্র উন্নয়ন · Mixed-use development](../records/58/58c03654ae63787ab413a4844af601c0cc977bdac43dd7ae50c94cbae36221b5.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:57`
+- [মৌজা ম্যাপ · River and canal overlays for development approval](../records/c0/c0a2cf22d9579477012f78d5045034f2a2deea47495ea9ced47537b454721475.json) · `dap:2022-2035:v1:pdf:0177:region:006`
+- [রাস্তা ও ফুটপাথ · Road and footpath](../records/63/635478a8a9f96732b745ce0a87000ceed01ea7e3f474d629c3a7e265a70f6451.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:54`
+- [ল্যান্ডস্কেপিং এবং পার্ক · Landscape plans and park construction](../records/72/72ccfd6cf0a58f2154c7eacb451b3c2d20a11e724d83064e0383dd67f7ed5b1d.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:60`
+- [শ্যামপুর শিল্প এলাকায়, পাগলা পয়ঃ শোধনাগার বিপরীত পাশে ঢাকা ম্যাচ ফ্যাক্টরির কলোনি এলাকা · DAP affordable housing site 02](../records/e8/e8af7cfc570e8d28ee521dc5dacc1a5fa794f4662f961a09abfe0fa21dc107ea.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:02`
+- [শ্যামপুর, ওয়ার্ড নং ৫৯, ঢাকা দক্ষিণ সিটি কর্পোরেশন · DAP affordable housing site 49](../records/3a/3af88084e022a3438b1988825a5e658d1a9bb8ddcbdac3274a29a5e36659abd9.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:49`
+- [শ্রীখণ্ড মৌজা, বসিলা রাস্তা সংলগ্ন · DAP affordable housing site 01](../records/d5/d512e22c9b4ff66ede3f88658d9f6ade629961aec48d6b74d1bf0a2873bed21b.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:01`
+- [সর্বোচ্চ অনুমোদনযোগ্য ভূমি আচ্ছাদন](../records/a8/a89b2126c4a7f0f9959c4ee5d94dc8b5fdfb68a413ea15b4b482d09a803ad918.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:50`
+- [সাংবাদিক কলোনি খালের পাশে, লালমাটিয়া, মিরপুর সেকশন-১১ · DAP affordable housing site 06](../records/6a/6a3d24d939c545a1631bfb382e4f56eafdad4ef0e85e443e4e6d4fc23f879348.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:06`
+- [সাইনবোর্ড, গাজীপুর (ঢাকা-ময়মনসিংহ মহাসড়কের পূর্ব পার্শ্বে) · DAP affordable housing site 37](../records/34/34b9f528e460af39197ce55ce5b53ed3eabe76b3c62351a9f94c4b295a292443.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:37`
+- [সারণি ৩.৩৬: অবকাঠামো নির্মাণ উপযোগিতার সংক্ষিপ্ত বিবরণ › Bad](../records/ec/ec0cc769919e486a8330a6a4d64ea0efe827582d8b07e74bb3e7aaacc003b2dd.json) · `dap:2022-2035:v1:reviewed-table:3.36:source-row:004`
+- [সারণি ৩.৩৬: অবকাঠামো নির্মাণ উপযোগিতার সংক্ষিপ্ত বিবরণ › Good](../records/8d/8de920b9db210d2e53d7ca3651b17ec50189a1d6c4b51be4e2ca0a20f21b4dde.json) · `dap:2022-2035:v1:reviewed-table:3.36:source-row:002`
+- [সারণি ৩.৩৬: অবকাঠামো নির্মাণ উপযোগিতার সংক্ষিপ্ত বিবরণ › Moderate](../records/8c/8ce85a511b90929535e56be75f66eb42d17b5afa2cef97b25b9df71fbaa276cc.json) · `dap:2022-2035:v1:reviewed-table:3.36:source-row:003`
+- [সারণি ৩.৩৬: অবকাঠামো নির্মাণ উপযোগিতার সংক্ষিপ্ত বিবরণ › Very Bad](../records/4f/4f7ecac97d70d74a4357f7e4f96629fea4ffffaab6439d04ed6a9ca01a80e2ed.json) · `dap:2022-2035:v1:reviewed-table:3.36:source-row:005`
+- [সারণি ৩.৩৬: অবকাঠামো নির্মাণ উপযোগিতার সংক্ষিপ্ত বিবরণ › Very Good](../records/0c/0cfac0eab4b54402380338e1462e796f3a9492f7c5d89b47a2994bb453d90ffb.json) · `dap:2022-2035:v1:reviewed-table:3.36:source-row:001`

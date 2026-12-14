@@ -1,0 +1,36 @@
+- [6.9.4 · Water Closet Compartment for Physically Handicapped](../records/49/49e4d522b138d76e286305a3d170c292024afbc28f1683449f4c0dcbc4e0e8fd.json) · PDF 368
+- [6.9.4.1 · Provision for Wheelchair Users](../records/97/971e10ca83d1436f7d1848ca95733a7d8f8a8b4e15fe001a27b6961b2b005be8.json) · PDF 368
+- [6.9.4.2 · Provision for Ambulant Disabled People](../records/ba/ba339d2d1ac80e405d035cbb4416f2ffcbb9b0a0cf8f71c8d44f8d2e1cffd4ac.json) · PDF 368
+- [6.9.5 · Installation of Drainage System](../records/2a/2abb65540d1a69164c78d58e99e47354f7feab2e53e87ac23fe59f99f29e0365.json) · PDF 368
+- [6.9.5.1 · All plumbing fixtures shall be made of smooth and nonabsorbent materials, free](../records/e3/e3edf0e555e0ad69c1a1c64160fcc8c4eece459502d69585221c117cc44355c7.json) · PDF 368
+- [6.9.5.2 · Whenever possible, all drainage system shall be drained to the public sewer or](../records/2b/2b948f408dd3e6f174451dc646cca737171138ea4f4289aab6cde80ecc3e4e66.json) · PDF 368
+- [6.9.5.3 · Where conditions do not permit building drains and sewers to be laid with a fall](../records/e9/e9799db0878cb2bb01ea3f291df735016fe4e53896974f0acd01ada3168e550d.json) · PDF 368
+- [6.9.5.4 · Soil pipe conveying any solid or liquid filth to a drain shall be circular with ](../records/43/43e205444c6a4ea0cecc9c51aed5b19bd49ec2a70b71fd72dbd48b344ebe73ed.json) · PDF 368
+- [6.9.5.5 · The soil and waste stack shall be continued upward undiminished in size 0.6 m](../records/40/40e6c2fe74cd70bcd149a022074df1f5c31610b417bb895bd9ddb019824884f9.json) · PDF 369
+- [6.9.5.6 · Soil and waste stack shall be firmly attached to the wall with a minimum](../records/60/60625637b762e657d5a9157a68824ac96d43b4af55583d548d88a4d7c6e39009.json) · PDF 369
+- [6.9.6 · Installation of Venting System](../records/ec/ec171393ec0b61dcfb0521830215dbbd28dfbbac584da49eea7e313da07f58c6.json) · PDF 373
+- [6.9.6.1 · The vent stack or main vent shall be installed in conjunction with a soil or was](../records/14/14e21e1bdf50b1fa92764ab3f67478409506a05d9f857f7d4eedd9ed30e1dcd0.json) · PDF 373
+- [6.9.6.2 · Ventilating pipes should be so installed that water cannot be retained in them.](../records/0a/0a0adddc55939b77cbbba37baee92025e0906979e21bdf3959be674a7153a38c.json) · PDF 374
+- [6.9.6.3 · The building with building drain shall have at least one 100 mm vent stack or](../records/49/495060a3b0bd86b87fddfe8189b48ef2929c12d395252af9a580dd46936169cc.json) · PDF 374
+- [6.9.6.4 · The diameter of a vent stack shall not be less than 50 mm.](../records/53/537a425ce99340a361ce696f49f9cb516191ea42a4cb7a5fb69ed0ca67c5feba.json) · PDF 374
+- [6.9.6.5 · The diameter of a branch vent pipe on a waste pipe shall not be less than](../records/d9/d9798b0ce16b0b41529d5f4497ef1c594265b48b26b5038900930e767d858a34.json) · PDF 374
+- [6.9.6.6 · The branch vent pipe on a soil pipe shall not be less than 32 mm in diameter.](../records/2b/2bd1d14ee188b04805f8bc50fd1c642ba3b21a3ee771ed9ba31ad40bde0d62ee.json) · PDF 374
+- [6.9.6.7 · All main vents or vent stacks shall connect full size at their base to the build](../records/cb/cb23d4ff00cdbca2d6a7d1581fea6ce452962d4ff612d030777d7603e6d5da6f.json) · PDF 374
+- [6.9.6.8 · In case of offsetting of stacks a relief vent shall be provided at the base of u](../records/46/46910a7a6aa6e19c71eaf1ae278fc2da4ef3d43380f2d59a5f49c3438199c4ee.json) · PDF 374
+- [6.9.6.9 · In high rise buildings yoke vent shall be provided at 10 storey intervals counti](../records/9d/9d61d52935c54578c971e56812dc966fa29272b48e18c04ceb20ecb227d27c84.json) · PDF 374
+- [6.9.6.10 · In case huge number of fixtures are installed in battery to a single branch](../records/a3/a31c8bea7f674632895676e0e6369091ebd4eb75ce96bd59735fa0577c1c213e.json) · PDF 374
+- [6.9.6.11 · Offset in the stack vent portion of soil or waste stack, offset in vent stack an](../records/19/195854b1b3f5881f129c8d9f4ff984daa8a7d7fbb4af78571efde744e766552f.json) · PDF 374
+- [6.9.6.12 · All vent and branch vent pipe shall be so graded and connected that sufficient](../records/5e/5ecee0e32790638f7574c1605733252adcce5a91c8c28b3c0020ad33e9bc9bc5.json) · PDF 374
+- [6.9.6.13 · Where fixtures, other than water closets discharge into the stack downstream of](../records/84/84eb1546d95f1c6eaa526c7596ddb194a424724efcf8080edd621489dccf980e.json) · PDF 374
+- [6.9.6.14 · Soil and waste stacks in a building having more than 10 branch intervals shall](../records/4d/4d0d638a5583495f8721557775ecebd1897a0157f65f40427b89f9f9876ebd07.json) · PDF 374
+- [6.9.6.15 · In case the adjoining building is taller, the ventilating pipe shall be carried](../records/6e/6e564ba802f7b08ff0ab7ab35540f6b922053e458acb3af30df4d3920dda5968.json) · PDF 375
+- [6.9.6.16 · The building drain intended for carrying waste water and sewage from a](../records/7d/7d9f75acce3aea3abffe63e2f0e4340e5687e570e801535e48a0818f82d09ca0.json) · PDF 375
+- [6.9.7 · Clearance of Blockages](../records/e2/e2a7ab8424443eb66e5df98531901242d2fb3120f90b8b38233c563d6cabe18f.json) · PDF 375
+- [6.9.7.1 · There shall be sufficient and suitable access points at every change of alignmen](../records/51/5184e5fe34e58b120d4445da87772734c6e162fbd8c5e122f675d0aa39523cb1.json) · PDF 375
+- [6.9.7.2 · In case of straight run of pipes, access points shall be provided at intervals o](../records/a6/a60e5cae3d5f19401d1620884a660c8d8bd9d94928bef8fa754195dc9d94b20c.json) · PDF 375
+- [6.9.7.3 · Access should be one of the following four types :](../records/10/109c1b54f2567d20f83bf25ad3b461bf889eff78f11acdb0305e1de58b5dad22.json) · PDF 376
+- [6.9.7.4 · Inspection chambers and manholes shall have removable non-ventilating covers](../records/5c/5ca47608b61ea57daa7ddaa4aa9f278e4f89615a3946cd0690c3ad00b1fbd381.json) · PDF 377
+- [6.9.7.5 · Spacing of manholes](../records/b6/b6727d83b18af50cdc832d59760c79e25b2ced7c2e6ea26764ede67e96bf17df.json) · PDF 377
+- [6.9.8 · Protection Against Rodent](../records/71/71eb40373cca306cb37a7ed963fb9ba00c23d56b84876f3572273416a62d18b3.json) · PDF 378
+- [6.9.9 · Bedding and Backfilling](../records/5f/5f745d7c3842603825f71038722231dfccc5994670cb0a0fc58d7eac5632b5e0.json) · PDF 378
+- [6.9.10 · Grease Traps](../records/a3/a35dbccc5878112cbb1976f4cf2af4b5d16ee13f17e2f6e02ff6d53705d4c568.json) · PDF 381

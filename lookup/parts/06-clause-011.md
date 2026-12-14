@@ -1,0 +1,36 @@
+- [2.7.4 · Load Combinations for Extraordinary Events](../records/b0/b01015895a228007490434b05fc7c4762ca389e8eb84a637daf212be70afa6be.json) · PDF 219
+- [2.7.5 · Load Combination for Serviceability](../records/33/3326a2f5745c67675577e82985bdde183d7956ea08532f85877c5b3e1e0736cc.json) · PDF 219
+- [2.8 · List of Related Appendices](../records/fe/fea4fdf741d9c8e9181e7d5685209b76c4904f66a38b29065cac7363b3ecc3f0.json) · PDF 219
+- [3.1 · General](../records/66/666d6331afe490248147c7fdda54a1bbdc4192da1653fb512b0e33ae76749210.json) · PDF 220
+- [3.2 · Scope](../records/ed/edb1de78f6aa4694179fdb27fd0f2f9cc0beb0142220ba2f5de3b331e1fa7a11.json) · PDF 221
+- [3.3 · Definitions and Symbols](../records/79/7933a8cda83af4722f127d5b842c7ee977c009cb6e755c09fc866373fd7ffffc.json) · PDF 221
+- [3.3.1 · Definitions](../records/76/760eed483fa531cc1efa4ff91f031a1bccf2e6f961e5305d163c075c2b1ca3d8.json) · PDF 221
+- [3.3.2 · Symbols and Notation](../records/9a/9a47d18ce46584d8deb42a3fb7f27cc09431f138633cdd98d5f1fb660a015ab4.json) · PDF 229
+- [3.4 · Site Investigations](../records/4f/4f0394b17138eae3081cc60503345450a81dbc4b493e32e017a5db4fbd1c8cbd.json) · PDF 233
+- [3.4.1 · Sub-Surface Survey](../records/43/4320f82365d08323a97e6e8db85833d967af3de51752b1cc66c8dfae3773d2d2.json) · PDF 233
+- [3.4.2 · Sub-Soil Investigations](../records/3b/3beb77833741bce00c36f0c5723bd2c00e8b61a98f64beadb54df7d376f55f79.json) · PDF 233
+- [3.4.3 · Methods of Exploration](../records/ed/ede0abe6696b46ec1d0b410df04641f34ece430aa3d0e9e67510cd4133a13aba.json) · PDF 233
+- [3.4.4 · Number and Location of Investigation Points](../records/c1/c17a9485a7f1b43c6aa261cbaf270a25c48e6d57772e640248f1b9c429f5d915.json) · PDF 234
+- [3.4.5 · Depth of Exploration](../records/bd/bd6c9afaa81c94a2ee7f4858ade270a95ae18d9ad6fcacae19887dc2aeb970e5.json) · PDF 236
+- [3.4.6 · Sounding and Penetration Tests](../records/3c/3c328496bd861026b377b38252d2578828208db2f45425946eb9145de2c625ad.json) · PDF 237
+- [3.4.7 · Geotechnical Investigation Report](../records/b0/b0c70f2fd81e3a43bebb04c78ab433dc497ec953126cf7b4920c9c7ed4f238fa.json) · PDF 238
+- [3.5 · Identification, Classification and Description af Soils](../records/99/994ed11ba1c0de95d97dc757a8c8d806ea62c57c4b2ea96effa03c1c368ddff0.json) · PDF 239
+- [3.5.1 · Identification of Soils](../records/70/70bbc568225c0390571cac4ce9fc516001805ca61c34d7d56cc1fdc08d242384.json) · PDF 239
+- [3.5.2 · Particle Size Classification of Soils](../records/26/26a984965f3235bbaabafe290d88c2d7c1cd55c1d7639a5c478c95059cbf05cd.json) · PDF 240
+- [3.5.3 · Engineering Classification of Soils](../records/cb/cb523e06be2b91c85871efb7a14b8f0feaa29c13063636ef137c5ea5ef4cd708.json) · PDF 240
+- [3.5.4 · Identification and Classification of Organic Soils](../records/55/55b0f8dc10ad2a150a8645760b67d08b406422b737d0322966b3075b9fb60512.json) · PDF 243
+- [3.5.5 · Identification and Classification of Expansive Soils](../records/55/55e8a8b044a0c2749b7128262cba55f45fe54f621714545d9eb4950f5ac55a7b.json) · PDF 244
+- [3.5.6 · Identification and Classification of Collapsible Soils](../records/60/60c07f5dd4b3beca93e2540ee0e68bac26b9573340b90a53c426096c1ca3c788.json) · PDF 245
+- [3.5.7 · Identification and Classification of Dispersive Soils](../records/ed/ed0232db14de4e94e4a96b343d4a969bd4c95375ac03a2fafabf149c29e8da64.json) · PDF 245
+- [3.5.8 · Identification and Classification of Soft Inorganic Soils](../records/1e/1ec62fe91c7b4f173b100b08bf8a40a266d8f903e308cb5fcfbb0b32c7e54b9d.json) · PDF 246
+- [3.6 · Materials](../records/4e/4ee33e1e9196c89e53110823a4e1ae83419698c59e500f60b1531e8bf9c5beee.json) · PDF 247
+- [3.6.1 · Concrete](../records/bc/bc1dee8d21a3a9070232296b51fd065ec0531276e99dc16eddf59ee86ca51789.json) · PDF 247
+- [3.6.2 · Steel](../records/dd/dd2e3afc152482247052f54153e34074ad4e55ec5ccbad2fefc508b06f5ede47.json) · PDF 248
+- [3.6.2(a) · Atmospheric corrosion of steel piles](../records/c9/c91fd37ce74492fa97ff5a2a25a33656fc9fdaa2fa2ebdc2cfb64eb4bc00fa46.json) · PDF 249
+- [3.6.2(b) · Steel piles in fresh water](../records/ac/acbd02e44d12484e049e88443df75909c618f292b63701acb2bc4b706cf6ba10.json) · PDF 249
+- [3.6.2(c) · Steel pile corrosion by marine exposure zone](../records/f3/f393a79c46e9d1e8e3afcdd7033cdc1ac79529e67cc5673af7b9aac2ae6b5d8d.json) · PDF 249
+- [3.6.2(d) · Assessing soil corrosivity for steel piles](../records/ed/ed3e7460790f1f152fd1408fe6aa819d48b618db5fc3547f14ced12448e800f9.json) · PDF 250
+- [3.6.2(e) · Methods of increasing the effective life of steel piles](../records/88/881e215d1b7905bb9e0ec079006d2ebf2d930bbf48b3bd4ef9f49ceb70b30d02.json) · PDF 252
+- [3.6.2(e)(v) · Cathodic protection and the half-tide limit](../records/2b/2bf76bf90f58f4206b69f95d934de9fbc950cfc388d5f9b702f4a08c7c08e12d.json) · PDF 253
+- [3.6.3 · Timber](../records/7f/7f665417d7b6629ca962220836ed506a4b4f4081227057546214b902d5a57b39.json) · PDF 253
+- [3.7 · Types of Foundation](../records/41/416d88f32de602bad95e0873f4af1e50d0d8eb2dbba40a3401a69bde0bea2b67.json) · PDF 254

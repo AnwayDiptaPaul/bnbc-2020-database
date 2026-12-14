@@ -1,0 +1,263 @@
+{
+  "bbox": [
+    454.32479,
+    480.1015,
+    486.07739,
+    490.0615
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 26,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.12.4:at:pdf-1083-line-0026",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.12.4",
+  "official_reference_id": "bnbc:2020:p06:equation:6.12.4",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 1083,
+  "raw_line_sha256": "a968f63e6d7b84756eaad1a7026b45df7bd77f935e2b2b1a494e9f980e059102",
+  "raw_page": "raw/part-06/page-1083.json",
+  "raw_page_sha256": "41cf7ca831699660a78be02263a0d0feab94572029abb67d47673b3919e11c15",
+  "raw_text": "(6.12.4)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99723,
+        381.1016,
+        155.1233,
+        391.0616
+      ],
+      "line": 19,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        176.7595,
+        396.4616,
+        401.9793,
+        406.4216
+      ],
+      "line": 20,
+      "text": "= nominal tensile load resistance in direction considered"
+    },
+    {
+      "bbox": [
+        168.83967,
+        410.58308,
+        463.17439,
+        421.6616
+      ],
+      "line": 21,
+      "text": "(cid:31) = effective cross-sectional area of reinforcement in direction considered"
+    },
+    {
+      "bbox": [
+        161.99969,
+        425.30708,
+        324.46338,
+        437.1416
+      ],
+      "line": 22,
+      "text": "(cid:21)(cid:23) = yield stress of mesh reinforcement."
+    },
+    {
+      "bbox": [
+        161.99969,
+        440.78708,
+        170.496,
+        451.34708
+      ],
+      "line": 23,
+      "text": "%'"
+    },
+    {
+      "bbox": [
+        125.99823,
+        455.3815,
+        236.3353,
+        465.3416
+      ],
+      "line": 24,
+      "text": "The value of is given by"
+    },
+    {
+      "bbox": [
+        179.03982,
+        468.98698,
+        189.41212,
+        479.54698
+      ],
+      "line": 25,
+      "text": "(cid:21)(cid:23)"
+    },
+    {
+      "bbox": [
+        454.32479,
+        480.1015,
+        486.07739,
+        490.0615
+      ],
+      "line": 26,
+      "text": "(6.12.4)"
+    },
+    {
+      "bbox": [
+        230.03874,
+        487.86298,
+        235.74324,
+        495.42298
+      ],
+      "line": 27,
+      "text": "(cid:25)"
+    },
+    {
+      "bbox": [
+        197.99973,
+        493.34698,
+        257.40814,
+        504.26698
+      ],
+      "line": 28,
+      "text": "(cid:21)(cid:23) =∑(cid:24)(cid:26)(cid:27)(cid:21)(cid:23)(cid:24)"
+    },
+    {
+      "bbox": [
+        125.99618,
+        515.8615,
+        155.12225,
+        525.8215
+      ],
+      "line": 29,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        177.47978,
+        531.2215,
+        276.87345,
+        541.1815
+      ],
+      "line": 30,
+      "text": "= number of mesh layers"
+    },
+    {
+      "bbox": [
+        178.07994,
+        546.4615,
+        378.44462,
+        556.4215
+      ],
+      "line": 31,
+      "text": "= effective area of reinforcement for mesh layer ."
+    },
+    {
+      "bbox": [
+        161.99965,
+        560.06698,
+        375.69867,
+        570.62698
+      ],
+      "line": 32,
+      "text": "(cid:21)(cid:23)(cid:24) (cid:28)"
+    },
+    {
+      "bbox": [
+        125.99219,
+        567.21298,
+        220.73648,
+        577.5415
+      ],
+      "line": 33,
+      "text": "12.4.2.3 Compression"
+    },
+    {
+      "bbox": [
+        125.99963,
+        588.5815,
+        485.93896,
+        598.5415
+      ],
+      "line": 34,
+      "text": "As a first approximation, the nominal resistance of ferrocement sections subject to uniaxial"
+    },
+    {
+      "bbox": [
+        125.9999,
+        603.5815,
+        485.97874,
+        613.5415
+      ],
+      "line": 35,
+      "text": "compression shall be derived from the load carrying capacity of the unreinforced mortar"
+    },
+    {
+      "bbox": [
+        125.9999,
+        618.5815,
+        485.93902,
+        628.5415
+      ],
+      "line": 36,
+      "text": "(concrete) matrix assuming a uniform stress distribution of where is the design"
+    },
+    {
+      "bbox": [
+        390.95952,
+        626.70298,
+        432.88607,
+        634.26298
+      ],
+      "line": 37,
+      "text": "& &"
+    },
+    {
+      "bbox": [
+        125.99192,
+        632.18698,
+        485.87817,
+        643.5415
+      ],
+      "line": 38,
+      "text": "compressive strength of the mortar matrix. However, the 0t.r8a5ns%v(cid:22)erse com%(cid:22)ponent of the"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p1083-l0026-facd4ab26255.png",
+    "pdf_page": 1083,
+    "pixel_bbox": [
+      367,
+      1368,
+      1506,
+      1519
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "ccd8979c1f7939381252b0cfc2e37568cf427eedb89c26be30b4e499249146ec",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    456.1015,
+    501.84,
+    506.0615
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:12:clause:12.4.2.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

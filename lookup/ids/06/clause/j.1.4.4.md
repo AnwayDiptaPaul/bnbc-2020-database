@@ -1,0 +1,1 @@
+- [Consideration shall be given to effects of forces due to crane loads, vibration,](../../../records/69/69ec96358ec6215167fdcf2d9a089f968ad49cb0f352e9840d3c764f8d2edaa9.json) · PDF 1232

@@ -1,0 +1,42 @@
+# loads
+
+- [Rational analysis](../records/d6/d656d7c5d7036f57a1d251efba13cb7b86ccc21917e009e97e89e9b039c044f5.json) · `bnbc:2020:p06:chapter:2:clause:2.4.8.3`
+- [Reduction in Roof Live Loads](../records/d2/d2f4f37369eb967ef33988254cdbc013fb798da5713fdbad04ef299040beb7a9.json) · `bnbc:2020:p06:chapter:2:clause:2.3.14`
+- [Reduction of Live Loads](../records/ac/acc2293b8f65a60890183831399c881f2a9313be24387251347c1fefb30f3bcd.json) · `bnbc:2020:p06:chapter:1:clause:1.4.4`
+- [Reduction of Live Loads](../records/22/22d3fd1445b4ffe51da055b86392e63e452f540ad76712fca7ad1a7bf4c6d79a.json) · `bnbc:2020:p06:chapter:2:clause:2.3.13`
+- [Requirement for dynamic analysis](../records/39/39ccd2216afbf8fc671d3fcfdabe624ca08f665cb803cd2459fac07c0d2c45f4.json) · `bnbc:2020:p06:chapter:2:clause:2.5.8.1`
+- [Resistance to combined tensile and shear loads shall be considered in design](../records/7e/7e9eeb1d4332b1d3180179413aaa76272c6385f11b6d73d3ed73546615eb20bb.json) · `bnbc:2020:p06:appendix:K:clause:K.4.3`
+- [Response Spectrum Analysis (RSA)](../records/cf/cfab0aaa293ef1404e68a8488116fbdcb6b72feca2b63335f9aa27c802d89dc6.json) · `bnbc:2020:p06:chapter:2:clause:2.5.9`
+- [Response Spectrum Analysis: Response spectrum analysis shall be](../records/e4/e418b3e3c21c2e55ad13c6f4048abe09f03afadcefb1cb722d36d3e96d5a7433.json) · `bnbc:2020:p06:chapter:2:clause:2.5.16.3.1`
+- [Restrictions on Loading](../records/cc/ccc98f9d10ce51d9d12d7af9a3c4806f2d21bb86ee08e10ff41066ee8d18aef7.json) · `bnbc:2020:p06:chapter:1:clause:1.4.6`
+- [Retail](../records/bf/bf5d0510ad261db5e68c7642ab9c35812891383a28d13a869d3b060136799f13.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:group:r095`
+- [Rigid structures](../records/c4/c448d164f452d251fe8fed8a2f54933462e5f8383d8af1b4250fcc477078bb58.json) · `bnbc:2020:p06:chapter:2:clause:2.4.8.1`
+- [Roof overhangs](../records/1f/1fb40f0ea93610cde5b6e1a7d0a4013b632767db3c9e6242f6459a8f380dbe14.json) · `bnbc:2020:p06:chapter:2:clause:2.4.10.4`
+- [Roofs](../records/0e/0e2ab9bd6519f2d79d674fc66f36f157d8b768c68b186eeb986808ecdf22be31.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:group:r066`
+- [Rooftop Structures and Equipment for Buildings with ã≤äå.æ ç](../records/90/90019d1a9ed4abd892e33c0f8a3a5303eb7002e80730c51bce021cb16c7f6470.json) · `bnbc:2020:p06:chapter:2:clause:2.4.15`
+- [Safe Load](../records/c4/c433710a02f6a5fddb56be053a83453c73a589d20912b57aa346499a868da5d8.json) · `bnbc:2020:p07:chapter:1:clause:1.7.10`
+- [Schools](../records/74/74c08376046cad3e160743a18b85d75a263638731f2ddb72153cf03dce3df609.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:group:r079`
+- [Scope](../records/84/84043ba3739ca8d0201af14c41c49c83b844912b3b9ef3c9eac6c4150135a703.json) · `bnbc:2020:p06:chapter:2:clause:2.1.1`
+- [Scope](../records/54/54f06ffad2616cd30c856b07e576950356d220aa82c72a0084deffc3130c030b.json) · `bnbc:2020:p06:chapter:2:clause:2.4.16.1`
+- [Scope](../records/f8/f8a6e9b52d6200541dfd10a8013357fa844275cf3ff6e064d0319c576cae18e9.json) · `bnbc:2020:p06:chapter:2:clause:2.4.2.1`
+- [Scopes and limitations](../records/ad/ad01005eb7c7c324adfb7eb372893b10969f8f5b78e7895138cf93e11a6f4569.json) · `bnbc:2020:p06:chapter:2:clause:2.4.3.1`
+- [Separation between adjacent structures](../records/f4/f40465b0d4c90a0325532597c195a268eef4c58986f26de7045fdd351f4cfdc2.json) · `bnbc:2020:p06:chapter:2:clause:2.5.14.3`
+- [Service loads shall be in accordance with Chapter 2, Loads, with such live load](../records/54/54e932a4cbc0f7b0753c585e7b9adb1faecfab7bdf1f23d90a1a85ede7dac259.json) · `bnbc:2020:p06:appendix:J:clause:J.1.4.2`
+- [Shielding](../records/17/176d078ea4c110d02a622c2d292288871b0508d2cbc3b6a477a5b3b1e14383e1.json) · `bnbc:2020:p06:chapter:2:clause:2.4.3.2`
+- [Site classification](../records/5e/5e1523abf14852d20c4ce57a6f3ad7df07b42ecfef3011da7e652b1e20ceefbb.json) · `bnbc:2020:p06:chapter:2:clause:2.5.3.2`
+- [Site investigation](../records/02/02a8960a2716fcf125c919315655975d2bcf35be3ca5b31a3f1e00f22d481236.json) · `bnbc:2020:p06:chapter:2:clause:2.5.3.1`
+- [Soil and Hydrostatic Pressure](../records/1f/1f82d3f28ad9a96c99f3d686eec943b548bad7600d9f3a01dec673cbc1dac7dc.json) · `bnbc:2020:p06:chapter:2:clause:2.6.5`
+- [Special occupancies](../records/fa/fadde236fec060ffeb785435a18cde31f4fad86cef118d264061a3ea633d2478.json) · `bnbc:2020:p06:chapter:2:clause:2.3.13.4`
+- [Special wind regions](../records/7f/7ff6fd20d655f9276d5633fbd8ac8976da8385396139f012cbff41a1840e7b13.json) · `bnbc:2020:p06:chapter:2:clause:2.4.4.1`
+- [Stadiums and arenas](../records/cc/cca796103c03157858c64ea6f89bc67300f9f46c6f93f7dc68194aef30c490d0.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:group:r085`
+- [Static Analysis Procedure](../records/5e/5e6d58f5439ea06f7597c678790e3c86e9c4b529240039dcd59042aaafda346f.json) · `bnbc:2020:p06:chapter:2:clause:2.5.6`
+- [Storage warehouses (shall be designed for heavier loads if required for anticipated storage)](../records/a4/a4017409f39cc2cb93013fe71283b1a369d5229ced6ba8a194f8d59c8f0cbfc4.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:group:r091`
+- [Storey shear and its horizontal distribution](../records/9e/9e29cac31958e50c079b5427a994c68bf262fd2f92b0c116ff71d255b038e23a.json) · `bnbc:2020:p06:chapter:2:clause:2.5.7.5`
+- [Stress increase](../records/eb/eb036c335b12b651df8d9d6c987f093deee33042d27c11494c8258145100906a.json) · `bnbc:2020:p06:chapter:2:clause:2.7.2.2`
+- [Structural and Construction Loads](../records/8f/8f2afd41f1b7dea06ce170c7a7773e90e6b56a6da734df630bc83a4255a35571.json) · `bnbc:2020:p05:chapter:2:clause:2.13.6`
+- [Structure member design (NSA)](../records/38/3825f3334c05ef0ca4eae18fd24409053f798ea2eb81ea30ed0c5997d0882ab6.json) · `bnbc:2020:p06:chapter:2:clause:2.5.12.4`
+- [Structure member design (NTHA)](../records/97/97d6071f53e67947124a6e0cc7f937f8ff9f5bc8317e66bba5809ef518828880.json) · `bnbc:2020:p06:chapter:2:clause:2.5.11.4`
+- [Structure response (LTHA)](../records/72/7281da5f09e760e1bceb8e73adc1b6c9f2f61f9a9f34ff5f71bb92b756cc9b20.json) · `bnbc:2020:p06:chapter:2:clause:2.5.10.3`
+- [Structure response (NTHA)](../records/d5/d5fc32c198d574f65bccf2499d144f6c1e7322aad67654e6dbcc36cce4eeda74.json) · `bnbc:2020:p06:chapter:2:clause:2.5.11.3`
+- [Structure response (RSA)](../records/06/06e0d574e1b2e0576e23a0a4b7fd390351cd272123c287f43ad74b77e6b544ae.json) · `bnbc:2020:p06:chapter:2:clause:2.5.9.4`
+- [Surface roughness categories](../records/7f/7fb2142cceef595a02afa707081e6ae5c68e0867c925f27aa6b82f60798bed63.json) · `bnbc:2020:p06:chapter:2:clause:2.4.6.2`

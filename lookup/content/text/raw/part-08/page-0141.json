@@ -1,0 +1,1316 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4645\nOccupancy Classification Outdoor Outdoor Default Exhaust\nAirflow Rate in Airflow Occupant Airflow\nBreathing Rate in Densitya Ratea\nZone Breathing\nZonea\nl/s per person l/s per m2 No./100 m2 l/s per m2\nDry cleaners, laundries\nCoin-operated dry cleaner 3.75 - 20 -\nCoin-operated laundries 3.75 0.3 20 -\nCommercial dry cleaner 15 - 30 -\nCommercial laundry 12.5 - 10 -\nStorage, pick up 3.75 0.6 30 -\nEducation\nAuditoriums 2.5 0.3 150 -\nCorridors (see public spaces)\nMedia center 5 0.6 25 -\nSports locker roomsg - - - 2.5\nMusic/theater/dance 5 0.3 35 -\nSmoking lounges 30 70 -\nDay care (through age 4) 5 0.9 25 -\nClassrooms (ages 5-8) 5 0.6 25 -\nClassrooms (age 9 plus) 5 0.6 35 -\nLecture classroom 3.75 0.3 65 -\nLecture hall (fixed seats) 3.75 0.3 150 -\nArt classroomg 10 0.9 20 3.5\nScience laboratoriesg 5 0.9 25 5.0\nWood/metal shopsg 5 0.9 20 2.5\nComputer lab 5 0.6 25 -\nMultiuse assembly 3.75 0.3 100 -\nLocker/dressing roomsg - - - 1.25\nBNBC 2020 Part VIII Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        73.5603,
+        485.91097,
+        85.5603
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            73.5603,
+            485.91097,
+            85.5603
+          ],
+          "font": "PNZPFQ+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20214645"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "PNZPFQ+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4645"
+    },
+    {
+      "bbox": [
+        133.5599,
+        99.9417,
+        473.95279,
+        109.9017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            133.5599,
+            99.9417,
+            473.95279,
+            109.9017
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "OccupancyClassificationOutdoorOutdoorDefaultExhaust"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Occupancy Classification Outdoor Outdoor Default Exhaust"
+    },
+    {
+      "bbox": [
+        250.9199,
+        111.4617,
+        472.90586,
+        121.4217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            250.9199,
+            111.4617,
+            472.90586,
+            121.4217
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "AirflowRateinAirflowOccupantAirflow"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 35,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Airflow Rate in Airflow Occupant Airflow"
+    },
+    {
+      "bbox": [
+        262.5599,
+        122.1135,
+        468.23405,
+        132.8217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            262.5599,
+            122.8617,
+            409.25462,
+            132.8217
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "BreathingRateinDensity"
+        },
+        {
+          "bbox": [
+            409.31958,
+            122.1135,
+            412.55342,
+            128.5935
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 6.48,
+          "text": "a"
+        },
+        {
+          "bbox": [
+            444.96035,
+            122.8617,
+            464.97459,
+            132.8217
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Rate"
+        },
+        {
+          "bbox": [
+            465.0002,
+            122.1135,
+            468.23405,
+            128.5935
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 6.48,
+          "text": "a"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 2,
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 6.48
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "Breathing Rate in Densitya Ratea"
+    },
+    {
+      "bbox": [
+        273.1198,
+        134.3817,
+        361.85506,
+        144.3417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            273.1198,
+            134.3817,
+            361.85506,
+            144.3417
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ZoneBreathing"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "Zone Breathing"
+    },
+    {
+      "bbox": [
+        328.0799,
+        145.1535,
+        352.91363,
+        155.8617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            328.0799,
+            145.9017,
+            349.65424,
+            155.8617
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Zone"
+        },
+        {
+          "bbox": [
+            349.67978,
+            145.1535,
+            352.91363,
+            151.6335
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 6.48,
+          "text": "a"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 6.48
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "Zonea"
+    },
+    {
+      "bbox": [
+        254.9999,
+        161.4734,
+        476.63403,
+        172.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            254.9999,
+            162.2216,
+            264.38584,
+            172.1816
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 9.96,
+          "text": "l/s"
+        },
+        {
+          "bbox": [
+            266.88015,
+            162.2216,
+            312.72843,
+            172.1816
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "perperson"
+        },
+        {
+          "bbox": [
+            320.28163,
+            162.2216,
+            329.66755,
+            172.1816
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 9.96,
+          "text": "l/s"
+        },
+        {
+          "bbox": [
+            332.16188,
+            162.2216,
+            357.48327,
+            172.1816
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "perm"
+        },
+        {
+          "bbox": [
+            357.36005,
+            161.4734,
+            360.59389,
+            167.9534
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 6.48,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            371.6399,
+            162.2216,
+            415.08547,
+            172.1816
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "No./100m"
+        },
+        {
+          "bbox": [
+            414.83966,
+            161.4734,
+            418.07351,
+            167.9534
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 6.48,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            436.31977,
+            162.2216,
+            445.70621,
+            172.1816
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 9.96,
+          "text": "l/s"
+        },
+        {
+          "bbox": [
+            448.20056,
+            162.2216,
+            473.52188,
+            172.1816
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "perm"
+        },
+        {
+          "bbox": [
+            473.40019,
+            161.4734,
+            476.63403,
+            167.9534
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 6.48,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 6.48
+        },
+        {
+          "characters": 25,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 9,
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "l/s per person l/s per m2 No./100 m2 l/s per m2"
+    },
+    {
+      "bbox": [
+        125.99052,
+        182.9816,
+        225.03238,
+        192.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99052,
+            182.9816,
+            225.03238,
+            192.9416
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Drycleaners,laundries"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Dry cleaners, laundries"
+    },
+    {
+      "bbox": [
+        125.9999,
+        206.5016,
+        457.87981,
+        216.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            206.5016,
+            457.87981,
+            216.4616
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Coin-operateddrycleaner3.75-20-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "Coin-operated dry cleaner 3.75 - 20 -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        226.5416,
+        457.87981,
+        236.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            226.5416,
+            457.87981,
+            236.5016
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Coin-operatedlaundries3.750.320-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "Coin-operated laundries 3.75 0.3 20 -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        246.5816,
+        457.87981,
+        256.5416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            246.5816,
+            457.87981,
+            256.5416
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Commercialdrycleaner15-30-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "Commercial dry cleaner 15 - 30 -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        266.5016,
+        457.87981,
+        276.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            266.5016,
+            457.87981,
+            276.4616
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Commerciallaundry12.5-10-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "Commercial laundry 12.5 - 10 -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        283.5416,
+        457.87981,
+        293.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            283.5416,
+            457.87981,
+            293.5016
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Storage,pickup3.750.630-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "Storage, pick up 3.75 0.6 30 -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        304.0616,
+        169.8118,
+        314.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            304.0616,
+            169.8118,
+            314.0216
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Education"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "Education"
+    },
+    {
+      "bbox": [
+        125.9999,
+        326.0216,
+        457.87981,
+        335.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            326.0216,
+            457.87981,
+            335.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Auditoriums2.50.3150-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "Auditoriums 2.5 0.3 150 -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        344.0216,
+        405.32527,
+        353.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            344.0216,
+            405.32527,
+            353.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Corridors(seepublicspaces)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "Corridors (see public spaces)"
+    },
+    {
+      "bbox": [
+        125.9999,
+        362.0216,
+        457.87981,
+        371.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            362.0216,
+            457.87981,
+            371.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Mediacenter50.625-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "Media center 5 0.6 25 -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        379.2734,
+        462.53766,
+        389.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            380.0216,
+            206.43629,
+            389.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Sportslockerrooms"
+        },
+        {
+          "bbox": [
+            206.39985,
+            379.2734,
+            209.63369,
+            385.7534
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "g"
+        },
+        {
+          "bbox": [
+            282.00193,
+            380.0216,
+            462.53766,
+            389.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "---2.5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "Sports locker roomsg - - - 2.5"
+    },
+    {
+      "bbox": [
+        125.99691,
+        398.0216,
+        457.87726,
+        407.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99691,
+            398.0216,
+            457.87726,
+            407.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Music/theater/dance50.335-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "Music/theater/dance 5 0.3 35 -"
+    },
+    {
+      "bbox": [
+        125.99735,
+        416.0216,
+        457.87726,
+        425.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99735,
+            416.0216,
+            457.87726,
+            425.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Smokinglounges3070-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 19,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "Smoking lounges 30 70 -"
+    },
+    {
+      "bbox": [
+        125.99735,
+        434.0216,
+        457.87726,
+        443.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99735,
+            434.0216,
+            457.87726,
+            443.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Daycare(throughage4)50.925-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "Day care (through age 4) 5 0.9 25 -"
+    },
+    {
+      "bbox": [
+        125.99735,
+        452.0216,
+        457.87726,
+        461.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99735,
+            452.0216,
+            457.87726,
+            461.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Classrooms(ages5-8)50.625-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "Classrooms (ages 5-8) 5 0.6 25 -"
+    },
+    {
+      "bbox": [
+        125.99735,
+        470.0216,
+        457.87726,
+        479.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99735,
+            470.0216,
+            457.87726,
+            479.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Classrooms(age9plus)50.635-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "Classrooms (age 9 plus) 5 0.6 35 -"
+    },
+    {
+      "bbox": [
+        125.99735,
+        488.0216,
+        457.87726,
+        497.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99735,
+            488.0216,
+            457.87726,
+            497.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Lectureclassroom3.750.365-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "Lecture classroom 3.75 0.3 65 -"
+    },
+    {
+      "bbox": [
+        125.99735,
+        506.0216,
+        457.87726,
+        515.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99735,
+            506.0216,
+            457.87726,
+            515.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Lecturehall(fixedseats)3.750.3150-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "Lecture hall (fixed seats) 3.75 0.3 150 -"
+    },
+    {
+      "bbox": [
+        125.99735,
+        523.2734,
+        462.54036,
+        533.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99735,
+            524.0216,
+            182.45995,
+            533.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Artclassroom"
+        },
+        {
+          "bbox": [
+            182.28021,
+            523.2734,
+            185.51405,
+            529.7534
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "g"
+        },
+        {
+          "bbox": [
+            278.64277,
+            524.0215,
+            462.54036,
+            533.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "100.9203.5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "Art classroomg 10 0.9 20 3.5"
+    },
+    {
+      "bbox": [
+        125.99843,
+        543.6733,
+        462.53913,
+        554.3815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99843,
+            544.4215,
+            206.80171,
+            554.3815
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Sciencelaboratories"
+        },
+        {
+          "bbox": [
+            206.7597,
+            543.6733,
+            209.99354,
+            550.1533
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "g"
+        },
+        {
+          "bbox": [
+            281.16206,
+            544.4215,
+            462.53913,
+            554.3815
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "50.9255.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "Science laboratoriesg 5 0.9 25 5.0"
+    },
+    {
+      "bbox": [
+        125.99681,
+        564.6733,
+        462.53871,
+        575.3815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99681,
+            565.4215,
+            200.67628,
+            575.3815
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Wood/metalshops"
+        },
+        {
+          "bbox": [
+            200.63872,
+            564.6733,
+            203.87256,
+            571.1533
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "g"
+        },
+        {
+          "bbox": [
+            281.16044,
+            565.4215,
+            462.53871,
+            575.3815
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "50.9202.5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "Wood/metal shopsg 5 0.9 20 2.5"
+    },
+    {
+      "bbox": [
+        125.99639,
+        586.4215,
+        457.8763,
+        596.3815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99639,
+            586.4215,
+            457.8763,
+            596.3815
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Computerlab50.625-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "Computer lab 5 0.6 25 -"
+    },
+    {
+      "bbox": [
+        125.99639,
+        607.4215,
+        457.8763,
+        617.3815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99639,
+            607.4215,
+            457.8763,
+            617.3815
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Multiuseassembly3.750.3100-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "Multiuse assembly 3.75 0.3 100 -"
+    },
+    {
+      "bbox": [
+        125.99639,
+        627.6733,
+        465.05761,
+        638.3815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99639,
+            628.4215,
+            217.83285,
+            638.3815
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Locker/dressingrooms"
+        },
+        {
+          "bbox": [
+            217.79863,
+            627.6733,
+            221.03248,
+            634.1533
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "g"
+        },
+        {
+          "bbox": [
+            282.00042,
+            628.4215,
+            465.05761,
+            638.3815
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "---1.25"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "Locker/dressing roomsg - - - 1.25"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIIIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 32,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VIII Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 8,
+  "pdf_page": 141,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4645 Occupancy Classification Outdoor Airflow Rate in Breathing  Zone Outdoor Airflow Rate in Breathing Zonea Default Occupant  Densitya Exhaust Airflow  Ratea l/s per person l/s per m2 No./100 m2 l/s per m2 Dry cleaners, laundries     Coin-operated dry cleaner 3.75 - 20 - Coin-operated laundries 3.75 0.3 20 - Commercial dry cleaner 15 - 30 - Commercial laundry 12.5 - 10 - Storage, pick up 3.75 0.6 30 - Education     Auditoriums 2.5 0.3 150 - Corridors  (see public spaces) Media center 5 0.6 25 - Sports locker roomsg - - - 2.5 Music/theater/dance 5 0.3 35 - Smoking lounges 30  70 - Day care (through age 4) 5 0.9 25 - Classrooms (ages 5-8) 5 0.6 25 - Classrooms (age 9 plus) 5 0.6 35 - Lecture classroom 3.75 0.3 65 - Lecture hall (fixed seats) 3.75 0.3 150 - Art classroomg 10 0.9 20 3.5 Science laboratoriesg 5 0.9 25 5.0 Wood/metal shopsg 5 0.9 20 2.5 Computer lab 5 0.6 25 - Multiuse assembly 3.75 0.3 100 - Locker/dressing roomsg - - - 1.25 BNBC 2020Part VIIIChapter 2",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4645\nOccupancy Classification Outdoor Outdoor Default Exhaust\nAirflow Rate in Airflow Occupant Airflow\nBreathing Rate in Densitya Ratea\nZone Breathing\nZonea\nl/s per person l/s per m2 No./100 m2 l/s per m2\nDry cleaners, laundries\nCoin-operated dry cleaner 3.75 - 20 -\nCoin-operated laundries 3.75 0.3 20 -\nCommercial dry cleaner 15 - 30 -\nCommercial laundry 12.5 - 10 -\nStorage, pick up 3.75 0.6 30 -\nEducation\nAuditoriums 2.5 0.3 150 -\nCorridors (see public spaces)\nMedia center 5 0.6 25 -\nSports locker roomsg - - - 2.5\nMusic/theater/dance 5 0.3 35 -\nSmoking lounges 30 70 -\nDay care (through age 4) 5 0.9 25 -\nClassrooms (ages 5-8) 5 0.6 25 -\nClassrooms (age 9 plus) 5 0.6 35 -\nLecture classroom 3.75 0.3 65 -\nLecture hall (fixed seats) 3.75 0.3 150 -\nArt classroomg 10 0.9 20 3.5\nScience laboratoriesg 5 0.9 25 5.0\nWood/metal shopsg 5 0.9 20 2.5\nComputer lab 5 0.6 25 -\nMultiuse assembly 3.75 0.3 100 -\nLocker/dressing roomsg - - - 1.25\nBNBC 2020 Part VIII Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p08",
+  "source_pdf": "Sources/BNBC_2020_Part-VIII.pdf",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "width": 612.0
+}

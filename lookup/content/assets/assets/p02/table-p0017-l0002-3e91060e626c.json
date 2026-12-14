@@ -1,0 +1,539 @@
+{
+  "bbox": [
+    126.00016,
+    99.3414,
+    395.70293,
+    109.3014
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 2,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p02:table:2.3.2:at:pdf-0017-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "2.3.2",
+  "official_reference_id": "bnbc:2020:p02:table:2.3.2",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 2,
+  "pdf_page": 17,
+  "raw_line_sha256": "4d799c9d119c299059548057b3dee3d11eab610a0a0cf7aba3fe799db57190e4",
+  "raw_page": "raw/part-02/page-0017.json",
+  "raw_page_sha256": "bef8b2107b6a33e5a54b2a46843b880ab970c8874a1677b3e3a8a20976321734",
+  "raw_text": "Table 2.3.2: Time Limit for Disposal of Application for Permits",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p02/table-p0017-l0002-3e91060e626c.png",
+    "pdf_page": 17,
+    "pixel_bbox": [
+      361,
+      244,
+      1506,
+      698
+    ],
+    "pixels": [
+      1145,
+      454
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "2fa02d6f5d0d95782d5c717d6284ef5b418c1204e82e6cf71798c1e3f77bc6d9",
+    "source_pdf_sha256": "120f8a3a6e30e86d3a456d41d0f4e8fd691048fd27cb5bbdd5f25c88ec09b63b",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p02",
+  "source_pdf_sha256": "120f8a3a6e30e86d3a456d41d0f4e8fd691048fd27cb5bbdd5f25c88ec09b63b",
+  "source_region_bbox": [
+    120.4,
+    81.3414,
+    501.84,
+    232.6616
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p02:chapter:3:clause:3.5.1"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.9999,
+        81.3414,
+        150.63501,
+        84.3123
+      ],
+      "text": "2608"
+    },
+    {
+      "bbox": [
+        214.6751,
+        81.3414,
+        249.67517,
+        84.3123
+      ],
+      "text": "evsjv‡`k"
+    },
+    {
+      "bbox": [
+        252.96111,
+        81.3414,
+        281.41335,
+        84.3123
+      ],
+      "text": "†M‡RU,"
+    },
+    {
+      "bbox": [
+        284.6432,
+        81.3414,
+        319.68939,
+        84.3123
+      ],
+      "text": "AwZwi³,"
+    },
+    {
+      "bbox": [
+        323.04501,
+        81.3414,
+        355.57699,
+        84.3123
+      ],
+      "text": "†deªæqvwi"
+    },
+    {
+      "bbox": [
+        358.80065,
+        81.3414,
+        372.12519,
+        84.3123
+      ],
+      "text": "11,"
+    },
+    {
+      "bbox": [
+        375.36532,
+        81.3414,
+        397.25666,
+        84.3123
+      ],
+      "text": "2021"
+    },
+    {
+      "bbox": [
+        126.00016,
+        99.3414,
+        150.33804,
+        109.3014
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.88439,
+        99.3414,
+        176.35529,
+        109.3014
+      ],
+      "text": "2.3.2:"
+    },
+    {
+      "bbox": [
+        178.9251,
+        99.3414,
+        200.85937,
+        109.3014
+      ],
+      "text": "Time"
+    },
+    {
+      "bbox": [
+        203.40573,
+        99.3414,
+        227.24029,
+        109.3014
+      ],
+      "text": "Limit"
+    },
+    {
+      "bbox": [
+        229.8101,
+        99.3414,
+        242.62413,
+        109.3014
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        245.17048,
+        99.3414,
+        281.17855,
+        109.3014
+      ],
+      "text": "Disposal"
+    },
+    {
+      "bbox": [
+        283.69865,
+        99.3414,
+        292.04914,
+        109.3014
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        294.61895,
+        99.3414,
+        344.55814,
+        109.3014
+      ],
+      "text": "Application"
+    },
+    {
+      "bbox": [
+        347.07096,
+        99.3414,
+        359.88508,
+        109.3014
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        362.43144,
+        99.3414,
+        395.70293,
+        109.3014
+      ],
+      "text": "Permits"
+    },
+    {
+      "bbox": [
+        174.48187,
+        115.9014,
+        196.05702,
+        125.8614
+      ],
+      "text": "Type"
+    },
+    {
+      "bbox": [
+        198.60395,
+        115.9014,
+        206.95447,
+        125.8617
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        209.52428,
+        115.9017,
+        238.75892,
+        125.8617
+      ],
+      "text": "Permit"
+    },
+    {
+      "bbox": [
+        314.40525,
+        115.9017,
+        358.80716,
+        125.8617
+      ],
+      "text": "Maximum"
+    },
+    {
+      "bbox": [
+        361.20659,
+        115.9017,
+        380.14082,
+        125.8617
+      ],
+      "text": "time"
+    },
+    {
+      "bbox": [
+        382.68718,
+        115.9017,
+        415.58224,
+        125.8617
+      ],
+      "text": "allowed"
+    },
+    {
+      "bbox": [
+        418.09525,
+        115.9017,
+        430.90938,
+        125.8617
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        433.33567,
+        115.9017,
+        467.66368,
+        125.8617
+      ],
+      "text": "disposal"
+    },
+    {
+      "bbox": [
+        296.52528,
+        129.8217,
+        338.29,
+        139.7817
+      ],
+      "text": "(approval"
+    },
+    {
+      "bbox": [
+        340.81001,
+        129.8217,
+        350.26405,
+        139.7817
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        352.8104,
+        129.8217,
+        382.0947,
+        139.7817
+      ],
+      "text": "refusal"
+    },
+    {
+      "bbox": [
+        384.6147,
+        129.8217,
+        395.10539,
+        139.7817
+      ],
+      "text": "by"
+    },
+    {
+      "bbox": [
+        397.69516,
+        129.8217,
+        410.98923,
+        139.7817
+      ],
+      "text": "the"
+    },
+    {
+      "bbox": [
+        413.53559,
+        129.8217,
+        450.07756,
+        139.7817
+      ],
+      "text": "Building"
+    },
+    {
+      "bbox": [
+        452.66723,
+        129.8217,
+        485.50904,
+        139.7817
+      ],
+      "text": "official)"
+    },
+    {
+      "bbox": [
+        131.3999,
+        152.3817,
+        151.85087,
+        162.3417
+      ],
+      "text": "Land"
+    },
+    {
+      "bbox": [
+        154.44054,
+        152.3817,
+        167.61464,
+        162.3417
+      ],
+      "text": "use"
+    },
+    {
+      "bbox": [
+        170.161,
+        152.3817,
+        210.10636,
+        162.3417
+      ],
+      "text": "certificate"
+    },
+    {
+      "bbox": [
+        375.60702,
+        152.3817,
+        385.61771,
+        162.3417
+      ],
+      "text": "15"
+    },
+    {
+      "bbox": [
+        388.20742,
+        152.3817,
+        406.35485,
+        162.3417
+      ],
+      "text": "days"
+    },
+    {
+      "bbox": [
+        131.3999,
+        172.3016,
+        154.53428,
+        182.2616
+      ],
+      "text": "Large"
+    },
+    {
+      "bbox": [
+        157.08064,
+        172.3016,
+        171.53138,
+        182.2616
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        174.12105,
+        172.3016,
+        220.14326,
+        182.2616
+      ],
+      "text": "Specialized"
+    },
+    {
+      "bbox": [
+        222.73293,
+        172.3016,
+        251.17727,
+        182.2616
+      ],
+      "text": "Project"
+    },
+    {
+      "bbox": [
+        253.57241,
+        172.3016,
+        279.62219,
+        182.2616
+      ],
+      "text": "permit"
+    },
+    {
+      "bbox": [
+        375.60702,
+        172.3016,
+        385.61767,
+        182.2616
+      ],
+      "text": "45"
+    },
+    {
+      "bbox": [
+        388.20744,
+        172.3016,
+        406.35487,
+        182.2616
+      ],
+      "text": "days"
+    },
+    {
+      "bbox": [
+        131.3999,
+        192.3416,
+        166.38187,
+        202.3016
+      ],
+      "text": "Building"
+    },
+    {
+      "bbox": [
+        168.84668,
+        192.3416,
+        194.89935,
+        202.3016
+      ],
+      "text": "permit"
+    },
+    {
+      "bbox": [
+        375.60702,
+        192.3416,
+        385.61767,
+        202.3016
+      ],
+      "text": "45"
+    },
+    {
+      "bbox": [
+        388.20744,
+        192.3416,
+        406.35487,
+        202.3016
+      ],
+      "text": "days"
+    },
+    {
+      "bbox": [
+        131.3999,
+        212.3816,
+        176.33157,
+        222.3416
+      ],
+      "text": "Occupancy"
+    },
+    {
+      "bbox": [
+        178.80117,
+        212.3816,
+        218.75012,
+        222.3416
+      ],
+      "text": "certificate"
+    },
+    {
+      "bbox": [
+        375.60603,
+        212.3816,
+        385.61667,
+        222.3416
+      ],
+      "text": "15"
+    },
+    {
+      "bbox": [
+        388.20644,
+        212.3816,
+        406.35387,
+        222.3416
+      ],
+      "text": "days"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

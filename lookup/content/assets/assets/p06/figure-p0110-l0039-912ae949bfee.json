@@ -1,0 +1,74 @@
+{
+  "bbox": [
+    125.9999,
+    625.1815,
+    485.98398,
+    635.1415
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": true,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "identity_reconciliation": {
+    "case_id": "A23-02",
+    "classification": "caption_candidate",
+    "kind": "figure",
+    "occurrence_id": "bnbc:2020:p06:figure:6.2.10:at:pdf-0110-line-0039-char-0000",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Caption/formula is a source definition or explicitly repeated source expression.",
+    "review_scope": "source identity/layout only; all values/conditions unreviewed"
+  },
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 39,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.2.10:at:pdf-0110-line-0039-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.10",
+  "official_reference_id": "bnbc:2020:p06:figure:6.2.10",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 110,
+  "raw_line_sha256": "7e35b8da9b1dfd15a531b85b170add0c12c1461c854060c2e850baa3c11e15ef",
+  "raw_page": "raw/part-06/page-0110.json",
+  "raw_page_sha256": "07794a70ab63e167ce5d978a16daefc55e3235ef866da8a975f6a8c58a45bedb",
+  "raw_text": "Figure 6.2.10 (Contd.) External pressure coefficients, GC for main wind force",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0110-l0039-912ae949bfee.png",
+    "pdf_page": 110,
+    "pixel_bbox": [
+      377,
+      1513,
+      1458,
+      1906
+    ],
+    "pixels": [
+      1081,
+      393
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "49f251c2aabe1eb351e9d2b2ae40a54b80c99cdafd4c013609804c3fc8038c73",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    125.9999,
+    504.48,
+    485.98398,
+    635.1415
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.4.17"
+  ],
+  "text_offset": 0
+}

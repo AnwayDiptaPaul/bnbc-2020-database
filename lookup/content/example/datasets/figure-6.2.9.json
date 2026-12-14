@@ -1,0 +1,33 @@
+{
+  "label": "Figure 6.2.9",
+  "pdf_page": 108,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/03/p0108.webp",
+  "source_pages": [
+    107,
+    108
+  ],
+  "cases": [
+    [
+      1,
+      "Full pressure perpendicular to each principal axis, separately."
+    ],
+    [
+      2,
+      "0.75 times full pressure plus corresponding torsion, one axis at a time."
+    ],
+    [
+      3,
+      "0.75 times case 1 in both principal directions concurrently."
+    ],
+    [
+      4,
+      "0.75 times case 2 in both directions concurrently, with 0.563 rounded pressure multipliers shown."
+    ]
+  ],
+  "notes": [
+    "The torsional eccentricity is ±0.15 times the dimension transverse to the load direction. Both signs are shown.",
+    "Torsional moment per unit height combines windward and leeward face design pressure, loaded breadth and eccentricity."
+  ],
+  "verification": "Matched all four plan-view cases on page 107 to their prose on page 108, including simultaneous loading and force reduction."
+}

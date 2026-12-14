@@ -1,0 +1,1 @@
+- [Area-based FAR · Dhaka North extended area › DNCC_Ext_Ward-38 · Badda](../../../records/3b/3b01d6ce20f2f6af992377a40876bb9ce7486b1a5cfb125ac8a7bbfe121922cb.json) · PDF 491

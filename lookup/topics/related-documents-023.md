@@ -1,0 +1,42 @@
+# related-documents
+
+- [DAP Appendix 6.1 water-retention schedule · NSR-007](../records/5a/5af5a944d96250c69c6efdac0c52a0bded86dbc36fd9f8233ff98d62a7626222.json) · `dap:2022-2035:v1:appendix:6.1:retention:nsr-007`
+- [DAP Appendix 6.1 water-retention schedule · NSR-008](../records/14/14cbdbdcfda2e95e1c4c767ae1b389adee6c567c23164f4ca359f8c05bea9168.json) · `dap:2022-2035:v1:appendix:6.1:retention:nsr-008`
+- [DAP Appendix 6.1 water-retention schedule · NSR-009](../records/77/77ad64dc1d1451a42ed2e82d88ce9cb96255dd097a8ed1c77bbe7a9f1cc70289.json) · `dap:2022-2035:v1:appendix:6.1:retention:nsr-009`
+- [DAP Appendix 6.1 water-retention schedule · NSR-010](../records/94/941ed99baf2a00383b70278f54444c61b0dc8840d6212ce3747e2607d9b5f45e.json) · `dap:2022-2035:v1:appendix:6.1:retention:nsr-010`
+- [DAP Appendix 6.1 water-retention schedule · SSR-001](../records/ee/ee5f7af77329b917cc3df88ef5bd100ee5475b984fef8e8ece8b079745a9c720.json) · `dap:2022-2035:v1:appendix:6.1:retention:ssr-001`
+- [DAP Appendix 6.1 water-retention schedule · SSR-002](../records/2f/2f5f0a7df5f5e45da88ba380c0f8a1a384ab8fd0dec31cb4796bcec044ceacef.json) · `dap:2022-2035:v1:appendix:6.1:retention:ssr-002`
+- [DAP Appendix 6.1 water-retention schedule · SSR-003](../records/32/3258e77b4b8bf1bc631bc7c6afcdc486c8d588261a0770e13c0b4cd64e135c9a.json) · `dap:2022-2035:v1:appendix:6.1:retention:ssr-003`
+- [DAP Appendix 6.1 water-retention schedule · SSR-004](../records/0e/0e95dde27031c8c27527cf84e3f7cf95caa80786c8759c6de059352a54ea96c2.json) · `dap:2022-2035:v1:appendix:6.1:retention:ssr-004`
+- [DAP Appendix 6.1 water-retention schedule · SSR-005](../records/46/46fedf12bd33ac389703e8afaa259c0961346e87f5b0299533607eb5656775bc.json) · `dap:2022-2035:v1:appendix:6.1:retention:ssr-005`
+- [DAP Appendix 6.1 water-retention schedule · SSR-006](../records/dc/dc30d047c6e76195696ef13a7084593a89c84538da3a323de3310f88140ab8f7.json) · `dap:2022-2035:v1:appendix:6.1:retention:ssr-006`
+- [DAP Appendix 6.1 water-retention schedule · SSR-007](../records/da/da27def31d174b0ee643424d2b5996c3b47d79c6ffd6bea75edf661434854d2f.json) · `dap:2022-2035:v1:appendix:6.1:retention:ssr-007`
+- [DAP Appendix 6.1 water-retention schedule · SSR-008](../records/ef/ef6686deab53a15b60863ba4123ee2f9a92995bea36a6b846c51bf0943950520.json) · `dap:2022-2035:v1:appendix:6.1:retention:ssr-008`
+- [DAP Appendix 6.1 water-retention schedule · SSR-009](../records/26/26b60e6be6f330fbb388fd7e625e221bebb14c46d32e0b4e4bc87426baefcd82.json) · `dap:2022-2035:v1:appendix:6.1:retention:ssr-009`
+- [DAP Appendix 6.1 water-retention schedule · SSR-010](../records/24/247573348ba951bbb86c4592db7463f61a3efd152b72db0e2ae68a1161da8165.json) · `dap:2022-2035:v1:appendix:6.1:retention:ssr-010`
+- [DAP Appendix 6.1 water-retention schedule · SSR-011](../records/90/90adfd7c527dacfdfa022d08a0b5d161ce3cf2c54dc09d52b333372109de5b9e.json) · `dap:2022-2035:v1:appendix:6.1:retention:ssr-011`
+- [DAP Appendix 6.1 water-retention schedule · SSR-012](../records/11/115ab8c0b46c8a73aa96841461b2285f0bb50552cd2371b20c8bdc6158766db5.json) · `dap:2022-2035:v1:appendix:6.1:retention:ssr-012`
+- [DAP Appendix 6.1 water-retention schedule · SWSR-001](../records/94/9403fca192b85a0e28d5dd5d334e202c7c468ca02db352b4fe033c38b164b0f3.json) · `dap:2022-2035:v1:appendix:6.1:retention:swsr-001`
+- [DAP Appendix 6.1 water-retention schedule · SWSR-002](../records/da/daee1539ec2c88f785848c615804b837d639cfb32cc6af21d4f3c2b6ae7892da.json) · `dap:2022-2035:v1:appendix:6.1:retention:swsr-002`
+- [DAP Appendix 6.1 water-retention schedule · SWSR-003](../records/28/28ea40a2a8df3fb17404ddcfa260a960c901eeb1e57147888bed242bd28fc078.json) · `dap:2022-2035:v1:appendix:6.1:retention:swsr-003`
+- [DAP Appendix 6.1 water-retention schedule · SWSR-004](../records/ac/ac6262333a8e06882a23654cfd93add34c85aec58ac9ce844cf79036ad42a0e5.json) · `dap:2022-2035:v1:appendix:6.1:retention:swsr-004`
+- [DAP Appendix 6.1 water-retention schedule · SWSR-005](../records/1e/1efc10fd8f3d77f602bd91eb4f07bcf5d354c2a1ef92a4c9b5d3c35fe336b373.json) · `dap:2022-2035:v1:appendix:6.1:retention:swsr-005`
+- [DAP Appendix 6.1 water-retention schedule · SWSR-006](../records/84/84bf0a6bea6b1fb11e3b3f0d694308005e3dbe7edef77c00e4aabca01f04db67.json) · `dap:2022-2035:v1:appendix:6.1:retention:swsr-006`
+- [DAP Appendix 6.1 water-retention schedule · SWSR-007](../records/59/591b72c0a27e16a2abcd1cb4e2807bf45ed36b10da270e96567d9a034894a09b.json) · `dap:2022-2035:v1:appendix:6.1:retention:swsr-007`
+- [DAP Appendix 6.1 water-retention schedule · SWSR-008](../records/86/8649aeefd4376cb54ecb1a8229a417366270e9bdf67045c758e7a8ca0e3638bf.json) · `dap:2022-2035:v1:appendix:6.1:retention:swsr-008`
+- [DAP Appendix 6.1 water-retention schedule · Total](../records/5a/5a45e28a622594a04c60d9556641cd958ed324f15af1d1b7e80a18b3d32cbba4.json) · `dap:2022-2035:v1:appendix:6.1:retention:total`
+- [DAP Appendix 6.1 water-retention schedule · WSR-001](../records/df/df8f7b2173efef7e70b1a3fa20487b34ad4b24a65bcbaa68f279ab44a5b65dcf.json) · `dap:2022-2035:v1:appendix:6.1:retention:wsr-001`
+- [DAP Appendix 6.1 water-retention schedule · WSR-002](../records/f3/f315bff2a447e97326051f8d8072a81f5ff3b65abba972ae53c0f66435338ce0.json) · `dap:2022-2035:v1:appendix:6.1:retention:wsr-002`
+- [DAP Appendix 6.1 water-retention schedule · WSR-003](../records/b5/b5d2d668cd3330ff48eee8f83fcd4b9c0ca7b8208f01fcab37c2e4a3475dd503.json) · `dap:2022-2035:v1:appendix:6.1:retention:wsr-003`
+- [DAP Appendix 6.1 water-retention schedule · WSR-004](../records/fa/fa8d739f6a848e05d3e8000626e38be4ad89a7e5196ccde2e935c10aec9cc62f.json) · `dap:2022-2035:v1:appendix:6.1:retention:wsr-004`
+- [DAP Appendix 6.1 water-retention schedule · WSR-005](../records/79/794a73dd8574335fabe87819283be345d01bf66bc0b9ca2bc1d527be1fec0eb4.json) · `dap:2022-2035:v1:appendix:6.1:retention:wsr-005`
+- [DAP Appendix 6.1 water-retention schedule · WSR-006](../records/e7/e7d06131def704bdb2f1b111e747f6218ec19f2e587fcc9afcf9e713bcbf3d19.json) · `dap:2022-2035:v1:appendix:6.1:retention:wsr-006`
+- [DAP Appendix 6.1 water-retention schedule · WSR-007](../records/57/5710f7082b9b862122a9d21489a65ee8857d58e571536f6f25ddcd539d55911e.json) · `dap:2022-2035:v1:appendix:6.1:retention:wsr-007`
+- [DAP Appendix 6.1 water-retention schedule · WSR-008](../records/06/060b1feaada372531c33308c5252e387fa2c76479889d8e619f2fdac089695e3.json) · `dap:2022-2035:v1:appendix:6.1:retention:wsr-008`
+- [DAP Appendix 6.1 water-retention schedule · WSR-009](../records/c4/c41f59793e13c61b7ae61c5cfa68264a98921b4ea8d0747642dccf8f8bab46f8.json) · `dap:2022-2035:v1:appendix:6.1:retention:wsr-009`
+- [DAP infrastructure project 1 · অগ্রাধিকার ভিত্তিক প্রাথমিক ও উচ্চ মাধ্যমিক বিদ্যালয় নির্মাণ](../records/f9/f9102f989b39fdb1198303419b9f851847a8b1662606be963aab395929249287.json) · `dap:2022-2035:v1:pdf:0411:region:011:project:1`
+- [DAP infrastructure project 10 · নিম্নবিত্তের জন্য সাশ্রয়ী আবাসন](../records/6a/6ac1c0ed808c4b19da4d7461692e96a9273d4e6ee5c85696ea3d7d881518195d.json) · `dap:2022-2035:v1:pdf:0411:region:011:project:10`
+- [DAP infrastructure project 11 · বনায়ন](../records/bc/bc1ef712fe114d4e6b235aeae5d114178d19f67cc454c20dc4b05227e1ee450a.json) · `dap:2022-2035:v1:pdf:0411:region:011:project:11`
+- [DAP infrastructure project 12 · সাইকেল লেন](../records/51/519f23b51391ed45c677f630c7999453f34a7f9c52d980219b476c6e2f2d7d0c.json) · `dap:2022-2035:v1:pdf:0411:region:011:project:12`
+- [DAP infrastructure project 13 · হাঁটার পথ তৈরি](../records/6e/6e27ab9f239df1834a8888107b4d22149d374a4dc3ed46fb9f81f1d5f266445b.json) · `dap:2022-2035:v1:pdf:0411:region:011:project:13`
+- [DAP infrastructure project 14 · ঐতিহ্যবাহী স্থাপনা (Heritage Site)](../records/6f/6fd552fe065e77e6e1b4d802ed52dad0f377a6288cb763b9a377c02e4f73ac01.json) · `dap:2022-2035:v1:pdf:0411:region:011:project:14`

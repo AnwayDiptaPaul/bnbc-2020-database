@@ -1,0 +1,36 @@
+- [1.9 · Design and Construction Review](../records/8c/8ca1c104007a9afc26bc1bd7ba6eb008eb09896d910552e00e4299d67652f113.json) · PDF 41
+- [1.9.1 · Design Document](../records/3f/3fd7088c51d78e9f7c421645374cc75442f15ad8906532dabfebdfbb6f2426b9.json) · PDF 41
+- [1.9.2 · Design Report](../records/e5/e511277fc778a882d8944afe8b5ff271a0b09703238a684ec29841b4437c0a64.json) · PDF 41
+- [1.9.3 · Structural Drawings and Material Specifications](../records/5d/5d56ee0ca97fd55828fa9a9a7a8a94dbffd229627a92aa74c2afe69b207002a4.json) · PDF 42
+- [1.9.4 · Design Review](../records/67/67d18509efe30231ac1612562f4cb0d029a39076844acee12552053f00febfb8.json) · PDF 44
+- [1.9.5 · Construction Observation](../records/7f/7f0968487a8ed5808eb0eb3faa94203692cae9ef5441d173fce6cfa22d210c73.json) · PDF 44
+- [2.1 · Introduction](../records/fa/fa9bad627d7557b2faaf858165d68f566dc6acf382b12e35eef0c2f74825e11e.json) · PDF 45
+- [2.1.1 · Scope](../records/84/84043ba3739ca8d0201af14c41c49c83b844912b3b9ef3c9eac6c4150135a703.json) · PDF 45
+- [2.1.2 · Limitations](../records/0d/0d77e38b9cef1941ff668b3f914eb6c96faac1a3f349903b3545924657639d2b.json) · PDF 45
+- [2.1.3 · Terminology](../records/d3/d3ecdfb09cd943360e65d576d81e6b29c801343e745a23609455ba157ceced6a.json) · PDF 45
+- [2.1.4 · Symbols and Notation](../records/d4/d4e5dc740b6141629597609fd7c417419ef27f0438b27396bfd6e867f8ae3538.json) · PDF 55
+- [2.2 · Dead Loads](../records/11/11d67f2800abb906fdfde5c8998893dd700fa5db3edc7d71200c8035d8792478.json) · PDF 62
+- [2.2.1 · General](../records/3e/3e6c5f53fdb74716eb57cf009333e917ed61d1d1c4283c805af986bfb9c320ac.json) · PDF 62
+- [2.2.2 · Definition](../records/21/21ca71691349e4df8d9e7b6bc5e439d540847ff4d982914933470add655ddc81.json) · PDF 62
+- [2.2.3 · Assessment of Dead Load](../records/25/250fe0a84b69981a41b9fc35d12cc930ba1cd31e0af78688ba38e2b729b9b5e2.json) · PDF 62
+- [2.2.4 · Weight of Materials and Constructions](../records/00/00f26ebef5e897f7adb5ce73e5ffd30d75a244425459ac5dfad2c4ff09b0e2e6.json) · PDF 62
+- [2.2.5 · Weight of Permanent Partitions](../records/c2/c26cf8be38b9004751d4fdd40a1fc873cdd0006f443db61addaa9bceeeb27c9e.json) · PDF 65
+- [2.2.6 · Weight of Fixed Service Equipment](../records/65/6532fd6608892fb9de5ee57a00564fe17b4fc3c9e5171e712f58c0763a454795.json) · PDF 65
+- [2.2.7 · Additional Loads](../records/78/780893c56c31c3e7e0645d1f75a7e95c31d8c9d694fc26682a36003773f697e6.json) · PDF 65
+- [2.3 · Live Loads](../records/7b/7b1c3d8a8dd445d192e53c20b06f521a4496345b3b5a96dd9ea8f74b3743d6e7.json) · PDF 65
+- [2.3.1 · General](../records/55/55ba79784c676f77672919978c7c24c5eabfe158127d2a06c7531b3f9d2fbf69.json) · PDF 65
+- [2.3.2 · Definition](../records/12/127f657fe55b4b9860b528bcbc2800f6792602cc24ff965e06cf5a80de864873.json) · PDF 65
+- [2.3.3 · Minimum Floor Live Loads](../records/f9/f9cc7a9543f0e93734dbd3e9640778d98aa36a0336896608007cb22e54b99663.json) · PDF 66
+- [2.3.4 · Uniformly Distributed Loads](../records/ff/ffeb1cc23efac04069768ef4ba10db514c5167a5b39e1536f1c73033996e3c95.json) · PDF 66
+- [2.3.5 · Concentrated Loads](../records/21/21f9bab0f651d9443a451b1d4d6c803ade382d54b02e61cce26e2756c9774b1a.json) · PDF 66
+- [2.3.6 · Provision for Partition Walls](../records/6f/6f803ef99e64214436914ebece229384fa8b32a87d6b17e1e94282129fc61b21.json) · PDF 71
+- [2.3.7 · More than One Occupancy](../records/45/45702eb6f777573f471e652772c4715bba0cfc8606039413338ef865d515676b.json) · PDF 72
+- [2.3.8 · Minimum Roof Live Loads](../records/17/177385faccf54c1ffdbbc87b2b426edf4c7f8da1b0f4372f84662fa875113536.json) · PDF 72
+- [2.3.9 · Loads not Specified](../records/e3/e322b2ecff251b6a7e765a2cbfb577d256693d346759bd7c4a4848601991a917.json) · PDF 72
+- [2.3.10 · Partial Loading and Other Loading Arrangements](../records/29/29945907e4c31460633b9921d839874a9d57b13af4c408edaa29b63a593d52c8.json) · PDF 73
+- [2.3.11 · Other Live Loads](../records/06/06c791404ef597f38954c42c09208176f4995e27195792e3fb3ee296e31c8c69.json) · PDF 73
+- [2.3.12 · Impact and Dynamic Loads](../records/52/52af55cfa884ff5467165190eedd8143988cd295a0e6640e0484686d4ff08514.json) · PDF 73
+- [2.3.13 · Reduction of Live Loads](../records/22/22d3fd1445b4ffe51da055b86392e63e452f540ad76712fca7ad1a7bf4c6d79a.json) · PDF 75
+- [2.3.13.1 · General](../records/56/56a97cd9c6ff22a39454ebfdcee60fc103b6fecb9d272c9a9bc3b19e356f781c.json) · PDF 75
+- [2.3.13.2 · Heavy live loads](../records/80/808b30d77b8ca6a7ee46e1cebccf373699d5239de33148ea4c9f61ae688c6a68.json) · PDF 76
+- [2.3.13.3 · Passenger car garages](../records/87/872fda0715386bf7e63c9f3c85f2dd8b3defa607396e94133a83dccf8ba3b9f4.json) · PDF 76

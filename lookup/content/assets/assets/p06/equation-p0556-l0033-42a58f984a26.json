@@ -1,0 +1,173 @@
+{
+  "bbox": [
+    204.96081,
+    625.43338,
+    450.05382,
+    635.99338
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 33,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.7.25:at:pdf-0556-line-0033",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.7.25",
+  "official_reference_id": "bnbc:2020:p06:equation:6.7.25",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 556,
+  "raw_line_sha256": "39ce2f218d1f60a4315f5dee5c7ddf7684ed8beb0382ec4fb39e38bd4d2ad975",
+  "raw_page": "raw/part-06/page-0556.json",
+  "raw_page_sha256": "1f3ea22d95c87674de49e6d6506c01a4acba76c6082c5a1ba47b828354e55d85",
+  "raw_text": "a (6.7.25)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        173.99825,
+        525.95338,
+        486.10196,
+        536.51338
+      ],
+      "line": 25,
+      "text": "material so that they work together as a homogeneous material"
+    },
+    {
+      "bbox": [
+        173.99825,
+        539.03338,
+        339.60152,
+        549.59338
+      ],
+      "line": 26,
+      "text": "within the range of working stresses."
+    },
+    {
+      "bbox": [
+        126.1174,
+        558.11338,
+        387.72251,
+        568.67338
+      ],
+      "line": 27,
+      "text": "7.6.2 Design of Members Subjected to Axial Compression"
+    },
+    {
+      "bbox": [
+        125.99763,
+        576.95338,
+        486.00289,
+        587.51338
+      ],
+      "line": 28,
+      "text": "Stresses due to compressive forces applied at the centroid of load bearing wall,"
+    },
+    {
+      "bbox": [
+        125.99779,
+        590.03338,
+        486.10695,
+        600.59338
+      ],
+      "line": 29,
+      "text": "column and pilaster may be computed assuming uniform distribution over the"
+    },
+    {
+      "bbox": [
+        125.99779,
+        602.99338,
+        405.26058,
+        613.55338
+      ],
+      "line": 30,
+      "text": "effective area. Stress shall be calculated from Eq. 6.7.25 below:"
+    },
+    {
+      "bbox": [
+        226.08061,
+        614.53542,
+        230.343,
+        623.07641
+      ],
+      "line": 31,
+      "text": "p"
+    },
+    {
+      "bbox": [
+        201.71998,
+        619.67464,
+        218.01666,
+        629.92363
+      ],
+      "line": 32,
+      "text": "f "
+    },
+    {
+      "bbox": [
+        204.96081,
+        625.43338,
+        450.05382,
+        635.99338
+      ],
+      "line": 33,
+      "text": "a (6.7.25)"
+    },
+    {
+      "bbox": [
+        223.68018,
+        629.17542,
+        228.88881,
+        637.71642
+      ],
+      "line": 34,
+      "text": "A"
+    },
+    {
+      "bbox": [
+        229.0799,
+        633.70737,
+        231.72909,
+        639.68537
+      ],
+      "line": 35,
+      "text": "e"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0556-l0033-42a58f984a26.png",
+    "pdf_page": 556,
+    "pixel_bbox": [
+      367,
+      1804,
+      1506,
+      1932
+    ],
+    "pixels": [
+      1139,
+      128
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "0f387713ea01c0f8d951cf9dfca2bf30d1198c9fa0ae81a2e3485b13ee8a6e1e",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    601.43338,
+    501.84,
+    643.68537
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.6.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

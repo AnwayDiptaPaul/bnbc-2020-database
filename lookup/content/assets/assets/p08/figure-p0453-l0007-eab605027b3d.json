@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    131.1599,
+    585.1015,
+    480.90938,
+    595.0615
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 2,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 7,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p08:figure:8.D.2:at:pdf-0453-line-0007-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "8.D.2",
+  "official_reference_id": "bnbc:2020:p08:figure:8.D.2",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 8,
+  "pdf_page": 453,
+  "raw_line_sha256": "967565472f43c9cee28cbf8b433c37885cada9d20936fd564e2d28ed9bdbf7c5",
+  "raw_page": "raw/part-08/page-0453.json",
+  "raw_page_sha256": "afc3779d8a8f7df0ba997fbd6cca457538fa4d5cade725cd814272669482cd5a",
+  "raw_text": "Figure 8.D.2 Recommended Criteria for Sound Insulation between Dwelling Units",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p08/figure-p0453-l0007-eab605027b3d.png",
+    "pdf_page": 453,
+    "pixel_bbox": [
+      393,
+      1184,
+      1443,
+      1786
+    ],
+    "pixels": [
+      1050,
+      602
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "9b89e4a15afa5f0f70e28ba0f4db4c992cc8414c951751d181196e14b778b986",
+    "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p08",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "source_region_bbox": [
+    131.1599,
+    394.8,
+    480.90938,
+    595.0615
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p08:appendix:D:unit:D"
+  ],
+  "text_offset": 0
+}

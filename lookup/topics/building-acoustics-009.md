@@ -1,0 +1,42 @@
+# building-acoustics
+
+- [Noise generated from within a building shall not be transmitted to](../records/86/865bb9aec741d89c0ab2f0821d2f02393d9cfc431330fe5f5fbf75c51b31b296.json) · `bnbc:2020:p08:chapter:3:clause:3.5.4.2`
+- [Noise Reduction at Source: In order to suppress the noise at the source](../records/c0/c016d370dba2a9b46cc085d0a3433010dd9dafedbe0673f9b6fa086c6c981f39.json) · `bnbc:2020:p08:chapter:3:clause:3.14.4.2`
+- [Noise Reduction by Enclosures and Barriers: When the plant is large in which](../records/38/3856fc57e8d1fa08c1a8d23ac1cc743b050b80d16caf81c75e08aab9afdcc0ed.json) · `bnbc:2020:p08:chapter:3:clause:3.14.4.4`
+- [Noise Reduction by Layout and Location: Considerable noise reduction may be](../records/fd/fd5d2cf0264aff97965df597d59cfe7cc57783c91b6eb81d8d553aff5df7a36d.json) · `bnbc:2020:p08:chapter:3:clause:3.14.4.1`
+- [Noise Reduction in the Sensitive Area: In health care buildings, many](../records/c2/c26d5563ac600abb59bd3ce1b4a5668e704d6e8e3f0119a49203da62c4e210cd.json) · `bnbc:2020:p08:chapter:3:clause:3.11.2.3`
+- [Noise Reduction in the Sensitive Areas](../records/7d/7d523749491fefe9a16d23c5c720bcc7017142622fd75eeb76106993ef60244e.json) · `bnbc:2020:p08:chapter:3:clause:3.13.3.3`
+- [Noise Reduction within Rooms](../records/92/9218f945e5cf0704ea0e8a90e24476d41e59adcb09a581d5d9d414978dbb0d48.json) · `bnbc:2020:p08:chapter:3:clause:3.12.3.3`
+- [Noise Reduction within Rooms: Lecture halls of educational institutions (with a](../records/f4/f456927804c7cd2bbd2bc3f79ed1d82bf8cf1b2fb317c24e9bcf9280387cfaac.json) · `bnbc:2020:p08:chapter:3:clause:3.10.2.4`
+- [numbered asset context · bnbc:2020:p08:figure:8.3.1](../records/0d/0d7851b22ae95cb5ff3840a37788927e7d68f104850c451051eb9b620d1a367f.json) · `grids:bnbc:2020:p08:figure:8.3.1`
+- [numbered asset context · bnbc:2020:p08:table:8.3.7](../records/96/9632a0c0e291ddfe689805dd0fdfc3565a6a01b7a1382c78df1602bfe9e30212.json) · `grids:bnbc:2020:p08:table:8.3.7`
+- [Objectives and Design Criteria](../records/c5/c55c2b8637d73b24bf52bf6814c01e202767f11b12a58e942b071de21846ac03.json) · `bnbc:2020:p08:chapter:3:clause:3.8.1`
+- [Occupancy A: Residential Buildings](../records/7a/7af20f18425e4180a88860e1d3dc24f29a0fff8d4644721f0714e2fb68d042db.json) · `bnbc:2020:p08:chapter:3:clause:3.9`
+- [Occupancy B: Educational and Occupancy C: Institutional Buildings](../records/5f/5f7ee0e35ee9e3a9f233ed353b5846295a8f293d5e76e2d5f7ae3d1b7eac4a6f.json) · `bnbc:2020:p08:chapter:3:clause:3.10`
+- [Occupancy D: Health Care Buildings](../records/49/49593caffd4ada14c657e998e74ef91d339abb331ae31e658250ffba78061ba0.json) · `bnbc:2020:p08:chapter:3:clause:3.11`
+- [Occupancy E: Business and Occupancy F: Mercantile Buildings](../records/12/12d7c35ae7f5fd999037df39ba755c6027348074ddbaa848af3093cc86d5bba6.json) · `bnbc:2020:p08:chapter:3:clause:3.13`
+- [Occupancy G: Industrial Buildings](../records/95/954f9e513383aefc1032485c34b55d664bd785e09ecbf19109d68de8359f3750.json) · `bnbc:2020:p08:chapter:3:clause:3.14`
+- [Occupancy I: Assembly](../records/2a/2a8685db1d02aedfca792439fc8b008f09b2c220cdcc59c49bfe43adb63d35f8.json) · `bnbc:2020:p08:chapter:3:clause:3.12`
+- [Occupational Noise Exposure](../records/5e/5e981f432a52541c5936b7355864976c0a1c8080ead6a0d54879a36c24e771df.json) · `bnbc:2020:p08:chapter:3:clause:3.5.8`
+- [Outdoor Noise: Measures shall be taken in planning and design to control noise](../records/e5/e53a309c9a282b2d5161b6fc4dc4389c4d6408580f2b9dca1b28b99b786e4f9b.json) · `bnbc:2020:p08:chapter:3:clause:3.10.1.1`
+- [Outdoor Noise: Sources of outdoor noise specified in Sec 3.4 shall be taken into](../records/60/600b1620bd4145b9132833b3f68393a55aa8535f3256b2b8760883e8b6876873.json) · `bnbc:2020:p08:chapter:3:clause:3.11.1.1`
+- [Outdoor Noise: The following sources of noise shall be taken into account in](../records/09/098672f9be1658209544188bcb4352d8ef743c5f905b98755f321ef5f0efd427.json) · `bnbc:2020:p08:chapter:3:clause:3.12.2.1`
+- [Outdoor Noise: The following sources of outdoor noise and those specified in](../records/bd/bda6e995871edaa4cd85b9f6afdcead66698a37ed198cb11dd0a627536a3633b.json) · `bnbc:2020:p08:chapter:3:clause:3.13.2.1`
+- [Passenger terminals and other public places equipped with public address](../records/69/6941485fd187a97175424613a9a3e41e0efe5f7c54aa7702843fcf3152567ad7.json) · `bnbc:2020:p08:chapter:3:clause:3.15.2.2`
+- [Planning and Design for Indoor Noise Control](../records/93/9327e9928d3a838a2043440cc9d7053810496a5d68a31c538936cc7db087717c.json) · `bnbc:2020:p08:chapter:3:clause:3.5.4`
+- [Planning and Design For Noise Control](../records/61/6134612d32b12d3290a54a3b696065fe089673898b646055d00ddb13c991beed.json) · `bnbc:2020:p08:chapter:3:clause:3.5`
+- [Planning and Design for Outdoor Noise Control](../records/97/9726c43e45e5c0c4007d74492c2ad320929a56af493a09aee096e458690e3685.json) · `bnbc:2020:p08:chapter:3:clause:3.5.3`
+- [Planning and design of buildings shall consider all sources of noise mentioned in](../records/f3/f39b1c93a3c5647d3a98e68f098d4a0f9b6aec969c8ed14827b8f60d1c606f82.json) · `bnbc:2020:p08:chapter:3:clause:3.5.3.3`
+- [Planning and Design Requirements](../records/18/182c8292c9cc6e0697462e9413d71dd806a12f6cdea04d9f1cb44f71c2964534.json) · `bnbc:2020:p08:chapter:3:clause:3.10.2`
+- [Planning and Design Requirements](../records/2a/2accc8b918f03ea0c1ddfebe38a8ab5cc25facce575d26c26328088ce1e29d82.json) · `bnbc:2020:p08:chapter:3:clause:3.11.2`
+- [Planning and Design Requirements](../records/c1/c184edba0c7a43ed7ffc7d5a7eb3757864ce2c5cee2f18bcb7d3edbab91a88e4.json) · `bnbc:2020:p08:chapter:3:clause:3.12.3`
+- [Planning and Design Requirements](../records/70/706b13ca3506e614633430ee585e73dc195666ed6313cdccbd65b0dec15ef8ce.json) · `bnbc:2020:p08:chapter:3:clause:3.13.3`
+- [Planning to control outdoor noise is an integral part of country and town](../records/43/43dc8478f7658f8d38de6d175d6e4442a4b45336036e703110e050e9fd4fe602.json) · `bnbc:2020:p08:chapter:3:clause:3.5.3.1`
+- [Post-construction and post-occupancy assessments shall be conducted and](../records/4d/4d8434e60be96a43e66ad3fbb593d3bc97ca86f332cb79bbfba6db27d97de1f2.json) · `bnbc:2020:p08:chapter:3:clause:3.4.4.12`
+- [Preceding provisions shall be applicable for modifications of a space to](../records/5b/5b064a94059ef18acb85cb09cd8bd81a85d33d538c7a0a7cf11a746c48a0bd90.json) · `bnbc:2020:p08:chapter:3:clause:3.4.4.13`
+- [Principle of Speech Privacy between Enclosed Spaces](../records/15/15cce3452f09bb13939261408a013076e54f83f58de9ab943585eb42ff269784.json) · `bnbc:2020:p08:chapter:3:clause:3.7.1`
+- [Protection against the effects of noise exposure shall be provided when the](../records/14/14509b0640924619fc0f81b0a6ed214c2bd40c5c5a9d12623d98c949aa02d2b7.json) · `bnbc:2020:p08:chapter:3:clause:3.5.8.1`
+- [Public Address System](../records/a9/a9a197f3b418df4b1f289af05ee48c4719ea214c6df2f184ad2ad9ca1841b1ae.json) · `bnbc:2020:p08:chapter:3:clause:3.15.2`
+- [Purpose](../records/60/602d3e0fffa0f733e30f3d2e9170459a0211620d2ee9892c68608de214d0fffd.json) · `bnbc:2020:p08:chapter:3:clause:3.1`
+- [Recommended STC for partitions for specific occupancies are shown in Table](../records/d5/d50d1597a5c59d9236254bde9f6333f0f5c51c709438ac43561a7541541f6e24.json) · `bnbc:2020:p08:chapter:3:clause:3.5.5.3`
+- [Recording and radio studios](../records/f2/f27fc0ef72273bbf0f6b55eee4b1842146b49b3e4aa09239753651c4eb451723.json) · `bnbc:2020:p08:chapter:3:clause:3.15.1.1`

@@ -1,0 +1,2217 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3613\n(d) Design Assumptions: The following are the design assumptions for\ncalculation of nominal strength.\n(i) Nominal strength of singly reinforced masonry wall cross-\nsections subject to combined flexure and axial load shall be\nbased on applicable conditions of equilibrium and compatibility\nof strains.\n(ii) Strain in reinforcement and masonry walls shall be assumed\ndirectly proportional to the distance from the neutral axis.\n(iii) Maximum usable strain at extreme masonry compression fibre\nshall be assumed equal to 0.003.\n(iv) Stress in reinforcement below specified yield strength (cid:6)(cid:8) shall\nbe taken as (cid:3)(cid:4) times steel strain. For strains greater than that\ncorresponding to (cid:6)(cid:8) stress in reinforcement shall be considered\nindependent of strain and equal to(cid:6)(cid:8).\n(v) Tensile strength of masonry walls shall be neglected in flexural\ncalculations of strength, except for deflection calculation.\n(vi) Relationship between masonry compressive stress and masonry\nstrain may be assumed to be rectangular as defined by the\nfollowing:\n\nr\nMasonry stress of 0.85(cid:6)f shall be assumed uniformly\ndistributed over an equivalent compression zone bounded by\nedges of the cross-section and a straight line located parallel to\nthe neutral axis at a distance a = 0.85c from the fibre of\nmaximum compressive strain.\n\nDistancec from fibre of maximum strain to the neutral axis shall\nbe measured in a direction perpendicular to that axis.\n7.7.1.3 Deflection calculation\nThe mid-height deflection, ∆(cid:4) under service lateral and vertical loads (without\nload factors) shall be limited to:\n∆(cid:4)= 0.007ℎ (6.7.39)\nThe mid-height deflection shall be computed by:\nWhen, p(cid:4)!(cid:7) ≤p(cid:2)(cid:7)\në\n(cid:29)¹&Z\n∆(cid:4)= (6.7.40)\nîÍ\"×ÀÁ\nWhen, p(cid:2)(cid:7) «p(cid:4)!(cid:7) «ph\n(cid:29)¹±ºZ ë (¹&ìºØ¹±º)Z ë\n∆(cid:4)= +5 (6.7.41)\nîÍ\"×ÀÁ îÍ\"×À±º\nBNBC 2020 Part VI Chapter 7",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.67011,
+        71.8923,
+        486.01137,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.67011,
+            71.8923,
+            486.01137,
+            83.8923
+          ],
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213613"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3613"
+    },
+    {
+      "bbox": [
+        150.00021,
+        105.47328,
+        486.17043,
+        116.03328
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            150.00021,
+            105.47328,
+            486.17043,
+            116.03328
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(d)DesignAssumptions:Thefollowingarethedesignassumptionsfor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "(d) Design Assumptions: The following are the design assumptions for"
+    },
+    {
+      "bbox": [
+        174.00053,
+        117.47328,
+        315.72557,
+        128.03358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            174.00053,
+            117.47328,
+            315.72557,
+            128.03358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "calculationofnominalstrength."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "calculation of nominal strength."
+    },
+    {
+      "bbox": [
+        174.00021,
+        135.47358,
+        486.14837,
+        146.03358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            174.00021,
+            135.47358,
+            486.14837,
+            146.03358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(i)Nominalstrengthofsinglyreinforcedmasonrywallcross-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "(i) Nominal strength of singly reinforced masonry wall cross-"
+    },
+    {
+      "bbox": [
+        198.00053,
+        147.47358,
+        485.99079,
+        158.03358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00053,
+            147.47358,
+            485.99079,
+            158.03358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "sectionssubjecttocombinedflexureandaxialloadshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "sections subject to combined flexure and axial load shall be"
+    },
+    {
+      "bbox": [
+        198.00053,
+        159.47358,
+        486.15794,
+        170.03358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00053,
+            159.47358,
+            486.15794,
+            170.03358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "basedonapplicableconditionsofequilibriumandcompatibility"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "based on applicable conditions of equilibrium and compatibility"
+    },
+    {
+      "bbox": [
+        198.00053,
+        171.47358,
+        242.16296,
+        182.03358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00053,
+            171.47358,
+            242.16296,
+            182.03358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "ofstrains."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "of strains."
+    },
+    {
+      "bbox": [
+        174.00021,
+        189.47358,
+        486.0981,
+        200.03358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            174.00021,
+            189.47358,
+            486.0981,
+            200.03358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(ii)Straininreinforcementandmasonrywallsshallbeassumed"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 54,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "(ii) Strain in reinforcement and masonry walls shall be assumed"
+    },
+    {
+      "bbox": [
+        198.00053,
+        201.47358,
+        458.52563,
+        212.03358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00053,
+            201.47358,
+            458.52563,
+            212.03358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "directlyproportionaltothedistancefromtheneutralaxis."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 52,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "directly proportional to the distance from the neutral axis."
+    },
+    {
+      "bbox": [
+        174.00021,
+        219.47358,
+        486.10958,
+        230.03358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            174.00021,
+            219.47358,
+            486.10958,
+            230.03358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(iii)Maximumusablestrainatextrememasonrycompressionfibre"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "(iii) Maximum usable strain at extreme masonry compression fibre"
+    },
+    {
+      "bbox": [
+        197.99953,
+        231.47358,
+        342.60224,
+        242.03358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99953,
+            231.47358,
+            342.60224,
+            242.03358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "shallbeassumedequalto0.003."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "shall be assumed equal to 0.003."
+    },
+    {
+      "bbox": [
+        173.99921,
+        249.46772,
+        485.97649,
+        260.50772
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99921,
+            249.47358,
+            448.98124,
+            260.03358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(iv)Stressinreinforcementbelowspecifiedyieldstrength"
+        },
+        {
+          "bbox": [
+            452.7598,
+            249.46772,
+            458.82026,
+            260.50772
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            456.72026,
+            251.78372,
+            461.79991,
+            259.82372
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)"
+        },
+        {
+          "bbox": [
+            464.75996,
+            249.47348,
+            485.97649,
+            260.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "shall"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 57,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "(iv) Stress in reinforcement below specified yield strength (cid:6)(cid:8) shall"
+    },
+    {
+      "bbox": [
+        197.99777,
+        261.46772,
+        486.08591,
+        272.50772
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99777,
+            261.47348,
+            251.01138,
+            272.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "betakenas"
+        },
+        {
+          "bbox": [
+            254.52002,
+            261.46772,
+            261.40691,
+            272.50772
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": "(cid:3)(cid:3)(cid:3)(cid:3)(cid:3)(cid:3)(cid:3)"
+        },
+        {
+          "bbox": [
+            260.76014,
+            263.78372,
+            264.6441,
+            271.82372
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)"
+        },
+        {
+          "bbox": [
+            268.91821,
+            261.47348,
+            486.08591,
+            272.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "timessteelstrain.Forstrainsgreaterthanthat"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 51,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "be taken as (cid:3)(cid:4) times steel strain. For strains greater than that"
+    },
+    {
+      "bbox": [
+        197.99961,
+        273.46772,
+        486.09506,
+        284.50772
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99961,
+            273.47348,
+            275.59696,
+            284.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "correspondingto"
+        },
+        {
+          "bbox": [
+            278.28023,
+            273.46772,
+            284.34069,
+            284.50772
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            282.24069,
+            275.78372,
+            287.32034,
+            283.82372
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)"
+        },
+        {
+          "bbox": [
+            290.63871,
+            273.47348,
+            486.09506,
+            284.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "stressinreinforcementshallbeconsidered"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 53,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "corresponding to (cid:6)(cid:8) stress in reinforcement shall be considered"
+    },
+    {
+      "bbox": [
+        198.00005,
+        285.46772,
+        364.17985,
+        296.50772
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00005,
+            285.47348,
+            352.28024,
+            296.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "independentofstrainandequalto"
+        },
+        {
+          "bbox": [
+            352.20046,
+            285.46772,
+            358.26092,
+            296.50772
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            356.16092,
+            287.78372,
+            361.24057,
+            295.82372
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)"
+        },
+        {
+          "bbox": [
+            361.92095,
+            285.46772,
+            364.17985,
+            296.50772
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": "."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 29,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "independent of strain and equal to(cid:6)(cid:8)."
+    },
+    {
+      "bbox": [
+        173.99869,
+        303.47348,
+        485.98012,
+        314.03348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99869,
+            303.47348,
+            485.98012,
+            314.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(v)Tensilestrengthofmasonrywallsshallbeneglectedinflexural"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "(v) Tensile strength of masonry walls shall be neglected in flexural"
+    },
+    {
+      "bbox": [
+        197.99806,
+        315.47348,
+        452.40565,
+        326.03348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99806,
+            315.47348,
+            452.40565,
+            326.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "calculationsofstrength,exceptfordeflectioncalculation."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 54,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "calculations of strength, except for deflection calculation."
+    },
+    {
+      "bbox": [
+        173.99774,
+        333.47348,
+        486.15391,
+        344.03348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99774,
+            333.47348,
+            486.15391,
+            344.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(vi)Relationshipbetweenmasonrycompressivestressandmasonry"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "(vi) Relationship between masonry compressive stress and masonry"
+    },
+    {
+      "bbox": [
+        197.99806,
+        345.47348,
+        486.10712,
+        356.03348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99806,
+            345.47348,
+            486.10712,
+            356.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "strainmaybeassumedtoberectangularasdefinedbythe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 47,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "strain may be assumed to be rectangular as defined by the"
+    },
+    {
+      "bbox": [
+        197.99806,
+        357.47348,
+        243.02005,
+        368.03348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99806,
+            357.47348,
+            243.02005,
+            368.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "following:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "following:"
+    },
+    {
+      "bbox": [
+        179.99832,
+        366.4706,
+        184.84669,
+        377.0306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.99832,
+            366.4706,
+            184.84669,
+            377.0306
+          ],
+          "font": "HLMZKI+Symbol",
+          "size": 10.56,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "HLMZKI+Symbol",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": ""
+    },
+    {
+      "bbox": [
+        330.60063,
+        370.58372,
+        333.45743,
+        378.62372
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            330.60063,
+            370.58372,
+            333.45743,
+            378.62372
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "r"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "r"
+    },
+    {
+      "bbox": [
+        197.99806,
+        374.62772,
+        486.15142,
+        385.66772
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99806,
+            374.63348,
+            323.84027,
+            385.19348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Masonrystressof0.85"
+        },
+        {
+          "bbox": [
+            323.75965,
+            374.62772,
+            329.82012,
+            385.66772
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            327.72012,
+            376.94372,
+            335.22323,
+            384.98372
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            338.16024,
+            374.63348,
+            486.15142,
+            385.19348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "shallbeassumeduniformly"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 42,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "Masonry stress of 0.85(cid:6)f shall be assumed uniformly"
+    },
+    {
+      "bbox": [
+        197.99905,
+        385.67348,
+        486.1573,
+        396.23348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99905,
+            385.67348,
+            486.1573,
+            396.23348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "distributedoveranequivalentcompressionzoneboundedby"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "distributed over an equivalent compression zone bounded by"
+    },
+    {
+      "bbox": [
+        197.99871,
+        396.59348,
+        485.96184,
+        407.15348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99871,
+            396.59348,
+            485.96184,
+            407.15348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "edgesofthecross-sectionandastraightlinelocatedparallelto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "edges of the cross-section and a straight line located parallel to"
+    },
+    {
+      "bbox": [
+        197.99871,
+        407.63348,
+        486.07199,
+        418.19348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99871,
+            407.63348,
+            342.58597,
+            418.19348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "theneutralaxisatadistance"
+        },
+        {
+          "bbox": [
+            344.67911,
+            407.63348,
+            353.42659,
+            418.19341
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.55993,
+          "text": "a"
+        },
+        {
+          "bbox": [
+            359.03767,
+            407.63348,
+            392.2378,
+            418.19348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=0.85"
+        },
+        {
+          "bbox": [
+            388.71901,
+            407.63348,
+            396.97112,
+            418.19341
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.55993,
+          "text": "c"
+        },
+        {
+          "bbox": [
+            402.59757,
+            407.63348,
+            486.07199,
+            418.19348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "fromthefibreof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 44,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "the neutral axis at a distance a = 0.85c from the fibre of"
+    },
+    {
+      "bbox": [
+        197.99755,
+        418.67348,
+        332.88069,
+        429.23348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99755,
+            418.67348,
+            332.88069,
+            429.23348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "maximumcompressivestrain."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "maximum compressive strain."
+    },
+    {
+      "bbox": [
+        179.99781,
+        427.4306,
+        184.84618,
+        437.9906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.99781,
+            427.4306,
+            184.84618,
+            437.9906
+          ],
+          "font": "HLMZKI+Symbol",
+          "size": 10.56,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "HLMZKI+Symbol",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": ""
+    },
+    {
+      "bbox": [
+        197.99755,
+        435.59338,
+        486.10119,
+        446.15348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99755,
+            435.59348,
+            236.74258,
+            446.15348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Distance"
+        },
+        {
+          "bbox": [
+            235.59911,
+            435.59338,
+            243.85122,
+            446.15331
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.55993,
+          "text": "c"
+        },
+        {
+          "bbox": [
+            246.11766,
+            435.59338,
+            486.10119,
+            446.15338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "fromfibreofmaximumstraintotheneutralaxisshall"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 53,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "Distancec from fibre of maximum strain to the neutral axis shall"
+    },
+    {
+      "bbox": [
+        198.00016,
+        446.63338,
+        437.28517,
+        457.19338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00016,
+            446.63338,
+            437.28517,
+            457.19338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "bemeasuredinadirectionperpendiculartothataxis."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 46,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "be measured in a direction perpendicular to that axis."
+    },
+    {
+      "bbox": [
+        125.99922,
+        463.67338,
+        266.28328,
+        474.23338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99922,
+            463.67338,
+            266.28328,
+            474.23338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "7.7.1.3Deflectioncalculation"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "7.7.1.3 Deflection calculation"
+    },
+    {
+      "bbox": [
+        125.99922,
+        480.5761,
+        486.08042,
+        492.5761
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99922,
+            480.59338,
+            246.12194,
+            491.15338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Themid-heightdeflection,"
+        },
+        {
+          "bbox": [
+            249.36039,
+            480.5761,
+            256.4988,
+            492.5761
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 12.0,
+          "text": "∆"
+        },
+        {
+          "bbox": [
+            256.56068,
+            483.01786,
+            260.67653,
+            491.53786
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52,
+          "text": "(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)"
+        },
+        {
+          "bbox": [
+            263.87576,
+            480.59338,
+            486.08042,
+            491.15338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "underservicelateralandverticalloads(without"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52
+        },
+        {
+          "characters": 67,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 12.0
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "The mid-height deflection, ∆(cid:4) under service lateral and vertical loads (without"
+    },
+    {
+      "bbox": [
+        125.99922,
+        491.63338,
+        268.22292,
+        502.19338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99922,
+            491.63338,
+            268.22292,
+            502.19338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "loadfactors)shallbelimitedto:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "load factors) shall be limited to:"
+    },
+    {
+      "bbox": [
+        200.39795,
+        511.06762,
+        450.13617,
+        522.10762
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            200.39795,
+            511.06762,
+            206.96529,
+            522.10762
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": "∆"
+        },
+        {
+          "bbox": [
+            207.00018,
+            513.38362,
+            210.88414,
+            521.42362
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)"
+        },
+        {
+          "bbox": [
+            211.43973,
+            511.06762,
+            450.13617,
+            522.10762
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": "=0.007ℎ(6.7.39)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 16,
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "∆(cid:4)= 0.007ℎ (6.7.39)"
+    },
+    {
+      "bbox": [
+        125.99955,
+        530.99338,
+        341.90822,
+        541.55338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99955,
+            530.99338,
+            341.90822,
+            541.55338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Themid-heightdeflectionshallbecomputedby:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "The mid-height deflection shall be computed by:"
+    },
+    {
+      "bbox": [
+        125.99955,
+        551.03338,
+        207.51197,
+        561.59338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99955,
+            551.03338,
+            165.93143,
+            561.59338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "When,p"
+        },
+        {
+          "bbox": [
+            165.35862,
+            553.22938,
+            177.031,
+            560.78938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)!(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)"
+        },
+        {
+          "bbox": [
+            180.47884,
+            551.03338,
+            200.2481,
+            561.59338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "≤p"
+        },
+        {
+          "bbox": [
+            199.67929,
+            553.22938,
+            207.51197,
+            560.78938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "When, p(cid:4)!(cid:7) ≤p(cid:2)(cid:7)"
+    },
+    {
+      "bbox": [
+        245.76098,
+        566.91658,
+        249.89431,
+        573.87658
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            245.76098,
+            566.91658,
+            249.89431,
+            573.87658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "ë"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "ë"
+    },
+    {
+      "bbox": [
+        224.52042,
+        570.01786,
+        245.52986,
+        578.67658
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            224.52042,
+            570.01786,
+            236.92748,
+            578.53786
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52,
+          "text": "(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)¹"
+        },
+        {
+          "bbox": [
+            236.4008,
+            571.71658,
+            239.83945,
+            578.67658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "&"
+        },
+        {
+          "bbox": [
+            240.24049,
+            570.01786,
+            245.52986,
+            578.53786
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52,
+          "text": "Z"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 10,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "(cid:29)¹&Z"
+    },
+    {
+      "bbox": [
+        197.9999,
+        577.0561,
+        450.05396,
+        589.0561
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.9999,
+            577.0561,
+            205.13831,
+            589.0561
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 12.0,
+          "text": "∆"
+        },
+        {
+          "bbox": [
+            205.20019,
+            579.49786,
+            209.31604,
+            588.01786
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52,
+          "text": "(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)"
+        },
+        {
+          "bbox": [
+            209.88028,
+            577.0561,
+            218.82725,
+            589.0561
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 12.0,
+          "text": "="
+        },
+        {
+          "bbox": [
+            413.75889,
+            577.07338,
+            450.05396,
+            587.63338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(6.7.40)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52
+        },
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 2,
+          "font": "GGKQBV+CambriaMath",
+          "size": 12.0
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "∆(cid:4)= (6.7.40)"
+    },
+    {
+      "bbox": [
+        222.24075,
+        583.09786,
+        252.12718,
+        591.75658
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            222.24075,
+            583.09786,
+            237.5221,
+            591.61786
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52,
+          "text": "îÍ\""
+        },
+        {
+          "bbox": [
+            237.00066,
+            584.79658,
+            243.99606,
+            591.75658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "×"
+        },
+        {
+          "bbox": [
+            244.44049,
+            583.09786,
+            247.76549,
+            591.61786
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52,
+          "text": "À"
+        },
+        {
+          "bbox": [
+            247.32001,
+            584.79658,
+            252.12718,
+            591.75658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "Á"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 4,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "îÍ\"×ÀÁ"
+    },
+    {
+      "bbox": [
+        125.99867,
+        602.99338,
+        235.05651,
+        613.55338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99867,
+            602.99338,
+            165.93036,
+            613.55338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "When,p"
+        },
+        {
+          "bbox": [
+            165.35974,
+            605.18938,
+            173.19147,
+            612.74938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)"
+        },
+        {
+          "bbox": [
+            176.63927,
+            602.99338,
+            196.28857,
+            613.55338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "«p"
+        },
+        {
+          "bbox": [
+            195.71895,
+            605.18938,
+            207.39073,
+            612.74938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)!(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)"
+        },
+        {
+          "bbox": [
+            210.95894,
+            602.99338,
+            230.72831,
+            613.55338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "«p"
+        },
+        {
+          "bbox": [
+            230.15939,
+            605.18938,
+            235.05651,
+            612.74938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "h"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 10,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "When, p(cid:2)(cid:7) «p(cid:4)!(cid:7) «ph"
+    },
+    {
+      "bbox": [
+        222.35924,
+        618.87658,
+        332.33312,
+        630.63658
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            222.35924,
+            621.97786,
+            234.7663,
+            630.49786
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52,
+          "text": "(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)¹"
+        },
+        {
+          "bbox": [
+            234.23962,
+            623.67658,
+            241.90553,
+            630.63658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "±º"
+        },
+        {
+          "bbox": [
+            242.40009,
+            621.97786,
+            247.68946,
+            630.49786
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52,
+          "text": "Z"
+        },
+        {
+          "bbox": [
+            247.92058,
+            618.87658,
+            252.05391,
+            625.83658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "ë"
+        },
+        {
+          "bbox": [
+            275.40029,
+            621.49786,
+            286.4838,
+            630.49786
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52,
+          "text": "(¹"
+        },
+        {
+          "bbox": [
+            285.96019,
+            623.67658,
+            297.34634,
+            630.63658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "&ìº"
+        },
+        {
+          "bbox": [
+            297.84058,
+            621.97786,
+            311.56801,
+            630.49786
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52,
+          "text": "Ø¹"
+        },
+        {
+          "bbox": [
+            311.04045,
+            623.67658,
+            318.70645,
+            630.63658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "±º"
+        },
+        {
+          "bbox": [
+            319.08014,
+            621.49786,
+            327.96966,
+            630.49786
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52,
+          "text": ")Z"
+        },
+        {
+          "bbox": [
+            328.19978,
+            618.87658,
+            332.33312,
+            625.83658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "ë"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 16,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "(cid:29)¹±ºZ ë (¹&ìºØ¹±º)Z ë"
+    },
+    {
+      "bbox": [
+        197.99861,
+        629.0161,
+        450.05455,
+        641.0161
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99861,
+            629.0161,
+            205.13702,
+            641.0161
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 12.0,
+          "text": "∆"
+        },
+        {
+          "bbox": [
+            205.1989,
+            631.45786,
+            209.31475,
+            639.97786
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52,
+          "text": "(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)"
+        },
+        {
+          "bbox": [
+            209.879,
+            629.0161,
+            273.39451,
+            641.0161
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 12.0,
+          "text": "=+5"
+        },
+        {
+          "bbox": [
+            413.75948,
+            629.03338,
+            450.05455,
+            639.59338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(6.7.41)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52
+        },
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 4,
+          "font": "GGKQBV+CambriaMath",
+          "size": 12.0
+        }
+      ],
+      "line": 43,
+      "margin_candidate": null,
+      "text": "∆(cid:4)= +5 (6.7.41)"
+    },
+    {
+      "bbox": [
+        222.24046,
+        635.05786,
+        320.26548,
+        643.71658
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            222.24046,
+            635.05786,
+            237.52181,
+            643.57786
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52,
+          "text": "îÍ\""
+        },
+        {
+          "bbox": [
+            237.00037,
+            636.75658,
+            243.99577,
+            643.71658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "×"
+        },
+        {
+          "bbox": [
+            244.4402,
+            635.05786,
+            247.76519,
+            643.57786
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52,
+          "text": "À"
+        },
+        {
+          "bbox": [
+            247.31972,
+            636.75658,
+            252.12689,
+            643.71658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "Á"
+        },
+        {
+          "bbox": [
+            287.52022,
+            635.05786,
+            302.80157,
+            643.57786
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52,
+          "text": "îÍ\""
+        },
+        {
+          "bbox": [
+            302.28012,
+            636.75658,
+            309.27553,
+            643.71658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "×"
+        },
+        {
+          "bbox": [
+            309.71996,
+            635.05786,
+            313.04495,
+            643.57786
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52,
+          "text": "À"
+        },
+        {
+          "bbox": [
+            312.59948,
+            636.75658,
+            320.26548,
+            643.71658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "±º"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52
+        }
+      ],
+      "line": 44,
+      "margin_candidate": null,
+      "text": "îÍ\"×ÀÁ îÍ\"×À±º"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter7"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 45,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 7"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 565,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3613   (d)  Design Assumptions: The following are the design assumptions for calculation of nominal strength. (i) Nominal strength of singly reinforced masonry wall cross-sections subject to combined flexure and axial load shall be based on applicable conditions of equilibrium and compatibility of strains. (ii) Strain in reinforcement and masonry walls shall be assumed directly proportional to the distance from the neutral axis. (iii) Maximum usable strain at extreme masonry compression fibre shall be assumed equal to 0.003. (iv) Stress in reinforcement below specified yield strength (cid:6)(cid:8) shall be taken as (cid:3)(cid:4) times steel strain. For strains greater than that corresponding to (cid:6)(cid:8) stress in reinforcement shall be considered independent of strain and equal to(cid:6)(cid:8). (v) Tensile strength of masonry walls shall be neglected in flexural calculations of strength, except for deflection calculation. (vi) Relationship between masonry compressive stress and masonry strain may be assumed to be rectangular as defined by the following:  Masonry stress of 0.85(cid:6)fr shall be assumed uniformly distributed over an equivalent compression zone bounded by edges of the cross-section and a straight line located parallel to the neutral axis at a distance a = 0.85c from the fibre of maximum compressive strain.  Distance c from fibre of maximum strain to the neutral axis shall be measured in a direction perpendicular to that axis. 7.7.1.3 Deflection calculation  The mid-height deflection, ∆(cid:4) under service lateral and vertical loads (without load factors) shall be limited to:  ∆(cid:4)=0.007ℎ (6.7.39) The mid-height deflection shall be computed by: When, p(cid:4)!(cid:7)≤p(cid:2)(cid:7) ∆(cid:4)=(cid:29)¹&ZëîÍ\"×ÀÁ (6.7.40) When, p(cid:2)(cid:7)«p(cid:4)!(cid:7)«ph ∆(cid:4)=(cid:29)¹±ºZëîÍ\"×ÀÁ+5(¹&ìºØ¹±º)ZëîÍ\"×À±º (6.7.41) BNBC 2020Part VIChapter 7",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3613\n(d) Design Assumptions: The following are the design assumptions for\ncalculation of nominal strength.\n(i) Nominal strength of singly reinforced masonry wall cross-\nsections subject to combined flexure and axial load shall be\nbased on applicable conditions of equilibrium and compatibility\nof strains.\n(ii) Strain in reinforcement and masonry walls shall be assumed\ndirectly proportional to the distance from the neutral axis.\n(iii) Maximum usable strain at extreme masonry compression fibre\nshall be assumed equal to 0.003.\n(iv) Stress in reinforcement below specified yield strength (cid:6)(cid:8) shall\nbe taken as (cid:3)(cid:4) times steel strain. For strains greater than that\ncorresponding to (cid:6)(cid:8) stress in reinforcement shall be considered\nindependent of strain and equal to(cid:6)(cid:8).\n(v) Tensile strength of masonry walls shall be neglected in flexural\ncalculations of strength, except for deflection calculation.\n(vi) Relationship between masonry compressive stress and masonry\nstrain may be assumed to be rectangular as defined by the\nfollowing:\n\nr\nMasonry stress of 0.85(cid:6)f shall be assumed uniformly\ndistributed over an equivalent compression zone bounded by\nedges of the cross-section and a straight line located parallel to\nthe neutral axis at a distance a = 0.85c from the fibre of\nmaximum compressive strain.\n\nDistancec from fibre of maximum strain to the neutral axis shall\nbe measured in a direction perpendicular to that axis.\n7.7.1.3 Deflection calculation\nThe mid-height deflection, ∆(cid:4) under service lateral and vertical loads (without\nload factors) shall be limited to:\n∆(cid:4)= 0.007ℎ (6.7.39)\nThe mid-height deflection shall be computed by:\nWhen, p(cid:4)!(cid:7) ≤p(cid:2)(cid:7)\në\n(cid:29)¹&Z\n∆(cid:4)= (6.7.40)\nîÍ\"×ÀÁ\nWhen, p(cid:2)(cid:7) «p(cid:4)!(cid:7) «ph\n(cid:29)¹±ºZ ë (¹&ìºØ¹±º)Z ë\n∆(cid:4)= +5 (6.7.41)\nîÍ\"×ÀÁ îÍ\"×À±º\nBNBC 2020 Part VI Chapter 7",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

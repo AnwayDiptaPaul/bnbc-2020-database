@@ -1,0 +1,1 @@
+- [When a strut has uniform cross-sectional area over its length, β = 1.0](../../../records/e4/e41c9c5a8548f2b97743f08b9066fd76127504b30393008a04ed3dceffcd3d51.json) · PDF 1222

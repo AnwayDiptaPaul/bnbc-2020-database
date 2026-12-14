@@ -1,0 +1,99 @@
+{
+  "label": "Table 6.7.17",
+  "pdf_page": 575,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/12/p0575.webp",
+  "columns": [
+    "number of storeys",
+    "storey",
+    "plain zone 2–3",
+    "plain zone 4",
+    "deformed zone 2–3",
+    "deformed zone 4"
+  ],
+  "units": "mm single-bar diameter or equivalent area",
+  "rows": [
+    [
+      1,
+      null,
+      null,
+      12,
+      null,
+      10
+    ],
+    [
+      2,
+      "top",
+      null,
+      12,
+      null,
+      10
+    ],
+    [
+      2,
+      "bottom",
+      null,
+      16,
+      null,
+      12
+    ],
+    [
+      3,
+      "top",
+      12,
+      12,
+      10,
+      10
+    ],
+    [
+      3,
+      "middle",
+      12,
+      16,
+      10,
+      12
+    ],
+    [
+      3,
+      "bottom",
+      16,
+      16,
+      12,
+      12
+    ],
+    [
+      4,
+      "top",
+      12,
+      12,
+      10,
+      10
+    ],
+    [
+      4,
+      "third",
+      12,
+      16,
+      10,
+      12
+    ],
+    [
+      4,
+      "second",
+      16,
+      20,
+      12,
+      16
+    ],
+    [
+      4,
+      "bottom",
+      16,
+      25,
+      12,
+      20
+    ]
+  ],
+  "notes": "Nil is encoded as null. Read §7.8.6.4 for corner and junction reinforcement and the wall thickness basis.",
+  "verification": "Read all ten rows, nested grade and zone headings, and all nils."
+}

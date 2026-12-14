@@ -1,0 +1,42 @@
+# bnbc-part-06
+
+- [Table 6.1.1 · suggested grid](../records/b2/b2359e33aa5cebe2cd43417fc5d0742050214b5e5e17a5c68aedf02e6ca39691.json) · `grids:bnbc:2020:p06:table:6.1.1:at:pdf-0013-line-0002-char-0000:unreviewed`
+- [Table 6.1.2](../records/28/28f5364e6ba72bc26a76900e53d7c1671f19bf59ebd05a4227b6275bb16caa7f.json) · `example:bnbc:2020:p06:GENERAL-SERVICEABILITY-DEFLECTION-LIMITS`
+- [Table 6.1.2 · suggested grid](../records/7c/7cbef1e87269e0f755590590b3b2e492358d7a6a1bffbf759eaf4e5405098705.json) · `grids:bnbc:2020:p06:table:6.1.2:at:pdf-0015-line-0011-char-0000:unreviewed`
+- [Table 6.1.3](../records/42/422e263cd8005881a73377f3ef46989831b6dfbecdc4be1ae04ecde35dd3de02.json) · `example:bnbc:2020:p06:BASIC-STRUCTURAL-SYSTEMS`
+- [Table 6.1.4](../records/8a/8a1660114d8094fb7f0bce57322c613ce5bae09e3012460a555d93e598b6e156.json) · `example:bnbc:2020:p06:VERTICAL-IRREGULARITIES`
+- [Table 6.1.4 · suggested grid](../records/aa/aa527c10ea48e041f909690876b14eb9ae35cc90db0f0282599d5b9de706bb7d.json) · `grids:bnbc:2020:p06:table:6.1.4:at:pdf-0023-line-0002-char-0000:unreviewed`
+- [Table 6.1.5](../records/a8/a83bea1935552053a0f0110e5cfdb18186daffe47a9b616336bfea3be6350588.json) · `example:bnbc:2020:p06:PLAN-IRREGULARITIES`
+- [Table 6.1.5 · suggested grid](../records/02/02cb38724734a436922e96768be36efc29f7fda50c4f61eca9dced5cb100e993.json) · `grids:bnbc:2020:p06:table:6.1.5:at:pdf-0024-line-0002-char-0000:unreviewed`
+- [Table 6.10.1 · source illustrations](../records/b8/b845fc8c660a4a81b0065e17e94e29f481c4709472d66e3859610e82ce940583.json) · `graphics:bnbc:2020:p06:table:6.10.1`
+- [Table 6.10.10](../records/0c/0c57177a516ef1af073f535c24c85b49918dd86bd599a9b01ca4d33bbb5d4468.json) · `example:bnbc:2020:p06:FASTENER-NOMINAL-STRESSES`
+- [Table 6.10.10 · suggested grid](../records/bf/bfa1389bcde30b6bd8e784c5c2bda7524d64d2e7064569b88fc2d80212c31e10.json) · `grids:bnbc:2020:p06:table:6.10.10:at:pdf-0860-line-0008-char-0000:unreviewed`
+- [Table 6.10.11](../records/ad/adffbbc20ae800d97967dc655cfbd241e86de5abcb2eda600a30dbfce353d9be.json) · `example:bnbc:2020:p06:BOLT-HOLE-DIMENSIONS`
+- [Table 6.10.11 · suggested grid](../records/02/0293d36b0c6b63c6e06f16a40def070e1a55961bf38f0f0e7eb342cb6e7fb7dd.json) · `grids:bnbc:2020:p06:table:6.10.11:at:pdf-0861-line-0002-char-0000:unreviewed`
+- [Table 6.10.12](../records/e2/e203425baa365e6c38376f1747b5286035be65bea31f511b0ba9bb78b94286ed.json) · `example:bnbc:2020:p06:STANDARD-HOLE-EDGE-DISTANCE`
+- [Table 6.10.12 · suggested grid](../records/a6/a6182f94fdb3797836f2ea23d09baf94f4ebe58ab8d53dd5fe55984109e64afc.json) · `grids:bnbc:2020:p06:table:6.10.12:at:pdf-0861-line-0029-char-0000:unreviewed`
+- [Table 6.10.13](../records/23/23b36383e3c1830395acd04276c25896dd9f37626469a27c001d9701ea9cbf0b.json) · `example:bnbc:2020:p06:NONSTANDARD-HOLE-EDGE-DISTANCE-INCREMENT`
+- [Table 6.10.14b](../records/73/7325d51c41dc67e69c1218a5b25f6973c26ed38ee58faca380bdad45a9a0aefe.json) · `example:bnbc:2020:p06:STEEL-FATIGUE-ILLUSTRATIONS-P943`
+- [Table 6.10.14b](../records/d8/d8c7e3ad9a0282ea43a8f0ef18e24cacfe4f728b2a594d8ddf4b0d8aa503c88c.json) · `example:bnbc:2020:p06:STEEL-FATIGUE-ILLUSTRATIONS-P944`
+- [Table 6.10.14b](../records/23/23c68305528f883836b7a53d70c39cf3e02e47017da2e7368a0df491ec23b374.json) · `example:bnbc:2020:p06:STEEL-FATIGUE-ILLUSTRATIONS-P945`
+- [Table 6.10.14b](../records/01/0187b2c3ad03a9ab5887e37ab180494ceeeea728739c5f584bed76b7ff0dc464.json) · `example:bnbc:2020:p06:STEEL-FATIGUE-ILLUSTRATIONS-P946`
+- [Table 6.10.14b](../records/6b/6bf362c925601c30f4e8d2930f12c6748ad904a5e2719671b5fdbbaa218b2558.json) · `example:bnbc:2020:p06:STEEL-FATIGUE-ILLUSTRATIONS-P947`
+- [Table 6.10.16](../records/40/4065cda4895178a4931598b8ade6f5ef289c707c020824c7cb3427701df3a995.json) · `example:bnbc:2020:p06:CONCRETE-ELEVATED-TEMPERATURE-PROPERTIES`
+- [Table 6.10.17](../records/f4/f403083276e74d887e42a16bc82a9122b200cb87b688de7a112f3d4b37368a56.json) · `example:bnbc:2020:p06:SEISMIC-EXPECTED-STEEL-STRENGTH-FACTORS`
+- [Table 6.10.17 · suggested grid](../records/76/7688b225737bb07a8ab76de577412854ea7b6915b86128d6308e6d0909c32095.json) · `grids:bnbc:2020:p06:table:6.10.17:at:pdf-0965-line-0026-char-0000:unreviewed`
+- [Table 6.10.18 · suggested grid](../records/50/5020fca31312f3d11835c199d1587926b2c342c9e7c631c34a606082f20dc710.json) · `grids:bnbc:2020:p06:table:6.10.18:at:pdf-0970-line-0023-char-0000:unreviewed`
+- [Table 6.10.2 · source illustrations](../records/23/23f9e0953c5e4bd8ba7f446841e4f83e8c2db1dec722d6c5376635ffb3fc83ac.json) · `graphics:bnbc:2020:p06:table:6.10.2`
+- [Table 6.10.3](../records/48/486f2c5adb7e4c6985a7cb2427ddebd8eccb185bef9b488b6382fd84aa630aa5.json) · `example:bnbc:2020:p06:STEEL-FLEXURE-SECTION-AND-LIMIT-STATE-SELECTION`
+- [Table 6.10.3 · source illustrations](../records/26/26709fa035ca6deeaedf53697654c38ed73fd978d866f7c0b66276cb75cbff86.json) · `graphics:bnbc:2020:p06:table:6.10.3`
+- [Table 6.10.4](../records/af/af991ee5bc603932c893bdc0522802011a76aba81d54e17c258905ae2aa4ffd0.json) · `example:bnbc:2020:p06:PJP-WELD-EFFECTIVE-THROAT`
+- [Table 6.10.5](../records/44/44609c771a60703132297e30ffdac1a920bf0cc4beb37765c3b98a05727013a0.json) · `example:bnbc:2020:p06:FLARE-GROOVE-EFFECTIVE-WELD-SIZE`
+- [Table 6.10.5 · suggested grid](../records/ec/ecff80f7bb9256d273f46c11d7cc21aede9e759a6f5572e15e14f2e1c3ff4215.json) · `grids:bnbc:2020:p06:table:6.10.5:at:pdf-0848-line-0012-char-0000:unreviewed`
+- [Table 6.10.6](../records/f1/f17dfc05ac4a642aeb926a6385cb5f1ee232acb0d92ffa51f2c3e1b29424fa31.json) · `example:bnbc:2020:p06:PJP-WELD-MINIMUM-THROAT`
+- [Table 6.10.6 · suggested grid](../records/ca/caf9bd5413802d2b26188903aca3b72290877c82c8c161a08c493a74de45ddac.json) · `grids:bnbc:2020:p06:table:6.10.6:at:pdf-0848-line-0029-char-0000:unreviewed`
+- [Table 6.10.7](../records/e9/e935a87a95acfc2cd581a7b14f74bd06ec7c4a2c1522744424e5356312cd079d.json) · `example:bnbc:2020:p06:FILLET-WELD-MINIMUM-LEG`
+- [Table 6.10.7 · suggested grid](../records/b5/b511214afbc85a461d3b4032a4fce703437e57528a2c8dcfab14efbe4cdeef38.json) · `grids:bnbc:2020:p06:table:6.10.7:at:pdf-0849-line-0002-char-0000:unreviewed`
+- [Table 6.10.8](../records/ba/ba4d5f9ac35e04e3e1145c6196c1e2d322ef97824b378e036fbc66cf0d62ff65.json) · `example:bnbc:2020:p06:WELDED-JOINT-STRENGTH`
+- [Table 6.10.8 · source illustrations](../records/8c/8ca21bfe548fbeec7ef73b9bba7bf7fde715372f366a7b36f0de01aa89a0ae0f.json) · `graphics:bnbc:2020:p06:table:6.10.8`
+- [Table 6.10.9](../records/3d/3d08858ece06657aeab2cff3f06abdfbb1131bd19fdf1a5849b3114ca495878b.json) · `example:bnbc:2020:p06:HIGH-STRENGTH-BOLT-PRETENSION`
+- [Table 6.10.9 · suggested grid](../records/2c/2c5d57bd7b896f1740ef8ee051a3938cf8fc1756677d34015a41951badb4f5c2.json) · `grids:bnbc:2020:p06:table:6.10.9:at:pdf-0858-line-0018-char-0000:unreviewed`
+- [Table 6.11.1 · suggested grid](../records/e9/e9aa346cdb977506623a73e5a403fce687d78168ca3399641aeb2ec678b2ed92.json) · `grids:bnbc:2020:p06:table:6.11.1:at:pdf-1018-line-0008-char-0000:unreviewed`

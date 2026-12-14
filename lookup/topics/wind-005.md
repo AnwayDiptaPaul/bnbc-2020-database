@@ -1,0 +1,22 @@
+# wind
+
+- [Alternative design wind pressures for components and cladding in](../records/c4/c41065ac8045e97842c63c2c6dee78d7e6359ac4bf9934eb651f08cedf8969d5.json) · `bnbc:2020:p06:chapter:2:clause:2.4.11.5`
+- [Basic Wind Speed](../records/be/be05a8811c17ba5def02d01b0cad5ca1bba7680452b10e4daa1fbce1f3099df2.json) · `bnbc:2020:p06:chapter:2:clause:2.4.4`
+- [Components and cladding: Net design wind pressures, W)<", for the](../records/91/913de7311020deb5dfa797a6698f5d73d17206d952b889f98b3f5c0652474fb6.json) · `bnbc:2020:p06:chapter:2:clause:2.4.2.4.2`
+- [Design for Wind Load](../records/71/711a7fdaa23d2dd619861fef1a1961781832d3c0bf8fcc6ae3aa4c86a751939e.json) · `bnbc:2020:p06:chapter:1:clause:1.5.3`
+- [Design wind load cases](../records/31/31f6d2b67ba43a42e0237c83443e7e8e0e6d745061b36ebb8f68d1578596333c.json) · `bnbc:2020:p06:chapter:2:clause:2.4.11.3`
+- [Design Wind Loads on Enclosed and Partially Enclosed Buildings](../records/48/48851a00419d4f608cf0cebee53dc906e973cf247037df7b95586457d461a308.json) · `bnbc:2020:p06:chapter:2:clause:2.4.11`
+- [Design Wind Loads on Open Buildings with Monoslope, Pitched, or](../records/c4/c4cfb96a3936c1f7646f51cd6d8e587f53527ac235418039464e1efbd215c7f2.json) · `bnbc:2020:p06:chapter:2:clause:2.4.12`
+- [Design Wind Loads on Other Structures](../records/e8/e843317df49843165e18868e4f0871c3fb305c7434359034bbd779b5ae382d65.json) · `bnbc:2020:p06:chapter:2:clause:2.4.14`
+- [Design Wind Loads on Solid Free Standing Walls and Solid Signs](../records/37/37cd4f8b85c818e9b25ebcfb548bcb5b83cda9c7c76fe95008997ba91cd1ff2b.json) · `bnbc:2020:p06:chapter:2:clause:2.4.13`
+- [Figure 6.2.18(a) Figure 6.2.18(a) Net pressure coefficient, C for main wind force resisting system](../records/63/63060e007ca3f830610c33f597f486b1c8a85281947129b253c48402d38007f5.json) · `bnbc:2020:p06:figure:6.2.18(a):at:pdf-0122-line-0045-char-0000`
+- [Figure 6.2.18(c) Figure 6.2.18(c) Net pressure coefficient, CN for main wind force resisting system (0.25< h/L < 1.0)](../records/5e/5ee03b56cb7f00285e44572335490239cdf784492c0580c376d0c219ed9d76dd.json) · `bnbc:2020:p06:figure:6.2.18(c):at:pdf-0124-line-0040-char-0000`
+- [Figure 6.2.18(d) Figure 6.2.18(d) Net pressure coefficient, C for main wind force resisting system](../records/84/84f5817c28a4065dd553718c01ad513a00396884c21130a9137f4d3679d3a605.json) · `bnbc:2020:p06:figure:6.2.18(d):at:pdf-0125-line-0032-char-0000`
+- [Main wind-force resisting system: Simplified design wind pressures,](../records/3a/3ad712c4a0c078cbe389315bdaf65f7892e48978e29c4ec01a8365fd59df7fec.json) · `bnbc:2020:p06:chapter:2:clause:2.4.2.4.1`
+- [Method 3 - Wind Tunnel Procedure](../records/3e/3eaefd4193efde47c922f0cafa681594195e75698d9c2f00717096f6a7993a65.json) · `bnbc:2020:p06:chapter:2:clause:2.4.16`
+- [Velocity pressure](../records/eb/ebb777dbe9bb2d56033ab5e07c4c7bcae693f3ecfd0097ce1ec33d25cabc2473.json) · `bnbc:2020:p06:chapter:2:clause:2.4.9.5`
+- [Velocity pressure exposure coefficient](../records/e9/e9965126044b1aa7a003b65e91f19d00bcda6352d8dce105d68e8305c05096a7.json) · `bnbc:2020:p06:chapter:2:clause:2.4.6.6`
+- [Wind Loads](../records/ac/ace9a22be9296cd45a505ebf58ead78cdc1f51c43044822e60329eb2db272385.json) · `bnbc:2020:p06:chapter:2:clause:2.4`
+- [Wind loads during construction](../records/dd/dd2f476f11de308bd921de0cb5a60e4bfa8d30de3e56a48b3da38195cc248416.json) · `bnbc:2020:p06:chapter:1:clause:1.5.3.6`
+- [Wind speed-up over hills, ridges and escarpments](../records/7a/7a894050579ec5c2c8c0f5208a9287d1771deceeaa66d48dc4a4b0a4660c7572.json) · `bnbc:2020:p06:chapter:2:clause:2.4.7.1`
+- [Wind tunnel test](../records/2f/2f93c4912589ed31b5527ec7e9b52f526218af5fa86ec56a5dd76d76495631ac.json) · `bnbc:2020:p06:chapter:1:clause:1.5.3.5`

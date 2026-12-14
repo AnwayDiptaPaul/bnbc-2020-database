@@ -1,0 +1,42 @@
+# terms-and-abbreviations
+
+- [LIFT WELL ENCLOSURE](../records/46/46bfa4e1fe64c8b427342bdbb892166a94a09861f7542c5c73cadfa09e4b0e92.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:lift-well-enclosure:pdf-0252-line-0017`
+- [LIFTING BEAM](../records/02/023ed04294024e57d16dc334cfe725491c424bb108f46e48a09946b0c789d92b.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:lifting-beam:pdf-0252-line-0019`
+- [Lighting Shaft](../records/29/29fa927163c0407d1bcda1a1fdfa50eda9a313d82b55800d09010fd955baa201.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:lighting-shaft:pdf-0009-line-0018`
+- [LIMIT STATE](../records/60/6040f029a5078fcecb0d8df73f6d81933cac90abd738c357391f2737ba5df0e5.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:limit-state:pdf-0754-line-0027`
+- [LIMIT STATE](../records/67/6751122f5e07b5bd1783d3302bf77eeb16716622ea1ad8bba41d531302088ad1.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:limit-state:pdf-0050-line-0031`
+- [LINK](../records/2b/2b25bdabd25c281b4f5071cee7ba602d45b6246a4dbc543d27c2337f2653571e.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:link:pdf-0754-line-0033`
+- [LINK INTERMEDIATE WEB STIFFENERS](../records/90/90edef70591463b0e153c7bd882a83cf66c5eed080467325ae4423baaca6d16a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:link-intermediate-web-stiffeners:pdf-0754-line-0039`
+- [LINK ROTATION ANGLE](../records/92/929903ade68898964daa16dd46e10b963b7ee59e364f4175768f10d51c6625b6.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:link-rotation-angle:pdf-0755-line-0002`
+- [LINK SHEAR DESIGN STRENGTH](../records/b9/b9bf7e1174b70090c705b80dc2c2143c14e2f27da764f16276f05f14f10f54d9.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:link-shear-design-strength:pdf-0755-line-0005`
+- [LIQUEFACTION](../records/11/1199496963ee0d54a6d62373f1b0c2133fe0ea9d0e107ea0aa90c36c1ecf5592.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:liquefaction:pdf-0050-line-0035`
+- [LOAD](../records/2d/2d82df6a430c5e722e281f82a75e2ac774f22521a3a8988e7cecc420e77a3183.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:load:pdf-0755-line-0008`
+- [LOAD EFFECT](../records/8c/8c8aed869b0654cb1f7b5d152ed0bbc19d9040311da3fba32307473371d63c62.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:load-effect:pdf-0755-line-0012`
+- [LOAD EFFECTS](../records/4f/4f31b63dd0d0e0102498600b3d9a48a79a5f3d46013902d8feaaea7d5b98cf1b.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:load-effects:pdf-0051-line-0002`
+- [LOAD FACTOR](../records/9d/9dbbff51fc9243a3f3c117b1128017f0ade860703efdc943af7137428a3dffed.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:load-factor:pdf-0755-line-0014`
+- [LOAD FACTOR](../records/ec/ec65af88035886f4bfc72f9576a2ebfcd49e500e31414074dd15412d12870feb.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:load-factor:pdf-0051-line-0004`
+- [LOADS](../records/87/870308d0db55248693b3b40c38101617282d5d0b76f4d9ced1a0c788db27462c.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:loads:pdf-0051-line-0007`
+- [Loft](../records/58/58fdca34f4b5cd314ef835208c5ef152bf09bdc4cee4ae8a9b23d0817f1a903c.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:loft:pdf-0009-line-0022`
+- [LOWEST ANTICIPATED SERVICE TEMPERATURE (LAST)](../records/11/118eeb87471744984240576c28fcbaee27c28a75e3005bb473ac10f46c0e631e.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:lowest-anticipated-service-temperature-last:pdf-0753-line-0033`
+- [LPG · Liquefied Petroleum Gas](../records/4e/4e69684b8c4e1c348b2d5eea0760951485f37f4eb573410fd231e539183e3338.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:LPG`
+- [LRFD (LOAD AND RESISTANCE FACTOR DESIGN)](../records/13/1333cf8e497525a460cec65d6e88eb847bccbdd3967668b87ad67383722e26ed.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:lrfd-load-and-resistance-factor-design:pdf-0753-line-0036`
+- [LRFD (LOAD AND RESISTANCE FACTOR DESIGN)](../records/ce/ce28734eae36826da1e3365f005bdb2f0716527973bc3ec0d04c2c4080ce173e.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:lrfd-load-and-resistance-factor-design:pdf-0755-line-0027`
+- [LRFD LOAD COMBINATION](../records/07/07c498dbb66dd5d5a93732f30621f7fd7e0b4491e1d8dcacea0a32aa35570d7c.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:lrfd-load-combination:pdf-0754-line-0002`
+- [LRFD LOAD COMBINATION](../records/9e/9eb2a9f3773123988ed1475586e8d67abba7e54ef015a7ea1587513a52a54c37.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:lrfd-load-combination:pdf-0755-line-0031`
+- [MACHINE ROOM](../records/6c/6c315d803dbbddadbed8e94d2add0f78bdd27e094f859c67b6bb702069e22700.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:machine-room:pdf-0252-line-0022`
+- [MACHINERY SPACE](../records/13/1381ffd00d63ec3419fe6c23aa592de5478d1b6ef7e21123a985ae8c6a83319d.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:machinery-space:pdf-0252-line-0024`
+- [MAGNITUDE OF EARTHQUAKE](../records/93/93eed87529421bf9c7e6c7ba76a85889b5fef931b00ebf7da08e0ef308939cd8.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:magnitude-of-earthquake:pdf-0051-line-0013`
+- [MAIN MEMBER](../records/45/459172dbe3fa307c30af11339bf2c422515019f536277e7411fb6e534e650ed8.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:main-member:pdf-0755-line-0033`
+- [MAIN WIND-FORCE RESISTING SYSTEM (MWFRS)](../records/6c/6c665bf01bf4b02ae00e7b61cf888ee561a5f65b20d957b67cfe7ee19d506061.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:main-wind-force-resisting-system-mwfrs:pdf-0051-line-0015`
+- [Mandatory Open Space](../records/90/90fda8e87cd82c928a62f9b39d4db65e84dab09375c5f19d8defefd6d87c56b0.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:mandatory-open-space:pdf-0009-line-0024`
+- [MAXIMUM CONSIDERED EARTHQUAKE (MCE)](../records/d5/d5b812c0c2e0ea75f72a231ff3951ffdddccf55054f0014eba3ec1c89f44782a.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:maximum-considered-earthquake-mce:pdf-0051-line-0020`
+- [MCSP · Multipurpose Cyclone Shelter Program](../records/62/627699bd9394e96e1451ec1d8ef8fafb97ca6f579b06f76ac6f10f8769fb2a34.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:MCSP`
+- [MEAN ROOF HEIGHT, h](../records/db/db1449abe03234aa8593c2ed78723c48d110538c658f6ac09eef496de939d61f.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:mean-roof-height-h:pdf-0051-line-0024`
+- [MEASURED FLEXURAL RESISTANCE](../records/6d/6d48d786543caf06a135c00754cacbfd66e463e95f9694ade5cecc74c176efae.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:measured-flexural-resistance:pdf-0755-line-0036`
+- [MECHANISM](../records/fb/fbe5fb538c62702f2853fc73fc37a4aef08c3abf86aa39584f2b3542c9190e2d.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:mechanism:pdf-0755-line-0039`
+- [MEZZANINE](../records/bc/bca849f9382e841da7bab07a4c746cbd04e648adbf7930ffaced45b5ff7aab4e.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:mezzanine:pdf-0252-line-0026`
+- [Mezzanine Floor](../records/d2/d210f6113aac890963e22d8b44d4bca4352e532fb43d0e8b2bee9a756f63abae.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:mezzanine-floor:pdf-0009-line-0028`
+- [MILL SCALE](../records/e9/e958d6786e43625fe77290335ec077f36dc4f8f7462fdcdd9bec1b71d7a5aba6.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:mill-scale:pdf-0756-line-0002`
+- [MILLED SURFACE](../records/f8/f8bc9390e6bac58881f7dd4b2ae2a6a62298421fc8c35ccff22faa52aea68c82.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:milled-surface:pdf-0756-line-0004`
+- [Mixed Occupancy](../records/b8/b8b2dedde93a483ee996a2ba4c336d50701f801128985e6cc119b6b58ec2394a.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:mixed-occupancy:pdf-0009-line-0036`
+- [MODAL MASS](../records/e2/e29ae10b87648bcbbb9ed7ff66e0173edac32313ab39ba59bbb9f479cfb0e80b.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:modal-mass:pdf-0051-line-0028`

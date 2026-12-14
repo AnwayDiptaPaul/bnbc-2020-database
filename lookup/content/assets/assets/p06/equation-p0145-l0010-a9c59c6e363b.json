@@ -1,0 +1,253 @@
+{
+  "bbox": [
+    413.75926,
+    189.16052,
+    450.05373,
+    199.72052
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 10,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.34:at:pdf-0145-line-0010",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.34",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.34",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 145,
+  "raw_line_sha256": "90a8d25bd4c9e9c7578abcd7b33209b6e69b965bf00f264fc4b8ea401281b7dc",
+  "raw_page": "raw/part-06/page-0145.json",
+  "raw_page_sha256": "2d552ef87d54249cd9f3b2219a37a748a858c95dae1fbd680400b559483532b6",
+  "raw_text": "(6.2.34)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        113.20032,
+        486.0993,
+        123.76032
+      ],
+      "line": 2,
+      "text": "selected at a ground shaking level that is 2/3 of the maximum considered"
+    },
+    {
+      "bbox": [
+        125.9999,
+        127.24032,
+        486.11623,
+        137.80062
+      ],
+      "line": 3,
+      "text": "earthquake (MCE) ground motion. The effect of local soil conditions on the"
+    },
+    {
+      "bbox": [
+        125.9999,
+        141.16062,
+        486.10792,
+        151.72062
+      ],
+      "line": 4,
+      "text": "response spectrum is incorporated in the normalized acceleration response"
+    },
+    {
+      "bbox": [
+        125.9999,
+        154.10142,
+        485.99055,
+        165.76062
+      ],
+      "line": 5,
+      "text": "spectrum Cs. The spectral acceleration for the design earthquake is given by the"
+    },
+    {
+      "bbox": [
+        125.9999,
+        169.24062,
+        237.37705,
+        180.64384
+      ],
+      "line": 6,
+      "text": "following equation: 2 ZI"
+    },
+    {
+      "bbox": [
+        199.68155,
+        177.05717,
+        245.51152,
+        186.64384
+      ],
+      "line": 7,
+      "text": "S  C"
+    },
+    {
+      "bbox": [
+        205.19894,
+        180.84418,
+        249.70185,
+        188.66518
+      ],
+      "line": 8,
+      "text": "a s"
+    },
+    {
+      "bbox": [
+        221.1599,
+        184.61717,
+        236.3884,
+        194.20385
+      ],
+      "line": 9,
+      "text": "3 R"
+    },
+    {
+      "bbox": [
+        413.75926,
+        189.16052,
+        450.05373,
+        199.72052
+      ],
+      "line": 10,
+      "text": "(6.2.34)"
+    },
+    {
+      "bbox": [
+        125.99905,
+        214.48052,
+        158.28059,
+        225.04052
+      ],
+      "line": 11,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        161.99968,
+        232.25732,
+        486.09024,
+        243.16052
+      ],
+      "line": 12,
+      "text": "C' 5 Design spectral acceleration (in units of Q) which shall not be less"
+    },
+    {
+      "bbox": [
+        189.35831,
+        244.25732,
+        252.58424,
+        255.16052
+      ],
+      "line": 13,
+      "text": "than 0.67cK.C"
+    },
+    {
+      "bbox": [
+        161.99983,
+        262.25732,
+        486.09262,
+        273.16052
+      ],
+      "line": 14,
+      "text": "c 5 Coefficient used to calculate lower bound for C'. Recommended"
+    },
+    {
+      "bbox": [
+        189.35875,
+        274.25732,
+        269.35716,
+        285.16052
+      ],
+      "line": 15,
+      "text": "value for c is 0.11"
+    },
+    {
+      "bbox": [
+        161.99923,
+        291.41732,
+        406.88488,
+        302.32052
+      ],
+      "line": 16,
+      "text": "K 5 Seismic zone coefficient, as defined in Sec 2.5.4.2"
+    },
+    {
+      "bbox": [
+        161.99923,
+        308.45732,
+        425.11947,
+        319.36052
+      ],
+      "line": 17,
+      "text": ". 5 Structure importance factor, as defined in Sec 2.5.5.1"
+    },
+    {
+      "bbox": [
+        161.99923,
+        325.49732,
+        486.07752,
+        336.40052
+      ],
+      "line": 18,
+      "text": "@ 5 Response reduction factor which depends on thµe type of"
+    },
+    {
+      "bbox": [
+        189.35915,
+        336.76052,
+        486.10479,
+        347.32052
+      ],
+      "line": 19,
+      "text": "structural system given in Table 6.2.19. The ratio S cannot be"
+    },
+    {
+      "bbox": [
+        189.35775,
+        347.80052,
+        265.9202,
+        358.36052
+      ],
+      "line": 20,
+      "text": "greater than one."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0145-l0010-a9c59c6e363b.png",
+    "pdf_page": 145,
+    "pixel_bbox": [
+      367,
+      495,
+      1506,
+      648
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "432a172f9a27cfee254a88cd98cb9044c195ed74215858b95f30ff90784ac35b",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    165.16052,
+    501.84,
+    215.72052
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.4.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,36 @@
+- [6.10.244 · Round HSS in-plane moment punching shear](../records/f8/f8c181cd116338f5e6e530434900c29ed79cb60d558c7ccbcd8b54f890d919fb.json) · PDF 898
+- [6.10.245 · Round HSS out-of-plane moment chord plastification](../records/40/40cccd0224831f43310559075467e9eb12b21c631860b0d6a08665727516da03.json) · PDF 898
+- [6.10.246 · Round HSS out-of-plane moment punching shear](../records/e8/e8de602fc9f0c0c2583793dc7585823111be1e611df5c6e2ec8a8b9b33a9437b.json) · PDF 898
+- [6.10.247 · LRFD round HSS branch axial force and biaxial bending interaction](../records/5e/5e7a376cc83da1e1cd802d5d6847b4911939c842d37b4a486f16fed2de8cc736.json) · PDF 899
+- [6.10.248 · ASD round HSS branch axial force and biaxial bending interaction](../records/da/da30aa1974d60cc8562335e79d761ee4aa207493ddbd9361fd609088acd4c4aa.json) · PDF 899
+- [6.10.249 · Rectangular HSS moment connection chord compression modifier](../records/4a/4a025aefccc2a35981193c368c7fd7980bd3c0477c39092a34c017c345d33e5b.json) · PDF 900
+- [6.10.250 · Rectangular HSS moment connection chord utilization ratio](../records/8f/8f3f2a5ceb481685142e7e97442bf9d2defa5ec99dd4adc9e7fb8af6399b4407.json) · PDF 900
+- [6.10.251 · Rectangular HSS in-plane moment chord wall plastification](../records/7b/7b4e1352f4f28e9374439fe0433d72474a3dbaadfcae5584652cf2db35c6ac80.json) · PDF 901
+- [6.10.252 · Rectangular HSS in-plane moment sidewall local yielding](../records/77/77e34863740ada8c021519d029e8d3572e1fde1a54c7c1f16917c86c3313fbc4.json) · PDF 902
+- [6.10.253 · Rectangular HSS in-plane moment local yield from uneven load distribution](../records/db/db86984c97bef005739f1f78c844bb0f08446f084d078661b70f0a4532ec203c.json) · PDF 902
+- [6.10.254 · Effective branch width for rectangular HSS in-plane moment local yield](../records/a0/a0bc002453660f72f566352511fd2c935e07141f594fd039f7823cf797d3fdc2.json) · PDF 902
+- [6.10.255 · Rectangular HSS out-of-plane moment chord wall plastification](../records/af/af74926308c3f964b1d690ea3d84c4a71b334b66d5ab0418e3cd3a1007f695f9.json) · PDF 902
+- [6.10.256 · Rectangular HSS out-of-plane moment sidewall local yielding](../records/cc/ccbbd8aae081300cb3786283296977b9217e3bad1e3107c91aba4f52691e85f7.json) · PDF 903
+- [6.10.257 · Rectangular HSS out-of-plane moment local yield from uneven load distribution](../records/60/605482e3010ada3d72125d5c2600f5091b8bb0cfdecc1323e7165fd20586bdc9.json) · PDF 903
+- [6.10.258 · Effective branch width for rectangular HSS out-of-plane moment local yield](../records/ac/acc9bd592bcd27e448950b1a0e1e2d43cbd60f0879b0a6dd6acae900b631cb8e.json) · PDF 903
+- [6.10.259 · Rectangular HSS out-of-plane moment chord distortional failure](../records/5b/5bfd3d83586de37eb5760e8252fb76926f157261bca4e3317997516c2f8b44fa.json) · PDF 903
+- [6.10.260 · LRFD rectangular HSS branch axial force and biaxial bending interaction](../records/c5/c54369beab5b8bf959fb00c9249fc28b273db06b6c31d7b9d63f6000d0d17986.json) · PDF 904
+- [6.10.261 · ASD rectangular HSS branch axial force and biaxial bending interaction](../records/78/78b8edd6885c08d5450232297566b25c69e85a8f3297dfe4d85234a22abde90c.json) · PDF 904
+- [6.10.262 · Direct analysis condition for neglecting member P-delta effect on structural lat](../records/b3/b3b47c8a2027c8ab44bf305ef83c72c17433a3b05031479e8cb867a87535badc.json) · PDF 921
+- [6.10.263 · Reduced flexural stiffness for steel direct analysis](../records/bb/bbb51bf37bc1244690d155b60e57b4821e2a192724327030a444d02b7a65e848.json) · PDF 922
+- [6.10.264 · Reduced axial stiffness for steel direct analysis](../records/bd/bd9533c1e6493ca3cd542e194a98f89ee83880a50e8280529660c298ad92359a.json) · PDF 922
+- [6.10.265 · Plastic hinging web slenderness limit at lower axial compression](../records/d0/d05872cb45ce616a8be04c364dd5201ff7b2498347e3bde154dc7dfff10505da.json) · PDF 924
+- [6.10.266 · Plastic hinging web slenderness limit at higher axial compression](../records/50/50c1d4fa13e45dd844350f3401f08388cce7b02a3f1b9c9b9a1f66e5aa1119d7.json) · PDF 924
+- [6.10.267 · Plastic hinging limit for rectangular HSS flanges, flange cover plates and diaph](../records/5c/5c606d04b106e5e9eaa7a56eda213b14201c05e883391c9f2f20cb8cd6a9665a.json) · PDF 924
+- [6.10.268 · Plastic hinging width-to-thickness limit for circular HSS in flexure](../records/d9/d94880d1131fe13246b29a2b801e234213d2b1618506e17ff6e0bc2ad430b86d.json) · PDF 924
+- [6.10.269 · Inelastic steel beam analysis nominal flexural strength](../records/02/022195476c1d15032166497946728d9613ecfc685e7339ff8b02f46845984a99.json) · PDF 926
+- [6.10.270 · Inelastic analysis limiting unbraced length for steel I-shapes](../records/e7/e7cc13ba3aded2ec8681218af5cd80fe7b911df5f3a99e895216ab6b948f5b93.json) · PDF 926
+- [6.10.271 · Inelastic analysis limiting unbraced length for solid rectangular bars and symme](../records/b2/b258780617a999e1d3a7510fbcdfbd8b32cccb7c18c7ad64f04377040d523ec4.json) · PDF 926
+- [6.10.272 · Simplified roof ponding check for combined framing flexibility](../records/18/18f5116910ae04067b2390455d2d26b782bc5c11c45917e9400b3734152de16d.json) · PDF 927
+- [6.10.273 · Simplified steel roof ponding check for deck moment of inertia](../records/b7/b7201e523904931c7e609ad406c5c9551bc3e1c7cd49d118455b5a8a14514d1d.json) · PDF 927
+- [6.10.274 · Improved roof ponding primary framing stress index](../records/f9/f9188163f64845253a93f50dd93d332d68579ab54596aa800a0d0e18e70c48e9.json) · PDF 928
+- [6.10.275 · Improved roof ponding secondary framing stress index](../records/fc/fc6f04e0003e4f6ec2099913a4313908b55f8bf7f42b6155b003e0d2317f65be.json) · PDF 928
+- [6.10.276 · Fatigue design stress range for steel categories A through E prime](../records/df/dff4434e4924dba5aede278620c52bdd841fb1342d11efb940f87f5b61fe34f3.json) · PDF 931
+- [6.10.277 · Fatigue design stress range for steel category F](../records/77/77b504f04300ab1cd82771864b9ec69af069d6a2c716fc698f63854c83dcc3ed.json) · PDF 931
+- [6.10.278 · Fatigue crack initiation from weld toe at a transverse tension-plate connection](../records/1c/1cd8394d5aae7510eabe104951642356eb938d4a782c961252489d73583ab028.json) · PDF 931
+- [6.10.279 · Fatigue stress range for root cracking at transverse partial penetration welds](../records/e4/e476585a7e86be04d55ae6241a91093853798f15312e8912208135c700d7dce2.json) · PDF 932

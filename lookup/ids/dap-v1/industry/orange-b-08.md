@@ -1,0 +1,1 @@
+- [Orange B 08 · Hotel, multistorey commercial building and apartment building](../../../records/3e/3e39c88bd0ac6b20c8e5c1f853c20c116e7072f6c15e9a18283542b7cdd05c93.json) · PDF 477

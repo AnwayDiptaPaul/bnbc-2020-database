@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 1354 · 50 mm dia Elbow](../records/3a/3af9bba1ee4a9b391d5f5422e470bba11689f48b4118e0a019b47c8c36b28275.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:12`
+- [PWD item 1355 · 50 mm dia tee](../records/ff/ff7a9623ac8bd976ef5cb23cd9884cb32610c2f54e1c070a2f82e840b0c897d5.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:13`
+- [PWD item 1356 · 50 mm dia nipple](../records/d2/d26146e6bb1d2c6d82a16fefb4f84a66c624cf0fef75cf673448c6fb440bcf8d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:14`
+- [PWD item 1357 · 50 mm dia plug](../records/36/362826dfb3e475273da3499a4483387ff2ebaa8e39af5d8480398517e5901939.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:15`
+- [PWD item 1358 · 50 mm dia reducer](../records/25/253ce13573b7f5f51e118b5840c3be647ed9de32d0e64ffc7680496abf7adab0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:16`
+- [PWD item 1359 · 50 mm dia socket](../records/54/549868b27c4babfa32283dce340be7dffaf9fa67ec9b71ce616913adfdced783.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:17`
+- [PWD item 136 · Measurement tape (6 m length)](../records/f8/f8af205a22d3e9114ac98aae2b4ad89c8f21faacc180a0e96ea9420d3aa46acb.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:9`
+- [PWD item 1360 · 62 mm dia GI pipe](../records/18/1834efb8952f52919d26c6e037ae05ca4bb2c17ef8f35cebed927d3482a4026b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:18`
+- [PWD item 1361 · 62 mm dia elbow](../records/a4/a449c3a7ecb9a04d85d04ac7eab4eefb9e4a88179b06bf0a0ec83f0a9fe91542.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:19`
+- [PWD item 1362 · 62 mm dia tee](../records/f5/f5bed2b2d25f1685edeee95764db3ca27899d65d2b7d3e9bfe1d6e8b3108afd9.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:20`
+- [PWD item 1363 · 62 mm dia nipple](../records/72/7203466570e6034fdff89ce7e479f27d4947c6d76474ddae28dc80df3e835d12.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:21`
+- [PWD item 1364 · 62 mm dia plug](../records/48/48f702e3a9178d595baf25d25b4ccfc2d2b75979780abb083bacc50726e0603c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:22`
+- [PWD item 1365 · 62 mm dia reducer](../records/5e/5ea2a98db2d032115e877cd2897e9a4a53ea2040f845bc7211575c94c62bc274.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:23`
+- [PWD item 1366 · 62 mm dia socket](../records/03/03ecf1730f9f503f8bce8dd3f7e69d5fef02de0aa61355751e395dd8aff4f5e8.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:24`
+- [PWD item 1367 · 75 mm dia GI pipe](../records/e9/e9d1e1b6025ba069c2a71760111f48bfd333f9d57b6f13d2217311fc42c8419f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:25`
+- [PWD item 1368 · 75 mm dia elbow](../records/2d/2de96b110080ad8828fea223ed8ef0b7fa90f08abae7803dc648361fa8fac376.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:26`
+- [PWD item 1369 · 75 mm dia tee](../records/9b/9b9e6ad4171ff3ce722c1e8489da7ae7d638931aa26cf0438100dfae3d9494b3.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:27`
+- [PWD item 137 · Steel Tape (6 m length)](../records/86/864e573d629e38094e10c8f55b8ad928afdb1e737ca7e4000aecbfadef83760f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:10`
+- [PWD item 1370 · 75 mm dia nipple](../records/d0/d01622961b9fb9e5f3e87cdbc000eb4f8c507bc6c41c640f7b3f605ee66d305a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:28`
+- [PWD item 1371 · 75 mm dia plug](../records/83/83f4f54fca9dd28be2f66a4e23122a252af2754cfeb631dc1b41af204c349ace.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:29`
+- [PWD item 1372 · 75 mm dia reducer](../records/74/74f83b1ec948773be6754e3a4894b5d4454ee1ec4c41c39d6843467bd6281b60.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:30`
+- [PWD item 1373 · 75 mm dia socket](../records/a0/a05e36f5038e845dda2fe57f5ef2358b88bbdaa451ebc314a39a3c7122b9c207.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:31`
+- [PWD item 1374 · 100 mm dia G.I. pipe](../records/eb/ebc36fdbd71c570190689b646393e65ada30cb58618ce2f393dff9e60368c1af.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:32`
+- [PWD item 1375 · 100 mm dia elbow](../records/e5/e51eb874b2cd2202f965a74fa5ebde5db26ae079e4bacedc0ca264da21e0ba82.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:33`
+- [PWD item 1376 · 100 mm dia tee](../records/ca/ca15caabb0da11e33ada5afe3c718a1d4b7381edbc52c99d6dcfb2174a01c23e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:34`
+- [PWD item 1377 · 100 mm dia nipple](../records/0e/0eb106529f66253bf9055591a81723545db24c02d283cae9393a49861ba6bc49.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:35`
+- [PWD item 1378 · 100 mm dia plug](../records/4f/4f59c59cb38bc3daafbae575ee69fe318fba0909dcc4b52f002da4b2c7228cc1.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:36`
+- [PWD item 1379 · 100 mm dia reducer](../records/56/56deef9a583d81e2f2993333a9e26a6a21cbda4347082d287d409061b3d683c4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:37`
+- [PWD item 138 · Moisture meter](../records/83/83ae58af5d5a231865afadc7f988c3c8565b30d851d3f7f862d43d0571ebd44a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:11`
+- [PWD item 1380 · 100 mm dia socket](../records/e0/e019910f9241d4514fbf3cceb25f56cde729e030894e288aa3668301f0aa9bed.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:38`
+- [PWD item 1381 · 62 mm dia stainless steel (2 mm thick) pipe](../records/5b/5b4803aa54346f9438b6223a682d217a6f8b774aa35131e08d9dec67998f389f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:41`
+- [PWD item 1382 · 50 mm dia stainless steel (2 mm thick) pipe](../records/44/4480f1ebaa8eb498b69cdfc410b0ab4666366c6529e04242b9a320839438f4ba.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:42`
+- [PWD item 1383 · 40 mm dia stainless steel (2 mm thick) pipe-(grade A304)](../records/3d/3d31ad0ed59f69e7d02bfc76567419cfbf883ed4707dec11de60a6e9f68e7330.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:43`
+- [PWD item 1384 · 40 mm dia stainless steel (2 mm thick) pipe-(grade A201)](../records/0d/0d8606e475c636f0b5f9e6896a8e411edd3fead88fab785280c5199e7688461d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0055:table:1:row:44`
+- [PWD item 1385 · 37 mm dia stainless steel (1.5 mm thick) pipe-(grade A304)](../records/f5/f55f11111e1f47ac38791cec0066d885113ecd3c7a8dad0a0c79aeefead6c4e9.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:3`
+- [PWD item 1386 · 37 mm dia stainless steel (1.5 mm thick) pipe-(grade A201)](../records/41/41494d57298e4cbdb9e0594c08d55aeb75018bea82d251a3e893824205deb2c2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:4`
+- [PWD item 1387 · 32 mm dia stainless steel (1.2 mm thick) pipe](../records/0e/0e98514b890541c8fc9106c4a4071c8993f2884a0d5a62a4eb25d5183f43dc4f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:5`
+- [PWD item 1388 · 25 mm dia stainless steel (2 mm thick) pipe-(grade A304)](../records/b0/b00a3bc33d84cc4b164f9386a46e1090c8207d99481e1c409b0a2a1f2abcc272.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:6`
+- [PWD item 1389 · 25 mm dia stainless steel (2 mm thick) pipe-(grade A201)](../records/1b/1b9d5ff23ab79e0fa97b149c5d78adf58c8d59eed898950e9e970f6180598a2e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:7`
+- [PWD item 139 · Distance meter](../records/91/916d535b1fc3ce9de9f7e460f93f88b542f0a7a8f9eaf679babcd05362c69d83.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:12`

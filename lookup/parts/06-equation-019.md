@@ -1,0 +1,36 @@
+- [6.10.280 · Fatigue root cracking reduction factor for transverse partial penetration welds](../records/7a/7a125b8179bb868d50a63d4b4f99fd2966fb2e15e5e1c67c0f072bd8b36583fc.json) · PDF 932
+- [6.10.281 · Fatigue stress range for root cracking at paired transverse fillet welds](../records/86/86be279a71ad3e049c4a1da34f78102554be144bcd8844b7e075ec8afdab4d88.json) · PDF 932
+- [6.10.282 · Fatigue root cracking reduction factor for paired transverse fillet welds](../records/97/9732d4665de6c416ca91003fb5b8b716f13e23d71e7fde4703ce5ba9a105f0b1.json) · PDF 932
+- [6.10.283 · Net tensile area for fatigue of bolts and threaded rods](../records/d3/d3b8543a2fad19853e84bb1e2f040800569bddacee9230247368366922e6a650.json) · PDF 933
+- [6.10.284 · Required gravity load combination for a steel structure under design-basis fire](../records/87/87ccade030fdb40ec17048b2a548619f2a4ef2723331898761e8503ca3219665.json) · PDF 948
+- [6.10.285 · Required relative column brace strength](../records/95/9543abd0512d97539c6be8bae9ee511d83c5fc09f2a40330977adeb23fef83e5.json) · PDF 956
+- [6.10.286 · Required relative column brace stiffness](../records/d0/d0438cdc8d3c4c087135f6dc5676601be108c966f854963724c485e9492a0b59.json) · PDF 956
+- [6.10.287 · Required nodal column brace strength](../records/4f/4f12d00ca7b5aca877c3ccb08e4a99b359197d9bb860d41d7ebec461c7b8b451.json) · PDF 956
+- [6.10.288 · Required nodal column brace stiffness](../records/47/47a30efd05376bb11d52a595e5c066f72d1ca61e418ef85877196bc4d8b900a5.json) · PDF 956
+- [6.10.289 · Required relative beam lateral brace strength](../records/7e/7e65dea8e095f6ce0032c668423df7617bf1b1a7005d13ec88b66770445a3a88.json) · PDF 957
+- [6.10.290 · Required relative beam lateral brace stiffness](../records/85/85172fc6149092ff4f09b1a1376618520890bdd4bf8f02b2025630ae60af662a.json) · PDF 957
+- [6.10.291 · Required nodal beam lateral brace strength](../records/62/62638dc3765bf79756095c97bc88f520b4df916539e37db2e952083b2fb88d24.json) · PDF 958
+- [6.10.292 · Required nodal beam lateral brace stiffness](../records/36/368b4e11e0e03db80cd51eeae62d15f2ff68ccd1e1d1b49d2c40226727ab5c4b.json) · PDF 958
+- [6.10.293 · Required nodal steel beam torsional bracing moment](../records/34/3441d5a47509dd8812cca2f997523351f3925250ea7bc983124a244070fb4da4.json) · PDF 958
+- [6.10.294 · Required torsional cross-frame or diaphragm brace stiffness including web distor](../records/36/363a7b501c15ad69e58a4c99c9f481e951160363ab3ac76b888687fa046cf1eb.json) · PDF 958
+- [6.10.295 · Torsional beam brace stiffness excluding web distortion](../records/f8/f8e378321a6b47088d8f21c2b8cd5a716eac83cfbd836a991ca21359787de415.json) · PDF 959
+- [6.10.296 · Steel beam web distortional stiffness with transverse stiffener contribution](../records/dd/dd4e69bb2a2644ea7c1332532d1e6626db2f25b4f6f4ec861e838d0be3d4cbc8.json) · PDF 959
+- [6.10.297 · Unstiffened-web distortional stiffness for continuous steel beam torsional braci](../records/7b/7b96928d9ca282bd7d55d2b83c0094b8baefc031dd46781c3d8f76bee5da6389.json) · PDF 960
+- [6.10.298 · Special moment frame beam-column connection seismic shear load effect](../records/f8/f8cc365b2d9fb9cddc1344798d9dd13dc0ada5f86e92ba5cbd7f6449045e1fb6.json) · PDF 975
+- [6.10.299 · Minimum individual web and doubler plate thickness for special moment frame pane](../records/72/723b5aa0578cca3e0e3df4d4e59d172293f4940e051e9caf58f622cdcd58dd14.json) · PDF 976
+- [6.10.300 · Seismic special moment frame column-to-beam moment ratio and exceptions](../records/a0/a0d5bebe16c2ad52c9506bf0265933b73fad3dca5693e970c1c1b7785429c9c6.json) · PDF 978
+- [6.10.301 · Ordinary moment frame fully restrained connection seismic shear load effect](../records/28/28e45c35f093fc52d35722af3f9a84c447cce61e68a56742c6b123a43b744a66.json) · PDF 986
+- [6.10.302 · Special truss moment frame expected vertical shear for non-special-segment desig](../records/37/37760be1da625e0c55e987296896631d4fd180961a3ac157343e297a06485b85.json) · PDF 990
+- [6.10.303 · Eccentrically braced frame link plastic shear with significant axial force](../records/c2/c2c0c3d72928003cc46a3ef666feb2223b8606dd2d128b176ebfbb1267654d26.json) · PDF 998
+- [6.10.304 · Eccentrically braced frame link plastic moment with significant axial force](../records/37/3737c15a2ef7a59d3ce8bf2278add6684c6f99db60ffbe821991e93f5c50d249.json) · PDF 998
+- [6.10.305 · Eccentrically braced frame link length when normalized axial-to-shear ratio is a](../records/62/62b2d5a15dbb9c74165503d1a062b47cd650e595be4be6c14c6cf980a1ae49dd.json) · PDF 999
+- [6.10.306 · Eccentrically braced frame link length when normalized axial-to-shear ratio is b](../records/0b/0b4ebd9e87d82d17454b7745a1874df0efcacf710a273ca0699dded9ea044f7a.json) · PDF 999
+- [6.10.307 · Special plate shear wall panel nominal shear yielding strength](../records/f9/f937c4d2301b0b76f42788a2d5ca2e0a3ccfada1efffc8e4410989cb8c021ce9.json) · PDF 1008
+- [6.10.308 · Special plate shear wall yielding angle from boundary member stiffness](../records/bc/bc89b61813373cf3c2e3ef80962d7d068b863635040a8500f78b3f9d420c82cc.json) · PDF 1008
+- [6.11.1 · Printed timber flexural strength expression](../records/57/579e50bd125c9cdd9a19732530e1661cd8efe60c0f1e97e6a9da4ff72b70bc2a.json) · PDF 1032
+- [6.11.2 · Timber rectangular beam bending form factor](../records/3e/3ef8f8feeb28ee380e7ea4e963d193195238a932f47bcd3b9f181c308993a03f.json) · PDF 1032
+- [6.11.3 · Timber box and I-beam bending form factor](../records/c9/c9ce09387f0775a26bb99ab56699f7fd412cbe914b6079934a2c3aba552cce05.json) · PDF 1032
+- [6.11.4 · Timber box or I-beam form-factor parameter](../records/1b/1b4df9222bbaa69db570475e9a1577e8cb7572fb4927782840888b6fc70571c5.json) · PDF 1032
+- [6.11.5a · General horizontal shear expression for timber beams](../records/c4/c4cff55b17c3f31d8e337499015f365bc89c37a7fd7546054bddcc2f4291c915.json) · PDF 1033
+- [6.11.5a · General timber beam horizontal shear expression repeated after vertical shear ca](../records/27/27610f8a932c5cd8632c779929c7a293ccd6e78058b548c11bc1c63286b2c356.json) · PDF 1034
+- [6.11.5b · Horizontal shear in a rectangular timber beam](../records/74/74789d6afc24f3865bfddac488bfdb038c0b59c11b51fa6c3bee3b07527a191f.json) · PDF 1033

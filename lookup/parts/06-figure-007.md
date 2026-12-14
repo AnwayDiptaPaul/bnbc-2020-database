@@ -1,0 +1,35 @@
+- [6.I.7 · Classification of nodes](../records/73/733eea4368339dc43f2db20b4052eb96899ced49c629ff7854cede9b83664626.json) · PDF 1219
+- [6.I.8 · Bottle-shaped strut](../records/18/18c4da5e4e73407ef1f99edf67e8b1b58cb9209c8acb186052c2a2f5c590a58f.json) · PDF 1220
+- [6.I.8(a) · Cracking of a bottle-shaped strut](../records/10/10a719cfa706e32ce0dc9614ac7e356d5fc1d6b7e3221f3b4986f528510499af.json) · PDF 1220
+- [6.I.8(b) · Strut-and-tie model of a bottle-shaped strut](../records/98/98d722bc2693ca1fd131b4185045b633d64a51e2668447e92c0cdca76f8cf6ad.json) · PDF 1220
+- [6.I.9 · Resolution of forces on a nodal zone](../records/5d/5d445b3a9c5f41ab264e464054bce23acf9171d39bb2f50d434b45968658916d.json) · PDF 1220
+- [6.I.10 · Types of struts](../records/03/039465f01225133449f5dd0b62e83832128553c2566246b3f547fcafd0737f49.json) · PDF 1223
+- [6.I.11 · Reinforcement crossing a strut](../records/19/19eee6ffddc5dff58f13eef18492401c083aa24a823a2da24a4efa6e38b039ee.json) · PDF 1223
+- [6.I.12 · Figure 6.I.12 Figure 6.I.12 Extended nodal zone anchoring two ties](../records/32/324a6bf56254846d7e190395d2aec2de9c50d3e4851172bfde3fcc1433de9c11.json) · PDF 1226
+- [6.K.1 · Figure 6.K.1 Figure 6.K.1 Types of anchors.](../records/c2/c280e822beacb74980a5a9c0d2f2831782831068f6d1b67c804f1f0cd0a21510.json) · PDF 1262
+- [6.K.2 · Figure 6.K.2 Figure 6.K.2 Failure modes for anchors.](../records/df/dfeb260a16d4b4fb5f26bc6a1f1d5c49328ab95a3dd9670e61c20d029676684e.json) · PDF 1268
+- [6.K.3(a) · Breakout cone for tension](../records/01/01ee92f2cb42444affd7b01190e11386a5476eca9b09e7d9f0dbcf9ab9952f96.json) · PDF 1270
+- [6.K.3(b) · Breakout cone for shear](../records/81/81820da51861897880f03e458f393e5fa680e696a98800c992e0cefc7250fe03.json) · PDF 1270
+- [6.K.4(a) · Figure 6.K.4(a) Figure 6.K.4(a) Calculation of ; and (b) calculation of for sing](../records/0a/0a0fdc2872a0723634a52fc33b6529cb20e96fe8b6c936b8670bdbd1d356c0b8.json) · PDF 1274
+- [6.K.5 · Figure 6.K.5 Figure 6.K.5 Tension in narrow members.](../records/25/2597c21be9549eb00e95ba12ccf5baa8ba992fee9baf60d04a09188597f4eccf.json) · PDF 1275
+- [6.K.6 · Figure 6.K.6 Figure 6.K.6 Definition of for a group of anchors.](../records/7c/7cfdad75934d84f8279eabee33c00f543a22bec4b828ea70ca767409f9e5e0f2.json) · PDF 1277
+- [6.K.7 · Figure 6.K.7 Figure 6.K.7 Anchor reinforcement for tension.](../records/27/27b078701f44d9789342508306038ec2c68d3548009ab66f1d32ecd25ae69615.json) · PDF 1280
+- [6.K.8(a) · Figure 6.K.8(a) Figure 6.K.8 (a) Calculation of . Figure 6.K.8 (b) Calculation o](../records/29/29348ee02c9efa610b20ba6923b87787cdf9de4b69144713adb07f32b290f982.json) · PDF 1287
+- [6.K.8(b) · Projected shear breakout area for single anchors and groups](../records/11/11d881ae80053aef04832eb65fac2e503487abfc8a1c8f3175916d77efd43a38.json) · PDF 1287
+- [6.K.8(c) · Figure 6.K.8(c) Figure 6.K.8(c) Shear force parallel Figure 6.K.8(d) Shear force](../records/ee/ee2b0bb2b1314ef01b4c29e3e5a53c542421fce6ed5516b831a103d21706a831.json) · PDF 1287
+- [6.K.8(d) · Anchor shear force near a corner](../records/e5/e5e7393868c7a1abb90aaafbce0929dc968bbdbfa5b66aff32fcc0741579d7c6.json) · PDF 1287
+- [6.K.9 · Figure 6.K.9 Figure 6.K.9 Shear when anchors are influenced by three or more edg](../records/4b/4b0560f59ffd96a1b3444a2a5589367c077fe295475c743f471cb58d1f6bf411.json) · PDF 1288
+- [6.K.10 · Figure 6.K.10 Figure 6.K.10 Definition of for a group of anchors.](../records/b5/b5a16a885ca5a1233158285e3147c72d09b7fe92898ac9731fade07442437bed.json) · PDF 1290
+- [6.K.11(a) · Figure 6.K.11(a) Figure 6.K.11(a) Hairpin anchor Figure 6.K.11(b) Edge reinforce](../records/a7/a771f34365dfb6907b746a9e1fa9709d8314c9c144a14d1e2d9496e2495bae15.json) · PDF 1292
+- [6.K.11(b) · Edge and anchor reinforcement for shear](../records/da/da0a88eae63aaa90606e8e0850bf84e8ac5d4cc6503bed4b2115a8517e7df850.json) · PDF 1292
+- [6.K.12 · Figure 6.K.12 Figure 6.K.12 Shear and tensile load interaction equation.](../records/f7/f7a2c84442c62dbdb6e93c4003fc982e534becc8680d18b4e3c6982972f44337.json) · PDF 1294
+- [6.M.1 · Figure 6.M.1 Figure 6.M.1 Free standing stair geometry and forces and moments re](../records/6b/6b929af7b06886713923ba69a615686af9bc745a56ee2754d009f162a88ca4ef.json) · PDF 1304
+- [6.M.2 · Figure 6.M.2 Figure 6.M.2 Recommended reinforcement layout details for free stan](../records/de/de155a1053547e98b757ce3e7768f6c698d977626ce479c71617a6b2da6ede01.json) · PDF 1306
+- [6.M.3 · Figure 6.M.3 Figure 6.M.3 Elements of saw-tooth stair and typical reinforcement](../records/64/64784cf558605cc02a550d9a466aa1f8e0475ba3399ef806475bd209764ed07d.json) · PDF 1307
+- [6.M.4 · Figure 6.M.4 Figure 6.M.4 Support moment coefficients for saw-tooth stair](../records/4a/4a18c36b91d420b9033ff39240e3f4271fa7396c8642a27467f3e41caafe4555.json) · PDF 1308
+- [6.M.5 · Figure 6.M.5 Figure 6.M.5 Elements of helicoidal stair](../records/f9/f979644a8b30f3f3afb4ee391fe7fb7cb28b635fbb0bbaba27f7ddd6d1107179.json) · PDF 1310
+- [6.M.6 · Figure 6.M.6 Figure 6.M.6 Design charts for Figure 6.M.7 Design charts for](../records/21/215b6b1b6d53109cc3c4c1caa8a06f186a0d58d547d93edadfd1427e68921637.json) · PDF 1311
+- [6.M.7 · Helicoidal stair slab chart for R1/R2 = 1.05 and b/h = 13](../records/d3/d3b57299e1c2b2ef1fcf20934ab0b71381c7916279452d5f061d595397a91025.json) · PDF 1311
+- [6.M.8 · Figure 6.M.8 Figure 6.M.8 Design charts for helicoidal Figure 6.M.9 Design chart](../records/50/50f73b078fe0bedb073a36eafd842f28ffe69a14f16361b843452a9d5cf22df9.json) · PDF 1311
+- [6.M.9 · Helicoidal stair slab chart for R1/R2 = 1.1 and b/h = 13](../records/77/77e43c40ea5bb5bb79bd4ddd1399021905bd83e72cfc529b0174188096a3a8e5.json) · PDF 1311
+- [D.17 · Figure 6.D.17 Figure 6.D.17 Relation between and mean grain size](../records/04/0419b8eb3eca7d4284b9b54f6584048497842e98a9580164b4d38f5da5220074.json) · PDF 1178

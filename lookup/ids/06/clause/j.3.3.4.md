@@ -1,0 +1,1 @@
+- [Design axial load of compression members shall not be taken greater than the](../../../records/a3/a328de644ca23fc2f02833a7487de3c7f77d3809f4283f6545ad22830d108d10.json) · PDF 1247

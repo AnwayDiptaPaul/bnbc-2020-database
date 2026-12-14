@@ -1,0 +1,42 @@
+# concrete-reinforcement-detailing
+
+- [Reinforcement shall extend beyond the point at which it is no longer](../records/45/454a90bc5c3831c734c5fd861d9275a6287d28ee9cd5466b9863048d446b3d85.json) · `bnbc:2020:p06:chapter:8:clause:8.2.7.3`
+- [Requirements for Intermediate Moment Frames](../records/3d/3d41334a7b83244f2f4268e8d37dc2bd292c06574489e39c276133e4f91e552a.json) · `bnbc:2020:p06:chapter:8:clause:8.3.10`
+- [Requirements for Structural Integrity](../records/c7/c7718458fd3614c740fea53123e6871759aec1f730719ff4860283e7e9d5b696.json) · `bnbc:2020:p06:chapter:8:clause:8.1.12`
+- [Scope](../records/29/2944f8a2a29e1d3c1a735ae505193c72c0e71ad6b31b718cbb60ef1e6f6d57b5.json) · `bnbc:2020:p06:chapter:8:clause:8.3.1`
+- [Scope](../records/fa/fab075812ecbbb3d325477fe53b077461050e399fc3f1a91ab3bbb5e8bd892c6.json) · `bnbc:2020:p06:chapter:8:clause:8.3.10.1`
+- [Scope](../records/a3/a3fffeec884efdc2f1abb553293e23a60b5e244cef75ec6cb37885ad0c9bf636.json) · `bnbc:2020:p06:chapter:8:clause:8.3.11.1`
+- [Scope](../records/d8/d85871c6db9b24c76b94376773f2b06fcb956ebeabc64f0fccdaac9e3dc575be.json) · `bnbc:2020:p06:chapter:8:clause:8.3.12.1`
+- [Scope](../records/7a/7a74ed2357856f205c20f94212748e4aced17b1ef57256e977f57263918841c3.json) · `bnbc:2020:p06:chapter:8:clause:8.3.4.1`
+- [Scope](../records/92/922cc035d6c3ba31bff2c846e9335ffbf4702bec77ca7d53c9dfa33731df78d8.json) · `bnbc:2020:p06:chapter:8:clause:8.3.5.1`
+- [Scope: Requirements of Sec 8.3.6 apply to special structural walls and](../records/27/279bf53c03fe9151f030c79faa91896f2112816967dd298d8822a22604b7c119.json) · `bnbc:2020:p06:chapter:8:clause:8.3.6.1`
+- [Shear reinforcement shall be carried as close to compression and](../records/4f/4ff2c1c4e5cdccf1e24fbefa3772c1bfcfb361acb27f00149ed8b70771d4dcd3.json) · `bnbc:2020:p06:chapter:8:clause:8.2.10.1`
+- [Shear requirements](../records/bc/bc7ca3f547266516b52c47b60e5a156a579b6166c5f36d76171db054acb10b53.json) · `bnbc:2020:p06:chapter:8:clause:8.3.10.3`
+- [Shear strength](../records/0f/0f81fe28b1809dcd6b5437b9fae75752e03910051eb671fcff1c72625a7049d3.json) · `bnbc:2020:p06:chapter:8:clause:8.3.6.4`
+- [Shear Strength](../records/06/06ddd6a4e2313658e3dd22b2b90994e7e8d178192e2ead9b73a10844857c408e.json) · `bnbc:2020:p06:chapter:8:clause:8.3.7.3`
+- [Shear strength of special structural walls and diaphragms](../records/87/87f98cc33d6f41f2abc2c95ee9bcce4daa9553425b7a716751fd34006262bb2e.json) · `bnbc:2020:p06:chapter:8:clause:8.3.8.3`
+- [Shear Strength Requirements](../records/6f/6f8bdfa8f2ec4e68cf3f334a87e02b911028da90234f9143ad980ac1d75245b5.json) · `bnbc:2020:p06:chapter:8:clause:8.3.8`
+- [Shrinkage and Temperature Reinforcement](../records/f6/f65ad545ed297e6ea11ad201cd0ae244f8c883e205e1e2d3541b1fd538ffc262.json) · `bnbc:2020:p06:chapter:8:clause:8.1.11`
+- [Spacing of Reinforcement](../records/99/991112a2465655d8b5d30da2dcdba8a0792d508906f206a82643d3249ff98ae1.json) · `bnbc:2020:p06:chapter:8:clause:8.1.6`
+- [Special Moment Frame Members Subjected to Bending and Axial Load](../records/a1/a108583224cbdc759e247bf0b9f2a8bbc6fbcbaf0b584982886bed88ef10c555.json) · `bnbc:2020:p06:chapter:8:clause:8.3.5`
+- [Special Splice Requirements for Columns](../records/ac/ac8265e7cba42d7ae6d6fa6e7ccee73f577d507dd43f15983079777f3fd28cd8.json) · `bnbc:2020:p06:chapter:8:clause:8.2.15`
+- [Special Structural Walls and Coupling Beams](../records/2a/2a0183bc4226cb05a8a1dfa0f665f1b6e6c93076513d19b41deba2fb227a313b.json) · `bnbc:2020:p06:chapter:8:clause:8.3.6`
+- [Spirals: Spiral reinforcement for columns shall conform to Sec 6.3.9.3](../records/ff/ff579f506c3c5c2bf59a67cba391d8acf6c27c72eb37451a091ff27663aafc84.json) · `bnbc:2020:p06:chapter:8:clause:8.1.9.3`
+- [Splices in tension tie members shall be made with a full welded splice](../records/6f/6fd50d302a6b2b6dcc6db4b1e5cee762c7ad02ce35337aa17bb760d9e8e1261b.json) · `bnbc:2020:p06:chapter:8:clause:8.2.13.6`
+- [Splices of Deformed Bars and Deformed Wire in Tension](../records/b7/b7b944ce1c96349955b9f930695746395915c8d8542722f4beb4527511b3790d.json) · `bnbc:2020:p06:chapter:8:clause:8.2.13`
+- [Splices of Deformed Bars in Compression](../records/0a/0a087a530a53e95aa75db158b66bf53b976b710e9a0192d36d2fba91f179a804.json) · `bnbc:2020:p06:chapter:8:clause:8.2.14`
+- [Splices of Plain Bars](../records/04/04d9c1fd21b9c36a81699ef779acdd5fbd107aea40260dba4b6c5eda9f3c5e57.json) · `bnbc:2020:p06:chapter:8:clause:8.2.16`
+- [Splices of Reinforcement - General](../records/e8/e87fc4bd555fe00487d0e2744111cfa41981f0694880dd7ba2e962824decf829.json) · `bnbc:2020:p06:chapter:8:clause:8.2.12`
+- [Splices of Welded Deformed Wire Reinforcement in Tension](../records/a2/a27181353798f2cb320b6e84f767107cad64b5b1825e1459bb0dabd1155a40ff.json) · `bnbc:2020:p06:chapter:8:clause:8.2.20`
+- [Splices of Welded Plain Wire Reinforcement in Tension](../records/43/43484b7c34c40155e24834ce749b54780f4b7f22dc7e8c98a39d73683e0081d7.json) · `bnbc:2020:p06:chapter:8:clause:8.2.21`
+- [Standard hooks](../records/cb/cb8154d98b902f347f6febf3e4eaf2687d769f8282d5d1ae4ff5a3e76329ef9c.json) · `bnbc:2020:p06:chapter:8:clause:8.1.2.1`
+- [Standard Hooks and Minimum Bend Diameters](../records/55/55e5b3ae76c7a351955aec00f308ced74292006da6c6dad1be5749b0c701fab8.json) · `bnbc:2020:p06:chapter:8:clause:8.1.2`
+- [Steel Cores: Load transfer in structural steel cores of composite](../records/d6/d66c2735d3999bfd4ba2447ec41e3b734ec08406fa3ffca9e5939539b091c111.json) · `bnbc:2020:p06:chapter:8:clause:8.1.8.2`
+- [Strength reduction factors](../records/60/60220ea3bedebae850da7f6f09807c78c68fcf859899ebaec5737abf76733c39.json) · `bnbc:2020:p06:chapter:8:clause:8.3.3.2`
+- [Surface Conditions of Reinforcement](../records/6f/6f255d864d0b3cfff81c5a8266ae23a45db9ee60593f053fac168c50a17a6466.json) · `bnbc:2020:p06:chapter:8:clause:8.1.4`
+- [Tension reinforcement may be developed by bending across the web](../records/04/04fa1b808219ffcda7a93334b99f95ba27344539cc32625d8b8b4e84964907b0.json) · `bnbc:2020:p06:chapter:8:clause:8.2.7.1`
+- [The ends of single leg, simple U, or multiple U-stirrups shall be](../records/41/411b13ad13df48731daff3d70488f531a20679e3d5b3583cb669b68f0ec3f16b.json) · `bnbc:2020:p06:chapter:8:clause:8.2.10.2`
+- [The factors used in the expressions for development of deformed bars](../records/ec/ec4e09605002224f427f6b3f28359f8b271000d20b5aa0878769594970e0eaa8.json) · `bnbc:2020:p06:chapter:8:clause:8.2.3.4`
+- [The minimum clear spacing between parallel bars in a layer shall be](../records/8e/8e35ceccae19d35f526ac38355a3f35a5d22f8ae47357a4572e2e4a8b97408b9.json) · `bnbc:2020:p06:chapter:8:clause:8.1.6.1`
+- [The minimum length of lap for compression splice shall be](../records/41/41f8c5da6d56dc2216984e81b56f7c5a02640e5d53ad8d5391bcd9313f174cc3.json) · `bnbc:2020:p06:chapter:8:clause:8.2.14.1`
+- [The minimum length of lap for tension splices shall be as required for](../records/f8/f88a85eb830aece9a3d302958deb5a21e753ee45941cd76226db357261e4e1fa.json) · `bnbc:2020:p06:chapter:8:clause:8.2.13.1`

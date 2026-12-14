@@ -1,0 +1,1 @@
+- [The design assumptions specified in Sec J.1.3 are valid for this section.](../../../records/8f/8fb13ebef523a9b5268671b2290fe3ead38ced67420311770535f7c61ab1c98f.json) · PDF 1246

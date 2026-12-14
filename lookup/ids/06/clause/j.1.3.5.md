@@ -1,0 +1,1 @@
+- [In doubly reinforced beams the compression reinforcement shall be transformed](../../../records/13/13cd5976e66cfd0d58303613bd0fd5d42adc9f2c499974dd7f0f6a7e16ae5e89.json) · PDF 1231

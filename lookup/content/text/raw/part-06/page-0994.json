@@ -1,0 +1,2072 @@
+{
+  "clean_text": "4042 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n10.20.13.4 Special bracing configuration requirements\n10.20.13.4.1 V-type and inverted-V-type bracing\nV-type and inverted V-type SCBF shall meet the following requirements:\n(1) The required strength of beams intersected by braces, their connections, and supporting\nmembers shall be determined based on the load combinations of the Code assuming\nthat the braces provide no support for dead and live loads. For load combinations that\ninclude earthquake effects, the earthquake effect, E, on the beam shall be determined\nas follows:\n(a) The forces in all braces in tension shall be assumed to be equal to\nJ% %(cid:1)(cid:10).\n(b) The forces in all adjoining braces in compression shall be assumed to be equal\nto .\n0.3H(cid:11)\n(2) Beams shall be continuous between columns. Both flanges of beams shall be laterally\nbraced, with a maximum spacing of , as specified by Equations 6.10.270 and\n=(cid:2) ==(cid:14)(cid:27)\n6.10.271 of Sec 10.15. Lateral braces shall meet the provisions of Equations 6.10.291\nand 6.10.292 of Sec 10.19, where (LRFD) or\n(ASD), as appropriate, of (cid:23) th(cid:29)e b = ea (cid:23) m(cid:24) a = nd J%T % . (cid:23)(cid:29) =(cid:23)(cid:26) =\nJ%T %/1.5 (cid:25)(cid:27) =1.0\nAs a minimum, one set of lateral braces is required at the point of intersection of the V-\ntype (or inverted V-type) bracing, unless the beam has sufficient out-of-plane strength and\nstiffness to ensure stability between adjacent brace points.\n10.20.13.4.2 K-type bracing\nK-type braced frames are not permitted for SCBF.\n10.20.13.5 Column splices\nIn addition to meeting the requirements in Sec 10.20.8.4, column splices in SCBF shall be\ndesigned to develop 50 percent of the lesser available flexural strength of the connected\nmembers. The required shear strength shall be (LRFD) or (ASD),\nas appropriate, where is the sum of the∑ n(cid:23)om(cid:14)(cid:5)i/n2al plastic flex∑ur(cid:23)al(cid:14) s(cid:5)t/re1n.5g2ths of the\ncolumns above and bel ∑ ow(cid:23) t(cid:14)h(cid:5)e splice.\n10.20.13.6 Protected zone\nThe protected zone of bracing members in SCBF shall include the center one-quarter of\nthe brace length, and a zone adjacent to each connection equal to the brace depth in the\nplane of buckling. The protected zone of SCBF shall include elements that connect braces\nto beams and columns and shall satisfy the requirements of Sec 10.20.7.4.\nBNBC 2020 Part VI Chapter 10",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.26076,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.26076,
+            83.8923
+          ],
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0,
+          "text": "4042evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "4042 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        100.41288,
+        352.9297,
+        110.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            100.41288,
+            168.96102,
+            110.37288
+          ],
+          "font": "MVZVLT+Calibri",
+          "size": 9.96,
+          "text": "10.20.13.4"
+        },
+        {
+          "bbox": [
+            179.9999,
+            100.7817,
+            352.9297,
+            110.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Specialbracingconfigurationrequirements"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "MVZVLT+Calibri",
+          "size": 9.96
+        },
+        {
+          "characters": 39,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "10.20.13.4 Special bracing configuration requirements"
+    },
+    {
+      "bbox": [
+        125.99738,
+        121.7817,
+        331.94142,
+        131.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99738,
+            121.7817,
+            331.94142,
+            131.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "10.20.13.4.1V-typeandinverted-V-typebracing"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 43,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "10.20.13.4.1 V-type and inverted-V-type bracing"
+    },
+    {
+      "bbox": [
+        125.99699,
+        148.7817,
+        416.75997,
+        158.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99699,
+            148.7817,
+            416.75997,
+            158.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "V-typeandinvertedV-typeSCBFshallmeetthefollowingrequirements:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "V-type and inverted V-type SCBF shall meet the following requirements:"
+    },
+    {
+      "bbox": [
+        125.99699,
+        172.1816,
+        486.04519,
+        182.1417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99699,
+            172.1816,
+            486.04519,
+            182.1417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(1)Therequiredstrengthofbeamsintersectedbybraces,theirconnections,andsupporting"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 79,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "(1) The required strength of beams intersected by braces, their connections, and supporting"
+    },
+    {
+      "bbox": [
+        143.9999,
+        183.7016,
+        485.9241,
+        193.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            183.7016,
+            485.9241,
+            193.6616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "membersshallbedeterminedbasedontheloadcombinationsoftheCodeassuming"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "members shall be determined based on the load combinations of the Code assuming"
+    },
+    {
+      "bbox": [
+        143.9999,
+        195.2216,
+        486.00983,
+        205.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            195.2216,
+            486.00983,
+            205.1816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "thatthebracesprovidenosupportfordeadandliveloads.Forloadcombinationsthat"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "that the braces provide no support for dead and live loads. For load combinations that"
+    },
+    {
+      "bbox": [
+        143.9999,
+        206.6216,
+        485.7973,
+        216.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            206.6216,
+            485.7973,
+            216.5816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "includeearthquakeeffects,theearthquakeeffect,E,onthebeamshallbedetermined"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "include earthquake effects, the earthquake effect, E, on the beam shall be determined"
+    },
+    {
+      "bbox": [
+        143.9999,
+        218.1416,
+        187.19284,
+        228.1016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            218.1416,
+            187.19284,
+            228.1016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "asfollows:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "as follows:"
+    },
+    {
+      "bbox": [
+        143.9999,
+        236.5016,
+        443.32111,
+        246.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            236.5016,
+            443.32111,
+            246.4616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(a)Theforcesinallbracesintensionshallbeassumedtobeequalto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "(a) The forces in all braces in tension shall be assumed to be equal to"
+    },
+    {
+      "bbox": [
+        445.9198,
+        247.9106,
+        481.55976,
+        258.4706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            445.9198,
+            247.9106,
+            452.63374,
+            258.4706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "J"
+        },
+        {
+          "bbox": [
+            452.39947,
+            249.0506,
+            467.01512,
+            256.6106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "%%"
+        },
+        {
+          "bbox": [
+            467.63846,
+            247.9106,
+            474.31024,
+            258.4706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            473.75881,
+            249.0506,
+            478.73892,
+            256.6106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        },
+        {
+          "bbox": [
+            479.39907,
+            247.9106,
+            481.55976,
+            258.4706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 9,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "J% %(cid:1)(cid:10)."
+    },
+    {
+      "bbox": [
+        143.9858,
+        255.2216,
+        485.87438,
+        265.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9858,
+            255.2216,
+            485.87438,
+            265.1816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(b)Theforcesinalladjoiningbracesincompressionshallbeassumedtobeequal"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "(b) The forces in all adjoining braces in compression shall be assumed to be equal"
+    },
+    {
+      "bbox": [
+        166.54628,
+        267.5816,
+        202.86948,
+        277.5416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            166.54628,
+            267.5816,
+            202.86948,
+            277.5416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "to."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "to ."
+    },
+    {
+      "bbox": [
+        176.75764,
+        278.9906,
+        200.0175,
+        289.5506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            176.75764,
+            278.9906,
+            197.0993,
+            289.5506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "0.3H"
+        },
+        {
+          "bbox": [
+            195.12038,
+            280.1306,
+            200.0175,
+            287.6906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 4,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "0.3H(cid:11)"
+    },
+    {
+      "bbox": [
+        125.99705,
+        288.7016,
+        486.16818,
+        298.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99705,
+            288.7016,
+            486.16818,
+            298.6616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(2)Beamsshallbecontinuousbetweencolumns.Bothflangesofbeamsshallbelaterally"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "(2) Beams shall be continuous between columns. Both flanges of beams shall be laterally"
+    },
+    {
+      "bbox": [
+        143.99494,
+        302.5016,
+        486.03034,
+        312.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99494,
+            302.5016,
+            486.03034,
+            312.4616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "braced,withamaximumspacingof,asspecifiedbyEquations6.10.270and"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "braced, with a maximum spacing of , as specified by Equations 6.10.270 and"
+    },
+    {
+      "bbox": [
+        287.27766,
+        313.9106,
+        326.90101,
+        324.4706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            287.27766,
+            313.9106,
+            292.88491,
+            324.4706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            292.91982,
+            315.0506,
+            297.43966,
+            322.6106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            300.95952,
+            313.9106,
+            317.36613,
+            324.4706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "=="
+        },
+        {
+          "bbox": [
+            317.39922,
+            315.0506,
+            326.90101,
+            322.6106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 3,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "=(cid:2) ==(cid:14)(cid:27)"
+    },
+    {
+      "bbox": [
+        143.99194,
+        318.7016,
+        486.03736,
+        328.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99194,
+            318.7016,
+            486.03736,
+            328.6616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "6.10.271ofSec10.15.LateralbracesshallmeettheprovisionsofEquations6.10.291"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "6.10.271 of Sec 10.15. Lateral braces shall meet the provisions of Equations 6.10.291"
+    },
+    {
+      "bbox": [
+        143.99194,
+        332.5016,
+        429.7713,
+        342.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99194,
+            332.5016,
+            429.7713,
+            342.4616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "and6.10.292ofSec10.19,where(LRFD)or"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 35,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "and 6.10.292 of Sec 10.19, where (LRFD) or"
+    },
+    {
+      "bbox": [
+        193.55996,
+        343.9106,
+        486.07389,
+        357.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            193.55996,
+            347.5016,
+            295.01611,
+            357.4616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(ASD),asappropriate,of"
+        },
+        {
+          "bbox": [
+            296.7599,
+            343.9106,
+            305.72939,
+            354.4706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            297.48688,
+            347.5016,
+            305.1862,
+            357.4616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "th"
+        },
+        {
+          "bbox": [
+            305.15991,
+            345.0506,
+            309.15155,
+            352.6106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)"
+        },
+        {
+          "bbox": [
+            305.16726,
+            347.5016,
+            317.06186,
+            357.4616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "eb"
+        },
+        {
+          "bbox": [
+            312.59975,
+            343.9106,
+            320.47308,
+            354.4706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            317.16769,
+            347.5016,
+            325.99389,
+            357.4616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ea"
+        },
+        {
+          "bbox": [
+            323.39911,
+            343.9106,
+            332.3686,
+            354.4706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            326.04805,
+            347.5016,
+            333.73339,
+            357.4616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "m"
+        },
+        {
+          "bbox": [
+            331.8002,
+            345.0506,
+            336.69731,
+            352.6106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)"
+        },
+        {
+          "bbox": [
+            336.12847,
+            347.5016,
+            340.51445,
+            357.4616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "a"
+        },
+        {
+          "bbox": [
+            340.08043,
+            343.9106,
+            347.95377,
+            354.4706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            340.68872,
+            347.5016,
+            350.5481,
+            357.4616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "nd"
+        },
+        {
+          "bbox": [
+            350.75982,
+            343.9106,
+            357.47376,
+            354.4706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "J"
+        },
+        {
+          "bbox": [
+            357.24077,
+            345.0506,
+            362.01716,
+            352.6106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "%"
+        },
+        {
+          "bbox": [
+            362.76126,
+            343.9106,
+            369.0009,
+            354.4706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            373.5617,
+            345.0506,
+            378.33809,
+            352.6106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "%"
+        },
+        {
+          "bbox": [
+            391.6798,
+            347.5016,
+            394.14938,
+            357.4616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "."
+        },
+        {
+          "bbox": [
+            434.9998,
+            343.9106,
+            443.96929,
+            354.4706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            443.39981,
+            345.0506,
+            447.39145,
+            352.6106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)"
+        },
+        {
+          "bbox": [
+            450.83965,
+            343.9106,
+            470.6085,
+            354.4706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "=(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            470.0401,
+            345.0506,
+            474.75612,
+            352.6106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        },
+        {
+          "bbox": [
+            478.20056,
+            343.9106,
+            486.07389,
+            354.4706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 38,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 33,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "(ASD), as appropriate, of (cid:23) th(cid:29)e b = ea (cid:23) m(cid:24) a = nd J%T % . (cid:23)(cid:29) =(cid:23)(cid:26) ="
+    },
+    {
+      "bbox": [
+        143.99776,
+        358.9106,
+        391.76285,
+        369.4706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99776,
+            358.9106,
+            150.7117,
+            369.4706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "J"
+        },
+        {
+          "bbox": [
+            150.48042,
+            360.0506,
+            155.2568,
+            367.6106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "%"
+        },
+        {
+          "bbox": [
+            156.00091,
+            358.9106,
+            162.24055,
+            369.4706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            166.80135,
+            360.0506,
+            171.57773,
+            367.6106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "%"
+        },
+        {
+          "bbox": [
+            172.20107,
+            358.9106,
+            359.44998,
+            369.4706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "/1.5(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)"
+        },
+        {
+          "bbox": [
+            358.92037,
+            360.0506,
+            363.74203,
+            367.6106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            367.2006,
+            358.9106,
+            391.76285,
+            369.4706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "=1.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 18,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "J%T %/1.5 (cid:25)(cid:27) =1.0"
+    },
+    {
+      "bbox": [
+        125.98848,
+        369.7016,
+        485.82354,
+        379.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98848,
+            369.7016,
+            485.82354,
+            379.6616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Asaminimum,onesetoflateralbracesisrequiredatthepointofintersectionoftheV-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "As a minimum, one set of lateral braces is required at the point of intersection of the V-"
+    },
+    {
+      "bbox": [
+        125.98848,
+        384.7016,
+        485.91186,
+        394.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98848,
+            384.7016,
+            485.91186,
+            394.6616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "type(orinvertedV-type)bracing,unlessthebeamhassufficientout-of-planestrengthand"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 79,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "type (or inverted V-type) bracing, unless the beam has sufficient out-of-plane strength and"
+    },
+    {
+      "bbox": [
+        125.98848,
+        399.7016,
+        357.91727,
+        409.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98848,
+            399.7016,
+            357.91727,
+            409.6616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "stiffnesstoensurestabilitybetweenadjacentbracepoints."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "stiffness to ensure stability between adjacent brace points."
+    },
+    {
+      "bbox": [
+        125.98848,
+        420.7015,
+        248.65972,
+        430.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98848,
+            420.7015,
+            248.65972,
+            430.6616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "10.20.13.4.2K-typebracing"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "10.20.13.4.2 K-type bracing"
+    },
+    {
+      "bbox": [
+        125.99699,
+        441.7015,
+        326.3542,
+        451.6615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99699,
+            441.7015,
+            326.3542,
+            451.6615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "K-typebracedframesarenotpermittedforSCBF."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "K-type braced frames are not permitted for SCBF."
+    },
+    {
+      "bbox": [
+        125.9999,
+        462.33298,
+        247.80502,
+        472.6615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            462.33298,
+            168.96102,
+            472.29298
+          ],
+          "font": "MVZVLT+Calibri",
+          "size": 9.96,
+          "text": "10.20.13.5"
+        },
+        {
+          "bbox": [
+            185.9999,
+            462.7015,
+            247.80502,
+            472.6615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Columnsplices"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "MVZVLT+Calibri",
+          "size": 9.96
+        },
+        {
+          "characters": 13,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "10.20.13.5 Column splices"
+    },
+    {
+      "bbox": [
+        125.99699,
+        481.6615,
+        485.96474,
+        491.6215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99699,
+            481.6615,
+            485.96474,
+            491.6215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "InadditiontomeetingtherequirementsinSec10.20.8.4,columnsplicesinSCBFshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "In addition to meeting the requirements in Sec 10.20.8.4, column splices in SCBF shall be"
+    },
+    {
+      "bbox": [
+        125.99699,
+        494.6215,
+        485.92135,
+        504.5815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99699,
+            494.6215,
+            485.92135,
+            504.5815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "designedtodevelop50percentofthelesseravailableflexuralstrengthoftheconnected"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "designed to develop 50 percent of the lesser available flexural strength of the connected"
+    },
+    {
+      "bbox": [
+        125.99699,
+        506.8615,
+        485.95067,
+        516.8215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99699,
+            506.8615,
+            485.95067,
+            516.8215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "members.Therequiredshearstrengthshallbe(LRFD)or(ASD),"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "members. The required shear strength shall be (LRFD) or (ASD),"
+    },
+    {
+      "bbox": [
+        125.98641,
+        517.9105,
+        485.8482,
+        530.3815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98641,
+            520.4215,
+            317.83379,
+            530.3815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "asappropriate,whereisthesumofthe"
+        },
+        {
+          "bbox": [
+            314.7599,
+            517.9105,
+            322.22217,
+            528.4705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "∑"
+        },
+        {
+          "bbox": [
+            321.60818,
+            520.4215,
+            326.54734,
+            530.3815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "n"
+        },
+        {
+          "bbox": [
+            323.87954,
+            518.2705,
+            332.84903,
+            528.8305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            326.5283,
+            520.4215,
+            339.37388,
+            530.3815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "om"
+        },
+        {
+          "bbox": [
+            332.27955,
+            519.4105,
+            340.8902,
+            526.9705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            339.24891,
+            520.4215,
+            341.99508,
+            530.3815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "i"
+        },
+        {
+          "bbox": [
+            341.51996,
+            518.2705,
+            346.68453,
+            528.8305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "/"
+        },
+        {
+          "bbox": [
+            342.12897,
+            520.4215,
+            347.06814,
+            530.3815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "n"
+        },
+        {
+          "bbox": [
+            346.67754,
+            518.2705,
+            354.35061,
+            528.8305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            347.04919,
+            520.4215,
+            403.11296,
+            530.3815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "alplasticflex"
+        },
+        {
+          "bbox": [
+            400.5598,
+            517.9105,
+            408.02207,
+            528.4705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "∑"
+        },
+        {
+          "bbox": [
+            403.09401,
+            520.4215,
+            411.30371,
+            530.3815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ur"
+        },
+        {
+          "bbox": [
+            409.67944,
+            518.2705,
+            418.64893,
+            528.8305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            411.37433,
+            520.4215,
+            418.56074,
+            530.3815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "al"
+        },
+        {
+          "bbox": [
+            418.07945,
+            519.4105,
+            422.82565,
+            526.9705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)"
+        },
+        {
+          "bbox": [
+            422.17486,
+            520.4215,
+            426.01753,
+            530.3815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "s"
+        },
+        {
+          "bbox": [
+            422.87955,
+            519.4105,
+            426.6901,
+            526.9705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            426.01753,
+            520.4215,
+            428.76371,
+            530.3815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "t"
+        },
+        {
+          "bbox": [
+            427.31986,
+            518.2705,
+            432.48443,
+            528.8305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "/"
+        },
+        {
+          "bbox": [
+            428.7777,
+            520.4215,
+            436.52378,
+            530.3815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "re"
+        },
+        {
+          "bbox": [
+            432.47744,
+            518.2705,
+            438.31656,
+            528.8305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            436.69804,
+            520.4215,
+            441.6372,
+            530.3815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "n"
+        },
+        {
+          "bbox": [
+            438.36048,
+            518.2705,
+            446.3603,
+            528.8305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": ".5"
+        },
+        {
+          "bbox": [
+            441.73827,
+            520.4215,
+            446.67743,
+            530.3815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "g"
+        },
+        {
+          "bbox": [
+            446.28424,
+            518.2705,
+            453.95731,
+            528.8305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            446.65849,
+            520.4215,
+            485.8482,
+            530.3815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "thsofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 25,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 68,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "as appropriate, where is the sum of the∑ n(cid:23)om(cid:14)(cid:5)i/n2al plastic flex∑ur(cid:23)al(cid:14) s(cid:5)t/re1n.5g2ths of the"
+    },
+    {
+      "bbox": [
+        125.9952,
+        531.4705,
+        273.07328,
+        544.6615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9952,
+            534.7015,
+            217.90756,
+            544.6615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "columnsaboveandbel"
+        },
+        {
+          "bbox": [
+            217.4399,
+            531.4705,
+            224.90217,
+            542.0305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "∑"
+        },
+        {
+          "bbox": [
+            217.92155,
+            534.7015,
+            230.21394,
+            544.6615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ow"
+        },
+        {
+          "bbox": [
+            226.55954,
+            531.8305,
+            235.52903,
+            542.3905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            232.56212,
+            534.7015,
+            235.30829,
+            544.6615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "t"
+        },
+        {
+          "bbox": [
+            234.95955,
+            532.9705,
+            239.70575,
+            540.5305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)"
+        },
+        {
+          "bbox": [
+            235.44228,
+            534.7015,
+            240.38145,
+            544.6615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            239.75965,
+            532.9705,
+            243.5702,
+            540.5305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            240.3625,
+            534.7015,
+            273.07328,
+            544.6615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "esplice."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 9,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 30,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "columns above and bel ∑ ow(cid:23) t(cid:14)h(cid:5)e splice."
+    },
+    {
+      "bbox": [
+        125.9999,
+        555.33298,
+        245.10821,
+        565.6615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            555.33298,
+            168.96102,
+            565.29298
+          ],
+          "font": "MVZVLT+Calibri",
+          "size": 9.96,
+          "text": "10.20.13.6"
+        },
+        {
+          "bbox": [
+            185.9999,
+            555.7015,
+            245.10821,
+            565.6615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Protectedzone"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "MVZVLT+Calibri",
+          "size": 9.96
+        },
+        {
+          "characters": 13,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "10.20.13.6 Protected zone"
+    },
+    {
+      "bbox": [
+        125.99699,
+        575.6215,
+        485.94381,
+        585.5815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99699,
+            575.6215,
+            485.94381,
+            585.5815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "TheprotectedzoneofbracingmembersinSCBFshallincludethecenterone-quarterof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "The protected zone of bracing members in SCBF shall include the center one-quarter of"
+    },
+    {
+      "bbox": [
+        125.99699,
+        589.6615,
+        486.07844,
+        599.6215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99699,
+            589.6615,
+            486.07844,
+            599.6215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "thebracelength,andazoneadjacenttoeachconnectionequaltothebracedepthinthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "the brace length, and a zone adjacent to each connection equal to the brace depth in the"
+    },
+    {
+      "bbox": [
+        125.99203,
+        603.7015,
+        486.01951,
+        613.6615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99203,
+            603.7015,
+            486.01951,
+            613.6615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "planeofbuckling.TheprotectedzoneofSCBFshallincludeelementsthatconnectbraces"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "plane of buckling. The protected zone of SCBF shall include elements that connect braces"
+    },
+    {
+      "bbox": [
+        125.99699,
+        617.6215,
+        419.84832,
+        627.5815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99699,
+            617.6215,
+            419.84832,
+            627.5815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "tobeamsandcolumnsandshallsatisfytherequirementsofSec10.20.7.4."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "to beams and columns and shall satisfy the requirements of Sec 10.20.7.4."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 38,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 10"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 994,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "4042 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   10.20.13.4 Special bracing configuration requirements 10.20.13.4.1  V-type and inverted-V-type bracing V-type and inverted V-type SCBF shall meet the following requirements: (1) The required strength of beams intersected by braces, their connections, and supporting members shall be determined based on the load combinations of the Code assuming that the braces provide no support for dead and live loads. For load combinations that include earthquake effects, the earthquake effect, E, on the beam shall be determined as follows: (a)  The forces in all braces in tension shall be assumed to be equal to J% %(cid:1)(cid:10). (b)  The forces in all adjoining braces in compression shall be assumed to be equal to 0.3H(cid:11). (2) Beams shall be continuous between columns. Both flanges of beams shall be laterally braced, with a maximum spacing of =(cid:2)==(cid:14)(cid:27), as specified by Equations 6.10.270 and 6.10.271 of Sec 10.15. Lateral braces shall meet the provisions of Equations 6.10.291 and 6.10.292 of Sec 10.19, where (cid:23)(cid:29)=(cid:23)(cid:24)=J%T % (LRFD) or (cid:23)(cid:29)=(cid:23)(cid:26)=J%T %/1.5 (ASD), as appropriate, of the beam and (cid:25)(cid:27)=1.0. As a minimum, one set of lateral braces is required at the point of intersection of the V-type (or inverted V-type) bracing, unless the beam has sufficient out-of-plane strength and stiffness to ensure stability between adjacent brace points. 10.20.13.4.2  K-type bracing K-type braced frames are not permitted for SCBF. 10.20.13.5 Column splices In addition to meeting the requirements in Sec 10.20.8.4, column splices in SCBF shall be designed to develop 50 percent of the lesser available flexural strength of the connected members. The required shear strength shall be ∑(cid:23)(cid:14)(cid:5)/2 (LRFD) or∑(cid:23)(cid:14)(cid:5)/1.52 (ASD), as appropriate, where ∑(cid:23)(cid:14)(cid:5) is the sum of the nominal plastic flexural strengths of the columns above and below the splice. 10.20.13.6 Protected zone The protected zone of bracing members in SCBF shall include the center one-quarter of the brace length, and a zone adjacent to each connection equal to the brace depth in the plane of buckling. The protected zone of SCBF shall include elements that connect braces to beams and columns and shall satisfy the requirements of Sec 10.20.7.4. BNBC 2020Part VIChapter 10",
+  "raw_text": "4042 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n10.20.13.4 Special bracing configuration requirements\n10.20.13.4.1 V-type and inverted-V-type bracing\nV-type and inverted V-type SCBF shall meet the following requirements:\n(1) The required strength of beams intersected by braces, their connections, and supporting\nmembers shall be determined based on the load combinations of the Code assuming\nthat the braces provide no support for dead and live loads. For load combinations that\ninclude earthquake effects, the earthquake effect, E, on the beam shall be determined\nas follows:\n(a) The forces in all braces in tension shall be assumed to be equal to\nJ% %(cid:1)(cid:10).\n(b) The forces in all adjoining braces in compression shall be assumed to be equal\nto .\n0.3H(cid:11)\n(2) Beams shall be continuous between columns. Both flanges of beams shall be laterally\nbraced, with a maximum spacing of , as specified by Equations 6.10.270 and\n=(cid:2) ==(cid:14)(cid:27)\n6.10.271 of Sec 10.15. Lateral braces shall meet the provisions of Equations 6.10.291\nand 6.10.292 of Sec 10.19, where (LRFD) or\n(ASD), as appropriate, of (cid:23) th(cid:29)e b = ea (cid:23) m(cid:24) a = nd J%T % . (cid:23)(cid:29) =(cid:23)(cid:26) =\nJ%T %/1.5 (cid:25)(cid:27) =1.0\nAs a minimum, one set of lateral braces is required at the point of intersection of the V-\ntype (or inverted V-type) bracing, unless the beam has sufficient out-of-plane strength and\nstiffness to ensure stability between adjacent brace points.\n10.20.13.4.2 K-type bracing\nK-type braced frames are not permitted for SCBF.\n10.20.13.5 Column splices\nIn addition to meeting the requirements in Sec 10.20.8.4, column splices in SCBF shall be\ndesigned to develop 50 percent of the lesser available flexural strength of the connected\nmembers. The required shear strength shall be (LRFD) or (ASD),\nas appropriate, where is the sum of the∑ n(cid:23)om(cid:14)(cid:5)i/n2al plastic flex∑ur(cid:23)al(cid:14) s(cid:5)t/re1n.5g2ths of the\ncolumns above and bel ∑ ow(cid:23) t(cid:14)h(cid:5)e splice.\n10.20.13.6 Protected zone\nThe protected zone of bracing members in SCBF shall include the center one-quarter of\nthe brace length, and a zone adjacent to each connection equal to the brace depth in the\nplane of buckling. The protected zone of SCBF shall include elements that connect braces\nto beams and columns and shall satisfy the requirements of Sec 10.20.7.4.\nBNBC 2020 Part VI Chapter 10",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

@@ -1,0 +1,36 @@
+- [2.8.6 · Steel Fasteners](../records/b8/b8f05bb99f883b1631f2486f73fa6727cbb2e831ed547f6e8e285a1dca6c1c1e.json) · PDF 44
+- [2.8.7 · Welding Electrodes and Wires](../records/d5/d5f9d78aca8b696f5551b52220e592c8de38d5984ba039be623081fbd74c3e01.json) · PDF 46
+- [2.9 · Timber & Wood Products](../records/83/83ac4d0bf4aa69f29c6630f1bb5dd7ce5bd218fadadaa4b33363c5d078355fb4.json) · PDF 48
+- [2.9.1 · Timber Types and Properties](../records/05/05f80c3ab1280e74613e68bf8757e2f7c1d7f7ebfda5b9150d2bd19c392cd7ce.json) · PDF 48
+- [2.9.2 · Plywood](../records/fe/fe266c20d375b7edfa21dae1f1fec449ddfffe2ee7d2ff6624108bc0365a2eda.json) · PDF 49
+- [2.9.3 · Particle Boards and Fibre Boards](../records/7f/7f7a36495ffba35ee0dd731ae5cf8472546d3623d8ea83e7dcb5d0e9cf926dad.json) · PDF 49
+- [2.9.4 · Adhesives and Glues](../records/63/63a355ad84ffa42d5e20546743c7fb04c53302d521d2b994c3921a63ada3ccc2.json) · PDF 51
+- [2.10 · Doors, Windows and Ventilators](../records/85/8561cc7f7aa08fb379fc350c63b379cd7ef9ae890c18a65b80ac2b765db14a90.json) · PDF 52
+- [2.10.1 · Wooden Doors, Windows and Ventilators](../records/95/9512a8a06378a6d268c2752eda812980eca6116077b6380081b3f75aa38f049a.json) · PDF 52
+- [2.10.2 · Metal Doors, Windows Frames and Ventilators](../records/81/81940abd46e733c0bb1eadc3661bbc7113fbd74b9ad925c411a4feb7cc57a810.json) · PDF 53
+- [2.10.3 · Plastic Doors and Windows](../records/d9/d9def17bd4165cc4d67c22f0316b3073a7727772488937528f8cd5455ebff5b3.json) · PDF 54
+- [2.11 · Aluminium and Aluminium Alloys](../records/8f/8fdd33f27a69caf4e30f551d7ef9f926d43b19aa28ebe84e01dab15f0a2e6fe6.json) · PDF 55
+- [2.12 · Builders Hardware](../records/d3/d3cbf12aedb542eb5eacb8e5f124a64f2f0ec602e7c3f725a75ba6a12cd485e7.json) · PDF 57
+- [2.13 · Roof Coverings](../records/28/28af2abe1bad04322a531286343f4352c393225303b5be460aba2ac421b6063a.json) · PDF 59
+- [2.13.1 · Scope](../records/4e/4e39941e721b9e3ba6faa735a37a9543d7f97ff4edc1711552053ddd5b94af75.json) · PDF 59
+- [2.13.2 · Compatibility of Materials](../records/cb/cb73eb6ae5dd8aff2d402ad220a5ba429cff825a872a3d9411aabad017972eed.json) · PDF 59
+- [2.13.3 · Material Specifications and Physical Characteristics](../records/f2/f2ba718c19975927bbc04d1f512143da72548f2fa3dd6a5ed91e753efbfb33fe.json) · PDF 59
+- [2.13.4 · Weather Protection](../records/da/daf08209ffddf380cbdb7b1829dc63c468589ac2ef00028d9489a35e4b662e42.json) · PDF 59
+- [2.13.5 · Wind Resistance](../records/22/22fb2404ca8814ad99406fb611d1771c936f961b1064e2b95ef3239dc17323e4.json) · PDF 59
+- [2.13.6 · Structural and Construction Loads](../records/8f/8f2afd41f1b7dea06ce170c7a7773e90e6b56a6da734df630bc83a4255a35571.json) · PDF 59
+- [2.13.7 · Impact Resistance](../records/6e/6ee9f35e7dff64ae2c02bb8a72a3ef2749a68b917978c4a7e1ba364c26359f2b.json) · PDF 60
+- [2.13.8 · Metal-Sheet Roof Coverings](../records/94/94391e07947f8a845245b56fd91f4301eda58d9b3435b15d795685c8571eda34.json) · PDF 60
+- [2.13.9 · Interlocking Clay or Cement Tile](../records/14/1400c541e8ebdf891fc133931f5ce05fcbaa94e8c240afca695d554db914eb36.json) · PDF 60
+- [2.13.10 · Non-interlocking Clay or Cement Tile](../records/fa/faa1e0b56f67f5f8ad9024a0b4e2a8b0ef55d5b2854c63147ea4ed49efc85cfa.json) · PDF 60
+- [2.13.11 · Roof Insulation](../records/3b/3bfdaf199b8adad1a9e18e8de09c709c350f1083efc429b305be2f9fe3d0a2cc.json) · PDF 60
+- [2.13.12 · Recovering and Replacement of Roof Coverings](../records/68/68d1bf4855be4b7a0371aa6c33ea17c637b3fad3f4c15458d95f5838718817e6.json) · PDF 61
+- [2.13.13 · Reuse of Materials](../records/9c/9ca5a84ba707ed8c71cf53c1d1a748ec3722ddb8ccb3565015be744eba6f5f9a.json) · PDF 61
+- [2.13.14 · Applicable Standards](../records/79/796ad5feddd11b58d0a17b2f2e7a281e9adc7e0626c4314fd5266b115c3dc387.json) · PDF 61
+- [2.14 · Paints and Varnishes](../records/ab/abbf733c2eda07b8da724ec4b61d1b78665ff1b3710e104ca6aa1f92e59feceb.json) · PDF 64
+- [2.14.1 · Water Based Paints and Pigments](../records/81/81ebf7887b76138679972e72a761b3cb271271e6a0af89b4e8291114f63072f8.json) · PDF 64
+- [2.14.2 · Ready Mixed Paints, Enamels and Powder Coatings](../records/c0/c0a598941b893960ee602cdc323cf6b9dc5aecb910167cf4c09dd932369f1ac5.json) · PDF 64
+- [2.14.3 · Thinners and Solvents](../records/90/9074b710912e90e20ec1d6b44c31fdfe594cfab04fa4cf4e4c64eecad2161324.json) · PDF 69
+- [2.14.4 · Varnishes and Lacquers](../records/11/1140bd1b3aa40366fe40545620daac4b9d99aba5708f84abb3b3023a59e64fd7.json) · PDF 69
+- [2.15 · Sanitary Appliances and Water Fittings](../records/df/df4a8a0ac260999c91769a3be2c9b50738993312d152012bb7bdc3c434236cb9.json) · PDF 70
+- [2.15.1 · Sanitary Appliances](../records/24/2455cdab1c930d4d057d4e3e52ca9620d3806198869f8fa5c6221aa4bc0488c2.json) · PDF 70
+- [2.15.2 · Pipes and Pipe Fittings for Water Supply and Sanitation](../records/a3/a3257ed1e0805df1f596edb78c14cafbcf23b460868aae8446af321ea1d75825.json) · PDF 71

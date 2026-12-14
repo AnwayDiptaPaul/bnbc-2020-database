@@ -1,0 +1,1 @@
+- [Area-based FAR · Rupganj and Kaliganj unions › Bulta Union · Rupganj and Kaligan](../../../records/2c/2c6223cbbc671c6d7f0bf9b2c78a1b3438c1c6b3c3ee43688c7ef41576183708.json) · PDF 497

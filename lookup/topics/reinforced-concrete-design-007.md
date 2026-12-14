@@ -1,0 +1,42 @@
+# reinforced-concrete-design
+
+- [If the required dimensions and material properties are determined](../records/56/56ef33c94aff03c565d1c8cf288940a28b62ddc5d2370d334745edfde67a4449.json) · `bnbc:2020:p06:chapter:6:clause:6.11.2.5`
+- [If the specified strength, unit weight, or other properties of the](../records/fc/fc9d2d41ba3a4091cf523d8407661a4e01a75f3e6f729626a552fa47b135b9c6.json) · `bnbc:2020:p06:chapter:6:clause:6.12.2.3`
+- [If there is doubt that a part or all of a structure meets the safety](../records/6b/6b526072f998099d9c5fefe14b8e68a46f689b015d6cd27bdf3f5323de9b3cc9.json) · `bnbc:2020:p06:chapter:6:clause:6.11.1.1`
+- [If, at every section, provided is at least one-third greater than that](../records/7c/7c3b222762833d29caf224bfbddce11ca08ac587de1d8de9ad6bb1878510cdab.json) · `bnbc:2020:p06:chapter:6:clause:6.3.5.3`
+- [In a region where membrane cracking is predicted, the nominal](../records/ad/ad163622c328258b350ee9698fa64decde646920ca25c752187724824a25f25b.json) · `bnbc:2020:p06:chapter:6:clause:6.9.2.10`
+- [In addition to moments calculated for uniform loads according to](../records/a1/a14da7fe690e573ec722796c9c228128ce6f80fc88742f896b9617acee4abaef.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.5.3`
+- [In addition to shears calculated according to Sections 6.5.6.8.1 and](../records/be/be0dc93b4a13baf46ba8ebfe1d5645b213c576ec355ebda35148204235aa18da.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.8.3`
+- [In addition to the minimum reinforcement required by Sec 6.6.3.1, not](../records/2e/2e954ee13c2a3a9de7c29b286235e9c89e2a12e3d2e8fa6c0de9345c67c066cb.json) · `bnbc:2020:p06:chapter:6:clause:6.6.3.7`
+- [In addition to the other requirements of Sec 6.5.3, reinforcement in](../records/2b/2b1bda1b4ac4c537017e9677dbad44d79fdebff210c2091fd8254ab8be4f757b.json) · `bnbc:2020:p06:chapter:6:clause:6.5.3.8.1`
+- [In addition to the requirements for drawings and specifications in](../records/2f/2f692788e542419048200258f9027d0aecb80b2cbcb83918391c62fca1fa62e3.json) · `bnbc:2020:p06:chapter:6:clause:6.10.2.4`
+- [In an end span, total factored static moment, M ,shall be distributed as](../records/07/073db4af9d1f3665ce53c49e3df26db122be52f98b33abad7cc363456c6ebfc2.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.3.3`
+- [In an interior span, total static moment, M ,shall be distributed as](../records/b2/b2564efe191260a752396ae9851faad5c407b9f969b6b574efd6c55cd9476ae5.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.3.2`
+- [In cast-in-place construction, reinforcement required to satisfy Sec](../records/00/0082ca63970818a18c778bbe5e42a289ea5f0da1886a85bec95876438d59d6db.json) · `bnbc:2020:p06:chapter:6:clause:6.8.8.2`
+- [In frames or continuous construction, consideration shall be given to](../records/d0/d0a7efd163d7cacee9e846945bfc61aceb512a81cf3e8c6c466277705f38a406.json) · `bnbc:2020:p06:chapter:6:clause:6.1.11.2`
+- [In precast construction, anchor bolts or suitable mechanical connectors](../records/9e/9e403ca5347f81e154c5d110b4b0b070da4f4fcdbb42e8aa903246696c95b7ef.json) · `bnbc:2020:p06:chapter:6:clause:6.8.8.3`
+- [In regions of anchorage and lap splices, the appearance along the](../records/2c/2cc7107bde95e1fd16b621252ee972875697813084e96d6d8e5db59b5629a831.json) · `bnbc:2020:p06:chapter:6:clause:6.11.5.5`
+- [In regions of high tension, membrane reinforcement shall, if practical,](../records/48/480cfe6f1f6c4213c0408657f99c5d55aa044fe282e164eb7c056b7aa91d59ab.json) · `bnbc:2020:p06:chapter:6:clause:6.9.4.6`
+- [In regions of structural members without transverse reinforcement,](../records/45/458209cdddad0f9128c48f90f45d3ddaaf464ba994685eb18b6e2dd47f227248.json) · `bnbc:2020:p06:chapter:6:clause:6.11.5.4`
+- [In strength computations of composite members, no distinction](../records/5a/5a825ce1863c231f9a930dc5ca13a565e50c99db07f1bf7584b556c8d1c0b5a2.json) · `bnbc:2020:p06:chapter:6:clause:6.12.2.4`
+- [In-plane force paths shall be continuous through both connections](../records/f0/f09b2dfdc547b7223a69269790ce0ee4a09d86d3912a66218a8fcab75fd21aff.json) · `bnbc:2020:p06:chapter:6:clause:6.10.3.2.1`
+- [Individual elements shall be investigated for all critical stages of](../records/77/7740cb7fff0c6b0011a28e7c1c601572c1588afc386ab457fc0595f51b5ca908.json) · `bnbc:2020:p06:chapter:6:clause:6.12.2.2`
+- [Inelastic analysis](../records/0a/0a6d57887f9c8f76779223210a39cccf5c16caf889538e838d3253a0ea79c303.json) · `bnbc:2020:p06:chapter:6:clause:6.9.1.8`
+- [Isolated beams, in which the T-shape is used to provide a flange for](../records/45/456fe4521ef38cdcff0a78b5dbbbc709dd119dd0de0d3c1f906e8b436770dc68.json) · `bnbc:2020:p06:chapter:6:clause:6.1.13.4`
+- [Items Embedded after Concrete Placement](../records/c5/c5885f5cdb5583f181476484ad8f05b17162ae80f78ee93e77589e40a81ede22.json) · `bnbc:2020:p06:chapter:6:clause:6.10.7`
+- [Joist construction not meeting the limitations of Sections 6.1.15.1 to](../records/1f/1fd13c7fcd4a66068c3212141107986991d07efedac1b23d34af0c052ec4f7a0.json) · `bnbc:2020:p06:chapter:6:clause:6.1.14.4`
+- [Lateral ties shall extend completely around the structural steel core.](../records/51/5179b679acc33cdfe499f165ac51bea4a3335a5c233480761f49aaa959305e36.json) · `bnbc:2020:p06:chapter:6:clause:6.3.13.8.2`
+- [Lateral ties shall have a diameter not less than 0.02 times the greatest](../records/65/659eccc957bcfe8023788df04cc9a88c1e01fe3a3ceef76fac2f167c79bde836.json) · `bnbc:2020:p06:chapter:6:clause:6.3.13.8.3`
+- [Lightweight Concrete](../records/99/992374db5640ce3aaf63dd07e41aa694d15491e8e0163df95115b0256de3467d.json) · `bnbc:2020:p06:chapter:6:clause:6.1.8`
+- [Limitations](../records/23/2377156487caef34cf7b59db14890652009dc80d2237d15e3b88ba639635caba.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.1`
+- [Limits of section](../records/8a/8aa79ff9ecf21e4456256b70ec6be09e623e6c9d62f726b3aa665aee469ca90e.json) · `bnbc:2020:p06:chapter:6:clause:6.3.8.4`
+- [List of Related Appendices](../records/f1/f1cae40f155b7b9b4a083db68c0462a6063045d8da4ecf9f90855adf06967b61.json) · `bnbc:2020:p06:chapter:6:clause:6.13`
+- [Live Load Arrangement](../records/86/86d4e9a4ed232c17f755999d4900961f9de3cd441db39a642a7983ad5a86e7d6.json) · `bnbc:2020:p06:chapter:6:clause:6.1.12`
+- [Load arrangement](../records/31/3186d938e00bed424c71f3240f366c06e0b36540b95f9ccb9c9f2c4a4a636c74.json) · `bnbc:2020:p06:chapter:6:clause:6.11.3.1`
+- [Load intensity](../records/4a/4acb00d880558857fa13ae5e862c23265abc313bf56a9271a7d08d481bb0baec.json) · `bnbc:2020:p06:chapter:6:clause:6.11.3.2`
+- [Load Test Procedure](../records/2a/2a0c2d62060ab899a7891464114ed65ef3864445c5196bb490b9d39bdb2f8e36.json) · `bnbc:2020:p06:chapter:6:clause:6.11.3`
+- [Load tests shall be conducted in such a way as to provide for safety](../records/67/67e02ea03f1aadb37d7a68a8b70026b2500300815623f592d1de3dd2f871fa3c.json) · `bnbc:2020:p06:chapter:6:clause:6.11.7.1`
+- [Loading](../records/29/290ed28f50927e765fba74511e43c3feec71fff7676448df7baf5da1fb23c5eb.json) · `bnbc:2020:p06:chapter:6:clause:6.1.4:at:pdf-0423-line-0027`
+- [Loading](../records/cb/cbe7cf15f724134e1fa591b9ceeedfd4489654c3fddb937ddbd8ff9fbf195b92.json) · `bnbc:2020:p06:chapter:6:clause:6.7.1.2`
+- [Loading Criteria](../records/21/21e21d67dfcdb382f6ca6d83115cadeb9d1e0cb6fe5b67f1ffe6234dab3c4e72.json) · `bnbc:2020:p06:chapter:6:clause:6.11.4`
+- [Loads and Reactions](../records/77/770e7238fc8b9a5e012fb70d8646600215258289843f9acf82061e2641a87fc1.json) · `bnbc:2020:p06:chapter:6:clause:6.8.2`

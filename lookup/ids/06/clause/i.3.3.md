@@ -1,0 +1,1 @@
+- [If the specified value of βs in Sec I.3.2.2(a) is used, the axis of the strut sh](../../../records/c9/c98584529332f3317d7ea91cc04f0b2d99762c12481f1641befd77df035414ab.json) · PDF 1223

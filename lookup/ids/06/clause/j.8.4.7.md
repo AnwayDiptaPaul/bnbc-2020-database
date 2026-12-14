@@ -1,0 +1,1 @@
+- [Shear strength Vc may be computed more accurately by](../../../records/ff/ffa42ba7583c0ee2297a24aef74d2f2fe50caecf3f81706298a82345dfc0294e.json) · PDF 1253

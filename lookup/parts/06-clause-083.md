@@ -1,0 +1,36 @@
+- [11.7.6 · Penetration of Nails](../records/37/377e18ae68297a3c56bbd3b117ffb5a1a62abe5b2ebfdabc6d01440bafe0ff2d.json) · PDF 1042
+- [11.7.6.1 · For a lap joint when the nails are driven from the side of the thinner member,](../records/97/970d844667a99a686ac33669c7c918ab40fc378c6d298b957393c5de5ea2d4ac.json) · PDF 1042
+- [11.7.6.2 · For butt joints the nails shall be driven through the entire thickness of the jo](../records/85/854fdff7de39b0ad4893320c09b5015ac031dfbf84183df6bd8826be2e347299.json) · PDF 1042
+- [11.7.7 · Design Considerations](../records/74/7495d50e6e376a974b23e597e3e9bcb208c342ace4e861fb9073f82f081d6e93.json) · PDF 1042
+- [11.7.7.1 · Where a number of nails are used in a joint, the allowable load in lateral resis](../records/e1/e177d56060744cfcad8edef17f590b60ac73a0f679044c8703689e51e99b850c.json) · PDF 1042
+- [11.7.7.2 · Nails shall, as far as practicable, be arranged so that the line of force in a](../records/bf/bf6da38a864c19eef0ce5c55127c0906dd6380f1ff0428c15df11015a2184019.json) · PDF 1043
+- [11.7.7.3 · Adjacent nails shall preferably be driven from opposite faces, that is, the nail](../records/79/79e8209b859e93a7afd7ba6d4f0f7894ddf52adaa095b0dfcc5d5e27489e60b2.json) · PDF 1043
+- [11.7.7.4 · For a rigid joint, a minimum of 2 nails for nodal joints and 4 nails for](../records/d5/d5145c1cdbba5eb09069b6b4a5a0679b4b334265e015529c1c3d007547b4a7f2.json) · PDF 1043
+- [11.7.7.5 · Two nails in a horizontal row are better than using the same number of nails in](../records/e2/e2262cb4d10f75c2d01868be8c74ae1cb5d7c5bdd8ffb2890c0126d84e9993fa.json) · PDF 1043
+- [11.7.8 · Special Consideration in Nail-Jointed Truss Construction](../records/7f/7f436458dce0ec91c8bf38e10764df45fdeeb1b8cadfa870c75acf050f9de27f.json) · PDF 1043
+- [11.7.8.1 · The initial upward camber provided at the centre of the lower chord of nail-join](../records/f3/f3ff22994dfbaa7030bec1302f2b7c86ecb2a93cd87bcbc27488be864fda0754.json) · PDF 1043
+- [11.7.8.2 · The total combined thickness of the gusset or splice plates on either side of th](../records/11/115d233dc41633c92dc4709e7399bbeb3f7bfdc231c901a07eda4d8d6f0312fd.json) · PDF 1043
+- [11.7.8.3 · The total combined thickness of all spacer blocks or plates or both including ou](../records/ea/ea8b1010672ee0c1714e6f8cc96bb454c4b4c48585c8363dc15a39a60377c16f.json) · PDF 1043
+- [11.8 · DESIGN OF NAIL LAMINATED TIMBER BEAMS](../records/1c/1c5d6dd537beadafbd899be7e05e73cdfe2c058596b5231136ea070d20e78eba.json) · PDF 1048
+- [11.8.1 · Method of Arrangement](../records/df/df413672a938eb4bdd143443e8ec83e8c2dc7a42d1bb745c802ca762c9cd8876.json) · PDF 1048
+- [11.8.1.1 · The beam is made up of 20 mm to 30 mm thick planks placed vertically with](../records/b3/b304aa5b725f40078ceccf1a2a4fc527bc878284fd127b4d60df7c59610b1fe7.json) · PDF 1048
+- [11.8.1.2 · The advantage in laminations lies in dimensional stability, dispersal of defects](../records/a9/a95af893c2a257b3f8f6fd915c2a06641e3a9969a6d57c8b8e5e3406eb66a802.json) · PDF 1048
+- [11.8.2 · Sizes of Planks and Beams](../records/d2/d2a5db004c2439850e82be86960c0b5b8f84da76e65349bc78d14668d6698d7b.json) · PDF 1048
+- [11.8.2.1 · The plank thickness for fabrication of nailed laminated beams recommended are](../records/00/005a90d68dca6b8c34451a4b71d0cfe476ae30677d592e612078670a321eb5ef.json) · PDF 1048
+- [11.8.2.2 · In case of nailed laminated timber beam the maximum depth and length of planks](../records/01/01ae65f414688be9949c2f51e1c1bc7b1163a734407d875a242fb102e0cd0c6c.json) · PDF 1048
+- [11.8.2.3 · In order to obtain the overall width of the beam, the number and thickness of](../records/a4/a441974ad554d2048c85e2befc08da003e9efdc701180d4b9db2cad717ff74d8.json) · PDF 1048
+- [11.8.3 · Design Considerations](../records/fa/fa43a0f79fef9314b0f488bf7ef176b7651263a408862da7b36ec0f3d36e3516.json) · PDF 1049
+- [11.8.3.1 · Nail laminated beams shall be designed in accordance with Sec 11.6.](../records/7b/7b57484980ae3d94a08d053cfaabd4c4a67f5841bd971b78c2868758f476eba7.json) · PDF 1049
+- [11.8.3.1.1 · The deflection in the case of nailed laminated timber beams, joists, purlins,](../records/8e/8e420c95a82a45f0e8d6c2533ef52c2725a410304a61b5145fa264764b6db1be.json) · PDF 1049
+- [11.8.3.2 · Permissible lateral strength of mild steel wire nails shall be as given in Table](../records/52/528a5bc35f4e5e5665416f84a9439fbd9067817fca916c7964775052046bb95a.json) · PDF 1049
+- [11.8.3.3 · Arrangement of nails](../records/f9/f94d9c9695fd6c3ebb79aa17cb05469ebde0e6a17746a196891341d9116c609c.json) · PDF 1049
+- [11.8.3.3.1 · A minimum number of four nails in a vertical row at regular interval not](../records/35/35820cd22b0e0ca5eff87375c4fd4643cea197c3781b2d31bdbc9df9b6548e3d.json) · PDF 1049
+- [11.8.3.3.2 · Shear shall be calculated at various points of the beam and ［the number of nails](../records/a6/a6deae8af5960aba597947c951872916769992d1f1baa9a0a384ec49231c6a7c.json) · PDF 1049
+- [11.8.3.3.3 · If the depth of the beam is more, then the vertical intermediate spacing of nail](../records/dd/dd90ca8f1a680477dc0787d07d65f88833cb6808d32b9c7e25b3a7a1034aded2.json) · PDF 1050
+- [11.8.3.3.4 · If the nails required at a point are more than that can be accommodated in a](../records/b6/b6a34e677bfab95b99cef298ecec04cac13615b035abf7278b65c2fa2afd0585.json) · PDF 1050
+- [11.8.3.3.5 · For nailed laminated beam minimum depth of 100 mm for 3.55 mm and 4 mm](../records/ed/ed0325e47654a4b5eab83d7f0b54a6dcbf452b091b1856d01d2555dc80a6f80f.json) · PDF 1050
+- [11.9 · Design of Bolted Construction Joints](../records/e4/e45c308eec8d89e38abc129f49196c1c98970b5b2cd081a3fa6e539b8ddd2bb1.json) · PDF 1050
+- [11.9.1 · General](../records/05/0549a547c96f236716db854ab22354dd14ee341daf493f96b7ad5218fa6f49ec.json) · PDF 1050
+- [11.9.2 · Design Considerations](../records/10/10320016a17927333580d6452dd25c290ca0b6947f30e6d2eb321f62640711fc.json) · PDF 1050
+- [11.9.2.1 · Bolted timber construction shall be designed in accordance with 6. The concept](../records/54/54d8732359a700c3dcd8e0547fc1b2800a4f876b2b8be37451229cf1bde3ef15.json) · PDF 1050
+- [11.9.2.2 · Bolt bearing strength of wood](../records/78/78d4030c1a4791d4d94efed798ac59e73ccd4d943162f05a879a78b821572025.json) · PDF 1050

@@ -1,0 +1,1 @@
+- [The angle, θ, between the axes of any strut and any tie entering a single node](../../../records/a8/a8928f5048022bc2f377b6645428720a912f1cadac6130f8d7c242ea50a743d1.json) · PDF 1221

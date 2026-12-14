@@ -1,0 +1,36 @@
+- [13.1.3.1 · Resistance prior to composite action](../records/0b/0b7de0733a4f21c2c271d8b40d6ea2605c8f50a32abe15f427deca5d2eea4b0c.json) · PDF 1104
+- [13.1.3.2 · Nominal strength of composite sections](../records/1c/1c61a5356447856de9c661c88ffbe8fa8f3809f84b0cc446a41f947ccd285c37.json) · PDF 1104
+- [13.1.3.2.1 · Plastic stress distribution method](../records/05/0588061f253740f46b1a2466485baf98f9587a29593d90ec95163d28b32bf2c5.json) · PDF 1104
+- [13.1.3.2.2 · Strain-compatibility method](../records/be/be48fe3255911384520209e190b7142eb6fd1b43a50e5a6aef626231f5040f7b.json) · PDF 1104
+- [13.1.3.2.3 · Shear connectors](../records/87/876f31ced0e924a2e480293f7f76c1f9ab5e23b60fffd14feab8bc8d677e87de.json) · PDF 1104
+- [13.2 · Design of Composite Axial Members](../records/c5/c54f6a6526a0f36280abbcde03f7d41d64461e70336ae5c26d03fc921d0f2f03.json) · PDF 1104
+- [13.2.1 · Encased Composite Columns](../records/02/02f8f21f6e0643ac82e3fdbebfeb9d80edceba221b8159a22787629ad7a1994b.json) · PDF 1105
+- [13.2.1.1 · Scope](../records/21/212a40102391642d4ec126071701fb1c859f4efa9b53ade3dbb91b378d0bff1f.json) · PDF 1105
+- [13.2.1.2 · Compressive strength](../records/86/865e6bc5fe9ef62c3dac04164de1563555c750f53cb001e08c84bae6288b3392.json) · PDF 1105
+- [13.2.1.3 · Tensile strength](../records/cb/cb51512a223206b862340a504045aa93cfd3d900c4f1aabbc90e28ae7d6ae52e.json) · PDF 1107
+- [13.2.1.4 · Shear strength](../records/b6/b629de17640a4e8aa542694ea21517e8fb0abb1858855a4a5dbf5e84c0be4212.json) · PDF 1107
+- [13.2.1.5 · Load transfer](../records/15/159334cababb77c3503c82438be30c87bd34540740a20966ca78ca0f930c0320.json) · PDF 1107
+- [13.2.1.6 · Detailing requirements](../records/76/768fd701884c54b2f1890840b30e037879390abb3a8abafd2a9627d3b2845a08.json) · PDF 1108
+- [13.2.1.6.1 · Longitudinal bars](../records/94/9444c72f1bea6d50b897d61b83f9195b1333b4b0e8b57ef9193cdc9836c6566f.json) · PDF 1108
+- [13.2.1.6.2 · Lateral ties](../records/33/33b9a4e8547860cd038946fd3aa79c8cd005216252eb50c2364a81658cbc8ab6.json) · PDF 1108
+- [13.2.1.6.3 · Shear connectors](../records/f3/f31a4bf6fd0e92fba177fbea4a3db5acffef642ea47f64ee029ee716d6ca28db.json) · PDF 1109
+- [13.2.1.6.4 · Columns with multiple built-up shapes](../records/d9/d932528126d2626e776217a9c39a0f7a65b8d20aaf65f905d1d98d3e80a6ebc9.json) · PDF 1109
+- [13.2.1.7 · Strength of stud shear connectors](../records/4b/4b642f11b8f3b7c407383c5621c599a7801cecc09d9f3b898ab1b490d141f3d5.json) · PDF 1109
+- [13.2.2 · Concrete Filled Hollow Structural Section](../records/67/6707b26a5b6c984210f9f5f38b4dfaaa01f322c6fdbc045c526ad1eda8563081.json) · PDF 1109
+- [13.2.2.1 · Scope](../records/5c/5c15ad530a0c31daad8e8a8c4895ebcdb1b690ad0e4f5b300e92473bb9578fc1.json) · PDF 1109
+- [13.2.2.2 · Compressive strength](../records/8e/8e69d3fbb77c5fbd2e684259153857af28cfa45381b4d3de635b023bffab652d.json) · PDF 1110
+- [13.2.2.3 · Tensile strength](../records/5b/5bd38523797c552a5dfaac9159ca5dc5f8683630ad5e0dc000853f68924fe72f.json) · PDF 1110
+- [13.2.2.4 · Shear strength](../records/24/24c7a560441bb0ad14e13a7972f79d7f204ab91ff812cb150f2a7344492b0f5c.json) · PDF 1110
+- [13.2.2.5 · Load transfer](../records/51/518fea2890910d4ac42c46977cc168dda4edd1fb427724a0fce541b98265fbbf.json) · PDF 1110
+- [13.2.2.6 · Detailing requirements](../records/f0/f0df466edb08c1c9c8e3774b1d6a3aa166b2d7b08876f292ed720df22727d08c.json) · PDF 1111
+- [13.3 · Design of Composite Flexural Members](../records/e3/e373949b8e2fda30a0137b6c8c286ff720bdd81323f579a4cbdb72b448d99d2a.json) · PDF 1111
+- [13.3.1 · General](../records/7b/7bb2f1a3cd08d243ca4c9e3715bc9c1ea39665c663e6be8799f26cdc5c5dc820.json) · PDF 1111
+- [13.3.1.1 · Deflections](../records/38/38d4a01317a13cf9a9b4ec7db680ff862dd777361398ff844c1c5ff881364760.json) · PDF 1111
+- [13.3.1.2 · Design effective width of concrete](../records/ee/ee992f500be01ac5f49d1b692919e25a6ee729f910a09b10b799ed4545c1b095.json) · PDF 1113
+- [13.3.1.3 · Shear strength](../records/88/88e342a6184edb972baa94d851d65d5604410eb4ce56b904e4e4bf2df17996f6.json) · PDF 1113
+- [13.3.1.4 · Strength during construction](../records/06/066e205ef7294c714137733006cabf7e1475091b6f7f5908e81f395746170a4c.json) · PDF 1114
+- [13.3.2 · Strength of Composite Beams with Shear Connectors](../records/b7/b76dccda7ca1fc02c514849deab3545b893856d5f22d06ab02a6745f3891e939.json) · PDF 1114
+- [13.3.2.1 · Positive flexural strength](../records/06/0617f9fe226eda638079ef08c29e2f994cf82561439e5db8c230ea0be2c76274.json) · PDF 1114
+- [13.3.2.2 · Negative flexural strength](../records/99/99adc712ea48156f87a6e431e16eebd1e5ff7b7c6d700198351f531866ee1a0f.json) · PDF 1114
+- [13.3.2.3 · Strength of composite beams with formed steel deck](../records/20/20c126127b4bc0fd8111210d9a0d340d505e0ce7c49417040aa4edf0ad5441f1.json) · PDF 1115
+- [13.3.2.3.1 · General](../records/6a/6a08990865a2169e1939d16f8f5a5c157ff860d6bccb89cca46c7ae74f3aba59.json) · PDF 1115

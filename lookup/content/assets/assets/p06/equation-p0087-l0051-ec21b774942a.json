@@ -1,0 +1,163 @@
+{
+  "bbox": [
+    198.00137,
+    644.80042,
+    450.0479,
+    657.88042
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 51,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.16:at:pdf-0087-line-0051",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.16",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.16",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 87,
+  "raw_line_sha256": "9b22f34607614fc76c90c247bce3869a31aac1a07195bf00bba7a4c293ab085a",
+  "raw_page": "raw/part-06/page-0087.json",
+  "raw_page_sha256": "ccb0030ebfbc472677194b405b2865de5193497a77284bdaa93f6debdf1b727a",
+  "raw_text": "(cid:21)F/̅ 5MF¸ ¹ (cid:21) (6.2.16)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        143.99891,
+        548.08042,
+        286.59331,
+        558.64042
+      ],
+      "line": 43,
+      "text": "*1 5 building natural frequency"
+    },
+    {
+      "bbox": [
+        143.99991,
+        562.00042,
+        278.67179,
+        574.60042
+      ],
+      "line": 44,
+      "text": "@Ð 5@3 setting f 54.6*1ℎ/(cid:21)F/̅"
+    },
+    {
+      "bbox": [
+        143.99891,
+        578.08042,
+        280.35259,
+        590.68042
+      ],
+      "line": 45,
+      "text": "@Ð 5@A setting f 54.6*1(cid:29)/(cid:21)F/̅"
+    },
+    {
+      "bbox": [
+        143.99991,
+        594.04042,
+        283.83296,
+        606.64042
+      ],
+      "line": 46,
+      "text": "@Ð 5@B setting f 515.4*16/(cid:21)F/̅"
+    },
+    {
+      "bbox": [
+        143.99991,
+        612.04042,
+        309.93639,
+        622.60042
+      ],
+      "line": 47,
+      "text": "c 5 damping ratio, percent of critical"
+    },
+    {
+      "bbox": [
+        143.99817,
+        626.08042,
+        453.37007,
+        638.68042
+      ],
+      "line": 48,
+      "text": "(cid:21)F/̅ 5 mean hourly wind speed at height 4̅ determined from Eq. 6.2.16."
+    },
+    {
+      "bbox": [
+        236.52004,
+        639.12442,
+        240.51169,
+        646.80442
+      ],
+      "line": 49,
+      "text": "/̅"
+    },
+    {
+      "bbox": [
+        248.04008,
+        635.88442,
+        253.34466,
+        643.80442
+      ],
+      "line": 50,
+      "text": "∝_"
+    },
+    {
+      "bbox": [
+        198.00137,
+        644.80042,
+        450.0479,
+        657.88042
+      ],
+      "line": 51,
+      "text": "(cid:21)F/̅ 5MF¸ ¹ (cid:21) (6.2.16)"
+    },
+    {
+      "bbox": [
+        234.23939,
+        650.76442,
+        242.92793,
+        658.32442
+      ],
+      "line": 52,
+      "text": "1="
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0087-l0051-ec21b774942a.png",
+    "pdf_page": 87,
+    "pixel_bbox": [
+      367,
+      1862,
+      1506,
+      1973
+    ],
+    "pixels": [
+      1139,
+      111
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "6ef951ca962f589dc403e569a5a74134dceb4d4590fdf4d5ec02952891130a99",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    620.80042,
+    501.84,
+    657.36
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.4.8.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

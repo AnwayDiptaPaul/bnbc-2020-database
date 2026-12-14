@@ -1,0 +1,36 @@
+- [11.9.2.2.1 · Where at number of bolts are used in a joint, the allowable loads shall be the](../records/7d/7d2ccf118ed360d55351b0cc390a885f6714734adc8fd678b4d760c44a02b6cb.json) · PDF 1050
+- [11.9.2.2.2 · The factors for different bolt diameter used in calculating safe bearing stress](../records/56/56258a9f49e9a3773286afd1bc2cb1001bed55387433248d5c4aeb30264bbb8f.json) · PDF 1050
+- [11.9.2.2.3 · Dimensions of members](../records/0f/0fd8262e64f37a19ad25834b8e55f19f54c8f817e4563ce7d2b8074c329d3df6.json) · PDF 1050
+- [11.9.2.3 · Bolts and bolting](../records/7b/7baf4485f1210e21e4efe23e4c12e16f610ab56020b548f7c006a3270bc9b442.json) · PDF 1053
+- [11.9.3 · Arrangement of Bolts](../records/28/28ab56d8bcc9db8e8e2c72f53990552e41da7e3c85b4bbed96ccdbfebf973039.json) · PDF 1053
+- [11.9.3.1 · The following spacing in bolted joints shall be followed (see Figure 6.11.8):](../records/65/65560dd2471ed5f197e0b6ea9227eca8bb6046b2ab3a0ed45275028021cb8113.json) · PDF 1053
+- [11.9.3.2 · For inclined members, the spacing given above for perpendicular and parallel to](../records/ba/ba996e607acd1bdf15d59833e96f8fb83182567889ca54854d41b558ea768049.json) · PDF 1054
+- [11.9.3.3 · The bolts shall be arranged in such a manner so as to pass the centre of resista](../records/cd/cdeafdcd569153082e1dfd422f8dd0954573c99b5074072b7121b17ef1d3604f.json) · PDF 1055
+- [11.9.3.4 · Staggering of bolts shall be avoided as far as possible in case of members loade](../records/15/15c863ed1f4c489d357a0912183dadf486714a4c8433a30799b53f2fa47a339e.json) · PDF 1055
+- [11.9.3.5 · Bolting](../records/73/733d522109405021826c219548509c55f29fe12c24212c1cb49b41a3b8af7486.json) · PDF 1055
+- [11.9.3.5.1 · Bolts shall be tightened after one year of completion of structure and](../records/74/74bdfc18bee2178d8e0c9c78ca7aacc3791ed0b1d79b3624a2b2c12bc3fb976c.json) · PDF 1055
+- [11.9.4 · Outline for Design of Bolted Joints](../records/8c/8c17552ea3c142e7d0fb8a635894bba1a8a8149fc4f78e7f443833f0516b5f3f.json) · PDF 1055
+- [11.10 · Design of Timber Connector Joints](../records/a6/a642bfe8d2bf2e9295a556503d06f19afe1bc59d2a67612c59ab01275838f180.json) · PDF 1055
+- [11.10.1 · In large span structures, the members have to transmit very heavy stresses](../records/ce/ce97ee220593a9dd936215854119e68c9b0cec693aba149f898417b4902af19c.json) · PDF 1055
+- [11.10.1.1 · Dimensions of Members Variation of thickness of central (main) and side](../records/65/65503d9775e0673a02c2bf64457a6f6215fed16e60a69cdf9bc80662dd144374.json) · PDF 1055
+- [11.10.1.2 · The thickness of main member shall be at least 57 mm and that of side member](../records/02/02fb6e689939346ecfbb1b39cbad7b59381d81df3d1d004ec75e43f252d5cf0c.json) · PDF 1055
+- [11.10.1.3 · The metallic connector shall be so placed that the loaded edge distance is not](../records/1a/1a8d011ce7c247f0701b0d6f740b921940ee465ff61dc9a249c86e3dd4f5a601.json) · PDF 1055
+- [11.10.1.4 · Design Considerations](../records/7a/7a53c6ef2bd42061d0a0982e5398b93b8c1462a3cbd7d85c17f7810779af9979.json) · PDF 1056
+- [11.10.2 · Wooden Disc-Dowel](../records/2d/2daadc46710bbdbd4262fd9e14b81baa1d2c01d2f3185f11dba5d90eb050f647.json) · PDF 1056
+- [11.10.2.1 · It is a circular hardwood disc general］ y tapered each way from the middle so](../records/2b/2bae2da359710cd5f13ec7b447c4b98e598bc9addd0f6c09a266e076391726d5.json) · PDF 1056
+- [11.10.2.2 · Dimensions of members](../records/a4/a45f561169ddc9a13568a3104b864efdc895aaaad5d30118fc081066e5e3cbe4.json) · PDF 1056
+- [11.10.2.3 · Choice of species](../records/3a/3ac37299f694e6aea6f593c4d4378419833f391d9a46f8ab1f93d433824dc5dc.json) · PDF 1057
+- [11.10.2.4 · Design considerations](../records/60/60858203102fc64453d8d300da211fd4f7632a5f63e62405d412ca0dfbbffdfd.json) · PDF 1057
+- [11.11 · Glued Laminated Construction and Finger Joints](../records/51/51df3443549caabe65fb43b80ae765d6bcf5efc81fcc2d5d80b970763065076d.json) · PDF 1057
+- [11.11.1 · Developments in the field of synthetic adhesive have brought gluing techniques](../records/01/01609799db0535b06eb9d9367d8c59bd4eb72f80ce9f3853c97a081025287171.json) · PDF 1057
+- [11.11.1.1 · Choice of glue](../records/18/1893e4712350f7e63072fb8bdf8d9535b372d19a5516bc9b3290fbb47aef2c29.json) · PDF 1057
+- [11.11.1.2 · Manufacturing schedule](../records/15/15ccc064fc937316bd2ea27afbaa8b73eefc91f0574a3f4bb6c99ebcacd87766.json) · PDF 1058
+- [11.11.2 · Finger joints are glued joints connecting timber members end-to-end (Figure](../records/b8/b898c941d7ddddc5d1004268a1a005f8f6835731f28ec984a77ce946555a4743.json) · PDF 1058
+- [11.11.2.1 · In finger joints the glued surfaces are on the side grain rather than on the end](../records/15/1551da1c10186fdd00bee2fd8021befe7f51ad4801b1c45804befd269acca1d0.json) · PDF 1058
+- [11.11.2.2 · The fingers can be cut from edge-to-edge or from face-to-face. The difference](../records/a3/a3415e5cc492582a034ed8895548960f4d67036c2ea227c686ac996e4a41c811.json) · PDF 1058
+- [11.11.2.3 · For structural finger jointed members for interior dry locations, adhesives](../records/3c/3c1dd90464eb37096aa85da30d978b769acd6b10a5eb71c149dc14888a4d13d5.json) · PDF 1058
+- [11.11.2.4 · Manufacturing process](../records/28/28aac1e9f8c9371e38885f355c90e2db36c157c8eae9a40932ea3c61da18d2d2.json) · PDF 1058
+- [11.11.2.5 · Strength](../records/2d/2d4a36a7a47514ed35c0e74a5fbcb912c669956eba4884ddad2529f326c38993.json) · PDF 1059
+- [11.11.2.5.1 · End joints shall be scattered in adjacent laminations, which shall not be locate](../records/55/55049a455fb6556546ee944664eb535a34d4ae25d109ca66f43d149952479bd9.json) · PDF 1059
+- [11.11.2.6 · Tip thickness will be as small as practically possible.](../records/ba/ba4204d7f3466e0585ce500af733293f122612745a19c0c8d7d24192234567d6.json) · PDF 1059
+- [11.12 · Laminated Veneer Lumber](../records/19/19f6200f2f3d518296cd100a36b69f085187763ccdb4e446f3acec509fccbc8c.json) · PDF 1060

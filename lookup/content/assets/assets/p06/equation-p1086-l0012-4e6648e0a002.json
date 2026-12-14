@@ -1,0 +1,203 @@
+{
+  "bbox": [
+    454.32134,
+    280.1816,
+    486.07205,
+    290.1416
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 12,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.12.5:at:pdf-1086-line-0012",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.12.5",
+  "official_reference_id": "bnbc:2020:p06:equation:6.12.5",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 1086,
+  "raw_line_sha256": "249ced3df16389aeae223a9941f563457caaac55cbd9261c3f313964edd23ef2",
+  "raw_page": "raw/part-06/page-1086.json",
+  "raw_page_sha256": "c1b8d8df75e9b46ac145f3e6bd82db83947195e6e6eea21de87d689a6c180336",
+  "raw_text": "(6.12.5)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99691,
+        189.7017,
+        169.05165,
+        199.6617
+      ],
+      "line": 8,
+      "text": "preferable."
+    },
+    {
+      "bbox": [
+        126.0019,
+        217.0617,
+        212.7977,
+        227.0217
+      ],
+      "line": 9,
+      "text": "12.4.6 Design Aids"
+    },
+    {
+      "bbox": [
+        126.0009,
+        237.8217,
+        485.93767,
+        247.7817
+      ],
+      "line": 10,
+      "text": "The following nondimensional equation can be used to predict the nominal moment"
+    },
+    {
+      "bbox": [
+        126.0009,
+        252.8217,
+        356.19303,
+        262.7817
+      ],
+      "line": 11,
+      "text": "strength of ferrocement beams subjected to pure bending:"
+    },
+    {
+      "bbox": [
+        454.32134,
+        280.1816,
+        486.07205,
+        290.1416
+      ],
+      "line": 12,
+      "text": "(6.12.5)"
+    },
+    {
+      "bbox": [
+        205.91976,
+        285.92622,
+        436.89816,
+        296.36612
+      ],
+      "line": 13,
+      "text": "DE & &"
+    },
+    {
+      "bbox": [
+        203.03925,
+        294.05012,
+        442.22874,
+        305.21012
+      ],
+      "line": 14,
+      "text": "G H = 0.005+0.422L(cid:11)(cid:12)%'/%(cid:22)N−0.0772L(cid:11)(cid:12)%'/%(cid:22)N"
+    },
+    {
+      "bbox": [
+        197.99984,
+        297.92622,
+        225.27001,
+        305.96622
+      ],
+      "line": 15,
+      "text": "(cid:12)F(cid:8)(cid:9) I"
+    },
+    {
+      "bbox": [
+        125.99132,
+        312.3416,
+        385.53643,
+        322.3016
+      ],
+      "line": 16,
+      "text": "A design graph representing Eq. 6.12.5 is given in Figure 6.12.3."
+    },
+    {
+      "bbox": [
+        125.99051,
+        348.1016,
+        212.0475,
+        358.0616
+      ],
+      "line": 17,
+      "text": "12.5 Fabrication"
+    },
+    {
+      "bbox": [
+        125.9999,
+        372.3416,
+        258.87709,
+        382.3016
+      ],
+      "line": 18,
+      "text": "12.5.1 General Requirements"
+    },
+    {
+      "bbox": [
+        125.9989,
+        391.6616,
+        485.96621,
+        401.6216
+      ],
+      "line": 19,
+      "text": "This Section specifies the requirements for the mixing, placing, and handling of materials"
+    },
+    {
+      "bbox": [
+        125.9989,
+        405.7016,
+        259.78214,
+        415.6616
+      ],
+      "line": 20,
+      "text": "used in ferrocement construction."
+    },
+    {
+      "bbox": [
+        125.9989,
+        431.25308,
+        204.6556,
+        441.5816
+      ],
+      "line": 21,
+      "text": "12.5.1.1 Planning"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p1086-l0012-4e6648e0a002.png",
+    "pdf_page": 1086,
+    "pixel_bbox": [
+      367,
+      768,
+      1506,
+      919
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "c1fa6fdb8ceb7dba4e87c234b8d6d461dbb203ee8c4d856f7c69b2a19fa34fdf",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    256.1816,
+    501.84,
+    306.1416
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:12:clause:12.4.6"
+  ],
+  "transcription_status": "not_transcribed"
+}

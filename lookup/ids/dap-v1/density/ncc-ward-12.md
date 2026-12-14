@@ -1,0 +1,1 @@
+- [Area-based FAR · Narayanganj City Corporation › NCC_Ward-12 · Narayanganj City C](../../../records/52/5257ca77f257015f9ae9761afad9b4f4bde73a68974ff38ae8082bb3b5eafd01.json) · PDF 492

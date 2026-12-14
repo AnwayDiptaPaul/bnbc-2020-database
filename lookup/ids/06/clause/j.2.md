@@ -1,0 +1,1 @@
+- [Beams and One-Way Slabs](../../../records/2e/2eee266a1c42c26b4d23aefb6c3f897a8750cfb35028c1f7c2e61b9108ce9ae9.json) · PDF 1235

@@ -1,0 +1,3550 @@
+{
+  "bbox": [
+    125.9999,
+    515.23158,
+    431.3351,
+    526.89318
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "explicit_hash_bound_source_page_bundle_unreviewed",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "scoped_source_repair_pending_independent_review",
+  "grid_alternatives": [
+    {
+      "bbox": [
+        370.08,
+        534.24,
+        417.96,
+        642.24
+      ],
+      "cell_bboxes": [
+        [
+          [
+            370.08,
+            534.24,
+            417.96,
+            564.72
+          ]
+        ],
+        [
+          [
+            370.08,
+            564.72,
+            417.96,
+            581.28
+          ]
+        ],
+        [
+          [
+            370.08,
+            581.28,
+            417.96,
+            625.8
+          ]
+        ],
+        [
+          [
+            370.08,
+            625.8,
+            417.96,
+            642.24
+          ]
+        ]
+      ],
+      "method": "pdfplumber_line_grid",
+      "numeric_use": "prohibited",
+      "review_status": "unreviewed",
+      "rows": [
+        [
+          "Uniform\nkN/m2"
+        ],
+        [
+          ""
+        ],
+        [
+          "2.40\n4.80"
+        ],
+        [
+          "7.20"
+        ]
+      ]
+    }
+  ],
+  "headers": null,
+  "kind": "table",
+  "line": 30,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.3",
+  "official_reference_id": "bnbc:2020:p06:table:6.2.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 66,
+  "raw_line_sha256": "7fbe750fe2be208d0cc5d83c3a33b7d807bc2d162da2afd8b6155672713580f0",
+  "raw_page": "raw/part-06/page-0066.json",
+  "raw_page_sha256": "a5c35dccfae2c6c902063c801491d640d1b6516ba6925d552bd6f4dec205aae3",
+  "raw_text": "Table 6.2.3: Minimum Uniformly Distributed and Concentrated Live Loadsa",
+  "repair_evidence": {
+    "first_reader": "Codex",
+    "independent_review": null,
+    "manifest_entry_sha256": "72544680c05ecd75cb76aa86d7edc33f429430fe4b493918794ba59ccadb18dc",
+    "method": "source_visual_transcription_or_crop_selection",
+    "source_visual_evidence": {
+      "path": "reports/asset-repair-review/table623-0066.png",
+      "sha256": "adea579db165c675217c864a75355c10864a1cae78d11e3e9d272c3620c1a611"
+    }
+  },
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p0066-l0030-66eec9c44ae0.png",
+    "pdf_page": 66,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "c660f6efe259d8c4a516b13a7d6c2b210c070d368c728cd513a2eb3521033676",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612,
+    792
+  ],
+  "source_segments": [
+    {
+      "pdf_page": 66,
+      "raw_page": "raw/part-06/page-0066.json",
+      "raw_page_sha256": "a5c35dccfae2c6c902063c801491d640d1b6516ba6925d552bd6f4dec205aae3",
+      "scope": "full source page retaining table continuation, headers, units, notes and adjacent context; not an isolated crop or approved numeric data",
+      "source_crop": {
+        "path": "assets/p06/table-p0066-l0030-66eec9c44ae0-segment-01.png",
+        "pdf_page": 66,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "c660f6efe259d8c4a516b13a7d6c2b210c070d368c728cd513a2eb3521033676",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "source_visual_evidence": {
+        "path": "reports/asset-repair-review/table623-0066.png",
+        "sha256": "adea579db165c675217c864a75355c10864a1cae78d11e3e9d272c3620c1a611"
+      }
+    },
+    {
+      "pdf_page": 67,
+      "raw_page": "raw/part-06/page-0067.json",
+      "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+      "scope": "full source page retaining table continuation, headers, units, notes and adjacent context; not an isolated crop or approved numeric data",
+      "source_crop": {
+        "path": "assets/p06/table-p0066-l0030-66eec9c44ae0-segment-02.png",
+        "pdf_page": 67,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "e1b797d48958444c107e7ebf53b2000b43bcbdb06ea9dd958586d1880e0a8725",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "source_visual_evidence": {
+        "path": "reports/asset-repair-review/table623-0067.png",
+        "sha256": "ab3a05a5cbfdd11a4f858703ce241545e238c37ed81fc1cb288ae7585aa8c419"
+      }
+    },
+    {
+      "pdf_page": 68,
+      "raw_page": "raw/part-06/page-0068.json",
+      "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+      "scope": "full source page retaining table continuation, headers, units, notes and adjacent context; not an isolated crop or approved numeric data",
+      "source_crop": {
+        "path": "assets/p06/table-p0066-l0030-66eec9c44ae0-segment-03.png",
+        "pdf_page": 68,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "23f157a1b5bde78b487c34b6f2795e440ea2f7879fe05371c5668f496cc320c3",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "source_visual_evidence": {
+        "path": "reports/asset-repair-review/table623-0068.png",
+        "sha256": "c73dc1a4b3863fe518c19e05e8188e255e60d34c37a0868d86a52447043f683c"
+      }
+    },
+    {
+      "pdf_page": 69,
+      "raw_page": "raw/part-06/page-0069.json",
+      "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+      "scope": "full source page retaining table continuation, headers, units, notes and adjacent context; not an isolated crop or approved numeric data",
+      "source_crop": {
+        "path": "assets/p06/table-p0066-l0030-66eec9c44ae0-segment-04.png",
+        "pdf_page": 69,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "9aeb2de191548ea296346daa93af12ad1c11fe9a50a1004544c8d73f893d4233",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "source_visual_evidence": {
+        "path": "reports/asset-repair-review/table623-0069.png",
+        "sha256": "a5305ddd52f1d2a02cc2e0b48ed8273528bfa3faa9503b39829a95fc0ec5c97d"
+      }
+    },
+    {
+      "pdf_page": 70,
+      "raw_page": "raw/part-06/page-0070.json",
+      "raw_page_sha256": "9d0f699e443f436ca8b3157ceebaede84a1b98917ac60ee7cdb9c3d2450d9561",
+      "scope": "full source page retaining table continuation, headers, units, notes and adjacent context; not an isolated crop or approved numeric data",
+      "source_crop": {
+        "path": "assets/p06/table-p0066-l0030-66eec9c44ae0-segment-05.png",
+        "pdf_page": 70,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "03f4fbf62a534f5130cf006c22126d1d913df47b9fd1db68f8a08bf462e55412",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "source_visual_evidence": {
+        "path": "reports/asset-repair-review/table623-0070.png",
+        "sha256": "60c518232304eb9142c08d3951caf57e1b0beb4341deb9f0bd9a58895fd425f0"
+      }
+    },
+    {
+      "pdf_page": 71,
+      "raw_page": "raw/part-06/page-0071.json",
+      "raw_page_sha256": "22a2878466f817f02d85b841b0212c61bf16c412ced293bc19ebbbdfd922b647",
+      "scope": "full source page retaining table continuation, headers, units, notes and adjacent context; not an isolated crop or approved numeric data",
+      "source_crop": {
+        "path": "assets/p06/table-p0066-l0030-66eec9c44ae0-segment-06.png",
+        "pdf_page": 71,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "9931e1810663cffee8b40ccacfccec57a54d07b4a87fcf13cca86b31b7f34107",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "source_visual_evidence": {
+        "path": "reports/asset-repair-review/table623-0071.png",
+        "sha256": "0900de65c3042446229c66a88d51a2e85287127a8ec5e8702212bd7595b68b36"
+      }
+    }
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.3.5"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.9999,
+        497.23158,
+        157.79479,
+        507.7107
+      ],
+      "text": "govern."
+    },
+    {
+      "bbox": [
+        125.9999,
+        516.93318,
+        147.91958,
+        526.89318
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        149.99869,
+        516.93318,
+        173.26297,
+        526.89318
+      ],
+      "text": "6.2.3:"
+    },
+    {
+      "bbox": [
+        177.23866,
+        516.93318,
+        217.84163,
+        526.89318
+      ],
+      "text": "Minimum"
+    },
+    {
+      "bbox": [
+        219.83908,
+        516.93318,
+        260.55605,
+        526.89318
+      ],
+      "text": "Uniformly"
+    },
+    {
+      "bbox": [
+        262.32704,
+        516.93318,
+        309.0704,
+        526.89318
+      ],
+      "text": "Distributed"
+    },
+    {
+      "bbox": [
+        310.81145,
+        516.93318,
+        326.47013,
+        526.89318
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        328.69126,
+        516.93318,
+        384.30839,
+        526.89318
+      ],
+      "text": "Concentrated"
+    },
+    {
+      "bbox": [
+        386.04944,
+        516.93318,
+        402.33504,
+        526.89318
+      ],
+      "text": "Live"
+    },
+    {
+      "bbox": [
+        404.41415,
+        515.23158,
+        431.3351,
+        526.89318
+      ],
+      "text": "Loadsa"
+    },
+    {
+      "bbox": [
+        134.99178,
+        538.1815,
+        182.68626,
+        548.1417
+      ],
+      "text": "Occupancy"
+    },
+    {
+      "bbox": [
+        184.91591,
+        538.1815,
+        194.36985,
+        548.1415
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        196.91621,
+        538.1815,
+        212.37039,
+        548.1415
+      ],
+      "text": "Use"
+    },
+    {
+      "bbox": [
+        377.2798,
+        538.1815,
+        413.20498,
+        548.1415
+      ],
+      "text": "Uniform"
+    },
+    {
+      "bbox": [
+        424.6798,
+        538.1815,
+        482.1979,
+        548.1415
+      ],
+      "text": "Concentrated"
+    },
+    {
+      "bbox": [
+        381.9598,
+        551.4733,
+        408.5727,
+        562.1815
+      ],
+      "text": "kN/m2"
+    },
+    {
+      "bbox": [
+        447.2398,
+        552.2215,
+        459.54282,
+        562.1815
+      ],
+      "text": "kN"
+    },
+    {
+      "bbox": [
+        132.84,
+        568.6615,
+        179.42829,
+        578.6215
+      ],
+      "text": "Apartments"
+    },
+    {
+      "bbox": [
+        181.56133,
+        568.6615,
+        197.61547,
+        578.6215
+      ],
+      "text": "(see"
+    },
+    {
+      "bbox": [
+        200.04186,
+        568.6615,
+        248.24768,
+        578.6215
+      ],
+      "text": "Residential)"
+    },
+    {
+      "bbox": [
+        132.5999,
+        585.2215,
+        160.82769,
+        595.1815
+      ],
+      "text": "Access"
+    },
+    {
+      "bbox": [
+        163.20078,
+        585.2215,
+        182.5952,
+        595.1815
+      ],
+      "text": "floor"
+    },
+    {
+      "bbox": [
+        184.56496,
+        585.2215,
+        215.4347,
+        595.1815
+      ],
+      "text": "systems"
+    },
+    {
+      "bbox": [
+        142.56018,
+        599.1415,
+        167.73651,
+        609.1015
+      ],
+      "text": "Office"
+    },
+    {
+      "bbox": [
+        169.68282,
+        599.1415,
+        182.85692,
+        609.1015
+      ],
+      "text": "use"
+    },
+    {
+      "bbox": [
+        385.20703,
+        599.1415,
+        402.77789,
+        609.1015
+      ],
+      "text": "2.40"
+    },
+    {
+      "bbox": [
+        445.92844,
+        599.1415,
+        458.4592,
+        609.1015
+      ],
+      "text": "9.0"
+    },
+    {
+      "bbox": [
+        142.56018,
+        613.1815,
+        182.47505,
+        623.1415
+      ],
+      "text": "Computer"
+    },
+    {
+      "bbox": [
+        184.68483,
+        613.1815,
+        197.9789,
+        623.1415
+      ],
+      "text": "use"
+    },
+    {
+      "bbox": [
+        385.20703,
+        613.1815,
+        402.77793,
+        623.1415
+      ],
+      "text": "4.80"
+    },
+    {
+      "bbox": [
+        445.92844,
+        613.1815,
+        458.4592,
+        623.1415
+      ],
+      "text": "9.0"
+    },
+    {
+      "bbox": [
+        136.08021,
+        629.7415,
+        173.67177,
+        639.7015
+      ],
+      "text": "Armories"
+    },
+    {
+      "bbox": [
+        175.80491,
+        629.7415,
+        190.25565,
+        639.7015
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        192.72535,
+        629.7415,
+        209.41649,
+        639.7015
+      ],
+      "text": "drill"
+    },
+    {
+      "bbox": [
+        211.81653,
+        629.7415,
+        236.80426,
+        639.7015
+      ],
+      "text": "rooms"
+    },
+    {
+      "bbox": [
+        386.16764,
+        629.7415,
+        403.73859,
+        639.7015
+      ],
+      "text": "7.20"
+    },
+    {
+      "bbox": [
+        448.80937,
+        629.7415,
+        455.47983,
+        639.7015
+      ],
+      "text": "--"
+    }
+  ],
+  "text_offset": 0,
+  "transcription": {
+    "blank_cell_policy": "null means visibly blank or covered by an explicitly declared merged cell; -- is the printed dash and is never zero",
+    "caption": "Table 6.2.3: Minimum Uniformly Distributed and Concentrated Live Loadsᵃ",
+    "conditions_status": "source-read transcription, independent engineering cell/scope review pending; retain full surrounding provisions and source images",
+    "footnote_links": [
+      {
+        "note_ids": [
+          "a"
+        ],
+        "scope": "caption"
+      },
+      {
+        "column": 1,
+        "note_ids": [
+          "b",
+          "c"
+        ],
+        "row_id": "r028"
+      },
+      {
+        "column": 1,
+        "note_ids": [
+          "d"
+        ],
+        "row_id": "r039"
+      },
+      {
+        "column": 0,
+        "note_ids": [
+          "*"
+        ],
+        "row_id": "r041"
+      },
+      {
+        "column": 1,
+        "note_ids": [
+          "e"
+        ],
+        "row_id": "r045"
+      },
+      {
+        "column": 1,
+        "note_ids": [
+          "f"
+        ],
+        "row_id": "r046"
+      },
+      {
+        "column": 2,
+        "note_ids": [
+          "f"
+        ],
+        "row_id": "r046"
+      },
+      {
+        "column": 1,
+        "note_ids": [
+          "g"
+        ],
+        "row_id": "r065"
+      },
+      {
+        "column": 1,
+        "note_ids": [
+          "h"
+        ],
+        "row_id": "r067"
+      },
+      {
+        "column": 1,
+        "note_ids": [
+          "i"
+        ],
+        "row_id": "r071"
+      },
+      {
+        "column": 1,
+        "note_ids": [
+          "j"
+        ],
+        "row_id": "r084"
+      },
+      {
+        "column": 2,
+        "note_ids": [
+          "k"
+        ],
+        "row_id": "r084"
+      },
+      {
+        "column": 1,
+        "note_ids": [
+          "g"
+        ],
+        "row_id": "r086"
+      },
+      {
+        "column": 1,
+        "note_ids": [
+          "g"
+        ],
+        "row_id": "r087"
+      },
+      {
+        "column": 2,
+        "note_ids": [
+          "l"
+        ],
+        "row_id": "r088"
+      }
+    ],
+    "headers": [
+      "Occupancy or Use",
+      "Uniform, kN/m²",
+      "Concentrated, kN"
+    ],
+    "merged_cells": [
+      {
+        "column_span": 2,
+        "covered_column_value": null,
+        "row_id": "r020",
+        "start_column": 1,
+        "value": "Same as area served, or for the type of occupancy accommodated"
+      },
+      {
+        "column_span": 2,
+        "covered_column_value": null,
+        "row_id": "r022",
+        "start_column": 1,
+        "value": "--"
+      },
+      {
+        "column_span": 2,
+        "covered_column_value": null,
+        "row_id": "r027",
+        "start_column": 1,
+        "value": "See Sec 2.3.11"
+      },
+      {
+        "column_span": 2,
+        "covered_column_value": null,
+        "row_id": "r028",
+        "start_column": 1,
+        "value": "2.0ᵇ,ᶜ"
+      },
+      {
+        "column_span": 2,
+        "covered_column_value": null,
+        "row_id": "r029",
+        "start_column": 1,
+        "value": "See Stadiums and arenas, Bleachers"
+      },
+      {
+        "column_span": 2,
+        "covered_column_value": null,
+        "row_id": "r031",
+        "start_column": 1,
+        "value": "See Sec 2.3.11"
+      },
+      {
+        "column_span": 2,
+        "covered_column_value": null,
+        "row_id": "r036",
+        "start_column": 1,
+        "value": "See Residential"
+      },
+      {
+        "column_span": 2,
+        "covered_column_value": null,
+        "row_id": "r068",
+        "start_column": 1,
+        "value": "See Table 6.2.4"
+      },
+      {
+        "column_span": 2,
+        "covered_column_value": null,
+        "row_id": "r071",
+        "start_column": 1,
+        "value": "See Note ⁱ below"
+      },
+      {
+        "column_span": 2,
+        "covered_column_value": null,
+        "row_id": "r099",
+        "start_column": 1,
+        "value": "See Sec 2.3.11"
+      }
+    ],
+    "note_records": [
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 19,
+              "sha256": "6bf22687748ecc6cae10b5ca10d06f8476127e34c11046fca1520167346a0336"
+            },
+            {
+              "line": 20,
+              "sha256": "f98aa3c7d177bd32fe60c3b0a3f92043c0b37d9b92b92e302cb67f04e305fdab"
+            },
+            {
+              "line": 21,
+              "sha256": "ce587078e9ff598cdfd208c017985d9ffd8eedfcd925dca96bdc06235039e990"
+            },
+            {
+              "line": 22,
+              "sha256": "43d20eec396ea98751932ee35df16f1bbcbd6d3555ef0de75ff74c1c041ad989"
+            },
+            {
+              "line": 23,
+              "sha256": "aa5ca6bb3f42dd4525432a3e58cbd339bb9b553b1c03fc3eabf8cc369825a3fd"
+            }
+          ],
+          "pdf_page": 70,
+          "raw_page": "raw/part-06/page-0070.json",
+          "raw_page_sha256": "9d0f699e443f436ca8b3157ceebaede84a1b98917ac60ee7cdb9c3d2450d9561",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "note_id": "a",
+        "text": "It must be ensured that the average weight of equipment, machinery, raw materials and products that may occupy the floor is less than the specified value in the Table. In case the weight exceeds the specified values in the Table, actual maximum probable weight acting in the actual manner shall be used in the analysis and design."
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 24,
+              "sha256": "069cbfde2875a46d98bccfe7a340a47aeb731b818da79f8f770f38f471a6e68c"
+            },
+            {
+              "line": 25,
+              "sha256": "4b45cde4a67566d63291896003d98b33da7d7f7e6bf662c2dd4d0695f8fe81bc"
+            },
+            {
+              "line": 26,
+              "sha256": "71a4855f2c56b9b315ef6f3576a03f9ca0d65cddecacb6b4708ddb0a3bdaca9a"
+            },
+            {
+              "line": 27,
+              "sha256": "4b33785e3b913984632648d0b4ceb8751411e23d86e05e9c41bbb695bbc65152"
+            },
+            {
+              "line": 28,
+              "sha256": "8b162ff742c1c68fd2d73c0f2f5422c75db885c33601e97c645b1352fa35abe3"
+            },
+            {
+              "line": 29,
+              "sha256": "075c08526853d08e3c45b07b80495aaf019d4ddee43c1d7f07a1890a74e7e260"
+            }
+          ],
+          "pdf_page": 70,
+          "raw_page": "raw/part-06/page-0070.json",
+          "raw_page_sha256": "9d0f699e443f436ca8b3157ceebaede84a1b98917ac60ee7cdb9c3d2450d9561",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "note_id": "b",
+        "text": "Floors in garages or portions of a building used for the storage of motor vehicles shall be designed for the uniformly distributed live loads of Table 6.2.3 or the following concentrated load: (1) for garages restricted to passenger vehicles accommodating not more than nine passengers, 13.35 kN acting on an area of 114 mm by 114 mm footprint of a jack; and (2) for mechanical parking structures without slab or deck that are used for storing passenger car only, 10 kN per wheel."
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 30,
+              "sha256": "2e7d2c03a9507ae265ecf5b5356885a53393a2029d241394997265a1a25aefc6"
+            },
+            {
+              "line": 31,
+              "sha256": "24bd0b40c0a78d4dc500697747b90d4cfa776520f2d95bd016304f1d87f8d23d"
+            },
+            {
+              "line": 32,
+              "sha256": "802aff2e80052916c7578b11c9beac1ff64835faa4bc1f2678a1a27c3252d7dc"
+            }
+          ],
+          "pdf_page": 70,
+          "raw_page": "raw/part-06/page-0070.json",
+          "raw_page_sha256": "9d0f699e443f436ca8b3157ceebaede84a1b98917ac60ee7cdb9c3d2450d9561",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "note_id": "c",
+        "text": "Garages accommodating trucks and buses shall be designed in accordance with an approved method, which contains provisions for truck and bus loadings."
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 33,
+              "sha256": "d411e287e0101b1eeda2dff8de9b5ea3b4a7972109c3a8f6581cd49a84c6e370"
+            },
+            {
+              "line": 34,
+              "sha256": "cf5ecf52c260025b11def8a044896143d753edd3273acf4bfb1772eb0011cbd0"
+            },
+            {
+              "line": 35,
+              "sha256": "51c5dd7594e2588eb6e9a28c9b2bfe50e982dc2a6fe33690d8ca402b20052842"
+            },
+            {
+              "line": 36,
+              "sha256": "314257f769746013c872f0531efc4ed8771f826615a9c4eb41ecf01c13df4df2"
+            },
+            {
+              "line": 37,
+              "sha256": "ecf76d10ca718646ae2bec4454a2fe1f14f5c6508a10568234a35a287181088a"
+            }
+          ],
+          "pdf_page": 70,
+          "raw_page": "raw/part-06/page-0070.json",
+          "raw_page_sha256": "9d0f699e443f436ca8b3157ceebaede84a1b98917ac60ee7cdb9c3d2450d9561",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "note_id": "d",
+        "text": "The loading applies to stack room floors that support non-mobile, double-faced library book stacks subject to the following limitations: (1) The nominal book stack unit height shall not exceed 2290 mm; (2) the nominal shelf depth shall not exceed 300 mm for each face; (3) parallel rows of double-faced book stacks shall be separated by aisles not less than 900 mm wide."
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 2,
+              "sha256": "85bb3b816535251443a061c7b8dba1cb9909fbf432f043f188fa5fa831a552ec"
+            }
+          ],
+          "pdf_page": 71,
+          "raw_page": "raw/part-06/page-0071.json",
+          "raw_page_sha256": "22a2878466f817f02d85b841b0212c61bf16c412ced293bc19ebbbdfd922b647",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "note_id": "e",
+        "text": "Subject to the provisions of reduction of live load as per Sec 2.3.13"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 3,
+              "sha256": "09edf4c4d84952cc9db2b2c5a170d121b53520f6b44403b447d9de480bade39c"
+            },
+            {
+              "line": 4,
+              "sha256": "010b257b456d44ffa1fe5a53d86cd9d194c7a9ed6294c90fcaabad1344b40ad1"
+            },
+            {
+              "line": 5,
+              "sha256": "e1a4b2c93336febb2e5ee761c579187617a835746c8f0cd9c0f9282ff3e0a55e"
+            }
+          ],
+          "pdf_page": 71,
+          "raw_page": "raw/part-06/page-0071.json",
+          "raw_page_sha256": "22a2878466f817f02d85b841b0212c61bf16c412ced293bc19ebbbdfd922b647",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "note_id": "f",
+        "text": "Uniformly distributed and concentrated load provisions are applicable for a maximum floor height of 3.5 m. In case of higher floor height, the load(s) must be proportionally increased."
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 6,
+              "sha256": "d02e298c5e6c69fb1dfd2d1fc0973d0cc2ed6598840239beb6fa8acfa91d04a7"
+            },
+            {
+              "line": 7,
+              "sha256": "05f2e9fa5e7a18cb16e3ecf08776e9175b46bc69029a27eb85884109fb75e224"
+            },
+            {
+              "line": 8,
+              "sha256": "6b26429155ddab2398c5d28d081c9c90d04b562361364f6ea44e6456b1490087"
+            },
+            {
+              "line": 9,
+              "sha256": "4527a62426f3c05d01d76719ece80deb829da356ac74525811b89542545cd5d6"
+            },
+            {
+              "line": 10,
+              "sha256": "da51c7290452a150cd799827b1ea7184264122384590dda79bb7b5c55c6f9abb"
+            },
+            {
+              "line": 11,
+              "sha256": "53254064cf1d36c6f9979a771390875bd7f8219b238dbbdf10054d64be1a6982"
+            }
+          ],
+          "pdf_page": 71,
+          "raw_page": "raw/part-06/page-0071.json",
+          "raw_page_sha256": "22a2878466f817f02d85b841b0212c61bf16c412ced293bc19ebbbdfd922b647",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "note_id": "g",
+        "text": "In addition to the vertical live loads, the design shall include horizontal swaying forces applied to each row of the seats as follows: 0.350 kN per linear meter of seat applied in a direction parallel to each row of seats and 0.15 kN per linear meter of seat applied in a direction perpendicular to each row of seats. The parallel and perpendicular horizontal swaying forces need not be applied simultaneously."
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 12,
+              "sha256": "6f9415578c1f51c6d160de5da0765a3dfd51db2e0e4aea9382e7be7729f02afa"
+            },
+            {
+              "line": 13,
+              "sha256": "e796f99734fb775d28a7672d43083ccf7b780c1b8d20931b0d219a13291523f4"
+            },
+            {
+              "line": 14,
+              "sha256": "d0558afb975f0d9e7a43ed7b6239eaf869fc310a58917d1040e7e380be947a9d"
+            },
+            {
+              "line": 15,
+              "sha256": "cf7b7df09ee2eaa15a13fd956b500c484d85adf6e39868081549011b7fe1bfeb"
+            }
+          ],
+          "pdf_page": 71,
+          "raw_page": "raw/part-06/page-0071.json",
+          "raw_page_sha256": "22a2878466f817f02d85b841b0212c61bf16c412ced293bc19ebbbdfd922b647",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "note_id": "h",
+        "text": "Where uniform roof live loads are reduced to less than 1.0 kN/m2 in accordance with Sec 2.3.14.1 and are applied to the design of structural members arranged so as to create continuity, the reduced roof live load shall be applied to adjacent spans or to alternate spans, whichever produces the greatest unfavorable effect."
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 16,
+              "sha256": "75f1e8b35a0c29e663d89dafc917c1a0e5ce4deb1aef234053e65a8ed1f6b072"
+            },
+            {
+              "line": 17,
+              "sha256": "6c47ddac776503808c1ba84380b63bdcb20174ba617e441de5f457b612426369"
+            }
+          ],
+          "pdf_page": 71,
+          "raw_page": "raw/part-06/page-0071.json",
+          "raw_page_sha256": "22a2878466f817f02d85b841b0212c61bf16c412ced293bc19ebbbdfd922b647",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "note_id": "i",
+        "text": "Roofs used for other special purposes shall be designed for appropriate loads as approved by the authority having jurisdiction."
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 18,
+              "sha256": "0a38e27a9302ea25166452d2dbc142e176bc36d9e6ff02e2059e030ac030a41c"
+            },
+            {
+              "line": 19,
+              "sha256": "4640495578f699a63f06c50cfd951e92669f25d915afd8d5dbea01324be9bae8"
+            }
+          ],
+          "pdf_page": 71,
+          "raw_page": "raw/part-06/page-0071.json",
+          "raw_page_sha256": "22a2878466f817f02d85b841b0212c61bf16c412ced293bc19ebbbdfd922b647",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "note_id": "j",
+        "text": "Other uniform loads in accordance with an approved method, which contains provisions for truck loadings, shall also be considered where appropriate."
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 20,
+              "sha256": "bf765f642e0f48daec02740ed3ce52c8510897d8b90b1123b55c43f1fd45d920"
+            },
+            {
+              "line": 21,
+              "sha256": "ac20986a41061ca4abcfc4a97b724b640fd1a499d980ddad694cf7e2c0f7a980"
+            }
+          ],
+          "pdf_page": 71,
+          "raw_page": "raw/part-06/page-0071.json",
+          "raw_page_sha256": "22a2878466f817f02d85b841b0212c61bf16c412ced293bc19ebbbdfd922b647",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "note_id": "k",
+        "text": "The concentrated wheel load shall be applied on an area of 114 mm by 114 mm footprint of a jack."
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 22,
+              "sha256": "e02b08d432962dd772cbfd1bb19afb3ad7c474bc7a71c9d50ef5e6263676506d"
+            }
+          ],
+          "pdf_page": 71,
+          "raw_page": "raw/part-06/page-0071.json",
+          "raw_page_sha256": "22a2878466f817f02d85b841b0212c61bf16c412ced293bc19ebbbdfd922b647",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "note_id": "l",
+        "text": "Minimum concentrated load on stair treads (on area of 2,580 mm2 ) is 1.33 kN."
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 23,
+              "sha256": "9eb0c02c0e21685ad30f570401ce96b6c365213fb96b69f46115f789a767edf6"
+            },
+            {
+              "line": 24,
+              "sha256": "0e1693d0921a4160d9c4d3de8fb2c428f6207a91a496170f3703e9f4e4946b54"
+            },
+            {
+              "line": 25,
+              "sha256": "aad829ad2fea1211fbfe04fb3733d6902bbeca586a0123426be57fd65f1a214d"
+            },
+            {
+              "line": 26,
+              "sha256": "190faa49e71bb025f449cd6893b082f157d591eb1d9f9e0bd2d6a7affd756722"
+            },
+            {
+              "line": 27,
+              "sha256": "61c57c472cadcc2360dc6598bf1a35831fe638655a6d1476bb5430cc234327ee"
+            }
+          ],
+          "pdf_page": 71,
+          "raw_page": "raw/part-06/page-0071.json",
+          "raw_page_sha256": "22a2878466f817f02d85b841b0212c61bf16c412ced293bc19ebbbdfd922b647",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "note_id": "*",
+        "text": "The loading in industrial buildings varies considerably and so the loadings under the terms ‘light,’ ‘medium’ and ‘heavy’ are introduced in order to allow for which the relevant floor is designed. It is however important to assess the actual loads to ensure that they are not in excess of the stipulated load, in case where they are in excess, the design shall be based on the actual loadings."
+      }
+    ],
+    "notes": [
+      "a It must be ensured that the average weight of equipment, machinery, raw materials and products that may occupy the floor is less than the specified value in the Table. In case the weight exceeds the specified values in the Table, actual maximum probable weight acting in the actual manner shall be used in the analysis and design.",
+      "b Floors in garages or portions of a building used for the storage of motor vehicles shall be designed for the uniformly distributed live loads of Table 6.2.3 or the following concentrated load: (1) for garages restricted to passenger vehicles accommodating not more than nine passengers, 13.35 kN acting on an area of 114 mm by 114 mm footprint of a jack; and (2) for mechanical parking structures without slab or deck that are used for storing passenger car only, 10 kN per wheel.",
+      "c Garages accommodating trucks and buses shall be designed in accordance with an approved method, which contains provisions for truck and bus loadings.",
+      "d The loading applies to stack room floors that support non-mobile, double-faced library book stacks subject to the following limitations: (1) The nominal book stack unit height shall not exceed 2290 mm; (2) the nominal shelf depth shall not exceed 300 mm for each face; (3) parallel rows of double-faced book stacks shall be separated by aisles not less than 900 mm wide.",
+      "e Subject to the provisions of reduction of live load as per Sec 2.3.13",
+      "f Uniformly distributed and concentrated load provisions are applicable for a maximum floor height of 3.5 m. In case of higher floor height, the load(s) must be proportionally increased.",
+      "g In addition to the vertical live loads, the design shall include horizontal swaying forces applied to each row of the seats as follows: 0.350 kN per linear meter of seat applied in a direction parallel to each row of seats and 0.15 kN per linear meter of seat applied in a direction perpendicular to each row of seats. The parallel and perpendicular horizontal swaying forces need not be applied simultaneously.",
+      "h Where uniform roof live loads are reduced to less than 1.0 kN/m2 in accordance with Sec 2.3.14.1 and are applied to the design of structural members arranged so as to create continuity, the reduced roof live load shall be applied to adjacent spans or to alternate spans, whichever produces the greatest unfavorable effect.",
+      "i Roofs used for other special purposes shall be designed for appropriate loads as approved by the authority having jurisdiction.",
+      "j Other uniform loads in accordance with an approved method, which contains provisions for truck loadings, shall also be considered where appropriate.",
+      "k The concentrated wheel load shall be applied on an area of 114 mm by 114 mm footprint of a jack.",
+      "l Minimum concentrated load on stair treads (on area of 2,580 mm2 ) is 1.33 kN.",
+      "* The loading in industrial buildings varies considerably and so the loadings under the terms ‘light,’ ‘medium’ and ‘heavy’ are introduced in order to allow for which the relevant floor is designed. It is however important to assess the actual loads to ensure that they are not in excess of the stipulated load, in case where they are in excess, the design shall be based on the actual loadings."
+    ],
+    "row_metadata": [
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 33,
+              "sha256": "be827a9690cb5d32843225ae9540601834a95d152184a46fa6a130368228f35b"
+            }
+          ],
+          "pdf_page": 66,
+          "raw_page": "raw/part-06/page-0066.json",
+          "raw_page_sha256": "a5c35dccfae2c6c902063c801491d640d1b6516ba6925d552bd6f4dec205aae3",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "reference",
+        "row_id": "r001"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 34,
+              "sha256": "f97453b72fd64db0a54910b8ba590f63bba9e215c4aecf4c47437db284c467d7"
+            }
+          ],
+          "pdf_page": 66,
+          "raw_page": "raw/part-06/page-0066.json",
+          "raw_page_sha256": "a5c35dccfae2c6c902063c801491d640d1b6516ba6925d552bd6f4dec205aae3",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "group_header",
+        "row_id": "r002"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 35,
+              "sha256": "e00ddfbb1c878b10ec39e62a740336983ac4e935671054903d5a8c40aa36c16c"
+            }
+          ],
+          "pdf_page": 66,
+          "raw_page": "raw/part-06/page-0066.json",
+          "raw_page_sha256": "a5c35dccfae2c6c902063c801491d640d1b6516ba6925d552bd6f4dec205aae3",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r002",
+        "role": "data",
+        "row_id": "r003"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 36,
+              "sha256": "807b65859d5937b11f65f587f43f496f4d2fc598d1d1d7c64f154dc136e3f3f3"
+            }
+          ],
+          "pdf_page": 66,
+          "raw_page": "raw/part-06/page-0066.json",
+          "raw_page_sha256": "a5c35dccfae2c6c902063c801491d640d1b6516ba6925d552bd6f4dec205aae3",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r002",
+        "role": "data",
+        "row_id": "r004"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 37,
+              "sha256": "d424e8cefbf0e1286071437d82b281e22c06ba355e2b869c6dd22bbecd450688"
+            }
+          ],
+          "pdf_page": 66,
+          "raw_page": "raw/part-06/page-0066.json",
+          "raw_page_sha256": "a5c35dccfae2c6c902063c801491d640d1b6516ba6925d552bd6f4dec205aae3",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r005"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 4,
+              "sha256": "6effbe22399470db2bd6f3601c004da76be968450c76cbdc8130680f593fca45"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "group_header",
+        "row_id": "r006"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 5,
+              "sha256": "6b0530c7a0e0abe93cb2aad0c8480e3ef14dd56adb9c97da061dc57b820ab918"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r006",
+        "role": "data",
+        "row_id": "r007"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 6,
+              "sha256": "d95211470add92e482064ac4b5a03c83598a0387c45c3fe26e2a7db3150b0f3d"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r006",
+        "role": "data",
+        "row_id": "r008"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 7,
+              "sha256": "a19b47969a20f932555d6ab28de016bd048820dbb96754b80782c5aac8a1eabc"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r006",
+        "role": "data",
+        "row_id": "r009"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 8,
+              "sha256": "dd49fd1343c2841aa3315a4d9d9499c8311f52b5395a62bf633c69bbd555d09c"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r006",
+        "role": "data",
+        "row_id": "r010"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 9,
+              "sha256": "26e575363e0a8a078b7c31d83bca3c8ff56c752dc2d363450359617059120483"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r006",
+        "role": "data",
+        "row_id": "r011"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 10,
+              "sha256": "f261dbe32df0311b10f0173cd5345018bcbc794b5b12a4abab349d05b7aa01db"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r012"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 11,
+              "sha256": "8f6a8212e7476672f07f928988a065fab9524ab082fc0adda19d38b36079179e"
+            },
+            {
+              "line": 12,
+              "sha256": "b0b97b020add024c6f3c2671ae2139eb0395f2bded475a6b9aa5c76bce1a680b"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r012",
+        "role": "conditional_subrow",
+        "row_id": "r013"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 13,
+              "sha256": "4c35f0a4ee228b0ae81dca166edbe78809459f26c427e2bc41b33e2feff9fee0"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r014"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 14,
+              "sha256": "3afbee7ddb15b353fd948ed3ce013361e59129c380245be60c32ce6f8036ef43"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r015"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 15,
+              "sha256": "74144e5bd00fd5fe9f87e8d8e34bf77d80417d1b71d4857983635a29722f5e5a"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "group_header",
+        "row_id": "r016"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 16,
+              "sha256": "94b6e692393c884d04c56645c6d10dced8ab5feea3f0584f5aab0dd78809f950"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r016",
+        "role": "data",
+        "row_id": "r017"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 17,
+              "sha256": "7f91234874024d107620d6fe2f1d4a3b8962e264aff791868f300ade5f1cba40"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r016",
+        "role": "qualifier_subrow",
+        "row_id": "r018"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 18,
+              "sha256": "bbc98968cbfd819de790fd38d0b8c4afb2d2b253229e4bdeefcb9801e75bf8b3"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r019"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 19,
+              "sha256": "e68753048fe74d0150d88369d7e3b6b833cdd9627226cd506b0e5975fbc558c9"
+            },
+            {
+              "line": 20,
+              "sha256": "d07ad44c97967b699a9b5e81c9c2cac2b4738b0cdcb756cec05d99eae69464fa"
+            },
+            {
+              "line": 21,
+              "sha256": "4c61d03f81b8838a7dcf76dad2f5a253d2d3ce0567071c9bf5e2caf266eb4618"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "reference",
+        "row_id": "r020"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 22,
+              "sha256": "129b7b8e4cd3600371bf8ccb9bde02ff19e909e07b75db1afb75fa68af6bc168"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r021"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 23,
+              "sha256": "bf4a30c4cf20dbb885fdccc2c046693cb3803041cc20df6e42a10237c05f87cb"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "reference",
+        "row_id": "r022"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 24,
+              "sha256": "396bf52f9ec751a96a49bb19a9bd69daac8bad4f065d5ccd86ef4c009de5af4c"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r023"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 25,
+              "sha256": "bf8ff7fe129644523d39c099b4cc83f97eea9700ef10287d56b3b6d0c654409f"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r024"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 26,
+              "sha256": "cd3449104eb8cda1045f2d8cae75a0d276eb33e56989425d242a6db844751bbf"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r025"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 27,
+              "sha256": "d06809c7df54080280ac0606081ddf3b81a711cbb8d35c755ca435b846a50894"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r025",
+        "role": "conditional_subrow",
+        "row_id": "r026"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 28,
+              "sha256": "acb1530297a9010ecf640b1aa8b18bbd087d1595bb1642965d0392b1016d0d6d"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "reference",
+        "row_id": "r027"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 29,
+              "sha256": "283df6fb601dfe1f62ceb04eeea8d0925b35c6f700e3245070cb8d433b6164c7"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r028"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 30,
+              "sha256": "2c1a56ce740356cd9baa21d7ed45bbabc9d83b1cfffa2196bc159ef711515837"
+            },
+            {
+              "line": 31,
+              "sha256": "9cdd279c4aad7a8a9729fd50aee9f1b2a10f7a7265c818a10977e7ecfe65ea01"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "reference",
+        "row_id": "r029"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 32,
+              "sha256": "a719555be8df001550853c5b349a9a33ced335e74de91cf1f6598722e1068c70"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r030"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 33,
+              "sha256": "ef03c9149b9977ca966a48db23c527aa72292fc876ab400a957fddd52c7b9217"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "reference",
+        "row_id": "r031"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 34,
+              "sha256": "c268232c0a108222924c6a730d7be3a9e867d4de5bcd16fb76c9406a73094153"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "group_header",
+        "row_id": "r032"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 35,
+              "sha256": "ceaba11e0b4bc2ec1088a01d3bc1e3ed7da4403176ba8f295a2b059c6f33ab97"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r032",
+        "role": "data",
+        "row_id": "r033"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 36,
+              "sha256": "cfc68b0975c024779c697e82e182c839ce127f2602a5322246d8008a8d20801e"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r032",
+        "role": "data",
+        "row_id": "r034"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 37,
+              "sha256": "3f1bf812a7174afe2099cfc8e834c5ee73d08e5fda85c38a1fc7d9c02dab821d"
+            }
+          ],
+          "pdf_page": 67,
+          "raw_page": "raw/part-06/page-0067.json",
+          "raw_page_sha256": "f3c7db93ff6807b1b562f7f5a564838c94f71acbf574d77c54f73ac81e52013b",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r032",
+        "role": "data",
+        "row_id": "r035"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 4,
+              "sha256": "f8a90f11cc6939b76c57a471046cac2355b69d3886c64ce9e2b1b2d4088cf7ad"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "reference",
+        "row_id": "r036"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 5,
+              "sha256": "62ef6fd92ee145d9f000697f85abd4c680d9754e96c988ec7fe2b1072240df92"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "group_header",
+        "row_id": "r037"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 6,
+              "sha256": "b3881904e769fd10eefd99a87200438f37e10692564563c7d487394f244de501"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r037",
+        "role": "data",
+        "row_id": "r038"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 7,
+              "sha256": "da62516f55cf162fef6913da67a6ce02770311abbeff7fd3aa5985f22de39bdc"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r037",
+        "role": "data",
+        "row_id": "r039"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 8,
+              "sha256": "3f1bf812a7174afe2099cfc8e834c5ee73d08e5fda85c38a1fc7d9c02dab821d"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r037",
+        "role": "data",
+        "row_id": "r040"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 9,
+              "sha256": "89cb598543278e7b663d4925dccd871ac82449776286b02909ddcc84ade40f3e"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "group_header",
+        "row_id": "r041"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 10,
+              "sha256": "2353d180e3c96a0a9ea97850bc884c1778f0539ba790641622324bbf20a27a89"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r041",
+        "role": "data",
+        "row_id": "r042"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 11,
+              "sha256": "f3b77dd614e63952e3577e88dcc66e276c117edffefc7b4ffdf7802ac21de793"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r041",
+        "role": "data",
+        "row_id": "r043"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 12,
+              "sha256": "16ac9a0f82ff7f20b2a15be5e4bc5f4fd3c254eb7cff0ea61cbaf40d217189ae"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r041",
+        "role": "data",
+        "row_id": "r044"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 13,
+              "sha256": "86465a91db5b3b2053bd21baac589d645e00bf13ab34cd8614ebed1e4ad5c724"
+            },
+            {
+              "line": 14,
+              "sha256": "4a91ee5f0106c2b35c11c168352f0abfbf4fc86165c62d6fb51b5232dfc692e6"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r041",
+        "role": "data",
+        "row_id": "r045"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 15,
+              "sha256": "383f32b2cd6f97a5758834e778f22d4cb6f4ea145322d8e965b63d8fd5faa738"
+            },
+            {
+              "line": 16,
+              "sha256": "14d24f98ae39d2990b2777a4dcfb7211a30ccf9d0017374bcc05bc273fe7a918"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r041",
+        "role": "data",
+        "row_id": "r046"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 17,
+              "sha256": "b2de1d39cbca8cfbaf9555387fefb28a4fa05307511dca34bbbc503d224dff12"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r047"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 18,
+              "sha256": "e2cc8136581d6001db84db6e715969d8f1e65610b10cd2e58653679a39918c12"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "group_header",
+        "row_id": "r048"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 19,
+              "sha256": "e1f395c483e680715f0f0c49f7e8151e915e95b0512d1294e9becb027165462a"
+            },
+            {
+              "line": 20,
+              "sha256": "b86425ceb0eaa071a7952f941f07d0de9bc17efeeb9508ce1d6f1993e4612c31"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r048",
+        "role": "qualifier_subrow",
+        "row_id": "r049"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 21,
+              "sha256": "597092271c289bfd9879124e909fc0114f6aadaf1774e5915eabd883be7379c1"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r048",
+        "role": "data",
+        "row_id": "r050"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 22,
+              "sha256": "3814ea276d2b3534923378cf0c6e017ebdd32ea33f33aa73eedafc943bdedf5c"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r048",
+        "role": "data",
+        "row_id": "r051"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 23,
+              "sha256": "bcbd332746ab2b071f820edf656e3af2191e47f7103db50fa5295e1abfddbd12"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r048",
+        "role": "data",
+        "row_id": "r052"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 24,
+              "sha256": "d3703c06d9baa707f92d2e269999f2ce2e19372f3b7f8e0974977ab1e3da3265"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "group_header",
+        "row_id": "r053"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 25,
+              "sha256": "1952fd01a058b9603e75bb5df24560c823409df89839e3a010fc1dd00dd3acf5"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r053",
+        "role": "data",
+        "row_id": "r054"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 26,
+              "sha256": "9fac3f0f223165baf092b2df17a878159ee6090310f2cd66a7e96384ee429c1d"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r053",
+        "role": "data",
+        "row_id": "r055"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 27,
+              "sha256": "0b1370b44a028a08b4e8139e42917d415ddf6753fe693db73357701e2b9a100e"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "group_header",
+        "row_id": "r056"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 28,
+              "sha256": "2e90d04025849e10ed7c4ab703b06ddf70a8e7bb32ad4db28809dcb84d8fed62"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r056",
+        "role": "group_header",
+        "row_id": "r057"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 29,
+              "sha256": "c5fabcf7e29892f2840aaa5b8d23b61d3e50bd10462c49cb6ee0373240c1be1a"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r057",
+        "role": "data",
+        "row_id": "r058"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 30,
+              "sha256": "251fcfb9e0a63432616019b16ffd5c65265039f8a55ef778758717fc7cac3056"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r057",
+        "role": "data",
+        "row_id": "r059"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 31,
+              "sha256": "df42e60ca42c811ba49a4821b09a90504af202dad12b629991bc11bf45d13f63"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r057",
+        "role": "data",
+        "row_id": "r060"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 32,
+              "sha256": "f16fba8bb50ecaa84de417a681d0c5676c6a76ee3bffe435ab3f5d0df2b1378b"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r057",
+        "role": "data",
+        "row_id": "r061"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 33,
+              "sha256": "9b816894a53235403d67d747dcfb28905238c229bcd03aae28357393432c2103"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r056",
+        "role": "group_header",
+        "row_id": "r062"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 34,
+              "sha256": "b791b58a6b382494718e355ff9d30a4670c3c0f5a6cdfc66c14a14c07037fe00"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r062",
+        "role": "data",
+        "row_id": "r063"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 35,
+              "sha256": "e37ef38a572ae561c6ccd754c6ee8eedf04f5f16b99c76de6676fb6ae96f9a17"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r062",
+        "role": "data",
+        "row_id": "r064"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 36,
+              "sha256": "342d1cc7501608a1ef72243073fd0a939c9c3a763fba356f9667a39e36ec9d88"
+            }
+          ],
+          "pdf_page": 68,
+          "raw_page": "raw/part-06/page-0068.json",
+          "raw_page_sha256": "98540fc96214ab2f57fd0b94eb1e1b4c0aad29baef4949137369577f2c7bcfda",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r065"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 4,
+              "sha256": "bb73277bb57bed636c3b661da7db041e46a7b1e37ff18ff05dc4fbeb2d96b977"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "group_header",
+        "row_id": "r066"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 5,
+              "sha256": "0bb8146623287d1a48d87a6276a7b4c0fd1cf569317118117e16ad5e5fa0c85a"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r066",
+        "role": "data",
+        "row_id": "r067"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 6,
+              "sha256": "6a01f88d2a114d674c42c11cb35e218e83eebac46470e0686cc4468b8efed659"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r066",
+        "role": "reference",
+        "row_id": "r068"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 7,
+              "sha256": "9beafb3854c90601cfacc74c62fc3530fa7e7b1d337a9b04c1cabd40d39993d6"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r066",
+        "role": "data",
+        "row_id": "r069"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 8,
+              "sha256": "efd9832bcd8be7a3ff38328c11a7dd40a159be969b1ffb95a0437e3a5fe92d16"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r066",
+        "role": "data",
+        "row_id": "r070"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 9,
+              "sha256": "3e665f301500ce365f6b8fd93d03ce9549080d8c28e9ac12e51baaaa37420d69"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r066",
+        "role": "reference",
+        "row_id": "r071"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 10,
+              "sha256": "623711cbbf7b8a70fc24bb3960ad2e2dd4d444c6b7d3d66c403e22e0927c5c96"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r066",
+        "role": "group_header",
+        "row_id": "r072"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 11,
+              "sha256": "40ff26a21ad5ba1780c89079f15796e9b497af488336d864d448f7a908649395"
+            },
+            {
+              "line": 12,
+              "sha256": "0ae3240d1ce0251e1701ccd743abff3cfb75b7c0e0816ae4fce1d2736397abf6"
+            },
+            {
+              "line": 13,
+              "sha256": "29c89b634465e660b823251de2981662fa8da01d617904333195f7dfe0dbe260"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r072",
+        "role": "data",
+        "row_id": "r073"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 14,
+              "sha256": "2a3bdc0540cb076bc0efc96c127db1b69cb57fb5bd0c5e93e829e89b85c8d951"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r072",
+        "role": "data",
+        "row_id": "r074"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 15,
+              "sha256": "ec31dbf230a6b2d38855bdd244506704233536c9610fda608eabd2ff42ee96a0"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r066",
+        "role": "group_header",
+        "row_id": "r075"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 16,
+              "sha256": "25216c835fdac443d493a0d78d7adfbf8a68f2a8ebf953326a2150b287bb4a34"
+            },
+            {
+              "line": 17,
+              "sha256": "02a37c9c19c148d1116c1f06238eada0396984b75f1a39225dc772013de95975"
+            },
+            {
+              "line": 18,
+              "sha256": "bdc212b857debe6cf9b0bdaa275aaa6cede6dd5c8de1012f0fcf9d17178077fc"
+            },
+            {
+              "line": 19,
+              "sha256": "82fc3905455e0b48a89050313c8c6a7ef77c38b5756f7fb8ba348934dc79b187"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r075",
+        "role": "data",
+        "row_id": "r076"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 20,
+              "sha256": "333de3070879fec769b11dcb0ebf180af6a9ddaed37dc0ff3880d4584cfc144b"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r075",
+        "role": "data",
+        "row_id": "r077"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 21,
+              "sha256": "f005222dace4826c43e1f58848131dc3086784aab170d750287f25e2be3fbf13"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r066",
+        "role": "data",
+        "row_id": "r078"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 22,
+              "sha256": "af2e91296939b127fa0fec451894ce13292397008f69712a8437d87d42947fdf"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "group_header",
+        "row_id": "r079"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 23,
+              "sha256": "3b69b1323ad56c82638d168694c87b2dc2dbbfab5e132e46dc8355b374983b48"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r079",
+        "role": "data",
+        "row_id": "r080"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 24,
+              "sha256": "3f1bf812a7174afe2099cfc8e834c5ee73d08e5fda85c38a1fc7d9c02dab821d"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r079",
+        "role": "data",
+        "row_id": "r081"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 25,
+              "sha256": "f40cb41e95b6ce1b8c7469ed9b314c8bc9a285fc876ab81518f16587589689ad"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r079",
+        "role": "data",
+        "row_id": "r082"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 26,
+              "sha256": "7f5efec66c3aaa29f67cbc2af65b09f48170115bc29f1a7e7bd6b42b24aabcac"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r083"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 27,
+              "sha256": "7316bf077ffff8073e2ae4a5741bb8d3f15b4da9cd30138496f9c59f751fffaf"
+            },
+            {
+              "line": 28,
+              "sha256": "54b27319b12ff031d50fe6d77c718227e8be2293031cafc55a5075b0c09b300c"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r084"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 29,
+              "sha256": "375d57bd4a056514d5cfb534b990f5c9f5ccba9ccaacec021790d9620281ae2a"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "group_header",
+        "row_id": "r085"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 30,
+              "sha256": "cd0aa9856147b6c5b4ff2b7dfee5da20aa38253099ef1b4a64aced233c9afe29"
+            },
+            {
+              "line": 31,
+              "sha256": "34ccb79b9e2fce17e816288f9b5a911f38ff30bec1becd990d11eb0e68e08022"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r085",
+        "role": "data",
+        "row_id": "r086"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 32,
+              "sha256": "cd0aa9856147b6c5b4ff2b7dfee5da20aa38253099ef1b4a64aced233c9afe29"
+            },
+            {
+              "line": 33,
+              "sha256": "6b0530c7a0e0abe93cb2aad0c8480e3ef14dd56adb9c97da061dc57b820ab918"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r085",
+        "role": "data",
+        "row_id": "r087"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 34,
+              "sha256": "f0d2de26445f91d5fecc7b3fa0b252dfb0d0a7fc6fbb976574665c698b7bf3ec"
+            },
+            {
+              "line": 35,
+              "sha256": "2cfeb4ce69379f7bc91e7971d7fa837512cca22c7d97fe1c46da64ff4652c15f"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r088"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 35,
+              "sha256": "2cfeb4ce69379f7bc91e7971d7fa837512cca22c7d97fe1c46da64ff4652c15f"
+            },
+            {
+              "line": 36,
+              "sha256": "d8156bae0c4243d3742fc4e9774d8aceabe0410249d720c855f98afc88ff846c"
+            }
+          ],
+          "pdf_page": 69,
+          "raw_page": "raw/part-06/page-0069.json",
+          "raw_page_sha256": "be22ff295daa84c29ff9984222f3579607dc03cf89b7b18eee320e4e301cb086",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r088",
+        "role": "conditional_subrow",
+        "row_id": "r089"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 4,
+              "sha256": "2321bb57bb3b578bd7841efbd60e25401c625aeeed6cbe7c824799d8d2650dbc"
+            }
+          ],
+          "pdf_page": 70,
+          "raw_page": "raw/part-06/page-0070.json",
+          "raw_page_sha256": "9d0f699e443f436ca8b3157ceebaede84a1b98917ac60ee7cdb9c3d2450d9561",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r090"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 5,
+              "sha256": "a17ea6eb69d129b29d1baff1ab1baa38f3cf41246f5034476c26a6ed0ab104c8"
+            },
+            {
+              "line": 6,
+              "sha256": "54ff9fd0c135ff5f5f14dcd95f26010d337d425876e8ec4432e09f17e7ecb701"
+            },
+            {
+              "line": 7,
+              "sha256": "5ee237fb13ad8d885ada99685d87bd9410e34e1a340c29182f5d65e5a951e9e6"
+            }
+          ],
+          "pdf_page": 70,
+          "raw_page": "raw/part-06/page-0070.json",
+          "raw_page_sha256": "9d0f699e443f436ca8b3157ceebaede84a1b98917ac60ee7cdb9c3d2450d9561",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "group_header",
+        "row_id": "r091"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 8,
+              "sha256": "5b9d733c0a0d9f6a8cd894f34926ad9462f972e89dfd9d32f6411ec03b1e6f97"
+            }
+          ],
+          "pdf_page": 70,
+          "raw_page": "raw/part-06/page-0070.json",
+          "raw_page_sha256": "9d0f699e443f436ca8b3157ceebaede84a1b98917ac60ee7cdb9c3d2450d9561",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r091",
+        "role": "data",
+        "row_id": "r092"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 9,
+              "sha256": "0521d4b5e6e8c7ec68402d1ab26902152cf2d5f4eb114e50a73e2e520cb9ec7f"
+            }
+          ],
+          "pdf_page": 70,
+          "raw_page": "raw/part-06/page-0070.json",
+          "raw_page_sha256": "9d0f699e443f436ca8b3157ceebaede84a1b98917ac60ee7cdb9c3d2450d9561",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r091",
+        "role": "data",
+        "row_id": "r093"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 10,
+              "sha256": "f35f08b73c775c44eee1ba3223e3acd8257bd85b0365eb4d646cac6c9d409cde"
+            }
+          ],
+          "pdf_page": 70,
+          "raw_page": "raw/part-06/page-0070.json",
+          "raw_page_sha256": "9d0f699e443f436ca8b3157ceebaede84a1b98917ac60ee7cdb9c3d2450d9561",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "group_header",
+        "row_id": "r094"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 11,
+              "sha256": "cdb38c8dc89ad6b4a0b85eb3137345720b0fb6ca7b1e6407d09af3b47c77495c"
+            }
+          ],
+          "pdf_page": 70,
+          "raw_page": "raw/part-06/page-0070.json",
+          "raw_page_sha256": "9d0f699e443f436ca8b3157ceebaede84a1b98917ac60ee7cdb9c3d2450d9561",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r094",
+        "role": "group_header",
+        "row_id": "r095"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 12,
+              "sha256": "b82986a704d5f745c4db0ee49a34b800253d3bc3a9ef1dcd48c917d9826d535b"
+            }
+          ],
+          "pdf_page": 70,
+          "raw_page": "raw/part-06/page-0070.json",
+          "raw_page_sha256": "9d0f699e443f436ca8b3157ceebaede84a1b98917ac60ee7cdb9c3d2450d9561",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r095",
+        "role": "data",
+        "row_id": "r096"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 13,
+              "sha256": "cb04c287fc8d4b852afdce013b280c1e12d22d81cedc9d822a94844180611308"
+            }
+          ],
+          "pdf_page": 70,
+          "raw_page": "raw/part-06/page-0070.json",
+          "raw_page_sha256": "9d0f699e443f436ca8b3157ceebaede84a1b98917ac60ee7cdb9c3d2450d9561",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r095",
+        "role": "data",
+        "row_id": "r097"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 14,
+              "sha256": "795d0c26affba14404405344d73adc6ea1f4680ebb8017f36a3d4e24ea894659"
+            }
+          ],
+          "pdf_page": 70,
+          "raw_page": "raw/part-06/page-0070.json",
+          "raw_page_sha256": "9d0f699e443f436ca8b3157ceebaede84a1b98917ac60ee7cdb9c3d2450d9561",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": "r094",
+        "role": "data",
+        "row_id": "r098"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 15,
+              "sha256": "3677a6c1f4966e136cda75ea2b96510c409051075cdd5521752abb5b170dd494"
+            }
+          ],
+          "pdf_page": 70,
+          "raw_page": "raw/part-06/page-0070.json",
+          "raw_page_sha256": "9d0f699e443f436ca8b3157ceebaede84a1b98917ac60ee7cdb9c3d2450d9561",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "reference",
+        "row_id": "r099"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 16,
+              "sha256": "595a3c03e98f1346a60f3ee3bd9e8cba3596d09e5ad3667233dab5bc57158800"
+            }
+          ],
+          "pdf_page": 70,
+          "raw_page": "raw/part-06/page-0070.json",
+          "raw_page_sha256": "9d0f699e443f436ca8b3157ceebaede84a1b98917ac60ee7cdb9c3d2450d9561",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r100"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 17,
+              "sha256": "ab80ae26d15a9a781e4718efc9f139f1d615b52489ab20c9eecda48315dc0662"
+            }
+          ],
+          "pdf_page": 70,
+          "raw_page": "raw/part-06/page-0070.json",
+          "raw_page_sha256": "9d0f699e443f436ca8b3157ceebaede84a1b98917ac60ee7cdb9c3d2450d9561",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r101"
+      }
+    ],
+    "rows": [
+      [
+        "Apartments (see Residential)",
+        null,
+        null
+      ],
+      [
+        "Access floor systems",
+        null,
+        null
+      ],
+      [
+        "Office use",
+        "2.40",
+        "9.0"
+      ],
+      [
+        "Computer use",
+        "4.80",
+        "9.0"
+      ],
+      [
+        "Armories and drill rooms",
+        "7.20",
+        "--"
+      ],
+      [
+        "Assembly areas and theaters",
+        null,
+        null
+      ],
+      [
+        "Fixed seats (fastened to floor)",
+        "2.90",
+        "--"
+      ],
+      [
+        "Lobbies",
+        "4.80",
+        "--"
+      ],
+      [
+        "Movable seats",
+        "4.80",
+        "--"
+      ],
+      [
+        "Platforms (assembly)",
+        "4.80",
+        "--"
+      ],
+      [
+        "Stage floors",
+        "7.20",
+        "--"
+      ],
+      [
+        "Balconies (exterior)",
+        "4.80",
+        "--"
+      ],
+      [
+        "On one- and two-family residences only, and not exceeding 19.3 m²",
+        "2.90",
+        "--"
+      ],
+      [
+        "Bowling alleys, poolrooms, and similar recreational areas",
+        "3.60",
+        "--"
+      ],
+      [
+        "Catwalks for maintenance access",
+        "2.00",
+        "1.33"
+      ],
+      [
+        "Corridors",
+        null,
+        null
+      ],
+      [
+        "First floor",
+        "4.80",
+        "--"
+      ],
+      [
+        "Other floors, same as occupancy served except as indicated",
+        null,
+        null
+      ],
+      [
+        "Dance halls and ballrooms",
+        "4.80",
+        "--"
+      ],
+      [
+        "Decks (patio and roof)",
+        "Same as area served, or for the type of occupancy accommodated",
+        null
+      ],
+      [
+        "Dining rooms and restaurants",
+        "4.80",
+        "--"
+      ],
+      [
+        "Dwellings (see Residential)",
+        "--",
+        null
+      ],
+      [
+        "Elevator machine room grating (on area of 2,580 mm²)",
+        "--",
+        "1.33"
+      ],
+      [
+        "Finish light floor plate construction (on area of 645 mm²)",
+        "--",
+        "0.90"
+      ],
+      [
+        "Fire escapes",
+        "4.80",
+        "--"
+      ],
+      [
+        "On single-family dwellings only",
+        "2.00",
+        "--"
+      ],
+      [
+        "Fixed ladders",
+        "See Sec 2.3.11",
+        null
+      ],
+      [
+        "Garages (passenger vehicles only), Trucks and buses",
+        "2.0ᵇ,ᶜ",
+        null
+      ],
+      [
+        "Grandstands",
+        "See Stadiums and arenas, Bleachers",
+        null
+      ],
+      [
+        "Gymnasiums—main floors and balconies",
+        "4.80",
+        "--"
+      ],
+      [
+        "Handrails, guardrails, and grab bars",
+        "See Sec 2.3.11",
+        null
+      ],
+      [
+        "Hospitals",
+        null,
+        null
+      ],
+      [
+        "Operating rooms, laboratories",
+        "2.90",
+        "4.50"
+      ],
+      [
+        "Patient rooms",
+        "2.00",
+        "4.50"
+      ],
+      [
+        "Corridors above first floor",
+        "3.80",
+        "4.50"
+      ],
+      [
+        "Hotels",
+        "See Residential",
+        null
+      ],
+      [
+        "Libraries",
+        null,
+        null
+      ],
+      [
+        "Reading rooms",
+        "2.90",
+        "4.50"
+      ],
+      [
+        "Stack rooms",
+        "7.20ᵈ",
+        "4.50"
+      ],
+      [
+        "Corridors above first floor",
+        "3.80",
+        "4.50"
+      ],
+      [
+        "Manufacturing*",
+        null,
+        null
+      ],
+      [
+        "Light",
+        "4.00",
+        "6.00"
+      ],
+      [
+        "Medium",
+        "6.00",
+        "9.00"
+      ],
+      [
+        "Heavy",
+        "12.00",
+        "13.40"
+      ],
+      [
+        "Garments manufacturing floor except stacking or storage area",
+        "4.00ᵉ",
+        "--"
+      ],
+      [
+        "Stacking or storage area of garments manufacturing industry",
+        "6.00ᶠ",
+        "10.00ᶠ"
+      ],
+      [
+        "Marquees",
+        "3.60",
+        "--"
+      ],
+      [
+        "Office Buildings",
+        null,
+        null
+      ],
+      [
+        "File and computer rooms shall be designed for heavier loads based on anticipated occupancy",
+        null,
+        null
+      ],
+      [
+        "Lobbies and first-floor corridors",
+        "4.80",
+        "9.00"
+      ],
+      [
+        "Offices",
+        "2.40",
+        "9.00"
+      ],
+      [
+        "Corridors above first floor",
+        "3.80",
+        "9.00"
+      ],
+      [
+        "Penal Institutions",
+        null,
+        null
+      ],
+      [
+        "Cell blocks",
+        "2.00",
+        "--"
+      ],
+      [
+        "Corridors",
+        "4.80",
+        "--"
+      ],
+      [
+        "Residential",
+        null,
+        null
+      ],
+      [
+        "Dwellings (one- and two-family)",
+        null,
+        null
+      ],
+      [
+        "Uninhabitable attics without storage",
+        "0.50",
+        "--"
+      ],
+      [
+        "Uninhabitable attics with storage",
+        "1.00",
+        "--"
+      ],
+      [
+        "Habitable attics and sleeping areas",
+        "1.50",
+        "--"
+      ],
+      [
+        "All other areas except stairs and balconies",
+        "2.00",
+        "--"
+      ],
+      [
+        "Hotels and multifamily houses",
+        null,
+        null
+      ],
+      [
+        "Private rooms and corridors serving them",
+        "2.00",
+        "--"
+      ],
+      [
+        "Public rooms and corridors serving them",
+        "4.80",
+        "--"
+      ],
+      [
+        "Reviewing stands, grandstands, and bleachers",
+        "4.80ᵍ",
+        "--"
+      ],
+      [
+        "Roofs",
+        null,
+        null
+      ],
+      [
+        "Ordinary flat roof",
+        "1.00ʰ",
+        "--"
+      ],
+      [
+        "Pitched and curved roofs",
+        "See Table 6.2.4",
+        null
+      ],
+      [
+        "Roofs used for promenade purposes",
+        "2.90",
+        "--"
+      ],
+      [
+        "Roofs used for roof gardens or assembly purposes",
+        "4.80",
+        "--"
+      ],
+      [
+        "Roofs used for other special purposes",
+        "See Note ⁱ below",
+        null
+      ],
+      [
+        "Awnings and canopies",
+        null,
+        null
+      ],
+      [
+        "Fabric construction supported by a lightweight rigid skeleton structure",
+        "0.24 (nonredu-ceable)",
+        "--"
+      ],
+      [
+        "All other construction",
+        "1.00",
+        "--"
+      ],
+      [
+        "Primary roof members exposed to a work floor",
+        null,
+        null
+      ],
+      [
+        "Single panel point of lower chord of roof trusses or any point along primary structural members supporting roofs over manufacturing, storage warehouses, and repair garages",
+        "--",
+        "9.00"
+      ],
+      [
+        "All other occupancies",
+        "--",
+        "1.33"
+      ],
+      [
+        "All roof surfaces subject to maintenance workers",
+        "--",
+        "1.33"
+      ],
+      [
+        "Schools",
+        null,
+        null
+      ],
+      [
+        "Classrooms",
+        "2.00",
+        "4.50"
+      ],
+      [
+        "Corridors above first floor",
+        "3.80",
+        "4.50"
+      ],
+      [
+        "First-floor corridors",
+        "4.80",
+        "4.50"
+      ],
+      [
+        "Scuttles, skylight ribs, and accessible ceilings",
+        null,
+        "0.90"
+      ],
+      [
+        "Sidewalks, vehicular driveways, and yards subject to trucking",
+        "12.00ʲ",
+        "35.60ᵏ"
+      ],
+      [
+        "Stadiums and arenas",
+        null,
+        null
+      ],
+      [
+        "Bleachers",
+        "4.80ᵍ",
+        "--"
+      ],
+      [
+        "Fixed seats (fastened to floor)",
+        "2.90ᵍ",
+        "--"
+      ],
+      [
+        "Stairs and exit ways",
+        "4.80",
+        "See Note ˡ below"
+      ],
+      [
+        "One- and two-family residences only",
+        "2.00",
+        "--"
+      ],
+      [
+        "Storage areas above ceilings",
+        "1.00",
+        "--"
+      ],
+      [
+        "Storage warehouses (shall be designed for heavier loads if required for anticipated storage)",
+        null,
+        null
+      ],
+      [
+        "Light",
+        "6.00",
+        "--"
+      ],
+      [
+        "Heavy",
+        "12.00",
+        "--"
+      ],
+      [
+        "Stores",
+        null,
+        null
+      ],
+      [
+        "Retail",
+        null,
+        null
+      ],
+      [
+        "First floor",
+        "4.80",
+        "4.50"
+      ],
+      [
+        "Upper floors",
+        "3.60",
+        "4.50"
+      ],
+      [
+        "Wholesale, all floors",
+        "6.00",
+        "4.50"
+      ],
+      [
+        "Vehicle barriers",
+        "See Sec 2.3.11",
+        null
+      ],
+      [
+        "Walkways and elevated platforms (other than exit ways)",
+        "2.90",
+        "--"
+      ],
+      [
+        "Yards and terraces, pedestrian",
+        "4.80",
+        "--"
+      ]
+    ],
+    "scope": "All five table body pages PDF66-70 and final note page71 read visually. Source grouping/conditional rows, merged load columns, blank versus dash, qualifiers and notes a-l plus * retained. Superscripts encoded as Unicode with explicit note links; no numeric coercion.",
+    "source_context_records": [
+      "bnbc:2020:p06:chapter:2:clause:2.3.3",
+      "bnbc:2020:p06:chapter:2:clause:2.3.4",
+      "bnbc:2020:p06:chapter:2:clause:2.3.5"
+    ],
+    "source_spelling_notes": [
+      "Fabric canopy qualifier printed nonredu-ceable retained; no spelling or engineering correction inferred."
+    ],
+    "units": {
+      "concentrated": "kN",
+      "uniform": "kN/m²"
+    }
+  },
+  "transcription_status": "visual_transcription_pending_independent_review",
+  "units": null
+}

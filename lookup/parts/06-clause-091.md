@@ -1,0 +1,36 @@
+- [13.5.5.2 · Composite beams](../records/ca/caf8ab02a0aa78c5467c356bed37502d4a2de086525f64179647952efa02eff4.json) · PDF 1125
+- [13.5.5.3 · Reinforced concrete encased composite columns](../records/c3/c359404c4db5518b124b615acfa15de9a42191e2e24f2b242c81b3e91053cb0c.json) · PDF 1126
+- [13.5.5.3.1 · Ordinary seismic system requirements](../records/c0/c0eef87219bf516c56da663b915516c9df8e246bbeadc31e2db9b6762ccb5b43.json) · PDF 1127
+- [13.5.5.3.2 · Intermediate seismic system requirements](../records/66/662c7f254fbf6faf44114a7ec36b1548ab4a8e72ba2393308b12e08c332981a7.json) · PDF 1128
+- [13.5.5.3.3 · Special seismic system requirements](../records/4f/4fdcf9b98d91a5dbf5f4aa5889883cf6d285a2f745e3496d14086228f8f1cefd.json) · PDF 1129
+- [13.5.5.4 · Concrete filled composite columns](../records/42/428856362ca49a6caccba548c1c0e0c895cae8e0236c867e7c6ec378abda5e6b.json) · PDF 1131
+- [13.5.6 · Composite Steel Plate Shear Walls (C-SPW)](../records/b3/b3c980c9f8cf87519bfa8731275c885c55a9dfb6376ba4b3e0e8d2ed0e30e377.json) · PDF 1132
+- [13.5.6.1 · Scope](../records/af/af11beac6ff06c739a173e399e1a1809ce17ffa75fa3fd2e8f375535a554d540.json) · PDF 1132
+- [13.5.6.2 · Wall elements](../records/37/3763965a32d243303052b680b2e613fd05a6833ed2fdea518601cab07e3cc7b4.json) · PDF 1132
+- [13.5.6.2.1 · Nominal shear strength](../records/58/5860437e6529233cbecc0c6082198a98950580efcc1d0b50e313365fa92a01ef.json) · PDF 1132
+- [13.5.6.2.2 · Detailing requirements](../records/b4/b4854d7586853477337aefa163b456d0e85cebf7903f5c1e0da4150dac932653.json) · PDF 1132
+- [13.6 · Referenced Specifications, Codes and Standards](../records/b7/b7ed0a61bbfc9e529bd90925423a1e789901d98291dadff4035cd5f95d329ed6.json) · PDF 1133
+- [B.1 · Seismotectonics and Earthquake Occurrence in and Around Bangladesh](../records/bc/bc1df48d86e3a90c2a4ef40b83bb3bd685fdef5910c321ae9abf62f27e929d04.json) · PDF 1144
+- [B.1.1 · General](../records/6f/6f483294feb05d0f0d85b591aaaff306825dd08974a2a937492f34ad6940cba5.json) · PDF 1144
+- [B.1.2 · Earthquake Occurrence](../records/7b/7b1a39c4bbdcae78d84b614d2d634ec905af7de32dc81e896bdf34d21230eaa0.json) · PDF 1145
+- [D.1 · Methods of Soil Exploration](../records/39/3996f2070f43012120f5e0d238b7cadaf9738b17a71d48cd6538608826986b2e.json) · PDF 1150
+- [D.1.1 · Open Trial Pits](../records/22/22c15db8cd33ae52e4a4da19bebaa56a5485284d4c87f85bfbc6c77e97fdc1d3.json) · PDF 1150
+- [D.1.2 · Auger Boring](../records/07/07907cd49c7208c23dbc9895c3431754d1fafab09facc00c75af43d63b6d4bc5.json) · PDF 1150
+- [D.1.3 · Shell and Auger Boring](../records/bb/bbc9a8c429a7d1811352749cb8c4df86c3f69c7a9707f0f5b1800c7aa3ed84b6.json) · PDF 1150
+- [D.1.4 · Wash Boring](../records/71/71eee5d4e75aa6d20fe38a35eaba14e8fa5baf54602275caf73e02061ff7bc65.json) · PDF 1151
+- [D.1.5 · Sounding/Probing](../records/b7/b7c282710cc866d8b5a20c548002bcc331d2badfe71bf91b894e3f9bdca9a708.json) · PDF 1151
+- [D.1.6 · Geophysical Methods](../records/31/3172470adb9a302ba345ec3e963633a95b9e491d95a1efadb58a105a6611f695.json) · PDF 1151
+- [D.1.7 · Percussion Boring](../records/d6/d6cf918a7da99371230f7f30d526178d3b0051bfb69e20604b4b431607e4e5cd.json) · PDF 1151
+- [D.1.8 · Rotary Drilling](../records/bf/bf725ef90e65f40e7e1c426f3e31dbce48f1e76a51a4e5f30c2ec312e579bdc9.json) · PDF 1152
+- [D.2 · Choice of Method](../records/af/afc047c57f1184bad0a7c44b9094fd6532a9844e01adf4dc386f14b23351493a.json) · PDF 1152
+- [D.3 · Sample Disturbance and Sampling Methods](../records/7d/7d8406a7142d8c25c0821583253c48641a00a64519602ab276c80a84afe9d62e.json) · PDF 1152
+- [D.4 · Ground Water Measurements in Soil](../records/fe/fe7017cdb700dcf2f7daf6ace892fd8d665dfc442c7d437c64dac8044e9b6552.json) · PDF 1158
+- [D.5 · Standard Penetration Test](../records/2d/2d561f4ae2655e789e3e272daa5834355dd3f97fd459ad43ade2a09337c44dbd.json) · PDF 1160
+- [D.5.1 · Corrections/Standarization of SPT Value for Field Procedures for all Soil](../records/b8/b878d88e28b33636a6f43293d85fafcf50a1aefd687c0360980ad9d1ddf801ac.json) · PDF 1161
+- [D.5.2 · Corrections of SPT Value for Overburden Pressure for all Types of](../records/c7/c798f5787d0b228435480a50fdeabc3fb54d06be9594164b54c037950d73f27d.json) · PDF 1162
+- [D.5.3 · Corrections of SPT Value for Water Table (Dilatancy) in case of Fine Sand](../records/d0/d06d417b12739d09b7c8beb70e195de0f4d84118d161dd2ff256a13130c595c0.json) · PDF 1164
+- [D.5.4 · SPT Value and Density Index Relations](../records/10/1044eacb95087dfa3c2f9c7d657d09b2691bd670dd60ba439f384f8fb1d385bd.json) · PDF 1164
+- [D.6 · Dynamic Cone Penetration Test](../records/22/2219cc0914f977417ea6d3f77da1e8a1f23d1c98e1d5e035350088c477be5a1b.json) · PDF 1166
+- [D.7 · Static Cone Penetration Test (Cpt)](../records/ed/edea8c7e64b0793d671469229fad06d4ab77ff8f82611c0cce92eae69ab643ee.json) · PDF 1167
+- [D.7.1 · The Penetrometer](../records/35/353bec90750f7c8f5e4a14047d377b23eecd4c66c354c763ef5c8350681dccbc.json) · PDF 1168
+- [D.7.2 · Mechanical Penetrometer](../records/b2/b2ca8db8cae28a81326315de7ae50a1bad3c505e0094691cb17de2e05368c106.json) · PDF 1169

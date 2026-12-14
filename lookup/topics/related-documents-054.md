@@ -1,0 +1,42 @@
+# related-documents
+
+- [Red 47 · Rodenticide](../records/fb/fb32bf30c4d9fddbe9d1a2fcf568b5343125e27272eacbd61bad578ca12cea04.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-47`
+- [Red 48 · Refractories](../records/5b/5b2e313e85b0761fbee7cb0c7d6de882fa01d1e312fc319060f32ef6ba9a1220.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-48`
+- [Red 49 · Industrial gases including oxygen, nitrogen and carbon dioxide](../records/3a/3aa059ae0da4132ef23ca39b613d40a5b5bb836ab330ab0b04f6ccf676843cdb.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-49`
+- [Red 50 · Batteries](../records/0b/0b52ea0ff90df7e6858dd472b4501ef573663471f80bde08869e181c5a5e7d7d.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-50`
+- [Red 51 · Hospital](../records/84/84f7a05c1a02cc3722fe27d66d847f4800e45e91f740ea373542cc5a4b07009a.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-51`
+- [Red 52 · Shipbuilding](../records/67/67a1340f49bd0b9a61a3a244d6aac64fb80e2f75284c6161aa073ec39a733c63.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-52`
+- [Red 53 · Tobacco processing or cigarette and bidi manufacture](../records/19/191cfdd7e5d219c8ad65c321c73af258b8eb22073607357637e9bfc8e51162b5.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-53`
+- [Red 54 · Metal boat manufacture](../records/ac/acb1d46574a249843f162333362791157ca5d76c8a5c6580dac8280033cee454.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-54`
+- [Red 55 · Wooden boat manufacture](../records/87/87e3d35fd311c03eafd21a1e4eccebf74ba366b63b46b418ed3f4c76ca87a51e.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-55`
+- [Red 56 · Refrigerator, air conditioner and air cooler manufacture](../records/40/403ed7a6fa3cd1f5b69ded4b9a1dd7c1a245b9036f1362c36d1b34ce61b5da07.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-56`
+- [Red 57 · Tyres and tubes](../records/1d/1dbfe52b80f5c583e807b04795fa48ded1c484a8c74b431a572435fe832c32d2.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-57`
+- [Red 58 · Board mill](../records/ba/bac775a170d5de7844aaca0c0de7eae2161b2926693c923c4c075dc4387813c5.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-58`
+- [Red 59 · Carpet](../records/69/694fa751ccff20e448afa15aed5e1b9121867c79076dbdb4d7e9e30923b3b85f.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-59`
+- [Red 60 · Engineering works, over Tk 10 lakh capital](../records/f3/f3b1622abb60e543614b1494a1e795e17acb5bf4b763142416101a0f38062f67.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-60`
+- [Red 61 · Motor vehicle repair works, over Tk 10 lakh capital](../records/42/4283e6a81c2ba1a46febff16a73e650d4023d058fa7f54bd70af42e0004a8000.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-61`
+- [Red 62 · Water treatment plant](../records/4d/4dedac59b481604cabd52bc42beb7f818fc97062e00ab399e2d89053cd8f01fc.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-62`
+- [Red 63 · Sewer pipeline installation, replacement or expansion](../records/1d/1d7daeb77b623d4e13444c7d5e951e9b89d12c14973a0acc13d277a509bcbb5f.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-63`
+- [Red 64 · Water, power and gas distribution line installation, replacement or expansion](../records/39/39176bceb6cd427ab7d72b7b3f8d52c12b7644b621421954f43690ac994ca61e.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-64`
+- [Red 65 · Mineral exploration, extraction or distribution](../records/77/7759a0747064f29b33ed41af792b12ec0021ba4ed8c696c51ca5db563f7d9efc.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-65`
+- [Red 67 · Regional, national or international road construction, reconstruction or widening](../records/ac/ac4f48c1257a5b39f9e551d0d9391042a32ef5228c813b65538118b74c75d701.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-67`
+- [Red 68 · Bridge construction, reconstruction or widening, 100 m or longer](../records/74/74100edb33645b736bae1eef8765633df8d0d15534cb7bfb00ae44b468bf2126.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-68`
+- [Red 69 · Muriate of potash manufacturing](../records/f7/f78a59a578a5d6e0ffed5c71121aa496d8464e141e96a79ccec35971e1646846.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-69`
+- [Red 70 · Central effluent treatment plant (CETP)](../records/45/4545443278e520efcee83bc9a94fda777f4720c49d84426efa1fedf7666e8a39.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-70`
+- [Red 71 · LNG terminal or petrochemical plant](../records/82/820439f1429b973aeb3a74036df43e68ca0c6cba11eb6ffb194f9b91d5b669ac.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-71`
+- [Red 72 · Oil and gas separation or processing, including refinery handling and storage facilities](../records/37/37d679ac33949bdfd795b3127a97f33c07b5da047fb51f8d02608468b95d5d05.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-72`
+- [Residential community space and play-space requirements](../records/1e/1e0040828f8b8b02c1f8df3d240a2dcbdbe8a63ee6eff3e35f92a63305c70fb9.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:58:topic:community-space`
+- [Ring roads · আভ্যন্তরীণ রিং রোড · row 1](../records/c3/c395d7a8fd552b08c79950c3d51e6f19b8411c4a3bc4470ee39b448ec1158cf0.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:1`
+- [Ring roads · আভ্যন্তরীণ রিং রোড · row 10](../records/ca/caddfc9e9cdbc2a13edea19884fb4065382ef4d30910810290cee022040d7eba.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:10`
+- [Ring roads · আভ্যন্তরীণ রিং রোড · row 11](../records/b8/b8ba32c50277fc407850ae713a7041a173d2891fb1167aa4d6d529d9ac6b7294.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:11`
+- [Ring roads · আভ্যন্তরীণ রিং রোড · row 12](../records/bf/bf402824ab44ce428d744264ead6af5d826eaf13822fc90160f1e0b43cdaaebb.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:12`
+- [Ring roads · আভ্যন্তরীণ রিং রোড · row 13](../records/a3/a320f54428bd6f42418d0008328eb5e924adca85332487a3026cf6f7a315590c.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:13`
+- [Ring roads · আভ্যন্তরীণ রিং রোড · row 14](../records/6b/6bbb08531ad9571416f06297011e7caa7daef78ad36f67183478ff6624db4216.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:14`
+- [Ring roads · আভ্যন্তরীণ রিং রোড · row 15](../records/a7/a7b70d26f6fd6983263a81195b9992ad1d2303d89dce89de693f4cb17d841827.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:15`
+- [Ring roads · আভ্যন্তরীণ রিং রোড · row 16](../records/f6/f6b381bd62f6b08127c2378d3f3b451d5661ffb917976facfadfafea8a52f642.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:16`
+- [Ring roads · আভ্যন্তরীণ রিং রোড · row 17](../records/40/4029508f9fda987333c0b399b9c576f36c8edb1eb020952e3429ba53c24e16bb.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:17`
+- [Ring roads · আভ্যন্তরীণ রিং রোড · row 2](../records/d0/d07ab7fd1e44e87b02a04739e80f91c4a3c0c5d7615f87b27d3f536aa3ae1908.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:2`
+- [Ring roads · আভ্যন্তরীণ রিং রোড · row 3](../records/09/09d3b0957141fb7e292cde31c14f81d76692f4e3ba1d462e282964da44b1393e.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:3`
+- [Ring roads · আভ্যন্তরীণ রিং রোড · row 4](../records/b6/b6e4289d04b1b7f675bf55edab13a50867a967ae85e19ad1eca31d9fbf74739a.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:4`
+- [Ring roads · আভ্যন্তরীণ রিং রোড · row 5](../records/01/01b240b578f1fb1caf8cfc1ca208ad70c8b6684bca2da47d5e54da652e4dfaaf.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:5`
+- [Ring roads · আভ্যন্তরীণ রিং রোড · row 6](../records/71/715e39da0def70b11a14f3fc4422377ac5d1a9f59fcab8c1137562287767f633.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:6`

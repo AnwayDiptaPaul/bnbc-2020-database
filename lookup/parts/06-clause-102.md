@@ -1,0 +1,36 @@
+- [N.2 · General Requirements](../records/e7/e7c5466d9b9222c96ad041aad9297469549f87a6f28fa0fdcc1efa29b7f1633c.json) · PDF 1312
+- [N.2.1 · Basis for Prequalification](../records/eb/eb86bc53d03e15cf1297432b043dfd39c141c60c396fc0a82c8890bd4bd700a2.json) · PDF 1312
+- [N.2.2 · Authority for Prequalification](../records/e8/e8ce7257517d8c5351080b9d22a7ecc89191d6719fc7628ec647950def916ba0.json) · PDF 1312
+- [N.3 · Testing Requirements](../records/3d/3d8cf3c44c852970821fcf78a163defab3ed75ff591496e6636dd28a604fc853.json) · PDF 1312
+- [N.4 · Prequalification Variables](../records/97/977884ec35e9ef1f98f22ddf6b1cc357f60cf4b24460972f5ac7ec01ed5b1fd5.json) · PDF 1313
+- [N.5 · Design Procedure](../records/f7/f74d248bda8a94eef83b2165c87403a34515a91d467dbdf2d467d8c6eb723ced.json) · PDF 1315
+- [N.6 · Prequalification Record](../records/32/3279e80c579c4fa0a2281d18aa0767823dca3a92c867e1ef61a9c4c918887aca.json) · PDF 1315
+- [O.1 · Scope](../records/2b/2b41a510af0c00a3d98e769a468c9eab284159d800efe0a9ef7778e696b8e1d4.json) · PDF 1316
+- [O.2 · Inspection and Nondestructive Testing Personnel](../records/d1/d1e8b1e2918b23f29cfe77d42017e0df41f6c27fcf21614adfce246b7a62929a.json) · PDF 1316
+- [O.3 · Contractor Documents](../records/06/06a862aec9d6ca1fe953d99faaabb0f9ef3fcdb352635b00b799fdb8dc02c89b.json) · PDF 1316
+- [O.4 · Quality Assurance Agency Documents](../records/bd/bd86b10dee0953633ac810646f11a9512fde3709d5c56054e583178ece7de17d.json) · PDF 1317
+- [O.5 · Inspection Points and Frequencies](../records/81/81ad461cff5fe1d3add76d3029dd1d82a01671d9054708012333a048ac72c2b8.json) · PDF 1317
+- [O.5.1 · Visual Welding Inspection](../records/a2/a23895b873165d243cc97800a0cc9bda64987bcfe397f951ac9f5977a8f3c897.json) · PDF 1318
+- [O.5.2 · Nondestructive Testing (NDT) of Welds](../records/54/54932ed590f551746b274c2e88464a154879cbe9eb2545994053ac4aad582da4.json) · PDF 1320
+- [O.5.3 · Inspection of Bolting](../records/25/250fa9566e3a96cdf7b977a5018c3aa6a770b7a5f1f79627f8f4d5ba8863e199.json) · PDF 1322
+- [O.5.4 · Other Inspections](../records/a5/a5560fd90ca3d453838994a093c7a4227840288b65774f5f3423d31b9b1a1c57.json) · PDF 1322
+- [P.1 · Scope](../records/6e/6e80956a323777beb5eae8412f4241e629df12e40506204fc9f57a98bd52e147.json) · PDF 1323
+- [P.2 · Symbols](../records/db/db5e3af79a25951140ed84864587c993566b3fe4d7fd86bdebf4c42cc69d52c7.json) · PDF 1323
+- [P.3 · Coefficients and Factors for Basic Seismic Load Resisting Systems](../records/a6/a6a7e733c851cd0e88cfa1a9645368269229393cae87f2657fca257dedb58185.json) · PDF 1323
+- [P.4 · VALUES OF APPROXIMATE PERIOD PARAMETERS](../records/d3/d347b34d4bfb6ae302907b65a4addb7c99c94c22f550cfd2a11f179ff38fb9dd.json) · PDF 1323
+- [Q.1 · Scope](../records/9a/9a07f617ce095fd6c11dc6b2837a591e441d81af4b80bf92fc34e04c996f921d.json) · PDF 1324
+- [Q.2 · Symbols](../records/a3/a342d080f6200e9f4fefafaede414da3e0fe13c2c1ca198453fd66528a2d7067.json) · PDF 1324
+- [Q.3 · Definitions](../records/68/68d8c8b48c82eaf8a7706d1420d6d48a9785ee5eaf66f57461428e486e69ba5c.json) · PDF 1324
+- [Q.4 · Test Subassemblage Requirements](../records/45/45f4f907ae1cc0ed8fcef843d92b8b71cb282955c8e69ba69db00bfcd8bbb5a6.json) · PDF 1325
+- [Q.5 · Essential Test Variables](../records/8d/8daabe3223ae1ae1778747228c948a96e8299ac6551a89000a115c1d89ad9905.json) · PDF 1325
+- [Q.5.1 · Sources of Inelastic Rotation](../records/de/de2a4309413d5af9e27388c877143ca6d46aed52ab5a522e7dbf3014c3ed60a7.json) · PDF 1325
+- [Q.5.2 · Size of Members](../records/d8/d8c2b98687f09ca99e06635af44ad8d62ebeb3abdc6793520631fa65fe1c0167.json) · PDF 1326
+- [Q.5.3 · Connection Details](../records/bb/bbd5d20ee6d9c4156714e996b4e5dc92eede258e4db86f3be91da2dec5a1b8c1.json) · PDF 1326
+- [Q.5.4 · Continuity Plates](../records/6b/6b2e4d35a5fd37d806e3eea0f960b29fb593156036a866d96a3eb12be20c5eca.json) · PDF 1326
+- [Q.5.5 · Material Strength](../records/6e/6eb32e2c7c806eb1ac601aeb282318a3006255b2e1891771363d50a1a0597e05.json) · PDF 1326
+- [Q.5.6 · Welds](../records/ae/ae8022add2051fb56456631c5d33e98f99e1fd582c4c1a2b888fa5f1bfbed51e.json) · PDF 1327
+- [Q.5.7 · Bolts](../records/0c/0c5c40f3cd717d28b6864bbedc4bb6a53f787339470038b5a193e0b17be89f5f.json) · PDF 1327
+- [Q.6 · LOADING HISTORY](../records/2b/2bd814c1369f8a105328a6b6972e958849cf394c1e420fead49aa06be6f66927.json) · PDF 1328
+- [Q.6.1 · General Requirements](../records/31/313e48ffe4c8b6e290f71e0f168eba50e252098feb17dcd8f8ee7299c6940171.json) · PDF 1328
+- [Q.6.2 · Loading Sequence for Beam-to-Column Moment Connections](../records/e9/e9c10f0fb79a14993f3841326fcac9c620aaf920b7a6e4092d242e3effa787e1.json) · PDF 1328
+- [Q.6.3 · Loading Sequence for Link-to-Column Connections](../records/b5/b5209c1426f95ae260b7a6e38941e643a747efe8c768d8432c71b2b8f3a8bad0.json) · PDF 1329

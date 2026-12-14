@@ -1,0 +1,1 @@
+- [Detached Building](../../../records/9e/9ea870fd7330cba24bb1fcc55594a41d4b8403d41957d20a439e0b3082e04608.json) · PDF 224

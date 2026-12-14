@@ -1,0 +1,1097 @@
+{
+  "bbox": [
+    125.9999,
+    99.3417,
+    481.90878,
+    109.3017
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "scoped_source_repair_pending_independent_review",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 2,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p08:table:8.6.2:at:pdf-0364-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "8.6.2",
+  "official_reference_id": "bnbc:2020:p08:table:8.6.2",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 8,
+  "pdf_page": 364,
+  "raw_line_sha256": "f99970099473cca7d6815e37c6be696970465e2d3bbaa8ba4db48d28dc1e0b5c",
+  "raw_page": "raw/part-08/page-0364.json",
+  "raw_page_sha256": "50e5657b1d94b9cc97ab9c38e4ede7ef37a0f55b0be341900836539ede2cc7b0",
+  "raw_text": "Table 8.6.2: Sanitary Appliance Minimum Internal Diameter of Waste Outlet (mm)",
+  "repair_evidence": {
+    "first_reader": "Codex",
+    "independent_review": null,
+    "manifest_entry_sha256": "6d145882db39899d333f1528fba2fe966a45e406c140b039b4c5004eecb999ed",
+    "method": "source_visual_transcription_or_crop_selection",
+    "source_visual_evidence": {
+      "path": "reports/asset-repair-review/part08-page0364.png",
+      "sha256": "a700354d2971ef727d3c65d41f9b9c21e016e656cb56e954b87f3bdaeaacf682"
+    }
+  },
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p08/table-p0364-l0002-2922124f3a0f.png",
+    "pdf_page": 364,
+    "pixel_bbox": [
+      372,
+      294,
+      1464,
+      996
+    ],
+    "pixels": [
+      1092,
+      702
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "0f2448b0a6fe3e4075dbf5fceb88100ea6d6752d6a93d6787d5a815d8a8a5f2b",
+    "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p08",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "source_region_bbox": [
+    124,
+    98,
+    488,
+    332
+  ],
+  "source_segments": [],
+  "source_text_owners": [
+    "bnbc:2020:p08:chapter:6:clause:6.6.3"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.9999,
+        81.3417,
+        150.635,
+        85.5603
+      ],
+      "text": "4868"
+    },
+    {
+      "bbox": [
+        214.6751,
+        81.3417,
+        249.67517,
+        85.5603
+      ],
+      "text": "evsjv‡`k"
+    },
+    {
+      "bbox": [
+        252.96102,
+        81.3417,
+        281.41336,
+        85.5603
+      ],
+      "text": "†M‡RU,"
+    },
+    {
+      "bbox": [
+        284.64322,
+        81.3417,
+        319.6894,
+        85.5603
+      ],
+      "text": "AwZwi³,"
+    },
+    {
+      "bbox": [
+        323.04921,
+        81.3417,
+        355.58118,
+        85.5603
+      ],
+      "text": "†deªæqvwi"
+    },
+    {
+      "bbox": [
+        358.80484,
+        81.3417,
+        372.12938,
+        85.5603
+      ],
+      "text": "11,"
+    },
+    {
+      "bbox": [
+        375.36942,
+        81.3417,
+        397.26076,
+        85.5603
+      ],
+      "text": "2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        99.3417,
+        150.33777,
+        109.3017
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.88413,
+        99.3417,
+        176.35503,
+        109.3017
+      ],
+      "text": "8.6.2:"
+    },
+    {
+      "bbox": [
+        178.92484,
+        99.3417,
+        215.4597,
+        109.3017
+      ],
+      "text": "Sanitary"
+    },
+    {
+      "bbox": [
+        218.04937,
+        99.3417,
+        261.23131,
+        109.3017
+      ],
+      "text": "Appliance"
+    },
+    {
+      "bbox": [
+        263.77767,
+        99.3417,
+        306.62309,
+        109.3017
+      ],
+      "text": "Minimum"
+    },
+    {
+      "bbox": [
+        309.02242,
+        99.3417,
+        343.94694,
+        109.3017
+      ],
+      "text": "Internal"
+    },
+    {
+      "bbox": [
+        346.46694,
+        99.3417,
+        386.40539,
+        109.3017
+      ],
+      "text": "Diameter"
+    },
+    {
+      "bbox": [
+        388.95175,
+        99.3417,
+        397.30223,
+        109.3017
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        399.87204,
+        99.3417,
+        426.48644,
+        109.3017
+      ],
+      "text": "Waste"
+    },
+    {
+      "bbox": [
+        429.03289,
+        99.3417,
+        456.22735,
+        109.3017
+      ],
+      "text": "Outlet"
+    },
+    {
+      "bbox": [
+        458.79716,
+        99.3417,
+        481.90878,
+        109.3017
+      ],
+      "text": "(mm)"
+    },
+    {
+      "bbox": [
+        131.39962,
+        122.1417,
+        147.48712,
+        132.1017
+      ],
+      "text": "Soil"
+    },
+    {
+      "bbox": [
+        150.00722,
+        122.1417,
+        194.92248,
+        132.1017
+      ],
+      "text": "appliances"
+    },
+    {
+      "bbox": [
+        323.16457,
+        122.1417,
+        349.77897,
+        132.1017
+      ],
+      "text": "Waste"
+    },
+    {
+      "bbox": [
+        352.32543,
+        122.1417,
+        397.24069,
+        132.1017
+      ],
+      "text": "appliances"
+    },
+    {
+      "bbox": [
+        131.3999,
+        144.5817,
+        142.51045,
+        154.5417
+      ],
+      "text": "(a)"
+    },
+    {
+      "bbox": [
+        148.56023,
+        144.5817,
+        174.05487,
+        154.5417
+      ],
+      "text": "Indian"
+    },
+    {
+      "bbox": [
+        176.64454,
+        144.5817,
+        190.97531,
+        154.5417
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        193.68504,
+        144.5817,
+        232.01651,
+        154.5417
+      ],
+      "text": "European"
+    },
+    {
+      "bbox": [
+        234.60618,
+        144.5817,
+        251.74028,
+        154.5417
+      ],
+      "text": "type"
+    },
+    {
+      "bbox": [
+        254.52669,
+        144.5817,
+        276.67759,
+        154.5417
+      ],
+      "text": "water"
+    },
+    {
+      "bbox": [
+        292.32456,
+        144.5817,
+        307.37539,
+        154.5417
+      ],
+      "text": "100"
+    },
+    {
+      "bbox": [
+        323.16543,
+        144.5817,
+        334.27601,
+        154.5417
+      ],
+      "text": "(a)"
+    },
+    {
+      "bbox": [
+        340.32618,
+        144.5817,
+        376.38464,
+        154.5417
+      ],
+      "text": "Drinking"
+    },
+    {
+      "bbox": [
+        378.97432,
+        144.5817,
+        412.15277,
+        154.5417
+      ],
+      "text": "fountain"
+    },
+    {
+      "bbox": [
+        466.70389,
+        144.5817,
+        476.71454,
+        154.5417
+      ],
+      "text": "25"
+    },
+    {
+      "bbox": [
+        148.56023,
+        157.6617,
+        175.71503,
+        167.6217
+      ],
+      "text": "closets"
+    },
+    {
+      "bbox": [
+        131.3999,
+        176.6216,
+        143.11047,
+        186.5816
+      ],
+      "text": "(b)"
+    },
+    {
+      "bbox": [
+        148.56123,
+        176.6216,
+        164.69208,
+        186.5816
+      ],
+      "text": "Bed"
+    },
+    {
+      "bbox": [
+        167.27689,
+        176.6216,
+        181.73253,
+        186.5816
+      ],
+      "text": "pan"
+    },
+    {
+      "bbox": [
+        184.20224,
+        176.6216,
+        216.27006,
+        186.5816
+      ],
+      "text": "washers"
+    },
+    {
+      "bbox": [
+        218.76321,
+        176.6216,
+        233.09398,
+        186.5816
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        235.68365,
+        176.6216,
+        252.29315,
+        186.5816
+      ],
+      "text": "slop"
+    },
+    {
+      "bbox": [
+        254.88771,
+        176.6216,
+        275.43526,
+        186.5816
+      ],
+      "text": "sinks"
+    },
+    {
+      "bbox": [
+        292.3199,
+        176.6216,
+        307.37075,
+        186.5816
+      ],
+      "text": "100"
+    },
+    {
+      "bbox": [
+        323.16079,
+        176.6216,
+        334.87135,
+        186.5816
+      ],
+      "text": "(b)"
+    },
+    {
+      "bbox": [
+        340.32152,
+        176.6216,
+        363.05258,
+        186.5816
+      ],
+      "text": "Wash"
+    },
+    {
+      "bbox": [
+        365.51739,
+        176.6216,
+        386.69324,
+        186.5816
+      ],
+      "text": "basin"
+    },
+    {
+      "bbox": [
+        466.68498,
+        176.6216,
+        476.69562,
+        186.5816
+      ],
+      "text": "32"
+    },
+    {
+      "bbox": [
+        131.3999,
+        195.5816,
+        142.51045,
+        205.5416
+      ],
+      "text": "(c)"
+    },
+    {
+      "bbox": [
+        148.56023,
+        195.5816,
+        174.008,
+        205.5416
+      ],
+      "text": "Urinal"
+    },
+    {
+      "bbox": [
+        176.64807,
+        195.5816,
+        194.34257,
+        205.5416
+      ],
+      "text": "with"
+    },
+    {
+      "bbox": [
+        196.81227,
+        195.5816,
+        227.30025,
+        205.5416
+      ],
+      "text": "integral"
+    },
+    {
+      "bbox": [
+        229.82035,
+        195.5816,
+        249.29133,
+        205.5416
+      ],
+      "text": "traps"
+    },
+    {
+      "bbox": [
+        294.86564,
+        195.5816,
+        304.87629,
+        205.5416
+      ],
+      "text": "75"
+    },
+    {
+      "bbox": [
+        323.18633,
+        195.5816,
+        334.29698,
+        205.5416
+      ],
+      "text": "(c)"
+    },
+    {
+      "bbox": [
+        340.32618,
+        195.5816,
+        365.92094,
+        205.5416
+      ],
+      "text": "Bidets"
+    },
+    {
+      "bbox": [
+        466.68964,
+        195.5816,
+        476.70028,
+        205.5416
+      ],
+      "text": "32"
+    },
+    {
+      "bbox": [
+        131.3999,
+        214.6616,
+        143.11047,
+        224.6216
+      ],
+      "text": "(d)"
+    },
+    {
+      "bbox": [
+        148.56123,
+        214.6616,
+        166.81233,
+        224.6216
+      ],
+      "text": "Stall"
+    },
+    {
+      "bbox": [
+        173.89255,
+        214.6616,
+        201.0438,
+        224.6216
+      ],
+      "text": "urinals"
+    },
+    {
+      "bbox": [
+        208.09697,
+        214.6616,
+        229.27153,
+        224.6216
+      ],
+      "text": "(with"
+    },
+    {
+      "bbox": [
+        236.30125,
+        214.6616,
+        249.02521,
+        224.6216
+      ],
+      "text": "not"
+    },
+    {
+      "bbox": [
+        256.2254,
+        214.6616,
+        276.71978,
+        224.6216
+      ],
+      "text": "more"
+    },
+    {
+      "bbox": [
+        294.84576,
+        214.6616,
+        304.85645,
+        224.6216
+      ],
+      "text": "40"
+    },
+    {
+      "bbox": [
+        323.16649,
+        214.6616,
+        334.87715,
+        224.6216
+      ],
+      "text": "(d)"
+    },
+    {
+      "bbox": [
+        340.32718,
+        214.6616,
+        378.46901,
+        224.6216
+      ],
+      "text": "Domestic"
+    },
+    {
+      "bbox": [
+        381.13544,
+        214.6616,
+        401.68648,
+        224.6216
+      ],
+      "text": "sinks"
+    },
+    {
+      "bbox": [
+        404.17953,
+        214.6616,
+        418.5103,
+        224.6216
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        421.09517,
+        214.6616,
+        442.25107,
+        224.6216
+      ],
+      "text": "baths"
+    },
+    {
+      "bbox": [
+        466.7048,
+        214.6616,
+        476.71544,
+        224.6216
+      ],
+      "text": "40"
+    },
+    {
+      "bbox": [
+        148.56123,
+        227.6216,
+        165.65565,
+        237.5816
+      ],
+      "text": "than"
+    },
+    {
+      "bbox": [
+        171.12544,
+        227.6216,
+        184.63609,
+        237.5816
+      ],
+      "text": "50-"
+    },
+    {
+      "bbox": [
+        190.08592,
+        227.6216,
+        205.13667,
+        237.5816
+      ],
+      "text": "120"
+    },
+    {
+      "bbox": [
+        210.72643,
+        227.6216,
+        226.14074,
+        237.5816
+      ],
+      "text": "mm"
+    },
+    {
+      "bbox": [
+        231.60703,
+        227.6216,
+        239.95752,
+        237.5816
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        245.40744,
+        227.6216,
+        276.61185,
+        237.5816
+      ],
+      "text": "channel"
+    },
+    {
+      "bbox": [
+        148.56123,
+        240.5816,
+        186.19613,
+        250.5416
+      ],
+      "text": "drainage)"
+    },
+    {
+      "bbox": [
+        131.3999,
+        259.6616,
+        142.51045,
+        269.6216
+      ],
+      "text": "(e)"
+    },
+    {
+      "bbox": [
+        148.56023,
+        259.6616,
+        176.8114,
+        269.6216
+      ],
+      "text": "Lipped"
+    },
+    {
+      "bbox": [
+        179.40107,
+        259.6616,
+        200.88878,
+        269.6216
+      ],
+      "text": "small"
+    },
+    {
+      "bbox": [
+        203.52886,
+        259.6616,
+        226.81302,
+        269.6216
+      ],
+      "text": "urinal"
+    },
+    {
+      "bbox": [
+        294.85175,
+        259.6616,
+        304.86239,
+        269.6216
+      ],
+      "text": "40"
+    },
+    {
+      "bbox": [
+        323.17243,
+        259.6616,
+        334.28319,
+        269.6216
+      ],
+      "text": "(e)"
+    },
+    {
+      "bbox": [
+        340.32618,
+        259.6616,
+        370.75736,
+        269.6216
+      ],
+      "text": "Shower"
+    },
+    {
+      "bbox": [
+        373.32228,
+        259.6616,
+        390.54152,
+        269.6216
+      ],
+      "text": "bath"
+    },
+    {
+      "bbox": [
+        393.01122,
+        259.6616,
+        412.4823,
+        269.6216
+      ],
+      "text": "trays"
+    },
+    {
+      "bbox": [
+        466.69686,
+        259.6616,
+        476.70751,
+        269.6216
+      ],
+      "text": "40"
+    },
+    {
+      "bbox": [
+        323.16441,
+        278.6216,
+        333.07498,
+        288.5816
+      ],
+      "text": "(f)"
+    },
+    {
+      "bbox": [
+        340.32485,
+        278.6216,
+        378.46672,
+        288.5816
+      ],
+      "text": "Domestic"
+    },
+    {
+      "bbox": [
+        381.00819,
+        278.6216,
+        398.34392,
+        288.5816
+      ],
+      "text": "bath"
+    },
+    {
+      "bbox": [
+        400.81362,
+        278.6216,
+        417.40456,
+        288.5816
+      ],
+      "text": "tubs"
+    },
+    {
+      "bbox": [
+        466.69898,
+        278.6216,
+        476.70963,
+        288.5816
+      ],
+      "text": "50"
+    },
+    {
+      "bbox": [
+        323.1646,
+        297.5816,
+        334.7552,
+        307.5416
+      ],
+      "text": "(g)"
+    },
+    {
+      "bbox": [
+        340.32585,
+        297.5816,
+        362.5335,
+        307.5416
+      ],
+      "text": "Hotel"
+    },
+    {
+      "bbox": [
+        365.0535,
+        297.5816,
+        379.38437,
+        307.5416
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        381.97404,
+        297.5816,
+        412.50887,
+        307.5416
+      ],
+      "text": "canteen"
+    },
+    {
+      "bbox": [
+        414.97857,
+        297.5816,
+        435.52612,
+        307.5416
+      ],
+      "text": "sinks"
+    },
+    {
+      "bbox": [
+        466.69995,
+        297.5816,
+        476.71069,
+        307.5416
+      ],
+      "text": "50"
+    },
+    {
+      "bbox": [
+        323.1646,
+        316.6616,
+        334.7552,
+        326.6216
+      ],
+      "text": "(h)"
+    },
+    {
+      "bbox": [
+        340.32585,
+        316.6616,
+        362.00031,
+        326.6216
+      ],
+      "text": "Floor"
+    },
+    {
+      "bbox": [
+        364.57012,
+        316.6616,
+        384.0411,
+        326.6216
+      ],
+      "text": "traps"
+    },
+    {
+      "bbox": [
+        386.53425,
+        316.6616,
+        412.58562,
+        326.6216
+      ],
+      "text": "(outlet"
+    },
+    {
+      "bbox": [
+        415.10573,
+        316.6616,
+        453.2243,
+        326.6216
+      ],
+      "text": "diameter)"
+    },
+    {
+      "bbox": [
+        466.6798,
+        316.6616,
+        476.69044,
+        326.6216
+      ],
+      "text": "65"
+    }
+  ],
+  "text_offset": 0,
+  "transcription": {
+    "caption": "Table 8.6.2: Sanitary Appliance Minimum Internal Diameter of Waste Outlet (mm)",
+    "layout": "two independent side-by-side lists; row alignment does not imply a relationship",
+    "notes_in_selected_region": [],
+    "scope": "entire Table 8.6.2; the source range wording in soil row (d) is retained for adjudication; no clothes-washer row occurs in this source table",
+    "sections": [
+      {
+        "headers": [
+          "Source row label",
+          "Appliance",
+          "Minimum internal diameter of waste outlet (mm)"
+        ],
+        "rows": [
+          [
+            "(a)",
+            "Indian and European type water closets",
+            "100"
+          ],
+          [
+            "(b)",
+            "Bed pan washers and slop sinks",
+            "100"
+          ],
+          [
+            "(c)",
+            "Urinal with integral traps",
+            "75"
+          ],
+          [
+            "(d)",
+            "Stall urinals (with not more than 50- 120 mm of channel drainage)",
+            "40"
+          ],
+          [
+            "(e)",
+            "Lipped small urinal",
+            "40"
+          ]
+        ],
+        "title": "Soil appliances"
+      },
+      {
+        "headers": [
+          "Source row label",
+          "Appliance",
+          "Minimum internal diameter of waste outlet (mm)"
+        ],
+        "rows": [
+          [
+            "(a)",
+            "Drinking fountain",
+            "25"
+          ],
+          [
+            "(b)",
+            "Wash basin",
+            "32"
+          ],
+          [
+            "(c)",
+            "Bidets",
+            "32"
+          ],
+          [
+            "(d)",
+            "Domestic sinks and baths",
+            "40"
+          ],
+          [
+            "(e)",
+            "Shower bath trays",
+            "40"
+          ],
+          [
+            "(f)",
+            "Domestic bath tubs",
+            "50"
+          ],
+          [
+            "(g)",
+            "Hotel and canteen sinks",
+            "50"
+          ],
+          [
+            "(h)",
+            "Floor traps (outlet diameter)",
+            "65"
+          ]
+        ],
+        "title": "Waste appliances"
+      }
+    ],
+    "units": {
+      "minimum_internal_diameter_of_waste_outlet": "mm"
+    }
+  },
+  "transcription_status": "visual_transcription_pending_independent_review",
+  "units": null
+}

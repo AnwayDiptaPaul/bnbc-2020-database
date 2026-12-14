@@ -1,0 +1,42 @@
+# bnbc-part-03
+
+- [Hotels and lodging houses](../records/0e/0e6d1258558cce72fc0f194daafcda8d312adaa3254454fc14d5c5dac710f682.json) · `bnbc:2020:p03:appendix:D:clause:D.3.2.2`
+- [Hotels and Lodging Houses (A5)](../records/ad/add837398beb49cd98303c4a551b753f6ffde8d1e1c87db017348ad6b7de355f.json) · `bnbc:2020:p03:chapter:2:clause:2.1.5.5`
+- [HS Code, Proper Shipping Names and UN Numbers](../records/cf/cfd69004d9de26da35f189499ee19f4b1311718580e2cd29c5dc34efa4e17d7d.json) · `bnbc:2020:p03:chapter:1:clause:1.28.2`
+- [If any room depends entirely on an interior open space for its natural light and](../records/d4/d4c02c23ac4d73fb790309342113721fba91534472c289bb41fc6f59837438bf.json) · `bnbc:2020:p03:chapter:1:clause:1.8.10.1`
+- [If occupancy sensors are installed in the daylight area, the occupancy sensor](../records/2a/2a719cd4ac5cf0588b0ada00be1d72747ffe6553933745ed17259401c8f883e6.json) · `bnbc:2020:p03:chapter:4:clause:4.5.1.4`
+- [If the secondary containment storage area is open to rainfall it shall be](../records/34/34553cb584f957d4d8417bfbf6469d63838aa5b7478c3754e8e1c60bef11c0f2.json) · `bnbc:2020:p03:chapter:2:clause:2.14.3.9`
+- [In a corner situation where two frontages of a plot intersects each other and](../records/51/518fe12fd582edfedee3f6964c1feebce4941ea70d891b2381990f804beca980.json) · `bnbc:2020:p03:chapter:1:clause:1.8.8.2`
+- [In addition to Sec 4.5.2.1, Illumination values (Lux) as specified in Tables 8.1.5](../records/c8/c8c1fcb8a2c16b291ad320343b6b4fa67eb47807b008d3e7f502add692d7c9d5.json) · `bnbc:2020:p03:chapter:4:clause:4.5.2.2`
+- [In all of the above cases, the Visible Light Transmittance (VLT) of the glazed](../records/3a/3a929e9780f1f906db60cc7dd1fada888d2c5112b0d92f496813300ad802e8a1.json) · `bnbc:2020:p03:chapter:4:clause:4.4.1.2`
+- [In order to limit the use of electricity in the unoccupied areas of buildings,](../records/e8/e8eb69ec9b905071f1ab6dacfd95fe84ff64784d8db33251106c0e918085770c.json) · `bnbc:2020:p03:chapter:4:clause:4.5.3.1`
+- [In specifying FAR for a zone or an area, the city or area development](../records/e7/e7b8c0fc9b519160a4fb4738b405f2ae9ce6778684140ba4a5fa9819e38a898a.json) · `bnbc:2020:p03:chapter:1:clause:1.9.3.5`
+- [Independent bathroom without water closet shall have a minimum width of](../records/68/68d15a4f9324808e8028d50adb62f86faa668f54a76ab034728b9d6e5ecef91c.json) · `bnbc:2020:p03:appendix:B:clause:B.4.6.2`
+- [Independent Parti-Wall](../records/e9/e923941a2608db676a64acaa2d5de4b0e2b05bd64ded2be2b291be97cae28793.json) · `bnbc:2020:p03:appendix:E:clause:E.3.3`
+- [Independent water closets shall have a minimum width of 0.9 m and a](../records/c4/c4e540a1269ea1a11f3e9c2339c053e3ea3479938e91911719496d582d434fc0.json) · `bnbc:2020:p03:appendix:B:clause:B.4.6.1`
+- [Industrial Plots](../records/5c/5c436166c5c3ba29270522eb372bc870b9520a222f3fadfbe1df7a02692bf28e.json) · `bnbc:2020:p03:appendix:A:clause:A.6.6`
+- [Institution for Care of Children (C1)](../records/a2/a2c8d1a7abbfd8a2fe7148e1e08ebeddc254faed0e9983b09f8400955ae6a15b.json) · `bnbc:2020:p03:chapter:2:clause:2.1.7.1`
+- [Insulation](../records/17/1703a0725bf4ebb366b975dd95ad347de790eaed462fd539e84744ca8772a493.json) · `bnbc:2020:p03:chapter:3:clause:3.1.18`
+- [Interior or barrier or enclosure wall](../records/61/61d5f32b1a0d3e79b09b3e639e00d7e9d770343e3a05ac7d47d845975b044315.json) · `bnbc:2020:p03:chapter:3:clause:3.1.9.1`
+- [Internal Access Road](../records/c4/c4fa87a842b9bb7a017d289ecbf6282562efc5cb7d3310a152c15ed2d63935be.json) · `bnbc:2020:p03:chapter:1:clause:1.7.1`
+- [Internal Roads and Walkways](../records/bf/bfa45d67d876a3c7280c96604694600b4f5fd244f1e77f4669307e2a9d2316c9.json) · `bnbc:2020:p03:appendix:B:clause:B.3.5`
+- [Internal Water Management](../records/a2/a2f65a9d22eea21fb0fe50cce61d93975f9edc06b593407ac619af277ba64564.json) · `bnbc:2020:p03:chapter:4:clause:4.6`
+- [Introduction](../records/5a/5a6bd4519eb2982a0322305bf7e445c4f292dbf06d83beeb50df0e3eab659c41.json) · `bnbc:2020:p03:appendix:F:clause:F.1`
+- [Irrespective of the height of building frontage open space, as defined in Figure](../records/78/7891b217e0f8f95b6eac4911459a0a47ca11888e518b802fd9c0d16423f112e5.json) · `bnbc:2020:p03:chapter:1:clause:1.8.8.1`
+- [Irrigation Plan](../records/82/82976435dd38eff1ea46a64a3b41a26e597af8e3d59c9ef911b92ebcf03ddb2c.json) · `bnbc:2020:p03:chapter:4:clause:4.3.4`
+- [Kitchen](../records/90/9016b247b961cd7d96e581d4e4d42af1834b62e27da032239124d898146cf2ba.json) · `bnbc:2020:p03:appendix:B:clause:B.4.5`
+- [Kitchen](../records/13/13013afb23be5226db54dcaa429cca1c51ba18ba75f59a37025709980136aff6.json) · `bnbc:2020:p03:chapter:1:clause:1.14.3`
+- [Kitchen Facilities](../records/e4/e409b4706a39193275e38d0ba22799e2cfbc843a8b46ce48d7a193d72fd3cd22.json) · `bnbc:2020:p03:appendix:D:clause:D.21`
+- [Land Use Classification](../records/58/584f326cc7a2888632aa736fa32f305d7901377f6f60695fc3448f64acde6bcd.json) · `bnbc:2020:p03:appendix:A:clause:A.2`
+- [Land Use Classification](../records/68/686eaf19204b5d6c1de3165292128ef4d32f7396bb936d06cef314e60e3f148f.json) · `bnbc:2020:p03:chapter:1:clause:1.3`
+- [Landing: Criteria for minimum landing depth shall follow the basic guidelines](../records/23/2352308c98c1f73a7ca8a7f2c3e499ed915d54b8f314f99c6eb089189cc45624.json) · `bnbc:2020:p03:appendix:B:clause:B.4.8.5`
+- [Landscaping](../records/42/42870b96809080d1c91f4a22d66853a2f016f75d73c018046b771ee3c5d47d22.json) · `bnbc:2020:p03:chapter:1:clause:1.15`
+- [Large Assembly with Fixed Seats (I1)](../records/7a/7aa74d0617eca07933c0a30e52ffeb76074bfc64ec712c61d15c4d31bef8c466.json) · `bnbc:2020:p03:chapter:2:clause:2.1.13.1`
+- [Large Assembly without Fixed Seats (I3)](../records/e3/e3f3e4eed748a4608b672181dd266f3e858e653a5555ae576c191d29df022967.json) · `bnbc:2020:p03:chapter:2:clause:2.1.13.3`
+- [Large Shops and Market (F2)](../records/8d/8d2873abc72ea2635da506ab93e8e3ccc61d1e84b7d9507afee13ad21a567c19.json) · `bnbc:2020:p03:chapter:2:clause:2.1.10.2`
+- [Large shops and markets, foyers and public concourses](../records/d5/d531dd3f9be296acf5fabf0e72126d5a3a97d8b1c1de50dfb821f52789ac1fe5.json) · `bnbc:2020:p03:appendix:D:clause:D.3.2.4`
+- [Legitimate Stage](../records/ab/ab214d14f95ecc7141a81b016f7afb272429e24a2d4c73efd52d50f92bfbfd0d.json) · `bnbc:2020:p03:chapter:2:clause:2.13.6.1`
+- [Length Width and Height](../records/4d/4d5af625b9867236ec70ea2b1c217a4a65f49d3070d39f215969f9a0ff628e78.json) · `bnbc:2020:p03:appendix:D:clause:D.7.1`
+- [Lighting and Ventilation](../records/94/941dd2505ca60dcc86ecd1bc7d71ee30d6a32345c5e1b485b981e8855cbd37f0.json) · `bnbc:2020:p03:appendix:B:clause:B.4.10`
+- [Lighting and Ventilation](../records/b8/b8a5e047c091ed12b9fa618bf1df4ffd2da5aafbf2b014e71503ad1c2f2cca11.json) · `bnbc:2020:p03:chapter:2:clause:2.14.6`
+- [Lighting and Ventilation](../records/5a/5adfca710e11fda54828f291047fb4df51074bd9fe32b204b72334e86822ed0e.json) · `bnbc:2020:p03:chapter:2:clause:2.5.4`

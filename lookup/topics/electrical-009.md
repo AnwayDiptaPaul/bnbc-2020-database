@@ -1,0 +1,42 @@
+# electrical
+
+- [11 kV/ 0.4 kV Electrical Substation in a Building](../records/59/59679f0c5cfb4ae4e74ce622647da8fc8093bc71a7f683e4dd5759a3361f02a2.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18`
+- [11kV/0.4kV Distribution transformer for the substation of a building](../records/80/80bf816e86088b07ec2286e29e82b3653f0fd01f882efdc2a57527914eb4569d.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.4`
+- [15 A/20 A rated socket outlets](../records/16/16b4e735f649fe71fa741903403a1092a330605c59cd963e82e142aa9ac98ff6.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.2:marker:b:pdf-0045-line-0006`
+- [4 mm² (7/0.036) and 6 mm² (7/0.044) wiring cable for a 15 A socket outlet branch circuit](../records/ac/ac3d98d4f7d14be683832cc96f5e9b51eec141e208956072f578ed58046e3025.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.3:marker:l:pdf-0054-line-0017`
+- [5 A rated 2 pin socket outlets](../records/10/103148cef6b44fa288b0a2e4de445b47f3ef21ed5f0b93bc1669eecd3754b4b7.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.2:marker:g:pdf-0046-line-0005`
+- [Alternate or emergency power](../records/48/48782cb82563bd9cc6ab749aaa568ede83dfebb0ecc0a9700c7e3484af10ee0b.json) · `bnbc:2020:p08:chapter:1:clause:1.2.7.2:marker:c:pdf-0035-line-0034`
+- [Angle lighting](../records/71/719326565896756ce0afc78d116d457c1c1774731f4402ce066b7de03c09c633.json) · `bnbc:2020:p08:chapter:1:clause:1.2.6.2:marker:f:pdf-0035-line-0008`
+- [Architectural, electrical and mechanical design drawings and specifications](../records/c8/c844edaf1329fb3f0defab0bb280ed379edcc920229e8a25c8ce17306e2b5c16.json) · `bnbc:2020:p06:chapter:10:clause:10.13.1.3`
+- [Area fuse/circuit breakers](../records/f1/f12e52f4b450aa6ca5e6aaadf3a7e11d104bc7e35e972f841e0d568f287aa957.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13.1:marker:h:pdf-0067-line-0029`
+- [Arrangements of earthing systems:](../records/dc/dcd721e1fe96a2336a4ebe34b58299861b966911f11ff6f9eff398325dee2ab1.json) · `bnbc:2020:p08:chapter:1:clause:1.3.32.3`
+- [Artificial Lighting to Supplement Daylight](../records/a1/a106e7d46b443a86f392949787e05c10a3be17c71a12d9d27a59ecc000a2932c.json) · `bnbc:2020:p08:chapter:1:clause:1.2.5`
+- [Balancing of circuits in three phase distribution boxes is a must](../records/d0/d0a72c94b68c761b8191fbb3dc26b04bfa554fb31d1cedf67f6dc83098bcbf4d.json) · `bnbc:2020:p08:chapter:1:clause:1.3.5.3`
+- [Balancing of circuits in three phase SDBs, DBs, FDBs, and MDBs.](../records/3b/3b5497f8e3eb2623f2406931688c8d92e01bd72dca487074ad6fa81884c8a0ae.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.3:marker:p:pdf-0055-line-0020`
+- [Batten lamp holder](../records/63/636f6afb638e7d38ffdda688924c547feb34ee2f9512b66ad10bf6fbfc9a2942.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.4:marker:iii:pdf-0048-line-0024`
+- [Battery charge controller](../records/76/7679dd27bc9760b6b60a0e098f438e717b2ff7a218be0eca38640ce449174cd5.json) · `bnbc:2020:p08:chapter:1:clause:1.3.19.6:marker:b:pdf-0080-line-0026`
+- [Before removing the covers and connections, all covers and cable terminations](../records/c5/c59a42906f1bbe8aecbad5a835cfbcd5293b37b6544f06528a9872720161416b.json) · `bnbc:2020:p07:appendix:A:clause:A.6`
+- [Branch circuits must have spare capacity to permit at least 20% increase in load](../records/f5/f51da0f5b189095ba966adec687b4d02e7394099424e0c0a0c75258ac778f93a.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.3:marker:h:pdf-0053-line-0029`
+- [Branch Distribution Boards, Sub-distribution Boards, Distribution Boards,](../records/46/460dba189b5bf9af453993bda6d61e978fb27801cb6ef5166406bc5748d21bbc.json) · `bnbc:2020:p08:chapter:1:clause:1.3.12`
+- [Brass clamps/terminals on earth electrodes (earth electrode clamp)](../records/dd/ddd8d8cb7e3537749e997954f51963fff7bc471fc889cf2a1838cb0e2c93942c.json) · `bnbc:2020:p08:chapter:1:clause:1.3.32.8`
+- [BS 67 conformity](../records/73/73503861b21dc79f6687e6824efca63ad63308e27408a5cb329690ce427bb489.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.3:marker:d:pdf-0047-line-0026`
+- [Building and use applicability](../records/fe/fee5f3de4cf3241e94a897c4f56030f44f6767f1afd563a8800ea89f5ed424f4.json) · `bnbc:2020:p08:chapter:1:clause:1.2.7.2:marker:a:pdf-0035-line-0026`
+- [Busbar Trunking](../records/30/30961a064ecd248c7ce3540da6c031bbc32f5ae70b1ee7e389bc8203d4017891.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13.1:marker:b:pdf-0067-line-0023`
+- [Cable joints and cable joint boxes in concealed and surface wiring](../records/70/70d9a460dfa1c6d34e4301d3c97231d66425196996ba07d1d678d11a3f1b0bea.json) · `bnbc:2020:p08:chapter:1:clause:1.3.6.7`
+- [Cable work for television antennas/cable television system](../records/17/1787c53f869a0576638d47a8e60ff31d23f3422be34d7cf5085b79045f6f010e.json) · `bnbc:2020:p08:chapter:1:clause:1.3.35.1`
+- [Cables](../records/ed/ed62cf293280ac6396356dc20656469770dcaf8ab402ac6f8a1ece1a285af19a.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.2:marker:a:pdf-0064-line-0017`
+- [Cables and conductors](../records/ec/ecdf4c6b0bd865fe504a2618636bcdd747f004ed0c44cb222a8dbc6eb92a8175.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.2`
+- [Cables between the battery and the battery charge controller](../records/55/55cbfde0f847ca0cddb740ef97a7773dbe043100b3923fe68855ccb8d60da189.json) · `bnbc:2020:p08:chapter:1:clause:1.3.19.6:marker:e:pdf-0080-line-0029`
+- [Cables between the inverter and the distribution board (DB/SDB/BDB)](../records/28/28814dda6007cf5c5fd741383576c43f95dd26aa2b820ad5dbee42fd66f87ed9.json) · `bnbc:2020:p08:chapter:1:clause:1.3.19.6:marker:f:pdf-0080-line-0030`
+- [Cables between the solar photovoltaic panel(s) and the battery charge controller](../records/fc/fc23012fea1339ffbc71431a480d39eee89218041620ce27f4a81cbc9947dd61.json) · `bnbc:2020:p08:chapter:1:clause:1.3.19.6:marker:d:pdf-0080-line-0028`
+- [Calculation of current](../records/f7/f7f6b48c4da9836e47c8d8f3349802944a9cbdc351eba06029a4079c590d37ae.json) · `bnbc:2020:p08:chapter:1:clause:1.3.2.4`
+- [Capacity of a standby generating set](../records/b8/b8a77307ad248621d1d575c8a8d7fb5c95ded34109a90ab8ca984391cac236e4.json) · `bnbc:2020:p08:chapter:1:clause:1.3.19.2`
+- [Capacity of a standby generating set 1.3.19.2(i)](../records/01/019ff8857a0df37cabc4907128c0977eec3841ed10b83002fc5b31f0bb187191.json) · `bnbc:2020:p08:chapter:1:clause:1.3.19.2:marker:i:pdf-0078-line-0009`
+- [Capacity of a standby generating set 1.3.19.2(ii)](../records/c0/c056a741f2ee58c19914492a8dba2c087aaad818e413867ec6afadc3f219421a.json) · `bnbc:2020:p08:chapter:1:clause:1.3.19.2:marker:ii:pdf-0078-line-0010`
+- [CCTV cables](../records/f1/f1ef90760b48de4bf634916c890ff7f5279f216dfd487f96e21065bf116d9b5b.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13.1:marker:f:pdf-0067-line-0027`
+- [CCTV System inside a Building](../records/5a/5a92e938a38c2fd6ff8cc96bb3b6d311f8ed4f46d38fc325262a6afbf95e08fa.json) · `bnbc:2020:p08:chapter:1:clause:1.3.38`
+- [Ceiling fan](../records/7b/7b408dfe485f476f40cfb55e23c4acbf90f1d780b10b71c5eb28451ca50d9ddc.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.5:marker:a:pdf-0049-line-0003`
+- [Ceiling rose](../records/b2/b2dc10adf30b11c36ba13945808c6bfc486d567698de636481b75dea7dde61a3.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.3`
+- [Ceiling rose](../records/dc/dcb52d58b563333de7c00dc3436e9f9af08029009809011852ed690c135e76ba.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.4:marker:i:pdf-0048-line-0022`
+- [Ceiling roses for fan points](../records/e4/e481a4c7b6b75f90df01bc9d863e2e5e785c2678d534ef5ac68dfa06e96e2061.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.5:marker:g:pdf-0050-line-0021`
+- [Changeover switch of a generator](../records/e6/e6fd77ee60ec56b4bf6d185af733d582ab1eef0b34fcd0c8410206192dce899d.json) · `bnbc:2020:p08:chapter:1:clause:1.3.19.4`

@@ -1,0 +1,153 @@
+{
+  "bbox": [
+    449.2869,
+    594.9415,
+    486.07808,
+    604.9015
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 35,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.3b:at:pdf-0782-line-0035",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.3b",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.3b",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 782,
+  "raw_line_sha256": "15f4dce7e8ef781afe7f156189cb186eb43847f99f52370be8f37707dce1a3f6",
+  "raw_page": "raw/part-06/page-0782.json",
+  "raw_page_sha256": "5fdfdde92d84f2130c7d2dfc626b08e9d2fd14331d583d7884e3e9a6133ec734",
+  "raw_text": "(6.10.3b)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99139,
+        503.6215,
+        423.29932,
+        513.5815
+      ],
+      "line": 28,
+      "text": "10.3.2.1.2 Second-order analysis by amplified first-order elastic analysis"
+    },
+    {
+      "bbox": [
+        125.99139,
+        524.1415,
+        485.90264,
+        534.1015
+      ],
+      "line": 29,
+      "text": "The following is an approximate second-order analysis procedure for calculating the"
+    },
+    {
+      "bbox": [
+        125.99139,
+        535.6615,
+        486.02163,
+        545.6215
+      ],
+      "line": 30,
+      "text": "required flexural and axial strengths in members of lateral load resisting systems. The"
+    },
+    {
+      "bbox": [
+        125.99139,
+        548.0215,
+        486.03983,
+        557.9815
+      ],
+      "line": 31,
+      "text": "required second-order flexural strength, , and axial strength, , shall be determined as"
+    },
+    {
+      "bbox": [
+        125.99139,
+        559.4215,
+        389.91123,
+        569.9905
+      ],
+      "line": 32,
+      "text": "follows: (cid:23)(cid:29) H(cid:29)"
+    },
+    {
+      "bbox": [
+        449.88472,
+        577.1815,
+        486.07655,
+        587.1415
+      ],
+      "line": 33,
+      "text": "(6.10.3a)"
+    },
+    {
+      "bbox": [
+        197.99432,
+        588.3865,
+        285.65742,
+        598.3465
+      ],
+      "line": 34,
+      "text": "(cid:23)(cid:29) =(cid:22)(cid:20)(cid:23)(cid:11)(cid:12)+(cid:22)(cid:21)(cid:23)D(cid:12)"
+    },
+    {
+      "bbox": [
+        449.2869,
+        594.9415,
+        486.07808,
+        604.9015
+      ],
+      "line": 35,
+      "text": "(6.10.3b)"
+    },
+    {
+      "bbox": [
+        197.99726,
+        606.1465,
+        265.97793,
+        616.1065
+      ],
+      "line": 36,
+      "text": "H(cid:29) =H(cid:11)(cid:12)+(cid:22)(cid:21)HD(cid:12)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0782-l0035-bb7cb628a2c1.png",
+    "pdf_page": 782,
+    "pixel_bbox": [
+      367,
+      1712,
+      1506,
+      1861
+    ],
+    "pixels": [
+      1139,
+      149
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "512bd928b2d56f9abef9f2fa03889df3c99eee1dfd4a34583b3d63634f34a71e",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    570.9415,
+    501.84,
+    620.1065
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.3.2.1.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

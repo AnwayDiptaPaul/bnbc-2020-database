@@ -1,0 +1,1 @@
+- [The requirements of Sec 6.8.8 for transfer of force at base shall be applicable](../../../records/9e/9eaef8e52242669441bbbe95ac92578e25d4d58064d22af01e1ba4089128b456.json) · PDF 1255

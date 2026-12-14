@@ -1,0 +1,42 @@
+# prestressed-concrete
+
+- [A minimum area of bonded reinforcement shall be provided in all](../records/08/08981ace1abf8e3ac07378704ec35e05928dc324e4d648b947c85e8ee8dfaa3c.json) · `bnbc:2020:p06:chapter:9:clause:9.9.4.1`
+- [Additional long-term deflection of prestressed concrete members shall](../records/fd/fd597cf22ef29031c87ad5567d8fc7e8ec1ab9c3e13e49d50c0e56edc60b4c18.json) · `bnbc:2020:p06:chapter:9:clause:9.7.3`
+- [Admixtures conforming to Sec 9.19.1 and known to have no injurious](../records/9c/9c43f6cf4f82b13fb5271abf59ee16c83ad487fe4e927ef21d6d6c3a5ab98f9e.json) · `bnbc:2020:p06:chapter:9:clause:9.20.3.6`
+- [All provisions of this Code not specifically excluded, and not in conflict](../records/84/840f1d05ddabe14848789d8d25f6343f607bcee71817a08645f97106fa2f2713.json) · `bnbc:2020:p06:chapter:9:clause:9.2.2`
+- [Analysis and Design](../records/a3/a363ca41a223ef441e1b5f473d46c70c5f3911ad93d43640d6817ceeaec42b0e.json) · `bnbc:2020:p06:chapter:9:clause:9.4`
+- [Anchorages and couplers for bonded and unbonded tendons shall](../records/61/619e4c1f09c564d38f732681ead3c1e5760584d83d2019243d30e80aa1298c53.json) · `bnbc:2020:p06:chapter:9:clause:9.20.8.1`
+- [Anchorages, couplers, and end fittings shall be permanently](../records/4b/4b854dd792fded0964682cd3b88003cc97056744e7a68e581071b9b660833548.json) · `bnbc:2020:p06:chapter:9:clause:9.20.8.4`
+- [Application and Measurement of Prestressing Force](../records/2b/2bf1532d76cf6f9d1ca2596273422b547e75680639bd632f2e0f7443fecb878a.json) · `bnbc:2020:p06:chapter:9:clause:9.20.7`
+- [As an alternative to a more accurate determination of ps based on](../records/a5/a57ba14ca6c11a214d53a7d7c571f1dd67093b51b4f4ff7b9887af0290947b70.json) · `bnbc:2020:p06:chapter:9:clause:9.8.2`
+- [At service load conditions, all serviceability limitations, including limits](../records/e5/e55ae3ca9ab07a8ac5f2e59b6ce8cc8b607d44316f6ad2e9cf0effe358cfd91a.json) · `bnbc:2020:p06:chapter:9:clause:9.12.3`
+- [Bonded reinforcement required by Eq. 6.9.10 shall be distributed](../records/e4/e40ba7369183220524c4ccdb1b005c0c1ea7b0bc23a0a6579f4f2bbc446a1386.json) · `bnbc:2020:p06:chapter:9:clause:9.9.4.4`
+- [Category A : Preventive Maintenance](../records/60/6009daf4435776b8055e367a01e770cd2644cba0c6c88e90088698f16a7d75a3.json) · `bnbc:2020:p06:chapter:9:clause:9.23.1`
+- [Category B : Corrective Maintenance](../records/34/3405332cedecddf3f0bf92f9dd355968c4d495e1dd4cd2323db0002d41eb59e8.json) · `bnbc:2020:p06:chapter:9:clause:9.23.2`
+- [Category C : Observational Maintenance](../records/df/df752a8c1ade9dc5956890acb7135c40ea50c59361461e26cb4b463f1c248405.json) · `bnbc:2020:p06:chapter:9:clause:9.23.3`
+- [Category D : Indirect Maintenance](../records/f8/f822ff5614785a5029042c70b553811c1d193e858b08fef2c6d613892cb2f564.json) · `bnbc:2020:p06:chapter:9:clause:9.23.4`
+- [Cement used in the Work shall correspond to that on which selection](../records/f0/f003cd303ef24d23687548f9f8643e5cc60c2581c1ea6ef0222ff456b56da577.json) · `bnbc:2020:p06:chapter:9:clause:9.20.4.2`
+- [Class: The Class of concrete is defined by the specified strength of](../records/ad/adff1ab36ba003b1a7edb1655feb9779948108ff88e7dca172a826c7b2254f8c.json) · `bnbc:2020:p06:chapter:9:clause:9.4.5.2`
+- [Classification of Maintenance Action](../records/03/0385aabbb359123442aee1408b0e8d20e1309ff3a6bab27ea8d9e712dae22278.json) · `bnbc:2020:p06:chapter:9:clause:9.23`
+- [Classification of Performance Requirement](../records/e2/e2559223f71624908000612b3ab7ab3a25b4f8a3d4379fdf1b5a2b06e2d9b4f2.json) · `bnbc:2020:p06:chapter:9:clause:9.18.1`
+- [Classification of Prestressed Concrete Members](../records/d9/d9ef50fc7584e9ff733ce51320651ebf6c5774170cfc684ef7bd12ffb6666988.json) · `bnbc:2020:p06:chapter:9:clause:9.4.3`
+- [Cold Drawn Low Carbon Wire Prestressed Concrete (C )](../records/d0/d06b501da6890ddd00aafb07ad89d546a9e614eb2e3af048a2dbff4c0b82a9df.json) · `bnbc:2020:p06:chapter:9:clause:9.16`
+- [Compression Members - Combined Flexure And Axial Load](../records/61/61ff3cde9a434e3bc50e291bafd9c015af48d29aa0b26306d2aab85c8a5212e8.json) · `bnbc:2020:p06:chapter:9:clause:9.11`
+- [Concrete Ingredients and Applicable ASTM Standards](../records/0e/0e8abf32d94ee343934793c3e2168971f7a112dcdbc2f247d12ead906f55008f.json) · `bnbc:2020:p06:chapter:9:clause:9.19.1`
+- [Concrete Preparation and Design: Concrete shall be prepared, conveyed,](../records/58/581300a330a0f7ada46754140face072e3d21010258311b8f8c9062aca5fdf91.json) · `bnbc:2020:p06:chapter:9:clause:9.4.5.1`
+- [Concrete strength at transfer (Anchorage): Unless oversize](../records/cf/cf9de2a0287f9c49645a32875a6cafb34ea8858b44c0825ccc63932a4e0b8c32.json) · `bnbc:2020:p06:chapter:9:clause:9.13.5.3`
+- [Construction of Prestressed Concrete Structures](../records/f6/f60020d658ae2eeae13a63bbef6adaca2055c7cd9833d7d92227239df5598e76.json) · `bnbc:2020:p06:chapter:9:clause:9.20`
+- [Control of Deflection](../records/c6/c64eea4910cf590fa8b23ecb792531fe09b9b3e266d6ce174d3f6ed5a1e61340.json) · `bnbc:2020:p06:chapter:9:clause:9.7`
+- [Corrosion Protection for Unbonded Tendons](../records/a2/a225aac2f994ce83acc0f7f993d3298c6c9cc3a12960ecf8291ec1bdda6ccb2e.json) · `bnbc:2020:p06:chapter:9:clause:9.20.1`
+- [Couplers shall be placed in areas approved by the licensed design](../records/05/05db3197cdc14c5a749ddf70fbc5885d3086e1a274b61668447ac6815497bca8.json) · `bnbc:2020:p06:chapter:9:clause:9.20.8.2`
+- [CWPC (Cold drawn wire prestressed concrete) is termed as prestressed](../records/2c/2cc7ceb51cc1d248afba40e2c8cb29a5d2ba19c7763a80912a6562257dc2cf70.json) · `bnbc:2020:p06:chapter:9:clause:9.16.1`
+- [Definitions](../records/40/406fcde9826c519988e0b08518a2093ed8a4635a192b44e4fd37fb75f35b3ebb.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1`
+- [Definitions, Symbols and Notation](../records/0a/0a579dc8c1662a3b3bb6773067529fff23b6f5fc7223cd4e14de72c3240cec80.json) · `bnbc:2020:p06:chapter:9:clause:9.3`
+- [Design](../records/48/482b18a82c040eae8bae589a3edc8e2e3acc1ae9366159bc703143f7d2a174eb.json) · `bnbc:2020:p06:chapter:9:clause:9.16.3`
+- [Design Assumptions](../records/81/81a7958dc6eb6d69a2ed624c747ecd792716634e1dd644c484da80a445baa263.json) · `bnbc:2020:p06:chapter:9:clause:9.4.2`
+- [Design Methods](../records/51/519f5fd658dd43828b4862d590a7415c0646717fd9b9da0462b56bb7cb054729.json) · `bnbc:2020:p06:chapter:9:clause:9.13.4`
+- [Design moment strength of flexural members shall be computed by the](../records/9d/9ddb755060f2746c6b702972690a7501dd459cf2857daaceff67d3247ea849fe.json) · `bnbc:2020:p06:chapter:9:clause:9.8.1`
+- [Design of Anchorage ones For Monostrand or Single 16 m](../records/c0/c056f4a611be44ce67da8b13337acd4c4dbf5c67a9799b51b3c7fc343fc91b86.json) · `bnbc:2020:p06:chapter:9:clause:9.14`
+- [Design of Anchorage ones For Multi-Strand Tendons](../records/28/2850a52a0118d99ea167d524383f0957431bd8936688a5a4bd5450b658026652.json) · `bnbc:2020:p06:chapter:9:clause:9.15`
+- [Design of general zones shall be based upon the factored](../records/72/7282418f995ef29f3cc5ec9ea70a5cf1029c5ecb3e8c54d7ca74d0abfba3a453.json) · `bnbc:2020:p06:chapter:9:clause:9.13.3.1`
+- [Design of local zones shall be based upon the factored prestressing](../records/45/4503b7666a82a52ef5b552411b470d4e1dfd3a6912c42f3840bf44f0fccd8f28.json) · `bnbc:2020:p06:chapter:9:clause:9.13.2.1`

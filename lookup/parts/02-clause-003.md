@@ -1,0 +1,36 @@
+- [3.14.1 · Besides enforcing the provisions of this Code for normal buildings and](../records/11/1182ce33626500e27a63d0563286075a08b495f004db850d25c65f3fad35211f.json) · PDF 23
+- [3.14.2 · Special structures for which architectural and environmental control shall be](../records/84/848af81a7efd5d918b8336892b4dfff262c1cf1cf097eca95456ee28a0fa47b8.json) · PDF 23
+- [3.14.2(a) · Special structures for which architectural and environmental control shall be (a](../records/13/130d95f0669ecf61a53f190a4c84b9f54fcfacf4ce08b142682c202340582e88.json) · PDF 23
+- [3.14.2(b) · Special structures for which architectural and environmental control shall be (b](../records/95/957794b576570c1989989c1c5285aa38f387fae87e397ff9f25f56a4b0d6e765.json) · PDF 23
+- [3.14.2(c) · Special structures for which architectural and environmental control shall be (c](../records/c2/c23a9abbde47e85e7e1908d542457f35ccfc00271e98602b59e69a26fd0103c1.json) · PDF 23
+- [3.14.2(d) · Special structures for which architectural and environmental control shall be (d](../records/54/545d386e3d72a8726cb62b425318ac4d7734dc493162b03cc99f1fbbded8c792.json) · PDF 23
+- [3.14.2(e) · Special structures for which architectural and environmental control shall be (e](../records/8f/8f0dff48f8d31519275c038eed9715fe12deda66e2cb1dd28f5db2baf3514bb4.json) · PDF 23
+- [3.14.2(f) · Special structures for which architectural and environmental control shall be (f](../records/0e/0efcc0e4cc02445233897c03beb11ebef1e85dc304bcc3b40e3cd85a559329b4.json) · PDF 23
+- [3.14.2(g) · Special structures for which architectural and environmental control shall be (g](../records/c4/c481163979efeadaba9f64e34e039153a9de1d30685b0d7f93487cf26b2d89a6.json) · PDF 23
+- [3.14.3 · The Authority shall, for the purpose of exercising the architectural and](../records/c9/c94572fc73c522cb0cd7cc324f9dcd74b6350e2a48779f2e2b16ed2ff1fce06e.json) · PDF 23
+- [3.14.4 · The committee may approve the proposed work, recommend changes in the](../records/10/10cffd696c9ec530d5a1abba82f3b74ddf525c45774f16cb0c64e34fb45ec01b.json) · PDF 24
+- [3.14.5 · The Building Official shall not issue permit for undertaking the proposed work](../records/01/010f6cda5eced4c3192ab9c980e50c2dd2cad987cc1b29a58480677126777447.json) · PDF 24
+- [3.15 · Making Implementation Procedures](../records/ce/ce4d7621ccc8854f6c68895410e2c1175a5f2d6cd0f42ef59312672e637f04a7.json) · PDF 24
+- [3.16 · List of Related Appendices](../records/15/15d448504d7b23ca58d97be6818999c2fac96f097dde93dc647da25387417b84.json) · PDF 24
+- [8 · Purpose.The purpose of this Part is to relate the provisions of the Code to](../records/e5/e5dc06db61e0ad46ebb7179c0f403dd40a3d41997706406d770aa5702cf9a370.json) · PDF 4
+- [9 · Applicability.The requirements of this Code shall be complied within any](../records/a8/a8e04d52ac7c8d7e3d4f809f82cb7de7155e7fdacbafa85722911ef86e54ef41.json) · PDF 4
+- [9(a) · Applicability.The requirements of this Code shall be complied within any (a) · ](../records/ba/ba07a9e2806a987e4fa6f6fd5ce98081833cf710c03c187a1fb5a2b90b34a964.json) · PDF 4
+- [9(b) · Applicability.The requirements of this Code shall be complied within any (b) · ](../records/b9/b96fbd1ac257aefd35a7dfd9be13efc227390e7b3b2b6799be11019f79b55251.json) · PDF 4
+- [9(c) · Applicability.The requirements of this Code shall be complied within any (c) · ](../records/8b/8b377a1ade86ec915fe1b4b088eefef8a3ae1a3d7c2dabf5a21797fd85630639.json) · PDF 4
+- [9(d) · Applicability.The requirements of this Code shall be complied within any (d) · ](../records/53/539a3b5715c1e03799019ee2dba371afdb35ba0b7686e06d9ec082e652a8186a.json) · PDF 4
+- [9(e) · Applicability.The requirements of this Code shall be complied within any (e) · ](../records/d1/d1ae39f53d44eda4720ab34944031d8a2fc407477fc807042903e1bece7482a3.json) · PDF 4
+- [9(f) · Applicability.The requirements of this Code shall be complied within any (f) · ](../records/e9/e9ee48cd3dbf22b908b029ba627c39fb2280519fcb7a020d13094078d39f516e.json) · PDF 5
+- [9(g) · Applicability.The requirements of this Code shall be complied within any (g) · ](../records/67/678e506e4773f72effe8924c350795ae6ed7ddb40333617ab553006f5b1f75cf.json) · PDF 4
+- [9(g)(i) · Applicability.The requirements of this Code shall be complied within any (i) · ](../records/b5/b5876dbd2e7db76146a00f3562228a3049b12f757a81d4e5344e5bd4a4e01767.json) · PDF 4
+- [9(g)(ii) · Applicability.The requirements of this Code shall be complied within any (ii) ·](../records/c8/c83948b905b28ee0c8a77a688f4f51aeba125d78551b5c6227637df6bf71b5af.json) · PDF 4
+- [9(g)(iii) · Applicability.The requirements of this Code shall be complied within any (iii) ](../records/12/12cbde699df23ea7c956a9d5390918dd610d4e5e2f50ba6ce67c3a5d99a9ffcd.json) · PDF 4
+- [10 · Establishment of Authority.The Government may, with the approval of the](../records/13/136b076d8899459cf69ad2c309bab5138b469bc3e71c7870562b25849cc7f8fb.json) · PDF 6
+- [11 · Head office of the Authority.The head office of the Authority shall be in](../records/79/79992e8cdbafc383eb5e55dda249db6f805d3c156ff7f3a9b9625723ba9b04e1.json) · PDF 6
+- [12 · Constitution of Authority.(1) The Authority shall consist of the following 5](../records/69/6956e7cfacc5614a6279f881099d5ff7eacdab6ee57443837336b4b6e98cfa84.json) · PDF 6
+- [12(1) · Constitution of Authority.(1) The Authority shall consist of the following 5 (1](../records/07/07f09cab8fe648480cb98a63ffcbc093fd292dcf0c73a542c993d223dfd7b261.json) · PDF 6
+- [12(1)(a) · Constitution of Authority.(1) The Authority shall consist of the following 5 (a](../records/2e/2e86a75adaded5ef1a6984c679c4da8b6de0bef457b67d7b8be78893bcb9176f.json) · PDF 6
+- [12(1)(b) · Constitution of Authority.(1) The Authority shall consist of the following 5 (b](../records/dd/dd43b0a135975c9592ba226d5cff3962b977cb50264a5838348a3236e4546e75.json) · PDF 6
+- [12(1)(c) · Constitution of Authority.(1) The Authority shall consist of the following 5 (c](../records/f9/f9ab8a2bd63eeb90c73299e06404a1fec834b65906180d7fb96789e8067f51eb.json) · PDF 6
+- [12(1)(d) · Constitution of Authority.(1) The Authority shall consist of the following 5 (d](../records/d5/d5b15971245991f63851d197063ba62212ecfcef443d4aa19d088143edbce250.json) · PDF 6
+- [12(1)(e) · Constitution of Authority.(1) The Authority shall consist of the following 5 (e](../records/89/89f9f1be3ab993ed3d6aab14f49dcee69f8e885a2eaaaeaa8575a482062d2877.json) · PDF 6
+- [12(2) · Constitution of Authority.(1) The Authority shall consist of the following 5 (2](../records/4f/4ffadfddfe5b8895b100835b4cc581ad6f918b64ae9849f52d8a6f5dcfc9ffbb.json) · PDF 6

@@ -1,0 +1,313 @@
+{
+  "bbox": [
+    416.7626,
+    291.86279,
+    450.13915,
+    302.38179
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 17,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.3.16:at:pdf-0278-line-0017",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.3.16",
+  "official_reference_id": "bnbc:2020:p06:equation:6.3.16",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 278,
+  "raw_line_sha256": "5f3a081314a0b1ddefce62cbfe0235cb5b04e657702a64f0fd43667a4e0da013",
+  "raw_page": "raw/part-06/page-0278.json",
+  "raw_page_sha256": "51e453973cfd3ea23455575ab169125a79d7cb155896eeb8a95c208d73cf4403",
+  "raw_text": "(6.3.16)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9987,
+        195.14279,
+        486.14834,
+        207.04062
+      ],
+      "line": 9,
+      "text": "installation mp(cid:26)rocedure may be used. There are basically two approaches for"
+    },
+    {
+      "bbox": [
+        125.99886,
+        208.22279,
+        228.64143,
+        218.74179
+      ],
+      "line": 10,
+      "text": "calculating skin friction:"
+    },
+    {
+      "bbox": [
+        149.99917,
+        227.1506,
+        485.88223,
+        237.7106
+      ],
+      "line": 11,
+      "text": "(i) The α-method that is based on total stress analysis and is normally used to"
+    },
+    {
+      "bbox": [
+        173.99949,
+        240.14279,
+        486.10032,
+        250.66179
+      ],
+      "line": 12,
+      "text": "estimate the short term load capacity of piles embedded in fine grained"
+    },
+    {
+      "bbox": [
+        173.99873,
+        253.22279,
+        486.15863,
+        263.74179
+      ],
+      "line": 13,
+      "text": "soils. In this method, a coefficient α is used to relate the undrained shear"
+    },
+    {
+      "bbox": [
+        173.99873,
+        266.18279,
+        477.11696,
+        276.70179
+      ],
+      "line": 14,
+      "text": "strength or to the adhesive stress ( ) along the pile shaft. As such,"
+    },
+    {
+      "bbox": [
+        341.40006,
+        274.18676,
+        347.19703,
+        284.74676
+      ],
+      "line": 15,
+      "text": "B"
+    },
+    {
+      "bbox": [
+        210.11807,
+        280.48052,
+        348.77207,
+        291.04052
+      ],
+      "line": 16,
+      "text": "OD ZD (cid:26)"
+    },
+    {
+      "bbox": [
+        416.7626,
+        291.86279,
+        450.13915,
+        302.38179
+      ],
+      "line": 17,
+      "text": "(6.3.16)"
+    },
+    {
+      "bbox": [
+        200.64002,
+        306.9842,
+        259.35592,
+        318.9842
+      ],
+      "line": 18,
+      "text": "?(cid:26) 5 aOD(cid:1)(cid:26)"
+    },
+    {
+      "bbox": [
+        171.60054,
+        317.2582,
+        394.16769,
+        328.42179
+      ],
+      "line": 19,
+      "text": "= 1.0 for clays with ≤ 25 kN/m2"
+    },
+    {
+      "bbox": [
+        162.00076,
+        332.20052,
+        394.16769,
+        345.46179
+      ],
+      "line": 20,
+      "text": "a = 0.5 for clays with OD ≥ 70 kN/m2"
+    },
+    {
+      "bbox": [
+        162.00115,
+        349.24052,
+        339.81809,
+        360.55508
+      ],
+      "line": 21,
+      "text": "a OD"
+    },
+    {
+      "bbox": [
+        269.99972,
+        353.7382,
+        446.00771,
+        364.90179
+      ],
+      "line": 22,
+      "text": "for clays with 25 kN/m2 < < 70 kN/m2"
+    },
+    {
+      "bbox": [
+        211.68058,
+        357.68468,
+        216.25323,
+        364.16468
+      ],
+      "line": 23,
+      "text": "(cid:16)"
+    },
+    {
+      "bbox": [
+        207.84089,
+        360.75908,
+        231.81049,
+        368.79908
+      ],
+      "line": 24,
+      "text": "+ Ò(cid:15)r"
+    },
+    {
+      "bbox": [
+        162.00115,
+        368.68052,
+        391.53734,
+        379.99508
+      ],
+      "line": 25,
+      "text": "a 5 1−¸ ¹ OD"
+    },
+    {
+      "bbox": [
+        215.15995,
+        372.75908,
+        224.48602,
+        380.79908
+      ],
+      "line": 26,
+      "text": "s="
+    },
+    {
+      "bbox": [
+        143.99612,
+        377.66279,
+        486.10464,
+        388.18179
+      ],
+      "line": 27,
+      "text": "The end bearing in such a case is found by analogy with shallow foundations and"
+    },
+    {
+      "bbox": [
+        143.99501,
+        391.70279,
+        209.45011,
+        402.22179
+      ],
+      "line": 28,
+      "text": "is expressed as:"
+    },
+    {
+      "bbox": [
+        404.7626,
+        417.62279,
+        438.1379,
+        428.14179
+      ],
+      "line": 29,
+      "text": "(6.3.17)"
+    },
+    {
+      "bbox": [
+        205.80035,
+        428.07572,
+        295.73463,
+        436.59572
+      ],
+      "line": 30,
+      "text": "4 4 4 4"
+    },
+    {
+      "bbox": [
+        198.0002,
+        432.2642,
+        290.66281,
+        444.7442
+      ],
+      "line": 31,
+      "text": "? 5 (OD) (:+) (cid:1)"
+    },
+    {
+      "bbox": [
+        157.43943,
+        443.66269,
+        472.79625,
+        454.18169
+      ],
+      "line": 32,
+      "text": "is a bearing capacity factor and for deep foundation the value is usually 9."
+    },
+    {
+      "bbox": [
+        143.99302,
+        457.70269,
+        486.11849,
+        468.52042
+      ],
+      "line": 33,
+      "text": "i:s+ the undrained shear strength of soil at the base of the pile. The suffix ‘b’s aOrDe"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0278-l0017-66d1e3863924.png",
+    "pdf_page": 278,
+    "pixel_bbox": [
+      367,
+      803,
+      1506,
+      956
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "56be97a212920f35df8278d5d607ac6315cb5ebb8498b4cfa7ab6f65595638a3",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    267.86279,
+    501.84,
+    318.38179
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:3:clause:3.10.1.12"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,42 @@
+# reinforced-concrete-design
+
+- [For f between 17 and 28 MPa, shall be taken as 0.85. For f above](../records/ad/ad4bd9a6e72e71952c949db8e6840211d8083c6f2190a117100cc0ddcf83e90c.json) · `bnbc:2020:p06:chapter:6:clause:6.3.2.7.3`
+- [For lateral loads, analysis of frames shall take into account effects of](../records/40/400ac28d54498f807aae8ee5fdac42799c1ff524ac39da7cb82f51a48e101156.json) · `bnbc:2020:p06:chapter:6:clause:6.5.5.1.2`
+- [For loading conditions other than those defined in Sec 6.5.7.6.2, it shall](../records/fd/fd4d9f76771adf917066fb56bf6859b947210428732d33d38a45ffd7bc21c720.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.6.3`
+- [For members with no transverse load between supports, C shall be](../records/c0/c0f3c2dbf04df315883414322b7dacf950d93941597a2340441ceba5a66ebea0.json) · `bnbc:2020:p06:chapter:6:clause:6.3.10.6.4`
+- [For monolithic or fully composite construction, a beam includes that portion](../records/f7/f71c0ef85f784a56464c336e7133e4845531a1a3cfaf66d0dc04e19ae4ec060f.json) · `bnbc:2020:p06:chapter:6:clause:6.5.2.4`
+- [For non prestressed members with spiral reinforcement conforming to](../records/8f/8f15b91370e08ae94e4172b0261ca54aa0853945bca3923a70d830c8ab320671.json) · `bnbc:2020:p06:chapter:6:clause:6.3.3.6.1`
+- [For non prestressed members with tie reinforcement conforming to Sec.](../records/85/85de5949055a99b2674f87364ff50c8a2a833cea102f78c4ed7c1aab571afeb9.json) · `bnbc:2020:p06:chapter:6:clause:6.3.3.6.2`
+- [For precast concrete bearing wall structures three or more stories](../records/12/12eadd4b42b362f86a763b5e1768f7d5f7ad570d181be294cf8a123bd16f04e2.json) · `bnbc:2020:p06:chapter:6:clause:6.10.5.2`
+- [For precast, non prestressed walls the reinforcement shall be](../records/15/15ec71a850c3845c4d12998c78ffdf6e25242c17cbb9d7670623bb4638193cbb.json) · `bnbc:2020:p06:chapter:6:clause:6.10.4.2`
+- [For reinforcement in short direction, a portion of the total](../records/12/12febe9a31240d3caa8ebfbe8641c2ee2d70d55254fb8556b569352792d4c74e.json) · `bnbc:2020:p06:chapter:6:clause:6.8.4.4.2`
+- [For statically determinate members with a flange in tension, shall not](../records/b3/b34140b059d5e5e8aeb3f069d0be633b78329cc300021edf5fb55d431e8f1c4c.json) · `bnbc:2020:p06:chapter:6:clause:6.3.5.2`
+- [For stress in reinforcement below , it shall be taken as times steel](../records/fd/fd66cb720d3d354b43375ecc1d161e1cb8bac62dd89b2a61ef6002efe9958bee.json) · `bnbc:2020:p06:chapter:6:clause:6.3.2.4`
+- [For structural concrete, (cid:6)(cid:2) shall not be less than 17 MPa. No maximum](../records/25/2599f52e4a00296b99e1e39175b968e0b576ffb92a0fae62b3f14a665eb7f8f0.json) · `bnbc:2020:p06:chapter:6:clause:6.1.3.6`
+- [For structures like emergency preparedness centre, cyclone shelters](../records/c7/c72693d275521fcd6a3853f0c6f236858934780e4a862db259441492a273c606.json) · `bnbc:2020:p06:chapter:6:clause:6.2.2.4`
+- [For structures relying on intermediate precast structural walls in](../records/a9/a980876cd182208ce8101d605d4bc279b93370aa65f53ca04b5362ec28d05b26.json) · `bnbc:2020:p06:chapter:6:clause:6.2.3.3`
+- [For structures subject to very aggressive exposure or designed to be](../records/15/156976f31be428c54a0a555b519880b4ef4642e875483fcf98760ddb9468ba4c.json) · `bnbc:2020:p06:chapter:6:clause:6.3.6.5`
+- [For the provisions of Sec 6.12.5, 0 shall be taken as the distance](../records/21/218e091cd84effda809194898ed8d01caaa041b663d2f1c7d016ae1dbec846b7.json) · `bnbc:2020:p06:chapter:6:clause:6.12.5.2`
+- [Frames adjacent and parallel to an edge shall be bounded by that edge](../records/a1/a16320ab0561d0f881c82da68d272e818234bf51544d577e9f90da1e62dae872.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.2.4`
+- [General](../records/dc/dcfd3cd15f49db38c9462f2dc891f512dc066f65666fb9533e186ba0ea941829.json) · `bnbc:2020:p06:chapter:6:clause:6.1.3`
+- [General](../records/d3/d3394f20bbc3f10420d4e5314ce7982b5ddd3759acf6054c5222ce758cff6cb2.json) · `bnbc:2020:p06:chapter:6:clause:6.10.2`
+- [General](../records/c0/c092a097aadde1c460fa15cc414ebe37e4fab97394183661bc7d128b116cf084.json) · `bnbc:2020:p06:chapter:6:clause:6.12.2`
+- [General](../records/f4/f452697496f5b86a2b7d69975091a259382165c5ab78c1515e1d55a7588d1a71.json) · `bnbc:2020:p06:chapter:6:clause:6.2.1`
+- [General](../records/62/6266590be7094e2fbb6d25e81f76729aaaebd52e9a75b1b2fa40faa313474484.json) · `bnbc:2020:p06:chapter:6:clause:6.5.2`
+- [General](../records/14/140eb89745c40a665a3afa0934bc9a3469d5c38d49247fc29617747e92bedba0.json) · `bnbc:2020:p06:chapter:6:clause:6.5.8.1`
+- [General](../records/bf/bfed4033fa0a209ee82a4cafdb8cb36170c2036af8700fc7d421d42b629b6648.json) · `bnbc:2020:p06:chapter:6:clause:6.5.9.1`
+- [General](../records/94/94ae7d215520f8d0aed0fe7c3e97d67d507a1e0134108c22b35480e23d7feb52.json) · `bnbc:2020:p06:chapter:6:clause:6.6.2`
+- [General Principles and Requirements](../records/aa/aa3fc31d690c0dbe50f94698597206cb9e7b3e2a1e395cc5603685b9a89bdcde.json) · `bnbc:2020:p06:chapter:6:clause:6.3.3`
+- [h](../records/15/15c419f481e9a2fececfdf3806100a8b0c184f1c84a7842141e0efc7df569eb7.json) · `bnbc:2020:p06:chapter:6:clause:6.2.5.3.3`
+- [Handling](../records/4c/4c4abfb609061e6d630016d54c55109897f36226e41d7a5acf1501f2a7ed68fe.json) · `bnbc:2020:p06:chapter:6:clause:6.10.9`
+- [Identification marks shall correspond to placing drawings.](../records/e3/e334b9ea4202a92c29255c4b0b08f44b4a499d0184c3c1350a1488febf794220.json) · `bnbc:2020:p06:chapter:6:clause:6.10.8.2`
+- [Ie](../records/5c/5c59c2d927143ac19b6e55503340bbe14405e5e1b05b68c225453a0dbeb6eec4.json) · `bnbc:2020:p06:chapter:6:clause:6.2.5.2.4`
+- [If a pinned or rocker connection is provided in cast-in-place](../records/ab/abbc5e3c42a414885387aa0393a96b473dc78a80f977f697bb520ef6ae1c509a.json) · `bnbc:2020:p06:chapter:6:clause:6.8.8.2.4`
+- [If calculated moments are transferred to supporting pedestal or](../records/0c/0cd611513dc639f05ae091087cb987de9e62a1ac34a31e41aed6a3f7f1de7ef6.json) · `bnbc:2020:p06:chapter:6:clause:6.8.8.1.3`
+- [If required, concrete strength shall be based on results of cylinder](../records/40/403a7a8c5658a9c8fe0a530ba517b1f92f11b5e6c83a0224fb1827cf72af950a.json) · `bnbc:2020:p06:chapter:6:clause:6.11.2.3`
+- [If required, reinforcement or prestressing steel strength shall be](../records/15/15ca715683a6d285a0bef9840116ec7474a97470e5f0095707e931892e898bb3.json) · `bnbc:2020:p06:chapter:6:clause:6.11.2.4`
+- [If resistance to impact effects is taken into account in design, such](../records/ff/ffbeae277191aaa864242bc5d3852e173ea76319bd0fedda2c89ecf3f444a286.json) · `bnbc:2020:p06:chapter:6:clause:6.2.2.2`
+- [If the direction of reinforcement varies more than 10o from the](../records/ac/ac57a274f66b8ef9a0e7cae5199acb038ef1fd6e828d93ea9f0259e538f51ab8.json) · `bnbc:2020:p06:chapter:6:clause:6.9.4.7`
+- [If the doubt about safety of a part or all of a structure involves](../records/3b/3b7f627d2335a6593734c21e030b9e5dc822bc2178c14c96bb18d3a9548ad9e1.json) · `bnbc:2020:p06:chapter:6:clause:6.11.1.4`
+- [If the effect of the strength deficiency is not well understood or if it is](../records/df/df50bb19fbecc9d9fea4802b16341148330051fddf1283fbe9e6cfa701ddedfb.json) · `bnbc:2020:p06:chapter:6:clause:6.11.1.3`
+- [If the effect of the strength deficiency is well understood and if it is](../records/89/897f333097ade6524848773413e6742e6832ef83b98f37c9b5dfe604626091df.json) · `bnbc:2020:p06:chapter:6:clause:6.11.1.2`

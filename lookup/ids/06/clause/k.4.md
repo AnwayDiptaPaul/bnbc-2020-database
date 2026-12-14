@@ -1,0 +1,1 @@
+- [General Requirements for Strength of Anchors](../../../records/b3/b3b73fddba92c28de749f2fd46a54ba747239fd5f1bf55a365f18b56f4d62be8.json) · PDF 1267

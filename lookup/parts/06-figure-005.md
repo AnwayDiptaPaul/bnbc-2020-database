@@ -1,0 +1,36 @@
+- [6.10.2 · Figure 6.10.2 Figure 6.10.2 Limiting flexibility coefficient for the secondary s](../records/05/05bd52153fad8ee0e9c635b0fffb10118c56ee9352b731f79dc7280121adc44d.json) · PDF 930
+- [6.10.3 · Figure 6.10.3 Figure 6.10.3. Weld access hole detail (FEMA 350)](../records/f9/f9726259f40de46fa1d35458e54a4e5ed44d773048b050ea925d55d0d630caa4.json) · PDF 987
+- [6.11.1 · Notched beams](../records/5a/5a5fa547216a6c69b353f9dc5a9b4b0a7be686dd1fe0530b6fb7af40d1984115.json) · PDF 1035
+- [6.11.2 · Figure 6.11.2 Figure 6.11.2 Position of end bearings](../records/ae/aef32dc6d35f414fe5d57d419c4133daa44253839d4828a874bd7b0d34cde84a.json) · PDF 1036
+- [6.11.3 · Spacing of nails in timber lengthening joints](../records/ee/ee91548be71f7c9040e6153bd79ae5dfe29e3adb6573d274e9d3311535c431ce.json) · PDF 1044
+- [6.11.4 · Figure 6.11.4 Figure 6.11.4 Spacing of nails where members are at right angles t](../records/7d/7dc54c763d0b4d02c52a221ff9f5da26cfd97c81063a3355b0995cf21ff9b3ef.json) · PDF 1046
+- [6.11.5 · Figure 6.11.5 Figure 6.11.5 Spacing of nails at node where members are inclined ](../records/8f/8f10ce22d9db1b52cb349e3ee9c1ec3ace607afd6b1b4d4267899354800feb49.json) · PDF 1047
+- [6.11.6 · Figure 6.11.6 Figure 6.11.6 Plan and elevation of a typical nailed laminated tim](../records/5a/5a5e1de7933ecc9c7f15289bcc8cb8c4a82bad0888f685e3b9bf4e470faf61e6.json) · PDF 1048
+- [6.11.7 · Figure 6.11.7 Figure 6.11.7 Typical spacing of bolts in structural joints](../records/64/649cadb23904a79264dae95be3f2170cb6ae898e8562ddad405871fbbc0070aa.json) · PDF 1051
+- [6.11.8 · Figure 6.11.8 Figure 6.11.8 Stress Distribution In A Split Ring Connector](../records/e0/e0db067988c042606b8ddd0ea8c01aee9ec3688b6d696196666956562a02f668.json) · PDF 1054
+- [6.11.9 · Figure 6.11.9 Figure 6.11.9 Distribution of forces in dowel joint](../records/27/27caafb503391b73ac3c7a8081bcfba249bb7057b84988ae88914be6a8b4b662.json) · PDF 1056
+- [6.11.10 · Figure 6.11.10 Figure 6.11.10 Typical finger joint geometry](../records/69/696e172df5bc82b5568eb931b07b22c6180c9c999cbcafe5972b81d558f0b7c0.json) · PDF 1059
+- [6.11.11 · Figure 6.11.11 Figure 6.11.11 Typical cross - section of web beams](../records/03/036dc5bae9fcfd320f3c8a38c78efb5ba4e08116efa40228ec075753f06ff047.json) · PDF 1060
+- [6.11.12 · Figure 6.11.12 Figure 6.11.12 Web beam configurations](../records/0c/0c51dfdf59b21da978bcbf9ce2173aa59930b048cd16ccc8350cb025a609b957.json) · PDF 1063
+- [6.11.13 · Figure 6.11.13 Figure 6.11.13 Stressed skin panel construction (Single Skin Or D](../records/9a/9a5699d8a6afe146f2d674356327a0592bd3afeb13e548d780d90d6c8de2051b.json) · PDF 1064
+- [6.11.14 · Figure 6.11.14 Figure 6.11.14 Sandwich construction in structural applications](../records/f2/f25164fe70072b14fe4ffd3f1ecc9220e17ea705d7e844f71a2dcfe4c874a82e.json) · PDF 1066
+- [6.11.15 · Figure 6.11.15 Figure 6.11.15: Typical arrangement of lamella roofing](../records/81/816158e508ada9a249d8ae9265150f203e95103f0e976483e75ab79e24099e7d.json) · PDF 1068
+- [6.12.1 · Figure 6.12.1 Figure 6.12.1 Assumed Longitudinal and Transverse Directions of Re](../records/ae/ae456cd31862b141c5f72accfceaf8c02f402abc2cdbd10c72bbfe31b69511ba.json) · PDF 1073
+- [6.12.2 · Figure 6.12.2 Figure 6.12.2 Strain and force distribution at ultimate in a ferro](../records/87/879e81ab56d515748a6e92366b5ba65a11ac19d0f81aad9a3b81229881a7642a.json) · PDF 1080
+- [6.12.3 · Figure 6.12.3 Figure 6.12.3 Chart for strength design of ferrocement in bending](../records/2c/2cdb334de28976ec8fac08b7c6be379e04f882d4e05ab3f60721656e809ce1c9.json) · PDF 1087
+- [6.12.4 · Figure 6.12.4 Figure 6.12.4 Armature system](../records/f6/f6fc7aaf823c30e31c59cc7a22b5ed1dec80657aa46b44da0e8fed03597f1e4f.json) · PDF 1091
+- [6.12.5 · Figure 6.12.5 Figure 6.12.5 Closed-mould System](../records/03/034121578aa59bb5ab77295552f1563514818bb13d2db57f5046319894f49290.json) · PDF 1092
+- [6.12.6 · Figure 6.12.6 Figure 6.12.6 Integral-mould System](../records/ec/ec718c00d326b5df71f67f31a02f72c157ef150318733bbcdcbc0adf8a756133.json) · PDF 1092
+- [6.12.7 · Figure 6.12.7 Figure 6.12.7 Open-mould System](../records/2c/2cb39f26cf8f383098affd4e198515b5ed6ef22be6aea0b2d3985eff86e8c84b.json) · PDF 1093
+- [6.12.8 · Figure 6.12.8 Figure 6.12.8 Schematic description of mesh tensile test sample an](../records/77/77b732effb16d22b150a9710b73622399a5ca9021b1a83e6df883bce298cf7a5.json) · PDF 1102
+- [6.B.1 · Figure 6.B.1 Figure 6.B.1 Movement of Indian plate relative to Eurasian plate](../records/00/00698068d95024e43fdfd564cd62ffb98b244d1e6005457de80f734e27f5e4f7.json) · PDF 1145
+- [6.B.2 · Figure 6.B.2 Figure 6.B.2 Earthquake (M≥3.5) occurrence in and](../records/32/32d16813e36620caeb1e7a813d4881dac7bf7468c587ea9cce7031eaf180ce68.json) · PDF 1147
+- [6.D.1 · Figure 6.D.1 Figure 6.D.1 Dimensions of a tube sample r and terms used to define](../records/70/706f13b7798770845e1a0b2a2f5a4eca5ee67c5ba3d0d4a5e16c5ed4d40b69d5.json) · PDF 1154
+- [6.D.2 · Figure 6.D.2 Figure 6.D.2 Schematic diagram of split spoon sampler](../records/4a/4a616dc29b753ca5da92f0127c4f018d34483653bec7fe6eeef4db08ebb8ba29.json) · PDF 1160
+- [6.D.3 · Figure 6.D.3 Figure 6.D.3 Demonstrations of standard penetration test](../records/cc/ccb753b840292c75605fabda5aec3b41b489e210c05c2591b1fa5a07d871a40e.json) · PDF 1162
+- [6.D.4 · Figure 6.D.4 Figure 6.D.4 Configurations of various SPT hammers; (a) Pin (Drop) ](../records/73/73f3c291e70d19e70bbddfa176716c108b489e5bbef8b63e7a6347b118dd3af4.json) · PDF 1163
+- [6.D.5 · Figure 6.D.5 Figure 6.D.5 SPT-φ relations for granular soils; (1) Well graded](../records/8e/8e9916ae6a4c05a7ee5c5f58c84082cb947395441b31c865ab24d491337ab135.json) · PDF 1165
+- [6.D.6 · Figure 6.D.6 Figure 6.D.6 Relation between SPT and unconfined compressive streng](../records/f4/f465d6dc8d857b7aa256e4f80e1f56124e7084065a4246ea9748217d48e3e290.json) · PDF 1167
+- [6.D.7 · Figure 6.D.7 Figure 6.D.7 Typical cone details for dynamic cone penetration test](../records/02/020b059eef2b47a5095ec7fcc229c136ccc9e3100b04b53f4644cf38280c6c3e.json) · PDF 1167
+- [6.D.8 · Figure 6.D.8 Figure 6.D.8 Friction cone Figure 6.D.9 Assembly of cone](../records/e9/e9b8da75569c471479da27d9413955d38624f8b2adc5e3d9ef6ee6126cfc0b0a.json) · PDF 1170
+- [6.D.9 · Assembly of cone penetration rig](../records/a0/a05755e13c41371e0b07131010c31a3d8c76498dee2c4a258ce0646dcdf46c74.json) · PDF 1170

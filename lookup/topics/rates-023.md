@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 1228 · 110 mm HDPE plain Tee/T-Y for under-ground](../records/8c/8cf29d4b7c2f6ba5f5ee97f7617f1d6bc66c344a9b7cb81bcc907806a9c5a090.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:5`
+- [PWD item 1229 · 110 mm HDPE plain Bend for under-ground](../records/c2/c221d1603f60a50accce6d62aa4fe46f38550455927a7aed47da15d47a02c6ee.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:6`
+- [PWD item 123 · Sieve No. 50](../records/47/47a9031982f1d2964446c360002e64a0db630ffc42984e3f0fd477f672f746f6.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0017:table:1:row:32`
+- [PWD item 1230 · 160 mm dia HDPE pipe for under-ground](../records/ce/ceeedd7f2547d48971d3a090c71dbf87d45e5ce89f94b010ec8027cb2f38255c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:7`
+- [PWD item 1231 · 160 mm HDPE plain Tee/T-Y for under-ground](../records/2b/2b28c2509e31b2715ee2d6c84abd5367671447514672344a315b8250c343718e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:8`
+- [PWD item 1232 · 160 mm HDPE plain bend for under-ground](../records/a1/a1b6c452954a0bfe9e397119bb8a1319e2a2cc85a13799c931931e9266865b3c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:9`
+- [PWD item 1233 · 200 mm dia HDPE pipe for under-ground](../records/1e/1ef5af2c3a9974274db8272861f12dae7557b1c721f1c0e9ba6f414bd12bc0f7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:10`
+- [PWD item 1234 · 200 mm HDPE plain tee/T-Y for under-ground](../records/e3/e3d7cbe7f6ba5dedaf7085084c81434e16e68b577e6845056b3506287016a335.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:11`
+- [PWD item 1235 · 200 mm HDPE plain bend for under-ground](../records/b1/b1cf5ba0e734a3726f796bd060801563b7b48c13b1c3cc2c63ca5d5c7994d759.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:12`
+- [PWD item 1236 · 250 mm dia HDPE pipe for under-ground](../records/f6/f68b39ee36e75d94831202f10349e667876a0f0c91e5fb65a6437d3250155570.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:13`
+- [PWD item 1237 · 250 mm HDPE plain tee/T-Y for under-ground](../records/7d/7d6964f3bd18ba12e0497723ba1a5262756187c3256450349d5e500957893e75.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:14`
+- [PWD item 1238 · 250 mm HDPE plain bend for under-ground](../records/4d/4dfbf2d80dd8d8f9d83d5fe05fcaf5b6e76e1c69e83df01322c1ae5d4af4f32d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:15`
+- [PWD item 1239 · 280 mm dia HDPE pipe for under-ground](../records/11/1137d1c6d0f0e4a335fa526bcc29fbe0abfa330076822e28911136f1a1e3744d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:16`
+- [PWD item 124 · Sieve No. 100](../records/d1/d192a56ec049d6ccd8e683549e5defd1505051aa4349cb57214eaaec8f0859a4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0017:table:1:row:33`
+- [PWD item 1240 · 280 mm HDPE plain tee/T-Y for under-ground](../records/4f/4f87091e49e8d6b032ec1c01650f3b4c876e8dbbe45cb627afef0b58cac4c496.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:17`
+- [PWD item 1241 · 280 mm HDPE plain bend for under-ground](../records/7d/7dca75e6dff5a73f7b145bb0f09f6aecf61357d62b31a7f2f53aa4829f12e5c0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:18`
+- [PWD item 1242 · 315 mm dia HDPE pipe for under-ground](../records/f3/f37c6cafc32e6dde3da97e0c467f51b8adf9925b61f69388223b676e5133804c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:19`
+- [PWD item 1243 · 315 mm HDPE plain tee/T-Y for under-ground](../records/fc/fc5db4a77471f7ab4db124c6ba5fc13b71d7e1f0539420d83903e08490f0a627.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:20`
+- [PWD item 1244 · 315 mm HDPE plain bend for under-ground](../records/99/996d3c1c3b95fbd1fd62a3fc0563eba51376a4517be391232ba7b9701ce63c42.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:21`
+- [PWD item 1245 · 400 mm dia HDPE pipe for under-ground](../records/97/97a55102eb172c54d8213f25f4b256f76db3b491c9faa9babc526a9977eef487.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:22`
+- [PWD item 1246 · 400 mm HDPE plain tee/T-Y for under-ground](../records/5e/5ebbb6c647957a9f186139f1f16379767050625941b4950d7bf5e3ff3fd70baa.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:23`
+- [PWD item 1247 · 400 mm HDPE plain bend for under-ground](../records/d0/d0352b6102b8075c3d696dd4965c04eebbc0be43c5f3e069848eae53f03c78a3.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:24`
+- [PWD item 1248 · 630 mm dia HDPE pipe for under-ground](../records/13/1359939101e63d25928e2524fa6898ec9c7a9dd04b9117ed492816d8498be2e9.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:25`
+- [PWD item 1249 · 630 mm HDPE plain tee/T-Y for under-ground](../records/bd/bd83edb5d7747cf10e5370c51ecb5236b4bf5cd1d4858b343074f17e92b6a0f9.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:26`
+- [PWD item 125 · Sieve No. 200](../records/5b/5b5a07a9c9778183f478c6f81467bb537ccf5180c375aa1155a66696fe4685d7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0017:table:1:row:34`
+- [PWD item 1250 · 630 mm HDPE plain bend for under-ground](../records/88/8866430a6cc87662323e274f01b7fa4dbc56f3f8f9594637789fe0b42446dcd0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:27`
+- [PWD item 1251 · 710 mm dia HDPE pipe for under-ground](../records/f6/f6b94384f7f1b38c6947b489a4d4e8e35d33fd194645a4b0a547124cd88cb07e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:28`
+- [PWD item 1252 · 710 mm HDPE plain tee/T-Y for under-ground](../records/4d/4d2fc3beea872f6ec3ff1e5a402e08cb44b606b02e69ea1ff35a054e5d572308.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:29`
+- [PWD item 1253 · 710 mm HDPE plain bend for under-ground](../records/9b/9bb2382ffbf8e3621ed690291485340d5534d7376b12a9e7afcb017b1bb913b3.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:30`
+- [PWD item 1254 · 900 mm dia HDPE pipe for under-ground](../records/74/74d201f276eb049845662a8e589a568598287eb02fe667ca8cbbc35f9e13ff5c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:31`
+- [PWD item 1255 · 900 mm HDPE plain Tee/T-Y for under-ground](../records/b5/b503eaf6d1d31fd85593369e252bc36248ca799bc97b0ce9eb8c6b7188cf85bd.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:32`
+- [PWD item 1256 · 900 mm HDPE plain bend for under-ground](../records/3f/3f2061c0a6baa8084244fb4cec9032dd16cd417fc10011b24ad1060ce4549684.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:33`
+- [PWD item 1257 · Butt fusion welding joint(75-355 mm dia HDPE pipe)](../records/4a/4ad799f6f944e8f34f8d3137302178a0d8cf9e405a15d41a3b60f3b6601f2a11.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:36`
+- [PWD item 1258 · Butt fusion welding joint(400-560 mm dia HDPE pipe)](../records/02/028523e5c44b23c376e6f9ae12eba60730c396a60b89995497f07b3b29431c89.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:37`
+- [PWD item 1259 · Butt fusion welding joint(630-1000 mm dia HDPE pipe)](../records/28/287671587aa5333414b3134bc4ff4bbdddaf51208d2abd7adba835078689d60f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:38`
+- [PWD item 126 · Pan under sieves](../records/e6/e60120538d58b7195d834063ae6e0f66051feb0c19d9bf85f79700451561f938.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0017:table:1:row:35`
+- [PWD item 1260 · 12 mm dia uPVC pipe](../records/dd/ddc983a7ef819bf8d30c6f0edd9a82eaf090a701551607c9693eb3adb01d1fb3.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:41`
+- [PWD item 1261 · 12 mm dia uPVC plain Tee](../records/6a/6aa6311905f6090ac2b2e5c2d1e38ac8bef1c43dea7905ae95ff2ab7f3063918.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:42`
+- [PWD item 1262 · 12 mm dia uPVC plain elbow](../records/9b/9bb708a840323a724ec88d81308a32df16628cdfa361c8da6cf20d5210d6d56f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:43`
+- [PWD item 1263 · 12 mm dia uPVC faucet elbow](../records/15/15d604b6b94d426ed1515abda43fd6914d03b32908664858f568e3dd79eef32f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:44`

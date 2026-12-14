@@ -1,0 +1,27 @@
+{
+  "label": "Table 6.6.5",
+  "pdf_page": 486,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/10/p0486.webp",
+  "l2_over_l1": [
+    0.5,
+    1,
+    2
+  ],
+  "rows": [
+    [
+      "alpha_f1*l2/l1 = 0",
+      75,
+      75,
+      75
+    ],
+    [
+      "alpha_f1*l2/l1 ≥ 1",
+      90,
+      75,
+      45
+    ]
+  ],
+  "interpolation_as_printed": "75 + 30*(alpha_f1*l2/l1)*(1-l2/l1)",
+  "verification": "Read both rows of percentage factors, all transverse-span headings and the interpolation expression."
+}

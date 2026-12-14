@@ -1,0 +1,36 @@
+- [6.5.3.8 · Details of reinforcement in slabs without beams](../records/c8/c8439ab4630aaf59f68351479df3c676b842f562f989e5468ece61036077be89.json) · PDF 480
+- [6.5.3.8.1 · In addition to the other requirements of Sec 6.5.3, reinforcement in](../records/2b/2b1bda1b4ac4c537017e9677dbad44d79fdebff210c2091fd8254ab8be4f757b.json) · PDF 480
+- [6.5.3.8.2 · Where adjacent spans are unequal, extensions of negative moment](../records/61/61ef8ef14159738874c051242e10f2a7557d39323689993b50a6c94dd8d2d4c2.json) · PDF 481
+- [6.5.3.8.3 · Bent bars shall be permitted only when depth-span ratio permits use of](../records/52/52085360c91a7a2eca58c1fe0b615074e51c8b5d8dcfb3019fe200f5164aab3f.json) · PDF 481
+- [6.5.3.8.4 · In frames where two-way slabs act as primary members resisting lateral](../records/1e/1e1682d1d8ce33f46846743da3e0010e9faa539a3c2f8dcc5ab3df90e3d64cf8.json) · PDF 481
+- [6.5.3.8.5 · All bottom bars or wires within the column strip, in each direction, shall](../records/a7/a760f37434701ae1605959314cd9d1629615b0a83867b560d6e89f2d8f85da05.json) · PDF 481
+- [6.5.3.8.6 · In slabs with shearheads and in lift-slab construction where it is not](../records/31/319a48c7df012ebf4739aa83f930b68990704f71c9b0c22db86258c5dda8b836.json) · PDF 481
+- [6.5.4 · Openings in Slab Systems](../records/00/00da202c0a82d34406651e7b12eec0e1b97e2c514fa973d6df1fdadf4ffac1ec.json) · PDF 482
+- [6.5.4.1 · Openings of any size shall be permitted in slab systems if shown by analysis](../records/9c/9ceddc7587886ec65d9d823c6b6c5d7662e13c45ed743f231c4712dfa0d6bed2.json) · PDF 482
+- [6.5.4.2 · As an alternate to analysis required by Sec 6.5.4.1, openings shall be](../records/18/185db25718efe3a3f9d6f46169d8fd88d639d5824724070a38cff689d9ad5e7b.json) · PDF 482
+- [6.5.4.2.1 · Openings of any size shall be permitted in the area common to](../records/41/41230b0e3556e467649a729ef5c0fe9811accba955751dffe1ee2baef2ef0388.json) · PDF 482
+- [6.5.4.2.2 · In the area common to intersecting column strips, not more than one-](../records/fe/feca0e5a3a929c49d5c513323a2eb674a7558f0bf2772637e9d1ef14546fa00f.json) · PDF 482
+- [6.5.4.2.3 · In the area common to one column strip and one middle strip, not more](../records/79/7927d9449518302bb982e6c8cda9d76731d702781c4b64171ba52629a7ddb20a.json) · PDF 482
+- [6.5.4.2.4 · Shear requirements of Sec 6.4.10.6 shall be satisfied.](../records/ea/eac74e52be61be68dea6758c9c9e15a1d6143147ba2f8fd53a7bebcdc0c161dd.json) · PDF 482
+- [6.5.5 · Design Procedures](../records/e5/e5a7f9a265878f8ef3ecf4f6b78fb26f20f1b709f32ecd372fd1694c9a3b24de.json) · PDF 482
+- [6.5.5.1 · A slab system shall be designed by any procedure satisfying conditions of](../records/49/495d12010ed73a7f25a9363bdf8043f432d6dcd527b97fc8362a2b7003f33140.json) · PDF 482
+- [6.5.5.1.1 · Design of a slab system for gravity loads, including the slab and beams](../records/cd/cdaecf8e0a8870fa24f71222e131c0f512e3d92add7ec4f4b0c413c9e35b2ccf.json) · PDF 482
+- [6.5.5.1.2 · For lateral loads, analysis of frames shall take into account effects of](../records/40/400ac28d54498f807aae8ee5fdac42799c1ff524ac39da7cb82f51a48e101156.json) · PDF 482
+- [6.5.5.1.3 · Combining the results of the gravity load analysis with the results of the](../records/e3/e37ac63aebbde6749aa9230f090487f1ae3a9a2bccd3d3f5fe91d3acb6515d87.json) · PDF 482
+- [6.5.5.2 · The slab and beams (if any) between supports shall be proportioned for](../records/4f/4fabb455e54485c7e08c8f07cf0cc84e60831634e9d067f9599382614fdc79f1.json) · PDF 482
+- [6.5.5.3 · When gravity load, wind, earthquake, or other lateral forces cause transfer of](../records/2c/2ce5936d23793017ff60ef8535a6a5873f278e20cbe542f36ba711349e1be243.json) · PDF 483
+- [6.5.5.3.1 · The fraction of unbalanced moment not transferred by flexure shall be](../records/0e/0ead70ea32c16e1a301ea0ff1860f1527b8b2fcebe9b18e02a012aedd8666676.json) · PDF 483
+- [6.5.5.3.2 · A fraction of the unbalanced moment given by  M shall be](../records/5c/5c6675bdc669549702e1816f318a3a3c12066c2e1f598cb64d15c56eb1abba57.json) · PDF 483
+- [6.5.5.3.3 · For slabs with unbalanced moments transferred between the slab and](../records/2e/2eca9ce42af87af06d006cdc1c0b225a8f82cc35d21bb30978ce1f5d8ba3ade3.json) · PDF 483
+- [6.5.5.3.4 · Concentration of reinforcement over the column by closer spacing or](../records/4e/4ed9ce252637f88d31103453a46536b72069a3199dc34c527bc3804b50130b01.json) · PDF 483
+- [6.5.5.4 · Design for transfer of load from slabs to supporting columns or walls](../records/48/48582de5f17ee2ca18f122351cef68da5ac98f947335ad4106276145281a4be1.json) · PDF 483
+- [6.5.6 · Direct Design Method](../records/27/276b0f8f2b15a1dcb47c6906a92414f9a61e9af1d1b6e47250aa35fa4da442cc.json) · PDF 483
+- [6.5.6.1 · Limitations](../records/23/2377156487caef34cf7b59db14890652009dc80d2237d15e3b88ba639635caba.json) · PDF 483
+- [6.5.6.1.1 · There shall be a minimum of three continuous spans in each direction.](../records/52/521655efd720b6368cf66f4fb7bdb6e347efd2559ea0597d1b1878e7ab2077df.json) · PDF 484
+- [6.5.6.1.2 · Panels shall be rectangular, with a ratio of longer to shorter span center-](../records/c2/c29d85f5674c68af62e0305f2208711f4f70f2dfecd9d4a37346dcb3bd048df9.json) · PDF 484
+- [6.5.6.1.3 · Successive span lengths center-to-center of supports in each direction](../records/05/053824b17eeee7a8a8043afd37fb24ff191816cdc9c3e359a76f1b6bfb578a0a.json) · PDF 484
+- [6.5.6.1.4 · Offset of columns by a maximum of 10 percent of the span (in direction](../records/a8/a8b1afc486c694a296477371f7902477c89784d5358b5a4c10e7e078d5734f5a.json) · PDF 484
+- [6.5.6.1.5 · All loads shall be due to gravity only and uniformly distributed over an](../records/fd/fd4f4adf96c288704d2d317b8d54ce6ae6413b5689ad8d0d132a3b7dd896dcba.json) · PDF 484
+- [6.5.6.1.6 · For a panel with beams between supports on all sides, Eq. 6.6.82 shall](../records/3d/3d1090b4f3dffc80b92dad7920c3cb80f42314f32dcb5560a1fee63fb8b50c00.json) · PDF 484
+- [6.5.6.1.7 · Moment redistribution as permitted by Sec 6.1.6 shall not be applied for](../records/1d/1df8cc3bdf436802f2db70dfe7560dcb954f6040c81362efadefba1d0041a5d7.json) · PDF 484
+- [6.5.6.1.8 · Variations from the limitations of Sec 6.5.6.1 shall be permitted if](../records/bb/bbb730cea9f73d4e157ad59b1a0c58c51b682b59c45c208a2b5073a456b06619.json) · PDF 484

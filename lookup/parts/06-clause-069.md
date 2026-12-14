@@ -1,0 +1,36 @@
+- [10.9.3.3 · Serviceability evaluation](../records/f0/f02fe7dc62ac6595117102ba797e2f7bf322aa24b60a4f27a447c72172c9441c.json) · PDF 841
+- [10.9.4 · Evaluation by Load Tests](../records/b5/b5d8d7e2b5cac526f831568db0c68db871ac66bf1c124fbdbee384eb1d4e45cb.json) · PDF 841
+- [10.9.4.1 · Determination of load rating by testing](../records/fb/fb2c1f543fe4522af0c3653db8c3f06601e8c19d83202b8b4a3fe7c6097c5960.json) · PDF 841
+- [10.9.4.2 · Serviceability evaluation](../records/91/91304691d98319a797aee13ea119a33d5052b02ab84eaa927c78e05b7d6bbb61.json) · PDF 842
+- [10.9.5 · Evaluation Report](../records/19/197fee7db1f1379eccb96d49855555a7101e5b4ef3e061336c7931b9170a5fff.json) · PDF 842
+- [10.10 · Connections](../records/b1/b19d8eb0a4b2596509be7796e7877ff2656ff1fdd6b6baa6595b992ef94f7273.json) · PDF 842
+- [10.10.1 · General Provisions](../records/0c/0c0ade7226aaf6b6cda869ac2422df94b96430e54485060fc4252bfb77797df6.json) · PDF 842
+- [10.10.1.1 · Design basis](../records/46/4607e5fc34f8119156119440e4af032916536fead5808bf5d257c2fc6668d742.json) · PDF 842
+- [10.10.1.2 · Simple connection](../records/90/906ba885bcecbedb89f4b1d84c8dcd34fa5fc149452dc2d7780b4e6ff1eb9788.json) · PDF 843
+- [10.10.1.3 · Moment connection](../records/47/478abd8398c0a774af1140185185f0b6fae2ba2ee213a743de171db8d85e25de.json) · PDF 843
+- [10.10.1.4 · Compression members with bearing joints](../records/2e/2edf554d5b08613e1192b04ea1f344f3a2bc6c0c9bfb5aaab900489cf147620e.json) · PDF 843
+- [10.10.1.5 · Splices in heavy sections](../records/34/34a49665af49db5e9b8263cab9ee4ded079c86a6d71d16be8bcae8a536126938.json) · PDF 843
+- [10.10.1.6 · Beam copes and weld access holes](../records/f4/f4e2948ceed4deffcd4e5172ee09c0cda99881202a1b0d10f6fcb6fdf2edce2d.json) · PDF 844
+- [10.10.1.7 · Placement of welds and bolts](../records/e6/e68ea49af8b735ac6c736272f5ecedcdfa8dc343f066e58d3fc03ae1345e8c9b.json) · PDF 844
+- [10.10.1.8 · Bolts in combination with welds](../records/a0/a030762d1cfaf01b771e4d3a2508e23ab9503ff989961ea57ecaf7cd02069f27.json) · PDF 845
+- [10.10.1.9 · High-strength bolts in combination with rivets](../records/1b/1b658a4831f6edd41589d95af5041f5f0bc670be74e6c3fe143b5e1f256ef658.json) · PDF 845
+- [10.10.1.10 · Limitations on bolted and welded connections](../records/78/7898041e7f25d2d63ef9e9292f786fa3a5fdb1edc7cb9f1dc9545e1dc08a53b4.json) · PDF 845
+- [10.10.2 · Welds](../records/c5/c59b29bee306f0995836a0a26e5b0d9c8e31c1e1f88b7f5ac446924b1c914ff3.json) · PDF 846
+- [10.10.2.1 · Groove welds](../records/db/dbf407438308ef8860b811b1372e51565ff9d54e7783db8f2cd3d48474124642.json) · PDF 846
+- [10.10.2.1.1 · Effective area](../records/bc/bc541404ff1484642f7c9e1a878b30c90b7e6d82653bdc202a3f70a2e8295075.json) · PDF 846
+- [10.10.2.1.2 · Limitations](../records/56/561e6a1f63728698e4cd6fb732d384593ffc25f3e5c1cfe30a7b23412dcb5db0.json) · PDF 847
+- [10.10.2.2 · Fillet welds](../records/d9/d927fd7be55ea4204b8c47c739aa3fa1fd363ade0746a6214fe0d35404525279.json) · PDF 847
+- [10.10.2.2.1 · Effective area](../records/e2/e2ebf66595dfe8ff80b44648d80a81e96dc1d1c96621cf89efaeab364166e61e.json) · PDF 847
+- [10.10.2.2.2 · Limitations](../records/24/244420aa38d1ae090e28617d2944b683f8c782a2c9161eb674dd2ce2e728220f.json) · PDF 847
+- [10.10.2.3 · Plug and slot welds](../records/18/18de850e09e6a9597db857c4d1c0158dfde0fb012b6e0ba94c90b86e339cf961.json) · PDF 851
+- [10.10.2.3.1 · Effective area](../records/b4/b4d09e4ad7237869fee582e4db7dc686eafe8a45bd3df90e5d526d6bd520b0ac.json) · PDF 851
+- [10.10.2.3.2 · Limitations](../records/e8/e8d9d86b18eba53c4b3f1bc4b88c4b0b99eaec9796df075c27f4893dcaf8637d.json) · PDF 851
+- [10.10.2.4 · Strength](../records/7f/7f8c2dd6384e3c00e608970b4e9a270061c351d7f45e417a6a4a9958fb49c7d6.json) · PDF 851
+- [10.10.2.5 · Combination of welds](../records/50/5075c0bf24d63def53bacdd583fa715fcd492d6b8e22bba31f3b93c6d348c575.json) · PDF 857
+- [10.10.2.6 · Filler metal requirements](../records/20/20b523d182ae20ad60829d6fa451039afac33e81ad7fc21e84d279d5141cb37c.json) · PDF 857
+- [10.10.2.7 · Mixed weld metal](../records/9b/9b5fe792b085b91395afa2b5020331ea5813bb6307c23eabf2ec3ea72a92ab61.json) · PDF 857
+- [10.10.3 · Bolts and Threaded Parts](../records/7e/7ec83e73b034a35e7dbb4014a3a47f966bd9983ff8bc774c440853632b973f53.json) · PDF 858
+- [10.10.3.1 · High-strength bolts](../records/79/79ea3d72b55b641027fe96b0394a6dc8b326501e6d13b31d2aa0a72690d46d54.json) · PDF 858
+- [10.10.3.2 · Size and use of holes](../records/89/898feec74276328006b3e8c8ee2a0557b4e50881bc4eedded638bf717c93fdf3.json) · PDF 859
+- [10.10.3.3 · Minimum spacing](../records/77/7706be5bb5d7165f079a474f0553c4f1ec78696c849b4ead55fe32e26379b0bb.json) · PDF 861
+- [10.10.3.4 · Minimum edge distance](../records/ad/ad7376aa603ee92b916642fab6642ab2a19cf44fb33a51558ee5a3ea9def5189.json) · PDF 861

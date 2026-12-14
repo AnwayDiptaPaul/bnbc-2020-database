@@ -1,0 +1,42 @@
+# pipe-material-standards
+
+- [BDS ISO 161-2](../records/cb/cb68952b2531f5ed7c8acdd60ecd6135648cd94cb94023219158dc7cc9ba8c2d.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-161-2:pdf-0072-line-0011`
+- [BDS ISO 1746](../records/e6/e680bd2dc25a51102a733f53529c3e4fee927b7453dc2b2eaaeede9195ea6fca.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-1746:pdf-0072-line-0023`
+- [BDS ISO 18553](../records/48/48be3898034945ee1b28a884c6227aab32cbad51e505b08a7e0cbe947da59f7b.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-18553:pdf-0075-line-0018`
+- [BDS ISO 18553](../records/57/573822885ec1678a82ec52c85dd2cc3a9886937cbbe6030a3b75536602855dd8.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-18553:pdf-0075-line-0020`
+- [BDS ISO 2505](../records/95/95b1d2727a6f7459e7b2de91ce0591f6ef30bca633b99231704ad4424679152b.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-2505:pdf-0072-line-0024`
+- [BDS ISO 2507-2](../records/7e/7e2c800b6c28a495d57e491d7336bd05da54fb6a532d678032b56e44b304316b.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-2507-2:pdf-0072-line-0026`
+- [BDS ISO 265-1](../records/90/907b2bfc4fda14352fcd5298d8406d0da14591270d038a07f503896ddab1fad1.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-265-1:pdf-0072-line-0014`
+- [BDS ISO 3114](../records/13/1348dd19ace8dcdeaacd70aceb5682a1862db485ec36478e65f23cc7266eef03.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-3114:pdf-0072-line-0031`
+- [BDS ISO 3126](../records/2f/2f2a8b62c58eecabaf59e471f6e80248b7d52b47854894374aac4ade311bb2ef.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-3126:pdf-0073-line-0002`
+- [BDS ISO 3127](../records/6a/6a9b7c4a4c687177fe788b2fab4d5896cafe6441bcdc5c0eb83599248326e779.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-3127:pdf-0073-line-0004`
+- [BDS ISO 3419](../records/65/6520e1b4c4723db053c39a5607326c16e8f5f2433127649d7f0db1d0280f2126.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-3419:pdf-0071-line-0026`
+- [BDS ISO 3458](../records/41/418d086fc3e9f0401cfe111ff5270dfd9f42f22b285ab08a5d1e8f117ee79aa5.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-3458:pdf-0076-line-0005`
+- [BDS ISO 3459](../records/dd/dd3e7e9a1eaadfd1495caa00d3779d932b7e54dcef61fa86aaebdd3f3999656b.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-3459:pdf-0076-line-0007`
+- [BDS ISO 3501](../records/ed/ed4056d0799dda4df5c6e717e9f29b264b8354da8cd4389de28b852313f12045.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-3501:pdf-0073-line-0006`
+- [BDS ISO 3503](../records/88/88c6ebf5dbbd6d8277ffd26a04b54a990a611caee5fde7a4d34987647f8619c8.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-3503:pdf-0073-line-0008`
+- [BDS ISO 3633](../records/51/51ccec25c758d864221f91c0c9c8d5d83d9d2c6079c8db5ba843e799373ce2ec.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-3633:pdf-0073-line-0011`
+- [BDS ISO 3822 ‐2](../records/f0/f0feac94506389892e00563afbbf15ab0b9261bee8bcea1b7c708059eae020f3.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-3822-2:pdf-0072-line-0002`
+- [BDS ISO 3822 ‐4](../records/b2/b2851a26da7a735ee75030cfd8a119ecf2397f33b23cbe2ab7e64a7f094531e0.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-3822-4:pdf-0072-line-0006`
+- [BDS ISO 3822-1](../records/86/86990a2179cc5ddb578c22f7984a857976b0f7760f133d1d1f14d35069b1da1f.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-3822-1:pdf-0071-line-0029`
+- [BDS ISO 4065](../records/a2/a24bc4a1b4fbb64637a7af0295bef8a1f2138b2d59c2b9a6b8ade625c238ff2f.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-4065:pdf-0073-line-0016`
+- [BDS ISO 4422-1](../records/2e/2e3f79108fe15ba9f16ba4e0e320f9bc73b0f7aec2d3bb67f3e3b76f6efb6973.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-4422-1:pdf-0073-line-0019`
+- [BDS ISO 4422-2](../records/20/20919bbb51eda04de233865586477879f5109ba0dcf511206edbad273fff4ae3.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-4422-2:pdf-0073-line-0021`
+- [BDS ISO 4422-3](../records/99/991050e2dc82a397dba91ebe309e4c3e27bb613ec9a6c2b3401c275629bca5b6.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-4422-3:pdf-0073-line-0024`
+- [BDS ISO 4422-4](../records/be/bebbf74e201356223ada89c8a24c1a86b7c8291e609fa8fc67343c6f95604975.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-4422-4:pdf-0073-line-0026`
+- [BDS ISO 4422-5](../records/57/57db8d9cb59927d12dfc7768a96dc9ad35e3cc372042b690dcf3b65ccbbcbf68.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-4422-5:pdf-0073-line-0029`
+- [BDS ISO 4427-1](../records/3b/3b83efb6a5d61504b12a4979979d0ba0936682dcca65eb4fa694e9b66d20ce68.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-4427-1:pdf-0075-line-0023`
+- [BDS ISO 4427-1](../records/a0/a07c26f43f6666c2cc7609998aee4d23692822ee5f3e4e6982a53d3ab61c4954.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-4427-1:pdf-0076-line-0002`
+- [BDS ISO 4427-2](../records/70/700a45c5dfdd886e618c01aea5de1dba18c19562d933ee5567da1215d39f80af.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-4427-2:pdf-0075-line-0025`
+- [BDS ISO 4427-3](../records/99/9998424563f1b85d2ab0c8bb1fabdb7413811dc21bc4be6a038f60a753ec698f.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-4427-3:pdf-0075-line-0027`
+- [BDS ISO 4427-5](../records/d7/d76b95d177571367bb02229636691e1113b01deee729a2e21a2aa448d19a1c82.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-4427-5:pdf-0075-line-0029`
+- [BDS ISO 4433-3](../records/bb/bbb661d247a5ef5e9e7a123683bde04cdefc767df029bc78422ec18ff366f088.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-4433-3:pdf-0074-line-0002`
+- [BDS ISO 4435](../records/8d/8d89e6af4983e3e32979174a419b12104be549ff1c8b2a79eeb8ead62b960924.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-4435:pdf-0074-line-0006`
+- [BDS ISO 4439](../records/08/089866c4b0679bab722324cb49fd0891db002a8f34a718a3ec574acb44a689a0.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-4439:pdf-0074-line-0008`
+- [BDS ISO 5251](../records/fb/fb83d6de6ae4d381cfa2abaaf4b10263fce27c581c65f6e525c8c3891c6bde6f.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-5251:pdf-0071-line-0027`
+- [BDS ISO 6259-1](../records/b6/b65cdeeccda107af4cdca2a3cf7e34b2f8faebc3efaea70580c70f38020c752d.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-6259-1:pdf-0074-line-0010`
+- [BDS ISO 6259-2](../records/73/730889426f13504854924fa210bd6c7f69e3b2eddd9d2661e7803cb403067e80.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-6259-2:pdf-0074-line-0012`
+- [BDS ISO 6761](../records/5d/5d18b11aa537f54631d0e687c14007d83515cd62bc717f9ac9453da76cdb982d.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-6761:pdf-0071-line-0028`
+- [BDS ISO 6964](../records/50/5061a23161adc552f41396dbde92ac69c676f798ab25321020a5fb6a788aea97.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-6964:pdf-0073-line-0013`
+- [BDS ISO 6992](../records/44/447cbea12b0b9ae35e9aad6a9513f60783355a164955120a06cd2f84eed243bc.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-6992:pdf-0074-line-0016`
+- [BDS ISO 9624](../records/7d/7df6f1fca90f612176140e06808a580450451287cd879c3f9abe0f5ff1ef8d50.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-9624:pdf-0074-line-0019`

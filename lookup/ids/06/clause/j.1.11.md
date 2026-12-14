@@ -1,0 +1,1 @@
+- [Allowable Stresses for Wind and Earthquake Forces](../../../records/24/244995eaeb3e8f35a59a24e7d3face80b29c3719161163dbf4f841073a9627f7.json) · PDF 1234

@@ -1,0 +1,42 @@
+# loads
+
+- [numbered asset context · bnbc:2020:p06:figure:6.2.18(c)](../records/1d/1da34014604a6c03cd6cd1770f22502ef438917eee68479fafec3bc47d056c8f.json) · `grids:bnbc:2020:p06:figure:6.2.18(c)`
+- [numbered asset context · bnbc:2020:p06:figure:6.2.18(d)](../records/b3/b363c9526f711a5df79fb2950f377537fa5210a6b984d7e9e69f9bd7027ea354.json) · `grids:bnbc:2020:p06:figure:6.2.18(d)`
+- [numbered asset context · bnbc:2020:p06:figure:6.2.19(a)](../records/46/46aca8b6f58eaf09a401f566cce3d709a02297e5b104308b4bc335a23e2f0840.json) · `grids:bnbc:2020:p06:figure:6.2.19(a)`
+- [numbered asset context · bnbc:2020:p06:figure:6.2.19(b)](../records/7e/7e70e5d56f7bdfb65542aab78c3856e902ae193500c77be301b98d72a7c99863.json) · `grids:bnbc:2020:p06:figure:6.2.19(b)`
+- [numbered asset context · bnbc:2020:p06:figure:6.2.19(c)](../records/01/01ac1b40610282cc3d2c1a657504cec3153cb7ea7750684ecc6e3361d6e896d0.json) · `grids:bnbc:2020:p06:figure:6.2.19(c)`
+- [numbered asset context · bnbc:2020:p06:figure:6.2.2](../records/ec/ec921c2de51233455edfa798b02ff053d5c5074de64e591fc4239d189129aa83.json) · `grids:bnbc:2020:p06:figure:6.2.2`
+- [numbered asset context · bnbc:2020:p06:figure:6.2.20](../records/97/97ea1af072dfd7b945c0ef5440aafa597ea3a4d86cd6ba8adaa346a9d2e0ef06.json) · `grids:bnbc:2020:p06:figure:6.2.20`
+- [numbered asset context · bnbc:2020:p06:figure:6.2.21](../records/69/69ef0ca8461c63a4ebbc1c3a0bee20fa93a124f1765aa2bc05a9bb096a4fc8d9.json) · `grids:bnbc:2020:p06:figure:6.2.21`
+- [numbered asset context · bnbc:2020:p06:figure:6.2.22](../records/bd/bd4f3ef15f62b3a6571a682649a9a4d3d743fde7f76a972e42a50b13aac31b89.json) · `grids:bnbc:2020:p06:figure:6.2.22`
+- [numbered asset context · bnbc:2020:p06:figure:6.2.23](../records/7c/7c9319fbb2b66fc4f86f12f0481ff330f220937d03c7e53a45ad67c808378e65.json) · `grids:bnbc:2020:p06:figure:6.2.23`
+- [numbered asset context · bnbc:2020:p06:figure:6.2.27](../records/fc/fcae970ff74c9579c3283d350f7bc1fb6107d9c620b0ba86859f41eff2300493.json) · `grids:bnbc:2020:p06:figure:6.2.27`
+- [numbered asset context · bnbc:2020:p06:figure:6.2.3](../records/15/15ea327a7b009f440238c7f5ac871b252675ac77e3fee8fc412abc2ff0271011.json) · `grids:bnbc:2020:p06:figure:6.2.3`
+- [numbered asset context · bnbc:2020:p06:figure:6.2.31](../records/c3/c30defc80b4d2b3eb3dcc8f1785a14736e06f24ad34e609324f997d24a200ce9.json) · `grids:bnbc:2020:p06:figure:6.2.31`
+- [numbered asset context · bnbc:2020:p06:figure:6.2.4](../records/af/af7128746e7056d5654858560e00d9bf618c1d8a9aa9f31bd4981d5241ea2a10.json) · `grids:bnbc:2020:p06:figure:6.2.4`
+- [numbered asset context · bnbc:2020:p06:figure:6.2.5](../records/5a/5a9c5774056112042ed34f561952dcc78d8870d006d37b54287d4aae497b8ec5.json) · `grids:bnbc:2020:p06:figure:6.2.5`
+- [numbered asset context · bnbc:2020:p06:figure:6.2.6](../records/6b/6b8fb794bcf393c62e0c09d9552bb96ebffce20e86ea22082af43120a62b952f.json) · `grids:bnbc:2020:p06:figure:6.2.6`
+- [numbered asset context · bnbc:2020:p06:figure:6.2.7](../records/53/53d40672ca7f3ea6ac914656e246f55c9b467aff3a1cd0352c580d24332cc952.json) · `grids:bnbc:2020:p06:figure:6.2.7`
+- [numbered asset context · bnbc:2020:p06:figure:6.2.8](../records/4f/4f0bbd612162699d3bbd1805627c88549128bd0cab518ab110b2f7417d3e53f3.json) · `grids:bnbc:2020:p06:figure:6.2.8`
+- [numbered asset context · bnbc:2020:p06:table:6.2.19](../records/04/04a524e3b0236979f08d2a13f0a4b8976ebdf9066a0604c4c62beda219482c44.json) · `grids:bnbc:2020:p06:table:6.2.19`
+- [numbered asset context · bnbc:2020:p06:table:6.2.3](../records/47/471caf48ebb134111b73605940d874f7ceaffe37fa1d66bf5c76288f7465aa7a.json) · `grids:bnbc:2020:p06:table:6.2.3`
+- [Office Buildings](../records/e7/e79cc914b4d98b79646fbf2eb6bfa48dac973de654d7959d080eeb0afc02b5a3.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:group:r048`
+- [Openings](../records/55/55aebba9b946778de66bb5f21cae84206f489f0d919dc793b97224ff15de6c9e.json) · `bnbc:2020:p06:chapter:2:clause:2.4.9.2`
+- [Other Live Loads](../records/06/06c791404ef597f38954c42c09208176f4995e27195792e3fb3ee296e31c8c69.json) · `bnbc:2020:p06:chapter:2:clause:2.3.11`
+- [Other Loads](../records/f5/f5f2447b188a3437a446785e5ccad0bbb8cae1e5470cf7ad5a945eb77c72e8ae.json) · `bnbc:2020:p06:chapter:1:clause:1.6.6`
+- [Overturning effects](../records/f3/f3891b9d28aaaf238578cbd0eaaeef11916928a102601f809652902d3df03a4c.json) · `bnbc:2020:p06:chapter:2:clause:2.5.7.8`
+- [P-delta effects](../records/e7/e7bc35a2be5bd02fe8ec5c5afe380120e074cc722571e9fa4fc502de54597b58.json) · `bnbc:2020:p06:chapter:2:clause:2.5.7.9`
+- [Parapets](../records/a0/a06f731151e9d4c91a2649c082d1b183a892c62f710d2555d81da92a3b0bc30b.json) · `bnbc:2020:p06:chapter:2:clause:2.4.10.5`
+- [Partial Loading and Other Loading Arrangements](../records/29/29945907e4c31460633b9921d839874a9d57b13af4c408edaa29b63a593d52c8.json) · `bnbc:2020:p06:chapter:2:clause:2.3.10`
+- [Passenger car garages](../records/87/872fda0715386bf7e63c9f3c85f2dd8b3defa607396e94133a83dccf8ba3b9f4.json) · `bnbc:2020:p06:chapter:2:clause:2.3.13.3`
+- [Penal Institutions](../records/7f/7f32461355020bad883a5f006ba9ca878013064fb0c5b98193617cbc0e673363.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:group:r053`
+- [Placement of Loads](../records/c1/c1bc0dd114fdb47cb87ee98095f8c0482c9a89d6d5399898a0e37071df6cf36b.json) · `bnbc:2020:p06:appendix:J:clause:J.7.3`
+- [Plan irregularity: Following are the different types of irregularities](../records/77/7711c166aeed7671219241f7d363fa54b3e2bba74bd89a4d69adcaeab86b0d2a.json) · `bnbc:2020:p06:chapter:2:clause:2.5.5.3.1`
+- [Posting of Live Loads](../records/16/16403d076a19b19d8bf61fb233bd9044e0499cac326a8b68c0084b656995f8a8.json) · `bnbc:2020:p06:chapter:1:clause:1.4.5`
+- [Pressure And Force Coefficients](../records/b1/b1c2e0bc631734b27352d45d20dc5fbf592439f6d21ddcba8b3b701ff73ac805.json) · `bnbc:2020:p06:chapter:2:clause:2.4.10`
+- [Pressure on basement wall:](../records/99/991119a583032480c4d0d0b5436d2b7d66d660613844124633f0d596a7088c4e.json) · `bnbc:2020:p06:chapter:2:clause:2.6.5.1`
+- [Primary roof members exposed to a work floor](../records/db/db9d9deba20293ff04b9b5b35322fd77e77c91bfb89dccf1916e9c3fd7139a1f.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:group:r075`
+- [Provision for Partition Walls](../records/6f/6f803ef99e64214436914ebece229384fa8b32a87d6b17e1e94282129fc61b21.json) · `bnbc:2020:p06:chapter:2:clause:2.3.6`
+- [Provisions for sing System Overstrength Factor, Ω(cid:2)](../records/c8/c8a9fe937bf27963e356758d67825ce5bb60e04eb9503057568d0eb5d484af7d.json) · `bnbc:2020:p06:chapter:2:clause:2.5.5.6`
+- [Rain Loads](../records/14/14a3fca02f1d865a06859ee83f14c13ae441fff60480121ced93709bb4e46ae1.json) · `bnbc:2020:p06:chapter:1:clause:1.6.5`
+- [Rain Loads](../records/92/92cdf25c1b386e06b0e8c665c8020f1420a4f60b18ddef37d2cda9ba12d08b52.json) · `bnbc:2020:p06:chapter:2:clause:2.6.2`

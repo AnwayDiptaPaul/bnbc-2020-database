@@ -1,0 +1,476 @@
+{
+  "bbox": [
+    129.71982,
+    100.4214,
+    445.78714,
+    110.3814
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "grid_alternatives_unreviewed",
+  "grid_alternatives": [
+    {
+      "bbox": [
+        125.292,
+        116.67,
+        485.28,
+        519.36
+      ],
+      "cell_bboxes": [
+        [
+          [
+            125.29199999999999,
+            116.66999999999999,
+            129.0,
+            134.33999999999997
+          ],
+          [
+            129.0,
+            116.66999999999999,
+            481.79999999999995,
+            134.33999999999997
+          ],
+          [
+            481.79999999999995,
+            116.66999999999999,
+            485.2799999999999,
+            134.33999999999997
+          ]
+        ],
+        [
+          [
+            125.29199999999999,
+            134.33999999999997,
+            485.2799999999999,
+            216.0
+          ],
+          null,
+          null
+        ],
+        [
+          [
+            125.29199999999999,
+            216.0,
+            485.2799999999999,
+            273.06
+          ],
+          null,
+          null
+        ],
+        [
+          [
+            125.29199999999999,
+            273.06,
+            129.0,
+            290.70000000000005
+          ],
+          [
+            129.0,
+            273.06,
+            481.79999999999995,
+            290.70000000000005
+          ],
+          [
+            481.79999999999995,
+            273.06,
+            485.2799999999999,
+            290.70000000000005
+          ]
+        ],
+        [
+          [
+            125.29199999999999,
+            290.70000000000005,
+            485.2799999999999,
+            330.0
+          ],
+          null,
+          null
+        ],
+        [
+          [
+            125.29199999999999,
+            330.0,
+            485.2799999999999,
+            381.24
+          ],
+          null,
+          null
+        ],
+        [
+          [
+            125.29199999999999,
+            381.24,
+            485.2799999999999,
+            419.28000000000003
+          ],
+          null,
+          null
+        ],
+        [
+          [
+            125.29199999999999,
+            419.28000000000003,
+            485.2799999999999,
+            455.52
+          ],
+          null,
+          null
+        ],
+        [
+          [
+            125.29199999999999,
+            455.52,
+            485.2799999999999,
+            519.36
+          ],
+          null,
+          null
+        ]
+      ],
+      "method": "pdfplumber_line_grid",
+      "numeric_use": "prohibited",
+      "review_status": "unreviewed",
+      "rows": [
+        [
+          "",
+          "SECTION7– BASE METAL AT SHORT ATTACHMENTS1",
+          ""
+        ],
+        [
+          "7.1",
+          null,
+          null
+        ],
+        [
+          "7.2",
+          null,
+          null
+        ],
+        [
+          "",
+          "SECTION8- MISCELLANEOUS",
+          ""
+        ],
+        [
+          "",
+          null,
+          null
+        ],
+        [
+          "",
+          null,
+          null
+        ],
+        [
+          "",
+          null,
+          null
+        ],
+        [
+          "",
+          null,
+          null
+        ],
+        [
+          "",
+          null,
+          null
+        ]
+      ]
+    }
+  ],
+  "headers": null,
+  "identity_reconciliation": {
+    "case_id": "A36-05",
+    "classification": "caption_candidate",
+    "kind": "table",
+    "occurrence_id": "bnbc:2020:p06:table:6.10.14b:at:pdf-0947-line-0002-char-0000",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Caption/formula is a source definition or explicitly repeated source expression.",
+    "review_scope": "source identity/layout only; all values/conditions unreviewed"
+  },
+  "kind": "table",
+  "line": 2,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.10.14b:at:pdf-0947-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.10.14b",
+  "official_reference_id": "bnbc:2020:p06:table:6.10.14b",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 947,
+  "raw_line_sha256": "6b806e4eb9309c88e116045f8b6178eaa33d9ad0685a70e44c6c6693f525f8f3",
+  "raw_page": "raw/part-06/page-0947.json",
+  "raw_page_sha256": "ad569fb2f39e0aace9d2604415060dbbe75a7f5c255debb62324ed66fde36bb3",
+  "raw_text": "Table 6.10.14b: Fatigue Design Parameters (Illustrated Typical Examples)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p0947-l0002-a4c23c4d9dd7.png",
+    "pdf_page": 947,
+    "pixel_bbox": [
+      361,
+      247,
+      1506,
+      1627
+    ],
+    "pixels": [
+      1145,
+      1380
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "0424adbb8c6faa99619c7ca19f7e2754c2b326af8d2e1affa52ec61c73f33150",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    82.4214,
+    501.84,
+    542.0215
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.17.5"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        214.6751,
+        82.4214,
+        249.67517,
+        83.8923
+      ],
+      "text": "evsjv‡`k"
+    },
+    {
+      "bbox": [
+        252.96102,
+        82.4214,
+        281.41336,
+        83.8923
+      ],
+      "text": "†M‡RU,"
+    },
+    {
+      "bbox": [
+        284.64322,
+        82.4214,
+        319.6894,
+        83.8923
+      ],
+      "text": "AwZwi³,"
+    },
+    {
+      "bbox": [
+        323.04502,
+        82.4214,
+        355.57699,
+        83.8923
+      ],
+      "text": "†deªæqvwi"
+    },
+    {
+      "bbox": [
+        358.80484,
+        82.4214,
+        372.12938,
+        83.8923
+      ],
+      "text": "11,"
+    },
+    {
+      "bbox": [
+        375.36942,
+        82.4214,
+        397.26076,
+        83.8923
+      ],
+      "text": "2021"
+    },
+    {
+      "bbox": [
+        461.06307,
+        82.4214,
+        485.91475,
+        83.8923
+      ],
+      "text": "3995"
+    },
+    {
+      "bbox": [
+        129.71982,
+        100.4214,
+        154.05769,
+        110.3814
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        156.60405,
+        100.4214,
+        195.67531,
+        110.3814
+      ],
+      "text": "6.10.14b:"
+    },
+    {
+      "bbox": [
+        198.24512,
+        100.4214,
+        230.02494,
+        110.3814
+      ],
+      "text": "Fatigue"
+    },
+    {
+      "bbox": [
+        232.45123,
+        100.4214,
+        261.26262,
+        110.3814
+      ],
+      "text": "Design"
+    },
+    {
+      "bbox": [
+        263.41562,
+        100.4214,
+        312.76402,
+        110.3814
+      ],
+      "text": "Parameters"
+    },
+    {
+      "bbox": [
+        315.25707,
+        100.4214,
+        363.63096,
+        110.3814
+      ],
+      "text": "(Illustrated"
+    },
+    {
+      "bbox": [
+        366.14388,
+        100.4214,
+        398.43199,
+        110.3814
+      ],
+      "text": "Typical"
+    },
+    {
+      "bbox": [
+        400.9521,
+        100.4214,
+        445.78714,
+        110.3814
+      ],
+      "text": "Examples)"
+    },
+    {
+      "bbox": [
+        173.3999,
+        121.1817,
+        228.29187,
+        131.1417
+      ],
+      "text": "SECTION7–"
+    },
+    {
+      "bbox": [
+        230.88154,
+        121.1817,
+        256.95273,
+        131.1417
+      ],
+      "text": "BASE"
+    },
+    {
+      "bbox": [
+        259.44229,
+        121.1817,
+        296.07388,
+        131.1417
+      ],
+      "text": "METAL"
+    },
+    {
+      "bbox": [
+        298.68351,
+        121.1817,
+        312.51432,
+        131.1417
+      ],
+      "text": "AT"
+    },
+    {
+      "bbox": [
+        315.00399,
+        121.1817,
+        349.95542,
+        131.1417
+      ],
+      "text": "SHORT"
+    },
+    {
+      "bbox": [
+        352.44498,
+        121.1817,
+        435.77779,
+        131.1417
+      ],
+      "text": "ATTACHMENTS1"
+    },
+    {
+      "bbox": [
+        128.9999,
+        202.6616,
+        141.53065,
+        212.6216
+      ],
+      "text": "7.1"
+    },
+    {
+      "bbox": [
+        128.9999,
+        259.6616,
+        141.53065,
+        269.6216
+      ],
+      "text": "7.2"
+    },
+    {
+      "bbox": [
+        232.7999,
+        277.5416,
+        286.03171,
+        287.5016
+      ],
+      "text": "SECTION8-"
+    },
+    {
+      "bbox": [
+        288.60142,
+        277.5416,
+        376.33095,
+        287.5016
+      ],
+      "text": "MISCELLANEOUS"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

@@ -1,0 +1,313 @@
+{
+  "bbox": [
+    413.639,
+    190.48052,
+    449.93407,
+    201.04052
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 10,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.36:at:pdf-0146-line-0010",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.36",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.36",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 146,
+  "raw_line_sha256": "00563fbdaeed75e6a76a34fca7357e80dccd3b629b1ed621fb776b96c0cb671c",
+  "raw_page": "raw/part-06/page-0146.json",
+  "raw_page_sha256": "9a68ec6f9ac89f8eb2913950363f51243802e2c7df4ea4bb81dd063f86162a03",
+  "raw_text": "(6.2.36)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        156.33436,
+        111.38132,
+        486.08664,
+        123.04062
+      ],
+      "line": 2,
+      "text": "TD 5 Lower limit of the period of the constant spectral displacement"
+    },
+    {
+      "bbox": [
+        189.36038,
+        125.44062,
+        428.50159,
+        136.00062
+      ],
+      "line": 3,
+      "text": "branch given in Table 6.2.16 as a function of site class"
+    },
+    {
+      "bbox": [
+        158.48236,
+        135.34686,
+        167.80953,
+        145.90679
+      ],
+      "line": 4,
+      "text": "η"
+    },
+    {
+      "bbox": [
+        170.03766,
+        141.64062,
+        486.10901,
+        152.20062
+      ],
+      "line": 5,
+      "text": "5 Damping correction factor as a function of damping with a"
+    },
+    {
+      "bbox": [
+        273.7152,
+        147.34686,
+        279.43839,
+        157.90686
+      ],
+      "line": 6,
+      "text": "η"
+    },
+    {
+      "bbox": [
+        189.35978,
+        153.64062,
+        486.10888,
+        164.20062
+      ],
+      "line": 7,
+      "text": "reference value of 51 for 5% viscous damping. It is given by the"
+    },
+    {
+      "bbox": [
+        189.35978,
+        165.64062,
+        285.62345,
+        176.20062
+      ],
+      "line": 8,
+      "text": "following expression:"
+    },
+    {
+      "bbox": [
+        197.7032,
+        176.3906,
+        299.01984,
+        186.98228
+      ],
+      "line": 9,
+      "text": " 10/(5)0.55"
+    },
+    {
+      "bbox": [
+        413.639,
+        190.48052,
+        449.93407,
+        201.04052
+      ],
+      "line": 10,
+      "text": "(6.2.36)"
+    },
+    {
+      "bbox": [
+        157.04236,
+        209.86676,
+        164.91503,
+        220.42669
+      ],
+      "line": 11,
+      "text": "ξ"
+    },
+    {
+      "bbox": [
+        125.99856,
+        216.16052,
+        485.86992,
+        226.72052
+      ],
+      "line": 12,
+      "text": "Where, is the viscous damping ratio of the structure, expressed as a percentage"
+    },
+    {
+      "bbox": [
+        267.92236,
+        223.90676,
+        277.24953,
+        234.46669
+      ],
+      "line": 13,
+      "text": "η"
+    },
+    {
+      "bbox": [
+        125.99991,
+        230.20052,
+        405.84329,
+        240.76052
+      ],
+      "line": 14,
+      "text": "of critical damping. The value of cannot be smaller than 0.55."
+    },
+    {
+      "bbox": [
+        125.99873,
+        251.08052,
+        486.17485,
+        261.64052
+      ],
+      "line": 15,
+      "text": "The anticipated (design basis earthquake) peak ground acceleration (PGA) for"
+    },
+    {
+      "bbox": [
+        314.51986,
+        258.12452,
+        318.88878,
+        265.68452
+      ],
+      "line": 16,
+      "text": "(cid:15)"
+    },
+    {
+      "bbox": [
+        125.99873,
+        266.08052,
+        486.0854,
+        276.64052
+      ],
+      "line": 17,
+      "text": "rock or very stiff soil (site class SA) is K. However, for design, the ground"
+    },
+    {
+      "bbox": [
+        314.51986,
+        269.64452,
+        318.88878,
+        277.20452
+      ],
+      "line": 18,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        125.99819,
+        281.08052,
+        486.09361,
+        291.64052
+      ],
+      "line": 19,
+      "text": "motion is modified through the use of respo(cid:24)nse reduction factor R and"
+    },
+    {
+      "bbox": [
+        337.68023,
+        288.12452,
+        356.47051,
+        295.68452
+      ],
+      "line": 20,
+      "text": "(cid:15) µ"
+    },
+    {
+      "bbox": [
+        125.99819,
+        296.08052,
+        486.10424,
+        306.76052
+      ],
+      "line": 21,
+      "text": "importance factor I, resulting in ;,(cid:1)7(cid:2)+l 5 ¸ ¹. Figure 6.2.26 shows the"
+    },
+    {
+      "bbox": [
+        337.68023,
+        299.64452,
+        355.11805,
+        307.20452
+      ],
+      "line": 22,
+      "text": "2 S"
+    },
+    {
+      "bbox": [
+        125.99818,
+        309.98132,
+        486.10514,
+        321.64052
+      ],
+      "line": 23,
+      "text": "normalized acceleration response spectrum Cs for 5% damping, which may be"
+    },
+    {
+      "bbox": [
+        125.99818,
+        326.08052,
+        486.06032,
+        336.64052
+      ],
+      "line": 24,
+      "text": "defined as the 5% damped spectral acceleration (obtained by Eq. 6.2.34)"
+    },
+    {
+      "bbox": [
+        125.99771,
+        341.08052,
+        486.08616,
+        351.64052
+      ],
+      "line": 25,
+      "text": "normalized with respect to ;,(cid:1)7(cid:2)+l . This Figure demonstrates the significant"
+    },
+    {
+      "bbox": [
+        125.99871,
+        356.08052,
+        341.52742,
+        366.64052
+      ],
+      "line": 26,
+      "text": "influence of site class on the response spectrum."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0146-l0010-a361e3fc05fe.png",
+    "pdf_page": 146,
+    "pixel_bbox": [
+      367,
+      499,
+      1506,
+      652
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "27cd57156757cf2702acbd9ff33c8f9a672f1df7ddc037917a210bc598027a11",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    166.48052,
+    501.84,
+    217.04052
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.4.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,42 @@
+# mechanical-services-terms
+
+- [ABSORPTION](../records/c5/c525bc40fd01bc5f40b6fdf053fd99b6ffad48bf3fb624247e57fac66a71f3e0.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:absorption:pdf-0122-line-0007`
+- [ABSORPTION REFRIGERATING SYSTEM](../records/df/df4278c17ef620b4f56785e36518dafec42bb5aa022d5b114342e0259f83a734.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:absorption-refrigerating-system:pdf-0122-line-0010`
+- [ADSORPTION](../records/fd/fd6d506813a4b16f8840a7fe526ce1b01cd4b7f9cf72c91f4224a6365efcd2e4.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:adsorption:pdf-0122-line-0015`
+- [AIR CHANGE](../records/af/afc70a3eeed2896527b6bea8bfc56f1bbb1fa781c64e9b2bf5549402e3437bfb.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:air-change:pdf-0122-line-0019`
+- [AIR TERMINALS](../records/70/7075257affab2d6d5263530d6673f9280a024a83fcc5f1ce027c561c92b8b8ec.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:air-terminals:pdf-0122-line-0021`
+- [AIR, OUTSIDE](../records/9a/9a5acea052a426671040d73cc670e85ed200db7280aed98550d0fdfe15d41a71.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:air-outside:pdf-0122-line-0023`
+- [AIR, RECIRCULATED](../records/15/159207025fcbfd86de9c787300c963222e0f3b4bd06369ec8f6ba92934b944ff.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:air-recirculated:pdf-0122-line-0025`
+- [AIR-CONDITIONING](../records/36/36c4f7f6eb120f867eda5417e44d85d99903c2b46457ad628f89f75b99995397.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:air-conditioning:pdf-0122-line-0029`
+- [AIR-HANDLING UNIT](../records/dd/dd93580e9fd42d782ab97cc75c27d2444acdd028438ed8f15d0765a53cb6e9ee.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:air-handling-unit:pdf-0122-line-0032`
+- [BLOWER](../records/38/389abfe7ed26702799a9608bbee0a9da71be525fe7d530f597cc7f5e8f570ab4.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:blower:pdf-0122-line-0035`
+- [BOILER](../records/6f/6f5048760316ff86b14ebf852c27e252fb53c178cd12cafe68a3702f54b3d9e3.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:boiler:pdf-0122-line-0036`
+- [BRINE](../records/6c/6cc9ca70471a323b8824680cb80a9825553a295324c5015661afdc9c9fc54491.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:brine:pdf-0122-line-0037`
+- [CHIMNEY](../records/b0/b059ae0cf3e03858d406fdc3b66724f9a85ea4f9b8db854ad210a3ca255db0cd.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:chimney:pdf-0123-line-0002`
+- [COIL](../records/14/149f0d3d2d071a3db59d57e485f247379d7df527baaed54d5ac683ec1971f340.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:coil:pdf-0123-line-0004`
+- [CONDENSER (Refrigerant)](../records/f2/f2546463481c996b326c7010b33d57ad2f1d27005108087818b9c2c714ea0c48.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:condenser-refrigerant:pdf-0123-line-0005`
+- [CONDENSING UNIT](../records/f1/f1eadb5573ecbeec6a7dada2f461be09452f45073feb94094efa594867c0dc90.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:condensing-unit:pdf-0123-line-0014`
+- [CONTROL](../records/b9/b9cc1d66424650f91f1d4ee5f9e18731caf2f9b1e005aaf8bcfb3cb7ac650293.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:control:pdf-0123-line-0017`
+- [COOLING TOWER](../records/b7/b7d87ffd5c2ac98ec9ac4c2b5e4b69f3783c25084bf86ea7d5822731a8949a92.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:cooling-tower:pdf-0123-line-0019`
+- [DAMPER](../records/9f/9fb42180ca5aac19bcb46c048875394e2ee998bd9539b7429a1d09fbf77fd758.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:damper:pdf-0123-line-0021`
+- [DEHUMIDIFICATION](../records/f5/f5c31ba395e450a3bf0a386125562730ca44676703f5a6c6fec2e962216a8495.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:dehumidification:pdf-0123-line-0022`
+- [DEW POINT TEMPERATURE](../records/55/55eb082942a60e96e332934566ebe388ce1944f9123b587b80e4650649c1fcc9.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:dew-point-temperature:pdf-0123-line-0024`
+- [DRY BULB TEMPERATURE](../records/88/8805f2c55293a158bd88077c1b917c7cb9ad1bc886050ea490d740f4fcf02949.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:dry-bulb-temperature:pdf-0123-line-0026`
+- [DUCT SYSTEM](../records/fb/fb149dc930790b5077c252106331c01ac5917d50da1248460d8b19233cddf7c7.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:duct-system:pdf-0123-line-0028`
+- [ENERGY EFFICIENCY RATIO](../records/ae/aef065cad8ef947f193c421c831174033a489ae42263bf7a9ffb4fb281704baa.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:energy-efficiency-ratio:pdf-0123-line-0031`
+- [ENTHALPY](../records/74/74c74d6dd6005b14297373da6ec1cfc8161b78d06941be2654707e0a800d2988.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:enthalpy:pdf-0123-line-0034`
+- [EVAPORATIVE AIR COOLING](../records/47/476a7fdcc4892a407ccbdcd67a8d04db0390d632b323b2f51134737b3413395b.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:evaporative-air-cooling:pdf-0123-line-0037`
+- [EVAPORATOR (refrigerant)](../records/b3/b3253f3c0a95c61a1d332aaf965f9c259ccd1b7b508868db9af93daa7451afa8.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:evaporator-refrigerant:pdf-0124-line-0002`
+- [EXFILTRATION](../records/e1/e1dd5c7bdcbeab0b6a105bd2fd19631614723431970f583303b060d1df01f628.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:exfiltration:pdf-0124-line-0005`
+- [FAN](../records/54/5484e58ed66d3d8b0d4911f03b1c937e48dc2a131ab30f1f8516eb31f3a2fee6.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:fan:pdf-0124-line-0006`
+- [FAN, TUBEAXIAL](../records/11/111758b3811dc0a85ea7aed6070a91521aad89961a0e1b3df6d76d279a450eb7.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:fan-tubeaxial:pdf-0124-line-0008`
+- [FILTER](../records/c4/c413802a370a6647d9b531ddeddd9cda18af4b9568238374e908da65ecfe9641.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:filter:pdf-0124-line-0011`
+- [FIRE DAMPER](../records/90/906af210f674af0a92f1064e9550b87aac7bd374acddecb914029fb3bbd0d0bd.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:fire-damper:pdf-0124-line-0012`
+- [FIRE SEPARATION](../records/c2/c2a383335b33f4568e1526dddcdbf116916080b3e4119177d9c5ff2e6b4c3172.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:fire-separation:pdf-0124-line-0016`
+- [GLOBAL WARMING POTENTIAL (GWP)](../records/25/25f485cdfa055f07770b243dc46793e6403206a241cab86c8478c0808a9712eb.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:global-warming-potential-gwp:pdf-0124-line-0019`
+- [HUMIDITY](../records/fc/fcd66c534a9858f621aec82cb3a05797edf3953a358e12efe2be81d07825bce5.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:humidity:pdf-0125-line-0002`
+- [HUMIDITY, RELATIVE](../records/8f/8f7f6fda6c662f0b9d7ecb16032a2c9dfcfd832da220ce7993179ced81792160.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:humidity-relative:pdf-0125-line-0003`
+- [HYDRONIC](../records/86/86234f17118c506c37527a2afd5ebbc7513f0e05be3f8cedce7611efc784ab6e.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:hydronic:pdf-0125-line-0006`
+- [INDOOR AIR QUALITY (IAQ)](../records/6a/6ad7e6e5bbe3515bff298356991f8d3d06671413bed156a312eb0b1e203ffb91.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:indoor-air-quality-iaq:pdf-0125-line-0009`
+- [INFILTRATION](../records/f5/f537e021aabfa862e048e1dd1be96e23bb862897f1a99cd33849be30e34aa3f5.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:infiltration:pdf-0125-line-0017`
+- [INSULATION, THERMAL](../records/59/59bd72408526e56d01cec958002cd63f5f6962a4fbca7b42f9e8d5ff9faab242.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:insulation-thermal:pdf-0125-line-0018`

@@ -1,0 +1,67 @@
+{
+  "label": "Table 6.2.13",
+  "pdf_page": 142,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/03/p0142.webp",
+  "continuation_page": 143,
+  "columns": [
+    "site class",
+    "profile description",
+    "average Vs m/s",
+    "average field SPT N blows/30cm",
+    "average undrained strength kPa"
+  ],
+  "rows": [
+    [
+      "SA",
+      "rock or rock-like formation, at most 5 m of weaker surface material",
+      ">800",
+      null,
+      null
+    ],
+    [
+      "SB",
+      "very dense sand or gravel or very stiff clay, at least several tens of metres with gradually increasing properties",
+      "360–800",
+      ">50",
+      ">250"
+    ],
+    [
+      "SC",
+      "deep dense or medium-dense sand or gravel or stiff clay, several tens to many hundreds of metres",
+      "180–360",
+      "15–50",
+      "70–250"
+    ],
+    [
+      "SD",
+      "loose to medium cohesionless soil with or without soft cohesive layers, or predominantly soft to firm cohesive soil",
+      "<180",
+      "<15",
+      "<70"
+    ],
+    [
+      "SE",
+      "about 5 to 20 m of SC or SD surface alluvium over stiffer material with Vs >800 m/s",
+      null,
+      null,
+      null
+    ],
+    [
+      "S1",
+      "at least 10 m of soft clay or silt, PI >40 and high water content",
+      "<100 (indicative)",
+      null,
+      "10–20"
+    ],
+    [
+      "S2",
+      "liquefiable or sensitive soils, or other profiles outside SA through SE and S1",
+      null,
+      null,
+      null
+    ]
+  ],
+  "notes": "The printed numerical headings refer to the upper 30 m. Nearby text prefers average Vs when available and otherwise allows field uncorrected N. Keep shared printed endpoints visible and consult the classification provisions for atypical profiles.",
+  "verification": "Read the merged headings, seven site classes and their conditions across both rendered pages. Dashes are represented by null."
+}

@@ -1,0 +1,1 @@
+- [Design Assumptions](../../../records/fd/fdb870af473318fee5e0f533bc437e035d048363474ac9de62ee7bf1ccdaa6ed.json) · PDF 1246

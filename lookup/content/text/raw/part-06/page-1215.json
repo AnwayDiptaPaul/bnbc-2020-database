@@ -1,0 +1,1268 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4263\nDeep Beam: See Sections 6.3.7.1 and 6.4.6.1.\nClarification for Deep Beam: See Figures 6.I.2(a), 6.I.2(b), and 6.I.3, and Sections 6.3.7\nand 6.4.6.\nNodal Zone: The volume of concrete around a node assumed to transfer strut-and-tie\nforces through the node.\nClarification for Nodal Zone: Hydrostatic nodal zones as shown in Figure 6.I.4 were\nused traditionally. These were largely superseded by what are called extended nodal\nzones, shown in Figure 6.I.5.\nA hydrostatic nodal zone has equal stresses on the loaded faces which are perpendicular\nto the axes of the struts and ties acting on the node. A C-C-C nodal zone is shown in\nFigure 6.I.4(a). If the stresses on the face of the nodal zone are the same in all three struts,\nthe ratios of the lengths of the sides of the nodal zone, wn1: wn2: wn3 are in the same\nproportions as the three forces C : C : C . The faces of a hydrostatic nodal zone are\n1 2 3\nperpendicular to the axes of the struts and ties acting on the nodal zone.\nAs the in-plane stresses are the same in all directions, these nodal zones are called\nhydrostatic nodal zones. This terminology, strictly speaking, is incorrect because the in-\nplane stresses are not equal to the out-of-plane stresses.\nA C-C-T nodal zone can be represented as a hydrostatic nodal zone if the tie is assumed\nto extend through the node to be anchored by a plate on the far side of the node, as shown\nin Figure 6.I.4(b), provided that the size of the plate results in bearing stresses that are\nequal to the stresses in the struts. The bearing plate on the left side of Figure 6.I.4(b) is\nused to represent an actual tie anchorage. The tie force can be anchored by a plate, or\nthrough development of straight or hooked bars, as shown in Figure 6.I.4(c).\nPortion of a member bounded by the intersection of the effective strut width, w , and the\nS\neffective tie width, w (see Sec I.4.2) is an extended nodal zone. The shaded areas in\nt\nFigures 6.I.5(a) and (b) are extended nodal zones.\nThe reaction R equilibrates the vertical components of the forces C and C in the nodal\n1 2\nzone shown in Figure 6.I.6(a). Frequently, calculations are easier if the reaction R is\ndivided into R , which equilibrates the vertical component of C and R , which\n1 1 2\nequilibrates the vertical component of the force C , as shown in Figure 6.I.6(b).\n2\nBNBC 2020 Part VI Appendix",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.8974,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.8974,
+            83.8923
+          ],
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20214263"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4263"
+    },
+    {
+      "bbox": [
+        125.9999,
+        101.7414,
+        310.18384,
+        111.7017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            101.7414,
+            174.72196,
+            111.7014
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "DeepBeam"
+        },
+        {
+          "bbox": [
+            174.48161,
+            101.7414,
+            310.18384,
+            111.7017
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":SeeSections6.3.7.1and6.4.6.1."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 8,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Deep Beam: See Sections 6.3.7.1 and 6.4.6.1."
+    },
+    {
+      "bbox": [
+        125.9999,
+        123.7017,
+        486.07482,
+        133.6617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            123.7017,
+            247.33798,
+            133.6617
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ClarificationforDeepBeam"
+        },
+        {
+          "bbox": [
+            247.20318,
+            123.7017,
+            486.07482,
+            133.6617
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":SeeFigures6.I.2(a),6.I.2(b),and6.I.3,andSections6.3.7"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 54,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 24,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Clarification for Deep Beam: See Figures 6.I.2(a), 6.I.2(b), and 6.I.3, and Sections 6.3.7"
+    },
+    {
+      "bbox": [
+        125.9999,
+        139.7817,
+        165.56613,
+        149.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            139.7817,
+            165.56613,
+            149.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "and6.4.6."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "and 6.4.6."
+    },
+    {
+      "bbox": [
+        125.9999,
+        161.7417,
+        486.01269,
+        171.7017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            161.7417,
+            177.21857,
+            171.7017
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "NodalZone"
+        },
+        {
+          "bbox": [
+            177.24136,
+            161.7417,
+            486.01269,
+            171.7017
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":Thevolumeofconcretearoundanodeassumedtotransferstrut-and-tie"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 9,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "Nodal Zone: The volume of concrete around a node assumed to transfer strut-and-tie"
+    },
+    {
+      "bbox": [
+        125.9999,
+        177.7017,
+        223.17474,
+        187.6617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            177.7017,
+            223.17474,
+            187.6617
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "forcesthroughthenode."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "forces through the node."
+    },
+    {
+      "bbox": [
+        125.9999,
+        199.7817,
+        485.88178,
+        209.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            199.7817,
+            251.75475,
+            209.7417
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ClarificationforNodalZone"
+        },
+        {
+          "bbox": [
+            251.76349,
+            199.7817,
+            485.88178,
+            209.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":HydrostaticnodalzonesasshowninFigure6.I.4were"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 46,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 25,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "Clarification for Nodal Zone: Hydrostatic nodal zones as shown in Figure 6.I.4 were"
+    },
+    {
+      "bbox": [
+        125.9999,
+        215.7417,
+        486.16924,
+        225.7017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            215.7417,
+            486.16924,
+            225.7017
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "usedtraditionally.Thesewerelargelysupersededbywhatarecalledextendednodal"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "used traditionally. These were largely superseded by what are called extended nodal"
+    },
+    {
+      "bbox": [
+        125.9999,
+        231.7017,
+        242.12826,
+        241.6617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            231.7017,
+            242.12826,
+            241.6617
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "zones,showninFigure6.I.5."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "zones, shown in Figure 6.I.5."
+    },
+    {
+      "bbox": [
+        125.9999,
+        253.7817,
+        485.87301,
+        263.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            253.7817,
+            485.87301,
+            263.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Ahydrostaticnodalzonehasequalstressesontheloadedfaceswhichareperpendicular"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "A hydrostatic nodal zone has equal stresses on the loaded faces which are perpendicular"
+    },
+    {
+      "bbox": [
+        125.9999,
+        269.7417,
+        486.09272,
+        279.7017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            269.7417,
+            486.09272,
+            279.7017
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "totheaxesofthestrutsandtiesactingonthenode.AC-C-Cnodalzoneisshownin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "to the axes of the struts and ties acting on the node. A C-C-C nodal zone is shown in"
+    },
+    {
+      "bbox": [
+        125.9999,
+        285.7017,
+        485.89515,
+        295.6617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            285.7017,
+            485.89515,
+            295.6617
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Figure6.I.4(a).Ifthestressesonthefaceofthenodalzonearethesameinallthreestruts,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "Figure 6.I.4(a). If the stresses on the face of the nodal zone are the same in all three struts,"
+    },
+    {
+      "bbox": [
+        125.9999,
+        301.7817,
+        485.90349,
+        311.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            301.7817,
+            485.90349,
+            311.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "theratiosofthelengthsofthesidesofthenodalzone,wn1:wn2:wn3areinthesame"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "the ratios of the lengths of the sides of the nodal zone, wn1: wn2: wn3 are in the same"
+    },
+    {
+      "bbox": [
+        125.99491,
+        317.7417,
+        486.11207,
+        327.7017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99491,
+            317.7417,
+            486.11207,
+            327.7017
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "proportionsasthethreeforcesC:C:C.Thefacesofahydrostaticnodalzoneare"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "proportions as the three forces C : C : C . The faces of a hydrostatic nodal zone are"
+    },
+    {
+      "bbox": [
+        265.19992,
+        321.4335,
+        302.39311,
+        327.9135
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            265.19992,
+            321.4335,
+            302.39311,
+            327.9135
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "123"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "1 2 3"
+    },
+    {
+      "bbox": [
+        125.98892,
+        333.7016,
+        411.97466,
+        343.6617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98892,
+            333.7016,
+            411.97466,
+            343.6617
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "perpendiculartotheaxesofthestrutsandtiesactingonthenodalzone."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "perpendicular to the axes of the struts and ties acting on the nodal zone."
+    },
+    {
+      "bbox": [
+        125.99471,
+        355.7816,
+        485.86209,
+        365.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99471,
+            355.7816,
+            485.86209,
+            365.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Asthein-planestressesarethesameinalldirections,thesenodalzonesarecalled"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "As the in-plane stresses are the same in all directions, these nodal zones are called"
+    },
+    {
+      "bbox": [
+        125.99471,
+        371.7416,
+        485.99792,
+        381.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99471,
+            371.7416,
+            485.99792,
+            381.7016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "hydrostaticnodalzones.Thisterminology,strictlyspeaking,isincorrectbecausethein-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 79,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "hydrostatic nodal zones. This terminology, strictly speaking, is incorrect because the in-"
+    },
+    {
+      "bbox": [
+        125.98972,
+        387.7016,
+        347.27497,
+        397.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98972,
+            387.7016,
+            347.27497,
+            397.6616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "planestressesarenotequaltotheout-of-planestresses."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 50,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "plane stresses are not equal to the out-of-plane stresses."
+    },
+    {
+      "bbox": [
+        125.99471,
+        410.7416,
+        485.96456,
+        420.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99471,
+            410.7416,
+            485.96456,
+            420.7016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "AC-C-Tnodalzonecanberepresentedasahydrostaticnodalzoneifthetieisassumed"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "A C-C-T nodal zone can be represented as a hydrostatic nodal zone if the tie is assumed"
+    },
+    {
+      "bbox": [
+        125.99471,
+        427.6616,
+        485.95718,
+        437.6216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99471,
+            427.6616,
+            485.95718,
+            437.6216
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "toextendthroughthenodetobeanchoredbyaplateonthefarsideofthenode,asshown"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "to extend through the node to be anchored by a plate on the far side of the node, as shown"
+    },
+    {
+      "bbox": [
+        125.99471,
+        444.7016,
+        485.90153,
+        454.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99471,
+            444.7016,
+            485.90153,
+            454.6616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "inFigure6.I.4(b),providedthatthesizeoftheplateresultsinbearingstressesthatare"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "in Figure 6.I.4(b), provided that the size of the plate results in bearing stresses that are"
+    },
+    {
+      "bbox": [
+        125.99471,
+        461.7416,
+        486.08246,
+        471.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99471,
+            461.7416,
+            486.08246,
+            471.7016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "equaltothestressesinthestruts.ThebearingplateontheleftsideofFigure6.I.4(b)is"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "equal to the stresses in the struts. The bearing plate on the left side of Figure 6.I.4(b) is"
+    },
+    {
+      "bbox": [
+        125.99471,
+        478.6616,
+        485.86494,
+        488.6216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99471,
+            478.6616,
+            485.86494,
+            488.6216
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "usedtorepresentanactualtieanchorage.Thetieforcecanbeanchoredbyaplate,or"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "used to represent an actual tie anchorage. The tie force can be anchored by a plate, or"
+    },
+    {
+      "bbox": [
+        125.99471,
+        495.7016,
+        431.87093,
+        505.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99471,
+            495.7016,
+            431.87093,
+            505.6616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "throughdevelopmentofstraightorhookedbars,asshowninFigure6.I.4(c)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "through development of straight or hooked bars, as shown in Figure 6.I.4(c)."
+    },
+    {
+      "bbox": [
+        125.99471,
+        518.7416,
+        485.85485,
+        528.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99471,
+            518.7416,
+            485.85485,
+            528.7016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Portionofamemberboundedbytheintersectionoftheeffectivestrutwidth,w,andthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "Portion of a member bounded by the intersection of the effective strut width, w , and the"
+    },
+    {
+      "bbox": [
+        447.35995,
+        522.4334,
+        450.95599,
+        528.9134
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            447.35995,
+            522.4334,
+            450.95599,
+            528.9134
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "S"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "S"
+    },
+    {
+      "bbox": [
+        125.99072,
+        535.6615,
+        485.95179,
+        545.6216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99072,
+            535.6615,
+            485.95179,
+            545.6216
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "effectivetiewidth,w(seeSecI.4.2)isanextendednodalzone.Theshadedareasin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "effective tie width, w (see Sec I.4.2) is an extended nodal zone. The shaded areas in"
+    },
+    {
+      "bbox": [
+        215.51999,
+        539.3533,
+        217.318,
+        545.8333
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            215.51999,
+            539.3533,
+            217.318,
+            545.8333
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "t"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "t"
+    },
+    {
+      "bbox": [
+        125.99641,
+        552.7015,
+        324.82009,
+        562.6615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99641,
+            552.7015,
+            324.82009,
+            562.6615
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Figures6.I.5(a)and(b)areextendednodalzones."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 43,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "Figures 6.I.5(a) and (b) are extended nodal zones."
+    },
+    {
+      "bbox": [
+        125.99674,
+        575.7415,
+        485.88388,
+        585.7015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99674,
+            575.7415,
+            485.88388,
+            585.7015
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "ThereactionRequilibratestheverticalcomponentsoftheforcesCandCinthenodal"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "The reaction R equilibrates the vertical components of the forces C and C in the nodal"
+    },
+    {
+      "bbox": [
+        400.43931,
+        579.4333,
+        434.2729,
+        585.9133
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            400.43931,
+            579.4333,
+            434.2729,
+            585.9133
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "12"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "1 2"
+    },
+    {
+      "bbox": [
+        125.99076,
+        592.6615,
+        485.94241,
+        602.6215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99076,
+            592.6615,
+            485.94241,
+            602.6215
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "zoneshowninFigure6.I.6(a).Frequently,calculationsareeasierifthereactionRis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "zone shown in Figure 6.I.6(a). Frequently, calculations are easier if the reaction R is"
+    },
+    {
+      "bbox": [
+        125.99166,
+        609.7015,
+        486.05458,
+        619.6615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99166,
+            609.7015,
+            486.05458,
+            619.6615
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "dividedintoR,whichequilibratestheverticalcomponentofCandR,which"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "divided into R , which equilibrates the vertical component of C and R , which"
+    },
+    {
+      "bbox": [
+        190.55975,
+        613.3933,
+        452.75363,
+        619.8733
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            190.55975,
+            613.3933,
+            452.75363,
+            619.8733
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "112"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "1 1 2"
+    },
+    {
+      "bbox": [
+        125.99066,
+        626.7415,
+        443.61544,
+        636.7015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99066,
+            626.7415,
+            443.61544,
+            636.7015
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "equilibratestheverticalcomponentoftheforceC,asshowninFigure6.I.6(b)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "equilibrates the vertical component of the force C , as shown in Figure 6.I.6(b)."
+    },
+    {
+      "bbox": [
+        324.48,
+        630.4333,
+        327.71384,
+        636.9133
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            324.48,
+            630.4333,
+            327.71384,
+            636.9133
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.00301,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.00301,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIAppendix"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 38,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Appendix"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 1215,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4263  Deep Beam: See Sections 6.3.7.1 and 6.4.6.1. Clarification for Deep Beam: See Figures 6.I.2(a), 6.I.2(b), and 6.I.3, and Sections 6.3.7 and 6.4.6. Nodal Zone: The volume of concrete around a node assumed to transfer strut-and-tie forces through the node. Clarification for Nodal Zone: Hydrostatic nodal zones as shown in Figure 6.I.4 were used traditionally. These were largely superseded by what are called extended nodal zones, shown in Figure 6.I.5. A hydrostatic nodal zone has equal stresses on the loaded faces which are perpendicular to the axes of the struts and ties acting on the node. A C-C-C nodal zone is shown in Figure 6.I.4(a). If the stresses on the face of the nodal zone are the same in all three struts, the ratios of the lengths of the sides of the nodal zone, wn1: wn2: wn3 are in the same proportions as the three forces C1: C2: C3. The faces of a hydrostatic nodal zone are perpendicular to the axes of the struts and ties acting on the nodal zone. As the in-plane stresses are the same in all directions, these nodal zones are called hydrostatic nodal zones. This terminology, strictly speaking, is incorrect because the in-plane stresses are not equal to the out-of-plane stresses. A C-C-T nodal zone can be represented as a hydrostatic nodal zone if the tie is assumed to extend through the node to be anchored by a plate on the far side of the node, as shown in Figure 6.I.4(b), provided that the size of the plate results in bearing stresses that are equal to the stresses in the struts. The bearing plate on the left side of Figure 6.I.4(b) is used to represent an actual tie anchorage. The tie force can be anchored by a plate, or through development of straight or hooked bars, as shown in Figure 6.I.4(c). Portion of a member bounded by the intersection of the effective strut width, wS, and the effective tie width, wt (see Sec I.4.2) is an extended nodal zone. The shaded areas in Figures 6.I.5(a) and (b) are extended nodal zones. The reaction R equilibrates the vertical components of the forces C1 and C2 in the nodal zone shown in Figure 6.I.6(a). Frequently, calculations are easier if the reaction R is divided into R1, which equilibrates the vertical component of C1 and R2, which equilibrates the vertical component of the force C2, as shown in Figure 6.I.6(b). BNBC 2020Part VIAppendix",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4263\nDeep Beam: See Sections 6.3.7.1 and 6.4.6.1.\nClarification for Deep Beam: See Figures 6.I.2(a), 6.I.2(b), and 6.I.3, and Sections 6.3.7\nand 6.4.6.\nNodal Zone: The volume of concrete around a node assumed to transfer strut-and-tie\nforces through the node.\nClarification for Nodal Zone: Hydrostatic nodal zones as shown in Figure 6.I.4 were\nused traditionally. These were largely superseded by what are called extended nodal\nzones, shown in Figure 6.I.5.\nA hydrostatic nodal zone has equal stresses on the loaded faces which are perpendicular\nto the axes of the struts and ties acting on the node. A C-C-C nodal zone is shown in\nFigure 6.I.4(a). If the stresses on the face of the nodal zone are the same in all three struts,\nthe ratios of the lengths of the sides of the nodal zone, wn1: wn2: wn3 are in the same\nproportions as the three forces C : C : C . The faces of a hydrostatic nodal zone are\n1 2 3\nperpendicular to the axes of the struts and ties acting on the nodal zone.\nAs the in-plane stresses are the same in all directions, these nodal zones are called\nhydrostatic nodal zones. This terminology, strictly speaking, is incorrect because the in-\nplane stresses are not equal to the out-of-plane stresses.\nA C-C-T nodal zone can be represented as a hydrostatic nodal zone if the tie is assumed\nto extend through the node to be anchored by a plate on the far side of the node, as shown\nin Figure 6.I.4(b), provided that the size of the plate results in bearing stresses that are\nequal to the stresses in the struts. The bearing plate on the left side of Figure 6.I.4(b) is\nused to represent an actual tie anchorage. The tie force can be anchored by a plate, or\nthrough development of straight or hooked bars, as shown in Figure 6.I.4(c).\nPortion of a member bounded by the intersection of the effective strut width, w , and the\nS\neffective tie width, w (see Sec I.4.2) is an extended nodal zone. The shaded areas in\nt\nFigures 6.I.5(a) and (b) are extended nodal zones.\nThe reaction R equilibrates the vertical components of the forces C and C in the nodal\n1 2\nzone shown in Figure 6.I.6(a). Frequently, calculations are easier if the reaction R is\ndivided into R , which equilibrates the vertical component of C and R , which\n1 1 2\nequilibrates the vertical component of the force C , as shown in Figure 6.I.6(b).\n2\nBNBC 2020 Part VI Appendix",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

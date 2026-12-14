@@ -1,0 +1,42 @@
+# loads
+
+- [Controlled drainage](../records/9a/9aacb013ab6749f636e3cc1a8f0b247116275b83ebda44d1ab681c3110fa0123.json) · `bnbc:2020:p06:chapter:2:clause:2.6.2.2`
+- [Dead Loads](../records/11/11d67f2800abb906fdfde5c8998893dd700fa5db3edc7d71200c8035d8792478.json) · `bnbc:2020:p06:chapter:2:clause:2.2`
+- [Definition](../records/21/21ca71691349e4df8d9e7b6bc5e439d540847ff4d982914933470add655ddc81.json) · `bnbc:2020:p06:chapter:2:clause:2.2.2`
+- [Definition](../records/12/127f657fe55b4b9860b528bcbc2800f6792602cc24ff965e06cf5a80de864873.json) · `bnbc:2020:p06:chapter:2:clause:2.3.2`
+- [Deflection and storey drift](../records/5a/5a33d8a541c2867afe7cc588d8e7c719883d21c645abd33245ce882b90b57e8a.json) · `bnbc:2020:p06:chapter:2:clause:2.5.7.7`
+- [Design axial load of compression members shall not be taken greater than the](../records/a3/a328de644ca23fc2f02833a7487de3c7f77d3809f4283f6545ad22830d108d10.json) · `bnbc:2020:p06:appendix:J:clause:J.3.3.4`
+- [Design base shear](../records/9a/9a063c6d7e6790a123ec87391bbe513811c74095021905cfcc3bcbaa5e711bb8.json) · `bnbc:2020:p06:chapter:2:clause:2.5.7.1`
+- [Design For Gravity Loads](../records/a0/a007686104ebb35825bc776859b552db233ce8752630e2eaa08e5a756092562f.json) · `bnbc:2020:p06:chapter:1:clause:1.4`
+- [Design For Lateral Loads](../records/45/45a72245505dc8c69ac99dfaffa58aec19edc8403bf2b1dc678bf520b250cfed.json) · `bnbc:2020:p06:chapter:1:clause:1.5`
+- [Design For Miscellaneous Loads](../records/3c/3c294616851723ee0cd0f6fb03c6f7c43a4efbd3e32df4738fb0a97e67f5f1f2.json) · `bnbc:2020:p06:chapter:1:clause:1.6`
+- [Design for torsional effects: The torsional design moment at a given](../records/a9/a93f931a274760c2756265145677a3f7c88855368a209d188b0174848d79765a.json) · `bnbc:2020:p06:chapter:2:clause:2.5.7.6.3`
+- [Design of cross section subject to flexural or combined flexure and axial loads](../records/95/95d300b62d9c6b3236215825943e608b83b227f42d8e3e75b44ac8636e30af47.json) · `bnbc:2020:p06:appendix:J:clause:J.2.4.1`
+- [Design of cross-section subject to flexure, or to axial loads, or to combined](../records/b0/b03ea568ffd25e13424ed8693770af077b9274d701843a531a21308f046d91ac.json) · `bnbc:2020:p06:appendix:J:clause:J.3.3.1`
+- [Design pressure on relief vents](../records/00/00fcd01e197c47508be0588ca9c3e713530adc34aed6b7059f2ce82e0edcb51c.json) · `bnbc:2020:p06:chapter:2:clause:2.6.6.3`
+- [Design procedure](../records/c1/c167858211e7071cdb1cfcccd6443cda6ade24bf02e4d5ceb807765364c11143.json) · `bnbc:2020:p06:chapter:2:clause:2.4.2.4`
+- [Design procedure](../records/7b/7bba46a6674159e1a39bfc92e2ec77cf80c23c7444e901f3513efdf2adba1f35.json) · `bnbc:2020:p06:chapter:2:clause:2.4.3.4`
+- [Design Requirements for Shear Loading](../records/fa/fa25f0679d33da959aa01a6a5a3ec166fb446fc4677790a8c761be60dc432b0a.json) · `bnbc:2020:p06:appendix:K:clause:K.6`
+- [Design Requirements for Tensile Loading](../records/ca/ca5f2bf8d66bf8284bcce67978a8ff73480a6187b55dfee9e8b6b874cab6c73d.json) · `bnbc:2020:p06:appendix:K:clause:K.5`
+- [Design response spectrum](../records/0f/0f896258e754351fa287253bc7d1a363f702bb749095448bfbd68767e07d4378.json) · `bnbc:2020:p06:chapter:2:clause:2.5.4.3`
+- [Design review](../records/e9/e9bb7972fdd65038ac55baca920100f9f645710cb929ab37cb68d2b4d110df93.json) · `bnbc:2020:p06:chapter:2:clause:2.5.16.5`
+- [Design review (NSA)](../records/cc/cc8dfb9127cf705fd4981f25bf4a2afb88120775b7403929859053254038f787.json) · `bnbc:2020:p06:chapter:2:clause:2.5.12.5`
+- [Design review (NTHA)](../records/eb/eb67231674c6ca7d2447680cdc300f9c31326de6f597160054f468fee4d87a70.json) · `bnbc:2020:p06:chapter:2:clause:2.5.11.5`
+- [Diaphragm deflection](../records/b9/b97b30daddf2261718493250fa8a51bd53d880014fce32cfca96348cd5acf80b.json) · `bnbc:2020:p06:chapter:2:clause:2.5.14.2`
+- [Displacement of isolation system: The isolation system shall be](../records/10/1025fc560285c4fa942daf4e923c1e956abd8aa9671730e19c51bec329aed906.json) · `bnbc:2020:p06:chapter:2:clause:2.5.16.2.1`
+- [Distribution of Loading](../records/18/18fc8efee2239410961a08a850e8cef72c690dbf28e3ea2265b5584e26a62a61.json) · `bnbc:2020:p06:appendix:M:clause:M.2.2`
+- [Drift and Deformation](../records/80/80060e079cc7b5324036e939218760527505ce5b5213aa9445e37c1076b89fe7.json) · `bnbc:2020:p06:chapter:2:clause:2.5.14`
+- [Dwellings (one- and two-family)](../records/76/766af18a1be1b432d9049c995f1136b921ba288bd7200686af7288c60add58e2.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:group:r057`
+- [Dynamic analysis](../records/18/1884ad7804a50c593e3130850ada9e2fe826ac3c08b0793f0db233b5c883a83a.json) · `bnbc:2020:p06:chapter:2:clause:2.5.16.3`
+- [Dynamic Analysis Methods](../records/32/322b4b801597773fd63052d48da62bb3180bb6c1535579a0252f2958717e600f.json) · `bnbc:2020:p06:chapter:2:clause:2.5.8`
+- [Effective period and target displacement (NSA)](../records/31/319fc465dd2443bf3444d47bda679204257dd9326bfc8757d2c0973a965bc737.json) · `bnbc:2020:p06:chapter:2:clause:2.5.12.3`
+- [Effects](../records/47/47327efcfd59d7f25e0628d5e95165335fb14e8eb77df52dd11db973e934dbbb.json) · `bnbc:2020:p06:chapter:2:clause:2.4.7`
+- [Enclosure Classifications](../records/93/93a03518889e80ad0a36a237bacd094bef1845696d2f58ff6eb38e0b30610e9b.json) · `bnbc:2020:p06:chapter:2:clause:2.4.9`
+- [Equivalent static analysis](../records/2e/2eedf0aedf76a0503dee7867c659e710bd55ccd47105bd33c33cfbdcce345fe8.json) · `bnbc:2020:p06:chapter:2:clause:2.5.16.2`
+- [Equivalent Static Analysis](../records/bc/bc78033340c7c6ad30ba154e66d671a6c9283d936d10b5534e3d7ce7027ab23f.json) · `bnbc:2020:p06:chapter:2:clause:2.5.7`
+- [Erection and Construction Loads](../records/be/be7c79654df055fd9141f8f323832bc229dbb695e5d3a679afa549991dd1fe6a.json) · `bnbc:2020:p06:chapter:2:clause:2.6.9`
+- [Explosion effects in closed rooms](../records/4a/4a45b9752e08a11a9ed6c8d121c325dfccd342f11c7f7dd5e2079cde0934cf9f.json) · `bnbc:2020:p06:chapter:2:clause:2.6.6.1`
+- [Exposure](../records/c0/c0aa2a67e085bebc7e3afb1c290e486d07f7803ee7fd35dc29e0d4bfce24ac84.json) · `bnbc:2020:p06:chapter:2:clause:2.4.6`
+- [Exposure categories](../records/05/056490209204786df6648f71408e44b6923d6db7c1dab9f7b8cdfa9f432cda7a.json) · `bnbc:2020:p06:chapter:2:clause:2.4.6.3`
+- [Exposure category for components and cladding](../records/d6/d60eaaff0417dbb2d859e18a7386653cff0cd96ff8ab13a62e6da04e015508b1.json) · `bnbc:2020:p06:chapter:2:clause:2.4.6.5`
+- [Exposure category for main wind-force resisting system](../records/dd/ddfd21f78e03bba8c645bac80cd7febc4e01cbdc59aded024a2f82979867bdbe.json) · `bnbc:2020:p06:chapter:2:clause:2.4.6.4`

@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    179.64163,
+    634.5751,
+    432.15831,
+    643.5751
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 31,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.43:at:pdf-0221-line-0031-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.43",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.43",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 221,
+  "raw_line_sha256": "0a68937e3ee29e696852ae6c3710a335e459dbada433ceaf086f12dd7d7125e5",
+  "raw_page": "raw/part-03/page-0221.json",
+  "raw_page_sha256": "b42f7af71bfd7c10cc1f2ec0cc75571ff02352ea50fcda6aafb5e82854b5e854",
+  "raw_text": "Figure 3.D.43 Directional indicators on ground of accessible route",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0221-l0031-92e685231704.png",
+    "pdf_page": 221,
+    "pixel_bbox": [
+      431,
+      1532,
+      1297,
+      1931
+    ],
+    "pixels": [
+      866,
+      399
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "da0060aa144a26cf7887e95c0d5a3b0121fcc4bf4ec040f536627eb824a8536f",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    143.88,
+    510.84,
+    432.15831,
+    643.5751
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.29.2"
+  ],
+  "text_offset": 0
+}

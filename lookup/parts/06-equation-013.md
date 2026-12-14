@@ -1,0 +1,36 @@
+- [6.10.75 · Effective radius rt for a steel I-shape with a rectangular compression flange](../records/2d/2d9b94bb9fb4620a3f0738c32b70c65c8aeecc37c2b3a97ab07424bd386bb332.json) · PDF 811
+- [6.10.76 · Web-to-compression-flange area ratio for the rectangular flange rt expression](../records/91/9196b8fbb35f9737472643bfdf0377ba4e28bd1bfc5ed716d8994d31b81bce70.json) · PDF 811
+- [6.10.77 · Noncompact compression flange local buckling strength for other steel I-shapes](../records/e1/e1a421620151665f4959cc32b0079340d4d4c8c3976bbca1ae496320fde4a668.json) · PDF 811
+- [6.10.78 · Slender compression flange local buckling strength for other steel I-shapes](../records/7c/7c77bcdcf9bc14c34c1ed0819f81732a9740ef107d6fd452c0e99cfd8929f5fd.json) · PDF 811
+- [6.10.79 · Tension flange yielding strength for other steel I-shapes](../records/cf/cfb29156ec644097d0427710f2b2c7edb09fdd3d33ebcd68c01646763c57c2bd.json) · PDF 812
+- [6.10.80a · Tension-side web plastification factor for compact steel webs](../records/26/262d117dca69eec48c05849e61adf33f9f90bdec46643d14b7745b5280edd39c.json) · PDF 812
+- [6.10.80b · Tension-side web plastification factor above the compact steel web limit](../records/0f/0fb13b89dcf63187d16d738771b6b841887e4e14cc7f58475ba09fff79ae7d1b.json) · PDF 812
+- [6.10.81 · Compression flange yielding of steel I-shapes with slender webs](../records/50/502fefe96a21bb6791280653716d0d323d81d1ec1d0898e51b739cec5d603852.json) · PDF 813
+- [6.10.82 · Lateral-torsional buckling strength of steel I-shapes with slender webs](../records/35/35671f2023537c5deded3e56c35288d7a7de876f4470e304f1c248859cb57857.json) · PDF 813
+- [6.10.83 · Inelastic lateral-torsional buckling stress for steel I-shapes with slender webs](../records/6a/6a708581771972767b3310da5c8c2ec0c6f7d7622f25e7c7ecd8d08ffe1dc12f.json) · PDF 813
+- [6.10.84 · Elastic lateral-torsional buckling stress for steel I-shapes with slender webs](../records/2f/2f3008c82741db2570c4475ab57a34962217358b1cf5fa452b9841f6f8f0e166.json) · PDF 813
+- [6.10.85 · Inelastic lateral-torsional buckling limit length for steel I-shapes with slende](../records/2f/2f76eb825a5a6f6ddf962d669eb19b0b464dc74a45cd3ffac1d5d4b749d0a109.json) · PDF 813
+- [6.10.86 · Bending strength reduction factor for major-axis steel I-shapes with slender web](../records/d6/d62efd85c5298a2fa0b28ef2502c4a15090d9e5609e94596dcb18d790973373b.json) · PDF 813
+- [6.10.87 · Compression flange local buckling strength of steel I-shapes with slender webs](../records/12/12159717105248b4c6bc3487db50a2ddd991a67976deb11c540dbac70e7d5b18.json) · PDF 814
+- [6.10.88 · Local buckling stress for noncompact compression flanges of steel slender-web I-](../records/85/85536a8127064f2388bb967c4997c9131d7259b08a08570c1756cd70e8dcf81a.json) · PDF 814
+- [6.10.89 · Local buckling stress for slender compression flanges of steel slender-web I-sha](../records/d4/d443c92c8d2c3bed9cecba54167d02a6d95afb3ae863eab9494696f599cfc3a1.json) · PDF 814
+- [6.10.90 · Tension flange yielding of steel I-shapes with slender webs](../records/e2/e25e657c70d07e802b5800299cf4bde057ba94141cbb8720532d563c933feda2.json) · PDF 814
+- [6.10.91 · Steel I-shape or channel minor-axis yielding strength](../records/53/5380c4721f29df6a54a65f1cd4b8c08649905c826f3d2ec0055a597bc897ef17.json) · PDF 815
+- [6.10.92 · Minor-axis steel I-shape or channel noncompact flange local buckling strength](../records/28/288cf9aea01ce1623b032510ebdb81eec39a7f17e45af9db3a38695bc85e55eb.json) · PDF 815
+- [6.10.93 · Minor-axis steel I-shape or channel slender flange local buckling strength](../records/c8/c84b16a3da3a96aa350a58976d695866ecd5aaf5501d97ef70d522b337403594.json) · PDF 815
+- [6.10.94 · Minor-axis slender steel flange local buckling stress](../records/46/46960309ed75808984fe4d3870f1aaead17185d72457fdb9411193290b20cc0d.json) · PDF 815
+- [6.10.95 · Yielding strength of square or rectangular steel HSS and box shapes](../records/3e/3eda903775690f1b3a7c955de91bce88acf53b653c5efbc53dff1ff2c721b386.json) · PDF 816
+- [6.10.96 · Local buckling strength of noncompact flanges in rectangular steel HSS or box sh](../records/65/65b7b4333ea0a0c86509b369dfcf7d684fc67116e1babab4f61545207950169b.json) · PDF 816
+- [6.10.97 · Local buckling strength of slender flanges in rectangular steel HSS or box shape](../records/1e/1ef29b46101074aae2c577f941010b768d3c32cb86b023825d8dc7b238638366.json) · PDF 816
+- [6.10.98 · Reduced compression flange width for slender rectangular steel HSS in flexure](../records/b8/b851420d552f0df55a6214abd6182fdc33258375fd517312b2fffdb25f4cf296.json) · PDF 816
+- [6.10.99 · Local buckling strength of noncompact webs in rectangular steel HSS or box shape](../records/e7/e7c05fd1f37ea7b442e221cd21b3ebceba03ecbc4f00b901f950657800a20776.json) · PDF 816
+- [6.10.100 · Flexural yielding strength for round steel HSS](../records/22/22422fc71ea628a03a77a4d0293e02d6c076fabeeb4ba2fcf7decfbdd7e103f7.json) · PDF 817
+- [6.10.101 · Flexural local buckling strength for noncompact round steel HSS](../records/b5/b590520cdccacc8b641ce1cbb7c744b29c4f0721543767a02457014ae5317dab.json) · PDF 817
+- [6.10.102 · Flexural local buckling strength for slender round steel HSS](../records/a2/a243c6d0c33e111c43da1015125c5f4cb04cb9ab055056b247a393b1cea60220.json) · PDF 817
+- [6.10.103 · Local buckling stress for slender round steel HSS in flexure](../records/11/11eefdea5273019e8f13f7d3b0cc5ae0b0349674c72eff1932547e7bd4cc6214.json) · PDF 817
+- [6.10.104 · Flexural yielding strength for steel tees and double angles in the plane of symm](../records/e0/e0ca567a41e5dc59ac62b89b04f3135644ea566031cbd094ae0b91d467cd19a8.json) · PDF 817
+- [6.10.105 · Steel tee and double-angle plastic moment cap with stem in tension](../records/c0/c0fb283c2eca8575d93697f0d10e5b5f8cfe8671fbac4a8ef916307f4af0ba8a.json) · PDF 817
+- [6.10.106 · Steel tee and double-angle plastic moment cap with stem in compression](../records/42/4258f4f572cb67260482e22631b3f113fa5492c14caff5d8147795bfbbbfbbe3.json) · PDF 817
+- [6.10.107 · Lateral-torsional buckling strength for steel tees and double angles](../records/a1/a119b2420c43f24b2dac21075075f2d26416719793314751cba883d73f29c172.json) · PDF 817
+- [6.10.108 · Sign and geometry factor B for steel tee lateral-torsional buckling](../records/24/24fd6c18d403a632c73e87e4a681ddbe3f198c27ce7c40d47fb899955be16ead.json) · PDF 817
+- [6.10.109 · Local flange buckling strength of steel tees in indicated flexure](../records/d1/d1a414629f53586a9d9c2dd357926eef270d2256ca2eddc1030dff3ecddbc736.json) · PDF 818

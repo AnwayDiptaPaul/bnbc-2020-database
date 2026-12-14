@@ -1,0 +1,1632 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3717\n(cid:6)\\(cid:4) = Stress in prestressed reinforcement at nominal strength, N/mm2\n(cid:6)\\k = Specified tensile strength of prestressing tendons, N/mm2\n(cid:6)\\(cid:8) = Specified yield strength of prestressing tendons, N/mm2\n(cid:6)(cid:7) = Modulus of rupture of concrete, N/mm2\n(cid:6)(cid:4)! = Effective stress in prestressed reinforcement (after allowance for\nall prestress losses), N/mm2\n(cid:6)(cid:5) = Extreme fiber stress in tension in the pre-compressed tensile zone\ncalculated at service loads using gross section properties, N/mm2\n(MPa)\n(cid:6)(cid:8) = Specified yield strength of nonprestressed reinforcement, N/mm2\n(cid:6)(cid:8)(cid:5) = Specified yield strength (cid:6)(cid:8) of transverse reinforcement, N/mm2\nℎ = Overall thickness of member, mm\nℎ` = Overall thickness of flange of flanged section, mm\n‡ = Length of span of two-way flat plates in direction parallel to that of\nthe reinforcement being determined, mm\n‡v = Length of prestressing tendon element from jacking end to any\npoint Ÿ, metre\n(cid:10) = Spacing of shear or torsion reinforcement in direction parallel to\nlongitudinal reinforcement, mm\n= Longer overall dimension of rectangular part of cross-section\n(cid:5) = Distance from centroidal axis of gross section, neglecting\nreinforcement, to extreme fibre in tension\nu = Total angular change of prestressing tendon profile in radians from\ntendon jacking end to a point Ÿ\n†(cid:28) = Factor relating depth of equivalent rectangular compressive stress\nblock to neutral axis depth\n¡\\ = A factor for type of prestressing steel\n¦ = Curvature friction coefficient\n¥ = Modification factor reflecting the reduced mechanical properties of\nlightweight concrete, all relative to normal weight concrete of the\nsame compressive strength (i.e., ¥ = 1.0 for normal weight\nconcrete and 0.75 for all lightweight concrete. Else, ¥ shall be\ndetermined based on volumetric proportions of lightweight and\nnormal weight aggregates, but shall not exceed 0.85.)\nBNBC 2020 Part VI Chapter 9",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.67011,
+        71.8923,
+        486.0034,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.67011,
+            71.8923,
+            486.0034,
+            83.8923
+          ],
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213717"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3717"
+    },
+    {
+      "bbox": [
+        131.3999,
+        106.83678,
+        468.48831,
+        119.87358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            109.31358,
+            137.19686,
+            119.87358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            135.1199,
+            111.50958,
+            143.57209,
+            119.06958
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "\\(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)"
+        },
+        {
+          "bbox": [
+            166.6799,
+            109.31358,
+            464.66143,
+            119.87358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Stressinprestressedreinforcementatnominalstrength,N/mm"
+        },
+        {
+          "bbox": [
+            464.6398,
+            106.83678,
+            468.48831,
+            113.79678
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 62,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "(cid:6)\\(cid:4) = Stress in prestressed reinforcement at nominal strength, N/mm2"
+    },
+    {
+      "bbox": [
+        131.3999,
+        125.79678,
+        438.72831,
+        138.83358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            128.27358,
+            137.19686,
+            138.83358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            135.1199,
+            130.46958,
+            144.81712,
+            138.02958
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "\\k"
+        },
+        {
+          "bbox": [
+            166.6799,
+            128.27358,
+            434.89818,
+            138.83358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Specifiedtensilestrengthofprestressingtendons,N/mm"
+        },
+        {
+          "bbox": [
+            434.8798,
+            125.79678,
+            438.72831,
+            132.75678
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 2,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 58,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "(cid:6)\\k = Specified tensile strength of prestressing tendons, N/mm2"
+    },
+    {
+      "bbox": [
+        131.3999,
+        144.87678,
+        433.20831,
+        157.91358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            147.35358,
+            137.19686,
+            157.91358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            135.1199,
+            149.54958,
+            144.69639,
+            157.10958
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "\\(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)"
+        },
+        {
+          "bbox": [
+            166.6799,
+            147.35358,
+            429.38046,
+            157.91358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Specifiedyieldstrengthofprestressingtendons,N/mm"
+        },
+        {
+          "bbox": [
+            429.3598,
+            144.87678,
+            433.20831,
+            151.83678
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 56,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "(cid:6)\\(cid:8) = Specified yield strength of prestressing tendons, N/mm2"
+    },
+    {
+      "bbox": [
+        131.3999,
+        163.83678,
+        357.12841,
+        176.87358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            166.31358,
+            137.19686,
+            176.87358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            135.1199,
+            168.50948,
+            139.11154,
+            176.06948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)"
+        },
+        {
+          "bbox": [
+            166.6799,
+            166.31358,
+            353.29714,
+            176.87358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Modulusofruptureofconcrete,N/mm"
+        },
+        {
+          "bbox": [
+            353.2799,
+            163.83678,
+            357.12841,
+            170.79678
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 39,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "(cid:6)(cid:7) = Modulus of rupture of concrete, N/mm2"
+    },
+    {
+      "bbox": [
+        131.3999,
+        185.27348,
+        480.64804,
+        195.83348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            185.27348,
+            137.19686,
+            195.83348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            135.1199,
+            187.46948,
+            142.80972,
+            195.02948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)!"
+        },
+        {
+          "bbox": [
+            166.6799,
+            185.27348,
+            480.64804,
+            195.83348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Effectivestressinprestressedreinforcement(afterallowancefor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 67,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "(cid:6)(cid:4)! = Effective stress in prestressed reinforcement (after allowance for"
+    },
+    {
+      "bbox": [
+        179.6399,
+        195.87668,
+        306.48841,
+        208.91348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.6399,
+            198.35348,
+            302.65538,
+            208.91348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "allprestresslosses),N/mm"
+        },
+        {
+          "bbox": [
+            302.6399,
+            195.87668,
+            306.48841,
+            202.83668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 24,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "all prestress losses), N/mm2"
+    },
+    {
+      "bbox": [
+        131.3999,
+        217.31348,
+        480.5855,
+        227.87348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            217.31348,
+            137.19686,
+            227.87348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            135.4799,
+            219.50948,
+            138.79998,
+            227.06948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            166.6799,
+            217.31348,
+            480.5855,
+            227.87348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Extremefiberstressintensioninthepre-compressedtensilezone"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 65,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "(cid:6)(cid:5) = Extreme fiber stress in tension in the pre-compressed tensile zone"
+    },
+    {
+      "bbox": [
+        179.6399,
+        227.79668,
+        480.60831,
+        240.83348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.6399,
+            230.27348,
+            476.77896,
+            240.83348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "calculatedatserviceloadsusinggrosssectionproperties,N/mm"
+        },
+        {
+          "bbox": [
+            476.7598,
+            227.79668,
+            480.60831,
+            234.75668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 56,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "calculated at service loads using gross section properties, N/mm2"
+    },
+    {
+      "bbox": [
+        179.6399,
+        243.35348,
+        208.01414,
+        253.91348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.6399,
+            243.35348,
+            208.01414,
+            253.91348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(MPa)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "(MPa)"
+    },
+    {
+      "bbox": [
+        131.3999,
+        259.83668,
+        473.28831,
+        272.87348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            262.31348,
+            137.19686,
+            272.87348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            135.1199,
+            264.50948,
+            139.89629,
+            272.06948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)"
+        },
+        {
+          "bbox": [
+            166.6799,
+            262.31348,
+            469.46236,
+            272.87348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Specifiedyieldstrengthofnonprestressedreinforcement,N/mm"
+        },
+        {
+          "bbox": [
+            469.4398,
+            259.83668,
+            473.28831,
+            266.79668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 64,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "(cid:6)(cid:8) = Specified yield strength of nonprestressed reinforcement, N/mm2"
+    },
+    {
+      "bbox": [
+        131.3999,
+        278.79668,
+        462.36831,
+        291.83348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            281.27348,
+            137.19686,
+            291.83348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            135.4799,
+            283.46948,
+            143.60012,
+            291.02948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            166.6799,
+            281.27348,
+            293.07686,
+            291.83348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Specifiedyieldstrength(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            290.9999,
+            283.46948,
+            295.77629,
+            291.02948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)"
+        },
+        {
+          "bbox": [
+            298.6799,
+            281.27348,
+            458.53693,
+            291.83348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "oftransversereinforcement,N/mm"
+        },
+        {
+          "bbox": [
+            458.5198,
+            278.79668,
+            462.36831,
+            285.75668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 21,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 67,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "(cid:6)(cid:8)(cid:5) = Specified yield strength (cid:6)(cid:8) of transverse reinforcement, N/mm2"
+    },
+    {
+      "bbox": [
+        131.3999,
+        300.35348,
+        330.01535,
+        310.91348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            300.35348,
+            330.01535,
+            310.91348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "ℎ=Overallthicknessofmember,mm"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "ℎ = Overall thickness of member, mm"
+    },
+    {
+      "bbox": [
+        131.3999,
+        319.31348,
+        400.69976,
+        329.87348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            319.31348,
+            137.24956,
+            329.87348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "ℎ"
+        },
+        {
+          "bbox": [
+            136.6799,
+            321.50948,
+            141.20728,
+            329.06948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "`"
+        },
+        {
+          "bbox": [
+            166.6799,
+            319.31348,
+            400.69976,
+            329.87348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Overallthicknessofflangeofflangedsection,mm"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 45,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "ℎ` = Overall thickness of flange of flanged section, mm"
+    },
+    {
+      "bbox": [
+        131.3999,
+        338.27348,
+        480.55756,
+        348.83348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            338.27348,
+            480.55756,
+            348.83348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "‡=Lengthofspanoftwo-wayflatplatesindirectionparalleltothatof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "‡ = Length of span of two-way flat plates in direction parallel to that of"
+    },
+    {
+      "bbox": [
+        179.6399,
+        351.35348,
+        364.81394,
+        361.91348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.6399,
+            351.35348,
+            364.81394,
+            361.91348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "thereinforcementbeingdetermined,mm"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "the reinforcement being determined, mm"
+    },
+    {
+      "bbox": [
+        131.3999,
+        369.47348,
+        480.64454,
+        380.03348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            369.47348,
+            134.73052,
+            380.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "‡"
+        },
+        {
+          "bbox": [
+            134.7599,
+            371.66948,
+            139.21937,
+            379.22948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "v"
+        },
+        {
+          "bbox": [
+            166.6799,
+            369.47348,
+            480.64454,
+            380.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Lengthofprestressingtendonelementfromjackingendtoany"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 54,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "‡v = Length of prestressing tendon element from jacking end to any"
+    },
+    {
+      "bbox": [
+        179.6399,
+        381.47348,
+        242.98429,
+        392.03348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.6399,
+            381.47348,
+            242.98429,
+            392.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "pointŸ,metre"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 12,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "point Ÿ, metre"
+    },
+    {
+      "bbox": [
+        131.3999,
+        399.47348,
+        480.5649,
+        410.03348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            399.47348,
+            480.5649,
+            410.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)=Spacingofshearortorsionreinforcementindirectionparallelto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "(cid:10) = Spacing of shear or torsion reinforcement in direction parallel to"
+    },
+    {
+      "bbox": [
+        179.6399,
+        411.47348,
+        322.57055,
+        422.03348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.6399,
+            411.47348,
+            322.57055,
+            422.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "longitudinalreinforcement,mm"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "longitudinal reinforcement, mm"
+    },
+    {
+      "bbox": [
+        166.6799,
+        429.47338,
+        453.72129,
+        440.03338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            166.6799,
+            429.47338,
+            453.72129,
+            440.03338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Longeroveralldimensionofrectangularpartofcross-section"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 55,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "= Longer overall dimension of rectangular part of cross-section"
+    },
+    {
+      "bbox": [
+        136.9199,
+        447.47338,
+        480.65491,
+        458.03338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            136.9199,
+            449.66938,
+            140.23998,
+            457.22938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            166.6799,
+            447.47338,
+            480.65491,
+            458.03338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Distancefromcentroidalaxisofgrosssection,neglecting"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 52,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "(cid:5) = Distance from centroidal axis of gross section, neglecting"
+    },
+    {
+      "bbox": [
+        179.6399,
+        459.47338,
+        367.56735,
+        470.03338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.6399,
+            459.47338,
+            367.56735,
+            470.03338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "reinforcement,toextremefibreintension"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 37,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "reinforcement, to extreme fibre in tension"
+    },
+    {
+      "bbox": [
+        131.3999,
+        477.47338,
+        480.38032,
+        488.03338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            477.47338,
+            480.38032,
+            488.03338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "u=Totalangularchangeofprestressingtendonprofileinradiansfrom"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "u = Total angular change of prestressing tendon profile in radians from"
+    },
+    {
+      "bbox": [
+        179.6399,
+        489.47338,
+        317.72714,
+        500.03338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.6399,
+            489.47338,
+            317.72714,
+            500.03338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "tendonjackingendtoapointŸ"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "tendon jacking end to a point Ÿ"
+    },
+    {
+      "bbox": [
+        131.3999,
+        506.39338,
+        480.57761,
+        516.95338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            506.39338,
+            137.7871,
+            516.95338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "†"
+        },
+        {
+          "bbox": [
+            136.7999,
+            508.58938,
+            141.16882,
+            516.14938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)"
+        },
+        {
+          "bbox": [
+            166.6799,
+            506.39338,
+            480.57761,
+            516.95338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Factorrelatingdepthofequivalentrectangularcompressivestress"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 61,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "†(cid:28) = Factor relating depth of equivalent rectangular compressive stress"
+    },
+    {
+      "bbox": [
+        179.6399,
+        518.39338,
+        298.86305,
+        528.95338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.6399,
+            518.39338,
+            298.86305,
+            528.95338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "blocktoneutralaxisdepth"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "block to neutral axis depth"
+    },
+    {
+      "bbox": [
+        131.3999,
+        535.19338,
+        345.21893,
+        545.75338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            535.19338,
+            136.93337,
+            545.75338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "¡"
+        },
+        {
+          "bbox": [
+            135.9599,
+            537.38938,
+            140.7061,
+            544.94938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "\\"
+        },
+        {
+          "bbox": [
+            166.6799,
+            535.19338,
+            345.21893,
+            545.75338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Afactorfortypeofprestressingsteel"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 35,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "¡\\ = A factor for type of prestressing steel"
+    },
+    {
+      "bbox": [
+        131.3999,
+        553.31338,
+        309.2061,
+        563.87338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            553.31338,
+            309.2061,
+            563.87338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "¦=Curvaturefrictioncoefficient"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "¦ = Curvature friction coefficient"
+    },
+    {
+      "bbox": [
+        131.3999,
+        572.27338,
+        480.56006,
+        582.83338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            572.27338,
+            480.56006,
+            582.83338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "¥=Modificationfactorreflectingthereducedmechanicalpropertiesof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "¥ = Modification factor reflecting the reduced mechanical properties of"
+    },
+    {
+      "bbox": [
+        179.6399,
+        585.35338,
+        480.58571,
+        595.91338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.6399,
+            585.35338,
+            480.58571,
+            595.91338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "lightweightconcrete,allrelativetonormalweightconcreteofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "lightweight concrete, all relative to normal weight concrete of the"
+    },
+    {
+      "bbox": [
+        179.6399,
+        598.31338,
+        480.56739,
+        608.87338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.6399,
+            598.31338,
+            480.56739,
+            608.87338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "samecompressivestrength(i.e.,¥=1.0fornormalweight"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 49,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "same compressive strength (i.e., ¥ = 1.0 for normal weight"
+    },
+    {
+      "bbox": [
+        179.6399,
+        611.27338,
+        480.58858,
+        621.83338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.6399,
+            611.27338,
+            480.58858,
+            621.83338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "concreteand0.75foralllightweightconcrete.Else,¥shallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 54,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "concrete and 0.75 for all lightweight concrete. Else, ¥ shall be"
+    },
+    {
+      "bbox": [
+        179.6399,
+        624.35338,
+        480.57382,
+        634.91338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.6399,
+            624.35338,
+            480.57382,
+            634.91338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "determinedbasedonvolumetricproportionsoflightweightand"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 54,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "determined based on volumetric proportions of lightweight and"
+    },
+    {
+      "bbox": [
+        179.6399,
+        637.31338,
+        417.89875,
+        647.87338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.6399,
+            637.31338,
+            417.89875,
+            647.87338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "normalweightaggregates,butshallnotexceed0.85.)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 46,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "normal weight aggregates, but shall not exceed 0.85.)"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter9"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 36,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 9"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 669,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3717   (cid:6)\\(cid:4) =Stress in prestressed reinforcement at nominal strength, N/mm2 (cid:6)\\k =Specified tensile strength of prestressing tendons, N/mm2 (cid:6)\\(cid:8) =Specified yield strength of prestressing tendons,  N/mm2 (cid:6)(cid:7) =Modulus of rupture of concrete, N/mm2 (cid:6)(cid:4)! =Effective stress in prestressed reinforcement (after allowance for all prestress losses), N/mm2 (cid:6)(cid:5) =Extreme fiber stress in tension in the pre-compressed tensile zone calculated at service loads using gross section properties, N/mm2 (MPa) (cid:6)(cid:8) =Specified yield strength of nonprestressed reinforcement, N/mm2 (cid:6)(cid:8)(cid:5) =Specified yield strength (cid:6)(cid:8) of transverse reinforcement, N/mm2 ℎ =Overall thickness of member, mm ℎ` =Overall thickness of flange of flanged section, mm ‡ =Length of span of two-way flat plates in direction parallel to that of the reinforcement being determined, mm ‡v =Length of prestressing tendon element from jacking end to any point Ÿ, metre (cid:10) =Spacing of shear or torsion reinforcement in direction parallel to longitudinal reinforcement, mm   =Longer overall dimension of rectangular part of cross-section  (cid:5) =Distance from centroidal axis of gross section, neglecting reinforcement, to extreme fibre in tension u =Total angular change of prestressing tendon profile in radians from tendon jacking end to a point Ÿ †(cid:28) =Factor relating depth of equivalent rectangular compressive stress block to neutral axis depth ¡\\ =A factor for type of prestressing steel ¦ =Curvature friction coefficient ¥ =Modification factor reflecting the reduced mechanical properties of lightweight concrete, all relative to normal weight concrete of the same compressive strength (i.e., ¥ = 1.0 for normal weight concrete and 0.75 for all lightweight concrete. Else, ¥ shall be determined based on volumetric proportions of lightweight and normal weight aggregates, but shall not exceed 0.85.)  BNBC 2020Part VIChapter 9",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3717\n(cid:6)\\(cid:4) = Stress in prestressed reinforcement at nominal strength, N/mm2\n(cid:6)\\k = Specified tensile strength of prestressing tendons, N/mm2\n(cid:6)\\(cid:8) = Specified yield strength of prestressing tendons, N/mm2\n(cid:6)(cid:7) = Modulus of rupture of concrete, N/mm2\n(cid:6)(cid:4)! = Effective stress in prestressed reinforcement (after allowance for\nall prestress losses), N/mm2\n(cid:6)(cid:5) = Extreme fiber stress in tension in the pre-compressed tensile zone\ncalculated at service loads using gross section properties, N/mm2\n(MPa)\n(cid:6)(cid:8) = Specified yield strength of nonprestressed reinforcement, N/mm2\n(cid:6)(cid:8)(cid:5) = Specified yield strength (cid:6)(cid:8) of transverse reinforcement, N/mm2\nℎ = Overall thickness of member, mm\nℎ` = Overall thickness of flange of flanged section, mm\n‡ = Length of span of two-way flat plates in direction parallel to that of\nthe reinforcement being determined, mm\n‡v = Length of prestressing tendon element from jacking end to any\npoint Ÿ, metre\n(cid:10) = Spacing of shear or torsion reinforcement in direction parallel to\nlongitudinal reinforcement, mm\n= Longer overall dimension of rectangular part of cross-section\n(cid:5) = Distance from centroidal axis of gross section, neglecting\nreinforcement, to extreme fibre in tension\nu = Total angular change of prestressing tendon profile in radians from\ntendon jacking end to a point Ÿ\n†(cid:28) = Factor relating depth of equivalent rectangular compressive stress\nblock to neutral axis depth\n¡\\ = A factor for type of prestressing steel\n¦ = Curvature friction coefficient\n¥ = Modification factor reflecting the reduced mechanical properties of\nlightweight concrete, all relative to normal weight concrete of the\nsame compressive strength (i.e., ¥ = 1.0 for normal weight\nconcrete and 0.75 for all lightweight concrete. Else, ¥ shall be\ndetermined based on volumetric proportions of lightweight and\nnormal weight aggregates, but shall not exceed 0.85.)\nBNBC 2020 Part VI Chapter 9",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

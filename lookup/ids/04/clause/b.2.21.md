@@ -1,0 +1,1 @@
+- [Minimum vent opening shall not be less than 1250 mm in any direction.](../../../records/c2/c20f0113d6695f6f6a55520a51b50995ef45662421b611b4a94cd81b92b6ec3f.json) · PDF 97

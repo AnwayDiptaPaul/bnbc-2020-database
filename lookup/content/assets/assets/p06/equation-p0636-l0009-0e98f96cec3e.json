@@ -1,0 +1,313 @@
+{
+  "bbox": [
+    200.27729,
+    197.03348,
+    450.05178,
+    207.59358
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 9,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.8.10:at:pdf-0636-line-0009",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.8.10",
+  "official_reference_id": "bnbc:2020:p06:equation:6.8.10",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 636,
+  "raw_line_sha256": "e2bb90e40b974fd54912282117891018594d7690c48ecb7549ea87bd5cd40a36",
+  "raw_page": "raw/part-06/page-0636.json",
+  "raw_page_sha256": "15231fbe85a54c0ea3c97cfcd044e87efef9eee9232895e5aa0c5bdbf5d8535b",
+  "raw_text": "$ ≥ (6.8.10)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        150.00021,
+        105.47328,
+        486.15259,
+        116.03328
+      ],
+      "line": 2,
+      "text": "(b) This section applies to walls or wall piers that are effectively"
+    },
+    {
+      "bbox": [
+        174.00053,
+        117.47328,
+        485.96068,
+        128.03358
+      ],
+      "line": 3,
+      "text": "continuous from the base of structure to top of wall and designed to"
+    },
+    {
+      "bbox": [
+        173.99921,
+        129.47358,
+        486.08978,
+        140.03358
+      ],
+      "line": 4,
+      "text": "have a single critical section for flexure and axial loads. Walls not"
+    },
+    {
+      "bbox": [
+        173.99921,
+        141.47358,
+        464.64767,
+        152.03358
+      ],
+      "line": 5,
+      "text": "satisfying these requirements shall be designed by Sec 8.3.6.6(c)."
+    },
+    {
+      "bbox": [
+        173.99921,
+        159.47358,
+        486.15607,
+        170.03358
+      ],
+      "line": 6,
+      "text": "(i) Compression zones shall be reinforced with special boundary"
+    },
+    {
+      "bbox": [
+        197.99953,
+        171.47358,
+        269.86486,
+        182.03358
+      ],
+      "line": 7,
+      "text": "elements where"
+    },
+    {
+      "bbox": [
+        236.39843,
+        190.82958,
+        244.2794,
+        198.4082
+      ],
+      "line": 8,
+      "text": "eâ"
+    },
+    {
+      "bbox": [
+        200.27729,
+        197.03348,
+        450.05178,
+        207.59358
+      ],
+      "line": 9,
+      "text": "$ ≥ (6.8.10)"
+    },
+    {
+      "bbox": [
+        219.1199,
+        201.86948,
+        261.9717,
+        214.32452
+      ],
+      "line": 10,
+      "text": "³²²( Tà⁄Zâ)"
+    },
+    {
+      "bbox": [
+        197.99843,
+        221.51348,
+        484.62489,
+        232.07348
+      ],
+      "line": 11,
+      "text": "In Eq. 6.8.10, $ corresponds to the largest neutral axis depth"
+    },
+    {
+      "bbox": [
+        197.99843,
+        233.51348,
+        484.64672,
+        244.07348
+      ],
+      "line": 12,
+      "text": "calculated for the factored axial force and nominal moment"
+    },
+    {
+      "bbox": [
+        197.99843,
+        245.51348,
+        460.51835,
+        256.07348
+      ],
+      "line": 13,
+      "text": "strength consistent with the design displacement ¢k. Ratio"
+    },
+    {
+      "bbox": [
+        463.68067,
+        240.8882,
+        472.47332,
+        251.28452
+      ],
+      "line": 14,
+      "text": "Tà"
+    },
+    {
+      "bbox": [
+        475.79761,
+        245.51348,
+        484.55889,
+        256.07348
+      ],
+      "line": 15,
+      "text": "in"
+    },
+    {
+      "bbox": [
+        463.0798,
+        250.82948,
+        472.9993,
+        258.4082
+      ],
+      "line": 16,
+      "text": "Zâ"
+    },
+    {
+      "bbox": [
+        197.99683,
+        257.51348,
+        395.90872,
+        268.07348
+      ],
+      "line": 17,
+      "text": "Eq. 6.8.10 shall not be taken less than 0.007;"
+    },
+    {
+      "bbox": [
+        173.99652,
+        277.91348,
+        486.10567,
+        288.47348
+      ],
+      "line": 18,
+      "text": "(ii) Where special boundary elements are required by b(i), the"
+    },
+    {
+      "bbox": [
+        197.99683,
+        292.91348,
+        486.15452,
+        303.47348
+      ],
+      "line": 19,
+      "text": "special boundary element reinforcement shall extend vertically"
+    },
+    {
+      "bbox": [
+        197.99683,
+        307.91348,
+        486.07676,
+        318.47348
+      ],
+      "line": 20,
+      "text": "from the critical section a distance not less than the larger of"
+    },
+    {
+      "bbox": [
+        225.9596,
+        316.46372,
+        237.13269,
+        324.64244
+      ],
+      "line": 21,
+      "text": "¹à"
+    },
+    {
+      "bbox": [
+        197.99683,
+        322.91348,
+        240.60059,
+        333.47348
+      ],
+      "line": 22,
+      "text": "‡^ or ."
+    },
+    {
+      "bbox": [
+        224.87966,
+        328.46372,
+        238.21264,
+        336.64244
+      ],
+      "line": 23,
+      "text": "îsà"
+    },
+    {
+      "bbox": [
+        149.99926,
+        341.51348,
+        486.10577,
+        352.07348
+      ],
+      "line": 24,
+      "text": "(c) Structural walls not designed to the provisions of (b) shall have"
+    },
+    {
+      "bbox": [
+        173.99957,
+        353.51348,
+        486.0981,
+        364.07348
+      ],
+      "line": 25,
+      "text": "special boundary elements at boundaries and edges around openings"
+    },
+    {
+      "bbox": [
+        173.99957,
+        365.51348,
+        486.1061,
+        376.07348
+      ],
+      "line": 26,
+      "text": "of structural walls where the maximum extreme fiber compressive"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0636-l0009-0e98f96cec3e.png",
+    "pdf_page": 636,
+    "pixel_bbox": [
+      367,
+      519,
+      1506,
+      671
+    ],
+    "pixels": [
+      1139,
+      152
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "6d18a9c91727457871761b553c121133f8deea0b6c3ade978c030e5bcf04777b",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    173.03348,
+    501.84,
+    223.59358
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:8:clause:8.3.6.6"
+  ],
+  "transcription_status": "not_transcribed"
+}

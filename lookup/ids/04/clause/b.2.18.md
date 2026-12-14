@@ -1,0 +1,1 @@
+- [Materials used in hinges, hatches and other related parts in vents shall be](../../../records/80/80a19ee5612ea5bbbf368a164a8ea8e8d5390784fa640b84ba8f7a6cfe31c3a1.json) · PDF 97

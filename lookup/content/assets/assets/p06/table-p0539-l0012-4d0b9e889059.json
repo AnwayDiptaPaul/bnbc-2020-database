@@ -1,0 +1,395 @@
+{
+  "bbox": [
+    144.11665,
+    228.47358,
+    284.84495,
+    239.03358
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 12,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.7.2:at:pdf-0539-line-0012-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.7.2",
+  "official_reference_id": "bnbc:2020:p06:table:6.7.2",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 539,
+  "raw_line_sha256": "1cfba4b0c0cac2c13a47722840c2266302e43ac41bf95398ee513c7c9e9d1114",
+  "raw_page": "raw/part-06/page-0539.json",
+  "raw_page_sha256": "0fc78c192bcb7f7c765e078d898158898ab18ecd3d668b4ebe693de4971f490c",
+  "raw_text": "Table 6.7.2: Flexural Tension, Ft",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p0539-l0012-4d0b9e889059.png",
+    "pdf_page": 539,
+    "pixel_bbox": [
+      361,
+      631,
+      1506,
+      993
+    ],
+    "pixels": [
+      1145,
+      362
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "1edfd7eefaf4e8aee0413d6da6ea83a85ec035dc2317eae97ee35ad5ee82639f",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    210.47358,
+    501.84,
+    330.95348
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.3.5"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        143.99688,
+        210.47358,
+        154.90042,
+        219.83358
+      ],
+      "text": "be"
+    },
+    {
+      "bbox": [
+        157.19705,
+        210.47358,
+        178.52685,
+        219.83358
+      ],
+      "text": "used"
+    },
+    {
+      "bbox": [
+        180.83726,
+        210.47358,
+        193.96086,
+        219.83358
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        196.1974,
+        210.47358,
+        242.61091,
+        219.83358
+      ],
+      "text": "horizontal"
+    },
+    {
+      "bbox": [
+        244.91463,
+        210.47358,
+        279.33122,
+        219.83358
+      ],
+      "text": "flexural"
+    },
+    {
+      "bbox": [
+        281.63504,
+        210.47358,
+        323.96751,
+        219.83358
+      ],
+      "text": "members"
+    },
+    {
+      "bbox": [
+        326.27542,
+        210.47358,
+        346.97362,
+        219.83358
+      ],
+      "text": "such"
+    },
+    {
+      "bbox": [
+        349.31567,
+        210.47358,
+        359.0079,
+        219.83358
+      ],
+      "text": "as"
+    },
+    {
+      "bbox": [
+        361.31581,
+        210.47358,
+        392.63677,
+        219.83358
+      ],
+      "text": "beams,"
+    },
+    {
+      "bbox": [
+        394.91684,
+        210.47358,
+        427.16921,
+        219.83358
+      ],
+      "text": "girders"
+    },
+    {
+      "bbox": [
+        429.47712,
+        210.47358,
+        439.48068,
+        219.83358
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        441.71722,
+        210.47358,
+        471.59938,
+        219.83358
+      ],
+      "text": "lintels."
+    },
+    {
+      "bbox": [
+        144.11665,
+        228.47358,
+        168.94032,
+        239.03358
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        170.9969,
+        228.47358,
+        195.26088,
+        239.03358
+      ],
+      "text": "6.7.2:"
+    },
+    {
+      "bbox": [
+        197.39841,
+        228.47358,
+        233.49503,
+        239.03358
+      ],
+      "text": "Flexural"
+    },
+    {
+      "bbox": [
+        235.67877,
+        228.47358,
+        273.48228,
+        239.03358
+      ],
+      "text": "Tension,"
+    },
+    {
+      "bbox": [
+        275.64236,
+        228.47358,
+        284.84495,
+        239.03358
+      ],
+      "text": "Ft"
+    },
+    {
+      "bbox": [
+        155.1599,
+        250.92068,
+        192.09423,
+        260.88068
+      ],
+      "text": "Masonry"
+    },
+    {
+      "bbox": [
+        224.7599,
+        250.92068,
+        256.49501,
+        260.88068
+      ],
+      "text": "Normal"
+    },
+    {
+      "bbox": [
+        258.59918,
+        250.92068,
+        267.12093,
+        260.88068
+      ],
+      "text": "to"
+    },
+    {
+      "bbox": [
+        269.28092,
+        250.92068,
+        285.60112,
+        260.88068
+      ],
+      "text": "Bed"
+    },
+    {
+      "bbox": [
+        287.64026,
+        250.92068,
+        311.72104,
+        260.88068
+      ],
+      "text": "Joints"
+    },
+    {
+      "bbox": [
+        349.7999,
+        250.92068,
+        381.5366,
+        260.88068
+      ],
+      "text": "Normal"
+    },
+    {
+      "bbox": [
+        383.64077,
+        250.92068,
+        392.16262,
+        260.88068
+      ],
+      "text": "to"
+    },
+    {
+      "bbox": [
+        394.32252,
+        250.92068,
+        416.16256,
+        260.88068
+      ],
+      "text": "Head"
+    },
+    {
+      "bbox": [
+        418.20171,
+        250.92068,
+        442.28257,
+        260.88068
+      ],
+      "text": "Joints"
+    },
+    {
+      "bbox": [
+        252.2399,
+        264.03668,
+        283.92841,
+        276.96068
+      ],
+      "text": "N/mm2"
+    },
+    {
+      "bbox": [
+        380.1598,
+        261.03668,
+        411.84831,
+        273.96068
+      ],
+      "text": "N/mm2"
+    },
+    {
+      "bbox": [
+        152.7599,
+        286.3322,
+        171.90585,
+        295.3322
+      ],
+      "text": "Solid"
+    },
+    {
+      "bbox": [
+        174.00057,
+        286.3322,
+        194.30382,
+        295.3322
+      ],
+      "text": "Units"
+    },
+    {
+      "bbox": [
+        259.5599,
+        286.3322,
+        276.41681,
+        295.3322
+      ],
+      "text": "0.20"
+    },
+    {
+      "bbox": [
+        387.4798,
+        286.3322,
+        404.33671,
+        295.3322
+      ],
+      "text": "0.40"
+    },
+    {
+      "bbox": [
+        148.5599,
+        305.2922,
+        176.03341,
+        314.2922
+      ],
+      "text": "Hollow"
+    },
+    {
+      "bbox": [
+        178.08091,
+        305.2922,
+        198.38406,
+        314.2922
+      ],
+      "text": "Units"
+    },
+    {
+      "bbox": [
+        259.5599,
+        305.2922,
+        276.41681,
+        314.2922
+      ],
+      "text": "0.12"
+    },
+    {
+      "bbox": [
+        387.4798,
+        305.2922,
+        404.33671,
+        314.2922
+      ],
+      "text": "0.25"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

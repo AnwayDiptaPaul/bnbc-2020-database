@@ -1,0 +1,36 @@
+- [6.D.17 · Seismic refraction thickness of the second layer](../records/77/7719e1454d671694b25422cb4d219e20c93349b15cf4b5dd45d0ebbc8e7a23d3.json) · PDF 1179
+- [6.D.18a · Cross-hole survey shear-wave velocity](../records/cd/cdc2e7d324596298985e813c60de763d59734363d95f915e3567f3b2d275ecb6.json) · PDF 1180
+- [6.D.18b · Soil shear modulus from a cross-hole survey](../records/a6/a6ce56c2e1ca517f3964eb9f4279a9b5bd32f23c74bd083ae6895f55db2fa803.json) · PDF 1180
+- [6.D.19 · Electrical resistivity by length, area and resistance](../records/68/689c562b30cfe32c9cb91b8a880c170ef6585b48ca640a8f22c9ed8b1bb23b5e.json) · PDF 1182
+- [6.D.20 · Wenner four-electrode resistivity](../records/21/21050f2f5662821bc3447ef12e5acd794f34f2391a67693a677a7c0573a6c649.json) · PDF 1182
+- [6.G.1 · Estimate granular-soil single-pile capacity by SPT](../records/a8/a8b53e51759070cc681f7c53551eb4bfad0b0634cd9c036281cc16ace610ab46.json) · PDF 1202
+- [6.G.2 · Single-pile ultimate static resistance by the theory of plasticity](../records/39/39687f63055791c335b47c25f90f9eb4b8b661f96d623c528787f072661f68ce.json) · PDF 1203
+- [6.G.3 · Single-pile toe resistance by the theory of plasticity](../records/fe/febe1000aed15cc26225d1c40f5949af43a12eaadd05084cc6356eaf27dcaab1.json) · PDF 1203
+- [6.G.4 · Single-pile shaft resistance by the theory of plasticity](../records/05/05c00a9c63fd20b17ce00e3c03d2c852b9ad724d3401fbcbb1e0ec8434ef23ee.json) · PDF 1203
+- [6.G.5 · Tomlinson design ultimate unit pile skin friction](../records/0c/0c2eb98d961de9a4a39b50d8ac30b2cc600db10aea7f0ea81f19d1a2160a14fa.json) · PDF 1204
+- [6.G.6 · Tomlinson pile base resistance](../records/ac/acfd81738b4590807b45c1ffa1caf17bed198d3284cdcf3938423f33c52321e6.json) · PDF 1205
+- [6.I.1 · Strut-and-tie strength check for struts, ties and nodes](../records/29/29f7e7eaf7c19289d2b7feb76925621664027ba4caf4faed243d06ed0353ebf9.json) · PDF 1221
+- [6.I.2 · Nominal compression strength of a strut without longitudinal reinforcement](../records/ed/ed0a312cc66db3618e10c8b847b66bb765d9a2f7f030c2f152a1a6fb9335037c.json) · PDF 1221
+- [6.I.3 · Effective concrete compressive strength in a strut](../records/0c/0c64acc94afc75abf1e37597a402e9a925b4bf62b588e1e48b046466eb29bc5f.json) · PDF 1222
+- [6.I.4 · Bottle-shaped strut transverse reinforcement ratio](../records/dd/dd75110dfc276d90333390b0ff6ef36669dd8c0cd774f32c79ef410f9b426a23.json) · PDF 1224
+- [6.I.5 · Nominal compression strength of a longitudinally reinforced strut](../records/97/9768bed6efcb784b26898ce1fba39f815691882bea4b15e1a4437140d371b7ef.json) · PDF 1224
+- [6.I.6 · Nominal tie strength with or without prestressing](../records/af/afef09ed65a8460dc237fc717772a59499955d8a3a08286125190d734b8ce3e8.json) · PDF 1225
+- [6.I.7 · Nominal compressive strength of a nodal zone](../records/57/57d7fb6be2915ea66ac3aa33acdbf297278391b5ff16139a5cabaaeadce00e77.json) · PDF 1227
+- [6.I.8 · Effective compressive stress limit at a nodal-zone face](../records/33/33be6578ba3cb30e5f3557fc9aeadaaa0601fb03f96b7c9bd7362a795ddc81d4.json) · PDF 1227
+- [6.J.1 · Working-stress neutral axis from known stress ratio](../records/d8/d829869730806b9d1aba9e2c6174cc067ec27bf381bce7b706d9bc18a5d16c62.json) · PDF 1236
+- [6.J.2 · Working-stress neutral axis from known steel ratio](../records/06/06b48d65dedc980877a17ee5771565a12ee5c7bc0265bd560a772bb8cd4c6ad6.json) · PDF 1236
+- [6.J.3 · Working-stress rectangular lever-arm ratio](../records/bb/bb5d512c24b59c8282c8d526f5ad184c5f426dde0390134461c54ce0b611bdc6.json) · PDF 1236
+- [6.J.4 · Working-stress rectangular resisting-moment coefficient](../records/05/05e76fc474d577c96c75012a41d387c28bfcd6cc99cd071f599bcbd370559891.json) · PDF 1236
+- [6.J.5 · Working-stress resisting moment of a rectangular beam](../records/82/8253e40ab506e4df4f40b3332a02ac888cd49e7313afe214eef8b0d9e6180d30.json) · PDF 1236
+- [6.J.6 · True T-beam tensile reinforcement under working stress](../records/5d/5daf72659ee9d1fff869d37ee39258d10f7756f544365f7020949e87ce8b4978.json) · PDF 1237
+- [6.J.6 · Singly reinforced rectangular beam tensile reinforcement under working stress](../records/90/90c3e5ae588dd66f18008aa8ff5f555e5af55c1461a362bb57d09c0549e66d88.json) · PDF 1237
+- [6.J.7 · Working-stress compression reinforcement area for a doubly reinforced beam](../records/1e/1ebf732da455a2210e98efb71f4559a2a246e8b22d2e2270e9db57585a5107f4.json) · PDF 1237
+- [6.J.8 · Working-stress stress in compression reinforcement](../records/95/95c9e5e157cc574bd0fd9f45e329528902aab948cec85404e0fb62d2a506bd5f.json) · PDF 1237
+- [6.J.9 · Working-stress tension reinforcement area for a doubly reinforced beam](../records/ca/ca4b0d6cce08fef3c2a05924e724498b77e20c77bd7e63ee09ee96ad112fe171.json) · PDF 1237
+- [6.J.10 · Working-stress T-beam neutral-axis ratio](../records/79/7954fa1e9f757ea4310000be5a8b153eb0616ad4b8a0de6434593ad915c0a538.json) · PDF 1237
+- [6.J.11 · Working-stress T-beam internal lever-arm ratio](../records/35/35568c372f8a32cb2355b0748cb2eead76a91b84523cdb628a8ed2566c5fb739.json) · PDF 1237
+- [6.J.12 · Working-stress actual concrete compression stress in a T-beam](../records/07/0752eed50cde14a787bc7e46f063f7e400b5bea2d0cb2050bd168b373dbceed1.json) · PDF 1237
+- [6.J.13 · Working-stress beam shear strength check](../records/b6/b6713cbbadc232852e1db59a2fcdb9989bb69df21f83d7de49b1ccaf0385e9c3.json) · PDF 1238
+- [6.J.14 · Working-stress concrete shear strength with significant axial tension](../records/0a/0ac1b21692aa5571e64750c8e872f2073ab2ce6d37d699396a67c787695490de.json) · PDF 1238
+- [6.J.15 · Working-stress concrete shear strength under shear and flexure only](../records/a1/a1350294e9d07191d2c1f10cbd0021c160c6fbe7e0ae2b06af8438ef82a0ac1b.json) · PDF 1238
+- [6.J.16 · Working-stress concrete shear strength with axial compression](../records/f8/f8254f2793004db2efeb36f89fd43b83fae6a3229d36a7da3a77c9d63945f5b4.json) · PDF 1238

@@ -1,0 +1,223 @@
+{
+  "bbox": [
+    198.00053,
+    143.87358,
+    450.05348,
+    154.43358
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 4,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.7.46:at:pdf-0568-line-0004",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.7.46",
+  "official_reference_id": "bnbc:2020:p06:equation:6.7.46",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 568,
+  "raw_line_sha256": "c5e340305f4e7c0309a2b5195855f27d34e3c5e5e02aacb4b1e071ef460f905e",
+  "raw_page": "raw/part-06/page-0568.json",
+  "raw_page_sha256": "71e014939e5dac329b514a6ce5246dd67607d98b3177c6a70eea351252e363a9",
+  "raw_text": "’h =’f+’(cid:4) (6.7.46)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        150.00021,
+        107.87328,
+        486.09381,
+        118.43328
+      ],
+      "line": 2,
+      "text": "(b) The nominal shear strength of shear walls except for shear walls"
+    },
+    {
+      "bbox": [
+        174.00053,
+        122.87328,
+        423.60501,
+        133.43358
+      ],
+      "line": 3,
+      "text": "specified in (c) below shall be determined by Eq. 6.7.46."
+    },
+    {
+      "bbox": [
+        198.00053,
+        143.87358,
+        450.05348,
+        154.43358
+      ],
+      "line": 4,
+      "text": "’h =’f+’(cid:4) (6.7.46)"
+    },
+    {
+      "bbox": [
+        143.99832,
+        164.87358,
+        176.28007,
+        175.43358
+      ],
+      "line": 5,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        292.80043,
+        182.78958,
+        295.48668,
+        190.34958
+      ],
+      "line": 6,
+      "text": "r"
+    },
+    {
+      "bbox": [
+        197.9989,
+        185.87348,
+        450.05362,
+        196.91358
+      ],
+      "line": 7,
+      "text": "’f =0.083(cid:1)w-fM(cid:30)(cid:6)f (6.7.47)"
+    },
+    {
+      "bbox": [
+        143.99907,
+        204.47348,
+        318.50721,
+        215.03348
+      ],
+      "line": 8,
+      "text": "The value ofC d in Eq. 6.7.47 is given as:"
+    },
+    {
+      "bbox": [
+        262.20013,
+        222.26948,
+        268.84029,
+        229.82948
+      ],
+      "line": 9,
+      "text": "¹"
+    },
+    {
+      "bbox": [
+        197.99934,
+        228.47348,
+        450.05581,
+        239.03348
+      ],
+      "line": 10,
+      "text": "(cid:1)w =2.4 for ≤0.25 (6.7.48a)"
+    },
+    {
+      "bbox": [
+        260.6401,
+        233.78948,
+        270.38152,
+        241.34948
+      ],
+      "line": 11,
+      "text": "sw"
+    },
+    {
+      "bbox": [
+        262.19937,
+        246.26948,
+        268.83953,
+        253.82948
+      ],
+      "line": 12,
+      "text": "¹"
+    },
+    {
+      "bbox": [
+        197.99859,
+        252.47348,
+        450.05895,
+        263.03348
+      ],
+      "line": 13,
+      "text": "(cid:1)w =1.2 for ≥1.0 (6.7.48b)"
+    },
+    {
+      "bbox": [
+        260.63934,
+        257.78948,
+        270.38076,
+        265.34948
+      ],
+      "line": 14,
+      "text": "sw"
+    },
+    {
+      "bbox": [
+        197.99859,
+        276.47348,
+        450.0529,
+        287.03348
+      ],
+      "line": 15,
+      "text": "’(cid:4) =-fM(cid:13)h(cid:6)(cid:8) (6.7.48c)"
+    },
+    {
+      "bbox": [
+        149.99864,
+        295.31348,
+        486.16615,
+        305.87348
+      ],
+      "line": 16,
+      "text": "(c) For a shear wall whose nominal shear strength exceeds the shear"
+    },
+    {
+      "bbox": [
+        173.99895,
+        308.27348,
+        486.08287,
+        318.83348
+      ],
+      "line": 17,
+      "text": "corresponding to development of its nominal flexural strength, two"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0568-l0004-2f88b70ce973.png",
+    "pdf_page": 568,
+    "pixel_bbox": [
+      367,
+      359,
+      1506,
+      512
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "a365307775fb77d356b27cde05f3fb78c919794865b1815ce7b5a7f723e115ef",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    119.87358,
+    501.84,
+    170.43358
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.7.2.5"
+  ],
+  "transcription_status": "not_transcribed"
+}

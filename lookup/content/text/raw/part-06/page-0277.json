@@ -1,0 +1,1754 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3325\nFor a layered soil system containing n number of layers, end bearing resistance can\nbe calculated considering soil properties of the layer at which the pile rests, and the\nskin friction resistance considers all the penetrating layers calculated as:\n(6.3.15)\n(cid:15) ∑)(cid:12) 5 B\n? 5 (cid:11) 1∆K(cid:11) ×(;PY(cid:24) P±PY)(cid:11)×( (cid:26))(cid:11)\nWhere, represents the thickness of any ℎ layer and is the\n\" 5\nperimeter∆ oKf(cid:11) the pile in that layer. The manner i n(cid:24) which skin fric(t;ioPnY (cid:24)is tPr±aPnYs)fe(cid:11) rred to\nthe adjacent soil depends on the soil type. In fine-grained soils, the load transfer is\nnonlinear and decreases with depth. As a result, elastic compression of the pile is not\nuniform; more compression occurs on the top part than on the bottom part of the pile.\nFor coarse-grained soils, the load transfer is approximately linear with depth (higher\nloads at the top and lower at the bottom).\nIn order to mobilize skin friction and end bearing, some movement of the pile is\nnecessary. Field tests revealed that to mobilize the full skin friction a vertical\ndisplacement of 5 to 10 mm is required. The actual vertical displacement depends on\nthe strength of soil and is independent of the pile length and diameter. The full end\nbearing resistance is mobilized in driven piles when the vertical displacement is\nabout 10% of the pile tip diameter. For bored piles or drilled shafts, a vertical\ndisplacement of about 30% of the pile tip diameter is required. The full end bearing\nresistance is mobilized when slip or failure zones similar to shallow foundations are\nformed. The end bearing resistance can then be calculated by analogy with shallow\nfoundations. The important bearing capacity factor is .\n>\n:\nThe full skin friction and full end bearing are not mobilized at the same\ndisplacement. The skin friction is mobilized at about one-tenth of the displacement\nrequired to mobilize the end bearing resistance. This is important in deciding on the\nfactor of safety to be applied to the ultimate load. Depending on the tolerable\nsettlement, different factors of safety can be applied to skin friction and to end\nbearing.\nGenerally, piles driven into loose, coarse-grained soils tend to density the adjacent\nsoil. When piles are driven into dense, coarse-grained soils, the soil adjacent to the\npile becomes loose. Pile driving usually remolds fine-grained soils near the pile shaft.\nThe implication of pile installation is that the intact shear strength of the soil is\nchanged and one must account for this change in estimations of the load capacity.\nBNBC 2020 Part VI Chapter 3",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.90977,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.90977,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213325"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3325"
+    },
+    {
+      "bbox": [
+        125.9999,
+        99.74258,
+        486.10986,
+        110.26158
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            99.74258,
+            486.10986,
+            110.26158
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Foralayeredsoilsystemcontainingnnumberoflayers,endbearingresistancecan"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "For a layered soil system containing n number of layers, end bearing resistance can"
+    },
+    {
+      "bbox": [
+        125.99491,
+        114.74258,
+        486.12057,
+        125.26189
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99491,
+            114.74258,
+            486.12057,
+            125.26189
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "becalculatedconsideringsoilpropertiesofthelayeratwhichthepilerests,andthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "be calculated considering soil properties of the layer at which the pile rests, and the"
+    },
+    {
+      "bbox": [
+        125.9999,
+        129.74289,
+        429.06736,
+        140.26189
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            129.74289,
+            429.06736,
+            140.26189
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "skinfrictionresistanceconsidersallthepenetratinglayerscalculatedas:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "skin friction resistance considers all the penetrating layers calculated as:"
+    },
+    {
+      "bbox": [
+        416.75904,
+        161.90278,
+        450.13535,
+        172.42178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            416.75904,
+            161.90278,
+            450.13535,
+            172.42178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "(6.3.15)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "(6.3.15)"
+    },
+    {
+      "bbox": [
+        204.83982,
+        169.54686,
+        355.71708,
+        180.46686
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            204.83982,
+            172.13886,
+            209.01256,
+            179.69886
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        },
+        {
+          "bbox": [
+            223.19987,
+            169.54686,
+            230.66214,
+            180.10686
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56,
+          "text": "∑"
+        },
+        {
+          "bbox": [
+            230.63971,
+            170.28462,
+            235.53682,
+            177.84462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": ")"
+        },
+        {
+          "bbox": [
+            233.52022,
+            172.61886,
+            239.01345,
+            180.17886
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)"
+        },
+        {
+          "bbox": [
+            297.23992,
+            169.90676,
+            355.71708,
+            180.46686
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56,
+          "text": "5B"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 16,
+          "font": "IIZKYS+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 3,
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "(cid:15) ∑)(cid:12) 5 B"
+    },
+    {
+      "bbox": [
+        197.99984,
+        176.20052,
+        364.9281,
+        186.76062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99984,
+            176.20062,
+            220.27276,
+            186.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "?5"
+        },
+        {
+          "bbox": [
+            230.63971,
+            177.12462,
+            243.40964,
+            184.68462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)1"
+        },
+        {
+          "bbox": [
+            245.04029,
+            176.20062,
+            257.524,
+            186.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "∆K"
+        },
+        {
+          "bbox": [
+            257.16022,
+            176.64462,
+            259.80874,
+            184.20462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            262.92026,
+            176.20052,
+            330.05506,
+            186.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "×(;PY(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)P±PY)"
+        },
+        {
+          "bbox": [
+            330.11981,
+            176.64452,
+            332.76832,
+            184.20452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            335.6403,
+            176.20052,
+            349.85079,
+            186.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "×("
+        },
+        {
+          "bbox": [
+            353.64003,
+            176.64452,
+            357.29212,
+            184.20452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        },
+        {
+          "bbox": [
+            357.84004,
+            176.20052,
+            362.21411,
+            186.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ")"
+        },
+        {
+          "bbox": [
+            362.27959,
+            176.64452,
+            364.9281,
+            184.20452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 25,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "? 5 (cid:11) 1∆K(cid:11) ×(;PY(cid:24) P±PY)(cid:11)×( (cid:26))(cid:11)"
+    },
+    {
+      "bbox": [
+        125.99555,
+        193.2656,
+        485.86379,
+        205.30178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99555,
+            194.78278,
+            325.30526,
+            205.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Where,representsthethicknessofany"
+        },
+        {
+          "bbox": [
+            336.95927,
+            193.2656,
+            340.73209,
+            200.8256
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 7.56,
+          "text": "ℎ"
+        },
+        {
+          "bbox": [
+            347.39965,
+            194.78278,
+            485.86379,
+            205.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "layerandisthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 7.56
+        },
+        {
+          "characters": 46,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Where, represents the thickness of any ℎ layer and is the"
+    },
+    {
+      "bbox": [
+        333.59966,
+        202.78676,
+        430.03237,
+        213.34676
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            333.59966,
+            203.52452,
+            336.91974,
+            211.08452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "\""
+        },
+        {
+          "bbox": [
+            421.19991,
+            202.78676,
+            430.03237,
+            213.34676
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56,
+          "text": "5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "\" 5"
+    },
+    {
+      "bbox": [
+        125.98794,
+        208.72052,
+        486.0906,
+        220.30178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98794,
+            209.78278,
+            166.08936,
+            220.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "perimeter"
+        },
+        {
+          "bbox": [
+            163.07996,
+            209.08052,
+            169.36176,
+            219.64052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "∆"
+        },
+        {
+          "bbox": [
+            169.07313,
+            209.78278,
+            174.32263,
+            220.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "o"
+        },
+        {
+          "bbox": [
+            169.32333,
+            209.08052,
+            175.56297,
+            219.64052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            174.35308,
+            209.78278,
+            177.84925,
+            220.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            175.19989,
+            209.52452,
+            177.8484,
+            217.08452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            180.83312,
+            209.78278,
+            333.68223,
+            220.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "thepileinthatlayer.Themannerin"
+        },
+        {
+          "bbox": [
+            329.87516,
+            209.08052,
+            333.21632,
+            219.64052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)"
+        },
+        {
+          "bbox": [
+            336.59324,
+            209.78278,
+            400.1747,
+            220.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "whichskinfric"
+        },
+        {
+          "bbox": [
+            396.59974,
+            208.72052,
+            400.97381,
+            219.28052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "("
+        },
+        {
+          "bbox": [
+            400.19306,
+            209.78278,
+            403.11179,
+            220.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "t"
+        },
+        {
+          "bbox": [
+            401.03928,
+            209.08052,
+            407.57405,
+            219.64052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ";"
+        },
+        {
+          "bbox": [
+            403.07306,
+            209.78278,
+            411.20256,
+            220.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "io"
+        },
+        {
+          "bbox": [
+            407.63982,
+            209.08052,
+            412.86763,
+            219.64052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "P"
+        },
+        {
+          "bbox": [
+            411.2331,
+            209.78278,
+            416.48261,
+            220.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "n"
+        },
+        {
+          "bbox": [
+            412.79997,
+            209.08052,
+            421.18159,
+            219.64052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Y(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)"
+        },
+        {
+          "bbox": [
+            419.51299,
+            209.78278,
+            432.39576,
+            220.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "ist"
+        },
+        {
+          "bbox": [
+            429.96023,
+            209.08052,
+            435.18804,
+            219.64052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "P"
+        },
+        {
+          "bbox": [
+            432.35703,
+            209.78278,
+            435.85321,
+            220.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "r"
+        },
+        {
+          "bbox": [
+            435.24024,
+            209.08052,
+            439.40352,
+            219.64052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "±"
+        },
+        {
+          "bbox": [
+            435.83704,
+            209.78278,
+            440.4986,
+            220.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "a"
+        },
+        {
+          "bbox": [
+            439.32047,
+            209.08052,
+            444.54828,
+            219.64052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "P"
+        },
+        {
+          "bbox": [
+            440.51707,
+            209.78278,
+            445.76657,
+            220.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "n"
+        },
+        {
+          "bbox": [
+            444.60049,
+            209.08052,
+            449.6175,
+            219.64052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Y"
+        },
+        {
+          "bbox": [
+            445.79702,
+            209.78278,
+            449.88114,
+            220.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "s"
+        },
+        {
+          "bbox": [
+            449.76054,
+            208.72052,
+            454.13461,
+            219.28052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ")"
+        },
+        {
+          "bbox": [
+            449.88114,
+            209.78278,
+            458.0227,
+            220.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "fe"
+        },
+        {
+          "bbox": [
+            454.07932,
+            209.52452,
+            456.72784,
+            217.08452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            458.04117,
+            209.78278,
+            486.0906,
+            220.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "rredto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 27,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 73,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "perimeter∆ oKf(cid:11) the pile in that layer. The manner i n(cid:24) which skin fric(t;ioPnY (cid:24)is tPr±aPnYs)fe(cid:11) rred to"
+    },
+    {
+      "bbox": [
+        125.99486,
+        224.78278,
+        486.13862,
+        235.30178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99486,
+            224.78278,
+            486.13862,
+            235.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "theadjacentsoildependsonthesoiltype.Infine-grainedsoils,theloadtransferis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "the adjacent soil depends on the soil type. In fine-grained soils, the load transfer is"
+    },
+    {
+      "bbox": [
+        125.99486,
+        239.78278,
+        485.94139,
+        250.30178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99486,
+            239.78278,
+            485.94139,
+            250.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "nonlinearanddecreaseswithdepth.Asaresult,elasticcompressionofthepileisnot"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "nonlinear and decreases with depth. As a result, elastic compression of the pile is not"
+    },
+    {
+      "bbox": [
+        125.99486,
+        254.78278,
+        486.11096,
+        265.30178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99486,
+            254.78278,
+            486.11096,
+            265.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "uniform;morecompressionoccursonthetoppartthanonthebottompartofthepile."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "uniform; more compression occurs on the top part than on the bottom part of the pile."
+    },
+    {
+      "bbox": [
+        125.99486,
+        269.78278,
+        485.91065,
+        280.30179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99486,
+            269.78278,
+            485.91065,
+            280.30179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Forcoarse-grainedsoils,theloadtransferisapproximatelylinearwithdepth(higher"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "For coarse-grained soils, the load transfer is approximately linear with depth (higher"
+    },
+    {
+      "bbox": [
+        125.99486,
+        284.78279,
+        298.18338,
+        295.30179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99486,
+            284.78279,
+            298.18338,
+            295.30179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "loadsatthetopandloweratthebottom)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "loads at the top and lower at the bottom)."
+    },
+    {
+      "bbox": [
+        125.99486,
+        308.78279,
+        486.0065,
+        319.30179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99486,
+            308.78279,
+            486.0065,
+            319.30179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Inordertomobilizeskinfrictionandendbearing,somemovementofthepileis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "In order to mobilize skin friction and end bearing, some movement of the pile is"
+    },
+    {
+      "bbox": [
+        125.99486,
+        323.78279,
+        485.93299,
+        334.30179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99486,
+            323.78279,
+            485.93299,
+            334.30179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "necessary.Fieldtestsrevealedthattomobilizethefullskinfrictionavertical"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "necessary. Field tests revealed that to mobilize the full skin friction a vertical"
+    },
+    {
+      "bbox": [
+        125.99486,
+        338.78279,
+        486.09221,
+        349.30179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99486,
+            338.78279,
+            486.09221,
+            349.30179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "displacementof5to10mmisrequired.Theactualverticaldisplacementdependson"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "displacement of 5 to 10 mm is required. The actual vertical displacement depends on"
+    },
+    {
+      "bbox": [
+        125.99486,
+        353.78279,
+        486.09589,
+        364.30179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99486,
+            353.78279,
+            486.09589,
+            364.30179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "thestrengthofsoilandisindependentofthepilelengthanddiameter.Thefullend"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "the strength of soil and is independent of the pile length and diameter. The full end"
+    },
+    {
+      "bbox": [
+        125.98987,
+        368.78279,
+        485.89466,
+        379.30179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98987,
+            368.78279,
+            485.89466,
+            379.30179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "bearingresistanceismobilizedindrivenpileswhentheverticaldisplacementis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "bearing resistance is mobilized in driven piles when the vertical displacement is"
+    },
+    {
+      "bbox": [
+        125.99486,
+        383.78279,
+        485.92515,
+        394.30179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99486,
+            383.78279,
+            485.92515,
+            394.30179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "about10%ofthepiletipdiameter.Forboredpilesordrilledshafts,avertical"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "about 10% of the pile tip diameter. For bored piles or drilled shafts, a vertical"
+    },
+    {
+      "bbox": [
+        125.99486,
+        398.78279,
+        486.0876,
+        409.30179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99486,
+            398.78279,
+            486.0876,
+            409.30179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "displacementofabout30%ofthepiletipdiameterisrequired.Thefullendbearing"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "displacement of about 30% of the pile tip diameter is required. The full end bearing"
+    },
+    {
+      "bbox": [
+        125.99486,
+        413.78279,
+        486.00934,
+        424.30179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99486,
+            413.78279,
+            486.00934,
+            424.30179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "resistanceismobilizedwhensliporfailurezonessimilartoshallowfoundationsare"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "resistance is mobilized when slip or failure zones similar to shallow foundations are"
+    },
+    {
+      "bbox": [
+        125.99486,
+        428.78279,
+        485.90277,
+        439.30179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99486,
+            428.78279,
+            485.90277,
+            439.30179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "formed.Theendbearingresistancecanthenbecalculatedbyanalogywithshallow"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "formed. The end bearing resistance can then be calculated by analogy with shallow"
+    },
+    {
+      "bbox": [
+        125.99486,
+        443.78279,
+        365.98476,
+        454.30179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99486,
+            443.78279,
+            365.98476,
+            454.30179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "foundations.Theimportantbearingcapacityfactoris."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 48,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "foundations. The important bearing capacity factor is ."
+    },
+    {
+      "bbox": [
+        358.19983,
+        454.01876,
+        362.71966,
+        461.57876
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            358.19983,
+            454.01876,
+            362.71966,
+            461.57876
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 7.56,
+          "text": ">"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "IIZKYS+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": ">"
+    },
+    {
+      "bbox": [
+        351.35795,
+        458.08052,
+        359.07318,
+        468.64052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            351.35795,
+            458.08052,
+            359.07318,
+            468.64052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ":"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": ":"
+    },
+    {
+      "bbox": [
+        125.99585,
+        467.78269,
+        485.86472,
+        478.30179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99585,
+            467.78269,
+            485.86472,
+            478.30179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Thefullskinfrictionandfullendbearingarenotmobilizedatthesame"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "The full skin friction and full end bearing are not mobilized at the same"
+    },
+    {
+      "bbox": [
+        125.99575,
+        482.78269,
+        485.92151,
+        493.30169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99575,
+            482.78269,
+            485.92151,
+            493.30169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "displacement.Theskinfrictionismobilizedataboutone-tenthofthedisplacement"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "displacement. The skin friction is mobilized at about one-tenth of the displacement"
+    },
+    {
+      "bbox": [
+        125.99575,
+        497.78269,
+        486.11337,
+        508.30169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99575,
+            497.78269,
+            486.11337,
+            508.30169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "requiredtomobilizetheendbearingresistance.Thisisimportantindecidingonthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "required to mobilize the end bearing resistance. This is important in deciding on the"
+    },
+    {
+      "bbox": [
+        125.99575,
+        512.78269,
+        486.1007,
+        523.30169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99575,
+            512.78269,
+            486.1007,
+            523.30169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "factorofsafetytobeappliedtotheultimateload.Dependingonthetolerable"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "factor of safety to be applied to the ultimate load. Depending on the tolerable"
+    },
+    {
+      "bbox": [
+        125.99575,
+        527.78269,
+        486.10065,
+        538.30169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99575,
+            527.78269,
+            486.10065,
+            538.30169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "settlement,differentfactorsofsafetycanbeappliedtoskinfrictionandtoend"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "settlement, different factors of safety can be applied to skin friction and to end"
+    },
+    {
+      "bbox": [
+        125.99076,
+        542.78269,
+        160.18061,
+        553.30169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99076,
+            542.78269,
+            160.18061,
+            553.30169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "bearing."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "bearing."
+    },
+    {
+      "bbox": [
+        125.99575,
+        566.78269,
+        486.05771,
+        577.30169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99575,
+            566.78269,
+            486.05771,
+            577.30169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Generally,pilesdrivenintoloose,coarse-grainedsoilstendtodensitytheadjacent"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "Generally, piles driven into loose, coarse-grained soils tend to density the adjacent"
+    },
+    {
+      "bbox": [
+        125.99575,
+        581.78269,
+        486.0054,
+        592.30169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99575,
+            581.78269,
+            486.0054,
+            592.30169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "soil.Whenpilesaredrivenintodense,coarse-grainedsoils,thesoiladjacenttothe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "soil. When piles are driven into dense, coarse-grained soils, the soil adjacent to the"
+    },
+    {
+      "bbox": [
+        125.99076,
+        596.78269,
+        486.12914,
+        607.30169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99076,
+            596.78269,
+            486.12914,
+            607.30169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "pilebecomesloose.Piledrivingusuallyremoldsfine-grainedsoilsnearthepileshaft."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "pile becomes loose. Pile driving usually remolds fine-grained soils near the pile shaft."
+    },
+    {
+      "bbox": [
+        125.99575,
+        611.78269,
+        485.89553,
+        622.30169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99575,
+            611.78269,
+            485.89553,
+            622.30169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Theimplicationofpileinstallationisthattheintactshearstrengthofthesoilis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "The implication of pile installation is that the intact shear strength of the soil is"
+    },
+    {
+      "bbox": [
+        125.99575,
+        626.78269,
+        468.83724,
+        637.30169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99575,
+            626.78269,
+            468.83724,
+            637.30169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "changedandonemustaccountforthischangeinestimationsoftheloadcapacity."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "changed and one must account for this change in estimations of the load capacity."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 39,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 3"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 277,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3325       For a layered soil system containing n number of layers, end bearing resistance can be calculated considering soil properties of the layer at which the pile rests, and the skin friction resistance considers all the penetrating layers calculated as: ?(cid:15)5∑∆K(cid:11))(cid:11)(cid:12)1×(;PY(cid:24)5P±PY)(cid:11)×(B(cid:26))(cid:11) (6.3.15) Where, ∆K(cid:11) represents the thickness of any  (cid:24)\"ℎ layer and (;PY(cid:24)5P±PY)(cid:11) is the perimeter of the pile in that layer. The manner in which skin friction is transferred to the adjacent soil depends on the soil type. In fine-grained soils, the load transfer is nonlinear and decreases with depth. As a result, elastic compression of the pile is not uniform; more compression occurs on the top part than on the bottom part of the pile. For coarse-grained soils, the load transfer is approximately linear with depth (higher loads at the top and lower at the bottom). In order to mobilize skin friction and end bearing, some movement of the pile is necessary. Field tests revealed that to mobilize the full skin friction a vertical displacement of 5 to 10 mm is required. The actual vertical displacement depends on the strength of soil and is independent of the pile length and diameter. The full end bearing resistance is mobilized in driven piles when the vertical displacement is about 10% of the pile tip diameter. For bored piles or drilled shafts, a vertical displacement of about 30% of the pile tip diameter is required. The full end bearing resistance is mobilized when slip or failure zones similar to shallow foundations are formed. The end bearing resistance can then be calculated by analogy with shallow foundations. The important bearing capacity factor is :>. The full skin friction and full end bearing are not mobilized at the same displacement. The skin friction is mobilized at about one-tenth of the displacement required to mobilize the end bearing resistance. This is important in deciding on the factor of safety to be applied to the ultimate load. Depending on the tolerable settlement, different factors of safety can be applied to skin friction and to end bearing. Generally, piles driven into loose, coarse-grained soils tend to density the adjacent soil. When piles are driven into dense, coarse-grained soils, the soil adjacent to the pile becomes loose. Pile driving usually remolds fine-grained soils near the pile shaft. The implication of pile installation is that the intact shear strength of the soil is changed and one must account for this change in estimations of the load capacity. BNBC 2020Part VIChapter 3",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3325\nFor a layered soil system containing n number of layers, end bearing resistance can\nbe calculated considering soil properties of the layer at which the pile rests, and the\nskin friction resistance considers all the penetrating layers calculated as:\n(6.3.15)\n(cid:15) ∑)(cid:12) 5 B\n? 5 (cid:11) 1∆K(cid:11) ×(;PY(cid:24) P±PY)(cid:11)×( (cid:26))(cid:11)\nWhere, represents the thickness of any ℎ layer and is the\n\" 5\nperimeter∆ oKf(cid:11) the pile in that layer. The manner i n(cid:24) which skin fric(t;ioPnY (cid:24)is tPr±aPnYs)fe(cid:11) rred to\nthe adjacent soil depends on the soil type. In fine-grained soils, the load transfer is\nnonlinear and decreases with depth. As a result, elastic compression of the pile is not\nuniform; more compression occurs on the top part than on the bottom part of the pile.\nFor coarse-grained soils, the load transfer is approximately linear with depth (higher\nloads at the top and lower at the bottom).\nIn order to mobilize skin friction and end bearing, some movement of the pile is\nnecessary. Field tests revealed that to mobilize the full skin friction a vertical\ndisplacement of 5 to 10 mm is required. The actual vertical displacement depends on\nthe strength of soil and is independent of the pile length and diameter. The full end\nbearing resistance is mobilized in driven piles when the vertical displacement is\nabout 10% of the pile tip diameter. For bored piles or drilled shafts, a vertical\ndisplacement of about 30% of the pile tip diameter is required. The full end bearing\nresistance is mobilized when slip or failure zones similar to shallow foundations are\nformed. The end bearing resistance can then be calculated by analogy with shallow\nfoundations. The important bearing capacity factor is .\n>\n:\nThe full skin friction and full end bearing are not mobilized at the same\ndisplacement. The skin friction is mobilized at about one-tenth of the displacement\nrequired to mobilize the end bearing resistance. This is important in deciding on the\nfactor of safety to be applied to the ultimate load. Depending on the tolerable\nsettlement, different factors of safety can be applied to skin friction and to end\nbearing.\nGenerally, piles driven into loose, coarse-grained soils tend to density the adjacent\nsoil. When piles are driven into dense, coarse-grained soils, the soil adjacent to the\npile becomes loose. Pile driving usually remolds fine-grained soils near the pile shaft.\nThe implication of pile installation is that the intact shear strength of the soil is\nchanged and one must account for this change in estimations of the load capacity.\nBNBC 2020 Part VI Chapter 3",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

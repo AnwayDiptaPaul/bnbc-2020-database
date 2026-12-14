@@ -1,0 +1,40 @@
+{
+  "label": "Table 6.3.17",
+  "pdf_page": 316,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/07/p0316.webp",
+  "temperature_C": 20,
+  "columns": [
+    "quantity",
+    "printed requirement",
+    "test method"
+  ],
+  "rows": [
+    [
+      "density during drilling to support excavation",
+      ">1.05 g/ml",
+      "mud density balance, ASTM D4380"
+    ],
+    [
+      "density prior to concreting",
+      "<1.25 g/ml",
+      "mud density balance, ASTM D4380"
+    ],
+    [
+      "viscosity",
+      "30–90 seconds",
+      "Marsh cone, ASTM D6910"
+    ],
+    [
+      "pH",
+      "9.5–12",
+      "indicator strips or electrical pH meter, ASTM D4972"
+    ],
+    [
+      "liquid limit",
+      ">450%",
+      "Casagrande apparatus, ASTM D4318"
+    ]
+  ],
+  "verification": "Read the three column headings, five rows, inequalities, test designations and temperature directly from page 316."
+}

@@ -1,0 +1,1 @@
+- [Community open space shall not be less than 1 m² per occupant.](../../../records/aa/aa7b2cff1837b1e23c3d007a2c7b472609f42d2f5046e5e2b25fd529bbd6e472.json) · PDF 173

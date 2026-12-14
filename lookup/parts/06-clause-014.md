@@ -1,0 +1,36 @@
+- [3.10.1.22 · Vertical ground movement and negative skin friction in driven precast](../records/c3/c3a1056bb44db0e7cbb77b451f4895a799c9579f8476e62ba070c5497c8222d8.json) · PDF 285
+- [3.10.1.23 · Driven precast pile in expansive soils (upward movement)](../records/3f/3f13e0d82b1692a242c23a24a3c8ea63814f177c9b6e9ec6e15b8747bdc71ef8.json) · PDF 286
+- [3.10.1.24 · Dynamic/Seismic Design of Driven Precast Pile](../records/5d/5d4b3127156d6c738a99e7d9978f62e705ef06ada62b5d83d8be7dcf8958a4e5.json) · PDF 286
+- [3.10.1.25 · Protection against corrosion and abrasion in driven precast pile](../records/59/5955af1b3090f3056ac534e9cef17989d06069ef3f983fcd703d5ed3f82b75a4.json) · PDF 287
+- [3.10.1.26 · Dynamic monitoring of driven precast pile](../records/d6/d669f5c0198ef8cbc8eef6c356cacb1e67b76058a81e9b177c0ccf333513c042.json) · PDF 287
+- [3.10.1.27 · Maximum allowable driving stresses in driven precast pile](../records/ec/ece9a2a3d889439d493da494a0911a87382b70bc1b285f41d13c0b33ec6e38c2.json) · PDF 287
+- [3.10.1.28 · Effect of buoyancy in driven precast pile](../records/11/11cfe74b3ebf8fc279dca4fa6ee435ee38fa14146b0782ef5e707ab71f3cebb3.json) · PDF 287
+- [3.10.1.29 · Protection against Deterioration of Driven Precast Piles](../records/26/26775c458d505ad625aecf083e1f3289fcca3da0dadab0b381d829c0f531fa5c.json) · PDF 287
+- [3.10.1.30 · Pile spacing, clearance and embedment in driven precast pile](../records/bc/bc648bc96787baf5d382661f66189e51fe5bea655acefbe2cd9e8defc52fd257.json) · PDF 288
+- [3.10.1.31 · Structural capacity of driven precast pile section](../records/b5/b5b363bae0450c9b2fcb1ae53edd4d71249f7bcdffcbc5dac34471e57206e112.json) · PDF 289
+- [3.10.2 · Driven Cast-in-Place Concrete Piles](../records/38/383c51e574baad4b0676609b8ace8a3389ec01498c40b07fda483d58d738a301.json) · PDF 290
+- [3.10.2.1 · Shape](../records/dd/dde53ce07cf5fd20880907607a3fdd63a4d75829bb04b1f01d49c6dbacee410b.json) · PDF 290
+- [3.10.2.2 · Minimum area](../records/f4/f4a1e00890d5acdff386efd69676540903f67999b14761148d08ee7137f94e50.json) · PDF 291
+- [3.10.2.3 · General reinforcement requirements](../records/c2/c295cf3d89576a5842d5356a75bac7c7ea23c5792ba9bbdccaea107754df2e90.json) · PDF 291
+- [3.10.2.4 · Reinforcement in superstructure](../records/1a/1a3aa274bbcbafd7fc947cdf25ad13a0837a2cf93da2464ce543c9071176e39f.json) · PDF 291
+- [3.10.2.5 · Shell requirements](../records/6b/6b51d712634a8fe8f1faf526afbfec329611ec2adefc9bfb92a7d1ad0d02d90b.json) · PDF 291
+- [3.10.2.6 · Splices](../records/fa/fac06eedbf1531be81806985d4e24e858715b581661e9172ccebe318382b9b81.json) · PDF 291
+- [3.10.2.7 · Reinforcement cover](../records/05/058f6ab06c4737bcbfa03d87075de24e941abfd4f2f959c7cfd82e8fb44b91c0.json) · PDF 291
+- [3.10.2.8 · Installation](../records/c5/c5fe0ee944d294c2aa702666cea1bf0a00326332505170519416d88b10bd1365.json) · PDF 292
+- [3.10.2.9 · Concreting](../records/ec/ece0479341ae136a5588f5a13e56e1cabb0387b5072a7e8cf17e45f195b110bb.json) · PDF 292
+- [3.10.2.10 · Structural integrity](../records/e0/e0d65cc3b742b73c82ca3f09a3effa62378e2c9df75636f0de74d6845d91a939.json) · PDF 292
+- [3.10.3 · Prestressed Concrete Piles](../records/1c/1c713cc0d32f8e0eb377ee266aea0f7ac17f181991b902b02428357408d34150.json) · PDF 293
+- [3.10.3.1 · Shape and size](../records/c5/c51c3b65d664e8e780a273f3b02818a74579ba5a378043b5f07554736fd1e8fd.json) · PDF 293
+- [3.10.3.2 · Reinforcement](../records/d6/d60092082a5bfeb58de18de635c0edfca2d20c687ded9435164455ae484dbd17.json) · PDF 293
+- [3.10.3.3 · Vertical and spiral reinforcement](../records/dd/dd5474bde9ccdc224ec9ddf9a71d635995b1b247f76c5e1ee74287c206d5f1b4.json) · PDF 293
+- [3.10.3.4 · Driving and handling stresses](../records/f2/f2a1ab32eea9c2292e4af48b795ec6e4c24b185f5c1edb6dc79c21816eba8af2.json) · PDF 294
+- [3.10.4 · Bored Piles](../records/73/7379b577f0cc70506202fe5afc4a7fab578a2579391acf977f7ffac8f728135f.json) · PDF 294
+- [3.10.4.1 · Shape and size](../records/22/22287dd7d4164a3a210bbddeddc9c34636c79227a634352fadc36ef3a9fca612.json) · PDF 294
+- [3.10.4.2 · Dimension](../records/64/64c37d8718e9c90af3c20b4c72258464d9a2e77880d4701104b91acbfc736393.json) · PDF 294
+- [3.10.4.3 · Ultimate geotechnical capacity of bored pile for axial load](../records/54/54c244c5e3feb897835340f1b1cc347cc995fe83aed7c70b407af433b36411b3.json) · PDF 294
+- [3.10.4.4 · Axial capacity of bored piles in cohesive soil using static bearing capacity](../records/05/05091c032d35627f70ec5d700f1a79af5ac64f9b7f72573fc557a7320a747b8b.json) · PDF 295
+- [3.10.4.5 · Axial capacity of bored piles in cohesive soil using SPT values](../records/0e/0ec80d790af4cf35203b657ca9c75d456bc301cbcc05c6d65f3487dc9a044f50.json) · PDF 295
+- [3.10.4.6 · Axial capacity of bored piles in cohesionless soil using static bearing](../records/c5/c505b34291c32c9d59f1bb1726c776f649a7dbce163a55bfa0ad34cfad49a24b.json) · PDF 295
+- [3.10.4.7 · Axial capacity of bored piles in cohesionless soil using SPT values](../records/82/82c2d2d755b92c0d688ca9c098df68cf31bf1db8491d633b9660b3fb88384f3a.json) · PDF 296
+- [3.10.4.8 · Axial capacity of bored pile using pile load test](../records/26/2626d9bb2e1814dc47a269054700859e091557689350fc35ed29eeab2ce4ce48.json) · PDF 296
+- [3.10.4.9 · Structural capacity of bored concrete pile/drilled shaft](../records/61/6182eb7d1597b1ca984617e5e53e5d10d024bee559b9bc797ca778a1bb25ddea.json) · PDF 296

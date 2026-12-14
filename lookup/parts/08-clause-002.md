@@ -1,0 +1,36 @@
+- [1.2.2.1 · The illumination of all work areas within a building shall be a minimum of 150](../records/5e/5e0313ebde9837575db7fcea69d3bfd35a7d1824ee1c35005bc16b2543f3e34f.json) · PDF 15
+- [1.2.2.2 · Where work takes place over the whole utilizable area of a room, the general](../records/0c/0cf1b086c1bbe467278a6575759f6da4b8ee905dbb41c37c548fd6d45ba7ad5e.json) · PDF 15
+- [1.2.2.3 · When the brightness appropriate to an occupation has been determined, the](../records/9b/9b3636f975772454e0f8c052fb42c3fdd22f27664afea9f6d17c65facf4b7217.json) · PDF 15
+- [1.2.3 · Lighting Calculations](../records/80/80dbcf23e912d0a757adf59b00eb8869dbdff1a45e5fe4f83cca7a8ec1cd6f56.json) · PDF 15
+- [1.2.3.1 · In order to determine the necessary number of lamps and luminaires for a](../records/64/646f100bff5df094ad8a287df877d6184324ca6238c08a60dd6e1330f21fccfc.json) · PDF 15
+- [1.2.3.2 · Unless the reflection factors are known to the lighting designer, the triplet](../records/50/50cc5b767f4f04c30432b6d22778d246c4ec6ba301031cee2c4474ee203ee49d.json) · PDF 16
+- [1.2.4 · Recommended Illumination Values](../records/51/51dfc54295b4dd56a66d9a05f3a44e9067f455f76c2e54d425acf0a83116f0d5.json) · PDF 16
+- [1.2.5 · Artificial Lighting to Supplement Daylight](../records/a1/a106e7d46b443a86f392949787e05c10a3be17c71a12d9d27a59ecc000a2932c.json) · PDF 16
+- [1.2.6 · Selection of Appropriate Light Fittings](../records/2a/2a0da99b213bc597f2f58b1eabb939a7a32d1ea98ef5452fe53d509de0bab4b8.json) · PDF 16
+- [1.2.6.1 · Light fitting](../records/e6/e6dc5927b801c70eae6841f9b5320c1df2834934c46e0593e71a4635b9d51189.json) · PDF 16
+- [1.2.6.2 · Classification of light fittings](../records/84/849321a3bfd87127564b95130857e85b60df897ff3108faf02db060c40f837eb.json) · PDF 17
+- [1.2.6.2(a) · Direct fittings](../records/59/59a33f47976445f2d4e75d71aad36abf3707d7fd780bb44fc747a906d5391e9a.json) · PDF 17
+- [1.2.6.2(b) · Semi-direct fittings](../records/0d/0d41959ebd617436a68c8fb4adbcc04b7baae9ee58283c0543a4dcdfb32884e2.json) · PDF 17
+- [1.2.6.2(c) · General diffusing fittings](../records/01/0175aaf37146d06849a732ee59586f499e122111b29a796e32977d904b90df4b.json) · PDF 17
+- [1.2.6.2(d) · Semi-indirect fittings](../records/cd/cde5098ed480a9027468eca755cc74a0e41c057eba90ebfecb9119bceb99d49e.json) · PDF 35
+- [1.2.6.2(e) · Indirect fittings](../records/ef/ef1b8f18199a1e08b6d9835467c9a5a03331495cda8fc103ef5bd24b51f7bee9.json) · PDF 35
+- [1.2.6.2(f) · Angle lighting](../records/71/719326565896756ce0afc78d116d457c1c1774731f4402ce066b7de03c09c633.json) · PDF 35
+- [1.2.7 · Illumination of Exit Signs and Means of Escape](../records/7c/7c94bb4c926764223bc865e4523bd75ae54c5bb7d9293563745fdecb4ff27fc8.json) · PDF 35
+- [1.2.7.1 · Exit signs](../records/c9/c9b7553f691159775879b177884ef1cf858d377578bcebd7ec32d408ece40a8d.json) · PDF 35
+- [1.2.7.1(a) · Required operating periods](../records/70/70c68623b37959123c2e5a8f05a2a9293090ce0d3440c07c57911aaf884c69f8.json) · PDF 35
+- [1.2.7.1(b) · Illumination and contrast](../records/e8/e8ddb08bb0b2ccde5fae2f4baa29dec67e05997dfa42c46c8b73fd0113b9703a.json) · PDF 35
+- [1.2.7.1(c) · Deliberately dimmed or extinguished lighting](../records/0e/0ee2374bbf413802a1dd2b8bcac9d98b1d3841cf3271b944f75a734cf90e102e.json) · PDF 35
+- [1.2.7.2 · Means of Escape Lighting](../records/f2/f219fdbba82e9731b62e0a65365613d0d5b25c98892b9991f05509e16d3fed33.json) · PDF 35
+- [1.2.7.2(a) · Building and use applicability](../records/fe/fee5f3de4cf3241e94a897c4f56030f44f6767f1afd563a8800ea89f5ed424f4.json) · PDF 35
+- [1.2.7.2(b) · Minimum floor-level illumination](../records/f7/f7885e1b292855e3e40200e61dcb1a47c31ca18bb0841de91c5b3ec235262112.json) · PDF 35
+- [1.2.7.2(c) · Alternate or emergency power](../records/48/48782cb82563bd9cc6ab749aaa568ede83dfebb0ecc0a9700c7e3484af10ee0b.json) · PDF 35
+- [1.2.8 · Selection of Appropriate Type of Lamp](../records/92/921de729e1dc8fbeee19c98b8ee0ff985f1ebed6cb5c3e5b092901238ac469f7.json) · PDF 36
+- [1.2.8(i) · General Service Lamps (GLS)/Incandescent Lamps](../records/b8/b80696980c788bb1b8e2e7cae641a677cd8c45ee27b801dce1de54f08a272802.json) · PDF 36
+- [1.2.8(ii) · Fluorescent Lamps (FL)](../records/48/483ef5f1d14fa8fb04fc922dbf0e4e7de1beabd4439fc6a252676f602167da23.json) · PDF 36
+- [1.2.8(iii) · Compact Fluorescent Lamp (CFL) Energy Saving Lamps](../records/25/25d2589c4a4a607960642e96fe9ed3417941e1759a2f41a800170ed00e87be26.json) · PDF 36
+- [1.2.8(iv) · LED Lights](../records/8d/8da3c20ee86403e349499917bbf3045d8e9932ad78feb1d755836cfac791d4b4.json) · PDF 37
+- [1.2.8(ix) · Low Pressure Sodium Lamp](../records/ab/abbf1688982c600869fad5cbadbea5da31e7ac3a1cebbde461c295e7eaf04d94.json) · PDF 37
+- [1.2.8(v) · Halogen lamp](../records/97/9705de6928a2268922af7634cf55af5562ad84cb260b2b9ce2883fa0e1792cf2.json) · PDF 37
+- [1.2.8(vi) · Mercury Vapour Lamp](../records/8c/8ca60065ed6942f36c6840a4c22e9e748fcab178caf5114e3410e6fd38a05c71.json) · PDF 37
+- [1.2.8(vii) · Metal Halide Lamp](../records/e8/e82713e249f2d73e80bc813c516cd5d748c7fbb0eab105d02a2e4d99999166bd.json) · PDF 37
+- [1.2.8(viii) · HP Sodium Lamp](../records/fc/fc295a5027c19b8d3473d54772410860fbef81724db48f1ca58c89e85896058d.json) · PDF 37

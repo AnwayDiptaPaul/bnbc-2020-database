@@ -1,0 +1,72 @@
+{
+  "label": "Table 6.1.4",
+  "pdf_page": 23,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/01/p0023.webp",
+  "scope": "Thresholds are strict. Compare in the direction under consideration.",
+  "rows": [
+    [
+      "Ia",
+      "soft storey",
+      "lateral stiffness < 0.70 of storey above or < 0.80 of mean of three above",
+      [
+        "1.7.3.8",
+        "2.5.5–2.5.14",
+        "2.5.17"
+      ]
+    ],
+    [
+      "Ib",
+      "extreme soft storey",
+      "lateral stiffness < 0.60 of storey above or < 0.70 of mean of three above",
+      [
+        "1.7.3.8",
+        "2.5.5–2.5.14",
+        "2.5.17"
+      ]
+    ],
+    [
+      "II",
+      "mass",
+      "effective mass > 1.50 of adjacent storey. A roof lighter than floor below may be excluded.",
+      [
+        "2.5.5–2.5.14"
+      ]
+    ],
+    [
+      "III",
+      "vertical geometry",
+      "lateral system horizontal dimension > 1.30 of adjacent storey. One-storey penthouses may be excluded.",
+      [
+        "2.5.5–2.5.14"
+      ]
+    ],
+    [
+      "IV",
+      "in-plane discontinuity",
+      "offset > length of the offset vertical lateral force-resisting elements",
+      [
+        "1.7.3.8",
+        "2.5.5–2.5.14"
+      ]
+    ],
+    [
+      "Va",
+      "weak storey",
+      "storey strength < 0.80 of storey above. Sum strengths of elements sharing storey shear in this direction.",
+      [
+        "2.5.5–2.5.14",
+        "2.5.17"
+      ]
+    ],
+    [
+      "Vb",
+      "very weak storey",
+      "storey strength < 0.65 of storey above",
+      [
+        "2.5.5–2.5.14"
+      ]
+    ]
+  ],
+  "verification": "Read definition, strict inequality, exception and section columns in the rendered table."
+}

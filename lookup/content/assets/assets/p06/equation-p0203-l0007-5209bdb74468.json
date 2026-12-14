@@ -1,0 +1,253 @@
+{
+  "bbox": [
+    197.99964,
+    160.9107,
+    450.13849,
+    171.4707
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 7,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.71:at:pdf-0203-line-0007",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.71",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.71",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 203,
+  "raw_line_sha256": "4481ab7b3c4fe14ecc055e009ed559a3aec0fd41cf86dc885a03dc7f46ea3021",
+  "raw_page": "raw/part-06/page-0203.json",
+  "raw_page_sha256": "cd12b738f75b655f6e14155b815312e72c397cde8e7a2ebd51c97ade475fc2ee",
+  "raw_text": "ℎ ℎ (6.2.71)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        143.99964,
+        98.8704,
+        485.97745,
+        109.4307
+      ],
+      "line": 2,
+      "text": "(i) Maximum Surge Height, h : The maximum surge height, h , associated with"
+    },
+    {
+      "bbox": [
+        275.3995,
+        102.8886,
+        415.20164,
+        110.9289
+      ],
+      "line": 3,
+      "text": "s s"
+    },
+    {
+      "bbox": [
+        161.99518,
+        112.94288,
+        486.09243,
+        123.46188
+      ],
+      "line": 4,
+      "text": "cyclones, shall be that corresponding to a 50-year or a 100-year return period"
+    },
+    {
+      "bbox": [
+        161.99518,
+        126.86288,
+        486.12053,
+        137.38188
+      ],
+      "line": 5,
+      "text": "as may be applicable, based on site specific analysis. In the absence of a"
+    },
+    {
+      "bbox": [
+        161.99518,
+        140.90288,
+        464.33356,
+        151.42188
+      ],
+      "line": 6,
+      "text": "more rigorous site specific analysis, the following relation may be used:"
+    },
+    {
+      "bbox": [
+        197.99964,
+        160.9107,
+        450.13849,
+        171.4707
+      ],
+      "line": 7,
+      "text": "ℎ ℎ (6.2.71)"
+    },
+    {
+      "bbox": [
+        203.27959,
+        174.88062,
+        283.37823,
+        185.80062
+      ],
+      "line": 8,
+      "text": "(cid:26) 5 e−((cid:28)−1)m"
+    },
+    {
+      "bbox": [
+        161.99831,
+        180.8306,
+        200.87031,
+        191.3906
+      ],
+      "line": 9,
+      "text": "Where, h"
+    },
+    {
+      "bbox": [
+        200.88029,
+        185.7382,
+        204.71329,
+        192.6452
+      ],
+      "line": 10,
+      "text": "T"
+    },
+    {
+      "bbox": [
+        206.99964,
+        180.8306,
+        485.88317,
+        191.3906
+      ],
+      "line": 11,
+      "text": "= design surge height corresponding to a return period of T-years"
+    },
+    {
+      "bbox": [
+        161.99431,
+        194.90278,
+        351.47143,
+        205.42178
+      ],
+      "line": 12,
+      "text": "at sea coast, in metres, given in Table 6.2.25."
+    },
+    {
+      "bbox": [
+        179.99965,
+        214.9106,
+        486.15166,
+        225.4706
+      ],
+      "line": 13,
+      "text": "x = distance of the structure site measured from the spring tide high-"
+    },
+    {
+      "bbox": [
+        202.5607,
+        228.8306,
+        403.42311,
+        239.3906
+      ],
+      "line": 14,
+      "text": "water limit on the sea coast, in km; x= 1, if x<1."
+    },
+    {
+      "bbox": [
+        179.99881,
+        248.8706,
+        486.10022,
+        259.4306
+      ],
+      "line": 15,
+      "text": "k = rate of decrease in surge height in meter/km; the value of k may be"
+    },
+    {
+      "bbox": [
+        202.55487,
+        262.94278,
+        486.10169,
+        273.46178
+      ],
+      "line": 16,
+      "text": "taken as 0.5 for Chittagong-Cox's Bazar-Teknaf coast and as 0.33"
+    },
+    {
+      "bbox": [
+        202.55589,
+        276.86279,
+        297.70866,
+        287.38179
+      ],
+      "line": 17,
+      "text": "for other coastal areas."
+    },
+    {
+      "bbox": [
+        143.99437,
+        296.90279,
+        485.98516,
+        307.42179
+      ],
+      "line": 18,
+      "text": "(ii) Extreme Surface Water Level, : The elevation of the extreme surface"
+    },
+    {
+      "bbox": [
+        161.9971,
+        310.94279,
+        486.14331,
+        321.76052
+      ],
+      "line": 19,
+      "text": "water level, for a site, which mâaey not be associated with a cyclonic storm"
+    },
+    {
+      "bbox": [
+        161.99805,
+        324.86279,
+        485.99719,
+        335.80052
+      ],
+      "line": 20,
+      "text": "surge, shall bâee that obtained from a site specific analysis corresponding to a"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0203-l0007-5209bdb74468.png",
+    "pdf_page": 203,
+    "pixel_bbox": [
+      367,
+      410,
+      1506,
+      563
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "2d7f78b344ca142ce0f64b757086c597215ee8a8bf23a3250eb44cde3ee6a73c",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    136.9107,
+    501.84,
+    187.4707
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.6.3.2.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

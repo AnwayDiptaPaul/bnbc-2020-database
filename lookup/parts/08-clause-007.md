@@ -1,0 +1,36 @@
+- [1.3.12.4(c) · Wiring of sub-distribution boards 1.3.12.4(c)](../records/5a/5a6eb78db762d622f3ffff3fc57c039874f19f4a6b7a011a51964438f58f6e81.json) · PDF 67
+- [1.3.13 · Electrical Services Shafts, Bus Ducts, L.T. Riser Cables and L.T. Busbar](../records/9f/9faf7b1ccfc909d57a3f4953962b64f6399dc098ed6548dabec0dfd9125b39b0.json) · PDF 67
+- [1.3.13.1 · Vertical service shaft for electrical risers](../records/08/0804198b03fbc0639a3608a739cdaec7d563106a2b4768a7a2f8085dfafbc9bc.json) · PDF 67
+- [1.3.13.1(a) · Electric supply feeder cables or riser mains](../records/94/946fbb88aefdc80d27f0fcd65fcd88cfefc59fa70ae6fd78d87decd8e0619e83.json) · PDF 67
+- [1.3.13.1(b) · Busbar Trunking](../records/30/30961a064ecd248c7ce3540da6c031bbc32f5ae70b1ee7e389bc8203d4017891.json) · PDF 67
+- [1.3.13.1(c) · telephone cables](../records/39/3909b853e20bd642fa2aef9ebddc0a105a6f65daf30e0fe9273e92c44475305d.json) · PDF 67
+- [1.3.13.1(d) · Data Cables](../records/b3/b35725cd727bf62c75c8fbc9db35631f8eef85c83a342fcc21d01fbc5b1c7dba.json) · PDF 67
+- [1.3.13.1(e) · fire alarm cables](../records/aa/aa2e95b686a79da8b1c3451ba6fc89583a486566aec4f480e3248c5897596a72.json) · PDF 67
+- [1.3.13.1(f) · CCTV cables](../records/f1/f1ef90760b48de4bf634916c890ff7f5279f216dfd487f96e21065bf116d9b5b.json) · PDF 67
+- [1.3.13.1(g) · Other signal cables](../records/57/57ae0bd0c1cf7b865feefcf5391858f3fd72eddd20137a9cf6f106b051dc9a09.json) · PDF 67
+- [1.3.13.1(h) · Area fuse/circuit breakers](../records/f1/f12e52f4b450aa6ca5e6aaadf3a7e11d104bc7e35e972f841e0d568f287aa957.json) · PDF 67
+- [1.3.13.1(i) · Floor Distribution board/sub-distribution boards for individual floors.](../records/b5/b51048349e59f9733caab0605e1bba9e0fd7a2aabd13beb1aa42a070593fe892.json) · PDF 67
+- [1.3.13.2 · LT Riser main cables](../records/77/77cb9193de97eb935a1d04c956e938739b4d029a97d0ae84f60513b4a901e79e.json) · PDF 68
+- [1.3.13.2(a) · LT Riser main cables 1.3.13.2(a)](../records/ed/eddf493438e018d5232c9244463eda45e13a8be26376120a69f356f1dc9ca2bb.json) · PDF 68
+- [1.3.13.2(b) · LT Riser main cables 1.3.13.2(b)](../records/59/59863598ea87f4572fae9bf480e3505801143e637431b97004d24477991549a6.json) · PDF 68
+- [1.3.13.2(c) · LT Riser main cables 1.3.13.2(c)](../records/ec/ec7568843d3f31f73c980f1dd36c726d778683c18572b54d9703a75421a5dd75.json) · PDF 68
+- [1.3.13.2(d) · LT Riser main cables 1.3.13.2(d)](../records/a0/a0e0ff538e77228e192e65f5dba96abdcd6d398e2adf934bcdb277121165c67c.json) · PDF 68
+- [1.3.13.2(e) · LT Riser main cables 1.3.13.2(e)](../records/8c/8c61ab41be1ed473d9cf9bd8e1dc17802042537b1101b3e825bf7c479801534f.json) · PDF 68
+- [1.3.13.2(f) · LT Riser main cables 1.3.13.2(f)](../records/8e/8e262052283e391f8f0cf2d26a468c16b153fbccf62ca6e4c005b4a412e1a70d.json) · PDF 68
+- [1.3.13.2(g) · LT Riser main cables 1.3.13.2(g)](../records/ca/caabadb651e32936fc9ddcfb2dce627e50f43c5e493715b70c20bfb1f194ae23.json) · PDF 68
+- [1.3.13.3 · LT Busbar Trunking](../records/f7/f72e595b05bfafcf37874dc5c052cc2faedc141875de525eeafb1d93cf56e212.json) · PDF 69
+- [1.3.13.3(a) · LT Busbar Trunking 1.3.13.3(a)](../records/f5/f5d5082e73faac3e878a9fc9d0b7e0a44efbc1d63ad94f9c0142ee3e05fa994e.json) · PDF 69
+- [1.3.13.3(b) · LT Busbar Trunking 1.3.13.3(b)](../records/f5/f520a7fda78f51b992ec618cf5e43085ec8fad3a4fc816e0b68ef3bafd8908fc.json) · PDF 69
+- [1.3.13.3(c) · LT Busbar Trunking 1.3.13.3(c)](../records/16/16d7b1828e17dd572f5bb3936982034ee5c16305e6e315deb2feb90c239c45b8.json) · PDF 69
+- [1.3.13.4 · LT Busducts](../records/46/4601c57ac1d8e5832ae76cac12b09d720c356c06bf5449af20d0c1f3c366b577.json) · PDF 69
+- [1.3.14 · L T Main Incoming Cable and Service Connection](../records/1a/1a1feaff44fb21ddd891ff5b0ddee24d69f093b88caede829a2cf657643b1a79.json) · PDF 70
+- [1.3.14(a) · L T Main Incoming Cable and Service Connection 1.3.14(a)](../records/3e/3eadb39fc94f37ce736d514616c975b3e6b12acb5ba327e6202de01e2de59df3.json) · PDF 70
+- [1.3.14(b) · L T Main Incoming Cable and Service Connection 1.3.14(b)](../records/17/176e4d904639ad039e5fee984e7c1bb8159d4c1f934130aadb4b7c973a3a9f4d.json) · PDF 70
+- [1.3.14(c) · L T Main Incoming Cable and Service Connection 1.3.14(c)](../records/41/41481a5382be402142d5e311274180938ae655792b665629ec52dbb2752748ae.json) · PDF 70
+- [1.3.14(d) · L T Main Incoming Cable and Service Connection 1.3.14(d)](../records/e7/e7a25be02801812aafb7c816c360c2b156c4b2e0ca1ae49add29c52027e42e42.json) · PDF 70
+- [1.3.14(e) · L T Main Incoming Cable and Service Connection 1.3.14(e)](../records/5e/5e1c9ef33c3edb52fb47003fb00c24f933131fddf630300bbaec137d43152dbc.json) · PDF 70
+- [1.3.14(f) · L T Main Incoming Cable and Service Connection 1.3.14(f)](../records/21/210bfc18f9161a3da5e7d978ede3002f11b1741b4ab23645668966c6acf0451c.json) · PDF 70
+- [1.3.14(g) · L T Main Incoming Cable and Service Connection 1.3.14(g)](../records/0c/0cedd9a93843877b8ce0c63024e4b632cbccd2ae272cad949fe29427dd0a9bff.json) · PDF 70
+- [1.3.14(h) · L T Main Incoming Cable and Service Connection 1.3.14(h)](../records/86/8602b3727c0aee9cd95cde8e5e9b51be6ae8d542565c6179244d7ecaf2c9e8df.json) · PDF 70
+- [1.3.14(i) · L T Main Incoming Cable and Service Connection 1.3.14(i)](../records/0f/0f260caf171a390591a152ad5ea027d596981c828ca257150b0ad85117c8eb8f.json) · PDF 71
+- [1.3.14(j) · L T Main Incoming Cable and Service Connection 1.3.14(j)](../records/47/47d4cc889d33d162deb7c74c3af8f69e96cd3a548095185423bb8c2f9258b355.json) · PDF 71

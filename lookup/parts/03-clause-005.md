@@ -1,0 +1,36 @@
+- [1.15.1 · Plantation of trees and shrubs within the open spaces of a plot aimed at](../records/3e/3ef7e78682f86eb2c1fc8beb281d56095660dfc8ff42acefc5db603d3ed05976.json) · PDF 38
+- [1.15.2 · Trees and shrubs shall be planted judiciously to meet the requirements of shade](../records/9a/9a247a1184bd3a994e8b927b2747dc6cb8113d5eea72a1207fbd2b4d48422964.json) · PDF 38
+- [1.15.3 · Species of trees shall be so chosen and planted that their roots do not endanger](../records/11/11cb749d31b87a1048a85ba9bd61880b6a36c12e71f2d26a91bc0476c55d08b2.json) · PDF 38
+- [1.16 · Damp-Proofing and Waterproofing](../records/d0/d055bb53d608e8f2504c52b6ab16b6c21c707605d97b5f39e9361c14a3029b9b.json) · PDF 38
+- [1.17 · Existing Buildings](../records/04/04ac5c59aaa97721ef3f936ba9e8bf6533873c83f6128e79720bf2784833ed17.json) · PDF 38
+- [1.17.1 · Existing buildings and structures in their present occupancy condition shall not](../records/2d/2d1f5b720891a32688701cd9ab0d321d3356484267253992be148fab9d3af1c9.json) · PDF 38
+- [1.17.2 · Any horizontal or vertical extension of an existing building or any change of us](../records/c8/c847469faaffea20c47f083aa9e8e47184a8c74884f005434d2ddcf0ca5b853b.json) · PDF 38
+- [1.17.3 · All buildings and structures, both new and existing shall be maintained in a saf](../records/5a/5ab109a9fb9304f29be6f226227911377f861b437ea7c3ecde9c0d49dd2cfbb9.json) · PDF 38
+- [1.17.4 · Any proposed change in an existing building or structure shall have to satisfy](../records/42/42eb2f1d0712f1fdb1c4c1ad95ecc52a2f599b63f7452179cc331b74907b5d89.json) · PDF 38
+- [1.18 · Buildings and Areas of Historical or Architectural Value](../records/8a/8af245e3458271987f48725eadca858d0810087bac1021829060172aa1906ed5.json) · PDF 39
+- [1.18.1 · Buildings and areas of Historical value are part of our heritage and cultural](../records/e1/e1aae5660fd24aa7ef4fd11d89c2d7383e6e9f2714387487ca80aa5566733062.json) · PDF 39
+- [1.18.2 · Repairs, alterations and additions necessary for the preservation, restoration,](../records/b7/b737d47690335730c9eb3a1aae5765e82b00666b647a9a76d5c9d07f058cd79b.json) · PDF 39
+- [1.19 · Ventilation, Lighting and Sanitation](../records/47/4710bf876e34037e32625edb2e618132002e7b245f103f42c8df56a20a531d65.json) · PDF 39
+- [1.19.1 · All rooms and interior spaces designated for human occupancy shall be](../records/89/89a9f1800d6adea334b152663f2ab30cd2646e39b2836c06e9520e9208d1e08d.json) · PDF 39
+- [1.19.2 · All buildings shall have water and sanitation facilities as per provisions of th](../records/c8/c8e9a2253809606384d6d572c5636be7de787a17751cb70924f0474242273395.json) · PDF 39
+- [1.19.3 · Every kitchen shall have facility for washing of utensils.](../records/42/42f9f05d08bede4129bd826f1c0c643ef93f94763a6eb372bffecdc5a1030169.json) · PDF 39
+- [1.19.4 · Every building or independent unit thereof shall be provided with at least one](../records/c5/c5e380ccca0e2256a4a8500827d5e75765df741a8b7ea92c61f588ad061f3071.json) · PDF 39
+- [1.19.5 · All naturally ventilated and illuminated interior spaces, staircases and other](../records/90/905c4313aa1336ff427c2f685c686dbea39ceddae0ead168d5f5978d776bc98c.json) · PDF 39
+- [1.19.6 · All habitable and non-habitable spaces within a building shall have the](../records/b9/b9faf1104093385d49b85dabbd6b0af5e08cdeea4ff255026ed2a3cd82b65685.json) · PDF 39
+- [1.19.6.1 · An enclosed staircase shall have windows not less than 1 m² in area on](../records/4c/4c493b7cabab3365ff24dcac1edc310b76188a454d5efd08afc53149650776f2.json) · PDF 40
+- [1.19.6.2 · Toilet and bathroom windows shall open to the exterior or an approved](../records/e7/e702af648e318fb6bd65ac1d7639d88920c23369d8f4f70a4c40e24f09ae5658.json) · PDF 40
+- [1.19.7 · The required minimum average intensity of illumination in a habitable space at](../records/c3/c32d5809abcaa9c7afb615e7cd96b5aa6f39ba02670d1bc971f25d66373f981a.json) · PDF 40
+- [1.19.7.1 · The required intensity of illumination for various tasks in a building shall be](../records/26/26bb3c798f5dd3de8a73418a11bc316c1fea785d4d9d9423bf8d793ad45de3c2.json) · PDF 40
+- [1.19.7.2 · Whenever the illumination achieved by daylight is not sufficient or occupancy](../records/08/08a1a702e62adb4b2b1df748ded903cf63083ccdfc8e35c5ba0008b3bb82516c.json) · PDF 40
+- [1.19.8 · Protected openings, when and where are installed shall not be normally operable](../records/78/78a2ca68d165a2c259e630e2b400165cfffb603dbfde8e54e6c23455f3275c35.json) · PDF 40
+- [1.19.9 · The requirements of opening areas specified in Sec 1.19.6 shall suffice for](../records/12/12328fd45f16ee44ae2241464e15d9cfe7e259ac98ed3a676734acce6dc3eddd.json) · PDF 40
+- [1.19.9.1 · To achieve the desired indoor air quality by natural means, an interior space](../records/ce/ce86b7b0611dc439681a737ee472790e2a3d9d31f1be3099f961cf5f36492e56.json) · PDF 41
+- [1.19.9.2 · Mechanical ventilation, when provided, shall conform to the requirements of](../records/04/046f4f0197eda52b0bdf8f0ab3aa63cf45a5b8f477bc7f347da3513263865ff6.json) · PDF 41
+- [1.20 · Air-Conditioning and Heating](../records/52/52ed2069df23bfb6c787fb85da1ca55be9b7c47b8247a0c1059c20871f940611.json) · PDF 41
+- [1.21 · Provision of Lifts and Escalators](../records/d0/d0e8fffd3819f17424a13ccc54fc67fa4742af9f836d0b534f93cc9b8d50f2b0.json) · PDF 41
+- [1.22 · Sound Insulation](../records/3b/3b39906e4df750b25b64291c74cf3a4e04f641268e9477d2fa79a56e750eb2d3.json) · PDF 41
+- [1.23 · Thermal Insulation](../records/70/7041eee33a96bd71138b15ac2a28aedcb63de41e169678f8f5e5071b415a379b.json) · PDF 41
+- [1.24 · Lightning Protection of Buildings](../records/7c/7ccbe14633af82e074c34e3ce1432adae41d7059b2cc805a2a12561b3cbc37d4.json) · PDF 41
+- [1.25 · Rat Proofing and Termite Proofing Of Buildings](../records/95/95db8430c65cfe3cf47345bf81ded1fdaff02c0d51789da6ae423867ee340fc5.json) · PDF 41
+- [1.26 · Requirements For Buildings In Flood Prone and Coastal Regions of](../records/96/96c793b75777b975ddfc063b64d5894e7c9ff2acc40b31e55f202b6abada6872.json) · PDF 42
+- [1.26.1 · Flood Prone Areas](../records/c4/c43bf91486a9832be45e8b33f93e457ac9e8fe9d85857c84cd7645abfa7248e1.json) · PDF 42

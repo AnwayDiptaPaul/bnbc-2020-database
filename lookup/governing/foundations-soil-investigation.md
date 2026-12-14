@@ -1,0 +1,39 @@
+# Boreholes, soil sampling and soil classification
+
+- Sample weight · Soil identification, natural moisture content test, mechanical analysis and index properties · Cohesive soil · [Evidence](../records/e7/e7709b2cc76dc979c866912c22771eba3feb694151abeb2a4caee7fc5a26c6c1.json)
+- Sample weight · Soil identification, natural moisture content test, mechanical analysis and index properties · Sand and gravel · [Evidence](../records/d8/d8095c8e5ace8fbc9b9727b62fd9a2bd968b7cb5d9bb75cf2d1c9b89ac95f0c4.json)
+- Sample weight · Chemical test · Cohesive soil · [Evidence](../records/5f/5ff4a8e58a9f2b4996ee4c5a228bffe9380e453b38bcf9406186216f1c726bbc.json)
+- Sample weight · Chemical test · Sand and gravel · [Evidence](../records/e0/e06323883d4255fdd243df367c028259db3c7e3901b2e05afa7b5c32f268e495.json)
+- Sample weight · Compaction test · Cohesive soil and sand · [Evidence](../records/07/0745abecd0600aeb6bc45d7b89cc8e6c40e5cc0e3d25980daea4edb6b0f34bf7.json)
+- Sample weight · Compaction test · Gravelly soil · [Evidence](../records/b2/b21e915ae35576de5466e5d762d7853d29e97ff6b9c077ff0bc8a990605254e3.json)
+- Sample weight · Comprehensive examination of construction materials including stabilization · Cohesive soil and sand · [Evidence](../records/1b/1bf8809e486f47df340dc2b9c980baffc2351ede776e488597a5df3397226fcd.json)
+- Sample weight · Comprehensive examination of construction materials including stabilization · Gravelly soil · [Evidence](../records/75/75ed8060ab16f71867e2ba490927b2707e15db244f05c09bd2a7ae0dfa3c4540.json)
+- Sample weight · Soil identification, natural moisture content test, mechanical analysis and index properties · [Cohesive soil](../records/e7/e7709b2cc76dc979c866912c22771eba3feb694151abeb2a4caee7fc5a26c6c1.json) · [Sand and gravel](../records/d8/d8095c8e5ace8fbc9b9727b62fd9a2bd968b7cb5d9bb75cf2d1c9b89ac95f0c4.json) · Identify the soil type.
+- Sample weight · Chemical test · [Cohesive soil](../records/5f/5ff4a8e58a9f2b4996ee4c5a228bffe9380e453b38bcf9406186216f1c726bbc.json) · [Sand and gravel](../records/e0/e06323883d4255fdd243df367c028259db3c7e3901b2e05afa7b5c32f268e495.json) · Identify the soil type.
+- Sample weight · Compaction test · [Cohesive soil and sand](../records/07/0745abecd0600aeb6bc45d7b89cc8e6c40e5cc0e3d25980daea4edb6b0f34bf7.json) · [Gravelly soil](../records/b2/b21e915ae35576de5466e5d762d7853d29e97ff6b9c077ff0bc8a990605254e3.json) · Identify the soil type.
+- Sample weight · Comprehensive examination of construction materials including stabilization · [Cohesive soil and sand](../records/1b/1bf8809e486f47df340dc2b9c980baffc2351ede776e488597a5df3397226fcd.json) · [Gravelly soil](../records/75/75ed8060ab16f71867e2ba490927b2707e15db244f05c09bd2a7ae0dfa3c4540.json) · Identify the soil type.
+- Boulder particle size and sieve · [Evidence](../records/36/3626f8dc69b6a37779bca7612eff3e071240309c26ce4622b926de68e43f9447.json)
+- Cobble particle size and sieve · [Evidence](../records/cc/cc1e55171154d1f601ac726ff6799d2c397f24d30f1b3f9f94e7d83ddc1c7299.json)
+- Coarse gravel particle size and sieve · [Evidence](../records/14/14d74bb4e475ef14dfb88a00a80c603f72fb77e66cb5f0d5cd73ae9f7c5410ec.json)
+- Medium gravel particle size and sieve · [Evidence](../records/31/31033949f88400113062e6a6bd3ea5317ca3a4f4add563d971cc7ffdd30082be.json)
+- Fine gravel particle size and sieve · [Evidence](../records/d7/d7cbce217ad737ffe556de91179b5da0b080ea980e98e04451574b0891cf970c.json)
+- Coarse sand particle size and sieve · [Evidence](../records/5a/5a22c334d6a2106f8cc4a8c4f2377c4ffc70d27783bf69d7833e62c60a3fd943.json)
+- Medium sand particle size and sieve · [Evidence](../records/71/71dd414ce56ad98f1648c4e16915bb78e42d25ba35f6b5c28fee5d8f013c6a84.json)
+- Fine sand particle size and sieve · [Evidence](../records/0d/0d6dfaefb55bfcc8f9f14b54b20a85e8467d8966dc92192d0a95a0986ccd4909.json)
+- Silt particle size and sieve · [Evidence](../records/25/25e9236fd9624269f9309963e1f4423df3b124bf47961699bf813396608e3ce0.json)
+- Clay particle size and sieve · [Evidence](../records/73/737f2fa1ace58644651ce599656b09ce332fbb82b576bb80dc90780f3e21feb8.json)
+- Required borehole logs and identification of soil samples · [Evidence](../records/3f/3fbf159f4a9b2fbc67f738b408d9d05b8b69a381008d06b77d17a8b4526dae77.json)
+- Typical borehole spacing for a multistoried building · [Evidence](../records/4a/4a67b5cb252bcfbe2afbe4a2bec32d52d349aaf6d436df7b4e809af8b24cbeec.json) · Identify the soil stratification. The unnumbered schedule is an approximate guide within the soil exploration rules.
+- Soil sample Class 1 · [Evidence](../records/0b/0b719eb64a581bd93bc3046e8022a7b387387cb1211cb462dbfc19f95020838b.json)
+- Soil sample Class 2 · [Evidence](../records/11/11c9f63dcd509bf500e722c6d6146d6a5e50d30233f5b3d47654f26a6b480866.json)
+- Soil sample Class 3 · [Evidence](../records/67/676f46e3ed9735b992eb3efb2684c7c26cc5e332ec4302309e22826fec7dfef7.json)
+- Soil sample Class 4 · [Evidence](../records/45/45ca3ca11b21ba9cf971630e8648fa4b8c08c7adb939a83435bf3deafcaaa93c.json)
+- Soil sample Class 5 · [Evidence](../records/5f/5fae4c0c104971b9c15b69ac9a83ada5d11c665fd6fe1925431c3cfa8788916b.json)
+- Undisturbed soil samples by quality class · [Class 1](../records/0b/0b719eb64a581bd93bc3046e8022a7b387387cb1211cb462dbfc19f95020838b.json) · [Class 2](../records/11/11c9f63dcd509bf500e722c6d6146d6a5e50d30233f5b3d47654f26a6b480866.json) · Identify the property or test required, particularly whether shear strength or compressibility is needed.
+- Organic soil classification by organic content · [Evidence](../records/6a/6a17a36a9e332c3a36db213c90202568038a36737d06261ee62c6c5b40d62580.json)
+- Dispersive soil classification by pinhole test · [Evidence](../records/e2/e2d5426c9a151a8a4c85217eb277b598433df3017e42507664139c8aeeb45588.json)
+- Soil sample quality classes and laboratory sample weights · [Evidence](../records/dc/dce2946cb54f93c30ebcf5727c2f50daf3ad7172de091b46f910944fb6d442a4.json)
+- Soil tube sampler taper and length-to-diameter limits · [Evidence](../records/28/28c867dc02818ba811440d74fd8f8a71cea8c19aa4145b82bca46de41bb85581.json)
+- Soil Sample Quality Classes and Recommended Laboratory Uses · [Evidence](../records/31/312302bf88082f061c0450d809f697c6bc01a54792ee0c0c9ccb46bd8bfe8d13.json)
+- Soil Sample Weight for Laboratory Tests · [Evidence](../records/98/980154951a4b80a2325f9f840a8734844feb1f1ab161222437185c061af05ded.json)
+- Soil particle-size ranges and retained sieve · [Evidence](../records/fc/fcf0ff7d7fd9ed241940e9a95ee5928781fa614abebdc116856bbecd2ac814ba.json)

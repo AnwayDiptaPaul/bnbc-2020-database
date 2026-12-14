@@ -1,0 +1,1832 @@
+{
+  "clean_text": "3210 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n2.5.7.4 Vertical distribution of lateral forces\nIn the absence of a more rigorous procedure, the total seismic lateral force at\nthe base level, in other words the base shear V, shall be considered as the sum of\nlateral forces &(cid:27) induced at different floor levels, these forces may be calculated\nk\nas: F  V w x h x\nx n\nw h k (6.2.41)\ni i\ni1\nWhere,\n&(cid:27) 5 Part of base shear force induced at leve xl\n[(cid:11) and [(cid:27) 5 Part of the total effective seismic weight of the structure\nW( ) assigned to leveil orx\nℎ (cid:11) and ℎ(cid:27) 5 the height from the base to leveil orx\n\nm 51 For structure period 0.5s\n5 2 for structure period ≥ 2.5s\n5 linear interpolation between 1 and 2 for other periods.\nn 5 number of stories\n2.5.7.5 Storey shear and its horizontal distribution\nThe design storey shear (cid:21)(cid:27), at any storey (cid:28) is the sum of the forces &(cid:27) in that\nstorey and all other stories above it, given by Eq. 6.2.42:\nn\nV  F\nx i\nix (6.2.42)\nWhere, &(cid:11) 5 Portion of base shear induced at leveil , as determined by Eq. 6.2.41.\nIf the floor diaphragms can be considered to be infinitely rigid in the horizontal\nplane, the shear (cid:21)(cid:27) shall be distributed to the various elements of the lateral\nforce resisting system in proportion to their relative lateral stiffness. For flexible\ndiaphragms, the distribution of forces to the vertical elements shall account for\nthe position and distribution of the masses supported.\nAllowance shall also be made for the increased shear arising due to horizontal\ntorsional moment as specified in Sec 2.5.7.6\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25666,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25666,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "3210evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "3210 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        114.04032,
+        327.09506,
+        124.60032
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            114.04032,
+            327.09506,
+            124.60032
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.5.7.4Verticaldistributionoflateralforces"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 42,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "2.5.7.4 Vertical distribution of lateral forces"
+    },
+    {
+      "bbox": [
+        125.9999,
+        135.04032,
+        486.08966,
+        145.60062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            135.04032,
+            486.08966,
+            145.60062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Intheabsenceofamorerigorousprocedure,thetotalseismiclateralforceat"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "In the absence of a more rigorous procedure, the total seismic lateral force at"
+    },
+    {
+      "bbox": [
+        125.9999,
+        150.04062,
+        486.08093,
+        160.60062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            150.04062,
+            486.08093,
+            160.60062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "thebaselevel,inotherwordsthebaseshearV,shallbeconsideredasthesumof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "the base level, in other words the base shear V, shall be considered as the sum of"
+    },
+    {
+      "bbox": [
+        125.9999,
+        165.04062,
+        486.09476,
+        175.60062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            165.04062,
+            194.4804,
+            175.60062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "lateralforces&"
+        },
+        {
+          "bbox": [
+            192.48035,
+            165.48462,
+            196.93982,
+            173.04462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            200.2785,
+            165.04062,
+            486.09476,
+            175.60062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "inducedatdifferentfloorlevels,theseforcesmaybecalculated"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 70,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "lateral forces &(cid:27) induced at different floor levels, these forces may be calculated"
+    },
+    {
+      "bbox": [
+        259.55982,
+        173.89291,
+        263.96678,
+        182.77691
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            259.55982,
+            173.89291,
+            263.96678,
+            182.77691
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.884,
+          "text": "k"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.884
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "k"
+    },
+    {
+      "bbox": [
+        125.9999,
+        177.50846,
+        258.50075,
+        195.32746
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            180.04062,
+            138.50212,
+            190.60062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "as:"
+        },
+        {
+          "bbox": [
+            199.67802,
+            184.46846,
+            205.38984,
+            195.32746
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.859,
+          "text": "F"
+        },
+        {
+          "bbox": [
+            213.47954,
+            184.43588,
+            219.4298,
+            195.29489
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.859,
+          "text": ""
+        },
+        {
+          "bbox": [
+            221.15892,
+            177.50846,
+            242.96901,
+            195.32746
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.859,
+          "text": "Vw"
+        },
+        {
+          "bbox": [
+            244.07751,
+            181.81291,
+            248.05885,
+            190.69691
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.884,
+          "text": "x"
+        },
+        {
+          "bbox": [
+            248.99892,
+            177.50846,
+            254.74326,
+            188.36746
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.859,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            254.51941,
+            181.81291,
+            258.50075,
+            190.69691
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.884,
+          "text": "x"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 2,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.884
+        },
+        {
+          "characters": 4,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.859
+        },
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 10.859
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "as: F  V w x h x"
+    },
+    {
+      "bbox": [
+        205.43984,
+        188.77291,
+        239.70356,
+        200.53691
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            205.43984,
+            188.77291,
+            239.70356,
+            200.53691
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.884,
+          "text": "xn"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.884
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "x n"
+    },
+    {
+      "bbox": [
+        232.1999,
+        197.05291,
+        450.05608,
+        213.9315
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            232.1999,
+            200.1115,
+            242.03484,
+            213.9315
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 13.82,
+          "text": ""
+        },
+        {
+          "bbox": [
+            243.59946,
+            200.66846,
+            260.86361,
+            211.52746
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.859,
+          "text": "wh"
+        },
+        {
+          "bbox": [
+            263.39951,
+            197.05291,
+            267.80647,
+            205.93691
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.884,
+          "text": "k"
+        },
+        {
+          "bbox": [
+            413.75891,
+            198.64052,
+            450.05608,
+            209.20052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(6.2.41)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.884
+        },
+        {
+          "characters": 2,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.859
+        },
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 13.82
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "w h k (6.2.41)"
+    },
+    {
+      "bbox": [
+        252.00047,
+        204.97291,
+        262.56266,
+        213.85691
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            252.00047,
+            204.97291,
+            262.56266,
+            213.85691
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.884,
+          "text": "ii"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.884
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "i i"
+    },
+    {
+      "bbox": [
+        231.3595,
+        214.06626,
+        243.83276,
+        222.97691
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            231.3595,
+            214.09291,
+            233.76249,
+            222.97691
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.884,
+          "text": "i"
+        },
+        {
+          "bbox": [
+            234.83987,
+            214.06626,
+            239.70792,
+            222.95026
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 8.884,
+          "text": ""
+        },
+        {
+          "bbox": [
+            239.3992,
+            214.06626,
+            243.83276,
+            222.95026
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.884,
+          "text": "1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.884
+        },
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 8.884
+        },
+        {
+          "characters": 1,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.884
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "i1"
+    },
+    {
+      "bbox": [
+        132.83827,
+        260.20052,
+        165.23518,
+        270.76052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            132.83827,
+            260.20052,
+            165.23518,
+            270.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        161.99906,
+        281.92048,
+        367.94685,
+        292.48052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99906,
+            281.92052,
+            168.43896,
+            292.48052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "&"
+        },
+        {
+          "bbox": [
+            166.43961,
+            282.36452,
+            170.89908,
+            289.92452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            174.35953,
+            281.92052,
+            359.86418,
+            292.48052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5Partofbaseshearforceinducedatleve"
+        },
+        {
+          "bbox": [
+            359.25207,
+            281.92048,
+            367.94685,
+            292.48041
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993,
+          "text": "x"
+        },
+        {
+          "bbox": [
+            359.88074,
+            281.92052,
+            362.73707,
+            292.48052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "l"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 36,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "&(cid:27) 5 Part of base shear force induced at leve xl"
+    },
+    {
+      "bbox": [
+        161.9999,
+        303.88052,
+        486.10516,
+        314.44052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.9999,
+            303.88052,
+            169.78891,
+            314.44052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "["
+        },
+        {
+          "bbox": [
+            169.43974,
+            304.32452,
+            172.08826,
+            311.88452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            179.3999,
+            303.88052,
+            207.34891,
+            314.44052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "and["
+        },
+        {
+          "bbox": [
+            206.63942,
+            304.32452,
+            211.09889,
+            311.88452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            214.67912,
+            303.88052,
+            486.10516,
+            314.44052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5Partofthetotaleffectiveseismicweightofthestructure"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 56,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "[(cid:11) and [(cid:27) 5 Part of the total effective seismic weight of the structure"
+    },
+    {
+      "bbox": [
+        160.77436,
+        319.84048,
+        279.62914,
+        330.40052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            160.77436,
+            319.84048,
+            174.08559,
+            330.40041
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993,
+          "text": "W"
+        },
+        {
+          "bbox": [
+            161.9984,
+            319.84052,
+            254.02531,
+            330.40052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "()assignedtoleve"
+        },
+        {
+          "bbox": [
+            253.53436,
+            319.84048,
+            260.06847,
+            330.40041
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993,
+          "text": "i"
+        },
+        {
+          "bbox": [
+            254.04178,
+            319.84052,
+            274.36132,
+            330.40052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "lor"
+        },
+        {
+          "bbox": [
+            270.93436,
+            319.84048,
+            279.62914,
+            330.40041
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993,
+          "text": "x"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 19,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "W( ) assigned to leveil orx"
+    },
+    {
+      "bbox": [
+        161.99865,
+        341.92048,
+        385.58904,
+        352.48052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99865,
+            341.92052,
+            167.84832,
+            352.48052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "ℎ"
+        },
+        {
+          "bbox": [
+            167.87946,
+            342.36452,
+            170.52797,
+            349.92452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            175.6799,
+            341.92052,
+            200.72956,
+            352.48052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "andℎ"
+        },
+        {
+          "bbox": [
+            200.75971,
+            342.36452,
+            205.21918,
+            349.92452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            208.67963,
+            341.92052,
+            359.98151,
+            352.48052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5theheightfromthebasetoleve"
+        },
+        {
+          "bbox": [
+            359.49436,
+            341.92048,
+            366.02847,
+            352.48041
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993,
+          "text": "i"
+        },
+        {
+          "bbox": [
+            359.99808,
+            341.92052,
+            380.32132,
+            352.48052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "lor"
+        },
+        {
+          "bbox": [
+            376.89426,
+            341.92048,
+            385.58904,
+            352.48041
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993,
+          "text": "x"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 35,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "ℎ (cid:11) and ℎ(cid:27) 5 the height from the base to leveil orx"
+    },
+    {
+      "bbox": [
+        283.67962,
+        347.90279,
+        289.44358,
+        358.42179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            283.67962,
+            347.90279,
+            289.44358,
+            358.42179
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.519,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 10.519
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": ""
+    },
+    {
+      "bbox": [
+        161.99726,
+        362.20052,
+        310.05433,
+        372.76052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99726,
+            362.20052,
+            310.05433,
+            372.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "m51Forstructureperiod0.5s"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "m 51 For structure period 0.5s"
+    },
+    {
+      "bbox": [
+        170.99813,
+        382.24052,
+        309.09098,
+        392.80052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            170.99813,
+            382.24052,
+            309.09098,
+            392.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "52forstructureperiod≥2.5s"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "5 2 for structure period ≥ 2.5s"
+    },
+    {
+      "bbox": [
+        170.99837,
+        402.16052,
+        425.88684,
+        412.72052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            170.99837,
+            402.16052,
+            425.88684,
+            412.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5linearinterpolationbetween1and2forotherperiods."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 48,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "5 linear interpolation between 1 and 2 for other periods."
+    },
+    {
+      "bbox": [
+        156.33436,
+        422.20048,
+        259.89182,
+        432.76052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            156.33436,
+            422.20048,
+            165.81963,
+            432.76041
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993,
+          "text": "n"
+        },
+        {
+          "bbox": [
+            170.15766,
+            422.20052,
+            259.89182,
+            432.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5numberofstories"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 16,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "n 5 number of stories"
+    },
+    {
+      "bbox": [
+        125.99962,
+        442.24052,
+        355.32123,
+        452.80052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99962,
+            442.24052,
+            355.32123,
+            452.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.5.7.5Storeyshearanditshorizontaldistribution"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 46,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "2.5.7.5 Storey shear and its horizontal distribution"
+    },
+    {
+      "bbox": [
+        125.99962,
+        462.16052,
+        486.08219,
+        472.72052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99962,
+            462.16052,
+            245.86713,
+            472.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Thedesignstoreyshear(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)"
+        },
+        {
+          "bbox": [
+            243.36021,
+            462.60452,
+            247.81969,
+            470.16452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            248.52039,
+            462.16052,
+            448.75941,
+            472.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ",atanystorey(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)isthesumoftheforces&"
+        },
+        {
+          "bbox": [
+            446.76002,
+            462.60452,
+            451.21949,
+            470.16452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            455.51825,
+            462.16052,
+            486.08219,
+            472.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "inthat"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 74,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "The design storey shear (cid:21)(cid:27), at any storey (cid:28) is the sum of the forces &(cid:27) in that"
+    },
+    {
+      "bbox": [
+        125.99763,
+        476.20042,
+        375.38683,
+        486.76052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99763,
+            476.20042,
+            375.38683,
+            486.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "storeyandallotherstoriesaboveit,givenbyEq.6.2.42:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 49,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "storey and all other stories above it, given by Eq. 6.2.42:"
+    },
+    {
+      "bbox": [
+        225.6014,
+        479.72362,
+        230.21501,
+        488.36362
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            225.6014,
+            479.72362,
+            230.21501,
+            488.36362
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.64,
+          "text": "n"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.64
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "n"
+    },
+    {
+      "bbox": [
+        198.95961,
+        487.9297,
+        239.17207,
+        501.3697
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.95961,
+            488.57424,
+            204.99655,
+            499.09324
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.519,
+          "text": "V"
+        },
+        {
+          "bbox": [
+            213.12115,
+            488.54269,
+            218.88511,
+            499.06169
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.519,
+          "text": ""
+        },
+        {
+          "bbox": [
+            222.96042,
+            487.9297,
+            232.52494,
+            501.3697
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 13.44,
+          "text": ""
+        },
+        {
+          "bbox": [
+            233.63909,
+            488.57424,
+            239.17207,
+            499.09324
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.519,
+          "text": "F"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.519
+        },
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 10.519
+        },
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 13.44
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "V  F"
+    },
+    {
+      "bbox": [
+        205.31954,
+        492.68362,
+        241.01749,
+        501.32362
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            205.31954,
+            492.68362,
+            241.01749,
+            501.32362
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.64,
+          "text": "xi"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.64
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "x i"
+    },
+    {
+      "bbox": [
+        220.91877,
+        501.5377,
+        450.05696,
+        512.80042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            220.91877,
+            501.56362,
+            223.25576,
+            510.20362
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.64,
+          "text": "i"
+        },
+        {
+          "bbox": [
+            224.40068,
+            501.5377,
+            229.13503,
+            510.1777
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 8.64,
+          "text": ""
+        },
+        {
+          "bbox": [
+            230.16171,
+            501.56362,
+            234.0337,
+            510.20362
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.64,
+          "text": "x"
+        },
+        {
+          "bbox": [
+            413.75921,
+            502.24042,
+            450.05696,
+            512.80042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(6.2.42)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 2,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.64
+        },
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 8.64
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "ix (6.2.42)"
+    },
+    {
+      "bbox": [
+        125.9995,
+        534.16038,
+        485.76503,
+        544.72042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9995,
+            534.16042,
+            166.9962,
+            544.72042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Where,&"
+        },
+        {
+          "bbox": [
+            165.84021,
+            534.60442,
+            168.48873,
+            542.16442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            172.08033,
+            534.16042,
+            347.14477,
+            544.72042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5Portionofbaseshearinducedatleve"
+        },
+        {
+          "bbox": [
+            346.65436,
+            534.16038,
+            353.18847,
+            544.72031
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993,
+          "text": "i"
+        },
+        {
+          "bbox": [
+            347.16134,
+            534.16042,
+            485.76503,
+            544.72042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "l,asdeterminedbyEq.6.2.41."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 65,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "Where, &(cid:11) 5 Portion of base shear induced at leveil , as determined by Eq. 6.2.41."
+    },
+    {
+      "bbox": [
+        125.99821,
+        554.20042,
+        486.09856,
+        564.76042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99821,
+            554.20042,
+            486.09856,
+            564.76042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Ifthefloordiaphragmscanbeconsideredtobeinfinitelyrigidinthehorizontal"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "If the floor diaphragms can be considered to be infinitely rigid in the horizontal"
+    },
+    {
+      "bbox": [
+        125.99821,
+        568.24042,
+        485.98131,
+        578.80042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99821,
+            568.24042,
+            210.94821,
+            578.80042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "plane,theshear(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)"
+        },
+        {
+          "bbox": [
+            208.44027,
+            568.68442,
+            212.89974,
+            576.24442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            217.43845,
+            568.24042,
+            485.98131,
+            578.80042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "shallbedistributedtothevariouselementsofthelateral"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 72,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "plane, the shear (cid:21)(cid:27) shall be distributed to the various elements of the lateral"
+    },
+    {
+      "bbox": [
+        126.00021,
+        582.16042,
+        486.11268,
+        592.72042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00021,
+            582.16042,
+            486.11268,
+            592.72042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "forceresistingsysteminproportiontotheirrelativelateralstiffness.Forflexible"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "force resisting system in proportion to their relative lateral stiffness. For flexible"
+    },
+    {
+      "bbox": [
+        125.99943,
+        596.20042,
+        486.16945,
+        606.76042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99943,
+            596.20042,
+            486.16945,
+            606.76042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "diaphragms,thedistributionofforcestotheverticalelementsshallaccountfor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "diaphragms, the distribution of forces to the vertical elements shall account for"
+    },
+    {
+      "bbox": [
+        125.99943,
+        610.24042,
+        368.1648,
+        620.80042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99943,
+            610.24042,
+            368.1648,
+            620.80042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "thepositionanddistributionofthemassessupported."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 47,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "the position and distribution of the masses supported."
+    },
+    {
+      "bbox": [
+        125.99943,
+        630.16042,
+        486.09479,
+        640.72042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99943,
+            630.16042,
+            486.09479,
+            640.72042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Allowanceshallalsobemadefortheincreasedsheararisingduetohorizontal"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "Allowance shall also be made for the increased shear arising due to horizontal"
+    },
+    {
+      "bbox": [
+        125.99943,
+        644.20042,
+        321.08648,
+        654.76042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99943,
+            644.20042,
+            321.08648,
+            654.76042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "torsionalmomentasspecifiedinSec2.5.7.6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "torsional moment as specified in Sec 2.5.7.6"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 37,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 162,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "3210 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   2.5.7.4 Vertical distribution of lateral  forces  In the absence of a more rigorous procedure, the total seismic lateral force at the base level, in other words the base shear V, shall be considered as the sum of lateral forces &(cid:27) induced at different floor levels, these forces may be calculated as:                                                                                                                               nikiikxxxhwhwVF1                 (6.2.41)    Where,  &(cid:27)5 Part of base shear force induced at level x [(cid:11)  and [(cid:27)5 Part of the total effective seismic weight of the structure (W) assigned to level i or x ℎ(cid:11)  and ℎ(cid:27)5 the height from the base to level i or x m51 For structure period  0.5s 5 2 for structure period ≥ 2.5s 5 linear interpolation between 1 and 2 for other periods. n 5 number of stories 2.5.7.5 Storey shear and its horizontal distribution  The design storey shear (cid:21)(cid:27), at any storey (cid:28) is the sum of the forces &(cid:27) in that storey and all other stories above it, given by Eq. 6.2.42: nxiixFV (6.2.42) Where, &(cid:11)5 Portion of base shear induced at level i, as determined by Eq. 6.2.41.  If the floor diaphragms can be considered to be infinitely rigid in the horizontal plane, the shear (cid:21)(cid:27) shall be distributed to the various elements of the lateral force resisting system in proportion to their relative lateral stiffness. For flexible diaphragms, the distribution of forces to the vertical elements shall account for the position and distribution of the masses supported.  Allowance shall also be made for the increased shear arising due to horizontal torsional moment as specified in Sec 2.5.7.6 BNBC 2020Part VIChapter 2",
+  "raw_text": "3210 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n2.5.7.4 Vertical distribution of lateral forces\nIn the absence of a more rigorous procedure, the total seismic lateral force at\nthe base level, in other words the base shear V, shall be considered as the sum of\nlateral forces &(cid:27) induced at different floor levels, these forces may be calculated\nk\nas: F  V w x h x\nx n\nw h k (6.2.41)\ni i\ni1\nWhere,\n&(cid:27) 5 Part of base shear force induced at leve xl\n[(cid:11) and [(cid:27) 5 Part of the total effective seismic weight of the structure\nW( ) assigned to leveil orx\nℎ (cid:11) and ℎ(cid:27) 5 the height from the base to leveil orx\n\nm 51 For structure period 0.5s\n5 2 for structure period ≥ 2.5s\n5 linear interpolation between 1 and 2 for other periods.\nn 5 number of stories\n2.5.7.5 Storey shear and its horizontal distribution\nThe design storey shear (cid:21)(cid:27), at any storey (cid:28) is the sum of the forces &(cid:27) in that\nstorey and all other stories above it, given by Eq. 6.2.42:\nn\nV  F\nx i\nix (6.2.42)\nWhere, &(cid:11) 5 Portion of base shear induced at leveil , as determined by Eq. 6.2.41.\nIf the floor diaphragms can be considered to be infinitely rigid in the horizontal\nplane, the shear (cid:21)(cid:27) shall be distributed to the various elements of the lateral\nforce resisting system in proportion to their relative lateral stiffness. For flexible\ndiaphragms, the distribution of forces to the vertical elements shall account for\nthe position and distribution of the masses supported.\nAllowance shall also be made for the increased shear arising due to horizontal\ntorsional moment as specified in Sec 2.5.7.6\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

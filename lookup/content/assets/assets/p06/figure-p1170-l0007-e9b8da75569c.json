@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    131.3999,
+    433.6951,
+    407.79641,
+    442.6951
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 7,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.D.8:at:pdf-1170-line-0007-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.D.8",
+  "official_reference_id": "bnbc:2020:p06:figure:6.D.8",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1170,
+  "raw_line_sha256": "964513b3aa386bf54b9d5c7a534b992005229063745fb30d638bd83cac507b2f",
+  "raw_page": "raw/part-06/page-1170.json",
+  "raw_page_sha256": "57d93a94742fbd942255410b11a228feee92a9ba348eb63daf0019b6c7c14210",
+  "raw_text": "Figure 6.D.8 Friction cone Figure 6.D.9 Assembly of cone",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1170-l0007-e9b8da75569c.png",
+    "pdf_page": 1170,
+    "pixel_bbox": [
+      394,
+      588,
+      1224,
+      1329
+    ],
+    "pixels": [
+      830,
+      741
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "ea0f6deaf473b8cfc05f4c6fe95319a00cf6fdd8d25646bcf39148456f6fba2d",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    131.3999,
+    196.32,
+    407.79641,
+    442.6951
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:D:clause:D.7.3"
+  ],
+  "text_offset": 0
+}

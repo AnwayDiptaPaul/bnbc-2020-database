@@ -1,0 +1,30 @@
+{
+  "label": "Table 6.9.5",
+  "pdf_page": 695,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/14/p0695.webp",
+  "columns": [
+    "wire diameter mm",
+    "minimum tensile strength N/mm²",
+    "minimum elongation percent"
+  ],
+  "rows": [
+    [
+      3,
+      650,
+      2.0
+    ],
+    [
+      4,
+      600,
+      2.5
+    ],
+    [
+      5,
+      550,
+      3.0
+    ]
+  ],
+  "scope": "Cold-drawn wire in §9.16.3. Preserve exact tested wire diameter and property basis.",
+  "verification": "Read all three rows and both minimum-property units from the rendered table."
+}

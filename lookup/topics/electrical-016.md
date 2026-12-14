@@ -1,0 +1,42 @@
+# electrical
+
+- [Over-current and Short Circuit Protection of Circuits](../records/9f/9f0e3a1389d734d61fb1ece72095346af87438a95695a59bd68d1eaa998172c1.json) · `bnbc:2020:p08:chapter:1:clause:1.3.30`
+- [Pedestal fans and table fans](../records/1a/1abd5635b1a15270bd7fb17968b7616bd2de6b5d54485580921bfa0f6f5d69a1.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.5:marker:c:pdf-0050-line-0002`
+- [Pendant and cord limit](../records/a3/a38219f19fb191f12a5171877004eebe09deeba4a7583c0f12047e7078f7332e.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.3:marker:b:pdf-0047-line-0022`
+- [Periodic inspection and testing](../records/15/15061ca05522f70fc4c6d744a5a1300d4c677f67aba04249b9031bdb75b10bb2.json) · `bnbc:2020:p08:chapter:1:clause:1.3.42.2`
+- [Phase and neutral cables shall be of the same size](../records/8c/8c91bfcf33145a244ac9d183ed7fea8cfaaffccbc37a888f2f5f53fb2e645a16.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.2:marker:b:pdf-0064-line-0033`
+- [Planning the Brightness Pattern](../records/1c/1cb099ba1b11a0bf37607ba1d95b0161c938514a1e18fc55958ec52c7c39dc95.json) · `bnbc:2020:p08:chapter:1:clause:1.2.2`
+- [Planning the Brightness Pattern (a)](../records/d1/d197db5ba594c571c68057919957f6b6e0f5968466228a6cf094bd0a60bd6b66.json) · `bnbc:2020:p08:chapter:1:clause:1.2.2:marker:a:pdf-0015-line-0004`
+- [Planning the Brightness Pattern (b)](../records/55/55a7e2955f55b911cfe289b8bb692d273b1b8f8390263fad6aba5a5c47f8f067.json) · `bnbc:2020:p08:chapter:1:clause:1.2.2:marker:b:pdf-0015-line-0005`
+- [Planning the Brightness Pattern (c)](../records/a7/a74fa850017039e176e91ca0baed2c301405eba4e5d0de32c79d0e01bbb16c51.json) · `bnbc:2020:p08:chapter:1:clause:1.2.2:marker:c:pdf-0015-line-0006`
+- [Precautions regarding Rotating Machines](../records/e9/e98b38096b7a0abe369ba182d1743d771b3a51e893a84c173cc772bb968c7008.json) · `bnbc:2020:p08:chapter:1:clause:1.3.22`
+- [Preparation of detailed circuit diagram](../records/9e/9eef582f7235c24ba656e4fece693e4ad64fa3e6c2f09ab1ee33449f62325f6f.json) · `bnbc:2020:p08:chapter:1:clause:1.3.5.6`
+- [Preparation of electrical distribution and wiring design drawing by an](../records/9c/9cc41d02d91637fa6c98051cc391c00a414a7bff3edd6cc1a41cee541bc61b20.json) · `bnbc:2020:p08:chapter:1:clause:1.3.5.7`
+- [Protection zone](../records/f2/f2dc40035fdae84576dc6c179562a23a61eb6d267831687329f8806a2570e4eb.json) · `bnbc:2020:p08:chapter:1:clause:1.3.33.8`
+- [Provision for standby power supply](../records/b3/b31d217611950f89f365738c6ba8d3d109c6677869b6ccb781ff5dd7aba93ac1.json) · `bnbc:2020:p08:chapter:1:clause:1.3.19.1`
+- [Pull boxes](../records/67/67b52a2278498f2dccd7a528ad93eac184fd019c058a5f8bca30f380349d3fbe.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.1:marker:e:pdf-0063-line-0009`
+- [PVC channels](../records/61/61cb0dd217fc2c0e4799700fca391ba4709b709033cd8169a49e7d91feed028e.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.1:marker:b:pdf-0062-line-0024`
+- [PVC conduits](../records/7f/7f755514e84d2cb973995d55c64a70ece58745685d0c569ee92a8910ad0e1463.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.1:marker:a:pdf-0062-line-0006`
+- [PVC flexible pipes/conduits](../records/27/27722e69feab9db87c6746bd6621c7f95893370452261643f8fde2233aa65368.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.1:marker:c:pdf-0062-line-0031`
+- [Qualification of the Contractor of Electrical and Electronic Engineering](../records/4c/4c41f9e5f3e9eda5aa682f8ca21ffc25ba804dee436b49e84ef457cc77d0d113.json) · `bnbc:2020:p08:chapter:1:clause:1.3.41`
+- [Related Codes and Standards](../records/d5/d5f1c8ee5bbb5fea5fa3cc5cf7e36f4a1ddaf6028c43ec8d2ba6d438b8092bc1.json) · `bnbc:2020:p08:chapter:1:clause:1.4`
+- [Required operating periods](../records/70/70c68623b37959123c2e5a8f05a2a9293090ce0d3440c07c57911aaf884c69f8.json) · `bnbc:2020:p08:chapter:1:clause:1.2.7.1:marker:a:pdf-0035-line-0015`
+- [Restriction on installation of two socket outlets in room fed from two phases](../records/ad/adf568012e51d99600c1415f38821039c0b69f8def4ad3685808cd741aafd782.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.2:marker:i:pdf-0047-line-0002`
+- [Restriction on mounting socket outlets in wet places](../records/1f/1f75db0a71197450df079d260d00b1b4b48221c1353cbbe0714ed5512bf7435f.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.2:marker:f:pdf-0046-line-0002`
+- [Restriction on the use of plastic/PVC insulated flexible chords/cables](../records/48/48d0c0d378ffcdf426793b6b01422a2dba0242caf5b824f855c4482cae1fdce0.json) · `bnbc:2020:p08:chapter:1:clause:1.3.6.6`
+- [Risk assessment](../records/18/18461d5a24ee8b8eca77d3bd008aeb24ff63783ab54aa87a48426ee045b3a2b0.json) · `bnbc:2020:p08:chapter:1:clause:1.3.33.5`
+- [Round pin socket outlets of 15 A/20 A rating](../records/2a/2a808214c06e4e61ed2bbf46f65fba3101f67f697efcafc53c4c05279b674b82.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.2:marker:c:pdf-0045-line-0007`
+- [Scope](../records/b9/b980ba07fa5951332c82f4afa73fd5417ff09e7fa1eecf0c6588d2f323215816.json) · `bnbc:2020:p08:chapter:1:clause:1.1.1`
+- [Scope (a)](../records/4b/4ba4307a1e0df707c507aee5a05175cac9f6ee4705fa7b953943cede4156fd32.json) · `bnbc:2020:p08:chapter:1:clause:1.1.1:marker:a:pdf-0007-line-0018`
+- [Scope (b)](../records/22/228d1660596503f1b0350a01c3e0163eecb7bbb167998a4ca2dfbfc947530540.json) · `bnbc:2020:p08:chapter:1:clause:1.1.1:marker:b:pdf-0007-line-0019`
+- [Scope (c)](../records/dc/dcb838fbeb41993a560ad107b5e5a3ca6860a9658545447e61442a2343035a51.json) · `bnbc:2020:p08:chapter:1:clause:1.1.1:marker:c:pdf-0007-line-0020`
+- [Scope (d)](../records/0d/0db43817c3ca29f531f30bc16cfa72d69a60d7406e016920f6a320c41fa59fef.json) · `bnbc:2020:p08:chapter:1:clause:1.1.1:marker:d:pdf-0007-line-0021`
+- [Scope (e)](../records/cc/cce2f018373992c98adb7eb879fae5cb33e892ababeba9c1d1d3a6a4b0b42119.json) · `bnbc:2020:p08:chapter:1:clause:1.1.1:marker:e:pdf-0007-line-0022`
+- [Scope (f)](../records/4b/4b917e390f1523e212908bdfc59212e3f5ba5868df4891a5b541c3239f356730.json) · `bnbc:2020:p08:chapter:1:clause:1.1.1:marker:f:pdf-0007-line-0023`
+- [Scope (g)](../records/a8/a820f474a9629166a984935ce01bb92c7c82a35ce89aadc3391b76fc41f2ab61.json) · `bnbc:2020:p08:chapter:1:clause:1.1.1:marker:g:pdf-0007-line-0024`
+- [Scope (h)](../records/1d/1d25791e3a6280966495a4ce199fae5fa5fa6b1805482e7fa5c0c4a788825933.json) · `bnbc:2020:p08:chapter:1:clause:1.1.1:marker:h:pdf-0007-line-0025`
+- [Scope (i)](../records/3f/3f53049602428f94cab45c8ebd0a3389f6f0ada1e290a9c0a1f0e60e06586e86.json) · `bnbc:2020:p08:chapter:1:clause:1.1.1:marker:i:pdf-0007-line-0026`
+- [Scope (j)](../records/03/03fd9cde04e12e9e72e33241f290ea22b0e464eaaa6ead70fa3d491b8cb93756.json) · `bnbc:2020:p08:chapter:1:clause:1.1.1:marker:j:pdf-0007-line-0027`
+- [Scope (k)](../records/04/0405017f736ef7e92b9e035bbe509b03bb7a58f8aa0baf80e53b2e924bf8fd23.json) · `bnbc:2020:p08:chapter:1:clause:1.1.1:marker:k:pdf-0007-line-0028`
+- [Scope (l)](../records/e8/e8f991f2bdb59036009845424c1420d39f4b80d1807c8c35d50808252040b930.json) · `bnbc:2020:p08:chapter:1:clause:1.1.1:marker:l:pdf-0007-line-0029`
+- [Scope (m)](../records/63/63998d9621db9ee7eef1f1f7349bd9f80db8fb151d64fcafcafb2dd2d60966c7.json) · `bnbc:2020:p08:chapter:1:clause:1.1.1:marker:m:pdf-0007-line-0030`

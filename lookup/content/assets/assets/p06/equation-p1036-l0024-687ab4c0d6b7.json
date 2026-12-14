@@ -1,0 +1,143 @@
+{
+  "bbox": [
+    454.32437,
+    406.7816,
+    486.05498,
+    416.7416
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 24,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.11.7:at:pdf-1036-line-0024",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.11.7",
+  "official_reference_id": "bnbc:2020:p06:equation:6.11.7",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 1036,
+  "raw_line_sha256": "d301180588d599031c46d76e30423f548ffcc778236c928fcabb1be40add8a96",
+  "raw_page": "raw/part-06/page-1036.json",
+  "raw_page_sha256": "39145a676ebd71d24f48f2001eed75bbb258c6adfa2257d8de9f5f311760074d",
+  "raw_text": "(6.11.7)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99873,
+        313.7816,
+        485.92265,
+        323.7416
+      ],
+      "line": 18,
+      "text": "(f) For bearings stress under a washer or a small plate, the same coefficient specified in"
+    },
+    {
+      "bbox": [
+        143.9999,
+        325.7816,
+        485.83974,
+        335.7416
+      ],
+      "line": 19,
+      "text": "Table 6.11.13 may be taken for a bearing with a length equal to the diameter of the"
+    },
+    {
+      "bbox": [
+        143.9999,
+        337.7816,
+        297.3183,
+        347.7416
+      ],
+      "line": 20,
+      "text": "washer or the width of the small plate."
+    },
+    {
+      "bbox": [
+        125.99873,
+        355.7816,
+        485.89082,
+        365.7416
+      ],
+      "line": 21,
+      "text": "(g) When the direction of stress is at angle to the direction of the grain in any structural"
+    },
+    {
+      "bbox": [
+        143.9999,
+        367.7816,
+        485.84959,
+        377.7416
+      ],
+      "line": 22,
+      "text": "member, then the permissible bearing stress in that member shall be calculated by the"
+    },
+    {
+      "bbox": [
+        143.9999,
+        379.7816,
+        219.70912,
+        389.7416
+      ],
+      "line": 23,
+      "text": "following formula:"
+    },
+    {
+      "bbox": [
+        454.32437,
+        406.7816,
+        486.05498,
+        416.7416
+      ],
+      "line": 24,
+      "text": "(6.11.7)"
+    },
+    {
+      "bbox": [
+        263.9999,
+        410.6066,
+        354.79693,
+        432.52306
+      ],
+      "line": 25,
+      "text": "W(cid:5)+ = (cid:8)’“· 78 (cid:8) © ’ + “ Á × (cid:8) (cid:8) ’ ’ ¨ ¨ º _ ·© +"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p1036-l0024-687ab4c0d6b7.png",
+    "pdf_page": 1036,
+    "pixel_bbox": [
+      367,
+      1148,
+      1506,
+      1299
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "8be8d9c2c1708fdb5842dd983ae5870471d3f0719f9ed745e6d4ed9e1814353a",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    382.7816,
+    501.84,
+    432.7416
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:11:clause:11.6.6.8.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

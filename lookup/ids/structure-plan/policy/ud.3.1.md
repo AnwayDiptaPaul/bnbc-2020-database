@@ -1,0 +1,1 @@
+- [Identify, Enlist and Preserve Formal Large-Scale Visual Structures and Natural E](../../../records/3d/3d5c24f5469529eb8aaaa736ff5fe0cbaf42f901b86a7b4372f6b8e6dbbf1920.json) · PDF 250

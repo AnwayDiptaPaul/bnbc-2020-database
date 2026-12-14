@@ -1,0 +1,1 @@
+- [Formulae for Singly Reinforced Rectangular Beams: If external bending](../../../records/4a/4af779900abed9292bb7a93747149603b3f3e8df5dbdd600ecf2a65dac2d5925.json) · PDF 1237

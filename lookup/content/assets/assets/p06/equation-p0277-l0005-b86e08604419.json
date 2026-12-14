@@ -1,0 +1,223 @@
+{
+  "bbox": [
+    416.75904,
+    161.90278,
+    450.13535,
+    172.42178
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 5,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.3.15:at:pdf-0277-line-0005",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.3.15",
+  "official_reference_id": "bnbc:2020:p06:equation:6.3.15",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 277,
+  "raw_line_sha256": "5d216e1a8cfe3b59880034775a384ad775deccbfb1b360eedc1dbd165b23119b",
+  "raw_page": "raw/part-06/page-0277.json",
+  "raw_page_sha256": "dda0c6440d216b81394ecd0a1477ef2b06433dab34557bbef8837e148d30bce3",
+  "raw_text": "(6.3.15)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        99.74258,
+        486.10986,
+        110.26158
+      ],
+      "line": 2,
+      "text": "For a layered soil system containing n number of layers, end bearing resistance can"
+    },
+    {
+      "bbox": [
+        125.99491,
+        114.74258,
+        486.12057,
+        125.26189
+      ],
+      "line": 3,
+      "text": "be calculated considering soil properties of the layer at which the pile rests, and the"
+    },
+    {
+      "bbox": [
+        125.9999,
+        129.74289,
+        429.06736,
+        140.26189
+      ],
+      "line": 4,
+      "text": "skin friction resistance considers all the penetrating layers calculated as:"
+    },
+    {
+      "bbox": [
+        416.75904,
+        161.90278,
+        450.13535,
+        172.42178
+      ],
+      "line": 5,
+      "text": "(6.3.15)"
+    },
+    {
+      "bbox": [
+        204.83982,
+        169.54686,
+        355.71708,
+        180.46686
+      ],
+      "line": 6,
+      "text": "(cid:15) ∑)(cid:12) 5 B"
+    },
+    {
+      "bbox": [
+        197.99984,
+        176.20052,
+        364.9281,
+        186.76062
+      ],
+      "line": 7,
+      "text": "? 5 (cid:11) 1∆K(cid:11) ×(;PY(cid:24) P±PY)(cid:11)×( (cid:26))(cid:11)"
+    },
+    {
+      "bbox": [
+        125.99555,
+        193.2656,
+        485.86379,
+        205.30178
+      ],
+      "line": 8,
+      "text": "Where, represents the thickness of any ℎ layer and is the"
+    },
+    {
+      "bbox": [
+        333.59966,
+        202.78676,
+        430.03237,
+        213.34676
+      ],
+      "line": 9,
+      "text": "\" 5"
+    },
+    {
+      "bbox": [
+        125.98794,
+        208.72052,
+        486.0906,
+        220.30178
+      ],
+      "line": 10,
+      "text": "perimeter∆ oKf(cid:11) the pile in that layer. The manner i n(cid:24) which skin fric(t;ioPnY (cid:24)is tPr±aPnYs)fe(cid:11) rred to"
+    },
+    {
+      "bbox": [
+        125.99486,
+        224.78278,
+        486.13862,
+        235.30178
+      ],
+      "line": 11,
+      "text": "the adjacent soil depends on the soil type. In fine-grained soils, the load transfer is"
+    },
+    {
+      "bbox": [
+        125.99486,
+        239.78278,
+        485.94139,
+        250.30178
+      ],
+      "line": 12,
+      "text": "nonlinear and decreases with depth. As a result, elastic compression of the pile is not"
+    },
+    {
+      "bbox": [
+        125.99486,
+        254.78278,
+        486.11096,
+        265.30178
+      ],
+      "line": 13,
+      "text": "uniform; more compression occurs on the top part than on the bottom part of the pile."
+    },
+    {
+      "bbox": [
+        125.99486,
+        269.78278,
+        485.91065,
+        280.30179
+      ],
+      "line": 14,
+      "text": "For coarse-grained soils, the load transfer is approximately linear with depth (higher"
+    },
+    {
+      "bbox": [
+        125.99486,
+        284.78279,
+        298.18338,
+        295.30179
+      ],
+      "line": 15,
+      "text": "loads at the top and lower at the bottom)."
+    },
+    {
+      "bbox": [
+        125.99486,
+        308.78279,
+        486.0065,
+        319.30179
+      ],
+      "line": 16,
+      "text": "In order to mobilize skin friction and end bearing, some movement of the pile is"
+    },
+    {
+      "bbox": [
+        125.99486,
+        323.78279,
+        485.93299,
+        334.30179
+      ],
+      "line": 17,
+      "text": "necessary. Field tests revealed that to mobilize the full skin friction a vertical"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0277-l0005-b86e08604419.png",
+    "pdf_page": 277,
+    "pixel_bbox": [
+      367,
+      413,
+      1506,
+      566
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "e2c2d59f53218b2b34379ee6637e9f6c08b9cde75c2312ca3c406c86e96cdde9",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    137.90278,
+    501.84,
+    188.42178
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:3:clause:3.10.1.11"
+  ],
+  "transcription_status": "not_transcribed"
+}

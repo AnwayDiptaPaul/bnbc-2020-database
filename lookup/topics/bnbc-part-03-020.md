@@ -1,0 +1,42 @@
+# bnbc-part-03
+
+- [Special Provisions For Construction of the Wall Abutting Parti-Line/](../records/ed/edfc482c27e6cc75d5ead954c688f2af4bf876afcc645439a11fc3c38fce6090.json) · `bnbc:2020:p03:appendix:E:clause:E.3`
+- [Special Structure (M1)](../records/0a/0ae34f17360a8b947e886f1bc9568bf9ef6f76d78d4c4f0c6b35f0bdaf199501.json) · `bnbc:2020:p03:chapter:2:clause:2.1.17.1`
+- [Species of trees shall be so chosen and planted that their roots do not endanger](../records/11/11cb749d31b87a1048a85ba9bd61880b6a36c12e71f2d26a91bc0476c55d08b2.json) · `bnbc:2020:p03:chapter:1:clause:1.15.3`
+- [Specific Requirements for Handrails and Grab Bars](../records/40/40233ffca30d655544a0723bd9da11d277b4a017bf839d5d0e9f9e627cae7e10.json) · `bnbc:2020:p03:appendix:D:clause:D.9.2`
+- [Specifications for Characters and Symbols](../records/e6/e6c46e5bf5075215ad61fb509e21a292f2be2080eed11a5804961db3049fde1b.json) · `bnbc:2020:p03:appendix:D:clause:D.27.1`
+- [Spill Control: The floors containing hazardous repair or other works shall be](../records/33/3313475da5286290853e54afd58575254744d41abd66a06af056a2d3bfff0840.json) · `bnbc:2020:p03:chapter:2:clause:2.14.3.3`
+- [Spill Control: The floors containing hazardous repair or other works shall be](../records/20/204bd3ca574fccb4c96ed3ccd8dbe701d180479f35812fbaaeb0544ed14af7c2.json) · `bnbc:2020:p03:chapter:2:clause:2.15.1.2`
+- [Sports Facilities](../records/a7/a70024ab5d13ee910c617ade6d09292537614f342eb751e23960bf5b0f5ba29d.json) · `bnbc:2020:p03:chapter:2:clause:2.13.8`
+- [Sports Facilities (I5)](../records/95/9515e744b2e4fdf312d03efae7e18ab73b9d13e2bb54c67df0e13a3683dd134e.json) · `bnbc:2020:p03:chapter:2:clause:2.1.13.5`
+- [Stage rigging loft](../records/95/95b334fe63df2be008af95391bf65b8fde3ba40b0e884a68ddf61d6cca78f255.json) · `bnbc:2020:p03:chapter:2:clause:2.13.6.4`
+- [Stair Handrails](../records/43/439607ff98d2896090c8902b386d02646e0d98ab504d991ed20ad3889cee01fe.json) · `bnbc:2020:p03:appendix:D:clause:D.12.4`
+- [Stairs](../records/28/28453f60e95cd05930c4adda36e3fa61152a2ef1b271de2b69d8e1cd536c2d1c.json) · `bnbc:2020:p03:appendix:B:clause:B.4.8`
+- [Stairways](../records/b3/b3118211fc3a32929123edc4d2183331a73b48ac17250bb367051d81514eeb1f.json) · `bnbc:2020:p03:chapter:1:clause:1.14.5`
+- [Stall Location](../records/4d/4d18d462246b3dda358a488cde25bbcabd575fdf2fd7536d7cdc47f28880ced5.json) · `bnbc:2020:p03:appendix:F:clause:F.8.2`
+- [Standby Power: Standby power shall be provided in the occupancies where](../records/b9/b99a6a50ce8631af56782f967291ae7fa7ed4c7d1475478429eff394dcef91a6.json) · `bnbc:2020:p03:chapter:2:clause:2.14.3.11`
+- [Stoppers](../records/7f/7fabb68a26fd2e68c5bf39de101d84fdb87803c61ba10e3a19d693dbfa287717.json) · `bnbc:2020:p03:chapter:3:clause:3.1.17.2`
+- [Storage or laundry rooms in Occupancy A2, A3, A4 or A5 that are used in](../records/b4/b46f3ef80d4a492d5e4c9361c0b81177daa111f1ae701d7c2dee001d9b345fd5.json) · `bnbc:2020:p03:chapter:2:clause:2.5.1.3`
+- [Store Room](../records/2c/2c33726ce4bca636f51aeb792481e40138e3cc6ce12768a88605bd12e25decf6.json) · `bnbc:2020:p03:chapter:1:clause:1.14.9`
+- [Street Encroachment](../records/a7/a79e638d5487138ba52e8047a02d5df44117698edd14e74b6420c233e0cd48a8.json) · `bnbc:2020:p03:chapter:1:clause:1.11`
+- [Structural Independence](../records/26/26adcde8ce644fc8a84706789115cf62f19f23e59a2f5298cb87419cc4137d11.json) · `bnbc:2020:p03:appendix:E:clause:E.3.6`
+- [Structural Strength](../records/1f/1fffee39dadf029376fe329a5f05200e85dea273960ed06f23c151bd4fdfed50.json) · `bnbc:2020:p03:appendix:D:clause:D.9.3`
+- [Subject to the provision of Sec 1.9.3.3, the area of the basement shall be](../records/5e/5e9b46c0fcc81cc2aa24616fd9660e568a776bee2a75c281cd2eb96d9b628a98.json) · `bnbc:2020:p03:chapter:1:clause:1.14.11.1`
+- [Sum of two risers and one tread excluding nosing dimension shall not be less](../records/c2/c2f150640a2bc34fc645beca854d7f7e11cb44064ef298e3971de365aa79d9b1.json) · `bnbc:2020:p03:chapter:1:clause:1.14.5.2`
+- [Sunshades over exterior doors or windows of the building may extend into the](../records/30/308f22f892150ac694f91bf10ed60224b33b728ce3e55d5eea436052b9109c74.json) · `bnbc:2020:p03:chapter:1:clause:1.8.11.4`
+- [Surface Finishes](../records/0b/0b660d21a05dbfdc360968a0db9fc5ac3877e605f6bb20d00c95a973094704a7.json) · `bnbc:2020:p03:appendix:D:clause:D.7.2`
+- [Surface Quality of Floor Space](../records/cc/ccb640dde3aa761b16c4bbb3c4d4ed7d1dad0ed325f5b3b9d2a73dad3cb51cf9.json) · `bnbc:2020:p03:appendix:D:clause:D.5`
+- [Surface Texture](../records/48/48fb40d547886d6d5ef7d713d2f98263b0ee15869bf8ebd40baedb2c904592e3.json) · `bnbc:2020:p03:appendix:D:clause:D.5.4`
+- [Surge Prone Areas](../records/b4/b4a0c3f08a0531786392342156e39099a495b428d5766eaf2ad46a2c61331862.json) · `bnbc:2020:p03:chapter:1:clause:1.26.2`
+- [Swimming pools](../records/d8/d8dd6bcb914c1d2d891e0886f5b49dbb10fa51cf5a88f8c4cbd079a675013731.json) · `bnbc:2020:p03:chapter:2:clause:2.13.8.2`
+- [Symbol of Access](../records/c9/c986adb913ed5b57eb61a1ab8cd51a446004ff61f8eeb3c521dc363d470d0783.json) · `bnbc:2020:p03:appendix:D:clause:D.26.2`
+- [Symbols and Signage](../records/d7/d7c392793ebe1047abc62998144eb24b74cd34dc879c746bacec8cad83625fa9.json) · `bnbc:2020:p03:appendix:D:clause:D.24.2`
+- [Tactile Characters or Symbols](../records/7a/7aa707e510763cd5627b94168811ebe0470a345992147eb2d00f3cbd0857e679.json) · `bnbc:2020:p03:appendix:D:clause:D.27.5`
+- [Tactile Ground Surface Indicators](../records/e9/e961b300431f54140250ac46a4cf7b730650f7fd397ce73c8e2d086d62ee4bc3.json) · `bnbc:2020:p03:appendix:D:clause:D.29`
+- [Terminologies](../records/a4/a4c802047d341a0d1d10eef2f8f8bcffc2882b4816a1085c76e3560900cc3708.json) · `bnbc:2020:p03:appendix:D:clause:D.2`
+- [Terminology](../records/96/9655656bc47d082f233ccabac74e669044be52888150618e688494d6abd7d556.json) · `bnbc:2020:p03:chapter:1:clause:1.2`
+- [The basement shall be lighted and ventilated as per provision of this Code.](../records/5c/5ca684d90dbf2ef392852baf2f19ef600232f8a45a8e88ef58733d904efa0d22.json) · `bnbc:2020:p03:chapter:1:clause:1.14.11.3`
+- [The buildings or parts thereof classified as Occupancy J shall be limited to the](../records/d6/d64fc1be88602048da1d6e01e4e49a77434ca4c7c098e7466e454c5dae2c41fd.json) · `bnbc:2020:p03:chapter:2:clause:2.14.3.1`
+- [The clear headroom both over and under the mezzanine floor shall be at least](../records/01/0101c8e049ca67f9e447fa67bdb12d945117d2192133314d6e88e21affeccba3.json) · `bnbc:2020:p03:chapter:1:clause:1.14.6.2`
+- [The clear height of the basement below soffit of beams shall not be less than](../records/0f/0fdbcffaf6156e9bcb88cda7664e0c692b34684931572a9ac6b71a89d7a29fc6.json) · `bnbc:2020:p03:chapter:1:clause:1.14.11.6`
+- [The courtyard shall not be interrupted by any form of construction at the](../records/7a/7a20e6d55b90700db6080bd1ee4909e0c586d1f3c80416e0e792257cd7c97ade.json) · `bnbc:2020:p03:chapter:1:clause:1.8.10.2`

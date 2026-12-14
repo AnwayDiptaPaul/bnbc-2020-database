@@ -1,0 +1,133 @@
+{
+  "bbox": [
+    444.36417,
+    621.1015,
+    486.07753,
+    631.0615
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 38,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.145:at:pdf-0829-line-0038",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.145",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.145",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 829,
+  "raw_line_sha256": "3c83ff74be006276e38e9ec41a67eb74548bd287d7be989fe8f67e42814682fa",
+  "raw_page": "raw/part-06/page-0829.json",
+  "raw_page_sha256": "1329e32697685b88600a4d8870a01db13d2c04bf66963a42f36876fb9af31cc4",
+  "raw_text": "(6.10.145)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9907,
+        525.5815,
+        438.83401,
+        535.5415
+      ],
+      "line": 33,
+      "text": "taken as the corresponding outside dimension minus three times the thickness."
+    },
+    {
+      "bbox": [
+        125.99025,
+        555.1015,
+        212.15921,
+        565.0615
+      ],
+      "line": 34,
+      "text": "10.7.6 Round HSS"
+    },
+    {
+      "bbox": [
+        125.98925,
+        578.9815,
+        486.08926,
+        588.9415
+      ],
+      "line": 35,
+      "text": "The nominal shear strength, of round HSS, according to the limit states of shear yielding"
+    },
+    {
+      "bbox": [
+        238.44018,
+        590.3905,
+        247.41753,
+        600.9505
+      ],
+      "line": 36,
+      "text": "R(cid:11)"
+    },
+    {
+      "bbox": [
+        125.99723,
+        596.6215,
+        213.15133,
+        606.5815
+      ],
+      "line": 37,
+      "text": "and shear buckling, is"
+    },
+    {
+      "bbox": [
+        444.36417,
+        621.1015,
+        486.07753,
+        631.0615
+      ],
+      "line": 38,
+      "text": "(6.10.145)"
+    },
+    {
+      "bbox": [
+        198.00016,
+        632.6737,
+        259.90308,
+        643.7137
+      ],
+      "line": 39,
+      "text": "R(cid:11) = (cid:5)(cid:29)(cid:1)(cid:10)/2"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0829-l0038-3c80f4cd9525.png",
+    "pdf_page": 829,
+    "pixel_bbox": [
+      367,
+      1791,
+      1506,
+      1942
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "56d07aff6ed3d8dc9b657c9fc42a99c0e211c1c0ca030b4c6003a138667d0bae",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    597.1015,
+    501.84,
+    647.0615
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.7.6"
+  ],
+  "transcription_status": "not_transcribed"
+}

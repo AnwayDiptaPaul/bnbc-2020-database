@@ -1,0 +1,42 @@
+# building-acoustics
+
+- [Reduction of Noise at Source: The following measures shall be undertaken to](../records/98/98445e47891cb82b1e150ef91e50fc5d5c237f15b46b6737d9d51f10603b3732.json) · `bnbc:2020:p08:chapter:3:clause:3.13.3.4`
+- [Related References](../records/ac/ac16fc2bcfe896a062eaad47149024d605c78b854afd3f56a92d5c4867f00cc6.json) · `bnbc:2020:p08:chapter:3:clause:3.16`
+- [Relation between barrier STC and hearing condition on receiving side with](../records/87/87d707ebb8d12c9c4d51f3123ebd1df34efeae59dbab3a17cc62b316e06ae3d4.json) · `bnbc:2020:p08:chapter:3:clause:3.7.2.2`
+- [Requirements for Noise Reduction](../records/ce/ce003b019d30e8f5e340cc32f0ceac909a2b84b0dcb9201610ed913a1f136247.json) · `bnbc:2020:p08:chapter:3:clause:3.14.4`
+- [Research laboratories](../records/dc/dc0f8608e2a4e2155ae65c966982fade713c318dac10949b4022c37475c863fb.json) · `bnbc:2020:p08:chapter:3:clause:3.15.1.2`
+- [Reverberation built-up sound level shall not be relied upon. Direct sound shall](../records/19/192d1f0844aa0685cb69011a81464ca0bef3475652d62d4e65e06c19156ee633.json) · `bnbc:2020:p08:chapter:3:clause:3.15.2.3`
+- [Reverberation Time](../records/5b/5b2e21c45e5e3f229eef23a4c4661bb05603ddf8a7fc025df037da368de06585.json) · `bnbc:2020:p08:chapter:3:clause:3.6.2`
+- [Reverberation Time, Sound Pressure Level and Diffusion of Sound](../records/62/62666e9b7beb1e4b3d88d426cabd56a528441c12f545a6a2e278f7509b5f6512.json) · `bnbc:2020:p08:chapter:3:clause:3.6`
+- [Scope](../records/92/92f611e64eacb3320dd6d6453b5cecd9bea89845c7c8a3eff444e5c5865af5e5.json) · `bnbc:2020:p08:chapter:3:clause:3.2`
+- [Site Planning and Acoustical Requirements: The noise control of auditoria or](../records/0b/0b5e693409eed72037d9682f4db12b7e922ca99bede2cce43488dd139d363819.json) · `bnbc:2020:p08:chapter:3:clause:3.12.3.1`
+- [Site Planning: Rooms susceptible to noise shall be located away from the](../records/47/47161f8456276154080a3ec518eb4b384e1294da7034c192023b3b30ae327f25.json) · `bnbc:2020:p08:chapter:3:clause:3.13.3.1`
+- [Site Planning: Site shall be selected to keep adequate distance from traffic noise](../records/3f/3ffbd4dd6391378972b01ff82cef5163958dd3272732b98eaa426b98a151f3d8.json) · `bnbc:2020:p08:chapter:3:clause:3.11.2.1`
+- [Site Planning: The school building shall be located as far away as possible](../records/5d/5db5a4ebc7c928be9042cc4d5f3d1649b7e25f17bdaeefa9f64c68879eef0466.json) · `bnbc:2020:p08:chapter:3:clause:3.10.2.1`
+- [Sound Amplification System](../records/4d/4d898a123993f7df40e5eddf7633ad731afedca66888aca923b7576b8960f228.json) · `bnbc:2020:p08:chapter:3:clause:3.8`
+- [Sound Insulation](../records/de/de32e03708e8902b9d59e2fe357d0124525e14d9afe462c06cdc8260ef22b6db.json) · `bnbc:2020:p08:chapter:3:clause:3.5.5`
+- [Sound Insulation Factors](../records/19/1990551bf9a3e590e1372ea90a82aaa59ebed7cb4e78478186b93a9c1a6df243.json) · `bnbc:2020:p08:chapter:3:clause:3.12.3.4`
+- [Sound Insulation Factors](../records/d0/d07e3b65445a2514486db328c285091dead4a8f83e25b2c64ea0cc225899f355.json) · `bnbc:2020:p08:chapter:3:clause:3.9.3`
+- [Sound Insulation Factors: The acoustical performance of the partitions dividing](../records/0a/0abf8b01233aa03923c663c010451ccc9d41feafbd79f3c8b4419e33538e1ff1.json) · `bnbc:2020:p08:chapter:3:clause:3.13.3.5`
+- [Sound Insulation Factors: The rooms and indoor spaces of a health care](../records/31/3187f6d6942cb57d15b44ad3e1e4ce3561ad3c7417f8abbccd508b83f6c611db.json) · `bnbc:2020:p08:chapter:3:clause:3.11.2.4`
+- [Sound Isolation Descriptor](../records/84/8474b945e0f020aac47b7814f16eb9ad5ee243da7898f499c8e98a0874790b46.json) · `bnbc:2020:p08:chapter:3:clause:3.7.2`
+- [Sound levels of the public address system in the areas covered shall be](../records/88/889b6b1a6aeec296fadb55ebfa16b7924f812bfee9751d84efc33fc5c582061d.json) · `bnbc:2020:p08:chapter:3:clause:3.15.2.4`
+- [Sound Pressure Level](../records/8d/8d06eece3dacd8bc140081a5a766ae9a0c7e3bd2dbf6af75a00677b26e4118a0.json) · `bnbc:2020:p08:chapter:3:clause:3.6.3`
+- [Sources of Disturbing Noise](../records/95/959b3ae79742852a97d8dff2298ccc52e01956564f0b81528c2a0dc9c9fde79e.json) · `bnbc:2020:p08:chapter:3:clause:3.11.1`
+- [Sources of Disturbing Noise](../records/43/43e265a1dc26324b1f2521b33ba8a80019397f2e3f121524696b197948cd73cb.json) · `bnbc:2020:p08:chapter:3:clause:3.13.2`
+- [Sources of Noise](../records/de/de0d5e221a68040ca1e742165c51d6e63d1f4930455150a0c9fb639ace5ba452.json) · `bnbc:2020:p08:chapter:3:clause:3.10.1`
+- [Sources of Noise](../records/8e/8e90f8ffd51a7c1b0bbb8b954bb6a2926b59f07275ec26c71141eac03d6d5f76.json) · `bnbc:2020:p08:chapter:3:clause:3.12.2`
+- [Sources of Noise: The following sources of noise in industrial buildings and](../records/df/df14270416a6718133be11d527dec78cdb05cd91a389e8a5eb71c016ae9db4ab.json) · `bnbc:2020:p08:chapter:3:clause:3.14.1.2`
+- [Space Layout](../records/55/55101edf821827eb3fd63377498be44929a4f36239f766cfc531a089620a3eec.json) · `bnbc:2020:p08:chapter:3:clause:3.9.2`
+- [Spaces or rooms of a building or a building complex, if those even have](../records/40/4056b5f6cecee9c395c469a239d2c410de0d0905d557b12afcea1426b321a565.json) · `bnbc:2020:p08:chapter:3:clause:3.4.1.3`
+- [Spaces seating less than 500 (approximately, 1400 m3 volume) should not](../records/6b/6b10d864648277a243231adbed5cb69c991717550428b689c4a6fa8dd01f92f7.json) · `bnbc:2020:p08:chapter:3:clause:3.8.1.3`
+- [Speech Privacy](../records/63/6354fd357743f92da3e7a3d05bb7e8965c57d85d8de78550d5c49ddc98d06969.json) · `bnbc:2020:p08:chapter:3:clause:3.7`
+- [Speech Privacy Design for Enclosed Space](../records/de/de2ae5686ccf207ca0cf83424438a834c269195f48885028a5a9dc27435c6742.json) · `bnbc:2020:p08:chapter:3:clause:3.7.3`
+- [Susceptible Buildings](../records/bc/bcde2dc582e4196b36a9b4dc63dc5d69ff5018b1e3d73c1688b96e81bc7fdf39.json) · `bnbc:2020:p08:chapter:3:clause:3.15.1`
+- [Terminology](../records/a1/a169be598ce6551b39f51ec6bc4492e13308ea58d4fb6b9d960806d05a41b8e1.json) · `bnbc:2020:p08:chapter:3:clause:3.3`
+- [The acoustical design measures and materials shall be reasonably energy](../records/33/330ba757487d6c0518a6b0f705bdd007748ce8165fe9ab996e73afbe6d414b9f.json) · `bnbc:2020:p08:chapter:3:clause:3.4.4.9`
+- [The allowable upper limits of indoor background noise levels (in dBA) are as](../records/84/84bd383ab28eedc4125da1a1aca685bbf6b425cbc63fb8f87cbf6232f40ff351.json) · `bnbc:2020:p08:chapter:3:clause:3.5.4.1`
+- [The central type amplification system is preferred, in which a loudspeaker or a](../records/3e/3e07df46e7a5865e2d7c8ad24a937e7cb65dc003a8cf00fb482188a685a115b0.json) · `bnbc:2020:p08:chapter:3:clause:3.8.1.4`
+- [The degree of speech privacy in a space is a function of following two factors:](../records/42/422ff4d1956cf5fec88cc4a94c1636aeab94864194b4b6e3cce73c8c9d241925.json) · `bnbc:2020:p08:chapter:3:clause:3.7.1.2`
+- [The maximum permissible background noise levels in various occupancies are](../records/c7/c75546f30025ba9833defc2a88eb352f58edb3f2d99ef8a878812f1636edf9b7.json) · `bnbc:2020:p08:chapter:3:clause:3.12.3.6`
+- [The planning should be undertaken in such a manner that the noise can be kept](../records/46/4605bd3f9bff6c60209ba89889a0f559e99ebfb35db08299931a652602230407.json) · `bnbc:2020:p08:chapter:3:clause:3.5.3.6`

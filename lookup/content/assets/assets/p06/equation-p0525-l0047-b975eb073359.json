@@ -1,0 +1,163 @@
+{
+  "bbox": [
+    197.99885,
+    596.27338,
+    450.05661,
+    606.83338
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 47,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.6.103:at:pdf-0525-line-0047",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.6.103",
+  "official_reference_id": "bnbc:2020:p06:equation:6.6.103",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 525,
+  "raw_line_sha256": "4e08a3f2ab58efcb6b0596120b3b43f14b88aaee47557d831cdb812bafd9eb5c",
+  "raw_page": "raw/part-06/page-0525.json",
+  "raw_page_sha256": "78496f9bf3bb61fa513a765fa4bcb5c5953c4960d335218a08533f4b78ad61b9",
+  "raw_text": "∆(cid:7)≤ (6.6.103)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99907,
+        504.83338,
+        486.12239,
+        515.39338
+      ],
+      "line": 41,
+      "text": "If the measured maximum and residual deflections, £(cid:28) and £(cid:7), do not satisfy Eq."
+    },
+    {
+      "bbox": [
+        125.99608,
+        519.83338,
+        422.28101,
+        530.39338
+      ],
+      "line": 42,
+      "text": "(6.6.101) or (6.6.102), it shall be permitted to repeat the load test."
+    },
+    {
+      "bbox": [
+        125.99691,
+        540.83338,
+        485.98754,
+        551.39338
+      ],
+      "line": 43,
+      "text": "The repeat test shall be conducted not earlier than 72 hours after removal of the"
+    },
+    {
+      "bbox": [
+        125.99691,
+        555.83338,
+        486.10677,
+        566.39338
+      ],
+      "line": 44,
+      "text": "first test load. The portion of the structure tested in the repeat test shall be"
+    },
+    {
+      "bbox": [
+        125.99691,
+        570.83338,
+        440.90576,
+        581.39338
+      ],
+      "line": 45,
+      "text": "considered acceptable if deflection recovery £(cid:7) satisfies the condition:"
+    },
+    {
+      "bbox": [
+        219.7205,
+        590.06938,
+        227.84276,
+        597.6481
+      ],
+      "line": 46,
+      "text": "∆ë"
+    },
+    {
+      "bbox": [
+        197.99885,
+        596.27338,
+        450.05661,
+        606.83338
+      ],
+      "line": 47,
+      "text": "∆(cid:7)≤ (6.6.103)"
+    },
+    {
+      "bbox": [
+        221.7599,
+        601.58938,
+        226.12882,
+        609.14938
+      ],
+      "line": 48,
+      "text": "(cid:29)"
+    },
+    {
+      "bbox": [
+        125.99907,
+        622.91338,
+        486.10943,
+        633.47338
+      ],
+      "line": 49,
+      "text": "Where, £q is the maximum deflection measured during the second test relative"
+    },
+    {
+      "bbox": [
+        125.99907,
+        637.91338,
+        420.48908,
+        648.47338
+      ],
+      "line": 50,
+      "text": "to the position of the structure at the beginning of the second test."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0525-l0047-b975eb073359.png",
+    "pdf_page": 525,
+    "pixel_bbox": [
+      367,
+      1716,
+      1506,
+      1869
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "a44b7662e847875b6062052b6e74ee68daf1a482db4a0ed601a677618ef69dda",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    572.27338,
+    501.84,
+    622.83338
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.11.5.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,253 @@
+{
+  "bbox": [
+    444.36486,
+    120.3414,
+    486.07669,
+    130.3017
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 3,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.252:at:pdf-0902-line-0003",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.252",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.252",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 902,
+  "raw_line_sha256": "fb92c9e34d05997620b73e550ccbaf728b44f99835c265fb614265cae193fd38",
+  "raw_page": "raw/part-06/page-0902.json",
+  "raw_page_sha256": "994a9343105bc35930050ea27887dc75db4cb0bb57a7568d4414b35edddb159d",
+  "raw_text": "(6.10.252)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        100.7814,
+        303.13634,
+        110.7414
+      ],
+      "line": 2,
+      "text": "For the limit state of sidewall local yielding,"
+    },
+    {
+      "bbox": [
+        444.36486,
+        120.3414,
+        486.07669,
+        130.3017
+      ],
+      "line": 3,
+      "text": "(6.10.252)"
+    },
+    {
+      "bbox": [
+        248.52067,
+        126.8136,
+        307.76704,
+        134.8536
+      ],
+      "line": 4,
+      "text": "∗ (cid:21)"
+    },
+    {
+      "bbox": [
+        197.99984,
+        131.5536,
+        303.1343,
+        142.9536
+      ],
+      "line": 5,
+      "text": "(cid:23)(cid:11) = 0.5 %(cid:18)(2(cid:2)+5(cid:18))"
+    },
+    {
+      "bbox": [
+        238.67916,
+        142.7817,
+        342.9102,
+        152.7417
+      ],
+      "line": 6,
+      "text": "(LRFD) (ASD)"
+    },
+    {
+      "bbox": [
+        197.9996,
+        154.1907,
+        313.99948,
+        164.7507
+      ],
+      "line": 7,
+      "text": "ϕ=1.00 Ω=1.50"
+    },
+    {
+      "bbox": [
+        125.99367,
+        163.7817,
+        155.12193,
+        173.7417
+      ],
+      "line": 8,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        154.91861,
+        183.5817,
+        248.19424,
+        193.5417
+      ],
+      "line": 9,
+      "text": "= for T-connections"
+    },
+    {
+      "bbox": [
+        150.83938,
+        190.1307,
+        154.48392,
+        197.6907
+      ],
+      "line": 10,
+      "text": "∗"
+    },
+    {
+      "bbox": [
+        148.43895,
+        196.1307,
+        172.29501,
+        203.6907
+      ],
+      "line": 11,
+      "text": "% %"
+    },
+    {
+      "bbox": [
+        154.91735,
+        204.5817,
+        277.11412,
+        214.5417
+      ],
+      "line": 12,
+      "text": "= for cross-connections"
+    },
+    {
+      "bbox": [
+        150.83812,
+        211.1307,
+        154.48266,
+        218.6907
+      ],
+      "line": 13,
+      "text": "∗"
+    },
+    {
+      "bbox": [
+        148.43769,
+        215.9907,
+        188.37414,
+        226.5507
+      ],
+      "line": 14,
+      "text": "% 0.8 %"
+    },
+    {
+      "bbox": [
+        125.99541,
+        226.7816,
+        338.72465,
+        236.7417
+      ],
+      "line": 15,
+      "text": "This limit state need not be checked when ."
+    },
+    {
+      "bbox": [
+        296.27756,
+        238.1906,
+        336.44092,
+        248.7506
+      ],
+      "line": 16,
+      "text": "m ž0.85"
+    },
+    {
+      "bbox": [
+        125.99361,
+        247.7816,
+        394.22373,
+        257.7416
+      ],
+      "line": 17,
+      "text": "For the limit state of local yielding due to uneven load distribution,"
+    },
+    {
+      "bbox": [
+        444.36367,
+        275.8616,
+        486.07524,
+        285.8216
+      ],
+      "line": 18,
+      "text": "(6.10.253)"
+    },
+    {
+      "bbox": [
+        298.08054,
+        279.9338,
+        313.10615,
+        287.9738
+      ],
+      "line": 19,
+      "text": "(cid:2)£âb"
+    },
+    {
+      "bbox": [
+        198.00006,
+        287.4338,
+        359.46289,
+        298.5938
+      ],
+      "line": 20,
+      "text": "(cid:23)(cid:11) = %(cid:2)ÈT(cid:2) −¯1− ±(cid:22)(cid:2)2(cid:2)(cid:18)(cid:2)É"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0902-l0003-77e34863740a.png",
+    "pdf_page": 902,
+    "pixel_bbox": [
+      367,
+      290,
+      1506,
+      439
+    ],
+    "pixels": [
+      1139,
+      149
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "2da7b7e0be9019a62c577db38e08d036a0602d844a2d87bc4a2f4a23145f1a2e",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    96.7814,
+    501.84,
+    146.3017
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.11.3.3.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

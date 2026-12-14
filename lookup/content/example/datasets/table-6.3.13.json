@@ -1,0 +1,45 @@
+{
+  "label": "Table 6.3.13",
+  "pdf_page": 300,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/06/p0300.webp",
+  "columns": [
+    "soil",
+    "Cp driven",
+    "Cp bored"
+  ],
+  "rows": [
+    [
+      "dense sand",
+      0.02,
+      0.09
+    ],
+    [
+      "loose sand",
+      0.04,
+      0.18
+    ],
+    [
+      "stiff clay",
+      0.02,
+      0.03
+    ],
+    [
+      "soft clay",
+      0.03,
+      0.06
+    ],
+    [
+      "dense silt",
+      0.03,
+      0.09
+    ],
+    [
+      "loose silt",
+      0.05,
+      0.12
+    ]
+  ],
+  "scope": "Empirical pile-tip settlement in Eq. 6.3.35c. Use actual tip-load component, diameter and ultimate unit end bearing.",
+  "verification": "Read both construction-method headings and all twelve coefficients."
+}

@@ -1,0 +1,57 @@
+# Dhaka subregion maps
+
+- [Figure 2.1.1 · Central Dhaka subregions](../../../records/ee/ee91c87ccc7b536ce7483794a23d5053bd283cc3628c19a28dad4b1d5c242cf2.json) · PDF 36
+- [Figure 2.1.2 · ঢাকা কেন্দ্রীয় নগর এলাকার পরিকল্পনা উপ-অঞ্চলসমূহ](../../../records/4a/4a76e4167f8761a3e5b9b5d865b30bbc1947201a5c6e419a0a2f0dd60cced890.json) · PDF 40
+- [Figure 2.1.3 · ঢাকা উপ-অঞ্চল-০২ এর বিদ্যমান ভূমি ব্যবহার](../../../records/4e/4ea1c37fd923088c9ee79ec4aad468faa2906f35ea53ae843829aa16f2fb2bdb.json) · PDF 44
+- [Figure 2.1.4 · ঢাকা উপ-অঞ্চল ০২ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/f6/f6ddc8e8663918e891b477f2e5986e152a3e63d25b4016936465ddb415f9f3f7.json) · PDF 47
+- [Figure 2.1.5 · ঢাকা উপ-অঞ্চল-০৪ এর বিদ্যমান ভূমি ব্যবহার](../../../records/d5/d5a83dec22782cab3e1b3c8aeeda2804f97615f4a6e868a8b8254fee0fd2b9cc.json) · PDF 51
+- [Figure 2.1.6 · ঢাকা উপ-অঞ্চল ০৪ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/83/83ae407da426809bb0f5fdd039a55181220da6db998ab2027ca34363023d6d63.json) · PDF 54
+- [Figure 2.1.7 · ঢাকা উপ-অঞ্চল-০৫ এর বিদ্যমান ভূমি ব্যবহার](../../../records/12/125fab281f99fa9e40220eca8001e885bb94f211da197f934d384bcfa1b78d51.json) · PDF 58
+- [Figure 2.1.8 · ঢাকা উপ-অঞ্চল ০৫ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/80/808245dbd80ada8f70542c700cc51275285a55cb6427e177d1de03b8a72bf086.json) · PDF 61
+- [Figure 2.1.9 · ঢাকা উপ-অঞ্চল-০৬ এর বিদ্যমান ভূমি ব্যবহার](../../../records/80/80e28834b422d3835efcb296609036fccc9bfc4b5dcd180aa617672dc03ae0f7.json) · PDF 65
+- [Figure 2.1.10 · ঢাকা উপ-অঞ্চল ০৬ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/af/afaf28cde26203bde0cbe783172cc70ec0b5042062586a9d80fa2ad4e533b9cf.json) · PDF 68
+- [Figure 2.1.11 · ঢাকা উপ-অঞ্চল-০৯ এর বিদ্যমান ভূমি ব্যবহার](../../../records/f6/f6936edea1dbc71a014de0c6849c5fb1116ec5a2faa38391bbe5cd3621e86f8a.json) · PDF 72
+- [Figure 2.1.12 · ঢাকা উপ-অঞ্চল-০৯ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/8b/8bda1c6ec9a97825dea302d67e5ba41c04e830ab29e834abcc6399136407f4d2.json) · PDF 75
+- [Figure 2.1.13 · ঢাকা উপ-অঞ্চল-১০ এর বিদ্যমান ভূমি ব্যবহার](../../../records/97/979bc7c7466a2b709afdcfe4b00f782836176e072a88191051da1196e69a4484.json) · PDF 79
+- [Figure 2.1.14 · ঢাকা উপ-অঞ্চল ১০ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/d2/d2dac2af5764989c72c565517e47686f93ff04c254e108a36266f05ac06e3d2c.json) · PDF 82
+- [Figure 2.1.15 · ঢাকা উপ-অঞ্চল-১১ এর বিদ্যমান ভূমি ব্যবহার](../../../records/b3/b3f6350318bc0f3ca3786dec29faa79f6a78ae22c2bf6ed9bf4bf74d7a153cc2.json) · PDF 86
+- [Figure 2.1.16 · ঢাকা উপ-অঞ্চল ১১ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/2b/2b9ebb23cb63855de7aa8572b7177f690bb61a1f93e7b3c92922a6f5f4123341.json) · PDF 89
+- [Figure 2.1.17 · ঢাকা উপ-অঞ্চল-১২ এর বিদ্যমান ভূমি ব্যবহার](../../../records/41/41e4e4fb31af0180c3d8a2f351f39c9fec68fdad95165b835be682bf2fec90bf.json) · PDF 93
+- [Figure 2.1.18 · ঢাকা উপ-অঞ্চল ১২ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/96/9610afbee9e8b3c4ec999f79b342c9a7f826b8c31abb0f993a784e2c48d3e269.json) · PDF 96
+- [Figure 2.1.19 · ঢাকা উপ-অঞ্চল-১৩ এর বিদ্যমান ভূমি ব্যবহার](../../../records/0b/0b26bc640858cb7f20d164ea7c9ac568557a349ef30a6c03e0912c6ac38abe13.json) · PDF 100
+- [Figure 2.1.20 · ঢাকা উপ-অঞ্চল ১৩ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/39/39d66858f11d47d2c2587672347bb413f74703e8e9fc6c248be9a002d4379d5c.json) · PDF 103
+- [Figure 2.1.21 · ঢাকা উপ-অঞ্চল-১৬ এর বিদ্যমান ভূমি ব্যবহার](../../../records/66/66a539c5622f32dc6f423da24c9f0f2cfff936ed649255dc612b42c90b884593.json) · PDF 107
+- [Figure 2.1.22 · ঢাকা উপ-অঞ্চল ১৬ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/ce/ce97d3b1be7d9156a2048f6182ecdcf4e512510236a4cb6674d76090587a96cd.json) · PDF 109
+- [Figure 2.1.23 · ঢাকা উপ-অঞ্চল-১৭ এর বিদ্যমান ভূমি ব্যবহার](../../../records/f8/f892d3ef0e92aa43491da0447a0a9bd88cb5118cd94d418e7738def368e309d8.json) · PDF 112
+- [Figure 2.1.24 · ঢাকা উপ-অঞ্চল ১৭ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/c8/c8044f48dca9a0deb9b93ede9765b7ce4cf86d5a22c73deb86286912190242ba.json) · PDF 115
+- [Figure 2.1.25 · ঢাকা উপ-অঞ্চল-১৮ এর বিদ্যমান ভূমি ব্যবহার](../../../records/ae/ae3e97d9a6eafbb0a92f59bc929cc340d1e59e2d74e47a01171b57b552fc19d6.json) · PDF 119
+- [Figure 2.1.26 · ঢাকা উপ-অঞ্চল ১৮ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/e4/e456ade8ee3c996791d5315ba312d261b03e94a63bd75e59b9f33eb84b67706a.json) · PDF 122
+- [Figure 2.1.27 · ঢাকা উপ-অঞ্চল-১৯ এর বিদ্যমান ভূমি ব্যবহার](../../../records/6b/6b9c7e66c607b46a6ae274fd95316a63c49ddf30944f432317a620f974b8a539.json) · PDF 126
+- [Figure 2.1.28 · ঢাকা উপ-অঞ্চল ১৯ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/ee/eed7c2703f38052d03fa8ae0c79086c0cf1363d4dc4c90328116c08d54003ea6.json) · PDF 129
+- [Figure 2.1.29 · ঢাকা উপ-অঞ্চল-২০ এর বিদ্যমান ভূমি ব্যবহার](../../../records/f0/f03693f0b64940aefbf2fdc97e4e0c8970a122c17811f3d70e9e4280a8c0c03e.json) · PDF 133
+- [Figure 2.1.30 · ঢাকা উপ-অঞ্চল ২০ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/fb/fb8c5e3bb4058c4c2b68fc26df3fa3d2bb58b75d7fefd314707198a5efc19270.json) · PDF 136
+- [Figure 2.1.31 · ঢাকা উপ-অঞ্চল-০২১ এর বিদ্যমান ভূমি ব্যবহার](../../../records/4e/4e7bde798cb8d35294e1a228299064df4c1a5785b480d081e98e0450fb0319b3.json) · PDF 140
+- [Figure 2.1.32 · ঢাকা উপ-অঞ্চল-০২১ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/6a/6ad7e82b129ceeba6f485a5de4621dfa32cd485c1bf557b52425f419a9aa58fc.json) · PDF 143
+- [Figure 2.1.33 · ঢাকা উপ-অঞ্চল-২২ এর বিদ্যমান ভূমি ব্যবহার](../../../records/63/637e7dc9197ffec8e31e1091e4329871f9cfeedd45319835ae2810725cf93d19.json) · PDF 146
+- [Figure 2.1.34 · মানচিত্র ২.১.৩৪ ঢাকা উপ-অঞ্চল ২২ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/38/38ffeae43cd29be20a5d3866ba601bc672d6fb0df007f9f5cb3c9675fae9f2be.json) · PDF 149
+- [Figure 2.1.35 · ঢাকা উপ-অঞ্চল-২৪ এর বিদ্যমান ভূমি ব্যবহার](../../../records/3a/3aa4f860c37cd767f86977e077bfac0f0c22468b6371355fb7cc2ec08b5286d3.json) · PDF 152
+- [Figure 2.1.36 · ঢাকা উপ-অঞ্চল ২৪ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/ca/ca17835997040b2b9006694592a0638a9a7160d1e139e288bd0efb238dfff715.json) · PDF 155
+- [Figure 2.1.37 · ঢাকা উপ-অঞ্চল-২৬ এর বিদ্যমান ভূমি ব্যবহার](../../../records/dd/ddb32939ad0b2b9a863ea878da0420ef8c301e63a37279af60a0e44bf787d671.json) · PDF 159
+- [Figure 2.1.38 · Integrated development plan for Dhaka central subregion 26](../../../records/cb/cb974f90196b37055c458e48ee1ef293ef1ebaf07a5bd41ea4109381bd2afb54.json) · PDF 161
+- [Figure 2.1.39 · ঢাকা বর্ধিষ্ণু নগর এলাকার উপ-অঞ্চলসমূহ](../../../records/a2/a20ac696f9c9b78481990727be0a08e7e42b8a8665807d7d7235cd97c1fb22c9.json) · PDF 166
+- [Figure 2.1.40 · ঢাকা উপ-অঞ্চল-০১ এর বিদ্যমান ভূমি ব্যবহার](../../../records/ef/ef121b74ac2d3d2aa811deca4942ed60d74f0fd852c3cb833585c2ccc171376c.json) · PDF 169
+- [Figure 2.1.41 · ঢাকা উপ-অঞ্চল-০১ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/ea/eae71d6f9185b56eaffcb9b407e2b768d96af5e3f3cba1a187ba8e9cb91aa0f1.json) · PDF 172
+- [Figure 2.1.42 · ঢাকা উপ-অঞ্চল-০৩ এর বিদ্যমান ভূমি ব্যবহার](../../../records/4e/4eec8d6d469ba80c9beed2a889dda2e2412f08c7027754b320f9698ebef74134.json) · PDF 176
+- [Figure 2.1.43 · ঢাকা উপ-অঞ্চল ০৩ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/79/791f4276f71c8b197fc8958aa95ab1e8c985f012e6ea11f375b44c5f7a6e484e.json) · PDF 179
+- [Figure 2.1.44 · ঢাকা উপ-অঞ্চল-০৭ এর বিদ্যমান ভূমি ব্যবহার](../../../records/1a/1a5f4e24931a2b8b5a74d3de593cd3c190bfbb9a4595c3a2b396728e95581cd1.json) · PDF 183
+- [Figure 2.1.45 · ঢাকা উপ-অঞ্চল ০৭ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/5b/5b648d1ec6a2a5714db239f98e02ede7dc7d262061d89cb1216b9422681f5f38.json) · PDF 186
+- [Figure 2.1.46 · ঢাকা উপ-অঞ্চল-০৮ এর বিদ্যমান ভূমি ব্যবহার](../../../records/1d/1d8a2e9a83427a8ced16e867df3cb6020422878cd521a35febec4092587bf0fc.json) · PDF 190
+- [Figure 2.1.47 · Integrated development plan for Dhaka outer subregion 08](../../../records/72/72b0f5a9903682dd6f87de0393b55cbdb49f1acc31772a170a2d4854c857eea7.json) · PDF 192
+- [Figure 2.1.48 · ঢাকা উপ-অঞ্চল-১৪ এর বিদ্যমান ভূমি ব্যবহার](../../../records/5f/5f85caccded72cd31b318ae913152901b1f253d8558310c9d021d09074d1faae.json) · PDF 196
+- [Figure 2.1.49 · ঢাকা উপ-অঞ্চল ১৪ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/eb/eb8ae7eb8091731fb7194ff1a903c3953f103518eaf848acfdd2ed6bb089bf93.json) · PDF 199
+- [Figure 2.1.50 · ঢাকা উপ-অঞ্চল-১৫ এর বিদ্যমান ভূমি ব্যবহার](../../../records/01/01367ee49e9ab314d9b39da22ee853300dda3159e9f47615f180585ccafc430b.json) · PDF 202
+- [Figure 2.1.51 · ঢাকা উপ-অঞ্চল ১৫ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/dc/dc237984428136aa1331a35f5b77562da317c4d102cdef6c239bc3dbb416c29c.json) · PDF 205
+- [Figure 2.1.52 · ঢাকা উপ-অঞ্চল-২৩ এর বিদ্যমান ভূমি ব্যবহার](../../../records/34/344738236aa0c89e543776ab09277b3ffa86fe3fa92ea94f384f979380779f34.json) · PDF 209
+- [Figure 2.1.53 · ঢাকা উপ-অঞ্চল ২৩ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/46/46128c05b74aaf5fbc56fd598f29a4bb05e65350784adf926fe4736a84175046.json) · PDF 212
+- [Figure 2.1.54 · ঢাকা উপ-অঞ্চল-২৫ এর বিদ্যমান ভূমি ব্যবহার](../../../records/70/70e0c8326f0f70d148f06680eb274bc467f6c1b23e35610b654b48de61f62091.json) · PDF 216
+- [Figure 2.1.55 · Integrated development plan for Dhaka outer subregion 25](../../../records/06/0604c8e75eeb0b959325df3588ea58df4453dc8eac34c6611a29540bebcbfa12.json) · PDF 218

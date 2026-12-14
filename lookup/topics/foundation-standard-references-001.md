@@ -1,0 +1,29 @@
+# foundation-standard-references
+
+- [ASTM D1143-07 (2012)](../records/a2/a2605bd7c6034787657c46085808fb5103277b55e3b52b487b1306c76f121723.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1208-line-0005`
+- [ASTM D1557-09 (2012)](../records/19/19caa1d3d76565e4f4e6ebf56890f92669e452c22eb6ec6177e4a1ebe920e571.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1208-line-0008`
+- [ASTM D1586-11 (2012)](../records/5e/5e042860622c24748ef76bc68e5935e0e7ecf98f26900beae08e4aac76a839db.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1208-line-0011`
+- [ASTM D2487-11 (2012)](../records/47/4711796e55abf8ee5e5ac5536bfe676597dec3a9bd1265c2974d230f5d2e9f9a.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1208-line-0014`
+- [ASTM D2573-08 (2012)](../records/f5/f5159f3efb3a9bf2bc4431c38ef9bc5eeba41fc734b9717952d4f154201333ed.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1208-line-0017`
+- [ASTM D2974-07a (2012)](../records/fb/fb9a03d2ff471b1d80958708a54b84fae9764d1afeaa479aa8096f3c5fa5c340.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1208-line-0019`
+- [ASTM D3441-05 (2012)](../records/23/23169c492b831fdcb48bead71178ae03ed8d296a94fbd424e213c1f8f3864ca5.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1208-line-0022`
+- [ASTM D3689-07 (2012)](../records/9f/9f5b3d0aef163aff0725a69e22faf4fa284b17b662074f784be389eed84ab227.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1208-line-0024`
+- [ASTM D3966-07 (2012)](../records/22/22a1b0afa39a4ad4eef36de44c5070a34ebbd50300eac5eff9b1c37ebbe4003b.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1208-line-0027`
+- [ASTM D4318-10 (2012)](../records/23/230a4280613252706b9209bbacedc0fca30b71bcda097e4f9304f5fec64e9f27.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1208-line-0029`
+- [ASTM D4380-12 (2012)](../records/f5/f557cc20b8a9b8772d07eb711a5352e4f344b88b17de8d53303d09718c4beb60.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1208-line-0032`
+- [ASTM D4428-07 (2012)](../records/9f/9f07cb1a564d00e128d0bbf2d4d556cc930a57d3a50df0a87a3d4c82852661e6.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1209-line-0002`
+- [ASTM D4719-07 (2012)](../records/94/94c8948a9ef242515d1ccd8536325465c2c363cc001feb3e6e7375a33bb52d80.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1209-line-0004`
+- [ASTM D4972-07 (2012)](../records/bc/bc91628f6d9bb9f470e7affca7b74b61cae3aa5b59cebc61b8011bdc8d242ede.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1209-line-0006`
+- [ASTM D5777-00 (2012)](../records/4b/4be199d35aee4d0275304b331da3593b42740c72ba663722c56876286178f06b.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1209-line-0008`
+- [ASTM D5778-12 (2012)](../records/63/6399430b3386cac524da300de649054d7e9072844ad1ef992c5394e180a551e0.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1209-line-0011`
+- [ASTM D5882-07 (2012)](../records/06/06780a4f3eb480da398dde83898c878d86cec6164c098dfd21d762ed37cc72a4.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1209-line-0014`
+- [ASTM D6066-11 (2012)](../records/a1/a1412bceeff5d78027534b035de9db7326dbfcbf7fe5a024911c99caedb65dab.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1209-line-0017`
+- [ASTM D6910-09 (2012)](../records/99/99ac0ccca045ac8c23146894c34a76286f2ba43ea066c3cf1c0d7ec11d919dcb.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1209-line-0020`
+- [ASTM G57-06 (2012)](../records/69/69b6e868b5ee138f27c1a6ce146df04d24075dfd04887ed27dae0c38417019c2.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1209-line-0023`
+- [BDS 819:1975 (1975)](../records/0c/0c5285bea840c47045c3a36ff3e92a3d3ec2b067dc20013a1cdace712dfb843c.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1209-line-0026`
+- [BS 8004: 1986 (1986)](../records/5f/5f1dabf355a7b571660739fec4b4cc41d5bfc4cb74474c0539ceb647b04410cf.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1210-line-0008`
+- [IS: 1948 (1972)](../records/f1/f1f840a1a06031e17f7b63644db5644dea84f0468b17afa2985b3131aa64fdca.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1211-line-0022`
+- [IS: 2911 – Part 1 (1979)](../records/7c/7c33bc0babb15ce85fcc695ce3705698b4103101fb8325f6b16913c54044ee83.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1211-line-0027`
+- [IS: 2911 – Part 4 (1979)](../records/f9/f975e913b320aaab121b82efaf9ceab0ba8453753aa650a9ab746611c67cba0f.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1211-line-0029`
+- [IS: 2911, Part 3 (1980)](../records/3f/3ffa8e436fc0ca8b12f626723b11e3033f50290ec1116427d9f662dee3efcab7.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1211-line-0024`
+- [IS: 2974-Part 1 (1982)](../records/66/661c0bd65dd40f55ae61341935529ae2dcb7958a89fa76d5a6aa9a64f44947e5.json) · `bnbc:2020:p06:appendix:H:unit:H:standard:pdf-1211-line-0030`

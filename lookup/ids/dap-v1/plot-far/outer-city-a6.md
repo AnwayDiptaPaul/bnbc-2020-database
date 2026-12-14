@@ -1,0 +1,1 @@
+- [প্লটভিত্তিক FAR সূচক / Plot-based FAR › outer city A6 plot-based FAR](../../../records/70/707ffc27c593d60e053990a2f8239b942700bfe9de09f62d020845a37faf45c7.json) · PDF 486

@@ -1,0 +1,42 @@
+# fuel-gas-supply
+
+- [Semi-rigid tubing in lengths up to 2 m that are in the same room as the](../records/d0/d0d02ed8bea8bcb3918ed614c425307e535c018ec861e19a54a5953e978b873d.json) · `bnbc:2020:p08:chapter:8:clause:8.5.1.13`
+- [Service Shutoff Valves](../records/c4/c495d56f2d43e9de876f947af7a73c774a4948dfb6dacd93f06bacc3e5857aec.json) · `bnbc:2020:p08:chapter:8:clause:8.2.7`
+- [Service shutoff valves shall be located upstream of the meter if there is no](../records/25/25223067dea8f86e0003b8bf42872a33241286d3832f7900547caea353abfd38.json) · `bnbc:2020:p08:chapter:8:clause:8.2.7.2`
+- [Service shutoff valves shall be provided on all new services including](../records/be/bef841929abe29a3f6f3c91702f53b52dba0fd5e53d100aa5de3c64108027316.json) · `bnbc:2020:p08:chapter:8:clause:8.2.7.1`
+- [Single pipe without joints shall be used for wall crossing in any building.](../records/64/640d9deacf6b50b62b2a7d79626d2600bd49f86b4a114bd7aee6588ca31ab18f.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5.11`
+- [Size of Piping to Gas Appliances](../records/a3/a3bc73157cfe1a8d68ce78ac51939bf32dc76fc2e9a1a0b52dcb95095cbf4091.json) · `bnbc:2020:p08:chapter:8:clause:8.2.2`
+- [Specific gravity of the gas](../records/8e/8eb45e70e58baa3bc21e6d390acd2fbc77192375827591d2038e202214312d96.json) · `bnbc:2020:p08:chapter:8:clause:8.2.2.6`
+- [Stationary installation above 320 kg (200 kg in case provision as in (e) above is](../records/69/69b8ef3c581425d500f04a6312bf5dbec030e1440688c3f1899ebb501d19eb83.json) · `bnbc:2020:p08:chapter:8:clause:8.3.2.7`
+- [Stationary installation not exceeding 320 kg of LPG may be installed indoors in](../records/d4/d4abe3af8b507385e9254180e5797695aeb7bf96eda923c9645c8d5f5b9f363f.json) · `bnbc:2020:p08:chapter:8:clause:8.3.2.6`
+- [Stationary installation not exceeding 40 kg of LPG may be installed indoors on](../records/27/27a83ea9615e4f4ebd5f3279a421fc7b2df68d17ad3a10a838d498306c402357.json) · `bnbc:2020:p08:chapter:8:clause:8.3.2.2`
+- [Stationary installation not exceeding 80 kg of LPG may be installed indoors on](../records/3c/3c651405fdf9476493b5632b15a598fddb6ae031bc4889fda745fa75ebfe9b19.json) · `bnbc:2020:p08:chapter:8:clause:8.3.2.4`
+- [Stationary Installations](../records/d0/d0592ce534952aab2f476a23d5ac48a9c6bfa98557faff9d6dd281f24ed8dac6.json) · `bnbc:2020:p08:chapter:8:clause:8.3.2.1`
+- [Stationary installations each not exceeding 40 kg of LPG may be installed](../records/01/0181fbbc48ddb892a215a64dd9d826b54ea38e494d26eac600e3c3987e664b55.json) · `bnbc:2020:p08:chapter:8:clause:8.3.2.3`
+- [Stationary installations each not exceeding 80 kg of LPG may be installed](../records/c1/c18f8de79512721b6fecc5c5b21e31d551dfdaf6c5042ecca47128472b35638a.json) · `bnbc:2020:p08:chapter:8:clause:8.3.2.5`
+- [Stationery Gas Engine Generators](../records/82/82abfc29e7fdae5162a115aa72d8a56f07fc22baaddd5bda6906042499dc5470.json) · `bnbc:2020:p08:chapter:8:clause:8.5.5`
+- [Straight lengths of piping shall be used as far as practicable. Where there are](../records/e7/e7ac708dc6cbca64569ffc2d1b195f077485d32fcf8c7e8d45c2a2ae11be8278.json) · `bnbc:2020:p08:chapter:8:clause:8.2.2.10`
+- [Suitable line shutoff valves shall be provided with each appliance or burner](../records/a6/a6c1462e4b6f191a020280673c9cc0c95f8360fbde078aea6645954c99b93709.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3.6`
+- [Terminology](../records/c7/c75f2e8b08aa666b2cb59045555386e3e762da47789e76e8e23236368b721197.json) · `bnbc:2020:p08:chapter:8:clause:8.1.2`
+- [Test of Piping for Tightness: Before any system of gas piping is finally put in](../records/b5/b5dcbe3c20005e369209142bbdc6d6573f44eb7d254d9117f70235adb3e0126b.json) · `bnbc:2020:p08:chapter:8:clause:8.2.9.2`
+- [The Authority shall, within a reasonable time after being requested to do so,](../records/04/044ff0bf9b4305a051cba706e46033297117ac3ac767860f804a9dda6f709ca8.json) · `bnbc:2020:p08:chapter:8:clause:8.2.9.4`
+- [The connector or tubing shall be protected against physical and thermal](../records/6d/6de55cca9cce1895d83940366007b2580dbfb07e309f48ea239fcc657e954f97.json) · `bnbc:2020:p08:chapter:8:clause:8.5.1.15`
+- [The gas fitter shall put the gas off to any appliance, pipe or piping system and](../records/6f/6f2f5f416ae280030f61c7c8a69ee73b22624818c7e93690a6627d9bf4a57ed3.json) · `bnbc:2020:p08:chapter:8:clause:8.2.13.1`
+- [The gas piping shall be painted red in order to differentiate it from other piping.](../records/e4/e4804c8fcf37c28a1a65b1ae4f358a045cbf85fcec6dd79f9bc8cb5c231899a1.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5.22`
+- [The gas shall not be turned on in the event of fire.](../records/36/362360675ad1ffc9d8cff6e3202ed770e9273c0d7c7fc3962a60328e606db64f.json) · `bnbc:2020:p08:chapter:8:clause:8.2.12.7`
+- [The gas supply company shall ensure that the heating value and supply pressure](../records/18/18fc75fa2955549338a9efb5a3a6adf9dbf0c04bc0b2bd506c1c7fee8a03376c.json) · `bnbc:2020:p08:chapter:8:clause:8.2.6.6`
+- [The individual component parts of manifolds, that is, piping, fittings, pigtails,](../records/a1/a126511d8b5eb491b7651c07f3f9bd59a3dc27916fa07924d5c6e6d53c8389ca.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3.9`
+- [The installing agency shall conform to the appliance manufacturer's specific](../records/b5/b525be6a90af97a6d5e9eb5c54279bceb772cdcd75febca401ac1ce80c6da292.json) · `bnbc:2020:p08:chapter:8:clause:8.5.1.7`
+- [The joining compounds used in the piping system shall be resistant to the action](../records/1c/1c567a7461913113245de4346acafff264bc61f0ce0863f1eaf5608a399a3def.json) · `bnbc:2020:p08:chapter:8:clause:8.3.1.2`
+- [The manifold headers which do not have to be taken off in normal use should](../records/e1/e1c0c82d63ca5e0797c3a84cb266cabd12806ba2ab3d6c56d79ae109c68b7a3e.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3.7`
+- [The meter location shall be such that the meter can be easily read and the](../records/61/61524f43f023444a718321a8694c538b39767e11ea9b6091b5fc6cc157b6d374.json) · `bnbc:2020:p08:chapter:8:clause:8.2.14.1`
+- [The plan shall include proposed location of the piping, layout and sketch of the](../records/c0/c0826f8e65f622b72cfdd6784fecfb539e8b19b96b4900d17236bde19603c06d.json) · `bnbc:2020:p08:chapter:8:clause:8.2.1.2`
+- [The position of the cylinders shall facilitate: Changing and quick removal of](../records/86/86fbedaa00062bc8b942794984cae9b8a945d9d0590000b1b84ec0959bf39fa5.json) · `bnbc:2020:p08:chapter:8:clause:8.3.2.8`
+- [The regulator shall be connected directly to the cylinder valve or to a manifold](../records/b2/b2077b03a08e08c67c519a2a533ece474fc7dc2e2b4e38cefc6bb2ebd95b0925.json) · `bnbc:2020:p08:chapter:8:clause:8.3.2.19`
+- [The requirements of this Chapter do not apply to gas piping systems for](../records/53/537158683c9ab65368a78e38dd653675a5ee02a1037cfee2fa150afe35e912cc.json) · `bnbc:2020:p08:chapter:8:clause:8.1.1.3`
+- [The size of each gas piping system shall be determined by standard engineering](../records/7b/7bed2d0bf00d0028826c9ccfdc7bfbb45cea5d81eb316e77d5d90aa1f0059958.json) · `bnbc:2020:p08:chapter:8:clause:8.2.2.8`
+- [The size of gas piping depends upon the following factors:](../records/b8/b83f115f673324d4e7fdbdbead5569c850d231c22b50883a3da9f83882e50c55.json) · `bnbc:2020:p08:chapter:8:clause:8.2.2.2`
+- [The sum total capacity of the cylinders connected to each manifold shall not](../records/d1/d17dfc878315c9850a4af008cd8cae08504ef5e77cbb3afe5d4f8422007a7afa.json) · `bnbc:2020:p08:chapter:8:clause:8.3.2.18`
+- [This Chapter covers the aspects of design, fabrication, installation, test,](../records/ee/ee55c19f5b0ae46aacc472fdf6e1e884e5f78632243541e33a6623277b75cf01.json) · `bnbc:2020:p08:chapter:8:clause:8.1.1.4`
+- [This Chapter does not cover the safety requirements and rules for gas burning](../records/f8/f892f95518fe13033ff1531e64c6d5d83bb4fc72dec69370e4ad70f472452fe6.json) · `bnbc:2020:p08:chapter:8:clause:8.1.1.2`
+- [This Chapter provides the requirements aimed at safeguarding life and property](../records/03/03f6c205e6e12674e4ed2c628034f879224a6b3000cff2a858c263849b655a83.json) · `bnbc:2020:p08:chapter:8:clause:8.1.1.1`

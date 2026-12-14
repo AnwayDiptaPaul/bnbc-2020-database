@@ -1,0 +1,233 @@
+{
+  "bbox": [
+    197.99896,
+    236.63358,
+    450.05057,
+    247.55358
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 11,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.8.5:at:pdf-0629-line-0011",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.8.5",
+  "official_reference_id": "bnbc:2020:p06:equation:6.8.5",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 629,
+  "raw_line_sha256": "7766669d43c87279458dc4ba381b08a623df9e953592826dfd571b50fea3336f",
+  "raw_page": "raw/part-06/page-0629.json",
+  "raw_page_sha256": "7db51233a934fbc6f2bc48f23a677a22d0d2a1e7472114c82b3c597be72e1c70",
+  "raw_text": "∑p(cid:2) ≥1.2∑pU (6.8.5)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        174.00075,
+        138.35358,
+        486.11753,
+        148.91358
+      ],
+      "line": 5,
+      "text": "compressive force exceeding 0.1-U(cid:6)(cid:2) shall satisfy (b) or (c) below."
+    },
+    {
+      "bbox": [
+        173.99876,
+        151.31358,
+        486.12765,
+        161.87358
+      ],
+      "line": 6,
+      "text": "Lateral strength and stiffness of columns not satisfying (b) below"
+    },
+    {
+      "bbox": [
+        173.99865,
+        164.27358,
+        486.1098,
+        174.83358
+      ],
+      "line": 7,
+      "text": "shall be ignored in calculating the strength and stiffness of the"
+    },
+    {
+      "bbox": [
+        173.99865,
+        177.35358,
+        351.84173,
+        187.91358
+      ],
+      "line": 8,
+      "text": "structure but shall conform to Sec 8.3.9."
+    },
+    {
+      "bbox": [
+        149.99834,
+        197.03358,
+        452.32969,
+        207.59358
+      ],
+      "line": 9,
+      "text": "(b) The flexural strength of the columns shall satisfy the following"
+    },
+    {
+      "bbox": [
+        173.99865,
+        211.07358,
+        212.30275,
+        221.63358
+      ],
+      "line": 10,
+      "text": "relation:"
+    },
+    {
+      "bbox": [
+        197.99896,
+        236.63358,
+        450.05057,
+        247.55358
+      ],
+      "line": 11,
+      "text": "∑p(cid:2) ≥1.2∑pU (6.8.5)"
+    },
+    {
+      "bbox": [
+        143.99876,
+        263.03348,
+        176.28056,
+        273.59358
+      ],
+      "line": 12,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        161.99892,
+        283.55348,
+        486.11022,
+        294.47348
+      ],
+      "line": 13,
+      "text": "∑p(cid:2) = sum of nominal flexural strengths of columns framing into the"
+    },
+    {
+      "bbox": [
+        161.99892,
+        298.91348,
+        486.11247,
+        309.47348
+      ],
+      "line": 14,
+      "text": "joint, evaluated at the face of the joint. Column flexural strength shall be"
+    },
+    {
+      "bbox": [
+        161.99993,
+        313.91348,
+        486.07744,
+        324.47348
+      ],
+      "line": 15,
+      "text": "calculated for the factored axial force, consistent with the direction of"
+    },
+    {
+      "bbox": [
+        161.99993,
+        328.91348,
+        456.48532,
+        339.47348
+      ],
+      "line": 16,
+      "text": "lateral forces considered, resulting in the lowest flexural strength."
+    },
+    {
+      "bbox": [
+        161.99993,
+        349.55348,
+        486.11299,
+        360.47348
+      ],
+      "line": 17,
+      "text": "∑pU = sum of nominal flexural strength of the beams framing into the"
+    },
+    {
+      "bbox": [
+        161.99993,
+        364.91348,
+        330.00261,
+        375.47348
+      ],
+      "line": 18,
+      "text": "joint evaluated at the face of the joint."
+    },
+    {
+      "bbox": [
+        143.99934,
+        383.51348,
+        486.11023,
+        394.07348
+      ],
+      "line": 19,
+      "text": "Flexural strengths shall be summed such that the column moments oppose"
+    },
+    {
+      "bbox": [
+        143.99934,
+        395.51348,
+        486.12855,
+        406.07348
+      ],
+      "line": 20,
+      "text": "the beam moments. Eq. 6.8.5 shall be satisfied for beam moments acting in"
+    },
+    {
+      "bbox": [
+        143.99934,
+        407.51348,
+        414.36766,
+        418.07348
+      ],
+      "line": 21,
+      "text": "both directions in the vertical plane of the frame considered."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0629-l0011-3ad28646d136.png",
+    "pdf_page": 629,
+    "pixel_bbox": [
+      367,
+      637,
+      1506,
+      791
+    ],
+    "pixels": [
+      1139,
+      154
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "e13eea3d84be17e302309853cf6fe09ff6598946e2238ef790d7846e3dd1a4e0",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    212.63358,
+    501.84,
+    263.55358
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:8:clause:8.3.5.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

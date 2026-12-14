@@ -1,0 +1,23 @@
+# ferrocement
+
+- [Scope](../records/a4/a4b5b9338cce740969a16c0a3a0babc265820a74708bce144fe1e68de3120dd4.json) · `bnbc:2020:p06:chapter:12:clause:12.1`
+- [Service Load Design](../records/94/943e9234d455214da4861213e47bcee2a74b335c588cef71a6b653dac87500ba.json) · `bnbc:2020:p06:chapter:12:clause:12.4.3`
+- [Serviceability Requirements](../records/99/9927215bbe50300352d8e4bf40f0c02b2f91777bfd3c53cde9a96a645f251e97.json) · `bnbc:2020:p06:chapter:12:clause:12.4.4`
+- [Shotcrete](../records/82/829a68dd0a5bf2543a25f2299e9e21976aac701b6a76d0c02de9bce4692a2da3.json) · `bnbc:2020:p06:chapter:12:clause:12.7.5.5`
+- [Spalls](../records/e8/e83871777a20d876d864a76d7d8e77e337320fcd3121eea59299fa3dbbd317a1.json) · `bnbc:2020:p06:chapter:12:clause:12.7.1.2`
+- [Stain removal](../records/6f/6f731698276f2bd95cbc72a8fbe3e5f0e0febc1b29b74f2525368634ac4dde31.json) · `bnbc:2020:p06:chapter:12:clause:12.6.2.3`
+- [Strength Requirements](../records/ad/ad8c1b09ae02a35316d9f14512697b48df859dec658bfb30fd6a1bddc8d0d319.json) · `bnbc:2020:p06:chapter:12:clause:12.4.2`
+- [Surface Preparation for Repair of Damage](../records/45/45cd3fd43629fa36cfaec4c9c7b01c9b38283dfe6fee05f5dc3b83ab6f3d9a95.json) · `bnbc:2020:p06:chapter:12:clause:12.7.3`
+- [Tensile properties of the mesh reinforcement](../records/6d/6df2e5f675ec7beeba29bbb9606111e05925cf9bbfb8fbfec380e0ff03b57aaa.json) · `bnbc:2020:p06:chapter:12:clause:12.8.2.3`
+- [Tensile Test of Ferrocement:](../records/1b/1bc18ef102e145622cf05a316a352d3552626cbb4c4e5e256cd22be136f15bd2.json) · `bnbc:2020:p06:chapter:12:clause:12.8.2.4`
+- [Tension](../records/d0/d007f3c4f8dd89da938532b46bfbecc3b8f6d321244b9f76f4baf332239d57d0.json) · `bnbc:2020:p06:chapter:12:clause:12.4.2.2`
+- [Terminology](../records/cf/cf439f23592cc937937f764e5e9614b180397c2dbed781eb37d8c6c7dcab9390.json) · `bnbc:2020:p06:chapter:12:clause:12.2`
+- [Test Methods](../records/b7/b7cea1107bee82eeb1d68bd527fefe89e4c6874d021fdc78be7d356ce78518dc.json) · `bnbc:2020:p06:chapter:12:clause:12.8.2`
+- [Test Requirement](../records/f3/f329c12d9b34da156f8f229861f911faf3d4705e3947f93d1ecd7178a66cd9ac.json) · `bnbc:2020:p06:chapter:12:clause:12.8.1`
+- [Testing](../records/4a/4ad2c5270bb1fb7a23cfab2f5663d8ea20b29c71ddce7ae71e8056e19ea7c9e5.json) · `bnbc:2020:p06:chapter:12:clause:12.8`
+- [Testing for damage in ferrocement may be done by tapping with a hammer to](../records/b1/b157d1a78dfa47734d114f47fbf0cc40218d79d3e24ca3269db8e160493e8929.json) · `bnbc:2020:p06:chapter:12:clause:12.7.2.3`
+- [The analysis of a ferrocement cross-section subject to either bending, or to](../records/78/78d92b9c284f458f8d41e2f2f686d14a1f13e5b15c09a596b1bc5cde0484ec2e.json) · `bnbc:2020:p06:chapter:12:clause:12.4.1.1`
+- [The cover of the reinforcement shall be about twice the diameter of the mesh wire](../records/93/9320e3790733d7af92736edd034eff063c2d5b419025b39bb2a1c735c2a69f4f.json) · `bnbc:2020:p06:chapter:12:clause:12.4.5.1`
+- [Water](../records/eb/ebd27dab174dc05676d630e26ebb95d4db27e27fa3e0e9fc6298ac517da94274.json) · `bnbc:2020:p06:chapter:12:clause:12.3.3`
+- [Welded wire fabric](../records/92/92d0c3989dd404c857956e68a980e642a914cdc6c3fa3db1e396ecb543a81cdc.json) · `bnbc:2020:p06:chapter:12:clause:12.3.6.2`
+- [Wire mesh](../records/80/80572b959ee6e403886e221e78c2056051a94f2ebac78e4748bdcdec1cdb7698.json) · `bnbc:2020:p06:chapter:12:clause:12.3.6.1`

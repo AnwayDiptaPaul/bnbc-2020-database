@@ -1,0 +1,36 @@
+- [6.2.27 · Types of plan irregularities of buildings](../records/b4/b4909dba5c4d86640de39461ced1b935fbc2104eec49776371bd5d80ff1f122f.json) · PDF 153
+- [6.2.28 · Types of vertical irregularities of buildings](../records/32/329de6dc10f9f86aa1abb89b7de6d230f05a5ca531d81e78de99b66f688955d8.json) · PDF 154
+- [6.2.29 · Figure 6.2.29 Figure 6.2.29 Torsional amplification factor Ax for plan irregular](../records/79/79dd4690dc6b0a869a8ef73277add87a460827d253f9cbd3a8ba571fb8a94120.json) · PDF 164
+- [6.2.30 · Coastal risk and high-risk areas of Bangladesh](../records/80/80af4a5a5d2d69eead6f3650b48a94724f71e20102fe25e151cdb9e09be48213.json) · PDF 202
+- [6.2.31 · Figure 6.2.31 Figure 6.2.31 Normally incident breaking wave pressures against a ](../records/71/71a070366d7b0582c6d5edd72316ad9158ab4ec4222edfd1f313f73a95404ea4.json) · PDF 211
+- [6.2.32 · Figure 6.2.32 Figure 6.2.32 Normally incident breaking wave pressures against a ](../records/c4/c4c7e930a5af962e9cb59220bd4ef32d5ade432e51e90f2838a7c5c62cdd6766.json) · PDF 212
+- [6.2.33 · Figure 6.2.33 Figure 6.2.33 Magnitude and distribution of in ternal pressure in ](../records/4c/4c9ba37a663959861e06c29866a37ac61424bc0ceaa42a243fc6f3841105f30c.json) · PDF 214
+- [6.2.33(b) · Figure 6.2.33(b) Figure 6.2.33(b).](../records/1a/1a2ecd86544b94c453dcc087f5c248ffd6622d9b15864f746015e0c491ce0fca.json) · PDF 214
+- [6.3.1 · Figure 6.3.1 Figure 6.3.1 Plasticity chart (based on materials passing 425 m si](../records/11/11fb96bd117b6fef5efd2d2010d04522d9e6b51757fc984724388fa5b9f70388.json) · PDF 243
+- [6.3.2 · Figure 6.3.2 Figure 6.3.2 Bearing capacity factor for deep foundation (After Ber](../records/72/72b9ec800c22839a5b551b054f11328ce1cbf57e06b370a6fbf6db05d1f170b4.json) · PDF 279
+- [6.3.3 · Figure 6.3.3 Figure 6.3.3 Adhesion factor for drilled shaft (after Kulhawy and a](../records/07/0741142b6fab9a5d8068cce12c6c08d47c9c47c15d773b642ec0fce1a83a8390.json) · PDF 305
+- [6.3.4 · Figure 6.3.4 Figure 6.3.4. Types of machine foundations; (a) Block type; (b) Box](../records/3f/3f72a86fbe8fd8b39d8561405ec095da183c0bc47a0f1bd20e9dabe79a4cc5b7.json) · PDF 341
+- [6.3.5 · Figure 6.3.5 Figure 6.3.5. Limits o(fa f)r equency and amplitudes of founda(tbio](../records/9f/9f586765bca5b5636e0124e68257a19a2b34865790169fc1036ccacc30a64d48.json) · PDF 344
+- [6.3.6 · Figure 6.3.6 Figure 6.3.6. Machine foundation supported on a soil mass](../records/36/36e18a24cdc6c8ea9057adc9c5c2332c2e3de0a9317ed12101a015dea0ddefef.json) · PDF 345
+- [6.4.1 · Figure 6.4.1 Figure 6.4.1 Some typical configurations for small and large trusse](../records/e8/e84519e998080f6fb58a0624b7a8802c7821c783717437473a061786176238a4.json) · PDF 368
+- [6.4.2 · Figure 6.4.2 Figure 6.4.2 Lap joint in Bamboo](../records/82/82c15597e03ff41ece44d66f22042b1a8e9b5d2c4d83f04fa76026994a83d2ec.json) · PDF 369
+- [6.4.3 · Figure 6.4.3 Figure 6.4.3 Butt joint with side plates in Bamboo](../records/e8/e8a48dfe796e7ebffcb9af70a93ac6c799bd3c84c0de3fc04e5dad6ff20d5953.json) · PDF 369
+- [6.4.4 · Figure 6.4.4 Figure 6.4.4 Sleeves and inserts for Bamboo joint](../records/4e/4e9f11e31067b10baa231bcaad34515c46c155ab1f1dcec66a490dec8075de57.json) · PDF 370
+- [6.4.5 · Figure 6.4.5 Figure 6.4.5 Scarf joint](../records/64/64e9f928e276d1037036d4e018e92dfed948f954d464896be6a9c6a3ee2c5c51.json) · PDF 370
+- [6.4.6 · Figure 6.4.6 Figure 6.4.6 Butt joints in Bamboo](../records/03/03de42f3fcc4390c7125cd77bea8c561c522d1d3f77e37aa4d980dc9cf814dd5.json) · PDF 370
+- [6.4.7 · Figure 6.4.7 Figure 6.4.7 Tenon joint](../records/56/56505b52c0fcb90d294205b07e91d583c8bbd4e8952db4ee8fb2112d13d3c96d.json) · PDF 371
+- [6.4.8 · Figure 6.4.8 Figure 6.4.8 Cross over joints (Bearing joints)](../records/7c/7c67005b0bef573dc76cd94f3f4fae6ad885eac3b70c78dbc55bb9c5845b90e7.json) · PDF 371
+- [6.4.9 · Figure 6.4.9 Figure 6.4.9 Angled joints with integral tenons](../records/3d/3de846afde3d6833ab5d5463032525a62d129b4393292acd0bb94761c9859dd0.json) · PDF 372
+- [6.4.10 · Figure 6.4.10 Figure 6.4.10 Gusset plated joint](../records/f2/f2658d99204856399e0a5a11ada9486540af36fd8f14da121e4dce2aa00755bf.json) · PDF 372
+- [6.5.1 · Figure 6.5.1 Figure 6.5.1 Effects of relative humidity, age of loading and secti](../records/11/1130434b632b63f5c5b05c9bd1652a7f97f7a0f4eb5d9dd2e9bafaf5dcba353f.json) · PDF 390
+- [6.5.2 · Figure 6.5.2 Figure 6.5.2 Drying shrinkage of normal-weight concrete](../records/1f/1fe5b9bceb7b78b50740994afbe1362398e3519f7851c5b9ffb9518139e8cfac.json) · PDF 391
+- [6.5.3 · Figure 6.5.3 Figure 6.5.3 Effect of dryness upon the coefficient of thermal expa](../records/b4/b45ea702cd7e625abf10cd110d2c9bbcc17426492f5b6a20be9d340c568457c1.json) · PDF 392
+- [6.6.1 · Figure 6.6.1 Figure 6.6.1 Variation of (cid:141) with net tensile strain in extr](../records/63/637caec1e5d85307bf81faafea75f36837e7311fb3b8b312f62c11a6192cb423.json) · PDF 431
+- [6.6.2 · Figure 6.6.2 Figure 6.6.2 Variation of (cid:141) with net tensile strain in extr](../records/7f/7f65731f55f2894c37aea6523d32f472c526c59083d23f61ac23ef65d56ad851.json) · PDF 432
+- [6.6.3 · Figure 6.6.3 Figure 6.6.3 Strain distribution and net tensile strain](../records/24/246e394030c1346b3e0b830640f4353c9808937c019918a00ca4961d33d88528.json) · PDF 439
+- [6.6.4 · Figure 6.6.4 Figure 6.6.4 Skin reinforcement for beams and joists with h > 900 m](../records/10/1071aeee8b7da3987d1f73d529994b24ab111a26b1e5bc855396504767e5f314.json) · PDF 441
+- [6.6.5 · Figure 6.6.5 Figure 6.6.5 Effective length factors k.](../records/c8/c82e5e82c9137ee5351e5b1dcb3cab845385afa4035d2c6426328b57ff279b97.json) · PDF 444
+- [6.6.6 · Figure 6.6.6 Figure 6.6.6 Determination of area A in stepped or sloped supports ](../records/5d/5d93753c618168eb94a19f83425f902aad709e8ddd36282f85d7a19a250d302b.json) · PDF 451
+- [6.6.7 · Torsion idealization as a thin-walled tube](../records/01/0128678e9a6df6ced93f448d5d20ef6f7a5a79089effb275652c7d935959b56c.json) · PDF 459
+- [6.6.7(a) · Figure 6.6.7(a) Figure 6.6.7 (a) Torsional resistance by thin-walled tube; (b) I](../records/9b/9b4746820c18bdf52936a0a32d3c67f84ed03def2e217ad89dc86018a50e691c.json) · PDF 459
+- [6.6.7(b) · Ineffective inner concrete area in torsion](../records/6c/6c50e3d0f81ca15a86b70a794581a2db9926b8af57b78662d7f69eff1b02e731.json) · PDF 459

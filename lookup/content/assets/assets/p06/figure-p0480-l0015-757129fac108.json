@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    213.9599,
+    508.9317,
+    397.92784,
+    519.4647
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 15,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.6.19:at:pdf-0480-line-0015-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.6.19",
+  "official_reference_id": "bnbc:2020:p06:figure:6.6.19",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 480,
+  "raw_line_sha256": "d6f58cf85c4454f165cf38971784041e547ca78234b638e149e6dba08a315de6",
+  "raw_page": "raw/part-06/page-0480.json",
+  "raw_page_sha256": "9b2d44a945e643f43b70bea98d7fce823ae28ffc62d052c6c1d384443c2aa907",
+  "raw_text": "Figure 6.6.19 Corner reinforcement in slabs",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0480-l0015-757129fac108.png",
+    "pdf_page": 480,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "f54655714b0573eceea6a9f7d7be7b843df875a4629d03a2c976a597eff8251c",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.5.3.6.4"
+  ],
+  "text_offset": 0
+}

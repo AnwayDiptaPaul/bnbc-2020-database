@@ -1,0 +1,42 @@
+# bnbc-part-05
+
+- [Glass and Glazing](../records/c3/c3ac83be5bff4a5b324a2e15c03ba3d950d9b178ea3dd56ff6a7037349162ece.json) · `bnbc:2020:p05:chapter:2:clause:2.16.14`
+- [Glazed Tiles and Tile-setting Mortars](../records/05/055a789f8ebb8203cc1a017d8f02a173e98b67518c90f9c80b94938f6125eef4.json) · `bnbc:2020:p05:chapter:2:clause:2.16.8`
+- [Grout](../records/f3/f3a0f43d8be2199c797599e50b7e22b6ebc40f53a74a2a1550f2de22a41e7fc2.json) · `bnbc:2020:p05:chapter:2:clause:2.2.6`
+- [Gypsum Based Materials and Plaster](../records/08/08da684c2f61d525b053c4eac954b196e5e3b63ab2a8fb1ff54dc2a609ec7d41.json) · `bnbc:2020:p05:chapter:2:clause:2.6`
+- [Gypsum Board](../records/91/9184bd2172f29100911b8cb67e3c3a5eab52c343cb09b08465b7615067b144ae.json) · `bnbc:2020:p05:chapter:2:clause:2.6.1`
+- [Gypsum Plaster](../records/85/85221eca3bec4fb9516f5fa80013c71780034e968423b19ef5206f9f5bf99a42.json) · `bnbc:2020:p05:chapter:2:clause:2.6.2`
+- [Gypsum Veneer Plaster](../records/64/64929744097992075fdb8ec4ce50d2ab850d036e308722285e9819f93c3f4b29.json) · `bnbc:2020:p05:chapter:2:clause:2.6.3`
+- [Impact Resistance](../records/6e/6ee9f35e7dff64ae2c02bb8a72a3ef2749a68b917978c4a7e1ba364c26359f2b.json) · `bnbc:2020:p05:chapter:2:clause:2.13.7`
+- [Interlocking Clay or Cement Tile](../records/14/1400c541e8ebdf891fc133931f5ce05fcbaa94e8c240afca695d554db914eb36.json) · `bnbc:2020:p05:chapter:2:clause:2.13.9`
+- [Joints and Connections Between Pipes and Fittings](../records/93/937f31b5afdacfc63d805fce84ce7170e221d4b79f789bd24f00d70b2a41e3d2.json) · `bnbc:2020:p05:chapter:2:clause:2.15.3`
+- [Joints and Jointing Products](../records/d2/d2338ee4a677e2dbb484a691f889c2083e496c3a021ce12412e0c518d332dcd1.json) · `bnbc:2020:p05:chapter:2:clause:2.16.13`
+- [Latex-modified leveling cement mortar](../records/0f/0f5712d899d1e8643b0b5e5d581aa76e25d3ed9cf80f3060178a8e7e6ddbbc4c.json) · `bnbc:2020:p05:chapter:2:clause:2.2.7.2`
+- [Light Transmitting Plastics](../records/eb/ebd448ed14f3c275cbeba877cba7b018785a043ef1397add5df2084a0350c4b3.json) · `bnbc:2020:p05:chapter:2:clause:2.16.2.1`
+- [Lime](../records/7b/7b53f0fded87f1c8c86d596742e07b3d0d5f5873ec7e900c902a4234d17d280e.json) · `bnbc:2020:p05:chapter:2:clause:2.2.3`
+- [Masonry](../records/fb/fbc5a94e870d2a3987f6fb3f9e1bf00ec5181d27d3b6b0b97eec536de8c22622.json) · `bnbc:2020:p05:chapter:2:clause:2.2`
+- [Masonry Units](../records/e2/e21f733e8f28d6a5185331ec46bf11ea910fc85d12be4535a5b551b209e555bb.json) · `bnbc:2020:p05:chapter:2:clause:2.2.4`
+- [Material Specifications and Physical Characteristics](../records/f2/f2ba718c19975927bbc04d1f512143da72548f2fa3dd6a5ed91e753efbfb33fe.json) · `bnbc:2020:p05:chapter:2:clause:2.13.3`
+- [Metal Doors, Windows Frames and Ventilators](../records/81/81940abd46e733c0bb1eadc3661bbc7113fbd74b9ad925c411a4feb7cc57a810.json) · `bnbc:2020:p05:chapter:2:clause:2.10.2`
+- [Metal Reinforcement](../records/14/148b15ce57b137663c4b4bf71b239c200cfa4c88aea3f9bce4f3cc4e0c7962ae.json) · `bnbc:2020:p05:chapter:2:clause:2.3.6`
+- [Metal Ties and Anchors](../records/80/8073ab27aa6eb18063bf96f579311ef60eac38f8634d11ee8df1e246e0639d74.json) · `bnbc:2020:p05:chapter:2:clause:2.2.8`
+- [Metal-Sheet Roof Coverings](../records/94/94391e07947f8a845245b56fd91f4301eda58d9b3435b15d795685c8571eda34.json) · `bnbc:2020:p05:chapter:2:clause:2.13.8`
+- [Methods of Test](../records/03/03d48f6fc8dbf92f141b9e2936e48d0d4529d0c5667c5e04380decdaf7a770f7.json) · `bnbc:2020:p05:chapter:2:clause:2.1.4`
+- [Miscellaneous Materials](../records/6c/6c8a7abd56cb22d35dccba5265190f7a8565349f0c3567876049b94d6278c28a.json) · `bnbc:2020:p05:chapter:2:clause:2.16`
+- [Modified epoxy-emulsion mortar and grout](../records/22/2204e788b5c0eccc40b7c2ee7a5f26fcd2a26174518c44c3c1591a40d1be0537.json) · `bnbc:2020:p05:chapter:2:clause:2.2.7.5`
+- [Mortar](../records/30/30a13adad3168c1e89c90e5cfad4957e50095005c1a503d6293aad35a7455515.json) · `bnbc:2020:p05:chapter:2:clause:2.2.5`
+- [Mortar for Autoclaved Aerated Concrete (AAC) masonry](../records/ae/aeabf806989e02a3c46d661557790545ef65354067440937e270e79af32cfc97.json) · `bnbc:2020:p05:chapter:2:clause:2.2.7.8`
+- [Mortar for Ceramic Wall and Floor Tile](../records/ea/eaf567c88f7b7747f2cb2f195b7ab4d23bfbb024f15381272757a543d0248258.json) · `bnbc:2020:p05:chapter:2:clause:2.2.7`
+- [Mortars for Ceramic Wall and Floor Tile](../records/2e/2ebb4091bf174b7806a4bbac1065bbf772ec965e9a262eb5391e956800396672.json) · `bnbc:2020:p05:chapter:2:clause:2.16.8.1`
+- [Mosaic Tiles](../records/8e/8eb55f2dc862c26665e7664ead46adcb3a39f40b0d2de52b0f632ad74e1635df.json) · `bnbc:2020:p05:chapter:2:clause:2.7.4`
+- [New or Alternative Materials](../records/13/137bab2bf3b9252810b29947da2123a8a0d5f183616f14e4f4cb2be360ded6b8.json) · `bnbc:2020:p05:chapter:2:clause:2.1.1`
+- [Nominal size](../records/b9/b9fd6c7038ec141b7480033e5b3616471c6d9b2d43e0cfe79446a296f63d2b80.json) · `bnbc:2020:p05:chapter:2:clause:2.3.2.2`
+- [Non-interlocking Clay or Cement Tile](../records/fa/faa1e0b56f67f5f8ad9024a0b4e2a8b0ef55d5b2854c63147ea4ed49efc85cfa.json) · `bnbc:2020:p05:chapter:2:clause:2.13.10`
+- [Organic adhesives](../records/25/2534c645957801a5347b3ed226fd13bcf5fe1ddb54aaafc92d91518fa8d29005.json) · `bnbc:2020:p05:chapter:2:clause:2.2.7.6`
+- [Other Flooring Materials](../records/04/04f8d3da7b40c3da6272d9f7b41ab7d19a11492ec79ca3aa3920dac3e28237e4.json) · `bnbc:2020:p05:chapter:2:clause:2.7.9`
+- [Paints and Varnishes](../records/ab/abbf733c2eda07b8da724ec4b61d1b78665ff1b3710e104ca6aa1f92e59feceb.json) · `bnbc:2020:p05:chapter:2:clause:2.14`
+- [Particle Boards and Fibre Boards](../records/7f/7f7a36495ffba35ee0dd731ae5cf8472546d3623d8ea83e7dcb5d0e9cf926dad.json) · `bnbc:2020:p05:chapter:2:clause:2.9.3`
+- [Pigment for coloured concrete](../records/e0/e0573d770d04826337f67df5be109e034a31f7c36d78e655d29bace3ca240bd9.json) · `bnbc:2020:p05:chapter:2:clause:2.3.5.5`
+- [Plastic Doors and Windows](../records/d9/d9def17bd4165cc4d67c22f0316b3073a7727772488937528f8cd5455ebff5b3.json) · `bnbc:2020:p05:chapter:2:clause:2.10.3`
+- [Plastics](../records/c4/c445a6044d25a65a6a3b319b30bb70f1125334dcb492ce8e95bbfd748195fe1f.json) · `bnbc:2020:p05:chapter:2:clause:2.16.2`
+- [Plywood](../records/fe/fe266c20d375b7edfa21dae1f1fec449ddfffe2ee7d2ff6624108bc0365a2eda.json) · `bnbc:2020:p05:chapter:2:clause:2.9.2`

@@ -1,0 +1,263 @@
+{
+  "bbox": [
+    444.36571,
+    244.0616,
+    486.07836,
+    254.0216
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 11,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.126:at:pdf-0822-line-0011",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.126",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.126",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 822,
+  "raw_line_sha256": "e4dc3446e43a395176664e5b723537e4df3fec39b763fd17d18fbaad4434f0d9",
+  "raw_page": "raw/part-06/page-0822.json",
+  "raw_page_sha256": "b6ff7349c56b6b063fcf8388aeabe3660a1202a1a5a3c290d907cc1c2dddcb40",
+  "raw_text": "(6.10.126)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        144.4617,
+        485.92576,
+        154.4217
+      ],
+      "line": 4,
+      "text": "The nominal flexural strength, , shall be the lowest value obtained according to the limit"
+    },
+    {
+      "bbox": [
+        248.28013,
+        155.8707,
+        261.57725,
+        166.4307
+      ],
+      "line": 5,
+      "text": "(cid:23)(cid:11)"
+    },
+    {
+      "bbox": [
+        125.99591,
+        162.1017,
+        467.79966,
+        172.0617
+      ],
+      "line": 6,
+      "text": "states of yielding (yield moment), lateral-torsional buckling and local buckling where"
+    },
+    {
+      "bbox": [
+        444.3649,
+        186.8216,
+        486.07801,
+        196.7817
+      ],
+      "line": 7,
+      "text": "(6.10.125)"
+    },
+    {
+      "bbox": [
+        197.99988,
+        198.3939,
+        243.06925,
+        209.4339
+      ],
+      "line": 8,
+      "text": "(cid:23)(cid:11) = (cid:11)O"
+    },
+    {
+      "bbox": [
+        125.99609,
+        205.6334,
+        440.51337,
+        216.3416
+      ],
+      "line": 9,
+      "text": "Where, S = lowest elastic section modulus relative to the axis of bending, mm3"
+    },
+    {
+      "bbox": [
+        125.9901,
+        224.5016,
+        200.93581,
+        234.4616
+      ],
+      "line": 10,
+      "text": "10.6.12.1 Yielding"
+    },
+    {
+      "bbox": [
+        444.36571,
+        244.0616,
+        486.07836,
+        254.0216
+      ],
+      "line": 11,
+      "text": "(6.10.126)"
+    },
+    {
+      "bbox": [
+        202.56001,
+        255.6338,
+        232.35961,
+        266.6738
+      ],
+      "line": 12,
+      "text": "(cid:11) = %"
+    },
+    {
+      "bbox": [
+        125.99644,
+        263.8616,
+        272.59211,
+        273.8216
+      ],
+      "line": 13,
+      "text": "10.6.12.2 Lateral-torsional buckling"
+    },
+    {
+      "bbox": [
+        444.36499,
+        283.4216,
+        486.07759,
+        293.3816
+      ],
+      "line": 14,
+      "text": "(6.10.127)"
+    },
+    {
+      "bbox": [
+        201.72029,
+        294.9938,
+        259.35989,
+        306.0338
+      ],
+      "line": 15,
+      "text": "(cid:11) = (cid:5)(cid:29) — %"
+    },
+    {
+      "bbox": [
+        125.99607,
+        304.0616,
+        430.67196,
+        314.0216
+      ],
+      "line": 16,
+      "text": "Where, = buckling stress for the section as determined by analysis, MPa"
+    },
+    {
+      "bbox": [
+        162.1193,
+        316.6106,
+        169.95103,
+        324.1706
+      ],
+      "line": 17,
+      "text": "(cid:5)(cid:29)"
+    },
+    {
+      "bbox": [
+        125.99865,
+        322.4216,
+        228.65897,
+        332.3816
+      ],
+      "line": 18,
+      "text": "10.6.12.3 Local buckling"
+    },
+    {
+      "bbox": [
+        444.3656,
+        345.9416,
+        486.07789,
+        355.9016
+      ],
+      "line": 19,
+      "text": "(6.10.128)"
+    },
+    {
+      "bbox": [
+        202.55991,
+        357.5138,
+        260.1995,
+        368.5538
+      ],
+      "line": 20,
+      "text": "(cid:11) = (cid:5)(cid:29) — %"
+    },
+    {
+      "bbox": [
+        125.99667,
+        371.2616,
+        430.67186,
+        381.2216
+      ],
+      "line": 21,
+      "text": "Where, = buckling stress for the section as determined by analysis, MPa"
+    },
+    {
+      "bbox": [
+        162.1199,
+        383.8106,
+        169.95163,
+        391.3706
+      ],
+      "line": 22,
+      "text": "(cid:5)(cid:29)"
+    },
+    {
+      "bbox": [
+        125.99865,
+        395.0216,
+        309.15821,
+        404.9816
+      ],
+      "line": 23,
+      "text": "10.6.13 Proportions of Beams and Girders"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0822-l0011-b68e108cf9fe.png",
+    "pdf_page": 822,
+    "pixel_bbox": [
+      367,
+      660,
+      1506,
+      811
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "bf6e0289955d99a6c80a1651bc1c331988bfe3243884b3b7a2e1cf6615316087",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    220.0616,
+    501.84,
+    270.0216
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.6.12.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

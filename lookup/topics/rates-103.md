@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 891 · 6 mm thick plastic wood](../records/44/442afbdc8879928bf37211d70a2eb68938757668e55c2b5d00e44162690f6a7f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:36`
+- [PWD item 892 · 12 mm thick plastic wood](../records/30/30b45f9be2f58f96e4a182c82f3049a1907108467ad15fc699fdad61b074d3e1.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:37`
+- [PWD item 893 · 2" Magnet](../records/f4/f4123217705aebf4e6d812bb35494b970c501dec30c1775cef295a6380b7aab3.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:38`
+- [PWD item 894 · Chain Hinge (kabja)](../records/0a/0aac2061a3a16e495b3af08e030a9e0c12a48b579c40bdcc17f3088bcc456280.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:39`
+- [PWD item 895 · S.S. Chain Hinge](../records/69/69ca13c399c8dbc7076e3dddb6d525eaaa68ff3325c2c9f284256998c4023691.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:40`
+- [PWD item 896 · Metal Handle](../records/a5/a550f8b434daa954794879cbfcf557337f586b5434cc11974c04e3d75524d132.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:41`
+- [PWD item 897 · Cloth](../records/55/5518c618e6be5d018b1c23c9a4be221267d37687352b940b1ea4429a88210b40.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:42`
+- [PWD item 898 · Rowl plug (10 Nos. per pack)](../records/85/8593813394f3f3c08ebd5ba5a55119ea5b3792f0bcac460f102466c801c815cc.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:43`
+- [PWD item 899 · 100 mm ND (114.30 mm OD)](../records/57/570c70f11e1aaecdcf4c91b02f62bc63a3a5e1dd5dd79fcd64ef7ae019310648.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:5`
+- [PWD item 9 · Electrician](../records/06/06230efe311f3878949188f5fa304deac3837745fa8256868d2f7ffabb4cab12.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0014:table:1:row:18`
+- [PWD item 90 · Fuel & lubricants, spares, maintenance, driver etc. for 8-12 ton road roller.](../records/08/081d7745cd574817eb0be9a06b9ddf5e412bc2f0a9d7703be55fd0678ecf9230.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:35`
+- [PWD item 900 · 75 mm ND (88.90 mm OD)](../records/8a/8a710a8dffd988667ee21004ca8cfa21a2eee4162ba67928ca60ad2b9b4e5cb0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:6`
+- [PWD item 901 · 50 mm ND (60.30 mm OD)](../records/90/90be0ea65ca0f3a091974aca4990945a4c21a22beca4612ad7fe1e483248b033.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:7`
+- [PWD item 902 · 25 mm ND (33.40 mm OD)](../records/40/402fe3e820cccc5cd220b75369e90ce198ea63e8aed93135ea84d28d3aed6187.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:8`
+- [PWD item 903 · 20 mm ND (26.70 mm OD)](../records/69/69b773cdd97ca6823ef292de907b942375e0548578a40e4fc7cebe841985c730.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:9`
+- [PWD item 904 · 12mm ND (20.0mm OD)](../records/4b/4b25fd49c4b814701f5a2b3cebc02f6eb3b1afa50a0fdf0d44a574486c00120c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:10`
+- [PWD item 905 · 4" x 400' Black tape](../records/41/4114dfefaf936000af281432d70b1c0b679567af8b561dbc4ad517b7e26da253.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:13`
+- [PWD item 906 · 2" x 200' Black tape](../records/49/495d1b79f28047237ea321725d8ab8b1eb5e9079c2a6438ad18e59c3910a83cb.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:14`
+- [PWD item 907 · Primer](../records/cf/cf9827dce7fa79eecd4a697083cac8a932523a6c2804821ed1f787064ccd0ae2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:15`
+- [PWD item 908 · 75 mm ND (88.90 mm OD)](../records/5a/5a3e408988cb0699dd92190abf110eadcf4441a9795949cef06df40c4ccd69e0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:18`
+- [PWD item 909 · 50 mm ND (60.30 mm OD)](../records/38/38a80fe27f246f60081b7106063cf67e0b16b4218d9f6a52ef438be509526dd9.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:19`
+- [PWD item 91 · Hire charge of paint spray machine](../records/49/49d1ab127a58356d4a04404fd259766b8848e0592c8be6654d3b43a11b215973.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:36`
+- [PWD item 910 · 25 mm ND (33.40 mm OD)](../records/9c/9c54fa416acf9bc941417c5adaaffe16b06ee03b40e4e5f4ce26e7e91ac526db.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:20`
+- [PWD item 911 · 20 mm ND (26.70 mm OD)](../records/98/98e03881584de0f56f0b6a8d72071b443ae05b544c18ab36c6df2802e3bb815e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:21`
+- [PWD item 912 · 50 x 50 x 50 mm N.D. Tee CD40](../records/23/23c5a809cf0ecd81a28ffb11fe1bf32ed4fd127a055d58dff2964e8cd393717c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:24`
+- [PWD item 913 · 50 x 50 x 25 mm N.D. Tee CD40](../records/a7/a7aa668b00769cd8947b07ddaf1a0e95228a4ba9e2e64c4eb54df67e54296869.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:25`
+- [PWD item 914 · 25 x 25 x 25 mm N.D. Tee CD40](../records/c6/c61a6001ef690c639c0c01209dfa70ce37aae32770ae6b299ba804516d5e02b1.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:26`
+- [PWD item 915 · 50 mm x 90o Elbow](../records/c0/c0a08dbb3563e4ba2671a0e4399977f6c17ca4ac10da75fb4b80df0e1a37e02c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:27`
+- [PWD item 916 · 25 mm x 90o Elbow](../records/b3/b333b20b3c93877cc02f692b7d5a8aaf038ec9dff0e1f581d925ec2e4760c8a4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:28`
+- [PWD item 917 · 50 mm x 45o Elbow](../records/32/32cc29f142e8baffc1c3c4568edf116bd994364ea02706e4eb71c595caa5912a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:29`
+- [PWD item 918 · 50 x 25 mm reducer](../records/fc/fc0d19645b1b2516f26463616e4e3e0c5a1691c9f8e916cd8ebf4e9728216c3d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:30`
+- [PWD item 919 · 20 mm plug/socket](../records/32/3288afa7d246b5149b7f6f813134eb33d5d4ac54e8cf84471b85dcf8cd3a84b4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:31`
+- [PWD item 92 · Hire charge of machine for cutting terrazzo tiles](../records/63/63c19628638fa1245f2b304a2fd2873abdf642b346e22176dfcada348f613c05.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:37`
+- [PWD item 920 · 50 x 20 mm saddle](../records/c9/c988c025e269d81bdf4575b3bcaf5d3d91fb987e5732a7539d7c0d7a870fc060.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:32`
+- [PWD item 921 · 50 mm dia end cap](../records/d2/d206df8319eb4c46194ce7677f08fa2603409d5b61ab985db1a19de98bf2460a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:33`
+- [PWD item 922 · 25 mm dia end cap](../records/a7/a7071823ebb126a8631daf0b18e20a69483a32d3cdb89f09bc2b79ff455ce0e2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:34`
+- [PWD item 923 · 50 x 50 mm equal tee](../records/14/14014cf38698cfed2fb08805072c175b3f0880d8e979c772bcf1a5e7e12d513a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:35`
+- [PWD item 924 · 25 x 25 x 25 mm service tee](../records/59/5966dc829883d4becbe563ac7b73d9c9aa05d9313fe5fed20572da3e2ea8dc23.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:36`
+- [PWD item 925 · 50 x 25 mm service tee](../records/97/972f58cbd4da068c003e67b869a9eb672560a8f3867db68f27d820a44d633866.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:37`
+- [PWD item 926 · 50 mm insulating kits](../records/9d/9d9a0aacc0f0d7755ddd34a0e493239e7b6d732176c081b3b59ce2ea4a1d42a2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:38`

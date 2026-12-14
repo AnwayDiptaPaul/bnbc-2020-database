@@ -1,0 +1,1 @@
+- [For cast-in headed studs, headed bolts, or hooked bolts that are continuously](../../../records/c2/c2cb3d88953c640d8df8c719de94f11f2868fb3d3f6175a023b92f63198114bf.json) · PDF 1288

@@ -1,0 +1,1 @@
+- [Design of walls for shear shall be in accordance with the provisions of Sec 6.4.](../../../records/12/128d628281174e9a77c8fda48bf9e732fc8bc0710d984b0226042180894c97dc.json) · PDF 1254

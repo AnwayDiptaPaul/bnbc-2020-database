@@ -1,0 +1,313 @@
+{
+  "bbox": [
+    266.7604,
+    394.9106,
+    450.14054,
+    405.4706
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 30,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.6.23:at:pdf-0447-line-0030",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.6.23",
+  "official_reference_id": "bnbc:2020:p06:equation:6.6.23",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 447,
+  "raw_line_sha256": "8922e1a1588ad185fa020cf7d963d62aea985e5676daa42428bf9944c0d6fbae",
+  "raw_page": "raw/part-06/page-0447.json",
+  "raw_page_sha256": "21d15b5651b304750222485ffc5bd5f5c53bed55ca6e92847f85c235911f5a01",
+  "raw_text": "¹Ð (6.6.23)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99959,
+        291.78123,
+        484.60807,
+        305.6306
+      ],
+      "line": 22,
+      "text": "6.3.10.6.2 The term  shall be taken as the ratio of maximum factored axial"
+    },
+    {
+      "bbox": [
+        232.9204,
+        299.7359,
+        243.98356,
+        307.7159
+      ],
+      "line": 23,
+      "text": "dns"
+    },
+    {
+      "bbox": [
+        125.99919,
+        310.6706,
+        484.4313,
+        321.2306
+      ],
+      "line": 24,
+      "text": "sustained load to maximum factored axial load associated with the same load"
+    },
+    {
+      "bbox": [
+        125.99919,
+        322.7906,
+        344.47792,
+        333.3506
+      ],
+      "line": 25,
+      "text": "combination, but shall not be taken greater than 1.0."
+    },
+    {
+      "bbox": [
+        125.99919,
+        340.51988,
+        462.32386,
+        351.4706
+      ],
+      "line": 26,
+      "text": "6.3.10.6.3 The effective length factor, k shall be permitted to be taken as 1.0."
+    },
+    {
+      "bbox": [
+        125.9982,
+        359.83988,
+        472.31487,
+        371.3226
+      ],
+      "line": 27,
+      "text": "6.3.10.6.4 For members with no transverse load between supports, C shall be"
+    },
+    {
+      "bbox": [
+        429.8398,
+        366.43879,
+        434.61516,
+        373.06479
+      ],
+      "line": 28,
+      "text": "m"
+    },
+    {
+      "bbox": [
+        125.99775,
+        375.8306,
+        160.21277,
+        386.3906
+      ],
+      "line": 29,
+      "text": "taken as"
+    },
+    {
+      "bbox": [
+        266.7604,
+        394.9106,
+        450.14054,
+        405.4706
+      ],
+      "line": 30,
+      "text": "¹Ð (6.6.23)"
+    },
+    {
+      "bbox": [
+        197.99869,
+        403.07348,
+        265.04895,
+        413.63348
+      ],
+      "line": 31,
+      "text": "(cid:1)f =0.6+0.4"
+    },
+    {
+      "bbox": [
+        266.7599,
+        408.38948,
+        276.56276,
+        415.9682
+      ],
+      "line": 32,
+      "text": "¹ë"
+    },
+    {
+      "bbox": [
+        125.99805,
+        413.8705,
+        486.02571,
+        424.4306
+      ],
+      "line": 33,
+      "text": "Where, is positive if the column is bent in single curvature, and negative if"
+    },
+    {
+      "bbox": [
+        125.99922,
+        421.67348,
+        485.98016,
+        437.3905
+      ],
+      "line": 34,
+      "text": "the mem p be(cid:28)r ⁄ p is qbent in double curvature. For members with transverse loads between"
+    },
+    {
+      "bbox": [
+        125.99922,
+        439.9105,
+        270.2083,
+        450.4705
+      ],
+      "line": 35,
+      "text": "supports, shall be taken as 1.0."
+    },
+    {
+      "bbox": [
+        166.79955,
+        448.07338,
+        179.61476,
+        458.63338
+      ],
+      "line": 36,
+      "text": "(cid:1)f"
+    },
+    {
+      "bbox": [
+        125.99922,
+        459.06423,
+        480.55392,
+        470.75324
+      ],
+      "line": 37,
+      "text": "6.3.10.6.5 Factored moment, M , about each axis separately, in Equation 6.6.18"
+    },
+    {
+      "bbox": [
+        275.5199,
+        465.88797,
+        278.92276,
+        472.70597
+      ],
+      "line": 38,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        125.99892,
+        474.4705,
+        238.88883,
+        485.0305
+      ],
+      "line": 39,
+      "text": "shall not be taken less than"
+    },
+    {
+      "bbox": [
+        299.0404,
+        493.4305,
+        450.14084,
+        503.9905
+      ],
+      "line": 40,
+      "text": "ℎ (6.6.24)"
+    },
+    {
+      "bbox": [
+        197.99974,
+        501.23338,
+        308.69442,
+        512.15338
+      ],
+      "line": 41,
+      "text": "pq,fgh =Žk(15+0.03 )"
+    },
+    {
+      "bbox": [
+        125.9987,
+        512.3905,
+        486.1148,
+        522.9505
+      ],
+      "line": 42,
+      "text": "Where, is in mm and in N. For members in which exceeds , the value"
+    },
+    {
+      "bbox": [
+        125.99736,
+        520.55338,
+        486.10394,
+        536.0305
+      ],
+      "line": 43,
+      "text": "of in ℎ Equation 6.6.2 Ž 3k shall either be taken equal to p 1q.0,f, gohr shall be p baqsed on the"
+    },
+    {
+      "bbox": [
+        125.99873,
+        533.63338,
+        314.75478,
+        548.9905
+      ],
+      "line": 44,
+      "text": "rati (cid:1) of of the computed end moments, ."
+    },
+    {
+      "bbox": [
+        280.32033,
+        546.23338,
+        311.80863,
+        557.15338
+      ],
+      "line": 45,
+      "text": "p(cid:28)⁄pq"
+    },
+    {
+      "bbox": [
+        125.9981,
+        557.3905,
+        361.65271,
+        567.9505
+      ],
+      "line": 46,
+      "text": "6.3.10.7 Procedure for moment magnification - Sway"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0447-l0030-9f32a8c0cab9.png",
+    "pdf_page": 447,
+    "pixel_bbox": [
+      367,
+      1112,
+      1506,
+      1265
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "766cd4d8b1c5eba98ab856210b65153a286f8defe1253dec77cec7a9593ea390",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    370.9106,
+    501.84,
+    421.4706
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.3.10.6.4"
+  ],
+  "transcription_status": "not_transcribed"
+}

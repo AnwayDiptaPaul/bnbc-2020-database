@@ -1,0 +1,36 @@
+- [7.9.7 · Floor and Roof Systems](../records/89/8928ea84f447a359a8516b690142cdebe2751caedf02832accf8f362b65bbf23.json) · PDF 579
+- [7.9.8 · Lateral Force Resistance](../records/f5/f5ba16143292d13556fc6fde4e6093396e7f8750ed522a87d6d418cfd3dba2fa.json) · PDF 579
+- [7.9.8.1 · Strapping, approved framing anchors and mechanical fasteners, bond](../records/15/1546f3fdd195662bee7c62045738c3f5c53d6634a19f2cb623f131b75c6985dd.json) · PDF 579
+- [7.9.8.2 · Floor and roof diaphragms shall be properly connected to masonry](../records/cc/cc51712fe82f1def2bd7aa6ffb871e8d51e14d5023990fd9c2de70b6623c36be.json) · PDF 579
+- [7.9.8.3 · Masonry walls shall be provided around all sides of floor and roof](../records/74/74ecbdd55db50994b30610a7bcb15444ff4480b9e84555138e41f373a489e0ef.json) · PDF 579
+- [7.9.8.4 · When required interior cross wall shall be at least 1.8 m long and](../records/7d/7d3e1c781c62255da1f5d81e736824e616265d6f20a27ecb252be0cd7ef2cb8e.json) · PDF 579
+- [7.10 · Construction](../records/2b/2b46c8dfc366c674ab0d1f50046b52c3c99579e12f96cc1ca7d6958afcf80d36.json) · PDF 581
+- [7.10.1 · General](../records/e9/e9145cc0c9442c958c357f7f6d4e7267a5a97639ea924442c1f92a4c394ec744.json) · PDF 581
+- [7.10.2 · Storage and Preparation of Construction Materials](../records/68/685ee04839829765134dd12e2add881c772918d1eef66582920436def31078b9.json) · PDF 581
+- [7.10.3 · Placing Masonry Units](../records/30/302d88a41410e2fe05206e5eae04554368fea87bc1675d579b2bb24b86c42941.json) · PDF 582
+- [7.10.4 · Verticality and Alignment](../records/44/44019261e2ee698f52672618118e1ef7ac4e46066d965d7eecb1ecc84e6b27e5.json) · PDF 582
+- [7.10.5 · Reinforcement Placing](../records/a0/a07e4b5f298f4e8d761301c2ce64952698ca9ca95e1637caab6b435f6de29bb0.json) · PDF 583
+- [7.10.6 · Grouted Masonry](../records/cb/cb51ab561d5987e700350463ad9965312b981f0cdf965d7e076b9cd10eea54eb.json) · PDF 583
+- [7.10.7 · Chases, Recesses and Holes](../records/d9/d932068367d5339da5e662ac1e39fb25876642a0c7785164ac64988833269199.json) · PDF 584
+- [7.11 · Confined Masonry](../records/f9/f98844691a7219d2ec2fcbd003d0aa558544c50b483aca37223e278cf1781414.json) · PDF 584
+- [7.11.1 · General](../records/46/4627494e9bb10c06b2ae6ebeb78995c29a0a383eb7e3ce86c0daecd2b3b8ff26.json) · PDF 584
+- [7.11.2 · Difference of Confined Masonry from RC Frame Construction](../records/3a/3a6c79fd1803e8bb3f96be54dc0c813de6b4562aba74a3268e9d79e6b2b5db53.json) · PDF 586
+- [7.11.3 · Mechanism of Resisting Earthquake Effects](../records/d0/d0be06919b8c7b376e3430050e67fa8c94ea26320ecf6a33e30c5266ac6d0c21.json) · PDF 587
+- [7.11.4 · Key Factors Influencing Seismic Resistance](../records/aa/aabd1fab103fa45d9f232becea6f55f99492a3f5f899ef1eb3366ea383cbf9d5.json) · PDF 589
+- [7.11.4.1 · Wall density](../records/dc/dcef3f2b942227fc7b24217ff2f0d6db5f555385a3974c771f86a37aaaf7e484.json) · PDF 589
+- [7.11.4.2 · Masonry units and mortar](../records/8a/8a6dfa9087af9d2b457a0d9a5b14f9c6e7af3004c86c2378c194a36dfcce1156.json) · PDF 589
+- [7.11.4.3 · Tie-columns](../records/18/18c9b5a24efc6bab2f28b73656dbfc6e3d67f2122f22a91116fe66e131200ba0.json) · PDF 589
+- [7.11.4.4 · Horizontal wall reinforcement](../records/b2/b2346738373d6633523b1feb1726d2009979cd99abf5e863e594d98a6182f72e.json) · PDF 589
+- [7.11.4.5 · Openings](../records/8d/8db9aab3ddce5dad43dec396edeb1c8e7f057b2fb571ce47ad4eba6aa8ee8db0.json) · PDF 589
+- [7.11.5 · Verification of Members](../records/a5/a5eb8cf4d67e958395508b4be2b23b370692550de06a6a2c56927ff5e011ad99.json) · PDF 590
+- [7.11.5.1 · In the verification of confined masonry members subjected to](../records/43/43eb0fbbbfc4394f53b529f27b33dc68af29fbb0cec408f387f8024bcfee4740.json) · PDF 590
+- [7.11.5.2 · In the verification of confined masonry members subjected to shear](../records/1d/1db109202f2b030e63463a4a1a642cd495f176e484a8d089e2ebcef00a2a857c.json) · PDF 590
+- [7.11.5.3 · In the verification of confined masonry members subjected to lateral](../records/a6/a67cfdee1b367f9ab3c48590f7eed1560f6d8fb582e70895e366df07f7476424.json) · PDF 590
+- [7.11.6 · Confined Masonry Members](../records/aa/aa9b915733d52a98af434f8bebb46d9e1696a0971ed04ac07296d8b131809013.json) · PDF 591
+- [7.11.6.1 · Confined masonry members shall not exhibit flexural cracking nor](../records/e5/e52c8919866bf6390b7efa4e4a6d51a6d7786e36f6719cff4af50cfd819fadc0.json) · PDF 591
+- [7.11.6.2 · The verification of confined masonry members at the serviceability](../records/9c/9c30f582e58390f7045767a41eab0d971ef4ff09a619dca11af10b026558e16a.json) · PDF 591
+- [7.11.7 · Architectural Guideline](../records/a5/a5ba9f6c3c899b418c23d1e650a91e7836011a44650e5fd369d558b7ecdbb31e.json) · PDF 591
+- [7.11.7.1 · Building Layout](../records/d8/d810d4aeb9312e4d95563c920abf542c35b4cab1177dd9c7345f0339946d1b91.json) · PDF 591
+- [7.11.7.2 · Walls](../records/93/937f3d64cf210679a33f08b969e42fe56aef8c7dbadc47fd561b5a0944313509.json) · PDF 591
+- [7.11.7.3 · Building Height](../records/33/336edf813271c4c3037ab408afcc7f6b3ce6d25f4f061c1c52ab1d44d297342e.json) · PDF 591
+- [7.11.8 · Confined Masonry Details](../records/10/10880d193605156155be7bd1eb46f9efc0888b9a8c44e2101f99eb0383512232.json) · PDF 591

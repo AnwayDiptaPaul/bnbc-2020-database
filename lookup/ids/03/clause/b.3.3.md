@@ -1,0 +1,1 @@
+- [Basic Requirements for Community Facilities and Facilities for Locality](../../../records/5f/5fe6f0782a64a624c1d3c45514c90d95cc1888925eb371f4f128eef5394e4a1b.json) · PDF 172

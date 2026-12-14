@@ -1,0 +1,36 @@
+- [J.13.1 · For design of composite concrete flexural members, allowable horizontal shear](../records/33/334a3ee788ebe07148d9cd72160b2786075dad466410748a8c94dee89542b9b3.json) · PDF 1257
+- [J.13.2 · When an entire composite member is assumed to resist vertical shear, design](../records/e0/e07e922061aededee615f696808052ae7d7b18b9ec043f082434c9a181b1cd93.json) · PDF 1258
+- [J.13.3 · Design for flexure shall be in accordance with Sec J.2.6.](../records/c6/c65f0b3045c676d6208b61c424e49117e8e25b07cecb778c2324c1260e5cae89.json) · PDF 1258
+- [J.13.4 · Shear-friction provision of Sec 6.4.5 shall be applied with limiting maximum](../records/4c/4cab4c81d6fdf52f1a726a51c32d2f1a3d9941422a754c536e68b44249aeebfb.json) · PDF 1258
+- [K.1 · Definitions](../records/d6/d68aaa5981d645ed8e749a1c20599585afbc9521cd284ca9cf71f9448dac2fbb.json) · PDF 1259
+- [K.2 · Scope](../records/4a/4a64070eaa3b8360680368fb5edbdb3838fbc780790513039bf5c9439aec57a3.json) · PDF 1263
+- [K.2.1 · In this Appendix design requirements are provided for anchors in concrete](../records/bf/bf2d0315a41ea8577cb654f72a3cf2f5684782b69b77eaebe194ae3f0e1e6908.json) · PDF 1263
+- [K.2.2 · This Appendix is applicable to both cast-in anchors and post-installed anchors.](../records/90/909a68626cb37f8ddfef7b450150271fb9df0bb44b951f0c3f5fa51142186fff.json) · PDF 1263
+- [K.2.3 · Headed bolts and headed studs having a geometry that has been demonstrated to](../records/24/2489af77f5a7051cd522db9d1ee84481e2fed36db2ffceef57bef4f3808fb031.json) · PDF 1263
+- [K.2.4 · This Appendix does not cover the load applications that are predominantly high](../records/df/dffdacf923e6ac903e40209c8d8a73336fde61231b0bbe90b29223afb57f3e1d.json) · PDF 1264
+- [K.3 · General Requirements](../records/aa/aa92419cb8a3aa18a644df929353f82a3f2da8a8e7fb30e69a6dd3349696b885.json) · PDF 1264
+- [K.3.1 · Anchors and anchor groups shall be designed for critical effects of factored](../records/8d/8d0dca6544f7338d0043bc914c9fc2c6a44edb223977186e919f78700a01fd9a.json) · PDF 1264
+- [K.3.2 · The design strength of anchors shall equal or exceed the largest required](../records/10/10321b7bd6c6b9a956c4cd02152ec826096a25dcaf5ea94114dc2981a27b70ee.json) · PDF 1264
+- [K.3.3 · When anchor design includes earthquake forces for structures assigned to](../records/83/8358835a79af1dd8124d6486fd0fe85a09fd7dd821ca7cd4d70fd46fd768d08d.json) · PDF 1264
+- [K.3.3.1 · The provisions of Appendix K are not applicable to the design of anchors in](../records/2c/2cf53dad07312fd7c717c1a9aa431839d07c9ae4ad3b5280d181300df0cad837.json) · PDF 1265
+- [K.3.3.2 · Post-installed structural anchors shall be qualified for use in cracked concrete](../records/3d/3d48b2daf7504828bc15fac9c5db54643870d5c0650d7020c0e5bc775808e943.json) · PDF 1265
+- [K.3.3.3 · The design strength of anchors associated with concrete failure modes shall be](../records/0f/0fd96e5672a9e3b968b18563faacb1bd3aa183f0697b76905d6241a06dbc4895.json) · PDF 1265
+- [K.3.3.4 · Anchors shall be designed to be governed by the steel strength of a ductile stee](../records/76/7639278270f022f8ead05a85f786c44cb868f2b4d9a633f4da62d23173fc6fb2.json) · PDF 1266
+- [K.3.3.5 · Instead of K.3.3.4, the attachment that the anchor is connecting to the structur](../records/54/548ce8366d133331f422ecba12abeec36da319f44729953136511d5928f04356.json) · PDF 1266
+- [K.3.3.6 · Alternative to K.3.3.4 and K.3.3.5, it shall be allowed to take the design stren](../records/11/114c08ad259fe3a56f5d73dc964fa1eac92e004c5cf8ffcf450b201579c868dc.json) · PDF 1266
+- [K.3.4 · In this Appendix, modification factor for lightweight concrete shall be in](../records/87/87ab0df2ad8753a1630ddcbe1060ee5d34bb8cfbf60b27b67b46eaf15a9c7ea0.json) · PDF 1266
+- [K.3.5 · The values of ′used for calculation purposes in this Appendix shall not be](../records/03/03cfe600942c2e22667b4ce695c45942920dea7ea4d7914e9eb248b6f6d046d6.json) · PDF 1266
+- [K.4 · General Requirements for Strength of Anchors](../records/b3/b3b73fddba92c28de749f2fd46a54ba747239fd5f1bf55a365f18b56f4d62be8.json) · PDF 1267
+- [K.4.1 · Strength design of anchors shall be based either on computation using design](../records/92/92257bb7057071eae16249cb201dba6512f02a61c74770e0164749be3a7105f0.json) · PDF 1267
+- [K.4.1.1 · Except as required in Sec K.3.3, the design of anchors shall satisfy,](../records/50/507310cf8bbc648affcc8bf48638abf5423171b67e8df912a20092022dda4911.json) · PDF 1267
+- [K.4.1.2 · In Equations 6.K.1 and 6.K.2, and are the lowest design strengths](../records/91/915c510186e9c1738c83f0364b95508f7755e7699d33977d875a024938abe271.json) · PDF 1268
+- [K.4.1.3 · Interaction effects shall be considered in accordance with Sec K.4.3, when both](../records/6c/6ca5844257b258fd53ab34165924b886160bb22f57c9af801741632e8a1da7e9.json) · PDF 1268
+- [K.4.2 · For any anchor or group of anchors, the nominal strength shall be based on](../records/24/241d239116cadcc91ed1b011058516311368427b0dc7c520360a72f94e8d3eb2.json) · PDF 1268
+- [K.4.2.1 · The effect of reinforcement provided to restrain the concrete breakout shall be](../records/87/87b4fc16ceccfb31203ea2ed7048bfd2f3164c919a7178c04a9ec1e4d43dca93.json) · PDF 1269
+- [K.4.2.2 · When anchor diameters are not greater than 50 mm, and tensile embedments are](../records/54/54909ec5fc1acb5f186ce806621da61812d1c2bac3a6dae5de5b430279b9427c.json) · PDF 1269
+- [K.4.3 · Resistance to combined tensile and shear loads shall be considered in design](../records/7e/7e9eeb1d4332b1d3180179413aaa76272c6385f11b6d73d3ed73546615eb20bb.json) · PDF 1270
+- [K.4.4 · For anchors in concrete, strength reduction factor shall be as follows when the](../records/77/7764ff7180099d7599f9f71137a8043a97bba7fdaf3efd489d5d3b407c32d906.json) · PDF 1270
+- [K.5 · Design Requirements for Tensile Loading](../records/ca/ca5f2bf8d66bf8284bcce67978a8ff73480a6187b55dfee9e8b6b874cab6c73d.json) · PDF 1272
+- [K.5.1 · Steel strength of anchor in tension](../records/d5/d57f80e05de2bd83cf17528a13b456c5f7439099930a9977f536595e4ecd75a9.json) · PDF 1272
+- [K.5.1.1 · The nominal strength of an anchor in tension as governed by the steel, , shall](../records/04/04d0faeced1fe53b8450c75b909042f41c693e3b2c21f4dec3aa5d16fa2355f3.json) · PDF 1272
+- [K.5.1.2 · The nominal strength of a single anchor or group of anchors in tension, ,](../records/de/de7b0094431cd818f54ffa01d26f2c252cd4a8fdf8f250bdf0b82c6441abb20d.json) · PDF 1272

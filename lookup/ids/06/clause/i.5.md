@@ -1,0 +1,1 @@
+- [Strength of Nodal Zones](../../../records/bc/bcb36a9810f0cf209661fab122929cd89fc26aa7d7e84a4dcb4599e7019ad70a.json) · PDF 1227

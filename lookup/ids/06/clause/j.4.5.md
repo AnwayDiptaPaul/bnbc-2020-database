@@ -1,0 +1,1 @@
+- [If shear reinforcement consisting of bars or wires is used in accordance with](../../../records/8f/8f475820e139a9d67cf7b9405f1c77402e072df29f46a88b58f73e902110ebba.json) · PDF 1249

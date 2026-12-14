@@ -1,0 +1,36 @@
+- [2.8.1.8 · Automatic shutoff](../records/df/dff6f62205ce05ea1d3e5fc7bc6ab15509e4046560d27b50c51154b2871821b3.json) · PDF 153
+- [2.8.2 · Air Terminals](../records/31/319463d355ba7a9eb7d6e150fbd8c604bf38f08d89b3f092dc623cfe6e1e397c.json) · PDF 153
+- [2.8.2.1 · Registers, grilles and diffusers](../records/25/25f8c1d820966ea55141f2f2b57541f7c04a9658e241bc19d34fdc299f062e66.json) · PDF 153
+- [2.8.2.2 · Ventilating ceilings](../records/49/497dfd14c57fa1979abc6f9daef25bf1432b841d6888b324921020a0703ff902.json) · PDF 153
+- [2.8.2.3 · Visual duct openings](../records/06/068683f3c9a89e539ab2a928b7091994b698d29866d4131ba44b0c581e0b24bb.json) · PDF 154
+- [2.8.2.4 · Capped opening](../records/2c/2c6373fb4adbd4762f2b112934e42b88d6b561ca148f9622a87dd6ca3557fe89.json) · PDF 154
+- [2.8.2.5 · Return air intake and outside air intake](../records/46/461f1dc14a5403a32bae0597ffe9fbccd53a918cb441565ab0cda480a21ee4ce.json) · PDF 154
+- [2.8.2.6 · Exhaust openings](../records/2d/2de0d4b583dd1dbc13eff856dbe4aaead46c9aa396ecc3715db1f2f2152636b8.json) · PDF 154
+- [2.8.2.7 · Opening protection](../records/48/484d978dc2d6938541f6d1685ead1cb0ed88c3e74c05a7f079cc6189090273c5.json) · PDF 154
+- [2.8.3 · Exhaust Air Systems](../records/f9/f9375c6861e5b76125455657134581a896be7497ff936c9bddcdd298049d54a9.json) · PDF 154
+- [2.8.3.1 · General](../records/61/6115741232e3a8a3c7f76c9656cb898101b385b931584f3060762f5e92d91b44.json) · PDF 154
+- [2.9 · Air-Conditioning Equipment](../records/5b/5b4635bcba3d74f277c07d01e14609320b15bf6de8449efb163f1628f43711ae.json) · PDF 155
+- [2.9.1 · General](../records/b4/b45a7ff4650bb1583d37189e77d9eea66ff082ad24b9dd953ffc86951b7446e5.json) · PDF 155
+- [2.9.1.1 · Scope](../records/56/560ab49d6a66af17f931740505b436f3f8f76e38031e0c68b7f7581ae1c0fb54.json) · PDF 155
+- [2.9.1.2 · Approval](../records/29/29560053e70f71f854f57de5f5d23e08851316d871aa69ff41a999fe104ff8e3.json) · PDF 155
+- [2.9.1.3 · Labeling](../records/03/03244e89ea0d735c6009ec2435f72a883ff3905ecea7752a36728fd2d636ccec.json) · PDF 155
+- [2.9.1.4 · Testing](../records/66/66d6b769607a49703f90ccd6202f7ff78976164b7f5f8cba8b2d4cd9896a7f3a.json) · PDF 155
+- [2.9.1.5 · Equipment installation](../records/30/3076603ec2ccce7cd06645328e1eac848d52330dba105fabb72778b8f95f9158.json) · PDF 155
+- [2.9.1.6 · Access](../records/bd/bdf8c64622132049528c704b5a525a3efaca84de683b4d6daff4038f29908fba.json) · PDF 156
+- [2.9.1.7 · Location](../records/c6/c65043a094992dff3490be5d55ecad08c1d492ec139ac679c1cb485c084b3891.json) · PDF 156
+- [2.9.1.8 · Electrical installations](../records/16/166781b0e1233cdc30833b61c3ef8ac19bc65a38d73d2d78a1fb28d2db16600a.json) · PDF 157
+- [2.9.1.9 · Condensate wastes](../records/4e/4e3feab53afba34b5c266bdb8c992275e33b7747d2a03b2a3bf574d66626d5f7.json) · PDF 157
+- [2.9.1.10 · Personnel Protection](../records/85/855caf72e68b442bcb6fb5bfd9057a29ef8a77014346391309fd6c946110ef26.json) · PDF 157
+- [2.9.2 · Cooling by Refrigeration](../records/c2/c2bb96191e2b55c80bc5f74a43bf20253816e5c6f8f7ff6cc40b7d8b8eba6279.json) · PDF 158
+- [2.9.2.1 · General](../records/2a/2ae89385e6b5a227b696c844bb2672342307cf5d9753452a9921b7e38f8aaa87.json) · PDF 158
+- [2.9.2.2 · Installation](../records/d5/d5676efb8b6001e0be2dd13291a4547bb7eedcb6977520d2638f77cdbd61c390.json) · PDF 158
+- [2.9.2.3 · Access](../records/a0/a0f15e8648bcda605ffb5083c006a1d3808a9532a2460aa058c002046007bcb8.json) · PDF 158
+- [2.9.2.4 · Working space](../records/2c/2cc273cc0003657f7a6b412581d170419d7a43d051adda720541c5f757a36685.json) · PDF 159
+- [2.9.2.5 · Lighting in concealed spaces](../records/2b/2be8b05c0403143fe6c69af3a3768a6d70faace4e3a83ceb1a28e2be60a41624.json) · PDF 160
+- [2.9.2.6 · Condensate control](../records/bb/bbb75059c0882d1d135ce303c34fdc31b1a6477e0d2ea908a9ee635c8659ddff.json) · PDF 160
+- [2.9.2.7 · Return air and outside air](../records/c6/c6306fcb067e9740e08a6e39b6cee522fbcec2dd0f018550b86d1dc8d7b03e7d.json) · PDF 160
+- [2.9.2.8 · Air velocity](../records/06/066cb6e6fa618121ecf1859d3706488f41d03d3095c53dff3f5e5eaad11e042e.json) · PDF 161
+- [2.9.2.9 · Screen](../records/55/55ce9fa295bdef441390f8b3987eb6305b7b7d72990e9ab13fc1777c3f04f8f8.json) · PDF 161
+- [2.9.2.10 · Duct system](../records/1f/1f82fd1dfe91207564b52d96364edeb92af9146b87f93037082c41c0c520f963.json) · PDF 161
+- [2.9.3 · Evaporative Cooling](../records/20/20d8cfbdf96f0aa5d97f7c04d63bf0519a071e5013f9397a3970e9b9c42e159c.json) · PDF 161
+- [2.9.3.1 · General](../records/9f/9fdfbe9ef84bb00d762696aaca55da920c5bd7fe86f727ba916fa926a7ba8901.json) · PDF 161

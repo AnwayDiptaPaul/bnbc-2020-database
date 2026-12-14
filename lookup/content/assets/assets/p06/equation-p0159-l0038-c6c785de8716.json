@@ -1,0 +1,298 @@
+{
+  "bbox": [
+    413.75887,
+    549.52042,
+    450.05656,
+    560.08042
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "scoped_source_repair_pending_independent_review",
+  "kind": "equation",
+  "latex": null,
+  "line": 38,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.37:at:pdf-0159-line-0038",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.37",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.37",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 159,
+  "raw_line_sha256": "b7b07ce3138260fb18b462cf3f38bc6981815443f2124e269ca57e0994608e45",
+  "raw_page": "raw/part-06/page-0159.json",
+  "raw_page_sha256": "550df74c7f9003177cabbda1da8d5fc4a0dd4998ab8a09c6be37eed8068d6520",
+  "raw_text": "(6.2.37)",
+  "repair_evidence": {
+    "first_reader": "Codex",
+    "independent_review": null,
+    "manifest_entry_sha256": "8f6622fc39ecfcf1350ed9121847bdb75e611dc158cc408449741c2ad6a56808",
+    "method": "source_visual_transcription_or_crop_selection",
+    "source_visual_evidence": {
+      "path": "reports/asset-repair-review/part06-page0159.png",
+      "sha256": "1b9e52c5eea316f38d71f33f60e5837cfec1797e5b3f961f286296541c630ec1"
+    }
+  },
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99821,
+        453.52052,
+        486.12228,
+        464.08052
+      ],
+      "line": 25,
+      "text": "shear which is derived from the design response spectrum presented in"
+    },
+    {
+      "bbox": [
+        125.99821,
+        466.48052,
+        485.98855,
+        477.04052
+      ],
+      "line": 26,
+      "text": "Sec 2.5.4.3. This Section presents different computations relevant to the"
+    },
+    {
+      "bbox": [
+        125.99821,
+        479.44052,
+        289.68289,
+        490.00052
+      ],
+      "line": 27,
+      "text": "equiva lent static analysis procedure."
+    },
+    {
+      "bbox": [
+        125.99821,
+        498.52052,
+        242.68419,
+        509.08052
+      ],
+      "line": 28,
+      "text": "2.5.7.1 Design base shear"
+    },
+    {
+      "bbox": [
+        125.99821,
+        517.48052,
+        486.09369,
+        528.04052
+      ],
+      "line": 29,
+      "text": "The seismic design base shear force in a given direction shall be determined"
+    },
+    {
+      "bbox": [
+        125.99821,
+        530.44052,
+        203.99813,
+        541.00052
+      ],
+      "line": 30,
+      "text": "from the followin"
+    },
+    {
+      "bbox": [
+        198.95911,
+        533.45198,
+        205.96652,
+        545.66198
+      ],
+      "line": 31,
+      "text": "V"
+    },
+    {
+      "bbox": [
+        203.99813,
+        530.44052,
+        220.90171,
+        545.62525
+      ],
+      "line": 32,
+      "text": "g re"
+    },
+    {
+      "bbox": [
+        217.9194,
+        533.45198,
+        223.78125,
+        545.66198
+      ],
+      "line": 33,
+      "text": "S"
+    },
+    {
+      "bbox": [
+        220.91828,
+        530.44052,
+        228.94185,
+        541.00052
+      ],
+      "line": 34,
+      "text": "la"
+    },
+    {
+      "bbox": [
+        228.23958,
+        533.45198,
+        239.15896,
+        545.66198
+      ],
+      "line": 35,
+      "text": "W"
+    },
+    {
+      "bbox": [
+        228.83835,
+        530.44052,
+        249.50106,
+        541.00052
+      ],
+      "line": 36,
+      "text": "tion:"
+    },
+    {
+      "bbox": [
+        223.80004,
+        538.18802,
+        229.04479,
+        548.17802
+      ],
+      "line": 37,
+      "text": "a"
+    },
+    {
+      "bbox": [
+        413.75887,
+        549.52042,
+        450.05656,
+        560.08042
+      ],
+      "line": 38,
+      "text": "(6.2.37)"
+    },
+    {
+      "bbox": [
+        125.99848,
+        568.48042,
+        158.27541,
+        579.04042
+      ],
+      "line": 39,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        161.99895,
+        587.44042,
+        485.96345,
+        598.00042
+      ],
+      "line": 40,
+      "text": "C '5 Lateral seismic force coefficient calculated using Eq. 6.2.34"
+    },
+    {
+      "bbox": [
+        188.99972,
+        600.52042,
+        486.06312,
+        611.08042
+      ],
+      "line": 41,
+      "text": "(Sec 2.5.4.3). It is the design spectral acceleration (in units of g)"
+    },
+    {
+      "bbox": [
+        188.99972,
+        613.48042,
+        486.16876,
+        624.04042
+      ],
+      "line": 42,
+      "text": "corresponding to the building period T (computed as per"
+    },
+    {
+      "bbox": [
+        188.99972,
+        626.44042,
+        242.64526,
+        637.00042
+      ],
+      "line": 43,
+      "text": "Sec 2.5.7.2)."
+    },
+    {
+      "bbox": [
+        156.33436,
+        646.24038,
+        444.92431,
+        656.80042
+      ],
+      "line": 44,
+      "text": "W 5 Total seismic weight of the building defined in Sec 2.5.7.3"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0159-l0038-c6c785de8716.png",
+    "pdf_page": 159,
+    "pixel_bbox": [
+      570,
+      1593,
+      1368,
+      1698
+    ],
+    "pixels": [
+      798,
+      105
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "cada2bae401e4fe998dcab4c4c0247b80937e8d38373954d6ab5c8a85acaa846",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    190,
+    531,
+    456,
+    566
+  ],
+  "source_segments": [],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.7.1"
+  ],
+  "transcription": {
+    "conditions_status": "not_fully_transcribed; static analysis applicability and alternative/minimum conditions require complete clause and reference review",
+    "label": "6.2.37",
+    "latex": "V = S_a W",
+    "scope": "formula and variable definitions read visually; no calculation eligibility",
+    "source_context_record_id": "bnbc:2020:p06:chapter:2:clause:2.5.7.1",
+    "variables": [
+      {
+        "source_definition": "seismic design base shear force in a given direction",
+        "symbol": "V",
+        "units": "force; unit not explicitly specified in selected formula"
+      },
+      {
+        "source_definition": "Lateral seismic force coefficient calculated using Eq. 6.2.34 (Sec 2.5.4.3); design spectral acceleration corresponding to the building period T (computed as per Sec 2.5.7.2).",
+        "symbol": "S_a",
+        "units": "in units of g, as stated in source"
+      },
+      {
+        "source_definition": "Total seismic weight of the building defined in Sec 2.5.7.3",
+        "symbol": "W",
+        "units": "force; unit not explicitly specified in selected formula"
+      }
+    ]
+  },
+  "transcription_status": "visual_transcription_pending_independent_review"
+}

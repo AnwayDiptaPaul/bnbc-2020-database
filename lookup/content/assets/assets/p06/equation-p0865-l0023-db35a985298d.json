@@ -1,0 +1,273 @@
+{
+  "bbox": [
+    439.32351,
+    380.0216,
+    486.07705,
+    389.9816
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 23,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.172b:at:pdf-0865-line-0023",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.172b",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.172b",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 865,
+  "raw_line_sha256": "120eb0d94554e6df69cfcb996b709ae818615b40044038464a2c0f02ee710de8",
+  "raw_page": "raw/part-06/page-0865.json",
+  "raw_page_sha256": "5c1b8b771155cc9468f721d5cf7c894763b94e2a495bc2216ccab56ccc3b58c7",
+  "raw_text": "(6.10.172b)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99885,
+        290.6216,
+        486.02569,
+        300.5816
+      ],
+      "line": 16,
+      "text": "clamping force, the available slip resistance per bolt, from Sec 10.10.3.8, shall be"
+    },
+    {
+      "bbox": [
+        125.99885,
+        307.9016,
+        283.09197,
+        317.8616
+      ],
+      "line": 17,
+      "text": "multiplied by the factor, k , as follows:"
+    },
+    {
+      "bbox": [
+        229.55971,
+        311.5934,
+        232.07564,
+        318.0734
+      ],
+      "line": 18,
+      "text": "s"
+    },
+    {
+      "bbox": [
+        439.92337,
+        341.1416,
+        486.07677,
+        351.1016
+      ],
+      "line": 19,
+      "text": "(6.10.172a)"
+    },
+    {
+      "bbox": [
+        252.84039,
+        345.2138,
+        261.25274,
+        353.2538
+      ],
+      "line": 20,
+      "text": "-a"
+    },
+    {
+      "bbox": [
+        197.99979,
+        352.7138,
+        316.33324,
+        363.7538
+      ],
+      "line": 21,
+      "text": "[(cid:15) = 1− ( )"
+    },
+    {
+      "bbox": [
+        242.03995,
+        357.2138,
+        311.73724,
+        369.39524
+      ],
+      "line": 22,
+      "text": "(cid:6)a-Ð\"Ð LRFD"
+    },
+    {
+      "bbox": [
+        439.32351,
+        380.0216,
+        486.07705,
+        389.9816
+      ],
+      "line": 23,
+      "text": "(6.10.172b)"
+    },
+    {
+      "bbox": [
+        247.31925,
+        384.0938,
+        266.56461,
+        392.1338
+      ],
+      "line": 24,
+      "text": "(cid:20).Ì-Ý"
+    },
+    {
+      "bbox": [
+        197.99914,
+        391.5938,
+        310.09312,
+        402.6338
+      ],
+      "line": 25,
+      "text": "[(cid:15) = 1− (A )"
+    },
+    {
+      "bbox": [
+        242.0393,
+        396.0938,
+        305.49433,
+        408.27524
+      ],
+      "line": 26,
+      "text": "(cid:6)a-Ð\"Ð SD"
+    },
+    {
+      "bbox": [
+        125.99433,
+        414.9416,
+        155.1203,
+        424.9016
+      ],
+      "line": 27,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        158.52031,
+        439.0616,
+        343.88073,
+        449.0216
+      ],
+      "line": 28,
+      "text": "= number of bolts carrying the applied tension"
+    },
+    {
+      "bbox": [
+        144.00005,
+        450.4706,
+        155.35987,
+        461.0306
+      ],
+      "line": 29,
+      "text": "3(cid:2)"
+    },
+    {
+      "bbox": [
+        164.16018,
+        463.5416,
+        367.07984,
+        473.5016
+      ],
+      "line": 30,
+      "text": "= tension force due to ASD load combinations, kN"
+    },
+    {
+      "bbox": [
+        144.00005,
+        474.9506,
+        153.51594,
+        485.5106
+      ],
+      "line": 31,
+      "text": "P(cid:26)"
+    },
+    {
+      "bbox": [
+        164.28025,
+        487.9016,
+        381.7164,
+        497.8616
+      ],
+      "line": 32,
+      "text": "= minimum fastener tension given in Table 6.10.9, kN"
+    },
+    {
+      "bbox": [
+        144.00005,
+        499.3106,
+        153.68007,
+        509.8706
+      ],
+      "line": 33,
+      "text": "P(cid:2)"
+    },
+    {
+      "bbox": [
+        161.76024,
+        512.3815,
+        370.32043,
+        522.3416
+      ],
+      "line": 34,
+      "text": "= tension force due to LRFD load combinations, kN"
+    },
+    {
+      "bbox": [
+        144.00005,
+        523.7906,
+        153.69703,
+        534.3506
+      ],
+      "line": 35,
+      "text": "P(cid:24)"
+    },
+    {
+      "bbox": [
+        125.99958,
+        541.89298,
+        291.65163,
+        552.2215
+      ],
+      "line": 36,
+      "text": "10.10.3.10 Bearing strength at bolt holes"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0865-l0023-db35a985298d.png",
+    "pdf_page": 865,
+    "pixel_bbox": [
+      367,
+      1068,
+      1506,
+      1218
+    ],
+    "pixels": [
+      1139,
+      150
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "0d078f98a3c8faa1e99eeb5fed6971c276f8b768d206180b08cd0a3cc48de647",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    356.0216,
+    501.84,
+    405.9816
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.10.3.9"
+  ],
+  "transcription_status": "not_transcribed"
+}

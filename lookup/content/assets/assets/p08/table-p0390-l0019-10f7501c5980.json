@@ -1,0 +1,449 @@
+{
+  "bbox": [
+    125.9999,
+    414.3415,
+    480.01224,
+    424.3015
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 19,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p08:table:8.6.13:at:pdf-0390-line-0019-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "8.6.13",
+  "official_reference_id": "bnbc:2020:p08:table:8.6.13",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 8,
+  "pdf_page": 390,
+  "raw_line_sha256": "ef488ba016e568b1b54084c52ccc39fc3d42e4ae87712266ee3d35193c10f2d4",
+  "raw_page": "raw/part-08/page-0390.json",
+  "raw_page_sha256": "d31971718801e57b383ba5ed97913ee29a4cd5e4ee0b155036a40910c6841d15",
+  "raw_text": "Table 8.6.13: Fixture Unit Values for Fixtures Based on Fixture Drain or Trap Size",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p08/table-p0390-l0019-10f7501c5980.png",
+    "pdf_page": 390,
+    "pixel_bbox": [
+      361,
+      1189,
+      1506,
+      1673
+    ],
+    "pixels": [
+      1145,
+      484
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "b62ee14292848fd46b2f65306299011834409bec3566b40418f35791fde18b00",
+    "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p08",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "source_region_bbox": [
+    120.4,
+    396.3415,
+    501.84,
+    557.3815
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p08:chapter:6:clause:6.10.1"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.9999,
+        414.3415,
+        150.33777,
+        424.3015
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.88413,
+        414.3415,
+        181.39513,
+        424.3015
+      ],
+      "text": "8.6.13:"
+    },
+    {
+      "bbox": [
+        183.84497,
+        414.3415,
+        215.38301,
+        424.3015
+      ],
+      "text": "Fixture"
+    },
+    {
+      "bbox": [
+        217.92936,
+        414.3415,
+        236.72372,
+        424.3015
+      ],
+      "text": "Unit"
+    },
+    {
+      "bbox": [
+        239.29343,
+        414.3415,
+        268.24486,
+        424.3015
+      ],
+      "text": "Values"
+    },
+    {
+      "bbox": [
+        270.73791,
+        414.3415,
+        283.55204,
+        424.3015
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        286.09839,
+        414.3415,
+        321.52986,
+        424.3015
+      ],
+      "text": "Fixtures"
+    },
+    {
+      "bbox": [
+        324.02291,
+        414.3415,
+        349.5905,
+        424.3015
+      ],
+      "text": "Based"
+    },
+    {
+      "bbox": [
+        352.10351,
+        414.3415,
+        362.67085,
+        424.3015
+      ],
+      "text": "on"
+    },
+    {
+      "bbox": [
+        365.18387,
+        414.3415,
+        396.7221,
+        424.3015
+      ],
+      "text": "Fixture"
+    },
+    {
+      "bbox": [
+        399.26846,
+        414.3415,
+        424.23973,
+        424.3015
+      ],
+      "text": "Drain"
+    },
+    {
+      "bbox": [
+        426.75264,
+        414.3415,
+        436.20668,
+        424.3015
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        438.75304,
+        414.3415,
+        460.36153,
+        424.3015
+      ],
+      "text": "Trap"
+    },
+    {
+      "bbox": [
+        462.87454,
+        414.3415,
+        480.01224,
+        424.3015
+      ],
+      "text": "Size"
+    },
+    {
+      "bbox": [
+        152.64019,
+        434.3815,
+        184.17842,
+        444.3415
+      ],
+      "text": "Fixture"
+    },
+    {
+      "bbox": [
+        186.72478,
+        434.3815,
+        211.69604,
+        444.3415
+      ],
+      "text": "Drain"
+    },
+    {
+      "bbox": [
+        214.20906,
+        434.3815,
+        224.7764,
+        444.3415
+      ],
+      "text": "on"
+    },
+    {
+      "bbox": [
+        227.28942,
+        434.3815,
+        248.89711,
+        444.3415
+      ],
+      "text": "Trap"
+    },
+    {
+      "bbox": [
+        251.41003,
+        434.3815,
+        268.66789,
+        444.3415
+      ],
+      "text": "Size"
+    },
+    {
+      "bbox": [
+        320.65559,
+        434.3815,
+        352.19363,
+        444.3415
+      ],
+      "text": "Fixture"
+    },
+    {
+      "bbox": [
+        354.73999,
+        434.3815,
+        373.53435,
+        444.3415
+      ],
+      "text": "Unit"
+    },
+    {
+      "bbox": [
+        376.10415,
+        434.3815,
+        401.04218,
+        444.3415
+      ],
+      "text": "Value"
+    },
+    {
+      "bbox": [
+        172.3199,
+        454.7815,
+        182.33054,
+        464.7415
+      ],
+      "text": "30"
+    },
+    {
+      "bbox": [
+        184.92021,
+        454.7815,
+        200.33463,
+        464.7415
+      ],
+      "text": "mm"
+    },
+    {
+      "bbox": [
+        202.80073,
+        454.7815,
+        217.1315,
+        464.7415
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        219.72117,
+        454.7815,
+        249.07942,
+        464.7415
+      ],
+      "text": "smaller"
+    },
+    {
+      "bbox": [
+        358.32482,
+        454.7815,
+        363.29536,
+        464.7415
+      ],
+      "text": "1"
+    },
+    {
+      "bbox": [
+        196.68053,
+        470.7415,
+        206.69119,
+        480.7015
+      ],
+      "text": "40"
+    },
+    {
+      "bbox": [
+        209.28085,
+        470.7415,
+        224.69522,
+        480.7015
+      ],
+      "text": "mm"
+    },
+    {
+      "bbox": [
+        358.32482,
+        470.7415,
+        363.29536,
+        480.7015
+      ],
+      "text": "2"
+    },
+    {
+      "bbox": [
+        196.68053,
+        486.7015,
+        206.69119,
+        496.6615
+      ],
+      "text": "50"
+    },
+    {
+      "bbox": [
+        209.28085,
+        486.7015,
+        224.69522,
+        496.6615
+      ],
+      "text": "mm"
+    },
+    {
+      "bbox": [
+        358.32482,
+        486.7015,
+        363.29536,
+        496.6615
+      ],
+      "text": "3"
+    },
+    {
+      "bbox": [
+        196.68053,
+        502.7815,
+        206.69119,
+        512.7415
+      ],
+      "text": "65"
+    },
+    {
+      "bbox": [
+        209.28085,
+        502.7815,
+        224.69522,
+        512.7415
+      ],
+      "text": "mm"
+    },
+    {
+      "bbox": [
+        358.32482,
+        502.7815,
+        363.29536,
+        512.7415
+      ],
+      "text": "4"
+    },
+    {
+      "bbox": [
+        196.68053,
+        518.7415,
+        206.69119,
+        528.7015
+      ],
+      "text": "75"
+    },
+    {
+      "bbox": [
+        209.28085,
+        518.7415,
+        224.69522,
+        528.7015
+      ],
+      "text": "mm"
+    },
+    {
+      "bbox": [
+        358.32482,
+        518.7415,
+        363.29536,
+        528.7015
+      ],
+      "text": "5"
+    },
+    {
+      "bbox": [
+        194.2801,
+        534.7015,
+        209.33089,
+        544.6615
+      ],
+      "text": "100"
+    },
+    {
+      "bbox": [
+        211.92055,
+        534.7015,
+        227.33492,
+        544.6615
+      ],
+      "text": "mm"
+    },
+    {
+      "bbox": [
+        358.32482,
+        534.7015,
+        363.29536,
+        544.6615
+      ],
+      "text": "6"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

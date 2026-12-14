@@ -1,0 +1,323 @@
+{
+  "bbox": [
+    222.4799,
+    282.10166,
+    450.07442,
+    298.36205
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 20,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.53:at:pdf-0176-line-0020",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.53",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.53",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 176,
+  "raw_line_sha256": "88b3c10ce68ec06d29760e3070f1da2ec16e6d13686c731fd067ff417b1daee7",
+  "raw_page": "raw/part-06/page-0176.json",
+  "raw_page_sha256": "a53bbbbaa1bfd31e29ba0f1a76b86626f25f7062d34336c3b808a614c02084cc",
+  "raw_text": "w 2 (6.2.53)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        126.00026,
+        190.22289,
+        485.92301,
+        200.74189
+      ],
+      "line": 10,
+      "text": "Where, the spectral acceleration, S , is determined at the effective fundamental"
+    },
+    {
+      "bbox": [
+        283.44056,
+        194.01831,
+        286.50144,
+        200.92531
+      ],
+      "line": 11,
+      "text": "a"
+    },
+    {
+      "bbox": [
+        125.99328,
+        205.22278,
+        482.33029,
+        215.74189
+      ],
+      "line": 12,
+      "text": "period, T , using Eq. 6.2.34, g is the acceleration due to gravity. The coefficient C"
+    },
+    {
+      "bbox": [
+        165.47939,
+        209.0182,
+        485.84604,
+        215.92521
+      ],
+      "line": 13,
+      "text": "e o"
+    },
+    {
+      "bbox": [
+        125.99356,
+        220.22278,
+        220.60016,
+        230.74178
+      ],
+      "line": 14,
+      "text": "shall be calculated as :"
+    },
+    {
+      "bbox": [
+        226.56113,
+        244.80787,
+        231.22654,
+        253.54487
+      ],
+      "line": 15,
+      "text": "n"
+    },
+    {
+      "bbox": [
+        224.03993,
+        253.21205,
+        253.57553,
+        266.80205
+      ],
+      "line": 16,
+      "text": "w"
+    },
+    {
+      "bbox": [
+        242.76112,
+        258.00787,
+        252.92467,
+        266.74487
+      ],
+      "line": 17,
+      "text": "i i"
+    },
+    {
+      "bbox": [
+        199.32099,
+        266.98166,
+        235.12034,
+        280.128
+      ],
+      "line": 18,
+      "text": "C  i1"
+    },
+    {
+      "bbox": [
+        205.32256,
+        273.72787,
+        229.66552,
+        285.22487
+      ],
+      "line": 19,
+      "text": "o n"
+    },
+    {
+      "bbox": [
+        222.4799,
+        282.10166,
+        450.07442,
+        298.36205
+      ],
+      "line": 20,
+      "text": "w 2 (6.2.53)"
+    },
+    {
+      "bbox": [
+        241.31986,
+        289.56787,
+        251.36364,
+        298.30487
+      ],
+      "line": 21,
+      "text": "i i"
+    },
+    {
+      "bbox": [
+        221.6405,
+        298.66166,
+        233.68008,
+        307.42487
+      ],
+      "line": 22,
+      "text": "i1"
+    },
+    {
+      "bbox": [
+        125.99946,
+        327.26279,
+        156.7042,
+        337.78179
+      ],
+      "line": 23,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        175.31963,
+        345.38279,
+        398.73715,
+        355.90179
+      ],
+      "line": 24,
+      "text": "= the portion of the seismic weight, W, at level i, and"
+    },
+    {
+      "bbox": [
+        161.99993,
+        359.68052,
+        172.08829,
+        370.24052
+      ],
+      "line": 25,
+      "text": "[(cid:11)"
+    },
+    {
+      "bbox": [
+        175.08009,
+        363.38279,
+        364.5484,
+        373.90179
+      ],
+      "line": 26,
+      "text": "= the amplitude of the shape vector at level i."
+    },
+    {
+      "bbox": [
+        161.99993,
+        377.68052,
+        171.84874,
+        388.24052
+      ],
+      "line": 27,
+      "text": "k(cid:11)"
+    },
+    {
+      "bbox": [
+        125.99946,
+        394.94279,
+        486.10483,
+        405.46179
+      ],
+      "line": 28,
+      "text": "Where the effective fundamental period, T , is greater than T (defined in Sec."
+    },
+    {
+      "bbox": [
+        317.76027,
+        398.7382,
+        409.59841,
+        405.6452
+      ],
+      "line": 29,
+      "text": "e C"
+    },
+    {
+      "bbox": [
+        125.99531,
+        408.98279,
+        485.87277,
+        419.50179
+      ],
+      "line": 30,
+      "text": "2.5.4.3), the coefficient C shall be taken as 1.0. Otherwise, the value of the"
+    },
+    {
+      "bbox": [
+        243.59995,
+        412.77821,
+        247.04689,
+        419.6852
+      ],
+      "line": 31,
+      "text": "1"
+    },
+    {
+      "bbox": [
+        125.99782,
+        423.02269,
+        312.65136,
+        433.54179
+      ],
+      "line": 32,
+      "text": "coefficient C shall be calculated as follows:"
+    },
+    {
+      "bbox": [
+        180.60022,
+        426.81811,
+        184.04716,
+        433.7251
+      ],
+      "line": 33,
+      "text": "1"
+    },
+    {
+      "bbox": [
+        224.51987,
+        449.87353,
+        305.47183,
+        465.16853
+      ],
+      "line": 34,
+      "text": "1   R 1  T "
+    },
+    {
+      "bbox": [
+        199.31984,
+        457.50826,
+        305.47183,
+        471.38993
+      ],
+      "line": 35,
+      "text": "C  1 d s "
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0176-l0020-e9390d2de446.png",
+    "pdf_page": 176,
+    "pixel_bbox": [
+      367,
+      774,
+      1506,
+      944
+    ],
+    "pixels": [
+      1139,
+      170
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "34b93f4eb4968e1db36b31e417fee3c5851d00cef63ae8cb0e39ec6fc11b62ec",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    258.10166,
+    501.84,
+    314.36205
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.12.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

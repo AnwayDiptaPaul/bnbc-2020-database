@@ -1,0 +1,273 @@
+{
+  "bbox": [
+    198.84045,
+    283.94279,
+    450.13884,
+    295.61421
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 17,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.63:at:pdf-0192-line-0017",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.63",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.63",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 192,
+  "raw_line_sha256": "625b3fb6a100c238f860e796eaf4f914ed072ad4deab2dc40d54c9a7c6eae39b",
+  "raw_page": "raw/part-06/page-0192.json",
+  "raw_page_sha256": "00e0d047a2d3650d84d46130c763562acc8981a3570b999dd3aa8b812323a6fd",
+  "raw_text": "T 2 (6.2.63)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        161.99935,
+        191.7507,
+        485.97335,
+        202.3107
+      ],
+      "line": 9,
+      "text": "B = damping coefficient related to the effective damping β of the isolation"
+    },
+    {
+      "bbox": [
+        168.47902,
+        195.57831,
+        419.57688,
+        202.48531
+      ],
+      "line": 10,
+      "text": "D D"
+    },
+    {
+      "bbox": [
+        184.31587,
+        206.78278,
+        447.4762,
+        217.30188
+      ],
+      "line": 11,
+      "text": "system at the design displacement, as set forth in Table 6.2.24."
+    },
+    {
+      "bbox": [
+        162.00025,
+        227.7506,
+        486.11071,
+        238.3106
+      ],
+      "line": 12,
+      "text": "T = effective period of seismically isolated structure at the design"
+    },
+    {
+      "bbox": [
+        167.88005,
+        231.57821,
+        172.85743,
+        238.48521
+      ],
+      "line": 13,
+      "text": "D"
+    },
+    {
+      "bbox": [
+        184.32076,
+        242.78278,
+        486.11673,
+        253.30178
+      ],
+      "line": 14,
+      "text": "displacement in the direction under consideration, as prescribed by Eq."
+    },
+    {
+      "bbox": [
+        184.3202,
+        257.78278,
+        213.63888,
+        268.30178
+      ],
+      "line": 15,
+      "text": "6.2.63:"
+    },
+    {
+      "bbox": [
+        249.48005,
+        278.85821,
+        258.56254,
+        289.01421
+      ],
+      "line": 16,
+      "text": "W"
+    },
+    {
+      "bbox": [
+        198.84045,
+        283.94279,
+        450.13884,
+        295.61421
+      ],
+      "line": 17,
+      "text": "T 2 (6.2.63)"
+    },
+    {
+      "bbox": [
+        204.1194,
+        289.42178,
+        209.47746,
+        297.73178
+      ],
+      "line": 18,
+      "text": "D"
+    },
+    {
+      "bbox": [
+        239.16124,
+        293.49821,
+        270.61126,
+        303.65421
+      ],
+      "line": 19,
+      "text": "k g"
+    },
+    {
+      "bbox": [
+        244.31988,
+        297.46178,
+        264.63528,
+        305.77178
+      ],
+      "line": 20,
+      "text": "Dmin"
+    },
+    {
+      "bbox": [
+        125.99702,
+        327.86279,
+        156.70335,
+        338.38179
+      ],
+      "line": 21,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        161.99949,
+        347.8706,
+        368.51241,
+        358.4306
+      ],
+      "line": 22,
+      "text": "W = seismic weight above the isolation interface"
+    },
+    {
+      "bbox": [
+        161.99949,
+        367.9106,
+        485.87236,
+        378.4706
+      ],
+      "line": 23,
+      "text": "k = minimum effective stiffness of the isolation system at the design"
+    },
+    {
+      "bbox": [
+        166.67658,
+        371.73821,
+        182.12773,
+        378.64521
+      ],
+      "line": 24,
+      "text": "Dmin"
+    },
+    {
+      "bbox": [
+        161.99849,
+        381.86279,
+        417.22734,
+        392.38179
+      ],
+      "line": 25,
+      "text": "displacement in the horizontal direction under consideration."
+    },
+    {
+      "bbox": [
+        125.99981,
+        420.3416,
+        313.23071,
+        430.3016
+      ],
+      "line": 26,
+      "text": "Table 6.2.24: Damping Coefficient, B or B"
+    },
+    {
+      "bbox": [
+        286.56016,
+        423.5534,
+        318.94923,
+        430.0334
+      ],
+      "line": 27,
+      "text": "D M"
+    },
+    {
+      "bbox": [
+        131.39953,
+        442.7701,
+        407.39174,
+        452.4152
+      ],
+      "line": 28,
+      "text": "Effective Damping, βD or βM a, b (%) B or B"
+    },
+    {
+      "bbox": [
+        385.1968,
+        450.3301,
+        412.72313,
+        456.3301
+      ],
+      "line": 29,
+      "text": "D M"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0192-l0017-1d9ea64299f6.png",
+    "pdf_page": 192,
+    "pixel_bbox": [
+      367,
+      779,
+      1506,
+      935
+    ],
+    "pixels": [
+      1139,
+      156
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "7e4405370405112e4bbffe37dfff39e0e74d1e79d88e3ebf3fa85cf4ee7f6b3b",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    259.94279,
+    501.84,
+    311.61421
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.16.2.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

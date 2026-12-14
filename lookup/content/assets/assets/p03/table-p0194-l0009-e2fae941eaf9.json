@@ -1,0 +1,550 @@
+{
+  "bbox": [
+    125.99955,
+    526.3016,
+    314.80419,
+    536.2616
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "grid_alternatives_unreviewed",
+  "grid_alternatives": [
+    {
+      "bbox": [
+        242.88,
+        543.24,
+        342.0,
+        638.28
+      ],
+      "cell_bboxes": [
+        [
+          [
+            242.88,
+            543.24,
+            342.0,
+            577.8
+          ]
+        ],
+        [
+          [
+            242.88,
+            577.8,
+            342.0,
+            638.28
+          ]
+        ]
+      ],
+      "method": "pdfplumber_line_grid",
+      "numeric_use": "prohibited",
+      "review_status": "unreviewed",
+      "rows": [
+        [
+          "Maximum Allowable\nLength (mm)"
+        ],
+        [
+          "600\n1500\n9000"
+        ]
+      ]
+    }
+  ],
+  "headers": null,
+  "kind": "table",
+  "line": 9,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:table:3.D.2:at:pdf-0194-line-0009-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.2",
+  "official_reference_id": "bnbc:2020:p03:table:3.D.2",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 194,
+  "raw_line_sha256": "18a417dd09c8a48c5be3c360ab82c0b1b78cec6afbc15447bce249c1e40dc47d",
+  "raw_page": "raw/part-03/page-0194.json",
+  "raw_page_sha256": "aa8b3004fbeabb020df2c9fe3835d8bc7a7acc202ad0df7fc845feae53cf22fe",
+  "raw_text": "Table 3.D.2: Gradient for Changes in Levels",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/table-p0194-l0009-e2fae941eaf9.png",
+    "pdf_page": 194,
+    "pixel_bbox": [
+      361,
+      1524,
+      1506,
+      1915
+    ],
+    "pixels": [
+      1145,
+      391
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "4e9f1c22bfb64949aa2eb46f5eaea256291f766dffbd997d0a944a96e6457a30",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    120.4,
+    508.3016,
+    501.84,
+    638.3015
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.5.4"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.99955,
+        526.3016,
+        150.33742,
+        536.2616
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.88378,
+        526.3016,
+        178.51479,
+        536.2616
+      ],
+      "text": "3.D.2:"
+    },
+    {
+      "bbox": [
+        181.0845,
+        526.3016,
+        219.79944,
+        536.2616
+      ],
+      "text": "Gradient"
+    },
+    {
+      "bbox": [
+        222.36915,
+        526.3016,
+        235.18327,
+        536.2616
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        237.72963,
+        526.3016,
+        274.35593,
+        536.2616
+      ],
+      "text": "Changes"
+    },
+    {
+      "bbox": [
+        276.84898,
+        526.3016,
+        285.13984,
+        536.2616
+      ],
+      "text": "in"
+    },
+    {
+      "bbox": [
+        287.65285,
+        526.3016,
+        314.80419,
+        536.2616
+      ],
+      "text": "Levels"
+    },
+    {
+      "bbox": [
+        143.75974,
+        549.8216,
+        188.16285,
+        559.7816
+      ],
+      "text": "Maximum"
+    },
+    {
+      "bbox": [
+        190.563,
+        549.8215,
+        225.00931,
+        559.7815
+      ],
+      "text": "Vertical"
+    },
+    {
+      "bbox": [
+        247.32295,
+        549.8215,
+        291.72486,
+        559.7815
+      ],
+      "text": "Maximum"
+    },
+    {
+      "bbox": [
+        294.12429,
+        549.8215,
+        337.06981,
+        559.7815
+      ],
+      "text": "Allowable"
+    },
+    {
+      "bbox": [
+        351.36589,
+        549.8215,
+        395.7678,
+        559.7815
+      ],
+      "text": "Maximum"
+    },
+    {
+      "bbox": [
+        398.2872,
+        549.8215,
+        421.54516,
+        559.7815
+      ],
+      "text": "Slope"
+    },
+    {
+      "bbox": [
+        424.09152,
+        549.8215,
+        447.42608,
+        559.7815
+      ],
+      "text": "Ratio"
+    },
+    {
+      "bbox": [
+        136.80034,
+        563.8615,
+        169.5349,
+        573.8215
+      ],
+      "text": "Change"
+    },
+    {
+      "bbox": [
+        172.08136,
+        563.8615,
+        180.43184,
+        573.8215
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        183.00155,
+        563.8615,
+        206.28582,
+        573.8215
+      ],
+      "text": "Level"
+    },
+    {
+      "bbox": [
+        208.80582,
+        563.8615,
+        231.91673,
+        573.8215
+      ],
+      "text": "(mm)"
+    },
+    {
+      "bbox": [
+        264.00319,
+        563.8615,
+        294.49112,
+        573.8215
+      ],
+      "text": "Length"
+    },
+    {
+      "bbox": [
+        297.00414,
+        563.8615,
+        320.23563,
+        573.8215
+      ],
+      "text": "(mm)"
+    },
+    {
+      "bbox": [
+        131.3999,
+        584.3815,
+        136.37044,
+        594.3415
+      ],
+      "text": "0"
+    },
+    {
+      "bbox": [
+        138.96011,
+        584.3815,
+        146.69427,
+        594.3415
+      ],
+      "text": "to"
+    },
+    {
+      "bbox": [
+        149.28394,
+        584.3815,
+        159.29468,
+        594.3415
+      ],
+      "text": "75"
+    },
+    {
+      "bbox": [
+        284.88373,
+        584.3815,
+        299.93457,
+        594.3415
+      ],
+      "text": "600"
+    },
+    {
+      "bbox": [
+        347.40548,
+        584.3815,
+        352.37602,
+        594.3415
+      ],
+      "text": "1"
+    },
+    {
+      "bbox": [
+        354.96569,
+        584.3815,
+        384.85714,
+        594.3415
+      ],
+      "text": "vertical"
+    },
+    {
+      "bbox": [
+        387.37724,
+        584.3815,
+        395.1114,
+        594.3415
+      ],
+      "text": "to"
+    },
+    {
+      "bbox": [
+        397.70107,
+        584.3815,
+        402.67161,
+        594.3415
+      ],
+      "text": "8"
+    },
+    {
+      "bbox": [
+        405.26128,
+        584.3815,
+        445.71299,
+        594.3415
+      ],
+      "text": "horizontal"
+    },
+    {
+      "bbox": [
+        131.3999,
+        604.3015,
+        151.77421,
+        614.2615
+      ],
+      "text": "more"
+    },
+    {
+      "bbox": [
+        154.32057,
+        604.3015,
+        171.65141,
+        614.2615
+      ],
+      "text": "than"
+    },
+    {
+      "bbox": [
+        174.12111,
+        604.3015,
+        184.13175,
+        614.2615
+      ],
+      "text": "75"
+    },
+    {
+      "bbox": [
+        186.72142,
+        604.3015,
+        194.45558,
+        614.2615
+      ],
+      "text": "to"
+    },
+    {
+      "bbox": [
+        197.04525,
+        604.3015,
+        211.97603,
+        614.2615
+      ],
+      "text": "150"
+    },
+    {
+      "bbox": [
+        282.36452,
+        604.3015,
+        302.45548,
+        614.2615
+      ],
+      "text": "1500"
+    },
+    {
+      "bbox": [
+        347.40638,
+        604.3015,
+        352.37691,
+        614.2615
+      ],
+      "text": "1"
+    },
+    {
+      "bbox": [
+        354.96659,
+        604.3015,
+        384.85804,
+        614.2615
+      ],
+      "text": "vertical"
+    },
+    {
+      "bbox": [
+        387.37804,
+        604.3015,
+        395.1122,
+        614.2615
+      ],
+      "text": "to"
+    },
+    {
+      "bbox": [
+        397.70187,
+        604.3015,
+        407.71251,
+        614.2615
+      ],
+      "text": "10"
+    },
+    {
+      "bbox": [
+        410.30228,
+        604.3015,
+        450.75339,
+        614.2615
+      ],
+      "text": "horizontal"
+    },
+    {
+      "bbox": [
+        131.3999,
+        624.3415,
+        153.09416,
+        634.3015
+      ],
+      "text": "More"
+    },
+    {
+      "bbox": [
+        155.64052,
+        624.3415,
+        172.7349,
+        634.3015
+      ],
+      "text": "than"
+    },
+    {
+      "bbox": [
+        175.20461,
+        624.3415,
+        190.25535,
+        634.3015
+      ],
+      "text": "150"
+    },
+    {
+      "bbox": [
+        282.36452,
+        624.3415,
+        302.45548,
+        634.3015
+      ],
+      "text": "9000"
+    },
+    {
+      "bbox": [
+        347.40638,
+        624.3415,
+        352.37691,
+        634.3015
+      ],
+      "text": "1"
+    },
+    {
+      "bbox": [
+        354.96659,
+        624.3415,
+        384.85804,
+        634.3015
+      ],
+      "text": "vertical"
+    },
+    {
+      "bbox": [
+        387.37804,
+        624.3415,
+        395.1122,
+        634.3015
+      ],
+      "text": "to"
+    },
+    {
+      "bbox": [
+        397.70187,
+        624.3415,
+        407.71251,
+        634.3015
+      ],
+      "text": "12"
+    },
+    {
+      "bbox": [
+        410.30228,
+        624.3415,
+        450.75399,
+        634.3015
+      ],
+      "text": "horizontal"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

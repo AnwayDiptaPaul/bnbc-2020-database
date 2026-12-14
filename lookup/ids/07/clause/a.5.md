@@ -1,0 +1,1 @@
+- [Covers and doors should not be left open unnecessarily during maintenance.](../../../records/80/8013d2f05783127f10d3b488b03dd5943cfd7b6d3029eef6299340a99921b7e4.json) · PDF 117

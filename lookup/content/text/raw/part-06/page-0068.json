@@ -1,0 +1,1335 @@
+{
+  "clean_text": "3116 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nOccupancy or Use Uniform Concentrated\nkN/m2 kN\nHotels See Residential\nLibraries\nReading rooms 2.90 4.50\nStack rooms 7.20 d 4.50\nCorridors above first floor 3.80 4.50\nManufacturing*\nLight 4.00 6.00\nMedium 6.00 9.00\nHeavy 12.00 13.40\nGarments manufacturing floor except stacking or storage 4.00e --\narea\nStacking or storage area of garments manufacturing 6.00 f 10.00 f\nindustry\nMarquees 3.60 --\nOffice Buildings\nFile and computer rooms shall be designed for\nheavier loads based on anticipated occupancy\nLobbies and first-floor corridors 4.80 9.00\nOffices 2.40 9.00\nCorridors above first floor 3.80 9.00\nPenal Institutions\nCell blocks 2.00 --\nCorridors 4.80 --\nResidential\nDwellings (one- and two-family)\nUninhabitable attics without storage 0.50 --\nUninhabitable attics with storage 1.00 --\nHabitable attics and sleeping areas 1.50 --\nAll other areas except stairs and balconies 2.00 --\nHotels and multifamily houses\nPrivate rooms and corridors serving them 2.00 --\nPublic rooms and corridors serving them 4.80 --\nReviewing stands, grandstands, and bleachers 4.80 g --\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25666,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25666,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "3116evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "3116 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        134.99977,
+        100.1814,
+        482.1979,
+        110.1417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            134.99977,
+            100.1814,
+            482.1979,
+            110.1417
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "OccupancyorUseUniformConcentrated"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 33,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Occupancy or Use Uniform Concentrated"
+    },
+    {
+      "bbox": [
+        381.9598,
+        113.4735,
+        459.54282,
+        124.1817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            381.9598,
+            114.2217,
+            405.28454,
+            124.1817
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "kN/m"
+        },
+        {
+          "bbox": [
+            405.4798,
+            113.4735,
+            408.5727,
+            119.9535
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 6.48,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            447.2398,
+            114.2217,
+            459.54282,
+            124.1817
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "kN"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 6.48
+        },
+        {
+          "characters": 6,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "kN/m2 kN"
+    },
+    {
+      "bbox": [
+        133.5599,
+        131.5017,
+        459.02334,
+        141.4617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            133.5599,
+            131.5017,
+            411.58113,
+            141.4617
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "HotelsSee"
+        },
+        {
+          "bbox": [
+            414.00304,
+            131.5017,
+            459.02334,
+            141.4617
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "Residential"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.96
+        },
+        {
+          "characters": 9,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "Hotels See Residential"
+    },
+    {
+      "bbox": [
+        133.5599,
+        149.0217,
+        169.59142,
+        158.9817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            133.5599,
+            149.0217,
+            169.59142,
+            158.9817
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Libraries"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "Libraries"
+    },
+    {
+      "bbox": [
+        142.55977,
+        164.1417,
+        460.97897,
+        174.5817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            142.55977,
+            164.1417,
+            460.97897,
+            174.5817
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Readingrooms2.904.50"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "Reading rooms 2.90 4.50"
+    },
+    {
+      "bbox": [
+        142.55977,
+        176.1417,
+        460.97897,
+        189.1017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            142.55977,
+            179.1417,
+            400.01702,
+            189.1017
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Stackrooms7.20"
+        },
+        {
+          "bbox": [
+            402.48697,
+            176.1417,
+            407.4575,
+            186.1017
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "d"
+        },
+        {
+          "bbox": [
+            443.40807,
+            179.1417,
+            460.97897,
+            189.1017
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "4.50"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.96
+        },
+        {
+          "characters": 18,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "Stack rooms 7.20 d 4.50"
+    },
+    {
+      "bbox": [
+        142.55977,
+        194.1417,
+        460.97897,
+        204.1017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            142.55977,
+            194.1417,
+            460.97897,
+            204.1017
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Corridorsabovefirstfloor3.804.50"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Corridors above first floor 3.80 4.50"
+    },
+    {
+      "bbox": [
+        133.5599,
+        211.5416,
+        196.90698,
+        221.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            133.5599,
+            211.5416,
+            196.90698,
+            221.5016
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Manufacturing*"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "Manufacturing*"
+    },
+    {
+      "bbox": [
+        143.9999,
+        226.6616,
+        460.97251,
+        236.6216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            226.6616,
+            460.97251,
+            236.6216
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Light4.006.00"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "Light 4.00 6.00"
+    },
+    {
+      "bbox": [
+        145.55993,
+        241.6616,
+        462.05279,
+        251.6216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            145.55993,
+            241.6616,
+            462.05279,
+            251.6216
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Medium6.009.00"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "Medium 6.00 9.00"
+    },
+    {
+      "bbox": [
+        145.5599,
+        256.6616,
+        464.57249,
+        266.6216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            145.5599,
+            256.6616,
+            464.57249,
+            266.6216
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Heavy12.0013.40"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "Heavy 12.00 13.40"
+    },
+    {
+      "bbox": [
+        145.5599,
+        270.9134,
+        455.47248,
+        281.6216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            145.5599,
+            271.6616,
+            402.29582,
+            281.6216
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Garmentsmanufacturingfloorexceptstackingorstorage4.00"
+        },
+        {
+          "bbox": [
+            402.35939,
+            270.9134,
+            405.23104,
+            277.3934
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.48,
+          "text": "e"
+        },
+        {
+          "bbox": [
+            448.80202,
+            271.6616,
+            455.47248,
+            281.6216
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "--"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.48
+        },
+        {
+          "characters": 55,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "Garments manufacturing floor except stacking or storage 4.00e --"
+    },
+    {
+      "bbox": [
+        144.00002,
+        284.6216,
+        160.01243,
+        294.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00002,
+            284.6216,
+            160.01243,
+            294.5816
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "area"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "area"
+    },
+    {
+      "bbox": [
+        145.5599,
+        299.6216,
+        465.23747,
+        311.6216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            145.5599,
+            299.6216,
+            401.57059,
+            311.6216
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Stackingorstorageareaofgarmentsmanufacturing6.00"
+        },
+        {
+          "bbox": [
+            404.15996,
+            300.9134,
+            405.95798,
+            307.3934
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            439.20129,
+            301.6616,
+            461.81235,
+            311.6216
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "10.00"
+        },
+        {
+          "bbox": [
+            463.43946,
+            300.9134,
+            465.23747,
+            307.3934
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "f"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.48
+        },
+        {
+          "characters": 53,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "Stacking or storage area of garments manufacturing 6.00 f 10.00 f"
+    },
+    {
+      "bbox": [
+        144.00002,
+        312.5816,
+        175.54836,
+        322.5416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00002,
+            312.5816,
+            175.54836,
+            322.5416
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "industry"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "industry"
+    },
+    {
+      "bbox": [
+        142.5599,
+        330.1016,
+        455.47941,
+        340.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            142.5599,
+            330.1016,
+            455.47941,
+            340.0616
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Marquees3.60--"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "Marquees 3.60 --"
+    },
+    {
+      "bbox": [
+        133.5599,
+        347.5016,
+        198.96472,
+        357.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            133.5599,
+            347.5016,
+            198.96472,
+            357.4616
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "OfficeBuildings"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "Office Buildings"
+    },
+    {
+      "bbox": [
+        142.5585,
+        362.6216,
+        327.09181,
+        372.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            142.5585,
+            362.6216,
+            327.09181,
+            372.5816
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Fileandcomputerroomsshallbedesignedfor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "File and computer rooms shall be designed for"
+    },
+    {
+      "bbox": [
+        142.5585,
+        375.5816,
+        323.95538,
+        385.5416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            142.5585,
+            375.5816,
+            323.95538,
+            385.5416
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "heavierloadsbasedonanticipatedoccupancy"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 39,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "heavier loads based on anticipated occupancy"
+    },
+    {
+      "bbox": [
+        142.5585,
+        390.5816,
+        460.97632,
+        402.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            142.5585,
+            390.5816,
+            460.97632,
+            402.5816
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Lobbiesandfirst-floorcorridors4.809.00"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "Lobbies and first-floor corridors 4.80 9.00"
+    },
+    {
+      "bbox": [
+        142.55706,
+        405.5816,
+        462.05661,
+        417.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            142.55706,
+            405.5816,
+            462.05661,
+            417.5816
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Offices2.409.00"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "Offices 2.40 9.00"
+    },
+    {
+      "bbox": [
+        142.55706,
+        420.5816,
+        462.05661,
+        432.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            142.55706,
+            420.5816,
+            462.05661,
+            432.5816
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Corridorsabovefirstfloor3.809.00"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "Corridors above first floor 3.80 9.00"
+    },
+    {
+      "bbox": [
+        133.5599,
+        440.0215,
+        202.96307,
+        449.9815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            133.5599,
+            440.0215,
+            202.96307,
+            449.9815
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "PenalInstitutions"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 17,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "Penal Institutions"
+    },
+    {
+      "bbox": [
+        142.55977,
+        455.1415,
+        455.47926,
+        465.1015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            142.55977,
+            455.1415,
+            455.47926,
+            465.1015
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Cellblocks2.00--"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "Cell blocks 2.00 --"
+    },
+    {
+      "bbox": [
+        142.55977,
+        470.1415,
+        455.47926,
+        480.1015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            142.55977,
+            470.1415,
+            455.47926,
+            480.1015
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Corridors4.80--"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "Corridors 4.80 --"
+    },
+    {
+      "bbox": [
+        133.5599,
+        488.3815,
+        178.45525,
+        498.3415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            133.5599,
+            488.3815,
+            178.45525,
+            498.3415
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Residential"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "Residential"
+    },
+    {
+      "bbox": [
+        142.55977,
+        504.3415,
+        273.44755,
+        514.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            142.55977,
+            504.3415,
+            273.44755,
+            514.3015
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Dwellings(one-andtwo-family)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "Dwellings (one- and two-family)"
+    },
+    {
+      "bbox": [
+        156.00018,
+        520.3015,
+        455.47926,
+        530.2615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            156.00018,
+            520.3015,
+            455.47926,
+            530.2615
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Uninhabitableatticswithoutstorage0.50--"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 39,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "Uninhabitable attics without storage 0.50 --"
+    },
+    {
+      "bbox": [
+        156.00018,
+        536.3815,
+        455.47926,
+        546.3415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            156.00018,
+            536.3815,
+            455.47926,
+            546.3415
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Uninhabitableatticswithstorage1.00--"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "Uninhabitable attics with storage 1.00 --"
+    },
+    {
+      "bbox": [
+        156.00018,
+        552.3415,
+        455.47926,
+        562.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            156.00018,
+            552.3415,
+            455.47926,
+            562.3015
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Habitableatticsandsleepingareas1.50--"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 37,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "Habitable attics and sleeping areas 1.50 --"
+    },
+    {
+      "bbox": [
+        156.00018,
+        568.3015,
+        455.47926,
+        578.2615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            156.00018,
+            568.3015,
+            455.47926,
+            578.2615
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Allotherareasexceptstairsandbalconies2.00--"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 43,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "All other areas except stairs and balconies 2.00 --"
+    },
+    {
+      "bbox": [
+        133.5599,
+        584.3815,
+        255.16777,
+        594.3415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            133.5599,
+            584.3815,
+            255.16777,
+            594.3415
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Hotelsandmultifamilyhouses"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "Hotels and multifamily houses"
+    },
+    {
+      "bbox": [
+        142.55977,
+        600.3415,
+        455.47926,
+        610.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            142.55977,
+            600.3415,
+            455.47926,
+            610.3015
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Privateroomsandcorridorsservingthem2.00--"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "Private rooms and corridors serving them 2.00 --"
+    },
+    {
+      "bbox": [
+        142.55977,
+        616.3015,
+        455.47926,
+        626.2615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            142.55977,
+            616.3015,
+            455.47926,
+            626.2615
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Publicroomsandcorridorsservingthem4.80--"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 40,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "Public rooms and corridors serving them 4.80 --"
+    },
+    {
+      "bbox": [
+        133.5599,
+        631.5415,
+        455.47873,
+        644.5015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            133.5599,
+            634.0615,
+            398.21744,
+            644.5015
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Reviewingstands,grandstands,andbleachers4.80"
+        },
+        {
+          "bbox": [
+            400.68739,
+            631.5415,
+            405.65793,
+            641.5015
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "g"
+        },
+        {
+          "bbox": [
+            448.80826,
+            634.0615,
+            455.47873,
+            644.0215
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "--"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.96
+        },
+        {
+          "characters": 46,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "Reviewing stands, grandstands, and bleachers 4.80 g --"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 37,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 68,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "3116 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021    Occupancy or Use Uniform kN/m2 Concentrated  kN Hotels  See Residential Libraries Reading rooms Stack rooms Corridors above first floor  2.90 7.20 d 3.80  4.50 4.50 4.50 Manufacturing* Light Medium Heavy Garments manufacturing floor except stacking or storage area Stacking or storage area of garments manufacturing industry  4.00 6.00 12.00 4.00e  6.00 f  6.00  9.00  13.40 --  10.00 f Marquees 3.60 -- Office Buildings File and computer rooms shall be designed for heavier loads based on anticipated occupancy Lobbies and first-floor corridors Offices Corridors above first floor    4.80 2.40 3.80     9.00  9.00  9.00 Penal Institutions  Cell blocks  Corridors  2.00 4.80  -- -- Residential Dwellings (one- and two-family) Uninhabitable attics without storage Uninhabitable attics with storage Habitable attics and sleeping areas All other areas except stairs and balconies Hotels and multifamily houses Private rooms and corridors serving them Public rooms and corridors serving them   0.50 1.00 1.50 2.00  2.00 4.80   -- -- -- --  -- -- Reviewing stands, grandstands, and bleachers 4.80 g -- BNBC 2020Part VIChapter 2",
+  "raw_text": "3116 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nOccupancy or Use Uniform Concentrated\nkN/m2 kN\nHotels See Residential\nLibraries\nReading rooms 2.90 4.50\nStack rooms 7.20 d 4.50\nCorridors above first floor 3.80 4.50\nManufacturing*\nLight 4.00 6.00\nMedium 6.00 9.00\nHeavy 12.00 13.40\nGarments manufacturing floor except stacking or storage 4.00e --\narea\nStacking or storage area of garments manufacturing 6.00 f 10.00 f\nindustry\nMarquees 3.60 --\nOffice Buildings\nFile and computer rooms shall be designed for\nheavier loads based on anticipated occupancy\nLobbies and first-floor corridors 4.80 9.00\nOffices 2.40 9.00\nCorridors above first floor 3.80 9.00\nPenal Institutions\nCell blocks 2.00 --\nCorridors 4.80 --\nResidential\nDwellings (one- and two-family)\nUninhabitable attics without storage 0.50 --\nUninhabitable attics with storage 1.00 --\nHabitable attics and sleeping areas 1.50 --\nAll other areas except stairs and balconies 2.00 --\nHotels and multifamily houses\nPrivate rooms and corridors serving them 2.00 --\nPublic rooms and corridors serving them 4.80 --\nReviewing stands, grandstands, and bleachers 4.80 g --\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

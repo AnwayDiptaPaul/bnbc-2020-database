@@ -1,0 +1,1820 @@
+{
+  "clean_text": "3746 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nR( ) : function for calculating limit value of structure from\n…\nmaterial strength\nw : design response\n.\nƒ( : individual characteristic value of action\n\na : structural analysis factor\n\nf : action factor corresponding to each action (load factor)\nS( ) : function for calculating response value of structure\n…\nfrom action\n\ni : structural factor\n(c) During design, a verification shall be carried out for every limit state that\ncan be considered.\n(d) The flow chart explaining the concept of verification of safety is given in\nFigure 6.9.2.\nVerification of Safety\nDesign Resistance R Design Action Effect\nCharacteristic value of material Characteristic value of action:\nstrength:\n(cid:6)( ¡ ¡`\nƒ(\n>\nResistance: Action effect:\nš((cid:6)w) (ƒw)\n.\n¡1 ¡{\nDesign resistance: Design action effect:\nšw =š((cid:6)w)/¡1 . w =¡ 2. (ƒw)\nVerification:\n¡g\ndí\n≤ 1.0\nXí\nFigure 6.9.2 Flow chart explaining the concept of verification of safety\nBNBC 2020 Part VI Chapter 9",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25715,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25715,
+            83.8923
+          ],
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0,
+          "text": "3746evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "3746 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        200.43911,
+        105.47358,
+        486.1343,
+        116.03358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            200.43911,
+            105.47358,
+            227.25818,
+            116.03351
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.55993,
+          "text": "R()"
+        },
+        {
+          "bbox": [
+            242.39553,
+            105.47358,
+            486.1343,
+            116.03358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": ":functionforcalculatinglimitvalueofstructurefrom"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 48,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "R( ) : function for calculating limit value of structure from"
+    },
+    {
+      "bbox": [
+        209.25488,
+        111.64058,
+        220.78488,
+        122.20051
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            209.25488,
+            111.64058,
+            220.78488,
+            122.20051
+          ],
+          "font": "URLMJW+CambriaMath",
+          "size": 10.55993,
+          "text": "…"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "URLMJW+CambriaMath",
+          "size": 10.55993
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "…"
+    },
+    {
+      "bbox": [
+        251.99795,
+        117.47358,
+        330.05782,
+        128.03358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            251.99795,
+            117.47358,
+            330.05782,
+            128.03358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "materialstrength"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "material strength"
+    },
+    {
+      "bbox": [
+        209.16039,
+        135.47358,
+        322.54358,
+        146.03358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            209.16039,
+            137.66958,
+            213.98205,
+            145.22958
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "w"
+        },
+        {
+          "bbox": [
+            242.39813,
+            135.47358,
+            322.54358,
+            146.03358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": ":designresponse"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 15,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "w : design response"
+    },
+    {
+      "bbox": [
+        203.99922,
+        141.64062,
+        209.57484,
+        152.20062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            203.99922,
+            141.64062,
+            209.57484,
+            152.20062
+          ],
+          "font": "URLMJW+CambriaMath",
+          "size": 10.56,
+          "text": "."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "URLMJW+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "."
+    },
+    {
+      "bbox": [
+        204.00022,
+        153.47358,
+        426.36257,
+        164.03358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            204.00022,
+            153.47358,
+            210.44012,
+            164.03358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "ƒ"
+        },
+        {
+          "bbox": [
+            209.28016,
+            155.66958,
+            213.84527,
+            163.22958
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "("
+        },
+        {
+          "bbox": [
+            242.39832,
+            153.47358,
+            426.36257,
+            164.03358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": ":individualcharacteristicvalueofaction"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 39,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "ƒ( : individual characteristic value of action"
+    },
+    {
+      "bbox": [
+        204.3921,
+        161.79771,
+        213.89264,
+        174.43783
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            204.3921,
+            161.79771,
+            213.89264,
+            174.43783
+          ],
+          "font": "HLMZKI+Symbol",
+          "size": 12.64012,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "HLMZKI+Symbol",
+          "size": 12.64012
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": ""
+    },
+    {
+      "bbox": [
+        212.40023,
+        169.17249,
+        355.84298,
+        181.44068
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            212.40023,
+            169.17249,
+            216.07972,
+            176.54549
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 7.373,
+          "text": "a"
+        },
+        {
+          "bbox": [
+            242.3999,
+            171.48068,
+            355.84298,
+            181.44068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": ":structuralanalysisfactor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 7.373
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "a : structural analysis factor"
+    },
+    {
+      "bbox": [
+        204.32121,
+        180.79998,
+        213.32041,
+        192.77478
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            204.32121,
+            180.79998,
+            213.32041,
+            192.77478
+          ],
+          "font": "HLMZKI+Symbol",
+          "size": 11.9748,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "HLMZKI+Symbol",
+          "size": 11.9748
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": ""
+    },
+    {
+      "bbox": [
+        213.3599,
+        187.71227,
+        485.46468,
+        199.44068
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            213.3599,
+            187.71227,
+            215.29971,
+            194.70326
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.991,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            242.3999,
+            189.48068,
+            485.46468,
+            199.44068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": ":actionfactorcorrespondingtoeachaction(loadfactor)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 50,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.991
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "f : action factor corresponding to each action (load factor)"
+    },
+    {
+      "bbox": [
+        200.43911,
+        207.47348,
+        486.11107,
+        218.03348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            200.43911,
+            207.47348,
+            225.93763,
+            218.03341
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.55993,
+          "text": "S()"
+        },
+        {
+          "bbox": [
+            242.39551,
+            207.47348,
+            486.11107,
+            218.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": ":functionforcalculatingresponsevalueofstructure"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 47,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "S( ) : function for calculating response value of structure"
+    },
+    {
+      "bbox": [
+        208.05429,
+        213.64048,
+        219.58429,
+        224.20041
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            208.05429,
+            213.64048,
+            219.58429,
+            224.20041
+          ],
+          "font": "URLMJW+CambriaMath",
+          "size": 10.55993,
+          "text": "…"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "URLMJW+CambriaMath",
+          "size": 10.55993
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "…"
+    },
+    {
+      "bbox": [
+        251.99844,
+        219.47348,
+        303.96016,
+        230.03348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            251.99844,
+            219.47348,
+            303.96016,
+            230.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "fromaction"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "from action"
+    },
+    {
+      "bbox": [
+        204.2721,
+        227.79771,
+        213.77264,
+        240.43783
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            204.2721,
+            227.79771,
+            213.77264,
+            240.43783
+          ],
+          "font": "HLMZKI+Symbol",
+          "size": 12.64012,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "HLMZKI+Symbol",
+          "size": 12.64012
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": ""
+    },
+    {
+      "bbox": [
+        211.79986,
+        235.17239,
+        319.12416,
+        247.44068
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            211.79986,
+            235.17239,
+            213.84565,
+            242.54539
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 7.373,
+          "text": "i"
+        },
+        {
+          "bbox": [
+            242.3999,
+            237.48068,
+            319.12416,
+            247.44068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": ":structuralfactor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 17,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 7.373
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "i : structural factor"
+    },
+    {
+      "bbox": [
+        135.3599,
+        254.63348,
+        486.09077,
+        265.19348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            135.3599,
+            254.63348,
+            486.09077,
+            265.19348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(c)Duringdesign,averificationshallbecarriedoutforeverylimitstatethat"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "(c) During design, a verification shall be carried out for every limit state that"
+    },
+    {
+      "bbox": [
+        153.36063,
+        265.67348,
+        236.52461,
+        276.23348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            153.36063,
+            265.67348,
+            236.52461,
+            276.23348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "canbeconsidered."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "can be considered."
+    },
+    {
+      "bbox": [
+        135.3609,
+        282.59348,
+        486.13048,
+        293.15348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            135.3609,
+            282.59348,
+            486.13048,
+            293.15348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(d)Theflowchartexplainingtheconceptofverificationofsafetyisgivenin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "(d) The flow chart explaining the concept of verification of safety is given in"
+    },
+    {
+      "bbox": [
+        153.36163,
+        293.63348,
+        208.68343,
+        304.19348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            153.36163,
+            293.63348,
+            208.68343,
+            304.19348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Figure6.9.2."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 12,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "Figure 6.9.2."
+    },
+    {
+      "bbox": [
+        219.8399,
+        316.3562,
+        334.79198,
+        328.3562
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            219.8399,
+            316.3562,
+            334.79198,
+            328.3562
+          ],
+          "font": "LVZYIQ+Cambria,Bold",
+          "size": 12.0,
+          "text": "VerificationofSafety"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "LVZYIQ+Cambria,Bold",
+          "size": 12.0
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "Verification of Safety"
+    },
+    {
+      "bbox": [
+        179.2799,
+        373.29308,
+        434.61144,
+        383.25308
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.2799,
+            373.29308,
+            434.61144,
+            383.25308
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 9.96,
+          "text": "DesignResistanceRDesignActionEffect"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 35,
+          "font": "UEIWBX+Calibri",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "Design Resistance R Design Action Effect"
+    },
+    {
+      "bbox": [
+        158.2799,
+        426.24754,
+        445.08719,
+        435.72754
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            158.2799,
+            426.24754,
+            442.61313,
+            435.72754
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 9.48,
+          "text": "CharacteristicvalueofmaterialCharacteristicvalueofaction"
+        },
+        {
+          "bbox": [
+            442.67977,
+            426.6421,
+            445.08719,
+            435.6421
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 9.0,
+          "text": ":"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "UEIWBX+Calibri",
+          "size": 9.0
+        },
+        {
+          "characters": 56,
+          "font": "UEIWBX+Calibri",
+          "size": 9.48
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "Characteristic value of material Characteristic value of action:"
+    },
+    {
+      "bbox": [
+        187.68093,
+        437.73298,
+        222.86424,
+        447.69298
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            187.68093,
+            438.12754,
+            220.12914,
+            447.60754
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 9.48,
+          "text": "strength"
+        },
+        {
+          "bbox": [
+            220.20003,
+            437.73298,
+            222.86424,
+            447.69298
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 9.96,
+          "text": ":"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "UEIWBX+Calibri",
+          "size": 9.48
+        },
+        {
+          "characters": 1,
+          "font": "UEIWBX+Calibri",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "strength:"
+    },
+    {
+      "bbox": [
+        225.2399,
+        445.78762,
+        398.41463,
+        457.78762
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            225.2399,
+            445.80058,
+            230.71078,
+            455.76058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            229.1999,
+            447.87658,
+            233.4027,
+            454.83658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "("
+        },
+        {
+          "bbox": [
+            236.1599,
+            445.78762,
+            394.70479,
+            457.78762
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": "¡¡"
+        },
+        {
+          "bbox": [
+            393.5998,
+            449.06362,
+            398.41463,
+            457.10362
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "`"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 2,
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "(cid:6)( ¡ ¡`"
+    },
+    {
+      "bbox": [
+        447.3598,
+        433.92058,
+        456.6026,
+        443.88058
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            447.3598,
+            433.92058,
+            453.43745,
+            443.88058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "ƒ"
+        },
+        {
+          "bbox": [
+            452.3998,
+            435.99658,
+            456.6026,
+            442.95658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "("
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "ƒ("
+    },
+    {
+      "bbox": [
+        241.9199,
+        454.35898,
+        248.64462,
+        462.39898
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            241.9199,
+            454.35898,
+            248.64462,
+            462.39898
+          ],
+          "font": "URLMJW+CambriaMath",
+          "size": 8.04,
+          "text": ">"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "URLMJW+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": ">"
+    },
+    {
+      "bbox": [
+        183.5999,
+        483.60754,
+        406.93683,
+        493.56754
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            183.5999,
+            483.60754,
+            406.93683,
+            493.56754
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 9.48,
+          "text": "Resistance:Actioneffect:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "UEIWBX+Calibri",
+          "size": 9.48
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "Resistance: Action effect:"
+    },
+    {
+      "bbox": [
+        229.4399,
+        490.92058,
+        433.12782,
+        502.31338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            229.4399,
+            491.39338,
+            246.75686,
+            502.31338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "š((cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            245.0399,
+            493.94938,
+            249.86156,
+            501.50938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "w"
+        },
+        {
+          "bbox": [
+            250.5599,
+            491.39338,
+            254.93397,
+            501.95338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": ")"
+        },
+        {
+          "bbox": [
+            414.7198,
+            490.92058,
+            424.99745,
+            501.24058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "(ƒ"
+        },
+        {
+          "bbox": [
+            423.9598,
+            493.35658,
+            428.39879,
+            500.31658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "w"
+        },
+        {
+          "bbox": [
+            428.9998,
+            490.92058,
+            433.12782,
+            500.88058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": ")"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 3,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 10,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "š((cid:6)w) (ƒw)"
+    },
+    {
+      "bbox": [
+        409.1998,
+        497.09722,
+        414.45863,
+        507.05722
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            409.1998,
+            497.09722,
+            414.45863,
+            507.05722
+          ],
+          "font": "URLMJW+CambriaMath",
+          "size": 9.96,
+          "text": "."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "URLMJW+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "."
+    },
+    {
+      "bbox": [
+        212.9999,
+        504.34762,
+        398.49525,
+        515.86762
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            212.9999,
+            504.82762,
+            218.78489,
+            515.86762
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": "¡"
+        },
+        {
+          "bbox": [
+            218.3999,
+            507.14362,
+            223.20671,
+            515.18362
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            388.7998,
+            504.34762,
+            394.58479,
+            515.38762
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": "¡"
+        },
+        {
+          "bbox": [
+            393.4798,
+            506.66362,
+            398.49525,
+            514.70362
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "{"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 2,
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "¡1 ¡{"
+    },
+    {
+      "bbox": [
+        150.3599,
+        547.56754,
+        403.57749,
+        557.52754
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            150.3599,
+            547.56754,
+            403.57749,
+            557.52754
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 9.48,
+          "text": "Designresistance:Designactioneffect:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "UEIWBX+Calibri",
+          "size": 9.48
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "Design resistance: Design action effect:"
+    },
+    {
+      "bbox": [
+        222.4799,
+        554.87338,
+        466.37387,
+        573.19498
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            222.4799,
+            555.23338,
+            229.19384,
+            565.79338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "š"
+        },
+        {
+          "bbox": [
+            228.9599,
+            557.42938,
+            233.78156,
+            564.98938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "w"
+        },
+        {
+          "bbox": [
+            237.3599,
+            554.87338,
+            265.35686,
+            565.79338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=š((cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            263.6399,
+            557.42938,
+            268.46156,
+            564.98938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "w"
+        },
+        {
+          "bbox": [
+            269.1599,
+            554.87338,
+            284.29337,
+            565.79338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": ")/¡"
+        },
+        {
+          "bbox": [
+            283.9199,
+            557.42938,
+            288.43973,
+            564.98938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            405.9598,
+            561.88042,
+            411.53542,
+            572.44042
+          ],
+          "font": "URLMJW+CambriaMath",
+          "size": 10.56,
+          "text": "."
+        },
+        {
+          "bbox": [
+            411.1198,
+            557.90938,
+            415.94146,
+            565.46938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "w"
+        },
+        {
+          "bbox": [
+            419.5198,
+            555.71338,
+            427.39313,
+            566.27338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            430.1998,
+            555.70762,
+            435.98479,
+            566.74762
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": "¡"
+        },
+        {
+          "bbox": [
+            435.9598,
+            559.70362,
+            440.42957,
+            567.74362
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            440.8798,
+            562.15498,
+            446.70886,
+            573.19498
+          ],
+          "font": "URLMJW+CambriaMath",
+          "size": 11.04,
+          "text": "."
+        },
+        {
+          "bbox": [
+            446.7598,
+            555.35338,
+            457.6397,
+            566.27338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(ƒ"
+        },
+        {
+          "bbox": [
+            456.4798,
+            557.90938,
+            461.30146,
+            565.46938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "w"
+        },
+        {
+          "bbox": [
+            461.9998,
+            555.35338,
+            466.37387,
+            565.91338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": ")"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 18,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04
+        },
+        {
+          "characters": 1,
+          "font": "URLMJW+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "URLMJW+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "šw =š((cid:6)w)/¡1 . w =¡ 2. (ƒw)"
+    },
+    {
+      "bbox": [
+        256.6799,
+        604.77298,
+        306.2597,
+        614.73298
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            256.6799,
+            604.77298,
+            306.2597,
+            614.73298
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 9.96,
+          "text": "Verification:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "UEIWBX+Calibri",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "Verification:"
+    },
+    {
+      "bbox": [
+        308.6399,
+        612.82762,
+        316.85658,
+        623.86762
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            308.6399,
+            612.82762,
+            314.42489,
+            623.86762
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": "¡"
+        },
+        {
+          "bbox": [
+            314.0399,
+            615.14362,
+            316.85658,
+            623.18362
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "g"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "¡g"
+    },
+    {
+      "bbox": [
+        319.7999,
+        608.08234,
+        328.64439,
+        619.11898
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            319.7999,
+            611.07898,
+            324.23757,
+            619.11898
+          ],
+          "font": "URLMJW+CambriaMath",
+          "size": 8.04,
+          "text": "d"
+        },
+        {
+          "bbox": [
+            324.2399,
+            608.08234,
+            328.64439,
+            614.56234
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.48,
+          "text": "í"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 1,
+          "font": "URLMJW+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "dí"
+    },
+    {
+      "bbox": [
+        332.3999,
+        612.82762,
+        358.18444,
+        623.86762
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            332.3999,
+            612.82762,
+            358.18444,
+            623.86762
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": "≤1.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "≤ 1.0"
+    },
+    {
+      "bbox": [
+        319.3199,
+        620.08234,
+        329.00439,
+        631.11898
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            319.3199,
+            623.07898,
+            324.59214,
+            631.11898
+          ],
+          "font": "URLMJW+CambriaMath",
+          "size": 8.04,
+          "text": "X"
+        },
+        {
+          "bbox": [
+            324.5999,
+            620.08234,
+            329.00439,
+            626.56234
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.48,
+          "text": "í"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 1,
+          "font": "URLMJW+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "Xí"
+    },
+    {
+      "bbox": [
+        174.9599,
+        642.1321,
+        437.25176,
+        651.1321
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            174.9599,
+            642.1321,
+            437.25176,
+            651.1321
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.0,
+          "text": "Figure6.9.2Flowchartexplainingtheconceptofverificationofsafety"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.0
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "Figure 6.9.2 Flow chart explaining the concept of verification of safety"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter9"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 40,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 9"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 698,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "3746 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   R(…)  :  function for calculating limit value of structure from  material strength .w :  design response ƒ( :  individual characteristic value of action a :  structural analysis factor f :  action factor corresponding to each action (load factor) S(…)  :  function for calculating response value of structure  from action i :  structural factor (c) During design, a verification shall be carried out for every limit state that can be considered. (d) The flow chart explaining the concept of verification of safety is given in Figure 6.9.2.                    Figure 6.9.2 Flow chart explaining the concept of verification of safety Verification: ¡gdíXí≤1.0 Design action effect: .w=¡2.(ƒw)   Design resistance: šw=š((cid:6)w)/¡1  Action effect: .(ƒw)  ¡{ Resistance: š((cid:6)w) ¡1 Characteristic value of action: ƒ( ¡` Characteristic value of material strength: (cid:6)( ¡> Design Action Effect Design Resistance R Verification of Safety BNBC 2020Part VIChapter 9",
+  "raw_text": "3746 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nR( ) : function for calculating limit value of structure from\n…\nmaterial strength\nw : design response\n.\nƒ( : individual characteristic value of action\n\na : structural analysis factor\n\nf : action factor corresponding to each action (load factor)\nS( ) : function for calculating response value of structure\n…\nfrom action\n\ni : structural factor\n(c) During design, a verification shall be carried out for every limit state that\ncan be considered.\n(d) The flow chart explaining the concept of verification of safety is given in\nFigure 6.9.2.\nVerification of Safety\nDesign Resistance R Design Action Effect\nCharacteristic value of material Characteristic value of action:\nstrength:\n(cid:6)( ¡ ¡`\nƒ(\n>\nResistance: Action effect:\nš((cid:6)w) (ƒw)\n.\n¡1 ¡{\nDesign resistance: Design action effect:\nšw =š((cid:6)w)/¡1 . w =¡ 2. (ƒw)\nVerification:\n¡g\ndí\n≤ 1.0\nXí\nFigure 6.9.2 Flow chart explaining the concept of verification of safety\nBNBC 2020 Part VI Chapter 9",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

@@ -1,0 +1,42 @@
+# bnbc-part-04
+
+- [A manual control switch shall be installed in an approved location.](../records/1b/1b9e4d6b29af947c13bed399926ba0ee6a536e3a591e1849a3b15f833a57049d.json) · `bnbc:2020:p04:chapter:3:clause:3.9.7.3`
+- [A record of such drills shall be kept in writing for at least 3 years for the](../records/bb/bbba2171d7e6cf68794bcabefa29ce8c9ccb2d41713a9f599bbf0d3f29cc5605.json) · `bnbc:2020:p04:appendix:A:clause:A.7.2`
+- [A system of water pipes fitted with sprinkler heads as per manufacturers](../records/00/0015b63115add615c5263cc175582bdecdbb0e7532f3a53341069c10c8152c3c.json) · `bnbc:2020:p04:chapter:4:clause:4.2.10.1`
+- [All building constructed monolithically as per provisions of this Code as an](../records/c1/c12788dc3a95c683a2a686923ce199acf08389bae2096de586ec2bb24589113e.json) · `bnbc:2020:p04:chapter:5:clause:5.2.1`
+- [All buildings constructed for human occupancy or control areas or storages shall](../records/24/24909effcd9adbed2031ffc72aba2a6fbaaf853c070ed00ec8f9ddd73e915fc1.json) · `bnbc:2020:p04:chapter:3:clause:3.3.2`
+- [All buildings of any occupancy type and construction type as per provisions of](../records/2a/2ae0d6546c6783b85234196e01380ddbe65c0baf4082947a6c67edc75022c236.json) · `bnbc:2020:p04:chapter:5:clause:5.2.5`
+- [All control valves and fittings shall be able to withstand the pressure specified](../records/55/55998e58906f8abfad0df3c50b9ef9d8c7979baeeae6dc32fc3618d419c8aaca.json) · `bnbc:2020:p04:chapter:4:clause:4.2.11.4`
+- [All control valves shall be designed to withstand the pressure specified](../records/81/8100a281b4e7b7ef646f3f9c40894a856bb1192aab04d476454b7f78d4eb7907.json) · `bnbc:2020:p04:chapter:4:clause:4.2.3.17`
+- [All doors in smoke proof enclosure and the vestibule shall be self-closing type](../records/6d/6da29c9a1a08370ccd0f21fd5a1c4d663d58a0b64dc0bc48389da2f14a97adcb.json) · `bnbc:2020:p04:chapter:3:clause:3.13.5`
+- [All extinguishing agents other than clean agents shall be approved by the](../records/b2/b20557d3661a439498cf1560b36cc60db2a8320d22644933990acd2240ff6cd4.json) · `bnbc:2020:p04:chapter:4:clause:4.4.10`
+- [All major changes in the safety plan shall be promptly reported to Department of](../records/16/1609d47b61e4300d737fbd1bd671c3fc9826cce25a046395f3f5514a68b7529a.json) · `bnbc:2020:p04:appendix:A:clause:A.6.8`
+- [All risers shall be connected through a gate valve with a main of size equal to](../records/85/8548bb58419d85e867a0ffdad613e3fd4c612da91158f4562c2f3b37104ea3d4.json) · `bnbc:2020:p04:chapter:4:clause:4.2.11.2`
+- [All standpipes in standpipe system shall be sized so that they will provide a](../records/88/8890c6dba0350158bd1e2d9c728e6ca701841bb426ac2d7fa6d62b589a09ed98.json) · `bnbc:2020:p04:chapter:4:clause:4.2.3.2`
+- [All surface finishes shall be Class-I within the range of zero to twenty five flame](../records/fd/fdc52d4804e192b461904fa2e929d93862cd7e91c77a7e0f280a64dbf8a64a46.json) · `bnbc:2020:p04:chapter:5:clause:5.2.2`
+- [Alternate tread device](../records/8f/8fb6563b7050bf0101af0b358b2def7815d6bb8e851b7ed3f37b2b6aa74b4c51.json) · `bnbc:2020:p04:chapter:3:clause:3.10.7.6`
+- [An interior stairway conforming to Sec 3.10 and having entry from an exterior](../records/68/683d5f12b217d47d2b4b7f880c4232669491bcededdcfe859074f1965fa823f5.json) · `bnbc:2020:p04:chapter:3:clause:3.13.1`
+- [Any offsite construction, pre-stressed, pre-fabricated or steel structure encased](../records/07/07b243e0ce5086e9d811f9b20ccc1115f899986cf6713b1c5050825a8e955a95.json) · `bnbc:2020:p04:chapter:5:clause:5.2.3`
+- [Assembly buildings which contain seats, tables, equipment or exhibitions or](../records/ba/badfd9f9a4e92bfb09afbe11144a6bd6bc4e7ea14c6bf673fc4af05e2c457ea0.json) · `bnbc:2020:p04:chapter:3:clause:3.8.1`
+- [Assembly Seating and Waiting](../records/9b/9bdb4320812a955abec51f803ff1ba729666007579ce50343b65a0caa735a231.json) · `bnbc:2020:p04:chapter:3:clause:3.8`
+- [Bangla Text of Instructions (evsjvq wb‡`©kvejx)](../records/3b/3bfe23aee6e276423a56b04be6fcef52e6ed7933fd6fb3b88736b72dd8455f23.json) · `bnbc:2020:p04:appendix:A:clause:A.11`
+- [Centrally Fixed Installation Discharging Extinguishing Agent other than](../records/0c/0c23a3e0a4b281e55e9565fe8e4993f08ac6b674fd3132431b8cc8bc2f882d72.json) · `bnbc:2020:p04:chapter:4:clause:4.3.1`
+- [Chemically sensitive smoke detectors](../records/c1/c19093ba3a1e80128644fef1a9a6058b3a2a27a37cd1f97dec29f073277756d0.json) · `bnbc:2020:p04:appendix:C:clause:C.2.4.3`
+- [Classification of Construction Types](../records/29/29cd5c8603d47d2b54d11bd1c43b3bdea1a9eb3c5a96b8e9f9b47625ed76b48a.json) · `bnbc:2020:p04:chapter:2:clause:2.2`
+- [Command Station](../records/dd/dd94688d942f36fe101c3af9d597998751e70c5a021092bcf581b52cd52ac2c0.json) · `bnbc:2020:p04:appendix:A:clause:A.5.5`
+- [Connection](../records/e8/e85372d968918ffa4a55bae4925bb76912b7a7447016a393b5dd68c0d8f5fa04.json) · `bnbc:2020:p04:chapter:4:clause:4.2.11`
+- [Corridors and Passageways](../records/9c/9c230ae262f574887e86d76985705f4b62404dc089bc2a59c0959220469d2e93.json) · `bnbc:2020:p04:chapter:3:clause:3.7`
+- [Deflagration Venting](../records/cc/cce17f54b832d34ed232d12e84de06d74af43460a98417bde705585d9a37fe83.json) · `bnbc:2020:p04:appendix:B:clause:B.3`
+- [Deflagration venting is provided for enclosures to minimize structural damage to](../records/04/04ccd7eaf13b52495ee6a7c0570da5d1f7d7d9050dc9f4a919e2c92b57d4ea1a.json) · `bnbc:2020:p04:appendix:B:clause:B.3.3`
+- [Design Consideration of Sprinkler System](../records/c9/c9c64466f5507319612603e61e3215e1dfe2508f1b5ce852ce273b72d7a34b18.json) · `bnbc:2020:p04:chapter:4:clause:4.2.10`
+- [Design Considerations for Standpipe and Hose System](../records/c9/c9acaee7ab28bb761287d63030999632b77552554f9e87c142ff2c49059fd670.json) · `bnbc:2020:p04:chapter:4:clause:4.2.3`
+- [Design considerations or assumptions:](../records/35/3519b3e0831d34a0e874854684ad326a223d0e6c1b96d34b7e34f6466979e4ad.json) · `bnbc:2020:p04:chapter:3:clause:3.3.1`
+- [Design Scenario I](../records/1a/1a2f1c134ce3fe9cc233bc4b04dbdcf07ddc4d3f948d7d8f7410ff932f96cfeb.json) · `bnbc:2020:p04:chapter:5:clause:5.1.2`
+- [Design Scenario II](../records/8e/8e718c0f263827fc798c2c530b3e12cfb0aaa1da4e69ad37007fc6789c94139e.json) · `bnbc:2020:p04:chapter:5:clause:5.1.3`
+- [Design Scenario III](../records/65/65e4fa5ddd319ff9c8b1d36cd8d99af775a8a81948376b2b9d57877717fcc652.json) · `bnbc:2020:p04:chapter:5:clause:5.1.4`
+- [Detailed Building Information](../records/00/00fa7a217646f8498840df89b9df9f4eb64506f6dd3b06419c6183a12a115efe.json) · `bnbc:2020:p04:appendix:A:clause:A.9.3`
+- [Determination of precise venting requirements is difficult, as variables like rate](../records/9c/9c98c64f51dac3573751adfae1c6e055847d786f679eb613f6075898a382f4c5.json) · `bnbc:2020:p04:appendix:B:clause:B.2.1`
+- [Diameter of the standpipe termed as size shall comply with flow and capacity](../records/ae/ae40ac40244ab90569ec3399f90fa91e36fc39d904dcb853399b3e7a1c9a9e80.json) · `bnbc:2020:p04:chapter:4:clause:4.2.3.4`
+- [Different piping materials and fittings for standpipe system presented in Tables](../records/78/78891330c593b495d399be5167754d53197b1ef817080ab705aa1b252ada5a19.json) · `bnbc:2020:p04:chapter:4:clause:4.2.3.12`
+- [Direct connection to water main](../records/bc/bcb3d460e50831cd910754d3040406e6d15f12d54a6365891a70b4fca6e15638.json) · `bnbc:2020:p04:chapter:4:clause:4.2.2.1`
+- [Doors and windows used as explosion vents shall be so fixed as to open](../records/7a/7af5da5c9b83dea428fd34cf8ecf15d513fe452e4457687ef9981ef2dc0b3fa4.json) · `bnbc:2020:p04:appendix:B:clause:B.3.14`

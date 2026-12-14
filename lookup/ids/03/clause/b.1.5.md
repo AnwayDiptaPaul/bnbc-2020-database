@@ -1,0 +1,1 @@
+- [The guidelines and requirements regarding design and construction of buildings](../../../records/92/9222ad22f8b59b91c966113577a9cd92d55f464dc7893eeb87a5cd4ecf41a8f1.json) · PDF 167

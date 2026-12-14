@@ -1,0 +1,36 @@
+- [4.8.6.2 · No person shall remain in the pit while the lift is working. Adequate precaution](../records/d1/d126a3d015fbcd8eea682a46e1c08f8151a64180a4f7e8c7716ff124bc173ecf.json) · PDF 300
+- [4.8.6.3 · While the lift is under examination or repairs, suitable steps shall be taken to](../records/bc/bcb34ca7dbcb3c594d202c7e1efb8ec332deabb07873f1e0bf2f3675c7a65c3c.json) · PDF 300
+- [4.8.6.4 · No such explosive or other inflammable material shall be carried in the lift car](../records/64/64a26a8766831ac4d7c356bbe3b3d2670dd2408f551e0548558ba19bfe3e1647.json) · PDF 300
+- [4.9 · Related Appendix](../records/4f/4fa398ca6cc86bc02d4b2d5c3c2320878ebf2970e7b36caa8d8eee905265835f.json) · PDF 300
+- [5.1 · Purpose and Scope](../records/6b/6b50448080c808ee26f2867f64edf0e0a965e6af83e0ab7b4fb5da35d9feb6d2.json) · PDF 301
+- [5.1.1 · The purpose of this Chapter of the Code is to provide minimum standards for the](../records/10/105a0627b541df567d355bba3f16edcc03dc301d8318a5a159f9eabc82303e45.json) · PDF 301
+- [5.1.2 · The regulations of this Chapter also provide guidelines for water requirements](../records/41/41a0204779ea7aceda8e2b49ed41ee02c792386d820613eb2ace51fddfa716a1.json) · PDF 301
+- [5.1.3 · The provisions stated herein do not cover the requirements of water supply for](../records/9d/9dc2d96e2fe886783f2c15ac3984137e22f7d49555bee791d6e250d150e5b421.json) · PDF 301
+- [5.2 · Terminology](../records/12/12778d8526c2b74c01107b77ec69353527fd6b0c3969b3e6b641f7ef80f83e9d.json) · PDF 301
+- [5.3 · Permit For Water Connection](../records/5f/5f367083820705c6a408139be437e1ea4f231a639994ba5c2f8f777ab91a2445.json) · PDF 308
+- [5.3.1 · Requirement of Permit](../records/aa/aaf08a3d2315383f4444863153caf652f056e87dfd9f8d96bf8595ae6a6e2d2a.json) · PDF 308
+- [5.3.2 · Application for Permit (Obtaining Public Supply Connection)](../records/04/0414d960cd56b5de57f3e6fae9784a842645c8872b59bdcd4c3768ce33e77cce.json) · PDF 308
+- [5.3.3 · Application of Permit for Bulk Water Supply](../records/c8/c80b232a5a05c7226db7ec4516cd39e3696e7df19a07c2ebecdb1498dd34ccf5.json) · PDF 309
+- [5.3.3.1 · Application for individual (permission for DTW Installation) water supply](../records/4d/4dabca4bcb82c20fa6087bcfd0e46282e1e2c9e7ca645e811c2be1888b268003.json) · PDF 309
+- [5.3.4 · Justification of Requirement](../records/3d/3d06b05e28efa7a82a0cf8d8e45ff8b685624c35d9d17f2b393c3c55a3073428.json) · PDF 309
+- [5.3.5 · Permits and Approvals](../records/3f/3fbf2dcd2d951191cfcc070f74ea02bb474ddd3586dad10b9e0933ffedcf3b92.json) · PDF 309
+- [5.3.6 · Completion Certificate](../records/a8/a829654e4cb8f93ca4ab9f5aaf2d74bfb12553fbc16957e2e73b08bb5e9a9117.json) · PDF 309
+- [5.4 · Licensing/Registration of Plumbers](../records/f9/f9403ac2815d7e7d903ae9e6fc2841f066d35e8f2af618881a11ddab23257148.json) · PDF 309
+- [5.4.1 · License Requirement](../records/93/933da5253f65148bd42082b3e82f9c07ee446b6c69ffaabb5e932519a693f4d2.json) · PDF 309
+- [5.4.2 · Examination and Certification of Plumber](../records/68/6864fd31bd10f4afa0889f57370791883e4ce179b796c9893586d8c47a36f310.json) · PDF 310
+- [5.4.3 · Annulment of License](../records/7d/7d1706a3f198f973a291bbae36f9d52d83c9cb5e4dd435376953aad0689153bf.json) · PDF 310
+- [5.5 · Water Supply Requirements](../records/dd/ddb1ced15eead6110b1f04e8dca02779b9a771a2c16b4191d2bee8b7753fb7d3.json) · PDF 310
+- [5.5.1 · General](../records/15/159703cc4352905ae97ff21b8bf1a5a53a9bc705b78286e09186bdb66c0cc9c3.json) · PDF 310
+- [5.5.1.1 · Buildings equipped with plumbing fixtures and used for human occupancy or](../records/a7/a766061b8237c3a30304b2d9064c80b169ca93eec4a8e2acfa7e7cc4e39482f6.json) · PDF 310
+- [5.5.1.2 · Non-potable water may be used for flushing water closets and urinals provided](../records/97/97725797eb35bd718db65b9cfb211d284fe675e911ce2afced3512aed10d3206.json) · PDF 310
+- [5.5.2 · Water Requirement for Domestic Use](../records/78/780547ff33a17c306e5fe2400f80edca9b26363da1e7c894e31068cdb900f6bf.json) · PDF 310
+- [5.5.3 · Water Requirement for Fire Fighting](../records/59/5986ebbf07d88eca34028cc1928fb89cf6ceb9dcb77da2d0d2f6948a5a69031a.json) · PDF 315
+- [5.5.3.1 · The Authority shall make provision to meet the water supply requirements for](../records/1b/1b86c9044b1903036cb1d5f144f0573823d926d615b53039bdd1a5b50d757438.json) · PDF 315
+- [5.5.3.2 · Provision shall be made by the owner of the building for water supply](../records/f3/f3da18209770b07591308a5bb7bbedaa69a877bd554ff9f371ef62dc5094fd39.json) · PDF 315
+- [5.5.3.3 · The requirements regarding water supply in storage tanks, capacity of fire](../records/f4/f43b65f151e965eb2015c2d590f5dfd8544b5aa14b9d515f539fa8494562ae45.json) · PDF 315
+- [5.5.4 · Water Requirement for Special Equipment](../records/9e/9e48ebfba7ab5a9e90eae5ffcfcd42b6995e1fbeb1d92891a7987167a64d2f59.json) · PDF 315
+- [5.5.4.1 · Water supply in many buildings is also required for many other applications](../records/98/98cfc8e0ce11adaf2d1046d42f0520e859a1b4b4290f2311e88b2fba8e813063.json) · PDF 315
+- [5.6 · Estimation of Demand Load](../records/5e/5e8910c8cf996c11ccaced47e7b1370e37adaa9ee4a22ed5f1a63260b8d473fc.json) · PDF 315
+- [5.6.1 · Estimates of total water supply requirements for buildings shall be based on the](../records/bc/bc7ee40436fd386da59b749290f23a8adae3906fb3477b745dc65d72f34a3564.json) · PDF 315
+- [5.6.2 · In making assessment of water supply requirements of large complexes, the](../records/07/0728345cea7550f007dd83ff8167f9cb0f5194bc7e44c29a00de0d29723e9eec.json) · PDF 315
+- [5.6.3 · For residential buildings, the requirements of water shall be based on the actua](../records/fe/fe5c963685a8814adbaa6d01b83e8e0ce0f3fee00449d62a42bb771556454089.json) · PDF 316

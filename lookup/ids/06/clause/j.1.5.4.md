@@ -1,0 +1,1 @@
+- [Effect of haunches shall be considered both in determining the moments and in](../../../records/de/defbd5f4ec244f5fdd036a7a684747db8b46846cc05e42a6622ea605cd1bd65c.json) · PDF 1232

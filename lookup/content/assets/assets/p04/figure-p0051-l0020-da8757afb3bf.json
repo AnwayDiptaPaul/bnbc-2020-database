@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    125.9999,
+    616.7817,
+    486.0497,
+    626.7417
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 2,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 20,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p04:figure:4.4.2:at:pdf-0051-line-0020-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "4.4.2",
+  "official_reference_id": "bnbc:2020:p04:figure:4.4.2",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 4,
+  "pdf_page": 51,
+  "raw_line_sha256": "f811a0efa83282484617ce3fe05313a3138baaede8b49245bc574430d56ca5b2",
+  "raw_page": "raw/part-04/page-0051.json",
+  "raw_page_sha256": "28ad5a983e9e9bff07bb85c0e475a03778e7eebe53f7aaf6c0d344634ffd0b9b",
+  "raw_text": "Figure 4.4.2 Typical diagram showing required static head of gravity roof tank with",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p04/figure-p0051-l0020-da8757afb3bf.png",
+    "pdf_page": 51,
+    "pixel_bbox": [
+      377,
+      1019,
+      1459,
+      1881
+    ],
+    "pixels": [
+      1082,
+      862
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "2001f3f281ff3a9b6e07af1c940fc2f1e2a84f139a93ae0c5920a319838a25f9",
+    "source_pdf_sha256": "424375fd72f2db6f01111398a41fb13c88d841323299c34d3d49bdba53464a05",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p04",
+  "source_pdf_sha256": "424375fd72f2db6f01111398a41fb13c88d841323299c34d3d49bdba53464a05",
+  "source_region_bbox": [
+    125.9999,
+    339.84,
+    486.0497,
+    626.7417
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p04:chapter:4:clause:4.2.2.2"
+  ],
+  "text_offset": 0
+}

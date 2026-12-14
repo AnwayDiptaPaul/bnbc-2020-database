@@ -1,0 +1,1 @@
+- [For design of beams built integrally with supports, the use of moments at faces](../../../records/44/44c8fe201406bb16e79e38b8eae58135cb77a43840fe7816d7b4551b697c3462.json) · PDF 1232

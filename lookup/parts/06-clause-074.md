@@ -1,0 +1,36 @@
+- [10.15.8 · Members under Combined Forces](../records/b1/b1cd0e211569e96139c0b435989f10454a8d1b10e01ce694cb101fd269fda4b1.json) · PDF 926
+- [10.15.9 · Connections](../records/24/24c7bd37996e36a8911036e09dc888ebc86d2404aed92e26a8acf71d2227e475.json) · PDF 927
+- [10.16 · Design for Ponding](../records/e9/e93b5217003b074a3fc5dc10b855746905eee178b542e3fce8f73a80623ec931.json) · PDF 927
+- [10.16.1 · Simplified Design for Ponding](../records/64/643f1f78ef2e88116a8a09278b9fc09c836a6d2342acf70c4c9894ee9b678807.json) · PDF 927
+- [10.16.2 · Improved Design for Ponding](../records/3d/3d7b658222768d7465dcc8117dd63c58c98909aa78e5f8c223b3a91d6171d180.json) · PDF 928
+- [10.17 · Design for Fatigue](../records/cd/cda7baaafbb855a27dabe87ea29e532e75ac702c63de72b0c5a53309d2e5a168.json) · PDF 929
+- [10.17.1 · General](../records/9b/9ba65306e238d965dd9c4638eebedc98b429ba11fb364f42188c27cf835c8baf.json) · PDF 929
+- [10.17.2 · Calculation of Maximum Stresses and Stress Ranges](../records/1a/1ad716fb171b127ac7aef2e6b0d42d25b128953b438b1795d0481c472d45edc9.json) · PDF 929
+- [10.17.3 · Design Stress Range](../records/b7/b7128775eb49064546d7920c9ffc5c789f900da1129ac5e237799855c117b516.json) · PDF 931
+- [10.17.4 · Bolts and Threaded Parts](../records/5a/5af15ab4dc5e57e01460723bfc989170b665344c93359b04da2e610d44123ae1.json) · PDF 933
+- [10.17.5 · Special Fabrication and Erection Requirements](../records/13/13e0ffe611f448bce0a27aeda773a0617892711cd2b39b8f1fd0c0ae9c2c52cb.json) · PDF 934
+- [10.18 · Structural Design for Fire Conditions](../records/6c/6c548e14bae4e71de17dfb7f9d358b8e8b29d295f42458749a62dd24d6128481.json) · PDF 947
+- [10.18.1 · General Provisions](../records/cf/cf80aae6bbca9897e799de7fa1a8d1d91b76a5df5d7aa06adff29db4f81ebe37.json) · PDF 948
+- [10.18.1.1 · Performance objective](../records/47/475d0915d101a425779420fc6ad485219a056acbdd48367af2633b7c1243bdaa.json) · PDF 948
+- [10.18.1.2 · Design by engineering analysis](../records/70/70f10cd437af5ca9284fc6257d05c74ca9aa4c20d00321f73aa2c5a29ba12fc0.json) · PDF 948
+- [10.18.1.3 · Design by qualification testing](../records/5d/5dda5088eab28e031762217befc93de02b74cd0e40a1571fe282f2c51eb37d86.json) · PDF 948
+- [10.18.1.4 · Load combinations and required strength](../records/f8/f8b0c697ab0bcfef48204234cfc69c9cd535d38689e1bfa85154363b1ecfbc28.json) · PDF 948
+- [10.18.2 · Structural Design for Fire Conditions by Analysis](../records/d3/d32805880971692d151d5036879faa21c074863fe08a8e7b16003e52d189948b.json) · PDF 949
+- [10.18.2.1 · Design-basis fire](../records/70/70190a9017967422e03b810f40007bbb6d6d6e7e8ed52b4a42d17195673a119a.json) · PDF 949
+- [10.18.2.1.1 · Localized fire](../records/ca/ca1168109df8597eb99e8d47dbda89d538a7f7a32f1a64bb95bd153e18efc2c5.json) · PDF 949
+- [10.18.2.1.2 · Post-flashover compartment fires](../records/7e/7ee2e8a662d92b7f7b837a91dc7008aff3f9e700ad48a17a818b2be6f1dd8b4b.json) · PDF 949
+- [10.18.2.1.3 · Exterior fires](../records/ba/bac21df258aeb1a9292646a49f3cdcd1cc4e2a6699ac27a123005d5857f9c500.json) · PDF 950
+- [10.18.2.1.4 · Fire duration](../records/c3/c3c4b15b26cfed91c83c5afc97fb1709b65d24e3c2f83bb5ef3211700191afca.json) · PDF 950
+- [10.18.2.1.5 · Active fire protection systems](../records/7d/7df9770b2694dc456292c55ef5e7c9c84f1abb5c5a22b16b66a96b7cfd88f085.json) · PDF 950
+- [10.18.2.2 · Temperatures in structural systems under fire conditions](../records/15/15a6bd99815f9437b76c4e0841ade5f202ded7e6622e28d0f238e345df7d3ce7.json) · PDF 950
+- [10.18.2.3 · Material strengths at elevated temperatures](../records/39/39fa0659f9db7d432c194500cd2f5d36464a93ddd46be0685982fdf8be19c163.json) · PDF 950
+- [10.18.2.3.1 · Thermal elongation](../records/fd/fdd93b4d2b48333fde69da21765aa6a04c33d629a123e5bf3647507c7f4897bd.json) · PDF 951
+- [10.18.2.3.2 · Mechanical properties at elevated temperatures](../records/27/276918b0712a0f0ed0d699c5e41086c43ec690400a4f482846b3ca7917a18a9e.json) · PDF 951
+- [10.18.2.4 · Structural design requirements](../records/47/47a85fae3f892c4e15152f5ce92b24f1a9cb84223284421332fceb9ab3c3a865.json) · PDF 951
+- [10.18.2.4.1 · General structural integrity](../records/3b/3b0d883d3475fed1b96c6e25ebbfec21be6518b01484905f83cba1b17d31b01a.json) · PDF 951
+- [10.18.2.4.2 · Strength requirements and deformation limits](../records/84/8429a0b8938890b1caa04f491ad885dc82ed75edc9df4df0a71dcac10016ab26.json) · PDF 952
+- [10.18.2.4.3 · Methods of analysis](../records/90/9080dd2e6d3d52493e347a1a5b5ff002533ad72250604c6689930bbcd7361d25.json) · PDF 953
+- [10.18.2.4.4 · Design strength](../records/94/944e8e90af10bc9a4740b917aebc718fc20c49130b51b59bb3c990e3154264e5.json) · PDF 954
+- [10.18.3 · Design by Qualification Testing](../records/52/52c4d65eb265acb4ed547246fba2f9777c9cce0db35db3c80eeb966b2297b827.json) · PDF 954
+- [10.18.3.1 · Design strength](../records/3c/3c593cb6992b7a7bb31589385d30889f79f29596665ca56ad92ec8151a27f99d.json) · PDF 954
+- [10.18.3.2 · Restrained construction](../records/6c/6ca9d4aae53db6c681594c694f87d9e05745c65b374a7b47d9a4ae49f724e4d2.json) · PDF 954

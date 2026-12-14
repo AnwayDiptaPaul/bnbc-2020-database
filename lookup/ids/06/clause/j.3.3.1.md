@@ -1,0 +1,1 @@
+- [Design of cross-section subject to flexure, or to axial loads, or to combined](../../../records/b0/b03ea568ffd25e13424ed8693770af077b9274d701843a531a21308f046d91ac.json) · PDF 1246

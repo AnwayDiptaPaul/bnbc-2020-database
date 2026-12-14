@@ -1,0 +1,29 @@
+{
+  "label": "Figure 6.2.23",
+  "pdf_page": 134,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/03/p0134.webp",
+  "reconciled_grid": "layout/03/p0134-grid-01.json",
+  "grid_review": "The extracted grid loses the epsilon variables and the triangle row. The corrected dataset retains both polynomials in squared, linear, constant order.",
+  "coefficients": {
+    "square": [
+      4,
+      -5.9,
+      4
+    ],
+    "triangle": [
+      3.4,
+      -4.7,
+      3.4
+    ]
+  },
+  "basis": "Coefficients multiply epsilon squared, epsilon and 1 in that order. Epsilon is solid/gross area of one tower face in the segment.",
+  "notes": [
+    "Use the solid face area projected on that face as Af, for each segment.",
+    "Coefficients apply to angles or similar flat-sided members.",
+    "For rounded members the multiplier 0.51 epsilon^2 + 0.57 is permitted, capped at 1.",
+    "Choose wind directions yielding maximum member forces and reactions. For diagonal wind on square towers use multiplier 1 + 0.75 epsilon, capped at 1.2.",
+    "Compute loads on appurtenances using coefficients appropriate to those elements."
+  ],
+  "verification": "Read the two polynomial rows and six notes including the notation from the rendered figure."
+}

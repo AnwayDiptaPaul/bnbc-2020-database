@@ -1,0 +1,36 @@
+- [1.3.29 · Location of Distribution Boards](../records/ff/ff1aaf16e0271a33c87da34aac8d429b87c042b2220d3b7a7e3cf087c6fd22a6.json) · PDF 90
+- [1.3.30 · Over-current and Short Circuit Protection of Circuits](../records/9f/9f0e3a1389d734d61fb1ece72095346af87438a95695a59bd68d1eaa998172c1.json) · PDF 91
+- [1.3.31 · Fire Alarm and Emergency Lighting Circuits](../records/d9/d994deeb29b9c7a5e8d548c8f31afc7331104d44a14d57cf2139835dc31441c2.json) · PDF 91
+- [1.3.32 · Earthing](../records/9e/9e549894f19ae2e75527b87827cd29f8d49fe05b1e2fbcc38d4bff88468ec744.json) · PDF 91
+- [1.3.32.1 · General](../records/95/952231cf8ab80f6fd874f2854ffd90dd4fbdf16d59b393e964e34cb08ff2bedb.json) · PDF 91
+- [1.3.32.2 · Earthing used in electrical installation for buildings](../records/0b/0b098f95a07669459fb7d483017782b0f570dcfcde44585c3bb17d6d278623e9.json) · PDF 91
+- [1.3.32.3 · Arrangements of earthing systems:](../records/dc/dcd721e1fe96a2336a4ebe34b58299861b966911f11ff6f9eff398325dee2ab1.json) · PDF 92
+- [1.3.32.4 · Integral parts of an earthing system](../records/ec/ecd14d6565c43e774dbb11062cf0d167c817ee09cfc1931702f433aed5d25739.json) · PDF 93
+- [1.3.32.5 · Earth continuity conductors (ECC)](../records/ff/ff29125826bf78640fcd088d7309462e1d77007fb4306283c5b21b45c17a1f0a.json) · PDF 93
+- [1.3.32.6 · Earth lead cable/wire](../records/20/20ff715cf78f3157d610441cc53ad584bd00790665299d59d88cb95b0f06c8d8.json) · PDF 93
+- [1.3.32.7 · Earth electrodes and their installation](../records/70/70a33d7ca5975791fcfd63f8cad760c1deca9dd9c45d117a0e894b55218ea36d.json) · PDF 95
+- [1.3.32.8 · Brass clamps/terminals on earth electrodes (earth electrode clamp)](../records/dd/ddd8d8cb7e3537749e997954f51963fff7bc471fc889cf2a1838cb0e2c93942c.json) · PDF 97
+- [1.3.32.9 · Earthing busbars](../records/4e/4ed00b8959f77586ca4be9cb7a326fe6181584fcad49e64c090f778d57036ac9.json) · PDF 97
+- [1.3.32.10 · Earthing pit](../records/ad/add7d71103b14217f1bb287ac1ae239d7c34fc6419079dffe7b68cb62148bbf7.json) · PDF 97
+- [1.3.33 · Lightning Protection of Buildings](../records/b0/b0c772fa8b31c2b5c336209ba1db0cac93a4d71fac312eb73238a8a82cbcd4aa.json) · PDF 98
+- [1.3.33.1 · Degree of Isolation](../records/46/467a533081bfd493ac4ee61a52da04ea7138647e9289b8f2a1403393cbfccf5b.json) · PDF 100
+- [1.3.33.2 · Type of terrain](../records/72/72cd7b2cbcde98df7cedc0668dd043aa4406769d49f267fcc6f3870d24176b41.json) · PDF 100
+- [1.3.33.3 · Height of structure](../records/ea/ea295462a451b4925bc0bd104a800789a61fd94e11c62fabc6e0c7db6e6a4baa.json) · PDF 100
+- [1.3.33.4 · Lightning prevalence](../records/cf/cf42889c894fb64d02abf7d3c542e252e1813ca2dabf341567bf885aef3f335b.json) · PDF 100
+- [1.3.33.5 · Risk assessment](../records/18/18461d5a24ee8b8eca77d3bd008aeb24ff63783ab54aa87a48426ee045b3a2b0.json) · PDF 100
+- [1.3.33.6 · Integral parts of a lightning protection system](../records/e6/e6b847601b87e878741cec19c112d55d4f9142695def668d6aec4ef99a19eb0c.json) · PDF 100
+- [1.3.33.7 · Number of lightning arrestors required and their installation](../records/95/95d2a0fec1692b03c60b3defd2072183249c69cf3c708ccaaaae4a8e2a993dd7.json) · PDF 102
+- [1.3.33.8 · Protection zone](../records/f2/f2dc40035fdae84576dc6c179562a23a61eb6d267831687329f8806a2570e4eb.json) · PDF 103
+- [1.3.34 · Telecommunications in Buildings](../records/1f/1f11ecc239004d44627570cf3c17ee7d85798a900b0945136190a78fe6ee9a0c.json) · PDF 106
+- [1.3.34.1 · General](../records/66/66ead8ae36d3a32a740bf9e7fcadcc9a6e72477b2788fcfa9406a898cf12229f.json) · PDF 106
+- [1.3.34.2 · Concealed telecommunication cable wiring](../records/6a/6a4dd25a2984dae57e9623873495b9da4f25788be8f84fdcd5063c356e586a95.json) · PDF 106
+- [1.3.34.3 · Surface telecommunication cable wiring](../records/62/62cd89e2c85497fa93eef03bd688309d3296fe8f353870489fbf1c89d297dc0e.json) · PDF 106
+- [1.3.34.4 · Telecommunications outlets](../records/18/18173409e3993df3e8b708a9846d4350bb9b2e1dc0489550e457a5c6dfe87236.json) · PDF 106
+- [1.3.34.5 · Telephone DP room, patch panel room and digital PABX room](../records/a9/a94df4a3434d479e445b81273432f0c874652a2ecb0cb226bd3030de825c32df.json) · PDF 107
+- [1.3.35 · Television Antennas/Cable Television system](../records/9c/9c1860bd003addffd282ac4c5ab0dab758660be71df149f7b4e6d76e98387356.json) · PDF 107
+- [1.3.35.1 · Cable work for television antennas/cable television system](../records/17/1787c53f869a0576638d47a8e60ff31d23f3422be34d7cf5085b79045f6f010e.json) · PDF 107
+- [1.3.35.2 · Television antenna outlets/cable television system outlets](../records/04/0420dd8c9e4aa69fcc26c1035ee34580dc6afcf439e4baf96909bc2cd2a2cf4b.json) · PDF 107
+- [1.3.36 · Data Communication Network for LAN and Internet Services inside a](../records/98/9839774c7a37a0605c1a56d85a4ed401d6da50f079b2d9d117661e2213325d8f.json) · PDF 107
+- [1.3.37 · Fire Detection and Alarm System inside a Building](../records/0b/0b308e160cd3ae38c2a8b656d134df6d0c02d15336000f357c52434b08510c49.json) · PDF 108
+- [1.3.38 · CCTV System inside a Building](../records/5a/5a92e938a38c2fd6ff8cc96bb3b6d311f8ed4f46d38fc325262a6afbf95e08fa.json) · PDF 110
+- [1.3.39 · Design and Installation of Access Control System](../records/c1/c1f08c5a5d41c0ef75579b5e1b6a89a0c00bb46db797da2b435dc9f5999a65a3.json) · PDF 110

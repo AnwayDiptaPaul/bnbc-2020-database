@@ -1,0 +1,36 @@
+- [6.10.3.1 · Distribution of forces that are perpendicular to the plane of members](../records/3c/3c6eea2caf3d7afbc5c8fdea2bdcb95caac4d27253b7598b390144a625d2e4a3.json) · PDF 517
+- [6.10.3.2 · Where the system behavior requires in-plane forces to be transferred](../records/5f/5f8b30874007d7e7641bb82202aa03eb608072806fc423c202d6ce1ab7376f8e.json) · PDF 518
+- [6.10.3.2.1 · In-plane force paths shall be continuous through both connections](../records/f0/f09b2dfdc547b7223a69269790ce0ee4a09d86d3912a66218a8fcab75fd21aff.json) · PDF 518
+- [6.10.3.2.2 · Where tension forces occur, a continuous path of steel or steel](../records/93/939367666146424c35ca768cf01c9fa55653162a0b93e6e79db8bbdda7e35ece.json) · PDF 518
+- [6.10.4 · Member Design](../records/f3/f35b5b3de6ba00668fbf833ded3da45f7ec3aaf73fcbfeb9b78a30f7a318b864.json) · PDF 518
+- [6.10.4.1 · In one-way precast floor and roof slabs and in one-way precast,](../records/77/77cfac1781bed45155cee3f9e1849b9943e2c56c5351a6e976a684429e1fc55a.json) · PDF 518
+- [6.10.4.2 · For precast, non prestressed walls the reinforcement shall be](../records/15/15ec71a850c3845c4d12998c78ffdf6e25242c17cbb9d7670623bb4638193cbb.json) · PDF 518
+- [6.10.5 · Structural Integrity](../records/c8/c84ca3cd02d11a5932d4e9dee96358eb88d2523c2396861bb77b4f56476c7e28.json) · PDF 518
+- [6.10.5.1 · Except where the provisions of Sec 6.10.5.2 govern, the minimum](../records/f8/f8d7f15e4e3d36773365840800586bf6933390d70708f6ed320af100a4a15c34.json) · PDF 518
+- [6.10.5.1.1 · Longitudinal and transverse ties required by Sec 8.1.12.3 shall](../records/07/0794b83a57fb2f483acd7c00a6a2d8219f2144a0c73f4298888ad5e62ea9deb8.json) · PDF 518
+- [6.10.5.1.2 · Where precast elements form floor or roof diaphragms, the](../records/d0/d09c0b6a8471db498eb010fa6715abfd8ae66c7717d6d82156ecfa60fd24b673.json) · PDF 518
+- [6.10.5.1.3 · Vertical tension tie requirements of Sec 8.1.12.3 shall apply to all](../records/97/973205f0b1dca8f76891338575e416b6a466d93677ab10e8a4f66db878f2fd78.json) · PDF 519
+- [6.10.5.1.4 · Connection details that rely solely on friction caused by gravity](../records/43/43a733d623a1dbc3feb1fdcd253db9bedeca877c4c129e623ca5da529435590c.json) · PDF 519
+- [6.10.5.2 · For precast concrete bearing wall structures three or more stories](../records/12/12eadd4b42b362f86a763b5e1768f7d5f7ad570d181be294cf8a123bd16f04e2.json) · PDF 519
+- [6.10.5.2.1 · Longitudinal and transverse ties shall be provided in floor and roof](../records/20/20cf93963a4b3b6e78755a6a003d8c2736cdb7f1260cc0ea620d8f25feb901f0.json) · PDF 519
+- [6.10.5.2.2 · Longitudinal ties parallel to floor or roof slab spans shall be spaced](../records/a8/a83b2014cff3225d7c710a1b6533fd1ae9d4db6954b70a79ed4315587ad26404.json) · PDF 519
+- [6.10.5.2.3 · Transverse ties perpendicular to floor or roof slab spans shall be](../records/91/919ef94398d9da0d25284658a81a59a18040847a08f798952bbca235a12cf211.json) · PDF 519
+- [6.10.5.2.4 · Ties around the perimeter of each floor and roof, within 1.2 m of the](../records/39/39511f8edfc96966487afc6e20989684bf31773b5cb8c5b364d37d9f63b1b99d.json) · PDF 519
+- [6.10.5.2.5 · Vertical tension ties shall be provided in all walls and shall be](../records/05/05157df1b12c13bbee7a765fa9a519c8fc01bd30ad6cc76654c9faa31f5fd0a1.json) · PDF 520
+- [6.10.6 · Connection and Bearing Design](../records/75/75442526d3b46330b018a4182c9961992c0f2a441e6302e34f119784b0ab5cbd.json) · PDF 520
+- [6.10.6.1 · Forces shall be permitted to be transferred between members by](../records/c2/c2d210d04ed4696e4c56179165377bd1d2f72f708a4149be14a1d1ff9aee17b5.json) · PDF 520
+- [6.10.6.1.1 · The adequacy of connections to transfer forces between members](../records/6a/6a98340a1e14ef82ccb526810670b7d026685ccabad94f6014686d5f2d6bf602.json) · PDF 520
+- [6.10.6.1.2 · When designing a connection using materials with different](../records/a1/a156141f6d55122c60d12b1588666e0fd90faed3f3c125bb897f26c5dd43297d.json) · PDF 520
+- [6.10.6.2 · Bearing for precast floor and roof members on simple supports](../records/b0/b08668ee0070317ba0ba7e0f1ea110a823952d6504877270fbe475c8ba56b692.json) · PDF 520
+- [6.10.6.2.1 · The allowable bearing stress at the contact surface between](../records/e8/e82de49102cad42c67bdd06cca3298d155722ad98e03f04aa429e586938e1059.json) · PDF 521
+- [6.10.6.2.2 · Unless shown by test or analysis that performance will not be](../records/cd/cdeafc1787196b5e123b8c52278286290d821a326131d2fd0b22673263b311d7.json) · PDF 521
+- [6.10.6.2.3 · The requirements of Sec 8.2.8.1 shall not apply to the positive](../records/ab/ab8276e9dc1d5abdd70226513c8d2ccf9899e5888def782c9f924c3135bdcba0.json) · PDF 521
+- [6.10.7 · Items Embedded after Concrete Placement](../records/c5/c5885f5cdb5583f181476484ad8f05b17162ae80f78ee93e77589e40a81ede22.json) · PDF 522
+- [6.10.7.1 · When approved by the designer, embedded items (such as dowels or](../records/0c/0c89a27fc0de331020dd176e49bf5486992765a97bccbc37d4f64cc8eba2f391.json) · PDF 522
+- [6.10.7.1.1 · Embedded items are not required to be hooked or tied to](../records/73/73bdacd04c83f294005179df8d558164658eaa24b16c2515b27e0cae76187d42.json) · PDF 522
+- [6.10.7.1.2 · Embedded items are maintained in the correct position while the](../records/d9/d9bb2ae6f8e637f59729459f1e008783bb83945d560390e1f250b3d9a003cfcd.json) · PDF 522
+- [6.10.7.1.3 · The concrete is properly consolidated around the embedded item.](../records/26/26782a4c9c58ca10ef1eb7a699929cdaae8af1f94f924931f57e86d7dd2892f0.json) · PDF 522
+- [6.10.8 · Marking and Identification](../records/1a/1a35f8dc80454ff86c544c68d0f64a112f35cf42e7b2e848b34d7705bc5490a4.json) · PDF 522
+- [6.10.8.1 · Each precast member shall be marked to indicate its location and](../records/fb/fb0c372420b1c39b7278cbb6d5d12ce31558c9fbd258f2111cc0692cdd50e610.json) · PDF 522
+- [6.10.8.2 · Identification marks shall correspond to placing drawings.](../records/e3/e334b9ea4202a92c29255c4b0b08f44b4a499d0184c3c1350a1488febf794220.json) · PDF 522
+- [6.10.9 · Handling](../records/4c/4c4abfb609061e6d630016d54c55109897f36226e41d7a5acf1501f2a7ed68fe.json) · PDF 522

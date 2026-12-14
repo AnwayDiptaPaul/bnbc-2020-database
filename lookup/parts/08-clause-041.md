@@ -1,0 +1,36 @@
+- [8.2.5.7 · Building Structure: The building shall not be weakened by the installation of](../records/25/2598bc55d500e5ea12d93a1b8cecbd141308f99f087f347a481c01996cf3f744.json) · PDF 428
+- [8.2.5.8 · Piping Supports: Gas piping in buildings, shall be supported with pipe hooks,](../records/7c/7c6559f34ebe972e715258bb331e6017644be6dd4d941260c924f0cd36c261fd.json) · PDF 428
+- [8.2.5.9 · Piping Entrance to Buildings: When gas pipe enters a building through a wall](../records/4d/4dc311853348a52ed07f1dd17db4c059c902787cc8f9ded42d7bd08ee97449be.json) · PDF 428
+- [8.2.5.10 · Piping in Floors: Piping in solid floors, such as concrete, shall be laid in](../records/07/07adf3c53f92a7dce4ab60b2283e5c1776d9bd6a83bbf35829bdd8247e6d2dac.json) · PDF 428
+- [8.2.5.11 · Single pipe without joints shall be used for wall crossing in any building.](../records/64/640d9deacf6b50b62b2a7d79626d2600bd49f86b4a114bd7aee6588ca31ab18f.json) · PDF 428
+- [8.2.5.12 · Changes in direction of gas pipe shall be made by the use of approved fittings,](../records/97/97dcf6e2624aa1b31ebe3fe4663d32f883f42e340bd2a50c30cd58874bd3db60.json) · PDF 428
+- [8.2.5.13 · Gas piping inside any building shall not be run in or through an air duct,](../records/4c/4c3ff51abfdab77330093caea10a0c2e27a8f46b6c9be98442b87cfc0bb938f0.json) · PDF 428
+- [8.2.5.14 · Provide Drips where Necessary: A drip shall be provided at any point in the](../records/ba/bad205103b4d9e08499e8bf4d44bd8bc38e09406fcbf279a644d89fe04318837.json) · PDF 429
+- [8.2.5.15 · Cap All Outlets: Each outlet, including a valve or cock outlet, shall be firmly](../records/3e/3e855c8c6392bce8bb9d725c0c0001da1458fdde478f5c75735b413d468edc23.json) · PDF 429
+- [8.2.5.16 · Prohibited Devices: No device shall be placed inside the gas pipe or fittings th](../records/2c/2c1640bba98c37a0dc58dde65a23e60a3201b1ddafb5f58a7f40559e482bdfda.json) · PDF 429
+- [8.2.5.17 · Branch Pipe Connection: All branch pipe connections and outlets shall be taken](../records/e8/e812d7aca7061647f5ec016a9c6af513d04cf5762a877df8626ecda151aa61be.json) · PDF 429
+- [8.2.5.18 · Electrical Bonding and Grounding: The gas piping shall be electrically](../records/e6/e66a7c247d03867783d107c23e4491ab653a8a6db2ba749efbd53e51c5684fb1.json) · PDF 429
+- [8.2.5.19 · Distance from Electrical Wiring: The distance between the gas piping and](../records/05/05275584bd0f3071eaa4425a77eb4ebfeb9c87c79e044832a822ea5e560fb6c5.json) · PDF 429
+- [8.2.5.20 · Distance from Steam Piping: The gas piping and steam piping, if installed](../records/af/afa3d9662a024b8fb69d063a66fda0017e751d7bc51aa8f9dacc473ab2e99be9.json) · PDF 429
+- [8.2.5.21 · Gas Piping to be Graded: All gas piping shall be graded not less than 1 in 750](../records/d6/d687edaae03abb44cfa7adaf94adfa19e1e31c23e1af164240f4b7795648f508.json) · PDF 429
+- [8.2.5.22 · The gas piping shall be painted red in order to differentiate it from other pipi](../records/e4/e4804c8fcf37c28a1a65b1ae4f358a045cbf85fcec6dd79f9bc8cb5c231899a1.json) · PDF 429
+- [8.2.5.23 · Documentation shall be maintained for all gas supply installations.](../records/b7/b76ef56ab207511255bbec4095968b9b7d3311e21b8bb2aeba629d8810a39bfb.json) · PDF 429
+- [8.2.6 · Pressure Regulators](../records/88/8830cd45e7cf54060e6ae869f3489d98dbc22abfca7bb0aed49713c8b73ef138.json) · PDF 430
+- [8.2.6.1 · Where the pressure of gas supplied to domestic installation or other low](../records/18/18898b70acbdeec11178de1338d345afae022aa199951480a37db9fb99da29b8.json) · PDF 430
+- [8.2.6.2 · If installed inside a building, the regulator shall comply with the following:](../records/bf/bfdcb4d3944c4ac5c1975754f85aa5a7c91559d29483dae25df24bd730ce3c79.json) · PDF 430
+- [8.2.6.3 · If any of the diaphragms of the regulator ruptures, the gas shall be directed to](../records/3d/3d67a313ae0e2690a6f8a107405131c2f4effb083f2979a1a98cb9d742128756.json) · PDF 430
+- [8.2.6.4 · If the gas pressure at the outlet of the regulator falls below 50 percent of the](../records/8f/8ff2e927a251a6ad41b52044f747b0dbf18ec29063c037bb517edbc3c99697ea.json) · PDF 430
+- [8.2.6.5 · In the event of malfunctioning of this safety device, a supplementary device](../records/13/13d2d15daafe8f9bd514b85ed32465b15a8a27e9bf66a5eea203d8d743f3c07b.json) · PDF 430
+- [8.2.6.6 · The gas supply company shall ensure that the heating value and supply pressure](../records/18/18fc75fa2955549338a9efb5a3a6adf9dbf0c04bc0b2bd506c1c7fee8a03376c.json) · PDF 430
+- [8.2.7 · Service Shutoff Valves](../records/c4/c495d56f2d43e9de876f947af7a73c774a4948dfb6dacd93f06bacc3e5857aec.json) · PDF 430
+- [8.2.7.1 · Service shutoff valves shall be provided on all new services including](../records/be/bef841929abe29a3f6f3c91702f53b52dba0fd5e53d100aa5de3c64108027316.json) · PDF 430
+- [8.2.7.2 · Service shutoff valves shall be located upstream of the meter if there is no](../records/25/25223067dea8f86e0003b8bf42872a33241286d3832f7900547caea353abfd38.json) · PDF 430
+- [8.2.7.3 · All gas services installation operating at pressure greater than 3.45 kPa shall ](../records/d1/d15561cd5b9a8753cc5f842c5a2797a1821614a7840d2d89b3612aaf9215a50e.json) · PDF 430
+- [8.2.7.4 · Underground shutoff valves shall be located in a covered durable kerb box,](../records/eb/ebd299684e23558faef576162a175ebad3f5dd58beadc01c26a734653ab6d019.json) · PDF 430
+- [8.2.7.5 · Every gas outlet shall have an individual shutoff valve. The shutoff valve shall](../records/0f/0f92418677794920bb1dd7e390c5989a4b24d6b3465165bdbc35a6b6ba541beb.json) · PDF 430
+- [8.2.8 · Existing Work](../records/30/3042ad89da7bcef34f1bf4b844f4767412f676f321954c6976f802f838baa285.json) · PDF 431
+- [8.2.8.1 · Nothing herein shall prohibit the continued use of an existing gas piping system](../records/80/80685adb1f4807e3a54d98216aaa30d8b23694176f62e7f11160aa10f4fd8f17.json) · PDF 431
+- [8.2.9 · Inspection of Services](../records/68/689718e495f98e5b17b67ab0b06b88c12af4fb2a14a9e606caeff584e4e653fa.json) · PDF 431
+- [8.2.9.1 · No person shall use or permit the use of a new system or an extension of an old](../records/2d/2d2555fa63a9fd47731e5eccea32333b615edfd19d43cfb38711b25386c0dd2e.json) · PDF 431
+- [8.2.9.2 · Test of Piping for Tightness: Before any system of gas piping is finally put in](../records/b5/b5dcbe3c20005e369209142bbdc6d6573f44eb7d254d9117f70235adb3e0126b.json) · PDF 431
+- [8.2.9.3 · Before appliances are connected, the piping systems shall be tested at a](../records/96/964a4be787105e53d198214ab8d18197f6bc0afad8eb23d24dff1b18ece4dbe8.json) · PDF 431

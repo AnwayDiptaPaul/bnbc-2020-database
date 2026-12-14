@@ -1,0 +1,1 @@
+- [Design shear stress v shall be computed by](../../../records/a2/a28404fe89c10c4cbf3c1b264c4e9a18adc279e9667ca3f5a76f3563c8cfee0c.json) · PDF 1255

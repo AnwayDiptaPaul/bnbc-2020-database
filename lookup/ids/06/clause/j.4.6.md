@@ -1,0 +1,1 @@
+- [If shear reinforcement in the form of shear heads is used in accordance with](../../../records/f0/f09b43a2b790e8b24495718e2d5a6c5da17132d857cbe6731c6051c714b2e158.json) · PDF 1249

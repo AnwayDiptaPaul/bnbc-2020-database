@@ -1,0 +1,42 @@
+# bnbc-part-03
+
+- [Each mezzanine floor area in a space shall not exceed one-third of the main](../records/9c/9cf5a398b0707f425d339d9a3d18cfc9098f719ddaa8bff960b4b6773af67b96.json) · `bnbc:2020:p03:chapter:1:clause:1.14.6.1`
+- [Each occupancy group shall be subdivided as detailed in the following sections.](../records/04/04aa97fbe491ec00f273bbd472bc8acf58d50e10cc2e1916864f9b46beaeedb8.json) · `bnbc:2020:p03:chapter:2:clause:2.1.4`
+- [Eating Outlets](../records/07/07421e2410bbb04830a3cc44e17343140ebf5e53971114010c7f0cd4f71b619a.json) · `bnbc:2020:p03:appendix:D:clause:D.23`
+- [Eating outlets](../records/7f/7fb11bf72f04cdf839fefeeb7b373237819b794181268fd8077434cfa929831e.json) · `bnbc:2020:p03:appendix:D:clause:D.3.2.6`
+- [Edges of slope roof or cornice of the building may be projected into the](../records/4d/4dba8fe3aad3aab6a5cc74c78eec59d092c5442d7c26b6b77dd676a3dfd99a6b.json) · `bnbc:2020:p03:chapter:1:clause:1.8.11.3`
+- [Educational Facilities up to Higher Secondary Level (B1)](../records/3f/3f51b1d88dbd49181fb9a6fb3fca59cb9c2c643069379592280057c4b86d8277.json) · `bnbc:2020:p03:chapter:2:clause:2.1.6.1`
+- [Efficient Fittings in Toilets](../records/6b/6b4ce204e4282c9b629894d530e5038ae00b81ca53407ada21846110fe79d03c.json) · `bnbc:2020:p03:chapter:4:clause:4.6.2`
+- [Elevation](../records/7b/7bb392fe32b9f6a03b8b6c42a93b4d745cd7bbff3e765292194d58db4948388c.json) · `bnbc:2020:p03:chapter:1:clause:1.26.1.1`
+- [Elevation](../records/be/bea7c07dfcdfea0e726670679633b10a5a90ab858357d11317c84caca7d8ea94.json) · `bnbc:2020:p03:chapter:1:clause:1.26.2.1`
+- [Emergency Call Bell](../records/f1/f1d3222f4277229b42cc5ef7c7286d1ea437ab7835ade6feefd040a640c6ac81.json) · `bnbc:2020:p03:appendix:D:clause:D.17`
+- [Emergency lighting shall not be connected to occupancy sensors.](../records/70/700cae1ee4457f280a998e83823430965b55edbdc9b6f2158a946ceefe58f9ae.json) · `bnbc:2020:p03:chapter:4:clause:4.5.3.3`
+- [Emergency Medical Facilities (D2)](../records/bc/bcd3418cfcda14d887712775707e5ea8f65770bfaadc18baff14e0c9d0baad27.json) · `bnbc:2020:p03:chapter:2:clause:2.1.8.2`
+- [Enclosures below Design Surge Height](../records/95/9576ccc02308de21053502dadc50f59e651136471284ba2b73ff965f12916a5b.json) · `bnbc:2020:p03:chapter:1:clause:1.26.2.2`
+- [Energy Efficient Building Systems](../records/f6/f63c5af90feeb7526a97f6b65f2b54675df445a269c22da28689fd9d3a986f1c.json) · `bnbc:2020:p03:chapter:4:clause:4.5`
+- [Entrance to the Building](../records/4e/4e0935f9b16f0b774c1a8f46f5476465121caee66c58797baf3b9ef8169ac0f8.json) · `bnbc:2020:p03:chapter:1:clause:1.14.12`
+- [Essential Services (E3)](../records/0c/0c4843538a0ed84000320759e650d3eca803038d445195686154a1d6b365b65d.json) · `bnbc:2020:p03:chapter:2:clause:2.1.9.3`
+- [Every bathroom, toilet and water closet shall be located against an exterior](../records/b9/b9faddd54b73b3b67da741b5b7304908872c0b50e2be46af74ebd4bcf0cfa343.json) · `bnbc:2020:p03:chapter:1:clause:1.14.4.5`
+- [Every building or independent unit thereof shall be provided with at least one](../records/c5/c5e380ccca0e2256a4a8500827d5e75765df741a8b7ea92c61f588ad061f3071.json) · `bnbc:2020:p03:chapter:1:clause:1.19.4`
+- [Every building or portion thereof and land-use shall be classified according to its](../records/01/016270dc64bbe1c28e40ec38a3f433d36a307e1b50a738134b86e1d4438d8876.json) · `bnbc:2020:p03:chapter:2:clause:2.1.1`
+- [Every kitchen shall be provided with a kitchen sink or other means for](../records/09/09f3315fb2d7b6fdeb6c26024663e7dda36ff6c0889c4b2f37e0d0fd59acf549.json) · `bnbc:2020:p03:chapter:1:clause:1.14.3.3`
+- [Every kitchen shall be provided with window having a minimum area of 1 m²](../records/2a/2a643a58cfc81263f404a23e753aec3b8b5ffc6dba369cdd1244f603f9af2a48.json) · `bnbc:2020:p03:chapter:1:clause:1.14.3.5`
+- [Every kitchen shall have facility for washing of utensils.](../records/42/42f9f05d08bede4129bd826f1c0c643ef93f94763a6eb372bffecdc5a1030169.json) · `bnbc:2020:p03:chapter:1:clause:1.19.3`
+- [Every locality should have Local Open Space which is required to meet](../records/33/33078d835eaedac3f87225c38fb679c7b0d84f3fe660b24f8f7f40a87cae1991.json) · `bnbc:2020:p03:appendix:A:clause:A.4.1`
+- [Every projection room shall be constructed in conformity with the construction](../records/db/db30ed20c34b685cbd8c982c3b7042bab7e8d0a1712d7239e778c9f0be4ed5d4.json) · `bnbc:2020:p03:chapter:2:clause:2.13.7.1`
+- [Every region should have Regional Open Space which is required to meet wider](../records/89/89ab3e083a2459c2fbd679932eb220d714afe4af58c4969b929556e3b84a34c6.json) · `bnbc:2020:p03:appendix:A:clause:A.4.3`
+- [Every regularly occupied space shall contain a minimum percentage of day-lit](../records/18/18b95fc8f96b5fa630a643521c3ad1aad3963e3f9c0d11ac6084864c56a92faa.json) · `bnbc:2020:p03:chapter:4:clause:4.5.1.2`
+- [Every sleeping room in ground, first and second floors shall have at least one](../records/80/8085273a11b77e0a5dba662a374ad6b5e69ac2e85d9736baa7253a0b0804f060.json) · `bnbc:2020:p03:chapter:2:clause:2.5.3.2`
+- [Every ward in a city or town or union should have Ward Open Space which is](../records/45/4550d7a9502cf14021453c7777a2332567528271bc1185fb7df18aa0592d643d.json) · `bnbc:2020:p03:appendix:A:clause:A.4.2`
+- [Examples of Cluster Typologies](../records/a8/a8550dad905775d516424e8b427d1a8d6d7ff0efade209efd2ad629bb447987a.json) · `bnbc:2020:p03:appendix:C:clause:C.2.2`
+- [Exception: For minimum standard transitional housing](../records/4b/4b8ab50b7e502d853f0931da48e65a959e7516daa4cb000e071fed1a2096d95e.json) · `bnbc:2020:p03:appendix:B:clause:B.4.5.2`
+- [Exception: Utilities under Occupancy L is incidental to operation in all type of](../records/b8/b8008fccec84c1586a498e8186065e7a7a21ff1131748e948138bda3f738c3c5.json) · `bnbc:2020:p03:chapter:1:clause:1.8.7.3`
+- [Expansion and Contraction Joints](../records/10/10647ff8af97af6ee3fea3e814530fbe39191bf5b2b433b569bd2a0909f5236c.json) · `bnbc:2020:p03:chapter:3:clause:3.1.12`
+- [Explosion Control](../records/db/db81c380398bb80dbdc786b4237ae727e6198f8cd5402c813f89288b9685f48b.json) · `bnbc:2020:p03:chapter:2:clause:2.14.10`
+- [Explosion Hazard Buildings (J1)](../records/6b/6bd728d78fe1c813b8ee4e85d51d39743c12f0fd913f4f20f8138e1e69188564.json) · `bnbc:2020:p03:chapter:2:clause:2.1.14.1`
+- [Extent of enclosures](../records/4e/4e7e703277dfcef63d012b38720d5ee2926c483d7880bd528714778ad3e2ce58.json) · `bnbc:2020:p03:chapter:3:clause:3.1.11.2`
+- [Exterior Walls](../records/d8/d8072c3f4e5a4c5c69b3222288397e930c815a5b545d2595aa977e78d1520cf8.json) · `bnbc:2020:p03:chapter:3:clause:3.1.7`
+- [Exterior walls](../records/dd/dde3ee8f1254978ba530d7315640db13fe6bb9b8f887a9fcbbbead2fc544b968.json) · `bnbc:2020:p03:chapter:3:clause:3.1.9.2`
+- [Facilities for Locality (FL) : Facilities for localities are shared facilities](../records/4d/4dc40f0cc4f7d1d37e9d97e1a225e5638aa7100b9c78740de105b3fe6d8fb2ae.json) · `bnbc:2020:p03:appendix:B:clause:B.3.3.4`
+- [Facilities for Training and for Above-Secondary Level (B2)](../records/96/9635689fc3abf7c96a220992233a4c77aa1f05eb1165d56436215f61dfe58464.json) · `bnbc:2020:p03:chapter:2:clause:2.1.6.2`
+- [Fences, Tanks and Towers (M2)](../records/24/240d61437d8195ca712c8c5755a09cfb254ca5a9e0427f593c6dbcf0e20d17bf.json) · `bnbc:2020:p03:chapter:2:clause:2.1.17.2`

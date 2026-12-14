@@ -1,0 +1,313 @@
+{
+  "bbox": [
+    416.7634,
+    208.94288,
+    450.13769,
+    219.46188
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 9,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.3.43:at:pdf-0306-line-0009",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.3.43",
+  "official_reference_id": "bnbc:2020:p06:equation:6.3.43",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 306,
+  "raw_line_sha256": "a77307cd0758e00510441e5f0efcc58b3dc6fd6c1f01df436cc509cb27ed1d52",
+  "raw_page": "raw/part-06/page-0306.json",
+  "raw_page_sha256": "cc5a87e32847ba4b9c9f4483547f72d5f5956256fdd29e119efda8aa3b1661d8",
+  "raw_text": "(6.3.43)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        112.94259,
+        485.98345,
+        123.46188
+      ],
+      "line": 3,
+      "text": "along the bottom one diameter of straight shafts because of interaction with the end"
+    },
+    {
+      "bbox": [
+        125.99491,
+        126.86288,
+        486.02833,
+        137.38188
+      ],
+      "line": 4,
+      "text": "bearing. If end bearing is ignored for some reasons, the skin friction along the bottom"
+    },
+    {
+      "bbox": [
+        125.9999,
+        140.90288,
+        486.15217,
+        151.42188
+      ],
+      "line": 5,
+      "text": "one diameter may be considered. For belled shaft, skin friction along the surface of"
+    },
+    {
+      "bbox": [
+        125.9999,
+        154.94288,
+        485.92983,
+        165.46188
+      ],
+      "line": 6,
+      "text": "the bell and along the shaft for a distance of one shaft diameter above the top of bell"
+    },
+    {
+      "bbox": [
+        125.9999,
+        168.86288,
+        486.22535,
+        179.38188
+      ],
+      "line": 7,
+      "text": "should be ignored. For end bearing of cohesive soil, the following relations given by"
+    },
+    {
+      "bbox": [
+        125.9999,
+        182.90288,
+        323.629,
+        193.42188
+      ],
+      "line": 8,
+      "text": "Equations 6.3.43 and 6.3.44 are recommended."
+    },
+    {
+      "bbox": [
+        416.7634,
+        208.94288,
+        450.13769,
+        219.46188
+      ],
+      "line": 9,
+      "text": "(6.3.43)"
+    },
+    {
+      "bbox": [
+        197.99984,
+        216.94686,
+        206.59991,
+        227.50686
+      ],
+      "line": 10,
+      "text": "B4"
+    },
+    {
+      "bbox": [
+        210.11977,
+        223.24062,
+        298.7855,
+        233.80062
+      ],
+      "line": 11,
+      "text": "5:+CD ≤4000 kPa"
+    },
+    {
+      "bbox": [
+        125.99739,
+        234.86278,
+        156.70213,
+        245.38178
+      ],
+      "line": 12,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        230.52042,
+        241.20452,
+        291.96715,
+        253.42676
+      ],
+      "line": 13,
+      "text": "P B Q"
+    },
+    {
+      "bbox": [
+        198.00033,
+        248.21876,
+        316.03477,
+        259.84052
+      ],
+      "line": 14,
+      "text": ":+ 56 1+0.2¸38¹ ≤9"
+    },
+    {
+      "bbox": [
+        125.9967,
+        267.02278,
+        156.70184,
+        277.54178
+      ],
+      "line": 15,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        173.52005,
+        285.02278,
+        259.09235,
+        295.54178
+      ],
+      "line": 16,
+      "text": "= End bearing stress"
+    },
+    {
+      "bbox": [
+        161.99998,
+        293.02676,
+        170.60005,
+        303.58676
+      ],
+      "line": 17,
+      "text": "B4"
+    },
+    {
+      "bbox": [
+        175.19486,
+        303.02278,
+        380.68988,
+        313.54178
+      ],
+      "line": 18,
+      "text": "= undrained shear strength of soil along the shaft"
+    },
+    {
+      "bbox": [
+        161.99998,
+        317.32052,
+        172.05728,
+        327.88052
+      ],
+      "line": 19,
+      "text": "CD"
+    },
+    {
+      "bbox": [
+        175.56017,
+        321.02278,
+        282.01606,
+        331.54178
+      ],
+      "line": 20,
+      "text": "= Bearing capacity factor"
+    },
+    {
+      "bbox": [
+        161.99998,
+        335.32052,
+        172.65051,
+        345.88052
+      ],
+      "line": 21,
+      "text": ":+"
+    },
+    {
+      "bbox": [
+        170.40005,
+        339.02278,
+        397.57964,
+        349.54178
+      ],
+      "line": 22,
+      "text": "= Length of the pile (Depth to the bottom of the shaft)"
+    },
+    {
+      "bbox": [
+        161.99998,
+        353.32052,
+        167.60723,
+        363.88052
+      ],
+      "line": 23,
+      "text": "6"
+    },
+    {
+      "bbox": [
+        176.04025,
+        357.02278,
+        294.82975,
+        367.54178
+      ],
+      "line": 24,
+      "text": "= Diameter of the shaft base"
+    },
+    {
+      "bbox": [
+        168.72019,
+        367.25876,
+        173.24002,
+        374.81876
+      ],
+      "line": 25,
+      "text": "4"
+    },
+    {
+      "bbox": [
+        161.99998,
+        371.32052,
+        169.29362,
+        381.88052
+      ],
+      "line": 26,
+      "text": "#"
+    },
+    {
+      "bbox": [
+        125.99951,
+        376.94278,
+        486.08833,
+        387.46179
+      ],
+      "line": 27,
+      "text": "If the base diameter is more than 1900 mm, the value of from Eq. 6.3.43 could"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0306-l0009-2e7a2764fc75.png",
+    "pdf_page": 306,
+    "pixel_bbox": [
+      367,
+      554,
+      1506,
+      707
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "159e0a5828671c8860d471ca6a22cbc7bc55e9e6c599f63e70473465851a3bd1",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    184.94288,
+    501.84,
+    235.46188
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:3:clause:3.10.6.7"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,1 @@
+- [Columns having their bases monolithically cast in a substantial foundation,](../../../records/70/703cbe44e4673de1b17dac3cf0d9b2b1dc511eef1b5eebf2f5ea936d2d9f0b82.json) · PDF 1251

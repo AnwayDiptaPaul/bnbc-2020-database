@@ -1,0 +1,45 @@
+{
+  "label": "Table 6.2.21",
+  "pdf_page": 181,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/04/p0181.webp",
+  "columns": [
+    "structure type",
+    "I and II",
+    "III",
+    "IV"
+  ],
+  "coefficient_basis": "Multiplier of hsx, the storey height below level x.",
+  "rows": [
+    [
+      "Non-masonry-shear-wall structure up to four storeys with interior walls, partitions, ceilings and exterior walls detailed for drift",
+      0.025,
+      0.02,
+      0.015
+    ],
+    [
+      "Masonry cantilever shear-wall structure",
+      0.01,
+      0.01,
+      0.01
+    ],
+    [
+      "Other masonry shear-wall structure",
+      0.007,
+      0.007,
+      0.007
+    ],
+    [
+      "All other structures",
+      0.02,
+      0.015,
+      0.01
+    ]
+  ],
+  "notes": [
+    "Single-storey structures detailed for drift as in the first row have no drift limit per the table note.",
+    "The masonry cantilever category assumes negligible moment transfer between base-cantilevered masonry shear walls.",
+    "Occupancy categories are specified in Table 6.1.1."
+  ],
+  "verification": "Read all 12 factors and the four footnotes, including the height convention and single-storey exception."
+}

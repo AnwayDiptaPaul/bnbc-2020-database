@@ -1,0 +1,36 @@
+- [6.10.9.1 · Member design shall consider forces and distortions during curing,](../records/15/155369c9be73bab2526c45b8fe40065f6f8da75d915b9b999c1ce8651a6772de.json) · PDF 522
+- [6.10.9.2 · During erection, precast members and structures shall be adequately](../records/b4/b48158ff576834214134ec36386eb8c77053198c8a3d16574fdc4b2626def32e.json) · PDF 522
+- [6.10.10 · Evaluation of Strength of Precast Construction](../records/60/60b25d43e0ee3dadbbb5938798f3b446872c3ff10a92f7d9b4280518e2360340.json) · PDF 522
+- [6.10.10.1 · A precast element to be made composite with cast-in-place concrete](../records/3b/3bf0f0bf00d3d9513813be2317e3a6ef7c7a7821a4f6f9ac5cb6712e70186852.json) · PDF 522
+- [6.10.10.1.1 · Isolated precast load-test compression and buckling prerequisite](../records/b3/b3abbb3dddd20770c734bde99756dbee0e5849bca8dfd56999e2ff34669ac88b.json) · PDF 522
+- [6.10.10.1.2 · Isolated precast load-test equivalence to the composite member](../records/9b/9be1dda862a4ea0d2e03ecf3d130a5914d9647f08a7cabd2ad000d14fe159839.json) · PDF 522
+- [6.10.10.2 · The provisions of Sec 6.11.5 shall be the basis for acceptance or](../records/b9/b903ecacbb1bd68e117c9b90684e4fee3f47bb5181b22b277aa8ec246cefd4e2.json) · PDF 522
+- [6.11 · Evaluation of Strength of Existing Structures](../records/db/db4ae80f9e91df921ecdedfbe9182cb87e982e55bef9a826607ba8693969eafd.json) · PDF 523
+- [6.11.1 · Strength Evaluation - General](../records/8a/8a4a73557497b379d67b41e29476ca78a76a243e11a3bf5d0ad6612eebcdcf88.json) · PDF 523
+- [6.11.1.1 · If there is doubt that a part or all of a structure meets the safety](../records/6b/6b526072f998099d9c5fefe14b8e68a46f689b015d6cd27bdf3f5323de9b3cc9.json) · PDF 523
+- [6.11.1.2 · If the effect of the strength deficiency is well understood and if it is](../records/89/897f333097ade6524848773413e6742e6832ef83b98f37c9b5dfe604626091df.json) · PDF 523
+- [6.11.1.3 · If the effect of the strength deficiency is not well understood or if it is](../records/df/df50bb19fbecc9d9fea4802b16341148330051fddf1283fbe9e6cfa701ddedfb.json) · PDF 523
+- [6.11.1.4 · If the doubt about safety of a part or all of a structure involves](../records/3b/3b7f627d2335a6593734c21e030b9e5dc822bc2178c14c96bb18d3a9548ad9e1.json) · PDF 523
+- [6.11.2 · Determination of Material Properties and Required Dimensions](../records/a3/a3cb7b091ff89d51b1578df1a029b601b465ba09b03c78a4e806c2501f41ca0e.json) · PDF 523
+- [6.11.2.1 · Dimensions of the structural elements shall be established at critical](../records/d0/d0d9939543871941b150541321b71b53ab19498d4e584412e8161292290e96f7.json) · PDF 523
+- [6.11.2.2 · Locations and sizes of the reinforcing bars, welded wire](../records/ab/ab8bc238396bab7f2c3e8524ace9d7880573d07d0131ffe713ea757671f206fa.json) · PDF 523
+- [6.11.2.3 · If required, concrete strength shall be based on results of cylinder](../records/40/403a7a8c5658a9c8fe0a530ba517b1f92f11b5e6c83a0224fb1827cf72af950a.json) · PDF 523
+- [6.11.2.4 · If required, reinforcement or prestressing steel strength shall be](../records/15/15ca715683a6d285a0bef9840116ec7474a97470e5f0095707e931892e898bb3.json) · PDF 523
+- [6.11.2.5 · If the required dimensions and material properties are determined](../records/56/56ef33c94aff03c565d1c8cf288940a28b62ddc5d2370d334745edfde67a4449.json) · PDF 524
+- [6.11.3 · Load Test Procedure](../records/2a/2a0c2d62060ab899a7891464114ed65ef3864445c5196bb490b9d39bdb2f8e36.json) · PDF 524
+- [6.11.3.1 · Load arrangement](../records/31/3186d938e00bed424c71f3240f366c06e0b36540b95f9ccb9c9f2c4a4a636c74.json) · PDF 524
+- [6.11.3.2 · Load intensity](../records/4a/4acb00d880558857fa13ae5e862c23265abc313bf56a9271a7d08d481bb0baec.json) · PDF 524
+- [6.11.3.3 · A load test shall not be made until that portion of the structure to be](../records/70/70203683b7738ac0766c0c62373a3cfd23d28a818a9329fca91f5094419ee687.json) · PDF 524
+- [6.11.4 · Loading Criteria](../records/21/21e21d67dfcdb382f6ca6d83115cadeb9d1e0cb6fe5b67f1ffe6234dab3c4e72.json) · PDF 525
+- [6.11.4.1 · The initial value for all applicable response measurements (such as](../records/80/804d3aed1ded7a0e8f502f163e96ae6cfbf1bb105e39744f8eb94239bd7679f4.json) · PDF 525
+- [6.11.4.2 · Test load shall be applied in not less than four approximately equal](../records/02/027b2821d8a90e36d86f1d24f9acc2340a3788d3b1cabea967ae57a24d5b607c.json) · PDF 525
+- [6.11.4.3 · Uniform test load shall be applied in a manner to ensure uniform](../records/5b/5b20f1d0a54e1dc762a84db77bc825cbe60cd430a5e9c205e0612c803be7ede1.json) · PDF 525
+- [6.11.4.4 · A set of response measurements shall be made after each load](../records/3f/3f78c69023b8f85b4b3eec2ce56066b74f9761981f68cab46a6ffbb1ee5f6b1a.json) · PDF 525
+- [6.11.4.5 · Total test load shall be removed immediately after all response](../records/bb/bbd1c01d1c4bcb7b6c96fa2edbb159933a63153979660983ae965770b80f6a0a.json) · PDF 525
+- [6.11.4.6 · A set of final response measurements shall be made 24 hours after](../records/dc/dc65f4ad4e355c2983b53105a38d554438ea06944889e02c9865c48fba16b645.json) · PDF 525
+- [6.11.5 · Acceptance Criteria](../records/56/56ecccf8bb997ec4ab557729df8d71259fe0940b1433da201a9597cbdc55143e.json) · PDF 525
+- [6.11.5.1 · The portion of the structure tested shall show no evidence of failure.](../records/df/df667c529358c52f9d31af27f8a36a6688546a83b1db63f994192a3cf92e8fd3.json) · PDF 525
+- [6.11.5.2 · Measured deflections shall satisfy either Eq. (6.6.101) or (6.6.102):](../records/f1/f12c0de2622f721ad153e047d302035f28e2048ecba4abbc041e6feb600702c2.json) · PDF 525
+- [6.11.5.3 · Structural members tested shall not have cracks indicating the](../records/b8/b82f237dc0d71f6dd3ccc8fcd4e50f44d8f8ac71d94572492b92cbe938079204.json) · PDF 526
+- [6.11.5.4 · In regions of structural members without transverse reinforcement,](../records/45/458209cdddad0f9128c48f90f45d3ddaaf464ba994685eb18b6e2dd47f227248.json) · PDF 526
+- [6.11.5.5 · In regions of anchorage and lap splices, the appearance along the](../records/2c/2cc7107bde95e1fd16b621252ee972875697813084e96d6d8e5db59b5629a831.json) · PDF 526

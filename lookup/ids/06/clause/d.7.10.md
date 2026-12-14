@@ -1,0 +1,1 @@
+- [Friction Ratio, R](../../../records/cf/cff29c23ba2d34031de8e4d42488d4757352ad29cb7fd7a561f3341f2d0904e3.json) · PDF 1173

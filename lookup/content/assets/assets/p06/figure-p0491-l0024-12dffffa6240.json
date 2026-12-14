@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    209.15914,
+    620.65179,
+    402.70639,
+    631.1848
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 24,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.6.22:at:pdf-0491-line-0024-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.6.22",
+  "official_reference_id": "bnbc:2020:p06:figure:6.6.22",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 491,
+  "raw_line_sha256": "07cddc23bdd50daed204b57b71528f5baa1efea6a517a2819ae6d0a92696aa70",
+  "raw_page": "raw/part-06/page-0491.json",
+  "raw_page_sha256": "2d0dcfe122ac0b62b59e12f3aefcfe6f0061c5ef51054b1f08d9a03d8573f684",
+  "raw_text": "Figure 6.6.22 Definitions of equivalent frame.",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0491-l0024-12dffffa6240.png",
+    "pdf_page": 491,
+    "pixel_bbox": [
+      585,
+      1252,
+      1251,
+      1894
+    ],
+    "pixels": [
+      666,
+      642
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "476694a715f790d03017e1788acbeb5abb980f7639a15ec9b7cd6acfa67560b7",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    195.24,
+    417.6,
+    416.76,
+    631.1848
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.5.7.5.3"
+  ],
+  "text_offset": 0
+}

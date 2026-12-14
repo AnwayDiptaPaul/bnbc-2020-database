@@ -1,0 +1,1 @@
+- [Flexural members with overall depth to clear span ratio greater than 0.4 for](../../../records/f2/f21a104149dd9bcd6af02ff72235dfbe803fd6559d6fb9f4d800ceefe1db3a07.json) · PDF 1252

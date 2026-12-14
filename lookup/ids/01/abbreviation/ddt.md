@@ -1,0 +1,1 @@
+- [DDT · Dichlorodiphenyltrichloroethane](../../../records/7f/7f3930d4708e0fef16b4d31d360ce1f412b0b842038485234e195a860201a4c0.json) · PDF 14

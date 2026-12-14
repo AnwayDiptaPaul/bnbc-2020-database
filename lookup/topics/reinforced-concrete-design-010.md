@@ -1,0 +1,42 @@
+# reinforced-concrete-design
+
+- [Ribbed shells](../records/e1/e1cb717b35467273c2d4c73f4f2996bebcdced374d88d30f612dba7246ca4469.json) · `bnbc:2020:p06:chapter:6:clause:6.9.1.5`
+- [Safety](../records/b2/b2d62edd8e65387b1df925104db55e56d78953d48acae0d53b560acfffa052b1.json) · `bnbc:2020:p06:chapter:6:clause:6.11.7`
+- [Safety measures shall not interfere with load test procedures or](../records/24/2449d214b744ebf994a476dd426e75644ac96d3beda4ebba363150906b6c9e86.json) · `bnbc:2020:p06:chapter:6:clause:6.11.7.2`
+- [Scope](../records/fe/fe728d3649f56d51ef5d0a7e3b875ec6835fc224b009671efeb5eb1500903545.json) · `bnbc:2020:p06:chapter:6:clause:6.10.1`
+- [Scope](../records/2d/2da006b3377cf726f28e6a0ee8970caecff2ab383a90cfd0166dd4f678a581b2.json) · `bnbc:2020:p06:chapter:6:clause:6.12.1`
+- [Scope](../records/bb/bb06fdad9b3b610374bcdf0e9f2e8422548b686e2e50c4102a7a968250242a39.json) · `bnbc:2020:p06:chapter:6:clause:6.3.1`
+- [Scope](../records/a8/a83f8adae96a96876313e8b017002adb6e252280f9728ba2b49fa24590ea0527.json) · `bnbc:2020:p06:chapter:6:clause:6.5.1`
+- [Scope](../records/79/793282c3fe1453f7f866b69099f1c3e2b871d0af061ff98f81ded2c242309d7d.json) · `bnbc:2020:p06:chapter:6:clause:6.6.1`
+- [Scope](../records/09/09980c2ebbae23fc288e2932ad5b83032736fbed879e24d96799630c5566fed8.json) · `bnbc:2020:p06:chapter:6:clause:6.8.1`
+- [Scope and Definitions](../records/36/36fc8c1c746ca71900bd044bfcb5b4c7622d71f136bae16e599e0bd0ff24dd8d.json) · `bnbc:2020:p06:chapter:6:clause:6.9.1`
+- [Scope and limitations](../records/48/48acc37d29b8e628efbe507dc399e6f3d21f90c12069f0a2328789ea94dd3bb0.json) · `bnbc:2020:p06:chapter:6:clause:6.5.8.2`
+- [Second-order effects shall be considered along the length of](../records/ae/aef3302ddabc98aff9b6dcf20ec86c9654e9c7f5135cd6dca42853040fa50f38.json) · `bnbc:2020:p06:chapter:6:clause:6.3.10.2.2`
+- [Sections are compression-controlled if the net tensile strain in the extreme](../records/72/72c9f490b3d4fb99ba07ae70000519db9974c489a7e88c932507f4a8eb0a4e21.json) · `bnbc:2020:p06:chapter:6:clause:6.3.3.3`
+- [Sections are tension-controlled if the net tensile strain in the extreme tension](../records/3e/3e286946cd88a69de65faa0395463dde221f122db83336fc6b3d1a4a0275d21a.json) · `bnbc:2020:p06:chapter:6:clause:6.3.3.4`
+- [Separate Floor Finish](../records/4a/4a7c0b96a9ed1ae9d349f3234508fdc117e3aaee7ee8cad9a65faefeebabd861.json) · `bnbc:2020:p06:chapter:6:clause:6.1.15`
+- [Shell instability shall be investigated and shown by design to be](../records/99/99d86c46f445a37cba45851d6eaa065a6b51e3679f88bf9d449edbf49c2512a7.json) · `bnbc:2020:p06:chapter:6:clause:6.9.2.7`
+- [Shell Reinforcement](../records/79/797a2ed5b7d4e250e1c957be49d70c741c3a14275114cd855b311451374bd3e9.json) · `bnbc:2020:p06:chapter:6:clause:6.9.4`
+- [Shell reinforcement at the junction of the shell and supporting](../records/71/718edd76c28825b5011f2c50c3d8f0ce2b230f95a4cabd289d62bab46b0102ff.json) · `bnbc:2020:p06:chapter:6:clause:6.9.4.11`
+- [Shell reinforcement in any direction shall not be spaced farther apart](../records/d9/d96b7a38b20d1edd4222d6de6034f48c07c14fc0c82ab9fd60d72e04007225af.json) · `bnbc:2020:p06:chapter:6:clause:6.9.4.10`
+- [Shell reinforcement shall be provided to resist tensile stresses from](../records/35/356f66027c86de6e679a419940e8f00679bfb6a051f632224c85e915b8c143a0.json) · `bnbc:2020:p06:chapter:6:clause:6.9.4.1`
+- [Shored construction](../records/97/97bb3b627c573da67079fb26ac096d8e01270afdcde9836e4949e5273a6ac361.json) · `bnbc:2020:p06:chapter:6:clause:6.2.5.4.1`
+- [Shoring](../records/5a/5a928638d27fa0e6e8032b4f0e200d19e3b6840c4b9234815fd715ad3e22c2ec.json) · `bnbc:2020:p06:chapter:6:clause:6.12.3`
+- [Size and Position of Ribs](../records/6f/6f1b6ed50df5066da55efffd7b47808abe0f31a18fa8a9504855d81e33f03d38.json) · `bnbc:2020:p06:chapter:6:clause:6.5.9.5`
+- [Spacing of reinforcement at critical sections shall not exceed two times](../records/43/43251fb6e71be3764bb0330afa4cc899e7229d04eb01422c02bb3e01ffcbea12.json) · `bnbc:2020:p06:chapter:6:clause:6.5.8.6.2`
+- [Spacing of reinforcement at critical sections shall not exceed two times the](../records/0f/0fd44ce32b41206a125c7d96b63b172c0b439bef56a0f74d6edef794019b15f5.json) · `bnbc:2020:p06:chapter:6:clause:6.5.3.2`
+- [Spacing of transverse reinforcement shall be not farther apart than](../records/b1/b15a6b47913004edca3eed5b69599b3ad23ea70ed11de3681a1bafbe275c756b.json) · `bnbc:2020:p06:chapter:6:clause:6.1.13.5.2`
+- [Span Length](../records/92/9221a39685a3bc891f2d6cd0302fc6b11e515812bde5becc772b8cbee3159e79.json) · `bnbc:2020:p06:chapter:6:clause:6.1.6`
+- [Special Types of Stairs](../records/a4/a4aba766d9db71c23b60b39354759866ddbf5faa1aeee6c82b1e885989638c31.json) · `bnbc:2020:p06:chapter:6:clause:6.7.2`
+- [Specified yield strength of reinforcement (cid:6)(cid:8) shall not exceed 420 MPa.](../records/7a/7a50300bccdf6f9fccd983da22ea03e75611b48e7d007a429f39b95ee7c014a2.json) · `bnbc:2020:p06:chapter:6:clause:6.9.3.2`
+- [Spiral reinforcement around structural steel core](../records/fb/fbc7036e8bd069a38f56739c3ed892ed27d02da97f62f7e63ecf602d2a67f32c.json) · `bnbc:2020:p06:chapter:6:clause:6.3.13.7`
+- [Spiral reinforcement shall conform to Sec 6.3.9.3.](../records/86/868a2ba12d1eb58969a844f0c1d27673b47de9d9e0eefc570b02410170db5f37.json) · `bnbc:2020:p06:chapter:6:clause:6.3.13.7.2`
+- [Splice lengths of shell reinforcement shall be governed by the](../records/98/98bd3e072dcb34ec6a8583f1d218ed2fa498bb9a9fbc41bac1384476288b9e72.json) · `bnbc:2020:p06:chapter:6:clause:6.9.4.12`
+- [Stairs](../records/21/214495b3fc08fa066283a3269c7e867e99558eeaee1dad33831670614162c93e.json) · `bnbc:2020:p06:chapter:6:clause:6.7`
+- [Stairs Supported at Floor and Landing Level](../records/c3/c38e161330f4f44bb9e5ec62261564eb85ac936d21dfd5f907385e02699e27eb.json) · `bnbc:2020:p06:chapter:6:clause:6.7.1`
+- [Stiffness](../records/c8/c86333432567d86d49bf33d378f41bc94374f29103f6892eb5d6593316c067ce.json) · `bnbc:2020:p06:chapter:6:clause:6.1.9`
+- [StiffnessK of the torsional members shall be calculated by the](../records/1b/1b5ff06956388c617125f9247b45ec95a04c8759e6bea3d19f1d47277a98042c.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.5.3`
+- [Strength and Serviceability Requirements](../records/f7/f722a212f8231ccb75a4fb1c1ff9818021ae5633f4d4353c448e9f2897d24c4c.json) · `bnbc:2020:p06:chapter:6:clause:6.2`
+- [Strength Evaluation - General](../records/8a/8a4a73557497b379d67b41e29476ca78a76a243e11a3bf5d0ad6612eebcdcf88.json) · `bnbc:2020:p06:chapter:6:clause:6.11.1`
+- [Stress and strain compatibility using assumptions in Sec 6.3.2 shall be the](../records/41/4127effa7d64cf5a15c54eb554e4c77b8742c9cfc19dcad8aff2b37246bcba4a.json) · `bnbc:2020:p06:chapter:6:clause:6.3.3.1`
+- [Structural Integrity](../records/c8/c84ca3cd02d11a5932d4e9dee96358eb88d2523c2396861bb77b4f56476c7e28.json) · `bnbc:2020:p06:chapter:6:clause:6.10.5`

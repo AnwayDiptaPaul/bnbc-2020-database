@@ -1,0 +1,213 @@
+{
+  "bbox": [
+    449.28575,
+    153.2217,
+    486.07611,
+    163.1817
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 5,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.13.18:at:pdf-1112-line-0005",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.13.18",
+  "official_reference_id": "bnbc:2020:p06:equation:6.13.18",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 1112,
+  "raw_line_sha256": "ab65b0bea9681b0a548e76c790ae4c669b52c2fa99c878bf66f3a91d4e586241",
+  "raw_page": "raw/part-06/page-1112.json",
+  "raw_page_sha256": "8d07f1526436408192e99a0e31ecb0cb83d32c784bf2d5f5381f6388d005865c",
+  "raw_text": "(6.13.18)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        143.99964,
+        97.1814,
+        486.06268,
+        107.1414
+      ],
+      "line": 2,
+      "text": "(a) For increased flexibility resulting from partial shear connection and interfacial"
+    },
+    {
+      "bbox": [
+        161.99937,
+        112.1814,
+        485.99212,
+        122.1417
+      ],
+      "line": 3,
+      "text": "slip, the deflections shall be calculated using an effective moment of inertia given"
+    },
+    {
+      "bbox": [
+        161.99464,
+        127.0617,
+        172.01018,
+        137.0217
+      ],
+      "line": 4,
+      "text": "by"
+    },
+    {
+      "bbox": [
+        449.28575,
+        153.2217,
+        486.07611,
+        163.1817
+      ],
+      "line": 5,
+      "text": "(6.13.18)"
+    },
+    {
+      "bbox": [
+        265.68127,
+        161.34318,
+        280.25275,
+        168.90318
+      ],
+      "line": 6,
+      "text": "v.wh"
+    },
+    {
+      "bbox": [
+        198.0001,
+        166.46718,
+        316.6167,
+        177.38718
+      ],
+      "line": 7,
+      "text": "jX =j(cid:23)+0.85| ;j(cid:20)−j(cid:23)<"
+    },
+    {
+      "bbox": [
+        164.51546,
+        180.3417,
+        193.64143,
+        190.3017
+      ],
+      "line": 8,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        190.19997,
+        202.1817,
+        486.09862,
+        212.1417
+      ],
+      "line": 9,
+      "text": "= moment of inertia of a steel beam, or of a steel joist or truss adjusted to"
+    },
+    {
+      "bbox": [
+        179.99609,
+        215.45838,
+        485.96918,
+        227.2617
+      ],
+      "line": 10,
+      "text": "j* include the effect of shear deformations, which may be taken into"
+    },
+    {
+      "bbox": [
+        197.9998,
+        232.3016,
+        485.92801,
+        242.2616
+      ],
+      "line": 11,
+      "text": "account by decreasing the moment of inertia based on the cross-sectional"
+    },
+    {
+      "bbox": [
+        197.9998,
+        247.1816,
+        485.94035,
+        257.1416
+      ],
+      "line": 12,
+      "text": "areas of the top and bottom chords by 15% or by a more detailed analysis"
+    },
+    {
+      "bbox": [
+        188.15953,
+        268.5416,
+        326.35144,
+        278.5016
+      ],
+      "line": 13,
+      "text": "= fraction of full shear connection"
+    },
+    {
+      "bbox": [
+        179.99906,
+        281.81828,
+        185.54618,
+        291.77828
+      ],
+      "line": 14,
+      "text": "|"
+    },
+    {
+      "bbox": [
+        187.55927,
+        289.4216,
+        316.02747,
+        299.3816
+      ],
+      "line": 15,
+      "text": "= 1.00 for full shear connection"
+    },
+    {
+      "bbox": [
+        189.48002,
+        311.1416,
+        485.86822,
+        321.1016
+      ],
+      "line": 16,
+      "text": "= transformed moment of inertia of composite beam based on the modular"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p1112-l0005-74c7a3f81e7b.png",
+    "pdf_page": 1112,
+    "pixel_bbox": [
+      367,
+      387,
+      1506,
+      538
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "1e275cb497674466c6b584d7222ff89571d5c6cb84837e0518dbb10c904dcde2",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    129.2217,
+    501.84,
+    179.1817
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:13:clause:13.3.1.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

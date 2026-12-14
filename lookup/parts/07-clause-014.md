@@ -1,0 +1,36 @@
+- [5.10.2(b) · Structural Repairs (b)](../records/4d/4daeede2deead15da7dce8adafc2dc2c480a570fbf02efdd6c13d5bed0a34765.json) · PDF 114
+- [5.10.2(b) · Structural Repairs (b)](../records/e5/e5cf5e6fb2e93b2cb9ea55ffa542b81b16277d7b58dbfa3252180461456d5bb7.json) · PDF 114
+- [5.10.2(c) · Structural Repairs (c)](../records/69/694f1408e34777a3b29b1eda5d9a88de4df4349cb2468e87bf8ba556642f82c4.json) · PDF 114
+- [5.10.2(c) · Structural Repairs (c)](../records/e8/e826d7c0fccec008f2aa22dcad47c51c93d77a215847f71f84cc7e411032d1c5.json) · PDF 114
+- [5.10.2(d) · Structural Repairs (d)](../records/09/09f7fe84cfabf9b20fe33eaa686ab5269eca6d897de12b6f12beaf70fa3fb0bc.json) · PDF 114
+- [5.10.3 · Seismic Strengthening](../records/13/135295eb83ebbcac9a0e7639256165a28cecba89083ee4b656a441d60624538e.json) · PDF 115
+- [5.10.3(a) · Seismic Strengthening (a)](../records/d4/d40caea5787f8f3afb53ab3e634f51d904031716e062c14396d305a6496e94b3.json) · PDF 115
+- [5.10.3(b) · Seismic Strengthening (b)](../records/ad/ad4bfe53b4ac60c79b5a48f62b9cfe48d35cfdaf94ac9ecfc481dab5be235698.json) · PDF 115
+- [5.10.3(c) · Seismic Strengthening (c)](../records/e7/e79c39ae355928dbba5583b5614c31406e5bd5044f19f3f71bec36e9bff2fe98.json) · PDF 115
+- [5.10.3(d) · Seismic Strengthening (d)](../records/82/825bf94ed46ba35a5cec85718cd206761648c80a88f299154aa3910f61005106.json) · PDF 115
+- [5.10.4 · Seismic Retrofitting](../records/b3/b3549551db2fbc6995d48dbdaaeebed4c7b224db05cc6468e583c440d6693aa8.json) · PDF 115
+- [5.10.5 · Strengthening or Retrofitting Versus Reconstruction](../records/63/635610a294c1ec0bfa931f8a3a01895a096d70c8a81817bd018a8a7b0ff71d3e.json) · PDF 116
+- [5.10.5(a) · Strengthening or Retrofitting Versus Reconstruction (a)](../records/e9/e9aa909502d091b8ccda1759be6b751125a126b574966e43c3bd51ea7c375779.json) · PDF 116
+- [5.10.5(b) · Strengthening or Retrofitting Versus Reconstruction (b)](../records/88/88a3aa65f2960115e9c1b9b7550757c810b0ceefd1ad6832bdc98581c437c98b.json) · PDF 116
+- [5.10.5(c) · Strengthening or Retrofitting Versus Reconstruction (c)](../records/d9/d9ff0488e4fcde138d863657c389ac664a7b75e546b46974fcb18ed14fb96839.json) · PDF 116
+- [5.11 · Maintenance Manual](../records/1b/1be0703edbb60d0ce9ebdf17685a4274dbe8db9654f36d0103d174a19e3f259a.json) · PDF 116
+- [5.11(a) · Maintenance Manual (a)](../records/d1/d17755f62c08fdd5cbed320bf2df9523e5a90df883b814c7859cb5c79bea5a86.json) · PDF 116
+- [5.11(b) · Maintenance Manual (b)](../records/56/56d158cdf01b6d431513704195a211b1a276976ba707983761b948b4b89c1f16.json) · PDF 116
+- [5.11(c) · Maintenance Manual (c)](../records/4d/4de4b0108e62fae939213a4cffa4359ac769f23777deb04b90dfb63693b54c5a.json) · PDF 116
+- [5.11(d) · Maintenance Manual (d)](../records/2c/2c77a6b885e6624bc11d6fd9295da02a0106466e5aa4c67f7aed3dd801cc8fd0.json) · PDF 116
+- [5.12 · Related Appendix](../records/dc/dc6a7d9d01a47f8aa24591c6c0c3d908c9206b745ca283441338aadf70c86cae.json) · PDF 116
+- [A.1 · In case of electrical appliances, manufacturer’s instructions for the usage and](../records/f8/f8b13fe248d763e79041caf149dafac60586febe42cecf65f3c78d48fde3aff0.json) · PDF 117
+- [A.2 · The detailed/working drawings of all the components of electrical installations](../records/c4/c42cfc1c47e04066eb7841a7797e9eae7706843c543e3600a521d4ffa3c0fe3d.json) · PDF 117
+- [A.2(a) · The detailed/working drawings of all the components of electrical installations ](../records/b3/b34b4719023723dbf790ef520433ddb0ea3c0df148ec61e14fd790db6e3018cb.json) · PDF 117
+- [A.2(b) · The detailed/working drawings of all the components of electrical installations ](../records/00/00886a72130d67c014dd44896053db5e21ca614d4c32112e59190ad782844994.json) · PDF 117
+- [A.2(c) · The detailed/working drawings of all the components of electrical installations ](../records/65/6523d163677da15a17cf173d189213fb3be9244907265e7131684c2a6b2b7981.json) · PDF 117
+- [A.2(d) · The detailed/working drawings of all the components of electrical installations ](../records/7e/7e200f7cde1612d40d6aeaeeda6ea5dda948fdfcf12dc2756435628e9b5e5045.json) · PDF 117
+- [A.2(e) · The detailed/working drawings of all the components of electrical installations ](../records/8c/8c1f9b7f0b20452e0856f0e4bb4aee6855189fdba471720eecd661fba4064166.json) · PDF 117
+- [A.3 · Care should be taken while selecting replacement parts. The spare parts should b](../records/5a/5ab6cb3f402721e07acb7111cd1702e6525bd73e9a619699b5d28cc71fc6d7f9.json) · PDF 117
+- [A.4 · The space where the equipment is kept should be clean and properly ventilated.](../records/01/01e3413d2c33046192361cb36e566c381d453363e84ffc318586ed7389959dd3.json) · PDF 117
+- [A.5 · Covers and doors should not be left open unnecessarily during maintenance.](../records/80/8013d2f05783127f10d3b488b03dd5943cfd7b6d3029eef6299340a99921b7e4.json) · PDF 117
+- [A.6 · Before removing the covers and connections, all covers and cable terminations](../records/c5/c59a42906f1bbe8aecbad5a835cfbcd5293b37b6544f06528a9872720161416b.json) · PDF 117
+- [A.7 · Those connections which have not been disturbed should also be checked for](../records/7d/7dc9450859cc1fa8797e0252cbb8acb1550d16e8abeeb746127f934c0684c5b9.json) · PDF 117
+- [A.8 · All insulations should be regularly checked. Solid insulations should be checked](../records/31/313f07659b740eb18db4dcd08a740b62c902ef5008b53601314f466d556dc447.json) · PDF 117
+- [A.9 · It should be ensured that the earthing connections are sound and all contact scr](../records/5d/5d17af35665b62472e5e7a4f8b6808c01ec20ff54e52f07c500f3686f4a7c16a.json) · PDF 118
+- [A.10 · During the examination of interlocks it is necessary to take precautions to prev](../records/60/605e4ed0b629d3d2581d82ed1f2788cb36907f08ecfa9caa13c391658522437c.json) · PDF 118

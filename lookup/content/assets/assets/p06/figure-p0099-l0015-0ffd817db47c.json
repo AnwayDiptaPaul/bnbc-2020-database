@@ -1,0 +1,74 @@
+{
+  "bbox": [
+    125.9999,
+    277.3016,
+    486.0853,
+    287.2616
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "identity_reconciliation": {
+    "case_id": "A24-02",
+    "classification": "caption_candidate",
+    "kind": "figure",
+    "occurrence_id": "bnbc:2020:p06:figure:6.2.2:at:pdf-0099-line-0015-char-0000",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Caption/formula is a source definition or explicitly repeated source expression.",
+    "review_scope": "source identity/layout only; all values/conditions unreviewed"
+  },
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 15,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.2.2:at:pdf-0099-line-0015-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.2",
+  "official_reference_id": "bnbc:2020:p06:figure:6.2.2",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 99,
+  "raw_line_sha256": "5e8120b7234d9f12875207c9ae35099376a3c31d82cb20a0cde25c1c020cfb9b",
+  "raw_page": "raw/part-06/page-0099.json",
+  "raw_page_sha256": "8c5d156b9a5eeffcc4a42aa3fed639438b7e8ee1bcd196cb4311d0772f214820",
+  "raw_text": "Figure 6.2.2 Design wind pressure for main wind force resisting system- Method 1",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0099-l0015-0ffd817db47c.png",
+    "pdf_page": 99,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "34367cd82176fba646fc53996605fd142d1fbd7829319a121be86fb0485d8125",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.4.17"
+  ],
+  "text_offset": 0
+}

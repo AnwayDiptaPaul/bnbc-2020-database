@@ -1,0 +1,1 @@
+- [In case of electrical appliances, manufacturer’s instructions for the usage and](../../../records/f8/f8b13fe248d763e79041caf149dafac60586febe42cecf65f3c78d48fde3aff0.json) · PDF 117

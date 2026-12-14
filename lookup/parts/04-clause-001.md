@@ -1,0 +1,36 @@
+- [1.1 · Scope](../records/ba/ba5533a8fd3ecbebef09f76caafb366c918352308e52ea9f9366204af8df5864.json) · PDF 4
+- [1.2 · Terminology](../records/5c/5c2e08b53f243913307745584868fb4fa5c19d650f266fdf6ee9fd640f65bcd0.json) · PDF 4
+- [1.3 · General Requirements](../records/04/04da7310378617b65869a3f62e6f9a7c8fa90c13c92253f2ade4a8b59a90fb49.json) · PDF 9
+- [1.3.1 · Height and Area Limitations](../records/91/91d171bf5b0b5e13f281904a120e05047bd6d2b76355e58f644c1c09a3ea2892.json) · PDF 9
+- [1.3.2 · Open Space or Fire Separation Requirement](../records/a2/a2af4502e1eec88162f45c0835c57955db5f4db1aa527cf4c3ba09ba455e7723.json) · PDF 9
+- [1.3.3 · Access Facilities for Fire Service](../records/a4/a4e535fa6f8c9c7b1634e044a83cef338bd99a765c5183ffc2fe55cba321e2eb.json) · PDF 9
+- [1.4 · Fire Drill](../records/d9/d9d34eaf7e1b6cb0dcf979b78d5e1816a8fe4cde89d26dff36033ef8d3c0e67e.json) · PDF 9
+- [1.5 · Fire Tests and Fire Resistance Rating](../records/08/0803edc9e31162940877b7b58161cb62f5d06aab47439ac5ca673833227a010e.json) · PDF 9
+- [1.5(a) · Fire Tests and Fire Resistance Rating (a) · (a) The fire resistance ratings of b](../records/2c/2c99cce0aaa5150733fc06e67ad74bc8e9f83c96a9b78d6136c264e3f4d65b14.json) · PDF 9
+- [1.5(b) · Fire Tests and Fire Resistance Rating (b) · (b) The construction materials which](../records/06/0638307217e0273a99a8e2bbb07ad0c3e574cb4a625e04428049850cd25b47dc.json) · PDF 9
+- [1.5(c) · Fire Tests and Fire Resistance Rating (c) · (c) Flame resistance rating of all m](../records/ff/ff5cfc77fe77c685ccaedffb6ea7ec2478ef4bac0475a4d627f914e1c5113308.json) · PDF 9
+- [1.5(d) · Fire Tests and Fire Resistance Rating (d) · (d) The fire door assemblies shall c](../records/2b/2b0af400be6d1e123d2a6289af4d7f6fb3f79eb93cb791160b9cd5ffacb012e8.json) · PDF 9
+- [1.5(e) · Fire Tests and Fire Resistance Rating (e) · (e) The fire windows and fire shutte](../records/cd/cd9ff741f10ae6db7a1ff589e70541aeaab3e12980b504575cb46bc383a75325.json) · PDF 9
+- [1.5(f) · Fire Tests and Fire Resistance Rating (f) · (f) The fire resistances rating of s](../records/56/56a7e48acba946fa4e9a7f39da9fc73036a9ed69d26dff71d56a15b09645f13b.json) · PDF 9
+- [1.6 · Related Appendix](../records/e7/e70f8182d5c259e3fbde8cbbee2fc697880109b9e8fccc9598e9d0c3e04e042a.json) · PDF 11
+- [2.1 · Occupancy Classification](../records/32/324fdc24a5dabf388fd3f15cf1d713807fca6e6ad8273e6e279074447fee4211.json) · PDF 12
+- [2.2 · Classification of Construction Types](../records/29/29cd5c8603d47d2b54d11bd1c43b3bdea1a9eb3c5a96b8e9f9b47625ed76b48a.json) · PDF 12
+- [2.3 · Fire Zones](../records/f4/f42d16fc979c142b612077cb58b7ee4897e4285f9adf5c66f8c52f7eda0d5ba3.json) · PDF 13
+- [2.4 · Mixed or Separated or Detached Occupancy](../records/e9/e98c088f4b002dd8adc07be8a1b17718d8ea26197d19b9dec161957f53c04b1f.json) · PDF 13
+- [2.5 · Openings In Separation Wall](../records/5b/5b4886fab939f09e2c6da0f489d904e3e2b16a71eb7279346902e54c88510446.json) · PDF 13
+- [2.5(a) · Openings In Separation Wall (a) · (a) The openings in occupancy separation wall ](../records/7b/7b084aa5f46c020f0abff6d0b7212eccbf83557c54d3b89758af1728fc9b2741.json) · PDF 13
+- [2.5(b) · Openings In Separation Wall (b) · (b) Openings in fire separating walls and floo](../records/a5/a5a91bd5f5a8bffaeb8bc5c6d7d51ba181ab0a54d406f97fbc22e492958427c7.json) · PDF 13
+- [2.5(c) · Openings In Separation Wall (c) · (c) Fire separation walls shall not have openi](../records/c2/c2558d7a146596ce2df06d43e50e1a11861487ca50413b275944b8c371001de4.json) · PDF 13
+- [2.5(d) · Openings In Separation Wall (d) · (d) Each protected openings in a fire separati](../records/e0/e02cd0704697970036e246b9e4e927a9d46ac9eeea1effe7f61709ce92bc2044.json) · PDF 13
+- [2.5(e) · Openings In Separation Wall (e) · (e) Openings of service lines like cables, ele](../records/3e/3e8070f13a1431dcf707b4f8c57ae4bc3db641ee8db5691f1880f67eec2377c1.json) · PDF 13
+- [2.5(f) · Openings In Separation Wall (f) · (f) All openings in the fire separation walls ](../records/66/66113867d5cf981d140d82c5b0c09953203401473b9287ceec27238c584cc100.json) · PDF 13
+- [2.6 · Smoke and Heat Vents](../records/3a/3ab4968d52b38c53ba1307aba2053fdbe61450f2ace4e32d545f3244e8665561.json) · PDF 15
+- [2.6(a) · Smoke and Heat Vents (a) · (a) Smoke and heat vents shall be installed in areas ](../records/21/215bc8ef76ea5ec598fabb8843011409c46693fb41a2db66c29a1adeb4e781a2.json) · PDF 15
+- [2.6(b) · Smoke and Heat Vents (b) · (b) Where exit access travel distance is more than 23](../records/c4/c4b848de3689bfdd523a05b1577c71d2df902c2bd36ecddcee5901c14404cf66.json) · PDF 15
+- [2.6(c) · Smoke and Heat Vents (c) · (c) The vent area and spacing of the vents shall comp](../records/af/affd93e9ee23128842f67655859e808a76da0f2bf32dd2b3ad7dd01836c579f8.json) · PDF 15
+- [2.6(d) · Smoke and Heat Vents (d) · (d) Closures of natural draft, smoke and heat vents s](../records/c8/c84dbe1a6eead583a74b4243852fce5fe811fab7bd8b1f543a4dcdaa27bb5160.json) · PDF 15
+- [2.6(e) · Smoke and Heat Vents (e) · (e) Smoke and heat vents on roof or ceiling or wall s](../records/82/82afe3331bb2ce7074a674260a3cd0f3534306406a8c2cbc1dcc1eda1b64bf83.json) · PDF 15
+- [2.6(f) · Smoke and Heat Vents (f) · (f) Fire Vents requirements for Industrial and Storag](../records/79/791758d8a1ab653097cb5cd3ec48fd30c52137d87267b5f9b483d4f621ad4487.json) · PDF 15
+- [2.7 · Electrical, Gas and Hvac Services](../records/a4/a4649355d2b174f0c1ce07584741140e3c79ef5a2c014554f3c18608cd1c7611.json) · PDF 16
+- [2.7(a) · Electrical, Gas and Hvac Services (a) · (a) Air-conditioning and ventilation sys](../records/9e/9e5a042770d2b2f347e2145577c1e2092f67b8a3120ecabb190534a6aa4015ac.json) · PDF 16
+- [2.7(b) · Electrical, Gas and Hvac Services (b) · (b) Properly designed fire dampers shall](../records/64/648d49ffa50ffd036b73760f0e30e87c49e4438c0da587557fce0981021ade08.json) · PDF 16

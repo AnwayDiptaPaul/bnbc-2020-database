@@ -1,0 +1,36 @@
+- [10.12.8 · Connection Slip](../records/39/391c2ee38747234977fcbc19970a2b6185595ef9f3e8597c6322277807107fd0.json) · PDF 906
+- [10.13 · Fabrication, Erection and Quality Control](../records/fa/fad1ae138ecdf97289b2b75575eb661fb50b90b3c569a4ddd545a512953be6c5.json) · PDF 906
+- [10.13.1 · Design Drawings and Specifications](../records/ee/ee5496f15acbc6a73d824dd8d4135d241da81e60cd6588ceef2ea614e2c949ae.json) · PDF 906
+- [10.13.1.1 · Detailing of components](../records/27/2727ee446a765344f1e6af4c84500a38164d42df8c3f963b2803fd0e279206ee.json) · PDF 907
+- [10.13.1.2 · Designer's responsibility](../records/c4/c44d3d7272d1bd43d8360c85bd189ad247c70892c34fa1ae65acd85e4956cc0a.json) · PDF 907
+- [10.13.1.2.1 · Levelling plates](../records/8d/8dc14fb6ba2302bb323d4dceb848740e9a8a7b24c56952f9044a47ba14e42b2b.json) · PDF 909
+- [10.13.1.2.2 · Non-structural elements](../records/16/16546c4385588e5359abdbf54bb29f2825b7bcff382100525ba9a152332ba0f3.json) · PDF 909
+- [10.13.1.2.3 · Camber](../records/e2/e26890d32bba48fe19725a51bc31108a9c439ba7a29abeaf977108ecf2f82536.json) · PDF 909
+- [10.13.1.2.4 · Painting information](../records/c4/c4786cebfd2fb52bf61f9a8f11bbbc230ac74ee129929e136171dc21f880c406.json) · PDF 909
+- [10.13.1.3 · Architectural, electrical and mechanical design drawings and specifications](../records/c8/c844edaf1329fb3f0defab0bb280ed379edcc920229e8a25c8ce17306e2b5c16.json) · PDF 909
+- [10.13.1.4 · Discrepancies](../records/24/246ce5d9c096e8d4b7aec2d798c062cbc5a820ad15e352983d54e4eb3eb86a8f.json) · PDF 909
+- [10.13.1.5 · Legibility of design drawings](../records/19/19e6198c4369be8ebb93aa2805c7c07bf32b5832db98c190ad3b571dc76e8d44.json) · PDF 910
+- [10.13.1.6 · Revisions to the design drawings and specifications](../records/3e/3eb80162bfb871291fdcd5653db9361fc6f3998ceb89a103c6fc85195b9ac2ad.json) · PDF 910
+- [10.13.2 · Shop and Erection Drawings](../records/7c/7c6adc84341bf72b824181b4146d0a02c54e7fe987921b8999afcd71f3b252c3.json) · PDF 910
+- [10.13.2.1 · Owner responsibility](../records/9f/9f6ccaeee3ecdddc44393b0e2e7a7c1032ba75c686aa96472d158b91e468d616.json) · PDF 910
+- [10.13.2.2 · Fabricator responsibility](../records/25/25bae33f610edd33a5cd34708cac600e40af138048a88ad6a0e5cb9838bb7654.json) · PDF 911
+- [10.13.2.3 · Use of CAD files and/or copies of design drawings](../records/62/62cf445b4aafffe989bdb30fe35375c73038670acd1bd570eaed54e772916422.json) · PDF 911
+- [10.13.2.4 · Approval](../records/f1/f1eb550b0adc53b11d293a2c15bd88387718998b1ee4192b5f90a8a37b0e980c.json) · PDF 912
+- [10.13.2.4.1 · Constituents of approval](../records/f9/f9977363ccb73bc1078253b416f2e61ed0eca034fcac61ff7ee52e187cfffa6a.json) · PDF 912
+- [10.13.2.4.2 · Authorization by owner](../records/51/5128c4248eab0a240472952cc93b068e92584a7516a98827ec8e62fcd1e87129.json) · PDF 913
+- [10.13.2.5 · Shop and/or erection drawings not furnished by the fabricator](../records/30/309bef02ba1cb39a2e1555f31a94d0d906c1cb1630734a2621f7525bdc32382b.json) · PDF 913
+- [10.13.2.6 · The RFI process](../records/43/439cf185bc4cc4c5dc69c9472755da4aa1fd4cd8d0d8e3de2573f90a3d838fbe.json) · PDF 913
+- [10.13.2.7 · Erection drawings](../records/0b/0b8693a40197667a188c683d4bfd224db8fdf8bad6fd27091c6cd4ebe524de43.json) · PDF 913
+- [10.13.3 · Materials](../records/10/10213f7382d53e780138f852b4df1ed2140a7d91b994949564fb19a2a7381d9a.json) · PDF 914
+- [10.13.3.1 · Mill materials](../records/e6/e622aa293a54f7e8484db5330c12592a49c6aaae8f569eeb5cabb562e32aaab0.json) · PDF 914
+- [10.13.3.2 · Stock materials](../records/62/622fa9f018604ec2b5337629c9374a52accca44ede55ec3553f40a39ed9ac62d.json) · PDF 914
+- [10.13.4 · Fabrication](../records/b5/b5be6c925682f2b8b33f8395ed8b29be8b87ffe80db2e3447df01e9f636abbda.json) · PDF 915
+- [10.13.4.1 · Cambering, curving and straightening](../records/c5/c562fe66930227808adb2b50b4dadbcf60a5d78919b5f3bad8109b7735f849a4.json) · PDF 915
+- [10.13.4.2 · Thermal cutting](../records/33/33053992e9df60eed0f71631c8144a71916dcca86c48c50e687699dcaa6a9694.json) · PDF 915
+- [10.13.4.3 · Planing of edges](../records/0e/0e96c254ede6a50b3bd2437099b3787341fef41448b7046fc20f59c2c1700805.json) · PDF 915
+- [10.13.4.4 · Welded construction](../records/a3/a3844191710d053d50ab8eeb4670a9e9c46fbdfd56d4ee9c777157118455098f.json) · PDF 916
+- [10.13.4.5 · Bolted construction](../records/fc/fc96398702882f749236bfb7859f0d8b7a01f115da6029d87d83cb98d48e44c2.json) · PDF 916
+- [10.13.4.6 · Compression joints](../records/3d/3d04f6542b7a22dde958e7f1f589c1947a8f0d389b96e9c7174289b676941895.json) · PDF 916
+- [10.13.4.7 · Dimensional tolerances](../records/5e/5e8262390577f0d0ace56f9d307bd934d7de25277fc285fb1a1e4052aae166d1.json) · PDF 916
+- [10.13.4.8 · Finish of column bases](../records/b6/b68481f3044a90bb108b578d51f1e9e5bfffcafc1840c59f59f0e75b6d2e7972.json) · PDF 916
+- [10.13.4.9 · Holes for anchor rods](../records/21/21c8930a22d03a2f5de480a87aef0503c821a7fc4f7bf67c18e5e22fb02fc9fe.json) · PDF 917

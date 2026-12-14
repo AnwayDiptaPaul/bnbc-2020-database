@@ -1,0 +1,43 @@
+{
+  "label": "Table 6.3.5",
+  "pdf_page": 248,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/05/p0248.webp",
+  "columns": [
+    "type",
+    "minimum cement kg/m³",
+    "minimum 28-day cylinder strength MPa",
+    "slump range mm"
+  ],
+  "rows": [
+    [
+      "footing or raft",
+      350,
+      20,
+      [
+        25,
+        125
+      ]
+    ],
+    [
+      "drilled shaft or cast-in-situ tremie pile",
+      400,
+      18,
+      [
+        125,
+        200
+      ]
+    ],
+    [
+      "driven pile",
+      350,
+      25,
+      [
+        25,
+        125
+      ]
+    ]
+  ],
+  "notes": "Remarks show a continuous column across rows. The text recommends retarder and plasticizer and references ASTM C143 slump testing. Consult the placement-specific requirements before selecting concrete.",
+  "verification": "Read all rows, the three numeric columns including cylinder basis, and the printed remarks."
+}

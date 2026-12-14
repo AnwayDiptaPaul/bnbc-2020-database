@@ -1,0 +1,1134 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3147\nAdjustment Factor for Building Height and Exposure, \nMean roof height (m) Exposure\nA B C\n4.6 1.00 1.21 1.47\n6.0 1.00 1.29 1.55\n7.6 1.00 1.35 1.61\n9.1 1.00 1.40 1.66\n10.7 1.05 1.45 1.70\n12.2 1.09 1.49 1.74\n13.7 1.12 1.53 1.78\n15.2 1.16 1.56 1.81\n16.8 1.19 1.59 1.84\n18.3 1.22 1.62 1.87\nFigure 6.2.2 Design wind pressure for main wind force resisting system- Method 1\n(h ≤ 18.3 m)\nEnclosed Buildings: Walls & Roofs\nNotes:\n1. Pressures shown are applied normal to the surface, for exposure A, at h = 9.1m, I = 1.0, and Kzt =\n1.0. Adjust to other conditions using Equation 6.2.4.\n2. Plus and minus signs signify pressures acting toward and away from the surfaces, respectively.\n3. For hip roofs with θ ≤ 25°, Zone 3 shall be treated as Zone 2.\n4. For effective wind areas between those given, value may be interpolated, otherwise use the value\nassociated with the lower effective wind area.\n5. Notation:\na: 10 percent of least horizontal dimension or 0.4h, whichever is smaller, but not less than either 4%\nof least horizontal dimension or 0.9 m.\nh: Mean roof height, in feet (meters), except that eave height shall be used for roof angles <10°.\nθ: Angle of plane of roof from horizontal, in degrees.\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        486.00809,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            486.00809,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213147"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3147"
+    },
+    {
+      "bbox": [
+        131.3999,
+        96.7017,
+        373.5259,
+        106.78168
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            96.7017,
+            362.74341,
+            106.6617
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "AdjustmentFactorforBuildingHeightandExposure,"
+        },
+        {
+          "bbox": [
+            364.66906,
+            96.82177,
+            373.5259,
+            106.78168
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 9.95991,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 45,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 9.95991
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Adjustment Factor for Building Height and Exposure, "
+    },
+    {
+      "bbox": [
+        131.8799,
+        112.1817,
+        377.74064,
+        122.1417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.8799,
+            112.1817,
+            377.74064,
+            122.1417
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Meanroofheight(m)Exposure"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Mean roof height (m) Exposure"
+    },
+    {
+      "bbox": [
+        268.3199,
+        126.7017,
+        446.74038,
+        136.6617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            268.3199,
+            126.7017,
+            446.74038,
+            136.6617
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ABC"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "A B C"
+    },
+    {
+      "bbox": [
+        171.3599,
+        140.2617,
+        451.97811,
+        150.2217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            171.3599,
+            140.2617,
+            451.97811,
+            150.2217
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "4.61.001.211.47"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "4.6 1.00 1.21 1.47"
+    },
+    {
+      "bbox": [
+        171.3599,
+        153.3417,
+        451.97811,
+        163.3017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            171.3599,
+            153.3417,
+            451.97811,
+            163.3017
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "6.01.001.291.55"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "6.0 1.00 1.29 1.55"
+    },
+    {
+      "bbox": [
+        171.3599,
+        166.3016,
+        451.97811,
+        176.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            171.3599,
+            166.3016,
+            451.97811,
+            176.2616
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "7.61.001.351.61"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "7.6 1.00 1.35 1.61"
+    },
+    {
+      "bbox": [
+        171.3599,
+        179.2616,
+        451.97811,
+        189.2216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            171.3599,
+            179.2616,
+            451.97811,
+            189.2216
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "9.11.001.401.66"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "9.1 1.00 1.40 1.66"
+    },
+    {
+      "bbox": [
+        168.8399,
+        192.3416,
+        451.97831,
+        202.3016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            168.8399,
+            192.3416,
+            451.97831,
+            202.3016
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "10.71.051.451.70"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "10.7 1.05 1.45 1.70"
+    },
+    {
+      "bbox": [
+        168.8399,
+        205.3016,
+        451.97831,
+        215.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            168.8399,
+            205.3016,
+            451.97831,
+            215.2616
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "12.21.091.491.74"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "12.2 1.09 1.49 1.74"
+    },
+    {
+      "bbox": [
+        168.8399,
+        218.2616,
+        451.97831,
+        228.2216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            168.8399,
+            218.2616,
+            451.97831,
+            228.2216
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "13.71.121.531.78"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "13.7 1.12 1.53 1.78"
+    },
+    {
+      "bbox": [
+        168.8399,
+        231.3416,
+        451.97831,
+        241.3016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            168.8399,
+            231.3416,
+            451.97831,
+            241.3016
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "15.21.161.561.81"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "15.2 1.16 1.56 1.81"
+    },
+    {
+      "bbox": [
+        168.8399,
+        244.3016,
+        451.97831,
+        254.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            168.8399,
+            244.3016,
+            451.97831,
+            254.2616
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "16.81.191.591.84"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "16.8 1.19 1.59 1.84"
+    },
+    {
+      "bbox": [
+        168.8399,
+        257.2616,
+        451.97831,
+        267.2216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            168.8399,
+            257.2616,
+            451.97831,
+            267.2216
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "18.31.221.621.87"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "18.3 1.22 1.62 1.87"
+    },
+    {
+      "bbox": [
+        125.9999,
+        277.3016,
+        486.0853,
+        287.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            277.3016,
+            486.0853,
+            287.2616
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Figure6.2.2Designwindpressureformainwindforceresistingsystem-Method1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "Figure 6.2.2 Design wind pressure for main wind force resisting system- Method 1"
+    },
+    {
+      "bbox": [
+        125.9999,
+        289.3016,
+        176.95142,
+        299.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            289.3016,
+            129.31028,
+            299.2616
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "("
+        },
+        {
+          "bbox": [
+            129.3595,
+            289.3016,
+            134.88674,
+            299.2616
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 9.96,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            137.40007,
+            289.3016,
+            176.95142,
+            299.2616
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "≤18.3m)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 9.96
+        },
+        {
+          "characters": 8,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "(h ≤ 18.3 m)"
+    },
+    {
+      "bbox": [
+        125.9999,
+        307.3016,
+        275.57224,
+        317.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            307.3016,
+            275.57224,
+            317.2616
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "EnclosedBuildings:Walls&Roofs"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "Enclosed Buildings: Walls & Roofs"
+    },
+    {
+      "bbox": [
+        132.5959,
+        529.7119,
+        154.76471,
+        538.2319
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            132.5959,
+            529.7119,
+            154.76471,
+            538.2319
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52,
+          "text": "Notes:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "Notes:"
+    },
+    {
+      "bbox": [
+        132.59989,
+        540.7519,
+        480.95603,
+        549.2719
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            132.59989,
+            540.7519,
+            382.53133,
+            549.2719
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52,
+          "text": "1.Pressuresshownareappliednormaltothesurface,forexposureA,at"
+        },
+        {
+          "bbox": [
+            385.08725,
+            540.7519,
+            389.33916,
+            549.2719
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 8.52,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            391.92733,
+            540.7519,
+            418.53003,
+            549.2719
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52,
+          "text": "=9.1m,"
+        },
+        {
+          "bbox": [
+            421.20849,
+            540.7519,
+            424.04026,
+            549.2719
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 8.52,
+          "text": "I"
+        },
+        {
+          "bbox": [
+            426.72909,
+            540.7519,
+            461.58189,
+            549.2719
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52,
+          "text": "=1.0,and"
+        },
+        {
+          "bbox": [
+            464.17071,
+            540.7519,
+            469.84275,
+            549.2719
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 8.52,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            469.7968,
+            543.5869,
+            473.49094,
+            549.1069
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 5.52,
+          "text": "zt"
+        },
+        {
+          "bbox": [
+            476.15988,
+            540.7519,
+            480.95603,
+            549.2719
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52,
+          "text": "="
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 5.52
+        },
+        {
+          "characters": 3,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 8.52
+        },
+        {
+          "characters": 75,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "1. Pressures shown are applied normal to the surface, for exposure A, at h = 9.1m, I = 1.0, and Kzt ="
+    },
+    {
+      "bbox": [
+        132.5898,
+        548.6719,
+        310.76009,
+        557.1919
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            132.5898,
+            548.6719,
+            310.76009,
+            557.1919
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52,
+          "text": "1.0.AdjusttootherconditionsusingEquation6.2.4."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 46,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "1.0. Adjust to other conditions using Equation 6.2.4."
+    },
+    {
+      "bbox": [
+        132.5898,
+        559.7119,
+        463.64453,
+        568.2319
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            132.5898,
+            559.7119,
+            463.64453,
+            568.2319
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52,
+          "text": "2.Plusandminussignssignifypressuresactingtowardandawayfromthesurfaces,respectively."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 83,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "2. Plus and minus signs signify pressures acting toward and away from the surfaces, respectively."
+    },
+    {
+      "bbox": [
+        132.5898,
+        570.7519,
+        348.68162,
+        579.2719
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            132.5898,
+            570.7519,
+            348.68162,
+            579.2719
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52,
+          "text": "3.Forhiproofswithθ≤25°,Zone3shallbetreatedasZone2."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 50,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "3. For hip roofs with θ ≤ 25°, Zone 3 shall be treated as Zone 2."
+    },
+    {
+      "bbox": [
+        132.5898,
+        581.6719,
+        480.77507,
+        590.1919
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            132.5898,
+            581.6719,
+            480.77507,
+            590.1919
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52,
+          "text": "4.Foreffectivewindareasbetweenthosegiven,valuemaybeinterpolated,otherwiseusethevalue"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 84,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "4. For effective wind areas between those given, value may be interpolated, otherwise use the value"
+    },
+    {
+      "bbox": [
+        132.5898,
+        589.7119,
+        288.20001,
+        598.2319
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            132.5898,
+            589.7119,
+            288.20001,
+            598.2319
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52,
+          "text": "associatedwiththelowereffectivewindarea."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 40,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "associated with the lower effective wind area."
+    },
+    {
+      "bbox": [
+        132.5898,
+        600.7519,
+        173.23499,
+        609.2719
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            132.5898,
+            600.7519,
+            173.23499,
+            609.2719
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52,
+          "text": "5.Notation:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "5. Notation:"
+    },
+    {
+      "bbox": [
+        132.5898,
+        611.6719,
+        480.96191,
+        620.1919
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            132.5898,
+            611.6719,
+            136.84171,
+            620.1919
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 8.52,
+          "text": "a"
+        },
+        {
+          "bbox": [
+            136.90958,
+            611.6719,
+            480.96191,
+            620.1919
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52,
+          "text": ":10percentofleasthorizontaldimensionor0.4h,whicheverissmaller,butnotlessthaneither4%"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 8.52
+        },
+        {
+          "characters": 84,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "a: 10 percent of least horizontal dimension or 0.4h, whichever is smaller, but not less than either 4%"
+    },
+    {
+      "bbox": [
+        144.58996,
+        619.7119,
+        276.19976,
+        628.2319
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.58996,
+            619.7119,
+            276.19976,
+            628.2319
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52,
+          "text": "ofleasthorizontaldimensionor0.9m."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 33,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "of least horizontal dimension or 0.9 m."
+    },
+    {
+      "bbox": [
+        132.5898,
+        630.7519,
+        461.24447,
+        639.2719
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            132.5898,
+            630.7519,
+            136.84171,
+            639.2719
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 8.52,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            136.90958,
+            630.7519,
+            461.24447,
+            639.2719
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52,
+          "text": ":Meanroofheight,infeet(meters),exceptthateaveheightshallbeusedforroofangles<10°."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 8.52
+        },
+        {
+          "characters": 80,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "h: Mean roof height, in feet (meters), except that eave height shall be used for roof angles <10°."
+    },
+    {
+      "bbox": [
+        132.5898,
+        641.6719,
+        316.88038,
+        650.1919
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            132.5898,
+            641.6719,
+            136.76517,
+            650.1919
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 8.52,
+          "text": "θ"
+        },
+        {
+          "bbox": [
+            136.7898,
+            641.6719,
+            316.88038,
+            650.1919
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52,
+          "text": ":Angleofplaneofrooffromhorizontal,indegrees."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 8.52
+        },
+        {
+          "characters": 44,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.52
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "θ: Angle of plane of roof from horizontal, in degrees."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 30,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 99,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3147       Adjustment Factor for Building Height and Exposure,  Mean roof height (m) Exposure A B C 4.6 1.00 1.21 1.47 6.0 1.00 1.29 1.55 7.6 1.00 1.35 1.61 9.1 1.00 1.40 1.66 10.7 1.05 1.45 1.70 12.2 1.09 1.49 1.74 13.7 1.12 1.53 1.78 15.2 1.16 1.56 1.81 16.8 1.19 1.59 1.84 18.3 1.22 1.62 1.87 Figure 6.2.2 Design wind pressure for main wind force resisting system- Method 1 (h ≤ 18.3 m) Enclosed Buildings: Walls & Roofs      Notes: 1. Pressures shown are applied normal to the surface, for exposure A, at h = 9.1m, I = 1.0, and Kzt = 1.0. Adjust to other conditions using Equation 6.2.4. 2. Plus and minus signs signify pressures acting toward and away from the surfaces, respectively. 3. For hip roofs with θ ≤ 25°, Zone 3 shall be treated as Zone 2. 4. For effective wind areas between those given, value may be interpolated, otherwise use the value associated with the lower effective wind area. 5. Notation: a:  10 percent of least horizontal dimension or 0.4h, whichever is smaller, but not less than either 4% of least horizontal dimension or 0.9 m. h:  Mean roof height, in feet (meters), except that eave height shall be used for roof angles <10°. θ:  Angle of plane of roof from horizontal, in degrees. BNBC 2020Part VIChapter 2",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3147\nAdjustment Factor for Building Height and Exposure, \nMean roof height (m) Exposure\nA B C\n4.6 1.00 1.21 1.47\n6.0 1.00 1.29 1.55\n7.6 1.00 1.35 1.61\n9.1 1.00 1.40 1.66\n10.7 1.05 1.45 1.70\n12.2 1.09 1.49 1.74\n13.7 1.12 1.53 1.78\n15.2 1.16 1.56 1.81\n16.8 1.19 1.59 1.84\n18.3 1.22 1.62 1.87\nFigure 6.2.2 Design wind pressure for main wind force resisting system- Method 1\n(h ≤ 18.3 m)\nEnclosed Buildings: Walls & Roofs\nNotes:\n1. Pressures shown are applied normal to the surface, for exposure A, at h = 9.1m, I = 1.0, and Kzt =\n1.0. Adjust to other conditions using Equation 6.2.4.\n2. Plus and minus signs signify pressures acting toward and away from the surfaces, respectively.\n3. For hip roofs with θ ≤ 25°, Zone 3 shall be treated as Zone 2.\n4. For effective wind areas between those given, value may be interpolated, otherwise use the value\nassociated with the lower effective wind area.\n5. Notation:\na: 10 percent of least horizontal dimension or 0.4h, whichever is smaller, but not less than either 4%\nof least horizontal dimension or 0.9 m.\nh: Mean roof height, in feet (meters), except that eave height shall be used for roof angles <10°.\nθ: Angle of plane of roof from horizontal, in degrees.\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

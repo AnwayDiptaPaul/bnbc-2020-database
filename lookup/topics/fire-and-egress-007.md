@@ -1,0 +1,42 @@
+# fire-and-egress
+
+- [Fire Detection, Alarm, Evacuation and Extinguishment System](../records/20/20218d04d2f4a09e00307fb65f254b99a227227059dccbe6b39c730947c8a1b3.json) · `bnbc:2020:p03:chapter:2:clause:2.8.6`
+- [Fire Detection, Alarm, Evacuation and Extinguishment System](../records/fb/fbf0db4b9365be0c698640928a548ec2be08dfeabd0dd36483a401113918dec5.json) · `bnbc:2020:p03:chapter:2:clause:2.9.6`
+- [Fire Detector, Alarm, Evacuation and Extinguishment System](../records/33/33c6846a9f4276b53f787bb2edc2ba03480662f2ec85764e191078aec37a1a08.json) · `bnbc:2020:p03:chapter:2:clause:2.16.6`
+- [Fire Drill](../records/d9/d9d34eaf7e1b6cb0dcf979b78d5e1816a8fe4cde89d26dff36033ef8d3c0e67e.json) · `bnbc:2020:p04:chapter:1:clause:1.4`
+- [Fire drill shall be conducted as detailed under the fire safety plan. The](../records/09/099d1ff320b6783870e75ef99debda427adb34fe7f567757b179fe95be22884e.json) · `bnbc:2020:p04:appendix:A:clause:A.7.1`
+- [Fire Drills](../records/df/df1149689cd24ebd84182d8d9c95751eb26aaf68b98f6b2009e51cfecb1e2bb3.json) · `bnbc:2020:p04:appendix:A:clause:A.7`
+- [Fire duration](../records/c3/c3c4b15b26cfed91c83c5afc97fb1709b65d24e3c2f83bb5ef3211700191afca.json) · `bnbc:2020:p06:chapter:10:clause:10.18.2.1.4`
+- [Fire Exits](../records/82/825e5371b68db2dffa181d0cc177479aacaed8ef2ebda4ccba23971bad9122db.json) · `bnbc:2020:p07:chapter:3:clause:3.11.2.6`
+- [Fire Hazards](../records/3c/3c764e70ac99e69018ee106128411923dc5e4fda0e1379bc005630baca439ba6.json) · `bnbc:2020:p07:chapter:3:clause:3.11.2`
+- [Fire Hazards](../records/f9/f90f69a70c4faa90a2a97d0085bb3a5399c2ac6f95540c63d92f619d336161c5.json) · `bnbc:2020:p07:chapter:3:clause:3.5.6.4`
+- [Fire Lifts](../records/71/71bbeb3477777965d24ecd93a5f6b66736de686f8810f667f8161a6075396d04.json) · `bnbc:2020:p04:chapter:2:clause:2.11`
+- [Fire Prevention and Protection Program](../records/e8/e89664935c9724bf2521dae053dae1affd028a8e3e440ead5c32e57b0526a462.json) · `bnbc:2020:p04:appendix:A:clause:A.9.1`
+- [Fire Protection](../records/82/82f450cef058369aea8a3bea8af7529e35a2fb36413eb05f372ad672bb8e86bf.json) · `bnbc:2020:p07:chapter:3:clause:3.11.2.1`
+- [Fire Protection Plan](../records/a5/a5309dce26a4cc6de11592fb9639dd54a4696151efdc7e53d2352e1abb61e9fa.json) · `bnbc:2020:p04:chapter:5:clause:5.1.6`
+- [Fire Protection: If a thickness of cover for fire protection greater than](../records/31/317818748ca4cb1fb06d15cefdd699a7db5d56be0a44b50fbcc71901ff6be8d3.json) · `bnbc:2020:p06:chapter:8:clause:8.1.7.7`
+- [Fire pump](../records/56/56975f10a644bfcfa62ba7642d948a3f72de63ef907d926bc44c789598c0ab3b.json) · `bnbc:2020:p04:chapter:4:clause:4.2.2.5`
+- [Fire Reporting](../records/b8/b82cfd6e9190d7bbc23f51909a8295570a6325b617cf088f21de0b5769b033d4.json) · `bnbc:2020:p04:appendix:A:clause:A.2`
+- [Fire Safety Deputy Director](../records/55/55e173240bee2b56ea685843a4f3b3fe938f89fa48c46e9331342268735f09c7.json) · `bnbc:2020:p04:appendix:A:clause:A.4.3`
+- [Fire Safety Director](../records/08/087f570c6f8491717ef5f6f12e30671f3447397fac7fc638d1d9610e6254062f.json) · `bnbc:2020:p04:appendix:A:clause:A.4.2`
+- [Fire Safety Plan](../records/0f/0fc5220a200748a71240636b122c976feac030e3e39404cc3ec11f5da2e6f289.json) · `bnbc:2020:p04:appendix:A:clause:A.6`
+- [Fire safety plan elaborates the purpose and objective of the plan with details of](../records/55/55c885bd2bb6c2d7e7678aea574cd8f2c3e09a6ac644cbd851c9825672979fa5.json) · `bnbc:2020:p04:appendix:A:clause:A.6.2`
+- [Fire safety plan starts with the location, address of the building with telephone](../records/1f/1fc893a44f77a055b5e97925fe459acdcc21de8b927867441b5a9d1b91dde9d9.json) · `bnbc:2020:p04:appendix:A:clause:A.6.3`
+- [Fire Safety Staff](../records/58/580e6db40aee77748982ef2b960210d9b7a7b7bfa364fec8c0939a8ccea04be1.json) · `bnbc:2020:p04:appendix:A:clause:A.4`
+- [Fire separation distance shall be measured from the face of peripheral wall of a](../records/82/821a573869400ab51cf9aa1fb893633ffffc39dfec0c94df0cb4669cb10a36f5.json) · `bnbc:2020:p03:chapter:2:clause:2.4.1.2`
+- [Fire Tests and Fire Resistance Rating](../records/08/0803edc9e31162940877b7b58161cb62f5d06aab47439ac5ca673833227a010e.json) · `bnbc:2020:p04:chapter:1:clause:1.5`
+- [Fire Tests and Fire Resistance Rating (a) · (a) The fire resistance ratings of building assemblies and structural elements](../records/2c/2c99cce0aaa5150733fc06e67ad74bc8e9f83c96a9b78d6136c264e3f4d65b14.json) · `bnbc:2020:p04:chapter:1:clause:1.5:marker:a:pdf-0009-line-0025`
+- [Fire Tests and Fire Resistance Rating (b) · (b) The construction materials which are intended to be classified as non-](../records/06/0638307217e0273a99a8e2bbb07ad0c3e574cb4a625e04428049850cd25b47dc.json) · `bnbc:2020:p04:chapter:1:clause:1.5:marker:b:pdf-0009-line-0027`
+- [Fire Tests and Fire Resistance Rating (c) · (c) Flame resistance rating of all materials used for interior finish and trim shall](../records/ff/ff5cfc77fe77c685ccaedffb6ea7ec2478ef4bac0475a4d627f914e1c5113308.json) · `bnbc:2020:p04:chapter:1:clause:1.5:marker:c:pdf-0009-line-0029`
+- [Fire Tests and Fire Resistance Rating (d) · (d) The fire door assemblies shall conform to the test requirements of ASTM](../records/2b/2b0af400be6d1e123d2a6289af4d7f6fb3f79eb93cb791160b9cd5ffacb012e8.json) · `bnbc:2020:p04:chapter:1:clause:1.5:marker:d:pdf-0009-line-0031`
+- [Fire Tests and Fire Resistance Rating (e) · (e) The fire windows and fire shutters shall meet the test requirements of](../records/cd/cd9ff741f10ae6db7a1ff589e70541aeaab3e12980b504575cb46bc383a75325.json) · `bnbc:2020:p04:chapter:1:clause:1.5:marker:e:pdf-0010-line-0002`
+- [Fire Tests and Fire Resistance Rating (f) · (f) The fire resistances rating of structural elements are provided in Table 4.1.1.](../records/56/56a7e48acba946fa4e9a7f39da9fc73036a9ed69d26dff71d56a15b09645f13b.json) · `bnbc:2020:p04:chapter:1:clause:1.5:marker:f:pdf-0010-line-0004`
+- [Fire Zone 1](../records/eb/eb9472fe9d6fa0d1eedd75b029a53a0fd4fafad870e629a2580e9652a67e5468.json) · `bnbc:2020:p03:chapter:3:clause:3.1.5.1`
+- [Fire Zone 2](../records/be/bec36539c5f7060bb5ab39325c93ecdc43855391f01c1926fb7f9f0277c03f81.json) · `bnbc:2020:p03:chapter:3:clause:3.1.5.2`
+- [Fire Zone 3](../records/e4/e45099834d4702eadc09d679bfdf6bb2156261008a89189cd72b88c2b7a960d8.json) · `bnbc:2020:p03:chapter:3:clause:3.1.5.3`
+- [Fire Zones](../records/50/50dc955f9f8ba405c2162bb9ad831bdc3002aaaa97ee72d9a5a6866d25f276a8.json) · `bnbc:2020:p03:chapter:3:clause:3.1.5`
+- [Fire Zones](../records/f4/f42d16fc979c142b612077cb58b7ee4897e4285f9adf5c66f8c52f7eda0d5ba3.json) · `bnbc:2020:p04:chapter:2:clause:2.3`
+- [Fixed Type Fire Hydrant System](../records/64/641193488bb3810f3d6d47abe8b535bea6ed5bab8dd157f1d4a4e6f76681a220.json) · `bnbc:2020:p04:chapter:4:clause:4.2`
+- [Fixed type fire protection system means there shall be a pipe circuit to cover full](../records/20/20e9ff37960f12764b4c189d2df28f0be016cf4f834e341c1c75ae544d48e3aa.json) · `bnbc:2020:p04:chapter:4:clause:4.1.3`
+- [Floor-level Exit Signs: For floor-level exit signs additional approved low-level](../records/5c/5c99e396f442fd917b3614e192111e7d77dc1d214c3c551ea727d15c224eb919.json) · `bnbc:2020:p04:chapter:3:clause:3.16.1.5`
+- [For provisions on safety of bamboo structures against fire, see Part 7.](../records/ce/ce1f449b8f40945af196c64c402e92a96a234f8e8ecab326ae98e9acce1c3686.json) · `bnbc:2020:p06:chapter:4:clause:4.4.6.3.2`

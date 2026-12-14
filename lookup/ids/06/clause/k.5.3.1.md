@@ -1,0 +1,1 @@
+- [The nominal pullout strength of a single anchor in tension, , shall not exceed](../../../records/9c/9c0fc4fef293e9be6260bf95d06e6e29b00b42fb8937ec4bd7b2e273eeab5629.json) · PDF 1281

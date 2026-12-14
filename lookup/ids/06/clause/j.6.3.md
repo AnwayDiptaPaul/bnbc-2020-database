@@ -1,0 +1,1 @@
+- [The shear strength of ribbed and hollow slabs shall be provided to satisfy the](../../../records/6e/6e70de59d43f7dd6e29e321a6f2fd5311c5d70a1fd7374e7388e637771980d88.json) · PDF 1250

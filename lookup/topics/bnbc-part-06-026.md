@@ -1,0 +1,32 @@
+# bnbc-part-06
+
+- [Unless determined in accordance with Sec K.8.4, minimum edge distances for](../records/d0/d0c82c10060a83901a2665cd99357b2c3865266fa8a33a77ca37297868a176e9.json) · `bnbc:2020:p06:appendix:K:clause:K.8.3`
+- [Unless stiffness values are obtained by a more comprehensive analysis,](../records/90/908c279d9c91618f613efddebabd172b7aa1e43910c20291a56fae9b9970d0e9.json) · `bnbc:2020:p06:appendix:J:clause:J.2.10.4`
+- [Unless values are obtained by a more comprehensive analysis, additional long-](../records/0d/0dd248dd7be9eb8ebc777e6e9e7d8bbb5f153b90575c5c18c9b12dc3d890253a.json) · `bnbc:2020:p06:appendix:J:clause:J.2.10.6`
+- [Uplift Effects](../records/ef/ef8ad822e5a0ab516520b94ddef5c600f53646f299df87c75fa942e0db20eb83.json) · `bnbc:2020:p06:chapter:1:clause:1.5.9`
+- [VALUES OF APPROXIMATE PERIOD PARAMETERS](../records/d3/d347b34d4bfb6ae302907b65a4addb7c99c94c22f550cfd2a11f179ff38fb9dd.json) · `bnbc:2020:p06:appendix:P:clause:P.4`
+- [Vertical irregularity](../records/80/804a8063564fa2f1998f2ec0f3f04f44e35248e289092a0e0156f8f9140bd824.json) · `bnbc:2020:p06:chapter:1:clause:1.3.4.2.1`
+- [Visual Welding Inspection](../records/a2/a23895b873165d243cc97800a0cc9bda64987bcfe397f951ac9f5977a8f3c897.json) · `bnbc:2020:p06:appendix:O:clause:O.5.1`
+- [Walls and Framing](../records/62/62c4934510c0b3da4ec98512a0aaf55d3ddeb40d27b166d8980a698dc3ae2687.json) · `bnbc:2020:p06:chapter:1:clause:1.2.14`
+- [Wash Boring](../records/71/71eee5d4e75aa6d20fe38a35eaba14e8fa5baf54602275caf73e02061ff7bc65.json) · `bnbc:2020:p06:appendix:D:clause:D.1.4`
+- [Weld Metal Testing Requirements](../records/95/95cb77d53442337780bd72200ffbf8c2b7ceef19b1f7e1635d6fbc9e9d3aac0e.json) · `bnbc:2020:p06:appendix:Q:clause:Q.8.3`
+- [Weld Tabs](../records/94/9435fee3a7c3710aa6df481bf53646511fe273829e60cf023f887d600edf9ee8.json) · `bnbc:2020:p06:appendix:S:clause:S.6.5`
+- [Welding Processes](../records/47/4738e2907a778fcd4a9e5b70ec5b2230e352d2253f557e0423ead038f1b460fc.json) · `bnbc:2020:p06:appendix:S:clause:S.7.1`
+- [Welds](../records/ae/ae8022add2051fb56456631c5d33e98f99e1fd582c4c1a2b888fa5f1bfbed51e.json) · `bnbc:2020:p06:appendix:Q:clause:Q.5.6`
+- [When a strut has uniform cross-sectional area over its length, β = 1.0](../records/e4/e41c9c5a8548f2b97743f08b9066fd76127504b30393008a04ed3dceffcd3d51.json) · `bnbc:2020:p06:appendix:I:clause:I.3.2.1`
+- [When an anchor is located in a region of a concrete member where analysis](../records/b2/b2ba955d38b85e767d808d71de4c838ba19768a4c2957d929c7b699043257fb3.json) · `bnbc:2020:p06:appendix:K:clause:K.5.3.6`
+- [When an entire composite member is assumed to resist vertical shear, design](../records/e0/e07e922061aededee615f696808052ae7d7b18b9ec043f082434c9a181b1cd93.json) · `bnbc:2020:p06:appendix:J:clause:J.13.2`
+- [When anchor diameters are not greater than 50 mm, and tensile embedments are](../records/54/54909ec5fc1acb5f186ce806621da61812d1c2bac3a6dae5de5b430279b9427c.json) · `bnbc:2020:p06:appendix:K:clause:K.4.2.2`
+- [When anchors are located in a region of a concrete member where analysis](../records/08/08fce11c5cb74ebb335093dffa8a09641ec589e772b4f5b5d9bcfde80d36e319.json) · `bnbc:2020:p06:appendix:K:clause:K.5.2.6`
+- [When design yield strength for tension reinforcement exceeds 275 N/mm2,](../records/a2/a2d68516ee344c841a7a36500bc63503624ee82a8633ad538e867c0ab42f623d.json) · `bnbc:2020:p06:appendix:J:clause:J.2.9.3`
+- [When flanges of T-beam construction are in tension, part of the flexural tension](../records/49/49a0be8e84d7736e2c775235ab49456f3cd40e551177491a470099a58435f1a3.json) · `bnbc:2020:p06:appendix:J:clause:J.2.9.5`
+- [When supporting surface is wider on all sides than the loaded area, the limiting](../records/e0/e06b18fdeed2ebd3d6c8cca0c5eae6bbe24b33737bef02e104a9607e618cc212.json) · `bnbc:2020:p06:appendix:J:clause:J.10.6.2`
+- [When the reaction, in the direction of applied shear, introduces compression](../records/01/015a4cd27028bbafed55e167a443db089ffafe569fcd9b826ecd16151daf3a62.json) · `bnbc:2020:p06:appendix:J:clause:J.2.7.2`
+- [Where an additional plate or washer is added at the head of the anchor, it shall](../records/07/07f6bbbf289cb33ebf028f3348d1851de94463cb7ff73fa93876e4e4323d28a0.json) · `bnbc:2020:p06:appendix:K:clause:K.5.2.8`
+- [Where anchor reinforcement is developed in accordance with Sec. 8.3 on both](../records/9b/9b17fc91bd8455524e7092c0799c908c090a3b1359f6cd2e57542c2b3fe0efaa.json) · `bnbc:2020:p06:appendix:K:clause:K.5.2.9`
+- [Where anchor reinforcement is either developed in accordance with Sec 8.2 on](../records/21/21fcf77c1f28152ee29b4de07f62ea8bd52a56b94c43423ad2a5ab7a5f3bee73.json) · `bnbc:2020:p06:appendix:K:clause:K.6.2.9`
+- [Where anchors are used with built-up grout pads, the nominal strengths of Sec](../records/30/303372b16fcb608084c73ad5d10bfb4a7925454fab12c592e4a96c3f9f528c59.json) · `bnbc:2020:p06:appendix:K:clause:K.6.1.3`
+- [Where shear force exceeds shear strength , shear reinforcement shall be](../records/e4/e4048cc2dd706539768ce906755f1769044b83f9a08ade7268fc629a37a24704.json) · `bnbc:2020:p06:appendix:J:clause:J.8.4.8`
+- [Where the principal reinforcement in a slab which is considered as the flange of](../records/62/621ebf83b5703ae135dfad4af8f01e62f2817cd37579358846750546c7b136ae.json) · `bnbc:2020:p06:appendix:J:clause:J.2.8.4`
+- [With deep embedment close to an edge ℎ , the nominal side-face](../records/25/2508ca3a0279ca76b993146f2531db0e814504ad696ef433be4d1d87c88b3d67.json) · `bnbc:2020:p06:appendix:K:clause:K.5.4.1`
+- [β = 0.80, β = 0.60](../records/75/756233531cd2bba515f44132c5fa790de908595bb1f53e6e02523469d4056fb6.json) · `bnbc:2020:p06:appendix:I:clause:I.5.2.3`

@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    159.24008,
+    380.7417,
+    452.63052,
+    390.7017
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 3,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.E.3:at:pdf-0224-line-0003-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.E.3",
+  "official_reference_id": "bnbc:2020:p03:figure:3.E.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 224,
+  "raw_line_sha256": "6b9b7bbc33ac5f56bb937337e9f89d753649f9be666c7564d78fbb1078b0b04f",
+  "raw_page": "raw/part-03/page-0224.json",
+  "raw_page_sha256": "807f06ffea04217b31bad8ae736fc1da0c88b672bdff89e30331673a1de2f597",
+  "raw_text": "Figure 3.E.3 Semi-detached building (abutting neighboring building)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0224-l0003-15ceae20e40a.png",
+    "pdf_page": 224,
+    "pixel_bbox": [
+      477,
+      762,
+      1358,
+      1173
+    ],
+    "pixels": [
+      881,
+      411
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "8b18f38c3456f2a1e1dfaac6a63316663761cbd13222b27b3a60a9ecd7569761",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    159.24008,
+    254.28,
+    452.63052,
+    390.7017
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:E:clause:E.2.2"
+  ],
+  "text_offset": 0
+}

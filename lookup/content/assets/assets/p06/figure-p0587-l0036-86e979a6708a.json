@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    141.7199,
+    638.87338,
+    470.529,
+    649.43338
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 36,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.7.7(a):at:pdf-0587-line-0036-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.7.7(a)",
+  "official_reference_id": "bnbc:2020:p06:figure:6.7.7(a)",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": "a",
+  "part": 6,
+  "pdf_page": 587,
+  "raw_line_sha256": "bbac63037899b72ff384b9b7f7ddb98ae6e6e142da4a1369d2c478658f349634",
+  "raw_page": "raw/part-06/page-0587.json",
+  "raw_page_sha256": "f8ab803f3c7b3c588796db0e7a166c44f604b3281f4fbd07c7b6855aec8a32a8",
+  "raw_text": "Figure 6.7.7 (a) RC frame construction; (b) Confined masonry construction",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0587-l0036-86e979a6708a.png",
+    "pdf_page": 587,
+    "pixel_bbox": [
+      389,
+      1494,
+      1412,
+      1949
+    ],
+    "pixels": [
+      1023,
+      455
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "393708ad94d504c1ac7482721800ed45b1a27bb0ecc588e916b2ce2999e498fd",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    129.84,
+    498.24,
+    470.529,
+    649.43338
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.11.3"
+  ],
+  "text_offset": 0
+}

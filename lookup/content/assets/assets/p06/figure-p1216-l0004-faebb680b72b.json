@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    207.24153,
+    612.1015,
+    404.54444,
+    622.0615
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 4,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.I.3:at:pdf-1216-line-0004-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.I.3",
+  "official_reference_id": "bnbc:2020:p06:figure:6.I.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1216,
+  "raw_line_sha256": "631481c089e15d49360d543e2898e01bc69b4b7fb887fad4a22a50d41171cd14",
+  "raw_page": "raw/part-06/page-1216.json",
+  "raw_page_sha256": "fabd7d0efe96d8617868143fb3d8239ec250468bad05ee4c18f5ad94b2ea2ef6",
+  "raw_text": "Figure 6.I.3 Description of strut-and-tie model",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1216-l0004-faebb680b72b.png",
+    "pdf_page": 1216,
+    "pixel_bbox": [
+      618,
+      1434,
+      1223,
+      1867
+    ],
+    "pixels": [
+      605,
+      433
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "fb4243b01ead9b8ba278e4492da1e9f7b74d5ac4e6efb07d27cf553677480a7d",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    206.04,
+    478.2,
+    407.52,
+    622.0615
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:I:clause:I.1"
+  ],
+  "text_offset": 0
+}

@@ -1,0 +1,42 @@
+# related-documents
+
+- [3.7.6.1 · বন্যা নিয়ন্ত্রণ বনাম বন্যার সাথে সহাবস্থানঃ খননের মাধ্যমে উন্নয়ন (Dig & Mound) ক�ৌশল](../records/d9/d97a43195fcb083031680c6cbf98a3217849c1b7e7231d45ec4659b402fdfdd9.json) · `dap:2022-2035:v1:pdf:0149:region:007:native-heading:052`
+- [3.7.6.1 ভূ মি উন্নয়ন (Land development) ও পানি ব্যবস্থাপনা সংক্রান্ত নির্দেশনা](../records/35/3518668d56eae26b07d33a48abef384d57f02194640aac4f0ae781498eaaaf04.json) · `dap:2022-2035:v1:pdf:0149:region:007`
+- [3.7.7 সু পারিশ](../records/d8/d8e67290b0263713cfdde2e3d3e5109017179beffdcfdd4d03fb04155a733052.json) · `dap:2022-2035:v1:pdf:0159`
+- [3.7.7 সু পারিশ](../records/ef/efbfbd66c48196878356ef4ff94a8bf76d56dbdd024b197ac88cb52926d7b16f.json) · `dap:2022-2035:v1:pdf:0159:region:000`
+- [3.8 ভূ তাত্ত্বিক ও ভূ কম্পনজনিত দু র্য োগ-সংক্রান্ত নির্দেশনা (SIESMIC HAZARD)](../records/9c/9c991b9513bc060ca0586d5f9ce9ab239909211a9641433142279d154093d5a4.json) · `dap:2022-2035:v1:pdf:0160`
+- [3.9 বিশেষ স্থাপনা সংক্রান্ত নির্দেশিকা](../records/88/8850c340d1a4322578a811b01fa60f42b5e9791fe829a750d1c1046b51f87200.json) · `dap:2022-2035:v1:pdf:0162`
+- [3.9 বিশেষ স্থাপনা সংক্রান্ত নির্দেশিকা](../records/bb/bb0c048b1a7eec1458b08e1358c6f90dc05c155e7a4bb0cb37956e0389df7d5c.json) · `dap:2022-2035:v1:pdf:0162:region:000`
+- [3.9.1 বিশেষ গুরুত্বপূ র্ণ স্থাপনা (Key Point Installations কেপিআই-KPI)](../records/ba/ba0ef2901eabc63de361954ff1f61fe22b8308b9aaca54ad530760993a7df0b8.json) · `dap:2022-2035:v1:pdf:0162:region:002`
+- [3.9.4 হাজারীবাগ ট্যানারী শিল্প ও সংলগ্ন এলাকা](../records/ff/ffa42c6661c2f2ce35d797135f5a4af39d5f0c43dc531e031413ed930625682a.json) · `dap:2022-2035:v1:pdf:0165`
+- [4.0 অবকাঠাম�ো, সেবা ও অন্যান্য উন্নয়ন ব্যবস্থাপনা](../records/43/43d51dcfc78420df39797c2992eccf305e50afd52b1c4b70e5f93b70490365bb.json) · `dap:2022-2035:v1:pdf:0036`
+- [4.0 অবকাঠাম�ো, সেবা ও অন্যান্য উন্নয়ন ব্যবস্থাপনা](../records/55/55770c72a5357433b8559ad31e771f2fc9488b754633a68e3700f232758876fd.json) · `dap:2022-2035:v1:pdf:0036:region:000`
+- [4.1 নগরায়ণ ও নগর সম্প্রসারণ](../records/93/9393fc1e2ddf61ccb6ad3e6ce028ea3a879d1091f0dc7e723dda76bff814966c.json) · `dap:2022-2035:v1:pdf:0181:region:005`
+- [4.1.1 আদি ও স্থানীয় জীবনযাপনের ভিত্তিতে সমন্বিত নগরায়ণ (শহর প্রান্ত)](../records/8d/8dd8cd545e496b4bbc9bfcea1f60ca4d421cf0911bdbfd12399e22a1b230f16b.json) · `dap:2022-2035:v1:pdf:0181:region:007`
+- [4.1.1.1 প্লাবনভূ মিতে কৃ ষি ও মৎস্যসম্পদ](../records/30/3081c1f77501fa7c64abe7364212d0a9c7df796e7c4f1369e49425d16c688d47.json) · `dap:2022-2035:v1:pdf:0181:region:006`
+- [4.1.1.2 সহজাত জ্ঞান দ্বারা প্রভাবিত বসতি](../records/f0/f0a127d1e94c444e30664718aa19ec8f7b7d5413880e2da2ccbe427344bd4450.json) · `dap:2022-2035:v1:pdf:0181:region:010`
+- [4.1.1.3 বাণিজ্যে প্রভাব](../records/ef/ef57cc6d3d1435c3ffc232e1a10e65bad5b4d384356075573aa706aeb0344441.json) · `dap:2022-2035:v1:pdf:0182`
+- [4.1.1.3 বাণিজ্যে প্রভাব](../records/66/6672eff3e7917a1e6576025169de06eb5e27eb2092a40df7a6c3bb2813288b3d.json) · `dap:2022-2035:v1:pdf:0182:region:000`
+- [4.1.1.4 বসতি নির্মাণে বিবেচ্য বিষয়](../records/5d/5d144d6e281df5de5897e7a4908582dc4bb7c581a7a1a3a54f00a3c2987ed20b.json) · `dap:2022-2035:v1:pdf:0182:region:004`
+- [4.1.1.5 আবাসনের রৈখিক বিন্যাস](../records/1f/1fd2d5356bcf8d57f96159f305c92d6debd1f195d006569a46b0158fa66bedc5.json) · `dap:2022-2035:v1:pdf:0183`
+- [4.1.1.5 আবাসনের রৈখিক বিন্যাস](../records/05/057c48bf4a490b66231e793cb0f3c699f107e113378e526cab002d4a23832b3a.json) · `dap:2022-2035:v1:pdf:0183:region:000`
+- [4.1.2 রাস্তাঘাটের পর্যায়ক্রমিক উন্নয়ন দিকনির্দেশনা](../records/73/73d1f15e2ccac92b695187b73b241dbbe668767282c9885eb498988dcf9623e6.json) · `dap:2022-2035:v1:pdf:0184`
+- [4.1.2 রাস্তাঘাটের পর্যায়ক্রমিক উন্নয়ন দিকনির্দেশনা](../records/38/382e8fdbc638d2db1be2b245b92989a07fe86ed0f6722cf06d2cdf39df374506.json) · `dap:2022-2035:v1:pdf:0184:region:000`
+- [4.2 আবাসন](../records/17/171e99671707320a65bd9adc0c3cffd8398e390f95c53acfd7a34bf1655276aa.json) · `dap:2022-2035:v1:pdf:0185`
+- [4.2 আবাসন](../records/de/deace305a2eb803f029048b1a5905cf2386dfc225b8a3917cc424b6e8d5873f5.json) · `dap:2022-2035:v1:pdf:0185:region:000`
+- [4.2.1 নির্বাচিত শিক্ষা প্রতিষ্ঠানের নাম ও অবস্থান](../records/e3/e369d96d456eb6d3d49ada4fbe5f8628c13a7b4fb5dedf9fb844aa32053c3c6b.json) · `dap:2022-2035:v1:pages-0497-0504:tables/6`
+- [4.2.1 সাশ্রয়ী আবাসন](../records/16/16900404cc6aedcb8dd4e361ff10869f7c2197e98f72d8ebb28c7deb4bf0685c.json) · `dap:2022-2035:v1:pdf:0185:region:001`
+- [4.2.2 নির্বাচিত প্রধান হাসপাতালের নাম ও ধারণক্ষমতা](../records/cf/cff0a3f3500c8a98a824100b89f25930e95fa13a34f872e10d0efb61524c21a1.json) · `dap:2022-2035:v1:pdf:0508`
+- [4.2.2 নির্বাচিত প্রধান হাসপাতালের নাম ও ধারণক্ষমতা](../records/8f/8f2eb6ab32a92c2b89c60800e1cb3f4785bc9d2d4d58c2600af004a3783e4698.json) · `dap:2022-2035:v1:pdf:0508:region:000`
+- [4.2.2 ব্লকভিত্তিক আবাসন উন্নয়ন](../records/29/295fb8cc794b8a918804315da44fb6d09a8dfce5779e5273ff8e85907d2e205a.json) · `dap:2022-2035:v1:pdf:0187`
+- [4.2.2 ব্লকভিত্তিক আবাসন উন্নয়ন](../records/85/85e92d8b65c47df5cb88181456714074f5c96ebd23656c4cc5cbfd67f8477275.json) · `dap:2022-2035:v1:pdf:0187:region:000`
+- [4.2.2.1 বিধিমালা প্রণয়ন](../records/99/99f99c78245948e41d61937e3b83e89afe0ca0e0e0c96abb483f3758382044ae.json) · `dap:2022-2035:v1:pdf:0187:region:008`
+- [4.2.2.2 ব্লকভিত্তিক উন্নয়নের সম্ভাব্য এলাকা](../records/24/246e1b81abf8dabea6b40de3f824bd3f77b3c769d616eeec73a191c02fb983a5.json) · `dap:2022-2035:v1:pdf:0188`
+- [4.2.2.2 ব্লকভিত্তিক উন্নয়নের সম্ভাব্য এলাকা](../records/6e/6ef93a25d447da60063822ea01a403f833402b058c75f0b00eeacfca33839050.json) · `dap:2022-2035:v1:pdf:0188:region:000`
+- [4.2.2.3 বাস্তবায়নকারী সংস্থা](../records/7d/7de313a7bd20bd2617041c373ef5a17165321a391ad91e7eef632b12944c2f4d.json) · `dap:2022-2035:v1:pdf:0188:region:010`
+- [4.3 পরিবহন ও য�োগায�োগ অবকাঠাম�ো](../records/a3/a3ba878b615067dab83f0677810f594e53da2d4ece2b684da1ffb4db658d158a.json) · `dap:2022-2035:v1:pdf:0188:region:012`
+- [4.3.1 সড়কপথ](../records/30/30c3f9a856c59e673403ab8cc2a9c9fa3c41dd5e045455f3d8093356b29b4718.json) · `dap:2022-2035:v1:pdf:0188:region:013`
+- [4.3.1.1 · 4.3.1.1 রাস্তার শ্রেণিক্রমভিত্তিক উন্নয়ন ও ব্যবস্থাপনা নির্দেশনা](../records/6e/6eb90c8166919a26636dd611bb6b9aa5c3bd5f866de2faf021dce778fca643b8.json) · `dap:2022-2035:v1:pdf:0188:region:016:native-heading:000`
+- [4.3.1.1 · i. আন্তঃআঞ্চলিক সংয�োগকারী রাস্তা](../records/9d/9d58344bb7eed4c739645535a9d49aadf9c15fbd3ee2b197d0382fedec13c165.json) · `dap:2022-2035:v1:pdf:0188:region:016:native-heading:040`
+- [4.3.1.1 · ii. অভ্যন্তরীণ আঞ্চলিক সংয�োগকারী রাস্তা](../records/1e/1ee0e20932adb335e0b587e61c8d9125ab61bf5b08806c556fcb4edf3abb4e23.json) · `dap:2022-2035:v1:pdf:0188:region:016:native-heading:043`
+- [4.3.1.1 · ii. ফু টপাতের প্রস্থসংক্রান্ত নির্দেশিকা](../records/55/55e9fb4a274f67854109990648d3f811ec7d01edee2767ba7bf9b7f0e2e9e37a.json) · `dap:2022-2035:v1:pdf:0188:region:016:native-heading:086`

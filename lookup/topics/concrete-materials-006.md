@@ -1,0 +1,24 @@
+# concrete-materials
+
+- [Structural Steel, Steel Pipe or Tubing](../records/8b/8bdd11b3d36afde72b233439ff8cec2ea6001b62f2f2466f2319e5015d363a7a.json) · `bnbc:2020:p06:chapter:5:clause:5.3.4`
+- [Sufficient strength shall be demonstrated by structural analysis](../records/a3/a3a478fe9a2ec8536be58dd573f1a5117ae58b584fe62f296583ce5797bc1124.json) · `bnbc:2020:p06:chapter:5:clause:5.16.2.2`
+- [Sulphate Exposures](../records/75/7554b5fe1a29f9177794cf6235cf428d10b92d25eac257a3f760e2e706520ad0.json) · `bnbc:2020:p06:chapter:5:clause:5.5.2`
+- [Surface Finish](../records/6f/6f254af2579514085a3af1a52bab28c6827a0bf16007555a51a5c3bba76ba3c0.json) · `bnbc:2020:p06:chapter:5:clause:5.15`
+- [Surface of concrete construction joints shall be cleaned and laitance](../records/92/92584c2ddcf6c673243cffba4ed541cea5d9eeadbadc3fa21dd27464f8a9c216.json) · `bnbc:2020:p06:chapter:5:clause:5.16.4.1`
+- [Table 6.5.6 shall be used for concrete to be made with cements meeting](../records/7d/7d87f7776399743e5697b1eb7e6a7ce544cdf5549ba59417ec2186c6162a4e83.json) · `bnbc:2020:p06:chapter:5:clause:5.6.3.2`
+- [The engineer may require strength tests of cylinders cured under field](../records/a5/a5203c5e57432027afef5b12dbdcd4a0c34a61222632d463c892741b1baf1176.json) · `bnbc:2020:p06:chapter:5:clause:5.12.4.1`
+- [The water cement ratio required in Sections 5.5.1.1 and 5.5.1.2 above and](../records/8b/8b62c728fb6cbd828e761bfb1aeeca8aa34ad26104abbaf8f215c8ab1ace42a8.json) · `bnbc:2020:p06:chapter:5:clause:5.5.1.3`
+- [Thermal Strains](../records/8c/8cb6e98f4ccc05f3505ab5a39ca8b150830028fed38374b3d1b80ea8c30d2e0b.json) · `bnbc:2020:p06:chapter:5:clause:5.13.5`
+- [Type of Finish](../records/07/07c00f87efdb8b01e0d0372852573612e4ecf2f8ea6d2fd08b44f558401e9465.json) · `bnbc:2020:p06:chapter:5:clause:5.15.1`
+- [Type of Surface Finish](../records/18/180e4062ea88a2b72691d435e83f16812a17d6e8092e924d23737de11659a6c7.json) · `bnbc:2020:p06:chapter:5:clause:5.15.3`
+- [Unless otherwise specified, ′ shall be based on 28 day tests. Test age](../records/fe/fe99143840b0473a3978ee6135e3e364c190fee2b858549c199488e6b38a68f7.json) · `bnbc:2020:p06:chapter:5:clause:5.12.1.3`
+- [Visual examination for structural soundness of in-place shotcrete](../records/e0/e0da01253e20ab10c0d018aa693c51d12608a93c3d865d85bac178a0a5368bd9.json) · `bnbc:2020:p06:chapter:5:clause:5.17.11.2`
+- [Water](../records/44/44d168aaa962388f606caa7a5f710e18c516bc30402952cf42491037fc288964.json) · `bnbc:2020:p06:chapter:5:clause:5.2.3`
+- [Water reducing admixtures, retarding admixtures, accelerating admixtures,](../records/81/8167ecc4968c8487881a4836bd431608de1d5a20ca1b2d49fd37f1321f7c6bce.json) · `bnbc:2020:p06:chapter:5:clause:5.2.4.5`
+- [Water used in mixing concrete shall be clean and free from injurious](../records/c1/c1334f3633d2e7724e56842fcd57d4ae1fe62c97d5d37aaa9339f8b1d656fa2e.json) · `bnbc:2020:p06:chapter:5:clause:5.2.3.1`
+- [When construction joints are required, joints shall be made in accordance](../records/30/30e6253e6ec7a113c8123d9eb7692523c7b05f310e1c9862dffcefc84fcd481e.json) · `bnbc:2020:p06:chapter:5:clause:5.10.7`
+- [When reinforced concrete will be exposed to brackish water, sea water, or](../records/08/081c7fca29f5ffbfbc36cae1e140413d180f527765b80183a733eba788ef7e78.json) · `bnbc:2020:p06:chapter:5:clause:5.5.3.2`
+- [When required by the engineer, supplementary strength tests in accordance](../records/ad/ad5c9751ec9f17a78c72a7a474e8a412f599f723c9b466dab6634eabf535eafb.json) · `bnbc:2020:p06:chapter:5:clause:5.11.4`
+- [When the total quantity of a given class of concrete is less than 20 m3,](../records/2b/2bf2e300c8a0f17608ee018e0a88d793472afbcd114d203031b2e4676d90e35a.json) · `bnbc:2020:p06:chapter:5:clause:5.12.2.3`
+- [Where different materials are to be used for different portions of the](../records/5c/5c3112a812782389a15ef17fc09bd76f34cd2e067ba729df928b165ef92f982a.json) · `bnbc:2020:p06:chapter:5:clause:5.6.1.2`
+- [Workability Of Concrete](../records/14/14a0598190da0fb30b9af016d28e6a23c8bb2df982ae3681b033fdffca4d6477.json) · `bnbc:2020:p06:chapter:5:clause:5.4`

@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    200.5167,
+    596.3815,
+    409.97001,
+    606.3416
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 3,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.3:at:pdf-0192-line-0003-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.3",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 192,
+  "raw_line_sha256": "37a9f99621a33b798cb0034c03c3c61722f0f49c9b1268a4f230cd3bb90de1bd",
+  "raw_page": "raw/part-03/page-0192.json",
+  "raw_page_sha256": "4761f1aac52c6004b86f7cd3676bfac18cba7c9c07b8dcdabb587abc283b8f0d",
+  "raw_text": "Figure 3.D.3 Minimum width of accessible routes",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0192-l0003-dfd916f91ebf.png",
+    "pdf_page": 192,
+    "pixel_bbox": [
+      403,
+      1062,
+      1437,
+      1820
+    ],
+    "pixels": [
+      1034,
+      758
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "838f8f37d099a196e016c53329c8e73cf4c7aac7fa50a4848c20e8476680ac82",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    134.52,
+    354.0,
+    478.92,
+    606.3416
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.4.2"
+  ],
+  "text_offset": 0
+}

@@ -1,0 +1,36 @@
+- [6.11.6 · Provision for Lower Load Rating](../records/34/343b8f603f8244dc2e1e17f99060841ce66d14c1dbb80214799f0d677e0d53a9.json) · PDF 526
+- [6.11.7 · Safety](../records/b2/b2d62edd8e65387b1df925104db55e56d78953d48acae0d53b560acfffa052b1.json) · PDF 526
+- [6.11.7.1 · Load tests shall be conducted in such a way as to provide for safety](../records/67/67e02ea03f1aadb37d7a68a8b70026b2500300815623f592d1de3dd2f871fa3c.json) · PDF 526
+- [6.11.7.2 · Safety measures shall not interfere with load test procedures or](../records/24/2449d214b744ebf994a476dd426e75644ac96d3beda4ebba363150906b6c9e86.json) · PDF 526
+- [6.12 · Composite Concrete Flexural Members](../records/8b/8ba48f6c3a9f6bd64fcf097ab5af3681dcc13dd8cd3a641df00b60713c6563a0.json) · PDF 526
+- [6.12.1 · Scope](../records/2d/2da006b3377cf726f28e6a0ee8970caecff2ab383a90cfd0166dd4f678a581b2.json) · PDF 526
+- [6.12.1.1 · Provisions of Sec 6.12 shall apply for design of composite concrete](../records/0a/0a9b85685523f891a9501b8f4ea927a6351ab4041c7e96a016b3faddcc5b7ac0.json) · PDF 526
+- [6.12.1.2 · All provisions of the Code shall apply to composite concrete flexural](../records/26/26a154b80592c2ac0e4c5c206c2472afda740b533d19e782d312694bdff1f9c4.json) · PDF 526
+- [6.12.2 · General](../records/c0/c092a097aadde1c460fa15cc414ebe37e4fab97394183661bc7d128b116cf084.json) · PDF 526
+- [6.12.2.1 · The use of an entire composite member or portions thereof for](../records/3a/3a680d92ff28378edc288c0bd9f3db23f2e53ab2002d3f2a58b701440f35a1b2.json) · PDF 526
+- [6.12.2.2 · Individual elements shall be investigated for all critical stages of](../records/77/7740cb7fff0c6b0011a28e7c1c601572c1588afc386ab457fc0595f51b5ca908.json) · PDF 526
+- [6.12.2.3 · If the specified strength, unit weight, or other properties of the](../records/fc/fc9d2d41ba3a4091cf523d8407661a4e01a75f3e6f729626a552fa47b135b9c6.json) · PDF 526
+- [6.12.2.4 · In strength computations of composite members, no distinction](../records/5a/5a825ce1863c231f9a930dc5ca13a565e50c99db07f1bf7584b556c8d1c0b5a2.json) · PDF 527
+- [6.12.2.5 · All elements shall be designed to support all loads introduced prior](../records/2e/2ecfe514f174d4ee0421ab897aa2ed67f1c0a4bf8453593f2247d6662e5ea045.json) · PDF 527
+- [6.12.2.6 · Reinforcement shall be provided as required to minimize cracking](../records/76/7678334ec27037f3f2a26b833e70b3523b21112ea23b98ecedc5b72091d99113.json) · PDF 527
+- [6.12.2.7 · Composite members shall meet requirements for control of](../records/4d/4dbd93affc2b4c9f766d4b5d89ad59d884c2681f9fef0627223c7f214807e527.json) · PDF 527
+- [6.12.3 · Shoring](../records/5a/5a928638d27fa0e6e8032b4f0e200d19e3b6840c4b9234815fd715ad3e22c2ec.json) · PDF 527
+- [6.12.4 · Vertical Shear Strength](../records/fc/fced6566d122a01674db639928efdb9e16794dc3d90c5c72fbdf2949034fa45d.json) · PDF 527
+- [6.12.4.1 · Where an entire composite member is assumed to resist vertical](../records/1f/1ff4dceab3c57c8f22c484e3144488bba6d4a0fe177bd0b621b211bf4c6abe47.json) · PDF 527
+- [6.12.4.2 · Shear reinforcement shall be fully anchored into interconnected](../records/4b/4b3dbcbca4c01529ecaf662c718346c5f57b03832b75466e920b21631d055d52.json) · PDF 527
+- [6.12.4.3 · Extended and anchored shear reinforcement shall be permitted to](../records/4c/4c447502898dc1dad1d67a8d410b5ebe7078906ba9e9210e89f27ad7ce2b28bc.json) · PDF 527
+- [6.12.5 · Horizontal Shear Strength](../records/74/74df702a652b24f03a93603225e6a88bfc9411b49cde64a7a92d3d6685e37124.json) · PDF 527
+- [6.12.5.1 · In a composite member, full transfer of horizontal shear forces shall](../records/37/3785e24732b2cc3c1c04209380908dbb9f5f9dfb6fb5f2d695e776ac07a77583.json) · PDF 527
+- [6.12.5.2 · For the provisions of Sec 6.12.5, 0 shall be taken as the distance](../records/21/218e091cd84effda809194898ed8d01caaa041b663d2f1c7d016ae1dbec846b7.json) · PDF 527
+- [6.12.5.3 · Unless calculated in accordance with Sec 6.12.5.4, design of cross](../records/94/9418068703a57e71f05f49555155738428bd18e74fecfaaaab4639f88950de52.json) · PDF 527
+- [6.12.5.3.1 · Where contact surfaces are clean, free of laitance, and intentionally](../records/bc/bce969284db6885945c52d0c8c230689d701effe437c725983c24a1bcbe1ddf8.json) · PDF 527
+- [6.12.5.3.2 · Where minimum ties are provided in accordance with Sec 6.12.6,](../records/fb/fb6660fce917e05a84441e24bb2c5a0ee8c1d9fd65c63fea4799abf3cc54b055.json) · PDF 527
+- [6.12.5.3.3 · Where ties are provided in accordance with Sec 6.12.6, and contact](../records/e1/e182116b99b53add1fc5bac4e3c48e7b5043503b2812a904208c8d628148aac1.json) · PDF 528
+- [6.12.5.3.4 · V (3.5b d)](../records/98/985dec161c7a7e02873daf4f8a93e6ab406322bff43c858a0bbd1fd9ca2f895e.json) · PDF 528
+- [6.12.5.4 · As an alternative to Sec 6.12.5.3, horizontal shear shall be permitted](../records/e9/e97d6e3f3cffbb26d6c79afb09a5f1ad6f882a2a12b2f40a164a42c909d9ab39.json) · PDF 528
+- [6.12.5.4.1 · Where ties provided to resist horizontal shear are designed to](../records/75/7583d17be21b305d05f510cb9a984d5a22d4151c293a1b082e72bc69cae3d3a2.json) · PDF 528
+- [6.12.5.5 · Where tension exists across any contact surface between](../records/6c/6c1232ce92bbab25b5de20b90fd71e17a1bd164c521238bc3510e5c93a2ef312.json) · PDF 528
+- [6.12.6 · Ties for Horizontal Shear](../records/9e/9e528311340228fa3b06eaccf7ae2142c6c2ba21fdce4d2e4b4b4e51c29d7e2a.json) · PDF 528
+- [6.12.6.1 · Where ties are provided to transfer horizontal shear, tie area shall](../records/2e/2e081dbf1c9c570bb64ecff609a7bcf78c18d092f983e77db1d5d0bedc663f0e.json) · PDF 528
+- [6.12.6.2 · Ties for horizontal shear shall consist of single bars or wire,](../records/a9/a9e002ddaa67785a2b00dad43f1dbd7a4b8fb7309ab6f291340f4bca0d943093.json) · PDF 528
+- [6.12.6.3 · All ties shall be fully anchored into interconnected elements in](../records/67/67ec3c1f664d9953f4f0202a3498f40d361616c303875737a311ebcb6dfa2aec.json) · PDF 528

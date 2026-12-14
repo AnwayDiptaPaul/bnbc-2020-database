@@ -1,0 +1,1875 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3533\n6.5.6.2.3 Where the transverse span of panels on either side of the centerline of\nsupports varies, l in Eq. 6.6.84 shall be taken as the average of adjacent transverse\n2\nspans.\n6.5.6.2.4 When the span adjacent and parallel to an edge is being considered, the\ndistance from edge to panel centerline shall be substituted for l in Eq. 6.6.84.\n2\n6.5.6.2.5 Clear span l shall extend from face to face of columns, capitals,\nn\nbrackets, or walls. Value of l used in Eq. 6.6.84 shall not be less than 0.65l .\nn 1\nCircular or regular polygon-shaped supports shall be treated as square supports with\nthe same area.\n6.5.6.3 Negative and positive factored moments\n6.5.6.3.1 Negative factored moments shall be located at face of rectangular\nsupports. Circular or regular polygon-shaped supports shall be treated as square\nsupports with the same area.\n6.5.6.3.2 In an interior span, total static moment, M ,shall be distributed as\no\nfollows:\nNegative factored moment: 0.65\nPositive factored moment: 0.35\n6.5.6.3.3 In an end span, total factored static moment, M ,shall be distributed as\no\nin Table 6.6.4 below:\nTable 6.6.4: Distribution of Total Factored Static Moment, M in an End Span\no\nMoments Exterior edge Slab with Slab without beams between Exterior\nunrestrained beams interior supports edge fully\nbetween all restrained\nWithout edge With edge\nsupports\nbeam beam\nInterior negative\n0.75 0.70 0.70 0.70 0.65\nfactored moment\nPositive factored\n0.63 0.57 0.52 0.50 0.35\nmoment\nExterior negative\nfactored moment 0 0.16 0.26 0.30 0.65\n6.5.6.3.4 Negative moment sections shall be designed to resist the larger of the\ntwo interior negative factored moments determined for spans framing into a common\nsupport unless an analysis is made to distribute the unbalanced moment in\naccordance with stiffnesses of adjoining elements.\nBNBC 2020 Part VI Chapter 6",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.67011,
+        71.8923,
+        485.88306,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.67011,
+            71.8923,
+            485.88306,
+            83.8923
+          ],
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213533"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3533"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.03968,
+        484.57938,
+        107.9846
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            97.03968,
+            163.26395,
+            107.59968
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.5.6.2.3"
+        },
+        {
+          "bbox": [
+            180.0001,
+            97.45159,
+            484.57938,
+            107.9846
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Wherethetransversespanofpanelsoneithersideofthecenterlineof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "6.5.6.2.3 Where the transverse span of panels on either side of the centerline of"
+    },
+    {
+      "bbox": [
+        125.9999,
+        111.37159,
+        484.54578,
+        121.9049
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            111.37159,
+            192.3478,
+            121.90489
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "supportsvaries,"
+        },
+        {
+          "bbox": [
+            197.0399,
+            112.11361,
+            199.74275,
+            121.85462
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 9.741,
+          "text": "l"
+        },
+        {
+          "bbox": [
+            208.55992,
+            111.37189,
+            484.54578,
+            121.9049
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "inEq.6.6.84shallbetakenastheaverageofadjacenttransverse"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 9.741
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "supports varies, l in Eq. 6.6.84 shall be taken as the average of adjacent transverse"
+    },
+    {
+      "bbox": [
+        199.9199,
+        117.40817,
+        203.32276,
+        124.22617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            199.9199,
+            117.40817,
+            203.32276,
+            124.22617
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.818,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.818
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        125.99814,
+        126.01189,
+        152.02686,
+        136.54489
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99814,
+            126.01189,
+            152.02686,
+            136.54489
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "spans."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "spans."
+    },
+    {
+      "bbox": [
+        126.00013,
+        143.83998,
+        484.54658,
+        154.7849
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00013,
+            143.83998,
+            163.26373,
+            154.39998
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.5.6.2.4"
+        },
+        {
+          "bbox": [
+            180.00033,
+            144.25189,
+            484.54658,
+            154.7849
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Whenthespanadjacentandparalleltoanedgeisbeingconsidered,the"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "6.5.6.2.4 When the span adjacent and parallel to an edge is being considered, the"
+    },
+    {
+      "bbox": [
+        126.00012,
+        158.29189,
+        455.98757,
+        168.82489
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00012,
+            158.29189,
+            384.13844,
+            168.82489
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "distancefromedgetopanelcenterlineshallbesubstitutedfor"
+        },
+        {
+          "bbox": [
+            388.3198,
+            159.03361,
+            391.02265,
+            168.77462
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 9.741,
+          "text": "l"
+        },
+        {
+          "bbox": [
+            399.35974,
+            158.29189,
+            455.98757,
+            168.82489
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "inEq.6.6.84."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 9.741
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "distance from edge to panel centerline shall be substituted for l in Eq. 6.6.84."
+    },
+    {
+      "bbox": [
+        391.1998,
+        164.32807,
+        394.60266,
+        171.14607
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            391.1998,
+            164.32807,
+            394.60266,
+            171.14607
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.818,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.818
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        126.00016,
+        180.91998,
+        484.54813,
+        191.86489
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00016,
+            180.91998,
+            163.26421,
+            191.47998
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.5.6.2.5"
+        },
+        {
+          "bbox": [
+            180.00036,
+            181.33189,
+            227.49645,
+            191.86489
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Clearspan"
+        },
+        {
+          "bbox": [
+            234.36088,
+            181.76678,
+            237.12977,
+            191.74578
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 9.979,
+          "text": "l"
+        },
+        {
+          "bbox": [
+            248.16076,
+            181.33189,
+            484.54813,
+            191.86489
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "shallextendfromfacetofaceofcolumns,capitals,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 9.979
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "6.5.6.2.5 Clear span l shall extend from face to face of columns, capitals,"
+    },
+    {
+      "bbox": [
+        237.2404,
+        187.12257,
+        240.72277,
+        194.10057
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            237.2404,
+            187.12257,
+            240.72277,
+            194.10057
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.978,
+          "text": "n"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.978
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "n"
+    },
+    {
+      "bbox": [
+        125.99417,
+        199.33179,
+        482.55068,
+        209.86489
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99417,
+            199.33179,
+            249.25858,
+            209.86489
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "brackets,orwalls.Valueof"
+        },
+        {
+          "bbox": [
+            255.35991,
+            199.76668,
+            258.12881,
+            209.74568
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 9.979,
+          "text": "l"
+        },
+        {
+          "bbox": [
+            268.31989,
+            199.33179,
+            449.97486,
+            209.86479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "usedinEq.6.6.84shallnotbelessthan"
+        },
+        {
+          "bbox": [
+            456.23976,
+            200.07351,
+            473.25412,
+            209.81452
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.741,
+          "text": "0.65"
+        },
+        {
+          "bbox": [
+            473.6398,
+            200.07351,
+            476.34265,
+            209.81452
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 9.741,
+          "text": "l"
+        },
+        {
+          "bbox": [
+            480.12006,
+            200.07351,
+            482.55068,
+            209.81452
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.741,
+          "text": "."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.741
+        },
+        {
+          "characters": 57,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 9.741
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 9.979
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "brackets, or walls. Value of l used in Eq. 6.6.84 shall not be less than 0.65l ."
+    },
+    {
+      "bbox": [
+        258.23943,
+        205.12247,
+        479.56266,
+        212.18607
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            258.23943,
+            205.12247,
+            261.7218,
+            212.10047
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.978,
+          "text": "n"
+        },
+        {
+          "bbox": [
+            476.1598,
+            205.36807,
+            479.56266,
+            212.18607
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.818,
+          "text": "1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.818
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.978
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "n 1"
+    },
+    {
+      "bbox": [
+        125.99458,
+        214.81179,
+        484.52858,
+        225.34479
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99458,
+            214.81179,
+            484.52858,
+            225.34479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Circularorregularpolygon-shapedsupportsshallbetreatedassquaresupportswith"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "Circular or regular polygon-shaped supports shall be treated as square supports with"
+    },
+    {
+      "bbox": [
+        125.99437,
+        226.93179,
+        185.74204,
+        237.46479
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99437,
+            226.93179,
+            185.74204,
+            237.46479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "thesamearea."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 12,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "the same area."
+    },
+    {
+      "bbox": [
+        125.99437,
+        244.93179,
+        331.56805,
+        255.46479
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99437,
+            244.93179,
+            331.56805,
+            255.46479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "6.5.6.3Negativeandpositivefactoredmoments"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "6.5.6.3 Negative and positive factored moments"
+    },
+    {
+      "bbox": [
+        125.99936,
+        262.87988,
+        484.69896,
+        273.82479
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99936,
+            262.87988,
+            163.26341,
+            273.43988
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.5.6.3.1"
+        },
+        {
+          "bbox": [
+            179.99458,
+            263.29179,
+            484.69896,
+            273.82479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Negativefactoredmomentsshallbelocatedatfaceofrectangular"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "6.5.6.3.1 Negative factored moments shall be located at face of rectangular"
+    },
+    {
+      "bbox": [
+        125.99936,
+        275.29179,
+        484.6656,
+        285.82479
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99936,
+            275.29179,
+            484.6656,
+            285.82479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "supports.Circularorregularpolygon-shapedsupportsshallbetreatedassquare"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "supports. Circular or regular polygon-shaped supports shall be treated as square"
+    },
+    {
+      "bbox": [
+        125.99969,
+        287.4118,
+        245.26689,
+        297.94479
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99969,
+            287.4118,
+            245.26689,
+            297.94479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "supportswiththesamearea."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "supports with the same area."
+    },
+    {
+      "bbox": [
+        125.99969,
+        307.63988,
+        484.56861,
+        318.58479
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99969,
+            307.63988,
+            163.26374,
+            318.19988
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.5.6.3.2"
+        },
+        {
+          "bbox": [
+            179.99989,
+            308.0518,
+            359.74675,
+            318.58479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Inaninteriorspan,totalstaticmoment,"
+        },
+        {
+          "bbox": [
+            366.95999,
+            308.48669,
+            375.2567,
+            318.46569
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 9.979,
+          "text": "M"
+        },
+        {
+          "bbox": [
+            381.00026,
+            308.48669,
+            383.49027,
+            318.46569
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.979,
+          "text": ","
+        },
+        {
+          "bbox": [
+            385.9199,
+            308.0518,
+            484.56861,
+            318.58479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "shallbedistributedas"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.979
+        },
+        {
+          "characters": 55,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 9.979
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "6.5.6.3.2 In an interior span, total static moment, M ,shall be distributed as"
+    },
+    {
+      "bbox": [
+        376.32017,
+        313.84247,
+        379.80254,
+        320.82047
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            376.32017,
+            313.84247,
+            379.80254,
+            320.82047
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.978,
+          "text": "o"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.978
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "o"
+    },
+    {
+      "bbox": [
+        125.99669,
+        323.5318,
+        160.35835,
+        334.0648
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99669,
+            323.5318,
+            160.35835,
+            334.0648
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "follows:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "follows:"
+    },
+    {
+      "bbox": [
+        171.35225,
+        342.4918,
+        324.45243,
+        353.02479
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            171.35225,
+            342.4918,
+            324.45243,
+            353.02479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Negativefactoredmoment:0.65"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "Negative factored moment: 0.65"
+    },
+    {
+      "bbox": [
+        171.35724,
+        361.4518,
+        324.45241,
+        371.98479
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            171.35724,
+            361.4518,
+            324.45241,
+            371.98479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Positivefactoredmoment:0.35"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "Positive factored moment: 0.35"
+    },
+    {
+      "bbox": [
+        125.99959,
+        381.67988,
+        484.56831,
+        392.62479
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99959,
+            381.67988,
+            163.26364,
+            392.23988
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.5.6.3.3"
+        },
+        {
+          "bbox": [
+            179.99979,
+            382.09179,
+            368.38634,
+            392.62479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Inanendspan,totalfactoredstaticmoment,"
+        },
+        {
+          "bbox": [
+            373.43956,
+            382.52668,
+            381.73627,
+            392.50568
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 9.979,
+          "text": "M"
+        },
+        {
+          "bbox": [
+            387.47983,
+            382.52668,
+            389.96984,
+            392.50568
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.979,
+          "text": ","
+        },
+        {
+          "bbox": [
+            392.39947,
+            382.09179,
+            484.56831,
+            392.62479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "shallbedistributedas"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.979
+        },
+        {
+          "characters": 58,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 9.979
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "6.5.6.3.3 In an end span, total factored static moment, M ,shall be distributed as"
+    },
+    {
+      "bbox": [
+        382.79974,
+        387.88247,
+        386.28211,
+        394.86047
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            382.79974,
+            387.88247,
+            386.28211,
+            394.86047
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.978,
+          "text": "o"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.978
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "o"
+    },
+    {
+      "bbox": [
+        125.9956,
+        397.5718,
+        215.67683,
+        408.1048
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9956,
+            397.5718,
+            215.67683,
+            408.1048
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "inTable6.6.4below:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "in Table 6.6.4 below:"
+    },
+    {
+      "bbox": [
+        125.99593,
+        416.5318,
+        463.77661,
+        427.0648
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99593,
+            416.5318,
+            372.70307,
+            427.0648
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Table6.6.4:DistributionofTotalFactoredStaticMoment,"
+        },
+        {
+          "bbox": [
+            377.28058,
+            416.96669,
+            385.57729,
+            426.94569
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 9.979,
+          "text": "M"
+        },
+        {
+          "bbox": [
+            399.84059,
+            416.5318,
+            463.77661,
+            427.0648
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "inanEndSpan"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 9.979
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "Table 6.6.4: Distribution of Total Factored Static Moment, M in an End Span"
+    },
+    {
+      "bbox": [
+        386.40022,
+        422.32247,
+        389.88259,
+        429.30047
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            386.40022,
+            422.32247,
+            389.88259,
+            429.30047
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.978,
+          "text": "o"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.978
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "o"
+    },
+    {
+      "bbox": [
+        156.84121,
+        438.3751,
+        473.63552,
+        447.3752
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            156.84121,
+            438.3751,
+            473.63552,
+            447.3752
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.0,
+          "text": "MomentsExterioredgeSlabwithSlabwithoutbeamsbetweenExterior"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "Moments Exterior edge Slab with Slab without beams between Exterior"
+    },
+    {
+      "bbox": [
+        226.9238,
+        450.3751,
+        477.17601,
+        459.4951
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            226.9238,
+            450.3751,
+            477.17601,
+            459.4951
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.0,
+          "text": "unrestrainedbeamsinteriorsupportsedgefully"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 42,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "unrestrained beams interior supports edge fully"
+    },
+    {
+      "bbox": [
+        281.99964,
+        462.3751,
+        476.57557,
+        471.4951
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            281.99964,
+            462.3751,
+            476.57557,
+            471.4951
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.0,
+          "text": "betweenallrestrained"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "between all restrained"
+    },
+    {
+      "bbox": [
+        335.7599,
+        466.8151,
+        432.39132,
+        475.8151
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            335.7599,
+            466.8151,
+            432.39132,
+            475.8151
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.0,
+          "text": "WithoutedgeWithedge"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 19,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "Without edge With edge"
+    },
+    {
+      "bbox": [
+        287.40436,
+        474.3751,
+        318.01968,
+        483.3751
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            287.40436,
+            474.3751,
+            318.01968,
+            483.3751
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.0,
+          "text": "supports"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "supports"
+    },
+    {
+      "bbox": [
+        350.39604,
+        478.8151,
+        423.51143,
+        487.8151
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            350.39604,
+            478.8151,
+            423.51143,
+            487.8151
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.0,
+          "text": "beambeam"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "beam beam"
+    },
+    {
+      "bbox": [
+        131.3999,
+        497.8615,
+        197.62588,
+        507.8215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            497.8615,
+            197.62588,
+            507.8215
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.96,
+          "text": "Interiornegative"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "Interior negative"
+    },
+    {
+      "bbox": [
+        241.1999,
+        503.3815,
+        470.4569,
+        513.3415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            241.1999,
+            503.3815,
+            470.4569,
+            513.3415
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.96,
+          "text": "0.750.700.700.700.65"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "0.75 0.70 0.70 0.70 0.65"
+    },
+    {
+      "bbox": [
+        131.3999,
+        508.9015,
+        199.32884,
+        518.8615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            508.9015,
+            199.32884,
+            518.8615
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.96,
+          "text": "factoredmoment"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "factored moment"
+    },
+    {
+      "bbox": [
+        131.3999,
+        525.8215,
+        198.78618,
+        535.7815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            525.8215,
+            198.78618,
+            535.7815
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.96,
+          "text": "Positivefactored"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "Positive factored"
+    },
+    {
+      "bbox": [
+        241.1999,
+        531.3415,
+        470.4569,
+        541.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            241.1999,
+            531.3415,
+            470.4569,
+            541.3015
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.96,
+          "text": "0.630.570.520.500.35"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "0.63 0.57 0.52 0.50 0.35"
+    },
+    {
+      "bbox": [
+        131.3999,
+        536.8615,
+        164.04434,
+        546.8215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            536.8615,
+            164.04434,
+            546.8215
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.96,
+          "text": "moment"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "moment"
+    },
+    {
+      "bbox": [
+        131.3999,
+        553.9015,
+        200.38621,
+        563.8615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            553.9015,
+            200.38621,
+            563.8615
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.96,
+          "text": "Exteriornegative"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "Exterior negative"
+    },
+    {
+      "bbox": [
+        131.3999,
+        562.3015,
+        470.45979,
+        574.7815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            562.3015,
+            470.45979,
+            574.7815
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.96,
+          "text": "factoredmoment00.160.260.300.65"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "factored moment 0 0.16 0.26 0.30 0.65"
+    },
+    {
+      "bbox": [
+        125.9999,
+        594.31978,
+        484.5458,
+        605.2647
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            594.31978,
+            163.26395,
+            604.87978
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.5.6.3.4"
+        },
+        {
+          "bbox": [
+            179.99511,
+            594.73169,
+            484.5458,
+            605.2647
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Negativemomentsectionsshallbedesignedtoresistthelargerofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 43,
+      "margin_candidate": null,
+      "text": "6.5.6.3.4 Negative moment sections shall be designed to resist the larger of the"
+    },
+    {
+      "bbox": [
+        125.9989,
+        606.73169,
+        484.53148,
+        617.2647
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            606.73169,
+            484.53148,
+            617.2647
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "twointeriornegativefactoredmomentsdeterminedforspansframingintoacommon"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 44,
+      "margin_candidate": null,
+      "text": "two interior negative factored moments determined for spans framing into a common"
+    },
+    {
+      "bbox": [
+        125.99869,
+        618.73169,
+        484.41252,
+        629.2647
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99869,
+            618.73169,
+            484.41252,
+            629.2647
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "supportunlessananalysisismadetodistributetheunbalancedmomentin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 45,
+      "margin_candidate": null,
+      "text": "support unless an analysis is made to distribute the unbalanced moment in"
+    },
+    {
+      "bbox": [
+        125.99869,
+        630.73169,
+        337.06513,
+        641.2647
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99869,
+            630.73169,
+            337.06513,
+            641.2647
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "accordancewithstiffnessesofadjoiningelements."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 45,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 46,
+      "margin_candidate": null,
+      "text": "accordance with stiffnesses of adjoining elements."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 47,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 6"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 485,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3533   6.5.6.2.3 Where the transverse span of panels on either side of the centerline of supports varies, 2l in Eq. 6.6.84 shall be taken as the average of adjacent transverse spans. 6.5.6.2.4 When the span adjacent and parallel to an edge is being considered, the distance from edge to panel centerline shall be substituted for 2l in Eq. 6.6.84. 6.5.6.2.5 Clear span nl shall extend from face to face of columns, capitals, brackets, or walls. Value of nl used in Eq. 6.6.84 shall not be less than .0.651l Circular or regular polygon-shaped supports shall be treated as square supports with the same area. 6.5.6.3 Negative and positive factored moments 6.5.6.3.1 Negative factored moments shall be located at face of rectangular supports. Circular or regular polygon-shaped supports shall be treated as square supports with the same area. 6.5.6.3.2 In an interior span, total static moment, ,oMshall be distributed as follows: Negative factored moment:  0.65 Positive factored moment:   0.35 6.5.6.3.3 In an end span, total factored static moment, ,oMshall be distributed as in Table 6.6.4 below: Table 6.6.4: Distribution of Total Factored Static Moment, oM   in an End Span Moments Exterior edge unrestrained Slab with beams between all supports Slab without beams between interior supports Exterior edge fully restrained Without edge beam With edge beam Interior negative factored moment 0.75 0.70 0.70 0.70 0.65 Positive factored moment 0.63 0.57 0.52 0.50 0.35 Exterior negative factored moment 0 0.16 0.26 0.30 0.65 6.5.6.3.4 Negative moment sections shall be designed to resist the larger of the two interior negative factored moments determined for spans framing into a common support unless an analysis is made to distribute the unbalanced moment in accordance with stiffnesses of adjoining elements. BNBC 2020Part VIChapter 6",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3533\n6.5.6.2.3 Where the transverse span of panels on either side of the centerline of\nsupports varies, l in Eq. 6.6.84 shall be taken as the average of adjacent transverse\n2\nspans.\n6.5.6.2.4 When the span adjacent and parallel to an edge is being considered, the\ndistance from edge to panel centerline shall be substituted for l in Eq. 6.6.84.\n2\n6.5.6.2.5 Clear span l shall extend from face to face of columns, capitals,\nn\nbrackets, or walls. Value of l used in Eq. 6.6.84 shall not be less than 0.65l .\nn 1\nCircular or regular polygon-shaped supports shall be treated as square supports with\nthe same area.\n6.5.6.3 Negative and positive factored moments\n6.5.6.3.1 Negative factored moments shall be located at face of rectangular\nsupports. Circular or regular polygon-shaped supports shall be treated as square\nsupports with the same area.\n6.5.6.3.2 In an interior span, total static moment, M ,shall be distributed as\no\nfollows:\nNegative factored moment: 0.65\nPositive factored moment: 0.35\n6.5.6.3.3 In an end span, total factored static moment, M ,shall be distributed as\no\nin Table 6.6.4 below:\nTable 6.6.4: Distribution of Total Factored Static Moment, M in an End Span\no\nMoments Exterior edge Slab with Slab without beams between Exterior\nunrestrained beams interior supports edge fully\nbetween all restrained\nWithout edge With edge\nsupports\nbeam beam\nInterior negative\n0.75 0.70 0.70 0.70 0.65\nfactored moment\nPositive factored\n0.63 0.57 0.52 0.50 0.35\nmoment\nExterior negative\nfactored moment 0 0.16 0.26 0.30 0.65\n6.5.6.3.4 Negative moment sections shall be designed to resist the larger of the\ntwo interior negative factored moments determined for spans framing into a common\nsupport unless an analysis is made to distribute the unbalanced moment in\naccordance with stiffnesses of adjoining elements.\nBNBC 2020 Part VI Chapter 6",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

@@ -1,0 +1,283 @@
+{
+  "bbox": [
+    271.07962,
+    353.83988,
+    486.07353,
+    364.39988
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 18,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.34:at:pdf-0797-line-0018",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.34",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.34",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 797,
+  "raw_line_sha256": "66a7a4a1a40f985af8e943d8f2d9f13d788bddbaa781bdf3c7e78826bb861c03",
+  "raw_page": "raw/part-06/page-0797.json",
+  "raw_page_sha256": "68496b8b86eb9bc8e84cb8d0cb9dcb34cb36303edf2a8eb5ec76797f03d34d18",
+  "raw_text": "(cid:21) (cid:21) (6.10.34)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        143.99864,
+        266.9817,
+        486.00395,
+        276.9417
+      ],
+      "line": 13,
+      "text": "with Sections 10.5.3, 10.5.4, or 10.5.7 subject to the following modification. In lieu of"
+    },
+    {
+      "bbox": [
+        143.99864,
+        280.1817,
+        485.9284,
+        290.1417
+      ],
+      "line": 14,
+      "text": "more accurate analysis, if the buckling mode involves relative deformations that"
+    },
+    {
+      "bbox": [
+        143.99464,
+        293.3817,
+        486.21231,
+        303.3417
+      ],
+      "line": 15,
+      "text": "produce shear forces in the connectors between individual shapes, KL/r is replaced by"
+    },
+    {
+      "bbox": [
+        143.99964,
+        306.5817,
+        273.8644,
+        316.5417
+      ],
+      "line": 16,
+      "text": "(KL/r)m determined as follows:"
+    },
+    {
+      "bbox": [
+        162.00037,
+        325.9017,
+        391.73354,
+        335.8617
+      ],
+      "line": 17,
+      "text": "(i) For intermediate connectors that are snug-tight bolted:"
+    },
+    {
+      "bbox": [
+        271.07962,
+        353.83988,
+        486.07353,
+        364.39988
+      ],
+      "line": 18,
+      "text": "(cid:21) (cid:21) (6.10.34)"
+    },
+    {
+      "bbox": [
+        203.39956,
+        358.7738,
+        300.33493,
+        366.8139
+      ],
+      "line": 19,
+      "text": "¬) ¬) (cid:26)"
+    },
+    {
+      "bbox": [
+        197.99984,
+        365.5538,
+        306.95922,
+        377.3139
+      ],
+      "line": 20,
+      "text": "¯ ± = ‹¯ ± +¯ ±"
+    },
+    {
+      "bbox": [
+        206.28008,
+        370.7738,
+        301.10447,
+        380.9738
+      ],
+      "line": 21,
+      "text": "(cid:29) (cid:28) (cid:29) Ê (cid:29)b"
+    },
+    {
+      "bbox": [
+        161.99944,
+        379.75988,
+        471.30725,
+        390.31988
+      ],
+      "line": 22,
+      "text": "(ii) For intermediate connectors that are welded or pretensioned bolted:"
+    },
+    {
+      "bbox": [
+        203.15909,
+        408.43978,
+        485.95333,
+        421.0106
+      ],
+      "line": 23,
+      "text": "¬) ¬) (cid:21) ¡© (cid:26) (cid:21) (6.10.35)"
+    },
+    {
+      "bbox": [
+        197.99891,
+        419.9905,
+        353.40447,
+        434.6905
+      ],
+      "line": 24,
+      "text": "¯ (cid:29) ± (cid:28) =‹¯ (cid:29) ± Ê +0.82 ((cid:20)Á¡©) ¯ (cid:29)bÐ ±"
+    },
+    {
+      "bbox": [
+        179.9999,
+        434.1415,
+        209.12587,
+        444.1015
+      ],
+      "line": 25,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        225.59969,
+        457.3015,
+        431.13696,
+        467.2615
+      ],
+      "line": 26,
+      "text": "= modified column slenderness of built-up member"
+    },
+    {
+      "bbox": [
+        203.15981,
+        461.4505,
+        212.68739,
+        469.0105
+      ],
+      "line": 27,
+      "text": "¬)"
+    },
+    {
+      "bbox": [
+        197.99963,
+        468.8305,
+        218.04447,
+        479.3905
+      ],
+      "line": 28,
+      "text": "¯ ±"
+    },
+    {
+      "bbox": [
+        205.91956,
+        472.9705,
+        225.09525,
+        482.6905
+      ],
+      "line": 29,
+      "text": "(cid:29) (cid:28)"
+    },
+    {
+      "bbox": [
+        222.72017,
+        482.7415,
+        485.88644,
+        492.7015
+      ],
+      "line": 30,
+      "text": "= column slenderness of built-up member acting as a unit in the"
+    },
+    {
+      "bbox": [
+        203.1594,
+        486.8905,
+        212.68698,
+        494.4505
+      ],
+      "line": 31,
+      "text": "¬)"
+    },
+    {
+      "bbox": [
+        197.99923,
+        494.2705,
+        218.04447,
+        504.8305
+      ],
+      "line": 32,
+      "text": "¯ ±"
+    },
+    {
+      "bbox": [
+        205.91915,
+        498.4105,
+        377.59385,
+        511.1815
+      ],
+      "line": 33,
+      "text": "(cid:29) Ê buckling direction being considered"
+    },
+    {
+      "bbox": [
+        216.00069,
+        518.1415,
+        358.98919,
+        528.1015
+      ],
+      "line": 34,
+      "text": "= distance between connectors, mm"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0797-l0018-209265e70e90.png",
+    "pdf_page": 797,
+    "pixel_bbox": [
+      367,
+      989,
+      1506,
+      1142
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "1ae2b5c7e88fc4a405d36b5586a64bcf2bdc9e707bece1c2ce0340c7b452fcaa",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    329.83988,
+    501.84,
+    380.39988
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.5.6.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

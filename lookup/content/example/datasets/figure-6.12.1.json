@@ -1,0 +1,29 @@
+{
+  "label": "Figure 6.12.1",
+  "pdf_page": 1073,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/22/p1073.webp",
+  "orientation": {
+    "longitudinal": "vertical axis in the drawing",
+    "transverse": "horizontal axis in the drawing"
+  },
+  "panels": [
+    [
+      "bar",
+      "one member along the longitudinal axis"
+    ],
+    [
+      "square mesh",
+      "orthogonal grid aligned with both axes"
+    ],
+    [
+      "expanded mesh",
+      "diamond grid with diagonal strands"
+    ],
+    [
+      "hexagonal mesh",
+      "honeycomb with longitudinal shared edges"
+    ]
+  ],
+  "verification": "Checked all four reinforcement patterns and both reference arrows against the image."
+}

@@ -1,0 +1,193 @@
+{
+  "bbox": [
+    407.87875,
+    617.99338,
+    450.05387,
+    628.55338
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 46,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.6.100:at:pdf-0509-line-0046",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.6.100",
+  "official_reference_id": "bnbc:2020:p06:equation:6.6.100",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 509,
+  "raw_line_sha256": "067345e008352c8b63b125fe649400cd786a24a6a57bc06652c0f099feed3859",
+  "raw_page": "raw/part-06/page-0509.json",
+  "raw_page_sha256": "3e978f57ed6a66f12f42966d8764fa7aca79549207027aa453563c3fddab4ff6",
+  "raw_text": "(6.6.100)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        126.00176,
+        517.43348,
+        484.72483,
+        527.99348
+      ],
+      "line": 36,
+      "text": "6.8.4.4.1 Reinforcement in long direction shall be distributed uniformly"
+    },
+    {
+      "bbox": [
+        126.00176,
+        529.43348,
+        259.80408,
+        539.99348
+      ],
+      "line": 37,
+      "text": "across entire width of footing."
+    },
+    {
+      "bbox": [
+        126.00176,
+        547.43348,
+        484.66724,
+        557.99348
+      ],
+      "line": 38,
+      "text": "6.8.4.4.2 For reinforcement in short direction, a portion of the total"
+    },
+    {
+      "bbox": [
+        126.00176,
+        559.43348,
+        484.65402,
+        569.99348
+      ],
+      "line": 39,
+      "text": "reinforcement, ¡(cid:4)-(cid:4), shall be distributed uniformly over a band width (centered"
+    },
+    {
+      "bbox": [
+        125.99877,
+        571.43338,
+        484.5685,
+        581.99348
+      ],
+      "line": 40,
+      "text": "on centerline of column or pedestal) equal to the length of short side of footing."
+    },
+    {
+      "bbox": [
+        125.99872,
+        583.43338,
+        484.65918,
+        593.99338
+      ],
+      "line": 41,
+      "text": "Remainder of reinforcement required in short direction(1 – ¡(cid:4))-(cid:4), shall be"
+    },
+    {
+      "bbox": [
+        125.99672,
+        595.43338,
+        390.47981,
+        605.99338
+      ],
+      "line": 42,
+      "text": "distributed uniformly outside center band width of footing."
+    },
+    {
+      "bbox": [
+        228.9593,
+        611.78938,
+        233.32822,
+        619.34938
+      ],
+      "line": 43,
+      "text": "q"
+    },
+    {
+      "bbox": [
+        197.99824,
+        617.99338,
+        217.51241,
+        628.55338
+      ],
+      "line": 44,
+      "text": "¡(cid:4) ="
+    },
+    {
+      "bbox": [
+        220.43952,
+        622.82938,
+        241.81223,
+        630.86938
+      ],
+      "line": 45,
+      "text": "(Ô'(cid:28))"
+    },
+    {
+      "bbox": [
+        407.87875,
+        617.99338,
+        450.05387,
+        628.55338
+      ],
+      "line": 46,
+      "text": "(6.6.100)"
+    },
+    {
+      "bbox": [
+        125.99834,
+        641.03338,
+        342.96313,
+        651.59338
+      ],
+      "line": 47,
+      "text": "Where, is ratio of long to short sides of footing."
+    },
+    {
+      "bbox": [
+        160.55855,
+        647.20042,
+        166.40822,
+        657.76042
+      ],
+      "line": 48,
+      "text": "β"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0509-l0046-860dbf89ced4.png",
+    "pdf_page": 509,
+    "pixel_bbox": [
+      367,
+      1781,
+      1506,
+      1934
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "c9d013f5dd04d6226d4ac3de1e975238d8b2a96cae4c51d376ea80324c577c95",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    593.99338,
+    501.84,
+    644.55338
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.8.4.4.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,42 @@
+# maps-and-planning
+
+- [Proposed regional, water-based and ecological parks](../records/49/4978f6c4130acb05f67da320a42d47d704ded3d01f063ec3fe4e24485f8c39b3.json) · `dap:2022-2035:v1:table:6.12`
+- [Read Table 3.41 under the TOD land-use provisions in §3.12.1 and rely on applicable designation and…](../records/97/97f8cffa903ca8c1a4e8c77fb149547c23e8bd5f2653dd5e259e60f558f842ae.json) · `dap:2022-2035:v1:reviewed-context:pdf-0176-01`
+- [Table 3(a) · A1–A4 residential / A5 residential hotel road width, FAR and ground coverage](../records/e4/e4fba73e37d9027a21654182076c59e739e24ba42b49f8953fc70c47b88898cb.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:51:table:3(a)`
+- [Table 3(b) · B1 schools, colleges and universities / B2 primary schools and kindergarten road width, FAR and ground coverage](../records/e4/e456a6db152d6700332a3678eae324b0f5106e71f87f18a0c3752ee5292924a6.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:51:table:3(b)`
+- [Table 3(c) · C1–C4 institutional / D1–D2 health care road width, FAR and ground coverage](../records/f3/f3d5e064945ce88dae1d3d53b7d2a32249808da6ea253bda852c9920c1d187d9.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:51:table:3(c)`
+- [Table 3(d) · E1–E6 assembly and religious buildings road width, FAR and ground coverage](../records/4b/4b2de68435dadd30a5f82e2943d66cbd59a0fe38f9c3a875b47dbb459abeb764.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:51:table:3(d)`
+- [Table 3(e) · F1 offices / F2–F5 shops and other commercial road width, FAR and ground coverage](../records/c5/c57faf4f31be4e2d1de7ecf675828a39414a488212568176b4ba4e61552a6ec4.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:51:table:3(e)`
+- [Table 3(f) · G1–G2, H1–H2, J1–J2 and K1–K2 industrial, storage, hazardous and miscellaneous road width, FAR and ground coverage](../records/32/32d4e7c1152f79f203249b95833b12b449ecb85684c28a2d092fb3a7f347656f.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:51:table:3(f)`
+- [Table 3.29 states gross density maxima](../records/2d/2d91efe82b44706cef79160ef94e4afbc41c63c18b92419e35e37056550038fd.json) · `dap:2022-2035:v1:reviewed-context:pdf-0133-02`
+- [The source describes replacing GSB Figure 3.19 with completed URP Risk Sensitive Landuse Planning…](../records/44/4450b920af8506fcf6ef718572ba959ab596e09816467679c681bdc0392761c6.json) · `dap:2022-2035:v1:reviewed-context:pdf-0160-02`
+- [The trade discussion describes observed market spacing of about 1,000–1,200 m and illustrates a…](../records/c5/c5b2ddae70204a60e8b2cb4c1fa586f71985d180ce9c7df7ee7302dd43590769.json) · `dap:2022-2035:v1:reviewed-context:pdf-0182-01`
+- [This planning discussion documents indigenous urban-edge settlement practices that retain hydrologic…](../records/84/8498f95c1c040c05d29d55e559d7d4dd6db6604310a2ce7ab7a4c6d135180158.json) · `dap:2022-2035:v1:reviewed-context:pdf-0181-01`
+- [Unnumbered planning-requirement and code-reference schedule](../records/b2/b2e906a77f84b951fa5632f06b63ff310613ea2c40c2e360277b44813819e70f.json) · `grids:bnbc:2020:p09:source-schedule:planning-requirement-references`
+- [Unobstructed stair flight width by occupancy](../records/81/814bbaf9018e6c9687a74ecdc57b3318426647c5cb520915645f0cbefffa6576.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:58:table:stair-width`
+- [Vehicle stall and turning dimensions](../records/94/948c3469f0f7462ac3fda9319b3e5e1aa122ee9c7a8eed324f045a8e5250ca25.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:56:table:stall-dimensions`
+- [কৃষি জোনের জন্য অননুমোদিত ও শর্ত সাপেক্ষে অনুমোদিত ব্যবহারের তালিকা](../records/98/981d56403485c52ddcaf3cc43faaf033b737895e631755bf50bf834645f2db37.json) · `dap:2022-2035:v1:table:3.19`
+- [কেরানীগঞ্জ অঞ্চলের সমন্বিত উন্নয়ন ব্যবস্থাপনা কৌশল](../records/de/de97620f28297df8f928157ab3fb14ed4e9701115ff1eac0d31d47fd2c076af4.json) · `dap:2022-2035:v1:reviewed-figure:3.12`
+- [গ সংগ্রাহক রাস্তা শনাক্তকরণের এবং প্রশস্তকরণের শর্তাবলি · Collector selection considers functional analysis, gaps at about 10% of road length, Space Syntax…](../records/40/40900d32dcfa443f2274f8ddb9d71b285879ac56e0d8f8d2d7bf308a17b6679b.json) · `dap:2022-2035:v1:reviewed-context:4.3.1.1-গ`
+- [চিত্র ৩.১৫: সাধারণ ও বিশেষ উন্নয়ন ব্যবস্থাপনার সামগ্রিক চিত্র](../records/d6/d680432f83fb6d84966c4bd645454a17e26703d90786844f0d8bd42b05a0349f.json) · `dap:2022-2035:v1:reviewed-figure:3.15`
+- [চিত্র ৩.১৬: ভূ-আচ্ছাদন ভিত্তিক উন্নয়ন ব্যবস্থাপনা নীতিমালা](../records/7b/7bb6c86a0202c8212528877cf2d679f92ba8891eeb4a304706073a3b3b6322be.json) · `dap:2022-2035:v1:reviewed-figure:3.16`
+- [চিত্র ৪.১: প্রাকৃতিকভাবে গড়ে ওঠা এলাকার মধ্যবর্তী দূরত্ব](../records/4a/4a38e0f6fe87a057d1d780ba5404ef5df43724685329658ea3d7db7fc88f8562.json) · `dap:2022-2035:v1:reviewed-figure:4.1`
+- [চিত্র ৪.২: প্রাকৃতিকভাবে গড়ে ওঠা এলাকার মধ্যবর্তী দূরত্ব](../records/1f/1f157fe460b4534810da4b11ae2025abd345698a00a31450eacadffa2cf19eec.json) · `dap:2022-2035:v1:reviewed-figure:4.2`
+- [চিত্র ৪.৩: রাস্তা নির্মাণ পর্যায়সমূহ](../records/e2/e2fa3f457ebe311b1f060563e510382a126be92cb27f5d75416e8341e14cf4e0.json) · `dap:2022-2035:v1:reviewed-figure:4.3`
+- [চিত্র ৪.৪: গতানুগতিক প্লটভিত্তিক এবং কার্যকরী ব্লকভিত্তিক আবাসন পদ্ধতির তুলনামূলক নমুনা চিত্র](../records/8f/8f5e3684fdd16adc2af4a0c8f379b97cbe57ac28987f8d3bffbfd281a96c0781.json) · `dap:2022-2035:v1:reviewed-figure:4.4`
+- [চিত্র ৪.৫: Space Syntax Analysis এর ফলাফল এবং এর উপর ভিত্তি করে একটি উপ-অঞ্চলের রাস্তার শ্রেণিক্রম নির্ধারণ](../records/60/605c99cc77ab763f1aed63829bd59c1104419b3f1b8af20cf110caad391edc6e.json) · `dap:2022-2035:v1:reviewed-figure:4.5`
+- [ট্রানজিট স্টেশনকেন্দ্রিক উন্নয়নের (TOD) জন্য সম্ভাব্য স্থানসমূহ](../records/2b/2b0dfb7168d532c11fdf99b85fc689c79b492ce54c9980bc84dcf118b69dbc3a.json) · `dap:2022-2035:v1:reviewed-figure:3.26`
+- [ঢাকা মহানগর অঞ্চলের প্লাবনভূমি এলাকা](../records/d8/d862be7b654a74aac93501a51a2091c9ce3aa9861f96fc785e09361c3869fb34.json) · `dap:2022-2035:v1:reviewed-figure:3.18`
+- [ঢাকা মহানগর অঞ্চলের ভূ-প্রাকৃতিক বৈশিষ্ট্য](../records/d0/d055453dcbabe79c1c5a0412a7cd7cbf6b7408fe74ff8277f88097a437d3c6af.json) · `dap:2022-2035:v1:reviewed-figure:3.17`
+- [ঢাকা মহানগরে জনঘনত্ব ব্লক](../records/0f/0fdd16522bf4e4d6bb5cb31bca347c606a2633723c334a1308eeac23cfd81733.json) · `dap:2022-2035:v1:reviewed-figure:3.14`
+- [ঢাকা মহানগরে প্রস্তাবিত বিভিন্ন জনঘনত্ব এলাকা](../records/01/01e4e0b6ac3d2084a43f2c6877432553045056349df7e7fd2d48102c55dd163f.json) · `dap:2022-2035:v1:reviewed-figure:3.13`
+- [নদী-তীরবর্তী বলয় এলাকা](../records/6f/6f9f1dc32ba740b249d89d935249ccb7f4021d3ecce374b6818c65e8601b9fe5.json) · `dap:2022-2035:v1:map:3.23`
+- [নারায়ণগঞ্জ উপ-অঞ্চল ০৪ এর সমন্বিত উন্নয়ন পরিকল্পনা](../records/79/79cb63aec0b59f6d0f28faceb8aae5a3b99edcb3b1b512713633cf41bb12bfd4.json) · `dap:2022-2035:v2:map:2.4.17`
+- [নারায়ণগঞ্জ উপ-অঞ্চল-০৪ এর বিদ্যমান ভূমি ব্যবহার](../records/0b/0b1ab971f51cbb04855a3fdfec3c2c9b4d7c6e1a3b298c2881fb963d20ef23a7.json) · `dap:2022-2035:v2:map:2.4.16`
+- [পরিবেশগত সংবেদনশীল এলাকা (ইএসএ)](../records/52/528178a62dc9ddc6209b24cf18750d7c2c7a0650de0ae01547240680667eeb1b.json) · `dap:2022-2035:v1:reviewed-figure:3.25`
+- [প্রতিবেশগত সংকটাপন্ন এলাকা (ইসিএ)](../records/5e/5ebd4cc2248745d53926d67abe6a5c652fb813c78ad3b2628afa63fc7e040a65.json) · `dap:2022-2035:v1:reviewed-figure:3.24`
+- [প্রাতিষ্ঠানিক জোনের অনুমোদিত এবং শর্ত সাপেক্ষে অনুমোদিত ব্যবহারের তালিকা](../records/f2/f277c910b51659e94ad6dc0cd7e635ba7f4cdba95663d90b3e9b6dfa6af3b8d1.json) · `dap:2022-2035:v1:table:3.18`
+- [প্লটভিত্তিক FAR সূচক / Plot-based FAR](../records/ba/ba6179bf3333baf4cafe96acced5bf86428a209b60e958ed8aa014652e383e13.json) · `dap:2022-2035:v1:pages-0481-0488:tables/3`
+- [বিমানবন্দরের প্রভাব এলাকায় ভবন নির্মাণের উচ্চতা নিয়ন্ত্রণ অঞ্চল](../records/5b/5b9d7fd9e0fafcd8ee60546757c2a798c47b6b1dcb3772c40c03c1b32f84a3c3.json) · `dap:2022-2035:v1:reviewed-figure:3.22`
+- [বিশেষ গুরুত্বপূর্ণ স্থাপনা (কেপিআই) ও ঐতিহ্যবাহী নিদর্শনের বলয় এলাকা](../records/c1/c136ddbb80cd04bbd14c30ecef28c7cdc87dcd4830f71ad29165f81c2ae943d2.json) · `dap:2022-2035:v1:reviewed-figure:3.20`
+- [ভারী শিল্প এলাকার জন্য অনুমোদিত এবং শর্ত সাপেক্ষে অনুমোদিত ব্যবহারের তালিকা](../records/85/8551948fd2152efd430f0e936bd0296beed51c7f08d14b5d703821c3b30ed569.json) · `dap:2022-2035:v1:table:3.17`

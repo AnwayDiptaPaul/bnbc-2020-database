@@ -1,0 +1,1 @@
+- [The design of deflagration vents and vents closures necessitates consideration o](../../../records/85/85bba2e4cb500389ec5a5ff8d860e1d801bf101d755e4c86c9285eeb5abe0a96.json) · PDF 97

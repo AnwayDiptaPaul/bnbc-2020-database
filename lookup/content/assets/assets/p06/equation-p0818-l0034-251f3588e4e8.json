@@ -1,0 +1,153 @@
+{
+  "bbox": [
+    444.36094,
+    594.4615,
+    486.0725,
+    604.4215
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 34,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.112:at:pdf-0818-line-0034",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.112",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.112",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 818,
+  "raw_line_sha256": "cbfd607f3a606d37f1216852a780e9e3c5b85fb32728aaa5f12ca5d6bcfcb42d",
+  "raw_page": "raw/part-06/page-0818.json",
+  "raw_page_sha256": "e7409cae4c4c26b0548812c00cc51371e89e17a48d3fcc8e8c5411e7a080d3cf",
+  "raw_text": "(6.10.112)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99702,
+        500.6216,
+        175.89771,
+        510.5816
+      ],
+      "line": 29,
+      "text": "is permitted."
+    },
+    {
+      "bbox": [
+        125.99702,
+        524.7416,
+        485.92554,
+        534.7016
+      ],
+      "line": 30,
+      "text": "The nominal flexural strength, , shall be the lowest value obtained according to the limit"
+    },
+    {
+      "bbox": [
+        246.72021,
+        536.1506,
+        260.01734,
+        546.7106
+      ],
+      "line": 31,
+      "text": "(cid:23)(cid:11)"
+    },
+    {
+      "bbox": [
+        125.99702,
+        542.3815,
+        464.19616,
+        552.3416
+      ],
+      "line": 32,
+      "text": "states of yielding (plastic moment), lateral-torsional buckling and leg local buckling."
+    },
+    {
+      "bbox": [
+        125.99698,
+        565.41298,
+        205.98033,
+        575.7415
+      ],
+      "line": 33,
+      "text": "10.6.10.1 Yielding"
+    },
+    {
+      "bbox": [
+        444.36094,
+        594.4615,
+        486.0725,
+        604.4215
+      ],
+      "line": 34,
+      "text": "(6.10.112)"
+    },
+    {
+      "bbox": [
+        197.99991,
+        606.0337,
+        255.16042,
+        617.0737
+      ],
+      "line": 35,
+      "text": "(cid:23)(cid:11) = 1.5(cid:23)%"
+    },
+    {
+      "bbox": [
+        125.99199,
+        624.7015,
+        374.47713,
+        634.6615
+      ],
+      "line": 36,
+      "text": "Where, = yield moment about the axis of bending, N-mm"
+    },
+    {
+      "bbox": [
+        157.67967,
+        636.1105,
+        170.85607,
+        646.6705
+      ],
+      "line": 37,
+      "text": "(cid:23)%"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0818-l0034-251f3588e4e8.png",
+    "pdf_page": 818,
+    "pixel_bbox": [
+      367,
+      1711,
+      1506,
+      1862
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "c05e676b907dc1dcd8418c2fc79ec2fc116c9eff696c00fc8856d88e549d5ec6",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    570.4615,
+    501.84,
+    620.4215
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.6.10.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,36 @@
+- [3.4 · General Provisions of Exits](../records/d5/d5c570d471f593fd57edbb9fb443dc08627eab9e2735094bcc7dcb4c5907b7a5.json) · PDF 28
+- [3.4.1 · All exits shall be easily discernible and accessible from the areas served by](../records/f8/f813974d26217de484822d54299d03c81cbf3a07778e1700fba8025f14e13aa8.json) · PDF 28
+- [3.4.2 · Exit from any room or space shall not open into an adjoining or intervening](../records/8c/8c96eb2d1e7337fe2dcac14f81561cbcb18c5cc65864869c622c5be9bdd0cdd1.json) · PDF 28
+- [3.4.3 · No portion of Exits shall pass through a room that may be subject to lock with](../records/cf/cf86b8ff44657a859766c8f3af9139ebb4e0681318947b7d4c00aece56862cfb.json) · PDF 28
+- [3.4.4 · All entry points to the assembly occupancy shall serve as Exits and shall have](../records/19/19d390ea22fb8b1efab9f73194e0c63505cbd0a09d71f10a865a8d5578e80aeb.json) · PDF 28
+- [3.4.5 · All exits shall be so located and arranged that they shall provide continuous an](../records/aa/aabf2cc776e58c72bc12a34ef6ab53d497397f4ba2b3184a955ea6851673d81c.json) · PDF 28
+- [3.5 · Occupant Load](../records/ac/ac36b4a2311a79720c2e1b85ba22b211fc35a27d2023161294ca450056157493.json) · PDF 28
+- [3.5.1 · Design Occupant Load](../records/27/27343eab0c3ab68f9b31b9923e32f26bb7e553b50b06b230587f34b5881267a8.json) · PDF 29
+- [3.5.2 · Fixed Seats](../records/fe/fe0858698a1d156793845071ae7cca03dcfe14360c4baec63b5de350f43b0099.json) · PDF 30
+- [3.5.3 · Maximum Occupant Load](../records/b0/b090ff817b7578c3e9dcc23f2fdab05a5c2e077caa63de6ee52dba2fdb584dd6.json) · PDF 30
+- [3.5.4 · Mezzanine Floors](../records/e0/e05541a5edba50ea5d98ade865cf9c14d43ab5fd3a293071f3757f95a9b0ca58.json) · PDF 30
+- [3.5.5 · Roofs](../records/a0/a08f8fe757514c184ca11b6a7d518511e3308ccdab2e3ab21685a539dac3858e.json) · PDF 30
+- [3.6 · Capacity of Exit Components](../records/a9/a9259cdc04bbb4799d870893763cc4b765e70a3b24b783a5dd07c1ca0c67c73e.json) · PDF 30
+- [3.6.1 · The capacity of egress components shall be complied with the occupant load of](../records/f4/f4ac0b7e47a3fa2b65069283f75e663391a4ad10acdf8c973708afaf3b2ee245.json) · PDF 30
+- [3.7 · Corridors and Passageways](../records/9c/9c230ae262f574887e86d76985705f4b62404dc089bc2a59c0959220469d2e93.json) · PDF 31
+- [3.7.1 · Occupants commencing exit travel along a corridor or a passageway shall be](../records/c9/c97fccf5fe52862f3e83c9d1444774c99beb97ad233b541079f9b23d7c3ef383.json) · PDF 31
+- [3.7.2 · The required width of corridors and passageways shall be calculated on the basis](../records/74/74e90707ee85d9f0d03e3faa2b094de15390f2b33f95d779ad57184b5b4cb1c3.json) · PDF 31
+- [3.7.3 · The minimum ceiling height of the corridors and passageways used as a means](../records/e8/e8dcca8d6c2192608e272f557563cb06d49afb93e214ffed78c4af9452cfe144.json) · PDF 31
+- [3.7.4 · All exit corridors or passages shall have a fire resistance rating of 1 hour or](../records/44/44199e1126fdcbd09e956048aa7f554a50d1c0cab2a28d0c4522b30d652b8492.json) · PDF 31
+- [3.7.5 · Protective opening leads to an exit shall be fire doors or fire windows or a fir](../records/8e/8e7d0ff00da6e34c52fdc06a269ac0ca8d36dd8673cad732a6373450d3fa3d3f.json) · PDF 32
+- [3.8 · Assembly Seating and Waiting](../records/9b/9bdb4320812a955abec51f803ff1ba729666007579ce50343b65a0caa735a231.json) · PDF 32
+- [3.8.1 · Assembly buildings which contain seats, tables, equipment or exhibitions or](../records/ba/badfd9f9a4e92bfb09afbe11144a6bd6bc4e7ea14c6bf673fc4af05e2c457ea0.json) · PDF 32
+- [3.8.2 · Minimum clear widths of steeped aisles and other means of egress serving](../records/3a/3adde10ee5968282e662ea8ddce8f7f7ebec1debca2abfc894e76c4ffea976dd.json) · PDF 32
+- [3.8.3 · The minimum width of level or ramped aisles shall be as specified below:](../records/e1/e1e9100ba7693338acd7ff967fe3c6f4d051f644fb86aa9da9c1b3b54ff57de1.json) · PDF 33
+- [3.8.4 · The minimum width of stepped aisles shall be as specified below:](../records/b8/b854397443bbf6848ce80895bb543e81adfc25a89f31af05267d38cdbbdcd93d.json) · PDF 33
+- [3.8.5 · The minimum clear gap between rows, measured as the clear horizontal distance](../records/3f/3f9a16d9e0e1a5b271fa70a5c09c9c5498f1a69d8ecc34a5965c3d2c9eafe38d.json) · PDF 33
+- [3.8.6 · For rows of seating served by an aisle or doorway at only one end of the row,](../records/84/843dff02265c5e19a7b05fb8dc08e22932e067c9241c9c2c8e6733fa18f456aa.json) · PDF 33
+- [3.8.7 · In any assembly occupancy spectators are allowed to wait in the lobby or similar](../records/ef/ef69ea1ea27acda8c103d4ebe28f517065b246bf45df510866273307b9810575.json) · PDF 33
+- [3.9 · Doorways](../records/56/564f522fd98270dbb21674c7ab82e863e792703d73ebe406bb12f1762144e508.json) · PDF 34
+- [3.9.1 · Each occupant of a room or space shall have access to at least one exit door or](../records/bf/bf668cfd1dcf9391e44d238cb721192521f4a99cca7627e98a4dbe3e4789ffd9.json) · PDF 34
+- [3.9.2 · Where either the occupant load or the travel distance exceeds the values](../records/44/440f43f479a9b7673d381bcd52977a1c6c57d6cee7d961c594a57afb45d902c6.json) · PDF 34
+- [3.9.3 · The width of a door shall not be less than 1 m and the height shall be not less](../records/ac/ac47476822af823f44a5a4617673fbc1394d7b6c60969ed5b9d3df6b5c65e32d.json) · PDF 34
+- [3.9.4 · No sliding or hanging door shall be used as a means of exit. In pressurized area](../records/1d/1dede31904c1248aa56e273cfd882761c93631a178d4040ea3a5699717f4c75d.json) · PDF 34
+- [3.9.5 · All exit access doors shall be of a side-swinging type. When the occupant load](../records/be/bee37f08571e90faaf77bd4abbb9582275a30010d51a0166679d30d3b56edfed.json) · PDF 34
+- [3.9.6 · Exit doorways shall not open directly on a flight of stairway. A clear area whic](../records/f7/f7577b3def54c54e1b21a83b5c5168729bd790a0515bee565188d242d5e758da.json) · PDF 34
+- [3.9.7 · Revolving doors shall not be used as a means of exit in assembly, educational or](../records/13/131a35e4a2a279057692635ba1d7ef914951faef7dbc7e35003c8dfa4911cc45.json) · PDF 35

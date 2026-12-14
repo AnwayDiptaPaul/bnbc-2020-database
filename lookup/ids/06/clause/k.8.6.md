@@ -1,0 +1,1 @@
+- [Unless determined from tension tests in accordance with ACI 355.2, the critical](../../../records/1c/1c01b1390c872d51bfd43bff2cc4b324b346ca153ddeccb323139a96d4332ae3.json) · PDF 1296

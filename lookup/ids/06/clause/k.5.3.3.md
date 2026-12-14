@@ -1,0 +1,1 @@
+- [It shall be permitted to evaluate the pullout strength in tension for single cas](../../../records/10/106f84ef46d4c46527a715aa10f7cc7cc4396613fcb1b18965698974e082c5c7.json) · PDF 1281

@@ -1,0 +1,213 @@
+{
+  "bbox": [
+    197.99938,
+    503.20042,
+    474.05311,
+    514.51498
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 28,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.4:at:pdf-0080-line-0028",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.4",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.4",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 80,
+  "raw_line_sha256": "f6818bd54253f3acedb58e403466dbe2ec9252f463cb2d6afd400cc0816054e9",
+  "raw_page": "raw/part-06/page-0080.json",
+  "raw_page_sha256": "57f6a7971790c728a89e71d4f3a4fe4604e021ff816248fb011e908610f8d665",
+  "raw_text": "W)<\" 5 h0/\".W)<\"2= (6.2.4)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9976,
+        407.20052,
+        365.64041,
+        417.76052
+      ],
+      "line": 22,
+      "text": "assuming zones E, F, G, and H all equal to zero kN/m ."
+    },
+    {
+      "bbox": [
+        125.9978,
+        427.24052,
+        486.10412,
+        438.55508
+      ],
+      "line": 23,
+      "text": "2.4.2.4.2 Components and cladding: Net design wind pressures, W)<\", for the"
+    },
+    {
+      "bbox": [
+        125.99698,
+        441.16042,
+        486.11092,
+        451.72052
+      ],
+      "line": 24,
+      "text": "components and cladding of buildings designed using Method 1 represent the"
+    },
+    {
+      "bbox": [
+        125.99715,
+        455.20042,
+        486.06364,
+        465.76042
+      ],
+      "line": 25,
+      "text": "net pressures (sum of internal and external) to be applied normal to each"
+    },
+    {
+      "bbox": [
+        125.99715,
+        469.24042,
+        486.10554,
+        480.55498
+      ],
+      "line": 26,
+      "text": "building surface as shown in Figure 6.2.3. W)<\" shall be determined by the"
+    },
+    {
+      "bbox": [
+        125.99715,
+        483.16042,
+        213.01983,
+        493.72042
+      ],
+      "line": 27,
+      "text": "following equation:"
+    },
+    {
+      "bbox": [
+        197.99938,
+        503.20042,
+        474.05311,
+        514.51498
+      ],
+      "line": 28,
+      "text": "W)<\" 5 h0/\".W)<\"2= (6.2.4)"
+    },
+    {
+      "bbox": [
+        125.99844,
+        523.24042,
+        158.27527,
+        533.80042
+      ],
+      "line": 29,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        161.99967,
+        543.16042,
+        486.1085,
+        554.47498
+      ],
+      "line": 30,
+      "text": "h 5 adjustment factor for building height and exposure from Figure"
+    },
+    {
+      "bbox": [
+        161.99967,
+        557.20042,
+        183.7998,
+        567.76042
+      ],
+      "line": 31,
+      "text": "6.2.3"
+    },
+    {
+      "bbox": [
+        161.99967,
+        577.24042,
+        486.08065,
+        588.55498
+      ],
+      "line": 32,
+      "text": "0/\" 5 topographic factor as defined in Sec 2.4.7 evaluated at mean roof"
+    },
+    {
+      "bbox": [
+        162.00009,
+        591.16038,
+        198.63639,
+        601.72042
+      ],
+      "line": 33,
+      "text": "heighth,"
+    },
+    {
+      "bbox": [
+        161.99946,
+        611.20042,
+        360.07921,
+        622.51498
+      ],
+      "line": 34,
+      "text": ". 5 importance factor as defined in Sec 2.4.5"
+    },
+    {
+      "bbox": [
+        161.99946,
+        631.24042,
+        486.16622,
+        642.55498
+      ],
+      "line": 35,
+      "text": "W)<\"2= 5 net design wind pressure for Exposure (cid:1), at ℎ 59.1 m, and for"
+    },
+    {
+      "bbox": [
+        161.99846,
+        645.16042,
+        343.20838,
+        655.72042
+      ],
+      "line": 36,
+      "text": ". 51.0, refer to Figure 6-3 of ASCE 7-05."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0080-l0028-1176acc45962.png",
+    "pdf_page": 80,
+    "pixel_bbox": [
+      367,
+      1437,
+      1506,
+      1592
+    ],
+    "pixels": [
+      1139,
+      155
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "3fed0c504a03e1094d5fe932676ffa48590f9528ab69da6a3e5bc22e3497a2dc",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    479.20042,
+    501.84,
+    530.51498
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.4.2.4.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

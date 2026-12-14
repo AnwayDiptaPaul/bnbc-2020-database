@@ -1,0 +1,42 @@
+# steel-design
+
+- [Bracing](../records/a1/a1ff859d3b3063e8cdc82f78928cdd800373f64cc04a1cd50fd283229c0caae3.json) · `bnbc:2020:p06:chapter:10:clause:10.13.6.2`
+- [Bracing connections](../records/ec/ec922ff156690f97653e7f138cab9a146e638f808237d0d1d5ecb80f3bcbe325.json) · `bnbc:2020:p06:chapter:10:clause:10.20.14.4`
+- [Bracing connections](../records/7e/7e5da0aa0450aef8d2177d976d8cbb2c373c8a46fdbd015893022684e3fa6d84.json) · `bnbc:2020:p06:chapter:10:clause:10.20.15.6.3`
+- [Bracing connections](../records/01/0126ee933cae2c19513a357162bae8d9ac1c7ceec8c608b1895a24cda7141162.json) · `bnbc:2020:p06:chapter:10:clause:10.20.16.3`
+- [Bracing members](../records/da/dac27d698adaafe2e4252438875d5892da6824c216ab99f31d11c9c8ece8250d.json) · `bnbc:2020:p06:chapter:10:clause:10.20.14.2`
+- [Bracing members](../records/26/2645e1b8d50b786023349468e3838c667b7f42adbff8c94d9649f44d7f6fcce4.json) · `bnbc:2020:p06:chapter:10:clause:10.20.14.5.1`
+- [Bracing members](../records/a4/a47eef9b14d581912e885dcc0950fc635f529154db2ce5926cdeefcb4f677534.json) · `bnbc:2020:p06:chapter:10:clause:10.20.16.2`
+- [Branches with axial loads in gapped K-connections](../records/14/14cff9c93167fe1d5a467977d64a164596549cc637cf05c8bbe55d1c8a2ca982.json) · `bnbc:2020:p06:chapter:10:clause:10.11.2.3.3`
+- [Branches with axial loads in K-connections](../records/c6/c64596ce64cfba9310e7810b47f49d886f8b3259590db2813b679961342ddccd.json) · `bnbc:2020:p06:chapter:10:clause:10.11.2.2.3`
+- [Branches with axial loads in overlapped K-connections](../records/67/67f5328e3598a839c1620593eed44b36de183a66f980ba5b11746719e0925180.json) · `bnbc:2020:p06:chapter:10:clause:10.11.2.3.4`
+- [Branches with axial loads in T-, Y- and cross-connections](../records/b0/b06bc5fb4bbe4eb5dc82178e876f7d56d987061dfedfe4e1dcda8e8924c439b0.json) · `bnbc:2020:p06:chapter:10:clause:10.11.2.2.2`
+- [Branches with axial loads in T-,Y- and cross-connections](../records/a3/a33bbfa9558494d9d6f2f4d40f95766e0f6f31abc2e6f0f967a815402c752281.json) · `bnbc:2020:p06:chapter:10:clause:10.11.2.3.2`
+- [Branches with combined bending moment and axial force in T- and cross-](../records/ce/cec866d4393502b2f9e22bd9a017d5c8cb834c1536ffead69906627c1297a8d8.json) · `bnbc:2020:p06:chapter:10:clause:10.11.3.3.4`
+- [Branches with combined bending moment and axial force in T-, Y- and](../records/8d/8da7d0f9c952cde2fe1d7281076881c6baff1da0efd36c939de98e118eb8e194.json) · `bnbc:2020:p06:chapter:10:clause:10.11.3.2.4`
+- [Branches with In-plane bending moments in T- and cross-connections](../records/46/462da8997a8e2100996ff3bfec4b4a6b275ce2752920f27e745ed868a6f63cfe.json) · `bnbc:2020:p06:chapter:10:clause:10.11.3.3.2`
+- [Branches with In-plane bending moments in T-, Y- and cross-connections](../records/d6/d6366204ee4a5864b0ce9e5f0ce255165a05d558fbc09f4a5fda4eaa2c5abbe3.json) · `bnbc:2020:p06:chapter:10:clause:10.11.3.2.2`
+- [Branches with out-of-plane bending moments in T- and cross-connections](../records/e1/e1a8d03213c401f0fd4cd245d3f51eb294ad7f1d51681e42dd7ab85ae2795ba0.json) · `bnbc:2020:p06:chapter:10:clause:10.11.3.3.3`
+- [Branches with out-of-plane bending moments in T-, Y- and cross-connections](../records/a4/a4c0e36e4a5e09b7715ba8dada60e3f80a5ed54a79cb4abf65e90ca5386779e8.json) · `bnbc:2020:p06:chapter:10:clause:10.11.3.2.3`
+- [Buckling-Restrained Braced Frames (BRBF)](../records/86/8688a763b518981082ce2738177fb8e865f46fd455a2ade6bc73d238bc6b2f3b.json) · `bnbc:2020:p06:chapter:10:clause:10.20.16`
+- [Buckling-restraining system](../records/d3/d357cb058dbc9dd801c261f4a77367175b51295a46317c71bbcf227aba6113c2.json) · `bnbc:2020:p06:chapter:10:clause:10.20.16.2.2`
+- [Built-up beams](../records/ff/ffd468ae9166ee00be49a830105f540191321cb0e3068e1434a3d55016a49597.json) · `bnbc:2020:p06:chapter:10:clause:10.6.13.4`
+- [Built-up members](../records/80/805fbdf926dfbaef931732343987aed73edaa41d6ac1e54a9076f6a85a70670e.json) · `bnbc:2020:p06:chapter:10:clause:10.20.13.2.5`
+- [Built-Up Members](../records/e6/e68f25c4e36daca6f6f31a15e654482135619205ecd8aac9462c582e0e34c018.json) · `bnbc:2020:p06:chapter:10:clause:10.4.4`
+- [Built-up Members](../records/3d/3de54ffb1430ec8bef4b3c8e3d505606abdbce289ee79011a35abf097e0063e7.json) · `bnbc:2020:p06:chapter:10:clause:10.5.6`
+- [Calculation of Maximum Stresses and Stress Ranges](../records/1a/1ad716fb171b127ac7aef2e6b0d42d25b128953b438b1795d0481c472d45edc9.json) · `bnbc:2020:p06:chapter:10:clause:10.17.2`
+- [Camber](../records/0a/0aed7c045e52cde24d52675efcef96fe51786c3514c29ce2a4dae63390db30ea.json) · `bnbc:2020:p06:chapter:10:clause:10.12.2`
+- [Camber](../records/e2/e26890d32bba48fe19725a51bc31108a9c439ba7a29abeaf977108ecf2f82536.json) · `bnbc:2020:p06:chapter:10:clause:10.13.1.2.3`
+- [Cambering, curving and straightening](../records/c5/c562fe66930227808adb2b50b4dadbcf60a5d78919b5f3bad8109b7735f849a4.json) · `bnbc:2020:p06:chapter:10:clause:10.13.4.1`
+- [Chemical composition](../records/00/006e5ece3d13283d5b08a034408f16bbc65f00a872cfa14828ec358723782a8b.json) · `bnbc:2020:p06:chapter:10:clause:10.9.2.2`
+- [Classification of Sections for Local Buckling](../records/8e/8e396a9a0cb6ad10611b74cd7e9d22f2b4f99af2190d63ab2373766178999ae0.json) · `bnbc:2020:p06:chapter:10:clause:10.2.4`
+- [Classification of sections for local buckling](../records/c6/c601d4ddf8cb24c023069aff8569e96b477c59cdc9eb35d3f7c5f274bdc6d1b0.json) · `bnbc:2020:p06:chapter:10:clause:10.20.8.2`
+- [Column bases](../records/8a/8ac29bd7b82120b44d9a9cf075b91ef7e7031a3f150650a8a13da6346369ac2e.json) · `bnbc:2020:p06:chapter:10:clause:10.20.8.5`
+- [Column Bases and Bearing on Concrete](../records/f1/f15307c890c488c4cbe807ffd13151786b1b201a9df86b6ef54418c26a34ca13.json) · `bnbc:2020:p06:chapter:10:clause:10.10.8`
+- [Column splices](../records/0b/0b2ae16e1582abe557f02496e455ba469ed0d3adc67c0d0418eebca4f71995b3.json) · `bnbc:2020:p06:chapter:10:clause:10.20.10.9`
+- [Column splices](../records/bc/bcec67743813948cbf46bbad23791044f31bf76c10a792829b03f67e69569d97.json) · `bnbc:2020:p06:chapter:10:clause:10.20.11.9`
+- [Column splices](../records/37/377a40d915d356a1407d7d466e47eb33c577ab31d8617a82eb33f108b5254258.json) · `bnbc:2020:p06:chapter:10:clause:10.20.13.5`
+- [Column splices](../records/09/090769699d5a979e70b5e444b12685f2d3a9e28fd093fc9105eee00eac5a9a98.json) · `bnbc:2020:p06:chapter:10:clause:10.20.8.4`
+- [Column splices](../records/a2/a2e8f905dc019e1c27a0de989b880e64a671783fc93b2918d1d255560ecfdf05.json) · `bnbc:2020:p06:chapter:10:clause:10.20.9.9`
+- [Column strength](../records/ca/cac7cc9623ba94d6d11064743d8ca7ee81d3558a9fb33bba13d54dd75d596c93.json) · `bnbc:2020:p06:chapter:10:clause:10.20.8.3`
+- [Column-beam moment ratio](../records/62/62d05d8d1d40759d171b61fc88964934d0878d0d1d93272be4b122e4bfe4b808.json) · `bnbc:2020:p06:chapter:10:clause:10.20.10.6`

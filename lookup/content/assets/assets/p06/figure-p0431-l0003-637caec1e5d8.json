@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    125.9999,
+    331.43328,
+    485.47988,
+    341.99358
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 3,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.6.1:at:pdf-0431-line-0003-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.6.1",
+  "official_reference_id": "bnbc:2020:p06:figure:6.6.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 431,
+  "raw_line_sha256": "b43c9a020174e6d654e9f8746951b63d086b4d76c3ff411e97d4a8788daa41b6",
+  "raw_page": "raw/part-06/page-0431.json",
+  "raw_page_sha256": "b4b43cccf501cf27668329acd867ce3088917e45a5b3bf5c5f883afcc787a781",
+  "raw_text": "Figure 6.6.1 Variation of (cid:141) with net tensile strain in extreme tension steel, (cid:5)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0431-l0003-637caec1e5d8.png",
+    "pdf_page": 431,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "0c549ed1f405b4342bf445b6678553a7120d82ad54b87c54ddc58b0b2c6abb05",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.2.3.2.3"
+  ],
+  "text_offset": 0
+}

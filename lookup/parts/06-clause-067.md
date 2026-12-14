@@ -1,0 +1,36 @@
+- [10.6.4.3 · Compression flange local buckling](../records/9c/9ce74407fe8daf6ffff9f9d567c1b895fd2ac54f5e779e685a1ad3c54b29b467.json) · PDF 811
+- [10.6.4.4 · Tension flange yielding](../records/51/51ec54862c6c74ee13ce843e9e4fb6028f81157df03a5dd1a44402459e547192.json) · PDF 812
+- [10.6.5 · Doubly Symmetric and Singly Symmetric I-Shaped Members with Slender](../records/45/45f1389fae226a47850c60097de278e4e00c3258b1f12b53f7812f91d2cd2d4f.json) · PDF 813
+- [10.6.5.1 · Compression flange yielding](../records/aa/aa8e6b8bd59b28dc811bc7d40650ed3bb79092bef3445362c717415c1ec7e7e8.json) · PDF 813
+- [10.6.5.2 · Lateral-torsional buckling](../records/35/35b58fb77f277a992da3a9c5497b9e730935c07ff1bc9865e46e91dc959882be.json) · PDF 813
+- [10.6.5.3 · Compression flange local buckling](../records/e8/e8106a72cb3bba0e63913cde67a90f3ca7a1f8dd107ee34d0e0137ba51e9115b.json) · PDF 813
+- [10.6.5.4 · Tension flange yielding](../records/05/055e9b578f73d05f298f30646fcfb025f65f2e60b722e51aeaa18605f993e017.json) · PDF 814
+- [10.6.6 · I-Shaped Members and Channels Bent about Their Minor Axis](../records/9a/9a46f3010e9ad0f00efaef046600a3a62c25dff7b840fb4fe80b9c902fd230d8.json) · PDF 814
+- [10.6.6.1 · Yielding](../records/d7/d753dcb24f3432ae0a215b753d30c3becb165da29dd8dc52ec8142e2930dc819.json) · PDF 814
+- [10.6.6.2 · Flange local buckling](../records/48/4859ba5739a00f0652787146c0ff23c5bf1ab5249a4af50f0f8b6494db45cdb4.json) · PDF 815
+- [10.6.7 · Square and Rectangular HSS and Box-Shaped Members](../records/76/76836f155514c1352d34627573ab60082419c9f861ba9780cacc2b0099fc3bbc.json) · PDF 815
+- [10.6.7.1 · Yielding](../records/c1/c1b6e12c1cb7a2ea0c876533ffaaa7b90b7e6b07de1d826cc0eb1e30bf7af836.json) · PDF 816
+- [10.6.7.2 · Flange local buckling](../records/02/02c2e3893d54ac33e1bb427451a3e2ab0a3110bbe0bf0b3fdd84963bf77cf4d9.json) · PDF 816
+- [10.6.7.3 · Web local buckling](../records/e5/e5ed791103a2d7234b5bde48be484720a307983ae6d230c46a4f76a261626f6d.json) · PDF 816
+- [10.6.8 · Round HSS](../records/d0/d02dbe44d46c671ac6355cdb6c7aa987b8bf5a56c098477c7091971c756b8ac7.json) · PDF 816
+- [10.6.8.1 · Yielding](../records/3f/3f3934a0fecdc81287bb93f4053349f30e76b66dccd67694958b880703de2e0b.json) · PDF 817
+- [10.6.8.2 · Local buckling](../records/2b/2bab3fc9eeb7fbd0e7f04fd0a33f7cc4a36333396d2a535f40e1513cd3c7652b.json) · PDF 817
+- [10.6.9 · Tees and Double Angles Loaded in the Plane of Symmetry](../records/33/338e01a36daaaa4794805d7d29094a0ffe5f342d1809163ee72f3481da463d12.json) · PDF 817
+- [10.6.9.1 · Yielding](../records/c6/c665d55323fe1f737bf7b30bf217de523b3049f4262907121b97ea748fa5f7f6.json) · PDF 817
+- [10.6.9.2 · Lateral-torsional buckling](../records/8a/8a707bd0b56c5ec64e6a264b11347748ed09cd6622d15570b8fab5467cbce60c.json) · PDF 817
+- [10.6.9.3 · Flange local buckling of tees](../records/c4/c40b5c707ac7da92659976f89b0cdca1564119fbe04cc5d51a9d5a855ce284a8.json) · PDF 818
+- [10.6.10 · Single Angle](../records/4c/4c8f76dbb85bc46338eb9e719319e07f8557af6aa5355cb497619f7cc123ad54.json) · PDF 818
+- [10.6.10.1 · Yielding](../records/02/02bf04674eb5011a1fd154cd9e3525db25924f92604b63cbe2a36fd840993729.json) · PDF 818
+- [10.6.10.2 · Lateral-torsional buckling](../records/0f/0fe54761ac49ab07918f6a49c9bc64dc2a18191130778e4273d9f0a9cec8d937.json) · PDF 819
+- [10.6.10.3 · Leg local buckling](../records/ce/ce851d23ca12c30e7033cc261e3523a78f8434716c712bcba4f6bf9189f6d19a.json) · PDF 820
+- [10.6.11 · Rectangular Bars and Rounds](../records/81/810cfbf2841a6510249e527601b71f3943081f9ff9698fedc7bd26ffb6fb77f8.json) · PDF 821
+- [10.6.11.1 · Yielding](../records/17/174eecc7c8e51e9635f57a155662d477db76e4ddc50003ead10dad0735e31f3e.json) · PDF 821
+- [10.6.11.2 · Lateral-torsional buckling](../records/b1/b18d2139957cfea092d7270898b882dea3b4cec11c3c01446b32d8b0ab6646a4.json) · PDF 821
+- [10.6.12 · Unsymmetrical Shapes](../records/5d/5d2dcbc8d42f86b71bda0281d8131533d139f6730633aebccc46ba7f780ebf0b.json) · PDF 822
+- [10.6.12.1 · Yielding](../records/9b/9b3f47fddd5f43f38cf3070259fb2a0772dc032a3dfa19ff9a1290fbfc7d384f.json) · PDF 822
+- [10.6.12.2 · Lateral-torsional buckling](../records/14/14fd7231f8db523c6c9a35f162f92dbd2e017be1ef93cfb9d88073ac3506def5.json) · PDF 822
+- [10.6.12.3 · Local buckling](../records/6a/6ad895afd8b7fddb87ef65312c8db624984f81da9fcacaed193f0946f2b4cfc3.json) · PDF 822
+- [10.6.13 · Proportions of Beams and Girders](../records/bf/bff35dbf92ba9b6b0db1eccc66471a8120b07ba268ce8d95d631cea6202e5252.json) · PDF 822
+- [10.6.13.1 · Hole reductions](../records/b3/b303e070d6af86303fc8a3f2cac60717f03d17ee7b64c51a28f7c64d44fe4a66.json) · PDF 822
+- [10.6.13.2 · Proportioning limits for i-shaped members](../records/45/4590a69a85981f8ea49daca432ca273b762d57508f490b96b961d9a443c69b74.json) · PDF 823
+- [10.6.13.3 · Cover plates](../records/aa/aa8a519780e70b08c2cc9abe9c04ddd4e0e67a10f632b2cbe8655d9c2eeea563.json) · PDF 823

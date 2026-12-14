@@ -1,0 +1,1 @@
+- [The values of for post-installed expansion and undercut anchors shall be](../../../records/7b/7bb56bca7682b1d21ee9d35997f537db4685421dc381adf14e18092a0377dabb.json) · PDF 1281

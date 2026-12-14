@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    198.4799,
+    647.3881,
+    417.51825,
+    656.38852
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "scoped_source_repair_pending_independent_review",
+  "image_tile_count": 3,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 6,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.2.1:at:pdf-0083-line-0006-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.1",
+  "official_reference_id": "bnbc:2020:p06:figure:6.2.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 83,
+  "raw_line_sha256": "68b652a9e6226ec7264a278e59ca9b4c3dbc37eaab3c64d01f5ea3c5b196e95c",
+  "raw_page": "raw/part-06/page-0083.json",
+  "raw_page_sha256": "67e393fcaff61fe57bca571e3086c1f862717fb6b0aad3f854425787afb9cb55",
+  "raw_text": "Figure 6.2.1 Basic wind speed V( , m/s) map of Bangladesh",
+  "repair_evidence": {
+    "first_reader": "Codex",
+    "independent_review": null,
+    "manifest_entry_sha256": "e2705e6dd013be57e2fd8614a6cc8bc9472b035492cd04622ce79954b83e77c4",
+    "method": "source_visual_transcription_or_crop_selection",
+    "source_visual_evidence": {
+      "path": "reports/asset-repair-review/part06-page0083.png",
+      "sha256": "02866f529e0ba83a74f49241c253eab7dacf3fb84d4a108b71a3aa157a028889"
+    }
+  },
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0083-l0006-950b222e4294.png",
+    "pdf_page": 83,
+    "pixel_bbox": [
+      381,
+      450,
+      1464,
+      1977
+    ],
+    "pixels": [
+      1083,
+      1527
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "affbbbcd6b3edadc0e6f202d7ad386e9fd023056227279bbb5f6375e3e7811a9",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    127,
+    150,
+    488,
+    659
+  ],
+  "source_segments": [],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.4.4.3"
+  ],
+  "text_offset": 0,
+  "transcription": null,
+  "transcription_status": "not_transcribed"
+}

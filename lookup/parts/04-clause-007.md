@@ -1,0 +1,36 @@
+- [4.2.10.2 · The pipe schedule sizing to supply different number of sprinklers for their](../records/8b/8b4467bc877ebc743d09151129d176b4f0395875883c294da25400faa50937b6.json) · PDF 58
+- [4.2.10.3 · Each sprinkler shall serve a maximum ceiling area specified in Table 4.4.7 for](../records/e0/e00cb3bb0185fd3a441201a06352cf7a32d0035a9b2663b2ee1c52386eab7c3a.json) · PDF 58
+- [4.2.10.4 · Water supply piping and fittings for sprinkler system shall conform to the](../records/3e/3e33980817e7292ae55db796a7fc4611e7ac0013dda23797358363249eadbdfb.json) · PDF 58
+- [4.2.10.5 · The sprinkler system shall be provided with adequate support or made flexible](../records/21/21d62c92fb573f64e592c40c9a9c5f0ffc5d419241c6b63ffe05537062f3aa95.json) · PDF 59
+- [4.2.10.6 · The hanger in sprinkler system shall be designed to carry a load equal to five](../records/66/66690f1c474c3655edb54f068b43aea39c7c501b6957de2fafca1a9df1b4766b.json) · PDF 59
+- [4.2.11 · Connection](../records/e8/e85372d968918ffa4a55bae4925bb76912b7a7447016a393b5dd68c0d8f5fa04.json) · PDF 59
+- [4.2.11.1 · There shall be Siamese connection to the sprinkler system located outside the](../records/72/72062744e569cffe0b7820a78fcb26fbba7ad3843c85ba53923438f5453fb377.json) · PDF 59
+- [4.2.11.2 · All risers shall be connected through a gate valve with a main of size equal to](../records/85/8548bb58419d85e867a0ffdad613e3fd4c612da91158f4562c2f3b37104ea3d4.json) · PDF 59
+- [4.2.11.3 · The sprinkler system shall be provided with adequate drainage arrangement.](../records/d4/d4f6b4d853c433bacf1f6c5ec5351a238a8d5e1cd60e4b8d366758d9f3756c68.json) · PDF 59
+- [4.2.11.4 · All control valves and fittings shall be able to withstand the pressure specifie](../records/55/55998e58906f8abfad0df3c50b9ef9d8c7979baeeae6dc32fc3618d419c8aaca.json) · PDF 59
+- [4.2.12 · Inspection, Testing and Maintenance](../records/2c/2c0ddf206fecdadf381988fc9c17aa1e6bd8765fec5f1aba9948fb9bfc649062.json) · PDF 59
+- [4.2.12.1 · Inspection](../records/37/37a2922a557395452f62e735e62090532fe667e6e582f19b342cead9bd3b8ae5.json) · PDF 59
+- [4.2.12.2 · Testing](../records/cf/cfa5ba9dd10461acf4389e40e52a9ef05f2003dd14fb7faefd303cce06046e31.json) · PDF 61
+- [4.2.12.3 · Maintenance](../records/d3/d3a2a6030a6985bbffc82c26d30a2847a9a7846f7ada1a862c87f50a44e61a5b.json) · PDF 61
+- [4.3 · Fixed Installation Other Than Water](../records/f7/f78315e499867d8252026d99a90a3acf44916295016a81df188f5cae59f60d1d.json) · PDF 62
+- [4.3.1 · Centrally Fixed Installation Discharging Extinguishing Agent other than](../records/0c/0c23a3e0a4b281e55e9565fe8e4993f08ac6b674fd3132431b8cc8bc2f882d72.json) · PDF 62
+- [4.3.1.1 · General](../records/b4/b46b4765608eff6f6aa5c0698128d0d0e635cfe92c927a302581ddd8ec7c45d6.json) · PDF 62
+- [4.3.1.2 · Foam installation](../records/f0/f0d725dcb789c08a412a9926f6c58a9de617ed11b0ca38b1c2d916ca011c62ab.json) · PDF 62
+- [4.3.1.3 · Vaporizing liquid installation](../records/18/18d7c98b58d993d6d9870ecfd805c6ed9debb95b32c3923ccc0a878e530655d2.json) · PDF 62
+- [4.3.1.4 · Dry powder installation](../records/49/498b13686f026f63b4314665cc6780c29fbab89256f6131d27315b4730bb75ac.json) · PDF 63
+- [4.3.1.5 · Gaseous installation](../records/42/42c1ba1ed52d1071f0db088cccb506c7d03244a19f694446f83385e614061670.json) · PDF 63
+- [4.3.1.6 · Dry chemical extinguishing system](../records/01/01a711619b7420e45bf434a678bccc6f89437b5a943adaa1871cafd7edf3245d.json) · PDF 64
+- [4.3.1.7 · Wet chemical extinguishing system](../records/1d/1d17c0c9011ffe7d909186f76838cf9461026477563fc489025827089d8daaf8.json) · PDF 64
+- [4.3.2 · Localized Fixed](../records/40/4054e7139688055e661512e0312845d98df003a6808934ffb78eb7e9c77c2b7a.json) · PDF 64
+- [4.4 · Portable Fire Extinguisher](../records/6d/6d7eaa5754c594e4b05bc4d17ad8516aac38e089c8f81b3431d17b1fb0ccda75.json) · PDF 64
+- [4.4.1 · Portable fire extinguishers shall readily available in different type. These are](../records/7d/7d826d3c4883e6469bf2fcdf7aaf549133725991121703990b24ab3536b0ced2.json) · PDF 64
+- [4.4.2 · In accordance with the occupancy hazard, specification of the manufacturer and](../records/e4/e4778012bcc24c3501dd15d46236247d14a60f2e0720865d441448fd714081d9.json) · PDF 64
+- [4.4.3 · Portable fire extinguishers shall be fully charged, operable at any time and](../records/d8/d8ca8faac743c32c65aaaefdbf37a9d6b6e6288d8d0bf2e5b004ade858027e05.json) · PDF 65
+- [4.4.4 · Portable fire extinguishers shall be adequately protected from impact, vibration](../records/2d/2d2a87dd197b0038bfc42e97c94b4eee328e0b122765f82c3aaeac93559075b9.json) · PDF 65
+- [4.4.5 · Portable fire extinguishers mounted in cabinets or wall recesses shall be placed](../records/bb/bbca24c9c693f33c4121662d8fe385d40b574f742699f31012a6e4595970ae30.json) · PDF 65
+- [4.4.6 · The owner or designated agent or occupant of a property in which fire portable](../records/1a/1a5bbd2e8118c886467db596f1950537aabb81c6d5625539b75112aaa710a038.json) · PDF 65
+- [4.4.7 · Maintenance, servicing and recharging shall be performed by trained persons](../records/f9/f910e2c9372c9ad69a1ce313119f24173f36cfaf54c0e69b35cd9ab3410afca0.json) · PDF 65
+- [4.4.8 · All rechargeable-type fire extinguishers shall be recharged after any use or as](../records/85/85824203f7b1ebf96a9652b95d161ce583709c56713dd450de43eff343d5cb4d.json) · PDF 65
+- [4.4.9 · For personal safety during approach with extinguishing equipment it shall be](../records/a2/a237588c2a9b6d3a7a334a242c2c3c02fbcf86afb3d011503921a42fb5d1ea45.json) · PDF 65
+- [4.4.10 · All extinguishing agents other than clean agents shall be approved by the](../records/b2/b20557d3661a439498cf1560b36cc60db2a8320d22644933990acd2240ff6cd4.json) · PDF 65
+- [4.5 · Rate of Water Flow For Fire Protection In Tall Building](../records/64/6496958f4b063448a046c36da60363d1fee91627a54c8e466447e0d09ef97c15.json) · PDF 65

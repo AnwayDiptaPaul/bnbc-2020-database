@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    127.7999,
+    622.2151,
+    485.09125,
+    631.2151
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 3,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 25,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.2.11(b):at:pdf-0112-line-0025-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.11(b)",
+  "official_reference_id": "bnbc:2020:p06:figure:6.2.11(b)",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": "b",
+  "part": 6,
+  "pdf_page": 112,
+  "raw_line_sha256": "2d514ef8ee6716d8cc0fb7a771594fc57c7a6cec7c740765ace39ca55c467e81",
+  "raw_page": "raw/part-06/page-0112.json",
+  "raw_page_sha256": "832a29556b8eeabf2a3ccf0adfbd8da8b9e488989b42df1f357098eba26cb9f5",
+  "raw_text": "Figure 6.2.11(b) External pressure coefficients, GCp for components and cladding–",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0112-l0025-8fb31c459b2c.png",
+    "pdf_page": 112,
+    "pixel_bbox": [
+      383,
+      334,
+      1456,
+      1894
+    ],
+    "pixels": [
+      1073,
+      1560
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "85ae4c6589d018b4ca133605d741a3f83d4cbf2993145dc441dccc48e5aad770",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    127.7999,
+    111.36,
+    485.09125,
+    631.2151
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.4.17"
+  ],
+  "text_offset": 0
+}

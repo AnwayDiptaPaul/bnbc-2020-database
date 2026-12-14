@@ -1,0 +1,1 @@
+- [FAR · Floor Area Ratio](../../../records/c3/c3f18ac589df7a966bec6d8f20ff4220bcc4b208fd661d7e8442e6fbc68e5de3.json) · PDF 14

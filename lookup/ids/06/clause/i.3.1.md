@@ -1,0 +1,1 @@
+- [For a strut without longitudinal reinforcement, the nominal compressive](../../../records/c3/c3eb54d94d809215c735dabace03c99b5834b07158bbc2feb39f14e1f16e8f82.json) · PDF 1221

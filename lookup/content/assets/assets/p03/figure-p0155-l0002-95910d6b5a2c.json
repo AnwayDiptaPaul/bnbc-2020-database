@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    218.40001,
+    379.6614,
+    393.66781,
+    389.6217
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.4.2:at:pdf-0155-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.4.2",
+  "official_reference_id": "bnbc:2020:p03:figure:3.4.2",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 155,
+  "raw_line_sha256": "d2f61b52794f32bda7245e6f518c37a55d7759aabe5fe014fe24d956a91e34e5",
+  "raw_page": "raw/part-03/page-0155.json",
+  "raw_page_sha256": "992e2038c93c209db80608792b18f585314ef1e967da5b7198b850797f37a2d0",
+  "raw_text": "Figure 3.4.2 Horizontal shade: x ≥ 0.234y",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0155-l0002-95910d6b5a2c.png",
+    "pdf_page": 155,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "34a3a801fce0160b6033d953b269ee95d134e6160f6ff02853596d79c79d144b",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:chapter:4:clause:4.4.3.2"
+  ],
+  "text_offset": 0
+}

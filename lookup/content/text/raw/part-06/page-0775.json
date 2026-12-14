@@ -1,0 +1,1458 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3823\n10.2.3.4 Design for strength using allowable strength design (ASD)\nDesign according to the provisions for Allowable Strength Design (ASD) satisfies the\nrequirements of this Specification when the allowable strength of each structural\ncomponent equals or exceeds the required strength determined on the basis of the ASD\nload combinations as specified in Chapter 2 of Part 6. All provisions of this Specification,\nexcept those of Sec 10.2.3.3, shall apply.\nDesign shall be performed in accordance with Eq.6.10.2:\nR  R /  (6.10.2)\na n\nWhere,\n= required strength (ASD)\nJ(cid:26)\n= nominal strength, specified in Sections 10.2 to 10.20\nJ(cid:11)\nΩ = safety factor, specified in Sections 10.2 to 10.20\n= allowable strength\nJ(cid:11)⁄Ω\n10.2.3.5 Design for stability\nStability of the structure and its elements shall be determined in accordance with\nSec 10.3.\n10.2.3.6 Design for connection\nConnection elements shall be designed in accordance with the provisions of Sections 10.10\nand 10.11. The forces and deformations used in design shall be consistent with the intended\nperformance of the connection and the assumptions used in the structural analysis.\n10.2.3.6.1 Simple connection\nA simple connection transmits a negligible moment across the connection. In the analysis\nof the structure, simple connections may be assumed to allow unrestrained relative rotation\nbetween the framing elements being connected. A simple connection shall have sufficient\nrotation capacity to accommodate the required rotation determined by the analysis of the\nstructure. Inelastic rotation of the connection is permitted.\n10.2.3.6.2 Moment connection\nA moment connection transmits moment across the connection. Two types of moment\nconnections, FR and PR, are permitted, as specified below.\n(a) Fully-Restrained (FR) Moment Connections: A fully-restrained (FR) moment\nconnection transfers moment with a negligible relative rotation between the\nconnected members. In the analysis of the structure, the connection may be\nassumed to allow no relative rotation. An FR connection shall have sufficient\nstrength and stiffness to maintain the angle between the connected members at the\nstrength limit states.\nBNBC 2020 Part VI Chapter 10",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.89293,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.89293,
+            83.8923
+          ],
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213823"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3823"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.05288,
+        411.22721,
+        107.3817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            97.05288,
+            158.7607,
+            107.01288
+          ],
+          "font": "MVZVLT+Calibri",
+          "size": 9.96,
+          "text": "10.2.3.4"
+        },
+        {
+          "bbox": [
+            171.00123,
+            97.4214,
+            411.22721,
+            107.3817
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Designforstrengthusingallowablestrengthdesign(ASD)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "MVZVLT+Calibri",
+          "size": 9.96
+        },
+        {
+          "characters": 50,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "10.2.3.4 Design for strength using allowable strength design (ASD)"
+    },
+    {
+      "bbox": [
+        125.9999,
+        114.8217,
+        485.90971,
+        124.7817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            114.8217,
+            485.90971,
+            124.7817
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "DesignaccordingtotheprovisionsforAllowableStrengthDesign(ASD)satisfiesthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Design according to the provisions for Allowable Strength Design (ASD) satisfies the"
+    },
+    {
+      "bbox": [
+        125.9999,
+        126.3417,
+        486.06023,
+        136.3017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            126.3417,
+            486.06023,
+            136.3017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "requirementsofthisSpecificationwhentheallowablestrengthofeachstructural"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "requirements of this Specification when the allowable strength of each structural"
+    },
+    {
+      "bbox": [
+        125.9999,
+        137.8617,
+        485.89669,
+        147.8217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            137.8617,
+            485.89669,
+            147.8217
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "componentequalsorexceedstherequiredstrengthdeterminedonthebasisoftheASD"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "component equals or exceeds the required strength determined on the basis of the ASD"
+    },
+    {
+      "bbox": [
+        125.9999,
+        149.3817,
+        486.02932,
+        159.3417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            149.3817,
+            486.02932,
+            159.3417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "loadcombinationsasspecifiedinChapter2ofPart6.AllprovisionsofthisSpecification,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "load combinations as specified in Chapter 2 of Part 6. All provisions of this Specification,"
+    },
+    {
+      "bbox": [
+        125.9999,
+        160.9017,
+        289.42388,
+        170.8617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            160.9017,
+            289.42388,
+            170.8617
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "exceptthoseofSec10.2.3.3,shallapply."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "except those of Sec 10.2.3.3, shall apply."
+    },
+    {
+      "bbox": [
+        125.9999,
+        178.3017,
+        353.78782,
+        188.2617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            178.3017,
+            353.78782,
+            188.2617
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "DesignshallbeperformedinaccordancewithEq.6.10.2:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 48,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Design shall be performed in accordance with Eq.6.10.2:"
+    },
+    {
+      "bbox": [
+        198.00184,
+        196.5416,
+        486.0788,
+        206.5017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00184,
+            196.5417,
+            204.07583,
+            206.5017
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "R"
+        },
+        {
+          "bbox": [
+            210.72062,
+            196.5417,
+            216.17827,
+            206.5017
+          ],
+          "font": "ORLDDM+Symbol",
+          "size": 9.96,
+          "text": ""
+        },
+        {
+          "bbox": [
+            218.76032,
+            196.5417,
+            234.60404,
+            206.5017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "R/"
+        },
+        {
+          "bbox": [
+            237.12037,
+            196.5417,
+            244.75512,
+            206.5017
+          ],
+          "font": "ORLDDM+Symbol",
+          "size": 9.96,
+          "text": ""
+        },
+        {
+          "bbox": [
+            454.32689,
+            196.5416,
+            486.0788,
+            206.5017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.2)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "ORLDDM+Symbol",
+          "size": 9.96
+        },
+        {
+          "characters": 10,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "R  R /  (6.10.2)"
+    },
+    {
+      "bbox": [
+        204.12019,
+        200.0889,
+        229.37212,
+        208.1289
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            204.12019,
+            200.0889,
+            229.37212,
+            208.1289
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 8.04,
+          "text": "an"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 8.04
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "a n"
+    },
+    {
+      "bbox": [
+        125.99759,
+        209.6216,
+        155.12366,
+        219.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99759,
+            209.6216,
+            155.12366,
+            219.5816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        151.31938,
+        221.9816,
+        256.51968,
+        231.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            151.31938,
+            221.9816,
+            256.51968,
+            231.9416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=requiredstrength(ASD)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "= required strength (ASD)"
+    },
+    {
+      "bbox": [
+        139.55977,
+        233.3906,
+        150.75546,
+        243.9506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            139.55977,
+            233.3906,
+            146.27371,
+            243.9506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "J"
+        },
+        {
+          "bbox": [
+            146.03943,
+            234.5306,
+            150.75546,
+            242.0906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "J(cid:26)"
+    },
+    {
+      "bbox": [
+        151.55993,
+        240.3416,
+        370.40151,
+        250.3016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            151.55993,
+            240.3416,
+            370.40151,
+            250.3016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=nominalstrength,specifiedinSections10.2to10.20"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 47,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "= nominal strength, specified in Sections 10.2 to 10.20"
+    },
+    {
+      "bbox": [
+        139.55977,
+        251.7506,
+        150.93655,
+        262.3106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            139.55977,
+            251.7506,
+            146.27371,
+            262.3106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "J"
+        },
+        {
+          "bbox": [
+            146.03943,
+            252.8906,
+            150.93655,
+            260.4506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "J(cid:11)"
+    },
+    {
+      "bbox": [
+        139.55977,
+        257.7416,
+        350.48046,
+        267.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            139.55977,
+            257.7416,
+            350.48046,
+            267.7016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Ω=safetyfactor,specifiedinSections10.2to10.20"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 45,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "Ω = safety factor, specified in Sections 10.2 to 10.20"
+    },
+    {
+      "bbox": [
+        164.39846,
+        276.1016,
+        246.06525,
+        286.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            164.39846,
+            276.1016,
+            246.06525,
+            286.0616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=allowablestrength"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "= allowable strength"
+    },
+    {
+      "bbox": [
+        139.55974,
+        287.1506,
+        164.47555,
+        298.0706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            139.55974,
+            287.5106,
+            146.27368,
+            298.0706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "J"
+        },
+        {
+          "bbox": [
+            146.03941,
+            288.6506,
+            150.93653,
+            296.2106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            151.5589,
+            287.1506,
+            164.47555,
+            298.0706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "⁄Ω"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 3,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "J(cid:11)⁄Ω"
+    },
+    {
+      "bbox": [
+        125.99756,
+        299.49308,
+        248.23166,
+        309.8216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99756,
+            299.49308,
+            158.76035,
+            309.45308
+          ],
+          "font": "MVZVLT+Calibri",
+          "size": 9.96,
+          "text": "10.2.3.5"
+        },
+        {
+          "bbox": [
+            170.99989,
+            299.8616,
+            248.23166,
+            309.8216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Designforstability"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "MVZVLT+Calibri",
+          "size": 9.96
+        },
+        {
+          "characters": 18,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "10.2.3.5 Design for stability"
+    },
+    {
+      "bbox": [
+        125.999,
+        317.2616,
+        485.99282,
+        327.2216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.999,
+            317.2616,
+            485.99282,
+            327.2216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Stabilityofthestructureanditselementsshallbedeterminedinaccordancewith"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "Stability of the structure and its elements shall be determined in accordance with"
+    },
+    {
+      "bbox": [
+        125.999,
+        328.7816,
+        163.04523,
+        338.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.999,
+            328.7816,
+            163.04523,
+            338.7416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Sec10.3."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "Sec 10.3."
+    },
+    {
+      "bbox": [
+        125.999,
+        346.17308,
+        259.86371,
+        356.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.999,
+            346.17308,
+            158.7598,
+            356.13308
+          ],
+          "font": "MVZVLT+Calibri",
+          "size": 9.96,
+          "text": "10.2.3.6"
+        },
+        {
+          "bbox": [
+            171.00034,
+            346.5416,
+            259.86371,
+            356.5016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Designforconnection"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "MVZVLT+Calibri",
+          "size": 9.96
+        },
+        {
+          "characters": 19,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "10.2.3.6 Design for connection"
+    },
+    {
+      "bbox": [
+        125.999,
+        363.9416,
+        486.10933,
+        373.9016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.999,
+            363.9416,
+            486.10933,
+            373.9016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ConnectionelementsshallbedesignedinaccordancewiththeprovisionsofSections10.10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "Connection elements shall be designed in accordance with the provisions of Sections 10.10"
+    },
+    {
+      "bbox": [
+        125.999,
+        375.4616,
+        485.97557,
+        385.4216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.999,
+            375.4616,
+            485.97557,
+            385.4216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "and10.11.Theforcesanddeformationsusedindesignshallbeconsistentwiththeintended"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "and 10.11. The forces and deformations used in design shall be consistent with the intended"
+    },
+    {
+      "bbox": [
+        125.99401,
+        386.9816,
+        455.28539,
+        396.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99401,
+            386.9816,
+            455.28539,
+            396.9416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "performanceoftheconnectionandtheassumptionsusedinthestructuralanalysis."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "performance of the connection and the assumptions used in the structural analysis."
+    },
+    {
+      "bbox": [
+        125.999,
+        404.3816,
+        250.26368,
+        414.3416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.999,
+            404.3816,
+            250.26368,
+            414.3416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "10.2.3.6.1Simpleconnection"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "10.2.3.6.1 Simple connection"
+    },
+    {
+      "bbox": [
+        125.999,
+        421.9016,
+        485.95515,
+        431.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.999,
+            421.9016,
+            485.95515,
+            431.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Asimpleconnectiontransmitsanegligiblemomentacrosstheconnection.Intheanalysis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "A simple connection transmits a negligible moment across the connection. In the analysis"
+    },
+    {
+      "bbox": [
+        125.999,
+        433.4216,
+        485.99313,
+        443.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.999,
+            433.4216,
+            485.99313,
+            443.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ofthestructure,simpleconnectionsmaybeassumedtoallowunrestrainedrelativerotation"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 79,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "of the structure, simple connections may be assumed to allow unrestrained relative rotation"
+    },
+    {
+      "bbox": [
+        125.99401,
+        444.9416,
+        486.04892,
+        454.9016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99401,
+            444.9416,
+            486.04892,
+            454.9016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "betweentheframingelementsbeingconnected.Asimpleconnectionshallhavesufficient"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "between the framing elements being connected. A simple connection shall have sufficient"
+    },
+    {
+      "bbox": [
+        125.999,
+        456.4616,
+        485.9131,
+        466.4216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.999,
+            456.4616,
+            485.9131,
+            466.4216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "rotationcapacitytoaccommodatetherequiredrotationdeterminedbytheanalysisofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "rotation capacity to accommodate the required rotation determined by the analysis of the"
+    },
+    {
+      "bbox": [
+        125.999,
+        467.9816,
+        357.85386,
+        477.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.999,
+            467.9816,
+            357.85386,
+            477.9416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "structure.Inelasticrotationoftheconnectionispermitted."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 54,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "structure. Inelastic rotation of the connection is permitted."
+    },
+    {
+      "bbox": [
+        125.999,
+        485.3816,
+        255.78039,
+        495.3416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.999,
+            485.3816,
+            255.78039,
+            495.3416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "10.2.3.6.2Momentconnection"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "10.2.3.6.2 Moment connection"
+    },
+    {
+      "bbox": [
+        125.999,
+        502.9016,
+        486.04415,
+        512.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.999,
+            502.9016,
+            486.04415,
+            512.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Amomentconnectiontransmitsmomentacrosstheconnection.Twotypesofmoment"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "A moment connection transmits moment across the connection. Two types of moment"
+    },
+    {
+      "bbox": [
+        125.999,
+        514.4216,
+        362.03621,
+        524.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.999,
+            514.4216,
+            362.03621,
+            524.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "connections,FRandPR,arepermitted,asspecifiedbelow."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 50,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "connections, FR and PR, are permitted, as specified below."
+    },
+    {
+      "bbox": [
+        143.99973,
+        531.9416,
+        485.92748,
+        541.9016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99973,
+            531.9416,
+            485.92748,
+            541.9016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(a)Fully-Restrained(FR)MomentConnections:Afully-restrained(FR)moment"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "(a) Fully-Restrained (FR) Moment Connections: A fully-restrained (FR) moment"
+    },
+    {
+      "bbox": [
+        161.99947,
+        543.4616,
+        485.9022,
+        553.4216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99947,
+            543.4616,
+            485.9022,
+            553.4216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "connectiontransfersmomentwithanegligiblerelativerotationbetweenthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "connection transfers moment with a negligible relative rotation between the"
+    },
+    {
+      "bbox": [
+        161.99947,
+        554.9816,
+        486.00737,
+        564.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99947,
+            554.9816,
+            486.00737,
+            564.9416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "connectedmembers.Intheanalysisofthestructure,theconnectionmaybe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "connected members. In the analysis of the structure, the connection may be"
+    },
+    {
+      "bbox": [
+        161.99947,
+        566.3816,
+        485.94281,
+        576.3416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99947,
+            566.3816,
+            485.94281,
+            576.3416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "assumedtoallownorelativerotation.AnFRconnectionshallhavesufficient"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "assumed to allow no relative rotation. An FR connection shall have sufficient"
+    },
+    {
+      "bbox": [
+        161.99947,
+        577.9016,
+        485.90183,
+        587.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99947,
+            577.9016,
+            485.90183,
+            587.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "strengthandstiffnesstomaintaintheanglebetweentheconnectedmembersatthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "strength and stiffness to maintain the angle between the connected members at the"
+    },
+    {
+      "bbox": [
+        161.99947,
+        589.4216,
+        242.7483,
+        599.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99947,
+            589.4216,
+            242.7483,
+            599.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "strengthlimitstates."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "strength limit states."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 41,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 10"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 775,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3823  10.2.3.4 Design for strength using allowable   strength design (ASD) Design according to the provisions for Allowable Strength Design (ASD) satisfies the requirements of this Specification when the allowable strength of each structural component equals or exceeds the required strength determined on the basis of the ASD load combinations as specified in Chapter 2 of Part 6. All provisions of this Specification, except those of Sec 10.2.3.3, shall apply. Design shall be performed in accordance with Eq.6.10.2: Ra  Rn /  (6.10.2) Where, J(cid:26)= required strength (ASD) J(cid:11)= nominal strength, specified in Sections 10.2 to 10.20 Ω = safety factor, specified in Sections 10.2 to 10.20 J(cid:11)Ω⁄= allowable strength 10.2.3.5 Design for stability Stability of the structure and its elements shall be determined in accordance with  Sec 10.3. 10.2.3.6 Design for connection Connection elements shall be designed in accordance with the provisions of Sections 10.10 and 10.11. The forces and deformations used in design shall be consistent with the intended performance of the connection and the assumptions used in the structural analysis. 10.2.3.6.1 Simple connection A simple connection transmits a negligible moment across the connection. In the analysis of the structure, simple connections may be assumed to allow unrestrained relative rotation between the framing elements being connected. A simple connection shall have sufficient rotation capacity to accommodate the required rotation determined by the analysis of the structure. Inelastic rotation of the connection is permitted. 10.2.3.6.2 Moment connection A moment connection transmits moment across the connection. Two types of moment connections, FR and PR, are permitted, as specified below. (a) Fully-Restrained (FR) Moment Connections: A fully-restrained (FR) moment connection transfers moment with a negligible relative rotation between the connected members. In the analysis of the structure, the connection may be assumed to allow no relative rotation. An FR connection shall have sufficient strength and stiffness to maintain the angle between the connected members at the strength limit states.   BNBC 2020Part VIChapter 10",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3823\n10.2.3.4 Design for strength using allowable strength design (ASD)\nDesign according to the provisions for Allowable Strength Design (ASD) satisfies the\nrequirements of this Specification when the allowable strength of each structural\ncomponent equals or exceeds the required strength determined on the basis of the ASD\nload combinations as specified in Chapter 2 of Part 6. All provisions of this Specification,\nexcept those of Sec 10.2.3.3, shall apply.\nDesign shall be performed in accordance with Eq.6.10.2:\nR  R /  (6.10.2)\na n\nWhere,\n= required strength (ASD)\nJ(cid:26)\n= nominal strength, specified in Sections 10.2 to 10.20\nJ(cid:11)\nΩ = safety factor, specified in Sections 10.2 to 10.20\n= allowable strength\nJ(cid:11)⁄Ω\n10.2.3.5 Design for stability\nStability of the structure and its elements shall be determined in accordance with\nSec 10.3.\n10.2.3.6 Design for connection\nConnection elements shall be designed in accordance with the provisions of Sections 10.10\nand 10.11. The forces and deformations used in design shall be consistent with the intended\nperformance of the connection and the assumptions used in the structural analysis.\n10.2.3.6.1 Simple connection\nA simple connection transmits a negligible moment across the connection. In the analysis\nof the structure, simple connections may be assumed to allow unrestrained relative rotation\nbetween the framing elements being connected. A simple connection shall have sufficient\nrotation capacity to accommodate the required rotation determined by the analysis of the\nstructure. Inelastic rotation of the connection is permitted.\n10.2.3.6.2 Moment connection\nA moment connection transmits moment across the connection. Two types of moment\nconnections, FR and PR, are permitted, as specified below.\n(a) Fully-Restrained (FR) Moment Connections: A fully-restrained (FR) moment\nconnection transfers moment with a negligible relative rotation between the\nconnected members. In the analysis of the structure, the connection may be\nassumed to allow no relative rotation. An FR connection shall have sufficient\nstrength and stiffness to maintain the angle between the connected members at the\nstrength limit states.\nBNBC 2020 Part VI Chapter 10",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

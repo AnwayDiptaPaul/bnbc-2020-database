@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    176.03964,
+    362.3817,
+    435.92781,
+    372.3417
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 7,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.5:at:pdf-0194-line-0007-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.5",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.5",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 194,
+  "raw_line_sha256": "ec7da180b9a56ec4254bdcdb4c6b5bfa385ffa18d5479a7b32bd0bfee1b812ec",
+  "raw_page": "raw/part-03/page-0194.json",
+  "raw_page_sha256": "aa8b3004fbeabb020df2c9fe3835d8bc7a7acc202ad0df7fc845feae53cf22fe",
+  "raw_text": "Figure 3.D.5 Limit for free-standing objects mounted on post",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0194-l0007-2c3ad80b3617.png",
+    "pdf_page": 194,
+    "pixel_bbox": [
+      424,
+      526,
+      1408,
+      1118
+    ],
+    "pixels": [
+      984,
+      592
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "9b5b53a0d6db7d5e9f4ad96d38aafb09e4401a20110fea170720a94b5fb3c75f",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    141.36,
+    175.44,
+    469.2,
+    372.3417
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.5.4"
+  ],
+  "text_offset": 0
+}

@@ -1,0 +1,42 @@
+# foundation-terms
+
+- [ALLOWABLE BEARING CAPACITY](../records/81/8106652f4616d45e2057a1293ed81458a838ebb46be2804fcf356b2633c6568c.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:allowable-bearing-capacity:pdf-0221-line-0015`
+- [ALLOWABLE LOAD](../records/db/db7dcdfbb70ba908fc1777f904136bb806493b3ba8c004881696189ef18adf0b.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:allowable-load:pdf-0221-line-0023`
+- [ANGULAR DISTORTION](../records/83/8336be46d91d7c93654eda64433e0b62fd47dcbb34603110f2b919840fd80488.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:angular-distortion:pdf-0221-line-0027`
+- [BATTER PILE](../records/9c/9cd5496e383ecf3d58176f92a6a47fc220c85e8dc065acff7ec61e729bfb88a4.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:batter-pile:pdf-0221-line-0030`
+- [BEARING CAPACITY](../records/6e/6eac06a046c0620e1b4d1d4374460157ee37cb7858f40a7310f6ee2141ed3f99.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:bearing-capacity:pdf-0221-line-0033`
+- [BEARING SURFACE](../records/3b/3b47b6a759ac03bd6bbd679536f92ddc35a59d4f404ffb0a9fde00822607f369.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:bearing-surface:pdf-0222-line-0002`
+- [BORED PILE](../records/93/935edad76ea7017d907f6d27e974deac897bd6ae6a6d4ce0a6d20954c01c8f32.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:bored-pile:pdf-0222-line-0004`
+- [BOULDER](../records/df/dfcd678ab028b3575d93413e800ea7c6f0630dd9614411ca13d0174b91e01881.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:boulder:pdf-0222-line-0007`
+- [CAISSON](../records/fe/fe9de718e7e8bad5cf779ee05c76804a1d9f0dd0ca2ded1e0b10a6fc9a67f59e.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:caisson:pdf-0222-line-0009`
+- [CLAY](../records/49/49bd17857303222a347c63049c73eef950a9ab7325a26b419b736149e43a94c1.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:clay:pdf-0222-line-0013`
+- [CLAY MINERAL](../records/db/db3b0dc5ac8e919751666be63eacb0c69edb7b4d0bb7a0909259546e35831ad2.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:clay-mineral:pdf-0222-line-0017`
+- [COBBLE](../records/ba/ba402c43d7ace9d06b3a50a91197ee93edf7589909ccc2cb60e090c9827b9820.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:cobble:pdf-0222-line-0022`
+- [COLLAPSIBLE SOIL](../records/89/89ab06369546b0a883a93efc59826a4b2c51fb87d8cafefcc9884ea0d4d8f288.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:collapsible-soil:pdf-0222-line-0025`
+- [CONSOLIDATION SETTLEMENT](../records/5d/5de541df302e102f90298a30c534ade26705c651b2f02d9e5c28a397c56eb0cb.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:consolidation-settlement:pdf-0222-line-0029`
+- [DEEP FOUNDATION](../records/a4/a4f7206b5021ac1a4d17e0ec7e594f049fab08242be74c4913625fe1416c4a65.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:deep-foundation:pdf-0223-line-0002`
+- [DESIGN BEARING CAPACITY](../records/9f/9f8cc3b0b1dae84267b378512107b5d40d9339320eafb39f85db3a201e0e1f63.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:design-bearing-capacity:pdf-0223-line-0007`
+- [DESIGN LOAD](../records/13/13d538944923677c4aac76a5699ae93daf760b0bb26488c289f2a8a769a1214f.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:design-load:pdf-0223-line-0015`
+- [DIFFERENTIAL SETTEMENT](../records/5d/5dbd397e358702a6c96cc540816f93ff26380712fc4f7943428524bcf56c6c59.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:differential-settement:pdf-0223-line-0016`
+- [DISPERSIVE SOIL](../records/50/50e65b90f6b46910d75745b280b419ecedc49e0b4ab6c858d27df9a5c406587c.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:dispersive-soil:pdf-0223-line-0018`
+- [DOWNDRAG](../records/b9/b93d5d91c48509e3fe65bd4edc416deea400ea38dd9247e6cc1e743018960435.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:downdrag:pdf-0223-line-0026`
+- [DRILLED PIER](../records/df/df842d9602b5ee66e355f0bc39a26a51822b5778271d8e1fb7cc490a6301bf43.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:drilled-pier:pdf-0223-line-0029`
+- [DRIVEN PILE](../records/cf/cf3a97e7880625770f7ba78d6898cd35e506df17b77acd0f3e977b2a4c3fdd32.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:driven-pile:pdf-0223-line-0033`
+- [EFFECTIVE STRESS](../records/c3/c35f48f6e5d39a79c2c5ccb8876c92d14890c58514c0a9e1e69bb0be3113376f.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:effective-stress:pdf-0224-line-0002`
+- [ELASTIC SETTLEMENT](../records/1f/1f7fc3c91b93c6333b3124fc8d8e90d189d901ad48f4c93fe16a79e359240dbc.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:elastic-settlement:pdf-0224-line-0005`
+- [END BEARING](../records/3d/3d9931259d0c77e693c03951f319210df2f2f2f03219229d1c97fde456f3c5c0.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:end-bearing:pdf-0224-line-0008`
+- [EXCAVATION](../records/37/378887ffc69acd6b3d8e7275f922ef5736fa598c7099d1bf950b0da2d311d301.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:excavation:pdf-0224-line-0011`
+- [EXPANSIVE SOIL](../records/f4/f41579c3023ff87c6b756386cfe42a87bbf2b3a63bf5e45e6437e3637c043895.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:expansive-soil:pdf-0224-line-0013`
+- [FACTOR OF SAFETY](../records/82/82de2f5e8115b104fa223bfe15b53afc1f5af0f600bc23efde325c504a2ac18e.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:factor-of-safety:pdf-0224-line-0016`
+- [FILL](../records/07/07821925e79a50597b7d58016ea0d298af59825824ee850cd9a531f6da7842d0.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:fill:pdf-0224-line-0018`
+- [FOOTING](../records/e0/e0d243ebed1f6c7692d98a85a8b4df2fdfb32acd45b9639db4c07527c16c7419.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:footing:pdf-0224-line-0020`
+- [FOUNDATION](../records/a5/a59ac0ba2899106fb3362c983271c7c138906420711dfbb933ade796588e066e.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:foundation:pdf-0224-line-0025`
+- [FOUNDATION ENGINEER](../records/11/11957070ce0a0d21c259dcbac6e535646391a5fa032244f7230de2bbe8cb77cb.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:foundation-engineer:pdf-0224-line-0027`
+- [GEOTECHNICAL ENGINEER](../records/62/629bb7b2eacb7ee1ad32ab2d76ab63061cc1ed24edac205965b22b82a6983a28.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:geotechnical-engineer:pdf-0224-line-0030`
+- [GRAVEL](../records/9d/9d0518ed96b473fd2c76debeec7fb9cf41019920870f9e8f9894e43ee13bdccc.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:gravel:pdf-0225-line-0002`
+- [GROSS ALLOWABLE BEARING PRESSURE](../records/81/81115cf570a7f5c9484299ce9fa92b9cbc07cfeb58992c881b794a9b6007b932.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:gross-allowable-bearing-pressure:pdf-0225-line-0007`
+- [GROSS PRESSURE](../records/36/36a8c36a9a025444c0ccc791e4c83070639fb78048b26851168af235925d6a63.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:gross-pressure:pdf-0225-line-0004`
+- [GROUND WATER TABLE](../records/8b/8b26bc41e1dbf134d425122566cd212e7d4dc9a974d8e10fe6cfec723946e670.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:ground-water-table:pdf-0225-line-0012`
+- [IMMEDIATE SETTLEMENT](../records/29/294bb96838cd8750a3a6b8abcbf787f83a252ed97515ca2975e8a9041c751c44.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:immediate-settlement:pdf-0225-line-0016`
+- [INORGANIC SOIL](../records/fe/feee595917803b69a493d41d00d88cd739421e81a40c64a579db3cd50896754a.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:inorganic-soil:pdf-0225-line-0022`
+- [LATERALLY LOADED PILE](../records/e6/e60f008466b3b5986ddf9013d6ff8079f778712738b8ea4973715697412f1bb3.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1:definition:laterally-loaded-pile:pdf-0225-line-0024`

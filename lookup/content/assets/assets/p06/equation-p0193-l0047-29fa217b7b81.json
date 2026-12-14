@@ -1,0 +1,193 @@
+{
+  "bbox": [
+    198.83851,
+    622.94268,
+    450.13859,
+    635.18848
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 47,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.66:at:pdf-0193-line-0047",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.66",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.66",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 193,
+  "raw_line_sha256": "2b4fd0cd5c460949f7c778354aebfe3289f9a3462706b4dc71d13eb6eca9a6aa",
+  "raw_page": "raw/part-06/page-0193.json",
+  "raw_page_sha256": "2fac228702ba05999c49433b2f5e98282322a2a4fe3ce18de79b1a281299ecb2",
+  "raw_text": "V  Dmax D (6.2.66)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99886,
+        536.78269,
+        484.54544,
+        547.30169
+      ],
+      "line": 38,
+      "text": "designed and constructed to withstand a minimum lateral force, V, using all of the"
+    },
+    {
+      "bbox": [
+        410.52008,
+        540.57811,
+        413.2018,
+        547.4851
+      ],
+      "line": 39,
+      "text": "s"
+    },
+    {
+      "bbox": [
+        125.99471,
+        551.78269,
+        484.48883,
+        562.30169
+      ],
+      "line": 40,
+      "text": "appropriate provisions for a non-isolated structure. The importance factor for all"
+    },
+    {
+      "bbox": [
+        125.99468,
+        566.7505,
+        482.35946,
+        577.3105
+      ],
+      "line": 41,
+      "text": "isolated structures shall be considered as 1.0, also the response reduction factor R"
+    },
+    {
+      "bbox": [
+        482.39922,
+        570.57811,
+        484.69488,
+        577.4851
+      ],
+      "line": 42,
+      "text": "I"
+    },
+    {
+      "bbox": [
+        125.99268,
+        581.78269,
+        484.558,
+        592.30169
+      ],
+      "line": 43,
+      "text": "considered here (for computing design seismic forces) is in the range of 1.0 to 2.0."
+    },
+    {
+      "bbox": [
+        125.99337,
+        596.78269,
+        397.25043,
+        607.30169
+      ],
+      "line": 44,
+      "text": "V shall be determined in accordance with Eq. 6.2.66 as follows:"
+    },
+    {
+      "bbox": [
+        133.67974,
+        600.57811,
+        136.36146,
+        607.4851
+      ],
+      "line": 45,
+      "text": "s"
+    },
+    {
+      "bbox": [
+        218.75767,
+        619.58048,
+        250.79785,
+        629.06848
+      ],
+      "line": 46,
+      "text": "k D"
+    },
+    {
+      "bbox": [
+        198.83851,
+        622.94268,
+        450.13859,
+        635.18848
+      ],
+      "line": 47,
+      "text": "V  Dmax D (6.2.66)"
+    },
+    {
+      "bbox": [
+        204.35901,
+        629.44943,
+        207.31884,
+        637.21243
+      ],
+      "line": 48,
+      "text": "s"
+    },
+    {
+      "bbox": [
+        232.79986,
+        633.26048,
+        238.38715,
+        642.74848
+      ],
+      "line": 49,
+      "text": "R"
+    },
+    {
+      "bbox": [
+        238.5599,
+        637.00943,
+        241.03934,
+        644.77243
+      ],
+      "line": 50,
+      "text": "I"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0193-l0047-29fa217b7b81.png",
+    "pdf_page": 193,
+    "pixel_bbox": [
+      367,
+      1796,
+      1506,
+      1947
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "f72ac6d87d5a3555aa6c0047241f860f262f53be4bd09dd199d496ac1771f173",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    598.94268,
+    501.84,
+    648.77243
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.16.2.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

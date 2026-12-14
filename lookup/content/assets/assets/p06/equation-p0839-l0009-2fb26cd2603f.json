@@ -1,0 +1,233 @@
+{
+  "bbox": [
+    444.36573,
+    203.7416,
+    486.07836,
+    213.7016
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 9,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.158:at:pdf-0839-line-0009",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.158",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.158",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 839,
+  "raw_line_sha256": "eb1da5350832878abe72aeed5f247f0683602cff7ca40b5d48313e029590d157",
+  "raw_page": "raw/part-06/page-0839.json",
+  "raw_page_sha256": "baac88b468eb659474dc8271981d8ee93ed12c39a574c955d56593530ca67e90",
+  "raw_text": "(6.10.158)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        444.36585,
+        119.5014,
+        486.07916,
+        129.4617
+      ],
+      "line": 3,
+      "text": "(6.10.156)"
+    },
+    {
+      "bbox": [
+        202.43939,
+        130.9104,
+        230.736,
+        141.4704
+      ],
+      "line": 4,
+      "text": "(cid:11) = %"
+    },
+    {
+      "bbox": [
+        125.99724,
+        141.2217,
+        358.02334,
+        151.1817
+      ],
+      "line": 5,
+      "text": "(b) For the limit state of shear yielding under shear stress"
+    },
+    {
+      "bbox": [
+        444.36519,
+        160.3016,
+        486.07761,
+        170.2617
+      ],
+      "line": 6,
+      "text": "(6.10.157)"
+    },
+    {
+      "bbox": [
+        202.56049,
+        171.8739,
+        246.88045,
+        182.9139
+      ],
+      "line": 7,
+      "text": "(cid:11) = 0.6 %"
+    },
+    {
+      "bbox": [
+        125.99608,
+        182.7416,
+        263.11789,
+        192.7016
+      ],
+      "line": 8,
+      "text": "(c) For the limit state of buckling"
+    },
+    {
+      "bbox": [
+        444.36573,
+        203.7416,
+        486.07836,
+        213.7016
+      ],
+      "line": 9,
+      "text": "(6.10.158)"
+    },
+    {
+      "bbox": [
+        202.56033,
+        215.3138,
+        235.60549,
+        226.3538
+      ],
+      "line": 10,
+      "text": "(cid:11) = (cid:5)(cid:29)"
+    },
+    {
+      "bbox": [
+        125.99684,
+        224.7416,
+        155.12291,
+        234.7016
+      ],
+      "line": 11,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        143.8795,
+        245.7416,
+        403.31328,
+        255.7016
+      ],
+      "line": 12,
+      "text": "= buckling stress for the section as determined by analysis, MPa."
+    },
+    {
+      "bbox": [
+        130.43938,
+        258.2906,
+        138.27111,
+        265.8506
+      ],
+      "line": 13,
+      "text": "(cid:5)(cid:29)"
+    },
+    {
+      "bbox": [
+        125.99883,
+        266.7416,
+        451.95666,
+        276.7016
+      ],
+      "line": 14,
+      "text": "Some constrained local yielding is permitted adjacent to areas that remain elastic."
+    },
+    {
+      "bbox": [
+        125.99934,
+        302.5016,
+        306.72231,
+        312.4616
+      ],
+      "line": 15,
+      "text": "10.9 Evaluation of Existing Structures"
+    },
+    {
+      "bbox": [
+        125.9999,
+        324.4616,
+        485.95862,
+        334.4216
+      ],
+      "line": 16,
+      "text": "This Section applies to the evaluation of the strength and stiffness under static vertical"
+    },
+    {
+      "bbox": [
+        125.9999,
+        337.4216,
+        486.02323,
+        347.3816
+      ],
+      "line": 17,
+      "text": "(gravity) loads of existing structures by structural analysis, by load tests, or by a"
+    },
+    {
+      "bbox": [
+        125.9999,
+        350.5016,
+        486.09357,
+        360.4616
+      ],
+      "line": 18,
+      "text": "combination of structural analysis and load tests when specified by the engineer of record"
+    },
+    {
+      "bbox": [
+        125.9999,
+        363.4616,
+        486.04419,
+        373.4216
+      ],
+      "line": 19,
+      "text": "or in the contract documents. For such evaluation, the steel grades are not limited to those"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0839-l0009-2fb26cd2603f.png",
+    "pdf_page": 839,
+    "pixel_bbox": [
+      367,
+      539,
+      1506,
+      690
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "0c8df2a42359ebb8ebca22ea2ae2348a5a5b7720080042b548e362f679373be2",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    179.7416,
+    501.84,
+    229.7016
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.8.3.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

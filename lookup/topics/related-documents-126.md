@@ -1,0 +1,42 @@
+# related-documents
+
+- [গাজীপু র উপ-অঞ্চল ১০ এর প্রস্তাবিত ভূ মি ব্যবহার](../records/14/14e3914ee4fd0ecab22faec4a2dad1c389a36e4f1ee5ca58c37c54b2675f15a2.json) · `dap:2022-2035:v2:pdf:0287`
+- [ঘ Land value capture/ Betterment fee আদায় পদ্ধতি](../records/6e/6efd292f7e0c5dad67bdd4d72deaa05737923a76afd3d40749e84ef4a8ee411e.json) · `dap:2022-2035:v1:pdf:0203`
+- [ঘ মালামাল জব্দসংক্রান্ত তথ্যাদি](../records/b9/b92d1de80047f81854d7ac2fe3787c76a2501de117bb5ce2e29d56748c92a467.json) · `dap:2022-2035:v1:pdf:0204`
+- [ঘ. ঢাকা দক্ষিণ সিটি কর্প োরেশন বর্ধিত এলাকাসমূ হ](../records/98/98135d0b6a0f4806ee5c86455afdd899947cd0d67ca7b58784f22583eec46220.json) · `dap:2022-2035:v1:pdf:0490`
+- [ঙ অর্থনৈতিক স্থিতিস্থাপকতা (Economic Resilience)](../records/ea/eab7ff05a3dcf928e094b3e7d8d39fcff129a50c6c1f8a7eb2802b31cd452ccd.json) · `dap:2022-2035:v1:pdf:0245`
+- [ঙ পার্ক ও খেলার মাঠ](../records/05/0567461f504af0c79cfe06725f3da9f8e18a4260a9f26494290d8d52915c6b67.json) · `dap:2022-2035:v1:pdf:0221`
+- [ঙ সড়কপথের বাস্তবায়ন পর্ব](../records/6e/6efcf995edf62c10b4fcfb4b783fc73fa4115edb6bd8f16baadb40a807d50927.json) · `dap:2022-2035:v1:pdf:0371`
+- [ঙ. ঢাকা উত্তর সিটি কর্প োরেশন বর্ধিত এলাকাসমূ হ](../records/9a/9a1123ab428d56f03260ae84ce8f218eb0fc307cd68a6b8fc80b227b77f3bda0.json) · `dap:2022-2035:v1:pdf:0491`
+- [চ. নারায়ণগঞ্জ সিটি কর্প োরেশন এলাকাসমূ হ](../records/16/1617ca100d9d12745b98462c96f67fd2a93b7b8c0d164163d895fd862cdf0da1.json) · `dap:2022-2035:v1:pdf:0492`
+- [চিত্র 2.1.16](../records/c2/c25fb6c5604c328ede41ddf5a40d6f047f3ea6f3f542a4b9bd953e6e05691adb.json) · `dap:2022-2035:v2:pdf:0089`
+- [চিত্র 2.1.20](../records/58/58211a0f3a59926ce0110a389fb7039e71d809412dd278fa6a99d4755380940d.json) · `dap:2022-2035:v2:pdf:0103`
+- [চিত্র 2.1.22](../records/39/3999f2c38b94802c2e8aa1fdfa5e4d4335cb9bf6593e293c66a082c26c855029.json) · `dap:2022-2035:v2:pdf:0109`
+- [চিত্র 2.1.23](../records/17/175afecbea86183b67591a6522c7010c2381d77b2d5ee2f3deb5f743be89dfbc.json) · `dap:2022-2035:v2:pdf:0112`
+- [চিত্র 2.1.24](../records/0b/0b35db82be13c9fe451f774e3306b2fb0358ab0a7e2240da48dd98bc6d75f068.json) · `dap:2022-2035:v2:pdf:0115`
+- [চিত্র 2.1.25](../records/8e/8e5a648d546f448ba7e96e3ec8a5442e612be50deff7727f9c118e3511be4f85.json) · `dap:2022-2035:v2:pdf:0119`
+- [চিত্র 2.1.33](../records/57/5729c653697aa0c5f21995a01b9e588584dd7f43c95c885a183476bc68a49d24.json) · `dap:2022-2035:v2:pdf:0146`
+- [চিত্র 2.1.37](../records/91/9127ec6f4c28548edb32241f7b6709fd899a25d7ba851ce94313818a398296cb.json) · `dap:2022-2035:v2:pdf:0159`
+- [চিত্র 2.1.44](../records/d6/d6477a66ff5e6fcab24f12a0023a740ee14f5810aeb2b1ff50e8c261c36c6db0.json) · `dap:2022-2035:v2:pdf:0183`
+- [চিত্র 2.1.51](../records/d0/d0ed2f2a80a0a7fa6064d206fa62fd90e463c5f3ed16db9c47b3959817fd898b.json) · `dap:2022-2035:v2:pdf:0205`
+- [চিত্র 2.1.52](../records/84/8493c300c1dd11a76fe9a93640da818528d9e2654810da1baf5fef203b5fe1c1.json) · `dap:2022-2035:v2:pdf:0209`
+- [চিত্র 2.2.12](../records/8b/8b233871b9e073f56f5fda36a40ca4372eef8669f8289cb85530720b9802c2ed.json) · `dap:2022-2035:v2:pdf:0253`
+- [চিত্র 2.2.14](../records/83/837e8a655b8fbd9828f61c60e4020e5bd983ce20d15737edb9e5f80e772cf08d.json) · `dap:2022-2035:v2:pdf:0258`
+- [চিত্র 2.2.15](../records/96/96ff9acbfd4141114fa109b6e7898b5ae22210c67beb2b14ec4ca0922953b429.json) · `dap:2022-2035:v2:pdf:0262`
+- [চিত্র 2.2.16](../records/b2/b27ba631dd94de5cbe138a85dea03febbf126035b74c642d1380e950c5be6c56.json) · `dap:2022-2035:v2:pdf:0266`
+- [চিত্র 2.2.17](../records/1d/1d0ad50fd0d5546a7fe9017f3c5ae907da9b8e62ab1f07726bdf5b3051515050.json) · `dap:2022-2035:v2:pdf:0268`
+- [চিত্র 2.2.2](../records/9e/9eef06e20c258b21413578b6101a8dcbe59b7ea200fa9d67f0c0780e33a8994d.json) · `dap:2022-2035:v2:pdf:0224`
+- [চিত্র 2.2.21](../records/bd/bd9cf1577687ff82d02bb7c162daccf41a71b9ff2110144ac9905b61c9498275.json) · `dap:2022-2035:v2:pdf:0281`
+- [চিত্র 2.2.22](../records/0c/0cf4f9c4608b3dae92ab6456ed55cecf8802f7c5982a566c7de3a56db5459b75.json) · `dap:2022-2035:v2:pdf:0285`
+- [চিত্র 2.2.6](../records/1a/1ac7e2ca2c461997b3899d5906b7105000abd3c53d5feb55c554e3b521ac2617.json) · `dap:2022-2035:v2:pdf:0235`
+- [চিত্র 2.2.8](../records/bd/bd27d34bd11f187a42b51efd9824140f552a63e8958fbb744e34c8fcb2250a31.json) · `dap:2022-2035:v2:pdf:0242`
+- [চিত্র 2.3.10](../records/73/73420eeeb0a4b992aca9f18ca68aeb918a156126eb140a54efd344b2d316b374.json) · `dap:2022-2035:v2:pdf:0317`
+- [চিত্র 2.3.13](../records/8a/8ae8ea4ee64e65c2e949596ffd82bec663b95847165c16b1135d69ed05121302.json) · `dap:2022-2035:v2:pdf:0327`
+- [চিত্র 2.3.14](../records/ea/eae972bae2cef9c1748af165f4099a79525456b4b82301848b1ec948ed7e635b.json) · `dap:2022-2035:v2:pdf:0331`
+- [চিত্র 2.3.16](../records/63/6336f2bcc878fb18f0a322c61d49690933d44cdeb8aa629a6b8cfd9da3e47ff9.json) · `dap:2022-2035:v2:pdf:0337`
+- [চিত্র 2.3.2](../records/cd/cd7ae414be74868e5d518adce8e1e9a69d71a62ba864f0c1de912a01c9af1d39.json) · `dap:2022-2035:v2:pdf:0293`
+- [চিত্র 2.3.20](../records/73/737000d72fbd27027782e65ab7bfa6aa7b5504314bb9380343e5941a5ddb513f.json) · `dap:2022-2035:v2:pdf:0349`
+- [চিত্র 2.4.24](../records/7d/7dbf5278f64eaedfec75ed0e1dc650a021d58df031a8f94bf169e5ee3e8da97a.json) · `dap:2022-2035:v2:pdf:0427`
+- [চিত্র 2.6.11](../records/d2/d2714f60aef94c17ffd97df47dc959f11d9286db499a041a1243fa89f5fda5c7.json) · `dap:2022-2035:v2:pdf:0527`
+- [চিত্র 2.6.12](../records/8e/8e6a99fdf0fa91ec9da7f61d79655bbbc6d1493241533461623b86a00ac09b40.json) · `dap:2022-2035:v2:pdf:0531`
+- [চিত্র 2.6.13](../records/3d/3d163a7a81c36ede9d76a104df2a9fb18a3f35739a95d6f4d1a5b3d935e29dfd.json) · `dap:2022-2035:v2:pdf:0533`

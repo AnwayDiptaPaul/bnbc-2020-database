@@ -1,0 +1,1 @@
+- [Minimum flexural tension reinforcement shall conform to Sec J.2.8.](../../../records/e3/e338ceb8dc89e975b923b911876a63da5398b69c492981204f0bef3636f1fdb4.json) · PDF 1252

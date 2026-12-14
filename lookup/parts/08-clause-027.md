@@ -1,0 +1,36 @@
+- [4.3.6.5 · Closing and opening of car doors and landing doors shall be fully automatic and](../records/e9/e9f9aa2cf26b752fec32a4fa949d2f3599ff321b681f7dadd4ef94b92c89280a.json) · PDF 290
+- [4.3.6.6 · Door opening and closing time and door hold open time shall be automatically](../records/95/95f4ee4e464aa1c7c8c5d3b5f5e71d68249ecd314a198b1efd0fa98a227a8ab2.json) · PDF 290
+- [4.3.6.7 · Independent door closing push button shall be provided in the lift car to allow](../records/75/7594cf879aafa5da85c3a26c728473b3ccaea51e523780deabd578b8b0ffd1fb.json) · PDF 291
+- [4.3.6.8 · When there are conditions that particularly affect the safety of passengers, the](../records/48/4881d973f1ab264e51f69362c05c92495b069fb81e1445b36a2c53f89fc76564.json) · PDF 291
+- [4.3.6.9 · Each lift shall have key operated switch to transfer from normal passenger](../records/71/71126330d48baca16f2da98a8cf7a57f7da3c3bccc83cad2e2edcf107a11e785.json) · PDF 291
+- [4.3.6.10 · Provisions shall be made in the control system to take any car out of service](../records/4e/4e8ae8cd088a7c9c1fce003e6670ce27729d66080a145d731a5cfefb116bac85.json) · PDF 291
+- [4.3.6.11 · When required, fire switch shall be provided in the control system as per](../records/4c/4c3e8597993ee2abfc5c14c86a85f42310c8e03d093c8caf35defe6fc007689d.json) · PDF 291
+- [4.4 · Escalators](../records/04/04f6e537452c0ca4bc10e90aebf25ece4dc182e7dad2091c98d2d4f12320aec6.json) · PDF 291
+- [4.4.1 · General](../records/0c/0c7bfda421d3a043c3e82aef4d9d38915097332e26cec863d8c9e8b7b5111a33.json) · PDF 291
+- [4.4.1.1 · Escalators shall be located in the main line of circulation and in such a way th](../records/67/67d9707a74db1e36c19eb4e7c6a32f2c16401d2af38226238571d3dba3959c47.json) · PDF 291
+- [4.4.1.2 · Escalators shall discharge into an open area with no turns or choice of directio](../records/b0/b0015553cb4cf33bcdbb5239903bc4dfc2e258b08089b7a086dc0ce56702f472.json) · PDF 291
+- [4.4.1.3 · If an unloading area is restricted, such restrictions as doors or gates shall be](../records/67/67a9951daed84af494b8d5e9ceb217ae8ca9bebf55ad32067b3ab06cd02c64cc.json) · PDF 291
+- [4.4.1.4 · The escalator shall have provision to run in both upward and downward](../records/d8/d8471db83cd684cf9287ce9e8ff7ba74839f461caddd75f1ad9008183f8e02c7.json) · PDF 291
+- [4.4.1.5 · Minimum head room above the escalator (minimum vertical clearance between](../records/2f/2fd6ef4739bbdb252d7966a1263117fe128a58fe67e65b55d01cf67891fa1d87.json) · PDF 291
+- [4.4.1.6 · Near the place of escalator installation, one lift with wheel chair facility sha](../records/c0/c07f32de26b5f5547e5ed9cddba03409139a9b8580d7d7dd5b96116fdb65e206.json) · PDF 291
+- [4.4.2 · Essential Requirements](../records/ad/ad8c0dac60520f59e50d52731db5621a64c8da10bab3e8616fc0c36474a78df2.json) · PDF 292
+- [4.4.2.1 · Angle of incline of the escalator shall not be more than 30⁰∞ from the](../records/6e/6e25eb82c7244b359861b25e5fcd1aca9eee26b71bf394c2d4268cd0525375c5.json) · PDF 292
+- [4.4.2.2 · The speed of the escalator, measured along the incline shall not be more than](../records/5c/5ca6243ab82e9c3627b9768fe9ab8fc66198e67c7c48b0526f5279543548108a.json) · PDF 292
+- [4.4.2.3 · Balustrades](../records/e9/e92069c4216f7f800705377bd3c0ebcb512488fa89b147bbabc5d28100c3b46d.json) · PDF 292
+- [4.4.2.4 · The clearance on either side of the steps between the steps and the adjacent ski](../records/de/de222437b1c0fb817cd72c13b181f31c3e5d773cc61bd7393a5f35e4f243e5be.json) · PDF 292
+- [4.4.2.5 · Where the intersection of the outside balustrade (deck board) and the ceiling or](../records/16/1634eb9a6f82d4acd0f689f704507539cd079eb958e1aa63be5cb80c2ce80976.json) · PDF 292
+- [4.4.2.6 · Handrails](../records/20/206b65f97985b5729c614be4358cc8d78d9777f678fb342dc4ce3fc1d860f9b4.json) · PDF 293
+- [4.4.2.7 · Step treads](../records/2f/2f7b352139561e790ccd604474963f6687a43ef3013ce8a03b78087fad18ff15.json) · PDF 293
+- [4.4.2.8 · Landings](../records/9a/9ae679d0f8eb448da96bc6b20293794c048950f8d72cb964e49ac128606e09fc.json) · PDF 293
+- [4.4.2.9 · Comb plates](../records/9d/9d67e72f4c099ca61dd9e073fe9c4f707df0d3c275c49715c0bfd5ff46caa729.json) · PDF 293
+- [4.4.2.10 · Trusses](../records/c8/c825aeece929a6f9a91a5296622d256f31c2594f21a7bf4dcd6f9e7e0bcc4b9d.json) · PDF 293
+- [4.4.2.11 · Step wheel tracks](../records/24/24565d39f42f043c25662a87acec2506404be02d2b89a6796a0fec1a97bd8694.json) · PDF 294
+- [4.4.2.12 · Rated load](../records/2f/2f3df00df182cfa000063f481ef1aed2143d2363d63f139542a5a6b5b6733c36.json) · PDF 294
+- [4.4.2.13 · Design factor of safety](../records/7a/7a4857be617b9b282386ef73197f4e3defd740afe12004a53809b960f1b3ebd1.json) · PDF 294
+- [4.4.2.14 · Driving machine, motor and brake](../records/13/13d764a4170c93436d53dc73459ea020a7979bca6fc9fb9bc1c2b43cdeda0f39.json) · PDF 294
+- [4.4.2.15 · Escalator capacity](../records/55/55007f3b7ab0484e62925f9215b3b75d5639ff64a00a6a5fb3dbbffecbccc9ef.json) · PDF 295
+- [4.5 · Moving Walks](../records/b3/b38bc233983520187dbdd38ac6d313b04e45e837c024180d471bf92da30c91a9.json) · PDF 295
+- [4.5.1 · Essential Requirements](../records/e3/e36338092fd6d0ec3ed85bcea9ab3cca6ecbed17413e4184674cc59b64cb54c3.json) · PDF 295
+- [4.5.1.1 · Angle of incline of moving walks shall be no more than 15o. A moving walk](../records/9b/9b506e4a0fc4ed87274588d1488d51e26048119ec6a31106b80940b3b42c640e.json) · PDF 295
+- [4.5.1.2 · The operating speeds of moving walk at different inclinations and different](../records/b0/b0acbbab83b3fb1ef592a92f746a299cffb3142e2cea875e8596320af29634df.json) · PDF 296
+- [4.5.2 · Balustrades](../records/4a/4a87389635a0e24e4e425f7f40d4bcd3e55944065db370d737170845853435c7.json) · PDF 296

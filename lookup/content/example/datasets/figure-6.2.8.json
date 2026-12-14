@@ -1,0 +1,51 @@
+{
+  "label": "Figure 6.2.8",
+  "pdf_page": 107,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/03/p0107.webp",
+  "columns": [
+    "support condition",
+    "rise/span r",
+    "windward quarter",
+    "centre half",
+    "leeward quarter"
+  ],
+  "rows": [
+    [
+      "elevated",
+      "0<r<0.2",
+      -0.9,
+      "−0.7−r",
+      -0.5
+    ],
+    [
+      "elevated",
+      "0.2≤r<0.3",
+      "1.5r−0.3",
+      "−0.7−r",
+      -0.5
+    ],
+    [
+      "elevated",
+      "0.3≤r≤0.6",
+      "2.75r−0.7",
+      "−0.7−r",
+      -0.5
+    ],
+    [
+      "springing from ground",
+      "0<r≤0.6",
+      "1.4r",
+      "−0.7−r",
+      -0.5
+    ]
+  ],
+  "notes": [
+    "For 0.2≤r≤0.3 also evaluate alternate windward quarter coefficient 6r−2.1.",
+    "Wind parallel to the arch axis uses Figure 6.2.6 parallel-to-ridge values.",
+    "For cladding at the roof perimeter use Figure 6.2.11 based on springing-line slope. Over the remaining roof use 0.87 times the table's coefficients."
+  ],
+  "reconciled_grid": "layout/03/p0107-grid-01.json",
+  "grid_review": "Recovered the grouped roof support condition and joined three Cp fields for each row.",
+  "verification": "Matched the four ranges, equations, fixed values and footnotes."
+}

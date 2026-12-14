@@ -1,0 +1,30 @@
+{
+  "label": "Table 6.10.7",
+  "pdf_page": 849,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/17/p0849.webp",
+  "columns": [
+    "thinner part thickness mm",
+    "minimum fillet leg mm"
+  ],
+  "rows": [
+    [
+      "≤6",
+      3
+    ],
+    [
+      "6<t≤13",
+      5
+    ],
+    [
+      "13<t≤19",
+      6
+    ],
+    [
+      ">19",
+      8
+    ]
+  ],
+  "notes": "The table gives leg dimensions and calls for single-pass welds. Check the maximum size in §10.10.2.2.2 separately.",
+  "verification": "Read the four rows and both minimum and maximum size context notes."
+}

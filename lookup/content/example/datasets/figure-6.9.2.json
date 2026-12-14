@@ -1,0 +1,20 @@
+{
+  "label": "Figure 6.9.2",
+  "pdf_page": 698,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/14/p0698.webp",
+  "branches": {
+    "resistance": [
+      "characteristic material strength fk with material factor γm",
+      "resistance R(fd) with member factor γb",
+      "Rd = R(fd)/γb"
+    ],
+    "action": [
+      "characteristic action Fk with action factor γf",
+      "action effect S(Fd) with analysis factor γa",
+      "Sd = γa S(Fd)"
+    ]
+  },
+  "terminal_check": "γi Sd/Rd ≤ 1.0",
+  "verification": "Read each block in both parallel branches and confirmed the common terminal inequality."
+}

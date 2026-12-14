@@ -1,0 +1,1 @@
+- [Ties shall be permitted to cross struts. Struts shall cross or overlap only at n](../../../records/0c/0cca40ed4e354b290b7872ab60c92fa8b80c85ab1c4125a0acb8abd3d427b171.json) · PDF 1221

@@ -1,0 +1,49 @@
+{
+  "label": "Table 6.5.2",
+  "pdf_page": 379,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/08/p0379.webp",
+  "columns": [
+    "exposure",
+    "water-soluble soil sulfate percent by weight",
+    "sulfate in water ppm",
+    "cement designation in table",
+    "maximum water-cement ratio by weight"
+  ],
+  "rows": [
+    [
+      "negligible",
+      "0.00–0.10",
+      "0–150",
+      null,
+      null
+    ],
+    [
+      "moderate",
+      "0.10–0.20",
+      "150–1500",
+      "Other than CEM I and B type",
+      0.5
+    ],
+    [
+      "severe",
+      "0.20–2.00",
+      "1500–10000",
+      "Other than CEM-I and B type",
+      0.45
+    ],
+    [
+      "very severe",
+      ">2.00",
+      ">10000",
+      "Other than CEM-I and B type",
+      0.45
+    ]
+  ],
+  "notes": [
+    "Moderate carries the sea-water footnote. The cement-type note references BDS EN 197-1:2003, ASTM C150 and ASTM C595.",
+    "The table mentions pozzolan used with Type V cement where testing or service record demonstrates improved sulphate resistance. Read §5.5.2 for the material and admixture provisions.",
+    "Printed bands touch. Cement wording is retained as printed and requires applicability review."
+  ],
+  "verification": "Read both concentration columns, four rows, cement wording, ratios, dashes and notes on the rendered page."
+}

@@ -1,0 +1,223 @@
+{
+  "bbox": [
+    454.32589,
+    344.3816,
+    486.07841,
+    354.3416
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 17,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.12.3:at:pdf-1083-line-0017",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.12.3",
+  "official_reference_id": "bnbc:2020:p06:equation:6.12.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 1083,
+  "raw_line_sha256": "2387002413f116874f067948ab4864c1b221fc2689a81bc9c87e4a35f3f4134c",
+  "raw_page": "raw/part-06/page-1083.json",
+  "raw_page_sha256": "41cf7ca831699660a78be02263a0d0feab94572029abb67d47673b3919e11c15",
+  "raw_text": "(6.12.3)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        250.29308,
+        201.41648,
+        260.6216
+      ],
+      "line": 13,
+      "text": "12.4.2.2 Tension"
+    },
+    {
+      "bbox": [
+        126.0009,
+        273.5816,
+        486.10082,
+        283.5416
+      ],
+      "line": 14,
+      "text": "The nominal resistance of cracked ferrocement elements subject to pure tensile loading"
+    },
+    {
+      "bbox": [
+        126.0009,
+        290.6216,
+        486.0173,
+        300.5816
+      ],
+      "line": 15,
+      "text": "shall be approximated by the load carrying capacity of the mesh reinforcement alone in the"
+    },
+    {
+      "bbox": [
+        126.0009,
+        307.5416,
+        313.11829,
+        317.5016
+      ],
+      "line": 16,
+      "text": "direction of loading by the following equation:"
+    },
+    {
+      "bbox": [
+        454.32589,
+        344.3816,
+        486.07841,
+        354.3416
+      ],
+      "line": 17,
+      "text": "(6.12.3)"
+    },
+    {
+      "bbox": [
+        204.83982,
+        357.98708,
+        243.33602,
+        368.54708
+      ],
+      "line": 18,
+      "text": "(cid:31) =(cid:21)(cid:23)%'"
+    },
+    {
+      "bbox": [
+        125.99723,
+        381.1016,
+        155.1233,
+        391.0616
+      ],
+      "line": 19,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        176.7595,
+        396.4616,
+        401.9793,
+        406.4216
+      ],
+      "line": 20,
+      "text": "= nominal tensile load resistance in direction considered"
+    },
+    {
+      "bbox": [
+        168.83967,
+        410.58308,
+        463.17439,
+        421.6616
+      ],
+      "line": 21,
+      "text": "(cid:31) = effective cross-sectional area of reinforcement in direction considered"
+    },
+    {
+      "bbox": [
+        161.99969,
+        425.30708,
+        324.46338,
+        437.1416
+      ],
+      "line": 22,
+      "text": "(cid:21)(cid:23) = yield stress of mesh reinforcement."
+    },
+    {
+      "bbox": [
+        161.99969,
+        440.78708,
+        170.496,
+        451.34708
+      ],
+      "line": 23,
+      "text": "%'"
+    },
+    {
+      "bbox": [
+        125.99823,
+        455.3815,
+        236.3353,
+        465.3416
+      ],
+      "line": 24,
+      "text": "The value of is given by"
+    },
+    {
+      "bbox": [
+        179.03982,
+        468.98698,
+        189.41212,
+        479.54698
+      ],
+      "line": 25,
+      "text": "(cid:21)(cid:23)"
+    },
+    {
+      "bbox": [
+        454.32479,
+        480.1015,
+        486.07739,
+        490.0615
+      ],
+      "line": 26,
+      "text": "(6.12.4)"
+    },
+    {
+      "bbox": [
+        230.03874,
+        487.86298,
+        235.74324,
+        495.42298
+      ],
+      "line": 27,
+      "text": "(cid:25)"
+    },
+    {
+      "bbox": [
+        197.99973,
+        493.34698,
+        257.40814,
+        504.26698
+      ],
+      "line": 28,
+      "text": "(cid:21)(cid:23) =∑(cid:24)(cid:26)(cid:27)(cid:21)(cid:23)(cid:24)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p1083-l0017-fc605daea164.png",
+    "pdf_page": 1083,
+    "pixel_bbox": [
+      367,
+      961,
+      1506,
+      1112
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "9592a41a4f4bfb48aa321b0db2aac32f830b8fab56e7d0c1efafd9eea3d4236a",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    320.3816,
+    501.84,
+    370.3416
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:12:clause:12.4.2.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,1428 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3209\nWhere,\nA = area of base of structure h = height of shear wall “i”\nB i\nA = web area of shear wall “i” x = number of shear walls in the building\ni\neffective in resisting lateral forces in the\nD = length of shear wall “i”\ni\ndirection under consideration.\nTable 6.2.20: Values for Coefficients to Estimate Approximate Period\nStructure type Ct m\nConcrete moment-resisting frames 0.0466 0.9 Note: Consider moment\nresisting frames as frames\nwhich resist 100% of\nSteel moment-resisting frames 0.0724 0.8\nseismic force and are not\nenclosed or adjoined by\nEccentrically braced steel frame 0.0731 0.75\ncomponents that are more\nrigid and will prevent the\nAll other structural systems 0.0488 0.75\nframes from deflecting\nunder seismic forces.\n2.5.7.3 Seismic weight\nSeismic weight, W, is the total dead load of a building or a structure,\nincluding partition walls, and applicable portions of other imposed loads listed\nbelow:\n2\n(a) For live load up to and including 3 kN/m , a minimum of 25 percent\nof the live load shall be applicable.\n2\n(b) For live load above 3 kN/m , a minimum of 50 percent of the live load\nshall be applicable.\n(c) Total weight (100 percent) of permanent heavy equipment or\nretained liquid or any imposed load sustained in nature shall be\nincluded.\nWhere the probable imposed loads (mass) at the time of earthquake are more\ncorrectly assessed, the designer may go for higher percentage of live load.\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.93473,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.93473,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213209"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3209"
+    },
+    {
+      "bbox": [
+        143.99964,
+        113.20032,
+        176.27648,
+        123.76032
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99964,
+            113.20032,
+            176.27648,
+            123.76032
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        130.1999,
+        124.9104,
+        392.38098,
+        135.4704
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            130.1999,
+            124.9104,
+            136.63981,
+            135.4704
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "A"
+        },
+        {
+          "bbox": [
+            143.5196,
+            124.94258,
+            253.06906,
+            135.46158
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "=areaofbaseofstructure"
+        },
+        {
+          "bbox": [
+            276.00036,
+            124.9104,
+            281.27032,
+            135.4704
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            285.83563,
+            124.94258,
+            392.38098,
+            135.46158
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "=heightofshearwall“i”"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 43,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "A = area of base of structure h = height of shear wall “i”"
+    },
+    {
+      "bbox": [
+        136.67957,
+        128.738,
+        283.1968,
+        135.645
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            136.67957,
+            128.738,
+            283.1968,
+            135.645
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907,
+          "text": "Bi"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "B i"
+    },
+    {
+      "bbox": [
+        131.39962,
+        144.8304,
+        480.577,
+        155.3904
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.39962,
+            144.8304,
+            137.83952,
+            155.3904
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "A"
+        },
+        {
+          "bbox": [
+            141.5992,
+            144.86258,
+            259.30465,
+            155.38158
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "=webareaofshearwall“i”"
+        },
+        {
+          "bbox": [
+            275.99537,
+            144.8304,
+            280.6751,
+            155.3904
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "x"
+        },
+        {
+          "bbox": [
+            287.27988,
+            144.86258,
+            480.577,
+            155.38158
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "=numberofshearwallsinthebuilding"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 54,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "A = web area of shear wall “i” x = number of shear walls in the building"
+    },
+    {
+      "bbox": [
+        137.87929,
+        148.658,
+        139.79578,
+        155.565
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            137.87929,
+            148.658,
+            139.79578,
+            155.565
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907,
+          "text": "i"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "i"
+    },
+    {
+      "bbox": [
+        293.40023,
+        158.90258,
+        480.58993,
+        169.42188
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            293.40023,
+            158.90258,
+            480.58993,
+            169.42188
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "effectiveinresistinglateralforcesinthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "effective in resisting lateral forces in the"
+    },
+    {
+      "bbox": [
+        131.39962,
+        164.8704,
+        249.22151,
+        175.4304
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.39962,
+            164.8704,
+            139.00945,
+            175.4304
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "D"
+        },
+        {
+          "bbox": [
+            142.68015,
+            164.90258,
+            249.22151,
+            175.42158
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "=lengthofshearwall“i”"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 21,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "D = length of shear wall “i”"
+    },
+    {
+      "bbox": [
+        139.08,
+        168.698,
+        140.9965,
+        175.605
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            139.08,
+            168.698,
+            140.9965,
+            175.605
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907,
+          "text": "i"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "i"
+    },
+    {
+      "bbox": [
+        293.40025,
+        172.94288,
+        419.14883,
+        183.46188
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            293.40025,
+            172.94288,
+            419.14883,
+            183.46188
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "directionunderconsideration."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "direction under consideration."
+    },
+    {
+      "bbox": [
+        126.11969,
+        218.93732,
+        412.69546,
+        228.89742
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.11969,
+            218.93732,
+            412.69546,
+            228.89742
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "Table6.2.20:ValuesforCoefficientstoEstimateApproximatePeriod"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "Table 6.2.20: Values for Coefficients to Estimate Approximate Period"
+    },
+    {
+      "bbox": [
+        133.9199,
+        241.78676,
+        342.44641,
+        253.25732
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            133.9199,
+            243.29732,
+            194.33263,
+            253.25732
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "Structuretype"
+        },
+        {
+          "bbox": [
+            299.81627,
+            243.29727,
+            308.81229,
+            253.25719
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.95991,
+          "text": "C"
+        },
+        {
+          "bbox": [
+            307.20222,
+            241.78676,
+            311.60033,
+            248.26676
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.48,
+          "text": "t"
+        },
+        {
+          "bbox": [
+            330.77627,
+            243.29727,
+            342.44641,
+            253.25719
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.95991,
+          "text": "m"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.95991
+        },
+        {
+          "characters": 13,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "Structure type Ct m"
+    },
+    {
+      "bbox": [
+        133.7999,
+        264.65732,
+        481.19747,
+        274.61732
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            133.7999,
+            264.65732,
+            481.19747,
+            274.61732
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "Concretemoment-resistingframes0.04660.9Note:Considermoment"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "Concrete moment-resisting frames 0.0466 0.9 Note: Consider moment"
+    },
+    {
+      "bbox": [
+        357.5999,
+        279.65732,
+        481.16143,
+        289.61732
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            357.5999,
+            279.65732,
+            481.16143,
+            289.61732
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "resistingframesasframes"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "resisting frames as frames"
+    },
+    {
+      "bbox": [
+        357.5999,
+        294.65732,
+        481.22229,
+        304.61732
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            357.5999,
+            294.65732,
+            481.22229,
+            304.61732
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "whichresist100%of"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 17,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "which resist 100% of"
+    },
+    {
+      "bbox": [
+        133.7999,
+        297.77732,
+        346.54531,
+        307.73732
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            133.7999,
+            297.77732,
+            346.54531,
+            307.73732
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "Steelmoment-resistingframes0.07240.8"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "Steel moment-resisting frames 0.0724 0.8"
+    },
+    {
+      "bbox": [
+        357.5999,
+        309.65732,
+        481.20764,
+        319.61732
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            357.5999,
+            309.65732,
+            481.20764,
+            319.61732
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "seismicforceandarenot"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "seismic force and are not"
+    },
+    {
+      "bbox": [
+        357.5999,
+        324.65732,
+        481.17412,
+        334.61732
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            357.5999,
+            324.65732,
+            481.17412,
+            334.61732
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "enclosedoradjoinedby"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "enclosed or adjoined by"
+    },
+    {
+      "bbox": [
+        133.7999,
+        330.77732,
+        349.30544,
+        340.73732
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            133.7999,
+            330.77732,
+            349.30544,
+            340.73732
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "Eccentricallybracedsteelframe0.07310.75"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 39,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "Eccentrically braced steel frame 0.0731 0.75"
+    },
+    {
+      "bbox": [
+        357.5999,
+        339.65732,
+        481.13013,
+        349.61732
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            357.5999,
+            339.65732,
+            481.13013,
+            349.61732
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "componentsthataremore"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "components that are more"
+    },
+    {
+      "bbox": [
+        357.5999,
+        354.65732,
+        481.145,
+        364.61732
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            357.5999,
+            354.65732,
+            481.145,
+            364.61732
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "rigidandwillpreventthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "rigid and will prevent the"
+    },
+    {
+      "bbox": [
+        133.7999,
+        363.29732,
+        349.30544,
+        373.25732
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            133.7999,
+            363.29732,
+            349.30544,
+            373.25732
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "Allotherstructuralsystems0.04880.75"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 35,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "All other structural systems 0.0488 0.75"
+    },
+    {
+      "bbox": [
+        357.5999,
+        369.65732,
+        481.19263,
+        379.61732
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            357.5999,
+            369.65732,
+            481.19263,
+            379.61732
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "framesfromdeflecting"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "frames from deflecting"
+    },
+    {
+      "bbox": [
+        357.5999,
+        384.65732,
+        447.48305,
+        394.61732
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            357.5999,
+            384.65732,
+            447.48305,
+            394.61732
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "underseismicforces."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 19,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "under seismic forces."
+    },
+    {
+      "bbox": [
+        125.9999,
+        425.20042,
+        229.16347,
+        435.76042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            425.20042,
+            229.16347,
+            435.76042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.5.7.3Seismicweight"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "2.5.7.3 Seismic weight"
+    },
+    {
+      "bbox": [
+        128.27765,
+        445.60038,
+        486.12369,
+        456.16042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            128.27765,
+            445.60042,
+            201.95686,
+            456.16042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Seismicweight,"
+        },
+        {
+          "bbox": [
+            202.77436,
+            445.60038,
+            216.08559,
+            456.16031
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993,
+          "text": "W"
+        },
+        {
+          "bbox": [
+            218.1599,
+            445.60042,
+            486.12369,
+            456.16042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ",isthetotaldeadloadofabuildingorastructure,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 57,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "Seismic weight, W, is the total dead load of a building or a structure,"
+    },
+    {
+      "bbox": [
+        125.99834,
+        460.60042,
+        486.09779,
+        471.16042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99834,
+            460.60042,
+            486.09779,
+            471.16042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "includingpartitionwalls,andapplicableportionsofotherimposedloadslisted"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "including partition walls, and applicable portions of other imposed loads listed"
+    },
+    {
+      "bbox": [
+        125.99834,
+        475.60042,
+        156.379,
+        486.16042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99834,
+            475.60042,
+            156.379,
+            486.16042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "below:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "below:"
+    },
+    {
+      "bbox": [
+        361.19961,
+        495.02122,
+        365.04812,
+        501.98122
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            361.19961,
+            495.02122,
+            365.04812,
+            501.98122
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        149.99865,
+        499.60042,
+        486.08389,
+        510.16042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.99865,
+            499.60042,
+            486.08389,
+            510.16042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(a)Forliveloaduptoandincluding3kN/m,aminimumof25percent"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 55,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "(a) For live load up to and including 3 kN/m , a minimum of 25 percent"
+    },
+    {
+      "bbox": [
+        173.99797,
+        514.60042,
+        327.00055,
+        525.16042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99797,
+            514.60042,
+            327.00055,
+            525.16042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "oftheliveloadshallbeapplicable."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "of the live load shall be applicable."
+    },
+    {
+      "bbox": [
+        296.16002,
+        534.02122,
+        300.00853,
+        540.98122
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            296.16002,
+            534.02122,
+            300.00853,
+            540.98122
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        149.99826,
+        538.60042,
+        486.08853,
+        549.16042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.99826,
+            538.60042,
+            486.08853,
+            549.16042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(b)Forliveloadabove3kN/m,aminimumof50percentoftheliveload"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "(b) For live load above 3 kN/m , a minimum of 50 percent of the live load"
+    },
+    {
+      "bbox": [
+        173.99857,
+        553.60042,
+        258.96037,
+        564.16042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99857,
+            553.60042,
+            258.96037,
+            564.16042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "shallbeapplicable."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "shall be applicable."
+    },
+    {
+      "bbox": [
+        149.99845,
+        577.60042,
+        486.16704,
+        588.16042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.99845,
+            577.60042,
+            486.16704,
+            588.16042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(c)Totalweight(100percent)ofpermanentheavyequipmentor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "(c) Total weight (100 percent) of permanent heavy equipment or"
+    },
+    {
+      "bbox": [
+        173.99876,
+        592.60042,
+        486.11095,
+        603.16042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99876,
+            592.60042,
+            486.11095,
+            603.16042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "retainedliquidoranyimposedloadsustainedinnatureshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 54,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "retained liquid or any imposed load sustained in nature shall be"
+    },
+    {
+      "bbox": [
+        173.99876,
+        607.60042,
+        215.16097,
+        618.16042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99876,
+            607.60042,
+            215.16097,
+            618.16042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "included."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "included."
+    },
+    {
+      "bbox": [
+        125.99813,
+        631.60042,
+        486.10804,
+        642.16042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99813,
+            631.60042,
+            486.10804,
+            642.16042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Wheretheprobableimposedloads(mass)atthetimeofearthquakearemore"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "Where the probable imposed loads (mass) at the time of earthquake are more"
+    },
+    {
+      "bbox": [
+        125.99813,
+        646.60042,
+        455.16514,
+        657.16042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99813,
+            646.60042,
+            455.16514,
+            657.16042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "correctlyassessed,thedesignermaygoforhigherpercentageofliveload."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "correctly assessed, the designer may go for higher percentage of live load."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 40,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 161,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3209       Where, AB = area of base of structure Ai = web area of shear wall “i”  Di = length of shear wall “i”  hi = height of shear wall “i” x = number of shear walls in the building effective in resisting lateral forces in the direction under consideration. Table 6.2.20: Values for Coefficients to Estimate Approximate Period Structure type Ct m  Concrete moment-resisting frames 0.0466 0.9 Note: Consider moment resisting frames as frames which resist 100% of seismic force and are not enclosed or adjoined by components that are more rigid and will prevent the frames from deflecting under seismic forces. Steel moment-resisting frames 0.0724 0.8 Eccentrically braced steel frame 0.0731 0.75 All other structural systems 0.0488 0.75 2.5.7.3 Seismic weight  Seismic weight, W, is the total dead load of a building or a structure,  including partition walls, and applicable portions of other imposed loads listed below: (a) For live load up to and including 3 kN/m2, a minimum of 25 percent of the live load shall be applicable. (b) For live load above 3 kN/m2, a minimum of 50 percent of the live load shall be applicable. (c) Total weight (100 percent) of permanent heavy equipment or retained liquid or any imposed load sustained in nature shall be included. Where the probable imposed loads (mass) at the time of earthquake are more correctly assessed, the designer may go for higher percentage of live load. BNBC 2020Part VIChapter 2",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3209\nWhere,\nA = area of base of structure h = height of shear wall “i”\nB i\nA = web area of shear wall “i” x = number of shear walls in the building\ni\neffective in resisting lateral forces in the\nD = length of shear wall “i”\ni\ndirection under consideration.\nTable 6.2.20: Values for Coefficients to Estimate Approximate Period\nStructure type Ct m\nConcrete moment-resisting frames 0.0466 0.9 Note: Consider moment\nresisting frames as frames\nwhich resist 100% of\nSteel moment-resisting frames 0.0724 0.8\nseismic force and are not\nenclosed or adjoined by\nEccentrically braced steel frame 0.0731 0.75\ncomponents that are more\nrigid and will prevent the\nAll other structural systems 0.0488 0.75\nframes from deflecting\nunder seismic forces.\n2.5.7.3 Seismic weight\nSeismic weight, W, is the total dead load of a building or a structure,\nincluding partition walls, and applicable portions of other imposed loads listed\nbelow:\n2\n(a) For live load up to and including 3 kN/m , a minimum of 25 percent\nof the live load shall be applicable.\n2\n(b) For live load above 3 kN/m , a minimum of 50 percent of the live load\nshall be applicable.\n(c) Total weight (100 percent) of permanent heavy equipment or\nretained liquid or any imposed load sustained in nature shall be\nincluded.\nWhere the probable imposed loads (mass) at the time of earthquake are more\ncorrectly assessed, the designer may go for higher percentage of live load.\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

@@ -1,0 +1,38 @@
+{
+  "label": "Table 6.3.4",
+  "pdf_page": 246,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/05/p0246.webp",
+  "columns": [
+    "pinhole test observation",
+    "type",
+    "class"
+  ],
+  "rows": [
+    [
+      "rapid failure under 50 mm head",
+      "dispersive",
+      [
+        "D1",
+        "D2"
+      ]
+    ],
+    [
+      "slow erosion under 50 or 180 mm head",
+      "intermediate",
+      [
+        "ND4",
+        "ND3"
+      ]
+    ],
+    [
+      "no colloidal erosion under 380 or 1020 mm head",
+      "non-dispersive",
+      [
+        "ND2",
+        "ND1"
+      ]
+    ]
+  ],
+  "verification": "Read each of the five head options and six soil labels from the printed table."
+}

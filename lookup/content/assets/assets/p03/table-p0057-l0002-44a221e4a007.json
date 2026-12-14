@@ -1,0 +1,325 @@
+{
+  "bbox": [
+    125.9999,
+    97.7814,
+    485.92467,
+    107.7414
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "grid_alternatives_unreviewed",
+  "grid_alternatives": [
+    {
+      "bbox": [
+        125.04,
+        128.8,
+        486.44,
+        580.56
+      ],
+      "cell_bboxes": [
+        [
+          [
+            125.03999999999999,
+            128.80000000000004,
+            486.44,
+            572.64
+          ]
+        ],
+        [
+          [
+            125.03999999999999,
+            572.64,
+            486.44,
+            580.56
+          ]
+        ]
+      ],
+      "method": "pdfplumber_line_grid",
+      "numeric_use": "prohibited",
+      "review_status": "unreviewed",
+      "rows": [
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ]
+    }
+  ],
+  "headers": null,
+  "identity_reconciliation": {
+    "case_id": "A11-01",
+    "classification": "caption_candidate",
+    "kind": "table",
+    "occurrence_id": "bnbc:2020:p03:table:3.2.1:at:pdf-0057-line-0002-char-0000",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Caption/formula is a source definition or explicitly repeated source expression.",
+    "review_scope": "source identity/layout only; all values/conditions unreviewed"
+  },
+  "kind": "table",
+  "line": 2,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:table:3.2.1:at:pdf-0057-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.2.1",
+  "official_reference_id": "bnbc:2020:p03:table:3.2.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 57,
+  "raw_line_sha256": "aca15c1595d715f762ee0739ad679eb2ccb14bc35fe6d188f63be3f53de30a33",
+  "raw_page": "raw/part-03/page-0057.json",
+  "raw_page_sha256": "d07c100dd6122a422b444a9454a7a8f035b0c17bed71eb16e0e7e8796957e3af",
+  "raw_text": "Table 3.2.1: Fire Resistance Rating Requirements for Barrier Walls and",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/table-p0057-l0002-44a221e4a007.png",
+    "pdf_page": 57,
+    "pixel_bbox": [
+      361,
+      239,
+      1506,
+      1752
+    ],
+    "pixels": [
+      1145,
+      1513
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "5593d35f1bf21d5b9712dd12e328eeacf39cdd10d541fd43ad826fbdbe7d950d",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    120.4,
+    79.7814,
+    501.84,
+    583.8939
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:chapter:2:clause:2.3.3"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        214.6751,
+        79.7814,
+        249.67517,
+        83.8923
+      ],
+      "text": "evsjv‡`k"
+    },
+    {
+      "bbox": [
+        252.96102,
+        79.7814,
+        281.41336,
+        83.8923
+      ],
+      "text": "†M‡RU,"
+    },
+    {
+      "bbox": [
+        284.64322,
+        79.7814,
+        319.6894,
+        83.8923
+      ],
+      "text": "AwZwi³,"
+    },
+    {
+      "bbox": [
+        323.04502,
+        79.7814,
+        355.57699,
+        83.8923
+      ],
+      "text": "†deªæqvwi"
+    },
+    {
+      "bbox": [
+        358.80065,
+        79.7814,
+        372.12519,
+        83.8923
+      ],
+      "text": "11,"
+    },
+    {
+      "bbox": [
+        375.36522,
+        79.7814,
+        397.25666,
+        83.8923
+      ],
+      "text": "2021"
+    },
+    {
+      "bbox": [
+        461.77871,
+        79.7814,
+        485.89749,
+        83.8923
+      ],
+      "text": "2673"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.7814,
+        150.33777,
+        107.7414
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.88413,
+        97.7814,
+        176.35503,
+        107.7414
+      ],
+      "text": "3.2.1:"
+    },
+    {
+      "bbox": [
+        186.00506,
+        97.7814,
+        203.74272,
+        107.7414
+      ],
+      "text": "Fire"
+    },
+    {
+      "bbox": [
+        212.76924,
+        97.7814,
+        257.62769,
+        107.7414
+      ],
+      "text": "Resistance"
+    },
+    {
+      "bbox": [
+        266.65421,
+        97.7814,
+        295.50901,
+        107.7414
+      ],
+      "text": "Rating"
+    },
+    {
+      "bbox": [
+        304.57884,
+        97.7814,
+        364.49104,
+        107.7414
+      ],
+      "text": "Requirements"
+    },
+    {
+      "bbox": [
+        373.46425,
+        97.7814,
+        386.27788,
+        107.7414
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        395.30439,
+        97.7814,
+        427.44258,
+        107.7414
+      ],
+      "text": "Barrier"
+    },
+    {
+      "bbox": [
+        436.4691,
+        97.7814,
+        460.86426,
+        107.7414
+      ],
+      "text": "Walls"
+    },
+    {
+      "bbox": [
+        469.83717,
+        97.7814,
+        485.92467,
+        107.7414
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        186.00068,
+        109.7814,
+        242.59195,
+        119.7414
+      ],
+      "text": "Floor/Ceiling"
+    },
+    {
+      "bbox": [
+        245.18192,
+        109.7817,
+        292.37719,
+        119.7417
+      ],
+      "text": "Assemblies"
+    },
+    {
+      "bbox": [
+        294.87034,
+        109.7817,
+        330.03834,
+        119.7417
+      ],
+      "text": "between"
+    },
+    {
+      "bbox": [
+        332.55136,
+        109.7817,
+        375.87966,
+        119.7417
+      ],
+      "text": "Separated"
+    },
+    {
+      "bbox": [
+        378.39258,
+        109.7817,
+        432.18464,
+        119.7417
+      ],
+      "text": "Occupancies"
+    },
+    {
+      "bbox": [
+        434.67769,
+        109.7817,
+        465.70878,
+        119.7417
+      ],
+      "text": "(hours)"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

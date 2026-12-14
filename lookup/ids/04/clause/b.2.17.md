@@ -1,0 +1,1 @@
+- [When vents and automatic sprinklers where installed together, sprinkler shall go](../../../records/62/62305254c9f93daf1e8c2fe9faf1b971a698e58782b15fed28961803e9fc5ca5.json) · PDF 96

@@ -1,0 +1,62 @@
+{
+  "label": "Table 6.2.10",
+  "pdf_page": 135,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/03/p0135.webp",
+  "columns": [
+    "Exposure",
+    "alpha",
+    "zg (m)",
+    "a hat",
+    "b hat",
+    "alpha bar",
+    "b bar",
+    "c",
+    "l (m)",
+    "epsilon bar",
+    "zmin (m)"
+  ],
+  "rows": [
+    [
+      "A",
+      "7.0",
+      "365.76",
+      "1/7",
+      "0.84",
+      "1/4.0",
+      "0.45",
+      "0.30",
+      "97.54",
+      "1/3.0",
+      "9.14"
+    ],
+    [
+      "B",
+      "9.5",
+      "274.32",
+      "1/9.5",
+      "1.00",
+      "1/6.5",
+      "0.65",
+      "0.20",
+      "152.4",
+      "1/5.0",
+      "4.57"
+    ],
+    [
+      "C",
+      "11.5",
+      "213.36",
+      "1/11.5",
+      "1.07",
+      "1/9.0",
+      "0.80",
+      "0.15",
+      "198.12",
+      "1/8.0",
+      "2.13"
+    ]
+  ],
+  "note": "Equivalent height is the greater of 0.6h and zmin. For h ≤ zmin take equivalent height as zmin.",
+  "verification": "Matched three visible rows to the PDF text. Read the diacritics, units, fractions and minimum-height note from the image."
+}

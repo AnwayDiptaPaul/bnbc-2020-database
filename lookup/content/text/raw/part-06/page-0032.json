@@ -1,0 +1,1726 @@
+{
+  "clean_text": "3080 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n1.5.4.8 Height limits\nHeight limitations for different structural systems are given in Table 6.2.19 of Sec\n2.5.3.4 Chapter 2 Part 6 of this Code as a function of seismic design category.\n1.5.4.9 Non-building structures\nSeismic lateral force on non-building structures shall be determined in accordance\nwith the provisions of ASCE 7: Minimum Design Loads for Buildings and other\nStructures. However, provisions of ASCE 7 may be simplified, consistent with the\nprovisions of Sec 2.5 Part 6 of this Code. Other design requirements shall be those\nprovided in this Chapter.\n1.5.5 Overturning Requirements\nEvery structure shall be designed to resist the overturning effects caused by wind or\nearthquake forces specified in Sections 2.4 and 2.5 respectively as well other lateral\nforces like earth pressure, tidal surge etc. The overturning moment M at any storey\nx\nlevel-x of a building shall be determined as:\n(cid:20) =∑(cid:13) (cid:5)3ℎ (cid:10)ℎ 4 (6.1.1)\n(cid:2) (cid:6)5- (cid:6) (cid:6) (cid:2)\nWhere,\nℎ ,ℎ ,ℎ = Height in metres at level- (cid:11), -x or -n respectively.\n(cid:6) (cid:2) (cid:13)\n(cid:5) = Lateral force applied at level- (cid:11), (cid:11) =1 to (cid:15).\n(cid:6)\nAt any level, the increment of overturning moment shall be distributed to the various\nresisting elements in the same manner as the distribution of horizontal shear\nprescribed in Sec 2.5.7.5. Overturning effects on every element shall be carried down\nto the foundation level.\n1.5.6 Drift and Building Separation\n1.5.6.1 Storey drift limitation\nStorey drift is the horizontal displacement of one level of a building or structure\nrelative to the level above or below due to the design gravity (dead and live loads) or\nlateral forces (e.g. wind and earthquake loads). Calculated storey drift shall include\nboth translational and torsional deflections and conform to the following\nrequirements:\n(a) Storey drift, ∆, for loads other than earthquake loads, shall be limited as\nfollows:\n∆ ≤0.005ℎ for (cid:22) <0.7 second\n∆ ≤0.004ℎ for (cid:22) ≥0.7 second\n∆ ≤0.0025ℎ for unreinforced masonry structures.\nBNBC 2020 Part VI Chapter 1",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25665,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25665,
+            83.8923
+          ],
+          "font": "GSZGCZ+SutonnyMJ",
+          "size": 12.0,
+          "text": "3080evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "GSZGCZ+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "3080 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        95.97534,
+        216.97728,
+        108.7107
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            95.97534,
+            155.34388,
+            106.53534
+          ],
+          "font": "XZVINU+Calibri",
+          "size": 10.56,
+          "text": "1.5.4.8"
+        },
+        {
+          "bbox": [
+            162.00037,
+            98.1507,
+            216.97728,
+            108.7107
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "Heightlimits"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 12,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        },
+        {
+          "characters": 7,
+          "font": "XZVINU+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "1.5.4.8 Height limits"
+    },
+    {
+      "bbox": [
+        125.9999,
+        117.1107,
+        486.11709,
+        127.6707
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            117.1107,
+            486.11709,
+            127.6707
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "HeightlimitationsfordifferentstructuralsystemsaregiveninTable6.2.19ofSec"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Height limitations for different structural systems are given in Table 6.2.19 of Sec"
+    },
+    {
+      "bbox": [
+        125.9999,
+        130.1907,
+        453.05016,
+        140.7507
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            130.1907,
+            453.05016,
+            140.7507
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "2.5.3.4Chapter2Part6ofthisCodeasafunctionofseismicdesigncategory."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "2.5.3.4 Chapter 2 Part 6 of this Code as a function of seismic design category."
+    },
+    {
+      "bbox": [
+        125.9999,
+        146.97534,
+        262.09403,
+        159.7107
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            146.97534,
+            155.34388,
+            157.53534
+          ],
+          "font": "XZVINU+Calibri",
+          "size": 10.56,
+          "text": "1.5.4.9"
+        },
+        {
+          "bbox": [
+            161.99538,
+            149.1507,
+            262.09403,
+            159.7107
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "Non-buildingstructures"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        },
+        {
+          "characters": 7,
+          "font": "XZVINU+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "1.5.4.9 Non-building structures"
+    },
+    {
+      "bbox": [
+        125.9999,
+        168.1106,
+        486.00016,
+        178.6706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            168.1106,
+            486.00016,
+            178.6706
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "Seismiclateralforceonnon-buildingstructuresshallbedeterminedinaccordance"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "Seismic lateral force on non-building structures shall be determined in accordance"
+    },
+    {
+      "bbox": [
+        125.9999,
+        181.1906,
+        486.15249,
+        191.7506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            181.1906,
+            486.15249,
+            191.7506
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "withtheprovisionsofASCE7:MinimumDesignLoadsforBuildingsandother"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "with the provisions of ASCE 7: Minimum Design Loads for Buildings and other"
+    },
+    {
+      "bbox": [
+        125.9999,
+        194.1506,
+        485.98696,
+        204.7106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            194.1506,
+            485.98696,
+            204.7106
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "Structures.However,provisionsofASCE7maybesimplified,consistentwiththe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Structures. However, provisions of ASCE 7 may be simplified, consistent with the"
+    },
+    {
+      "bbox": [
+        125.9949,
+        207.1106,
+        485.99098,
+        217.6706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9949,
+            207.1106,
+            485.99098,
+            217.6706
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "provisionsofSec2.5Part6ofthisCode.Otherdesignrequirementsshallbethose"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "provisions of Sec 2.5 Part 6 of this Code. Other design requirements shall be those"
+    },
+    {
+      "bbox": [
+        125.9949,
+        220.1906,
+        230.50506,
+        230.7506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9949,
+            220.1906,
+            230.50506,
+            230.7506
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "providedinthisChapter."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "provided in this Chapter."
+    },
+    {
+      "bbox": [
+        125.99989,
+        239.1506,
+        284.29431,
+        249.7106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99989,
+            239.1506,
+            284.29431,
+            249.7106
+          ],
+          "font": "OXWFEL+TimesNewRoman,Bold",
+          "size": 10.56,
+          "text": "1.5.5OverturningRequirements"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "OXWFEL+TimesNewRoman,Bold",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "1.5.5 Overturning Requirements"
+    },
+    {
+      "bbox": [
+        125.99989,
+        258.1106,
+        485.91087,
+        268.6706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99989,
+            258.1106,
+            485.91087,
+            268.6706
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "Everystructureshallbedesignedtoresisttheoverturningeffectscausedbywindor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "Every structure shall be designed to resist the overturning effects caused by wind or"
+    },
+    {
+      "bbox": [
+        125.99989,
+        271.1906,
+        486.03978,
+        281.7506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99989,
+            271.1906,
+            486.03978,
+            281.7506
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "earthquakeforcesspecifiedinSections2.4and2.5respectivelyaswellotherlateral"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "earthquake forces specified in Sections 2.4 and 2.5 respectively as well other lateral"
+    },
+    {
+      "bbox": [
+        125.99989,
+        284.1506,
+        485.99011,
+        294.7106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99989,
+            284.1506,
+            412.12177,
+            294.7106
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "forceslikeearthpressure,tidalsurgeetc.Theoverturningmoment"
+        },
+        {
+          "bbox": [
+            415.4419,
+            284.1506,
+            424.22167,
+            294.7106
+          ],
+          "font": "RXJLDB+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "M"
+        },
+        {
+          "bbox": [
+            430.6803,
+            284.1506,
+            485.99011,
+            294.7106
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "atanystorey"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "RXJLDB+TimesNewRoman,Italic",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "forces like earth pressure, tidal surge etc. The overturning moment M at any storey"
+    },
+    {
+      "bbox": [
+        424.20023,
+        287.9366,
+        427.2846,
+        294.8966
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            424.20023,
+            287.9366,
+            427.2846,
+            294.8966
+          ],
+          "font": "RXJLDB+TimesNewRoman,Italic",
+          "size": 6.96,
+          "text": "x"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "RXJLDB+TimesNewRoman,Italic",
+          "size": 6.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "x"
+    },
+    {
+      "bbox": [
+        125.99789,
+        297.1106,
+        309.98196,
+        307.6706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99789,
+            297.1106,
+            149.90739,
+            307.6706
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "level-"
+        },
+        {
+          "bbox": [
+            149.75766,
+            297.1106,
+            154.4374,
+            307.6706
+          ],
+          "font": "RXJLDB+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "x"
+        },
+        {
+          "bbox": [
+            157.07238,
+            297.1106,
+            309.98196,
+            307.6706
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "ofabuildingshallbedeterminedas:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 37,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "RXJLDB+TimesNewRoman,Italic",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "level-x of a building shall be determined as:"
+    },
+    {
+      "bbox": [
+        197.99734,
+        314.3834,
+        426.1409,
+        326.8034
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99734,
+            315.8834,
+            232.58298,
+            326.8034
+          ],
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)=∑"
+        },
+        {
+          "bbox": [
+            232.55955,
+            314.3834,
+            237.45667,
+            321.9434
+          ],
+          "font": "PNFRDN+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        },
+        {
+          "bbox": [
+            246.96113,
+            315.8834,
+            259.97376,
+            326.8034
+          ],
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)3"
+        },
+        {
+          "bbox": [
+            260.03924,
+            316.1906,
+            265.30921,
+            326.7506
+          ],
+          "font": "RXJLDB+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "ℎ"
+        },
+        {
+          "bbox": [
+            270.83968,
+            316.2434,
+            278.71301,
+            326.8034
+          ],
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        },
+        {
+          "bbox": [
+            280.91949,
+            316.1906,
+            286.18946,
+            326.7506
+          ],
+          "font": "RXJLDB+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "ℎ"
+        },
+        {
+          "bbox": [
+            291.35962,
+            315.8834,
+            295.73369,
+            326.4434
+          ],
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56,
+          "text": "4"
+        },
+        {
+          "bbox": [
+            398.04054,
+            316.1906,
+            426.1409,
+            326.7506
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "(6.1.1)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        },
+        {
+          "characters": 8,
+          "font": "PNFRDN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 27,
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 2,
+          "font": "RXJLDB+TimesNewRoman,Italic",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "(cid:20) =∑(cid:13) (cid:5)3ℎ (cid:10)ℎ 4 (6.1.1)"
+    },
+    {
+      "bbox": [
+        206.40035,
+        320.7434,
+        290.65891,
+        328.7834
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            206.40035,
+            320.7434,
+            290.65891,
+            328.7834
+          ],
+          "font": "PNFRDN+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)5-(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 37,
+          "font": "PNFRDN+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "(cid:2) (cid:6)5- (cid:6) (cid:6) (cid:2)"
+    },
+    {
+      "bbox": [
+        125.9974,
+        335.1506,
+        156.71408,
+        345.7106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9974,
+            335.1506,
+            156.71408,
+            345.7106
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        193.5583,
+        354.1106,
+        449.97026,
+        364.7234
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            193.5583,
+            354.1106,
+            198.82827,
+            364.6706
+          ],
+          "font": "RXJLDB+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "ℎ"
+        },
+        {
+          "bbox": [
+            202.19985,
+            354.1634,
+            204.36054,
+            364.7234
+          ],
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56,
+          "text": ","
+        },
+        {
+          "bbox": [
+            205.91977,
+            354.1106,
+            211.18974,
+            364.6706
+          ],
+          "font": "RXJLDB+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "ℎ"
+        },
+        {
+          "bbox": [
+            216.35989,
+            354.1634,
+            218.52058,
+            364.7234
+          ],
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56,
+          "text": ","
+        },
+        {
+          "bbox": [
+            220.19959,
+            354.1106,
+            225.46955,
+            364.6706
+          ],
+          "font": "RXJLDB+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "ℎ"
+        },
+        {
+          "bbox": [
+            233.75977,
+            354.1634,
+            241.6331,
+            364.7234
+          ],
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            244.31468,
+            354.1106,
+            351.00326,
+            364.6706
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "Heightinmetresatlevel-"
+        },
+        {
+          "bbox": [
+            353.64057,
+            354.1634,
+            356.98172,
+            364.7234
+          ],
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            357.36048,
+            354.1106,
+            449.97026,
+            364.6706
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": ",-xor-nrespectively."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 42,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        },
+        {
+          "characters": 11,
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 3,
+          "font": "RXJLDB+TimesNewRoman,Italic",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "ℎ ,ℎ ,ℎ = Height in metres at level- (cid:11), -x or -n respectively."
+    },
+    {
+      "bbox": [
+        198.84025,
+        358.6634,
+        230.37665,
+        366.2234
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.84025,
+            358.6634,
+            230.37665,
+            366.2234
+          ],
+          "font": "PNFRDN+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "PNFRDN+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "(cid:6) (cid:2) (cid:13)"
+    },
+    {
+      "bbox": [
+        224.99958,
+        373.1906,
+        428.03633,
+        383.8034
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            224.99958,
+            373.2434,
+            244.39298,
+            383.8034
+          ],
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)="
+        },
+        {
+          "bbox": [
+            246.95478,
+            373.1906,
+            371.04819,
+            383.7506
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "Lateralforceappliedatlevel-"
+        },
+        {
+          "bbox": [
+            373.31843,
+            373.2434,
+            376.65959,
+            383.8034
+          ],
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            377.04015,
+            373.1906,
+            379.67513,
+            383.7506
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": ","
+        },
+        {
+          "bbox": [
+            382.31012,
+            373.2434,
+            425.43967,
+            383.8034
+          ],
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)=1to(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        },
+        {
+          "bbox": [
+            425.40134,
+            373.1906,
+            428.03633,
+            383.7506
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        },
+        {
+          "characters": 36,
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "(cid:5) = Lateral force applied at level- (cid:11), (cid:11) =1 to (cid:15)."
+    },
+    {
+      "bbox": [
+        230.27953,
+        377.7434,
+        232.92804,
+        385.3034
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            230.27953,
+            377.7434,
+            232.92804,
+            385.3034
+          ],
+          "font": "PNFRDN+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "PNFRDN+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "(cid:6)"
+    },
+    {
+      "bbox": [
+        125.99829,
+        392.1506,
+        486.01447,
+        402.7106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99829,
+            392.1506,
+            486.01447,
+            402.7106
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "Atanylevel,theincrementofoverturningmomentshallbedistributedtothevarious"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "At any level, the increment of overturning moment shall be distributed to the various"
+    },
+    {
+      "bbox": [
+        125.99829,
+        405.1106,
+        486.14994,
+        415.6706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99829,
+            405.1106,
+            486.14994,
+            415.6706
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "resistingelementsinthesamemannerasthedistributionofhorizontalshear"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "resisting elements in the same manner as the distribution of horizontal shear"
+    },
+    {
+      "bbox": [
+        125.9933,
+        418.1906,
+        486.09015,
+        428.7506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9933,
+            418.1906,
+            486.09015,
+            428.7506
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "prescribedinSec2.5.7.5.Overturningeffectsoneveryelementshallbecarrieddown"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "prescribed in Sec 2.5.7.5. Overturning effects on every element shall be carried down"
+    },
+    {
+      "bbox": [
+        125.99829,
+        431.1506,
+        223.41762,
+        441.7106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99829,
+            431.1506,
+            223.41762,
+            441.7106
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "tothefoundationlevel."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "to the foundation level."
+    },
+    {
+      "bbox": [
+        125.99829,
+        450.1106,
+        296.48431,
+        460.6706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99829,
+            450.1106,
+            296.48431,
+            460.6706
+          ],
+          "font": "OXWFEL+TimesNewRoman,Bold",
+          "size": 10.56,
+          "text": "1.5.6DriftandBuildingSeparation"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "OXWFEL+TimesNewRoman,Bold",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "1.5.6 Drift and Building Separation"
+    },
+    {
+      "bbox": [
+        125.99829,
+        467.01524,
+        253.53876,
+        479.7506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99829,
+            467.01524,
+            155.34227,
+            477.57524
+          ],
+          "font": "XZVINU+Calibri",
+          "size": 10.56,
+          "text": "1.5.6.1"
+        },
+        {
+          "bbox": [
+            161.99876,
+            469.1906,
+            253.53876,
+            479.7506
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "Storeydriftlimitation"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        },
+        {
+          "characters": 7,
+          "font": "XZVINU+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "1.5.6.1 Storey drift limitation"
+    },
+    {
+      "bbox": [
+        125.99829,
+        488.1506,
+        486.11989,
+        498.7106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99829,
+            488.1506,
+            486.11989,
+            498.7106
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "Storeydriftisthehorizontaldisplacementofonelevelofabuildingorstructure"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "Storey drift is the horizontal displacement of one level of a building or structure"
+    },
+    {
+      "bbox": [
+        125.99829,
+        501.1106,
+        486.03385,
+        511.6706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99829,
+            501.1106,
+            486.03385,
+            511.6706
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "relativetothelevelaboveorbelowduetothedesigngravity(deadandliveloads)or"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "relative to the level above or below due to the design gravity (dead and live loads) or"
+    },
+    {
+      "bbox": [
+        125.99829,
+        514.1906,
+        485.98588,
+        524.7506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99829,
+            514.1906,
+            485.98588,
+            524.7506
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "lateralforces(e.g.windandearthquakeloads).Calculatedstoreydriftshallinclude"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "lateral forces (e.g. wind and earthquake loads). Calculated storey drift shall include"
+    },
+    {
+      "bbox": [
+        125.9933,
+        527.1506,
+        485.99106,
+        537.7106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9933,
+            527.1506,
+            485.99106,
+            537.7106
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "bothtranslationalandtorsionaldeflectionsandconformtothefollowing"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "both translational and torsional deflections and conform to the following"
+    },
+    {
+      "bbox": [
+        125.99829,
+        540.1106,
+        183.64797,
+        550.6706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99829,
+            540.1106,
+            183.64797,
+            550.6706
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "requirements:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "requirements:"
+    },
+    {
+      "bbox": [
+        149.9986,
+        559.1906,
+        486.01578,
+        569.8034
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.9986,
+            559.1906,
+            225.23405,
+            569.7506
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "(a)Storeydrift,"
+        },
+        {
+          "bbox": [
+            228.59898,
+            559.2434,
+            237.00284,
+            569.8034
+          ],
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56,
+          "text": "∆,"
+        },
+        {
+          "bbox": [
+            240.24287,
+            559.1906,
+            486.01578,
+            569.7506
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "forloadsotherthanearthquakeloads,shallbelimitedas"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        },
+        {
+          "characters": 2,
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "(a) Storey drift, ∆, for loads other than earthquake loads, shall be limited as"
+    },
+    {
+      "bbox": [
+        173.99892,
+        572.1506,
+        208.36936,
+        582.7106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99892,
+            572.1506,
+            208.36936,
+            582.7106
+          ],
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56,
+          "text": "follows:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "HFBTSW+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "follows:"
+    },
+    {
+      "bbox": [
+        185.99907,
+        591.1106,
+        342.42856,
+        601.7234
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            185.99907,
+            591.1634,
+            230.96295,
+            601.7234
+          ],
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56,
+          "text": "∆≤0.005"
+        },
+        {
+          "bbox": [
+            230.87964,
+            591.1106,
+            236.1496,
+            601.6706
+          ],
+          "font": "RXJLDB+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "ℎ"
+        },
+        {
+          "bbox": [
+            252.22391,
+            591.1634,
+            342.42856,
+            601.7234
+          ],
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56,
+          "text": "for(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)<0.7second"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "RXJLDB+TimesNewRoman,Italic",
+          "size": 10.56
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "∆ ≤0.005ℎ for (cid:22) <0.7 second"
+    },
+    {
+      "bbox": [
+        185.99907,
+        610.1906,
+        342.42856,
+        620.8034
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            185.99907,
+            610.2434,
+            230.96295,
+            620.8034
+          ],
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56,
+          "text": "∆≤0.004"
+        },
+        {
+          "bbox": [
+            230.87964,
+            610.1906,
+            236.1496,
+            620.7506
+          ],
+          "font": "RXJLDB+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "ℎ"
+        },
+        {
+          "bbox": [
+            252.22391,
+            610.2434,
+            342.42856,
+            620.8034
+          ],
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56,
+          "text": "for(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)≥0.7second"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "RXJLDB+TimesNewRoman,Italic",
+          "size": 10.56
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "∆ ≤0.004ℎ for (cid:22) ≥0.7 second"
+    },
+    {
+      "bbox": [
+        185.99907,
+        629.1506,
+        417.58854,
+        639.7634
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            185.99907,
+            629.2034,
+            236.72293,
+            639.7634
+          ],
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56,
+          "text": "∆≤0.0025"
+        },
+        {
+          "bbox": [
+            236.63967,
+            629.1506,
+            241.90964,
+            639.7106
+          ],
+          "font": "RXJLDB+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "ℎ"
+        },
+        {
+          "bbox": [
+            251.03068,
+            629.2034,
+            417.58854,
+            639.7634
+          ],
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56,
+          "text": "forunreinforcedmasonrystructures."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "PNFRDN+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "RXJLDB+TimesNewRoman,Italic",
+          "size": 10.56
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "∆ ≤0.0025ℎ for unreinforced masonry structures."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 40,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 1"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 32,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "3080 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021  1.5.4.8 Height limits  Height limitations for different structural systems are given in Table 6.2.19 of Sec 2.5.3.4 Chapter 2 Part 6 of this Code as a function of seismic design category.  1.5.4.9 Non-building structures Seismic lateral force on non-building structures shall be determined in accordance with the provisions of ASCE 7: Minimum Design Loads for Buildings and other Structures. However, provisions of ASCE 7 may be simplified, consistent with the provisions of Sec 2.5 Part 6 of this Code. Other design requirements shall be those provided in this Chapter. 1.5.5 Overturning Requirements Every structure shall be designed to resist the overturning effects caused by wind or earthquake forces specified in Sections 2.4 and 2.5 respectively as well other lateral forces like earth pressure, tidal surge etc. The overturning moment Mx at any storey level-x of a building shall be determined as: (cid:20)(cid:2)=∑(cid:5)(cid:6)3ℎ(cid:6)(cid:10)ℎ(cid:2)4(cid:13)(cid:6)5- (6.1.1) Where, ℎ(cid:6),ℎ(cid:2),ℎ(cid:13)= Height in metres at level- (cid:11), -x or -n respectively. (cid:5)(cid:6)= Lateral force applied at level- (cid:11), (cid:11)=1 to (cid:15). At any level, the increment of overturning moment shall be distributed to the various resisting elements in the same manner as the distribution of horizontal shear prescribed in Sec 2.5.7.5. Overturning effects on every element shall be carried down to the foundation level.  1.5.6 Drift and Building Separation 1.5.6.1 Storey drift limitation Storey drift is the horizontal displacement of one level of a building or structure relative to the level above or below due to the design gravity (dead and live loads) or lateral forces (e.g. wind and earthquake loads). Calculated storey drift shall include both translational and torsional deflections and conform to the following requirements: (a) Storey drift, ∆, for loads other than earthquake loads,  shall be limited as follows: ∆ ≤0.005ℎ       for   (cid:22) <0.7 second ∆ ≤0.004ℎ       for   (cid:22) ≥0.7 second ∆ ≤0.0025ℎ    for unreinforced masonry structures.  BNBC 2020Part VIChapter 1",
+  "raw_text": "3080 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n1.5.4.8 Height limits\nHeight limitations for different structural systems are given in Table 6.2.19 of Sec\n2.5.3.4 Chapter 2 Part 6 of this Code as a function of seismic design category.\n1.5.4.9 Non-building structures\nSeismic lateral force on non-building structures shall be determined in accordance\nwith the provisions of ASCE 7: Minimum Design Loads for Buildings and other\nStructures. However, provisions of ASCE 7 may be simplified, consistent with the\nprovisions of Sec 2.5 Part 6 of this Code. Other design requirements shall be those\nprovided in this Chapter.\n1.5.5 Overturning Requirements\nEvery structure shall be designed to resist the overturning effects caused by wind or\nearthquake forces specified in Sections 2.4 and 2.5 respectively as well other lateral\nforces like earth pressure, tidal surge etc. The overturning moment M at any storey\nx\nlevel-x of a building shall be determined as:\n(cid:20) =∑(cid:13) (cid:5)3ℎ (cid:10)ℎ 4 (6.1.1)\n(cid:2) (cid:6)5- (cid:6) (cid:6) (cid:2)\nWhere,\nℎ ,ℎ ,ℎ = Height in metres at level- (cid:11), -x or -n respectively.\n(cid:6) (cid:2) (cid:13)\n(cid:5) = Lateral force applied at level- (cid:11), (cid:11) =1 to (cid:15).\n(cid:6)\nAt any level, the increment of overturning moment shall be distributed to the various\nresisting elements in the same manner as the distribution of horizontal shear\nprescribed in Sec 2.5.7.5. Overturning effects on every element shall be carried down\nto the foundation level.\n1.5.6 Drift and Building Separation\n1.5.6.1 Storey drift limitation\nStorey drift is the horizontal displacement of one level of a building or structure\nrelative to the level above or below due to the design gravity (dead and live loads) or\nlateral forces (e.g. wind and earthquake loads). Calculated storey drift shall include\nboth translational and torsional deflections and conform to the following\nrequirements:\n(a) Storey drift, ∆, for loads other than earthquake loads, shall be limited as\nfollows:\n∆ ≤0.005ℎ for (cid:22) <0.7 second\n∆ ≤0.004ℎ for (cid:22) ≥0.7 second\n∆ ≤0.0025ℎ for unreinforced masonry structures.\nBNBC 2020 Part VI Chapter 1",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

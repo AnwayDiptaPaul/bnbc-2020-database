@@ -1,0 +1,313 @@
+{
+  "bbox": [
+    271.79974,
+    384.5456,
+    462.14104,
+    396.5906
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 27,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.6.7:at:pdf-0438-line-0027",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.6.7",
+  "official_reference_id": "bnbc:2020:p06:equation:6.6.7",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 438,
+  "raw_line_sha256": "69aa1b79dca787574b2b5a4ff8a38ee2e13092a110028827210346569e3a1ff3",
+  "raw_page": "raw/part-06/page-0438.json",
+  "raw_page_sha256": "4b33d75e003df9393e38f29b6f90119efd8f2c4df7ce4fdb71e85dfd93167ee9",
+  "raw_text": "′ (6.6.7)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99754,
+        289.63988,
+        484.60503,
+        300.5906
+      ],
+      "line": 16,
+      "text": "6.3.2.7.2 Distance from the fibre of maximum strain to the neutral axis, , shall"
+    },
+    {
+      "bbox": [
+        453.48014,
+        298.19348,
+        458.8028,
+        308.75348
+      ],
+      "line": 17,
+      "text": "(cid:25)"
+    },
+    {
+      "bbox": [
+        125.99155,
+        303.9506,
+        377.34926,
+        314.5106
+      ],
+      "line": 18,
+      "text": "be measured in a direction perpendicular to the neutral axis."
+    },
+    {
+      "bbox": [
+        125.99654,
+        323.59988,
+        484.44454,
+        335.5614
+      ],
+      "line": 19,
+      "text": "6.3.2.7.3 For f between 17 and 28 MPa, shall be taken as 0.85. For f above"
+    },
+    {
+      "bbox": [
+        202.80033,
+        331.44731,
+        455.14237,
+        337.09431
+      ],
+      "line": 20,
+      "text": "c c"
+    },
+    {
+      "bbox": [
+        125.99662,
+        338.0306,
+        484.6667,
+        349.411
+      ],
+      "line": 21,
+      "text": "28 MPa,  shall be reduced linearly at a rate of 0.05 for each 7 MPa of strength in"
+    },
+    {
+      "bbox": [
+        173.8799,
+        345.14211,
+        176.76462,
+        350.92311
+      ],
+      "line": 22,
+      "text": "1"
+    },
+    {
+      "bbox": [
+        125.99856,
+        350.41211,
+        484.6696,
+        363.2478
+      ],
+      "line": 23,
+      "text": "excess of 28 MPa, but  shall not be taken less than 0.65. For f between 28 and 56"
+    },
+    {
+      "bbox": [
+        229.79996,
+        357.57721,
+        401.02992,
+        364.93449
+      ],
+      "line": 24,
+      "text": "1 c"
+    },
+    {
+      "bbox": [
+        125.99713,
+        365.9906,
+        310.39404,
+        377.371
+      ],
+      "line": 25,
+      "text": "MPa,  may be calculated from Eq. 6.6.7."
+    },
+    {
+      "bbox": [
+        160.0799,
+        373.10211,
+        162.96462,
+        378.88311
+      ],
+      "line": 26,
+      "text": "1"
+    },
+    {
+      "bbox": [
+        271.79974,
+        384.5456,
+        462.14104,
+        396.5906
+      ],
+      "line": 27,
+      "text": "′ (6.6.7)"
+    },
+    {
+      "bbox": [
+        161.99975,
+        393.83348,
+        404.36275,
+        404.75348
+      ],
+      "line": 28,
+      "text": "†(cid:28) =0.85−0.007143((cid:6)(cid:2) −28) 2(cid:144)0 0.65≤†(cid:28) ≤0.85"
+    },
+    {
+      "bbox": [
+        126.00044,
+        405.55988,
+        330.84414,
+        416.5106
+      ],
+      "line": 29,
+      "text": "6.3.3 General Principles and Requirements"
+    },
+    {
+      "bbox": [
+        125.99944,
+        425.9906,
+        485.99655,
+        436.5506
+      ],
+      "line": 30,
+      "text": "6.3.3.1 Stress and strain compatibility using assumptions in Sec 6.3.2 shall be the"
+    },
+    {
+      "bbox": [
+        125.99491,
+        440.0306,
+        485.98139,
+        450.5906
+      ],
+      "line": 31,
+      "text": "basis for design of cross sections subject to flexure or axial loads, or a combination"
+    },
+    {
+      "bbox": [
+        125.9999,
+        453.9506,
+        158.39454,
+        464.5106
+      ],
+      "line": 32,
+      "text": "thereof."
+    },
+    {
+      "bbox": [
+        125.9999,
+        472.4306,
+        486.10709,
+        482.9906
+      ],
+      "line": 33,
+      "text": "6.3.3.2 A cross section shall be considered to be in balanced strain conditions when"
+    },
+    {
+      "bbox": [
+        125.9999,
+        484.4306,
+        486.10948,
+        494.9906
+      ],
+      "line": 34,
+      "text": "the tension reinforcement reaches the strain corresponding to just as concrete in"
+    },
+    {
+      "bbox": [
+        125.9979,
+        496.4305,
+        367.87035,
+        506.9906
+      ],
+      "line": 35,
+      "text": "compression reaches its assumed ultimate strain of 0.003."
+    },
+    {
+      "bbox": [
+        394.20235,
+        492.59348,
+        402.69666,
+        503.15348
+      ],
+      "line": 36,
+      "text": "(cid:6)(cid:8)"
+    },
+    {
+      "bbox": [
+        125.99771,
+        514.4305,
+        485.88063,
+        524.9905
+      ],
+      "line": 37,
+      "text": "6.3.3.3 Sections are compression-controlled if the net tensile strain in the extreme"
+    },
+    {
+      "bbox": [
+        125.99871,
+        526.4305,
+        486.10741,
+        536.9905
+      ],
+      "line": 38,
+      "text": "tension steel, , is equal to or less than the compression-controlled strain limit when"
+    },
+    {
+      "bbox": [
+        125.99971,
+        534.59338,
+        486.09893,
+        548.9905
+      ],
+      "line": 39,
+      "text": "the concrete i (cid:12) n(cid:5) compression reaches its assumed strain limit of 0.003, Figure 6.6.3."
+    },
+    {
+      "bbox": [
+        125.99968,
+        550.4305,
+        486.05011,
+        560.9905
+      ],
+      "line": 40,
+      "text": "The compression-controlled strain limit is the net tensile strain in the reinforcement"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0438-l0027-0ddcf60b8e41.png",
+    "pdf_page": 438,
+    "pixel_bbox": [
+      367,
+      1081,
+      1506,
+      1238
+    ],
+    "pixels": [
+      1139,
+      157
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "3dd4e950504b43c687bd68bbac6aee0ab7e4b8a16de458e03b655ca201e8e510",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    360.5456,
+    501.84,
+    412.5906
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.3.2.7.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,1 @@
+- [Concrete Side-Face Blowout Strength of a Headed Anchor in Tension](../../../records/a8/a859a82bdb914021cbfbddc259cf465f687985d6476fdef3899d6304140bafe0.json) · PDF 1282

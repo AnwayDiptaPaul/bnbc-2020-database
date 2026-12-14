@@ -1,0 +1,1 @@
+- [Concrete Pryout Strength of Anchor in Shear](../../../records/c0/c04dc9679c98aa4255669ac274865fce33716d246713520850da35492c752c23.json) · PDF 1293

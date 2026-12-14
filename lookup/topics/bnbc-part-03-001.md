@@ -1,0 +1,42 @@
+# bnbc-part-03
+
+- [0.9m or less](../records/5a/5a7490efb0d808f331900b13da750f044535d0651e70f076749e65eb99f85958.json) · `bnbc:2020:p03:table:3.3.1(a):at:pdf-0133-line-0022-char-0000:row:r001`
+- [0.9m or less](../records/94/9430b709d81623eb6d82b885ffce302c66937dc6b3424d1be44a700b27f42094.json) · `bnbc:2020:p03:table:3.3.1(a):at:pdf-0133-line-0022-char-0000:row:r002`
+- [0.9m or less](../records/e2/e214a47987271ad9db3dd9de1e23bfa2eb9232d58950d19a466583aed70a8753.json) · `bnbc:2020:p03:table:3.3.1(b):at:pdf-0135-line-0018-char-0000:row:r001`
+- [0.9m or less](../records/d1/d1fd8c8de5a318d93f3e0a4c28eb5c4678a55712767a9515d4024c5cc5efa9c4.json) · `bnbc:2020:p03:table:3.3.1(b):at:pdf-0135-line-0018-char-0000:row:r002`
+- [1](../records/47/4750b9bbb2b95cd19ad315e740de7b4a5bfa05084d889f4f1fb0ce7b966ec4b1.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r001`
+- [1](../records/c0/c0a71b8e29ae0ffb53902ad4eaae0589659f7d0fcf50d91361dbccfb91d8b13a.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r002`
+- [10](../records/a3/a3b57b24c7b3142347d665d1db68d640e21119a96f5f6a068749542b9fc36c09.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r022`
+- [10](../records/2b/2bcef6edbdce9d6a0c989eba2a08d596f22b7e8c8f92d34a07dbe925971cce4d.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r023`
+- [11](../records/6a/6af1dc002a4e960a81c656c28bc6613aa667447042be265b7a37b1c9efb5eb7e.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r024`
+- [11](../records/97/975c7a21e88a383f164d21f4150ae543976bce4c4bf0a73505b516170eb2b6ef.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r025`
+- [11](../records/b6/b6b655d49f64e14215f84918053029fdd4f00345c1048855fb54eaacdc8cef40.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r026`
+- [12](../records/db/dbac2f4fca74e2b019e39d29ca0207a3d36d09e026c9c5511c76683b5d737432.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r027`
+- [12](../records/01/01eaf2b7774ab410c44b4f6cca55a8593607aa4c947a7faf506d1e7e47e951e4.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r028`
+- [12](../records/b9/b91df6b851ba96c7b3b44e30785bddfaec6b3c9aa36876a6e80c9d8e8780d709.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r029`
+- [12](../records/c0/c0d0127e411465bd4739c442478a66b1ee22ac486de44421da111e1c5b2842f1.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r030`
+- [13](../records/45/45a3a5ee2b73feeefe2dfc29f45ef950f2a2955b5271c2dcddf3fd3847aad23f.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r031`
+- [13](../records/ba/ba6f10fdedd7eee72194b808eef2266ec9b5979c8816152a9984baf20f2c43c1.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r032`
+- [14](../records/8e/8e82c97399a7405b067148085165bc00c4f7a24439f43c21f2d56d30cba44852.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r033`
+- [15](../records/87/87c3ac3f7d5ee72e39d179f36fe8287b7eb05c6df80fc5bb748eea0ac3f8226d.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r034`
+- [16](../records/8c/8c7f9e43f70b7b6c21dd07c0d864185cbe74eeaff6891ceab369a9fc1b1cf5f1.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r035`
+- [16](../records/89/89253a326dc8c6ee8ce8ad75f0ea129cae09de17139856996de4d33de1f7ff9c.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r036`
+- [16](../records/b7/b7d5afbf75050eed68c41b1faab4fac28a259a1e60f7f238e9ddd9e5165b2149.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r037`
+- [16](../records/74/742f6f35553195d77843c4600bb4b4b60045eda8388221ba725c7b735bb1183c.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r038`
+- [16](../records/de/de04f9ddb91c21c6c2735daa4cdb76718c08f58d0bec93adc3a5e091d7f06b2d.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r039`
+- [16](../records/5e/5e5edc3a5ca107a3e204ff2295dfc6eaa9d4dc9a8513475eb2c557368a9d333f.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r040`
+- [16](../records/f7/f70ef9c0f12a53d794d03d3b0dc2e0932ea9483501c4b964a4b7c959a5f34813.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r041`
+- [2](../records/3a/3ae6943d6e79a8c4f0678e4ecd00e999111081cd9b4bc8fec520f0166404ab94.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r003`
+- [2](../records/49/4909f44794e79b5a458eceab4e426f1077ba4e10c9bdfad5ceae3af91093a26b.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r004`
+- [2](../records/2a/2a55251b4a1905de8b5ff7a7ae39ffcc0b59029f7dbdc1f8874a9219b63f6ed8.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r005`
+- [3](../records/09/09372549a6ce5f9620324d7e82e73924e6f27502caf60ae06d6bfd66eb3172c4.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r006`
+- [4](../records/ae/aed2380bf14a73b0ae65573a13f466e30d21d61ccc021f4bd54497ec68ce5def.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r007`
+- [4](../records/06/06b7f26bb7d66c6a86481391c2d76f00ba22324361c5ece5b23888f262023fb5.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r008`
+- [5](../records/2b/2bba96c69e8b077953af17b2ff53ae72fa3c2f6ee78c1f378a831a1c948bae27.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r009`
+- [5](../records/e2/e20d96c06680744d0df6c646b8076d74d77b2096d8a91d62d8590d4237e01d66.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r010`
+- [6](../records/5c/5c4d795bc689b4a2e6c14261cfb2f7b8fd78dba761ba591b9e3bf5d87e94ab94.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r011`
+- [6](../records/ef/ef26d426e7b4735665d16af5c857ed410468821a66dbb8262ed67f9722d16013.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r012`
+- [7](../records/08/08794456ae696bcc1922c1744dbf07b52b0187930e6ff118df601ce4f5735f85.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r013`
+- [7](../records/96/9641b9a93e42ffb7f04b4d00f609507fa60d82feeb0d6bb5079b146e7122ea14.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r014`
+- [7](../records/26/26f8b9b77f7071f9d6d7ccf14b055f0a4499ca66a8afd014a36040ece140f2c9.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r015`
+- [8](../records/15/152e1155576aea3d8b053876581669ff2db343e90dc1d2ec897e9e9c8129d528.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r016`

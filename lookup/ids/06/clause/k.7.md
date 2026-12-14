@@ -1,0 +1,1 @@
+- [Interaction of Tensile and Shear Forces](../../../records/b7/b79758ba48ffa1cf904734c3fdef6f459449dff0a15d1a088844ba15d1f7968c.json) · PDF 1293

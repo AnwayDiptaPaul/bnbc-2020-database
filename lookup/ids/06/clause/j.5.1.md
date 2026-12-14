@@ -1,0 +1,1 @@
+- [The provisions of this section may be used as alternative to those of Sec J.4 fo](../../../records/66/668e203c9e0819085c49999134e1522047f6fd160e26ddd73db7e4e0a9b9ea63.json) · PDF 1249

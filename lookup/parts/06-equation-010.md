@@ -1,0 +1,36 @@
+- [6.8.4 · Tension development length of welded plain wire reinforcement](../records/da/dad3ec97479600aadb4dacf9db674b113a83a3cb748dc427ab759adfb83666d1.json) · PDF 620
+- [6.8.5 · Strong-column weak-beam nominal flexural strength at a joint](../records/3a/3ad28646d1360fbac09b1883b4f5833cd427be9d48b6986285f03a41f8cc73a4.json) · PDF 629
+- [6.8.6 · Minimum spiral or circular hoop ratio for a special moment frame column](../records/a8/a8cd4b028ca0a7c963936a56aead149ce794c772ca878568da98db26208f9c3a.json) · PDF 630
+- [6.8.7 · Special moment frame rectangular hoop area from confined-core geometry](../records/95/95023567089ccc87b8cfc2e39f7484cb40b33b3b5df0322dcc7e8d463c35b641.json) · PDF 630
+- [6.8.8 · Companion rectangular hoop area minimum in special moment frame columns](../records/a8/a896f8adaccf6ff1ff4bea012da1d5d375936a8febf0c77682ac790666327c71.json) · PDF 630
+- [6.8.9 · Nominal shear-strength limit for special structural walls](../records/c8/c8ffa79b23351c7a56ddac6b14070b0ec4bf1510316f0c7d48b825a76e3beca3.json) · PDF 634
+- [6.8.10 · Displacement-based trigger for special wall boundary elements](../records/0e/0e98f96cec3e89707ef29b2b26e682e31f2c4059b747b0a38a085127af2ca5ed.json) · PDF 636
+- [6.8.11 · Nominal shear strength of a diagonally reinforced coupling beam](../records/08/087b36ddf21ac991eafa57b6221bea8fa3f965d99d62f74f4da83a49a85cea46.json) · PDF 638
+- [6.8.12 · Hooked and straight tension development in a seismic joint](../records/e9/e91d2681a2ecebf5e7e495cb94e71b0e045f11cfdb0dd8f9a4b76a9f31163f3f.json) · PDF 644
+- [6.8.13 · Nominal shear limit for special structural walls and diaphragms](../records/f7/f76118024702b69d778330380561baeb3c42d96dad8954e71c41a8f77c9a7c88.json) · PDF 645
+- [6.8.14 · Aspect-ratio shear strength of special walls and diaphragms](../records/99/9969053806e76cd0b800b5d2c493b1adcdebb3ae4887784b4ab0c06cc880e2cf.json) · PDF 645
+- [6.9.1 · Maximum bonded reinforcement spacing for Class C prestressed flexural members](../records/da/da0f768313f10c01327c051eee78cd8b2688391304191a158dfebf804d5bdbb3.json) · PDF 674
+- [6.9.2 · Prestressing force along a curved tendon with friction](../records/43/43c1688185a6bddf397f6334f1838d97754bf06e267bcc2b729eaea437d31eff.json) · PDF 679
+- [6.9.3 · Alternative prestressing tendon force formula when friction term exceeds 0.3](../records/10/105d3e6713accca28b82ba6665b60e8167c0d818c492890279440f714826b68e.json) · PDF 679
+- [6.9.4a · Effective moment of inertia for Class C and Class T prestressed deflection](../records/8d/8d97e52418cf7612496eecf4ed1da62c51811fcc95f11f30048e14e3e0723587.json) · PDF 680
+- [6.9.4b · Cracking moment for prestressed flexural member effective inertia](../records/18/18750ae2b0ce69866dec89c958dc3c27528e1c770dc67ac87e0d09cf3215cd96.json) · PDF 680
+- [6.9.4c · Modulus of rupture for prestressed flexural member deflection](../records/f3/f3252bd5d6d30c07f0e4a62998bb0626f577c9af45639c0794974950a31cab2f.json) · PDF 680
+- [6.9.5 · Approximate prestressing steel stress for bonded tendons at nominal flexural str](../records/44/44b49201626261cc776663c253f940286f6bf16eaf3fe009a84883345e404ec9.json) · PDF 681
+- [6.9.6 · Approximate prestressing steel stress for unbonded tendons with span-to-depth ra](../records/3e/3e99cc13513142911a6c52133d45f494b673c642afb329c59b8eff1b514c5a57.json) · PDF 681
+- [6.9.7 · Approximate prestressing steel stress for unbonded tendons with span-to-depth ra](../records/7c/7c1c6101c768b727882d7bd37b5f0c0a8e264398291fbf8aa9a114038b570867.json) · PDF 681
+- [6.9.8 · Minimum bonded reinforcement for prestressed flexural members](../records/65/65b80edaaebea3c55118336f4711dcbb7fc7861e735d594fda1cd41dca581da1.json) · PDF 683
+- [6.9.9 · Minimum bonded reinforcement in positive-moment areas of prestressed two-way fla](../records/9c/9c31e95d548cc8f48f9d2f129fcdcb7b4fa57b31816389cea58733fd8e2975ba.json) · PDF 683
+- [6.9.10 · Minimum top bonded reinforcement at negative-moment column supports in prestress](../records/08/08b5927cfb085e8bfc3b84d52070546459dc0c6dd28e2cc9c88e75dc8f9724a6.json) · PDF 684
+- [6.9.11 · Minimum volumetric spiral reinforcement ratio for prestressed concrete](../records/c1/c1cde9c591c7b9883a357ee9b590e7da613c73b6d837504a0fa812cdb325a58a.json) · PDF 686
+- [6.9.12 · Bottom bonded reinforcement exception for prestressed slab integrity](../records/2f/2f7fe8305f1ef3b825dcecccfd0958c7b7e0399442aa150193a0161b4990e11f.json) · PDF 688
+- [6.9.13 · Prestressed concrete structure performance verification using design action and ](../records/bb/bbe6fd19471c4e17741a5ca95657cf6d5f164bf9653e7bbc218fef8d2a2199ff.json) · PDF 697
+- [6.9.14 · Prestressed concrete structure performance verification using factored character](../records/75/75f3d7182fdc1fa828437b1e9f0bcae51fbadbe4102c64a726a32ef4f25ee7fc.json) · PDF 697
+- [6.9.15 · Characteristic material strength from tests in prestressed concrete verification](../records/dc/dc372412bbf8c8e857164e8fc0103f0ff9a5c862fb887844bc184abc0f1da379.json) · PDF 705
+- [6.10.1 · Steel LRFD required and design strength check](../records/e1/e1314747a7196a79bf1c390aae0d11e13bbcce1af7ff451223f1d253222923a4.json) · PDF 774
+- [6.10.2 · Steel ASD required and allowable strength check](../records/9d/9db0b15da1453d61f0e23c140071e280fdd9a7a00cd4afbb26dcf0ae571c50cc.json) · PDF 775
+- [6.10.3a · Second-order steel frame flexural strength by amplified first-order analysis](../records/b9/b97ff08ba8c2c110a9690083a1f9173c051c0c1d8a5e9c208aa29fa1cce959a3.json) · PDF 782
+- [6.10.3b · Second-order steel frame axial strength by amplified first-order analysis](../records/bb/bb7cb628a2c129a8eaa73b50618451a7ac58790f98d115cec193d160512612fb.json) · PDF 782
+- [6.10.4 · Non-sway B1 moment amplification of a steel beam-column](../records/4c/4cae7b997c90377a922c714b7ca6b5d4a8a7780ccce339fb3e9e643228513c1f.json) · PDF 783
+- [6.10.5 · Sway B2 moment amplification for a steel frame story](../records/bf/bf052c7f6510d4dc2643e5390d91f280b5c0b2df85fd2500b59c2bf06225bd89.json) · PDF 783
+- [6.10.6 · C_m coefficient for a steel beam-column without intermediate transverse loading](../records/3c/3c95b10cf2db0e9056fbe8ed55b534e0daf5627150619b1098e7b224e3c1db22.json) · PDF 783
+- [6.10.7 · Elastic critical member buckling resistance without sidesway](../records/8f/8f6ab2844281feab3e05d15459d5e9ed8d8550af13a7861138d241d90ca9620a.json) · PDF 784

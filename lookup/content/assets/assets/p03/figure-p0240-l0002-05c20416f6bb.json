@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    135.35954,
+    426.0153,
+    476.60529,
+    435.0153
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.F.11:at:pdf-0240-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.F.11",
+  "official_reference_id": "bnbc:2020:p03:figure:3.F.11",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 240,
+  "raw_line_sha256": "2b78b805dbdb1814513bd258515482bbb67a938a1867d446b5418c4ae692ca66",
+  "raw_page": "raw/part-03/page-0240.json",
+  "raw_page_sha256": "e92eb86c2ec248d0c8c8fa292c459ce14fd2401adf4344c1713042fd6615c231",
+  "raw_text": "Figure 3.F.11 Relationship between floor-to-floor height, ramp gradient and ramp length",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0240-l0002-05c20416f6bb.png",
+    "pdf_page": 240,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "631d9e03d89fc4818abb1792b2aae8ec8a0f832c7f10bb21255c843b864155a1",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:F:clause:F.7.4"
+  ],
+  "text_offset": 0
+}

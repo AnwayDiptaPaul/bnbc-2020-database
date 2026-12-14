@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    184.55489,
+    594.8518,
+    427.57231,
+    605.38479
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 21,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.6.21:at:pdf-0488-line-0021-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.6.21",
+  "official_reference_id": "bnbc:2020:p06:figure:6.6.21",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 488,
+  "raw_line_sha256": "e7939c193e36f2f5bd7e72da9c64e3280838f50d678be683057a63101c5899b9",
+  "raw_page": "raw/part-06/page-0488.json",
+  "raw_page_sha256": "a882c8ee4c469f6dcaaa8d9749275da0de6393df000a744de0b5441dbfea9e38",
+  "raw_text": "Figure 6.6.21 Tributary area for shear on an interior beam",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0488-l0021-dae1a4960bdb.png",
+    "pdf_page": 488,
+    "pixel_bbox": [
+      553,
+      1244,
+      1283,
+      1817
+    ],
+    "pixels": [
+      730,
+      573
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "50b72504b4b16e6b7bdd908de3e5048cc37bfed50a62ea9639ecf9a71de12bfb",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    184.55489,
+    414.96,
+    427.57231,
+    605.38479
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.5.6.8.1"
+  ],
+  "text_offset": 0
+}

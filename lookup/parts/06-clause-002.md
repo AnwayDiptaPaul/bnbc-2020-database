@@ -1,0 +1,36 @@
+- [1.3.4.1 · Regular structures](../records/b2/b2537bbdf729e736d38a4bab1e5ed845bdfb6ea809d521502d16150816c1cc4b.json) · PDF 22
+- [1.3.4.2 · Irregular structures](../records/5e/5e3e2a78dff075230d31ccddce1e019a1a833450cb153a02fb81a59c70c53fbb.json) · PDF 22
+- [1.3.4.2.1 · Vertical irregularity](../records/80/804a8063564fa2f1998f2ec0f3f04f44e35248e289092a0e0156f8f9140bd824.json) · PDF 22
+- [1.3.4.2.2 · Plan irregularity](../records/3e/3ea3880f54441affd9dd4f9f8b37fbee8da24e2079c5f37c16a5ebf4df116377.json) · PDF 22
+- [1.3.5 · It shall be permitted to use compression reinforcement to increase the strength ](../records/de/deb9fe194ec474057cb08de5f976b6e7076b76af4bdef665590df5ffe1db0e2e.json) · PDF 1224
+- [1.4 · Design For Gravity Loads](../records/a0/a007686104ebb35825bc776859b552db233ce8752630e2eaa08e5a756092562f.json) · PDF 25
+- [1.4.1 · General](../records/4f/4f5ce6543b909c5944f71a6238eec6b744cd6e754cafe6658ae644f5bc2e11ea.json) · PDF 25
+- [1.4.2 · Floor Design](../records/f1/f1b81fdc404407e17182690b01854e3e9e75ba7f8d64f0b898b171b8aedf6ca7.json) · PDF 25
+- [1.4.3 · Roof Design](../records/20/200a6d321536e2298b3e9ce5883e81123505f68662e544ca37f7b105eea2e35c.json) · PDF 26
+- [1.4.4 · Reduction of Live Loads](../records/ac/acc2293b8f65a60890183831399c881f2a9313be24387251347c1fefb30f3bcd.json) · PDF 26
+- [1.4.5 · Posting of Live Loads](../records/16/16403d076a19b19d8bf61fb233bd9044e0499cac326a8b68c0084b656995f8a8.json) · PDF 26
+- [1.4.6 · Restrictions on Loading](../records/cc/ccc98f9d10ce51d9d12d7af9a3c4806f2d21bb86ee08e10ff41066ee8d18aef7.json) · PDF 27
+- [1.4.7 · Special Considerations](../records/7b/7b4bb904c62f2e0593a0cd5d7a84a25dbb8f665ea0d50676b2558a7c2aaf0eda.json) · PDF 27
+- [1.4.8 · Deflection and Camber](../records/7c/7ca265a930939c1f84077382b0112e14ea07d4bbff308044414c2147b9570be0.json) · PDF 28
+- [1.5 · Design For Lateral Loads](../records/45/45a72245505dc8c69ac99dfaffa58aec19edc8403bf2b1dc678bf520b250cfed.json) · PDF 28
+- [1.5.1 · General](../records/d0/d0528c41c5ab89dd690e22d5721f12218d0304d86a3086702a22fb02361d21c5.json) · PDF 28
+- [1.5.2 · Selection of Lateral Force for Design](../records/26/26a26a5abf5598895db73068a81a38af02e42480dbaddcab6dc51b4f08e26df9.json) · PDF 28
+- [1.5.3 · Design for Wind Load](../records/71/711a7fdaa23d2dd619861fef1a1961781832d3c0bf8fcc6ae3aa4c86a751939e.json) · PDF 28
+- [1.5.3.1 · Direction of wind](../records/7e/7e1cdc022ac2321f395f7add7288dbf0a03f8d54f9cc7b758bc1ee23265e32e3.json) · PDF 28
+- [1.5.3.2 · Design considerations](../records/73/73bd77478b6b440af0f975468de6c409db732ba8d13b1363e5d0e0e480398310.json) · PDF 28
+- [1.5.3.3 · Shielding effect](../records/7e/7eee311cf910d57cbd7020a5965fd15a9c39a1adaebbf61f5b647fb6ed4b2a5e.json) · PDF 29
+- [1.5.3.4 · Dynamic effects](../records/f3/f3a46e5b1812c8da7045b9889bd209274b6ed7e60aa541933b1fd4ebfc24ebec.json) · PDF 29
+- [1.5.3.5 · Wind tunnel test](../records/2f/2f93c4912589ed31b5527ec7e9b52f526218af5fa86ec56a5dd76d76495631ac.json) · PDF 29
+- [1.5.3.6 · Wind loads during construction](../records/dd/dd2f476f11de308bd921de0cb5a60e4bfa8d30de3e56a48b3da38195cc248416.json) · PDF 30
+- [1.5.3.7 · Masonry construction in high-wind regions](../records/f2/f25ac587ee134362beaf3c16a49e6b680830efdb8ff8009b768297b48607fdc1.json) · PDF 30
+- [1.5.3.8 · Height limits](../records/31/310818e247563c9139ae0484490c96ac511ec89a33a24e0b7edaf840c650d1e1.json) · PDF 30
+- [1.5.4 · Design for Earthquake Forces](../records/4a/4a8eea54225a291b8858f7fbb55f5a4305d52368e1e4b24fc4862fdf18a91851.json) · PDF 30
+- [1.5.4.1 · Basic design consideration](../records/c9/c93ab701e83d245a9aaa13add8837dab3d93c63e97782f578bbbbc9d0270ee14.json) · PDF 30
+- [1.5.4.2 · Requirements for directional effects](../records/8d/8dca3c8726f403478884586eabee16091983cdc10b346eded77afcfd81a5c505.json) · PDF 30
+- [1.5.4.3 · Structural system and configuration requirements](../records/5a/5ac52dc41dbb998ffa11563a41b0a06084f745e4a8a4d159a6a2852f4c80c8ca.json) · PDF 31
+- [1.5.4.4 · Methods of analysis](../records/fa/fab01a86a5f4d9802313a5e63266aaa897a877fb7e761e8a96a694ff3da15289.json) · PDF 31
+- [1.5.4.5 · Minimum design seismic force](../records/55/55de42c9836caf23afe0fae527e79ac453debf685628e35464b3275b491e226d.json) · PDF 31
+- [1.5.4.6 · Distribution of seismic forces](../records/29/29197b03034997722dca5433ce4314a1cb60325034f36293338c510d33335157.json) · PDF 31
+- [1.5.4.7 · Vertical components of seismic forces](../records/a4/a4b5154a322bb411b3b88096a0103f4987e6be9acc070333884d507d6648080d.json) · PDF 31
+- [1.5.4.8 · Height limits](../records/06/065c4d6a9f471aed31a78c733cfc4a0ead5b00b8589b11344af50a4b6a5c2886.json) · PDF 32
+- [1.5.4.9 · Non-building structures](../records/ee/ee314833bf46c67436cf08412ca149aa09d2d30e51a976ed10d08c8144dc27cb.json) · PDF 32

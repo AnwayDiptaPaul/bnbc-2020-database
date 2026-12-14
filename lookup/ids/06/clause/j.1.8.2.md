@@ -1,0 +1,1 @@
+- [It is allowed to consider all concrete floor finishes as part of required cover ](../../../records/be/bebbea6741f0d3c8672eea316b41bd659fa4baef8f2e2bdc9fdc546ee720e1ec.json) · PDF 1233

@@ -1,0 +1,75 @@
+{
+  "bbox": [
+    126.9599,
+    446.7721,
+    475.74866,
+    455.7721
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "embedded_or_margin_reference",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_shared_caption_page_context_unreviewed",
+  "force_full_page_context": true,
+  "identity_reconciliation": {
+    "case_id": "side-by-side-6.7.10",
+    "classification": "caption_candidate",
+    "force_full_page_context": true,
+    "kind": "figure",
+    "occurrence_id": "bnbc:2020:p06:figure:6.7.10:at:pdf-0588-line-0005-char-0030",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Second independently numbered figure caption shares an extracted line with the first; both visible source labels are definitions."
+  },
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 5,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.7.10:at:pdf-0588-line-0005-char-0030",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.7.10",
+  "official_reference_id": "bnbc:2020:p06:figure:6.7.10",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 588,
+  "raw_line_sha256": "79a4a36452dff31ce65b7ffc9abc6e8ab5041079680fd3753691ec33719e82a0",
+  "raw_page": "raw/part-06/page-0588.json",
+  "raw_page_sha256": "6db097eb27433942f4ef3f573151603a8c71affd9d90385c00491ae34a992976",
+  "raw_text": "Figure 6.7.9 Shear failure of Figure 6.7.10 Plastic hinge developed in a confined",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0588-l0005-4017c64c5fc9.png",
+    "pdf_page": 588,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "e8a5a9525fa1d1d838793985b6dd37e5cd3960cc0c734913e5cc4c3ba6712d35",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.11.3"
+  ],
+  "text_offset": 30
+}

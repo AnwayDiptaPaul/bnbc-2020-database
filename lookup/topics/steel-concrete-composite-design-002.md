@@ -1,0 +1,42 @@
+# steel-concrete-composite-design
+
+- [Columns with multiple built-up shapes](../records/d9/d932528126d2626e776217a9c39a0f7a65b8d20aaf65f905d1d98d3e80a6ebc9.json) · `bnbc:2020:p06:chapter:13:clause:13.2.1.6.4`
+- [Combined Axial Force and Flexure](../records/01/016fce23bee5a524a43cc12db90bcbf7ca2949c9f7a4d91209a65c784b1588f0.json) · `bnbc:2020:p06:chapter:13:clause:13.3.5`
+- [Composite beams](../records/ca/caf8ab02a0aa78c5467c356bed37502d4a2de086525f64179647952efa02eff4.json) · `bnbc:2020:p06:chapter:13:clause:13.5.5.2`
+- [Composite Connections](../records/f8/f8f2cce3e81c60db33a915c0d3e98293de39b74b1f7650878a2aab6f35d9895f.json) · `bnbc:2020:p06:chapter:13:clause:13.4`
+- [Composite floor and roof slabs](../records/bd/bd9c6ab048ea379b0cc5c6d3a93531fc32ec4525be559fa17ba7490879c22b6c.json) · `bnbc:2020:p06:chapter:13:clause:13.5.5.1`
+- [Composite Members](../records/22/2215c047306008d567ce396bab5ce143cb84bed283ad25b93e6b9fe9b23476de.json) · `bnbc:2020:p06:chapter:13:clause:13.5.5`
+- [Composite Steel Plate Shear Walls (C-SPW)](../records/b3/b3c980c9f8cf87519bfa8731275c885c55a9dfb6376ba4b3e0e8d2ed0e30e377.json) · `bnbc:2020:p06:chapter:13:clause:13.5.6`
+- [Compressive strength](../records/86/865e6bc5fe9ef62c3dac04164de1563555c750f53cb001e08c84bae6288b3392.json) · `bnbc:2020:p06:chapter:13:clause:13.2.1.2`
+- [Compressive strength](../records/8e/8e69d3fbb77c5fbd2e684259153857af28cfa45381b4d3de635b023bffab652d.json) · `bnbc:2020:p06:chapter:13:clause:13.2.2.2`
+- [Concrete and steel reinforcement](../records/7f/7f845fff7e25992df099342ee1eaf5ac887b10ecccb3d5cb7237bc5c0390bc62.json) · `bnbc:2020:p06:chapter:13:clause:13.5.4.2`
+- [Concrete filled composite columns](../records/42/428856362ca49a6caccba548c1c0e0c895cae8e0236c867e7c6ec378abda5e6b.json) · `bnbc:2020:p06:chapter:13:clause:13.5.5.4`
+- [Concrete Filled Hollow Structural Section](../records/67/6707b26a5b6c984210f9f5f38b4dfaaa01f322c6fdbc045c526ad1eda8563081.json) · `bnbc:2020:p06:chapter:13:clause:13.2.2`
+- [Deck ribs oriented parallel to steel beam](../records/39/390c19a4f35d9a81237f6234f1ddc37346791aabb599eecad96342f1e4c112b8.json) · `bnbc:2020:p06:chapter:13:clause:13.3.2.3.3`
+- [Deck ribs oriented perpendicular to steel beam](../records/de/deec2dd8fe3906dfd2097ba074dca5eec2daf046ddafdf35554988f7dd021147.json) · `bnbc:2020:p06:chapter:13:clause:13.3.2.3.2`
+- [Deflections](../records/38/38d4a01317a13cf9a9b4ec7db680ff862dd777361398ff844c1c5ff881364760.json) · `bnbc:2020:p06:chapter:13:clause:13.3.1.1`
+- [Design effective width of concrete](../records/ee/ee992f500be01ac5f49d1b692919e25a6ee729f910a09b10b799ed4545c1b095.json) · `bnbc:2020:p06:chapter:13:clause:13.3.1.2`
+- [Design of Composite Axial Members](../records/c5/c54f6a6526a0f36280abbcde03f7d41d64461e70336ae5c26d03fc921d0f2f03.json) · `bnbc:2020:p06:chapter:13:clause:13.2`
+- [Design of Composite Flexural Members](../records/e3/e373949b8e2fda30a0137b6c8c286ff720bdd81323f579a4cbdb72b448d99d2a.json) · `bnbc:2020:p06:chapter:13:clause:13.3`
+- [Detailing requirements](../records/76/768fd701884c54b2f1890840b30e037879390abb3a8abafd2a9627d3b2845a08.json) · `bnbc:2020:p06:chapter:13:clause:13.2.1.6`
+- [Detailing requirements](../records/f0/f0df466edb08c1c9c8e3774b1d6a3aa166b2d7b08876f292ed720df22727d08c.json) · `bnbc:2020:p06:chapter:13:clause:13.2.2.6`
+- [Detailing requirements](../records/b4/b4854d7586853477337aefa163b456d0e85cebf7903f5c1e0da4150dac932653.json) · `bnbc:2020:p06:chapter:13:clause:13.5.6.2.2`
+- [Encased Composite Columns](../records/02/02f8f21f6e0643ac82e3fdbebfeb9d80edceba221b8159a22787629ad7a1994b.json) · `bnbc:2020:p06:chapter:13:clause:13.2.1`
+- [Flexural Strength of Concrete-Encased and Filled Members](../records/16/16f675e1c65d32bfa8908bc1497d8a0d0428314ec8464008c839c36016ed85c0.json) · `bnbc:2020:p06:chapter:13:clause:13.3.4`
+- [General](../records/09/0987995b6c8e595b23002ab51fe427a96b005537245887334cc6f1a21d19c93d.json) · `bnbc:2020:p06:chapter:13:clause:13.1`
+- [General](../records/7b/7bb2f1a3cd08d243ca4c9e3715bc9c1ea39665c663e6be8799f26cdc5c5dc820.json) · `bnbc:2020:p06:chapter:13:clause:13.3.1`
+- [General](../records/6a/6a08990865a2169e1939d16f8f5a5c157ff860d6bccb89cca46c7ae74f3aba59.json) · `bnbc:2020:p06:chapter:13:clause:13.3.2.3.1`
+- [General](../records/57/57879a7f9d4a16ec5e2473deb70141f1c7a40973600a08e5d70d1945c6dc1ddb.json) · `bnbc:2020:p06:chapter:13:clause:13.3.3.1`
+- [General](../records/55/557a1616e2b5b8a5342241766934653935ccf799431965053db88771f1977eea.json) · `bnbc:2020:p06:chapter:13:clause:13.4.1`
+- [General Provisions](../records/66/6659f2fb8cb61b619a90637d10b798e49e524dcca89d6a05ed6313bac41984c9.json) · `bnbc:2020:p06:chapter:13:clause:13.1.3`
+- [Lateral ties](../records/33/33b9a4e8547860cd038946fd3aa79c8cd005216252eb50c2364a81658cbc8ab6.json) · `bnbc:2020:p06:chapter:13:clause:13.2.1.6.2`
+- [Load transfer](../records/15/159334cababb77c3503c82438be30c87bd34540740a20966ca78ca0f930c0320.json) · `bnbc:2020:p06:chapter:13:clause:13.2.1.5`
+- [Load transfer](../records/51/518fea2890910d4ac42c46977cc168dda4edd1fb427724a0fce541b98265fbbf.json) · `bnbc:2020:p06:chapter:13:clause:13.2.2.5`
+- [Load transfer for negative moment](../records/5d/5da4c00a43b51c46c5e1aa20dda4ca827c8d9de778bc4dcc1c0d1de0ff9c894d.json) · `bnbc:2020:p06:chapter:13:clause:13.3.2.4.2`
+- [Load transfer for positive moment](../records/40/402b152ac55f6b6b0c579aba2acb41560b2ee606b93cfe40b12b1d53bddc04c1.json) · `bnbc:2020:p06:chapter:13:clause:13.3.2.4.1`
+- [Loads, Load Combinations, and Nominal Strengths](../records/96/96ff1a1343d57668a855ad79597d37bb0de1a5a8b64496859dceb39a0e2f1947.json) · `bnbc:2020:p06:chapter:13:clause:13.5.3`
+- [Longitudinal bars](../records/94/9444c72f1bea6d50b897d61b83f9195b1333b4b0e8b57ef9193cdc9836c6566f.json) · `bnbc:2020:p06:chapter:13:clause:13.2.1.6.1`
+- [Material Limitations](../records/a0/a03484f69cf74e9028a11e396d80d32d542fad1f2dcb447db306107127e64e7c.json) · `bnbc:2020:p06:chapter:13:clause:13.1.2`
+- [Materials](../records/9f/9ff33f9886747a932e7f11f59fa7d417c88d7bc6c1ffcdda3fb54f705ace7d7c.json) · `bnbc:2020:p06:chapter:13:clause:13.5.4`
+- [Negative flexural strength](../records/99/99adc712ea48156f87a6e431e16eebd1e5ff7b7c6d700198351f531866ee1a0f.json) · `bnbc:2020:p06:chapter:13:clause:13.3.2.2`
+- [Nominal strength of composite sections](../records/1c/1c61a5356447856de9c661c88ffbe8fa8f3809f84b0cc446a41f947ccd285c37.json) · `bnbc:2020:p06:chapter:13:clause:13.1.3.2`

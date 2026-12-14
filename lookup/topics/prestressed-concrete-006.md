@@ -1,0 +1,42 @@
+# prestressed-concrete
+
+- [Losses of Prestress](../records/8a/8a9087204e4a7f5a40adced1c665c794d96994cf4716bcb1b9f54f4a469010a3.json) · `bnbc:2020:p06:chapter:9:clause:9.6`
+- [Maintenance Record](../records/0b/0b2f7d9aa9ace660c3758ee6c5452ae910112111e47bbc9ae9c82eba778f43c5.json) · `bnbc:2020:p06:chapter:9:clause:9.24`
+- [Material Properties for Design](../records/fa/fab0a2aacdad7d4b2d4b68fd05fce33d33b8a2ec7dddd1c0b5eb1311defcfad1.json) · `bnbc:2020:p06:chapter:9:clause:9.4.5`
+- [Materials](../records/5b/5bf7ba43d38c6c52f574341d287d196639a3361eceb8f0baf240f2f2c471fa48.json) · `bnbc:2020:p06:chapter:9:clause:9.16.2`
+- [Materials](../records/25/25dfbb3dde9cf581607308f9fecef6168c6bbf936c537157c4d8eaa11b76a3f7.json) · `bnbc:2020:p06:chapter:9:clause:9.19`
+- [Materials for grout shall conform to Sections 9.20.3.3 to 9.20.3.5.](../records/77/771f023498700659069d6b514c4955d79ed0ecfbb0aca88e508c7adbc989fee6.json) · `bnbc:2020:p06:chapter:9:clause:9.20.3.2`
+- [Materials forming the structure should not reach unexpected limit](../records/5f/5f2c7d760e29b0423a8e602eb6cd655e78396eb5e470f683981e71ce845cbe9f.json) · `bnbc:2020:p06:chapter:9:clause:9.21.2`
+- [Materials-related energy consumption and CO2 discharges should be](../records/bd/bdedcdd578b27796e98d3d521bc9387d62df7053fbf00a6aa2d933347a188825.json) · `bnbc:2020:p06:chapter:9:clause:9.21.3`
+- [Maximum usable strain at extreme concrete compression fiber shall be](../records/32/32742f2550b52e356d4df9011a274cbe5b25561c7e3d61cb54bcfc6d8a0bec73.json) · `bnbc:2020:p06:chapter:9:clause:9.4.2.4`
+- [Members with average compressive stress in concrete less than 1.6](../records/c5/c51962898e352c6c749e74262f9efd92143620536355dfa5910cbdc7cfb7467b.json) · `bnbc:2020:p06:chapter:9:clause:9.11.2.1`
+- [Method and item of recording](../records/77/77c811a02522f6cda5811b1a26de1a2bd966f99b635a092ff79c126be84cb45b.json) · `bnbc:2020:p06:chapter:9:clause:9.27.5.3`
+- [Methods and materials](../records/55/554b558e8c35ce5f81fd1a1e00e434c0a0f463298dfc2eed0354959cfca49bd5.json) · `bnbc:2020:p06:chapter:9:clause:9.27.3.3`
+- [Methods and materials](../records/8b/8b3628b11e7d1d81c801b7c0ae804109a07641a487d7efa26524a4a2da7e1111.json) · `bnbc:2020:p06:chapter:9:clause:9.27.4.3`
+- [Minimum Bonded Reinforcement](../records/be/bed3949f23547ba84517dc916243d00ab489ad50190a44d3b023f07f637214ec.json) · `bnbc:2020:p06:chapter:9:clause:9.9.4`
+- [Minimum length of bonded reinforcement required by Sections 9.9.4.2](../records/b4/b4678da7cdc8a2c492bab8b4b8bc35affb64d92a5bc8bf031fd92e460a1d01c5.json) · `bnbc:2020:p06:chapter:9:clause:9.9.4.5`
+- [Mixing and Pumping of Grout](../records/9d/9d2ba7e62bcc176dfc04279fedd13269a9773751120fc5405051279a7bf4a1af.json) · `bnbc:2020:p06:chapter:9:clause:9.20.5`
+- [Modulus of Elasticity, (cid:3)(cid:2): Modulus of elasticity, (cid:3)(cid:2) for concrete shall be](../records/0a/0ae0dbf1b2201c0c435656c4800b13e0566acad23f8db5bb6fc4ed26f39273fd.json) · `bnbc:2020:p06:chapter:9:clause:9.4.5.3`
+- [Modulus of elasticity, (cid:3)(cid:4) : Where it is not possible to ascertain the](../records/42/424018f4c7dc7b3fbb9cf9ba89d3339972b5fa8d5dc94c13c83df216755c8f35.json) · `bnbc:2020:p06:chapter:9:clause:9.4.5.8`
+- [Modulus of elasticity, (cid:3)(cid:4): Where it is not possible to ascertain the](../records/9d/9d174d6cfea471b3ea53aed17e948e365f8ae0f0380fcbb81f560fd831756739.json) · `bnbc:2020:p06:chapter:9:clause:9.4.5.6`
+- [Modulus of Rupture, (cid:6)(cid:7): Modulus of rupture, (cid:6)(cid:7) for concrete shall be](../records/d5/d5b7efb0a214e41f0a808270a8ba142644ea36e358c7a2fa73754ed800e57a87.json) · `bnbc:2020:p06:chapter:9:clause:9.4.5.4`
+- [Moments used to compute required strength shall be the sum of the](../records/80/8043f6258ee6823457640078e9e0940f5ec66ec9e9a9b18791d450853249e022.json) · `bnbc:2020:p06:chapter:9:clause:9.10.3`
+- [Monitoring](../records/8b/8b262b645b9023edff6ecb5fdab5ee1b81f96bac82abac358b30a120cf75acf6.json) · `bnbc:2020:p06:chapter:9:clause:9.26`
+- [Nominal Material Strengths](../records/68/684d57e642917f7bfb19510481259e84db62f6eb0843b441fc3b44a97e5c9862.json) · `bnbc:2020:p06:chapter:9:clause:9.13.5`
+- [Non prestressed reinforcement conforming to Sec 5.3 Chapter 5 of this](../records/40/401a26b8f90156fdad40fdeada3a450c68ab9b90bd4785362aae162399f8fbf5.json) · `bnbc:2020:p06:chapter:9:clause:9.8.3`
+- [Notation and Symbols](../records/9f/9f0021eba35d98dc5e039caea895b1ba6d1ae866a1b355e0aed19d43471f2b68.json) · `bnbc:2020:p06:chapter:9:clause:9.3.2`
+- [of prestressed slabs with loads and load combinations required](../records/48/489997adb76672a09f7aa0db8a29cd4572ff8094a46647538af18e7d45dde91e.json) · `bnbc:2020:p06:chapter:9:clause:9.12.2`
+- [Partial Factors](../records/84/847976153fc67933653d117a8fd08dcc48a26d438c78f6b16810eac15b570e3d.json) · `bnbc:2020:p06:chapter:9:clause:9.18.3`
+- [Performance at service load conditions shall be determined by elastic](../records/77/77dd0c6956d5487d10db3f9554258439bf7c24e9a38557e88d3ca6c394417855.json) · `bnbc:2020:p06:chapter:9:clause:9.10.2`
+- [Performance Requirement of Material](../records/84/84c429225dff00bb9b29759708be2b2009b6ebba1e348263facf8dd9832da419.json) · `bnbc:2020:p06:chapter:9:clause:9.21`
+- [Performance Requirement Of Prestressed Concrete Design](../records/11/112291f8e432100ad3bb4b60ea37129b70de34ee97c714ad98ff6814f66c2770.json) · `bnbc:2020:p06:chapter:9:clause:9.18`
+- [Performance Verification Method](../records/71/71356bedcf9c09158e0808b7409107fab714d4cd412017406624616de1738e7c.json) · `bnbc:2020:p06:chapter:9:clause:9.18.2`
+- [Permissible Stresses in Prestressing Steel](../records/be/bec714cb5dc3901d7a57291874fce9c43504240e740db4fd7fc517e2264da7fa.json) · `bnbc:2020:p06:chapter:9:clause:9.5.4`
+- [Portland cement shall conform to Sec 9.19.1.](../records/f2/f2c95d21e6e7b09c30a5754b3a9e03679f4ef22398d164ccb580f10843bf4166.json) · `bnbc:2020:p06:chapter:9:clause:9.20.3.3`
+- [Post-Tensioned Tendon Anchorage ones](../records/68/6874d5b050cd9ffcaf5589a94bb45a79c64723ce106bb4a1084b07462318cee4.json) · `bnbc:2020:p06:chapter:9:clause:9.13`
+- [Post-tensioning Anchorages and Couplers](../records/ef/ef595bbc324021fca6b26a10916526af6c5e9af7ea936338ae93b9ee4807e364.json) · `bnbc:2020:p06:chapter:9:clause:9.20.8`
+- [Post-tensioning Ducts](../records/ef/efd3cfc1b5677c0c0baf61003cd76e506f575df77019b936bf3fe4994969b2fc.json) · `bnbc:2020:p06:chapter:9:clause:9.20.2`
+- [Preparation and execution](../records/5e/5ef0c7b35c2eb0e43a8c4768a7a58bc6b4ac605cc20dc3121489780052bbde96.json) · `bnbc:2020:p06:chapter:9:clause:9.27.3.2`
+- [Preparation and execution](../records/dc/dc3ef89157b2210cfd20d4fdd8b3d189cfe8e65bc445203ffe5a6c69013685e9.json) · `bnbc:2020:p06:chapter:9:clause:9.27.4.2`
+- [Preservation](../records/f9/f943bc8ac549eef61a57467ff6ef5529d3982016c667bf4f85720a93cb7ed494.json) · `bnbc:2020:p06:chapter:9:clause:9.27.5.2`
+- [Prestressed Concrete Members Subject to Combined Flexure and Axial](../records/b5/b5fc2655197e61b10b51761a92ff2517368695bef419b2bd37217ad442f0e2b1.json) · `bnbc:2020:p06:chapter:9:clause:9.11.1`

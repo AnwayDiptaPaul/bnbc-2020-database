@@ -1,0 +1,1 @@
+- [Shear capacity of footings in the vicinity of concentrated loads or reactions is](../../../records/8d/8d9d331d90f54b9c67d6c2f0db7319c1c0748e9442a616963789b57200166b03.json) · PDF 1255

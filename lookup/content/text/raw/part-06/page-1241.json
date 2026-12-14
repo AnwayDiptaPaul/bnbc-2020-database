@@ -1,0 +1,2349 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4289\n(iv) When shear reinforcement consists of a single bar or a single group of parallel\nbars, all bent up at the same distance from the support,\nV V s\nA\nv\n\nf dsin\nc\n\n(6.J.22)\ns\nWhere shall not exceed 0.133 fb d\nc w\n(;−;4)\n(v) When shear reinforcement consists of a series of parallel bent-up bars or groups\nof parallel bent-up bars at different distances from the support, required area\nshall be computed by Eq. 6.J.21.\n(vi) Only the centre three-quarters of the inclined portion of any longitudinal bent\nbar shall be considered effective for shear reinforcement.\n(vii) When more than one type of shear reinforcement is used to reinforce the same\nportion of member, required area shall be computed as the sum of the various\ntypes separately. In such computations, shall be included only once.\n;4\n(viii) Value of shall not exceed 0.365 fb d\nc w\n(;−;4)\nJ.2.7.5 Combined shear and torsion\n(a) Torsion effects shall be included with shear and flexure where torsional moment\n  A\nexceeds 0.023 f x2y.Otherwise, torsion may be neglected. For calculation of \nc\nx2y, see Sec J.2.7.3(f).\n(b) If torsional moment T in a member is required to maintain equilibrium, the member\nshall be designed to carry that torsional moment in accordance with (c) to (j) below.\n(c) In a statically indeterminate structure where reduction of torsional moment in a\nmember can occur due to redistribution of internal forces, maximum torsional\n \nmoment may be reduced to 0.06 f x2y.\nc\n(i) In such case the corresponding adjusted moments and shears in adjoining\nmembers shall be used in design.\n(ii) In lieu of exact analysis, torsional loading from a slab shall be taken uniformly\ndistributed along the member.\n(d) Sections located less than a distance d from face of support may be designed for the\nsame torsional moment T as that computed at a distance d.\n(e) Torsional Moment Strength\nDesign of cross-section subject to torsion shall be based on\nT  T  T (6.J.23)\nc s\nBNBC 2020 Part VI Appendix",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.93502,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.93502,
+            83.8923
+          ],
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20214289"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4289"
+    },
+    {
+      "bbox": [
+        143.99964,
+        99.40891,
+        485.97236,
+        109.28291
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99964,
+            99.40891,
+            485.97236,
+            109.28291
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(iv)Whenshearreinforcementconsistsofasinglebarorasinglegroupofparallel"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "(iv) When shear reinforcement consists of a single bar or a single group of parallel"
+    },
+    {
+      "bbox": [
+        161.99538,
+        113.44891,
+        380.33781,
+        123.32321
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99538,
+            113.44891,
+            380.33781,
+            123.32321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "bars,allbentupatthesamedistancefromthesupport,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 46,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "bars, all bent up at the same distance from the support,"
+    },
+    {
+      "bbox": [
+        228.9599,
+        126.16196,
+        264.05884,
+        137.78596
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            228.9599,
+            126.16196,
+            231.90596,
+            137.78596
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 11.624,
+          "text": ""
+        },
+        {
+          "bbox": [
+            230.87796,
+            128.32837,
+            236.24759,
+            137.13337
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 8.805,
+          "text": "V"
+        },
+        {
+          "bbox": [
+            239.51941,
+            128.36359,
+            244.34417,
+            137.16859
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 8.805,
+          "text": ""
+        },
+        {
+          "bbox": [
+            245.51902,
+            128.32837,
+            250.88865,
+            137.13337
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 8.805,
+          "text": "V"
+        },
+        {
+          "bbox": [
+            255.7199,
+            126.16196,
+            258.66596,
+            137.78596
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 11.624,
+          "text": ""
+        },
+        {
+          "bbox": [
+            260.6402,
+            128.32837,
+            264.05884,
+            137.13337
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 8.805,
+          "text": "s"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 8.805
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 8.805
+        },
+        {
+          "characters": 2,
+          "font": "VYVCCJ+Symbol",
+          "size": 11.624
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "V V s"
+    },
+    {
+      "bbox": [
+        209.03943,
+        134.20837,
+        214.40906,
+        143.01337
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            209.03943,
+            134.20837,
+            214.40906,
+            143.01337
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 8.805,
+          "text": "A"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 8.805
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "A"
+    },
+    {
+      "bbox": [
+        214.07884,
+        138.21694,
+        217.005,
+        144.81994
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.07884,
+            138.21694,
+            217.005,
+            144.81994
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.603,
+          "text": "v"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.603
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "v"
+    },
+    {
+      "bbox": [
+        220.91882,
+        134.24359,
+        225.74358,
+        143.04859
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            220.91882,
+            134.24359,
+            225.74358,
+            143.04859
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 8.805,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 8.805
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": ""
+    },
+    {
+      "bbox": [
+        232.79918,
+        141.16837,
+        255.29581,
+        149.97337
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            232.79918,
+            141.16837,
+            244.27386,
+            149.97337
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 8.805,
+          "text": "fd"
+        },
+        {
+          "bbox": [
+            245.0399,
+            141.16837,
+            255.29581,
+            149.97337
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 8.805,
+          "text": "sin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 8.805
+        },
+        {
+          "characters": 2,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 8.805
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "f dsin"
+    },
+    {
+      "bbox": [
+        251.03948,
+        132.21694,
+        253.96564,
+        138.81994
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            251.03948,
+            132.21694,
+            253.96564,
+            138.81994
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.603,
+          "text": "c"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.603
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "c"
+    },
+    {
+      "bbox": [
+        254.94163,
+        141.2041,
+        263.49241,
+        150.00845
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            254.94163,
+            141.2041,
+            263.49241,
+            150.00845
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 8.80436,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 8.80436
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": ""
+    },
+    {
+      "bbox": [
+        453.9582,
+        133.36921,
+        484.59954,
+        143.24321
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            453.9582,
+            133.36921,
+            484.59954,
+            143.24321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(6.J.22)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "(6.J.22)"
+    },
+    {
+      "bbox": [
+        236.27958,
+        145.05694,
+        238.84326,
+        151.65994
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            236.27958,
+            145.05694,
+            238.84326,
+            151.65994
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.603,
+          "text": "s"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.603
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "s"
+    },
+    {
+      "bbox": [
+        162.00055,
+        152.91747,
+        354.21354,
+        163.28321
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00055,
+            153.40921,
+            294.36805,
+            163.28321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "Whereshallnotexceed"
+        },
+        {
+          "bbox": [
+            303.24164,
+            153.48018,
+            324.16208,
+            162.80517
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.325,
+          "text": "0.133"
+        },
+        {
+          "bbox": [
+            331.68102,
+            153.48018,
+            334.26844,
+            162.80517
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.325,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            336.5999,
+            152.91747,
+            338.8988,
+            162.24248
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 9.325,
+          "text": ""
+        },
+        {
+          "bbox": [
+            339.48058,
+            153.48018,
+            354.21354,
+            162.80517
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.325,
+          "text": "bd"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.325
+        },
+        {
+          "characters": 19,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 3,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.325
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 9.325
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "Where shall not exceed 0.133 fb d"
+    },
+    {
+      "bbox": [
+        335.03993,
+        157.52721,
+        348.98976,
+        164.60121
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            335.03993,
+            157.52721,
+            348.98976,
+            164.60121
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.074,
+          "text": "cw"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.074
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "c w"
+    },
+    {
+      "bbox": [
+        191.16104,
+        161.03358,
+        227.93544,
+        171.59358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            191.16104,
+            161.03358,
+            221.50241,
+            171.59358
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "(;−;"
+        },
+        {
+          "bbox": [
+            219.00104,
+            163.22958,
+            222.81159,
+            170.78958
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "4"
+        },
+        {
+          "bbox": [
+            223.56136,
+            161.03358,
+            227.93544,
+            171.59358
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": ")"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 5,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "(;−;4)"
+    },
+    {
+      "bbox": [
+        144.00054,
+        173.44921,
+        485.86483,
+        183.32321
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00054,
+            173.44921,
+            485.86483,
+            183.32321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(v)Whenshearreinforcementconsistsofaseriesofparallelbent-upbarsorgroups"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "(v) When shear reinforcement consists of a series of parallel bent-up bars or groups"
+    },
+    {
+      "bbox": [
+        161.99973,
+        187.36911,
+        486.0457,
+        197.24321
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99973,
+            187.36911,
+            486.0457,
+            197.24321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "ofparallelbent-upbarsatdifferentdistancesfromthesupport,requiredarea"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "of parallel bent-up bars at different distances from the support, required area"
+    },
+    {
+      "bbox": [
+        161.9999,
+        201.40911,
+        292.26077,
+        211.28311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.9999,
+            201.40911,
+            292.26077,
+            211.28311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "shallbecomputedbyEq.6.J.21."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "shall be computed by Eq. 6.J.21."
+    },
+    {
+      "bbox": [
+        144.00016,
+        221.44911,
+        485.97205,
+        231.32311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00016,
+            221.44911,
+            485.97205,
+            231.32311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(vi)Onlythecentrethree-quartersoftheinclinedportionofanylongitudinalbent"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "(vi) Only the centre three-quarters of the inclined portion of any longitudinal bent"
+    },
+    {
+      "bbox": [
+        161.99491,
+        235.36911,
+        390.17671,
+        245.24311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99491,
+            235.36911,
+            390.17671,
+            245.24311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "barshallbeconsideredeffectiveforshearreinforcement."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "bar shall be considered effective for shear reinforcement."
+    },
+    {
+      "bbox": [
+        144.00016,
+        255.40911,
+        485.80762,
+        265.28311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00016,
+            255.40911,
+            485.80762,
+            265.28311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(vii)Whenmorethanonetypeofshearreinforcementisusedtoreinforcethesame"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "(vii) When more than one type of shear reinforcement is used to reinforce the same"
+    },
+    {
+      "bbox": [
+        161.99491,
+        269.44911,
+        485.86551,
+        279.32311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99491,
+            269.44911,
+            485.86551,
+            279.32311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "portionofmember,requiredareashallbecomputedasthesumofthevarious"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "portion of member, required area shall be computed as the sum of the various"
+    },
+    {
+      "bbox": [
+        161.9999,
+        283.36911,
+        444.54186,
+        293.24311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.9999,
+            283.36911,
+            444.54186,
+            293.24311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "typesseparately.Insuchcomputations,shallbeincludedonlyonce."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "types separately. In such computations, shall be included only once."
+    },
+    {
+      "bbox": [
+        321.72085,
+        290.99348,
+        329.61163,
+        301.55348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            321.72085,
+            290.99348,
+            328.30831,
+            301.55348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": ";"
+        },
+        {
+          "bbox": [
+            325.80109,
+            293.18948,
+            329.61163,
+            300.74948
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": ";4"
+    },
+    {
+      "bbox": [
+        144.00116,
+        302.12861,
+        369.48752,
+        313.28311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00116,
+            302.68911,
+            338.06334,
+            313.28311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(viii)Valueofshallnotexceed0.365"
+        },
+        {
+          "bbox": [
+            346.20033,
+            302.68911,
+            348.94008,
+            312.56311
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.874,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            351.36003,
+            302.12861,
+            353.79427,
+            312.00261
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 9.874,
+          "text": ""
+        },
+        {
+          "bbox": [
+            354.24013,
+            302.68911,
+            369.48752,
+            312.56311
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.874,
+          "text": "bd"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 3,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.874
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 9.874
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "(viii) Value of shall not exceed 0.365 fb d"
+    },
+    {
+      "bbox": [
+        349.68069,
+        307.14727,
+        364.08993,
+        314.55228
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            349.68069,
+            307.14727,
+            364.08993,
+            314.55228
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.405,
+          "text": "cw"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.405
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "c w"
+    },
+    {
+      "bbox": [
+        203.75967,
+        311.03348,
+        240.53407,
+        321.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            203.75967,
+            311.03348,
+            234.10104,
+            321.59348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "(;−;"
+        },
+        {
+          "bbox": [
+            231.59967,
+            313.22948,
+            235.41022,
+            320.78948
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "4"
+        },
+        {
+          "bbox": [
+            236.15999,
+            311.03348,
+            240.53407,
+            321.59348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": ")"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 5,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "(;−;4)"
+    },
+    {
+      "bbox": [
+        126.00102,
+        335.44911,
+        274.32647,
+        345.32311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00102,
+            335.44911,
+            274.32647,
+            345.32311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "J.2.7.5Combinedshearandtorsion"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "J.2.7.5 Combined shear and torsion"
+    },
+    {
+      "bbox": [
+        126.0009,
+        355.36911,
+        475.89268,
+        367.03988
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            356.47988,
+            137.47456,
+            367.03988
+          ],
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56,
+          "text": "(a)"
+        },
+        {
+          "bbox": [
+            144.00063,
+            355.36911,
+            475.89268,
+            365.24311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "Torsioneffectsshallbeincludedwithshearandflexurewheretorsionalmoment"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 3,
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "(a) Torsion effects shall be included with shear and flexure where torsional moment"
+    },
+    {
+      "bbox": [
+        180.4799,
+        362.99348,
+        485.79219,
+        381.48342
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            180.4799,
+            364.48242,
+            221.53341,
+            381.48342
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 17.001,
+          "text": ""
+        },
+        {
+          "bbox": [
+            479.52093,
+            362.99348,
+            485.79219,
+            373.55348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "A"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 2,
+          "font": "VYVCCJ+Symbol",
+          "size": 17.001
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "  A"
+    },
+    {
+      "bbox": [
+        144.00163,
+        367.95765,
+        485.82325,
+        383.99376
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00163,
+            369.40911,
+            175.5528,
+            379.28311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "exceeds"
+        },
+        {
+          "bbox": [
+            182.52087,
+            370.29014,
+            203.36751,
+            379.80614
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.516,
+          "text": "0.023"
+        },
+        {
+          "bbox": [
+            209.88018,
+            370.29014,
+            212.52061,
+            379.80614
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.516,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            214.6799,
+            369.8482,
+            217.02589,
+            379.3642
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 9.516,
+          "text": ""
+        },
+        {
+          "bbox": [
+            220.4399,
+            368.13276,
+            231.72731,
+            383.99376
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 15.861,
+          "text": ""
+        },
+        {
+          "bbox": [
+            232.68096,
+            370.29014,
+            236.89803,
+            379.80614
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.516,
+          "text": "x"
+        },
+        {
+          "bbox": [
+            237.47958,
+            367.95765,
+            241.0413,
+            375.09465
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 7.137,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            242.39913,
+            370.29014,
+            246.61621,
+            379.80614
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.516,
+          "text": "y"
+        },
+        {
+          "bbox": [
+            246.2399,
+            370.29014,
+            248.61438,
+            379.80614
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.516,
+          "text": "."
+        },
+        {
+          "bbox": [
+            249.83997,
+            369.40911,
+            479.79637,
+            379.28311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "Otherwise,torsionmaybeneglected.Forcalculationof"
+        },
+        {
+          "bbox": [
+            483.35944,
+            369.44861,
+            485.82325,
+            379.32261
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 9.874,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 7.137
+        },
+        {
+          "characters": 6,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.516
+        },
+        {
+          "characters": 55,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 3,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.516
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 9.516
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 9.874
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 15.861
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "exceeds 0.023 f x2y.Otherwise, torsion may be neglected. For calculation of "
+    },
+    {
+      "bbox": [
+        213.11987,
+        374.55765,
+        216.28268,
+        381.69465
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            213.11987,
+            374.55765,
+            216.28268,
+            381.69465
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.137,
+          "text": "c"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.137
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "c"
+    },
+    {
+      "bbox": [
+        145.0799,
+        383.07499,
+        245.82239,
+        394.98243
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            145.0799,
+            383.19143,
+            153.47091,
+            394.98243
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 11.791,
+          "text": ""
+        },
+        {
+          "bbox": [
+            155.88096,
+            384.92711,
+            159.01616,
+            392.00111
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.074,
+          "text": "x"
+        },
+        {
+          "bbox": [
+            160.1999,
+            383.07499,
+            162.84786,
+            388.38099
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 5.306,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            164.6399,
+            384.92711,
+            167.7751,
+            392.00111
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.074,
+          "text": "y"
+        },
+        {
+          "bbox": [
+            169.67985,
+            383.44911,
+            172.14366,
+            393.32311
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.874,
+          "text": ","
+        },
+        {
+          "bbox": [
+            174.71996,
+            383.44911,
+            245.82239,
+            393.32311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "seeSecJ.2.7.3(f)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 5.306
+        },
+        {
+          "characters": 17,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 2,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.074
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.874
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 11.791
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "x2y, see Sec J.2.7.3(f)."
+    },
+    {
+      "bbox": [
+        126.0,
+        402.43988,
+        485.79349,
+        413.24311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            402.43988,
+            137.95401,
+            412.99988
+          ],
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56,
+          "text": "(b)"
+        },
+        {
+          "bbox": [
+            143.99974,
+            403.36911,
+            485.79349,
+            413.24311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "IftorsionalmomentTinamemberisrequiredtomaintainequilibrium,themember"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 3,
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "(b) If torsional moment T in a member is required to maintain equilibrium, the member"
+    },
+    {
+      "bbox": [
+        144.00078,
+        417.40911,
+        479.57449,
+        427.28311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00078,
+            417.40911,
+            479.57449,
+            427.28311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "shallbedesignedtocarrythattorsionalmomentinaccordancewith(c)to(j)below."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "shall be designed to carry that torsional moment in accordance with (c) to (j) below."
+    },
+    {
+      "bbox": [
+        126.00016,
+        436.51988,
+        485.80777,
+        447.32311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00016,
+            436.51988,
+            136.87381,
+            447.07988
+          ],
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56,
+          "text": "(c)"
+        },
+        {
+          "bbox": [
+            143.9999,
+            437.44911,
+            485.80777,
+            447.32311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "Inastaticallyindeterminatestructurewherereductionoftorsionalmomentina"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 3,
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "(c) In a statically indeterminate structure where reduction of torsional moment in a"
+    },
+    {
+      "bbox": [
+        143.9999,
+        451.36901,
+        485.96953,
+        461.24311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            451.36901,
+            485.96953,
+            461.24311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "membercanoccurduetoredistributionofinternalforces,maximumtorsional"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "member can occur due to redistribution of internal forces, maximum torsional"
+    },
+    {
+      "bbox": [
+        254.2799,
+        460.48232,
+        294.87328,
+        477.48332
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            254.2799,
+            460.48232,
+            294.87328,
+            477.48332
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 17.001,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "VYVCCJ+Symbol",
+          "size": 17.001
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": " "
+    },
+    {
+      "bbox": [
+        143.9999,
+        463.95755,
+        325.98341,
+        479.99366
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            465.40901,
+            252.72507,
+            475.28301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "momentmaybereducedto"
+        },
+        {
+          "bbox": [
+            256.56018,
+            466.29004,
+            273.49782,
+            475.80604
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.516,
+          "text": "0.06"
+        },
+        {
+          "bbox": [
+            282.72087,
+            466.29004,
+            285.36129,
+            475.80604
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.516,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            287.6399,
+            465.8481,
+            289.98589,
+            475.3641
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 9.516,
+          "text": ""
+        },
+        {
+          "bbox": [
+            293.6399,
+            464.13266,
+            304.9273,
+            479.99366
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 15.861,
+          "text": ""
+        },
+        {
+          "bbox": [
+            307.20152,
+            466.29004,
+            311.41859,
+            475.80604
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.516,
+          "text": "x"
+        },
+        {
+          "bbox": [
+            312.1203,
+            463.95755,
+            315.68202,
+            471.09455
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 7.137,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            317.15971,
+            466.29004,
+            321.37678,
+            475.80604
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.516,
+          "text": "y"
+        },
+        {
+          "bbox": [
+            323.5196,
+            465.40901,
+            325.98341,
+            475.28301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 7.137
+        },
+        {
+          "characters": 4,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.516
+        },
+        {
+          "characters": 21,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 3,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.516
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 9.516
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 15.861
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "moment may be reduced to 0.06 f x2y."
+    },
+    {
+      "bbox": [
+        285.9601,
+        470.55755,
+        289.1229,
+        477.69455
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            285.9601,
+            470.55755,
+            289.1229,
+            477.69455
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.137,
+          "text": "c"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.137
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "c"
+    },
+    {
+      "bbox": [
+        144.00033,
+        485.44901,
+        485.87658,
+        495.32301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00033,
+            485.44901,
+            485.87658,
+            495.32301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(i)Insuchcasethecorrespondingadjustedmomentsandshearsinadjoining"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "(i) In such case the corresponding adjusted moments and shears in adjoining"
+    },
+    {
+      "bbox": [
+        161.99937,
+        499.36901,
+        294.05908,
+        509.24301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99937,
+            499.36901,
+            294.05908,
+            509.24301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "membersshallbeusedindesign."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "members shall be used in design."
+    },
+    {
+      "bbox": [
+        144.00016,
+        519.40901,
+        485.99935,
+        529.28301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00016,
+            519.40901,
+            485.99935,
+            529.28301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(ii)Inlieuofexactanalysis,torsionalloadingfromaslabshallbetakenuniformly"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 43,
+      "margin_candidate": null,
+      "text": "(ii) In lieu of exact analysis, torsional loading from a slab shall be taken uniformly"
+    },
+    {
+      "bbox": [
+        161.9999,
+        533.44901,
+        281.81869,
+        543.32301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.9999,
+            533.44901,
+            281.81869,
+            543.32301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "distributedalongthemember."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 44,
+      "margin_candidate": null,
+      "text": "distributed along the member."
+    },
+    {
+      "bbox": [
+        125.99943,
+        552.43978,
+        485.80648,
+        563.24301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99943,
+            552.43978,
+            137.95313,
+            562.99978
+          ],
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56,
+          "text": "(d)"
+        },
+        {
+          "bbox": [
+            143.99917,
+            553.36901,
+            485.80648,
+            563.24301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "Sectionslocatedlessthanadistancedfromfaceofsupportmaybedesignedforthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 3,
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 45,
+      "margin_candidate": null,
+      "text": "(d) Sections located less than a distance d from face of support may be designed for the"
+    },
+    {
+      "bbox": [
+        143.99917,
+        567.40901,
+        378.05761,
+        577.28301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99917,
+            567.40901,
+            378.05761,
+            577.28301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "sametorsionalmomentTasthatcomputedatadistanced."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 47,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 46,
+      "margin_candidate": null,
+      "text": "same torsional moment T as that computed at a distance d."
+    },
+    {
+      "bbox": [
+        126.00016,
+        586.51978,
+        255.00502,
+        597.32301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00016,
+            586.51978,
+            137.71381,
+            597.07978
+          ],
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56,
+          "text": "(e)"
+        },
+        {
+          "bbox": [
+            143.9999,
+            587.44901,
+            255.00502,
+            597.32301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "TorsionalMomentStrength"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 3,
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 47,
+      "margin_candidate": null,
+      "text": "(e) Torsional Moment Strength"
+    },
+    {
+      "bbox": [
+        143.9999,
+        607.36901,
+        380.28288,
+        617.24301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            607.36901,
+            380.28288,
+            617.24301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "Designofcross-sectionsubjecttotorsionshallbebasedon"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 48,
+      "margin_candidate": null,
+      "text": "Design of cross-section subject to torsion shall be based on"
+    },
+    {
+      "bbox": [
+        199.08237,
+        627.0925,
+        484.59999,
+        637.28301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            199.08237,
+            627.0925,
+            204.27664,
+            636.4525
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.36,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            209.8799,
+            627.12994,
+            215.00878,
+            636.48994
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 9.36,
+          "text": ""
+        },
+        {
+          "bbox": [
+            218.5223,
+            627.0925,
+            223.71657,
+            636.4525
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.36,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            232.3199,
+            627.12994,
+            237.44878,
+            636.48994
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 9.36,
+          "text": ""
+        },
+        {
+          "bbox": [
+            240.48223,
+            627.0925,
+            245.67651,
+            636.4525
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.36,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            453.95882,
+            627.40901,
+            484.59999,
+            637.28301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(6.J.23)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 3,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.36
+        },
+        {
+          "characters": 2,
+          "font": "VYVCCJ+Symbol",
+          "size": 9.36
+        }
+      ],
+      "line": 49,
+      "margin_candidate": null,
+      "text": "T  T  T (6.J.23)"
+    },
+    {
+      "bbox": [
+        224.64139,
+        631.3294,
+        249.56772,
+        638.3494
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            224.64139,
+            631.3294,
+            249.56772,
+            638.3494
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.02,
+          "text": "cs"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.02
+        }
+      ],
+      "line": 50,
+      "margin_candidate": null,
+      "text": "c s"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.00301,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.00301,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIAppendix"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 51,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Appendix"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 1241,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4289  (iv) When shear reinforcement consists of a single bar or a single group of parallel bars, all bent up at the same distance from the support,   sindfsVVAscv (6.J.22) Where (;−;4) shall not exceed   dbfwc133.0 (v) When shear reinforcement consists of a series of parallel bent-up bars or groups of parallel bent-up bars at different distances from the support, required area shall be computed by Eq. 6.J.21. (vi) Only the centre three-quarters of the inclined portion of any longitudinal bent bar shall be considered effective for shear reinforcement.  (vii) When more than one type of shear reinforcement is used to reinforce the same portion of member, required area shall be computed as the sum of the various types separately. In such computations, ;4 shall be included only once.  (viii) Value of (;−;4)   shall not exceed dbfwc365.0    J.2.7.5 Combined shear and torsion  (a) Torsion effects shall be included with shear and flexure where torsional moment A exceeds .023.02yxfcOtherwise, torsion may be neglected. For calculation of yx2, see Sec J.2.7.3(f). (b) If torsional moment T in a member is required to maintain equilibrium, the member shall be designed to carry that torsional moment in accordance with (c) to (j) below.  (c) In a statically indeterminate structure where reduction of torsional moment in a member can occur due to redistribution of internal forces, maximum torsional moment may be reduced toyxfc206.0. (i) In such case the corresponding adjusted moments and shears in adjoining members shall be used in design.  (ii) In lieu of exact analysis, torsional loading from a slab shall be taken uniformly distributed along the member.  (d) Sections located less than a distance d from face of support may be designed for the same torsional moment T as that computed at a distance d. (e) Torsional Moment Strength  Design of cross-section subject to torsion shall be based on  scTTT                (6.J.23) BNBC 2020Part VIAppendix",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4289\n(iv) When shear reinforcement consists of a single bar or a single group of parallel\nbars, all bent up at the same distance from the support,\nV V s\nA\nv\n\nf dsin\nc\n\n(6.J.22)\ns\nWhere shall not exceed 0.133 fb d\nc w\n(;−;4)\n(v) When shear reinforcement consists of a series of parallel bent-up bars or groups\nof parallel bent-up bars at different distances from the support, required area\nshall be computed by Eq. 6.J.21.\n(vi) Only the centre three-quarters of the inclined portion of any longitudinal bent\nbar shall be considered effective for shear reinforcement.\n(vii) When more than one type of shear reinforcement is used to reinforce the same\nportion of member, required area shall be computed as the sum of the various\ntypes separately. In such computations, shall be included only once.\n;4\n(viii) Value of shall not exceed 0.365 fb d\nc w\n(;−;4)\nJ.2.7.5 Combined shear and torsion\n(a) Torsion effects shall be included with shear and flexure where torsional moment\n  A\nexceeds 0.023 f x2y.Otherwise, torsion may be neglected. For calculation of \nc\nx2y, see Sec J.2.7.3(f).\n(b) If torsional moment T in a member is required to maintain equilibrium, the member\nshall be designed to carry that torsional moment in accordance with (c) to (j) below.\n(c) In a statically indeterminate structure where reduction of torsional moment in a\nmember can occur due to redistribution of internal forces, maximum torsional\n \nmoment may be reduced to 0.06 f x2y.\nc\n(i) In such case the corresponding adjusted moments and shears in adjoining\nmembers shall be used in design.\n(ii) In lieu of exact analysis, torsional loading from a slab shall be taken uniformly\ndistributed along the member.\n(d) Sections located less than a distance d from face of support may be designed for the\nsame torsional moment T as that computed at a distance d.\n(e) Torsional Moment Strength\nDesign of cross-section subject to torsion shall be based on\nT  T  T (6.J.23)\nc s\nBNBC 2020 Part VI Appendix",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

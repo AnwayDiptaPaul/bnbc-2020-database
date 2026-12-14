@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    221.9999,
+    617.0215,
+    395.32246,
+    626.9815
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 20,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.11.12:at:pdf-1063-line-0020-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.11.12",
+  "official_reference_id": "bnbc:2020:p06:figure:6.11.12",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1063,
+  "raw_line_sha256": "2ee0583b2583493c8c352e43a78256369497b646ec94d4caa498b3ecf69d173f",
+  "raw_page": "raw/part-06/page-1063.json",
+  "raw_page_sha256": "07f60ded21189c5f8fca967519cd0a398ee340f814e3acdd2d7324d9afe2f888",
+  "raw_text": "Figure 6.11.12 Web beam configurations",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1063-l0020-0c51dfdf59b2.png",
+    "pdf_page": 1063,
+    "pixel_bbox": [
+      438,
+      1017,
+      1411,
+      1881
+    ],
+    "pixels": [
+      973,
+      864
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "755a85a8a17fef9392994acfa82551057e3157bce42f4c8879ad8bd02291e493",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    146.28,
+    339.0,
+    470.28,
+    626.9815
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:11:clause:11.14.3"
+  ],
+  "text_offset": 0
+}

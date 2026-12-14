@@ -1,0 +1,1 @@
+- [All compression members, with or without flexure, shall be proportioned using](../../../records/a9/a97be1aba56384a3060437904adf16e0d359160e750868e64273040b9508dd71.json) · PDF 1246

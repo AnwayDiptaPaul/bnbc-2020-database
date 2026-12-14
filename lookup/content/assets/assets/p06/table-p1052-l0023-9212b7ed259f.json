@@ -1,0 +1,386 @@
+{
+  "bbox": [
+    125.9999,
+    504.9415,
+    279.94853,
+    514.9015
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 23,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.11.17:at:pdf-1052-line-0023-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.11.17",
+  "official_reference_id": "bnbc:2020:p06:table:6.11.17",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1052,
+  "raw_line_sha256": "25a03c141e90da110940750831165d8304be2b4e705367b81bb75d05a650c6b1",
+  "raw_page": "raw/part-06/page-1052.json",
+  "raw_page_sha256": "b46e130b510595bff98ec2f56ad38b7f929bccf6ead886be5cae80762b26cc6c",
+  "raw_text": "Table 6.11.17: Bolt Diameter Factor",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p1052-l0023-9212b7ed259f.png",
+    "pdf_page": 1052,
+    "pixel_bbox": [
+      361,
+      1460,
+      1506,
+      1914
+    ],
+    "pixels": [
+      1145,
+      454
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "0fd3ca205463862f39b0833dde1d0655e20746eb1e07b92d8ddacad158503ad1",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    486.9415,
+    501.84,
+    637.7015
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:11:clause:11.9.2.2.3"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.9999,
+        504.9415,
+        150.33777,
+        514.9015
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.88413,
+        504.9415,
+        186.31527,
+        514.9015
+      ],
+      "text": "6.11.17:"
+    },
+    {
+      "bbox": [
+        188.88508,
+        504.9415,
+        206.59944,
+        514.9015
+      ],
+      "text": "Bolt"
+    },
+    {
+      "bbox": [
+        209.16925,
+        504.9415,
+        248.98763,
+        514.9015
+      ],
+      "text": "Diameter"
+    },
+    {
+      "bbox": [
+        251.53399,
+        504.9415,
+        279.94853,
+        514.9015
+      ],
+      "text": "Factor"
+    },
+    {
+      "bbox": [
+        136.68057,
+        527.7415,
+        176.49895,
+        537.7015
+      ],
+      "text": "Diameter"
+    },
+    {
+      "bbox": [
+        179.04531,
+        527.7415,
+        187.39579,
+        537.7015
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        189.9656,
+        527.7415,
+        207.79993,
+        537.7015
+      ],
+      "text": "Bolt"
+    },
+    {
+      "bbox": [
+        225.24298,
+        527.7415,
+        265.06127,
+        537.7015
+      ],
+      "text": "Diameter"
+    },
+    {
+      "bbox": [
+        267.60773,
+        527.7415,
+        296.02227,
+        537.7015
+      ],
+      "text": "Factor"
+    },
+    {
+      "bbox": [
+        313.8014,
+        527.7415,
+        353.62038,
+        537.7015
+      ],
+      "text": "Diameter"
+    },
+    {
+      "bbox": [
+        356.16736,
+        527.7415,
+        364.51795,
+        537.7015
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        367.08775,
+        527.7415,
+        384.92208,
+        537.7015
+      ],
+      "text": "Bolt"
+    },
+    {
+      "bbox": [
+        405.60326,
+        527.7415,
+        445.42164,
+        537.7015
+      ],
+      "text": "Diameter"
+    },
+    {
+      "bbox": [
+        447.968,
+        527.7415,
+        476.38253,
+        537.7015
+      ],
+      "text": "Factor"
+    },
+    {
+      "bbox": [
+        160.68088,
+        539.2615,
+        183.7925,
+        549.2215
+      ],
+      "text": "(mm)"
+    },
+    {
+      "bbox": [
+        253.56407,
+        539.1415,
+        267.79066,
+        551.6215
+      ],
+      "text": "(d)"
+    },
+    {
+      "bbox": [
+        337.68155,
+        539.2615,
+        360.79317,
+        549.2215
+      ],
+      "text": "(mm)"
+    },
+    {
+      "bbox": [
+        433.92434,
+        539.1415,
+        448.14994,
+        551.6215
+      ],
+      "text": "(d)"
+    },
+    {
+      "bbox": [
+        261.96008,
+        544.8733,
+        264.47601,
+        551.3533
+      ],
+      "text": "r"
+    },
+    {
+      "bbox": [
+        442.31936,
+        544.8733,
+        444.83529,
+        551.3533
+      ],
+      "text": "r"
+    },
+    {
+      "bbox": [
+        169.7999,
+        562.1815,
+        174.73906,
+        572.1415
+      ],
+      "text": "6"
+    },
+    {
+      "bbox": [
+        251.88325,
+        562.1815,
+        269.42293,
+        572.1415
+      ],
+      "text": "5.70"
+    },
+    {
+      "bbox": [
+        344.40728,
+        562.1815,
+        354.38667,
+        572.1415
+      ],
+      "text": "20"
+    },
+    {
+      "bbox": [
+        432.25101,
+        562.1815,
+        449.79069,
+        572.1415
+      ],
+      "text": "3.05"
+    },
+    {
+      "bbox": [
+        167.2799,
+        582.7015,
+        177.25929,
+        592.6615
+      ],
+      "text": "10"
+    },
+    {
+      "bbox": [
+        251.88342,
+        582.7015,
+        269.4231,
+        592.6615
+      ],
+      "text": "3.60"
+    },
+    {
+      "bbox": [
+        344.40745,
+        582.7015,
+        354.38684,
+        592.6615
+      ],
+      "text": "22"
+    },
+    {
+      "bbox": [
+        432.25117,
+        582.7015,
+        449.79085,
+        592.6615
+      ],
+      "text": "3.00"
+    },
+    {
+      "bbox": [
+        167.2799,
+        603.2215,
+        177.25929,
+        613.1815
+      ],
+      "text": "12"
+    },
+    {
+      "bbox": [
+        251.88342,
+        603.2215,
+        269.4231,
+        613.1815
+      ],
+      "text": "3.35"
+    },
+    {
+      "bbox": [
+        344.40745,
+        603.2215,
+        354.38684,
+        613.1815
+      ],
+      "text": "25"
+    },
+    {
+      "bbox": [
+        432.25117,
+        603.2215,
+        449.79085,
+        613.1815
+      ],
+      "text": "2.90"
+    },
+    {
+      "bbox": [
+        167.2799,
+        623.7415,
+        177.25929,
+        633.7015
+      ],
+      "text": "16"
+    },
+    {
+      "bbox": [
+        251.88342,
+        623.7415,
+        269.4231,
+        633.7015
+      ],
+      "text": "3.15"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

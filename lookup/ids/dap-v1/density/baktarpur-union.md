@@ -1,0 +1,1 @@
+- [Area-based FAR · Rupganj and Kaliganj unions › Baktarpur Union · Rupganj and Kal](../../../records/61/61b4b0999b750d0f5cac94ed2e2275aa9079419c7cc52900c3ccd00a8891648a.json) · PDF 497

@@ -1,0 +1,42 @@
+# bnbc-part-08
+
+- [Air-Conditioning, Heating And Ventilation](../records/59/594a6c13f8b3dda54f00100a5f7bc2f5ad2e85738b4150dbba4348e3239ba00b.json) · `bnbc:2020:p08:chapter:2:unit:2`
+- [BNBC part-08 PDF page 1](../records/16/16756ab052e8f2c8ee0d79825c0c311483d4488dab1d25e32deaabb647193393.json) · `bnbc:2020:p08:pdf:0001`
+- [BNBC part-08 PDF page 10](../records/fb/fbc555f2afa852c41b099d67047c310872627deb523536f210feafd472198105.json) · `bnbc:2020:p08:pdf:0010`
+- [BNBC part-08 PDF page 100](../records/9f/9f976fe88d2c6a0d0908af4ff01405349190df3437de613f54edb8c79da5c09f.json) · `bnbc:2020:p08:pdf:0100`
+- [BNBC part-08 PDF page 101](../records/55/551b30d4204c38481f95ae479a4b107d3edb5f214cc50426190b4604afd4eb97.json) · `bnbc:2020:p08:pdf:0101`
+- [BNBC part-08 PDF page 102](../records/79/79320d81de320ae3cc3321ecaac0169fa0a70bfe581276ee01279b3d9afd460c.json) · `bnbc:2020:p08:pdf:0102`
+- [BNBC part-08 PDF page 103](../records/1a/1a7c6885bb2ec5add1e30af35e34d926439c745c79706a424f26362aabfa9515.json) · `bnbc:2020:p08:pdf:0103`
+- [BNBC part-08 PDF page 104](../records/ba/ba18f273c2903238c56584efaeaec9d5ee2c35651730ab9b516a34e65e85822a.json) · `bnbc:2020:p08:pdf:0104`
+- [BNBC part-08 PDF page 105](../records/ec/eca199402a87c65915ee3a098853940b287cc345e4a3b24cb62f444fae1b3e3e.json) · `bnbc:2020:p08:pdf:0105`
+- [BNBC part-08 PDF page 106](../records/66/66a4eeb36be680d25c512e0e311fc07f67542711abf9fc5cc7d6f33d80febd67.json) · `bnbc:2020:p08:pdf:0106`
+- [BNBC part-08 PDF page 107](../records/2b/2b6d0ac83a8e6c50ddd489106d50878abc43b82297479a0503735723c162727a.json) · `bnbc:2020:p08:pdf:0107`
+- [BNBC part-08 PDF page 108](../records/ce/ce6bd368f7575999ba7816ba4c3b7b80cc7c49f2ba11cd5dd05a313b0671c69e.json) · `bnbc:2020:p08:pdf:0108`
+- [BNBC part-08 PDF page 109](../records/21/212709e65a965406ae027108bfaf3f13fbfeedc58105fb97e58adb89103ded78.json) · `bnbc:2020:p08:pdf:0109`
+- [BNBC part-08 PDF page 11](../records/c9/c9cee07c43398e1de04977e46dcc3eaca668fca812631f215898359a2e69bca2.json) · `bnbc:2020:p08:pdf:0011`
+- [BNBC part-08 PDF page 110](../records/0d/0dd5ac84ea1c053608a3eacad889a6b57b3366512c8f20543337911fed268cf6.json) · `bnbc:2020:p08:pdf:0110`
+- [BNBC part-08 PDF page 111](../records/f5/f586ed287fd6d0c6c19f24370e52c2540d1713da54c88e53a10c5b076c534a12.json) · `bnbc:2020:p08:pdf:0111`
+- [BNBC part-08 PDF page 112](../records/b1/b1a6cc30b89f6cb64988b192c6560ea8dda2669f7602c85235dd2bd5378032bf.json) · `bnbc:2020:p08:pdf:0112`
+- [BNBC part-08 PDF page 113](../records/ae/aec809d2fe52ef4bdf4d54f511caf07d8746058a9e3157bce1ac590701d7d955.json) · `bnbc:2020:p08:pdf:0113`
+- [BNBC part-08 PDF page 114](../records/68/68b24d20459fb686dc4975ffb6b81b009f9be0e3c304dafddd141bfc0ba171c7.json) · `bnbc:2020:p08:pdf:0114`
+- [BNBC part-08 PDF page 115](../records/7b/7b548b3418605725a092ea318c92920c4f90dcd065b9d3676de28331f6220029.json) · `bnbc:2020:p08:pdf:0115`
+- [BNBC part-08 PDF page 116](../records/11/11d66a5cb7f41a8291ee45e2ac49bbb88a9dab786a52edced826900c49cf2e10.json) · `bnbc:2020:p08:pdf:0116`
+- [BNBC part-08 PDF page 117](../records/4d/4d87c33f30f8d2208938adaf60997a1243093759042cf7facd184e11b7564f1b.json) · `bnbc:2020:p08:pdf:0117`
+- [BNBC part-08 PDF page 118](../records/67/6711b1ef85f380113c05939a92dc1db8a4d85461eeef8ee0a7207168d9daf205.json) · `bnbc:2020:p08:pdf:0118`
+- [BNBC part-08 PDF page 119](../records/a7/a7161d6ec5884fb1de8bd2fb599c071785e8d581850d55ba3f8d3fc61357b588.json) · `bnbc:2020:p08:pdf:0119`
+- [BNBC part-08 PDF page 12](../records/7d/7d944f2a39f41b0eeffeedfbc9a886f1e08c1aa099392764e8da0cc3533a2e65.json) · `bnbc:2020:p08:pdf:0012`
+- [BNBC part-08 PDF page 120](../records/43/43a45099dd6d69e60a851a6168ea27d0005f5f4e24b99b1d3704b1a493cce73c.json) · `bnbc:2020:p08:pdf:0120`
+- [BNBC part-08 PDF page 121](../records/5f/5f8df3c7a2d72688507a80208b1b3fdd3172036d494eb59db9cb2c596e0d4977.json) · `bnbc:2020:p08:pdf:0121`
+- [BNBC part-08 PDF page 122](../records/61/61ea722a38bc28aa43d62843bba42e59132b94c7d49ffb28d480a81a6dc0d337.json) · `bnbc:2020:p08:pdf:0122`
+- [BNBC part-08 PDF page 123](../records/7a/7ae0d7c1310a489789e3a063993063369542f59ce33d8a93ac51a6e8b319ca0b.json) · `bnbc:2020:p08:pdf:0123`
+- [BNBC part-08 PDF page 124](../records/1a/1af8a8bc6223a4efb0df88982501b7b0c661ea281908bee112fe8e3990efee64.json) · `bnbc:2020:p08:pdf:0124`
+- [BNBC part-08 PDF page 125](../records/a8/a8ebc3a0b751bec6a83faef347ce37b8f4cd3b95e5117ce41ecc436da3631f27.json) · `bnbc:2020:p08:pdf:0125`
+- [BNBC part-08 PDF page 126](../records/bb/bbdfb621f042008b787cb6baec505995beadb8991a8c17e3d147bbf94a6a6bad.json) · `bnbc:2020:p08:pdf:0126`
+- [BNBC part-08 PDF page 127](../records/38/38bed8967606c37ab43eb7901daf8a41cd23e458a4a7ea67999506d66d5668c6.json) · `bnbc:2020:p08:pdf:0127`
+- [BNBC part-08 PDF page 128](../records/5c/5c982acadfb46b168b48dff8a1b100b264c6e6d375334ed695a91ebad2e96706.json) · `bnbc:2020:p08:pdf:0128`
+- [BNBC part-08 PDF page 129](../records/99/991ab2ef8d3501c74359487f5cf286e1630069a6d7750ec25f01e8a0a5809d7b.json) · `bnbc:2020:p08:pdf:0129`
+- [BNBC part-08 PDF page 13](../records/00/00b8480de73733c01f1aef7d6bd454d7ff96882857561eb570adf20de8a58dfd.json) · `bnbc:2020:p08:pdf:0013`
+- [BNBC part-08 PDF page 130](../records/7d/7d5c056c122b6cc992329235c0d52e16ff57c7d7b6d95c6e3e46be24756a7d1d.json) · `bnbc:2020:p08:pdf:0130`
+- [BNBC part-08 PDF page 131](../records/f3/f3aa0b8043fef33fd25ba73e34007a6806827af7690e03f98a8af0d401319722.json) · `bnbc:2020:p08:pdf:0131`
+- [BNBC part-08 PDF page 132](../records/95/950b8726cca3e58cfd4518355b4fb8c1d28e3a274d1a188a332a9b13ad733dcd.json) · `bnbc:2020:p08:pdf:0132`
+- [BNBC part-08 PDF page 133](../records/3a/3a5a76e295e6fcddd91976108502dda91099560383879fcbf5f9ab17e0e34790.json) · `bnbc:2020:p08:pdf:0133`

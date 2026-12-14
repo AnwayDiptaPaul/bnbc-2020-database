@@ -1,0 +1,1 @@
+- [IMRF · Intermediate Moment Resisting Frame](../../../records/74/7404583a58f894cd1e7318f855ba56ab1149b1aae609a150c2335448c2ee4b0f.json) · PDF 14

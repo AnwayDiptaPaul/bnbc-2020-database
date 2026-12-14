@@ -1,0 +1,1 @@
+- [Community facilities consist of two components :](../../../records/1b/1b36a22f9c98ae9d0deecdcc29712778793a51d6b86c5197c0a516632f877100.json) · PDF 173

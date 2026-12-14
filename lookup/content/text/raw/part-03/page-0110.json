@@ -1,0 +1,1111 @@
+{
+  "clean_text": "2726 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nUse or Occupancy Brief Description Occupancy\nClass/Sub-class\nLiquor stores, package F\nLivestock Storage, more than six castles H\nSlaughtering or preparation for G\npacking\nLoan offices E\nLocksmith shops F\nLodging See residential A\nLuggage Manufacture G\nStores F\nLumber Processing or woodwork, bulk G\nSales, Limited as to lot area G\nSales, Unlimited G\nYard, Limited as to lot area G\nYard, Unlimited G\nM\nMachine Shops including tool, die or pattern G\nmaking\nTools manufacture G\nMachinery Manufacture or repair, Heavy G or J depending on\nmaterial and process\nMiscellaneous or electrical equipment G or J depending on\nmaterial and process\nRental or sales establishments F\nRepair shops F\nMachines, business (See business machines)\nMadrasa (See institution)\nManure storage H\nMarkets Retail, including meat (See mercantile) F\nWholesale, produce or meat F\n(See mercantile)\nMasseurs F\nBNBC 2020 Part III Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25666,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25666,
+            83.8923
+          ],
+          "font": "YTOGNG+SutonnyMJ",
+          "size": 12.0,
+          "text": "2726evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "YTOGNG+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "2726 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        138.3599,
+        100.1817,
+        463.37768,
+        110.1417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            138.3599,
+            100.1817,
+            463.37768,
+            110.1417
+          ],
+          "font": "CHWDUO+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "UseorOccupancyBriefDescriptionOccupancy"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 39,
+          "font": "CHWDUO+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Use or Occupancy Brief Description Occupancy"
+    },
+    {
+      "bbox": [
+        406.68711,
+        112.1817,
+        472.24801,
+        122.1417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            406.68711,
+            112.1817,
+            472.24801,
+            122.1417
+          ],
+          "font": "CHWDUO+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Class/Sub-class"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "CHWDUO+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Class/Sub-class"
+    },
+    {
+      "bbox": [
+        131.3999,
+        129.5817,
+        442.33576,
+        139.5417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            129.5817,
+            442.33576,
+            139.5417
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Liquorstores,packageF"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "Liquor stores, package F"
+    },
+    {
+      "bbox": [
+        131.3999,
+        147.1017,
+        443.14558,
+        157.0617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            147.1017,
+            443.14558,
+            157.0617
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "LivestockStorage,morethansixcastlesH"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "Livestock Storage, more than six castles H"
+    },
+    {
+      "bbox": [
+        233.9999,
+        164.5016,
+        443.14289,
+        174.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            233.9999,
+            164.5016,
+            443.14289,
+            174.5816
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "SlaughteringorpreparationforG"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "Slaughtering or preparation for G"
+    },
+    {
+      "bbox": [
+        233.99491,
+        177.5816,
+        265.61469,
+        187.5416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            233.99491,
+            177.5816,
+            265.61469,
+            187.5416
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "packing"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "packing"
+    },
+    {
+      "bbox": [
+        131.3999,
+        195.1016,
+        442.5222,
+        205.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            195.1016,
+            442.5222,
+            205.0616
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "LoanofficesE"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 12,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Loan offices E"
+    },
+    {
+      "bbox": [
+        131.3999,
+        212.5016,
+        442.33576,
+        222.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            212.5016,
+            442.33576,
+            222.4616
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "LocksmithshopsF"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "Locksmith shops F"
+    },
+    {
+      "bbox": [
+        131.3999,
+        230.0216,
+        443.14558,
+        239.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            230.0216,
+            443.14558,
+            239.9816
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "LodgingSeeresidentialA"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "Lodging See residential A"
+    },
+    {
+      "bbox": [
+        131.3999,
+        247.5416,
+        443.14558,
+        257.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            247.5416,
+            443.14558,
+            257.5016
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "LuggageManufactureG"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 19,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "Luggage Manufacture G"
+    },
+    {
+      "bbox": [
+        233.9999,
+        265.0616,
+        442.33307,
+        275.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            233.9999,
+            265.0616,
+            442.33307,
+            275.0216
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "StoresF"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "Stores F"
+    },
+    {
+      "bbox": [
+        131.3999,
+        282.5816,
+        443.14558,
+        292.5416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            282.5816,
+            443.14558,
+            292.5416
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "LumberProcessingorwoodwork,bulkG"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "Lumber Processing or woodwork, bulk G"
+    },
+    {
+      "bbox": [
+        233.9999,
+        300.1016,
+        443.14289,
+        310.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            233.9999,
+            300.1016,
+            443.14289,
+            310.0616
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Sales,LimitedastolotareaG"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "Sales, Limited as to lot area G"
+    },
+    {
+      "bbox": [
+        233.9999,
+        317.5016,
+        443.14289,
+        327.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            233.9999,
+            317.5016,
+            443.14289,
+            327.4616
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Sales,UnlimitedG"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "Sales, Unlimited G"
+    },
+    {
+      "bbox": [
+        233.9999,
+        335.0216,
+        443.14289,
+        344.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            233.9999,
+            335.0216,
+            443.14289,
+            344.9816
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Yard,LimitedastolotareaG"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "Yard, Limited as to lot area G"
+    },
+    {
+      "bbox": [
+        233.9999,
+        352.5416,
+        443.14389,
+        362.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            233.9999,
+            352.5416,
+            443.14389,
+            362.5016
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Yard,UnlimitedG"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "Yard, Unlimited G"
+    },
+    {
+      "bbox": [
+        301.1999,
+        370.0616,
+        310.58428,
+        380.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            301.1999,
+            370.0616,
+            310.58428,
+            380.0216
+          ],
+          "font": "CHWDUO+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "M"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "CHWDUO+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "M"
+    },
+    {
+      "bbox": [
+        131.3999,
+        387.5816,
+        443.14558,
+        397.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            387.5816,
+            443.14558,
+            397.6616
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "MachineShopsincludingtool,dieorpatternG"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 39,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "Machine Shops including tool, die or pattern G"
+    },
+    {
+      "bbox": [
+        234.00258,
+        400.6616,
+        263.93737,
+        410.6216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            234.00258,
+            400.6616,
+            263.93737,
+            410.6216
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "making"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "making"
+    },
+    {
+      "bbox": [
+        233.9999,
+        418.0615,
+        443.14389,
+        428.0215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            233.9999,
+            418.0615,
+            443.14389,
+            428.0215
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "ToolsmanufactureG"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 17,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "Tools manufacture G"
+    },
+    {
+      "bbox": [
+        131.3999,
+        435.5815,
+        479.5836,
+        445.6615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            435.5815,
+            479.5836,
+            445.6615
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "MachineryManufactureorrepair,HeavyGorJdependingon"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 49,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "Machinery Manufacture or repair, Heavy G or J depending on"
+    },
+    {
+      "bbox": [
+        398.52739,
+        448.6615,
+        480.76746,
+        458.6215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            398.52739,
+            448.6615,
+            480.76746,
+            458.6215
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "materialandprocess"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "material and process"
+    },
+    {
+      "bbox": [
+        233.9999,
+        466.0615,
+        479.58092,
+        476.1415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            233.9999,
+            466.0615,
+            479.58092,
+            476.1415
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "MiscellaneousorelectricalequipmentGorJdependingon"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 49,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "Miscellaneous or electrical equipment G or J depending on"
+    },
+    {
+      "bbox": [
+        398.52471,
+        479.1415,
+        480.7646,
+        489.1015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            398.52471,
+            479.1415,
+            480.7646,
+            489.1015
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "materialandprocess"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "material and process"
+    },
+    {
+      "bbox": [
+        233.9999,
+        496.5415,
+        442.33307,
+        506.5015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            233.9999,
+            496.5415,
+            442.33307,
+            506.5015
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "RentalorsalesestablishmentsF"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "Rental or sales establishments F"
+    },
+    {
+      "bbox": [
+        233.9999,
+        514.0615,
+        442.33307,
+        524.0215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            233.9999,
+            514.0615,
+            442.33307,
+            524.0215
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "RepairshopsF"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 12,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "Repair shops F"
+    },
+    {
+      "bbox": [
+        131.3999,
+        531.5815,
+        331.63574,
+        541.5415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            531.5815,
+            331.63574,
+            541.5415
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Machines,business(Seebusinessmachines)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "Machines, business (See business machines)"
+    },
+    {
+      "bbox": [
+        131.3999,
+        549.1015,
+        298.0487,
+        559.0615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            549.1015,
+            298.0487,
+            559.0615
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Madrasa(Seeinstitution)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "Madrasa (See institution)"
+    },
+    {
+      "bbox": [
+        131.3999,
+        566.5015,
+        443.14558,
+        576.4615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            566.5015,
+            443.14558,
+            576.4615
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "ManurestorageH"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "Manure storage H"
+    },
+    {
+      "bbox": [
+        131.3999,
+        584.0215,
+        442.32704,
+        593.9815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            584.0215,
+            442.32704,
+            593.9815
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "MarketsRetail,includingmeat(Seemercantile)F"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 43,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "Markets Retail, including meat (See mercantile) F"
+    },
+    {
+      "bbox": [
+        233.9999,
+        601.5415,
+        442.33307,
+        611.6215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            233.9999,
+            601.5415,
+            442.33307,
+            611.6215
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Wholesale,produceormeatF"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "Wholesale, produce or meat F"
+    },
+    {
+      "bbox": [
+        233.9999,
+        614.6215,
+        299.71921,
+        624.5815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            233.9999,
+            614.6215,
+            299.71921,
+            624.5815
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "(Seemercantile)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "(See mercantile)"
+    },
+    {
+      "bbox": [
+        131.3999,
+        632.0215,
+        442.33576,
+        641.9815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            632.0215,
+            442.33576,
+            641.9815
+          ],
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96,
+          "text": "MasseursF"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "IVGXLX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "Masseurs F"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartIIIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 35,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part III Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 3,
+  "pdf_page": 110,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "2726 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 Use or Occupancy   Brief Description Occupancy Class/Sub-class Liquor stores, package   F Livestock Storage, more than six castles H Slaughtering or preparation for packing G Loan offices   E Locksmith shops   F Lodging See residential A Luggage  Manufacture G Stores F Lumber Processing or woodwork, bulk G Sales, Limited as to lot area  G Sales, Unlimited G Yard, Limited as to lot area G Yard, Unlimited G M Machine Shops including tool, die or pattern making G Tools manufacture G Machinery  Manufacture or repair, Heavy G or J depending on material and process Miscellaneous or electrical equipment G or J depending on material and process Rental or sales establishments F Repair shops F Machines,  business (See business machines)    Madrasa (See institution)   Manure storage   H Markets Retail, including meat (See mercantile) F Wholesale, produce or meat  (See mercantile) F Masseurs   F BNBC 2020Part IIIChapter 2",
+  "raw_text": "2726 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nUse or Occupancy Brief Description Occupancy\nClass/Sub-class\nLiquor stores, package F\nLivestock Storage, more than six castles H\nSlaughtering or preparation for G\npacking\nLoan offices E\nLocksmith shops F\nLodging See residential A\nLuggage Manufacture G\nStores F\nLumber Processing or woodwork, bulk G\nSales, Limited as to lot area G\nSales, Unlimited G\nYard, Limited as to lot area G\nYard, Unlimited G\nM\nMachine Shops including tool, die or pattern G\nmaking\nTools manufacture G\nMachinery Manufacture or repair, Heavy G or J depending on\nmaterial and process\nMiscellaneous or electrical equipment G or J depending on\nmaterial and process\nRental or sales establishments F\nRepair shops F\nMachines, business (See business machines)\nMadrasa (See institution)\nManure storage H\nMarkets Retail, including meat (See mercantile) F\nWholesale, produce or meat F\n(See mercantile)\nMasseurs F\nBNBC 2020 Part III Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p03",
+  "source_pdf": "Sources/BNBC_2020_Part-III.pdf",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "width": 612.0
+}

@@ -1,0 +1,530 @@
+{
+  "bbox": [
+    125.9999,
+    164.1417,
+    466.50044,
+    174.1017
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 6,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p08:table:8.1.21:at:pdf-0055-line-0006-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "8.1.21",
+  "official_reference_id": "bnbc:2020:p08:table:8.1.21",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 8,
+  "pdf_page": 55,
+  "raw_line_sha256": "bdb3775ab202ce35476915a18ccf8c4dfe6c18d9880f9d10f0454e5754e54fb4",
+  "raw_page": "raw/part-08/page-0055.json",
+  "raw_page_sha256": "071e4f6df90a295a69237034189185cbc15bf7ce2a009ca043e2e94cd274df49",
+  "raw_text": "Table 8.1.21: New introduced Colour Codes of Cables Following IEC Standards",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p08/table-p0055-l0006-a8da7b6794f5.png",
+    "pdf_page": 55,
+    "pixel_bbox": [
+      361,
+      438,
+      1506,
+      1407
+    ],
+    "pixels": [
+      1145,
+      969
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "8a093c8db9996ade2982a4d4c8fc3fbb835a8868f271f22f737a28c749741962",
+    "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p08",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "source_region_bbox": [
+    120.4,
+    146.1417,
+    501.84,
+    468.8215
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p08:chapter:1:clause:1.3.4.3"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.9999,
+        146.1417,
+        175.05,
+        151.0617
+      ],
+      "text": "Bangladesh."
+    },
+    {
+      "bbox": [
+        125.9999,
+        164.1417,
+        150.33787,
+        174.1017
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.88433,
+        164.1417,
+        181.39533,
+        174.1017
+      ],
+      "text": "8.1.21:"
+    },
+    {
+      "bbox": [
+        183.96514,
+        164.1417,
+        202.66272,
+        174.1017
+      ],
+      "text": "New"
+    },
+    {
+      "bbox": [
+        205.32566,
+        164.1417,
+        251.77746,
+        174.1017
+      ],
+      "text": "introduced"
+    },
+    {
+      "bbox": [
+        254.29047,
+        164.1417,
+        284.2685,
+        174.1017
+      ],
+      "text": "Colour"
+    },
+    {
+      "bbox": [
+        286.81486,
+        164.1417,
+        312.8826,
+        174.1017
+      ],
+      "text": "Codes"
+    },
+    {
+      "bbox": [
+        315.37565,
+        164.1417,
+        323.72613,
+        174.1017
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        326.29594,
+        164.1417,
+        355.1272,
+        174.1017
+      ],
+      "text": "Cables"
+    },
+    {
+      "bbox": [
+        357.61975,
+        164.1417,
+        399.922,
+        174.1017
+      ],
+      "text": "Following"
+    },
+    {
+      "bbox": [
+        402.51167,
+        164.1417,
+        420.12942,
+        174.1017
+      ],
+      "text": "IEC"
+    },
+    {
+      "bbox": [
+        422.67228,
+        164.1417,
+        466.50044,
+        174.1017
+      ],
+      "text": "Standards"
+    },
+    {
+      "bbox": [
+        167.64063,
+        184.5417,
+        187.68192,
+        194.5017
+      ],
+      "text": "Item"
+    },
+    {
+      "bbox": [
+        240.24243,
+        184.5417,
+        278.57389,
+        194.5017
+      ],
+      "text": "Pre-1977"
+    },
+    {
+      "bbox": [
+        281.16356,
+        184.5417,
+        298.23455,
+        194.5017
+      ],
+      "text": "IEE"
+    },
+    {
+      "bbox": [
+        320.04472,
+        184.5417,
+        358.37609,
+        194.5017
+      ],
+      "text": "Pre-2004"
+    },
+    {
+      "bbox": [
+        360.96576,
+        184.5417,
+        378.03674,
+        194.5017
+      ],
+      "text": "IEE"
+    },
+    {
+      "bbox": [
+        401.28687,
+        184.5417,
+        436.15893,
+        194.5017
+      ],
+      "text": "Current"
+    },
+    {
+      "bbox": [
+        438.72874,
+        184.5417,
+        456.46646,
+        194.5017
+      ],
+      "text": "IEC"
+    },
+    {
+      "bbox": [
+        131.3999,
+        207.3416,
+        171.94542,
+        217.3016
+      ],
+      "text": "Protective"
+    },
+    {
+      "bbox": [
+        174.49178,
+        207.3416,
+        194.46621,
+        217.3016
+      ],
+      "text": "earth"
+    },
+    {
+      "bbox": [
+        196.93591,
+        207.3416,
+        215.3667,
+        217.3016
+      ],
+      "text": "(PE)"
+    },
+    {
+      "bbox": [
+        257.05752,
+        207.3416,
+        281.46863,
+        217.3016
+      ],
+      "text": "Green"
+    },
+    {
+      "bbox": [
+        321.97929,
+        207.3416,
+        376.4452,
+        217.3016
+      ],
+      "text": "Green/yellow"
+    },
+    {
+      "bbox": [
+        401.76722,
+        207.3416,
+        456.23309,
+        217.3016
+      ],
+      "text": "Green/yellow"
+    },
+    {
+      "bbox": [
+        410.64233,
+        220.4216,
+        447.20554,
+        230.3816
+      ],
+      "text": "bi-colour"
+    },
+    {
+      "bbox": [
+        330.84024,
+        226.4216,
+        367.40345,
+        236.3816
+      ],
+      "text": "bi-colour"
+    },
+    {
+      "bbox": [
+        131.3949,
+        245.3816,
+        161.28775,
+        255.3416
+      ],
+      "text": "Neutral"
+    },
+    {
+      "bbox": [
+        163.80785,
+        245.3816,
+        177.67852,
+        255.3416
+      ],
+      "text": "(N)"
+    },
+    {
+      "bbox": [
+        257.64357,
+        245.3816,
+        280.97824,
+        255.3416
+      ],
+      "text": "Black"
+    },
+    {
+      "bbox": [
+        337.44566,
+        245.3816,
+        360.78033,
+        255.3416
+      ],
+      "text": "Black"
+    },
+    {
+      "bbox": [
+        419.5284,
+        245.3816,
+        438.34622,
+        255.3416
+      ],
+      "text": "Blue"
+    },
+    {
+      "bbox": [
+        131.39989,
+        264.3416,
+        156.82146,
+        274.3016
+      ],
+      "text": "Single"
+    },
+    {
+      "bbox": [
+        159.36302,
+        264.3416,
+        184.93206,
+        274.3016
+      ],
+      "text": "phase:"
+    },
+    {
+      "bbox": [
+        187.45206,
+        264.3416,
+        205.66987,
+        274.3016
+      ],
+      "text": "Line"
+    },
+    {
+      "bbox": [
+        208.21623,
+        264.3416,
+        221.00689,
+        274.3016
+      ],
+      "text": "(L)"
+    },
+    {
+      "bbox": [
+        261.24373,
+        264.3416,
+        277.25459,
+        274.3016
+      ],
+      "text": "Red"
+    },
+    {
+      "bbox": [
+        341.04581,
+        264.3416,
+        357.0567,
+        274.3016
+      ],
+      "text": "Red"
+    },
+    {
+      "bbox": [
+        415.32841,
+        264.3416,
+        442.49961,
+        274.3016
+      ],
+      "text": "Brown"
+    },
+    {
+      "bbox": [
+        131.3999,
+        277.4216,
+        183.48488,
+        287.3816
+      ],
+      "text": "Three-phase:"
+    },
+    {
+      "bbox": [
+        186.12495,
+        277.4216,
+        197.09562,
+        287.3816
+      ],
+      "text": "L1"
+    },
+    {
+      "bbox": [
+        131.3999,
+        296.3816,
+        183.48488,
+        306.3416
+      ],
+      "text": "Three-phase:"
+    },
+    {
+      "bbox": [
+        186.12495,
+        296.3816,
+        197.09562,
+        306.3416
+      ],
+      "text": "L2"
+    },
+    {
+      "bbox": [
+        254.64329,
+        296.3816,
+        284.14847,
+        306.3416
+      ],
+      "text": "Yellow"
+    },
+    {
+      "bbox": [
+        334.45268,
+        296.3816,
+        363.95775,
+        306.3416
+      ],
+      "text": "Yellow"
+    },
+    {
+      "bbox": [
+        417.24776,
+        296.3816,
+        440.58242,
+        306.3416
+      ],
+      "text": "Black"
+    },
+    {
+      "bbox": [
+        131.3999,
+        315.3416,
+        183.48478,
+        325.3016
+      ],
+      "text": "Three-phase:"
+    },
+    {
+      "bbox": [
+        186.12485,
+        315.3416,
+        197.09552,
+        325.3016
+      ],
+      "text": "L3"
+    },
+    {
+      "bbox": [
+        259.92324,
+        315.3416,
+        278.74106,
+        325.3016
+      ],
+      "text": "Blue"
+    },
+    {
+      "bbox": [
+        339.72533,
+        315.3416,
+        358.54315,
+        325.3016
+      ],
+      "text": "Blue"
+    },
+    {
+      "bbox": [
+        418.92756,
+        315.3416,
+        439.01845,
+        325.3016
+      ],
+      "text": "Grey"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

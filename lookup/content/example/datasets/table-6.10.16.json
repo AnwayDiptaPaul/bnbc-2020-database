@@ -1,0 +1,110 @@
+{
+  "label": "Table 6.10.16",
+  "pdf_page": 952,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/20/p0952.webp",
+  "columns": [
+    "temperature °C",
+    "NWC f′cm/f′c",
+    "LWC f′cm/f′c",
+    "Eam/Ec as printed",
+    "LWC εcu percent"
+  ],
+  "rows": [
+    [
+      20,
+      1,
+      1,
+      1,
+      0.25
+    ],
+    [
+      93,
+      0.95,
+      1,
+      0.93,
+      0.34
+    ],
+    [
+      204,
+      0.9,
+      1,
+      0.75,
+      0.46
+    ],
+    [
+      288,
+      0.86,
+      1,
+      0.61,
+      0.58
+    ],
+    [
+      316,
+      0.83,
+      0.98,
+      0.57,
+      0.62
+    ],
+    [
+      427,
+      0.71,
+      0.85,
+      0.38,
+      0.8
+    ],
+    [
+      538,
+      0.54,
+      0.71,
+      0.2,
+      1.06
+    ],
+    [
+      649,
+      0.38,
+      0.58,
+      0.092,
+      1.32
+    ],
+    [
+      760,
+      0.21,
+      0.45,
+      0.073,
+      1.43
+    ],
+    [
+      871,
+      0.1,
+      0.31,
+      0.055,
+      1.49
+    ],
+    [
+      982,
+      0.05,
+      0.18,
+      0.036,
+      1.5
+    ],
+    [
+      1093,
+      0.01,
+      0.05,
+      0.018,
+      1.5
+    ],
+    [
+      1204,
+      0,
+      0,
+      0,
+      null
+    ]
+  ],
+  "reconciled_grid": "layout/20/p0952-grid-01.json",
+  "grid_review": "Separated the two concrete classes under the compressive-strength header and retained the absent ultimate-strain value at 1204 °C.",
+  "notes": "NWC is normal-weight concrete. LWC is lightweight concrete. §10.18.2.3 limits the tabulated concrete relationships to specified compressive strength of 55 MPa or less.",
+  "verification": "Matched all 13 rows, the two-level header, percent strain units and the printed dash."
+}

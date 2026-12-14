@@ -1,0 +1,36 @@
+- [10.20.10.1 · Scope](../records/11/11e6938465654ec90f1ff0d18b863edeaa1cb3192e2bbc3225bf632756ad95fb.json) · PDF 982
+- [10.20.10.2 · Beam-to-column connections](../records/42/428102d6af850458a2e677edb76e134e90c4b9cbcf0360dedc416b6418c5fbdd.json) · PDF 982
+- [10.20.10.2.1 · Requirements](../records/16/16c8baf7468938d008f6d9949a725175b6eb0660e73bcb52db62c76dec03988e.json) · PDF 982
+- [10.20.10.2.2 · Conformance demonstration](../records/c9/c96f2348dfca356afc19169b88050080f1f0d7c943cf0a582aab98a2a9c42358.json) · PDF 982
+- [10.20.10.2.3 · Welds](../records/6c/6cbeea38ecfde4091c8cb8119ec8198775c2c79ae24b174663ed99bd53b89bcb.json) · PDF 982
+- [10.20.10.2.4 · Protected zone](../records/15/15bb3fbbe365e36eb800ec8034d41e26bb203ba99c3d7d4be3c7e083ac989139.json) · PDF 983
+- [10.20.10.3 · Panel zone of beam-to-column connections (beam web parallel to](../records/1f/1f10242e6fb71b1941db496567514ba5e4c7e1e4ed81a11660ca39d9bb40c7c2.json) · PDF 983
+- [10.20.10.4 · Beam and column limitations](../records/63/638c6180b9e2d213a2d9b9fb6369e5041306fc6c0dbfe5f23e9b28ccbeba7849.json) · PDF 983
+- [10.20.10.4.1 · Width-thickness limitations](../records/b2/b2492b21581f4766915153d9f7eb61151c322972e0ee012080e35710889572ba.json) · PDF 983
+- [10.20.10.4.2 · Beam flanges](../records/70/709e4ff2bef1988fb99697e5ed15d27fe98df43cf42ad5d430a593fb91103e51.json) · PDF 983
+- [10.20.10.5 · Continuity plates](../records/5b/5bc917e070be152cd06be69de12244e30c9f381385aca35f408245391b14bd6e.json) · PDF 983
+- [10.20.10.6 · Column-beam moment ratio](../records/62/62d05d8d1d40759d171b61fc88964934d0878d0d1d93272be4b122e4bfe4b808.json) · PDF 983
+- [10.20.10.7 · Lateral bracing at beam-to-column connections](../records/6b/6b1957588d4ff84b68b9e9a3d73a4644b234480813d371080109881d1969e01f.json) · PDF 983
+- [10.20.10.8 · Lateral bracing of beams](../records/ba/ba25f7fe34ac3cb7e594b07a7a8ddb4381a047c5782d3493fd6a4d6938a27081.json) · PDF 984
+- [10.20.10.9 · Column splices](../records/0b/0b2ae16e1582abe557f02496e455ba469ed0d3adc67c0d0418eebca4f71995b3.json) · PDF 984
+- [10.20.11 · Ordinary Moment Frames (OMF)](../records/a0/a01a0f759b5dbe37212f0c8d1ff355272fde6d8b1afcb4de3b8ee19578572708.json) · PDF 984
+- [10.20.11.1 · Scope](../records/d4/d41abf071e7c714487fa8a8427986c5f4cd80736062aff1cda3633b7943d9fc3.json) · PDF 984
+- [10.20.11.2 · Beam-to-column connections](../records/7f/7fb44540a8f56eb95a493a58721c5c9f85480867f9d298f6f8cfd5300a126d11.json) · PDF 984
+- [10.20.11.2.1 · Requirements for FR moment connections](../records/21/212bda73465277b6713ceb4b4a479c249a7b33ad62725a6a7da9d96bad1a9221.json) · PDF 985
+- [10.20.11.2.2 · Requirements for PR moment connections](../records/a2/a261e9768fd82b402b2dba077918bf0d9ce7eb78feb60f37abcdf7bd6aa9549d.json) · PDF 986
+- [10.20.11.2.3 · Welds](../records/1c/1c1a9ee5946671c966ad56f7ad0bdaf69d1b7c6838128ac7f22a00f9e115d0f1.json) · PDF 986
+- [10.20.11.3 · Panel zone of beam-to-column connections (beam web parallel to](../records/11/110a4196605f3c54278f775fe07839cc71de5a02779177229f09c408947438d5.json) · PDF 986
+- [10.20.11.4 · Beam and column limitations](../records/42/425b1af4d1dddce948fd600bff56def3c70979bfb5909a9e76065c383c9afdb3.json) · PDF 987
+- [10.20.11.5 · Continuity plates](../records/ac/accaced63945d2d29da2b335b5383af4d57dc46571d4b98f4d1b82a0a448394c.json) · PDF 987
+- [10.20.11.6 · Column-beam moment ratio](../records/ac/ac9d8e53fe7cea3d7807c1cf9f0373ddf270b30ec627c71761daefdbbc4381e6.json) · PDF 988
+- [10.20.11.7 · Lateral bracing at beam-to-column connections](../records/a6/a69b7be980ba4f6ddbc526677d7d34700078275d51ae3a2524e110f1df1b23e0.json) · PDF 988
+- [10.20.11.8 · Lateral bracing of beams](../records/09/09b702f8026248866011e74830aa962151027828327f36357f62f74e03dc9657.json) · PDF 988
+- [10.20.11.9 · Column splices](../records/bc/bcec67743813948cbf46bbad23791044f31bf76c10a792829b03f67e69569d97.json) · PDF 988
+- [10.20.12 · Special Truss Moment Frames (STMF)](../records/8f/8fe49c6658de7c5a74e8e16be52e9d4f3b3297b2d6221ea7075bb75980921813.json) · PDF 988
+- [10.20.12.1 · Scope](../records/a4/a4735486f8bba13ca12332dd588597c011401ec8feea9b4776f665908e5f0587.json) · PDF 988
+- [10.20.12.2 · Special segment](../records/af/af7e3f309a5d579125eada6cd48f8e5b35bfea4a17e458d07ea7380faebc1227.json) · PDF 989
+- [10.20.12.3 · Strength of special segment members](../records/ff/ffb65fc1db13e2d55dbb6eb102610e8169de8b97d9c2a213295d8818701f50c3.json) · PDF 989
+- [10.20.12.4 · Strength of non-special segment members](../records/cd/cde0a3191bb7055481a8f3dc3407b57e1a269c7733208850164874b9d934bf0c.json) · PDF 990
+- [10.20.12.5 · Width-thickness limitations](../records/9b/9b9cad0f5043ae422f7ad5d60ec54f583fc52a6e98a28f50d95bd8d1e96e3861.json) · PDF 991
+- [10.20.12.6 · Lateral bracing](../records/b7/b7d0b9a28a4fdcb79c210b427d6ada40c15850f3f59f6d291ae984153dbe0113.json) · PDF 991
+- [10.20.13 · Special Concentrically Braced Frames (SCBF)](../records/5f/5f1b7e24b7da76b0a0c79570dc01ac176c30959bee97e2eb970c4e18e9c60923.json) · PDF 991

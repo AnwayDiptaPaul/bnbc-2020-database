@@ -1,0 +1,40 @@
+{
+  "label": "Table 6.2.7",
+  "pdf_page": 75,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/02/p0075.webp",
+  "continuation_page": 76,
+  "quantity": "K_LL, dimensionless",
+  "rows": [
+    [
+      "interior column",
+      4
+    ],
+    [
+      "exterior column without cantilever slab",
+      4
+    ],
+    [
+      "edge column with cantilever slab",
+      3
+    ],
+    [
+      "corner column with cantilever slab",
+      2
+    ],
+    [
+      "edge beam without cantilever slab",
+      2
+    ],
+    [
+      "interior beam",
+      2
+    ],
+    [
+      "all other members",
+      1
+    ]
+  ],
+  "notes": "Other members include edge beams with cantilever slabs, cantilever beams, one- and two-way slabs and members without continuous shear transfer normal to their span. K_LL may alternatively be calculated. Apply the separate load-reduction applicability provisions.",
+  "verification": "Checked all six initial rows, the continuation row, its five examples and the asterisk on pages 75–76."
+}

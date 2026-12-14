@@ -1,0 +1,36 @@
+- [8.2 · Gas Piping Installation](../records/ec/ec6ac7634c83243e665130d3529ea659b92dfd36ae4c22efd8056f6acace2692.json) · PDF 425
+- [8.2.1 · Piping Plan and Approval](../records/dd/ddf68c19407b0fb14be4c8e23662e6cc2346bff096fbdc4a3d3e679f6f1c3253.json) · PDF 425
+- [8.2.1.1 · Plans for installation of gas piping system and gas appliances shall be prepared](../records/de/de41856b047246692a5713877bafbd56feb4d09b97fc67d53bdd38fe7083da95.json) · PDF 425
+- [8.2.1.2 · The plan shall include proposed location of the piping, layout and sketch of the](../records/c0/c0826f8e65f622b72cfdd6784fecfb539e8b19b96b4900d17236bde19603c06d.json) · PDF 425
+- [8.2.1.3 · Approved plans shall bear the authorized seal and signatures of the gas supply](../records/aa/aab1abe37ce9f40f813dad37bbe2341305151fa6f96b89d540d2716f43e5a09d.json) · PDF 425
+- [8.2.2 · Size of Piping to Gas Appliances](../records/a3/a3bc73157cfe1a8d68ce78ac51939bf32dc76fc2e9a1a0b52dcb95095cbf4091.json) · PDF 425
+- [8.2.2.1 · Gas piping shall be of such size and so installed to ensure adequate supply of](../records/44/44a52efc07e455abd3f61d54d3c92739231a6ac657b53b4c40693dcc09c8a03c.json) · PDF 425
+- [8.2.2.2 · The size of gas piping depends upon the following factors:](../records/b8/b83f115f673324d4e7fdbdbead5569c850d231c22b50883a3da9f83882e50c55.json) · PDF 425
+- [8.2.2.3 · Allowable pressure drop from meter or service regulator, when there is no](../records/78/787a04cf6057c4d6995d8c0255db2c63d4a2985ce81e76bef594e1f33221e723.json) · PDF 425
+- [8.2.2.4 · Maximum gas consumption to be provided](../records/28/28ca865a1ef5c10154adeddb1a3fcb5de0d9c64b5f3b5a98f990528e98a1e150.json) · PDF 425
+- [8.2.2.5 · Length of piping and number of fittings](../records/07/07efdc699ddd6eaa01c114c4c36877d299e927d07c2b2460d428bde9f1786f63.json) · PDF 425
+- [8.2.2.6 · Specific gravity of the gas](../records/8e/8eb45e70e58baa3bc21e6d390acd2fbc77192375827591d2038e202214312d96.json) · PDF 425
+- [8.2.2.7 · Diversity factor](../records/92/92e74d987e60182b1d7e6de994e0c310025491a9a054e934ec567ed5962724a7.json) · PDF 425
+- [8.2.2.8 · The size of each gas piping system shall be determined by standard engineering](../records/7b/7bed2d0bf00d0028826c9ccfdc7bfbb45cea5d81eb316e77d5d90aa1f0059958.json) · PDF 426
+- [8.2.2.9 · Gas pipes smaller than 12 mm in diameter shall not be used.](../records/47/470c12fdd522a136cf957ce10947ce35f01cebaf74e038547eb17061a1091839.json) · PDF 426
+- [8.2.2.10 · Straight lengths of piping shall be used as far as practicable. Where there are](../records/e7/e7ac708dc6cbca64569ffc2d1b195f077485d32fcf8c7e8d45c2a2ae11be8278.json) · PDF 426
+- [8.2.3 · Acceptable Piping Materials](../records/f5/f515787a7ddb0b705c87707974c5b6c12fab440c9f683aad8398172ced4469d8.json) · PDF 426
+- [8.2.3.1 · Piping material shall be one of the materials listed in Table 8.8.1 conforming t](../records/d7/d742e44c78363119288e924130c99b433226f086390c0a9eed7d9179097c5b75.json) · PDF 426
+- [8.2.3.2 · Fittings shall be of an approved type and material for gas piping systems](../records/5a/5ae4426b317f9221ddad0b0f8b6d2268883bd2e3f74296cac402d7be97d7f3e5.json) · PDF 426
+- [8.2.3.3 · All joints and connections shall be of an approved type and material for gas](../records/ef/efaf816da91e09bd9704fe3cb0655e1df43e66ffe4ee234fa7a5bb3f70e1b9f9.json) · PDF 426
+- [8.2.3.4 · Flexible metal pipes or heavy rubber pressure tubing acceptable to the gas](../records/d8/d831c572966853274858e70501b7ab4dae697cd8d0e0d6977b36c6e2badaefff.json) · PDF 426
+- [8.2.4 · Fabrication of Piping for Installation](../records/96/96bd01e9368dfa1e84d039c4c0271bf884a64571ac08c9456b771c29c05959e3.json) · PDF 427
+- [8.2.4.1 · Gas pipe or tubing and fittings shall be clean and free from cutting burrs and](../records/ac/acd221284b96711d9a7fe432e76206bc44565efefead60f40fedb9d1c9b5aa5a.json) · PDF 427
+- [8.2.4.2 · Pipe, tubing, fittings and valves removed from any existing installation shall](../records/59/596753c05912d69a8d1a9fff18f934a3a665499c8404aff581feb073f88c6349.json) · PDF 427
+- [8.2.4.3 · Metallic pipes with threads which are damaged or defective shall not be used.](../records/4e/4ea1ad943ce9a74645afdcaeb24dce78fef5a5eb15066691cf602a4d9dad79e3.json) · PDF 427
+- [8.2.4.4 · Metallic pipes shall be threaded in accordance with approved standard](../records/77/77fd0c7d4238a0171e415410f413d8d43e884a822d967a56c05db73226d15145.json) · PDF 427
+- [8.2.4.5 · When used in a corrosive environment, metallic pipes and fittings shall be](../records/1d/1dba3344b98a0d2619ca2d498463692a8ce57da6ad1a87ba43c84c5bd14e6ac2.json) · PDF 427
+- [8.2.4.6 · For any thread joint proper sealant shall be used on the made threads only.](../records/65/65fd4fdc3a25976f5c1746851525f55da813f5aa5e04938577752bf21e3eeccc.json) · PDF 427
+- [8.2.4.7 · Joints and joining compounds if used in LPG installation shall be resistant to](../records/ae/ae704ba5132b9c453fe72b59d105c352c3f5a5da16d9954aedfca3d6377f0dab.json) · PDF 427
+- [8.2.5 · Installation of Gas Pipes](../records/6c/6c8cf4b01bfdbfffae47a938942e0decca3c3819a856ba841c0ed3a2e571b607.json) · PDF 427
+- [8.2.5.1 · Installation, repair and replacement of gas piping or appliances shall be](../records/f6/f632668bfb0daf715cac9e6107100edf59058787bede052384bfd3c73efaa38c.json) · PDF 427
+- [8.2.5.2 · Protection of Piping: Piping shall be buried to a minimum depth of 1 m covered](../records/b9/b96ad0ec82ce433fc38af29623e3d3017fbc72f44631d7d6cf9af64e8b11cfa9.json) · PDF 427
+- [8.2.5.3 · Protection against Corrosion: Gas piping in contact with earth or other](../records/dc/dce194c0191a56b91c1ab331613109f873602842457c01419dc78f28420187c8.json) · PDF 427
+- [8.2.5.4 · All the piping within the premises where it has to run on the wall shall be](../records/20/20decb7f3c0c257c077073d570d507ef9ddfd011098fb0bdff110e97acf2a535.json) · PDF 427
+- [8.2.5.5 · Piping Through Foundation Wall: Underground gas piping, when installed](../records/a1/a1e991b4166389cf2ec0fc97d8709c426c7601e78dc178cc2bf2f64a243f3662.json) · PDF 428
+- [8.2.5.6 · Piping Underground beneath Buildings: If the laying of gas piping underground](../records/f5/f5fce253b4df55ca7f53768f507be147080a477b369ac538e6365f3d3a40fa88.json) · PDF 428

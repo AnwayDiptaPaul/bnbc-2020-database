@@ -1,0 +1,36 @@
+- [6.13 · List of Related Appendices](../records/f1/f1cae40f155b7b9b4a083db68c0462a6063045d8da4ecf9f90855adf06967b61.json) · PDF 528
+- [7.1 · Introduction](../records/c5/c53fb99f4bd756aa775380eb6d3f197c2e8426753dcc2101fc0317916ddac0df.json) · PDF 529
+- [7.1.1 · Scope](../records/f2/f2ac7f374afca958b71625a2fbad78802acf99527aa14d78912d7e8d54e934da.json) · PDF 529
+- [7.1.2 · Definitions](../records/05/05136a3e128a7363cf98dfc18b1edc5b55407e0db7a02cbbe6fab583d0b76abc.json) · PDF 529
+- [7.1.3 · Symbols and Notation](../records/21/21ef8442017b2db3b4bbc3c461819aa4acf7ad1a2bdb7f08a7e7a9ad626e483e.json) · PDF 532
+- [7.2 · Materials](../records/e6/e63d97ea2c7c98c9862ddfcf2772b97f357858f42ab6409e35a30c45fbf3f152.json) · PDF 536
+- [7.2.1 · General](../records/d9/d98e419cd9614307dc784969d04a5749de0bc843b700c1756c3013f300d3ba75.json) · PDF 536
+- [7.2.2 · Masonry Units](../records/cc/cce0126ac4061d3aea0c5d7089ed0281ff1a1416e221d3e35238dc1820a5fc36.json) · PDF 536
+- [7.2.3 · Mortar and Grout](../records/79/795a3129dda574f4ae4933df3b2dabeb55bc92dfed0c613923902cdd788af015.json) · PDF 536
+- [7.3 · Allowable Stresses](../records/63/6356f53a8432a8e4f7d337f44c066cb198f5e2e8a6d4df68c5e8d7809532a6d3.json) · PDF 537
+- [7.3.1 · General](../records/30/3069b4ce0fb27f1f0c1808fe19158ad0825abf7c00384c86eaa8f139d4614a73.json) · PDF 537
+- [7.3.2 · Specified Compressive Strength of Masonry, (cid:23)](../records/64/64a5494acfcb4a49ade514661e52f6946f451a6435315e0be8b6b1b76cf7315c.json) · PDF 537
+- [7.3.3 · Compliance with (cid:23)](../records/6f/6f07f42bef00a141b1fc8d33c94c80fc6d4a02eca421170b01fed1dbe808e84e.json) · PDF 537
+- [7.3.3.1 · Masonry Prism Testing: The compressive strength of masonry based on](../records/f6/f6cb9156fbafa587177d34522398b07dba9ec992b88ab7eca2cb59c8684fa472.json) · PDF 537
+- [7.3.4 · uality Control](../records/77/7798ad728fcb269d1d4a8152bcf785a9a5925e3789609047560b8ceb4f7c54ac.json) · PDF 538
+- [7.3.5 · Allowable Stresses in Masonry](../records/ea/ea5cbc4bfef15c2575ca3acf0611a0a8ab05ada31d50bf4a61e09916c2e06592.json) · PDF 538
+- [7.3.6 · Allowable Stresses in Reinforcement](../records/2a/2a706d3353fcf74beee5fed9ce34c5cb2ddde0b3bc7af4b03428c6bcbb0e881a.json) · PDF 540
+- [7.3.7 · Combined Compressive Stress](../records/ab/abebd3a04842865175c40277b0e548f24c3fcb85b34a092f66d08086bbd17ec8.json) · PDF 540
+- [7.3.8 · Modulus of Elasticity](../records/1d/1d4ba21dab3dcd9e5e64c7c2d0effa58455fda16dc19343840f7fe1c8f819303.json) · PDF 541
+- [7.3.9 · Shear and Tension on Embedded Anchor Bolts](../records/82/8284ef7e94eb71df594d892107774886a1232543404f1e42113c7693796ba660.json) · PDF 541
+- [7.3.9.1 · Allowable loads and placement requirements for anchor bolts shall be](../records/41/4176944a8775ea206d18650264abad9a210e9c092467d04dba10414a62957cba.json) · PDF 541
+- [7.3.9.2 · The effective embedment length, ‡1 for bent bar anchors shall be the](../records/5b/5bf257649946adc002e3ba006471f433cae054fb9c5f0906230786ca2ba8a77f.json) · PDF 541
+- [7.3.9.3 · Allowable shear force](../records/b7/b7a6cd4653ffac3acfdff6f25bb571e85ee342714d1b8b5fbc2c44a250dc6a34.json) · PDF 541
+- [7.3.9.4 · Allowable tension](../records/2d/2d3bc9e4e05376fa3fac8dc58c215ead5a26b0df11b9f09ff7974e36c5bd9987.json) · PDF 542
+- [7.3.9.5 · Combined shear and tension](../records/3a/3a466b2145986af9920bf9eca5d75d7891305e007de28cc0eccaf4fbae2667f9.json) · PDF 543
+- [7.3.9.6 · Minimum edge distance, ‡1!](../records/8c/8c52c5c52dd96c0d80381968f0fad2148b45c9e4f95b83f9c59ba8098b6b03ce.json) · PDF 543
+- [7.3.9.7 · Minimum embedment depth, ‡1](../records/6c/6cd6a81a103d381e1070b33dda8183e2f3365e372ba49bac1f71fb577a45baa1.json) · PDF 544
+- [7.3.9.8 · Minimum spacing between bolts](../records/89/8999f5e721246212b251564c7ffe5e2a7d1df7799e7f8492f14e601f4f939e8a.json) · PDF 544
+- [7.3.10 · Load Test](../records/ed/ed2e94f45a40eda9a1cadf464cc44300529ecca6e268d7c3178f1bd8382f797f.json) · PDF 544
+- [7.3.11 · Reuse of Masonry Units](../records/1c/1c7cf72448b06417d63f25a416ffd5157962bc953f3c9e8fb5e24149e98f52c4.json) · PDF 544
+- [7.4 · Basic Design Requirements](../records/5b/5bc8446414fd891455753c6f3162fb73a999be2de7432e3404b9d7149fdee43e.json) · PDF 544
+- [7.4.1 · General](../records/ca/ca9cec19f274d2e08dd208e1048e177c9f929275db019765aea829e799055234.json) · PDF 544
+- [7.4.2 · Design Considerations](../records/05/05326d3ae4e397115ff568819aae619baa41bb57f4e7b855591c2a33f9f04d21.json) · PDF 544
+- [7.4.2.1 · Masonry structures shall be designed based on working stress and](../records/e1/e18d7e15765611ccb189da70cd65263ea4ebda84cf99abf446671e2e779db18a.json) · PDF 544
+- [7.4.2.2 · Effective height](../records/78/7807eb815013a5fbb8e154faef0535e4901330c3ed581f7f97535a575a5e881d.json) · PDF 545
+- [7.4.2.3 · Effective length](../records/f6/f6c2efeaf01971d9da05bfcab2e1324a60d0aeb10b1d7e18e095f22052c75d8e.json) · PDF 545

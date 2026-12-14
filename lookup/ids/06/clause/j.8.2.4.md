@@ -1,0 +1,1 @@
+- [Minimum horizontal and vertical reinforcement in the side faces of deep beams](../../../records/53/531d0b8ad8779dd5bc1a8bf7c12c005c449070573bedc26a922a7575abf8ce3d.json) · PDF 1252

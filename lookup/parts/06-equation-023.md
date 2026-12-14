@@ -1,0 +1,36 @@
+- [6.J.17 · Working-stress concrete shear contribution with torsion](../records/0e/0ec845fc50e98ea23011d5ff1510ba326c38a67319e641b49a7635d0eef5bf05.json) · PDF 1239
+- [6.J.18 · Working-stress minimum shear reinforcement area](../records/f0/f068358f140095aef35ed4acdad4be04f46ea1fbbfd1c2b29266543f981e189a.json) · PDF 1240
+- [6.J.19 · Working-stress minimum closed stirrups with torsion](../records/b4/b4bf60f161150179d0791693f2e37c520a1fbd9d624cf01aeec682c52fe88688.json) · PDF 1240
+- [6.J.20 · Working-stress shear reinforcement perpendicular to the member axis](../records/7f/7f38054e57480e936d546007cb72a546ba4cadda439b557c8ab42b7b17592b61.json) · PDF 1240
+- [6.J.21 · Working-stress inclined stirrup shear reinforcement](../records/1f/1fd1309d839134b1ce0f819e5d3a0cf34f5eb526fbe555434c02cc747829edbb.json) · PDF 1240
+- [6.J.22 · Working-stress shear reinforcement from a single bent-up bar group](../records/ee/eed039735a4a58218d0b9946877b4304cd1b1bbd1351ff3bbf035b533d00204e.json) · PDF 1241
+- [6.J.23 · Working-stress torsional moment strength](../records/a8/a8162e0b0cd6581d26465d7bb97784a7fefa2db845d42a5ebc359d9b86abb8b8.json) · PDF 1241
+- [6.J.24 · Working-stress torsional moment strength provided by concrete](../records/6a/6a77e1e3fa67db5ac5b322439457115f3bef56bf171c766c802fe3816e7c8c5a.json) · PDF 1242
+- [6.J.25 · Working-stress torsion resistance of closed stirrups](../records/52/5266b51c2a9c2b555f8feccb002b8f24768928f752d7f5c1d0b855f47f94455b.json) · PDF 1243
+- [6.J.26 · Working-stress longitudinal torsion reinforcement from closed stirrups](../records/49/49c39c22d4337e4f2dc74887ac29621ed33c4336c82a6d823a65e3b9ece80193.json) · PDF 1243
+- [6.J.27 · Working-stress longitudinal torsion reinforcement using the provided stirrup are](../records/c1/c12ea4e9de5ed345ef4a6c219afb483d2833c8d7a07a22a3fcb8c4bdff2bd82f.json) · PDF 1243
+- [6.J.28 · Working-stress longitudinal torsion reinforcement using the web-width term](../records/37/379e580d2c96b6c6fc176e9d083e769481abef0146f0fb4888258ff042b0d412.json) · PDF 1243
+- [6.J.29 · Working-stress minimum positive reinforcement ratio](../records/76/76a114af8ddcb6770c8bfae9c9a7b97ba4167cfe76ff954b6b1691741de0fd38.json) · PDF 1244
+- [6.J.30 · Working-stress crack-control parameter for beams and one-way slabs](../records/ab/ab766a0793048156985a718a7ec19a903e00e2a7f7a686b02d7536147f9da9ed.json) · PDF 1244
+- [6.J.31 · Working-stress axial load cap for spiral or composite compression members](../records/39/394d15f897b3322b8f5efe5ca170f676b47d3b6bf917bfb6db48dda5589d3af3.json) · PDF 1247
+- [6.J.32 · Working-stress axial load cap for tied compression members](../records/7d/7d384fd59bb99b9687133d7737890218458e1860cc37213b8aa74596d7f774de.json) · PDF 1247
+- [6.J.33 · Working-stress two-way shear stress at a slab critical section](../records/9d/9d9786ba58380874f4a5282d2c53c95a797fccf7879f6ff0c34817fea44f0541.json) · PDF 1248
+- [6.J.34 · Working-stress concrete two-way shear limit for flat slabs](../records/c4/c45efc96077ac8c449620668840714c35d39140330475c9c02c62e0d70ecf12c.json) · PDF 1248
+- [6.J.35 · Working-stress shear-strength cap for deep beams](../records/20/203f612758b385898bcad865d5f37a8a7b4b7ffa573accf05b21a8f59528c1f3.json) · PDF 1253
+- [6.J.36 · Working-stress simplified concrete shear strength of a deep beam](../records/54/542dbb9244dc527960f1799da3777272c7c07a6afac1783d38c366744f831251.json) · PDF 1253
+- [6.J.37 · Working-stress detailed concrete shear strength of a deep beam](../records/71/716b97ae97abb57137f9bed5a0a21ce38b15934c2c5a1a8610e6e83b9ff98806.json) · PDF 1253
+- [6.J.38 · Working-stress deep-beam shear reinforcement contribution](../records/a0/a03bc3b9f78e7ed4d8b25f195e1f23846ef857a60a05e8c950b71ed0816745aa.json) · PDF 1253
+- [6.J.39 · Working-stress two-way shear stress at a footing critical section](../records/8d/8d91831aa89ee6f564b0439606ac1899c911b68000723134e2810948f01f1c01.json) · PDF 1255
+- [6.J.40 · Working-stress concrete two-way shear limit for footings](../records/41/41b554e70c6479fee4a059622c7a87bf70a3eec8f71838aa20269824bbd38ffe.json) · PDF 1255
+- [6.J.41 · Working-stress pile cap beam shear limit](../records/ef/ef40c9190609383792dea063062b95ce6db1a8d0dcad520ecd6e05bcf54c926d.json) · PDF 1256
+- [6.K.1 · Anchor design tension strength check](../records/fe/fe7c53e4bce8b131f8953a032efcbb9245014f9defa6d942fb625a5e0b653d3c.json) · PDF 1267
+- [6.K.2 · Anchor design shear strength check](../records/c8/c832a506e615d1322b886d0c10bd1328be4b3b08c4961cf6e87cb4a89ec13f6a.json) · PDF 1267
+- [6.K.3 · Anchor steel nominal tension strength](../records/2c/2c9414ff72051d0c87f0385d640659ddfb97a89dee4758798d0acae821d8feb5.json) · PDF 1272
+- [6.K.4 · Nominal concrete tension breakout strength for a single anchor](../records/14/1406aef29aac968af8fc535264dee427345a0023304760dea5d8cab3c312a11d.json) · PDF 1273
+- [6.K.5 · Nominal concrete tension breakout strength for an anchor group](../records/c0/c05804987edc0e2119cdb7ba6ba1c5c7734ada3bed5e25d7805f5323fcac7d44.json) · PDF 1273
+- [6.K.6 · Reference concrete tension breakout area for one anchor](../records/e6/e651ad67bfe31b30ca201660eb84278a2e7b15e957beb09879c0b3b37da70151.json) · PDF 1273
+- [6.K.7 · Basic concrete tension breakout strength](../records/61/617bb5025e5026682bbd4d476f4dd5ce3f1aa59739a478536cd47b03a392bf5d.json) · PDF 1274
+- [6.K.8 · Basic tension breakout for deeply embedded cast-in anchors](../records/8f/8fe565fe8b02f0c32a6d38b3d68754a2448e540b2dc84efbbbf6d4fecf30598a.json) · PDF 1275
+- [6.K.9 · Tension breakout eccentricity factor](../records/8e/8e40af34287709a5e0debb1aeb1f37401026d18419517ae1cee0c54e7dc1b7e6.json) · PDF 1276
+- [6.K.10 · Tension breakout edge factor at sufficient edge distance](../records/a5/a5dd1ccdce812bf18a12b4936147fa3c47ce17b3a128c19e5ef75dc3eeba7339.json) · PDF 1277
+- [6.K.11 · Tension breakout edge factor near an edge](../records/f7/f74863c8c1f4fec2481438e072811e8353138dc4bab568cba8158f97379f04ab.json) · PDF 1277

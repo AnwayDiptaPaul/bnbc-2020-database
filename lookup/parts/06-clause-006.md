@@ -1,0 +1,36 @@
+- [2.4.8.1 · Rigid structures](../records/c4/c448d164f452d251fe8fed8a2f54933462e5f8383d8af1b4250fcc477078bb58.json) · PDF 86
+- [2.4.8.2 · Flexible or dynamically sensitive structures](../records/a8/a8f78bf5749206b322c5f0d819e36f992d4d4da4dc9b2175283a1727eb1993a7.json) · PDF 87
+- [2.4.8.3 · Rational analysis](../records/d6/d656d7c5d7036f57a1d251efba13cb7b86ccc21917e009e97e89e9b039c044f5.json) · PDF 88
+- [2.4.8.4 · Limitations](../records/5e/5ef23669c3494281dca2cab7911a80c4cb7048d922367b8b0142ecb19b95380f.json) · PDF 88
+- [2.4.9 · Enclosure Classifications](../records/93/93a03518889e80ad0a36a237bacd094bef1845696d2f58ff6eb38e0b30610e9b.json) · PDF 88
+- [2.4.9.1 · General](../records/1c/1ceb44e8cb21464b85ecada91a21820d8ce49cd8e7cc03b46d686965f6fb24a1.json) · PDF 88
+- [2.4.9.2 · Openings](../records/55/55aebba9b946778de66bb5f21cae84206f489f0d919dc793b97224ff15de6c9e.json) · PDF 88
+- [2.4.9.3 · Wind-borne debris](../records/0c/0c2d4d5f5755365542fa21971d5c2399b9492ac00e2c64343f29ee837bc06833.json) · PDF 88
+- [2.4.9.4 · Multiple classifications](../records/d7/d7d5fb73db1c487decf94263318bd928841270ef1d8784d621ce7e08ee864bc3.json) · PDF 88
+- [2.4.9.5 · Velocity pressure](../records/eb/ebb777dbe9bb2d56033ab5e07c4c7bcae693f3ecfd0097ce1ec33d25cabc2473.json) · PDF 89
+- [2.4.10 · Pressure And Force Coefficients](../records/b1/b1c2e0bc631734b27352d45d20dc5fbf592439f6d21ddcba8b3b701ff73ac805.json) · PDF 89
+- [2.4.10.1 · Internal pressure coefficients](../records/a0/a007e265b99defe47c96957fd2a751754a1ce2c09ab54d11f46dabf35da6b963.json) · PDF 89
+- [2.4.10.2 · External pressure coefficients](../records/9c/9c6ec83e772517ce5c7a1c27686987c495db2004a35f513d89f3a7a1bb6ae832.json) · PDF 89
+- [2.4.10.3 · Force coefficients](../records/70/7076287ebc227bd915a282ccdb4f718075a00443b4d126048ddc10ef93a660b5.json) · PDF 90
+- [2.4.10.4 · Roof overhangs](../records/1f/1fb40f0ea93610cde5b6e1a7d0a4013b632767db3c9e6242f6459a8f380dbe14.json) · PDF 90
+- [2.4.10.5 · Parapets](../records/a0/a06f731151e9d4c91a2649c082d1b183a892c62f710d2555d81da92a3b0bc30b.json) · PDF 90
+- [2.4.11 · Design Wind Loads on Enclosed and Partially Enclosed Buildings](../records/48/48851a00419d4f608cf0cebee53dc906e973cf247037df7b95586457d461a308.json) · PDF 90
+- [2.4.11.1 · General](../records/26/265467969189786b79804fe5d5bdbf4d52fcd7f47a6e3d59ab9697017e0593eb.json) · PDF 90
+- [2.4.11.2 · Main wind-force resisting systems](../records/94/94a3795f02331fb16aa0cbb25a8474e58382a27afb6fe671f07a9a73657658f9.json) · PDF 90
+- [2.4.11.3 · Design wind load cases](../records/31/31f6d2b67ba43a42e0237c83443e7e8e0e6d745061b36ebb8f68d1578596333c.json) · PDF 92
+- [2.4.11.4 · Components and cladding.](../records/71/71a3b87f235ec51ba9dc9f568c76eebc3d747dbe5ad9fe09afab44e5dee0e782.json) · PDF 93
+- [2.4.11.5 · Alternative design wind pressures for components and cladding in](../records/c4/c41065ac8045e97842c63c2c6dee78d7e6359ac4bf9934eb651f08cedf8969d5.json) · PDF 94
+- [2.4.12 · Design Wind Loads on Open Buildings with Monoslope, Pitched, or](../records/c4/c4cfb96a3936c1f7646f51cd6d8e587f53527ac235418039464e1efbd215c7f2.json) · PDF 94
+- [2.4.12.1 · General](../records/74/74d76bc72db088943aafc1996ceb22caffca1561f3c0dd19153ebd1b9bb194f6.json) · PDF 94
+- [2.4.12.2 · Main wind-force resisting systems](../records/51/51e4b03eb5905261071a04dccb98a79f4fff9e109dcfa71ae94a364d8fb1776f.json) · PDF 95
+- [2.4.12.3 · Component and cladding elements](../records/38/38382fc047a7181ed7491a519844cf1ea349b3b75cd2eb9edb2c355621c3049d.json) · PDF 95
+- [2.4.13 · Design Wind Loads on Solid Free Standing Walls and Solid Signs](../records/37/37cd4f8b85c818e9b25ebcfb548bcb5b83cda9c7c76fe95008997ba91cd1ff2b.json) · PDF 95
+- [2.4.14 · Design Wind Loads on Other Structures](../records/e8/e843317df49843165e18868e4f0871c3fb305c7434359034bbd779b5ae382d65.json) · PDF 96
+- [2.4.15 · Rooftop Structures and Equipment for Buildings with ã≤äå.æ ç](../records/90/90019d1a9ed4abd892e33c0f8a3a5303eb7002e80730c51bce021cb16c7f6470.json) · PDF 96
+- [2.4.16 · Method 3 - Wind Tunnel Procedure](../records/3e/3eaefd4193efde47c922f0cafa681594195e75698d9c2f00717096f6a7993a65.json) · PDF 96
+- [2.4.16.1 · Scope](../records/54/54f06ffad2616cd30c856b07e576950356d220aa82c72a0084deffc3130c030b.json) · PDF 96
+- [2.4.16.2 · Test conditions](../records/43/43ebcfa117c24209dd2623b7ee0b8b4fe0c5bd414430d68fa02d3c11e1905c03.json) · PDF 97
+- [2.4.17 · Dynamic Response](../records/4d/4d0fc2eb521e9f270a40be84865eb6f4bc85addab25ab867150a3f2b078b8903.json) · PDF 97
+- [2.5 · Earthquake Loads](../records/d5/d55427bb250d9de8dace49013043d895aa47a647a82142b6c62fb050c8140a71.json) · PDF 137
+- [2.5.1 · General](../records/e5/e59cdd36189717d70a4b9852783ab86a82e5e7371d24f435cad6e9ffe3d60c3b.json) · PDF 137
+- [2.5.2 · Earthquake Resistant Design Basic Concepts](../records/cf/cf7ef7e6c420d6ce1e56ba276b4cef6bcefa4258bd3cd5906d76c642a6ba4d1d.json) · PDF 137

@@ -1,0 +1,1 @@
+- [Other Methods of Estimating Ultimate Axial Capacity of Piles and Drilled Shafts,](../../../records/cd/cd9aa50183b2530ed59a88b7c30f0732a1d297e6a3205c2f525059e76580316e.json) · PDF 1202

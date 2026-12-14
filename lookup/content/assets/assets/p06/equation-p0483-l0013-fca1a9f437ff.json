@@ -1,0 +1,293 @@
+{
+  "bbox": [
+    246.60129,
+    254.8918,
+    450.14171,
+    265.4248
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 13,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.6.81:at:pdf-0483-line-0013",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.6.81",
+  "official_reference_id": "bnbc:2020:p06:equation:6.6.81",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 483,
+  "raw_line_sha256": "2603bc024e19124a1c00916aa9d5a985d5bab4505958bfe5c1050e47eabc5335",
+  "raw_page": "raw/part-06/page-0483.json",
+  "raw_page_sha256": "3c9335f84ab8866097b2ad94ecd5e4783398aea41d560faca68c1e4939c7f62c",
+  "raw_text": "(cid:28) (6.6.81)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99943,
+        160.93189,
+        411.5872,
+        171.46489
+      ],
+      "line": 6,
+      "text": "transferred by eccentricity of shear in accordance with Sec 6.4.10.7."
+    },
+    {
+      "bbox": [
+        125.9997,
+        180.43998,
+        484.54764,
+        191.38489
+      ],
+      "line": 7,
+      "text": "6.5.5.3.2 A fraction of the unbalanced moment given by  M shall be"
+    },
+    {
+      "bbox": [
+        421.43961,
+        186.36243,
+        438.22434,
+        193.54443
+      ],
+      "line": 8,
+      "text": "f u"
+    },
+    {
+      "bbox": [
+        125.9957,
+        194.89179,
+        484.56296,
+        205.42489
+      ],
+      "line": 9,
+      "text": "considered to be transferred by flexure within an effective slab width between lines"
+    },
+    {
+      "bbox": [
+        125.99522,
+        208.93179,
+        484.56793,
+        219.46479
+      ],
+      "line": 10,
+      "text": "that are one and one-half slab or drop panel thickness (1.5h) outside opposite faces"
+    },
+    {
+      "bbox": [
+        125.99522,
+        222.85179,
+        464.85525,
+        233.38479
+      ],
+      "line": 11,
+      "text": "of the column or capital, where M is the factored moment to be transferred and"
+    },
+    {
+      "bbox": [
+        270.95992,
+        228.64247,
+        274.44229,
+        235.62047
+      ],
+      "line": 12,
+      "text": "u"
+    },
+    {
+      "bbox": [
+        246.60129,
+        254.8918,
+        450.14171,
+        265.4248
+      ],
+      "line": 13,
+      "text": "(cid:28) (6.6.81)"
+    },
+    {
+      "bbox": [
+        198.00081,
+        263.03348,
+        218.47416,
+        273.59348
+      ],
+      "line": 14,
+      "text": "¡` ="
+    },
+    {
+      "bbox": [
+        221.40126,
+        268.34948,
+        275.84276,
+        276.50948
+      ],
+      "line": 15,
+      "text": "(cid:28)'(q⁄½)(cid:30)1Ð⁄1ë"
+    },
+    {
+      "bbox": [
+        125.99967,
+        286.51988,
+        469.65476,
+        297.4648
+      ],
+      "line": 16,
+      "text": "6.5.5.3.3 For slabs with unbalanced moments transferred between the slab and"
+    },
+    {
+      "bbox": [
+        125.99967,
+        300.84886,
+        463.41637,
+        311.3848
+      ],
+      "line": 17,
+      "text": "columns, it shall be permitted to increase the value of  given by Eq. 6.6.81 in"
+    },
+    {
+      "bbox": [
+        361.68005,
+        306.36233,
+        363.67285,
+        313.54433
+      ],
+      "line": 18,
+      "text": "f"
+    },
+    {
+      "bbox": [
+        125.9977,
+        314.8918,
+        256.35946,
+        325.4248
+      ],
+      "line": 19,
+      "text": "accordance with the following:"
+    },
+    {
+      "bbox": [
+        143.9997,
+        333.79988,
+        485.98516,
+        344.7448
+      ],
+      "line": 20,
+      "text": "(a) For edge columns with unbalanced moments about an axis parallel to the"
+    },
+    {
+      "bbox": [
+        161.99944,
+        347.1718,
+        486.16183,
+        357.70479
+      ],
+      "line": 21,
+      "text": "edge, provided that at an edge support does not"
+    },
+    {
+      "bbox": [
+        161.9979,
+        355.31348,
+        432.70829,
+        370.66479
+      ],
+      "line": 22,
+      "text": "exceed ¡` = 1.0 , or at a corner suppo ’ rkt d oes not exceed ."
+    },
+    {
+      "bbox": [
+        195.71522,
+        368.27348,
+        429.33027,
+        378.83348
+      ],
+      "line": 23,
+      "text": "0.75(cid:141)’(cid:2) 0.5(cid:141)’(cid:2)"
+    },
+    {
+      "bbox": [
+        144.00063,
+        378.79988,
+        485.85516,
+        389.74479
+      ],
+      "line": 24,
+      "text": "(b) For unbalanced moments at interior supports, and for edge columns with"
+    },
+    {
+      "bbox": [
+        162.00036,
+        392.17179,
+        485.97615,
+        402.70479
+      ],
+      "line": 25,
+      "text": "unbalanced moments about an axis perpendicular to the edge, increase to"
+    },
+    {
+      "bbox": [
+        161.99491,
+        405.1318,
+        461.6107,
+        415.66479
+      ],
+      "line": 26,
+      "text": "as much as 1.25 times the value from Eq. 6.6.81, but not more than"
+    },
+    {
+      "bbox": [
+        464.87933,
+        400.31348,
+        473.96703,
+        410.87348
+      ],
+      "line": 27,
+      "text": "¡`"
+    },
+    {
+      "bbox": [
+        178.08043,
+        413.27348,
+        486.07345,
+        428.74479
+      ],
+      "line": 28,
+      "text": ", provided that at the support does not exceed . The net te ¡ n`si = le"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0483-l0013-fca1a9f437ff.png",
+    "pdf_page": 483,
+    "pixel_bbox": [
+      367,
+      692,
+      1506,
+      845
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "f4c17ea539a7740d3c22f0217867ed781daac2c0cc182fac0f2c9380fe72d590",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    230.8918,
+    501.84,
+    281.4248
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.5.5.3.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

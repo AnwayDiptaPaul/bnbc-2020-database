@@ -1,0 +1,35 @@
+{
+  "label": "Table 6.6.1",
+  "pdf_page": 433,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/09/p0433.webp",
+  "columns": [
+    "member",
+    "simply supported",
+    "one end continuous",
+    "both ends continuous",
+    "cantilever"
+  ],
+  "denominator_of_span": [
+    [
+      "solid one-way slab",
+      20,
+      24,
+      28,
+      10
+    ],
+    [
+      "beam or ribbed one-way slab",
+      16,
+      18.5,
+      21,
+      8
+    ]
+  ],
+  "notes": [
+    "For normal-weight concrete with Grade 420 reinforcement, when the member does not support or attach to deflection-sensitive partitions or other construction.",
+    "For lightweight concrete density 1440–1840 kg/m³, apply multiplier max(1.09, 1.65 - 0.0003 wc).",
+    "For fy different from 420 MPa, apply multiplier 0.4 + fy/700. See §6.2.5.2.1 for explicit deflection checks."
+  ],
+  "verification": "The text layer reverses fractions. The source rendering gives span divided by each denominator, including 18.5 for one-end-continuous beams."
+}

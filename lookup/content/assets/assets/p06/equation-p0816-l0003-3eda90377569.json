@@ -1,0 +1,173 @@
+{
+  "bbox": [
+    449.2795,
+    121.9014,
+    486.07035,
+    131.8617
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 3,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.95:at:pdf-0816-line-0003",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.95",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.95",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 816,
+  "raw_line_sha256": "91ab2b4a80d8cfa94431b17e46fe2684a1f4f761f7bd8e929414298a0a762991",
+  "raw_page": "raw/part-06/page-0816.json",
+  "raw_page_sha256": "6889e2bd82f6d765bdcf576db29bfebb09148b3d97a281a37db431402852e1f7",
+  "raw_text": "(6.10.95)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        97.05288,
+        205.98363,
+        107.3814
+      ],
+      "line": 2,
+      "text": "10.6.7.1 Yielding"
+    },
+    {
+      "bbox": [
+        449.2795,
+        121.9014,
+        486.07035,
+        131.8617
+      ],
+      "line": 3,
+      "text": "(6.10.95)"
+    },
+    {
+      "bbox": [
+        197.99984,
+        133.4736,
+        271.72801,
+        144.5136
+      ],
+      "line": 4,
+      "text": "(cid:23)(cid:11) = (cid:23)(cid:14) = %Z"
+    },
+    {
+      "bbox": [
+        125.99092,
+        147.3417,
+        155.11878,
+        157.3017
+      ],
+      "line": 5,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        143.99165,
+        169.7535,
+        381.83319,
+        180.4617
+      ],
+      "line": 6,
+      "text": "Z = plastic section modulus about the axis of bending, mm3"
+    },
+    {
+      "bbox": [
+        125.99222,
+        205.65318,
+        257.58592,
+        215.9817
+      ],
+      "line": 7,
+      "text": "10.6.7.2 Flange local buckling"
+    },
+    {
+      "bbox": [
+        125.99306,
+        229.1816,
+        485.89436,
+        239.1416
+      ],
+      "line": 8,
+      "text": "(a) For compact sections, the limit state of flange local buckling does not apply."
+    },
+    {
+      "bbox": [
+        143.9928,
+        246.4616,
+        309.76223,
+        256.4216
+      ],
+      "line": 9,
+      "text": "(b) For sections with noncompact flanges"
+    },
+    {
+      "bbox": [
+        449.28097,
+        278.6216,
+        486.0724,
+        288.5816
+      ],
+      "line": 10,
+      "text": "(6.10.96)"
+    },
+    {
+      "bbox": [
+        331.68051,
+        282.1706,
+        353.67964,
+        290.3306
+      ],
+      "line": 11,
+      "text": "(cid:2) K”"
+    },
+    {
+      "bbox": [
+        197.99999,
+        289.5506,
+        413.22596,
+        300.5906
+      ],
+      "line": 12,
+      "text": "(cid:23)(cid:11) =(cid:23)(cid:14)−Ã(cid:23)(cid:14)− %OÄì3.57 ‹ −4.0í—(cid:23)(cid:14)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0816-l0003-3eda90377569.png",
+    "pdf_page": 816,
+    "pixel_bbox": [
+      367,
+      293,
+      1506,
+      444
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "0a12f56ceac0ec594baf9d5fc2af8016212bc19c9d21b06b4cb7194102ac5603",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    97.9014,
+    501.84,
+    147.8617
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.6.7.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

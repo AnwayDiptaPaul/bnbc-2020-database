@@ -1,0 +1,1 @@
+- [The area of horizontal shear reinforcement shall not be less than 0.0025](../../../records/33/33e2b43dbf2e9fb4f4a9694083a4835a6ee5779772221c8a37f361a5acd3b175.json) · PDF 1253

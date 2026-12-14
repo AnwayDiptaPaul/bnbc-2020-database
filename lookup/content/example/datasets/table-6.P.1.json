@@ -1,0 +1,66 @@
+{
+  "label": "Table 6.P.1",
+  "pdf_page": 1323,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/27/p1323.webp",
+  "columns": [
+    "system class",
+    "lateral system",
+    "R",
+    "Omega0",
+    "Cd",
+    "B and C height limit m",
+    "D height limit m"
+  ],
+  "rows": [
+    [
+      "building frame",
+      "BRBF with non-moment beam-column connections",
+      7,
+      2,
+      5.5,
+      "NL",
+      48
+    ],
+    [
+      "building frame",
+      "special plate shear wall",
+      7,
+      2,
+      6,
+      "NL",
+      48
+    ],
+    [
+      "building frame",
+      "BRBF with moment beam-column connections",
+      8,
+      2.5,
+      5,
+      "NL",
+      48
+    ],
+    [
+      "dual with SMF",
+      "BRBF",
+      8,
+      2.5,
+      5,
+      "NL",
+      "NL"
+    ],
+    [
+      "dual with SMF",
+      "special plate shear wall",
+      8,
+      2.5,
+      6.5,
+      "NL",
+      "NL"
+    ]
+  ],
+  "notes": "NL means no limit. Dual systems require special moment frames capable of resisting at least 25% of the prescribed seismic forces. Appendix P has a fallback scope defined in P.1.",
+  "reconciled_grid": "layout/27/p1323-grid-01.json",
+  "grid_review": "Restored grouped system rows and two seismic-category height-limit columns. Preserved the printed half-unit values.",
+  "verification": "Read five systems, all coefficients, and the caption, height and dual-system conditions."
+}

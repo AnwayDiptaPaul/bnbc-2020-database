@@ -1,0 +1,1 @@
+- [Coefficients and Factors for Basic Seismic Load Resisting Systems](../../../records/a6/a6a7e733c851cd0e88cfa1a9645368269229393cae87f2657fca257dedb58185.json) · PDF 1323

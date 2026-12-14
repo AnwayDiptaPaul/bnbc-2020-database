@@ -1,0 +1,30 @@
+{
+  "label": "Table 6.5.7",
+  "pdf_page": 392,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/08/p0392.webp",
+  "columns": [
+    "aggregate type",
+    "aggregate coefficient",
+    "concrete coefficient"
+  ],
+  "multiplier_per_degree_C": 1e-06,
+  "rows": [
+    [
+      "flint or quartzite",
+      11,
+      12
+    ],
+    [
+      "granite or basalt",
+      7,
+      10
+    ],
+    [
+      "limestone",
+      6,
+      8
+    ]
+  ],
+  "verification": "Checked the normalized coefficient unit and all six values in the rendered table."
+}

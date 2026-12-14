@@ -1,0 +1,33 @@
+# permits-and-occupancy
+
+- [Responsibilities of the Authority.The Authority shall (g) · (g) introduce IT based automated procedure for permits and online](../records/1a/1a4e4b83705573f2c3280e19203146c3c995e5b1a55c0caaa7b06bd321cf5e4e.json) · `bnbc:2020:p02:chapter:2:clause:13:marker:g:pdf-0007-line-0017`
+- [shall be permitted to be computed by more detailed calculation of](../records/0a/0a187b63f4ed00802a3cae949bc1181dd8b95f1692a627e6719c45fdbf92cf22.json) · `bnbc:2020:p06:chapter:6:clause:6.4.2.2`
+- [shall be permitted to be the lesser of the values computed from Equations](../records/0e/0ec6cf76c2b34388171576e3fe3d597bdc4eefc031a5a19605d584b7077aeaeb.json) · `bnbc:2020:p06:chapter:6:clause:6.4.8.6`
+- [Slenderness effects shall be permitted to be neglected in the following](../records/c7/c7d38567f5ee2cc29c891b00cc9dd6ddbb0b4c4ad14ec226379c8e216188092a.json) · `bnbc:2020:p06:chapter:6:clause:6.3.10.1`
+- [Splices of reinforcement shall be made only as required or permitted](../records/37/3788b2042d07e4b918e3eb942f0f6f2855dc955cbe382587447cafc8cf193f45.json) · `bnbc:2020:p06:chapter:8:clause:8.2.12.1`
+- [Strut-and-tie models, provided in Appendix I, shall be permitted to be](../records/3e/3e475796243110726ce9cdaf2938dd9797365049c1616837d881406a4e6cde0c.json) · `bnbc:2020:p06:chapter:6:clause:6.1.4.4`
+- [The Building Official shall not issue permit for undertaking the proposed work](../records/01/010f6cda5eced4c3192ab9c980e50c2dd2cad987cc1b29a58480677126777447.json) · `bnbc:2020:p02:chapter:3:clause:3.14.5`
+- [The effective length factor, k shall be permitted to be taken as 1.0.](../records/61/6105e7bd16aa375ffc50736c71b078e843b406e2ad7af7bcedf6a930090115aa.json) · `bnbc:2020:p06:chapter:6:clause:6.3.10.6.3`
+- [The ends of each shearhead arm shall be permitted to be cut at angles](../records/71/71d9890b65da49e37b8f90344391f965393415c4338761f72a71d6aaa887f6ff.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.4.3`
+- [The following methods shall be permitted for the design of the](../records/c3/c3ccb67c3e33d8743291ab5152ee889c15d7ccaa7738f7384f1f038cfe228cc3.json) · `bnbc:2020:p06:chapter:9:clause:9.13.4.1`
+- [The following shall be permitted to assume:](../records/dc/dc9f61511a87c0515a5c8f770292366ae7cd9e5c4da07d85d757c01802dcf360.json) · `bnbc:2020:p06:chapter:6:clause:6.1.12.1`
+- [The following types of shear reinforcement shall be permitted:](../records/47/471d354439afb340449e22438fd0d3f0cbf9c8c4e17497399b7f1cd8de42fe1b.json) · `bnbc:2020:p06:chapter:6:clause:6.4.3.1.1`
+- [The permitting authority through building officials shall determine if any](../records/0a/0aeb8c1629dff86ecb90caac40f42217b637c4044d88def2dd1e1ea27fe587ee.json) · `bnbc:2020:p09:chapter:2:clause:2.1.1.1`
+- [Ties shall be permitted to cross struts. Struts shall cross or overlap only at nodes.](../records/0c/0cca40ed4e354b290b7872ab60c92fa8b80c85ab1c4125a0acb8abd3d427b171.json) · `bnbc:2020:p06:appendix:I:clause:I.2.4`
+- [Types of Permit](../records/bd/bd0a9280e14dfdf84a2bee79533fa183f9f6fee25e7dafdded6f510f6aaba676.json) · `bnbc:2020:p02:chapter:3:clause:3.2`
+- [Types of Permit (a) · (a) Land use certificate.](../records/76/76da489f53f789036512598088d84fd41eb7e4842406ce986776c5f153f21662.json) · `bnbc:2020:p02:chapter:3:clause:3.2:marker:a:pdf-0014-line-0030`
+- [Types of Permit (b) · (b) Large and specialized project permit.](../records/f6/f6161459d7f89981ad9e6efd1d3e9efc445874d42349b6463cdf3025d3e6d58e.json) · `bnbc:2020:p02:chapter:3:clause:3.2:marker:b:pdf-0014-line-0031`
+- [Types of Permit (c) · (c) Building permit.](../records/b9/b94190e9db22a98aa25af0a54333f354b1f17585394de4a5cbe50b01cfb94dfc.json) · `bnbc:2020:p02:chapter:3:clause:3.2:marker:c:pdf-0014-line-0032`
+- [Types of Permit (d) · (d) Occupancy certificate.](../records/f7/f7768b5117cd7843eb429bdcf04cf2987d4f614a2d194f4352f9c8b87cceb585.json) · `bnbc:2020:p02:chapter:3:clause:3.2:marker:d:pdf-0014-line-0033`
+- [Unless otherwise permitted by the engineer, all reinforcement shall be](../records/bf/bf56c69dc40b10b168ed7f90eeca027b15d439bb3625e694057647acac842563.json) · `bnbc:2020:p06:chapter:8:clause:8.1.3.1`
+- [Use of any consistent set of assumptions is permitted for computing relative](../records/de/de154d40505296387e4b0bebc276fa50bc89d12c5376a94f5dc7d51e6ccb6051.json) · `bnbc:2020:p06:appendix:J:clause:J.1.5.1`
+- [Use of any set of reasonable assumptions is permitted for computing relative](../records/ed/edc811595d4557736a0acd769debf4b9442b553981e172f0db6f55d918fccd26.json) · `bnbc:2020:p06:appendix:J:clause:J.7.4.2`
+- [Use of compression reinforcement shall be permitted in conjunction](../records/b5/b5f478099fb157443e3f96fba088801fe2afc9c8a3ba696b84893a99510ad80e.json) · `bnbc:2020:p06:chapter:6:clause:6.3.3.5.1`
+- [Variations from the limitations of Sec 6.5.6.1 shall be permitted if](../records/bb/bbb730cea9f73d4e157ad59b1a0c58c51b682b59c45c208a2b5073a456b06619.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.1.8`
+- [Walls of solid rectangular cross section shall be permitted to be](../records/1a/1afd7a36ebdd54c90f68a6c842746cac4ac640390d52596360355363c4d24976.json) · `bnbc:2020:p06:chapter:6:clause:6.6.5.1`
+- [Welding of crossing bars shall not be permitted for assembly of](../records/5a/5a7180c12a27b634e1dae465eebd74281db734cfe23920328e14b27b98b4529a.json) · `bnbc:2020:p06:chapter:8:clause:8.1.5.4`
+- [When slenderness effects are not neglected as permitted by Sec 6.3.10.1,](../records/9c/9cfb332dc56cd337ef228d1028eeaf6378fd77cb5bde9816ef146c385da0451c.json) · `bnbc:2020:p06:chapter:6:clause:6.3.10.2`
+- [Where conduits or pipes as permitted by relevant provisions of](../records/3e/3ed8906a48edbf5002c735c2013e038a62d2e4d17a449da0e6562a03a9d6edfc.json) · `bnbc:2020:p06:chapter:6:clause:6.1.14.7`
+- [Where metal column capitals are used, it shall be permitted to take](../records/f1/f178d7cdf4fa67b32d9e4a33666eaedd8574abd1aa552e7e9523848986e04413.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.1.1`
+- [Where more than one construction type is permitted within a building as per](../records/d2/d2559b35b262edf1ce1da14c183ec26cb7ef9d09510107a3ea548c108b659c17.json) · `bnbc:2020:p03:chapter:1:clause:1.9.2.8`
+- [বিধি ১৩ · নির্মাণ অনুমোদনপত্র](../records/b6/b6f9a7d51a7394e9603d94687721e44ac635ed0507309ccc987a2ac77314d322.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:13`

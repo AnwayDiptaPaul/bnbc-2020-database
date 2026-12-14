@@ -1,0 +1,36 @@
+- [B.2.11 · Smoke and heat venting systems and mechanical exhaust systems shall be](../records/4d/4d1c5f211129d67583e459a79d0120ff0260d9cda951c708ca371280fed01396.json) · PDF 96
+- [B.2.12 · Venting systems are complement to fire extinguishing system. Where automatic](../records/72/7221342e22cce900c53002a2aeb7bc31147ee9a25dd513dbf6c936e4f1b2d799.json) · PDF 96
+- [B.2.13 · In industrial buildings exterior wall windows alone shall not be accepted as](../records/e4/e4d822e1e0ef798fea5326814b8174148f11939aca0a322c463723be8c70f9dc.json) · PDF 96
+- [B.2.14 · Vents shall be automatic in operation unless where designed specifically for](../records/99/99005285b0473aa013a90ef943cbcb2623ed05c62cf4fdec7fde717dcd5eb36e.json) · PDF 96
+- [B.2.15 · Release mechanism of vent closure shall be simple in operation and shall not be](../records/04/04b0afdf68f2770f79c1a3f127cd122b79871d7c70d2806007037877b8ee7fe0.json) · PDF 96
+- [B.2.16 · The automatic operation of vents can be achieved by actuation of fusible links o](../records/8f/8f5961b355867d8fded3e5f7c30dd50cdc476785a356a71ce9078327c1d7bdea.json) · PDF 96
+- [B.2.17 · When vents and automatic sprinklers where installed together, sprinkler shall go](../records/62/62305254c9f93daf1e8c2fe9faf1b971a698e58782b15fed28961803e9fc5ca5.json) · PDF 96
+- [B.2.18 · Materials used in hinges, hatches and other related parts in vents shall be](../records/80/80a19ee5612ea5bbbf368a164a8ea8e8d5390784fa640b84ba8f7a6cfe31c3a1.json) · PDF 97
+- [B.2.19 · Vents shall be properly sited, at the highest point in each area to be covered.](../records/2e/2e37c1d21e038cb7f78b01d34c0768809f0a0c071f8f7e21f9a96c76f9037ec4.json) · PDF 97
+- [B.2.20 · If possible, vents shall be sited right on top of the probable risk area to be](../records/bc/bce41848dc16cc6b11e153b4385ab004729ee3edd0b9552a1be01f513fa3d58a.json) · PDF 97
+- [B.2.21 · Minimum vent opening shall not be less than 1250 mm in any direction.](../records/c2/c20f0113d6695f6f6a55520a51b50995ef45662421b611b4a94cd81b92b6ec3f.json) · PDF 97
+- [B.2.22 · Vent spacing shall be designed considering the fact that higher number of](../records/75/75cf02270dfa783d794c0510cafee79f7b383a85376e11f330027ab9d582c991.json) · PDF 97
+- [B.3 · Deflagration Venting](../records/cc/cce17f54b832d34ed232d12e84de06d74af43460a98417bde705585d9a37fe83.json) · PDF 97
+- [B.3.1 · Deflagration is the propagation of a fire or smoke at a velocity less than the](../records/69/69a26b44f0134316921dd44b7b65ac6202e62bda6d310edd8d33e896ecdf310a.json) · PDF 97
+- [B.3.2 · The design of deflagration vents and vents closures necessitates consideration o](../records/85/85bba2e4cb500389ec5a5ff8d860e1d801bf101d755e4c86c9285eeb5abe0a96.json) · PDF 97
+- [B.3.3 · Deflagration venting is provided for enclosures to minimize structural damage to](../records/04/04ccd7eaf13b52495ee6a7c0570da5d1f7d7d9050dc9f4a919e2c92b57d4ea1a.json) · PDF 97
+- [B.3.4 · Venting shall be sufficient to prevent the maximum pressure that develops](../records/7a/7afa65594eee2656afefd8f3b07aa4c41f9756c33ec2cba48b08aceee4eeebcd.json) · PDF 97
+- [B.3.5 · The vent area shall be distributed as symmetrically and as evenly as possible.](../records/bb/bb5907ddb5c84679e6f320bd9456d799a63fad600e801c2008fd983d7c3cdd62.json) · PDF 97
+- [B.3.6 · The need for deflagration vents can be eliminated by the application of](../records/7c/7c88eadc4750eb0387275b9f0b970a14cd0bc1d4ed55aca94f82708c5ab12e46.json) · PDF 97
+- [B.3.7 · The vent closure shall be designed to function as rapid as is practical. The mas](../records/71/71619eab39dd747fc1a4019a4fc60102de25ea6d4cafac131665aa02bf57cd64.json) · PDF 98
+- [B.3.8 · When an enclosure is subdivided into compartments by walls, partitions, floors,](../records/25/25c3e88b8de3be01174ee4c9cf0010e8cc2dd8085c933371e80ccb8967af92d6.json) · PDF 98
+- [B.3.9 · It is possible to isolate hazardous operations and equipment outside of building](../records/dd/dd123ecc20fa60d7f8bb5e22dc382302fd2f45a6f7eda1e24a2c00b43028741a.json) · PDF 98
+- [B.3.10 · Sometimes it may not be possible to house hazardous operations and equipment](../records/94/9457f9d87ca9ed2358b51b62ffdc007622c67e863bc16cc476c30c6bca2f1529.json) · PDF 98
+- [B.3.11 · Unobstructed vent opening is the most effective pressure release vent structures](../records/c6/c61072240791de92b70c2ff5150f8d3e57ca0de499cdab33496d54b46ef6737f.json) · PDF 98
+- [B.3.12 · Explosion relief vents may be provided with open or unobstructed vents,](../records/80/808284932dc50ae6a16363ddffc3361a2d19e26cca2d1aae94621a9d76069bb7.json) · PDF 98
+- [B.3.13 · Roof vents covered with weather hoods shall be as light as possible and attached](../records/84/842b823d175c703eaa9c2ebb32b32113bfbec5e363e496760944870d85bf39f9.json) · PDF 98
+- [B.3.14 · Doors and windows used as explosion vents shall be so fixed as to open](../records/7a/7af5da5c9b83dea428fd34cf8ecf15d513fe452e4457687ef9981ef2dc0b3fa4.json) · PDF 98
+- [B.3.15 · Placed at the top or bottom, the hinged or projected movable sash shall be](../records/88/88b76ffe850056d2791417c915fc8a54dd3c0c29cdf81adfc5b880932d84561e.json) · PDF 98
+- [B.3.16 · Venting shall be so planned as to prevent injury to inmates and damage to](../records/1e/1eaeb60ba620374c3c3383d2cb2d8c98f9d3dd5808eff4dbdc594dde97f071d2.json) · PDF 98
+- [B.3.17 · If explosion are probable within the duct, they shall be equipped with diaphragm](../records/26/26dfa807601eef7364bc1b61cc10989bd304737137a11b67f38312b5b22b01fb.json) · PDF 99
+- [B.3.18 · Skylight with moveable sash that opens outward or fixed sash having panes of](../records/14/14b28d687a9de628ae6afb83027320c33d5bc5f9b14450b0ddcf6094a41d97b9.json) · PDF 99
+- [B.3.19 · For equivalent explosion pressure release, larger closed vents will be required](../records/7f/7f71eba44632d015d2ccba71c51639dbcc00ddfb00a6a9c348bf987975368831.json) · PDF 99
+- [B.3.20 · As far as possible hazardous areas shall be segregated be means of fire walls or](../records/8c/8cdd806e9d9c6b6a80f7b47ae3aead99a03a5aae0c604391a8c65293faf4a38f.json) · PDF 99
+- [C.1 · General](../records/f9/f9cc1558cfc31b1570a564b1f74098cb9f0c0d77f10f8ca645ba7196c44b1f21.json) · PDF 100
+- [C.2 · Choice of Fire Detectors](../records/fc/fc04ff0d092c0ea1468a8ed5100fe84c4ee41efa1b0bed5ff80a9d265bfa9551.json) · PDF 100
+- [C.2.1 · Heat Detectors](../records/f0/f00395da995dc0f1de630ae328e9391d17b6b1268bdfd7fb719f59ec9ff82e03.json) · PDF 100

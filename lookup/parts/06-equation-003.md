@@ -1,0 +1,36 @@
+- [6.2.68 · Storey distribution of lateral seismic forces above isolation](../records/21/21ce0463f6eee524444c95de36c643fdee6dcb2a91dd701273d08ab6f1a3fa03.json) · PDF 194
+- [6.2.69 · Maximum static water depth for coastal hydrostatic loads](../records/a1/a101d2a6e0ea7062d7d20a4dc0c29b8a7a8236b7aefbc1b4fd9d2baaef1c5764.json) · PDF 201
+- [6.2.70 · Coastal flood depth from extreme water level and site elevation](../records/38/38f86b6eac395d256eeeef532295b9bc299208bb1f9eb5417a53a0194b4e710e.json) · PDF 201
+- [6.2.71 · Fallback cyclone surge height inland](../records/52/5209bdb74468dd95f7a94163c4840b546765dc84be2e18c440c6f75acb1260b2.json) · PDF 203
+- [6.2.72 · Equivalent surcharge depth for moving floodwater at or below 3 m/s](../records/8a/8a1ad2000e5f253601790ff023405b815ca8d950d9c2891deb14f8d5840caccb.json) · PDF 205
+- [6.2.73 · Depth-limited breaking wave height for coastal building loads](../records/a9/a969bb9d8698ac4a61ccfbd83569135e11124a30aefa7e2eaa714b4ccd24c156.json) · PDF 207
+- [6.2.74 · Local still-water depth for breaking wave loads](../records/07/07815b84c05b1edb94a954e363230075f44af7403badce259fa0ca9453fe024a.json) · PDF 207
+- [6.2.75 · Breaking wave force on rigid vertical piles and columns](../records/52/52be7d1465cac15d4f22f72e71f91a8797ed3473d9c8497fec706dc7d68fbed6.json) · PDF 207
+- [6.2.76 · Maximum combined breaking wave pressure on a rigid vertical wall](../records/a3/a364363d4b99797ad4bd961353000c8990445761864ae10005279c2ac34e7ee0.json) · PDF 208
+- [6.2.77 · Net breaking wave force on a rigid vertical wall with dry space behind](../records/d0/d000266115ba9c46d6bc5933b7a620e5b7f833d22e1a53a59a369e43a8fb3f4d.json) · PDF 208
+- [6.2.78 · Net breaking wave force on a rigid vertical wall with free water behind](../records/8e/8ea0e17dc4c6cd8d0373998e02a96e5d1191e14cbb493fa1a3f42f566d12b0f2.json) · PDF 208
+- [6.2.79 · Horizontal breaking wave force on a nonvertical wall](../records/9a/9a3b6a1a296dac46afc8f0909be35fe7cccf784d01d069113acb57f4362ff70d.json) · PDF 209
+- [6.2.80 · Horizontal breaking wave force from oblique incidence](../records/e8/e8d70254da5100c9e487d818aa758e2319c9c12c54de2a7f6c6b18ea620668db.json) · PDF 209
+- [6.2.81 · Floodborne debris impact force on buildings and structures](../records/2d/2d128c22134dcab360933bec6f5b78bd0775e6f227c98182b23234a0160edcbe.json) · PDF 210
+- [6.2.82a · Helicopter landing area actual-weight live-load case](../records/30/30c0e1c62d19a2e4f63c350cc1bc75f7d9aea20ffb09c26a841fbfa18c33a9ee.json) · PDF 216
+- [6.2.82b · Helicopter landing area concentrated impact live-load case](../records/97/978245b4f5b804705edcf81ab3a44a99bdd49df52edbcd7b87434632b4c5579c.json) · PDF 216
+- [6.2.82c · Helicopter landing area distributed live-load case](../records/08/088a1e45d03b050a2085f3051cb5c5dc305e52a20b83e78697c8e9c813a11fa7.json) · PDF 216
+- [6.3.1 · Critical void ratio for collapsible soils](../records/db/db60bef7b50ced16c50b2a641b0d628f80dee573c3de38e21eeab29645f4b4cb.json) · PDF 245
+- [6.3.2 · Collapsible soil saturation condition](../records/66/66628c0c52f3f7978d72955a65a4d866dcc00475d36289e779267c736421a843.json) · PDF 245
+- [6.3.3 · Relative subsidence of a soil specimen](../records/41/413ec5a43860df044b5cf8bb34be6f5d6af140f9a9c169f282abb6be41e33e0a.json) · PDF 245
+- [6.3.4 · Exchangeable sodium percentage for dispersive soils](../records/b7/b74f1ae9a94559d99e5aeee663469d2869bb7add1ed1ea1fe6d14b7325a03908.json) · PDF 246
+- [6.3.5 · Exchangeable magnesium percentage for dispersive soils](../records/35/35267deac9a2643bfa3eeb694d53d6e6c1a56e1a51e9c67cbeaf5c802be61bdc.json) · PDF 246
+- [6.3.6 · Factor of safety against liquefaction](../records/8a/8abf10a5bdae11ae07074122a6871dd820e00622cbd520a2130c3bb41b3af48f.json) · PDF 267
+- [6.3.7a · Maximum cyclic shear stress in the assumed soil column](../records/77/770aee9b2b578ed2fa859214f5626f35b64df2f7543a4442337d9449299cc1c7.json) · PDF 267
+- [6.3.7b · Stress reduction coefficient for liquefaction assessment](../records/90/9020433433465b1c6191777ee1bb81d31939d8142fb10fde0c10b206bd47928d.json) · PDF 267
+- [6.3.8 · Cyclic stress ratio for liquefaction assessment](../records/94/94073c06e0bddeee82807800ddee390c80c64adab0e66e86129b72df769f0a54.json) · PDF 267
+- [6.3.9 · Modulus of subgrade reaction for raft foundation analysis](../records/ef/ef605f093960b92d81cbc2b581f817ad602f36d2728c95909368eb671462153e.json) · PDF 269
+- [6.3.10 · Short-direction reinforcement distribution in a rectangular footing](../records/a4/a48eb6c78c85afd213b97f8d99a3f73c7be86a1f60786c54ed66995037cf1958.json) · PDF 271
+- [6.3.11 · Ultimate axial compression capacity of a driven precast pile](../records/0c/0cc30921ea794ea151082f4c32de121b2e8b64927dda3c98bfe7bbfd09c8a855.json) · PDF 276
+- [6.3.12 · Ultimate uplift capacity limit for a driven precast pile](../records/24/24228819976303f82afdf329a0d8b4d85eed0f9f3ddffadbcfadb26039a06271.json) · PDF 276
+- [6.3.13 · Allowable working axial load of a driven precast pile](../records/59/596ff34b5f060889e668448a613ef0be3867b995f657b33059de55bb804bff28.json) · PDF 276
+- [6.3.14a · Static shaft friction of a driven precast pile](../records/b2/b29ac77963cae368891b685b1167d98e84df86b3d775f68becb186e3da4de006.json) · PDF 276
+- [6.3.14b · Static end bearing of a driven precast pile](../records/2c/2c441cf3e2b65fcfb72fddb85a8ecc3004e65e54bb9fc075ceef7bc143055f47.json) · PDF 276
+- [6.3.15 · Shaft friction of a driven pile in layered soil](../records/b8/b86e0860441953e6496ab68884737906ae7b0fcb533ddf7d1c9a730c5d083602.json) · PDF 277
+- [6.3.16 · Alpha-method pile shaft resistance in cohesive soil](../records/66/66d1e3863924dd3f9803dddf94be0404ecceaf5abc24ee1c8a79dc22ada99e5f.json) · PDF 278
+- [6.3.17 · Undrained end bearing of a driven pile in cohesive soil](../records/85/8506c9546056f27c97421430a10502952e8539ea7128dad7dcc3fa21188a363f.json) · PDF 278

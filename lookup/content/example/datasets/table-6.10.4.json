@@ -1,0 +1,58 @@
+{
+  "label": "Table 6.10.4",
+  "pdf_page": 847,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/17/p0847.webp",
+  "continuation_page": 848,
+  "columns": [
+    "welding process",
+    "position",
+    "groove",
+    "effective throat"
+  ],
+  "rows": [
+    [
+      "SMAW",
+      "all",
+      "J, U or 60° V",
+      "groove depth"
+    ],
+    [
+      "GMAW or FCAW",
+      "all",
+      "J, U or 60° V",
+      "groove depth"
+    ],
+    [
+      "SAW",
+      "F",
+      "J, U or 60° bevel or V",
+      "groove depth"
+    ],
+    [
+      "GMAW or FCAW",
+      "F or H",
+      "45° bevel",
+      "groove depth"
+    ],
+    [
+      "SMAW",
+      "all",
+      "45° bevel",
+      "groove depth minus 3 mm"
+    ],
+    [
+      "GMAW or FCAW",
+      "V or OH",
+      "45° bevel",
+      "groove depth minus 3 mm"
+    ]
+  ],
+  "notes": "F flat, H horizontal, V vertical and OH overhead. The groove geometry column cites AWS D1.1 Figure 3.3.",
+  "reconciled_grid": "layout/17/p0847-grid-01.json",
+  "additional_reconciled_grids": [
+    "layout/17/p0848-grid-01.json"
+  ],
+  "grid_review": "Restored the vertically merged process, groove and effective-throat cells across both page images, including continued position-dependent rows.",
+  "verification": "Read the six process/position rows, merged headings, bevel angles and minus-3 mm entries across the two pages."
+}

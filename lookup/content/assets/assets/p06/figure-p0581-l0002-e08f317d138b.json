@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    198.36215,
+    333.132,
+    413.9098,
+    342.132
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.7.5:at:pdf-0581-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.7.5",
+  "official_reference_id": "bnbc:2020:p06:figure:6.7.5",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 581,
+  "raw_line_sha256": "fae2be12934f299434a393f757df4d70a3afc687b8131f5ad040259417ad7ca3",
+  "raw_page": "raw/part-06/page-0581.json",
+  "raw_page_sha256": "ec0a34f324203e3e7ddb0956b95152e6584557aa70923688aae028582f681a7c",
+  "raw_text": "Figure 6.7.5 Masonry walls required in high wind regions",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0581-l0002-e08f317d138b.png",
+    "pdf_page": 581,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "0c044d53a86f79454ac7e8f0fc862551d9b83bb45c79e5cf12487348421d7cc0",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.9.8.4"
+  ],
+  "text_offset": 0
+}

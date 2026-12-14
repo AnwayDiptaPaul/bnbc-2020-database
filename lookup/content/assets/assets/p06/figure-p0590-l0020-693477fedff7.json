@@ -1,0 +1,75 @@
+{
+  "bbox": [
+    131.5199,
+    485.7721,
+    474.09362,
+    494.7721
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "embedded_or_margin_reference",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_shared_caption_page_context_unreviewed",
+  "force_full_page_context": true,
+  "identity_reconciliation": {
+    "case_id": "side-by-side-6.7.12",
+    "classification": "caption_candidate",
+    "force_full_page_context": true,
+    "kind": "figure",
+    "occurrence_id": "bnbc:2020:p06:figure:6.7.12:at:pdf-0590-line-0020-char-0034",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Second independently numbered figure caption shares an extracted line with the first; both visible source labels are definitions."
+  },
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 20,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.7.12:at:pdf-0590-line-0020-char-0034",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.7.12",
+  "official_reference_id": "bnbc:2020:p06:figure:6.7.12",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 590,
+  "raw_line_sha256": "904697f4a8a31cc4b019f34b59e0a6b99e24eb4a5fba2eb785f2393b61fb3a65",
+  "raw_page": "raw/part-06/page-0590.json",
+  "raw_page_sha256": "24479560c97ec601f1bfd894f953ef1eb76f9b0441284b8300efa6a38b420241",
+  "raw_text": "Figure 6.7.11 Flexural failure of Figure 6.7.12 Horizontal reinforcement in",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0590-l0020-693477fedff7.png",
+    "pdf_page": 590,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "eade5f20e988d7a47923c1d40122229e780a6c9107516593710d485d0253482c",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.11.5.3"
+  ],
+  "text_offset": 34
+}

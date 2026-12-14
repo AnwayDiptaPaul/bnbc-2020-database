@@ -1,0 +1,36 @@
+- [D.9 · Handrails and Grab Bars](../records/65/6529e832b20e15a7462a4b17520eedc445dbee7ed44a05e1ac3619f548748298.json) · PDF 200
+- [D.9.1 · General](../records/31/317a0e1d80fb528dc60667015cf1d01a028ac8c741ee727dbef8e8350225fc70.json) · PDF 200
+- [D.9.2 · Specific Requirements for Handrails and Grab Bars](../records/40/40233ffca30d655544a0723bd9da11d277b4a017bf839d5d0e9f9e627cae7e10.json) · PDF 200
+- [D.9.3 · Structural Strength](../records/1f/1fffee39dadf029376fe329a5f05200e85dea273960ed06f23c151bd4fdfed50.json) · PDF 201
+- [D.10 · Curb Ramps](../records/36/367be459c657622379876130dfffab2b26953ff58a639f5d1223ef3b7a84fed3.json) · PDF 201
+- [D.10.1 · General](../records/a8/a89108322a10f3986946847a0ffe1ebcbef8057a23fb1d6a4b43ad86d4443f53.json) · PDF 201
+- [D.10.2 · Gradient, Width and Surface of Curb ramp](../records/97/97852236e4beb31b241ac6a049d5350aef35c3e9ae69db1912d3aae8928b4ed3.json) · PDF 201
+- [D.10.3 · Location of Curb Ramps](../records/53/53213515ef833932f2d1a58767740adf81ceed32587cd25ba22c0f29990d41af.json) · PDF 202
+- [D.11 · Accessible Ramps](../records/47/47657ad3217c0cd8a90e0e90f9f3063d1b626a58932106dcdf2109d12cd4da4b.json) · PDF 202
+- [D.11.1 · Gradient, Width and Surface of Accessible Ramp](../records/c4/c443cb30f5e284aede40ce38832ad41d935f484097ffb23bd8397b1f0ed2fac4.json) · PDF 202
+- [D.12 · Accessible Stairs](../records/fb/fb821456cc72bb339e7a63591051cfd63136f7f2eccb0a50f0a908b0c2d52b3c.json) · PDF 202
+- [D.12.1 · General](../records/4b/4bddc4533f4fe838d077c8dd3390ee8c42c76b6f2a824dc69fb357e193905c6f.json) · PDF 202
+- [D.12.2 · Tread, Riser and Nosing](../records/b0/b09979e249d8efab077ab3cfb72bb1f2cefcc15cb653d45f335b4e2a75785251.json) · PDF 205
+- [D.12.3 · Warning Indicators](../records/6a/6ad413208746061b819658902adf3c620f643674c514e47e4523b8563713d788.json) · PDF 205
+- [D.12.4 · Stair Handrails](../records/43/439607ff98d2896090c8902b386d02646e0d98ab504d991ed20ad3889cee01fe.json) · PDF 206
+- [D.13 · Accessible Seating Space and Counter Services](../records/c0/c083d9717eb6a5338becc9d91acc2de45809dea863024ca660847165317039b6.json) · PDF 206
+- [D.14 · Sanitary Provisions](../records/a5/a56da35e094efe321befc87f50fc878611ddb8620b5d059192818aab47b4c01d.json) · PDF 207
+- [D.14.1 · General](../records/ad/ad9d857135b16f9aaf08ba23b863b6a5635dd9f55cbf5ea9ccecaea4a70171b5.json) · PDF 207
+- [D.14.2 · Fixtures and Accessories of Accessible Toilets](../records/05/05a7b9a8cd1a47cfd432420b65d0fbf6ae767e9d2a1984408e25b2637c0f57dd.json) · PDF 207
+- [D.14.2.1 · Accessible wash basin](../records/1c/1c0e4758c7e7309f0cd72084dfe8078dc620e03127ef9d7b07599faa2ba8f570.json) · PDF 208
+- [D.14.2.2 · Accessible water closet](../records/a4/a405080eefed32044570b582b39999f6a9a5feb3a59d3c557fb311dd5aab3920.json) · PDF 208
+- [D.14.2.3 · Accessible urinals](../records/e1/e1709c5b91a7cedf4d88fb4301f896bd075d61137a236b9d003fb709c28e9aae.json) · PDF 208
+- [D.14.2.4 · Washroom accessories](../records/82/82be65f7721f301d6f83ed25cfc64b1c35e672348435b08f5f1d49502d2fce6e.json) · PDF 208
+- [D.14.2.5 · Signs at washroom entrances](../records/b7/b7fc3d72937ebc312d4d63ef0c3d95a06e0df876fe1f1a19407df61d8eaad08b.json) · PDF 208
+- [D.15 · Doors of Accessible Washroom and Water Closet Compartment](../records/c4/c4f42715813743605a2e5e0c524542dd8848ef3f91983e99bb6da5953d17fd68.json) · PDF 208
+- [D.16 · Grab Bars](../records/ed/ed3c343d289742dcd5904c9966b09d3893f16daa50aedf06db76f4522b1e5bf1.json) · PDF 209
+- [D.17 · Emergency Call Bell](../records/f1/f1d3222f4277229b42cc5ef7c7286d1ea437ab7835ade6feefd040a640c6ac81.json) · PDF 209
+- [D.18 · Individual Water Closet Compartment](../records/d8/d80aba0a3023ea0b85a036c208a48ce4c82bc0ba50885adad4c8d0df2e582020.json) · PDF 209
+- [D.19 · Water Closet Compartment In Public Toilet](../records/ad/ad195723a1f22afcc8bc14770648394926ab360ebd2dd003c59e5616270c95b0.json) · PDF 209
+- [D.20 · Bath Facilities](../records/c8/c8bbc6bba4887c78eac96918f66d0bcec8ee0d6a772ebbbdcd6634b74cd9b293.json) · PDF 210
+- [D.20.1 · General](../records/63/635b3783c464abfaa90b0f30d9d1bcd5b762633633542b217e66cc5493410eca.json) · PDF 210
+- [D.20.2 · Accessible Bathtub](../records/0c/0ca158c8fdc1205910c03f7dba91e884d98dfe02cdb2b4ba62d42010649981df.json) · PDF 212
+- [D.20.3 · Accessible Shower Stall](../records/c4/c47ea7ea2a17ff094ce1c480f58c0effc2bc9e0962c2ed40729959dd87820a1d.json) · PDF 212
+- [D.21 · Kitchen Facilities](../records/e4/e409b4706a39193275e38d0ba22799e2cfbc843a8b46ce48d7a193d72fd3cd22.json) · PDF 214
+- [D.22 · Lifts](../records/bf/bf32bf58c431c71171d8af52607d59dbc900d98959b59f8fcf58ffe17eff13dc.json) · PDF 215
+- [D.22.1 · General](../records/ce/ce909fe4053106bd0ab10af776281fffe93d4c26b01a259c1b6211c795609588.json) · PDF 215

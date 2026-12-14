@@ -1,0 +1,42 @@
+# electrical
+
+- [Checking the conformity with the Bangladesh Standard](../records/68/6861d295b59adf04c2874abe3e95aa4d961eb2ef14635c266591eef5be1a1e07.json) · `bnbc:2020:p08:chapter:1:clause:1.3.42.3`
+- [Circuit breakers on each live conductor](../records/2c/2c1cca5ae766e1cd4f481ca07d097503507a9d27fb175c0f274870b440ee4af6.json) · `bnbc:2020:p08:chapter:1:clause:1.3.26.2`
+- [Circuit wiring](../records/46/467cd2200af44f2b4af978527247a0167fb270954b1d95df051acf5874a41a8b.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.3`
+- [Circuit wiring 1.3.4.3(a)(i)](../records/20/20555bf472ec2f2ee3f8758bf51c6262b49471427428b0e9e433ee5f3a51443f.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.3:marker:i:pdf-0052-line-0023`
+- [Circuit wiring 1.3.4.3(a)(ii)](../records/9b/9bdfa7c90209dd04b1f60f3764d523ccec38346b3471557901cc80f2aaec5af8.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.3:marker:ii:pdf-0052-line-0024`
+- [Circuit wiring 1.3.4.3(a)(iii)](../records/31/31984c9389fa3e04169102370385ea8dfad5e6ee82aa8ad2051214654206032e.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.3:marker:iii:pdf-0052-line-0025`
+- [Compact Fluorescent Lamp (CFL) Energy Saving Lamps](../records/25/25d2589c4a4a607960642e96fe9ed3417941e1759a2f41a800170ed00e87be26.json) · `bnbc:2020:p08:chapter:1:clause:1.2.8:marker:iii:pdf-0036-line-0026`
+- [Concealed telecommunication cable wiring](../records/6a/6a4dd25a2984dae57e9623873495b9da4f25788be8f84fdcd5063c356e586a95.json) · `bnbc:2020:p08:chapter:1:clause:1.3.34.2`
+- [Concealed wiring](../records/c8/c8bbea950fa1da2254990ffaf5e19e8b1edcf8ae3065b745840072532e5d4eba.json) · `bnbc:2020:p08:chapter:1:clause:1.3.6.2`
+- [Conduits and conduit fittings](../records/5d/5dd4fb536e29cfb98fe4d4935bdc0f1ae601396d64f7eb91717b18c119652e84.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.1`
+- [Conduits and conduit fittings 1.3.9.1(a)(i)](../records/ed/ed3d077e2c2511cd0c6e3b8a708b54a3844792c6b0817ab5a984632dc62562e6.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.1:marker:i:pdf-0062-line-0007`
+- [Conduits and conduit fittings 1.3.9.1(a)(ii)](../records/4e/4ef9265b33403b34967bad1e5b91cf7c1c378d6784993a32842508e56ead923e.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.1:marker:ii:pdf-0062-line-0012`
+- [Conduits and conduit fittings 1.3.9.1(a)(iii)](../records/b4/b4d3ccc847bffc96dd0ec6bed517aa1402d765133e381324e41866fcb90832f7.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.1:marker:iii:pdf-0062-line-0014`
+- [Conduits and conduit fittings 1.3.9.1(a)(iv)](../records/8d/8da9e2f8be4e00a99650f40f20fdb655fbdb8d59585d4d9b5643aa272e9e4798.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.1:marker:iv:pdf-0062-line-0016`
+- [Conduits and conduit fittings 1.3.9.1(a)(v)](../records/8b/8b1622ebede5100008419c8e46fa51d73b23c8c0960f0df2ea93f309cfa34787.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.1:marker:v:pdf-0062-line-0018`
+- [Conduits and conduit fittings 1.3.9.1(a)(vi)](../records/27/27b6b36a17b89f5c61b07ca32b51f4542889b88d09a9158092d7c2d3cea6d9a2.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.1:marker:vi:pdf-0062-line-0019`
+- [Conduits and conduit fittings 1.3.9.1(a)(vii)](../records/66/66414645d5381ec958cdb92c05bfc8c4c25e4b7f75fb56d2829c932fa085db1f.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.1:marker:vii:pdf-0062-line-0022`
+- [Conduits and conduit fittings 1.3.9.1(e)(i)](../records/48/489d74f655c2267744fc5a5a65ebd2085410a1d9f3d031bc2771b14030a7d5d7.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.1:marker:i:pdf-0063-line-0010`
+- [Conduits and conduit fittings 1.3.9.1(e)(ii)](../records/9a/9a46fd70385dedb651081d70431e48c61d1d13858d079626ae6c4a5e285c1fe8.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.1:marker:ii:pdf-0063-line-0013`
+- [Conduits and conduit fittings 1.3.9.1(e)(iii)](../records/f4/f436fbf6b5ddb40c4499c598ad03f21855375a1304334e440cfbf55af236766a.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.1:marker:iii:pdf-0063-line-0016`
+- [Conduits and conduit fittings 1.3.9.1(e)(iv)](../records/bf/bf1a5208cdc631bd2c960837721beb12b5962604650a5ccde0a2caf23a25fe62.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.1:marker:iv:pdf-0063-line-0020`
+- [Conduits and conduit fittings 1.3.9.1(e)(v)](../records/7f/7f438f77db93fae2f7767f5f7be307283cc994ab5de40115079ee5597786a64c.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.1:marker:v:pdf-0063-line-0022`
+- [Conduits through the Building Expansion Joints](../records/a9/a9feb4f377cd180bee72230ed78ade55def9d60c153bdd955e05f67a01a433fc.json) · `bnbc:2020:p08:chapter:1:clause:1.3.10`
+- [Conduits, Channels, Cables, Conductors and related Accessories](../records/76/76b37fdadaffdfaec7ccb547da6501cdec40043b741748d01d7107a4fdcfe04a.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9`
+- [Connection unit](../records/ed/edd301da808e44b38a44ba39662ca792b643b8383c81e15065eb2a382fd1102c.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.4:marker:vi:pdf-0048-line-0027`
+- [Cutout box/circuit breaker box](../records/f2/f281d054ea89acbfa50b9534af19cd3d42e34c274a954b41c1440ce9121dc076.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.5:marker:h:pdf-0050-line-0025`
+- [Data Cables](../records/b3/b35725cd727bf62c75c8fbc9db35631f8eef85c83a342fcc21d01fbc5b1c7dba.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13.1:marker:d:pdf-0067-line-0025`
+- [Data Communication Network for LAN and Internet Services inside a](../records/98/9839774c7a37a0605c1a56d85a4ed401d6da50f079b2d9d117661e2213325d8f.json) · `bnbc:2020:p08:chapter:1:clause:1.3.36`
+- [Degree of Isolation](../records/46/467a533081bfd493ac4ee61a52da04ea7138647e9289b8f2a1403393cbfccf5b.json) · `bnbc:2020:p08:chapter:1:clause:1.3.33.1`
+- [Deliberately dimmed or extinguished lighting](../records/0e/0ee2374bbf413802a1dd2b8bcac9d98b1d3841cf3271b944f75a734cf90e102e.json) · `bnbc:2020:p08:chapter:1:clause:1.2.7.1:marker:c:pdf-0035-line-0022`
+- [Design and Installation of Access Control System](../records/c1/c1f08c5a5d41c0ef75579b5e1b6a89a0c00bb46db797da2b435dc9f5999a65a3.json) · `bnbc:2020:p08:chapter:1:clause:1.3.39`
+- [Design for Electrical Wiring](../records/22/22f8274194a42f06db38d4f725013329b97bd52f91384e018ff38eb2273445b0.json) · `bnbc:2020:p08:chapter:1:clause:1.3.15`
+- [Design for electrical wiring in a kitchen.](../records/d9/d93e18f8d3c655cc359455991cbba7f14f3cc149f5c455405d3c8a976b359b09.json) · `bnbc:2020:p08:chapter:1:clause:1.3.15.2`
+- [Design for electrical wiring in bedrooms and drawing rooms](../records/94/942524f289a150da553b3d21e8017267347052949274791d11df6e3e4ce853f2.json) · `bnbc:2020:p08:chapter:1:clause:1.3.15.1`
+- [Design for electrical wiring in office rooms](../records/1b/1be68163cbf8f273d7dd8aaeec08618b480f5f9c07d9eec07f3619792b0ea4b2.json) · `bnbc:2020:p08:chapter:1:clause:1.3.15.4`
+- [Design, selection and choice of the type of connection](../records/ad/ad4899ba0df44600344e3bd0afabbf87170f4cf9d6cabdb78b31b1660b6e7014.json) · `bnbc:2020:p08:chapter:1:clause:1.3.20.1`
+- [Designing an Electrical and Electronic Engineering Installations in](../records/f5/f56f7cdb4bcd8d00dbfc5ffafda68ad56d01f97086891a9696f17b932576c223.json) · `bnbc:2020:p08:chapter:1:clause:1.1.2`
+- [Direct fittings](../records/59/59a33f47976445f2d4e75d71aad36abf3707d7fd780bb44fc747a906d5391e9a.json) · `bnbc:2020:p08:chapter:1:clause:1.2.6.2:marker:a:pdf-0017-line-0010`
+- [Distribution board](../records/40/40e9a622d75c09bb9a251190736711d7478773f3482b02dca6ce8ea1015f5ce8.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.2`
+- [Distribution board 1.3.4.2(a)](../records/9b/9bf99f91e2de7cf7cc475251f4592d57f71a4689cab05597eba2ac13e5e6838d.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.2:marker:a:pdf-0051-line-0028`

@@ -1,0 +1,1 @@
+- [Heat Detectors](../../../records/f0/f00395da995dc0f1de630ae328e9391d17b6b1268bdfd7fb719f59ec9ff82e03.json) · PDF 100

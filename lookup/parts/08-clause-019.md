@@ -1,0 +1,36 @@
+- [3.5.3 · Planning and Design for Outdoor Noise Control](../records/97/9726c43e45e5c0c4007d74492c2ad320929a56af493a09aee096e458690e3685.json) · PDF 210
+- [3.5.3.1 · Planning to control outdoor noise is an integral part of country and town](../records/43/43dc8478f7658f8d38de6d175d6e4442a4b45336036e703110e050e9fd4fe602.json) · PDF 210
+- [3.5.3.2 · Noise causes more disturbances to people at rest than those at work. For this](../records/94/94614c7138176ea0c8f222a8854458172d07b0e79585cc0c0d2b208355ad97ab.json) · PDF 211
+- [3.5.3.3 · Planning and design of buildings shall consider all sources of noise mentioned i](../records/f3/f39b1c93a3c5647d3a98e68f098d4a0f9b6aec969c8ed14827b8f60d1c606f82.json) · PDF 211
+- [3.5.3.4 · A noise survey shall be conducted and a Noise Map shall be prepared to](../records/fd/fd15c433e671600ef57eeb0a36434f07e78355e2deac8b5d13eda18273445d03.json) · PDF 211
+- [3.5.3.5 · A Noise Map shall be used to examine compliance to the permissible upper](../records/c8/c89127d25cf64426e21689c88aeb1638de79bc8696f6d46210924b1994cd63f4.json) · PDF 211
+- [3.5.3.6 · The planning should be undertaken in such a manner that the noise can be kept](../records/46/4605bd3f9bff6c60209ba89889a0f559e99ebfb35db08299931a652602230407.json) · PDF 211
+- [3.5.3.7 · Buildings (or parts of buildings) which are considered to be especially](../records/c1/c1a0bae93963037912c5967a10b45a0ade0400af2839298ccac989a8381571ff.json) · PDF 211
+- [3.5.3.8 · It might be a preferable option to place a noise tolerant buffer zone, developin](../records/61/61c151ed82ede3c464ef0eea3ac6a5a8a3ef67da6bbd789c5ab173f9412686be.json) · PDF 211
+- [3.5.3.9 · Noise barriers might be provided by placing buildings and occupancies less](../records/05/0535ccc0d9f422057a9498ea3ade69a2218fea78821cde62a80413044fd00c22.json) · PDF 211
+- [3.5.3.10 · If noise barriers (as stated in Sec 3.5.3.9) is neither attainable nor adequate,](../records/1c/1c7f9fec81cd25736584c9d2d47c4f419cdd692afc6cc3a88d97d615cd628000.json) · PDF 212
+- [3.5.3.11 · Following special provisions shall be applicable for air traffic noise:](../records/f7/f71b88b9a04af54644aed79b002d83215047cefa211e1ed9f51305b92d06abc3.json) · PDF 212
+- [3.5.3.12 · Following provisions shall be applicable for road traffic noise:](../records/de/de0a2665f2a47ed1127e142d292d9ccf90c92f3b9421e885406115c9e17c6f2f.json) · PDF 213
+- [3.5.3.13 · Following special provisions shall be applicable for rail traffic noise:](../records/5a/5af4ae33b65595b6d0e409c928d96f10b2584c186e9d5e8f015183446d8ba073.json) · PDF 213
+- [3.5.3.14 · Construction noise shall be controlled according to the 'Noise Pollution](../records/18/1886b5f9b0ec62014fb394c1d83dfc946febc233f0d5cdbc04dcd5bd3f1de057.json) · PDF 214
+- [3.5.4 · Planning and Design for Indoor Noise Control](../records/93/9327e9928d3a838a2043440cc9d7053810496a5d68a31c538936cc7db087717c.json) · PDF 214
+- [3.5.4.1 · The allowable upper limits of indoor background noise levels (in dBA) are as](../records/84/84bd383ab28eedc4125da1a1aca685bbf6b425cbc63fb8f87cbf6232f40ff351.json) · PDF 214
+- [3.5.4.2 · Noise generated from within a building shall not be transmitted to](../records/86/865bb9aec741d89c0ab2f0821d2f02393d9cfc431330fe5f5fbf75c51b31b296.json) · PDF 215
+- [3.5.4.3 · Buildings, in which there are some sources of noise, shall have buffers](../records/6c/6cfe37a72c189624f4154c5f4aa85a3d4d460d27c57b19e8c0da7fe40a6f31df.json) · PDF 215
+- [3.5.4.4 · In the assessment of indoor noise levels, direct sound shall be separated from](../records/01/0175d4af29bbf34742cb75f11f8d49f6f14e325e5546aed63de1729e94ed9d8d.json) · PDF 215
+- [3.5.4.5 · The reverberant sound transmitted from one room to another shall be cut down](../records/d7/d77bbd08efc14e1b050cba10138378646e0681590cee4130728a9d011a2b3859.json) · PDF 215
+- [3.5.5 · Sound Insulation](../records/de/de32e03708e8902b9d59e2fe357d0124525e14d9afe462c06cdc8260ef22b6db.json) · PDF 215
+- [3.5.5.1 · The recommended sound insulation criteria are classified in some Grades. The](../records/42/42daef94f7b342dd6c9e7fc84cfc68957860aa8b7ed9802eeedcaf29eeb95743.json) · PDF 215
+- [3.5.5.2 · Transmission of sound should be controlled with appropriate material, assembly](../records/f2/f2e05c9c15bf31029e989f7aa2ce9f8eff5219075f9b79af8d2ba904a50e7b7b.json) · PDF 215
+- [3.5.5.3 · Recommended STC for partitions for specific occupancies are shown in Table](../records/d5/d50d1597a5c59d9236254bde9f6333f0f5c51c709438ac43561a7541541f6e24.json) · PDF 215
+- [3.5.6 · Control of Structure-borne Impact Noise](../records/76/76598853f578744456ab4e0c88e46bdd3ccc56e283b8a0c74bef48d11ca3f5c8.json) · PDF 215
+- [3.5.6.1 · Impact noise problems can be controlled in following ways:](../records/ec/ec06380200c5156e4dd26ac6bd21f98304fc7859b5b367fefe2643a1c0a2fe87.json) · PDF 215
+- [3.5.7 · Control of Electro-Mechanical System Noise](../records/d4/d4224e181e7edccb3c8de629d3e18cce9c9e28c9cc1e441b920f77c0066f92fc.json) · PDF 217
+- [3.5.7.1 · Mechanical noise is generated from mechanical devices like air-conditioning](../records/e6/e616c0021d82b11613933de3f37d30bb35abd7f7f78574c14efb17375dd43faa.json) · PDF 217
+- [3.5.7.2 · Mechanical noise problems can be controlled in following ways:](../records/91/9118a68775a4a11b79014981eae6f9b069dcf4e8f9ca8270cedcefb8b861d351.json) · PDF 218
+- [3.5.8 · Occupational Noise Exposure](../records/5e/5e981f432a52541c5936b7355864976c0a1c8080ead6a0d54879a36c24e771df.json) · PDF 218
+- [3.5.8.1 · Protection against the effects of noise exposure shall be provided when the](../records/14/14509b0640924619fc0f81b0a6ed214c2bd40c5c5a9d12623d98c949aa02d2b7.json) · PDF 218
+- [3.5.8.2 · Exposure to impulsive or impact noise should not exceed 140 dBA peak sound](../records/8d/8d19a9fc74b57800eedf88b7c87de2af905590d496dc049055c250157773216b.json) · PDF 218
+- [3.6 · Reverberation Time, Sound Pressure Level and Diffusion of Sound](../records/62/62666e9b7beb1e4b3d88d426cabd56a528441c12f545a6a2e278f7509b5f6512.json) · PDF 219
+- [3.6.1 · General Considerations](../records/59/59bc0512ae1cb2e6d420e8dbf3a762df70aa33897df555d7d4abe4cbe0089df3.json) · PDF 219
+- [3.6.2 · Reverberation Time](../records/5b/5b2e21c45e5e3f229eef23a4c4661bb05603ddf8a7fc025df037da368de06585.json) · PDF 219

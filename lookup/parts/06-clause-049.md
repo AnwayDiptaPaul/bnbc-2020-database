@@ -1,0 +1,36 @@
+- [7.5.4 · Design of Members Subjected to Flexure](../records/7b/7bebff878e1aedbbdb52e7a94e2856381176efc12120d98fff284614a4bb0616.json) · PDF 555
+- [7.5.5 · Design of Members Subjected to Shear](../records/20/206d188149696fead41bc63c926856aaa78dae911c800574a6083ac8897c815e.json) · PDF 555
+- [7.5.6 · Design of Arches](../records/c0/c0145079ebda1ad98c9307841db6759282e91b1981559e356c8330c175b416a0.json) · PDF 555
+- [7.5.7 · Footings and Corbels](../records/45/45ffe9e0434f5f7649f01b50a27974c8d152431296b033785d64f050c88d1907.json) · PDF 556
+- [7.6 · Design of Reinforced Masonry](../records/29/29cc017ae0c0b7713c8af9643e9abe0e345c11282f7d691a795118f22f930d77.json) · PDF 556
+- [7.6.1 · General](../records/d7/d7ae5ba55ac6a704cd6dd8a32e746eb9335c84bac46b6a39a322f831f8f2c10b.json) · PDF 556
+- [7.6.1.1 · Assumptions](../records/91/916038f415a366f8e99b75127ef1725b89c52a8d7637731dd4be1de970e240db.json) · PDF 556
+- [7.6.2 · Design of Members Subjected to Axial Compression](../records/2d/2d443377038cd5dd5e73642f41515fd7b7c8bff6b26005b70d56a14da342a38f.json) · PDF 556
+- [7.6.3 · Design of Members Subjected to Combined Bending and Axial](../records/e4/e46fb06caf5028e91059158215d05f16b6944d68a96255ef675c16a1e4d92382.json) · PDF 557
+- [7.6.4 · Design of Members Subjected to Shear Force](../records/2f/2f259be2501c7c95ce554cba51322b09ef0ba3eba8bf67e2b6c753c2282a1192.json) · PDF 557
+- [7.6.5 · Design of Members Subjected to Flexural Stress](../records/31/31f70ea67de644abb58a6312514321c6d2534927936e6a675ef3ffde86e73ba9.json) · PDF 557
+- [7.6.5.1 · Rectangular elements](../records/b6/b6a96e99c29c3e0d95b6d67b26a1b42e553ba9075e5fda7616f003808b8aba4d.json) · PDF 557
+- [7.6.5.2 · Nonrectangular sections](../records/6a/6a4c50669b4c46ec15599186d04a0ed0b31bfe9eaad047be0a4e83a5b687eb43.json) · PDF 558
+- [7.6.5.3 · Lateral support](../records/a0/a01e27b946f5b03e043eb9fba055d5cb1b2a52e6b7e1bf93f2ba7e882251a58f.json) · PDF 558
+- [7.6.5.4 · Effective width](../records/66/667d166c263c7a6179c514a384a70e4c47a1768608b1b9a2fc662a9d01ac90cf.json) · PDF 558
+- [7.6.5.5 · Bond](../records/03/03c7a1e81e3d79e71219c91d7ca0bd25224cb354424414aa0c49a4af13fed0ce.json) · PDF 558
+- [7.6.6 · Reinforcement Requirements and Details](../records/d2/d25b71f8fba0504a8b3947bacb2f2e8595ab2e6b862d306bbca81ef27a5eec2d.json) · PDF 558
+- [7.6.6.1 · Column reinforcement](../records/3b/3b933ebe036f28323925f93d5284ac85c69154be02fee9eed397a22c9954eb3c.json) · PDF 558
+- [7.6.6.2 · Maximum reinforcement size](../records/ee/ee1b73e1f634814c7ab8adc42bd644c82d33ec8222f3e6c3ecf6a5536320ee1c.json) · PDF 559
+- [7.6.6.3 · Spacing of longitudinal reinforcement](../records/6a/6ad512870a68b16b1d1676327c9da7c938f0107d8973d76268a683f090dbf520.json) · PDF 559
+- [7.6.6.4 · Anchorage of Flexural Reinforcement](../records/da/dac0c48822bf52fde42be64723a1439d8e87b62d829a7c1af5bfd0c12fcb2d96.json) · PDF 560
+- [7.6.6.5 · Anchorage of shear reinforcement](../records/99/99ebed62024e8458fba79ebaf413f2e81145784333ae7b000c82ddc0c91af4e1.json) · PDF 561
+- [7.6.6.6 · Hooks](../records/c9/c942619db06dde8b8ca71c32a5da55e0f58e0c9fe5522b8a10743d5d831b92a8.json) · PDF 562
+- [7.6.6.7 · Splices](../records/f2/f2cb086c28320c645d22a66b8b059059d73a8c6b5ad4b725e8306050f9f114ec.json) · PDF 563
+- [7.7 · Strength Design of Slender Walls and Shear Walls](../records/fa/fa9970e906b055fb5666d2338f925a4a00ba70f9ee85dba28d1e03593b7a894f.json) · PDF 563
+- [7.7.1 · Design of Slender Walls](../records/95/95e96a8da29b1e214c245f3eb19ff722ba59d027d134d4c8d2fae4d0cb8f4461.json) · PDF 563
+- [7.7.1.1 · Slender wall design procedure](../records/28/28baa0fc9108ae58bc3b48fba40dfe065ac59f999c88d3d4141add3e660b8b63.json) · PDF 563
+- [7.7.1.2 · Strength design](../records/94/94716db85b958cfa75e04b43bb1a78ffb68f658d54d8ec446af2992d7def0d70.json) · PDF 564
+- [7.7.1.3 · Deflection calculation](../records/4d/4d24d8e353ca548bcd72dc602ca86922fbe840a0fbb2b30c731b4035e53569c9.json) · PDF 565
+- [7.7.2 · Design of Shear Walls](../records/76/76176061a0046935c9aa326880413a0947e87e8e0777d5b60e1dcc77f4c0168f.json) · PDF 566
+- [7.7.2.1 · Required strength](../records/97/9780f00400c0c9447d9ddfaafb720b25a6e7d2cd5f26a54f03e3180f5bcb5104.json) · PDF 566
+- [7.7.2.2 · Design strength](../records/9d/9dcf8a12a2f2432368bf644d54ada8003f8ce70c256adaa0f0d5baeb0465386f.json) · PDF 566
+- [7.7.2.3 · Design Assumptions for Nominal Strength](../records/14/14753e3b7062655977c5d7cee6207bd7a310ef89b1d3014ca48caa63b876ac46.json) · PDF 567
+- [7.7.2.4 · Axial Strength](../records/e1/e16c90eb68b656df924c7051fdf9cdb9be04c6577835180f0a5ccd324d0692bc.json) · PDF 567
+- [7.7.2.5 · Shear strength](../records/dd/dded396c9afa0568085b0bfa24ae321994ad68c00087a0679e3f1c68c353ccf8.json) · PDF 567
+- [7.7.2.6 · Reinforcement](../records/2b/2b6a11a95f62e96795ba6b08fb7cd13579c7a902db586d63e50d9685b237592b.json) · PDF 568

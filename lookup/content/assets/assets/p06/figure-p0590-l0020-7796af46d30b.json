@@ -1,0 +1,74 @@
+{
+  "bbox": [
+    131.5199,
+    485.7721,
+    474.09362,
+    494.7721
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "identity_reconciliation": {
+    "case_id": "A28-02",
+    "classification": "caption_candidate",
+    "kind": "figure",
+    "occurrence_id": "bnbc:2020:p06:figure:6.7.11:at:pdf-0590-line-0020-char-0000",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Caption/formula is a source definition or explicitly repeated source expression.",
+    "review_scope": "source identity/layout only; all values/conditions unreviewed"
+  },
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 20,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.7.11:at:pdf-0590-line-0020-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.7.11",
+  "official_reference_id": "bnbc:2020:p06:figure:6.7.11",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 590,
+  "raw_line_sha256": "904697f4a8a31cc4b019f34b59e0a6b99e24eb4a5fba2eb785f2393b61fb3a65",
+  "raw_page": "raw/part-06/page-0590.json",
+  "raw_page_sha256": "24479560c97ec601f1bfd894f953ef1eb76f9b0441284b8300efa6a38b420241",
+  "raw_text": "Figure 6.7.11 Flexural failure of Figure 6.7.12 Horizontal reinforcement in",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0590-l0020-7796af46d30b.png",
+    "pdf_page": 590,
+    "pixel_bbox": [
+      394,
+      1030,
+      1423,
+      1485
+    ],
+    "pixels": [
+      1029,
+      455
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "3ad55ac7812dfa4f8e1727b898620141a32aa14e20bf5ea4fa72fc5cd04a9544",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    131.5199,
+    343.56,
+    474.09362,
+    494.7721
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.11.5.3"
+  ],
+  "text_offset": 0
+}

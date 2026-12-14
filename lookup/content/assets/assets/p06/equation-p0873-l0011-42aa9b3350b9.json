@@ -1,0 +1,243 @@
+{
+  "bbox": [
+    444.36471,
+    247.6616,
+    486.07775,
+    257.6216
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 11,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.186:at:pdf-0873-line-0011",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.186",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.186",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 873,
+  "raw_line_sha256": "280b0ec99dc6bc3888757e7153a632c6de690f3fc7857e8441119cb32c522a81",
+  "raw_page": "raw/part-06/page-0873.json",
+  "raw_page_sha256": "d36ac65770e378366b3eb214ca3b548854b6c9b136bdeeae99703dd329ebfa07",
+  "raw_text": "(6.10.186)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        197.99984,
+        149.8704,
+        282.1958,
+        160.4307
+      ],
+      "line": 5,
+      "text": "{ Ω"
+    },
+    {
+      "bbox": [
+        125.99391,
+        168.9417,
+        355.10507,
+        178.9017
+      ],
+      "line": 6,
+      "text": "The nominal strength, shall be determined as follows:"
+    },
+    {
+      "bbox": [
+        216.35719,
+        180.3507,
+        227.73686,
+        190.9107
+      ],
+      "line": 7,
+      "text": "J(cid:11)"
+    },
+    {
+      "bbox": [
+        125.9971,
+        198.5816,
+        485.86312,
+        208.5417
+      ],
+      "line": 8,
+      "text": "When the concentrated force to be resisted is applied at a distance from the member end"
+    },
+    {
+      "bbox": [
+        125.99676,
+        216.7016,
+        300.33739,
+        226.6616
+      ],
+      "line": 9,
+      "text": "that is greater than the depth of the member"
+    },
+    {
+      "bbox": [
+        302.6376,
+        228.1106,
+        308.75077,
+        238.6706
+      ],
+      "line": 10,
+      "text": "(cid:17)"
+    },
+    {
+      "bbox": [
+        444.36471,
+        247.6616,
+        486.07775,
+        257.6216
+      ],
+      "line": 11,
+      "text": "(6.10.186)"
+    },
+    {
+      "bbox": [
+        197.99969,
+        259.2338,
+        295.64454,
+        270.2738
+      ],
+      "line": 12,
+      "text": "J(cid:11) =(5[+3) %(cid:16)(cid:18)(cid:16)"
+    },
+    {
+      "bbox": [
+        125.99483,
+        278.9816,
+        485.85842,
+        288.9416
+      ],
+      "line": 13,
+      "text": "When the concentrated force to be resisted is applied at a distance from the member end"
+    },
+    {
+      "bbox": [
+        125.99483,
+        297.1016,
+        344.12559,
+        307.0616
+      ],
+      "line": 14,
+      "text": "that is less than or equal to the depth of the member ,"
+    },
+    {
+      "bbox": [
+        335.15776,
+        308.5106,
+        341.27093,
+        319.0706
+      ],
+      "line": 15,
+      "text": "(cid:17)"
+    },
+    {
+      "bbox": [
+        444.36577,
+        328.0616,
+        486.07784,
+        338.0216
+      ],
+      "line": 16,
+      "text": "(6.10.187)"
+    },
+    {
+      "bbox": [
+        198.00076,
+        339.6338,
+        304.04561,
+        350.6738
+      ],
+      "line": 17,
+      "text": "J(cid:11) =(2.5[+3) %(cid:16)(cid:18)(cid:16)"
+    },
+    {
+      "bbox": [
+        125.99482,
+        353.3816,
+        155.12079,
+        363.3416
+      ],
+      "line": 18,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        162.72031,
+        377.5016,
+        446.98915,
+        387.4616
+      ],
+      "line": 19,
+      "text": "= distance from outer face of the flange to the web toe of the fillet, mm"
+    },
+    {
+      "bbox": [
+        143.99955,
+        388.9106,
+        149.81759,
+        399.4706
+      ],
+      "line": 20,
+      "text": "["
+    },
+    {
+      "bbox": [
+        161.51919,
+        402.1016,
+        362.99623,
+        412.0616
+      ],
+      "line": 21,
+      "text": "= specified minimum yield stress of the web, MPa"
+    },
+    {
+      "bbox": [
+        148.43909,
+        414.6506,
+        159.41157,
+        422.2106
+      ],
+      "line": 22,
+      "text": "%(cid:16)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0873-l0011-42aa9b3350b9.png",
+    "pdf_page": 873,
+    "pixel_bbox": [
+      367,
+      670,
+      1506,
+      821
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "45cb5494a71d6b95c39609da2c6b9aaca57f60d71c756ea5818ba5b44e0e2f85",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    223.6616,
+    501.84,
+    273.6216
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.10.10.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

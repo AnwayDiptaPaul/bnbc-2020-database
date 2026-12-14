@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    171.36001,
+    364.7814,
+    444.9425,
+    374.7414
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.30:at:pdf-0212-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.30",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.30",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 212,
+  "raw_line_sha256": "e92646034bcb6955fcf1e8e896654c8764d85f350675ff256d42c098fbe158bd",
+  "raw_page": "raw/part-03/page-0212.json",
+  "raw_page_sha256": "d71b7e50426aa21e0c6697b1e0f7c76bf03c36a5bf1c34d68d094b478d85290e",
+  "raw_text": "Figure 3.D.30 Detail of water closet compartment in group toilet",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0212-l0002-331693f24df8.png",
+    "pdf_page": 212,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "3d11767b6d8eeb7f5f2bf20bab7ad0aed63c8c4b81ba573c79975ea33273753b",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.20.1"
+  ],
+  "text_offset": 0
+}

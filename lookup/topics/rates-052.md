@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 201 · Pumice stone for finishing mosaic work](../records/62/62d0dd728d6d1f7b4e753b1caad25073f2bd0104263f7e30ffe97ea98e007ad8.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0020:table:1:row:23`
+- [PWD item 2010 · Fly proof wire-net](../records/24/240649449c6ad80d0911dbda33520647e36028a33ee6462cd1d313efe99f0e84.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0073:table:1:row:22`
+- [PWD item 2011 · 25 mm expanded metal net](../records/1e/1e5ec3c8712aabb6a25c2b3742193a336a2a253490cf0e3122bd7d5d18f692ac.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0073:table:1:row:23`
+- [PWD item 2012 · Bamboo darma](../records/82/821d1500ac9399a47ea2d3149586db9be5fa858883568db7f3abb03b751522a1.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0073:table:1:row:24`
+- [PWD item 2013 · Single layer double bamboo tarja](../records/8d/8d4985b379fe9bd9e4fe9daee7998745b557ff783c6d0c7465defa3dff9a8961.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0073:table:1:row:25`
+- [PWD item 2014 · Premix cement plaster](../records/46/46c33108a940372a69c112b7085a77fb4bf9af5db1dcf006034499f63be6c1f2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0073:table:1:row:26`
+- [PWD item 2015 · Skim coat](../records/d1/d196652880b53892e219f3bf5972efff4bb744609813467ce850edd0c71b313f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0073:table:1:row:27`
+- [PWD item 2016 · Cementetious pinhole filler](../records/bc/bcd4d13643155c43df4abe0611249cbe685acd7039c4087ecd0572c89410c9f3.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0073:table:1:row:28`
+- [PWD item 2017 · Bentonite](../records/d3/d3b36ca626d66714fa46bf50f0bcc6406660504f4a94bf5ff080e246746b56bf.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0073:table:1:row:29`
+- [PWD item 2018 · 16 gauge thick 50 mm x 50 mm ss hollow box](../records/62/6247a65dce8b5b2c7c056ae4d12bb48db3f82c0b68d210952cb2f303532b836f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0073:table:1:row:30`
+- [PWD item 2019 · 16 gauge thick 50 mm x 38 mm ss hollow box](../records/f0/f0f3a277e21d6634da13e927c077d636c16fb4b3a5350fdfbeefe8d6b4adb4a5.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0073:table:1:row:31`
+- [PWD item 202 · Minar stone for finishing mosaic work](../records/66/669172c300c60758fae79489fd3dc0e0048db6ce0a2b0a2e582961ad5708572b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0020:table:1:row:24`
+- [PWD item 2020 · 18 gauge thick 50 mm x 12 mm ss hollow box](../records/db/db745a93fbac593afe078915ebccefb352f000861a79c0e0c79368c1fc3ef4b4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0073:table:1:row:32`
+- [PWD item 2021 · 2 ply petroleum asphalt (Chinese)](../records/11/112cab5b8b764aa8b34672fe65e32d529cceb9c0d61baf910e8a59414d2e4efe.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0073:table:1:row:33`
+- [PWD item 2022 · Coal](../records/01/018407d48d26a8d49856633798162d642dd799e85b4dfda75b2237ff61920b5f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0073:table:1:row:34`
+- [PWD item 2023 · 2.44 m x 1.22 m size hard board](../records/74/74a4cd1bfbca960666cffd870bd0020e5b4b8583614ea885dade34e4d68489e2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0073:table:1:row:35`
+- [PWD item 2024 · PVC water stopper (with non-centre bulb)](../records/29/29a9996310baaae9eee26f8d4e4c05be99b024d229bcc243f4a353fbdf6a2e7b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0073:table:1:row:36`
+- [PWD item 2025 · PVC water stopper (with centre bulb)](../records/03/036d30e92286003e58899f8ce05c2a5156d42a59558e4a03fd981be75c6dcd6f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0073:table:1:row:37`
+- [PWD item 2026 · Sign board including material, painting, lettering etc all complete](../records/8c/8cbbd511d253c1e11b57824256b617b7f50455c58437ac09394266c54c5a0395.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0073:table:1:row:38`
+- [PWD item 2027 · Autocad operator](../records/a6/a641cdc199eb4221a741380476776593b4125df691b4d86054ea4fb3e579179f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0073:table:1:row:39`
+- [PWD item 2028 · printing of drawing](../records/f9/f9db956ae3727d664c99bf62a8104a138f9eeb47c0ef58dfafddc4dcce03e0f7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0073:table:1:row:40`
+- [PWD item 2029 · A2 size printing](../records/9b/9b1798a5efac092741c1aa939d744f070e2e70c28321eb56712ad60901ee1c6f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0073:table:1:row:41`
+- [PWD item 203 · Colour pigment](../records/1a/1a041a43980fc0601c7a3813919f33d6d96dee7efee8d3315528bfa923265efa.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0020:table:1:row:25`
+- [PWD item 2030 · As built work survey & report](../records/94/947df2d6b0d8757f5da4aa8329ee613adbc72e0e69582ffe39f1b461c69ec61c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0073:table:1:row:42`
+- [PWD item 2031 · Providing expertised Architect 5years exp with registration in respective professional body](../records/30/308ca4b4d0c46393871fccfe166c9f66c0380c39e392e72fff63c6b40c547e30.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0074:table:1:row:3`
+- [PWD item 2032 · Providing junior/ project Architect with registration in respective professional body](../records/1f/1f37c2c665ae1e8363c7d0cc1ceb94244c24c377e61ff98988b65ac97531bc9e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0074:table:1:row:4`
+- [PWD item 2033 · Providing expertised engineer 10 years exp with registration in respective professional body](../records/90/90b3e230e677be6ebba0ebc78e9ffca0d24bd76353e39cc55210e5aef64f2503.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0074:table:1:row:5`
+- [PWD item 2034 · Providing junior/ project engineer with registration in respective professional body](../records/6d/6dbcfaf2645743fa1983d379f35b1506b1c927b816b3c4d73ed27efa3223f8ce.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0074:table:1:row:6`
+- [PWD item 2035 · Providing pick up (double Cabined)](../records/16/16ebf298fb8fdd950fc0f9bea4646b5ab82b126b4d244c8f5e618e1681cc3fad.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0074:table:1:row:7`
+- [PWD item 2036 · photographer](../records/2f/2f70569834d82e712717cdc09315d56deb95ece6043448a40fc8abb4e2752713.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0074:table:1:row:8`
+- [PWD item 2037 · Drone rent](../records/62/6236fd6956c5951b6e68d475c8ed847aa9806507c7500235e34ee7a2cc0dd12a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0074:table:1:row:9`
+- [PWD item 2038 · photo print , post card size](../records/4b/4ba5321ea6d77a1f0483b6d8ac1eb56d52e0f6e6739099b4c013996606af1574.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0074:table:1:row:10`
+- [PWD item 2039 · Engineer, Expertise in microsoft MS Project /Primavera and experience by min 5yrs](../records/f3/f3ce3abb01077f2f422649f40f2a7ce192fcec989d41b3a8750854e3f0d100de.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0074:table:1:row:11`
+- [PWD item 204 · 20 mm x 50 mm glass strip](../records/c1/c15945bb43f8d5ca93aeef525247402b815e71412171695b87f141d30f3a7b15.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0020:table:1:row:26`
+- [PWD item 2040 · Engineer, min graduate in relevant field](../records/f3/f3e3bef0246a68e056e0b4d55590b6618c149a4e2fbf080d3a8d9ef5813f61da.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0074:table:1:row:12`
+- [PWD item 2041 · Diploma Engineer, min 5yrs Exp](../records/9b/9b38f86e897866bc75ec45a7cb0d55888a2a8aa21ac0834aa3ff443cea612eb5.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0074:table:1:row:13`
+- [PWD item 2042 · Diploma Engineer, min 1yrs Exp](../records/1f/1f519a6c64bda12387de19b4e3271d75ce7d6199b92e7fe920fc2ee7dacee1f9.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0074:table:1:row:14`
+- [PWD item 2043 · Trained operator for tower crane](../records/54/546fb7a086748603a2a11603e5559607ade3c9a2334fc0cef648de305fd7e5a5.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0074:table:1:row:15`
+- [PWD item 2044 · Helper for tower crane](../records/be/beb981ccd2f32056381e8974a4d017fc618f2a611d1ae9803751374494625ddb.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0074:table:1:row:16`
+- [PWD item 2045 · Maintenance & Electricity bill for tower crane](../records/2a/2a397c0e8bfecdd22badff4cd533b1936d2099acee906d91cd743a1929d7ce14.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0074:table:1:row:17`

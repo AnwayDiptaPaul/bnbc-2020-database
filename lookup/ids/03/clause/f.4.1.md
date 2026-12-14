@@ -1,0 +1,1 @@
+- [Any pedestrian path should be part of a pedestrian network connecting building](../../../records/3f/3f2ff70c6e795c0b2253a8459330e136c9e8e7996be9e4a11fabe414c7b8912c.json) · PDF 231

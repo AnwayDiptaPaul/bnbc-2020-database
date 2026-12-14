@@ -1,0 +1,36 @@
+- [6.D.10 · Figure 6.D.10 Figure 6.D.10 Steps in cone penetration testing](../records/08/0897c6cbbc51450bc176c3122b423fa5b3fb2abb4755690965dbf23c7d0a95c3.json) · PDF 1171
+- [6.D.11 · Figure 6.D.11 Figure 6.D.11 Electrical static cone penetrometer](../records/28/28f3a76792c639ce32b4f72b63727b457df5ed3b87e5b0f3e1769969a9294d4f.json) · PDF 1172
+- [6.D.12 · Figure 6.D.12 Figure 6.D.12 Details of piezocone](../records/fc/fc9ee7c8ff7fcc00a6fa315015a67020f5a9f6380943358cf33e8cea28ef0a38.json) · PDF 1172
+- [6.D.13 · Figure 6.D.13 Figure 6.D.13 Relationship between Figure 6.D.14 Relationship betw](../records/00/00d27783deaf5683d9edcb6820405abd61c1699f55876b3370138398a72b8351.json) · PDF 1174
+- [6.D.14 · Cone resistance and relative density for quartz sand](../records/2b/2b4bac5953f03e99586e14331210d1e845c6510aa6df21fb666cbeae010521bb.json) · PDF 1174
+- [6.D.15 · Figure 6.D.15 Figure 6.D.15 A simplified classification chart (after Douglus, 19](../records/6f/6fd5fad51f42d89653e5591188d3a57c523915810aec9eb85889402e825b213f.json) · PDF 1176
+- [6.D.16 · Figure 6.D.16 Figure 6.D.16 Typical Sounding Log; (a) Cone resistance with depth](../records/4c/4c326facaef038d53bcb14b19aef3f36eb859d7756d903992cd8e89cf7dc6aca.json) · PDF 1177
+- [6.D.17 · Figure 6.D.17 Figure 6.D.17 Relation between and mean grain size](../records/04/0419b8eb3eca7d4284b9b54f6584048497842e98a9580164b4d38f5da5220074.json) · PDF 1178
+- [6.D.18 · Figure 6.D.18 Figure 6.D.18 Seismic refraction survey](../records/ab/ab5d6c005c6c08ad3edd120059b8bc70194e9ae94878f861126baf1df3da8906.json) · PDF 1181
+- [6.D.18(a) · Seismic refraction survey wave paths](../records/c2/c2f47a9f37b3d3f1d8ddd7cdea3f1aeeb052417597d954344137746f7f9592c6.json) · PDF 1181
+- [6.D.18(b) · Seismic refraction travel time versus distance](../records/6a/6a2c307594622aca700e47bba5dbf04d3b2d8f02c2af8ef675d4edb37feda3a6.json) · PDF 1181
+- [6.D.19 · Figure 6.D.19 Figure 6.D.19 Cross-hole method of seismic survey](../records/6c/6c229f9296c457840f5665e031d5adfc69b31daf50197d1b3ac339b961a60e8c.json) · PDF 1182
+- [6.D.20 · Figure 6.D.20 Figure 6.D.20 Electrical resistivity survey; (a) Wenner method of ](../records/01/01d9e6a6ac4e222dbe5b9b27398cf82a13c68c99cd49003adbcf1b3e873ecd88.json) · PDF 1183
+- [6.D.20(a) · Wenner electrode arrangement for electrical resistivity](../records/93/93d7ac6bc700cce6e8823c040663892f1899b2f2ee542e7376c143c09d6cb120.json) · PDF 1183
+- [6.D.20(b) · Electrical resistivity plot for layer resistivity and thickness](../records/f0/f0a84fe7e3fa4d97f30ca7cb81b4e913dc596fc84b98789c1a8811191248f14c.json) · PDF 1183
+- [6.F.1 · Crane mounted leads, fixed and hanging](../records/61/619b03314ab60fe2b1bc6e415cda7afc134666237e4195f86faa461527bfa03a.json) · PDF 1190
+- [6.F.2 · Figure 6.F.2 Figure 6.F.2 Pile driving hammer classification (Hannigan et al, 19](../records/bc/bcd8abe1902a3faaf9d2d9787a3c09b3b36d03d1d98b52ddb51bd700c84b5ae4.json) · PDF 1190
+- [6.F.3 · Figure 6.F.3 Figure 6.F.3 Principles of pile driving hammers](../records/f3/f3024d813c35b929daa87e01092d1f47a62a75465641ad9de66b8280006582ff.json) · PDF 1193
+- [6.F.4 · Driving-system components and their positions](../records/8d/8d496e7ce598c8ffe9a434ad83a9d61707a07850a42e4f44ad0f5326d96d1343.json) · PDF 1193
+- [6.F.4(a) · Figure 6.F.4(a) Figure 6.F.4 (a) Driving system components; (b) Positioning of t](../records/ab/ab5be38a2d48096d78b0263b04a0c4de91f139823c365b1844063f186cc69524.json) · PDF 1193
+- [6.F.4(b) · Positioning of pile-driving system components](../records/ed/edee6d25b92a68d82f5f4ce532734f2de598bcddd7009386d3986ff60076ce37.json) · PDF 1193
+- [6.F.5 · Figure 6.F.5 Figure 6.F.5 Schematic diagram and layout of equipment for boring u](../records/f6/f6cd4110fcba1e2e2c2694cb1ba35a62569264a53e43c86d1a34acc0b3a64bc2.json) · PDF 1199
+- [6.F.6 · Figure 6.F.6 Figure 6.F.6 Concreting by](../records/28/280dff8fcaf5436fa058bb2294fc7206b0ed9bdced983aadf1820d55b078b83a.json) · PDF 1201
+- [6.G.1 · Figure 6.G.1 Figure 6.G.1 Normalised Curves for Load Transfer in Skin Friction v](../records/cf/cff8397e460aff9a010ed3c2f7de28d074d8a98c4478581eaeaea4c5d4e9dfe5.json) · PDF 1206
+- [6.G.2 · Figure 6.G.2 Figure 6.G.2 Normalised Curves for Load Transfer in End Bearing vs ](../records/b5/b5da73234d3932df1a85bb260fbd32eda62b95684dec8111a0823a5e2a6050f7.json) · PDF 1206
+- [6.G.3 · Figure 6.G.3 Figure 6.G.3 Normalised Curves for Load Transfer in Skin Friction v](../records/13/13ebee91dcfebdd7216479700e1e757702f69c5d9b065d9d50f07fb90e75a9e8.json) · PDF 1207
+- [6.G.4 · Figure 6.G.4 Figure 6.G.4 Normalised Curves for Load Transfer in End Bearing vs ](../records/99/99db06f7775151276da517699c935fcd493ee941d062ebc47a3a5beac0949df4.json) · PDF 1207
+- [6.I.1 · D-Regions and discontinuities](../records/65/6523763375a3e6c170ed85abb59506495cd0d68febdaebee019d01014945f5c0.json) · PDF 1216
+- [6.I.2 · Description of deep and slender beams](../records/9a/9ad34a588f1c13b7501e29fb6f93010182ce2345766ce5f2f8360b25b88617fa.json) · PDF 1216
+- [6.I.3 · Description of strut-and-tie model](../records/fa/faebb680b72bf698a6303b37b16344decb6254289bb792ad7941255933c562df.json) · PDF 1216
+- [6.I.4 · Hydrostatic nodes](../records/bd/bddb51421f878b8550f2a29b6cd861381eac770e2f49f56cab4b491187b2205c.json) · PDF 1218
+- [6.I.4(a) · Figure 6.I.4(a) Figure 6.I.4(a). If the stresses on the face of the nodal zone a](../records/8f/8fb8468418a6dedec78270476c1b90bcd15484a8f4c68533a759670d19e74892.json) · PDF 1215
+- [6.I.5 · Extended nodal zone showing the effect of the distribution of the force](../records/d2/d2fe74e28cdeb480fb21f5a68f0cb86e11bb21619bf07741dd8fc465b544f2b7.json) · PDF 1218
+- [6.I.5(a) · Extended nodal zone with one layer of steel](../records/4d/4d0983f14065b37e839609bcc2b4facc6291f9c3559d19c8c11c23a33a5f3f26.json) · PDF 1218
+- [6.I.5(b) · Extended nodal zone with distributed steel](../records/8e/8e5bbe238ae6e3989c7bdf0c3477ca1a38f240f0305e21f203d80d6644db2818.json) · PDF 1218
+- [6.I.6 · Subdivision of nodal zone](../records/34/3410109add349f0eab71afc939ec982da83a93385ef3c313243ad4295d454b69.json) · PDF 1219

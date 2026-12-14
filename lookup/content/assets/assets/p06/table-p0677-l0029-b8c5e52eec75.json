@@ -1,0 +1,332 @@
+{
+  "bbox": [
+    174.12036,
+    548.63338,
+    355.18934,
+    559.19338
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 29,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.9.3:at:pdf-0677-line-0029-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.9.3",
+  "official_reference_id": "bnbc:2020:p06:table:6.9.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 677,
+  "raw_line_sha256": "dc8bc59e901aa79e6d31aaad6a13226f9f5e5ede510233f431c3061149723746",
+  "raw_page": "raw/part-06/page-0677.json",
+  "raw_page_sha256": "fd5f9f38317ec040a19032319061e4e6aa441e3cc53c306c2709f6835566d609",
+  "raw_text": "Table 6.9.3: Creep Coefficient of Concrete",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p0677-l0029-b8c5e52eec75.png",
+    "pdf_page": 677,
+    "pixel_bbox": [
+      361,
+      1591,
+      1506,
+      1914
+    ],
+    "pixels": [
+      1145,
+      323
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "b36ca0f7da799097e80806be16445c3002d3c116600c04db79f52fc0dd644173",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    530.63338,
+    501.84,
+    637.9721
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:9:clause:9.6.6"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        173.9986,
+        530.63338,
+        209.52077,
+        539.51338
+      ],
+      "text": "loading."
+    },
+    {
+      "bbox": [
+        211.80083,
+        530.63338,
+        236.98452,
+        539.51338
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        239.28104,
+        530.63338,
+        261.08106,
+        539.51338
+      ],
+      "text": "6.9.3"
+    },
+    {
+      "bbox": [
+        263.28198,
+        530.63338,
+        291.93227,
+        539.51338
+      ],
+      "text": "shows"
+    },
+    {
+      "bbox": [
+        294.12011,
+        530.63338,
+        308.74375,
+        539.51338
+      ],
+      "text": "the"
+    },
+    {
+      "bbox": [
+        311.04029,
+        530.63338,
+        339.69272,
+        539.51338
+      ],
+      "text": "values"
+    },
+    {
+      "bbox": [
+        342.00053,
+        530.63338,
+        350.72308,
+        539.51338
+      ],
+      "text": "at"
+    },
+    {
+      "bbox": [
+        352.9207,
+        530.63338,
+        392.12469,
+        539.51338
+      ],
+      "text": "different"
+    },
+    {
+      "bbox": [
+        394.44287,
+        530.63338,
+        417.24359,
+        539.51338
+      ],
+      "text": "days."
+    },
+    {
+      "bbox": [
+        174.12036,
+        548.63338,
+        198.94403,
+        559.19338
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        201.00062,
+        548.63338,
+        225.26459,
+        559.19338
+      ],
+      "text": "6.9.3:"
+    },
+    {
+      "bbox": [
+        227.40212,
+        548.63338,
+        253.42253,
+        559.19338
+      ],
+      "text": "Creep"
+    },
+    {
+      "bbox": [
+        255.48241,
+        548.63338,
+        302.72661,
+        559.19338
+      ],
+      "text": "Coefficient"
+    },
+    {
+      "bbox": [
+        304.92423,
+        548.63338,
+        313.63788,
+        559.19338
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        315.72431,
+        548.63338,
+        355.18934,
+        559.19338
+      ],
+      "text": "Concrete"
+    },
+    {
+      "bbox": [
+        197.5199,
+        570.58762,
+        215.01739,
+        581.62762
+      ],
+      "text": "Age"
+    },
+    {
+      "bbox": [
+        217.32021,
+        570.58762,
+        226.32472,
+        581.62762
+      ],
+      "text": "at"
+    },
+    {
+      "bbox": [
+        228.60039,
+        570.58762,
+        265.84414,
+        581.62762
+      ],
+      "text": "Loading"
+    },
+    {
+      "bbox": [
+        295.9199,
+        570.58762,
+        323.16859,
+        581.62762
+      ],
+      "text": "Creep"
+    },
+    {
+      "bbox": [
+        325.44206,
+        570.58762,
+        373.44453,
+        581.62762
+      ],
+      "text": "coefficient"
+    },
+    {
+      "bbox": [
+        207.3599,
+        588.94762,
+        213.46444,
+        599.98762
+      ],
+      "text": "7"
+    },
+    {
+      "bbox": [
+        215.88004,
+        588.94762,
+        237.65397,
+        599.98762
+      ],
+      "text": "days"
+    },
+    {
+      "bbox": [
+        327.3599,
+        588.94762,
+        341.8645,
+        599.98762
+      ],
+      "text": "2.2"
+    },
+    {
+      "bbox": [
+        204.3599,
+        606.94762,
+        216.58455,
+        617.98762
+      ],
+      "text": "28"
+    },
+    {
+      "bbox": [
+        219.00005,
+        606.94762,
+        240.77388,
+        617.98762
+      ],
+      "text": "days"
+    },
+    {
+      "bbox": [
+        327.3599,
+        606.94762,
+        341.8645,
+        617.98762
+      ],
+      "text": "1.6"
+    },
+    {
+      "bbox": [
+        210.4799,
+        624.9721,
+        215.45643,
+        633.9721
+      ],
+      "text": "1"
+    },
+    {
+      "bbox": [
+        217.56012,
+        624.9721,
+        234.59949,
+        633.9721
+      ],
+      "text": "year"
+    },
+    {
+      "bbox": [
+        328.6799,
+        624.9721,
+        340.49671,
+        633.9721
+      ],
+      "text": "1.1"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

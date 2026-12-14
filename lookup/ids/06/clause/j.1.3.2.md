@@ -1,0 +1,1 @@
+- [All tensile stresses are taken up by reinforcement and none by concrete, except](../../../records/54/547ce37f58b1d6097f3464728eee0a792e130476cf0c9eddf8ab1649e5af849c.json) · PDF 1231

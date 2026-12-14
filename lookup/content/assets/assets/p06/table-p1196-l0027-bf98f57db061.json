@@ -1,0 +1,440 @@
+{
+  "bbox": [
+    125.9999,
+    529.1815,
+    374.36899,
+    539.1415
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 27,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.F.3:at:pdf-1196-line-0027-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.F.3",
+  "official_reference_id": "bnbc:2020:p06:table:6.F.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1196,
+  "raw_line_sha256": "3feb9872e004810165ba3e98b8200541c1cad4f37c758eaeb2f154b38208c35c",
+  "raw_page": "raw/part-06/page-1196.json",
+  "raw_page_sha256": "63bc06f8e06acb4fbaf6596b8c116597b64677aeacc12df21801d14523da9252",
+  "raw_text": "Table 6.F.3 Guidelines for Noise Level during Pile Driving",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p1196-l0027-bf98f57db061.png",
+    "pdf_page": 1196,
+    "pixel_bbox": [
+      361,
+      1533,
+      1506,
+      1928
+    ],
+    "pixels": [
+      1145,
+      395
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "48d65b0fae98ac69349dd076a486f2059d094139c6dff1046c5e287e54e75b4c",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    511.1815,
+    501.84,
+    642.3815
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:F:clause:F.9"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.9999,
+        511.5415,
+        154.85816,
+        521.5015
+      ],
+      "text": "driving"
+    },
+    {
+      "bbox": [
+        157.32297,
+        511.5415,
+        167.45847,
+        521.5015
+      ],
+      "text": "by"
+    },
+    {
+      "bbox": [
+        169.80819,
+        511.5415,
+        201.90667,
+        521.5015
+      ],
+      "text": "selected"
+    },
+    {
+      "bbox": [
+        204.6163,
+        511.5415,
+        240.9425,
+        521.5015
+      ],
+      "text": "methods."
+    },
+    {
+      "bbox": [
+        125.9999,
+        529.1815,
+        150.33782,
+        539.1415
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.88428,
+        529.1815,
+        174.05524,
+        539.1415
+      ],
+      "text": "6.F.3"
+    },
+    {
+      "bbox": [
+        176.64491,
+        529.1815,
+        222.04022,
+        539.1415
+      ],
+      "text": "Guidelines"
+    },
+    {
+      "bbox": [
+        224.53337,
+        529.1815,
+        237.3474,
+        539.1415
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        239.89375,
+        529.1815,
+        263.15176,
+        539.1415
+      ],
+      "text": "Noise"
+    },
+    {
+      "bbox": [
+        265.69811,
+        529.1815,
+        288.98238,
+        539.1415
+      ],
+      "text": "Level"
+    },
+    {
+      "bbox": [
+        291.50248,
+        529.1815,
+        320.35366,
+        539.1415
+      ],
+      "text": "during"
+    },
+    {
+      "bbox": [
+        322.94323,
+        529.1815,
+        339.00452,
+        539.1415
+      ],
+      "text": "Pile"
+    },
+    {
+      "bbox": [
+        341.55058,
+        529.1815,
+        374.36899,
+        539.1415
+      ],
+      "text": "Driving"
+    },
+    {
+      "bbox": [
+        129.47928,
+        547.1815,
+        180.72784,
+        557.1415
+      ],
+      "text": "Installation"
+    },
+    {
+      "bbox": [
+        183.48079,
+        547.1815,
+        217.92881,
+        557.1415
+      ],
+      "text": "Method"
+    },
+    {
+      "bbox": [
+        265.56309,
+        547.1815,
+        308.17135,
+        557.1415
+      ],
+      "text": "Observed"
+    },
+    {
+      "bbox": [
+        311.04428,
+        547.1815,
+        335.1387,
+        557.1415
+      ],
+      "text": "Noise"
+    },
+    {
+      "bbox": [
+        372.0056,
+        547.1815,
+        410.14037,
+        557.1415
+      ],
+      "text": "Distance"
+    },
+    {
+      "bbox": [
+        413.04675,
+        547.1815,
+        421.5173,
+        557.1415
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        277.0833,
+        558.7015,
+        301.32752,
+        568.6615
+      ],
+      "text": "Level"
+    },
+    {
+      "bbox": [
+        304.20405,
+        558.7015,
+        323.59488,
+        568.6615
+      ],
+      "text": "(dB)"
+    },
+    {
+      "bbox": [
+        360.24499,
+        558.7015,
+        415.09367,
+        568.6615
+      ],
+      "text": "Observation"
+    },
+    {
+      "bbox": [
+        417.9666,
+        558.7015,
+        433.15803,
+        568.6615
+      ],
+      "text": "(m)"
+    },
+    {
+      "bbox": [
+        132.23995,
+        574.6615,
+        167.57134,
+        584.6215
+      ],
+      "text": "Pressing"
+    },
+    {
+      "bbox": [
+        170.40105,
+        574.6615,
+        209.23237,
+        584.6215
+      ],
+      "text": "(Jacking)"
+    },
+    {
+      "bbox": [
+        298.08494,
+        574.6615,
+        308.33563,
+        584.6215
+      ],
+      "text": "61"
+    },
+    {
+      "bbox": [
+        397.32802,
+        574.6615,
+        402.29856,
+        584.6215
+      ],
+      "text": "7"
+    },
+    {
+      "bbox": [
+        132.23995,
+        592.6615,
+        172.73155,
+        602.6215
+      ],
+      "text": "Vibratory"
+    },
+    {
+      "bbox": [
+        175.56117,
+        592.6615,
+        200.60707,
+        602.6215
+      ],
+      "text": "(Med."
+    },
+    {
+      "bbox": [
+        203.52202,
+        592.6615,
+        223.39285,
+        602.6215
+      ],
+      "text": "Fre.)"
+    },
+    {
+      "bbox": [
+        298.08494,
+        592.6615,
+        308.33563,
+        602.6215
+      ],
+      "text": "90"
+    },
+    {
+      "bbox": [
+        397.32802,
+        592.6615,
+        402.29856,
+        602.6215
+      ],
+      "text": "1"
+    },
+    {
+      "bbox": [
+        132.24095,
+        610.5415,
+        153.28708,
+        620.5015
+      ],
+      "text": "Drop"
+    },
+    {
+      "bbox": [
+        156.36164,
+        610.5415,
+        192.07299,
+        620.5015
+      ],
+      "text": "Hammer"
+    },
+    {
+      "bbox": [
+        288.60499,
+        610.5415,
+        317.93614,
+        620.5015
+      ],
+      "text": "98-107"
+    },
+    {
+      "bbox": [
+        397.32802,
+        610.5415,
+        402.29856,
+        620.5015
+      ],
+      "text": "7"
+    },
+    {
+      "bbox": [
+        132.24095,
+        628.4215,
+        154.56517,
+        638.3815
+      ],
+      "text": "Light"
+    },
+    {
+      "bbox": [
+        157.56166,
+        628.4215,
+        184.20594,
+        638.3815
+      ],
+      "text": "Diesel"
+    },
+    {
+      "bbox": [
+        187.08247,
+        628.4215,
+        222.91381,
+        638.3815
+      ],
+      "text": "Hammer"
+    },
+    {
+      "bbox": [
+        298.08594,
+        628.4215,
+        308.33663,
+        638.3815
+      ],
+      "text": "97"
+    },
+    {
+      "bbox": [
+        394.68904,
+        628.4215,
+        404.93973,
+        638.3815
+      ],
+      "text": "18"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

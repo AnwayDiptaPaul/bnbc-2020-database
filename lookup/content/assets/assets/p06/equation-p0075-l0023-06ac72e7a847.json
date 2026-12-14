@@ -1,0 +1,312 @@
+{
+  "bbox": [
+    225.59945,
+    416.13821,
+    474.05277,
+    429.16042
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "identity_reconciliation": {
+    "case_id": "A20-01",
+    "classification": "numbered_equation_candidate",
+    "kind": "equation",
+    "occurrence_id": "bnbc:2020:p06:equation:6.2.1:at:pdf-0075-line-0023",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Caption/formula is a source definition or explicitly repeated source expression.",
+    "review_scope": "source identity/layout only; all values/conditions unreviewed"
+  },
+  "kind": "equation",
+  "latex": null,
+  "line": 23,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.1:at:pdf-0075-line-0023",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.1",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 75,
+  "raw_line_sha256": "fbe7bcd640a4e6ba94493c8edab4304142fb208093ffe936b2168eccd2a28375",
+  "raw_page": "raw/part-06/page-0075.json",
+  "raw_page_sha256": "4715cf92f485f4345134ab0fccefaf1ff29996d8d6cbbba28953d04ac2285256",
+  "raw_text": "o q.rs (6.2.1)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        327.3506,
+        195.40922,
+        337.9106
+      ],
+      "line": 17,
+      "text": "2.3.13.1 General"
+    },
+    {
+      "bbox": [
+        125.99903,
+        347.3906,
+        485.97034,
+        357.9506
+      ],
+      "line": 18,
+      "text": "Subject to the limitations of Sections 2.3.13.2 to 2.3.13.5, members for which a value"
+    },
+    {
+      "bbox": [
+        125.99903,
+        360.7766,
+        485.86818,
+        371.9906
+      ],
+      "line": 19,
+      "text": "of K A is 37.16 m2 or more are permitted to be designed for a reduced live load in"
+    },
+    {
+      "bbox": [
+        144.95694,
+        365.2166,
+        162.98239,
+        372.1766
+      ],
+      "line": 20,
+      "text": "LL T"
+    },
+    {
+      "bbox": [
+        125.99903,
+        375.3506,
+        292.10781,
+        385.9106
+      ],
+      "line": 21,
+      "text": "accordance with the following formula:"
+    },
+    {
+      "bbox": [
+        200.15951,
+        409.3858,
+        226.17041,
+        421.2258
+      ],
+      "line": 22,
+      "text": "L  L"
+    },
+    {
+      "bbox": [
+        225.59945,
+        416.13821,
+        474.05277,
+        429.16042
+      ],
+      "line": 23,
+      "text": "o q.rs (6.2.1)"
+    },
+    {
+      "bbox": [
+        233.27983,
+        424.25722,
+        300.59079,
+        434.21732
+      ],
+      "line": 24,
+      "text": "n0.25+ y"
+    },
+    {
+      "bbox": [
+        268.79922,
+        427.58122,
+        295.32372,
+        435.02132
+      ],
+      "line": 25,
+      "text": "tuvvwx"
+    },
+    {
+      "bbox": [
+        125.99791,
+        434.3366,
+        485.82414,
+        445.5506
+      ],
+      "line": 26,
+      "text": "Where, L = reduced design live load per m2 of area supported by the member; L ="
+    },
+    {
+      "bbox": [
+        476.39925,
+        438.81821,
+        479.84618,
+        445.72521
+      ],
+      "line": 27,
+      "text": "0"
+    },
+    {
+      "bbox": [
+        125.99628,
+        448.2565,
+        486.15933,
+        459.4706
+      ],
+      "line": 28,
+      "text": "unreduced design live load per m2 of area supported by the member (Table 6.2.3);"
+    },
+    {
+      "bbox": [
+        125.99845,
+        462.2965,
+        485.9991,
+        473.5105
+      ],
+      "line": 29,
+      "text": "K = live load element factor (Table 6.2.7); A = tributary area in m2, L shall not be"
+    },
+    {
+      "bbox": [
+        133.07698,
+        466.77811,
+        327.1129,
+        473.68511
+      ],
+      "line": 30,
+      "text": "LL T"
+    },
+    {
+      "bbox": [
+        125.99646,
+        476.9905,
+        482.62231,
+        487.5505
+      ],
+      "line": 31,
+      "text": "less than 0.50L for members supporting one floor and L shall not be less than 0.40L"
+    },
+    {
+      "bbox": [
+        189.71976,
+        480.81811,
+        486.08686,
+        487.7251
+      ],
+      "line": 32,
+      "text": "0 0"
+    },
+    {
+      "bbox": [
+        125.99583,
+        490.9105,
+        310.51609,
+        501.4705
+      ],
+      "line": 33,
+      "text": "for members supporting two or more floors."
+    },
+    {
+      "bbox": [
+        126.0001,
+        518.1751,
+        276.81081,
+        527.1751
+      ],
+      "line": 34,
+      "text": "Table 6.2.7: Live Load Element Factor,"
+    },
+    {
+      "bbox": [
+        279.24538,
+        530.3881,
+        293.58105,
+        539.3881
+      ],
+      "line": 35,
+      "text": "}~~"
+    },
+    {
+      "bbox": [
+        134.9999,
+        538.3015,
+        426.77034,
+        548.2615
+      ],
+      "line": 36,
+      "text": "Element *"
+    },
+    {
+      "bbox": [
+        405.8398,
+        551.81722,
+        421.41189,
+        561.77722
+      ],
+      "line": 37,
+      "text": "}~~"
+    },
+    {
+      "bbox": [
+        134.9999,
+        555.4951,
+        418.46005,
+        564.4951
+      ],
+      "line": 38,
+      "text": "Interior columns 4"
+    },
+    {
+      "bbox": [
+        134.9999,
+        569.5351,
+        418.46005,
+        578.5351
+      ],
+      "line": 39,
+      "text": "Exterior columns without cantilever slabs 4"
+    },
+    {
+      "bbox": [
+        134.9999,
+        586.0951,
+        418.46005,
+        595.0951
+      ],
+      "line": 40,
+      "text": "Edge columns with cantilever slabs 3"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0075-l0023-06ac72e7a847.png",
+    "pdf_page": 75,
+    "pixel_bbox": [
+      367,
+      1176,
+      1506,
+      1336
+    ],
+    "pixels": [
+      1139,
+      160
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "3edde2558eb02f1e0e9a11510d72b263872a0137e3dd2c8083afc88f5d56ae83",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    392.13821,
+    501.84,
+    445.16042
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.3.13.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

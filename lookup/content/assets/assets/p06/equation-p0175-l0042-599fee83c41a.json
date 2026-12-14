@@ -1,0 +1,173 @@
+{
+  "bbox": [
+    238.91972,
+    620.71943,
+    450.05643,
+    631.72042
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 42,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.51:at:pdf-0175-line-0042",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.51",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.51",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 175,
+  "raw_line_sha256": "c7a4fdd099da6df439acdc95d2a4ef1073d181b6c74e137dfc8b54d28c7ae89c",
+  "raw_page": "raw/part-06/page-0175.json",
+  "raw_page_sha256": "c32158b27f144e127e1867398305176edf26ca46d66e5a67c1d1731860ba8bf6",
+  "raw_text": "y y (6.2.51)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99845,
+        530.44052,
+        486.10827,
+        541.00052
+      ],
+      "line": 32,
+      "text": "under the capacity curve, between the origin and the target displacement. The"
+    },
+    {
+      "bbox": [
+        125.99845,
+        543.52052,
+        486.10724,
+        554.08052
+      ],
+      "line": 33,
+      "text": "effective yield strength, (cid:21)H corresponds to the total applied lateral force at the"
+    },
+    {
+      "bbox": [
+        125.99945,
+        556.48042,
+        485.3757,
+        567.04052
+      ],
+      "line": 34,
+      "text": "intersection of the two line segments. The effective yield displacement, (cid:23)H"
+    },
+    {
+      "bbox": [
+        125.99534,
+        569.44042,
+        486.10632,
+        580.00042
+      ],
+      "line": 35,
+      "text": "corresponds to the control point displacement at the intersection of the two line"
+    },
+    {
+      "bbox": [
+        125.99611,
+        582.52042,
+        486.12114,
+        593.08042
+      ],
+      "line": 36,
+      "text": "segments. The effective fundamental period, E< of the structure in the direction"
+    },
+    {
+      "bbox": [
+        125.99711,
+        595.48042,
+        431.06313,
+        606.04042
+      ],
+      "line": 37,
+      "text": "under consideration shall be determined using Eq. 6.2.51 as follows:"
+    },
+    {
+      "bbox": [
+        235.19991,
+        602.34604,
+        255.41255,
+        612.38097
+      ],
+      "line": 38,
+      "text": "V "
+    },
+    {
+      "bbox": [
+        198.83893,
+        606.29488,
+        256.44462,
+        618.86097
+      ],
+      "line": 39,
+      "text": "T T 1 1"
+    },
+    {
+      "bbox": [
+        203.76075,
+        612.77487,
+        225.48456,
+        620.98443
+      ],
+      "line": 40,
+      "text": "e 1"
+    },
+    {
+      "bbox": [
+        232.44016,
+        616.86665,
+        255.653,
+        626.90097
+      ],
+      "line": 41,
+      "text": "V "
+    },
+    {
+      "bbox": [
+        238.91972,
+        620.71943,
+        450.05643,
+        631.72042
+      ],
+      "line": 42,
+      "text": "y y (6.2.51)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0175-l0042-599fee83c41a.png",
+    "pdf_page": 175,
+    "pixel_bbox": [
+      367,
+      1790,
+      1506,
+      1908
+    ],
+    "pixels": [
+      1139,
+      118
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "37b8219f86427f9f97de14cac8e353deb6363951893a9fd09bae3641904a4dd7",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    596.71943,
+    501.84,
+    635.72042
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.12.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

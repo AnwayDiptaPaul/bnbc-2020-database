@@ -1,0 +1,42 @@
+# concrete-reinforcement-detailing
+
+- [In walls and one-way slabs the maximum bar spacing shall not be](../records/09/09be6603d2e1048d1ea53df5d41d96d5b21b456bf19b7189e65bfa954443a3d4.json) · `bnbc:2020:p06:chapter:8:clause:8.1.6.5`
+- [Induced moment and shear do not exceed design capacities](../records/cd/cd640d5b1b5d0af8c14a4049373118da2dc4da7639e8038250cd0e16fedba9f3.json) · `bnbc:2020:p06:chapter:8:clause:8.3.12.2`
+- [Induced moment or shear exceeds design capacities](../records/82/825d2b6e4ae28bcb034e2f939a32b494d54a0e94cea5c1045bf07f8dfcc5366f.json) · `bnbc:2020:p06:chapter:8:clause:8.3.12.3`
+- [Induced moments](../records/ed/ed8e13beb60f55ea8f524995bc458505aeefc586c58f7488b019e143a2180f29.json) · `bnbc:2020:p06:chapter:8:clause:8.3.9.1`
+- [Introduction](../records/ff/ff7ac12aa859e5a36a405b6dc89cd9f654bd1285c967a60853612c3fbd8a976c.json) · `bnbc:2020:p06:chapter:8:clause:8.1`
+- [Joints of Special Moment Frames](../records/7c/7ca30b0630fbe0c3d7f73f1407e16f0aef884abf4639fc299491e80124f4aa05.json) · `bnbc:2020:p06:chapter:8:clause:8.3.7`
+- [Lap splices](../records/ac/ac06a0d00b3b213ab99d475785a7c944fb1fb3587967bf2ce533c2de4f233186.json) · `bnbc:2020:p06:chapter:8:clause:8.2.12.2`
+- [Lap splices in columns](../records/e3/e38a7ad6b733f6a9a3c663d56052952639019621524f8f7f20f55a59ae09af19.json) · `bnbc:2020:p06:chapter:8:clause:8.2.15.2`
+- [Lap splices of deformed bars and deformed wire in tension shall be](../records/38/381619f43a48b3d8e5febea43e9bb50d85f037dff6718dc9da304076b906b194.json) · `bnbc:2020:p06:chapter:8:clause:8.2.13.2`
+- [Lap splices of welded deformed wire reinforcement, with no cross](../records/5e/5e3b81763476dd13de35667ffd89556240d88f6c469acb0b1e1f74036fd667bf.json) · `bnbc:2020:p06:chapter:8:clause:8.2.20.2`
+- [Lap splices, butt welded splices, mechanical connections, or end-](../records/cb/cb1ce38058c02f3b8ec9a19480db94c206c035ddb01197f9c59c42f45fe27c45.json) · `bnbc:2020:p06:chapter:8:clause:8.2.15.1`
+- [Lateral Reinforcement for Beams](../records/b0/b0ac5aec4b632296f16e97c337e013c6f7364cbf3b57d0e591fe86eea0c05b04.json) · `bnbc:2020:p06:chapter:8:clause:8.1.10`
+- [Lateral Reinforcement for Columns](../records/12/12dcdfa8b0c64579d01a895ab37337484233b2c86eb94a78ffd07abc42bedb7e.json) · `bnbc:2020:p06:chapter:8:clause:8.1.9`
+- [Lateral reinforcement for compression members shall conform to the](../records/66/668799a53e594f05d01428a95ebdd5346f00df92f7545853eed5f320a86fe79d.json) · `bnbc:2020:p06:chapter:8:clause:8.1.9.1`
+- [Lateral reinforcement for flexural framing members subject to stress](../records/81/819c1cfab9595c5166790ded2a9095559a1bc70e1ab76de092ec95b797b45d33.json) · `bnbc:2020:p06:chapter:8:clause:8.1.10.2`
+- [Lateral reinforcement requirements for composite columns shall](../records/3f/3f36619bc76bdfdc525e65c7421aa79e0f23a8a70b322def52ea3d2e2c231eeb.json) · `bnbc:2020:p06:chapter:8:clause:8.1.9.2`
+- [Limitation](../records/d4/d4b6a82646a69ec1b6488231bc86e8ca1a531749eb4e1111baf728ff3a687374.json) · `bnbc:2020:p06:chapter:8:clause:8.2.2`
+- [Longitudinal reinforcement](../records/2c/2c400d7baeb60a06918e2a832c4db619d0fd16d317f1342b2aebf434cc9c9d85.json) · `bnbc:2020:p06:chapter:8:clause:8.3.4.2`
+- [Metal reinforcement with rust, mill scale, or a combination of both,](../records/b6/b6e053031b3050c8b3106ebb5aa87e5b409378e66405b756f65202c842b7f975.json) · `bnbc:2020:p06:chapter:8:clause:8.1.4.2`
+- [Minimum bend diameters](../records/b2/b268b9d7aad37c7e227bab40724e9d705e86ff4d60a95441afe27e96733c5b5d.json) · `bnbc:2020:p06:chapter:8:clause:8.1.2.2`
+- [Minimum flexural strength of columns](../records/19/195aaf16ab835d1e7dc155d1125288f59c0915506941add9448df0b506d92efb.json) · `bnbc:2020:p06:chapter:8:clause:8.3.5.2`
+- [Minimum lap splice length of welded deformed wire reinforcement](../records/e6/e6141114387a30cb6ac54df22e4d41b313eb262d082815b65b4743c9e205ab0d.json) · `bnbc:2020:p06:chapter:8:clause:8.2.20.1`
+- [Negative moment reinforcement in a continuous, restrained, or](../records/1a/1afd1d715e3718e38c4189874679331ad50c093353aee00c9347ba938f11a7f4.json) · `bnbc:2020:p06:chapter:8:clause:8.2.9.1`
+- [Negative moment reinforcement shall have an embedment length into](../records/88/8806e0e242a74a7315a2da0c9c0452f539683b6ea46a7c4960bbe17336765a24.json) · `bnbc:2020:p06:chapter:8:clause:8.2.9.2`
+- [No flexural bar shall be terminated in a tension zone unless one of the](../records/3f/3fd70da631939c970f9c545836e6dd5d12e711f0eef8d41034bff0081c28c4c7.json) · `bnbc:2020:p06:chapter:8:clause:8.2.7.5`
+- [Notation](../records/02/024965db34592a83da64946205296e9736688e61d2dee180f01e3e44e6af2896.json) · `bnbc:2020:p06:chapter:8:clause:8.1.1.2`
+- [numbered asset context · bnbc:2020:p06:table:6.8.3](../records/72/72c9d29bb8bcff38dcacc6b1b6a9ec653b6240c45ab46b752d890e2aeb62908e.json) · `grids:bnbc:2020:p06:table:6.8.3`
+- [Offset Bars: Offset bent longitudinal bars shall conform to the](../records/01/01878c71b6c0729d209b1ab73a7a417b158bf52b6ef0c7a8c6e2926d28c359f5.json) · `bnbc:2020:p06:chapter:8:clause:8.1.8.1`
+- [Ordinary Moment Frame Members not Proportioned to Resist Forces](../records/0b/0b58be990e09c10697b779f12b0b7251d94dcb0f706e2b46cc0a147ad43ad3cc.json) · `bnbc:2020:p06:chapter:8:clause:8.3.9`
+- [Pairs of U-stirrups or ties so placed as to form a closed unit shall be](../records/ab/ab258ef52c29cfb1790ac09f7cbe8f253bd59d8a248b19e4e239109a0f8b793c.json) · `bnbc:2020:p06:chapter:8:clause:8.2.10.5`
+- [Placing of Reinforcement](../records/4a/4aa2124f374c97b4ab322c6511df5fd8c86002dccdd877b3e940a8f3368e361e.json) · `bnbc:2020:p06:chapter:8:clause:8.1.5`
+- [Precast concrete (manufactured under plant control conditions) :](../records/cc/cc83df5b9a190bcb53be2c691213033f17c63a243365ca064fe97aa01d5cfc96.json) · `bnbc:2020:p06:chapter:8:clause:8.1.7.3`
+- [Provisions](../records/4b/4b611b760f7b3071303d55a4e6df30ff5d8d14c74b6ad75d7921310722536753.json) · `bnbc:2020:p06:chapter:8:clause:8.3.2`
+- [Reinforcement](../records/a7/a738d471d0c67044a1111555542a29a730dc8f68460d6b5261489b6290812105.json) · `bnbc:2020:p06:chapter:8:clause:8.3.6.2`
+- [Reinforcement Details for Columns](../records/c4/c4825b2bc7e4ac7ebd8503fbd0be9d3fac6c03e744b6c46d0ceb61f614c718fa.json) · `bnbc:2020:p06:chapter:8:clause:8.1.8`
+- [Reinforcement in special moment frames and special structural walls](../records/38/38ddd1ea31ba445b516bac7207f129494668481f980d19a6b5368826ccd9fff0.json) · `bnbc:2020:p06:chapter:8:clause:8.3.3.4`
+- [Reinforcement partially embedded in concrete shall not be bent in](../records/f2/f2ebba9d3b3cd3cc51f4ef4134700c67bf9a53a64816f55623d7508b26540ffe.json) · `bnbc:2020:p06:chapter:8:clause:8.1.3.2`
+- [Reinforcement requirements](../records/2c/2c832ae71dd36457ed43062aeba974f42d4955c351494bb3c96f644be2b741c3.json) · `bnbc:2020:p06:chapter:8:clause:8.3.10.2`
+- [Reinforcement shall be accurately placed and adequately supported](../records/28/28040fc1bed4b7bfa115f9635a84b0e995e7154d5b379f5dda2c08a5512e7dcc.json) · `bnbc:2020:p06:chapter:8:clause:8.1.5.1`
+- [Reinforcement shall be placed within the following tolerances unless](../records/21/219485ba155d2a4b2573ea5cd865d8e375f2c098bb80ce9fec44fe22b677747b.json) · `bnbc:2020:p06:chapter:8:clause:8.1.5.2`

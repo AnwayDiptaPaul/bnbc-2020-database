@@ -1,0 +1,42 @@
+# bnbc-part-05
+
+- [Adhesives and Glues](../records/63/63a355ad84ffa42d5e20546743c7fb04c53302d521d2b994c3921a63ada3ccc2.json) · `bnbc:2020:p05:chapter:2:clause:2.9.4`
+- [Admixtures](../records/93/930b6db2711f417ca84c3aae77f113f49a817e3bcdf4974c1728c62da5520307.json) · `bnbc:2020:p05:chapter:2:clause:2.3.5`
+- [Aggregates](../records/96/96a4985e3a35894923bdd8a4a35034e50235d54547c1d2bf304547adbe6679b1.json) · `bnbc:2020:p05:chapter:2:clause:2.2.1`
+- [Aggregates](../records/93/9317a9a5f3b11d82f0204b933d51d8a0da772d9cc0645f31569347573b86825d.json) · `bnbc:2020:p05:chapter:2:clause:2.3.2`
+- [Aluminium and Aluminium Alloys](../records/8f/8fdd33f27a69caf4e30f551d7ef9f926d43b19aa28ebe84e01dab15f0a2e6fe6.json) · `bnbc:2020:p05:chapter:2:clause:2.11`
+- [Applicable Standards](../records/79/796ad5feddd11b58d0a17b2f2e7a281e9adc7e0626c4314fd5266b115c3dc387.json) · `bnbc:2020:p05:chapter:2:clause:2.13.14`
+- [Applicable Standards](../records/3f/3f2e106c9469c88df404398f98f9521594af3fd46a23ee984ead0c68ffcff29d.json) · `bnbc:2020:p05:chapter:2:clause:2.16.2.3`
+- [Applicable Standards](../records/c1/c1e6ee03423b23719334ce892a359e63dd54a982a375e3eed92beb68fd9f5c5d.json) · `bnbc:2020:p05:chapter:2:clause:2.16.8.2`
+- [Applicable Standards](../records/20/2095f0de5dfbc1541ce335a7299925f6d94c515aa985d6d9ca3d09ad7ab1ed70.json) · `bnbc:2020:p05:chapter:2:clause:2.3.7`
+- [Applicable Standards for Masonry](../records/4b/4b3b6e8d3100829b8cb0ebdabd227ad623c3b9a95b159920e9acb63a5875e321.json) · `bnbc:2020:p05:chapter:2:clause:2.2.11`
+- [Asphalt Tiles/Flooring](../records/c3/c38ee0ca49c62de640934bdda5f73d74a06dab2fca620724bc9a4ca876d2028f.json) · `bnbc:2020:p05:chapter:2:clause:2.7.3`
+- [Ballies and Wood Poles](../records/c5/c5462b8ea44a32675fc85085a1557fc70dec208c28e88b81ad5e00e01a254513.json) · `bnbc:2020:p05:chapter:2:clause:2.16.3`
+- [Bamboos](../records/af/af08e370894639cb7027f906e7ad8b3b8d55cc22ad7f2470ed8e58063f8fe448.json) · `bnbc:2020:p05:chapter:2:clause:2.16.4`
+- [Blast furnace slag](../records/8b/8b82d4847d38bd1ce2d71e98d18192fc7cdd0d88599c4bb1354b65841abd5b76.json) · `bnbc:2020:p05:chapter:2:clause:2.3.5.4`
+- [Builders Hardware](../records/d3/d3cbf12aedb542eb5eacb8e5f124a64f2f0ec602e7c3f725a75ba6a12cd485e7.json) · `bnbc:2020:p05:chapter:2:clause:2.12`
+- [Building Limes](../records/b7/b726a4fc8ae8f746da1a9aa44a81960db657dfe0ff950ad33a7a887147904a2c.json) · `bnbc:2020:p05:chapter:2:clause:2.5`
+- [Cast In-situ Floor Coverings](../records/43/43ecf00c2bd169330fbda31efca48c6790224bd9e2ee1f9c455348707460a292.json) · `bnbc:2020:p05:chapter:2:clause:2.7.8`
+- [Cement](../records/dd/ddf609d48cc1f3408f2bd4e94100ef1db7bcea2727182605382bc3c59f0f8d2e.json) · `bnbc:2020:p05:chapter:2:clause:2.2.2`
+- [Cement](../records/81/817955546f2938855fbc202ecefe4cdbad9459f0de7ecc2d59a29589222c100b.json) · `bnbc:2020:p05:chapter:2:clause:2.3.3`
+- [Cement and Concrete](../records/8c/8c3938a2a1256ab68a01f959b3d148d502c78fd0d021878c38ba0de6ebd12dd9.json) · `bnbc:2020:p05:chapter:2:clause:2.3`
+- [Cement Plaster](../records/3f/3f006c3877fc48ced49e717bf1fb8c3c2463a5af01ea2c681e8c6e3ca34ab616.json) · `bnbc:2020:p05:chapter:2:clause:2.6.4`
+- [Cgi Sheet Roofing and Walling](../records/c7/c7f7c1c12cf266d0ab189edae7b57fe660058ea7e9f6be4b88ccc39eeafd155d.json) · `bnbc:2020:p05:chapter:2:clause:2.17`
+- [Chloride](../records/d8/d81ca6b66f5452648e2ea0b42ed9299d73f8e8a6912f9e6a9c008a43f25b3927.json) · `bnbc:2020:p05:chapter:2:clause:2.3.5.1`
+- [Chloride ions](../records/f9/f9641cd1ada76c41d40a4277f66ba1f048b6be8f42b50450e0079344c2e04402.json) · `bnbc:2020:p05:chapter:2:clause:2.3.4.1`
+- [Clay Tile](../records/23/232a2bfdecf4380969e5f6231c8e066fa33fd3bb22f65c51521db761e0fd7d59.json) · `bnbc:2020:p05:chapter:2:clause:2.7.5`
+- [Compatibility of Materials](../records/cb/cb73eb6ae5dd8aff2d402ad220a5ba429cff825a872a3d9411aabad017972eed.json) · `bnbc:2020:p05:chapter:2:clause:2.13.2`
+- [Concrete for Pre-stressed Concrete](../records/1b/1b78d8d7f24a95fe90de16139f1a2eec72afedacc32c819101badc15a3d978b7.json) · `bnbc:2020:p05:chapter:2:clause:2.4.1`
+- [Concrete Pipe and Precast Sections](../records/05/0584ad20d195351afa3d0863a6ba0c6fd2238cf3809c301d28495c59898dec8f.json) · `bnbc:2020:p05:chapter:2:clause:2.3.8`
+- [Concrete/Terrazzo Tiles](../records/1c/1c4b6eab131047fa320ee70c6cbf0fb4de4fe295465c9b808c186e4a50311797.json) · `bnbc:2020:p05:chapter:2:clause:2.7.2`
+- [Doors, Windows and Ventilators](../records/85/8561cc7f7aa08fb379fc350c63b379cd7ef9ae890c18a65b80ac2b765db14a90.json) · `bnbc:2020:p05:chapter:2:clause:2.10`
+- [Dry-set leveling cement mortars](../records/ff/ff6920603685c9fb755b13b711050898e68e318a7aafd70f778d83e34a524b14.json) · `bnbc:2020:p05:chapter:2:clause:2.2.7.1`
+- [Epoxy mortar](../records/c8/c8c182914d96c10ef3a52cbc54dd4926ea45e2cf337aa1dccb5acd41ef75a123.json) · `bnbc:2020:p05:chapter:2:clause:2.2.7.3`
+- [Ferrocement](../records/16/1664e0e2f4c7265d976b3d3701e60ef42704762acfe58dc30e75f747b17263cb.json) · `bnbc:2020:p05:chapter:2:clause:2.16.1`
+- [Fillers, Stoppers and Putties](../records/27/27c2600989c2c7e82de5c28da243c6f03c0e643a37430857940aa89679894a53.json) · `bnbc:2020:p05:chapter:2:clause:2.16.5`
+- [Flooring Materials](../records/36/36553e7c4bd5ec4c7dbec203be8450c7e4e4a3df7c996e13523751c64db858ea.json) · `bnbc:2020:p05:chapter:2:clause:2.7`
+- [Foam Plastics](../records/d3/d3f4a6e48a09937b7333267c26c806078f99341e27b2de01cb4ff93aeb6824b0.json) · `bnbc:2020:p05:chapter:2:clause:2.16.2.2`
+- [Furan mortar and grout](../records/e9/e962ebecea07e1bfa1403fce2d61798adbb1e3fdbd1660d29f278807e15bff88.json) · `bnbc:2020:p05:chapter:2:clause:2.2.7.4`
+- [General](../records/68/68c95df8fc5b0463bdf1cbd3bceda07a7ce41eae7a742ba5e7392a03cdf24c1f.json) · `bnbc:2020:p05:chapter:2:clause:2.1`
+- [General](../records/78/7849ba33bcc39f9fa2ea9ea6d388d47b289ec8dbcee1c42f83752c5b17386b42.json) · `bnbc:2020:p05:chapter:2:clause:2.3.1`
+- [General](../records/aa/aae99768ce0fdfcc71b2b5f2741b3c7ff6ebfcaba924d372729ceab3c95e5ccd.json) · `bnbc:2020:p05:chapter:2:clause:2.7.1`

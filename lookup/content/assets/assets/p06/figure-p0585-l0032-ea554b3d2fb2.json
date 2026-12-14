@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    207.5999,
+    644.16058,
+    404.62969,
+    654.12058
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 32,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.7.6:at:pdf-0585-line-0032-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.7.6",
+  "official_reference_id": "bnbc:2020:p06:figure:6.7.6",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 585,
+  "raw_line_sha256": "86b8d27b596bd247ecbc832f354292dd8bf4b319122900bb8bbdc16d70088272",
+  "raw_page": "raw/part-06/page-0585.json",
+  "raw_page_sha256": "0a78896b0bfc144674635a78d6bb367b0fd7b22a6b22733b4b7a85c78421f88e",
+  "raw_text": "Figure 6.7.6 Typical confined masonry building",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0585-l0032-ea554b3d2fb2.png",
+    "pdf_page": 585,
+    "pixel_bbox": [
+      622,
+      1512,
+      1214,
+      1963
+    ],
+    "pixels": [
+      592,
+      451
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "fcdf3220188ce28ce4752318e25e1d65ee7642c4904c670de1b39a7a5f88e848",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    207.5999,
+    504.12,
+    404.62969,
+    654.12058
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.11.1"
+  ],
+  "text_offset": 0
+}

@@ -1,0 +1,1 @@
+- [A minimum standard housing shall ensure quality living for all its inhabitants.](../../../records/52/52d347a6beb9db0d3e46c694504927c0f1c322723d397ac064dff1e2e58766e5.json) · PDF 172

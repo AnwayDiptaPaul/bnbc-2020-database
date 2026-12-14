@@ -1,0 +1,36 @@
+- [8.1.1 · Figure 8.1.1 Figure 8.1.1 Existing and harmonised colour code by IEC recommended](../records/ca/ca4934a598b078d1d33654a638f1640f710ac60d04ae0777a3f175869be219d3.json) · PDF 55
+- [8.1.2 · Copper Rod Earthing](../records/6a/6a6423a5ea76bcea6cbc4eafae76f62dcc7325021dde1eefe000a8f325c5f1b1.json) · PDF 96
+- [8.1.3 · Copper plate earthing](../records/ac/ac5a28b5ec808c0fff05d2f9200650e2f0fc62bdb31ad1da1791258a74a5cabf.json) · PDF 96
+- [8.1.4 · Pipe Earthing, Type 1 and Type 2](../records/41/4116fb1aa84c7600bf74ae26af764e20d52f00a538a34661340a4199c1355789.json) · PDF 96
+- [8.1.4(a) · Pipe earthing Type 1](../records/29/29e1c0d753da09ed7856fc39bf73e3805d61e4e041bcbb82f085b14a4f492c48.json) · PDF 96
+- [8.1.4(b) · Pipe earthing Type 2](../records/37/376ae40cd8b5c70c490ef4de676b5fc62d389d08706936a813aa06147d8e3c5d.json) · PDF 96
+- [8.1.5 · Protected zone for vertical conductors](../records/eb/eba67bb75b759938ef58eaeb46fcf7c20c911b0405d5750eb51758084a7324ab.json) · PDF 103
+- [8.1.6 · Protected zone for horizontal conductors](../records/ee/ee307f6dfdbb0c0c189251fa5b1f3b1bf29491efded1d48641a6409e5874d1c0.json) · PDF 103
+- [8.3.1 · Figure 8.3.1 Figure 8.3.1 Recommended optimum reverberation times for spaces of ](../records/72/724a3be044ab5e6ad4bcb87ee8142759efc3521379025829770d7394d85b67dc.json) · PDF 220
+- [8.4.1 · Figure 8.4.1 Figure 8.4.1 Beveled projections/recesses](../records/b1/b1aaa713135ff30e66c0216f9ee8e7b47ade79831d3db0db3524db367bc0d54c.json) · PDF 269
+- [8.4.2 · Figure 8.4.2 Figure 8.4.2 Two car arrangement](../records/32/32f23bcb1242ec49f81958ae6d00558ae6cb01907aae9fda5c8faae1cc7af97b.json) · PDF 286
+- [8.4.3 · Figure 8.4.3 Figure 8.4.3 Three car arrangement](../records/21/2148af7553cb5ff9708ada0ebc1a1d81dca780b2a3ca431a896609316bbd5cd4.json) · PDF 286
+- [8.4.4 · Figure 8.4.4 Figure 8.4.4 Four car arrangement](../records/e4/e49bdb7e5e4fc59afc7f7b6f86e4e88d57dfdc9cb8e115f88ae81c88c932dbf3.json) · PDF 287
+- [8.4.5 · Figure 8.4.5 Figure 8.4.5 Six car arrangement](../records/b4/b468ee3d303930705e3227bfbacc756b7792f94d771664dd80c047170044815f.json) · PDF 288
+- [8.4.6 · Figure 8.4.6 Figure 8.4.6 Eight car arrangement](../records/29/2993fb92ba00b27a2e0afd9222e85c45a89b41b823e5a5ff4fb5cc5ffb689d99.json) · PDF 289
+- [8.6.1 · Figure 8.6.1 Figure 8.6.1 Single stack system](../records/0b/0b8f073a7dad615d2c02e24bd1f9bc129bbb31d2a292d3954138fdfd1e502cd8.json) · PDF 369
+- [8.6.2 · Figure 8.6.2 Figure 8.6.2 Diagram of one - pipe system](../records/e3/e305026dd5f581ec8c80e60e75fd0240cf717cf0c5a6e735ff51b6eb6e66f746.json) · PDF 370
+- [8.6.3 · Figure 8.6.3 Figure 8.6.3 Diagram of two pipe system](../records/d4/d4ed4e6a6e750953ed2b477f00a97454b01f33bd31e897d37f00aeb9c0d017e1.json) · PDF 371
+- [8.6.4 · Figure 8.6.4 Figure 8.6.4 Water closet compartment for wheelchair user](../records/b8/b89f277dfb1d97cb44da8ab9ad0d4cfb845c229d21696ef3942203f1450f9f1f.json) · PDF 372
+- [8.6.5 · Figure 8.6.5 Figure 8.6.5 Water closet stall for ambulant disabled people](../records/27/271a19975b919481214c60346ea6555b4f284909f11c3dee968994b369ce700f.json) · PDF 373
+- [8.6.6 · Figure 8.6.6 Figure 8.6.6 Circuit vent for a battery of water closets](../records/55/552340255f2ef52e991253f44d405603eaa6fd1726b7de0bdb57d6723f19b5ee.json) · PDF 373
+- [8.6.7 · Figure 8.6.7 Figure 8.6.7 Relief vents for stack of more than ten branch interva](../records/36/364ed33a471be7cb0a0de0db1b884d0e43ead21a52ab7945488b682be209ca93.json) · PDF 375
+- [8.6.8 · Figure 8.6.8 Figure 8.6.8 Detail of Manhole (Depth 1m and Below)](../records/c9/c98832af642b929b43d5e4ccb5f7a2b27a8a0829b60df807369c42d8fe44c57c.json) · PDF 377
+- [8.6.9 · Figure 8.6.9 Figure 8.6.9 Detail of manhole (depth more than 1 m)](../records/17/1770662d35d614f7a85c3d24b48a0f6c13af08c544b2e8baa6031eb3e096f267.json) · PDF 378
+- [8.6.10 · Figure 8.6.10 Figure 8.6.10 Drop manhole](../records/59/5910a8bd578ccf281b8d122fc4cce27464505c0d9b1fb3b81991b2341a87d826.json) · PDF 379
+- [8.6.11 · Figure 8.6.11 Figure 8.6.11 Bedding for rigid pipes](../records/a3/a3d1f21fdd840802f212fad9ecaf34cd91025a7cc3370c4f1aef03e41b3addee.json) · PDF 380
+- [8.6.12 · Figure 8.6.12 Figure 8.6.12.](../records/e6/e66d882854b5d6a5d27c089554275fec681396629d5a74fb53993d375d7fe33d.json) · PDF 379
+- [8.6.12(a) · Figure 8.6.12(a) Figure 8.6.12 (a) Bedding for flexible pipes; (b) Flexible pipe](../records/c0/c029ef39c8a456a4ee48f5521d312f7862e8c55bd80066d0719f9ba321143bf9.json) · PDF 380
+- [8.6.13 · Figure 8.6.13 Figure 8.6.13 Typical one chamber brick septic tank](../records/4b/4b0e85d2c1f2a424b5f6c55bb6c6f415e25962e82ee012aaae4a92403190ddf7.json) · PDF 382
+- [8.6.14 · Figure 8.6.14 Figure 8.6.14 Typical two chamber concrete septic tank](../records/c5/c5ee1b897c6fefa8b080c90a0369aa71606c2aee4d4ad1d13e8bc34c9a88f5b6.json) · PDF 382
+- [8.6.15 · Figure 8.6.15 Figure 8.6.15 Cross section of an imhoff tank](../records/9e/9ee26ca0f66b7257dd398f799c4876fdb0c8b4be3258653d7e49377380b3a66f.json) · PDF 384
+- [8.6.16 · Figure 8.6.16 Figure 8.6.16 Distribution boxes](../records/9b/9b5e5cc332f22c93f09c12fd30e84f5c62a2e8076bd34412f63db4883ba666db.json) · PDF 386
+- [8.6.17 · Figure 8.6.17 Figure 8.6.17 Typical seepage pit](../records/85/852411d0acf5c9a0f4f0a4ccb09062654ad0f5f14f130d0550f0679502aa2c4d.json) · PDF 388
+- [8.6.18 · Figure 8.6.18 Figure 8.6.18 Typical location of a dry wall](../records/f5/f5f575defa1f8f5802eb6e067e165aca0b9acf7f600a09541e26770a153513e3.json) · PDF 388
+- [8.6.19 · Figure 8.6.19 Figure 8.6.19 Installation details of a dry wall](../records/20/203b5e231f77b516a43e2e72f443c78a77f88ecf48ff86c183d9ce093624df1f.json) · PDF 389
+- [8.7.1 · Figure 8.7.1 Figure 8.7.1. Artificial ground water recharge structure](../records/61/61fab52c01f7e0fb27fa581f2224115986a95ea6244bf14498f15afe1fa932c0.json) · PDF 414

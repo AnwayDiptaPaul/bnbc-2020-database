@@ -1,0 +1,1989 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3773\nSymbol Meaning Section\nColumn spacing perpendicular to direction of girder, m 10.16.1\n=(cid:15)\nLength of the special segment, mm 10.20.12\n=(cid:15)\nDistance from maximum to zero shear force,mm. 10.7.6\n=(cid:13)\nAbsolute value of moment at quarter point of the unbraced 10.6.1\nsegment, N-mm.\n(cid:23)?\nRequired flexural strength in chord, using ASD load 10.11.2.2\ncombinations, N-mm.\n(cid:23)(cid:26)\nRequired flexural strength, using ASD load combinations, 10.20.9\nN-mm.\n(cid:23)(cid:26)\nAdditional moment due to shear amplification from the 10.20.9\nlocation of plastic hinge to the column centerline based on ASD\n(cid:23)(cid:26)(cid:13) load combinations, N-mm.\nAbsolute value of moment at centerline of the unbraced 10.6.1\nsegment, N-mm.\n(cid:23)!\nRequired bracing moment,N-mm. 10.19.2\n(cid:23)(cid:2)(cid:29)\nAbsolute value of moment at three-quarter point of unbraced 10.6.1\nsegment, N-mm.\n(cid:23)@\nAvailable flexural strength determined in accordance with Sec 10.8.1.1\n10.6,N-mm.\n(cid:23)@(&,%)\nAvailable flexural-torsional strength for strong axis flexure 10.8.1.3\ndetermined in accordance with Sec 10.6,N-mm.\n(cid:23)@&\nElastic lateral-torsional buckling moment, N-mm. 10.6.10.2\n(cid:23)(cid:7)\nFirst-order moment under LRFD or ASD load combinations 10.3.2.1\ncaused by lateral translation of the frame only, N-mm.\n(cid:23)D(cid:12)\nAbsolute value of maximum moment in the unbraced 10.6.1\nsegment,N-mm.\n(cid:23)(cid:28)(cid:26)&\nNominal flexural strength, N-mm. 10.6.1\n(cid:23)(cid:11)\nNominal flexural strength, N-mm. 10.20.11\n(cid:23)(cid:11)\nNominal flexural strength of the chord member of special 10.20.12\nsegment, N-mm.\n(cid:23)(cid:11)(cid:5)\nFirst-order moment using LRFD or ASD load combinations 10.3.2.1\nassuming there is no lateral translation of the frame, N-mm.\n(cid:23)(cid:11)(cid:12)\nBNBC 2020 Part VI Chapter 10",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        486.02185,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            486.02185,
+            83.8923
+          ],
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213773"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3773"
+    },
+    {
+      "bbox": [
+        127.44016,
+        97.4214,
+        483.13138,
+        107.3817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            127.44016,
+            97.4214,
+            483.13138,
+            107.3817
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "SymbolMeaningSection"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Symbol Meaning Section"
+    },
+    {
+      "bbox": [
+        169.44018,
+        114.8217,
+        483.17944,
+        124.7817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.44018,
+            114.8217,
+            483.17944,
+            124.7817
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Columnspacingperpendiculartodirectionofgirder,m10.16.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 54,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Column spacing perpendicular to direction of girder, m 10.16.1"
+    },
+    {
+      "bbox": [
+        141.3599,
+        126.9507,
+        150.65199,
+        137.5107
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            141.3599,
+            126.9507,
+            146.96715,
+            137.5107
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            146.9999,
+            128.0907,
+            150.65199,
+            135.6507
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "=(cid:15)"
+    },
+    {
+      "bbox": [
+        170.16018,
+        134.9817,
+        483.89944,
+        144.9417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            170.16018,
+            134.9817,
+            483.89944,
+            144.9417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Lengthofthespecialsegment,mm10.20.12"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "Length of the special segment, mm 10.20.12"
+    },
+    {
+      "bbox": [
+        142.0799,
+        147.1107,
+        151.37199,
+        157.6707
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            142.0799,
+            147.1107,
+            147.68715,
+            157.6707
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            147.7199,
+            148.2507,
+            151.37199,
+            155.8107
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "=(cid:15)"
+    },
+    {
+      "bbox": [
+        169.43986,
+        155.1417,
+        483.17933,
+        165.1017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.43986,
+            155.1417,
+            483.17933,
+            165.1017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Distancefrommaximumtozeroshearforce,mm.10.7.6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 45,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "Distance from maximum to zero shear force,mm. 10.7.6"
+    },
+    {
+      "bbox": [
+        141.1199,
+        167.2707,
+        151.02318,
+        177.8307
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            141.1199,
+            167.2707,
+            146.72715,
+            177.8307
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            146.7599,
+            168.4107,
+            151.02318,
+            175.9707
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "=(cid:13)"
+    },
+    {
+      "bbox": [
+        169.4406,
+        175.3016,
+        483.18015,
+        185.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.4406,
+            175.3016,
+            483.18015,
+            185.2616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Absolutevalueofmomentatquarterpointoftheunbraced10.6.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 54,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "Absolute value of moment at quarter point of the unbraced 10.6.1"
+    },
+    {
+      "bbox": [
+        169.4406,
+        188.5016,
+        236.25116,
+        198.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.4406,
+            188.5016,
+            236.25116,
+            198.4616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "segment,N-mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "segment, N-mm."
+    },
+    {
+      "bbox": [
+        139.6799,
+        193.5506,
+        152.59511,
+        204.1106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            139.6799,
+            193.5506,
+            148.64938,
+            204.1106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            147.5999,
+            194.6906,
+            152.59511,
+            202.2506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "?"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "(cid:23)?"
+    },
+    {
+      "bbox": [
+        169.44083,
+        207.7016,
+        483.17971,
+        217.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.44083,
+            207.7016,
+            483.17971,
+            217.6616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Requiredflexuralstrengthinchord,usingASDload10.11.2.2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "Required flexural strength in chord, using ASD load 10.11.2.2"
+    },
+    {
+      "bbox": [
+        169.44083,
+        220.9016,
+        256.77548,
+        230.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.44083,
+            220.9016,
+            256.77548,
+            230.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "combinations,N-mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "combinations, N-mm."
+    },
+    {
+      "bbox": [
+        139.4399,
+        225.9506,
+        152.55592,
+        236.5106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            139.4399,
+            225.9506,
+            148.40938,
+            236.5106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            147.8399,
+            227.0906,
+            152.55592,
+            234.6506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "(cid:23)(cid:26)"
+    },
+    {
+      "bbox": [
+        170.1599,
+        240.2216,
+        483.89914,
+        250.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            170.1599,
+            240.2216,
+            483.89914,
+            250.1816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Requiredflexuralstrength,usingASDloadcombinations,10.20.9"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "Required flexural strength, using ASD load combinations, 10.20.9"
+    },
+    {
+      "bbox": [
+        170.1599,
+        253.4216,
+        198.56419,
+        263.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            170.1599,
+            253.4216,
+            198.56419,
+            263.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "N-mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "N-mm."
+    },
+    {
+      "bbox": [
+        140.1599,
+        258.4706,
+        153.27592,
+        269.0306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            140.1599,
+            258.4706,
+            149.12938,
+            269.0306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            148.5599,
+            259.6106,
+            153.27592,
+            267.1706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "(cid:23)(cid:26)"
+    },
+    {
+      "bbox": [
+        170.1599,
+        272.5016,
+        483.89914,
+        282.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            170.1599,
+            272.5016,
+            483.89914,
+            282.5816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Additionalmomentduetoshearamplificationfromthe10.20.9"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "Additional moment due to shear amplification from the 10.20.9"
+    },
+    {
+      "bbox": [
+        170.1599,
+        284.0216,
+        420.86741,
+        293.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            170.1599,
+            284.0216,
+            420.86741,
+            293.9816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "locationofplastichingetothecolumncenterlinebasedonASD"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "location of plastic hinge to the column centerline based on ASD"
+    },
+    {
+      "bbox": [
+        138.1199,
+        295.5416,
+        277.17852,
+        306.3506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            138.1199,
+            295.7906,
+            147.08938,
+            306.3506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            146.5199,
+            296.9306,
+            155.46327,
+            304.4906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        },
+        {
+          "bbox": [
+            170.1599,
+            295.5416,
+            277.17852,
+            305.5016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "loadcombinations,N-mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 22,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "(cid:23)(cid:26)(cid:13) load combinations, N-mm."
+    },
+    {
+      "bbox": [
+        169.44029,
+        312.9416,
+        483.17975,
+        323.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.44029,
+            312.9416,
+            483.17975,
+            323.0216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Absolutevalueofmomentatcenterlineoftheunbraced10.6.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 52,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "Absolute value of moment at centerline of the unbraced 10.6.1"
+    },
+    {
+      "bbox": [
+        169.44029,
+        324.4616,
+        236.25085,
+        334.4216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.44029,
+            324.4616,
+            236.25085,
+            334.4216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "segment,N-mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "segment, N-mm."
+    },
+    {
+      "bbox": [
+        139.3199,
+        330.5906,
+        152.83584,
+        341.1506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            139.3199,
+            330.5906,
+            148.28938,
+            341.1506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            147.7199,
+            331.7306,
+            152.83584,
+            339.2906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "!"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "(cid:23)!"
+    },
+    {
+      "bbox": [
+        169.44026,
+        342.1016,
+        483.17952,
+        352.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.44026,
+            342.1016,
+            483.17952,
+            352.0616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Requiredbracingmoment,N-mm.10.19.2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "Required bracing moment,N-mm. 10.19.2"
+    },
+    {
+      "bbox": [
+        137.5199,
+        354.2306,
+        154.4716,
+        364.7906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            137.5199,
+            354.2306,
+            146.48938,
+            364.7906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            145.9199,
+            355.3706,
+            154.4716,
+            362.9306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "(cid:23)(cid:2)(cid:29)"
+    },
+    {
+      "bbox": [
+        169.44083,
+        362.2616,
+        483.18037,
+        372.2216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.44083,
+            362.2616,
+            483.18037,
+            372.2216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Absolutevalueofmomentatthree-quarterpointofunbraced10.6.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "Absolute value of moment at three-quarter point of unbraced 10.6.1"
+    },
+    {
+      "bbox": [
+        169.44083,
+        375.4616,
+        236.25139,
+        385.4216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.44083,
+            375.4616,
+            236.25139,
+            385.4216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "segment,N-mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "segment, N-mm."
+    },
+    {
+      "bbox": [
+        139.4399,
+        380.5106,
+        152.41255,
+        391.0706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            139.4399,
+            380.5106,
+            148.40938,
+            391.0706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            147.8399,
+            381.6506,
+            152.41255,
+            389.2106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "@"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "(cid:23)@"
+    },
+    {
+      "bbox": [
+        169.44028,
+        394.6616,
+        483.17939,
+        404.6216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.44028,
+            394.6616,
+            483.17939,
+            404.6216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "AvailableflexuralstrengthdeterminedinaccordancewithSec10.8.1.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "Available flexural strength determined in accordance with Sec 10.8.1.1"
+    },
+    {
+      "bbox": [
+        169.44028,
+        407.9816,
+        217.88671,
+        417.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.44028,
+            407.9816,
+            217.88671,
+            417.9416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "10.6,N-mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "10.6,N-mm."
+    },
+    {
+      "bbox": [
+        130.7999,
+        412.4306,
+        161.41134,
+        422.9906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            130.7999,
+            412.4306,
+            139.76938,
+            422.9906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            139.1999,
+            413.5706,
+            161.41134,
+            421.1306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "@(&,%)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "(cid:23)@(&,%)"
+    },
+    {
+      "bbox": [
+        169.44071,
+        427.1815,
+        483.17986,
+        437.1415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.44071,
+            427.1815,
+            483.17986,
+            437.1415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Availableflexural-torsionalstrengthforstrongaxisflexure10.8.1.3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "Available flexural-torsional strength for strong axis flexure 10.8.1.3"
+    },
+    {
+      "bbox": [
+        169.44071,
+        440.3815,
+        360.34258,
+        450.3415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.44071,
+            440.3815,
+            360.34258,
+            450.3415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "determinedinaccordancewithSec10.6,N-mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 39,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "determined in accordance with Sec 10.6,N-mm."
+    },
+    {
+      "bbox": [
+        137.2799,
+        445.4305,
+        154.69945,
+        455.9905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            137.2799,
+            445.4305,
+            146.24938,
+            455.9905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            145.6799,
+            446.5705,
+            154.69945,
+            454.1305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "@&"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "(cid:23)@&"
+    },
+    {
+      "bbox": [
+        169.44038,
+        459.5815,
+        483.17904,
+        469.5415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.44038,
+            459.5815,
+            483.17904,
+            469.5415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Elasticlateral-torsionalbucklingmoment,N-mm.10.6.10.2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "Elastic lateral-torsional buckling moment, N-mm. 10.6.10.2"
+    },
+    {
+      "bbox": [
+        139.7999,
+        471.7105,
+        152.28963,
+        482.2705
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            139.7999,
+            471.7105,
+            148.76938,
+            482.2705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            148.1999,
+            472.8505,
+            152.28963,
+            480.4105
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "(cid:23)(cid:7)"
+    },
+    {
+      "bbox": [
+        169.43998,
+        479.7415,
+        483.18014,
+        489.7015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.43998,
+            479.7415,
+            483.18014,
+            489.7015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "First-ordermomentunderLRFDorASDloadcombinations10.3.2.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 55,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "First-order moment under LRFD or ASD load combinations 10.3.2.1"
+    },
+    {
+      "bbox": [
+        169.43998,
+        492.9415,
+        386.52006,
+        502.9015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.43998,
+            492.9415,
+            386.52006,
+            502.9015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "causedbylateraltranslationoftheframeonly,N-mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 46,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "caused by lateral translation of the frame only, N-mm."
+    },
+    {
+      "bbox": [
+        138.8399,
+        497.9905,
+        153.20003,
+        508.5505
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            138.8399,
+            497.9905,
+            147.80938,
+            508.5505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            147.2399,
+            499.1305,
+            153.20003,
+            506.6905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "D(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "(cid:23)D(cid:12)"
+    },
+    {
+      "bbox": [
+        169.4398,
+        512.2615,
+        483.17934,
+        522.2215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.4398,
+            512.2615,
+            483.17934,
+            522.2215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Absolutevalueofmaximummomentintheunbraced10.6.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 47,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "Absolute value of maximum moment in the unbraced 10.6.1"
+    },
+    {
+      "bbox": [
+        169.4398,
+        525.4615,
+        233.73035,
+        535.4215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.4398,
+            525.4615,
+            233.73035,
+            535.4215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "segment,N-mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "segment,N-mm."
+    },
+    {
+      "bbox": [
+        133.7999,
+        530.5105,
+        158.29961,
+        541.0705
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            133.7999,
+            530.5105,
+            142.76938,
+            541.0705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            142.1999,
+            531.6505,
+            158.29961,
+            539.2105
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)&"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 17,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "(cid:23)(cid:28)(cid:26)&"
+    },
+    {
+      "bbox": [
+        169.43507,
+        544.6615,
+        483.17952,
+        554.6215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.43507,
+            544.6615,
+            483.17952,
+            554.6215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Nominalflexuralstrength,N-mm.10.6.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 35,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 43,
+      "margin_candidate": null,
+      "text": "Nominal flexural strength, N-mm. 10.6.1"
+    },
+    {
+      "bbox": [
+        139.4399,
+        556.7905,
+        152.73702,
+        567.3505
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            139.4399,
+            556.7905,
+            148.40938,
+            567.3505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            147.8399,
+            557.9305,
+            152.73702,
+            565.4905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 44,
+      "margin_candidate": null,
+      "text": "(cid:23)(cid:11)"
+    },
+    {
+      "bbox": [
+        170.15507,
+        564.8215,
+        483.89902,
+        574.7815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            170.15507,
+            564.8215,
+            483.89902,
+            574.7815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Nominalflexuralstrength,N-mm.10.20.11"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 37,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 45,
+      "margin_candidate": null,
+      "text": "Nominal flexural strength, N-mm. 10.20.11"
+    },
+    {
+      "bbox": [
+        140.1599,
+        576.9505,
+        153.45702,
+        587.5105
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            140.1599,
+            576.9505,
+            149.12938,
+            587.5105
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            148.5599,
+            578.0905,
+            153.45702,
+            585.6505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 46,
+      "margin_candidate": null,
+      "text": "(cid:23)(cid:11)"
+    },
+    {
+      "bbox": [
+        170.15572,
+        584.9815,
+        483.89894,
+        594.9415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            170.15572,
+            584.9815,
+            483.89894,
+            594.9415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Nominalflexuralstrengthofthechordmemberofspecial10.20.12"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 47,
+      "margin_candidate": null,
+      "text": "Nominal flexural strength of the chord member of special 10.20.12"
+    },
+    {
+      "bbox": [
+        170.1599,
+        598.1815,
+        236.97046,
+        608.1415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            170.1599,
+            598.1815,
+            236.97046,
+            608.1415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "segment,N-mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 48,
+      "margin_candidate": null,
+      "text": "segment, N-mm."
+    },
+    {
+      "bbox": [
+        138.2399,
+        603.2305,
+        155.25055,
+        613.7905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            138.2399,
+            603.2305,
+            147.20938,
+            613.7905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            146.6399,
+            604.3705,
+            155.25055,
+            611.9305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 49,
+      "margin_candidate": null,
+      "text": "(cid:23)(cid:11)(cid:5)"
+    },
+    {
+      "bbox": [
+        169.44026,
+        617.3815,
+        483.1794,
+        627.3415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.44026,
+            617.3815,
+            483.1794,
+            627.3415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "First-ordermomentusingLRFDorASDloadcombinations10.3.2.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 55,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 50,
+      "margin_candidate": null,
+      "text": "First-order moment using LRFD or ASD load combinations 10.3.2.1"
+    },
+    {
+      "bbox": [
+        169.44026,
+        630.7015,
+        408.48004,
+        640.6615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.44026,
+            630.7015,
+            408.48004,
+            640.6615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "assumingthereisnolateraltranslationoftheframe,N-mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 51,
+      "margin_candidate": null,
+      "text": "assuming there is no lateral translation of the frame, N-mm."
+    },
+    {
+      "bbox": [
+        137.7599,
+        635.7505,
+        154.40005,
+        646.3105
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            137.7599,
+            635.7505,
+            146.72938,
+            646.3105
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            146.1599,
+            636.8905,
+            154.40005,
+            644.4505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 52,
+      "margin_candidate": null,
+      "text": "(cid:23)(cid:11)(cid:12)"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 53,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 10"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 725,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3773  Symbol Meaning Section =(cid:15) Column spacing perpendicular to direction of girder, m  10.16.1 =(cid:15) Length of the special segment, mm            10.20.12 =(cid:13) Distance from maximum to zero shear force,mm.  10.7.6 (cid:23)? Absolute value of moment at quarter point of the unbraced segment, N-mm.  10.6.1 (cid:23)(cid:26) Required flexural strength in chord, using ASD load combinations, N-mm.  10.11.2.2 (cid:23)(cid:26) Required flexural strength, using ASD load combinations, N-mm.  10.20.9 (cid:23)(cid:26)(cid:13) Additional moment due to shear amplification from the location of plastic hinge to the column centerline based on ASD load combinations, N-mm.  10.20.9 (cid:23)! Absolute value of moment at centerline of the unbraced segment, N-mm.  10.6.1 (cid:23)(cid:2)(cid:29) Required bracing moment,N-mm.  10.19.2 (cid:23)@ Absolute value of moment at three-quarter point of unbraced segment, N-mm.  10.6.1 (cid:23)@(&,%) Available flexural strength determined in accordance with Sec 10.6,N-mm.  10.8.1.1 (cid:23)@& Available flexural-torsional strength for strong axis flexure determined in accordance with Sec 10.6,N-mm.  10.8.1.3 (cid:23)(cid:7) Elastic lateral-torsional buckling moment, N-mm.  10.6.10.2 (cid:23)D(cid:12) First-order moment under LRFD or ASD load combinations caused by lateral translation of the frame only, N-mm.  10.3.2.1 (cid:23)(cid:28)(cid:26)& Absolute value of maximum moment in the unbraced segment,N-mm.  10.6.1 (cid:23)(cid:11) Nominal flexural strength, N-mm.  10.6.1 (cid:23)(cid:11) Nominal flexural strength, N-mm. 10.20.11 (cid:23)(cid:11)(cid:5) Nominal flexural strength of the chord member of special segment, N-mm. 10.20.12 (cid:23)(cid:11)(cid:12) First-order moment using LRFD or ASD load combinations assuming there is no lateral translation of the frame, N-mm.  10.3.2.1 BNBC 2020Part VIChapter 10",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3773\nSymbol Meaning Section\nColumn spacing perpendicular to direction of girder, m 10.16.1\n=(cid:15)\nLength of the special segment, mm 10.20.12\n=(cid:15)\nDistance from maximum to zero shear force,mm. 10.7.6\n=(cid:13)\nAbsolute value of moment at quarter point of the unbraced 10.6.1\nsegment, N-mm.\n(cid:23)?\nRequired flexural strength in chord, using ASD load 10.11.2.2\ncombinations, N-mm.\n(cid:23)(cid:26)\nRequired flexural strength, using ASD load combinations, 10.20.9\nN-mm.\n(cid:23)(cid:26)\nAdditional moment due to shear amplification from the 10.20.9\nlocation of plastic hinge to the column centerline based on ASD\n(cid:23)(cid:26)(cid:13) load combinations, N-mm.\nAbsolute value of moment at centerline of the unbraced 10.6.1\nsegment, N-mm.\n(cid:23)!\nRequired bracing moment,N-mm. 10.19.2\n(cid:23)(cid:2)(cid:29)\nAbsolute value of moment at three-quarter point of unbraced 10.6.1\nsegment, N-mm.\n(cid:23)@\nAvailable flexural strength determined in accordance with Sec 10.8.1.1\n10.6,N-mm.\n(cid:23)@(&,%)\nAvailable flexural-torsional strength for strong axis flexure 10.8.1.3\ndetermined in accordance with Sec 10.6,N-mm.\n(cid:23)@&\nElastic lateral-torsional buckling moment, N-mm. 10.6.10.2\n(cid:23)(cid:7)\nFirst-order moment under LRFD or ASD load combinations 10.3.2.1\ncaused by lateral translation of the frame only, N-mm.\n(cid:23)D(cid:12)\nAbsolute value of maximum moment in the unbraced 10.6.1\nsegment,N-mm.\n(cid:23)(cid:28)(cid:26)&\nNominal flexural strength, N-mm. 10.6.1\n(cid:23)(cid:11)\nNominal flexural strength, N-mm. 10.20.11\n(cid:23)(cid:11)\nNominal flexural strength of the chord member of special 10.20.12\nsegment, N-mm.\n(cid:23)(cid:11)(cid:5)\nFirst-order moment using LRFD or ASD load combinations 10.3.2.1\nassuming there is no lateral translation of the frame, N-mm.\n(cid:23)(cid:11)(cid:12)\nBNBC 2020 Part VI Chapter 10",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

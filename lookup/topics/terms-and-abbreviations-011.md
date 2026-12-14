@@ -1,0 +1,42 @@
+# terms-and-abbreviations
+
+- [DIPLOMA ENGINEER](../records/ee/ee7c94669348f51952ec063cf04924dbd5f6f1fbd4a787246f410bc9f0e6088d.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:diploma-engineer`
+- [DIRECT ANALYSIS METHOD](../records/91/9183aabe44be4e0fc8a0bdb7f48cb10b3c51326e301f712d39dc985a4f3a9a02.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:direct-analysis-method:pdf-0748-line-0002`
+- [DIRECT BOND INTERACTION](../records/2c/2c9901a03ca83dfe3eb6d5e4ea3a5fc2b4b513d383af5417ef63aee1cf6036af.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:direct-bond-interaction:pdf-0748-line-0006`
+- [DISTORTIONAL FAILURE](../records/3a/3ad3422cc3c1d7c4103699d181adba8127982c52b33a8bccafb7a26f88fd7871.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:distortional-failure:pdf-0748-line-0009`
+- [DISTORTIONAL STIFFNESS](../records/04/04ae49e6d7bb32756255d73cafa0f8d899bc097eef6a51fe63c8b1510c04a022.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:distortional-stiffness:pdf-0748-line-0012`
+- [DOOR CLOSE](../records/a2/a2f5998c05fd3ef906d2aca2b4419b4daa10f851c1029e2c3585bca4b8c00821.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:door-close:pdf-0248-line-0015`
+- [DOOR OPERATOR](../records/59/599770168f15b9949c0fd32f6d5b1e8ed0041df8535ab7d29d7cbcc375dbceb1.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:door-operator:pdf-0248-line-0017`
+- [DOOR, CENTRE OPENING SLIDING](../records/35/358eb421824ec0c1b612f3ac7b247c8a57a35c35ecee60dd6c6510bbdcae4d7a.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:door-centre-opening-sliding:pdf-0247-line-0025`
+- [DOOR, HINGED](../records/c2/c2581fc0f05e2ce042c85292520a33a86fd96b56f5ce055c459e9b5dc973f72c.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:door-hinged:pdf-0247-line-0028`
+- [DOOR, MID BAR COLLAPSIBLE](../records/99/991ab3cca4f04e850808e5f05f464d60979e24b8945dd38106ff5f1223f8586c.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:door-mid-bar-collapsible:pdf-0247-line-0030`
+- [DOOR, MULTI-PANEL](../records/83/832f51eb6c77439fac46d70ea9a1ba19232638c6bf1933af0cd4194126917a14.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:door-multi-panel:pdf-0247-line-0032`
+- [DOOR, SINGLE SLIDE](../records/64/645441c50a1d5cee0da406f7e3421c379464607550a3a549c39469c783876bcb.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:door-single-slide:pdf-0248-line-0002`
+- [DOOR, SWING](../records/1b/1ba0b741168c22229eb6a8001c72514f69fa29f336bf8356c9c083efe858066c.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:door-swing:pdf-0248-line-0012`
+- [DOOR, TWO SPEED](../records/68/6881a4f490912b0c927c2b43222dda859ed32daa185fcbf151383dff4f70c599.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:door-two-speed:pdf-0248-line-0003`
+- [DOOR, VERTICAL BI-PARTING](../records/4f/4fce2b78146fc6241c5c20edf4a50e18bdbce618bbe51040281791ee5acf1b6f.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:door-vertical-bi-parting:pdf-0248-line-0006`
+- [DOOR, VERTICAL LIFTING](../records/b2/b26aef65d126bbc5794795e233be82d423a82222f48ac4310225888f12b52090.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:door-vertical-lifting:pdf-0248-line-0010`
+- [DOUBLE CURVATURE](../records/d4/d445030ec6db28d089e5af2ed95a7d1d96ed5ea8762dce0f6e2fe3556fadc434.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:double-curvature:pdf-0748-line-0013`
+- [DOUBLE-CONCENTRATED FORCES](../records/3e/3ed453181891fd37fdd26fc3fbf270df6742b7473b6445564c0a3ce5bdcd9c37.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:double-concentrated-forces:pdf-0748-line-0015`
+- [DOUBLER](../records/d6/d617aeca55d12b2c2eb6c663db01bf7bdcf87e64da1dde6f661c90a2196c42f9.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:doubler:pdf-0748-line-0017`
+- [DPC · Damp-proof Course](../records/b9/b9d3fd98accb83ab5b69827719283d14d1083303e3b4f88fb326f04b13ec32e0.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:DPC`
+- [DRAIN](../records/f8/f852799f1a2834d274a871171f1960c5418f0c6291d1866c0b693fb06413ddf5.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:drain`
+- [DRAINAGE](../records/7e/7e3194e1255980ed6fec0e53fb0b1cee3abed1dea48b0a543b258d87e5eeafa3.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:drainage`
+- [DRIFT](../records/3d/3df51021cbd4bacbbdbe4101840ca32d310479ea117f0dc8a6b85141919ff25b.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:drift:pdf-0748-line-0019`
+- [DRIVING MACHINERY](../records/32/3220bed389082d7f04c24eaf0e3c06795a932cb9394b75f9fee420df179cb4da.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:driving-machinery:pdf-0248-line-0018`
+- [DUAL SYSTEM](../records/ba/bac535654522d94f9e122212a0b5daa347f1f724f9a35a8349c1e35d51d0f290.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:dual-system:pdf-0748-line-0020`
+- [DUAL SYSTEM](../records/44/446369e5acbddae9061ee0696603961c305e4f5cb9d056fcc79db9bd59706f68.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:dual-system:pdf-0048-line-0027`
+- [DUCTILE LIMIT STATE](../records/5c/5c35ae88ca574ebf9da1fc2fd6a68c963ea53419b1b4df4032e02296f4afb006.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:ductile-limit-state:pdf-0748-line-0029`
+- [DUCTILITY](../records/f9/f917b8679e01232593a8ec30ff17a9b2b0f04eb690d1627b96d4b715e88758e1.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:ductility:pdf-0048-line-0030`
+- [DUMBWAITER](../records/ae/ae2d7d8ca5a382ebf3bfc7d3fdc9b3a2dcf13f341b9daf9d1b3e809209c928b4.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:dumbwaiter:pdf-0248-line-0020`
+- [EAVE HEIGHT, h](../records/72/72b16d82010c5fc89bf477e708ff9f031116f8f8a02e0328c393e3aec23b024c.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:eave-height-h:pdf-0048-line-0033`
+- [EBF · Eccentric Braced Frame](../records/56/566625104982416310dec910e1e6dcfa2b74e3a1d8b5305d0473835686382293.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:EBF`
+- [ECCENTRIC BRACED FRAME (EBF)](../records/2c/2cd8a33bfa1a3096c044638c7f54f47ab4c433f545bba91d61fc9f72c92beddf.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:eccentric-braced-frame-ebf:pdf-0049-line-0002`
+- [ECCENTRICALLY BRACED FRAME (EBF)](../records/9e/9ed00844cc5cc8fb20547d10fc99bc39105bb321f4a024b6b0bf61858f4221b7.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:eccentrically-braced-frame-ebf:pdf-0748-line-0035`
+- [EFFECTIVE LENGTH](../records/66/66aeeff504904f7fddc791cf8dccd4b3c1dd7a0f5b0690e8f3c22bf376be3797.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:effective-length:pdf-0749-line-0002`
+- [EFFECTIVE LENGTH FACTOR, K](../records/cd/cd5c5e6edbbbbe59ed8cd6ea4aa0a343d3b744f4453cd9fa915eab68ab5e8906.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:effective-length-factor-k:pdf-0748-line-0040`
+- [EFFECTIVE NET AREA](../records/57/575258599990eb6bc8a629ea57b209c51a987becf20a345b6f062ab405c1d066.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:effective-net-area:pdf-0749-line-0005`
+- [EFFECTIVE SECTION MODULUS](../records/6b/6b1d50e6664054a088a235ebe9ab2deb887b2544f3ec181ea680c1749fa35d72.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:effective-section-modulus:pdf-0749-line-0007`
+- [EFFECTIVE WIDTH](../records/b9/b995c8e8e52c36b53acc6ca7868b1b223803c5c36a0eb905f2d72a958913825a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:effective-width:pdf-0749-line-0009`
+- [EFFECTIVE WIND AREA, A](../records/26/26e015db3f7bc28f0f0ec632a8effe02366d9ecc5635d441254ff2ba97bfd4f8.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:effective-wind-area-a:pdf-0049-line-0005`
+- [ELASTIC ANALYSIS](../records/6d/6d1c1ec4f37bd596aed8c800959d792616405e9335528b0ea52e218ad11bffb1.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:elastic-analysis:pdf-0749-line-0014`

@@ -1,0 +1,42 @@
+# bnbc-part-03
+
+- [Plot Sizes](../records/0a/0ad7535b91aa0024e84f125c920daf5c903c758a0731a8c8e0574b3aea74aa9b.json) · `bnbc:2020:p03:chapter:1:clause:1.6`
+- [Plots for Assembly Halls, Theatres, Cinema](../records/47/4701a3a93d5a88064c99294d538c8942896ec1cb1547d4ffccdf1a4f4ab73235.json) · `bnbc:2020:p03:appendix:A:clause:A.6.3`
+- [Plots for Community Centers](../records/95/95afa3cabfd802a8b3f77f3499591344bf86aeaabd30af6ecd362dc2290be05c.json) · `bnbc:2020:p03:appendix:A:clause:A.6.4`
+- [Plots for Educational Buildings](../records/51/51b267fe2b1e418cd702a1ebfa09c9e5fcfa193b1f6574456f22936e94a7276d.json) · `bnbc:2020:p03:appendix:A:clause:A.6.2`
+- [Plots for Other Uses](../records/e9/e9c628b779809fdc62f6ca6e81cbc480eb09166ec15c4ab5505670c2d6bd5654.json) · `bnbc:2020:p03:appendix:A:clause:A.6.8`
+- [Pre-School Facilities (B3)](../records/22/229e3e0777e75fee70e2c1af51559965b0298adea52202530700c869b3f71d53.json) · `bnbc:2020:p03:chapter:2:clause:2.1.6.3`
+- [Prevention of leakage](../records/69/692905917500837c60cf8664a334e3dcf471ef226e08d8709a9aabc780bb688d.json) · `bnbc:2020:p03:appendix:E:clause:E.3.7.3`
+- [Private Garage](../records/7f/7fdee65017f3d044b8e02cff3215b80d59d0afa9c627a5b0f228a3fc9be09e4c.json) · `bnbc:2020:p03:chapter:1:clause:1.14.10`
+- [Private Garage (K2)](../records/09/09cd11a45102530cb66faaa44048de9c6ba34f15f8e0f5323eaf4f7821a1d361.json) · `bnbc:2020:p03:chapter:2:clause:2.1.15.2`
+- [Projections](../records/3c/3ccea66ef5cf6268ce816fa0a72fc86dca386e27a4658f224eff2007b2708fd4.json) · `bnbc:2020:p03:chapter:3:clause:3.1.16`
+- [Proscenium curtain](../records/05/05bc2f00c32d7793d9a5d182afbd70129b3a5f4bd69c22bfe5aefe52e98f250c.json) · `bnbc:2020:p03:chapter:2:clause:2.13.6.7`
+- [Protected openings, when and where are installed shall not be normally operable](../records/78/78a2ca68d165a2c259e630e2b400165cfffb603dbfde8e54e6c23455f3275c35.json) · `bnbc:2020:p03:chapter:1:clause:1.19.8`
+- [Protection of openings](../records/65/65c0e0fa7d2cf5ab52f639e5a83e17e53a2935b8cf801d9e77dc6af659f590a8.json) · `bnbc:2020:p03:chapter:3:clause:3.1.11.4`
+- [Provision shall be kept for any space within the plot left vacant after the](../records/23/23b48c57504a6b6c53fccfe8c48944a02b69a4b399b8665f75afb158d5215c4f.json) · `bnbc:2020:p03:chapter:1:clause:1.5.1.2`
+- [Provisions For Large Vehicles](../records/68/685a603ddcd0547ea93c398e964edc75c2a5223d6dc1a82c906c31a600d05d55.json) · `bnbc:2020:p03:appendix:F:clause:F.9`
+- [Public Access Ways](../records/24/246c306a22783c2f04ac4f810e38a6361078ad0c6764290e470c57c8163b65ab.json) · `bnbc:2020:p03:appendix:D:clause:D.6.1`
+- [Public transport terminals, bus stops, railway stations](../records/1b/1b30b281707816bf74c499340409e837380025869e0319446383b2249abcd67b.json) · `bnbc:2020:p03:appendix:D:clause:D.3.2.7`
+- [Radiation Hazard Buildings (J4)](../records/d9/d90665f7260c84a4f887206f0c69ebcb47724b9accbf15720bddf5178ec2fdb1.json) · `bnbc:2020:p03:chapter:2:clause:2.1.14.4`
+- [Rain Water Harvesting System](../records/81/819670710322941044c5a53e21d4198ef5e35cc020aa29316c0e073b81c26477.json) · `bnbc:2020:p03:chapter:4:clause:4.3.5`
+- [Ramp provided as walkways shall not be steeper than 1 vertical in 8](../records/70/702e7e46f7b334ece946f0f5ab65e4ac9692a553decf2eda28cebf0e0bd17a90.json) · `bnbc:2020:p03:chapter:1:clause:1.14.11.5`
+- [Rat Proofing and Termite Proofing Of Buildings](../records/95/95db8430c65cfe3cf47345bf81ded1fdaff02c0d51789da6ae423867ee340fc5.json) · `bnbc:2020:p03:chapter:1:clause:1.25`
+- [Rationale for Sustainable/Green Buildings](../records/c5/c5f958344fd86e64e6cdf9de32c176705bd1601868450e5a9df49e06e3776654.json) · `bnbc:2020:p03:chapter:4:clause:4.1.1`
+- [Refueling Station (F3)](../records/d5/d5160c3644607e4faffc7d5212cc23613f23c142c9e7ea517e9455604ceef0f1.json) · `bnbc:2020:p03:chapter:2:clause:2.1.10.3`
+- [Regular and Thrust Stages](../records/30/3062c2ecec9f47b26aabc8346d6309aa7861d15ababa6da4181504be8d263e66.json) · `bnbc:2020:p03:chapter:2:clause:2.13.6.2`
+- [Renewable Energy Options](../records/0e/0efe5302864ec748a9464d23394caa73a90fa17bd60fb52aa4e98758375c9128.json) · `bnbc:2020:p03:chapter:4:clause:4.5.6`
+- [Repair Garage and Showrooms (K3)](../records/81/8135c5f9c6794c63d9771a9c9244f2a7aa58fa31053842574103ae2cb20a23b8.json) · `bnbc:2020:p03:chapter:2:clause:2.1.15.3`
+- [Requirements for Buildings In Other Disaster Prone Areas](../records/2c/2cf7b546294ede5174647db96f840deebfa12e976b6ad16ccc3a4b532696f4fd.json) · `bnbc:2020:p03:chapter:1:clause:1.27`
+- [Requirements For Occupancy A- Residential Buildings](../records/9c/9c788dee3ef8caadf155d0591df56f2af188f279eb7ab1c823b6b59716fe9f07.json) · `bnbc:2020:p03:chapter:2:clause:2.5`
+- [Requirements For Occupancy B - Educational Buildings](../records/0c/0c6892e1b681b8d5a220da3ff361e2fbae6b632bff42b7861aa4cce21461df86.json) · `bnbc:2020:p03:chapter:2:clause:2.6`
+- [Requirements For Occupancy C- Institutional Buildings](../records/a2/a2ae413eb02a296ff4aef629e508f0949c2ddb1dbaa16f584a9f28b43f373996.json) · `bnbc:2020:p03:chapter:2:clause:2.7`
+- [Requirements For Occupancy D–Health Care Facilities](../records/cb/cb5f181fc3bc95eca1f1b4bce4105ccdfae5d0bb6d0c2e96d38f0c6cce8add25.json) · `bnbc:2020:p03:chapter:2:clause:2.8`
+- [Requirements For Occupancy E–Business](../records/a1/a13065936e54438f86c783ead5c21942bc104086cfb18d1c3c678956c8040c8c.json) · `bnbc:2020:p03:chapter:2:clause:2.9`
+- [Requirements For Occupancy F–Mercantile Buildings](../records/83/83f1cbc48e6d12b2f9d51dd08fb739e46f68302eca2f6aebe6a84d549e64f356.json) · `bnbc:2020:p03:chapter:2:clause:2.10`
+- [Requirements For Occupancy G–Industrial Buildings](../records/90/90db022e6b35b347302b54a74b64b5550b898433f1f331a24af27b4baf2055c6.json) · `bnbc:2020:p03:chapter:2:clause:2.11`
+- [Requirements For Occupancy H–Storage Buildings](../records/a9/a92dbf78b9267c1d3671cfa57053a42829f0033650520ed896054b8f98392ae4.json) · `bnbc:2020:p03:chapter:2:clause:2.12`
+- [Requirements For Occupancy I–Assembly Buildings](../records/cc/ccb2900f226ae6313ced81202354fb60fe1ccc3abcd2d23f70c0de41d2356f9e.json) · `bnbc:2020:p03:chapter:2:clause:2.13`
+- [Requirements For Occupancy J–Hazardous Buildings](../records/ca/ca9bc533646baa0f2f147894813f6f23c210695715dc3708d4b86e5bafdf9458.json) · `bnbc:2020:p03:chapter:2:clause:2.14`
+- [Requirements For Occupancy K–Garage Buildings](../records/9e/9ebb0bf81d15f3ff442fae0de9775ba87c9fcf21cb82347254346c4f0e1623dc.json) · `bnbc:2020:p03:chapter:2:clause:2.15`
+- [Requirements For Occupancy L–Utility Buildings](../records/40/408c77eabfffb65b6f8db59b3dd7176dddbbfcf38b9af863dd588df1edd0f333.json) · `bnbc:2020:p03:chapter:2:clause:2.16`
+- [Requirements For Occupancy M–Miscellaneous Buildings](../records/af/af5eec694b9aaa307d935826fe6d5347acea4717fbfbfec114342444142bde26.json) · `bnbc:2020:p03:chapter:2:clause:2.17`

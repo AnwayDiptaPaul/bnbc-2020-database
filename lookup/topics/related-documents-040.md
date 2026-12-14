@@ -1,0 +1,42 @@
+# related-documents
+
+- [Existing and additional schools by subregion · নারায়ণগঞ্জ উপ-অঞ্চল-১১](../records/3c/3cd9097b6e2cb14b373221b374c272f23ad04b723461c4de5214fa175277571a.json) · `dap:2022-2035:v1:table:6.7:band:58`
+- [Existing and additional schools by subregion · নারায়ণগঞ্জ উপ-অঞ্চল-১২](../records/9a/9afe627a3ce24b226c2f34c2331d23f9021fc7e56ab27065fa41c4e6449c3c7a.json) · `dap:2022-2035:v1:table:6.7:band:59`
+- [Existing and additional schools by subregion · মোট (কেরানীগঞ্জ)](../records/05/056fcfbacebaa84bbaa5467d2f3d497d83cfd18d50914474a26eb02aebad38a8.json) · `dap:2022-2035:v1:table:6.7:band:68`
+- [Existing and additional schools by subregion · মোট (গাজীপরু অঞ্চল)](../records/7d/7d121e44f7611a479bbc3da9160aadd17a369f41cf025908d735bf50e65d4848.json) · `dap:2022-2035:v1:table:6.7:band:38`
+- [Existing and additional schools by subregion · মোট (ঢাকা কেন্দ্রীয় অঞ্চল)](../records/89/89e30a19e7ef42f489775a7d998651b3249629dcc0e1a9acc42dc223d278f2fc.json) · `dap:2022-2035:v1:table:6.7:band:27`
+- [Existing and additional schools by subregion · মোট (নারায়ণগঞ্জ এবং অন্যান্য এলাকা)](../records/6c/6c22a2e86fd4fb0593ee3a2babb45942e4ad889fe8ed37b165f5efb2c0d7f06d.json) · `dap:2022-2035:v1:table:6.7:band:60`
+- [Existing and additional schools by subregion · মোট (পশ্চিম অঞ্চল)](../records/02/02a651f2786840be2633d23301b7e92d259fa82c0e264a11d72a614f4e245b47.json) · `dap:2022-2035:v1:table:6.7:band:78`
+- [Existing and additional schools by subregion · মোট (রূপগঞ্জ-কালীগঞ্জ)](../records/71/717e5658af1705c037f86c764119eb78f39213c61d79414d2a313f237d0122b6.json) · `dap:2022-2035:v1:table:6.7:band:47`
+- [Existing and additional schools by subregion · রূপগঞ্জ-কালীগঞ্জ উপ-অঞ্চল-০১](../records/f4/f40350946f26f59be36c24ebb9b0627eea1bc3befd5cbfd9b17f22c7414c420d.json) · `dap:2022-2035:v1:table:6.7:band:41`
+- [Existing and additional schools by subregion · রূপগঞ্জ-কালীগঞ্জ উপ-অঞ্চল-০২](../records/45/45bec65d8a3b3edf33142317af15c05e42db380430353d5416c31690ce8fc2ca.json) · `dap:2022-2035:v1:table:6.7:band:42`
+- [Existing and additional schools by subregion · রূপগঞ্জ-কালীগঞ্জ উপ-অঞ্চল-০৩](../records/32/3294bceaed44aad22ae061a87e2e8ef604f29c0e9add548d1d6e48500b9ae098.json) · `dap:2022-2035:v1:table:6.7:band:43`
+- [Existing and additional schools by subregion · রূপগঞ্জ-কালীগঞ্জ উপ-অঞ্চল-০৫](../records/89/8909083868e262ad1b03daef50895986ed047111b9f0c60acf5ded94f669993f.json) · `dap:2022-2035:v1:table:6.7:band:44`
+- [Existing and additional schools by subregion · রূপগঞ্জ-কালীগঞ্জ উপ-অঞ্চল-০৬](../records/54/54eb33719b14f7ce2712427d2c7b98b2365388a484dc8720d9251374f579cc41.json) · `dap:2022-2035:v1:table:6.7:band:45`
+- [Existing and additional schools by subregion · রূপগঞ্জ-কালীগঞ্জ উপ-অঞ্চল-০৭](../records/6a/6a48b75de4ec793e42f6f2a8e6c1758b52f3fe7246c82c67a9d19b5bf4ab486b.json) · `dap:2022-2035:v1:table:6.7:band:46`
+- [Existing and additional schools by subregion · রূপগঞ্জ-কালীগঞ্জ উপ-অঞ্চল-০৮](../records/c4/c45d068f73eb6e8caba69a3fab6575054dc204f85881800c99c84142148a0260.json) · `dap:2022-2035:v1:table:6.7:band:39`
+- [Existing and additional schools by subregion · রূপগঞ্জ-কালীগঞ্জ উপ-অঞ্চল-০৯](../records/fa/fa3680713055dd3ce030d6e2568148435d52c4a556e7a10832944695f6a5c4fa.json) · `dap:2022-2035:v1:table:6.7:band:40`
+- [Existing and additional schools by subregion · সর্বমোট](../records/23/2303950b05b517556d606f0cad9219afbc486c91b04b9c1d23615e87dbca3ffa.json) · `dap:2022-2035:v1:table:6.7:band:79`
+- [Existing and additional schools by subregion · সাভার উপ-অঞ্চল-০১](../records/b2/b267b66d5c13ea21e40a0eb4193b9fa1e4c14c376d4d68ccb00d49da9408e395.json) · `dap:2022-2035:v1:table:6.7:band:70`
+- [Existing and additional schools by subregion · সাভার উপ-অঞ্চল-০২](../records/0d/0d6702c234131b25278e04efa562d225ba4d2495f0690004d1e06b43bdad9288.json) · `dap:2022-2035:v1:table:6.7:band:71`
+- [Existing and additional schools by subregion · সাভার উপ-অঞ্চল-০৩](../records/7b/7bcc8dabae89721bdac6bd4579403e42e23bb0a34e0bbb5c80a68c08575ef6f4.json) · `dap:2022-2035:v1:table:6.7:band:72`
+- [Existing and additional schools by subregion · সাভার উপ-অঞ্চল-০৪](../records/06/0698298d406aef050ebbb8cc12d997f282505c29c97a3f61017eb9e84528a871.json) · `dap:2022-2035:v1:table:6.7:band:73`
+- [Existing and additional schools by subregion · সাভার উপ-অঞ্চল-০৫](../records/9f/9f60800108242dab54b4f98e69d4857ed0938302eaca90547cbd83a7143ff213.json) · `dap:2022-2035:v1:table:6.7:band:69`
+- [Existing and additional schools by subregion · সাভার উপ-অঞ্চল-০৬](../records/f4/f4b931db41b3463a70e2007b6ee99f5fd1da27b4d60bbe1f5055d79de4d846a3.json) · `dap:2022-2035:v1:table:6.7:band:74`
+- [Existing and additional schools by subregion · সাভার উপ-অঞ্চল-০৭](../records/52/52fce8fa7b94a6c70326a2b55da23e8e6d0cb94be564ff172adf854b6511b7b3.json) · `dap:2022-2035:v1:table:6.7:band:75`
+- [Existing and additional schools by subregion · সাভার উপ-অঞ্চল-০৮](../records/89/893c7a31d67a847cf647fc6d8e845201e5af7aa05eb435e0c0f42d21104801c1.json) · `dap:2022-2035:v1:table:6.7:band:76`
+- [Existing and additional schools by subregion · সাভার উপ-অঞ্চল-০৯](../records/59/59111ecd9f80a4dcb24fc5fdab427b6d98e5b716a6f9ee5198876b28e6e5538d.json) · `dap:2022-2035:v1:table:6.7:band:77`
+- [Green 01 · TV and radio assembly and manufacture](../records/31/3189dcff6cab5eabfa5eb7e43df9f2a0e88c48956f97d65539ddd9576d621495.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-01`
+- [Green 02 · Watch manufacture and assembly](../records/a3/a302b63849abaa27fb51bc54d2d227214d5d16a4ab676746da661c2d4e9e7f93.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-02`
+- [Green 03 · Telephone assembly](../records/49/49d8328e0817c34ad6acda8a93a3010bbeed72e8c82bdb07c85bf42e0723ac72.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-03`
+- [Green 04 · Toy manufacture and assembly, excluding plastic types](../records/13/13f4412682484abea72ddf8e24ef216c0bc386b1157554f700cecbd3764d0c4f.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-04`
+- [Green 05 · Bookbinding](../records/31/319344ca5c101401231412e6d377ef250b6613f14008d3881917800af3049490.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-05`
+- [Green 06 · Ropes and mats made from cotton, jute or artificial fibre](../records/3e/3e1ffbcac3bf830f02ba96fe9852e14e0ad2a5a53b41a4a71a21516dd7ba7a9e.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-06`
+- [Green 07 · Photography, excluding motion pictures and X-rays](../records/ca/ca5d1c42f259db9ff05db6bbf61e310ebca4992db10109d325905a1804c1987a.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-07`
+- [Green 08 · Artificial leather goods manufacture](../records/d1/d1ea5902360f05ef5b7434f4590424cdde6892a87bf98b2a1589f04aafc849ae.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-08`
+- [Green 09 · Assembly of motorcycles, bicycles and toy bicycles](../records/93/934d35921394d449eceb6bca608f260f3a4e34c8eec05b51863490e7c3dc2ee1.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-09`
+- [Green 10 · Assembly of scientific and mathematical equipment, excluding manufacture](../records/a0/a00f660d1d505477adad3aa697b754adb6d74da97b9ec7261aa1362a4e53c3b3.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-10`
+- [Green 11 · Musical instruments](../records/98/98066bb2c843d8d5d5d44517f12bf0bb939de36786a326b1fcc4e270e2aef76f.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-11`
+- [Green 12 · Sporting goods, excluding plastics](../records/37/378005d7b1b2dad7afce2fc8c19c5f00472d14498cd2ee671775bd862ec22407.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-12`
+- [Green 13 · Tea packing, excluding processing](../records/da/da080a3d1db2c6fba7a3f2d584a6a7906f84d142e6c20963519aeaf5290fe60a.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-13`
+- [Green 14 · Milk powder repacking, excluding manufacture](../records/13/13bddab1fafca09aff94d098dc26b73d5ac58b3a3f877df384365f8e11e97472.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-14`

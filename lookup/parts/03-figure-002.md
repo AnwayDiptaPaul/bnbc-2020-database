@@ -1,0 +1,36 @@
+- [3.D.21 · Figure 3.D.21 Figure 3.D.21 Tactile warning at beginning and ending of stairs an](../records/3a/3aa1fa6fa1d36b28279c85f849ba61cac9d59b7b139f6d789130261972257e2a.json) · PDF 205
+- [3.D.22 · Tactile warning in staircase](../records/ea/ea4de3205d70e1be82461ee6469eeb87fb44d2f958daffe68ad43dc4580890d4.json) · PDF 206
+- [3.D.23 · Figure 3.D.23 Figure 3.D.23 Handrail in stairway](../records/5d/5d7f7d7c28fdd13a67ab2754672bb102f58f9a514d37754e697fdbb475c088f7.json) · PDF 206
+- [3.D.24 · Forward or side approach to table or counter](../records/07/07b295fd41394f50daf75480d783329c1b689fff7b28f4235bc136f61060f5ad.json) · PDF 207
+- [3.D.25 · Figure 3.D.25 Figure 3.D.25 Details of accessible wash basin](../records/3d/3deb0637fb0ccce4cb7219dc2fe5e437f4d675edbfd3937067f3f27202c33078.json) · PDF 210
+- [3.D.26 · Figure 3.D.26 Figure 3.D.26 Accessible water closet for wheel chair users](../records/1f/1f3a7a05d7ed12f045d002b04021db621a800ea3b3c9ee64f734fd2984a90520.json) · PDF 210
+- [3.D.27 · Basic dimensions for accessible urinals](../records/28/2887e034a2bb4fdc53287c3a51fafa4963c5909c70219b99c6c38f442408339b.json) · PDF 211
+- [3.D.28 · Figure 3.D.28 Figure 3.D.28 Standard dimensions for wash-room accessories and gr](../records/97/97d9f0e6ce9b3f24d6dd6ada23825ffc7a5e77949a67b6c87b368e85fb52340d.json) · PDF 211
+- [3.D.29 · Figure 3.D.29 Figure 3.D.29 Water closet compartment for wheel chair users](../records/84/8482f95a5d0e18aaf70b32d043376367cf48439aa5d2c3412bcd81f7b0880ce9.json) · PDF 211
+- [3.D.30 · Detail of water closet compartment in group toilet](../records/33/331693f24df825c2d41a5977499cd83cd36b591cec5634a8d6aaa714eb039039.json) · PDF 212
+- [3.D.31 · Figure 3.D.31 Figure 3.D.31 Bathtub for persons with disabilities](../records/1f/1fa55aa232ad930fcaa274e67dbcda83f192289332a09c50abec05cdc320d020.json) · PDF 213
+- [3.D.32 · Figure 3.D.32 Figure 3.D.32 Layout plan for 3 fixture toilet](../records/f3/f3c50300a53114ca90d1e2802131f795b62ce912fe727c25f5a3e8ee99e84958.json) · PDF 213
+- [3.D.33 · Accessible shower stall for wheelchair user](../records/f5/f5f1639c9a605f857b5d451831b2fa6229bd0c84b37bada288a34f451114f553.json) · PDF 214
+- [3.D.34 · Accessible kitchen clearance](../records/dd/dd86da9fe67e84f90658255a4f03622ec8fedf44337e91ec52634d461ae68323.json) · PDF 215
+- [3.D.34(A) · Accessible kitchen clearance, panel A](../records/45/4587f224a7812b79d20325a8265f21a362e8a4264813696cdb91805f090f67aa.json) · PDF 215
+- [3.D.34(B) · Accessible kitchen clearance, panel B](../records/ad/adcb0aac2652b23067602737e32f60451bc5bbcf6d8ba31dc29a0a2b066fd593.json) · PDF 215
+- [3.D.35 · Lift for persons with disabilities](../records/c7/c7861efff3fabba5f55a4be11e8ae60da8096a96eb8c5b94d7bbdb5734712a7a.json) · PDF 215
+- [3.D.36 · Space requirement for accessible seating](../records/e9/e92d083badde8ca1869e548dccf46e575b2c3b99aed4cb448b17c0ee5df0d490.json) · PDF 216
+- [3.D.37 · Clearance for accessible seating](../records/76/7608a4a7a2a056ab7c509f65a32fb0f4c99743824c5bf33ab4e8fbf524ebfb05.json) · PDF 216
+- [3.D.38 · Accessible parking stall and approach](../records/4d/4decd49eafdc078a8e73ed46e82ec7f24819cdd8da5f19d7ea65bb259f33aa3a.json) · PDF 217
+- [3.D.39 · Symbol of access for persons with disabilities](../records/75/754c575607174353dfc01a7cb74fd70fb4c196587cc1e5ff8398b5b335076a15.json) · PDF 218
+- [3.D.40 · Accessible directional sign](../records/c8/c817922991eee5500ac9008f557abe4696555ab2824aec076a0af26b0acb5880.json) · PDF 218
+- [3.D.41 · Figure 3.D.41 Figure 3.D.41 Signs directing to facility](../records/8e/8e911202112710086eaf25fab897524f89760d5fe8204c506785488083084e8b.json) · PDF 219
+- [3.D.42 · Figure 3.D.42 Figure 3.D.42 Service Identification Signs at Destination](../records/b7/b79b4af989039950c97926886d05fdfdebea8d96345db6ec929335e38ad7da5c.json) · PDF 219
+- [3.D.43 · Figure 3.D.43 Figure 3.D.43 Directional indicators on ground of accessible route](../records/92/92e685231704fd480b7fa2450679de50ef2da6ff823b6745e212fb75282054e6.json) · PDF 221
+- [3.D.44 · Warning indicators on ground of accessible route](../records/59/59a41293c98069b10f74f8dba1d0009ec788e55ce8b07d1d1f843300d1107726.json) · PDF 222
+- [3.D.45 · Figure 3.D.45 Figure 3.D.45 Use of tactile indicators in accessible route](../records/fb/fb98af9998ce1c12260ce4c782be10c397f5a8e173f81ef9f78b9ae9e12723d9.json) · PDF 222
+- [3.E.1 · Figure 3.E.1 Figure 3.E.1 Row type buildings](../records/42/4219cb43e579f04c917868904b9d171fd61d72b5bae15a25eb9550eff120ed85.json) · PDF 223
+- [3.E.2 · Figure 3.E.2 Figure 3.E.2 Semi-detached building (not abutting neighboring build](../records/4d/4d5d4adb4bfaba0da5567eb945ee7b0980f0f97a463e3cb716fee12eac817568.json) · PDF 224
+- [3.E.3 · Figure 3.E.3 Figure 3.E.3 Semi-detached building (abutting neighboring building)](../records/15/15ceae20e40a89d0787e608056d82d490328b25a5e9fbe43f359d330e61660a2.json) · PDF 224
+- [3.E.4 · Figure 3.E.4 Figure 3.E.4 Detached building](../records/41/4133eabb06063568e313d9e2b1475637bbcb8aa78b91f8d3a70532d13972d6b5.json) · PDF 224
+- [3.F.1 · Figure 3.F.1 Figure 3.F.1 Road hierarchy](../records/1f/1fd3025b8452001e456073dde4c2e9869e055829092264d13876df6291fec1e1.json) · PDF 228
+- [3.F.2 · Figure 3.F.2 Figure 3.F.2 Parking beside primary/arterial road](../records/12/12b78cb30c262a4222316b08fad4575b1f37694a06f0ec3594f98adc0f3cddba.json) · PDF 229
+- [3.F.3 · Figure 3.F.3 Figure 3.F.3 Minimum dimensions for primary road](../records/6b/6ba5a835594b13b89caee9917b2c4696d986288b59f3a11b421fddd88337ce28.json) · PDF 229
+- [3.F.4 · Figure 3.F.4 Figure 3.F.4 Minimum dimensions for secondary road](../records/16/16626dfcec907c4852db60af886777c0c2797b4442195100d7881fc633706ac8.json) · PDF 230
+- [3.F.5 · Figure 3.F.5 Figure 3.F.5 Minimum dimensions for Internal/access/local/residenti](../records/af/afdae173f3dfcfd96b5f2cb044e44086a00211c5de81ab9f23d0c03028315ead.json) · PDF 230

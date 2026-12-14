@@ -1,0 +1,2126 @@
+{
+  "clean_text": "3256 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n2.6.3.4.2 Breaking wave loads on vertical walls\nMaximum pressures and net forces resulting from a normally incident breaking wave\n(depth-limited in size, with acting on a rigid vertical wall shall be\n4 (cid:11)\ncalculated by the following: - 50.78 (cid:26)\n(6.2.76)\n(cid:11) (cid:11)\n;\\'(cid:27) 5(cid:30)!ð> (cid:26)+1.2ð> (cid:26)\n(6.2.77)\n(cid:11)(cid:15) (cid:11)(cid:15)\n&\" 51.1(cid:30)!ð> (cid:26) +2.4ð> (cid:26)\nWhere,\n= maximum combined dynamic and static wave\n(cid:11) (cid:11)\n;\\'(cid:27) pressures, also referred to as shocÔk(cid:30) p!rðe>ssu(cid:26)rÕes in kN/m2. (1.2ð> (cid:26))\n= net breaking wave force per unit length of structure, also referred to as\n&\" shock, impulse, or wave impact force in kN/m, acting near the still water\nelevation.\n= dynamic pressure coefficient. It shall be taken as 1.6, 2.8, 3.2 or 3.5 for\n(cid:30)! building occupancy categories I, II, III or IV respectively.\n= unit weight of water, in kN/m3 = 9.80 kN/m3 for fresh water and 10.05\nð> kN/m3 for salt water\n= still water depth in meter at base of building or other structure where the\n(cid:11)\n(cid:26) wave breaks.\nThis procedure assumes the vertical wall causes a reflected or standing wave against\nthe water ward side of the wall with the crest of the wave at a height of above\n(cid:11)\nthe still water level. Thus, the dynamic static and total pressure distribut1io.2ns (cid:26)against\nthe wall are as shown in Figure 6.2.31.\nThis procedure also assumes the space behind the vertical wall is dry, with no fluid\nbalancing the static component of the wave force on the outside of the wall. If free\nwater exists behind the wall, a portion of the hydrostatic component of the wave\npressure and force disappears (Figure 6.2.32) and the net force shall be computed by\nEq. 6.2.78 (the maximum combined wave pressure is still computed with Eq. 6.2.76).\n(cid:11)(cid:15) (cid:11)(cid:15)\n&\" 51.1(cid:30)!ð> (cid:26) +1.9ð> (cid:26) (6.2.78)\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25666,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25666,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "3256evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "3256 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        99.62258,
+        336.36787,
+        110.14158
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            99.62258,
+            336.36787,
+            110.14158
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "2.6.3.4.2Breakingwaveloadsonverticalwalls"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "2.6.3.4.2 Breaking wave loads on vertical walls"
+    },
+    {
+      "bbox": [
+        125.9989,
+        120.74258,
+        486.11939,
+        131.26189
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            120.74258,
+            486.11939,
+            131.26189
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Maximumpressuresandnetforcesresultingfromanormallyincidentbreakingwave"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Maximum pressures and net forces resulting from a normally incident breaking wave"
+    },
+    {
+      "bbox": [
+        125.99884,
+        135.74289,
+        485.98546,
+        146.26189
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99884,
+            135.74289,
+            485.98546,
+            146.26189
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "(depth-limitedinsize,withactingonarigidverticalwallshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "(depth-limited in size, with acting on a rigid vertical wall shall be"
+    },
+    {
+      "bbox": [
+        258.47965,
+        143.74686,
+        302.99272,
+        154.30686
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            258.47965,
+            145.97886,
+            262.99949,
+            153.53886
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 7.56,
+          "text": "4"
+        },
+        {
+          "bbox": [
+            296.87955,
+            143.74686,
+            302.99272,
+            154.30686
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "IIZKYS+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "4 (cid:11)"
+    },
+    {
+      "bbox": [
+        125.99685,
+        150.04062,
+        306.65199,
+        161.26189
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99685,
+            150.74289,
+            243.39414,
+            161.26189
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "calculatedbythefollowing:"
+        },
+        {
+          "bbox": [
+            251.40013,
+            150.04062,
+            296.96194,
+            160.60062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "-50.78"
+        },
+        {
+          "bbox": [
+            302.9999,
+            150.48462,
+            306.65199,
+            158.04462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 6,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 25,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "calculated by the following: - 50.78 (cid:26)"
+    },
+    {
+      "bbox": [
+        416.76011,
+        177.74289,
+        450.1384,
+        188.26189
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            416.76011,
+            177.74289,
+            450.1384,
+            188.26189
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "(6.2.76)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "(6.2.76)"
+    },
+    {
+      "bbox": [
+        255.23958,
+        185.74686,
+        309.2316,
+        196.30686
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            255.23958,
+            185.74686,
+            309.2316,
+            196.30686
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "(cid:11) (cid:11)"
+    },
+    {
+      "bbox": [
+        197.99955,
+        192.04062,
+        312.77011,
+        202.60062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99955,
+            192.04062,
+            204.53431,
+            202.60062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ";"
+        },
+        {
+          "bbox": [
+            202.55987,
+            192.48462,
+            218.77955,
+            200.04462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "\\'(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            222.11963,
+            192.04062,
+            239.21134,
+            202.60062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)"
+        },
+        {
+          "bbox": [
+            238.68011,
+            192.48462,
+            243.42631,
+            200.04462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "!"
+        },
+        {
+          "bbox": [
+            243.96006,
+            192.04062,
+            249.49352,
+            202.60062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "ð"
+        },
+        {
+          "bbox": [
+            248.3996,
+            192.48462,
+            264.89125,
+            200.04462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": ">(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        },
+        {
+          "bbox": [
+            267.71883,
+            192.04062,
+            297.37857,
+            202.60062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "+1.2ð"
+        },
+        {
+          "bbox": [
+            296.27846,
+            192.48462,
+            312.77011,
+            200.04462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": ">(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 16,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": ";\\'(cid:27) 5(cid:30)!ð> (cid:26)+1.2ð> (cid:26)"
+    },
+    {
+      "bbox": [
+        416.76276,
+        204.74278,
+        450.1379,
+        215.26178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            416.76276,
+            204.74278,
+            450.1379,
+            215.26178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "(6.2.77)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "(6.2.77)"
+    },
+    {
+      "bbox": [
+        256.92103,
+        212.74676,
+        316.48988,
+        223.30676
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            256.92103,
+            212.74676,
+            263.0342,
+            223.30676
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            263.4017,
+            213.48452,
+            267.77062,
+            221.04452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        },
+        {
+          "bbox": [
+            305.76106,
+            212.74676,
+            311.87422,
+            223.30676
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            312.12095,
+            213.48452,
+            316.48988,
+            221.04452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 16,
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "(cid:11)(cid:15) (cid:11)(cid:15)"
+    },
+    {
+      "bbox": [
+        198.0002,
+        219.04052,
+        315.41273,
+        229.60052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.0002,
+            219.04052,
+            204.4401,
+            229.60052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "&"
+        },
+        {
+          "bbox": [
+            203.28015,
+            219.48452,
+            206.60022,
+            227.04452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "\""
+        },
+        {
+          "bbox": [
+            210.12012,
+            219.04052,
+            241.1387,
+            229.60052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "51.1(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)"
+        },
+        {
+          "bbox": [
+            240.48033,
+            219.48452,
+            245.22654,
+            227.04452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "!"
+        },
+        {
+          "bbox": [
+            245.64051,
+            219.04052,
+            251.17397,
+            229.60052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "ð"
+        },
+        {
+          "bbox": [
+            250.20083,
+            219.48452,
+            266.69347,
+            227.04452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": ">(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        },
+        {
+          "bbox": [
+            270.36145,
+            219.04052,
+            300.02119,
+            229.60052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "+2.4ð"
+        },
+        {
+          "bbox": [
+            298.92108,
+            219.48452,
+            315.41273,
+            227.04452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": ">(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 19,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "&\" 51.1(cid:30)!ð> (cid:26) +2.4ð> (cid:26)"
+    },
+    {
+      "bbox": [
+        125.99712,
+        249.74278,
+        156.70344,
+        260.26178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99712,
+            249.74278,
+            156.70344,
+            260.26178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        162.72046,
+        276.74278,
+        485.86011,
+        287.26179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.72046,
+            276.74278,
+            485.86011,
+            287.26179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "=maximumcombineddynamicandstaticwave"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "= maximum combined dynamic and static wave"
+    },
+    {
+      "bbox": [
+        341.76038,
+        284.74676,
+        448.91321,
+        295.30676
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            341.76038,
+            284.74676,
+            448.91321,
+            295.30676
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "(cid:11) (cid:11)"
+    },
+    {
+      "bbox": [
+        134.99998,
+        290.68052,
+        457.3737,
+        302.26179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            134.99998,
+            291.04052,
+            141.53474,
+            301.60052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ";"
+        },
+        {
+          "bbox": [
+            139.5603,
+            291.48452,
+            155.77998,
+            299.04452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "\\'(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            174.58961,
+            291.74279,
+            315.84211,
+            302.26179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "pressures,alsoreferredtoasshoc"
+        },
+        {
+          "bbox": [
+            314.76078,
+            291.04052,
+            319.49321,
+            301.60052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Ô"
+        },
+        {
+          "bbox": [
+            315.86058,
+            291.74279,
+            321.11008,
+            302.26179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "k"
+        },
+        {
+          "bbox": [
+            319.55849,
+            291.04052,
+            325.85083,
+            301.60052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)"
+        },
+        {
+          "bbox": [
+            323.77567,
+            291.74279,
+            329.02517,
+            302.26179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            325.20091,
+            291.48452,
+            329.94711,
+            299.04452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "!"
+        },
+        {
+          "bbox": [
+            329.0607,
+            291.74279,
+            332.55687,
+            302.26179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "r"
+        },
+        {
+          "bbox": [
+            330.48086,
+            291.04052,
+            336.01432,
+            301.60052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "ð"
+        },
+        {
+          "bbox": [
+            332.54071,
+            291.74279,
+            337.20227,
+            302.26179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "e"
+        },
+        {
+          "bbox": [
+            334.92041,
+            291.48452,
+            341.09274,
+            299.04452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": ">"
+        },
+        {
+          "bbox": [
+            337.22094,
+            291.74279,
+            350.63867,
+            302.26179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "ssu"
+        },
+        {
+          "bbox": [
+            347.88073,
+            291.48452,
+            351.53282,
+            299.04452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        },
+        {
+          "bbox": [
+            350.66922,
+            291.74279,
+            354.16539,
+            302.26179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "r"
+        },
+        {
+          "bbox": [
+            352.08074,
+            291.04052,
+            356.81317,
+            301.60052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Õ"
+        },
+        {
+          "bbox": [
+            354.14922,
+            291.74279,
+            400.1216,
+            302.26179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "esinkN/m"
+        },
+        {
+          "bbox": [
+            399.95999,
+            291.09821,
+            403.40693,
+            298.0052
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.907,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            403.44037,
+            291.74279,
+            406.06512,
+            302.26179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "."
+        },
+        {
+          "bbox": [
+            413.28124,
+            290.68052,
+            437.05955,
+            301.60052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(1.2ð"
+        },
+        {
+          "bbox": [
+            435.96006,
+            291.48452,
+            452.45171,
+            299.04452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": ">(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        },
+        {
+          "bbox": [
+            452.99963,
+            290.68052,
+            457.3737,
+            301.24052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ")"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 18,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.907
+        },
+        {
+          "characters": 47,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": ";\\'(cid:27) pressures, also referred to as shocÔk(cid:30) p!rðe>ssu(cid:26)rÕes in kN/m2. (1.2ð> (cid:26))"
+    },
+    {
+      "bbox": [
+        146.88081,
+        312.74279,
+        486.12799,
+        323.26179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            146.88081,
+            312.74279,
+            486.12799,
+            323.26179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "=netbreakingwaveforceperunitlengthofstructure,alsoreferredtoas"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "= net breaking wave force per unit length of structure, also referred to as"
+    },
+    {
+      "bbox": [
+        135.00037,
+        327.04052,
+        486.02765,
+        338.26179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            135.00037,
+            327.04052,
+            141.44027,
+            337.60052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "&"
+        },
+        {
+          "bbox": [
+            140.28032,
+            327.48452,
+            143.6004,
+            335.04452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "\""
+        },
+        {
+          "bbox": [
+            174.60099,
+            327.74279,
+            486.02765,
+            338.26179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "shock,impulse,orwaveimpactforceinkN/m,actingnearthestillwater"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 61,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "&\" shock, impulse, or wave impact force in kN/m, acting near the still water"
+    },
+    {
+      "bbox": [
+        174.60011,
+        342.74279,
+        215.62481,
+        353.26179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            174.60011,
+            342.74279,
+            215.62481,
+            353.26179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "elevation."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "elevation."
+    },
+    {
+      "bbox": [
+        148.55973,
+        363.74279,
+        486.15193,
+        374.26179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            148.55973,
+            363.74279,
+            486.15193,
+            374.26179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "=dynamicpressurecoefficient.Itshallbetakenas1.6,2.8,3.2or3.5for"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "= dynamic pressure coefficient. It shall be taken as 1.6, 2.8, 3.2 or 3.5 for"
+    },
+    {
+      "bbox": [
+        134.99949,
+        378.04052,
+        417.46747,
+        389.26179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            134.99949,
+            378.04052,
+            141.29183,
+            388.60052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)"
+        },
+        {
+          "bbox": [
+            140.75953,
+            378.48452,
+            145.50573,
+            386.04452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "!"
+        },
+        {
+          "bbox": [
+            174.59512,
+            378.74279,
+            417.46747,
+            389.26179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "buildingoccupancycategoriesI,II,IIIorIVrespectively."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 52,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "(cid:30)! building occupancy categories I, II, III or IV respectively."
+    },
+    {
+      "bbox": [
+        148.92024,
+        399.09821,
+        486.09452,
+        410.26179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            148.92024,
+            399.74279,
+            305.16801,
+            410.26179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "=unitweightofwater,inkN/m"
+        },
+        {
+          "bbox": [
+            305.04,
+            399.09821,
+            308.48693,
+            406.0052
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.907,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            312.36041,
+            399.74279,
+            368.2884,
+            410.26179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "=9.80kN/m"
+        },
+        {
+          "bbox": [
+            368.16084,
+            399.09821,
+            371.60778,
+            406.0052
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.907,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            375.48125,
+            399.74279,
+            486.09452,
+            410.26179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "forfreshwaterand10.05"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.907
+        },
+        {
+          "characters": 55,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "= unit weight of water, in kN/m3 = 9.80 kN/m3 for fresh water and 10.05"
+    },
+    {
+      "bbox": [
+        134.99969,
+        414.04052,
+        259.94076,
+        425.26179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            134.99969,
+            414.04052,
+            140.53315,
+            424.60052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "ð"
+        },
+        {
+          "bbox": [
+            139.56001,
+            414.48452,
+            145.73234,
+            422.04452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": ">"
+        },
+        {
+          "bbox": [
+            174.59831,
+            414.74279,
+            198.60509,
+            425.26179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "kN/m"
+        },
+        {
+          "bbox": [
+            198.47985,
+            414.09821,
+            201.92678,
+            421.0052
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.907,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            204.59984,
+            414.74279,
+            259.94076,
+            425.26179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "forsaltwater"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.907
+        },
+        {
+          "characters": 16,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "ð> kN/m3 for salt water"
+    },
+    {
+      "bbox": [
+        147.96075,
+        435.74279,
+        486.11386,
+        446.26179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            147.96075,
+            435.74279,
+            486.11386,
+            446.26179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "=stillwaterdepthinmeteratbaseofbuildingorotherstructurewherethe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "= still water depth in meter at base of building or other structure where the"
+    },
+    {
+      "bbox": [
+        135.00037,
+        443.74676,
+        141.11353,
+        454.30676
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            135.00037,
+            443.74676,
+            141.11353,
+            454.30676
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "(cid:11)"
+    },
+    {
+      "bbox": [
+        141.12072,
+        450.48452,
+        229.42936,
+        461.26179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            141.12072,
+            450.48452,
+            144.77281,
+            458.04452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        },
+        {
+          "bbox": [
+            174.60099,
+            450.74268,
+            229.42936,
+            461.26179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "wavebreaks."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 11,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "(cid:26) wave breaks."
+    },
+    {
+      "bbox": [
+        125.99968,
+        471.74268,
+        486.18604,
+        482.26168
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99968,
+            471.74268,
+            486.18604,
+            482.26168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Thisprocedureassumestheverticalwallcausesareflectedorstandingwaveagainst"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "This procedure assumes the vertical wall causes a reflected or standing wave against"
+    },
+    {
+      "bbox": [
+        125.99968,
+        486.74268,
+        486.10131,
+        497.26168
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99968,
+            486.74268,
+            486.10131,
+            497.26168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "thewaterwardsideofthewallwiththecrestofthewaveataheightofabove"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "the water ward side of the wall with the crest of the wave at a height of above"
+    },
+    {
+      "bbox": [
+        447.72025,
+        494.74666,
+        453.83341,
+        505.30666
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            447.72025,
+            494.74666,
+            453.83341,
+            505.30666
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "(cid:11)"
+    },
+    {
+      "bbox": [
+        125.99469,
+        501.04042,
+        486.05988,
+        512.26168
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99469,
+            501.74268,
+            435.5317,
+            512.26168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "thestillwaterlevel.Thus,thedynamicstaticandtotalpressuredistribut"
+        },
+        {
+          "bbox": [
+            433.79974,
+            501.04042,
+            439.63887,
+            511.60042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            435.49297,
+            501.74268,
+            443.62247,
+            512.26168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "io"
+        },
+        {
+          "bbox": [
+            439.68288,
+            501.04042,
+            447.6827,
+            511.60042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ".2"
+        },
+        {
+          "bbox": [
+            443.65292,
+            501.74268,
+            453.01708,
+            512.26168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "ns"
+        },
+        {
+          "bbox": [
+            453.8396,
+            501.48442,
+            457.49168,
+            509.04442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        },
+        {
+          "bbox": [
+            456.25707,
+            501.74268,
+            486.05988,
+            512.26168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "against"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 3,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 76,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "the still water level. Thus, the dynamic static and total pressure distribut1io.2ns (cid:26)against"
+    },
+    {
+      "bbox": [
+        125.99466,
+        516.74268,
+        288.82759,
+        527.26168
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99466,
+            516.74268,
+            288.82759,
+            527.26168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "thewallareasshowninFigure6.2.31."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "the wall are as shown in Figure 6.2.31."
+    },
+    {
+      "bbox": [
+        125.99466,
+        537.74268,
+        485.98795,
+        548.26168
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99466,
+            537.74268,
+            485.98795,
+            548.26168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Thisprocedurealsoassumesthespacebehindtheverticalwallisdry,withnofluid"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "This procedure also assumes the space behind the vertical wall is dry, with no fluid"
+    },
+    {
+      "bbox": [
+        125.98967,
+        552.74268,
+        485.8638,
+        563.26168
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98967,
+            552.74268,
+            485.8638,
+            563.26168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "balancingthestaticcomponentofthewaveforceontheoutsideofthewall.Iffree"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "balancing the static component of the wave force on the outside of the wall. If free"
+    },
+    {
+      "bbox": [
+        125.99466,
+        567.74268,
+        485.98793,
+        578.26168
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99466,
+            567.74268,
+            485.98793,
+            578.26168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "waterexistsbehindthewall,aportionofthehydrostaticcomponentofthewave"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "water exists behind the wall, a portion of the hydrostatic component of the wave"
+    },
+    {
+      "bbox": [
+        125.98967,
+        582.74268,
+        486.10515,
+        593.26168
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98967,
+            582.74268,
+            486.10515,
+            593.26168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "pressureandforcedisappears(Figure6.2.32)andthenetforceshallbecomputedby"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "pressure and force disappears (Figure 6.2.32) and the net force shall be computed by"
+    },
+    {
+      "bbox": [
+        125.99466,
+        597.74268,
+        485.15568,
+        608.26168
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99466,
+            597.74268,
+            485.15568,
+            608.26168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Eq.6.2.78(themaximumcombinedwavepressureisstillcomputedwithEq.6.2.76)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "Eq. 6.2.78 (the maximum combined wave pressure is still computed with Eq. 6.2.76)."
+    },
+    {
+      "bbox": [
+        256.92043,
+        632.74666,
+        316.48927,
+        643.30666
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            256.92043,
+            632.74666,
+            263.03359,
+            643.30666
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            263.40109,
+            633.48442,
+            267.77001,
+            641.04442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        },
+        {
+          "bbox": [
+            305.76045,
+            632.74666,
+            311.87362,
+            643.30666
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            312.12035,
+            633.48442,
+            316.48927,
+            641.04442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 16,
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "(cid:11)(cid:15) (cid:11)(cid:15)"
+    },
+    {
+      "bbox": [
+        197.99959,
+        639.04042,
+        450.05084,
+        649.60042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99959,
+            639.04042,
+            204.43949,
+            649.60042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "&"
+        },
+        {
+          "bbox": [
+            203.27954,
+            639.48442,
+            206.59962,
+            647.04442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "\""
+        },
+        {
+          "bbox": [
+            210.11952,
+            639.04042,
+            241.1381,
+            649.60042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "51.1(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)"
+        },
+        {
+          "bbox": [
+            240.47972,
+            639.48442,
+            245.22593,
+            647.04442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "!"
+        },
+        {
+          "bbox": [
+            245.6399,
+            639.04042,
+            251.17337,
+            649.60042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "ð"
+        },
+        {
+          "bbox": [
+            250.20022,
+            639.48442,
+            266.69286,
+            647.04442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": ">(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        },
+        {
+          "bbox": [
+            270.36084,
+            639.04042,
+            300.02058,
+            649.60042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "+1.9ð"
+        },
+        {
+          "bbox": [
+            298.92047,
+            639.48442,
+            315.41212,
+            647.04442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": ">(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        },
+        {
+          "bbox": [
+            413.75687,
+            639.04042,
+            450.05084,
+            649.60042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(6.2.78)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 27,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "&\" 51.1(cid:30)!ð> (cid:26) +1.9ð> (cid:26) (6.2.78)"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 39,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 208,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "3256 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   2.6.3.4.2 Breaking wave loads on vertical walls Maximum pressures and net forces resulting from a normally incident breaking wave (depth-limited in size, with -450.78(cid:11)(cid:26) acting on a rigid vertical wall shall be calculated by the following: ;\\'(cid:27)5(cid:30)!ð>(cid:11)(cid:26)+1.2ð>(cid:11)(cid:26) (6.2.76) &\"51.1(cid:30)!ð>(cid:11)(cid:26)(cid:15)+2.4ð>(cid:11)(cid:26)(cid:15) (6.2.77) Where, ;\\'(cid:27) = maximum combined dynamic Ô(cid:30)!ð>(cid:11)(cid:26)Õ and static (1.2ð>(cid:11)(cid:26)) wave pressures, also referred to as shock pressures in kN/m2. &\" =  net breaking wave force per unit length of structure, also referred to as shock, impulse, or wave impact force in kN/m, acting near the still water elevation. (cid:30)! =  dynamic pressure coefficient. It shall be taken as 1.6, 2.8, 3.2 or 3.5 for building occupancy categories I, II, III or IV respectively.  ð> =  unit weight of water, in kN/m3 = 9.80 kN/m3 for fresh water and 10.05 kN/m3 for salt water (cid:11)(cid:26) =  still water depth in meter at base of building or other structure where the wave breaks. This procedure assumes the vertical wall causes a reflected or standing wave against the water ward side of the wall with the crest of the wave at a height of 1.2(cid:11)(cid:26) above the still water level. Thus, the dynamic static and total pressure distributions against the wall are as shown in Figure 6.2.31. This procedure also assumes the space behind the vertical wall is dry, with no fluid balancing the static component of the wave force on the outside of the wall. If free water exists behind the wall, a portion of the hydrostatic component of the wave pressure and force disappears (Figure 6.2.32) and the net force shall be computed by Eq. 6.2.78 (the maximum combined wave pressure is still computed with Eq. 6.2.76). &\"51.1(cid:30)!ð>(cid:11)(cid:26)(cid:15)+1.9ð>(cid:11)(cid:26)(cid:15)  (6.2.78) BNBC 2020Part VIChapter 2",
+  "raw_text": "3256 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n2.6.3.4.2 Breaking wave loads on vertical walls\nMaximum pressures and net forces resulting from a normally incident breaking wave\n(depth-limited in size, with acting on a rigid vertical wall shall be\n4 (cid:11)\ncalculated by the following: - 50.78 (cid:26)\n(6.2.76)\n(cid:11) (cid:11)\n;\\'(cid:27) 5(cid:30)!ð> (cid:26)+1.2ð> (cid:26)\n(6.2.77)\n(cid:11)(cid:15) (cid:11)(cid:15)\n&\" 51.1(cid:30)!ð> (cid:26) +2.4ð> (cid:26)\nWhere,\n= maximum combined dynamic and static wave\n(cid:11) (cid:11)\n;\\'(cid:27) pressures, also referred to as shocÔk(cid:30) p!rðe>ssu(cid:26)rÕes in kN/m2. (1.2ð> (cid:26))\n= net breaking wave force per unit length of structure, also referred to as\n&\" shock, impulse, or wave impact force in kN/m, acting near the still water\nelevation.\n= dynamic pressure coefficient. It shall be taken as 1.6, 2.8, 3.2 or 3.5 for\n(cid:30)! building occupancy categories I, II, III or IV respectively.\n= unit weight of water, in kN/m3 = 9.80 kN/m3 for fresh water and 10.05\nð> kN/m3 for salt water\n= still water depth in meter at base of building or other structure where the\n(cid:11)\n(cid:26) wave breaks.\nThis procedure assumes the vertical wall causes a reflected or standing wave against\nthe water ward side of the wall with the crest of the wave at a height of above\n(cid:11)\nthe still water level. Thus, the dynamic static and total pressure distribut1io.2ns (cid:26)against\nthe wall are as shown in Figure 6.2.31.\nThis procedure also assumes the space behind the vertical wall is dry, with no fluid\nbalancing the static component of the wave force on the outside of the wall. If free\nwater exists behind the wall, a portion of the hydrostatic component of the wave\npressure and force disappears (Figure 6.2.32) and the net force shall be computed by\nEq. 6.2.78 (the maximum combined wave pressure is still computed with Eq. 6.2.76).\n(cid:11)(cid:15) (cid:11)(cid:15)\n&\" 51.1(cid:30)!ð> (cid:26) +1.9ð> (cid:26) (6.2.78)\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

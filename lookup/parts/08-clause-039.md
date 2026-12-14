@@ -1,0 +1,36 @@
+- [7.14 · Hangers and Support](../records/55/5524683812b72cc9e18efb3c7620451e86ca73334a87fec51bafff29572d6d0d.json) · PDF 417
+- [7.15 · Pipe Joints](../records/5e/5e7ba61db8bc763344ec0bffa53386a2b24a761c1e8eacd98e711f433f6a2c8e.json) · PDF 417
+- [7.16 · Protection Against Rodent](../records/9c/9ccabf35cb89ad6ee149af0cecb32cd0c2843a931c6805646e8708ee09114143.json) · PDF 417
+- [7.17 · Gradient of Pipes](../records/2a/2a407bf23f9c7b9cadf2b3c457e76536d2125cf3c635faacb0d62b117030ef3c.json) · PDF 417
+- [7.18 · Inspection Chambers and Manholes](../records/79/798f862c7856b31fc9e6f35502b26a4860816906c44a48014c1e203e2c704f2c.json) · PDF 417
+- [7.19 · Bedding and Backfilling](../records/89/89962ffd9ab5fcfff712a124e533e4b3f7d943aca0132f218f2419c50b77d969.json) · PDF 417
+- [7.20 · Design of Rainwater or Storm Water Drainage Piping](../records/1b/1b6ece8d813646db9ce76a591300688434fc3b53efbe1442fb15224f25dc676d.json) · PDF 418
+- [7.21 · Sizing and Finding the Number of Rainwater Drainage Piping](../records/75/7571ca6483d86087ea207c42471184094a5133fbae49e6c02dafc6059ebadae1.json) · PDF 418
+- [7.21.1 · The size and number of vertical leaders shall be based on the maximum](../records/56/56e44fa383add3f2aa6d544783ab34b3dd5f1988cd9d43e286d3e4ad89bdc5a8.json) · PDF 418
+- [7.21.2 · Sizing of Storm Water Drainage Piping](../records/dd/dd147e80c8daf6559610eff2a53e8652e804ef07df1ee5651566313d92a64050.json) · PDF 418
+- [7.22 · Inspection, Testing and Completion Certificate](../records/48/4883c7ae0ed29ae88f4caa4d5d626a726f66dbaed3e49064826074ed381fa4a9.json) · PDF 419
+- [7.23 · Guide to Maintenance](../records/45/45afff456ce621abb2cd9680fd036137c9040d8f06a7e97ebf48450870df61e2.json) · PDF 419
+- [7.24 · List of Related Appendices](../records/a2/a22c078010985d9b370379ea08551942e55c3a5f09d326a8be901f4cf2d29257.json) · PDF 419
+- [8.1 · General](../records/f0/f02106af019f85e38066dc5ed0d3f8e0ee250d493edceec75fc7e7eec36ec9f0.json) · PDF 420
+- [8.1.1 · Scope](../records/21/215d26f62dba7dd1d00aa9ea0fe686dc956d5a1a4612cff9c3415cc6d153c48d.json) · PDF 420
+- [8.1.1.1 · This Chapter provides the requirements aimed at safeguarding life and property](../records/03/03f6c205e6e12674e4ed2c628034f879224a6b3000cff2a858c263849b655a83.json) · PDF 420
+- [8.1.1.2 · This Chapter does not cover the safety requirements and rules for gas burning](../records/f8/f892f95518fe13033ff1531e64c6d5d83bb4fc72dec69370e4ad70f472452fe6.json) · PDF 420
+- [8.1.1.3 · The requirements of this Chapter do not apply to gas piping systems for](../records/53/537158683c9ab65368a78e38dd653675a5ee02a1037cfee2fa150afe35e912cc.json) · PDF 420
+- [8.1.1.4 · This Chapter covers the aspects of design, fabrication, installation, test,](../records/ee/ee55c19f5b0ae46aacc472fdf6e1e884e5f78632243541e33a6623277b75cf01.json) · PDF 420
+- [8.1.1.5 · Piping systems covered here are limited to a maximum operating pressure of](../records/61/618d23781732f3aec78183f465366ef52774a24b472a0c4f2ad40afd1bb17d96.json) · PDF 420
+- [8.1.1.6 · While applying the provisions of this Chapter, reference should also be made to](../records/fe/fe8f93b38230a9562a335e9a3f42443361c90a0df08425bd6a3393e11bc66bec.json) · PDF 420
+- [8.1.2 · Terminology](../records/c7/c75f2e8b08aa666b2cb59045555386e3e762da47789e76e8e23236368b721197.json) · PDF 420
+- [8.1.3 · General Precautions](../records/a9/a9abf582745db5e0f3ef641600597cce03a248bb76df2e6b09d8727a87cc119b.json) · PDF 424
+- [8.1.3.1 · Turn Gas Off: All gas piping work or gas appliance installation shall be](../records/b4/b4defa8120c448ec1e505d85a47c01414eec91a96eda246c1d4712b8cd24a2a8.json) · PDF 424
+- [8.1.3.2 · Notification of Interrupted Service: It shall be the responsibility of the insta](../records/15/1502750360245a125c3bf634916aa041fa3ff374eb01b3b812d3c232d56f4339.json) · PDF 424
+- [8.1.3.3 · Before Turning Gas Off: Before turning off the gas to premises for the purpose](../records/b7/b790ca08ef831b158a1299bf1f4a696f6a01391388b8587339f84feb89bc087b.json) · PDF 424
+- [8.1.3.4 · Checking for Gas Leaks: Soap and water solution or other material approved](../records/f7/f78614ced76eede11c032fdab6bb4756609da4af7dbb0f4b24f9f70477e41a49.json) · PDF 424
+- [8.1.3.5 · Use of Lights: Artificial illumination used in connection with a search for gas](../records/0d/0d2e21ba7044ef29c667d1a46274c9cefd8fccd63f940eeb3be098bcb615dd5f.json) · PDF 424
+- [8.1.3.6 · Working Alone: An individual shall not work alone in any situation where](../records/57/57a154df3a5d61aaf1d1dbd1abc74978d8fa9c7030495406d0ad692a2539c8f6.json) · PDF 424
+- [8.1.3.7 · Handling Liquid from Drips: Liquid which is removed from a drip in an](../records/87/8724cf1e50a64fe4d77bdf3c45d05fd20b39ffda825891b2a9398f24f3c2c5de.json) · PDF 424
+- [8.1.3.8 · No Smoking: When working on piping which contains or has contained gas,](../records/d7/d70f75039648714d7bb294f6bc7fcf398d14225bb44a3fe6d064ba1eeedb4390.json) · PDF 424
+- [8.1.3.9 · Handling of Flammable Liquids: Flammable liquids used by the installer shall](../records/38/38a95ec20ed75e7f586024b37dd7550fad69f44c9e6750b8c21901b9892bc4c1.json) · PDF 425
+- [8.1.3.10 · Work Interruption: When interruptions in work occur, the system shall be left](../records/50/50a239f7ed9dbae6a87674a3d3e7d33ce5b8aff79ae5cf32e05b9a86bc17b14a.json) · PDF 425
+- [8.1.3.11 · Certain requirements related to work on the gas supply system are listed in](../records/72/722055998d03394f5781407c0a07f5d9ed955aef87026d33f15c7a3bc2fd8896.json) · PDF 425
+- [8.1.4 · Notification of Completion](../records/e5/e5d3c22ae3da9412aecf06b1e6f1a399b5e5903f63455b414d0d35f3955c18b6.json) · PDF 425
+- [8.1.4.1 · When regulations so require, the completion of installation shall be notified to](../records/3a/3a6788d9a7cad0dfca43410e7eabdf64d4ec22f37b028f39048692f2772dc556.json) · PDF 425

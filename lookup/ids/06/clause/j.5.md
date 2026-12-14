@@ -1,0 +1,1 @@
+- [Alternative Design of Two-Way Edge-Supported Slabs](../../../records/f8/f82304f101f68c0b716a46741c650ba76e6bc81ccf627843ef3a94a374bc9ee0.json) · PDF 1249

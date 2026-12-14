@@ -1,0 +1,36 @@
+- [6.1.1 · Figure 6.1.1 Figure 6.1.1 Sample live load sign](../records/9c/9c02d709f6d8f4c7bf49124ca7cf7c422e58c8c95d12e3b2475ed6e51a7122cc.json) · PDF 27
+- [6.2.1 · Basic wind speed map of Bangladesh](../records/95/950b222e42947cdd48b85a216db6ab8701e99ad9c4d87f316c215260130e71ea.json) · PDF 83
+- [6.2.2 · Design wind pressure for the main wind-force-resisting system, Method 1](../records/0f/0ffd817db47cfb6c680266751977caa8fe2ea655be5bb408ad9c654f100fa2c1.json) · PDF 99
+- [6.2.3 · Design wind pressure for components and cladding, Method 1](../records/2a/2a7e494645a637528507baee8458d38bf3c94ce7d9e3e301973b7a326750a5c0.json) · PDF 100
+- [6.2.4 · Topographic factor, Method 2](../records/0a/0a0c9ee743226ea89abc115fecd92dbf47de215da5f21238d3cf5539e7cd9dec.json) · PDF 103
+- [6.2.5 · Figure 6.2.5 Figure 6.2.5 Internal pressure coefficient, GC main wind force resi](../records/8e/8e35cc2d47c71e1b2e116c59f90dd3c9f3f3bfc1acd13535d715d9f4b53c2278.json) · PDF 103
+- [6.2.6 · Main wind-force-resisting system pressure coefficients, Method 2, all heights](../records/14/147626b83e19ced937e832bb939e165eacb2d3949ad394112167096269761f91.json) · PDF 104
+- [6.2.7 · Figure 6.2.7 Figure 6.2.7 External pressure coefficients, Cp main wind force res](../records/bb/bb063b8ef77b96486c2a5fe600908638c9742287e38f73202cdaf59f6e08ec5a.json) · PDF 106
+- [6.2.8 · Figure 6.2.8 Figure 6.2.8 External pressure coefficients, Cp main wind force res](../records/70/70380466ea1de7406a946ff4dfcc21952e0f15ddde15b23acf387522c3cdbb7e.json) · PDF 107
+- [6.2.9 · Figure 6.2.9 Figure 6.2.9 Design wind load cases for main wind force resisting s](../records/8d/8ddd8b9c8153517f0d81d90005b66da672ea74c6cd60758e1aac54ee1dbb0542.json) · PDF 108
+- [6.2.10 · Combined gust and pressure coefficients for low-rise main wind-force-resisting s](../records/5b/5b77b4d077c9ea49145d67cf59c1c9c198e3467ffb7eb97b9158cd01bf2d81ee.json) · PDF 109
+- [6.2.11(a) · Low-rise components and cladding pressure coefficients, Method 2, Figure 6.2.11(](../records/af/afe98711f7b6c164461df8d66192209febecee20d51db2d69e2e0d5379510bf3.json) · PDF 111
+- [6.2.11(b) · Low-rise components and cladding pressure coefficients, Method 2, Figure 6.2.11(](../records/8f/8fb31c459b2c36f58095319f5028af44a30af3eaaec600620c0c9405d5559da6.json) · PDF 112
+- [6.2.11(c) · Low-rise components and cladding pressure coefficients, Method 2, Figure 6.2.11(](../records/c4/c49f192a1515845c7773ca86be4a14209d02a1ad2c77cea5aaaf2989cf9b876a.json) · PDF 113
+- [6.2.11(d) · Low-rise components and cladding pressure coefficients, Method 2, Figure 6.2.11(](../records/52/52fa6701a0541ee71f9d0236d65f426ead0fa138556a5edaeb5fd3a6f45f19e1.json) · PDF 114
+- [6.2.12 · Figure 6.2.12 Figure 6.2.12 External pressure coefficients, GCp for components a](../records/24/246adc1b8cfbb0a7b3a44a5378b248fecb13f4e0fa11185537f1031f58df1ee4.json) · PDF 115
+- [6.2.13 · Figure 6.2.13 Figure 6.2.13 External pressure coefficients, GCp for components a](../records/de/dea4e34780f2c5c321475efde4aa142238f75609b82fcf40ab02c890c5762828.json) · PDF 116
+- [6.2.14(a) · Low-rise components and cladding pressure coefficients, Method 2, Figure 6.2.14(](../records/30/302a16fa77f49245fac5698dea664289b0ec09282fb07095a69a73bfccdb8a02.json) · PDF 117
+- [6.2.14(b) · Low-rise components and cladding pressure coefficients, Method 2, Figure 6.2.14(](../records/ad/ad760dff3035384a786f0dc1778cac38b660b057552e872720195eaaa7304108.json) · PDF 118
+- [6.2.15 · Figure 6.2.15 Figure 6.2.15 External pressure coefficients, GC for components an](../records/c7/c717593278dbf086f99dda2b8887c0ae6c82fa3635b15ffa4101178cf0677df6.json) · PDF 119
+- [6.2.16 · Figure 6.2.16 Figure 6.2.16 External pressure coefficients, GCp for components a](../records/25/2568260f77ad633e93b47fa239725992e0d06d8699e91d3dbb59394af3af5559.json) · PDF 120
+- [6.2.17 · Figure 6.2.17 Figure 6.2.17 External pressure coefficients, GCp for components a](../records/f1/f1c8791188bd1e8a152161dc046660f30cf27e695579a03d55abbfb761af27c0.json) · PDF 121
+- [6.2.18(a) · Figure 6.2.18(a) Figure 6.2.18(a) Net pressure coefficient, C for main wind forc](../records/63/63060e007ca3f830610c33f597f486b1c8a85281947129b253c48402d38007f5.json) · PDF 122
+- [6.2.18(b) · Figure 6.2.18(b) · Net pressure coefficients for open buildings with pitched fre](../records/c8/c8c0face0361617bb88d3f0465afba6a0746cc3dd88b4f649f6d8df0ea9354bf.json) · PDF 123
+- [6.2.18(c) · Figure 6.2.18(c) Figure 6.2.18(c) Net pressure coefficient, CN for main wind for](../records/5e/5ee03b56cb7f00285e44572335490239cdf784492c0580c376d0c219ed9d76dd.json) · PDF 124
+- [6.2.18(d) · Figure 6.2.18(d) Figure 6.2.18(d) Net pressure coefficient, C for main wind forc](../records/84/84f5817c28a4065dd553718c01ad513a00396884c21130a9137f4d3679d3a605.json) · PDF 125
+- [6.2.19(a) · Figure 6.2.19(a) Figure 6.2.19(a) Net pressure coefficient, CN for components an](../records/19/19ae789dbda68b7f9f0093c60273dff9c63b0f0c85b63845705f0d27535ae41b.json) · PDF 126
+- [6.2.19(b) · Figure 6.2.19(b) Figure 6.2.19(b) Net pressure coefficientC, N for components an](../records/b5/b59f3598a47f6fac4ca7d057d69dc34e5f596183a1dfc72f4fc902fde97522d7.json) · PDF 127
+- [6.2.19(c) · Figure 6.2.19(c) Figure 6.2.19(c) Net pressure coefficient, CN for components an](../records/ed/ed3bd31327e2a97df3d2d1b3c87fa813d808fe9bbba2a197f0ab9db406896e38.json) · PDF 128
+- [6.2.20 · Force coefficient for other structures, Method 2](../records/ae/ae0f8e03c006dc9c1709b7d33ba7f1bd740ff867363bdb4ebab219c959b382ff.json) · PDF 130
+- [6.2.21 · Wind force coefficients for chimneys, tanks and roof equipment, Method 2](../records/e7/e74199792ec2c5654c247bf240da0e73c1ffff74330357b191443d255f38bbb5.json) · PDF 131
+- [6.2.22 · Wind force coefficients for open signs and lattice frameworks, Method 2](../records/1f/1fec79ddda2a2fef6a4842bc656fcd307f173adc568184a6b4be40d14bff741d.json) · PDF 132
+- [6.2.23 · Wind force coefficients for trussed towers, Method 2](../records/fa/faa4e8ba96b129ccaa96f16d04fd3ae66c9a2183b84123b61ee07fc293619df8.json) · PDF 134
+- [6.2.24 · Seismic zoning map of Bangladesh](../records/ed/edc33e2cf99f93091d810743a2ca189c488ddbf7d3c7eecd168cb21ebc6644ec.json) · PDF 147
+- [6.2.25 · Figure 6.2.25 Figure 6.2.25 Typical shape of the elastic response spectrum coeff](../records/de/de7694f1f719fab429cd7d2ac177b116d2673701c002c1121e9e1b811242c361.json) · PDF 148
+- [6.2.26 · Figure 6.2.26 Figure 6.2.26 Normalized design acceleration response spectrum for](../records/6b/6bfb5b5cc2e28977f17add6e7f84a0ea5982dfbb01eaa54837f9fc6e8c50856d.json) · PDF 149

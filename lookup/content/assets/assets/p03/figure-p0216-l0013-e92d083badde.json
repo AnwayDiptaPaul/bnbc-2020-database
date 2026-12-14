@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    125.9999,
+    400.3688,
+    474.66638,
+    408.4088
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 13,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.36:at:pdf-0216-line-0013-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.36",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.36",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 216,
+  "raw_line_sha256": "4649193254557dee4fad14ae5a7a3e4565e2d83e0e4312de4a0e34e5a36bb0fc",
+  "raw_page": "raw/part-03/page-0216.json",
+  "raw_page_sha256": "a284d9980b2d0f367be1d177318f4a4a0620cb3e707d5dce70f162bdba16379c",
+  "raw_text": "Figure 3.D.36 Space requirement for accessible seating Figure 3.D.37 Clearance for accessible seating",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0216-l0013-e92d083badde.png",
+    "pdf_page": 216,
+    "pixel_bbox": [
+      377,
+      798,
+      1424,
+      1226
+    ],
+    "pixels": [
+      1047,
+      428
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "5293c15c10e49d410ff17dfcc2cc8dfbfe38e64ecf7a2fc76bce5a449b5fcd85",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    125.9999,
+    266.04,
+    474.66638,
+    408.4088
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.23.2"
+  ],
+  "text_offset": 0
+}

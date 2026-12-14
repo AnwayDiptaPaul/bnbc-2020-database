@@ -1,0 +1,26 @@
+# Wind loads
+
+- Method 2 cladding pressure for low-rise monoslope roofs · [Evidence](../records/16/16b3f99bf927684d42325b0fc04a428230ac9849dbd0aa0b871930348d1bdbb2.json)
+- Method 1 design wind pressure for components and cladding · [Evidence](../records/2a/2a7e494645a637528507baee8458d38bf3c94ce7d9e3e301973b7a326750a5c0.json)
+- Wind topographic factor with the site applicability test · [Evidence](../records/a9/a92ca381ae9f565ed97968c0ec1619654ebbfa815085a97242bd470d9dfceda1.json)
+- Wind gust-effect factor for rigid structures · [Evidence](../records/a4/a459b51e081ea51feebd2e99cb7153d3b3ef27672233d7cbf16eec1390ff13dd.json)
+- Wind gust-effect factor for flexible structures · [Evidence](../records/34/3445eee9af3a92f5a7919fec91468bd163fbfa41ad80a79eff4f834115888816.json)
+- Wind velocity pressure at the specified height · [Evidence](../records/4a/4a8ef4b0a0e6f1404edcf99005e9c8cdc8c66e4b241cfa1bce56fbcb8ce971cc.json)
+- Wind pressure on low-rise building components and cladding · [Evidence](../records/33/3327948ae471bf7a5c0042078e85a6f7486f309c6035565d962759f3e11535f8.json)
+- Wind pressure on cladding above 18.3 metres · [Evidence](../records/75/75e7e667133583099749a35f24808be65e39cb8d748ff931426a56f773bbabba.json)
+- Wind pressure on parapet components and cladding · [Evidence](../records/91/913c1f83769fc166a7f892391815fc2a4fe8990d6a2fbfc7d48603c48049c39d.json)
+- Wind pressure on the main system of an open roof · [Evidence](../records/10/10ef04d9e72d6714f8e7c43b8645652981101ccb03954ae0f4f31f25e1ecd69f.json)
+- Wind pressure on open roof cladding · [Evidence](../records/ec/ec39bf2377c4aa306bc2f85275f404453a22fdb527cb54c44fce3bc2d3f06e8f.json)
+- Low-rise main wind force resisting system external pressure coefficients · [Evidence](../records/17/17cd823e50e8dfef54197f355aa4ffbd9af33c2527b0055032202584782edfbf.json) · Confirm the building is low-rise and identify the roof geometry and pressure zone. The combined gust and pressure coefficients must stay together.
+- Wind velocity pressure exposure coefficients · [Evidence](../records/67/6740b52f5ad7a5b35042ad52dd352791246d75532bd8b0a6857b3979894847ce.json)
+- BNBC basic wind speed map and special wind regions · [Evidence](../records/95/950b222e42947cdd48b85a216db6ab8701e99ad9c4d87f316c215260130e71ea.json)
+- Wind terrain exposure A constants · [Evidence](../records/67/67fbbb043e2ce5010a4611349c8fdce0332358e8bd719fbe792e38c3f7b6ee90.json)
+- Wind terrain exposure B constants · [Evidence](../records/be/be1b61b53296b2f51c5b69c946d3fdc5a4eec683f7bcfb5dca01f42de8d609ff.json)
+- Wind terrain exposure C constants · [Evidence](../records/76/766a1fe766e6863b5d3710f24b9c8dcb3af8647aa15b7fd09c993b6da3959cc0.json)
+- Wind directionality factor and applicable load combinations · [Evidence](../records/cb/cbe4d85a74262fa291fd351234cad471941c3c3b4ea7e3602f11f10e0ed462f3.json)
+- Basic wind speeds by location in Bangladesh · [Evidence](../records/06/065466d60f004db6c328c1e605ca483cea5a427f809e5ec9ecc7a33c3475a207.json)
+- Wind importance factor by occupancy and cyclone-prone region · [Evidence](../records/51/513092cc0a96c25f35f11bad20da596deccffdadb16c19197ab5ce6aefbb392c.json)
+- Wind gust-effect factor by structural flexibility · [Rigid structure](../records/a4/a459b51e081ea51feebd2e99cb7153d3b3ef27672233d7cbf16eec1390ff13dd.json) · [Flexible or dynamically sensitive structure](../records/34/3445eee9af3a92f5a7919fec91468bd163fbfa41ad80a79eff4f834115888816.json) · Identify the natural period or rigid classification. Where the source already supplies a combined gust and pressure coefficient, use the combined value.
+- Method 2 external pressures for components and cladding · [Evidence](../records/8a/8af78098ac1a45cb8aa4d93803cf97b486da0e6eabc4b8d70c45323c99b62ede.json)
+- Method 2 external pressure coefficients for the main wind force resisting system · [Evidence](../records/a6/a6e6f60b88fdb6192e1d8ea4d706c36537fb67cde3fd465db73a840374b4c66a.json) · [Evidence](../records/17/17cd823e50e8dfef54197f355aa4ffbd9af33c2527b0055032202584782edfbf.json) · Confirm the building height and whether the design uses separate external coefficients or combined low-rise gust and pressure coefficients.
+- Terrain exposure constants · [Evidence](../records/d4/d451197760995a7d47e16c3240c32ff014630d53867df6945e6eb8f637f17a68.json)

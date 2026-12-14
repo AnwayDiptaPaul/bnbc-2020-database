@@ -1,0 +1,1533 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4273\nI.4 Strength of Ties\nI.4.1 The nominal strength of a tie, F , shall be taken as\nnt\nF  A f  A (f f )\nnt ts y tp se p (6.I.6)\nWhere (f + Δf ) shall not exceed f , and A is zero for nonprestressed members.\nse p py tp\nIn Eq. (I.6), it shall be permitted to take Δf equal to 420 MPa for bonded prestressed\np\nreinforcement, or 70 MPa for unbonded prestressed reinforcement. Other values of Δf\np\nshall be permitted when justified by analysis.\nI.4.2 In the strut-and-tie model, the axis of the reinforcement in a tie shall coincide\nwith the axis of the tie.\nClarification for Section I.4.2: The effective tie width w assumed in design can vary\nt\nbetween the following limits, depending on the distribution of the tie reinforcement:\n(a) If the bars in the tie are in one layer, the effective tie width can be taken as the\ndiameter of the bars in the tie plus twice the cover to the surface of the bars, as\nshown in Figure 6.I.5(a); and\n(b) A practical upper limit of the tie width can be taken as the width corresponding\nto the width in a hydrostatic nodal zone, calculated as\nw = F /(f b)\nt,max nt ce s\nWhere f is computed for the nodal zone in accordance with Sec I.5.2. If the tie width\nce\nexceeds the value from (a), the tie reinforcement should be distributed approximately\nuniformly over the width and thickness of the tie, as shown in Figure 6.I.5(b).\nI.4.3 Anchorage of tie reinforcement by mechanical devices, post-tensioning\nanchorage devices, standard hooks, or straight bar development as required by Sections\nI.4.3.1 to I.4.3.4 shall be ensured.\nClarification for Section I.4.3: Special attention is often required for anchorage of ties\nin nodal zones of corbels or in nodal zones adjacent to exterior supports of deep beams.\nThe reinforcement in a tie should be anchored before it leaves the extended nodal zone at\nthe point defined by the intersection of the centroid of the bars in the tie and the\nextensions of the outlines of either the strut or the bearing area. This length is lanc. In\nFigure 6.I.5(a) and (b), this occurs where the outline of the extended nodal zone is\ncrossed by the centroid of the reinforcement in the tie. Some of the anchorage may be\nachieved by extending the reinforcement through the nodal zone, as shown in Figure\n6.I.4(c), and developing it beyond the nodal zone. If the tie is anchored using 90-degree\nBNBC 2020 Part VI Appendix",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.89809,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.89809,
+            83.8923
+          ],
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20214273"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4273"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.5414,
+        212.31328,
+        107.5014
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            97.5414,
+            212.31328,
+            107.5014
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "I.4StrengthofTies"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 17,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "I.4 Strength of Ties"
+    },
+    {
+      "bbox": [
+        125.9999,
+        121.5417,
+        364.23624,
+        131.5017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            121.5417,
+            144.89078,
+            131.5017
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "I.4.1"
+        },
+        {
+          "bbox": [
+            162.00037,
+            121.5417,
+            364.23624,
+            131.5017
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Thenominalstrengthofatie,F,shallbetakenas"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 5,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "I.4.1 The nominal strength of a tie, F , shall be taken as"
+    },
+    {
+      "bbox": [
+        288.35983,
+        125.2335,
+        293.39798,
+        131.7135
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            288.35983,
+            125.2335,
+            293.39798,
+            131.7135
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "nt"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "nt"
+    },
+    {
+      "bbox": [
+        200.16186,
+        140.12354,
+        324.89114,
+        152.60225
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            200.16186,
+            140.12354,
+            207.74155,
+            152.55254
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.429,
+          "text": "F"
+        },
+        {
+          "bbox": [
+            216.3599,
+            140.17325,
+            223.17046,
+            152.60225
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 12.429,
+          "text": ""
+        },
+        {
+          "bbox": [
+            226.56148,
+            140.12354,
+            243.93001,
+            152.55254
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.429,
+          "text": "Af"
+        },
+        {
+          "bbox": [
+            251.6399,
+            140.17325,
+            258.45046,
+            152.60225
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 12.429,
+          "text": ""
+        },
+        {
+          "bbox": [
+            261.60109,
+            140.12354,
+            269.18078,
+            152.55254
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.429,
+          "text": "A"
+        },
+        {
+          "bbox": [
+            274.80061,
+            140.12354,
+            278.9316,
+            152.55254
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 12.429,
+          "text": "("
+        },
+        {
+          "bbox": [
+            281.40094,
+            140.12354,
+            284.84964,
+            152.55254
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.429,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            294.5999,
+            140.17325,
+            311.19199,
+            152.60225
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 12.429,
+          "text": ""
+        },
+        {
+          "bbox": [
+            311.04065,
+            140.12354,
+            314.48935,
+            152.55254
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.429,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            320.76015,
+            140.12354,
+            324.89114,
+            152.55254
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 12.429,
+          "text": ")"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 12.429
+        },
+        {
+          "characters": 6,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.429
+        },
+        {
+          "characters": 4,
+          "font": "VYVCCJ+Symbol",
+          "size": 12.429
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "F  A f  A (f f )"
+    },
+    {
+      "bbox": [
+        206.64608,
+        147.30905,
+        486.07473,
+        159.2217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            206.64608,
+            147.30905,
+            319.45863,
+            154.55905
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.25,
+          "text": "nttsytpsep"
+        },
+        {
+          "bbox": [
+            461.04373,
+            149.2617,
+            486.07473,
+            159.2217
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.I.6)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 10,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.25
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "nt ts y tp se p (6.I.6)"
+    },
+    {
+      "bbox": [
+        125.99454,
+        170.2617,
+        454.1753,
+        180.2217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99454,
+            170.2617,
+            454.1753,
+            180.2217
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where(f+Δf)shallnotexceedf,andAiszerofornonprestressedmembers."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "Where (f + Δf ) shall not exceed f , and A is zero for nonprestressed members."
+    },
+    {
+      "bbox": [
+        161.75945,
+        173.9535,
+        307.54947,
+        180.4335
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.75945,
+            173.9535,
+            307.54947,
+            180.4335
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "seppytp"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "se p py tp"
+    },
+    {
+      "bbox": [
+        125.99354,
+        192.2216,
+        485.94552,
+        202.1817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99354,
+            192.2216,
+            485.94552,
+            202.1817
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "InEq.(I.6),itshallbepermittedtotakeΔfequalto420MPaforbondedprestressed"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "In Eq. (I.6), it shall be permitted to take Δf equal to 420 MPa for bonded prestressed"
+    },
+    {
+      "bbox": [
+        307.67967,
+        195.9134,
+        310.91352,
+        202.3934
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            307.67967,
+            195.9134,
+            310.91352,
+            202.3934
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "p"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "p"
+    },
+    {
+      "bbox": [
+        125.99453,
+        208.3016,
+        482.737,
+        218.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99453,
+            208.3016,
+            482.737,
+            218.2616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "reinforcement,or70MPaforunbondedprestressedreinforcement.OthervaluesofΔf"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "reinforcement, or 70 MPa for unbonded prestressed reinforcement. Other values of Δf"
+    },
+    {
+      "bbox": [
+        482.75978,
+        211.9934,
+        485.99363,
+        218.4734
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            482.75978,
+            211.9934,
+            485.99363,
+            218.4734
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "p"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "p"
+    },
+    {
+      "bbox": [
+        125.98994,
+        224.2616,
+        306.70697,
+        234.2216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98994,
+            224.2616,
+            306.70697,
+            234.2216
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "shallbepermittedwhenjustifiedbyanalysis."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 40,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "shall be permitted when justified by analysis."
+    },
+    {
+      "bbox": [
+        125.99012,
+        249.2216,
+        485.90341,
+        259.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99012,
+            249.2216,
+            144.881,
+            259.1816
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "I.4.2"
+        },
+        {
+          "bbox": [
+            161.99059,
+            249.2216,
+            485.90341,
+            259.1816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Inthestrut-and-tiemodel,theaxisofthereinforcementinatieshallcoincide"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 5,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "I.4.2 In the strut-and-tie model, the axis of the reinforcement in a tie shall coincide"
+    },
+    {
+      "bbox": [
+        125.98912,
+        265.3016,
+        217.52586,
+        275.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98912,
+            265.3016,
+            217.52586,
+            275.2616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "withtheaxisofthetie."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "with the axis of the tie."
+    },
+    {
+      "bbox": [
+        125.98912,
+        290.2616,
+        486.0573,
+        300.2216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98912,
+            290.2616,
+            254.22079,
+            300.2216
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ClarificationforSectionI.4.2"
+        },
+        {
+          "bbox": [
+            254.27292,
+            290.2616,
+            486.0573,
+            300.2216
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":Theeffectivetiewidthwassumedindesigncanvary"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 28,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "Clarification for Section I.4.2: The effective tie width w assumed in design can vary"
+    },
+    {
+      "bbox": [
+        365.75969,
+        293.9534,
+        367.55771,
+        300.4334
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            365.75969,
+            293.9534,
+            367.55771,
+            300.4334
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "t"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "t"
+    },
+    {
+      "bbox": [
+        125.98812,
+        306.2216,
+        462.65609,
+        316.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98812,
+            306.2216,
+            462.65609,
+            316.1816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "betweenthefollowinglimits,dependingonthedistributionofthetiereinforcement:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "between the following limits, depending on the distribution of the tie reinforcement:"
+    },
+    {
+      "bbox": [
+        143.99371,
+        328.3016,
+        486.01589,
+        338.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99371,
+            328.3016,
+            486.01589,
+            338.2616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "(a)Ifthebarsinthetieareinonelayer,theeffectivetiewidthcanbetakenasthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "(a) If the bars in the tie are in one layer, the effective tie width can be taken as the"
+    },
+    {
+      "bbox": [
+        161.99345,
+        344.2616,
+        486.07228,
+        354.2216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99345,
+            344.2616,
+            486.07228,
+            354.2216
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "diameterofthebarsinthetieplustwicethecovertothesurfaceofthebars,as"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "diameter of the bars in the tie plus twice the cover to the surface of the bars, as"
+    },
+    {
+      "bbox": [
+        161.99345,
+        360.2216,
+        278.6977,
+        370.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99345,
+            360.2216,
+            278.6977,
+            370.1816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "showninFigure6.I.5(a);and"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "shown in Figure 6.I.5(a); and"
+    },
+    {
+      "bbox": [
+        143.99271,
+        381.3416,
+        486.09975,
+        391.3016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99271,
+            381.3416,
+            486.09975,
+            391.3016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "(b)Apracticalupperlimitofthetiewidthcanbetakenasthewidthcorresponding"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "(b) A practical upper limit of the tie width can be taken as the width corresponding"
+    },
+    {
+      "bbox": [
+        161.99345,
+        396.3416,
+        376.38574,
+        406.3016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99345,
+            396.3416,
+            376.38574,
+            406.3016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "tothewidthinahydrostaticnodalzone,calculatedas"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 46,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "to the width in a hydrostatic nodal zone, calculated as"
+    },
+    {
+      "bbox": [
+        179.99318,
+        417.3416,
+        249.31091,
+        427.3016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.99318,
+            417.3416,
+            249.31091,
+            427.3016
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "w=F/(fb)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "w = F /(f b)"
+    },
+    {
+      "bbox": [
+        186.59961,
+        421.0334,
+        245.99626,
+        427.5134
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            186.59961,
+            421.0334,
+            245.99626,
+            427.5134
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "t,maxntces"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "t,max nt ce s"
+    },
+    {
+      "bbox": [
+        125.99697,
+        444.3415,
+        485.97194,
+        454.3016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99697,
+            444.3415,
+            485.97194,
+            454.3016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "WherefiscomputedforthenodalzoneinaccordancewithSecI.5.2.Ifthetiewidth"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "Where f is computed for the nodal zone in accordance with Sec I.5.2. If the tie width"
+    },
+    {
+      "bbox": [
+        159.35946,
+        448.0334,
+        165.11163,
+        454.5134
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            159.35946,
+            448.0334,
+            165.11163,
+            454.5134
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "ce"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "ce"
+    },
+    {
+      "bbox": [
+        125.99834,
+        459.3415,
+        486.08951,
+        469.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99834,
+            459.3415,
+            486.08951,
+            469.3015
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "exceedsthevaluefrom(a),thetiereinforcementshouldbedistributedapproximately"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "exceeds the value from (a), the tie reinforcement should be distributed approximately"
+    },
+    {
+      "bbox": [
+        125.99837,
+        474.3415,
+        437.02705,
+        484.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99837,
+            474.3415,
+            437.02705,
+            484.3015
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "uniformlyoverthewidthandthicknessofthetie,asshowninFigure6.I.5(b)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "uniformly over the width and thickness of the tie, as shown in Figure 6.I.5(b)."
+    },
+    {
+      "bbox": [
+        125.99837,
+        495.3415,
+        485.9778,
+        505.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99837,
+            495.3415,
+            144.88925,
+            505.3015
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "I.4.3"
+        },
+        {
+          "bbox": [
+            161.99884,
+            495.3415,
+            485.9778,
+            505.3015
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Anchorageoftiereinforcementbymechanicaldevices,post-tensioning"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 5,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "I.4.3 Anchorage of tie reinforcement by mechanical devices, post-tensioning"
+    },
+    {
+      "bbox": [
+        125.99837,
+        510.3415,
+        485.94822,
+        520.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99837,
+            510.3415,
+            485.94822,
+            520.3015
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "anchoragedevices,standardhooks,orstraightbardevelopmentasrequiredbySections"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "anchorage devices, standard hooks, or straight bar development as required by Sections"
+    },
+    {
+      "bbox": [
+        125.99837,
+        525.3415,
+        259.89783,
+        535.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99837,
+            525.3415,
+            259.89783,
+            535.3015
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "I.4.3.1toI.4.3.4shallbeensured."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "I.4.3.1 to I.4.3.4 shall be ensured."
+    },
+    {
+      "bbox": [
+        125.99837,
+        542.5015,
+        486.07198,
+        552.4615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99837,
+            542.5015,
+            253.27027,
+            552.4615
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ClarificationforSectionI.4.3"
+        },
+        {
+          "bbox": [
+            253.322,
+            542.5015,
+            486.07198,
+            552.4615
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":Specialattentionisoftenrequiredforanchorageofties"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 50,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 28,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "Clarification for Section I.4.3: Special attention is often required for anchorage of ties"
+    },
+    {
+      "bbox": [
+        125.99937,
+        553.4215,
+        485.883,
+        563.3815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99937,
+            553.4215,
+            485.883,
+            563.3815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "innodalzonesofcorbelsorinnodalzonesadjacenttoexteriorsupportsofdeepbeams."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "in nodal zones of corbels or in nodal zones adjacent to exterior supports of deep beams."
+    },
+    {
+      "bbox": [
+        125.99937,
+        564.4615,
+        486.17722,
+        574.4215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99937,
+            564.4615,
+            486.17722,
+            574.4215
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Thereinforcementinatieshouldbeanchoredbeforeitleavestheextendednodalzoneat"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "The reinforcement in a tie should be anchored before it leaves the extended nodal zone at"
+    },
+    {
+      "bbox": [
+        125.99937,
+        575.5015,
+        486.02315,
+        585.4615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99937,
+            575.5015,
+            486.02315,
+            585.4615
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "thepointdefinedbytheintersectionofthecentroidofthebarsinthetieandthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "the point defined by the intersection of the centroid of the bars in the tie and the"
+    },
+    {
+      "bbox": [
+        125.99937,
+        586.4215,
+        486.11388,
+        596.3815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99937,
+            586.4215,
+            486.11388,
+            596.3815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "extensionsoftheoutlinesofeitherthestrutorthebearingarea.Thislengthislanc.In"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "extensions of the outlines of either the strut or the bearing area. This length is lanc. In"
+    },
+    {
+      "bbox": [
+        125.99937,
+        597.4615,
+        486.19269,
+        607.4215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99937,
+            597.4615,
+            486.19269,
+            607.4215
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Figure6.I.5(a)and(b),thisoccurswheretheoutlineoftheextendednodalzoneis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "Figure 6.I.5(a) and (b), this occurs where the outline of the extended nodal zone is"
+    },
+    {
+      "bbox": [
+        125.99937,
+        608.5015,
+        486.00862,
+        618.4615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99937,
+            608.5015,
+            486.00862,
+            618.4615
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "crossedbythecentroidofthereinforcementinthetie.Someoftheanchoragemaybe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "crossed by the centroid of the reinforcement in the tie. Some of the anchorage may be"
+    },
+    {
+      "bbox": [
+        125.99937,
+        619.4215,
+        486.01538,
+        629.3815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99937,
+            619.4215,
+            486.01538,
+            629.3815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "achievedbyextendingthereinforcementthroughthenodalzone,asshowninFigure"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "achieved by extending the reinforcement through the nodal zone, as shown in Figure"
+    },
+    {
+      "bbox": [
+        125.99937,
+        630.4615,
+        486.01934,
+        640.4215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99937,
+            630.4615,
+            486.01934,
+            640.4215
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "6.I.4(c),anddevelopingitbeyondthenodalzone.Ifthetieisanchoredusing90-degree"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "6.I.4(c), and developing it beyond the nodal zone. If the tie is anchored using 90-degree"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.00301,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.00301,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIAppendix"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 42,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Appendix"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 1225,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4273  I.4 Strength of Ties I.4.1 The nominal strength of a tie, Fnt, shall be taken as  )(psetpytsntffAfAF (6.I.6) Where (fse + Δfp) shall not exceed fpy, and Atp is zero for nonprestressed members. In Eq. (I.6), it shall be permitted to take Δfp equal to 420 MPa for bonded prestressed reinforcement, or 70 MPa for unbonded prestressed reinforcement. Other values of Δfp shall be permitted when justified by analysis. I.4.2 In the strut-and-tie model, the axis of the reinforcement in a tie shall coincide with the axis of the tie. Clarification for Section I.4.2: The effective tie width wt assumed in design can vary between the following limits, depending on the distribution of the tie reinforcement: (a) If the bars in the tie are in one layer, the effective tie width can be taken as the diameter of the bars in the tie plus twice the cover to the surface of the bars, as shown in Figure 6.I.5(a); and (b) A practical upper limit of the tie width can be taken as the width corresponding to the width in a hydrostatic nodal zone, calculated as wt,max = Fnt/(fcebs) Where fce is computed for the nodal zone in accordance with Sec I.5.2. If the tie width exceeds the value from (a), the tie reinforcement should be distributed approximately uniformly over the width and thickness of the tie, as shown in Figure 6.I.5(b). I.4.3 Anchorage of tie reinforcement by mechanical devices, post-tensioning anchorage devices, standard hooks, or straight bar development as required by Sections I.4.3.1 to I.4.3.4 shall be ensured. Clarification for Section I.4.3: Special attention is often required for anchorage of ties in nodal zones of corbels or in nodal zones adjacent to exterior supports of deep beams. The reinforcement in a tie should be anchored before it leaves the extended nodal zone at the point defined by the intersection of the centroid of the bars in the tie and the extensions of the outlines of either the strut or the bearing area. This length is lanc. In Figure 6.I.5(a) and (b), this occurs where the outline of the extended nodal zone is crossed by the centroid of the reinforcement in the tie. Some of the anchorage may be achieved by extending the reinforcement through the nodal zone, as shown in Figure 6.I.4(c), and developing it beyond the nodal zone. If the tie is anchored using 90-degree BNBC 2020Part VIAppendix",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4273\nI.4 Strength of Ties\nI.4.1 The nominal strength of a tie, F , shall be taken as\nnt\nF  A f  A (f f )\nnt ts y tp se p (6.I.6)\nWhere (f + Δf ) shall not exceed f , and A is zero for nonprestressed members.\nse p py tp\nIn Eq. (I.6), it shall be permitted to take Δf equal to 420 MPa for bonded prestressed\np\nreinforcement, or 70 MPa for unbonded prestressed reinforcement. Other values of Δf\np\nshall be permitted when justified by analysis.\nI.4.2 In the strut-and-tie model, the axis of the reinforcement in a tie shall coincide\nwith the axis of the tie.\nClarification for Section I.4.2: The effective tie width w assumed in design can vary\nt\nbetween the following limits, depending on the distribution of the tie reinforcement:\n(a) If the bars in the tie are in one layer, the effective tie width can be taken as the\ndiameter of the bars in the tie plus twice the cover to the surface of the bars, as\nshown in Figure 6.I.5(a); and\n(b) A practical upper limit of the tie width can be taken as the width corresponding\nto the width in a hydrostatic nodal zone, calculated as\nw = F /(f b)\nt,max nt ce s\nWhere f is computed for the nodal zone in accordance with Sec I.5.2. If the tie width\nce\nexceeds the value from (a), the tie reinforcement should be distributed approximately\nuniformly over the width and thickness of the tie, as shown in Figure 6.I.5(b).\nI.4.3 Anchorage of tie reinforcement by mechanical devices, post-tensioning\nanchorage devices, standard hooks, or straight bar development as required by Sections\nI.4.3.1 to I.4.3.4 shall be ensured.\nClarification for Section I.4.3: Special attention is often required for anchorage of ties\nin nodal zones of corbels or in nodal zones adjacent to exterior supports of deep beams.\nThe reinforcement in a tie should be anchored before it leaves the extended nodal zone at\nthe point defined by the intersection of the centroid of the bars in the tie and the\nextensions of the outlines of either the strut or the bearing area. This length is lanc. In\nFigure 6.I.5(a) and (b), this occurs where the outline of the extended nodal zone is\ncrossed by the centroid of the reinforcement in the tie. Some of the anchorage may be\nachieved by extending the reinforcement through the nodal zone, as shown in Figure\n6.I.4(c), and developing it beyond the nodal zone. If the tie is anchored using 90-degree\nBNBC 2020 Part VI Appendix",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

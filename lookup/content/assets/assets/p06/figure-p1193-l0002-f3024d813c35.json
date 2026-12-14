@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    204.83283,
+    374.2614,
+    406.97487,
+    384.2216
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.F.3:at:pdf-1193-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.F.3",
+  "official_reference_id": "bnbc:2020:p06:figure:6.F.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1193,
+  "raw_line_sha256": "df328f43964d47c727a75f0d360e3db15ab5ee9860e6878cd1050230ea50c990",
+  "raw_page": "raw/part-06/page-1193.json",
+  "raw_page_sha256": "1acbea0754aaf80f2e2ac074df9f12d4ab56c17ce10ee416d1a8f437f8cd1294",
+  "raw_text": "Figure 6.F.3 Principles of pile driving hammers",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1193-l0002-f3024d813c35.png",
+    "pdf_page": 1193,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "ff81fd27c71c4058f0ed9950459795c98b7ccedf93616f1ba65219b18a8f13b4",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:F:clause:F.6"
+  ],
+  "text_offset": 0
+}

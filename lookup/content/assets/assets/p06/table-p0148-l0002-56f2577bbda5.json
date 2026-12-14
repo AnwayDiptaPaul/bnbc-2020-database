@@ -1,0 +1,735 @@
+{
+  "bbox": [
+    126.11967,
+    111.41712,
+    302.73121,
+    121.37712
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "scoped_source_repair_pending_independent_review",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 2,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.2.14:at:pdf-0148-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.14",
+  "official_reference_id": "bnbc:2020:p06:table:6.2.14",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 148,
+  "raw_line_sha256": "4f4506bc3e30aa6e5c62d29a81fffa6742da5015dcfb5c33e3704c5fa465fc6e",
+  "raw_page": "raw/part-06/page-0148.json",
+  "raw_page_sha256": "9c5f5d03645e27824992cbe7c2a7fd75ca5e9ce896779023b7ecb1fa921e9f36",
+  "raw_text": "Table 6.2.14: Description of Seismic Zones",
+  "repair_evidence": {
+    "first_reader": "Codex",
+    "independent_review": null,
+    "manifest_entry_sha256": "cc1f366958a3c92b887ed15848cf7c9aae78231a6e7e75742800884c70c32b5d",
+    "method": "source_visual_transcription_or_crop_selection",
+    "source_visual_evidence": {
+      "path": "reports/asset-repair-review/part06-page0148.png",
+      "sha256": "c266b1298d21d72bd1d5efc5653347865c5f6d93ef4d18d489022f0b74acfc17"
+    }
+  },
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p0148-l0002-56f2577bbda5.png",
+    "pdf_page": 148,
+    "pixel_bbox": [
+      372,
+      288,
+      1464,
+      819
+    ],
+    "pixels": [
+      1092,
+      531
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "ae9eeac5bf8888e1833690cf80606b24baecc25b4a082a7162ca1e419e01eb28",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    124,
+    96,
+    488,
+    273
+  ],
+  "source_segments": [],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.4.3"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        126.11967,
+        111.41712,
+        149.69141,
+        121.37712
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        151.80079,
+        111.41712,
+        180.10462,
+        121.37712
+      ],
+      "text": "6.2.14:"
+    },
+    {
+      "bbox": [
+        182.28227,
+        111.41712,
+        231.15756,
+        121.37712
+      ],
+      "text": "Description"
+    },
+    {
+      "bbox": [
+        233.29059,
+        111.41712,
+        241.58145,
+        121.37712
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        243.60939,
+        111.41712,
+        275.48119,
+        121.37712
+      ],
+      "text": "Seismic"
+    },
+    {
+      "bbox": [
+        277.57729,
+        111.41712,
+        302.73121,
+        121.37712
+      ],
+      "text": "Zones"
+    },
+    {
+      "bbox": [
+        134.1599,
+        126.77911,
+        162.92255,
+        135.69311
+      ],
+      "text": "Seismic"
+    },
+    {
+      "bbox": [
+        382.6798,
+        126.77911,
+        411.44245,
+        135.69311
+      ],
+      "text": "Seismic"
+    },
+    {
+      "bbox": [
+        430.1998,
+        126.77911,
+        458.96245,
+        135.69311
+      ],
+      "text": "Seismic"
+    },
+    {
+      "bbox": [
+        462.83852,
+        126.77911,
+        481.57976,
+        135.69311
+      ],
+      "text": "Zone"
+    },
+    {
+      "bbox": [
+        253.0799,
+        131.69911,
+        285.88339,
+        140.61311
+      ],
+      "text": "Location"
+    },
+    {
+      "bbox": [
+        139.1999,
+        136.73911,
+        157.94114,
+        145.65311
+      ],
+      "text": "Zone"
+    },
+    {
+      "bbox": [
+        380.1598,
+        136.73911,
+        414.04562,
+        145.65311
+      ],
+      "text": "Intensity"
+    },
+    {
+      "bbox": [
+        431.3998,
+        136.73911,
+        478.60627,
+        145.65333
+      ],
+      "text": "CoefficientZ,"
+    },
+    {
+      "bbox": [
+        145.9199,
+        153.65911,
+        150.84887,
+        162.57311
+      ],
+      "text": "1"
+    },
+    {
+      "bbox": [
+        175.7999,
+        153.65911,
+        229.24269,
+        162.57311
+      ],
+      "text": "Southwestern"
+    },
+    {
+      "bbox": [
+        231.35785,
+        153.65911,
+        247.56455,
+        162.57311
+      ],
+      "text": "part"
+    },
+    {
+      "bbox": [
+        249.59716,
+        153.65911,
+        285.43115,
+        162.57311
+      ],
+      "text": "including"
+    },
+    {
+      "bbox": [
+        287.51577,
+        153.65911,
+        316.09865,
+        162.57311
+      ],
+      "text": "Barisal,"
+    },
+    {
+      "bbox": [
+        318.1147,
+        153.65911,
+        347.29782,
+        162.57311
+      ],
+      "text": "Khulna,"
+    },
+    {
+      "bbox": [
+        388.6798,
+        153.65911,
+        405.1657,
+        162.57311
+      ],
+      "text": "Low"
+    },
+    {
+      "bbox": [
+        447.3598,
+        153.65911,
+        464.16834,
+        162.57311
+      ],
+      "text": "0.12"
+    },
+    {
+      "bbox": [
+        175.7999,
+        160.3443,
+        178.55765,
+        169.3443
+      ],
+      "text": "J"
+    },
+    {
+      "bbox": [
+        178.55765,
+        165.65911,
+        205.46054,
+        174.57311
+      ],
+      "text": "essore,"
+    },
+    {
+      "bbox": [
+        207.47649,
+        165.65911,
+        240.54878,
+        174.57311
+      ],
+      "text": "Rajshahi"
+    },
+    {
+      "bbox": [
+        145.9199,
+        180.65901,
+        150.84887,
+        189.57301
+      ],
+      "text": "2"
+    },
+    {
+      "bbox": [
+        175.7999,
+        180.65901,
+        200.48252,
+        189.57301
+      ],
+      "text": "Lower"
+    },
+    {
+      "bbox": [
+        202.55886,
+        180.65901,
+        230.64907,
+        189.57301
+      ],
+      "text": "Central"
+    },
+    {
+      "bbox": [
+        232.55782,
+        180.65901,
+        246.97529,
+        189.57301
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        248.99712,
+        180.65901,
+        302.91986,
+        189.57301
+      ],
+      "text": "Northwestern"
+    },
+    {
+      "bbox": [
+        305.03491,
+        180.65901,
+        321.24161,
+        189.57301
+      ],
+      "text": "part"
+    },
+    {
+      "bbox": [
+        323.15425,
+        180.65901,
+        358.98824,
+        189.57301
+      ],
+      "text": "including"
+    },
+    {
+      "bbox": [
+        378.3598,
+        180.65901,
+        415.4603,
+        189.57301
+      ],
+      "text": "Moderate"
+    },
+    {
+      "bbox": [
+        447.3598,
+        180.65901,
+        464.16834,
+        189.57301
+      ],
+      "text": "0.20"
+    },
+    {
+      "bbox": [
+        175.7999,
+        192.65901,
+        211.94256,
+        201.57301
+      ],
+      "text": "Noakhali,"
+    },
+    {
+      "bbox": [
+        213.95851,
+        192.65901,
+        240.26151,
+        201.57301
+      ],
+      "text": "Dhaka,"
+    },
+    {
+      "bbox": [
+        242.27746,
+        192.65901,
+        267.98048,
+        201.57301
+      ],
+      "text": "Pabna,"
+    },
+    {
+      "bbox": [
+        269.99643,
+        192.65901,
+        305.65905,
+        201.57301
+      ],
+      "text": "Dinajpur,"
+    },
+    {
+      "bbox": [
+        307.675,
+        192.65901,
+        315.94052,
+        201.57301
+      ],
+      "text": "as"
+    },
+    {
+      "bbox": [
+        317.99459,
+        192.65901,
+        334.20529,
+        201.57301
+      ],
+      "text": "well"
+    },
+    {
+      "bbox": [
+        336.23421,
+        192.65901,
+        344.50012,
+        201.57301
+      ],
+      "text": "as"
+    },
+    {
+      "bbox": [
+        175.7999,
+        204.65901,
+        229.24269,
+        213.57301
+      ],
+      "text": "Southwestern"
+    },
+    {
+      "bbox": [
+        231.3599,
+        204.65901,
+        257.00243,
+        213.57301
+      ],
+      "text": "corner"
+    },
+    {
+      "bbox": [
+        259.07886,
+        204.65901,
+        294.91285,
+        213.57301
+      ],
+      "text": "including"
+    },
+    {
+      "bbox": [
+        296.87749,
+        204.65901,
+        342.70168,
+        213.57301
+      ],
+      "text": "Sundarbans"
+    },
+    {
+      "bbox": [
+        175.7999,
+        214.3442,
+        181.62082,
+        223.3442
+      ],
+      "text": "U"
+    },
+    {
+      "bbox": [
+        145.9199,
+        219.65901,
+        150.84887,
+        228.57301
+      ],
+      "text": "3"
+    },
+    {
+      "bbox": [
+        181.67971,
+        219.65901,
+        199.88255,
+        228.57301
+      ],
+      "text": "pper"
+    },
+    {
+      "bbox": [
+        201.839,
+        219.65901,
+        229.92911,
+        228.57301
+      ],
+      "text": "Central"
+    },
+    {
+      "bbox": [
+        231.83786,
+        219.65901,
+        246.25533,
+        228.57301
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        248.27726,
+        219.65901,
+        302.19991,
+        228.57301
+      ],
+      "text": "Northwestern"
+    },
+    {
+      "bbox": [
+        304.31507,
+        219.65901,
+        320.52176,
+        228.57301
+      ],
+      "text": "part"
+    },
+    {
+      "bbox": [
+        322.4344,
+        219.65901,
+        358.26827,
+        228.57301
+      ],
+      "text": "including"
+    },
+    {
+      "bbox": [
+        383.9998,
+        219.65901,
+        409.94071,
+        228.57301
+      ],
+      "text": "Severe"
+    },
+    {
+      "bbox": [
+        447.3598,
+        219.65901,
+        464.16834,
+        228.57301
+      ],
+      "text": "0.28"
+    },
+    {
+      "bbox": [
+        175.7999,
+        231.65901,
+        233.18177,
+        240.57301
+      ],
+      "text": "Brahmanbaria,"
+    },
+    {
+      "bbox": [
+        235.19772,
+        231.65901,
+        270.74052,
+        240.57301
+      ],
+      "text": "Sirajganj,"
+    },
+    {
+      "bbox": [
+        272.63659,
+        231.65901,
+        305.71928,
+        240.57301
+      ],
+      "text": "Rangpur"
+    },
+    {
+      "bbox": [
+        145.9199,
+        246.65901,
+        150.84887,
+        255.57301
+      ],
+      "text": "4"
+    },
+    {
+      "bbox": [
+        175.7999,
+        246.65901,
+        227.20274,
+        255.57301
+      ],
+      "text": "Northeastern"
+    },
+    {
+      "bbox": [
+        229.3179,
+        246.65901,
+        245.52459,
+        255.57301
+      ],
+      "text": "part"
+    },
+    {
+      "bbox": [
+        247.55721,
+        246.65901,
+        283.27122,
+        255.57301
+      ],
+      "text": "including"
+    },
+    {
+      "bbox": [
+        285.35584,
+        246.65901,
+        310.9393,
+        255.57301
+      ],
+      "text": "Sylhet,"
+    },
+    {
+      "bbox": [
+        373.9199,
+        246.65901,
+        391.9635,
+        255.57301
+      ],
+      "text": "Very"
+    },
+    {
+      "bbox": [
+        394.0798,
+        246.65901,
+        419.90074,
+        255.57301
+      ],
+      "text": "Severe"
+    },
+    {
+      "bbox": [
+        447.3598,
+        246.65901,
+        464.16834,
+        255.57301
+      ],
+      "text": "0.36"
+    },
+    {
+      "bbox": [
+        175.7999,
+        258.65901,
+        227.18201,
+        267.57301
+      ],
+      "text": "Mymensingh,"
+    },
+    {
+      "bbox": [
+        229.19796,
+        258.65901,
+        265.99923,
+        267.57301
+      ],
+      "text": "Kurigram"
+    }
+  ],
+  "text_offset": 0,
+  "transcription": {
+    "caption": "Table 6.2.14: Description of Seismic Zones",
+    "headers": [
+      "Seismic Zone",
+      "Location",
+      "Seismic Intensity",
+      "Seismic Zone Coefficient, Z"
+    ],
+    "notes_in_selected_region": [],
+    "rows": [
+      [
+        "1",
+        "Southwestern part including Barisal, Khulna, Jessore, Rajshahi",
+        "Low",
+        "0.12"
+      ],
+      [
+        "2",
+        "Lower Central and Northwestern part including Noakhali, Dhaka, Pabna, Dinajpur, as well as Southwestern corner including Sundarbans",
+        "Moderate",
+        "0.20"
+      ],
+      [
+        "3",
+        "Upper Central and Northwestern part including Brahmanbaria, Sirajganj, Rangpur",
+        "Severe",
+        "0.28"
+      ],
+      [
+        "4",
+        "Northeastern part including Sylhet, Mymensingh, Kurigram",
+        "Very Severe",
+        "0.36"
+      ]
+    ],
+    "scope": "caption and four source rows; original spellings retained; independent review pending",
+    "units": {
+      "coefficient": "dimensionless; applicability and PGA definition remain in clause 2.5.4.2"
+    }
+  },
+  "transcription_status": "visual_transcription_pending_independent_review",
+  "units": null
+}

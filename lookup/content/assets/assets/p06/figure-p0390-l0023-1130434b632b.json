@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    136.42798,
+    516.8551,
+    475.51366,
+    525.8552
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 2,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 23,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.5.1:at:pdf-0390-line-0023-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.5.1",
+  "official_reference_id": "bnbc:2020:p06:figure:6.5.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 390,
+  "raw_line_sha256": "b7825ba99ee08d6726ac1cdfa68c0e1a701c5679adcf2f12698cb5498f57df92",
+  "raw_page": "raw/part-06/page-0390.json",
+  "raw_page_sha256": "6c50bffc6ead2c05b3d6cecfc4fe5e711f7a7e11f4446d9f677c85cf56255d48",
+  "raw_text": "Figure 6.5.1 Effects of relative humidity, age of loading and section thickness upon creep",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0390-l0023-1130434b632b.png",
+    "pdf_page": 390,
+    "pixel_bbox": [
+      409,
+      954,
+      1427,
+      1578
+    ],
+    "pixels": [
+      1018,
+      624
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "756eb6fcdf53a84bdab25b683f04cd3b9d68bdae1da98c40549cd7c4dbcc69c2",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    136.42798,
+    318.0,
+    475.51366,
+    525.8552
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:5:clause:5.13.4"
+  ],
+  "text_offset": 0
+}

@@ -1,0 +1,36 @@
+- [5.16.3.12 · Piping and conduit shall be so fabricated and installed that cutting,](../records/04/042acb844b512b09bcf661033e4ea05559b16c1bd50166b54212fc3c8166c370.json) · PDF 397
+- [5.16.4 · Construction Joints](../records/f2/f2780e7a9d3e56094687426e2edc3b9c77b2486dcc3628147569ceec954b9862.json) · PDF 397
+- [5.16.4.1 · Surface of concrete construction joints shall be cleaned and laitance](../records/92/92584c2ddcf6c673243cffba4ed541cea5d9eeadbadc3fa21dd27464f8a9c216.json) · PDF 397
+- [5.16.4.2 · Immediately before new concrete is placed, all construction joints shall](../records/67/675b09e337c16db5fb0789424fcfbd9c41ae3d1ec48760ccd03052daaa5f9f0f.json) · PDF 397
+- [5.16.4.3 · Construction joints shall be so made and located as not to impair the](../records/e4/e41a19cd6a0a971e4a4e7cc58c4588e87579dcff48479c6482aa298778e6ab79.json) · PDF 397
+- [5.16.4.4 · Construction joints in floors shall be located within the middle third of](../records/4e/4e111028b953ec4c24ff7e6e9da55ea32b4d5213dcdc38d791a36f926adc11ef.json) · PDF 397
+- [5.16.4.5 · Beams, girders, or slabs supported by columns or walls shall not be cast](../records/62/6233cce2d6de1a1267b8fd665790ef25808aa86d88289b8c02935c25771bf3fd.json) · PDF 397
+- [5.16.4.6 · Beams, girders, haunches, drop panels and capitals shall be placed](../records/3c/3c378516870ad9b57151be0f15e678ada15dda8725ca78920b0f70c4d86508e9.json) · PDF 397
+- [5.17 · Shotcrete](../records/33/33314ba997e32f2af360de2413a3905ce4347c7ffb1c6aa9d87dfd6c7cc0ce7b.json) · PDF 397
+- [5.17.1 · General](../records/cb/cba92619a9b07bad363f728d6d592d7b5f623b254f8769c54a8a2d614c9d4bfc.json) · PDF 397
+- [5.17.2 · Proportions and Materials](../records/7c/7ca6b240486a63925d542299ea977971569eab3643922ac3a8537afcade7463d.json) · PDF 398
+- [5.17.3 · Aggregate](../records/d0/d083ef3e199157b09d664ad4192586d4c27952afccdb091b7d2b8b40715ade62.json) · PDF 398
+- [5.17.4 · Reinforcement](../records/70/700c83488b659c381c46062f73dd569c469079869917023475fc520c430d5405.json) · PDF 398
+- [5.17.5 · Preconstruction Tests](../records/c6/c6839337881b3f9c4cf7aa58e9500f548db48815aa7c8865f67c6b3439cc7d31.json) · PDF 398
+- [5.17.6 · Rebound](../records/3b/3b4c4b78ab05b83369b689344685f4b57ce2e8887f7aff47caaeb7233b928db4.json) · PDF 398
+- [5.17.7 · Joints](../records/b5/b5a48c4ce4ddcc170fcac9120fa24655d9e7958f7f6e344b15183a27654e3911.json) · PDF 399
+- [5.17.8 · Damage](../records/85/85acba5ebf82c6819f12da4232d5122fe6e786bbffce26e6418e751dc57ddccb.json) · PDF 399
+- [5.17.9 · Curing](../records/2e/2e7365fad694e1721b71572f571bf6533637d90ff1561a236b996665865a19c9.json) · PDF 399
+- [5.17.10 · Strength Test](../records/b6/b6a76e0a4e7a88146867f27b441880ac6cda3f465fcd294687ead66f5b3addc6.json) · PDF 399
+- [5.17.11 · Inspections](../records/75/755ea2f49aeb710cab91b3b10fbaba9e49f44a7ed910da389fb669ef9db89158.json) · PDF 400
+- [5.17.11.1 · Inspection during placement](../records/24/24fba98a05c58f878b7f5cb390e15b5f6bde09579525d842f2458aaf4788ff48.json) · PDF 400
+- [5.17.11.2 · Visual examination for structural soundness of in-place shotcrete](../records/e0/e0da01253e20ab10c0d018aa693c51d12608a93c3d865d85bac178a0a5368bd9.json) · PDF 400
+- [5.17.12 · Equipment](../records/bc/bcb7bac09230a34082772cfc270c340cec2419314a7348b8bc39ab163f1caf82.json) · PDF 400
+- [6.1 · Analysis and Design - General Considerations](../records/ed/edad598bbea83c5dc55a078c6381db4ca3b53e8eea5773e9e1515e0d9bff5481.json) · PDF 401
+- [6.1.1 · Definitions](../records/cb/cba4997fc67659cb3dcaa9435cd03cb6688b9e00ebe3375db0b39bb542ee53a1.json) · PDF 401
+- [6.1.2 · Notation and Symbols](../records/2c/2cc2b4472378511eb02b81fe22cbf8658f265cb9c8b836aefd7b0baee57f1d4d.json) · PDF 405
+- [6.1.3 · General](../records/dc/dcfd3cd15f49db38c9462f2dc891f512dc066f65666fb9533e186ba0ea941829.json) · PDF 423
+- [6.1.3.1 · Members shall be designed for adequate strength in accordance with the](../records/52/5214157992f30fb51e0f750d64b037a2063ddc304822db674107a856b1028431.json) · PDF 423
+- [6.1.3.2 · Design of reinforced concrete members using Working Stress Design](../records/21/21136dc5ac6166e85a58c74f256640c2265052cee9a2192a3cac1b66ee080158.json) · PDF 423
+- [6.1.3.3 · Structures and structural members shall be designed to have design](../records/ca/ca28fda19e2e6b8a059102c487de78e97ab15113412c7c31e6b4f79f80942125.json) · PDF 423
+- [6.1.3.4 · Members shall also meet all the other requirements of this Code to](../records/d1/d16a36648457a4e2e90c1c2ae75456a53bade45e155b7874b4826f8cdac0158a.json) · PDF 423
+- [6.1.3.5 · Design strength of reinforcement represented by the values of (cid:6)(cid:8) and](../records/ce/ce3e2ad32516608dddfc435623c508c7d3da22d650cf3e7901d05d536e4c2420.json) · PDF 423
+- [6.1.3.6 · For structural concrete, (cid:6)(cid:2) shall not be less than 17 MPa. No maximu](../records/25/2599f52e4a00296b99e1e39175b968e0b576ffb92a0fae62b3f14a665eb7f8f0.json) · PDF 423
+- [6.1.4 · Loading](../records/29/290ed28f50927e765fba74511e43c3feec71fff7676448df7baf5da1fb23c5eb.json) · PDF 423
+- [6.1.4 · Methods of Analysis](../records/8a/8a0cdb6a029f6b06866db9a84dbf3f304db98ce6c1550fa8e6be4981b5477c90.json) · PDF 423
+- [6.1.4.1 · Members of frames or continuous construction (beams or one-way](../records/b3/b3802fb676d472cdd6fa4bd8a3dd6ee8e47bf83f94d256327e62ae049083b479.json) · PDF 423

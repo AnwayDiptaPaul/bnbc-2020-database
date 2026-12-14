@@ -1,0 +1,42 @@
+# steel-design
+
+- [Requirements for FR moment connections](../records/21/212bda73465277b6713ceb4b4a479c249a7b33ad62725a6a7da9d96bad1a9221.json) · `bnbc:2020:p06:chapter:10:clause:10.20.11.2.1`
+- [Requirements for galvanized members](../records/49/49905b82072442f37a2430f26e59136940d908b470e173d81497a804a83b13c1.json) · `bnbc:2020:p06:chapter:10:clause:10.13.4.11`
+- [Requirements for PR moment connections](../records/a2/a261e9768fd82b402b2dba077918bf0d9ce7eb78feb60f37abcdf7bd6aa9549d.json) · `bnbc:2020:p06:chapter:10:clause:10.20.11.2.2`
+- [Restrained construction](../records/6c/6ca9d4aae53db6c681594c694f87d9e05745c65b374a7b47d9a4ae49f724e4d2.json) · `bnbc:2020:p06:chapter:10:clause:10.18.3.2`
+- [Revisions to the design drawings and specifications](../records/3e/3eb80162bfb871291fdcd5653db9361fc6f3998ceb89a103c6fc85195b9ac2ad.json) · `bnbc:2020:p06:chapter:10:clause:10.13.1.6`
+- [Round HSS](../records/d0/d02dbe44d46c671ac6355cdb6c7aa987b8bf5a56c098477c7091971c756b8ac7.json) · `bnbc:2020:p06:chapter:10:clause:10.6.8`
+- [Round HSS](../records/5f/5f4d97820fc246f21c054257a6cec16ab74361cb03d3f784c58aecce646bd3ad.json) · `bnbc:2020:p06:chapter:10:clause:10.7.6`
+- [Scope](../records/18/18fc16e164015b18e2459266f5fe5368ab651d8c33a99560d65b65576b064422.json) · `bnbc:2020:p06:chapter:10:clause:10.1.1`
+- [Scope](../records/36/36b08ca130275f53fd57417f67b5552097089ea21708ed3ba6877c332ffb8a62.json) · `bnbc:2020:p06:chapter:10:clause:10.20.1`
+- [Scope](../records/11/11e6938465654ec90f1ff0d18b863edeaa1cb3192e2bbc3225bf632756ad95fb.json) · `bnbc:2020:p06:chapter:10:clause:10.20.10.1`
+- [Scope](../records/d4/d41abf071e7c714487fa8a8427986c5f4cd80736062aff1cda3633b7943d9fc3.json) · `bnbc:2020:p06:chapter:10:clause:10.20.11.1`
+- [Scope](../records/a4/a4735486f8bba13ca12332dd588597c011401ec8feea9b4776f665908e5f0587.json) · `bnbc:2020:p06:chapter:10:clause:10.20.12.1`
+- [Scope](../records/b2/b2d2be480753f87b59a24cce8d73338458051d628e8b829af5e14964553cb4be.json) · `bnbc:2020:p06:chapter:10:clause:10.20.13.1`
+- [Scope](../records/79/799478dcfb38a8b5ae66251a34510035cfda22cf39e8b5606ac6889f2db0042b.json) · `bnbc:2020:p06:chapter:10:clause:10.20.14.1`
+- [Scope](../records/27/27509210c9ad6ae887d13cb1ee6728a16c30f84472de222fd073f23eec31d659.json) · `bnbc:2020:p06:chapter:10:clause:10.20.15.1`
+- [Scope](../records/ec/eca67507e021f603fd65fb006070c7b5b9917533832ffaa6097f233d0ced2601.json) · `bnbc:2020:p06:chapter:10:clause:10.20.16.1`
+- [Scope](../records/9f/9fac78a226891e255c117ae907da5b4c414f51c7d343374a5e2b0b12b0c43bb4.json) · `bnbc:2020:p06:chapter:10:clause:10.20.17.1`
+- [Scope](../records/f1/f1728beab804bce3d0eaa4e7c2c25ad8be7ebf04340b3af430bf58f8c78bc387.json) · `bnbc:2020:p06:chapter:10:clause:10.20.18.1`
+- [Scope](../records/bf/bfcbc4fec4aae90862415be04521b4337b34936d58b1e2a6d0e1ab9b33d7253c.json) · `bnbc:2020:p06:chapter:10:clause:10.20.7.1`
+- [Scope](../records/13/135ed9e518e5e877ed92218edaa95d2f06cef6d448b79806123865230b5bd69c.json) · `bnbc:2020:p06:chapter:10:clause:10.20.8.1`
+- [Scope](../records/93/9340f19a5eb4f9295dfb9b05df0216a3f37a12e76e1956b02d206d3cc3a2af0e.json) · `bnbc:2020:p06:chapter:10:clause:10.20.9.1`
+- [Second-order analysis by amplified first-order elastic analysis](../records/33/335594405ef3ab905bba9b2fd7c93064161d3c6eea74bc482b6ee745e5aadff0.json) · `bnbc:2020:p06:chapter:10:clause:10.3.2.1.2`
+- [Serviceability evaluation](../records/f0/f02fe7dc62ac6595117102ba797e2f7bf322aa24b60a4f27a447c72172c9441c.json) · `bnbc:2020:p06:chapter:10:clause:10.9.3.3`
+- [Serviceability evaluation](../records/91/91304691d98319a797aee13ea119a33d5052b02ab84eaa927c78e05b7d6bbb61.json) · `bnbc:2020:p06:chapter:10:clause:10.9.4.2`
+- [Shear strength](../records/86/86a4bc9a3abd05049330fe1cb0a125399128c6e90cd3cf79accd05e1e4ea2631.json) · `bnbc:2020:p06:chapter:10:clause:10.20.15.2.2`
+- [Shear strength](../records/08/0830c70efb3e672b7f3a77aa2dda8470741a556ea6606829b66387e313816cb5.json) · `bnbc:2020:p06:chapter:10:clause:10.20.17.2.1`
+- [Shear strength](../records/ca/ca1b854b78239f37376ab34da020c6f4528556cc0ea33db25082190397c01953.json) · `bnbc:2020:p06:chapter:10:clause:10.20.9.3.1`
+- [Shop and Erection Drawings](../records/7c/7c6adc84341bf72b824181b4146d0a02c54e7fe987921b8999afcd71f3b252c3.json) · `bnbc:2020:p06:chapter:10:clause:10.13.2`
+- [Shop and/or erection drawings not furnished by the fabricator](../records/30/309bef02ba1cb39a2e1555f31a94d0d906c1cb1630734a2621f7525bdc32382b.json) · `bnbc:2020:p06:chapter:10:clause:10.13.2.5`
+- [Shop drawings](../records/77/77ce9d5fbf008a44eb54ea5581fe343fb6438865804d1bc2a8a29b41dda4a1b4.json) · `bnbc:2020:p06:chapter:10:clause:10.20.5.2`
+- [Shop Painting](../records/58/58bad2613143e603999acf156900420ebfcaa2439c42f58f7c30fade8c681ab6.json) · `bnbc:2020:p06:chapter:10:clause:10.13.5`
+- [Simple connection](../records/90/906ba885bcecbedb89f4b1d84c8dcd34fa5fc149452dc2d7780b4e6ff1eb9788.json) · `bnbc:2020:p06:chapter:10:clause:10.10.1.2`
+- [Simple connection](../records/e5/e585a76371113ed0c585c8c5ba2d39ed25aafc4928a3f089630720c6a471433a.json) · `bnbc:2020:p06:chapter:10:clause:10.2.3.6.1`
+- [Simplified Design for Ponding](../records/64/643f1f78ef2e88116a8a09278b9fc09c836a6d2342acf70c4c9894ee9b678807.json) · `bnbc:2020:p06:chapter:10:clause:10.16.1`
+- [Single Angle](../records/4c/4c8f76dbb85bc46338eb9e719319e07f8557af6aa5355cb497619f7cc123ad54.json) · `bnbc:2020:p06:chapter:10:clause:10.6.10`
+- [Single Angle Compression Members](../records/62/62e8fac00e55b16e68375e1ac436ea08953feff5631d5c24c8b35feb06878c5d.json) · `bnbc:2020:p06:chapter:10:clause:10.5.5`
+- [Single Angles](../records/11/1168df31f9cc2fa46c43be0044797abeec99557bd2fa613ced7244556974537c.json) · `bnbc:2020:p06:chapter:10:clause:10.7.4`
+- [Size and use of holes](../records/89/898feec74276328006b3e8c8ee2a0557b4e50881bc4eedded638bf717c93fdf3.json) · `bnbc:2020:p06:chapter:10:clause:10.10.3.2`
+- [Slender unstiffened elements, Q](../records/8f/8f9fd8325d19d35ab2477bdb7e20ad5b32de139117b67e90de24e40a17551fb0.json) · `bnbc:2020:p06:chapter:10:clause:10.5.7.1`
+- [Slender unstiffened elements, Q](../records/60/608da7f2424644e4ff75765af8652cba161d683cc50e792edefd4855b064db48.json) · `bnbc:2020:p06:chapter:10:clause:10.5.7.2`

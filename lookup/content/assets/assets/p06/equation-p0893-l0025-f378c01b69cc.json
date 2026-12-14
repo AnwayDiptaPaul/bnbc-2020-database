@@ -1,0 +1,253 @@
+{
+  "bbox": [
+    444.36289,
+    404.8616,
+    486.07529,
+    414.8216
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 25,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.230:at:pdf-0893-line-0025",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.230",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.230",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 893,
+  "raw_line_sha256": "52416aad4a3ccb9737f232779f77d3f339728bb811c57106e15a5ebe7f430cc2",
+  "raw_page": "raw/part-06/page-0893.json",
+  "raw_page_sha256": "bd669a16c8f09814757d90bf395b4cd13a32fa1e4b951e5f4463b8aba5b2fc88",
+  "raw_text": "(6.10.230)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        285.9603,
+        303.9506,
+        349.97284,
+        314.8706
+      ],
+      "line": 20,
+      "text": "(cid:22)(cid:2) ž((cid:22)−2(cid:18))"
+    },
+    {
+      "bbox": [
+        125.99405,
+        316.5416,
+        486.03181,
+        326.5016
+      ],
+      "line": 21,
+      "text": "For the limit state of shear yielding of the chord in the gap, available strength shall be"
+    },
+    {
+      "bbox": [
+        125.99394,
+        333.7016,
+        486.06423,
+        343.6616
+      ],
+      "line": 22,
+      "text": "checked in accordance with Sec 10.7. This limit state need only be checked if the chord is"
+    },
+    {
+      "bbox": [
+        125.99394,
+        350.9816,
+        169.76391,
+        360.9416
+      ],
+      "line": 23,
+      "text": "not square."
+    },
+    {
+      "bbox": [
+        125.99394,
+        374.2616,
+        394.22396,
+        384.2216
+      ],
+      "line": 24,
+      "text": "For the limit state of local yielding due to uneven load distribution,"
+    },
+    {
+      "bbox": [
+        444.36289,
+        404.8616,
+        486.07529,
+        414.8216
+      ],
+      "line": 25,
+      "text": "(6.10.230)"
+    },
+    {
+      "bbox": [
+        197.99987,
+        415.9538,
+        360.61731,
+        427.4738
+      ],
+      "line": 26,
+      "text": "H(cid:11) = %(cid:2)(cid:18)(cid:2)Î22(cid:2)+(cid:22)(cid:2) +(cid:9)(cid:7)F(cid:3) −4(cid:18)(cid:2)Ï"
+    },
+    {
+      "bbox": [
+        241.19887,
+        437.0216,
+        375.4297,
+        446.9816
+      ],
+      "line": 27,
+      "text": "(LRFD) (ASD)"
+    },
+    {
+      "bbox": [
+        197.9992,
+        448.4306,
+        346.51896,
+        458.9906
+      ],
+      "line": 28,
+      "text": "{ =0.95 Ω=1.58"
+    },
+    {
+      "bbox": [
+        125.99227,
+        454.6616,
+        155.12083,
+        464.6216
+      ],
+      "line": 29,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        444.36326,
+        487.4215,
+        486.07524,
+        497.3815
+      ],
+      "line": 30,
+      "text": "(6.10.231)"
+    },
+    {
+      "bbox": [
+        236.40037,
+        491.4937,
+        245.72684,
+        499.5337
+      ],
+      "line": 31,
+      "text": "(cid:20)Ê"
+    },
+    {
+      "bbox": [
+        197.9992,
+        498.9937,
+        354.48731,
+        510.1537
+      ],
+      "line": 32,
+      "text": "(cid:9)(cid:7)F(cid:3) = » ß ½ð %(cid:18)/( %(cid:2)(cid:18)(cid:2))ò(cid:22)(cid:2) — (cid:22)(cid:2)"
+    },
+    {
+      "bbox": [
+        234.72057,
+        504.9337,
+        247.53201,
+        512.9737
+      ],
+      "line": 33,
+      "text": "¯ ±"
+    },
+    {
+      "bbox": [
+        239.52043,
+        508.4833,
+        242.57965,
+        514.9633
+      ],
+      "line": 34,
+      "text": "›"
+    },
+    {
+      "bbox": [
+        125.99322,
+        521.1415,
+        438.68498,
+        531.1015
+      ],
+      "line": 35,
+      "text": "This limit state need only be checked if the branch is not square or ."
+    },
+    {
+      "bbox": [
+        394.19966,
+        532.5505,
+        436.39872,
+        543.1105
+      ],
+      "line": 36,
+      "text": "(cid:22)/(cid:18) ž15"
+    },
+    {
+      "bbox": [
+        125.99123,
+        550.6615,
+        393.77105,
+        560.6215
+      ],
+      "line": 37,
+      "text": "10.11.2.3.4 Branches with axial loads in overlapped K-connections"
+    },
+    {
+      "bbox": [
+        125.99132,
+        574.7815,
+        485.98991,
+        584.7415
+      ],
+      "line": 38,
+      "text": "For overlapped K-connections, the design strength of the branch, or the allowable"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0893-l0025-f378c01b69cc.png",
+    "pdf_page": 893,
+    "pixel_bbox": [
+      367,
+      1142,
+      1506,
+      1293
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "55c367142f8653703abe0c2a5a4cbfb12ff30ac0a0b88e1c0ee1022a3ea1b30e",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    380.8616,
+    501.84,
+    430.8216
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.11.2.3.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

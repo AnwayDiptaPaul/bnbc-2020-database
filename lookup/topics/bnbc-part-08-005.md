@@ -1,0 +1,31 @@
+# bnbc-part-08
+
+- [Alternative simple procedure of pipe size computation has also been explained](../records/5d/5da7f1e730a141309786462234ee00617b04341e3953632afd3af2806ff299c1.json) · `bnbc:2020:p08:appendix:O:clause:O.10`
+- [Determine the number and types of fixture that will be required on the basis of](../records/f7/f71c9136397eed8aa403a6e23c282a4d3a2bca94e8554da03e7ef22b347b887b.json) · `bnbc:2020:p08:appendix:O:clause:O.2`
+- [Figure 8.I.2 Figure 8.I.2 Liveliness of a Room as a Function of its Volume and Total Absorption](../records/ba/ba72782689b4efcd2cec3ba1ed770fbbb7891affcf1c857b40d7df7117c123dc.json) · `bnbc:2020:p08:figure:8.I.2:at:pdf-0463-line-0011-char-0000`
+- [Figure 8.J.1 Figure 8.J.1 Speech Privacy Analysis Sheet](../records/aa/aaef407e36293ccfd866af1fe018a0cde869c13016bb45a1794aced8b7a81bf4.json) · `bnbc:2020:p08:figure:8.J.1:at:pdf-0464-line-0005-char-0000`
+- [Figure 8.O.10 Figure 8.O.10 Friction loss in copper pipe](../records/bc/bc09a9b78e6987bc60372760190c9083d74a391b9df6a1fbe4e520ad50e534dd.json) · `bnbc:2020:p08:figure:8.O.10:at:pdf-0487-line-0003-char-0000`
+- [Figure 8.O.2(a) Figure 8.O.2(a) Direct connection of roof storage tank with public water main](../records/53/53a3c7e061d2ce356709637ff52f68af7763a2a804971499a2d6b3baff29c0e0.json) · `bnbc:2020:p08:figure:8.O.2(a):at:pdf-0477-line-0003-char-0000`
+- [Figure 8.O.2(b) Figure 8.O.2(b) System incorporating balancing roof tank and direct water main connection](../records/01/010db3c55948c3ffda7735f1ab5c096e36f304fe4f4f0c84a8b2f58933adebea.json) · `bnbc:2020:p08:figure:8.O.2(b):at:pdf-0478-line-0002-char-0000`
+- [Figure 8.O.2(c) Figure 8.O.2(c) System incorporating underground tank](../records/b8/b830f63edca0bee620ba205c1e3357b5ac621a628b83e986fc275e5acfa528dc.json) · `bnbc:2020:p08:figure:8.O.2(c):at:pdf-0479-line-0002-char-0000`
+- [Figure 8.O.3(a) Figure 8.O.3(a) Zoning floors (5) by intermediate tanks supplied by OH storage tank](../records/a0/a04160d4da4d38c569bfdb249616170765fa586f283903f7d3be969b1a6044e0.json) · `bnbc:2020:p08:figure:8.O.3(a):at:pdf-0480-line-0002-char-0000`
+- [Figure 8.O.3(b) Figure 8.O.3(b) Zoning floors (5) by intermediate tanks supplied by independent pumps](../records/c5/c51ddd66aa77f10747820c755a4746a5a7a2adc396ce1ccca73eeccab38cb0de.json) · `bnbc:2020:p08:figure:8.O.3(b):at:pdf-0481-line-0002-char-0000`
+- [Figure 8.O.4 Figure 8.O.4 Hazen-Williams nomograph with roughness coefficient, C = 100](../records/ba/ba19d6806405e0601dc9a1f76a2ce80f5bdd39f6f91152645679fb10b5b19460.json) · `bnbc:2020:p08:figure:8.O.4:at:pdf-0484-line-0002-char-0000`
+- [Figure 8.O.5 Figure 8.O.5 Friction loss through taps and tees](../records/79/79a13dc06d75d5c19e3549ba0bf10cd2f74b4c2c36038ca81aeed6f8a22a937c.json) · `bnbc:2020:p08:figure:8.O.5:at:pdf-0485-line-0002-char-0000`
+- [Figure 8.O.6 Figure 8.O.6 Loss of pressure through disc - type meter in kPa](../records/d8/d8d67a20cb060cb611155dcd2e7ef05f4eda5f7534f401b6a174809a701125b4.json) · `bnbc:2020:p08:figure:8.O.6:at:pdf-0485-line-0003-char-0000`
+- [Figure 8.O.7 Figure 8.O.7 Friction loss in fairly rough pipe](../records/ca/ca188abcbd89a7b4d4fdc468292a14718f4e505627c392bd4995055c6e63c141.json) · `bnbc:2020:p08:figure:8.O.7:at:pdf-0486-line-0002-char-0000`
+- [Figure 8.O.8 Figure 8.O.8 Friction loss in rough pipe](../records/21/21c838c0a4119cd8631d33c583cc393097e857be628350ab2459ad991ffd9096.json) · `bnbc:2020:p08:figure:8.O.8:at:pdf-0486-line-0003-char-0000`
+- [Figure 8.O.9 Figure 8.O.9 Friction loss in fairly smooth pipe](../records/a3/a32c3073d844d3fcccd9e1e3cd0eefd20cc37249b03bca975268a8f6f9acb11e.json) · `bnbc:2020:p08:figure:8.O.9:at:pdf-0487-line-0002-char-0000`
+- [Figure U.1 Figure U.1 Catchment area of flat roof and surface wall](../records/5a/5a2b5ce4dfd55637ed3dcbae98c4d9308e86a59e43b12278d7df7e16b8721564.json) · `bnbc:2020:p08:figure:U.1:at:pdf-0494-line-0011-char-0000`
+- [numbered asset context · bnbc:2020:p08:figure:8.D.2](../records/cd/cdf43a2012603848f0b7d62be98506af1586f16885805eb2169b4f960bd77e2c.json) · `grids:bnbc:2020:p08:figure:8.D.2`
+- [numbered asset context · bnbc:2020:p08:figure:8.F.1](../records/9d/9d9e2125f6fd4c2995cc8caa8d683f3d70f706386883babaa1c4823ddf090d81.json) · `grids:bnbc:2020:p08:figure:8.F.1`
+- [numbered asset context · bnbc:2020:p08:figure:8.I.1](../records/27/272e0ce5fef1c215b0443724f3f29c3f5614df04f7874674c280fe9d8e775d93.json) · `grids:bnbc:2020:p08:figure:8.I.1`
+- [numbered asset context · bnbc:2020:p08:table:8.E.1](../records/f4/f4a06708cacc69f993930127ba72377a3f9f360604d217abaecf99ece14d74da.json) · `grids:bnbc:2020:p08:table:8.E.1`
+- [numbered asset context · bnbc:2020:p08:table:8.K.1](../records/6d/6db30b64df3aa9a332244a61e75af7b5e26c40c9bbe7a065d96301d1b5f0bc82.json) · `grids:bnbc:2020:p08:table:8.K.1`
+- [The average pressure drop in kPa per meter of equivalent pipe length may be](../records/4b/4b74a5611a9d09b3b10bff569365aa90a33f9cd30b9b41929ff978937bc14c8f.json) · `bnbc:2020:p08:appendix:O:clause:O.8`
+- [The demand weight of different fixture units may be computed in terms of water](../records/1a/1a9ebf588b8f4a595e7c599b5dc38d4b198ecf5c88c9eea746dd09415e16a961.json) · `bnbc:2020:p08:appendix:O:clause:O.3`
+- [The equivalent length of the main lines, risers and branches will be determined.](../records/35/35ce1bcf2eecfc8866f7322e1be53d90495b35b41dbbec644877ed974b97d34d.json) · `bnbc:2020:p08:appendix:O:clause:O.5`
+- [The minimum pressure required at different fixtures to produce adequate flow](../records/ba/baca782af2f99cc1ffcf3f291321d6e32bd47e0f2f263f452a583c3ff68049a0.json) · `bnbc:2020:p08:appendix:O:clause:O.7`
+- [The pipe size may also be estimated from Figures 8.0.5 to 8.0.10 for different](../records/a7/a79af380337392ea51f3cd9265b7e9dcb0cfd2505b6dc23d54885ac67ea06928.json) · `bnbc:2020:p08:appendix:O:clause:O.9`
+- [The pressure loss through water meter may be determined on the basis of their](../records/ce/ce62f9be3ecb2361d07ce6dcde24839062cbef840df652179d617ab2a15e3529.json) · `bnbc:2020:p08:appendix:O:clause:O.6`
+- [The sketch of the main lines, risers and branches serving different fixtures will](../records/6f/6fee029a1ad7eb66dd0e15a0b927fed3a55fbf437c33bc6bfbb410d9c435512e.json) · `bnbc:2020:p08:appendix:O:clause:O.1`

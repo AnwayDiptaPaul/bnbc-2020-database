@@ -1,0 +1,36 @@
+- [2.3.1 · The following occupancies shall not be required to designate as a separated](../records/b3/b3802bc8f6e3cc16a0afa57c87f8d9b4036722e0e608103fe334112304ddb7d5.json) · PDF 55
+- [2.3.2 · Forms of Occupancy Separations](../records/3b/3b21db221162fc5b96fe7a0078afa068b3062808e8ccb3207fc7417c71ea4a92.json) · PDF 56
+- [2.3.3 · Types of Occupancy Separation](../records/46/463374f0c54489171440a4aa8adbc044aa33695602031b14636f76a86908b281.json) · PDF 56
+- [2.4 · GENERAL REQUIREMENTS OF ALL OCCUPANCIES](../records/37/370520925020f016a4d1097ee9a3474226d3bc3424b8cd8b35b9a64be8dfcef0.json) · PDF 57
+- [2.4.1 · Location on Property](../records/0c/0c51430c1a9afe51024c7997fb9da54a834d69619380e750a7a12466261c55ef.json) · PDF 57
+- [2.4.1.1 · All plots for building construction shall have access to a public road from at](../records/81/81763091f1dcfe925166c75b1864d5e35b0798154d108ddff8a9cb0e51963501.json) · PDF 57
+- [2.4.1.2 · Fire separation distance shall be measured from the face of peripheral wall of a](../records/82/821a573869400ab51cf9aa1fb893633ffffc39dfec0c94df0cb4669cb10a36f5.json) · PDF 58
+- [2.4.1.3 · The exterior walls of a building shall have a fire resistance and opening](../records/69/698ffe73ed8ce716e4f1fa5e5c81a218381b12f2114276ee9d16780e32236633.json) · PDF 58
+- [2.4.1.4 · Any outward projected elements from the peripheral wall of a building line](../records/c9/c9ebf955d072728ee143caa92263d8ba9f1b45d82109beaf52e106b68dea7182.json) · PDF 58
+- [2.4.1.5 · When openings in exterior walls are required to be protected due to distance](../records/d9/d9fd1f2fd66f116e86cfd6aeebc32476781d9bd504f4e31a2f3efc97ef57470b.json) · PDF 58
+- [2.4.1.6 · Dwellings separation walls in semi-detached or row type development shall](../records/b4/b44174cb579a8459a37360f466e153143e8e6406063b13613829a37b78c88026.json) · PDF 58
+- [2.4.2 · Allowable Floor Areas](../records/ad/ad2cce99e60046f9ad8600252dd127267c298453d7025fd43ae61bacfd5831e0.json) · PDF 58
+- [2.4.2.1 · The total area of the building shall comply with Sec 1.8.3 Chapter 1 of this](../records/57/5788be817ec99b6b17992255d7c29035fc96151cef3bbaec398d753f4bd24528.json) · PDF 58
+- [2.4.2.2 · The floor area of the mezzanines shall be included in the area of the respective](../records/da/da00c3fa45dfd35ef0f4cddefec81dde3936945a9a97bc656e2b89c7a66182ac.json) · PDF 58
+- [2.4.2.3 · Floor area calculation shall be divided in to two: (a) All Floor areas at and](../records/84/84f8207c2e68c76c822b5b2ce1478628f0fe3bb8dad482c761167c5f55c9ed5c.json) · PDF 58
+- [2.4.3 · Permitted Types of Construction](../records/5a/5ad72fc7552f51b68d97076a5a9723524b4611c59eba051b973eb33b50f3b50b.json) · PDF 59
+- [2.4.3.1 · The types of construction for any occupancy shall conform to the](../records/b8/b8acb1ec3b27d1b63128f43ba06fdcb5dbef8d92991d68b94e0d302d27c99e4c.json) · PDF 59
+- [2.4.3.2 · Common walls in semi-detached or row type development shall not have any](../records/e4/e4fc3eeacf10fdc3ae4b3e63a5bdedf21c2df014137e00c2dc575c22038165e1.json) · PDF 59
+- [2.4.3.3 · Ground floor or basement of a building used for car parking and utilities within](../records/49/498dd9f0453370a1811ecd17e54d6e6aa6ba366211e0a88b31dc6411fa87e1a8.json) · PDF 59
+- [2.4.3.4 · Entry lobbies, mechanical and electrical rooms and other similar uses](../records/ad/adbd76c0e0fe02737f0406ad98f7f41b8753671248777bde8f04140ffb22f33a.json) · PDF 59
+- [2.4.4 · General Provision for High-Rise Buildings](../records/9c/9c619ca6645e4cab59450ffa7fa601cf31b558f3d2f936b9ddb91824538a59b8.json) · PDF 60
+- [2.4.4.1 · Maintenance and inspection](../records/bb/bb370c115719d8cd53bc8e14dc9f9c878583e45b4d1e3923b33b7b8d1f72e3ca.json) · PDF 60
+- [2.4.4.2 · Type of construction](../records/d2/d2b6364e829c6b66954a7112ac2f6162d5907c48ca948b72fd8aab310fcc5112.json) · PDF 60
+- [2.4.4.3 · Fire detection, alarm, evacuation and extinguishment system](../records/66/666c43f58f2bf535be7c605d5b47ae3b40eb518547ed323feb30d43cff12fe07.json) · PDF 60
+- [2.4.5 · Helipads](../records/e7/e759c51b1649076a0adf06d0381a14abd9c9298e6961ad0fa7d006c3248146e6.json) · PDF 61
+- [2.4.5.1 · General](../records/29/293ba49b17617ef674e605db019c07561b75777b70ec31e2d1771a6b733bc16c.json) · PDF 61
+- [2.4.5.2 · Size](../records/3e/3e83d65acaa6ba3a679b489289115fb19ca3fff2146bb36913c729f196b914b6.json) · PDF 61
+- [2.4.5.3 · Construction](../records/c6/c6ca6c25245110fc2f8019c9ab89a58ce906d2f60bf17c753bfcf8d60bd6a51b.json) · PDF 61
+- [2.4.5.4 · Aviation approval](../records/58/58ec9156ee2d65530eafd9efdc6d9bfba280db4ccd02a1cb6417e7d050805b54.json) · PDF 61
+- [2.4.6 · Universal Accessibility](../records/96/96fb7047cc9bd04e97359fd1aae77871bcb1ead97fa6afbe0a9f5eb315496796.json) · PDF 61
+- [2.4.6.1 · All Building (except Occupancies G, H, M and J) shall have universal](../records/57/57e67b0a2759aa6c82863f4cb01f525fe1073c50d4f018ae20952bb54fe202e8.json) · PDF 61
+- [2.4.6.2 · Buildings have universal accessibility shall have accessible egress system.](../records/d1/d1fc9f71ebc6a32869486c724ed5e0df24155b26adce80d8c6f6b869623a2b24.json) · PDF 61
+- [2.5 · Requirements For Occupancy A- Residential Buildings](../records/9c/9c788dee3ef8caadf155d0591df56f2af188f279eb7ab1c823b6b59716fe9f07.json) · PDF 61
+- [2.5.1 · Construction, Height and Allowable Area](../records/79/799e25497cbadc3b8ab33ec51d6bbccfaab330f726faa7f9f7142cc0cabbef8a.json) · PDF 61
+- [2.5.1.1 · Buildings or parts thereof classified as Occupancy A shall be limited to the](../records/f4/f4c6ab0bebe6102ab3a97b60a47f421fbb1fcbfc6c0685eda75b330ce42d556e.json) · PDF 61
+- [2.5.1.2 · Walls and floors separating dwelling units in the same building shall not be](../records/3a/3a915ca714e8b004e25914c7db0106c30c6440e5f64fbe09706026a0f2f74b67.json) · PDF 61

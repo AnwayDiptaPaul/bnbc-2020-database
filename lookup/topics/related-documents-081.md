@@ -1,0 +1,42 @@
+# related-documents
+
+- [6.1.2.3 জলকেন্দ্রিক পার্ক (Water based Park)](../records/06/06f029ea8a338fbe696190e68ab3c81ffa16f613359c7ec073e399e98d0f734d.json) · `dap:2022-2035:v1:pdf:0321:region:002`
+- [6.1.3 বর্জ্য ব্যবস্থাপনা](../records/7d/7defe52bde74a403e24dcb4a7688b4ba421db12f0da49b599621ce67168363b6.json) · `dap:2022-2035:v1:pdf:0327`
+- [6.1.3 বর্জ্য ব্যবস্থাপনা](../records/c8/c85c1866468ee01a18b144a3b4f650adfaa0ce210ceacce7cc82d58507e256cf.json) · `dap:2022-2035:v1:pdf:0327:region:000`
+- [6.1.3.1 কঠিন বর্জ্য ব্যবস্থাপনা](../records/b3/b3cb28d50ebf7ed651d0e39cc1df168eb470c739522c1d2f133a33b65b766913.json) · `dap:2022-2035:v1:pdf:0327:region:003`
+- [6.1.3.2 বিকেন্দ্রীভূ ত প�ৌরসভাভিত্তিক পয়�োবর্জ্য ব্যবস্থাপনা](../records/e4/e46c66d60231a01557eab5619ddf781ec88a33764d2e19b8de37977ded419340.json) · `dap:2022-2035:v1:pdf:0329`
+- [6.1.3.2 বিকেন্দ্রীভূ ত প�ৌরসভাভিত্তিক পয়�োবর্জ্য ব্যবস্থাপনা](../records/36/36c85a40d25c3f8aae0fe1decf26dc23699b1ed33444458e25e737ca7e31de09.json) · `dap:2022-2035:v1:pdf:0329:region:000`
+- [6.1.4 জলাবদ্ধতা নিরসনে এলাকাভিত্তিক জলধারণ (Retention/Detention) অবকাঠাম�ো](../records/96/96bc31ae4ff9c1f8e78ccfd9ba1be4c11e39db4277666428a42b3099ee86d3e8.json) · `dap:2022-2035:v1:pdf:0333`
+- [6.1.4 জলাবদ্ধতা নিরসনে এলাকাভিত্তিক জলধারণ (Retention/Detention) অবকাঠাম�ো](../records/58/58ae5eb9cbe818d278dd2802e35ee131a0c3770a53bc814fe997e364bb17f394.json) · `dap:2022-2035:v1:pdf:0333:region:000`
+- [6.11 প্রস্তাবিত অযান্ত্রিক পরিবহন নেটওয়ার্ক](../records/44/44dfb2e2b603291245eaad097abb27c3018224d5a603f57a9e41f63c3781e4f1.json) · `dap:2022-2035:v1:pdf:0348`
+- [6.11 প্রস্তাবিত অযান্ত্রিক পরিবহন নেটওয়ার্ক](../records/ac/ac64a250da6a65ffdc7fda8cb7d420fdef9ed6d82eedd9012f5d2bc3e2b24daa.json) · `dap:2022-2035:v1:pdf:0348:region:001`
+- [6.16 প্রস্তাবিত বাস টার্মিনাল এবং ডিপ�োর জন্য নির্ধারিত সম্ভাব্য স্থানসমূ হ](../records/83/8321819203fff836d64cfeee13a4c43ba960090b9684c197caeead6b6e97dd09.json) · `dap:2022-2035:v1:pdf:0358`
+- [6.16 প্রস্তাবিত বাস টার্মিনাল এবং ডিপ�োর জন্য নির্ধারিত সম্ভাব্য স্থানসমূ হ](../records/be/bef8f22620ba8e36a27e6d1f6cd1f309a60ac84ee7aafa3c557eea3cbae9f736.json) · `dap:2022-2035:v1:pdf:0358:region:001`
+- [6.18 বিশদ অঞ্চল পরিকল্পনায় প্রস্তাবিত রাস্তা](../records/dc/dc5035dbc29396638c5438f7180851a441150531d0c3bc3aab4392a2a38b1967.json) · `dap:2022-2035:v1:pdf:0362`
+- [6.18 বিশদ অঞ্চল পরিকল্পনায় প্রস্তাবিত রাস্তা](../records/81/81119c3a74841ad5fed21f582849084819e3dd6ba98e05a7d349653b2800efa8.json) · `dap:2022-2035:v1:pdf:0362:region:001`
+- [6.2 ঢাকা মহানগর এলাকায় বিদ্যমান পার্ক ও খেলার মাঠ](../records/36/36dab62dd2c12d361073127e7d846a864a85c3406be82b029b667a1e11c90f52.json) · `dap:2022-2035:v1:pdf:0320`
+- [6.2 ঢাকা মহানগর এলাকায় বিদ্যমান পার্ক ও খেলার মাঠ](../records/a0/a08a25fd7f55bc2bfd1b9fcc813ea320869b492dd871367c1c06a03b4e390a75.json) · `dap:2022-2035:v1:pdf:0320:region:001`
+- [6.2 পরিবহন ও য�োগায�োগ](../records/fa/fa69fb8d3a5ec39529b979f534146a113af14c23ef92d0dc2efb21b7c611aaac.json) · `dap:2022-2035:v1:pdf:0337`
+- [6.2 পরিবহন ও য�োগায�োগ](../records/0a/0a6f600dff75d77e9c1af9300095e3aa8ed76e98dac70727439f35453f3ae803.json) · `dap:2022-2035:v1:pdf:0337:region:000`
+- [6.2.1 · 6.2.1 হালনাগাদকৃ ত স্ট্র্যাটেজিক ট্রান্সপ�োর্ট প্ল্যান (2015-2035) এর পর্যাল�োচনা](../records/07/074b35973b2ab3a2075245921845c7ab8ce64202668e0c951135065007824749.json) · `dap:2022-2035:v1:pdf:0337:region:001:native-heading:000`
+- [6.2.1 · কাজী নজরুল ইসলাম অ্যাভিনিউয়ে সামগ্রিক তু লনা:](../records/21/21a27bb0937498bd1109e70b9af75153e9bb03208c99f7a8326d548b6cf557fc.json) · `dap:2022-2035:v1:pdf:0337:region:001:native-heading:050`
+- [6.2.1 · খ গণপরিবহন ও ব্যক্তিগত গাড়ি: ঢাকার তুলনামূলক প্রেক্ষাপট](../records/57/5764713100ba702a3709dc69aca69ed4546bb208e4493c72111be2233ff36c10.json) · `dap:2022-2035:v1:pdf:0337:region:001:native-heading:039`
+- [6.2.1 · মিরপু র র�োডের সামগ্রিক তু লনা:](../records/5a/5aa9d6d9cde07806e6a6418b385229f9b255d7a6482f8dbf90acac9bb90df4dc.json) · `dap:2022-2035:v1:pdf:0337:region:001:native-heading:041`
+- [6.2.1 · রাজউক পরিকল্পনা এলাকায় ২০ ফু ট বা ২০ ফু টের কম প্রস্থের বিদ্যমান রাস্তা](../records/8c/8c4a2bea90b9e84507b3ff98be19c0f50099bd2202639d954d38bf20cb4838ea.json) · `dap:2022-2035:v1:pdf:0337:region:001:native-heading:036`
+- [6.2.1 · রাজউক পরিকল্পনা এলাকায় ৫ ফু ট বা ৫ ফু টের কম প্রস্থের বিদ্যমান রাস্তা](../records/6e/6e51af225677c95c295eea1addda8118fd15bbb50112cc061ab9d2e207201b11.json) · `dap:2022-2035:v1:pdf:0337:region:001:native-heading:030`
+- [6.2.1 · রাজউক পরিকল্পনা এলাকায় ৮ ফু ট বা ৮ ফু টের কম প্রস্থের বিদ্যমান রাস্তা](../records/65/650a39bc653e26b79a41fda3f42aeaecf1817dc01ad57e015a4bf9445de4dc71.json) · `dap:2022-2035:v1:pdf:0337:region:001:native-heading:033`
+- [6.2.1 · সাতমসজিদ র�োডের সামগ্রিক তু লনা](../records/4d/4d19ae3519a7171131da0edda0468d4256d66d6c8641a0e0542e9bc18e9b9d3d.json) · `dap:2022-2035:v1:pdf:0337:region:001:native-heading:046`
+- [6.2.1 হালনাগাদকৃ ত স্ট্র্যাটেজিক ট্রান্সপ�োর্ট প্ল্যান (2015-2035) এর পর্যাল�োচনা](../records/33/337976ccd39d2943e69667d0a590bde16d2154565fb0135dca04422357178a20.json) · `dap:2022-2035:v1:pdf:0337:region:001`
+- [6.2.2.2 পথচারী ও অযান্ত্রিক যান চলাচল ব্যবস্থা](../records/58/58ee4a3b09eebeffca32bdf01b6b7fef5cbce6e23e3460074b35b25ec409f417.json) · `dap:2022-2035:v1:pdf:0346:region:004`
+- [6.2.2.3 · (Unit: USD & Million)](../records/e5/e5cb746e1234e32e29fb88e8e2ffc3db62384c94241c7d3b3d6ea2173965f99b.json) · `dap:2022-2035:v1:pdf:0350:region:000:native-heading:028`
+- [6.2.2.3 · i. ব্যয়বহুলতা](../records/46/469ea183f3a3cd868e2de75383906732aec15778595c7c3fb94d163a2fba16a1.json) · `dap:2022-2035:v1:pdf:0350:region:000:native-heading:025`
+- [6.2.2.3 · ii. বাস্তবায়ন সময়কাল](../records/1f/1f9dc374e907280ad405432cb51f55a8188536262288154dec820be45de21bcf.json) · `dap:2022-2035:v1:pdf:0350:region:000:native-heading:033`
+- [6.2.2.3 · iii. ম�োডাল শেয়ার (বিভিন্ন পরিবহন ব্যবস্থা ভ্রমণের যত শতাংশ বহন করে)](../records/a6/a6825268145dd1b841764fcd67af3d0ca1b1d7a1b057718bb836a924f1e77dda.json) · `dap:2022-2035:v1:pdf:0350:region:000:native-heading:035`
+- [6.2.2.3 · iv. অবকাঠাম�োগত ব্যয়, মূ লধন ব্যয়, পরিচালনা এবং রক্ষণাবেক্ষণ ব্যয়](../records/cf/cf02cdaa4423d1195454754d8cbc0e50f9847f69a4ef4dd7a50286e2a91eb6a8.json) · `dap:2022-2035:v1:pdf:0350:region:000:native-heading:048`
+- [6.2.2.3 · v. MRT/BRT যাত্রা সাশ্রয়ী কী?](../records/c5/c5c85a4236bf492846a8332d5b3f5f63c86772a1aa9d1422453704e743e09637.json) · `dap:2022-2035:v1:pdf:0350:region:000:native-heading:052`
+- [6.2.2.3 · vi. সামগ্রিক পরিকল্পনা](../records/34/349cf980a7d35793cb6419d84c3a2a42283e50025550b638774748e32cca6069.json) · `dap:2022-2035:v1:pdf:0350:region:000:native-heading:056`
+- [6.2.2.3 · এম আর টি এবং বি আর টি রুট](../records/54/5415c8b4c76b50b2932f48fb358744ec6f3c74f1c2fe2ffbbe65c95e3a3ef5bb.json) · `dap:2022-2035:v1:pdf:0350:region:000:native-heading:020`
+- [6.2.2.3 · খ এমআরটি/বিআরটি লাইন](../records/56/564136b0facfa500409a2d87d244a306ddfa1db227a4c7e59a6918daadf03935.json) · `dap:2022-2035:v1:pdf:0350:region:000:native-heading:016`
+- [6.2.2.3 · গ MRT লাইন বাস্তবায়নে গুরুত্বপূর্ণ বিবেচনাসমূহ](../records/6b/6b49e8c704af2949ea9a8878dc582051ac7022caf6ee228d7f7ab3ad53a4de20.json) · `dap:2022-2035:v1:pdf:0350:region:000:native-heading:023`
+- [6.2.2.3 · প্রেক্ষাপট](../records/d5/d51b758ef67a6a544627b9ed8f866bcda18cbf9969ef94498ef433506dc84a98.json) · `dap:2022-2035:v1:pdf:0350:region:000:native-heading:002`
+- [6.2.2.3 · হবেন।](../records/bf/bfd676295858428acbf70782d6346e7267a4e4ce6261424a85dcfa59b72cbd16.json) · `dap:2022-2035:v1:pdf:0350:region:000:native-heading:012`

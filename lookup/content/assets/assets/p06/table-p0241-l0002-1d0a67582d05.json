@@ -1,0 +1,503 @@
+{
+  "bbox": [
+    125.9999,
+    97.3104,
+    486.09195,
+    107.8704
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 2,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.3.2:at:pdf-0241-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.3.2",
+  "official_reference_id": "bnbc:2020:p06:table:6.3.2",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 241,
+  "raw_line_sha256": "5d7606ea1050aadacb3aa8b2db7aa714e99ed7c6d166df0df1b4f7e88a6e3206",
+  "raw_page": "raw/part-06/page-0241.json",
+  "raw_page_sha256": "515cf898f700496b5bc570d2ea72363a6845262d981b6f3126fd81b3fda0b794",
+  "raw_text": "Table 6.3.2: Engineering Classification of Soils (Criteria for Assigning Group",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p0241-l0002-1d0a67582d05.png",
+    "pdf_page": 241,
+    "pixel_bbox": [
+      361,
+      237,
+      1506,
+      465
+    ],
+    "pixels": [
+      1145,
+      228
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "b40cd255c5f6c0aef55d1f52c818df8e0808f07b6b3b681dfa37ea57a778baa9",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    79.3104,
+    501.84,
+    154.8567
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:3:clause:3.5.3"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        214.6751,
+        79.3104,
+        249.67517,
+        83.8923
+      ],
+      "text": "evsjv‡`k"
+    },
+    {
+      "bbox": [
+        252.96102,
+        79.3104,
+        281.41336,
+        83.8923
+      ],
+      "text": "†M‡RU,"
+    },
+    {
+      "bbox": [
+        284.64322,
+        79.3104,
+        319.6894,
+        83.8923
+      ],
+      "text": "AwZwi³,"
+    },
+    {
+      "bbox": [
+        323.04502,
+        79.3104,
+        355.57699,
+        83.8923
+      ],
+      "text": "†deªæqvwi"
+    },
+    {
+      "bbox": [
+        358.80055,
+        79.3104,
+        372.12519,
+        83.8923
+      ],
+      "text": "11,"
+    },
+    {
+      "bbox": [
+        375.36522,
+        79.3104,
+        397.25666,
+        83.8923
+      ],
+      "text": "2021"
+    },
+    {
+      "bbox": [
+        460.93831,
+        79.3104,
+        485.93412,
+        83.8923
+      ],
+      "text": "3289"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.3104,
+        151.79978,
+        107.8704
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        155.99988,
+        97.3104,
+        180.49981,
+        107.8704
+      ],
+      "text": "6.3.2:"
+    },
+    {
+      "bbox": [
+        184.67007,
+        97.3104,
+        239.49957,
+        107.8704
+      ],
+      "text": "Engineering"
+    },
+    {
+      "bbox": [
+        243.70975,
+        97.3104,
+        304.53005,
+        107.8704
+      ],
+      "text": "Classification"
+    },
+    {
+      "bbox": [
+        308.74991,
+        97.3104,
+        317.41968,
+        107.8704
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        321.71002,
+        97.3104,
+        342.60999,
+        107.8704
+      ],
+      "text": "Soils"
+    },
+    {
+      "bbox": [
+        346.79014,
+        97.3104,
+        386.49951,
+        107.8704
+      ],
+      "text": "(Criteria"
+    },
+    {
+      "bbox": [
+        390.71169,
+        97.3104,
+        404.2715,
+        107.8704
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        408.35153,
+        97.3104,
+        452.26191,
+        107.8704
+      ],
+      "text": "Assigning"
+    },
+    {
+      "bbox": [
+        456.4719,
+        97.3104,
+        486.09195,
+        107.8704
+      ],
+      "text": "Group"
+    },
+    {
+      "bbox": [
+        125.9999,
+        109.3104,
+        163.93951,
+        119.8704
+      ],
+      "text": "Symbols"
+    },
+    {
+      "bbox": [
+        166.5547,
+        109.3104,
+        183.57491,
+        119.8707
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        186.11478,
+        109.3107,
+        216.49472,
+        119.8707
+      ],
+      "text": "Names"
+    },
+    {
+      "bbox": [
+        219.10974,
+        109.3107,
+        243.0999,
+        119.8707
+      ],
+      "text": "using"
+    },
+    {
+      "bbox": [
+        245.62998,
+        109.3107,
+        297.69959,
+        119.8707
+      ],
+      "text": "Laboratory"
+    },
+    {
+      "bbox": [
+        300.22469,
+        109.3107,
+        323.64462,
+        119.8707
+      ],
+      "text": "Tests"
+    },
+    {
+      "bbox": [
+        326.27964,
+        108.1767,
+        334.46953,
+        119.8707
+      ],
+      "text": "A)"
+    },
+    {
+      "bbox": [
+        138.11983,
+        129.4167,
+        178.58408,
+        136.3767
+      ],
+      "text": "Classification"
+    },
+    {
+      "bbox": [
+        182.042,
+        129.4167,
+        195.08685,
+        136.3767
+      ],
+      "text": "(For"
+    },
+    {
+      "bbox": [
+        196.92276,
+        129.4167,
+        222.54614,
+        136.3767
+      ],
+      "text": "particles"
+    },
+    {
+      "bbox": [
+        224.40411,
+        129.4167,
+        246.4494,
+        136.3767
+      ],
+      "text": "smaller"
+    },
+    {
+      "bbox": [
+        258.84608,
+        129.4167,
+        278.54922,
+        136.3767
+      ],
+      "text": "Group"
+    },
+    {
+      "bbox": [
+        302.9999,
+        129.4167,
+        322.70303,
+        136.3767
+      ],
+      "text": "Group"
+    },
+    {
+      "bbox": [
+        324.48095,
+        129.4167,
+        341.96601,
+        136.3767
+      ],
+      "text": "Name"
+    },
+    {
+      "bbox": [
+        343.80023,
+        129.2607,
+        346.83597,
+        133.8207
+      ],
+      "text": "B"
+    },
+    {
+      "bbox": [
+        388.07994,
+        129.4167,
+        422.51483,
+        136.3767
+      ],
+      "text": "Laboratory"
+    },
+    {
+      "bbox": [
+        424.32169,
+        129.4167,
+        464.90582,
+        136.3767
+      ],
+      "text": "Classification"
+    },
+    {
+      "bbox": [
+        137.88028,
+        137.4567,
+        151.46323,
+        144.4167
+      ],
+      "text": "than"
+    },
+    {
+      "bbox": [
+        153.12136,
+        137.4567,
+        160.07503,
+        144.4167
+      ],
+      "text": "75"
+    },
+    {
+      "bbox": [
+        162.00244,
+        137.4567,
+        173.54932,
+        144.4167
+      ],
+      "text": "mm"
+    },
+    {
+      "bbox": [
+        175.32305,
+        137.4567,
+        186.62585,
+        144.4167
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        190.20374,
+        137.4567,
+        207.26686,
+        144.4167
+      ],
+      "text": "based"
+    },
+    {
+      "bbox": [
+        209.04468,
+        137.4567,
+        216.38726,
+        144.4167
+      ],
+      "text": "on"
+    },
+    {
+      "bbox": [
+        218.04511,
+        137.4567,
+        246.86874,
+        144.4167
+      ],
+      "text": "estimated"
+    },
+    {
+      "bbox": [
+        257.40583,
+        137.4567,
+        279.85806,
+        144.4167
+      ],
+      "text": "Symbol"
+    },
+    {
+      "bbox": [
+        373.4399,
+        141.8967,
+        396.2742,
+        148.8567
+      ],
+      "text": "Percent"
+    },
+    {
+      "bbox": [
+        422.0398,
+        141.8967,
+        439.76486,
+        148.8567
+      ],
+      "text": "Other"
+    },
+    {
+      "bbox": [
+        441.60077,
+        141.8967,
+        465.59508,
+        148.8567
+      ],
+      "text": "Criteria"
+    },
+    {
+      "bbox": [
+        179.8824,
+        145.3767,
+        204.63678,
+        152.3367
+      ],
+      "text": "weights)"
+    },
+    {
+      "bbox": [
+        369.95953,
+        149.9367,
+        384.20445,
+        154.8567
+      ],
+      "text": "finer"
+    },
+    {
+      "bbox": [
+        386.04029,
+        149.9367,
+        399.62313,
+        154.8567
+      ],
+      "text": "than"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

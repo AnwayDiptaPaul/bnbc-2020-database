@@ -1,0 +1,1204 @@
+{
+  "clean_text": "4380 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nPART VI\nAppendix R\nQualifying Cyclic Tests of Buckling-restrained Braces\nR.1 Scope\nThis Appendix includes requirements for qualifying cyclic tests of individual\nbuckling-restrained braces and buckling-restrained brace subassemblages, when\nrequired in these provisions. The purpose of the testing of individual braces is to\nprovide evidence that a buckling-restrained brace satisfies the requirements for\nstrength and inelastic deformation by these provisions; it also permits the\ndetermination of maximum brace forces for design of adjoining elements. The\npurpose of testing of the brace subassemblage is to provide evidence that the\nbrace-design can satisfactorily accommodate the deformation and rotational demands\nassociated with the design. Further, the subassemblage test is intended to\ndemonstrate that the hysteretic behavior of the brace in the subassemblage is\nconsistent with that of the individual brace elements tested uniaxially.\nAlternative testing requirements are permitted when approved by the engineer of\nrecord and the authority having jurisdiction. This Appendix provides only\nminimum recommendations for simplified test conditions.\nR.2 Symbols\nThe numbers in parentheses after the definition of a symbol refers to the Section\nnumber in which the symbol is first used.\nDeformation quantity used to control loading of the test specimen (total\nbrace end rotation for the subassemblage test specimen; total brace axial\ndeformation for the brace test specimen) (Section R.6).\nValue of deformation quantity, , corresponding to the design story drift\n(Section R.6).\nValue of deformation quantity, , at first significant yield of test specimen\n(Section R.6).\nR.3 Definitions\nBRACE TEST A single buckling-restrained brace element used for\nSPECIMEN laboratory testing intended to model the brace in the\nPrototype.\nDESIGN A set of step-by-step procedures, based on calculation\nMETHODOLOGY or experiment, used to determine sizes, lengths, and details\nin the design of buckling-restrained braces and their\nconnections.\nBNBC 2020 Part VI Appendix",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        144.3599,
+        67.59078,
+        399.50524,
+        78.87078
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            67.59078,
+            399.50524,
+            78.87078
+          ],
+          "font": "XXRQHY+SutonnyMJ",
+          "size": 11.28,
+          "text": "4380evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "XXRQHY+SutonnyMJ",
+          "size": 11.28
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "4380 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        424.91982,
+        91.69405,
+        467.1078,
+        102.07105
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            424.91982,
+            91.69405,
+            467.1078,
+            102.07105
+          ],
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 10.377,
+          "text": "PARTVI"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 10.377
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "PART VI"
+    },
+    {
+      "bbox": [
+        412.55935,
+        104.41405,
+        465.75127,
+        114.79105
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            412.55935,
+            104.41405,
+            465.75127,
+            114.79105
+          ],
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 10.377,
+          "text": "AppendixR"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 10.377
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Appendix R"
+    },
+    {
+      "bbox": [
+        228.12045,
+        117.61406,
+        465.65537,
+        127.99135
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            228.12045,
+            117.61406,
+            465.65537,
+            127.99135
+          ],
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 10.377,
+          "text": "QualifyingCyclicTestsofBuckling-restrainedBraces"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 48,
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 10.377
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "Qualifying Cyclic Tests of Buckling-restrained Braces"
+    },
+    {
+      "bbox": [
+        144.35988,
+        143.01113,
+        201.54696,
+        152.37313
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35988,
+            143.01113,
+            201.54696,
+            152.37313
+          ],
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 9.362,
+          "text": "R.1Scope"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 9.362
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "R.1 Scope"
+    },
+    {
+      "bbox": [
+        144.3599,
+        163.05103,
+        465.65562,
+        172.41303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            163.05103,
+            465.65562,
+            172.41303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "ThisAppendixincludesrequirementsforqualifyingcyclictestsofindividual"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "This Appendix includes requirements for qualifying cyclic tests of individual"
+    },
+    {
+      "bbox": [
+        144.3599,
+        176.25103,
+        465.67418,
+        185.61303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            176.25103,
+            465.67418,
+            185.61303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "buckling-restrainedbracesandbuckling-restrainedbracesubassemblages,when"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "buckling-restrained braces and buckling-restrained brace subassemblages, when"
+    },
+    {
+      "bbox": [
+        144.3599,
+        189.33103,
+        465.79568,
+        198.69303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            189.33103,
+            465.79568,
+            198.69303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "requiredintheseprovisions.Thepurposeofthetestingofindividualbracesisto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "required in these provisions. The purpose of the testing of individual braces is to"
+    },
+    {
+      "bbox": [
+        144.35494,
+        202.53103,
+        465.56269,
+        211.89303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35494,
+            202.53103,
+            465.56269,
+            211.89303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "provideevidencethatabuckling-restrainedbracesatisfiestherequirementsfor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "provide evidence that a buckling-restrained brace satisfies the requirements for"
+    },
+    {
+      "bbox": [
+        144.35891,
+        215.73103,
+        465.51291,
+        225.09303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35891,
+            215.73103,
+            465.51291,
+            225.09303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "strengthandinelasticdeformationbytheseprovisions;italsopermitsthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "strength and inelastic deformation by these provisions; it also permits the"
+    },
+    {
+      "bbox": [
+        144.35891,
+        228.81103,
+        465.51315,
+        238.17303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35891,
+            228.81103,
+            465.51315,
+            238.17303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "determinationofmaximumbraceforcesfordesignofadjoiningelements.The"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "determination of maximum brace forces for design of adjoining elements. The"
+    },
+    {
+      "bbox": [
+        144.35395,
+        242.01103,
+        465.63426,
+        251.37303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35395,
+            242.01103,
+            465.63426,
+            251.37303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "purposeoftestingofthebracesubassemblageistoprovideevidencethatthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "purpose of testing of the brace subassemblage is to provide evidence that the"
+    },
+    {
+      "bbox": [
+        144.35395,
+        255.21103,
+        465.72231,
+        264.57303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35395,
+            255.21103,
+            465.72231,
+            264.57303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "brace-designcansatisfactorilyaccommodatethedeformationandrotationaldemands"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "brace-design can satisfactorily accommodate the deformation and rotational demands"
+    },
+    {
+      "bbox": [
+        144.35891,
+        268.29103,
+        465.7959,
+        277.65303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35891,
+            268.29103,
+            465.7959,
+            277.65303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "associatedwiththedesign.Further,thesubassemblagetestisintendedto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "associated with the design. Further, the subassemblage test is intended to"
+    },
+    {
+      "bbox": [
+        144.35891,
+        281.49103,
+        465.72276,
+        290.85303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35891,
+            281.49103,
+            465.72276,
+            290.85303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "demonstratethatthehystereticbehaviorofthebraceinthesubassemblageis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "demonstrate that the hysteretic behavior of the brace in the subassemblage is"
+    },
+    {
+      "bbox": [
+        144.35891,
+        294.69103,
+        405.87355,
+        304.05303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35891,
+            294.69103,
+            405.87355,
+            304.05303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "consistentwiththatoftheindividualbraceelementstesteduniaxially."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "consistent with that of the individual brace elements tested uniaxially."
+    },
+    {
+      "bbox": [
+        144.35891,
+        312.81103,
+        465.68268,
+        322.17303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35891,
+            312.81103,
+            465.68268,
+            322.17303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "Alternativetestingrequirementsarepermittedwhenapprovedbytheengineerof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "Alternative testing requirements are permitted when approved by the engineer of"
+    },
+    {
+      "bbox": [
+        144.35891,
+        325.05103,
+        465.79284,
+        334.41303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35891,
+            325.05103,
+            465.79284,
+            334.41303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "recordandtheauthorityhavingjurisdiction.ThisAppendixprovidesonly"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "record and the authority having jurisdiction. This Appendix provides only"
+    },
+    {
+      "bbox": [
+        144.35891,
+        337.29103,
+        368.31472,
+        346.65303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35891,
+            337.29103,
+            368.31472,
+            346.65303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "minimumrecommendationsforsimplifiedtestconditions."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 50,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "minimum recommendations for simplified test conditions."
+    },
+    {
+      "bbox": [
+        144.3599,
+        366.33103,
+        212.0726,
+        375.69303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            366.33103,
+            212.0726,
+            375.69303
+          ],
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 9.362,
+          "text": "R.2Symbols"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 9.362
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "R.2 Symbols"
+    },
+    {
+      "bbox": [
+        144.3599,
+        386.37103,
+        465.67836,
+        395.73303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            386.37103,
+            465.67836,
+            395.73303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "ThenumbersinparenthesesafterthedefinitionofasymbolreferstotheSection"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "The numbers in parentheses after the definition of a symbol refers to the Section"
+    },
+    {
+      "bbox": [
+        144.3599,
+        399.57103,
+        299.67709,
+        408.93303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            399.57103,
+            299.67709,
+            408.93303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "numberinwhichthesymbolisfirstused."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "number in which the symbol is first used."
+    },
+    {
+      "bbox": [
+        171.7199,
+        418.29093,
+        465.65296,
+        427.65293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            171.7199,
+            418.29093,
+            465.65296,
+            427.65293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "Deformationquantityusedtocontrolloadingofthetestspecimen(total"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "Deformation quantity used to control loading of the test specimen (total"
+    },
+    {
+      "bbox": [
+        169.79482,
+        431.49093,
+        465.65429,
+        440.85293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.79482,
+            431.49093,
+            465.65429,
+            440.85293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "braceendrotationforthesubassemblagetestspecimen;totalbraceaxial"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "brace end rotation for the subassemblage test specimen; total brace axial"
+    },
+    {
+      "bbox": [
+        169.79878,
+        444.69093,
+        376.47704,
+        454.05293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.79878,
+            444.69093,
+            376.47704,
+            454.05293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "deformationforthebracetestspecimen)(SectionR.6)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 48,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "deformation for the brace test specimen) (Section R.6)."
+    },
+    {
+      "bbox": [
+        169.8005,
+        463.41093,
+        465.65715,
+        472.77293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.8005,
+            463.41093,
+            465.65715,
+            472.77293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "Valueofdeformationquantity,,correspondingtothedesignstorydrift"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "Value of deformation quantity, , corresponding to the design story drift"
+    },
+    {
+      "bbox": [
+        169.7981,
+        476.61093,
+        222.16083,
+        485.97293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.7981,
+            476.61093,
+            222.16083,
+            485.97293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "(SectionR.6)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "(Section R.6)."
+    },
+    {
+      "bbox": [
+        169.79964,
+        495.45093,
+        465.79816,
+        504.81293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.79964,
+            495.45093,
+            465.79816,
+            504.81293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "Valueofdeformationquantity,,atfirstsignificantyieldoftestspecimen"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "Value of deformation quantity, , at first significant yield of test specimen"
+    },
+    {
+      "bbox": [
+        169.79826,
+        508.53093,
+        222.161,
+        517.89293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            169.79826,
+            508.53093,
+            222.161,
+            517.89293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "(SectionR.6)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "(Section R.6)."
+    },
+    {
+      "bbox": [
+        144.3599,
+        538.77093,
+        222.03225,
+        548.13293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            538.77093,
+            222.03225,
+            548.13293
+          ],
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 9.362,
+          "text": "R.3Definitions"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 9.362
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "R.3 Definitions"
+    },
+    {
+      "bbox": [
+        149.3999,
+        558.09093,
+        459.087,
+        567.45293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.3999,
+            558.09093,
+            459.087,
+            567.45293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "BRACETESTAsinglebuckling-restrainedbraceelementusedfor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 54,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "BRACE TEST A single buckling-restrained brace element used for"
+    },
+    {
+      "bbox": [
+        149.3999,
+        570.45093,
+        459.27832,
+        579.81293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.3999,
+            570.45093,
+            459.27832,
+            579.81293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "SPECIMENlaboratorytestingintendedtomodelthebraceinthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "SPECIMEN laboratory testing intended to model the brace in the"
+    },
+    {
+      "bbox": [
+        241.68094,
+        582.57093,
+        280.48131,
+        591.93293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            241.68094,
+            582.57093,
+            280.48131,
+            591.93293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "Prototype."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "Prototype."
+    },
+    {
+      "bbox": [
+        149.3999,
+        600.45093,
+        459.19796,
+        609.81293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.3999,
+            600.45093,
+            459.19796,
+            609.81293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "DESIGNAsetofstep-by-stepprocedures,basedoncalculation"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "DESIGN A set of step-by-step procedures, based on calculation"
+    },
+    {
+      "bbox": [
+        149.3999,
+        612.69093,
+        459.36747,
+        622.05293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.3999,
+            612.69093,
+            459.36747,
+            622.05293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "METHODOLOGYorexperiment,usedtodeterminesizes,lengths,anddetails"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "METHODOLOGY or experiment, used to determine sizes, lengths, and details"
+    },
+    {
+      "bbox": [
+        241.68094,
+        624.93093,
+        459.20771,
+        634.29293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            241.68094,
+            624.93093,
+            459.20771,
+            634.29293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "inthedesignofbuckling-restrainedbracesandtheir"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 46,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "in the design of buckling-restrained braces and their"
+    },
+    {
+      "bbox": [
+        241.68094,
+        637.05093,
+        288.76107,
+        646.41293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            241.68094,
+            637.05093,
+            288.76107,
+            646.41293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "connections."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 12,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "connections."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.00301,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.00301,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIAppendix"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 38,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Appendix"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 1332,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "4380 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021  PART VI Appendix R Qualifying Cyclic Tests of Buckling-restrained Braces R.1 Scope This Appendix includes requirements for qualifying cyclic tests of individual buckling-restrained braces and buckling-restrained brace subassemblages, when required in these provisions. The purpose of the testing of individual braces is to provide evidence that a buckling-restrained brace satisfies the requirements for strength and inelastic deformation by these provisions; it also permits the determination of maximum brace forces for design of adjoining elements. The purpose of testing of the brace subassemblage is to provide evidence that the brace-design can satisfactorily accommodate the deformation and rotational demands associated with the design. Further, the subassemblage test is intended to demonstrate that the hysteretic behavior of the brace in the subassemblage is consistent with that of the individual brace elements tested uniaxially. Alternative testing requirements are permitted when approved by the engineer of record and the authority having jurisdiction. This Appendix provides only minimum recommendations for simplified test conditions. R.2 Symbols The numbers in parentheses after the definition of a symbol refers to the Section number in which the symbol is first used.      Deformation quantity used to control loading of the test specimen (total brace end rotation for the subassemblage test specimen; total brace axial deformation for the brace test specimen) (Section R.6).     Value of deformation quantity,, corresponding to the design story  drift (Section R.6).     Value of deformation quantity, , at first significant yield of test specimen (Section R.6). R.3 Definitions BRACE TEST SPECIMEN  A single buckling-restrained brace element used for laboratory testing intended to model the brace in the Prototype. DESIGN METHODOLOGY  A set of step-by-step procedures, based on calculation or experiment, used to determine sizes, lengths, and details in the design of buckling-restrained braces and their connections. BNBC 2020Part VIAppendix",
+  "raw_text": "4380 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nPART VI\nAppendix R\nQualifying Cyclic Tests of Buckling-restrained Braces\nR.1 Scope\nThis Appendix includes requirements for qualifying cyclic tests of individual\nbuckling-restrained braces and buckling-restrained brace subassemblages, when\nrequired in these provisions. The purpose of the testing of individual braces is to\nprovide evidence that a buckling-restrained brace satisfies the requirements for\nstrength and inelastic deformation by these provisions; it also permits the\ndetermination of maximum brace forces for design of adjoining elements. The\npurpose of testing of the brace subassemblage is to provide evidence that the\nbrace-design can satisfactorily accommodate the deformation and rotational demands\nassociated with the design. Further, the subassemblage test is intended to\ndemonstrate that the hysteretic behavior of the brace in the subassemblage is\nconsistent with that of the individual brace elements tested uniaxially.\nAlternative testing requirements are permitted when approved by the engineer of\nrecord and the authority having jurisdiction. This Appendix provides only\nminimum recommendations for simplified test conditions.\nR.2 Symbols\nThe numbers in parentheses after the definition of a symbol refers to the Section\nnumber in which the symbol is first used.\nDeformation quantity used to control loading of the test specimen (total\nbrace end rotation for the subassemblage test specimen; total brace axial\ndeformation for the brace test specimen) (Section R.6).\nValue of deformation quantity, , corresponding to the design story drift\n(Section R.6).\nValue of deformation quantity, , at first significant yield of test specimen\n(Section R.6).\nR.3 Definitions\nBRACE TEST A single buckling-restrained brace element used for\nSPECIMEN laboratory testing intended to model the brace in the\nPrototype.\nDESIGN A set of step-by-step procedures, based on calculation\nMETHODOLOGY or experiment, used to determine sizes, lengths, and details\nin the design of buckling-restrained braces and their\nconnections.\nBNBC 2020 Part VI Appendix",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

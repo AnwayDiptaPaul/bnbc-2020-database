@@ -1,0 +1,42 @@
+# masonry-design
+
+- [Minimum thickness of different types of wall shall be as given in Table](../records/bb/bbc6cf9d6760e12db3508479e425767634a7031e6c7194fa64c0e21c823e9054.json) · `bnbc:2020:p06:chapter:7:clause:7.9.6.1`
+- [Minimum thickness of load bearing walls](../records/ae/aeb3b5bb4d6574008be52721c33bbcf6e761bb41839e877c47cb34fc543be7ab.json) · `bnbc:2020:p06:chapter:7:clause:7.4.9.1`
+- [Modulus of Elasticity](../records/1d/1d4ba21dab3dcd9e5e64c7c2d0effa58455fda16dc19343840f7fe1c8f819303.json) · `bnbc:2020:p06:chapter:7:clause:7.3.8`
+- [Mortar and Grout](../records/79/795a3129dda574f4ae4933df3b2dabeb55bc92dfed0c613923902cdd788af015.json) · `bnbc:2020:p06:chapter:7:clause:7.2.3`
+- [Mortar joints between masonry and concrete](../records/f5/f5859dfc9924edf6a94aa8f0c18494942cee3deda1b8c5fa3b0538ed7b8394bf.json) · `bnbc:2020:p06:chapter:7:clause:7.8.5.7`
+- [Multi-wythe Walls](../records/b2/b24259c237532cf13cde0404c1a2007e54eb007fd4a8b07f4889f7007a4e18a6.json) · `bnbc:2020:p06:chapter:7:clause:7.4.5.1`
+- [Nonrectangular sections](../records/6a/6a4c50669b4c46ec15599186d04a0ed0b31bfe9eaad047be0a4e83a5b687eb43.json) · `bnbc:2020:p06:chapter:7:clause:7.6.5.2`
+- [Opening in bearing walls](../records/7e/7ea66ec2f593900295ac58399fa18011c2df6c209d31ff2de36302060404d812.json) · `bnbc:2020:p06:chapter:7:clause:7.8.6.1`
+- [Openings](../records/8d/8db9aab3ddce5dad43dec396edeb1c8e7f057b2fb571ce47ad4eba6aa8ee8db0.json) · `bnbc:2020:p06:chapter:7:clause:7.11.4.5`
+- [Parapet wall](../records/6f/6f0a7d84cc76a704ce4d2d3aab90912ba2b7eaebd28cd1d01d0f6afac24b76ee.json) · `bnbc:2020:p06:chapter:7:clause:7.4.9.4`
+- [Pipes and Conduits](../records/f0/f00add9faba6409106dfe6bd4b0aa9bc6be8d4b833ef210ef097bd54fe02ffb6.json) · `bnbc:2020:p06:chapter:7:clause:7.4.7`
+- [Placing Masonry Units](../records/30/302d88a41410e2fe05206e5eae04554368fea87bc1675d579b2bb24b86c42941.json) · `bnbc:2020:p06:chapter:7:clause:7.10.3`
+- [Proper detailing of the tie-beam-to-tie-column connections is a must](../records/c8/c86d7dc58f608a28d34d4fbbe074ee7a8968ab3a0b6de6f1942b1dc97dcc003b.json) · `bnbc:2020:p06:chapter:7:clause:7.11.8.9`
+- [Provisions For High Wind Regions](../records/c8/c80d30e749dc4e6ec18f099612f81653dde2e3975516073ec1035a97a837500a.json) · `bnbc:2020:p06:chapter:7:clause:7.9`
+- [Rectangular elements](../records/b6/b6a96e99c29c3e0d95b6d67b26a1b42e553ba9075e5fda7616f003808b8aba4d.json) · `bnbc:2020:p06:chapter:7:clause:7.6.5.1`
+- [Reinforcement](../records/2b/2b6a11a95f62e96795ba6b08fb7cd13579c7a902db586d63e50d9685b237592b.json) · `bnbc:2020:p06:chapter:7:clause:7.7.2.6`
+- [Reinforcement Placing](../records/a0/a07e4b5f298f4e8d761301c2ce64952698ca9ca95e1637caab6b435f6de29bb0.json) · `bnbc:2020:p06:chapter:7:clause:7.10.5`
+- [Reinforcement Requirements and Details](../records/d2/d25b71f8fba0504a8b3947bacb2f2e8595ab2e6b862d306bbca81ef27a5eec2d.json) · `bnbc:2020:p06:chapter:7:clause:7.6.6`
+- [Required strength](../records/97/9780f00400c0c9447d9ddfaafb720b25a6e7d2cd5f26a54f03e3180f5bcb5104.json) · `bnbc:2020:p06:chapter:7:clause:7.7.2.1`
+- [Reuse of Masonry Units](../records/1c/1c7cf72448b06417d63f25a416ffd5157962bc953f3c9e8fb5e24149e98f52c4.json) · `bnbc:2020:p06:chapter:7:clause:7.3.11`
+- [Scope](../records/f2/f2ac7f374afca958b71625a2fbad78802acf99527aa14d78912d7e8d54e934da.json) · `bnbc:2020:p06:chapter:7:clause:7.1.1`
+- [Shear and Tension on Embedded Anchor Bolts](../records/82/8284ef7e94eb71df594d892107774886a1232543404f1e42113c7693796ba660.json) · `bnbc:2020:p06:chapter:7:clause:7.3.9`
+- [Shear strength](../records/dd/dded396c9afa0568085b0bfa24ae321994ad68c00087a0679e3f1c68c353ccf8.json) · `bnbc:2020:p06:chapter:7:clause:7.7.2.5`
+- [Shear wall](../records/1a/1aff60feaa8b62d71077769bed58c58e520248b353066c2ec345de1666d91112.json) · `bnbc:2020:p06:chapter:7:clause:7.8.5.5`
+- [Slender wall design procedure](../records/28/28baa0fc9108ae58bc3b48fba40dfe065ac59f999c88d3d4141add3e660b8b63.json) · `bnbc:2020:p06:chapter:7:clause:7.7.1.1`
+- [Slenderness ratio](../records/e8/e8ae8da2672b843cc0692fc933f5670991f68dcfd966fa44ebc672b6cc3be23c.json) · `bnbc:2020:p06:chapter:7:clause:7.4.2.5`
+- [Spacing of longitudinal reinforcement](../records/6a/6ad512870a68b16b1d1676327c9da7c938f0107d8973d76268a683f090dbf520.json) · `bnbc:2020:p06:chapter:7:clause:7.6.6.3`
+- [Special lintel beams may be required across larger openings having a](../records/d4/d4f95d7e8c13bd2e7b58c222e8a75a4f6d6b4d54fa8854cc2f1ea98e4a9aec8a.json) · `bnbc:2020:p06:chapter:7:clause:7.11.8.10`
+- [Specified Compressive Strength of Masonry, (cid:23)](../records/64/64a5494acfcb4a49ade514661e52f6946f451a6435315e0be8b6b1b76cf7315c.json) · `bnbc:2020:p06:chapter:7:clause:7.3.2`
+- [Splices](../records/f2/f2cb086c28320c645d22a66b8b059059d73a8c6b5ad4b725e8306050f9f114ec.json) · `bnbc:2020:p06:chapter:7:clause:7.6.6.7`
+- [Stability](../records/29/29ec1ce4fb390ef7ec4bdf307734a711879ccd970a640a1be7e004d741ee8af8.json) · `bnbc:2020:p06:chapter:7:clause:7.4.4`
+- [Stack bond](../records/a9/a9ae8cdd11edcd706381953c6b050802bff3427478325e64b4cc2156a983c033.json) · `bnbc:2020:p06:chapter:7:clause:7.8.4.2`
+- [Stack bond](../records/66/66956fda2bd6719bd7a7f822c57ee42347974a1858005efd7a1baf82a2682990.json) · `bnbc:2020:p06:chapter:7:clause:7.8.5.3`
+- [Stirrups not less than 6 mm in diameter and spaced not more than](../records/8b/8bbbb16bcdb7a836cb85b76f105db9163451186618b42de2943f62817d9b00d9.json) · `bnbc:2020:p06:chapter:7:clause:7.11.8.7`
+- [Storage and Preparation of Construction Materials](../records/68/685ee04839829765134dd12e2add881c772918d1eef66582920436def31078b9.json) · `bnbc:2020:p06:chapter:7:clause:7.10.2`
+- [Strapping, approved framing anchors and mechanical fasteners, bond](../records/15/1546f3fdd195662bee7c62045738c3f5c53d6634a19f2cb623f131b75c6985dd.json) · `bnbc:2020:p06:chapter:7:clause:7.9.8.1`
+- [Strength design](../records/94/94716db85b958cfa75e04b43bb1a78ffb68f658d54d8ec446af2992d7def0d70.json) · `bnbc:2020:p06:chapter:7:clause:7.7.1.2`
+- [Strength Design of Slender Walls and Shear Walls](../records/fa/fa9970e906b055fb5666d2338f925a4a00ba70f9ee85dba28d1e03593b7a894f.json) · `bnbc:2020:p06:chapter:7:clause:7.7`
+- [Strengthening arrangements](../records/fe/fe19b8a4d78e869c34da36f65eb42028ec9177c9bcd0b889f39408272c466ceb.json) · `bnbc:2020:p06:chapter:7:clause:7.8.6.2`
+- [Strengthening of corner and junctions](../records/2f/2fc92b4312e6927de3d7d64f97190b8c9d6c8f668ec86b04d59f16af7b016b5f.json) · `bnbc:2020:p06:chapter:7:clause:7.8.6.4`

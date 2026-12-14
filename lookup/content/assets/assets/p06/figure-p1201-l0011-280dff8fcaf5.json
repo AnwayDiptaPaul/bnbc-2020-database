@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    248.28212,
+    257.0217,
+    363.66292,
+    266.9817
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 11,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.F.6:at:pdf-1201-line-0011-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.F.6",
+  "official_reference_id": "bnbc:2020:p06:figure:6.F.6",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1201,
+  "raw_line_sha256": "7bc0b33c40087f2ffb742a0993fc7cb1eaf0354c5830517e0df78ef13bbf5c10",
+  "raw_page": "raw/part-06/page-1201.json",
+  "raw_page_sha256": "83f6077e54123535dd8e9026b5eb64161378c0f95ef1bae063c19d15f5633b36",
+  "raw_text": "Figure 6.F.6 Concreting by",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1201-l0011-280dff8fcaf5.png",
+    "pdf_page": 1201,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "526a9cbab5d1316766da779e4122fb7d913d8484af9770a7fd23b70272445eb2",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:F:clause:F.10.4"
+  ],
+  "text_offset": 0
+}

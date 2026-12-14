@@ -1,0 +1,36 @@
+- [3.10.4.10 · Selection of factor of safety for bored pile](../records/37/374ce942bd1078751c976a830d0fbf9993e39e600034c51b8f78efe844f88aa2.json) · PDF 299
+- [3.10.4.11 · Group capacity of bored pile](../records/ac/ac3605fa35c5d3babce030517106401fa473db516ecc02dada6e0f84645851ee.json) · PDF 299
+- [3.10.5 · Settlement of Driven and Bored Piles](../records/e6/e60bfd3f1cfc8ac99c5e97d40285c7e204dd06718b4b139e39f8d2bcac0f74a3.json) · PDF 299
+- [3.10.6 · Drilled Shafts/ Drilled Piers](../records/ab/ab9030cba783ec4ab0b8a4e0360ac430d4403d68faecdcdc5a30443e08b76331.json) · PDF 303
+- [3.10.6.1 · Application of drilled shaft](../records/97/97c0b5e327b8fb8f3a60d689b5fe40f9f98e815b00847e42e9ca4f13c247625d.json) · PDF 304
+- [3.10.6.2 · Materials for drilled shaft](../records/33/3339baa14ad305e798f223f2790690d797b97ada41b6f235fd106e22dee4beba.json) · PDF 304
+- [3.10.6.3 · Embedment for Drilled Shaft](../records/c7/c7b38675e7b642cb387d26fe5a8d209b9a410bbcaf3970425da12dc785ac2daf.json) · PDF 304
+- [3.10.6.4 · Batter drilled shaft](../records/0d/0deaf40f0e019c7fc1110562f7fa10f94b79bb886add297f7b4e24b49f5faad5.json) · PDF 304
+- [3.10.6.5 · Selection of soil properties for drilled shaft](../records/04/0476eea9b06915dd3132456d7250d3aa7f6c021689620d3738cff87cf41fde0f.json) · PDF 304
+- [3.10.6.6 · Geotechnical design of drilled shafts](../records/26/265126a0571a44009f56218a4feb4b2ced9031bf3190258a9f9863c3f8fed786.json) · PDF 304
+- [3.10.6.7 · Bearing capacity equations for drilled shaft](../records/17/17f82f1dd3485922685323b40e200d3b6558cb4643b29bdc0479f9e85d6e4b76.json) · PDF 305
+- [3.10.6.8 · Other methods of evaluating axial load capacity of drilled shaft](../records/51/51cb99ebb250e73a4105c575270fa5ba1bc07c6389172659c8e5c01d3ee53172.json) · PDF 308
+- [3.10.6.9 · Factor of safety for drilled shaft](../records/91/9183432f9656a18f83da600b4121cec8e8883562d80673afcaa5f1ee856aeab4.json) · PDF 309
+- [3.10.6.10 · Deformation and settlement of axially loaded drilled shaft](../records/5f/5f078d760887545f8b76ad278abba41827034c07c1738f298ac6965000787e03.json) · PDF 309
+- [3.10.6.11 · Drilled shaft in layered soil profile](../records/69/693d99d677830f7c677bbe183eaa954ade6c58bb1eee7b638b27ffb4048fe049.json) · PDF 309
+- [3.10.6.12 · Tolerable movement of drilled shaft](../records/d0/d09d7983d60388ba05133cb0a7a2c0b9a0104da64f4bd74c2b9c9ca494bf63cb.json) · PDF 309
+- [3.10.6.13 · Group loading of drilled shaft](../records/04/041090d81bc220b9ae925540386861d0886c260d4807e25b02d7986f1b8271aa.json) · PDF 310
+- [3.10.6.14 · Drilled shaft in strong soil overlying weak soil](../records/51/515542672bfc5a8187eb3a5e44c1547e540e57089ddf56658ef56351248d94cc.json) · PDF 310
+- [3.10.6.15 · Lateral loads on drilled shaft](../records/94/949c87df209bb3b3803c6d2c925c601997716ccccdda860bec547af01494d646.json) · PDF 311
+- [3.10.6.16 · Uplift loads on drilled shaft](../records/d1/d1e14a1d37dcda90c296391b852973e78dac08182e5644813b021c72b4954b71.json) · PDF 312
+- [3.10.6.17 · Consideration of vertical ground movement](../records/33/330511b6b797e5b90f236b16013e3c97cb20c04b92fc8539d4d08555d5702bcc.json) · PDF 313
+- [3.10.6.18 · Negative skin friction](../records/d9/d915da76e9d5685703d9e424d2037ee9e8cc071d3605f0a2cf983ee6d61043cc.json) · PDF 313
+- [3.10.6.19 · Expansive soils](../records/b3/b365d8ca65db42ba651b1a4228b022c5aa920a315881d533089c62bb51432f63.json) · PDF 313
+- [3.10.6.20 · Dynamic/seismic design of drilled shaft](../records/56/562ce8e2ef1b9a8f41843e2160465f209d7c1836358f14b6899e3969dbdbf98a.json) · PDF 313
+- [3.10.6.21 · Structural shaft design, shaft dimensions and shaft spacing](../records/44/442568a156017cc5ed93c98fcfa3bf16b8d987ad47d320d9dae32848e32360ec.json) · PDF 313
+- [3.10.6.22 · Enlarged base of drilled shaft](../records/1d/1dc82907c0f190e7eb5087b8ef2d2c50523a82b4239f0490b8f8ac60dea2c38e.json) · PDF 315
+- [3.10.6.23 · Construction of drilled shaft](../records/27/27f403981005c7f0bc1738bbd4859553fc030efe739932be595bc1b0993128ee.json) · PDF 315
+- [3.10.6.24 · Concreting of drilled shaft](../records/c2/c2a99226815f33d853e7b6ca8214509c4149a653f7944569cf235c9b123906d0.json) · PDF 319
+- [3.11 · Field Tests for Driven Piles and Drilled Shafts](../records/bf/bf321800c7f1b6ef073360eeadacfb721cb4ee9719636a1d1508f1d0e8ab9a82.json) · PDF 322
+- [3.11.1 · Integrity Test](../records/63/63b8266334e852883ffff3756eea32579e53370724b500abae9ad868a27a3f4e.json) · PDF 322
+- [3.11.2 · Axial Load Tests for Compression](../records/0c/0ce9137e7d1ce9840897721546d690f8afebda544ed5b7ff383ec43543ea456e.json) · PDF 324
+- [3.11.2.1 · Load test evaluation methods for axial compressive](../records/27/27de01ceebd8715314620ebe204ed8156a6efc3a52e17f35c560c47bb3a9e988.json) · PDF 326
+- [3.11.2.2 · Some factors influencing interpretations of load test results for axial](../records/1c/1c07f467a68f48a3faac5595246fe74ac7e16e11563b18086a2e13d4780cf8dc.json) · PDF 328
+- [3.11.3 · Load Test for Uplift Capacity of Driven Pile, Bored Pile and Drilled](../records/dc/dc2ba1672bfae9570b13ebe11272ebdd93c7a2be8204457d16813b8ec0d2443d.json) · PDF 329
+- [3.11.4 · Load Tests for Lateral Load Capacity](../records/79/7908501fde81d9d267ab32dae24abbd8c2e72105df4f4c188eeee3a9c7d76f5a.json) · PDF 330
+- [3.12 · Excavation](../records/2c/2cbf914976997221152e6e6cd800cd6be66e40d98f3f06a51a6b1f1d43bae473.json) · PDF 330

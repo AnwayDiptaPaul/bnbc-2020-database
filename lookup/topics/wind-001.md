@@ -1,0 +1,42 @@
+# wind
+
+- [Alternative MWFRS wind pressure for low-rise buildings](../records/12/127e6ffe2e79e0a323f40ee197e9fb448888eff18618c2b97b90a7f77cb23114.json) · `bnbc:2020:p06:equation:6.2.20:at:pdf-0091-line-0019`
+- [Basic wind speed for Angarpota](../records/65/65224f218c68f8e65c90018d8921ee2efe1b73dce6d7bd885803606c47baa147.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:angarpota`
+- [Basic wind speed for Bagerhat](../records/7a/7af20766990f436975599b2abea4b7d3408c2ad901bd52386d3375457543ee1f.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:bagerhat`
+- [Basic wind speed for Bandarban](../records/a2/a2da3e3f203e69b5e9d6a0a0265ae835a8616ec96430f373d57df0504a2be058.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:bandarban`
+- [Basic wind speed for Barguna](../records/e1/e12c4538b8428c7c5c7684c51ad745aa2258ad8f7cf8b367db6b0aeacf20a96b.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:barguna`
+- [Basic wind speed for Barisal](../records/ed/ed08631dd568556d2ae7b9b18f5c404824cb6f774a85ee83b5f64576cd69f012.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:barisal`
+- [Basic wind speed for Bhola](../records/7d/7d8239421bb6c066c2486025e095d6a6af090767cb3bb10d2b1a24305cee02fd.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:bhola`
+- [Basic wind speed for Bogra](../records/a5/a54ec36abb488f6792d67c03826449643069133e7ae15534175f2e44d6eb2233.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:bogra`
+- [Basic wind speed for Brahmanbaria](../records/3b/3bfd7a1b2de277538727fb1ddfbfd3e6fac0a047ac0effd7261dcb5809a0d125.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:brahmanbaria`
+- [Basic wind speed for Chandpur](../records/96/96d501b097479df36ddc8bf1a9b34aca4b870dbb15e85dfdaeda8976f40b8edb.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:chandpur`
+- [Basic wind speed for Chapai Nawabganj](../records/f6/f6341f02e8ddd873e2143cd1f48b6cc7878acf8d259907f279fa065d16b089b6.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:chapai-nawabganj`
+- [Basic wind speed for Chittagong](../records/e5/e5f78052c8c41f0dfbbd7ba1df17e2111ae88a76645de82c531679c94fdc4f6e.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:chittagong`
+- [Basic wind speed for Chuadanga](../records/f6/f6858eb63d8917154586bec84564aeb5bba3db59a7f51b982934f5469348e39b.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:chuadanga`
+- [Basic wind speed for Comilla](../records/30/30d01dcb410139d24c8ad5953507a3b9693a4c7ae3bf98dd51b1b6cf15fa57aa.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:comilla`
+- [Basic wind speed for Cox’s Bazar](../records/c3/c3d07c939b094c031df441661849193ab77d05fb930a7a74506a7e515e62dad4.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:cox-s-bazar`
+- [Basic wind speed for Dahagram](../records/bc/bce3d766924cb9434b99918b1af9ea691a3fdfbd3beb602c520193d59f52e2c2.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:dahagram`
+- [Basic wind speed for Dhaka](../records/e4/e447c874f188ab71e5be42c8dc3222629e9fb68a89c7e1994e5f230ff80acce5.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:dhaka`
+- [Basic wind speed for Dinajpur](../records/32/3278dd7cdd717bac6fbbe7b45208a0a19f15f54b1f5221414f9fb762ac34a566.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:dinajpur`
+- [Basic wind speed for Faridpur](../records/85/85e5da3f660a62d7b8a298141a6a6edfdf6dbbfc1ce85bd42e9ac453861c97e0.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:faridpur`
+- [Basic wind speed for Feni](../records/55/55bfbd529bc5e57530bfd0fb41eb10bcb8fa00f76aed0de7997051b7b33ff99d.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:feni`
+- [Basic wind speed for Gaibandha](../records/e6/e6360b522ae36c309911c79fc4cd6fd19cb6f93967b4aae0fa31266a14103e34.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:gaibandha`
+- [Basic wind speed for Gazipur](../records/91/91cb52702528929fed49d14f145c26e8161cc4372f31c58c4fa947297bac96af.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:gazipur`
+- [Basic wind speed for Gopalganj](../records/36/365370fb176a5eebac5cd4dc2ec8f180026f34d83598955d6053252d067c1503.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:gopalganj`
+- [Basic wind speed for Habiganj](../records/24/242dd5fb679e1d394892b1e952934574d3f6e8c1ffaa2f2fcb73f272d8251f57.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:habiganj`
+- [Basic wind speed for Hatiya](../records/0d/0dabfe0936ea0ddbecbf44be86f7cb3c72fce73a695cf9de3da4aafc5b8e1498.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:hatiya`
+- [Basic wind speed for Ishurdi](../records/ee/ee9f2b1a0a69a8b70e1815902bff157acf5e1958cfd610426c032dee92ec45b8.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:ishurdi`
+- [Basic wind speed for Jamalpur](../records/9f/9f45d9126ccb199046f3ed851fa4d9aad8a51f52540bb2f99392dd84a3f9fb6d.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:jamalpur`
+- [Basic wind speed for Jessore](../records/77/7785b5f2cb173748922f9188a6ac8afc9d0060a7ab4e309f9fdaca30a557f1d2.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:jessore`
+- [Basic wind speed for Jhalakati](../records/e8/e89db36c0896ce61323f1f12a36f2e6a3294385f270ab4383dbade65cb8d6b58.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:jhalakati`
+- [Basic wind speed for Jhenaidah](../records/24/243f98190ddedb0aee3a78e8396299fa411bc7b3a3d646c828c71bb770b8e120.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:jhenaidah`
+- [Basic wind speed for Joypurhat](../records/ca/ca546fe51b17ddd4bcf79eb3af631f2328d214360e33994973323f7bc3781fdc.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:joypurhat`
+- [Basic wind speed for Khagrachhari](../records/ef/ef059cc337048e1e1a8afcd5ea86a50cca3e962f3fe06adfb2b398decaf6a67e.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:khagrachhari`
+- [Basic wind speed for Khulna](../records/25/256668bf9fbb8d8b2b0dc8a11f8c14baba7b989a124f2264c7ac202d326dffcc.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:khulna`
+- [Basic wind speed for Kishoreganj](../records/23/238b6080f13b20f5d3095dac3d57c8f8f86e67fd56de760dbed89df786e17573.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:kishoreganj`
+- [Basic wind speed for Kurigram](../records/ed/ed0565e66d89841394360e0744892841e3ef08d804cca3a6a55d054208016ae2.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:kurigram`
+- [Basic wind speed for Kushtia](../records/1d/1d5a5fb4976a07bb2a82e29f65a2bc6a72e83d00dcfa7d8ec0bceaa1c08ece96.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:kushtia`
+- [Basic wind speed for Kutubdia](../records/77/773a0680d67ffa987cee922bc07f64c81a115052db4f8337e06ce91be6f04d3e.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:kutubdia`
+- [Basic wind speed for Lakshmipur](../records/7c/7cdb0c688b7f79a42c67abba7e343891472adce7ae36bda5bdc183989e726c05.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:lakshmipur`
+- [Basic wind speed for Lalmonirhat](../records/5b/5b26842a9b3b8ead250067ab2347bf9371478334770f84cdbc0c7dcc2d867903.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:lalmonirhat`
+- [Basic wind speed for Madaripur](../records/0a/0aee16d884e45194d697261e94f801fdc856b139dfd8a6e4f2381bc5fb90364a.json) · `bnbc:2020:p06:table:6.2.8:at:pdf-0133-line-0002-char-0000:location:madaripur`

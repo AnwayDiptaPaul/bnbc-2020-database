@@ -1,0 +1,1 @@
+- [Empirical expressions for forces and moments (Fig.6.M.1) at critical](../../../records/f7/f774f8973477a9fdfab83155461f0f18585271ec8cd849b2d661c9d4b60e214e.json) · PDF 1305

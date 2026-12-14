@@ -1,0 +1,74 @@
+{
+  "bbox": [
+    125.9999,
+    617.3814,
+    485.84925,
+    627.3417
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "identity_reconciliation": {
+    "case_id": "A26-01",
+    "classification": "caption_candidate",
+    "kind": "figure",
+    "occurrence_id": "bnbc:2020:p06:figure:6.2.6:at:pdf-0104-line-0010-char-0000",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Caption/formula is a source definition or explicitly repeated source expression.",
+    "review_scope": "source identity/layout only; all values/conditions unreviewed"
+  },
+  "image_tile_count": 2,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 10,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.2.6:at:pdf-0104-line-0010-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.6",
+  "official_reference_id": "bnbc:2020:p06:figure:6.2.6",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 104,
+  "raw_line_sha256": "ebea8b85e019dca17058e07429f0944b50323c11c6f068169f856af12612b613",
+  "raw_page": "raw/part-06/page-0104.json",
+  "raw_page_sha256": "0e07aa76289f6036d36835ab066b46c04bc9199be5f28d5fa5f76b8b5418ce13",
+  "raw_text": "Figure 6.2.6 External Pressure Coefficients, C main wind force resisting system -",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0104-l0010-147626b83e19.png",
+    "pdf_page": 104,
+    "pixel_bbox": [
+      377,
+      411,
+      1458,
+      1883
+    ],
+    "pixels": [
+      1081,
+      1472
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "e6c9dc6b2693bb43b9cbe68990824dae8ad73fa7ddffa7fea555393da204d6bf",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    125.9999,
+    137.16,
+    485.84925,
+    627.3417
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.4.17"
+  ],
+  "text_offset": 0
+}

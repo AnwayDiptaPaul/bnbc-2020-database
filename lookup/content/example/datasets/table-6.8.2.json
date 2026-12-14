@@ -1,0 +1,25 @@
+{
+  "label": "Table 6.8.2",
+  "pdf_page": 600,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/12/p0600.webp",
+  "columns": [
+    "effective depth d",
+    "depth tolerance mm (plus/minus)",
+    "minimum cover tolerance mm (signed)"
+  ],
+  "rows": [
+    [
+      "d ≤ 200 mm",
+      10,
+      -10
+    ],
+    [
+      "d > 200 mm",
+      13,
+      -13
+    ]
+  ],
+  "scope": "Read §8.1.5.2(a–c). For clear distance to formed soffits the negative tolerance is 6 mm. The reduction in cover is limited to one third of specified minimum concrete cover. Longitudinal location of bends and ends is addressed separately.",
+  "verification": "Visually checked the inequality at exactly 200 mm, both symmetric depth tolerances and both signed cover tolerances on page 600."
+}

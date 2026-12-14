@@ -1,0 +1,503 @@
+{
+  "bbox": [
+    125.9999,
+    99.3417,
+    450.29127,
+    109.3017
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 2,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p08:table:8.6.4:at:pdf-0368-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "8.6.4",
+  "official_reference_id": "bnbc:2020:p08:table:8.6.4",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 8,
+  "pdf_page": 368,
+  "raw_line_sha256": "4d9c67074abb778e537025f309d044c3b957be2c78c016f731e24fbc5b909e90",
+  "raw_page": "raw/part-08/page-0368.json",
+  "raw_page_sha256": "a6cf7fdea9a092b401c044072fb038a3637a5d89588c133767dddc6699e58523",
+  "raw_text": "Table 8.6.4: Recommended Depth of Water Seal Trap for Different Fixtures",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p08/table-p0368-l0002-2ba932eaf04a.png",
+    "pdf_page": 368,
+    "pixel_bbox": [
+      361,
+      244,
+      1506,
+      664
+    ],
+    "pixels": [
+      1145,
+      420
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "b1b97ef64721a586c42111eb9bcfcdbcc5f0955239845a65877a217858fc0166",
+    "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p08",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "source_region_bbox": [
+    120.4,
+    81.3417,
+    501.84,
+    221.1416
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p08:chapter:6:clause:6.9.3"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.9999,
+        81.3417,
+        148.36901,
+        85.5603
+      ],
+      "text": "4872"
+    },
+    {
+      "bbox": [
+        214.6751,
+        81.3417,
+        249.67517,
+        85.5603
+      ],
+      "text": "evsjv‡`k"
+    },
+    {
+      "bbox": [
+        252.96102,
+        81.3417,
+        281.41336,
+        85.5603
+      ],
+      "text": "†M‡RU,"
+    },
+    {
+      "bbox": [
+        284.64322,
+        81.3417,
+        319.6894,
+        85.5603
+      ],
+      "text": "AwZwi³,"
+    },
+    {
+      "bbox": [
+        323.04921,
+        81.3417,
+        355.58118,
+        85.5603
+      ],
+      "text": "†deªæqvwi"
+    },
+    {
+      "bbox": [
+        358.80484,
+        81.3417,
+        372.12938,
+        85.5603
+      ],
+      "text": "11,"
+    },
+    {
+      "bbox": [
+        375.36942,
+        81.3417,
+        397.26076,
+        85.5603
+      ],
+      "text": "2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        99.3417,
+        150.33777,
+        109.3017
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.88413,
+        99.3417,
+        176.35503,
+        109.3017
+      ],
+      "text": "8.6.4:"
+    },
+    {
+      "bbox": [
+        178.92484,
+        99.3417,
+        242.05429,
+        109.3017
+      ],
+      "text": "Recommended"
+    },
+    {
+      "bbox": [
+        244.5673,
+        99.3417,
+        270.61508,
+        109.3017
+      ],
+      "text": "Depth"
+    },
+    {
+      "bbox": [
+        273.12809,
+        99.3417,
+        281.47858,
+        109.3017
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        284.04839,
+        99.3417,
+        311.26285,
+        109.3017
+      ],
+      "text": "Water"
+    },
+    {
+      "bbox": [
+        313.8092,
+        99.3417,
+        331.57327,
+        109.3017
+      ],
+      "text": "Seal"
+    },
+    {
+      "bbox": [
+        334.09327,
+        99.3417,
+        355.70097,
+        109.3017
+      ],
+      "text": "Trap"
+    },
+    {
+      "bbox": [
+        358.21398,
+        99.3417,
+        370.90804,
+        109.3017
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        373.4543,
+        99.3417,
+        412.2895,
+        109.3017
+      ],
+      "text": "Different"
+    },
+    {
+      "bbox": [
+        414.85931,
+        99.3417,
+        450.29127,
+        109.3017
+      ],
+      "text": "Fixtures"
+    },
+    {
+      "bbox": [
+        129.96036,
+        119.8617,
+        161.49849,
+        129.8217
+      ],
+      "text": "Fixture"
+    },
+    {
+      "bbox": [
+        355.56689,
+        119.8617,
+        382.78136,
+        129.8217
+      ],
+      "text": "Water"
+    },
+    {
+      "bbox": [
+        385.32772,
+        119.8617,
+        403.09179,
+        129.8217
+      ],
+      "text": "Seal"
+    },
+    {
+      "bbox": [
+        405.61179,
+        119.8617,
+        428.7228,
+        129.8217
+      ],
+      "text": "(mm)"
+    },
+    {
+      "bbox": [
+        129.9599,
+        141.8217,
+        154.39438,
+        151.7817
+      ],
+      "text": "Water"
+    },
+    {
+      "bbox": [
+        156.96419,
+        141.8217,
+        186.27909,
+        151.7817
+      ],
+      "text": "Closets"
+    },
+    {
+      "bbox": [
+        390.36718,
+        141.8217,
+        400.37787,
+        151.7817
+      ],
+      "text": "50"
+    },
+    {
+      "bbox": [
+        129.9599,
+        159.8217,
+        151.63426,
+        169.7817
+      ],
+      "text": "Floor"
+    },
+    {
+      "bbox": [
+        154.0841,
+        159.8217,
+        177.03174,
+        169.7817
+      ],
+      "text": "Traps"
+    },
+    {
+      "bbox": [
+        390.36718,
+        159.8217,
+        400.37787,
+        169.7817
+      ],
+      "text": "50"
+    },
+    {
+      "bbox": [
+        129.9599,
+        177.8217,
+        143.83055,
+        187.7817
+      ],
+      "text": "For"
+    },
+    {
+      "bbox": [
+        146.40034,
+        177.8217,
+        171.33829,
+        187.7817
+      ],
+      "text": "Waste"
+    },
+    {
+      "bbox": [
+        173.88464,
+        177.8217,
+        202.73581,
+        187.7817
+      ],
+      "text": "Branch"
+    },
+    {
+      "bbox": [
+        205.20551,
+        177.8217,
+        213.556,
+        187.7817
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        216.00574,
+        177.8217,
+        226.01648,
+        187.7817
+      ],
+      "text": "75"
+    },
+    {
+      "bbox": [
+        228.60615,
+        177.8217,
+        244.02047,
+        187.7817
+      ],
+      "text": "mm"
+    },
+    {
+      "bbox": [
+        246.48657,
+        177.8217,
+        281.48499,
+        187.7817
+      ],
+      "text": "diameter"
+    },
+    {
+      "bbox": [
+        284.0548,
+        177.8217,
+        292.40528,
+        187.7817
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        294.97509,
+        177.8217,
+        316.66945,
+        187.7817
+      ],
+      "text": "More"
+    },
+    {
+      "bbox": [
+        390.36718,
+        177.8217,
+        400.37787,
+        187.7817
+      ],
+      "text": "40"
+    },
+    {
+      "bbox": [
+        129.9599,
+        195.8217,
+        143.83055,
+        205.7817
+      ],
+      "text": "For"
+    },
+    {
+      "bbox": [
+        146.40034,
+        195.8217,
+        171.33829,
+        205.7817
+      ],
+      "text": "Waste"
+    },
+    {
+      "bbox": [
+        173.88464,
+        195.8217,
+        202.73581,
+        205.7817
+      ],
+      "text": "Branch"
+    },
+    {
+      "bbox": [
+        205.20551,
+        195.8217,
+        213.556,
+        205.7817
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        216.00574,
+        195.8217,
+        234.27324,
+        205.7817
+      ],
+      "text": "Less"
+    },
+    {
+      "bbox": [
+        236.76639,
+        195.8217,
+        257.45731,
+        205.7817
+      ],
+      "text": "Than"
+    },
+    {
+      "bbox": [
+        259.92701,
+        195.8217,
+        269.93776,
+        205.7817
+      ],
+      "text": "75"
+    },
+    {
+      "bbox": [
+        272.64739,
+        195.8217,
+        288.06181,
+        205.7817
+      ],
+      "text": "mm"
+    },
+    {
+      "bbox": [
+        290.40794,
+        195.8217,
+        325.40637,
+        205.7817
+      ],
+      "text": "diameter"
+    },
+    {
+      "bbox": [
+        390.36718,
+        195.8217,
+        400.37787,
+        205.7817
+      ],
+      "text": "75"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

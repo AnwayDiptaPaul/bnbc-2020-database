@@ -1,0 +1,42 @@
+# ferrocement
+
+- [Flexure](../records/af/af265b8b30db551227334cf6c23b719e258f62c711d78fae2d65dcc42fdeda50.json) · `bnbc:2020:p06:chapter:12:clause:12.4.3.1`
+- [For a given ferrocement cross-section of total thickness h, the mesh opening shall](../records/5f/5f4202e0c8bf2194177dc3827d917ac785db9955fd7758038e86c6d260b36831.json) · `bnbc:2020:p06:chapter:12:clause:12.4.5.2`
+- [For a given volume fraction of reinforcement, better performance in terms of](../records/a6/a6d5ccfb27579f855d891eb75fc9c8f3c49ea188f30493020d758118fe6b085c.json) · `bnbc:2020:p06:chapter:12:clause:12.4.5.6`
+- [For nonprestressed water retaining structures the total volume fraction of](../records/8b/8b017422f01fafdae75022240070c17d923f2f24da72ca2c88eeae03e43eb879.json) · `bnbc:2020:p06:chapter:12:clause:12.4.5.3`
+- [Full depth repair](../records/cc/cc7b7a5c3e3eab139735d8842a046beab0d311866e303dea9f26c95457811ffe.json) · `bnbc:2020:p06:chapter:12:clause:12.7.5.2`
+- [General](../records/55/552fa0cadda32b7e9a29329d6d3be161188ef83d3c3d68b0d635f4d308768799.json) · `bnbc:2020:p06:chapter:12:clause:12.6.1`
+- [General](../records/41/41d38ee18bc5beeb948e7812a9bbaa1eea812d1cfea7e60141f6ed39f25dd734.json) · `bnbc:2020:p06:chapter:12:clause:12.6.2.1`
+- [General](../records/78/78a09990622e0437571efc0d89a1a7f3b957b6d6fa702dc364c2d5583f5746dc.json) · `bnbc:2020:p06:chapter:12:clause:12.6.3.1`
+- [General](../records/d6/d6034ee1010f00bd5564736118ccac794315ef95d49cc4c79ba3e3a64bb4cc08.json) · `bnbc:2020:p06:chapter:12:clause:12.7.3.1`
+- [General Principles and Requirements](../records/86/86bb5d0a8c64e3aff728427f76523e7b7bd67050964c1ef6b684f7ad43904856.json) · `bnbc:2020:p06:chapter:12:clause:12.4.1`
+- [General Requirements](../records/01/01438c8a0260b4ebb8ed022f53ec99d5a62708054d47d9ecfbab5e41c79f2697.json) · `bnbc:2020:p06:chapter:12:clause:12.5.1`
+- [Hardeners](../records/c2/c22e58d6d4edd70eb7278066973a7cad85ed7b203b6e074f630ae119d785ec9b.json) · `bnbc:2020:p06:chapter:12:clause:12.6.3.2`
+- [If skeletal reinforcement is used, the skeletal reinforcement shall not occupy more](../records/ad/adfa829a22ed3833f4e752732e990bc70d6f53ed323702ba30597901e68f8d8b.json) · `bnbc:2020:p06:chapter:12:clause:12.4.5.5`
+- [Illustration of Terminologies](../records/31/3118cbd9cccdd6aadf43ac812fd0bc8a620d306d2b257d1b7d4051bf10e922d1.json) · `bnbc:2020:p06:chapter:12:clause:12.2.2`
+- [In computing the specific surface of the reinforcement, the contribution of fibres](../records/26/265de1cb4b8a42b879a617c10e151fc9be1fafbed588492d330ae01e28358bdc.json) · `bnbc:2020:p06:chapter:12:clause:12.4.5.4`
+- [In the design of ferrocement structures, members shall be proportioned for](../records/72/72b72eceac843b2fee1fd355ec8ef346afc4b4163fa56d5ccf57b96b11fbc3b7.json) · `bnbc:2020:p06:chapter:12:clause:12.4.1.2`
+- [Integral-mould system](../records/f8/f858c0ad1911723c07cfe1048cfac0288633c566db7db25326bd840515b0bb3d.json) · `bnbc:2020:p06:chapter:12:clause:12.5.2.3`
+- [Maintenance](../records/61/6193b23b67f2bc362c00488123604503e982ee95a8c3e8eafd924b8ab695e0b4.json) · `bnbc:2020:p06:chapter:12:clause:12.6`
+- [Materials](../records/fd/fdef373f9ca6fd5039b9e1d179ba1b5e6ba95ba9c51c3f70f2d4863271cfe817.json) · `bnbc:2020:p06:chapter:12:clause:12.3`
+- [Mix Proportioning](../records/cf/cf22a213d5d2963cd1f34d6f103b78a075abb6026ef34dbc2012083a7dc3ea23.json) · `bnbc:2020:p06:chapter:12:clause:12.3.5`
+- [Mixing](../records/cf/cf6c66706e452d4864435534986d1f288116de97f66fae89ca3b82b9137db320.json) · `bnbc:2020:p06:chapter:12:clause:12.5.1.2`
+- [Mixing](../records/20/20d7067ff24e43b02cf6e937a7577772f405b01abe9047bfe1cece89496e449a.json) · `bnbc:2020:p06:chapter:12:clause:12.7.5.1`
+- [Mortar placement](../records/c2/c29da6a0d4dc9668fa181e26af1ee37e3a9036dd5d1bd8ea31d3a423275097f6.json) · `bnbc:2020:p06:chapter:12:clause:12.5.1.3`
+- [Notation and Symbols](../records/23/2378646f41fd57a58e9a3cac97229fa13522fb275ab9b478b8205844272833e4.json) · `bnbc:2020:p06:chapter:12:clause:12.2.3`
+- [numbered asset context · bnbc:2020:p06:figure:6.12.3](../records/3f/3f523831220e103748fdb75f892117ecb9eaed6bc446dc92751af9d8f59f6be7.json) · `grids:bnbc:2020:p06:figure:6.12.3`
+- [Open-mould system](../records/ba/bacc5a82aa5a8bca36a791e0c15ede30cadc3bde66ea399ae544da2ca410094b.json) · `bnbc:2020:p06:chapter:12:clause:12.5.2.4`
+- [Overlays](../records/8d/8dd395e973e5efd132149c65798aade5ef94cf6c72f0712eae1e00ee4083af5e.json) · `bnbc:2020:p06:chapter:12:clause:12.7.5.4`
+- [Partial depth patches](../records/9c/9c9150ec73c78d513d3bcc63bc2b7eb1d347909333aa28b7ac350da9087837bc.json) · `bnbc:2020:p06:chapter:12:clause:12.7.5.3`
+- [Particular Design Parameters](../records/84/84b746ee8b467c0ce0864d4da6a489a5ce38ec4a530d3a22660144616f560be3.json) · `bnbc:2020:p06:chapter:12:clause:12.4.5`
+- [Polymer mortars](../records/99/99a9ed93d8d2a9fdce373a89f5ac69281a6b4d90a2f2fffc1b7ae9264c9fdedf.json) · `bnbc:2020:p06:chapter:12:clause:12.7.4.2`
+- [Portland cement and sand](../records/51/51ef4d3fb62b929cbba03cc9f65754b72d14d45041707e36265cd1298f7acc64.json) · `bnbc:2020:p06:chapter:12:clause:12.7.4.1`
+- [Protective Surface Treatments](../records/60/6045104876bfd0257e665cc629168691f01485fba75db96ddde049149be3966e.json) · `bnbc:2020:p06:chapter:12:clause:12.6.3`
+- [Reinforcement](../records/84/840ddc21b284933d7d9653347fe364ba2c357e607a19a45faefeb1f27270b008.json) · `bnbc:2020:p06:chapter:12:clause:12.3.6`
+- [Reinforcement](../records/52/52af2afd82bfda8835cb6ff5d19351d0241acba5caf3cf0bd86d03fad775eac6.json) · `bnbc:2020:p06:chapter:12:clause:12.7.3.3`
+- [Reinforcement Parameters](../records/68/68a6dae97c2160de55395a16067d106b934411a018b9d0d25118bbd9bb5c7607.json) · `bnbc:2020:p06:chapter:12:clause:12.2.1`
+- [Related Appendix](../records/9b/9bd424064b209b9274344683be178162db0f4d72e90ecccf5e6b4eaadc9887ee.json) · `bnbc:2020:p06:chapter:12:clause:12.9`
+- [Removal of deteriorated concrete](../records/26/262d8834bc8f9b80cc4927cc9a574c5c80a5eebdf5bf911a0fb55f4ebba5dc8c.json) · `bnbc:2020:p06:chapter:12:clause:12.7.3.2`
+- [Repair Materials](../records/a6/a6aef2d59e7ed55ef28df2f499fd9f200120c5ac520f98534975a2049518a690.json) · `bnbc:2020:p06:chapter:12:clause:12.7.4`
+- [Repair materials shall bond to the original structure, resist pollutants in the](../records/43/4381b2b211af4e6e01e672cc5ead519f8d4fc4be687b2b306679b1d689fdbb27.json) · `bnbc:2020:p06:chapter:12:clause:12.7.2.2`
+- [Repair Procedure](../records/80/805f3216e353532727328c3607619d455ad008060f79d0b46fe6299e6cdf788b.json) · `bnbc:2020:p06:chapter:12:clause:12.7.5`

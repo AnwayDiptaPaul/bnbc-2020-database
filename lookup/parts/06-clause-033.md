@@ -1,0 +1,36 @@
+- [6.4.5.2 · Design of cross sections subject to shear transfer as described in Sec 6.4.5.1](../records/bc/bcd26e8cec87afcb858dcf2bfe2eef11cbc39eb5af5acb0811a212349e2f4d83.json) · PDF 464
+- [6.4.5.3 · A crack shall be assumed to occur along the shear plane considered. The](../records/19/198739b2feff87be64e0f81ecbd08ef89d2485fd8f93e46f8f3eeb8ed5bc97b6.json) · PDF 464
+- [6.4.5.3.1 · Provisions of Sections 6.4.5.5 to 6.4.5.10 shall apply for all calculations](../records/c0/c08868488892040cca97fc34c97c85b08ddc9cccb44554c65ccfb43b791880f8.json) · PDF 464
+- [6.4.5.4 · Design method for shear-friction](../records/0b/0bfb850ca6bc302a1599be4c2e1c57dd66132ff3237cc9e1115c5227982ed192.json) · PDF 464
+- [6.4.5.4.1 · Where shear-friction reinforcement is perpendicular to the shear plane,](../records/4f/4f3c1b62c9c81b1a654f3ece756e958e9c72de5b192e8f7f77d777b134907e57.json) · PDF 464
+- [6.4.5.4.2 · Where shear-friction reinforcement is inclined to the shear plane, such](../records/cd/cdff20970aa1243fd9067e671d7cef16afb13d7ed0b2bd6bbe4187c691c14496.json) · PDF 464
+- [6.4.5.4.3 · The coefficient of friction μ in Eq. 6.6.66 and Eq. 6.6.67 shall be taken](../records/4b/4bedda0f439d66acfd3c66d385015f803f95ae5b9ae131b60e13b7008ca35af3.json) · PDF 465
+- [6.4.5.5 · For normal weight concrete either placed monolithically or placed against](../records/d3/d3ee39171db2f31ac8a703a5ce4cacf7c5ed0b6cb9a7d871bae3fff1d20f1b47.json) · PDF 465
+- [6.4.5.6 · The value of used for design of shear-friction reinforcement shall not](../records/5c/5ca8f614e5d636a9b2c24921e05d3c5eaa3d4db410fa5ea9a83473662e85eb52.json) · PDF 465
+- [6.4.5.7 · Net tension across shear plane shall be resisted by additional reinforcement.](../records/18/18cb374c83267d867652ecedb22759ad74f56d16845e491286bc8b70956bef46.json) · PDF 466
+- [6.4.5.8 · Shear-friction reinforcement shall be appropriately placed along the shear](../records/ba/babf5d975eaccc733d63e728e800b7d92f4029cb130b0422406429acedb45bf8.json) · PDF 466
+- [6.4.5.9 · For the purpose of Sec 6.4.5, when concrete is placed against previously](../records/71/71416929d258ce77dd913ac0232efc461e92d8679781f13f2d224f3ecf4e2316.json) · PDF 466
+- [6.4.5.10 · When shear is transferred between as-rolled steel and concrete using](../records/5e/5ee8194d616286da99c092874c376faee3a3f05cc47a1e11f64933f426170026.json) · PDF 466
+- [6.4.6 · Deep Beams](../records/5d/5daab3c9a4dfe7308d5af49eede2906b701cb05e940002c598504bb79e769d44.json) · PDF 466
+- [6.4.6.1 · The provisions of Sec 6.4.6 shall apply to members with not exceeding](../records/e0/e01948524c610798254399ac01e53be87fcb38f25f7cad8fdcc270f259976e1a.json) · PDF 466
+- [6.4.6.2 · Deep beams shall be designed using provisions of either nonlinear analysis](../records/dc/dcc7eb54ed12da271d83f0eccf2b80bd81f3aff92bdafb8ecb2493659ceb475b.json) · PDF 466
+- [6.4.6.3 · for deep beams shall not exceed ′ .](../records/c6/c6c9063d095957e77a52f651b5a0d3ea7660af2036bddea5ac55d49c44874f83.json) · PDF 466
+- [6.4.6.4 · The area of shear reinforcement perpendicular to the flexural tension](../records/7c/7cb12373199f4e279188af5a7708b518cd83016b89d0badcfd9ede713ea13185.json) · PDF 466
+- [6.4.6.5 · The area of shear reinforcement parallel to the flexural tension](../records/4e/4e9cf99772c07a46e0487a1abe1f1707f76c01688a9408052d476da9c545deee.json) · PDF 466
+- [6.4.6.6 · It shall be permitted to provide reinforcement satisfying Sec I.3.3 Appendix](../records/0d/0d81301d03bd086b99d0427da5ff936fbcc6161a36e3e0ce3a5aa8521885ac3f.json) · PDF 466
+- [6.4.7 · Provisions for Brackets and Corbels](../records/ca/ca252ea3ddee55905f36dd93c7e1a2f16d773cd1936f17bf86270d0ab1de3bfb.json) · PDF 467
+- [6.4.7.1 · Brackets and corbels, Figures 6.6.12 and 6.6.13, with a shear span-to-depth](../records/2a/2a37a7f4ce5f5351af0339b7b8f47b3bafa3c79de071907f7584872cddffa495.json) · PDF 467
+- [6.4.7.2 · Depth at outside edge of bearing area shall not be less than .](../records/7c/7c8975fef48266f33064b610730f962a4197f90118b05878d0a33cc423317b93.json) · PDF 467
+- [6.4.7.3 · Section at face of support shall be designed to resist simultaneously , a](../records/9d/9d64dcfb3fe6dc45d619feca4748fa8163e738dcb910b94203e3da799436c870.json) · PDF 467
+- [6.4.7.3.1 · In all design calculations in accordance with Sec 6.4.7,  shall be taken](../records/16/166fbdd4a726135789a92c4def08958ce362a7dd9026333ef93f500c45d379d1.json) · PDF 467
+- [6.4.7.3.2 · Design of shear-friction reinforcement,A to resist V shall be in](../records/bb/bb8afec87786b24d6ad6a68afa9fef1ee0127f1f4b598a3c0ab836c1ba982f5e.json) · PDF 467
+- [6.4.7.3.3 · ReinforcementA](../records/61/61d410e603e45d74c5b3be5023ec737fc101be514de1fe320e9ba076c2f5ef02.json) · PDF 467
+- [6.4.7.3.4 · Reinforcement An to resist factored tensile force Nucshall be](../records/ab/abd7a2a32a57ff07315c940e645faa04afa17c13c54b41381b0f2c57df5bce4b.json) · PDF 468
+- [6.4.7.3.5 · Area of primary tension reinforcement A shall not be less than the](../records/f6/f6aece5e06fa318383ac4fd3f2ca6c8cca850bfc3ba36df33708c902928c0f05.json) · PDF 468
+- [6.4.7.4 · Total area, , of closed stirrups or ties parallel to primary tension](../records/49/49aa0b0bca280c8cf3306518a6d624d0fe9f2223333b339c4c1384243cdadd7d.json) · PDF 468
+- [6.4.7.5 · ß&± shall not be less than `± .](../records/d8/d80fa200e34714bc7f549839d2ae5a2e727a12bf548b5033b313f2e9295285cc.json) · PDF 468
+- [6.4.7.6 · At front face of bracket or corbel, primary tension reinforcement shall be](../records/3d/3d5e1a0eb358b6928c47674afd729a331a7da340481314915a44c518d7c01da1.json) · PDF 468
+- [6.4.7.7 · Bearing area on bracket or corbel neither shall project beyond straight](../records/59/5941bff3e9da5e2bfeedea0cea3274d2634969a647971e33a4710f4df2ce81f4.json) · PDF 468
+- [6.4.8 · Provisions for Walls](../records/d0/d02c133617d91fe79947751f988eefb32c499e23f68b6ea03401c18ada09b4c6.json) · PDF 468
+- [6.4.8.1 · Design of walls for shear forces perpendicular to face of wall shall be in](../records/cd/cd133234c5fec020039a775955a2ab5ba17edbeaffabe3ffb40556e783f84ded.json) · PDF 468
+- [6.4.8.2 · Design of horizontal section for shear in plane of wall shall be based on](../records/36/367fdd5675a392b071a0ca5448744717b388752564ed044ed915ce031d866e99.json) · PDF 468

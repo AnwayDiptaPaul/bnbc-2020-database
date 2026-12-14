@@ -1,0 +1,27 @@
+# dhaka-building-rules
+
+- [বিধি ১৪](../records/78/785393684405176015c546eadf4abef2edcdd7d21ea498aa318d39911b86a46f.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:14`
+- [বিধি ১৫](../records/e7/e7656f2c623623422e73915f303cccdae9ce90ce49f3a1e377cbee4f22f1489e.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:15`
+- [বিধি ১৬](../records/47/47e5913d3c5d6d9a8aa1bb738715f8f2c5d666f89020ae07c95912dba4c53061.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:16`
+- [বিধি ১৭](../records/fa/fa5860c5419cd852b894cc5cf1d1eaa2d5978d0b3f9b788033c43639190466b0.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:17`
+- [বিধি ১৮ · বসবাস বা ব্যবহার সনদপত্র](../records/5a/5a98c5ac550b124d5b2ea0beb92c1ddc68b7ccba01f9d1fbaeb3d2fc4671bd38.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:18`
+- [বিধি ২](../records/5b/5b30d2b51eeef61d4b044af88af6b4182f6e128f06264beff4bae73b452f8d3c.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2`
+- [বিধি ২৫](../records/a8/a890b3a4dd9236e1639a3f48e79c09ba5bc26bc6b5b19d924bf89bf7c8172eba.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:25`
+- [বিধি ২৬](../records/8a/8a4c6ca6378035d6978a85d22c17bc87f0052a2e2e85ddd33b8c1b55e3f18f19.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:26`
+- [বিধি ২৭](../records/27/27160fcc0260dcb7a9b993aaf6cd64b41dbccf3c4a798ca6af4a3a9249bcc5aa.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:27`
+- [বিধি ২৮](../records/34/3443ed3b203c03708c14ddafe5c556ba1611d69536a8c5fe7dbd97012211ea48.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:28`
+- [বিধি ২৯](../records/ca/cab209e48dcd945ad9b9434e57a8b52b1486910f2dd8ee6a627e7d7167c726f2.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:29`
+- [বিধি ৩৪](../records/8c/8c57941ef86b7e46ccc8e33925a89811b586c0bbcf7d826a81dcbb88dc355169.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:34`
+- [বিধি ৩৫](../records/35/3581d96d6b02f0803d4df9791158cd72dad0694396334fc225a3e1653c8b870d.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:35`
+- [বিধি ৩৬](../records/6d/6dd4111f6611cb30fa33076b27379411064fa8c080435622da2f34a5d19f7ac0.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:36`
+- [বিধি ৩৭](../records/22/22eda591ff108164ab3306b19df0f2617d3bf1dfd4cab2fc618d1e0008fc2e20.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:37`
+- [বিধি ৩৮](../records/94/9484b85679cabeec9db0be61df62bdf91054d42569381f3d56d8d40a5c7ecaee.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:38`
+- [বিধি ৩৯](../records/98/988bd0fe6f7ec263c453c50c5282af9f7ff15928cef47465c04292562a8ab67b.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:39`
+- [বিধি ৪০](../records/b5/b55b5acab3af9a013f5b85f9597fd36d1e60bb17444a284afc8ad545575e009d.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:40`
+- [বিধি ৪১](../records/f2/f2216fab3961d47846a8da3b90056afbf8f64f509df1d137d3713247883a14a2.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:41`
+- [বিধি ৪২](../records/a4/a4c3be5da9d493ff041f3655a26052c4953b598c17a042bdd1f4759a9bb9b99e.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:42`
+- [বিধি ৬২](../records/fc/fcdc391cdf02622ac0377579d31a00704c46c5001b2a133c72db5dee92681710.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:62`
+- [বিধি ৬৫](../records/3a/3a299bd07485147f0e4f77f9a292d3df503b41235e48ac493f37059381885448.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:65`
+- [বিধি ৬৬](../records/6c/6c24d0ba294a4d43ac1f865036fbc14677f7b5dac6208c05f2e7faaeaeec8489.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:66`
+- [বিধি ৬৭](../records/43/43006faab78bdeb95c266712d352d7ef120bca3f7d0b3c0799525498963b4c90.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:67`
+- [বিধি ৬৮](../records/07/070d63bc37c551084046162e3f733607c84bf6e8f3da5ea7a74f0aef54397aeb.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:68`

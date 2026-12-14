@@ -1,0 +1,42 @@
+# electrical
+
+- [L T Main Incoming Cable and Service Connection 1.3.14(d)](../records/e7/e7a25be02801812aafb7c816c360c2b156c4b2e0ca1ae49add29c52027e42e42.json) · `bnbc:2020:p08:chapter:1:clause:1.3.14:marker:d:pdf-0070-line-0023`
+- [L T Main Incoming Cable and Service Connection 1.3.14(e)](../records/5e/5e1c9ef33c3edb52fb47003fb00c24f933131fddf630300bbaec137d43152dbc.json) · `bnbc:2020:p08:chapter:1:clause:1.3.14:marker:e:pdf-0070-line-0026`
+- [L T Main Incoming Cable and Service Connection 1.3.14(f)](../records/21/210bfc18f9161a3da5e7d978ede3002f11b1741b4ab23645668966c6acf0451c.json) · `bnbc:2020:p08:chapter:1:clause:1.3.14:marker:f:pdf-0070-line-0028`
+- [L T Main Incoming Cable and Service Connection 1.3.14(g)](../records/0c/0cedd9a93843877b8ce0c63024e4b632cbccd2ae272cad949fe29427dd0a9bff.json) · `bnbc:2020:p08:chapter:1:clause:1.3.14:marker:g:pdf-0070-line-0030`
+- [L T Main Incoming Cable and Service Connection 1.3.14(h)](../records/86/8602b3727c0aee9cd95cde8e5e9b51be6ae8d542565c6179244d7ecaf2c9e8df.json) · `bnbc:2020:p08:chapter:1:clause:1.3.14:marker:h:pdf-0070-line-0034`
+- [L T Main Incoming Cable and Service Connection 1.3.14(i)](../records/0f/0f260caf171a390591a152ad5ea027d596981c828ca257150b0ad85117c8eb8f.json) · `bnbc:2020:p08:chapter:1:clause:1.3.14:marker:i:pdf-0071-line-0002`
+- [L T Main Incoming Cable and Service Connection 1.3.14(j)](../records/47/47d4cc889d33d162deb7c74c3af8f69e96cd3a548095185423bb8c2f9258b355.json) · `bnbc:2020:p08:chapter:1:clause:1.3.14:marker:j:pdf-0071-line-0006`
+- [L T Main Incoming Cable and Service Connection 1.3.14(k)](../records/7e/7ee717f3a783e4b9c2844dd7fed9fe219f3c9aa236a457232ade4766830026ab.json) · `bnbc:2020:p08:chapter:1:clause:1.3.14:marker:k:pdf-0071-line-0009`
+- [Laying of HT Underground Cables](../records/6c/6c2c8e117f21ced363c3af8b25ed2341ffd4dc9c98f1a6b08b5f8551fe905210.json) · `bnbc:2020:p08:chapter:1:clause:1.3.25`
+- [Laying of LT Underground Cables](../records/f2/f248a481d3356af618a83b791f6eb6496a11a4d363919716bd7a8ba7fc99b0bc.json) · `bnbc:2020:p08:chapter:1:clause:1.3.24`
+- [Layout of a substation](../records/c7/c72f92ebcbeb118e1ed48036bd8c3ef2ba15578515707071674b5fda56e6b766.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.7`
+- [Layout of a substation 1.3.18.7(a)](../records/08/085f190892b4e513b8669aa436ac9f178ee28ce9cd10e396d8f43d19d2fdc924.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.7:marker:a:pdf-0077-line-0003`
+- [Layout of a substation 1.3.18.7(b)](../records/b3/b320c585e534e999104bbe17ea0e1145af94b85bcf2697e4aedf3662a9dc99e1.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.7:marker:b:pdf-0077-line-0005`
+- [Layout of a substation 1.3.18.7(c)](../records/4a/4a9d9b38438b82e0144bb44b9da16176445ffec80a646dc399d2946ec3fc32f2.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.7:marker:c:pdf-0077-line-0007`
+- [Layout of a substation 1.3.18.7(d)](../records/50/50ca6438d2c8a98beabad02cb23408987fd0ab78347601b94b05786baff59ca9.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.7:marker:d:pdf-0077-line-0009`
+- [Layout of a substation 1.3.18.7(e)](../records/ab/abaeab06ba0d17fb1cf70841d3fdf22027bec500b96e39a849ba5ee10021504e.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.7:marker:e:pdf-0077-line-0013`
+- [Layout of a substation 1.3.18.7(f)](../records/c1/c1cf7726f0967d7ce4c38b2a935ec77979657a081635e61f91c6ebc3b2ff37d2.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.7:marker:f:pdf-0077-line-0017`
+- [Layout of a substation 1.3.18.7(g)](../records/f0/f00415f38d0b158b34a7346ab61a024da58570d5da9a07120c13b63a0a69fa9f.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.7:marker:g:pdf-0077-line-0023`
+- [Layout of a substation 1.3.18.7(h)](../records/f9/f944c848d1d2c561354de209b4d37f69a6cd93f3fd51a4151dc2c5364d2f0822.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.7:marker:h:pdf-0077-line-0024`
+- [Layout of a substation 1.3.18.7(i)](../records/ac/ac5e6b1b47dd4bf3a47259467f6c291c27250c1c53672f5baf6d345563df9c12.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.7:marker:i:pdf-0077-line-0026`
+- [LED Lights](../records/8d/8da3c20ee86403e349499917bbf3045d8e9932ad78feb1d755836cfac791d4b4.json) · `bnbc:2020:p08:chapter:1:clause:1.2.8:marker:iv:pdf-0037-line-0002`
+- [Length of a lighting circuit](../records/bc/bc8c22082d95a0d6c2db0cbe4ab3597fe407d73144f0070b931cb5cad7417523.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.3:marker:m:pdf-0054-line-0023`
+- [Less than 50% loading of circuits with more than one outlet](../records/11/118be70a6580eeea0f9ca8592377f8d60bf4dbd081981832de8176f787c28022.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.3:marker:g:pdf-0053-line-0026`
+- [Light and fan circuits must not be mixed with the socket circuits](../records/b2/b2f48f7fb4af38896eab1bbeeecd2827e98d4cff27b20682b84bf8833c591c3f.json) · `bnbc:2020:p08:chapter:1:clause:1.3.5.2`
+- [Lighting Calculations](../records/80/80dbcf23e912d0a757adf59b00eb8869dbdff1a45e5fe4f83cca7a8ec1cd6f56.json) · `bnbc:2020:p08:chapter:1:clause:1.2.3`
+- [Lighting point](../records/1c/1c8e1980f1f6a0be5dd648b7790dbfb96e4b09d7506b03a4700f87e8e9956c1a.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.4:marker:a:pdf-0048-line-0020`
+- [List Of Related Appendices](../records/b1/b17a9353cfb0151d3597735b59b9da791ab4b98748ef38e7cad81c6fc275e016.json) · `bnbc:2020:p08:chapter:1:clause:1.5`
+- [Locating positions of the points on the plan of the building](../records/37/37f2b873e10602e86aaa72a957e7551c079d30d32d253077173f4cc3d13bea15.json) · `bnbc:2020:p08:chapter:1:clause:1.3.5.1`
+- [Location](../records/fc/fcc601d0cb30fc7a234cd44ef2354ac61b208dcb8a23e1c36b5b808c8797acfd.json) · `bnbc:2020:p08:chapter:1:clause:1.3.12.3`
+- [Location](../records/21/21fae2b8b88813d037e0f2efc4ee411c3daf52dcc2d80ac02fe973cf35cc55e2.json) · `bnbc:2020:p08:chapter:1:clause:1.3.26.3`
+- [Location of an electrical substation](../records/85/855de3f3e28112da400c88d1214c7b1e7529c9b903e5a151c416c03eeb81912b.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.2`
+- [Location of an electrical substation 1.3.18.2(i)](../records/d2/d21fbb6940c6cea2371cc1bcbb269508e72a464bfe202c0329574c02a444bd88.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.2:marker:i:pdf-0074-line-0015`
+- [Location of an electrical substation 1.3.18.2(ii)](../records/78/78501eb68e4c2790e69c63a306cf6915160512e5bcdb8de46c3b11678e64d49a.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.2:marker:ii:pdf-0074-line-0017`
+- [Location of an electrical substation 1.3.18.2(iii)](../records/c2/c2a61b509519bf41916d7a0b2341704264dd9650a8e5f530664c5c2215c29f13.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.2:marker:iii:pdf-0074-line-0020`
+- [Location of Distribution Boards](../records/ff/ff1aaf16e0271a33c87da34aac8d429b87c042b2220d3b7a7e3cf087c6fd22a6.json) · `bnbc:2020:p08:chapter:1:clause:1.3.29`
+- [Low Pressure Sodium Lamp](../records/ab/abbf1688982c600869fad5cbadbea5da31e7ac3a1cebbde461c295e7eaf04d94.json) · `bnbc:2020:p08:chapter:1:clause:1.2.8:marker:ix:pdf-0037-line-0027`
+- [LT Busbar Trunking](../records/f7/f72e595b05bfafcf37874dc5c052cc2faedc141875de525eeafb1d93cf56e212.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13.3`
+- [LT Busbar Trunking 1.3.13.3(a)](../records/f5/f5d5082e73faac3e878a9fc9d0b7e0a44efbc1d63ad94f9c0142ee3e05fa994e.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13.3:marker:a:pdf-0069-line-0009`
+- [LT Busbar Trunking 1.3.13.3(b)](../records/f5/f520a7fda78f51b992ec618cf5e43085ec8fad3a4fc816e0b68ef3bafd8908fc.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13.3:marker:b:pdf-0069-line-0017`
+- [LT Busbar Trunking 1.3.13.3(c)](../records/16/16d7b1828e17dd572f5bb3936982034ee5c16305e6e315deb2feb90c239c45b8.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13.3:marker:c:pdf-0069-line-0022`

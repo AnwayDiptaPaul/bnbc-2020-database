@@ -1,0 +1,42 @@
+# permits-and-occupancy
+
+- [It shall be permitted to use an increased effective compressive strength of a strut](../records/2b/2b081c8c47df774626743a64357612ece8ec47a462a742fc7f11ca12f58f0538.json) · `bnbc:2020:p06:appendix:I:clause:I.3.4`
+- [It shall be permitted to use compression reinforcement to increase the strength of](../records/de/deb9fe194ec474057cb08de5f976b6e7076b76af4bdef665590df5ffe1db0e2e.json) · `bnbc:2020:p06:appendix:I:clause:1.3.5`
+- [It shall be permitted to use the following properties for the members in](../records/70/70dcf68ed169ec32058dd0c5adf510bb960cbc7b70dae804133a120ac2d26109.json) · `bnbc:2020:p06:chapter:6:clause:6.3.10.4.1`
+- [Landscaping, sculpture, walkways, water body shall be permitted in the open](../records/4b/4b5e6a5dcb621a8c512cc391bde7eb168743d7c08323a2ef84ba2c578462b100.json) · `bnbc:2020:p03:chapter:1:clause:1.8.11.1`
+- [Length ‡w(cid:2) in Sec 8.2.4.2 shall be permitted to be multiplied by the](../records/e0/e0ab338fb7e8f9b66f73af5a3876d3e6721420efc4fac7bab70ae92111db40eb.json) · `bnbc:2020:p06:chapter:8:clause:8.2.4.3`
+- [Length ‡wZ in Sec 8.2.6.2 shall be permitted to be multiplied by the](../records/09/091bf47f1b65bf42a5d78f852dcc5aa28c681317644c0a6680981cda1ed351a3.json) · `bnbc:2020:p06:chapter:8:clause:8.2.6.3`
+- [Longitudinal bars located within the spiral shall be permitted to be used](../records/65/65960c06ea181a2f33211aa88856c24e9c0b91945ae98a1a448e0dc19008cd84.json) · `bnbc:2020:p06:chapter:6:clause:6.3.13.7.4`
+- [Longitudinal bars located within the ties shall be permitted to be used in](../records/21/212bb5c8dd0017d1136f62f7c6b15f0119063a8caf8670570532e4a087e1c17d.json) · `bnbc:2020:p06:chapter:6:clause:6.3.13.8.7`
+- [Modulus of elasticity, (cid:3)(cid:2), for concrete shall be permitted to be taken as](../records/f6/f6eaf697ede6522ece6bca8bca2629a0a3012dfd7c1d1b20abd9c46b85590e47.json) · `bnbc:2020:p06:chapter:6:clause:6.1.7.1`
+- [Modulus of elasticity, (cid:3)(cid:4), for reinforcement shall be permitted to be](../records/19/198ddb6efd6086dcba0c0c3c959e61c9e977dda1d959e0c8dc183199c14fe2cf.json) · `bnbc:2020:p06:chapter:6:clause:6.1.7.2`
+- [Moment redistribution as permitted by Sec 6.1.6 shall not be applied for](../records/1d/1df8cc3bdf436802f2db70dfe7560dcb954f6040c81362efadefba1d0041a5d7.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.1.7`
+- [Openings of any size shall be permitted in slab systems if shown by analysis](../records/9c/9ceddc7587886ec65d9d823c6b6c5d7662e13c45ed743f231c4712dfa0d6bed2.json) · `bnbc:2020:p06:chapter:6:clause:6.5.4.1`
+- [Openings of any size shall be permitted in the area common to](../records/41/41230b0e3556e467649a729ef5c0fe9811accba955751dffe1ee2baef2ef0388.json) · `bnbc:2020:p06:chapter:6:clause:6.5.4.2.1`
+- [Permissible stresses in Sections 9.5.1 and 9.5.2 shall be permitted to be](../records/a1/a1921356ae0bbded60d33bb14cb3eb8933dd083f0e2296fd94dbe4f626317b11.json) · `bnbc:2020:p06:chapter:9:clause:9.5.2`
+- [Permit disposal and deemed approval workflow](../records/8e/8eb06f7e7561dac685add4a364905a9e804e308fdfc391c4512d741e51f86927.json) · `bnbc:derived:permit-disposal`
+- [Permits](../records/18/18837c51d4afa0762e33a50d8717843ac512b01a9ef828ca35e737ce17a27c90.json) · `bnbc:2020:p02:chapter:3:clause:3.1`
+- [Permits](../records/35/3507b102a474283641fe237ca5cc9055deb9727abf4d8ba8a47df2deb038e784.json) · `bnbc:2020:p07:chapter:1:clause:1.5.8`
+- [Permits (a)](../records/85/8542205be03c00cbecfd87ade3846c903cf7e9892e533f7ac7ea36f4492778da.json) · `bnbc:2020:p07:chapter:1:clause:1.5.8:marker:a:pdf-0013-line-0023`
+- [Permits (a) · (a) Opening or closing of a window or a door or a ventilator;](../records/7f/7f156cf973fc26b53403d5bcd77e71852e5a2bcabf558c1bdaf674d11e9ee5e2.json) · `bnbc:2020:p02:chapter:3:clause:3.1:marker:a:pdf-0014-line-0014`
+- [Permits (b)](../records/9c/9cceb64bf2510b983a0d0064d3ee3edb1978c2ed3d1823f9572693fae09957cb.json) · `bnbc:2020:p07:chapter:1:clause:1.5.8:marker:b:pdf-0013-line-0024`
+- [Permits (b) · (b) Providing internal doors;](../records/d0/d07b18aed9c0aefa6bea4b73ff41b8caa6fb1c34c8110325f3df7744f5f1928d.json) · `bnbc:2020:p02:chapter:3:clause:3.1:marker:b:pdf-0014-line-0015`
+- [Permits (c)](../records/48/48a74227038b3f140c280e4a84306b867079b7c7758fb0fb28f180b6b022ab79.json) · `bnbc:2020:p07:chapter:1:clause:1.5.8:marker:c:pdf-0013-line-0025`
+- [Permits (c) · (c) Providing partitions;](../records/8d/8d6068beb7ab4475eb2963372d9dd107efdcfc6fd96dc276af33e6e39841480f.json) · `bnbc:2020:p02:chapter:3:clause:3.1:marker:c:pdf-0014-line-0016`
+- [Permits (d)](../records/c2/c211a24d50fb72bf677226eeacf49e390795e937b56af12ec2c0cce3292d0937.json) · `bnbc:2020:p07:chapter:1:clause:1.5.8:marker:d:pdf-0013-line-0026`
+- [Permits (d) · (d) Providing false ceiling;](../records/b8/b89350a26400b434d83a12ace8f2acfa46baa70ac3b99cd27f9ae6b1fa693b20.json) · `bnbc:2020:p02:chapter:3:clause:3.1:marker:d:pdf-0014-line-0017`
+- [Permits (e)](../records/5d/5daef73bee5b7405d500242ae31ebc4af350b2f856f7620a6eeaf469a4887679.json) · `bnbc:2020:p07:chapter:1:clause:1.5.8:marker:e:pdf-0013-line-0027`
+- [Permits (e) · (e) Gardening;](../records/be/be705851a23db485c8f1e905fd0a82d36b26bc661541f42defc9fc635eb34589.json) · `bnbc:2020:p02:chapter:3:clause:3.1:marker:e:pdf-0014-line-0018`
+- [Permits (f) · (f) Painting;](../records/08/0883d5ae778f10cd671b5c901e97e7b24271af28687110eb1dc437d6c544d1ac.json) · `bnbc:2020:p02:chapter:3:clause:3.1:marker:f:pdf-0014-line-0019`
+- [Permits (g) · (g) Plastering and patch work;](../records/48/48a3dd281659ffd764599b89c0103fea63ef3d15344d8b53058cfe2af0205d47.json) · `bnbc:2020:p02:chapter:3:clause:3.1:marker:g:pdf-0014-line-0020`
+- [Permits (h) · (h) Re-flooring;](../records/4c/4c025d5cfb3e1f186c1b279f56e6c6440a1c7181339fd127907f64efd0374607.json) · `bnbc:2020:p02:chapter:3:clause:3.1:marker:h:pdf-0014-line-0021`
+- [Permits (i) · (i) Construction of sunshades on one's own land;](../records/98/982d0f51a42d7a5e0acf6366e8c6fb74aa6c78b60309f833af429469a7fb9798.json) · `bnbc:2020:p02:chapter:3:clause:3.1:marker:i:pdf-0014-line-0022`
+- [Permits (k) · (k) Solid boundary walls less than 1.5 m and open boundary wall less than 2.75](../records/4e/4e98f96dcd3e187262b974796ec11eae65633fce1512d75c97836ac00b8c784c.json) · `bnbc:2020:p02:chapter:3:clause:3.1:marker:k:pdf-0014-line-0026`
+- [Permits from Other Agencies](../records/f8/f8dd2d047bb2d491b65640b87fd32da9d861a9b5885f04eaad9a689d5dce59a5.json) · `bnbc:2020:p02:chapter:3:clause:3.8.4`
+- [Permits Obtained Prior to Adoption of Code](../records/f6/f63f437606fee6dafc98c502e6195d747252ed31ef8d178e32bf5b77445ee2bf.json) · `bnbc:2020:p02:chapter:3:clause:3.2.2`
+- [Permitted Construction in the Mandatory Open Space](../records/1a/1a58c1e8d0a0094ac6bc421bc351f0223a53f5faf2befda13e2b00ef0d8ee074.json) · `bnbc:2020:p03:chapter:1:clause:1.8.11`
+- [Permitted Types of Construction](../records/5a/5ad72fc7552f51b68d97076a5a9723524b4611c59eba051b973eb33b50f3b50b.json) · `bnbc:2020:p03:chapter:2:clause:2.4.3`
+- [Post-tensioning tendons shall be permitted to be external to any](../records/92/9205df526683581875ceaff2e8904797120c31a4a5fdcb2e53d2d78012157fa2.json) · `bnbc:2020:p06:chapter:9:clause:9.17.1`
+- [Prestressed slabs not satisfying Sec 9.12.6 shall be permitted provided](../records/3c/3c3c3882214d55766f9a7f5f04b7aeaf229355181c03dafb29fe4776a8f4632a.json) · `bnbc:2020:p06:chapter:9:clause:9.12.7`
+- [Refusal of permit shall be accompanied with reason and the Building Official](../records/8d/8d0ed73a1480cc88d5bcde99201e4d03c783976a63e183a20e183c58811f0433.json) · `bnbc:2020:p02:chapter:3:clause:3.5.3`
+- [Responsibilities of the Authority.The Authority shall (e) · (e) update the requirements of building permit and inspection procedure as](../records/8f/8ffbd0556965a9fbe18c3d961697cfc39232034832d5361a70ede97fa60152d4.json) · `bnbc:2020:p02:chapter:2:clause:13:marker:e:pdf-0007-line-0011`

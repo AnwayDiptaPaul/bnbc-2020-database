@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    125.9893,
+    558.57298,
+    476.82022,
+    568.53318
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 2,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 8,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.K.4(a):at:pdf-1274-line-0008-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.K.4(a)",
+  "official_reference_id": "bnbc:2020:p06:figure:6.K.4(a)",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": "a",
+  "part": 6,
+  "pdf_page": 1274,
+  "raw_line_sha256": "ed05924ebf63a43022df2c7976a4bc2f7c7f2bd7c4188ef5a5261c56b77e0c5a",
+  "raw_page": "raw/part-06/page-1274.json",
+  "raw_page_sha256": "fed9aa29b2238f06371645903887cd23da8a17891b63cd6be4f330a7796acac7",
+  "raw_text": "Figure 6.K.4(a) Calculation of ; and (b) calculation of for single anchors and",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1274-l0008-0a0fdc2872a0.png",
+    "pdf_page": 1274,
+    "pixel_bbox": [
+      377,
+      497,
+      1436,
+      1706
+    ],
+    "pixels": [
+      1059,
+      1209
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "b25d67c7f9c1edd8e8168fadf39d98fe112451ef811bc4d134581efae2946718",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    125.9893,
+    165.96,
+    478.44,
+    568.53318
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:K:clause:K.5.2.1"
+  ],
+  "text_offset": 0
+}

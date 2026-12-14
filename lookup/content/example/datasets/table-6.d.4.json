@@ -1,0 +1,42 @@
+{
+  "label": "Table 6.D.4",
+  "pdf_page": 1161,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/24/p1161.webp",
+  "columns": [
+    "hammer",
+    "release",
+    "EH"
+  ],
+  "rows": [
+    [
+      "automatic",
+      "trip",
+      0.7
+    ],
+    [
+      "donut",
+      "hand dropped",
+      0.6
+    ],
+    [
+      "donut",
+      "cathead with two turns",
+      0.5
+    ],
+    [
+      "safety",
+      "cathead with two turns",
+      [
+        0.55,
+        0.6
+      ]
+    ],
+    [
+      "drop or pin",
+      "hand dropped",
+      0.45
+    ]
+  ],
+  "verification": "Checked all hammer/release combinations and distinguished a range from a single efficiency."
+}

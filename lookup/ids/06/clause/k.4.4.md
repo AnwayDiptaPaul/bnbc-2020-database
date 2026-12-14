@@ -1,0 +1,1 @@
+- [For anchors in concrete, strength reduction factor shall be as follows when the](../../../records/77/7764ff7180099d7599f9f71137a8043a97bba7fdaf3efd489d5d3b407c32d906.json) · PDF 1270

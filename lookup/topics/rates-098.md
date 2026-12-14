@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 710 · 12 mm clear glass](../records/0e/0ede7c4b80f38034638facc18752a10e519af61fe55155635486fad4b2badf54.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:4`
+- [PWD item 711 · 12 mm clear tempered glass](../records/a2/a2cd119c79145907de90c1777fd2694faf05beb4858e0f30f449fb9d9a964f41.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:5`
+- [PWD item 712 · Rubber gasket](../records/28/28d763c401a9cd0f94bec9fb9d4b2d57af49e5a13a83237fa637445a0b89ba26.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:6`
+- [PWD item 713 · Aluminium sheet](../records/a2/a2b971437a8d37464adc514aa3de5baecbb088b2ac79e0e19e6e8363829cfe00.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:7`
+- [PWD item 714 · Protector bit (Single)](../records/64/64f97078fdd670e944b9fd05dfaad10c651f1d33de2a60bff32ea203ddbfb4fb.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:8`
+- [PWD item 715 · Protector bit (Double)](../records/49/494e977cf65123427b21e458f86567497a00759d35db3c87c828dfb4f5b3fc69.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:9`
+- [PWD item 716 · Silicon (1 piece 300 mm)](../records/bf/bf2cd0a14100cde8c8775cdb78de4e996e5dcfc12c38be8f6fadeb0d8d82320d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:10`
+- [PWD item 717 · 75 mm rowel bolt](../records/61/6196a22a90f9b355dda9581fbce923732eed37f7b6fc07b5299b33b3b4b410a9.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:11`
+- [PWD item 718 · 55 mm rowel bolt](../records/12/124c6fdea6094eb3ffde5d4958501bfd9700429d2cee41d93ab8af77313e9281.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:12`
+- [PWD item 719 · 100 mm longs SS hinge](../records/cc/cca57cfa89dc3abf644d0fc5629927ef6828651895ab7aa71d89b00e5249e6d7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:13`
+- [PWD item 72 · Hire charge of excavator for auger boring](../records/17/17609b38de261e47121738526e0999b6eeffe5302df17288376b44b13fe5171d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:17`
+- [PWD item 720 · Locking arrangement with magnet](../records/0f/0f54131caf0659beaff0d460e70281c321dd1f28864fa4b844fb80697381d644.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:14`
+- [PWD item 721 · Steel rowel bolt](../records/14/14756854cd38c0edfa2cb230fcf3273cb3e6b52e1f474244e01d01520fab687e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:15`
+- [PWD item 722 · Norton Tap](../records/50/50b6e449ab9248ad2322a634885a9e9c11d3b22c0ec2cc5edf5f9aef452c98c8.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:16`
+- [PWD item 723 · Masking tape](../records/f5/f5caac7dd060613f3112e97d5d6dd5349cbe15e6717e408be3a88ac09001a97c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:17`
+- [PWD item 724 · Structural sealant](../records/fa/fa7e864ff2c14dd5a1c6b8bfa2c7a3b7f434c03c5ccf8ca4f76fa019bf1e7df8.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:18`
+- [PWD item 725 · Casement 4-bar huge](../records/3e/3e4f69b18a6b079a81812520f9d7113a693137a6ff30e8dbd8e05ae273bba42b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:19`
+- [PWD item 726 · Casement handle](../records/9f/9fa6c11092be4a3fae4dc1fe9d3a3cbe82df0775ef13b3797bd7c81decefcdb6.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:20`
+- [PWD item 727 · Sealant Gum](../records/4e/4e89b5373366b271993c14a6e8d8eb72d412b1b16e3ad25fdd5fcad4f4d64930.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:21`
+- [PWD item 728 · Arm lock](../records/29/29f757dccd1e627ea44b78808be19b489cedecd221d60110ed82267895b09e42.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:22`
+- [PWD item 729 · M.S. angle](../records/6f/6fe3a499933ffc77161f5b1db3f9292611033fb0c5c1e14f60d8dd9cfe809fc8.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:23`
+- [PWD item 73 · Hire charge of desander for auger boring](../records/07/07c9f51073e582b2c1835bbd84af369ea3a751c14fea5130dec15ba11aa2828d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:18`
+- [PWD item 730 · Curtain wall jointer](../records/77/77816900062bda92dc32eda6dda7a76cbe6ab6e1de0759fe1d9229a6cd461a3a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:24`
+- [PWD item 731 · Dow coling silicon gum](../records/63/637835e77f8e8ef107a53c52d2ee8119b7d75ba190f1a8fc76577cd390bc0f98.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:25`
+- [PWD item 732 · Fin connector](../records/a1/a1b9cd2d7d7409a523c39cc9c96aed23184ecf70f98a4f3490eb60d870ed1ac4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:26`
+- [PWD item 733 · Fin hanger](../records/d1/d11f9c342928c71b3b47c0709803d47d31ae5607fdb1daa2ef8b8f0791b1fed1.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:27`
+- [PWD item 734 · Thread Rod](../records/49/49aec86f8d5e70b8d20305687644c55358ba0153473c779ff73882a2abbfdaaa.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:28`
+- [PWD item 735 · MS "U'' bar /channel](../records/90/908ed10ebaf3e5f00a1ee3f552a5375677bfa94ff492ecbdfd4a3396ec6ff9e4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:29`
+- [PWD item 736 · 1.5 mm thick 12 mm x 12 mm aluminium U channel](../records/2b/2b524038e5da3a6acb476cc3a9d7dfacd0ae4d9b7d57d440f6dc38b6de1c8385.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:30`
+- [PWD item 737 · 1.5 mm thick 38 mm x 18 mm aluminium U channel](../records/d0/d0150b10d788c3e745de85eca0cf135ac1f37a799d55d5698d6d209844184af7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:31`
+- [PWD item 738 · 62 mm x 25 mm alluminium U Channel](../records/84/847f0e69942db9431cd9ffbfc509d19414f0c0bbc712eecf34e7be121209e02b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:32`
+- [PWD item 739 · SS U Channel](../records/34/345afdcc1e829dc0c0614aeb6e6cf9446f27952e9d1b5a7cf4e21581907441ef.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:33`
+- [PWD item 74 · Hire charge of mud silo for auger boring](../records/21/212ec5ccb4a46126bca043fe453118a92545cdcba03a69d29bc54962a8e2b79d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:19`
+- [PWD item 740 · 3 mm SS Channel](../records/6a/6aff6f33dc8f278f77618d96a934a1b97116ea6a072acb7e51ab98404b0a7b7e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:34`
+- [PWD item 741 · SS Spider Set](../records/8c/8c6a636990217d96d5562d3c6aa78ff60b89a7aaa0e5b00c07a39e4e37dce179.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:35`
+- [PWD item 742 · S.S. angle](../records/c4/c4b02e519467daa64de22bac9d8c7492e847b855a86b412f2e869807626db5b5.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:36`
+- [PWD item 743 · 8 mm thick PVC board of size 600 x 600 mm](../records/d8/d8e29a28ccaa6d41dfa237ac51cf07733a344c51e8f18895c7facf702dc804ba.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:37`
+- [PWD item 744 · 6 mm thick PVC board of size 600 x 600 mm](../records/41/412fe522c7081adc23242d1ab32ce11b74c2baf6c01438805be69046aaf46818.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:38`
+- [PWD item 745 · 0.6 mm thick plain aluminium board of size 600x600 mm](../records/c4/c4af57a293bbf5d86abb7f43ad80338abfd5d7cf90d8069f288419e58c018261.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:39`
+- [PWD item 746 · 0.6 mm thick perforated aluminium board of size 600x600 mm](../records/9f/9fe3a9c9f63eb3fd97f72cca4a2bb26fd9822a4f66502aa14b2b653953184008.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:40`

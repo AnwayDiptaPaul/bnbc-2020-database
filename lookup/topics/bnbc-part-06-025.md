@@ -1,0 +1,42 @@
+# bnbc-part-06
+
+- [The limiting bearing stress in Sec 6.8.8.1.1 and 6.3.14.1 shall be instead](../records/ad/ad39db64a6403d4017a5a228ddd63633bc5babafb3bdbe9dba85d47df7b9c335.json) · `bnbc:2020:p06:appendix:J:clause:J.10.6.1`
+- [The modification factor for anchor groups loaded eccentrically in shear, ,](../records/ea/eab5a8f78866c61ea1d6fbd0c257eaaba9bef30a2b254eb24c404d10777c8f54.json) · `bnbc:2020:p06:appendix:K:clause:K.6.2.5`
+- [The modification factor for anchor groups loaded eccentrically in tension,](../records/74/74d898ee0fe7468037095f9252bcefd663ba5fa8d270400c4e3f58233c9ba528.json) · `bnbc:2020:p06:appendix:K:clause:K.5.2.4`
+- [The modification factor for anchors located in a concrete member where ℎ](../records/cc/ccb073cf04642e5a64bbbbe7c7d1804c3c5d1330e45aee7281064127f63aeb74.json) · `bnbc:2020:p06:appendix:K:clause:K.6.2.8`
+- [The modification factor for edge effect for a single anchor or group of anchors](../records/34/343d745931cc156a66a874fba7c87b5712cdd7c532db958802123a9ec17667a0.json) · `bnbc:2020:p06:appendix:K:clause:K.6.2.6`
+- [The modification factor for post-installed anchors designed for uncracked](../records/dc/dc8087db41d4f4e4969657509fb82a94cdba42e294915c0af76d0f9aa47f883a.json) · `bnbc:2020:p06:appendix:K:clause:K.5.2.7`
+- [The modular ratio 8H may be taken as the nearest whole number, but not](../records/58/58002bb566f27f8cb76cad219936f72830e8c60fe6c0b204e1987ee1c737c580.json) · `bnbc:2020:p06:appendix:J:clause:J.1.3.6`
+- [The moment of inertia of the frame members shall be based on the gross](../records/dc/dcd8eeedd75f37b43b4ea947148ee0c75b19e0b975bd0864055ed26bfd98a2f2.json) · `bnbc:2020:p06:appendix:J:clause:J.7.4.3`
+- [The Nominal compression strength of a nodal zone, F , shall be](../records/c5/c5a24eae7730c3a0eab1250c0c07452663d5c4de1d3c2d0153a0e98d2257394b.json) · `bnbc:2020:p06:appendix:I:clause:I.5.1`
+- [The nominal concrete breakout strength, or , in shear of a single anchor](../records/8e/8ee36fbf0e2d9570056d220b285d5fcf5c0c18b7f1fce55279325c52af6a51b5.json) · `bnbc:2020:p06:appendix:K:clause:K.6.2.1`
+- [The nominal concrete breakout strength, or , of a single anchor or](../records/9a/9a647d5e5b5ca1118ea243457545d4f450d43ceb68c837993a231071cdca8ff6.json) · `bnbc:2020:p06:appendix:K:clause:K.5.2.1`
+- [The nominal pryout strength, or shall not exceed:](../records/29/29a4e63b0cafe7ff29beb4fa83bb15a3e9b5f931480b11acfec75145983deaae.json) · `bnbc:2020:p06:appendix:K:clause:K.6.3.1`
+- [The nominal pullout strength of a single anchor in tension, , shall not exceed](../records/9c/9c0fc4fef293e9be6260bf95d06e6e29b00b42fb8937ec4bd7b2e273eeab5629.json) · `bnbc:2020:p06:appendix:K:clause:K.5.3.1`
+- [The nominal strength of a single anchor or group of anchors in tension, ,](../records/de/de7b0094431cd818f54ffa01d26f2c252cd4a8fdf8f250bdf0b82c6441abb20d.json) · `bnbc:2020:p06:appendix:K:clause:K.5.1.2`
+- [The nominal strength of a tie, F , shall be taken as](../records/f4/f4d37bcbafb635993de165d39e862ef72cb88cb3e1b58ab7360b82ffea5e3794.json) · `bnbc:2020:p06:appendix:I:clause:I.4.1`
+- [The nominal strength of an anchor in tension as governed by the steel, , shall](../records/04/04d0faeced1fe53b8450c75b909042f41c693e3b2c21f4dec3aa5d16fa2355f3.json) · `bnbc:2020:p06:appendix:K:clause:K.5.1.1`
+- [The Penetrometer](../records/35/353bec90750f7c8f5e4a14047d377b23eecd4c66c354c763ef5c8350681dccbc.json) · `bnbc:2020:p06:appendix:D:clause:D.7.1`
+- [The provisions of Appendix K are not applicable to the design of anchors in](../records/2c/2cf53dad07312fd7c717c1a9aa431839d07c9ae4ad3b5280d181300df0cad837.json) · `bnbc:2020:p06:appendix:K:clause:K.3.3.1`
+- [The provisions of Sec 6.3.8.2 and 6.3.8.3 shall apply to this section.](../records/6b/6b5de57b301e0d7d8834587dd63ae370f2639414045936dc956ed88535b93632.json) · `bnbc:2020:p06:appendix:J:clause:J.3.2.2`
+- [The provisions of Sec 6.5.8 (except as may be superseded by the provisions of](../records/f5/f5cc343bbfb4048f5c087adcba866bef037017781c8faf4a4ff7117124e00977.json) · `bnbc:2020:p06:appendix:J:clause:J.5.2`
+- [The provisions of this section may be used as alternative to those of Sec J.4 for](../records/66/668e203c9e0819085c49999134e1522047f6fd160e26ddd73db7e4e0a9b9ea63.json) · `bnbc:2020:p06:appendix:J:clause:J.5.1`
+- [The provisions of this section shall apply to members with qr less than 5 that are](../records/40/40fb15bd733312f93c646c4e3d6b2d3ecca83be688bdca44ce00f0ca495b6f63.json) · `bnbc:2020:p06:appendix:J:clause:J.8.4.1`
+- [The reinforcement necessary in Sec I.3.3 shall be placed in either two](../records/ab/ab7dc5af9a81fd2efb8e266ba491e9e045ed77a3dddc48d86fb4740219f0acdf.json) · `bnbc:2020:p06:appendix:I:clause:I.3.3.2`
+- [The requirements of Sec 6.8.8 for transfer of force at base shall be applicable](../records/9e/9eaef8e52242669441bbbe95ac92578e25d4d58064d22af01e1ba4089128b456.json) · `bnbc:2020:p06:appendix:J:clause:J.10.6`
+- [The shear strength of ribbed and hollow slabs shall be provided to satisfy the](../records/6e/6e70de59d43f7dd6e29e321a6f2fd5311c5d70a1fd7374e7388e637771980d88.json) · `bnbc:2020:p06:appendix:J:clause:J.6.3`
+- [The tension reinforcement area is replaced in design computations with a](../records/5e/5e88cdb9facdfec3046f71377c0257cc2d8502e334148678549d769704611b61.json) · `bnbc:2020:p06:appendix:J:clause:J.1.3.4`
+- [The transverse reinforcement required by Sec I.3.3 shall be anchored in](../records/cb/cba69893b318f742cb4e2b9bccaa557af438e20b09e7426f6ca95d8ac922b2f2.json) · `bnbc:2020:p06:appendix:I:clause:I.4.3.4`
+- [The value of ℎ for an expansion or undercut post-installed anchor shall not](../records/bd/bd207895a02e8d87cbc2c38eb0170f725367d8d86cfc871f3c98a275456a4de5.json) · `bnbc:2020:p06:appendix:K:clause:K.8.5`
+- [The values of for post-installed expansion and undercut anchors shall be](../records/7b/7bb56bca7682b1d21ee9d35997f537db4685421dc381adf14e18092a0377dabb.json) · `bnbc:2020:p06:appendix:K:clause:K.5.3.2`
+- [The values of ′used for calculation purposes in this Appendix shall not be](../records/03/03cfe600942c2e22667b4ce695c45942920dea7ea4d7914e9eb248b6f6d046d6.json) · `bnbc:2020:p06:appendix:K:clause:K.3.5`
+- [This Appendix is applicable to both cast-in anchors and post-installed anchors.](../records/90/909a68626cb37f8ddfef7b450150271fb9df0bb44b951f0c3f5fa51142186fff.json) · `bnbc:2020:p06:appendix:K:clause:K.2.2`
+- [This section prescribes rules for distribution of flexural reinforcement to control](../records/17/1743edc1284bea551dd202defe2baf9a2a0f34dc0701591f7a8b6b6bbbd99879.json) · `bnbc:2020:p06:appendix:J:clause:J.2.9.1`
+- [Ties and continuity](../records/77/77e6742bf96e9945079d260ddbc23e2c5327f129dc619b011197b4305da4e2fa.json) · `bnbc:2020:p06:chapter:1:clause:1.7.3.3`
+- [Tomlinson Method](../records/34/3405b3ce3b9b1b4092c36da91a762bbb49673f8016c5583e96217938fb33cc86.json) · `bnbc:2020:p06:appendix:G:clause:G.3`
+- [Truss analogy method](../records/64/648a934dbf42baa3ac6b21f16a1c81619ef2d97e39565f03cecf570c5b9e30ec.json) · `bnbc:2020:p06:appendix:J:clause:J.10.9.2`
+- [Ultrasonic Testing](../records/ca/ca6b9db8d3397e60d2780d34a2b3b662f2fcec06b053df029f138f414dfa3790.json) · `bnbc:2020:p06:appendix:S:clause:S.5.1`
+- [Unless a more detailed calculation is made in accordance with Sec J.8.4.7,](../records/e0/e0eb34df9afe69a959f1df47a905b8ee9acbd8a71e993a2934feae4871e6daf8.json) · `bnbc:2020:p06:appendix:J:clause:J.8.4.6`
+- [Unless determined from tension tests in accordance with ACI 355.2, the critical](../records/1c/1c01b1390c872d51bfd43bff2cc4b324b346ca153ddeccb323139a96d4332ae3.json) · `bnbc:2020:p06:appendix:K:clause:K.8.6`
+- [Unless determined in accordance with Sec K.8.4, minimum center-to-center](../records/f8/f87399ddd0fa4733f11d91bc5e8841a78d66f5008254b4776fa93ad865c1a23f.json) · `bnbc:2020:p06:appendix:K:clause:K.8.1`
+- [Unless determined in accordance with Sec K.8.4, minimum edge distances for](../records/88/886b44931d37bb4c24bb19b19354fa819613a2be15a998192e8f6df63d13c71d.json) · `bnbc:2020:p06:appendix:K:clause:K.8.2`

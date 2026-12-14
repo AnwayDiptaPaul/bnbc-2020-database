@@ -1,0 +1,243 @@
+{
+  "bbox": [
+    197.99994,
+    442.9105,
+    450.13993,
+    453.4705
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 29,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.6.13:at:pdf-0443-line-0029",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.6.13",
+  "official_reference_id": "bnbc:2020:p06:equation:6.6.13",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 443,
+  "raw_line_sha256": "90c7f4a66f96bcdb227bc1ab532395ba9c119d2f1382fe88322accf52accc2c3",
+  "raw_page": "raw/part-06/page-0443.json",
+  "raw_page_sha256": "848c7f0f252b44de0ceb50a326d94d1884b18896b3296f7197dfc29a2de21408",
+  "raw_text": "(‡à (6.6.13)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9993,
+        356.47988,
+        366.7222,
+        367.4306
+      ],
+      "line": 25,
+      "text": "6.3.10 Slenderness Effects in Compression Members"
+    },
+    {
+      "bbox": [
+        125.99801,
+        376.9106,
+        485.87025,
+        387.4706
+      ],
+      "line": 26,
+      "text": "6.3.10.1 Slenderness effects shall be permitted to be neglected in the following"
+    },
+    {
+      "bbox": [
+        125.99801,
+        390.8306,
+        151.12736,
+        401.3906
+      ],
+      "line": 27,
+      "text": "cases:"
+    },
+    {
+      "bbox": [
+        149.99832,
+        410.47988,
+        434.17264,
+        421.4306
+      ],
+      "line": 28,
+      "text": "(a) for compression members not braced against side sway when:"
+    },
+    {
+      "bbox": [
+        197.99994,
+        442.9105,
+        450.13993,
+        453.4705
+      ],
+      "line": 29,
+      "text": "(‡à (6.6.13)"
+    },
+    {
+      "bbox": [
+        213.4799,
+        451.06762,
+        236.98444,
+        462.10762
+      ],
+      "line": 30,
+      "text": "≤ 22"
+    },
+    {
+      "bbox": [
+        201.95941,
+        456.62372,
+        206.20449,
+        464.66372
+      ],
+      "line": 31,
+      "text": "(cid:7)"
+    },
+    {
+      "bbox": [
+        149.99974,
+        468.43978,
+        418.09905,
+        479.3905
+      ],
+      "line": 32,
+      "text": "(b) for compression members braced against side sway when:"
+    },
+    {
+      "bbox": [
+        197.99937,
+        494.8705,
+        450.13935,
+        505.4305
+      ],
+      "line": 33,
+      "text": "(‡à (6.6.14)"
+    },
+    {
+      "bbox": [
+        213.4799,
+        502.66762,
+        331.42506,
+        514.06762
+      ],
+      "line": 34,
+      "text": "≤ 34−12(p(cid:28)⁄pq)≤ 40"
+    },
+    {
+      "bbox": [
+        201.95883,
+        508.58362,
+        206.20391,
+        516.62362
+      ],
+      "line": 35,
+      "text": "(cid:7)"
+    },
+    {
+      "bbox": [
+        125.99843,
+        520.9105,
+        486.02571,
+        531.4705
+      ],
+      "line": 36,
+      "text": "Where, is positive if the column is bent in single curvature, and negative if"
+    },
+    {
+      "bbox": [
+        160.07902,
+        528.71338,
+        191.56732,
+        539.63338
+      ],
+      "line": 37,
+      "text": "p(cid:28)⁄pq"
+    },
+    {
+      "bbox": [
+        125.99922,
+        534.8305,
+        293.0038,
+        545.3905
+      ],
+      "line": 38,
+      "text": "the member is bent in double curvature."
+    },
+    {
+      "bbox": [
+        125.99922,
+        554.8705,
+        485.99172,
+        565.4305
+      ],
+      "line": 39,
+      "text": "Compression members may be considered to be braced against side sway when"
+    },
+    {
+      "bbox": [
+        125.99423,
+        568.9105,
+        486.04172,
+        579.4705
+      ],
+      "line": 40,
+      "text": "bracing elements have a total stiffness, resisting lateral movement of that story, of at"
+    },
+    {
+      "bbox": [
+        125.99922,
+        582.8305,
+        397.62138,
+        593.3905
+      ],
+      "line": 41,
+      "text": "least 12 times the gross stiffness of the columns within the story."
+    },
+    {
+      "bbox": [
+        125.99922,
+        602.8705,
+        486.04099,
+        613.4305
+      ],
+      "line": 42,
+      "text": "The Jackson and Moreland Alignment Charts (Figure 6.6.5), which allow a graphical"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0443-l0029-c5d319c949ea.png",
+    "pdf_page": 443,
+    "pixel_bbox": [
+      367,
+      1256,
+      1506,
+      1409
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "ae8fff3d4e7d0bcc904f5ee7c81f2923e01dd2b0d33c43fb4da2245705989cda",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    418.9105,
+    501.84,
+    469.4705
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.3.10.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

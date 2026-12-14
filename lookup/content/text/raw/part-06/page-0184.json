@@ -1,0 +1,2043 @@
+{
+  "clean_text": "3232 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n2.5.15.3 Seismic design force\nThe seismic design force, Fc, applied in the horizontal direction shall be centered\n'\nat the component’s center of gravity and distributed relative to the components\nmass distribution and shall be determined as follows:\n c a h W c I c  z\nF  12 \nc\nR c  h (6.2.57)\nWhere,\n0.75L3I+.+ ≤&+ ≤1.5L3I+.+\na+ 5 component amplification factor which varies from 1.0 to 2.5 (Table\n6.2.22 or Table 6.2.23).\nL 3 5 expected horizontal peak ground acceleration (in g) for design 5\n0.67Z S\nI+ 5 weight of component\n@+ 5 component response reduction factor which varies from 1.0 to\n12.0 (Table 6.2.22 or Table 6.2.23)\n4 5 height above the base of the point of attachment of the component,\nbut z shall not be taken less than 0 and the value of 4/ℎ need not\nexceed 1.0\nh 5 roof height of structure above the base\nThe force &+ shall be independently applied in at least two orthogonal horizontal\ndirections in combination with service loads associated with the component. In\naddition, the component shall also be designed for a concurrent vertical force of\n±\n0.5ahWc.\nWhere non-seismic loads on nonstructural components exceed &+ such loads\nshall govern the strength design, but the seismic detailing requirements and\nlimitations shall apply.\n2.5.15.4 Seismic relative displacements\nThe relative seismic displacement, #+ for two connection points on the same\nstructure A, one at a height ℎ(cid:27) and other at height ℎH, for use in component\ndesign shall be determined as follows:\nD  \nc xA yA\n(6.2.58)\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25666,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25666,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "3232evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "3232 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        113.20032,
+        265.06527,
+        123.76062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            113.20032,
+            265.06527,
+            123.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.5.15.3Seismicdesignforce"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "2.5.15.3 Seismic design force"
+    },
+    {
+      "bbox": [
+        125.9999,
+        132.14142,
+        486.09212,
+        143.80062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            133.24062,
+            246.26269,
+            143.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Theseismicdesignforce,F"
+        },
+        {
+          "bbox": [
+            246.12024,
+            132.14142,
+            249.18377,
+            139.10142
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96,
+          "text": "c"
+        },
+        {
+          "bbox": [
+            249.2403,
+            133.24062,
+            486.09212,
+            143.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ",appliedinthehorizontaldirectionshallbecentered"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 70,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "The seismic design force, Fc, applied in the horizontal direction shall be centered"
+    },
+    {
+      "bbox": [
+        479.16122,
+        140.86686,
+        481.65918,
+        151.42686
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            479.16122,
+            140.86686,
+            481.65918,
+            151.42686
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56,
+          "text": "'"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "'"
+    },
+    {
+      "bbox": [
+        125.9989,
+        147.16062,
+        486.09382,
+        157.72062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            147.16062,
+            486.09382,
+            157.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "atthecomponent’scenterofgravityanddistributedrelativetothecomponents"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "at the component’s center of gravity and distributed relative to the components"
+    },
+    {
+      "bbox": [
+        125.9985,
+        161.20062,
+        365.06433,
+        171.76062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9985,
+            161.20062,
+            365.06433,
+            171.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "massdistributionandshallbedeterminedasfollows:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 46,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "mass distribution and shall be determined as follows:"
+    },
+    {
+      "bbox": [
+        222.42212,
+        172.03945,
+        313.78257,
+        184.8907
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            222.42212,
+            172.03945,
+            232.71539,
+            182.63913
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.59968,
+          "text": ""
+        },
+        {
+          "bbox": [
+            231.47874,
+            176.2187,
+            235.22658,
+            184.8907
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.672,
+          "text": "c"
+        },
+        {
+          "bbox": [
+            236.63983,
+            172.071,
+            242.20484,
+            182.671
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.6,
+          "text": "a"
+        },
+        {
+          "bbox": [
+            242.88098,
+            176.2187,
+            247.46841,
+            184.8907
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.672,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            247.68002,
+            172.071,
+            257.15958,
+            182.671
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.6,
+          "text": "W"
+        },
+        {
+          "bbox": [
+            257.75968,
+            176.2187,
+            261.50753,
+            184.8907
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.672,
+          "text": "c"
+        },
+        {
+          "bbox": [
+            263.2803,
+            172.071,
+            266.66586,
+            182.671
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.6,
+          "text": "I"
+        },
+        {
+          "bbox": [
+            267.60008,
+            176.2187,
+            271.34792,
+            184.8907
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.672,
+          "text": "c"
+        },
+        {
+          "bbox": [
+            275.40023,
+            173.2392,
+            279.4629,
+            183.8392
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.6,
+          "text": ""
+        },
+        {
+          "bbox": [
+            302.28006,
+            172.671,
+            307.041,
+            183.271
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.6,
+          "text": "z"
+        },
+        {
+          "bbox": [
+            309.7199,
+            173.2392,
+            313.78257,
+            183.8392
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.6,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.672
+        },
+        {
+          "characters": 4,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.6
+        },
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 10.59968
+        },
+        {
+          "characters": 2,
+          "font": "WTYBWF+Symbol",
+          "size": 10.6
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": " c a h W c I c  z"
+    },
+    {
+      "bbox": [
+        199.68037,
+        179.4792,
+        313.78257,
+        190.5592
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            199.68037,
+            179.511,
+            205.25596,
+            190.111
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.6,
+          "text": "F"
+        },
+        {
+          "bbox": [
+            214.20073,
+            179.4792,
+            279.4629,
+            190.5592
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.6,
+          "text": ""
+        },
+        {
+          "bbox": [
+            279.83969,
+            179.4792,
+            285.12962,
+            190.0792
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.6,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            286.32044,
+            179.4792,
+            292.12879,
+            190.0792
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.6,
+          "text": ""
+        },
+        {
+          "bbox": [
+            294.59968,
+            179.4792,
+            299.88961,
+            190.0792
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.6,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            309.7199,
+            179.9592,
+            313.78257,
+            190.5592
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.6,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.6
+        },
+        {
+          "characters": 4,
+          "font": "WTYBWF+Symbol",
+          "size": 10.6
+        },
+        {
+          "characters": 2,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.6
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "F  12 "
+    },
+    {
+      "bbox": [
+        205.44041,
+        183.6587,
+        209.18825,
+        192.3307
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            205.44041,
+            183.6587,
+            209.18825,
+            192.3307
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.672,
+          "text": "c"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.672
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "c"
+    },
+    {
+      "bbox": [
+        242.28028,
+        187.791,
+        449.9338,
+        203.80052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            242.28028,
+            187.791,
+            248.5224,
+            198.391
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.6,
+          "text": "R"
+        },
+        {
+          "bbox": [
+            249.24003,
+            191.9387,
+            252.98787,
+            200.6107
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.672,
+          "text": "c"
+        },
+        {
+          "bbox": [
+            275.40023,
+            189.3192,
+            279.4629,
+            199.9192
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.6,
+          "text": ""
+        },
+        {
+          "bbox": [
+            302.04052,
+            187.791,
+            307.64784,
+            198.391
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.6,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            309.7199,
+            189.3192,
+            313.78257,
+            199.9192
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.6,
+          "text": ""
+        },
+        {
+          "bbox": [
+            413.63873,
+            193.24052,
+            449.9338,
+            203.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(6.2.57)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.672
+        },
+        {
+          "characters": 2,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.6
+        },
+        {
+          "characters": 2,
+          "font": "WTYBWF+Symbol",
+          "size": 10.6
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "R c  h (6.2.57)"
+    },
+    {
+      "bbox": [
+        125.99829,
+        219.16052,
+        158.27922,
+        229.72052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99829,
+            219.16052,
+            158.27922,
+            229.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        161.99875,
+        239.20052,
+        293.37147,
+        249.76052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99875,
+            239.20052,
+            187.55345,
+            249.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "0.75L"
+        },
+        {
+          "bbox": [
+            187.5601,
+            239.64452,
+            192.25348,
+            247.20452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            192.84004,
+            239.20052,
+            202.85298,
+            249.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "I"
+        },
+        {
+          "bbox": [
+            200.52042,
+            239.64452,
+            204.33097,
+            247.20452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "+"
+        },
+        {
+          "bbox": [
+            205.08074,
+            239.20052,
+            209.07538,
+            249.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "."
+        },
+        {
+          "bbox": [
+            208.44035,
+            239.64452,
+            212.25089,
+            247.20452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "+"
+        },
+        {
+          "bbox": [
+            215.64064,
+            239.20052,
+            232.88042,
+            249.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "≤&"
+        },
+        {
+          "bbox": [
+            230.88063,
+            239.64452,
+            234.69118,
+            247.20452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "+"
+        },
+        {
+          "bbox": [
+            238.2007,
+            239.20052,
+            268.67823,
+            249.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "≤1.5L"
+        },
+        {
+          "bbox": [
+            268.68067,
+            239.64452,
+            273.37406,
+            247.20452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            273.96062,
+            239.20052,
+            283.97356,
+            249.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "I"
+        },
+        {
+          "bbox": [
+            281.641,
+            239.64452,
+            285.45155,
+            247.20452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "+"
+        },
+        {
+          "bbox": [
+            286.20132,
+            239.20052,
+            290.19596,
+            249.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "."
+        },
+        {
+          "bbox": [
+            289.56093,
+            239.64452,
+            293.37147,
+            247.20452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "+"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 16,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "0.75L3I+.+ ≤&+ ≤1.5L3I+.+"
+    },
+    {
+      "bbox": [
+        161.99975,
+        259.24052,
+        486.10989,
+        269.80052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99975,
+            259.24052,
+            168.32371,
+            269.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "a"
+        },
+        {
+          "bbox": [
+            168.36064,
+            259.68452,
+            172.17119,
+            267.24452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "+"
+        },
+        {
+          "bbox": [
+            175.07875,
+            259.24052,
+            486.10989,
+            269.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5componentamplificationfactorwhichvariesfrom1.0to2.5(Table"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 59,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "a+ 5 component amplification factor which varies from 1.0 to 2.5 (Table"
+    },
+    {
+      "bbox": [
+        162.00075,
+        273.16052,
+        265.6798,
+        283.72052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00075,
+            273.16052,
+            265.6798,
+            283.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "6.2.22orTable6.2.23)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "6.2.22 or Table 6.2.23)."
+    },
+    {
+      "bbox": [
+        161.99969,
+        293.20052,
+        486.07956,
+        303.76052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99969,
+            293.20052,
+            167.87043,
+            303.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "L"
+        },
+        {
+          "bbox": [
+            167.8795,
+            293.64452,
+            172.57288,
+            301.20452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            176.3999,
+            293.20052,
+            486.07956,
+            303.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5expectedhorizontalpeakgroundacceleration(ing)fordesign5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 57,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "L 3 5 expected horizontal peak ground acceleration (in g) for design 5"
+    },
+    {
+      "bbox": [
+        162.00031,
+        307.24052,
+        192.54903,
+        317.80052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00031,
+            307.24052,
+            192.54903,
+            317.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "0.67ZS"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "0.67Z S"
+    },
+    {
+      "bbox": [
+        161.9999,
+        327.16052,
+        281.48005,
+        337.72052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.9999,
+            327.16052,
+            172.01284,
+            337.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "I"
+        },
+        {
+          "bbox": [
+            169.80005,
+            327.60452,
+            173.6106,
+            335.16452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "+"
+        },
+        {
+          "bbox": [
+            176.39759,
+            327.16052,
+            281.48005,
+            337.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5weightofcomponent"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 19,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "I+ 5 weight of component"
+    },
+    {
+      "bbox": [
+        161.9999,
+        347.20052,
+        486.08386,
+        357.76052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.9999,
+            347.20052,
+            168.71384,
+            357.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "@"
+        },
+        {
+          "bbox": [
+            168.47957,
+            347.64452,
+            172.29011,
+            355.20452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "+"
+        },
+        {
+          "bbox": [
+            177.35687,
+            347.20052,
+            486.08386,
+            357.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5componentresponsereductionfactorwhichvariesfrom1.0to"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 54,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "@+ 5 component response reduction factor which varies from 1.0 to"
+    },
+    {
+      "bbox": [
+        161.9989,
+        361.24052,
+        317.09536,
+        371.80052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.9989,
+            361.24052,
+            317.09536,
+            371.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "12.0(Table6.2.22orTable6.2.23)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "12.0 (Table 6.2.22 or Table 6.2.23)"
+    },
+    {
+      "bbox": [
+        161.99969,
+        381.16052,
+        486.12482,
+        391.72052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99969,
+            381.16052,
+            486.12482,
+            391.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "45heightabovethebaseofthepointofattachmentofthecomponent,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "4 5 height above the base of the point of attachment of the component,"
+    },
+    {
+      "bbox": [
+        161.99969,
+        395.20052,
+        486.08436,
+        405.76052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99969,
+            395.20052,
+            486.08436,
+            405.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "butzshallnotbetakenlessthan0andthevalueof4/ℎneednot"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "but z shall not be taken less than 0 and the value of 4/ℎ need not"
+    },
+    {
+      "bbox": [
+        161.99969,
+        409.24052,
+        209.11985,
+        419.80052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99969,
+            409.24052,
+            209.11985,
+            419.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "exceed1.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "exceed 1.0"
+    },
+    {
+      "bbox": [
+        156.33436,
+        429.16038,
+        353.50507,
+        439.72042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            156.33436,
+            429.16038,
+            165.75639,
+            439.72031
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            170.1599,
+            429.16042,
+            353.50507,
+            439.72042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5roofheightofstructureabovethebase"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 34,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "h 5 roof height of structure above the base"
+    },
+    {
+      "bbox": [
+        125.9977,
+        456.04042,
+        486.09724,
+        466.60042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9977,
+            456.04042,
+            177.31799,
+            466.60042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Theforce&"
+        },
+        {
+          "bbox": [
+            175.31981,
+            456.48442,
+            179.13035,
+            464.04442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "+"
+        },
+        {
+          "bbox": [
+            182.03712,
+            456.04042,
+            486.09724,
+            466.60042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "shallbeindependentlyappliedinatleasttwoorthogonalhorizontal"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 68,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "The force &+ shall be independently applied in at least two orthogonal horizontal"
+    },
+    {
+      "bbox": [
+        125.99869,
+        471.04042,
+        486.12519,
+        481.60042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99869,
+            471.04042,
+            486.12519,
+            481.60042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "directionsincombinationwithserviceloadsassociatedwiththecomponent.In"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "directions in combination with service loads associated with the component. In"
+    },
+    {
+      "bbox": [
+        125.99924,
+        486.04042,
+        485.96073,
+        496.60042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99924,
+            486.04042,
+            485.96073,
+            496.60042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "addition,thecomponentshallalsobedesignedforaconcurrentverticalforceof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "addition, the component shall also be designed for a concurrent vertical force of"
+    },
+    {
+      "bbox": [
+        125.99924,
+        494.74666,
+        133.87257,
+        505.30666
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99924,
+            494.74666,
+            133.87257,
+            505.30666
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56,
+          "text": "±"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "±"
+    },
+    {
+      "bbox": [
+        136.19923,
+        499.94112,
+        174.00059,
+        511.60042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            136.19923,
+            501.04042,
+            149.95842,
+            511.60042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "0.5"
+        },
+        {
+          "bbox": [
+            144.33436,
+            501.04038,
+            153.08184,
+            511.60031
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993,
+          "text": "a"
+        },
+        {
+          "bbox": [
+            151.42586,
+            499.94112,
+            157.63532,
+            506.90095
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.95983,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            153.33436,
+            501.04038,
+            166.64559,
+            511.60031
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993,
+          "text": "W"
+        },
+        {
+          "bbox": [
+            164.98586,
+            499.94112,
+            170.42433,
+            506.90095
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.95983,
+          "text": "c"
+        },
+        {
+          "bbox": [
+            171.8399,
+            501.04042,
+            174.00059,
+            511.60042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.95983
+        },
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 4,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "0.5ahWc."
+    },
+    {
+      "bbox": [
+        125.99916,
+        522.04042,
+        486.08947,
+        532.60042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99916,
+            522.04042,
+            430.40753,
+            532.60042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Wherenon-seismicloadsonnonstructuralcomponentsexceed&"
+        },
+        {
+          "bbox": [
+            428.39951,
+            522.48442,
+            432.21005,
+            530.04442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "+"
+        },
+        {
+          "bbox": [
+            437.15684,
+            522.04042,
+            486.08947,
+            532.60042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "suchloads"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 62,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "Where non-seismic loads on nonstructural components exceed &+ such loads"
+    },
+    {
+      "bbox": [
+        125.99617,
+        537.04042,
+        486.09843,
+        547.60042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99617,
+            537.04042,
+            486.09843,
+            547.60042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "shallgovernthestrengthdesign,buttheseismicdetailingrequirementsand"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "shall govern the strength design, but the seismic detailing requirements and"
+    },
+    {
+      "bbox": [
+        125.99691,
+        552.04042,
+        227.51847,
+        562.60042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99691,
+            552.04042,
+            227.51847,
+            562.60042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "limitationsshallapply."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "limitations shall apply."
+    },
+    {
+      "bbox": [
+        125.99691,
+        572.20042,
+        311.73217,
+        582.76042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99691,
+            572.20042,
+            311.73217,
+            582.76042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.5.15.4Seismicrelativedisplacements"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "2.5.15.4 Seismic relative displacements"
+    },
+    {
+      "bbox": [
+        125.99691,
+        592.24042,
+        486.10506,
+        602.80042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99691,
+            592.24042,
+            296.37402,
+            602.80042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Therelativeseismicdisplacement,#"
+        },
+        {
+          "bbox": [
+            295.79967,
+            592.68442,
+            299.61022,
+            600.24442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "+"
+        },
+        {
+          "bbox": [
+            304.19699,
+            592.24042,
+            486.10506,
+            602.80042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "fortwoconnectionpointsonthesame"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 63,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "The relative seismic displacement, #+ for two connection points on the same"
+    },
+    {
+      "bbox": [
+        125.99791,
+        606.16042,
+        486.08862,
+        616.72042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99791,
+            606.16042,
+            265.04924,
+            616.72042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "structureA,oneataheightℎ"
+        },
+        {
+          "bbox": [
+            265.07983,
+            606.60442,
+            269.5393,
+            614.16442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            274.078,
+            606.16042,
+            374.36984,
+            616.72042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "andotheratheightℎ"
+        },
+        {
+          "bbox": [
+            374.40073,
+            606.60442,
+            379.17711,
+            614.16442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "H"
+        },
+        {
+          "bbox": [
+            379.68068,
+            606.16042,
+            486.08862,
+            616.72042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ",foruseincomponent"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 59,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "structure A, one at a height ℎ(cid:27) and other at height ℎH, for use in component"
+    },
+    {
+      "bbox": [
+        125.99859,
+        620.20042,
+        296.66543,
+        630.76042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99859,
+            620.20042,
+            296.66543,
+            630.76042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "designshallbedeterminedasfollows:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 33,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "design shall be determined as follows:"
+    },
+    {
+      "bbox": [
+        199.91999,
+        625.32994,
+        261.08227,
+        636.50993
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            199.91999,
+            625.36393,
+            207.10663,
+            636.50993
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 11.146,
+          "text": "D"
+        },
+        {
+          "bbox": [
+            216.2399,
+            625.33049,
+            222.34743,
+            636.47649
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 11.146,
+          "text": ""
+        },
+        {
+          "bbox": [
+            223.82198,
+            625.32994,
+            233.12227,
+            636.47664
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 11.1467,
+          "text": ""
+        },
+        {
+          "bbox": [
+            245.1599,
+            625.33049,
+            251.26743,
+            636.47649
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 11.146,
+          "text": ""
+        },
+        {
+          "bbox": [
+            251.78198,
+            625.32994,
+            261.08227,
+            636.47664
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 11.1467,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 11.146
+        },
+        {
+          "characters": 2,
+          "font": "WTYBWF+Symbol",
+          "size": 11.146
+        },
+        {
+          "characters": 2,
+          "font": "WTYBWF+Symbol",
+          "size": 11.1467
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "D  "
+    },
+    {
+      "bbox": [
+        207.23922,
+        629.70826,
+        270.53932,
+        638.82826
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            207.23922,
+            629.70826,
+            270.53932,
+            638.82826
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 9.12,
+          "text": "cxAyA"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 9.12
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "c xA yA"
+    },
+    {
+      "bbox": [
+        413.75858,
+        640.24042,
+        450.05326,
+        650.80042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            413.75858,
+            640.24042,
+            450.05326,
+            650.80042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(6.2.58)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "(6.2.58)"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 39,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 184,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "3232 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   2.5.15.3 Seismic design force The seismic design force, Fc, applied in the horizontal direction shall be centered at the component’s center of gravity and distributed relative to the component's mass distribution and shall be determined as follows: hzRIWaFccchcc21 (6.2.57)   Where,  0.75L3I+.+≤&+≤1.5L3I+.+ a+ 5 component amplification factor which varies from 1.0 to 2.5 (Table 6.2.22 or Table 6.2.23). L3 5 expected horizontal peak ground acceleration (in g) for design 5 0.67ZS I+ 5 weight of component @+ 5 component response reduction factor which varies from 1.0 to 12.0 (Table 6.2.22 or Table 6.2.23) 4 5 height above the base of the point of attachment of the component, but z shall not be taken less than 0 and the value of 4/ℎ need not  exceed 1.0 h 5 roof height of structure above the base   The force &+ shall be independently applied in at least two orthogonal horizontal directions in combination with service loads associated with the component. In addition, the component shall also be designed for a concurrent vertical force of ± 0.5ahWc. Where non-seismic loads on nonstructural components exceed &+ such loads shall govern the strength design, but the seismic detailing requirements and limitations shall apply. 2.5.15.4 Seismic relative displacements  The relative seismic displacement, #+ for two connection points on the same structure A, one at a height ℎ(cid:27) and other at height ℎH, for use in component design shall be determined as follows: yAxAcD (6.2.58) BNBC 2020Part VIChapter 2",
+  "raw_text": "3232 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n2.5.15.3 Seismic design force\nThe seismic design force, Fc, applied in the horizontal direction shall be centered\n'\nat the component’s center of gravity and distributed relative to the components\nmass distribution and shall be determined as follows:\n c a h W c I c  z\nF  12 \nc\nR c  h (6.2.57)\nWhere,\n0.75L3I+.+ ≤&+ ≤1.5L3I+.+\na+ 5 component amplification factor which varies from 1.0 to 2.5 (Table\n6.2.22 or Table 6.2.23).\nL 3 5 expected horizontal peak ground acceleration (in g) for design 5\n0.67Z S\nI+ 5 weight of component\n@+ 5 component response reduction factor which varies from 1.0 to\n12.0 (Table 6.2.22 or Table 6.2.23)\n4 5 height above the base of the point of attachment of the component,\nbut z shall not be taken less than 0 and the value of 4/ℎ need not\nexceed 1.0\nh 5 roof height of structure above the base\nThe force &+ shall be independently applied in at least two orthogonal horizontal\ndirections in combination with service loads associated with the component. In\naddition, the component shall also be designed for a concurrent vertical force of\n±\n0.5ahWc.\nWhere non-seismic loads on nonstructural components exceed &+ such loads\nshall govern the strength design, but the seismic detailing requirements and\nlimitations shall apply.\n2.5.15.4 Seismic relative displacements\nThe relative seismic displacement, #+ for two connection points on the same\nstructure A, one at a height ℎ(cid:27) and other at height ℎH, for use in component\ndesign shall be determined as follows:\nD  \nc xA yA\n(6.2.58)\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

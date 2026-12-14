@@ -1,0 +1,42 @@
+# steel-design
+
+- [Criteria for rectangular HSS](../records/96/96c611acf7ea76140c49283dcdc80d11fbddbaf4ae6a9af52a935979218e29c3.json) · `bnbc:2020:p06:chapter:10:clause:10.11.2.3`
+- [Criteria for rectangular HSS](../records/f9/f9253a1a305fcaefb4c2f626ac12b455fbb8ed91855c60ffaa3825a7c39987f6.json) · `bnbc:2020:p06:chapter:10:clause:10.11.3.3`
+- [Criteria for round HSS](../records/fc/fc04bed84e83210fd7ea5999cfbecb71902a80e3b920c0bb94539f37e70a7829.json) · `bnbc:2020:p06:chapter:10:clause:10.11.2.2`
+- [Criteria for round HSS](../records/1c/1c1eeae585ee533a0321ea75010111430072edb37793772accb01dc251a23483.json) · `bnbc:2020:p06:chapter:10:clause:10.11.3.2`
+- [Criterion for rectangular HSS](../records/2c/2c9e5d9048ddcb7c84874b6c2ecf944b797507458beabfc47055eee44ce25e91.json) · `bnbc:2020:p06:chapter:10:clause:10.11.1.3.2`
+- [Criterion for rectangular HSS](../records/29/296f32450eef794455a2929cbf5d5ff5f16748bfc852247c476b3fca4b9ceafc.json) · `bnbc:2020:p06:chapter:10:clause:10.11.1.4.2`
+- [Criterion for round HSS](../records/bf/bfd13106e4a47de63e47254c5a48a59d37fe2453b698cd8630cefa0bdfe55e24.json) · `bnbc:2020:p06:chapter:10:clause:10.11.1.3.1`
+- [Criterion for round HSS](../records/f1/f1c70b03fefd12b02858396e894a220fd9f652ad77f358c806103d19976eb29d.json) · `bnbc:2020:p06:chapter:10:clause:10.11.1.4.1`
+- [Definitions](../records/c5/c571ac7562aa6a67efc13e1431adf895ca4b149e6d98a02bcedfc6bcb40b2bd0.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2`
+- [Deflections](../records/eb/eb73897bb51d7dec7cd944373af1f7a4329cfac403e3b4efa27e1055500e1e7d.json) · `bnbc:2020:p06:chapter:10:clause:10.12.3`
+- [Demand critical welds](../records/51/513389362ab8cad6a0599cd0a659b59ea3400dd239593521249b0c4188f18fe5.json) · `bnbc:2020:p06:chapter:10:clause:10.20.15.10`
+- [Demand critical welds](../records/77/77e57d96e3f0eefcadf309b2fb5fed42090f100f4f759d8b8c1e61fcbb56a30f.json) · `bnbc:2020:p06:chapter:10:clause:10.20.7.3.2`
+- [Design basis](../records/46/4607e5fc34f8119156119440e4af032916536fead5808bf5d257c2fc6668d742.json) · `bnbc:2020:p06:chapter:10:clause:10.10.1.1`
+- [Design Basis](../records/68/68e519edca56517e27ddc31e2ea90dcb24070100e7ea3e1873db800bcdb52303.json) · `bnbc:2020:p06:chapter:10:clause:10.2.3`
+- [Design by engineering analysis](../records/70/70f10cd437af5ca9284fc6257d05c74ca9aa4c20d00321f73aa2c5a29ba12fc0.json) · `bnbc:2020:p06:chapter:10:clause:10.18.1.2`
+- [Design by first-order analysis](../records/e5/e5e6b9100bd5811647ffe517871130de9d8988f4079a6c83c2b116b002b92023.json) · `bnbc:2020:p06:chapter:10:clause:10.3.2.2.2`
+- [Design by qualification testing](../records/5d/5dda5088eab28e031762217befc93de02b74cd0e40a1571fe282f2c51eb37d86.json) · `bnbc:2020:p06:chapter:10:clause:10.18.1.3`
+- [Design by Qualification Testing](../records/52/52c4d65eb265acb4ed547246fba2f9777c9cce0db35db3c80eeb966b2297b827.json) · `bnbc:2020:p06:chapter:10:clause:10.18.3`
+- [Design by second-order analysis](../records/b9/b97a3c97fb92b866885d696f71fc73ab470ed28d23a9f0d86fe6a5ddb9ab1845.json) · `bnbc:2020:p06:chapter:10:clause:10.3.2.2.1`
+- [Design Drawings and Specifications](../records/ee/ee5496f15acbc6a73d824dd8d4135d241da81e60cd6588ceef2ea614e2c949ae.json) · `bnbc:2020:p06:chapter:10:clause:10.13.1`
+- [Design for connection](../records/31/314ba2d9a7af2fbd7aac2c95f8b0d03781700743f24e906243023932a8c1925f.json) · `bnbc:2020:p06:chapter:10:clause:10.2.3.6`
+- [Design for corrosion effects](../records/1f/1fc3eb0b0e54633f402050bfbd22355b8222649b86b2a17f681e5ad171658f75.json) · `bnbc:2020:p06:chapter:10:clause:10.2.3.11`
+- [Design for Fatigue](../records/cd/cda7baaafbb855a27dabe87ea29e532e75ac702c63de72b0c5a53309d2e5a168.json) · `bnbc:2020:p06:chapter:10:clause:10.17`
+- [Design for fatigue](../records/f8/f82c9bdf25fdcb7a3d66e87b410b9f1bf65450e1faa86cab453923bdf91e24de.json) · `bnbc:2020:p06:chapter:10:clause:10.2.3.9`
+- [Design for Ponding](../records/e9/e93b5217003b074a3fc5dc10b855746905eee178b542e3fce8f73a80623ec931.json) · `bnbc:2020:p06:chapter:10:clause:10.16`
+- [Design for ponding](../records/fc/fc6a3f6d09fd95b4460a634a2fb7f2c6cdc6588fda58e8a057a946f3a1565650.json) · `bnbc:2020:p06:chapter:10:clause:10.2.3.8`
+- [Design for Serviceability](../records/46/462f26d98c5dd50779aa21d4196addf26d136bfe4a2ae81902d616835fc438aa.json) · `bnbc:2020:p06:chapter:10:clause:10.12`
+- [Design for serviceability](../records/d4/d4ce22e0f7b87b3233e58873ff6b20b1d1fad516ad11b04fc596fb5c90ee7d62.json) · `bnbc:2020:p06:chapter:10:clause:10.2.3.7`
+- [Design for stability](../records/ce/cefb45dda349c9b973ba877a1bdaf8d865bcfd82decd39b84e3e86615e1146d2.json) · `bnbc:2020:p06:chapter:10:clause:10.2.3.5`
+- [Design for strength using allowable strength design (ASD)](../records/7b/7b339331304c73d321b7e9cc39ed68bac17dc3419b1f07c8ec9e725aa0b28d0b.json) · `bnbc:2020:p06:chapter:10:clause:10.2.3.4`
+- [Design for strength using load and resistance factor design (LRFD)](../records/52/5236cb6fb8af3b1d503dc698e56dff3a1b9c0d26533d0471254523e3c7f50967.json) · `bnbc:2020:p06:chapter:10:clause:10.2.3.3`
+- [Design of HSS and Box Member Connections](../records/83/831971d54f3f402e5c081145472917d18182a85cce4e82faddeb837d68a1de81.json) · `bnbc:2020:p06:chapter:10:clause:10.11`
+- [Design of Members for Combined Forces and Torsion](../records/b5/b5c789a57defd6799563c97ef667db06f594b83f9936c9392568fbdb204a69bf.json) · `bnbc:2020:p06:chapter:10:clause:10.8`
+- [Design of Members for Compression](../records/71/71ddc4a5b4673dd41abb0b54047d776e12ebee6cc48955348a41ffdb2b80cbeb.json) · `bnbc:2020:p06:chapter:10:clause:10.5`
+- [Design of Members for Flexure](../records/64/64ad85b3dd52ca0d47e1812c582de601f9202300b1e4ca74e94ba40740c764b6.json) · `bnbc:2020:p06:chapter:10:clause:10.6`
+- [Design Of Members For Shear](../records/b8/b8dd8c39a58eba3af4847eb7c53353ec342c13dfb67af52ef6cf5766b4b610a6.json) · `bnbc:2020:p06:chapter:10:clause:10.7`
+- [Design of Members for Tension](../records/0b/0b6a52e8c7e2246838f1c9a9c84321a627ade9c7e47ece9717c8707929462099.json) · `bnbc:2020:p06:chapter:10:clause:10.4`
+- [Design requirements](../records/53/53cd3a4ea586a2d3baaf786d79cfc5fa15a50e1e85e4d978a36b2c9eceecfda9.json) · `bnbc:2020:p06:chapter:10:clause:10.3.2.2`
+- [Design strength](../records/3c/3c593cb6992b7a7bb31589385d30889f79f29596665ca56ad92ec8151a27f99d.json) · `bnbc:2020:p06:chapter:10:clause:10.18.3.1`
+- [Design Stress Range](../records/b7/b7128775eb49064546d7920c9ffc5c789f900da1129ac5e237799855c117b516.json) · `bnbc:2020:p06:chapter:10:clause:10.17.3`

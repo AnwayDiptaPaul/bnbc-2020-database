@@ -1,0 +1,42 @@
+{
+  "label": "Figure 6.3.1",
+  "pdf_page": 243,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/05/p0243.webp",
+  "axes": {
+    "x": "liquid limit LL percent",
+    "y": "plasticity index PI percent"
+  },
+  "chart_lines": {
+    "A": [
+      [
+        "PI=4",
+        "through LL=25.5"
+      ],
+      [
+        "PI=0.73(LL-20)",
+        "beyond LL=25.5"
+      ]
+    ],
+    "U": [
+      [
+        "LL=16",
+        "through PI=7"
+      ],
+      [
+        "PI=0.9(LL-8)",
+        "beyond that bend"
+      ]
+    ],
+    "plasticity_divider_LL": 50
+  },
+  "labels": [
+    "CL-ML in the hatched transition zone",
+    "CL or OL above A on low-plasticity side",
+    "ML or OL below A on low-plasticity side",
+    "CH or OH above A on high-plasticity side",
+    "MH or OH below A on high-plasticity side"
+  ],
+  "scope": "Use the fraction passing the 425 µm sieve. The chart displays soil labels and dividing lines. Full classification also uses the soil test and organic distinctions in §3.5.",
+  "verification": "Read the rendered A and U equations, both axes, hatch, LL=50 divider and zone labels. The figure is defined by the visible line equations and boundaries."
+}

@@ -1,0 +1,193 @@
+{
+  "bbox": [
+    243.59929,
+    348.0118,
+    450.14048,
+    358.54479
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 17,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.6.88:at:pdf-0491-line-0017",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.6.88",
+  "official_reference_id": "bnbc:2020:p06:equation:6.6.88",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 491,
+  "raw_line_sha256": "a466cf9391859694f763e874eb74de0cea7898a1b192698e27e8163c620d8020",
+  "raw_page": "raw/part-06/page-0491.json",
+  "raw_page_sha256": "2d0dcfe122ac0b62b59e12f3aefcfe6f0061c5ef51054b1f08d9a03d8573f684",
+  "raw_text": "Ú\"±&å (6.6.88)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99743,
+        254.8918,
+        484.41276,
+        265.4248
+      ],
+      "line": 11,
+      "text": "moments are being determined, the torsional stiffness shall be multiplied by the ratio"
+    },
+    {
+      "bbox": [
+        125.9987,
+        266.8918,
+        484.54373,
+        277.4248
+      ],
+      "line": 12,
+      "text": "of the moment of inertia of the slab with such a beam to the moment of inertia of the"
+    },
+    {
+      "bbox": [
+        125.9987,
+        279.0118,
+        234.82602,
+        289.5448
+      ],
+      "line": 13,
+      "text": "slab without such a beam."
+    },
+    {
+      "bbox": [
+        125.9997,
+        304.52925,
+        484.42623,
+        316.49225
+      ],
+      "line": 14,
+      "text": "6.5.7.5.3 StiffnessK of the torsional members shall be calculated by the"
+    },
+    {
+      "bbox": [
+        227.2799,
+        311.44247,
+        229.2161,
+        318.42047
+      ],
+      "line": 15,
+      "text": "t"
+    },
+    {
+      "bbox": [
+        125.9987,
+        321.1318,
+        217.35959,
+        331.6648
+      ],
+      "line": 16,
+      "text": "following expression:"
+    },
+    {
+      "bbox": [
+        243.59929,
+        348.0118,
+        450.14048,
+        358.54479
+      ],
+      "line": 17,
+      "text": "Ú\"±&å (6.6.88)"
+    },
+    {
+      "bbox": [
+        198.00009,
+        355.79348,
+        229.58245,
+        366.71348
+      ],
+      "line": 18,
+      "text": "(cid:9)(cid:5) =∑"
+    },
+    {
+      "bbox": [
+        231.23944,
+        360.98948,
+        275.84276,
+        369.0482
+      ],
+      "line": 19,
+      "text": "eë((cid:28)Øåë/eë)(cid:29)"
+    },
+    {
+      "bbox": [
+        125.99944,
+        376.8118,
+        414.58625,
+        387.34479
+      ],
+      "line": 20,
+      "text": "Where, and relate to the transverse span on each side of column."
+    },
+    {
+      "bbox": [
+        158.87696,
+        384.95348,
+        163.72533,
+        395.51348
+      ],
+      "line": 21,
+      "text": "$"
+    },
+    {
+      "bbox": [
+        163.43917,
+        389.18948,
+        167.8081,
+        396.74948
+      ],
+      "line": 22,
+      "text": "q"
+    },
+    {
+      "bbox": [
+        185.63702,
+        384.95348,
+        193.36844,
+        395.51348
+      ],
+      "line": 23,
+      "text": "‡q"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0491-l0017-4a9ba27f3ed4.png",
+    "pdf_page": 491,
+    "pixel_bbox": [
+      367,
+      972,
+      1506,
+      1124
+    ],
+    "pixels": [
+      1139,
+      152
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "26c47e18b3832bfa8b3b6b52c4321e141782789621b206cf2a4768dfbbdc9b22",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    324.0118,
+    501.84,
+    374.54479
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.5.7.5.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

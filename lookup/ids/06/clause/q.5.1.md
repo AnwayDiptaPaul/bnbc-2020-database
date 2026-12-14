@@ -1,0 +1,1 @@
+- [Sources of Inelastic Rotation](../../../records/de/de2a4309413d5af9e27388c877143ca6d46aed52ab5a522e7dbf3014c3ed60a7.json) · PDF 1325

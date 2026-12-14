@@ -1,0 +1,263 @@
+{
+  "bbox": [
+    444.36186,
+    350.6216,
+    486.07623,
+    360.5817
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 16,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.289:at:pdf-0957-line-0016",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.289",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.289",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 957,
+  "raw_line_sha256": "84a1d19b18b4181423d2aa701014011e0c3153e38e723b567c532294a2782a5f",
+  "raw_page": "raw/part-06/page-0957.json",
+  "raw_page_sha256": "bfafda29ea36b52acbaa26d936132a19be2c4e996563da5717815260cb462701",
+  "raw_text": "(6.10.289)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        126.0009,
+        253.7817,
+        486.02161,
+        263.7417
+      ],
+      "line": 11,
+      "text": "where an end brace shall be attached near the top (tension) flange. Lateral bracing shall be"
+    },
+    {
+      "bbox": [
+        126.0009,
+        268.7817,
+        486.11898,
+        278.7417
+      ],
+      "line": 12,
+      "text": "attached to both flanges at the brace point nearest the inflection point for beams subjected"
+    },
+    {
+      "bbox": [
+        126.0009,
+        283.7817,
+        359.39064,
+        293.7417
+      ],
+      "line": 13,
+      "text": "to double curvature bending along the length to be braced."
+    },
+    {
+      "bbox": [
+        126.0009,
+        304.7817,
+        209.70351,
+        314.7417
+      ],
+      "line": 14,
+      "text": "(a) Relative bracing"
+    },
+    {
+      "bbox": [
+        125.9999,
+        325.7817,
+        245.32146,
+        335.7417
+      ],
+      "line": 15,
+      "text": "The required brace strength is"
+    },
+    {
+      "bbox": [
+        444.36186,
+        350.6216,
+        486.07623,
+        360.5817
+      ],
+      "line": 16,
+      "text": "(6.10.289)"
+    },
+    {
+      "bbox": [
+        197.99984,
+        362.1939,
+        298.48511,
+        373.2339
+      ],
+      "line": 17,
+      "text": "H(cid:2)(cid:29) = 0.008 (cid:23)(cid:29)(cid:25)(cid:27)/ℎF"
+    },
+    {
+      "bbox": [
+        125.99531,
+        374.0216,
+        246.39986,
+        383.9816
+      ],
+      "line": 18,
+      "text": "The required brace stiffness is"
+    },
+    {
+      "bbox": [
+        444.36022,
+        402.2216,
+        486.07168,
+        412.1816
+      ],
+      "line": 19,
+      "text": "(6.10.290)"
+    },
+    {
+      "bbox": [
+        228.71976,
+        406.2938,
+        392.60277,
+        414.3338
+      ],
+      "line": 20,
+      "text": "(cid:20) ˜\"¢@Ø ˜\"¢@Ø"
+    },
+    {
+      "bbox": [
+        198.00024,
+        413.4338,
+        428.89407,
+        424.8338
+      ],
+      "line": 21,
+      "text": "m(cid:2)(cid:29) = ¯ ±( ) m(cid:2)(cid:29) = Ω¯ ±(A )"
+    },
+    {
+      "bbox": [
+        228.00013,
+        418.2938,
+        424.29528,
+        430.47524
+      ],
+      "line": 22,
+      "text": "(cid:6) )Ð/â LRFD )Ð/â SD"
+    },
+    {
+      "bbox": [
+        125.99108,
+        428.2616,
+        406.27041,
+        438.2216
+      ],
+      "line": 23,
+      "text": "Where, = 0.75 (LRFD) = 2.00 (ASD)"
+    },
+    {
+      "bbox": [
+        233.99955,
+        439.6706,
+        349.15558,
+        450.2306
+      ],
+      "line": 24,
+      "text": "{ Ω"
+    },
+    {
+      "bbox": [
+        157.31842,
+        449.2616,
+        323.62581,
+        459.2216
+      ],
+      "line": 25,
+      "text": "= distance between flange centroids, mm."
+    },
+    {
+      "bbox": [
+        143.99888,
+        460.6706,
+        154.32306,
+        471.2306
+      ],
+      "line": 26,
+      "text": "ℎF"
+    },
+    {
+      "bbox": [
+        158.99772,
+        470.2616,
+        486.16883,
+        480.2216
+      ],
+      "line": 27,
+      "text": "= 1.0 for bending in single curvature; 2.0 for double curvature; = 2.0 only"
+    },
+    {
+      "bbox": [
+        143.98889,
+        481.6706,
+        438.01901,
+        495.2216
+      ],
+      "line": 28,
+      "text": "a (cid:25) p(cid:27)plies to the brace closest to the inflection point. (cid:25)(cid:27)"
+    },
+    {
+      "bbox": [
+        157.20137,
+        506.2615,
+        287.62455,
+        516.2215
+      ],
+      "line": 29,
+      "text": "= laterally unbraced length, mm."
+    },
+    {
+      "bbox": [
+        144.0006,
+        517.6705,
+        154.1607,
+        528.2305
+      ],
+      "line": 30,
+      "text": "=(cid:2)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0957-l0016-7e65dea8e095.png",
+    "pdf_page": 957,
+    "pixel_bbox": [
+      367,
+      979,
+      1506,
+      1130
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "cb57a1d25bde0def06f5c242378a2a29e96c1264dd49a3e95c3170adb969b7c5",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    326.6216,
+    501.84,
+    376.5817
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.19.3.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,27 @@
+# bnbc-part-09
+
+- [Safety Requirements](../records/29/29139fcabce289ad9266121dee35fdc79dd36ec0f676fbe0148bbc74cd6c7401.json) · `bnbc:2020:p09:chapter:2:clause:2.1.2`
+- [Scope](../records/b5/b578c5fec460ceef625c40fb68608abedca3c265b7c59caca7f9a18199f6b88c.json) · `bnbc:2020:p09:chapter:3:clause:3.1`
+- [Signage shall be installed within the site and building premises to guide visitors](../records/5c/5c0fe7284b931492762a1a493a72d5a3ef26bb8232219f10742f020de03d7ba4.json) · `bnbc:2020:p09:chapter:3:clause:3.8.2.8`
+- [Structural Analysis](../records/8d/8da534d33034c59d7ca66393194e1a2ccc9564a3246041bebf99dfcdcb5904ef.json) · `bnbc:2020:p09:chapter:1:clause:1.3.2`
+- [Structural Requirements](../records/fb/fb208615cdfe20149d9bbaab19decd47c0fd70847a0c4a4e0ebae0c9d77152d4.json) · `bnbc:2020:p09:chapter:2:clause:2.1.4`
+- [Structures of Architectural Significance](../records/c5/c59442029e77e548c50f2ac79b212f747944c8654208f1f30067e6ecffa40a7e.json) · `bnbc:2020:p09:chapter:3:clause:3.2.4`
+- [Structures that impinge directly on the monument/s, identified to be additions,](../records/bb/bb51da35917ed2bf61b36f643b3f5b3134a24b78a67beff265ff928a6ccdcfff.json) · `bnbc:2020:p09:chapter:3:clause:3.8.3.1`
+- [Submittal](../records/5c/5c26e829d18ba73570f9e74dd2a46684687d22afe5c964e7eb6d430f4d733b3a.json) · `bnbc:2020:p09:chapter:1:clause:1.3.3`
+- [Terminology and Conceptual Definitions](../records/08/0802518c8e98d0a5458da214ef1648f852af2264b184cce8f1baa845eeb08134.json) · `bnbc:2020:p09:chapter:3:clause:3.2`
+- [The ability of the natural or mechanical venting, exhaust or pressurization](../records/53/53dc295147f3422d2a028e188395074b815ab069a1dee971521bf78855203aa0.json) · `bnbc:2020:p09:chapter:2:clause:2.1.2.9`
+- [The decision of including different functions shall be made only after thorough](../records/52/52975c9e6bceb641d2caa95b752a85677420eb135616a778882864dfa010c69d.json) · `bnbc:2020:p09:chapter:3:clause:3.8.5.2`
+- [The DRC certificate shall state clearly the following issues-](../records/98/9823952ab9d3af1a207dcf5b13c58ddc49efc98c25136be4d8db75ce32dd763c.json) · `bnbc:2020:p09:chapter:3:clause:3.9.5`
+- [The DRC certificate shall state clearly the following issues- (a) · (a) The extra FAR (Floor Area Ratio) credit in square meter of the built-up area and the](../records/29/293be8204d79f923307448f1f3b7ee0dd7542301046655093e7cb17308c2fe65.json) · `bnbc:2020:p09:chapter:3:clause:3.9.5:marker:a:pdf-0019-line-0023`
+- [The DRC certificate shall state clearly the following issues- (b) · (b) The place and user zone in which the development rights are earned, and](../records/4e/4ea8e7b6d69b60ee250ae8fb03e29ab67d1c1dba19830f60b5ee90d2d5adb7e8.json) · `bnbc:2020:p09:chapter:3:clause:3.9.5:marker:b:pdf-0019-line-0026`
+- [The DRC certificate shall state clearly the following issues- (c) · (c) The areas or zones in which they may be utilized.](../records/25/25a9ab6c4682d4bc8c9b516e700b757a66ba26b9748b59598ee4e7a78690fe35.json) · `bnbc:2020:p09:chapter:3:clause:3.9.5:marker:c:pdf-0019-line-0027`
+- [The lightning protection of the building shall satisfy the requirements specified](../records/45/45425a586e78d6072507c0c275bf018db559d909a0b9050f54a4ac54b032f661.json) · `bnbc:2020:p09:chapter:2:clause:2.1.2.15`
+- [The owner shall fully comply with the results of such evaluation for the existing](../records/71/7151941bbe9882a86a46cfe82cb19b265f58b26efb4ed80c53ede037babbf603.json) · `bnbc:2020:p09:chapter:2:clause:2.2.1.2`
+- [The smoke detection capability within the facility based on the location and](../records/98/98d9febf289108836daee11f17c97c52c21f36c56c159c3370d1885213ef35ed.json) · `bnbc:2020:p09:chapter:2:clause:2.1.2.7`
+- [To control the unplanned density, this TDR should be used only in the planned](../records/8a/8a911d29de18f6f0540a5662ac9a3da570c8af0397d09896daac37f7e669aa42.json) · `bnbc:2020:p09:chapter:3:clause:3.9.6`
+- [To promote the preservation of historic buildings, open space or unique](../records/f1/f13c495dbfc65a348e025019a452da05327c50849d944ab2847fae88e794f0c7.json) · `bnbc:2020:p09:chapter:2:clause:2.1.1.4`
+- [To protect the monument against human impact, movement of visitors within the](../records/4b/4bae055b4b76c62cd07751c1c2e2ab460a768e6ee3e099ef517b0adcf749c05f.json) · `bnbc:2020:p09:chapter:3:clause:3.8.2.7`
+- [Transfer of Development Rights (TDR) is a market-based mechanism that](../records/cd/cd3f06bbdaae20fed01f277e1e3172189f21f1000699c31e5100b7dde3202d18.json) · `bnbc:2020:p09:chapter:3:clause:3.9.2`
+- [Upgrading of the List](../records/0b/0b782b723ed74c24046bbd7fe905054611e6f55b4fa0fb8a81eb564f2057b1cf.json) · `bnbc:2020:p09:chapter:3:clause:3.7.8`
+- [Where a portion of the building is changed to a new use group classification,](../records/49/4904165515657e8941b21f949cd5b214b0e6a31cbe3cf0097d0ee9c74b252572.json) · `bnbc:2020:p09:chapter:1:clause:1.2.3.2`
+- [Where a portion of the building is changed to a new use group classification,](../records/cf/cf2bba97893e2df296b8689de280a46cae412b7840b89b8f400b1d7ca91cf180.json) · `bnbc:2020:p09:chapter:1:clause:1.2.3.3`

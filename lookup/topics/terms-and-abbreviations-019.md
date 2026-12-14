@@ -1,0 +1,42 @@
+# terms-and-abbreviations
+
+- [POSITION AND/OR DIRECTION INDICATOR](../records/e9/e9a1cedbda0e2140e7c883ad41527d01a68bbb198bb35621d6cec9f9947fb786.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:position-and-or-direction-indicator:pdf-0255-line-0002`
+- [POST-BUCKLING STRENGTH](../records/e2/e24b04761c7f67ecb0bfc9247fc27e60137dbf41465f6a15a765c7d9d551f330.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:post-buckling-strength:pdf-0758-line-0023`
+- [POWER OPERATED DOOR](../records/2e/2ebbf62917226bfea49290f11ed165375fbdfd2a95fef5ab3fcbdc99f0d9eba8.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:power-operated-door:pdf-0255-line-0005`
+- [PREQUALIFIED CONNECTION](../records/69/695e10d2d304b262ac172cd36922c96131fb450d793d5fdfb176adf6e61f1b82.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:prequalified-connection:pdf-0758-line-0026`
+- [PRESCRIPTIVE DESIGN](../records/7d/7d6d7eecd34b56e55233a3e73cfa6f3d18af5c6f7fcc5962822747992caf2a0a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:prescriptive-design:pdf-0758-line-0028`
+- [PRETENSIONED JOINT](../records/bd/bdbc997140ccc18e1899656d8c7fc52570037aa6cbab8e7ecdfaf1987dc79d34.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:pretensioned-joint:pdf-0758-line-0030`
+- [PROPERLY DEVELOPED](../records/5d/5d0a735c43a3cfa113aa47e05aada9a829a3ef4e033f4e9d01aaff04a6fb5357.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:properly-developed:pdf-0758-line-0032`
+- [PROTECTED ZONE](../records/b5/b59092b27d6c2c0e0613a50f752b2669f1d75840dbee3ccebc0842f1d6e64700.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:protected-zone:pdf-0758-line-0037`
+- [PROTOTYPE](../records/9c/9c31a9e5b2e327d0421cf7d9e2feaf7f93298aafb9ef4531cdbe33a28330a0a7.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:prototype:pdf-0758-line-0039`
+- [PRYING ACTION](../records/84/8452e7a0f510c26d282c2cdc8cf054928138642bf9a667248599488f329e75d1.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:prying-action:pdf-0759-line-0002`
+- [PUBLIC WAY](../records/47/47901b505e9dc49bee516c40ae392b4d464db49bda96fb1509686cd2dd273822.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:public-way`
+- [PUNCHING LOAD](../records/c7/c740cbfb949af4761a6a1ff7504304de52cbae28a789b8628d86c29423fbcd84.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:punching-load:pdf-0759-line-0005`
+- [PURLIN](../records/dd/dd974481b1658e9f2bb4f4608fc5fd3a402fe0d862f2683eae92d38c0b955520.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:purlin:pdf-0759-line-0007`
+- [QUALITY ASSURANCE](../records/c1/c166aa987d1c6304aad1c1adfcf1aec7e00330815e4813644f3f3187d78702f1.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:quality-assurance:pdf-0759-line-0016`
+- [QUALITY ASSURANCE PLAN](../records/02/021390584b4903e0ffb8c4fa5952fd9c426a3cd8bb86bc6b50c405a78b1f9044.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:quality-assurance-plan:pdf-0759-line-0021`
+- [QUALITY CONTROL](../records/59/59c05b5e4e58ac78701969dc3edcbcc746497f758ad86783e3378317384c9986.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:quality-control:pdf-0759-line-0026`
+- [Ramp](../records/4a/4a4bf9927a13160ac35873e04fce356a33fd13fdd71b8d96037a47d850c41c44.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:ramp:pdf-0010-line-0020`
+- [Ramp Gradient](../records/8b/8b945445fe2b21083c203f434f755b7beaf9364a796a100d919266aac597a37f.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:ramp-gradient:pdf-0010-line-0030`
+- [Ramp, Accessibility](../records/d0/d0bf59acd7c741c68d224700e73637b3706ee6dc9fc1ad119a86ae25f5796d3d.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:ramp-accessibility:pdf-0010-line-0022`
+- [Ramped Driveway](../records/dd/dd6e43f7bc43cd58ffb392e8ddeca7002fa69ab042bbdd0b5cc7b3c8ca04f809.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:ramped-driveway:pdf-0010-line-0024`
+- [RATED LOAD](../records/84/847c2fa87eda13bd0889d42b8857acb4686027a56b116c4dbe9db4b51b74902c.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:rated-load:pdf-0255-line-0008`
+- [RATED SPEED (ESCALATOR)](../records/37/37aff430b5065534a0972737f760fa00f30e7d620a884d8a6ad1aa80bbf2ede3.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:rated-speed-escalator:pdf-0255-line-0013`
+- [RATED SPEED (LIFT)](../records/b5/b57e5dbb9e62aec455c1b301398863ac4e9e36efea2a7d1ded7a7598b1d73a9e.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:rated-speed-lift:pdf-0255-line-0011`
+- [RATED SPEED (MOVING WALK)](../records/a3/a33ca06ab40fad79520e35ab9a47ebdcc19b33b5f0390d86ae7ff989085d87ae.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:rated-speed-moving-walk:pdf-0255-line-0017`
+- [RATIONAL ANALYSIS](../records/6e/6eadd42c04d4a0cd5cd28b1127e3fc34aafe1bbdc38d6fcedb206234ba3b14e6.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:rational-analysis:pdf-0052-line-0034`
+- [RATIONAL ENGINEERING ANALYSIS](../records/f8/f8a8df9cf56151bfd5ccd8d051ce54e82977ae0c9942a3ef0cbc236a630340fc.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:rational-engineering-analysis:pdf-0759-line-0030`
+- [RC · Reinforced Concrete](../records/d7/d702239b3dbc02db1ab61f1115cbd1dbfdb04fa939458fc35e8524a3b9a0f4bb.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:RC`
+- [RECOGNIZED LITERATURE](../records/19/19b673bcd8daf2325aeeb6dc6919eb0d6704b36b3612474bf77ef80243fe2f0c.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:recognized-literature:pdf-0053-line-0002`
+- [REDUCED BEAM SECTION](../records/e2/e2ca1a8772d3de8136abe9f3e3d16838216047fa6946566899214aa1742f4141.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:reduced-beam-section:pdf-0759-line-0033`
+- [REENTRANT](../records/e3/e3fd5b24facb2f85c6e991b1cfa329380b518376e88210213154a8961bb73695.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:reentrant:pdf-0759-line-0035`
+- [RELATIVE BRACE](../records/00/00ca222456644d5e1913c30427b9bf176244616ce1f145963ae1d7738b58af72.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:relative-brace:pdf-0759-line-0038`
+- [RELIABLE LITERATURE](../records/89/89c6e47ffeaabe51d5f6cb879a845fc025a0bc64fb25c4465f3edc0b3212f924.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:reliable-literature`
+- [RELIABLE REFERENCE](../records/d9/d9b1f2c8ed203f9f91653e6be621afca337ceb93fd1e503577f57e0e13786209.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:reliable-reference`
+- [RESISTANCE FACTOR](../records/da/dad4e9f476ee3055480d507df9e8c3137d3435b11a4974b2d37f2f71551aef81.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:resistance-factor:pdf-0053-line-0004`
+- [RESISTANCE FACTOR, F](../records/c2/c28b7dad619ac6badd0ee237a10fdf3665c090ceccc0d11fa73ab4faaa3678b9.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:resistance-factor-f:pdf-0760-line-0007`
+- [RESPONSE REDUCTION FACTOR](../records/d1/d17fa1623435243a0182762977ab1bfed1b9f142c2a9e434b07ec1bf44f3744e.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:response-reduction-factor:pdf-0053-line-0008`
+- [RESTRAINED CONSTRUCTION](../records/69/691b43d8c4879b7395b1fef7b97842373aaa84446a4e5feb5f35acd76c250824.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:restrained-construction:pdf-0760-line-0010`
+- [RETIRING CAM](../records/c3/c30177eaf3e505ddd86efaa469ff7e3220209163f05754c1eff0aa7c033cacf9.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:retiring-cam:pdf-0255-line-0021`
+- [REVERSE CURVATURE](../records/0b/0b2e4817fa6a9c2ba220c5345984b2323f0f2c24c998e44714307d35bc088334.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:reverse-curvature:pdf-0760-line-0015`
+- [RIDGE](../records/ad/ad2560a34efe2b651a5b6524462c0d9240ce18aecab1ef28380b6d48ec690658.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:ridge:pdf-0053-line-0015`

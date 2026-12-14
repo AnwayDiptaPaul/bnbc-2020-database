@@ -1,0 +1,1 @@
+- [The following equations are applicable to singly and doubly reinforced](../../../records/d4/d45af4280c35b4059deb6ac49f7e15ef2a80ba844a9219a3b99be4e8d11e4957.json) · PDF 1236

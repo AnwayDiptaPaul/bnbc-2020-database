@@ -1,0 +1,25 @@
+{
+  "label": "Table 6.7.3",
+  "pdf_page": 539,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/11/p0539.webp",
+  "columns": [
+    "unit type",
+    "clay N/mm²",
+    "concrete N/mm²"
+  ],
+  "rows": [
+    [
+      "solid",
+      0.35,
+      0.4
+    ],
+    [
+      "hollow",
+      0.22,
+      0.25
+    ]
+  ],
+  "scope": "The adjacent rule gives the listed values for M1/M2 mortar and reduces them by 25% for M3/M4. Head-joint tension values are for running bond and cannot be used for horizontal flexural members.",
+  "verification": "Read four values including both unit materials. Adjacent text prohibits tension across head joints in stack bond."
+}

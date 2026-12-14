@@ -1,0 +1,1590 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3109\n= Ratio of solid area to gross area for solid freestanding wall, solid\n∈ sign, open sign, face of a trussed tower, or lattice structure\n= Integral length scale power law exponent in Eq. 6.2.9 from Table\n∈_ 6.2.10\n= Horizontal seismic overstrength factor from Table 6.2.19\nΩ(cid:2)\n= 3-s gust-speed power law exponent from Table 6.2.10\na\n= Reciprocal of from Table 6.2.10\nab L\n= Mean hourly wind-speed power law exponent in Eq. 6.2.16 from\naF Table 6.2.10\n= Damping ratio, percent critical for buildings or other structures\nc\n= Horizontal displacement at level-i relative to the base due to applied\n(cid:23)(cid:11) lateral forces.\n= The displacement of the control point at load increment .\n(cid:23)(cid:22) d\n= The target displacement of the control point.\n(cid:23)e\n= The displacement of the control point at the first increment of lateral\n(cid:23)1 load.\n= The effective yield displacement of the control point determined\n(cid:23)H from a bilinear curve fitted to the capacity curve\n= Value used in Eq. 6.2.15 (see Sec 2.4.8.2)\nf\n= Damping correction factor\nf\n= Angle of plane of roof from horizontal, in degrees. (as used in Sec\ng 2.4)\n= Stability coefficient to assess P-delta effects. (as used in Sec 2.5)\ng\n= Adjustment factor for building height and exposure from Figures\nh 6.2.2 and 6.2.3\n= Height-to-width ratio for solid sign\ni\n= Viscous damping ratio of the structure\nj\n= Modal shape coefficient at level for mode\nk(cid:11)l (cid:24) m\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        486.0544,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            486.0544,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213109"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3109"
+    },
+    {
+      "bbox": [
+        178.43992,
+        102.7107,
+        485.39244,
+        113.2707
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.43992,
+            102.7107,
+            485.39244,
+            113.2707
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Ratioofsolidareatogrossareaforsolidfreestandingwall,solid"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "= Ratio of solid area to gross area for solid freestanding wall, solid"
+    },
+    {
+      "bbox": [
+        131.3999,
+        117.04062,
+        437.93296,
+        128.2707
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            117.04062,
+            137.96628,
+            127.60062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "∈"
+        },
+        {
+          "bbox": [
+            192.8399,
+            117.7107,
+            437.93296,
+            128.2707
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "sign,opensign,faceofatrussedtower,orlatticestructure"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 52,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "∈ sign, open sign, face of a trussed tower, or lattice structure"
+    },
+    {
+      "bbox": [
+        178.43992,
+        138.7107,
+        485.50381,
+        149.2707
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.43992,
+            138.7107,
+            485.50381,
+            149.2707
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=IntegrallengthscalepowerlawexponentinEq.6.2.9fromTable"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 55,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "= Integral length scale power law exponent in Eq. 6.2.9 from Table"
+    },
+    {
+      "bbox": [
+        131.3999,
+        151.96062,
+        219.21987,
+        164.2707
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            151.96062,
+            137.96628,
+            163.60062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "∈_"
+        },
+        {
+          "bbox": [
+            192.8399,
+            153.7107,
+            219.21987,
+            164.2707
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "6.2.10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 6,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "∈_ 6.2.10"
+    },
+    {
+      "bbox": [
+        178.44024,
+        174.7106,
+        432.55379,
+        185.2706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44024,
+            174.7106,
+            432.55379,
+            185.2706
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=HorizontalseismicoverstrengthfactorfromTable6.2.19"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "= Horizontal seismic overstrength factor from Table 6.2.19"
+    },
+    {
+      "bbox": [
+        131.3999,
+        189.04052,
+        143.04428,
+        199.60052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            189.04052,
+            138.55652,
+            199.60052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Ω"
+        },
+        {
+          "bbox": [
+            138.5999,
+            189.48452,
+            143.04428,
+            197.04452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "Ω(cid:2)"
+    },
+    {
+      "bbox": [
+        178.43992,
+        195.7106,
+        419.47907,
+        206.2706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.43992,
+            195.7106,
+            419.47907,
+            206.2706
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=3-sgust-speedpowerlawexponentfromTable6.2.10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 45,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "= 3-s gust-speed power law exponent from Table 6.2.10"
+    },
+    {
+      "bbox": [
+        131.3999,
+        210.04052,
+        137.72386,
+        220.60052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            210.04052,
+            137.72386,
+            220.60052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "a"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "a"
+    },
+    {
+      "bbox": [
+        178.43992,
+        216.7106,
+        336.9348,
+        227.2706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.43992,
+            216.7106,
+            336.9348,
+            227.2706
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=ReciprocaloffromTable6.2.10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "= Reciprocal of from Table 6.2.10"
+    },
+    {
+      "bbox": [
+        131.3999,
+        231.04052,
+        258.23064,
+        241.60052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            231.04052,
+            258.23064,
+            241.60052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "abL"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "ab L"
+    },
+    {
+      "bbox": [
+        178.43992,
+        237.7106,
+        485.53977,
+        248.2706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.43992,
+            237.7106,
+            485.53977,
+            248.2706
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Meanhourlywind-speedpowerlawexponentinEq.6.2.16from"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 52,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "= Mean hourly wind-speed power law exponent in Eq. 6.2.16 from"
+    },
+    {
+      "bbox": [
+        131.3999,
+        252.04052,
+        245.7447,
+        263.2706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            252.04052,
+            137.72386,
+            262.60052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "aF"
+        },
+        {
+          "bbox": [
+            192.8399,
+            252.7106,
+            245.7447,
+            263.2706
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "Table6.2.10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 11,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "aF Table 6.2.10"
+    },
+    {
+      "bbox": [
+        178.44015,
+        273.7106,
+        457.307,
+        284.2706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44015,
+            273.7106,
+            457.307,
+            284.2706
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Dampingratio,percentcriticalforbuildingsorotherstructures"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "= Damping ratio, percent critical for buildings or other structures"
+    },
+    {
+      "bbox": [
+        131.3999,
+        288.04052,
+        137.7871,
+        298.60052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            288.04052,
+            137.7871,
+            298.60052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "c"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "c"
+    },
+    {
+      "bbox": [
+        178.4408,
+        293.6306,
+        479.23195,
+        304.1906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.4408,
+            293.6306,
+            479.23195,
+            304.1906
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Horizontaldisplacementatlevel-irelativetothebaseduetoapplied"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "= Horizontal displacement at level-i relative to the base due to applied"
+    },
+    {
+      "bbox": [
+        131.3999,
+        307.96052,
+        249.94878,
+        319.1906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            307.96052,
+            137.07039,
+            318.52052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            136.6799,
+            308.40452,
+            139.32842,
+            315.96452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            192.8399,
+            308.6306,
+            249.94878,
+            319.1906
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "lateralforces."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 14,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "(cid:23)(cid:11) lateral forces."
+    },
+    {
+      "bbox": [
+        178.4408,
+        327.5906,
+        434.99478,
+        338.1506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.4408,
+            327.5906,
+            434.99478,
+            338.1506
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Thedisplacementofthecontrolpointatloadincrement."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 49,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "= The displacement of the control point at load increment ."
+    },
+    {
+      "bbox": [
+        131.3999,
+        341.92052,
+        432.18364,
+        352.48052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            341.92052,
+            137.07039,
+            352.48052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            135.7199,
+            342.36452,
+            139.2588,
+            349.92452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)"
+        },
+        {
+          "bbox": [
+            428.3998,
+            341.92052,
+            432.18364,
+            352.48052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "d"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "(cid:23)(cid:22) d"
+    },
+    {
+      "bbox": [
+        178.44014,
+        346.6706,
+        379.88816,
+        357.2306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44014,
+            346.6706,
+            379.88816,
+            357.2306
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Thetargetdisplacementofthecontrolpoint."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 40,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "= The target displacement of the control point."
+    },
+    {
+      "bbox": [
+        131.3999,
+        361.00052,
+        141.67292,
+        371.56052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            361.00052,
+            137.07039,
+            371.56052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            137.0399,
+            361.44452,
+            141.67292,
+            369.00452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "e"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "(cid:23)e"
+    },
+    {
+      "bbox": [
+        178.44009,
+        366.7106,
+        480.60091,
+        377.2706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44009,
+            366.7106,
+            480.60091,
+            377.2706
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Thedisplacementofthecontrolpointatthefirstincrementoflateral"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "= The displacement of the control point at the first increment of lateral"
+    },
+    {
+      "bbox": [
+        131.3999,
+        381.04052,
+        213.59474,
+        392.2706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            381.04052,
+            137.07039,
+            391.60052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            136.4399,
+            381.48452,
+            140.80882,
+            389.04452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            192.8399,
+            381.7106,
+            213.59474,
+            392.2706
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "load."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 5,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "(cid:23)1 load."
+    },
+    {
+      "bbox": [
+        178.43968,
+        402.7106,
+        463.27774,
+        413.2706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.43968,
+            402.7106,
+            463.27774,
+            413.2706
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Theeffectiveyielddisplacementofthecontrolpointdetermined"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "= The effective yield displacement of the control point determined"
+    },
+    {
+      "bbox": [
+        131.3999,
+        417.04052,
+        395.60761,
+        428.2706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            417.04052,
+            137.07039,
+            427.60052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            136.6799,
+            417.48452,
+            141.45629,
+            425.04452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "H"
+        },
+        {
+          "bbox": [
+            192.8399,
+            417.7106,
+            395.60761,
+            428.2706
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "fromabilinearcurvefittedtothecapacitycurve"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 42,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "(cid:23)H from a bilinear curve fitted to the capacity curve"
+    },
+    {
+      "bbox": [
+        178.44032,
+        438.7105,
+        368.8589,
+        449.2705
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44032,
+            438.7105,
+            368.8589,
+            449.2705
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=ValueusedinEq.6.2.15(seeSec2.4.8.2)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "= Value used in Eq. 6.2.15 (see Sec 2.4.8.2)"
+    },
+    {
+      "bbox": [
+        131.3999,
+        453.04042,
+        136.92283,
+        463.60042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            453.04042,
+            136.92283,
+            463.60042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "f"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "f"
+    },
+    {
+      "bbox": [
+        178.44032,
+        458.6305,
+        304.33871,
+        469.1905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44032,
+            458.6305,
+            304.33871,
+            469.1905
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Dampingcorrectionfactor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "= Damping correction factor"
+    },
+    {
+      "bbox": [
+        131.3999,
+        472.96042,
+        136.92283,
+        483.52042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            472.96042,
+            136.92283,
+            483.52042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "f"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "f"
+    },
+    {
+      "bbox": [
+        178.44023,
+        477.5905,
+        471.07095,
+        488.1505
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44023,
+            477.5905,
+            471.07095,
+            488.1505
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Angleofplaneofrooffromhorizontal,indegrees.(asusedinSec"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "= Angle of plane of roof from horizontal, in degrees. (as used in Sec"
+    },
+    {
+      "bbox": [
+        131.3999,
+        491.92042,
+        209.54477,
+        503.1505
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            491.92042,
+            137.33388,
+            502.48042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "g"
+        },
+        {
+          "bbox": [
+            192.8399,
+            492.5905,
+            209.54477,
+            503.1505
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "2.4)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 4,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "g 2.4)"
+    },
+    {
+      "bbox": [
+        178.44023,
+        511.6705,
+        465.22674,
+        522.2305
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44023,
+            511.6705,
+            465.22674,
+            522.2305
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=StabilitycoefficienttoassessP-deltaeffects.(asusedinSec2.5)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "= Stability coefficient to assess P-delta effects. (as used in Sec 2.5)"
+    },
+    {
+      "bbox": [
+        131.3999,
+        526.00042,
+        137.33388,
+        536.56042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            526.00042,
+            137.33388,
+            536.56042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "g"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "g"
+    },
+    {
+      "bbox": [
+        178.44009,
+        530.6305,
+        465.70124,
+        541.1905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44009,
+            530.6305,
+            465.70124,
+            541.1905
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=AdjustmentfactorforbuildingheightandexposurefromFigures"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "= Adjustment factor for building height and exposure from Figures"
+    },
+    {
+      "bbox": [
+        131.3999,
+        544.96042,
+        255.32516,
+        556.1905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            544.96042,
+            136.85959,
+            555.52042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            192.8399,
+            545.6305,
+            255.32516,
+            556.1905
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "6.2.2and6.2.3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 13,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "h 6.2.2 and 6.2.3"
+    },
+    {
+      "bbox": [
+        178.44009,
+        565.6705,
+        340.41005,
+        576.2305
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44009,
+            565.6705,
+            340.41005,
+            576.2305
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Height-to-widthratioforsolidsign"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 33,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "= Height-to-width ratio for solid sign"
+    },
+    {
+      "bbox": [
+        131.3999,
+        580.00042,
+        136.76473,
+        590.56042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            580.00042,
+            136.76473,
+            590.56042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "i"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "i"
+    },
+    {
+      "bbox": [
+        178.43986,
+        586.6705,
+        354.09433,
+        597.2305
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.43986,
+            586.6705,
+            354.09433,
+            597.2305
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Viscousdampingratioofthestructure"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "= Viscous damping ratio of the structure"
+    },
+    {
+      "bbox": [
+        131.3999,
+        601.00042,
+        136.48015,
+        611.56042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            601.00042,
+            136.48015,
+            611.56042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "j"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "j"
+    },
+    {
+      "bbox": [
+        178.43991,
+        607.6705,
+        374.74982,
+        618.2305
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.43991,
+            607.6705,
+            374.74982,
+            618.2305
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Modalshapecoefficientatlevelformode"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "= Modal shape coefficient at level for mode"
+    },
+    {
+      "bbox": [
+        131.3999,
+        622.00042,
+        383.21784,
+        632.56042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            622.00042,
+            138.59868,
+            632.56042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "k"
+        },
+        {
+          "bbox": [
+            138.5999,
+            622.44442,
+            145.80505,
+            630.00442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)l"
+        },
+        {
+          "bbox": [
+            330.2399,
+            622.00042,
+            383.21784,
+            632.56042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)m"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 10,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "k(cid:11)l (cid:24) m"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 42,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 61,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3109       ∈ = Ratio of solid area to gross area for solid freestanding wall, solid sign, open sign, face of a trussed tower, or lattice structure ∈_ = Integral length scale power law exponent in Eq. 6.2.9 from Table 6.2.10 Ω(cid:2) = Horizontal seismic overstrength factor from Table 6.2.19 a = 3-s gust-speed power law exponent from Table 6.2.10 ab = Reciprocal of L from Table 6.2.10 aF = Mean hourly wind-speed power law exponent in Eq. 6.2.16 from Table 6.2.10 c = Damping ratio, percent critical for buildings or other structures (cid:23)(cid:11) = Horizontal displacement at level-i relative to the base due to applied lateral forces. (cid:23)(cid:22) = The displacement of the control point at load increment d. (cid:23)e = The target displacement of the control point. (cid:23)1 = The displacement of the control point at the first increment of lateral load. (cid:23)H = The effective yield displacement of the control point determined from a bilinear curve fitted to the capacity curve f = Value used in Eq. 6.2.15 (see Sec 2.4.8.2) f = Damping correction factor g = Angle of plane of roof from horizontal, in degrees. (as used in Sec 2.4) g = Stability coefficient to assess P-delta effects. (as used in Sec 2.5) h = Adjustment factor for building height and exposure from Figures 6.2.2 and 6.2.3 i = Height-to-width ratio for solid sign j  = Viscous damping ratio of the structure k(cid:11)l = Modal shape coefficient at level (cid:24) for mode m BNBC 2020Part VIChapter 2",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3109\n= Ratio of solid area to gross area for solid freestanding wall, solid\n∈ sign, open sign, face of a trussed tower, or lattice structure\n= Integral length scale power law exponent in Eq. 6.2.9 from Table\n∈_ 6.2.10\n= Horizontal seismic overstrength factor from Table 6.2.19\nΩ(cid:2)\n= 3-s gust-speed power law exponent from Table 6.2.10\na\n= Reciprocal of from Table 6.2.10\nab L\n= Mean hourly wind-speed power law exponent in Eq. 6.2.16 from\naF Table 6.2.10\n= Damping ratio, percent critical for buildings or other structures\nc\n= Horizontal displacement at level-i relative to the base due to applied\n(cid:23)(cid:11) lateral forces.\n= The displacement of the control point at load increment .\n(cid:23)(cid:22) d\n= The target displacement of the control point.\n(cid:23)e\n= The displacement of the control point at the first increment of lateral\n(cid:23)1 load.\n= The effective yield displacement of the control point determined\n(cid:23)H from a bilinear curve fitted to the capacity curve\n= Value used in Eq. 6.2.15 (see Sec 2.4.8.2)\nf\n= Damping correction factor\nf\n= Angle of plane of roof from horizontal, in degrees. (as used in Sec\ng 2.4)\n= Stability coefficient to assess P-delta effects. (as used in Sec 2.5)\ng\n= Adjustment factor for building height and exposure from Figures\nh 6.2.2 and 6.2.3\n= Height-to-width ratio for solid sign\ni\n= Viscous damping ratio of the structure\nj\n= Modal shape coefficient at level for mode\nk(cid:11)l (cid:24) m\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

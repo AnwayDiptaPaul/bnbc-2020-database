@@ -1,0 +1,1 @@
+- [The compressive stress developed in compression reinforcement of doubly](../../../records/b8/b8d5c0d98a37bfbeb5e8ad6e1b18beef43eaaeb592b2db22f3c4446cb571ef1e.json) · PDF 1231

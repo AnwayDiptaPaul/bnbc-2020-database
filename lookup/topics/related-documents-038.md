@@ -1,0 +1,42 @@
+# related-documents
+
+- [Existing and additional park and playground area by subregion · SSR 01](../records/76/76d1d264d5ced2a24165327250b088adacdc24d5873de6377540eaea2b9874e0.json) · `dap:2022-2035:v1:table:6.11:band:45`
+- [Existing and additional park and playground area by subregion · SSR 02](../records/c6/c602522e3ad461ab0bc7aa5cd48d7906d8651bb22b4a0c1ddbe28e34ad9f0bf5.json) · `dap:2022-2035:v1:table:6.11:band:46`
+- [Existing and additional park and playground area by subregion · SSR 03](../records/2e/2ede083308666b36daad3652a97e234011a2557e74e790d616af5ce1e64faa8b.json) · `dap:2022-2035:v1:table:6.11:band:47`
+- [Existing and additional park and playground area by subregion · SSR 04](../records/39/397104b870216ebbba0886122353d7ca90046522e588ae645fcbdf43731b4f57.json) · `dap:2022-2035:v1:table:6.11:band:48`
+- [Existing and additional park and playground area by subregion · SSR 05](../records/b9/b9b4a6fbfaec90ede3a7dd65bdace4f0b2ca4881e6e24c75e241a0b00ae3b7ac.json) · `dap:2022-2035:v1:table:6.11:band:49`
+- [Existing and additional park and playground area by subregion · SSR 06](../records/91/91e5228122d5379d56d93813cacf3e63815c3589494ff18971c60289d012444d.json) · `dap:2022-2035:v1:table:6.11:band:50`
+- [Existing and additional park and playground area by subregion · SSR 07](../records/85/856f0adbd8f2893373145758fdddf2a6b34a640dd9c6c831cc1f066562bfc714.json) · `dap:2022-2035:v1:table:6.11:band:51`
+- [Existing and additional park and playground area by subregion · SSR 08](../records/74/74b1bfa9a1f27be9f490429b34aff53c272dc80cf449fdec4c259b4b492004bd.json) · `dap:2022-2035:v1:table:6.11:band:52`
+- [Existing and additional park and playground area by subregion · SSR 09](../records/06/06c5eb06a06e8b3fd799bdde5cfdee95b837c96f5500992887206627961e9ffc.json) · `dap:2022-2035:v1:table:6.11:band:53`
+- [Existing and additional park and playground area by subregion · SSR 10](../records/15/15dde35d85d80fec913f25c6fb21612c86d970936d0d8f3516e83445044d85e8.json) · `dap:2022-2035:v1:table:6.11:band:54`
+- [Existing and additional park and playground area by subregion · SSR 11](../records/d8/d8d9d9c4bf9c49a7d21ac9f8001dd4668836f75fc3e0b910e82658fbd4a0db38.json) · `dap:2022-2035:v1:table:6.11:band:55`
+- [Existing and additional park and playground area by subregion · SSR 12](../records/a1/a147d2fb2107289a58f162d42a7e90a71edd1686747a53fc4030020b247a62b8.json) · `dap:2022-2035:v1:table:6.11:band:56`
+- [Existing and additional park and playground area by subregion · SWSR 01](../records/2a/2aacafdc28830faef41cdfd4c16a4b5045c5224af61140eeea9bd548f7aded34.json) · `dap:2022-2035:v1:table:6.11:band:57`
+- [Existing and additional park and playground area by subregion · SWSR 02](../records/1e/1ec1f768c6ac5bee49681d612ef9423487683ce675f3c261c18297fde662822c.json) · `dap:2022-2035:v1:table:6.11:band:58`
+- [Existing and additional park and playground area by subregion · SWSR 03](../records/bc/bc62eaa6bb6498508141422c5566d393e3c64d1b7826db1d0ddb1f07efc570ec.json) · `dap:2022-2035:v1:table:6.11:band:59`
+- [Existing and additional park and playground area by subregion · SWSR 04](../records/e6/e614a93e51968718fb387f64d96836b96b0043b467cb7bd7ea2da1f4857970ec.json) · `dap:2022-2035:v1:table:6.11:band:60`
+- [Existing and additional park and playground area by subregion · SWSR 05](../records/75/75b0f1ace40e486f4de032c4ff3869cee59dbbfb0398899dfb787e0b120fcd93.json) · `dap:2022-2035:v1:table:6.11:band:61`
+- [Existing and additional park and playground area by subregion · SWSR 06](../records/6e/6e9176f70bd6661b28972c355b529e182a35a0e864011dfe49825ca5b63dab33.json) · `dap:2022-2035:v1:table:6.11:band:62`
+- [Existing and additional park and playground area by subregion · SWSR 07](../records/5a/5aea3ba5b5abb1719a91419f50cb3216db5fdcf5ab9784b35f3c718aab3c299e.json) · `dap:2022-2035:v1:table:6.11:band:63`
+- [Existing and additional park and playground area by subregion · WSR 01](../records/62/624297356db6bbfefdc3db637a5c09fff2ec75f45e87217ac09d300404b6a072.json) · `dap:2022-2035:v1:table:6.11:band:64`
+- [Existing and additional park and playground area by subregion · WSR 02](../records/a8/a8cb6add15afa5067a0427f21b71f13006123feccdfe3cfd5071395520312331.json) · `dap:2022-2035:v1:table:6.11:band:65`
+- [Existing and additional park and playground area by subregion · WSR 03](../records/da/da83f7c569c96c45f85b79be1146ec92546cba1b28ab728f0e8d61ff4e804df3.json) · `dap:2022-2035:v1:table:6.11:band:66`
+- [Existing and additional park and playground area by subregion · WSR 04](../records/da/da8e9229a533e792ba54bc04a83a27d16d43ac2e3f2277212d1b52ed2ef72ea0.json) · `dap:2022-2035:v1:table:6.11:band:67`
+- [Existing and additional park and playground area by subregion · WSR 06](../records/f7/f7bd52ce95b34469a50e2fbe965d45a1324aa9ec8f3f4b1e80a818a47e89da1f.json) · `dap:2022-2035:v1:table:6.11:band:68`
+- [Existing and additional park and playground area by subregion · WSR 07](../records/f3/f360b0a2747bf91aaadb1549b935c01ad88cb45c728e5579e287ac49e8f53372.json) · `dap:2022-2035:v1:table:6.11:band:69`
+- [Existing and additional park and playground area by subregion · WSR 08](../records/5c/5cdf25228f91b9d06d3e17f75a5db68b085110b3c090f77ada1dad3b6bd5555b.json) · `dap:2022-2035:v1:table:6.11:band:70`
+- [Existing and additional park and playground area by subregion · WSR 09](../records/53/53dbb4caa80a6e485685e3ce012d6fd38f4429f1e2d8fb3d41246cad07f64425.json) · `dap:2022-2035:v1:table:6.11:band:71`
+- [Existing and additional schools by subregion · কেরানীগঞ্জ উপ-অঞ্চল-০১](../records/31/319f5796b24b70049c7812e11dd42092d60aa344dcd0e1dbda87041868c05513.json) · `dap:2022-2035:v1:table:6.7:band:61`
+- [Existing and additional schools by subregion · কেরানীগঞ্জ উপ-অঞ্চল-০২](../records/aa/aae1a3b803494731208174f92042a5bc065fe5475f9671dcd8ffc2b1631d3ba8.json) · `dap:2022-2035:v1:table:6.7:band:62`
+- [Existing and additional schools by subregion · কেরানীগঞ্জ উপ-অঞ্চল-০৩](../records/1c/1cab979894662d666a8136c552ad7926ddfeff53be68d3736628a9b4592c4dcb.json) · `dap:2022-2035:v1:table:6.7:band:63`
+- [Existing and additional schools by subregion · কেরানীগঞ্জ উপ-অঞ্চল-০৪](../records/7d/7dd41b4591a76e49ceb83d208297e52ba64d7b2ad503ae6ed3396f174c49c6e7.json) · `dap:2022-2035:v1:table:6.7:band:64`
+- [Existing and additional schools by subregion · কেরানীগঞ্জ উপ-অঞ্চল-০৫](../records/b0/b0a725fd530222b41144af13dd451cddf3e8ff1b3070c7fd35845ffc31b1f2fb.json) · `dap:2022-2035:v1:table:6.7:band:65`
+- [Existing and additional schools by subregion · কেরানীগঞ্জ উপ-অঞ্চল-০৬](../records/e4/e474676cea0bbb62083371ed650b7db6ab255c4ed16fdb70ab86b0edb01c6dde.json) · `dap:2022-2035:v1:table:6.7:band:66`
+- [Existing and additional schools by subregion · কেরানীগঞ্জ উপ-অঞ্চল-০৭](../records/1b/1b4a96d1b134755fd7f7a937024873ac543c48557a183050ed2672eaaf63b2ea.json) · `dap:2022-2035:v1:table:6.7:band:67`
+- [Existing and additional schools by subregion · গাজীপরু উপ-অঞ্চল-০১](../records/52/52f4b7de0e12acf4d388ee31cd74ef05821bc9ed52cd4303e033f2ee074ef20a.json) · `dap:2022-2035:v1:table:6.7:band:31`
+- [Existing and additional schools by subregion · গাজীপরু উপ-অঞ্চল-০২](../records/b1/b1b4bc17de7f64009a97e5877eb0beb24f25c312cd616bf8fc8575be9f0e1a27.json) · `dap:2022-2035:v1:table:6.7:band:32`
+- [Existing and additional schools by subregion · গাজীপরু উপ-অঞ্চল-০৩](../records/f0/f0ab8261a39f85a6fe8e3bd2207f2b23ba06b189c3c62fa63a788487f5c20db6.json) · `dap:2022-2035:v1:table:6.7:band:28`
+- [Existing and additional schools by subregion · গাজীপরু উপ-অঞ্চল-০৪](../records/32/323398449edef0c0501587297d1e1d8ef79d0a49ef22c65b7a82545b19d5d3ab.json) · `dap:2022-2035:v1:table:6.7:band:33`
+- [Existing and additional schools by subregion · গাজীপরু উপ-অঞ্চল-০৫](../records/97/976a588563008acf4b5e62d88fb637ec5955b8ef1997981105b624e9b3b9fd46.json) · `dap:2022-2035:v1:table:6.7:band:34`
+- [Existing and additional schools by subregion · গাজীপরু উপ-অঞ্চল-০৬](../records/26/2694900ea870f9ef8e1ae0e4711eb659fb609bad4b541222ee191fd02d603734.json) · `dap:2022-2035:v1:table:6.7:band:29`

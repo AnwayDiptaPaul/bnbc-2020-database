@@ -1,0 +1,35 @@
+{
+  "label": "Table 6.9.2",
+  "pdf_page": 677,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/14/p0677.webp",
+  "columns": [
+    "initial stress divided by fpu",
+    "relaxation loss N/mm²"
+  ],
+  "rows": [
+    [
+      0.5,
+      0
+    ],
+    [
+      0.6,
+      35
+    ],
+    [
+      0.7,
+      70
+    ],
+    [
+      0.8,
+      90
+    ]
+  ],
+  "conditions": {
+    "hours": 1000,
+    "temperature_C": 27,
+    "steel": "normal relaxation"
+  },
+  "scope": "Fallback absent experimental values. Read §9.6.5 for higher-temperature and short-duration jacking conditions.",
+  "verification": "Read all four stress fractions and losses, and the time and temperature in the caption."
+}

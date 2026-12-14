@@ -1,0 +1,959 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4267\nFigure 6.I.6 Subdivision of nodal zone Figure 6.I.7 Classification of nodes\nI.2 Design Procedure for Strut-and-Tie Model\nI.2.1 It shall be allowed to design structural concrete members, or D-regions in such\nmembers, by modeling the member or region as an idealized truss. The truss model shall\ncontain struts, ties, and nodes as defined in Sec I.1. The truss model shall be capable of\ntransferring all factored loads to the supports or adjacent B-regions.\nClarification for Section I.2.1: The truss model described in Sec I.2.1 is what is referred\nto as a strut-and-tie model. Details of the use of strut-and-tie models are available in\nReferences I.1 to I.7 of Sec I.6. The design of a D-region includes the following four\nsteps:\n(a) First, define and isolate each D-region;\n(b) Then, compute resultant forces on each D-region boundary;\n(c) Then, a truss model is to be selected to transfer the resultant forces across the D-\nregion. The axes of the struts and ties, respectively, are chosen to approximately\ncoincide with the axes of the compression and tension fields. The forces in the struts\nand ties are computed.\n(d) Finally, the effective widths of the struts and nodal zones are determined considering\nthe forces from Step 3 and the effective concrete strengths defined in Sections I.3.2\nand I.5.2, and reinforcement is provided for the ties considering the steel strengths\ndefined in Sec I.4.1. The reinforcement should be anchored in the nodal zones.\nCode requirements for serviceability should be satisfied for strut-and-tie models\nrepresenting strength limit states. Deflections of deep beams or similar members can\nbe estimated using an elastic analysis to analyze the strut-and-tie model. In addition,\nthe crack widths in a tie can be controlled using Sec 6.3.6.4, assuming the tie is\nencased in a prism of concrete corresponding to the area of tie from Sec I.4.2.\nBNBC 2020 Part VI Appendix",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.88851,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.88851,
+            83.8923
+          ],
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20214267"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4267"
+    },
+    {
+      "bbox": [
+        141.5999,
+        286.0616,
+        476.83174,
+        296.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            141.5999,
+            286.0616,
+            476.83174,
+            296.0216
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Figure6.I.6SubdivisionofnodalzoneFigure6.I.7Classificationofnodes"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Figure 6.I.6 Subdivision of nodal zone Figure 6.I.7 Classification of nodes"
+    },
+    {
+      "bbox": [
+        125.9996,
+        309.7016,
+        335.29584,
+        319.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9996,
+            309.7016,
+            335.29584,
+            319.6616
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "I.2DesignProcedureforStrut-and-TieModel"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 39,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "I.2 Design Procedure for Strut-and-Tie Model"
+    },
+    {
+      "bbox": [
+        125.9999,
+        332.8616,
+        484.54247,
+        342.8216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            332.8616,
+            144.89078,
+            342.8216
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "I.2.1"
+        },
+        {
+          "bbox": [
+            162.00052,
+            332.8616,
+            484.54247,
+            342.8216
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Itshallbeallowedtodesignstructuralconcretemembers,orD-regionsinsuch"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 5,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "I.2.1 It shall be allowed to design structural concrete members, or D-regions in such"
+    },
+    {
+      "bbox": [
+        125.9999,
+        344.9816,
+        484.49284,
+        354.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            344.9816,
+            484.49284,
+            354.9416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "members,bymodelingthememberorregionasanidealizedtruss.Thetrussmodelshall"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "members, by modeling the member or region as an idealized truss. The truss model shall"
+    },
+    {
+      "bbox": [
+        125.9999,
+        356.9816,
+        484.55913,
+        366.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            356.9816,
+            484.55913,
+            366.9416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "containstruts,ties,andnodesasdefinedinSecI.1.Thetrussmodelshallbecapableof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "contain struts, ties, and nodes as defined in Sec I.1. The truss model shall be capable of"
+    },
+    {
+      "bbox": [
+        125.9999,
+        368.9816,
+        396.37209,
+        378.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            368.9816,
+            396.37209,
+            378.9416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "transferringallfactoredloadstothesupportsoradjacentB-regions."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "transferring all factored loads to the supports or adjacent B-regions."
+    },
+    {
+      "bbox": [
+        125.9999,
+        386.9816,
+        486.08144,
+        396.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            386.9816,
+            251.23167,
+            396.9416
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ClarificationforSectionI.2.1"
+        },
+        {
+          "bbox": [
+            251.28341,
+            386.9816,
+            486.08144,
+            396.9416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":ThetrussmodeldescribedinSecI.2.1iswhatisreferred"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 49,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 28,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Clarification for Section I.2.1: The truss model described in Sec I.2.1 is what is referred"
+    },
+    {
+      "bbox": [
+        125.9999,
+        398.9816,
+        485.99726,
+        408.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            398.9816,
+            485.99726,
+            408.9416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "toasastrut-and-tiemodel.Detailsoftheuseofstrut-and-tiemodelsareavailablein"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "to as a strut-and-tie model. Details of the use of strut-and-tie models are available in"
+    },
+    {
+      "bbox": [
+        125.9999,
+        410.9816,
+        485.85497,
+        420.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            410.9816,
+            485.85497,
+            420.9416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "ReferencesI.1toI.7ofSecI.6.ThedesignofaD-regionincludesthefollowingfour"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "References I.1 to I.7 of Sec I.6. The design of a D-region includes the following four"
+    },
+    {
+      "bbox": [
+        125.9999,
+        422.9816,
+        148.68769,
+        432.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            422.9816,
+            148.68769,
+            432.9416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "steps:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "steps:"
+    },
+    {
+      "bbox": [
+        125.9999,
+        440.11988,
+        300.02714,
+        450.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            440.11988,
+            137.47356,
+            450.67988
+          ],
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56,
+          "text": "(a)"
+        },
+        {
+          "bbox": [
+            143.99964,
+            440.9816,
+            300.02714,
+            450.9416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "First,defineandisolateeachD-region;"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 35,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 3,
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "(a) First, define and isolate each D-region;"
+    },
+    {
+      "bbox": [
+        125.9999,
+        458.11988,
+        382.82834,
+        468.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            458.11988,
+            137.9536,
+            468.67988
+          ],
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56,
+          "text": "(b)"
+        },
+        {
+          "bbox": [
+            143.99964,
+            458.9816,
+            382.82834,
+            468.9416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Then,computeresultantforcesoneachD-regionboundary;"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 50,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 3,
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "(b) Then, compute resultant forces on each D-region boundary;"
+    },
+    {
+      "bbox": [
+        125.9999,
+        476.11988,
+        485.99925,
+        486.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            476.11988,
+            136.87354,
+            486.67988
+          ],
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56,
+          "text": "(c)"
+        },
+        {
+          "bbox": [
+            143.99964,
+            476.9816,
+            485.99925,
+            486.9416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Then,atrussmodelistobeselectedtotransfertheresultantforcesacrosstheD-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 3,
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "(c) Then, a truss model is to be selected to transfer the resultant forces across the D-"
+    },
+    {
+      "bbox": [
+        143.99964,
+        488.9815,
+        486.0938,
+        498.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99964,
+            488.9815,
+            486.0938,
+            498.9416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "region.Theaxesofthestrutsandties,respectively,arechosentoapproximately"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "region. The axes of the struts and ties, respectively, are chosen to approximately"
+    },
+    {
+      "bbox": [
+        143.9999,
+        500.9815,
+        485.96693,
+        510.9415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            500.9815,
+            485.96693,
+            510.9415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "coincidewiththeaxesofthecompressionandtensionfields.Theforcesinthestruts"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "coincide with the axes of the compression and tension fields. The forces in the struts"
+    },
+    {
+      "bbox": [
+        143.9999,
+        512.9815,
+        233.85825,
+        522.9415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            512.9815,
+            233.85825,
+            522.9415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "andtiesarecomputed."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 19,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "and ties are computed."
+    },
+    {
+      "bbox": [
+        126.00016,
+        530.11978,
+        486.10694,
+        540.9415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00016,
+            530.11978,
+            137.95386,
+            540.67978
+          ],
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56,
+          "text": "(d)"
+        },
+        {
+          "bbox": [
+            143.9999,
+            530.9815,
+            486.10694,
+            540.9415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Finally,theeffectivewidthsofthestrutsandnodalzonesaredeterminedconsidering"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 3,
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "(d) Finally, the effective widths of the struts and nodal zones are determined considering"
+    },
+    {
+      "bbox": [
+        143.9999,
+        542.9815,
+        485.97315,
+        552.9415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            542.9815,
+            485.97315,
+            552.9415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "theforcesfromStep3andtheeffectiveconcretestrengthsdefinedinSectionsI.3.2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "the forces from Step 3 and the effective concrete strengths defined in Sections I.3.2"
+    },
+    {
+      "bbox": [
+        143.9999,
+        554.9815,
+        486.07943,
+        564.9415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            554.9815,
+            486.07943,
+            564.9415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "andI.5.2,andreinforcementisprovidedforthetiesconsideringthesteelstrengths"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "and I.5.2, and reinforcement is provided for the ties considering the steel strengths"
+    },
+    {
+      "bbox": [
+        143.9999,
+        566.9815,
+        458.87916,
+        576.9415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            566.9815,
+            458.87916,
+            576.9415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "definedinSecI.4.1.Thereinforcementshouldbeanchoredinthenodalzones."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "defined in Sec I.4.1. The reinforcement should be anchored in the nodal zones."
+    },
+    {
+      "bbox": [
+        143.9999,
+        584.9815,
+        485.9597,
+        594.9415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            584.9815,
+            485.9597,
+            594.9415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Coderequirementsforserviceabilityshouldbesatisfiedforstrut-and-tiemodels"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "Code requirements for serviceability should be satisfied for strut-and-tie models"
+    },
+    {
+      "bbox": [
+        143.9999,
+        596.9815,
+        485.98674,
+        606.9415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            596.9815,
+            485.98674,
+            606.9415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "representingstrengthlimitstates.Deflectionsofdeepbeamsorsimilarmemberscan"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "representing strength limit states. Deflections of deep beams or similar members can"
+    },
+    {
+      "bbox": [
+        143.99491,
+        608.9815,
+        485.91558,
+        618.9415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99491,
+            608.9815,
+            485.91558,
+            618.9415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "beestimatedusinganelasticanalysistoanalyzethestrut-and-tiemodel.Inaddition,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "be estimated using an elastic analysis to analyze the strut-and-tie model. In addition,"
+    },
+    {
+      "bbox": [
+        143.9999,
+        620.9815,
+        485.95599,
+        630.9415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            620.9815,
+            485.95599,
+            630.9415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "thecrackwidthsinatiecanbecontrolledusingSec6.3.6.4,assumingthetieis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "the crack widths in a tie can be controlled using Sec 6.3.6.4, assuming the tie is"
+    },
+    {
+      "bbox": [
+        143.9999,
+        632.9815,
+        454.79964,
+        642.9415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            632.9815,
+            454.79964,
+            642.9415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "encasedinaprismofconcretecorrespondingtotheareaoftiefromSecI.4.2."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "encased in a prism of concrete corresponding to the area of tie from Sec I.4.2."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.00301,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.00301,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIAppendix"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 27,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Appendix"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 1219,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4267    Figure 6.I.6 Subdivision of nodal zone Figure 6.I.7 Classification of nodes I.2 Design Procedure for Strut-and-Tie Model I.2.1 It shall be allowed to design structural concrete members, or D-regions in such members, by modeling the member or region as an idealized truss. The truss model shall contain struts, ties, and nodes as defined in Sec I.1. The truss model shall be capable of transferring all factored loads to the supports or adjacent B-regions. Clarification for Section I.2.1: The truss model described in Sec I.2.1 is what is referred to as a strut-and-tie model. Details of the use of strut-and-tie models are available in References I.1 to I.7 of Sec I.6. The design of a D-region includes the following four steps: (a) First, define and isolate each D-region; (b) Then, compute resultant forces on each D-region boundary; (c) Then, a truss model is to be selected to transfer the resultant forces across the D-region. The axes of the struts and ties, respectively, are chosen to approximately coincide with the axes of the compression and tension fields. The forces in the struts and ties are computed. (d) Finally, the effective widths of the struts and nodal zones are determined considering the forces from Step 3 and the effective concrete strengths defined in Sections I.3.2 and I.5.2, and reinforcement is provided for the ties considering the steel strengths defined in Sec I.4.1. The reinforcement should be anchored in the nodal zones. Code requirements for serviceability should be satisfied for strut-and-tie models representing strength limit states. Deflections of deep beams or similar members can be estimated using an elastic analysis to analyze the strut-and-tie model. In addition, the crack widths in a tie can be controlled using Sec 6.3.6.4, assuming the tie is encased in a prism of concrete corresponding to the area of tie from Sec I.4.2. BNBC 2020Part VIAppendix",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4267\nFigure 6.I.6 Subdivision of nodal zone Figure 6.I.7 Classification of nodes\nI.2 Design Procedure for Strut-and-Tie Model\nI.2.1 It shall be allowed to design structural concrete members, or D-regions in such\nmembers, by modeling the member or region as an idealized truss. The truss model shall\ncontain struts, ties, and nodes as defined in Sec I.1. The truss model shall be capable of\ntransferring all factored loads to the supports or adjacent B-regions.\nClarification for Section I.2.1: The truss model described in Sec I.2.1 is what is referred\nto as a strut-and-tie model. Details of the use of strut-and-tie models are available in\nReferences I.1 to I.7 of Sec I.6. The design of a D-region includes the following four\nsteps:\n(a) First, define and isolate each D-region;\n(b) Then, compute resultant forces on each D-region boundary;\n(c) Then, a truss model is to be selected to transfer the resultant forces across the D-\nregion. The axes of the struts and ties, respectively, are chosen to approximately\ncoincide with the axes of the compression and tension fields. The forces in the struts\nand ties are computed.\n(d) Finally, the effective widths of the struts and nodal zones are determined considering\nthe forces from Step 3 and the effective concrete strengths defined in Sections I.3.2\nand I.5.2, and reinforcement is provided for the ties considering the steel strengths\ndefined in Sec I.4.1. The reinforcement should be anchored in the nodal zones.\nCode requirements for serviceability should be satisfied for strut-and-tie models\nrepresenting strength limit states. Deflections of deep beams or similar members can\nbe estimated using an elastic analysis to analyze the strut-and-tie model. In addition,\nthe crack widths in a tie can be controlled using Sec 6.3.6.4, assuming the tie is\nencased in a prism of concrete corresponding to the area of tie from Sec I.4.2.\nBNBC 2020 Part VI Appendix",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

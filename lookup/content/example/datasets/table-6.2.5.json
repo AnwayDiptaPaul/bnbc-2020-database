@@ -1,0 +1,52 @@
+{
+  "label": "Table 6.2.5",
+  "pdf_page": 73,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/02/p0073.webp",
+  "continuation_page": 74,
+  "unit_as_printed": "kN/m",
+  "rows": [
+    [
+      "light access stair or gangway width ≤ 0.6 m",
+      0.25
+    ],
+    [
+      "same, width > 0.6 m",
+      0.35
+    ],
+    [
+      "other stairs, ramps, balconies: single dwelling and private",
+      0.35
+    ],
+    [
+      "residential staircases",
+      0.35
+    ],
+    [
+      "balconies/stands with fixed seats within 0.55 m of barrier",
+      1.5
+    ],
+    [
+      "public assembly",
+      3.0
+    ],
+    [
+      "remaining occupancies",
+      0.75
+    ],
+    [
+      "car park barrier, gross vehicle mass ≤ 2500 kg",
+      100
+    ],
+    [
+      "same, gross mass > 2500 kg",
+      165
+    ]
+  ],
+  "notes": [
+    "Horizontal and vertical loads act separately except vehicle barrier loads, which are horizontal only.",
+    "Apply vehicle barrier load uniformly over any 1.5 m at bumper height. For the lighter class 375 mm above the floor is permitted.",
+    "Access ramps take 50% of the stated horizontal forces at height 610 mm. Straight exit ramps longer than 20 m take twice the stated values."
+  ],
+  "verification": "Read handrail and barrier categories and numbers on both printed pages, including all three direction, height and load distribution notes."
+}

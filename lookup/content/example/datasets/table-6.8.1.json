@@ -1,0 +1,26 @@
+{
+  "label": "Table 6.8.1",
+  "pdf_page": 599,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/12/p0599.webp",
+  "columns": [
+    "bar diameter db mm",
+    "minimum inside bend diameter divided by db"
+  ],
+  "rows": [
+    [
+      "10 ≤ db ≤25",
+      6
+    ],
+    [
+      "25 < db ≤40",
+      8
+    ],
+    [
+      "40 < db ≤57",
+      10
+    ]
+  ],
+  "notes": "Read §8.1.2.2 for standard-hook applicability, separate stirrup/tie rules and welded wire reinforcement.",
+  "verification": "Checked each inclusive or strict endpoint and all three multipliers."
+}

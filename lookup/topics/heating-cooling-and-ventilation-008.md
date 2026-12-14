@@ -1,0 +1,42 @@
+# heating-cooling-and-ventilation
+
+- [Purpose](../records/e0/e0f810f3a8dd456c47227d190b72a84a1531b069653f9b530ff77ef7bdcae63b.json) · `bnbc:2020:p08:chapter:2:clause:2.1.1`
+- [Recirculation](../records/01/014e451717192869267f8ce59dbc476e3869cf47a46063015dd100914d15211c.json) · `bnbc:2020:p08:chapter:2:clause:2.11.3.6`
+- [Refrigerant piping and equipment](../records/26/26fb013f49591e4e1cb6f48a7b8a2ca6ec49270696de860ac63481fdd7b36d38.json) · `bnbc:2020:p08:chapter:2:clause:2.10.3.4`
+- [Refrigerants](../records/a8/a8cb30e4ca63da5082e8957b38f0142f09b550b66fd12282a8b4d7d005c177d5.json) · `bnbc:2020:p08:chapter:2:clause:2.10.3.2`
+- [Refrigerating Equipment](../records/b7/b7949d58847ef9ca158575c21d9830c79599d3de99b9c57942cee50804427058.json) · `bnbc:2020:p08:chapter:2:clause:2.10`
+- [Refrigeration machinery room](../records/fd/fdbec2720772ebac6d8ac0f8b14bcbdbda0aeef90fb3b701059e8000a77a7cc5.json) · `bnbc:2020:p08:chapter:2:clause:2.10.3.3`
+- [Registers, grilles and diffusers](../records/25/25f8c1d820966ea55141f2f2b57541f7c04a9658e241bc19d34fdc299f062e66.json) · `bnbc:2020:p08:chapter:2:clause:2.8.2.1`
+- [Return air and outside air](../records/c6/c6306fcb067e9740e08a6e39b6cee522fbcec2dd0f018550b86d1dc8d7b03e7d.json) · `bnbc:2020:p08:chapter:2:clause:2.9.2.7`
+- [Return air intake and outside air intake](../records/46/461f1dc14a5403a32bae0597ffe9fbccd53a918cb441565ab0cda480a21ee4ce.json) · `bnbc:2020:p08:chapter:2:clause:2.8.2.5`
+- [Roof insulation](../records/e8/e8c15f02dc893217e79e00e74efe43b95d28baa724c506f8f2b0871ebeb07a9b.json) · `bnbc:2020:p08:chapter:2:clause:2.7.1.2`
+- [Safety](../records/3b/3bbe11747b76d433e12715c126ef94b72dff41db08cbc1c302393b3eeb3413cc.json) · `bnbc:2020:p08:chapter:2:clause:2.10.4.7`
+- [Scope](../records/a6/a688495c4a20937e51cb53c350e48a3a99eef4a81971df990d0770628b74d1c7.json) · `bnbc:2020:p08:chapter:2:clause:2.10.1.1`
+- [Scope](../records/10/1064d047267577a996e6db6dcfeb1bfcd9357712ceefc341a6061ce0850be7ca.json) · `bnbc:2020:p08:chapter:2:clause:2.11.1.1`
+- [Scope](../records/98/98ad7e0bbffcc4362f13c294fee588d530412247a3716b26824d12c051aa49e1.json) · `bnbc:2020:p08:chapter:2:clause:2.2`
+- [Scope](../records/56/560ab49d6a66af17f931740505b436f3f8f76e38031e0c68b7f7581ae1c0fb54.json) · `bnbc:2020:p08:chapter:2:clause:2.9.1.1`
+- [Screen](../records/55/55ce9fa295bdef441390f8b3987eb6305b7b7d72990e9ab13fc1777c3f04f8f8.json) · `bnbc:2020:p08:chapter:2:clause:2.9.2.9`
+- [Shading co-efficient of glazing](../records/17/1741fb2f28a887d5fdc32c5e2c8e4a9fcc3928543e674ecf25deaf9b2eba8f24.json) · `bnbc:2020:p08:chapter:2:clause:2.12.2.4`
+- [Sources](../records/87/87326389c4cf40cc45387e77247001ea92d1cc3ee4e359e905be3234891f3f77.json) · `bnbc:2020:p08:chapter:2:clause:2.11.2.1`
+- [Space planning for air cooled chillers](../records/b0/b0eba5c6d81910746ba27b0308b20908f9e5c6905cbb63effb1f3ab6fa07bb17.json) · `bnbc:2020:p08:chapter:2:clause:2.6.2.5`
+- [Space planning for cooling tower](../records/39/39d7386197331befb9044ea894b063e865ae348f25de4aaeeb844dd077b97334.json) · `bnbc:2020:p08:chapter:2:clause:2.6.2.9`
+- [Split Air-Conditioners](../records/93/93bfb44851c579a6e9ec9feeef64b7af70958504be881be6492e41f4f1f81d97.json) · `bnbc:2020:p08:chapter:2:clause:2.9.9`
+- [Steam or hot water absorption system](../records/05/057be5e3ec5802d7bc0af5a86b38e46459eea4f3fcbb801cf6e30f4b4ce1e920.json) · `bnbc:2020:p08:chapter:2:clause:2.10.2.5`
+- [Steam or hot water bare pipes passing through a storage space shall be protected](../records/c6/c6e8fd6ac89b6fc6493d4571464075f478e1f973f7525bb583aafcbba85761c3.json) · `bnbc:2020:p08:chapter:2:clause:2.9.8.5`
+- [Storage of refrigerants](../records/be/be1523019197c0dbfdb4c72702f348b007b9b67badb0bfe9d909b9bfcd1f3f09.json) · `bnbc:2020:p08:chapter:2:clause:2.10.3.5`
+- [Support and anchors](../records/d6/d6f7ed56e74bcc78fad19b9139325497fc7ef1bd959fe45ff8aa2daf6b62906f.json) · `bnbc:2020:p08:chapter:2:clause:2.9.8.2`
+- [System Balancing](../records/83/833ea3c99d4e7649551d408321977bfdc84815d2c574782b76040898ed5a17b4.json) · `bnbc:2020:p08:chapter:2:clause:2.12.5`
+- [System Design](../records/8f/8fbb1f413865525879a2a3e2b8fd552f4cb8474fd927af088ac716b71f41fe13.json) · `bnbc:2020:p08:chapter:2:clause:2.12.3`
+- [Temperature of cooling media](../records/8e/8ef37c09dd2cecefe9e6844b2c8ef06d3b95ddcd06fa46633284b1197cc1a213.json) · `bnbc:2020:p08:chapter:2:clause:2.12.3.2`
+- [Terminology](../records/f0/f04958041cfd5eb29ccea8f4e67b8d068a4d1c76d9db1598df94dd30cc0459d8.json) · `bnbc:2020:p08:chapter:2:clause:2.4`
+- [Testing](../records/f7/f7353e459d0420261ce21c139bfba32936dc97308544fc587610c142bb6a8ec9.json) · `bnbc:2020:p08:chapter:2:clause:2.13.1.3`
+- [Testing](../records/66/66d6b769607a49703f90ccd6202f7ff78976164b7f5f8cba8b2d4cd9896a7f3a.json) · `bnbc:2020:p08:chapter:2:clause:2.9.1.4`
+- [The provisions of this Code shall apply to erection, installation, alteration,](../records/6e/6e423d1b591b9e56a85f31087bc368127772339cbc6bdef04d03685a29aac8d2.json) · `bnbc:2020:p08:chapter:2:clause:2.2.1`
+- [The regulations of this Code are not intended, and shall not be understood to](../records/da/da555fc68e9a9f0b0bc9bb93a5a4597aa7cf2b28ede8c1858a9733c0a98b23dd.json) · `bnbc:2020:p08:chapter:2:clause:2.2.4`
+- [Treatment water for condensers](../records/4a/4a7c47b79f8eecdf43cd5f77284f0b43d1db9bd2908ac7f3fec004a6bf1ba8a8.json) · `bnbc:2020:p08:chapter:2:clause:2.12.6.2`
+- [Variable Air Flow Systems](../records/ee/eebbb77d715dedc2ebc5a00f0d98567ddff00277b510a42d9fec5329517a38f3.json) · `bnbc:2020:p08:chapter:2:clause:2.12.9`
+- [Variable Flow-Hydronic Systems](../records/95/956b9b818fd196a64f4446da033f1ff9394e7d022e7b0564862350f9ace6212a.json) · `bnbc:2020:p08:chapter:2:clause:2.12.8`
+- [Variable Refrigerant Flow (VRF) System](../records/a5/a5b22704cd90d197cf9210ed3d2081cd88443ab1589b050b654e15490de5370e.json) · `bnbc:2020:p08:chapter:2:clause:2.9.10`
+- [Ventilating ceilings](../records/49/497dfd14c57fa1979abc6f9daef25bf1432b841d6888b324921020a0703ff902.json) · `bnbc:2020:p08:chapter:2:clause:2.8.2.2`
+- [Vibration control](../records/03/03d8d38b29f38568ef7f553690d9692a495d2929ddacd1376d8c662b34b00e4f.json) · `bnbc:2020:p08:chapter:2:clause:2.7.3.5`
+- [Visual duct openings](../records/06/068683f3c9a89e539ab2a928b7091994b698d29866d4131ba44b0c581e0b24bb.json) · `bnbc:2020:p08:chapter:2:clause:2.8.2.3`

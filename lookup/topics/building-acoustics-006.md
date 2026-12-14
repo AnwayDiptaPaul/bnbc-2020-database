@@ -1,0 +1,13 @@
+# building-acoustics
+
+- [Typical STC Ratings of Building Elements › Masonry wall › 150 mm lightweight hollow block](../records/80/80434d42fe87d6fe1885746064b18b5556e681b3f35227dd3173f70429512571.json) · `bnbc:2020:p08:table:8.E.1:at:pdf-0454-line-0005-char-0000:source-row:011`
+- [Typical STC Ratings of Building Elements › Masonry wall › 150 solid concrete](../records/94/94a8c017f2cc34fd8f7325f95dd6236d13f8de7d90906742e3cd067c95bd65b9.json) · `bnbc:2020:p08:table:8.E.1:at:pdf-0454-line-0005-char-0000:source-row:021`
+- [Typical STC Ratings of Building Elements › Masonry wall › 200 mm brick](../records/27/27c744941cbd1ebf1a69745c0df4e11a26a238bae87d1a07aa5624cafa05fc04.json) · `bnbc:2020:p08:table:8.E.1:at:pdf-0454-line-0005-char-0000:source-row:019`
+- [Typical STC Ratings of Building Elements › Masonry wall › 200 mm dense hollow block](../records/66/662badca74ed66e54dbe3543d2197dbafa86f37b1eddaa11c53ec51d40a1a7fe.json) · `bnbc:2020:p08:table:8.E.1:at:pdf-0454-line-0005-char-0000:source-row:014`
+- [Typical STC Ratings of Building Elements › Masonry wall › 200 mm lightweight hollow block](../records/19/1951073260b4429012aa2cb40ff4586eb905511f7e0d88bf09792e791239793e.json) · `bnbc:2020:p08:table:8.E.1:at:pdf-0454-line-0005-char-0000:source-row:013`
+- [Typical STC Ratings of Building Elements › Masonry wall › 200 solid concrete](../records/a4/a4c725a361575e16cf39c7e8043965260559c73ad5842554187717a335eeb9f4.json) · `bnbc:2020:p08:table:8.E.1:at:pdf-0454-line-0005-char-0000:source-row:022`
+- [Typical STC Ratings of Building Elements › Masonry wall › 250 solid concrete](../records/ea/ea42ff03c558268dfb03111f5653fe6e294641f2246ad88fbab4d8139fe220e9.json) · `bnbc:2020:p08:table:8.E.1:at:pdf-0454-line-0005-char-0000:source-row:023`
+- [Typical STC Ratings of Building Elements › Masonry wall › 300 mm brick](../records/4b/4bb8af6b13045dea34c6b80805fe501cb6faca2a13a39f6632f590bf924dd480.json) · `bnbc:2020:p08:table:8.E.1:at:pdf-0454-line-0005-char-0000:source-row:020`
+- [Typical STC Ratings of Building Elements › Masonry wall › 300 mm dense hollow block](../records/97/9773680272d076f2950978c90aa29347d2913927d98580af7ebeddef600df515.json) · `bnbc:2020:p08:table:8.E.1:at:pdf-0454-line-0005-char-0000:source-row:016`
+- [Typical STC Ratings of Building Elements › Masonry wall › 300 mm lightweight hollow block](../records/4b/4b33da7676c6a7cbc104909d06100af0348041fca514475d6c0fff905c9d2980.json) · `bnbc:2020:p08:table:8.E.1:at:pdf-0454-line-0005-char-0000:source-row:015`
+- [Typical STC Ratings of Building Elements › Masonry wall › 300 solid concrete](../records/61/610a8b4ba936ff247394fd6bf0f287720dd51b33b6243d88b02dbf3607a56bd2.json) · `bnbc:2020:p08:table:8.E.1:at:pdf-0454-line-0005-char-0000:source-row:024`

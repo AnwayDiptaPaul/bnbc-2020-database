@@ -1,0 +1,1 @@
+- [Orange B 70 · Solar power plant above 1 MW](../../../records/0d/0d74e94cf436568b0423bc24cde3c87559395d1de39ca5df1435a98187f709e0.json) · PDF 478

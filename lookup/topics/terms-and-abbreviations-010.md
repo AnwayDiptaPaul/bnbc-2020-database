@@ -1,0 +1,42 @@
+# terms-and-abbreviations
+
+- [CONTROL, SINGLE-SPEED ALTERNATING CURRENT](../records/4a/4a5db23879464aeb47ce6675dd2d0d12b96476944785666052382d27869b7a2f.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:control-single-speed-alternating-current:pdf-0246-line-0022`
+- [CONTROL, SOLID-STATE D.C. VARIABLE VOLTAGE](../records/5e/5e6107739d522e8d97e8c93270e18baacaea3e75b2cf574b379cc0f16e1b9a4a.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:control-solid-state-d-c-variable-voltage:pdf-0247-line-0015`
+- [CONTROL, TWO-SPEED ALTERNATING CURRENT](../records/02/02ace902cf81430faae5258e1ed79c797ae3cffbf2c5de703ef0fbeb5dfd41c0.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:control-two-speed-alternating-current:pdf-0246-line-0025`
+- [CONTROL,VARIABLE VOLTAGE MOTOR (GENERATOR FIELD CONTROL)](../records/27/27f05aaccb4231849a2f9439a374bb95b4be80d427176d447fef546a0f0a9f37.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:control-variable-voltage-motor-generator-field-control:pdf-0246-line-0032`
+- [CONVECTIVE HEAT TRANSFER](../records/4f/4f885713be0999949c73c2205ec74fe40c9f6a668d790bbc62456cf25da516ff.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:convective-heat-transfer:pdf-0746-line-0029`
+- [CONVERSION](../records/96/960d6f36a87493b8d8d99b50b3e97c0a79666e3e75d054ab5c6eb9b3a4c38872.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:conversion`
+- [COPE](../records/9a/9a8edd9762eda67e48a5cc307133765127e440e74c9d786f574c7619ac939347.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:cope:pdf-0746-line-0035`
+- [COUNTER WEIGHT](../records/09/091386fbca72850303d2da4cb253f7db04c31f19733f91e82e7d542052e72b44.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:counter-weight:pdf-0247-line-0019`
+- [COVER PLATE](../records/a1/a19550632c41ad4f788c161f23d2819e5187975f1c13cb4ca6d83fac3b20dbf8.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:cover-plate:pdf-0746-line-0038`
+- [COVERED AREA](../records/64/64e462d30e36d6e3adf40e482adb4bfb2bc0b0b4a29cddd5633648c0515e1d3b.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:covered-area`
+- [cps · Cycles per second](../records/46/469a317b237862ae3a01b17b96fd7d4c77e5e73c2427f17870772b93fbc9797c.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:cps`
+- [CRITICAL DAMPING](../records/d9/d932b317be77aee679b9ab4ca605709bdea22dd3416091d733328f7c592f83a0.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:critical-damping:pdf-0047-line-0037`
+- [CROSS CONNECTION](../records/33/3379766611d9fcab0f19c09948f96181edebadd682b033f987f29ab78fca4686.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:cross-connection:pdf-0747-line-0002`
+- [CWPC · Cold Drawn Low Carbon Wire Prestressed Concrete](../records/ca/ca9b5b7d64072370e7c507ca8fb0dbc2b7ee5ff8ad264d42be4cd4313d388ba6.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:CWPC`
+- [CYCLONE PRONE REGIONS](../records/03/0382632baead04f9c64bdb59666accfb8bee5dcba08be66e8e8cb1495b7b2d15.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:cyclone-prone-regions:pdf-0048-line-0002`
+- [DAMPING](../records/76/76471a305681465d251ce168c94b4232a8da6e624fa0be45c14ad898b8021ab3.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:damping:pdf-0048-line-0006`
+- [DCP · Dry Chemical Powder (fire extinguisher)](../records/a0/a0d15091dfaeff963df95be0a3207a8672ede946244f7021cfc7ece60aa761a0.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:DCP`
+- [DDT · Dichlorodiphenyltrichloroethane](../records/7f/7f3930d4708e0fef16b4d31d360ce1f412b0b842038485234e195a860201a4c0.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:DDT`
+- [DEFLECTOR SHEAVE](../records/fb/fb47fade3a16ee135181ba757e888a20ec013c9c3b3d4ae29a990b4c6ea41a5c.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:deflector-sheave:pdf-0247-line-0023`
+- [DEMANDCRITICAL WELD](../records/2e/2e6cc6a9c3c747ac35afdf732486862a8836184fcec6d04da2adf750f5314281.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:demandcritical-weld:pdf-0747-line-0007`
+- [DESIGN ACCELERATION RESPONSE SPECTRUM](../records/aa/aa050ac2ffbbe34546509f4d97e053a21d6cb888e65eeab613535a0b3dfab284.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:design-acceleration-response-spectrum:pdf-0048-line-0010`
+- [DESIGN EARTHQUAKE](../records/4c/4ce6f5dde527d84a24a2e20ad4e33b4a9fa9303883121cadc866406955b9272a.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:design-earthquake:pdf-0048-line-0014`
+- [DESIGN FORCE, F](../records/72/721b6b3e3c18b1808dfb7b34c956eda03489bb68a7ca6e8d3516086eba6f2067.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:design-force-f:pdf-0048-line-0017`
+- [DESIGN PRESSURE, p](../records/69/69ba0dea36a95da53dd1edf4fe2b36cf48d754ceff57601580ea1525d22bd4bc.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:design-pressure-p:pdf-0048-line-0019`
+- [DESIGN STRENGTH](../records/76/76b045afa11c55f0aa010e22d80a663aadae2a290a69b3df6a0f2e56c46913f4.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:design-strength:pdf-0048-line-0021`
+- [DESIGN STRESS RANGE](../records/30/303e1065a6f84354fb686a16c01136a019b7bd3e38fd9307cd559429e512895e.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:design-stress-range:pdf-0747-line-0022`
+- [DESIGN WALL THICKNESS](../records/47/473207d36fd642e108b5482dd04816511226c0adf7f29573bcee105b6680b32c.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:design-wall-thickness:pdf-0747-line-0029`
+- [DESIGN-BASIS FIRE](../records/8e/8e19799529fa61175ff833042596033e136106b000b017ed34668a3c01db4fe0.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:design-basis-fire:pdf-0747-line-0013`
+- [DESIGNEARTHQUAKE](../records/85/855fec27c369b10edbfad30c90c886a80739a26f0df93a977cfafd8a0491937f.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:designearthquake:pdf-0747-line-0008`
+- [DESIGNSTORYDRIFT](../records/b3/b33165bb5bc9d3a1a0fe375d346883339727f75cd12f27b679ff6d947da240d5.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:designstorydrift:pdf-0747-line-0010`
+- [Detached Occupancy](../records/9e/9e0983c089cfa5a6525066311769350a8d952caaa936cc57b8469afa0ff12f5d.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:detached-occupancy:pdf-0007-line-0037`
+- [DETERMINING ENTRANCE LEVEL](../records/9b/9b725d96af5d6c02713b2d50fa6297e475abe86ef58a08d0f367dbc74e053e6e.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:determining-entrance-level:pdf-0247-line-0021`
+- [DEVELOPMENT](../records/d4/d41a56b509f765c01172fa2c72e53646f54d7258b82dd1c92483a70d7b63b953.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:development`
+- [Development Authority](../records/0d/0dfa91ae2e6892f0e407849bcd6851a8778c990ba7d965db7e152281c2d2375d.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:development-authority:pdf-0008-line-0002`
+- [DIAGONAL BRACING](../records/e2/e2c8d547dbb382b1d136cf3fe55a01cc60fbdf5c2eb93d624d813abd6384373e.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:diagonal-bracing:pdf-0747-line-0031`
+- [DIAGONAL STIFFENER](../records/09/096e202438561f93e37e233e8ea551bc21863ea60f39e9f1c48bc0be0dd0febc.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:diagonal-stiffener:pdf-0747-line-0033`
+- [DIAPHRAGM](../records/53/53a33e5f2976389f0786c975c7298b6949fac93f4088ad314478fb518c1c6466.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:diaphragm:pdf-0747-line-0039`
+- [DIAPHRAGM](../records/74/74e7ac1eed569da0278ade0f1adac07579664abeb29efc7d2d2e996d6fd99e4e.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:diaphragm:pdf-0048-line-0023`
+- [DIAPHRAGM PLATE](../records/fa/fa964f0be5ca78c0135f351431f3fa37c3b58db1c430ce43b5a0bf29ed6cfab5.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:diaphragm-plate:pdf-0747-line-0036`
+- [DIPLOMA ARCHITECT](../records/c7/c7a4260f89af28be534aa4e308d915de5b312a71ba5b05d1f891ba7b8cfa5c04.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:diploma-architect`

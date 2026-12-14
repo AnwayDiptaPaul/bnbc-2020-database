@@ -1,0 +1,42 @@
+# steel-design
+
+- [Rectangular HSS moment connection chord utilization ratio](../records/8f/8f3f2a5ceb481685142e7e97442bf9d2defa5ec99dd4adc9e7fb8af6399b4407.json) · `bnbc:2020:p06:equation:6.10.250:at:pdf-0900-line-0015`
+- [Rectangular HSS out-of-plane moment chord distortional failure](../records/5b/5bfd3d83586de37eb5760e8252fb76926f157261bca4e3317997516c2f8b44fa.json) · `bnbc:2020:p06:equation:6.10.259:at:pdf-0903-line-0036`
+- [Rectangular HSS out-of-plane moment chord wall plastification](../records/af/af74926308c3f964b1d690ea3d84c4a71b334b66d5ab0418e3cd3a1007f695f9.json) · `bnbc:2020:p06:equation:6.10.255:at:pdf-0902-line-0039`
+- [Rectangular HSS out-of-plane moment local yield from uneven load distribution](../records/60/605482e3010ada3d72125d5c2600f5091b8bb0cfdecc1323e7165fd20586bdc9.json) · `bnbc:2020:p06:equation:6.10.257:at:pdf-0903-line-0018`
+- [Rectangular HSS out-of-plane moment sidewall local yielding](../records/cc/ccbbd8aae081300cb3786283296977b9217e3bad1e3107c91aba4f52691e85f7.json) · `bnbc:2020:p06:equation:6.10.256:at:pdf-0903-line-0003`
+- [Rectangular HSS punching shear under a concentrated transverse plate force](../records/af/af7ed3cad7e1ed296ba5370cc831e3845414b075731d4eee9dc0bccc4093a470.json) · `bnbc:2020:p06:equation:6.10.199:at:pdf-0881-line-0012`
+- [Rectangular HSS sidewall local buckling in a transverse cross-connection](../records/94/9474eef40206e691855e9aed5a3f542ef2eba2bd4f0551c634f0ace88253ad0e.json) · `bnbc:2020:p06:equation:6.10.202:at:pdf-0882-line-0003`
+- [Rectangular HSS sidewall local crippling in a transverse T-connection](../records/e1/e139a0b1e7a5cf2b16981490e93cb64515e7dd10c13562ede4065f0f02f9d8c7.json) · `bnbc:2020:p06:equation:6.10.201:at:pdf-0881-line-0035`
+- [Rectangular HSS sidewall local yielding under transverse plate force](../records/cf/cf226b0beec2e860c6f4ba4ba5ae07edce7dd9699502673596831164b6e7a92b.json) · `bnbc:2020:p06:equation:6.10.200:at:pdf-0881-line-0028`
+- [Rectangular HSS T-, Y- or cross-connection branch local yielding from uneven load transfer](../records/85/854a55824c3ff010ccf69ee010aeb4645cbdd4b1b5a4de25141e80738bd52714.json) · `bnbc:2020:p06:equation:6.10.226:at:pdf-0892-line-0019`
+- [Rectangular HSS T-, Y- or cross-connection chord wall plastification](../records/4b/4b673cdbee4602cdbd0323ad1d6f2b7d2c4b3eea6d9882fd71dbe349fe8a4cb9.json) · `bnbc:2020:p06:equation:6.10.221:at:pdf-0891-line-0003`
+- [Rectangular HSS T-, Y- or cross-connection effective weld length at or above 60 degrees](../records/38/380c3fd44e7d85934bd287299898cd9cc2bd1c05abb31ea70c4980d04586d496.json) · `bnbc:2020:p06:equation:6.10.238:at:pdf-0895-line-0028`
+- [Rectangular HSS T-, Y- or cross-connection effective weld length at printed 50-degree boundary](../records/16/168d5b593fa7649301a61cf6bdf51fe1fc6ea0596e2a2bf3863de5cf7b257670.json) · `bnbc:2020:p06:equation:6.10.237:at:pdf-0895-line-0020`
+- [Rectangular HSS T-, Y- or cross-connection punching shear](../records/51/51e750c84f69d9d38588fd3cb447bde04cb8348498f060dcdb74b62becae1bb3.json) · `bnbc:2020:p06:equation:6.10.222:at:pdf-0891-line-0016`
+- [Rectangular HSS truss sidewall crippling in cross-connections](../records/f0/f0ac7d3d0d8924cd829ff47d98d0ef537a8d0e0f5fbf708bad5b6dbbafee2854.json) · `bnbc:2020:p06:equation:6.10.225:at:pdf-0892-line-0011`
+- [Rectangular HSS truss sidewall crippling in T- and Y-connections](../records/4b/4b433f5992c84d04c81d023426d09f2a3b0ac53eb07f04bb9543491e7f048500.json) · `bnbc:2020:p06:equation:6.10.224:at:pdf-0892-line-0003`
+- [Rectangular HSS truss sidewall local yielding at equal branch and chord width](../records/4d/4db007be08bf26c68a407fb490d763c18554b3b8e1f38b7a3f6c058e5d962256.json) · `bnbc:2020:p06:equation:6.10.223:at:pdf-0891-line-0037`
+- [Rectangular steel HSS torsional buckling stress at high wall slenderness](../records/f5/f5e573aae81fc05506f8b828626d39dd1e2ba4555be21de12005fab58bd4e3b9.json) · `bnbc:2020:p06:equation:6.10.154:at:pdf-0837-line-0017`
+- [Rectangular steel HSS torsional stress at intermediate wall slenderness](../records/91/91ad8ceb6b4120a1e51cadd482b2cfd4cf8f8e37ad7a198ce0b719b550bcbdd9.json) · `bnbc:2020:p06:equation:6.10.153:at:pdf-0837-line-0012`
+- [Rectangular steel HSS torsional stress at the lowest wall slenderness](../records/a1/a18fe974db3bcf093be20a872b46d283df39308c1b1e416fbbbc3bb26107595f.json) · `bnbc:2020:p06:equation:6.10.152:at:pdf-0837-line-0008`
+- [Reduced axial stiffness for steel direct analysis](../records/bd/bd9533c1e6493ca3cd542e194a98f89ee83880a50e8280529660c298ad92359a.json) · `bnbc:2020:p06:equation:6.10.264:at:pdf-0922-line-0033`
+- [Reduced compression flange width for slender rectangular steel HSS in flexure](../records/b8/b851420d552f0df55a6214abd6182fdc33258375fd517312b2fffdb25f4cf296.json) · `bnbc:2020:p06:equation:6.10.98:at:pdf-0816-line-0020`
+- [Reduced flexural stiffness for steel direct analysis](../records/bb/bbb51bf37bc1244690d155b60e57b4821e2a192724327030a444d02b7a65e848.json) · `bnbc:2020:p06:equation:6.10.263:at:pdf-0922-line-0008`
+- [Reduction factor for stiffened slender steel compression elements](../records/65/650e969c4c16465c651964eaae7c891689b62c92d0720fa46a5423da9af8bbb2.json) · `bnbc:2020:p06:equation:6.10.51:at:pdf-0802-line-0031`
+- [Required additional lateral load for first-order steel frame analysis](../records/a5/a5e8d5b7add66454f03c9c5902c1d2ba48173c6823fa7b300ac0737382001a4a.json) · `bnbc:2020:p06:equation:6.10.10:at:pdf-0786-line-0018`
+- [Required nodal beam lateral brace stiffness](../records/36/368b4e11e0e03db80cd51eeae62d15f2ff68ccd1e1d1b49d2c40226727ab5c4b.json) · `bnbc:2020:p06:equation:6.10.292:at:pdf-0958-line-0007`
+- [Required nodal beam lateral brace strength](../records/62/62638dc3765bf79756095c97bc88f520b4df916539e37db2e952083b2fb88d24.json) · `bnbc:2020:p06:equation:6.10.291:at:pdf-0958-line-0004`
+- [Required nodal column brace stiffness](../records/47/47a30efd05376bb11d52a595e5c066f72d1ca61e418ef85877196bc4d8b900a5.json) · `bnbc:2020:p06:equation:6.10.288:at:pdf-0956-line-0025`
+- [Required nodal column brace strength](../records/4f/4f12d00ca7b5aca877c3ccb08e4a99b359197d9bb860d41d7ebec461c7b8b451.json) · `bnbc:2020:p06:equation:6.10.287:at:pdf-0956-line-0022`
+- [Required nodal steel beam torsional bracing moment](../records/34/3441d5a47509dd8812cca2f997523351f3925250ea7bc983124a244070fb4da4.json) · `bnbc:2020:p06:equation:6.10.293:at:pdf-0958-line-0030`
+- [Required relative beam lateral brace stiffness](../records/85/85172fc6149092ff4f09b1a1376618520890bdd4bf8f02b2025630ae60af662a.json) · `bnbc:2020:p06:equation:6.10.290:at:pdf-0957-line-0019`
+- [Required relative beam lateral brace strength](../records/7e/7e65dea8e095f6ce0032c668423df7617bf1b1a7005d13ec88b66770445a3a88.json) · `bnbc:2020:p06:equation:6.10.289:at:pdf-0957-line-0016`
+- [Required relative column brace stiffness](../records/d0/d0438cdc8d3c4c087135f6dc5676601be108c966f854963724c485e9492a0b59.json) · `bnbc:2020:p06:equation:6.10.286:at:pdf-0956-line-0007`
+- [Required relative column brace strength](../records/95/9543abd0512d97539c6be8bae9ee511d83c5fc09f2a40330977adeb23fef83e5.json) · `bnbc:2020:p06:equation:6.10.285:at:pdf-0956-line-0004`
+- [Required torsional cross-frame or diaphragm brace stiffness including web distortion](../records/36/363a7b501c15ad69e58a4c99c9f481e951160363ab3ac76b888687fa046cf1eb.json) · `bnbc:2020:p06:equation:6.10.294:at:pdf-0958-line-0035`
+- [Rolled steel I-shaped member shear coefficient and resistance factor exception](../records/b7/b7366a08d85d28c56cca1215306dc5b0f8ab48f54277c1af77f9192355d4a9c4.json) · `bnbc:2020:p06:equation:6.10.137:at:pdf-0825-line-0029`
+- [Round HSS branch punching shear in T- and Y-truss connections](../records/fc/fc9fdb0bd3481c207ac6186cc9f6452293ceda7a140bbdd6a89917faf287f1f9.json) · `bnbc:2020:p06:equation:6.10.212:at:pdf-0887-line-0019`
+- [Round HSS chord plastification under a longitudinal line of load perpendicular to the axis](../records/6c/6ced4bb3ac8e321daed1aeec01550c4b6c3a601d53ea9c1e724f24d945d88133.json) · `bnbc:2020:p06:equation:6.10.204:at:pdf-0882-line-0036`
+- [Round HSS compression chord stress interaction factor](../records/8f/8f183e103f519567327ff201bd3d467edbca1bc89edbb2e8821ba91fbba78d43.json) · `bnbc:2020:p06:equation:6.10.209:at:pdf-0885-line-0011`
+- [Round HSS cross-connection chord plastification under branch axial load](../records/57/57076931f2c63ef81957c4027903df92d1f4d284899ae9b8c6b218352aef11aa.json) · `bnbc:2020:p06:equation:6.10.213:at:pdf-0887-line-0029`

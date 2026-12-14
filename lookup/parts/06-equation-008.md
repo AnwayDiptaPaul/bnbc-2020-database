@@ -1,0 +1,36 @@
+- [6.6.88 · Equivalent-frame torsional member stiffness in two-way slab design](../records/4a/4a9ba27f3ed45f780c0072f5cd8a3aa79c6c7a05ae0af5ce7398a57fa794e0d4.json) · PDF 491
+- [6.6.89 · Empirical axial strength of solid rectangular concrete wall](../records/8b/8b5db697698258ba9715ffd39549810d9ffbced5ec4c96f520310b4c79ff8d12.json) · PDF 503
+- [6.6.90 · Alternative slender concrete wall cracking moment strength requirement](../records/53/53368856c5f2f976404de6d3538d3228efacbba5f31ea14ffc88421bc97b7877.json) · PDF 504
+- [6.6.91 · Alternative slender concrete wall combined flexure and axial moment requirement](../records/4c/4c4c58f981df5a816ab2cd389079fb261deee3b51a335ceb8be08c09202eb826.json) · PDF 504
+- [6.6.92 · Alternative slender concrete wall second-order factored moment](../records/c9/c93cc685a8c24446a40ee73875f51e63b68a4c3dd96b61e4fc4508947c0ff9c5.json) · PDF 504
+- [6.6.93 · Alternative slender concrete wall factored midheight deflection](../records/dd/ddcd2ca1c6e22472f605ece694ef1e5f6f3b9806e06c5a85460ea254fd112437.json) · PDF 504
+- [6.6.94 · Alternative slender concrete wall closed second-order factored moment expression](../records/b6/b65fdaccb683366c9f43e92c6e854d206886d90b8149880ef2d3a37782dd6b67.json) · PDF 504
+- [6.6.95 · Alternative slender concrete wall cracked moment of inertia](../records/6c/6cca3a858623bc88edc6b56fbc13b452338205a02705faec346b55c479c96a5f.json) · PDF 505
+- [6.6.96 · Alternative slender concrete wall service deflection above two-thirds cracking m](../records/df/df1f5ffd0f632cd46270a54163cf0a89e24b4e64eff154304f464d65df6a6cf5.json) · PDF 505
+- [6.6.97 · Alternative slender concrete wall service deflection at or below two-thirds crac](../records/26/26b2d36ebd2f11035c1425952fef8da0842c08c0a6a312f3829442d53924fa54.json) · PDF 505
+- [6.6.98 · Alternative slender concrete wall deflection at cracking moment](../records/7d/7d61ead4c7d729807f39289a5ed6f5e6b9af07868e427394cc5b60bcfc4568cd.json) · PDF 505
+- [6.6.99 · Alternative slender concrete wall deflection at nominal moment](../records/eb/eba2e4ebbff6c84bc92eaf05dcffe9f00068c6a016b05de35366b28cedddf49d.json) · PDF 505
+- [6.6.100 · Two-way rectangular footing short-direction reinforcement in center band](../records/86/860dbf89ced4c097137b83206d9fcfa45a9e4dcf7efa287af8f1262680f07545.json) · PDF 509
+- [6.6.101 · Existing concrete structure initial load-test maximum deflection criterion](../records/a5/a5dc07b47f6d9ed37f5e51255675f9ff46ae6bfe82e0f8967bbd7f4fdc94536e.json) · PDF 525
+- [6.6.102 · Existing concrete structure initial load-test residual deflection criterion](../records/88/88866d96f5cb2638d6ae85f0a07e0f9a815e4abec891150be157f21d4a6ce396.json) · PDF 525
+- [6.6.103 · Existing concrete structure repeat load-test deflection recovery criterion](../records/b9/b975eb073359430c4a5058fbb54fc780f092dd3b8a2a37a397c77112f8834e00.json) · PDF 525
+- [6.6.104 · Composite concrete flexural member horizontal interface shear design strength](../records/5a/5a30030699c8488b1c21341ba205079bbfe935015a873102dc451f2e19832470.json) · PDF 527
+- [6.7.1 · Allowable axial compression of unreinforced masonry walls and columns and reinfo](../records/c3/c323836397a20097b56e6285db47b80675acce93af78e43bf70f8e7f32cfa65e.json) · PDF 538
+- [6.7.2 · Allowable axial compression of reinforced masonry columns](../records/db/dba7b983378cf9035e1284fe91b4d8987ebb90000fe153eb8f49d82e21d759fa.json) · PDF 538
+- [6.7.3 · Allowable compressive stress in masonry flexure](../records/a2/a24ebfd4e1642a1afeffd9ac09dcc5dc5938d87f10663f0d5b6a9cf561294643.json) · PDF 538
+- [6.7.4 · Allowable masonry flexural member shear stress without shear reinforcement](../records/20/20551e06fc9bcb4f3b02c707e459bda59f2008e7a1c1ccf64fe6ce77afee72d3.json) · PDF 539
+- [6.7.5 · Allowable masonry flexural member shear stress with reinforcement taking entire ](../records/77/77b9c372cebf204381f6071deb7f5f0b0ab4648fbb112cda8c0b7ca9acb87404.json) · PDF 539
+- [6.7.6 · Allowable shear stress of unreinforced clay-unit masonry shear walls](../records/a1/a16b308fd58fe997ae0c158a94140c28ea39041d9e8ee18021da40d3399f0269.json) · PDF 539
+- [6.7.7 · Allowable masonry reinforcement tensile stress for deformed bars](../records/68/68ccdb56c0c27c4ca1cd17cbdcda0319a677534faf69b43a391dcd799096022a.json) · PDF 540
+- [6.7.8 · Allowable masonry reinforcement tensile stress for ties, anchors and plain bars](../records/f0/f0a2f0bd51ba6a2d03c9b7af895e5444163cf2ed2764f4368d8b4d12d09ed70c.json) · PDF 540
+- [6.7.9 · Allowable masonry reinforcement compression stress in columns and shear walls](../records/56/56e8100cdb474b2ddf94111e3bd6986ecf5324865962211271cce1cdbbc73293.json) · PDF 540
+- [6.7.10 · Allowable masonry reinforcement compression stress in flexural members](../records/65/654ed5af7c31754533efb4e689d798d35ac2f7c85765dae00fd6a753a2055e36.json) · PDF 540
+- [6.7.11 · Masonry combined axial and flexural compressive stress interaction](../records/56/569fdcd4e41fe0ec6e4adee2382c2068034d96c7c08ada96644520dae3b2dd4f.json) · PDF 540
+- [6.7.12 · Masonry elastic modulus and secant test basis](../records/7c/7c12b2755e113b6fe6b7259e85d85f207818f6ce3de892bd7f77e2aafbb3951e.json) · PDF 541
+- [6.7.13 · Modulus of elasticity of steel reinforcement for masonry design](../records/5f/5f017278fd50916806ab954e1f458c8492a664613dce64a97baf2a5b8c15e5a4.json) · PDF 541
+- [6.7.14 · Masonry shear modulus from elastic modulus](../records/7f/7f0ac26fe6fcee546a515542af438be2333bbc257b84c8cd294ce88791959a06.json) · PDF 541
+- [6.7.15 · Embedded masonry anchor bolt allowable shear from masonry and bolt area](../records/c9/c9c421d1f590e908b0be441ea51b15a9e44c23532507c72648c604f8d4c6db59.json) · PDF 541
+- [6.7.16 · Embedded masonry anchor bolt steel-controlled allowable shear](../records/a0/a08c3d0b0826e9a49d4b4337b6a1357e691a49b3480237bdc6f3fef021679166.json) · PDF 541
+- [6.7.17 · Embedded masonry anchor allowable tension from masonry projected area](../records/ef/ef5c897d16dc4aa0073211859d138d09a895b89b4eb163e63c7787b76a322775.json) · PDF 542
+- [6.7.18 · Embedded masonry anchor allowable tension controlled by steel](../records/c5/c5b0a09b0eade21788befec7454e01ae8b54c7c384a6ba17525bc2d640c297dc.json) · PDF 542
+- [6.7.19 · Projected masonry anchor tension area from effective embedment](../records/ff/ffcbc9bae768af206139e8d75b26eaf79d020d55e3883b2b480f9cc12b16d0d4.json) · PDF 542

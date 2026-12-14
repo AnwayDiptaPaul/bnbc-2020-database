@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 2102 · Fibre mesh](../records/5a/5aac08cd2bf2ed4cd6332d0e5e28a035d9f6d96a686a4944ddc882a8bf1f7251.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:10`
+- [PWD item 2103 · 3 mm thick frosted glass](../records/22/2291f638ec7e298caaab22561840f51a60369fcf599fd9da8c02978128983c19.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:11`
+- [PWD item 2104 · Synthetic fly proof net.](../records/31/310a703d0e66c9b4072e62f15e429584fbae80f7a78084ea140384a4248f8356.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:12`
+- [PWD item 2105 · 100 mm x 38 mm x 6 mm size clamp](../records/5c/5c369328242d99f7cf5aa6e81aa07c9f1aaf9fe8dbc035b434b24e75f2ff8f94.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:13`
+- [PWD item 2106 · Stone lime](../records/28/2897045576823551e4144b28159ed4c66c8929efab9346ba53b7ef5047724cd4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:14`
+- [PWD item 2107 · Surki](../records/e6/e6e2b9cf9791b6ca3f03674470b8c2b0359ab7e46c779cb96db8124a49e9a7fa.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:15`
+- [PWD item 2108 · 25 mm mesh expanded metal for using under patent stone](../records/a6/a628dfb291a6f6ab0a58efb6743be7de1ffc848264df973ba0d79e05d48e16bd.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:16`
+- [PWD item 2109 · 25 mm iron screw](../records/7e/7e24ee1c77758fc171bfaffd2b393dff4bfde1b4c7838941a4af8ba9dfad4e76.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:17`
+- [PWD item 211 · Water reducing and retarding admixture in concrete: Type-D](../records/8e/8e00c68920019e36d67080bd345c9da6edbe4b9d503e9d92baf178c20a9b0426.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0020:table:1:row:33`
+- [PWD item 2110 · 50 mm iron screw](../records/55/55cfa87672e1ee75b5b9d6a8d10fdff5f6670fae411cf399c63825b090189732.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:18`
+- [PWD item 2111 · 25 mm brass screw](../records/de/de7453c44814efc678064fd5f6583bfdce9251ecce11702a41b1b62e3f9be205.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:19`
+- [PWD item 2112 · 38 mm iron hinge](../records/aa/aa177109ba07eecdd5ca37674088b61d885461f277094f91c9911dc494bfb4d4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:20`
+- [PWD item 2113 · 38 mm brass hinge](../records/2c/2c9c4f1d8a8418e36e85b3fd0b2e938c157902f2e9ef106313182848fd94b53a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:21`
+- [PWD item 2114 · 75 mm long catch hook](../records/f3/f3195e958969afdf1060f1cd61b24a9340e80455e29890c88f377d821fbc4590.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:22`
+- [PWD item 2115 · 100 mm long catch hook](../records/85/85d0b4e8988d59fb128104bcc5288d65a8a5d050828076a7c7ebc6c9aebb25d8.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:23`
+- [PWD item 2116 · 150 mm long catch hook](../records/77/7758c4e5682f0cac22830f79cd1d7b1f5dc00248941072fa42624fd642ba8a88.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:24`
+- [PWD item 2117 · 200 mm long catch hook](../records/dd/dda45a5b925e3c360027c5bf0a6a0bf7c929d29d92bd13cce98d269c10d08005.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:25`
+- [PWD item 2118 · 225 mm long catch hook](../records/d4/d4ebe8af1288df0f7783b5cde3fc02def9dd30462204496e3296333cab29dc1e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:26`
+- [PWD item 2119 · 50 mm dia 100 mm long socket bolt](../records/a9/a93b70e80a6ba292c58de2365c3e0454289fef06376890e62e7fce422f02ffb8.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:27`
+- [PWD item 212 · Water reducing and accelerating admixture in concrete: Type-E](../records/e8/e8329480dec1d9c9e7da2647cfefbeb59ed1fb724703776b71730259b428ac5b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0020:table:1:row:34`
+- [PWD item 2120 · 50 mm dia 100 mm long socket bolt (SS)](../records/8d/8d521237e268a964902fab2f0ccd085890dc388591c274a69cf6423728011cd0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:28`
+- [PWD item 2121 · 50 mm dia 150 mm long socket bolt](../records/4e/4e5fbfb6da996e88cad3b96964af434e2bd1c2e1d494fb6a84018f97a3af9bd4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:29`
+- [PWD item 2122 · 50 mm dia 150 mm long socket bolt (SS)](../records/96/96d8cfa85a34d0fe166bbf1da183da2952d768a3b24b15ecb07e43b66ce8cf6b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:30`
+- [PWD item 2123 · 50 mm dia 200 mm long socket bolt](../records/70/70849d69c4e76e893aef58d2c0bb85530a553155a1969959d4658139f3a0c304.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:31`
+- [PWD item 2124 · 50mm dia 200 mm long socket bolt (SS)](../records/97/978403d079c9761041c3ae82b7320c23c61326bbea62bad8f9d9ee3f91dbc930.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:32`
+- [PWD item 2125 · 50 mm dia 150 mm long brass socket bolt](../records/48/482fbe9b6febca8545af88f2b7e98710200bf9548b0d715e68ff80d15b1064ba.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:33`
+- [PWD item 2126 · 50 mm dia 200 mm long brass socket bolt](../records/c9/c91e77abea8e21a199d16f53de60735f8adca496a6ca7c60961685dd7d8557a1.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:34`
+- [PWD item 2127 · 50 mm dia 250 mm long brass socket bolt](../records/e0/e053fa46c76add1be145e1f6f4347cb4af05b94e82fa58fb9c3eda7647dbaafb.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:35`
+- [PWD item 2128 · 75 mm long hinge](../records/b9/b9d5b1bb536af82e2a3b0d847e498008835f4f3235a6649451e7aba1f7e6ac64.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:36`
+- [PWD item 2129 · 100 mm long hinge](../records/8d/8dc333a593f74e82ffcf94c5f71855336433e1933169531d146586db79b41048.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:37`
+- [PWD item 213 · Water reducing high range admixture in concrete: Type - F](../records/1f/1f46e05b169d4b7b9094ffe47bdd0d9bc7906b77fcde9f6e59e30bfc7a972ccd.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0020:table:1:row:35`
+- [PWD item 2130 · 75 mm long brass hinge](../records/5b/5b9cd0df55a043ad9da827ce26b72d20d6e701a0c94924c0262b031c4c5961fe.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:38`
+- [PWD item 2131 · 100 mm long brass hinge](../records/9f/9f735f0e7a263336e934a10040bf81bbe903ec04b00d26a7e98f28c427aee9fe.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:39`
+- [PWD item 2132 · 50 mm dia iron ring](../records/d0/d0090ca090789315e932255393ed1179a6f08c5721bc1370a75b771cf800ea14.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:40`
+- [PWD item 2133 · 50 mm dia brass ring](../records/6f/6f8597dc4da5017647a5dd1d5cf188082e5546a855f1668d044d9fcf19d63738.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:41`
+- [PWD item 2134 · Digital print name plate](../records/e2/e25aaae1b45fe8d1951a444b96702789d7c1570cdd5e5bb664547a2c89367b81.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:42`
+- [PWD item 2135 · Acrylic transparent sheet for name plate](../records/da/dac3f6128fb787e720f5a98dfb43d7d655bd322a6e3e714b0c1afe0a17efb21b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:43`
+- [PWD item 2136 · Colouring materials](../records/89/89308a15057887be94054914b9721d72ce54a3dda11c112eb3ba6b9659100472.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076:table:1:row:44`
+- [PWD item 2137 · Lacquer spray polishing](../records/82/8275ee85138c521f992b6e21f69a4c77a0c673d5e5a1bc66b845b3283136a9f3.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:3`
+- [PWD item 2138 · Materials for french polishing: 3 coats on new surface](../records/66/66929404120ca5ea67fbbe5f0ccd72be44f43eec7f3046cbefd68d4608340a0e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077:table:1:row:4`

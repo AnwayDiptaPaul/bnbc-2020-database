@@ -1,0 +1,1364 @@
+{
+  "clean_text": "3146 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nEnclosed Buildings: Walls & Roofs\nNotes:\n1. Pressures shown are applied to the horizontal and vertical projections, for exposure\nA, at h=9.1m, I=1.0, and Kzt = 1.0. Adjust to other conditions using Equation 6.2.3.\n2. The load patterns shown shall be applied to each corner of the building in turn as the reference\ncorner. (See Figure 6.2.10)\n3. For the design of the longitudinal MWFRS use θ = 0°, and locate the zone E/F, G/H boundary at\nthe mid-length of the building.\n4. Load cases 1 and 2 must be checked for 25° < θ ≤ 45°. Load case 2 at 25° is provided only for\ninterpolation between 25° to 30°.\n5. Plus and minus signs signify pressures acting toward and away from the projected surfaces,\nrespectively.\n6. For roof slopes other than those shown, linear interpolation is permitted.\n7. The total horizontal load shall not be less than that determined by assuming ps = 0 in zones B & D.\n8. The zone pressures represent the following:\nHorizontal pressure zones – Sum of the windward and leeward net (sum of internal and external)\npressures on vertical projection of:\nA - End zone of wall C - Interior zone of wall\nB - End zone of roof D - Interior zone of roof\nVertical pressure zones – Net (sum of internal and external) pressures on horizontal projection of:\nE - End zone of windward roof G - Interior zone of windward roof\nF - End zone of leeward roof H - Interior zone of leeward roof\n9. Where zone E or G falls on a roof overhang on the windward side of the building, use EOH and\nGOH for the pressure on the horizontal projection of the overhang. Overhangs on the leeward\nand side edges shall have the basic zone pressure applied.\n10. Notation:\na: 10 percent of least horizontal dimension or 0.4h, whichever is smaller, but not less than\neither 4% of least horizontal dimension or 0.9 m.\nh: Mean roof height, in feet (meters), except that eave height shall be used for roof angles <10°.\nθ: Angle of plane of roof from horizontal, in degrees.\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25666,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25666,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "3146evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "3146 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        96.9336,
+        290.46719,
+        107.9736
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            96.9336,
+            290.46719,
+            107.9736
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 11.04,
+          "text": "EnclosedBuildings:Walls&Roofs"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 11.04
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Enclosed Buildings: Walls & Roofs"
+    },
+    {
+      "bbox": [
+        126.2359,
+        314.5352,
+        149.73935,
+        323.5352
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.2359,
+            314.5352,
+            149.73935,
+            323.5352
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "Notes:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Notes:"
+    },
+    {
+      "bbox": [
+        127.7999,
+        328.4552,
+        486.27963,
+        337.4552
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            127.7999,
+            328.4552,
+            486.27963,
+            337.4552
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "1.Pressuresshownareappliedtothehorizontalandverticalprojections,forexposure"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "1. Pressures shown are applied to the horizontal and vertical projections, for exposure"
+    },
+    {
+      "bbox": [
+        136.7999,
+        337.4552,
+        436.05198,
+        346.4552
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            136.7999,
+            337.4552,
+            154.17761,
+            346.4552
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "A,at"
+        },
+        {
+          "bbox": [
+            156.48044,
+            337.4552,
+            160.97189,
+            346.4552
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            161.04075,
+            337.4552,
+            184.46995,
+            346.4552
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "=9.1m"
+        },
+        {
+          "bbox": [
+            184.31744,
+            337.4552,
+            191.86891,
+            346.4552
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": ",I"
+        },
+        {
+          "bbox": [
+            191.88204,
+            337.4552,
+            225.77443,
+            346.4552
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "=1.0,and"
+        },
+        {
+          "bbox": [
+            228.12306,
+            337.4552,
+            234.11465,
+            346.4552
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            234.1169,
+            340.2902,
+            238.06439,
+            346.2902
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.0,
+          "text": "zt"
+        },
+        {
+          "bbox": [
+            240.35996,
+            337.4552,
+            436.05198,
+            346.4552
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "=1.0.AdjusttootherconditionsusingEquation6.2.3."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.0
+        },
+        {
+          "characters": 4,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 64,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "A, at h=9.1m, I=1.0, and Kzt = 1.0. Adjust to other conditions using Equation 6.2.3."
+    },
+    {
+      "bbox": [
+        127.79584,
+        350.4152,
+        486.14997,
+        359.4152
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            127.79584,
+            350.4152,
+            486.14997,
+            359.4152
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "2.Theloadpatternsshownshallbeappliedtoeachcornerofthebuildinginturnasthereference"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 81,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "2. The load patterns shown shall be applied to each corner of the building in turn as the reference"
+    },
+    {
+      "bbox": [
+        136.7999,
+        359.5352,
+        233.87444,
+        368.5352
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            136.7999,
+            359.5352,
+            233.87444,
+            368.5352
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "corner.(SeeFigure6.2.10)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "corner. (See Figure 6.2.10)"
+    },
+    {
+      "bbox": [
+        127.7999,
+        372.4952,
+        486.10852,
+        381.4952
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            127.7999,
+            372.4952,
+            486.10852,
+            381.4952
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "3.ForthedesignofthelongitudinalMWFRSuseθ=0°,andlocatethezoneE/F,G/Hboundaryat"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "3. For the design of the longitudinal MWFRS use θ = 0°, and locate the zone E/F, G/H boundary at"
+    },
+    {
+      "bbox": [
+        136.7999,
+        381.4952,
+        247.04921,
+        390.4952
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            136.7999,
+            381.4952,
+            247.04921,
+            390.4952
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "themid-lengthofthebuilding."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "the mid-length of the building."
+    },
+    {
+      "bbox": [
+        127.80003,
+        394.4552,
+        486.11286,
+        403.4552
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            127.80003,
+            394.4552,
+            486.11286,
+            403.4552
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "4.Loadcases1and2mustbecheckedfor25°<θ≤45°.Loadcase2at25°isprovidedonlyfor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "4. Load cases 1 and 2 must be checked for 25° < θ ≤ 45°. Load case 2 at 25° is provided only for"
+    },
+    {
+      "bbox": [
+        136.7999,
+        403.4552,
+        256.28512,
+        412.4552
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            136.7999,
+            403.4552,
+            256.28512,
+            412.4552
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "interpolationbetween25°to30°."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "interpolation between 25° to 30°."
+    },
+    {
+      "bbox": [
+        127.7999,
+        416.4151,
+        486.21695,
+        425.4151
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            127.7999,
+            416.4151,
+            486.21695,
+            425.4151
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "5.Plusandminussignssignifypressuresactingtowardandawayfromtheprojectedsurfaces,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 79,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "5. Plus and minus signs signify pressures acting toward and away from the projected surfaces,"
+    },
+    {
+      "bbox": [
+        136.7999,
+        425.5351,
+        182.36704,
+        434.5351
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            136.7999,
+            425.5351,
+            182.36704,
+            434.5351
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "respectively."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "respectively."
+    },
+    {
+      "bbox": [
+        127.80003,
+        438.4951,
+        397.16988,
+        447.4951
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            127.80003,
+            438.4951,
+            397.16988,
+            447.4951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "6.Forroofslopesotherthanthoseshown,linearinterpolationispermitted."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "6. For roof slopes other than those shown, linear interpolation is permitted."
+    },
+    {
+      "bbox": [
+        127.80003,
+        451.4551,
+        481.56758,
+        460.4551
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            127.80003,
+            451.4551,
+            400.45183,
+            460.4551
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "7.Thetotalhorizontalloadshallnotbelessthanthatdeterminedbyassuming"
+        },
+        {
+          "bbox": [
+            402.5998,
+            451.4551,
+            406.9297,
+            460.4551
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            407.0398,
+            454.2901,
+            409.2466,
+            460.2901
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.0,
+          "text": "s"
+        },
+        {
+          "bbox": [
+            411.3597,
+            451.4551,
+            481.56758,
+            460.4551
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "=0inzonesB&D."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.0
+        },
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 79,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "7. The total horizontal load shall not be less than that determined by assuming ps = 0 in zones B & D."
+    },
+    {
+      "bbox": [
+        127.78847,
+        464.4151,
+        293.97118,
+        473.4151
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            127.78847,
+            464.4151,
+            293.97118,
+            473.4151
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "8.Thezonepressuresrepresentthefollowing:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 40,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "8. The zone pressures represent the following:"
+    },
+    {
+      "bbox": [
+        136.78879,
+        477.4951,
+        486.11952,
+        486.4951
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            136.78879,
+            477.4951,
+            486.11952,
+            486.4951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "Horizontalpressurezones–Sumofthewindwardandleewardnet(sumofinternalandexternal)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 79,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "Horizontal pressure zones – Sum of the windward and leeward net (sum of internal and external)"
+    },
+    {
+      "bbox": [
+        136.7959,
+        486.4951,
+        261.82157,
+        495.4951
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            136.7959,
+            486.4951,
+            261.82157,
+            495.4951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "pressuresonverticalprojectionof:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "pressures on vertical projection of:"
+    },
+    {
+      "bbox": [
+        146.64068,
+        498.4951,
+        321.34374,
+        507.4951
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            146.64068,
+            498.4951,
+            152.12923,
+            507.4951
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "A"
+        },
+        {
+          "bbox": [
+            154.32096,
+            498.4951,
+            220.6602,
+            507.4951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "-Endzoneofwall"
+        },
+        {
+          "bbox": [
+            234.2434,
+            498.4951,
+            240.23499,
+            507.4951
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "C"
+        },
+        {
+          "bbox": [
+            242.52405,
+            498.4951,
+            321.34374,
+            507.4951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "-Interiorzoneofwall"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 33,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "A - End zone of wall C - Interior zone of wall"
+    },
+    {
+      "bbox": [
+        144.36062,
+        510.4951,
+        321.59785,
+        519.4951
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.36062,
+            510.4951,
+            149.84918,
+            519.4951
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "B"
+        },
+        {
+          "bbox": [
+            152.16107,
+            510.4951,
+            218.03438,
+            519.4951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "-Endzoneofroof"
+        },
+        {
+          "bbox": [
+            234.2434,
+            510.4951,
+            240.72905,
+            519.4951
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "D"
+        },
+        {
+          "bbox": [
+            243.00414,
+            510.4951,
+            321.59785,
+            519.4951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "-Interiorzoneofroof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 33,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "B - End zone of roof D - Interior zone of roof"
+    },
+    {
+      "bbox": [
+        136.80035,
+        522.4951,
+        480.60573,
+        531.4951
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            136.80035,
+            522.4951,
+            480.60573,
+            531.4951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "Verticalpressurezones–Net(sumofinternalandexternal)pressuresonhorizontalprojectionof:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 85,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "Vertical pressure zones – Net (sum of internal and external) pressures on horizontal projection of:"
+    },
+    {
+      "bbox": [
+        144.3561,
+        534.4951,
+        397.6798,
+        543.4951
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3561,
+            534.4951,
+            149.84465,
+            543.4951
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "E"
+        },
+        {
+          "bbox": [
+            152.16056,
+            534.4951,
+            256.3151,
+            543.4951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "-Endzoneofwindwardroof"
+        },
+        {
+          "bbox": [
+            272.16412,
+            534.4951,
+            278.64977,
+            543.4951
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "G"
+        },
+        {
+          "bbox": [
+            280.92484,
+            534.4951,
+            397.6798,
+            543.4951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "-Interiorzoneofwindwardroof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 49,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "E - End zone of windward roof G - Interior zone of windward roof"
+    },
+    {
+      "bbox": [
+        144.35614,
+        546.4951,
+        391.55986,
+        555.4951
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35614,
+            546.4951,
+            149.84469,
+            555.4951
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "F"
+        },
+        {
+          "bbox": [
+            152.16056,
+            546.4951,
+            248.7549,
+            555.4951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "-Endzoneofleewardroof"
+        },
+        {
+          "bbox": [
+            273.60437,
+            546.4951,
+            280.09003,
+            555.4951
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "H"
+        },
+        {
+          "bbox": [
+            282.3651,
+            546.4951,
+            391.55986,
+            555.4951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "-Interiorzoneofleewardroof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 47,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "F - End zone of leeward roof H - Interior zone of leeward roof"
+    },
+    {
+      "bbox": [
+        126.2399,
+        558.4951,
+        486.30148,
+        567.4951
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.2399,
+            558.4951,
+            486.30148,
+            567.4951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "9.WherezoneEorGfallsonaroofoverhangonthewindwardsideofthebuilding,useEOHand"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "9. Where zone E or G falls on a roof overhang on the windward side of the building, use EOH and"
+    },
+    {
+      "bbox": [
+        136.7999,
+        567.4951,
+        486.05949,
+        576.4951
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            136.7999,
+            567.4951,
+            486.05949,
+            576.4951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "GOHforthepressureonthehorizontalprojectionoftheoverhang.Overhangsontheleeward"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "GOH for the pressure on the horizontal projection of the overhang. Overhangs on the leeward"
+    },
+    {
+      "bbox": [
+        136.7999,
+        576.4951,
+        344.37282,
+        585.4951
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            136.7999,
+            576.4951,
+            344.37282,
+            585.4951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "andsideedgesshallhavethebasiczonepressureapplied."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 49,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "and side edges shall have the basic zone pressure applied."
+    },
+    {
+      "bbox": [
+        126.24,
+        588.4951,
+        173.85875,
+        597.4951
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.24,
+            588.4951,
+            173.85875,
+            597.4951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "10.Notation:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 12,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "10. Notation:"
+    },
+    {
+      "bbox": [
+        145.80077,
+        600.4951,
+        486.30234,
+        609.4951
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            145.80077,
+            600.4951,
+            150.29222,
+            609.4951
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "a"
+        },
+        {
+          "bbox": [
+            150.3599,
+            600.4951,
+            486.30234,
+            609.4951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": ":10percentofleasthorizontaldimensionor0.4h,whicheverissmaller,butnotlessthan"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 76,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "a: 10 percent of least horizontal dimension or 0.4h, whichever is smaller, but not less than"
+    },
+    {
+      "bbox": [
+        145.7999,
+        609.4951,
+        322.17133,
+        618.4951
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            145.7999,
+            609.4951,
+            322.17133,
+            618.4951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "either4%ofleasthorizontaldimensionor0.9m."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "either 4% of least horizontal dimension or 0.9 m."
+    },
+    {
+      "bbox": [
+        145.7999,
+        621.4951,
+        480.00058,
+        630.4951
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            145.7999,
+            621.4951,
+            150.29135,
+            630.4951
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            150.3599,
+            621.4951,
+            480.00058,
+            630.4951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": ":Meanroofheight,infeet(meters),exceptthateaveheightshallbeusedforroofangles<10°."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 80,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "h: Mean roof height, in feet (meters), except that eave height shall be used for roof angles <10°."
+    },
+    {
+      "bbox": [
+        126.22847,
+        633.7015,
+        327.34158,
+        643.6615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.22847,
+            634.4551,
+            133.65993,
+            643.4551
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "θ:"
+        },
+        {
+          "bbox": [
+            135.94839,
+            634.4551,
+            236.18022,
+            643.4551
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "Angleofplaneofrooffrom"
+        },
+        {
+          "bbox": [
+            238.55954,
+            633.7015,
+            327.34158,
+            643.6615
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "horizontal,indegrees."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 22,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        },
+        {
+          "characters": 21,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "θ: Angle of plane of roof from horizontal, in degrees."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 32,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 98,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "3146 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021    Enclosed Buildings: Walls & Roofs                 Notes: 1. Pressures shown are applied to the horizontal and vertical projections, for exposure A, at h=9.1m, I=1.0, and Kzt = 1.0. Adjust to other conditions using Equation 6.2.3. 2. The load patterns shown shall be applied to each corner of the building in turn as the reference corner. (See Figure 6.2.10) 3. For the design of the longitudinal MWFRS use θ = 0°, and locate the zone E/F, G/H boundary at the mid-length of the building. 4. Load cases 1 and 2 must be checked for 25° < θ ≤ 45°. Load case 2 at 25° is provided only for interpolation between 25° to 30°. 5. Plus and minus signs signify pressures acting toward and away from the projected surfaces, respectively. 6. For roof slopes other than those shown, linear interpolation is permitted. 7. The total horizontal load shall not be less than that determined by assuming ps = 0 in zones B & D. 8. The zone pressures represent the following:  Horizontal pressure zones – Sum of the windward and leeward net (sum of internal and external) pressures on vertical projection of:          A - End zone of wall  C - Interior zone of wall         B - End zone of roof  D - Interior zone of roof  Vertical pressure zones – Net (sum of internal and external) pressures on horizontal projection of:         E - End zone of windward roof       G - Interior zone of windward roof         F - End zone of leeward roof           H - Interior zone of leeward roof 9.  Where zone E or G falls on a roof overhang on the windward side of the building, use EOH and GOH for the pressure on the horizontal projection of the overhang. Overhangs on the leeward and side edges shall have the basic zone pressure applied. 10. Notation: a: 10 percent of least horizontal dimension or 0.4h, whichever is smaller, but not less than either 4% of least horizontal dimension or 0.9 m. h: Mean roof height, in feet (meters), except that eave height shall be used for roof angles <10°. θ: Angle of plane of roof from horizontal, in degrees.  BNBC 2020Part VIChapter 2",
+  "raw_text": "3146 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nEnclosed Buildings: Walls & Roofs\nNotes:\n1. Pressures shown are applied to the horizontal and vertical projections, for exposure\nA, at h=9.1m, I=1.0, and Kzt = 1.0. Adjust to other conditions using Equation 6.2.3.\n2. The load patterns shown shall be applied to each corner of the building in turn as the reference\ncorner. (See Figure 6.2.10)\n3. For the design of the longitudinal MWFRS use θ = 0°, and locate the zone E/F, G/H boundary at\nthe mid-length of the building.\n4. Load cases 1 and 2 must be checked for 25° < θ ≤ 45°. Load case 2 at 25° is provided only for\ninterpolation between 25° to 30°.\n5. Plus and minus signs signify pressures acting toward and away from the projected surfaces,\nrespectively.\n6. For roof slopes other than those shown, linear interpolation is permitted.\n7. The total horizontal load shall not be less than that determined by assuming ps = 0 in zones B & D.\n8. The zone pressures represent the following:\nHorizontal pressure zones – Sum of the windward and leeward net (sum of internal and external)\npressures on vertical projection of:\nA - End zone of wall C - Interior zone of wall\nB - End zone of roof D - Interior zone of roof\nVertical pressure zones – Net (sum of internal and external) pressures on horizontal projection of:\nE - End zone of windward roof G - Interior zone of windward roof\nF - End zone of leeward roof H - Interior zone of leeward roof\n9. Where zone E or G falls on a roof overhang on the windward side of the building, use EOH and\nGOH for the pressure on the horizontal projection of the overhang. Overhangs on the leeward\nand side edges shall have the basic zone pressure applied.\n10. Notation:\na: 10 percent of least horizontal dimension or 0.4h, whichever is smaller, but not less than\neither 4% of least horizontal dimension or 0.9 m.\nh: Mean roof height, in feet (meters), except that eave height shall be used for roof angles <10°.\nθ: Angle of plane of roof from horizontal, in degrees.\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

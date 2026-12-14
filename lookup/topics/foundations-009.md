@@ -1,0 +1,42 @@
+# foundations
+
+- [Critical section for footings on driven piles/bored piles/drilled piers](../records/72/72ca1492fef82a08c69f0909c1b3e38a159fe38ffc2399c85db80dfd2d19d1bf.json) · `bnbc:2020:p06:chapter:3:clause:3.9.6.6`
+- [Critical section for moment](../records/37/377dfe0f23200e31505ac566b15087090f7f6faf7daacc1362ca24870591156f.json) · `bnbc:2020:p06:chapter:3:clause:3.9.6.4`
+- [Critical section for shear](../records/2f/2f1e5177848e15d1228a52c46ae39b93e2fcf7c9d11d33a846f887a81f0134d3.json) · `bnbc:2020:p06:chapter:3:clause:3.9.6.5`
+- [Damp-proofing foundation walls](../records/81/81e2e28db2b0c773c623c96be82fe288c1becd6bccf8ff76237b39ba47ef8254.json) · `bnbc:2020:p03:chapter:3:clause:3.1.13.4`
+- [Damp-proofing with no hydrostatic pressure](../records/d9/d970f2a5cb192aad5fab9c6d5c93c1d8f9362905c25427e91f22c50cc2414f9b.json) · `bnbc:2020:p06:chapter:3:clause:3.17.1.4`
+- [Deep Foundations](../records/d9/d95e85c9fb368d7b67f139e27dfa68fff2beb673c47ea224a02e8f8446ec09f8.json) · `bnbc:2020:p06:chapter:3:clause:3.7.4`
+- [Definitions](../records/76/760eed483fa531cc1efa4ff91f031a1bccf2e6f961e5305d163c075c2b1ca3d8.json) · `bnbc:2020:p06:chapter:3:clause:3.3.1`
+- [Definitions and Symbols](../records/79/7933a8cda83af4722f127d5b842c7ee977c009cb6e755c09fc866373fd7ffffc.json) · `bnbc:2020:p06:chapter:3:clause:3.3`
+- [Deformation and settlement of axially loaded drilled shaft](../records/5f/5f078d760887545f8b76ad278abba41827034c07c1738f298ac6965000787e03.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.10`
+- [Depth of Exploration](../records/bd/bd6c9afaa81c94a2ee7f4858ade270a95ae18d9ad6fcacae19887dc2aeb970e5.json) · `bnbc:2020:p06:chapter:3:clause:3.4.5`
+- [Design capacity of driven precast pile](../records/8b/8b67d72413a04b293b5f7d1344b53b091bdaf2ee56bf623d33058b477080b000.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.9`
+- [Design Charts for Estimation of Settlement for Drilled Shafts](../records/39/392a35a729c10e94153c23784b77ba8f8eb73790e2ffadb90445d84da1724011.json) · `bnbc:2020:p06:appendix:G:clause:G.4`
+- [Design considerations](../records/0f/0f5ec3d9899e0211899580c1b14273b1f2d663ff37b0566570df43d864113935.json) · `bnbc:2020:p06:chapter:3:clause:3.20.2.2`
+- [Design Considerations for Raft foundation](../records/95/95d374315c61cc633c0728b1a22c227c74bd2e43c4754b3bfd4f99fbe1b62a95.json) · `bnbc:2020:p06:chapter:3:clause:3.8.10`
+- [Design Load](../records/2d/2deed5cc5b48f92e0ea55457bbe3f101d1eec73db5cff1097ee21c4dcd7f045e.json) · `bnbc:2020:p06:chapter:3:clause:3.9.2`
+- [Design methods](../records/9b/9b6089ccc13a11df5db84d0b15d62f09adc0738a7f9132d77e8c017052040b61.json) · `bnbc:2020:p06:chapter:3:clause:3.20.2.3`
+- [Design of H-piles](../records/9a/9a00357e00f7254dd63e342ca8785173d1bdc32304441f92e818d531f1db486f.json) · `bnbc:2020:p06:chapter:10:clause:10.20.8.6.1`
+- [Determination of parameters for vibration analysis](../records/fd/fd1ecaa5da5bf35f81733a913201472ec09c00007229b62b004977ee4f8fb54e.json) · `bnbc:2020:p06:chapter:3:clause:3.20.2.5`
+- [Development length and splicing](../records/38/38262ef6ee2efdf3df56bd09a29072c00e95cd13c750779329c3ecc286c93bb4.json) · `bnbc:2020:p06:chapter:3:clause:3.9.6.9`
+- [Development of Reinforcement in Footings](../records/a0/a089b7f641d03d53769faa368025bf374c787c9fd1759773a637d612cedcac60.json) · `bnbc:2020:p06:chapter:6:clause:6.8.6`
+- [Development of reinforcement in footings shall be in accordance with](../records/86/869c24cf5903a5fba66e4174b6efbb8115f76468b0c497614b24e445bd4f4207.json) · `bnbc:2020:p06:chapter:6:clause:6.8.6.1`
+- [Dewatering](../records/11/114164d604b179ef3df931839c34ebb58dd9a02e5aa065910d9e7e64ee0e3f4d.json) · `bnbc:2020:p06:chapter:3:clause:3.13`
+- [Differential settlement](../records/b7/b74dccc0e523a0f9b2f26458df61298e4d62e9822f18f7e90ac1df91ad9a6adf.json) · `bnbc:2020:p06:chapter:3:clause:3.9.4.6`
+- [Dimension](../records/64/64c37d8718e9c90af3c20b4c72258464d9a2e77880d4701104b91acbfc736393.json) · `bnbc:2020:p06:chapter:3:clause:3.10.4.2`
+- [Dimension of Footings](../records/d1/d1161f5ad798acb2fc32d8c366612457a2630b0ffc76e69a8271740aff72dc28.json) · `bnbc:2020:p06:chapter:3:clause:3.8.2`
+- [Dimensioning](../records/0d/0d709e2541747359f94162a7fa71271b9776ad43b0e8462a59f03e0ff7e90290.json) · `bnbc:2020:p06:chapter:3:clause:3.8.10.1`
+- [Distribution of Bearing Pressure](../records/3d/3d5bfdea4041e1c5f6ffe47610dfabbff26566ae4bb83fb0f5819d3e3d91b7e6.json) · `bnbc:2020:p06:chapter:3:clause:3.8.1`
+- [Distribution of soil pressure under combined footings and mats](../records/65/6531bb9a5e5a52c25da647ff276ad03a6ab37979fddeff71e1d34369f113f00b.json) · `bnbc:2020:p06:chapter:6:clause:6.8.10.3`
+- [Dowel size](../records/27/27a06df45f952be74e41cb1ab31072f4f7c595dc06db59b1ddfd7e0b19336ccb.json) · `bnbc:2020:p06:chapter:3:clause:3.9.6.10`
+- [Drilled Pier/Drilled Shafts](../records/5c/5cdddd47781d09e10a21c536ed5d88203e0d5bd6aa529499b26d72c9faafacb6.json) · `bnbc:2020:p06:chapter:3:clause:3.7.7`
+- [Drilled shaft concreting above pile cut-off level](../records/75/75167cdd07846a2fd6f7b45022e4b13e79d1aaf694fd8a2325b5df872d008ed8.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.23:overpour`
+- [Drilled shaft construction methods and wet-method sequence](../records/b9/b9caed5790f1572a24b95c9a4e5f5a9a6495296b4ef491ce5776916ed1785d1d.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.23:sequence`
+- [Drilled shaft in layered soil profile](../records/69/693d99d677830f7c677bbe183eaa954ade6c58bb1eee7b638b27ffb4048fe049.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.11`
+- [Drilled shaft in strong soil overlying weak soil](../records/51/515542672bfc5a8187eb3a5e44c1547e540e57089ddf56658ef56351248d94cc.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.14`
+- [Drilled Shafts/ Drilled Piers](../records/ab/ab9030cba783ec4ab0b8a4e0360ac430d4403d68faecdcdc5a30443e08b76331.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6`
+- [Driven Cast-in-Place Concrete Piles](../records/38/383c51e574baad4b0676609b8ace8a3389ec01498c40b07fda483d58d738a301.json) · `bnbc:2020:p06:chapter:3:clause:3.10.2`
+- [Driven Piles](../records/f6/f6df0ff2e449020b5e830712212193ba27932bd4b8a7abe8656790f7faf177e0.json) · `bnbc:2020:p06:chapter:3:clause:3.7.5`
+- [Driven precast pile in expansive soils (upward movement)](../records/3f/3f13e0d82b1692a242c23a24a3c8ea63814f177c9b6e9ec6e15b8747bdc71ef8.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.23`
+- [Driven Precast Piles](../records/58/582990e4c48169bd4960ea209065fa34a1ec0eb8cbfeca359c00ce18c7f991c0.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1`
+- [Driving and handling stresses](../records/f2/f2a1ab32eea9c2292e4af48b795ec6e4c24b185f5c1edb6dc79c21816eba8af2.json) · `bnbc:2020:p06:chapter:3:clause:3.10.3.4`

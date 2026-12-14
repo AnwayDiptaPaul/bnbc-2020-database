@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    188.99598,
+    630.5815,
+    422.94288,
+    640.5417
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 13,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.9:at:pdf-0198-line-0013-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.9",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.9",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 198,
+  "raw_line_sha256": "baabb596300b5ff0903f439f4b5da8aeeae46d92b00fb56454df5a1cbd061ea2",
+  "raw_page": "raw/part-03/page-0198.json",
+  "raw_page_sha256": "3cb706ecfbc020c77d05b17015bb51eecbcf1ac149497ea26bc261de972f8e7c",
+  "raw_text": "Figure 3.D.9 Minimum unobstructed space at doorway",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0198-l0013-28dcd4fd8dd7.png",
+    "pdf_page": 198,
+    "pixel_bbox": [
+      528,
+      1368,
+      1312,
+      1922
+    ],
+    "pixels": [
+      784,
+      554
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "fe2f8630abc6c3c3a72f58afd50df9b0cbfaaa211a37ae98a5fd27acdfd896d6",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    176.16,
+    456.24,
+    437.28,
+    640.5417
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.8.6"
+  ],
+  "text_offset": 0
+}

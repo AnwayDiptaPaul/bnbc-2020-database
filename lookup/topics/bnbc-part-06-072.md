@@ -1,0 +1,42 @@
+# bnbc-part-06
+
+- [Table 6.9.6](../records/a0/a03c7a117d9b74a8643cc2f87ef0b26e46f112fff78310adeae6b0aae717b797.json) · `example:bnbc:2020:p06:PRESTRESSED-CONCRETE-PERFORMANCE-REQUIREMENTS`
+- [Table 6.9.7](../records/c0/c0aa23968a1e3587bc360e1f1b73c586d9e5538bf07cc1c9c7591699ffce304a.json) · `example:bnbc:2020:p06:PRESTRESSED-CONCRETE-PARTIAL-FACTORS`
+- [Table 6.9.7 · suggested grid](../records/ea/eac2162c3ce330daf7537db37ac6045eb667c8d68132b8c2010631c12a5f72ba.json) · `grids:bnbc:2020:p06:table:6.9.7:at:pdf-0699-line-0019-char-0000:unreviewed`
+- [Table 6.9.8](../records/5c/5c8837f2d63dd334155b1863e7a91368f4fcb76bfbc4d875aff81a38de00cc50.json) · `example:bnbc:2020:p06:PRESTRESSED-CONCRETE-STRUCTURAL-FACTORS`
+- [Table 6.9.9](../records/19/191235b0f81ea9ad31c10d500e31e8378ac1ca36799e05aae86044e595c53049.json) · `example:bnbc:2020:p06:CONCRETE-INGREDIENT-REFERENCE-STANDARDS`
+- [Table 6.9.9 · suggested grid](../records/2b/2b75a6246f90fd3dcf18298a5b5ed94f69686eb42d6e4ae16bbd98b6fd4252dd.json) · `grids:bnbc:2020:p06:table:6.9.9:at:pdf-0700-line-0007-char-0000:unreviewed`
+- [Table 6.B.1](../records/86/86c7e86708c7b7aec0dbc67c88faac73f762582adb738e00852ac1334873b1f0.json) · `example:bnbc:2020:p06:MAJOR-REGIONAL-EARTHQUAKES`
+- [Table 6.C.1](../records/4a/4a382e7b3adec4824e15419d66ef3d4282351338368713a40a49c7c5186f9008.json) · `example:bnbc:2020:p06:ALTERNATIVE-SEISMIC-MAPPED-SPECTRUM`
+- [Table 6.D.1](../records/e2/e2365958bea615fde48fff32977d09eb50aa84351a6b405ef4b875fea21cdbbd.json) · `example:bnbc:2020:p06:TUBE-SAMPLER-CHARACTERISTICS`
+- [Table 6.D.1 · suggested grid](../records/b2/b2f06e81bd757f20136ffafceb40eec5546fcc1ce5e8aaa08f2cc9b357f90019.json) · `grids:bnbc:2020:p06:table:6.D.1:at:pdf-1154-line-0030-char-0000:unreviewed`
+- [Table 6.D.10](../records/53/53b1ebc23c4124c5662bc1c361d5b3c836395421fabc4a788225c6aae13b8e32.json) · `example:bnbc:2020:p06:GEOPHYSICAL-P-WAVE-VELOCITY`
+- [Table 6.D.10 · suggested grid](../records/71/718a7a10571d1da7d42ecd4e543aa6dc7d912e50d88639d56d89404c8e67c3f0.json) · `grids:bnbc:2020:p06:table:6.D.10:at:pdf-1181-line-0003-char-0000:unreviewed`
+- [Table 6.D.11](../records/70/70ac51a780d0b2d87c65dc1c02808f0972af60ebd2602a80b1a4296228f79812.json) · `example:bnbc:2020:p06:SOIL-AND-ROCK-ELECTRICAL-RESISTIVITY`
+- [Table 6.D.11 · suggested grid](../records/fa/faf1f7f3391087bbc35f96c913bd3a45e9ee948608c40d505e23c45346da1496.json) · `grids:bnbc:2020:p06:table:6.D.11:at:pdf-1183-line-0002-char-0000:unreviewed`
+- [Table 6.D.2](../records/4c/4c1ee1c99482c5934525c5728ef901e834d2410fac1e5b43645a3be9473ce516.json) · `example:bnbc:2020:p06:SOIL-SAMPLE-QUALITY-CLASSES`
+- [Table 6.D.2 · suggested grid](../records/3d/3dbe6c4cf69828a062e3a8b4f270babf7bdedabc1f4287b97ca32c9dd0c1cd19.json) · `grids:bnbc:2020:p06:table:6.D.2:at:pdf-1157-line-0020-char-0000:unreviewed`
+- [Table 6.D.3](../records/8e/8e0ee07e8eda4860c33461ab892604d5d2c72756fb62c57e11db27316409d26f.json) · `example:bnbc:2020:p06:LAB-SOIL-SAMPLE-MASS`
+- [Table 6.D.3 · suggested grid](../records/c1/c19c5edc868f54a84518598f40fc984a4b1e67c575d37e706c4d93cdd9be70ca.json) · `grids:bnbc:2020:p06:table:6.D.3:at:pdf-1158-line-0002-char-0000:unreviewed`
+- [Table 6.D.4](../records/c3/c36785352b041b262e2c3ba86d05d9d46d21229caf94b86a7252094d04ffaf0b.json) · `example:bnbc:2020:p06:SPT-HAMMER-RELEASE-EFFICIENCY`
+- [Table 6.D.4 · suggested grid](../records/d7/d77be8a254d59f0e4fa1bf3f0e1486416efdf487c502b77db3d1eb22fa689c4d.json) · `grids:bnbc:2020:p06:table:6.D.4:at:pdf-1161-line-0035-char-0000:unreviewed`
+- [Table 6.D.5](../records/12/12b5a2888883455b4a4e3d656f2488287f91e4b27477a6f8644bfafbdb13e56f.json) · `example:bnbc:2020:p06:SPT-BOREHOLE-SAMPLER-ROD-FACTORS`
+- [Table 6.D.5 · suggested grid](../records/4c/4c9071c6e640d5087908200f877a4903de92fe10c56859e7f63a8e48a51b2e35.json) · `grids:bnbc:2020:p06:table:6.D.5:at:pdf-1162-line-0002-char-0000:unreviewed`
+- [Table 6.D.6](../records/18/183d682681f9d9314c51652d8d7b82392bd1e74f1cdbdba3d6927c85a46b92fd.json) · `example:bnbc:2020:p06:SPT-COHESIONLESS-SOIL-DENSITY-AND-FRICTION`
+- [Table 6.D.6 · suggested grid](../records/3a/3a89d833cc6eff603318c40f1c5af5af65f5acaa3f3c3bff83be5ff8934497f5.json) · `grids:bnbc:2020:p06:table:6.D.6:at:pdf-1164-line-0041-char-0000:unreviewed`
+- [Table 6.D.7](../records/d3/d391fbd3d9b665c4dfde8c578f413fd0e11032f3a9f0622ef1156e275cf9bb6a.json) · `example:bnbc:2020:p06:CPT-CLAY-CONE-FACTOR`
+- [Table 6.D.8](../records/ae/ae2b88e8ff81734f73834ccd3144b487939c7491f9b5b1908f1795d21dac14c3.json) · `example:bnbc:2020:p06:CPT-SOIL-FRICTION-RATIO-CLASSIFICATION`
+- [Table 6.F.1](../records/12/128f4325e7154480577f46345f07b02deeb5d68fb8fdb6e27938bc297a0ffb56.json) · `example:bnbc:2020:p06:PILE-HAMMER-OPERATING-CHARACTERISTICS`
+- [Table 6.F.1 · suggested grid](../records/68/68a4bc6bfde58b5b761de819a4a01bb2ec56ee7bb0798aae6a0f40e0c5f86293.json) · `grids:bnbc:2020:p06:table:6.F.1:at:pdf-1191-line-0016-char-0000:unreviewed`
+- [Table 6.F.3](../records/31/31cf444159c6c09849b5056e3b86869dee7573b75ca850887cfeab107ff49a04.json) · `example:bnbc:2020:p06:PILE-DRIVING-NOISE-OBSERVATIONS`
+- [Table 6.F.3 · suggested grid](../records/b9/b9b4a83cfd98ed88162f08c25eaef171fae72c3373763a95743b1c7fba996cdf.json) · `grids:bnbc:2020:p06:table:6.F.3:at:pdf-1196-line-0027-char-0000:unreviewed`
+- [Table 6.G.1](../records/be/be6a797781bf62a57e27b5ab505314a9a4deac442a38327cc1f4b855f2b136c1.json) · `example:bnbc:2020:p06:PILE-DESIGN-SAND-FRICTION-ANGLES`
+- [Table 6.G.2](../records/12/122638b30aa75b6f225f68158760b8cd5437bb0af4df6ecac54e65156922de00.json) · `example:bnbc:2020:p06:PILE-LATERAL-SOIL-STRESS-COEFFICIENT-RATIO`
+- [Table 6.G.2 · suggested grid](../records/39/394c29bba183889639a152eded358ade343ac1b11142bfa903231b5d7e1b4f97.json) · `grids:bnbc:2020:p06:table:6.G.2:at:pdf-1204-line-0037-char-0000:unreviewed`
+- [Table 6.G.3](../records/c0/c06b8980f59b7408066c897013cf3a65e41b690d202f71790a6f98b6d0cde85f.json) · `example:bnbc:2020:p06:PILE-SOIL-INTERFACE-FRICTION-ANGLE`
+- [Table 6.G.3 · suggested grid](../records/53/53f532537fdac475a3d9b81d3acfa7fade5e2ee710d84dc8a87657d0eac5bdbd.json) · `grids:bnbc:2020:p06:table:6.G.3:at:pdf-1205-line-0002-char-0000:unreviewed`
+- [Table 6.L.1](../records/ec/ec0c20ed0de4cd1516fafa6cd8c408dd2985677fad7af1d63d79a3f7310a296a.json) · `example:bnbc:2020:p06:ASTM-REINFORCING-BAR-DIMENSIONS`
+- [Table 6.L.1 · suggested grid](../records/82/82d9aa3ca0264a7d427814306f9ce057d14c616774c3949710c2d470d4e46b12.json) · `grids:bnbc:2020:p06:table:6.L.1:at:pdf-1300-line-0007-char-0000:unreviewed`
+- [Table 6.L.2](../records/01/018f9a757c3bdcf045200ab735d8906fd8c14d747c1cbf9cba07903208a6bc53.json) · `example:bnbc:2020:p06:ASTM-PRESTRESSING-TENDON-DIMENSIONS`
+- [Table 6.L.2 · suggested grid](../records/00/0034bad2a2cb39f04be6468e6e122866e03af48ae7a4546053dda58032afb076.json) · `grids:bnbc:2020:p06:table:6.L.2:at:pdf-1301-line-0002-char-0000:unreviewed`
+- [Table 6.L.3](../records/9f/9fc43687f7551a812c1c9d7070fe940247fb6476dfe9dc69fe7e07af5f93107c.json) · `example:bnbc:2020:p06:WRI-WIRE-REINFORCEMENT-AREA-AND-MASS`

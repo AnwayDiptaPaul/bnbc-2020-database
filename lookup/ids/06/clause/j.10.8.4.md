@@ -1,0 +1,1 @@
+- [If shear reinforcement consisting of bars or wires is provided in the footings,](../../../records/06/06a09dca45e703cc468c1d61701726b2c8dc2ecb57c061737d7fb7c924cd867f.json) · PDF 1255

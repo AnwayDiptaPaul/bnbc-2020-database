@@ -1,0 +1,1 @@
+- [At nodal zones anchoring two or more ties, the tie force in each direction shall](../../../records/ba/bab87918dffab5b7a2e609eb51e318a8dd8746723959eb09949defbd5c53cea7.json) · PDF 1226

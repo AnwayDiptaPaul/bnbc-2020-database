@@ -1,0 +1,36 @@
+- [6.10.208 · Capped rectangular HSS wall crippling under compressive end load](../records/a0/a0e004ddc798bb31db82fc1b86d3938e2ac5b5f0ccb48dd2483d16c636be6477.json) · PDF 884
+- [6.10.209 · Round HSS compression chord stress interaction factor](../records/8f/8f183e103f519567327ff201bd3d467edbca1bc89edbb2e8821ba91fbba78d43.json) · PDF 885
+- [6.10.210 · Round HSS truss chord utilization under axial force and bending](../records/07/07a20d4ce6920eb68a7d90e1c507da8f4f3692aa268d24775c7af90a035b2cb7.json) · PDF 885
+- [6.10.211 · Round HSS T- and Y-truss connection chord plastification under branch axial load](../records/93/934ed69d2a10b77e06201d11cc2ffc31272b5c284560edf07ba4923ecd02b224.json) · PDF 887
+- [6.10.212 · Round HSS branch punching shear in T- and Y-truss connections](../records/fc/fc9fdb0bd3481c207ac6186cc9f6452293ceda7a140bbdd6a89917faf287f1f9.json) · PDF 887
+- [6.10.213 · Round HSS cross-connection chord plastification under branch axial load](../records/57/57076931f2c63ef81957c4027903df92d1f4d284899ae9b8c6b218352aef11aa.json) · PDF 887
+- [6.10.214 · Round HSS K-truss compression branch chord plastification](../records/0c/0cd4f7b318a56655eab213352d74ffd03ef9424de8a4a2ad53091d9532d83a7d.json) · PDF 888
+- [6.10.215 · Round HSS K-truss gap or overlap strength modifier](../records/1f/1f2b1bd6c56b0c38bcf8ed514b8a79c19ca53983e52eaa0b4f07f88a1e4a4d49.json) · PDF 888
+- [6.10.216 · Round HSS K-truss tension branch chord plastification](../records/39/39cdab5a4d3227f50a9c644939aef49f3e6255289cc0e2b4d17f7360b315bee1.json) · PDF 888
+- [6.10.217 · Round HSS gapped K-truss branch punching shear](../records/ae/aed5f7e9cb092ecbc609bbd1d295174ee5c59da9202c6e2dccc6c3149de936e5.json) · PDF 888
+- [6.10.218 · Rectangular HSS compression chord modifier for T-, Y- and cross-connections](../records/84/84b53ee8b3a861881438307b19abb254af416e6e167281ef72ff188005a9554b.json) · PDF 888
+- [6.10.219 · Rectangular HSS compression chord modifier for gapped K-connections](../records/7b/7be56a80cc92fb182a57650b0650cbf521620617539949e4d8316c322bc0f8d5.json) · PDF 888
+- [6.10.220 · Rectangular HSS chord utilization under axial force and bending](../records/ab/ab48e5e2a5ae82bba5b1e5b7f52f838754e8dda52544508ef9e675155d30c55b.json) · PDF 888
+- [6.10.221 · Rectangular HSS T-, Y- or cross-connection chord wall plastification](../records/4b/4b673cdbee4602cdbd0323ad1d6f2b7d2c4b3eea6d9882fd71dbe349fe8a4cb9.json) · PDF 891
+- [6.10.222 · Rectangular HSS T-, Y- or cross-connection punching shear](../records/51/51e750c84f69d9d38588fd3cb447bde04cb8348498f060dcdb74b62becae1bb3.json) · PDF 891
+- [6.10.223 · Rectangular HSS truss sidewall local yielding at equal branch and chord width](../records/4d/4db007be08bf26c68a407fb490d763c18554b3b8e1f38b7a3f6c058e5d962256.json) · PDF 891
+- [6.10.224 · Rectangular HSS truss sidewall crippling in T- and Y-connections](../records/4b/4b433f5992c84d04c81d023426d09f2a3b0ac53eb07f04bb9543491e7f048500.json) · PDF 892
+- [6.10.225 · Rectangular HSS truss sidewall crippling in cross-connections](../records/f0/f0ac7d3d0d8924cd829ff47d98d0ef537a8d0e0f5fbf708bad5b6dbbafee2854.json) · PDF 892
+- [6.10.226 · Rectangular HSS T-, Y- or cross-connection branch local yielding from uneven loa](../records/85/854a55824c3ff010ccf69ee010aeb4645cbdd4b1b5a4de25141e80738bd52714.json) · PDF 892
+- [6.10.227 · Effective branch width for rectangular HSS T-, Y- or cross-connection local yiel](../records/86/86731b56d8121c4308f73eabf72863ee5ce8ddb981d4903ffdb800740db19f7b.json) · PDF 892
+- [6.10.228 · Gapped rectangular HSS K-truss chord wall plastification](../records/7f/7fc46352b73d658151e24f033abcdd4ae8f7ba79d64940e798e8acd6e58d25d9.json) · PDF 893
+- [6.10.229 · Gapped rectangular HSS K-truss punching shear](../records/2c/2cdf66166f142174f870dac87c5734d12803bcebb776d3831f10464226ed77e6.json) · PDF 893
+- [6.10.230 · Gapped rectangular HSS K-truss local yielding from uneven load distribution](../records/f3/f378c01b69cc3205c579ddb366ac39e7d8041ced1df1a8f7dab94ff3d9a4cc77.json) · PDF 893
+- [6.10.231 · Effective branch width for gapped rectangular HSS K-connection local yielding](../records/c2/c2ed80419f287f811208c4d94ec97e3b52da912086e82730951ce03694b8bfd1.json) · PDF 893
+- [6.10.232 · Overlapped rectangular HSS K-truss local yielding from 25 to 50 percent overlap](../records/f0/f05de7fc6c6b0eb8d3037f1abfab1e1ebdd10e14ccda70b4988b32d97805d262.json) · PDF 894
+- [6.10.233 · Overlapped rectangular HSS K-truss local yielding from 50 to below 80 percent ov](../records/6b/6be33f7fb93e0888834967ca2cb9bad82ac70b4c6344e2e475646075c87d5542.json) · PDF 894
+- [6.10.234 · Overlapped rectangular HSS K-truss local yielding from 80 to 100 percent overlap](../records/c9/c986997a5e07fd3aa3846f257c38fda6594c5eec1cec2b0d9927445c35ef0070.json) · PDF 894
+- [6.10.235 · Effective overlapping branch width welded to rectangular HSS chord](../records/9c/9ce85daa1c5f163769ea66a228a39d8a19ba428e246019a1c1a935cf5db7a12a.json) · PDF 894
+- [6.10.236 · Effective overlapping branch width welded to overlapped rectangular HSS brace](../records/df/df1d157e7e95adcb79ea370eae7b5b46ff317c1417666b973a825369c61251de.json) · PDF 894
+- [6.10.237 · Rectangular HSS T-, Y- or cross-connection effective weld length at printed 50-d](../records/16/168d5b593fa7649301a61cf6bdf51fe1fc6ea0596e2a2bf3863de5cf7b257670.json) · PDF 895
+- [6.10.238 · Rectangular HSS T-, Y- or cross-connection effective weld length at or above 60 ](../records/38/380c3fd44e7d85934bd287299898cd9cc2bd1c05abb31ea70c4980d04586d496.json) · PDF 895
+- [6.10.239 · Gapped rectangular HSS K-connection weld length at printed 50-degree boundary](../records/ee/eeea5e1e16d3c2da48814496267c660adbd23b5b3a76c61550f5631433ef0557.json) · PDF 895
+- [6.10.240 · Gapped rectangular HSS K-connection weld length at or above 60 degrees](../records/7d/7dbf9ca6f0ac7befc625b233e7ebe8bbd46d6afd25c6c7dba2804eca3e86a7fc.json) · PDF 895
+- [6.10.241 · Round HSS moment connection chord compression modifier](../records/ca/ca9f6b259da621eb19f1df65253cfc5ec80d7614ee312432738f48e864375e01.json) · PDF 896
+- [6.10.242 · Round HSS moment connection chord utilization ratio](../records/94/9496400e8826aed018a78d401a6625bdf3621fe6972f78e911d0b9aa93b22252.json) · PDF 896
+- [6.10.243 · Round HSS in-plane moment chord plastification](../records/4a/4a32ce7536ef534ac8ca5b49774e4aade17401b860766682bc6b116faf621a75.json) · PDF 898

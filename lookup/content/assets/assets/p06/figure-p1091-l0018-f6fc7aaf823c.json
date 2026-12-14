@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    239.76434,
+    637.3017,
+    372.37224,
+    647.2617
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 18,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.12.4:at:pdf-1091-line-0018-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.12.4",
+  "official_reference_id": "bnbc:2020:p06:figure:6.12.4",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1091,
+  "raw_line_sha256": "eb9e78e86e6b1b918af064c27b954b9b9d3f3a4ac2799f73d273042520e5ecc5",
+  "raw_page": "raw/part-06/page-1091.json",
+  "raw_page_sha256": "e188ba9c8c6149dd4b2a68778630396aa5d0ed39ba77c7de6d729e0e12f19688",
+  "raw_text": "Figure 6.12.4 Armature system",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1091-l0018-f6fc7aaf823c.png",
+    "pdf_page": 1091,
+    "pixel_bbox": [
+      383,
+      1108,
+      1453,
+      1942
+    ],
+    "pixels": [
+      1070,
+      834
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "b52eb762351eb7773fdafcee5288bdd46ac23b5ee9d89168dea7654c55e0aa18",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    127.8,
+    369.48,
+    484.2,
+    647.2617
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:12:clause:12.6.2.4"
+  ],
+  "text_offset": 0
+}

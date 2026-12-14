@@ -1,0 +1,42 @@
+# steel-notation
+
+- [Notation for Specified minimum yield stress of the steel core](../records/d2/d2abb5a31f95626f0f151375c1686573ae2df3e655b7d5e75cdc08e7bcb51c43.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0722-line-0003`
+- [Notation for Specified minimum yield stress of the stiffener material](../records/12/12c9765a75c7af3e88ec57a402cab8f2ca103f1857d6b7bff837af997290b6c4.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0722-line-0006`
+- [Notation for Specified minimum yield stress of the type of steel being](../records/c2/c21bca11ec8db441a816ed354a1703d3a15f3f86131c7b8033599c50a4f350d7.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0721-line-0017`
+- [Notation for Specified minimum yield stress of the type of steel used at](../records/df/df758a2e605a213bc772f1a8154f45df9e6792ca3a80044e868129002261d55e.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0721-line-0047`
+- [Notation for Specified minimum yield stress of the web](../records/35/352e736f953443526852f9ae801853c7f70f28fd569dad0559ffbbf349c7f1be.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0722-line-0008`
+- [Notation for Stiffener area](../records/13/13fc9d6ac6420f6dad6d9a27e0e2bed6986d8ce4226100a3f5d55f9088dd246f.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0717-line-0009`
+- [Notation for Stiffener width for one-sided stiffeners](../records/01/019839c845bf8ec4081c6f8b3b5544ae3563ba2b7796fed67e6e9002e119ae10.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0733-line-0038`
+- [Notation for Story height](../records/22/226b138763a58e6abb1392b9b88187c2b06a8d9bce6c3a08fd4b4818331585e7.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0723-line-0040`
+- [Notation for Story shear produced by the lateral forces used to compute ∆](../records/81/81c4c2e9e7d7ece9c13dfa32624c5c6606da6c08b1ddd9c1bdaa5bdeb9e1eb15.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0722-line-0048`
+- [Notation for Strain corresponding to compressive strength of concrete](../records/3a/3a25c9f73ffcf7b75f28a840082a2da70b299374c6c0ccd2b853addea3f44a7b.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0742-line-0044`
+- [Notation for Strain hardening adjustment factor](../records/63/63ce5a5a58840821ba5887cdd5f7ee2afae1e221e482e6cbcc13097190d4e0fc.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0742-line-0042`
+- [Notation for Stress due to D + R (the nominal dead load + the nominal load](../records/79/79db3e03b9a0d1d907a87b02ebb7325ba2d2300d90086f553b7e1e8829ee7440.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0734-line-0034`
+- [Notation for Stress index](../records/f9/f9c3e205703d5c214c642b14567fd277871c0212d7d5913bca2812752d39679a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0731-line-0020`
+- [Notation for Stress index](../records/2b/2b7c2df7a27568e7be90c2f0da362ba489366fdd5e48872cd48a43b75f734923.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0731-line-0022`
+- [Notation for Summation of the effective areas of the cross section based on](../records/09/09798c3c19c34c97c1d3f60ca74e89ef6cb7cc618e328e9f1774505de9cc922f.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0716-line-0020`
+- [Notation for Tension force due to ASD load combinations](../records/6d/6d05e300da64f5969638cd942d7bf8c19fcb052e2cb8325eb2d7d11aa7d49f2b.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0730-line-0048`
+- [Notation for Tension force due to LRFD load combinations](../records/38/38cf07946f99dffa2f4345bb4eb5e7ad7e56d1b6313c9e47476d09c004725d2a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0731-line-0011`
+- [Notation for The chord slenderness ratio; the ratio of one-half the diameter](../records/5c/5cce023f9918c0dcaae96cb59e384ee780608e8a58c31a506daccd0281884570.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0740-line-0034`
+- [Notation for The gap ratio; the ratio of the gap between the branches of a](../records/48/483a968ddc00f51d2359a8780fd24a2008149463a514228388086e5840f5620a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0740-line-0038`
+- [Notation for The load length parameter](../records/7f/7fd185a23ce1114318577100653802b7ecee1dbd12b9418f3d7e59a6dc60b351.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0722-line-0029`
+- [Notation for The load length parameter](../records/a1/a1c3c7c75616dfccdc999c3296c9ebb2ef9cc53710f97c6ce81de05ba6c6a35b.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0741-line-0003`
+- [Notation for The width ratio; the ratio of branch diameter to chord diameter](../records/26/26fabdcfb9d4e8e678570c7583940ff483e3a0f6bbbaaffdccb03f164b009ba0.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0739-line-0023`
+- [Notation for Thickness of beam flange](../records/c9/c9f314e76c5189e8bfc9146c1660a08d8e034a1f9c7dfd0ee99d61e050b035d4.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0737-line-0037`
+- [Notation for Thickness of column flange](../records/00/00f86bc5189c84e7c88ddf290eb824694accd7eec6a4eebc3ebfe5c9ce56fac1.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0738-line-0003`
+- [Notation for Thickness of column web or doubler plate](../records/44/446f00c9d12cf16d8df502a2bb7b0fceaf6286212c8a3545eeb8272523215295.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0737-line-0026`
+- [Notation for Thickness of connected material](../records/b9/b9176e2877f2ef720270b4189b7bb85354d30539d7709875d10880b1099d336d.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0737-line-0015`
+- [Notation for Thickness of connected part](../records/ba/ba8d8cd781a60b098810e773e9488cb2603eac83d6dd338fcc44c288b7ca3580.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0737-line-0025`
+- [Notation for Thickness of element](../records/e3/e3a026ab4de302cd8c5360ec24bbed1b5e2ebe3fafd39bbcb917043952257259.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0737-line-0006`
+- [Notation for Thickness of element](../records/a8/a82c76e3bd3ef5c0bfe36013b9f05c9ad47ae320d3db992efa2f349814115844.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0737-line-0008`
+- [Notation for Thickness of element](../records/ec/ec8d494049f85fb9f46feab94a1cec6b4ea91e15263859e55bba1f9091d4c1ba.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0738-line-0029`
+- [Notation for Thickness of flange](../records/92/92ce7c1563ea191e76f0c57bfe28dd8ac9c2db57ca1ab5f5f2498e30e327932b.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0738-line-0008`
+- [Notation for Thickness of panel zone including doubler plates](../records/87/875ffadaeb9932a60660bc5d386c17aec88d2f08a1e4ce566984b6bb2f8ea617.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0738-line-0021`
+- [Notation for Thickness of plate](../records/9d/9d4929945745d6edf16788db462da15d6aaad6264d9fcbb1be6aa8af7292ff0f.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0737-line-0017`
+- [Notation for Thickness of plate](../records/14/148eb6d311fe205c4201afc7622765568f8074b39c7c5367a4fa8d936b1eb982.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0738-line-0015`
+- [Notation for Thickness of tension loaded plate](../records/47/47fdc680cf9ae85ba753fdc9b3b495cbe5db844b3e47187481f699ced6f6000c.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0738-line-0019`
+- [Notation for Thickness of the attached transverse plate](../records/61/614c037ffc988d2d963abe4e6449a4cc1827aedf058c2388ede01909b7a7a6ea.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0738-line-0017`
+- [Notation for Thickness of the column flange](../records/a7/a7ab131d28ed8024eb5ca89f1ddb501d461452e930f4cf20b9328214997956e9.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0737-line-0041`
+- [Notation for Thickness of the loaded flange](../records/14/1483d4cba9c11ce1ee2f5eb2bb2f450f27ea7ebc24fe4ff05e887d64cb96c32a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0738-line-0006`
+- [Notation for Thickness of the overlapped branch](../records/7a/7a5f9914cf72a140a08ee79a0d804936d3b1dad8fb406a44e134d4461da849cb.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0737-line-0039`
+- [Notation for Thickness of web](../records/6a/6aea285edcc8f032c45a8819c1ade8dfd3ccb959b12a44d49d74b3c21cf79024.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0738-line-0027`

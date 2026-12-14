@@ -1,0 +1,36 @@
+- [3.2.1 · Safety of Workmen](../records/e1/e14052d31d2c85004f76d07dbae7c544d7b67db4dd47ae049c2be1b0ab37005a.json) · PDF 46
+- [3.2.2 · Site Precautions](../records/f5/f537e5309173d80204a8ea48979ed7d6b6eed58c1a4e1963f5840346366a832d.json) · PDF 46
+- [3.2.3 · Site Amenities](../records/73/7359af37127845d39a93c3724294ff0dee824b042e6abce56b9ce06780022773.json) · PDF 46
+- [3.3 · Excavation and Foundation Work](../records/c2/c29e2e7338c4218a5a425f1b69783a099530dbd0e0088a1203ed85b5bbb58c81.json) · PDF 47
+- [3.3.1 · General](../records/4b/4b15e58c577ac428c2811261f3c18682db018d88a6a510f4642cc58feec20595.json) · PDF 47
+- [3.3.2 · Excavating Machinery and Tools](../records/9b/9bbcdb15491b222200f85acf5d3ee0ef66c6232e4848847242e60fad6ccbd705.json) · PDF 48
+- [3.3.3 · Excavated Materials and Surcharges](../records/fc/fcd3815f94dba994c3e79b63fae6444441184c6dd96a7be150c097dec0ca0dee.json) · PDF 48
+- [3.3.4 · Ground Water](../records/b0/b0a056cadc0fe35a48739cff26e16e4229357fad64546ee5106096e1100c60bc.json) · PDF 48
+- [3.3.5 · Ground Condition](../records/92/924d142b2a5be15187d2518bb5daec1788390bfad36f0da27e56eb7aadae58b3.json) · PDF 48
+- [3.3.6 · Overhang, Slopes and Cavities](../records/55/552e556df8776acc90d7b0167dcb70ae649b0b255725b653ed9ac4f2e52fb010.json) · PDF 49
+- [3.3.7 · Blasting and Vibration](../records/75/75845dbd9cacdf9b226e622adde90fe4de0dc725244056850637226c4b7cb2eb.json) · PDF 49
+- [3.3.8 · Health Hazards during Excavation](../records/77/77711386c3c856fa08749db1957c9a5ac5373df0d11916461cc832bf00140c23.json) · PDF 49
+- [3.3.9 · Safety of Materials](../records/b6/b69426d954b57b89a66b4616f172f4111062abb6fe77b2d9c606b19cc67cc491.json) · PDF 50
+- [3.3.9(a) · Safety of Materials (a)](../records/af/af63c0963c80ed6c2bc7c5884df3891a0e8e28cf8adb9a497418f1ee2d3772d2.json) · PDF 50
+- [3.3.9(b) · Safety of Materials (b)](../records/6e/6ebfbbb9e75c18292e9051f3348352097fabf8b25232c0f67d1197138f524091.json) · PDF 50
+- [3.3.9(c) · Safety of Materials (c)](../records/90/905332080b198a744d84bfd834be772a205bb1d74a9aa72fbfb908b27507b4e0.json) · PDF 50
+- [3.3.10 · Piling and Deep Foundation](../records/91/917a1cac799c4a8be59c80fdf1c7e6f74d64232d43aa8fa147ef422d7c3da68f.json) · PDF 50
+- [3.3.11 · Working in Compressed Air](../records/04/04f9eda2871c62cbb2d2e891968fd05d29348e164e2952368525577391b14090.json) · PDF 51
+- [3.3.12 · Adjoining Properties and Service Lines](../records/62/628cabc660f9f7ffd3650de605cffb051dc29ddebb9089eb62cfa607f78c4c6a.json) · PDF 52
+- [3.4 · Pile Rig](../records/93/934edb9b8fa68c7619bfc062073313e8fbc4dad70bcf3dc56d08da1f74feeeeb.json) · PDF 53
+- [3.4.1 · Erection of Pile Rig](../records/a6/a6e32132034146e19587b794118ec62d3c1061a02e8788fa08c421b4326a263c.json) · PDF 53
+- [3.4.2 · Operation of Pile Rig](../records/d9/d97be901f10ac47ae1311896bbab9fe9cfb3e0c702034f98bb2c09a1977ab112.json) · PDF 53
+- [3.4.3 · Piles](../records/ba/ba8fec779ae46cc6f39d10469db5c733d4e300d4bfeb1d8313a3697eeeac4bc0.json) · PDF 54
+- [3.4.4 · Inspection and Tests](../records/95/95822291877eaff9fb4e5e9795ff2d872fa46b644ac46e2eb8e569dda703613b.json) · PDF 54
+- [3.5 · Construction of Walls](../records/e6/e6820d0f57d9b881a866832cab9f1d67022c52d22b3ff55d17b57d09691ca1ba.json) · PDF 55
+- [3.5.1 · General](../records/ce/cec40be2003498c7ff9fa9a74c1f4cc4ae18025e6ab2e1676a73b4ee5b68d46d.json) · PDF 55
+- [3.5.2 · Scaffold](../records/fd/fd6048286c982729d8c5657008ad7a92fcf3aafc10fcae0ef130654a7d35c013.json) · PDF 55
+- [3.5.3 · Ladders](../records/9c/9c203f03789e48e4e267bdae3e7fec1839776349bfb2baade121d3f89f00eeeb.json) · PDF 56
+- [3.5.4 · Opening in Walls](../records/90/90402f7eea7604d5af5ba46ec250894f448b5b843092d9ec31c2e6e28456a1f9.json) · PDF 57
+- [3.5.5 · Projection from Walls](../records/96/963a8194990314ddd6112657537121ee6116f329d6a7231bcef05554a102346e.json) · PDF 57
+- [3.5.6 · Common Hazards During Walling](../records/51/51eb83024ce70ca977a986a48340a9c799a58112ae3ba64a576023e9f9d4eb7d.json) · PDF 57
+- [3.5.6.1 · Lifting of Materials for Construction](../records/a4/a44f50cc0a4e69f4673678abc8de7c35425f3490d9d8b4992f036c832075d03e.json) · PDF 57
+- [3.5.6.2 · Haulage of Materials](../records/3a/3af71092062446c88ad928a00c7e5b1eef4bd7812c0eb7078ce0ee2cb076d56e.json) · PDF 57
+- [3.5.6.3 · Electrical Hazards](../records/f6/f6c639ff9698857f86ace45f6fe792a9583352c7a59eba030ff12610901bafdc.json) · PDF 58
+- [3.5.6.4 · Fire Hazards](../records/f9/f90f69a70c4faa90a2a97d0085bb3a5399c2ac6f95540c63d92f619d336161c5.json) · PDF 58
+- [3.5.6.5 · Mechanical Hazards](../records/58/580f2afab54e973c8693fb88965b8239f9318dea852606c00aab6148de09eddb.json) · PDF 58

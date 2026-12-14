@@ -1,0 +1,422 @@
+{
+  "bbox": [
+    125.9999,
+    305.3816,
+    484.54138,
+    315.3416
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 15,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:table:3.1.4:at:pdf-0018-line-0015-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.1.4",
+  "official_reference_id": "bnbc:2020:p03:table:3.1.4",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 18,
+  "raw_line_sha256": "8d6b49ea8786f6820d7beb20fe03dffaba4b24c9b65f589a057595a01b2f5175",
+  "raw_page": "raw/part-03/page-0018.json",
+  "raw_page_sha256": "cf4c90be46e732489adcc8cd18ff68c665d2dc6d584fbd135638d3d26f22f300",
+  "raw_text": "Table 3.1.4: Maximum Permissible Length of Internal Access Roads in Non-",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/table-p0018-l0015-a58b253444f3.png",
+    "pdf_page": 18,
+    "pixel_bbox": [
+      361,
+      862,
+      1506,
+      1332
+    ],
+    "pixels": [
+      1145,
+      470
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "75474b93ff314ac7cb7baf3357c3b42028abe56d2bca23df4e29b135abc7088f",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    120.4,
+    287.3816,
+    501.84,
+    443.8615
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:chapter:1:clause:1.7.1.1"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.99491,
+        287.3816,
+        136.01044,
+        295.3016
+      ],
+      "text": "by"
+    },
+    {
+      "bbox": [
+        138.36007,
+        287.3816,
+        150.57414,
+        295.3016
+      ],
+      "text": "the"
+    },
+    {
+      "bbox": [
+        153.1205,
+        287.3816,
+        183.67164,
+        295.3016
+      ],
+      "text": "number"
+    },
+    {
+      "bbox": [
+        186.24145,
+        287.3816,
+        200.57222,
+        295.3016
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        203.16189,
+        287.3816,
+        228.12607,
+        295.3016
+      ],
+      "text": "height"
+    },
+    {
+      "bbox": [
+        230.64618,
+        287.3816,
+        238.99666,
+        295.3016
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        241.4465,
+        287.3816,
+        253.66057,
+        295.3016
+      ],
+      "text": "the"
+    },
+    {
+      "bbox": [
+        256.20204,
+        287.3816,
+        293.44204,
+        295.3016
+      ],
+      "text": "buildings"
+    },
+    {
+      "bbox": [
+        295.93519,
+        287.3816,
+        321.90705,
+        295.3016
+      ],
+      "text": "served"
+    },
+    {
+      "bbox": [
+        324.49672,
+        287.3816,
+        356.98243,
+        295.3016
+      ],
+      "text": "thereby."
+    },
+    {
+      "bbox": [
+        125.9999,
+        305.3816,
+        150.33787,
+        315.3416
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        155.64437,
+        305.3816,
+        179.11517,
+        315.3416
+      ],
+      "text": "3.1.4:"
+    },
+    {
+      "bbox": [
+        184.44502,
+        305.3816,
+        228.84693,
+        315.3416
+      ],
+      "text": "Maximum"
+    },
+    {
+      "bbox": [
+        234.12638,
+        305.3816,
+        283.55223,
+        315.3416
+      ],
+      "text": "Permissible"
+    },
+    {
+      "bbox": [
+        288.9786,
+        305.3816,
+        319.46653,
+        315.3416
+      ],
+      "text": "Length"
+    },
+    {
+      "bbox": [
+        324.85965,
+        305.3816,
+        333.21014,
+        315.3416
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        338.53999,
+        305.3816,
+        373.58448,
+        315.3416
+      ],
+      "text": "Internal"
+    },
+    {
+      "bbox": [
+        378.86462,
+        305.3816,
+        407.09231,
+        315.3416
+      ],
+      "text": "Access"
+    },
+    {
+      "bbox": [
+        412.46548,
+        305.3816,
+        439.13323,
+        315.3416
+      ],
+      "text": "Roads"
+    },
+    {
+      "bbox": [
+        449.78654,
+        305.3816,
+        458.0774,
+        315.3416
+      ],
+      "text": "in"
+    },
+    {
+      "bbox": [
+        463.47043,
+        305.3816,
+        484.54138,
+        315.3416
+      ],
+      "text": "Non-"
+    },
+    {
+      "bbox": [
+        125.9999,
+        319.3016,
+        173.65177,
+        329.2616
+      ],
+      "text": "Residential"
+    },
+    {
+      "bbox": [
+        176.17187,
+        319.3016,
+        197.32297,
+        329.2616
+      ],
+      "text": "Plots"
+    },
+    {
+      "bbox": [
+        163.5614,
+        342.8216,
+        190.69283,
+        352.7816
+      ],
+      "text": "Width"
+    },
+    {
+      "bbox": [
+        193.20575,
+        342.8216,
+        208.15652,
+        352.7816
+      ],
+      "text": "(m)"
+    },
+    {
+      "bbox": [
+        259.44765,
+        342.8216,
+        303.84956,
+        352.7816
+      ],
+      "text": "Maximum"
+    },
+    {
+      "bbox": [
+        306.24899,
+        342.8216,
+        355.67105,
+        352.7816
+      ],
+      "text": "Permissible"
+    },
+    {
+      "bbox": [
+        358.33748,
+        342.8216,
+        388.94537,
+        352.7816
+      ],
+      "text": "Length"
+    },
+    {
+      "bbox": [
+        391.45839,
+        342.8216,
+        406.28919,
+        352.7816
+      ],
+      "text": "(m)"
+    },
+    {
+      "bbox": [
+        183.4799,
+        363.3416,
+        188.45044,
+        373.3016
+      ],
+      "text": "6"
+    },
+    {
+      "bbox": [
+        327.96386,
+        363.3416,
+        337.9745,
+        373.3016
+      ],
+      "text": "80"
+    },
+    {
+      "bbox": [
+        183.4799,
+        383.3816,
+        188.45044,
+        393.3416
+      ],
+      "text": "7"
+    },
+    {
+      "bbox": [
+        325.44366,
+        383.3816,
+        340.4945,
+        393.3416
+      ],
+      "text": "150"
+    },
+    {
+      "bbox": [
+        183.4799,
+        403.3016,
+        188.45044,
+        413.2616
+      ],
+      "text": "8"
+    },
+    {
+      "bbox": [
+        325.44366,
+        403.3016,
+        340.4945,
+        413.2616
+      ],
+      "text": "300"
+    },
+    {
+      "bbox": [
+        160.31899,
+        423.3416,
+        177.88984,
+        433.3016
+      ],
+      "text": "10.8"
+    },
+    {
+      "bbox": [
+        180.35954,
+        423.3416,
+        188.71003,
+        433.3016
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        191.27983,
+        423.3416,
+        211.65405,
+        433.3016
+      ],
+      "text": "more"
+    },
+    {
+      "bbox": [
+        312.72287,
+        423.3416,
+        353.10506,
+        433.3016
+      ],
+      "text": "Unlimited"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

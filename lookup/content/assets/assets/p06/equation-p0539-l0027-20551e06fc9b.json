@@ -1,0 +1,183 @@
+{
+  "bbox": [
+    197.99869,
+    516.26938,
+    450.05433,
+    530.39338
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 27,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.7.4:at:pdf-0539-line-0027",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.7.4",
+  "official_reference_id": "bnbc:2020:p06:equation:6.7.4",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 539,
+  "raw_line_sha256": "aba62ab5463ff220cffdb4ac708b8b10ba77e93447f204b78adbfda8f72f155a",
+  "raw_page": "raw/part-06/page-0539.json",
+  "raw_page_sha256": "0fc78c192bcb7f7c765e078d898158898ab18ecd3d668b4ebe693de4971f490c",
+  "raw_text": "ƒM =0.083(cid:30)(cid:6)f r ≤0.25 N/mm2 (6.7.4)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        424.31338,
+        262.02405,
+        434.87338
+      ],
+      "line": 22,
+      "text": "(d) Reinforcing Bond Stress, u"
+    },
+    {
+      "bbox": [
+        162.00037,
+        440.31658,
+        289.68814,
+        453.83338
+      ],
+      "line": 23,
+      "text": "Plain Bars: 0.30 N/mm2"
+    },
+    {
+      "bbox": [
+        161.99937,
+        459.39658,
+        283.80833,
+        472.91338
+      ],
+      "line": 24,
+      "text": "Deformed Bars: 1.0 N/mm2"
+    },
+    {
+      "bbox": [
+        125.9979,
+        481.31338,
+        311.34287,
+        491.87338
+      ],
+      "line": 25,
+      "text": "(e) Shear Stress for Flexural Members, ƒM"
+    },
+    {
+      "bbox": [
+        143.99803,
+        500.27338,
+        329.49446,
+        510.83338
+      ],
+      "line": 26,
+      "text": "(i) When no shear reinforcement is used"
+    },
+    {
+      "bbox": [
+        197.99869,
+        516.26938,
+        450.05433,
+        530.39338
+      ],
+      "line": 27,
+      "text": "ƒM =0.083(cid:30)(cid:6)f r ≤0.25 N/mm2 (6.7.4)"
+    },
+    {
+      "bbox": [
+        143.99682,
+        538.31338,
+        451.91078,
+        548.87338
+      ],
+      "line": 28,
+      "text": "(ii) When shear reinforcement is designed to take entire shear force"
+    },
+    {
+      "bbox": [
+        197.99749,
+        554.18938,
+        450.05513,
+        568.31338
+      ],
+      "line": 29,
+      "text": "ƒM =0.25(cid:30)(cid:6)f r ≤0.75 N/mm2 (6.7.5)"
+    },
+    {
+      "bbox": [
+        125.99789,
+        576.35338,
+        283.02304,
+        586.91338
+      ],
+      "line": 30,
+      "text": "(f) Shear Stress for Shear Walls, ƒM"
+    },
+    {
+      "bbox": [
+        143.99829,
+        595.31338,
+        263.4353,
+        605.87338
+      ],
+      "line": 31,
+      "text": "(i) Unreinforced masonry"
+    },
+    {
+      "bbox": [
+        162.0003,
+        614.26762,
+        228.632,
+        625.30762
+      ],
+      "line": 32,
+      "text": "For clay units:"
+    },
+    {
+      "bbox": [
+        198.00077,
+        630.26938,
+        450.05433,
+        644.39338
+      ],
+      "line": 33,
+      "text": "ƒM =0.025(cid:30)(cid:6)f r ≤0.40 N/mm2 (6.7.6)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0539-l0027-20551e06fc9b.png",
+    "pdf_page": 539,
+    "pixel_bbox": [
+      367,
+      1476,
+      1506,
+      1640
+    ],
+    "pixels": [
+      1139,
+      164
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "734b254d74cee4a8ce40da9f18e936927ef486a8cd7f36ff4398a3116fbad5b8",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    492.26938,
+    501.84,
+    546.39338
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.3.5"
+  ],
+  "transcription_status": "not_transcribed"
+}

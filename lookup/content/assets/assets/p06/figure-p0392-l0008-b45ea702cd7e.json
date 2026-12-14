@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    125.99969,
+    472.7815,
+    485.91036,
+    482.7415
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 2,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 8,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.5.3:at:pdf-0392-line-0008-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.5.3",
+  "official_reference_id": "bnbc:2020:p06:figure:6.5.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 392,
+  "raw_line_sha256": "a872d483e509c9bf1a9bb791d2b12fa075a685d72d6d119700a3165d651e93d8",
+  "raw_page": "raw/part-06/page-0392.json",
+  "raw_page_sha256": "6c03aba3e0adc8b1955d8880f75624a2c228eaefb76fe2b97aff2987edcd69da",
+  "raw_text": "Figure 6.5.3 Effect of dryness upon the coefficient of thermal expansion of hardened",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0392-l0008-b45ea702cd7e.png",
+    "pdf_page": 392,
+    "pixel_bbox": [
+      377,
+      704,
+      1458,
+      1449
+    ],
+    "pixels": [
+      1081,
+      745
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "9b59a8a27b289822d6f733acc3c3ab18587005a2af048afc3c1b6a58112f171f",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    125.99969,
+    234.72,
+    485.91036,
+    482.7415
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:5:clause:5.14.3"
+  ],
+  "text_offset": 0
+}

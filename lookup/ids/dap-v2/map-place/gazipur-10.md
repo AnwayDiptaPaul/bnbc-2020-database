@@ -1,0 +1,2 @@
+- [গাজীপুর উপ-অঞ্চল ১০ এর বিদ্যমান ভূমি ব্যবহার](../../../records/d4/d40e428478a55e5ec6082c44b8d24f09f5643549a4705044be0009bc39798205.json) · PDF 285
+- [Proposed land use for Gazipur subregion 10](../../../records/a4/a437dffae02e7050121963bcb65a84eb2a6b6fd88a9695b01454218a6f72e594.json) · PDF 287

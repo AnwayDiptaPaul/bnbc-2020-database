@@ -1,0 +1,1 @@
+- [Moments M , M and M are such that they produce tension in the top fiber](../../../records/4e/4e08e66b73bdb93a2f8d4788bfcbb7d0056aa745a8651e52dbdeeb43afe40c3e.json) · PDF 1306

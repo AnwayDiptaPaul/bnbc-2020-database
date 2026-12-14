@@ -1,0 +1,42 @@
+# bnbc-part-06
+
+- [A floor finish shall not be included as part of a structural member unless placed](../records/49/49d2a8bc12fae5cc8e597c259bb42e1fec1b452e517028be6cbd4eb0eb1a9658.json) · `bnbc:2020:p06:appendix:J:clause:J.1.8.1`
+- [Acceptance Criteria](../records/0f/0f25c9c6e8fbdae78f445bcf606a23442a69b59d4dd620b70e01b459bbcc6214.json) · `bnbc:2020:p06:appendix:Q:clause:Q.10`
+- [Acceptance Criteria](../records/e6/e62a339740b04b4725005199e0b8afd4b57b570e5c71b78ed7f02f87015e6436.json) · `bnbc:2020:p06:appendix:R:clause:R.10`
+- [Acceptance Criteria](../records/7c/7c81fcf61bf31c0b3f0561ceed18fd51481a65da1f972b800f5320035f763878.json) · `bnbc:2020:p06:appendix:T:clause:T.4`
+- [Actions to be Taken Prior to Concreting](../records/45/45599eb2eea4085840a2c43d489727e51288ae2dd1a4b8fa9fd542e82507992a.json) · `bnbc:2020:p06:appendix:F:clause:F.10.3`
+- [Additional Welding Provisions](../records/00/00be709b5fc29f59e7c076be425b768d62df5ef198b0e7e331420b81053739f2.json) · `bnbc:2020:p06:appendix:S:clause:S.6`
+- [Additional Welding Provisions for Demand Critical Welds Only](../records/ec/ec9de851d701cb4c7a4fe311a3a28ce08963124c04f73a3942417a83e3a9beb9.json) · `bnbc:2020:p06:appendix:S:clause:S.7`
+- [Additions to Existing Structures](../records/42/421bea1cfb9f5a581b14634fbc5a2e23406b64c6199df27505c3d972fa93076c.json) · `bnbc:2020:p06:chapter:1:clause:1.2.15`
+- [All compression members, with or without flexure, shall be proportioned using](../records/a9/a97be1aba56384a3060437904adf16e0d359160e750868e64273040b9508dd71.json) · `bnbc:2020:p06:appendix:J:clause:J.3.3.2`
+- [All tensile stresses are taken up by reinforcement and none by concrete, except](../records/54/547ce37f58b1d6097f3464728eee0a792e130476cf0c9eddf8ab1649e5af849c.json) · `bnbc:2020:p06:appendix:J:clause:J.1.3.2`
+- [Allowable Stresses in Concrete](../records/cd/cdfb49ebbe9cb2a344e505c319f749e58e8c6fcfc043524756663b450eeb3d96.json) · `bnbc:2020:p06:appendix:J:clause:J.1.9`
+- [Allowable Stresses in Reinforcement](../records/00/009ee64545af81c8d5ec6602801ecbc1ab5caab0501f745e5f36d220d390a971.json) · `bnbc:2020:p06:appendix:J:clause:J.1.10`
+- [Alternative Design of Two-Way Edge-Supported Slabs](../records/f8/f82304f101f68c0b716a46741c650ba76e6bc81ccf627843ef3a94a374bc9ee0.json) · `bnbc:2020:p06:appendix:J:clause:J.5`
+- [Alternative to K.3.3.4 and K.3.3.5, it shall be allowed to take the design strength](../records/11/114c08ad259fe3a56f5d73dc964fa1eac92e004c5cf8ffcf450b201579c868dc.json) · `bnbc:2020:p06:appendix:K:clause:K.3.3.6`
+- [Alternatively, area of reinforcement provided at every section, positive or](../records/f4/f400f1551823a6cc002c23cbdbbcc2aa6f5ecb2e3b65aab47f4a4203e8633127.json) · `bnbc:2020:p06:appendix:J:clause:J.2.8.2`
+- [Analysis](../records/f6/f66ddb6b83c4899482976b07b84830e382694cd056b63569973af1f4b1250e1a.json) · `bnbc:2020:p06:chapter:1:clause:1.2.7`
+- [Analysis and Design - General Consideration](../records/e7/e732f14468e8d044d29251319d1af16bae930d35149cb4edc06671b691c5a9c5.json) · `bnbc:2020:p06:appendix:J:clause:J.1`
+- [Analysis by the Coefficient Method](../records/d4/d4f22998eb85d074df2de234b907076b264c56a1e50cf1646b023d590fa63168.json) · `bnbc:2020:p06:appendix:J:clause:J.5.3`
+- [Anchorage](../records/5f/5f327ba8bd00b5fe6f11653434d3608bc02acfd4e61ad3e31cc59b0291e941a9.json) · `bnbc:2020:p06:chapter:1:clause:1.2.11`
+- [Anchorage of concrete and masonry structural walls](../records/32/32de4d06cbe7aeac629b3b1f00cc89e11f68dafbe1aba54e1110c68556b63970.json) · `bnbc:2020:p06:chapter:1:clause:1.7.3.6`
+- [Anchorage of tie reinforcement by mechanical devices, post-tensioning](../records/25/25c47fa10228126208bd47dc28e8ac66cdc345b298fd27017dfb26527f58885a.json) · `bnbc:2020:p06:appendix:I:clause:I.4.3`
+- [Anchorage: The tension reinforcement shall be provided with full anchorage](../records/87/873fedf1d94f61f4f60a697e504983be4cf9725b286ce8bcd1d5010b0e0eb45f.json) · `bnbc:2020:p06:appendix:J:clause:J.10.9.5`
+- [Anchors and anchor groups shall be designed for critical effects of factored](../records/8d/8d0dca6544f7338d0043bc914c9fc2c6a44edb223977186e919f78700a01fd9a.json) · `bnbc:2020:p06:appendix:K:clause:K.3.1`
+- [Anchors shall be designed to be governed by the steel strength of a ductile steel](../records/76/7639278270f022f8ead05a85f786c44cb868f2b4d9a633f4da62d23173fc6fb2.json) · `bnbc:2020:p06:appendix:K:clause:K.3.3.4`
+- [Anchors shall be installed in accordance with the project drawings and project](../records/81/819650c5b6566719c769726a29e3494e72242a21da08887d24a13645463be4c6.json) · `bnbc:2020:p06:appendix:K:clause:K.9.1`
+- [Apart from maintaining the standard code provisions in detailing the](../records/a1/a16f1be6de31c086562bbab599f6c9763b5290233fa9c0b9ebf55573c416c80a.json) · `bnbc:2020:p06:appendix:M:clause:M.1.3.4`
+- [Appendix A · Eq. 6.6.11](../records/ab/abe43fd46f5be8c56856ac9bc2405374f30c08618dd44d809fca37e3925f690e.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1135-row005`
+- [Appendix A · Eq. 6.6.24](../records/a4/a4916eaae56655ed43b43cae3219f4caa046c6cbe824005911d8655bbf90ca8c.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1135-row006`
+- [Appendix A · Eq. 6.6.3](../records/82/820e1236dc47710c4808487e76ead390992894aa2b13ddfc215a04a3c8af7111.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1135-row001`
+- [Appendix A · Eq. 6.6.49](../records/cb/cb34d50c26414a8bc4872185c30504d86aefad33127a709b5ec45db73fed295f.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1135-row007`
+- [Appendix A · Eq. 6.6.50](../records/1d/1df14c911c95c954cdd96c15ee39c15f5192640372fdff322a3099ed43058d8e.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1135-row008`
+- [Appendix A · Eq. 6.6.51](../records/a4/a47b35fc03599d1347f68960d7ee558a334809fa1dc6d3ef7d3cc07f0ec10871.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1135-row009`
+- [Appendix A · Eq. 6.6.53](../records/0e/0e85e0ab72aab0b86a46b1e409ffc3b46a9c159ec67aa0f8df0b57faa9657d74.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1135-row010`
+- [Appendix A · Eq. 6.6.54](../records/8b/8bfae6fc7bff0792fb5b22cd341351c34de89fd97a933246ce82ffbe2c1b2f54.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1135-row011`
+- [Appendix A · Eq. 6.6.58](../records/23/238a272afe48191d5bfd4806c1da3a9534ead51a07794d718c7a8adf06cdbb3a.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1136-row002`
+- [Appendix A · Eq. 6.6.59](../records/04/04ee71373b89a26f88be52f4fb014379ae74b39ba591666bdaf191cce5c0dd3e.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1136-row003`
+- [Appendix A · Eq. 6.6.6](../records/1a/1adb0107aa60a1924829d19a2b201a1f7ece2fd26a1c4000892fe75ef1565885.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1135-row003`
+- [Appendix A · Eq. 6.6.60](../records/14/141c63558df6827310014e4bef9ae8fc2c983dc2f5aae8305d57ab53269bf2b6.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1136-row004`
+- [Appendix A · Eq. 6.6.64](../records/61/61cc0ecc2d40a109c07961b667168bf2c5679e1bcdae7c84f9a9ff0c61beffc2.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1136-row005`
+- [Appendix A · Eq. 6.6.68](../records/ad/ad526c206b06b1f9a858269a239b9e5a39f38c112908d976b8f65f481e319e4c.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1136-row007`

@@ -1,0 +1,42 @@
+# fire-and-egress
+
+- [From the exit access all exits shall be clearly visible. Corridors and passages](../records/0b/0b17d92ab7af88211fbe877af80137997bcb4cc140c859f8d1dac9febe8bb6a0.json) · `bnbc:2020:p04:chapter:3:clause:3.3.6`
+- [General Provisions of Exits](../records/d5/d5c570d471f593fd57edbb9fb443dc08627eab9e2735094bcc7dcb4c5907b7a5.json) · `bnbc:2020:p04:chapter:3:clause:3.4`
+- [Graphics: The color and design of lettering, arrows and other symbols on exit](../records/29/29fc261e8090c22512acad475692cb4680153f347b9cd9a8d424a58112e8296b.json) · `bnbc:2020:p04:chapter:3:clause:3.16.1.2`
+- [Horizontal exit relocates occupants to an area which is either a public space or a](../records/f7/f7c2719615006c64caf17bbc22a208ba126220cd6ad0d446f26984dc38cfebcc.json) · `bnbc:2020:p04:chapter:3:clause:3.12.6`
+- [Horizontal Exits](../records/69/6942ede297cdfbd68d48ecb9299f0a0594376fc4afdfeaed815791defd647302.json) · `bnbc:2020:p04:chapter:3:clause:3.12`
+- [If the courtyard is to serve as a component of the means of egress, it shall be](../records/d5/d5503022989786a32c93431f77ce9e3865322262e282127e2b610e67c660e047.json) · `bnbc:2020:p03:chapter:1:clause:1.8.10.3`
+- [In a fire incident, panic management shall be the prime concern for a successful](../records/eb/eb6587acf674ca4f453b86873e9c918de9e81e59bda0a73b3331c0df66b11485.json) · `bnbc:2020:p04:chapter:4:clause:4.6.2.1`
+- [Inflammable and/or Fire-Sensitive Materials](../records/f6/f6b36b34b3934107e175435d149e256a77042fa4715eb0fb6b8d0dd437c12c25.json) · `bnbc:2020:p07:chapter:2:clause:2.2.4`
+- [Localized fire](../records/ca/ca1168109df8597eb99e8d47dbda89d538a7f7a32f1a64bb95bd153e18efc2c5.json) · `bnbc:2020:p06:chapter:10:clause:10.18.2.1.1`
+- [Low Fire-risk Storage (H1)](../records/2e/2e55ae14ba4ea16875add2f497fa735aee0db61606e1033b8f0c5b1b3ddee74d.json) · `bnbc:2020:p03:chapter:2:clause:2.1.12.1`
+- [Low rise buildings with open corridor of 3m width fire detection and fixed](../records/b7/b70e05a337c61f59a792cc79f2ba21379f611cc5a23c5bb0848864e5f9b0c0d0.json) · `bnbc:2020:p04:chapter:5:clause:5.4.1`
+- [Maximum Occupant Load](../records/b0/b090ff817b7578c3e9dcc23f2fdab05a5c2e077caa63de6ee52dba2fdb584dd6.json) · `bnbc:2020:p04:chapter:3:clause:3.5.3`
+- [Means of Exit Signs and Illumination](../records/1b/1bae5eec3902fcf872037a2ff64d95982d21367bd33daf0808d68001e342c8cd.json) · `bnbc:2020:p04:chapter:3:clause:3.16`
+- [Moderate Fire-risk Storage (H2)](../records/26/2630496a947a40c8257da18ed6392a6d927cea808a35f3faf763b38d91c97238.json) · `bnbc:2020:p03:chapter:2:clause:2.1.12.2`
+- [No portion of Exits shall pass through a room that may be subject to lock with](../records/cf/cf86b8ff44657a859766c8f3af9139ebb4e0681318947b7d4c00aece56862cfb.json) · `bnbc:2020:p04:chapter:3:clause:3.4.3`
+- [No sliding or hanging door shall be used as a means of exit. In pressurized areas](../records/1d/1dede31904c1248aa56e273cfd882761c93631a178d4040ea3a5699717f4c75d.json) · `bnbc:2020:p04:chapter:3:clause:3.9.4`
+- [Number of Exits](../records/4a/4ac8c28c7c7a2e2a36d6a2e1b251c01c7908144053477b10152e98cd8c105eb5.json) · `bnbc:2020:p04:chapter:3:clause:3.14`
+- [Occupancy H1: Low Fire Risk Storage](../records/ee/ee2e0d06891f3ca04895a5eeb88afbcaa4676f9a6ddeb740622824074fa8f1f3.json) · `bnbc:2020:p04:chapter:5:clause:5.10.1`
+- [Occupancy H2: Moderate Fire Risk Storage](../records/7c/7c7e19cf481076d8b351ff36d622501f82d120167bc3a3cec9d4f80717c1e2cb.json) · `bnbc:2020:p04:chapter:5:clause:5.10.2`
+- [Occupant Load](../records/ac/ac36b4a2311a79720c2e1b85ba22b211fc35a27d2023161294ca450056157493.json) · `bnbc:2020:p04:chapter:3:clause:3.5`
+- [Occupant load and components of exits shall be arranged in such a manner that](../records/d9/d93f325e6df56908f4893f185e66137d2e759b7279550df757eee5a44215dc94.json) · `bnbc:2020:p04:chapter:3:clause:3.15.2`
+- [Occupants commencing exit travel along a corridor or a passageway shall be](../records/c9/c97fccf5fe52862f3e83c9d1444774c99beb97ad233b541079f9b23d7c3ef383.json) · `bnbc:2020:p04:chapter:3:clause:3.7.1`
+- [Once the plan is accorded after approval by the Department of Fire Service and](../records/38/3828221ccfa29a290706be00332dc893e7f83ce6033eed699e46be06410284a0.json) · `bnbc:2020:p04:appendix:A:clause:A.6.6`
+- [Open Space or Fire Separation Requirement](../records/a2/a2af4502e1eec88162f45c0835c57955db5f4db1aa527cf4c3ba09ba455e7723.json) · `bnbc:2020:p04:chapter:1:clause:1.3.2`
+- [Openings In Separation Wall (b) · (b) Openings in fire separating walls and floors shall not exceed the approved](../records/a5/a5a91bd5f5a8bffaeb8bc5c6d7d51ba181ab0a54d406f97fbc22e492958427c7.json) · `bnbc:2020:p04:chapter:2:clause:2.5:marker:b:pdf-0014-line-0009`
+- [Openings In Separation Wall (c) · (c) Fire separation walls shall not have opening exceeding 11.2 m2 in area and](../records/c2/c2558d7a146596ce2df06d43e50e1a11861487ca50413b275944b8c371001de4.json) · `bnbc:2020:p04:chapter:2:clause:2.5:marker:c:pdf-0014-line-0012`
+- [Openings In Separation Wall (d) · (d) Each protected openings in a fire separation wall shall be limited to](../records/e0/e02cd0704697970036e246b9e4e927a9d46ac9eeea1effe7f61709ce92bc2044.json) · `bnbc:2020:p04:chapter:2:clause:2.5:marker:d:pdf-0014-line-0019`
+- [Openings In Separation Wall (f) · (f) All openings in the fire separation walls shall be protected with fire resistance](../records/66/66113867d5cf981d140d82c5b0c09953203401473b9287ceec27238c584cc100.json) · `bnbc:2020:p04:chapter:2:clause:2.5:marker:f:pdf-0014-line-0031`
+- [Organization Chart For Fire Drill And Evacuation Assignment](../records/53/539c27f5a35989d8e9f53fb2f98e0c90bd8ee04b9cbf568d927d4942a381f483.json) · `bnbc:2020:p04:appendix:A:clause:A.8`
+- [Performance based fire protection system which includes “Passive” that is](../records/4e/4e4187c2fa21997123662d7403e74c00d33853afe35606939f3b416eb427c0f3.json) · `bnbc:2020:p04:chapter:5:clause:5.1.1`
+- [Personal Fire Instruction Card](../records/1e/1eb4a0516c1d4120ef66d33617df740f7e834a3651c26e8915d2e2f5b6ed4366.json) · `bnbc:2020:p04:appendix:A:clause:A.9.2`
+- [Portable Fire Extinguisher](../records/6d/6d7eaa5754c594e4b05bc4d17ad8516aac38e089c8f81b3431d17b1fb0ccda75.json) · `bnbc:2020:p04:chapter:4:clause:4.4`
+- [Portable fire extinguisher installation checks](../records/1b/1bde24dd05519d387be1d3b1d094afc52953118c11df25c49099e8c4e27a8172.json) · `bnbc:derived:portable-fire-extinguisher-check`
+- [Portable fire extinguishers mounted in cabinets or wall recesses shall be placed](../records/bb/bbca24c9c693f33c4121662d8fe385d40b574f742699f31012a6e4595970ae30.json) · `bnbc:2020:p04:chapter:4:clause:4.4.5`
+- [Portable fire extinguishers shall be adequately protected from impact, vibration,](../records/2d/2d2a87dd197b0038bfc42e97c94b4eee328e0b122765f82c3aaeac93559075b9.json) · `bnbc:2020:p04:chapter:4:clause:4.4.4`
+- [Portable fire extinguishers shall be fully charged, operable at any time and](../records/d8/d8ca8faac743c32c65aaaefdbf37a9d6b6e6288d8d0bf2e5b004ade858027e05.json) · `bnbc:2020:p04:chapter:4:clause:4.4.3`
+- [Portable fire extinguishers shall readily available in different type. These are](../records/7d/7d826d3c4883e6469bf2fcdf7aaf549133725991121703990b24ab3536b0ced2.json) · `bnbc:2020:p04:chapter:4:clause:4.4.1`
+- [Post-flashover compartment fires](../records/7e/7ee2e8a662d92b7f7b837a91dc7008aff3f9e700ad48a17a818b2be6f1dd8b4b.json) · `bnbc:2020:p06:chapter:10:clause:10.18.2.1.2`
+- [Preferences of levels of walking surfaces in the means of egress shall be more](../records/66/667cfcb5641cb0b7fb793e4a7418db2eee45d659567b49273d8ae7c16017bc0c.json) · `bnbc:2020:p04:chapter:3:clause:3.3.5`
+- [Protection against Fire](../records/6c/6c8046848f917c9dc5d3775a953de25c5eaa99fda2cb64bbcc4b3a160cbb7035.json) · `bnbc:2020:p07:chapter:2:clause:2.1.3`

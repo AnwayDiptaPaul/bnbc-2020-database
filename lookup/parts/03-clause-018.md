@@ -1,0 +1,36 @@
+- [B.4.6 · Bathroom and Water Closet](../records/87/874c6526d30e9d7fe9963986a0191e9ebb63cbc07dd3daa91f510e89eb693261.json) · PDF 179
+- [B.4.6.1 · Independent water closets shall have a minimum width of 0.9 m and a](../records/c4/c4e540a1269ea1a11f3e9c2339c053e3ea3479938e91911719496d582d434fc0.json) · PDF 179
+- [B.4.6.2 · Independent bathroom without water closet shall have a minimum width of](../records/68/68d15a4f9324808e8028d50adb62f86faa668f54a76ab034728b9d6e5ecef91c.json) · PDF 179
+- [B.4.6.3 · The minimum size of a combined bathroom and water closet shall be 1.8 m²](../records/c8/c84fe9b6aa63375e6c3f7dccdf404335f007f409ef060d2ee55d31801a2b532b.json) · PDF 180
+- [B.4.6.4 · The minimum clear height of bathrooms and water closets shall be 2.15 m.](../records/dc/dcbcab29a2c2a0d74c86e1315f358abdaad14d485c0bd2244c5dead41da962b5.json) · PDF 180
+- [B.4.7 · Balcony and Corridor](../records/12/12203e42bdb950df861a86fe427be2fb9b803a26ccd864420c030b5c10dac862.json) · PDF 180
+- [B.4.7.1 · The minimum width of individual balcony shall be 0.9 m. Corridors for use of](../records/ff/ff5f2fbd7648e4786149aded81373e45a2931ec9229ac2e7393109785ac38b58.json) · PDF 180
+- [B.4.8 · Stairs](../records/28/28453f60e95cd05930c4adda36e3fa61152a2ef1b271de2b69d8e1cd536c2d1c.json) · PDF 180
+- [B.4.8.1 · Minimum Width: Criteria for minimum width of stairs shall follow basic](../records/56/564abb0ae62a76a9c8d0343fcde9f08d08e125c4b2c91c18629cf2846ced72e9.json) · PDF 180
+- [B.4.8.2 · Maximum Rise: Criteria for maximum riser shall follow the basic guidelines](../records/31/31f4eca6cf33ceba9d3fe560083290015f4dcd6e3dc26d051bb3440d63535da0.json) · PDF 180
+- [B.4.8.3 · Minimum Tread Depth: Criteria for minimum tread depth shall follow the](../records/6f/6f06024a5727ff1cc7d15cc623d9b261df200224c53078cb6691950867dc55fa.json) · PDF 180
+- [B.4.8.4 · Minimum Head Room: Criteria for minimum clearance of head room shall](../records/e7/e73a2f26c4edb8a0d754cac42e8e85a8b6d6326472e340080b7dcf7efc7f78f5.json) · PDF 180
+- [B.4.8.5 · Landing: Criteria for minimum landing depth shall follow the basic guidelines](../records/23/2352308c98c1f73a7ca8a7f2c3e499ed915d54b8f314f99c6eb089189cc45624.json) · PDF 180
+- [B.4.9 · Water Supply](../records/36/36f78b94a0315013a173efb6af1a18105326192e7d3337c8331a6be746acd561.json) · PDF 180
+- [B.4.10 · Lighting and Ventilation](../records/94/941dd2505ca60dcc86ecd1bc7d71ee30d6a32345c5e1b485b981e8855cbd37f0.json) · PDF 180
+- [C.1 · General](../records/30/3064b35b61f24fe9bc12684c293571eabe1173f178570680765c1eaaaa549c0e.json) · PDF 181
+- [C.2 · Cluster Typology](../records/62/62e36d97b0b8f6499e8e27bd633cd764d2becb44fa13bdd840a709e916ca6449.json) · PDF 181
+- [C.2.1 · Cluster Type Development](../records/90/902961f56aecd6af94c4e1b1b6626f908bdd81d8474e1f49b0a7eec7466427a2.json) · PDF 181
+- [C.2.2 · Examples of Cluster Typologies](../records/a8/a8550dad905775d516424e8b427d1a8d6d7ff0efade209efd2ad629bb447987a.json) · PDF 182
+- [C.2.3 · Plot Size](../records/42/42abcd571573cbc44caa3ed5badc1c4a822be780617103dbcd8bae3ddf41cfae.json) · PDF 183
+- [C.2.4 · Community Facilities](../records/13/130a2b54c34fdaa24e17f5e60159020cb243df033216b20924f4b01220d1e30d.json) · PDF 183
+- [C.2.5 · Group Housing](../records/b7/b7991d6077f821a134e6ee6ccfe220ab995530689f32907997a3e33b8bc215c1.json) · PDF 183
+- [C.2.6 · Size of Cluster](../records/81/81b343971115e6913a29d530489f68ff8ec2f1384f913558a6ff41f899ce2da0.json) · PDF 183
+- [C.2.7 · Size of Cluster Open Space](../records/6f/6f064b4419e0bab94910349edb735ab5c14c0989b2bf964041c3a956a6fb8a6e.json) · PDF 184
+- [C.2.8 · Setbacks](../records/ae/aee68901254599b786a2c06f3a56c5b9cd4ccefa016336c254f9ccd01712a01e.json) · PDF 184
+- [C.2.9 · Right to Build in Sky](../records/6f/6fa2739a1e5776cd56885023d4c7094f91069326e4649f6529a242f77fb8b934.json) · PDF 184
+- [C.2.10 · Vehicular Access](../records/99/99fff672ae75625e2927c209a1e26cba5b2d1860ab43d77e8e2fc9223e6bea34.json) · PDF 184
+- [C.2.11 · Pedestrian Paths](../records/0d/0d130eb96fca7396339158b32f864e24a279f0aeebb1b59b99f577a24d544c7a.json) · PDF 184
+- [C.2.12 · Width of Access between Two Clusters](../records/ca/ca03bc2b40f03619372e67f11fd5dc195d49d3dcf2b46ec4391db941e18fd358.json) · PDF 184
+- [C.2.13 · Density](../records/5a/5ad70a9d78e25df7472e47bda65e1908ac4116213a6e8db8b4000982975bc387.json) · PDF 185
+- [C.2.14 · Group Toilet for Transitional Housing](../records/af/af2c64a888ef0dcb7147728d7cea46b6fd18cd290b6c7839f2806ecb0acde493.json) · PDF 185
+- [C.3 · Other Requirements](../records/d3/d3b779d7be2af289311d0a73c6b245a6452dbf9b7515e0dea4bb75ac1cb278ab.json) · PDF 185
+- [C.3.1 · Requirements of Building Design](../records/7e/7edb15cfacf07c6e941c52448ad5cacced6f00ab8a288a6151ec2313b8595a7c.json) · PDF 185
+- [D.1 · Scope](../records/58/5826ef3cc9838c619adcd24026fa4d2e4f41452533345d6b20a0dc662d8afc0b.json) · PDF 186
+- [D.2 · Terminologies](../records/a4/a4c802047d341a0d1d10eef2f8f8bcffc2882b4816a1085c76e3560900cc3708.json) · PDF 186
+- [D.2.1 · Definitions](../records/fc/fc07316a21d61d8c3892f0152223cf9609d98fe25b9c884275e79a7c060c8681.json) · PDF 186

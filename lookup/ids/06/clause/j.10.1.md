@@ -1,0 +1,1 @@
+- [General requirements for the design of footings by the working stress design](../../../records/28/28ba00662a22f0535f57568d36a101aa264f538e9f7c46172c11a580cf1adfd0.json) · PDF 1254

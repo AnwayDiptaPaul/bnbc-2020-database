@@ -1,0 +1,36 @@
+- [7.11.8.1 · Confined masonry walls shall be provided with vertical and](../records/40/400474e5a1ac071cf6e935ccc74996d73dc4d23f0b9d90c6bda0797a7d756c82.json) · PDF 591
+- [7.11.8.2 · Top and sides confining elements shall be cast after the masonry has](../records/35/353c679846e80753036238181cacfc9fb004a6bea908710671be5701c1a13da2.json) · PDF 591
+- [7.11.8.3 · Vertical confining elements should be placed:](../records/f7/f771b4b580872325337b8d1e493576cd579bf55fa071139a1522dd063ebf2e0c.json) · PDF 592
+- [7.11.8.4 · Horizontal confining elements shall be placed in the plane of the wall](../records/da/da80966cf74744bea2e39da8aae7101985d4058e7666fab1d3b642dd2b19e45c.json) · PDF 592
+- [7.11.8.5 · Confining elements should have a cross-sectional area not less than](../records/3a/3a4bd072a571cf36d51d15583a7502d68d20ed680c7ad96534b64a52522e2cae.json) · PDF 592
+- [7.11.8.6 · The longitudinal reinforcement of confining elements may not have a](../records/84/8453ac69530fee453d69b1dcb208571baf5d2823b25daca5ae185147935b5b37.json) · PDF 592
+- [7.11.8.7 · Stirrups not less than 6 mm in diameter and spaced not more than](../records/8b/8bbbb16bcdb7a836cb85b76f105db9163451186618b42de2943f62817d9b00d9.json) · PDF 592
+- [7.11.8.8 · To ensure the effectiveness of tie-beams in resisting earthquake](../records/cd/cd284917643cb749056fd71f8457e2e1d5409a1cd22a1451ab8a8fb5d978db81.json) · PDF 592
+- [7.11.8.9 · Proper detailing of the tie-beam-to-tie-column connections is a must](../records/c8/c86d7dc58f608a28d34d4fbbe074ee7a8968ab3a0b6de6f1942b1dc97dcc003b.json) · PDF 592
+- [7.11.8.10 · Special lintel beams may be required across larger openings having a](../records/d4/d4f95d7e8c13bd2e7b58c222e8a75a4f6d6b4d54fa8854cc2f1ea98e4a9aec8a.json) · PDF 592
+- [7.11.8.11 · Lap splices may not be less than 60 bar diameters or 500 mm in](../records/f4/f4d48ebc088208656b8783ef1cdfa8cd54684e01a2872d4cccadc0506ee174ea.json) · PDF 593
+- [7.11.8.12 · The minimum wall thickness should not be less than 100 mm. The](../records/bf/bf18b4c7803118b9cfd395b4b06145d3d4f3ab393a86bb18e63aefabb9d4a521.json) · PDF 593
+- [7.11.8.13 · Toothed edges should be left on each side of the wall, as shown in](../records/ce/ce9283600d7f374fded61dd256a211cc1d1fd649d1f64fa86c18e0f7382510a3.json) · PDF 593
+- [7.11.8.14 · Concrete in the tie-columns can be poured once the desired wall](../records/01/01b42dfbb32191b9a634f7b14d855fb57a169daeffacf17adb7958964cf99604.json) · PDF 593
+- [7.11.9 · Foundation and Plinth Construction](../records/a3/a3bc48f3a52a28b0d5f89d209b81bbb026460ddb447dcb978e4e59913f096f8e.json) · PDF 593
+- [8.1 · Introduction](../records/ff/ff7ac12aa859e5a36a405b6dc89cd9f654bd1285c967a60853612c3fbd8a976c.json) · PDF 595
+- [8.1.1 · Definitions and Notation](../records/83/836c726c45da63f1875142a3e19efe60222573d72a2b88ed6fb170c1a0370ece.json) · PDF 595
+- [8.1.1.1 · Definitions](../records/ea/eaefa97e00a9ba8aea35c557d012b9d5ed2be6bc6018eb35a05f48042c4a097b.json) · PDF 595
+- [8.1.1.2 · Notation](../records/02/024965db34592a83da64946205296e9736688e61d2dee180f01e3e44e6af2896.json) · PDF 596
+- [8.1.2 · Standard Hooks and Minimum Bend Diameters](../records/55/55e5b3ae76c7a351955aec00f308ced74292006da6c6dad1be5749b0c701fab8.json) · PDF 598
+- [8.1.2.1 · Standard hooks](../records/cb/cb8154d98b902f347f6febf3e4eaf2687d769f8282d5d1ae4ff5a3e76329ef9c.json) · PDF 598
+- [8.1.2.2 · Minimum bend diameters](../records/b2/b268b9d7aad37c7e227bab40724e9d705e86ff4d60a95441afe27e96733c5b5d.json) · PDF 599
+- [8.1.3 · Bending](../records/6d/6d1c858a0dcf91fcb703ebf6534bf9cd55bb7be4e5b2af52f971c5492d024460.json) · PDF 600
+- [8.1.3.1 · Unless otherwise permitted by the engineer, all reinforcement shall be](../records/bf/bf56c69dc40b10b168ed7f90eeca027b15d439bb3625e694057647acac842563.json) · PDF 600
+- [8.1.3.2 · Reinforcement partially embedded in concrete shall not be bent in](../records/f2/f2ebba9d3b3cd3cc51f4ef4134700c67bf9a53a64816f55623d7508b26540ffe.json) · PDF 600
+- [8.1.4 · Surface Conditions of Reinforcement](../records/6f/6f255d864d0b3cfff81c5a8266ae23a45db9ee60593f053fac168c50a17a6466.json) · PDF 600
+- [8.1.4.1 · When concrete is placed, metal reinforcement shall be free from mud,](../records/86/8638dc07ff0f9cef63c63ba26cf76f833dece7ef18c1a7afd2c1f2a785e2f0fe.json) · PDF 600
+- [8.1.4.2 · Metal reinforcement with rust, mill scale, or a combination of both,](../records/b6/b6e053031b3050c8b3106ebb5aa87e5b409378e66405b756f65202c842b7f975.json) · PDF 600
+- [8.1.5 · Placing of Reinforcement](../records/4a/4aa2124f374c97b4ab322c6511df5fd8c86002dccdd877b3e940a8f3368e361e.json) · PDF 600
+- [8.1.5.1 · Reinforcement shall be accurately placed and adequately supported](../records/28/28040fc1bed4b7bfa115f9635a84b0e995e7154d5b379f5dda2c08a5512e7dcc.json) · PDF 600
+- [8.1.5.2 · Reinforcement shall be placed within the following tolerances unless](../records/21/219485ba155d2a4b2573ea5cd865d8e375f2c098bb80ce9fec44fe22b677747b.json) · PDF 600
+- [8.1.5.3 · Welded wire reinforcement (with ASTM wire size not greater than](../records/1d/1de9ecf311c543dddec7990c3d08c33b9e8aecf3784c0881dfe85e4eae393bbf.json) · PDF 601
+- [8.1.5.4 · Welding of crossing bars shall not be permitted for assembly of](../records/5a/5a7180c12a27b634e1dae465eebd74281db734cfe23920328e14b27b98b4529a.json) · PDF 601
+- [8.1.6 · Spacing of Reinforcement](../records/99/991112a2465655d8b5d30da2dcdba8a0792d508906f206a82643d3249ff98ae1.json) · PDF 601
+- [8.1.6.1 · The minimum clear spacing between parallel bars in a layer shall be](../records/8e/8e35ceccae19d35f526ac38355a3f35a5d22f8ae47357a4572e2e4a8b97408b9.json) · PDF 601
+- [8.1.6.2 · Where parallel reinforcement is placed in two or more layers, bars in](../records/c4/c4826232b8892a574a1ed359e1f23e12f2387de478882939992b33442c7e55cf.json) · PDF 601

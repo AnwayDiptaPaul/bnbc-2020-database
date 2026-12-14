@@ -1,0 +1,1 @@
+- [Design for Flexure](../../../records/42/424bcebaad60414425e758dbd30eac2c890e8f021952869ecb26d5bf7ada64a2.json) · PDF 1236

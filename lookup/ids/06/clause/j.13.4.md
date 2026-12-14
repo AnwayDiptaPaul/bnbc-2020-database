@@ -1,0 +1,1 @@
+- [Shear-friction provision of Sec 6.4.5 shall be applied with limiting maximum](../../../records/4c/4cab4c81d6fdf52f1a726a51c32d2f1a3d9941422a754c536e68b44249aeebfb.json) · PDF 1258

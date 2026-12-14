@@ -1,0 +1,1 @@
+- [Steel strength of anchor in tension](../../../records/d5/d57f80e05de2bd83cf17528a13b456c5f7439099930a9977f536595e4ecd75a9.json) · PDF 1272

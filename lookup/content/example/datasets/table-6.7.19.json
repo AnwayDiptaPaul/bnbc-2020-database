@@ -1,0 +1,107 @@
+{
+  "label": "Table 6.7.19",
+  "pdf_page": 583,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/12/p0583.webp",
+  "columns": [
+    "grout",
+    "maximum pour height m",
+    "minimum multi-wythe clear dimension mm",
+    "minimum hollow unit dimensions mm"
+  ],
+  "rows": [
+    [
+      "fine",
+      0.3,
+      20,
+      [
+        40,
+        50
+      ]
+    ],
+    [
+      "fine",
+      1.5,
+      40,
+      [
+        40,
+        50
+      ]
+    ],
+    [
+      "fine",
+      2.4,
+      40,
+      [
+        40,
+        75
+      ]
+    ],
+    [
+      "fine",
+      3.65,
+      40,
+      [
+        45,
+        75
+      ]
+    ],
+    [
+      "fine",
+      7.3,
+      50,
+      [
+        75,
+        75
+      ]
+    ],
+    [
+      "coarse",
+      0.3,
+      40,
+      [
+        40,
+        75
+      ]
+    ],
+    [
+      "coarse",
+      1.5,
+      50,
+      [
+        60,
+        75
+      ]
+    ],
+    [
+      "coarse",
+      2.4,
+      50,
+      [
+        75,
+        75
+      ]
+    ],
+    [
+      "coarse",
+      3.65,
+      60,
+      [
+        75,
+        75
+      ]
+    ],
+    [
+      "coarse",
+      7.3,
+      75,
+      [
+        75,
+        100
+      ]
+    ]
+  ],
+  "reconciled_grid": "layout/12/p0583-grid-01.json",
+  "grid_review": "Restored grout names, the hollow-unit column, and the coarse 7.30 m row omitted by the fragment.",
+  "verification": "Read both grout groups and all paired hollow-unit dimensions."
+}

@@ -1,0 +1,36 @@
+- [6.3.47 · Empirical depth-dependent beta factor for drilled shafts in cohesionless soil](../records/b9/b9d97b0d9915a7107e18705136a3fad9dc55fb2deea6209317901b162658bca3.json) · PDF 307
+- [6.3.48 · Drilled shaft empirical SPT end bearing stress in cohesionless soil](../records/e3/e393e5d99fa43a0dc42edd2599a723cfe8d93aaaa104ff14a4603d1603b21105.json) · PDF 308
+- [6.3.49a · Cohesionless-soil drilled shaft end bearing reduction for a base over 1200 mm](../records/c3/c35a7fd5552e3f43adf72026b3854d6bb1333e9d6d0a6c0563b02a73906e5ae4.json) · PDF 308
+- [6.3.49b · Cohesionless-soil drilled shaft settlement reduction factor](../records/12/120c99f774a3fa1f0f07454dfc282a7c9793a98e0fb78141e2665ccde01a155e.json) · PDF 308
+- [6.3.50 · Drilled shaft group tip capacity in strong soil over weak soil](../records/92/9274bd05ebcd546f9f2a0d70625e50d0cab0d5486f6db6bd42b893ad5f03f69c.json) · PDF 310
+- [6.3.51 · Total participating mass for machine foundation vibration](../records/bc/bc45a0e7cf52a0d1b0e9790121548a6de656d04f4c7369c45bcbbebdcdbe48a1.json) · PDF 345
+- [6.3.52 · Machine foundation spring stiffness from a laboratory specimen](../records/b6/b61209f6c3850740ae03bb19d48b2d33dbb0fdfc15c7e1b5e832725fa0c7366f.json) · PDF 345
+- [6.3.53 · Machine foundation spring stiffness by Barkan’s method](../records/27/2726be008bbf64044f8987f0471b26fe6fc2370ca3ec24040eed8f3fb94df3b5.json) · PDF 346
+- [6.3.54 · Machine foundation spring stiffness from a plate load test in cohesive soil](../records/79/797e42ccc80d1660c7a6f939acbcfa30d01df9aadf9d422f2c0e73c297efd61f.json) · PDF 346
+- [6.3.55 · Machine foundation spring stiffness from a plate load test in cohesionless soil](../records/4d/4df1c7ce6881013866b42c2b65645a4a66e8e09aa28597322d3a2a6945594594.json) · PDF 346
+- [6.3.56 · Machine foundation spring stiffness from subgrade modulus](../records/48/48b023c13120282772923b92225e00fee2356f4c548300cc6ce242e8ebc27cda.json) · PDF 346
+- [6.3.57 · Machine foundation resonance frequency and spring stiffness test](../records/ca/ca71b55f4cd096a66b3fdf395e1661b841805a0117c2099f7079b800ef5f2e93.json) · PDF 346
+- [6.3.58 · Machine foundation damping factor from logarithmic decrement](../records/18/182e59090e6b745d94176da571a1c4d380541a40b22cf2f1502a5e767c7224f1.json) · PDF 347
+- [6.3.59 · Machine foundation damping factor from hysteresis work](../records/3a/3a39259704252a64429e123052f3c17317c7bb1cf32f9d6894131d14698e87cb.json) · PDF 347
+- [6.5.1 · Required average concrete strength from qualifying tests, first expression](../records/f4/f4805ec5246af12b83b695a5142d09edfd5ee5d40e80662d2c4a1adf0b1f26ee.json) · PDF 381
+- [6.5.2 · Required average concrete strength from qualifying tests, second expression](../records/9e/9eb695e72c17bdbfc9c74d063936b5ea0c4d5ca16064aa3cc8c4aaa422a69230.json) · PDF 381
+- [6.5.3 · Final 30-year creep strain in concrete](../records/d9/d9015a96c3a2cee0f4917ba24bfe7450d3218c7d7f9ecea9a388b462f361a08b.json) · PDF 389
+- [6.5.4 · Estimated shrinkage of symmetrically reinforced concrete](../records/0a/0a3e2fefc38fd89f4d5db0c4aa6dba399e58ea2969142399e6430b664b05eef7.json) · PDF 390
+- [6.6.1 · Effective moment of inertia for immediate deflection](../records/d6/d6ac94aef06b9b5bb5b3519aa64e43f09616f51487f4dafaf2c85e08d5a509bc.json) · PDF 433
+- [6.6.2 · Cracking moment for the effective moment of inertia](../records/c8/c89e5aa3c0864c3c2004e06bc4022c5bcf968c80aec5112b69abf81f11a7fc8a.json) · PDF 433
+- [6.6.3 · Modulus of rupture for the cracking moment](../records/db/db68b3245be3a57ff695ed2fddb5bc80cd11ce081de40a35c28c3c0da2b3c0c3.json) · PDF 433
+- [6.6.4 · Additional long-term deflection factor](../records/85/85a6382937c7d9cf43a79d4b05ef7d5c268cb96614b972ab4c815c05dcb4a708.json) · PDF 434
+- [6.6.5 · Minimum two-way slab thickness for intermediate beam stiffness](../records/e4/e48c73a8ff8181c2bf29ec36b5b4c3acefeb40cf94ed94895e5b97529aa9c66e.json) · PDF 436
+- [6.6.6 · Minimum two-way slab thickness for high beam stiffness](../records/1a/1a84ad21af6e7ddface681e649425da99c9c14737924b913f4d5aa791fd578ce.json) · PDF 436
+- [6.6.7 · Equivalent rectangular concrete compression stress-block factor beta one](../records/0d/0ddcf60b8e41a453fc4e247f3a5a32dbe7a481de97a553ea3cb64eb57a505fde.json) · PDF 438
+- [6.6.8 · Maximum design axial strength of spirally reinforced or composite concrete colum](../records/67/672337d1bd1f1fbeb0bb43e557e26aa61504d70120ad8333b31665247b76857f.json) · PDF 439
+- [6.6.9 · Maximum design axial strength of tied nonprestressed concrete columns](../records/7f/7f8f3653ab3837d9f5c82c8e87b9c502c2079ad4f50bccab3b83c30efff7752a.json) · PDF 439
+- [6.6.10a · Minimum flexural reinforcement area for a concrete beam](../records/b5/b538914e52182a513d5b0b7c99b9a965b9290f2a4f8024854be4bdd8fcea1c8d.json) · PDF 440
+- [6.6.10b · Companion minimum flexural reinforcement area for concrete members](../records/d8/d88fe86fb7f28c2e63d9b647d9e074700c975db7ec7686f1bf51ed774499c550.json) · PDF 440
+- [6.6.11 · Maximum flexural reinforcement spacing nearest the tension face](../records/10/100ea2c012fb48eb7e15a9d37f4ef261faca6dfb99ff4ff2a08e2b7f8c9dd685.json) · PDF 441
+- [6.6.12 · Minimum volumetric spiral reinforcement in compression members](../records/b4/b4f9074d68c6c47babb6b7ba0b06bf74f0208d0bc343891496e4b0fbfcdc0fa8.json) · PDF 443
+- [6.6.13 · Slenderness limit for an unbraced concrete compression member](../records/c5/c5d319c949eacdfa1c76dc87341407851a07aed896d51ebe72947c5485174086.json) · PDF 443
+- [6.6.14 · Slenderness limit for a braced concrete compression member](../records/78/78df76adb49058b19455bef6d1feb2ab4c4318212142a29c02a5b82eaec34974.json) · PDF 443
+- [6.6.15 · Alternative concrete compression-member inertia for elastic second-order analysi](../records/63/6359e64d93fb07c5f2efcf7638fda27e47a22be38e02af257756770b7e4ac1dd.json) · PDF 445
+- [6.6.16 · Alternative concrete flexural-member inertia for elastic second-order analysis](../records/e1/e1e4d7e53d37806849b944d0d129d64e37bb0333b895abdae58f04ecf1f5304f.json) · PDF 446
+- [6.6.17 · Story stability index for classifying a concrete frame as nonsway](../records/5f/5fbdf119368f1f53b18a626d8c4e5fb2266824bd1b9db60c4aa217856eb2ff06.json) · PDF 446

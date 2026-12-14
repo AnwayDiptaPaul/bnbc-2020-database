@@ -1,0 +1,263 @@
+{
+  "bbox": [
+    444.36258,
+    264.2216,
+    486.0751,
+    274.1816
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 15,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.197:at:pdf-0880-line-0015",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.197",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.197",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 880,
+  "raw_line_sha256": "b2eaf8de2013acf96cf02cba88e29f9ab89d817b31bfe8f341f2422992ea367a",
+  "raw_page": "raw/part-06/page-0880.json",
+  "raw_page_sha256": "faec3235f76b2d2f3b382f33d8d1dacff198caaab83c93fe38d479f7cb81099c",
+  "raw_text": "(6.10.197)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99759,
+        165.2217,
+        279.83919,
+        175.1817
+      ],
+      "line": 9,
+      "text": "Other limits apply for specific criteria."
+    },
+    {
+      "bbox": [
+        125.99742,
+        182.49318,
+        341.71639,
+        192.8217
+      ],
+      "line": 10,
+      "text": "10.11.1.3 Concentrated force distributed transversely"
+    },
+    {
+      "bbox": [
+        125.99842,
+        200.3817,
+        269.6597,
+        210.3417
+      ],
+      "line": 11,
+      "text": "10.11.1.3.1 Criterion for round HSS"
+    },
+    {
+      "bbox": [
+        125.99842,
+        217.9017,
+        485.97481,
+        227.8617
+      ],
+      "line": 12,
+      "text": "When a concentrated force is distributed transversely to the axis of the HSS the design"
+    },
+    {
+      "bbox": [
+        125.99842,
+        230.1417,
+        485.9189,
+        240.1017
+      ],
+      "line": 13,
+      "text": "strength, and the allowable strength, , for the limit state of local yielding shall"
+    },
+    {
+      "bbox": [
+        125.98844,
+        241.1907,
+        322.87588,
+        252.1107
+      ],
+      "line": 14,
+      "text": "be determ{inJe(cid:11)d as follows: J(cid:11)⁄Ω"
+    },
+    {
+      "bbox": [
+        444.36258,
+        264.2216,
+        486.0751,
+        274.1816
+      ],
+      "line": 15,
+      "text": "(6.10.197)"
+    },
+    {
+      "bbox": [
+        238.19972,
+        270.7706,
+        242.56864,
+        278.3306
+      ],
+      "line": 16,
+      "text": "(cid:21)"
+    },
+    {
+      "bbox": [
+        198.00024,
+        275.1506,
+        351.80777,
+        286.1906
+      ],
+      "line": 17,
+      "text": "J(cid:11) = %(cid:18) Î5.5/(1−0.81(cid:22)M/(cid:30))ÏI(cid:8)"
+    },
+    {
+      "bbox": [
+        241.19867,
+        287.7416,
+        357.91005,
+        297.7016
+      ],
+      "line": 18,
+      "text": "(LRFD) (ASD)"
+    },
+    {
+      "bbox": [
+        197.99901,
+        299.1506,
+        328.99933,
+        309.7106
+      ],
+      "line": 19,
+      "text": "{ =0.90 Ω=1.67"
+    },
+    {
+      "bbox": [
+        125.99308,
+        319.4216,
+        407.37714,
+        329.3816
+      ],
+      "line": 20,
+      "text": "Where, the Equations for is given in Sec 10.11.2.2 (Eq. 6.10.209)."
+    },
+    {
+      "bbox": [
+        229.07973,
+        330.8306,
+        240.44709,
+        341.3906
+      ],
+      "line": 21,
+      "text": "I(cid:8)"
+    },
+    {
+      "bbox": [
+        125.99696,
+        341.7416,
+        274.842,
+        351.7016
+      ],
+      "line": 22,
+      "text": "Additional limits of applicability are:"
+    },
+    {
+      "bbox": [
+        333.84009,
+        359.9816,
+        336.32536,
+        369.9416
+      ],
+      "line": 23,
+      "text": "."
+    },
+    {
+      "bbox": [
+        254.27765,
+        371.0306,
+        333.91859,
+        381.9506
+      ],
+      "line": 24,
+      "text": "0.2ž(cid:22)(cid:14)⁄(cid:30) —1.0"
+    },
+    {
+      "bbox": [
+        143.99449,
+        379.5416,
+        220.20759,
+        389.5016
+      ],
+      "line": 25,
+      "text": "For T-connections:"
+    },
+    {
+      "bbox": [
+        272.52063,
+        390.5906,
+        315.68072,
+        401.5106
+      ],
+      "line": 26,
+      "text": "(cid:30)⁄(cid:18) —50"
+    },
+    {
+      "bbox": [
+        143.99629,
+        397.9016,
+        234.72968,
+        407.8616
+      ],
+      "line": 27,
+      "text": "For cross-connections:"
+    },
+    {
+      "bbox": [
+        272.51991,
+        408.9506,
+        315.68,
+        419.8706
+      ],
+      "line": 28,
+      "text": "(cid:30)⁄(cid:18) —40"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0880-l0015-5df1bc4088c9.png",
+    "pdf_page": 880,
+    "pixel_bbox": [
+      367,
+      720,
+      1506,
+      871
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "8435a1dbfbc17c78b4777987815cd45300b58934a2224feb2d5f27cabca107f6",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    240.2216,
+    501.84,
+    290.1816
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.11.1.3.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

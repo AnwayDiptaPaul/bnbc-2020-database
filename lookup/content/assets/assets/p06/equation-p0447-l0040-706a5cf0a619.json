@@ -1,0 +1,303 @@
+{
+  "bbox": [
+    299.0404,
+    493.4305,
+    450.14084,
+    503.9905
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 40,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.6.24:at:pdf-0447-line-0040",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.6.24",
+  "official_reference_id": "bnbc:2020:p06:equation:6.6.24",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 447,
+  "raw_line_sha256": "02a96be64f373ff34bc4d68a6d963b13a9b3a7360773ca660032d9fc2f8c262a",
+  "raw_page": "raw/part-06/page-0447.json",
+  "raw_page_sha256": "21d15b5651b304750222485ffc5bd5f5c53bed55ca6e92847f85c235911f5a01",
+  "raw_text": "ℎ (6.6.24)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        266.7604,
+        394.9106,
+        450.14054,
+        405.4706
+      ],
+      "line": 30,
+      "text": "¹Ð (6.6.23)"
+    },
+    {
+      "bbox": [
+        197.99869,
+        403.07348,
+        265.04895,
+        413.63348
+      ],
+      "line": 31,
+      "text": "(cid:1)f =0.6+0.4"
+    },
+    {
+      "bbox": [
+        266.7599,
+        408.38948,
+        276.56276,
+        415.9682
+      ],
+      "line": 32,
+      "text": "¹ë"
+    },
+    {
+      "bbox": [
+        125.99805,
+        413.8705,
+        486.02571,
+        424.4306
+      ],
+      "line": 33,
+      "text": "Where, is positive if the column is bent in single curvature, and negative if"
+    },
+    {
+      "bbox": [
+        125.99922,
+        421.67348,
+        485.98016,
+        437.3905
+      ],
+      "line": 34,
+      "text": "the mem p be(cid:28)r ⁄ p is qbent in double curvature. For members with transverse loads between"
+    },
+    {
+      "bbox": [
+        125.99922,
+        439.9105,
+        270.2083,
+        450.4705
+      ],
+      "line": 35,
+      "text": "supports, shall be taken as 1.0."
+    },
+    {
+      "bbox": [
+        166.79955,
+        448.07338,
+        179.61476,
+        458.63338
+      ],
+      "line": 36,
+      "text": "(cid:1)f"
+    },
+    {
+      "bbox": [
+        125.99922,
+        459.06423,
+        480.55392,
+        470.75324
+      ],
+      "line": 37,
+      "text": "6.3.10.6.5 Factored moment, M , about each axis separately, in Equation 6.6.18"
+    },
+    {
+      "bbox": [
+        275.5199,
+        465.88797,
+        278.92276,
+        472.70597
+      ],
+      "line": 38,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        125.99892,
+        474.4705,
+        238.88883,
+        485.0305
+      ],
+      "line": 39,
+      "text": "shall not be taken less than"
+    },
+    {
+      "bbox": [
+        299.0404,
+        493.4305,
+        450.14084,
+        503.9905
+      ],
+      "line": 40,
+      "text": "ℎ (6.6.24)"
+    },
+    {
+      "bbox": [
+        197.99974,
+        501.23338,
+        308.69442,
+        512.15338
+      ],
+      "line": 41,
+      "text": "pq,fgh =Žk(15+0.03 )"
+    },
+    {
+      "bbox": [
+        125.9987,
+        512.3905,
+        486.1148,
+        522.9505
+      ],
+      "line": 42,
+      "text": "Where, is in mm and in N. For members in which exceeds , the value"
+    },
+    {
+      "bbox": [
+        125.99736,
+        520.55338,
+        486.10394,
+        536.0305
+      ],
+      "line": 43,
+      "text": "of in ℎ Equation 6.6.2 Ž 3k shall either be taken equal to p 1q.0,f, gohr shall be p baqsed on the"
+    },
+    {
+      "bbox": [
+        125.99873,
+        533.63338,
+        314.75478,
+        548.9905
+      ],
+      "line": 44,
+      "text": "rati (cid:1) of of the computed end moments, ."
+    },
+    {
+      "bbox": [
+        280.32033,
+        546.23338,
+        311.80863,
+        557.15338
+      ],
+      "line": 45,
+      "text": "p(cid:28)⁄pq"
+    },
+    {
+      "bbox": [
+        125.9981,
+        557.3905,
+        361.65271,
+        567.9505
+      ],
+      "line": 46,
+      "text": "6.3.10.7 Procedure for moment magnification - Sway"
+    },
+    {
+      "bbox": [
+        125.99811,
+        576.4705,
+        485.87979,
+        587.0305
+      ],
+      "line": 47,
+      "text": "Moments and at the ends of an individual compression member shall be"
+    },
+    {
+      "bbox": [
+        126.00011,
+        589.4305,
+        160.21471,
+        599.9905
+      ],
+      "line": 48,
+      "text": "taken as"
+    },
+    {
+      "bbox": [
+        170.39859,
+        584.63338,
+        220.48948,
+        595.19338
+      ],
+      "line": 49,
+      "text": "p(cid:28) pq"
+    },
+    {
+      "bbox": [
+        416.75987,
+        607.6705,
+        450.14058,
+        618.2305
+      ],
+      "line": 50,
+      "text": "(6.6.25)"
+    },
+    {
+      "bbox": [
+        198.00005,
+        615.83338,
+        284.21446,
+        626.39338
+      ],
+      "line": 51,
+      "text": "p(cid:28) =p(cid:28)h(cid:4)+¢(cid:4)p(cid:28)(cid:4)"
+    },
+    {
+      "bbox": [
+        416.76062,
+        632.0305,
+        450.14094,
+        642.5905
+      ],
+      "line": 52,
+      "text": "(6.6.26)"
+    },
+    {
+      "bbox": [
+        197.9993,
+        640.19338,
+        284.93484,
+        650.75338
+      ],
+      "line": 53,
+      "text": "pq =pqh(cid:4)+¢(cid:4)pq(cid:4)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0447-l0040-706a5cf0a619.png",
+    "pdf_page": 447,
+    "pixel_bbox": [
+      367,
+      1408,
+      1506,
+      1560
+    ],
+    "pixels": [
+      1139,
+      152
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "fd3d2276dd8e631c955604fadb57eba3bcbe298fb39eca19019d4712fb549788",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    469.4305,
+    501.84,
+    519.9905
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.3.10.6.5"
+  ],
+  "transcription_status": "not_transcribed"
+}

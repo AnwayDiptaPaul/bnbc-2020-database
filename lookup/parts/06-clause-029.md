@@ -1,0 +1,36 @@
+- [6.3.7.3 · Minimum area of flexural tension reinforcement, , shall conform to](../records/5c/5c2853e5125c46a53ebac171c12f90a832d7a25c990640fbb0598316c11adeb0.json) · PDF 442
+- [6.3.7.4 · Minimum horizontal and vertical reinforcement in the side faces of deep](../records/46/46a77ce6b34684a4df6fd8d2b6cc319145d5db52b96aa8a4ee0a03708e26760c.json) · PDF 442
+- [6.3.8 · Design Dimensions for Compression Members](../records/77/7700def073eb2b68d4ee9023d142e3b87ff37630a5393c57da6219765abf1689.json) · PDF 442
+- [6.3.8.1 · Isolated compression member with multiple spirals](../records/50/50f128a2783d819afcfe3d77c8fc3d6f2b34a4c15135ea2f0a50ae78bb4a4430.json) · PDF 442
+- [6.3.8.2 · Monolithically built compression member with wall](../records/f1/f1cfce4f74363fbb62e042d01533e058a4d654af0ea45f8921231db954aea94c.json) · PDF 442
+- [6.3.8.3 · Equivalent circular compression member replacing other shapes](../records/2d/2dbb409d1a5c6f37e63410b5e732908b52e42dc470fd2a27368440d01a8b3bb2.json) · PDF 442
+- [6.3.8.4 · Limits of section](../records/8a/8aa79ff9ecf21e4456256b70ec6be09e623e6c9d62f726b3aa665aee469ca90e.json) · PDF 442
+- [6.3.9 · Limits of Reinforcement for Compression Members](../records/dc/dc3f494d2cf41c28d7c6ed3a6ef0b48c1bd50fbe47784d3244244faace932d7a.json) · PDF 443
+- [6.3.9.1 · For noncomposite compression members, the area of longitudinal](../records/67/67c455e643e2b2e40e4dcf20bad654a72f239db8a1b03561305865a56fb89545.json) · PDF 443
+- [6.3.9.2 · Minimum number of longitudinal bars in compression members shall be 4](../records/a6/a62eef6e2b4af34dbfa11ba9adf4dcdc42d26190d0e7fd4c81d4b5681da0051e.json) · PDF 443
+- [6.3.9.3 · Volumetric spiral reinforcement ratio, , shall be not less than the value](../records/75/75c337d3efb437b7cee524bb11711dd28f135d645e8eb9fa5936579fdc4d7b03.json) · PDF 443
+- [6.3.10 · Slenderness Effects in Compression Members](../records/e7/e72afbc74de5706b1b0b2481c68d8ef90fc29535cb33ca73d79371df7938f186.json) · PDF 443
+- [6.3.10.1 · Slenderness effects shall be permitted to be neglected in the following](../records/c7/c7d38567f5ee2cc29c891b00cc9dd6ddbb0b4c4ad14ec226379c8e216188092a.json) · PDF 443
+- [6.3.10.1.1 · The unsupported length of a compression member, l , shall be taken as](../records/cb/cb497a3985bcfc76f4035dbd56ac1507fea86bb844c673c87c43bc93c37015f1.json) · PDF 444
+- [6.3.10.1.2 · It shall be permitted to take the radius of gyration, requal to 0.30 times](../records/3f/3f5da923868a2653c126b6a0dbb552b1fb02502120dbdfaf20bf5229b9d91425.json) · PDF 444
+- [6.3.10.2 · When slenderness effects are not neglected as permitted by Sec 6.3.10.1,](../records/9c/9cfb332dc56cd337ef228d1028eeaf6378fd77cb5bde9816ef146c385da0451c.json) · PDF 444
+- [6.3.10.2.1 · Total moment including second-order effects in compression members,](../records/50/50fa7b0d9ec78fb608b7c2553a1b1e27d701aebc75067568866f89f969867fc9.json) · PDF 445
+- [6.3.10.2.2 · Second-order effects shall be considered along the length of](../records/ae/aef3302ddabc98aff9b6dcf20ec86c9654e9c7f5135cd6dca42853040fa50f38.json) · PDF 445
+- [6.3.10.3 · Nonlinear second-order analysis](../records/01/01d1f11a38e08da9709b136d68129b7d8987981bb89d3d695444d993772c0e0e.json) · PDF 445
+- [6.3.10.4 · Elastic second-order analysis](../records/21/219f11f9c662a893b1c778a0ff9ad6a7b21174501bde5d826146498d7f6c2a2e.json) · PDF 445
+- [6.3.10.4.1 · It shall be permitted to use the following properties for the members in](../records/70/70dcf68ed169ec32058dd0c5adf510bb960cbc7b70dae804133a120ac2d26109.json) · PDF 445
+- [6.3.10.4.2 · When sustained lateral loads are present, I for compression members](../records/ad/ad6d78ae510c53669ba01ef9647acea7229f8a97a18f18ce55d66f03eb336510.json) · PDF 446
+- [6.3.10.5 · Procedure for moment magnification](../records/96/96b370c7ba628b8bec24c7bc5864c3c73d92951f8512a42b74acce1517c9d15b.json) · PDF 446
+- [6.3.10.5.1 · A column in a structure shall be permitted to be assumed as nonsway if](../records/64/64a3093cc91664eaec7abe7c6b90e96a72ec4940a6f140861d6304d367b34dcc.json) · PDF 446
+- [6.3.10.5.2 · A story within a structure is permitted to be assumed as nonsway, if:](../records/1d/1d10573e09e78074754e827ad42cc34809a6e80bda27ced423f5a3903a49e239.json) · PDF 446
+- [6.3.10.6 · Procedure for moment magnification - nonsway](../records/52/5269dcf0e65ef73147ec17698f80cd088c48a090420c219e302b0029c633c4bd.json) · PDF 446
+- [6.3.10.6.1 · EI shall be taken as](../records/7b/7b7e20a7149b2283a14391f5c99e1841df2bcc5e773177e90ea9f91fd957a1b3.json) · PDF 447
+- [6.3.10.6.2 · The term  shall be taken as the ratio of maximum factored axial](../records/e1/e1c9e166a1808be44f02632d0661f9514df4acab71ae946ede90b13a4d97ae1d.json) · PDF 447
+- [6.3.10.6.3 · The effective length factor, k shall be permitted to be taken as 1.0.](../records/61/6105e7bd16aa375ffc50736c71b078e843b406e2ad7af7bcedf6a930090115aa.json) · PDF 447
+- [6.3.10.6.4 · For members with no transverse load between supports, C shall be](../records/c0/c0f3c2dbf04df315883414322b7dacf950d93941597a2340441ceba5a66ebea0.json) · PDF 447
+- [6.3.10.6.5 · Factored moment, M , about each axis separately, in Equation 6.6.18](../records/5e/5e034d60eec28fa80983f7b6380c2d496f431e57c31f9cbe74ef14f2150b9432.json) · PDF 447
+- [6.3.10.7 · Procedure for moment magnification - Sway](../records/26/264e60c990fe0a89508964ef592897f32780c01dfdbfb128a9d55bcf3b4df619.json) · PDF 447
+- [6.3.10.7.1 · Flexural members shall be designed for the total magnified end](../records/c8/c80b6c31f9c0f624bb3b9a026317c0dbf7cc4587179ee87ce42395237d750ca9.json) · PDF 448
+- [6.3.10.7.2 · The values of E c and I given in Sec 6.3.10.4 shall be used for](../records/f8/f8d099365354da4a041cd720aa51d8d8dd1dadf1d61be52e876190998a0ee596.json) · PDF 448
+- [6.3.10.7.3 · The moment magnifier  shall be calculated as](../records/ab/ab761844d8a93d76029018f743f8500351a7120a5b0fed3401dda8d2635a3a5f.json) · PDF 448
+- [6.3.10.7.4 · Alternatively, it shall be permitted to calculate  as](../records/4a/4adfe95c63de89f338bad4b3f9380fd0ba712bbe27df94676025358200e86310.json) · PDF 448

@@ -1,0 +1,458 @@
+{
+  "bbox": [
+    125.99946,
+    544.4215,
+    485.95705,
+    554.3815
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 37,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.G.2:at:pdf-1204-line-0037-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.G.2",
+  "official_reference_id": "bnbc:2020:p06:table:6.G.2",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1204,
+  "raw_line_sha256": "c70330c5dc4e0da2f6ce9d62ee23da71e0cae559cdd98de8a6e0ad931dfb4ef2",
+  "raw_page": "raw/part-06/page-1204.json",
+  "raw_page_sha256": "b9fcbdb32e5bb7d7c0d9e3e9e83f3968af293f45070eee70c170388d8199714e",
+  "raw_text": "Table 6.G.2: Values of Coefficient of Horizontal Soil Stress, (after Kulhawy,1984)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p1204-l0037-ec96b19299db.png",
+    "pdf_page": 1204,
+    "pixel_bbox": [
+      361,
+      1579,
+      1506,
+      1914
+    ],
+    "pixels": [
+      1145,
+      335
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "e73cf6d75d3f2443f3a4d2ef94609622ddde6a80cab0fc42d84bc27b7f4eb09c",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    526.4215,
+    501.84,
+    637.7015
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:G:clause:G.3"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.99984,
+        527.2615,
+        137.59003,
+        537.2215
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        140.15954,
+        526.4215,
+        169.47123,
+        537.2215
+      ],
+      "text": "vari(cid:27)o(cid:10)us"
+    },
+    {
+      "bbox": [
+        171.96428,
+        527.2615,
+        206.98261,
+        537.2215
+      ],
+      "text": "interface"
+    },
+    {
+      "bbox": [
+        209.52897,
+        527.2615,
+        251.20776,
+        537.2215
+      ],
+      "text": "conditions"
+    },
+    {
+      "bbox": [
+        253.70081,
+        527.2615,
+        265.91482,
+        537.2215
+      ],
+      "text": "are"
+    },
+    {
+      "bbox": [
+        268.46128,
+        527.2615,
+        294.4323,
+        537.2215
+      ],
+      "text": "shown"
+    },
+    {
+      "bbox": [
+        296.9021,
+        527.2615,
+        304.75284,
+        537.2215
+      ],
+      "text": "in"
+    },
+    {
+      "bbox": [
+        307.22254,
+        527.2615,
+        330.12067,
+        537.2215
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        332.66652,
+        527.2615,
+        357.47232,
+        537.2215
+      ],
+      "text": "6.G.3."
+    },
+    {
+      "bbox": [
+        475.5694,
+        526.4215,
+        480.91769,
+        532.92058
+      ],
+      "text": "(cid:29)"
+    },
+    {
+      "bbox": [
+        125.99946,
+        544.4215,
+        150.33743,
+        554.3815
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.88388,
+        544.4215,
+        178.99474,
+        554.3815
+      ],
+      "text": "6.G.2:"
+    },
+    {
+      "bbox": [
+        181.56454,
+        544.4215,
+        210.3958,
+        554.3815
+      ],
+      "text": "Values"
+    },
+    {
+      "bbox": [
+        212.88895,
+        544.4215,
+        221.23944,
+        554.3815
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        223.80925,
+        544.4215,
+        270.3279,
+        554.3815
+      ],
+      "text": "Coefficient"
+    },
+    {
+      "bbox": [
+        272.89771,
+        544.4215,
+        281.2482,
+        554.3815
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        283.818,
+        544.4215,
+        330.02631,
+        554.3815
+      ],
+      "text": "Horizontal"
+    },
+    {
+      "bbox": [
+        332.54632,
+        544.4215,
+        348.63351,
+        554.3815
+      ],
+      "text": "Soil"
+    },
+    {
+      "bbox": [
+        351.15352,
+        544.4215,
+        378.95948,
+        554.3815
+      ],
+      "text": "Stress,"
+    },
+    {
+      "bbox": [
+        394.92053,
+        544.4215,
+        418.77495,
+        554.3815
+      ],
+      "text": "(after"
+    },
+    {
+      "bbox": [
+        421.32131,
+        544.4215,
+        485.95705,
+        554.3815
+      ],
+      "text": "Kulhawy,1984)"
+    },
+    {
+      "bbox": [
+        381.60588,
+        552.12058,
+        392.76755,
+        562.08058
+      ],
+      "text": "\"#"
+    },
+    {
+      "bbox": [
+        139.67343,
+        561.2215,
+        188.53045,
+        571.1815
+      ],
+      "text": "Installation"
+    },
+    {
+      "bbox": [
+        191.16333,
+        561.2215,
+        223.21134,
+        571.1815
+      ],
+      "text": "method"
+    },
+    {
+      "bbox": [
+        371.0399,
+        568.92058,
+        399.16809,
+        578.88058
+      ],
+      "text": "\"#/\"%"
+    },
+    {
+      "bbox": [
+        139.5599,
+        576.9415,
+        167.21458,
+        586.9015
+      ],
+      "text": "Driven"
+    },
+    {
+      "bbox": [
+        169.67939,
+        576.9415,
+        191.13709,
+        586.9015
+      ],
+      "text": "piles,"
+    },
+    {
+      "bbox": [
+        193.69202,
+        576.9415,
+        213.58989,
+        586.9015
+      ],
+      "text": "large"
+    },
+    {
+      "bbox": [
+        216.13625,
+        576.9415,
+        268.94824,
+        586.9015
+      ],
+      "text": "displacement"
+    },
+    {
+      "bbox": [
+        378.60585,
+        576.9415,
+        391.85651,
+        586.9015
+      ],
+      "text": "1-2"
+    },
+    {
+      "bbox": [
+        139.5599,
+        592.7815,
+        167.21458,
+        602.7415
+      ],
+      "text": "Driven"
+    },
+    {
+      "bbox": [
+        169.67939,
+        592.7815,
+        191.13709,
+        602.7415
+      ],
+      "text": "piles,"
+    },
+    {
+      "bbox": [
+        193.69202,
+        592.7815,
+        215.29971,
+        602.7415
+      ],
+      "text": "small"
+    },
+    {
+      "bbox": [
+        217.81971,
+        592.7815,
+        270.63181,
+        602.7415
+      ],
+      "text": "displacement"
+    },
+    {
+      "bbox": [
+        366.1266,
+        592.7815,
+        404.45802,
+        602.7415
+      ],
+      "text": "0.75-1.75"
+    },
+    {
+      "bbox": [
+        139.5599,
+        608.2615,
+        164.09095,
+        618.2215
+      ],
+      "text": "Bored"
+    },
+    {
+      "bbox": [
+        166.56065,
+        608.2615,
+        180.89141,
+        618.2215
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        183.48108,
+        608.2615,
+        234.4632,
+        618.2215
+      ],
+      "text": "cast-in-place"
+    },
+    {
+      "bbox": [
+        237.00466,
+        608.2615,
+        255.88427,
+        618.2215
+      ],
+      "text": "piles"
+    },
+    {
+      "bbox": [
+        368.64681,
+        608.2615,
+        402.05809,
+        618.2215
+      ],
+      "text": "0.71-1.0"
+    },
+    {
+      "bbox": [
+        139.5599,
+        623.7415,
+        162.89806,
+        633.7015
+      ],
+      "text": "Jetted"
+    },
+    {
+      "bbox": [
+        165.48284,
+        623.7415,
+        184.36224,
+        633.7015
+      ],
+      "text": "piles"
+    },
+    {
+      "bbox": [
+        371.16601,
+        623.7415,
+        399.5372,
+        633.7015
+      ],
+      "text": "0.5-0.7"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

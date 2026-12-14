@@ -1,0 +1,42 @@
+# bnbc-part-04
+
+- [Doors on ramps shall not be opened on sloping surface shall be complied with](../records/75/7501a612a67fad5582d760fad5c1a220881513b3ee14b02b55be4f8062a3e0e2.json) · `bnbc:2020:p04:chapter:3:clause:3.11.8`
+- [Doorways](../records/56/564f522fd98270dbb21674c7ab82e863e792703d73ebe406bb12f1762144e508.json) · `bnbc:2020:p04:chapter:3:clause:3.9`
+- [Down Comer](../records/ae/aeed5d69c2f7527cc26d19b8ca29f220a207911582a7117677b408c0c47dc89e.json) · `bnbc:2020:p04:chapter:4:clause:4.2.5`
+- [Drenchers](../records/64/64dcb31f707777aa298665f9a7e61dacbe42f2e3f8230555f1bd303ec187eed6.json) · `bnbc:2020:p04:chapter:4:clause:4.2.8`
+- [Dry chemical extinguishing system](../records/01/01a711619b7420e45bf434a678bccc6f89437b5a943adaa1871cafd7edf3245d.json) · `bnbc:2020:p04:chapter:4:clause:4.3.1.6`
+- [Dry powder installation](../records/49/498b13686f026f63b4314665cc6780c29fbab89256f6131d27315b4730bb75ac.json) · `bnbc:2020:p04:chapter:4:clause:4.3.1.4`
+- [Dry Riser System](../records/1c/1c711578ca292116aa945f88109f1fc8c070a8e3a9205975677ab3cb94ec1d57.json) · `bnbc:2020:p04:chapter:4:clause:4.2.9`
+- [Each floor shall be separated as zone for the purpose of alarm annunciation.](../records/45/455f1350cd53a4c578fb191c91d1d167f978d4fad29e324ebb542d1ba981eb92.json) · `bnbc:2020:p04:chapter:4:clause:4.6.2.2`
+- [Each sprinkler shall serve a maximum ceiling area specified in Table 4.4.7 for](../records/e0/e00cb3bb0185fd3a441201a06352cf7a32d0035a9b2663b2ee1c52386eab7c3a.json) · `bnbc:2020:p04:chapter:4:clause:4.2.10.3`
+- [English Text of Instructions](../records/5a/5a5ed238f5aef44870f9a859af992e9b3d3da28ded5d2fb80e4486f755cce6f9.json) · `bnbc:2020:p04:appendix:A:clause:A.10`
+- [Explosion relief vents may be provided with open or unobstructed vents,](../records/80/808284932dc50ae6a16363ddffc3361a2d19e26cca2d1aae94621a9d76069bb7.json) · `bnbc:2020:p04:appendix:B:clause:B.3.12`
+- [Extinguishing agents can be water, dry sand, ash, inert gas, dry chemical, and](../records/23/230bed3257ba0031aa6988fd0de9c49cbbd277336a977fe2629c3a7a9519b6b3.json) · `bnbc:2020:p04:chapter:4:clause:4.1.1`
+- [Figure 4.4.1 Figure 4.4.1 Typical diagram for standpipe and hose system connected directly to](../records/10/104b53b0df4b0a19074c1464b52d6c8fb360f4ec0bf22c5365d82e584f8578c9.json) · `bnbc:2020:p04:figure:4.4.1:at:pdf-0050-line-0014-char-0000`
+- [Figure 4.4.2 Figure 4.4.2 Typical diagram showing required static head of gravity roof tank with](../records/da/da8757afb3bf43f19ec83fa3944b0dc370d4757a0920a1cabb6ec156c5a28cbf.json) · `bnbc:2020:p04:figure:4.4.2:at:pdf-0051-line-0020-char-0000`
+- [Fixed Installation Other Than Water](../records/f7/f78315e499867d8252026d99a90a3acf44916295016a81df188f5cae59f60d1d.json) · `bnbc:2020:p04:chapter:4:clause:4.3`
+- [Fixed Seats](../records/fe/fe0858698a1d156793845071ae7cca03dcfe14360c4baec63b5de350f43b0099.json) · `bnbc:2020:p04:chapter:3:clause:3.5.2`
+- [Flame Detectors](../records/17/175725132f4ff4228a64157955b2d5afe79d8eddeaaee123b31e8b17dca1090e.json) · `bnbc:2020:p04:appendix:C:clause:C.2.2`
+- [Foam installation](../records/f0/f0d725dcb789c08a412a9926f6c58a9de617ed11b0ca38b1c2d916ca011c62ab.json) · `bnbc:2020:p04:chapter:4:clause:4.3.1.2`
+- [For equivalent explosion pressure release, larger closed vents will be required](../records/7f/7f71eba44632d015d2ccba71c51639dbcc00ddfb00a6a9c348bf987975368831.json) · `bnbc:2020:p04:appendix:B:clause:B.3.19`
+- [For personal safety during approach with extinguishing equipment it shall be](../records/a2/a237588c2a9b6d3a7a334a242c2c3c02fbcf86afb3d011503921a42fb5d1ea45.json) · `bnbc:2020:p04:chapter:4:clause:4.4.9`
+- [For rows of seating served by an aisle or doorway at only one end of the row,](../records/84/843dff02265c5e19a7b05fb8dc08e22932e067c9241c9c2c8e6733fa18f456aa.json) · `bnbc:2020:p04:chapter:3:clause:3.8.6`
+- [Gaseous installation](../records/42/42c1ba1ed52d1071f0db088cccb506c7d03244a19f694446f83385e614061670.json) · `bnbc:2020:p04:chapter:4:clause:4.3.1.5`
+- [General](../records/f9/f9cc1558cfc31b1570a564b1f74098cb9f0c0d77f10f8ca645ba7196c44b1f21.json) · `bnbc:2020:p04:appendix:C:clause:C.1`
+- [General](../records/b4/b46b4765608eff6f6aa5c0698128d0d0e635cfe92c927a302581ddd8ec7c45d6.json) · `bnbc:2020:p04:chapter:4:clause:4.3.1.1`
+- [General Requirements](../records/04/04da7310378617b65869a3f62e6f9a7c8fa90c13c92253f2ade4a8b59a90fb49.json) · `bnbc:2020:p04:chapter:1:clause:1.3`
+- [General Requirements](../records/c2/c2c6f303f4005a5b7c7cc840e219fe5c6a2096340bd384a8e2d99742fba46759.json) · `bnbc:2020:p04:chapter:3:clause:3.3`
+- [Glazing Assemblies](../records/f6/f66e73a93258eca63f6e273f5a1bb1100d898e14069d6d416ac04b616d0e436e.json) · `bnbc:2020:p04:chapter:2:clause:2.9`
+- [Guards and handrails shall be provided on both sides of ramps having slope](../records/d1/d12190d8839bef8a87d9a456fdfdb136ddc80643cae54ce57ae8033cadd46a93.json) · `bnbc:2020:p04:chapter:3:clause:3.11.4`
+- [Handrails height on stair shall be not less than 860 mm and not more than 960](../records/35/352559e3c2e144e01d132457521891d60aa3e750f0b438929f2b985ef46aa0a1.json) · `bnbc:2020:p04:chapter:3:clause:3.10.4`
+- [Heat Detectors](../records/f0/f00395da995dc0f1de630ae328e9391d17b6b1268bdfd7fb719f59ec9ff82e03.json) · `bnbc:2020:p04:appendix:C:clause:C.2.1`
+- [Height and Area Limitations](../records/91/91d171bf5b0b5e13f281904a120e05047bd6d2b76355e58f644c1c09a3ea2892.json) · `bnbc:2020:p04:chapter:1:clause:1.3.1`
+- [High rise building or building having central corridor with classrooms on both](../records/25/25bb4ea55b90ab31d95db6bcb8af3e8b9aa40b3563f72876aff87bdddcaea571.json) · `bnbc:2020:p04:chapter:5:clause:5.4.2`
+- [High rise buildings having a floor area larger than 500 m2 on each floor used as](../records/79/79eaa646be1f46e2073afe2b972dc735a7c98c624c41cd37a1f53430f5063ae0.json) · `bnbc:2020:p04:chapter:3:clause:3.14.3`
+- [High Velocity Water Spraying Projector System](../records/20/207983cc007f5cc3dbf7eda343585f7370d00e6a53461ba030f5cfa23d2fdcdc.json) · `bnbc:2020:p04:chapter:4:clause:4.2.6`
+- [If explosion are probable within the duct, they shall be equipped with diaphragm](../records/26/26dfa807601eef7364bc1b61cc10989bd304737137a11b67f38312b5b22b01fb.json) · `bnbc:2020:p04:appendix:B:clause:B.3.17`
+- [If possible, vents shall be sited right on top of the probable risk area to be](../records/bc/bce41848dc16cc6b11e153b4385ab004729ee3edd0b9552a1be01f513fa3d58a.json) · `bnbc:2020:p04:appendix:B:clause:B.2.20`
+- [If required by the authorities having jurisdiction, the alarm system be allowed](../records/fb/fb67c0d52051eb83d53a3e927f1824596fab7233f4064c1f3df79f34f16a1b08.json) · `bnbc:2020:p04:chapter:4:clause:4.6.2.5`
+- [If the building is owned by an individual or a single corporate body and the](../records/ae/aec6986d40d6710eee3d9c575ccccdbbe00288ffa925829f9780933f5a16fc68.json) · `bnbc:2020:p04:appendix:A:clause:A.6.7`
+- [If the enclosed staircase is windowless, mechanical ventilation shall be installed.](../records/f1/f1ebafa89a07ea54e6dcada773166d9a077d40652c221d62b662e68ebcb659de.json) · `bnbc:2020:p04:chapter:3:clause:3.13.7`
+- [Illumination: Signs shall be internally or externally illuminated by two electric](../records/68/687984ab18428ace26e5c46f99af447dc3a1bc2034feb3e696ed080678f3a03c.json) · `bnbc:2020:p04:chapter:3:clause:3.16.1.3`

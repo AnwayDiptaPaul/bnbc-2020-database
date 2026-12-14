@@ -1,0 +1,143 @@
+{
+  "bbox": [
+    444.36386,
+    587.0215,
+    486.0773,
+    596.9815
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 32,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.176:at:pdf-0867-line-0032",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.176",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.176",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 867,
+  "raw_line_sha256": "fb1de99420915e607168b31ff632772e10e7657866a3352b0b04fc80c2607548",
+  "raw_page": "raw/part-06/page-0867.json",
+  "raw_page_sha256": "2679e678b290f760304a52d983e8dcc06edaf7f382509dc6f2ad13ecbf36ce18",
+  "raw_text": "(6.10.176)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99989,
+        498.45298,
+        287.48997,
+        508.7815
+      ],
+      "line": 28,
+      "text": "10.10.4.2 Strength of elements in shear"
+    },
+    {
+      "bbox": [
+        125.9999,
+        524.1415,
+        485.91384,
+        534.1015
+      ],
+      "line": 29,
+      "text": "The available shear yield strength of affected and connecting elements in shear shall be the"
+    },
+    {
+      "bbox": [
+        125.9999,
+        537.3415,
+        467.3396,
+        547.3015
+      ],
+      "line": 30,
+      "text": "lower value obtained according to the limit states of shear yielding and shear rupture:"
+    },
+    {
+      "bbox": [
+        125.9999,
+        556.4215,
+        261.14473,
+        566.3815
+      ],
+      "line": 31,
+      "text": "For shear yielding of the element:"
+    },
+    {
+      "bbox": [
+        444.36386,
+        587.0215,
+        486.0773,
+        596.9815
+      ],
+      "line": 32,
+      "text": "(6.10.176)"
+    },
+    {
+      "bbox": [
+        197.99984,
+        598.5937,
+        267.61572,
+        609.6337
+      ],
+      "line": 33,
+      "text": "J(cid:11) =0.60 %(cid:1)(cid:10)"
+    },
+    {
+      "bbox": [
+        207.95925,
+        619.3015,
+        344.23034,
+        629.2615
+      ],
+      "line": 34,
+      "text": "= 1.00 (LRFD) = 1.50 (ASD)"
+    },
+    {
+      "bbox": [
+        197.99931,
+        630.7105,
+        284.71547,
+        641.2705
+      ],
+      "line": 35,
+      "text": "{ Ω"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0867-l0032-c1fe940d3cd5.png",
+    "pdf_page": 867,
+    "pixel_bbox": [
+      367,
+      1689,
+      1506,
+      1839
+    ],
+    "pixels": [
+      1139,
+      150
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "2fcb04b44d78814e96683c99bc84df2313afb7b8275d5985cba05992a7b1370a",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    563.0215,
+    501.84,
+    612.9815
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.10.4.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

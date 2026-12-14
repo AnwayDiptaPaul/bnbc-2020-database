@@ -1,0 +1,1316 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4265\nClarification for Node: To be in equilibrium, at least three forces should act on a node in\na strut-and-tie model, as shown in Figure 6.I.7. Classification of nodes is based on signs\nof these forces. A C-C-C node resists three compressive forces, a C-C-T node resists two\ncompressive forces and one tensile force, and so on.\nStrut: A member that is in compression in a strut-and-tie model. A strut represents the\nresultant of a parallel or a fan-shaped compression field.\nClarification for Strut: Struts are usually idealized in design as prismatic compression\nmembers, as shown by the straight line outlines of the struts in Figures 6.I.2 and 6.I.3.\nThe strut is idealized as a uniformly tapered compression member, if the effective\ncompression strength f differs at the two ends of a strut, due either to different nodal\nce\nzone strengths at the two ends, or to different bearing lengths.\nBottle-shaped Strut: A strut that is wider at mid-length than at its ends.\nClarification for Bottle-shaped Struts: A strut located in a part of a member where the\nwidth of the compressed concrete at mid-length of the strut can spread laterally is a\nbottle-shaped strut. The curved dashed outlines of the struts in Figure 6.I.3 and the curved\nsolid outlines in Figure 6.I.8 approximate the boundaries of bottle-shaped struts. A split\ncylinder test is an example of a bottle-shaped strut. The internal lateral spread of the\napplied compression force in such a test leads to a transverse tension that splits the\nspecimen.\nBottle-shaped struts are idealized either as prismatic or as uniformly tapered in design,\nand crack-control reinforcement from Sec I.3.3 is provided to resist the transverse\ntension. The amount of confining transverse reinforcement can be computed using the\nstrut-and-tie model shown in Figure 6.I.8(b) with the struts that represent the spread of\nthe compression force acting at a slope of 1:2 to the axis of the applied compressive\nforce. Alternatively for fc′ not exceeding 40 MPa, Eq. (I.4) can be used. The cross-\nsectional area Ac of a bottle-shaped strut is taken as the smaller of the cross-sectional\nareas at the two ends of the strut. See Figure 6.I.8(a).\nStrut-and-tie Model: A truss model of a structural member, or of a D-region in such a\nmember, made up of struts and ties connected at nodes, capable of transferring the\nfactored loads to the supports or to adjacent B-regions.\nClarification for Strut-and-tie Model: In Figure 6.I.3, the components of a strut-and-tie\nmodel of a single-span deep beam loaded with a concentrated load are identified. The\nthickness and width, both perpendicular to the axis of the strut or tie are designated as the\ncross-sectional dimensions of a strut or tie. Thickness is perpendicular to the plane of the\ntruss model, and width is in the plane of the truss model.\nBNBC 2020 Part VI Appendix",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.91047,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.91047,
+            83.8923
+          ],
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20214265"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4265"
+    },
+    {
+      "bbox": [
+        125.9999,
+        100.7814,
+        485.98097,
+        110.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            100.7814,
+            220.5505,
+            110.7414
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ClarificationforNode"
+        },
+        {
+          "bbox": [
+            220.56289,
+            100.7814,
+            485.98097,
+            110.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":Tobeinequilibrium,atleastthreeforcesshouldactonanodein"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 55,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 20,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Clarification for Node: To be in equilibrium, at least three forces should act on a node in"
+    },
+    {
+      "bbox": [
+        125.9999,
+        115.7817,
+        486.0794,
+        125.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            115.7817,
+            486.0794,
+            125.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "astrut-and-tiemodel,asshowninFigure6.I.7.Classificationofnodesisbasedonsigns"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "a strut-and-tie model, as shown in Figure 6.I.7. Classification of nodes is based on signs"
+    },
+    {
+      "bbox": [
+        125.9999,
+        130.7817,
+        485.83498,
+        140.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            130.7817,
+            485.83498,
+            140.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "oftheseforces.AC-C-Cnoderesiststhreecompressiveforces,aC-C-Tnoderesiststwo"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "of these forces. A C-C-C node resists three compressive forces, a C-C-T node resists two"
+    },
+    {
+      "bbox": [
+        125.9999,
+        145.7817,
+        334.18204,
+        155.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            145.7817,
+            334.18204,
+            155.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "compressiveforcesandonetensileforce,andsoon."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "compressive forces and one tensile force, and so on."
+    },
+    {
+      "bbox": [
+        125.9999,
+        166.7817,
+        485.90619,
+        176.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            166.7817,
+            148.15075,
+            176.7417
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Strut"
+        },
+        {
+          "bbox": [
+            148.20064,
+            166.7817,
+            485.90619,
+            176.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":Amemberthatisincompressioninastrut-and-tiemodel.Astrutrepresentsthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 5,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "Strut: A member that is in compression in a strut-and-tie model. A strut represents the"
+    },
+    {
+      "bbox": [
+        125.9999,
+        181.7817,
+        351.12413,
+        191.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            181.7817,
+            351.12413,
+            191.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "resultantofaparallelorafan-shapedcompressionfield."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 50,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "resultant of a parallel or a fan-shaped compression field."
+    },
+    {
+      "bbox": [
+        125.9999,
+        202.7817,
+        485.97664,
+        212.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            202.7817,
+            222.20715,
+            212.7417
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ClarificationforStrut"
+        },
+        {
+          "bbox": [
+            222.24269,
+            202.7817,
+            485.97664,
+            212.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":Strutsareusuallyidealizedindesignasprismaticcompression"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 21,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Clarification for Strut: Struts are usually idealized in design as prismatic compression"
+    },
+    {
+      "bbox": [
+        125.9999,
+        217.7817,
+        486.13461,
+        227.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            217.7817,
+            486.13461,
+            227.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "members,asshownbythestraightlineoutlinesofthestrutsinFigures6.I.2and6.I.3."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "members, as shown by the straight line outlines of the struts in Figures 6.I.2 and 6.I.3."
+    },
+    {
+      "bbox": [
+        125.9999,
+        232.7817,
+        485.8966,
+        242.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            232.7817,
+            485.8966,
+            242.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Thestrutisidealizedasauniformlytaperedcompressionmember,iftheeffective"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "The strut is idealized as a uniformly tapered compression member, if the effective"
+    },
+    {
+      "bbox": [
+        125.9999,
+        247.7817,
+        486.03992,
+        257.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            247.7817,
+            486.03992,
+            257.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "compressionstrengthfdiffersatthetwoendsofastrut,dueeithertodifferentnodal"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "compression strength f differs at the two ends of a strut, due either to different nodal"
+    },
+    {
+      "bbox": [
+        219.24041,
+        251.4735,
+        224.9922,
+        257.9535
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            219.24041,
+            251.4735,
+            224.9922,
+            257.9535
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "ce"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "ce"
+    },
+    {
+      "bbox": [
+        125.99691,
+        262.7816,
+        373.19564,
+        272.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99691,
+            262.7816,
+            373.19564,
+            272.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "zonestrengthsatthetwoends,ortodifferentbearinglengths."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 54,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "zone strengths at the two ends, or to different bearing lengths."
+    },
+    {
+      "bbox": [
+        125.99659,
+        283.7816,
+        415.09598,
+        293.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99659,
+            283.7816,
+            209.59262,
+            293.7416
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Bottle-shapedStrut"
+        },
+        {
+          "bbox": [
+            209.63937,
+            283.7816,
+            415.09598,
+            293.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":Astrutthatiswideratmid-lengththanatitsends."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 18,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "Bottle-shaped Strut: A strut that is wider at mid-length than at its ends."
+    },
+    {
+      "bbox": [
+        125.99659,
+        304.7816,
+        486.00882,
+        314.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99659,
+            304.7816,
+            287.08571,
+            314.7416
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ClarificationforBottle-shapedStruts"
+        },
+        {
+          "bbox": [
+            287.04103,
+            304.7816,
+            486.00882,
+            314.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":Astrutlocatedinapartofamemberwherethe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 35,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "Clarification for Bottle-shaped Struts: A strut located in a part of a member where the"
+    },
+    {
+      "bbox": [
+        125.99659,
+        319.7816,
+        485.89946,
+        329.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99659,
+            319.7816,
+            485.89946,
+            329.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "widthofthecompressedconcreteatmid-lengthofthestrutcanspreadlaterallyisa"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "width of the compressed concrete at mid-length of the strut can spread laterally is a"
+    },
+    {
+      "bbox": [
+        125.9916,
+        334.7816,
+        485.98062,
+        344.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9916,
+            334.7816,
+            485.98062,
+            344.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "bottle-shapedstrut.ThecurveddashedoutlinesofthestrutsinFigure6.I.3andthecurved"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "bottle-shaped strut. The curved dashed outlines of the struts in Figure 6.I.3 and the curved"
+    },
+    {
+      "bbox": [
+        125.99659,
+        349.7816,
+        485.94741,
+        359.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99659,
+            349.7816,
+            485.94741,
+            359.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "solidoutlinesinFigure6.I.8approximatetheboundariesofbottle-shapedstruts.Asplit"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "solid outlines in Figure 6.I.8 approximate the boundaries of bottle-shaped struts. A split"
+    },
+    {
+      "bbox": [
+        125.99659,
+        364.7816,
+        485.92133,
+        374.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99659,
+            364.7816,
+            485.92133,
+            374.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "cylindertestisanexampleofabottle-shapedstrut.Theinternallateralspreadofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "cylinder test is an example of a bottle-shaped strut. The internal lateral spread of the"
+    },
+    {
+      "bbox": [
+        125.99659,
+        379.7816,
+        485.90719,
+        389.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99659,
+            379.7816,
+            485.90719,
+            389.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "appliedcompressionforceinsuchatestleadstoatransversetensionthatsplitsthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "applied compression force in such a test leads to a transverse tension that splits the"
+    },
+    {
+      "bbox": [
+        125.99659,
+        394.7816,
+        166.16286,
+        404.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99659,
+            394.7816,
+            166.16286,
+            404.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "specimen."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "specimen."
+    },
+    {
+      "bbox": [
+        125.99659,
+        414.3416,
+        485.90192,
+        424.3016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99659,
+            414.3416,
+            485.90192,
+            424.3016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Bottle-shapedstrutsareidealizedeitherasprismaticorasuniformlytaperedindesign,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "Bottle-shaped struts are idealized either as prismatic or as uniformly tapered in design,"
+    },
+    {
+      "bbox": [
+        125.99659,
+        428.3816,
+        485.90016,
+        438.3416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99659,
+            428.3816,
+            485.90016,
+            438.3416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "andcrack-controlreinforcementfromSecI.3.3isprovidedtoresistthetransverse"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "and crack-control reinforcement from Sec I.3.3 is provided to resist the transverse"
+    },
+    {
+      "bbox": [
+        125.99659,
+        442.3016,
+        486.0058,
+        452.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99659,
+            442.3016,
+            486.0058,
+            452.2616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "tension.Theamountofconfiningtransversereinforcementcanbecomputedusingthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "tension. The amount of confining transverse reinforcement can be computed using the"
+    },
+    {
+      "bbox": [
+        125.99659,
+        456.3416,
+        486.24054,
+        466.3016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99659,
+            456.3416,
+            486.24054,
+            466.3016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "strut-and-tiemodelshowninFigure6.I.8(b)withthestrutsthatrepresentthespreadof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "strut-and-tie model shown in Figure 6.I.8(b) with the struts that represent the spread of"
+    },
+    {
+      "bbox": [
+        125.99659,
+        470.3816,
+        485.90736,
+        480.3416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99659,
+            470.3816,
+            485.90736,
+            480.3416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "thecompressionforceactingataslopeof1:2totheaxisoftheappliedcompressive"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "the compression force acting at a slope of 1:2 to the axis of the applied compressive"
+    },
+    {
+      "bbox": [
+        125.99659,
+        484.3016,
+        485.97924,
+        494.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99659,
+            484.3016,
+            485.97924,
+            494.2616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "force.Alternativelyforfc′notexceeding40MPa,Eq.(I.4)canbeused.Thecross-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "force. Alternatively for fc′ not exceeding 40 MPa, Eq. (I.4) can be used. The cross-"
+    },
+    {
+      "bbox": [
+        125.99659,
+        498.3416,
+        485.93702,
+        508.3016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99659,
+            498.3416,
+            485.93702,
+            508.3016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "sectionalareaAcofabottle-shapedstrutistakenasthesmallerofthecross-sectional"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "sectional area Ac of a bottle-shaped strut is taken as the smaller of the cross-sectional"
+    },
+    {
+      "bbox": [
+        125.99659,
+        512.3816,
+        337.66263,
+        522.3416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99659,
+            512.3816,
+            337.66263,
+            522.3416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "areasatthetwoendsofthestrut.SeeFigure6.I.8(a)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 46,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "areas at the two ends of the strut. See Figure 6.I.8(a)."
+    },
+    {
+      "bbox": [
+        125.99659,
+        532.3016,
+        486.01632,
+        542.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99659,
+            532.3016,
+            212.16599,
+            542.2616
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Strut-and-tieModel"
+        },
+        {
+          "bbox": [
+            212.16599,
+            532.3016,
+            486.01632,
+            542.2616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":Atrussmodelofastructuralmember,orofaD-regioninsucha"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 52,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 18,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "Strut-and-tie Model: A truss model of a structural member, or of a D-region in such a"
+    },
+    {
+      "bbox": [
+        125.99659,
+        546.3416,
+        485.89673,
+        556.3016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99659,
+            546.3416,
+            485.89673,
+            556.3016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "member,madeupofstrutsandtiesconnectedatnodes,capableoftransferringthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "member, made up of struts and ties connected at nodes, capable of transferring the"
+    },
+    {
+      "bbox": [
+        125.99659,
+        560.3816,
+        344.99684,
+        570.3416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99659,
+            560.3816,
+            344.99684,
+            570.3416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "factoredloadstothesupportsortoadjacentB-regions."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 48,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "factored loads to the supports or to adjacent B-regions."
+    },
+    {
+      "bbox": [
+        125.99659,
+        580.3016,
+        485.90374,
+        590.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99659,
+            580.3016,
+            284.18226,
+            590.2616
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ClarificationforStrut-and-tieModel"
+        },
+        {
+          "bbox": [
+            284.18226,
+            580.3016,
+            485.90374,
+            590.2616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":InFigure6.I.3,thecomponentsofastrut-and-tie"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 34,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "Clarification for Strut-and-tie Model: In Figure 6.I.3, the components of a strut-and-tie"
+    },
+    {
+      "bbox": [
+        125.99559,
+        594.3416,
+        486.01557,
+        604.3016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99559,
+            594.3416,
+            486.01557,
+            604.3016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "modelofasingle-spandeepbeamloadedwithaconcentratedloadareidentified.The"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "model of a single-span deep beam loaded with a concentrated load are identified. The"
+    },
+    {
+      "bbox": [
+        125.99559,
+        608.3816,
+        485.91641,
+        618.3416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99559,
+            608.3816,
+            485.91641,
+            618.3416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "thicknessandwidth,bothperpendiculartotheaxisofthestrutortiearedesignatedasthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "thickness and width, both perpendicular to the axis of the strut or tie are designated as the"
+    },
+    {
+      "bbox": [
+        125.99559,
+        622.3016,
+        485.90656,
+        632.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99559,
+            622.3016,
+            485.90656,
+            632.2616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "cross-sectionaldimensionsofastrutortie.Thicknessisperpendiculartotheplaneofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "cross-sectional dimensions of a strut or tie. Thickness is perpendicular to the plane of the"
+    },
+    {
+      "bbox": [
+        125.99559,
+        636.3416,
+        352.31907,
+        646.3016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99559,
+            636.3416,
+            352.31907,
+            646.3016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "trussmodel,andwidthisintheplaneofthetrussmodel."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 47,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "truss model, and width is in the plane of the truss model."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.00301,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.00301,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIAppendix"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 38,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Appendix"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 1217,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4265  Clarification for Node: To be in equilibrium, at least three forces should act on a node in a strut-and-tie model, as shown in Figure 6.I.7. Classification of nodes is based on signs of these forces. A C-C-C node resists three compressive forces, a C-C-T node resists two compressive forces and one tensile force, and so on. Strut: A member that is in compression in a strut-and-tie model. A strut represents the resultant of a parallel or a fan-shaped compression field. Clarification for Strut: Struts are usually idealized in design as prismatic compression members, as shown by the straight line outlines of the struts in Figures 6.I.2 and 6.I.3. The strut is idealized as a uniformly tapered compression member, if the effective compression strength fce differs at the two ends of a strut, due either to different nodal zone strengths at the two ends, or to different bearing lengths. Bottle-shaped Strut: A strut that is wider at mid-length than at its ends. Clarification for Bottle-shaped Struts: A strut located in a part of a member where the width of the compressed concrete at mid-length of the strut can spread laterally is a bottle-shaped strut. The curved dashed outlines of the struts in Figure 6.I.3 and the curved solid outlines in Figure 6.I.8 approximate the boundaries of bottle-shaped struts. A split cylinder test is an example of a bottle-shaped strut. The internal lateral spread of the applied compression force in such a test leads to a transverse tension that splits the specimen. Bottle-shaped struts are idealized either as prismatic or as uniformly tapered in design, and crack-control reinforcement from Sec I.3.3 is provided to resist the transverse tension. The amount of confining transverse reinforcement can be computed using the strut-and-tie model shown in Figure 6.I.8(b) with the struts that represent the spread of the compression force acting at a slope of 1:2 to the axis of the applied compressive force. Alternatively for fc′ not exceeding 40 MPa, Eq. (I.4) can be used. The cross-sectional area Ac of a bottle-shaped strut is taken as the smaller of the cross-sectional areas at the two ends of the strut. See Figure 6.I.8(a). Strut-and-tie Model: A truss model of a structural member, or of a D-region in such a member, made up of struts and ties connected at nodes, capable of transferring the factored loads to the supports or to adjacent B-regions. Clarification for Strut-and-tie Model: In Figure 6.I.3, the components of a strut-and-tie model of a single-span deep beam loaded with a concentrated load are identified. The thickness and width, both perpendicular to the axis of the strut or tie are designated as the cross-sectional dimensions of a strut or tie. Thickness is perpendicular to the plane of the truss model, and width is in the plane of the truss model. BNBC 2020Part VIAppendix",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4265\nClarification for Node: To be in equilibrium, at least three forces should act on a node in\na strut-and-tie model, as shown in Figure 6.I.7. Classification of nodes is based on signs\nof these forces. A C-C-C node resists three compressive forces, a C-C-T node resists two\ncompressive forces and one tensile force, and so on.\nStrut: A member that is in compression in a strut-and-tie model. A strut represents the\nresultant of a parallel or a fan-shaped compression field.\nClarification for Strut: Struts are usually idealized in design as prismatic compression\nmembers, as shown by the straight line outlines of the struts in Figures 6.I.2 and 6.I.3.\nThe strut is idealized as a uniformly tapered compression member, if the effective\ncompression strength f differs at the two ends of a strut, due either to different nodal\nce\nzone strengths at the two ends, or to different bearing lengths.\nBottle-shaped Strut: A strut that is wider at mid-length than at its ends.\nClarification for Bottle-shaped Struts: A strut located in a part of a member where the\nwidth of the compressed concrete at mid-length of the strut can spread laterally is a\nbottle-shaped strut. The curved dashed outlines of the struts in Figure 6.I.3 and the curved\nsolid outlines in Figure 6.I.8 approximate the boundaries of bottle-shaped struts. A split\ncylinder test is an example of a bottle-shaped strut. The internal lateral spread of the\napplied compression force in such a test leads to a transverse tension that splits the\nspecimen.\nBottle-shaped struts are idealized either as prismatic or as uniformly tapered in design,\nand crack-control reinforcement from Sec I.3.3 is provided to resist the transverse\ntension. The amount of confining transverse reinforcement can be computed using the\nstrut-and-tie model shown in Figure 6.I.8(b) with the struts that represent the spread of\nthe compression force acting at a slope of 1:2 to the axis of the applied compressive\nforce. Alternatively for fc′ not exceeding 40 MPa, Eq. (I.4) can be used. The cross-\nsectional area Ac of a bottle-shaped strut is taken as the smaller of the cross-sectional\nareas at the two ends of the strut. See Figure 6.I.8(a).\nStrut-and-tie Model: A truss model of a structural member, or of a D-region in such a\nmember, made up of struts and ties connected at nodes, capable of transferring the\nfactored loads to the supports or to adjacent B-regions.\nClarification for Strut-and-tie Model: In Figure 6.I.3, the components of a strut-and-tie\nmodel of a single-span deep beam loaded with a concentrated load are identified. The\nthickness and width, both perpendicular to the axis of the strut or tie are designated as the\ncross-sectional dimensions of a strut or tie. Thickness is perpendicular to the plane of the\ntruss model, and width is in the plane of the truss model.\nBNBC 2020 Part VI Appendix",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

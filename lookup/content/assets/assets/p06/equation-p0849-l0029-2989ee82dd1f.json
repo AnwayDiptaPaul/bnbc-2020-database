@@ -1,0 +1,193 @@
+{
+  "bbox": [
+    444.36312,
+    535.7815,
+    486.07615,
+    545.7416
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 29,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.159:at:pdf-0849-line-0029",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.159",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.159",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 849,
+  "raw_line_sha256": "b30e6070625cd6362923ccd8997b5ffa7b6fff75459416db569f907d1f1c05ad",
+  "raw_page": "raw/part-06/page-0849.json",
+  "raw_page_sha256": "335baaf149948c9ab8a502465d6506f01473cb7cd284f221ba43710f14585929",
+  "raw_text": "(6.10.159)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99816,
+        446.6216,
+        471.11536,
+        456.5816
+      ],
+      "line": 23,
+      "text": "in end connections upon the effective area of the connected member, see Sec 10.4.3.3."
+    },
+    {
+      "bbox": [
+        125.99816,
+        467.5016,
+        485.99983,
+        477.4616
+      ],
+      "line": 24,
+      "text": "For end-loaded fillet welds with a length up to 100 times the leg dimension, it is permitted"
+    },
+    {
+      "bbox": [
+        125.99816,
+        482.5016,
+        486.11661,
+        492.4616
+      ],
+      "line": 25,
+      "text": "to take the effective length equal to the actual length. When the length of the end-loaded"
+    },
+    {
+      "bbox": [
+        125.99816,
+        497.3816,
+        486.11201,
+        507.3416
+      ],
+      "line": 26,
+      "text": "fillet weld exceeds 100 times the weld size, the effective length shall be determined by"
+    },
+    {
+      "bbox": [
+        125.99816,
+        513.2216,
+        350.48472,
+        523.1816
+      ],
+      "line": 27,
+      "text": "multiplying the actual length by the reduction factor, ,"
+    },
+    {
+      "bbox": [
+        339.60215,
+        530.02676,
+        345.45181,
+        540.58676
+      ],
+      "line": 28,
+      "text": "β"
+    },
+    {
+      "bbox": [
+        444.36312,
+        535.7815,
+        486.07615,
+        545.7416
+      ],
+      "line": 29,
+      "text": "(6.10.159)"
+    },
+    {
+      "bbox": [
+        197.9991,
+        546.9938,
+        332.14991,
+        558.3938
+      ],
+      "line": 30,
+      "text": "m = 1.2−0.002(=⁄d)— 1.0"
+    },
+    {
+      "bbox": [
+        125.99413,
+        555.3415,
+        155.1201,
+        565.3015
+      ],
+      "line": 31,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        154.8,
+        569.2615,
+        314.47596,
+        579.2215
+      ],
+      "line": 32,
+      "text": "= actual length of end-loaded weld, mm"
+    },
+    {
+      "bbox": [
+        143.99986,
+        580.6705,
+        237.90666,
+        593.3815
+      ],
+      "line": 33,
+      "text": "= = weld leg size, mm"
+    },
+    {
+      "bbox": [
+        125.99912,
+        594.8305,
+        486.0626,
+        607.5415
+      ],
+      "line": 34,
+      "text": "Whedn the length of the weld exceeds 300 times the leg size, the value of shall be taken"
+    },
+    {
+      "bbox": [
+        125.99149,
+        608.9905,
+        425.42684,
+        620.9815
+      ],
+      "line": 35,
+      "text": "as 0.60. m"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0849-l0029-2989ee82dd1f.png",
+    "pdf_page": 849,
+    "pixel_bbox": [
+      367,
+      1535,
+      1506,
+      1686
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "b7d013f3f87dccb1d17cd58e06fc4bfb3305dc3c939b4d9337c0db4c48686faa",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    511.7815,
+    501.84,
+    561.7416
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.10.2.2.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

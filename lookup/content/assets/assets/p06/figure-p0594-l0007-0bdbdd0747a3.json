@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    134.2799,
+    615.60058,
+    477.34504,
+    625.56058
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 7,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.7.17:at:pdf-0594-line-0007-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.7.17",
+  "official_reference_id": "bnbc:2020:p06:figure:6.7.17",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 594,
+  "raw_line_sha256": "c77ff98fe4763fd63d6292f21665b782ea7b81b6c7692156b3de1a2df540ad8f",
+  "raw_page": "raw/part-06/page-0594.json",
+  "raw_page_sha256": "928f4320377c430b05b6faee31c476062178e4a65ca45766340f1cdac3fe218f",
+  "raw_text": "Figure 6.7.17 Foundation construction: (a) RC plinth band and stone masonry",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0594-l0007-0bdbdd0747a3.png",
+    "pdf_page": 594,
+    "pixel_bbox": [
+      402,
+      1438,
+      1433,
+      1877
+    ],
+    "pixels": [
+      1031,
+      439
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "c5342c399fcbfe9ac81f9b48827680d8a1457f24cdd26e0e5924b75ddf894603",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    134.2799,
+    479.4,
+    477.34504,
+    625.56058
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.11.9"
+  ],
+  "text_offset": 0
+}

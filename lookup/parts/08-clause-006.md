@@ -1,0 +1,36 @@
+- [1.3.9.1(a)(ii) · Conduits and conduit fittings 1.3.9.1(a)(ii)](../records/4e/4ef9265b33403b34967bad1e5b91cf7c1c378d6784993a32842508e56ead923e.json) · PDF 62
+- [1.3.9.1(a)(iii) · Conduits and conduit fittings 1.3.9.1(a)(iii)](../records/b4/b4d3ccc847bffc96dd0ec6bed517aa1402d765133e381324e41866fcb90832f7.json) · PDF 62
+- [1.3.9.1(a)(iv) · Conduits and conduit fittings 1.3.9.1(a)(iv)](../records/8d/8da9e2f8be4e00a99650f40f20fdb655fbdb8d59585d4d9b5643aa272e9e4798.json) · PDF 62
+- [1.3.9.1(a)(v) · Conduits and conduit fittings 1.3.9.1(a)(v)](../records/8b/8b1622ebede5100008419c8e46fa51d73b23c8c0960f0df2ea93f309cfa34787.json) · PDF 62
+- [1.3.9.1(a)(vi) · Conduits and conduit fittings 1.3.9.1(a)(vi)](../records/27/27b6b36a17b89f5c61b07ca32b51f4542889b88d09a9158092d7c2d3cea6d9a2.json) · PDF 62
+- [1.3.9.1(a)(vii) · Conduits and conduit fittings 1.3.9.1(a)(vii)](../records/66/66414645d5381ec958cdb92c05bfc8c4c25e4b7f75fb56d2829c932fa085db1f.json) · PDF 62
+- [1.3.9.1(b) · PVC channels](../records/61/61cb0dd217fc2c0e4799700fca391ba4709b709033cd8169a49e7d91feed028e.json) · PDF 62
+- [1.3.9.1(c) · PVC flexible pipes/conduits](../records/27/27722e69feab9db87c6746bd6621c7f95893370452261643f8fde2233aa65368.json) · PDF 62
+- [1.3.9.1(d) · Metal/steel conduits](../records/d9/d9836022320a49d7ba0541fdb33cc0f18fd8243703c9656e91489bd2574f26f5.json) · PDF 63
+- [1.3.9.1(e) · Pull boxes](../records/67/67b52a2278498f2dccd7a528ad93eac184fd019c058a5f8bca30f380349d3fbe.json) · PDF 63
+- [1.3.9.1(e)(i) · Conduits and conduit fittings 1.3.9.1(e)(i)](../records/48/489d74f655c2267744fc5a5a65ebd2085410a1d9f3d031bc2771b14030a7d5d7.json) · PDF 63
+- [1.3.9.1(e)(ii) · Conduits and conduit fittings 1.3.9.1(e)(ii)](../records/9a/9a46fd70385dedb651081d70431e48c61d1d13858d079626ae6c4a5e285c1fe8.json) · PDF 63
+- [1.3.9.1(e)(iii) · Conduits and conduit fittings 1.3.9.1(e)(iii)](../records/f4/f436fbf6b5ddb40c4499c598ad03f21855375a1304334e440cfbf55af236766a.json) · PDF 63
+- [1.3.9.1(e)(iv) · Conduits and conduit fittings 1.3.9.1(e)(iv)](../records/bf/bf1a5208cdc631bd2c960837721beb12b5962604650a5ccde0a2caf23a25fe62.json) · PDF 63
+- [1.3.9.1(e)(v) · Conduits and conduit fittings 1.3.9.1(e)(v)](../records/7f/7f438f77db93fae2f7767f5f7be307283cc994ab5de40115079ee5597786a64c.json) · PDF 63
+- [1.3.9.1(f) · Metal Boxes for Switch Boards](../records/a4/a4c5f0236af82aeca49e36286429f418fa6fb7bbb90d236a9131c08e014116c9.json) · PDF 63
+- [1.3.9.1(g) · Switches for operating light and fan points](../records/e6/e63bb5a1a2de1e7c17877b70e9fae0fde8e88fdac5f1d59803c06f456c99f447.json) · PDF 63
+- [1.3.9.1(h) · Mounting regulators of ceiling fans](../records/5b/5b8ccf54a175ae89d819b4a138650215c7b0477f7ad0bedb4edfe1dce24ef71b.json) · PDF 64
+- [1.3.9.2 · Cables and conductors](../records/ec/ecdf4c6b0bd865fe504a2618636bcdd747f004ed0c44cb222a8dbc6eb92a8175.json) · PDF 64
+- [1.3.9.2(a) · Cables](../records/ed/ed62cf293280ac6396356dc20656469770dcaf8ab402ac6f8a1ece1a285af19a.json) · PDF 64
+- [1.3.9.2(b) · Phase and neutral cables shall be of the same size](../records/8c/8c91bfcf33145a244ac9d183ed7fea8cfaaffccbc37a888f2f5f53fb2e645a16.json) · PDF 64
+- [1.3.9.2(c) · Cables and conductors (c) · Flexible cables/flexible cords](../records/4d/4d4395f8a00dfb13cb14cb2710b8f7fa757e00184b33e17076a8734c652d8df1.json) · PDF 65
+- [1.3.9.2(d) · Treatment of cable ends/cable terminations](../records/57/57f339bc1cbaa115bf27471541a7964c7ee767f35e47e51acd5980ea3098018a.json) · PDF 65
+- [1.3.9.2(e) · Jointing of cables in wiring](../records/fe/fe8f90679eed659758fff3bb4f69878f11eea74c9c874aabbda242ab62ba2d2b.json) · PDF 65
+- [1.3.10 · Conduits through the Building Expansion Joints](../records/a9/a9feb4f377cd180bee72230ed78ade55def9d60c153bdd955e05f67a01a433fc.json) · PDF 65
+- [1.3.11 · Types of Electrical Wiring for Exterior Lighting and other exterior](../records/9c/9c7d3b5f5f1df350cbffae9e98f9f0bb186d7ed1cb530a82546a2d47d06a6cdc.json) · PDF 65
+- [1.3.11.1 · Electrical wiring for garden lighting](../records/c2/c220086493a87a96833ac15e590453441df96689a7df3ad51c60dccaed88a68e.json) · PDF 65
+- [1.3.11.2 · Electrical wiring for street lighting](../records/35/35be8561a4f379a356323ee494d5930dcd47a5c3996022218f055385be5029bc.json) · PDF 66
+- [1.3.11.3 · Electrical wiring for boundary light](../records/43/437643e7a96f6aae53059b062e440458971215810c1669a74afeac0c58b2efc4.json) · PDF 66
+- [1.3.12 · Branch Distribution Boards, Sub-distribution Boards, Distribution Boards,](../records/46/460dba189b5bf9af453993bda6d61e978fb27801cb6ef5166406bc5748d21bbc.json) · PDF 66
+- [1.3.12.1 · Enclosure/box](../records/a9/a9e0f7d26ee91059a55aa264cfaaa486ad59b0675c5b54826cb87ddd7e2f8092.json) · PDF 66
+- [1.3.12.2 · Size of the enclosure of a BDB/SDB/DB/FDB/MDB](../records/58/582b89ea7702ce608987c8c3757787ab565def290d4126010261d8d7eb49de17.json) · PDF 66
+- [1.3.12.3 · Location](../records/fc/fcc601d0cb30fc7a234cd44ef2354ac61b208dcb8a23e1c36b5b808c8797acfd.json) · PDF 67
+- [1.3.12.4 · Wiring of sub-distribution boards](../records/c2/c24b8d7221f366ffccc25efe29ad7d17e8710d5b79a0f8cb3fa2b3d8bcac432e.json) · PDF 67
+- [1.3.12.4(a) · Wiring of sub-distribution boards 1.3.12.4(a)](../records/ed/ed238a09af2270114e1e573b92d1cc0bada63fd173c5868904b36cdda2941ee5.json) · PDF 67
+- [1.3.12.4(b) · Wiring of sub-distribution boards 1.3.12.4(b)](../records/dc/dcf8cbc3c30cfd2a60671debb5aa5ed6009d85c3eae64381f7112758022d68e4.json) · PDF 67

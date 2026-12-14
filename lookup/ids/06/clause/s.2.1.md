@@ -1,0 +1,1 @@
+- [Structural Design Drawings and Specifications](../../../records/0f/0f6dbf5c3557655583685db0bd1e57476b811d62ecef957cbd697df211e793dc.json) · PDF 1338

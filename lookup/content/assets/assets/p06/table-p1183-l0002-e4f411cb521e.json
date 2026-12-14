@@ -1,0 +1,413 @@
+{
+  "bbox": [
+    125.9999,
+    97.4214,
+    379.38864,
+    107.3814
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 2,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.D.11:at:pdf-1183-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.D.11",
+  "official_reference_id": "bnbc:2020:p06:table:6.D.11",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1183,
+  "raw_line_sha256": "c13bcd6a8c4a4a5cfd6bedebc19a9b437a120a7cfbd6edc811ec8b1411c42717",
+  "raw_page": "raw/part-06/page-1183.json",
+  "raw_page_sha256": "a95b9cf9c65bdd32007d72933de6dcfb29bec7bbb9b6ca464e5d4c44ecf9fe60",
+  "raw_text": "Table 6.D.11 Electrical Resistivity of Various Types of Soils",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p1183-l0002-e4f411cb521e.png",
+    "pdf_page": 1183,
+    "pixel_bbox": [
+      361,
+      238,
+      1506,
+      1742
+    ],
+    "pixels": [
+      1145,
+      1504
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "3cca34779453cf9527ecd0d2208da7aac4633672629cc3dbb794b16a891ee17a",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    79.4214,
+    501.84,
+    580.4215
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:D:clause:D.8.3"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        214.6751,
+        79.4214,
+        249.67517,
+        83.8923
+      ],
+      "text": "evsjv‡`k"
+    },
+    {
+      "bbox": [
+        252.96102,
+        79.4214,
+        281.41336,
+        83.8923
+      ],
+      "text": "†M‡RU,"
+    },
+    {
+      "bbox": [
+        284.64322,
+        79.4214,
+        319.6894,
+        83.8923
+      ],
+      "text": "AwZwi³,"
+    },
+    {
+      "bbox": [
+        323.04502,
+        79.4214,
+        355.57699,
+        83.8923
+      ],
+      "text": "†deªæqvwi"
+    },
+    {
+      "bbox": [
+        358.80055,
+        79.4214,
+        372.12519,
+        83.8923
+      ],
+      "text": "11,"
+    },
+    {
+      "bbox": [
+        375.36522,
+        79.4214,
+        397.25666,
+        83.8923
+      ],
+      "text": "2021"
+    },
+    {
+      "bbox": [
+        463.79986,
+        79.4214,
+        485.93043,
+        83.8923
+      ],
+      "text": "4231"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.4214,
+        150.33777,
+        107.3814
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.88413,
+        97.4214,
+        180.17529,
+        107.3814
+      ],
+      "text": "6.D.11"
+    },
+    {
+      "bbox": [
+        182.76496,
+        97.4214,
+        223.81664,
+        107.3814
+      ],
+      "text": "Electrical"
+    },
+    {
+      "bbox": [
+        226.33674,
+        97.4214,
+        270.79894,
+        107.3814
+      ],
+      "text": "Resistivity"
+    },
+    {
+      "bbox": [
+        273.38861,
+        97.4214,
+        281.61912,
+        107.3814
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        284.18893,
+        97.4214,
+        318.0603,
+        107.3814
+      ],
+      "text": "Various"
+    },
+    {
+      "bbox": [
+        320.55345,
+        97.4214,
+        346.02063,
+        107.3814
+      ],
+      "text": "Types"
+    },
+    {
+      "bbox": [
+        348.51368,
+        97.4214,
+        356.86416,
+        107.3814
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        359.43397,
+        97.4214,
+        379.38864,
+        107.3814
+      ],
+      "text": "Soils"
+    },
+    {
+      "bbox": [
+        131.75994,
+        115.4214,
+        147.84803,
+        125.3814
+      ],
+      "text": "Soil"
+    },
+    {
+      "bbox": [
+        150.36853,
+        115.4214,
+        168.7028,
+        125.3814
+      ],
+      "text": "type"
+    },
+    {
+      "bbox": [
+        310.56556,
+        115.4214,
+        354.90797,
+        125.3817
+      ],
+      "text": "Resistivity"
+    },
+    {
+      "bbox": [
+        357.49764,
+        115.4217,
+        394.5289,
+        125.3817
+      ],
+      "text": "(ohm-m)"
+    },
+    {
+      "bbox": [
+        131.0399,
+        131.0217,
+        150.89082,
+        140.9817
+      ],
+      "text": "Sand"
+    },
+    {
+      "bbox": [
+        376.44674,
+        131.0217,
+        414.77814,
+        140.9817
+      ],
+      "text": "500-1500"
+    },
+    {
+      "bbox": [
+        131.0399,
+        148.5417,
+        156.20927,
+        158.5017
+      ],
+      "text": "Clays,"
+    },
+    {
+      "bbox": [
+        158.76421,
+        148.5417,
+        194.81919,
+        158.5017
+      ],
+      "text": "saturated"
+    },
+    {
+      "bbox": [
+        197.40886,
+        148.5417,
+        213.40682,
+        158.5017
+      ],
+      "text": "silts"
+    },
+    {
+      "bbox": [
+        383.88658,
+        148.5417,
+        407.21758,
+        158.5017
+      ],
+      "text": "0-100"
+    },
+    {
+      "bbox": [
+        131.0399,
+        166.0617,
+        159.29465,
+        176.0217
+      ],
+      "text": "Clayey"
+    },
+    {
+      "bbox": [
+        161.76426,
+        166.0617,
+        180.05518,
+        176.0217
+      ],
+      "text": "sand"
+    },
+    {
+      "bbox": [
+        378.84717,
+        166.0617,
+        412.25843,
+        176.0217
+      ],
+      "text": "200-500"
+    },
+    {
+      "bbox": [
+        131.0399,
+        183.5817,
+        158.16424,
+        193.5417
+      ],
+      "text": "Gravel"
+    },
+    {
+      "bbox": [
+        373.92654,
+        183.5817,
+        417.29814,
+        193.5417
+      ],
+      "text": "1500-4000"
+    },
+    {
+      "bbox": [
+        131.0399,
+        201.1017,
+        174.29504,
+        211.0617
+      ],
+      "text": "Weathered"
+    },
+    {
+      "bbox": [
+        176.88471,
+        201.1017,
+        194.69563,
+        211.0617
+      ],
+      "text": "rock"
+    },
+    {
+      "bbox": [
+        373.92654,
+        201.1017,
+        417.29814,
+        211.0617
+      ],
+      "text": "1500-2500"
+    },
+    {
+      "bbox": [
+        131.0399,
+        218.6217,
+        156.41099,
+        228.5817
+      ],
+      "text": "Sound"
+    },
+    {
+      "bbox": [
+        159.00066,
+        218.6217,
+        176.81153,
+        228.5817
+      ],
+      "text": "rock"
+    },
+    {
+      "bbox": [
+        381.60692,
+        219.4617,
+        387.06457,
+        229.4217
+      ],
+      "text": ""
+    },
+    {
+      "bbox": [
+        389.64748,
+        219.4617,
+        409.61851,
+        229.4217
+      ],
+      "text": "5000"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

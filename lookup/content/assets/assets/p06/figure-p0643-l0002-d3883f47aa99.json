@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    131.40062,
+    477.132,
+    481.09073,
+    486.1321
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.8.16:at:pdf-0643-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.8.16",
+  "official_reference_id": "bnbc:2020:p06:figure:6.8.16",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 643,
+  "raw_line_sha256": "fc8a39b19e413cc007dabc370c3da3789deb85c2081c4173de2a23d7e9f3a5fd",
+  "raw_page": "raw/part-06/page-0643.json",
+  "raw_page_sha256": "4ed59050c41d6c83c13227b3147bd846bf5a2af54b68516e623ba8da7e612ba1",
+  "raw_text": "Figure 6.8.16 Transverse reinforcement requirements for joints confined by structural member",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0643-l0002-d3883f47aa99.png",
+    "pdf_page": 643,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "f64fea71c413187f504c0e53a957da2e9ec4368aa2d4a49f618c0a50a3c02a35",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:8:clause:8.3.7.2"
+  ],
+  "text_offset": 0
+}

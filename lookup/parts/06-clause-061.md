@@ -1,0 +1,36 @@
+- [9.13.4.1 · The following methods shall be permitted for the design of the](../records/c3/c3ccb67c3e33d8743291ab5152ee889c15d7ccaa7738f7384f1f038cfe228cc3.json) · PDF 690
+- [9.13.4.2 · Simplified equations shall not be used where member cross-sections](../records/10/1026a7c9c1e602c379085079dee2f220ef6677b66e9f110996d56ab46a441e7c.json) · PDF 690
+- [9.13.4.3 · The stressing sequence shall be considered in the design and](../records/d5/d50704384905287694e24dc0eaff5e1febca49f05a304843a298a3d2e1f065a9.json) · PDF 690
+- [9.13.4.4 · Three-dimensional effects shall be considered in design and analyzed](../records/c1/c177a9343f822446c0ec9af28162f6aac1e997eb74607ed1300154d0b5d2e298.json) · PDF 690
+- [9.13.4.5 · For anchorage devices located away from the end of the member,](../records/86/86cab10ef3a396bbf3005e002454f5cea2bc351227021be11dc1bcf31c0927e5.json) · PDF 690
+- [9.13.4.6 · Where tendons are curved in the general zone, except for mono-](../records/bc/bc5816863d52c0fa016217e340db9dd2e86714abe3cecb1d6c3d6e9896024007.json) · PDF 691
+- [9.13.4.7 · Except for mono-strand tendons in slabs or where analysis shows](../records/79/79e07eb2144e040b1973b8be73413dc21bc499e91e7b583c6ef492a694cb22c5.json) · PDF 691
+- [9.13.4.8 · Tensile strength of concrete shall be neglected in calculations of](../records/4b/4bacd7494f677537877516a5151f4cb97134f677d78cc1d1e94dece8108e9ab3.json) · PDF 691
+- [9.13.5 · Nominal Material Strengths](../records/68/684d57e642917f7bfb19510481259e84db62f6eb0843b441fc3b44a97e5c9862.json) · PDF 691
+- [9.13.5.1 · Tensile stress at nominal strength of bonded reinforcement is limited](../records/7f/7fe59c7c678e9b7f20a1a0ad0b6206991d2b17717ddb8ccc33ddfa15d21de697.json) · PDF 691
+- [9.13.5.2 · Except for concrete confined within spirals or hoops providing](../records/e4/e4a83f523579cf1c034088965114a21d814a7574504a401b5e6abef523339ad7.json) · PDF 691
+- [9.13.5.3 · Concrete strength at transfer (Anchorage): Unless oversize](../records/cf/cf9de2a0287f9c49645a32875a6cafb34ea8858b44c0825ccc63932a4e0b8c32.json) · PDF 691
+- [9.13.6 · Detailing Requirements](../records/b4/b47417d9d20acff04ffad5c7a11f83f5f0e62188690de23191002e9404d28ca6.json) · PDF 691
+- [9.14 · Design of Anchorage ones For Monostrand or Single 16 m](../records/c0/c056f4a611be44ce67da8b13337acd4c4dbf5c67a9799b51b3c7fc343fc91b86.json) · PDF 692
+- [9.14.1 · Local one Design](../records/bd/bd354f59ab26e0e276c035c2337fc826b3194121db779ebb890156608c9afe83.json) · PDF 692
+- [9.14.2 · General one Design for Slab Tendons](../records/1f/1fe4f663a80cd464b7307c17b01c70fc6551aba48de8fcdf3a086e5b8882cb8a.json) · PDF 692
+- [9.14.2.1 · For anchorage devices of 12.7 mm diameter or smaller diameter](../records/82/8269eeaf7815d53f7edf289af47434040e429438e5c9edeb3523799b5c33c627.json) · PDF 692
+- [9.14.2.2 · Two horizontal bars at least 12 mm diameter in size shall be](../records/75/7592a76809043188073ca9943e9879e1032ce4e0b8eaecf3bdfb0a6efd00149e.json) · PDF 692
+- [9.14.2.3 · If the center-to-center spacing of anchorage devices is 300 mm or](../records/d3/d39a9080af89c84d262ed400fd65135643a38615b29725064cf12f0840bf7340.json) · PDF 692
+- [9.14.2.4 · For anchorage devices not conforming to Sec 9.14.2.1, minimum](../records/ad/ad1228261c781da64405e18caa28ab08c732595ceb9a9d03ac1ffe5bf93128f1.json) · PDF 692
+- [9.14.3 · General one Design for Groups of Monostrand Tendons in Beams and](../records/9d/9d32a01c989f5dc049d2df4be94b86db501f405e3fb50b4b46dad6b46836670d.json) · PDF 692
+- [9.15 · Design of Anchorage ones For Multi-Strand Tendons](../records/28/2850a52a0118d99ea167d524383f0957431bd8936688a5a4bd5450b658026652.json) · PDF 692
+- [9.15.1 · Local one Design](../records/90/90cf3902296d941e9d48f8ebdf05fd24894ed9b3cff8a689a33800a75f8f55d3.json) · PDF 692
+- [9.15.2 · Special Anchorage Devices](../records/5f/5f52b9beee83719c571deec64cb28762b15b6c8355cca1eb006992d73d29a2f3.json) · PDF 693
+- [9.15.3 · General one Design](../records/fd/fdcbd3b9a7fe470714e050cc008c6631b843804dcfe36d6015dd9dec39ec60ea.json) · PDF 693
+- [9.16 · Cold Drawn Low Carbon Wire Prestressed Concrete (C )](../records/d0/d06b501da6890ddd00aafb07ad89d546a9e614eb2e3af048a2dbff4c0b82a9df.json) · PDF 693
+- [9.16.1 · CWPC (Cold drawn wire prestressed concrete) is termed as prestressed](../records/2c/2cc7ceb51cc1d248afba40e2c8cb29a5d2ba19c7763a80912a6562257dc2cf70.json) · PDF 693
+- [9.16.2 · Materials](../records/5b/5bf7ba43d38c6c52f574341d287d196639a3361eceb8f0baf240f2f2c471fa48.json) · PDF 694
+- [9.16.3 · Design](../records/48/482b18a82c040eae8bae589a3edc8e2e3acc1ae9366159bc703143f7d2a174eb.json) · PDF 695
+- [9.17 · External Post-Tensioning](../records/0a/0af46a145106e9c11b362e90f88d9e14672c7380d25ef85b1fb37ef4d1c85cc6.json) · PDF 695
+- [9.17.1 · Post-tensioning tendons shall be permitted to be external to any](../records/92/9205df526683581875ceaff2e8904797120c31a4a5fdcb2e53d2d78012157fa2.json) · PDF 695
+- [9.17.2 · External tendons shall be considered as unbonded tendons when](../records/f0/f0a0d71040ba12c7c40bccfd83379620b07ba91abaa93e739cfb08a0f08620b4.json) · PDF 695
+- [9.17.3 · External tendons shall be attached to the concrete member in a manner](../records/de/de07dc182b2ed057f52122eac2a2f64724dcc3626ffd4f906d7662316614661c.json) · PDF 695
+- [9.17.4 · External tendons and tendon anchorage regions shall be protected](../records/8d/8d65758bf8e4a2d6fac71e3edc78b85906c08032d8ccfd665affa8c3541befbb.json) · PDF 695
+- [9.18 · Performance Requirement Of Prestressed Concrete Design](../records/11/112291f8e432100ad3bb4b60ea37129b70de34ee97c714ad98ff6814f66c2770.json) · PDF 696
+- [9.18.1 · Classification of Performance Requirement](../records/e2/e2559223f71624908000612b3ab7ab3a25b4f8a3d4379fdf1b5a2b06e2d9b4f2.json) · PDF 696

@@ -1,0 +1,1 @@
+- [The dimensions of the struts, ties, and nodal zones shall be taken into account ](../../../records/a5/a51badaa0c25bbdd993a916a4259b596a1be42c1df913df5c1e7dd8e9e8aca3f.json) · PDF 1220

@@ -1,0 +1,36 @@
+- [3.10.5 · Heating of Bitumen and Tar](../records/50/509c95167c1806886df1b6d64e52b722b7dfd6cef9ebe4dfa9a5a2d14ea10827.json) · PDF 70
+- [3.10.5.1 · Bitumen and Tar Vessels](../records/0e/0ed3da0b48a1a07521afd997d99bec8d9d3a005e98d4d217ebdaed761e7d0e14.json) · PDF 70
+- [3.10.5.2 · Heating of Bitumen and Tar](../records/5e/5e966b41dee0e7c54f0bad8dcd19557c178ea13470e04086028b401f0a2d2960.json) · PDF 71
+- [3.10.5.3 · Other Precautions](../records/61/616e5a9e40ed5002e2df064cbc4279e8cdd69b162ae04fa398c130fdf2db57ad.json) · PDF 71
+- [3.10.6 · Flame Cutting and Welding](../records/44/4407a004fec6b9dc7fce987b0b6d159e35c86875cf79bfb22d780c1ce522a90e.json) · PDF 72
+- [3.10.7 · Riveting Operation](../records/91/91232e69c0ccea13a2d4a72aa44a209fbe194ec1aeec272a9b247019876fa58b.json) · PDF 73
+- [3.11 · Construction Hazards](../records/31/31ed1418435a0f2d4873e21a93d189868c7f18db631910147d620b538ea64514.json) · PDF 73
+- [3.11.1 · General](../records/fe/fe4396c89bd8005e8a9f654562319c67c22d677c990beef52a5f95e10442ad24.json) · PDF 73
+- [3.11.2 · Fire Hazards](../records/3c/3c764e70ac99e69018ee106128411923dc5e4fda0e1379bc005630baca439ba6.json) · PDF 74
+- [3.11.2.1 · Fire Protection](../records/82/82f450cef058369aea8a3bea8af7529e35a2fb36413eb05f372ad672bb8e86bf.json) · PDF 74
+- [3.11.2.2 · Flammable Materials and Explosives](../records/77/77c52960ef3cadd0114293c09444f594fa1881dcade5927704cdb4fa4aaf1df2.json) · PDF 75
+- [3.11.2.3 · Temporary Heating](../records/a8/a8940bf850c5955175fa944ea51b2d12ccf81d429b4a14f8c61051309364ec34.json) · PDF 75
+- [3.11.2.4 · Steam Boiler](../records/21/21ad0a7089b70a9eb3c8f397e8cf598879a5a6010c0b773c7bb4bbc233964347.json) · PDF 76
+- [3.11.2.5 · House Keeping](../records/56/56c706f82c6ecea387d4e4d09166045925999e012d76b6461cce839a452f6349.json) · PDF 76
+- [3.11.2.6 · Fire Exits](../records/82/825e5371b68db2dffa181d0cc177479aacaed8ef2ebda4ccba23971bad9122db.json) · PDF 76
+- [3.11.3 · Health Hazards](../records/25/259606f64d6e21b311fbbb66972ed9cc65073921c8fafd407d880071ce1842ed.json) · PDF 76
+- [3.11.3.1 · Emission](../records/7d/7d77e43e6d4701e3dbbc74d5a7b76617546f65c03a4ae6affab921d1e64490c0.json) · PDF 76
+- [3.11.3.2 · Clothing](../records/a1/a1c65307378fd2f93b960eaf51a24eb545be34636e65201c12174611802cc1df.json) · PDF 76
+- [3.11.3.3 · Removal of Dust](../records/2e/2ee0757fc410f6576418598c6ee8e0a1f7c6717cee9183b51775366ecee88ac9.json) · PDF 77
+- [3.11.3.4 · First Aid and Ambulance](../records/39/39c3239502553c9f24e74980c30cf6f8b509d653ee4142e3cab79de05b2802db.json) · PDF 77
+- [3.11.4 · Skin Hazard](../records/16/1690ac3a60c45d29f33281ac81e2044735e049fb8128d0edc39178f080ac0b5b.json) · PDF 77
+- [3.11.5 · Noise Hazard](../records/10/102f3e2dc66d3da3c6c67c81d650225f0835aed027f2259dbfec6b2b8ffcc9c5.json) · PDF 77
+- [3.12 · Additional Safety Requirements for Erection of Concrete Framed](../records/aa/aac9795be09847968523e3151f91ffcf1f970baf0322f44be93f1d7f734e32c7.json) · PDF 78
+- [3.12.1 · Handling of Plant](../records/85/85a07fba80758d4300689fea04b1a3b002820377a4c5c48808e47b0cbfb98d32.json) · PDF 78
+- [3.12.1.1 · Mixers](../records/98/9803588a7d69c97a243c8ab1bc27d1ecf4b01b352a237cd9d2979232e7393e50.json) · PDF 78
+- [3.12.1.2 · Cranes](../records/5b/5b4a54aa5004ae0b03f11304638e88b7a776ea7b57d6e614d8465fdf85cdb3b2.json) · PDF 78
+- [3.12.1.3 · Trucks](../records/17/17c52d789ca0e5ef659221300f311ef6666dfd0c548f39414bf9027d5027c97a.json) · PDF 78
+- [3.12.2 · Formwork](../records/46/469f9249551995a2f95bd50e98e4d49d7452992978c1f578eb03477faa2daa7c.json) · PDF 79
+- [3.12.2(a) · Formwork (a)](../records/9f/9f234e3e9b18e39416211a339063927f117ea8a8e9a25fe7f4ee0f0670dea5aa.json) · PDF 79
+- [3.12.2(b) · Formwork (b)](../records/c5/c5d2ec38182595a4b7913fb7ae3f527f8cae2c8fe329af4ac3381a72f52ae990.json) · PDF 79
+- [3.12.2(c) · Formwork (c)](../records/bc/bc544e24a39b464925f269c7e58aad29d40f67197d6fd37d09cd96a0a062b853.json) · PDF 79
+- [3.12.2(d) · Formwork (d)](../records/95/95eaa61da8a1cee22d1327f46984b6f5cb8de02738559c4724a071c4a696ce62.json) · PDF 79
+- [3.12.2(e) · Formwork (e)](../records/39/39d6916375b8de09585d3398953adeea8d4284929affd73dc94e492588c1241c.json) · PDF 79
+- [3.12.2(f) · Formwork (f)](../records/f9/f9ad1ef35969472fbf4e5c26b5ad9606f985385565b1e6bb393782dd86b7c938.json) · PDF 79
+- [3.12.3 · Ramps and Gangways](../records/b7/b7f4965964df057271306a1be25353842414d1e0b020e03129d41f19633156fd.json) · PDF 80
+- [3.12.4 · Materials Hoists](../records/08/085451dca4a4697d0ba4964dd0a8ec2abf2f4ff259784e5dbb9bf479261ce4e5.json) · PDF 81

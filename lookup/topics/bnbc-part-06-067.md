@@ -1,0 +1,42 @@
+# bnbc-part-06
+
+- [Table 6.11.10 · suggested grid](../records/44/449bfcb69ced3c2297c9f6ecd537b253329f083cb71bb860eb0fd32517059c99.json) · `grids:bnbc:2020:p06:table:6.11.10:at:pdf-1029-line-0028-char-0000:unreviewed`
+- [Table 6.11.11](../records/f3/f335ae7216a2de2bfbf44118357a3437986b06053b126b155fe19521fc0679a4.json) · `example:bnbc:2020:p06:TIMBER-LOAD-DURATION-FACTOR`
+- [Table 6.11.11 · suggested grid](../records/b7/b744c7aef1122d398e8c8c305c9fedbe6b4f9530f02ed356a10fa2e8855b25f3.json) · `grids:bnbc:2020:p06:table:6.11.11:at:pdf-1030-line-0002-char-0000:unreviewed`
+- [Table 6.11.13](../records/5c/5c17ff9633810148b488788f8ced10e0cbb34144dcb39b0001fb84235915cd98.json) · `example:bnbc:2020:p06:TIMBER-BEARING-STRESS-LENGTH-FACTOR`
+- [Table 6.11.13 · suggested grid](../records/0d/0df97f0bfa3296b21708b817e978d873ffad17e555cf7abe15d2874db1e034f1.json) · `grids:bnbc:2020:p06:table:6.11.13:at:pdf-1037-line-0002-char-0000:unreviewed`
+- [Table 6.11.14](../records/4d/4d9f33cb1499aa149cf66542d1ddfaea2feaa95c9ed1674a269abafb3146c8ce.json) · `example:bnbc:2020:p06:TIMBER-NAIL-LENGTHENING-JOINT-SPACING`
+- [Table 6.11.14 · suggested grid](../records/45/45ffb8bfea095366cea5e0672065ef59915c61d57e3942e17a07ad1d30f0255d.json) · `grids:bnbc:2020:p06:table:6.11.14:at:pdf-1042-line-0002-char-0000:unreviewed`
+- [Table 6.11.15](../records/30/3040179773cf2c8bad360fca8f45d498c3737e4fc98f6a8e9ecf47f84f5bae11.json) · `example:bnbc:2020:p06:TIMBER-NAIL-LAMINATED-BEAM-PLANK-SCHEDULE`
+- [Table 6.11.15 · suggested grid](../records/a5/a5d87d9d7fd00ff8ff189ebb1833ccc990d97377050307bb88bf5c338c62eef8.json) · `grids:bnbc:2020:p06:table:6.11.15:at:pdf-1049-line-0002-char-0000:unreviewed`
+- [Table 6.11.16](../records/3d/3ddceede2a48312f27c97df04cb15ca59078b1d83e741dfd50481bc300dc6028.json) · `example:bnbc:2020:p06:TIMBER-BOLTED-DOUBLE-SHEAR-STRESS-PERCENT`
+- [Table 6.11.17](../records/1c/1c0ced548fbec734d89c6ae1cf10085ea3df76d6f2e499b439d5d8560cd73eea.json) · `example:bnbc:2020:p06:TIMBER-BOLT-DIAMETER-FACTOR`
+- [Table 6.11.17 · suggested grid](../records/12/12b3bb4bbb1b9f3b021225c6c72d5d1d570ecbf1b78a307e08a04e8f1bcd9a05.json) · `grids:bnbc:2020:p06:table:6.11.17:at:pdf-1052-line-0023-char-0000:unreviewed`
+- [Table 6.11.18](../records/43/43ce38387e4c570fe98651626e0cd548eb00080f9cd7176688febe55d60c4f61.json) · `example:bnbc:2020:p06:LAMINATED-VENEER-LUMBER-REQUIREMENTS`
+- [Table 6.11.18 · suggested grid](../records/16/16192607ed38e40ee705ddf139aed16f186f675239080d8b88215fb7d443f137.json) · `grids:bnbc:2020:p06:table:6.11.18:at:pdf-1061-line-0002-char-0000:unreviewed`
+- [Table 6.11.2](../records/d6/d69a84824c128fed9dde7180d386f4f7b250bd5cb283a5661cd5e70c1cc681d7.json) · `example:bnbc:2020:p06:TIMBER-NAIL-DOUBLE-SHEAR-3P55`
+- [Table 6.11.2 · suggested grid](../records/dd/dd1bdbf814dd7440533db794631783a3c9ff6e683c0c5ee2bb59939899859484.json) · `grids:bnbc:2020:p06:table:6.11.2:at:pdf-1023-line-0002-char-0000:unreviewed`
+- [Table 6.11.3](../records/92/92f1fe5c8eb34ddcb3a8dce3d82f5b274898d911d8e52206a69d6dd77cb69a3c.json) · `example:bnbc:2020:p06:TIMBER-NAIL-DOUBLE-SHEAR-5`
+- [Table 6.11.3 · suggested grid](../records/47/472fec503c4f5717286eb7bcd677601a297359338c09fd9a0ebc968ac49a90da.json) · `grids:bnbc:2020:p06:table:6.11.3:at:pdf-1024-line-0002-char-0000:unreviewed`
+- [Table 6.11.4](../records/c0/c0e04fb10e066e94ea3aeb66e0f667b927e8faa09f49d1f396e0467afcd84f08.json) · `example:bnbc:2020:p06:TIMBER-PERMISSIBLE-MOISTURE`
+- [Table 6.11.5](../records/b4/b493f936f23ab10dc79104e17db33646bc3d953483d4788e67aa114da9ec853b.json) · `example:bnbc:2020:p06:TIMBER-TRUSS-CUT-SIZES`
+- [Table 6.11.5 · suggested grid](../records/83/83d2e0e2438426785bfd88b44a0ef8f23b3635f88afe2daabc95663644e83086.json) · `grids:bnbc:2020:p06:table:6.11.5:at:pdf-1024-line-0032-char-0000:unreviewed`
+- [Table 6.11.6](../records/bf/bfff01c69ac4680c873f42e4d15a3e21b43c21fd6dd512fd31da36141a1beb00.json) · `example:bnbc:2020:p06:TIMBER-PURLIN-RAFTER-BEAM-CUT-SIZES`
+- [Table 6.11.6 · suggested grid](../records/f8/f889d6af2b5b7e01cf9a11dfc5ad568ecb53964b0efc53a40630312decee19b0.json) · `grids:bnbc:2020:p06:table:6.11.6:at:pdf-1025-line-0011-char-0000:unreviewed`
+- [Table 6.11.7](../records/50/50eb383a07ce0ed62e407fb2fd5457d31c249b2c2127704e04494cfc53a9efd2.json) · `example:bnbc:2020:p06:TIMBER-PARTITION-AND-CENTERING-CUT-SIZES`
+- [Table 6.11.7 · suggested grid](../records/40/40fecdbe9bc54ff32ab9da96b7a7328c4a1d5d47fd647828d0bddcbb00d48a07.json) · `grids:bnbc:2020:p06:table:6.11.7:at:pdf-1025-line-0020-char-0000:unreviewed`
+- [Table 6.11.8](../records/ef/eff45bfe50fa446b96d656ada2c69e18325b3e847fb80307f26b29f0e6de9a3f.json) · `example:bnbc:2020:p06:TIMBER-CUT-SIZE-DEFECTS`
+- [Table 6.11.9 · suggested grid](../records/ba/ba5de80d8c87422a77093de75453ede063d7f956afe2b9a51b391dce31a87ba9.json) · `grids:bnbc:2020:p06:table:6.11.9:at:pdf-1029-line-0009-char-0000:unreviewed`
+- [Table 6.12.1](../records/ae/aec6379b4ee9da9c4bb99ecade539ceb713e07a7907a7d343302f5c634fa56ef.json) · `example:bnbc:2020:p06:FERROCEMENT-SAND-GRADATION`
+- [Table 6.12.1 · suggested grid](../records/ce/cefb415330cb1fc9353697497a2844c6bf202c4a07887f94ffc12e0237f9ac6a.json) · `grids:bnbc:2020:p06:table:6.12.1:at:pdf-1077-line-0002-char-0000:unreviewed`
+- [Table 6.12.2](../records/f8/f884f7a8cd8c0a8907f05ff4bdbaad76f732d114343cea9f653ea0f55aa9c863.json) · `example:bnbc:2020:p06:FERROCEMENT-STEEL-STRENGTH-AND-MODULUS`
+- [Table 6.12.3](../records/60/6029a0658e2fa6668240a454e4201190e095684b857769b4ea98a67a57429acb.json) · `example:bnbc:2020:p06:FERROCEMENT-GLOBAL-EFFICIENCY`
+- [Table 6.12.3 · suggested grid](../records/3f/3f92d4523de14d8e886bf1710e33b90b6230566ab44cc82f1a676bc79f7c4766.json) · `grids:bnbc:2020:p06:table:6.12.3:at:pdf-1083-line-0002-char-0000:unreviewed`
+- [Table 6.2.1](../records/94/94463de87a106f8f89fdf542db3f30d8f34f7d7d42a856cc23887d7ff0f91e99.json) · `example:bnbc:2020:p06:BASIC-MATERIAL-UNIT-WEIGHTS`
+- [Table 6.2.1 · suggested grid](../records/33/333208d9ca179932690c1a17501833d06276b783e8de68989e015dba8d4ee7c5.json) · `grids:bnbc:2020:p06:table:6.2.1:at:pdf-0062-line-0024-char-0000:unreviewed`
+- [Table 6.2.10](../records/a1/a1ecbc35dc2a3a9ce8d63622904fbc3848e2ea1a8bc7cbfdcd6d47b904a3d60b.json) · `example:bnbc:2020:p06:TERRAIN-EXPOSURE`
+- [Table 6.2.10 · suggested grid](../records/df/df71af348e6e6fc2ed7c1cab6f7d95ff4f513b954144dccde1d80a34757c1930.json) · `grids:bnbc:2020:p06:table:6.2.10:at:pdf-0135-line-0002-char-0000:unreviewed`
+- [Table 6.2.11](../records/36/36a08139762e17548ad91e59dc06dce3ab55ed2e51c42a32f91faaa26198bb59.json) · `example:bnbc:2020:p06:VELOCITY-PRESSURE-EXPOSURE`
+- [Table 6.2.11 · suggested grid](../records/8f/8fff921a63dcc11efc5d722b3d45d2364326a16ef651b1a279b1d56c3cb7a71c.json) · `grids:bnbc:2020:p06:table:6.2.11:at:pdf-0135-line-0011-char-0000:unreviewed`
+- [Table 6.2.12](../records/3f/3f242c76b6204247da67b37362eb8aa5a11b68704f9dc2c7552e2034221b805f.json) · `example:bnbc:2020:p06:WIND-DIRECTIONALITY`
+- [Table 6.2.12 · suggested grid](../records/f8/f8cb33a1a89bb609cbf7f83b6c80df7ed887a703e3841e720668e3aecc4e1285.json) · `grids:bnbc:2020:p06:table:6.2.12:at:pdf-0136-line-0025-char-0000:unreviewed`

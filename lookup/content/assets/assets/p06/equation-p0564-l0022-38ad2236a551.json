@@ -1,0 +1,203 @@
+{
+  "bbox": [
+    197.99861,
+    434.98772,
+    450.05495,
+    446.02772
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 22,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.7.38:at:pdf-0564-line-0022",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.7.38",
+  "official_reference_id": "bnbc:2020:p06:equation:6.7.38",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 564,
+  "raw_line_sha256": "9f7d65b66c963a38274882675e8a877303f0a520e14552e70e771f38781026b6",
+  "raw_page": "raw/part-06/page-0564.json",
+  "raw_page_sha256": "1766c32f5a199a6069f6f0b1f0cb67c93479e0db09a0012975d91caf5c3fa9f1",
+  "raw_text": "pk ≤(cid:141)ph (6.7.38)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        207.00066,
+        335.03348,
+        239.99819,
+        345.59348
+      ],
+      "line": 17,
+      "text": "weight."
+    },
+    {
+      "bbox": [
+        197.9974,
+        355.07348,
+        251.60756,
+        365.63348
+      ],
+      "line": 18,
+      "text": "= Žk^+Žk`"
+    },
+    {
+      "bbox": [
+        125.99943,
+        380.99348,
+        486.13379,
+        391.55348
+      ],
+      "line": 19,
+      "text": "(c) Design Strength: Design strength in flexure is the nominal moment strength,"
+    },
+    {
+      "bbox": [
+        143.99995,
+        395.03348,
+        486.09417,
+        405.59348
+      ],
+      "line": 20,
+      "text": "ph multiplied by the strength reduction factor, (cid:141) and shall equal or exceed"
+    },
+    {
+      "bbox": [
+        143.99995,
+        409.07348,
+        255.81698,
+        419.63348
+      ],
+      "line": 21,
+      "text": "the factored moment, pk"
+    },
+    {
+      "bbox": [
+        197.99861,
+        434.98772,
+        450.05495,
+        446.02772
+      ],
+      "line": 22,
+      "text": "pk ≤(cid:141)ph (6.7.38)"
+    },
+    {
+      "bbox": [
+        144.0004,
+        461.03348,
+        176.28133,
+        471.59348
+      ],
+      "line": 23,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        180.00087,
+        481.07348,
+        333.17842,
+        491.63348
+      ],
+      "line": 24,
+      "text": "ph = nominal moment strength"
+    },
+    {
+      "bbox": [
+        197.99761,
+        506.63338,
+        284.93382,
+        517.55348
+      ],
+      "line": 25,
+      "text": "= -(cid:4)!(cid:6)(cid:8)(0−2/2)"
+    },
+    {
+      "bbox": [
+        179.99917,
+        533.03338,
+        310.7742,
+        543.59338
+      ],
+      "line": 26,
+      "text": "-(cid:4)! = effective area of steel"
+    },
+    {
+      "bbox": [
+        215.99964,
+        557.29786,
+        249.95172,
+        565.95658
+      ],
+      "line": 27,
+      "text": "ß&`Ï'ªà"
+    },
+    {
+      "bbox": [
+        197.99805,
+        565.07338,
+        269.36867,
+        575.63338
+      ],
+      "line": 28,
+      "text": "= and"
+    },
+    {
+      "bbox": [
+        228.72042,
+        571.09786,
+        237.09995,
+        579.75658
+      ],
+      "line": 29,
+      "text": "`Ï"
+    },
+    {
+      "bbox": [
+        179.99953,
+        590.99338,
+        407.27857,
+        601.55338
+      ],
+      "line": 30,
+      "text": "2 = depth of stress block due to factored loads."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0564-l0022-38ad2236a551.png",
+    "pdf_page": 564,
+    "pixel_bbox": [
+      367,
+      1232,
+      1506,
+      1387
+    ],
+    "pixels": [
+      1139,
+      155
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "a2cc44147bf06f66d21a50e42ad783a337b3fed0aae03fb58d6af5de4ceedb61",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    410.98772,
+    501.84,
+    462.02772
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.7.1.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,36 @@
+- [1.1 · General](../records/9b/9b63d19a4d1eb7bd72ce3605c539477624ef1998de2b5c320fdc5e544d4ae883.json) · PDF 3
+- [1.2 · Applicability](../records/13/1364485a69640f3dc56c5d667f621e96b2836b49bbb032ae65353668fd8dab7d.json) · PDF 3
+- [1.2.1 · General](../records/2d/2d60e79bd5cb735688902e983668185658b786d0a07dd01d1903f2affe6733ca.json) · PDF 3
+- [1.2.2 · Change in Use](../records/00/0070040aac220a84736c180292115445ea43333394db9343ff44bef384e5fd59.json) · PDF 3
+- [1.2.2.1 · No change in use of any existing building shall be made without permission](../records/49/4953b06235f598bff5f27da155502f3617f5e98c29024a65f79ffc15d1f1b1af.json) · PDF 3
+- [1.2.2.2 · No change in use of an existing building shall be allowed if the proposed use is](../records/b4/b47e6d0fb60b0a02254471d2292c256fb69ce24ab182ab278ee878ba3b7c1a50.json) · PDF 3
+- [1.2.2.3 · Where an existing building is changed to a new use group classification, the](../records/89/8985d989522fc39c4ac3ea8dbc62674a40b953115591c12972b929dd93dd36df.json) · PDF 3
+- [1.2.3 · Part Change in Use](../records/86/86f8ce9d9b0163280db5620ab1d70bdbec433a8fb4b0128ce29e071318cdee66.json) · PDF 3
+- [1.2.3.1 · No change in use of any part of an existing building shall be made without](../records/ec/ecf78bc9b5d40884a804a5441327254dbd5892b124666846e8361d75f5da0afd.json) · PDF 3
+- [1.2.3.2 · Where a portion of the building is changed to a new use group classification,](../records/49/4904165515657e8941b21f949cd5b214b0e6a31cbe3cf0097d0ee9c74b252572.json) · PDF 4
+- [1.2.3.3 · Where a portion of the building is changed to a new use group classification,](../records/cf/cf2bba97893e2df296b8689de280a46cae412b7840b89b8f400b1d7ca91cf180.json) · PDF 4
+- [1.2.4 · Additions](../records/96/96496b0ae67c09a2d53db2c6bee35c774aa6cf011413722ed6c7f56ccce61fd2.json) · PDF 4
+- [1.2.4.1 · No addition to any existing buildings shall be made without permission from the](../records/99/9933c31e24736e7efa5b4fba961bf35232110829056e3d5d7079f72320adf7db.json) · PDF 4
+- [1.2.4.2 · Additions to existing buildings shall comply with all the requirements of this](../records/1d/1db132817c5c0fe02a4dfcf641f66fa5682e87c0513413543099db776513ab40.json) · PDF 4
+- [1.2.4.3 · The combined height and area of the existing buildings and new additions shall](../records/2f/2febe7386f6cb6f147803d5ed1aa17f441f24c0737059c45de1b83ee2805a18b.json) · PDF 4
+- [1.2.4.4 · Where a separating wall that complies with Part 4, Fire Protection, is provided](../records/2b/2b7875734937f9bae97b48d916e33ef287ad12d0e35e42bab8e8443a7bf062a4.json) · PDF 4
+- [1.2.5 · Alterations](../records/ed/ed4cbb48a90b8999bbbd19c105938c3ad6a1ed2cbd5c90290e8f6fb2f72ca6ac.json) · PDF 4
+- [1.2.5.1 · An existing building or portion thereof which does not comply with the](../records/70/700be4c33c608b7afdebc0f3b86c120962c3bf7b97fc9ee06b2a4bb5a17952b7.json) · PDF 4
+- [1.2.5.2 · If, in the alteration the present level of safety or sanitation is to be reduced](../records/bc/bc719abf0940d07ed94cf715a441a614b74b1ce6893fea1770d6b9c0c2ab47e4.json) · PDF 4
+- [1.2.6 · Removal](../records/31/310b4146d0be85fe99a0fbc91559cc08ae8ba194d4d075684a8849d3db465c68.json) · PDF 4
+- [1.2.6.1 · Any construction within the site which does not have approval of the](../records/2d/2df0a3ecc7d65c551a3d8db2dce307bb0cd2a6bc3e08c3d64f650b65d233b8bd.json) · PDF 4
+- [1.2.6.2 · Before demolishing a building of construction Type 1 Part 4 Fire Protection the](../records/f3/f32ad10edf65e001a70af1821bb37dc159d9c79c56ab2e62d9be5fee79e14aa4.json) · PDF 5
+- [1.2.6.3 · A permit to demolish a building shall not be issued until a clearance is obtaine](../records/e3/e3277dbc90f13955c0cec3ea6bae8400d4b11dcac621eb7fa3f66a1c6485361c.json) · PDF 5
+- [1.3 · Implementation](../records/3a/3ab8e2227063376e5f7e8c87647881a514ad8035c5d302a841f60ae29f06f422.json) · PDF 5
+- [1.3.1 · Investigation and Evaluation](../records/61/61a603ba1ff167a064018101fd51ecbcb07c366b259cbcd775e82a7677f31404.json) · PDF 5
+- [1.3.2 · Structural Analysis](../records/8d/8da534d33034c59d7ca66393194e1a2ccc9564a3246041bebf99dfcdcb5904ef.json) · PDF 5
+- [1.3.2.1 · The owner shall have a structural analysis of the existing building carried out ](../records/39/3911f7351c8291dc47ef50ef492c3a0dd85fafe5c75b4ffc33c226874f1d502b.json) · PDF 5
+- [1.3.2.2 · The existing building together with the addition or alteration shall be capable ](../records/19/19d528101e0bd28d226097426b1e2b7582c2fca08ef4bc32bab55e281755b125.json) · PDF 5
+- [1.3.2.3 · For Detail Engineering Assessment (DEA) of existing light manufacturing](../records/ca/ca003a8844f10fd7cdf79211c11a38461c465b7dbe5d4cdf8cc4a61c46a84bc3.json) · PDF 5
+- [1.3.3 · Submittal](../records/5c/5c26e829d18ba73570f9e74dd2a46684687d22afe5c964e7eb6d430f4d733b3a.json) · PDF 5
+- [1.3.4 · Determination of Compliance](../records/9a/9a3dd7c373a76d5d58fabbada089938da3d88381c6d3ae81c1485628e299a44b.json) · PDF 5
+- [2.1 · Evaluation](../records/dd/dd87eeeb4f2779a0db012fb1e4ad3e9be9be6f8b8418321ac4305d910071ebeb.json) · PDF 6
+- [2.1.1 · Planning Requirements](../records/4f/4f9884840de7929351bc1f33eba70d4a5c8aebd408b4f26c5166cbff76cb0da0.json) · PDF 6
+- [2.1.1.1 · The permitting authority through building officials shall determine if any](../records/0a/0aeb8c1629dff86ecb90caac40f42217b637c4044d88def2dd1e1ea27fe587ee.json) · PDF 6
+- [2.1.1.2 · The general requirements for buildings in various occupancy classes and types](../records/e0/e0352a40b2c6f9c0a9dc0d0783167ddcbaabbfe0f427928d3a7f1d889bb78607.json) · PDF 6
+- [2.1.1.3 · The existing building with proposed alteration or addition shall conform to the](../records/b5/b57bb8fa29a6016b6f47d6f763dcbec72f2c0ff3665a085dd19fba19b446af5f.json) · PDF 7

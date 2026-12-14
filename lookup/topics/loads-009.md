@@ -1,0 +1,23 @@
+# loads
+
+- [Wind Directionality Factor K_d › Arched roofs](../records/74/74168d217c460ffbd04b9aa1b1b6d26a642c90924b312fb68733b21baac412f8.json) · `bnbc:2020:p06:table:6.2.12:at:pdf-0136-line-0025-char-0000:source-row:003`
+- [Wind Directionality Factor K_d › Buildings, components and cladding](../records/66/66494f31019046ae23823504fe0c435ad9adeee75a3275411a5ae1e8099e1590.json) · `bnbc:2020:p06:table:6.2.12:at:pdf-0136-line-0025-char-0000:source-row:002`
+- [Wind Directionality Factor K_d › Buildings, main wind-force resisting system](../records/85/85064236663e8fa026a4b774544709cd2b6a06f4cc20912acc59eede44633cca.json) · `bnbc:2020:p06:table:6.2.12:at:pdf-0136-line-0025-char-0000:source-row:001`
+- [Wind Directionality Factor K_d › Chimneys, tanks and similar structures, hexagonal](../records/f6/f60363927bdb1f22788bb2a186fc154b4d699f3a4a368e7ccffeb8dbf7633b33.json) · `bnbc:2020:p06:table:6.2.12:at:pdf-0136-line-0025-char-0000:source-row:005`
+- [Wind Directionality Factor K_d › Chimneys, tanks and similar structures, round](../records/b6/b677c499e0a2d846d51001a0ff23f4808751babc3384279471741fb9b839127d.json) · `bnbc:2020:p06:table:6.2.12:at:pdf-0136-line-0025-char-0000:source-row:006`
+- [Wind Directionality Factor K_d › Chimneys, tanks and similar structures, square](../records/51/51706023378eb2e7f7da5751d4fe893fa1aaf8bfde94d51d6f65b5d9846c630f.json) · `bnbc:2020:p06:table:6.2.12:at:pdf-0136-line-0025-char-0000:source-row:004`
+- [Wind Directionality Factor K_d › Open signs and lattice framework](../records/58/58615399935c48f23fb3c792ccf08bacb440df148ea2c4e8f7defe09ccff407c.json) · `bnbc:2020:p06:table:6.2.12:at:pdf-0136-line-0025-char-0000:source-row:008`
+- [Wind Directionality Factor K_d › Solid signs](../records/e6/e611f2464d49a6cf9ee546a4f484a8d04e370b8b0f8cfe40f1b3e460fb857016.json) · `bnbc:2020:p06:table:6.2.12:at:pdf-0136-line-0025-char-0000:source-row:007`
+- [Wind Directionality Factor K_d › Trussed towers, other cross sections](../records/df/dfb68f73945ca195532d4904a05f1d6f011f5a1b1d7cf4ddac939f6ad3288c41.json) · `bnbc:2020:p06:table:6.2.12:at:pdf-0136-line-0025-char-0000:source-row:010`
+- [Wind Directionality Factor K_d › Trussed towers, triangular, square or rectangular](../records/2e/2e71b4f14c2e1c5e5c7ff1c7f9d1f1a7034b9dec86346b1b55d5e2df05d2c178.json) · `bnbc:2020:p06:table:6.2.12:at:pdf-0136-line-0025-char-0000:source-row:009`
+- [Wind Terrain Exposure Constants](../records/d4/d451197760995a7d47e16c3240c32ff014630d53867df6945e6eb8f637f17a68.json) · `bnbc:2020:p06:table:6.2.10:at:pdf-0135-line-0002-char-0000`
+- [Wind Terrain Exposure Constants › Exposure A](../records/67/67fbbb043e2ce5010a4611349c8fdce0332358e8bd719fbe792e38c3f7b6ee90.json) · `bnbc:2020:p06:table:6.2.10:at:pdf-0135-line-0002-char-0000:source-row:001`
+- [Wind Terrain Exposure Constants › Exposure B](../records/be/be1b61b53296b2f51c5b69c946d3fdc5a4eec683f7bcfb5dca01f42de8d609ff.json) · `bnbc:2020:p06:table:6.2.10:at:pdf-0135-line-0002-char-0000:source-row:002`
+- [Wind Terrain Exposure Constants › Exposure C](../records/76/766a1fe766e6863b5d3710f24b9c8dcb3af8647aa15b7fd09c993b6da3959cc0.json) · `bnbc:2020:p06:table:6.2.10:at:pdf-0135-line-0002-char-0000:source-row:003`
+- [Wind topographic factor](../records/a9/a92ca381ae9f565ed97968c0ec1619654ebbfa815085a97242bd470d9dfceda1.json) · `bnbc:2020:p06:equation:6.2.5:at:pdf-0086-line-0026`
+- [Wind turbulence integral length scale](../records/d6/d64b746807d2f011271a11cfa281d2c8bf3019cf9c36948d652abd8953a3ce8c.json) · `bnbc:2020:p06:equation:6.2.9:at:pdf-0087-line-0013`
+- [Wind turbulence intensity at equivalent height](../records/7f/7fe0303b4568642e838767ded84fbf079286106703448a6f5ae0cb1230592e6c.json) · `bnbc:2020:p06:equation:6.2.7:at:pdf-0086-line-0040`
+- [Wind-load eccentricity for flexible structures](../records/91/91096f636279a27b3ec5186f92e092bf6a0e563ab1c96a3fa36268c11923dd72.json) · `bnbc:2020:p06:equation:6.2.23:at:pdf-0092-line-0020`
+- [Working-stress axial load cap for spiral or composite compression members](../records/39/394d15f897b3322b8f5efe5ca170f676b47d3b6bf917bfb6db48dda5589d3af3.json) · `bnbc:2020:p06:equation:6.J.31:at:pdf-1247-line-0008`
+- [Working-stress axial load cap for tied compression members](../records/7d/7d384fd59bb99b9687133d7737890218458e1860cc37213b8aa74596d7f774de.json) · `bnbc:2020:p06:equation:6.J.32:at:pdf-1247-line-0023`
+- [Yards and terraces, pedestrian](../records/b4/b40ff9b1c383123dbcdb1d5f2b850c221def2e77e4a107408dfe3dffa8d3b813.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r101`

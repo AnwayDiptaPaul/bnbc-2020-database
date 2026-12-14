@@ -1,0 +1,26 @@
+- [8.D.1 · Figure 8.D.1 Figure 8.D.1 Noise Criteria (NC) and Balanced Noise Criteria (NCB) ](../records/0d/0d4914dd4e008347fdde048112417ef17776a82ebf0ff2fb526d30d5ebd2ba15.json) · PDF 453
+- [8.D.2 · Figure 8.D.2 Figure 8.D.2 Recommended Criteria for Sound Insulation between Dwel](../records/ea/eab605027b3d14d524f6f650b947fdab71c05d360901270b8aa7a79ca956d714.json) · PDF 453
+- [8.E.1 · Speech and Music in Aural Field](../records/c9/c979772ba42dac9ce9d2e789f82bfab55d045960b520a5239ecba5a2f3c1d474.json) · PDF 457
+- [8.E.2 · Recommended proportion of a space](../records/d0/d0c62130b8eac04afadc8679f65e8a2f9806816594325fee8f509204d52240be.json) · PDF 457
+- [8.F.1 · Activity Flow Diagram: Planning, Design, Assessment and Construction in Building](../records/9e/9edcb722bd69ab26e34cf1744aad2c8ceffbf5ad78f731a7bdf35a78c63d3615.json) · PDF 458
+- [8.I.1 · Coefficients for Percentage Syllable Articulation (PSA)](../records/cd/cdcd0f8453b64933dcc8e6e17b48761570bab3c9d8e43eb902dd11828c806ec2.json) · PDF 463
+- [8.I.2 · Figure 8.I.2 Figure 8.I.2 Liveliness of a Room as a Function of its Volume and T](../records/ba/ba72782689b4efcd2cec3ba1ed770fbbb7891affcf1c857b40d7df7117c123dc.json) · PDF 463
+- [8.J.1 · Figure 8.J.1 Figure 8.J.1 Speech Privacy Analysis Sheet](../records/aa/aaef407e36293ccfd866af1fe018a0cde869c13016bb45a1794aced8b7a81bf4.json) · PDF 464
+- [8.O.1 · Figure 8.O.1 Figure 8.O.1 Water supply demand for various load in water supply f](../records/53/5347853efab48cf2417e03fe2e4ed97db0c96a8a091514b9606fa8a8ff484e5f.json) · PDF 477
+- [8.O.2(a) · Figure 8.O.2(a) Figure 8.O.2(a) Direct connection of roof storage tank with publ](../records/53/53a3c7e061d2ce356709637ff52f68af7763a2a804971499a2d6b3baff29c0e0.json) · PDF 477
+- [8.O.2(b) · Figure 8.O.2(b) Figure 8.O.2(b) System incorporating balancing roof tank and dir](../records/01/010db3c55948c3ffda7735f1ab5c096e36f304fe4f4f0c84a8b2f58933adebea.json) · PDF 478
+- [8.O.2(c) · Figure 8.O.2(c) Figure 8.O.2(c) System incorporating underground tank](../records/b8/b830f63edca0bee620ba205c1e3357b5ac621a628b83e986fc275e5acfa528dc.json) · PDF 479
+- [8.O.3(a) · Figure 8.O.3(a) Figure 8.O.3(a) Zoning floors (5) by intermediate tanks supplied](../records/a0/a04160d4da4d38c569bfdb249616170765fa586f283903f7d3be969b1a6044e0.json) · PDF 480
+- [8.O.3(b) · Figure 8.O.3(b) Figure 8.O.3(b) Zoning floors (5) by intermediate tanks supplied](../records/c5/c51ddd66aa77f10747820c755a4746a5a7a2adc396ce1ccca73eeccab38cb0de.json) · PDF 481
+- [8.O.3(c) · Figure 8.O.3(c) Figure 8.O.3(c) Gravity water supply system with pressure–reduci](../records/d3/d336b5c4d6a29ced211990b883129d195700fe805595ebeddf01d0feab43f2e9.json) · PDF 482
+- [8.O.3(d) · Figure 8.O.3(d) Figure 8.O.3(d) Hydro-pneumatic system of water supply in a buil](../records/82/8254f2b37452985feb26100326b907745c861faec518765c05f8345cd0a87f32.json) · PDF 483
+- [8.O.4 · Figure 8.O.4 Figure 8.O.4 Hazen-Williams nomograph with roughness coefficient, C](../records/ba/ba19d6806405e0601dc9a1f76a2ce80f5bdd39f6f91152645679fb10b5b19460.json) · PDF 484
+- [8.O.5 · Figure 8.O.5 Figure 8.O.5 Friction loss through taps and tees](../records/79/79a13dc06d75d5c19e3549ba0bf10cd2f74b4c2c36038ca81aeed6f8a22a937c.json) · PDF 485
+- [8.O.6 · Figure 8.O.6 Figure 8.O.6 Loss of pressure through disc - type meter in kPa](../records/d8/d8d67a20cb060cb611155dcd2e7ef05f4eda5f7534f401b6a174809a701125b4.json) · PDF 485
+- [8.O.7 · Figure 8.O.7 Figure 8.O.7 Friction loss in fairly rough pipe](../records/ca/ca188abcbd89a7b4d4fdc468292a14718f4e505627c392bd4995055c6e63c141.json) · PDF 486
+- [8.O.8 · Figure 8.O.8 Figure 8.O.8 Friction loss in rough pipe](../records/21/21c838c0a4119cd8631d33c583cc393097e857be628350ab2459ad991ffd9096.json) · PDF 486
+- [8.O.9 · Figure 8.O.9 Figure 8.O.9 Friction loss in fairly smooth pipe](../records/a3/a32c3073d844d3fcccd9e1e3cd0eefd20cc37249b03bca975268a8f6f9acb11e.json) · PDF 487
+- [8.O.10 · Figure 8.O.10 Figure 8.O.10 Friction loss in copper pipe](../records/bc/bc09a9b78e6987bc60372760190c9083d74a391b9df6a1fbe4e520ad50e534dd.json) · PDF 487
+- [8.R.1 · Figure 8.R.1 Figure 8.R.1 One-hour rainfall (in mm) map for Bangladesh](../records/5d/5dda010386b078e27bfa2fac28d97eef1835255cfe73599424375fd32acb5e21.json) · PDF 490
+- [8.U.1 · Figure U.1 Figure U.1 Catchment area of flat roof and surface wall](../records/5a/5a2b5ce4dfd55637ed3dcbae98c4d9308e86a59e43b12278d7df7e16b8721564.json) · PDF 494
+- [U.1 · Figure U.1 Figure U.1 Catchment area of flat roof and surface wall](../records/5a/5a2b5ce4dfd55637ed3dcbae98c4d9308e86a59e43b12278d7df7e16b8721564.json) · PDF 494

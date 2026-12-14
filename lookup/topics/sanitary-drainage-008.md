@@ -1,0 +1,42 @@
+# sanitary-drainage
+
+- [A distribution box shall be provided to receive the effluent from the septic](../records/35/35f93cda1230e021068b6d0bbcb980cd33c0a9a2dcb59d6c727ad157fb3d6f3a.json) · `bnbc:2020:p08:chapter:6:clause:6.9.15.1`
+- [Access should be one of the following four types :](../records/10/109c1b54f2567d20f83bf25ad3b461bf889eff78f11acdb0305e1de58b5dad22.json) · `bnbc:2020:p08:chapter:6:clause:6.9.7.3`
+- [All buildings having basement floor below the surrounding sewer system and](../records/b9/b9ac280c3a45c5e3bec4dffb4370da8da40b49fb7ead906475e8385ddac98fe6.json) · `bnbc:2020:p08:chapter:6:clause:6.13.1`
+- [All buildings having basement floor below the surrounding sewer system and](../records/7f/7f4465a827bed5244110029e07bcd32ab144a5fe3bed66ecee4d35b91762f7f0.json) · `bnbc:2020:p08:chapter:6:clause:6.13.2`
+- [All buildings higher than 6-storeys shall be provided with refuse chute system](../records/f1/f1c52f5a65b1cc966e9004bd183aba3e016ef430856b3a08e20a6147eb152e6e.json) · `bnbc:2020:p08:chapter:6:clause:6.12.1`
+- [All plumbing fixtures shall be made of smooth and nonabsorbent materials, free](../records/e3/e3edf0e555e0ad69c1a1c64160fcc8c4eece459502d69585221c117cc44355c7.json) · `bnbc:2020:p08:chapter:6:clause:6.9.5.1`
+- [All vent and branch vent pipe shall be so graded and connected that sufficient](../records/5e/5ecee0e32790638f7574c1605733252adcce5a91c8c28b3c0020ad33e9bc9bc5.json) · `bnbc:2020:p08:chapter:6:clause:6.9.6.12`
+- [Annulment of License](../records/7b/7b4d91b9253b2b0c8788a8709baf9db8ab48cd7ba16fa4436fb33485c555ed14.json) · `bnbc:2020:p08:chapter:6:clause:6.5.3`
+- [Application for Permit](../records/85/853158264390ada1aee516116d6f803e668862ce20212b89a9eca2fcc2a9dbe2.json) · `bnbc:2020:p08:chapter:6:clause:6.4.2`
+- [Automatic clothes washers](../records/cb/cb4d4cc1f2b6974e6b6c0874a98c78637a6bb47aa7a279a8692177a3b698e114.json) · `bnbc:2020:p08:chapter:6:clause:6.6.2.2`
+- [Basement Floor Drainage System](../records/b3/b36b7b154b98a6e1d209f7096dd618666339277b7c3ca1178deb040773dfa960.json) · `bnbc:2020:p08:chapter:6:clause:6.13`
+- [Bedding and Backfilling](../records/5f/5f745d7c3842603825f71038722231dfccc5994670cb0a0fc58d7eac5632b5e0.json) · `bnbc:2020:p08:chapter:6:clause:6.9.9`
+- [Bedpan steamers](../records/ed/edf3467510f8f8eb96762d35d084030ec30ceaf7a334dd984377f467da085c76.json) · `bnbc:2020:p08:chapter:6:clause:6.14.4.4`
+- [Bedpan Washer and Clinical Sink](../records/76/76848a4e3590fe4560f5084c28bbe538d3890b8c9cea5bfc07d49884eb476982.json) · `bnbc:2020:p08:chapter:6:clause:6.14.3`
+- [Building sewer](../records/00/003903dd3e592a408c482a0d8190aa139ef9731e82a54cc652d7c51e4adfacf7.json) · `bnbc:2020:p08:chapter:6:clause:6.15.2.2`
+- [Clearance of Blockages](../records/e2/e2a7ab8424443eb66e5df98531901242d2fb3120f90b8b38233c563d6cabe18f.json) · `bnbc:2020:p08:chapter:6:clause:6.9.7`
+- [Completion Certificate](../records/40/40337aba773b462f9261a873462f6218d4c468b99432eb66ed0b53f8f225c70f.json) · `bnbc:2020:p08:chapter:6:clause:6.15.3`
+- [Construction Relating to Conveyance of Sanitary Wastes](../records/97/97f604638857e2bf34b5a2ee0b8ee1c86b1d1332fc8295e8b53680ec9d4f4419.json) · `bnbc:2020:p08:chapter:6:clause:6.11`
+- [Conveyance of Sanitary Wastes](../records/82/82afc80a57f534d97f41d70cee180b25485fce81f7d82676bd32508ebdb23475.json) · `bnbc:2020:p08:chapter:6:clause:6.11.1`
+- [Design Considerations](../records/97/97f70da410d7df66dc5346f68382e9baf8fcbfce5af612f31d57f86566950ee2.json) · `bnbc:2020:p08:chapter:6:clause:6.9`
+- [Design of Drainage and Sanitation System](../records/e6/e648ad3799040e1e9f00dcf920017b475c98d378df3bf3d0bbdedf0e78414978.json) · `bnbc:2020:p08:chapter:6:clause:6.10`
+- [Different Building Drainage Systems](../records/ba/babff489b4a1bc48d3481e3c86df20d92ffc1e024a372e621e707f7940c7ca18.json) · `bnbc:2020:p08:chapter:6:clause:6.9.3`
+- [Disposal Field and Seepage Pit](../records/62/62d039b6a95f43d52686396d6ccbcc9afe0fc12c15983941b673ee8d64a0f9c9.json) · `bnbc:2020:p08:chapter:6:clause:6.9.15`
+- [Drainage and Sanitation Plans](../records/48/4848744c4fc81818a74e1eebb9e1fa0882ad68446f433d9cad7eed2429f7c042.json) · `bnbc:2020:p08:chapter:6:clause:6.4`
+- [Drainage and Sanitation Requirement](../records/bd/bd34891a33afd9aa77c34a6e2d03ca94d3ac0358d3005b916aa0fb1f0cea9c88.json) · `bnbc:2020:p08:chapter:6:clause:6.6`
+- [Drainage and sanitation requirements for traffic terminal stations](../records/90/90c4995d562fe39e234cad5eb2e1eba63b2baea190e372230b94afca2b6d57bc.json) · `bnbc:2020:p08:chapter:6:clause:6.6.2.5`
+- [Drainage and venting system](../records/53/532626968e700dbadbd68221c5a5d2e911bab982281563760743d015f587e0da.json) · `bnbc:2020:p08:chapter:6:clause:6.15.2.1`
+- [Each disposal field shall have at least two outlet distribution lines from the](../records/78/78d2cdf45b0cdc38e94218d78faf9b20663cf7db36efa6fd7779db0991907345.json) · `bnbc:2020:p08:chapter:6:clause:6.9.15.5`
+- [Effluent from septic tank(s) shall not discharge into open water courses.](../records/f7/f7af09e58071b14bf6356c61d2966697d12d222e2111ca1117bba29b6eede7a0.json) · `bnbc:2020:p08:chapter:6:clause:6.9.12.5`
+- [Estimation of Maximum Load Weight of Waste Water](../records/6b/6b6c9ff3732ff6893214e153d4cccbd3fc3eb3b9798f8f7927b8059264b2a649.json) · `bnbc:2020:p08:chapter:6:clause:6.10.1`
+- [Examination and Certification](../records/0e/0e7b63f16933cc00be1260a309bf2a2de7573b9f2a0b640468c5d545bd108b89.json) · `bnbc:2020:p08:chapter:6:clause:6.5.2`
+- [Figure 8.6.1 Figure 8.6.1 Single stack system](../records/0b/0b8f073a7dad615d2c02e24bd1f9bc129bbb31d2a292d3954138fdfd1e502cd8.json) · `bnbc:2020:p08:figure:8.6.1:at:pdf-0369-line-0010-char-0000`
+- [Figure 8.6.10 Figure 8.6.10 Drop manhole](../records/59/5910a8bd578ccf281b8d122fc4cce27464505c0d9b1fb3b81991b2341a87d826.json) · `bnbc:2020:p08:figure:8.6.10:at:pdf-0379-line-0013-char-0000`
+- [Figure 8.6.11 Figure 8.6.11 Bedding for rigid pipes](../records/a3/a3d1f21fdd840802f212fad9ecaf34cd91025a7cc3370c4f1aef03e41b3addee.json) · `bnbc:2020:p08:figure:8.6.11:at:pdf-0380-line-0002-char-0000`
+- [Figure 8.6.12 Figure 8.6.12.](../records/e6/e66d882854b5d6a5d27c089554275fec681396629d5a74fb53993d375d7fe33d.json) · `bnbc:2020:p08:figure:8.6.12:at:pdf-0379-line-0004-char-0000`
+- [Figure 8.6.12(a) Figure 8.6.12 (a) Bedding for flexible pipes; (b) Flexible pipes bedding under concrete slab](../records/c0/c029ef39c8a456a4ee48f5521d312f7862e8c55bd80066d0719f9ba321143bf9.json) · `bnbc:2020:p08:figure:8.6.12(a):at:pdf-0380-line-0004-char-0000`
+- [Figure 8.6.13 Figure 8.6.13 Typical one chamber brick septic tank](../records/4b/4b0e85d2c1f2a424b5f6c55bb6c6f415e25962e82ee012aaae4a92403190ddf7.json) · `bnbc:2020:p08:figure:8.6.13:at:pdf-0382-line-0002-char-0000`
+- [Figure 8.6.14 Figure 8.6.14 Typical two chamber concrete septic tank](../records/c5/c5ee1b897c6fefa8b080c90a0369aa71606c2aee4d4ad1d13e8bc34c9a88f5b6.json) · `bnbc:2020:p08:figure:8.6.14:at:pdf-0382-line-0003-char-0000`
+- [Figure 8.6.15 Figure 8.6.15 Cross section of an imhoff tank](../records/9e/9ee26ca0f66b7257dd398f799c4876fdb0c8b4be3258653d7e49377380b3a66f.json) · `bnbc:2020:p08:figure:8.6.15:at:pdf-0384-line-0027-char-0000`
+- [Figure 8.6.16 Figure 8.6.16 Distribution boxes](../records/9b/9b5e5cc332f22c93f09c12fd30e84f5c62a2e8076bd34412f63db4883ba666db.json) · `bnbc:2020:p08:figure:8.6.16:at:pdf-0386-line-0021-char-0000`

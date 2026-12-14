@@ -1,0 +1,30 @@
+# Standard penetration testing (SPT)
+
+- Donut SPT hammer · Hand dropped · [Evidence](../records/8d/8df78bb444c7d70191cf6310a4d701fe879764ef2df5c73c0da83caeb91979a1.json)
+- Donut SPT hammer · Cathead + 2 turns · [Evidence](../records/5e/5e98d291ed67f833f43259b8a4c5408f9dd934656f4ffaad0decaccc908d2fdd.json)
+- Borehole diameter factor C_B · 65 mm–115 mm · [Evidence](../records/57/570012f8ba7e004fdf7a2e0eab3740d950e936208985eb145a63d79faeca01d3.json)
+- Borehole diameter factor C_B · 150 mm · [Evidence](../records/a6/a66636cbfe8003f25b1e727b0dda6292ddb7ffc6edb071afc9215b9d80dbb5a8.json)
+- Borehole diameter factor C_B · 200 mm · [Evidence](../records/eb/eba6a48e54d86bed357a9563b003517ca71746f1b71981abd984ece5c00519f2.json)
+- Sampling method factor C_S · Standard sampler · [Evidence](../records/68/680b4f83a72a7b287e4147197184a1c92b32a2d4c18bb18579e9ba299c079340.json)
+- Sampling method factor C_S · Sampler without liner · [Evidence](../records/c0/c053b8383f1b0a6c30200e9c9167fb2fc1e73be539e84f66f171ba265c528fd7.json)
+- SPT effective overburden correction factor · [Evidence](../records/ae/ae02cac0c70d37611b8495b5a24847b811c2f000001bea328d39d73cc65d67eb.json)
+- SPT correlations for peak internal friction angle · [Linear correlation](../records/e6/e67849718dfd94020c6b7ed3eb33f6657abb9537cf261dd38bceb8423d621cdc.json) · [Square-root correlation](../records/67/674f73eb9ace9b8a2a8c9ae99f6e7026ed01064b9acaefdd884162ba8d80c2c9.json) · Identify which empirical correlation is intended. The appendix lists both without giving a single preferred formula.
+- SPT strength correlation for highly plastic clay · [Evidence](../records/9b/9b84b3176c54069669f4334ba59cc724b644a47ae7168c4e7b04789210ad50c4.json)
+- SPT Penetration Resistance and Cohesionless Soil Properties · Very loose · [Evidence](../records/d8/d8a565ab80f4e0e1d6c501ed703e4274808c8ae7b9a6670d10f9451a6f42fdfe.json)
+- SPT Penetration Resistance and Cohesionless Soil Properties · Loose · [Evidence](../records/1a/1af1b3e9c09d25ca1ea437159b6a544c1482a9b4f7a924077bfec91ae7c501f0.json)
+- SPT Penetration Resistance and Cohesionless Soil Properties · Medium · [Evidence](../records/2b/2b0e3fccbd952a8d61761f4cbe66d40e683f031f507f9374f86612bd29fd5255.json)
+- SPT Penetration Resistance and Cohesionless Soil Properties · Dense · [Evidence](../records/e0/e0c40499dd32c2b60b1789423925a3cd73ddce7f8fa0c626e952c6b6abf1434c.json)
+- SPT Penetration Resistance and Cohesionless Soil Properties · Very dense · [Evidence](../records/ac/aca02bbca8f87513d3d6fa9aff6975aff4112f18846c1d79326e84e0a32a3998.json)
+- Donut hammer efficiency by release mechanism · [Hand dropped](../records/8d/8df78bb444c7d70191cf6310a4d701fe879764ef2df5c73c0da83caeb91979a1.json) · [Cathead plus two turns](../records/5e/5e98d291ed67f833f43259b8a4c5408f9dd934656f4ffaad0decaccc908d2fdd.json) · Specify the hammer release mechanism.
+- Automatic SPT hammer · Trip · [Evidence](../records/d7/d7b2a672b0a1e793d1f554d305776b5635d533ee814f931a2f703ca4dd06981f.json)
+- Safety SPT hammer · Cathead + 2 turns · [Evidence](../records/e3/e3a375f500724d948e7487bcfc7e82007b8f8f83bf9afaa368358fe6232a1bbb.json)
+- Drop/Pin SPT hammer · Hand dropped · [Evidence](../records/64/6492a88adbfe00e8f9e33ec103741a3e26ad7d43ef5d2bb9a298997bb11defef.json)
+- SPT cohesive soil consistency and strength (Table 6.D.7, PDF 1165) · [Evidence](../records/ea/eafa412c7474005a7f9c11c9eb586e55847561e5889aa6d953dbe950d64eec7d.json)
+- SPT field correction for hammer, borehole, sampler and rod · [Evidence](../records/be/be5ef884a8541b75fbd75cd33d8299335cc95c6ee3c2a0d28b734f1831b5ea7c.json)
+- SPT water-table dilatancy correction · [Evidence](../records/a9/a9241fa19d48e4ca6e091bd77a8ee4488507c84c403112c69e7f53249a5901c8.json)
+- SPT strength correlations by clay plasticity · [General clay correlation](../records/4d/4daebdfdafb14a6d923e98d702657942d7299051d49316c40c2d38fb7b30713b.json) · [Highly plastic clay](../records/9b/9b84b3176c54069669f4334ba59cc724b644a47ae7168c4e7b04789210ad50c4.json) · Check whether the plasticity index exceeds 30. The source recommends a vane shear test for more reliable information.
+- SPT Hammer Efficiencies · [Evidence](../records/e9/e97f724366de31821a7e4ef03d4aa7f7d9e21d86076db84a70165f59b3b2b6b1.json)
+- SPT Borehole, Sampler and Rod Correction Factors · [Evidence](../records/71/71d007d5e44993006332623b60f4042c2b1328eee299bd1323ee650f664f2280.json)
+- SPT overburden-normalized value · [Evidence](../records/3b/3b427a4eb66c7c3c495e32de228e16e65271ed1c83868d26e16cb0ec5012d8a5.json)
+- SPT Penetration Resistance and Cohesionless Soil Properties · [Evidence](../records/8c/8c7ffc2620f593e1fdec33661dccccd6595bb7a5428035aebce30956b54d2bd6.json)
+- Two tables printed as 6.D.7 · [SPT cohesive soil, PDF 1165](../records/ea/eafa412c7474005a7f9c11c9eb586e55847561e5889aa6d953dbe950d64eec7d.json) · [CPT cone factor, PDF 1175](../records/96/96e4a974e6260a7b4f7c927b15983bfecdb0f2baf6d23ed83a832d833a1425d3.json) · Identify whether the test was SPT or CPT.

@@ -1,0 +1,1 @@
+- [Placed at the top or bottom, the hinged or projected movable sash shall be](../../../records/88/88b76ffe850056d2791417c915fc8a54dd3c0c29cdf81adfc5b880932d84561e.json) · PDF 98

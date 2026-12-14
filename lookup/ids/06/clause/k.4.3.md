@@ -1,0 +1,1 @@
+- [Resistance to combined tensile and shear loads shall be considered in design](../../../records/7e/7e9eeb1d4332b1d3180179413aaa76272c6385f11b6d73d3ed73546615eb20bb.json) · PDF 1270

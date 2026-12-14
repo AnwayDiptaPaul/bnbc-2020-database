@@ -1,0 +1,1 @@
+- [At any cross section, plane sections before bending remain plane after bending;](../../../records/4b/4b2bddf57aeb91431c166a5a18e394083b785ff15caa0bf8a125024d490dd623.json) · PDF 1231

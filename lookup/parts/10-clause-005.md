@@ -1,0 +1,35 @@
+- [3.5 · Fin Signs](../records/77/77d883403f3d0f98f255ab5892fe384c165da8b30e7fce0a590df2934e90ff73.json) · PDF 21
+- [3.5.1 · Material](../records/fe/fe2927c493193d5205801ff2b77413849018632e12b24326da26bc63274db056.json) · PDF 21
+- [3.5.2 · Design](../records/36/363ea40f22cbe1d2be0f420a5355d1bfb94d827e269aae4eadae5d6b3524cee7.json) · PDF 21
+- [3.5.3 · Clearance](../records/5a/5a312e8dba5f9e95d9103ee19e370e46f00bc90416bd5548b30622471f39e550.json) · PDF 21
+- [3.6 · Balcony Signs](../records/44/44fdaf4555f02b8f8ddc085c484616192fb892c67a976784032b5172503218b7.json) · PDF 22
+- [3.6.1 · Materials](../records/29/29ae50596568d1cfda52377414b7c00c2050edfb42fdf88248384c73956da290.json) · PDF 22
+- [3.6.2 · Location](../records/58/581bd07af2a7b80faa1899360e7dd369f1b33e826a7f7b19ebd6fdc582159b82.json) · PDF 22
+- [3.6.3 · Size](../records/e9/e90419b6b5f7cd70df1d78a63e323b47d2d0e98c1a10bb92174f0a20a71f6057.json) · PDF 22
+- [3.6.4 · Projection](../records/93/93387856b7392ca3eee6683d29b115a0f5d69895572c1750b262c8d07c708088.json) · PDF 22
+- [3.7 · Marquee Signs](../records/43/43c43cb93e8323ae69977e34956d86899e28995f749730e9575b9465d5fbe8e6.json) · PDF 22
+- [3.7.1 · Materials](../records/fe/fe93376ac6e51fe888caba4045d24371ba7e7039bb2af8bdb6681e8818a23ff9.json) · PDF 22
+- [3.7.2 · Size](../records/cc/cc2c065d166672fc855e005f6c37fc4c1829f9b72fe5d36ab804bd0c6558c015.json) · PDF 22
+- [3.7.3 · Clearance](../records/2d/2db7384d57295ea6eb2a838d1ac9bd2ed1f648b72f5c254919c91eb31c2a058f.json) · PDF 22
+- [3.8 · Combination Signs](../records/6b/6b66c1db1ce8a1e96f733536c036eadf72db0f240ca40f41404d1c1f42b95238.json) · PDF 22
+- [3.9 · Temporary Signs](../records/f5/f5053c6fc95b2182369536dddc8e05987a1d3e5f73f09edce15c34e1bb2ffd05.json) · PDF 23
+- [3.9.1 · Size](../records/a5/a5be405d1dfdf05531ba81d6feb23e37f652c31424de0532c9ae30ce596a3cca.json) · PDF 23
+- [3.9.2 · Duration](../records/c6/c607cc55ea1084b5f37a2cbb7986d4181d154f30ef2611b48992ead9ff22ad9e.json) · PDF 23
+- [3.9.3 · Support](../records/6c/6cc189280068171ec33bb441c97b87e69e5d0ccb0af21af95bad67e449271207.json) · PDF 23
+- [3.9.4 · Location](../records/00/0016240a820971d466b2024a39546f3fdd171be22af4418d67d295c90dbae2e1.json) · PDF 23
+- [3.9.5 · Projection](../records/32/32b1aa99e1f449b431a4da4dd6eaad2569b8e1db429acc590143b4fd639b9451.json) · PDF 23
+- [3.10 · Additional Guidelines for Signs in Urban and Rural Areas](../records/71/715a1c37ce15808c3becc432ea6d1c595dd8482ca7d08afefeffc9d578b3f48d.json) · PDF 23
+- [3.10.1 · Erecting, maintaining and owning signs in rural areas shall be encouraged so as](../records/fd/fd55b86965a2f019aab5953949b8ed3f0c5b88cc6fa41aba6b4edc7d5f8b9e6c.json) · PDF 23
+- [3.10.2 · The tolerance criteria for the permission granted towards putting up any signs](../records/cf/cf5238f54e07e49afc65a441229b652210b9bed200be61db821d586bb9feca87.json) · PDF 23
+- [3.10.2.1 · Small towns](../records/5a/5a49b41b22c61c06ad364783bd810aee387a28b9c0e48d55e2229a677b5468a3.json) · PDF 24
+- [3.10.2.2 · Medium (District level) towns](../records/11/1130a7e1c6bf44130e27b8bc73786c830210dfe8b6b988b6c76c1709cda05374.json) · PDF 24
+- [3.10.2.3 · Large (Divisional level) cities](../records/e1/e1700f547d485bc3ddb20c4010c9af96292522ac59ee82a721b298083336486c.json) · PDF 25
+- [3.10.2.4 · Mega and metro cities](../records/3f/3f520f389be7b44a0eb6a2cedb0c14bbf17f94aacc060421133b557d7c52ac85.json) · PDF 25
+- [3.11 · Environmental Graphics and Graphics for Universal Accessibility for](../records/11/1139696dce5adba30d9ada1f964d6712172c8c62dd667f123d019bf2dbff930c.json) · PDF 26
+- [3.11.1 · The urban environment may be susceptible to confusion and chaos due to](../records/d6/d6a9702e695c51638c4578fdb72bea7f76fe61a576bfb42fd3e4b0c36d0abea4.json) · PDF 26
+- [3.11.1(a) · The urban environment may be susceptible to confusion and chaos due to (a) · (a)](../records/6c/6c11ca5e8d48b116ee197dd10a45094e23e73eace0ad0aa8e250263b54508e4a.json) · PDF 26
+- [3.11.1(b) · The urban environment may be susceptible to confusion and chaos due to (b) · (b)](../records/4c/4c8e2f3d0d9a97d20877e34d8fea5465ee40e78affea01144fc9312728cdd544.json) · PDF 26
+- [3.11.1(c) · The urban environment may be susceptible to confusion and chaos due to (c) · (c)](../records/e5/e530e689339a527d69806c080eb244ab173f18a7e8722cba99c7dd15d9b91e8a.json) · PDF 26
+- [3.11.1(d) · The urban environment may be susceptible to confusion and chaos due to (d) · (d)](../records/c1/c13fe9d2a26c5f259049f95d446a82719fdf52d300fd55f499a56906c870aa53.json) · PDF 26
+- [3.11.1(e) · The urban environment may be susceptible to confusion and chaos due to (e) · (e)](../records/d0/d0744b7b6a827dc8af912406806fa42f09a189112f2a922df249aa0d81b5c03d.json) · PDF 26
+- [3.11.2 · For People with disabilities or any kind of impairment all signs and symbols](../records/58/589db175a6c93621f83daa0448ef6766373acaac34dbd0c63830143bdf0435fa.json) · PDF 26

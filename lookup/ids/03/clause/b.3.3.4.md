@@ -1,0 +1,1 @@
+- [Facilities for Locality (FL) : Facilities for localities are shared facilities](../../../records/4d/4dc40f0cc4f7d1d37e9d97e1a225e5638aa7100b9c78740de105b3fe6d8fb2ae.json) · PDF 173

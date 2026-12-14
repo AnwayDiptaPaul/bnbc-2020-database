@@ -1,0 +1,233 @@
+{
+  "bbox": [
+    197.99685,
+    508.9015,
+    486.07851,
+    518.8617
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 31,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.1:at:pdf-0774-line-0031",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.1",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 774,
+  "raw_line_sha256": "c8668819656b6d9c9d6eb0ec0a61cca689da5649b47620623056ce3c1e638189",
+  "raw_page": "raw/part-06/page-0774.json",
+  "raw_page_sha256": "a8cee22607d951c4f352d0561e96a1c70da733b137983590950ed1ed67530086",
+  "raw_text": "R  R (6.10.1)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99491,
+        409.41318,
+        440.02568,
+        419.7417
+      ],
+      "line": 24,
+      "text": "10.2.3.3 Design for strength using load and resistance factor design (LRFD)"
+    },
+    {
+      "bbox": [
+        125.99491,
+        427.1817,
+        485.95133,
+        437.1417
+      ],
+      "line": 25,
+      "text": "Design according to the provisions for Load and Resistance Factor Design (LRFD) satisfies"
+    },
+    {
+      "bbox": [
+        125.99491,
+        438.7017,
+        486.04075,
+        448.6617
+      ],
+      "line": 26,
+      "text": "the requirements of this Specification when the design strength of each structural"
+    },
+    {
+      "bbox": [
+        125.99491,
+        450.2217,
+        485.89186,
+        460.1817
+      ],
+      "line": 27,
+      "text": "component equals or exceeds the required strength determined on the basis of the LRFD"
+    },
+    {
+      "bbox": [
+        125.99491,
+        461.7417,
+        486.02423,
+        471.7017
+      ],
+      "line": 28,
+      "text": "load combinations as specified in Chapter 2 of Part 6. All provisions of this Specification,"
+    },
+    {
+      "bbox": [
+        125.99491,
+        473.2617,
+        303.09912,
+        483.2217
+      ],
+      "line": 29,
+      "text": "except for those in Sec 10.2.3.4, shall apply."
+    },
+    {
+      "bbox": [
+        125.99491,
+        490.6617,
+        353.78273,
+        500.6217
+      ],
+      "line": 30,
+      "text": "Design shall be performed in accordance with Eq.6.10.1:"
+    },
+    {
+      "bbox": [
+        197.99685,
+        508.9015,
+        486.07851,
+        518.8617
+      ],
+      "line": 31,
+      "text": "R  R (6.10.1)"
+    },
+    {
+      "bbox": [
+        204.12019,
+        512.4487,
+        233.93184,
+        520.4889
+      ],
+      "line": 32,
+      "text": "u n"
+    },
+    {
+      "bbox": [
+        125.99727,
+        527.9815,
+        155.12334,
+        537.9415
+      ],
+      "line": 33,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        151.55961,
+        546.3415,
+        262.28006,
+        556.3015
+      ],
+      "line": 34,
+      "text": "= required strength (LRFD)"
+    },
+    {
+      "bbox": [
+        139.55945,
+        557.7505,
+        150.93623,
+        568.3105
+      ],
+      "line": 35,
+      "text": "J(cid:24)"
+    },
+    {
+      "bbox": [
+        151.55961,
+        564.7015,
+        370.40119,
+        574.6615
+      ],
+      "line": 36,
+      "text": "= nominal strength, specified in Sections 10.2 to 10.20"
+    },
+    {
+      "bbox": [
+        139.55945,
+        576.1105,
+        150.93623,
+        586.6705
+      ],
+      "line": 37,
+      "text": "J(cid:11)"
+    },
+    {
+      "bbox": [
+        139.55945,
+        582.1015,
+        365.72807,
+        592.0615
+      ],
+      "line": 38,
+      "text": "Ø = resistance factor, specified in Sections 10.2 to 10.20"
+    },
+    {
+      "bbox": [
+        139.55974,
+        600.4615,
+        227.69969,
+        610.4215
+      ],
+      "line": 39,
+      "text": "Ø = design strength"
+    },
+    {
+      "bbox": [
+        146.76004,
+        611.8705,
+        158.13682,
+        622.4305
+      ],
+      "line": 40,
+      "text": "J(cid:11)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0774-l0031-e1314747a719.png",
+    "pdf_page": 774,
+    "pixel_bbox": [
+      367,
+      1454,
+      1506,
+      1605
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "e1d35d27c1860b13df2b2a90b8ec442ade49f42ecb79de30561a3d0961ef3312",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    484.9015,
+    501.84,
+    534.8617
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.2.3.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,150 @@
+{
+  "clean_text": "Bangladesh National Building Code (BNBC) 2020\nPART – II\nADMINISTRATION AND\nENFORCEMENT",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        145.1,
+        165.46736,
+        484.33,
+        181.42736
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            145.1,
+            165.46736,
+            484.33,
+            181.42736
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "size": 15.96,
+          "text": "BangladeshNationalBuildingCode(BNBC)2020"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 40,
+          "font": "TimesNewRomanPS-BoldMT",
+          "size": 15.96
+        }
+      ],
+      "line": 1,
+      "margin_candidate": null,
+      "text": "Bangladesh National Building Code (BNBC) 2020"
+    },
+    {
+      "bbox": [
+        376.39,
+        224.684,
+        484.246,
+        248.684
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            376.39,
+            224.684,
+            484.246,
+            248.684
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "size": 24.0,
+          "text": "PART–II"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "TimesNewRomanPS-BoldMT",
+          "size": 24.0
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "PART – II"
+    },
+    {
+      "bbox": [
+        207.77,
+        258.314,
+        484.414,
+        282.314
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            207.77,
+            258.314,
+            484.414,
+            282.314
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "size": 24.0,
+          "text": "ADMINISTRATIONAND"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 17,
+          "font": "TimesNewRomanPS-BoldMT",
+          "size": 24.0
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "ADMINISTRATION AND"
+    },
+    {
+      "bbox": [
+        295.01,
+        285.914,
+        484.274,
+        309.914
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            295.01,
+            285.914,
+            484.274,
+            309.914
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "size": 24.0,
+          "text": "ENFORCEMENT"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "TimesNewRomanPS-BoldMT",
+          "size": 24.0
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "ENFORCEMENT"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 2,
+  "pdf_page": 1,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "Bangladesh National Building Code (BNBC) 2020  PART – II   ADMINISTRATION AND ENFORCEMENT   ",
+  "raw_text": "Bangladesh National Building Code (BNBC) 2020\nPART – II\nADMINISTRATION AND\nENFORCEMENT",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p02",
+  "source_pdf": "Sources/BNBC_2020_Part-II.pdf",
+  "source_pdf_sha256": "120f8a3a6e30e86d3a456d41d0f4e8fd691048fd27cb5bbdd5f25c88ec09b63b",
+  "width": 612.0
+}

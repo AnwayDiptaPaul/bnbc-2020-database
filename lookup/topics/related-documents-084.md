@@ -1,0 +1,42 @@
+# related-documents
+
+- [7.7 অনু ম�োদনবিহীন ইমারত ব্যবস্থাপনা](../records/be/beafdc125c2d860a455f1d395474051affaaef41ad3ee60d9fc5a0a224d80464.json) · `dap:2022-2035:v1:pdf:0407:region:000`
+- [7.7.1 প্রেক্ষাপট](../records/9b/9be74589499d3999b5273a57494c9e4dba93aa95c97d6f5021ae9c5a36ca4722.json) · `dap:2022-2035:v1:pdf:0407:region:001`
+- [7.7.2 ইমারতের বিচ্যুত ি/ব্যত্যয়ের ধরনসমূ হ:](../records/53/53a6b6aba2c2d6fbad9fba86c12b85ebf6bae036b135045ebfdb39a63196d98a.json) · `dap:2022-2035:v1:pdf:0407:region:005`
+- [7.7.3 অননু ম�োদিত ইমারত/অংশ ব্যবস্থাপনার নির্দেশনা](../records/98/9886dc16d9e902d035b8c3bd68c00ea54a433fade955657b1cd597c3889fb167.json) · `dap:2022-2035:v1:pdf:0408`
+- [7.7.3 অননু ম�োদিত ইমারত/অংশ ব্যবস্থাপনার নির্দেশনা](../records/c2/c2e2a61bbe88a342fc7fc75d69b14edb47ecb7f094b3312777c4b8c4ec584bff.json) · `dap:2022-2035:v1:pdf:0408:region:002`
+- [7.7.4 অননু ম�োদিত ইমারত বৈধকরণের নির্দেশনা বাস্তবায়নে বিবেচ্য বিষয়সমূ হ](../records/b1/b18ce43c1557d007ac077717ed8236c018a382515f01b2b086a0ef0f81e26578.json) · `dap:2022-2035:v1:pdf:0409`
+- [7.7.4 অননু ম�োদিত ইমারত বৈধকরণের নির্দেশনা বাস্তবায়নে বিবেচ্য বিষয়সমূ হ](../records/40/40f412076e8a2f4df730810be2a90aa8db71810824d4bf2e92a8b84f99469c2f.json) · `dap:2022-2035:v1:pdf:0409:region:005`
+- [7.7.4.1 Building Construction (BC) Act, 1952 এর প্রয়�োজনীয় পরিমার্জন](../records/ad/ad2b4e285d19b61f885423783a5c21c0d3da21d0dabbdc0e684892b0f363acba.json) · `dap:2022-2035:v1:pdf:0409:region:006`
+- [7.7.4.2 পৃ থক বিধিমালা প্রণয়ন](../records/9f/9fb00b0cea5e5b2cee4b9b8ad948f0dfeef4c240a88b33f3da0f34d1689d3dbb.json) · `dap:2022-2035:v1:pdf:0409:region:008`
+- [7.7.4.3 মূ ল্যায়ন কমিটি গঠন](../records/bc/bc07a425974ec5f1a64a6eb2751c21e1e434939e9250a3dae5cbbd009a69ec2f.json) · `dap:2022-2035:v1:pdf:0410`
+- [7.7.4.3 মূ ল্যায়ন কমিটি গঠন](../records/7b/7b0cf4a660f40023c6d79accde96150081e776d53447111551f573675abe4f3c.json) · `dap:2022-2035:v1:pdf:0410:region:000`
+- [7.7.4.4 ফি নির্ধারণ](../records/b6/b6f8a462522a556994f63e6b6bc3136346be77bbbea90fef3c20a044e4674e53.json) · `dap:2022-2035:v1:pdf:0410:region:002`
+- [7.7.4.5 অননু ম�োদিত ইমারত বৈধকরণ থেকে প্রাপ্ত অর্থের ব্যবহার](../records/0c/0c33636e0f76b35bef3653a48a277f3502846cf2a8158a95d57b0ed9a8543c05.json) · `dap:2022-2035:v1:pdf:0410:region:007`
+- [7.7.4.6 মনিটরিং কমিটি গঠন](../records/86/86e28d84f0082272982135ccf32621ddb021ae2ad14b07bb48835b56967cc97b.json) · `dap:2022-2035:v1:pdf:0410:region:009`
+- [7.8 বিকেন্দ্রীকরণ (DECENTRALIZATION) এবং সু ষম নগরায়ন](../records/81/819af58197973a47de2808603825f2d92781df6e7cd5cdd80b74c991d0319bbf.json) · `dap:2022-2035:v1:pdf:0411`
+- [7.8 বিকেন্দ্রীকরণ (DECENTRALIZATION) এবং সু ষম নগরায়ন](../records/fe/feeafe69a8d8f70196411ffac72f88991272fe71a79d597c0783f55c303b01bd.json) · `dap:2022-2035:v1:pdf:0411:region:000`
+- [7.9 MULTI-SECTORAL INVESTMENT PROGRAM (MSIP)](../records/7f/7f05856a3b509bf4c8f3248ca5920d3a603d59b76461cd18247fef50f95de3d0.json) · `dap:2022-2035:v1:pdf:0411:region:005`
+- [7.9.1 বিশদ অঞ্চল পরিকল্পনায় (২০২২-৩৫) প্রস্তাবিত অগ্রাধিকার মূ লক প্রকল্প](../records/97/975ce50def4ec24c7ee2c64851aaf2af0e5432ea55f567a36515dc256317ee52.json) · `dap:2022-2035:v1:pdf:0411:region:010`
+- [7.9.1.2 বিশদ অঞ্চল পরিকল্পনায় (2022-35) প্রকল্প প্রস্তাবঃ অ-অবকাঠাম�োগত (Non-Infrastructural) প্রকল্প](../records/53/53a49df988bde7c71d608342b78a0875cb5f733f80e4d33aafc1704590a04f10.json) · `dap:2022-2035:v1:pdf:0415`
+- [7.9.1.2 বিশদ অঞ্চল পরিকল্পনায় (2022-35) প্রকল্প প্রস্তাবঃ অ-অবকাঠাম�োগত (Non-Infrastructural) প্রকল্প](../records/2f/2f1d766cf10479a14fbfdabbc6d4a538890214e23770cab6d8c1c1c466760960.json) · `dap:2022-2035:v1:pdf:0415:region:000`
+- [7.9.2 রাস্তা উন্নয়নে বিশদ অঞ্চল পরিকল্পনায় (2022-35) প্রকল্প প্রস্তাব](../records/2f/2f558a331d703b3ed095ab11af7abf79998be5f2b40317440bcb4b531fad0e9e.json) · `dap:2022-2035:v1:pdf:0416`
+- [7.9.2 রাস্তা উন্নয়নে বিশদ অঞ্চল পরিকল্পনায় (2022-35) প্রকল্প প্রস্তাব](../records/96/9656da1bff1a33911791fb5fc5e1c771f031b18508fb102e6f9bf1337fe2694b.json) · `dap:2022-2035:v1:pdf:0416:region:000`
+- [7.9.2.1 রিং র�োডের প্রস্তাবনা](../records/1f/1f2e4417f0335a2f1823923bf89c81be11dad7639145156838aec2cdbfd8d989.json) · `dap:2022-2035:v1:pdf:0417`
+- [7.9.2.2 আভ্যন্তরীণ -আঞ্চলিক সংয�োগকারী রাস্তার প্রস্তাবনা](../records/bb/bb80a6a810cb256f95b8120f5e25ff545894e66a68e19e86989eb3e0e9d6105d.json) · `dap:2022-2035:v1:pdf:0419`
+- [7.9.2.3 সংগ্রাহক রাস্তার প্রস্তাবনা](../records/da/da48bec92149ef1f251895f859700219c9227546ed76b74f683c4e0412acc0c8.json) · `dap:2022-2035:v1:pdf:0426`
+- [8.0 প্রাতিষ্ঠানিক কাঠাম�ো ও বিধিবিধান](../records/16/16f27523f006482d712e3aa1a3a7d11c9e7fc7eabf702eb3b0ac251c4b3d8da9.json) · `dap:2022-2035:v1:pdf:0042`
+- [8.0 প্রাতিষ্ঠানিক কাঠাম�ো ও বিধিবিধান](../records/b3/b369c3fee7cbd640279cb57d0aaebfb593da5236519b36c6fb165b04805d076b.json) · `dap:2022-2035:v1:pdf:0042:region:000`
+- [8.1 প্রাতিষ্ঠানিক কাঠাম�ো](../records/a2/a2b4ff3f3c8f155a919b519614c251b96cda3134d87af0459975a94248c4c155.json) · `dap:2022-2035:v1:pdf:0446`
+- [8.1 প্রাতিষ্ঠানিক কাঠাম�ো](../records/ce/ced087111dd9ff532bb5088f8a7412138499d8da9e32a7f89ef4f0961ab46e6a.json) · `dap:2022-2035:v1:pdf:0446:region:000`
+- [8.1.1 পরিকল্পনা প্রণয়ন কাঠাম�ো](../records/a1/a1d2207111d2b9e40e695a5f088f4ef5232ba219def3b09b7b1e8ea8ac38120b.json) · `dap:2022-2035:v1:pdf:0446:region:003`
+- [8.1.2 প্রকল্প বাস্তবায়ন প্রক্রিয়া](../records/21/21c89b6b52ed867404ab291f2c2430cf34654145c755f47e182d9cabae6416f0.json) · `dap:2022-2035:v1:pdf:0447`
+- [8.1.2 প্রকল্প বাস্তবায়ন প্রক্রিয়া](../records/05/050108b4ab8464ba5da6f89b7c359358122102c90995424859f14ac62901963f.json) · `dap:2022-2035:v1:pdf:0447:region:000`
+- [8.1.3 উন্নয়ন নিয়ন্ত্রণ](../records/54/54b42e428c4ce42c01b7a0d6151a0b58d233ef208bc86e475f34a0fdd70e7e7d.json) · `dap:2022-2035:v1:pdf:0448`
+- [8.1.3 উন্নয়ন নিয়ন্ত্রণ](../records/bf/bfb05c526db93a2ad01430d987dc207d6ddbe70cc1c37ace74b178608247016c.json) · `dap:2022-2035:v1:pdf:0448:region:000`
+- [8.1.4 পরিকল্পনা বাস্তবায়ন কমিটি](../records/81/81475d1cf15f33f578e205e0c43e13dcae276e32dbaca87558d42ff2d8aa2e46.json) · `dap:2022-2035:v1:pdf:0449`
+- [8.1.4 পরিকল্পনা বাস্তবায়ন কমিটি](../records/a9/a9c183c7527a26cd292bf2daef0d0f380a188f2519c8f01af1c4ffbe84bd9372.json) · `dap:2022-2035:v1:pdf:0449:region:000`
+- [8.1.4.1 বিশদ অঞ্চল পরিকল্পনা (2022-2035) বাস্তবায়ন ও মূ ল্যায়নের নিমিত্তে প্রস্তাবিত উপদেষ্টা কমিটি](../records/c3/c30561b1a796b2a294f73c163396915e5e7e09313f68a4cd11768c89634112c7.json) · `dap:2022-2035:v1:pdf:0449:region:001`
+- [8.2 ঢাকা মহানগরী অঞ্চলের (DMR) পরিচালন বিষয়ক সু পারিশ](../records/d7/d7412a78dd36820088c32c2d45f7f4935ea6e223be841fbd0b832e5ebf2e9ce0.json) · `dap:2022-2035:v1:pdf:0450`
+- [8.2 ঢাকা মহানগরী অঞ্চলের (DMR) পরিচালন বিষয়ক সু পারিশ](../records/0b/0be1bca48b323f5d1bde439b4aac2947ee7099285c7c1292faaccfeed8acab5c.json) · `dap:2022-2035:v1:pdf:0450:region:000`
+- [8.2.1 অন্তর্বর্তীকালীন ব্যবস্থাপনা কাঠাম�ো](../records/d9/d968541b6332f2bc0b9f0d37ecf2fcc0215817d284ab4c9dc3f3b19283e89d09.json) · `dap:2022-2035:v1:pdf:0450:region:001`

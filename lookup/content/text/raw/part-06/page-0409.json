@@ -1,0 +1,1767 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3457\n${,f{v = Maximum distance from center of anchor shaft to the edge of\nconcrete, mm, Sec K.5.2.3 Appendix K\n${,fgh = Minimum distance from center of anchor shaft to the edge of\nconcrete, mm, Sec K.8.6 Appendix K\n${(cid:28) = Distance from the center of an anchor shaft to the edge of concrete\nin one direction, mm. If shear is applied to anchor, ${(cid:28) is taken in the\ndirection of the applied shear. If tension is applied to the anchor,\n${(cid:28) is the minimum edge distance, Sec K.5.2 Appendix K\n${q = Distance from center of an anchor shaft to the edge of concrete in\nthe direction perpendicular to ${(cid:28), mm, Sec K.5.4 Appendix K\n$1 = Smaller of: (a) the distance from center of a bar or wire to nearest\nconcrete surface, and (b) one-half the center-to-center spacing of\nbars or wires being developed, mm, Sec 8.2.3\n$(cid:2) = Clear cover of reinforcement, mm, see Sec 6.3.6.4\n$(cid:28) = Dimension of rectangular or equivalent rectangular column,\ncapital, or bracket measured in the direction of the span for\nwhich moments are being determined, mm, Sections 6.4, 6.5, 8.3.4\n$q = Dimension of rectangular or equivalent rectangular column,\ncapital, or bracket measured in the direction perpendicular to $(cid:28),\nmm, Sec 6.5\n(cid:1) = Cross-sectional constant to define torsional properties of slab and\nbeam, see Sec 6.5.6.4.2\n(cid:1)f = Factor relating actual moment diagram to an equivalent uniform\nmoment diagram, Sec 6.3\n0 = Distance from extreme compression fiber to centroid of\nlongitudinal tension reinforcement, mm, Sections 6.2, 6.3, 6.4, 6.6,\n6.12, 8.1.5, 8.2.7, 8.3.4\nr\n0 = Distance from extreme compression fiber to centroid of\nlongitudinal compression reinforcement, mm, Sec 6.2\n0{ = Outside diameter of anchor or shaft diameter of headed stud,\nheaded bolt, or hooked bolt, mm, see Sec K.8.4, Appendix K\nr\n0{ = Value substituted for 0{ when an oversized anchor is used, mm, see\nSec K.8.4, Appendix K\nBNBC 2020 Part VI Chapter 6",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.67011,
+        71.8923,
+        485.88362,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.67011,
+            71.8923,
+            485.88362,
+            83.8923
+          ],
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213457"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3457"
+    },
+    {
+      "bbox": [
+        131.3999,
+        113.03358,
+        480.6734,
+        123.59358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            113.04078,
+            135.97279,
+            123.00078
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "$"
+        },
+        {
+          "bbox": [
+            135.7199,
+            115.11678,
+            156.62599,
+            122.07678
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "{,f{v"
+        },
+        {
+          "bbox": [
+            160.7999,
+            113.03358,
+            480.6734,
+            123.59358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Maximumdistancefromcenterofanchorshafttotheedgeof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 50,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "${,f{v = Maximum distance from center of anchor shaft to the edge of"
+    },
+    {
+      "bbox": [
+        173.8799,
+        127.07358,
+        331.46952,
+        137.63358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            127.07358,
+            331.46952,
+            137.63358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "concrete,mm,SecK.5.2.3AppendixK"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "concrete, mm, Sec K.5.2.3 Appendix K"
+    },
+    {
+      "bbox": [
+        131.3999,
+        146.99358,
+        480.5534,
+        157.55358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            147.00078,
+            135.97279,
+            156.96078
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "$"
+        },
+        {
+          "bbox": [
+            135.7199,
+            149.07678,
+            155.10882,
+            156.03678
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "{,fgh"
+        },
+        {
+          "bbox": [
+            160.7999,
+            146.99358,
+            480.5534,
+            157.55358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Minimumdistancefromcenterofanchorshafttotheedgeof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 50,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "${,fgh = Minimum distance from center of anchor shaft to the edge of"
+    },
+    {
+      "bbox": [
+        173.8799,
+        161.03358,
+        324.38998,
+        171.59358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            161.03358,
+            324.38998,
+            171.59358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "concrete,mm,SecK.8.6AppendixK"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "concrete, mm, Sec K.8.6 Appendix K"
+    },
+    {
+      "bbox": [
+        131.3999,
+        181.07348,
+        480.7058,
+        191.63348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            181.08068,
+            135.97279,
+            191.04068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "$"
+        },
+        {
+          "bbox": [
+            135.7199,
+            183.15668,
+            144.06208,
+            190.11668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "{(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)"
+        },
+        {
+          "bbox": [
+            160.7999,
+            181.07348,
+            480.7058,
+            191.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Distancefromthecenterofananchorshafttotheedgeofconcrete"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 56,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "${(cid:28) = Distance from the center of an anchor shaft to the edge of concrete"
+    },
+    {
+      "bbox": [
+        173.8799,
+        194.99348,
+        480.70602,
+        205.55348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            194.99348,
+            398.88049,
+            205.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "inonedirection,mm.Ifshearisappliedtoanchor,"
+        },
+        {
+          "bbox": [
+            401.2798,
+            195.00068,
+            405.85269,
+            204.96068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "$"
+        },
+        {
+          "bbox": [
+            405.59958,
+            197.07668,
+            413.94533,
+            204.03668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "{(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)"
+        },
+        {
+          "bbox": [
+            417.7198,
+            194.99348,
+            480.70602,
+            205.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "istakeninthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 55,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "in one direction, mm. If shear is applied to anchor, ${(cid:28) is taken in the"
+    },
+    {
+      "bbox": [
+        173.8799,
+        209.03348,
+        480.72048,
+        219.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            209.03348,
+            480.72048,
+            219.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "directionoftheappliedshear.Iftensionisappliedtotheanchor,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "direction of the applied shear. If tension is applied to the anchor,"
+    },
+    {
+      "bbox": [
+        173.8799,
+        223.07348,
+        423.39168,
+        233.63348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            223.08068,
+            178.45279,
+            233.04068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "$"
+        },
+        {
+          "bbox": [
+            178.1999,
+            225.15668,
+            186.54208,
+            232.11668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "{(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)"
+        },
+        {
+          "bbox": [
+            189.9599,
+            223.07348,
+            423.39168,
+            233.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "istheminimumedgedistance,SecK.5.2AppendixK"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 42,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "${(cid:28) is the minimum edge distance, Sec K.5.2 Appendix K"
+    },
+    {
+      "bbox": [
+        131.3999,
+        242.99348,
+        480.7222,
+        253.55348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            243.00068,
+            135.97279,
+            252.96068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "$"
+        },
+        {
+          "bbox": [
+            135.7199,
+            245.07668,
+            144.06208,
+            252.03668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "{q"
+        },
+        {
+          "bbox": [
+            160.7999,
+            242.99348,
+            480.7222,
+            253.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Distancefromcenterofananchorshafttotheedgeofconcretein"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 55,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "${q = Distance from center of an anchor shaft to the edge of concrete in"
+    },
+    {
+      "bbox": [
+        173.8799,
+        257.03348,
+        444.99095,
+        267.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            257.03348,
+            309.07711,
+            267.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "thedirectionperpendicularto"
+        },
+        {
+          "bbox": [
+            311.3999,
+            257.04068,
+            315.97279,
+            267.00068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "$"
+        },
+        {
+          "bbox": [
+            315.7199,
+            259.11668,
+            324.06208,
+            266.07668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "{(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)"
+        },
+        {
+          "bbox": [
+            324.5999,
+            257.03348,
+            444.99095,
+            267.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": ",mm,SecK.5.4AppendixK"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 48,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "the direction perpendicular to ${(cid:28), mm, Sec K.5.4 Appendix K"
+    },
+    {
+      "bbox": [
+        131.3999,
+        277.07348,
+        480.68235,
+        287.63348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            277.08068,
+            135.97279,
+            287.04068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "$"
+        },
+        {
+          "bbox": [
+            135.7199,
+            279.15668,
+            139.88102,
+            286.11668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            160.7999,
+            277.07348,
+            480.68235,
+            287.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Smallerof:(a)thedistancefromcenterofabarorwiretonearest"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 56,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "$1 = Smaller of: (a) the distance from center of a bar or wire to nearest"
+    },
+    {
+      "bbox": [
+        173.8799,
+        290.99348,
+        480.67534,
+        301.55348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            290.99348,
+            480.67534,
+            301.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "concretesurface,and(b)one-halfthecenter-to-centerspacingof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "concrete surface, and (b) one-half the center-to-center spacing of"
+    },
+    {
+      "bbox": [
+        173.8799,
+        305.03348,
+        365.11934,
+        315.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            305.03348,
+            365.11934,
+            315.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "barsorwiresbeingdeveloped,mm,Sec8.2.3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 37,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "bars or wires being developed, mm, Sec 8.2.3"
+    },
+    {
+      "bbox": [
+        131.3999,
+        323.51348,
+        392.00059,
+        335.63348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            325.08068,
+            135.97279,
+            335.04068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "$"
+        },
+        {
+          "bbox": [
+            135.7199,
+            327.15668,
+            139.22802,
+            334.11668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            160.7999,
+            323.51348,
+            392.00059,
+            335.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Clearcoverofreinforcement,mm,seeSec6.3.6.4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 43,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "$(cid:2) = Clear cover of reinforcement, mm, see Sec 6.3.6.4"
+    },
+    {
+      "bbox": [
+        131.3999,
+        344.99348,
+        480.72242,
+        355.55348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            345.00068,
+            135.97279,
+            354.96068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "$"
+        },
+        {
+          "bbox": [
+            135.4799,
+            347.07668,
+            139.50208,
+            354.03668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)"
+        },
+        {
+          "bbox": [
+            160.7999,
+            344.99348,
+            480.72242,
+            355.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Dimensionofrectangularorequivalentrectangularcolumn,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 53,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "$(cid:28) = Dimension of rectangular or equivalent rectangular column,"
+    },
+    {
+      "bbox": [
+        173.8799,
+        359.03348,
+        480.64336,
+        369.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            359.03348,
+            480.64336,
+            369.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "capital,orbracketmeasuredinthedirectionofthespanfor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "capital, or bracket measured in the direction of the span for"
+    },
+    {
+      "bbox": [
+        173.8799,
+        373.07348,
+        469.04568,
+        383.63348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            373.07348,
+            469.04568,
+            383.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "whichmomentsarebeingdetermined,mm,Sections6.4,6.5,8.3.4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 55,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "which moments are being determined, mm, Sections 6.4, 6.5, 8.3.4"
+    },
+    {
+      "bbox": [
+        131.3999,
+        392.99348,
+        480.72123,
+        403.55348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            393.00068,
+            135.97279,
+            402.96068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "$"
+        },
+        {
+          "bbox": [
+            135.7199,
+            395.07668,
+            139.74208,
+            402.03668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "q"
+        },
+        {
+          "bbox": [
+            160.7999,
+            392.99348,
+            480.72123,
+            403.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Dimensionofrectangularorequivalentrectangularcolumn,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 53,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "$q = Dimension of rectangular or equivalent rectangular column,"
+    },
+    {
+      "bbox": [
+        173.8799,
+        407.03348,
+        480.72048,
+        417.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            407.03348,
+            466.75656,
+            417.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "capital,orbracketmeasuredinthedirectionperpendicularto"
+        },
+        {
+          "bbox": [
+            469.9198,
+            407.04068,
+            474.49269,
+            417.00068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "$"
+        },
+        {
+          "bbox": [
+            473.9998,
+            409.11668,
+            478.02198,
+            416.07668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)"
+        },
+        {
+          "bbox": [
+            478.5598,
+            407.03348,
+            480.72048,
+            417.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": ","
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 55,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "capital, or bracket measured in the direction perpendicular to $(cid:28),"
+    },
+    {
+      "bbox": [
+        173.8799,
+        421.07338,
+        226.75927,
+        431.63338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            421.07338,
+            226.75927,
+            431.63338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "mm,Sec6.5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "mm, Sec 6.5"
+    },
+    {
+      "bbox": [
+        131.3999,
+        440.99338,
+        480.68953,
+        451.55338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            441.00058,
+            137.33472,
+            450.96058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            160.7999,
+            440.99338,
+            480.68953,
+            451.55338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Cross-sectionalconstanttodefinetorsionalpropertiesofslaband"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 60,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "(cid:1) = Cross-sectional constant to define torsional properties of slab and"
+    },
+    {
+      "bbox": [
+        173.8799,
+        455.03338,
+        275.72133,
+        465.59338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            455.03338,
+            275.72133,
+            465.59338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "beam,seeSec6.5.6.4.2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "beam, see Sec 6.5.6.4.2"
+    },
+    {
+      "bbox": [
+        131.3999,
+        475.07338,
+        480.72902,
+        485.63338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            475.08058,
+            137.33472,
+            485.04058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            136.7999,
+            477.15658,
+            143.29513,
+            484.11658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            160.7999,
+            475.07338,
+            480.72902,
+            485.63338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Factorrelatingactualmomentdiagramtoanequivalentuniform"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 55,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "(cid:1)f = Factor relating actual moment diagram to an equivalent uniform"
+    },
+    {
+      "bbox": [
+        173.8799,
+        488.99338,
+        286.40004,
+        499.55338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            488.99338,
+            286.40004,
+            499.55338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "momentdiagram,Sec6.3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "moment diagram, Sec 6.3"
+    },
+    {
+      "bbox": [
+        131.3999,
+        509.03338,
+        480.67531,
+        519.59338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            509.04058,
+            137.16572,
+            519.00058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "0"
+        },
+        {
+          "bbox": [
+            160.7999,
+            509.03338,
+            480.67531,
+            519.59338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Distancefromextremecompressionfibertocentroidof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 48,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "0 = Distance from extreme compression fiber to centroid of"
+    },
+    {
+      "bbox": [
+        173.8799,
+        523.07338,
+        480.60721,
+        533.63338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            523.07338,
+            480.60721,
+            533.63338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "longitudinaltensionreinforcement,mm,Sections6.2,6.3,6.4,6.6,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "longitudinal tension reinforcement, mm, Sections 6.2, 6.3, 6.4, 6.6,"
+    },
+    {
+      "bbox": [
+        173.8799,
+        536.99338,
+        272.24447,
+        547.55338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            536.99338,
+            272.24447,
+            547.55338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "6.12,8.1.5,8.2.7,8.3.4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "6.12, 8.1.5, 8.2.7, 8.3.4"
+    },
+    {
+      "bbox": [
+        137.5199,
+        553.35658,
+        139.99295,
+        560.31658
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            137.5199,
+            553.35658,
+            139.99295,
+            560.31658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "r"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "r"
+    },
+    {
+      "bbox": [
+        131.3999,
+        557.03338,
+        480.67345,
+        567.59338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            557.04058,
+            137.16572,
+            567.00058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "0"
+        },
+        {
+          "bbox": [
+            160.7999,
+            557.03338,
+            480.67345,
+            567.59338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Distancefromextremecompressionfibertocentroidof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 48,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "0 = Distance from extreme compression fiber to centroid of"
+    },
+    {
+      "bbox": [
+        173.8799,
+        571.07338,
+        419.12127,
+        581.63338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            571.07338,
+            419.12127,
+            581.63338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "longitudinalcompressionreinforcement,mm,Sec6.2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 46,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "longitudinal compression reinforcement, mm, Sec 6.2"
+    },
+    {
+      "bbox": [
+        131.3999,
+        590.99338,
+        480.72062,
+        601.55338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            591.00058,
+            137.16572,
+            600.96058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "0"
+        },
+        {
+          "bbox": [
+            137.1599,
+            593.07658,
+            141.50163,
+            600.03658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "{"
+        },
+        {
+          "bbox": [
+            160.7999,
+            590.99338,
+            480.72062,
+            601.55338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Outsidediameterofanchororshaftdiameterofheadedstud,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 52,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "0{ = Outside diameter of anchor or shaft diameter of headed stud,"
+    },
+    {
+      "bbox": [
+        173.8799,
+        605.03338,
+        436.71085,
+        616.07338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            605.03338,
+            436.71085,
+            616.07338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "headedbolt,orhookedbolt,mm,seeSecK.8.4,AppendixK"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 48,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "headed bolt, or hooked bolt, mm, see Sec K.8.4, Appendix K"
+    },
+    {
+      "bbox": [
+        137.5199,
+        621.39658,
+        139.99295,
+        628.35658
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            137.5199,
+            621.39658,
+            139.99295,
+            628.35658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "r"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "r"
+    },
+    {
+      "bbox": [
+        131.3999,
+        625.07338,
+        480.70449,
+        635.63338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            625.08058,
+            137.16572,
+            635.04058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "0"
+        },
+        {
+          "bbox": [
+            137.1599,
+            627.15658,
+            141.50163,
+            634.11658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "{"
+        },
+        {
+          "bbox": [
+            160.7999,
+            625.07338,
+            268.96432,
+            635.63338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Valuesubstitutedfor"
+        },
+        {
+          "bbox": [
+            271.6799,
+            625.08058,
+            277.44572,
+            635.04058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "0"
+        },
+        {
+          "bbox": [
+            277.4399,
+            627.15658,
+            281.78163,
+            634.11658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "{"
+        },
+        {
+          "bbox": [
+            284.8799,
+            625.07338,
+            480.70449,
+            635.63338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "whenanoversizedanchorisused,mm,see"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 2,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 54,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "0{ = Value substituted for 0{ when an oversized anchor is used, mm, see"
+    },
+    {
+      "bbox": [
+        173.8799,
+        638.99338,
+        270.27289,
+        649.55338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            638.99338,
+            270.27289,
+            649.55338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "SecK.8.4,AppendixK"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "Sec K.8.4, Appendix K"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 37,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 6"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 409,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3457   ${,f{v=Maximum distance from center of anchor shaft to the edge of concrete, mm, Sec K.5.2.3 Appendix K ${,fgh=Minimum distance from center of anchor shaft to the edge of concrete, mm, Sec K.8.6 Appendix K ${(cid:28) =Distance from the center of an anchor shaft to the edge of concrete in one direction, mm. If shear is applied to anchor, ${(cid:28) is taken in the direction of the applied shear. If tension is applied to the anchor, ${(cid:28) is the minimum edge distance, Sec K.5.2 Appendix K ${q =Distance from center of an anchor shaft to the edge of concrete in the direction perpendicular to ${(cid:28), mm, Sec K.5.4 Appendix K $1 =Smaller of: (a) the distance from center of a bar or wire to nearest concrete surface, and (b) one-half the center-to-center spacing of bars or wires being developed, mm, Sec 8.2.3 $(cid:2) =Clear cover of reinforcement, mm, see Sec 6.3.6.4 $(cid:28) =Dimension of rectangular or equivalent rectangular column, capital, or bracket measured  in  the direction of  the  span  for which moments are being determined, mm, Sections 6.4, 6.5, 8.3.4 $q =Dimension  of rectangular  or equivalent rectangular column, capital, or bracket measured in the direction perpendicular to $(cid:28), mm, Sec 6.5 (cid:1) =Cross-sectional constant to define torsional properties of slab and beam, see Sec 6.5.6.4.2 (cid:1)f =Factor relating actual moment diagram to an equivalent uniform moment diagram, Sec 6.3 0 =Distance from extreme compression fiber to centroid of longitudinal tension reinforcement, mm, Sections 6.2, 6.3, 6.4, 6.6, 6.12, 8.1.5, 8.2.7, 8.3.4 0r =Distance from extreme compression fiber to centroid  of  longitudinal  compression  reinforcement, mm, Sec 6.2 0{ =Outside diameter of anchor or shaft diameter of headed stud, headed bolt, or hooked bolt, mm, see Sec K.8.4, Appendix K 0{r =Value substituted for 0{ when an oversized anchor is used, mm, see Sec K.8.4, Appendix K BNBC 2020Part VIChapter 6",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3457\n${,f{v = Maximum distance from center of anchor shaft to the edge of\nconcrete, mm, Sec K.5.2.3 Appendix K\n${,fgh = Minimum distance from center of anchor shaft to the edge of\nconcrete, mm, Sec K.8.6 Appendix K\n${(cid:28) = Distance from the center of an anchor shaft to the edge of concrete\nin one direction, mm. If shear is applied to anchor, ${(cid:28) is taken in the\ndirection of the applied shear. If tension is applied to the anchor,\n${(cid:28) is the minimum edge distance, Sec K.5.2 Appendix K\n${q = Distance from center of an anchor shaft to the edge of concrete in\nthe direction perpendicular to ${(cid:28), mm, Sec K.5.4 Appendix K\n$1 = Smaller of: (a) the distance from center of a bar or wire to nearest\nconcrete surface, and (b) one-half the center-to-center spacing of\nbars or wires being developed, mm, Sec 8.2.3\n$(cid:2) = Clear cover of reinforcement, mm, see Sec 6.3.6.4\n$(cid:28) = Dimension of rectangular or equivalent rectangular column,\ncapital, or bracket measured in the direction of the span for\nwhich moments are being determined, mm, Sections 6.4, 6.5, 8.3.4\n$q = Dimension of rectangular or equivalent rectangular column,\ncapital, or bracket measured in the direction perpendicular to $(cid:28),\nmm, Sec 6.5\n(cid:1) = Cross-sectional constant to define torsional properties of slab and\nbeam, see Sec 6.5.6.4.2\n(cid:1)f = Factor relating actual moment diagram to an equivalent uniform\nmoment diagram, Sec 6.3\n0 = Distance from extreme compression fiber to centroid of\nlongitudinal tension reinforcement, mm, Sections 6.2, 6.3, 6.4, 6.6,\n6.12, 8.1.5, 8.2.7, 8.3.4\nr\n0 = Distance from extreme compression fiber to centroid of\nlongitudinal compression reinforcement, mm, Sec 6.2\n0{ = Outside diameter of anchor or shaft diameter of headed stud,\nheaded bolt, or hooked bolt, mm, see Sec K.8.4, Appendix K\nr\n0{ = Value substituted for 0{ when an oversized anchor is used, mm, see\nSec K.8.4, Appendix K\nBNBC 2020 Part VI Chapter 6",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

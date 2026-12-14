@@ -1,0 +1,183 @@
+{
+  "bbox": [
+    459.36563,
+    588.7015,
+    486.07685,
+    598.6615
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 35,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p08:equation:8.5.3:at:pdf-0325-line-0035",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "8.5.3",
+  "official_reference_id": "bnbc:2020:p08:equation:8.5.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 8,
+  "pdf_page": 325,
+  "raw_line_sha256": "240ce4a4263d0f9df4a4e40c824310f79d64d94cbd6926d67efffb2735af4583",
+  "raw_page": "raw/part-08/page-0325.json",
+  "raw_page_sha256": "2307c357403f646f6bee67cd2440e5725f1d29cd1a4c5222c4109d1901da5021",
+  "raw_text": "(8.5.3)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99383,
+        490.1815,
+        485.97749,
+        500.1415
+      ],
+      "line": 27,
+      "text": "Where, static head is the total suction lift of water (sum of vertical distance between"
+    },
+    {
+      "bbox": [
+        125.99742,
+        504.1015,
+        485.99764,
+        514.0615
+      ],
+      "line": 28,
+      "text": "the underground reservoir and pump level), delivery head is the vertical distance"
+    },
+    {
+      "bbox": [
+        125.98724,
+        518.1415,
+        485.94464,
+        528.1015
+      ],
+      "line": 29,
+      "text": "between the pump level and roof tank storage point and is the efficiency of the pump in"
+    },
+    {
+      "bbox": [
+        125.98894,
+        532.1815,
+        157.88348,
+        542.1415
+      ],
+      "line": 30,
+      "text": "percent."
+    },
+    {
+      "bbox": [
+        125.99393,
+        552.1015,
+        485.98957,
+        562.0615
+      ],
+      "line": 31,
+      "text": "Frictional head loss can be determined for whole length (vertical and horizontal) of"
+    },
+    {
+      "bbox": [
+        125.99203,
+        566.1415,
+        374.02718,
+        576.1015
+      ],
+      "line": 32,
+      "text": "pipe flow using the procedures described in Section 5.10.1(c)."
+    },
+    {
+      "bbox": [
+        197.99895,
+        588.7015,
+        274.63872,
+        601.5755
+      ],
+      "line": 33,
+      "text": "Velocity head, h "
+    },
+    {
+      "bbox": [
+        278.40012,
+        584.82294,
+        285.98269,
+        595.5755
+      ],
+      "line": 34,
+      "text": "v2"
+    },
+    {
+      "bbox": [
+        459.36563,
+        588.7015,
+        486.07685,
+        598.6615
+      ],
+      "line": 35,
+      "text": "(8.5.3)"
+    },
+    {
+      "bbox": [
+        263.51945,
+        597.54294,
+        287.49082,
+        609.1355
+      ],
+      "line": 36,
+      "text": "v 2g"
+    },
+    {
+      "bbox": [
+        125.99524,
+        620.8615,
+        485.85794,
+        630.8215
+      ],
+      "line": 37,
+      "text": "Where, = velocity of flow of water at discharge point in roof tank and is the"
+    },
+    {
+      "bbox": [
+        125.99075,
+        634.7815,
+        234.69309,
+        644.7415
+      ],
+      "line": 38,
+      "text": "acceleration due to gravity."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p08/equation-p0325-l0035-8ca3b66c91e9.png",
+    "pdf_page": 325,
+    "pixel_bbox": [
+      367,
+      1694,
+      1506,
+      1844
+    ],
+    "pixels": [
+      1139,
+      150
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "7e5dd6a74d35ce60ded7a9acba756f53825125d4273b4c45c63cd405caa7d396",
+    "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p08",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "source_region_bbox": [
+    122.4,
+    564.7015,
+    501.84,
+    614.6615
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p08:chapter:5:clause:5.10.5"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,243 @@
+{
+  "bbox": [
+    197.9994,
+    287.78948,
+    450.05231,
+    307.67348
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 15,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.6.89:at:pdf-0503-line-0015",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.6.89",
+  "official_reference_id": "bnbc:2020:p06:equation:6.6.89",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 503,
+  "raw_line_sha256": "e5c650f3cb84235df35d7b1191093b5ff34fcd74be4a9d3bc9c7cd38ea8353e0",
+  "raw_page": "raw/part-06/page-0503.json",
+  "raw_page_sha256": "f684b7dbf7599145b9f143f0e2329756539b1bd99afc12b8a99425c974614f35",
+  "raw_text": "(cid:141)Žh =0.55(cid:141)(cid:6)(cid:2) r -U¾1−¸# e± ¼ q ¿ (6.6.89)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99725,
+        194.99348,
+        485.98929,
+        205.55358
+      ],
+      "line": 9,
+      "text": "6.6.5.1 Walls of solid rectangular cross section shall be permitted to be"
+    },
+    {
+      "bbox": [
+        125.99886,
+        209.03348,
+        486.09491,
+        219.59348
+      ],
+      "line": 10,
+      "text": "designed by the empirical provisions of Sec 6.6.5 if the resultant of all factored"
+    },
+    {
+      "bbox": [
+        125.99886,
+        223.07348,
+        486.09419,
+        233.63348
+      ],
+      "line": 11,
+      "text": "loads is located within the middle third of the overall thickness of the wall and"
+    },
+    {
+      "bbox": [
+        125.99886,
+        236.99348,
+        370.20699,
+        247.55348
+      ],
+      "line": 12,
+      "text": "all limits of Sections 6.6.2, 6.6.3, and 6.6.5 are satisfied."
+    },
+    {
+      "bbox": [
+        125.99886,
+        257.03348,
+        486.08114,
+        267.59348
+      ],
+      "line": 13,
+      "text": "6.6.5.2 Design axial strength (cid:141)Žh of a wall satisfying limitations of Sec 6.6.5.1"
+    },
+    {
+      "bbox": [
+        125.99786,
+        271.07348,
+        454.2049,
+        281.63348
+      ],
+      "line": 14,
+      "text": "shall be computed by Eq. 6.6.89 unless designed in accordance with 6.6.4."
+    },
+    {
+      "bbox": [
+        197.9994,
+        287.78948,
+        450.05231,
+        307.67348
+      ],
+      "line": 15,
+      "text": "(cid:141)Žh =0.55(cid:141)(cid:6)(cid:2) r -U¾1−¸# e± ¼ q ¿ (6.6.89)"
+    },
+    {
+      "bbox": [
+        306.2399,
+        302.30948,
+        319.57342,
+        309.86948
+      ],
+      "line": 16,
+      "text": "½qZ"
+    },
+    {
+      "bbox": [
+        125.99778,
+        322.31348,
+        486.10958,
+        332.87348
+      ],
+      "line": 17,
+      "text": "Where, (cid:141) shall correspond to compression-controlled sections in accordance"
+    },
+    {
+      "bbox": [
+        125.99778,
+        335.27348,
+        372.86386,
+        345.83348
+      ],
+      "line": 18,
+      "text": "with Sec 6.2.3.2.2 and effective length factor * shall be:"
+    },
+    {
+      "bbox": [
+        149.9981,
+        354.35348,
+        456.57254,
+        364.91348
+      ],
+      "line": 19,
+      "text": "(a) For walls braced top and bottom against lateral translation and"
+    },
+    {
+      "bbox": [
+        173.99602,
+        373.31348,
+        475.88337,
+        383.87348
+      ],
+      "line": 20,
+      "text": "Restrained against rotation at one or both ends (top, bottom, or 0.8"
+    },
+    {
+      "bbox": [
+        173.99602,
+        392.27348,
+        475.87604,
+        402.83348
+      ],
+      "line": 21,
+      "text": "Unrestrained against rotation at both ends 1.0"
+    },
+    {
+      "bbox": [
+        149.9981,
+        411.35348,
+        475.87903,
+        421.91348
+      ],
+      "line": 22,
+      "text": "(b) For walls not braced against lateral translation 2.0"
+    },
+    {
+      "bbox": [
+        125.99779,
+        429.47348,
+        456.6969,
+        440.03348
+      ],
+      "line": 23,
+      "text": "6.6.5.3 Minimum thickness of walls designed by empirical design method"
+    },
+    {
+      "bbox": [
+        125.99779,
+        438.91988,
+        163.26183,
+        449.47988
+      ],
+      "line": 24,
+      "text": "6.6.5.3.1"
+    },
+    {
+      "bbox": [
+        179.99799,
+        447.47348,
+        484.66932,
+        458.03348
+      ],
+      "line": 25,
+      "text": "Thickness of bearing walls shall not be less than 1/25 the"
+    },
+    {
+      "bbox": [
+        125.99679,
+        459.47348,
+        446.88275,
+        470.03348
+      ],
+      "line": 26,
+      "text": "supported height or length, whichever is shorter, nor less than 100 mm."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0503-l0015-8b5db6976982.png",
+    "pdf_page": 503,
+    "pixel_bbox": [
+      367,
+      791,
+      1506,
+      972
+    ],
+    "pixels": [
+      1139,
+      181
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "640ddcf5f74a8d892db0ae645b1905046255a90e56cc11848707720f1f4951f9",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    263.78948,
+    501.84,
+    323.67348
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.6.5.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

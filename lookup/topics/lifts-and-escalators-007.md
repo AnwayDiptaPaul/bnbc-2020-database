@@ -1,0 +1,42 @@
+# lifts-and-escalators
+
+- [Open type wells](../records/7a/7a1dfb96c01bd3772f2eeea9c816cc7d71311835a1f3b46fe2bc6106b2fe43c7.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.27`
+- [Operation and Maintenance](../records/8d/8d8068fb63bfdea930921eb8821da5a85dfe38fcf3f75c4fb1ecef0431d3e102.json) · `bnbc:2020:p08:chapter:4:clause:4.8`
+- [Over speed safety](../records/89/897e0469ad33cfd221e6e90aca918ddb3ff260500e1999769a1691bd6c905f06.json) · `bnbc:2020:p08:chapter:4:clause:4.2.2.5`
+- [Over travel safety](../records/d4/d464991b16b918439030f139f8212f0b070fcc16e974c3f428c7fd57ea02231a.json) · `bnbc:2020:p08:chapter:4:clause:4.2.2.6`
+- [Overhead Height](../records/58/585f022aba4034819469ad12a35f4801d020ba94cbb2b7b2e88e5ac5a4a836b5.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.43`
+- [Preliminary Design Particulars](../records/97/976ad16cfe7cabd976528dc24f81296320efba69ad5bdcef43b1c49e57bfb440.json) · `bnbc:2020:p08:chapter:4:clause:4.1.4`
+- [Protection of rope breakage](../records/42/4240386c658649dae3317c091526a9f7a642beecdc51ec58df41183009f9bc94.json) · `bnbc:2020:p08:chapter:4:clause:4.2.2.9`
+- [Provision of Lifts and Escalators](../records/d0/d0e8fffd3819f17424a13ccc54fc67fa4742af9f836d0b534f93cc9b8d50f2b0.json) · `bnbc:2020:p03:chapter:1:clause:1.21`
+- [Provisions shall be made in the control system to take any car out of service](../records/4e/4e8ae8cd088a7c9c1fce003e6670ce27729d66080a145d731a5cfefb116bac85.json) · `bnbc:2020:p08:chapter:4:clause:4.3.6.10`
+- [Purpose](../records/49/49f58bc1912bca315fec2f4cd5dffcb8847aaf5e82388149668125cb85b6a927.json) · `bnbc:2020:p08:chapter:4:clause:4.1.1`
+- [Rated load](../records/2f/2f3df00df182cfa000063f481ef1aed2143d2363d63f139542a5a6b5b6733c36.json) · `bnbc:2020:p08:chapter:4:clause:4.4.2.12`
+- [Related Appendix](../records/4f/4fa398ca6cc86bc02d4b2d5c3c2320878ebf2970e7b36caa8d8eee905265835f.json) · `bnbc:2020:p08:chapter:4:clause:4.9`
+- [Responsibility of the owner](../records/17/17601214abf1c924ad201b1241315678c759210731f71ed09f26f242e88cc6c9.json) · `bnbc:2020:p08:chapter:4:clause:4.2.1.5`
+- [Runby for cars and counterweights, goods lift](../records/9f/9fe5d0d9b7154d0a8c48aa17ed89eee049a93f723d83a4f8c4f17080288ec42d.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.41`
+- [Safe working environment](../records/8a/8a9a64bf1ca4cbbb64428c03597deff1cdd011f44cb21f20b50f3de38741942b.json) · `bnbc:2020:p08:chapter:4:clause:4.2.2.10`
+- [Safety Considerations](../records/c1/c16958cb6559ac951aaac832621998e53de566ef3f17f44e2b1677e0ae94dbbe.json) · `bnbc:2020:p08:chapter:4:clause:4.2.2`
+- [Scope](../records/aa/aaa53cfa4edf9226dbf9f1254c223dfac242788aa3bb3cb9fa42d85146c55b65.json) · `bnbc:2020:p08:chapter:4:clause:4.1.2`
+- [Shape and Size of Lifts](../records/70/70d30776cfc818eb19e4f65e8f5c3a095fb1e2145d0ca7f12cb39195d3df7d88.json) · `bnbc:2020:p08:chapter:4:clause:4.3.2`
+- [Special signs](../records/95/95f0cb55e3f2e8c515a1a288d0d76069bd3ea3cd7d19f6ab389013f1bfa6882e.json) · `bnbc:2020:p08:chapter:4:clause:4.2.9.3`
+- [Specifications for lifts, escalators and moving walks shall include detailed](../records/75/755f06832cea25589c1b93e0ae4654a1321d5a40add23c2db9a9f691347f716e.json) · `bnbc:2020:p08:chapter:4:clause:4.1.4.8`
+- [Stairs and Elevators Identification](../records/7c/7c68b41bac8c0566ef08bb421f2c9991ad86a46a4981840e79ae897922e73010.json) · `bnbc:2020:p04:appendix:A:clause:A.5.3`
+- [Standby power](../records/48/48fd79202d8ad7db193216332666a45258ac54242d9c6c3e88dbe1a556f4ccda.json) · `bnbc:2020:p08:chapter:4:clause:4.2.1.3`
+- [Step treads](../records/2f/2f7b352139561e790ccd604474963f6687a43ef3013ce8a03b78087fad18ff15.json) · `bnbc:2020:p08:chapter:4:clause:4.4.2.7`
+- [Step wheel tracks](../records/24/24565d39f42f043c25662a87acec2506404be02d2b89a6796a0fec1a97bd8694.json) · `bnbc:2020:p08:chapter:4:clause:4.4.2.11`
+- [Stretcher Facility in Lifts](../records/cc/ccdf1ed86d2318cea9f661e4f384ea7d46d0001743ec7f1153b1fc898e567e60.json) · `bnbc:2020:p08:chapter:4:clause:4.2.1.2`
+- [Structural Considerations](../records/cb/cb29c8466df501de7e7f41e0a44141a007ce82cdd5c29af621101f054aac4cac.json) · `bnbc:2020:p08:chapter:4:clause:4.3.5`
+- [Such escalators shall be designed with one of the energy saving features as](../records/75/75890577b44c38cabadedd2ca8324894f45f906492c5aeb0a16e88e777f131e7.json) · `bnbc:2020:p03:chapter:4:clause:4.5.5.2`
+- [Sufficient clearance space shall be provided between the guides for the car and](../records/60/606ca7f5968377fbfaacfdf1727b360aafe387df0369d863576b5da2a7e67b4f.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.30`
+- [Suitable cautionary notice shall be affixed near every motor or other apparatus](../records/7b/7b168d161cbdbbb4f4ec2d90809215150ffed9036f1add47d79ade7cefb52029.json) · `bnbc:2020:p08:chapter:4:clause:4.2.10.3`
+- [Suitable lifting beams may be provided immediately below the machine room](../records/dd/ddede214975d5fb0582dcad8cb2c964cdb3c4361a393013a498e035d5c11a1e9.json) · `bnbc:2020:p08:chapter:4:clause:4.3.5.6`
+- [Sundry Precautions](../records/66/66cf88f62ffdd0b80f2a1839c6e5dd6db7e5f49f303725ae6875b52e7aadc014.json) · `bnbc:2020:p08:chapter:4:clause:4.8.6`
+- [Supply cables and switches](../records/ec/ec0367cb6694c05661dcd9a12fa453f543be00a4b2d24eaf78c911e4e628eb30.json) · `bnbc:2020:p08:chapter:4:clause:4.2.10.5`
+- [Terminology](../records/66/663e8f2b065798a25b97331a3cce8d56c9b6848badb198305a12bab99de6592d.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3`
+- [Testing: Tests shall be carried out to determine the operational and safety](../records/33/33edb48ebda64c1d3bc863fe779bcd6c00e1269e84506eab0a3ed9d21593da83.json) · `bnbc:2020:p08:chapter:4:clause:4.7.3`
+- [The building plan submitted with the application for seeking permission of](../records/df/df36ef4ba93882e64740734c731121806166243f7271244ebce978f0c0437835.json) · `bnbc:2020:p08:chapter:4:clause:4.1.4.7`
+- [The car bodywork shall be of sufficient mechanical strength to resist accidental](../records/be/be37ae7f5d698d58110149bb68c4a6bdfcfbce60e3bd231277533b368bf5cd01.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.4`
+- [The clearance on either side of the steps between the steps and the adjacent skirt](../records/de/de222437b1c0fb817cd72c13b181f31c3e5d773cc61bd7393a5f35e4f243e5be.json) · `bnbc:2020:p08:chapter:4:clause:4.4.2.4`
+- [The clearance on either side of the tread way between the tread way and the](../records/1f/1fc8d82c8e3e4b9e8e14547ad2837bcd75a78729e8f142c31e8b79a5166367d2.json) · `bnbc:2020:p08:chapter:4:clause:4.5.4.2`
+- [The control of operation of the lift system, leveling, door opening and closing,](../records/c8/c8a9f2559b61984d74a8ffaff825638c293f67209e31027616e0d3367284b37d.json) · `bnbc:2020:p08:chapter:4:clause:4.3.6.1`
+- [The control system shall be capable of accelerating the car smoothly to full](../records/59/59bddf9105a948b96f5748e400390619775faa940c6285cf7508ec1ce78de22b.json) · `bnbc:2020:p08:chapter:4:clause:4.3.6.2`

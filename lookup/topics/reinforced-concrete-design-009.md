@@ -1,0 +1,42 @@
+# reinforced-concrete-design
+
+- [numbered asset context · bnbc:2020:p06:figure:6.6.17](../records/ec/ece58e2652633c5a19875eda1ab5a4f5051664f6362449a72c4859375ba44f3b.json) · `grids:bnbc:2020:p06:figure:6.6.17`
+- [numbered asset context · bnbc:2020:p06:figure:6.6.18](../records/e4/e477d8415f5e219c3e7b0b0792d85edd6d107417be2766e26df28a97a1c69866.json) · `grids:bnbc:2020:p06:figure:6.6.18`
+- [numbered asset context · bnbc:2020:p06:figure:6.6.19](../records/db/db1405a2867d51e209d1c832cf3e05ae666d14745908c177f6b827235c4f879f.json) · `grids:bnbc:2020:p06:figure:6.6.19`
+- [numbered asset context · bnbc:2020:p06:figure:6.6.27](../records/71/71185ffa167c1cdb37f70518f3a37336fed158512d469579fd6093dd59716d2d.json) · `grids:bnbc:2020:p06:figure:6.6.27`
+- [numbered asset context · bnbc:2020:p06:figure:6.6.6](../records/06/068c96c009532f1fbc773591ee8393d77d8d7e2887d07861b1068bfeb3ed963e.json) · `grids:bnbc:2020:p06:figure:6.6.6`
+- [numbered asset context · bnbc:2020:p06:table:6.6.3](../records/39/3995a962ef307746c363a0ab54255f1bf42b9dcab50d619d5e88030b9d7b9fdc.json) · `grids:bnbc:2020:p06:table:6.6.3`
+- [numbered asset context · bnbc:2020:p06:table:6.6.8](../records/95/959116d51034d95e1f253a50b7504ab945519cfbf8b89efe461c96eb2b4879ed.json) · `grids:bnbc:2020:p06:table:6.6.8`
+- [numbered asset context · bnbc:2020:p06:table:6.6.9](../records/50/50fbd654dbadfece80b4870f841d7784cacbc347eb0fb1aaed4ef459a4c41f8e.json) · `grids:bnbc:2020:p06:table:6.6.9`
+- [of deep beams shall be in accordance with Sec 6.4.6.](../records/7b/7ba06b940b724deae496539c609bb358c7c655c8b63f96827616734e89876894.json) · `bnbc:2020:p06:chapter:6:clause:6.3.7.2`
+- [One-way construction (non prestressed)](../records/17/173d3517146565d2c226dcf70e7e90ca7912ed23eed10f1eb6d1e8e4f4967b77.json) · `bnbc:2020:p06:chapter:6:clause:6.2.5.2`
+- [P /A](../records/04/0405a86b417f4ca328ca40df3d8375d1641212b97e92efffe2214fae34a1e205.json) · `bnbc:2020:p06:chapter:6:clause:6.6.8.2.6`
+- [Panels shall be rectangular with a longer to shorter centre to centre](../records/8f/8f109476e963a5f520c635df4c13bd8a07fd4ed5f7365b6ce7e52e3eda903039.json) · `bnbc:2020:p06:chapter:6:clause:6.5.8.2.2`
+- [Panels shall be rectangular, with a ratio of longer to shorter span center-](../records/c2/c29d85f5674c68af62e0305f2208711f4f70f2dfecd9d4a37346dcb3bd048df9.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.1.2`
+- [Permissible span/effective depth ratio for staircase without](../records/a0/a045e0cb874fb3e9f12d99e3cdc80765d3aac7e11c7923f5afd78c0730b62a75.json) · `bnbc:2020:p06:chapter:6:clause:6.7.1.5.2`
+- [Portions of grade beam walls exposed above grade shall also meet](../records/0d/0d878e8f941fcfb3725232ce1c7ca5899acdd4d432343876d088f9b9781fbe4f.json) · `bnbc:2020:p06:chapter:6:clause:6.6.7.2`
+- [Positive moment reinforcement perpendicular to a discontinuous edge](../records/41/419c9e56ca29548daf6b8a120f23d9ac28c495bb3d30982543711f564b229974.json) · `bnbc:2020:p06:chapter:6:clause:6.5.8.6.3`
+- [Positive moment reinforcement perpendicular to a discontinuous edge shall](../records/26/265873448facabd743b863614a2c117b19b47ed1a81b6822716e41d4d566671f.json) · `bnbc:2020:p06:chapter:6:clause:6.5.3.3`
+- [Precast Concrete](../records/b9/b9d0ca1c941c4706b89867a3c1e3be9b664fd258c0bef61040310cb75719cb61.json) · `bnbc:2020:p06:chapter:6:clause:6.10`
+- [Procedure for moment magnification](../records/96/96b370c7ba628b8bec24c7bc5864c3c73d92951f8512a42b74acce1517c9d15b.json) · `bnbc:2020:p06:chapter:6:clause:6.3.10.5`
+- [Procedure for moment magnification - nonsway](../records/52/5269dcf0e65ef73147ec17698f80cd088c48a090420c219e302b0029c633c4bd.json) · `bnbc:2020:p06:chapter:6:clause:6.3.10.6`
+- [Procedure for moment magnification - Sway](../records/26/264e60c990fe0a89508964ef592897f32780c01dfdbfb128a9d55bcf3b4df619.json) · `bnbc:2020:p06:chapter:6:clause:6.3.10.7`
+- [Provided (a) to (e) below are satisfied, the approximate moments and](../records/5e/5e3cfee41bb17bef5afa433efe6e11151fe8f257f378ab3029fbda7a0a9f9914.json) · `bnbc:2020:p06:chapter:6:clause:6.1.4.3:at:pdf-0424-line-0002`
+- [Provision for Lower Load Rating](../records/34/343b8f603f8244dc2e1e17f99060841ce66d14c1dbb80214799f0d677e0d53a9.json) · `bnbc:2020:p06:chapter:6:clause:6.11.6`
+- [Provisions of Sec 6.12 shall apply for design of composite concrete](../records/0a/0a9b85685523f891a9501b8f4ea927a6351ab4041c7e96a016b3faddcc5b7ac0.json) · `bnbc:2020:p06:chapter:6:clause:6.12.1.1`
+- [Provisions of Sec. 6.6 shall apply for design of walls subjected to axial load,](../records/98/98099081a7c64df76bbfcbc72ffa7b9bb58e4ff13140c94bd4b2409157a0f3e7.json) · `bnbc:2020:p06:chapter:6:clause:6.6.1.1`
+- [Provisions of Sec. 6.9 shall apply to thin shell and folded plate concrete](../records/aa/aa9c95ae586d2c876a971fbb3ac87d0fd604510e3f35d9c211cbd4124de5c378.json) · `bnbc:2020:p06:chapter:6:clause:6.9.1.1`
+- [Quantity of reinforcement and limits of thickness required by Sections 6.6.3](../records/a3/a3a3d7cdf3fb775e9d363f55b17eac9cd8ed96770a8f7d970d29d24ddb73d838.json) · `bnbc:2020:p06:chapter:6:clause:6.6.2.7`
+- [r](../records/6b/6bb220fcb03f0b46824deabb4d16ddbdbfa3d9a27f37bb689ab2d02f9b47f0f4.json) · `bnbc:2020:p06:chapter:6:clause:6.9.3.1`
+- [Redistribution of moments shall be made only when (cid:12)(cid:5) is equal to or](../records/de/de8fa1a1ebf87f80fa555943900a8e2f88a3fe70ec39e5f5b6c7a8420713f5c0.json) · `bnbc:2020:p06:chapter:6:clause:6.1.5.2`
+- [Reinforcement](../records/53/53b58263df150b7a947e33e5369e3931e65096719b7c918d17db25918366ed89.json) · `bnbc:2020:p06:chapter:6:clause:6.5.8.6`
+- [Reinforcement](../records/e1/e1969124ae0f34d123044e1f8bb739198a0bd553e8e8f10adb19f394d7c28d19.json) · `bnbc:2020:p06:chapter:6:clause:6.5.9.6`
+- [Reinforcement in long direction shall be distributed uniformly](../records/45/45f9b8b060ed659c4d9516d6fce2d27b78a3ab3e9500e2c4b73b0124eb73931f.json) · `bnbc:2020:p06:chapter:6:clause:6.8.4.4.1`
+- [Reinforcement normal to the ribs shall be provided in the in one-](../records/c4/c424bba1de6dc4083f4a402a8ba94137753014ed5039f5ac9d68ec3b35bfa822.json) · `bnbc:2020:p06:chapter:6:clause:6.1.14.5.3`
+- [Reinforcement required to resist shell bending moments shall be](../records/2b/2b2ea520371470db0eb1175ced2cc80f8b86c7ef50dc4b42c8a07609771ad97f.json) · `bnbc:2020:p06:chapter:6:clause:6.9.4.9`
+- [Reinforcement shall be provided as required to minimize cracking](../records/76/7678334ec27037f3f2a26b833e70b3523b21112ea23b98ecedc5b72091d99113.json) · `bnbc:2020:p06:chapter:6:clause:6.12.2.6`
+- [Reinforcement shall provide a design Strength](../records/fc/fc3e132211a2670672a8fa5414df1128348d2df561c0f02dc08ff72427ed7e34.json) · `bnbc:2020:p06:chapter:6:clause:6.6.8.2.4`
+- [Reinforcement, dowels, or mechanical connectors between](../records/c3/c3c2430840990c8d4d507e05a5e7199223fe4846ba00d46697c4e8c028cf260d.json) · `bnbc:2020:p06:chapter:6:clause:6.8.8.1.2`
+- [Required Strength](../records/3a/3a017b8d76ef5ee83b6805fa6e40594e950076b2dc7b4218a0e6d81dac343eb5.json) · `bnbc:2020:p06:chapter:6:clause:6.2.2`
+- [Required strength œshall be at least equal to the effects of factored loads](../records/8a/8a7c008068ba0e1c524a8a3614dc527b71e18058b60cbdb2525e402624753103.json) · `bnbc:2020:p06:chapter:6:clause:6.2.2.1`
+- [Resistance to moments at any floor or roof level shall be provided by](../records/41/4185d53a839186a281c9a16e3d5cd031f88b3c7a32c82a7d9518a90e9d1e00d4.json) · `bnbc:2020:p06:chapter:6:clause:6.1.11.4`

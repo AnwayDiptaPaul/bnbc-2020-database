@@ -1,0 +1,263 @@
+{
+  "bbox": [
+    199.68122,
+    144.16518,
+    450.13821,
+    156.86728
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 6,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.64:at:pdf-0193-line-0006",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.64",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.64",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 193,
+  "raw_line_sha256": "64a2eefca689a01bdc33b20aaee853d4d2bdde9c8c5edfcd8efa829c05aa9b03",
+  "raw_page": "raw/part-06/page-0193.json",
+  "raw_page_sha256": "2fac228702ba05999c49433b2f5e98282322a2a4fe3ce18de79b1a281299ecb2",
+  "raw_text": "D  aM  M  (6.2.64)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        98.90258,
+        485.97351,
+        109.42158
+      ],
+      "line": 2,
+      "text": "The maximum displacement of the isolation system, D , in the most critical direction"
+    },
+    {
+      "bbox": [
+        356.03999,
+        102.698,
+        362.16865,
+        109.60501
+      ],
+      "line": 3,
+      "text": "M"
+    },
+    {
+      "bbox": [
+        125.99591,
+        112.94258,
+        479.08235,
+        123.46188
+      ],
+      "line": 4,
+      "text": "of horizontal response shall be calculated in accordance with the following formula:"
+    },
+    {
+      "bbox": [
+        224.16068,
+        137.31702,
+        274.08487,
+        150.38728
+      ],
+      "line": 5,
+      "text": "S gT 2 "
+    },
+    {
+      "bbox": [
+        199.68122,
+        144.16518,
+        450.13821,
+        156.86728
+      ],
+      "line": 6,
+      "text": "D  aM  M  (6.2.64)"
+    },
+    {
+      "bbox": [
+        205.92134,
+        150.78164,
+        274.08487,
+        169.31718
+      ],
+      "line": 7,
+      "text": "M 4 2   B M  "
+    },
+    {
+      "bbox": [
+        125.99768,
+        176.90288,
+        156.99798,
+        187.42188
+      ],
+      "line": 8,
+      "text": "Where:"
+    },
+    {
+      "bbox": [
+        162.00014,
+        196.1907,
+        486.10905,
+        206.7507
+      ],
+      "line": 9,
+      "text": "S = Maximum spectral acceleration (in units of g), calculated using Eq."
+    },
+    {
+      "bbox": [
+        167.28009,
+        200.01831,
+        176.49957,
+        206.92531
+      ],
+      "line": 10,
+      "text": "aM"
+    },
+    {
+      "bbox": [
+        189.35706,
+        209.1506,
+        486.13622,
+        219.7106
+      ],
+      "line": 11,
+      "text": "6.2.34 for period T and assuming R=1, I=1, =1 (Sec 2.5.4.3) for"
+    },
+    {
+      "bbox": [
+        272.63987,
+        212.97821,
+        277.61725,
+        219.88521
+      ],
+      "line": 12,
+      "text": "D"
+    },
+    {
+      "bbox": [
+        189.35674,
+        222.14279,
+        379.30447,
+        232.66179
+      ],
+      "line": 13,
+      "text": "the maximum considered earthquake (MCE)."
+    },
+    {
+      "bbox": [
+        161.99934,
+        241.1906,
+        486.10055,
+        251.7506
+      ],
+      "line": 14,
+      "text": "B = numerical coefficient related to the effective damping β of the"
+    },
+    {
+      "bbox": [
+        168.47901,
+        245.01821,
+        452.64739,
+        251.92521
+      ],
+      "line": 15,
+      "text": "M M"
+    },
+    {
+      "bbox": [
+        189.35427,
+        254.18278,
+        485.98814,
+        264.70179
+      ],
+      "line": 16,
+      "text": "isolation system at the maximum displacement, as set forth in Table"
+    },
+    {
+      "bbox": [
+        189.35499,
+        267.14279,
+        218.37971,
+        277.66179
+      ],
+      "line": 17,
+      "text": "6.2.24."
+    },
+    {
+      "bbox": [
+        162.00007,
+        286.1906,
+        486.02362,
+        296.7506
+      ],
+      "line": 18,
+      "text": "T = effective period of seismic-isolated structure at the maximum"
+    },
+    {
+      "bbox": [
+        167.87987,
+        290.01821,
+        173.62247,
+        296.92521
+      ],
+      "line": 19,
+      "text": "M"
+    },
+    {
+      "bbox": [
+        189.35998,
+        299.18279,
+        470.33061,
+        309.70179
+      ],
+      "line": 20,
+      "text": "displacement in the direction under consideration as prescribed by:"
+    },
+    {
+      "bbox": [
+        255.47971,
+        313.30325,
+        264.69366,
+        323.60625
+      ],
+      "line": 21,
+      "text": "W"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0193-l0006-d4f2a045ae34.png",
+    "pdf_page": 193,
+    "pixel_bbox": [
+      367,
+      360,
+      1506,
+      519
+    ],
+    "pixels": [
+      1139,
+      159
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "b083d0c353d8645964173907ee643d055ae32595980f540667f7560fefc39fcf",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    120.16518,
+    501.84,
+    172.86728
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.16.2.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

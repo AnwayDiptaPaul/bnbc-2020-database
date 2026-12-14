@@ -1,0 +1,95 @@
+{
+  "label": "Table 6.8.3",
+  "pdf_page": 602,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/13/p0602.webp",
+  "continuation_page": 603,
+  "minimum_strength_N_mm2": [
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50
+  ],
+  "nominal_cover_mm": {
+    "mild": [
+      30,
+      25,
+      20,
+      20,
+      20,
+      20,
+      20
+    ],
+    "moderate": [
+      40,
+      35,
+      30,
+      25,
+      20,
+      20,
+      20
+    ],
+    "severe": [
+      null,
+      45,
+      40,
+      30,
+      25,
+      25,
+      20
+    ],
+    "very severe": [
+      null,
+      null,
+      50,
+      40,
+      30,
+      30,
+      25
+    ],
+    "extreme": [
+      null,
+      null,
+      null,
+      60,
+      50,
+      40,
+      30
+    ]
+  },
+  "descriptions": {
+    "mild": "protected from weather or aggressive conditions",
+    "moderate": "away from severe rain, exposed to condensation, continuously under water or against non-aggressive soil",
+    "severe": "severe rain, alternate wetting and drying, or severe condensation",
+    "very severe": "seawater spray or corrosive fumes",
+    "extreme": "abrasion, including seawater carrying solids or flowing water with pH ≤4.5, or machinery or vehicles"
+  },
+  "maximum_water_cement_ratio": [
+    0.5,
+    0.5,
+    0.5,
+    0.45,
+    0.45,
+    0.4,
+    0.4
+  ],
+  "minimum_cement_kg_m3": [
+    315,
+    325,
+    350,
+    375,
+    400,
+    410,
+    420
+  ],
+  "notes": "Table uses 20 mm nominal maximum aggregate. In mild exposure only the marked 20 mm cells at strength 40, 45 and 50 may be reduced to 15 mm when nominal maximum aggregate is at most 15 mm. Blank combinations are null. Read §8.1.7 for additional member-specific cover.",
+  "reconciled_grid": "layout/13/p0602-grid-01.json",
+  "additional_reconciled_grids": [
+    "layout/13/p0603-grid-01.json"
+  ],
+  "grid_review": "Merged both extracted fragments by the seven strength columns. Restored all exposure descriptions, mild-row asterisks, blank combinations and two mixture-limit rows from the page images.",
+  "verification": "Read both rendered pages, all seven columns, five exposure rows, two mixture rows and both aggregate notes."
+}

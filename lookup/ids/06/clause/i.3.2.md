@@ -1,0 +1,1 @@
+- [The effective compressive strength of the concrete, f , in a strut shall be take](../../../records/be/befbc6d69c071a7910a309ea0b97811408abe1477a2c94a7d896fc3e44f09a34.json) · PDF 1222

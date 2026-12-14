@@ -1,0 +1,1 @@
+- [Design provisions of this Chapter based on the assumption that structures shall](../../../records/a2/a208ad951d38ea17a3b86aa077c16b3253b57d37573e438720858171644afd82.json) · PDF 1231

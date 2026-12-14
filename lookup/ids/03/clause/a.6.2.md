@@ -1,0 +1,1 @@
+- [Plots for Educational Buildings](../../../records/51/51b267fe2b1e418cd702a1ebfa09c9e5fcfa193b1f6574456f22936e94a7276d.json) · PDF 165

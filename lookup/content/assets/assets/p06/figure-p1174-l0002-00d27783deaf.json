@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    128.5199,
+    335.3816,
+    470.90731,
+    345.3416
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.D.13:at:pdf-1174-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.D.13",
+  "official_reference_id": "bnbc:2020:p06:figure:6.D.13",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1174,
+  "raw_line_sha256": "9b7538fb17b634148ca180c4bff0fd40076585a67df24822677fa3196d9cc438",
+  "raw_page": "raw/part-06/page-1174.json",
+  "raw_page_sha256": "642fefdaeab3b8482d65eb8a3a21bf3af682175cefcab1be93b67e914823cf94",
+  "raw_text": "Figure 6.D.13 Relationship between Figure 6.D.14 Relationship between",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1174-l0002-00d27783deaf.png",
+    "pdf_page": 1174,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "e64a96180f802c619634f7c2c8c5ea150f364d33d551709be3af9c1c40c7c8ae",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:D:clause:D.7.11"
+  ],
+  "text_offset": 0
+}

@@ -1,0 +1,1 @@
+- [The tension reinforcement area is replaced in design computations with a](../../../records/5e/5e88cdb9facdfec3046f71377c0257cc2d8502e334148678549d769704611b61.json) · PDF 1231

@@ -1,0 +1,36 @@
+- [10.4.1 · Slenderness Limitations](../records/7d/7d3c9a444192d44749998cb77dd0007e67533cbd012f85a77a420f19b853fb7f.json) · PDF 786
+- [10.4.2 · Tensile Strength](../records/f1/f11ece3ae046510406d83b9016f5c958ff8f25b6fe4ff7a1722b9fe63b15a8ac.json) · PDF 787
+- [10.4.3 · Area Determination](../records/ad/add434ecf5266a053c8b9e5b38f593f3e24db620f8b60d81be245f394ee13884.json) · PDF 787
+- [10.4.3.1 · Gross area](../records/ee/ee660b44fad0c4196c8c75436f00ff3932127fa60a411eea308957318d4ca39f.json) · PDF 787
+- [10.4.3.2 · Net area](../records/5a/5a1b35482ff922ceadc00c92aab09338dda74322d503cb522e4b52ed306312a1.json) · PDF 788
+- [10.4.3.3 · Effective net area](../records/b9/b992dabbd52ef24fa881d3455a93ca7624a20c2f2d9c26c78717b1cf539d7a88.json) · PDF 788
+- [10.4.4 · Built-Up Members](../records/e6/e68f25c4e36daca6f6f31a15e654482135619205ecd8aac9462c582e0e34c018.json) · PDF 788
+- [10.4.5 · Pin-Connected Members](../records/c8/c802abc9eeb3d045fb022956a6bdc2b2adcfb3e8295b670d48f72799d9903521.json) · PDF 790
+- [10.4.5.1 · Tensile strength](../records/81/810d67b951f52e9d771a18bcaeef5079c407dde1e140369c9224d6ff6ea3070b.json) · PDF 790
+- [10.4.5.2 · Dimensional requirements 1.33b](../records/60/60b7aec87ee7b288945b42a3b22a541429fd2b883a15bedaa1b62df7f90e0783.json) · PDF 791
+- [10.4.6 · Eyebars](../records/3b/3b540203c323d699daf83ed56894ef77bcfad251dc4180c168d405b23ebf9e30.json) · PDF 791
+- [10.4.6.1 · Tensile strength](../records/bc/bc8deb6af5b52ed90412114ef59e6e8193b4d74d85024ce12eae389c69069f09.json) · PDF 791
+- [10.4.6.2 · Dimensional requirements](../records/28/28091bfec8075cfdadcf7cb54a70447645836f8db976f78f99bbe9cb7397fd1b.json) · PDF 792
+- [10.5 · Design of Members for Compression](../records/71/71ddc4a5b4673dd41abb0b54047d776e12ebee6cc48955348a41ffdb2b80cbeb.json) · PDF 792
+- [10.5.1 · General Provisions](../records/1d/1d744a5349e31dce6f1a014c3d1773dc3feb46985d4cea3dae4966f5b37b08c6.json) · PDF 792
+- [10.5.2 · Slenderness Limitations and Effective Length](../records/88/88c408ba1f086b66de730fd25e73697d73cbfad4be2d679c554b073c258ad961.json) · PDF 792
+- [10.5.3 · Compressive Strength for Flexural Buckling of Members without Slender](../records/2c/2c926d1896e2a900e1d050e45298a0abc7c78435f94e857092d555c1036b231e.json) · PDF 793
+- [10.5.4 · Compressive Strength for Torsional and Flexural-Torsional Buckling of](../records/01/016d5e30b1b2694a6985cb578b15fa4c9f377552fd67098e1876115a836daa6d.json) · PDF 793
+- [10.5.5 · Single Angle Compression Members](../records/62/62e8fac00e55b16e68375e1ac436ea08953feff5631d5c24c8b35feb06878c5d.json) · PDF 795
+- [10.5.6 · Built-up Members](../records/3d/3de54ffb1430ec8bef4b3c8e3d505606abdbce289ee79011a35abf097e0063e7.json) · PDF 797
+- [10.5.6.1 · Compressive Strength](../records/78/785bdd1bff0bcd4437591a716703740a7499823ca5f98fd1227b3ba246afd6a3.json) · PDF 797
+- [10.5.6.2 · Dimensional requirements](../records/8c/8c5b3d9487a1d8cc83675500b47cc64fccaf65f107b50ea39c35a187f0a1aefd.json) · PDF 798
+- [10.5.7 · Members with Slender Elements](../records/6d/6db7408b5e0a3f5b1cd73e349efea267faf21895863bca38d7f74dd8d63d1714.json) · PDF 799
+- [10.5.7.1 · Slender unstiffened elements, Q](../records/8f/8f9fd8325d19d35ab2477bdb7e20ad5b32de139117b67e90de24e40a17551fb0.json) · PDF 800
+- [10.5.7.2 · Slender unstiffened elements, Q](../records/60/608da7f2424644e4ff75765af8652cba161d683cc50e792edefd4855b064db48.json) · PDF 802
+- [10.6 · Design of Members for Flexure](../records/64/64ad85b3dd52ca0d47e1812c582de601f9202300b1e4ca74e94ba40740c764b6.json) · PDF 803
+- [10.6.1 · General Provisions](../records/69/695d961b3d5733b8f294b30fb5682da9a055f2f023a75cb34f9c32be484c88c1.json) · PDF 803
+- [10.6.2 · Doubly Symmetric Compact I-Shaped Members and Channels Bent about](../records/b5/b5c8f9e6bb4d01a7f3b68edf3671d965e7edac6b93846ca2366afbb4aad267d7.json) · PDF 806
+- [10.6.2.1 · Yielding](../records/3e/3e95b6d9d91d99d387ed9c2ae055f348b27966d7dafdc9b1b2667d2771052cce.json) · PDF 806
+- [10.6.2.2 · Lateral –torsional buckling](../records/87/878dc43c6fcbafae3ce6b5aaa8d0a675f3a65f0a12fc6b8afc0ee63f12c8563f.json) · PDF 807
+- [10.6.3 · Doubly Symmetric I-Shaped Members with Compact Webs and Noncompact](../records/05/051aab7a61c236e88d6fd225af80e746e76570e3a43c767b5ae15293e4bc9b55.json) · PDF 808
+- [10.6.3.1 · Lateral –torsional buckling](../records/1f/1f6dd8603db9f77b12af7f0a2f4d325f5bfbe3e95a80d8fb00994eee653fd541.json) · PDF 808
+- [10.6.3.2 · Compression flange local buckling](../records/e3/e354af0d295a5cc5c88e27861871e4ce238c6ae17621f5843d46b4c1ffbec3fb.json) · PDF 808
+- [10.6.4 · Other I-Shaped Members with Compact or Noncompact Webs Bent about](../records/55/55efd43a6f7c12fb774b59367aced5cf529e8f9fc42a9dd0a99054c7972dcfeb.json) · PDF 808
+- [10.6.4.1 · Compression flange yielding](../records/5c/5c3e81951aeb99e174571c48c2df607ca192ec0ec25cf17342872186943aec2d.json) · PDF 809
+- [10.6.4.2 · Lateral-torsional buckling](../records/5e/5eb22ef671f72d321db2c931304ba6524b18f3c6e975b9990df4fbf548aef956.json) · PDF 809

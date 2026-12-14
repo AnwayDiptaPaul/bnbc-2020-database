@@ -1,0 +1,1 @@
+- [The design strength of anchors associated with concrete failure modes shall be](../../../records/0f/0fd96e5672a9e3b968b18563faacb1bd3aa183f0697b76905d6241a06dbc4895.json) · PDF 1265

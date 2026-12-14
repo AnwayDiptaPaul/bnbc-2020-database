@@ -1,0 +1,1 @@
+- [Design Requirements for Tensile Loading](../../../records/ca/ca5f2bf8d66bf8284bcce67978a8ff73480a6187b55dfee9e8b6b874cab6c73d.json) · PDF 1272

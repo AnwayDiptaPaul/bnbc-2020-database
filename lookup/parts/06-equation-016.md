@@ -1,0 +1,36 @@
+- [6.10.173c · Bolt-hole bearing strength for long slots transverse to force](../records/f9/f9a1546105828670b58e70e02e78374ef5224277f577a3b7627739b0601f99e4.json) · PDF 866
+- [6.10.174 · Tensile yielding of steel connecting elements](../records/fd/fde05a95cba33ecb85c38dfcb3620d5cd2047af87daa2e87d1732011fd4cfc3a.json) · PDF 867
+- [6.10.175 · Tensile rupture of steel connecting elements and splice plates](../records/8a/8a7a56de05f50eb2e0f4ccdaa26145ebfbc8ed90ed9f845e5bb05b1d3e4b1133.json) · PDF 867
+- [6.10.176 · Shear yielding of steel connecting elements](../records/c1/c1fe940d3cd5a99bb0c2e1d8cae9ba110d0cba39444a568d52a7a348a4a46066.json) · PDF 867
+- [6.10.177 · Shear rupture of steel connecting elements](../records/59/59f236ff86f5ad54b96715d75baa9e6f6488d09cc8e92da5e1bfaa78c8d50ac1.json) · PDF 868
+- [6.10.178 · Block shear along steel connection shear and tension paths](../records/0d/0d69c958c2ba5312611ba53312582e0c25506fed69964eaaa57f7253970ddb22.json) · PDF 868
+- [6.10.179 · Yielding of steel connecting elements in compression](../records/c2/c221a833ce580ecfa6134dee0ec7f63cb58417f6f1c535b3d081483d932ba92a.json) · PDF 868
+- [6.10.180 · Steel bearing on fitted pins, milled surfaces and bearing stiffeners](../records/39/39d0fda475e1a2a0859af0e3ac00fc1d265324e61b9347d9810d59d948fb4832.json) · PDF 870
+- [6.10.181 · Expansion roller and rocker bearing up to 635 mm diameter](../records/ba/ba7ba0a87b67eff030af880181bcb7893c252ff87ce03b7a899e33a3fec19e68.json) · PDF 870
+- [6.10.182 · Expansion roller and rocker bearing above 635 mm diameter](../records/f8/f88f9ddef3f6bb71e7c4370d98579ca180da8501602ca97a29f1ea4b748a672c.json) · PDF 870
+- [6.10.183 · Steel base plate bearing over full concrete support area](../records/86/869ee6653a090ef2e8e1483a8f835ca8a145f33b3ea670000e2ec9f93f095184.json) · PDF 871
+- [6.10.184 · Steel base plate bearing on part of a concrete support](../records/91/9137ef9d31013874cbc465a7dc01c2f92075c0ad9d5812d4f92fa2a114f8110b.json) · PDF 871
+- [6.10.185 · Steel flange local bending under a concentrated tensile force](../records/39/39320764cc2bbb190a778c9276915c19b0d08616d00514bb640cce547e5d425e.json) · PDF 872
+- [6.10.186 · Steel web local yielding beyond one member depth from end](../records/42/42aa9b3350b92f057515114c051122d3ff45412fd17ab54eb0312e33fd06be60.json) · PDF 873
+- [6.10.187 · Steel web local yielding at or within one member depth from end](../records/18/185cad8a9e401870423126523e576605504e1115d0fe980731b27ca7f34a1ec8.json) · PDF 873
+- [6.10.188 · Steel web crippling at least half a member depth from end](../records/42/42d8691918b756ae154377b7d84506a1f7593a9023967b687d5fd8e9e5d5d934.json) · PDF 874
+- [6.10.189a · Steel web crippling near end for bearing length up to one fifth of depth](../records/10/1055ea94addb33157ebb82e9a80645e8f2e498cca95f7b05535772f18b083ebd.json) · PDF 874
+- [6.10.189b · Steel web crippling near end for bearing length over one fifth of depth](../records/b6/b666e25d0bc581f0a8c1c9c5a4aeb235d4a2c3ff1baa79d04a547d4cd0df3aee.json) · PDF 874
+- [6.10.190 · Steel web sidesway buckling with restrained compression flange rotation](../records/55/55cc37b2007b977005e0985a856ef9620aa761384e00bd3a13eb6f99fd858989.json) · PDF 875
+- [6.10.191 · Steel web sidesway buckling with unrestrained compression flange rotation](../records/83/8358bb87e9cc72af61951b8b35af27f648cfd99e3303a8e46819645f0d724756.json) · PDF 875
+- [6.10.192 · Steel web compression buckling under opposing concentrated forces](../records/fe/fe8b5b0d6febacb321a491a924f7a44a7303a855c7eb18ddbeb02ecc18d9e4d8.json) · PDF 876
+- [6.10.193 · Web panel-zone shear without deformation effects at low axial load](../records/59/596475fc89b37b113b670ee69df4cd53a677ce8d340cd922de9b0b3bc5ee123f.json) · PDF 876
+- [6.10.194 · Web panel-zone shear without deformation effects at higher axial load](../records/85/85c51e97fb6ffa6a882cde1d7bd9174ec3e5ea79fe95c357219505c3b12a99fe.json) · PDF 876
+- [6.10.195 · Web panel-zone shear with plastic panel deformation at low axial load](../records/ed/ed5f67c1659ded7ef09e5da56b6459b81638e4733712d55a8d191e0f4b5cc797.json) · PDF 877
+- [6.10.196 · Web panel-zone shear with plastic panel deformation at higher axial load](../records/d9/d9d1901bffbea83b46e98403c90d719f34972fa57cfe83919c3bcbc9a6c4a82f.json) · PDF 877
+- [6.10.197 · Round HSS local yielding under a transversely distributed concentrated force](../records/5d/5df1bc4088c97d0c1fbdbb6842ac6cf44d59814ae5fde41d514a2ff72fc960a4.json) · PDF 880
+- [6.10.198 · Rectangular HSS loaded plate local yielding from uneven load distribution](../records/65/652167fc69abd4b8c87f22e89fcd667ba1c93bd8d8e3ee0bc7bad35bb34e33aa.json) · PDF 881
+- [6.10.199 · Rectangular HSS punching shear under a concentrated transverse plate force](../records/af/af7ed3cad7e1ed296ba5370cc831e3845414b075731d4eee9dc0bccc4093a470.json) · PDF 881
+- [6.10.200 · Rectangular HSS sidewall local yielding under transverse plate force](../records/cf/cf226b0beec2e860c6f4ba4ba5ae07edce7dd9699502673596831164b6e7a92b.json) · PDF 881
+- [6.10.201 · Rectangular HSS sidewall local crippling in a transverse T-connection](../records/e1/e139a0b1e7a5cf2b16981490e93cb64515e7dd10c13562ede4065f0f02f9d8c7.json) · PDF 881
+- [6.10.202 · Rectangular HSS sidewall local buckling in a transverse cross-connection](../records/94/9474eef40206e691855e9aed5a3f542ef2eba2bd4f0551c634f0ace88253ad0e.json) · PDF 882
+- [6.10.203 · Effective total weld length for a plate transverse to rectangular HSS](../records/86/86443379ea00c390996e8d0ce6c6ddc0b01281b8fa65fadc64493180e202c56a.json) · PDF 882
+- [6.10.204 · Round HSS chord plastification under a longitudinal line of load perpendicular t](../records/6c/6ced4bb3ac8e321daed1aeec01550c4b6c3a601d53ea9c1e724f24d945d88133.json) · PDF 882
+- [6.10.205 · Rectangular HSS chord plastification under a longitudinal line of load perpendic](../records/6b/6b9c578dfc696efb2154cadd241316253791e7bac626b0df0ff3845497c2fd01.json) · PDF 883
+- [6.10.206 · Rectangular HSS eccentric longitudinal plate force acting parallel to the axis](../records/45/454abf06e0881b9f53ca1ea6443670e77b777d2656887d953ae8a2f3c9805ae9.json) · PDF 883
+- [6.10.207 · Capped rectangular HSS wall yielding under longitudinal end load](../records/27/27c4899dcfe7c999f8fbe20573fbc9d62765f31a9621f668ec609e0d0e728733.json) · PDF 883

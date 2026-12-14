@@ -1,0 +1,1 @@
+- [Develop Hospitals on Regional Basis to Serve Future Population](../../../records/17/1769fb4d813929ec223f5e9b25fd66ebd1a8ab94537029a6aca81284aaae4294.json) · PDF 195

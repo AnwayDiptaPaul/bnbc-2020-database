@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    130.5599,
+    246.5288,
+    445.6388,
+    254.5688
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.19:at:pdf-0205-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.19",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.19",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 205,
+  "raw_line_sha256": "270e007f960b9e09597e730e9a7c9b0358907a825953afabb9e37c09169ef268",
+  "raw_page": "raw/part-03/page-0205.json",
+  "raw_page_sha256": "bc49f8cbd690a4c41187b3a5b2fc8bf6ff9755a43ad1ce234e814dbd30a6aba1",
+  "raw_text": "Figure 3.D.19 Hand rail extension (to floor or wall) Figure 3.D.20 Stair detail",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0205-l0002-ff3215674e57.png",
+    "pdf_page": 205,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "3e7054eab1038a9da2bcabd1756dd71134002e29948909f42942c0c21847f85b",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.12.1"
+  ],
+  "text_offset": 0
+}

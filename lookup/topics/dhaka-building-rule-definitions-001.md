@@ -1,0 +1,42 @@
+# dhaka-building-rule-definitions
+
+- [Air well or light well · Rule 2(19)](../records/7c/7cb266de81c8aeaf2bac31b3293944ea55880613bc926e8adc81c992ebe47e72.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:19`
+- [Balcony · Rule 2(64)](../records/48/48313026341b65c00ce47325b1c7d6b4fb789300296e6b7a1a7852be4bf7bd29.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:64`
+- [Building height · Rule 2(16)](../records/fa/fa1bd2587a820db09947b00559a5609f832e6db6cd5e72404b0e810821b53792.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:16`
+- [Exit route · Rule 2(42)](../records/e9/e9ea148ec728204a6d0f0b00f0b3d7b6b361c68c74e8bb16a4152a5ad2f8b512.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:42`
+- [False ceiling · Rule 2(51)](../records/18/182d6f2aa451664170622d753d2c9f2420120a239ceeaf91c624a9a04f6e89a7.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:51`
+- [Finished floor level · Rule 2(53)](../records/66/6692facb1f01775dbeeb51758fe54d4a4614c56d761e1a0ddac76c9752a90c16.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:53`
+- [Finished ground level · Rule 2(54)](../records/0c/0c0e4f1d273a60cfec964e513a00c319aee2dd05dea63766079ad89afbe0a9bb.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:54`
+- [Fire escape stair · Rule 2(6)](../records/95/9541da0770baf0a6e4c6eac9cdaab2825ef7a7df8fa78b87a686bba9f5267373.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:6`
+- [Fire-resisting door · Rule 2(4)](../records/91/9198985e38302945e9e998f24c6318f8db157a905f6c6c4c12645de8dfb5519f.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:4`
+- [Fire-resisting material · Rule 2(5)](../records/cc/ccabe72c7a6b64db1fd12d99eef28d32e51779071c7ee48bc64d759be47c8177.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:5`
+- [Flood water level · Rule 2(61)](../records/fa/fa601bd0e57d0021e435af2d386aa527f87f3334a2745b6c547cbd0403c6697f.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:61`
+- [Floor area ratio · Rule 2(59)](../records/94/94981424470ab97dcca5fa6ebfd76f242428a5ab11b7eaeebec1174b5fbbe92e.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:59`
+- [Floor area · Rule 2(58)](../records/58/58e1f10a4182a419a443673980c3fd2250833fe25337c5a063bd3a1eb4e769b4.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:58`
+- [Ground coverage · Rule 2(69)](../records/8a/8a9e0a0b826188c45af862062eb6dcd067217879ff3753909d334f6d0c9ce0c0.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:69`
+- [Habitable room · Rule 2(62)](../records/39/39d8afd1d78f42f74075de90af2630751b7b453c2e85246726b31722c84f799b.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:62`
+- [Height and storey height · Rule 2(18)](../records/34/34cbad4d2b3b63ef2561272224259684bc6dc808db300930d250882d0ec3a8d5.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:18`
+- [Land-use clearance · Rule 2(70)](../records/2f/2fb97d9fc74671b198452dba98ef00df431bac564b28bf9694ce7e8252491744.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:70`
+- [Mezzanine · Rule 2(72)](../records/70/70176959c6b2215808e52b7e9e36a5c837b3b5354162515a241d7ed01c06526d.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:72`
+- [Multistorey building · Rule 2(63)](../records/ef/efbbb5342a68c99db2001592521eaa660632c80534f77e834e1e9f323abdc7b3.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:63`
+- [Natural ventilation · Rule 2(43)](../records/8c/8cfeb3c7ddc2e2d0f96305c6ee1c4355372cba806ea43664bb894ca16737680a.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:43`
+- [Open space · Rule 2(25)](../records/4a/4ad72ecd9bb56244c1e4f6a37651a7eb349ad702e20e2b65f0facb0f7950e750.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:25`
+- [Parapet · Rule 2(44)](../records/63/63c32725a3f908bd14b7f7a78ce7189aaf9737b100953d0641a0c112c5a883a8.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:44`
+- [Parking space · Rule 2(45)](../records/2e/2ee6c74e7da727cad650e458d769d108940264bf614a872cf53f7d2c87b08431.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:45`
+- [Road width · Rule 2(76)](../records/9e/9e6b90a67a8a4f7e4e5b797df0d581b0ae3cb6dd4dd857ea4fbf3d3af912b362.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:76`
+- [Setback line · Rule 2(83)](../records/88/883ae8b55b94ba35e766db88d34391c9080ec4f41a124e0a5454bf9aa71a954b.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:83`
+- [Setback · Rule 2(82)](../records/a5/a51d317615de576db5c6d1c4c0ffe9048644da64af722284b0b1b8726b51c745.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:82`
+- [Storey · Rule 2(35)](../records/53/5344a05d0fe287d6ee434a84fe2dc6534349b2321fa901cfdd848b00e550c1d2.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:35`
+- [Total floor area · Rule 2(37)](../records/bf/bf60dae28552cde50f39689488ffabc2a51312ae7fadea84e836fad024f5eeec.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:37`
+- [Universal accessibility · Rule 2(88)](../records/39/393e615409bb114a15cc9328c4c2c691b2fd22ded212d85fbda3c0fbee47917f.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:88`
+- [Universal design · Rule 2(89)](../records/d5/d5c94f583b274af888bbe558d7062d5c9d74497bad89f0c6ce406f6afc8e73b8.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:89`
+- [বিধি ২(১)](../records/f8/f8dec208f5dda67cd2f995d77701536af03a611336d92dc444112f1df21ad6fa.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:1`
+- [বিধি ২(১০)](../records/b9/b99f937c7b19c7ee917757134a7f100b436d976e1663eab9d9fa8eb9016a978a.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:10`
+- [বিধি ২(১১)](../records/34/346f7f2dbb488bcac492b11be735f239c62705011a090ee0a29a4075b7d5440e.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:11`
+- [বিধি ২(১২)](../records/48/487f4d7ed1090b0538587f174155b7947fb1696eb162865e69a9a72e94efa946.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:12`
+- [বিধি ২(১৩)](../records/5f/5f3611fab3c9739b32d6e6de5cb605734ff8e0599bd62bd6fc7d871314b3d573.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:13`
+- [বিধি ২(১৪)](../records/6a/6a299d9cd95d3254be928ed5f207751b15ce3500ae006d107560f0f904f31528.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:14`
+- [বিধি ২(১৫)](../records/42/4260e50e8f7f23e15a6c952870e59a748b7593ac69dbd6ccfdc168a71d1f7d21.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:15`
+- [বিধি ২(১৭)](../records/31/31ce3e1550ba23278847f4e6962e3a07cf4060492acf5dbe5ab2a05e35103f0a.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:17`
+- [বিধি ২(২)](../records/30/30b5b07170c31e3a3bc7c184408c8919a45a1466717c7d8b6fda615a29e6843c.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:2`
+- [বিধি ২(২০)](../records/08/084ac82febc762b6665e91cf70f2d5155a84d1c311e7bbf1d589b6df021dfecb.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:2:definition:20`

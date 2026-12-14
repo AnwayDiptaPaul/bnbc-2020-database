@@ -1,0 +1,36 @@
+- [4.3.4 · Irrigation Plan](../records/82/82976435dd38eff1ea46a64a3b41a26e597af8e3d59c9ef911b92ebcf03ddb2c.json) · PDF 150
+- [4.3.4.1 · For sites above ten (10) acres, an irrigation plan with construction details sha](../records/e6/e6b4a40361c3b439a44ca94fc9856135d2f2d81a276b3775d6f3aebcde77a4f5.json) · PDF 150
+- [4.3.4.2 · For these sites a retention pond of ≥ 3% of site area shall be provided. This sh](../records/15/157d0c463250b021a7c087b8578b37ee06254edf7c55f15779e6e9a55a0ddfd6.json) · PDF 150
+- [4.3.5 · Rain Water Harvesting System](../records/81/819670710322941044c5a53e21d4198ef5e35cc020aa29316c0e073b81c26477.json) · PDF 151
+- [4.3.5.1 · Buildings of total floor area > 4000 m2 shall have its own rain water harvesting](../records/a3/a39094b219d06ca1ed95ad57ebe177b0fce498ac788bf4c4b98a2edb1acabe9b.json) · PDF 151
+- [4.3.5.2 · The rainwater reservoir may be placed under the roof or at lower levels,](../records/1d/1dc1999e841e526175f4fc41dffd1a03c9b6377e4b4a933906eb32753bd9ca4e.json) · PDF 151
+- [4.4 · BUILDING ENVELOPE](../records/d9/d95cb08699a9b4ef590c56bfe69e826bae93810dcd1dde4fcaf7fb6c693ffb7e.json) · PDF 151
+- [4.4.1 · Window to Wall Ratio](../records/ac/ac2ad40efb8f4875bae3fccc78dcf6c821d5e9e8776337052f1fa4aa6b350b20.json) · PDF 151
+- [4.4.1.1 · For mechanically ventilated and cooled buildings of all occupancies, other than](../records/de/de3bc62bcd3784bcdd5fd3b14483b69d076116a46e83d7ca4b66bc8eae068ef7.json) · PDF 151
+- [4.4.1.2 · In all of the above cases, the Visible Light Transmittance (VLT) of the glazed](../records/3a/3a929e9780f1f906db60cc7dd1fada888d2c5112b0d92f496813300ad802e8a1.json) · PDF 152
+- [4.4.1.3 · For Air-conditioned buildings with external shading, permitted SGHC limit may](../records/ef/ef99193795e077f3bece9fc994ccc1ddab215f96233df91ce49389911edd8d27.json) · PDF 152
+- [4.4.1.4 · For naturally ventilated buildings, window size shall be based on Sec 4.4.2.](../records/f8/f889f31e5a7a434370a13067add4cb076fb4424e85f9b47db67fbcf5515f313b.json) · PDF 152
+- [4.4.1.5 · Window size shall under no circumstances be less than as stipulated under Part](../records/c8/c873809d93b880d73bb44322ab8d5fe095730bd1d0baee050b0f26d86d72dad0.json) · PDF 152
+- [4.4.2 · Window Openings](../records/d5/d55568d1909651053442bc93e7d234269937a11e1c4f35e1cfac2d292de7cb6c.json) · PDF 154
+- [4.4.2.1 · Naturally ventilated buildings of all occupancies, other than hazardous and](../records/a8/a8d526a6c6073283ecfa23ba413a0894473b33ff2fb97e2a6a77660ddb5f0604.json) · PDF 154
+- [4.4.2.2 · All the openable windows above ground should be designed with safety](../records/c1/c1424e473797f954d845dd0d851b1b844a7bffa4fa44de3cdc2119bcc938ce2d.json) · PDF 154
+- [4.4.2.3 · Windows to any regularly occupied space on exterior walls in naturally](../records/73/73aec263dcce2db6aefac70c1c2eb1d6778260f6e3c90b85773647eade4260fe.json) · PDF 154
+- [4.4.3 · Shading](../records/6c/6cad227bcfa0372fa9c719e75e843f778d288b3aeb7a527de712a16eb4a18081.json) · PDF 154
+- [4.4.3.1 · For naturally ventilated buildings of all occupancies, horizontal sunshades shal](../records/88/889b6d73ab34aad247f1827427909eb1f111a789d5fffdb74aa8e456b186446a.json) · PDF 154
+- [4.4.3.2 · Vertical Shading devices shall be provided on the West, depth of which shall be](../records/be/bec9482fc038ad3fd12b8226f107433e398f591150d3582468536b65f28b2fde.json) · PDF 154
+- [4.4.4 · Roof Insulation and Green Roofing System](../records/13/134bc7230cd1be7c09c026a525d6d4bfb38fdf146e919b5bf5b6b7e363cb11e2.json) · PDF 156
+- [4.4.4.1 · Fifty (50) percent of horizontal exposed roof slabs of Buildings of Occupancy](../records/aa/aa87b9b1af4d8a9533f3d2035263c6ba1f9f3a1efd454561b0207ee07e2195aa.json) · PDF 156
+- [4.4.4.2 · Horizontal roof slabs, which are not covered by green roofing system, will have](../records/de/de4a124c1bfd9f1324d91fbcc6f6e8292fff3f95c77e2d4793d1d72193ac3011.json) · PDF 156
+- [4.5 · Energy Efficient Building Systems](../records/f6/f63c5af90feeb7526a97f6b65f2b54675df445a269c22da28689fd9d3a986f1c.json) · PDF 157
+- [4.5.1 · Daylighting and Supplementary Lighting System](../records/df/df8fac32ec6cb22098490a576ffdf41fdfce35ffb21e4fce601ccda0ca43f845.json) · PDF 157
+- [4.5.1.1 · Window area shall not be less than 14 percent or 1/7th of the total floor area o](../records/25/258acd7250ff4f34d094c7871bdeb4e25cfd0c01a84d475ee8a04d439d5253af.json) · PDF 157
+- [4.5.1.2 · Every regularly occupied space shall contain a minimum percentage of day-lit](../records/18/18b95fc8f96b5fa630a643521c3ad1aad3963e3f9c0d11ac6084864c56a92faa.json) · PDF 157
+- [4.5.1.3 · For Buildings of Occupancy A5, B, C, E1 and E2, photoelectric sensors shall be](../records/e6/e696048495cc974194416a1ed8957c1038319a3f9ad0f97fb03abdefde1f62f2.json) · PDF 157
+- [4.5.1.4 · If occupancy sensors are installed in the daylight area, the occupancy sensor](../records/2a/2a719cd4ac5cf0588b0ada00be1d72747ffe6553933745ed17259401c8f883e6.json) · PDF 157
+- [4.5.2 · Lighting Power Density](../records/5c/5cd26130b58e683138954bdb7cf065c99f69ab626d3251d76f4a8dd35b899d34.json) · PDF 157
+- [4.5.2.1 · Lighting Power Density (LPD) of the values set in Table 3.4.5 shall be provided](../records/55/55912be09ba2a510f0ecb7840b9c679699efc7389d346013b46feec4b69a7319.json) · PDF 157
+- [4.5.2.2 · In addition to Sec 4.5.2.1, Illumination values (Lux) as specified in Tables 8.1](../records/c8/c8c1fcb8a2c16b291ad320343b6b4fa67eb47807b008d3e7f502add692d7c9d5.json) · PDF 157
+- [4.5.3 · Occupancy Sensors](../records/e4/e4e62795765c353a8e7e7f09f50ba41825260899c1cfdca0615d57ccb3ee5557.json) · PDF 157
+- [4.5.3.1 · In order to limit the use of electricity in the unoccupied areas of buildings,](../records/e8/e8eb69ec9b905071f1ab6dacfd95fe84ff64784d8db33251106c0e918085770c.json) · PDF 157
+- [4.5.3.2 · For car parks a minimum 2/3rd of the lighting shall be controlled by occupancy](../records/41/4182e0e8e5d4c6dd8863d7ac5a6e9b64285814c72226fcfd30ccfc402f6cc091.json) · PDF 158
+- [4.5.3.3 · Emergency lighting shall not be connected to occupancy sensors.](../records/70/700cae1ee4457f280a998e83823430965b55edbdc9b6f2158a946ceefe58f9ae.json) · PDF 158

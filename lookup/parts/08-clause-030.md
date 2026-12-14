@@ -1,0 +1,36 @@
+- [5.6.4 · To estimate office building occupancy, allow 7.4 to 9.3 m2 (80 to 100 ft2) of](../records/49/49660742db1f59e17f50e7c347273674be62e13075e3ee9c2414761b8e95ebca.json) · PDF 316
+- [5.6.5 · To determine the present and future water requirement:](../records/5e/5e193cf9dd61f51d5096517202cf165debc58f6337e363f8e855321a2119751f.json) · PDF 316
+- [5.7 · Water Sources and Quality](../records/da/da8ab685bf2150373fdaf58a2c81c128214b2170cbb34cd39b943b3c69e53154.json) · PDF 316
+- [5.7.1 · Sources of Water](../records/89/89c645d3164a83edc5103b21dbcd5054b72c0ad097cc1d5efaffeebc43433597.json) · PDF 316
+- [5.7.2 · Quality of Water](../records/0c/0c8e5cb276518f890dcaa0c1bc315f89ae7078484b280b8bab4ca3d28a512f96.json) · PDF 316
+- [5.7.3 · Waste Water Reclamation](../records/c8/c86990d46bb84509faa8a84eed69e3509095579c3a8fa45d55138143618246e3.json) · PDF 316
+- [5.8 · Water Supply System](../records/26/260af0542c97f025e3b735f4b29c3799cd4cd837c739e32b1a883b5d5d006e99.json) · PDF 317
+- [5.8.1 · Direct Connection to Water Main](../records/0e/0e429ff5d5cda076527334e548f6551ea8159dfe21d0902918f034502391cf17.json) · PDF 317
+- [5.8.2 · System Incorporating Balancing Roof Tank](../records/2c/2cadcc9c47c4311ec79f6fa94eff14b6658c3f1c56575c9b7b6d68b5569d1741.json) · PDF 317
+- [5.8.3 · System Incorporating Ground Tank](../records/b9/b9befd3238df1547a82385701c1f4f32134ff4bef0177f9f7279706a75f1c4e4.json) · PDF 317
+- [5.8.4 · Individual Water Supply](../records/89/8908257ac93c515a511d1b652c507b34cafde20cadc8251b474533274283cdae.json) · PDF 317
+- [5.9 · Storage of Water](../records/9d/9d98f34be97e120ca112417dca67306f334b7fb0cdd389a1b7d5108a0e53d3e9.json) · PDF 317
+- [5.9.1 · Capacity of Storage Tank](../records/56/56290ab6c085a037c3e745000d85b2a284bcc5284ce9f91e1a4349d5a61cf3b1.json) · PDF 317
+- [5.9.1.1 · The type and capacity of a storage tank shall be determined considering the](../records/d0/d0be957fbc65cd0b92056da928a0df3efef986c5e4ccf5e480b1401124e2bb88.json) · PDF 317
+- [5.9.1.2 · The size and volume of a storage tank shall be calculated considering the](../records/17/17fcc5e8e849fefaf580d099daf97ec8f32ff2d1e1c9719a44181d71dd1e66d7.json) · PDF 318
+- [5.9.2 · Construction of Storage Tank](../records/07/078fdee6d5ff850fd65ea04a767671a4f4423820b9d48e2d2061525701f9e819.json) · PDF 319
+- [5.9.2.1 · General](../records/c4/c4a4edf36ceaa668ac71926c48b68e3d5603420e676f1f04c87e3c9b2c8fd94c.json) · PDF 319
+- [5.9.2.2 · Roof storage tank](../records/6a/6acfb60ae7de3fdada44b57f0d99004c32296aa63fa5a12181531686005a2885.json) · PDF 320
+- [5.9.2.3 · Ground or underground storage tank](../records/3d/3dc8168c91660ca4478e4aa0a399b0fec4c7d26d1b7907c94674acce0ba854dd.json) · PDF 320
+- [5.10 · Design of Distribution System](../records/eb/eb2ceb6f927caeadb58508fcec2dc1a3a7ec4276045a4fafa1ee613efe683644.json) · PDF 320
+- [5.10.1 · Rate of Flow of Water](../records/0e/0e383eb97a6a98963aa03c5fa5dcfaa82a08d1e1de8c0851ba76e96e2f16dbe3.json) · PDF 320
+- [5.10.2 · Discharge Computation](../records/f6/f6e1a1cc1ebde29afb8b80adae73a7459caa811819e88314f7a0921bcc1cbd4e.json) · PDF 321
+- [5.10.2.1 · Based on fixture units](../records/64/64e9116a32db0ea9662ba05ee9d3333254eb7d74879935b29a4aa546c934f87e.json) · PDF 321
+- [5.10.2.2 · Probable simultaneous demand (Hunter Curve)](../records/ac/ac43465a06351eb1e3c076fff80dedc4db79d0bc122d08b3796a772f4d20c555.json) · PDF 321
+- [5.10.3 · Pipe Size Computation](../records/6f/6f3acc687901731504322ab4695618ce973450e000ced46ff1fe4945c3cc3038.json) · PDF 322
+- [5.10.4 · General Features of Distribution System Design](../records/7d/7de737db0cd23a2d23b05aeb659640581c3d6bca17b701c3ecaa2877fd126f16.json) · PDF 322
+- [5.10.4.1 · The water supply system shall be designed to supply minimum but requisite](../records/1d/1d1f7edf85c099baf09dc5c6c581b9202d7d8f0d1e57d6eb2439fbd4aa4ddfdb.json) · PDF 322
+- [5.10.4.2 · For a down feed water distribution system (roof tank supply), static pressure du](../records/60/60d6a541969f5afae8bf827088660316734ad5b3a8e7c1acbea137b2b67072d8.json) · PDF 324
+- [5.10.4.3 · The distribution system shall be maintained at a pressure not less than those](../records/71/71b29c05f7ab5bf4814775d92f2bbf7050e8394601c269e11cf952e7b0c4ff0d.json) · PDF 325
+- [5.10.4.4 · The minimum size of supply pipe for different fixtures shall be in accordance](../records/e0/e0933e99f9ef1092ea089e0dbf0563e8042703f60dc2632b18000246de7d32ba.json) · PDF 325
+- [5.10.4.5 · The water flow velocity in the distribution system shall be controlled to](../records/93/93d7f6a2dc88a7b763498721b184ea82c092dbea0f52028373597a162aea5d13.json) · PDF 325
+- [5.10.4.6 · The design of water distribution system shall conform to approve engineering](../records/2f/2fad0eb07d551208b97e50d3006690bd77b8283a106d8df2de78e8460296e628.json) · PDF 325
+- [5.10.5 · Design of Water Distribution Pump](../records/90/9069b16089254ee8fbfbd33f7959bdbd8b680766810594179845eacd60beefd5.json) · PDF 325
+- [5.11 · Water Distribution in Tall Buildings](../records/65/65ae7abec4e78bc500214c735cd7aede489c18c5bc613fee55264e8d3778bcb0.json) · PDF 326
+- [5.11.1 · Distribution Methods](../records/44/44d129139bf764a75a7da77909e3c6b679c3438afa5aa10ea2552217bf817155.json) · PDF 326
+- [5.11.2 · Recirculation of Waste Water](../records/56/56c2b57288ac9e4e77f801a5d490b77e4eaba7b95fe112e28bdd6abe37d4c030.json) · PDF 326

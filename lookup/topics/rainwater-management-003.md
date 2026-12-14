@@ -1,0 +1,38 @@
+# rainwater-management
+
+- [List of Related Appendices](../records/a2/a22c078010985d9b370379ea08551942e55c3a5f09d326a8be901f4cf2d29257.json) · `bnbc:2020:p08:chapter:7:clause:7.24`
+- [Materials and Appliances](../records/ba/ba20a400f2b18692abb2483007c164456644ac34fd76ba3b197dc1af57e11dd5.json) · `bnbc:2020:p08:chapter:7:clause:7.11`
+- [No traps shall be required for rainwater drains which will be used for rainwater](../records/f5/f5e9825ce3e8321fc1ef2efaa8b9fa6ab4813f49072ef91f9295352e08147eb0.json) · `bnbc:2020:p08:chapter:7:clause:7.10.6.2`
+- [Permits and Approvals](../records/e8/e82256bb829c0f7c616fd49d67483df9cc4ee137179a7d2f6885424cedaea423.json) · `bnbc:2020:p08:chapter:7:clause:7.5.5`
+- [Pipe Joints](../records/5e/5e7ba61db8bc763344ec0bffa53386a2b24a761c1e8eacd98e711f433f6a2c8e.json) · `bnbc:2020:p08:chapter:7:clause:7.15`
+- [Piping in rainwater drainage and harvesting system shall be installed without](../records/ce/ce75e7d247af777674036e2a52be00adcbf054a58059a8c76a638bf3a6f54336.json) · `bnbc:2020:p08:chapter:7:clause:7.13.6`
+- [Precautions for Rainwater Storage](../records/69/6964ae7214787b2302dd67fb4d04714388809e53700db4b6d7bf34e547e626dc.json) · `bnbc:2020:p08:chapter:7:clause:7.8.7`
+- [Precautions in Rainwater Harvesting](../records/6a/6ab51eab17b72e8d86279ab723778013b5b95358c5c37b69a8434d66a36f2a24.json) · `bnbc:2020:p08:chapter:7:clause:7.8.1`
+- [Protection Against Rodent](../records/9c/9ccabf35cb89ad6ee149af0cecb32cd0c2843a931c6805646e8708ee09114143.json) · `bnbc:2020:p08:chapter:7:clause:7.16`
+- [Purpose](../records/56/56327053b03fc447375484d872d5e2ac3f20eecd659e3f0164d80c8e9f4d4641.json) · `bnbc:2020:p08:chapter:7:clause:7.1`
+- [Qualifying Rainwater for Harvesting.](../records/a8/a85c61486eab94d7f0fd463a40e6caced4d9fcd131b7dcbd5252312193edba2c.json) · `bnbc:2020:p08:chapter:7:clause:7.8.2`
+- [Rain-Water Harvesting](../records/8a/8a38032c0cbe825e9cbb7a7e4d4eb9fef5f14e158d1d69850ac85553a55d0ec9.json) · `bnbc:2020:p08:chapter:7:clause:7.7`
+- [Rainwater Disposal](../records/78/782c11aa106fd413dad35ad00027b781e333a47fdf74ac4ce2d647a7b2260086.json) · `bnbc:2020:p08:chapter:7:clause:7.10.6`
+- [Rainwater Harvesting Plans](../records/bc/bc5b260e7cb03474bdf385d86effe1862146fbdbadc60089defc7886e853e499.json) · `bnbc:2020:p08:chapter:7:clause:7.5`
+- [Rainwater Harvesting Requirements](../records/68/689f709ffaa55d2bb6cd950f87fb19d1b748d87097c9867b158f987d43d2ba20.json) · `bnbc:2020:p08:chapter:7:clause:7.4`
+- [Rainwater pipes shall not be used as soil, waste or vent pipes.](../records/fe/fed8f613ac71f7c9e1d48846cefe5e57c043baeaa48c50eea92f9ed1ede5138f.json) · `bnbc:2020:p08:chapter:7:clause:7.10.6.4`
+- [Rainwater Treatment](../records/63/634856ed6212503e5a04790ed78dffc77602a18b0ecfa7eded7341086e08bd10.json) · `bnbc:2020:p08:chapter:7:clause:7.8.8`
+- [Requirement of Permit](../records/89/893be40bb57a7cb89860dd8e74955c527c156eb6a13c1a86955397bcdfbac761.json) · `bnbc:2020:p08:chapter:7:clause:7.5.1`
+- [Roof gutters shall be of suitable material of required thickness. All joints shall](../records/64/64aade0987fa591c3c2abd528426dca94a2c62bde31a915154f31e9272889b58.json) · `bnbc:2020:p08:chapter:7:clause:7.13.2`
+- [Roof Top Rainwater Harvesting](../records/7c/7c5cda5cd623e7b44a51a246946a5ca1fc3c63ca90cefdcf0fdfb45258f1d7ed.json) · `bnbc:2020:p08:chapter:7:clause:7.8`
+- [Scope](../records/1f/1fd8d6325ac632ab4b028d9ca685f44d3dede44e1f04ca250aa838bae9b8e844.json) · `bnbc:2020:p08:chapter:7:clause:7.2`
+- [Sizing and Finding the Number of Rainwater Drainage Piping](../records/75/7571ca6483d86087ea207c42471184094a5133fbae49e6c02dafc6059ebadae1.json) · `bnbc:2020:p08:chapter:7:clause:7.21`
+- [Sizing of Rainwater Down Piping](../records/41/41a1e0d6c8e40d7a5ef528f792ea5ca805f28f78bef855d26d22724fa6f2ae95.json) · `bnbc:2020:p08:chapter:7:clause:7.8.10`
+- [Sizing of Storm Water Drainage Piping](../records/dd/dd147e80c8daf6559610eff2a53e8652e804ef07df1ee5651566313d92a64050.json) · `bnbc:2020:p08:chapter:7:clause:7.21.2`
+- [Storing Rainwater](../records/51/5143bb44bc1124db93f6215e71100a27c9b676240eb34898b6a2e0c0036a7317.json) · `bnbc:2020:p08:chapter:7:clause:7.8.5`
+- [Subsurface drainage pipings for rainwater drainage shall not be less than 100](../records/9c/9c35953dc9021b822fce4449dcca542cce20fada9ed523d983f20b8735cd352c.json) · `bnbc:2020:p08:chapter:7:clause:7.10.6.3`
+- [Terminology](../records/a5/a50817ebbee0df48ba11ac10af205be87df6fec7849ba31cf0c8ab4a663735da.json) · `bnbc:2020:p08:chapter:7:clause:7.3`
+- [The depth of cover shall be in accordance with Sec 6.9.9 Chapter 6 Part 8.](../records/3a/3a816a1c5060ab57666b45442dfc07b6af6b2eb7a8583ce1adac533b940d779a.json) · `bnbc:2020:p08:chapter:7:clause:7.13.3`
+- [The design of such system shall be on the basis of location with respect to wells](../records/10/108b1430f6b4f6bbcbc2cbca35e4827d4fc1946e3f2da3b065aa5f3e5a5ece4a.json) · `bnbc:2020:p08:chapter:7:clause:7.10.6.9`
+- [The joints and connection in drainage and venting system shall be gastight and](../records/c5/c5d40a03410bfb1309c5e4b834752e6271760206829a6f012c3a9349933fec83.json) · `bnbc:2020:p08:chapter:7:clause:7.13.5`
+- [The pipe shall be laid to even gradients and change of gradient shall be](../records/9f/9f3c24698c023dd3098aebaae7f2480857009a70ab9175de02002649d4305ead.json) · `bnbc:2020:p08:chapter:7:clause:7.13.4`
+- [The size and number of vertical leaders shall be based on the maximum](../records/56/56e44fa383add3f2aa6d544783ab34b3dd5f1988cd9d43e286d3e4ad89bdc5a8.json) · `bnbc:2020:p08:chapter:7:clause:7.21.1`
+- [The storm water drainage on ground is not covered by this Code.](../records/79/79f6c5658432a81bf5d717f26fa957d49e98f20942cebbd67d45cba3af556330.json) · `bnbc:2020:p08:chapter:7:clause:7.2.3`
+- [This Chapter also covers the design, installation and maintenance of elements](../records/6b/6b55e8a140cacce6ba14e44ba5001eb5362c7c12929879ab6f3bafc83845fa6e.json) · `bnbc:2020:p08:chapter:7:clause:7.2.2`
+- [This Chapter specifies the general requirements for rain water harvesting for](../records/99/99e9d7d8b4be00412eadc692a6407c7f07253daa157c418b76aefaca6afa82ae.json) · `bnbc:2020:p08:chapter:7:clause:7.2.1`
+- [Time of Concentration](../records/2d/2d68d651ada89360c1a796ad6cf7180d7691cea6fd8e117c4286260df3f3c345.json) · `bnbc:2020:p08:chapter:7:clause:7.10.4`

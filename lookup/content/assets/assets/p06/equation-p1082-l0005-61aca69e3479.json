@@ -1,0 +1,203 @@
+{
+  "bbox": [
+    454.32589,
+    161.0217,
+    486.07713,
+    170.9817
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 5,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.12.2:at:pdf-1082-line-0005",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.12.2",
+  "official_reference_id": "bnbc:2020:p06:equation:6.12.2",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 1082,
+  "raw_line_sha256": "bf938d4073b011f4f7f25ce89062dda24d4448ad8f50f1f458e6ef2f654bd179",
+  "raw_page": "raw/part-06/page-1082.json",
+  "raw_page_sha256": "40e0125edb341771c504c0fa7b0320d1ce25dff0966267158b0cfd100a38daf5",
+  "raw_text": "(6.12.2)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        100.7814,
+        486.07963,
+        110.7414
+      ],
+      "line": 2,
+      "text": "(b) Effective area of reinforcement - The area of reinforcement per layer of mesh"
+    },
+    {
+      "bbox": [
+        144.00063,
+        115.7814,
+        485.91555,
+        125.7417
+      ],
+      "line": 3,
+      "text": "considered effective to resist tensile stresses in a cracked ferrocement section shall be"
+    },
+    {
+      "bbox": [
+        144.00063,
+        130.7817,
+        234.98085,
+        140.7417
+      ],
+      "line": 4,
+      "text": "determined as follows:"
+    },
+    {
+      "bbox": [
+        454.32589,
+        161.0217,
+        486.07713,
+        170.9817
+      ],
+      "line": 5,
+      "text": "(6.12.2)"
+    },
+    {
+      "bbox": [
+        197.99984,
+        174.62718,
+        253.77147,
+        185.18718
+      ],
+      "line": 6,
+      "text": "(cid:21)(cid:23)(cid:24) =,(cid:11)(cid:12)(cid:24)(cid:21)(cid:22)"
+    },
+    {
+      "bbox": [
+        143.99684,
+        203.7416,
+        173.12291,
+        213.7016
+      ],
+      "line": 7,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        202.56064,
+        222.1016,
+        414.37003,
+        232.0616
+      ],
+      "line": 8,
+      "text": "= effective area of reinforcement for mesh layer i"
+    },
+    {
+      "bbox": [
+        176.40015,
+        235.70708,
+        486.09542,
+        247.4216
+      ],
+      "line": 9,
+      "text": "(cid:21)(cid:23) (cid:24) = global efficiency factor of mesh reinforcement in the loading"
+    },
+    {
+      "bbox": [
+        180.0003,
+        248.8616,
+        306.67062,
+        261.62708
+      ],
+      "line": 10,
+      "text": ", direction considered"
+    },
+    {
+      "bbox": [
+        202.56061,
+        264.2216,
+        418.53594,
+        274.1816
+      ],
+      "line": 11,
+      "text": "= volume fraction of reinforcement for mesh layer"
+    },
+    {
+      "bbox": [
+        179.99986,
+        277.82708,
+        443.87528,
+        290.7416
+      ],
+      "line": 12,
+      "text": "(cid:11)(cid:12)(cid:24) = gross cross-sectional area of mortar (concrete) se(cid:28)ction."
+    },
+    {
+      "bbox": [
+        180.00086,
+        294.38708,
+        190.53162,
+        304.94708
+      ],
+      "line": 13,
+      "text": "(cid:21)(cid:22)"
+    },
+    {
+      "bbox": [
+        125.99966,
+        314.1416,
+        485.87922,
+        324.1016
+      ],
+      "line": 14,
+      "text": "The global efficiency factor when multiplied by the volume fraction of reinforcement,"
+    },
+    {
+      "bbox": [
+        125.99595,
+        327.74708,
+        485.99846,
+        340.0616
+      ],
+      "line": 15,
+      "text": "gives the equivalent volume, fraction (or equivalent reinforcement ratio) in the loading"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p1082-l0005-61aca69e3479.png",
+    "pdf_page": 1082,
+    "pixel_bbox": [
+      367,
+      411,
+      1506,
+      561
+    ],
+    "pixels": [
+      1139,
+      150
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "62fa73242e7937c2c61b0190b03f04d0f6bf421ef90cf8d282313dce77249a39",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    137.0217,
+    501.84,
+    186.9817
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:12:clause:12.4.2.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

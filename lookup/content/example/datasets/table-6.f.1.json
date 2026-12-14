@@ -1,0 +1,49 @@
+{
+  "label": "Table 6.F.1",
+  "pdf_page": 1191,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/24/p1191.webp",
+  "columns": [
+    "hammer",
+    "ram weight kN",
+    "stroke m",
+    "maximum strikes/min",
+    "use as printed",
+    "caution"
+  ],
+  "rows": [
+    [
+      "drop",
+      "10–50 (0.5–2 times pile weight)",
+      "wide range",
+      "5–10",
+      "noise restrictions",
+      "Possible damage during hard driving of concrete piles."
+    ],
+    [
+      "single acting",
+      "20–150",
+      "<1.5",
+      "40–60",
+      null,
+      null
+    ],
+    [
+      "double acting or differential",
+      "0.5–180",
+      null,
+      "90–300",
+      "underwater operation or sheet piles",
+      null
+    ],
+    [
+      "diesel",
+      "10–150",
+      null,
+      "40–100",
+      "piles up to 2.2 m diameter under most soil conditions",
+      "Combustion may fail in soft clay."
+    ]
+  ],
+  "verification": "Matched the four types and preserved all printed blank cells."
+}

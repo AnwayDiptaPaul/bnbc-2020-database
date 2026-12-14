@@ -1,0 +1,42 @@
+# building-acoustics
+
+- [A building or a building complex is usually a group of spaces or rooms](../records/3c/3c850e17048dded673c821c39e7f72f1e1be352ba444533327c24afe90780745.json) · `bnbc:2020:p08:chapter:3:clause:3.4.1.2`
+- [A careful location of microphone should be chosen to avoid feedback of sound](../records/8e/8e4a67bd38fb1a8077df9702ae61f4d33a4014e094bdd77e6846b32ac1ea27fc.json) · `bnbc:2020:p08:chapter:3:clause:3.8.1.5`
+- [A Noise Map shall be used to examine compliance to the permissible upper](../records/c8/c89127d25cf64426e21689c88aeb1638de79bc8696f6d46210924b1994cd63f4.json) · `bnbc:2020:p08:chapter:3:clause:3.5.3.5`
+- [A noise survey shall be conducted and a Noise Map shall be prepared to](../records/fd/fd15c433e671600ef57eeb0a36434f07e78355e2deac8b5d13eda18273445d03.json) · `bnbc:2020:p08:chapter:3:clause:3.5.3.4`
+- [A space, involving either of the acoustical types stated in Sec 3.4.1, must](../records/f7/f76ef2db35ac1ab24174559cd1efdd240e00324024fb4e620e3b927fc97f37d1.json) · `bnbc:2020:p08:chapter:3:clause:3.4.2.1`
+- [A well designed sound amplification system should augment the natural](../records/3f/3f2245c353ebc6bbdfc23752c83c4f3f901faa40e1fc60608f5f9c4ea4ff434d.json) · `bnbc:2020:p08:chapter:3:clause:3.8.1.1`
+- [Acoustical materials shall be eco-friendly, recyclable and should require](../records/ef/ef079b7daa03fe82bb05a6317338a63a35cbc3f8b39bcf41065d852e672da602.json) · `bnbc:2020:p08:chapter:3:clause:3.4.4.10`
+- [Acoustical materials, devices and supporting structures shall be safe in case of](../records/0b/0b669f206bbc932735e1b36d2c7fc2976c943d8a8e743420f4e51fe894a3cbdb.json) · `bnbc:2020:p08:chapter:3:clause:3.4.4.8`
+- [Acoustical planning and design measures shall be compatible with](../records/ba/ba84168538fef85af555317923e78e41e2cb7cd698d051b7296f631003a5c252.json) · `bnbc:2020:p08:chapter:3:clause:3.4.4.5`
+- [Acoustical planning and design measures shall be congenial to other design](../records/85/853de2ebc3094f3d4418795802e90f951eaca46f5bbb109177b3106947a33d62.json) · `bnbc:2020:p08:chapter:3:clause:3.4.4.6`
+- [Acoustical Planning and Design Targets](../records/1d/1dc5b67436e782fa5fedf842f3cf6a98febd2017cb63f5c8ccd47ce91c6483cb.json) · `bnbc:2020:p08:chapter:3:clause:3.4.2`
+- [Acoustical planning and design targets and expected results shall be clearly](../records/81/8162b4a282837acccbfb74682874ed54866df1a3edeba2be6fe60d9e01e33f83.json) · `bnbc:2020:p08:chapter:3:clause:3.4.4.4`
+- [Acoustical planning and design, including all parts and details, shall be](../records/5f/5f5a8d03931b7cb7a2e871e18e2ec840ead4184a060cffb07d79c7c61ae36f83.json) · `bnbc:2020:p08:chapter:3:clause:3.4.4.2`
+- [Acoustical Requirements of Special Occupancies](../records/5a/5accd2c217eb76c855a051d0aaccf477f80ea92cfe3bc6c5edb3d8cefa80051a.json) · `bnbc:2020:p08:chapter:3:clause:3.15`
+- [Activities and Space Layout in Divisible and Multi-purpose Auditoria](../records/c7/c7aaa1e1fe8d792429aff0e3327b458accb8996b008d1a6d481768e32ee1b5b7.json) · `bnbc:2020:p08:chapter:3:clause:3.12.3.2`
+- [Activities and Space Layout: Spaces producing noise and those susceptible to](../records/70/709ca23444ec9549fb6db1ea7f73861f3fdaaff3b7b7f62cf9b155814ff1bab4.json) · `bnbc:2020:p08:chapter:3:clause:3.13.3.2`
+- [Activities and Space Layout: The following points might be given due](../records/6f/6ff4e181b532bdee08e054074f1f358afc2a40992db4cae1956316ef5081a997.json) · `bnbc:2020:p08:chapter:3:clause:3.11.2.2`
+- [Activities and Space Layout: The minimum requirement for sound insulation in](../records/12/122082b775e69308ac2bcf074622e92ae5329443449f8b1ae609dcf32037e3b8.json) · `bnbc:2020:p08:chapter:3:clause:3.10.2.2`
+- [Among many, following are the most significant factors affecting acoustical](../records/81/81c44899651b69099047327be68fd887a8a3a7b2f9d0cc573867cfb9a0fb1f73.json) · `bnbc:2020:p08:chapter:3:clause:3.4.3.1`
+- [An ideal sound amplification system shall give the listener the desired loudness,](../records/4b/4b3fa4c904a3d1d009a77633a2b715d3fcf496efd8befd5cc9bd7db1e373a4ec.json) · `bnbc:2020:p08:chapter:3:clause:3.8.1.2`
+- [Basing on transmission path, noise can be classified as](../records/f9/f9b8963dccff2f6f729644edddc6db7f588d472e566d5451bc1e1277c4da1e41.json) · `bnbc:2020:p08:chapter:3:clause:3.4.2.2:at:pdf-0210-line-0016`
+- [Building Acoustics: General Considerations and Provisions](../records/31/319cec8ab0a934da0771e37b09b0fb334b86310fbd4bfd4fef6e38d2b3b64ce5.json) · `bnbc:2020:p08:chapter:3:clause:3.4`
+- [Buildings (or parts of buildings) which are considered to be especially](../records/c1/c1a0bae93963037912c5967a10b45a0ade0400af2839298ccac989a8381571ff.json) · `bnbc:2020:p08:chapter:3:clause:3.5.3.7`
+- [Buildings, in which there are some sources of noise, shall have buffers](../records/6c/6cfe37a72c189624f4154c5f4aa85a3d4d460d27c57b19e8c0da7fe40a6f31df.json) · `bnbc:2020:p08:chapter:3:clause:3.5.4.3`
+- [Classifications of Building Acoustics](../records/a5/a5e7f32dd8268b46968a4920b7142f39fff18af5e2a1115b6a99fd7bc2179b52.json) · `bnbc:2020:p08:chapter:3:clause:3.4.1`
+- [Considering diversity of desired objectives and salient design features, building](../records/b8/b81fd389ff809a7a1d84b07ca122ccc85a28e57302e3b1247b4fde0a19d3c90c.json) · `bnbc:2020:p08:chapter:3:clause:3.4.1.1`
+- [Construction noise shall be controlled according to the 'Noise Pollution](../records/18/1886b5f9b0ec62014fb394c1d83dfc946febc233f0d5cdbc04dcd5bd3f1de057.json) · `bnbc:2020:p08:chapter:3:clause:3.5.3.14`
+- [Control of Electro-Mechanical System Noise](../records/d4/d4224e181e7edccb3c8de629d3e18cce9c9e28c9cc1e441b920f77c0066f92fc.json) · `bnbc:2020:p08:chapter:3:clause:3.5.7`
+- [Control of Structure-borne Impact Noise](../records/76/76598853f578744456ab4e0c88e46bdd3ccc56e283b8a0c74bef48d11ca3f5c8.json) · `bnbc:2020:p08:chapter:3:clause:3.5.6`
+- [Controlling Noise](../records/df/df6079214513ca84711bfe43e9ee4cf4084ef5bbc67e79fe97734dbdd12b82b4.json) · `bnbc:2020:p08:chapter:3:clause:3.9.1`
+- [Depending on location of source, noise might be of two types:](../records/63/63ac6b3f579e7e10d4e60377641a0ac792041113e6372226be44fd7b34475aaf.json) · `bnbc:2020:p08:chapter:3:clause:3.5.1.1:at:pdf-0210-line-0004`
+- [Design of public address systems shall take care of equipment choice,](../records/d2/d2065a08a33e94c1eee2bed9fe413a1749293e42583d8a3ff724ed84da1581c9.json) · `bnbc:2020:p08:chapter:3:clause:3.15.2.1`
+- [Design Sequence for Noise Control](../records/24/245b67def51ca0001bc73424cb418613cc4325e4894ba591f21257cdcd7f9653.json) · `bnbc:2020:p08:chapter:3:clause:3.5.2`
+- [Diffusion of Sound](../records/fb/fb8e764094126bb5613d3a865bf0e1eebc43503dc6fe979c98b8b6ebc31a2833.json) · `bnbc:2020:p08:chapter:3:clause:3.6.4`
+- [During planning and design phase, the expected results for acoustical](../records/a0/a0886fd29e0e25492a26251a6919d7fda6daf39d7ba02119a172c49b72ae3294.json) · `bnbc:2020:p08:chapter:3:clause:3.4.4.3`
+- [Exposure to impulsive or impact noise should not exceed 140 dBA peak sound](../records/8d/8d19a9fc74b57800eedf88b7c87de2af905590d496dc049055c250157773216b.json) · `bnbc:2020:p08:chapter:3:clause:3.5.8.2`
+- [Factors Affecting Acoustical Planning and Design](../records/b0/b02bcac8b1163896ffa68de0f6a8bddaef4d5cfeca9214d0965dd46234dfc72a.json) · `bnbc:2020:p08:chapter:3:clause:3.4.3`
+- [Figure 8.3.1 Figure 8.3.1 Recommended optimum reverberation times for spaces of various uses](../records/72/724a3be044ab5e6ad4bcb87ee8142759efc3521379025829770d7394d85b67dc.json) · `bnbc:2020:p08:figure:8.3.1:at:pdf-0220-line-0018-char-0000`
+- [Figure 8.D.1 Figure 8.D.1 Noise Criteria (NC) and Balanced Noise Criteria (NCB) Curve](../records/0d/0d4914dd4e008347fdde048112417ef17776a82ebf0ff2fb526d30d5ebd2ba15.json) · `bnbc:2020:p08:figure:8.D.1:at:pdf-0453-line-0005-char-0000`
+- [Figure 8.D.2 Figure 8.D.2 Recommended Criteria for Sound Insulation between Dwelling Units](../records/ea/eab605027b3d14d524f6f650b947fdab71c05d360901270b8aa7a79ca956d714.json) · `bnbc:2020:p08:figure:8.D.2:at:pdf-0453-line-0007-char-0000`

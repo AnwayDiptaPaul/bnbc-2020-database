@@ -1,0 +1,333 @@
+{
+  "bbox": [
+    335.27962,
+    292.6616,
+    486.07473,
+    302.6216
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 18,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.257:at:pdf-0903-line-0018",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.257",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.257",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 903,
+  "raw_line_sha256": "a26498d899619bab78308a2014fb67ee0fc8ff922c4d62732c2c252577883bb1",
+  "raw_page": "raw/part-06/page-0903.json",
+  "raw_page_sha256": "031739a92d8e59a9d0ce08756dd4493ac77a556692dae7ddd5acafa1cbd34ce4",
+  "raw_text": "(cid:21) (6.10.257)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        154.91894,
+        199.1817,
+        248.19437,
+        209.1417
+      ],
+      "line": 9,
+      "text": "= for T-connections"
+    },
+    {
+      "bbox": [
+        150.8397,
+        205.7307,
+        154.48425,
+        213.2907
+      ],
+      "line": 10,
+      "text": "∗"
+    },
+    {
+      "bbox": [
+        148.43927,
+        211.7307,
+        172.29534,
+        219.2907
+      ],
+      "line": 11,
+      "text": "% %"
+    },
+    {
+      "bbox": [
+        154.91749,
+        224.7417,
+        276.15398,
+        234.7017
+      ],
+      "line": 12,
+      "text": "= for cross-connections"
+    },
+    {
+      "bbox": [
+        150.83825,
+        231.2907,
+        154.48279,
+        238.8507
+      ],
+      "line": 13,
+      "text": "∗"
+    },
+    {
+      "bbox": [
+        148.43782,
+        236.1507,
+        188.37428,
+        246.7107
+      ],
+      "line": 14,
+      "text": "% 0.8 %"
+    },
+    {
+      "bbox": [
+        125.99554,
+        246.9416,
+        338.72485,
+        256.9017
+      ],
+      "line": 15,
+      "text": "This limit state need not be checked when ."
+    },
+    {
+      "bbox": [
+        296.27775,
+        258.3506,
+        336.44112,
+        268.9106
+      ],
+      "line": 16,
+      "text": "m ž0.85"
+    },
+    {
+      "bbox": [
+        125.99381,
+        267.9416,
+        394.22373,
+        277.9016
+      ],
+      "line": 17,
+      "text": "For the limit state of local yielding due to uneven load distribution,"
+    },
+    {
+      "bbox": [
+        335.27962,
+        292.6616,
+        486.07473,
+        302.6216
+      ],
+      "line": 18,
+      "text": "(cid:21) (6.10.257)"
+    },
+    {
+      "bbox": [
+        314.52124,
+        296.7338,
+        354.32552,
+        306.9338
+      ],
+      "line": 19,
+      "text": "(cid:2)£âb (cid:21)"
+    },
+    {
+      "bbox": [
+        198.00006,
+        304.2338,
+        312.08033,
+        315.3938
+      ],
+      "line": 20,
+      "text": "(cid:23)(cid:11) = %(cid:2)ÛT(cid:2) −0.5¯1−"
+    },
+    {
+      "bbox": [
+        317.28099,
+        308.7338,
+        326.83943,
+        316.7738
+      ],
+      "line": 21,
+      "text": "!Ð"
+    },
+    {
+      "bbox": [
+        329.8799,
+        304.2338,
+        368.73609,
+        315.3938
+      ],
+      "line": 22,
+      "text": "± (cid:22)(cid:2)(cid:18)(cid:2)Ü"
+    },
+    {
+      "bbox": [
+        241.1994,
+        319.1816,
+        375.43023,
+        329.1416
+      ],
+      "line": 23,
+      "text": "(LRFD) (ASD)"
+    },
+    {
+      "bbox": [
+        197.99973,
+        330.5906,
+        346.5195,
+        341.1506
+      ],
+      "line": 24,
+      "text": "ϕ=0.95 Ω=1.58"
+    },
+    {
+      "bbox": [
+        125.99281,
+        336.5816,
+        155.12106,
+        346.5416
+      ],
+      "line": 25,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        444.36326,
+        363.5816,
+        486.07524,
+        373.5416
+      ],
+      "line": 26,
+      "text": "(6.10.258)"
+    },
+    {
+      "bbox": [
+        236.40037,
+        367.6538,
+        245.72684,
+        375.6938
+      ],
+      "line": 27,
+      "text": "(cid:20)Ê"
+    },
+    {
+      "bbox": [
+        197.99973,
+        375.1538,
+        354.48731,
+        386.3138
+      ],
+      "line": 28,
+      "text": "(cid:9)(cid:7)F(cid:3) = » ß ½ð %(cid:18)/( %(cid:2)(cid:18)(cid:2))ò(cid:22)(cid:2) — (cid:22)(cid:2)"
+    },
+    {
+      "bbox": [
+        234.72057,
+        381.0938,
+        247.53201,
+        389.1338
+      ],
+      "line": 29,
+      "text": "¯ ±"
+    },
+    {
+      "bbox": [
+        239.52043,
+        384.6434,
+        242.57965,
+        391.1234
+      ],
+      "line": 30,
+      "text": "›"
+    },
+    {
+      "bbox": [
+        144.5994,
+        396.5534,
+        406.04411,
+        407.2616
+      ],
+      "line": 31,
+      "text": "= branch plastic section modulus about the axis of bending, mm3."
+    },
+    {
+      "bbox": [
+        125.99921,
+        408.7106,
+        136.39885,
+        419.2706
+      ],
+      "line": 32,
+      "text": "T(cid:2)"
+    },
+    {
+      "bbox": [
+        125.99123,
+        421.6616,
+        338.72422,
+        431.6216
+      ],
+      "line": 33,
+      "text": "This limit state need not be checked when ."
+    },
+    {
+      "bbox": [
+        296.27713,
+        433.0706,
+        336.44049,
+        443.6306
+      ],
+      "line": 34,
+      "text": "m ž0.85"
+    },
+    {
+      "bbox": [
+        125.99318,
+        445.3015,
+        312.00724,
+        455.2616
+      ],
+      "line": 35,
+      "text": "For the limit state of chord distortional failure,"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0903-l0018-605482e3010a.png",
+    "pdf_page": 903,
+    "pixel_bbox": [
+      367,
+      805,
+      1506,
+      956
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "fde1a78706b00c3237994a8494abd8982192432da6ef83c263bae84888fd88ad",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    268.6616,
+    501.84,
+    318.6216
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.11.3.3.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

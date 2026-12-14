@@ -1,0 +1,42 @@
+# concrete-reinforcement-detailing
+
+- [Analysis and proportioning of structural members](../records/01/01e940af4a8489954019737162cd649a206f411821081a57e9f5405f38c450c3.json) · `bnbc:2020:p06:chapter:8:clause:8.3.3.1`
+- [Any mechanical attachment or device capable of developing (cid:6)(cid:8) of](../records/1d/1d577f8090ceaba0ae895443afb598f9e148122de6af21402ad6d6c84f417dfa.json) · `bnbc:2020:p06:chapter:8:clause:8.2.17.4`
+- [At interior supports of deep flexural members, negative moment](../records/b7/b721970f762609bc4f4dc4a57b3cf97629172a61bcce003781053269f8a145d3.json) · `bnbc:2020:p06:chapter:8:clause:8.2.9.4`
+- [At least one-third of the positive moment reinforcement in simple](../records/e8/e8d09d480341a190a467f4f605473cbf8f444c0fe7dc985eaa7208e761eab7ce.json) · `bnbc:2020:p06:chapter:8:clause:8.2.8.1`
+- [At least one-third of the total tension reinforcement provided for](../records/0a/0a9eb031c7f7748b7c93dceade60bdee71fb3ff289ed4751fbd432f3abbad2f2.json) · `bnbc:2020:p06:chapter:8:clause:8.2.9.3`
+- [At simple supports and at points of inflection, positive moment](../records/ff/ff4865496210f98e3427d86871b92596b27f900af9e9f438c74324a88af87cfa.json) · `bnbc:2020:p06:chapter:8:clause:8.2.8.3`
+- [At simple supports of deep beams, positive moment tension](../records/31/31c309eb3cf2411e1f95fc9edc8e0c14d46517e33ba806a39aae0e74b3027431.json) · `bnbc:2020:p06:chapter:8:clause:8.2.8.4`
+- [Beams](../records/9e/9e5c2237999f8eec70221f8d0857cff774cff0b2e7fcea57e74472d61ece3b2b.json) · `bnbc:2020:p06:chapter:8:clause:8.3.10.4`
+- [Bending](../records/6d/6d1c858a0dcf91fcb703ebf6534bf9cd55bb7be4e5b2af52f971c5492d024460.json) · `bnbc:2020:p06:chapter:8:clause:8.1.3`
+- [Bundled bars](../records/60/606118ec261e8787a14703337e0a8dca41c5b27d82f842850f8645ceaeb342e6.json) · `bnbc:2020:p06:chapter:8:clause:8.1.6.8`
+- [Bundled Bars: Minimum concrete cover shall be equal to the](../records/5d/5d4a196bed54e61035f3a03bdd2e185019d290008221d5fc0b4d83c6edb57bea.json) · `bnbc:2020:p06:chapter:8:clause:8.1.7.5`
+- [Cast-in-place concrete](../records/92/9289047f0a61229ce411aa68894f13cbf07716686c2ca31cf49de0b7fa2c40c0.json) · `bnbc:2020:p06:chapter:8:clause:8.1.7.2`
+- [Clear distance limitation between bars shall apply also to the clear](../records/e8/e810f16a581d7613e32f013a6bc57c328e7f60e09c85855e160fa4f1b1a5e5e5.json) · `bnbc:2020:p06:chapter:8:clause:8.1.6.4`
+- [Closed ties or stirrups shall be formed in one piece by overlapping](../records/75/7551d610d3cf7fa307729626e4cad88c36baee184e8246e7703cc8dab278572f.json) · `bnbc:2020:p06:chapter:8:clause:8.1.10.3`
+- [Columns](../records/f8/f8d20009498bd6d300cfab70837352551553e68395d19fa33c2bfa01b72fcdc5.json) · `bnbc:2020:p06:chapter:8:clause:8.3.10.5`
+- [Compression reinforcement in beams shall be enclosed by ties or](../records/bf/bfbc2138b10784639fe9a250231fc28e1e4d2f735780860d6ffbfd3209a0a422.json) · `bnbc:2020:p06:chapter:8:clause:8.1.10.1`
+- [Concrete in special moment frames and special structural walls](../records/48/48a8e2046ebdd93c5dd3c0c6a14acce4800a2a86c558231cda516a40577d7a0e.json) · `bnbc:2020:p06:chapter:8:clause:8.3.3.3`
+- [Connections](../records/2a/2a06331effceb88095f12d4d8845c78c053dc84253f2a9cb54125e93590da9c1.json) · `bnbc:2020:p06:chapter:8:clause:8.1.13`
+- [Construction joints: All construction joints in structural walls shall](../records/dc/dcf71b3e01501299081f6360ff04d773a1972fc97ff6ad9db26732ec4ef59547.json) · `bnbc:2020:p06:chapter:8:clause:8.3.6.9`
+- [Continuing reinforcement shall have an embedment length not less](../records/e3/e3d1ed239db39fd8721fbacf6ceef4e4470d3087a99901af5f5293d3cc4ac1b2.json) · `bnbc:2020:p06:chapter:8:clause:8.2.7.4`
+- [Corrosive Environments: If a thickness of cover for corrosive](../records/5b/5bde37f018cdec0d54f393850e32d531ad43166bea2a1adcfc2a165fd583e57d.json) · `bnbc:2020:p06:chapter:8:clause:8.1.7.8`
+- [Coupling beams](../records/11/11484990cab1dacfbba225c21b61bf43233fd8c2beedb214b6e3862540c00eb6.json) · `bnbc:2020:p06:chapter:8:clause:8.3.6.7`
+- [Critical sections for development of reinforcement in flexural](../records/42/422c337a8063ce58a1a70161480e3b4552244fe6d902db5582a0f6bc59ddc31d.json) · `bnbc:2020:p06:chapter:8:clause:8.2.7.2`
+- [Definitions](../records/ea/eaefa97e00a9ba8aea35c557d012b9d5ed2be6bc6018eb35a05f48042c4a097b.json) · `bnbc:2020:p06:chapter:8:clause:8.1.1.1`
+- [Definitions and Notation](../records/83/836c726c45da63f1875142a3e19efe60222573d72a2b88ed6fb170c1a0370ece.json) · `bnbc:2020:p06:chapter:8:clause:8.1.1`
+- [Deformed reinforcement conforming to Sec 5.3.2 Chapter 5 shall be](../records/6b/6b1b26f20e3d4b17dcf94cd62e432f855aa8f6f549d4d2fe14fd4527e355543e.json) · `bnbc:2020:p06:chapter:8:clause:8.1.11.2`
+- [Design for flexure and axial loads](../records/ba/bafc7b5ffcdf80e2ea17642f07c9c134cc0998aab1275a32bc20c3eebc144093.json) · `bnbc:2020:p06:chapter:8:clause:8.3.6.5`
+- [Design forces](../records/02/02f418527bc89402d8c17b7f18431e0a0763556eeefeef8105fd0b1fed8b4f59.json) · `bnbc:2020:p06:chapter:8:clause:8.3.8.1`
+- [Design forces: ’k shall be obtained from the lateral load analysis in](../records/88/88fdf9861a2b904607df3d2bb55166ab6b7fc63eee385d061d0d45bbdb03c682.json) · `bnbc:2020:p06:chapter:8:clause:8.3.6.3`
+- [Development and Splices of Reinforcement](../records/6c/6cdc5ecf6d1467f6410e18fa6d442bc634349c205b454aa5af2932d12f95dba2.json) · `bnbc:2020:p06:chapter:8:clause:8.2`
+- [Development length for deformed bars and deformed wire in](../records/4b/4bfdf7073dfaedeb14e4f7578be55f844a2fca5c526c0b60547f2a185e5b1d82.json) · `bnbc:2020:p06:chapter:8:clause:8.2.4.1`
+- [Development length for deformed bars and deformed wire in tension,](../records/22/229103f4f7de0a5555656b730a69552c9bb4a68f9cc53510ea0893497d96d21a.json) · `bnbc:2020:p06:chapter:8:clause:8.2.3.1`
+- [Development length for headed deformed bars in tension, ‡w(cid:5) shall be](../records/a8/a887f05da7825e50d82cc370ebf4470a18f538f042d769f4b9a1bdc214057d07.json) · `bnbc:2020:p06:chapter:8:clause:8.2.17.1`
+- [Development length for welded deformed wire reinforcement in](../records/63/63c8f801610272a1ae9adf9db6bb43eb729d6974676c1974977c3c76cd33d6ea.json) · `bnbc:2020:p06:chapter:8:clause:8.2.18.1`
+- [Development length of bars in tension](../records/16/160b881338974e29a084d66f30f1ff5dc45269f961457c674c00ec88ebbba58b.json) · `bnbc:2020:p06:chapter:8:clause:8.3.7.4`
+- [Development length of individual bars within a bundle, in tension or](../records/af/af62ba32596d63df5bdb614d10383a9220415c3fb7c99ed1064994d159cd5a88.json) · `bnbc:2020:p06:chapter:8:clause:8.2.5.1`
+- [Development length ‡wZ for deformed bars in tension terminating in a](../records/40/40f5d3d8bdc4998cee01df765a2b1cb29d645b2c5678364552153b713cddf7d2.json) · `bnbc:2020:p06:chapter:8:clause:8.2.6.1`
+- [Development of Bundled Bars](../records/94/94d1a82fcc789751c0a4d9346febc1b658e2b0bdb118fd7e806c8d8d4a575b2a.json) · `bnbc:2020:p06:chapter:8:clause:8.2.5`
+- [Development of Deformed Bars and Deformed Wires in Compression](../records/85/856b5cf22268e29cde5f284357f5fecc8010748cfbbab3ae4a6a399ed4165dc9.json) · `bnbc:2020:p06:chapter:8:clause:8.2.4`
+- [Development of Deformed Bars and Deformed Wires in Tension](../records/13/131e287364d86d32212d80fd9a689f7a1fabdab4649ada2539c446a44161f663.json) · `bnbc:2020:p06:chapter:8:clause:8.2.3`

@@ -1,0 +1,31 @@
+- [BDS · BDS · Bangladesh Standards](../records/e0/e0c75dd6d7276f098ba6f54935dd07cc36b869b26ee2b8bc0a34de80fd18ab49.json) · PDF 13
+- [BNBC · BNBC · Bangladesh National Building Code](../records/55/55e9eb2290abb2a62042e984b9940c06b416b062b28ef9d4ebc21a50863e5e72.json) · PDF 13
+- [BS · BS · British Standard](../records/be/bee1e80e0bbf572ed3422bcd802c76f2c1421fabf108163a43ae39b26bbdae97.json) · PDF 13
+- [CBF · CBF · Concentric Braced Frame](../records/26/2673e2bac87cd9e94acc3082656d1edc6c5d7fe7e96fbc36ee3516efc114262a.json) · PDF 13
+- [CFC · CFC · Chlorofluorocarbon](../records/29/296a180baa5d0cfde050897013a073ec12703229d4c5844ceda3bf10bdae39c3.json) · PDF 13
+- [CGI · CGI · Corrugated Galvanized Iron](../records/40/4028fc166fd3b871a332f87d647f198179086550a1140a3cb7e83ee8fb008809.json) · PDF 14
+- [cps · cps · Cycles per second](../records/46/469a317b237862ae3a01b17b96fd7d4c77e5e73c2427f17870772b93fbc9797c.json) · PDF 14
+- [CWPC · CWPC · Cold Drawn Low Carbon Wire Prestressed Concrete](../records/ca/ca9b5b7d64072370e7c507ca8fb0dbc2b7ee5ff8ad264d42be4cd4313d388ba6.json) · PDF 14
+- [DCP · DCP · Dry Chemical Powder (fire extinguisher)](../records/a0/a0d15091dfaeff963df95be0a3207a8672ede946244f7021cfc7ece60aa761a0.json) · PDF 14
+- [DDT · DDT · Dichlorodiphenyltrichloroethane](../records/7f/7f3930d4708e0fef16b4d31d360ce1f412b0b842038485234e195a860201a4c0.json) · PDF 14
+- [DPC · DPC · Damp-proof Course](../records/b9/b9d3fd98accb83ab5b69827719283d14d1083303e3b4f88fb326f04b13ec32e0.json) · PDF 14
+- [EBF · EBF · Eccentric Braced Frame](../records/56/566625104982416310dec910e1e6dcfa2b74e3a1d8b5305d0473835686382293.json) · PDF 14
+- [FAR · FAR · Floor Area Ratio](../records/c3/c3f18ac589df7a966bec6d8f20ff4220bcc4b208fd661d7e8442e6fbc68e5de3.json) · PDF 14
+- [FM · FM · Fineness Modulus](../records/60/600730c598fece1277f5d974aae8dcbdf3e897ca8692a6c6d9dc51a910c74833.json) · PDF 14
+- [FPA · FPA · Flood Prone Area](../records/a4/a44861032d712a675b8dd32f9d7f44a54ddf8b9a57231acb408660349ece96ef.json) · PDF 14
+- [GI · GI · Galvanized Iron](../records/17/17dfd1f86ce87af631df70639f38be8665c9338fd7d8d6cc444575a20fa1cce6.json) · PDF 14
+- [IBC · IBC · International Building Code](../records/90/9066067a6315f6b4145f2da2cd720c203d2d952e8ba5e9b406316caf0a798727.json) · PDF 14
+- [IMRF · IMRF · Intermediate Moment Resisting Frame](../records/74/7404583a58f894cd1e7318f855ba56ab1149b1aae609a150c2335448c2ee4b0f.json) · PDF 14
+- [IS · IS · Indian Standard](../records/a8/a8d7147be947f257a19a67dab394a6e4da38d0a90690b14147ba777d1250d0d3.json) · PDF 14
+- [LFD · LFD · Load Factor Design](../records/bc/bc56c2001bde6a46cff0dda7e3c0c1ae5b209a1776a1ae485f216fc163437baf.json) · PDF 14
+- [LPG · LPG · Liquefied Petroleum Gas](../records/4e/4e69684b8c4e1c348b2d5eea0760951485f37f4eb573410fd231e539183e3338.json) · PDF 14
+- [MCSP · MCSP · Multipurpose Cyclone Shelter Program](../records/62/627699bd9394e96e1451ec1d8ef8fafb97ca6f579b06f76ac6f10f8769fb2a34.json) · PDF 14
+- [OMRF · OMRF · Ordinary Moment Resisting Frame](../records/ee/eefeff5df85345cfbb0716835068aad492618911386e3b669c9dd241ade02823.json) · PDF 14
+- [RC · RC · Reinforced Concrete](../records/d7/d702239b3dbc02db1ab61f1115cbd1dbfdb04fa939458fc35e8524a3b9a0f4bb.json) · PDF 14
+- [RS · RS · Rolled Steel](../records/c5/c563f0799ac48a3b57af1c4ba59447812055dad7aea6f243bd01562b8beb2c5e.json) · PDF 14
+- [RSJ · RSJ · Rolled Steel Joist](../records/86/86b759001aff54d391b5cd23cf77605afdb784b7e218b8c6af6b79cb7650b9f2.json) · PDF 14
+- [SMRF · SMRF · Special Moment Resisting Frame](../records/66/66fda6c7646986ac91d15b0bbcffd265d186c900cd906aae41d1807a73ab312a.json) · PDF 14
+- [SPA · SPA · Surge Prone Area](../records/06/06a128036577ed92b6184ba1fb1e8c4dcced2878a6f6b81c320e25025a3c90ed.json) · PDF 14
+- [SRSS · SRSS · Square Root of the Sum of the Squares](../records/77/77d45365b08e58e4b17fffd3a5956ae3fe6a2bc12b09d6d16c0fbc83cdb47954.json) · PDF 14
+- [UBC · UBC · Uniform Building Code](../records/cd/cdea2cdbfae8924d9af76b9ef065dcc844d6a8d6b62a2c68e2e6a3e5c4363078.json) · PDF 14
+- [WSD · WSD · Working Stress Design](../records/ce/ce65321ba8786848f24e071a069063576a9b0611d910e4b29ddccb97e80fe38c.json) · PDF 14

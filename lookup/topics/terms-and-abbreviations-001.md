@@ -1,0 +1,42 @@
+# terms-and-abbreviations
+
+- [ACCESSORY](../records/b6/b670520bcf210709d62269bf474554e73666b7c57f541b41c3e0948e2cbd952e.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:accessory:pdf-0008-line-0023`
+- [ACTUAL DIMENSIONS](../records/5b/5b300557d9079d6fc530ce3577de14c5ca8cb0684b7b46f17d38c619b58d3f50.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:actual-dimensions:pdf-0003-line-0024`
+- [Adaptable](../records/fd/fd1de084e3b757929b5ffe0c208f2e0a10dd53f9173ca255f805470ad6c82400.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:adaptable:pdf-0006-line-0027`
+- [ADMIXTURE](../records/d0/d0773aba7c8e22bad879e00d181eadf53cce9f42b47c0e5765e195efcd26ef54.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:admixture:pdf-0003-line-0026`
+- [ADVERTISING SIGN](../records/ad/adf65ea781127b70276a059fe69f1cd8701ee2b19700d7aca425bc77c6564f43.json) · `bnbc:2020:p10:chapter:1:clause:1.2:definition:advertising-sign:pdf-0003-line-0029`
+- [AGGREGATE](../records/60/6020fa7fe6df2b4ef3f1a9ca99a54999a6e71157f3236ea0743f9dc6101dec30.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:aggregate:pdf-0003-line-0029`
+- [AGGREGATE, LIGHT WEIGHT](../records/15/159541d515150a729592e50fd6236e7d59e6d05ef10de8fdb1c6e383f25a7402.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:aggregate-light-weight:pdf-0003-line-0032`
+- [ALARM CONTROL UNIT](../records/43/43b0b2601d23f017708a1474dca91add958406f9ad1a3a40438727735a04f92c.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:alarm-control-unit:1`
+- [ALARM INITIATING DEVICE](../records/d5/d55d085f00167c3237854ead9ec3ee4fa84222d54c9c5ec637a0ffa3130cd6a7.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:alarm-initiating-device:1`
+- [ALARM SIGNAL](../records/f2/f2aa2ba3b4929d901fb1d9e0231732c49295fa11ddaea72478d1ef6df103ee50.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:alarm-signal:1`
+- [ALARM SIGNAL DEVICE](../records/cd/cd7f734f64f61309fd98069a52978a66a2bc517115f9931593434f49c7f4d84c.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:alarm-signal-device:1`
+- [ALARM SYSTEM](../records/a6/a65df5c323ade7757c4b4c3dd1b943640fc2e7990d6ac21786d90d9369c1ee1a.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:alarm-system:1`
+- [ALARM ZONE](../records/61/61c1534ba246528500b57d40dd97d047b76c06654329ce59f531066af310be0e.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:alarm-zone:1`
+- [ALIVE](../records/18/18256592b78a814c7d7e3c1e0648bdab6a2079d811589d2c94b801095fbb85f0.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:alive:pdf-0008-line-0026`
+- [ALLEY](../records/4e/4e1966ef9deef98256c3efb490cb62e4dffbb3231baef82a42ae784d90659c96.json) · `bnbc:2020:p10:chapter:1:clause:1.2:definition:alley:pdf-0004-line-0002`
+- [ALLOWABLE STRENGTH*](../records/59/593982482564564be883b1dccb632a6772ff3cf6e609a4ecb18a116236672f88.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:allowable-strength:pdf-0743-line-0019`
+- [ANNUNCIATOR](../records/33/3366a296a7add182c8533d8fb619f411b3e97c1ae991e08ce3d29713189abe01.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:annunciator:1`
+- [APPARATUS](../records/c1/c1ed4b4daa5fb80bcb4b54801393bdf8f08b83d3cd622cc79218478f4810c86a.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:apparatus:pdf-0008-line-0027`
+- [APPLIANCE](../records/79/799ceb27f4e3ae5ae983b823d9977229c9aeef20d1df0722a4d4b08da2663e45.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:appliance:pdf-0008-line-0030`
+- [APPROVED PLASTIC](../records/ac/acd60794c14e12f96223350beb414fa976a12b03aeaad487efcb350b711964d3.json) · `bnbc:2020:p10:chapter:1:clause:1.2:definition:approved-plastic:pdf-0004-line-0004`
+- [AUTHORITY](../records/41/41e35142d994bc7e55625f6b27cd78804655b4a947ea069c988fd71296fc1303.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:authority:pdf-0004-line-0032`
+- [AUTHORITY HAVING JURISDICTION](../records/0c/0c18d2fdba7f48ab16ee7a6075c5d30bac934e5df7758c33784d4f02ddaafed1.json) · `bnbc:2020:p07:chapter:3:clause:3.2:definition:authority-having-jurisdiction:pdf-0044-line-0030`
+- [AUTHORIZED OFFICER](../records/ed/edda8aac744f40f6c4e7cec5ceffb8683964b892c62e8bea9305bd6cb49b6679.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:authorized-officer:pdf-0004-line-0033`
+- [AUTOMATIC FIRE DETECTING AND ALARM SYSTEM](../records/ec/ec76de1136c6ec5791e7065e817d596a75b3e0c8ae0ed61ccded8c20747cad0a.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:automatic-fire-detecting-and-alarm-system:1`
+- [AUTOMATIC HIGH VELOCITY WATER SPRAY SYSTEM](../records/c6/c69d1b24a4db83e861e46149a63bfe5644257f36ba76b330972c204e55041d05.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:automatic-high-velocity-water-spray-system:1`
+- [AUTOMATIC SPRINKLER SYSTEM](../records/47/473c2da7afd71337dfaac6263c783939a9cae62b9b2979c39d899d7b4c1719ba.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:automatic-sprinkler-system:1`
+- [AVAILABLE STRENGTH*](../records/46/46b5af017133601bf30a5b8de1a1d968e3c53bff4beddf1095d4114da9f3d33d.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:available-strength:pdf-0744-line-0006`
+- [AVAILABLE STRESS*](../records/57/57b8d79bdecaf4dee82b1b14bfb26fa3bf8a88378f1bc846d733368316be3a3e.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:available-stress:pdf-0744-line-0008`
+- [BALCONY SIGN](../records/71/714074c9a6d39f5560437f3f2c278e777cb4c7a934607f20672833c72507bb23.json) · `bnbc:2020:p10:chapter:1:clause:1.3:definition:balcony-sign:pdf-0005-line-0005`
+- [BDB](../records/2e/2e52aa5c41442590ecf878029eae436033b89350968d8051bbb05a682733c0a1.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:bdb:pdf-0008-line-0033`
+- [BLAST AREA](../records/7b/7bcf128b0e44c23ba958702dab47018f2db69a4f12edb520b07e353c9c937b31.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:blast-area:pdf-0004-line-0035`
+- [BLASTING](../records/09/09f3fd68948e86277d2de09d37b8659dc71537b2d40a8f503498a256d811dbd1.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:blasting:pdf-0005-line-0002`
+- [BRANCH CIRCUIT, APPLIANCE](../records/f1/f166645cf8e5ae8ab13c3a0ee56cbb57236985ac51f01bfce6c17c583ad76607.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:branch-circuit-appliance:pdf-0009-line-0002`
+- [BRANCH CIRCUIT, GENERAL PURPOSE](../records/ed/ed6b44e088693d8b366077c0b7cad7925632725ff223d1bc57742bf576d727d1.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:branch-circuit-general-purpose:pdf-0009-line-0006`
+- [BRANCH CIRCUIT, INDIVIDUAL](../records/f2/f277c6987769e05a774919dcaa495a06cb28a203bd432d2af6f078b104988f7f.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:branch-circuit-individual:pdf-0009-line-0010`
+- [BUILDING](../records/b8/b8aa1066a875203a04bae00b95669141b675073b517009228b1bb816f29e21f2.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:building:1`
+- [BUILDING FABRIC](../records/18/181af362f34d7611bf9b7259671c8d8fc5e4503f73424476f7a728f04555c8dc.json) · `bnbc:2020:p07:chapter:5:clause:5.2:definition:building-fabric:pdf-0100-line-0017`
+- [BUILDING MAINTENANCE](../records/5a/5a883af8670c3d4fee262708aa0acd6241a3d3cd0d6d6a9d9a4a909b2f2f13b1.json) · `bnbc:2020:p07:chapter:5:clause:5.2:definition:building-maintenance:pdf-0100-line-0019`
+- [BUILDING, EXISTING](../records/25/251f4816079e83a3fe284cf57e79802d45a8e042b32da98a0ffd01907f32809b.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:building-existing:1`
+- [BUNCHED](../records/46/46c7af7693180a7c7ae058c4628f086e531099e21f2c4de46b6f8097d342d06e.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:bunched:pdf-0009-line-0013`

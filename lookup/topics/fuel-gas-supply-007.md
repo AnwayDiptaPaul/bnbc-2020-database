@@ -1,0 +1,25 @@
+# fuel-gas-supply
+
+- [Turn Gas Off: All gas piping work or gas appliance installation shall be](../records/b4/b4defa8120c448ec1e505d85a47c01414eec91a96eda246c1d4712b8cd24a2a8.json) · `bnbc:2020:p08:chapter:8:clause:8.1.3.1`
+- [Underground shutoff valves shall be located in a covered durable kerb box,](../records/eb/ebd299684e23558faef576162a175ebad3f5dd58beadc01c26a734653ab6d019.json) · `bnbc:2020:p08:chapter:8:clause:8.2.7.4`
+- [Unlisted appliances when acceptable with the authority shall be installed with](../records/02/0233049855ce6126ad689e4f0a86158b5f18e0ed9ab8dca308fd1fa0ee9f14ad.json) · `bnbc:2020:p08:chapter:8:clause:8.5.2.3`
+- [Unlisted illuminating appliances may be used when acceptable to the Authority](../records/ff/ffa7680a2b1e31931593a54fbf0697e7d66ff62df9555e296caf86d70644dbac.json) · `bnbc:2020:p08:chapter:8:clause:8.5.3.2`
+- [Unlisted water heaters shall be installed with a clearance of 300 mm on all](../records/6c/6cb22689d4d8bf858d32c639bc009a3ea5d85f07d95e5f812376372596458ea9.json) · `bnbc:2020:p08:chapter:8:clause:8.5.4.5`
+- [Use of Liquefied Petroleum Gas (LPG)](../records/23/238e13ac506dd3a58e67c3082e4147b1b071776da4640c754cfbe5a85e4279de.json) · `bnbc:2020:p08:chapter:8:clause:8.3`
+- [Vented to the open air by means of a metal vent pipe connected to the safety](../records/60/60e7eec2c077244fb8560c59016afd8901c95d0c3c2cdff929a6f53c1b54b3de.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3.4`
+- [Water heater installation in bedrooms and bathrooms shall comply with one of](../records/56/568773a008a202e6ba07b4e546b1cd2a73a798b9ac01f31d74aa6aa2c9aba50f.json) · `bnbc:2020:p08:chapter:8:clause:8.5.4.1`
+- [Water heater shall be of direct vent type](../records/40/4079a47273f5db13290b745e8949fe5da26a8addaec7dafbbe6d5152ed06fa1c.json) · `bnbc:2020:p08:chapter:8:clause:8.5.4.3`
+- [Water Heaters](../records/83/8307fd393dedc84c28bdf6d7ade5864443af0b0ef08c029e87dadcd585af0fb0.json) · `bnbc:2020:p08:chapter:8:clause:8.5.4`
+- [Water heaters shall be connected in a manner to permit observation, inspection,](../records/15/15dffc9f6b37692bcf3ecbbfe0aaa86e608b3a0e01f5da4196a76886bdb2d7bf.json) · `bnbc:2020:p08:chapter:8:clause:8.5.4.6`
+- [Water heaters shall be fitted with limiting switches for pressure and](../records/63/63283c09259946e3b59c30889668514113e52c388d0d3ebd066fd4d6d324a161.json) · `bnbc:2020:p08:chapter:8:clause:8.5.4.7`
+- [Water heaters shall be installed in a closet equipped with a weather-stripped](../records/61/6139772b4e11d6d4ccb2e864e411016917943cb8101812eab5890d124b2414e8.json) · `bnbc:2020:p08:chapter:8:clause:8.5.4.2`
+- [When cylinders are being connected or disconnected, there shall be no open](../records/29/29619123f095a06aa02abefa1298ec48849fe97ea57f78f7d724e3bf18d6bfb5.json) · `bnbc:2020:p08:chapter:8:clause:8.3.2.12`
+- [When Leakage is Indicated: If the meter test hand moves or a pressure drop on](../records/ac/ac403b1d1dab449594e7025937c2d21b81d2a1017feed13525b4aa2dbe2af3c9.json) · `bnbc:2020:p08:chapter:8:clause:8.2.10.5`
+- [When portability of cylinders is desired, the following requirements shall be](../records/76/766b534f9011c2049413c6c96c1a471ff6785b38702b2c83664d79899b195baf.json) · `bnbc:2020:p08:chapter:8:clause:8.3.2.17`
+- [When regulations so require, the completion of installation shall be notified to](../records/3a/3a6788d9a7cad0dfca43410e7eabdf64d4ec22f37b028f39048692f2772dc556.json) · `bnbc:2020:p08:chapter:8:clause:8.1.4.1`
+- [When used in a corrosive environment, metallic pipes and fittings shall be](../records/1d/1dba3344b98a0d2619ca2d498463692a8ce57da6ad1a87ba43c84c5bd14e6ac2.json) · `bnbc:2020:p08:chapter:8:clause:8.2.4.5`
+- [Where cylinder installations are made up with service and reserve batteries of](../records/6c/6cb57283fcd038d352f1723547eca3509a48364436fcd33fcbbad45ebf87b996.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3.10`
+- [Where the pressure of gas supplied to domestic installation or other low](../records/18/18898b70acbdeec11178de1338d345afae022aa199951480a37db9fb99da29b8.json) · `bnbc:2020:p08:chapter:8:clause:8.2.6.1`
+- [While applying the provisions of this Chapter, reference should also be made to](../records/fe/fe8f93b38230a9562a335e9a3f42443361c90a0df08425bd6a3393e11bc66bec.json) · `bnbc:2020:p08:chapter:8:clause:8.1.1.6`
+- [Work Interruption: When interruptions in work occur, the system shall be left](../records/50/50a239f7ed9dbae6a87674a3d3e7d33ce5b8aff79ae5cf32e05b9a86bc17b14a.json) · `bnbc:2020:p08:chapter:8:clause:8.1.3.10`
+- [Working Alone: An individual shall not work alone in any situation where](../records/57/57a154df3a5d61aaf1d1dbd1abc74978d8fa9c7030495406d0ad692a2539c8f6.json) · `bnbc:2020:p08:chapter:8:clause:8.1.3.6`

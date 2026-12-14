@@ -1,0 +1,36 @@
+- [2.5.7.8 · Overturning effects](../records/f3/f3891b9d28aaaf238578cbd0eaaeef11916928a102601f809652902d3df03a4c.json) · PDF 165
+- [2.5.7.9 · P-delta effects](../records/e7/e7bc35a2be5bd02fe8ec5c5afe380120e074cc722571e9fa4fc502de54597b58.json) · PDF 165
+- [2.5.8 · Dynamic Analysis Methods](../records/32/322b4b801597773fd63052d48da62bb3180bb6c1535579a0252f2958717e600f.json) · PDF 166
+- [2.5.8.1 · Requirement for dynamic analysis](../records/39/39ccd2216afbf8fc671d3fcfdabe624ca08f665cb803cd2459fac07c0d2c45f4.json) · PDF 166
+- [2.5.8.2 · Methods of analysis](../records/46/462ad0e39186051b3f556bc365acaf33c84e57f8bfdf43e8c56d14d632b05d7c.json) · PDF 166
+- [2.5.9 · Response Spectrum Analysis (RSA)](../records/cf/cfab0aaa293ef1404e68a8488116fbdcb6b72feca2b63335f9aa27c802d89dc6.json) · PDF 167
+- [2.5.9.1 · Modeling (RSA)](../records/ea/ea106d25e50245e9e99278977258ffb24df40335051f038d1e06fcb1f6b13008.json) · PDF 167
+- [2.5.9.2 · Number of modes (RSA)](../records/6a/6a6feed57568ed7b311b68e2ce259c99df02a6053506cc298d87963ce53145c6.json) · PDF 167
+- [2.5.9.3 · Modal story shears and moments (RSA)](../records/72/722bb7ca8717cc5faaee9c7b0466a506452987de367677b2ef7edfdd31a07926.json) · PDF 168
+- [2.5.9.4 · Structure response (RSA)](../records/06/06e0d574e1b2e0576e23a0a4b7fd390351cd272123c287f43ad74b77e6b544ae.json) · PDF 168
+- [2.5.10 · Linear Time History Analysis (LTHA)](../records/7b/7b045874dbed11939c60ac794f7337d1b4c53c076d4170440158d30c493c9380.json) · PDF 169
+- [2.5.10.1 · Modeling (LTHA)](../records/dc/dcc7c3fcf5fafaddab409707f4dade3da108581f50e955cd42b77a05db7e103e.json) · PDF 169
+- [2.5.10.2 · Ground motion (LTHA)](../records/35/358eba3dfa81a0772cb6e4ad274f57f73e96d774985b40dc9f5577ac8fad7149.json) · PDF 169
+- [2.5.10.3 · Structure response (LTHA)](../records/72/7281da5f09e760e1bceb8e73adc1b6c9f2f61f9a9f34ff5f71bb92b756cc9b20.json) · PDF 170
+- [2.5.11 · Non-Linear Time History Analysis (NTHA)](../records/46/469a1698285c902b4b3fb84610ce15a0b1ce88253e8aa4367d035dee7f2def68.json) · PDF 171
+- [2.5.11.1 · Modeling (NTHA)](../records/47/471c7628c6e946c500ce055fd478a8a473958ac9d8e591cdb8bc58d5588d8ee3.json) · PDF 171
+- [2.5.11.2 · Ground motion (NTHA)](../records/2e/2ee1b44e1a8ffe6cafe125e231e78055329cdb05de2589e85032e2e760332f42.json) · PDF 172
+- [2.5.11.3 · Structure response (NTHA)](../records/d5/d5fc32c198d574f65bccf2499d144f6c1e7322aad67654e6dbcc36cce4eeda74.json) · PDF 173
+- [2.5.11.4 · Structure member design (NTHA)](../records/97/97d6071f53e67947124a6e0cc7f937f8ff9f5bc8317e66bba5809ef518828880.json) · PDF 173
+- [2.5.11.5 · Design review (NTHA)](../records/eb/eb67231674c6ca7d2447680cdc300f9c31326de6f597160054f468fee4d87a70.json) · PDF 174
+- [2.5.12 · Non-Linear Static Analysis (NSA)](../records/4e/4e1c5870ff6ce7632654343dbd713d6e9b1abada81118a4fe15ced377a9c6fd2.json) · PDF 174
+- [2.5.12.1 · Modeling (NSA)](../records/e0/e03c1d4c796000d6714a764cd8700f44117d42f385293cb88fd6c71c442d826e.json) · PDF 174
+- [2.5.12.2 · Analysis procedure (NSA)](../records/2e/2e2f5e013be058b00bda1e482610bd0621a6147bf3d0040bb242098fb6389ba9.json) · PDF 175
+- [2.5.12.3 · Effective period and target displacement (NSA)](../records/31/319fc465dd2443bf3444d47bda679204257dd9326bfc8757d2c0973a965bc737.json) · PDF 175
+- [2.5.12.4 · Structure member design (NSA)](../records/38/3825f3334c05ef0ca4eae18fd24409053f798ea2eb81ea30ed0c5997d0882ab6.json) · PDF 176
+- [2.5.12.5 · Design review (NSA)](../records/cc/cc8dfb9127cf705fd4981f25bf4a2afb88120775b7403929859053254038f787.json) · PDF 177
+- [2.5.13 · Earthquake Load Effects and Load Combinations](../records/13/13142795264b9a6dde0d1bae20eca18d175071145944aa92e190337c2422bb55.json) · PDF 177
+- [2.5.13.1 · Horizontal earthquake loadingE, h](../records/55/558fdbc685bf5335b9d21507ea18d31e32fe1bb8838e17dabda964b4cbe2d604.json) · PDF 178
+- [2.5.13.2 · Vertical earthquake loadingE, v](../records/88/8812278504f261be2b581432f7ebf6b32f8b56b65bc7746bf4e09c0fc8c9f307.json) · PDF 178
+- [2.5.13.3 · Combination of earthquake loading with other loadings](../records/f6/f6cf36965e93e5198dad341ea98dd230559a72ae6e79744796292a69bfe1a68d.json) · PDF 179
+- [2.5.13.4 · Seismic Load Effect Including Overstrength Factor](../records/c5/c5fba76ec2393e7f3e4b0f39ffa51ff5a4af345a2c336620aa8d2fa03e2a531e.json) · PDF 179
+- [2.5.13.5 · Allowable Stress Increase for Load Combinations with Overstrength](../records/71/7161f1da6fbdadcc291a3da842eaaeddb5b285c2ce57d220fcc70ab639aa0dc0.json) · PDF 180
+- [2.5.13.6 · Minimum pward Force for Horizontal Cantilevers for Seismic](../records/02/0255ae862de8663f2b17746ee89a17368291f3a788a960487d96d3ee7fa49306.json) · PDF 180
+- [2.5.14 · Drift and Deformation](../records/80/80060e079cc7b5324036e939218760527505ce5b5213aa9445e37c1076b89fe7.json) · PDF 180
+- [2.5.14.1 · Storey drift limit](../records/b3/b37e10bf0766ee4ab5eee0dd59dda5881f1273e3a3e1e1fc7798b40a46070048.json) · PDF 180
+- [2.5.14.2 · Diaphragm deflection](../records/b9/b97b30daddf2261718493250fa8a51bd53d880014fce32cfca96348cd5acf80b.json) · PDF 180

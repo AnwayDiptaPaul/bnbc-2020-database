@@ -1,0 +1,1 @@
+- [Helicoidal Stair](../../../records/00/00843739462e3c0d91c298b7dc3c6495cfecf1efaf16c88200c04f53921775dc.json) · PDF 1309

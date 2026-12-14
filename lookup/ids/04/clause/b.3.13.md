@@ -1,0 +1,1 @@
+- [Roof vents covered with weather hoods shall be as light as possible and attached](../../../records/84/842b823d175c703eaa9c2ebb32b32113bfbec5e363e496760944870d85bf39f9.json) · PDF 98

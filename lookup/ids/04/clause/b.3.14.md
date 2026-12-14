@@ -1,0 +1,1 @@
+- [Doors and windows used as explosion vents shall be so fixed as to open](../../../records/7a/7af5da5c9b83dea428fd34cf8ecf15d513fe452e4457687ef9981ef2dc0b3fa4.json) · PDF 98

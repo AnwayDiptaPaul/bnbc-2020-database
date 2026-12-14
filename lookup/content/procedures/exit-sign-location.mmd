@@ -1,0 +1,13 @@
+%% Derived from BNBC 2020 Part IV §3.16.1.1, PDF 46. Location only.
+flowchart TD
+    A["List stair enclosure doors, horizontal exits and other required storey exits. Include directional signing in rooms or areas with two or more required exits."] --> B{"For this location, is it an A1 or A2 building or an individual A3 unit?"}
+    B -->|Yes| C["Apply the scope of the exemption in §3.16.1.1(ii)"]
+    B -->|No| D{"Main exterior exit clearly identifiable and approved by Building Official?"}
+    D -->|Yes| E["That door may omit its sign under §3.16.1.1(i)"]
+    D -->|No| F{"Exit from Occupancy C room or area with an occupant load below 50?"}
+    F -->|Yes| G["That exit is excepted by §3.16.1.1(iii)"]
+    F -->|No| H["Provide the required sign. Show egress direction where two or more room or area exits are required."]
+    C --> I["Check each remaining location independently"]
+    E --> I
+    G --> I
+    H --> I

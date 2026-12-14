@@ -1,0 +1,74 @@
+{
+  "bbox": [
+    144.8405,
+    630.1017,
+    467.09819,
+    640.0617
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "identity_reconciliation": {
+    "case_id": "A08-01",
+    "classification": "caption_candidate",
+    "kind": "figure",
+    "occurrence_id": "bnbc:2020:p03:figure:3.F.5:at:pdf-0230-line-0003-char-0000",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Caption/formula is a source definition or explicitly repeated source expression.",
+    "review_scope": "source identity/layout only; all values/conditions unreviewed"
+  },
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 3,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.F.5:at:pdf-0230-line-0003-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.F.5",
+  "official_reference_id": "bnbc:2020:p03:figure:3.F.5",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 230,
+  "raw_line_sha256": "465bb2fd7a25f7fca5c1baa043a35d7f55f3842462e2d67da9617f1b7ad5790a",
+  "raw_page": "raw/part-03/page-0230.json",
+  "raw_page_sha256": "0599bae3629cd04de516ddd14b49d4f5dc3ab9693923789d2932c4dbef420624",
+  "raw_text": "Figure 3.F.5 Minimum dimensions for Internal/access/local/residential road",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0230-l0003-afdae173f3df.png",
+    "pdf_page": 230,
+    "pixel_bbox": [
+      434,
+      1116,
+      1402,
+      1921
+    ],
+    "pixels": [
+      968,
+      805
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "e8a8234e652116cb683cdf9307f8c6d8b3a440dbb2c4f8c423a19c7a67404d74",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    144.8405,
+    372.24,
+    467.09819,
+    640.0617
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:F:clause:F.3"
+  ],
+  "text_offset": 0
+}

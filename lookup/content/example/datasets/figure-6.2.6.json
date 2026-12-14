@@ -1,0 +1,56 @@
+{
+  "label": "Figure 6.2.6",
+  "pdf_page": 104,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/03/p0104.webp",
+  "source_pages": [
+    104,
+    105
+  ],
+  "columns": [
+    "surface",
+    "L/B",
+    "Cp",
+    "velocity pressure"
+  ],
+  "rows": [
+    [
+      "windward",
+      "all",
+      0.8,
+      "qz"
+    ],
+    [
+      "leeward",
+      "0–1",
+      -0.5,
+      "qh"
+    ],
+    [
+      "leeward",
+      2,
+      -0.3,
+      "qh"
+    ],
+    [
+      "leeward",
+      "≥4",
+      -0.2,
+      "qh"
+    ],
+    [
+      "side",
+      "all",
+      -0.7,
+      "qh"
+    ]
+  ],
+  "diagrams": [
+    "Gable and hip roof plan and section.",
+    "Monoslope plan with two wind orientations in elevation.",
+    "Mansard plan and elevation. The continuation treats the top horizontal and leeward inclined surfaces as leeward."
+  ],
+  "reconciled_grid": "layout/03/p0104-grid-01.json",
+  "grid_review": "Propagated the leeward qh heading across its three aspect-ratio rows.",
+  "verification": "Checked wall coefficients, dimensions and pressure arrows. Roof-specific coefficients are on page 105."
+}

@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    147.47665,
+    557.37093,
+    463.82164,
+    566.73293
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 2,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 10,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.M.1:at:pdf-1304-line-0010-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.M.1",
+  "official_reference_id": "bnbc:2020:p06:figure:6.M.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1304,
+  "raw_line_sha256": "4298ca35b206b9637cca3b85871ef51cef1c1c933daa9a759c7e8542968dad9c",
+  "raw_page": "raw/part-06/page-1304.json",
+  "raw_page_sha256": "86062027d2298c17ef9d5ec4ac6bac1f9c31178c7cdf3f727656b922ac028a34",
+  "raw_text": "Figure 6.M.1 Free standing stair geometry and forces and moments required",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1304-l0010-6b929af7b068.png",
+    "pdf_page": 1304,
+    "pixel_bbox": [
+      442,
+      713,
+      1392,
+      1701
+    ],
+    "pixels": [
+      950,
+      988
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "9e9bc4b11c1c03ce11776d1dda447a194cf34c8e55176496b57df84b2cb7e0f9",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    147.47665,
+    237.72,
+    463.82164,
+    566.73293
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:M:clause:M.1.1"
+  ],
+  "text_offset": 0
+}

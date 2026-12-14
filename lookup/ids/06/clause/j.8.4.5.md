@@ -1,0 +1,1 @@
+- [Critical section for shear shall be taken at a distance of 0.15 n for uniformly](../../../records/26/2663d11d94ac909feb84398ac7fad95ff9210a1c4e971387e0ab907bd2923769.json) · PDF 1253

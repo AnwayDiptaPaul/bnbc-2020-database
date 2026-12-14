@@ -1,0 +1,1 @@
+- [For anchors located in a region of a concrete member where analysis indicates](../../../records/d5/d5da0dee47210fe2a48f3176b13a3a96e05b82518dcb3fa0237ed17f58116ef3.json) · PDF 1291

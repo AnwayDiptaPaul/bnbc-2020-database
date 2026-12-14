@@ -1,0 +1,1 @@
+- [When an anchor is located in a region of a concrete member where analysis](../../../records/b2/b2ba955d38b85e767d808d71de4c838ba19768a4c2957d929c7b699043257fb3.json) · PDF 1282

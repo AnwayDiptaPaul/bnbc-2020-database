@@ -1,0 +1,36 @@
+- [3.1 · Scope](../records/b5/b578c5fec460ceef625c40fb68608abedca3c265b7c59caca7f9a18199f6b88c.json) · PDF 11
+- [3.2 · Terminology and Conceptual Definitions](../records/08/0802518c8e98d0a5458da214ef1648f852af2264b184cce8f1baa845eeb08134.json) · PDF 11
+- [3.2.1 · Conservation](../records/62/627e123272ce11d2fee7295ef6504f30c5bbf1e56816e7426503f27b68f9279b.json) · PDF 11
+- [3.2.2 · Restoration](../records/5e/5e876ad73afe0aaf9401076b31a591db5df7233d265d6bc561c1af085cc2e704.json) · PDF 11
+- [3.2.3 · Area Conservation/Historic Districts](../records/b1/b1fbdb2a5bd3bdd045815148033d416a3793e531ea3698a004ed1a3afa138d71.json) · PDF 11
+- [3.2.4 · Structures of Architectural Significance](../records/c5/c59442029e77e548c50f2ac79b212f747944c8654208f1f30067e6ecffa40a7e.json) · PDF 12
+- [3.3 · Aims of Conservation](../records/1e/1e1a279a8fbe9455576104c44740b9ffb1f2a05d3020886c60f3e371afebba70.json) · PDF 12
+- [3.3.1 · Conservation, rehabilitation and culturally sensitive adaptive reuse of urban,](../records/96/96aae504d1899c3f217e72c6716bb0d0e47506371becbbbd85a6f79080052b96.json) · PDF 12
+- [3.3.2 · In order to promote historical and cultural continuity and to encourage broad](../records/94/94d768d79308393c501df094af8f4d8955cae6e2365239a1c48871a06fc0398b.json) · PDF 12
+- [3.3.2(a) · In order to promote historical and cultural continuity and to encourage broad (a](../records/7d/7d43d9901077980a16afb61272b014e0f37e7b8b7f5d7d32a8946517105e8d59.json) · PDF 12
+- [3.3.2(b) · In order to promote historical and cultural continuity and to encourage broad (b](../records/8b/8bd32e249c031bd6729c2b54ad48b4adaf3189192d4b9862e9398a6708d15b99.json) · PDF 12
+- [3.3.2(c) · In order to promote historical and cultural continuity and to encourage broad (c](../records/0a/0a8296c6c0c929a0e759c8daba33eca338caf1fffd294d19adcdafda45d06797.json) · PDF 12
+- [3.3.2(d) · In order to promote historical and cultural continuity and to encourage broad (d](../records/37/37fb6685b84d91bf8d8b8aa8e3343222110cb1036deef2386b3ecdca5663ff55.json) · PDF 12
+- [3.3.2(e) · In order to promote historical and cultural continuity and to encourage broad (e](../records/a2/a214395c91be00a3f5d828b300cc505fdd535ba5d1008df3593b12d3c7b383ec.json) · PDF 12
+- [3.3.2(f) · In order to promote historical and cultural continuity and to encourage broad (f](../records/01/01f0680bc67856073057aa4cad933398def6874edff91ce11ec4702f6beac52b.json) · PDF 12
+- [3.4 · Objectives of Conservation](../records/23/232623ae28873b2813f8fce4574d10313a50a362b6ab6221ac89ebc7c04f029d.json) · PDF 12
+- [3.4(a) · Objectives of Conservation (a) · (a) Recognizing that historical and cultural he](../records/df/df81bd7373ef21b67d4d2246470bb50c2ca9c8964c0df931aac6a0571eb3e4ea.json) · PDF 12
+- [3.4(b) · Objectives of Conservation (b) · (b) Preserve the inherited historical settlemen](../records/13/13e3324d3871878418ec9e5d02b8dc8de0632528054d7f09170849d6e4354a11.json) · PDF 12
+- [3.4(c) · Objectives of Conservation (c) · (c) Provide adequate legal and financial suppor](../records/c6/c62ff333d4f29fc4c6e31ab0298c23aba059cc36562f8e74d33873ab584cd1ed.json) · PDF 12
+- [3.4(d) · Objectives of Conservation (d) · (d) Promote incentives for such conservation an](../records/8c/8ca855f31d449d59f1bafa331238ce8309548d8f6078848911d780f741ad628d.json) · PDF 12
+- [3.4(e) · Objectives of Conservation (e) · (e) Promote community based action for the cons](../records/b4/b408b1eb21015b8098dc469c05223b9973b320e42e8a7c947d2aaf1865e4f8c3.json) · PDF 12
+- [3.4(f) · Objectives of Conservation (f) · (f) Support public and private sector and commu](../records/f9/f9875e2a25de001b4efa0e82396685983bc6a85706c97cfb7c2a827f66be49e2.json) · PDF 12
+- [3.4(g) · Objectives of Conservation (g) · (g) Ensure the incorporation of environmental c](../records/c9/c9df6d9fe7c98f7291ddfa98dcb3c564767e4e3f9f28dd24aa470f7ad8c6cc85.json) · PDF 12
+- [3.4(h) · Objectives of Conservation (h) · (h) Take measures to reduce acid rain and other](../records/4a/4ad9f8d94de83c29fdbb36b074a8a430b7360224490fcb1bef7f8209697aa5f1.json) · PDF 12
+- [3.4(i) · Objectives of Conservation (i) · (i) Adopt human settlement planning policies, i](../records/c9/c968efaceeae26ea78446bb55e3d0f1e6a6a9f1fa3da6ba8af0a71f0e42966c0.json) · PDF 12
+- [3.4(j) · Objectives of Conservation (j) · (j) Ensure that the accessibility concerns of p](../records/dc/dca35aa25eee40e0b085c8e7342d9c6c0a4685cea13f9a73fcee6bab9324da8e.json) · PDF 12
+- [3.5 · Ethics of Conservation](../records/04/042a3b65727dbf692626469adefa824ee87b8c51d1f7ddf6e5b341c5ef4b6f82.json) · PDF 13
+- [3.5(a) · Ethics of Conservation (a) · (a) The condition of the building must be recorded ](../records/e6/e65d5ce34328c9a494e0004a6f7c2b14761a591ed89866739647407b0042858f.json) · PDF 13
+- [3.5(b) · Ethics of Conservation (b) · (b) Historic evidence must not be destroyed, falsif](../records/91/91986e62c93ac36a8a1742ad57db3d83d9daca232def1d2962f1b90c3c1c79bd.json) · PDF 13
+- [3.5(c) · Ethics of Conservation (c) · (c) Any intervention must be the minimum necessary.](../records/6c/6c8bc4f3710b1cfed493b22317675f069ca44dc1d0ce323207c920e7ca8b026e.json) · PDF 13
+- [3.5(d) · Ethics of Conservation (d) · (d) Any intervention must be governed by unswerving](../records/d8/d801a8b4dd5e8ad107076cdca543b4dc07c1fc3a90876fd8a6299cfcae343503.json) · PDF 13
+- [3.5(e) · Ethics of Conservation (e) · (e) All method and material used during treatment m](../records/c1/c11239cf49902d8df528780dc30b74de159cf762891868d0df304281373ce9dd.json) · PDF 13
+- [3.6 · Guidelines for Conservation](../records/0b/0b20ded707db7a4de42c7dd105c1daf1489f00d45f356e97c58d631e8fa52745.json) · PDF 14
+- [3.6(a) · Guidelines for Conservation (a) · (a) be reversible or repeatable, if technicall](../records/9f/9f414b2f7928e9dc15cc41173f9078cf5882efd7cb5c30c18638f56a5df4614a.json) · PDF 14
+- [3.6(b) · Guidelines for Conservation (b) · (b) not prejudice a future intervention whenev](../records/df/df8edcfd04eaaf5b3d951f6d4b01e3a08a0b92ff5b905d6cb45bda9ce29d00cf.json) · PDF 14
+- [3.6(c) · Guidelines for Conservation (c) · (c) not hinder the possibility of later access](../records/a5/a5c23232501f0dd01068d308da39458b13933b244892370c6d4fb292b57c84a0.json) · PDF 14

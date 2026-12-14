@@ -1,0 +1,1 @@
+- [Shear in Footings](../../../records/d0/d0555ac72560207d80fcf337f865fc73ca4f904666489852f498ddd0d0b0dcd6.json) · PDF 1255

@@ -1,0 +1,1 @@
+- [Span and Geometry](../../../records/d9/d98f18d706aea8bb311dfcd4479989993e61f92b17164fca537194fc7074f488.json) · PDF 1304

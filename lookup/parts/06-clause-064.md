@@ -1,0 +1,36 @@
+- [9.27 · Remedial Action](../records/10/107f1cf65f9f0f3e1ed7ed71cb328339d91349e471a47ec30a79068891217152.json) · PDF 711
+- [9.27.1 · General](../records/34/3491af0c3700f5dfe98886999c50e8de85950f526b4fd654247ff0b4a7334da9.json) · PDF 711
+- [9.27.2 · Selection of Remedial Action](../records/e4/e47a5a28b49db2e9c88334672adbce5d01d27aee5742067e961ba5650953f70d.json) · PDF 712
+- [9.27.3 · Repair](../records/ea/eabf7ea2fe5cfac5fae7fe6eb6bdadb5b1d8be48c4ba13875865d2ec43d10407.json) · PDF 712
+- [9.27.3.1 · General](../records/d3/d373930dc35ea34df5ea8d0ddf9a3b4a9df14e0c96b0fee1d272699b9f7effd1.json) · PDF 712
+- [9.27.3.2 · Preparation and execution](../records/5e/5ef0c7b35c2eb0e43a8c4768a7a58bc6b4ac605cc20dc3121489780052bbde96.json) · PDF 712
+- [9.27.3.3 · Methods and materials](../records/55/554b558e8c35ce5f81fd1a1e00e434c0a0f463298dfc2eed0354959cfca49bd5.json) · PDF 713
+- [9.27.4 · Strengthening](../records/3a/3a384878574d161df272444b3124bb9b66a1209a61be164eb44cd2de8b6bcd04.json) · PDF 713
+- [9.27.4.1 · General](../records/e1/e1e08511050319ff006e33443758cbf1aa0188636af62f29eb0b37f32e6ffbcb.json) · PDF 713
+- [9.27.4.2 · Preparation and execution](../records/dc/dc3ef89157b2210cfd20d4fdd8b3d189cfe8e65bc445203ffe5a6c69013685e9.json) · PDF 713
+- [9.27.4.3 · Methods and materials](../records/8b/8b3628b11e7d1d81c801b7c0ae804109a07641a487d7efa26524a4a2da7e1111.json) · PDF 714
+- [9.27.5 · Record](../records/06/06cf520c800d3f8fd5dd09a77f3aa4d9eeca0b5d9b5cfcf61c3f46c352321919.json) · PDF 714
+- [9.27.5.1 · General](../records/e7/e73aa9fdcafad3d880e9ed0cf6334618113e39107558cf1ae310735e40d695c5.json) · PDF 714
+- [9.27.5.2 · Preservation](../records/f9/f943bc8ac549eef61a57467ff6ef5529d3982016c667bf4f85720a93cb7ed494.json) · PDF 714
+- [9.27.5.3 · Method and item of recording](../records/77/77c811a02522f6cda5811b1a26de1a2bd966f99b635a092ff79c126be84cb45b.json) · PDF 714
+- [10.1 · General Provisions for Structural Steel Buildings and Structures](../records/4e/4ef317ad76b7a070ca1d8a1e0fe8387063a6908d473ed3482472d0e2de2c5dfc.json) · PDF 715
+- [10.1.1 · Scope](../records/18/18fc16e164015b18e2459266f5fe5368ab651d8c33a99560d65b65576b064422.json) · PDF 715
+- [10.1.1.1 · Low-seismic applications](../records/55/555787de259bdea5c17582cf8421779f0900905571f5125bb148e1147fdb745d.json) · PDF 715
+- [10.1.1.2 · High-seismic applications](../records/25/259b693ebda3dd94e880992c0937a807d6c93397b5e31946ac806fee77dfc48f.json) · PDF 715
+- [10.1.2 · Symbols, Glossary and Referenced Specifications, Codes and Standards](../records/43/4367baf239987e2d79ff0908be68111cd383800569d84ff1f1082d7f68473d2e.json) · PDF 715
+- [10.1.2.1 · Symbols](../records/13/13115aa20f030bd27458780d5be2829be748d732e143249e3fb38c87e5a2aa8f.json) · PDF 715
+- [10.1.2.2 · Definitions](../records/c5/c571ac7562aa6a67efc13e1431adf895ca4b149e6d98a02bcedfc6bcb40b2bd0.json) · PDF 743
+- [10.1.2.3 · Referenced specifications, codes and standards](../records/b2/b2d07aed95c2352b9ee8803557b8c275b222b222e4f18c25178d09bd3ff4ddbd.json) · PDF 767
+- [10.1.3 · Material](../records/95/95364c3dd3e831f3869fb41c7f2accda0d42d02827a626881362aba5fa9d7620.json) · PDF 771
+- [10.1.3.1 · Structural steel materials](../records/46/461c894a5b276d8506e82a67e539cfa6ed44de3133d009f07e1a06932714463a.json) · PDF 771
+- [10.1.3.2 · Steel castings and forgings](../records/37/3709629fc026770334f49ca33fb68c078723602d23b6ba85a6cd6e3b70dbf882.json) · PDF 772
+- [10.1.3.3 · Bolts, washers and nuts](../records/fa/fa28f6d98f633445105337d92a8774be7a672aae5af72aedadb885cccd6eea4b.json) · PDF 773
+- [10.1.3.4 · Anchor rods and threaded rods](../records/32/32465cc0a984be73b4f5f0cf453574a0b0d8ec655013485fa9eda1090c5165b0.json) · PDF 773
+- [10.1.3.5 · Filler metal and flux for welding](../records/7d/7dcd73b8aff293808152b4358fa85c82857cf2f3df3064def193d870246132ac.json) · PDF 773
+- [10.1.3.6 · Stud shear connectors](../records/00/00dc2bd17f51edbe1f5e8d6315c4322686556c361612062618cd0eab2734b0b7.json) · PDF 773
+- [10.1.4 · Structural Design Drawings and Specifications](../records/26/26b2d7eea1c640971b625e90438ac15ccde3f6e42c2ca0516631193f20fa5935.json) · PDF 773
+- [10.2 · General Design Requirements](../records/83/83f36fd9bcb96ebfe606d2dc967497d749a98372655f37dc3078800812284be7.json) · PDF 773
+- [10.2.1 · General Provisions](../records/e3/e3a43162b82a08efae9a1d8482d31127dc9f9ac7b7e194d7ef43ea28ece81786.json) · PDF 774
+- [10.2.2 · Loads and Load Combinations](../records/ea/eae8dc8eb7231e24334536b6ca8c6b77bc54c0dfc8fc35fb38a5f1c96e4aa500.json) · PDF 774
+- [10.2.3 · Design Basis](../records/68/68e519edca56517e27ddc31e2ea90dcb24070100e7ea3e1873db800bcdb52303.json) · PDF 774
+- [10.2.3.1 · Required strength](../records/e2/e247a72e1533645c56aa8824f8dc2f4dbeb526bd766df3e0e3cfe4ad19795040.json) · PDF 774

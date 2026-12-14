@@ -1,0 +1,42 @@
+# related-documents
+
+- [Internal and regional connector roads · সিংগাইর রোড · row 64](../records/0e/0ed111519cbabfea27288ca95e0bff35f5558d2bc217849d8e71dd04fcf8d9a1.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:64`
+- [Internal and regional connector roads · সিবু মার্কেট হাজীগঞ্জ রোড · row 147](../records/bf/bf75fd534002449a3a7157750c5d4571a4fe829ae4e87b1456743e3bbf308338.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:147`
+- [Internal and regional connector roads · সোনারগাঁও- জনপথ রোড · row 164](../records/c8/c813ca3a2b510c94ea826a47f1783fa621818b9b73e15f5ad69228f1aefdaf2d.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:164`
+- [Internal and regional connector roads · সোনারগাঁও- জনপথ রোড · row 165](../records/f5/f573f48d3b33fc41991496fd105bd4bf72d1b92231906bba45c9fef8d98a37cd.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:165`
+- [Internal and regional connector roads · হরিচারন রায় রোড, কেশব বেনারজি রোড · row 128](../records/0c/0c550f0672637a20199aba067e811c1211ff2547f982a701a9ba576c17f193fd.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:128`
+- [Internal and regional connector roads · হাটখোলা রোড · row 103](../records/9e/9e2610ae8edea7abbc0359e0b2391dbd03e4e57433b7f3eefb8dfeffab79bdbc.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:103`
+- [Internal and regional connector roads · হাটখোলা রোড · row 104](../records/21/2157e2ec7cad26c58ca69453d23cbb40af93c4ddc5d85151ab6becb751371bf6.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:104`
+- [Means of escape, discharge, signs and general restrictions](../records/3e/3eef6ed6e4e5783941d3fcf4a1e3aa421f1c5162267787a1da3e321083a78b40.json) · `related-dhaka-imarat-nirman-bidhimala-2008:appendix:1:topic:escape`
+- [Minimum clear ceiling height](../records/6e/6e0cdc4c80d845894361e2ab9a8d045e61e7360c94e2efc7fb0acf95a64016dd.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:58:topic:clear-height`
+- [Minimum habitable room dimensions](../records/ea/eaf7daf4c33e20ddf92c3ed73c4ff832047513505cc6a9d92116226107bf7f16.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:58:topic:habitable-room`
+- [Minimum kitchen dimensions and opening](../records/d7/d7c42354909c1ef171827fc440283bf4676d45271594acc00beefea6e9bd642f.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:58:topic:kitchen`
+- [Minimum stair dimensions, handrails and headroom](../records/e7/e7c79a896538b4a6e4342673600b2c5aa29a2d57dae72176cb0e1f94a71928db.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:58:topic:stair`
+- [Minimum toilet and bathroom dimensions by fixture combination](../records/47/47ef0ce7fa5ce2188c13ce3c571486e253d0dc9718dd916b5c7ff58f4e96770c.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:58:topic:toilet`
+- [Natural or mechanical light and ventilation](../records/40/409b94b68b3af22dbbdfa71c5f171433eed104bc7f5ab4a969ddf64fbf8b14b4.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:59:topic:light-ventilation`
+- [On-site waste collection and disposal](../records/ba/bacf8d85575857f91bc42aab6772bbacc4ac8eb5669ba7a3cedd07acbd5e1be8.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:59:topic:waste`
+- [Orange A 01 · Cattle farm, up to 10 head in towns or 25 in villages](../records/83/83a4bca77a8a670aee5d63833c90e96348373d223dffaff94103f4c2895ea6be.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-01`
+- [Orange A 02 · Poultry farm, up to 250 birds in towns or 1,000 in villages](../records/7c/7c727f5dd218e84317b2f6f83cf979cbd21f6577bdfc0de657fa9f6f6f8acfa4.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-02`
+- [Orange A 03 · Milling flour or rice, grinding turmeric or chilli, and grinding or breaking pulses, up to 20 horsepower](../records/a5/a57fa6d29aeb3ae7eec665feedbba226b4ec11efde594fd07c3fe9afd6831787.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-03`
+- [Orange A 04 · Textile weaving and handlooms](../records/f6/f66aa1dfdf08999dbdbe8c3c433f57d3b75191f1d7e45bc1784317255b6810ca.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-04`
+- [Orange A 05 · Shoes and leather goods, up to Tk 5 lakh capital](../records/d3/d35a32211a225e322995f2006423a041eabeb692fbd5d56d65b879bcef2c21e8.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-05`
+- [Orange A 06 · Sawmill or wood sawing](../records/3a/3a8041c131f7c0c5202091e3d1b87314b1fc7b048be237eaa65807153fec48c9.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-06`
+- [Orange A 07 · Wood, iron or aluminium furniture, up to Tk 5 lakh capital](../records/4f/4f5798e55a914308a06c495357f611867a48c2673927c289979b998fd655fc94.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-07`
+- [Orange A 08 · Printing press](../records/5b/5bac6b34b78e5d507fb025e02bfb774ee3543a2839889f38b211300b16fd393d.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-08`
+- [Orange A 09 · Plastic and rubber goods, excluding PVC](../records/be/bee9d80001b34f647febc45f1b5df3c6635606429ebef9c0a2c91451d63b5151.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-09`
+- [Orange A 10 · Restaurant](../records/29/2973af3fc01774666697f82e3ca15334d839ce651a9bac351691b632e2802d44.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-10`
+- [Orange A 11 · Cartons, boxes and printing or packaging](../records/8a/8a4ade53d6f064d92e158120a50b02bd5da637ae62b9a4dbf21a02ed61b291e5.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-11`
+- [Orange A 12 · Cinema hall](../records/00/00b3c006a15902e51d2ae0fc3a4a66dfd679aaadf126ba9c5274d42fd76e5d97.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-12`
+- [Orange A 13 · Dry cleaning](../records/5c/5c7a156d1691944e169d79600c268338ffc4be82ea4d8c2ce3483e3802bd9a45.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-13`
+- [Orange A 14 · Artificial leather goods, up to Tk 5 lakh capital](../records/29/29f4ad223c63f8e6eaa64484ff7ec6380b55655d01aac385083af934138b6342.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-14`
+- [Orange A 15 · Sporting goods](../records/c2/c2ad7909541f37b07fa2a6216e95ac92a145e6c729cff9031f336f07186daa98.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-15`
+- [Orange A 16 · Salt manufacture, up to Tk 10 lakh capital](../records/a0/a06f94f73652683753aebc0252d7556bd7f04ffc0ffa862d3994d22c06561168.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-16`
+- [Orange A 17 · Agricultural tools and equipment](../records/81/81514fa5535bccd7e2064d5c744aef01a656e812c8c429ba373e2054fafb54fd.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-17`
+- [Orange A 18 · Industrial tools and equipment](../records/cc/cc1dd4e5de21cd461554fbc8ff3630f7eb93854911ad89e1c46ce45455ab9f6b.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-18`
+- [Orange A 19 · Gold ornament manufacture](../records/7f/7f6d0043e5e85109d3fc74f61abd33649ea80951dacdf33ef883d2c7fbf0bf64.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-19`
+- [Orange A 20 · Pins](../records/09/090c6f1a125d43560c3263d43a64c8d212521a421310f2042707ab7467d8cfef.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-20`
+- [Orange A 21 · Eyeglass frames](../records/c2/c227c3d9b93c4e166cbf0643294a862d34a8a813bc24d0beabc2ec3e02195187.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-21`
+- [Orange A 22 · Combs](../records/fe/fe72f9b3b8c1b1a8c4e2e9949d2833dd9d14ae0df020d0a1b9d93506e0951256.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-22`
+- [Orange A 23 · Bell-metal and brass utensils and souvenirs](../records/9b/9b20e66a4a206ca7b9a53d369e466db369933ec9bf81f93218f40fe19d201b6c.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-23`
+- [Orange A 24 · Biscuits and bread factory, up to Tk 5 lakh capital](../records/91/91954ac35e38f9abcca0f6f27a39fd0d5b529c54373cee3f43995dd6c95778e1.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-24`
+- [Orange A 25 · Chocolate and lozenge factory, up to Tk 5 lakh capital](../records/64/64a77832b8d08d16a56ce8aa95510a5ee681c042a5ae5178fc5364baf3787038.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-25`

@@ -1,0 +1,36 @@
+- [3.12.3 · The width of a horizontal exit access door shall not be less than 1 m.](../records/83/8340cf14a964e1413034a2e78a1d0de3d327a6ed5afc66469410273666ed5079.json) · PDF 43
+- [3.12.4 · Changes in level in the elevation along the direction of the horizontal exit sha](../records/27/271d57690e2d884acd6ee00c1e1af8df9ba9b8f52e8500ca283cbda4479403c5.json) · PDF 43
+- [3.12.5 · Where the horizontal exit serves for only one side, fire door shall swing in alo](../records/af/afa94c5e60979e1986bf0206ccdffe3a24a9ad8a34bbe5f22f8066e5fab79ed3.json) · PDF 43
+- [3.12.6 · Horizontal exit relocates occupants to an area which is either a public space or](../records/f7/f7c2719615006c64caf17bbc22a208ba126220cd6ad0d446f26984dc38cfebcc.json) · PDF 43
+- [3.13 · Smoke Proof Enclosure](../records/64/64ce6be9a8aa6f87d9fee3cb525e5cbe723fd6cee237ba7c0b83e52fb23c40eb.json) · PDF 43
+- [3.13.1 · An interior stairway conforming to Sec 3.10 and having entry from an exterior](../records/68/683d5f12b217d47d2b4b7f880c4232669491bcededdcfe859074f1965fa823f5.json) · PDF 43
+- [3.13.2 · All exit stairways mentioned above shall be protected by a smoke proof](../records/04/04c96aafb9fe3eb1da05dd33c549e4d8dd0d519ae7ba25bf348bd9eb5a0c1a09.json) · PDF 43
+- [3.13.3 · There shall be provision to access enclosed stairways through vestibule or an](../records/00/00f270054b9a0b89dcdc877ba55dad4349801c7d4c85c00ca537ece5b734d66c.json) · PDF 44
+- [3.13.4 · The minimum fire resistance rating of the walls forming a smoke proof](../records/f6/f686822bc6075bdf2379cf4fec12037ab4b9b78b1acce34b207b35c869f777a1.json) · PDF 44
+- [3.13.5 · All doors in smoke proof enclosure and the vestibule shall be self-closing type](../records/6d/6da29c9a1a08370ccd0f21fd5a1c4d663d58a0b64dc0bc48389da2f14a97adcb.json) · PDF 44
+- [3.13.6 · The vestibule shall have adequate natural ventilation. Each vestibule shall have](../records/1a/1a1647ed88fdfba3c4ecae8e2d0783b00d4b14f08f3cf8bbb36d3f00700bb0bb.json) · PDF 44
+- [3.13.7 · If the enclosed staircase is windowless, mechanical ventilation shall be install](../records/f1/f1ebafa89a07ea54e6dcada773166d9a077d40652c221d62b662e68ebcb659de.json) · PDF 44
+- [3.14 · Number of Exits](../records/4a/4ac8c28c7c7a2e2a36d6a2e1b251c01c7908144053477b10152e98cd8c105eb5.json) · PDF 44
+- [3.14.1 · The number of exits shall be determined as per provisions of Sec 3.6, Tables](../records/b6/b65877f0a88121edc200aab70c4e1c993e46ca69fe66d19b37e3c4c543eb029c.json) · PDF 44
+- [3.14.2 · Total required widths of exits shall be calculated as per provisions of the Tabl](../records/85/85c6b2426ce80e65a08074d73ea355dd270dfcb56e49b241798b71429a2bb671.json) · PDF 44
+- [3.14.3 · High rise buildings having a floor area larger than 500 m2 on each floor used as](../records/79/79eaa646be1f46e2073afe2b972dc735a7c98c624c41cd37a1f53430f5063ae0.json) · PDF 45
+- [3.14.4 · Where two accessible means of egress are required, the exits serving such means](../records/bf/bf806bf471a4e20100480d093aba08b0580aa545a9c284d9eeefa2a4be885520.json) · PDF 45
+- [3.15 · Travel Path](../records/05/05e51bfc860d47aa0fd57d69299925bba2ea257d50a7a5fa53f1081f2ffef9b8.json) · PDF 45
+- [3.15.1 · Travel path shall be measured along the center line of a natural and unobstructe](../records/f8/f80cfe6c23afa1a4e9649b0696f767e54e1105cc00d98fad932e5887b5a90d9c.json) · PDF 45
+- [3.15.2 · Occupant load and components of exits shall be arranged in such a manner that](../records/d9/d93f325e6df56908f4893f185e66137d2e759b7279550df757eee5a44215dc94.json) · PDF 45
+- [3.15.3 · Unit width shall be 560 mm and fraction of unit width less than 280 mm shall](../records/24/246a42da4b794b8501f0f99ead1cd8d338893290c0a18d1f3b38f1e739570b5d.json) · PDF 45
+- [3.15.4 · Capacity of exits shall be measured in unit of width of 560 mm and the number](../records/3d/3d599366e77079d261bdf84012cedb4ebaa320cdd4f6ad0c67f175970221d81e.json) · PDF 45
+- [3.15.5 · Wherever more than one exit required in a room or in any floor they shall be](../records/d2/d2a90ddb45703fcdbc3fc9206010f7d024457a8eb52a90eed1ed77b577c2c433.json) · PDF 45
+- [3.16 · Means of Exit Signs and Illumination](../records/1b/1bae5eec3902fcf872037a2ff64d95982d21367bd33daf0808d68001e342c8cd.json) · PDF 45
+- [3.16.1 · All required means of exit or exit access in buildings or areas requiring more](../records/23/239bccbe6cdf04ecfde580ee987a18d145cd41be30c7aee75141a390f3c54c15.json) · PDF 45
+- [3.16.1.1 · Location: Exit signs shall be installed at stair enclosure doors, horizontal exi](../records/cf/cf822620283d46387db44c5310a0a6920ab1909c23f5a39a4a805eec002e7901.json) · PDF 46
+- [3.16.1.2 · Graphics: The color and design of lettering, arrows and other symbols on exit](../records/29/29fc261e8090c22512acad475692cb4680153f347b9cd9a8d424a58112e8296b.json) · PDF 47
+- [3.16.1.3 · Illumination: Signs shall be internally or externally illuminated by two electri](../records/68/687984ab18428ace26e5c46f99af447dc3a1bc2034feb3e696ed080678f3a03c.json) · PDF 47
+- [3.16.1.4 · Source of Power: Supply of power to one of the lamps for exit signs shall be](../records/52/527cc721875d6f88fb2821a6455098da89bf69bd6f169a1a0707db52245bf0f7.json) · PDF 47
+- [3.16.1.5 · Floor-level Exit Signs: For floor-level exit signs additional approved low-level](../records/5c/5c99e396f442fd917b3614e192111e7d77dc1d214c3c551ea727d15c224eb919.json) · PDF 47
+- [3.16.2 · Amusement Building Exit Marking: Approved exit direction marking and exit](../records/5f/5f8b4f06e81715802e23ff5690874449eba40f7a58cfeeca9c54b5b188797d10.json) · PDF 47
+- [3.16.3 · All exit signs shall be illuminated while in use at night, or during dark period](../records/2e/2e0e78853fceff62fdd024c3c1528977c653f8fba0a99a72229aff0d53d6b17f.json) · PDF 47
+- [3.16.4 · The means of exit and exit access in buildings requiring more than one exit shal](../records/b7/b7fb980ca182d999e3e5c5bbdd666d6d15c932964df47eab220255b80e03f5f3.json) · PDF 47
+- [4.1 · Scope](../records/ec/ece597f8474941bb24114f572d074bd997822fe8bceaf1292ddc2c3e08e00323.json) · PDF 48
+- [4.1.1 · Extinguishing agents can be water, dry sand, ash, inert gas, dry chemical, and](../records/23/230bed3257ba0031aa6988fd0de9c49cbbd277336a977fe2629c3a7a9519b6b3.json) · PDF 48
+- [4.1.2 · The gaseous system shall be only used where water or foam cannot be used for](../records/ad/ade3ec651a232566d01efc07eb70210022b0c2ee315e38d634e1e047b0953cc3.json) · PDF 48

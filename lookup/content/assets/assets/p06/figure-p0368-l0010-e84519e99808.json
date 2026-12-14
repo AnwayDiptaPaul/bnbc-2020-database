@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    125.9999,
+    634.1907,
+    460.01101,
+    644.7507
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 10,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.4.1:at:pdf-0368-line-0010-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.4.1",
+  "official_reference_id": "bnbc:2020:p06:figure:6.4.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 368,
+  "raw_line_sha256": "6b50bf6459057eb747714ac06e80d13b5b7addfda299bc004228b39bec4f053f",
+  "raw_page": "raw/part-06/page-0368.json",
+  "raw_page_sha256": "fb9d47fff541c60ba30989081e2ecf78517771c7e55122c51edcabdefa9ab949",
+  "raw_text": "Figure 6.4.1 Some typical configurations for small and large trusses in Bamboo",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0368-l0010-e84519e99808.png",
+    "pdf_page": 368,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "a297be1af0968348f1b42c7c081b43e2b9fb496e230e20ca55fd2148e756d965",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:4:clause:4.7.1.6"
+  ],
+  "text_offset": 0
+}

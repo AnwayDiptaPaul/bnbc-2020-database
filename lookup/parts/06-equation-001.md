@@ -1,0 +1,36 @@
+- [6.1.1 · Storey overturning moment from lateral forces](../records/8f/8f641cdc9c9a2f798fe3a7a72202563e0614ab6701774cc18f867d72d18703bf.json) · PDF 32
+- [6.2.1 · Reduced floor live load](../records/06/06ac72e7a847a8d1c2bec58564f28c6b6d892b390d58e632fa72d87cd9b12d29.json) · PDF 75
+- [6.2.2 · Reduced roof live load for ordinary roofs](../records/6b/6b0c55b59d8ffa5d1de2ff9e148ac1e82a771e54660db432d3d49370d5e7ca3e.json) · PDF 77
+- [6.2.3 · Simplified wind pressure for the main wind-force resisting system](../records/d7/d7937ffb4b8cff0f2cece3efc884e43a895867ec246535e8ac36b13cd441f344.json) · PDF 80
+- [6.2.4 · Simplified wind pressure for components and cladding](../records/11/1176acc459622e9387eb30323d6fd2b70d96ef4f5d10a53ef52ad6747379de60.json) · PDF 80
+- [6.2.5 · Wind topographic factor](../records/a9/a92ca381ae9f565ed97968c0ec1619654ebbfa815085a97242bd470d9dfceda1.json) · PDF 86
+- [6.2.6 · Gust-effect factor for rigid structures](../records/a4/a459b51e081ea51feebd2e99cb7153d3b3ef27672233d7cbf16eec1390ff13dd.json) · PDF 86
+- [6.2.7 · Wind turbulence intensity at equivalent height](../records/7f/7fe0303b4568642e838767ded84fbf079286106703448a6f5ae0cb1230592e6c.json) · PDF 86
+- [6.2.8 · Background wind response factor](../records/38/383b83414ffa82299ca509743f30da1cd3d093d210b7e27bb5df0c971b4b6652.json) · PDF 87
+- [6.2.9 · Wind turbulence integral length scale](../records/d6/d64b746807d2f011271a11cfa281d2c8bf3019cf9c36948d652abd8953a3ce8c.json) · PDF 87
+- [6.2.10 · Gust-effect factor for flexible structures](../records/34/3445eee9af3a92f5a7919fec91468bd163fbfa41ad80a79eff4f834115888816.json) · PDF 87
+- [6.2.11 · Resonant peak factor for wind gust effects](../records/de/de3e5388bd1c77b830ddbef0217cf2d3db6a6d04e8fddbfdec3d723048c7964d.json) · PDF 87
+- [6.2.12 · Resonant wind response factor](../records/93/9325bbe7af6ce3867b98ce18ffc9e9c3b6b6ddb66bff875ec049b1cda863758b.json) · PDF 87
+- [6.2.13 · Resonant factor as a function of reduced frequency](../records/92/923d078fefe6b5bb7ec9a1543a828c163b96c6df7198ec4c46cad98986f30bd3.json) · PDF 87
+- [6.2.14 · Reduced frequency for resonant wind response](../records/dc/dce6047c0c92185925ec28a8dfdcb2d203b89b5b22d529f6de2fb513a2ba9fb3.json) · PDF 87
+- [6.2.15a · Directional resonant wind factor for positive eta](../records/6c/6cac345458648fb3b1789e87897b2b8f7f6d987e32178ee130ff4234edfc1858.json) · PDF 87
+- [6.2.15b · Directional resonant wind factor at zero eta](../records/86/865a3d261f0f571361d776e5c5ca7305a8955e677afe63ce4bdb93df2907db75.json) · PDF 87
+- [6.2.16 · Mean hourly wind speed at equivalent height](../records/ec/ec21b774942a88926df42ce60e9ab565c3061573baee1f0fd81641ffb93cc79a.json) · PDF 87
+- [6.2.17 · Wind velocity pressure at height z](../records/4a/4a8ef4b0a0e6f1404edcf99005e9c8cdc8c66e4b241cfa1bce56fbcb8ce971cc.json) · PDF 89
+- [6.2.18 · Internal pressure reduction for a large unpartitioned building](../records/b6/b60f4cf6a6feff7d4607592daae9fb6c39390bc353598fb596b741037e1aa653.json) · PDF 89
+- [6.2.19 · MWFRS wind pressure for rigid buildings](../records/4d/4d1acb016a3c5f80992f6ac4ba46f6814b4b66d06c1034d455049c425ec7030a.json) · PDF 90
+- [6.2.20 · Alternative MWFRS wind pressure for low-rise buildings](../records/12/127e6ffe2e79e0a323f40ee197e9fb448888eff18618c2b97b90a7f77cb23114.json) · PDF 91
+- [6.2.21 · MWFRS wind pressure for flexible buildings](../records/d1/d1e9e9f6441c3b45126c321cc9f0f9bcb130e4a95122246d4ea70801c91894e5.json) · PDF 91
+- [6.2.22 · Parapet wind pressure on the main resisting system](../records/25/250ab109f027b99b561f5fe9c412aa4dc93f0ed2215c93c105016ed8fe4d99ff.json) · PDF 91
+- [6.2.23 · Wind-load eccentricity for flexible structures](../records/91/91096f636279a27b3ec5186f92e092bf6a0e563ab1c96a3fa36268c11923dd72.json) · PDF 92
+- [6.2.24 · Wind pressure on cladding for low-rise buildings](../records/33/3327948ae471bf7a5c0042078e85a6f7486f309c6035565d962759f3e11535f8.json) · PDF 93
+- [6.2.25 · Wind pressure on cladding above 18.3 metres](../records/75/75e7e667133583099749a35f24808be65e39cb8d748ff931426a56f773bbabba.json) · PDF 93
+- [6.2.26 · Wind pressure on parapet components and cladding](../records/91/913c1f83769fc166a7f892391815fc2a4fe8990d6a2fbfc7d48603c48049c39d.json) · PDF 94
+- [6.2.27 · Wind pressure on the main system of an open roof](../records/10/10ef04d9e72d6714f8e7c43b8645652981101ccb03954ae0f4f31f25e1ecd69f.json) · PDF 95
+- [6.2.28 · Wind pressure on components and cladding of an open roof](../records/ec/ec39bf2377c4aa306bc2f85275f404453a22fdb527cb54c44fce3bc2d3f06e8f.json) · PDF 95
+- [6.2.29 · Design wind force on solid freestanding walls and signs](../records/ff/ff388ba2e9836b4e32422e9a39a9b3c73b71f4fc2a43440a65bec4e4452dd33b.json) · PDF 95
+- [6.2.30 · Design wind force on other structures](../records/11/116b653ee8bebe2816c8c5dd151d6114b1d5d9e015338ee70352fe148730a137.json) · PDF 96
+- [6.2.31 · Average shear-wave velocity for seismic site classification](../records/a9/a9d51d6bddaee99dccc3ecdbca270347ff703feef83a55bcfc30af23862e28ea.json) · PDF 141
+- [6.2.32 · Average field penetration value for seismic site classification](../records/35/35ba390eea61b5950706030c682d44639785b9c198e69c96006eac03d054d416.json) · PDF 141
+- [6.2.33 · Average undrained shear strength of cohesive layers](../records/58/58abac8998b2a8478ac2b5dab03b773659269ba56ef22aebc8e39adcb369dee0.json) · PDF 141
+- [6.2.34 · Design spectral acceleration](../records/a9/a9c59c6e363b2360086123e22d6e9e2a693794c08684e9b9b405aa6aec34e8a5.json) · PDF 145

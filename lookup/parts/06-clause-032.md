@@ -1,0 +1,36 @@
+- [6.4.3.6.7 · Only the center three-fourths of the inclined portion of any longitudinal](../records/9d/9d2399b89190a468a279a455e03344e60cdca1ca21aab013ff7b45239c1394e6.json) · PDF 459
+- [6.4.3.6.8 · Where more than one type of shear reinforcement is used to reinforce](../records/14/14f8c78d39498e9f1aed263e464f46aa92163d6ad14d8cbedcb82229affe26eb.json) · PDF 459
+- [6.4.3.6.9 · V s shall not be taken greater than 0.66 fc dwd.](../records/7e/7e7245f015619e0610a1da9f1247b1acab738aa2f9df9a234dbadce71c8aed31.json) · PDF 459
+- [6.4.4 · Design for Torsion](../records/a8/a849b9fa5cce269b88f6b5fa1eefe594fc12cbfe3bccbb0653413069c766d93c.json) · PDF 459
+- [6.4.4.1 · Threshold torsion](../records/23/233a7b97619e03e444265ba62fd22be20aeddb1511cf3eeb5011544f9ea91ccb.json) · PDF 459
+- [6.4.4.1.1 · For members cast monolithically with a slab and for isolated members](../records/e8/e8327f451e74e46d838c41bc8400a2cf02944b16343c7bcb90b5b9c068d06579.json) · PDF 460
+- [6.4.4.2 · Evaluation of factored torsional moment](../records/6b/6bbf8d19c82188cbbe5ea5334501585593b1c2068c3c834a8d8c7efa057a4cfb.json) · PDF 460
+- [6.4.4.2.1 · If the factored torsional moment, T , in a member is required to](../records/27/27f5fef7376be3be1d4348df2ea4f1e615c3bcc31203dca7e7871aaa26235806.json) · PDF 460
+- [6.4.4.2.2 · In a statically indeterminate structure where reduction of the torsional](../records/88/88c641abbdd9b335fae3296ed3a879ccd4a2d7cbd209ae3b64d8d6e8bf9c58e9.json) · PDF 460
+- [6.4.4.2.3 · It shall be permitted to take the torsional loading from a slab as](../records/6d/6d5e81f2d2f7e81761c347afc37f187d4d95f205bbe5bd4a46e131ca196e9785.json) · PDF 461
+- [6.4.4.2.4 · Sections located closer than a distance d from the face of a support shall](../records/67/67abd1c0828f221ef6ce0407f386add8cdc498e123d00c27e57d465472022dd0.json) · PDF 461
+- [6.4.4.3 · Torsional moment strength](../records/0c/0c15eabf75842d05d96b0e1082ebc2a448a0b15097d01704503d28697ac9d795.json) · PDF 461
+- [6.4.4.3.1 · The cross-sectional dimensions shall be such that:](../records/e0/e0606faf2c7e13f0e1ce6997aedbea049f6064d5797068d4af2190e5cd22dc8b.json) · PDF 461
+- [6.4.4.3.2 · If the wall thickness varies around the perimeter of a hollow section,](../records/f0/f059efeecb75aa7f8fd98f79f48826048df7047af71779aabd263466ed6f3f2e.json) · PDF 461
+- [6.4.4.3.3 · If the wall thickness is less thanA / p , the second term in Eq. 6.4.14](../records/bb/bb6753f30be6ef16aa98157f21d151c15d58778e7f7cc53f2a5f79e9438cb16b.json) · PDF 462
+- [6.4.4.3.4 · The values of f and f used for design of torsional reinforcement](../records/0e/0e52195ec94dfc417a9e91cf46d74e43be1ce5e89468204774e183e3b283c122.json) · PDF 462
+- [6.4.4.3.5 · Where T exceeds the threshold torsion, design of the cross section](../records/f5/f5067b05c9875d3fa8694093ec6b90aa543e09385d78729a39c709a0b640f4f6.json) · PDF 462
+- [6.4.4.3.6 · T shall be computed by](../records/5f/5fc8b2f8766c932bc66cf086b946af9b4151c0e231d2428407506c9aee1bf212.json) · PDF 462
+- [6.4.4.3.7 · The additional area of longitudinal reinforcement to resist torsion, A ,](../records/83/83b78eeb97a3cac82a2ed0c89295a5382e7783fa052a0cf951a8461fad0b76fd.json) · PDF 462
+- [6.4.4.3.8 · Reinforcement required for torsion shall be added to that required for](../records/f5/f51992723fbc64a07e7a6aac0056d032fdc0c2b124ae725d4df1032a80277015.json) · PDF 462
+- [6.4.4.3.9 · It shall be permitted to reduce the area of longitudinal torsion](../records/c0/c043cebe71aec2587985e11fe9de6b2550197ff6cac521dcea412c47e59a1600.json) · PDF 462
+- [6.4.4.4 · Details of torsional reinforcement](../records/ac/ac514f4da3082415576fcafc4c81285feddbd588116d9862c584c856e539081a.json) · PDF 463
+- [6.4.4.4.1 · Torsion reinforcement shall consist of longitudinal bars or tendons and](../records/cc/cc023479ee8f504c400dc072f53ec8e3ea9530489790987a54f07b267cb5eef9.json) · PDF 463
+- [6.4.4.4.2 · Transverse torsional reinforcement shall be anchored by one of the](../records/45/45a7f6ec43caed1a3d709ef16d9856b9ae1ab05aae6bdae58c86521706b40d2b.json) · PDF 463
+- [6.4.4.4.3 · Longitudinal torsion reinforcement shall be developed at both ends.](../records/90/90e8d4026a6dceb2ba189782151fd0f7a95a99dd748f7f9d7d26f77bb2b0f21e.json) · PDF 463
+- [6.4.4.4.4 · For hollow sections in torsion, the distance from the centerline of the](../records/4d/4d638861d6bd8e54d810425c282b2c05b8889f710877a88cea8f4b4bf5529f86.json) · PDF 463
+- [6.4.4.5 · Minimum torsion reinforcement](../records/97/97c975a19cc71dfd5830bde94417cc8153222ba15a8b52eaa1e541d995429cd3.json) · PDF 463
+- [6.4.4.5.1 · A minimum area of torsional reinforcement shall be provided in all](../records/6a/6aeb2d8f650b3c97637d9d238157c4db0a833fbab309e95496810fea62e6bc4c.json) · PDF 463
+- [6.4.4.5.2 · Where torsional reinforcement is required by Sec 6.4.4.5.1, the](../records/b3/b38271ea64f34021796060d983001b786dc32abecf1a5ffbe83f01ad9e379b10.json) · PDF 463
+- [6.4.4.5.3 · Where torsional reinforcement is required by Sec 6.4.4.5.1, the](../records/90/901e2ad90cb5a5f6dcfd8ea92241172b4d3d5054f06b40409074e577a19e9cdb.json) · PDF 463
+- [6.4.4.6 · Spacing of torsion reinforcement](../records/8d/8d988e964590046781b6332526c09cb671adc2767d19a87159884088953bfacc.json) · PDF 463
+- [6.4.4.6.1 · The spacing of transverse torsion reinforcement shall not exceed the](../records/aa/aa00758c0b13448561941d8911752c3d6c8b56a76da7f85851be7c7f03a9e4de.json) · PDF 464
+- [6.4.4.6.2 · The longitudinal reinforcement required for torsion shall be distributed](../records/90/9021359a82294f8d470b7d2363b4eb4ed91ec9854f81be8de68733099c2f85b1.json) · PDF 464
+- [6.4.4.6.3 · Torsional reinforcement shall be provided for a distance of at least](../records/c5/c5e0f2630ec6412b49598e6a6e91226907b236a2a3dad5e4de4dfe3b052144a3.json) · PDF 464
+- [6.4.5 · Shear-Friction](../records/dd/dd31d35c3c1e96a3885bf1951dfd750ebddcb4fdb3792eb61793ca17f17f26a5.json) · PDF 464
+- [6.4.5.1 · Application of provisions of Sec 6.4.5 shall be for cases where it is](../records/95/95a48bc722309c8109c146f264b7b4cea4236c1d120e1e92580bf2f99a3a2cc7.json) · PDF 464

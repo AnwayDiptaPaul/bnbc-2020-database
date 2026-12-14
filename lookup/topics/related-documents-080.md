@@ -1,0 +1,42 @@
+# related-documents
+
+- [5.3.9.3 উপাদান 03: খাল খনন ও বর্ধিতকরণ এবং খালের উভয় পার্শ্বের বাঁ ধ উন্নয়ন](../records/01/01ac7920369e98cff46fc96e542c131169bd7ecf2752c2f40f20b34e8f636c31.json) · `dap:2022-2035:v1:pdf:0288`
+- [5.3.9.3 উপাদান 03: খাল খনন ও বর্ধিতকরণ এবং খালের উভয় পার্শ্বের বাঁ ধ উন্নয়ন](../records/00/0046fdea3b95793dc1b74e9137d1ad1acca411b0a4c87aa3bd912f8c72e81160.json) · `dap:2022-2035:v1:pdf:0288:region:000`
+- [5.3.9.4 উপাদান 04: ন�ৌকাঘাট](../records/08/08977ab21236c789ff99d2083441a01c6a2cea3d0d8ff40a6f176772fdf85df8.json) · `dap:2022-2035:v1:pdf:0288:region:003`
+- [5.3.9.5 উপাদান 05: এম্ফিথিয়েটার](../records/61/61d944b1b0c319caf4ebd1b4aacfd8d639aa4b27a824041a7754dee9221825a9.json) · `dap:2022-2035:v1:pdf:0289`
+- [5.3.9.5 উপাদান 05: এম্ফিথিয়েটার](../records/50/503a14601e80ea01a17401ca82036db99c83083ce6ea962ab34979b35d69383b.json) · `dap:2022-2035:v1:pdf:0289:region:000`
+- [5.3.9.6 উপাদান 06: হাঁ টাপথ/ ফু টপাত, সাইকেল পথ/ সাইকেল লেন ও ব্রিজ](../records/f4/f454c0a248133cda4e8a9857f998bd25d9ff1d463f93add4682439542412dc4a.json) · `dap:2022-2035:v1:pdf:0289:region:011`
+- [5.3.9.7 উপাদান 07: সবু জায়ন](../records/91/916aa7fe56dddccd4c42a5d5afa00b49e3b5755017691b219fe95f312a5e8f69.json) · `dap:2022-2035:v1:pdf:0290:region:002`
+- [5.4 বেগুনবাড়ি (রামপু রা) খালের উন্নয়ন প্রস্তাব](../records/21/211206534485b1297fdd50e7373e4183444e99c3fc9767a80f3f2d6beb967a64.json) · `dap:2022-2035:v1:pdf:0292`
+- [5.4 বেগুনবাড়ি (রামপু রা) খালের উন্নয়ন প্রস্তাব](../records/e8/e8993fbb69c6330b6f15be1a8666f972c357b6ed7bbf0053c3e7c2094e166164.json) · `dap:2022-2035:v1:pdf:0292:region:000`
+- [5.4.1 জ�োন-1 গবেষণা কেন্দ্র ও ব�োটানিক্যাল গার্ডেন](../records/fe/fe9f02f7a51881f401c7318de213d288dd8de72e8ad17a931670d073abf7916b.json) · `dap:2022-2035:v1:pdf:0293`
+- [5.4.1 জ�োন-1 গবেষণা কেন্দ্র ও ব�োটানিক্যাল গার্ডেন](../records/7e/7e0ff0df615eab2ec4b8ae3ec46fff56bd11ccbd6eaad49fc3b6e5ee4fcbfb38.json) · `dap:2022-2035:v1:pdf:0293:region:000`
+- [5.4.2 জ�োন-2 অ্যাম্ফিথিয়েটার এবং এর ব্যবহার (Multiple Use)](../records/03/036803343bb54e489ddf8fdd2f506c9583c1f82b8c73ad3e553d99067d25eecc.json) · `dap:2022-2035:v1:pdf:0293:region:009`
+- [5.4.3 জ�োন-04 মাল্টিম�োডাল টার্মিনাল](../records/99/9960ed49c1e083ccb4b1e4d000ce8d07154e76beec664db55e99343db79d3b86.json) · `dap:2022-2035:v1:pdf:0295`
+- [5.4.3 জ�োন-04 মাল্টিম�োডাল টার্মিনাল](../records/ac/ac40afb786418946321b461dfbb06e484397c0b1f46a84a8010d991ceda45ecf.json) · `dap:2022-2035:v1:pdf:0295:region:000`
+- [5.5 ঢাকা দক্ষিণ সিটি করপ�োরেশনের (ডিএসসিসি) সম্প্রসারিত এলাকার উন্নয়ন পরিকল্পনা](../records/4b/4b5013d14eb8b6880ed6b8a43c2929994cf9ef0cd9f47397cd5fd194bd7e97dc.json) · `dap:2022-2035:v1:pdf:0295:region:021`
+- [6.0 বিষয়/খাতভিত্তিক কর্ম-পরিকল্পনা](../records/26/26e12deaea77af5230e018b14e8e82cb5b05b2ece81c313180d29b606fd155c9.json) · `dap:2022-2035:v1:pdf:0039`
+- [6.0 বিষয়/খাতভিত্তিক কর্ম-পরিকল্পনা](../records/c7/c7b3c61ceaf6c833f89fe5350d9d30ce27c89de59a22cdd3e38b58e139400098.json) · `dap:2022-2035:v1:pdf:0039:region:000`
+- [6.1 নাগরিক ও সামাজিক সু বিধাদি](../records/27/275cb74a0245ac8c214c365ac80582f6e14980f88738210dc66c8cee9d9b1392.json) · `dap:2022-2035:v1:pdf:0304`
+- [6.1 নাগরিক ও সামাজিক সু বিধাদি](../records/d0/d0932ec4cb2556581ed7ef3b39782d290b9eff768c5116de6f40ef06999f532f.json) · `dap:2022-2035:v1:pdf:0304:region:000`
+- [6.1.1 শিক্ষা ও স্বাস্থ্য](../records/18/181103ec4e57194a6932b5e30c2d8aa4b241b9683372bb5483d7a53b9a9f45aa.json) · `dap:2022-2035:v1:pdf:0306`
+- [6.1.1 শিক্ষা ও স্বাস্থ্য](../records/59/59039ade05d96da90d6c4f984467be047244dd3ba15ac5cceb37121aaede5771.json) · `dap:2022-2035:v1:pdf:0306:region:000`
+- [6.1.1.1 · 6.1.1.1 শিক্ষাগত সু য�োগ-সু বিধার জন্য সাধারণ বিবেচনা](../records/f3/f353b235827639f695ccc4d5c8c583cca21dcc90cf14c8e5957b4c69d428c4bb.json) · `dap:2022-2035:v1:pdf:0306:region:004:native-heading:000`
+- [6.1.1.1 · ক) বিদ্যালয়ভিত্তিক (School District) অঞ্চলের ধারণা](../records/06/06a19c10e62a5b9a5367c2ae60319a7e97598615993679ed5151ebe2900a2320.json) · `dap:2022-2035:v1:pdf:0306:region:004:native-heading:007`
+- [6.1.1.1 · কর্মপদ্ধতি:](../records/ad/ad9125ad7635eb52378abe03e18f8cd9e8da287175946d1a4ee9b9b50a3bdc1d.json) · `dap:2022-2035:v1:pdf:0306:region:004:native-heading:020`
+- [6.1.1.1 · কর্মপদ্ধতিঃ](../records/dc/dc25fc3cb17d8fa5a5b7389c25efb6c9115fa3266ba087baf4952a63df4343c8.json) · `dap:2022-2035:v1:pdf:0306:region:004:native-heading:076`
+- [6.1.1.1 · ঢাকা কেন্দ্রীয় এলাকা](../records/51/5163ad2f4f9bd1ccd84670644f01a230b9535a4edb581d3684a241aab3ae316d.json) · `dap:2022-2035:v1:pdf:0306:region:004:native-heading:062`
+- [6.1.1.1 · প্রস্তাব:](../records/42/424b55238e05f3b21f7a979af0d29e2c41d5d2bd3f29aa1b2c5e3537ebd2ecfc.json) · `dap:2022-2035:v1:pdf:0306:region:004:native-heading:057`
+- [6.1.1.1 · প্রস্তাব:](../records/57/57a85f6f6996cb477319f934614faab17362094eeab3e3c7969b37959f8d016c.json) · `dap:2022-2035:v1:pdf:0306:region:004:native-heading:083`
+- [6.1.1.1 · বর্ধিষ্ণু নগর এলাকা (ঢাকা) ও বর্ধিষ্ণু নগর এলাকা (বহিঃস্থ নগর এলাকা)](../records/0f/0f6617b7bf442e52864afb8a0247852f615dd49377e42460a87db7c0b72522a3.json) · `dap:2022-2035:v1:pdf:0306:region:004:native-heading:065`
+- [6.1.1.1 · বহিঃস্থ নগর এলাকা](../records/31/31698147bd40cea689fb43024790645840a909f10c3974adae73b6eb052c1b11.json) · `dap:2022-2035:v1:pdf:0306:region:004:native-heading:068`
+- [6.1.1.1 · বহিঃস্থ নগর এলাকার জন্য প্রস্তাবিত বিদ্যালয়ের নকশার হিসাব:](../records/1d/1de3a793250035a209f8c84301fdb40de7bb896cc16bbc2fee78001a220a00a1.json) · `dap:2022-2035:v1:pdf:0306:region:004:native-heading:070`
+- [6.1.1.1 শিক্ষাগত সু য�োগ-সু বিধার জন্য সাধারণ বিবেচনা](../records/db/dbb6e503ebc794cbc7e935ceea9369cf403bce9d1600046d35e87e95e9103fca.json) · `dap:2022-2035:v1:pdf:0306:region:004`
+- [6.1.1.2 স্বাস্থ্যসেবা উন্নয়ন পরিকল্পনা](../records/84/84bc29773f250c489421f56dc580a74eab484a5b89605ca8a890d6ce3772f960.json) · `dap:2022-2035:v1:pdf:0316`
+- [6.1.1.2 স্বাস্থ্যসেবা উন্নয়ন পরিকল্পনা](../records/22/22125b9dccc776cdc4fa87d570f50dc5b781da7d49305a489fe6aaec65d4d1a7.json) · `dap:2022-2035:v1:pdf:0316:region:001`
+- [6.1.1.3 কমিউনিটি সেন্টার](../records/ca/ca9fe03b107c86c50395bc2cb199bb8a7aba3cb127b182cd23463835565a0cc0.json) · `dap:2022-2035:v1:pdf:0317`
+- [6.1.1.3 কমিউনিটি সেন্টার](../records/aa/aa5af34a2f47beaef49d498014174553d843c9e22a540730dfbf24d63a946885.json) · `dap:2022-2035:v1:pdf:0317:region:003`
+- [6.1.2 পার্ক ও খেলার মাঠ](../records/ad/ad7628c3e5c4d738a0dfa6dcd8c6b2f9b263581eadbba5318b0abc1905c0bc20.json) · `dap:2022-2035:v1:pdf:0317:region:010`
+- [6.1.2.1 এলাকাভিত্তিক পার্ক ও খেলার মাঠের প্রস্তাব](../records/4e/4e66974af8982af09bdc7eaee48e9576addd8089ac9df7256e6c4a7d3ed62808.json) · `dap:2022-2035:v1:pdf:0317:region:011`
+- [6.1.2.2 আঞ্চলিক মানের পার্ক, জলকেন্দ্রিক পার্ক এবং পার্কের প্রস্তাব](../records/b0/b062f99a1afdf79b718375ebbe82bccb83f666445da2717b7401a2870bc131af.json) · `dap:2022-2035:v1:pdf:0321`
+- [6.1.2.2 আঞ্চলিক মানের পার্ক, জলকেন্দ্রিক পার্ক এবং পার্কের প্রস্তাব](../records/0c/0c263d2c5891b5107fcddded11ee41aa5b158c10afddf625e0d921de938fe9bb.json) · `dap:2022-2035:v1:pdf:0321:region:000`

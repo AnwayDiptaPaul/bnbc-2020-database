@@ -1,0 +1,1 @@
+- [Anchors and anchor groups shall be designed for critical effects of factored](../../../records/8d/8d0dca6544f7338d0043bc914c9fc2c6a44edb223977186e919f78700a01fd9a.json) · PDF 1264

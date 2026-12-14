@@ -1,0 +1,48 @@
+{
+  "label": "Table 6.1.5",
+  "pdf_page": 24,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/01/p0024.webp",
+  "rows": [
+    [
+      "Ia",
+      "torsion",
+      "For nonflexible diaphragms, maximum end drift including accidental torsion > 1.2 times mean drift at the two ends."
+    ],
+    [
+      "Ib",
+      "extreme torsion",
+      "Same measure exceeds 1.4 times the end-drift mean. The extreme requirements apply to rigid or semirigid diaphragms."
+    ],
+    [
+      "II",
+      "reentrant corners",
+      "Both projections beyond a reentrant corner exceed 15% of plan dimension in their respective directions."
+    ],
+    [
+      "III",
+      "diaphragm discontinuity",
+      "Abrupt discontinuity or stiffness variation, including openings >50% of gross enclosed area or effective diaphragm stiffness change >50% between storeys."
+    ],
+    [
+      "IV",
+      "out-of-plane offset",
+      "Discontinuity of lateral load path, such as an out-of-plane offset of a vertical element."
+    ],
+    [
+      "V",
+      "nonparallel systems",
+      "Vertical lateral force-resisting elements are not parallel to or symmetric about the system's major orthogonal axes."
+    ]
+  ],
+  "reference_sections": {
+    "I–IV": [
+      "1.7.3.8",
+      "2.5.5–2.5.14"
+    ],
+    "V": [
+      "2.5.5–2.5.15"
+    ]
+  },
+  "verification": "Read all five printed classifications, subdivided torsion row, ratios and right-hand section references."
+}

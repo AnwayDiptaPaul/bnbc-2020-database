@@ -1,0 +1,36 @@
+- [11.12.1 · Certain reconstituted lignocellulosic products with fibre oriented along a speci](../records/18/1864e1800e9d5c49183cff3866357e1761fdb1de37d7c4ae77229802d599fd96.json) · PDF 1060
+- [11.12.1.1 · Dimensions](../records/74/74bba469e5bb5072627304523d2dc3e6e6beb5dc4804d67634be6b5940e66aef.json) · PDF 1060
+- [11.12.1.2 · Permissible defects](../records/c1/c14952c0b37ff7f415d9f1e390e85b0dc781ef94551a965bc067680383307ec8.json) · PDF 1060
+- [11.12.1.3 · Strength requirements](../records/6a/6a92a7c42ad4554435ad3c97abac1070d78103022fe684e10cd979c285030723.json) · PDF 1060
+- [11.13 · Design of Glued Laminated Beams](../records/17/17067df137ab91ca5a144e3f6b23a40b8b34e8f0e81fa644a2935ef7e9e42cec.json) · PDF 1061
+- [11.13.1 · General](../records/df/df09c6d821b531b033fe0ac3f7581aa051e4b3ca1dd9ffeb13e0d13a1bb0f344.json) · PDF 1061
+- [11.13.2 · Design](../records/bd/bd46c88eb4fd1c700e80315cc3545a6611a1dd302d96c23f98e42a006737aba6.json) · PDF 1061
+- [11.13.3 · Material](../records/02/021c50c37fcc80ebdd81b892abc441061eb4d2956e151fbbe1d641b3fde884e9.json) · PDF 1062
+- [11.13.4 · Fabrication/Manufacture](../records/86/86a4b369ee8e40b1d2393672bc3d09a9e90bd971d4c6ddb3504e7933ff24c7b9.json) · PDF 1062
+- [11.14 · Structural Use of Plywood](../records/73/73fc718456b8d5ecc3e73e9a1d99d88167617288cde9bd73d22e76f0366b78d4.json) · PDF 1062
+- [11.14.1 · The plywood has a high strength to weight ratio, and is dimensionally stable](../records/6a/6addf7a80451acee8e40d02f93e1388d1e7abc3196bbc82d4bb0d4ddc946fcca.json) · PDF 1062
+- [11.14.2 · In glued plywood construction, structural plywood is glued to timber resulting i](../records/6e/6e2bb66e9fbdcf18a918d9f9a87c29b908d98002f648f1bffc1406cd973b74f3.json) · PDF 1062
+- [11.14.3 · Structural plywood is also very efficient as cladding material in wood frame](../records/ad/ad4553bfa5df631b43e0155ae25c83c0709b9c95ff5186a97daf50c8b005be51.json) · PDF 1063
+- [11.15 · Trussed Rafter](../records/0f/0f2708cebb2c1e964ca01cfddcc1408dfefe81ec38e4c524e8c70400c21aa1d6.json) · PDF 1064
+- [11.15.1 · General](../records/4a/4ab36384a390481b4c2719186b08f2e9320fe150b8ddedbe52cbed600dc75ef6.json) · PDF 1064
+- [11.15.2 · Design](../records/12/12de2519bb5f7a4d44778af07dfcce1c0e78d44154a470257481a6b45ca511ab.json) · PDF 1065
+- [11.15.3 · Timber](../records/93/936fc2cb1f1fb9f9805be76e05d6d7b03a50398d2284180b0d29540cda572025.json) · PDF 1065
+- [11.15.4 · Plywood](../records/86/868032cb87fc92529a72286ae2e28ff4fd55dec42bcf33a0929b23d488537570.json) · PDF 1065
+- [11.16 · Structural Sandwiches](../records/da/daba892f7490a60f50ee8a9788d32e5b29376cb6a154589f44f38e8fcd24a756.json) · PDF 1065
+- [11.16.1 · General](../records/10/10c4367166d1f0eba11a238bd136849ad339fbde3a4fcd28a84bc56e8093e4df.json) · PDF 1065
+- [11.16.2 · Cores](../records/43/43f0b2a2f0d05bf15eac8b3b023315b6bddf3118c9ff55c0e9728b2525489188.json) · PDF 1066
+- [11.16.3 · Facings](../records/28/28a987ace7e8504d46febad26d0da6c8e03741e8cbb65dc6c6ecd19990a4d8d4.json) · PDF 1066
+- [11.16.4 · Designing](../records/8d/8d1b7702665216826274d3e028b18bfc561b2ce78845989642b44d24b2d1cf47.json) · PDF 1066
+- [11.16.5 · Tests](../records/78/78ca13fff74684d2ffe0bf4a096cb9b4405f2804bd1cf41f7eae984314f92e99.json) · PDF 1067
+- [11.17 · Lamella Roofing](../records/e1/e1d7bc80cafedae25d9b1c2bff348db45572fed0c86946b7c738ef052c793c83.json) · PDF 1067
+- [11.17.1 · General](../records/e6/e6fabb18f1847b4bc51ac82e71b3929b7887e81cf7b854b2d55d089c5b2280ea.json) · PDF 1067
+- [11.17.2 · Lamellas](../records/77/77f0d1cb1ad17e4c6eecc08f9b557a9bdf928323852babfec6f250cd2bec38f9.json) · PDF 1068
+- [11.17.3 · Construction](../records/bf/bf48f46cf0e0d78c89e6b4386fe0a9aa03d4de7040706b1273d046029058dc47.json) · PDF 1069
+- [11.18 · Nail and Screw Holding Power of Timber](../records/ce/ce9eaa9713391fa10927b05cb717b341b5115edb06c94e1549f3bf5e1cd15cf8.json) · PDF 1069
+- [11.18.1 · General](../records/e6/e678685147e585be319d40925102a34f78fc88cef1d1374a175bd88dfca69225.json) · PDF 1069
+- [11.18.2 · Nails](../records/c9/c98a0383589c2a6e7d9717b9b14b4f8b52f57eee75e71c48fe291425dcf2317e.json) · PDF 1069
+- [11.18.3 · Screw](../records/11/11aa57ece43413a8f58fae41cd46b7bb0c8b1ec3aa6fb75a4132fefc4daf98ff.json) · PDF 1070
+- [11.19 · Protection Against Termite Attack in Buildings](../records/cd/cd33a146c9ed9fb32e1f986ad2d12d87645cddf218058602300c0402c7ed3bd2.json) · PDF 1070
+- [11.19.1 · Two groups of organisms which affect the mechanical and aesthetic properties of](../records/4f/4fd6b5f101f765184cb3a560afe4aa838e083d4f56737108320729344eefae00.json) · PDF 1070
+- [11.19.1.1 · Control measures consist in isolating or sealing off the building from termites](../records/74/7433e98908d95abd84153eba9ecf38c538cbf6242bcbc164d1abe2b9c19db10b.json) · PDF 1070
+- [11.19.2 · Chemical Methods](../records/30/308ba60faea912d5da896689bf2db4825e690928f0e7e7e1cfed51efce69dc5b.json) · PDF 1070

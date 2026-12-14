@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 1464 · 6"/8" Glass clamp with 4" x 4" S.S. plate](../records/53/53b0df7f7a6356cb48e9aa13140aea5eef4f57e5571b955d598a5ae84aa13e70.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:41`
+- [PWD item 1465 · 62mm dia 2mm thick SS post with 4 Nos SS Glass holder & 1 nos railing holder](../records/61/61f6fb179df5b7281c2ab42811b032fb334cfc3a7b50ef18c8475bdd8d6aac50.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:42`
+- [PWD item 1466 · 50mm dia x 25mm, 2mm thick SS newel post](../records/0e/0e3d1174a7fa26cbc5ffc3fcc2f3a1fd8bac492b4b7fe9a2eba7edfcb28587b2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:43`
+- [PWD item 1467 · 50mm x 6mm SS double plate newel post with SS knob](../records/8b/8ba8fea645f2aad76e01157aeadde16a53c84c4de8a412724f72b2fbf852650b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:3`
+- [PWD item 1468 · SS pipe post with glass holder](../records/a4/a4337f5eaa1c6b3751969974ce927d7815a56178f2eb85b297a47bf3c49b5571.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:4`
+- [PWD item 1469 · SS base cup 38 mm](../records/99/99745fd12af110b8604a48d10949cf0b9cefe71503a89f46b68fce5b1a3e7395.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:5`
+- [PWD item 147 · Making steel door-window frame and shutter](../records/e2/e2e6c0fd6c2b2788af09b8c6970516ccf0ae6eac2faa4b1a02135e9fae5429f2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:22`
+- [PWD item 1470 · 50 x 62 x 2 mm SS pipe post with glass holder](../records/4a/4a9dd9d5ee441755d4bf770ab80d85bc160c84ffe9b9e976d393dfc4453b95a7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:6`
+- [PWD item 1471 · SS welding rod](../records/ee/eebe1161b2e3e21bb293f282b862f29d397961085d9b607480ceefa8323c1373.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:7`
+- [PWD item 1472 · Cutting charge of MS angle](../records/bc/bc7359bd8ef55981e64707eabd3e65f24b6d200320f73b8d349a63aedf382d9c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:8`
+- [PWD item 1473 · Cutting charge of SS angle](../records/d1/d141c4f4ae1be9a02cc25267912f8dfd3811c6b3180a028c62665972026f98ee.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:9`
+- [PWD item 1474 · 62 mm dia SS bend](../records/e5/e5a10cb98185f2c4f4099b5ab2262ed90cc2ccd9a149c22f5ced055c7866234d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:10`
+- [PWD item 1475 · 62 mm dia end socket](../records/b6/b692270a496b734dfd05ff4c94fbbf5370b09935fc6edfe1a98b13c222eda73a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:11`
+- [PWD item 1476 · 50 mm dia SS bend](../records/b9/b9e395a927f37b20c7d938b6ec152df1f325eb65f9b06af21bdff4a1403c936d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:12`
+- [PWD item 1477 · 50 mm dia end socket](../records/3d/3de51f40bcb98442f6a3ee4a979189c63e287715411fc2822955d5a680e274d7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:13`
+- [PWD item 1478 · 40 mm dia end socket](../records/08/081f053ed056560ac0388dc0abfc6ba6cc1927ad40309f7a6d22c60e17fff9e1.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:14`
+- [PWD item 1479 · 20 mm dia end socket](../records/0e/0ea45b2de123cee8188c17897e73a66ad6347e0bf8f0e36df8d1e63083c12464.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:15`
+- [PWD item 148 · Making fixed steel glazed frame](../records/76/7641d590f88abef4fe61592eb5661fd527dec5c615c3695bfa2b6a1842ec6e81.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:23`
+- [PWD item 1480 · 25 mm dia socket](../records/b1/b116e0ac72c11e0a9f15750b66d9e92630d762cd6bf9f41811a5741a5a13c89a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:16`
+- [PWD item 1481 · 20 mm dia pipe holder](../records/6a/6af10a8d784d72c7debcbcd14a7a96186589efb7390175fca3c7cd4fb0fc2c0a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:17`
+- [PWD item 1482 · SS hole cutting](../records/12/128130b0b77f3ed935b079660ac9adbe6850be15103c26b7752c704153e1bb3b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:18`
+- [PWD item 1483 · Royal bolt](../records/77/770cfda3270e846e61619b680fc60af259821bbffaef34d8ed51fb869be4adf5.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:19`
+- [PWD item 1484 · Glass hole](../records/f6/f6d6371b92b6b2f5be13c0dc933bdf67d56cc8db26b6cf3886aa6ee2b53d2b55.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:20`
+- [PWD item 1485 · Spider knob](../records/ac/ac7a9024d8190581d8216aa247df106b9dc3bdcc428c6bab8b7f9248a6bc67fb.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:21`
+- [PWD item 1486 · 12 mm dia CPVC pipe](../records/66/662517707662ac4b72107f711a219bd09ff2831dc814fa3a4da17524d77242d8.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:24`
+- [PWD item 1487 · 12 mm dia CPVC plain tee](../records/04/04c5ecec7ad4bfe88141fbe2b3954aa77ecdaeb3699bc6d7221d88e1e1f27f84.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:25`
+- [PWD item 1488 · 12 mm dia CPVC plain elbow](../records/1f/1f4c824bf696264c0e41b7e015aa2330c0ea3e6ceab169bfeed997ed34013223.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:26`
+- [PWD item 1489 · 12 mm dia CPVC faucet elbow](../records/76/76d46e68c58496da0afafc00d8de4145d1bce368ced5fd66c7cdc83cb8d74de6.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:27`
+- [PWD item 149 · Making steel grill](../records/01/01b039fffed9a5ba0e08fa2ecf29a6e6c06faa7952f8064b0e164daebd0903fa.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:24`
+- [PWD item 1490 · 12 mm dia CPVC plain socket](../records/96/963c39e9e512c6d3bef5680bd2bed3a9c234e87213d20b932e66ff5a6262be59.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:28`
+- [PWD item 1491 · 12 mm dia CPVC thread plug](../records/9b/9b47568b6491fe3af8c74ec463997393e7813424f163ffe91e279668ecc6a3b2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:29`
+- [PWD item 1492 · 19 mm dia CPVC pipe](../records/34/341d1e5a523c497417f03ab73b4938292795bf856d4960f6b16c0b9217d7d523.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:30`
+- [PWD item 1493 · 19 mm dia CPVC plain tee](../records/42/42a5fd6d44a57b783836912ab934a42a5ab578000453e0506dd582dbbca8dfa0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:31`
+- [PWD item 1494 · 19 mm dia CPVC plain elbow](../records/cd/cdaa6356be083fa748b1cd8b7ed41af7fbd5e4192192fb605dc58e9dbbdb67cf.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:32`
+- [PWD item 1495 · 19 mm dia CPVC plain socket](../records/fa/fa78a856344c9e4ed6dd26632fa002e3af8db7b4ccb8d126e17c6ebe87dd6242.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:33`
+- [PWD item 1496 · 19mm x 12 mm dia CPVC reduced tee](../records/da/dacc71bdd642a15ef3955ff84e52d1e57f5e61530f36c4d7ec10db36e9739011.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:34`
+- [PWD item 1497 · 19mm x 12 mm dia CPVC reduced elbow](../records/2b/2bb62913f0dc3a1637803684dc087faa79585d902416a0e0e83101862eec6453.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:35`
+- [PWD item 1498 · 25 mm dia CPVC pipe](../records/b1/b147cb24d1206fd2a9e49d29d5ed922567a0d0e5420d71b0f3591aecc333d096.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:36`
+- [PWD item 1499 · 25 mm x 19 mm dia reduced Tee](../records/cb/cb23f1e303fd433c48d8120fe3509c2924949386d922704c3ba201b4cca0759e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0058:table:1:row:37`
+- [PWD item 15 · Carpenter](../records/d6/d69c98152a3b69e3933c181dbb02b20a4e87ce32861d2b94d68e2c8939dbbb0a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0014:table:1:row:24`

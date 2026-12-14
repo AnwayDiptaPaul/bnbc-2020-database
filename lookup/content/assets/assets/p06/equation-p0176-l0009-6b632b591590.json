@@ -1,0 +1,283 @@
+{
+  "bbox": [
+    413.75848,
+    165.16062,
+    450.05355,
+    175.72062
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 9,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.52:at:pdf-0176-line-0009",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.52",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.52",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 176,
+  "raw_line_sha256": "acc12c7f56f3c3b2dea1068bab53e75596f34f6853487a2341208b135b58eb9a",
+  "raw_page": "raw/part-06/page-0176.json",
+  "raw_page_sha256": "a53bbbbaa1bfd31e29ba0f1a76b86626f25f7062d34336c3b808a614c02084cc",
+  "raw_text": "(6.2.52)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        113.20032,
+        485.98291,
+        124.51488
+      ],
+      "line": 2,
+      "text": "Where, (cid:21)1, (cid:23)1, and E1 are determined for the first increment of lateral load. The"
+    },
+    {
+      "bbox": [
+        125.99591,
+        127.24032,
+        460.46031,
+        137.80062
+      ],
+      "line": 3,
+      "text": "target displacement of the control point, (cid:23)e shall be determined as follows:"
+    },
+    {
+      "bbox": [
+        268.68041,
+        142.21357,
+        272.71523,
+        150.29858
+      ],
+      "line": 4,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        246.59944,
+        146.47258,
+        268.50643,
+        156.80493
+      ],
+      "line": 5,
+      "text": "T "
+    },
+    {
+      "bbox": [
+        198.23653,
+        150.27783,
+        279.3485,
+        163.04493
+      ],
+      "line": 6,
+      "text": " C C S  e  g"
+    },
+    {
+      "bbox": [
+        203.76298,
+        156.73357,
+        245.92543,
+        164.84283
+      ],
+      "line": 7,
+      "text": "T 0 1 a"
+    },
+    {
+      "bbox": [
+        246.59944,
+        160.72259,
+        268.50643,
+        172.04493
+      ],
+      "line": 8,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        413.75848,
+        165.16062,
+        450.05355,
+        175.72062
+      ],
+      "line": 9,
+      "text": "(6.2.52)"
+    },
+    {
+      "bbox": [
+        126.00026,
+        190.22289,
+        485.92301,
+        200.74189
+      ],
+      "line": 10,
+      "text": "Where, the spectral acceleration, S , is determined at the effective fundamental"
+    },
+    {
+      "bbox": [
+        283.44056,
+        194.01831,
+        286.50144,
+        200.92531
+      ],
+      "line": 11,
+      "text": "a"
+    },
+    {
+      "bbox": [
+        125.99328,
+        205.22278,
+        482.33029,
+        215.74189
+      ],
+      "line": 12,
+      "text": "period, T , using Eq. 6.2.34, g is the acceleration due to gravity. The coefficient C"
+    },
+    {
+      "bbox": [
+        165.47939,
+        209.0182,
+        485.84604,
+        215.92521
+      ],
+      "line": 13,
+      "text": "e o"
+    },
+    {
+      "bbox": [
+        125.99356,
+        220.22278,
+        220.60016,
+        230.74178
+      ],
+      "line": 14,
+      "text": "shall be calculated as :"
+    },
+    {
+      "bbox": [
+        226.56113,
+        244.80787,
+        231.22654,
+        253.54487
+      ],
+      "line": 15,
+      "text": "n"
+    },
+    {
+      "bbox": [
+        224.03993,
+        253.21205,
+        253.57553,
+        266.80205
+      ],
+      "line": 16,
+      "text": "w"
+    },
+    {
+      "bbox": [
+        242.76112,
+        258.00787,
+        252.92467,
+        266.74487
+      ],
+      "line": 17,
+      "text": "i i"
+    },
+    {
+      "bbox": [
+        199.32099,
+        266.98166,
+        235.12034,
+        280.128
+      ],
+      "line": 18,
+      "text": "C  i1"
+    },
+    {
+      "bbox": [
+        205.32256,
+        273.72787,
+        229.66552,
+        285.22487
+      ],
+      "line": 19,
+      "text": "o n"
+    },
+    {
+      "bbox": [
+        222.4799,
+        282.10166,
+        450.07442,
+        298.36205
+      ],
+      "line": 20,
+      "text": "w 2 (6.2.53)"
+    },
+    {
+      "bbox": [
+        241.31986,
+        289.56787,
+        251.36364,
+        298.30487
+      ],
+      "line": 21,
+      "text": "i i"
+    },
+    {
+      "bbox": [
+        221.6405,
+        298.66166,
+        233.68008,
+        307.42487
+      ],
+      "line": 22,
+      "text": "i1"
+    },
+    {
+      "bbox": [
+        125.99946,
+        327.26279,
+        156.7042,
+        337.78179
+      ],
+      "line": 23,
+      "text": "Where,"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0176-l0009-6b632b591590.png",
+    "pdf_page": 176,
+    "pixel_bbox": [
+      367,
+      423,
+      1506,
+      576
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "e7139cd7ae9161a3c255c6de7f26e81c556caf222d060be080d5e42ad4299afd",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    141.16062,
+    501.84,
+    191.72062
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.12.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,42 @@
+# signs-and-outdoor-displays
+
+- [Installation](../records/f2/f2cd8fc2d973fcbfce05e4dc3adaf1f45bf3e5ee912326940bba5c2726c93e62.json) · `bnbc:2020:p10:chapter:3:clause:3.1.3`
+- [Interference by Signs](../records/51/51d19c880c231e0b129476466906b2ff6c4c94fe8f0f50120a68370e26d91566.json) · `bnbc:2020:p10:chapter:2:clause:2.5`
+- [Large (Divisional level) cities](../records/e1/e1700f547d485bc3ddb20c4010c9af96292522ac59ee82a721b298083336486c.json) · `bnbc:2020:p10:chapter:3:clause:3.10.2.3`
+- [Loads](../records/ec/ecc1e3048803be0977224bca3285f951971d14a5e529fe803b99b87b62bee0fa.json) · `bnbc:2020:p10:chapter:2:clause:2.1.1`
+- [Location](../records/e4/e4adfd1b51a3c4df9516ff8d4164cefb4712db3ef6945bbf3385910c6eecbb1b.json) · `bnbc:2020:p10:chapter:3:clause:3.1.2`
+- [Location](../records/58/581bd07af2a7b80faa1899360e7dd369f1b33e826a7f7b19ebd6fdc582159b82.json) · `bnbc:2020:p10:chapter:3:clause:3.6.2`
+- [Location](../records/00/0016240a820971d466b2024a39546f3fdd171be22af4418d67d295c90dbae2e1.json) · `bnbc:2020:p10:chapter:3:clause:3.9.4`
+- [Location Restrictions](../records/9b/9b663d40c8974b1b76e63a4eeb80c51fa02dd3bfee95c2d9e628e157634362a0.json) · `bnbc:2020:p10:chapter:1:clause:1.8`
+- [Maintenance](../records/28/281be6ed6159b8a94974ef1e03debff353086c833aff546f88224efa26af4df7.json) · `bnbc:2020:p10:chapter:1:clause:1.7.1`
+- [Maintenance and Inspections](../records/14/1495e75f278ee63d29d83f79a330a2f779fa85e0747d1e15a8349930d33d9893.json) · `bnbc:2020:p10:chapter:1:clause:1.7`
+- [Marquee Signs](../records/43/43c43cb93e8323ae69977e34956d86899e28995f749730e9575b9465d5fbe8e6.json) · `bnbc:2020:p10:chapter:3:clause:3.7`
+- [Material](../records/a9/a93dcd8663f07f063aeb3853ba47f89646cd337e6e796de77cd8c68f22778e69.json) · `bnbc:2020:p10:chapter:3:clause:3.2.1`
+- [Material](../records/7e/7efa40a446f121be72826f8336b4bd385b01a6f1d78a4a7949e6c4e027a59eca.json) · `bnbc:2020:p10:chapter:3:clause:3.3.1`
+- [Material](../records/b2/b2835a24dbeaafdd417c4ee30719d715efed3b0d9c6ac878a6fbefddef1daea1.json) · `bnbc:2020:p10:chapter:3:clause:3.4.1`
+- [Material](../records/fe/fe2927c493193d5205801ff2b77413849018632e12b24326da26bc63274db056.json) · `bnbc:2020:p10:chapter:3:clause:3.5.1`
+- [Materials](../records/a9/a9be9391d387a4bca9ee1d26d4ec8196674436699771240c58b6c0669323d567.json) · `bnbc:2020:p10:chapter:3:clause:3.1.1`
+- [Materials](../records/29/29ae50596568d1cfda52377414b7c00c2050edfb42fdf88248384c73956da290.json) · `bnbc:2020:p10:chapter:3:clause:3.6.1`
+- [Materials](../records/fe/fe93376ac6e51fe888caba4045d24371ba7e7039bb2af8bdb6681e8818a23ff9.json) · `bnbc:2020:p10:chapter:3:clause:3.7.1`
+- [Medium (District level) towns](../records/11/1130a7e1c6bf44130e27b8bc73786c830210dfe8b6b988b6c76c1709cda05374.json) · `bnbc:2020:p10:chapter:3:clause:3.10.2.2`
+- [Mega and metro cities](../records/3f/3f520f389be7b44a0eb6a2cedb0c14bbf17f94aacc060421133b557d7c52ac85.json) · `bnbc:2020:p10:chapter:3:clause:3.10.2.4`
+- [No part of a sign or sign structure shall project into a private property not owned or](../records/28/2804103cdc9fbda3dc4338f24422afa6059ecbe0c75a8312aa6957ffd4607ac0.json) · `bnbc:2020:p10:chapter:1:clause:1.9.1`
+- [No sign shall be erected in a manner that would confuse or obstruct the view or](../records/04/04456503948aa1dc430fc542fff5185e07b65e7cdcb7a6b09cb445f658be525e.json) · `bnbc:2020:p10:chapter:1:clause:1.1.4`
+- [Notice of the Authority](../records/da/dadb5d248bcc3ce813aad72887cfd5102486b5b288c87aa03775e50c15dde67c.json) · `bnbc:2020:p10:chapter:1:clause:1.5.2`
+- [numbered asset context · bnbc:2020:p10:table:10.1.1](../records/89/8946c670e200c9961b6bedc680ef5a17fb78b73dc06845108003a6791f5d6869.json) · `grids:bnbc:2020:p10:table:10.1.1`
+- [Operational Hours](../records/85/852141ea0d24c48d7c07fdfb243e0b65ddb8b3d8492f6b08ff77d58279c70a0a.json) · `bnbc:2020:p10:chapter:3:clause:3.1.5`
+- [Other Displays: Signs displayed on the concerned premises meeting the general](../records/a5/a51dc43875d1795c40ae638f234df4db42ffa49037065dbeeaab1fd7a2b74f3e.json) · `bnbc:2020:p10:chapter:1:clause:1.4.2.4`
+- [Prohibited Signs](../records/47/47eb27f0348fa087717df1a78d2d29f04eec547df6b84f976f8a0806d1ab83fb.json) · `bnbc:2020:p10:chapter:1:clause:1.5.3`
+- [Prohibited Signs (a) · (a) Signs of obscene, repulsive, vulgar, revolting or otherwise objectionable](../records/2d/2d33fdca6a27c1742eb24313974fb80a59b0ad5575993132cbe2f1d5e7e62a9d.json) · `bnbc:2020:p10:chapter:1:clause:1.5.3:marker:a:pdf-0012-line-0021`
+- [Prohibited Signs (b) · (b) Signs displaying messages prejudicial or subversive to state discipline,](../records/de/dea6b50506605f44f18c549af2572669fabb6da1fca976bcc6e70b06efa8a8c5.json) · `bnbc:2020:p10:chapter:1:clause:1.5.3:marker:b:pdf-0012-line-0023`
+- [Prohibited Signs (c) · (c) Signs producing pernicious or injurious effect on a class of persons or the](../records/44/4442093f6f344349a81b906642d787308a37e6b389f2a01e8585fd1285e468d4.json) · `bnbc:2020:p10:chapter:1:clause:1.5.3:marker:c:pdf-0012-line-0024`
+- [Prohibited Signs (d) · (d) Signs that disfigure any neighbourhood or destroy its sanctity, or](../records/21/217c9c92fe9419ac371ab77e6dc0c679f5027a7e5b85244221ffe661a151be6e.json) · `bnbc:2020:p10:chapter:1:clause:1.5.3:marker:d:pdf-0012-line-0026`
+- [Prohibited Signs (e) · (e) Signs those are likely to affect the sentiment of public.](../records/d1/d1285bf8c3e50ac22633ff7275c3d5173d419742df7b5b7639a2db824f71d261.json) · `bnbc:2020:p10:chapter:1:clause:1.5.3:marker:e:pdf-0012-line-0027`
+- [Prohibition of Advertisement](../records/50/50ab36f5d7010ee61e2b7a576397145865b4f8475eabf099abe10b941c698501.json) · `bnbc:2020:p10:chapter:1:clause:1.6.2`
+- [Prohibition of Advertisement (a) · (a) the site is unsuitable for display of advertising signs by virtue of the historic,](../records/6a/6a3336e68efbc6697fe22bfa9b6f5a7a2dd3dcad3ac0c2dc122500be6b80a91d.json) · `bnbc:2020:p10:chapter:1:clause:1.6.2:marker:a:pdf-0013-line-0012`
+- [Prohibition of Advertisement (b) · (b) the display of an advertising sign is likely to pose a hazard for any form of](../records/46/46cae94a9d2670ac7367218fd31314710e6a553b95f517778fca9ed587d20ee5.json) · `bnbc:2020:p10:chapter:1:clause:1.6.2:marker:b:pdf-0013-line-0014`
+- [Projecting Signs](../records/55/55b862f1e46247d1808b3db4a4173a1af0def23aa608988124f1802b518ac41c.json) · `bnbc:2020:p10:chapter:3:clause:3.4`
+- [Projection](../records/9d/9d985a1eee1caedcda8166f45b297696ce295eb1e356912712ca2967a466944b.json) · `bnbc:2020:p10:chapter:3:clause:3.3.4`
+- [Projection](../records/db/db473979d7c4445b26e1d509a7818f9989b268a64385277512bc966403317015.json) · `bnbc:2020:p10:chapter:3:clause:3.4.4`
+- [Projection](../records/93/93387856b7392ca3eee6683d29b115a0f5d69895572c1750b262c8d07c708088.json) · `bnbc:2020:p10:chapter:3:clause:3.6.4`
+- [Projection](../records/32/32b1aa99e1f449b431a4da4dd6eaad2569b8e1db429acc590143b4fd639b9451.json) · `bnbc:2020:p10:chapter:3:clause:3.9.5`

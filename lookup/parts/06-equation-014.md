@@ -1,0 +1,36 @@
+- [6.10.110 · Local flange buckling stress for noncompact steel tee flanges](../records/a4/a456def9a220e1a2659cb6b42b9973fe186ba5168ff5e0c7c5396233cb229249.json) · PDF 818
+- [6.10.111 · Local flange buckling stress for slender steel tee flanges](../records/47/4778ea520057b284b0223db7cd778a11d683fa20f132ac568b35ac8434483a3c.json) · PDF 818
+- [6.10.112 · Yielding in flexure of a single steel angle](../records/25/251f3588e4e8b6ae2b62dd8892c0f7b29735e2b244d07465fe962efa71dfd49e.json) · PDF 818
+- [6.10.113 · Single steel angle lateral-torsional buckling strength at Me at most My](../records/f1/f1d6d1443a8a39f79f9a212a577e17bbb94a571e4150848b33573fc48549c578.json) · PDF 819
+- [6.10.114 · Single steel angle lateral-torsional buckling strength at Me above My](../records/58/5874763da0d2bc3f2e3d09a5b4fed115205fc0e9d45a319335616faf31c9da46.json) · PDF 819
+- [6.10.115a · Elastic buckling moment for geometric-axis equal-leg angle bending with toe comp](../records/80/8073bae22b7b80e55b07981577696f1de5040dc811839b81a88822bca5ea7fc5.json) · PDF 819
+- [6.10.115b · Elastic buckling moment for geometric-axis equal-leg angle bending with toe tens](../records/9d/9d9505fcc054cd1ab02671ac6864ad79fdc1e5c870b5d96f72c28dc79ca234eb.json) · PDF 819
+- [6.10.116 · Elastic buckling moment for major principal axis bending of equal-leg steel angl](../records/d3/d30fef91101949a8f02b43d5997e015ce799c8ab559f401ad971229c44b7fb54.json) · PDF 819
+- [6.10.117 · Elastic buckling moment for major principal axis bending of unequal-leg steel an](../records/dd/dddf0d9dcdf39e2faf3a72d9a5abd329bd31d7000b7d90f68ff2900691eecc02.json) · PDF 820
+- [6.10.118 · Local buckling strength of a noncompact single steel angle leg](../records/df/df91c8247616c9f5e20b734163dd311e269742ad9213786cfffef39e0465c676.json) · PDF 820
+- [6.10.119 · Local buckling strength of a slender single steel angle leg](../records/03/0343d0dde411bb3d3ac41c63840e16939e06cf3f99840c7da27adab45ac8a8f8.json) · PDF 820
+- [6.10.120 · Local buckling stress of a slender single steel angle leg](../records/a9/a99d78c1fc7911be115897af3df52f9c720cb40204f09e1eed14620dfe7ff1f8.json) · PDF 820
+- [6.10.121 · Flexural yielding strength of steel rectangular bars and rounds](../records/57/575c53a121c332bae57f29c2b20433a07dc10950b9fd1c4815be7701320c2448.json) · PDF 821
+- [6.10.122 · Inelastic lateral-torsional buckling strength for major-axis steel rectangular b](../records/c6/c6c31cb53e1729bdcdfd0dbf5cae3c9d453c8141db50a3f02f79cd13a439619b.json) · PDF 821
+- [6.10.123 · Elastic lateral-torsional buckling strength for major-axis steel rectangular bar](../records/6e/6e56e7500314fb2f50a201ce4321e4c5332423d69bf86341bd590a041fe3ea54.json) · PDF 821
+- [6.10.124 · Elastic lateral-torsional buckling stress for steel rectangular bars](../records/a0/a0b609c49fa888113b55caaa46f68c2714e39a5c694a07030cb41d1cb85fb0b5.json) · PDF 821
+- [6.10.125 · Minimum flexural strength from yielding and buckling for unsymmetrical steel sha](../records/57/576d60cde5f1917765a0b8d50489bba893662f55d8c17bbfed9965e15448ca4a.json) · PDF 822
+- [6.10.126 · Yielding stress for flexure of unsymmetrical steel shapes](../records/b6/b68e108cf9fe32ccabce7f4b3ccff5ccf4fab81758ce857258cff40915ac1fd1.json) · PDF 822
+- [6.10.127 · Lateral-torsional buckling stress for unsymmetrical steel shapes](../records/e8/e8f1962e02d547f1949f99f381e0fdc83a2224348418a0520b78ee6d4a1a4970.json) · PDF 822
+- [6.10.128 · Local buckling stress for unsymmetrical steel shapes](../records/b1/b11d843e019279262aae0d70d3eb909fc2e8a1dd9d938dea11333b6638845dea.json) · PDF 822
+- [6.10.129 · Tension flange rupture limit for steel beams and girders with holes](../records/24/249513d9968308c48cba30ef8ebb723a661b0103ca693cd04531971dd42f2a0f.json) · PDF 822
+- [6.10.130 · Singly symmetric steel I-member proportioning limit](../records/ca/ca2603bb63b9fb8de826493e636a8d4eda850499542a36b2099e30cd1f508190.json) · PDF 823
+- [6.10.131 · Maximum steel slender web depth to thickness for closer transverse stiffeners](../records/15/1538396bf02b4cb0a2c312886fe3081e7ec3529f692d0fd85243d73be4df4238.json) · PDF 823
+- [6.10.132 · Maximum steel slender web depth to thickness for wider transverse stiffeners](../records/c7/c7950d08b053bf23d32660f9ccf56e40c4e2c9513015effd1ceea41ffdcbf7f1.json) · PDF 823
+- [6.10.133 · Beam cover plate termination with a continuous end weld at least three fourths o](../records/98/9870030fe6a466defc8f1368873bf02e43054d5c21f42f852adab63e266c2ac9.json) · PDF 824
+- [6.10.134 · Beam cover plate termination with a continuous end weld smaller than three fourt](../records/3d/3d8397fc92534737ab794d8d00015c584ff7248c7b330bc3f1f4db9ea8f26532.json) · PDF 824
+- [6.10.135 · Beam cover plate termination without a weld across the end](../records/58/585deff5b36907b821573c86b77cdf3232024dc6aed46982e7d4cac37a26155d.json) · PDF 824
+- [6.10.136 · Nominal steel web shear strength without tension field action](../records/d9/d966bb1ae8b7434851339c35a03d7c9259d4d479edf8c5c9c7ae8c9f922932e0.json) · PDF 825
+- [6.10.137 · Rolled steel I-shaped member shear coefficient and resistance factor exception](../records/b7/b7366a08d85d28c56cca1215306dc5b0f8ab48f54277c1af77f9192355d4a9c4.json) · PDF 825
+- [6.10.138 · Steel web shear coefficient in the lowest slenderness range](../records/bd/bdd122dcfe45baec87ca6e089fb9f43da59cec515143f0aad79f99d770cb3ed0.json) · PDF 825
+- [6.10.139 · Steel web shear coefficient in the intermediate slenderness range](../records/41/4120d5edf822cde77969ab65d249d88512bf15725f17f4016e224bac3ef21328.json) · PDF 826
+- [6.10.140 · Steel web shear coefficient in the highest slenderness range](../records/12/1208861d3523170a859ff756671515cd2be35953543561b9520cab11aeb0fc46.json) · PDF 826
+- [6.10.141 · Minimum transverse steel web stiffener inertia factor](../records/5a/5aebe3e414e48d699a765cf0fd1ab2f3b36fee83274992ccb9441dd2a88c0c0a.json) · PDF 827
+- [6.10.142 · Nominal steel web tension field shear strength below the slenderness boundary](../records/c8/c8ff04d90fd4fa664c6d301b2b1343b1eb5e7e5798399091d2cb78463e1d17e4.json) · PDF 828
+- [6.10.143 · Nominal steel web tension field shear strength above the slenderness boundary](../records/d7/d73907e7960c2e649e3b73ab92ffcd3b71c40096145524409a8b7d8649933d5b.json) · PDF 828
+- [6.10.144 · Minimum steel transverse stiffener area when using tension field action](../records/b4/b46e52c6631d53c9acdc474bd991e41a04ada8625179ae7830a64b6af1c6f63f.json) · PDF 828

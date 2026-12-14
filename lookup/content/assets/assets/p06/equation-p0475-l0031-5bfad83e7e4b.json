@@ -1,0 +1,163 @@
+{
+  "bbox": [
+    416.76309,
+    628.57169,
+    450.14252,
+    639.10469
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 31,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.6.77:at:pdf-0475-line-0031",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.6.77",
+  "official_reference_id": "bnbc:2020:p06:equation:6.6.77",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 475,
+  "raw_line_sha256": "34da915d6c9a3e81309d73205f3a84bc82ac114bd0cea9de36f7407176472ec3",
+  "raw_page": "raw/part-06/page-0475.json",
+  "raw_page_sha256": "3f9a8ff20d2e43bd0564b5ae628ea197cb44442309b6889e1cb3e864808387fd",
+  "raw_text": "(6.6.77)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99976,
+        535.27978,
+        484.66537,
+        546.2247
+      ],
+      "line": 23,
+      "text": "6.4.10.7.1 Where gravity load, wind, earthquake, or other lateral forces cause"
+    },
+    {
+      "bbox": [
+        125.99876,
+        550.68876,
+        484.6678,
+        561.2247
+      ],
+      "line": 24,
+      "text": "transfer of unbalanced moment M between a slab and column,  M shall be"
+    },
+    {
+      "bbox": [
+        278.7599,
+        556.20223,
+        442.90443,
+        563.46037
+      ],
+      "line": 25,
+      "text": "u f u"
+    },
+    {
+      "bbox": [
+        125.9957,
+        567.1317,
+        484.54162,
+        577.66469
+      ],
+      "line": 26,
+      "text": "transferred by flexure in accordance with Sec 6.5.5.3. The remainder of the"
+    },
+    {
+      "bbox": [
+        125.99513,
+        581.7717,
+        237.73592,
+        595.18558
+      ],
+      "line": 27,
+      "text": "unbalanced moment, νM"
+    },
+    {
+      "bbox": [
+        238.67962,
+        587.56237,
+        242.16199,
+        594.54037
+      ],
+      "line": 28,
+      "text": "u"
+    },
+    {
+      "bbox": [
+        244.55943,
+        581.7717,
+        484.57934,
+        592.3047
+      ],
+      "line": 29,
+      "text": ", shall be considered to be transferred by eccentricity of"
+    },
+    {
+      "bbox": [
+        125.99812,
+        597.25169,
+        453.2248,
+        607.7847
+      ],
+      "line": 30,
+      "text": "shear about the centroid of the critical section defined in Sec 6.4.10.1.2 where"
+    },
+    {
+      "bbox": [
+        416.76309,
+        628.57169,
+        450.14252,
+        639.10469
+      ],
+      "line": 31,
+      "text": "(6.6.77)"
+    },
+    {
+      "bbox": [
+        198.00053,
+        636.71338,
+        258.65351,
+        647.27338
+      ],
+      "line": 32,
+      "text": "¡M =Õ1−¡`Ù"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0475-l0031-5bfad83e7e4b.png",
+    "pdf_page": 475,
+    "pixel_bbox": [
+      367,
+      1813,
+      1506,
+      1954
+    ],
+    "pixels": [
+      1139,
+      141
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "eb70c5b9325eaa690cecad79e8ff9e4c1e7ecb02503cfbb15b809187166017bf",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    604.57169,
+    501.84,
+    651.27338
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.4.10.7.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

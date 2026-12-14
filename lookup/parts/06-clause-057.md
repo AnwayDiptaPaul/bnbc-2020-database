@@ -1,0 +1,36 @@
+- [8.3.6.3 · Design forces: ’k shall be obtained from the lateral load analysis in](../records/88/88fdf9861a2b904607df3d2bb55166ab6b7fc63eee385d061d0d45bbdb03c682.json) · PDF 634
+- [8.3.6.4 · Shear strength](../records/0f/0f81fe28b1809dcd6b5437b9fae75752e03910051eb671fcff1c72625a7049d3.json) · PDF 634
+- [8.3.6.5 · Design for flexure and axial loads](../records/ba/bafc7b5ffcdf80e2ea17642f07c9c134cc0998aab1275a32bc20c3eebc144093.json) · PDF 635
+- [8.3.6.6 · Boundary elements of special structural walls](../records/db/db96a1c53b69b5b417bc03a70b49b7189e137b6243dbb359df1a757b2ff0b3aa.json) · PDF 635
+- [8.3.6.7 · Coupling beams](../records/11/11484990cab1dacfbba225c21b61bf43233fd8c2beedb214b6e3862540c00eb6.json) · PDF 638
+- [8.3.6.8 · Wall piers](../records/9a/9ab77812aa4aaae74d60dbe273ad211ef3b67d7f2d3956042c0b388292018d66.json) · PDF 639
+- [8.3.6.9 · Construction joints: All construction joints in structural walls shall](../records/dc/dcf71b3e01501299081f6360ff04d773a1972fc97ff6ad9db26732ec4ef59547.json) · PDF 641
+- [8.3.6.10 · Discontinuous walls: Columns supporting discontinuous structural](../records/8d/8d9f6848d2b20e6772bad7fca8ddec308674a6ec626cb67719503c65d6fa64d0.json) · PDF 641
+- [8.3.7 · Joints of Special Moment Frames](../records/7c/7ca30b0630fbe0c3d7f73f1407e16f0aef884abf4639fc299491e80124f4aa05.json) · PDF 641
+- [8.3.7.1 · General requirements](../records/ed/edbbd8a5584da1a36a30a86055fa9cfad5dd2024e1e90396001b7320cd34f618.json) · PDF 641
+- [8.3.7.2 · Transverse reinforcement](../records/4f/4ff96d90c16c5a69aeda08aa445be30412362f089c722105e334e2314f683d1c.json) · PDF 642
+- [8.3.7.3 · Shear Strength](../records/06/06ddd6a4e2313658e3dd22b2b90994e7e8d178192e2ead9b73a10844857c408e.json) · PDF 643
+- [8.3.7.4 · Development length of bars in tension](../records/16/160b881338974e29a084d66f30f1ff5dc45269f961457c674c00ec88ebbba58b.json) · PDF 644
+- [8.3.8 · Shear Strength Requirements](../records/6f/6f8bdfa8f2ec4e68cf3f334a87e02b911028da90234f9143ad980ac1d75245b5.json) · PDF 644
+- [8.3.8.1 · Design forces](../records/02/02f418527bc89402d8c17b7f18431e0a0763556eeefeef8105fd0b1fed8b4f59.json) · PDF 644
+- [8.3.8.2 · Transverse reinforcement in frame members](../records/03/031568ee27eb03063c2cd2f0f09f8c89bb1ab6cf624dce2e627cb5014e185f10.json) · PDF 645
+- [8.3.8.3 · Shear strength of special structural walls and diaphragms](../records/87/87f98cc33d6f41f2abc2c95ee9bcce4daa9553425b7a716751fd34006262bb2e.json) · PDF 645
+- [8.3.9 · Ordinary Moment Frame Members not Proportioned to Resist Forces](../records/0b/0b58be990e09c10697b779f12b0b7251d94dcb0f706e2b46cc0a147ad43ad3cc.json) · PDF 646
+- [8.3.9.1 · Induced moments](../records/ed/ed8e13beb60f55ea8f524995bc458505aeefc586c58f7488b019e143a2180f29.json) · PDF 646
+- [8.3.9.2 · Tie requirements](../records/30/30885073e70bdbf61088bb3b8230b2d1cfe9da21ac0bf1a932af738c61960ecb.json) · PDF 646
+- [8.3.10 · Requirements for Intermediate Moment Frames](../records/3d/3d41334a7b83244f2f4268e8d37dc2bd292c06574489e39c276133e4f91e552a.json) · PDF 647
+- [8.3.10.1 · Scope](../records/fa/fab075812ecbbb3d325477fe53b077461050e399fc3f1a91ab3bbb5e8bd892c6.json) · PDF 647
+- [8.3.10.2 · Reinforcement requirements](../records/2c/2c832ae71dd36457ed43062aeba974f42d4955c351494bb3c96f644be2b741c3.json) · PDF 647
+- [8.3.10.3 · Shear requirements](../records/bc/bc7ca3f547266516b52c47b60e5a156a579b6166c5f36d76171db054acb10b53.json) · PDF 647
+- [8.3.10.4 · Beams](../records/9e/9e5c2237999f8eec70221f8d0857cff774cff0b2e7fcea57e74472d61ece3b2b.json) · PDF 647
+- [8.3.10.5 · Columns](../records/f8/f8d20009498bd6d300cfab70837352551553e68395d19fa33c2bfa01b72fcdc5.json) · PDF 648
+- [8.3.10.6 · Two-way slabs without beams](../records/55/55bad13405d220c6e83a794d26fdfc79d6346c9a7af54851e2e52398800239bb.json) · PDF 649
+- [8.3.11 · Requirements for Foundation](../records/4b/4be876adc53589b1d27c22f1679b7472fd5e7689c42098eea135f50b480556fe.json) · PDF 653
+- [8.3.11.1 · Scope](../records/a3/a3fffeec884efdc2f1abb553293e23a60b5e244cef75ec6cb37885ad0c9bf636.json) · PDF 653
+- [8.3.11.2 · Footings, foundation mats, and pile caps](../records/f1/f148a3fddc55fa4a7f0f78d52fa44d10373862de4ed020b5b88e8b15b14b7b80.json) · PDF 653
+- [8.3.11.3 · Grade beams and slabs-on-ground](../records/b1/b17440a9e1121ca5ef107666fa995a0ae22321b5c3b095d04a7b80425a94630f.json) · PDF 653
+- [8.3.11.4 · Piles, piers, and caissons](../records/9a/9a173a3ddf4648d0702f1e02ee3c30dba00379086fc2c5e790fd546f0cfc1605.json) · PDF 654
+- [8.3.12 · Requirement Members not Designated as Part of the Seismic-Force-](../records/b8/b88159f281c1d85542f1bb9c7cced547fc8dd972ee0f027e4ee2d25201f6cdbc.json) · PDF 655
+- [8.3.12.1 · Scope](../records/d8/d85871c6db9b24c76b94376773f2b06fcb956ebeabc64f0fccdaac9e3dc575be.json) · PDF 655
+- [8.3.12.2 · Induced moment and shear do not exceed design capacities](../records/cd/cd640d5b1b5d0af8c14a4049373118da2dc4da7639e8038250cd0e16fedba9f3.json) · PDF 656
+- [8.3.12.3 · Induced moment or shear exceeds design capacities](../records/82/825d2b6e4ae28bcb034e2f939a32b494d54a0e94cea5c1045bf07f8dfcc5366f.json) · PDF 656

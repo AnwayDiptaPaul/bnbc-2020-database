@@ -1,0 +1,18 @@
+{
+  "label": "Figure 6.D.1",
+  "pdf_page": 1154,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/24/p1154.webp",
+  "dimensions": {
+    "Dt": "outer diameter of sampling tube",
+    "Ds": "inner diameter of sampling tube",
+    "De": "inner diameter at cutting edge",
+    "Dw": "maximum outside cutting-shoe diameter"
+  },
+  "ratios": {
+    "area": "(Dw²−De²)/De²",
+    "inside clearance": "(Ds−De)/De",
+    "outside clearance": "(Dw−Dt)/Dt"
+  },
+  "verification": "Matched each diameter arrow to its cutting surface and read all three displayed fractional expressions."
+}

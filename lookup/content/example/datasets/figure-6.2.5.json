@@ -1,0 +1,26 @@
+{
+  "label": "Figure 6.2.5",
+  "pdf_page": 103,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/03/p0103.webp",
+  "rows": {
+    "open": [
+      0
+    ],
+    "partially enclosed": [
+      0.55,
+      -0.55
+    ],
+    "enclosed": [
+      0.18,
+      -0.18
+    ]
+  },
+  "quantity": "GCpi, dimensionless",
+  "notes": [
+    "Positive pressure acts toward internal surfaces. Negative acts away.",
+    "Select qz or qh per §2.4.11. Apply each sign as a separate case over all internal surfaces."
+  ],
+  "reconciled_grid": "layout/03/p0103-grid-02.json",
+  "verification": "Read the rendered headings, coefficients and all three notes. Independently matched the sign pairs to the ruled grid."
+}

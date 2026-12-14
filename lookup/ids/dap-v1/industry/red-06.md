@@ -1,0 +1,1 @@
+- [Red 06 · Power generation plants](../../../records/8b/8b7892e95a59948e0544fa91c907179e6f7f8016dad947e80a9a13c52b2e31d6.json) · PDF 479

@@ -1,0 +1,1 @@
+- [The modification factor for anchors located in a concrete member where ℎ](../../../records/cc/ccb073cf04642e5a64bbbbe7c7d1804c3c5d1330e45aee7281064127f63aeb74.json) · PDF 1291

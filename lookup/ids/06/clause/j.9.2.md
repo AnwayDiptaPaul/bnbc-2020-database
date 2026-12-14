@@ -1,0 +1,1 @@
+- [Walls shall be designed in accordance with Sec 6.6 with flexural and axial load](../../../records/dd/dd95158fecba53dedcadca92570675df4f5a718669eb770bdaf1eed92c858d19.json) · PDF 1254

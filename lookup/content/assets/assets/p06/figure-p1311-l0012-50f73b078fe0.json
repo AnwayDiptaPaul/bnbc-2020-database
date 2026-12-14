@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    148.3199,
+    634.519,
+    463.63299,
+    642.979
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 2,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 12,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.M.8:at:pdf-1311-line-0012-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.M.8",
+  "official_reference_id": "bnbc:2020:p06:figure:6.M.8",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1311,
+  "raw_line_sha256": "d2379d3aa980ae907e952310c1d69d4b955bdba0902476c7a782f5101219af28",
+  "raw_page": "raw/part-06/page-1311.json",
+  "raw_page_sha256": "0457e37c4fb17be6969880b3004477d167b81da75fbc28f706a939da0cf80cd9",
+  "raw_text": "Figure 6.M.8 Design charts for helicoidal Figure 6.M.9 Design charts for helicoidal",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1311-l0012-50f73b078fe0.png",
+    "pdf_page": 1311,
+    "pixel_bbox": [
+      433,
+      1242,
+      1395,
+      1929
+    ],
+    "pixels": [
+      962,
+      687
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "2e05a6b24dc150d22eabf472e93b8a7e5f20d4e2465f88bbecf5425b44b66ace",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    144.36,
+    414.0,
+    464.76,
+    642.979
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:M:clause:M.3.5"
+  ],
+  "text_offset": 0
+}

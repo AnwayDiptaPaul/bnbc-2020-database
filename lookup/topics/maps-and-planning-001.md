@@ -1,0 +1,42 @@
+# maps-and-planning
+
+- [Activity Flow Diagram: Planning, Design, Assessment and Construction in Building Acoustics](../records/9e/9edcb722bd69ab26e34cf1744aad2c8ceffbf5ad78f731a7bdf35a78c63d3615.json) · `bnbc:2020:p08:figure:8.F.1:at:pdf-0458-line-0051-char-0000`
+- [After applying net density to plot size, any fractional residential unit is rounded up to a whole unit.](../records/90/9025807ae08c2458bad831a4c3a0973a47c7859b5c084ee508f3daf6824dc067.json) · `dap:2022-2035:v1:reviewed-context:pdf-0134-02`
+- [Area-based FAR by density block](../records/96/963f49e6b47e41462e2f5e40e6e391dc68497a6194322c9d26a4b02a9c8842cd.json) · `dap:2022-2035:v1:appendix:3.6`
+- [Area-based FAR · Baria Union](../records/49/4984ad07c8099d10bffaf28a599e5c9de04531cfbd9b8c19d9953f53744f9c21.json) · `dap:2022-2035:v1:pages-0497-0504:tables/2`
+- [Area-based FAR · Dhaka central areas · Dhaka North and Dhaka South City Corporations](../records/b7/b78a9a0408de314cf77f96bd4db8c4167a64f0d0f199227734a4633c872c42c9.json) · `dap:2022-2035:v1:pages-0481-0488:tables/5`
+- [Area-based FAR · Dhaka central areas · Dhaka North City Corporation](../records/75/75403e418fbc4b3c1953ef824402e8d67c1eb5857f9d39e2036f0eaf0503b293.json) · `dap:2022-2035:v1:pages-0481-0488:tables/4`
+- [Area-based FAR · Dhaka central areas · Dhaka South City Corporation and old Dhaka](../records/62/62d8dff3da3df2d1446aeeaf4b9dc625c11653f8323d0a7d9d301fb125cae37f.json) · `dap:2022-2035:v1:pages-0489-0496:tables/0`
+- [Area-based FAR · Dhaka central areas · old Dhaka continued](../records/94/946206ed6201fe153b31c6d269b93e61742300f8741c91591334dd54c0a2527a.json) · `dap:2022-2035:v1:pages-0489-0496:tables/1`
+- [Area-based FAR · Dhaka North extended area](../records/0d/0da6536541a38d4675b8d79fa9f0826029210cdee255523f7f43cd80964e987e.json) · `dap:2022-2035:v1:pages-0489-0496:tables/4`
+- [Area-based FAR · Dhaka North extended area continued](../records/a1/a1a0eaddbebd0712758edc26bf92e710391d4d4732ca21003596e3258333c99a.json) · `dap:2022-2035:v1:pages-0489-0496:tables/5`
+- [Area-based FAR · Dhaka South extended area](../records/ef/ef81a6d6ea31e5a4f76eae4fe6a8c8bccdccd109fb3759d5d082b1bc51a9e556.json) · `dap:2022-2035:v1:pages-0489-0496:tables/2`
+- [Area-based FAR · Dhaka South extended area continued](../records/d6/d6adffd35f5cdb4d28ccca3c45c515276ca8320c799dc4fc66c291b8378ce994.json) · `dap:2022-2035:v1:pages-0489-0496:tables/3`
+- [Area-based FAR · Gazipur City Corporation · 17 wards](../records/9a/9aa7ab98d336f8ca7d6afba2b1eaf3d950fa413e6da962e698e41e994310e683.json) · `dap:2022-2035:v1:pages-0489-0496:tables/10`
+- [Area-based FAR · Gazipur City Corporation · 40 wards continued](../records/05/059cd4e6c618f0226d26754b1ca3e162374fe963b889d2304f456dede750f9e3.json) · `dap:2022-2035:v1:pages-0489-0496:tables/9`
+- [Area-based FAR · Gazipur City Corporation · 40 wards, first panel](../records/fe/fefd5d8342b636542217c63b5144483ddc289c7fbdffc78a2bf8d7495d4f3f38.json) · `dap:2022-2035:v1:pages-0489-0496:tables/8`
+- [Area-based FAR · Keraniganj](../records/f5/f5aca5bc3bca61380e4e6897e891ea4a0399644da461a9f19a92930a835ed6b0.json) · `dap:2022-2035:v1:pages-0489-0496:tables/12`
+- [Area-based FAR · Narayanganj City Corporation](../records/2f/2f49c3ce2d7c6c106b2ca597e281a30bd72a57013ee818d53058734ba10166ab.json) · `dap:2022-2035:v1:pages-0489-0496:tables/6`
+- [Area-based FAR · Narayanganj unions](../records/20/205eb3d5d4b9a4fa0726cc2d40fcc721bfa3b8c1597871dec570e385fdc76e2a.json) · `dap:2022-2035:v1:pages-0489-0496:tables/13`
+- [Area-based FAR · Other municipalities](../records/43/43b725cf1d005c1414d61cb1558873c99bb1409f201163f1fd09322f21317e77.json) · `dap:2022-2035:v1:pages-0497-0504:tables/1`
+- [Area-based FAR · Rupganj and Kaliganj unions](../records/52/52dea65de1168d60ddaa40f352b5a319857f794bdc5f8b30b414acd0c63ee85f.json) · `dap:2022-2035:v1:pages-0497-0504:tables/0`
+- [Area-based FAR · Savar Municipality](../records/10/1036dfc00e4dfdb064e2668084e51db6555776970a355fece6e57632df117718.json) · `dap:2022-2035:v1:pages-0489-0496:tables/7`
+- [Area-based FAR · Savar unions](../records/f3/f32132955d872fc154da43dae7c72517162240c0074f62810336d687d43f0cc3.json) · `dap:2022-2035:v1:pages-0489-0496:tables/14`
+- [Area-based FAR · Tarabo Municipality](../records/ae/ae8cc88c3f265cbb13e495d0853b87554afb701090806c57175e68be8c416c86.json) · `dap:2022-2035:v1:pages-0489-0496:tables/11`
+- [Block development is intended to combine small parcels, consolidate circulation and increase usable…](../records/03/03f32790088cb508d06050d4bb939948e11b736650b8770b672c29881ca205f9.json) · `dap:2022-2035:v1:reviewed-context:pdf-0187-01`
+- [CAAB airport height controls depend on the applicable airport and runway proximity, including take-off,…](../records/c4/c4cf31ac0a1785886b20b1a812ccf69f37bafbcc481ef0b4f0086d1305c3ecc2.json) · `dap:2022-2035:v1:reviewed-context:pdf-0166-01`
+- [Central Dhaka subregions](../records/ee/ee91c87ccc7b536ce7483794a23d5053bd283cc3628c19a28dad4b1d5c242cf2.json) · `dap:2022-2035:v2:figure:2.1.1`
+- [Comparison of the 2010–2015 and 2022–2035 plans · Infrastructure Suitability Map](../records/d4/d45f379baf9579739ae14a12381089742043cb80d9cdf02650524d124dc5c929.json) · `dap:2022-2035:v1:appendix:3.3:row:20`
+- [Comparison of the 2010–2015 and 2022–2035 plans · ওভারলে জোন (Overlay Zone)](../records/12/12d80ea778da47d15f7c39abc7c261f6cae73ac01e4f1aa6106ab7b2bdafdc70.json) · `dap:2022-2035:v1:appendix:3.3:row:10`
+- [Comparison of the 2010–2015 and 2022–2035 plans · জনঘনত্ব জোনিং পরিকল্পনা](../records/6f/6f1da2816bca4aebdfef70576cf791883ad04d005af49ece42647e6a57c8a776.json) · `dap:2022-2035:v1:appendix:3.3:row:13`
+- [Comparison of the 2010–2015 and 2022–2035 plans · ভূ মি ব্যবহার জোন](../records/a3/a3bd8f7db62f1acb5a104f5dbae6ff27efe53989e95f98ea74a4a22fb35b5098.json) · `dap:2022-2035:v1:appendix:3.3:row:9-2`
+- [DAP recommendation on Town Improvement Act 1953, Section 54](../records/36/3639f11c535b470a537b7eb36f092245a1e9b2f9ed361c763e93a43cb05ce2ba.json) · `dap:2022-2035:v1:pdf:0452:region:000:town-improvement-act-1953-section-54`
+- [DAP subregion detention and retention area estimates](../records/bc/bca72056881ff33e3010cae43920ff4c231c0fb25a4e26bb7e2c92711d3ece1d.json) · `dap:2022-2035:v1:table:6.14`
+- [density and units](../records/61/61167576eddaabcea40de8144f44591c22e8d3417aff1f7d93fd4b72ace327a3.json) · `dap:2022-2035:v1:reviewed-context:pdf-0140-04`
+- [Desired net density in families per katha equals target average gross people per acre × (100 /…](../records/ae/ae2df82ffd4b8a43a97be1970774afb7b02ccd99cbe881f264564d2200c4ad94.json) · `dap:2022-2035:v1:reviewed-context:pdf-0134-01`
+- [Dhaka Metropolitan Area subregion extents](../records/d4/d4b92d7744c1d033eb6688104dcee4fe14b5f39e7192aa3dd874efe76418b5cd.json) · `dap:2022-2035:v2:table:1.3`
+- [Dhaka Metropolitan Area subregions](../records/6b/6b09c1a38c0e97a3c916a216c1c33a16764699a3b5e0731e7baffa7e4f2eb182.json) · `dap:2022-2035:v2:figure:1.9`
+- [Existing and additional colleges by subregion](../records/7a/7a246f37adc2de422a2a71eea8218e67c7ba6ddf73d359f2c4bb7aa33569ac6a.json) · `dap:2022-2035:v1:table:6.10`
+- [Existing and additional park and playground area by subregion](../records/c5/c51dfe7d3143ed3381a9d5eae46938e711591af34e254f50c81d44aef5f4514e.json) · `dap:2022-2035:v1:table:6.11`
+- [Existing and additional schools by subregion](../records/8c/8c3b1cd0ab18fa5276d0f38271dd8c0093529ce88e55cd696616702e4c10fbfa.json) · `dap:2022-2035:v1:table:6.7`
+- [For expanding areas, use staged networks compatible with drainage rather than a hydrologically…](../records/d5/d589dd6d755ac795e7d482861ee000cac943e29af41857768d90c22defbbac53.json) · `dap:2022-2035:v1:reviewed-context:pdf-0184-01`

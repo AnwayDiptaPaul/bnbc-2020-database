@@ -1,0 +1,1601 @@
+{
+  "clean_text": "3216 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n2.5.9.3 Modal story shears and moments (RSA)\nFor each mode, the story shears, story overturning moments, and the shear\nforces and overturning moments in vertical elements of the structural system at\neach level due to the seismic forces shall be computed. The peak lateral force\n&(cid:11)l induced at level (cid:24) in mode m is given by:\n&(cid:11)l 5(cid:1)lk(cid:11)l;lI(cid:11) (6.2.50)\nWhere,\n(cid:1)l 5 Design horizontal spectral acceleration corresponding to period of\nvibration El of mode m obtained from design response spectrum\n(Sec 2.5.4.3)\nk(cid:11)l 5 Modal shape coefficient at level (cid:24) in mode m\n;l 5 Modal participation factor of mode m\nI(cid:11) 5 Weight of floor (cid:24).\n2.5.9.4 Structure response (RSA)\nIn the response spectrum analysis method, the base shear (cid:21)7(cid:26); each of the story\nshear, moment, and drift quantities; and the deflection at each level shall be\ndetermined by combining their modal values. The combination shall be carried\nout by taking the square root of the sum of the squares (SRSS) of each of the\nmodal values or by the complete quadratic combination (CQC) technique. The\ncomplete quadratic combination shall be used where closely spaced periods in\nthe translational and torsional modes result in cross-correlation of the modes.\nThe distribution of horizontal shear shall be in accordance with the\nrequirements of Sec 2.5.7.5. It should be noted that amplification of accidental\ntorsion as per Sec 2.5.7.6 is not required where accidental torsional effects are\nincluded in the dynamic analysis model by offsetting the centre of mass in each\nstory by the required amount.\nA base shear, (cid:21) shall also be calculated using the equivalent static force\nprocedure in Sec 2.5.7. Where the base shear, (cid:21)7(cid:26) is less than 85 percent of (cid:21), all\nthe forces but not the d(rifts obtained by response spectrum analysis shall be\n=. rT\nmultiplied by the ratio T)(cid:13) .\nThe displacements and drifts obtained by response spectrum analysis shall be\nmultiplied by (cid:30)(cid:31)/. to obtain design displacements and drifts, as done in\nequivalent static analysis procedure (Sec 2.5.7.7). The P-delta effects shall be\ndetermined in accordance with Sec 2.5.7.9.\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25666,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25666,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "3216evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "3216 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        113.20032,
+        340.1357,
+        123.76032
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            113.20032,
+            340.1357,
+            123.76032
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.5.9.3Modalstoryshearsandmoments(RSA)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "2.5.9.3 Modal story shears and moments (RSA)"
+    },
+    {
+      "bbox": [
+        125.9999,
+        133.24032,
+        486.17433,
+        143.80062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            133.24032,
+            486.17433,
+            143.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Foreachmode,thestoryshears,storyoverturningmoments,andtheshear"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "For each mode, the story shears, story overturning moments, and the shear"
+    },
+    {
+      "bbox": [
+        125.9999,
+        147.16062,
+        486.09271,
+        157.72062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            147.16062,
+            486.09271,
+            157.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "forcesandoverturningmomentsinverticalelementsofthestructuralsystemat"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "forces and overturning moments in vertical elements of the structural system at"
+    },
+    {
+      "bbox": [
+        125.9999,
+        161.20062,
+        486.11089,
+        171.76062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            161.20062,
+            486.11089,
+            171.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "eachlevelduetotheseismicforcesshallbecomputed.Thepeaklateralforce"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "each level due to the seismic forces shall be computed. The peak lateral force"
+    },
+    {
+      "bbox": [
+        125.9999,
+        175.24062,
+        317.54444,
+        185.80062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            175.24062,
+            132.4398,
+            185.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "&"
+        },
+        {
+          "bbox": [
+            131.27985,
+            175.68462,
+            138.485,
+            183.24462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)l"
+        },
+        {
+          "bbox": [
+            141.35756,
+            175.24062,
+            317.54444,
+            185.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "inducedatlevel(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)inmodemisgivenby:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 40,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "&(cid:11)l induced at level (cid:24) in mode m is given by:"
+    },
+    {
+      "bbox": [
+        198.00084,
+        201.16062,
+        450.05639,
+        211.72062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00084,
+            201.16062,
+            204.44074,
+            211.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "&"
+        },
+        {
+          "bbox": [
+            203.27979,
+            201.60462,
+            210.48494,
+            209.16462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)l"
+        },
+        {
+          "bbox": [
+            213.95946,
+            201.16062,
+            231.4306,
+            211.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            231.47911,
+            201.60462,
+            236.04422,
+            209.16462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "l"
+        },
+        {
+          "bbox": [
+            236.75906,
+            201.16062,
+            243.95783,
+            211.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "k"
+        },
+        {
+          "bbox": [
+            243.95935,
+            201.60462,
+            251.04452,
+            209.16462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)l"
+        },
+        {
+          "bbox": [
+            251.7595,
+            201.16062,
+            258.29426,
+            211.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ";"
+        },
+        {
+          "bbox": [
+            257.15922,
+            201.60462,
+            261.72433,
+            209.16462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "l"
+        },
+        {
+          "bbox": [
+            262.3194,
+            201.16062,
+            272.33234,
+            211.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "I"
+        },
+        {
+          "bbox": [
+            270.83918,
+            201.60462,
+            273.4877,
+            209.16462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            413.75812,
+            201.16062,
+            450.05639,
+            211.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(6.2.50)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 20,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "&(cid:11)l 5(cid:1)lk(cid:11)l;lI(cid:11) (6.2.50)"
+    },
+    {
+      "bbox": [
+        125.9989,
+        227.20052,
+        158.27608,
+        237.76062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            227.20052,
+            158.27608,
+            237.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        161.99926,
+        246.52052,
+        485.95431,
+        257.08052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99926,
+            246.52052,
+            168.67104,
+            257.08052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            168.71947,
+            246.96452,
+            173.28458,
+            254.52452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "l"
+        },
+        {
+          "bbox": [
+            176.75916,
+            246.52052,
+            485.95431,
+            257.08052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5Designhorizontalspectralaccelerationcorrespondingtoperiodof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 67,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "(cid:1)l 5 Design horizontal spectral acceleration corresponding to period of"
+    },
+    {
+      "bbox": [
+        189.00024,
+        259.48052,
+        486.13303,
+        270.04052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            189.00024,
+            259.48052,
+            240.15322,
+            270.04052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "vibrationE"
+        },
+        {
+          "bbox": [
+            239.03999,
+            259.92452,
+            243.6051,
+            267.48452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "l"
+        },
+        {
+          "bbox": [
+            246.47773,
+            259.48052,
+            486.13303,
+            270.04052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "ofmodemobtainedfromdesignresponsespectrum"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 51,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "vibration El of mode m obtained from design response spectrum"
+    },
+    {
+      "bbox": [
+        188.99925,
+        272.44052,
+        244.73718,
+        283.00052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            188.99925,
+            272.44052,
+            244.73718,
+            283.00052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(Sec2.5.4.3)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 12,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "(Sec 2.5.4.3)"
+    },
+    {
+      "bbox": [
+        161.99861,
+        291.52052,
+        383.21771,
+        302.08052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99861,
+            291.52052,
+            169.19738,
+            302.08052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "k"
+        },
+        {
+          "bbox": [
+            169.1999,
+            291.96452,
+            176.40505,
+            299.52452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)l"
+        },
+        {
+          "bbox": [
+            179.87957,
+            291.52052,
+            383.21771,
+            302.08052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5Modalshapecoefficientatlevel(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)inmodem"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 45,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "k(cid:11)l 5 Modal shape coefficient at level (cid:24) in mode m"
+    },
+    {
+      "bbox": [
+        161.99961,
+        310.48052,
+        349.61691,
+        321.04052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99961,
+            310.48052,
+            168.53437,
+            321.04052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ";"
+        },
+        {
+          "bbox": [
+            167.5191,
+            310.92452,
+            172.08421,
+            318.48452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "l"
+        },
+        {
+          "bbox": [
+            175.43902,
+            310.48052,
+            349.61691,
+            321.04052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5Modalparticipationfactorofmodem"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 33,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": ";l 5 Modal participation factor of mode m"
+    },
+    {
+      "bbox": [
+        161.99861,
+        329.44052,
+        262.3168,
+        340.00052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99861,
+            329.44052,
+            172.01155,
+            340.00052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "I"
+        },
+        {
+          "bbox": [
+            170.63916,
+            329.88452,
+            173.28768,
+            337.44452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            176.75951,
+            329.44052,
+            262.3168,
+            340.00052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5Weightoffloor(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 24,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "I(cid:11) 5 Weight of floor (cid:24)."
+    },
+    {
+      "bbox": [
+        125.99914,
+        354.52052,
+        276.89477,
+        365.08052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99914,
+            354.52052,
+            276.89477,
+            365.08052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.5.9.4Structureresponse(RSA)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "2.5.9.4 Structure response (RSA)"
+    },
+    {
+      "bbox": [
+        125.99953,
+        373.48052,
+        486.15268,
+        384.04052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99953,
+            373.48052,
+            398.51073,
+            384.04052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Intheresponsespectrumanalysismethod,thebaseshear(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)"
+        },
+        {
+          "bbox": [
+            395.99955,
+            373.92452,
+            403.61174,
+            381.48452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "7(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        },
+        {
+          "bbox": [
+            404.27979,
+            373.48052,
+            486.15268,
+            384.04052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ";eachofthestory"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 71,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "In the response spectrum analysis method, the base shear (cid:21)7(cid:26); each of the story"
+    },
+    {
+      "bbox": [
+        125.99753,
+        386.44052,
+        486.11083,
+        397.00052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99753,
+            386.44052,
+            486.11083,
+            397.00052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "shear,moment,anddriftquantities;andthedeflectionateachlevelshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "shear, moment, and drift quantities; and the deflection at each level shall be"
+    },
+    {
+      "bbox": [
+        125.99754,
+        399.52052,
+        486.09585,
+        410.08052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99754,
+            399.52052,
+            486.09585,
+            410.08052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "determinedbycombiningtheirmodalvalues.Thecombinationshallbecarried"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "determined by combining their modal values. The combination shall be carried"
+    },
+    {
+      "bbox": [
+        125.99754,
+        412.48052,
+        486.10851,
+        423.04052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99754,
+            412.48052,
+            486.10851,
+            423.04052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "outbytakingthesquarerootofthesumofthesquares(SRSS)ofeachofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "out by taking the square root of the sum of the squares (SRSS) of each of the"
+    },
+    {
+      "bbox": [
+        125.99754,
+        425.44052,
+        486.10897,
+        436.00052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99754,
+            425.44052,
+            486.10897,
+            436.00052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "modalvaluesorbythecompletequadraticcombination(CQC)technique.The"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "modal values or by the complete quadratic combination (CQC) technique. The"
+    },
+    {
+      "bbox": [
+        125.99754,
+        438.52052,
+        486.00498,
+        449.08052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99754,
+            438.52052,
+            486.00498,
+            449.08052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "completequadraticcombinationshallbeusedwherecloselyspacedperiodsin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "complete quadratic combination shall be used where closely spaced periods in"
+    },
+    {
+      "bbox": [
+        125.99754,
+        451.48052,
+        474.9659,
+        462.04052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99754,
+            451.48052,
+            474.9659,
+            462.04052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "thetranslationalandtorsionalmodesresultincross-correlationofthemodes."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "the translational and torsional modes result in cross-correlation of the modes."
+    },
+    {
+      "bbox": [
+        125.99754,
+        471.16052,
+        486.10159,
+        481.72052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99754,
+            471.16052,
+            486.10159,
+            481.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Thedistributionofhorizontalshearshallbeinaccordancewiththe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "The distribution of horizontal shear shall be in accordance with the"
+    },
+    {
+      "bbox": [
+        125.99754,
+        485.20052,
+        486.10111,
+        495.76052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99754,
+            485.20052,
+            486.10111,
+            495.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "requirementsofSec2.5.7.5.Itshouldbenotedthatamplificationofaccidental"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "requirements of Sec 2.5.7.5. It should be noted that amplification of accidental"
+    },
+    {
+      "bbox": [
+        125.99754,
+        499.24052,
+        486.10786,
+        509.80052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99754,
+            499.24052,
+            486.10786,
+            509.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "torsionasperSec2.5.7.6isnotrequiredwhereaccidentaltorsionaleffectsare"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "torsion as per Sec 2.5.7.6 is not required where accidental torsional effects are"
+    },
+    {
+      "bbox": [
+        125.99754,
+        513.16052,
+        486.06502,
+        523.72052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99754,
+            513.16052,
+            486.06502,
+            523.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "includedinthedynamicanalysismodelbyoffsettingthecentreofmassineach"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "included in the dynamic analysis model by offsetting the centre of mass in each"
+    },
+    {
+      "bbox": [
+        125.99754,
+        527.20052,
+        260.16071,
+        537.76052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99754,
+            527.20052,
+            260.16071,
+            537.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "storybytherequiredamount."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "story by the required amount."
+    },
+    {
+      "bbox": [
+        125.99754,
+        547.24052,
+        486.10716,
+        557.80052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99754,
+            547.24052,
+            486.10716,
+            557.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Abaseshear,(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)shallalsobecalculatedusingtheequivalentstaticforce"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "A base shear, (cid:21) shall also be calculated using the equivalent static force"
+    },
+    {
+      "bbox": [
+        125.99754,
+        561.16052,
+        486.08397,
+        571.72052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99754,
+            561.16052,
+            338.75379,
+            571.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "procedureinSec2.5.7.Wherethebaseshear,(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)"
+        },
+        {
+          "bbox": [
+            336.24032,
+            561.60452,
+            343.85251,
+            569.16452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "7(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        },
+        {
+          "bbox": [
+            346.79853,
+            561.16052,
+            486.08397,
+            571.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "islessthan85percentof(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21),all"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 79,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "procedure in Sec 2.5.7. Where the base shear, (cid:21)7(cid:26) is less than 85 percent of (cid:21), all"
+    },
+    {
+      "bbox": [
+        125.99854,
+        575.20042,
+        486.10839,
+        585.76052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99854,
+            575.20042,
+            237.80893,
+            585.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "theforcesbutnotthed"
+        },
+        {
+          "bbox": [
+            234.59992,
+            576.77866,
+            238.96884,
+            584.33866
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 7.56,
+          "text": "("
+        },
+        {
+          "bbox": [
+            237.83937,
+            575.20042,
+            486.10839,
+            585.76042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "riftsobtainedbyresponsespectrumanalysisshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "IIZKYS+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "the forces but not the d(rifts obtained by response spectrum analysis shall be"
+    },
+    {
+      "bbox": [
+        228.72011,
+        581.28442,
+        248.15926,
+        588.84442
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            228.72011,
+            581.28442,
+            248.15926,
+            588.84442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "=.rT"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "=. rT"
+    },
+    {
+      "bbox": [
+        125.99765,
+        589.24042,
+        250.56059,
+        600.36442
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99765,
+            589.24042,
+            226.39527,
+            599.80042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "multipliedbytheratio"
+        },
+        {
+          "bbox": [
+            233.27943,
+            592.80442,
+            238.19919,
+            600.36442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            236.9999,
+            589.8961,
+            243.32383,
+            595.8961
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 6.0,
+          "text": ")(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        },
+        {
+          "bbox": [
+            248.3999,
+            589.24042,
+            250.56059,
+            599.80042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 21,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 9,
+          "font": "IIZKYS+CambriaMath",
+          "size": 6.0
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "multiplied by the ratio T)(cid:13) ."
+    },
+    {
+      "bbox": [
+        125.9989,
+        609.16042,
+        486.11012,
+        619.72042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            609.16042,
+            486.11012,
+            619.72042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Thedisplacementsanddriftsobtainedbyresponsespectrumanalysisshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "The displacements and drifts obtained by response spectrum analysis shall be"
+    },
+    {
+      "bbox": [
+        125.9989,
+        623.20042,
+        486.00643,
+        633.76042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            623.20042,
+            204.40964,
+            633.76042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "multipliedby(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)"
+        },
+        {
+          "bbox": [
+            203.87965,
+            623.64442,
+            208.70131,
+            631.20442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)"
+        },
+        {
+          "bbox": [
+            209.27937,
+            623.20042,
+            486.00643,
+            633.76042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "/.toobtaindesigndisplacementsanddrifts,asdonein"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 67,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "multiplied by (cid:30)(cid:31)/. to obtain design displacements and drifts, as done in"
+    },
+    {
+      "bbox": [
+        125.9989,
+        637.24042,
+        486.11088,
+        647.80042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            637.24042,
+            486.11088,
+            647.80042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "equivalentstaticanalysisprocedure(Sec2.5.7.7).TheP-deltaeffectsshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "equivalent static analysis procedure (Sec 2.5.7.7). The P-delta effects shall be"
+    },
+    {
+      "bbox": [
+        125.99943,
+        651.16042,
+        317.04596,
+        661.72042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99943,
+            651.16042,
+            317.04596,
+            661.72042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "determinedinaccordancewithSec2.5.7.9."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 37,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "determined in accordance with Sec 2.5.7.9."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 37,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 168,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "3216 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   2.5.9.3 Modal story shears and moments (RSA) For each mode, the story shears, story overturning moments, and the shear forces and overturning moments in vertical elements of the structural system at each level due to the seismic forces shall be computed. The peak lateral force &(cid:11)l induced at level (cid:24) in mode m is given by: &(cid:11)l5(cid:1)lk(cid:11)l;lI(cid:11) (6.2.50) Where, (cid:1)l5 Design horizontal spectral acceleration corresponding to period of vibration El of mode m obtained from design response spectrum (Sec 2.5.4.3) k(cid:11)l5 Modal shape coefficient at level (cid:24) in mode m ;l5 Modal participation factor of mode m I(cid:11)5 Weight of floor (cid:24).  2.5.9.4 Structure response (RSA) In the response spectrum analysis method, the base shear (cid:21)7(cid:26); each of the story shear, moment, and drift quantities; and the deflection at each level shall be determined by combining their modal values. The combination shall be carried out by taking the square root of the sum of the squares (SRSS) of each of the modal values or by the complete quadratic combination (CQC) technique. The complete quadratic combination shall be used where closely spaced periods in the translational and torsional modes result in cross-correlation of the modes. The distribution of horizontal shear shall be in accordance with the requirements of Sec 2.5.7.5. It should be noted that amplification of accidental torsion as per Sec 2.5.7.6 is not required where accidental torsional effects are included in the dynamic analysis model by offsetting the centre of mass in each story by the required amount. A base shear, (cid:21) shall also be calculated using the equivalent static force procedure in Sec 2.5.7. Where the base shear, (cid:21)7(cid:26) is less than 85 percent of  (cid:21), all the forces but not the drifts obtained by response spectrum analysis shall be multiplied by the ratio =.(rTT)(cid:13).  The displacements and drifts obtained by response spectrum analysis shall be multiplied by  (cid:30)(cid:31)/. to obtain design displacements and drifts, as done in equivalent static analysis procedure (Sec 2.5.7.7). The P-delta effects shall be determined in accordance with Sec 2.5.7.9. BNBC 2020Part VIChapter 2",
+  "raw_text": "3216 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n2.5.9.3 Modal story shears and moments (RSA)\nFor each mode, the story shears, story overturning moments, and the shear\nforces and overturning moments in vertical elements of the structural system at\neach level due to the seismic forces shall be computed. The peak lateral force\n&(cid:11)l induced at level (cid:24) in mode m is given by:\n&(cid:11)l 5(cid:1)lk(cid:11)l;lI(cid:11) (6.2.50)\nWhere,\n(cid:1)l 5 Design horizontal spectral acceleration corresponding to period of\nvibration El of mode m obtained from design response spectrum\n(Sec 2.5.4.3)\nk(cid:11)l 5 Modal shape coefficient at level (cid:24) in mode m\n;l 5 Modal participation factor of mode m\nI(cid:11) 5 Weight of floor (cid:24).\n2.5.9.4 Structure response (RSA)\nIn the response spectrum analysis method, the base shear (cid:21)7(cid:26); each of the story\nshear, moment, and drift quantities; and the deflection at each level shall be\ndetermined by combining their modal values. The combination shall be carried\nout by taking the square root of the sum of the squares (SRSS) of each of the\nmodal values or by the complete quadratic combination (CQC) technique. The\ncomplete quadratic combination shall be used where closely spaced periods in\nthe translational and torsional modes result in cross-correlation of the modes.\nThe distribution of horizontal shear shall be in accordance with the\nrequirements of Sec 2.5.7.5. It should be noted that amplification of accidental\ntorsion as per Sec 2.5.7.6 is not required where accidental torsional effects are\nincluded in the dynamic analysis model by offsetting the centre of mass in each\nstory by the required amount.\nA base shear, (cid:21) shall also be calculated using the equivalent static force\nprocedure in Sec 2.5.7. Where the base shear, (cid:21)7(cid:26) is less than 85 percent of (cid:21), all\nthe forces but not the d(rifts obtained by response spectrum analysis shall be\n=. rT\nmultiplied by the ratio T)(cid:13) .\nThe displacements and drifts obtained by response spectrum analysis shall be\nmultiplied by (cid:30)(cid:31)/. to obtain design displacements and drifts, as done in\nequivalent static analysis procedure (Sec 2.5.7.7). The P-delta effects shall be\ndetermined in accordance with Sec 2.5.7.9.\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

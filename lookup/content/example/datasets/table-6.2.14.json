@@ -1,0 +1,43 @@
+{
+  "label": "Table 6.2.14",
+  "pdf_page": 148,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/03/p0148.webp",
+  "columns": [
+    "zone",
+    "description",
+    "intensity",
+    "Z_dimensionless"
+  ],
+  "rows": [
+    [
+      1,
+      "Southwestern part including Barisal, Khulna, Jessore, Rajshahi",
+      "Low",
+      0.12
+    ],
+    [
+      2,
+      "Lower Central and Northwestern part including Noakhali, Dhaka, Pabna, Dinajpur, as well as Southwestern corner including Sundarbans",
+      "Moderate",
+      0.2
+    ],
+    [
+      3,
+      "Upper Central and Northwestern part including Brahmanbaria, Sirajganj, Rangpur",
+      "Severe",
+      0.28
+    ],
+    [
+      4,
+      "Northeastern part including Sylhet, Mymensingh, Kurigram",
+      "Very Severe",
+      0.36
+    ]
+  ],
+  "verification": "All four zones, geographic descriptions, intensity labels and coefficients checked against the page image and joined source text.",
+  "related_sources": [
+    "Figure 6.2.24",
+    "Table 6.2.15"
+  ]
+}

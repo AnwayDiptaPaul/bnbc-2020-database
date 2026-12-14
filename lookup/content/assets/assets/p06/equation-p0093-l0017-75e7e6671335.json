@@ -1,0 +1,223 @@
+{
+  "bbox": [
+    197.99962,
+    342.88052,
+    450.05009,
+    353.80052
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 17,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.25:at:pdf-0093-line-0017",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.25",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.25",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 93,
+  "raw_line_sha256": "cb8d4e3b3544873c125546660d9a824632c25696caa67c8e648f029b9fee418a",
+  "raw_page": "raw/part-06/page-0093.json",
+  "raw_page_sha256": "152ebab035a2615eb1f9dbe0adbed3bc410c15eb76501a8fb3c2c5280ac1632c",
+  "raw_text": "W 5XÔ,(cid:30)!Õ−X(cid:11)Ô,(cid:30)!(cid:11)Õ (kN/m ) (6.2.25)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        161.99768,
+        255.16052,
+        471.32816,
+        265.72052
+      ],
+      "line": 11,
+      "text": ",(cid:30)! 5 External pressure coefficients given in Figures 6.2.11 to 6.2.16"
+    },
+    {
+      "bbox": [
+        161.99968,
+        275.20052,
+        416.1284,
+        285.76052
+      ],
+      "line": 12,
+      "text": ",(cid:30)!(cid:11) 5 Internal pressure coefficient given in Figure 6.2.5"
+    },
+    {
+      "bbox": [
+        126.00018,
+        295.24052,
+        486.17516,
+        306.55508
+      ],
+      "line": 13,
+      "text": "Buildings with ℎ>18.3 m: Design wind pressures on components and cladding"
+    },
+    {
+      "bbox": [
+        125.99859,
+        309.16052,
+        486.16507,
+        320.47508
+      ],
+      "line": 14,
+      "text": "for all buildings with ℎ > 18.3 m shall be determined from the following"
+    },
+    {
+      "bbox": [
+        125.99859,
+        323.20052,
+        168.62289,
+        333.76052
+      ],
+      "line": 15,
+      "text": "equation:"
+    },
+    {
+      "bbox": [
+        335.88015,
+        337.68452,
+        340.24907,
+        345.24452
+      ],
+      "line": 16,
+      "text": "(cid:15)"
+    },
+    {
+      "bbox": [
+        197.99962,
+        342.88052,
+        450.05009,
+        353.80052
+      ],
+      "line": 17,
+      "text": "W 5XÔ,(cid:30)!Õ−X(cid:11)Ô,(cid:30)!(cid:11)Õ (kN/m ) (6.2.25)"
+    },
+    {
+      "bbox": [
+        125.99757,
+        363.16052,
+        158.27451,
+        373.72052
+      ],
+      "line": 18,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        161.99804,
+        383.20052,
+        459.3302,
+        393.76052
+      ],
+      "line": 19,
+      "text": "X 5X /for windward walls calculated at height 4above the ground"
+    },
+    {
+      "bbox": [
+        161.99801,
+        404.08052,
+        465.93149,
+        414.64052
+      ],
+      "line": 20,
+      "text": "X 5X 3for leeward walls, side walls, and roofs, evaluated at height ℎ"
+    },
+    {
+      "bbox": [
+        161.9999,
+        425.08042,
+        486.0683,
+        435.64042
+      ],
+      "line": 21,
+      "text": "X(cid:11) 5X3 for windward walls, side walls, leeward walls, and roofs of"
+    },
+    {
+      "bbox": [
+        161.9999,
+        440.08042,
+        486.13287,
+        450.64042
+      ],
+      "line": 22,
+      "text": "enclosed buildings and for negative internal pressure evaluation in"
+    },
+    {
+      "bbox": [
+        162.00018,
+        455.08042,
+        285.69469,
+        465.64042
+      ],
+      "line": 23,
+      "text": "partially enclosed buildings"
+    },
+    {
+      "bbox": [
+        162.00018,
+        476.08042,
+        486.09805,
+        486.64042
+      ],
+      "line": 24,
+      "text": "X(cid:11) 5X/ for positive internal pressure evaluation in partially enclosed"
+    },
+    {
+      "bbox": [
+        161.99943,
+        491.08042,
+        486.00676,
+        501.64042
+      ],
+      "line": 25,
+      "text": "buildings where height 4is defined as the level of the highest opening in"
+    },
+    {
+      "bbox": [
+        161.99923,
+        506.08042,
+        486.17055,
+        516.64042
+      ],
+      "line": 26,
+      "text": "the building that could affect the positive internal pressure. For"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0093-l0017-75e7e6671335.png",
+    "pdf_page": 93,
+    "pixel_bbox": [
+      367,
+      956,
+      1506,
+      1110
+    ],
+    "pixels": [
+      1139,
+      154
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "ce801598ce3b1223b408b9cdb01c33d3410446a91c948af97bd0369649abed8a",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    318.88052,
+    501.84,
+    369.80052
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.4.11.4"
+  ],
+  "transcription_status": "not_transcribed"
+}

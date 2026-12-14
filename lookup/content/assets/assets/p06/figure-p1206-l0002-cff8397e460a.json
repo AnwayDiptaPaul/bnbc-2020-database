@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    125.9999,
+    364.0614,
+    486.00244,
+    374.0214
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.G.1:at:pdf-1206-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.G.1",
+  "official_reference_id": "bnbc:2020:p06:figure:6.G.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1206,
+  "raw_line_sha256": "2b907bfbbcf1e6b88b49ed2db4a6dbcecd85720943093337dc9579a1b571543c",
+  "raw_page": "raw/part-06/page-1206.json",
+  "raw_page_sha256": "37ba5dadf5af053702c7c7ce307351a1496264ad4b341d5f0a0ec9e2c56ad506",
+  "raw_text": "Figure 6.G.1 Normalised Curves for Load Transfer in Skin Friction vs Settlement for",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1206-l0002-cff8397e460a.png",
+    "pdf_page": 1206,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "14ef28f7b425b5ea91edd94c1feebc6fb3725b552c12d9a56f9c773eccdc8f52",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:G:clause:G.4"
+  ],
+  "text_offset": 0
+}

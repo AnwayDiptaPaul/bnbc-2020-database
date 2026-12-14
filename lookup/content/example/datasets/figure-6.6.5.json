@@ -1,0 +1,233 @@
+{
+  "label": "Figure 6.6.5",
+  "pdf_page": 444,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/09/p0444.webp",
+  "raster_crop_origin_px": [
+    226,
+    185
+  ],
+  "ordinate_description": "Pixel y from the top of the crop. Each scale is calibrated by the printed knots.",
+  "definition": "Ψ=(Σ EI/ℓc of compression members)/(Σ EI/ℓ of flexural members) at one column end in the plane considered.",
+  "scales": {
+    "nonsway": {
+      "psi_end_x_px": [
+        127,
+        319
+      ],
+      "k_x_px": 225,
+      "psi": [
+        [
+          474,
+          0
+        ],
+        [
+          427,
+          0.1
+        ],
+        [
+          393,
+          0.2
+        ],
+        [
+          360,
+          0.3
+        ],
+        [
+          336,
+          0.4
+        ],
+        [
+          316,
+          0.5
+        ],
+        [
+          299,
+          0.6
+        ],
+        [
+          285,
+          0.7
+        ],
+        [
+          275,
+          0.8
+        ],
+        [
+          264,
+          0.9
+        ],
+        [
+          255,
+          1
+        ],
+        [
+          207,
+          2
+        ],
+        [
+          187,
+          3
+        ],
+        [
+          168,
+          5
+        ],
+        [
+          152,
+          10
+        ],
+        [
+          137,
+          50
+        ],
+        [
+          121,
+          "∞"
+        ]
+      ],
+      "k": [
+        [
+          474,
+          0.5
+        ],
+        [
+          384,
+          0.6
+        ],
+        [
+          304,
+          0.7
+        ],
+        [
+          238,
+          0.8
+        ],
+        [
+          181,
+          0.9
+        ],
+        [
+          137,
+          1
+        ]
+      ]
+    },
+    "sway": {
+      "psi_end_x_px": [
+        449,
+        645
+      ],
+      "k_x_px": 547,
+      "psi": [
+        [
+          474,
+          0
+        ],
+        [
+          413,
+          1
+        ],
+        [
+          365,
+          2
+        ],
+        [
+          328,
+          3
+        ],
+        [
+          303,
+          4
+        ],
+        [
+          285,
+          5
+        ],
+        [
+          270,
+          6
+        ],
+        [
+          258,
+          7
+        ],
+        [
+          247,
+          8
+        ],
+        [
+          236,
+          9
+        ],
+        [
+          226,
+          10
+        ],
+        [
+          188,
+          20
+        ],
+        [
+          173,
+          30
+        ],
+        [
+          160,
+          50
+        ],
+        [
+          149,
+          100
+        ],
+        [
+          137,
+          "∞"
+        ]
+      ],
+      "k": [
+        [
+          474,
+          1
+        ],
+        [
+          379,
+          1.5
+        ],
+        [
+          304,
+          2
+        ],
+        [
+          228,
+          3
+        ],
+        [
+          190,
+          4
+        ],
+        [
+          173,
+          5
+        ],
+        [
+          152,
+          10
+        ],
+        [
+          144,
+          20
+        ],
+        [
+          137,
+          "∞"
+        ]
+      ]
+    }
+  },
+  "notes": [
+    "Join the two end-restraint readings on a straight line and read k at its crossing of the middle axis. Each of the two charts uses its own scale.",
+    "The graphic defines flexural member span centre to centre of joints. Use the member unsupported length definition in §6.3.10.1.1 for its separate slenderness check."
+  ],
+  "verification": "Checked the two panel titles, Ψ definition, axis positions, finite labeled ticks and limiting cases. Pixel locations are approximate readings from the source chart."
+}

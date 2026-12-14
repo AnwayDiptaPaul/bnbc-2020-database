@@ -1,0 +1,42 @@
+# reinforced-concrete-design
+
+- [Distance between lateral supports for a beam shall not exceed 50 times , the](../records/bb/bb6ad533e5944e1ea7cc5298679ab47eda1bbc0824084ed84f6f40f6467e2ca2.json) · `bnbc:2020:p06:chapter:6:clause:6.3.4.1`
+- [Distance from the fibre of maximum strain to the neutral axis, , shall](../records/73/7322d5eacec18df3db9c701533ab4caa2b699a96697b12153f63cb6fbf016fd3.json) · `bnbc:2020:p06:chapter:6:clause:6.3.2.7.2`
+- [Distribution of Forces in Members](../records/c3/c3a581bfc6af8069318a55ba2c64aa721fcea34256cb8fab3723237854f21698.json) · `bnbc:2020:p06:chapter:6:clause:6.10.3`
+- [Distribution of forces that are perpendicular to the plane of members](../records/3c/3c6eea2caf3d7afbc5c8fdea2bdcb95caac4d27253b7598b390144a625d2e4a3.json) · `bnbc:2020:p06:chapter:6:clause:6.10.3.1`
+- [Distribution of loading](../records/6d/6d3401f24c6a2b2e4ab4c82e0556b997ba664143c009a9b27a88c268fa2ec17e.json) · `bnbc:2020:p06:chapter:6:clause:6.7.1.3`
+- [During erection, precast members and structures shall be adequately](../records/b4/b48158ff576834214134ec36386eb8c77053198c8a3d16574fdc4b2626def32e.json) · `bnbc:2020:p06:chapter:6:clause:6.10.9.2`
+- [Each middle strip shall be proportioned to resist the sum of the](../records/de/de0bfdd468980fdeea1d127aa5eefaaca156fc84c81b989097b29f8197a4578d.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.6.2`
+- [Each precast member shall be marked to indicate its location and](../records/fb/fb0c372420b1c39b7278cbb6d5d12ce31558c9fbd258f2111cc0692cdd50e610.json) · `bnbc:2020:p06:chapter:6:clause:6.10.8.1`
+- [Effective span](../records/45/45df5ec804f17a027a73eb59828350387a030b2118788622aceeeb4eee8aa93a.json) · `bnbc:2020:p06:chapter:6:clause:6.7.1.1`
+- [Effects of forces due to crane loads, vibration, impact, shrinkage,](../records/83/836c364972e23328d44f1c4d74154df43a9a538a603b65ebcdb152677c87bbd0.json) · `bnbc:2020:p06:chapter:6:clause:6.1.4.3:at:pdf-0423-line-0031`
+- [Effects of lateral eccentricity of load shall be taken into account in](../records/c6/c6ff584899900389305c6dcdd74e8cfca22e5498360081e22775c1814abea0f6.json) · `bnbc:2020:p06:chapter:6:clause:6.3.4.2`
+- [EI shall be taken as](../records/7b/7b7e20a7149b2283a14391f5c99e1841df2bcc5e773177e90ea9f91fd957a1b3.json) · `bnbc:2020:p06:chapter:6:clause:6.3.10.6.1`
+- [Elastic analysis](../records/39/39f99dc489d1a3504fb99d44337b7d3da7defb9628d23e1fdad7f7e27e4c6f3a.json) · `bnbc:2020:p06:chapter:6:clause:6.9.1.7`
+- [Elastic behavior shall be an accepted basis for determining internal](../records/81/811f9fc9d98d5ed3bf569e071330712d6a8140290c76baef4ee8696bc3d92677.json) · `bnbc:2020:p06:chapter:6:clause:6.9.2.1`
+- [Elastic second-order analysis](../records/21/219f11f9c662a893b1c778a0ff9ad6a7b21174501bde5d826146498d7f6c2a2e.json) · `bnbc:2020:p06:chapter:6:clause:6.3.10.4`
+- [Embedded items are maintained in the correct position while the](../records/d9/d9bb2ae6f8e637f59729459f1e008783bb83945d560390e1f250b3d9a003cfcd.json) · `bnbc:2020:p06:chapter:6:clause:6.10.7.1.2`
+- [Embedded items are not required to be hooked or tied to](../records/73/73bdacd04c83f294005179df8d558164658eaa24b16c2515b27e0cae76187d42.json) · `bnbc:2020:p06:chapter:6:clause:6.10.7.1.1`
+- [Empirical Method of Design](../records/f9/f9a0841e2724fa806d8932d797c2feed2f1d5bd0a2b86eecb95b524e40cb57bb.json) · `bnbc:2020:p06:chapter:6:clause:6.6.5`
+- [Equilibrium checks of internal resistances and external loads shall be](../records/b6/b6765f960b15fed489842d01061a4ec7f82c1e5b3a91cb253bef4b4f0ceabab8.json) · `bnbc:2020:p06:chapter:6:clause:6.9.2.3`
+- [Equivalent frame](../records/a9/a969450ed88b7b6edfd46a25b1c58670285f2347fefcf23f95852d27c609ea6f.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.2`
+- [Equivalent Frame Method](../records/a2/a283453ad738f082b1d944523c5f6b7910a47f82e5eb5ffd1fbcd97d5db9922e.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7`
+- [Equivalent Square Shapes for Circular or Regular Polygon-Shaped](../records/c2/c2ae9f1092b2d7d90aaf8fcd339f50685d407b9693daa70c6c7bd9bf3bdddc27.json) · `bnbc:2020:p06:chapter:6:clause:6.8.3`
+- [Estimations of differential settlement, creep, shrinkage, expansion of](../records/23/23fb814d0727b674e1242efba8f0f51b3856cafa23a610a0ed8e43bcc63116e6.json) · `bnbc:2020:p06:chapter:6:clause:6.2.2.3`
+- [Evaluation of Strength of Existing Structures](../records/db/db4ae80f9e91df921ecdedfbe9182cb87e982e55bef9a826607ba8693969eafd.json) · `bnbc:2020:p06:chapter:6:clause:6.11`
+- [Evaluation of Strength of Precast Construction](../records/60/60b25d43e0ee3dadbbb5938798f3b446872c3ff10a92f7d9b4280518e2360340.json) · `bnbc:2020:p06:chapter:6:clause:6.10.10`
+- [Except where the provisions of Sec 6.10.5.2 govern, the minimum](../records/f8/f8d7f15e4e3d36773365840800586bf6933390d70708f6ed320af100a4a15c34.json) · `bnbc:2020:p06:chapter:6:clause:6.10.5.1`
+- [Experimental analysis](../records/cb/cbb5cb97c997a6f1a763253ff8d4e2d74cab306f0cc9cef0ad71401741cc59de.json) · `bnbc:2020:p06:chapter:6:clause:6.9.1.9`
+- [Factored moment, M , about each axis separately, in Equation 6.6.18](../records/5e/5e034d60eec28fa80983f7b6380c2d496f431e57c31f9cbe74ef14f2150b9432.json) · `bnbc:2020:p06:chapter:6:clause:6.3.10.6.5`
+- [Factored moments](../records/94/94b78c5b216ae4b72b8af2a758a83455793db841c8a36ac1fa194a9f00f0ab05.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.7`
+- [Factored moments in beams](../records/5e/5e4991178429d0dc17708dc358adc38828e248c909517d62a4fd486864b7aed1.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.5`
+- [Factored moments in middle strips](../records/dc/dc593898a5a542cd816d5922fa81ef3d72f624f5e34daee4adb637a96ebabf71.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.6`
+- [Factored moments shall be taken not less than those occurring with full](../records/14/14e7ec326fa39e29cd9b1ad634f7ef7b6fddfcfa730d519948dfcd0102824c04.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.6.4`
+- [Figure 6.6.10(b) Figure 6.6.10(b).](../records/0a/0a1fe3a46a87f8b798c5333253e53d955800680a86721fa4420ac84d841897ed.json) · `bnbc:2020:p06:figure:6.6.10(b):at:pdf-0461-line-0018-char-0000`
+- [Figure 6.6.30 Figure 6.6.30 Bearing length on support](../records/c1/c1b7a1d99339717e200a843456e48e2922fee5bf624968d887efe04dfa3613a9.json) · `bnbc:2020:p06:figure:6.6.30:at:pdf-0521-line-0027-char-0000`
+- [Figure 6.6.7(a) Figure 6.6.7 (a) Torsional resistance by thin-walled tube; (b) Ineffective inner area](../records/9b/9b4746820c18bdf52936a0a32d3c67f84ed03def2e217ad89dc86018a50e691c.json) · `bnbc:2020:p06:figure:6.6.7(a):at:pdf-0459-line-0021-char-0000`
+- [Folded plates](../records/b0/b07a6188f9c7b79f742c10cf6079aec35f6395a289852c9a573866c4bb58f72f.json) · `bnbc:2020:p06:chapter:6:clause:6.9.1.4`
+- [Folded Plates and Shells](../records/8b/8bf8cd326842c85b447e14575626ec0cacb87df0fe1ad3d2cafd9690e809f909.json) · `bnbc:2020:p06:chapter:6:clause:6.9`
+- [For a panel with beams between supports on all sides, Eq. 6.6.82 shall](../records/3d/3d1090b4f3dffc80b92dad7920c3cb80f42314f32dcb5560a1fee63fb8b50c00.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.1.6`
+- [For cast-in-place walls, area of reinforcement across interface shall](../records/11/11d6f1ea1bc8f63e20c09f7c96b55c8e47c0bbf026db2c224e145b934cee554e.json) · `bnbc:2020:p06:chapter:6:clause:6.8.8.2.2`
+- [For determination of moments in analysis of frames or continuous](../records/53/533d0ac34109f601eaccbba51ec7c425413dd7b32b71fd0d8c318e79128eb1dd.json) · `bnbc:2020:p06:chapter:6:clause:6.1.6.2`

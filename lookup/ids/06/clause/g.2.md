@@ -1,0 +1,1 @@
+- [Method Based on the Theory of Plasticity (Canadian Foundation](../../../records/ee/eeb66629097d1ca4e26d86f80ca5eae5fbedc5ef835f1a7dde887a82f114bbc9.json) · PDF 1202

@@ -1,0 +1,283 @@
+{
+  "bbox": [
+    413.7593,
+    382.12052,
+    450.05358,
+    392.68052
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 26,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.60:at:pdf-0185-line-0026",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.60",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.60",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 185,
+  "raw_line_sha256": "e88d354ed821f32fd8b0a490997e4390d613fc7ed8ab1b0c1ec58721da32a110",
+  "raw_page": "raw/part-06/page-0185.json",
+  "raw_page_sha256": "c7e819106b46bff6369359d9337e8be4188c2d8c4d9aaf7cff062247403f8007",
+  "raw_text": "(6.2.60)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        179.99927,
+        283.69148,
+        484.41383,
+        293.65158
+      ],
+      "line": 16,
+      "text": "h = Height (above base) of level y to which lower connection point is"
+    },
+    {
+      "bbox": [
+        185.28022,
+        286.89294,
+        188.25536,
+        293.37294
+      ],
+      "line": 17,
+      "text": "y"
+    },
+    {
+      "bbox": [
+        199.20088,
+        296.65148,
+        238.07766,
+        306.61148
+      ],
+      "line": 18,
+      "text": "attached."
+    },
+    {
+      "bbox": [
+        180.00043,
+        315.61148,
+        444.75545,
+        325.57148
+      ],
+      "line": 19,
+      "text": "h = Story height used in the definition of the allowable drift "
+    },
+    {
+      "bbox": [
+        185.27639,
+        318.81284,
+        448.11551,
+        325.29284
+      ],
+      "line": 20,
+      "text": "sx a"
+    },
+    {
+      "bbox": [
+        125.99048,
+        333.73148,
+        484.48434,
+        343.69148
+      ],
+      "line": 21,
+      "text": "For two connection points on separate structures, A and B, or separate structural"
+    },
+    {
+      "bbox": [
+        125.99216,
+        347.17148,
+        468.34396,
+        357.13148
+      ],
+      "line": 22,
+      "text": "systems, one at level x and the other at level y, D shall be determined as follows:"
+    },
+    {
+      "bbox": [
+        331.08075,
+        350.37284,
+        333.933,
+        356.85284
+      ],
+      "line": 23,
+      "text": "c"
+    },
+    {
+      "bbox": [
+        199.7998,
+        367.15209,
+        261.25937,
+        378.40616
+      ],
+      "line": 24,
+      "text": "D  "
+    },
+    {
+      "bbox": [
+        206.27796,
+        371.54144,
+        269.83556,
+        380.72144
+      ],
+      "line": 25,
+      "text": "c xA yB"
+    },
+    {
+      "bbox": [
+        413.7593,
+        382.12052,
+        450.05358,
+        392.68052
+      ],
+      "line": 26,
+      "text": "(6.2.60)"
+    },
+    {
+      "bbox": [
+        125.99808,
+        415.10132,
+        279.38246,
+        426.76052
+      ],
+      "line": 27,
+      "text": "Dc shall not exceed Dc max given by:"
+    },
+    {
+      "bbox": [
+        199.91765,
+        424.2724,
+        311.60001,
+        444.28606
+      ],
+      "line": 28,
+      "text": "D  h x  aA  h y  aB"
+    },
+    {
+      "bbox": [
+        206.51609,
+        437.54134,
+        228.62185,
+        446.72134
+      ],
+      "line": 29,
+      "text": "cmax"
+    },
+    {
+      "bbox": [
+        248.51913,
+        441.94606,
+        296.69502,
+        453.16606
+      ],
+      "line": 30,
+      "text": "h h"
+    },
+    {
+      "bbox": [
+        253.79808,
+        446.42134,
+        450.05285,
+        458.68042
+      ],
+      "line": 31,
+      "text": "sx sx (6.2.61)"
+    },
+    {
+      "bbox": [
+        126.00036,
+        474.89424,
+        158.27204,
+        485.41324
+      ],
+      "line": 32,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        194.51793,
+        491.93424,
+        354.41243,
+        502.45324
+      ],
+      "line": 33,
+      "text": "= Deflection at level y of structure B"
+    },
+    {
+      "bbox": [
+        176.40034,
+        506.20042,
+        191.59637,
+        516.76042
+      ],
+      "line": 34,
+      "text": "(cid:23)HA"
+    },
+    {
+      "bbox": [
+        194.64062,
+        511.85424,
+        363.41514,
+        522.37324
+      ],
+      "line": 35,
+      "text": "= Allowable story drift for structure B"
+    },
+    {
+      "bbox": [
+        176.40034,
+        526.12042,
+        192.43649,
+        536.68042
+      ],
+      "line": 36,
+      "text": "∆'A"
+    },
+    {
+      "bbox": [
+        126.00028,
+        545.44042,
+        486.12648,
+        556.00042
+      ],
+      "line": 37,
+      "text": "The effects of relative seismic relative displacements shall be considered in"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0185-l0026-96f2da0419ba.png",
+    "pdf_page": 185,
+    "pixel_bbox": [
+      367,
+      1074,
+      1506,
+      1227
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "a846bd5f2f8b3a006ec721be8d1378471c949ee83dfb128ca688798a1e50754a",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    358.12052,
+    501.84,
+    408.68052
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.15.4"
+  ],
+  "transcription_status": "not_transcribed"
+}

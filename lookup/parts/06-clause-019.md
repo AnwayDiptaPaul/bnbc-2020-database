@@ -1,0 +1,36 @@
+- [4.7.1.1.1 · Lengthening joints (End Joints)](../records/34/344992a52c33b42456155415bbfa81951577a45154b7e2c98f06d00c859f4a03.json) · PDF 365
+- [4.7.1.1.2 · Bearing joints](../records/f6/f6c9f7e60ef2dc149dbf5ea0f5621f03d1c0b9f35e10a16602563e344ca8ffbe.json) · PDF 366
+- [4.7.1.2 · Modern practices](../records/99/99f392063fc2154e12f3775699f4c23da50a4d194339eecc8faeaf30e75793f9.json) · PDF 367
+- [4.7.1.3 · Fixing methods and fastening devices](../records/f3/f31447aea2829b3bc364bfd2970a288edb29857c052fd3890c8d7f045cbd4373.json) · PDF 367
+- [4.7.1.3.1 · Normally 1.60 mm diameter galvanized iron wire may be used for tight](../records/01/01f48ff30bda0bf8860590c410472cae61bc8f4c85355865c755f09389555fc7.json) · PDF 367
+- [4.7.1.3.2 · Wire Bound Joints](../records/59/593cca73872fb3584796f2f895c53595a3d4331b362636d3874c4936ee1792ea.json) · PDF 367
+- [4.7.1.3.3 · Pin And Wire Bound Joints](../records/4e/4e6c1c41a0586742ed96f635cb3bb869c76ac450e29f684125bd62299b13c420.json) · PDF 367
+- [4.7.1.3.4 · Fish Plates/Gusset Plated Joints](../records/b6/b6e45a3f8c430ade12903d5624e1921fd254961999c41e27727bdcb3067c0e8a.json) · PDF 367
+- [4.7.1.3.5 · Horned Joints](../records/6b/6bf92b18fd7bfe53af650ad7692de931c42f433e49a54a27c79c7ffcde50ffc0.json) · PDF 367
+- [4.7.1.4 · For any complete joint alternative for a given load and geometry, description](../records/d8/d86bc87afdf249fea43d8ca3b500714c8bfe38ef3b93d94470b170fdf6df946b.json) · PDF 368
+- [4.7.1.5 · Tests on full scale joints or on components shall be carried out in a](../records/a1/a167c729079f71489f1b1ce85ed9ddc946649b6d2bce5e6394a736a5eff28792.json) · PDF 368
+- [4.7.1.6 · In disaster high wind and seismic areas, good construction practice shall be](../records/bb/bb6d09c9cda2432a139a43b116e6abb006fc8c11b079c01bee815938690afe03.json) · PDF 368
+- [4.8 · Storage of Bamboo](../records/31/312c53c5c0b5bd04ca9a0100350354f520a71bcf53e349e07b9c7c5b51fe01dd.json) · PDF 372
+- [4.9 · Related References](../records/b0/b060b3cb7f234a2503fe162908e4413831a66eef957a48e8a3bf365d17c4c541.json) · PDF 372
+- [5.1 · General](../records/d3/d369bb8be66d612b6f6482f358e909ed790b0e61e50048de35618064623ab35d.json) · PDF 373
+- [5.1.1 · Scope](../records/76/76a2a214e1188a6397cafb2c733051ff9aa83ab47efdb12c574917f5b1084e7a.json) · PDF 373
+- [5.1.2 · Notation](../records/a4/a46e5ad67d10002f4cceeaf16c5f32aebf55c78ce1492997f61811d74486666b.json) · PDF 373
+- [5.2 · Constituents Of Concrete](../records/75/759ab610838df0da452c41c17b0b0b003f2a53b490b3da1197c2a0467faecc6b.json) · PDF 373
+- [5.2.1 · Cement](../records/c3/c330cc8240403b7ef83025e85b83d10727bd2002223ee6977e6ff870e2fa1722.json) · PDF 373
+- [5.2.1.1 · Cement shall conform to one of the following specifications:](../records/a1/a1bd1a62c5b9d4217cd15f835e77aa913cd6c2a73e1412ae9bf364d2edd566f5.json) · PDF 373
+- [5.2.1.2 · Cement used in the construction shall be the same as that used in the](../records/c5/c517f24603f6ba288dc1484f6573141552fb8bd6795c6b171b01a200ca71a7b9.json) · PDF 373
+- [5.2.2 · Aggregates](../records/f9/f904ae0c4de6a8ee3e626562ead5e202addd5813c747d3c862c604e8ebe731fd.json) · PDF 374
+- [5.2.2.1 · Concrete aggregates shall conform to the standards “Coarse and Fine](../records/62/624b857fa63aafff7a954f348c4f550af869664043604fff77caeb58ed193507.json) · PDF 374
+- [5.2.2.2 · Maximum nominal size of coarse aggregate shall be the minimum of the](../records/05/05023590f9ec69c14109bff2bd2a93348a95b5ed37c8af5a7c9c56d3d5e7c8e4.json) · PDF 374
+- [5.2.2.3 · Coarse aggregate made from Grade A brick as specified in BDS 208](../records/00/0072c6bbc5e133d31ed0eda3311458a184794072eb74f5c20e0b52c09b91773a.json) · PDF 374
+- [5.2.3 · Water](../records/44/44d168aaa962388f606caa7a5f710e18c516bc30402952cf42491037fc288964.json) · PDF 374
+- [5.2.3.1 · Water used in mixing concrete shall be clean and free from injurious](../records/c1/c1334f3633d2e7724e56842fcd57d4ae1fe62c97d5d37aaa9339f8b1d656fa2e.json) · PDF 374
+- [5.2.3.2 · For concrete wherein aluminium members will be embedded, mixing](../records/30/305d1a4e5f54e2180e14205315f03eebb4b50483aa04bc67b6e026bf85d4e447.json) · PDF 374
+- [5.2.3.3 · Nonpotable water shall not be used in concrete except the following](../records/b7/b7e13e771c81fb5e83662336e5652a95f4bd72c29f67d0df354942af473de733.json) · PDF 374
+- [5.2.4 · Admixtures](../records/b8/b8623ced2ded2435eb2f10318f44dfc620a8ac6cd2d18f714bf553b106e50a3c.json) · PDF 375
+- [5.2.4.1 · Prior approval of the engineer shall be required for the use of admixtures in](../records/a9/a96190c1a9c3d3765039a650af3173a27d7e852b40f91635e67146cf1d2be4b3.json) · PDF 375
+- [5.2.4.2 · Admixture used in the work shall be the same as that used in the concrete](../records/d5/d5cf460d6653f6622d4c9ca6527b3016f8fb9dbbb6eac4adb4d8476528db6f9d.json) · PDF 375
+- [5.2.4.3 · Admixtures containing chloride other than impurities from admixture](../records/01/01a07c4c3e5fea2ae34cee6a6f4f97a60e162d2e7fe39084b237d5096c7f8381.json) · PDF 375
+- [5.2.4.4 · Air entraining admixtures, if used in concrete, shall conform to](../records/b9/b9f0db693dd419de07ae42b74f724e5a3da29fa4f5ed49205d6324ba47718194.json) · PDF 375
+- [5.2.4.5 · Water reducing admixtures, retarding admixtures, accelerating admixtures,](../records/81/8167ecc4968c8487881a4836bd431608de1d5a20ca1b2d49fd37f1321f7c6bce.json) · PDF 375
+- [5.2.4.6 · Fly ash or other pozzolans used as admixtures shall conform to "Standard](../records/36/3622082cdddc14b89718c0409373eb24e51b4c56981188374b10a9994312ba3a.json) · PDF 375

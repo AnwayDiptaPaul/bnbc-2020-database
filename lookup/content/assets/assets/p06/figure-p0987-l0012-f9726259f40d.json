@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    199.55969,
+    464.2615,
+    412.41519,
+    474.2215
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 12,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.10.3:at:pdf-0987-line-0012-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.10.3",
+  "official_reference_id": "bnbc:2020:p06:figure:6.10.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 987,
+  "raw_line_sha256": "6d8b56afd96de9cd1a9e45348b58567d1605ffe80bf59155fd0b12eda3fb3990",
+  "raw_page": "raw/part-06/page-0987.json",
+  "raw_page_sha256": "d458319a93dac4e4921a053a6da3a70250d17cd4ba1e28f1721adbaa2dffcf1c",
+  "raw_text": "Figure 6.10.3. Weld access hole detail (FEMA 350)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0987-l0012-f9726259f40d.png",
+    "pdf_page": 987,
+    "pixel_bbox": [
+      598,
+      430,
+      1238,
+      1423
+    ],
+    "pixels": [
+      640,
+      993
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "c23091d998f09f7197a9572a0c91acec35b164f8db45c16b9d6a13c6f1813076",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    199.55969,
+    143.52,
+    412.41519,
+    474.2215
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.20.11.4"
+  ],
+  "text_offset": 0
+}

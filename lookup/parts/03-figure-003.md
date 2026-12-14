@@ -1,0 +1,8 @@
+- [3.F.5 · Figure 3.F.5 Figure 3.F.5 Parking stall requirements](../records/09/0912f89e03a0a870461d117e412864375ce89c0cc2a64a98c1888248d230c934.json) · PDF 237
+- [3.F.6 · Figure 3.F.6 Figure 3.F.6 Provision for on-street parking beside primary road](../records/9d/9d2b58f9f04dc5697d6fc5f1b1e680fe36075ebba9053d59d07185f7b919f2bb.json) · PDF 233
+- [3.F.8 · Figure 3.F.8 Figure 3.F.8 Parking stall size variation due to obstructions](../records/90/90a149da50dafa8fa246d7df3afb6c86cb8363dab5c5838655e728b5e37523b3.json) · PDF 237
+- [3.F.9 · Figure 3.F.9 Figure 3.F.9 Carriageway ramp width](../records/ba/ba1e85fb1f5cd80b835c6c2b6534260fdcc4edd2f67186af1db57e7776d33c11.json) · PDF 238
+- [3.F.10 · Ramps with the same gradient and change in gradient](../records/45/451a03c3385c0c89be4dfd1c99949cd57bd458966286a5be149f27c8ad191dc1.json) · PDF 239
+- [3.F.11 · Relationship between floor-to-floor height, ramp gradient and ramp length](../records/05/05c20416f6bbf20d4f99e11c94068c98fde54a0c7553200fee1d4375aeb54571.json) · PDF 240
+- [3.F.12 · Figure 3.F.12 Figure 3.F.12 Queuing space and loading from and unloading to same](../records/ca/ca108127fc36d118114aa6053d0353396270c6a52b25b9a1cc2eee2790856bf5.json) · PDF 242
+- [3.F.13 · Figure 3.F.13 Figure 3.F.13 Queuing space and loading from and unloading to diff](../records/42/42d1deaf9ce2db3fb294c0c8d81c55c9efa419c6ba89ee760ae26319ecfbe86c.json) · PDF 242

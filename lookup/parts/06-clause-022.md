@@ -1,0 +1,36 @@
+- [5.12 · Evaluation and Acceptance of Concrete](../records/e6/e6b83a9dc86a37e1937c840eacff96481f243a4e45570dcf9fe45f414d1c4e99.json) · PDF 387
+- [5.12.1 · General](../records/05/05a6d4d024498eab05182ed58e9b95d694734a800004fa8056710d04d172da73.json) · PDF 387
+- [5.12.1.1 · Concrete shall be proportioned to provide an average compressive](../records/69/69d0b347a1ce4f856633b4dacf9e002df7d7ca4d2b122ea221b2e606a91791f8.json) · PDF 387
+- [5.12.1.2 · Requirements of shall be based on tests of cylinders made and tested as](../records/82/824320f9c494ec8841dfbd4bc3ab22414e5436368c559c02eb19d3fcdc1b4459.json) · PDF 387
+- [5.12.1.3 · Unless otherwise specified, ′ shall be based on 28 day tests. Test age](../records/fe/fe99143840b0473a3978ee6135e3e364c190fee2b858549c199488e6b38a68f7.json) · PDF 387
+- [5.12.1.4 · Splitting tensile strength tests shall not be used as a basis for field](../records/28/28b34160053245fddd92dd388a1c3e769dd9769386ad569760b055c744055967.json) · PDF 387
+- [5.12.2 · Frequency of Testing](../records/41/41066a08eae8fc4b9aa9f00fa07a9aa8bf0bb04966cbacfaa5fbac546171a519.json) · PDF 387
+- [5.12.2.1 · Samples for strength tests of each class of concrete placed each day shall](../records/c7/c75bb92bc51ce6b7452bbcd27dc5946634651028f4659b6cd015ee69d20f272f.json) · PDF 387
+- [5.12.2.2 · On a given project, if the total volume of concrete is such that frequency](../records/39/398abc7e423766a8dabe61ab984ddd02edc1a8f105f46d0c91003b10de9d6937.json) · PDF 387
+- [5.12.2.3 · When the total quantity of a given class of concrete is less than 20 m3,](../records/2b/2bf2e300c8a0f17608ee018e0a88d793472afbcd114d203031b2e4676d90e35a.json) · PDF 387
+- [5.12.2.4 · A strength test shall be the average of the strengths of at least two 150](../records/2c/2c7e00b9990970e8b86982107002962f0c38f478aacfaa8e1136f8686a4e2f9c.json) · PDF 387
+- [5.12.3 · Laboratory Cured Specimens](../records/c5/c5c6dcf7e1170300d65b4886d6990de276aac5695211b7ed402c7e37c161719d.json) · PDF 387
+- [5.12.3.1 · Samples for strength tests shall be taken in accordance with "Method of](../records/f6/f6ee79d815fb119835626341a2f24387cc2355efa2f2db4aa08b6e989d0efcf7.json) · PDF 387
+- [5.12.3.2 · Cylinders for strength tests shall be moulded and laboratory cured in](../records/dd/dd209e456b1fa1f27d203462db8c97d76415e2b901705ffe9c1a6c1a8f6c47c5.json) · PDF 387
+- [5.12.3.3 · Strength level of an individual class of concrete shall be considered](../records/ab/abcaa8b8f58c93dfa772a48e18c48b6512630a0a52a26352516819cbc483bb41.json) · PDF 388
+- [5.12.3.4 · If either of the requirements of Sec 5.12.3.3 are not met, steps shall be](../records/6d/6de37d3cd512b3ccb8ddfbab3ae2a6369ed8cf35b840278aba62d28cd4c7af18.json) · PDF 388
+- [5.12.4 · Field Cured Specimens](../records/bf/bf85ef75c2770a614576a207b6add5263bf4acc16e899ee330d57c87959be2e2.json) · PDF 388
+- [5.12.4.1 · The engineer may require strength tests of cylinders cured under field](../records/a5/a5203c5e57432027afef5b12dbdcd4a0c34a61222632d463c892741b1baf1176.json) · PDF 388
+- [5.12.4.2 · Field cured cylinders shall be cured under field conditions in accordance](../records/58/58cc698ed5551f03fee86bdcb3d3502a478f1037310468e39c6739bf18010375.json) · PDF 388
+- [5.12.4.3 · Field cured test cylinders shall be moulded at the same time and from](../records/ad/ad4f749d3c88607a99a574c8f7585cdf0fc77feaaf03c4ca5bc0558ead7d0ac7.json) · PDF 388
+- [5.12.4.4 · Procedures for protecting and curing concrete shall be improved when](../records/43/43d8fa59c7134ca772d33ffdf09f09a0512fc97881bbbd7993a7cd84e5d9314d.json) · PDF 388
+- [5.12.5 · Investigation of Low Strength Test Results](../records/bf/bf1b81338c3ff071e5b201f40bb1df165ec34b9df3a739d4ae07392e6eefd99b.json) · PDF 388
+- [5.12.5.1 · If the result of any strength test (Sec 5.12.2.4) of laboratory cured](../records/a3/a37a42b02673cfd1bb11b2a598764ec3002f4725b9890e1e949f758383b7ab50.json) · PDF 388
+- [5.12.5.2 · If the likelihood of low strength concrete is confirmed and computations](../records/94/94b2136973b60ddd1f2e4e4eff77fc5e84ce95f8af030d2c95f82f1e7c11407d.json) · PDF 388
+- [5.12.5.3 · If concrete in the structure is expected to be dry under service](../records/97/9730fc59c4a05e38c4277f58dc3a902dd90a4e792c25c2a2cbdcc49036710d50.json) · PDF 388
+- [5.12.5.4 · Concrete in an area represented by core tests shall be considered](../records/62/628c09fe7cba774a230450ee236349b440be4530fddc2d09a28fe4e1349ae6e3.json) · PDF 389
+- [5.12.5.5 · If the criteria of Sec 5.12.5.4 above are not met, and if structural](../records/12/12da0469993d01b46430e1358c24aa15c22aeccc01b1ba904e735f06ba39eab2.json) · PDF 389
+- [5.13 · Properties of Concrete](../records/3c/3ce204fed38d94c3a6556b1138fbd9fca7546a40da325a0e9fce5908f5e0ab61.json) · PDF 389
+- [5.13.1 · Strength](../records/2d/2d9ac39ce64e4a265e7dd319ff8265b9b5777d6dac9f5384fe18b4d11d45d5ac.json) · PDF 389
+- [5.13.2 · Modulus of Elasticity](../records/ef/efc6d45cd07169f2afdb059fad052bf2c2546b0567cdd91e3c12620c6ba26115.json) · PDF 389
+- [5.13.2.1 · Modulus of elasticity for stone aggregate concrete may be taken as](../records/dc/dc69fa8e138c19181d296e32e81b47bdaec715dd4fde6b8d4f4ef0cf7a83c763.json) · PDF 389
+- [5.13.2.2 · Modulus of elasticity for brick aggregate concrete may be taken as](../records/b6/b6e713b2dce2bbe8bf13f9fd13855f2829c7f6579be69b27ea82414bd93f8c79.json) · PDF 389
+- [5.13.3 · Creep](../records/53/5373a01d1d48f05d21b03bf9a789e6a252eedd7be98551d3dc80ebf704f41546.json) · PDF 389
+- [5.13.4 · Shrinkage](../records/2c/2c90a92996828151e766d45d2537527493d3dc97f16f2818f8426d2ce0da1ba5.json) · PDF 389
+- [5.13.5 · Thermal Strains](../records/8c/8cb6e98f4ccc05f3505ab5a39ca8b150830028fed38374b3d1b80ea8c30d2e0b.json) · PDF 390
+- [5.14 · Concreting in Adverse Weather](../records/31/311d3a7220018f2798329753543f9c513b1fd0ca9f487798ab746a7703bfa241.json) · PDF 391

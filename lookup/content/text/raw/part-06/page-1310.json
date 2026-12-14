@@ -1,0 +1,2481 @@
+{
+  "clean_text": "4358 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nFigure 6.M.5 Elements of helicoidal stair\nM.3.3 Effective Span\nHelicoidal stairs shall be supported with stringer beams at landing levels (Figure\n6.M.5). The effective span for the stair shall be R, , where  is the total angle\nsubtended by helix in plan measured horizontally (Figure 6.M.5) from the face of the\nstringer beams.\nM.3.4 Depth of Section\nThe depth of the section shall be taken as the minimum thickness perpendicular to the\nsoffit of the stair unless otherwise the large geometric dimensions warrant calculating\nthe deflections through a suitable numerical analysis.\nM.3.5 Design\nThe moments, thrust, torsion and shear forces shall be obtained from the following\nequations:\nLateral moment (in-plane moment):\nM  M sinθsin-HR θtan cosθsinHR sinθ nR sin(R sin R θ)(6.M.2)\nn o 2 2 1 1 2\nTorsional moment:\nT  (M sinθ -HR θcosθ tan nR 2sinθ -nR R θ)cos HR sin θsin ) (6.M.3)\no 2 1 1 2 2\nVertical moment (bending moment):\n( ) M y  M o cosθ  HR 2 θtanφsin θ -nR 1 2 θ (6.M.4)\nThrust (axial force):\nN H sinθ -nR  (6.M.5)\n1\nLateral shearing force across stair:\nVn  nR\n1\nθ - H  (6.M.6)\nRadial horizontal shearing force:\nV Hcosθ (6.M.7)\nh\nWhere,\nM = redundant moment acting tangentially at mid-span = k nR2 (6.M.8)\no 1 2\nH = horizontal redundant force at mid-span = k nR (6.M.9)\n2 2\nM = vertical moment at supports = k nR2 (6.M.10)\nvs 3 2\nBNBC 2020 Part VI Appendix",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        144.3599,
+        67.59078,
+        399.50524,
+        78.87078
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            67.59078,
+            399.50524,
+            78.87078
+          ],
+          "font": "XXRQHY+SutonnyMJ",
+          "size": 11.28,
+          "text": "4358evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "XXRQHY+SutonnyMJ",
+          "size": 11.28
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "4358 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        224.158,
+        230.37103,
+        387.18133,
+        239.73303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            224.158,
+            230.37103,
+            387.18133,
+            239.73303
+          ],
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 9.362,
+          "text": "Figure6.M.5Elementsofhelicoidalstair"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 9.362
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Figure 6.M.5 Elements of helicoidal stair"
+    },
+    {
+      "bbox": [
+        144.35691,
+        249.93103,
+        236.30941,
+        259.29303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35691,
+            249.93103,
+            236.30941,
+            259.29303
+          ],
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 9.362,
+          "text": "M.3.3EffectiveSpan"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 9.362
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "M.3.3 Effective Span"
+    },
+    {
+      "bbox": [
+        144.35691,
+        266.85103,
+        466.97459,
+        276.21303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35691,
+            266.85103,
+            466.97459,
+            276.21303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "Helicoidalstairsshallbesupportedwithstringerbeamsatlandinglevels(Figure"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "Helicoidal stairs shall be supported with stringer beams at landing levels (Figure"
+    },
+    {
+      "bbox": [
+        144.35691,
+        278.13045,
+        467.10699,
+        287.49319
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35691,
+            278.13103,
+            330.53961,
+            287.49303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "6.M.5).Theeffectivespanforthestairshallbe"
+        },
+        {
+          "bbox": [
+            333.39267,
+            278.13045,
+            341.71946,
+            287.49319
+          ],
+          "font": "QFLSJM+Symbol",
+          "size": 9.36274,
+          "text": ""
+        },
+        {
+          "bbox": [
+            339.4749,
+            278.13103,
+            360.77656,
+            287.49303
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 9.362,
+          "text": "R,,"
+        },
+        {
+          "bbox": [
+            364.31961,
+            278.13103,
+            387.18782,
+            287.49303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "where"
+        },
+        {
+          "bbox": [
+            390.72035,
+            278.13103,
+            397.99015,
+            287.49303
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 9.362,
+          "text": ""
+        },
+        {
+          "bbox": [
+            401.52029,
+            278.13103,
+            467.10699,
+            287.49303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "isthetotalangle"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 9.362
+        },
+        {
+          "characters": 61,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        },
+        {
+          "characters": 1,
+          "font": "QFLSJM+Symbol",
+          "size": 9.36274
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "6.M.5). The effective span for the stair shall be R, , where  is the total angle"
+    },
+    {
+      "bbox": [
+        144.35833,
+        289.41103,
+        466.97578,
+        298.77303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35833,
+            289.41103,
+            466.97578,
+            298.77303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "subtendedbyhelixinplanmeasuredhorizontally(Figure6.M.5)fromthefaceofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "subtended by helix in plan measured horizontally (Figure 6.M.5) from the face of the"
+    },
+    {
+      "bbox": [
+        144.35833,
+        300.69103,
+        201.65248,
+        310.05303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35833,
+            300.69103,
+            201.65248,
+            310.05303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "stringerbeams."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "stringer beams."
+    },
+    {
+      "bbox": [
+        144.35833,
+        317.61103,
+        244.47049,
+        326.97303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35833,
+            317.61103,
+            244.47049,
+            326.97303
+          ],
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 9.362,
+          "text": "M.3.4DepthofSection"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 19,
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 9.362
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "M.3.4 Depth of Section"
+    },
+    {
+      "bbox": [
+        144.35833,
+        334.53103,
+        467.09255,
+        343.89303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35833,
+            334.53103,
+            467.09255,
+            343.89303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "Thedepthofthesectionshallbetakenastheminimumthicknessperpendiculartothe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "The depth of the section shall be taken as the minimum thickness perpendicular to the"
+    },
+    {
+      "bbox": [
+        144.35833,
+        345.81103,
+        467.1394,
+        355.17303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35833,
+            345.81103,
+            467.1394,
+            355.17303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "soffitofthestairunlessotherwisethelargegeometricdimensionswarrantcalculating"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "soffit of the stair unless otherwise the large geometric dimensions warrant calculating"
+    },
+    {
+      "bbox": [
+        144.35833,
+        357.09103,
+        343.84696,
+        366.45303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35833,
+            357.09103,
+            343.84696,
+            366.45303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "thedeflectionsthroughasuitablenumericalanalysis."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 48,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "the deflections through a suitable numerical analysis."
+    },
+    {
+      "bbox": [
+        144.35833,
+        372.57103,
+        205.23184,
+        381.93303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35833,
+            372.57103,
+            205.23184,
+            381.93303
+          ],
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 9.362,
+          "text": "M.3.5Design"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 9.362
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "M.3.5 Design"
+    },
+    {
+      "bbox": [
+        144.35833,
+        387.57103,
+        467.13598,
+        396.93303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35833,
+            387.57103,
+            467.13598,
+            396.93303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "Themoments,thrust,torsionandshearforcesshallbeobtainedfromthefollowing"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "The moments, thrust, torsion and shear forces shall be obtained from the following"
+    },
+    {
+      "bbox": [
+        144.35833,
+        396.93103,
+        182.95476,
+        406.29303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35833,
+            396.93103,
+            182.95476,
+            406.29303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "equations:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "equations:"
+    },
+    {
+      "bbox": [
+        144.35833,
+        412.05103,
+        279.31145,
+        421.41303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35833,
+            412.05103,
+            279.31145,
+            421.41303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "Lateralmoment(in-planemoment):"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "Lateral moment (in-plane moment):"
+    },
+    {
+      "bbox": [
+        146.1601,
+        427.05093,
+        465.71063,
+        436.8832
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            146.1601,
+            428.6831,
+            152.97773,
+            436.8831
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 8.2,
+          "text": "M"
+        },
+        {
+          "bbox": [
+            161.64315,
+            428.6831,
+            166.1364,
+            436.8831
+          ],
+          "font": "QFLSJM+Symbol",
+          "size": 8.2,
+          "text": ""
+        },
+        {
+          "bbox": [
+            169.4403,
+            428.6831,
+            208.99265,
+            436.8832
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 8.2,
+          "text": "Msinθsin"
+        },
+        {
+          "bbox": [
+            209.76255,
+            428.6831,
+            214.02664,
+            436.8831
+          ],
+          "font": "QFLSJM+Symbol",
+          "size": 8.2,
+          "text": ""
+        },
+        {
+          "bbox": [
+            216.00192,
+            428.6832,
+            250.64079,
+            436.8832
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 8.2,
+          "text": "-HRθtan"
+        },
+        {
+          "bbox": [
+            251.76165,
+            428.6831,
+            256.02573,
+            436.8831
+          ],
+          "font": "QFLSJM+Symbol",
+          "size": 8.2,
+          "text": ""
+        },
+        {
+          "bbox": [
+            259.32248,
+            428.6832,
+            274.98087,
+            436.8832
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 8.2,
+          "text": "cosθ"
+        },
+        {
+          "bbox": [
+            276.96163,
+            428.6831,
+            286.51285,
+            436.8831
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 8.2,
+          "text": "sin"
+        },
+        {
+          "bbox": [
+            287.28328,
+            428.6831,
+            298.13513,
+            436.8831
+          ],
+          "font": "QFLSJM+Symbol",
+          "size": 8.2,
+          "text": ""
+        },
+        {
+          "bbox": [
+            300.59934,
+            428.6832,
+            311.50918,
+            436.8832
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 8.2,
+          "text": "HR"
+        },
+        {
+          "bbox": [
+            315.72085,
+            428.6831,
+            325.27207,
+            436.8831
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 8.2,
+          "text": "sin"
+        },
+        {
+          "bbox": [
+            326.03943,
+            428.6832,
+            330.05798,
+            436.8832
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 8.2,
+          "text": "θ"
+        },
+        {
+          "bbox": [
+            344.04197,
+            428.6831,
+            354.89393,
+            436.8831
+          ],
+          "font": "QFLSJM+Symbol",
+          "size": 8.2,
+          "text": ""
+        },
+        {
+          "bbox": [
+            357.23965,
+            428.6832,
+            366.33254,
+            436.8832
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 8.2,
+          "text": "nR"
+        },
+        {
+          "bbox": [
+            369.4796,
+            428.6831,
+            379.03082,
+            436.8831
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 8.2,
+          "text": "sin"
+        },
+        {
+          "bbox": [
+            379.80086,
+            428.6831,
+            384.06495,
+            436.8831
+          ],
+          "font": "QFLSJM+Symbol",
+          "size": 8.2,
+          "text": ""
+        },
+        {
+          "bbox": [
+            384.47975,
+            428.6831,
+            387.20517,
+            436.8831
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 8.2,
+          "text": "("
+        },
+        {
+          "bbox": [
+            388.07975,
+            428.6832,
+            393.08043,
+            436.8832
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 8.2,
+          "text": "R"
+        },
+        {
+          "bbox": [
+            396.1198,
+            428.6831,
+            405.67102,
+            436.8831
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 8.2,
+          "text": "sin"
+        },
+        {
+          "bbox": [
+            419.75816,
+            428.6832,
+            434.90404,
+            436.8832
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 8.2,
+          "text": "Rθ)"
+        },
+        {
+          "bbox": [
+            437.0399,
+            427.05093,
+            465.71063,
+            436.41293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "(6.M.2)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 8.2
+        },
+        {
+          "characters": 13,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 8.2
+        },
+        {
+          "characters": 7,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        },
+        {
+          "characters": 8,
+          "font": "QFLSJM+Symbol",
+          "size": 8.2
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "M  M sinθsin-HR θtan cosθsinHR sinθ nR sin(R sin R θ)(6.M.2)"
+    },
+    {
+      "bbox": [
+        154.68372,
+        433.1342,
+        427.61484,
+        438.8742
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            154.68372,
+            433.1342,
+            315.22578,
+            438.8742
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 5.74,
+          "text": "no22"
+        },
+        {
+          "bbox": [
+            366.71976,
+            433.7779,
+            369.17508,
+            438.6979
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 4.92,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            393.1195,
+            433.1342,
+            395.98405,
+            438.8742
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 5.74,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            425.15951,
+            433.7779,
+            427.61484,
+            438.6979
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 4.92,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 4.92
+        },
+        {
+          "characters": 5,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 5.74
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "n o 2 2 1 1 2"
+    },
+    {
+      "bbox": [
+        144.35706,
+        442.05093,
+        216.07314,
+        451.41293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35706,
+            442.05093,
+            216.07314,
+            451.41293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "Torsionalmoment:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "Torsional moment:"
+    },
+    {
+      "bbox": [
+        145.56542,
+        457.17093,
+        466.18898,
+        467.84722
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            145.56542,
+            460.18622,
+            149.81685,
+            467.84722
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 7.661,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            154.92184,
+            460.18622,
+            159.11974,
+            467.84722
+          ],
+          "font": "QFLSJM+Symbol",
+          "size": 7.661,
+          "text": ""
+        },
+        {
+          "bbox": [
+            162.96154,
+            460.18622,
+            165.50781,
+            467.84722
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 7.661,
+          "text": "("
+        },
+        {
+          "bbox": [
+            166.68453,
+            460.18622,
+            238.5038,
+            467.84722
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 7.661,
+          "text": "Msinθ-HRθcosθ"
+        },
+        {
+          "bbox": [
+            242.40132,
+            460.18622,
+            251.74527,
+            467.84722
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 7.661,
+          "text": "tan"
+        },
+        {
+          "bbox": [
+            253.92327,
+            460.18622,
+            264.83949,
+            467.84722
+          ],
+          "font": "QFLSJM+Symbol",
+          "size": 7.661,
+          "text": ""
+        },
+        {
+          "bbox": [
+            267.9637,
+            460.18622,
+            276.4589,
+            467.84722
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 7.661,
+          "text": "nR"
+        },
+        {
+          "bbox": [
+            280.2032,
+            459.35145,
+            282.49734,
+            463.94846
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 4.597,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            284.40217,
+            460.18622,
+            293.32557,
+            467.84722
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 7.661,
+          "text": "sin"
+        },
+        {
+          "bbox": [
+            295.44265,
+            460.18622,
+            299.19706,
+            467.84722
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 7.661,
+          "text": "θ"
+        },
+        {
+          "bbox": [
+            302.52167,
+            460.18622,
+            305.06793,
+            467.84722
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 7.661,
+          "text": "-"
+        },
+        {
+          "bbox": [
+            307.56212,
+            460.18622,
+            333.75596,
+            467.84722
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 7.661,
+          "text": "nRRθ"
+        },
+        {
+          "bbox": [
+            335.40009,
+            460.18622,
+            350.15331,
+            467.84722
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 7.661,
+          "text": ")cos"
+        },
+        {
+          "bbox": [
+            352.44272,
+            460.18622,
+            363.47872,
+            467.84722
+          ],
+          "font": "QFLSJM+Symbol",
+          "size": 7.661,
+          "text": ""
+        },
+        {
+          "bbox": [
+            366.84226,
+            460.18622,
+            377.03497,
+            467.84722
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 7.661,
+          "text": "HR"
+        },
+        {
+          "bbox": [
+            384.48152,
+            460.18622,
+            393.40492,
+            467.84722
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 7.661,
+          "text": "sin"
+        },
+        {
+          "bbox": [
+            397.08087,
+            460.18622,
+            400.83527,
+            467.84722
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 7.661,
+          "text": "θ"
+        },
+        {
+          "bbox": [
+            403.56073,
+            460.18622,
+            412.48413,
+            467.84722
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 7.661,
+          "text": "sin"
+        },
+        {
+          "bbox": [
+            416.28032,
+            460.18622,
+            420.26412,
+            467.84722
+          ],
+          "font": "QFLSJM+Symbol",
+          "size": 7.661,
+          "text": ""
+        },
+        {
+          "bbox": [
+            421.19995,
+            460.18622,
+            423.74622,
+            467.84722
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 7.661,
+          "text": ")"
+        },
+        {
+          "bbox": [
+            437.63881,
+            457.17093,
+            466.18898,
+            466.53293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "(6.M.3)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 4.597
+        },
+        {
+          "characters": 24,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 7.661
+        },
+        {
+          "characters": 19,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 7.661
+        },
+        {
+          "characters": 7,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        },
+        {
+          "characters": 6,
+          "font": "QFLSJM+Symbol",
+          "size": 7.661
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "T  (M sinθ -HR θcosθ tan nR 2sinθ -nR R θ)cos HR sin θsin ) (6.M.3)"
+    },
+    {
+      "bbox": [
+        175.55841,
+        464.27015,
+        381.61366,
+        472.46846
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            175.55841,
+            464.27015,
+            219.87554,
+            469.63315
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 5.363,
+          "text": "o2"
+        },
+        {
+          "bbox": [
+            280.2032,
+            464.87145,
+            381.61366,
+            472.46846
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 4.597,
+          "text": "1122"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 4.597
+        },
+        {
+          "characters": 2,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 5.363
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "o 2 1 1 2 2"
+    },
+    {
+      "bbox": [
+        144.35508,
+        477.81093,
+        282.4318,
+        487.17293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35508,
+            477.81093,
+            282.4318,
+            487.17293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "Verticalmoment(bendingmoment):"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "Vertical moment (bending moment):"
+    },
+    {
+      "bbox": [
+        146.27353,
+        494.37093,
+        465.83014,
+        510.52311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            292.7519,
+            497.558,
+            341.9029,
+            505.5722
+          ],
+          "font": "FYTNGG+ArialUnicodeMS",
+          "size": 7.991,
+          "text": "()"
+        },
+        {
+          "bbox": [
+            146.27353,
+            497.10911,
+            159.66525,
+            507.52311
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 8.014,
+          "text": "My"
+        },
+        {
+          "bbox": [
+            164.63557,
+            497.10911,
+            169.0269,
+            505.12311
+          ],
+          "font": "QFLSJM+Symbol",
+          "size": 8.014,
+          "text": ""
+        },
+        {
+          "bbox": [
+            172.91631,
+            497.10911,
+            179.57928,
+            505.12311
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 8.014,
+          "text": "M"
+        },
+        {
+          "bbox": [
+            181.91967,
+            501.39625,
+            184.71934,
+            507.00625
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 5.61,
+          "text": "o"
+        },
+        {
+          "bbox": [
+            187.19663,
+            497.10911,
+            197.85899,
+            505.12311
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 8.014,
+          "text": "cos"
+        },
+        {
+          "bbox": [
+            199.67626,
+            497.10911,
+            203.60366,
+            505.12311
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 8.014,
+          "text": "θ"
+        },
+        {
+          "bbox": [
+            206.87716,
+            497.10911,
+            211.26849,
+            505.12311
+          ],
+          "font": "QFLSJM+Symbol",
+          "size": 8.014,
+          "text": ""
+        },
+        {
+          "bbox": [
+            214.55554,
+            497.10911,
+            235.76553,
+            510.52311
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 8.014,
+          "text": "HR2θ"
+        },
+        {
+          "bbox": [
+            238.68007,
+            497.10911,
+            264.21484,
+            505.12311
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 8.014,
+          "text": "tanφsin"
+        },
+        {
+          "bbox": [
+            267.47828,
+            497.10911,
+            271.40568,
+            505.12311
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 8.014,
+          "text": "θ"
+        },
+        {
+          "bbox": [
+            274.43955,
+            497.10911,
+            277.10314,
+            505.12311
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 8.014,
+          "text": "-"
+        },
+        {
+          "bbox": [
+            279.47796,
+            497.10911,
+            288.36459,
+            505.12311
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 8.014,
+          "text": "nR"
+        },
+        {
+          "bbox": [
+            291.60288,
+            494.91625,
+            294.52232,
+            508.92625
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 5.61,
+          "text": "12"
+        },
+        {
+          "bbox": [
+            326.99949,
+            497.10911,
+            330.92689,
+            505.12311
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 8.014,
+          "text": "θ"
+        },
+        {
+          "bbox": [
+            437.1602,
+            494.37093,
+            465.83014,
+            503.73293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "(6.M.4)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 5.61
+        },
+        {
+          "characters": 12,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 8.014
+        },
+        {
+          "characters": 2,
+          "font": "FYTNGG+ArialUnicodeMS",
+          "size": 7.991
+        },
+        {
+          "characters": 2,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 5.61
+        },
+        {
+          "characters": 11,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 8.014
+        },
+        {
+          "characters": 7,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        },
+        {
+          "characters": 2,
+          "font": "QFLSJM+Symbol",
+          "size": 8.014
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "( ) M y  M o cosθ  HR 2 θtanφsin θ -nR 1 2 θ (6.M.4)"
+    },
+    {
+      "bbox": [
+        144.35677,
+        518.13093,
+        219.91202,
+        527.49293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35677,
+            518.13093,
+            219.91202,
+            527.49293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "Thrust(axialforce):"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 19,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "Thrust (axial force):"
+    },
+    {
+      "bbox": [
+        146.52295,
+        530.25093,
+        465.71133,
+        540.02115
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            146.52295,
+            531.55115,
+            152.16171,
+            540.02115
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 8.47,
+          "text": "N"
+        },
+        {
+          "bbox": [
+            156.72196,
+            531.55115,
+            168.08164,
+            540.02115
+          ],
+          "font": "QFLSJM+Symbol",
+          "size": 8.47,
+          "text": ""
+        },
+        {
+          "bbox": [
+            170.40175,
+            531.55115,
+            195.91138,
+            540.02115
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 8.47,
+          "text": "Hsinθ"
+        },
+        {
+          "bbox": [
+            213.0001,
+            531.55115,
+            217.40459,
+            540.02115
+          ],
+          "font": "QFLSJM+Symbol",
+          "size": 8.47,
+          "text": ""
+        },
+        {
+          "bbox": [
+            219.60031,
+            531.55115,
+            234.03124,
+            540.02115
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 8.47,
+          "text": "-nR"
+        },
+        {
+          "bbox": [
+            259.19916,
+            531.55115,
+            263.60364,
+            540.02115
+          ],
+          "font": "QFLSJM+Symbol",
+          "size": 8.47,
+          "text": ""
+        },
+        {
+          "bbox": [
+            437.04061,
+            530.25093,
+            465.71133,
+            539.61293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "(6.M.5)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 8.47
+        },
+        {
+          "characters": 7,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        },
+        {
+          "characters": 4,
+          "font": "QFLSJM+Symbol",
+          "size": 8.47
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "N H sinθ -nR  (6.M.5)"
+    },
+    {
+      "bbox": [
+        234.71876,
+        536.06583,
+        237.67762,
+        541.99483
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            234.71876,
+            536.06583,
+            237.67762,
+            541.99483
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 5.929,
+          "text": "1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 5.929
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "1"
+    },
+    {
+      "bbox": [
+        144.35752,
+        542.61093,
+        273.79182,
+        551.97293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35752,
+            542.61093,
+            273.79182,
+            551.97293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "Lateralshearingforceacrossstair:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "Lateral shearing force across stair:"
+    },
+    {
+      "bbox": [
+        145.20239,
+        557.4711,
+        175.24515,
+        567.1511
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            145.20239,
+            557.4711,
+            154.29508,
+            567.1511
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 7.4,
+          "text": "Vn"
+        },
+        {
+          "bbox": [
+            159.11989,
+            557.4711,
+            163.17477,
+            564.8711
+          ],
+          "font": "QFLSJM+Symbol",
+          "size": 7.4,
+          "text": ""
+        },
+        {
+          "bbox": [
+            167.03937,
+            557.4711,
+            175.24515,
+            564.8711
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 7.4,
+          "text": "nR"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 7.4
+        },
+        {
+          "characters": 1,
+          "font": "QFLSJM+Symbol",
+          "size": 7.4
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "Vn  nR"
+    },
+    {
+      "bbox": [
+        177.12063,
+        561.4938,
+        179.7057,
+        566.6738
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            177.12063,
+            561.4938,
+            179.7057,
+            566.6738
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 5.18,
+          "text": "1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 5.18
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "1"
+    },
+    {
+      "bbox": [
+        181.67952,
+        554.73093,
+        465.71242,
+        564.8711
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            181.67952,
+            557.4711,
+            185.30601,
+            564.8711
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 7.4,
+          "text": "θ"
+        },
+        {
+          "bbox": [
+            202.91951,
+            557.4711,
+            206.76759,
+            564.8711
+          ],
+          "font": "QFLSJM+Symbol",
+          "size": 7.4,
+          "text": ""
+        },
+        {
+          "bbox": [
+            209.76008,
+            557.4711,
+            220.85318,
+            564.8711
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 7.4,
+          "text": "-H"
+        },
+        {
+          "bbox": [
+            254.51929,
+            557.4711,
+            258.36736,
+            564.8711
+          ],
+          "font": "QFLSJM+Symbol",
+          "size": 7.4,
+          "text": ""
+        },
+        {
+          "bbox": [
+            437.04283,
+            554.73093,
+            465.71242,
+            564.09293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "(6.M.6)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 7.4
+        },
+        {
+          "characters": 7,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        },
+        {
+          "characters": 2,
+          "font": "QFLSJM+Symbol",
+          "size": 7.4
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "θ - H  (6.M.6)"
+    },
+    {
+      "bbox": [
+        144.3586,
+        566.97093,
+        267.79205,
+        576.33293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3586,
+            566.97093,
+            267.79205,
+            576.33293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "Radialhorizontalshearingforce:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "Radial horizontal shearing force:"
+    },
+    {
+      "bbox": [
+        145.19857,
+        579.21093,
+        465.71316,
+        588.66821
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            145.19857,
+            579.4212,
+            150.83775,
+            588.6682
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 9.247,
+          "text": "V"
+        },
+        {
+          "bbox": [
+            159.2399,
+            579.42121,
+            164.30686,
+            588.66821
+          ],
+          "font": "QFLSJM+Symbol",
+          "size": 9.247,
+          "text": ""
+        },
+        {
+          "bbox": [
+            167.03899,
+            579.4212,
+            191.00952,
+            588.6682
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 9.247,
+          "text": "Hcosθ"
+        },
+        {
+          "bbox": [
+            437.0424,
+            579.21093,
+            465.71316,
+            588.57293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "(6.M.7)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 9.247
+        },
+        {
+          "characters": 7,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        },
+        {
+          "characters": 1,
+          "font": "QFLSJM+Symbol",
+          "size": 9.247
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "V Hcosθ (6.M.7)"
+    },
+    {
+      "bbox": [
+        150.9586,
+        583.26121,
+        155.57332,
+        592.5082
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            150.9586,
+            583.26121,
+            155.57332,
+            592.5082
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 9.247,
+          "text": "h"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 9.247
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "h"
+    },
+    {
+      "bbox": [
+        144.35956,
+        595.05093,
+        171.65474,
+        604.41293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35956,
+            595.05093,
+            171.65474,
+            604.41293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        144.35956,
+        610.20186,
+        465.70751,
+        621.57852
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35956,
+            612.21093,
+            152.14329,
+            621.57293
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 9.362,
+          "text": "M"
+        },
+        {
+          "bbox": [
+            157.6797,
+            612.21093,
+            362.02299,
+            621.57293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "=redundantmomentactingtangentiallyatmid-span="
+        },
+        {
+          "bbox": [
+            364.4417,
+            612.21093,
+            376.43178,
+            621.57293
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 9.362,
+          "text": "kn"
+        },
+        {
+          "bbox": [
+            378.59866,
+            612.19052,
+            384.32383,
+            621.57852
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 9.388,
+          "text": "R"
+        },
+        {
+          "bbox": [
+            385.19909,
+            610.20186,
+            388.47835,
+            616.77287
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 6.571,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            437.03751,
+            612.21093,
+            465.70751,
+            621.57293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "(6.M.8)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 9.362
+        },
+        {
+          "characters": 1,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 9.388
+        },
+        {
+          "characters": 1,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 6.571
+        },
+        {
+          "characters": 52,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "M = redundant moment acting tangentially at mid-span = k nR2 (6.M.8)"
+    },
+    {
+      "bbox": [
+        152.15971,
+        615.61866,
+        387.63795,
+        623.25287
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.15971,
+            615.61866,
+            371.67933,
+            621.70966
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 6.091,
+          "text": "o1"
+        },
+        {
+          "bbox": [
+            384.35869,
+            616.68187,
+            387.63795,
+            623.25287
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 6.571,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 6.091
+        },
+        {
+          "characters": 1,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 6.571
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "o 1 2"
+    },
+    {
+      "bbox": [
+        144.35669,
+        629.13093,
+        465.71044,
+        638.49293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35669,
+            629.13093,
+            151.10321,
+            638.49293
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 9.362,
+          "text": "H"
+        },
+        {
+          "bbox": [
+            153.47723,
+            629.13093,
+            314.86071,
+            638.49293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "=horizontalredundantforceatmid-span="
+        },
+        {
+          "bbox": [
+            317.27838,
+            629.13093,
+            334.98086,
+            638.49293
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 9.362,
+          "text": "knR"
+        },
+        {
+          "bbox": [
+            437.04039,
+            629.13093,
+            465.71044,
+            638.49293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "(6.M.9)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 9.362
+        },
+        {
+          "characters": 43,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "H = horizontal redundant force at mid-span = k nR (6.M.9)"
+    },
+    {
+      "bbox": [
+        321.47938,
+        632.53867,
+        338.07928,
+        638.62966
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            321.47938,
+            632.53867,
+            338.07928,
+            638.62966
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 6.091,
+          "text": "22"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 6.091
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "2 2"
+    },
+    {
+      "bbox": [
+        144.35655,
+        644.04187,
+        465.83284,
+        655.41852
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35655,
+            646.05093,
+            152.14028,
+            655.41293
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 9.362,
+          "text": "M"
+        },
+        {
+          "bbox": [
+            159.59908,
+            646.05093,
+            279.46536,
+            655.41293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "=verticalmomentatsupports="
+        },
+        {
+          "bbox": [
+            281.88081,
+            646.05093,
+            293.87098,
+            655.41293
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 9.362,
+          "text": "kn"
+        },
+        {
+          "bbox": [
+            295.91808,
+            646.03052,
+            301.64325,
+            655.41852
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 9.388,
+          "text": "R"
+        },
+        {
+          "bbox": [
+            302.51852,
+            644.04187,
+            305.79778,
+            650.61287
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 6.571,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            432.47912,
+            646.05093,
+            465.83284,
+            655.41293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "(6.M.10)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 9.362
+        },
+        {
+          "characters": 1,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 9.388
+        },
+        {
+          "characters": 1,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 6.571
+        },
+        {
+          "characters": 34,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "M = vertical moment at supports = k nR2 (6.M.10)"
+    },
+    {
+      "bbox": [
+        152.1587,
+        649.45866,
+        304.95738,
+        657.09286
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.1587,
+            649.46965,
+            157.15519,
+            655.54665
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 6.077,
+          "text": "vs"
+        },
+        {
+          "bbox": [
+            286.07881,
+            649.45866,
+            289.11853,
+            655.54967
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 6.091,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            301.67812,
+            650.52186,
+            304.95738,
+            657.09286
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 6.571,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 6.077
+        },
+        {
+          "characters": 1,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 6.091
+        },
+        {
+          "characters": 1,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 6.571
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "vs 3 2"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.00301,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.00301,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIAppendix"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 40,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Appendix"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 1310,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "4358 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   Figure 6.M.5 Elements of helicoidal stair M.3.3 Effective Span Helicoidal stairs shall be supported with stringer beams at landing levels (Figure 6.M.5). The effective span for the stair shall be R, , where  is the total angle subtended by helix in plan measured horizontally (Figure 6.M.5) from the face of the stringer beams. M.3.4 Depth of Section The depth of the section shall be taken as the minimum thickness perpendicular to the soffit of the stair unless otherwise the large geometric dimensions warrant calculating the deflections through a suitable numerical analysis. M.3.5 Design The moments, thrust, torsion and shear forces shall be obtained from the following equations: Lateral moment (in-plane moment):  θ)RRnRθHRcosθθtanHR-sinθsinMM21122onsin(sinsinsin(6.M.2) Torsional moment: )sinsincos)-sintan(θHRθRnRθnRθcosθHR-sinθMT221122o (6.M.3) Vertical moment (bending moment): )(θnRθθ2HRθMyMo12-sintanφcos  (6.M.4) Thrust (axial force): 1nR-θsinHN (6.M.5) Lateral shearing force across stair: H-θnRnV1 (6.M.6) Radial horizontal shearing force: HcosθhV (6.M.7) Where, Mo = redundant moment acting tangentially at mid-span = k1n22R (6.M.8) H = horizontal redundant force at mid-span = k2nR2 (6.M.9) Mvs = vertical moment at supports = k3n22R (6.M.10) BNBC 2020Part VIAppendix",
+  "raw_text": "4358 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nFigure 6.M.5 Elements of helicoidal stair\nM.3.3 Effective Span\nHelicoidal stairs shall be supported with stringer beams at landing levels (Figure\n6.M.5). The effective span for the stair shall be R, , where  is the total angle\nsubtended by helix in plan measured horizontally (Figure 6.M.5) from the face of the\nstringer beams.\nM.3.4 Depth of Section\nThe depth of the section shall be taken as the minimum thickness perpendicular to the\nsoffit of the stair unless otherwise the large geometric dimensions warrant calculating\nthe deflections through a suitable numerical analysis.\nM.3.5 Design\nThe moments, thrust, torsion and shear forces shall be obtained from the following\nequations:\nLateral moment (in-plane moment):\nM  M sinθsin-HR θtan cosθsinHR sinθ nR sin(R sin R θ)(6.M.2)\nn o 2 2 1 1 2\nTorsional moment:\nT  (M sinθ -HR θcosθ tan nR 2sinθ -nR R θ)cos HR sin θsin ) (6.M.3)\no 2 1 1 2 2\nVertical moment (bending moment):\n( ) M y  M o cosθ  HR 2 θtanφsin θ -nR 1 2 θ (6.M.4)\nThrust (axial force):\nN H sinθ -nR  (6.M.5)\n1\nLateral shearing force across stair:\nVn  nR\n1\nθ - H  (6.M.6)\nRadial horizontal shearing force:\nV Hcosθ (6.M.7)\nh\nWhere,\nM = redundant moment acting tangentially at mid-span = k nR2 (6.M.8)\no 1 2\nH = horizontal redundant force at mid-span = k nR (6.M.9)\n2 2\nM = vertical moment at supports = k nR2 (6.M.10)\nvs 3 2\nBNBC 2020 Part VI Appendix",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

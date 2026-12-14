@@ -1,0 +1,233 @@
+{
+  "bbox": [
+    444.36585,
+    134.8617,
+    486.07777,
+    144.8217
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 4,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.298:at:pdf-0975-line-0004",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.298",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.298",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 975,
+  "raw_line_sha256": "8abaa98d2feec8d9054276935d5f089521dda0b170a160fb42247b2711007009",
+  "raw_page": "raw/part-06/page-0975.json",
+  "raw_page_sha256": "eaa0b50ec9b745112ac78ea0b06cabbb923a849a8922f99d73f2836c3a9ecf62",
+  "raw_text": "(6.10.298)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        100.4214,
+        485.98344,
+        110.3814
+      ],
+      "line": 2,
+      "text": "(3) The required shear strength of the connection shall be determined using the following"
+    },
+    {
+      "bbox": [
+        144.00063,
+        115.0614,
+        307.95229,
+        125.0217
+      ],
+      "line": 3,
+      "text": "quantity for the earthquake load effect E:"
+    },
+    {
+      "bbox": [
+        444.36585,
+        134.8617,
+        486.07777,
+        144.8217
+      ],
+      "line": 4,
+      "text": "(6.10.298)"
+    },
+    {
+      "bbox": [
+        197.99984,
+        146.0739,
+        291.79218,
+        157.5939
+      ],
+      "line": 5,
+      "text": "(cid:31) = 2ð1.1J%(cid:23)(cid:14)ò⁄=/"
+    },
+    {
+      "bbox": [
+        143.99548,
+        157.0617,
+        173.12145,
+        167.0217
+      ],
+      "line": 6,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        179.16054,
+        176.1416,
+        470.18257,
+        186.1017
+      ],
+      "line": 7,
+      "text": "= ratio of the expected yield stress to the specified minimum yield stress,"
+    },
+    {
+      "bbox": [
+        162.00021,
+        187.5507,
+        483.50518,
+        198.1107
+      ],
+      "line": 8,
+      "text": "Jf f"
+    },
+    {
+      "bbox": [
+        180.83974,
+        197.0216,
+        356.14413,
+        206.9816
+      ],
+      "line": 9,
+      "text": "= nominal plastic flexural strength, (N-mm)"
+    },
+    {
+      "bbox": [
+        161.9996,
+        208.4306,
+        175.20993,
+        218.9906
+      ],
+      "line": 10,
+      "text": "(cid:23)]"
+    },
+    {
+      "bbox": [
+        175.68067,
+        219.1016,
+        371.38225,
+        229.0616
+      ],
+      "line": 11,
+      "text": "= distance between plastic hinge locations, (mm)"
+    },
+    {
+      "bbox": [
+        161.99971,
+        230.5106,
+        171.8278,
+        241.0706
+      ],
+      "line": 12,
+      "text": "=ℎ"
+    },
+    {
+      "bbox": [
+        125.99885,
+        238.1816,
+        486.00179,
+        248.1416
+      ],
+      "line": 13,
+      "text": "When as in Eq. 6.10.298 is used in ASD load combinations that are additive with other"
+    },
+    {
+      "bbox": [
+        125.99985,
+        249.7538,
+        486.0042,
+        261.1016
+      ],
+      "line": 14,
+      "text": "transie(cid:31)nt loads and that are based on Chapter 2 Part 6, the 0.75 combination factor for"
+    },
+    {
+      "bbox": [
+        125.99955,
+        264.1016,
+        287.12483,
+        274.0616
+      ],
+      "line": 15,
+      "text": "transient loads shall not be applied to ."
+    },
+    {
+      "bbox": [
+        277.31949,
+        275.6738,
+        284.20638,
+        286.7138
+      ],
+      "line": 16,
+      "text": "(cid:31)"
+    },
+    {
+      "bbox": [
+        125.99556,
+        283.1816,
+        485.9926,
+        293.1416
+      ],
+      "line": 17,
+      "text": "Connections that accommodate the required interstory drift angle within the connection"
+    },
+    {
+      "bbox": [
+        125.9959,
+        296.1416,
+        485.96529,
+        306.1016
+      ],
+      "line": 18,
+      "text": "elements and provide the measured flexural resistance and shear strengths specified"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0975-l0004-f8cc365b2d9f.png",
+    "pdf_page": 975,
+    "pixel_bbox": [
+      367,
+      332,
+      1506,
+      483
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "cd0fd880712cd94e668661acc526d25877318d68ad641cf8b215263337b2005f",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    110.8617,
+    501.84,
+    160.8217
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.20.9.2.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

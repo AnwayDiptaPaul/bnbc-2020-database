@@ -1,0 +1,1 @@
+- [Gradient, Width and Surface of Accessible Ramp](../../../records/c4/c443cb30f5e284aede40ce38832ad41d935f484097ffb23bd8397b1f0ed2fac4.json) · PDF 202

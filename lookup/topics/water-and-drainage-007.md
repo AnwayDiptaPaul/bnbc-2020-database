@@ -1,0 +1,42 @@
+# water-and-drainage
+
+- [Air Gap](../records/c8/c8b3eeaf348a04f1d215aecc581714426814f7a3c08250613145930c6ae1bfe3.json) · `bnbc:2020:p08:chapter:5:clause:5.18.6`
+- [All piping and fitting shall be designed, installed and maintained as to be and to](../records/94/943fd0aae751d2c0a8358a45943c16c9376bec0265d0640e6633639aaa15a361.json) · `bnbc:2020:p08:chapter:5:clause:5.18.8`
+- [Annulment of License](../records/7d/7d1706a3f198f973a291bbae36f9d52d83c9cb5e4dd435376953aad0689153bf.json) · `bnbc:2020:p08:chapter:5:clause:5.4.3`
+- [Application for individual (permission for DTW Installation) water supply](../records/4d/4dabca4bcb82c20fa6087bcfd0e46282e1e2c9e7ca645e811c2be1888b268003.json) · `bnbc:2020:p08:chapter:5:clause:5.3.3.1`
+- [Application for Permit (Obtaining Public Supply Connection)](../records/04/0414d960cd56b5de57f3e6fae9784a842645c8872b59bdcd4c3768ce33e77cce.json) · `bnbc:2020:p08:chapter:5:clause:5.3.2`
+- [Application of Permit for Bulk Water Supply](../records/c8/c80b232a5a05c7226db7ec4516cd39e3696e7df19a07c2ebecdb1498dd34ccf5.json) · `bnbc:2020:p08:chapter:5:clause:5.3.3`
+- [Back flow](../records/82/82c580ab78e8b395d63f066d9a94fe55b75558009b3bfd2526c9b65168b2e127.json) · `bnbc:2020:p08:chapter:5:clause:5.18.4`
+- [Back flow Protections](../records/ef/ef2db6cc604022e8193bc6cece07dc087691b88303f04471a368030bd5eb4141.json) · `bnbc:2020:p08:chapter:5:clause:5.18.5`
+- [Backflow Prevention](../records/c4/c4b345197bc795db12184fa09f11879d10e9e6b8e2a77f020a65a2981480d4b0.json) · `bnbc:2020:p08:chapter:5:clause:5.15.2`
+- [Based on fixture units](../records/64/64e9116a32db0ea9662ba05ee9d3333254eb7d74879935b29a4aa546c934f87e.json) · `bnbc:2020:p08:chapter:5:clause:5.10.2.1`
+- [Basic Principles](../records/a6/a624b9a436b37f56d29eb4fd711e1af09b848271da47381dfd5cafe4d38ed603.json) · `bnbc:2020:p08:chapter:5:clause:5.15.1`
+- [Buildings equipped with plumbing fixtures and used for human occupancy or](../records/a7/a766061b8237c3a30304b2d9064c80b169ca93eec4a8e2acfa7e7cc4e39482f6.json) · `bnbc:2020:p08:chapter:5:clause:5.5.1.1`
+- [Capacity of Cold Water Storage Tank](../records/2f/2fd4b7151778761e1fdb27efcfbcb6cdcaba6c54b70dc32c1ed070fe0a977b7c.json) · `bnbc:2020:p08:chapter:5:clause:5.12.8`
+- [Capacity of Storage Tank](../records/56/56290ab6c085a037c3e745000d85b2a284bcc5284ce9f91e1a4349d5a61cf3b1.json) · `bnbc:2020:p08:chapter:5:clause:5.9.1`
+- [Chlorination](../records/e4/e491196924a426aa07c22fcb51fbdd7ad3507caa47f0638746c83d5283cecd19.json) · `bnbc:2020:p08:chapter:5:clause:5.23.4`
+- [Cleaning and Disinfecting the System](../records/41/413b0bb9af109e51c19ac7a50cb6eb559639a2082632fe83605af1e7f7476305.json) · `bnbc:2020:p08:chapter:5:clause:5.20`
+- [Cold Water Supply Connection to Water Heaters](../records/d4/d446165d2f6403619321f97bcc37e5e92a6b48ecb692868383c92fb25b5771cb.json) · `bnbc:2020:p08:chapter:5:clause:5.12.5`
+- [Completion Certificate](../records/2b/2bea4b1695acdbaca480a002726735d675de45a9a32f5817d7ee94a87e9dba67.json) · `bnbc:2020:p08:chapter:5:clause:5.21.3`
+- [Completion Certificate](../records/a8/a829654e4cb8f93ca4ab9f5aaf2d74bfb12553fbc16957e2e73b08bb5e9a9117.json) · `bnbc:2020:p08:chapter:5:clause:5.3.6`
+- [Concrete, Pre-stressed or Ferro-cement Structures](../records/00/004124efc3ede8a6d8578d693880bf6f01c787139475e2e71f82b15c0ed12f2c.json) · `bnbc:2020:p08:chapter:5:clause:5.13.3`
+- [Construction of Storage Tank](../records/07/078fdee6d5ff850fd65ea04a767671a4f4423820b9d48e2d2061525701f9e819.json) · `bnbc:2020:p08:chapter:5:clause:5.9.2`
+- [Cooling water](../records/ec/ecc76ded55297129945fb78a1334f2310110507cdd846ba1f271313152ca3174.json) · `bnbc:2020:p08:chapter:5:clause:5.18.3`
+- [Cross-connection](../records/74/74ef02eb44536243f132f486f174b8fc01993fe12841093eff872e4d93c08b79.json) · `bnbc:2020:p08:chapter:5:clause:5.18.1`
+- [Design of Distribution System](../records/eb/eb2ceb6f927caeadb58508fcec2dc1a3a7ec4276045a4fafa1ee613efe683644.json) · `bnbc:2020:p08:chapter:5:clause:5.10`
+- [Design of Water Distribution Pump](../records/90/9069b16089254ee8fbfbd33f7959bdbd8b680766810594179845eacd60beefd5.json) · `bnbc:2020:p08:chapter:5:clause:5.10.5`
+- [Direct Connection to Water Main](../records/0e/0e429ff5d5cda076527334e548f6551ea8159dfe21d0902918f034502391cf17.json) · `bnbc:2020:p08:chapter:5:clause:5.8.1`
+- [Discharge Computation](../records/f6/f6e1a1cc1ebde29afb8b80adae73a7459caa811819e88314f7a0921bcc1cbd4e.json) · `bnbc:2020:p08:chapter:5:clause:5.10.2`
+- [Disinfection Procedure](../records/9f/9f3cd08189cf031a21cc86f1f2a24ab2a9d105434e182ea70bf20bab6f462c16.json) · `bnbc:2020:p08:chapter:5:clause:5.20.2`
+- [Distribution Methods](../records/44/44d129139bf764a75a7da77909e3c6b679c3438afa5aa10ea2552217bf817155.json) · `bnbc:2020:p08:chapter:5:clause:5.11.1`
+- [Drain Cock](../records/54/54977db8064f183f9760f136b5477d159f0c391b5f01f825270928949d344410.json) · `bnbc:2020:p08:chapter:5:clause:5.12.11`
+- [Drainage from well platform or pump house](../records/96/961e07166f10d3d08a5db67945b082a70514be5d325ff3196e2da7eadf6ee57c.json) · `bnbc:2020:p08:chapter:5:clause:5.23.6.4`
+- [Estimates of total water supply requirements for buildings shall be based on the](../records/bc/bc7ee40436fd386da59b749290f23a8adae3906fb3477b745dc65d72f34a3564.json) · `bnbc:2020:p08:chapter:5:clause:5.6.1`
+- [Estimation of Demand Load](../records/5e/5e8910c8cf996c11ccaced47e7b1370e37adaa9ee4a22ed5f1a63260b8d473fc.json) · `bnbc:2020:p08:chapter:5:clause:5.6`
+- [Examination and Certification of Plumber](../records/68/6864fd31bd10f4afa0889f57370791883e4ce179b796c9893586d8c47a36f310.json) · `bnbc:2020:p08:chapter:5:clause:5.4.2`
+- [Excavation of Trenches and Refilling](../records/fd/fd304a85e66a841926389074693a3a3714e680ab5ed45e1fe13cde4ee07c979e.json) · `bnbc:2020:p08:chapter:5:clause:5.16.1`
+- [Figure 8.O.1 Figure 8.O.1 Water supply demand for various load in water supply fixture units (Wsfu)](../records/53/5347853efab48cf2417e03fe2e4ed97db0c96a8a091514b9606fa8a8ff484e5f.json) · `bnbc:2020:p08:figure:8.O.1:at:pdf-0477-line-0002-char-0000`
+- [Figure 8.O.3(c) Figure 8.O.3(c) Gravity water supply system with pressure–reducing valves](../records/d3/d336b5c4d6a29ced211990b883129d195700fe805595ebeddf01d0feab43f2e9.json) · `bnbc:2020:p08:figure:8.O.3(c):at:pdf-0482-line-0002-char-0000`
+- [Figure 8.O.3(d) Figure 8.O.3(d) Hydro-pneumatic system of water supply in a building](../records/82/8254f2b37452985feb26100326b907745c861faec518765c05f8345cd0a87f32.json) · `bnbc:2020:p08:figure:8.O.3(d):at:pdf-0483-line-0002-char-0000`
+- [Flushing valve operated water closets when installed in any building shall be](../records/75/75b575c1b50a31373938e51db19b3f9f1ac37bc616c54f21e4089bd19ffd1a86.json) · `bnbc:2020:p08:chapter:5:clause:5.18.10`
+- [For a down feed water distribution system (roof tank supply), static pressure due](../records/60/60d6a541969f5afae8bf827088660316734ad5b3a8e7c1acbea137b2b67072d8.json) · `bnbc:2020:p08:chapter:5:clause:5.10.4.2`

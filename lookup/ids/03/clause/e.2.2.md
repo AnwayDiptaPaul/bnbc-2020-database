@@ -1,0 +1,1 @@
+- [Semi-detached Building](../../../records/05/0529d5cc0fba0ad7d285005c9e54ab6cd39cfb1b3018dd2a31748af48d747a84.json) · PDF 223

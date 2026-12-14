@@ -1,0 +1,36 @@
+- [12.7.1.2 · Spalls](../records/e8/e83871777a20d876d864a76d7d8e77e337320fcd3121eea59299fa3dbbd317a1.json) · PDF 1094
+- [12.7.1.3 · Fire damage](../records/1b/1bf97dc6190e2e40fd7c0e40d06ef76b3ab7f5e74300a186a857ef80c652a164.json) · PDF 1094
+- [12.7.1.4 · Cracks and local fractures](../records/1e/1ef9206475f3fec2909e303ec56a6b36cbad76664f3f1b110d9e3b7a75bb9b5f.json) · PDF 1095
+- [12.7.2 · Evaluation of Damage](../records/14/1404a6fa6151fbbc4bb5a00a9163c9b0e784ac9a6d668fcce1f23719be7d1b72.json) · PDF 1095
+- [12.7.2.1 · Evaluation of damage shall take into consideration its extent, cause, and](../records/eb/ebaaa77fa5bd15e0ce6d34f5a9efcea8bb185bc13013bdfafa10ffd161252c82.json) · PDF 1095
+- [12.7.2.2 · Repair materials shall bond to the original structure, resist pollutants in the](../records/43/4381b2b211af4e6e01e672cc5ead519f8d4fc4be687b2b306679b1d689fdbb27.json) · PDF 1095
+- [12.7.2.3 · Testing for damage in ferrocement may be done by tapping with a hammer to](../records/b1/b157d1a78dfa47734d114f47fbf0cc40218d79d3e24ca3269db8e160493e8929.json) · PDF 1095
+- [12.7.3 · Surface Preparation for Repair of Damage](../records/45/45cd3fd43629fa36cfaec4c9c7b01c9b38283dfe6fee05f5dc3b83ab6f3d9a95.json) · PDF 1095
+- [12.7.3.1 · General](../records/d6/d6034ee1010f00bd5564736118ccac794315ef95d49cc4c79ba3e3a64bb4cc08.json) · PDF 1095
+- [12.7.3.2 · Removal of deteriorated concrete](../records/26/262d8834bc8f9b80cc4927cc9a574c5c80a5eebdf5bf911a0fb55f4ebba5dc8c.json) · PDF 1096
+- [12.7.3.3 · Reinforcement](../records/52/52af2afd82bfda8835cb6ff5d19351d0241acba5caf3cf0bd86d03fad775eac6.json) · PDF 1096
+- [12.7.3.4 · Cleaning](../records/04/046fd52fa28522f36ac986bcac97ed5dec686e0a91f180867120e811d2a42093.json) · PDF 1096
+- [12.7.3.5 · Cracks](../records/bd/bdd53b8a33004af3045c2d8d3b5b12e5df153f453fa2dc08984073266fe74537.json) · PDF 1097
+- [12.7.4 · Repair Materials](../records/a6/a6aef2d59e7ed55ef28df2f499fd9f200120c5ac520f98534975a2049518a690.json) · PDF 1097
+- [12.7.4.1 · Portland cement and sand](../records/51/51ef4d3fb62b929cbba03cc9f65754b72d14d45041707e36265cd1298f7acc64.json) · PDF 1097
+- [12.7.4.2 · Polymer mortars](../records/99/99a9ed93d8d2a9fdce373a89f5ac69281a6b4d90a2f2fffc1b7ae9264c9fdedf.json) · PDF 1097
+- [12.7.4.3 · Admixture](../records/10/1038a807c97ce9bfd948143340cb90b6abf73a281acfe6d811081a5fda3e150b.json) · PDF 1098
+- [12.7.5 · Repair Procedure](../records/80/805f3216e353532727328c3607619d455ad008060f79d0b46fe6299e6cdf788b.json) · PDF 1098
+- [12.7.5.1 · Mixing](../records/20/20d7067ff24e43b02cf6e937a7577772f405b01abe9047bfe1cece89496e449a.json) · PDF 1098
+- [12.7.5.2 · Full depth repair](../records/cc/cc7b7a5c3e3eab139735d8842a046beab0d311866e303dea9f26c95457811ffe.json) · PDF 1098
+- [12.7.5.3 · Partial depth patches](../records/9c/9c9150ec73c78d513d3bcc63bc2b7eb1d347909333aa28b7ac350da9087837bc.json) · PDF 1098
+- [12.7.5.4 · Overlays](../records/8d/8dd395e973e5efd132149c65798aade5ef94cf6c72f0712eae1e00ee4083af5e.json) · PDF 1099
+- [12.7.5.5 · Shotcrete](../records/82/829a68dd0a5bf2543a25f2299e9e21976aac701b6a76d0c02de9bce4692a2da3.json) · PDF 1099
+- [12.7.5.6 · Curing](../records/aa/aa394bbf594e8a51901ecd058a9cd2506a1af7eed1b780a1bc2006656ff50ae2.json) · PDF 1099
+- [12.8 · Testing](../records/4a/4ad2c5270bb1fb7a23cfab2f5663d8ea20b29c71ddce7ae71e8056e19ea7c9e5.json) · PDF 1100
+- [12.8.1 · Test Requirement](../records/f3/f329c12d9b34da156f8f229861f911faf3d4705e3947f93d1ecd7178a66cd9ac.json) · PDF 1100
+- [12.8.2 · Test Methods](../records/b7/b7cea1107bee82eeb1d68bd527fefe89e4c6874d021fdc78be7d356ce78518dc.json) · PDF 1100
+- [12.8.2.1 · Compressive strength and static modulus of elasticity of mortar](../records/1e/1e6af5272b52c188e08dd9d2b41918d2f7f7678bc2de1e3b5bf5756a4283b8ed.json) · PDF 1100
+- [12.8.2.2 · Flexural strength of ferrocement](../records/f5/f57aebf89979786c39bd0dff44fcdca82ec87bd46975e3dd3527229b0e33dbf9.json) · PDF 1100
+- [12.8.2.3 · Tensile properties of the mesh reinforcement](../records/6d/6df2e5f675ec7beeba29bbb9606111e05925cf9bbfb8fbfec380e0ff03b57aaa.json) · PDF 1100
+- [12.8.2.4 · Tensile Test of Ferrocement:](../records/1b/1bc18ef102e145622cf05a316a352d3552626cbb4c4e5e256cd22be136f15bd2.json) · PDF 1101
+- [12.9 · Related Appendix](../records/9b/9bd424064b209b9274344683be178162db0f4d72e90ecccf5e6b4eaadc9887ee.json) · PDF 1102
+- [13.1 · General](../records/09/0987995b6c8e595b23002ab51fe427a96b005537245887334cc6f1a21d19c93d.json) · PDF 1103
+- [13.1.1 · Scope](../records/33/33839d9e4c03fff1472fbeb65942d0f6171c41c00c55056281ca2c2b30487a9d.json) · PDF 1103
+- [13.1.2 · Material Limitations](../records/a0/a03484f69cf74e9028a11e396d80d32d542fad1f2dcb447db306107127e64e7c.json) · PDF 1103
+- [13.1.3 · General Provisions](../records/66/6659f2fb8cb61b619a90637d10b798e49e524dcca89d6a05ed6313bac41984c9.json) · PDF 1103

@@ -1,0 +1,36 @@
+- [1.9.3.1 · Fire separation distance in terms of building setback and building occupancy](../records/e1/e1b671642d885fef8d580e4b42372a006fb9458cfcbbc05e3591df75eac33407.json) · PDF 29
+- [1.9.3.2 · For Occupancy in which unlimited FAR is permitted, the minimum open](../records/7d/7d3ed070e5c56c20067dd5998b1eb50491f2800dffbccb1b39d850d6c8fa3e8d.json) · PDF 29
+- [1.9.3.3 · For the purpose of calculating FAR, the area of any floor including basement,](../records/af/afd48e8413b2f7e5a39640c74016b4b0733081442c5284c49aa74005b5c80bc1.json) · PDF 29
+- [1.9.3.4 · For area with high public transport accessibility and high FAR the requirement](../records/ac/ac1c5acd51c3291e30e966d977837a2b5e3e9a8a6c1cd19efc41d617b0a0087c.json) · PDF 29
+- [1.9.3.5 · In specifying FAR for a zone or an area, the city or area development](../records/e7/e7b8c0fc9b519160a4fb4738b405f2ae9ce6778684140ba4a5fa9819e38a898a.json) · PDF 29
+- [1.10 · Off Street Parking Spaces](../records/bf/bf798de9ee685edfa039d1104f6c364f3772daf37ceed25792109fae70efd462.json) · PDF 31
+- [1.10.1 · Off street parking requirement for a building or an area shall be decided by the](../records/1d/1d3064992c449a7af4e78e4a6e51b432dd58408f4a4109e6e4480112323eb3fb.json) · PDF 31
+- [1.10.2 · Sloping drive way steeper than 1 vertical to 8 horizontal shall not be credited ](../records/8c/8c3ceab0c591adea8cee8b02108d55f3b2ea15ea25d66c5c9cb6de5870c6a639.json) · PDF 31
+- [1.11 · Street Encroachment](../records/a7/a79e638d5487138ba52e8047a02d5df44117698edd14e74b6420c233e0cd48a8.json) · PDF 31
+- [1.12 · Community Open Space And Amenities](../records/03/03b1c6e8cc9f92d424da8736486eb2a300d5f06c1ef35c9d9c87318917341621.json) · PDF 31
+- [1.13 · Minimum Standard Of A Dwelling](../records/78/78f5836f0b1e31170a63cd290b43df4a8cad4a782c0839507999d14601ebdc76.json) · PDF 31
+- [1.14 · Requirements of Parts of Buildings](../records/bd/bd937441b121335b5272b4f463700dd60023845b87b9d079bb31af33e99323d3.json) · PDF 32
+- [1.14.1 · Plinth and Formation Levels](../records/cb/cb3216d5f03fb8e3c936827632faeb9350daf4f5ced5d46409af34eb1c6ab6a6.json) · PDF 32
+- [1.14.2 · Room Dimensions](../records/37/377dce5ea5391ed8381a6e98cffad84a3d35248b58179f3b30f9069f571d3c4e.json) · PDF 32
+- [1.14.2.1 · Ceiling heights](../records/f2/f232d8753417808e2303121154c7bf07b74b183b60fa9bce7edecc339376acc9.json) · PDF 32
+- [1.14.2.1(a) · Ceiling heights (a) · Habitable room ceiling heights](../records/f9/f9379b72f4c78983b8f6d7727c6b2fdbeeebab76d52dd69759d1f917a8cf138c.json) · PDF 32
+- [1.14.2.2 · Room sizes](../records/5e/5eca8be57505b023abfc1d35a1abb1d6de2a2272764c9b3875275946a153892b.json) · PDF 32
+- [1.14.3 · Kitchen](../records/13/13013afb23be5226db54dcaa429cca1c51ba18ba75f59a37025709980136aff6.json) · PDF 33
+- [1.14.3.1 · The minimum clear height of kitchen measured from the finished surface of](../records/70/704946cc7a3e07778e014eefc50ec5dd34bb33b96cd7500e999fff024be00e43.json) · PDF 33
+- [1.14.3.2 · The minimum floor area of kitchen without provision for dining shall be 4 m²](../records/08/08eef94a5baa12188079be7062047243641120f2367d5617bea40fc40ab00738.json) · PDF 33
+- [1.14.3.3 · Every kitchen shall be provided with a kitchen sink or other means for](../records/09/09f3315fb2d7b6fdeb6c26024663e7dda36ff6c0889c4b2f37e0d0fd59acf549.json) · PDF 33
+- [1.14.3.4 · The floor of the kitchen shall be slip-resistant and water tight.](../records/bc/bcce6bd4cddfaeed73a4181eba785b45bfb848e144ff545b2c4e1bd22ae25072.json) · PDF 33
+- [1.14.3.5 · Every kitchen shall be provided with window having a minimum area of 1 m²](../records/2a/2a643a58cfc81263f404a23e753aec3b8b5ffc6dba369cdd1244f603f9af2a48.json) · PDF 33
+- [1.14.3.6 · It is recommended that all kitchens should be designed as accessible kitchens](../records/97/979f3aca59beecfbbf44fc48eb36059967d1c6e42227e31622a0c22356f5dc2b.json) · PDF 33
+- [1.14.4 · Bathroom and Toilets](../records/f1/f1f5143091b57a9a1c8e863b6913cdd95ba6f97a5deff4b4f17db297d2c30cf2.json) · PDF 33
+- [1.14.4.1 · The height of any bathroom, toilet or water closet shall not be less than 2.15 m](../records/c2/c2fed94c6c20327c48b797947b13f4fbf265b1c4d263a94cd05611cdba42cbf1.json) · PDF 33
+- [1.14.4.2 · The minimum requirement of floor area and width of a bathroom with 3](../records/48/48157044383592d3e7a07f804c0f92ad9d77fb90df7526b59fef65ab49d585c8.json) · PDF 33
+- [1.14.4.3 · Details for requirement of adaptable or accessible toilets shall follow the](../records/54/54682172bd90429ceac2d064457462aaefb120f39d3eb3a20351cc8fbc955721.json) · PDF 33
+- [1.14.4.4 · No bathroom or toilet containing water closet shall open directly into any](../records/ed/ed415c8fb9b9e27e0e5b9a01232a056431006ed3670510792ec9e6529a21b4ef.json) · PDF 34
+- [1.14.4.5 · Every bathroom, toilet and water closet shall be located against an exterior](../records/b9/b9faddd54b73b3b67da741b5b7304908872c0b50e2be46af74ebd4bcf0cfa343.json) · PDF 34
+- [1.14.4.6 · Floors of bathrooms, toilets or water closets shall be treated with water](../records/67/67c35281f92e4ad01198dd7770c4d93735b5b5ca4a8011d58713ed46fb34d317.json) · PDF 34
+- [1.14.4.7 · All public buildings shall have adaptable toilet as per requirement of the](../records/0c/0cf3312846638def3b944f77a24dd9c5a45e98a837fb6b0b52fdc7471bc3ef8c.json) · PDF 34
+- [1.14.5 · Stairways](../records/b3/b3118211fc3a32929123edc4d2183331a73b48ac17250bb367051d81514eeb1f.json) · PDF 34
+- [1.14.5.1 · Limiting Dimensions](../records/2d/2dddf64471b962e1da50475fa16228b69353c762ea8d848bb44e63d378f9c48a.json) · PDF 34
+- [1.14.5.2 · Sum of two risers and one tread excluding nosing dimension shall not be less](../records/c2/c2f150640a2bc34fc645beca854d7f7e11cb44064ef298e3971de365aa79d9b1.json) · PDF 35
+- [1.14.5.3 · The maximum flight height between landings shall not be more than 3660](../records/f8/f80a195ace372ca86f4d3f6224cab515dcbec7adbfe7ba23285c792d1cfb102c.json) · PDF 35

@@ -1,0 +1,293 @@
+{
+  "bbox": [
+    416.76333,
+    184.94278,
+    450.13916,
+    195.46178
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 8,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.3.46:at:pdf-0307-line-0008",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.3.46",
+  "official_reference_id": "bnbc:2020:p06:equation:6.3.46",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 307,
+  "raw_line_sha256": "aa9c1f6a1db0d3634db0b08e79f90b8fa55a9bfaa7dcf16200d47e516cd1828d",
+  "raw_page": "raw/part-06/page-0307.json",
+  "raw_page_sha256": "007de45c6f4cf98dc535b0773157c56e6854b52603ce46c58b0a83679e446df6",
+  "raw_text": "(6.3.46)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        98.90258,
+        201.05079,
+        109.42158
+      ],
+      "line": 2,
+      "text": "Cohesionless Soil"
+    },
+    {
+      "bbox": [
+        125.9999,
+        118.94288,
+        486.02091,
+        129.46188
+      ],
+      "line": 3,
+      "text": "Skin friction resistance in cohesionless soil is usually determined using the β-method."
+    },
+    {
+      "bbox": [
+        125.9999,
+        132.86288,
+        305.44228,
+        143.38188
+      ],
+      "line": 4,
+      "text": "The relevant equation is reproduced again:"
+    },
+    {
+      "bbox": [
+        233.04014,
+        157.3857,
+        450.13969,
+        169.42188
+      ],
+      "line": 5,
+      "text": "′ (6.3.45)"
+    },
+    {
+      "bbox": [
+        197.99984,
+        166.90686,
+        232.48479,
+        177.46686
+      ],
+      "line": 6,
+      "text": "B D"
+    },
+    {
+      "bbox": [
+        201.71976,
+        173.20062,
+        235.71129,
+        183.76062
+      ],
+      "line": 7,
+      "text": "(cid:26) 5c /"
+    },
+    {
+      "bbox": [
+        416.76333,
+        184.94278,
+        450.13916,
+        195.46178
+      ],
+      "line": 8,
+      "text": "(6.3.46)"
+    },
+    {
+      "bbox": [
+        197.99977,
+        199.24052,
+        252.41223,
+        209.80052
+      ],
+      "line": 9,
+      "text": "c 50±L*k(cid:26)"
+    },
+    {
+      "bbox": [
+        125.99736,
+        210.86278,
+        156.70209,
+        221.38178
+      ],
+      "line": 10,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        171.71932,
+        224.90278,
+        233.00874,
+        235.42178
+      ],
+      "line": 11,
+      "text": "= Skin friction"
+    },
+    {
+      "bbox": [
+        161.99982,
+        232.90676,
+        167.79679,
+        243.46676
+      ],
+      "line": 12,
+      "text": "B"
+    },
+    {
+      "bbox": [
+        165.71974,
+        239.64452,
+        169.37183,
+        247.20452
+      ],
+      "line": 13,
+      "text": "(cid:26)"
+    },
+    {
+      "bbox": [
+        168.71903,
+        243.4256,
+        388.59104,
+        255.46178
+      ],
+      "line": 14,
+      "text": "′ = Effective vertical stress at mid-point of soil layer"
+    },
+    {
+      "bbox": [
+        161.99883,
+        252.94676,
+        168.16469,
+        263.50676
+      ],
+      "line": 15,
+      "text": "D"
+    },
+    {
+      "bbox": [
+        167.39855,
+        259.68452,
+        171.39019,
+        267.24452
+      ],
+      "line": 16,
+      "text": "/"
+    },
+    {
+      "bbox": [
+        172.31924,
+        264.86278,
+        329.62866,
+        275.38178
+      ],
+      "line": 17,
+      "text": "= Coefficient of lateral earth pressure"
+    },
+    {
+      "bbox": [
+        161.99883,
+        279.16052,
+        169.3557,
+        289.72052
+      ],
+      "line": 18,
+      "text": "0"
+    },
+    {
+      "bbox": [
+        175.79357,
+        284.90278,
+        322.659,
+        295.42178
+      ],
+      "line": 19,
+      "text": "= Soil shaft interface friction angle"
+    },
+    {
+      "bbox": [
+        161.99883,
+        299.20052,
+        172.49089,
+        309.76052
+      ],
+      "line": 20,
+      "text": "k(cid:26)"
+    },
+    {
+      "bbox": [
+        125.99736,
+        304.94278,
+        486.04707,
+        315.46179
+      ],
+      "line": 21,
+      "text": "The values of K and can be obtained from the chart of Tables 6.3.15, from the soil"
+    },
+    {
+      "bbox": [
+        125.9987,
+        318.86279,
+        485.98606,
+        329.80052
+      ],
+      "line": 22,
+      "text": "friction angle, akn(cid:26)d preconstruction coefficient of lateral earth pressure ."
+    },
+    {
+      "bbox": [
+        125.99559,
+        332.90279,
+        486.21742,
+        343.72052
+      ],
+      "line": 23,
+      "text": "However, is kvery difficult to determine. An alternative is to compute β dire c0tl(cid:2)y"
+    },
+    {
+      "bbox": [
+        125.99908,
+        346.94279,
+        287.26577,
+        357.76052
+      ],
+      "line": 24,
+      "text": "using the fo0l(cid:2)lowing empirical relation."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0307-l0008-6a7fbbce15f7.png",
+    "pdf_page": 307,
+    "pixel_bbox": [
+      367,
+      482,
+      1506,
+      635
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "1a133e53a2195f68b3075d38c440ce9451df2965a54eeb74a0fbcff08fecab66",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    160.94278,
+    501.84,
+    211.46178
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:3:clause:3.10.6.7"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,42 @@
+# steel-design
+
+- [Fabricator responsibility](../records/25/25bae33f610edd33a5cd34708cac600e40af138048a88ad6a0e5cb9838bb7654.json) · `bnbc:2020:p06:chapter:10:clause:10.13.2.2`
+- [Field painting](../records/c8/c80091644d0126dbfa2d0e59f9c4f143bacdc212d0c5e61e4d3cb0e2d89c5140.json) · `bnbc:2020:p06:chapter:10:clause:10.13.6.6`
+- [Field welding](../records/a9/a90b0a7083e7449558717b2f70e28d0293426a0ea60d19f4349ed40142c9a48d.json) · `bnbc:2020:p06:chapter:10:clause:10.13.6.5`
+- [Filler metal and flux for welding](../records/7d/7dcd73b8aff293808152b4358fa85c82857cf2f3df3064def193d870246132ac.json) · `bnbc:2020:p06:chapter:10:clause:10.1.3.5`
+- [Filler metal requirements](../records/20/20b523d182ae20ad60829d6fa451039afac33e81ad7fc21e84d279d5141cb37c.json) · `bnbc:2020:p06:chapter:10:clause:10.10.2.6`
+- [Fillers](../records/06/06857931a5aae6f1dc536748adf0e920a4647b1296f4e4bc35ca247a8b07bfeb.json) · `bnbc:2020:p06:chapter:10:clause:10.10.5`
+- [Fillet welds](../records/d9/d927fd7be55ea4204b8c47c739aa3fa1fd363ade0746a6214fe0d35404525279.json) · `bnbc:2020:p06:chapter:10:clause:10.10.2.2`
+- [Finish of column bases](../records/b6/b68481f3044a90bb108b578d51f1e9e5bfffcafc1840c59f59f0e75b6d2e7972.json) · `bnbc:2020:p06:chapter:10:clause:10.13.4.8`
+- [Finished surfaces](../records/96/9688f0a5d9fe54bb0546d9e9cdcb0e8cb98171e272db019679eacaf3e05e4585.json) · `bnbc:2020:p06:chapter:10:clause:10.13.5.4`
+- [Fit of column compression joints and base plates](../records/76/76c9afedb24bda0b88267a327449a007f7be439f8cafb1f0a2e16cfc557c2244.json) · `bnbc:2020:p06:chapter:10:clause:10.13.6.4`
+- [Flange local bending](../records/94/94c70e88c16a2cde14b2d8fe1f834b49b70e7a807874552f16b755030b86c46a.json) · `bnbc:2020:p06:chapter:10:clause:10.10.10.1`
+- [Flange local buckling](../records/48/4859ba5739a00f0652787146c0ff23c5bf1ab5249a4af50f0f8b6494db45cdb4.json) · `bnbc:2020:p06:chapter:10:clause:10.6.6.2`
+- [Flange local buckling](../records/02/02c2e3893d54ac33e1bb427451a3e2ab0a3110bbe0bf0b3fdd84963bf77cf4d9.json) · `bnbc:2020:p06:chapter:10:clause:10.6.7.2`
+- [Flange local buckling of tees](../records/c4/c40b5c707ac7da92659976f89b0cdca1564119fbe04cc5d51a9d5a855ce284a8.json) · `bnbc:2020:p06:chapter:10:clause:10.6.9.3`
+- [Flanges and Webs with Concentrated Forces](../records/fa/fa7a84d8cce27fcdd3ec91e5363832515c884080a936136c215758655a123521.json) · `bnbc:2020:p06:chapter:10:clause:10.10.10`
+- [General](../records/9b/9ba65306e238d965dd9c4638eebedc98b429ba11fb364f42188c27cf835c8baf.json) · `bnbc:2020:p06:chapter:10:clause:10.17.1`
+- [General](../records/55/55fafb2ee71582afe7994f1e26cd8693a61ed638eaeb6f2ac69563956fa85a23.json) · `bnbc:2020:p06:chapter:10:clause:10.20.8.4.1`
+- [General Design Requirements](../records/83/83f36fd9bcb96ebfe606d2dc967497d749a98372655f37dc3078800812284be7.json) · `bnbc:2020:p06:chapter:10:clause:10.2`
+- [General Provisions](../records/0c/0c0ade7226aaf6b6cda869ac2422df94b96430e54485060fc4252bfb77797df6.json) · `bnbc:2020:p06:chapter:10:clause:10.10.1`
+- [General Provisions](../records/64/646fae08b02fc2a0643452d227d4dda5e87ead83c261dd0fccab77ad9cae85c3.json) · `bnbc:2020:p06:chapter:10:clause:10.12.1`
+- [General Provisions](../records/0f/0f3cce674e17b6e8499d1cc1e7c43e81fc3c6f151d2091924602dae7f9ff8a67.json) · `bnbc:2020:p06:chapter:10:clause:10.15.1`
+- [General Provisions](../records/cf/cf80aae6bbca9897e799de7fa1a8d1d91b76a5df5d7aa06adff29db4f81ebe37.json) · `bnbc:2020:p06:chapter:10:clause:10.18.1`
+- [General Provisions](../records/4a/4ade7d38c8f4747a3710a064b5452804359c811f954f405424c59fb6a2f5aaeb.json) · `bnbc:2020:p06:chapter:10:clause:10.19.1`
+- [General Provisions](../records/e3/e3a43162b82a08efae9a1d8482d31127dc9f9ac7b7e194d7ef43ea28ece81786.json) · `bnbc:2020:p06:chapter:10:clause:10.2.1`
+- [General Provisions](../records/1d/1d744a5349e31dce6f1a014c3d1773dc3feb46985d4cea3dae4966f5b37b08c6.json) · `bnbc:2020:p06:chapter:10:clause:10.5.1`
+- [General Provisions](../records/69/695d961b3d5733b8f294b30fb5682da9a055f2f023a75cb34f9c32be484c88c1.json) · `bnbc:2020:p06:chapter:10:clause:10.6.1`
+- [General Provisions](../records/d0/d02e798828379ac00e77859d8458b95cde0f66be66973b94b92e8096bb7acb0a.json) · `bnbc:2020:p06:chapter:10:clause:10.7.1`
+- [General Provisions](../records/b2/b29f43f20d155b5a911614d7a78bc731a43d7135cd95334207ee366235d9df34.json) · `bnbc:2020:p06:chapter:10:clause:10.9.1`
+- [General Provisions for Structural Steel Buildings and Structures](../records/4e/4ef317ad76b7a070ca1d8a1e0fe8387063a6908d473ed3482472d0e2de2c5dfc.json) · `bnbc:2020:p06:chapter:10:clause:10.1`
+- [General requirements](../records/6d/6de12813d459e47540604558dd63b51f4ef626200e2c9e9311753edaa7ed6887.json) · `bnbc:2020:p06:chapter:10:clause:10.13.5.1`
+- [General Requirements](../records/d7/d73a1dee9513e741406c4a67a0a6b2345c1119ba8921a758b0f2db4160edab63.json) · `bnbc:2020:p06:chapter:10:clause:10.14.1`
+- [General requirements](../records/aa/aa2104e75bd052a72b28d4e917b272e6706484b88c5fe7c348a38888d5852272.json) · `bnbc:2020:p06:chapter:10:clause:10.20.7.3.1`
+- [General second-order elastic analysis](../records/a5/a52cdf1ad56bdd4fa9130c153bc6b00029a993b311c8ee313d56299b46b95c71.json) · `bnbc:2020:p06:chapter:10:clause:10.3.2.1.1`
+- [General structural integrity](../records/3b/3b0d883d3475fed1b96c6e25ebbfec21be6518b01484905f83cba1b17d31b01a.json) · `bnbc:2020:p06:chapter:10:clause:10.18.2.4.1`
+- [Gravity framing systems](../records/e4/e429c5d29a5353e2d0af050b9a41ec80b3bd2c37d5228d14c8edcce0f7574a16.json) · `bnbc:2020:p06:chapter:10:clause:10.3.1.2.3`
+- [Groove welds](../records/db/dbf407438308ef8860b811b1372e51565ff9d54e7783db8f2cd3d48474124642.json) · `bnbc:2020:p06:chapter:10:clause:10.10.2.1`
+- [Gross and net area determination](../records/93/93c3c51ddd826a7236392d6200bb560d72bcbdffc0a8e7d7eb48fa69b0523e8b.json) · `bnbc:2020:p06:chapter:10:clause:10.2.3.13`
+- [Gross area](../records/44/4420c194ca458ea37895e27f988e734b1ac4b9cc7c7754aaa5aaedea88635ca4.json) · `bnbc:2020:p06:chapter:10:clause:10.2.3.13.1`
+- [Gross area](../records/ee/ee660b44fad0c4196c8c75436f00ff3932127fa60a411eea308957318d4ca39f.json) · `bnbc:2020:p06:chapter:10:clause:10.4.3.1`
+- [Gusset plates](../records/32/322398a86114a7405d54f53ea404411d5691bc9c74e105212a038fe8d0a562ae.json) · `bnbc:2020:p06:chapter:10:clause:10.20.16.3.2`

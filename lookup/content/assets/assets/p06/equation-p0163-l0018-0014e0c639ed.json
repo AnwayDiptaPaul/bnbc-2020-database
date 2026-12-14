@@ -1,0 +1,263 @@
+{
+  "bbox": [
+    413.63839,
+    339.16052,
+    450.05555,
+    349.72052
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 18,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.43:at:pdf-0163-line-0018",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.43",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.43",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 163,
+  "raw_line_sha256": "b5dd6f30cfc811aad3449bf9ec512b952820242bf56b3914d1b199245a6ccdf2",
+  "raw_page": "raw/part-06/page-0163.json",
+  "raw_page_sha256": "4ab1c7e51b4bbdce5a6cfd12bc5fb8e4451129dda4b1d824c18c0ddefd91b7d5",
+  "raw_text": "(6.2.43)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99685,
+        243.16052,
+        484.68591,
+        253.72052
+      ],
+      "line": 10,
+      "text": "the location of masses and in the spatial variation of the seismic motion,"
+    },
+    {
+      "bbox": [
+        125.99685,
+        257.20052,
+        484.65825,
+        267.76052
+      ],
+      "line": 11,
+      "text": "accidental torsional effects need to be always considered. The accidental"
+    },
+    {
+      "bbox": [
+        125.99685,
+        271.24052,
+        484.66796,
+        281.80052
+      ],
+      "line": 12,
+      "text": "moment 9\"' is determined assuming the storey mass to be displaced from the"
+    },
+    {
+      "bbox": [
+        125.99885,
+        285.16052,
+        484.73219,
+        295.72052
+      ],
+      "line": 13,
+      "text": "calculated centre of mass a distance equal to 5 percent of the building"
+    },
+    {
+      "bbox": [
+        125.99955,
+        299.20052,
+        484.7306,
+        309.76052
+      ],
+      "line": 14,
+      "text": "dimension at that level perpendicular to the direction of the force under"
+    },
+    {
+      "bbox": [
+        125.99955,
+        313.24052,
+        453.62071,
+        323.80052
+      ],
+      "line": 15,
+      "text": "consideration. The accidental torsional moment 9\"'(cid:11) at level (cid:24) is given as:"
+    },
+    {
+      "bbox": [
+        195.11634,
+        328.4663,
+        245.05089,
+        339.47221
+      ],
+      "line": 16,
+      "text": "M e F"
+    },
+    {
+      "bbox": [
+        203.99577,
+        332.8193,
+        246.8677,
+        341.7973
+      ],
+      "line": 17,
+      "text": "tai ai i"
+    },
+    {
+      "bbox": [
+        413.63839,
+        339.16052,
+        450.05555,
+        349.72052
+      ],
+      "line": 18,
+      "text": "(6.2.43)"
+    },
+    {
+      "bbox": [
+        125.998,
+        371.20052,
+        158.27495,
+        381.76052
+      ],
+      "line": 19,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        163.55995,
+        376.3746,
+        186.42306,
+        388.5346
+      ],
+      "line": 20,
+      "text": "e "
+    },
+    {
+      "bbox": [
+        168.8399,
+        381.881,
+        175.92178,
+        391.001
+      ],
+      "line": 21,
+      "text": "ai"
+    },
+    {
+      "bbox": [
+        190.91787,
+        392.08052,
+        486.10989,
+        402.64052
+      ],
+      "line": 22,
+      "text": "accidental eccentricity of floor mass at level i applied in the same"
+    },
+    {
+      "bbox": [
+        268.32031,
+        400.78676,
+        276.19364,
+        411.34676
+      ],
+      "line": 23,
+      "text": "±"
+    },
+    {
+      "bbox": [
+        161.99992,
+        407.08052,
+        304.08878,
+        417.64052
+      ],
+      "line": 24,
+      "text": "direction at all floors 5 0.056(cid:11)"
+    },
+    {
+      "bbox": [
+        161.9987,
+        428.08052,
+        486.11031,
+        438.64052
+      ],
+      "line": 25,
+      "text": "6(cid:11) 5 floor dimension perpendicular to the direction of seismic force"
+    },
+    {
+      "bbox": [
+        162.0007,
+        443.08042,
+        213.96128,
+        453.64052
+      ],
+      "line": 26,
+      "text": "considered."
+    },
+    {
+      "bbox": [
+        126.00004,
+        470.08042,
+        484.71917,
+        480.64042
+      ],
+      "line": 27,
+      "text": "Where torsional irregularity exists (Sec 2.5.5.3.1) for Seismic Design Category"
+    },
+    {
+      "bbox": [
+        126.00004,
+        485.08042,
+        484.67177,
+        495.64042
+      ],
+      "line": 28,
+      "text": "C or D, the irregularity effects shall be accounted for by increasing the"
+    },
+    {
+      "bbox": [
+        126.00004,
+        500.08042,
+        484.6493,
+        510.64042
+      ],
+      "line": 29,
+      "text": "accidental torsion 9\"' at each level by a torsional amplification factor, (cid:1)(cid:27) as"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0163-l0018-0014e0c639ed.png",
+    "pdf_page": 163,
+    "pixel_bbox": [
+      367,
+      945,
+      1506,
+      1098
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "be0bd79b4d2b53692d835bdda7c45e7b23db03807ac5555b6a213152ad23b7a8",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    315.16052,
+    501.84,
+    365.72052
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.7.6.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

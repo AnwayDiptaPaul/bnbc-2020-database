@@ -1,0 +1,243 @@
+{
+  "bbox": [
+    444.3604,
+    553.9015,
+    486.07432,
+    563.8615
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 27,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.251:at:pdf-0901-line-0027",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.251",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.251",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 901,
+  "raw_line_sha256": "afa807ccee50c36943cea5e53658cae028ed55e6ae41a9690a85763644c7de52",
+  "raw_page": "raw/part-06/page-0901.json",
+  "raw_page_sha256": "0fbf52e7dd52f3d66e51c024b5951b893250a6c3c2ae1b3a59df1d447319f366",
+  "raw_text": "(6.10.251)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99382,
+        468.8216,
+        485.99125,
+        478.7816
+      ],
+      "line": 23,
+      "text": "The design strength and the allowable strength, shall be the lowest value"
+    },
+    {
+      "bbox": [
+        125.99282,
+        480.2306,
+        486.0118,
+        493.7816
+      ],
+      "line": 24,
+      "text": "obtained according t o ϕ t (cid:23) he(cid:11) limit states of chord wall plas (cid:23) ti(cid:11)fi / c Ω at , ion, sidewall local yielding"
+    },
+    {
+      "bbox": [
+        125.9923,
+        498.8215,
+        327.0021,
+        508.7815
+      ],
+      "line": 25,
+      "text": "and local yielding due to uneven load distribution."
+    },
+    {
+      "bbox": [
+        125.9923,
+        519.8215,
+        309.73224,
+        529.7815
+      ],
+      "line": 26,
+      "text": "For the limit state of chord wall plastification,"
+    },
+    {
+      "bbox": [
+        444.3604,
+        553.9015,
+        486.07432,
+        563.8615
+      ],
+      "line": 27,
+      "text": "(6.10.251)"
+    },
+    {
+      "bbox": [
+        242.04039,
+        557.9737,
+        354.1909,
+        570.12214
+      ],
+      "line": 28,
+      "text": "(cid:21) (cid:20) (cid:21) ="
+    },
+    {
+      "bbox": [
+        198.00022,
+        565.4737,
+        271.32025,
+        576.6337
+      ],
+      "line": 29,
+      "text": "(cid:23)(cid:11) = %(cid:18) 2(cid:2)È¯"
+    },
+    {
+      "bbox": [
+        271.32065,
+        569.9737,
+        275.96696,
+        578.0137
+      ],
+      "line": 30,
+      "text": "(cid:21)"
+    },
+    {
+      "bbox": [
+        280.9199,
+        565.4737,
+        296.94857,
+        576.5137
+      ],
+      "line": 31,
+      "text": "±+"
+    },
+    {
+      "bbox": [
+        299.27995,
+        569.6137,
+        313.1642,
+        578.0137
+      ],
+      "line": 32,
+      "text": "((cid:20)E"
+    },
+    {
+      "bbox": [
+        318.23986,
+        565.4737,
+        341.47111,
+        577.6537
+      ],
+      "line": 33,
+      "text": ")Ç.þ+"
+    },
+    {
+      "bbox": [
+        343.91957,
+        569.9737,
+        354.44501,
+        578.0137
+      ],
+      "line": 34,
+      "text": "(cid:20)E"
+    },
+    {
+      "bbox": [
+        359.5199,
+        565.4737,
+        377.17429,
+        576.6337
+      ],
+      "line": 35,
+      "text": "ÉI(cid:8)"
+    },
+    {
+      "bbox": [
+        276.00074,
+        574.08214,
+        359.51097,
+        582.12214
+      ],
+      "line": 36,
+      "text": "= : :"
+    },
+    {
+      "bbox": [
+        240.95944,
+        589.0615,
+        375.43072,
+        599.0215
+      ],
+      "line": 37,
+      "text": "(LRFD) (ASD)"
+    },
+    {
+      "bbox": [
+        197.99922,
+        600.4705,
+        346.51998,
+        611.0305
+      ],
+      "line": 38,
+      "text": "ϕ=1.00 Ω=1.50"
+    },
+    {
+      "bbox": [
+        125.9933,
+        616.1815,
+        338.72459,
+        626.1415
+      ],
+      "line": 39,
+      "text": "This limit state need not be checked when ."
+    },
+    {
+      "bbox": [
+        296.27749,
+        627.5905,
+        336.44085,
+        638.1505
+      ],
+      "line": 40,
+      "text": "m >0.85"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0901-l0027-7b4e1352f4f2.png",
+    "pdf_page": 901,
+    "pixel_bbox": [
+      367,
+      1589,
+      1506,
+      1740
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "1fa9c0ed4c289c8eb4f672eb340048ac37babc2fa8007677fa1691f4155356dd",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    529.9015,
+    501.84,
+    579.8615
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.11.3.3.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

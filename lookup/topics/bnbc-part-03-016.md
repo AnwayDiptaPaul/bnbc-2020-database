@@ -1,0 +1,42 @@
+# bnbc-part-03
+
+- [Occupancy D: Health Care Facilities](../records/19/198602af3159715ce8c140612f85c0818074aa7fe8bb6a24f06fb8f2a64456cf.json) · `bnbc:2020:p03:chapter:2:clause:2.1.8`
+- [Occupancy E: Business](../records/7c/7c777353a07d08a3dbd5bf54686897c7288b5e3ddd7858bf3e35ed47c3575a37.json) · `bnbc:2020:p03:chapter:2:clause:2.1.9`
+- [Occupancy F: Mercantile](../records/9e/9e6fb2eefb8008e672513dce7bcf294d0c0c1e271b4e3743e1b5ee877c61db51.json) · `bnbc:2020:p03:chapter:2:clause:2.1.10`
+- [Occupancy G: Industrial Buildings](../records/7b/7bb9cbdf8cdfe9cacaa2bf70a5d7ae6282aeaf958faf729bac05adac475725d9.json) · `bnbc:2020:p03:chapter:2:clause:2.1.11`
+- [Occupancy H: Storage Buildings](../records/95/954968ce0af98816402d797eb3faa228e6d4f4c683c2bea46114f416dca1b96a.json) · `bnbc:2020:p03:chapter:2:clause:2.1.12`
+- [Occupancy I: Assembly](../records/15/156da77be9796a087ed08510b6f34cbc1d31f073c6d26edfa4cbae273174ea85.json) · `bnbc:2020:p03:chapter:2:clause:2.1.13`
+- [Occupancy J1](../records/72/72dfbe5382c8d4cf90dec44a2d81d10575dc1ba214b0c40ee502b841767f359f.json) · `bnbc:2020:p03:chapter:2:clause:2.14.1.1`
+- [Occupancy J2](../records/2c/2c23b6cd21aaef143fc6671299cad4ac319833076376b964ed4351e952eb555b.json) · `bnbc:2020:p03:chapter:2:clause:2.14.1.2`
+- [Occupancy J3](../records/da/da9aa9ab1a057bc1b95f11c04f39cb3bfb8204b56d62593239236f7f82fb5de1.json) · `bnbc:2020:p03:chapter:2:clause:2.14.1.3`
+- [Occupancy J4](../records/09/0993d9e4f9efd4da0a8a9f43cda804cc3e5dc33688a02939506f30f812673e13.json) · `bnbc:2020:p03:chapter:2:clause:2.14.1.4`
+- [Occupancy J: Hazardous Buildings](../records/68/68dfbbd3c9ebae671eaed2c13659f9ca69c05d8612d897f1b00e52d7b0aca259.json) · `bnbc:2020:p03:chapter:2:clause:2.1.14`
+- [Occupancy K: Garage](../records/9a/9a360380f019d1462568d80a79b2dceaab642c4ed3f21457629f8353bb79b39e.json) · `bnbc:2020:p03:chapter:2:clause:2.1.15`
+- [Occupancy L: Utility](../records/cd/cd878ddd6a2e402e642ac3472e45be1dae7adad0f6afdeb220de089bea5760ed.json) · `bnbc:2020:p03:chapter:2:clause:2.1.16`
+- [Occupancy M: Miscellaneous](../records/3e/3e23ba0e13933f8c2c7b765b80ba602d73916e83380e603b1ef3b4601299755e.json) · `bnbc:2020:p03:chapter:2:clause:2.1.17`
+- [Occupancy Sensors](../records/e4/e4e62795765c353a8e7e7f09f50ba41825260899c1cfdca0615d57ccb3ee5557.json) · `bnbc:2020:p03:chapter:4:clause:4.5.3`
+- [Office (E1)](../records/48/48972edc165b5771cb5f8424982142eacb7626600aca1beda095650456e0e1f7.json) · `bnbc:2020:p03:chapter:2:clause:2.1.9.1`
+- [Open space within a site area](../records/f5/f5ee4f8394433628dd9a616334a66d9f4692ad6b9fa90fa179fbadf280aa67c8.json) · `bnbc:2020:p03:appendix:B:clause:B.3.3.1`
+- [Open Spaces Within a Plot](../records/ba/ba50fd1259a476314663e151d821c3254c7492b55576273a58b843d74ffcc675.json) · `bnbc:2020:p03:chapter:1:clause:1.8`
+- [Other Requirements](../records/d3/d3b779d7be2af289311d0a73c6b245a6452dbf9b7515e0dea4bb75ac1cb278ab.json) · `bnbc:2020:p03:appendix:C:clause:C.3`
+- [Other Requirements](../records/52/522bd985121c937641bd8eeada5c1585f48f3c4d6048eee6f7aeb2d07ee2d33e.json) · `bnbc:2020:p03:appendix:E:clause:E.4`
+- [Other requirements of water closets are specified in Sec 1.12.4 Chapter 1,](../records/7b/7b275d79709aa4e78391afe07a0921929fcf1d683c4585fe242072fc47caf7c6.json) · `bnbc:2020:p03:chapter:2:clause:2.14.6.5`
+- [Overcrowding](../records/f6/f601be441f717b4b45f37dfa571605689af581c0f8176af71937411fc0782d77.json) · `bnbc:2020:p03:appendix:B:clause:B.4.4.2`
+- [Parapet](../records/b8/b81bea8f5249271d9e121a7f15b6f5bedbb1cbfde4ba52f10a5643a488a424f8.json) · `bnbc:2020:p03:chapter:1:clause:1.14.14`
+- [Parapets](../records/82/826e4014e526f2cf446bcc4267d7d627509433f1216172b9e9a6f35d4b087faf.json) · `bnbc:2020:p03:chapter:3:clause:3.1.15`
+- [Path of Travel and Mobility](../records/59/59311275b1188568ccf2c52fb2d1404c2e422a25bfbae3b68bd9662ce9cf8824.json) · `bnbc:2020:p03:appendix:D:clause:D.29.1`
+- [Pedestrian Path or Walkway or Footpath](../records/7f/7fe619a9301542644ae0b94fef16e42ee10cac3d6481bcad52a55e350fd147fe.json) · `bnbc:2020:p03:chapter:1:clause:1.7.2`
+- [Pedestrian path or walkways should be separated and protected from vehicular](../records/bf/bf6ebd65b7bfc700f9c014c36132d8a1dc3d9622a37c5d1ed0b466599b51b266.json) · `bnbc:2020:p03:appendix:F:clause:F.4.2`
+- [Pedestrian Paths](../records/0d/0d130eb96fca7396339158b32f864e24a279f0aeebb1b59b99f577a24d544c7a.json) · `bnbc:2020:p03:appendix:C:clause:C.2.11`
+- [Penal and Mental Institution for Adults (C5)](../records/f0/f0e47a5e50a518d7c4d4a40d3e778e081a5fce3feae5a0a109f57cbafc250522.json) · `bnbc:2020:p03:chapter:2:clause:2.1.7.5`
+- [Penal and Mental Institution for Children (C4)](../records/28/28423718097000eddd8fe10e9f42b958663f65fdf1c1d87d99a9b858ed1b9ebe.json) · `bnbc:2020:p03:chapter:2:clause:2.1.7.4`
+- [Permissible Types of Construction for Various Occupancies](../records/b0/b0bedfe31d5b9e04be48809cc2df43c1952f17205963c70d0f2ff06829d75bec.json) · `bnbc:2020:p03:chapter:3:clause:3.1.6`
+- [Petrol Filling Stations](../records/2e/2e0cba829166b91a59f8e4651f4ddde11c47e6c86defe81d3f29697138d6900a.json) · `bnbc:2020:p03:appendix:A:clause:A.6.7`
+- [Physical Cue and Tactile Guidance](../records/cd/cdf0d09e7fa124c4bdf37a4722fce91a07347f0b841448e15bb9f08c7d7704d4.json) · `bnbc:2020:p03:appendix:D:clause:D.7.5`
+- [Physical Cues](../records/fb/fb71f8a6a7a50fa37fe3da7eab88f0e0622c70986b2ad234c2f8bb1ce1bf9f09.json) · `bnbc:2020:p03:appendix:D:clause:D.29.2`
+- [Plantation of trees and shrubs within the open spaces of a plot aimed at](../records/3e/3ef7e78682f86eb2c1fc8beb281d56095660dfc8ff42acefc5db603d3ed05976.json) · `bnbc:2020:p03:chapter:1:clause:1.15.1`
+- [Plinth and Formation Levels](../records/cb/cb3216d5f03fb8e3c936827632faeb9350daf4f5ced5d46409af34eb1c6ab6a6.json) · `bnbc:2020:p03:chapter:1:clause:1.14.1`
+- [Plinth Coverage](../records/3f/3fc8bccebbdbe1ea51bc1aef1adc7f137a6306969832a7270143f04b77ac1710.json) · `bnbc:2020:p03:appendix:B:clause:B.4.1`
+- [Plinth Level](../records/d9/d9ed95d2276155afd24b4b42a0c6ae02cce9bf7bbfad8e6e2694dd9286aaf464.json) · `bnbc:2020:p03:appendix:B:clause:B.4.3`
+- [Plot Size](../records/60/60ec645abb3a5eda603c93eddf2718b5397be46fdbcfb9fa71d73a0b72e91944.json) · `bnbc:2020:p03:appendix:A:clause:A.6`
+- [Plot Size](../records/42/42abcd571573cbc44caa3ed5badc1c4a822be780617103dbcd8bae3ddf41cfae.json) · `bnbc:2020:p03:appendix:C:clause:C.2.3`

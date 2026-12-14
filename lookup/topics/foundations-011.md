@@ -1,0 +1,42 @@
+# foundations
+
+- [Foundation](../records/84/847ec92b3114adc9ec0eb880aa6dbeb551c3f3b8796e0ad049bfe898dd779c56.json) · `bnbc:2020:p06:chapter:7:clause:7.9.4`
+- [Foundation and Plinth Construction](../records/a3/a3bc48f3a52a28b0d5f89d209b81bbb026460ddb447dcb978e4e59913f096f8e.json) · `bnbc:2020:p06:chapter:7:clause:7.11.9`
+- [Foundation Design for Dynamic Forces](../records/e8/e858544dc7d02c0495050860fd3523e881cbd152596aca4b8b0e32aeb897372c.json) · `bnbc:2020:p06:chapter:3:clause:3.20`
+- [Foundation Design Requirements](../records/8f/8f140b4358accb8d0667879e420b29b821a395319048b069bb648b6d10150bac.json) · `bnbc:2020:p06:chapter:1:clause:1.8`
+- [Foundation Excavation](../records/84/84a8d55a396be46b50fda60b54b8bf6c31da8a0e9d481e2468132f37e3768f23.json) · `bnbc:2020:p06:chapter:3:clause:3.8.9`
+- [Foundation of Parti-Wall](../records/a6/a6bbecc1262abfa8d71809f6886a4d73d286819af406d1d0117eea57011623ef.json) · `bnbc:2020:p03:appendix:E:clause:E.3.5`
+- [Foundation on Slopes](../records/cc/ccff06d73f97fd024f1f73566c84f12d810611cc98ea96ce0d5a79a151dae71f.json) · `bnbc:2020:p06:chapter:3:clause:3.18`
+- [Foundation-Soil Interface](../records/18/18ffcc76a5f57587373547c63b674529a811402f15350e6bb8a5724096642025.json) · `bnbc:2020:p06:chapter:1:clause:1.8.4`
+- [Foundations](../records/64/642b6aef500c89a9fc6646735ffd3075a6d5c3360ca16918d1161f12679ed235.json) · `bnbc:2020:p03:chapter:1:clause:1.26.2.3`
+- [Foundations on Fills and Problematic Soils](../records/dc/dcd9d3305797ec4ec50da5756792c5299488d8854fcc04a975f0bc96285dac37.json) · `bnbc:2020:p06:chapter:3:clause:3.19`
+- [General](../records/66/666d6331afe490248147c7fdda54a1bbdc4192da1653fb512b0e33ae76749210.json) · `bnbc:2020:p06:chapter:3:clause:3.1`
+- [General](../records/f6/f60e00fcd1a49af8475f5bd9d291760ec5bc1384429563853ef278f01fc03b3c.json) · `bnbc:2020:p06:chapter:3:clause:3.9.1`
+- [General reinforcement requirements](../records/c2/c295cf3d89576a5842d5356a75bac7c7ea23c5792ba9bbdccaea107754df2e90.json) · `bnbc:2020:p06:chapter:3:clause:3.10.2.3`
+- [General requirements for the design of footings by the working stress design](../records/28/28ba00662a22f0535f57568d36a101aa264f538e9f7c46172c11a580cf1adfd0.json) · `bnbc:2020:p06:appendix:J:clause:J.10.1`
+- [Geo-Hazard Analysis for Buildings](../records/da/da297f4e07ddba80f2a1ed4d76a39ff9087fd62bc0937196acc88ab3bf57e790.json) · `bnbc:2020:p06:chapter:3:clause:3.21`
+- [Geotechnical Design of Deep Foundations](../records/ae/aefa3b611942cd0ce5e45abd302918a0d02c4b6231c838b21a0eceb8dae54433.json) · `bnbc:2020:p06:chapter:3:clause:3.10`
+- [Geotechnical design of drilled shafts](../records/26/265126a0571a44009f56218a4feb4b2ced9031bf3190258a9f9863c3f8fed786.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.6`
+- [Geotechnical Design of Shallow Foundations](../records/07/0717bcdc4e74d66ab4049b6777c12d18a94e776ad2a8864fe41404dd314dfe3d.json) · `bnbc:2020:p06:chapter:3:clause:3.9`
+- [Geotechnical Investigation Report](../records/b0/b0c70f2fd81e3a43bebb04c78ab433dc497ec953126cf7b4920c9c7ed4f238fa.json) · `bnbc:2020:p06:chapter:3:clause:3.4.7`
+- [Ground Improvement](../records/8f/8fd1f0189d8dead6e6b850e1820ce1c750d958462d30dc971418fdbdc71d6816.json) · `bnbc:2020:p06:chapter:3:clause:3.19.2`
+- [Group capacity of bored pile](../records/ac/ac3605fa35c5d3babce030517106401fa473db516ecc02dada6e0f84645851ee.json) · `bnbc:2020:p06:chapter:3:clause:3.10.4.11`
+- [Group loading of drilled shaft](../records/04/041090d81bc220b9ae925540386861d0886c260d4807e25b02d7986f1b8271aa.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.13`
+- [Group piles and group capacity of driven precast piles](../records/0a/0af9b7dc2ff02a0fe892b77c8985a3d70b77d4742ec1df1f859016b63fb961f9.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.19`
+- [H-piles](../records/f8/f80e94ede3114bf8f5d5b707ef8fbe097c22ffaf44b89475fbf2d2c6dbd05739.json) · `bnbc:2020:p06:chapter:10:clause:10.20.8.6`
+- [Identification and Classification of Collapsible Soils](../records/60/60c07f5dd4b3beca93e2540ee0e68bac26b9573340b90a53c426096c1ca3c788.json) · `bnbc:2020:p06:chapter:3:clause:3.5.6`
+- [Identification and Classification of Dispersive Soils](../records/ed/ed0232db14de4e94e4a96b343d4a969bd4c95375ac03a2fafabf149c29e8da64.json) · `bnbc:2020:p06:chapter:3:clause:3.5.7`
+- [Identification and Classification of Expansive Soils](../records/55/55e8a8b044a0c2749b7128262cba55f45fe54f621714545d9eb4950f5ac55a7b.json) · `bnbc:2020:p06:chapter:3:clause:3.5.5`
+- [Identification and Classification of Organic Soils](../records/55/55b0f8dc10ad2a150a8645760b67d08b406422b737d0322966b3075b9fb60512.json) · `bnbc:2020:p06:chapter:3:clause:3.5.4`
+- [Identification and Classification of Soft Inorganic Soils](../records/1e/1ec62fe91c7b4f173b100b08bf8a40a266d8f903e308cb5fcfbb0b32c7e54b9d.json) · `bnbc:2020:p06:chapter:3:clause:3.5.8`
+- [Identification of Soils](../records/70/70bbc568225c0390571cac4ce9fc516001805ca61c34d7d56cc1fdc08d242384.json) · `bnbc:2020:p06:chapter:3:clause:3.5.1`
+- [Identification, Classification and Description af Soils](../records/99/994ed11ba1c0de95d97dc757a8c8d806ea62c57c4b2ea96effa03c1c368ddff0.json) · `bnbc:2020:p06:chapter:3:clause:3.5`
+- [If shear reinforcement consisting of bars or wires is provided in the footings,](../records/06/06a09dca45e703cc468c1d61701726b2c8dc2ecb57c061737d7fb7c924cd867f.json) · `bnbc:2020:p06:appendix:J:clause:J.10.8.4`
+- [Immediate settlement/short term settlement](../records/f4/f4fbe924a019ef7c86bfddd49d17a689a043fdec604820e4ad61b4961bec4e98.json) · `bnbc:2020:p06:chapter:3:clause:3.9.4.3`
+- [In one-way footings and two-way square footings, reinforcement shall](../records/f1/f15fcd343fb4f86037583d3f8dc9812bcb42d5d11dfa55c8851457d43628b19e.json) · `bnbc:2020:p06:chapter:6:clause:6.8.4.3`
+- [In sloped or stepped footings, angle of slope or depth and location of](../records/bb/bba378b1e6a5a88eea80c9bd7e1e264acc77c16f63e895b7255acd3d8e971a58.json) · `bnbc:2020:p06:chapter:6:clause:6.8.9.1`
+- [In two-way rectangular footings, reinforcement shall be distributed in](../records/4a/4ade2678fe1251c64a2b656e76555ecc262df9e1333007e9a486f2f7139dba76.json) · `bnbc:2020:p06:chapter:6:clause:6.8.4.4`
+- [Installation](../records/c5/c5fe0ee944d294c2aa702666cea1bf0a00326332505170519416d88b10bd1365.json) · `bnbc:2020:p06:chapter:3:clause:3.10.2.8`
+- [Installation of Driven Piles](../records/30/305094720bd8bcfc27cac7b4d63d64140b63013f4b114c365fe69fa6b7121049.json) · `bnbc:2020:p06:appendix:F:clause:F.3`
+- [Integrity Test](../records/63/63b8266334e852883ffff3756eea32579e53370724b500abae9ad868a27a3f4e.json) · `bnbc:2020:p06:chapter:3:clause:3.11.1`
+- [Isolated and multiple footing reactions](../records/ae/ae3a26124949c0d1d5c9cacd1e3ff2cc0c3aef29f8305a5481d82c8b14e67de3.json) · `bnbc:2020:p06:chapter:3:clause:3.9.6.2`

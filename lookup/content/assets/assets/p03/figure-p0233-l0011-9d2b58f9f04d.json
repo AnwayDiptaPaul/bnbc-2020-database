@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    174.24007,
+    546.09318,
+    437.71143,
+    556.05318
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 11,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.F.6:at:pdf-0233-line-0011-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.F.6",
+  "official_reference_id": "bnbc:2020:p03:figure:3.F.6",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 233,
+  "raw_line_sha256": "1e5740636088c01b6db294ca54ec4c85d836ea76a0b95b466c13ea57701b8ec8",
+  "raw_page": "raw/part-03/page-0233.json",
+  "raw_page_sha256": "5d46e72fa2a7b2a243d70c7e7fc285fcdd1ce55c21f1f22d86892ba7ae4f3291",
+  "raw_text": "Figure 3.F.6 Provision for on-street parking beside primary road",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0233-l0011-9d2b58f9f04d.png",
+    "pdf_page": 233,
+    "pixel_bbox": [
+      441,
+      810,
+      1393,
+      1669
+    ],
+    "pixels": [
+      952,
+      859
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "0cb94d01e5bbfed65a36ebee74184ceaa6238226293dac3a809de2d6fd9adc30",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    147.24,
+    270.24,
+    464.28,
+    556.05318
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:F:clause:F.5.5"
+  ],
+  "text_offset": 0
+}

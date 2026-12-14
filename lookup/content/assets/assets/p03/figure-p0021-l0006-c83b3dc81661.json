@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    210.0,
+    475.17318,
+    432.21784,
+    485.13318
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 2,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 6,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.1.2:at:pdf-0021-line-0006-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.1.2",
+  "official_reference_id": "bnbc:2020:p03:figure:3.1.2",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 21,
+  "raw_line_sha256": "27c2d30e3c09b91b57e528c22f2ef752cb9f8d062244dc91ac1d374095dcd7fc",
+  "raw_page": "raw/part-03/page-0021.json",
+  "raw_page_sha256": "a6bbfe7d990333badd020a4e40fe11d913f776571a6cf9f564976240d984a49b",
+  "raw_text": "Figure 3.1.2 Definition of front, side and rear of a plot",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0021-l0006-c83b3dc81661.png",
+    "pdf_page": 21,
+    "pixel_bbox": [
+      453,
+      451,
+      1415,
+      1456
+    ],
+    "pixels": [
+      962,
+      1005
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "4cb64743756e924bb423c0f7771b6a0ddd1a6077db58919c9ed13982987cfadf",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    151.32,
+    150.6,
+    471.36,
+    485.13318
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:chapter:1:clause:1.8.9.2"
+  ],
+  "text_offset": 0
+}

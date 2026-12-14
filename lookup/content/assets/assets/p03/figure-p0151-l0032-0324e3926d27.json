@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    195.12032,
+    635.13298,
+    416.60587,
+    645.09298
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 32,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.4.1:at:pdf-0151-line-0032-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.4.1",
+  "official_reference_id": "bnbc:2020:p03:figure:3.4.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 151,
+  "raw_line_sha256": "687d0cd65b17fb37816b31a77aaf1372d7d8ff1ae4e7014e0c7800d7d1f52ad1",
+  "raw_page": "raw/part-03/page-0151.json",
+  "raw_page_sha256": "192f1d2e2671a4bdd09c49e0073451116c0b1c739e918dade302d338ef549092",
+  "raw_text": "Figure 3.4.1 Selection of glazing SHGC based on WWR",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0151-l0032-0324e3926d27.png",
+    "pdf_page": 151,
+    "pixel_bbox": [
+      585,
+      1517,
+      1250,
+      1936
+    ],
+    "pixels": [
+      665,
+      419
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "c7b38b8ca541ac8a3f9259d5744de8ca99d2e4630867160eb51c53e8334797a9",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    195.12032,
+    505.8,
+    416.60587,
+    645.09298
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:chapter:4:clause:4.4.1.1"
+  ],
+  "text_offset": 0
+}

@@ -1,0 +1,223 @@
+{
+  "bbox": [
+    198.00037,
+    428.92042,
+    450.05318,
+    440.23508
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 20,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.23:at:pdf-0092-line-0020",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.23",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.23",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 92,
+  "raw_line_sha256": "a50e96fc62bbeba25f91b383626c4711d8bd897a2cf1db6cd877239aa710173b",
+  "raw_page": "raw/part-06/page-0092.json",
+  "raw_page_sha256": "b950417aa93cbf4d355b306d653f8941534878cb452c99c9229dfb05bc1a00c4",
+  "raw_text": "P 5 (6.2.23)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99895,
+        336.88048,
+        486.09101,
+        347.44052
+      ],
+      "line": 14,
+      "text": "defined in Figure 6.2.9. The eccentricitye for rigid structures shall be measured"
+    },
+    {
+      "bbox": [
+        125.9986,
+        352.84052,
+        486.06379,
+        363.40052
+      ],
+      "line": 15,
+      "text": "from the geometric center of the building face and shall be considered for each"
+    },
+    {
+      "bbox": [
+        125.9986,
+        368.92052,
+        486.10468,
+        380.35508
+      ],
+      "line": 16,
+      "text": "principal axis ÔP(cid:27),PHÕ. The eccentricity P for flexible structures shall be"
+    },
+    {
+      "bbox": [
+        125.99843,
+        384.88052,
+        486.0608,
+        395.44052
+      ],
+      "line": 17,
+      "text": "determined from the following equation and shall be considered for each"
+    },
+    {
+      "bbox": [
+        125.99843,
+        400.84052,
+        225.26076,
+        412.15508
+      ],
+      "line": 18,
+      "text": "principal axis ÔP(cid:28),PâÕ:"
+    },
+    {
+      "bbox": [
+        218.04022,
+        411.94676,
+        335.88848,
+        426.27908
+      ],
+      "line": 19,
+      "text": "<´³1.sµ¶FÇÔ(cid:7)´R<´Õ È ³((cid:7)ÉS<É)È"
+    },
+    {
+      "bbox": [
+        198.00037,
+        428.92042,
+        450.05318,
+        440.23508
+      ],
+      "line": 20,
+      "text": "P 5 (6.2.23)"
+    },
+    {
+      "bbox": [
+        229.7999,
+        432.46666,
+        324.00916,
+        446.79898
+      ],
+      "line": 21,
+      "text": "1³1.sµ¶FÇÔ(cid:7)´RÕ È ³((cid:7)ÉS)È"
+    },
+    {
+      "bbox": [
+        125.99789,
+        450.88042,
+        158.27474,
+        461.44042
+      ],
+      "line": 22,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        162.00036,
+        472.84038,
+        467.6006,
+        484.15498
+      ],
+      "line": 23,
+      "text": "PR 5 Eccentricitye as determined for rigid structures in Figure 6.2.9"
+    },
+    {
+      "bbox": [
+        161.99943,
+        494.92042,
+        485.9594,
+        506.23498
+      ],
+      "line": 24,
+      "text": "PS 5 Distance between the elastic shear center and center of mass of"
+    },
+    {
+      "bbox": [
+        161.9991,
+        510.88042,
+        206.68298,
+        521.44042
+      ],
+      "line": 25,
+      "text": "each floor"
+    },
+    {
+      "bbox": [
+        161.9991,
+        530.50666,
+        364.28626,
+        544.15498
+      ],
+      "line": 26,
+      "text": "./ ,̅ QR, ?, QS, @ shall be as defined in Sec 2.1.4"
+    },
+    {
+      "bbox": [
+        125.99858,
+        554.92042,
+        485.98723,
+        566.23498
+      ],
+      "line": 27,
+      "text": "The sign of the eccentricity Pshall be plus or minus, whichever causes the more"
+    },
+    {
+      "bbox": [
+        125.99878,
+        570.88042,
+        206.52021,
+        581.44042
+      ],
+      "line": 28,
+      "text": "severe load effect."
+    },
+    {
+      "bbox": [
+        125.99878,
+        592.84038,
+        486.07921,
+        603.40042
+      ],
+      "line": 29,
+      "text": "Exception: One-story buildings withh less than or equal to 9.1 m, buildings two"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0092-l0020-91096f636279.png",
+    "pdf_page": 92,
+    "pixel_bbox": [
+      367,
+      1214,
+      1506,
+      1369
+    ],
+    "pixels": [
+      1139,
+      155
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "b34f6c0fbcf697fea121e0e63dc02b9b1b8db4cdbc02c810a09c6301dd195572",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    404.92042,
+    501.84,
+    456.23508
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.4.11.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

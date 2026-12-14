@@ -1,0 +1,1158 @@
+{
+  "clean_text": "4646 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nOccupancy Classification Outdoor Outdoor Default Exhaust\nAirflow Rate in Airflow Occupant Airflow\nBreathing Rate in Densitya Ratea\nZone Breathing\nZonea\nl/s per person l/s per m2 No./100 m2 l/s per m2\nFood and beverage service\nBars, cocktail lounges 3.75 0.9 100 -\nCafeteria, fast food 3.75 0.9 100 -\nDining rooms 3.75 0.9 70 -\nKitchens (cooking)b - - - 3.5\nHospitals, nursing and convalescent homes\nAutopsy rooms - - - 2.5\nMedical procedure rooms 7.5 - 20 -\nOperating rooms 15 - 20 -\nPatient rooms 12.5 - 10 -\nPhysical therapy 7.5 - 20 -\nRecovery and ICU 7.5 - 20 -\nHotels, motels, resorts and\ndormitories\nMultipurpose assembly 2.5 0.3 120 -\nBathrooms/toilet-privateg - - - 12.5/25f\nBedroom/living room 2.5 0.3 10 -\nConference/meeting 2.5 0.3 50 -\nDormitory sleeping areas 2.5 0.3 20 -\nGambling casinos 3.75 0.9 120 -\nLobbies/pre-function 3.75 0.3 30 -\nBNBC 2020 Part VIII Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        73.5603,
+        397.26076,
+        85.5603
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            73.5603,
+            397.26076,
+            85.5603
+          ],
+          "font": "PNZPFQ+SutonnyMJ",
+          "size": 12.0,
+          "text": "4646evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "PNZPFQ+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "4646 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        133.5599,
+        99.9417,
+        473.95279,
+        109.9017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            133.5599,
+            99.9417,
+            473.95279,
+            109.9017
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "OccupancyClassificationOutdoorOutdoorDefaultExhaust"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Occupancy Classification Outdoor Outdoor Default Exhaust"
+    },
+    {
+      "bbox": [
+        250.9199,
+        111.4617,
+        472.90586,
+        121.4217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            250.9199,
+            111.4617,
+            472.90586,
+            121.4217
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "AirflowRateinAirflowOccupantAirflow"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 35,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Airflow Rate in Airflow Occupant Airflow"
+    },
+    {
+      "bbox": [
+        262.5599,
+        122.1135,
+        468.23405,
+        132.8217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            262.5599,
+            122.8617,
+            409.25462,
+            132.8217
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "BreathingRateinDensity"
+        },
+        {
+          "bbox": [
+            409.31958,
+            122.1135,
+            412.55342,
+            128.5935
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 6.48,
+          "text": "a"
+        },
+        {
+          "bbox": [
+            444.96035,
+            122.8617,
+            464.97459,
+            132.8217
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Rate"
+        },
+        {
+          "bbox": [
+            465.0002,
+            122.1135,
+            468.23405,
+            128.5935
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 6.48,
+          "text": "a"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 2,
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 6.48
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "Breathing Rate in Densitya Ratea"
+    },
+    {
+      "bbox": [
+        273.1198,
+        134.3817,
+        361.85506,
+        144.3417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            273.1198,
+            134.3817,
+            361.85506,
+            144.3417
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ZoneBreathing"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "Zone Breathing"
+    },
+    {
+      "bbox": [
+        328.0799,
+        145.1535,
+        352.91363,
+        155.8617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            328.0799,
+            145.9017,
+            349.65424,
+            155.8617
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Zone"
+        },
+        {
+          "bbox": [
+            349.67978,
+            145.1535,
+            352.91363,
+            151.6335
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 6.48,
+          "text": "a"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 6.48
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "Zonea"
+    },
+    {
+      "bbox": [
+        254.9999,
+        161.4734,
+        476.63403,
+        172.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            254.9999,
+            162.2216,
+            264.38584,
+            172.1816
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 9.96,
+          "text": "l/s"
+        },
+        {
+          "bbox": [
+            266.88015,
+            162.2216,
+            312.72843,
+            172.1816
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "perperson"
+        },
+        {
+          "bbox": [
+            320.28163,
+            162.2216,
+            329.66755,
+            172.1816
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 9.96,
+          "text": "l/s"
+        },
+        {
+          "bbox": [
+            332.16188,
+            162.2216,
+            357.48327,
+            172.1816
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "perm"
+        },
+        {
+          "bbox": [
+            357.36005,
+            161.4734,
+            360.59389,
+            167.9534
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 6.48,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            371.6399,
+            162.2216,
+            415.08547,
+            172.1816
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "No./100m"
+        },
+        {
+          "bbox": [
+            414.83966,
+            161.4734,
+            418.07351,
+            167.9534
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 6.48,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            436.31977,
+            162.2216,
+            445.70621,
+            172.1816
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 9.96,
+          "text": "l/s"
+        },
+        {
+          "bbox": [
+            448.20056,
+            162.2216,
+            473.52188,
+            172.1816
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "perm"
+        },
+        {
+          "bbox": [
+            473.40019,
+            161.4734,
+            476.63403,
+            167.9534
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 6.48,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 6.48
+        },
+        {
+          "characters": 25,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 9,
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "l/s per person l/s per m2 No./100 m2 l/s per m2"
+    },
+    {
+      "bbox": [
+        125.99052,
+        182.9816,
+        239.13308,
+        192.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99052,
+            182.9816,
+            239.13308,
+            192.9416
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Foodandbeverageservice"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Food and beverage service"
+    },
+    {
+      "bbox": [
+        125.9999,
+        208.1816,
+        457.87981,
+        218.1416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            208.1816,
+            457.87981,
+            218.1416
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Bars,cocktaillounges3.750.9100-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "Bars, cocktail lounges 3.75 0.9 100 -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        230.2616,
+        457.87981,
+        240.2216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            230.2616,
+            457.87981,
+            240.2216
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Cafeteria,fastfood3.750.9100-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "Cafeteria, fast food 3.75 0.9 100 -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        252.2216,
+        457.87981,
+        262.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            252.2216,
+            457.87981,
+            262.1816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Diningrooms3.750.970-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "Dining rooms 3.75 0.9 70 -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        273.4334,
+        462.53886,
+        284.1416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            274.1816,
+            202.75938,
+            284.1416
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Kitchens(cooking)"
+        },
+        {
+          "bbox": [
+            202.7997,
+            273.4334,
+            206.03355,
+            279.9134
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "b"
+        },
+        {
+          "bbox": [
+            282.00193,
+            274.1816,
+            462.53886,
+            284.1416
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "---3.5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "Kitchens (cooking)b - - - 3.5"
+    },
+    {
+      "bbox": [
+        125.9989,
+        299.7416,
+        308.44104,
+        309.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            299.7416,
+            308.44104,
+            309.7016
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Hospitals,nursingandconvalescenthomes"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 37,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "Hospitals, nursing and convalescent homes"
+    },
+    {
+      "bbox": [
+        125.9999,
+        328.1816,
+        462.53886,
+        338.1416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            328.1816,
+            462.53886,
+            338.1416
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Autopsyrooms---2.5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "Autopsy rooms - - - 2.5"
+    },
+    {
+      "bbox": [
+        125.9999,
+        350.2616,
+        457.87981,
+        360.2216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            350.2616,
+            457.87981,
+            360.2216
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Medicalprocedurerooms7.5-20-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "Medical procedure rooms 7.5 - 20 -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        372.2216,
+        457.87981,
+        382.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            372.2216,
+            457.87981,
+            382.1816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Operatingrooms15-20-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "Operating rooms 15 - 20 -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        394.1816,
+        457.87981,
+        404.1416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            394.1816,
+            457.87981,
+            404.1416
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Patientrooms12.5-10-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "Patient rooms 12.5 - 10 -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        416.2616,
+        457.87981,
+        426.2216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            416.2616,
+            457.87981,
+            426.2216
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Physicaltherapy7.5-20-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "Physical therapy 7.5 - 20 -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        438.2216,
+        457.87981,
+        448.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            438.2216,
+            457.87981,
+            448.1816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "RecoveryandICU7.5-20-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "Recovery and ICU 7.5 - 20 -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        463.6616,
+        238.93726,
+        473.6216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            463.6616,
+            238.93726,
+            473.6216
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Hotels,motels,resortsand"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "Hotels, motels, resorts and"
+    },
+    {
+      "bbox": [
+        125.9999,
+        479.7416,
+        175.95545,
+        489.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            479.7416,
+            175.95545,
+            489.7016
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "dormitories"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "dormitories"
+    },
+    {
+      "bbox": [
+        125.9999,
+        506.5015,
+        457.87981,
+        516.4615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            506.5015,
+            457.87981,
+            516.4615
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Multipurposeassembly2.50.3120-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "Multipurpose assembly 2.5 0.3 120 -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        525.7933,
+        472.55429,
+        536.5015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            526.5415,
+            224.16114,
+            536.5015
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Bathrooms/toilet-private"
+        },
+        {
+          "bbox": [
+            224.16004,
+            525.7933,
+            227.39388,
+            532.2733
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "g"
+        },
+        {
+          "bbox": [
+            282.00093,
+            526.5415,
+            470.34075,
+            536.5015
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "---12.5/25"
+        },
+        {
+          "bbox": [
+            470.40055,
+            525.7933,
+            472.55429,
+            532.2733
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 6.48,
+          "text": "f"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 6.48
+        },
+        {
+          "characters": 34,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "Bathrooms/toilet-privateg - - - 12.5/25f"
+    },
+    {
+      "bbox": [
+        125.99117,
+        546.5815,
+        457.87021,
+        556.5415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99117,
+            546.5815,
+            457.87021,
+            556.5415
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Bedroom/livingroom2.50.310-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "Bedroom/living room 2.5 0.3 10 -"
+    },
+    {
+      "bbox": [
+        125.99031,
+        566.5015,
+        457.87021,
+        576.4615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99031,
+            566.5015,
+            457.87021,
+            576.4615
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Conference/meeting2.50.350-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "Conference/meeting 2.5 0.3 50 -"
+    },
+    {
+      "bbox": [
+        125.99031,
+        586.5415,
+        457.87021,
+        596.5015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99031,
+            586.5415,
+            457.87021,
+            596.5015
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Dormitorysleepingareas2.50.320-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "Dormitory sleeping areas 2.5 0.3 20 -"
+    },
+    {
+      "bbox": [
+        125.99031,
+        606.5815,
+        457.87021,
+        616.5415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99031,
+            606.5815,
+            457.87021,
+            616.5415
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Gamblingcasinos3.750.9120-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "Gambling casinos 3.75 0.9 120 -"
+    },
+    {
+      "bbox": [
+        125.99031,
+        628.1815,
+        457.87021,
+        638.1415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99031,
+            628.1815,
+            457.87021,
+            638.1415
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Lobbies/pre-function3.750.330-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "Lobbies/pre-function 3.75 0.3 30 -"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIIIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 29,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VIII Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 8,
+  "pdf_page": 142,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "4646 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 Occupancy Classification Outdoor Airflow Rate in Breathing  Zone Outdoor Airflow Rate in Breathing Zonea Default Occupant  Densitya Exhaust Airflow  Ratea l/s per person l/s per m2 No./100 m2 l/s per m2 Food and beverage service     Bars, cocktail lounges 3.75 0.9 100 - Cafeteria, fast food 3.75 0.9 100 - Dining rooms 3.75 0.9 70 - Kitchens (cooking)b - - - 3.5 Hospitals, nursing and convalescent homes    Autopsy rooms - - - 2.5 Medical procedure rooms 7.5 - 20 - Operating rooms 15 - 20 - Patient rooms 12.5 - 10 - Physical therapy 7.5 - 20 - Recovery and ICU 7.5 - 20 - Hotels, motels, resorts and dormitories     Multipurpose assembly 2.5 0.3 120 - Bathrooms/toilet-privateg - - - 12.5/25f Bedroom/living room 2.5 0.3 10 - Conference/meeting 2.5 0.3 50 - Dormitory sleeping areas 2.5 0.3 20 - Gambling casinos 3.75 0.9 120 - Lobbies/pre-function 3.75 0.3 30 - BNBC 2020Part VIIIChapter 2",
+  "raw_text": "4646 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nOccupancy Classification Outdoor Outdoor Default Exhaust\nAirflow Rate in Airflow Occupant Airflow\nBreathing Rate in Densitya Ratea\nZone Breathing\nZonea\nl/s per person l/s per m2 No./100 m2 l/s per m2\nFood and beverage service\nBars, cocktail lounges 3.75 0.9 100 -\nCafeteria, fast food 3.75 0.9 100 -\nDining rooms 3.75 0.9 70 -\nKitchens (cooking)b - - - 3.5\nHospitals, nursing and convalescent homes\nAutopsy rooms - - - 2.5\nMedical procedure rooms 7.5 - 20 -\nOperating rooms 15 - 20 -\nPatient rooms 12.5 - 10 -\nPhysical therapy 7.5 - 20 -\nRecovery and ICU 7.5 - 20 -\nHotels, motels, resorts and\ndormitories\nMultipurpose assembly 2.5 0.3 120 -\nBathrooms/toilet-privateg - - - 12.5/25f\nBedroom/living room 2.5 0.3 10 -\nConference/meeting 2.5 0.3 50 -\nDormitory sleeping areas 2.5 0.3 20 -\nGambling casinos 3.75 0.9 120 -\nLobbies/pre-function 3.75 0.3 30 -\nBNBC 2020 Part VIII Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p08",
+  "source_pdf": "Sources/BNBC_2020_Part-VIII.pdf",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "width": 612.0
+}

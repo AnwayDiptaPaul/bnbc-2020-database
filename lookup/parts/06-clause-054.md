@@ -1,0 +1,36 @@
+- [8.1.13.2 · External concrete or internal closed ties, spirals, or stirrups shall be](../records/fd/fdf53c5db242717f5138d13f57b8b9246bf653798b6ecd0dbce6c2707c0285c8.json) · PDF 609
+- [8.2 · Development and Splices of Reinforcement](../records/6c/6cdc5ecf6d1467f6410e18fa6d442bc634349c205b454aa5af2932d12f95dba2.json) · PDF 609
+- [8.2.1 · Development of Reinforcement - General](../records/fd/fd494b69149883ad87244e85fa92b41e9bcfeeb97934d4bfa152492b62050ed4.json) · PDF 609
+- [8.2.2 · Limitation](../records/d4/d4b6a82646a69ec1b6488231bc86e8ca1a531749eb4e1111baf728ff3a687374.json) · PDF 609
+- [8.2.3 · Development of Deformed Bars and Deformed Wires in Tension](../records/13/131e287364d86d32212d80fd9a689f7a1fabdab4649ada2539c446a44161f663.json) · PDF 609
+- [8.2.3.1 · Development length for deformed bars and deformed wire in tension,](../records/22/229103f4f7de0a5555656b730a69552c9bb4a68f9cc53510ea0893497d96d21a.json) · PDF 609
+- [8.2.3.2 · For deformed bars or deformed wire, ‡w shall be as follows:](../records/e6/e6803ef6415e2c6513915e5c9c4eb84238f2da1cf033073ea535705be3656e33.json) · PDF 610
+- [8.2.3.3 · For deformed bars or deformed wire, ‡w shall be](../records/04/04f0a14f28ce70bf913b4d109c01ea9dd6cddc7b7c9f69ffbcb7bc85ba49af39.json) · PDF 610
+- [8.2.3.4 · The factors used in the expressions for development of deformed bars](../records/ec/ec4e09605002224f427f6b3f28359f8b271000d20b5aa0878769594970e0eaa8.json) · PDF 610
+- [8.2.3.5 · Excess Reinforcement: Development length may be reduced by the](../records/2e/2e30217e24104dcd6c9eea2fc6b995780162c468f8bf4d2647a3c364c5384c92.json) · PDF 611
+- [8.2.4 · Development of Deformed Bars and Deformed Wires in Compression](../records/85/856b5cf22268e29cde5f284357f5fecc8010748cfbbab3ae4a6a399ed4165dc9.json) · PDF 611
+- [8.2.4.1 · Development length for deformed bars and deformed wire in](../records/4b/4bfdf7073dfaedeb14e4f7578be55f844a2fca5c526c0b60547f2a185e5b1d82.json) · PDF 611
+- [8.2.4.2 · For deformed bars and deformed wire, ‡w(cid:2) shall be taken as the larger](../records/df/dfd99cea8d20bde31c835f6bc50f1508e190b316f684709976b40b3d75d3567b.json) · PDF 611
+- [8.2.4.3 · Length ‡w(cid:2) in Sec 8.2.4.2 shall be permitted to be multiplied by the](../records/e0/e0ab338fb7e8f9b66f73af5a3876d3e6721420efc4fac7bab70ae92111db40eb.json) · PDF 611
+- [8.2.5 · Development of Bundled Bars](../records/94/94d1a82fcc789751c0a4d9346febc1b658e2b0bdb118fd7e806c8d8d4a575b2a.json) · PDF 611
+- [8.2.5.1 · Development length of individual bars within a bundle, in tension or](../records/af/af62ba32596d63df5bdb614d10383a9220415c3fb7c99ed1064994d159cd5a88.json) · PDF 611
+- [8.2.5.2 · For determining the appropriate spacing and cover values in Sec](../records/68/68bdead0199d28f06648c719946fc3402148cae8e33291d25a7065d37d29c54f.json) · PDF 611
+- [8.2.6 · Development of Standard Hooks in Tension](../records/f7/f7b7b8e425ce4183b4905f320cce1f7c46cdb5483f99d2bd2d81c2974fc8c7ff.json) · PDF 612
+- [8.2.6.1 · Development length ‡wZ for deformed bars in tension terminating in a](../records/40/40f5d3d8bdc4998cee01df765a2b1cb29d645b2c5678364552153b713cddf7d2.json) · PDF 612
+- [8.2.6.2 · For deformed bars, ‡wZ shall be ².qî](../records/da/dabfc32b1c393556dfeb8c043d678e202e5fdee64be6de02649d500fc7aadf3c.json) · PDF 612
+- [8.2.6.3 · Length ‡wZ in Sec 8.2.6.2 shall be permitted to be multiplied by the](../records/09/091bf47f1b65bf42a5d78f852dcc5aa28c681317644c0a6680981cda1ed351a3.json) · PDF 612
+- [8.2.6.4 · For bars being developed by a standard hook at discontinuous ends of](../records/bd/bd0d8bfc46d4655127f60fb69fa733a7bcb2b43c1c274c2a8b76014f07c8e0e6.json) · PDF 612
+- [8.2.6.5 · Hooks shall not be considered effective in developing bars in](../records/48/48285d3d499bc515cfe1ec557c0423a7de8c8e3dc3d0fbb31221592b7e634bd3.json) · PDF 612
+- [8.2.7 · Development of Flexural Reinforcement - General](../records/52/52ddd8e276619b6d153c1309e765d68c7761c4937d0eef26f573b41d85f4c65a.json) · PDF 613
+- [8.2.7.1 · Tension reinforcement may be developed by bending across the web](../records/04/04fa1b808219ffcda7a93334b99f95ba27344539cc32625d8b8b4e84964907b0.json) · PDF 613
+- [8.2.7.2 · Critical sections for development of reinforcement in flexural](../records/42/422c337a8063ce58a1a70161480e3b4552244fe6d902db5582a0f6bc59ddc31d.json) · PDF 613
+- [8.2.7.3 · Reinforcement shall extend beyond the point at which it is no longer](../records/45/454a90bc5c3831c734c5fd861d9275a6287d28ee9cd5466b9863048d446b3d85.json) · PDF 613
+- [8.2.7.4 · Continuing reinforcement shall have an embedment length not less](../records/e3/e3d1ed239db39fd8721fbacf6ceef4e4470d3087a99901af5f5293d3cc4ac1b2.json) · PDF 613
+- [8.2.7.5 · No flexural bar shall be terminated in a tension zone unless one of the](../records/3f/3fd70da631939c970f9c545836e6dd5d12e711f0eef8d41034bff0081c28c4c7.json) · PDF 613
+- [8.2.7.6 · Where the reinforcement stress is not directly proportional to](../records/b7/b73a623de9587be60c97df8ee8fbfb9362b124ccb584d320781f7c88aef1aada.json) · PDF 613
+- [8.2.8 · Development of Positive Moment Reinforcement](../records/e3/e32c0116fc0664e4194cc1bec1854f1cb8593cb468cc2385ce89b6f7c43cfd83.json) · PDF 613
+- [8.2.8.1 · At least one-third of the positive moment reinforcement in simple](../records/e8/e8d09d480341a190a467f4f605473cbf8f444c0fe7dc985eaa7208e761eab7ce.json) · PDF 613
+- [8.2.8.2 · When the flexural member is a part of the primary lateral load](../records/25/2527eacf707855b859d5070356b0b3c9fe1b5e0f25a54e4210e8f83d966e6024.json) · PDF 614
+- [8.2.8.3 · At simple supports and at points of inflection, positive moment](../records/ff/ff4865496210f98e3427d86871b92596b27f900af9e9f438c74324a88af87cfa.json) · PDF 614
+- [8.2.8.4 · At simple supports of deep beams, positive moment tension](../records/31/31c309eb3cf2411e1f95fc9edc8e0c14d46517e33ba806a39aae0e74b3027431.json) · PDF 614
+- [8.2.9 · Development of Negative Moment Reinforcement](../records/06/06e6c5a76331102fd88f87cb0ef5e72b959879996e1d7ec6a56451d12e7e1fac.json) · PDF 614

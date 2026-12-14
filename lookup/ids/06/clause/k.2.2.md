@@ -1,0 +1,1 @@
+- [This Appendix is applicable to both cast-in anchors and post-installed anchors.](../../../records/90/909a68626cb37f8ddfef7b450150271fb9df0bb44b951f0c3f5fa51142186fff.json) · PDF 1263

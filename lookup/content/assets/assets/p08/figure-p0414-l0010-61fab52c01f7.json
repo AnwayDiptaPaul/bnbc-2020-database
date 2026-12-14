@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    192.83215,
+    394.17308,
+    419.24173,
+    404.13308
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 10,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p08:figure:8.7.1:at:pdf-0414-line-0010-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "8.7.1",
+  "official_reference_id": "bnbc:2020:p08:figure:8.7.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 8,
+  "pdf_page": 414,
+  "raw_line_sha256": "1d16acbeccafec31f47c3a6f64c98249836772ea32c2b2583f06d20ca90bb56f",
+  "raw_page": "raw/part-08/page-0414.json",
+  "raw_page_sha256": "26484f409a3291134318f3f982be35f664258630ae93f1cef85ad6ef8c105bb4",
+  "raw_text": "Figure 8.7.1. Artificial ground water recharge structure",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p08/figure-p0414-l0010-61fab52c01f7.png",
+    "pdf_page": 414,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "3b048f4f6ab38c07106364d47b4217dac1772eb1a3ee5e19514ab068465ec407",
+    "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p08",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p08:chapter:7:clause:7.9.2"
+  ],
+  "text_offset": 0
+}

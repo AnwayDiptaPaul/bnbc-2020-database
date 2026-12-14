@@ -1,0 +1,1 @@
+- [If anchors are influenced by three or more edges, the value of used in Eq.](../../../records/95/9527128f4a7af6d79d3b82a1b4703d743da108a3dc91f460307cb9984bb09f70.json) · PDF 1289

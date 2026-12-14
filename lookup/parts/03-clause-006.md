@@ -1,0 +1,36 @@
+- [1.26.1.1 · Elevation](../records/7b/7bb392fe32b9f6a03b8b6c42a93b4d745cd7bbff3e765292194d58db4948388c.json) · PDF 42
+- [1.26.1.2 · Enclosures below design flood level](../records/99/9915f716de3dac5dd6bf44da1de6310a76db24769641ff0b809c3fae94e9214d.json) · PDF 42
+- [1.26.1.3 · Flood-resistant Construction](../records/95/95c44786c07c8f80fa30139663ae31a0b291b66bbc1c484f7dede9df2ae050bc.json) · PDF 43
+- [1.26.2 · Surge Prone Areas](../records/b4/b4a0c3f08a0531786392342156e39099a495b428d5766eaf2ad46a2c61331862.json) · PDF 43
+- [1.26.2.1 · Elevation](../records/be/bea7c07dfcdfea0e726670679633b10a5a90ab858357d11317c84caca7d8ea94.json) · PDF 43
+- [1.26.2.2 · Enclosures below Design Surge Height](../records/95/9576ccc02308de21053502dadc50f59e651136471284ba2b73ff965f12916a5b.json) · PDF 43
+- [1.26.2.3 · Foundations](../records/64/642b6aef500c89a9fc6646735ffd3075a6d5c3360ca16918d1161f12679ed235.json) · PDF 44
+- [1.27 · Requirements for Buildings In Other Disaster Prone Areas](../records/2c/2cf7b546294ede5174647db96f840deebfa12e976b6ad16ccc3a4b532696f4fd.json) · PDF 44
+- [1.28 · Special Provision For Storage of Dangerous Goods and Their](../records/a0/a02e72a09661440aa699d8ac8ecff4a89c05f1bbf1c61e76d55afc82ca5c803c.json) · PDF 44
+- [1.28.1 · Any substance including mixtures and solutions shall be assigned to one of the](../records/61/61186279207865efc6c6a77e39486648d4b83b49b12f80ca396638ab24e68c30.json) · PDF 44
+- [1.28.2 · HS Code, Proper Shipping Names and UN Numbers](../records/cf/cfd69004d9de26da35f189499ee19f4b1311718580e2cd29c5dc34efa4e17d7d.json) · PDF 46
+- [1.29 · List of Related Appendices](../records/66/66d39d42da9fcc31624d263f7ec1d301c204d3a7c6b4c9d7af1b5e0742072154.json) · PDF 46
+- [2.1 · Occupancy Classification](../records/1f/1f4a2f0ce05d426adfcb00dde07c2a69c2e2ff9fd73a2fa9b4677175af287bce.json) · PDF 47
+- [2.1.1 · Every building or portion thereof and land-use shall be classified according to ](../records/01/016270dc64bbe1c28e40ec38a3f433d36a307e1b50a738134b86e1d4438d8876.json) · PDF 47
+- [2.1.2 · Utilities under Occupancy L is incidental to operation in all other type of](../records/bd/bdda0d5c289707a70622c4da3760bebc9d7ae4143b6b423f12f925c03352d945.json) · PDF 47
+- [2.1.3 · Any occupancy or use type not mentioned specifically in Table 3.2.6 (A-Z list)](../records/41/41655c7bfac53de9796f69587f617030b6c98606634c9217b168dfaa7dbbe3d9.json) · PDF 47
+- [2.1.4 · Each occupancy group shall be subdivided as detailed in the following sections.](../records/04/04aa97fbe491ec00f273bbd472bc8acf58d50e10cc2e1916864f9b46beaeedb8.json) · PDF 47
+- [2.1.5 · Occupancy A: Residential Buildings](../records/97/97cf7e532f1a8564ca2e6cd802690489ba43d9eb29d24007306140fdc8d02806.json) · PDF 48
+- [2.1.5.1 · Single Family Dwelling (A1)](../records/d1/d1e15094045603f7adf7fbe52deaa020f422d7cc15ffd747e1eb670eee24eddd.json) · PDF 48
+- [2.1.5.2 · Two Family Dwelling (A2)](../records/e0/e08ee75635f3f8624f4017d7e40806daf1f2498abe8dda16065dfe9e426510cb.json) · PDF 48
+- [2.1.5.3 · Flats or Apartments (A3)](../records/18/181c5d1c55db7e4563f37ec257787d5e9a279bba6f19d2302dcf19fd26dfe428.json) · PDF 48
+- [2.1.5.4 · Mess, Boarding Houses, Dormitories and Hostels (A4)](../records/1d/1dc88a4d82a4c1adfefcd99c60683e728354ff82fd5a606e28697ee39de059be.json) · PDF 48
+- [2.1.5.5 · Hotels and Lodging Houses (A5)](../records/ad/add837398beb49cd98303c4a551b753f6ffde8d1e1c87db017348ad6b7de355f.json) · PDF 48
+- [2.1.6 · Occupancy B: Educational Facilities](../records/c8/c833d6fd22055bac044a8a3a74388669c5ebf4f605b6c4a0cefe8c90191a2675.json) · PDF 48
+- [2.1.6.1 · Educational Facilities up to Higher Secondary Level (B1)](../records/3f/3f51b1d88dbd49181fb9a6fb3fca59cb9c2c643069379592280057c4b86d8277.json) · PDF 49
+- [2.1.6.2 · Facilities for Training and for Above-Secondary Level (B2)](../records/96/9635689fc3abf7c96a220992233a4c77aa1f05eb1165d56436215f61dfe58464.json) · PDF 49
+- [2.1.6.3 · Pre-School Facilities (B3)](../records/22/229e3e0777e75fee70e2c1af51559965b0298adea52202530700c869b3f71d53.json) · PDF 49
+- [2.1.7 · Occupancy C: Institution for Care](../records/38/3885f053539b17dce972ee0f91d3504a6afaf4e17681a86f0f5cae9f8aa33d26.json) · PDF 49
+- [2.1.7.1 · Institution for Care of Children (C1)](../records/a2/a2c8d1a7abbfd8a2fe7148e1e08ebeddc254faed0e9983b09f8400955ae6a15b.json) · PDF 49
+- [2.1.7.2 · Custodial Institution for Physically Capable Adults (C2)](../records/6f/6ff225ed248950497e9676633ce515bd6eccc437e2e13d6c49daa041c9c00075.json) · PDF 49
+- [2.1.7.3 · Custodial Institution for the Incapable Adults (C3)](../records/ad/adfe566c5a2ab8c0188cf6609f8b5922466cfbe17a2a07c2e73f2f9a1cdb4b3f.json) · PDF 49
+- [2.1.7.4 · Penal and Mental Institution for Children (C4)](../records/28/28423718097000eddd8fe10e9f42b958663f65fdf1c1d87d99a9b858ed1b9ebe.json) · PDF 50
+- [2.1.7.5 · Penal and Mental Institution for Adults (C5)](../records/f0/f0e47a5e50a518d7c4d4a40d3e778e081a5fce3feae5a0a109f57cbafc250522.json) · PDF 50
+- [2.1.8 · Occupancy D: Health Care Facilities](../records/19/198602af3159715ce8c140612f85c0818074aa7fe8bb6a24f06fb8f2a64456cf.json) · PDF 50
+- [2.1.8.1 · Normal Medical Facilities (D1)](../records/c3/c3c5c9fb03dc19d11e3e5fc1e34b7bbb2cfd148871f16a8ec9f990241f42fd03.json) · PDF 50
+- [2.1.8.2 · Emergency Medical Facilities (D2)](../records/bc/bcd3418cfcda14d887712775707e5ea8f65770bfaadc18baff14e0c9d0baad27.json) · PDF 50

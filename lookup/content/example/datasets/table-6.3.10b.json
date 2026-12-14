@@ -1,0 +1,59 @@
+{
+  "label": "Table 6.3.10b",
+  "pdf_page": 283,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/06/p0283.webp",
+  "continuation_page": 284,
+  "columns": [
+    "good",
+    "normal",
+    "poor",
+    "very poor"
+  ],
+  "rows": {
+    "Proper Subsoil Investigation": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "Proper Review of Subsoil Report": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "Supervision by Competent Geotechnical/Foundation Engineer": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "Load Test Data": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "Qualification of Contractor": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "Proper Construction Equipment’s": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "Maintaining Proper Construction Log": [
+      true,
+      false,
+      false,
+      false
+    ]
+  },
+  "scope": "Control categories accompanying Table 6.3.10a. Preserve the observed site evidence separately from the assigned control level.",
+  "verification": "Both page images and all seven rows of the four-column matrix checked against the text layer."
+}

@@ -1,0 +1,119 @@
+{
+  "clean_text": "Bangladesh National Building Code (BNBC) 2020\nPART – VIII\nBUILDING SERVICES",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        145.1,
+        165.46736,
+        484.33,
+        181.42736
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            145.1,
+            165.46736,
+            484.33,
+            181.42736
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "size": 15.96,
+          "text": "BangladeshNationalBuildingCode(BNBC)2020"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 40,
+          "font": "TimesNewRomanPS-BoldMT",
+          "size": 15.96
+        }
+      ],
+      "line": 1,
+      "margin_candidate": null,
+      "text": "Bangladesh National Building Code (BNBC) 2020"
+    },
+    {
+      "bbox": [
+        349.63,
+        224.684,
+        484.366,
+        248.684
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            349.63,
+            224.684,
+            484.366,
+            248.684
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "size": 24.0,
+          "text": "PART–VIII"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "TimesNewRomanPS-BoldMT",
+          "size": 24.0
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "PART – VIII"
+    },
+    {
+      "bbox": [
+        237.05,
+        258.314,
+        484.39,
+        282.314
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            237.05,
+            258.314,
+            484.39,
+            282.314
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "size": 24.0,
+          "text": "BUILDINGSERVICES"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "TimesNewRomanPS-BoldMT",
+          "size": 24.0
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "BUILDING SERVICES"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 8,
+  "pdf_page": 1,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "Bangladesh National Building Code (BNBC) 2020  PART – VIII BUILDING SERVICES   ",
+  "raw_text": "Bangladesh National Building Code (BNBC) 2020\nPART – VIII\nBUILDING SERVICES",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p08",
+  "source_pdf": "Sources/BNBC_2020_Part-VIII.pdf",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "width": 612.0
+}

@@ -1,0 +1,1 @@
+- [The nominal concrete breakout strength, or , of a single anchor or](../../../records/9a/9a647d5e5b5ca1118ea243457545d4f450d43ceb68c837993a231071cdca8ff6.json) · PDF 1273

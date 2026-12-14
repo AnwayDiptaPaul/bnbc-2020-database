@@ -1,0 +1,1 @@
+- [Members subject to compressive axial load shall be designed for maximum](../../../records/cc/ccd3dc237c02b6c622a0ef3eb9d8ed0c94a2612003655e687b4be3340d6d4371.json) · PDF 1247

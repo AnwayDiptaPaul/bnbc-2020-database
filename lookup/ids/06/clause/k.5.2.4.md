@@ -1,0 +1,1 @@
+- [The modification factor for anchor groups loaded eccentrically in tension,](../../../records/74/74d898ee0fe7468037095f9252bcefd663ba5fa8d270400c4e3f58233c9ba528.json) · PDF 1276

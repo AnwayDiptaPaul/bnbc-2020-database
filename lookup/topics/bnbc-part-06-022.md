@@ -1,0 +1,42 @@
+# bnbc-part-06
+
+- [Rationality](../records/fb/fbdbbdf0d29f4d29190d19fc35d17cfa282eb9d5cb1ca56e24076baadc6c617b.json) · `bnbc:2020:p06:chapter:1:clause:1.2.6`
+- [Regular structures](../records/b2/b2537bbdf729e736d38a4bab1e5ed845bdfb6ea809d521502d16150816c1cc4b.json) · `bnbc:2020:p06:chapter:1:clause:1.3.4.1`
+- [Reinforced Concrete Walls](../records/13/134ff61f9cf323694264f94aa6183ca908604ec3f3841861b93cf66783fd6feb.json) · `bnbc:2020:p06:appendix:J:clause:J.9`
+- [Reinforcement](../records/42/4259200cf3a5bf4a9e5d2c033669587483043ad01917d57ed448d6cc6f062415.json) · `bnbc:2020:p06:appendix:J:clause:J.2.8`
+- [Reinforcement](../records/bd/bd407e9e0229ad4befb527d1e7c71682cab0a21dd01a9cd093028acdcc4ba783.json) · `bnbc:2020:p06:appendix:J:clause:J.3.5`
+- [Related References to Appendix I](../records/85/85d243161e16166bb02fe1ac1276eb50fc86eb8a73b6d3187471bb0ca3d97fea.json) · `bnbc:2020:p06:appendix:I:clause:I.6`
+- [Relationship between , Relative Density and Friction Angle for](../records/a2/a270e0a138374b75d207f5078da40cadb1ffb62f407674ddc7e87369314b6fbc.json) · `bnbc:2020:p06:appendix:D:clause:D.7.11`
+- [Relationship between q](../records/34/34e1f5d5756cefa1cf8c03866c25fc70696daffa97ae30c5443bf5a94848155f.json) · `bnbc:2020:p06:appendix:D:clause:D.7.12`
+- [Requirements for directional effects](../records/8d/8dca3c8726f403478884586eabee16091983cdc10b346eded77afcfd81a5c505.json) · `bnbc:2020:p06:chapter:1:clause:1.5.4.2`
+- [Requirements of T-beams](../records/42/426429af755bc3f3633ef075775c0d58ab3b6818ff64498500b58c63756aede7.json) · `bnbc:2020:p06:appendix:J:clause:J.2.4.5`
+- [Resistivity Survey](../records/f7/f7ad8b650f2d710689221b9ad391060bf1fb60c9e14f8b10de2e49dd643a4f47.json) · `bnbc:2020:p06:appendix:D:clause:D.8.3`
+- [Retaining wall design](../records/d2/d249e623510c5e55005320c1d711c050b5870a0f8f8835c7ee98bb14bccea18f.json) · `bnbc:2020:p06:chapter:1:clause:1.8.6`
+- [Ribbed and Hollow Slabs](../records/6a/6a427514ed7b1d8722d2bd41ab98f4d07827f53cbce7a6a92789359759e81dad.json) · `bnbc:2020:p06:appendix:J:clause:J.6`
+- [Ribbed and hollow slabs shall be designed for flexure in accordance with](../records/c5/c5e9bbb5455b5834cd550b35752964d21760c5b3527e0dac7b5049dd27e73326.json) · `bnbc:2020:p06:appendix:J:clause:J.6.2`
+- [Roof Design](../records/20/200a6d321536e2298b3e9ce5883e81123505f68662e544ca37f7b105eea2e35c.json) · `bnbc:2020:p06:chapter:1:clause:1.4.3`
+- [Rotary Drilling](../records/bf/bf725ef90e65f40e7e1c426f3e31dbce48f1e76a51a4e5f30c2ec312e579bdc9.json) · `bnbc:2020:p06:appendix:D:clause:D.1.8`
+- [Safety](../records/05/05f27a64dcc5c00b9b09bba07a73b2a72d5c0da03167cbdc2e73b6866f2326f1.json) · `bnbc:2020:p06:chapter:1:clause:1.2.4`
+- [Sample Disturbance and Sampling Methods](../records/7d/7d8406a7142d8c25c0821583253c48641a00a64519602ab276c80a84afe9d62e.json) · `bnbc:2020:p06:appendix:D:clause:D.3`
+- [Sawtooth Stair](../records/94/94a7f4cae0c0031f6dde3f1a9ce0f3130bb64700ded4a83a536ea1736af4920c.json) · `bnbc:2020:p06:appendix:M:clause:M.2`
+- [Scope](../records/c6/c62dbf64ca89d1469a3872d38e30504a156199dbfaed26991f38738a0c29b0ff.json) · `bnbc:2020:p06:appendix:J:clause:J.7.1`
+- [Scope](../records/4a/4a64070eaa3b8360680368fb5edbdb3838fbc780790513039bf5c9439aec57a3.json) · `bnbc:2020:p06:appendix:K:clause:K.2`
+- [Scope](../records/62/6214a0f269d4738bda32560d6b3b92ddb706c650ca2bb3d11a1c5db4a3b2ede3.json) · `bnbc:2020:p06:appendix:N:clause:N.1`
+- [Scope](../records/2b/2b41a510af0c00a3d98e769a468c9eab284159d800efe0a9ef7778e696b8e1d4.json) · `bnbc:2020:p06:appendix:O:clause:O.1`
+- [Scope](../records/6e/6e80956a323777beb5eae8412f4241e629df12e40506204fc9f57a98bd52e147.json) · `bnbc:2020:p06:appendix:P:clause:P.1`
+- [Scope](../records/9a/9a07f617ce095fd6c11dc6b2837a591e441d81af4b80bf92fc34e04c996f921d.json) · `bnbc:2020:p06:appendix:Q:clause:Q.1`
+- [Scope](../records/5a/5ace960c20ab2121902c7a0089ce2ff66d21c777fa6f003aff07da384e8b1e2d.json) · `bnbc:2020:p06:appendix:R:clause:R.1`
+- [Scope](../records/19/19a00b708940bc2f69dbc052c4665b3f536f6a41bfa81827b85900e77e298a66.json) · `bnbc:2020:p06:appendix:S:clause:S.1`
+- [Scope](../records/7d/7d1cf856693eb2679c7359003f4c654c1280d14034ec94e249a9ff616924e6ea.json) · `bnbc:2020:p06:appendix:T:clause:T.1`
+- [Scope](../records/f2/f2623b01e2e2f68d3288c15d0cdc23686024719c55bebfb026caa6143e14130f.json) · `bnbc:2020:p06:chapter:1:clause:1.1.1`
+- [Scope and Definitions](../records/02/02589ec9e670aafbadc200d24555930738990290b82ca1a1254e40f98a50a644.json) · `bnbc:2020:p06:appendix:I:clause:I.1`
+- [Selection of Lateral Force for Design](../records/26/26a26a5abf5598895db73068a81a38af02e42480dbaddcab6dc51b4f08e26df9.json) · `bnbc:2020:p06:chapter:1:clause:1.5.2`
+- [Self-Straining Forces](../records/94/94e664a56a4dfddf86c2d799571369fff34d47bfda9c97dc331172989bf4afd5.json) · `bnbc:2020:p06:chapter:1:clause:1.6.2`
+- [Serviceability](../records/52/52d5b479245db9e023a440b6648fbb7b4fbe568c7112ca9650b4a59c3620a59a.json) · `bnbc:2020:p06:chapter:1:clause:1.2.5`
+- [Shear](../records/9a/9a5bcd5dbe841f50e78698c8b77b33792a65663973d0ca1527fdf06e964e4fd5.json) · `bnbc:2020:p06:appendix:J:clause:J.8.4`
+- [Shear and Torsion](../records/cf/cf34b176b73fe5f074f746fc28658a10d2312d6f058728b402fe95aeff6b6179.json) · `bnbc:2020:p06:appendix:J:clause:J.2.7`
+- [Shear reinforcement required at the critical section defined in Sec J.8.4.5 shall](../records/62/628ab760e60c10246760cd23886eaed14777ea65dc001b53c0878bbe2b4ee9ad.json) · `bnbc:2020:p06:appendix:J:clause:J.8.4.11`
+- [Shear strength for deep beams shall not be taken greater than ′](../records/75/75cf93711fdc59010ae932481fca6e937a7cc182d485146ab2f82b57cea6ed17.json) · `bnbc:2020:p06:appendix:J:clause:J.8.4.4`
+- [Shear strength of deep beams shall be provided in accordance with Sec J.8.4](../records/d2/d2ec2265c85b2ceb399b82682c2ab814a071b2908fbd7d7d03fd3317b5680d9b.json) · `bnbc:2020:p06:appendix:J:clause:J.8.2.2`
+- [Shear Strength of Slabs](../records/38/385f537c2819ee6c20e278b4fb40d52ca920dc2ea5882a164ac361218f22a550.json) · `bnbc:2020:p06:appendix:J:clause:J.5.5`
+- [Shear strength provided by concrete](../records/f6/f60b6a327f4102c90bd0d1d9c9f89414c960b323170d503fb3bbc60cefb3fe12.json) · `bnbc:2020:p06:appendix:J:clause:J.2.7.3`

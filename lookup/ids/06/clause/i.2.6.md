@@ -1,0 +1,1 @@
+- [Struts, ties, and nodal zones shall be designed based on](../../../records/20/20e3ff3f57b289179c8c7b750945bb1ce6a85f76d6fb6beaf660df93aeb9fe21.json) · PDF 1221

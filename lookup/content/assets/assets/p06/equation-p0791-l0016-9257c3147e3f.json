@@ -1,0 +1,363 @@
+{
+  "bbox": [
+    449.28574,
+    172.5416,
+    486.07842,
+    182.5016
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 16,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.15:at:pdf-0791-line-0016",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.15",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.15",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 791,
+  "raw_line_sha256": "cb921b39da894c75b6a5000643ee3f7f8b24d2016d9b0841b18813d1e17dd9b1",
+  "raw_page": "raw/part-06/page-0791.json",
+  "raw_page_sha256": "a0cfdbfe7a3dc1d5993dffc31ba65577542300ddc99d86cb7a905e5eb4c87382",
+  "raw_text": "(6.10.15)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        143.99964,
+        97.1814,
+        337.11366,
+        107.1414
+      ],
+      "line": 2,
+      "text": "(a) For tensile rupture on the net effective area:"
+    },
+    {
+      "bbox": [
+        449.28574,
+        114.7017,
+        486.07854,
+        124.6617
+      ],
+      "line": 3,
+      "text": "(6.10.14)"
+    },
+    {
+      "bbox": [
+        198.00084,
+        119.2614,
+        240.19333,
+        129.2217
+      ],
+      "line": 4,
+      "text": "P =2tb F"
+    },
+    {
+      "bbox": [
+        203.64426,
+        122.4735,
+        243.47352,
+        129.4335
+      ],
+      "line": 5,
+      "text": " eff u"
+    },
+    {
+      "bbox": [
+        213.8388,
+        137.5017,
+        346.99062,
+        147.4617
+      ],
+      "line": 6,
+      "text": "= 0.75 (LRFD) = 2.00 (ASD)"
+    },
+    {
+      "bbox": [
+        143.99505,
+        155.0217,
+        199.38865,
+        164.9817
+      ],
+      "line": 7,
+      "text": "(b) For shear"
+    },
+    {
+      "bbox": [
+        197.99925,
+        148.9107,
+        205.45098,
+        159.4707
+      ],
+      "line": 8,
+      "text": "ϕ"
+    },
+    {
+      "bbox": [
+        201.95836,
+        155.0217,
+        210.28898,
+        164.9817
+      ],
+      "line": 9,
+      "text": "ru"
+    },
+    {
+      "bbox": [
+        205.43909,
+        150.0507,
+        208.38943,
+        157.6107
+      ],
+      "line": 10,
+      "text": "¶"
+    },
+    {
+      "bbox": [
+        210.23369,
+        155.0217,
+        280.41791,
+        164.9817
+      ],
+      "line": 11,
+      "text": "pture on the effec"
+    },
+    {
+      "bbox": [
+        279.11883,
+        148.9107,
+        286.27545,
+        159.4707
+      ],
+      "line": 12,
+      "text": "Ω"
+    },
+    {
+      "bbox": [
+        280.44417,
+        155.0217,
+        291.05852,
+        164.9817
+      ],
+      "line": 13,
+      "text": "tiv"
+    },
+    {
+      "bbox": [
+        286.31912,
+        150.0507,
+        289.26947,
+        157.6107
+      ],
+      "line": 14,
+      "text": "¶"
+    },
+    {
+      "bbox": [
+        291.00812,
+        155.0217,
+        317.41299,
+        164.9817
+      ],
+      "line": 15,
+      "text": "e area:"
+    },
+    {
+      "bbox": [
+        449.28574,
+        172.5416,
+        486.07842,
+        182.5016
+      ],
+      "line": 16,
+      "text": "(6.10.15)"
+    },
+    {
+      "bbox": [
+        197.99843,
+        177.1016,
+        245.35351,
+        187.0617
+      ],
+      "line": 17,
+      "text": "P = 0.6F A"
+    },
+    {
+      "bbox": [
+        203.64426,
+        180.3134,
+        249.715,
+        187.2734
+      ],
+      "line": 18,
+      "text": " u sf"
+    },
+    {
+      "bbox": [
+        219.00015,
+        195.3416,
+        352.99329,
+        205.3016
+      ],
+      "line": 19,
+      "text": "= 0.75 (LRFD) = 2.00 (ASD)"
+    },
+    {
+      "bbox": [
+        197.99913,
+        206.7506,
+        295.47096,
+        217.3106
+      ],
+      "line": 20,
+      "text": "{(cid:15)(cid:8) Ω·¸"
+    },
+    {
+      "bbox": [
+        161.99682,
+        214.1816,
+        191.12417,
+        224.1416
+      ],
+      "line": 21,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        182.7543,
+        231.9338,
+        273.35306,
+        242.9738
+      ],
+      "line": 22,
+      "text": "A = 2t(a+d/2), mm2"
+    },
+    {
+      "bbox": [
+        186.29694,
+        243.92654,
+        193.77663,
+        250.88637
+      ],
+      "line": 23,
+      "text": "sf"
+    },
+    {
+      "bbox": [
+        182.51698,
+        250.5416,
+        485.87178,
+        260.5016
+      ],
+      "line": 24,
+      "text": "a = shortest distance from edge of the pin hole to the edge of the member"
+    },
+    {
+      "bbox": [
+        197.99773,
+        262.0616,
+        401.01018,
+        272.0216
+      ],
+      "line": 25,
+      "text": "measured parallel to the direction of the force, mm"
+    },
+    {
+      "bbox": [
+        179.99999,
+        279.6938,
+        485.97568,
+        290.7338
+      ],
+      "line": 26,
+      "text": "b = 2t + 16, mm but not more than the actual distance from the edge of"
+    },
+    {
+      "bbox": [
+        185.52048,
+        283.8566,
+        192.48852,
+        290.8166
+      ],
+      "line": 27,
+      "text": "eff"
+    },
+    {
+      "bbox": [
+        206.99837,
+        292.1816,
+        485.89953,
+        302.1416
+      ],
+      "line": 28,
+      "text": "the hole to the edge of the part measured in the direction normal to the"
+    },
+    {
+      "bbox": [
+        206.99823,
+        303.7016,
+        259.54051,
+        313.6616
+      ],
+      "line": 29,
+      "text": "applied force"
+    },
+    {
+      "bbox": [
+        179.99763,
+        321.2216,
+        266.46486,
+        331.1816
+      ],
+      "line": 30,
+      "text": "d = pin diameter, mm"
+    },
+    {
+      "bbox": [
+        179.99763,
+        338.6216,
+        283.87222,
+        348.5816
+      ],
+      "line": 31,
+      "text": "t = thickness of plate, mm"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0791-l0016-9257c3147e3f.png",
+    "pdf_page": 791,
+    "pixel_bbox": [
+      367,
+      445,
+      1506,
+      596
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "c318d234494aef6aaab52bf835869d23d5569402845731807df702e18a7d9ea7",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    148.5416,
+    501.84,
+    198.5016
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.4.5.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

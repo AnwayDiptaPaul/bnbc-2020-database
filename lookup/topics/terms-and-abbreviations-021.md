@@ -1,0 +1,42 @@
+# terms-and-abbreviations
+
+- [SHEET STEEL](../records/e6/e67ab136b873db6de04bfb7386a478ddb80097ced7851a7a63df4217c94d5748.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:sheet-steel:pdf-0761-line-0034`
+- [SHIM](../records/5d/5d37e006753878c14df9469f7155cfe2da5111da218527fcc71ca499e6cbf4aa.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:shim:pdf-0761-line-0037`
+- [SIDESWAY BUCKLING](../records/3b/3bd663fad0befa754258bdb84f50f9664130e61c15d6d8faa0d8b33e3ee418f2.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:sidesway-buckling:pdf-0761-line-0039`
+- [SIDEWALL CRIPPLING](../records/6d/6d751f17d21163e5da4f13a2b7e14b99e23c87164335d37c5598d7d763385d59.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:sidewall-crippling:pdf-0762-line-0002`
+- [SIDEWALL CRUSHING](../records/c2/c23ba9f62fa77734e2dba450e2a1a8fdb9171cc5871f10a54c4cbd417e63b97d.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:sidewall-crushing:pdf-0762-line-0004`
+- [SIMPLE CONNECTION](../records/b9/b9a9bda88a5fa1a91a170e181cf5bfdf5802c4c862650e7e2d300470d0b13fd9.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:simple-connection:pdf-0762-line-0006`
+- [SINGLE CURVATURE](../records/71/710cca999bd29c763627047795f2137bb6e396f440dad7760c1b49f30c550fb3.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:single-curvature:pdf-0762-line-0010`
+- [SINGLE-CONCENTRATED FORCE](../records/8a/8a4e83ab04629b2b27cfe479ea905d4f1bfc88aab0a58f6d30088a934fb2a175.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:single-concentrated-force:pdf-0762-line-0008`
+- [SITE](../records/2c/2cb1cfa8f9c1720e18f91162a27249197a3f2301c85e80bb99c3b975ec434585.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:site`
+- [SITE CLASS](../records/f3/f36b0035fc7e417dd6210fad4dcc5b1356d4ffa9f8d61f487eac69532d45b67a.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:site-class:pdf-0053-line-0027`
+- [SITE-SPECIFIC DATA](../records/19/19836e8e840203fe18c8b4dc4dfea724c4bdcd766b36a5e2dbb141d3bcdccc2d.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:site-specific-data:pdf-0053-line-0028`
+- [SLACK ROPE SWITCH](../records/31/317be671bacc519e74ef9675fb4d943d423685dec7c8e54757b705fcaa7872fa.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:slack-rope-switch:pdf-0256-line-0006`
+- [SLENDER-ELEMENT SECTION](../records/d8/d8c200003cf1920ad45214beb7d9c7f071e5ae3287c1423cef0d917797efb1b0.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:slender-element-section:pdf-0762-line-0012`
+- [SLIP](../records/83/83a2c3fa690c4db5a3caeee94bf8350103de9293e7448af259b7eac7c9937d83.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:slip:pdf-0762-line-0015`
+- [SLIP-CRITICAL CONNECTION](../records/84/84763db1d61cb81184b5d1823f27632b336774373f94bc1b07a440c29fb2e700.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:slip-critical-connection:pdf-0762-line-0018`
+- [SLOT WELD](../records/3c/3cc093774ab36134084af375985503a299c1a48c19e863392ca7f6e3a69c913a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:slot-weld:pdf-0762-line-0021`
+- [Smoke Draft Barrier](../records/72/72395eba3d365c38159e662decacfb0e9e5620c2434a0cecd0f817389e4163cd.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:smoke-draft-barrier:pdf-0011-line-0011`
+- [SMRF · Special Moment Resisting Frame](../records/66/66fda6c7646986ac91d15b0bbcffd265d186c900cd906aae41d1807a73ab312a.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:SMRF`
+- [SNUG-TIGHTENED JOINT](../records/75/759189b31f8531c9868c2fc15beccce82252f0750bff866a53f70c6157a7e978.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:snug-tightened-joint:pdf-0762-line-0023`
+- [SOFT STOREY](../records/28/289d00ed24ea8b2a01c921486a1904e79b99e79418e7d79596d43620caec28b9.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:soft-storey:pdf-0053-line-0031`
+- [SPA · Surge Prone Area](../records/06/06a128036577ed92b6184ba1fb1e8c4dcced2878a6f6b81c320e25025a3c90ed.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:SPA`
+- [SPACE FRAME](../records/ec/ec335cbf997e3c968b8d52cf681fd5b92e8e808f034bc883d51ec426b7d6b2d9.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:space-frame:pdf-0053-line-0034`
+- [SPECIAL CONCENTRICALLY BRACED FRAME (SCBF)](../records/93/938608d407197647b4ff426440720783f1f372a09ada22c2648bd245bd662254.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:special-concentrically-braced-frame-scbf:pdf-0762-line-0025`
+- [SPECIAL M O M E N T FRAME (SMF)](../records/fe/fe018d6fab6c6f54aa96eabd094081d2648059eaa5c9cc9202c615bd692b7ef5.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:special-m-o-m-e-n-t-frame-smf:pdf-0762-line-0029`
+- [SPECIAL MOMENT FRAME (SMF)](../records/47/47406b07be2605ea00e50ded42230b07e4ab5d41b05e99a7981514e278a3c79f.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:special-moment-frame-smf:pdf-0054-line-0002`
+- [SPECIAL PLATE SHEAR WALL (SPSW)](../records/a3/a3e253e7af57880c3b879233b7569d7d12316f53bd15459a4c0fa11906e0b054.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:special-plate-shear-wall-spsw:pdf-0762-line-0031`
+- [SPECIAL TRUSS MOMENT FRAME (STMF)](../records/98/98b6722bd2ac0c6976d10182d3189db96c3eb1042b67d5c991757664ec81e8f9.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:special-truss-moment-frame-stmf:pdf-0762-line-0033`
+- [SPECIALIST](../records/3e/3eb03f9a010a12ddc12a4f4c28273a9c49c6550644a97fcba00f416324b69854.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:specialist`
+- [SPECIFIED MINIMUM TENSILE STRENGTH](../records/76/76b5a27fe9aced91429e1b16bc28a2b837e0cc1a62dfc229b26669ccc862ef58.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:specified-minimum-tensile-strength:pdf-0762-line-0035`
+- [SPECIFIED MINIMUM YIELD STRESS](../records/71/714aab1ee4ebe40cfbb18dd28dd6bebc01eefc2b908562ff52c9233e255e9b4c.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:specified-minimum-yield-stress:pdf-0762-line-0037`
+- [SPLICE](../records/b0/b07f1885219f9732a72ae35c864c2c74f15aea69908c05678efb46a94f381b15.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:splice:pdf-0762-line-0039`
+- [SRSS · Square Root of the Sum of the Squares](../records/77/77d45365b08e58e4b17fffd3a5956ae3fe6a2bc12b09d6d16c0fbc83cdb47954.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:SRSS`
+- [STABILITY](../records/b2/b2758f05b97ecbedd8f8dbcb9a279e6f0111ab8e6134b62e666f1fb1c8ca09a8.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:stability:pdf-0763-line-0002`
+- [Stage](../records/79/7984d0d58864ba60e5a2b90f0ba84bd44c1a2ffe7a3a3997324aaf9c99b336dc.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:stage:pdf-0011-line-0015`
+- [Stage, Interior](../records/7d/7dea4b5784f0087e25ca893d58332d2908c28bf73636923404ccd8bf76116f5b.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:stage-interior:pdf-0011-line-0018`
+- [Stage, Legitimate](../records/a7/a7413da896497c1bb055334cd637450d1dc585a699f0c81e0abc99afe6de9efd.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:stage-legitimate:pdf-0011-line-0021`
+- [STATIC YIELD STRENGTH](../records/29/298be6a1b899b5d9596985ea3d121657be82526d8e95660f7cd4240543321434.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:static-yield-strength:pdf-0763-line-0039`
+- [STEEL CORE. AXIAL-FORCE-RESISTING ELEMENT OF BRACES IN BRBF](../records/dc/dc7c1ba41b961332218e09e0bdb33fe43afe5153351d9c43c05341f981cf3069.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:steel-core-axial-force-resisting-element-of-braces-in-brbf:pdf-0764-line-0002`
+- [STIFFENED ELEMENT](../records/c0/c05117065e19ca10f535a22653fcb9e082bfac133602e487ab0001faa0a2a7ec.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:stiffened-element:pdf-0763-line-0006`
+- [STIFFENER](../records/7b/7b7ef0d29a16d94817784f3e9f6512901d87a64e7168119984dcbf19ac1863aa.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:stiffener:pdf-0763-line-0009`

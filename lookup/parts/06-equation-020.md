@@ -1,0 +1,36 @@
+- [6.11.5c · Horizontal shear for a timber beam with a tension notch at a support](../records/97/97535732cce97b0a01cf12d9c9b4897169c2b6f8029b062d17f0b02e57d4dda0.json) · PDF 1033
+- [6.11.5d · Horizontal shear for a compression-face timber notch with e greater than D](../records/f7/f7cc9acecb35cca8d847ceb8194b60eac6b807da63b5933ee47879157fec81fb.json) · PDF 1033
+- [6.11.5e · Horizontal shear for a compression-face timber notch with e less than D](../records/cc/cc08b628dd86e60c1ed8754fc59dd4b1c6a7d3fd2e30e30e9c9b71af80d2de39.json) · PDF 1033
+- [6.11.6a · Timber beam vertical shear for concentrated loads](../records/8a/8a58b11d6d2ee7524ac44e329f23eeff77f867b270d165c0d5541e6261e31b47.json) · PDF 1033
+- [6.11.6b · Timber beam vertical shear for uniformly distributed load](../records/26/2686f3d31a5f257ab77b5ac0f12d9b3fba1083c84c3a8c89cc9bfd9a0004acdf.json) · PDF 1034
+- [6.11.7 · Permissible timber bearing stress at an angle to the grain](../records/68/687ab4c0d6b7b0ae45b4f66b36b04ce8f5aee05d434697058d3263b58203acde.json) · PDF 1036
+- [6.11.8 · Timber beam deflection and permissible limits](../records/be/bead00f0fa7e3d0db1e1cfd2361371942a349bd974828200e8c6ebad21bc4cd3.json) · PDF 1037
+- [6.11.9 · Permissible compression stress for short solid timber columns](../records/3e/3e446c770d50d5d3aa8c0ec6fb2eb1ce5f5834c447a45be395dc57e0edb0e7fb.json) · PDF 1038
+- [6.11.10 · Permissible compression stress for intermediate solid timber columns](../records/61/613186b09f022e53b1f1e7cdd6f9a7fdc3156f70ed991654ae39047eadd16740.json) · PDF 1038
+- [6.11.11 · Permissible compression stress for long solid timber columns](../records/9d/9d54d0fc8bcd11b91e10c7e9ca5a126a5588e93d59febe7513721328c2693960.json) · PDF 1038
+- [6.11.12 · Permissible compression stress for short timber box columns](../records/8a/8a370c08e77a31948edb13a66f0c8da1bbaa31e273e9a4474c569a3a09ee58e9.json) · PDF 1039
+- [6.11.13 · Printed compression stress for intermediate timber box columns](../records/ef/effe2104d7d16c477960a2b1a009ad65ef5aca01ae7af94561be8f75e7467fb0.json) · PDF 1039
+- [6.11.14 · Permissible compression stress for long timber box columns](../records/da/dab7f07879d58bf8d7e787be6e167797ff0a793f3decab18f241f61621e7baf4.json) · PDF 1039
+- [6.11.15 · Permissible compression stress for intermediate spaced timber columns](../records/53/53a8ceb37fe5ca1ec817c3b3d059aabc332d2f1c492b6721134f2e79f0d39d79.json) · PDF 1040
+- [6.11.16 · Printed compression stress for long spaced timber columns](../records/fc/fcd67306cb30eaf33a0f97065a49a2427c8e5d866a3c581a0a12f392badeba3d.json) · PDF 1040
+- [6.11.17 · Printed timber interaction expression for bending with axial compression](../records/8e/8e419e16dd453123cbcb49c6c91d2301b2f842336dea7f16f8c86fb5ce3a24c8.json) · PDF 1040
+- [6.11.18 · Printed timber interaction expression for bending with axial tension](../records/37/373212e9cf16400952b3db45f6b85d3962d13040c10930e4924e25485e7fdb76.json) · PDF 1040
+- [6.11.19 · Timber bolted splice allowable load parallel to grain](../records/47/47bddfc39d33d3d69f4bcb997f62b2ada0e815e6c52a2092f582edafbe0e1ba8.json) · PDF 1055
+- [6.11.20 · Timber bolted splice allowable load perpendicular to grain](../records/81/815bf145a2c2b3f52f6a06bfb1d0f57d63ddbb1d7d9d910245e2299759d3c4ec.json) · PDF 1055
+- [6.11.21 · Timber bolted splice allowable load at an angle to grain](../records/11/11ebba09bebf0c57d34db2c5bcdfeceb34f52ad1b7f033dc0c7d9a7c4df88553.json) · PDF 1055
+- [6.12.1 · Ferrocement required versus design strength](../records/5b/5b5efc63cdfb328773f17c07f6fc7d21aa2708c6c745fcfed2e3b5f917245bd9.json) · PDF 1080
+- [6.12.2 · Effective mesh reinforcement area per layer in cracked ferrocement](../records/61/61aca69e3479621368075a566d5348b61a845cc6adab36da17af619420959ab7.json) · PDF 1082
+- [6.12.3 · Nominal axial tensile resistance of cracked ferrocement](../records/fc/fc605daea1643565b9fc5ee1e6a677e291ac7c3f81b90d0fe77706d960a28675.json) · PDF 1083
+- [6.12.4 · Total effective mesh area for ferrocement tension](../records/fa/facd4ab262556553ce35c2e9eeb0a369350aa26462aabac2e4f4562867b99b0e.json) · PDF 1083
+- [6.12.5 · Ferrocement nominal moment strength design aid under pure bending](../records/4e/4e6648e0a002a5162cfaaf76dfc42927b92118372ed0ac82bc157dfd05f052d3.json) · PDF 1086
+- [6.13.1 · Encased composite column minimum longitudinal reinforcement ratio](../records/16/16b6c56161f5e90198496e22575f2764815d6eb3e6ff5a7ddca175cd3bb0a913.json) · PDF 1105
+- [6.13.2 · Composite column flexural buckling when elastic load is at least 0.44 times squa](../records/00/005e9270db871811d26d4ae97f532d3cece5279968a70302f2d5cb8c2c0371bf.json) · PDF 1105
+- [6.13.3 · Composite column flexural buckling when elastic load is below 0.44 times squash ](../records/44/44824ae1bef1cb6ab9d1c92d232a74a745825bcbe2d0632711e6c7e2687313ca.json) · PDF 1105
+- [6.13.4 · Encased column nominal axial compressive strength without length effects](../records/da/da50ff8ce7b511051a6ff9b2063be45792345c47cabdf471796b1768ede3d33f.json) · PDF 1106
+- [6.13.5 · Composite column elastic buckling load](../records/27/27a4a7ef1dbd5e9564a1fe8d2c17e997482fd56c78fe091c1e8111a9c6dbc352.json) · PDF 1106
+- [6.13.6 · Encased composite column effective flexural stiffness](../records/a8/a841778866002a3a86577d6eea82e9a48bbd22873448608031a087abaec2e292.json) · PDF 1106
+- [6.13.7 · Encased column concrete stiffness coefficient](../records/2d/2dfbdb6c947b0b5a7cbf0bbb04cc9aa0de34cc3ae569b7349851072eddb30547.json) · PDF 1107
+- [6.13.8 · Encased composite column tensile yield strength](../records/84/84726b6d137ab423d2be20f37c1faf28f0a987a310ab8e2c245c46a39e309000.json) · PDF 1107
+- [6.13.9 · Encased composite column shear transfer when force enters steel](../records/73/73c9aa0639a02e8eb51177a2bde44f6d787f686a60bac2b927736ed11f9f630e.json) · PDF 1107
+- [6.13.10 · Encased composite column shear transfer when force enters concrete](../records/17/1744fba64d1eb9f315b9e59f3eb3f9ea4c067f82e51e11daefc17a05225b3393.json) · PDF 1107
+- [6.13.11 · Encased composite column concrete direct bearing strength](../records/a0/a059fe52d4d17fad868eaccc454ddf4044f9986301bb33accb6033bcbed866f4.json) · PDF 1108

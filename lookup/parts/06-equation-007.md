@@ -1,0 +1,36 @@
+- [6.6.54 · Detailed concrete shear contribution under significant axial tension](../records/ee/ee3335de30478de93e3f2f7c066cd56dae7aa925a52cf84647689eb23cb3344f.json) · PDF 456
+- [6.6.55 · Minimum shear reinforcement area in reinforced concrete](../records/1d/1dfd6efbedd189591f97fe7afd6e00a53d8a78c4c665cb43d17cac7c75d74e52.json) · PDF 458
+- [6.6.56 · Shear resistance of perpendicular stirrups in concrete members](../records/47/479544259c281a6bfccce26de71ec12c5fd8d6754aa673c30c139b6701dabbb1.json) · PDF 458
+- [6.6.57 · Shear resistance of inclined stirrups in concrete members](../records/43/43cf442a6f78fda7f4670e1668683bf2241234385073fe97bf76d29c2de7fa9d.json) · PDF 458
+- [6.6.58 · Shear resistance of one bent-up reinforcing bar or group](../records/53/53f6e12362745f36a8726f56b880d1bd383295c811b17954c3a6ac5ba98a08d5.json) · PDF 458
+- [6.6.59 · Combined shear and torsion section limit for solid concrete](../records/30/30d53dc4e15ffd872e6e01ea6995e8c6108d26b397ca08c83ba8113e907be528.json) · PDF 461
+- [6.6.60 · Combined shear and torsion section limit for hollow concrete](../records/75/753ee9a1704c9db22e8966e1baac6da3cc5a40c9696ac41a43f5f5dc049aac69.json) · PDF 461
+- [6.6.61 · Concrete torsion design strength above threshold](../records/30/30c7f047ba02a11e3e1492efb8b46ecbb2cf20994b42dbf64d3d78fac1ed52ec.json) · PDF 462
+- [6.6.62 · Nominal torsion strength from transverse reinforcement](../records/ac/ac94738bf80f5e31f4ca23881ffa21a9deac3571b309899b82fd5d946a428c18.json) · PDF 462
+- [6.6.63 · Additional longitudinal torsional reinforcement](../records/db/dba8529f4a4a048b514c997cf856477426945432f6913d4efeedb2c04ba474bb.json) · PDF 462
+- [6.6.64 · Minimum closed transverse torsion stirrup reinforcement](../records/9f/9faf4f704693af397b122d716121d6b3b54bb789c68e157b52154df2000fb9d5.json) · PDF 463
+- [6.6.65 · Minimum total longitudinal torsional reinforcement](../records/fe/fe34a871dcdfcc01f694a31c058c2ab2806a866c99f5b68c675d60c98754ad3f.json) · PDF 463
+- [6.6.66 · Concrete shear-friction strength with perpendicular reinforcement](../records/d8/d859bd99fbf0bb0f58b587d420c8bff6664d5eb83d9deac67f675dfa23d1beb9.json) · PDF 464
+- [6.6.67 · Concrete shear-friction strength with inclined reinforcement](../records/3a/3a01590e7b3b20ae0d2ce71e99fc9519326c5d7f3594a3ad1bb3c30c71eee29c.json) · PDF 464
+- [6.6.68 · Concrete wall in-plane shear axial force branch](../records/ac/ac5b4949bb9e4d578f0b807e04015ae41e2dcc497a226983a70ea8e5b6f11dc6.json) · PDF 469
+- [6.6.69 · Concrete wall in-plane shear moment-to-shear branch](../records/a8/a846b5617c461bd1253a08587cf9d5d2daf7b91246b717737a5b5bdd1cdd726e.json) · PDF 469
+- [6.6.70 · Concrete wall horizontal shear reinforcement contribution](../records/e5/e5725de234dd265ccd90c86eef054e4b54aca6f6312da4c7ceadec2db144ad4e.json) · PDF 469
+- [6.6.71 · Concrete wall minimum vertical shear reinforcement ratio](../records/b2/b2c4c33c20d9bc73e8684e646c99cd569ed1a28be4afe8df8f8452fcc59adf52.json) · PDF 470
+- [6.6.72 · Two-way slab or footing punching shear aspect-ratio limit](../records/89/8930df9fc6187567e3126dc9c5fe38bd83dab100e472e16104a04b8037b24cf3.json) · PDF 471
+- [6.6.73 · Two-way slab or footing punching shear column-location limit](../records/43/43b65991d420c794322519d96364a985343ba57951f6b28c52be24758aa107bf.json) · PDF 471
+- [6.6.74 · Two-way slab or footing punching shear upper concrete limit](../records/c3/c32727b15ea5e11ae757f4901709b37a428a8e5c7afb4627093283c2d71dd508.json) · PDF 471
+- [6.6.75 · Shearhead arm required plastic moment strength](../records/8d/8d183e3cf0b7088a45b2e954b4f5fc58666c6fdade4a8f8a423a34d2739d8c98.json) · PDF 473
+- [6.6.76 · Shearhead moment resistance contribution to slab column strip](../records/6e/6eb35568319f651248490391d3e07e2d36e0c49d7bdfdb49b7a5aa0e977becd3.json) · PDF 473
+- [6.6.77 · Unbalanced slab-column moment transferred by shear eccentricity](../records/5b/5bfad83e7e4b99f7af4a17ebc65d7659365c0bacb7cab7bffaa6e3c8460d1ebc.json) · PDF 475
+- [6.6.78 · Punching shear stress capacity with unbalanced moment and no shear reinforcement](../records/06/0643f2b6b9472d3139a4c812c42ec7b989eeb2cb43f9483b59a5ded43d3dd9ef.json) · PDF 476
+- [6.6.79 · Punching shear stress capacity with unbalanced moment and shear reinforcement](../records/90/9003562a57402621464ccbd9d16218cd7a6007d195ae17186d3e3228f0e9508a.json) · PDF 476
+- [6.6.80a · Slab-column combined punching shear stress at left critical face](../records/e4/e44e15f1ddd0ff1430b8ea0940feef9a96498a78f616b92023389b6f2b2f44d1.json) · PDF 476
+- [6.6.80b · Slab-column combined punching shear stress at right critical face](../records/9e/9e764288ed2626b200d565abd606ecf4db4fe649dde8f412fdea16b610540f4c.json) · PDF 476
+- [6.6.80c · Interior slab-column critical section torsion analogy for punching shear](../records/3e/3ea4ec8c2f73468d57e3aeb959b6390f08809845b280aa29896347ec0eea07be.json) · PDF 476
+- [6.6.81 · Slab-column unbalanced moment transferred by flexure and permitted increases](../records/fc/fca1a9f437ff65badd97e041fb58ed8f39ac420b67bbf54b7c4a200cd9a48cc6.json) · PDF 483
+- [6.6.82 · Two-way slab direct design method beam stiffness ratio eligibility](../records/87/879aa2bdd7216966d20d4c1a2bda031565ac721cf06cce15917bdf301ccf8ed8.json) · PDF 484
+- [6.6.83 · Beam-to-slab flexural stiffness ratio for direct design method](../records/fb/fba8f22b4705f7883a42ecc441871543a68e5f39b6c9132d9366144ab6cf9dcd.json) · PDF 484
+- [6.6.84 · Total factored static moment for two-way slab span](../records/39/39b1951a1742d8390f425c9553d6b635ce2f9fe7b5261b7fe0896d2b0f8ddb84.json) · PDF 484
+- [6.6.85 · Edge beam torsional stiffness parameter for exterior negative slab moments](../records/60/60b74a4ce4541969c6a7591117c973715fd3dbab74ff3562fc2cb9b78c35305a.json) · PDF 486
+- [6.6.86 · Rectangular components summation for edge-beam torsional constant](../records/0b/0b160608e9e430e1146c26d16c5f551c91f61772d4d04a4b73761a5cbbb149f6.json) · PDF 486
+- [6.6.87 · Direct design factored moment at an interior slab support](../records/73/73b7b8aa6c867efc5f72423f78f7e34f4715485dff2504fc7219f905250ff779.json) · PDF 489

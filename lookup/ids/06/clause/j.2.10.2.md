@@ -1,0 +1,1 @@
+- [Minimum thickness stipulated in Table 6.2.5.1 of Chapter 6 shall apply for](../../../records/ef/ef9ddc69001ceacb8b22488cc48a2409195c5091c6e45894ee9becbd60b5d2ef.json) · PDF 1245

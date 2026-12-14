@@ -1,0 +1,1 @@
+- [When flanges of T-beam construction are in tension, part of the flexural tension](../../../records/49/49a0be8e84d7736e2c775235ab49456f3cd40e551177491a470099a58435f1a3.json) · PDF 1245

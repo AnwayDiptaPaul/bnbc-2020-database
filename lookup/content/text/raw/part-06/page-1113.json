@@ -1,0 +1,1717 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4161\n= effective area of concrete slab\n(cid:21)(cid:22)\n= distance from centroid of effective area of concrete slab to\n(cid:129) centroidal axis of the composite beam, joist, or truss\n= modular ratio,\n0\n)(cid:23)\n0F\nG\nAge-adjusted effective modulus of elasticity of concrete is given by\n&\n(cid:1)(cid:22)\n(6.13.20)\n& 0F\n(cid:1)(cid:22) =\n(cid:27)m‚ƒ\nWhere,\n= aging coefficient of concrete\n„\n= creep coefficient of concrete\n4\nEffective moment of inertia of composite beam, truss, or joist based on the\nmodular ratio is given by\n)(cid:23)\n(6.13.21)\nv.wh\njX(cid:23) =j(cid:23)+0.85| ;j(cid:20)(cid:23)−j(cid:23)<\nWhere, = transformed moment of inertia based on the modular ratio n\ns\nj(cid:20)(cid:23)\n13.3.1.2 Design effective width of concrete\nThe effective width of the concrete slab is the sum of the effective widths for each side of\nthe beam centerline, each of which shall not exceed:\n(a) one-eighth of the beam span, center-to-center of supports;\n(b) one-half the distance to the centerline of the adjacent beam; or\n(c) the distance to the edge of the slab.\n13.3.1.3 Shear strength\nThe available shear strength of composite beams with shear connectors shall be determined\nbased upon the properties of the steel section alone in accordance with Sec 10.7 Chapter\n10 Part 6. The available shear strength of concrete-encased and filled composite members\nshall be determined based upon the properties of the steel section alone in accordance with\nSec 10.7 Chapter 10 Part 6 or based upon the properties of the concrete and longitudinal\nsteel reinforcement.\nBNBC 2020 Part VI Chapter 13",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        486.06907,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            486.06907,
+            83.8923
+          ],
+          "font": "KCJWIT+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20214161"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "KCJWIT+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4161"
+    },
+    {
+      "bbox": [
+        211.55983,
+        100.7814,
+        340.38433,
+        110.7414
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            211.55983,
+            100.7814,
+            340.38433,
+            110.7414
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "=effectiveareaofconcreteslab"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "= effective area of concrete slab"
+    },
+    {
+      "bbox": [
+        197.99984,
+        114.05808,
+        207.86785,
+        124.01808
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99984,
+            114.05808,
+            204.29254,
+            124.01808
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)"
+        },
+        {
+          "bbox": [
+            204.35973,
+            114.45408,
+            207.86785,
+            121.41408
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 8,
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "(cid:21)(cid:22)"
+    },
+    {
+      "bbox": [
+        211.56002,
+        121.7814,
+        486.09065,
+        131.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            211.56002,
+            121.7814,
+            486.09065,
+            131.7417
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "=distancefromcentroidofeffectiveareaofconcreteslabto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 52,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "= distance from centroid of effective area of concrete slab to"
+    },
+    {
+      "bbox": [
+        197.99984,
+        135.05808,
+        429.30704,
+        146.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99984,
+            135.05808,
+            203.56684,
+            145.01808
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)"
+        },
+        {
+          "bbox": [
+            220.56205,
+            136.7817,
+            429.30704,
+            146.7417
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "centroidalaxisofthecompositebeam,joist,ortruss"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 46,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "(cid:129) centroidal axis of the composite beam, joist, or truss"
+    },
+    {
+      "bbox": [
+        211.56158,
+        156.8217,
+        277.17959,
+        166.7817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            211.56158,
+            156.8217,
+            277.17959,
+            166.7817
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "=modularratio,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "= modular ratio,"
+    },
+    {
+      "bbox": [
+        281.04192,
+        162.57438,
+        285.48091,
+        169.53438
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            281.04192,
+            162.57438,
+            285.48091,
+            169.53438
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96,
+          "text": "0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "0"
+    },
+    {
+      "bbox": [
+        198.002,
+        170.09838,
+        207.12327,
+        180.05838
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.002,
+            170.09838,
+            203.70818,
+            180.05838
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96,
+          "text": ")"
+        },
+        {
+          "bbox": [
+            203.76104,
+            170.49438,
+            207.12327,
+            177.45438
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": ")(cid:23)"
+    },
+    {
+      "bbox": [
+        279.72144,
+        173.49438,
+        287.01546,
+        180.7682
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            279.72144,
+            173.49438,
+            284.16043,
+            180.45438
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96,
+          "text": "0"
+        },
+        {
+          "bbox": [
+            283.7999,
+            174.7682,
+            287.01546,
+            180.7682
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.0,
+          "text": "F"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.0
+        },
+        {
+          "characters": 1,
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "0F"
+    },
+    {
+      "bbox": [
+        284.3997,
+        170.3282,
+        286.95059,
+        176.3282
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            284.3997,
+            170.3282,
+            286.95059,
+            176.3282
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.0,
+          "text": "G"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.0
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "G"
+    },
+    {
+      "bbox": [
+        161.99639,
+        183.1017,
+        445.01887,
+        193.0617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99639,
+            183.1017,
+            445.01887,
+            193.0617
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "Age-adjustedeffectivemodulusofelasticityofconcreteisgivenby"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "Age-adjusted effective modulus of elasticity of concrete is given by"
+    },
+    {
+      "bbox": [
+        395.40008,
+        191.01438,
+        397.87313,
+        197.97438
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            395.40008,
+            191.01438,
+            397.87313,
+            197.97438
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96,
+          "text": "&"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "&"
+    },
+    {
+      "bbox": [
+        388.80264,
+        196.37838,
+        397.94803,
+        206.33838
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            388.80264,
+            196.37838,
+            395.01581,
+            206.33838
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            394.43991,
+            196.77438,
+            397.94803,
+            203.73438
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 7,
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "(cid:1)(cid:22)"
+    },
+    {
+      "bbox": [
+        449.28596,
+        207.1016,
+        486.07733,
+        217.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            449.28596,
+            207.1016,
+            486.07733,
+            217.0616
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.13.20)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "(6.13.20)"
+    },
+    {
+      "bbox": [
+        204.60029,
+        212.85438,
+        234.09546,
+        221.97438
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            204.60029,
+            212.85438,
+            231.23902,
+            221.97438
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96,
+          "text": "&0"
+        },
+        {
+          "bbox": [
+            230.8799,
+            213.7682,
+            234.09546,
+            219.7682
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.0,
+          "text": "F"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.0
+        },
+        {
+          "characters": 2,
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "& 0F"
+    },
+    {
+      "bbox": [
+        197.99387,
+        220.37838,
+        218.02585,
+        230.33838
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99387,
+            220.37838,
+            204.20704,
+            230.33838
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            203.64012,
+            220.77438,
+            207.14824,
+            227.73438
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)"
+        },
+        {
+          "bbox": [
+            210.59987,
+            220.37838,
+            218.02585,
+            230.33838
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96,
+          "text": "="
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 8,
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "(cid:1)(cid:22) ="
+    },
+    {
+      "bbox": [
+        220.9199,
+        223.77428,
+        240.03386,
+        230.73428
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            220.9199,
+            223.77428,
+            240.03386,
+            230.73428
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)m‚ƒ"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "(cid:27)m‚ƒ"
+    },
+    {
+      "bbox": [
+        161.99784,
+        236.2616,
+        191.12388,
+        246.2216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99784,
+            236.2616,
+            191.12388,
+            246.2216
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        211.20018,
+        247.9016,
+        333.95513,
+        257.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            211.20018,
+            247.9016,
+            333.95513,
+            257.8616
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "=agingcoefficientofconcrete"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "= aging coefficient of concrete"
+    },
+    {
+      "bbox": [
+        203.03971,
+        261.17828,
+        208.81548,
+        271.13828
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            203.03971,
+            261.17828,
+            208.81548,
+            271.13828
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96,
+          "text": "„"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "„"
+    },
+    {
+      "bbox": [
+        213.60061,
+        265.6616,
+        335.75198,
+        275.6216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            213.60061,
+            265.6616,
+            335.75198,
+            275.6216
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "=creepcoefficientofconcrete"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "= creep coefficient of concrete"
+    },
+    {
+      "bbox": [
+        204.3602,
+        278.93828,
+        211.14996,
+        288.89828
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            204.3602,
+            278.93828,
+            211.14996,
+            288.89828
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96,
+          "text": "4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "4"
+    },
+    {
+      "bbox": [
+        161.99884,
+        287.0216,
+        485.89786,
+        296.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99884,
+            287.0216,
+            485.89786,
+            296.9816
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "Effectivemomentofinertiaofcompositebeam,truss,orjoistbasedonthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "Effective moment of inertia of composite beam, truss, or joist based on the"
+    },
+    {
+      "bbox": [
+        161.99884,
+        302.9816,
+        274.85585,
+        312.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99884,
+            302.9816,
+            274.85585,
+            312.9416
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "modularratioisgivenby"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "modular ratio is given by"
+    },
+    {
+      "bbox": [
+        218.64002,
+        316.25828,
+        227.76229,
+        326.21828
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            218.64002,
+            316.25828,
+            224.3462,
+            326.21828
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96,
+          "text": ")"
+        },
+        {
+          "bbox": [
+            224.40005,
+            316.65428,
+            227.76229,
+            323.61428
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": ")(cid:23)"
+    },
+    {
+      "bbox": [
+        449.28496,
+        327.7016,
+        486.07603,
+        337.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            449.28496,
+            327.7016,
+            486.07603,
+            337.6616
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.13.21)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "(6.13.21)"
+    },
+    {
+      "bbox": [
+        265.44093,
+        335.61428,
+        279.06572,
+        342.57428
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            265.44093,
+            335.61428,
+            279.06572,
+            342.57428
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96,
+          "text": "v.wh"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "v.wh"
+    },
+    {
+      "bbox": [
+        197.99931,
+        340.61828,
+        317.08701,
+        350.93828
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99931,
+            340.97828,
+            201.76698,
+            350.93828
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96,
+          "text": "j"
+        },
+        {
+          "bbox": [
+            201.12037,
+            341.37428,
+            208.20275,
+            348.33428
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96,
+          "text": "X(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            211.68027,
+            340.97828,
+            225.76751,
+            350.93828
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96,
+          "text": "=j"
+        },
+        {
+          "bbox": [
+            225.12068,
+            341.37428,
+            228.48292,
+            348.33428
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            231.3608,
+            340.61828,
+            287.44887,
+            350.93828
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96,
+          "text": "+0.85|;j"
+        },
+        {
+          "bbox": [
+            286.80127,
+            341.37428,
+            293.28366,
+            348.33428
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            296.16145,
+            340.97828,
+            309.52865,
+            350.93828
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96,
+          "text": "−j"
+        },
+        {
+          "bbox": [
+            308.88123,
+            341.37428,
+            312.24347,
+            348.33428
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            312.96147,
+            340.61828,
+            317.08701,
+            350.57828
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96,
+          "text": "<"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 14,
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "jX(cid:23) =j(cid:23)+0.85| ;j(cid:20)(cid:23)−j(cid:23)<"
+    },
+    {
+      "bbox": [
+        161.99528,
+        354.7016,
+        451.13686,
+        364.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99528,
+            354.7016,
+            443.60086,
+            364.6616
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,=transformedmomentofinertiabasedonthemodularratio"
+        },
+        {
+          "bbox": [
+            446.16633,
+            354.7016,
+            451.13686,
+            364.6616
+          ],
+          "font": "TZYCIQ+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "n"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "TZYCIQ+TimesNewRoman,Italic",
+          "size": 9.96
+        },
+        {
+          "characters": 55,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "Where, = transformed moment of inertia based on the modular ratio n"
+    },
+    {
+      "bbox": [
+        451.19974,
+        358.3934,
+        453.71567,
+        364.8734
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            451.19974,
+            358.3934,
+            453.71567,
+            364.8734
+          ],
+          "font": "TZYCIQ+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "s"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "TZYCIQ+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "s"
+    },
+    {
+      "bbox": [
+        193.67597,
+        367.97828,
+        203.28242,
+        377.93828
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            193.67597,
+            367.97828,
+            197.44364,
+            377.93828
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96,
+          "text": "j"
+        },
+        {
+          "bbox": [
+            196.80002,
+            368.37428,
+            203.28242,
+            375.33428
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "j(cid:20)(cid:23)"
+    },
+    {
+      "bbox": [
+        125.99082,
+        381.33308,
+        307.42875,
+        391.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99082,
+            381.33308,
+            158.75181,
+            391.29308
+          ],
+          "font": "AIIDNB+Calibri",
+          "size": 9.96,
+          "text": "13.3.1.2"
+        },
+        {
+          "bbox": [
+            169.19258,
+            381.7016,
+            307.42875,
+            391.6616
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "Designeffectivewidthofconcrete"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "AIIDNB+Calibri",
+          "size": 9.96
+        },
+        {
+          "characters": 30,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "13.3.1.2 Design effective width of concrete"
+    },
+    {
+      "bbox": [
+        125.99144,
+        402.7016,
+        486.00212,
+        412.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99144,
+            402.7016,
+            486.00212,
+            412.6616
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "Theeffectivewidthoftheconcreteslabisthesumoftheeffectivewidthsforeachsideof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "The effective width of the concrete slab is the sum of the effective widths for each side of"
+    },
+    {
+      "bbox": [
+        125.99144,
+        417.7016,
+        335.06947,
+        427.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99144,
+            417.7016,
+            335.06947,
+            427.6616
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "thebeamcenterline,eachofwhichshallnotexceed:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "the beam centerline, each of which shall not exceed:"
+    },
+    {
+      "bbox": [
+        135.35162,
+        438.7016,
+        384.98364,
+        448.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            135.35162,
+            438.7016,
+            384.98364,
+            448.6616
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "(a)one-eighthofthebeamspan,center-to-centerofsupports;"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 54,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "(a) one-eighth of the beam span, center-to-center of supports;"
+    },
+    {
+      "bbox": [
+        135.35162,
+        459.7016,
+        402.70186,
+        469.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            135.35162,
+            459.7016,
+            402.70186,
+            469.6616
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "(b)one-halfthedistancetothecenterlineoftheadjacentbeam;or"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "(b) one-half the distance to the centerline of the adjacent beam; or"
+    },
+    {
+      "bbox": [
+        135.35162,
+        480.7016,
+        293.86201,
+        490.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            135.35162,
+            480.7016,
+            293.86201,
+            490.6616
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "(c)thedistancetotheedgeoftheslab."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 33,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "(c) the distance to the edge of the slab."
+    },
+    {
+      "bbox": [
+        125.99044,
+        507.33308,
+        226.60766,
+        517.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99044,
+            507.33308,
+            158.75124,
+            517.29308
+          ],
+          "font": "AIIDNB+Calibri",
+          "size": 9.96,
+          "text": "13.3.1.3"
+        },
+        {
+          "bbox": [
+            169.1922,
+            507.7016,
+            226.60766,
+            517.6616
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "Shearstrength"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "AIIDNB+Calibri",
+          "size": 9.96
+        },
+        {
+          "characters": 13,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "13.3.1.3 Shear strength"
+    },
+    {
+      "bbox": [
+        125.99144,
+        528.1016,
+        485.85179,
+        538.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99144,
+            528.1016,
+            485.85179,
+            538.0616
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "Theavailableshearstrengthofcompositebeamswithshearconnectorsshallbedetermined"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "The available shear strength of composite beams with shear connectors shall be determined"
+    },
+    {
+      "bbox": [
+        125.98645,
+        543.1016,
+        485.86735,
+        553.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98645,
+            543.1016,
+            485.86735,
+            553.0616
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "baseduponthepropertiesofthesteelsectionaloneinaccordancewithSec10.7Chapter"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "based upon the properties of the steel section alone in accordance with Sec 10.7 Chapter"
+    },
+    {
+      "bbox": [
+        125.99044,
+        558.1016,
+        485.95078,
+        568.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99044,
+            558.1016,
+            485.95078,
+            568.0616
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "10Part6.Theavailableshearstrengthofconcrete-encasedandfilledcompositemembers"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "10 Part 6. The available shear strength of concrete-encased and filled composite members"
+    },
+    {
+      "bbox": [
+        125.99044,
+        573.1016,
+        486.09072,
+        583.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99044,
+            573.1016,
+            486.09072,
+            583.0616
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "shallbedeterminedbaseduponthepropertiesofthesteelsectionaloneinaccordancewith"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "shall be determined based upon the properties of the steel section alone in accordance with"
+    },
+    {
+      "bbox": [
+        125.99044,
+        588.1016,
+        485.91628,
+        598.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99044,
+            588.1016,
+            485.91628,
+            598.0616
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "Sec10.7Chapter10Part6orbaseduponthepropertiesoftheconcreteandlongitudinal"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 43,
+      "margin_candidate": null,
+      "text": "Sec 10.7 Chapter 10 Part 6 or based upon the properties of the concrete and longitudinal"
+    },
+    {
+      "bbox": [
+        125.99044,
+        603.1016,
+        205.29203,
+        613.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99044,
+            603.1016,
+            205.29203,
+            613.0616
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "steelreinforcement."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 19,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 44,
+      "margin_candidate": null,
+      "text": "steel reinforcement."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter13"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 45,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 13"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 1113,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4161  (cid:21)(cid:22) =  effective area of concrete slab (cid:129)   = distance from centroid of effective area of concrete slab to centroidal axis of the composite beam, joist, or truss )(cid:23)  = modular ratio, 00FG Age-adjusted effective modulus of elasticity of concrete (cid:1)(cid:22)& is given by (cid:1)(cid:22)&=0F(cid:27)m‚ƒ (6.13.20)  Where,   „ = aging coefficient of concrete         4 = creep coefficient of concrete Effective moment of inertia of composite beam, truss, or joist based on the modular ratio )(cid:23) is given by jX(cid:23)=j(cid:23)+0.85|v.wh;j(cid:20)(cid:23)−j(cid:23)< (6.13.21) Where, j(cid:20)(cid:23)= transformed moment of inertia based on the modular ratio ns 13.3.1.2 Design effective width of concrete The effective width of the concrete slab is the sum of the effective widths for each side of the beam centerline, each of which shall not exceed: (a) one-eighth of the beam span, center-to-center of supports; (b) one-half the distance to the centerline of the adjacent beam; or (c) the distance to the edge of the slab. 13.3.1.3 Shear strength The available shear strength of composite beams with shear connectors shall be determined based upon the properties of the steel section alone in accordance with Sec 10.7 Chapter 10 Part 6. The available shear strength of concrete-encased and filled composite members shall be determined based upon the properties of the steel section alone in accordance with Sec 10.7 Chapter 10 Part 6 or based upon the properties of the concrete and longitudinal steel reinforcement. BNBC 2020Part VIChapter 13",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4161\n= effective area of concrete slab\n(cid:21)(cid:22)\n= distance from centroid of effective area of concrete slab to\n(cid:129) centroidal axis of the composite beam, joist, or truss\n= modular ratio,\n0\n)(cid:23)\n0F\nG\nAge-adjusted effective modulus of elasticity of concrete is given by\n&\n(cid:1)(cid:22)\n(6.13.20)\n& 0F\n(cid:1)(cid:22) =\n(cid:27)m‚ƒ\nWhere,\n= aging coefficient of concrete\n„\n= creep coefficient of concrete\n4\nEffective moment of inertia of composite beam, truss, or joist based on the\nmodular ratio is given by\n)(cid:23)\n(6.13.21)\nv.wh\njX(cid:23) =j(cid:23)+0.85| ;j(cid:20)(cid:23)−j(cid:23)<\nWhere, = transformed moment of inertia based on the modular ratio n\ns\nj(cid:20)(cid:23)\n13.3.1.2 Design effective width of concrete\nThe effective width of the concrete slab is the sum of the effective widths for each side of\nthe beam centerline, each of which shall not exceed:\n(a) one-eighth of the beam span, center-to-center of supports;\n(b) one-half the distance to the centerline of the adjacent beam; or\n(c) the distance to the edge of the slab.\n13.3.1.3 Shear strength\nThe available shear strength of composite beams with shear connectors shall be determined\nbased upon the properties of the steel section alone in accordance with Sec 10.7 Chapter\n10 Part 6. The available shear strength of concrete-encased and filled composite members\nshall be determined based upon the properties of the steel section alone in accordance with\nSec 10.7 Chapter 10 Part 6 or based upon the properties of the concrete and longitudinal\nsteel reinforcement.\nBNBC 2020 Part VI Chapter 13",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

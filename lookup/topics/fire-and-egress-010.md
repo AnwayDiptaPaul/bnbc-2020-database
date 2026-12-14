@@ -1,0 +1,23 @@
+# fire-and-egress
+
+- [The slope of an exit ramp shall not exceed 1 in 8, but for slopes steeper than 1 in](../records/c6/c667763eada6745dc7aa473879a72ec9771999cf39dab9be8c4661df6aadfcd8.json) · `bnbc:2020:p04:chapter:3:clause:3.11.3`
+- [The smoke and fire venting system shall be so designed and installed as to keep](../records/d9/d9fd3e3d71a2d67ed243fc669b7896b2abac8939ebb3e7924d4ac89f3e9467fa.json) · `bnbc:2020:p04:appendix:B:clause:B.2.4`
+- [The system for firefighting purpose may be designed with automatic fire pump](../records/78/78f72b3cafb4d62f317c678e3f009dacfacb19854275491b4d16bd2a1dbb1fdf.json) · `bnbc:2020:p04:chapter:4:clause:4.2.3.6`
+- [The water stored in storage tank for firefighting operation shall not be used for](../records/b2/b2492e0e7c1d3dd447bce59cc0f4effafb1fbf2e271d31e2b51c67b68325a012.json) · `bnbc:2020:p04:chapter:4:clause:4.2.3.7`
+- [The width of a horizontal exit access door shall not be less than 1 m.](../records/83/8340cf14a964e1413034a2e78a1d0de3d327a6ed5afc66469410273666ed5079.json) · `bnbc:2020:p04:chapter:3:clause:3.12.3`
+- [There shall be Siamese connection also termed as firemen connection to the](../records/d1/d12eb0e4db8e8244a70ab4ff1f0a370504d25c9844b2394f8015ac69464b01f2.json) · `bnbc:2020:p04:chapter:4:clause:4.2.3.15`
+- [This Appendix shall apply to fire and smoke of two criteria: (a) Fire or smoke](../records/e5/e58664e2a1d02d9c9bfa9dbd9a32fa876445f8e57020990718bb63ba7547e696.json) · `bnbc:2020:p04:appendix:B:clause:B.1.3`
+- [Total required widths of exits shall be calculated as per provisions of the Tables](../records/85/85c6b2426ce80e65a08074d73ea355dd270dfcb56e49b241798b71429a2bb671.json) · `bnbc:2020:p04:chapter:3:clause:3.14.2`
+- [Two Way Communications and Fire Alarm](../records/6b/6b53ad185bd87c64bedf4aba1161f445b894e44bbe7dec4989403c0f94711e52.json) · `bnbc:2020:p04:appendix:A:clause:A.5.6`
+- [Venting of Fire And Smoke That Does Not Enhance the Burning](../records/14/148cf771f2794fa6c23b85c1b8097f53903137c1c62dfeff8e29ef727d852dd4.json) · `bnbc:2020:p04:appendix:B:clause:B.2`
+- [Venting systems are complement to fire extinguishing system. Where automatic](../records/72/7221342e22cce900c53002a2aeb7bc31147ee9a25dd513dbf6c936e4f1b2d799.json) · `bnbc:2020:p04:appendix:B:clause:B.2.12`
+- [Vomiters, aisles and exits of seating galleries](../records/42/421fbd45b735ce0492fb3d31a1364c4a46beca1ca578a89d1be3bceae53952df.json) · `bnbc:2020:p03:chapter:2:clause:2.13.8.1`
+- [Water Quantity for Fire Protection](../records/65/65f77678f54771afbb917d549de1e7fbe911d876117f36e4afbc90a2e0755e86.json) · `bnbc:2020:p04:chapter:4:clause:4.2.1`
+- [Water Sources for Fire Protection](../records/e3/e370dd04c3844469880e77ee02b8f45d26df39febc2ff4da677c6da928bc694d.json) · `bnbc:2020:p04:chapter:4:clause:4.2.2`
+- [Where a fire protecting alarm and signaling system is provided, the capability](../records/33/333f9520d49eb24da116e780ef44a37f8dc2a461baabb414e12356a0dcc88eb8.json) · `bnbc:2020:p09:chapter:2:clause:2.1.2.8`
+- [Where a separating wall that complies with Part 4, Fire Protection, is provided](../records/2b/2b7875734937f9bae97b48d916e33ef287ad12d0e35e42bab8e8443a7bf062a4.json) · `bnbc:2020:p09:chapter:1:clause:1.2.4.4`
+- [Where corridors or passages are components of exits shall not be designed or](../records/88/8891b495ff13258ec0a5820462b5a1a732cd0cdc83b43bbff183059a58a681be.json) · `bnbc:2020:p04:chapter:3:clause:3.3.4`
+- [Where hydrants cannot be used to extinguish fire in those areas appropriate](../records/4d/4dda08b5d1402a58d568998f2f1b8ac67cfdb764892b2d379312b2e000aead54.json) · `bnbc:2020:p04:chapter:5:clause:5.4.3`
+- [Where the horizontal exit serves for only one side, fire door shall swing in along](../records/af/afa94c5e60979e1986bf0206ccdffe3a24a9ad8a34bbe5f22f8066e5fab79ed3.json) · `bnbc:2020:p04:chapter:3:clause:3.12.5`
+- [Wherever more than one exit required in a room or in any floor they shall be](../records/d2/d2a90ddb45703fcdbc3fc9206010f7d024457a8eb52a90eed1ed77b577c2c433.json) · `bnbc:2020:p04:chapter:3:clause:3.15.5`
+- [Winders shall be permitted in stairs where occupant load shall not be more than](../records/ab/ab064c01476d8f4242f82516e334e92526aba1defa0ba2f9be31fbee88353e4d.json) · `bnbc:2020:p04:chapter:3:clause:3.10.7.4`

@@ -1,0 +1,283 @@
+{
+  "bbox": [
+    197.99984,
+    208.9107,
+    450.13869,
+    219.4707
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 9,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.73:at:pdf-0207-line-0009",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.73",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.73",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 207,
+  "raw_line_sha256": "552c3f179f8b960597847e6da1aba6ec87602719d1c176ddccea7a1c4d4441f2",
+  "raw_page": "raw/part-06/page-0207.json",
+  "raw_page_sha256": "9463a32ed194b41b1e5fd87fa16f5509a8443f6a0c66ad87074ef3c48e874378",
+  "raw_text": "H = 0.78 d (6.2.73)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        112.94258,
+        485.99352,
+        123.46188
+      ],
+      "line": 3,
+      "text": "foundation. Nonbreaking and broken wave loads shall be calculated using the"
+    },
+    {
+      "bbox": [
+        125.99491,
+        126.86288,
+        485.9978,
+        137.38188
+      ],
+      "line": 4,
+      "text": "procedures described in Sections 2.6.3.2.1 and 2.6.3.2.2 that show how to calculate"
+    },
+    {
+      "bbox": [
+        126.0009,
+        140.90288,
+        281.15353,
+        151.42188
+      ],
+      "line": 5,
+      "text": "hydrostatic and hydrodynamic loads."
+    },
+    {
+      "bbox": [
+        126.0009,
+        160.94288,
+        486.14034,
+        171.46188
+      ],
+      "line": 6,
+      "text": "Breaking wave loads shall be calculated using the procedures described in Sections"
+    },
+    {
+      "bbox": [
+        126.0009,
+        174.86288,
+        486.10696,
+        185.38188
+      ],
+      "line": 7,
+      "text": "2.6.3.4.1 to 2.6.3.4.4. Breaking wave heights used in the procedures described in"
+    },
+    {
+      "bbox": [
+        126.0009,
+        188.90288,
+        429.12591,
+        199.42188
+      ],
+      "line": 8,
+      "text": "these Sections shall be calculated for using Equations 6.2.73 and 6.2.74."
+    },
+    {
+      "bbox": [
+        197.99984,
+        208.9107,
+        450.13869,
+        219.4707
+      ],
+      "line": 9,
+      "text": "H = 0.78 d (6.2.73)"
+    },
+    {
+      "bbox": [
+        205.68022,
+        212.7383,
+        249.28204,
+        219.6453
+      ],
+      "line": 10,
+      "text": "b s"
+    },
+    {
+      "bbox": [
+        125.99751,
+        228.98278,
+        156.70224,
+        239.50178
+      ],
+      "line": 11,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        169.55444,
+        246.98278,
+        299.86408,
+        257.50178
+      ],
+      "line": 12,
+      "text": "breaking wave height in meter."
+    },
+    {
+      "bbox": [
+        151.07976,
+        257.21876,
+        155.5996,
+        264.77876
+      ],
+      "line": 13,
+      "text": "4"
+    },
+    {
+      "bbox": [
+        144.00024,
+        261.28052,
+        166.99279,
+        271.84052
+      ],
+      "line": 14,
+      "text": "- 5"
+    },
+    {
+      "bbox": [
+        167.75906,
+        264.98278,
+        298.42752,
+        275.50178
+      ],
+      "line": 15,
+      "text": "local still water depth in meter."
+    },
+    {
+      "bbox": [
+        143.99924,
+        272.98676,
+        150.1124,
+        283.54676
+      ],
+      "line": 16,
+      "text": "(cid:11)"
+    },
+    {
+      "bbox": [
+        150.11959,
+        279.28052,
+        165.07244,
+        289.84052
+      ],
+      "line": 17,
+      "text": "(cid:26) 5"
+    },
+    {
+      "bbox": [
+        125.9985,
+        284.90278,
+        485.98722,
+        295.42178
+      ],
+      "line": 18,
+      "text": "The local still water depth shall be calculated using Eq. 6.2.74 unless more advanced"
+    },
+    {
+      "bbox": [
+        125.99438,
+        298.94279,
+        398.52029,
+        309.46179
+      ],
+      "line": 19,
+      "text": "procedures or laboratory tests permitted by this Section are used."
+    },
+    {
+      "bbox": [
+        416.76287,
+        318.86279,
+        450.13861,
+        329.38179
+      ],
+      "line": 20,
+      "text": "(6.2.74)"
+    },
+    {
+      "bbox": [
+        198.00031,
+        326.86676,
+        204.11347,
+        337.42676
+      ],
+      "line": 21,
+      "text": "(cid:11)"
+    },
+    {
+      "bbox": [
+        204.12066,
+        333.16052,
+        255.81585,
+        343.72052
+      ],
+      "line": 22,
+      "text": "(cid:26) 50.65-\\"
+    },
+    {
+      "bbox": [
+        125.99775,
+        350.90279,
+        398.89196,
+        361.42179
+      ],
+      "line": 23,
+      "text": "2.6.3.4.1 Breaking wave loads on vertical pilings and columns"
+    },
+    {
+      "bbox": [
+        125.99875,
+        370.94279,
+        485.85144,
+        381.46179
+      ],
+      "line": 24,
+      "text": "The net force resulting from a breaking wave acting on a rigid vertical pile or column"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0207-l0009-a969bb9d8698.png",
+    "pdf_page": 207,
+    "pixel_bbox": [
+      367,
+      554,
+      1506,
+      707
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "ce6d2c485b6e618cb4e7d6a1e5c6fda70614b8327f3951ec0cfe56f3c52c6bca",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    184.9107,
+    501.84,
+    235.4707
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.6.3.4"
+  ],
+  "transcription_status": "not_transcribed"
+}

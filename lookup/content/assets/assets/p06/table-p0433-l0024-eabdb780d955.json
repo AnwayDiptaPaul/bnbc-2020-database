@@ -1,0 +1,1765 @@
+{
+  "bbox": [
+    126.11703,
+    343.19348,
+    486.45298,
+    353.75348
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "explicit_hash_bound_source_page_bundle_unreviewed",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "scoped_source_repair_pending_independent_review",
+  "grid_alternatives": [
+    {
+      "bbox": [
+        237.84,
+        384.72,
+        432.56,
+        417.24
+      ],
+      "cell_bboxes": [
+        [
+          [
+            237.84,
+            384.72,
+            313.2,
+            417.24
+          ],
+          [
+            313.2,
+            384.72,
+            372.24,
+            417.24
+          ],
+          [
+            372.24,
+            384.72,
+            432.55999999999995,
+            417.24
+          ]
+        ]
+      ],
+      "method": "pdfplumber_line_grid",
+      "numeric_use": "prohibited",
+      "review_status": "unreviewed",
+      "rows": [
+        [
+          "Simply\nsupported",
+          "One end\ncontinuous",
+          "Both ends\ncontinuous"
+        ]
+      ]
+    },
+    {
+      "bbox": [
+        237.84,
+        449.76,
+        432.56,
+        504.48
+      ],
+      "cell_bboxes": [
+        [
+          [
+            237.84,
+            449.76000000000005,
+            313.2,
+            504.48
+          ],
+          [
+            313.2,
+            449.76000000000005,
+            372.24,
+            504.48
+          ],
+          [
+            372.24,
+            449.76000000000005,
+            432.55999999999995,
+            504.48
+          ]
+        ]
+      ],
+      "method": "pdfplumber_line_grid",
+      "numeric_use": "prohibited",
+      "review_status": "unreviewed",
+      "rows": [
+        [
+          "l/20\nl/16",
+          "l/24\nl/18.5",
+          "l/28\nl/21"
+        ]
+      ]
+    }
+  ],
+  "headers": null,
+  "identity_reconciliation": {
+    "case_id": "A42-01",
+    "classification": "caption_candidate",
+    "kind": "table",
+    "occurrence_id": "bnbc:2020:p06:table:6.6.1:at:pdf-0433-line-0024-char-0000",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Caption/formula is a source definition or explicitly repeated source expression.",
+    "review_scope": "source identity/layout only; all values/conditions unreviewed"
+  },
+  "kind": "table",
+  "line": 24,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.6.1:at:pdf-0433-line-0024-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.6.1",
+  "official_reference_id": "bnbc:2020:p06:table:6.6.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 433,
+  "raw_line_sha256": "0b72e08bbcd55e1717e0cbe96e8086f3bee049b9b0685aed26a055ef83a2f084",
+  "raw_page": "raw/part-06/page-0433.json",
+  "raw_page_sha256": "8fe2e4f5c1c0b68214e3823d00769862b44487a79a110e7b2bd34fca8b179dd0",
+  "raw_text": "Table 6.6.1: Minimum Thickness of Non prestressed beams or one-Way slabs",
+  "repair_evidence": {
+    "first_reader": "Codex",
+    "independent_review": null,
+    "manifest_entry_sha256": "f630660647e6d329543b1b5d57c2840a3ee982251de41e0bc22898cfcc0ce5f9",
+    "method": "source_visual_transcription_or_crop_selection",
+    "source_visual_evidence": {
+      "path": "reports/graphics-equation-review-v1/p06-page0433.png",
+      "sha256": "3cb73a3ef7b7ce5ac2f2a0fa6531b7cb97adf8d5ad07555b243aec57849d1fd7"
+    }
+  },
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p0433-l0024-eabdb780d955.png",
+    "pdf_page": 433,
+    "pixel_bbox": [
+      360,
+      1005,
+      1485,
+      1950
+    ],
+    "pixels": [
+      1125,
+      945
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "b8d72c63c93d6819f518d2c0bc34ddf780c2b0d77fc93b3f7dcafc9456d7f416",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120,
+    335,
+    495,
+    650
+  ],
+  "source_segments": [
+    {
+      "pdf_page": 432,
+      "raw_page": "raw/part-06/page-0432.json",
+      "raw_page_sha256": "fac09c10adaa75540bfae9cc05e8469d30283abd96c471f131a75482c1fc4fc4",
+      "scope": "Complete source context; source-read transcription with independent review pending",
+      "source_crop": {
+        "path": "assets/p06/table-p0433-l0024-eabdb780d955-segment-01.png",
+        "pdf_page": 432,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "4b0d6b995080d61d5f0a85809f04efa27a7e41d714574619dffb3b8e89189f38",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612.0,
+        792.0
+      ],
+      "source_visual_evidence": {
+        "path": "reports/graphics-equation-review-v1/p06-page0432.png",
+        "sha256": "32044b0a891c136517b4a88b038000bce0ebaea9290f1920f6a8c5a033107edd"
+      }
+    },
+    {
+      "pdf_page": 433,
+      "raw_page": "raw/part-06/page-0433.json",
+      "raw_page_sha256": "8fe2e4f5c1c0b68214e3823d00769862b44487a79a110e7b2bd34fca8b179dd0",
+      "scope": "Complete source context; source-read transcription with independent review pending",
+      "source_crop": {
+        "path": "assets/p06/table-p0433-l0024-eabdb780d955-segment-02.png",
+        "pdf_page": 433,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "458f3b91c3ead887ccc6058f8c88748388e7c592839c7e818f9608ce79e437c8",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612.0,
+        792.0
+      ],
+      "source_visual_evidence": {
+        "path": "reports/graphics-equation-review-v1/p06-page0433.png",
+        "sha256": "3cb73a3ef7b7ce5ac2f2a0fa6531b7cb97adf8d5ad07555b243aec57849d1fd7"
+      }
+    }
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.2.5.2.3"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        197.99622,
+        325.19348,
+        206.20476,
+        334.06772
+      ],
+      "text": "(cid:6)(cid:7)"
+    },
+    {
+      "bbox": [
+        209.8796,
+        325.19348,
+        218.11081,
+        334.06772
+      ],
+      "text": "="
+    },
+    {
+      "bbox": [
+        221.15941,
+        325.19348,
+        265.65766,
+        334.18772
+      ],
+      "text": "0.62(cid:5)(cid:30)(cid:6)(cid:2)r"
+    },
+    {
+      "bbox": [
+        419.51951,
+        325.19348,
+        450.0545,
+        333.59348
+      ],
+      "text": "(6.6.3)"
+    },
+    {
+      "bbox": [
+        126.11703,
+        343.19348,
+        150.94038,
+        353.75348
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        155.27783,
+        343.19348,
+        179.54231,
+        353.75348
+      ],
+      "text": "6.6.1:"
+    },
+    {
+      "bbox": [
+        183.9598,
+        343.19348,
+        226.93061,
+        353.75348
+      ],
+      "text": "Minimum"
+    },
+    {
+      "bbox": [
+        231.12153,
+        343.19348,
+        275.73524,
+        353.75348
+      ],
+      "text": "Thickness"
+    },
+    {
+      "bbox": [
+        280.08317,
+        343.19348,
+        288.79682,
+        353.75348
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        293.16331,
+        343.19348,
+        311.52476,
+        353.75348
+      ],
+      "text": "Non"
+    },
+    {
+      "bbox": [
+        315.95973,
+        343.19348,
+        368.00978,
+        353.75348
+      ],
+      "text": "prestressed"
+    },
+    {
+      "bbox": [
+        372.24013,
+        343.19348,
+        401.25249,
+        353.75348
+      ],
+      "text": "beams"
+    },
+    {
+      "bbox": [
+        405.60032,
+        343.19348,
+        415.48391,
+        353.75348
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        419.88044,
+        343.19348,
+        459.39265,
+        353.75348
+      ],
+      "text": "one-Way"
+    },
+    {
+      "bbox": [
+        463.80066,
+        343.19348,
+        486.45298,
+        353.75348
+      ],
+      "text": "slabs"
+    },
+    {
+      "bbox": [
+        126.11832,
+        357.11348,
+        155.4907,
+        367.67348
+      ],
+      "text": "Unless"
+    },
+    {
+      "bbox": [
+        157.55866,
+        357.11348,
+        207.09245,
+        367.67348
+      ],
+      "text": "Deflections"
+    },
+    {
+      "bbox": [
+        209.28038,
+        357.11348,
+        223.664,
+        367.67348
+      ],
+      "text": "are"
+    },
+    {
+      "bbox": [
+        225.84056,
+        357.11348,
+        270.57058,
+        367.67348
+      ],
+      "text": "calculated"
+    },
+    {
+      "bbox": [
+        164.3999,
+        379.68068,
+        199.7164,
+        389.64068
+      ],
+      "text": "Member"
+    },
+    {
+      "bbox": [
+        315.5999,
+        379.68068,
+        356.39087,
+        389.64068
+      ],
+      "text": "Minimum"
+    },
+    {
+      "bbox": [
+        358.44017,
+        379.68068,
+        399.95772,
+        389.64068
+      ],
+      "text": "thickness,"
+    },
+    {
+      "bbox": [
+        401.8798,
+        379.56068,
+        408.16256,
+        389.52068
+      ],
+      "text": "Â"
+    },
+    {
+      "bbox": [
+        261.1199,
+        398.16068,
+        290.13438,
+        408.12068
+      ],
+      "text": "Simply"
+    },
+    {
+      "bbox": [
+        325.5599,
+        398.16068,
+        342.41145,
+        408.12068
+      ],
+      "text": "One"
+    },
+    {
+      "bbox": [
+        344.52043,
+        398.16068,
+        360.35804,
+        408.12068
+      ],
+      "text": "end"
+    },
+    {
+      "bbox": [
+        380.8798,
+        398.16068,
+        401.13435,
+        408.12068
+      ],
+      "text": "Both"
+    },
+    {
+      "bbox": [
+        403.32331,
+        398.16068,
+        423.44079,
+        408.12068
+      ],
+      "text": "ends"
+    },
+    {
+      "bbox": [
+        437.5198,
+        398.16068,
+        480.63771,
+        408.12068
+      ],
+      "text": "Cantilever"
+    },
+    {
+      "bbox": [
+        253.7999,
+        412.20068,
+        297.71742,
+        422.16068
+      ],
+      "text": "supported"
+    },
+    {
+      "bbox": [
+        319.4399,
+        412.20068,
+        366.31359,
+        422.16068
+      ],
+      "text": "continuous"
+    },
+    {
+      "bbox": [
+        378.4798,
+        412.20068,
+        425.83645,
+        422.16068
+      ],
+      "text": "continuous"
+    },
+    {
+      "bbox": [
+        243.2399,
+        430.56058,
+        282.07599,
+        440.52058
+      ],
+      "text": "Members"
+    },
+    {
+      "bbox": [
+        284.15848,
+        430.56058,
+        297.96023,
+        440.52058
+      ],
+      "text": "not"
+    },
+    {
+      "bbox": [
+        299.99799,
+        430.56058,
+        345.35037,
+        440.52058
+      ],
+      "text": "supporting"
+    },
+    {
+      "bbox": [
+        347.39631,
+        430.56058,
+        356.67413,
+        440.52058
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        358.67592,
+        430.56058,
+        394.07553,
+        440.52058
+      ],
+      "text": "attached"
+    },
+    {
+      "bbox": [
+        398.39451,
+        430.56058,
+        406.79632,
+        440.52058
+      ],
+      "text": "to"
+    },
+    {
+      "bbox": [
+        408.9598,
+        430.56058,
+        449.11576,
+        440.52058
+      ],
+      "text": "partitions"
+    },
+    {
+      "bbox": [
+        451.19835,
+        430.56058,
+        460.47618,
+        440.52058
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        462.47787,
+        430.56058,
+        484.9553,
+        440.52058
+      ],
+      "text": "other"
+    },
+    {
+      "bbox": [
+        243.2399,
+        444.60058,
+        297.15385,
+        454.56058
+      ],
+      "text": "construction"
+    },
+    {
+      "bbox": [
+        299.40322,
+        444.60058,
+        322.41291,
+        454.56058
+      ],
+      "text": "likely"
+    },
+    {
+      "bbox": [
+        324.59937,
+        444.60058,
+        333.24336,
+        454.56058
+      ],
+      "text": "to"
+    },
+    {
+      "bbox": [
+        335.5212,
+        444.60058,
+        345.8952,
+        454.56058
+      ],
+      "text": "be"
+    },
+    {
+      "bbox": [
+        348.1208,
+        444.60058,
+        386.99738,
+        454.56058
+      ],
+      "text": "damaged"
+    },
+    {
+      "bbox": [
+        389.2798,
+        444.60058,
+        399.45311,
+        454.56058
+      ],
+      "text": "by"
+    },
+    {
+      "bbox": [
+        401.63957,
+        444.60058,
+        423.29319,
+        454.56058
+      ],
+      "text": "large"
+    },
+    {
+      "bbox": [
+        425.39875,
+        444.60058,
+        472.15874,
+        454.56058
+      ],
+      "text": "deflections"
+    },
+    {
+      "bbox": [
+        265.44126,
+        459.4301,
+        285.3809,
+        469.4301
+      ],
+      "text": "l/20"
+    },
+    {
+      "bbox": [
+        332.64158,
+        459.8641,
+        351.82166,
+        469.4641
+      ],
+      "text": "l/24"
+    },
+    {
+      "bbox": [
+        392.40147,
+        459.8641,
+        411.94156,
+        469.4641
+      ],
+      "text": "l/28"
+    },
+    {
+      "bbox": [
+        450.12137,
+        459.8641,
+        467.98156,
+        469.4641
+      ],
+      "text": "l/10"
+    },
+    {
+      "bbox": [
+        131.3999,
+        467.16058,
+        152.64211,
+        477.12058
+      ],
+      "text": "Solid"
+    },
+    {
+      "bbox": [
+        154.8021,
+        467.16058,
+        173.82232,
+        477.12058
+      ],
+      "text": "one-"
+    },
+    {
+      "bbox": [
+        176.1599,
+        467.16058,
+        193.41321,
+        477.12058
+      ],
+      "text": "way"
+    },
+    {
+      "bbox": [
+        195.59967,
+        467.16058,
+        217.27631,
+        477.12058
+      ],
+      "text": "slabs"
+    },
+    {
+      "bbox": [
+        131.3999,
+        487.20058,
+        159.79258,
+        497.16058
+      ],
+      "text": "Beams"
+    },
+    {
+      "bbox": [
+        162.1199,
+        487.20058,
+        171.31781,
+        497.16058
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        173.5199,
+        487.20058,
+        201.84018,
+        497.16058
+      ],
+      "text": "ribbed"
+    },
+    {
+      "bbox": [
+        204.12012,
+        487.20058,
+        223.14232,
+        497.16058
+      ],
+      "text": "one-"
+    },
+    {
+      "bbox": [
+        266.16147,
+        486.9841,
+        284.02166,
+        496.5841
+      ],
+      "text": "l/16"
+    },
+    {
+      "bbox": [
+        329.64156,
+        486.9841,
+        355.67078,
+        496.5841
+      ],
+      "text": "l/18.5"
+    },
+    {
+      "bbox": [
+        392.40147,
+        486.9841,
+        411.94156,
+        496.5841
+      ],
+      "text": "l/21"
+    },
+    {
+      "bbox": [
+        452.40137,
+        486.9841,
+        466.31068,
+        496.5841
+      ],
+      "text": "l/8"
+    },
+    {
+      "bbox": [
+        131.3999,
+        501.24058,
+        148.65321,
+        511.20058
+      ],
+      "text": "way"
+    },
+    {
+      "bbox": [
+        150.8399,
+        501.24058,
+        172.19436,
+        511.20058
+      ],
+      "text": "slabs"
+    },
+    {
+      "bbox": [
+        131.3999,
+        518.04058,
+        158.62937,
+        528.00058
+      ],
+      "text": "Notes:"
+    },
+    {
+      "bbox": [
+        149.3999,
+        537.00058,
+        177.20109,
+        546.96058
+      ],
+      "text": "Values"
+    },
+    {
+      "bbox": [
+        179.76365,
+        537.00058,
+        202.7144,
+        546.96058
+      ],
+      "text": "given"
+    },
+    {
+      "bbox": [
+        205.20366,
+        537.00058,
+        225.41866,
+        546.96058
+      ],
+      "text": "shall"
+    },
+    {
+      "bbox": [
+        228.0029,
+        537.00058,
+        238.25685,
+        546.96058
+      ],
+      "text": "be"
+    },
+    {
+      "bbox": [
+        240.72243,
+        537.00058,
+        260.88249,
+        546.96058
+      ],
+      "text": "used"
+    },
+    {
+      "bbox": [
+        263.40241,
+        537.00058,
+        296.25788,
+        546.96058
+      ],
+      "text": "directly"
+    },
+    {
+      "bbox": [
+        298.80426,
+        537.00058,
+        311.08465,
+        546.96058
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        313.56632,
+        537.00058,
+        353.83487,
+        546.96058
+      ],
+      "text": "members"
+    },
+    {
+      "bbox": [
+        356.39743,
+        537.00058,
+        375.67955,
+        546.96058
+      ],
+      "text": "with"
+    },
+    {
+      "bbox": [
+        378.22843,
+        537.00058,
+        409.48358,
+        546.96058
+      ],
+      "text": "normal"
+    },
+    {
+      "bbox": [
+        412.06771,
+        537.00058,
+        441.10476,
+        546.96058
+      ],
+      "text": "weight"
+    },
+    {
+      "bbox": [
+        443.62468,
+        537.00058,
+        480.63983,
+        546.96058
+      ],
+      "text": "concrete"
+    },
+    {
+      "bbox": [
+        149.3999,
+        549.96058,
+        165.36014,
+        559.92058
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        171.0,
+        549.96058,
+        196.26008,
+        559.92058
+      ],
+      "text": "Grade"
+    },
+    {
+      "bbox": [
+        201.84551,
+        549.96058,
+        218.3958,
+        559.92058
+      ],
+      "text": "420"
+    },
+    {
+      "bbox": [
+        224.04475,
+        549.96058,
+        286.44499,
+        559.92058
+      ],
+      "text": "reinforcement."
+    },
+    {
+      "bbox": [
+        292.08485,
+        549.96058,
+        306.40863,
+        559.92058
+      ],
+      "text": "For"
+    },
+    {
+      "bbox": [
+        312.01024,
+        549.96058,
+        335.09197,
+        559.92058
+      ],
+      "text": "other"
+    },
+    {
+      "bbox": [
+        340.69369,
+        549.96058,
+        387.26215,
+        559.92058
+      ],
+      "text": "conditions,"
+    },
+    {
+      "bbox": [
+        392.88383,
+        549.96058,
+        406.61993,
+        559.92058
+      ],
+      "text": "the"
+    },
+    {
+      "bbox": [
+        412.20546,
+        549.96058,
+        439.16286,
+        559.92058
+      ],
+      "text": "values"
+    },
+    {
+      "bbox": [
+        444.84526,
+        549.96058,
+        464.70033,
+        559.92058
+      ],
+      "text": "shall"
+    },
+    {
+      "bbox": [
+        470.40441,
+        549.96058,
+        480.65477,
+        559.92058
+      ],
+      "text": "be"
+    },
+    {
+      "bbox": [
+        149.3999,
+        563.04058,
+        187.3185,
+        573.00058
+      ],
+      "text": "modified"
+    },
+    {
+      "bbox": [
+        189.47842,
+        563.04058,
+        198.67548,
+        573.00058
+      ],
+      "text": "as"
+    },
+    {
+      "bbox": [
+        200.87802,
+        563.04058,
+        234.23007,
+        573.00058
+      ],
+      "text": "follows:"
+    },
+    {
+      "bbox": [
+        131.40033,
+        582.00058,
+        144.52804,
+        591.96058
+      ],
+      "text": "(a)"
+    },
+    {
+      "bbox": [
+        149.3999,
+        582.00058,
+        163.96346,
+        591.96058
+      ],
+      "text": "For"
+    },
+    {
+      "bbox": [
+        166.56518,
+        582.00058,
+        214.92376,
+        591.96058
+      ],
+      "text": "lightweight"
+    },
+    {
+      "bbox": [
+        217.56373,
+        582.00058,
+        254.57897,
+        591.96058
+      ],
+      "text": "concrete"
+    },
+    {
+      "bbox": [
+        257.16451,
+        582.00058,
+        285.83474,
+        591.96058
+      ],
+      "text": "having"
+    },
+    {
+      "bbox": [
+        288.4799,
+        582.00058,
+        338.36311,
+        591.96058
+      ],
+      "text": "equilibrium"
+    },
+    {
+      "bbox": [
+        341.04925,
+        582.00058,
+        383.9349,
+        591.96058
+      ],
+      "text": "density,w"
+    },
+    {
+      "bbox": [
+        381.69408,
+        582.52234,
+        386.75829,
+        589.00234
+      ],
+      "text": "c"
+    },
+    {
+      "bbox": [
+        388.6798,
+        582.00058,
+        390.71895,
+        591.96058
+      ],
+      "text": ","
+    },
+    {
+      "bbox": [
+        393.35891,
+        582.00058,
+        401.66926,
+        591.96058
+      ],
+      "text": "in"
+    },
+    {
+      "bbox": [
+        404.27847,
+        582.00058,
+        418.01457,
+        591.96058
+      ],
+      "text": "the"
+    },
+    {
+      "bbox": [
+        420.60011,
+        582.00058,
+        444.8979,
+        591.96058
+      ],
+      "text": "range"
+    },
+    {
+      "bbox": [
+        447.48344,
+        582.00058,
+        455.89722,
+        591.96058
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        458.51789,
+        581.52058,
+        480.58803,
+        591.48058
+      ],
+      "text": "1440"
+    },
+    {
+      "bbox": [
+        149.40826,
+        594.48058,
+        158.05225,
+        604.44058
+      ],
+      "text": "to"
+    },
+    {
+      "bbox": [
+        160.21003,
+        594.48058,
+        182.28012,
+        604.44058
+      ],
+      "text": "1840"
+    },
+    {
+      "bbox": [
+        184.56915,
+        592.00234,
+        227.33505,
+        604.44058
+      ],
+      "text": "kg/m3,the"
+    },
+    {
+      "bbox": [
+        229.44071,
+        594.48058,
+        256.63799,
+        604.44058
+      ],
+      "text": "values"
+    },
+    {
+      "bbox": [
+        258.84063,
+        594.48058,
+        279.17567,
+        604.44058
+      ],
+      "text": "shall"
+    },
+    {
+      "bbox": [
+        281.39978,
+        594.48058,
+        291.65383,
+        604.44058
+      ],
+      "text": "be"
+    },
+    {
+      "bbox": [
+        293.75939,
+        594.48058,
+        337.80051,
+        604.44058
+      ],
+      "text": "multiplied"
+    },
+    {
+      "bbox": [
+        340.07965,
+        594.48058,
+        350.36912,
+        604.44058
+      ],
+      "text": "by"
+    },
+    {
+      "bbox": [
+        149.40181,
+        614.04058,
+        228.88793,
+        624.00058
+      ],
+      "text": "(1.65−0.0003(cid:27)(cid:2))"
+    },
+    {
+      "bbox": [
+        231.11962,
+        613.56058,
+        245.27774,
+        623.52058
+      ],
+      "text": "but"
+    },
+    {
+      "bbox": [
+        247.55922,
+        614.04058,
+        261.72303,
+        624.00058
+      ],
+      "text": "not"
+    },
+    {
+      "bbox": [
+        264.00076,
+        614.04058,
+        280.15757,
+        624.00058
+      ],
+      "text": "less"
+    },
+    {
+      "bbox": [
+        282.36011,
+        614.04058,
+        301.71228,
+        624.00058
+      ],
+      "text": "than"
+    },
+    {
+      "bbox": [
+        303.96155,
+        614.04058,
+        324.59932,
+        624.00058
+      ],
+      "text": "1.09."
+    },
+    {
+      "bbox": [
+        131.3999,
+        633.00058,
+        145.12766,
+        642.96058
+      ],
+      "text": "(b)"
+    },
+    {
+      "bbox": [
+        149.3999,
+        633.00058,
+        163.59798,
+        642.96058
+      ],
+      "text": "For"
+    },
+    {
+      "bbox": [
+        170.0395,
+        623.71973,
+        173.36222,
+        635.69473
+      ],
+      "text": "f"
+    },
+    {
+      "bbox": [
+        175.0799,
+        630.63688,
+        178.17535,
+        637.62188
+      ],
+      "text": "y"
+    },
+    {
+      "bbox": [
+        182.5199,
+        633.00058,
+        204.87798,
+        642.96058
+      ],
+      "text": "other"
+    },
+    {
+      "bbox": [
+        207.1199,
+        633.00058,
+        225.87035,
+        642.96058
+      ],
+      "text": "than"
+    },
+    {
+      "bbox": [
+        228.1199,
+        633.00058,
+        264.23904,
+        642.96058
+      ],
+      "text": "420MPa,"
+    },
+    {
+      "bbox": [
+        266.3999,
+        633.00058,
+        279.77406,
+        642.96058
+      ],
+      "text": "the"
+    },
+    {
+      "bbox": [
+        281.6399,
+        633.00058,
+        307.87713,
+        642.96058
+      ],
+      "text": "values"
+    },
+    {
+      "bbox": [
+        310.0799,
+        633.00058,
+        329.33555,
+        642.96058
+      ],
+      "text": "shall"
+    },
+    {
+      "bbox": [
+        331.6799,
+        633.00058,
+        341.81406,
+        642.96058
+      ],
+      "text": "be"
+    },
+    {
+      "bbox": [
+        344.0399,
+        633.00058,
+        386.28041,
+        642.96058
+      ],
+      "text": "multiplied"
+    },
+    {
+      "bbox": [
+        388.6798,
+        633.00058,
+        398.73311,
+        642.96058
+      ],
+      "text": "by"
+    },
+    {
+      "bbox": [
+        402.47924,
+        626.1583,
+        455.31064,
+        638.5183
+      ],
+      "text": "(0.4fy/700)"
+    },
+    {
+      "bbox": [
+        456.5998,
+        633.00058,
+        458.63894,
+        642.96058
+      ],
+      "text": "."
+    }
+  ],
+  "text_offset": 0,
+  "transcription": {
+    "blank_cell_policy": "null denotes an explicitly covered merged cell; printed ratios and note markers remain literal",
+    "caption": "Table 6.6.1: Minimum Thickness of Non prestressed beams or one-Way slabs Unless Deflections are calculated",
+    "conditions_status": "source_read_pending_independent_review",
+    "footnote_links": [
+      {
+        "note_ids": [
+          "base",
+          "a",
+          "b"
+        ],
+        "scope": "table"
+      },
+      {
+        "note_ids": [
+          "damage-qualifier"
+        ],
+        "scope": "table"
+      }
+    ],
+    "header_caption_legend_bindings": [
+      {
+        "lines": [
+          {
+            "line": 24,
+            "sha256": "0b72e08bbcd55e1717e0cbe96e8086f3bee049b9b0685aed26a055ef83a2f084"
+          },
+          {
+            "line": 25,
+            "sha256": "0eb2ad4e1ddd5af92a53153453b91794e5a5fef46d981d1537ed9a4773d32800"
+          },
+          {
+            "line": 26,
+            "sha256": "9ecb0f561b86f5830d8938c290bb053c8934bb4c0c061a530e49e724509fa765"
+          },
+          {
+            "line": 27,
+            "sha256": "374cb3f46f9a6d78809493412ebb39d06b2253796781e91ce66f51e755e50e42"
+          },
+          {
+            "line": 28,
+            "sha256": "ed536ba502e86e52a56fbeb1d5a25e8b6db656beaf924d0e416896e54e474a07"
+          },
+          {
+            "line": 29,
+            "sha256": "abfd0b23ef8b80ce8adb5e53be86b32b8933e0908392312703fde684bc618003"
+          },
+          {
+            "line": 30,
+            "sha256": "549eb7a1dcfe624791ef86a11fadda2a5e97ecd33e2d08b471d15dc37f84248a"
+          }
+        ],
+        "part": 6,
+        "pdf_page": 433,
+        "raw_page": "raw/part-06/page-0433.json",
+        "raw_page_sha256": "8fe2e4f5c1c0b68214e3823d00769862b44487a79a110e7b2bd34fca8b179dd0",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+      }
+    ],
+    "header_merges": [
+      {
+        "column": 0,
+        "column_span": 1,
+        "row": 0,
+        "row_span": 2
+      },
+      {
+        "column": 1,
+        "column_span": 4,
+        "row": 0,
+        "row_span": 1
+      }
+    ],
+    "header_rows": [
+      [
+        "Member",
+        "Minimum thickness h",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "Simply supported",
+        "One end continuous",
+        "Both ends continuous",
+        "Cantilever"
+      ]
+    ],
+    "headers": [
+      "Member",
+      "Minimum thickness h / Simply supported",
+      "Minimum thickness h / One end continuous",
+      "Minimum thickness h / Both ends continuous",
+      "Minimum thickness h / Cantilever"
+    ],
+    "merged_cells": [],
+    "note_records": [
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 35,
+              "sha256": "da4f7ea58d963b1a302b76b8fa5570190106c673b9cf2975468b8caea5e27384"
+            },
+            {
+              "line": 36,
+              "sha256": "d235fe4c7bdfaea05eeb9c0acc171a2c50c00020bd40b7cc4971dd798435c906"
+            },
+            {
+              "line": 37,
+              "sha256": "f3a2d3371417469a20c45ca2ae1a9ac104b2326ec71d3ddc3c7b9915dee270d3"
+            },
+            {
+              "line": 38,
+              "sha256": "a4c16559996bcf6781f8f0dd5a5357fba64cd53ae46c9c98fd237c1862991dea"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 433,
+          "raw_page": "raw/part-06/page-0433.json",
+          "raw_page_sha256": "8fe2e4f5c1c0b68214e3823d00769862b44487a79a110e7b2bd34fca8b179dd0",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "note_id": "base",
+        "text": "Values given shall be used directly for members with normal weight concrete and Grade 420 reinforcement. For other conditions, the values shall be modified as follows:"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 39,
+              "sha256": "070cba31dff34636e4936d0be410791d1aebaecf87567ba7a57be2b870bbb94e"
+            },
+            {
+              "line": 40,
+              "sha256": "57135b832694f8eb2595a29f61467a230923f01e0930bf49320d680f745e7f33"
+            },
+            {
+              "line": 41,
+              "sha256": "dad4bd2401543c99149363dc6aec5e3579d6df0b844ce0967b871278bb66a158"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 433,
+          "raw_page": "raw/part-06/page-0433.json",
+          "raw_page_sha256": "8fe2e4f5c1c0b68214e3823d00769862b44487a79a110e7b2bd34fca8b179dd0",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "note_id": "a",
+        "text": "For lightweight concrete having equilibrium density, w_c, in the range of 1440 to 1840 kg/m^3, the values shall be multiplied by (1.65 - 0.0003 w_c) but not less than 1.09."
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 42,
+              "sha256": "1d9950d8de2b8def3851500c0e5d8a8952c64219891882df37b7cd74108eb198"
+            },
+            {
+              "line": 43,
+              "sha256": "252f10c83610ebca1a059c0bae8255eba2f95be4d1d7bcfa89d7248a82d9f111"
+            },
+            {
+              "line": 44,
+              "sha256": "8fdbb555a47edf2901ef0536db9a662b13ce98b00fb197ed52b89852d764cc19"
+            },
+            {
+              "line": 45,
+              "sha256": "b01a0e01e147561084feff7153ddfd3b74f6fc475f29be54981f4003898d9bb4"
+            },
+            {
+              "line": 46,
+              "sha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 433,
+          "raw_page": "raw/part-06/page-0433.json",
+          "raw_page_sha256": "8fe2e4f5c1c0b68214e3823d00769862b44487a79a110e7b2bd34fca8b179dd0",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "note_id": "b",
+        "text": "For f_y other than 420 MPa, the values shall be multiplied by (0.4 + f_y/700)."
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 29,
+              "sha256": "abfd0b23ef8b80ce8adb5e53be86b32b8933e0908392312703fde684bc618003"
+            },
+            {
+              "line": 30,
+              "sha256": "549eb7a1dcfe624791ef86a11fadda2a5e97ecd33e2d08b471d15dc37f84248a"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 433,
+          "raw_page": "raw/part-06/page-0433.json",
+          "raw_page_sha256": "8fe2e4f5c1c0b68214e3823d00769862b44487a79a110e7b2bd34fca8b179dd0",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "note_id": "damage-qualifier",
+        "text": "Members not supporting or attached to partitions or other construction likely to be damaged by large deflections"
+      }
+    ],
+    "notes": [
+      "Values given shall be used directly for members with normal weight concrete and Grade 420 reinforcement. For other conditions, the values shall be modified as follows:",
+      "For lightweight concrete having equilibrium density, w_c, in the range of 1440 to 1840 kg/m^3, the values shall be multiplied by (1.65 - 0.0003 w_c) but not less than 1.09.",
+      "For f_y other than 420 MPa, the values shall be multiplied by (0.4 + f_y/700).",
+      "Members not supporting or attached to partitions or other construction likely to be damaged by large deflections"
+    ],
+    "qualifier": "Members not supporting or attached to partitions or other construction likely to be damaged by large deflections",
+    "row_metadata": [
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 31,
+              "sha256": "64ba9e64abaa9c3b633983bb110a6df094d03b5ae4fd4e5a6d323d1d7141e3e5"
+            },
+            {
+              "line": 32,
+              "sha256": "6dbc64bc0e492f1ef3d7bab0f1543622507599476e33dd69c403368f1995d195"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 433,
+          "raw_page": "raw/part-06/page-0433.json",
+          "raw_page_sha256": "8fe2e4f5c1c0b68214e3823d00769862b44487a79a110e7b2bd34fca8b179dd0",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r001"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 33,
+              "sha256": "5420c224092aa51c548cc826955903c2595e822b56d5f0e939384685c7ae95db"
+            },
+            {
+              "line": 34,
+              "sha256": "b332d403d38f3f7dbc2deeef1561ba64495e59fbf17d50cb42243ace9b4db25c"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 433,
+          "raw_page": "raw/part-06/page-0433.json",
+          "raw_page_sha256": "8fe2e4f5c1c0b68214e3823d00769862b44487a79a110e7b2bd34fca8b179dd0",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r002"
+      }
+    ],
+    "rows": [
+      [
+        "Solid one-way slabs",
+        "l/20",
+        "l/24",
+        "l/28",
+        "l/10"
+      ],
+      [
+        "Beams or ribbed one-way slabs",
+        "l/16",
+        "l/18.5",
+        "l/21",
+        "l/8"
+      ]
+    ],
+    "scope": "Both rows, full multilevel header, damage qualifier and all three printed notes; independent review pending",
+    "source_context_records": [
+      "bnbc:2020:p06:chapter:6:clause:6.2.5.2.1"
+    ],
+    "units": {
+      "f_y": "MPa",
+      "h_and_l": "ratios as printed; no length unit printed in table",
+      "w_c": "kg/m^3"
+    }
+  },
+  "transcription_status": "visual_transcription_pending_independent_review",
+  "units": null
+}

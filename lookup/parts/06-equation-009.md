@@ -1,0 +1,36 @@
+- [6.7.20 · Projected masonry anchor tension area from edge distance](../records/36/36aa05c4bae614fa2f2b063ae88c146112594c93fec20163970a4ab833263662.json) · PDF 542
+- [6.7.21 · Embedded masonry anchor interaction under combined shear and tension](../records/e7/e779e52d5f0279b86a3d4b3491d100c35d1b668b941480a82caec81d468dde07.json) · PDF 543
+- [6.7.22 · Unreinforced masonry centroidal axial stress](../records/f1/f1084fab476b2018a51f1e3b8b55fcf22ca859568f08571dd770e3e6be5a5c8d.json) · PDF 555
+- [6.7.23 · Unreinforced masonry flexural stress](../records/e8/e8f2685dcdbc4b28d2ef9a814d497974bf4f4200ffaf1c0ebefdffcc18f61f18.json) · PDF 555
+- [6.7.24 · Unreinforced masonry member and wall shear stress](../records/1e/1e7380dab8ca3f8fb51cdc728019eec23b84d1414d73e934c425e0b1fa348f60.json) · PDF 555
+- [6.7.25 · Reinforced masonry centroidal axial compression stress](../records/42/42a58f984a26eb174c67ec1b8098148931fc16d2c718298e054ff5e2f38ecc64.json) · PDF 556
+- [6.7.26 · Reinforced masonry beam and wall shear stress](../records/9b/9b9b92e969612b8e801f356efd1119ba2fc3031c35eb947a5b4033722d059239.json) · PDF 557
+- [6.7.27 · Reinforced masonry transverse shear reinforcement area](../records/b1/b10754ec74e2c944f49fbee41854487729972a48e37f26bd08d2f01c4a7f4939.json) · PDF 557
+- [6.7.28 · Reinforced masonry rectangular flexural compression stress](../records/c2/c28d9dfef2442a88b800d18dd4dff13b449f831aad8f2976f968453a474639f1.json) · PDF 557
+- [6.7.29 · Reinforced masonry rectangular-section longitudinal steel tensile stress](../records/fe/fef712edf2c42122611629bc97715b0c98db61f6d2b8de45da2ce7b9516edbd9.json) · PDF 558
+- [6.7.30 · Reinforced masonry flexural neutral-axis coefficient from reinforcement and modu](../records/bf/bf668308599ca1e8f43671ef22e015161f0038a4853e326ab9907dd5dfe85de1.json) · PDF 558
+- [6.7.31 · Reinforced masonry flexural neutral-axis coefficient from steel and masonry stre](../records/89/89fed8d19e56f250f354d5ad4e4f0616e40e9471d1e082938a67e1e6b5f6bdf0.json) · PDF 558
+- [6.7.32 · Reinforced masonry rectangular flexure internal lever-arm coefficient](../records/dc/dc90f57287d29df4541c3ad3de8febebde9c15911c99b2d41598e70abcad209e.json) · PDF 558
+- [6.7.33 · Bond stress of reinforced masonry flexural members](../records/2a/2a0c74e5810378f699e32dcce3f81b87c5e060160047ae092efee099bf04f5c8.json) · PDF 558
+- [6.7.34 · Masonry deformed reinforcement tension development length](../records/05/050c6772be6a96efe7842ec856e75f8b9f2c8ad9ec9e4b76d6e78bb61ca63a81.json) · PDF 560
+- [6.7.35 · Masonry deformed reinforcement compression development length](../records/18/18bedaef2849540a229ba902076d374efebe2fc54d566e3549aafbccfa5c6f47.json) · PDF 560
+- [6.7.36 · Slender masonry wall axial stress eligibility for strength design](../records/b4/b4143bf433917019664eb261b2f321f1c22bfa1177f7a77f53f2656b34b9354f.json) · PDF 563
+- [6.7.37 · Slender masonry wall factored mid-height bending moment](../records/34/3443d60e573318a74dcd27dc807961b925a05d84b122b61cd3bb3937b247bc48.json) · PDF 564
+- [6.7.38 · Slender masonry wall design flexural strength](../records/38/38ad2236a551fa9be17801d34a6fa9e2a088c4da679d5a038a8d2b2197f045bd.json) · PDF 564
+- [6.7.39 · Slender masonry wall service mid-height deflection limit](../records/2c/2c25c482032e897d7f3ed6d79ab3af38441fe1f8f266edb40c031649dfd15acc.json) · PDF 565
+- [6.7.40 · Slender masonry wall uncracked service deflection](../records/82/8219d564269deb7b3f1e81861f9b858fb0d0e937aa1428a382b98eb826e2fa3d.json) · PDF 565
+- [6.7.41 · Slender masonry wall partly cracked service deflection](../records/8c/8c04bf0d9e1be8ccc28ef8242b08dd9fb0fdcf202d9772d0ee69f3f5b4886372.json) · PDF 565
+- [6.7.42 · Slender masonry wall cracking moment with printed stress notation discrepancy](../records/b2/b256ee8311036325f1d1ea1fb9de91c2d51c01089e8b49f041bf64cb3875b375.json) · PDF 566
+- [6.7.43a · Balanced axial load of solid-grouted reinforced masonry shear walls](../records/97/97057dd96621df85f508e662452b09dd235349b14333a19a142f0f4920d9e1d5.json) · PDF 566
+- [6.7.43b · Balanced compression block depth for solid-grouted masonry walls](../records/33/33a69c7d739a9fbd30438c433bc4aeb7fb5b873be4bbf79a8428e5e9f1ca91eb.json) · PDF 566
+- [6.7.44 · Nominal axial-only strength of reinforced masonry shear walls](../records/b6/b64950ad9a1b77aa7a1fcdc78809396781444440f57c63bbc52fd187e9d0b388.json) · PDF 567
+- [6.7.45 · Axial-only factored strength cap for reinforced masonry shear walls](../records/37/37d2e77482ab8d3872bc303532753a3ed66e0fe6f81f17f68291e301e22524a7.json) · PDF 567
+- [6.7.46 · General nominal shear strength of reinforced masonry shear walls](../records/2f/2f88b70ce9733e8367c62e35acf7de028902e6c84cc6fd1b00ea2aafdcff91b8.json) · PDF 568
+- [6.7.47 · Masonry contribution to reinforced shear wall strength](../records/79/79f3a7915c9d1b4cd363ed7270282424fe69a95b2b41a53aa8ce402967efca4f.json) · PDF 568
+- [6.7.48a · Masonry shear wall coefficient for low moment-to-shear ratio](../records/69/69f502f7ee508fd4c195cdafd9eab59a87faeede224c40f199b37719b3e9033c.json) · PDF 568
+- [6.7.48b · Masonry shear wall coefficient for high moment-to-shear ratio](../records/fc/fc7750e072159a8a6e0e30d7d8fab5cb8b8decf155d22e3577c4291b48392a34.json) · PDF 568
+- [6.7.48c · Reinforcement contribution to nominal masonry shear wall strength](../records/7b/7b28f99d2a0a0c0927fe0b7ff2b011ea7e10d7ef4d951d23f2fbe6672f4c7d32.json) · PDF 568
+- [6.7.49 · Steel-only nominal masonry shear wall strength near the base](../records/f8/f8f14af3df24d4906ca0f571a2fc5aaa0950f447e2fbd1b72e9bac66563b95d0.json) · PDF 568
+- [6.8.1 · Tension development length of deformed reinforcement](../records/3b/3bc36bc107b1bccc79216e1eeaa1d8c0ed52795ced41ec85f5a93b3db335f268.json) · PDF 610
+- [6.8.2 · Transverse reinforcement index for tension development length](../records/ef/ef7850868b2dc3241dd75a6d9fe95d85d1f5e987b540df17adfb169ca1546d85.json) · PDF 610
+- [6.8.3 · Positive moment reinforcement development at simple supports and inflection poin](../records/7f/7f5c2eb8614a5a901f29d1050ba5b21a0b9a38cc2653981b19c4b86b500bb2b7.json) · PDF 614

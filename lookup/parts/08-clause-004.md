@@ -1,0 +1,36 @@
+- [1.3.3.4(a)(vi) · Connection unit](../records/ed/edd301da808e44b38a44ba39662ca792b643b8383c81e15065eb2a382fd1102c.json) · PDF 48
+- [1.3.3.4(b) · Wires/cables used inside light fittings and any other fitting](../records/c7/c700f24615a633c039421d70acc95fc24019d0ea1b0d1b7ed902e30c521f919f.json) · PDF 48
+- [1.3.3.5 · Fans](../records/84/8461dd7fdf6cadaab1d567562159987c5e3958210873bebb492064e5eea08417.json) · PDF 49
+- [1.3.3.5(a) · Ceiling fan](../records/7b/7b408dfe485f476f40cfb55e23c4acbf90f1d780b10b71c5eb28451ca50d9ddc.json) · PDF 49
+- [1.3.3.5(b) · Wall mounted bracket fan](../records/e5/e5d13a7955e9a7b7d9cf23c54aa8add0d1ff83f1fb6b75d561584f70ef83d59c.json) · PDF 49
+- [1.3.3.5(c) · Pedestal fans and table fans](../records/1a/1abd5635b1a15270bd7fb17968b7616bd2de6b5d54485580921bfa0f6f5d69a1.json) · PDF 50
+- [1.3.3.5(d) · Installation/mounting of ventilating fans or exhaust fans](../records/97/9754625e78f3d0877a56b3d74a0647eba24b7f72b13e1c0104439bd38c72f847.json) · PDF 50
+- [1.3.3.5(e) · Installation/mounting of ceiling fans](../records/ed/edc42030f1d10258f3de9ddb3af7ae32117613125c72146dc449976455724178.json) · PDF 50
+- [1.3.3.5(f) · Fan hooks](../records/af/af107dcd7c669d1e62b8df67806cdd76e7a940cf45c0d83c2f16679c8719e768.json) · PDF 50
+- [1.3.3.5(g) · Ceiling roses for fan points](../records/e4/e481a4c7b6b75f90df01bc9d863e2e5e785c2678d534ef5ac68dfa06e96e2061.json) · PDF 50
+- [1.3.3.5(h) · Cutout box/circuit breaker box](../records/f2/f281d054ea89acbfa50b9534af19cd3d42e34c274a954b41c1440ce9121dc076.json) · PDF 50
+- [1.3.4 · Distribution Wiring in a Building](../records/74/74fb40ac4ecee570e1a866f4a5421ed2d0c6c01049c07f0821be6da60ab1644c.json) · PDF 51
+- [1.3.4.1 · General](../records/1c/1c889a84852d64c399c8fc34c89e48af38c4426181c8d9e62211d58fad68e419.json) · PDF 51
+- [1.3.4.2 · Distribution board](../records/40/40e9a622d75c09bb9a251190736711d7478773f3482b02dca6ce8ea1015f5ce8.json) · PDF 51
+- [1.3.4.2(a) · Distribution board 1.3.4.2(a)](../records/9b/9bf99f91e2de7cf7cc475251f4592d57f71a4689cab05597eba2ac13e5e6838d.json) · PDF 51
+- [1.3.4.2(b) · Distribution board 1.3.4.2(b)](../records/22/2271ab47bbfaa4636812d3e2c9cfee7c2e73264453353847b263f540fa625e8a.json) · PDF 51
+- [1.3.4.2(c) · Distribution board 1.3.4.2(c)](../records/f8/f8ff40de262ed932e101af8bc0031ff497c8cb68888ce977655efe3eca22e45e.json) · PDF 51
+- [1.3.4.2(d) · Distribution board 1.3.4.2(d)](../records/fd/fd69a94ea2248f53579425ee7a9c31899a22578fa99482bf63c4115886f065a9.json) · PDF 52
+- [1.3.4.2(e) · Distribution board 1.3.4.2(e)](../records/6e/6efca58f884a657fcb1e40f2e9d968f5a213ab8e15c7746537a37b62c8fa44fa.json) · PDF 52
+- [1.3.4.2(f) · Distribution board 1.3.4.2(f)](../records/ff/ffb126fbf5b94e3b8aeaf5c89f27bd89a3b7fa59277c391398c8274b97cf3675.json) · PDF 52
+- [1.3.4.3 · Circuit wiring](../records/46/467cd2200af44f2b4af978527247a0167fb270954b1d95df051acf5874a41a8b.json) · PDF 52
+- [1.3.4.3(a) · Separate branch circuits for separate control](../records/71/719978517ad70efdae801082caa8a25a8a386b59ef870e4b15ca5767c17f80a5.json) · PDF 52
+- [1.3.4.3(a)(i) · Circuit wiring 1.3.4.3(a)(i)](../records/20/20555bf472ec2f2ee3f8758bf51c6262b49471427428b0e9e433ee5f3a51443f.json) · PDF 52
+- [1.3.4.3(a)(ii) · Circuit wiring 1.3.4.3(a)(ii)](../records/9b/9bdfa7c90209dd04b1f60f3764d523ccec38346b3471557901cc80f2aaec5af8.json) · PDF 52
+- [1.3.4.3(a)(iii) · Circuit wiring 1.3.4.3(a)(iii)](../records/31/31984c9389fa3e04169102370385ea8dfad5e6ee82aa8ad2051214654206032e.json) · PDF 52
+- [1.3.4.3(b) · For domestic and office buildings](../records/bd/bde9f0f4bf37f7dca04a778315980bd423f8f2b5912c2159076ecfcf9891c641.json) · PDF 52
+- [1.3.4.3(c) · For office and commercial buildings having large open floor areas](../records/c0/c0b7218b27c224fe29005ec733ae526a1623c45e0918177b0c51994d74e065b5.json) · PDF 53
+- [1.3.4.3(d) · For industrial/factory buildings having large open floor areas](../records/d0/d0582e02ba89dfa6e47a05521c813749d194ee4eec34a0d73683756bfcf0fb59.json) · PDF 53
+- [1.3.4.3(e) · For industrial/factory buildings/warehouses having too large open floor areas](../records/7c/7ce1a9290dd79699e01b4792500891c453c5db5259d298b2c1ad1f52357c2352.json) · PDF 53
+- [1.3.4.3(f) · Separate branch circuits from Miniature Circuit Breaker (MCB)](../records/50/5050bde5b0019a2c859da62cb56e6c59b9b83d3652914590d17e385195305314.json) · PDF 53
+- [1.3.4.3(g) · Less than 50% loading of circuits with more than one outlet](../records/11/118be70a6580eeea0f9ca8592377f8d60bf4dbd081981832de8176f787c28022.json) · PDF 53
+- [1.3.4.3(h) · Branch circuits must have spare capacity to permit at least 20% increase in load](../records/f5/f51da0f5b189095ba966adec687b4d02e7394099424e0c0a0c75258ac778f93a.json) · PDF 53
+- [1.3.4.3(i) · One spare circuit must be allowed in the distribution board for each five circui](../records/ad/ad9d965158e7c99d81ef8bd0a226bf5633756ccc25157718178d18c368c687f0.json) · PDF 54
+- [1.3.4.3(j) · Each final circuit shall be connected to a separate way in a distribution board](../records/95/9587dde76e9a7b58ef0bbf3bea3451ef8e5ab8d072edd70a9b0e6c0fba367cdb.json) · PDF 54
+- [1.3.4.3(k) · Size of cables in a branch circuit shall be at least one size larger than that n](../records/6b/6b2a94ff6bde40cfbd471beb4a61d2f67ea4b813cc57ec1bc16948ebe419dd55.json) · PDF 54
+- [1.3.4.3(l) · 4 mm² (7/0.036) and 6 mm² (7/0.044) wiring cable for a 15 A socket outlet branch](../records/ac/ac3d98d4f7d14be683832cc96f5e9b51eec141e208956072f578ed58046e3025.json) · PDF 54

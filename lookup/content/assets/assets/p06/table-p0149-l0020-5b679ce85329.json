@@ -1,0 +1,323 @@
+{
+  "bbox": [
+    126.11976,
+    583.37891,
+    444.15758,
+    592.29291
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 20,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.2.17:at:pdf-0149-line-0020-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.17",
+  "official_reference_id": "bnbc:2020:p06:table:6.2.17",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 149,
+  "raw_line_sha256": "2201c7fb64343cc82ccb3bfee765d5cce3c97cd63263a7d9dea531cef8e3521e",
+  "raw_page": "raw/part-06/page-0149.json",
+  "raw_page_sha256": "059d3ffbee5c96e315f82b555d409be96c1bc789e624c821833fec018e6ff10e",
+  "raw_text": "Table 6.2.17: Importance Factors for Buildings and Structures for Earthquake design",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p0149-l0020-5b679ce85329.png",
+    "pdf_page": 149,
+    "pixel_bbox": [
+      361,
+      1696,
+      1506,
+      1973
+    ],
+    "pixels": [
+      1145,
+      277
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "e9ac44edc0732c52e54db8a09e5a9372887b5e430c1808b7206bd7db7476d681",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    565.37891,
+    501.84,
+    657.36
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.5.1"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.99899,
+        565.37891,
+        172.17151,
+        570.76042
+      ],
+      "text": "categories"
+    },
+    {
+      "bbox": [
+        174.47723,
+        565.37891,
+        191.24697,
+        570.76042
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        193.55738,
+        565.37891,
+        259.12714,
+        570.76042
+      ],
+      "text": "corresponding"
+    },
+    {
+      "bbox": [
+        261.36049,
+        565.37891,
+        313.18578,
+        570.76042
+      ],
+      "text": "importance"
+    },
+    {
+      "bbox": [
+        315.4823,
+        565.37891,
+        344.04323,
+        570.76042
+      ],
+      "text": "factor."
+    },
+    {
+      "bbox": [
+        126.11976,
+        583.37891,
+        147.37702,
+        592.29291
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        149.27967,
+        583.37891,
+        174.78797,
+        592.29291
+      ],
+      "text": "6.2.17:"
+    },
+    {
+      "bbox": [
+        176.7595,
+        583.37891,
+        220.69973,
+        592.29291
+      ],
+      "text": "Importance"
+    },
+    {
+      "bbox": [
+        222.47772,
+        583.37891,
+        250.54259,
+        592.29291
+      ],
+      "text": "Factors"
+    },
+    {
+      "bbox": [
+        252.47659,
+        583.37891,
+        263.47973,
+        592.29291
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        265.43608,
+        583.37891,
+        301.06065,
+        592.29291
+      ],
+      "text": "Buildings"
+    },
+    {
+      "bbox": [
+        302.99815,
+        583.37891,
+        317.17567,
+        592.29291
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        319.07753,
+        583.37891,
+        358.54198,
+        592.29291
+      ],
+      "text": "Structures"
+    },
+    {
+      "bbox": [
+        360.47598,
+        583.37891,
+        371.47911,
+        592.29291
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        373.43546,
+        583.37891,
+        417.37574,
+        592.29291
+      ],
+      "text": "Earthquake"
+    },
+    {
+      "bbox": [
+        419.2737,
+        583.37891,
+        444.15758,
+        592.29291
+      ],
+      "text": "design"
+    },
+    {
+      "bbox": [
+        159.5999,
+        600.65722,
+        205.29134,
+        610.61722
+      ],
+      "text": "Occupancy"
+    },
+    {
+      "bbox": [
+        207.3612,
+        600.65722,
+        244.89095,
+        610.61722
+      ],
+      "text": "Category"
+    },
+    {
+      "bbox": [
+        315.8399,
+        600.65722,
+        364.73093,
+        610.61722
+      ],
+      "text": "Importance"
+    },
+    {
+      "bbox": [
+        366.83981,
+        600.65722,
+        391.59448,
+        610.61722
+      ],
+      "text": "factor"
+    },
+    {
+      "bbox": [
+        393.71903,
+        600.65722,
+        396.93994,
+        610.61722
+      ],
+      "text": "I"
+    },
+    {
+      "bbox": [
+        195.7199,
+        615.41891,
+        200.4238,
+        624.33291
+      ],
+      "text": "I,"
+    },
+    {
+      "bbox": [
+        202.43975,
+        615.41891,
+        208.20504,
+        624.33291
+      ],
+      "text": "II"
+    },
+    {
+      "bbox": [
+        347.7599,
+        615.41891,
+        364.56887,
+        624.33291
+      ],
+      "text": "1.00"
+    },
+    {
+      "bbox": [
+        197.6399,
+        630.41891,
+        206.28784,
+        639.33291
+      ],
+      "text": "III"
+    },
+    {
+      "bbox": [
+        347.7599,
+        630.41891,
+        364.56844,
+        639.33291
+      ],
+      "text": "1.25"
+    },
+    {
+      "bbox": [
+        197.8799,
+        645.41891,
+        206.13637,
+        654.33291
+      ],
+      "text": "IV"
+    },
+    {
+      "bbox": [
+        347.7599,
+        645.41891,
+        364.56887,
+        654.33291
+      ],
+      "text": "1.50"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

@@ -1,0 +1,42 @@
+# concrete-flexure-and-shear
+
+- [Additional design moment for a doubly reinforced beam](../records/bc/bc4c9774ef655b74518c01929248b69b132a19d28d4a6063ea5851085097c6dd.json) · `bnbc:2020:p06:equation:6.6.36:at:pdf-0452-line-0058`
+- [Additional longitudinal torsional reinforcement](../records/db/dba8529f4a4a048b514c997cf856477426945432f6913d4efeedb2c04ba474bb.json) · `bnbc:2020:p06:equation:6.6.63:at:pdf-0462-line-0037`
+- [Alternative concrete flexural-member inertia for elastic second-order analysis](../records/e1/e1e4d7e53d37806849b944d0d129d64e37bb0333b895abdae58f04ecf1f5304f.json) · `bnbc:2020:p06:equation:6.6.16:at:pdf-0446-line-0009`
+- [Alternative slender concrete wall combined flexure and axial moment requirement](../records/4c/4c4c58f981df5a816ab2cd389079fb261deee3b51a335ceb8be08c09202eb826.json) · `bnbc:2020:p06:equation:6.6.91:at:pdf-0504-line-0038`
+- [Bars or wires and single- or multiple-leg stirrups as shear reinforcement](../records/d1/d11df01b82ea17d3da3c592623fb9408b2559152bce454c8835e70377d138785.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.3`
+- [Beam-to-slab flexural stiffness ratio for direct design method](../records/fb/fba8f22b4705f7883a42ecc441871543a68e5f39b6c9132d9366144ab6cf9dcd.json) · `bnbc:2020:p06:equation:6.6.83:at:pdf-0484-line-0021`
+- [Combined shear and torsion section limit for hollow concrete](../records/75/753ee9a1704c9db22e8966e1baac6da3cc5a40c9696ac41a43f5f5dc049aac69.json) · `bnbc:2020:p06:equation:6.6.60:at:pdf-0461-line-0014`
+- [Combined shear and torsion section limit for solid concrete](../records/30/30d53dc4e15ffd872e6e01ea6995e8c6108d26b397ca08c83ba8113e907be528.json) · `bnbc:2020:p06:equation:6.6.59:at:pdf-0461-line-0012`
+- [Companion minimum flexural reinforcement area for concrete members](../records/d8/d88fe86fb7f28c2e63d9b647d9e074700c975db7ec7686f1bf51ed774499c550.json) · `bnbc:2020:p06:equation:6.6.10b:at:pdf-0440-line-0024`
+- [Composite concrete flexural member horizontal interface shear design strength](../records/5a/5a30030699c8488b1c21341ba205079bbfe935015a873102dc451f2e19832470.json) · `bnbc:2020:p06:equation:6.6.104:at:pdf-0527-line-0043`
+- [Compression steel yielding threshold for a doubly reinforced beam](../records/88/88f7bddd0c37a8e7289a4a3a8061f85f6bb27fa7e07a2a1b30304857d7347190.json) · `bnbc:2020:p06:equation:6.6.37:at:pdf-0453-line-0009`
+- [Concrete shear contribution for members in shear and flexure only](../records/43/437876fb8ea867ff3ff7e7c262672d4dde8fdf2f6094a4ae9537b7fc8e88977b.json) · `bnbc:2020:p06:equation:6.6.49:at:pdf-0455-line-0028`
+- [Concrete shear contribution for members under axial compression](../records/cc/ccc7c1e8e52e479d15e287c0141d71ecdf2ac3dea2a7110dc1b126a0f82dedab.json) · `bnbc:2020:p06:equation:6.6.50:at:pdf-0455-line-0033`
+- [Concrete shear-friction strength with inclined reinforcement](../records/3a/3a01590e7b3b20ae0d2ce71e99fc9519326c5d7f3594a3ad1bb3c30c71eee29c.json) · `bnbc:2020:p06:equation:6.6.67:at:pdf-0464-line-0041`
+- [Concrete shear-friction strength with perpendicular reinforcement](../records/d8/d859bd99fbf0bb0f58b587d420c8bff6664d5eb83d9deac67f675dfa23d1beb9.json) · `bnbc:2020:p06:equation:6.6.66:at:pdf-0464-line-0033`
+- [Concrete T-beam equivalent compression-block depth in the web](../records/e3/e316c3a3c2fd76bf2bee9d61f67f01ecd28cf87723a9f57a710247d4bb732f24.json) · `bnbc:2020:p06:equation:6.6.43:at:pdf-0453-line-0057`
+- [Concrete torsion design strength above threshold](../records/30/30c7f047ba02a11e3e1492efb8b46ecbb2cf20994b42dbf64d3d78fac1ed52ec.json) · `bnbc:2020:p06:equation:6.6.61:at:pdf-0462-line-0020`
+- [Concrete wall horizontal shear reinforcement contribution](../records/e5/e5725de234dd265ccd90c86eef054e4b54aca6f6312da4c7ceadec2db144ad4e.json) · `bnbc:2020:p06:equation:6.6.70:at:pdf-0469-line-0053`
+- [Concrete wall in-plane shear axial force branch](../records/ac/ac5b4949bb9e4d578f0b807e04015ae41e2dcc497a226983a70ea8e5b6f11dc6.json) · `bnbc:2020:p06:equation:6.6.68:at:pdf-0469-line-0017`
+- [Concrete wall in-plane shear moment-to-shear branch](../records/a8/a846b5617c461bd1253a08587cf9d5d2daf7b91246b717737a5b5bdd1cdd726e.json) · `bnbc:2020:p06:equation:6.6.69:at:pdf-0469-line-0026`
+- [Concrete wall minimum vertical shear reinforcement ratio](../records/b2/b2c4c33c20d9bc73e8684e646c99cd569ed1a28be4afe8df8f8452fcc59adf52.json) · `bnbc:2020:p06:equation:6.6.71:at:pdf-0470-line-0007`
+- [Design shear strength check for a concrete cross section](../records/8f/8f562f1d1b623c15974bc2467261c854142430d51a53043f11f8aaaff4b51d69.json) · `bnbc:2020:p06:equation:6.6.47:at:pdf-0454-line-0030`
+- [Detailed concrete shear contribution under shear and flexure](../records/a7/a726eafa858caeacb839898322ecbcb27152217cd172de4ef9f68de46aace53d.json) · `bnbc:2020:p06:equation:6.6.51:at:pdf-0455-line-0048`
+- [Detailed concrete shear contribution under significant axial tension](../records/ee/ee3335de30478de93e3f2f7c066cd56dae7aa925a52cf84647689eb23cb3344f.json) · `bnbc:2020:p06:equation:6.6.54:at:pdf-0456-line-0026`
+- [Equivalent stress-block depth in a singly reinforced rectangular beam](../records/a9/a9b79c3ded2dec8fa41eb7ba5e97d6a888ef1fc433f7a0049a626b46a1b5e485.json) · `bnbc:2020:p06:equation:6.6.32:at:pdf-0451-line-0032`
+- [Except as allowed in Sec 6.4.1.2.1, the values of ′ used in this Chapter](../records/16/16fdfdfb7ac6f99cde7d55ce39a21eb84362457c3c19d8be4852e33c3f896769.json) · `bnbc:2020:p06:chapter:6:clause:6.4.1.2`
+- [Figure 6.6.10 Figure 6.6.10 Superposition of torsional and shear stresses](../records/fd/fd3efe11034f3e5f57a240130887b4431c3c58707429ed0079889b59e1ee9e2f.json) · `bnbc:2020:p06:figure:6.6.10:at:pdf-0461-line-0028-char-0000`
+- [Figure 6.6.11 Figure 6.6.11 Shear-friction reinforcement at an angle to assumed crack](../records/4d/4d0ac2846e032383ada1449e7845e2f0f04e0b19c68dc88960dea0ec9c48a88b.json) · `bnbc:2020:p06:figure:6.6.11:at:pdf-0465-line-0011-char-0000`
+- [Figure 6.6.14 · Slab stirrup shear reinforcement around an interior column](../records/3d/3dbcb1e3435de1ff1eab67a67ca7cadee0b47ddaef4889bcd413b5cf8e9082ea.json) · `bnbc:2020:p06:figure:6.6.14:at:pdf-0472-line-0019-char-0000`
+- [Figure 6.6.15 · Slab stirrup shear reinforcement around an edge column](../records/cd/cdcab4eca4d44b274186c4c9e65da6edebadddaaa21ef90bbc563a324dc5de78.json) · `bnbc:2020:p06:figure:6.6.15:at:pdf-0472-line-0019-char-0037`
+- [Figure 6.6.21 Figure 6.6.21 Tributary area for shear on an interior beam](../records/da/dae1a4960bdb223dddced643fed3ac75b4d0fcb59d58c84b87ef1831a665392c.json) · `bnbc:2020:p06:figure:6.6.21:at:pdf-0488-line-0021-char-0000`
+- [Figure 6.6.28 Figure 6.6.28 Modified critical perimeter for shear with over-lapping critical](../records/f2/f2305fd3ac0662eaead9b9145bf4987bb078e842218006559632b8da26d8a376.json) · `bnbc:2020:p06:figure:6.6.28:at:pdf-0510-line-0039-char-0000`
+- [Ineffective inner concrete area in torsion](../records/6c/6c50e3d0f81ca15a86b70a794581a2db9926b8af57b78662d7f69eff1b02e731.json) · `bnbc:2020:p06:figure:6.6.7(b):at:pdf-0459-source-region`
+- [Initial tensile reinforcement estimate for a concrete T-beam](../records/a1/a1c80c443b209573a1dfd5e10306a82110e22fbf374ddc547bc289ee054125f4.json) · `bnbc:2020:p06:equation:6.6.38:at:pdf-0453-line-0039`
+- [Interior slab-column critical section torsion analogy for punching shear](../records/3e/3ea4ec8c2f73468d57e3aeb959b6390f08809845b280aa29896347ec0eea07be.json) · `bnbc:2020:p06:equation:6.6.80c:at:pdf-0476-line-0048`
+- [Maximum flexural reinforcement spacing nearest the tension face](../records/10/100ea2c012fb48eb7e15a9d37f4ef261faca6dfb99ff4ff2a08e2b7f8c9dd685.json) · `bnbc:2020:p06:equation:6.6.11:at:pdf-0441-line-0005`
+- [Maximum T-beam reinforcement ratio based on web width](../records/0f/0f34ae38fca1d997fc341a220bee11c259af01f4b05532f24dd17a0fd29bbcd0.json) · `bnbc:2020:p06:equation:6.6.45:at:pdf-0454-line-0016`
+- [Maximum tension steel ratio for singly reinforced rectangular beams](../records/08/08f06fb768a00f6f7d897be2ef7bb24de9c3ee9d96b1804916388d851391050d.json) · `bnbc:2020:p06:equation:6.6.33:at:pdf-0452-line-0010`
+- [Minimum closed transverse torsion stirrup reinforcement](../records/9f/9faf4f704693af397b122d716121d6b3b54bb789c68e157b52154df2000fb9d5.json) · `bnbc:2020:p06:equation:6.6.64:at:pdf-0463-line-0027`
+- [Minimum flexural reinforcement area for a concrete beam](../records/b5/b538914e52182a513d5b0b7c99b9a965b9290f2a4f8024854be4bdd8fcea1c8d.json) · `bnbc:2020:p06:equation:6.6.10a:at:pdf-0440-line-0021`

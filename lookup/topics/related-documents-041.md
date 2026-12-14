@@ -1,0 +1,42 @@
+# related-documents
+
+- [Green 15 · Bamboo and cane products](../records/b6/b62b2c3e61d853270be850ab18924024f88f7e281d1fe7a69e64848c69863458.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-15`
+- [Green 16 · Artificial flowers, excluding plastic](../records/f4/f443d7051461f4318fbebe225ced75c097beb16d8bf8c6a45aaf3b0261c212d3.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-16`
+- [Green 17 · Pens and ballpoints](../records/e6/e6a98a10ad7051de677ec1487e0e13b2972510ff37ee030b3ae47325b74782cb.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-17`
+- [Green 18 · Gold ornaments retail only, excluding manufacture](../records/99/9938bb0089f6ba9cb1c49c63d33f0b8e900945fa750ddc7ebb4bc060765ad4d5.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-18`
+- [Green 19 · Candles](../records/3a/3a0f7fee3c7a4742d393f682cbc3efffd14206bd2c9d174cf8011513347b9074.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-19`
+- [Green 20 · Medical and surgical instruments, excluding manufacture](../records/07/07fb1bf4ffa033e0c2aa8011fd0be6e36d17c311b4ea1a90dc6983d169746b19.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-20`
+- [Green 21 · Cork products factory, excluding metal products](../records/e3/e39b6aa9f86d7af3b19579ef4fda677d413acb703b1d01920cd043655b5fed22.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-21`
+- [Green 22 · Laundry, excluding washing](../records/df/df15dce7dec0e8a3a61d5fa9c0de8326aed6bb2a88f0e08fa4816bfebffefc3a.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-22`
+- [Green 23 · CNG or autogas filling station](../records/52/52f8b52d3b77a2de4bae0e25d85abfa4107ecd51fe9ec1e34e8b4955a542fb1d.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-23`
+- [Green 24 · Solar power plant, 50 kW to 1 MW](../records/6e/6e3bb65720e5754ccf06d90828cf0a46d51f4673d17363d8e1318a41d32b7fdf.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-24`
+- [Green 25 · Cold storage](../records/be/beb0a077d194308fedafb104cc6b4f111b410a4958b093d30d51ed392540328b.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-25`
+- [Green 26 · Biofertilizer](../records/f9/f963cdcd9ee5c9e7010800f82488b6b4b740b6bbd32f592bdcdbf5c27cc26936.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-26`
+- [Green 27 · Ice plant](../records/3a/3a3afec35b5d977b805daf4e9581295b00542566f4af79c8dbf4a209174f3556.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-27`
+- [Green 28 · LPG bottling plant](../records/b2/b2812e5a1d9d617f62afd7c4fd9ed3dd3d0101faebdd11cbb809d037bbfabe77.json) · `dap:2022-2035:v1:appendix:3.2:industry:green-28`
+- [Hill cutting and pond excavation under 2008 Dhaka Building Rules](../records/aa/aa226ffdf30d32cecb581c3daa96288bd328aa65e9729c16b0b0273f6fa23de1.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:24:topic:excavation`
+- [Internal and regional connector roads · অতিশ দীপঙ্কর রোড · row 93](../records/0a/0afa911423fe47caed84c9170a62f8f8ff1328c75635049b96b9e5f1c133ca73.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:93`
+- [Internal and regional connector roads · অতিশ দীপঙ্কর রোড, কমলাপরু রোড · row 92](../records/1b/1be4271176aab7df9ef551612b534a51000c7caa04681fb2a9112c8a3f5844ff.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:92`
+- [Internal and regional connector roads · আনোয়ার জং সড়ক · row 216](../records/9f/9f0d49a72df27958e41f957cba860167b4a0629f22e4f9433e302a036df87dbd.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:216`
+- [Internal and regional connector roads · আনোয়ার জং সড়ক · row 217](../records/c3/c35e1e5cd5775349661f6d4569be99632b59e97b124abaa7e4938154b3e9f98f.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:217`
+- [Internal and regional connector roads · ইন্দিরা রোড · row 162](../records/1c/1cf59db639e310a7e13419ee71c408507a1bb1ab56a4117b81671ad33e96fc13.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:162`
+- [Internal and regional connector roads · ইস্টান বাইপাস (BRT Line -7) · row 65](../records/e0/e0a6b2e72026bce6c08946204ece79fc140a84d79170ec01dcc4b80416857582.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:65`
+- [Internal and regional connector roads · ইস্টান বাইপাস (BRT Line -7) · row 66](../records/68/68497fabb7219b064b51f713b7eda78a5f668b9abf2131e0292ac08471235669.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:66`
+- [Internal and regional connector roads · ইস্টান বাইপাস (BRT Line -7) · row 67](../records/c5/c5edaf1fe0c5bf3fba3f10960ace6bf4943da95a2773cf857b00f9b011d6f116.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:67`
+- [Internal and regional connector roads · ইস্টান বাইপাস (BRT Line -7) · row 68](../records/47/470c5cee1efe4641cda2dbcd4f7d93938483842a2af4946106ac3caa1a771213.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:68`
+- [Internal and regional connector roads · ইস্টান বাইপাস (BRT Line -7) · row 69](../records/ac/acc80d306c856afdb34731007730b45e042fdc01a7db387ae73aa45d3bb64fb4.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:69`
+- [Internal and regional connector roads · ইস্টান বাইপাস (BRT Line -7) · row 70](../records/bd/bdc436a4068aafb5231867f1f760d6f029ba32c8741f42d82b01298d6b640dcb.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:70`
+- [Internal and regional connector roads · ইস্টান বাইপাস (BRT Line -7) · row 71](../records/3e/3e39fce148f9220d4804e05c9a6e3367359373a780ab719b7a254228bdfba9cf.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:71`
+- [Internal and regional connector roads · ইস্টান বাইপাস (BRT Line -7) · row 72](../records/6d/6d5672ed078e94fd9e98cf40fa13e745614703232332dbc90b790650bcfb88d7.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:72`
+- [Internal and regional connector roads · উত্তরা - মিরপরু ১২ সংযোগ রাস্তা · row 155](../records/5e/5eaee1537f066402259a324eecbe0bf97eabda7897e845a04f47c591343f124c.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:155`
+- [Internal and regional connector roads · এ কে এম কাম্জ্রু জামান সরণি · row 175](../records/1f/1f6f6bad484648347e09dcc49b9e1828e470cdb0a222823c5253e368b067d4f1.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:175`
+- [Internal and regional connector roads · এম আর টি লাইন -৬ এর সম্পসারিত অংশ · row 153](../records/23/23bc96fcf6cf86ee56e9464a36bd3ee9e18d1e62fbd78692ecf72cf164dacdba.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:153`
+- [Internal and regional connector roads · কাজী নজ্রুল ইসলাম এভিনিউ · row 106](../records/2d/2d698a258dc8b12c895d4344e25e6dbd6784fa6272790e93b984cc3e89a13dcc.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:106`
+- [Internal and regional connector roads · কাজী নজ্রুল ইসলাম এভিনিউ · row 107](../records/45/4527f288e5832c35ac04e89b7615bcdb517e668db661f0068fd17a19b7b13f85.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:107`
+- [Internal and regional connector roads · কামাল আতাতুর্ক এভিনিউ · row 94](../records/cc/ccca8326ae7ddcfa52191e2019078a4c28f562c45df65452b86dc8cc8b28d6ed.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:94`
+- [Internal and regional connector roads · কালশি রোড · row 168](../records/87/877a52460586c97bd1e5aa78d3d13e14e03d001774c6f46e55e2a68cdaf40fd9.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:168`
+- [Internal and regional connector roads · কালাকান্দি-রুহিতপরু - কলাতিয়া-হজরতপরু - হেমায়েতপরু সংযোগ রোড · row 205](../records/08/08e177ac67c36dd2d0b9361da259a80279fd480b80ee54ec505c0f3b2d991b78.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:205`
+- [Internal and regional connector roads · কালাকান্দি-রুহিতপরু - কলাতিয়া-হজরতপরু - হেমায়েতপরু সংযোগ রোড · row 206](../records/fa/fab492e45e1df695e408166008cddadc6e677c40709c220e0d6884249a078673.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:206`
+- [Internal and regional connector roads · কালাকান্দি-রুহিতপরু - কলাতিয়া-হজরতপরু - হেমায়েতপরু সংযোগ রোড · row 207](../records/e8/e8852f831455ed2f40cef9d0e5853892913db2bc96cb74b69bf3f6c675e72c19.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:207`
+- [Internal and regional connector roads · কালাকান্দি-রুহিতপরু - কলাতিয়া-হজরতপরু - হেমায়েতপরু সংযোগ রোড · row 208](../records/ab/ab10f703e48a508ce023fe5e5b9420b7d25d70634e887f6363a293cc9f8b829c.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:208`
+- [Internal and regional connector roads · কালাকান্দি-রুহিতপরু - কলাতিয়া-হজরতপরু - হেমায়েতপরু সংযোগ রোড · row 209](../records/62/6284f7bab5f413714e71191241c90e7de5c59174d8656ded79778dc253f2cae9.json) · `dap:2022-2035:v1:pdf:0419:region:000:road:209`

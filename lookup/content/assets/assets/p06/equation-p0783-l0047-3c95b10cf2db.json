@@ -1,0 +1,133 @@
+{
+  "bbox": [
+    454.32486,
+    607.6615,
+    486.07733,
+    617.6215
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 47,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.6:at:pdf-0783-line-0047",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.6",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.6",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 783,
+  "raw_line_sha256": "4ba30547e3b185b83f23811ae18cd9a45e3b787c647af2843aaf933674c7e9fa",
+  "raw_page": "raw/part-06/page-0783.json",
+  "raw_page_sha256": "ef9f56778dab368745411d733c226397ef104cd562fe20d737f2690215688f9e",
+  "raw_text": "(6.10.6)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        143.99917,
+        526.4215,
+        486.03002,
+        536.3815
+      ],
+      "line": 42,
+      "text": "C = a coefficient assuming no lateral translation of the frame whose value shall be"
+    },
+    {
+      "bbox": [
+        150.5996,
+        530.1133,
+        155.26927,
+        536.5933
+      ],
+      "line": 43,
+      "text": "m"
+    },
+    {
+      "bbox": [
+        143.99917,
+        543.7015,
+        211.69651,
+        553.6615
+      ],
+      "line": 44,
+      "text": "taken as follows:"
+    },
+    {
+      "bbox": [
+        125.99887,
+        566.9815,
+        485.99193,
+        576.9415
+      ],
+      "line": 45,
+      "text": "For beam-columns not subject to transverse loading between supports in the plane of"
+    },
+    {
+      "bbox": [
+        125.99388,
+        584.2615,
+        160.52837,
+        594.2215
+      ],
+      "line": 46,
+      "text": "bending,"
+    },
+    {
+      "bbox": [
+        454.32486,
+        607.6615,
+        486.07733,
+        617.6215
+      ],
+      "line": 47,
+      "text": "(6.10.6)"
+    },
+    {
+      "bbox": [
+        198.0008,
+        618.5065,
+        300.04857,
+        628.8265
+      ],
+      "line": 48,
+      "text": "(cid:25)(cid:28) =0.6−0.4((cid:23)(cid:20)⁄(cid:23)(cid:21))"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0783-l0047-3c95b10cf2db.png",
+    "pdf_page": 783,
+    "pixel_bbox": [
+      367,
+      1750,
+      1506,
+      1899
+    ],
+    "pixels": [
+      1139,
+      149
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "8a9b766a1950043b570d14f6badfaf452f05a8945d5822dd88c431ad0da271f0",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    583.6615,
+    501.84,
+    632.8265
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.3.2.1.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

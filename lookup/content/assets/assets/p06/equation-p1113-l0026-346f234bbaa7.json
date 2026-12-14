@@ -1,0 +1,263 @@
+{
+  "bbox": [
+    449.28496,
+    327.7016,
+    486.07603,
+    337.6616
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 26,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.13.21:at:pdf-1113-line-0026",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.13.21",
+  "official_reference_id": "bnbc:2020:p06:equation:6.13.21",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 1113,
+  "raw_line_sha256": "886256de72826d9094c6ee3a3ee9fd9f6421bf6427bcd6fb71ffc79e7d89dc2a",
+  "raw_page": "raw/part-06/page-1113.json",
+  "raw_page_sha256": "cafddb14f30781c8e9b62e1f8c1128631c4f62d525f9e6064125a9d42bee7998",
+  "raw_text": "(6.13.21)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        161.99784,
+        236.2616,
+        191.12388,
+        246.2216
+      ],
+      "line": 18,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        211.20018,
+        247.9016,
+        333.95513,
+        257.8616
+      ],
+      "line": 19,
+      "text": "= aging coefficient of concrete"
+    },
+    {
+      "bbox": [
+        203.03971,
+        261.17828,
+        208.81548,
+        271.13828
+      ],
+      "line": 20,
+      "text": "„"
+    },
+    {
+      "bbox": [
+        213.60061,
+        265.6616,
+        335.75198,
+        275.6216
+      ],
+      "line": 21,
+      "text": "= creep coefficient of concrete"
+    },
+    {
+      "bbox": [
+        204.3602,
+        278.93828,
+        211.14996,
+        288.89828
+      ],
+      "line": 22,
+      "text": "4"
+    },
+    {
+      "bbox": [
+        161.99884,
+        287.0216,
+        485.89786,
+        296.9816
+      ],
+      "line": 23,
+      "text": "Effective moment of inertia of composite beam, truss, or joist based on the"
+    },
+    {
+      "bbox": [
+        161.99884,
+        302.9816,
+        274.85585,
+        312.9416
+      ],
+      "line": 24,
+      "text": "modular ratio is given by"
+    },
+    {
+      "bbox": [
+        218.64002,
+        316.25828,
+        227.76229,
+        326.21828
+      ],
+      "line": 25,
+      "text": ")(cid:23)"
+    },
+    {
+      "bbox": [
+        449.28496,
+        327.7016,
+        486.07603,
+        337.6616
+      ],
+      "line": 26,
+      "text": "(6.13.21)"
+    },
+    {
+      "bbox": [
+        265.44093,
+        335.61428,
+        279.06572,
+        342.57428
+      ],
+      "line": 27,
+      "text": "v.wh"
+    },
+    {
+      "bbox": [
+        197.99931,
+        340.61828,
+        317.08701,
+        350.93828
+      ],
+      "line": 28,
+      "text": "jX(cid:23) =j(cid:23)+0.85| ;j(cid:20)(cid:23)−j(cid:23)<"
+    },
+    {
+      "bbox": [
+        161.99528,
+        354.7016,
+        451.13686,
+        364.6616
+      ],
+      "line": 29,
+      "text": "Where, = transformed moment of inertia based on the modular ratio n"
+    },
+    {
+      "bbox": [
+        451.19974,
+        358.3934,
+        453.71567,
+        364.8734
+      ],
+      "line": 30,
+      "text": "s"
+    },
+    {
+      "bbox": [
+        193.67597,
+        367.97828,
+        203.28242,
+        377.93828
+      ],
+      "line": 31,
+      "text": "j(cid:20)(cid:23)"
+    },
+    {
+      "bbox": [
+        125.99082,
+        381.33308,
+        307.42875,
+        391.6616
+      ],
+      "line": 32,
+      "text": "13.3.1.2 Design effective width of concrete"
+    },
+    {
+      "bbox": [
+        125.99144,
+        402.7016,
+        486.00212,
+        412.6616
+      ],
+      "line": 33,
+      "text": "The effective width of the concrete slab is the sum of the effective widths for each side of"
+    },
+    {
+      "bbox": [
+        125.99144,
+        417.7016,
+        335.06947,
+        427.6616
+      ],
+      "line": 34,
+      "text": "the beam centerline, each of which shall not exceed:"
+    },
+    {
+      "bbox": [
+        135.35162,
+        438.7016,
+        384.98364,
+        448.6616
+      ],
+      "line": 35,
+      "text": "(a) one-eighth of the beam span, center-to-center of supports;"
+    },
+    {
+      "bbox": [
+        135.35162,
+        459.7016,
+        402.70186,
+        469.6616
+      ],
+      "line": 36,
+      "text": "(b) one-half the distance to the centerline of the adjacent beam; or"
+    },
+    {
+      "bbox": [
+        135.35162,
+        480.7016,
+        293.86201,
+        490.6616
+      ],
+      "line": 37,
+      "text": "(c) the distance to the edge of the slab."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p1113-l0026-346f234bbaa7.png",
+    "pdf_page": 1113,
+    "pixel_bbox": [
+      367,
+      911,
+      1506,
+      1061
+    ],
+    "pixels": [
+      1139,
+      150
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "f5d3b21d5ae9fdcc62fc72ce0d155d2e561b3cdf1bfe039ee3e6170f898ffe5a",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    303.7016,
+    501.84,
+    353.6616
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:13:clause:13.3.1.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

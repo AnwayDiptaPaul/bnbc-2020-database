@@ -1,0 +1,1 @@
+- [RSJ · Rolled Steel Joist](../../../records/86/86b759001aff54d391b5cd23cf77605afdb784b7e218b8c6af6b79cb7650b9f2.json) · PDF 14

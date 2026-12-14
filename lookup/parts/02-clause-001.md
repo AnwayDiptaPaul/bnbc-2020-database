@@ -1,0 +1,36 @@
+- [3.1 · Permits](../records/18/18837c51d4afa0762e33a50d8717843ac512b01a9ef828ca35e737ce17a27c90.json) · PDF 14
+- [3.1(a) · Permits (a) · (a) Opening or closing of a window or a door or a ventilator;](../records/7f/7f156cf973fc26b53403d5bcd77e71852e5a2bcabf558c1bdaf674d11e9ee5e2.json) · PDF 14
+- [3.1(b) · Permits (b) · (b) Providing internal doors;](../records/d0/d07b18aed9c0aefa6bea4b73ff41b8caa6fb1c34c8110325f3df7744f5f1928d.json) · PDF 14
+- [3.1(c) · Permits (c) · (c) Providing partitions;](../records/8d/8d6068beb7ab4475eb2963372d9dd107efdcfc6fd96dc276af33e6e39841480f.json) · PDF 14
+- [3.1(d) · Permits (d) · (d) Providing false ceiling;](../records/b8/b89350a26400b434d83a12ace8f2acfa46baa70ac3b99cd27f9ae6b1fa693b20.json) · PDF 14
+- [3.1(e) · Permits (e) · (e) Gardening;](../records/be/be705851a23db485c8f1e905fd0a82d36b26bc661541f42defc9fc635eb34589.json) · PDF 14
+- [3.1(f) · Permits (f) · (f) Painting;](../records/08/0883d5ae778f10cd671b5c901e97e7b24271af28687110eb1dc437d6c544d1ac.json) · PDF 14
+- [3.1(g) · Permits (g) · (g) Plastering and patch work;](../records/48/48a3dd281659ffd764599b89c0103fea63ef3d15344d8b53058cfe2af0205d47.json) · PDF 14
+- [3.1(h) · Permits (h) · (h) Re-flooring;](../records/4c/4c025d5cfb3e1f186c1b279f56e6c6440a1c7181339fd127907f64efd0374607.json) · PDF 14
+- [3.1(i) · Permits (i) · (i) Construction of sunshades on one's own land;](../records/98/982d0f51a42d7a5e0acf6366e8c6fb74aa6c78b60309f833af429469a7fb9798.json) · PDF 14
+- [3.1(j) · Permits (j) · Re-erection after earthquake, cyclone or other calamity](../records/b8/b88b22356679260c7de5d8dc5040a3694c1e9f7a355e0a42e27e124638b14e0c.json) · PDF 14
+- [3.1(k) · Permits (k) · (k) Solid boundary walls less than 1.5 m and open boundary wall le](../records/4e/4e98f96dcd3e187262b974796ec11eae65633fce1512d75c97836ac00b8c784c.json) · PDF 14
+- [3.2 · Types of Permit](../records/bd/bd0a9280e14dfdf84a2bee79533fa183f9f6fee25e7dafdded6f510f6aaba676.json) · PDF 14
+- [3.2(a) · Types of Permit (a) · (a) Land use certificate.](../records/76/76da489f53f789036512598088d84fd41eb7e4842406ce986776c5f153f21662.json) · PDF 14
+- [3.2(b) · Types of Permit (b) · (b) Large and specialized project permit.](../records/f6/f6161459d7f89981ad9e6efd1d3e9efc445874d42349b6463cdf3025d3e6d58e.json) · PDF 14
+- [3.2(c) · Types of Permit (c) · (c) Building permit.](../records/b9/b94190e9db22a98aa25af0a54333f354b1f17585394de4a5cbe50b01cfb94dfc.json) · PDF 14
+- [3.2(d) · Types of Permit (d) · (d) Occupancy certificate.](../records/f7/f7768b5117cd7843eb429bdcf04cf2987d4f614a2d194f4352f9c8b87cceb585.json) · PDF 14
+- [3.2.1 · Validity of Permits from the Date of Issuance](../records/58/5831e3c805050def992acb0e5a5e1f8a8f468044a5c38b6d2979dbc879b1269b.json) · PDF 15
+- [3.2.2 · Permits Obtained Prior to Adoption of Code](../records/f6/f63f437606fee6dafc98c502e6195d747252ed31ef8d178e32bf5b77445ee2bf.json) · PDF 15
+- [3.3 · Constitution of Building Permit Committees](../records/d3/d3eb25af7292b9cb1fc2afb16ff40f0c3612047bda2c279ecacb50b93bfad258.json) · PDF 15
+- [3.3.1 · As per the provisions laid out in the Building Construction Act the government](../records/79/7903e80d71d6eac90e42c9a571d6b6b1ac9a676548a469d8dcd0030e7e0c3bb4.json) · PDF 15
+- [3.3.2 · Each committee will have specific Terms of Reference and Work](../records/94/9439fc5873a791cddd96e92520dcd980f5f8524cd7392d4cd534d24152faa04a.json) · PDF 15
+- [3.4 · Application For Permit](../records/eb/eb19b74298a4bbc8b5bd1ce948ec5852c51ba02db78cd77bd075fc3a3e00d644.json) · PDF 15
+- [3.4.1 · Any person who intends to undertake any work on a building or structure or land](../records/c8/c8a5605ebafc7ba3db5580f4e921578facfad26854f2c87a4840b6649c0117ab.json) · PDF 15
+- [3.4.2 · Application for permit for any work under the provisions of this Code shall be](../records/6b/6bf43c3fbc5246d022ea0dbf30714583e596a925ffedd1366a49f1e18fa45a98.json) · PDF 15
+- [3.4.3 · The drawings shall have any of the sizes specified in the Table 2.3.1:](../records/58/58610a072a72912bc6e8cfb976e651f88ad569bb442e2432a5acd8e0988d89e8.json) · PDF 16
+- [3.4.4 · Operation and Maintenance of Utility Services](../records/4a/4a1f5df3849c86a77adc56843094a6e0d714168717c17cef7bb030a4ca8853e1.json) · PDF 16
+- [3.4.4(a) · Operation and Maintenance of Utility Services (a) · (a) Railways](../records/ae/ae9cb98a453803a7f421b577c699b76d15bc17c65c8ec8a0387f19d32070b03c.json) · PDF 16
+- [3.4.4(b) · Operation and Maintenance of Utility Services (b) · (b) National Highways](../records/30/30a1dc25dc71f46a9f6047f54b6e3dc4fa941b78bc2d6720d7ca05d30483252c.json) · PDF 16
+- [3.4.4(c) · Operation and Maintenance of Utility Services (c) · (c) National Waterways](../records/9a/9a66f544465ebe1a31d7f805a98c418e0180dae6b95ff9cfd7c4bb21c1a69938.json) · PDF 16
+- [3.4.4(d) · Operation and Maintenance of Utility Services (d) · (d) National Gas grid](../records/4e/4eb9c151cae19a3b4d23c9df092c10aa09d0898eb85b140f8a719593a975c894.json) · PDF 16
+- [3.4.4(e) · Operation and Maintenance of Utility Services (e) · (e) National Power grid](../records/23/23904abd7304a73f082e881a9a3d4ca2b745a87578f3ec17075baf84bd0ea7cf.json) · PDF 16
+- [3.4.4(f) · Operation and Maintenance of Utility Services (f) · (f) Major Ports](../records/43/433a7f70aad4b4247aa759ee9da3a20d8fa10d73e7fa6c614c913135db6f7b88.json) · PDF 16
+- [3.4.4(g) · Operation and Maintenance of Utility Services (g) · (g) Airways and Aerodromes](../records/a0/a0e7f794789b5bff0b2cebaf99da7a95e5059f4e84b39c7dd11489d220e90321.json) · PDF 16
+- [3.4.4(h) · Operation and Maintenance of Utility Services (h) · (h) Telecommunications](../records/34/349798493b500a73a64f3396bb2a72e75635ccc7c87c47f4f878def8cb3133b9.json) · PDF 16
+- [3.4.4(i) · Operation and Maintenance of Utility Services (i) · (i) Electronic Broadcasting ](../records/53/533115ed8a5075bd7dac1c34df29f6a19eb487b430f47dcbf74627fc762962f5.json) · PDF 16

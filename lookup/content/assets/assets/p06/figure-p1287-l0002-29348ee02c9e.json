@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    131.3999,
+    455.37298,
+    454.9691,
+    465.33298
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.K.8(a):at:pdf-1287-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.K.8(a)",
+  "official_reference_id": "bnbc:2020:p06:figure:6.K.8(a)",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": "a",
+  "part": 6,
+  "pdf_page": 1287,
+  "raw_line_sha256": "59c78964419dc3dd73cf195b998652d947a9b5ea881c4752885406fcd9a3d0d4",
+  "raw_page": "raw/part-06/page-1287.json",
+  "raw_page_sha256": "e8d253714d899977270e9cb320c515f9da434fdab4699a16cada984fa1206d89",
+  "raw_text": "Figure 6.K.8 (a) Calculation of . Figure 6.K.8 (b) Calculation of for",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1287-l0002-29348ee02c9e.png",
+    "pdf_page": 1287,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "0cffc26801d25b9dca4ff35bd36ff75a8d754c08b8c308f22e9ac4d7199b0882",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:K:clause:K.6.2.2"
+  ],
+  "text_offset": 0
+}

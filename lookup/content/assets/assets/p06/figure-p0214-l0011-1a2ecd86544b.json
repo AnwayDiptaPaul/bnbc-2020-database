@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    125.99442,
+    182.90288,
+    197.25904,
+    193.42188
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "standalone_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 11,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.2.33(b):at:pdf-0214-line-0011-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.33(b)",
+  "official_reference_id": "bnbc:2020:p06:figure:6.2.33(b)",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": "b",
+  "part": 6,
+  "pdf_page": 214,
+  "raw_line_sha256": "ed9e0f70f28fd502d28dc9d93757967ccb7a759a95424468c1960168593e7eca",
+  "raw_page": "raw/part-06/page-0214.json",
+  "raw_page_sha256": "29354edd56343b5a377fa90281fb3f456f015ec17b2008c7af24bccb100c9e02",
+  "raw_text": "Figure 6.2.33(b).",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0214-l0011-1a2ecd86544b.png",
+    "pdf_page": 214,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "18fe1ffd2a43d789c31a6b4e6cc791d45dec6aa33537b5e968ef5620a17e2e78",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.6.6.1"
+  ],
+  "text_offset": 0
+}

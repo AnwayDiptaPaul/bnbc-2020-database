@@ -1,0 +1,42 @@
+# related-documents
+
+- [Orange A 26 · Wooden boat manufacture](../records/9f/9ff0f9b3f0581aef5b7f394516b76f3e779bc705a2fd538a863b35ebda57c54c.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-26`
+- [Orange A 27 · Generator installation in residential and commercial buildings, 100 kVA or higher](../records/70/700f73a8c21c2b74d6c58c121a97634bc42558640a31cf55442322e39d5df9cb.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-27`
+- [Orange A 28 · LPG cylinder manufacture](../records/fe/fe09bad537d6cfc0a5151e1311740dd9d11c91513311ae4d11fc51ac3919e0e0.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-a-28`
+- [Orange B 01 · PVC goods](../records/33/33d48a3f1858d94a1c779518810850298930f60ea6236b83fbac3d95c5c381e1.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-01`
+- [Orange B 02 · Synthetic fibre raw material](../records/f3/f3f02dc96dc31b40fd80f82c734bcf184c175f69e7df3301721352bc44bfee58.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-02`
+- [Orange B 03 · Glass factory](../records/3f/3f18a741c05f46efac93bc3ec67602cc6d0b25bb45c706991daee49343d881e5.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-03`
+- [Orange B 04 · Life-saving drugs, formulation only](../records/4f/4f5656ebb0250d61bfabf01717f9fab50ce8f2b04673d5c7e57fc6583fb7fc3e.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-04`
+- [Orange B 05 · Edible oil](../records/57/579e5af5da91a5dd8106f14b49848462235678a702a8d4418b3aa2a67c03205d.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-05`
+- [Orange B 06 · Tar](../records/16/1690eda1e97cee274dc47c88d2d9385cb6ddb9f5b1fd7fec8331ef7056152fbe.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-06`
+- [Orange B 07 · Jute mill](../records/79/797a4d4c25790d6651712d356a579211855ee3aa8085caefdb816e1536a58e30.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-07`
+- [Orange B 08 · Hotel, multistorey commercial building and apartment building](../records/3e/3e39c88bd0ac6b20c8e5c1f853c20c116e7072f6c15e9a18283542b7cdd05c93.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-08`
+- [Orange B 09 · Casting](../records/a4/a47ea18b3cefc881a14d9a5d5323c9b78067fe93fb267e509c19de8dc8e21613.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-09`
+- [Orange B 10 · Aluminium goods](../records/7f/7f1b7c51cdfb3be0cc0dea178b55db21aa05a4ca4e02a3cc9732930625cd91ac.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-10`
+- [Orange B 11 · Adhesives, excluding animal glue](../records/59/59709798cebfee0567bc842dfdf890e8280fe1ee506d3528b2caaffccb50674c.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-11`
+- [Orange B 12 · Bricks and tiles](../records/60/6003dc1d983967202402404acff0a4e35e5ca6c0c048345328151778e762900f.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-12`
+- [Orange B 13 · Lime](../records/17/170972e623b4f2450819d3e83d819e6d49459a02d89fb1e95776f4b0e9823eb1.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-13`
+- [Orange B 14 · Plastic goods](../records/fa/fa734a93c4f55ebb536cb5aeee077abb7fabf2602be92b6a8acea4ef32c065b5.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-14`
+- [Orange B 15 · Bottled drinking water, soft carbonated beverages and bottling](../records/e5/e5f72c739e92697eb5ecacd95401d72347f086aefa529b283486cd7e359f3681.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-15`
+- [Orange B 16 · Galvanising](../records/f5/f5b8fee8be2eacc8a8d51a158ac4f82ff84c3eda76d32f6ced7b4c026e99eb80.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-16`
+- [Orange B 17 · Perfume and cosmetics](../records/d4/d48f9215b7197c7199e8b1f5b7b3c9acc9cef552eb5e9b84eaecacdc3db99e4e.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-17`
+- [Orange B 18 · Large flour mill](../records/7c/7c696dcb34811533558d96a55104c866e9ba78ee209ec7ae750992df52d9893b.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-18`
+- [Orange B 19 · Carbon rod](../records/c0/c0c1060ec222df86d805788e6231ee3060f2404e30ca691a247640637ca4cc9b.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-19`
+- [Orange B 20 · Stone crushing, cutting and grinding](../records/eb/ebb408d70359fed0ee0b058b545a54019cce70913cf5c81828d32f6495173693.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-20`
+- [Orange B 21 · Fish, meat and food processing](../records/12/1245a94baafebb2cb62e41925792874d953b2903c3dc3c1818549ab6945c31e1.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-21`
+- [Orange B 22 · Printing and writing ink](../records/91/91e7c61a3144e4267c2e478f184f6d223c0bcb6c4f838de67c3940a9036c1cea.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-22`
+- [Orange B 23 · Animal feed](../records/a7/a79016135a3752a1b3775d443bee7872071cc6ea7c9db1c0572b4ff8500cba83.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-23`
+- [Orange B 24 · Ice cream](../records/6b/6b252d0ae8108aff609cb3bb7762350c819ac014613336ffc1331e525edb1cdc.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-24`
+- [Orange B 25 · Clinics and pathology laboratories](../records/84/845d9160b4ddbe28101646006b1e45cf4e1283b2ede7d7f7e04c49a7bc80adb3.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-25`
+- [Orange B 26 · Earthenware, porcelain and ceramic sanitary ware](../records/ef/ef540ac51299e34826031099f926de2c25dda813d2ab487fb2b9267339c3f497.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-26`
+- [Orange B 27 · Shrimp processing](../records/87/87fc5eb24000c8bddb03dff9dd2b60ca85c4932f654b74676c09007252e74692.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-27`
+- [Orange B 28 · Water treatment plant](../records/10/107ae9dc8ba897d57749b3c28c5637fefc3916309d0aa794e2d3f8852e881b42.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-28`
+- [Orange B 29 · Metal goods, utensils and cutlery](../records/25/25d93db6eb23748e63acd83851a4f5f9446859bfa73fd40b5d2294714aaa31fa.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-29`
+- [Orange B 30 · Sodium silicate](../records/59/59d4240a8ff7b7b2965ffd9ee18d014784260f37f8df3c96083bd7b1853b5aeb.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-30`
+- [Orange B 31 · Matches](../records/19/19e801b185cdaf187987eb0a4f53ee1dc2b24c182c9415b180b585cb2b65fd45.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-31`
+- [Orange B 32 · Starch and glucose](../records/58/58d5dc5c1b7ba8c6a510b679b55a599ac98d9240289cacfebd66fcb5c9ac156f.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-32`
+- [Orange B 33 · Cattle feed](../records/04/04548cf199817c574179787349ba9aec73e013132854efb43fa29acd0fce2ebd.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-33`
+- [Orange B 34 · Automatic rice mill](../records/8d/8d25d39707de2570f76a063a831504c3eeec95f003fc4f59e0a9740b2c370370.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-34`
+- [Orange B 35 · Motor vehicle assembly](../records/0e/0e55cab837421a9d0a3a43afacc28c7c1db1ec03f3754d052a3c1c590e0d21ef.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-35`
+- [Orange B 36 · Wooden boat manufacture](../records/81/81ec40de17277d64c338b8beb8e151511db5a6f718fccd5148135039befcca98.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-36`
+- [Orange B 37 · Photography related to making motion picture and X-ray film](../records/0e/0ec56499e71d36e16d01f8fccaae8e36386b32acfdf76037391f1ad5382c7dc6.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-37`

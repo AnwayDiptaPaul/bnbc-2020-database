@@ -1,0 +1,31 @@
+- [1 · Title and Commencement.(1) This Code may be called the Bangladesh](../records/08/084c27a54bce7343e8c8c2bd036851d3018a4c9428c7631b9bc1a00ca5bcfd31.json) · PDF 3
+- [1(1) · Title and Commencement §1(1)](../records/08/08128b491dedb66e8aeae9ef7f7e42020871f0695c14db7684fac7d5e63f97ee.json) · PDF 3
+- [1(2) · Title and Commencement §1(2)](../records/98/98a1e5909be1bbdbbccb950d838f2e3dce9f0780a88bc353738c3413ccb93ca4.json) · PDF 3
+- [2 · Purpose.(1) The purpose of this Code is to establish minimum standards for](../records/ac/aca05317aa2460dcecebbd41cd91716e11669d19f556ba5c28169e143b19d275.json) · PDF 3
+- [2(1) · Purpose §2(1)](../records/bb/bbcde88f36777bfacef4e31dcf4559965dd72d62c4983a3c3f3fef16fb2455b3.json) · PDF 3
+- [2(2) · Purpose §2(2)](../records/67/67273f8019ffa8521e8fb6acf2f10530617844b0fb79988e3a0c1551669ab977.json) · PDF 3
+- [2(3) · Purpose §2(3)](../records/3c/3cf22e29c2ce2cf39298078eb8d792711c51aa7591ddbe85eb639d8fd4a42fc2.json) · PDF 4
+- [3 · Scope.(1) The provisions of this Code shall apply to the design, construction,](../records/fc/fc826cabea43abe3fe18acf3446f0e4eb0e41a90b994b84db4d57d06615bdd56.json) · PDF 4
+- [3(1) · Scope §3(1)](../records/60/60e8b779d788a9698bd219295486cc238e6df9cf83219b7aa7edbee858f69e0d.json) · PDF 4
+- [3(2) · Scope §3(2)](../records/ab/ab0f6d53b73de84443be24225645e97e584dfb78b3b5c21f95c413e4dcbda562.json) · PDF 4
+- [3(3) · Scope §3(3)](../records/3c/3c9446607265105e78058a273a6b649b0450e8ff5cf571ba340d75127e9b23f0.json) · PDF 4
+- [3(4) · Scope §3(4)](../records/b6/b66d83bf9d33b48ff280e110c647378c0ecac153d04ef864c2064316252b8f75.json) · PDF 4
+- [3(5) · Scope §3(5)](../records/6c/6c7ad45aa2cbd8e236b30f6d10b048590703d20675ea96a757ff9b927f4392af.json) · PDF 4
+- [3(6) · Scope §3(6)](../records/ef/efaf18478be0b3701735f25aee79bbcc668308e84439379a9e7b00cb3998ae59.json) · PDF 4
+- [3(7) · Scope §3(7)](../records/48/4822464be5acf98f48b5ab3efa8f2c3b63773e8fb5228b33519fce43ab64c0af.json) · PDF 4
+- [3(8) · Scope §3(8)](../records/28/2859ae3069745d5170a3e6bdbb9357ab1ad1d2408de4d73fa03fe9d507bcb9e2.json) · PDF 4
+- [4 · Existing buildings.(1) Buildings which are in existence on the date of](../records/07/07137b98ccc326a1537f7ae179e4c1a0aaaad5d8f916bf01a069159d9a352339.json) · PDF 4
+- [4(1) · Existing buildings §4(1)](../records/dd/ddcb932fc9c43b5c3ac521fdd7757fb3b379ce9b0effb23d05bc7c41b6801012.json) · PDF 4
+- [4(2) · Existing buildings §4(2)](../records/5e/5e07be2d9c8b28283049ba5a4f14b551bec8eef4e9f1b33d96d1709edb61ea43.json) · PDF 5
+- [4(3) · Existing buildings §4(3)](../records/cf/cf938c21cc9907ca6c77406e1e84fb383be22dabf8f1b4622ff7477e1f0eb634.json) · PDF 5
+- [4(4) · Existing buildings §4(4)](../records/2a/2aa15dddda5c5833da089317c88e7eb5fe23a1dd181c2260e5a07a7ad3c5e354.json) · PDF 5
+- [4(5) · Existing buildings §4(5)](../records/25/2529529355dda19eba6b896be200affd72f8df4f24f7bb7e75296ac9a649be03.json) · PDF 5
+- [4(6) · Existing buildings §4(6)](../records/63/63b6f10fa47f8bca9ec9361de805f12a6f0ab717d1d60b7cb6f7993d3dbed86a.json) · PDF 5
+- [5 · Historic or architecturally valuable buildings.A building or structure which](../records/ba/baf71a7470988a8ea89fb6a23779540e9f0d31f02b46cd17b6b9bed58baad0c7.json) · PDF 5
+- [5(a) · Historic or architecturally valuable buildings §5(a)](../records/7c/7c13ab1ac1d185a8808086e67dd1951ea60c08d03f5e24c570732c4449e1c642.json) · PDF 5
+- [5(b) · Historic or architecturally valuable buildings §5(b)](../records/e4/e48b8a8c792e6a5c8d824cf495b408de0c5826383f1ff9d3bcb8dec380009b6d.json) · PDF 5
+- [5(c) · Historic or architecturally valuable buildings §5(c)](../records/58/5800a688c2bed84ab33ba550587074757dc8b5f5219714dc8d1290fb7d5b24e4.json) · PDF 5
+- [6 · Definitions.In this Code, unless there is anything repugnant in the subject or](../records/15/158c26c6a3cbcee9c6625f665aec85cd34c3440355a6f154a402dd4ac50c4819.json) · PDF 6
+- [7 · Abbreviations of names and words.(1) Names of institutions, organizations](../records/f8/f89d1e2f7f33d54f740700dbf662cb2e3270d591a3c9d50b5670b08dedb27f3c.json) · PDF 11
+- [7(1) · Abbreviations of names and words §7(1)](../records/20/200228e1aa53be1bbac84067d99317b52f61cbf473019cb8faa5307a960aa6d3.json) · PDF 11
+- [7(2) · Abbreviations of names and words §7(2)](../records/14/14684fd59617cfbd68e93a8d845c7da29bc52fdc2046e869dbe0caff9bb46474.json) · PDF 13

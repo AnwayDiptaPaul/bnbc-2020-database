@@ -1,0 +1,42 @@
+# terms-and-abbreviations
+
+- [STIFFNESS](../records/94/949a1d563d2bd81a31159ae6577726f8777a6cb39c0ffa35dd4dad76c12d6a1e.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:stiffness:pdf-0763-line-0012`
+- [Storage Density](../records/18/1801277e7ccc3e6e844baf2c8c475542d7199e0cae35b795196b223d4a5cf45b.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:storage-density:pdf-0011-line-0023`
+- [STOREY](../records/9f/9f4670e926df61cdb09b3dfc100842c24c638ad606f917fa2b068aef54708fe1.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:storey`
+- [STOREY](../records/5d/5dee5d3f3078f2a003422e937fc05b72dc0684c37bcd0edddab12f3b8bbcc6e3.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:storey:pdf-0054-line-0006`
+- [STOREY](../records/91/91a832fbdb97a9a4fdbc18e1da81b292328edb08b83688a93a998e5e53ca9f42.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:storey:pdf-0256-line-0008`
+- [STOREY DRIFT](../records/09/09050a6563f4eb36a0d7ed138cedcb2ac4da00d320f3ddb83a022484e62fc410.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:storey-drift:pdf-0054-line-0008`
+- [STOREY SHEAR](../records/92/92520052a7bffafcc6ac24cf7b819129d1d17fda1264aa3cb17d05efbaf28bd5.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:storey-shear:pdf-0054-line-0010`
+- [STOREY, FIRST](../records/93/93661e08db116228419cd9b29a5eacce5471436c0926d33c17c0122fad909855.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:storey-first`
+- [STOREYS FOR SPECIFIC USE](../records/74/748bbc559b54558a5da301f0d82b247ccbce6eefe653ff142228000dc6fa13cb.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:storeys-for-specific-use:pdf-0256-line-0012`
+- [STRAIN COMPATIBILITY METHOD](../records/07/07ca1e5bf1d01db75104dfbaa190730b2ceb205ea9b216daeb142f95728a9e29.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:strain-compatibility-method:pdf-0763-line-0016`
+- [STREET](../records/f1/f111f5709db07dd9f0395700b58faf08554fb0d56d900874b6e97dc11af6e4f8.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:street`
+- [Street Floor Level](../records/13/1388b77bc640bccea18bd973d9810dc3835fa33da590febdfbdf3deb431cb15b.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:street-floor-level:pdf-0012-line-0002`
+- [STREET LEVEL](../records/8c/8c1078d467fa065201fc43c74f2c258b67949378917657e557acad4f8e4691db.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:street-level`
+- [STREET LINE](../records/23/236bb2e4b7b6deb72e1b12842f1fe1a2644b13b01bae1589378e5e5c69053cd8.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:street-line`
+- [Street Or Road](../records/10/10abe0bfccb8266ad88d2798fe682e22bcabed2b542eafd98f93b0b2394b71ee.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:street-or-road:pdf-0011-line-0030`
+- [Street Or Road Width](../records/e5/e50464d576069797f543ba6c3368af57a45c39fd4077e7dc3674f3a3e89e04e5.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:street-or-road-width:pdf-0011-line-0036`
+- [STRENGTH](../records/60/604e06e59f9a059f1a8c5b7628ba84b4fe1c0513585516b0eb9120171c4b9960.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:strength:pdf-0054-line-0011`
+- [STRENGTH DESIGN METHOD](../records/f1/f1e37d12005b92c3b1d96be730c4f747bad39acc7f4c3a0510969279a1365811.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:strength-design-method:pdf-0054-line-0013`
+- [STRENGTH LIMIT STATE](../records/3b/3b4a81849b0d7298827899c12444bb3e4997daeb9b8d6d6f7ef5d4be3e70de17.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:strength-limit-state:pdf-0763-line-0020`
+- [STRESS](../records/c8/c8c10b630f556b275afd1c1121825ca0fb6df467675a2222ab6150e9b70cf35a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:stress:pdf-0763-line-0023`
+- [STRESS CONCENTRATION](../records/96/96b8e6b85a6ebf8077d957315ee710d11ff71fd963f861be5751e88bb2c7d942.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:stress-concentration:pdf-0763-line-0025`
+- [STRONG AXIS](../records/d0/d05daf1ec4e63924a2a93ec595a8894bbb28c591650ecd4b0beb416ba9febae9.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:strong-axis:pdf-0763-line-0029`
+- [STRUCTURAL ANALYSIS](../records/b0/b04c3348b23e2785de1f15a6eaeabc1611ddd46377e667be8c4f765727b70fed.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:structural-analysis:pdf-0763-line-0030`
+- [STRUCTURAL COMPONENT](../records/66/66994db9bb89a2bc6b62ba1f3f5a3dd936a0faaa1203448d0eeab1d6ea8669fc.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:structural-component:pdf-0763-line-0033`
+- [Structural Frame](../records/1f/1f34abaee357810b1e90a194b64d4c15ca82c82bebea6fa103462d5d88021733.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:structural-frame:pdf-0012-line-0006`
+- [STRUCTURAL STEEL](../records/7a/7ae5d97f0afb5b15850c1f16e276704f97a0370a946beef6b3bd2275d2314f56.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:structural-steel:pdf-0763-line-0035`
+- [STRUCTURAL SYSTEM](../records/42/42bf1793caf283d2d7f3a3059761bd4216ce295cebe9b1949f079ad9e131a471.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:structural-system:pdf-0763-line-0036`
+- [SUBSIDIARY STOREY](../records/27/2765c8fa23f6194c21d1b8e57089ac195c086d649b45030756f6deb552f755c0.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:subsidiary-storey:pdf-0256-line-0016`
+- [SUPERVISOR, CONSTRUCTION](../records/05/056a40cda133fa61eecb3ffe0577facefa0f92b16a99a90e790a67c0cd734588.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:supervisor-construction`
+- [Surge Prone Area](../records/4a/4addbc97a29a2a121bdaaf44f3aeaf15cebe258f54784dc4e61afcf27c96b316.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:surge-prone-area:pdf-0012-line-0010`
+- [SUSPENSION ROPES (LIFT)](../records/b2/b23604eb35bbf586411ed05d0ebaf1399d456e5d4ed4ea5b683e376d75dc7a17.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:suspension-ropes-lift:pdf-0256-line-0018`
+- [T-CONNECTION](../records/30/30376a812f4ca2577dfd7552962dcf9f7ecde6aa90d84cb37b2e51fe333d9277.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:t-connection:pdf-0764-line-0007`
+- [Tall Structure](../records/84/84316831020331c458a7775190a9ac6a62091514ad9d77b08fc40886c0a7d109.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:tall-structure:pdf-0012-line-0012`
+- [TARGET DISPLACEMENT](../records/63/6380886a547f1ac323cb633e768964f1746203c07f3a676a6593975cd235fbf3.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:target-displacement:pdf-0054-line-0018`
+- [TENSILE RUPTURE](../records/b8/b863d1de124215a5b36237f207fdd417a2bc64dd942a15f85973ec0ef8f0f523.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:tensile-rupture:pdf-0764-line-0012`
+- [TENSILE STRENGTH (OF MATERIAL)](../records/bd/bd389f55c22e4ef7065aa262fcec8bea801abe945b4b8bdf8a916b6f395b6d29.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:tensile-strength-of-material:pdf-0764-line-0013`
+- [TENSILE STRENGTH (OF MEMBER)](../records/72/72d893be1a24c68257227f732cc5051283c8902227ab47893a3890f2b08cefd8.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:tensile-strength-of-member:pdf-0764-line-0015`
+- [TENSILE YIELDING](../records/48/480a737da3b6325fee3b337da6f7a2a985711208213086b48e40fcbe2a535e57.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:tensile-yielding:pdf-0764-line-0017`
+- [TENSION AND SHEAR RUPTURE](../records/9b/9b90fe07dc51b8a815ba61eea757ad1cbeb196b65e353d00f26f189970f61f65.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:tension-and-shear-rupture:pdf-0764-line-0018`
+- [TENSION FIELD ACTION](../records/1a/1a6943f177ca021c74a46525cde7fada1a0d192ee1f641f54f6232a5dc1a2f47.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:tension-field-action:pdf-0764-line-0020`

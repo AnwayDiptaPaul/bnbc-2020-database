@@ -1,0 +1,206 @@
+{
+  "bbox": [
+    126.0009,
+    540.3505,
+    173.62565,
+    550.9105
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "standalone_label_requires_review",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 24,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:4.5.6:at:pdf-0361-line-0024-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "4.5.6",
+  "official_reference_id": "bnbc:2020:p06:table:4.5.6",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 361,
+  "raw_line_sha256": "4f13ee7a040787f2d630c7c29062023049e22d5d4ff395af5f7452c11f40fb07",
+  "raw_page": "raw/part-06/page-0361.json",
+  "raw_page_sha256": "c83cbdd6d499370d5c3c69e8052d398a78b53ffcfe1a2953be0b25148d298869",
+  "raw_text": "Table 4.5.6",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p0361-l0024-ef113b5a36a2.png",
+    "pdf_page": 361,
+    "pixel_bbox": [
+      361,
+      1567,
+      1506,
+      1673
+    ],
+    "pixels": [
+      1145,
+      106
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "4f4168d3ea2c1f3a09139cf92408d004d97d890883e18c8bc184d14899735f37",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    522.3505,
+    501.84,
+    557.3905
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:4:clause:4.5.4"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        126.0009,
+        526.4305,
+        147.10092,
+        536.9905
+      ],
+      "text": "4.5.4"
+    },
+    {
+      "bbox": [
+        162.00137,
+        526.4305,
+        178.44117,
+        536.9905
+      ],
+      "text": "The"
+    },
+    {
+      "bbox": [
+        185.64126,
+        526.4305,
+        202.56076,
+        536.9905
+      ],
+      "text": "safe"
+    },
+    {
+      "bbox": [
+        209.76085,
+        526.4305,
+        244.79104,
+        536.9905
+      ],
+      "text": "working"
+    },
+    {
+      "bbox": [
+        252.00121,
+        526.4305,
+        284.06089,
+        536.9905
+      ],
+      "text": "stresses"
+    },
+    {
+      "bbox": [
+        291.24092,
+        526.4305,
+        303.51082,
+        536.9905
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        310.68108,
+        526.4305,
+        321.23109,
+        536.9905
+      ],
+      "text": "18"
+    },
+    {
+      "bbox": [
+        328.44126,
+        526.4305,
+        358.82051,
+        536.9905
+      ],
+      "text": "species"
+    },
+    {
+      "bbox": [
+        366.00064,
+        526.4305,
+        374.79039,
+        536.9905
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        381.95564,
+        526.4305,
+        420.02105,
+        536.9905
+      ],
+      "text": "bamboos"
+    },
+    {
+      "bbox": [
+        427.20118,
+        526.4305,
+        440.04069,
+        536.9905
+      ],
+      "text": "are"
+    },
+    {
+      "bbox": [
+        447.24069,
+        526.4305,
+        470.51051,
+        536.9905
+      ],
+      "text": "given"
+    },
+    {
+      "bbox": [
+        477.72428,
+        526.4305,
+        485.87434,
+        536.9905
+      ],
+      "text": "in"
+    },
+    {
+      "bbox": [
+        126.0009,
+        540.3505,
+        150.00562,
+        550.9105
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.64061,
+        540.3505,
+        173.62565,
+        550.9105
+      ],
+      "text": "4.5.6"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

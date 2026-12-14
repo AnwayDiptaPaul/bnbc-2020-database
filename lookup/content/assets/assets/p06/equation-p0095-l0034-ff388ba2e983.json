@@ -1,0 +1,123 @@
+{
+  "bbox": [
+    197.99827,
+    647.56042,
+    450.04863,
+    658.12042
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 34,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.29:at:pdf-0095-line-0034",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.29",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.29",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 95,
+  "raw_line_sha256": "13c506542afbc19c6bd0fe4765ccfe5766f1890974ce0165453cc4c66844d378",
+  "raw_page": "raw/part-06/page-0095.json",
+  "raw_page_sha256": "0767e7afa0a0ec445ac980e1e53b8d478e87e25fc8b0d161e59990c817903b70",
+  "raw_text": "& 5X3,(cid:30)(cid:25)(cid:1)(cid:26) (kN) (6.2.29)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        161.99683,
+        557.08042,
+        485.95979,
+        567.64042
+      ],
+      "line": 29,
+      "text": "(cid:30) 5 Net pressure coefficient determined from Figures 6.2.19(a) to"
+    },
+    {
+      "bbox": [
+        191.99971,
+        571.60042,
+        235.20068,
+        582.16042
+      ],
+      "line": 30,
+      "text": "6.2.19(c)."
+    },
+    {
+      "bbox": [
+        126.11953,
+        592.24042,
+        443.25817,
+        602.80042
+      ],
+      "line": 31,
+      "text": "2.4.13 Design Wind Loads on Solid Free Standing Walls and Solid Signs"
+    },
+    {
+      "bbox": [
+        125.99976,
+        612.52042,
+        486.10701,
+        623.08042
+      ],
+      "line": 32,
+      "text": "The design wind force for solid freestanding walls and solid signs shall be"
+    },
+    {
+      "bbox": [
+        125.99733,
+        627.04042,
+        293.77939,
+        637.60042
+      ],
+      "line": 33,
+      "text": "determined by the following formula:"
+    },
+    {
+      "bbox": [
+        197.99827,
+        647.56042,
+        450.04863,
+        658.12042
+      ],
+      "line": 34,
+      "text": "& 5X3,(cid:30)(cid:25)(cid:1)(cid:26) (kN) (6.2.29)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0095-l0034-ff388ba2e983.png",
+    "pdf_page": 95,
+    "pixel_bbox": [
+      367,
+      1870,
+      1506,
+      1973
+    ],
+    "pixels": [
+      1139,
+      103
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "6d3c5ea56022091c1055deb97716b6b5a2bd5708b8fc825e417d4fe2ca1ac9c6",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    623.56042,
+    501.84,
+    657.36
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.4.13"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,42 @@
+# terms-and-abbreviations
+
+- [RAMP](../records/21/2123fcd100c74e7c20423f7a5b34c732d7d50d247fda1d90b39ed35bdc4457d9.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:ramp:1`
+- [REGULATORY SIGN](../records/7c/7c687fcf34d31a6141e6e23796823658373047558883723cee1c6d59d4c08b6d.json) · `bnbc:2020:p10:chapter:1:clause:1.2:definition:regulatory-sign:pdf-0004-line-0027`
+- [REINFORCED MASONRY](../records/71/71e5019c2624f3d5978e3bcf164c27fea8a5eb24915473ed4c337553708de89f.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:reinforced-masonry:pdf-0005-line-0007`
+- [REINFORCEMENT](../records/96/96ea7734fa57e7a8341db706ff66477e21ae6fd633922131ca92216e5475c600.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:reinforcement:pdf-0005-line-0009`
+- [REINFORCEMENT, DEFORMED](../records/31/31e61a0477645cb4a315613276f42e701272a73f46abcfcdd629bb32c380b83b.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:reinforcement-deformed:pdf-0005-line-0012`
+- [REINFORCEMENT, PLAIN](../records/d4/d4a8558fee23c2754712dea1ffd7756a5aa7d029ca6c40b0a423e8a00f311db6.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:reinforcement-plain:pdf-0005-line-0014`
+- [REINFORCEMENT, SPIRAL](../records/3b/3bdfaeb56bacb5aefd103f69549f9cd87bd016db305827fa4c58de6bdbf6617a.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:reinforcement-spiral:pdf-0005-line-0016`
+- [REQUIRED STRENGTH*](../records/51/51e34c12b7349d71b2a5258603eb7e13469e760f8235535ed745f6adb1adc201.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:required-strength:pdf-0760-line-0002`
+- [ROOF REFUGE AREA](../records/b6/b6f80c9868173d069aa18b15eb37b74c07fe2d0c522d226929b08e645c219c0f.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:roof-refuge-area:1`
+- [ROOF SIGN](../records/7c/7cb844022a477479af9f69f491baa6596d8eb2c608dd87e7308a515294986ddf.json) · `bnbc:2020:p10:chapter:1:clause:1.3:definition:roof-sign:pdf-0005-line-0031`
+- [SALVAGE](../records/7c/7c15a351063650d71090c614060ea1c075c47cc0f75ecca65b2ef1269d70cb39.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:salvage:pdf-0006-line-0023`
+- [SCAFFOLD](../records/c1/c110301dd64ff503532eabd8c21214fc8967dbbdd90473a2aa907ff631a71c1b.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:scaffold:pdf-0006-line-0025`
+- [SCAFFOLD](../records/9c/9c3297d4f7932f6056b46e3c010ff4ed3110d9c20cd93c03652b6fd248f932ea.json) · `bnbc:2020:p07:chapter:3:clause:3.2:definition:scaffold:pdf-0045-line-0024`
+- [SDB](../records/bd/bdce577607e024df1ad47e1c19c7abd4b22b2227847de598e73e3d428e366f2a.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:sdb:pdf-0012-line-0030`
+- [SERVICE](../records/12/128829d411b9d502f7fa5427cf802d2a01fa69dc5d9a31cce682398b466c2faf.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:service:pdf-0012-line-0032`
+- [SHOTFIRER](../records/c5/c55baf53a86b5925a5892eae46019c063a580b1bffd66ec3d48524c98a78b841.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:shotfirer:pdf-0006-line-0028`
+- [Site](../records/79/79109936381484609b2aa7d94a96043102d123663cad0c46fb8a420d2bdf3aea.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:site:pdf-0011-line-0010`
+- [SMOKE DETECTOR](../records/51/513c602c3a30ffcf177671e2f96b2ee780687a4801361be5fd00689acd3d7620.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:smoke-detector:1`
+- [STIRRUP](../records/cc/cc8f16be2f2abcdad6af1790470952a0e1e2d681978c966f34a90b9647062a66.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:stirrup:pdf-0005-line-0018`
+- [STRUCTURAL GLUED LAMINATED TIMBER](../records/7b/7bd41f366fdb4d1b2ada4265daeddb666e619495734c2dbd1689c49eb774470c.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:structural-glued-laminated-timber:pdf-0005-line-0025`
+- [SUB CIRCUIT, FINAL CIRCUIT](../records/0c/0c1e38e06b843fbcb94f84942d67135782956d0dd21082586a0053e0a9fe1a6c.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:sub-circuit-final-circuit:pdf-0009-line-0030`
+- [SWITCH](../records/b7/b7c9fed6a38110d14d3a8ad81a002ab7329a465520dde89edf97ffeae625d647.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:switch:pdf-0013-line-0002`
+- [SWITCHBOARD](../records/87/877ae57cbffc7466fc7409f956abd3569b7f048f6eec60f241c91d33d9b03aa7.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:switchboard:pdf-0013-line-0006`
+- [SWITCHGEAR](../records/84/846fb30ae78d17a3de255930ae0f8868a73c8491ece1c7559e666f33eaf88c38.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:switchgear:pdf-0013-line-0009`
+- [TEMPORARY SIGN](../records/fd/fddb0c0a9e727c06738da169737f50a412c2e09da6f6d8d4371a13a6ba7b3bab.json) · `bnbc:2020:p10:chapter:1:clause:1.3:definition:temporary-sign:pdf-0005-line-0033`
+- [TENDON](../records/c4/c4cd2cc8524be05b924713b0361d31e14f69abce212bf4894c3e69a8b039c25a.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:tendon:pdf-0005-line-0029`
+- [TIE](../records/83/831ef29e63a0098015d99a90168fdddff309fcca58a334a0eb7cf9468a646127.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:tie:pdf-0005-line-0031`
+- [TOE BOARD](../records/51/5137d742a76df12b29313021c2824038e3eac90c1efd1ca8c1e6eb04f6d65307.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:toe-board:pdf-0006-line-0029`
+- [TOE BOARD](../records/9c/9cea26de61a444a5f5a95b2321101dcc5ff0b95a18688442522d578b50f90cf4.json) · `bnbc:2020:p07:chapter:3:clause:3.2:definition:toe-board:pdf-0045-line-0028`
+- [TRAVEL DISTANCE](../records/85/85e3e8ef5c32e953afa0127b2ed3e935bfdd14d215ab262205981c1a8d89b6d8.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:travel-distance:1`
+- [TRAVEL PATH](../records/26/264b1f8658724d3eaf71ebd49e7e6a543ad6a09c404ad27caaf9f94b0f82e41a.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:travel-path:1`
+- [Universal Accessibility](../records/d2/d27aa6100998873040d69a3be2d4ad71f8fc812101243fb456389a98479fbc48.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:universal-accessibility:pdf-0012-line-0020`
+- [VENT, FIRE](../records/7e/7edff2dc9870e609d96550dddc3673e59444427ae5200575b44cabfb05620cb1.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:vent-fire:1`
+- [VENTILATION](../records/4c/4cf939599cb837b04b4989ba1a635c2aa8da83505b567694b6e53d425356ec6d.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:ventilation:1`
+- [VESTIBULE](../records/e1/e12662cbbb2605df068d645627596a12476cdcfe465dd2de6a58910bd2457a20.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:vestibule:1`
+- [WALL HOLE](../records/42/42bba7070618eb82d65d042205acd17cc5298be62a1293a99468ae5239752e5a.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:wall-hole:pdf-0006-line-0032`
+- [WALL HOLE](../records/9b/9b59536fe281c3c0e4d7423fbd36d57bc027ea65b0e1aeb310cc16ff1607e5b2.json) · `bnbc:2020:p07:chapter:3:clause:3.2:definition:wall-hole:pdf-0045-line-0031`
+- [WALL OPENING](../records/6c/6cd0c76d2a35aac060cf70d9bb2622fc97336de9fa782ec273864608b665ca54.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:wall-opening:pdf-0006-line-0034`
+- [WALL OPENING](../records/02/02dc432f2bafe89710182ed1f15de3bcc09018605bab9f21d0233325b1f5c7bf.json) · `bnbc:2020:p07:chapter:3:clause:3.2:definition:wall-opening:pdf-0045-line-0033`
+- [WALL SIGN](../records/79/792a434f285aa7b9834d3cf3809f8c4a5ba70949074a7cb4ce0f14dba5f427a3.json) · `bnbc:2020:p10:chapter:1:clause:1.3:definition:wall-sign:pdf-0005-line-0041`

@@ -1,0 +1,1 @@
+- [Orange B 71 · Power transmission line above 50 km](../../../records/29/2905ab49bb41e47f68ec34cfc37856129408a241e22ff4a6a0a58afdf57208dd.json) · PDF 478

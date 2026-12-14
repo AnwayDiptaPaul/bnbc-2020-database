@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    221.63984,
+    635.01318,
+    388.93212,
+    644.97318
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 7,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.1.3:at:pdf-0021-line-0007-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.1.3",
+  "official_reference_id": "bnbc:2020:p03:figure:3.1.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 21,
+  "raw_line_sha256": "99e9435862be3f09ed75fcb52a23b0ca03336df6d1d0822bec57513e5dfcd16b",
+  "raw_page": "raw/part-03/page-0021.json",
+  "raw_page_sha256": "a6bbfe7d990333badd020a4e40fe11d913f776571a6cf9f564976240d984a49b",
+  "raw_text": "Figure 3.1.3 Restrictions for corner-plots",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0021-l0007-1d26f0775172.png",
+    "pdf_page": 21,
+    "pixel_bbox": [
+      507,
+      1482,
+      1393,
+      1935
+    ],
+    "pixels": [
+      886,
+      453
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "1b2f3f95394d9b064bdc57eb55b2cb16c482f5b01b3c62b8fce4308a34720ca1",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    169.32,
+    494.28,
+    464.04,
+    644.97318
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:chapter:1:clause:1.8.9.2"
+  ],
+  "text_offset": 0
+}

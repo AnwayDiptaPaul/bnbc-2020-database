@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    137.75979,
+    631.6615,
+    472.73771,
+    641.6215
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 4,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.F.4(a):at:pdf-1193-line-0004-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.F.4(a)",
+  "official_reference_id": "bnbc:2020:p06:figure:6.F.4(a)",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": "a",
+  "part": 6,
+  "pdf_page": 1193,
+  "raw_line_sha256": "8790f0d04c7befd7de39422d3164746d38606ebd1231eb8ed66c640352724e1a",
+  "raw_page": "raw/part-06/page-1193.json",
+  "raw_page_sha256": "1acbea0754aaf80f2e2ac074df9f12d4ab56c17ce10ee416d1a8f437f8cd1294",
+  "raw_text": "Figure 6.F.4 (a) Driving system components; (b) Positioning of the components",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1193-l0004-ab5be38a2d48.png",
+    "pdf_page": 1193,
+    "pixel_bbox": [
+      413,
+      1251,
+      1438,
+      1925
+    ],
+    "pixels": [
+      1025,
+      674
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "62dd9950207aa6e3bbb4d70600b5bdc8e716853fdc3f90bc851b722861084d1e",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    137.75979,
+    417.0,
+    479.28,
+    641.6215
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:F:clause:F.6"
+  ],
+  "text_offset": 0
+}

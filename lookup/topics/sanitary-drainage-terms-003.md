@@ -1,0 +1,24 @@
+# sanitary-drainage-terms
+
+- [SANITARY SEWER](../records/c8/c8e9d59fd391ebf55c591a7625f1c4cc147fdad0d476b7a620b69b735c5585ce.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:sanitary-sewer:pdf-0350-line-0025`
+- [SEPTIC TANK](../records/90/9021e43319adfb001fa393fea7e7685798efc1e109a50ce86dfd3013ff212615.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:septic-tank:pdf-0350-line-0028`
+- [SERVICE LATRINE](../records/02/024c8bacd17ad136e1b1afe41172b05d0d506613367686ea9c338b385b4d4c32.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:service-latrine:pdf-0350-line-0034`
+- [SEWAGE](../records/1c/1c1e1cfa054c889717cdab440edbfae0c56826e0c47ba738b3b7dc8a929d8fc3.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:sewage:pdf-0350-line-0036`
+- [SLUDGE](../records/88/88defda4d5863439be9597d35954545e1038d1739cf809072dd4e7427430fb1f.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:sludge:pdf-0351-line-0004`
+- [SOAK PIT](../records/87/8765703ba1d0256ca7daadae2c75198ece921f0ab23722853e2efaf233a70c7a.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:soak-pit:pdf-0351-line-0006`
+- [SOIL PIPE](../records/a7/a777c36af3721cee637f9cf4dee0752c762525627d0bc3c7a1087f43e3d0a35a.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:soil-pipe:pdf-0351-line-0012`
+- [STACK](../records/db/db5c82e34a9f6177848bef7d35a8acf3291d30829545fb307dd695a52d59e1db.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:stack:pdf-0351-line-0017`
+- [STACK VENT](../records/94/94a4b0fe1bd306065a9ad6872d5a9382ef5cd60e2f4b6403d7e6da54156a3314.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:stack-vent:pdf-0351-line-0019`
+- [STACK VENTING](../records/fb/fb9877fdb320017871ba60a7acab34bcfba703d8d91f7edc1a1d98ab80f77a59.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:stack-venting:pdf-0351-line-0022`
+- [STERILIZER VENT](../records/d0/d0e85271b684b38b0f1920a815a93de6493f2d81f48dc1df166d5a7b7582bbe8.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:sterilizer-vent:pdf-0351-line-0024`
+- [SUBSOIL DRAIN](../records/27/2783014537deb3770ff5d4f6f05e9506ec03f11b2790dd8528bf3eed12cfbc13.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:subsoil-drain:pdf-0351-line-0028`
+- [SULLAGE](../records/55/55e54ed5b2a4fa7e2d72304598f6868fa146dbedf4ba7371a5c443eb1f800985.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:sullage:pdf-0351-line-0030`
+- [SUMP](../records/2e/2ef76410eb7edcde2d49c9e2796b428a5622f9c2c14dd034fa7a88ca9be6baf3.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:sump:pdf-0351-line-0032`
+- [SUPPORTS](../records/b5/b5bac9f2cabc618dd767dcfc9b791e5ba10650c9de6c53beed0edca3600d9f7b.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:supports:pdf-0352-line-0002`
+- [TRAP](../records/52/5272f42fa9a12fe7d5507473feeee739c7b700a64d1c03c2a5c0a2effacc8c73.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:trap:pdf-0352-line-0005`
+- [TRAP SEAL](../records/95/95b533df33e2ee398488e495d5da9211d648a52e2e161298dd3023087dd289c7.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:trap-seal:pdf-0352-line-0009`
+- [VENT STACK](../records/4f/4f1f1c53c9c1c170a8614d4b501998a0bcf5eaa2f7fa6357439820a978fe9099.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:vent-stack:pdf-0352-line-0013`
+- [VENT SYSTEM](../records/95/95e5c801a9f4a3bb482b3f82341a3843254359620bb5ceed122926d8f4165d22.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:vent-system:pdf-0352-line-0016`
+- [VERTICAL PIPE](../records/da/daf2b9b4b8c628e2e1bd88d3c7f4fdeb7c9003886807b776213ea493158e7750.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:vertical-pipe:pdf-0352-line-0020`
+- [WASTE PIPE](../records/5b/5b3b84cb538f7ea1af9a3935fe991327b9ecad178a7d9e8cacb392ca74a6ed82.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:waste-pipe:pdf-0352-line-0023`
+- [YOKE VENT](../records/89/89a23d2675655f730c8664dfc841d9f541aa5e4ba8efa1ca40571e9edc7eea9f.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:yoke-vent:pdf-0352-line-0025`

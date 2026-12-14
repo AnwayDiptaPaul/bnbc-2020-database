@@ -1,0 +1,43 @@
+{
+  "label": "Table 6.12.2",
+  "pdf_page": 1081,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/22/p1081.webp",
+  "columns": [
+    "property",
+    "woven square mesh",
+    "welded square mesh",
+    "hexagonal mesh",
+    "expanded metal mesh",
+    "longitudinal bars"
+  ],
+  "units": "N/mm²",
+  "rows": [
+    [
+      "yield strength",
+      450,
+      450,
+      310,
+      310,
+      410
+    ],
+    [
+      "longitudinal effective modulus",
+      138000,
+      200000,
+      104000,
+      138000,
+      200000
+    ],
+    [
+      "transverse effective modulus",
+      165000,
+      200000,
+      69000,
+      69000,
+      null
+    ]
+  ],
+  "notes": "§12.4.2 uses these design values when test data are unavailable. The adjacent clause caps mesh design yield strength at 690 N/mm².",
+  "verification": "Checked all five reinforcement classes, three properties and the transverse bar dash."
+}

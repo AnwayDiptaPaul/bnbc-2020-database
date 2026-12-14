@@ -1,0 +1,353 @@
+{
+  "bbox": [
+    266.64071,
+    493.3105,
+    450.14135,
+    503.8705
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 33,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.6.50:at:pdf-0455-line-0033",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.6.50",
+  "official_reference_id": "bnbc:2020:p06:equation:6.6.50",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 455,
+  "raw_line_sha256": "faa13dd9f6232d333c80ddaf43901776c263da5b491db98f362f7b30bf629528",
+  "raw_page": "raw/part-06/page-0455.json",
+  "raw_page_sha256": "955b76ceb1cf5104fde5eed45a937f08e97430ce301a5183aa6f30ee72f1183d",
+  "raw_text": "mà (cid:5) ′ (6.6.50)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99965,
+        401.2918,
+        397.9067,
+        411.82479
+      ],
+      "line": 25,
+      "text": "Chapter, except in Sec 6.4.5, shall be as defined in Sec 6.1.8.1."
+    },
+    {
+      "bbox": [
+        249.35982,
+        409.43348,
+        254.81951,
+        419.99348
+      ],
+      "line": 26,
+      "text": "¥"
+    },
+    {
+      "bbox": [
+        125.99965,
+        420.91988,
+        377.50637,
+        431.8648
+      ],
+      "line": 27,
+      "text": "6.4.2.1.1 For members subject to shear and flexure only,"
+    },
+    {
+      "bbox": [
+        239.99964,
+        447.3506,
+        450.14192,
+        457.9106
+      ],
+      "line": 28,
+      "text": "(cid:5) ′ (6.6.49)"
+    },
+    {
+      "bbox": [
+        197.99959,
+        455.51348,
+        259.35679,
+        467.39348
+      ],
+      "line": 29,
+      "text": "’(cid:2) =0.17 (cid:30)(cid:6)"
+    },
+    {
+      "bbox": [
+        261.47975,
+        459.38948,
+        265.29029,
+        466.94948
+      ],
+      "line": 30,
+      "text": "(cid:2)"
+    },
+    {
+      "bbox": [
+        266.0399,
+        455.51338,
+        284.27299,
+        466.07338
+      ],
+      "line": 31,
+      "text": "y^0"
+    },
+    {
+      "bbox": [
+        126.00043,
+        466.87978,
+        362.74735,
+        477.8247
+      ],
+      "line": 32,
+      "text": "6.4.2.1.2 For members subject to axial compression,"
+    },
+    {
+      "bbox": [
+        266.64071,
+        493.3105,
+        450.14135,
+        503.8705
+      ],
+      "line": 33,
+      "text": "mà (cid:5) ′ (6.6.50)"
+    },
+    {
+      "bbox": [
+        198.00037,
+        501.47338,
+        260.2398,
+        512.03338
+      ],
+      "line": 34,
+      "text": "’(cid:2) =0.17(1+"
+    },
+    {
+      "bbox": [
+        262.5599,
+        506.78938,
+        280.3836,
+        514.3681
+      ],
+      "line": 35,
+      "text": "(cid:28)îßÁ"
+    },
+    {
+      "bbox": [
+        283.07766,
+        501.47338,
+        306.75749,
+        513.35338
+      ],
+      "line": 36,
+      "text": ") (cid:30)(cid:6)"
+    },
+    {
+      "bbox": [
+        308.87945,
+        505.34938,
+        312.68999,
+        512.90938
+      ],
+      "line": 37,
+      "text": "(cid:2)"
+    },
+    {
+      "bbox": [
+        313.4399,
+        501.47338,
+        331.67299,
+        512.03338
+      ],
+      "line": 38,
+      "text": "y^0"
+    },
+    {
+      "bbox": [
+        125.9969,
+        513.3717,
+        310.18659,
+        523.9047
+      ],
+      "line": 39,
+      "text": "Quantity shall be expressed in MPa."
+    },
+    {
+      "bbox": [
+        165.35997,
+        521.15338,
+        194.69971,
+        532.07338
+      ],
+      "line": 40,
+      "text": "jk⁄-U"
+    },
+    {
+      "bbox": [
+        125.99889,
+        532.15978,
+        484.68794,
+        543.6937
+      ],
+      "line": 41,
+      "text": "6.4.2.1.3 For members subject to significant axial tension, V shall be taken as"
+    },
+    {
+      "bbox": [
+        402.95867,
+        536.8581,
+        407.03571,
+        546.0581
+      ],
+      "line": 42,
+      "text": "c"
+    },
+    {
+      "bbox": [
+        125.9949,
+        548.17169,
+        397.0625,
+        558.7047
+      ],
+      "line": 43,
+      "text": "zero unless a more detailed analysis is made using Sec 6.4.2.2.3."
+    },
+    {
+      "bbox": [
+        125.99568,
+        567.8517,
+        486.01815,
+        578.38469
+      ],
+      "line": 44,
+      "text": "6.4.2.2 shall be permitted to be computed by more detailed calculation of"
+    },
+    {
+      "bbox": [
+        162.00014,
+        575.99338,
+        169.88993,
+        586.55338
+      ],
+      "line": 45,
+      "text": "’(cid:2)"
+    },
+    {
+      "bbox": [
+        125.99868,
+        581.8917,
+        253.78638,
+        592.42469
+      ],
+      "line": 46,
+      "text": "Sections 6.4.2.2.1 to 6.4.2.2.3."
+    },
+    {
+      "bbox": [
+        125.99965,
+        601.51978,
+        380.14639,
+        612.4647
+      ],
+      "line": 47,
+      "text": "6.4.2.2.1 For members subject to shear and flexure only,"
+    },
+    {
+      "bbox": [
+        244.32041,
+        621.8305,
+        450.14191,
+        632.3905
+      ],
+      "line": 48,
+      "text": "(cid:5) ′ sàw (6.6.51)"
+    },
+    {
+      "bbox": [
+        197.99959,
+        629.99338,
+        263.67756,
+        641.87338
+      ],
+      "line": 49,
+      "text": "’(cid:2) =(0.16 (cid:30)(cid:6)"
+    },
+    {
+      "bbox": [
+        265.79952,
+        633.86938,
+        269.61007,
+        641.42938
+      ],
+      "line": 50,
+      "text": "(cid:2)"
+    },
+    {
+      "bbox": [
+        272.6399,
+        629.99338,
+        306.29192,
+        640.55338
+      ],
+      "line": 51,
+      "text": "+17(cid:13)^"
+    },
+    {
+      "bbox": [
+        309.72015,
+        635.30938,
+        320.19342,
+        642.8881
+      ],
+      "line": 52,
+      "text": "¹à"
+    },
+    {
+      "bbox": [
+        324.11764,
+        629.99338,
+        346.79297,
+        640.55338
+      ],
+      "line": 53,
+      "text": ")y^0"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0455-l0033-ccc7c1e8e52e.png",
+    "pdf_page": 455,
+    "pixel_bbox": [
+      367,
+      1407,
+      1506,
+      1560
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "08b26e0c23ccd3adcc37fbaefa96f309029d0b97374574fc4d2e1af6f3da6c65",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    469.3105,
+    501.84,
+    519.8705
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.4.2.1.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

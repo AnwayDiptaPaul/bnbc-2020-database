@@ -1,0 +1,23 @@
+# load-notation
+
+- [Notation for Unpartitioned internal volume m3](../records/ee/eeb20c23ea0f408a66befb12b6064ae0ce6e10e881e196779b3c52e530945f69.json) · `bnbc:2020:p06:chapter:2:clause:2.1.4:notation:pdf-0059-line-0004`
+- [Notation for Uppermost level in the main portion of the structure](../records/9e/9e294488328f13f824911ce75673b3594f56aea33a22155b26d943e14fd3c13a.json) · `bnbc:2020:p06:chapter:2:clause:2.1.4:notation:pdf-0057-line-0038`
+- [Notation for Value](../records/39/393a3b55c3f44412713d9e2fe036cbcbf0d5feb53287ad713a83cdc9b79273ae.json) · `bnbc:2020:p06:chapter:2:clause:2.1.4:notation:pdf-0058-line-0028`
+- [Notation for Value used](../records/09/092dd0d8a72889b7fa1287052b4dde70a06aa767de184ffa32a2f8026c3bf258.json) · `bnbc:2020:p06:chapter:2:clause:2.1.4:notation:pdf-0061-line-0026`
+- [Notation for Values](../records/11/11d36b0cfbe324fa16cfff54a071eba640b4de54a49ce77c559f44baccc8dcde.json) · `bnbc:2020:p06:chapter:2:clause:2.1.4:notation:pdf-0058-line-0024`
+- [Notation for Velocity pressure](../records/1c/1cb5a0ba0cb3b289de0e03436ff5d06a55ea98ecd3464a64e281e7dccc9fa9cb.json) · `bnbc:2020:p06:chapter:2:clause:2.1.4:notation:pdf-0060-line-0019`
+- [Notation for Velocity pressure at top of parapet](../records/ab/ab06f68fda18aaeafc15cb6f39c5d65fae0f3c7b4eeba4b42ea4f6ff0c1c9345.json) · `bnbc:2020:p06:chapter:2:clause:2.1.4:notation:pdf-0060-line-0025`
+- [Notation for Velocity pressure evaluated at height](../records/76/76c4542176a3b5a05709f5da429b791ada84d929187f112ce5ab5f1db3c56265.json) · `bnbc:2020:p06:chapter:2:clause:2.1.4:notation:pdf-0060-line-0021`
+- [Notation for Velocity pressure evaluated at height z above ground](../records/cc/ccdcefc115d2c9d4ec2215559945f6d8f393f9d0777baa1bbd78a7827dad8c31.json) · `bnbc:2020:p06:chapter:2:clause:2.1.4:notation:pdf-0060-line-0027`
+- [Notation for Velocity pressure exposure coefficient evaluated at height](../records/11/11c07a66c3bbce741c1236b69f3d50a46dee115c94f296c122a9c63127199e18.json) · `bnbc:2020:p06:chapter:2:clause:2.1.4:notation:pdf-0057-line-0014`
+- [Notation for Velocity pressure exposure coefficient evaluated at height ℎ](../records/25/257fe044225597b1c76551b779acbae140879a07b1694fec34308ad9a8c2c7e2.json) · `bnbc:2020:p06:chapter:2:clause:2.1.4:notation:pdf-0057-line-0012`
+- [Notation for Velocity pressure for internal pressure determination](../records/9d/9d744675bbca63025091403e7c7ef28b7708125c22bba204db3e144459d9df13.json) · `bnbc:2020:p06:chapter:2:clause:2.1.4:notation:pdf-0060-line-0023`
+- [Notation for Vertical dimension of the solid freestanding wall or solid sign from](../records/e1/e1df7255e00511e9a7da9965e2f764a2a8368366109b7af47bd04c305cce8da5.json) · `bnbc:2020:p06:chapter:2:clause:2.1.4:notation:pdf-0060-line-0031`
+- [Notation for Vertical effect of seismic load](../records/cb/cb5d92e65dbb1c08b0e476aaa4eebfa0c0b35887c77c92ab211a1da1b4ce63a6.json) · `bnbc:2020:p06:chapter:2:clause:2.1.4:notation:pdf-0056-line-0017`
+- [Notation for Viscous damping ratio of the structure](../records/9b/9b7292969d7b1a4f2e667de01d6738e2b72fa92e01fedb2ab84e7429d22bab74.json) · `bnbc:2020:p06:chapter:2:clause:2.1.4:notation:pdf-0061-line-0038`
+- [Notation for Width of building in Figures 6.2.12](../records/21/21c52bf4e57022165181ac0eeb6d9eb201c296e99d29dc6705267c090ff462c1.json) · `bnbc:2020:p06:chapter:2:clause:2.1.4:notation:pdf-0059-line-0021`
+- [Notation for Width of pressure coefficient zone](../records/f9/f95333c1c8bb1df28e90be7aee3c2ec0bd969c3529d7537323bbf9228a1d23cc.json) · `bnbc:2020:p06:chapter:2:clause:2.1.4:notation:pdf-0059-line-0031`
+- [Notation for Wind directionality factor](../records/41/413428a2da31e9f986de6d37f30c6865ac2c83ff9670b5227023e50ac4a9062d.json) · `bnbc:2020:p06:chapter:2:clause:2.1.4:notation:pdf-0057-line-0010`
+- [Notation for Wind load](../records/4a/4ac586d4cdc6ae202a4d8b3abc95708b464bbb075fb8354f879e9b0b64f90e32.json) · `bnbc:2020:p06:chapter:2:clause:2.1.4:notation:pdf-0059-line-0025`
+- [Notation for Wind pressure acting on leeward face](../records/37/377d510c6f6d0108260798d6a78bfe24d70dfdbfc147c8e3aa2f244758089e9d.json) · `bnbc:2020:p06:chapter:2:clause:2.1.4:notation:pdf-0060-line-0017`
+- [Notation for Wind pressure acting on windward face](../records/b2/b29005efb44180e145483c48e62e88de01786fd71db89c320fa1dc999089228e.json) · `bnbc:2020:p06:chapter:2:clause:2.1.4:notation:pdf-0058-line-0014`

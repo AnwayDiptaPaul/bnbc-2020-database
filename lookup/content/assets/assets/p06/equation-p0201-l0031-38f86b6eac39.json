@@ -1,0 +1,233 @@
+{
+  "bbox": [
+    197.99978,
+    525.8305,
+    450.13937,
+    536.3905
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 31,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.70:at:pdf-0201-line-0031",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.70",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.70",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 201,
+  "raw_line_sha256": "a527f4d6031f612e825435ea58d25a30753497a5db9c0038936bbfba60b508cb",
+  "raw_page": "raw/part-06/page-0201.json",
+  "raw_page_sha256": "37b87d42094ccfa73ac0a8f938878682062801775c2127beea9a245d07fde192",
+  "raw_text": "ℎ (6.2.70)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99943,
+        437.90278,
+        253.56753,
+        448.42178
+      ],
+      "line": 23,
+      "text": "2.6.3.2.1 Hydrostatic Loads"
+    },
+    {
+      "bbox": [
+        125.99943,
+        457.94279,
+        485.99339,
+        468.46179
+      ],
+      "line": 24,
+      "text": "The hydrostatic loads on structural elements and foundations shall be determined"
+    },
+    {
+      "bbox": [
+        125.99444,
+        471.8305,
+        486.01606,
+        482.3905
+      ],
+      "line": 25,
+      "text": "based on the maximum static height of water, H , produced by floods or surges as"
+    },
+    {
+      "bbox": [
+        335.63983,
+        475.8487,
+        341.43368,
+        483.8887
+      ],
+      "line": 26,
+      "text": "m"
+    },
+    {
+      "bbox": [
+        125.99591,
+        485.90269,
+        215.43435,
+        496.42169
+      ],
+      "line": 27,
+      "text": "given by the relation:"
+    },
+    {
+      "bbox": [
+        251.63977,
+        505.9105,
+        450.13868,
+        516.4705
+      ],
+      "line": 28,
+      "text": "ℎ ℎ (6.2.69)"
+    },
+    {
+      "bbox": [
+        226.31997,
+        513.94666,
+        235.15243,
+        524.50666
+      ],
+      "line": 29,
+      "text": "5"
+    },
+    {
+      "bbox": [
+        197.99988,
+        520.24042,
+        279.53211,
+        530.80042
+      ],
+      "line": 30,
+      "text": "-\\ 5 L(cid:28)Ô (cid:26), (cid:25)Õ"
+    },
+    {
+      "bbox": [
+        197.99978,
+        525.8305,
+        450.13937,
+        536.3905
+      ],
+      "line": 31,
+      "text": "ℎ (6.2.70)"
+    },
+    {
+      "bbox": [
+        202.67987,
+        540.16042,
+        255.06076,
+        550.72042
+      ],
+      "line": 32,
+      "text": "(cid:25) 5âe −â(cid:7)"
+    },
+    {
+      "bbox": [
+        125.99761,
+        557.90269,
+        156.70235,
+        568.42169
+      ],
+      "line": 33,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        162.00008,
+        577.9105,
+        388.67223,
+        588.4705
+      ],
+      "line": 34,
+      "text": "ℎ = Maximum surge height as specified in (i) below."
+    },
+    {
+      "bbox": [
+        167.28003,
+        592.68442,
+        170.93212,
+        600.24442
+      ],
+      "line": 35,
+      "text": "(cid:26)"
+    },
+    {
+      "bbox": [
+        175.55927,
+        597.8305,
+        486.0152,
+        608.3905
+      ],
+      "line": 36,
+      "text": "= Elevation of the extreme surface water level corresponding to a T-year"
+    },
+    {
+      "bbox": [
+        162.00008,
+        611.90269,
+        367.31856,
+        622.72042
+      ],
+      "line": 37,
+      "text": "âe return period specified in (ii) below, meters"
+    },
+    {
+      "bbox": [
+        174.84024,
+        631.94268,
+        354.8328,
+        642.46168
+      ],
+      "line": 38,
+      "text": "= Elevation of ground level at site, meters."
+    },
+    {
+      "bbox": [
+        162.00068,
+        646.24042,
+        171.90044,
+        656.80042
+      ],
+      "line": 39,
+      "text": "â(cid:7)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0201-l0031-38f86b6eac39.png",
+    "pdf_page": 201,
+    "pixel_bbox": [
+      367,
+      1505,
+      1506,
+      1658
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "0f2364a79cdef1d2cead7f360bbff5ed96882159427b5b4429f2f99d6f5e79e3",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    501.8305,
+    501.84,
+    552.3905
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.6.3.2.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,42 @@
+# lifts-and-escalators
+
+- [Control System](../records/0e/0e5e581586c963aa596eb341283bd3013edd50bd8971ed3816fa74cce8750735.json) · `bnbc:2020:p08:chapter:4:clause:4.3.6`
+- [Design Considerations](../records/a0/a0dca0edb275129fb0fa461169548a48a7ced00c5a1b9596de09ac57a598634b.json) · `bnbc:2020:p08:chapter:4:clause:4.3`
+- [Design factor of safety](../records/7a/7a4857be617b9b282386ef73197f4e3defd740afe12004a53809b960f1b3ebd1.json) · `bnbc:2020:p08:chapter:4:clause:4.4.2.13`
+- [Door opening and closing time and door hold open time shall be automatically](../records/95/95f4ee4e464aa1c7c8c5d3b5f5e71d68249ecd314a198b1efd0fa98a227a8ab2.json) · `bnbc:2020:p08:chapter:4:clause:4.3.6.6`
+- [Driving machine, motor and brake](../records/13/13d764a4170c93436d53dc73459ea020a7979bca6fc9fb9bc1c2b43cdeda0f39.json) · `bnbc:2020:p08:chapter:4:clause:4.4.2.14`
+- [Each balustrade shall be provided with a handrail moving in the same direction](../records/0d/0d94ae0320034cd114845f88d81249613717b6425d2842df80efe9950c38ed7b.json) · `bnbc:2020:p08:chapter:4:clause:4.5.3.1`
+- [Each lift car shall be fitted with a light and the car shall be kept illuminated](../records/cc/ccf78b2202881e473aaab41b9e2f63d55ee43cd60ff50d759cdb22495780ac83.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.18`
+- [Each lift shall have key operated switch to transfer from normal passenger](../records/71/71126330d48baca16f2da98a8cf7a57f7da3c3bccc83cad2e2edcf107a11e785.json) · `bnbc:2020:p08:chapter:4:clause:4.3.6.9`
+- [Each lift well serving more than two floors shall have vent(s) properly located at](../records/8b/8b2669ce7d86be5580068603ca6349f03823a10c994f34c68e93285c308dc307.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.32`
+- [Each moving handrail shall extend at normal handrail height not less than 300](../records/ec/ececa3cb002f14a6778a5d10ac113e872eec4a0e34c23d6db739783033c54284.json) · `bnbc:2020:p08:chapter:4:clause:4.5.3.2`
+- [Earthing](../records/02/02b0f7efc450f4aa1ca08868208cd907c7171847ed71e278ee14db0725f3a39f.json) · `bnbc:2020:p08:chapter:4:clause:4.2.10.6`
+- [Electrical circuits for lights and ventilation fans, and supply to 3 pin and 2 pin](../records/11/117fd973dca6a366c9357d6af475537757e59d3adec5e245995b39ab051233b5.json) · `bnbc:2020:p08:chapter:4:clause:4.2.10.2`
+- [Electrical Wiring and Apparatus](../records/5e/5e9fd05e115a80bdb618d5397ff76991daa761755e8820f418668cbfb8b608e9.json) · `bnbc:2020:p08:chapter:4:clause:4.2.10`
+- [Elevators (lift) in buildings of occupancy A5, D1, E1, E2, F1, F2, I1 and I3](../records/c9/c953f1334f0428f5afaab0c580d697e8b652621261dd5a997375564af1afbad5.json) · `bnbc:2020:p03:chapter:4:clause:4.5.5.3`
+- [Emergency evacuation system](../records/1b/1b08230ddd96ddc0d627d7d206a810d385f224873846276dfe782a77f9177231.json) · `bnbc:2020:p08:chapter:4:clause:4.2.2.8`
+- [Energy Conservation](../records/92/92ba93dce381d71d7a07e47619944fb943da1d0d791013a855fab3a0568b0877.json) · `bnbc:2020:p08:chapter:4:clause:4.6`
+- [Equipment and Controls](../records/9f/9f36db78eb3bb6b57ed24416823168c1fa072fce7c1932a6c4e572121bd77b9e.json) · `bnbc:2020:p08:chapter:4:clause:4.6.2`
+- [Escalator](../records/7e/7e7e4533f156e5b0b861af3aeb24711b1e5738173f724f2ae86de453115d489f.json) · `bnbc:2020:p08:chapter:4:clause:4.6.2.2`
+- [Escalator and moving walk](../records/69/69addfbf61f52ebc2039456eefc101f4d3bc14e01909cfc1945018b8220eba20.json) · `bnbc:2020:p08:chapter:4:clause:4.7.3.2`
+- [Escalator capacity](../records/55/55007f3b7ab0484e62925f9215b3b75d5639ff64a00a6a5fb3dbbffecbccc9ef.json) · `bnbc:2020:p08:chapter:4:clause:4.4.2.15`
+- [Escalators](../records/04/04f6e537452c0ca4bc10e90aebf25ece4dc182e7dad2091c98d2d4f12320aec6.json) · `bnbc:2020:p08:chapter:4:clause:4.4`
+- [Escalators shall be located in the main line of circulation and in such a way that](../records/67/67d9707a74db1e36c19eb4e7c6a32f2c16401d2af38226238571d3dba3959c47.json) · `bnbc:2020:p08:chapter:4:clause:4.4.1.1`
+- [Escalators shall discharge into an open area with no turns or choice of direction](../records/b0/b0015553cb4cf33bcdbb5239903bc4dfc2e258b08089b7a086dc0ce56702f472.json) · `bnbc:2020:p08:chapter:4:clause:4.4.1.2`
+- [Escalators, in buildings of all occupancies, shall be fitted with controls to reduce](../records/b7/b799f23c7a63ecc29d900bbd8cde005388346965876b9813de6ebf677be2a90f.json) · `bnbc:2020:p03:chapter:4:clause:4.5.5.1`
+- [Essential Requirements](../records/ad/ad8c0dac60520f59e50d52731db5621a64c8da10bab3e8616fc0c36474a78df2.json) · `bnbc:2020:p08:chapter:4:clause:4.4.2`
+- [Essential Requirements](../records/e3/e36338092fd6d0ec3ed85bcea9ab3cca6ecbed17413e4184674cc59b64cb54c3.json) · `bnbc:2020:p08:chapter:4:clause:4.5.1`
+- [Essential Requirements for Lifts](../records/b0/b04822b865f75a17d1e5fc2ada9e93d14db432fd2df135f435ec2222fb3d6b84.json) · `bnbc:2020:p08:chapter:4:clause:4.2`
+- [Every landing, where there is access from the landing to the lift car, shall be](../records/32/32a379b2257ccbec2c9d9a78a70569935948084750f8a1301611babc79dd835d.json) · `bnbc:2020:p08:chapter:4:clause:4.2.4.1`
+- [Figure 8.4.1 Figure 8.4.1 Beveled projections/recesses](../records/b1/b1aaa713135ff30e66c0216f9ee8e7b47ade79831d3db0db3524db367bc0d54c.json) · `bnbc:2020:p08:figure:8.4.1:at:pdf-0269-line-0015-char-0000`
+- [Figure 8.4.2 Figure 8.4.2 Two car arrangement](../records/32/32f23bcb1242ec49f81958ae6d00558ae6cb01907aae9fda5c8faae1cc7af97b.json) · `bnbc:2020:p08:figure:8.4.2:at:pdf-0286-line-0013-char-0000`
+- [Figure 8.4.3 Figure 8.4.3 Three car arrangement](../records/21/2148af7553cb5ff9708ada0ebc1a1d81dca780b2a3ca431a896609316bbd5cd4.json) · `bnbc:2020:p08:figure:8.4.3:at:pdf-0286-line-0014-char-0000`
+- [Figure 8.4.4 Figure 8.4.4 Four car arrangement](../records/e4/e49bdb7e5e4fc59afc7f7b6f86e4e88d57dfdc9cb8e115f88ae81c88c932dbf3.json) · `bnbc:2020:p08:figure:8.4.4:at:pdf-0287-line-0002-char-0000`
+- [Figure 8.4.5 Figure 8.4.5 Six car arrangement](../records/b4/b468ee3d303930705e3227bfbacc756b7792f94d771664dd80c047170044815f.json) · `bnbc:2020:p08:figure:8.4.5:at:pdf-0288-line-0002-char-0000`
+- [Figure 8.4.6 Figure 8.4.6 Eight car arrangement](../records/29/2993fb92ba00b27a2e0afd9222e85c45a89b41b823e5a5ff4fb5cc5ffb689d99.json) · `bnbc:2020:p08:figure:8.4.6:at:pdf-0289-line-0002-char-0000`
+- [Fire protection](../records/8f/8f9c7b85dde55d9cf848297ed30931d9a6fb8860274a4c1d827c85c308da717b.json) · `bnbc:2020:p08:chapter:4:clause:4.2.2.1`
+- [Fire switch](../records/6d/6de6d12331a492aebedc6b11673ac396c069593be6d1b2d029a6202b8038e7cc.json) · `bnbc:2020:p08:chapter:4:clause:4.2.2.2`
+- [Fireman's lift](../records/01/01f0dff5981a226603702d45023ad04b55e978be52077f6965964d98eff4f14a.json) · `bnbc:2020:p08:chapter:4:clause:4.2.2.3`
+- [For detailed specifications of lifts, escalators and moving walks reference shall](../records/66/6680402ba7511664a61a2acc3b26e6fa0862cb7c93809d0dbaaee659c1ad5b74.json) · `bnbc:2020:p08:chapter:4:clause:4.2.1.7`
+- [For passenger and goods lifts having a rated speed of 0.5 m/s or more, the car](../records/0f/0ffda02e89da5d7585c1604f2636eb8fce36da89fbe5ca0f350d0359e5da96a3.json) · `bnbc:2020:p08:chapter:4:clause:4.2.5.3`
+- [For the purpose of effective installation of lifts, escalators or moving walks,](../records/6f/6fc19872318a1c700b59ab205c2078164de3ee322855dffdb763e90fdafd64b7.json) · `bnbc:2020:p08:chapter:4:clause:4.1.4.9`

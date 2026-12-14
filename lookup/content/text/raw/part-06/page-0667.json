@@ -1,0 +1,1557 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3715\n-(cid:4) = Area of nonprestressed tension reinforcement, mm2\n- r (cid:4) = Area of compression reinforcement, mm2\n(cid:1)(cid:2) = Clear cover of reinforcement, mm\n~ = Dead loads, or related internal moments and forces\n(cid:129) = Moment of inertia of cross-section resisting externally applied\nfactored loads, mm4\n(cid:129)(cid:2)(cid:7) = Moment of inertia of cracked section transformed to concrete,\nmm4, Sec 6.\n(cid:129)U = Moment of inertia of gross concrete section about centroidal axis,\nneglecting reinforcement, mm4\n(cid:129)! = Effective moment of inertia for computation of deflection, mm4\n(cid:9) = Wobble friction coefficient per meter of prestressing tendon\n‹ = Live loads, or related internal moments and forces\np{ = Maximum moment in member due to service loads at stage\ndeflection is computed, N-mm\np(cid:2)(cid:7) = Moment causing flexural cracking at section due to externally\napplied loads, N-mm\npf{v = Maximum factored moment at section due to externally applied\nloads, N-mm\npk = Factored moment at section, N-mm\nj(cid:2) = Tensile force in concrete due to unfactored dead load plus live load\n(D + L), N\nŽ. = Prestressing tendon force at jacking end, N\nŽ(cid:129)ª = Inherent or possessed performance index\nŽ(cid:129) = Inherent or possessed performance index\nX\nŽv = Prestressing tendon force at any point x\n’(cid:2) = Nominal shear strength provided by concrete, N\n’(cid:2) g = Nominal shear strength provided by concrete when diagonal\ncracking results from combined shear and moment, N\nBNBC 2020 Part VI Chapter 9",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.67011,
+        71.8923,
+        486.02535,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.67011,
+            71.8923,
+            486.02535,
+            83.8923
+          ],
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213715"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3715"
+    },
+    {
+      "bbox": [
+        131.3999,
+        107.55678,
+        412.56831,
+        120.59358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            110.03358,
+            138.07168,
+            120.59358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "-"
+        },
+        {
+          "bbox": [
+            138.1199,
+            112.22958,
+            141.77199,
+            119.78958
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)"
+        },
+        {
+          "bbox": [
+            166.6799,
+            110.03358,
+            408.73664,
+            120.59358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Areaofnonprestressedtensionreinforcement,mm"
+        },
+        {
+          "bbox": [
+            408.7198,
+            107.55678,
+            412.56831,
+            114.51678
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 45,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "-(cid:4) = Area of nonprestressed tension reinforcement, mm2"
+    },
+    {
+      "bbox": [
+        131.3999,
+        126.26958,
+        364.32841,
+        140.63358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            130.07358,
+            138.07168,
+            140.63358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "-"
+        },
+        {
+          "bbox": [
+            137.9999,
+            126.26958,
+            141.77199,
+            139.82958
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "r(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)"
+        },
+        {
+          "bbox": [
+            166.6799,
+            130.07358,
+            360.49388,
+            140.63358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Areaofcompressionreinforcement,mm"
+        },
+        {
+          "bbox": [
+            360.4799,
+            127.59678,
+            364.32841,
+            134.55678
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 35,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "- r (cid:4) = Area of compression reinforcement, mm2"
+    },
+    {
+      "bbox": [
+        131.3999,
+        149.99358,
+        330.01361,
+        160.55358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            149.99358,
+            137.69224,
+            160.55358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            137.1599,
+            152.18958,
+            140.97045,
+            159.74958
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            166.6799,
+            149.99358,
+            330.01361,
+            160.55358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Clearcoverofreinforcement,mm"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 36,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "(cid:1)(cid:2) = Clear cover of reinforcement, mm"
+    },
+    {
+      "bbox": [
+        131.3999,
+        170.03348,
+        408.69976,
+        180.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            170.03348,
+            408.69976,
+            180.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "~=Deadloads,orrelatedinternalmomentsandforces"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 45,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "~ = Dead loads, or related internal moments and forces"
+    },
+    {
+      "bbox": [
+        131.3999,
+        190.07348,
+        480.57471,
+        200.63348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            190.07348,
+            480.57471,
+            200.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)=Momentofinertiaofcross-sectionresistingexternallyapplied"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "(cid:129) = Moment of inertia of cross-section resisting externally applied"
+    },
+    {
+      "bbox": [
+        179.6399,
+        201.51668,
+        269.04841,
+        214.55348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.6399,
+            203.99348,
+            265.21053,
+            214.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "factoredloads,mm"
+        },
+        {
+          "bbox": [
+            265.1999,
+            201.51668,
+            269.04841,
+            208.47668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 16,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "factored loads, mm4"
+    },
+    {
+      "bbox": [
+        131.3999,
+        224.03348,
+        480.60978,
+        234.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            224.03348,
+            135.39454,
+            234.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)"
+        },
+        {
+          "bbox": [
+            134.7599,
+            226.22948,
+            142.59163,
+            233.78948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)"
+        },
+        {
+          "bbox": [
+            166.6799,
+            224.03348,
+            480.60978,
+            234.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Momentofinertiaofcrackedsectiontransformedtoconcrete,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 63,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "(cid:129)(cid:2)(cid:7) = Moment of inertia of cracked section transformed to concrete,"
+    },
+    {
+      "bbox": [
+        179.6399,
+        235.59668,
+        230.76159,
+        248.63348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.6399,
+            238.07348,
+            197.16917,
+            248.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "mm"
+        },
+        {
+          "bbox": [
+            197.1599,
+            235.59668,
+            201.00841,
+            242.55668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "4"
+        },
+        {
+          "bbox": [
+            200.9999,
+            238.07348,
+            230.76159,
+            248.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": ",Sec6."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "mm4, Sec 6."
+    },
+    {
+      "bbox": [
+        131.3999,
+        257.99348,
+        480.60611,
+        268.55348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            257.99348,
+            135.39454,
+            268.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)"
+        },
+        {
+          "bbox": [
+            134.2799,
+            260.18948,
+            139.26002,
+            267.74948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "U"
+        },
+        {
+          "bbox": [
+            166.6799,
+            257.99348,
+            480.60611,
+            268.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Momentofinertiaofgrossconcretesectionaboutcentroidalaxis,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 67,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "(cid:129)U = Moment of inertia of gross concrete section about centroidal axis,"
+    },
+    {
+      "bbox": [
+        179.6399,
+        269.55668,
+        318.48841,
+        282.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.6399,
+            272.03348,
+            314.65456,
+            282.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "neglectingreinforcement,mm"
+        },
+        {
+          "bbox": [
+            314.6399,
+            269.55668,
+            318.48841,
+            276.51668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 26,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "neglecting reinforcement, mm4"
+    },
+    {
+      "bbox": [
+        131.3999,
+        289.59668,
+        460.56831,
+        302.63348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            292.07348,
+            135.39454,
+            302.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)"
+        },
+        {
+          "bbox": [
+            134.7599,
+            294.26948,
+            138.84963,
+            301.82948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "!"
+        },
+        {
+          "bbox": [
+            166.6799,
+            292.07348,
+            456.73699,
+            302.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Effectivemomentofinertiaforcomputationofdeflection,mm"
+        },
+        {
+          "bbox": [
+            456.7198,
+            289.59668,
+            460.56831,
+            296.55668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 63,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "(cid:129)! = Effective moment of inertia for computation of deflection, mm4"
+    },
+    {
+      "bbox": [
+        131.3999,
+        311.99348,
+        448.80885,
+        322.55348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            311.99348,
+            448.80885,
+            322.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)=Wobblefrictioncoefficientpermeterofprestressingtendon"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "(cid:9) = Wobble friction coefficient per meter of prestressing tendon"
+    },
+    {
+      "bbox": [
+        131.3999,
+        332.03348,
+        404.73533,
+        342.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            332.03348,
+            404.73533,
+            342.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "‹=Liveloads,orrelatedinternalmomentsandforces"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 45,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "‹ = Live loads, or related internal moments and forces"
+    },
+    {
+      "bbox": [
+        131.3999,
+        352.91348,
+        480.58703,
+        363.47348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            352.91348,
+            140.36938,
+            363.47348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            139.7999,
+            355.10948,
+            144.51592,
+            362.66948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "{"
+        },
+        {
+          "bbox": [
+            166.6799,
+            352.91348,
+            480.58703,
+            363.47348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Maximummomentinmemberduetoserviceloadsatstage"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 47,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "p{ = Maximum moment in member due to service loads at stage"
+    },
+    {
+      "bbox": [
+        179.6399,
+        367.91348,
+        314.04917,
+        378.47348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.6399,
+            367.91348,
+            314.04917,
+            378.47348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "deflectioniscomputed,N-mm"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "deflection is computed, N-mm"
+    },
+    {
+      "bbox": [
+        131.3999,
+        388.91348,
+        480.64119,
+        399.47348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            388.91348,
+            140.36938,
+            399.47348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            139.7999,
+            391.10948,
+            147.63163,
+            398.66948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)"
+        },
+        {
+          "bbox": [
+            166.6799,
+            388.91348,
+            480.64119,
+            399.47348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Momentcausingflexuralcrackingatsectionduetoexternally"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 55,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "p(cid:2)(cid:7) = Moment causing flexural cracking at section due to externally"
+    },
+    {
+      "bbox": [
+        179.6399,
+        403.91348,
+        272.04917,
+        414.47348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.6399,
+            403.91348,
+            272.04917,
+            414.47348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "appliedloads,N-mm"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 17,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "applied loads, N-mm"
+    },
+    {
+      "bbox": [
+        131.3999,
+        424.91338,
+        480.57137,
+        435.47338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            424.91338,
+            140.36938,
+            435.47338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            139.7999,
+            427.10938,
+            156.01958,
+            434.66938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "f{v"
+        },
+        {
+          "bbox": [
+            166.6799,
+            424.91338,
+            480.57137,
+            435.47338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Maximumfactoredmomentatsectionduetoexternallyapplied"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 54,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "pf{v = Maximum factored moment at section due to externally applied"
+    },
+    {
+      "bbox": [
+        179.6399,
+        439.91338,
+        236.28917,
+        450.47338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.6399,
+            439.91338,
+            236.28917,
+            450.47338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "loads,N-mm"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "loads, N-mm"
+    },
+    {
+      "bbox": [
+        131.3999,
+        460.07338,
+        337.44917,
+        470.63338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            460.07338,
+            140.36938,
+            470.63338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            139.7999,
+            462.26938,
+            144.69702,
+            469.82938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "k"
+        },
+        {
+          "bbox": [
+            166.6799,
+            460.07338,
+            337.44917,
+            470.63338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Factoredmomentatsection,N-mm"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 30,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "pk = Factored moment at section, N-mm"
+    },
+    {
+      "bbox": [
+        131.3999,
+        480.83338,
+        480.57575,
+        491.39338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            480.83338,
+            139.11513,
+            491.39338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "j"
+        },
+        {
+          "bbox": [
+            138.2399,
+            483.02938,
+            142.05045,
+            490.58938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            166.6799,
+            480.83338,
+            480.57575,
+            491.39338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Tensileforceinconcreteduetounfactoreddeadloadplusliveload"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 59,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "j(cid:2) = Tensile force in concrete due to unfactored dead load plus live load"
+    },
+    {
+      "bbox": [
+        179.6399,
+        495.83338,
+        225.09867,
+        506.39338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.6399,
+            495.83338,
+            225.09867,
+            506.39338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(D+L),N"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "(D + L), N"
+    },
+    {
+      "bbox": [
+        131.3999,
+        516.83338,
+        371.02781,
+        527.39338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            516.83338,
+            137.93466,
+            527.39338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Ž"
+        },
+        {
+          "bbox": [
+            135.9599,
+            519.02938,
+            139.4988,
+            526.58938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "."
+        },
+        {
+          "bbox": [
+            166.6799,
+            516.83338,
+            371.02781,
+            527.39338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Prestressingtendonforceatjackingend,N"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 39,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "Ž. = Prestressing tendon force at jacking end, N"
+    },
+    {
+      "bbox": [
+        131.3999,
+        537.83338,
+        366.0539,
+        548.39338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            537.83338,
+            141.99457,
+            548.39338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Ž(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)"
+        },
+        {
+          "bbox": [
+            141.3599,
+            540.02938,
+            146.23438,
+            547.58938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "ª"
+        },
+        {
+          "bbox": [
+            166.6799,
+            537.83338,
+            366.0539,
+            548.39338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Inherentorpossessedperformanceindex"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 46,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "Ž(cid:129)ª = Inherent or possessed performance index"
+    },
+    {
+      "bbox": [
+        131.3999,
+        558.83338,
+        366.0559,
+        569.39338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            558.83338,
+            366.0559,
+            569.39338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Ž(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)(cid:129)=Inherentorpossessedperformanceindex"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 46,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "Ž(cid:129) = Inherent or possessed performance index"
+    },
+    {
+      "bbox": [
+        141.3599,
+        565.44442,
+        146.31738,
+        573.00442
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            141.3599,
+            565.44442,
+            146.31738,
+            573.00442
+          ],
+          "font": "URLMJW+CambriaMath",
+          "size": 7.56,
+          "text": "X"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "URLMJW+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "X"
+    },
+    {
+      "bbox": [
+        131.3999,
+        579.83338,
+        357.89739,
+        590.39338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            579.83338,
+            137.93466,
+            590.39338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Ž"
+        },
+        {
+          "bbox": [
+            135.9599,
+            582.02938,
+            140.41937,
+            589.58938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "v"
+        },
+        {
+          "bbox": [
+            166.6799,
+            579.83338,
+            357.89739,
+            590.39338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Prestressingtendonforceatanypointx"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 36,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "Žv = Prestressing tendon force at any point x"
+    },
+    {
+      "bbox": [
+        131.3999,
+        599.75338,
+        394.66379,
+        610.31338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            599.75338,
+            137.98736,
+            610.31338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "’"
+        },
+        {
+          "bbox": [
+            135.4799,
+            601.94938,
+            139.29045,
+            609.50938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            166.6799,
+            599.75338,
+            394.66379,
+            610.31338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Nominalshearstrengthprovidedbyconcrete,N"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 42,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "’(cid:2) = Nominal shear strength provided by concrete, N"
+    },
+    {
+      "bbox": [
+        131.3999,
+        619.91338,
+        480.58143,
+        630.47338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            619.91338,
+            137.98736,
+            630.47338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "’"
+        },
+        {
+          "bbox": [
+            136.5599,
+            622.10938,
+            143.04851,
+            629.66938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)g"
+        },
+        {
+          "bbox": [
+            166.6799,
+            619.91338,
+            480.58143,
+            630.47338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Nominalshearstrengthprovidedbyconcretewhendiagonal"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 52,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "’(cid:2) g = Nominal shear strength provided by concrete when diagonal"
+    },
+    {
+      "bbox": [
+        179.6399,
+        634.91338,
+        419.74333,
+        645.47338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.6399,
+            634.91338,
+            419.74333,
+            645.47338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "crackingresultsfromcombinedshearandmoment,N"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 43,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "cracking results from combined shear and moment, N"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter9"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 32,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 9"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 667,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3715   -(cid:4) = Area of nonprestressed tension reinforcement, mm2 -(cid:4)r = Area of compression reinforcement, mm2 (cid:1)(cid:2) = Clear cover of reinforcement, mm ~ = Dead loads, or related internal moments and forces (cid:129) =Moment of inertia of cross-section resisting externally applied factored loads, mm4 (cid:129)(cid:2)(cid:7) =Moment of inertia of cracked section transformed to concrete, mm4, Sec 6. (cid:129)U =Moment of inertia of gross concrete section about centroidal axis, neglecting reinforcement, mm4 (cid:129)! =Effective moment of inertia for computation of deflection, mm4 (cid:9) =Wobble friction coefficient per meter of prestressing tendon ‹ =Live loads, or related internal moments and forces p{ =Maximum moment in member due to service loads at stage deflection is computed, N-mm p(cid:2)(cid:7) =Moment causing flexural cracking at section due to externally applied loads, N-mm pf{v =Maximum factored moment at section due to externally  applied loads, N-mm pk = Factored moment at section, N-mm j(cid:2) =Tensile force in concrete due to unfactored dead load plus live load (D + L), N Ž. =Prestressing tendon force at jacking end, N Ž(cid:129)ª =Inherent or possessed performance index Ž(cid:129)X =Inherent or possessed performance index Žv =Prestressing tendon force at any point x ’(cid:2) =Nominal shear strength provided by concrete, N ’(cid:2)g =Nominal shear strength provided by concrete when diagonal cracking results from combined shear and moment, N BNBC 2020Part VIChapter 9",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3715\n-(cid:4) = Area of nonprestressed tension reinforcement, mm2\n- r (cid:4) = Area of compression reinforcement, mm2\n(cid:1)(cid:2) = Clear cover of reinforcement, mm\n~ = Dead loads, or related internal moments and forces\n(cid:129) = Moment of inertia of cross-section resisting externally applied\nfactored loads, mm4\n(cid:129)(cid:2)(cid:7) = Moment of inertia of cracked section transformed to concrete,\nmm4, Sec 6.\n(cid:129)U = Moment of inertia of gross concrete section about centroidal axis,\nneglecting reinforcement, mm4\n(cid:129)! = Effective moment of inertia for computation of deflection, mm4\n(cid:9) = Wobble friction coefficient per meter of prestressing tendon\n‹ = Live loads, or related internal moments and forces\np{ = Maximum moment in member due to service loads at stage\ndeflection is computed, N-mm\np(cid:2)(cid:7) = Moment causing flexural cracking at section due to externally\napplied loads, N-mm\npf{v = Maximum factored moment at section due to externally applied\nloads, N-mm\npk = Factored moment at section, N-mm\nj(cid:2) = Tensile force in concrete due to unfactored dead load plus live load\n(D + L), N\nŽ. = Prestressing tendon force at jacking end, N\nŽ(cid:129)ª = Inherent or possessed performance index\nŽ(cid:129) = Inherent or possessed performance index\nX\nŽv = Prestressing tendon force at any point x\n’(cid:2) = Nominal shear strength provided by concrete, N\n’(cid:2) g = Nominal shear strength provided by concrete when diagonal\ncracking results from combined shear and moment, N\nBNBC 2020 Part VI Chapter 9",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

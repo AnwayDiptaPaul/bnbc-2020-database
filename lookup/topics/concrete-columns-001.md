@@ -1,0 +1,21 @@
+# concrete-columns
+
+- [Alternative concrete compression-member inertia for elastic second-order analysis](../records/63/6359e64d93fb07c5f2efcf7638fda27e47a22be38e02af257756770b7e4ac1dd.json) · `bnbc:2020:p06:equation:6.6.15:at:pdf-0445-line-0041`
+- [Alternative stiffness for critical load of a composite compression member](../records/29/290824bb21e8d1e3266e33c492d40ea1585d05863bd1f5596b8c5aca03d49b1b.json) · `bnbc:2020:p06:equation:6.6.30:at:pdf-0449-line-0028`
+- [Column Strip Share of Exterior Negative Factored Moment](../records/67/6735de271a283ea8a9ed78dfeb40e97894da38a17161ec7c882691d64af2d263.json) · `bnbc:2020:p06:table:6.6.6:at:pdf-0486-line-0027-char-0000`
+- [Column Strip Share of Interior Negative Factored Moment](../records/e6/e632c94e305de36e734d44fa7a8ea259af431fbeab9aa22968b17d5b5e464313.json) · `bnbc:2020:p06:table:6.6.5:at:pdf-0486-line-0012-char-0000`
+- [Column Strip Share of Positive Factored Moment](../records/a4/a4e64b42abbf7183bd63b51d65ecdf419ced088bd970c6d4ec3499106a13633f.json) · `bnbc:2020:p06:table:6.6.7:at:pdf-0487-line-0020-char-0000`
+- [Critical load for concrete column moment magnification](../records/c2/c2371a5783f0fb6164f7a6a935a93fd882048e9b4bcb2fac958060ac032b5923.json) · `bnbc:2020:p06:equation:6.6.20:at:pdf-0447-line-0008`
+- [Equivalent moment factor for nonsway concrete compression members](../records/9f/9f32a8c0cab99b1bfc2abbfb862566667daffe1b5558d397dd5e18918291d22d.json) · `bnbc:2020:p06:equation:6.6.23:at:pdf-0447-line-0030`
+- [Figure 6.6.23 Figure 6.6.23 Equivalent column (column plus torsional members).](../records/f7/f70da6648ad39a70673413358af4111d5a10d299d067459039e2aff239b461fb.json) · `bnbc:2020:p06:figure:6.6.23:at:pdf-0492-line-0002-char-0000`
+- [Magnified factored moment for a nonsway concrete compression member](../records/b2/b20697dd23e3ae4f03b99e6e1c3effbe4071bc0cd73e57a47d59c89f878d8ff7.json) · `bnbc:2020:p06:equation:6.6.18:at:pdf-0446-line-0048`
+- [Magnified first end moment for a sway concrete compression member](../records/db/db327ee895f0f4d4fa6f87597bd1cc4e8282c8f481b529873a531d581ae36fcd.json) · `bnbc:2020:p06:equation:6.6.25:at:pdf-0447-line-0050`
+- [Magnified second end moment for a sway concrete compression member](../records/6e/6e9606f4c3e942fa34054b0e12588e1866cbe329c08e394f9f7b9e90fd1fb57a.json) · `bnbc:2020:p06:equation:6.6.26:at:pdf-0447-line-0052`
+- [Maximum design axial strength of spirally reinforced or composite concrete columns](../records/67/672337d1bd1f1fbeb0bb43e557e26aa61504d70120ad8333b31665247b76857f.json) · `bnbc:2020:p06:equation:6.6.8:at:pdf-0439-line-0023`
+- [Maximum design axial strength of tied nonprestressed concrete columns](../records/7f/7f8f3653ab3837d9f5c82c8e87b9c502c2079ad4f50bccab3b83c30efff7752a.json) · `bnbc:2020:p06:equation:6.6.9:at:pdf-0439-line-0027`
+- [Minimum factored moment for nonsway concrete compression members](../records/70/706a5cf0a619ad27b36ac47b05467a5bf2c1ebe3791e939d6c377e03464d4902.json) · `bnbc:2020:p06:equation:6.6.24:at:pdf-0447-line-0040`
+- [Minimum volumetric spiral reinforcement in compression members](../records/b4/b4f9074d68c6c47babb6b7ba0b06bf74f0208d0bc343891496e4b0fbfcdc0fa8.json) · `bnbc:2020:p06:equation:6.6.12:at:pdf-0443-line-0017`
+- [Moment magnifier for a nonsway concrete compression member](../records/f8/f89cce827c2e6683274b19da29de60e4018134ecc26a94a3ba81a5803efee09a.json) · `bnbc:2020:p06:equation:6.6.19:at:pdf-0447-line-0003`
+- [Radius of gyration for slenderness of a composite compression member](../records/9e/9e9eb52d01d4e2f5d7fcd94bde223f2a51ee1c74d7e995b5ec4873fdff80b456.json) · `bnbc:2020:p06:equation:6.6.29:at:pdf-0449-line-0022`
+- [Slenderness limit for a braced concrete compression member](../records/78/78df76adb49058b19455bef6d1feb2ab4c4318212142a29c02a5b82eaec34974.json) · `bnbc:2020:p06:equation:6.6.14:at:pdf-0443-line-0033`
+- [Slenderness limit for an unbraced concrete compression member](../records/c5/c5d319c949eacdfa1c76dc87341407851a07aed896d51ebe72947c5485174086.json) · `bnbc:2020:p06:equation:6.6.13:at:pdf-0443-line-0029`

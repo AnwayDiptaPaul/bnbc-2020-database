@@ -1,0 +1,42 @@
+# bamboo-structures
+
+- [Horned Joints](../records/6b/6bf92b18fd7bfe53af650ad7692de931c42f433e49a54a27c79c7ffcde50ffc0.json) · `bnbc:2020:p06:chapter:4:clause:4.7.1.3.5`
+- [Lengthening joints (End Joints)](../records/34/344992a52c33b42456155415bbfa81951577a45154b7e2c98f06d00c859f4a03.json) · `bnbc:2020:p06:chapter:4:clause:4.7.1.1.1`
+- [Loads](../records/3e/3e2bdfdfbf9271ffa29336f1a6d76ced3974115ce44b0ed8ff95d9a620f6f493.json) · `bnbc:2020:p06:chapter:4:clause:4.6.4`
+- [Main structural components in bamboo may include roof and floor](../records/0e/0ec0f078df1c5cede3f29a6d185d335a9c91d8a8a3259ff687289016e463c9bf.json) · `bnbc:2020:p06:chapter:4:clause:4.6.5.1`
+- [Materials](../records/00/000534990591dd0c7f5b5a657e1df7e69245f5100b2d75ba500011a30d0256db.json) · `bnbc:2020:p06:chapter:4:clause:4.4`
+- [Matured bamboo of at least 4 years of age shall be used.](../records/2a/2a5826662733db55e87d46fce93ddf219fc3e630ad7b6573f2e7b7177e896bac.json) · `bnbc:2020:p06:chapter:4:clause:4.4.5.3.4`
+- [Modern practices](../records/99/99f392063fc2154e12f3775699f4c23da50a4d194339eecc8faeaf30e75793f9.json) · `bnbc:2020:p06:chapter:4:clause:4.7.1.2`
+- [Moisture Content in Bamboo](../records/20/2002cd61dfa9131387819a0cc88b07b30f2dbf8a6e0222e233a794906e6b8a1b.json) · `bnbc:2020:p06:chapter:4:clause:4.4.3`
+- [Net Section](../records/9c/9c82142d0ab10cbced0ec09203db87b6da82b6da75adebb7749062a58ff8ac12.json) · `bnbc:2020:p06:chapter:4:clause:4.6.3`
+- [Normally 1.60 mm diameter galvanized iron wire may be used for tight](../records/01/01f48ff30bda0bf8860590c410472cae61bc8f4c85355865c755f09389555fc7.json) · `bnbc:2020:p06:chapter:4:clause:4.7.1.3.1`
+- [numbered asset context · bnbc:2020:p06:figure:6.4.2](../records/2c/2cd64361009bb7d3e7a6e1064111795d27d7738184c4f56f3a6ad66009a75bae.json) · `grids:bnbc:2020:p06:figure:6.4.2`
+- [numbered asset context · bnbc:2020:p06:figure:6.4.6](../records/6e/6e9be8970ba41799bdf0229591d7b513c91101a965f8e2f662b12d429c86d73c.json) · `grids:bnbc:2020:p06:figure:6.4.6`
+- [numbered asset context · bnbc:2020:p06:figure:6.4.8](../records/00/00333e11e88b3b9d0ab27a772f723ae1c4f1ff374089114dc65a194ab21e01d4.json) · `grids:bnbc:2020:p06:figure:6.4.8`
+- [Performance of treated bamboo](../records/1d/1da06f56be0f69ed52628a4288f8e7ae56efc96d1897ee489a05a7f6ae7d401c.json) · `bnbc:2020:p06:chapter:4:clause:4.4.6.3.1`
+- [Permissible Stresses](../records/c8/c8ca2905fff74025756be5c404924d7dceaebb2fea2901ca9b211c47a08606ca.json) · `bnbc:2020:p06:chapter:4:clause:4.5`
+- [Pin And Wire Bound Joints](../records/4e/4e6c1c41a0586742ed96f635cb3bb869c76ac450e29f684125bd62299b13c420.json) · `bnbc:2020:p06:chapter:4:clause:4.7.1.3.3`
+- [Protruded portion of the nodes shall be flushed smooth. Bamboo shall be](../records/b2/b221f8c22e757a5e97e1baa6ccaae4bdbcedc0a8d2547887d537db3f8ddfbdf2.json) · `bnbc:2020:p06:chapter:4:clause:4.4.5.3.2`
+- [Related References](../records/b0/b060b3cb7f234a2503fe162908e4413831a66eef957a48e8a3bf365d17c4c541.json) · `bnbc:2020:p06:chapter:4:clause:4.9`
+- [Schematization of bamboo as a structural material](../records/f3/f3361be6ddae18e41c6b6968a72cbb827e817d2ce01da4f983b9869e67d2cfe3.json) · `bnbc:2020:p06:chapter:4:clause:4.6.5.2`
+- [Scope](../records/20/20084c2796fdc32affe01c05b50f0a781f86c82a48d2c83cd419251c4bdcc9c9.json) · `bnbc:2020:p06:chapter:4:clause:4.1`
+- [Solid bamboos or bamboos whose wall thickness (w) is comparatively more](../records/bd/bdaa8b8adcc6acc0c42f6842dffd844dc4477669d5d2289fee0940346b22037b.json) · `bnbc:2020:p06:chapter:4:clause:4.5.3`
+- [Species of Bamboo](../records/39/395d5516a8ccaa2599b12d017691a6a67ad07905d6b22d44479a5805144d8cf2.json) · `bnbc:2020:p06:chapter:4:clause:4.4.1`
+- [Storage of Bamboo](../records/31/312c53c5c0b5bd04ca9a0100350354f520a71bcf53e349e07b9c7c5b51fe01dd.json) · `bnbc:2020:p06:chapter:4:clause:4.8`
+- [Structural Forms](../records/8d/8d70911e4edf2eb2a0908dc5aba80000b6caf228121d34772e195dad33cdcb06.json) · `bnbc:2020:p06:chapter:4:clause:4.6.5`
+- [Structural Purpose Definitions](../records/a9/a9bf2b2716f32abc87514d770b15a12425dbe10fc7c9b1e2a4f2c97bd820d07a.json) · `bnbc:2020:p06:chapter:4:clause:4.2.2`
+- [Symbols](../records/f6/f68375c604334bca69abbcf7d55c27fa10da8b182a9d0a2f2b94d332db1e22ef.json) · `bnbc:2020:p06:chapter:4:clause:4.3`
+- [Taper](../records/3b/3bb8a24ac55162eb7624d5cb9b6f5bccddde8f7f8da2101affafb14df0e5b219.json) · `bnbc:2020:p06:chapter:4:clause:4.4.5`
+- [Terminology](../records/ab/ab1fb19de917d2f1ecdd4b910d09aaddb13ac8b272850b78484542e65f323a92.json) · `bnbc:2020:p06:chapter:4:clause:4.2`
+- [Tests on full scale joints or on components shall be carried out in a](../records/a1/a167c729079f71489f1b1ce85ed9ddc946649b6d2bce5e6394a736a5eff28792.json) · `bnbc:2020:p06:chapter:4:clause:4.7.1.5`
+- [The ends in open beams, joists, rafters, purlins shall be suitably plugged.](../records/11/11214b1638303b94a02e017ca9f2ecf90cb9f4fa2129c7d26e8ff54defad4746.json) · `bnbc:2020:p06:chapter:4:clause:4.6.8.7`
+- [The maximum bending stress shall be calculated and compared with the](../records/0f/0f108b6547331b5062d793c5c8029248d2ed3eb5204378bd13fc1041aadc4bac.json) · `bnbc:2020:p06:chapter:4:clause:4.6.6.4`
+- [The minimum length of culms shall be preferably 6 m for facilitating close](../records/57/57754353ac493c0115e28650a52676b8118b1a9b05a4ea821d3d5da269b6f46c.json) · `bnbc:2020:p06:chapter:4:clause:4.4.4.1.2`
+- [The moment of inertia, I shall be determined as follows:](../records/28/28e5c7fda6780ddf84c0bfc43e908d60e68dc02a00c68e0b18d87bd6dd3885b1.json) · `bnbc:2020:p06:chapter:4:clause:4.6.6.3`
+- [The safe working stresses for 18 species of bamboos are given in](../records/3e/3eda93930c4bb8a1f80fd39c4c049bd60b4d8b07a284153fa61f57f146055efe.json) · `bnbc:2020:p06:chapter:4:clause:4.5.4`
+- [The spacing of trusses shall be consistent with use of bamboo purlins (2 m to](../records/6d/6d663d3626016fdc69982db4f4751d8897962378d3308a79558e52aa1a199072.json) · `bnbc:2020:p06:chapter:4:clause:4.6.8.6`
+- [The tendency of bamboo beams to acquire a large deflection under long](../records/81/8193efd77b537fb06656a05ffd406a302a7151d95953e4788ca976ae0e50eb15.json) · `bnbc:2020:p06:chapter:4:clause:4.6.6.2`
+- [The truss height shall exceed 0.15 times the span in case of a triangular truss](../records/99/99481b7dc9da83c90651bebb318ed223c6cebd13bd8ce7e914948e9db8245672.json) · `bnbc:2020:p06:chapter:4:clause:4.6.8.3`
+- [Traditional practices](../records/b8/b805ac599b059f9241dd50164e81dbc0f99aad1cf178c500475f22d9ef39ec7a.json) · `bnbc:2020:p06:chapter:4:clause:4.7.1.1`
+- [Treatability](../records/fe/fe294ef5793dea214139351accc369f1bb4208361134e0e4ba2e0598d7ade394.json) · `bnbc:2020:p06:chapter:4:clause:4.4.6.2`
+- [Truss shall be analysed from principles of structural mechanics for the](../records/ba/ba8815624e84f783e2a95cbc2663e4f865c612037a5dd9619f38dbeda44389c5.json) · `bnbc:2020:p06:chapter:4:clause:4.6.8.2`

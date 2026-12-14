@@ -1,0 +1,2049 @@
+{
+  "clean_text": "3486 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n6.3.2.5 In axial and flexural calculations of reinforced concrete, the tensile strength\nof concrete shall be neglected.\n6.3.2.6 The relationship between concrete compressive stress distribution and\nconcrete strain shall be assumed to be rectangular, trapezoidal, parabolic, or any\nother shape that results in prediction of strength in substantial agreement with results\nof comprehensive tests.\n6.3.2.7 An equivalent rectangular concrete stress distribution defined by Sections\n6.3.2.7.1 to 6.3.2.7.3 below shall satisfy the requirements of Sec 6.3.2.6.\n6.3.2.7.1 Concrete stress of 0.85 f  shall be assumed uniformly distributed over\nc\nan equivalent compression zone bounded by edges of the cross section and a straight\nline located parallel to the neutral axis at a distance a  c from the fibre of\n1\nmaximum compressive strain.\n6.3.2.7.2 Distance from the fibre of maximum strain to the neutral axis, , shall\n(cid:25)\nbe measured in a direction perpendicular to the neutral axis.\n6.3.2.7.3 For f between 17 and 28 MPa, shall be taken as 0.85. For f above\nc c\n28 MPa,  shall be reduced linearly at a rate of 0.05 for each 7 MPa of strength in\n1\nexcess of 28 MPa, but  shall not be taken less than 0.65. For f between 28 and 56\n1 c\nMPa,  may be calculated from Eq. 6.6.7.\n1\n′ (6.6.7)\n†(cid:28) =0.85−0.007143((cid:6)(cid:2) −28) 2(cid:144)0 0.65≤†(cid:28) ≤0.85\n6.3.3 General Principles and Requirements\n6.3.3.1 Stress and strain compatibility using assumptions in Sec 6.3.2 shall be the\nbasis for design of cross sections subject to flexure or axial loads, or a combination\nthereof.\n6.3.3.2 A cross section shall be considered to be in balanced strain conditions when\nthe tension reinforcement reaches the strain corresponding to just as concrete in\ncompression reaches its assumed ultimate strain of 0.003.\n(cid:6)(cid:8)\n6.3.3.3 Sections are compression-controlled if the net tensile strain in the extreme\ntension steel, , is equal to or less than the compression-controlled strain limit when\nthe concrete i (cid:12) n(cid:5) compression reaches its assumed strain limit of 0.003, Figure 6.6.3.\nThe compression-controlled strain limit is the net tensile strain in the reinforcement\nat balanced strain conditions. For Grade 420 reinforcement, it shall be permitted to\nset the compression-controlled strain limit equal to 0.002. For other grades\ncompression-controlled strain limit may be determined by dividing the yield strength\nby modulus of elasticity E and then rounding the value obtained to four significant\ndigits after the decimal. For example, for Grade 500 reinforcement, the compression-\ncontrolled strain limit shall equal to 0.0025.\nBNBC 2020 Part VI Chapter 6",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25716,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25716,
+            83.8923
+          ],
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0,
+          "text": "3486evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "3486 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        98.8704,
+        485.98638,
+        109.4304
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            98.8704,
+            485.98638,
+            109.4304
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "6.3.2.5Inaxialandflexuralcalculationsofreinforcedconcrete,thetensilestrength"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "6.3.2.5 In axial and flexural calculations of reinforced concrete, the tensile strength"
+    },
+    {
+      "bbox": [
+        125.9999,
+        112.9104,
+        253.42268,
+        123.4707
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            112.9104,
+            253.42268,
+            123.4707
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "ofconcreteshallbeneglected."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "of concrete shall be neglected."
+    },
+    {
+      "bbox": [
+        125.9999,
+        132.8307,
+        485.98791,
+        143.3907
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            132.8307,
+            485.98791,
+            143.3907
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "6.3.2.6Therelationshipbetweenconcretecompressivestressdistributionand"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "6.3.2.6 The relationship between concrete compressive stress distribution and"
+    },
+    {
+      "bbox": [
+        125.9999,
+        146.8707,
+        486.10227,
+        157.4307
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            146.8707,
+            486.10227,
+            157.4307
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "concretestrainshallbeassumedtoberectangular,trapezoidal,parabolic,orany"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "concrete strain shall be assumed to be rectangular, trapezoidal, parabolic, or any"
+    },
+    {
+      "bbox": [
+        125.9999,
+        160.9107,
+        485.90139,
+        171.4707
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            160.9107,
+            485.90139,
+            171.4707
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "othershapethatresultsinpredictionofstrengthinsubstantialagreementwithresults"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "other shape that results in prediction of strength in substantial agreement with results"
+    },
+    {
+      "bbox": [
+        125.9999,
+        174.8307,
+        224.74422,
+        185.3907
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            174.8307,
+            224.74422,
+            185.3907
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "ofcomprehensivetests."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "of comprehensive tests."
+    },
+    {
+      "bbox": [
+        125.9999,
+        194.8707,
+        486.0167,
+        205.4307
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            194.8707,
+            486.0167,
+            205.4307
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "6.3.2.7AnequivalentrectangularconcretestressdistributiondefinedbySections"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "6.3.2.7 An equivalent rectangular concrete stress distribution defined by Sections"
+    },
+    {
+      "bbox": [
+        125.9999,
+        208.9107,
+        430.00566,
+        219.4707
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            208.9107,
+            430.00566,
+            219.4707
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "6.3.2.7.1to6.3.2.7.3belowshallsatisfytherequirementsofSec6.3.2.6."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "6.3.2.7.1 to 6.3.2.7.3 below shall satisfy the requirements of Sec 6.3.2.6."
+    },
+    {
+      "bbox": [
+        125.9999,
+        227.23998,
+        484.58424,
+        239.2015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            227.23998,
+            163.26395,
+            237.79998
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.3.2.7.1"
+        },
+        {
+          "bbox": [
+            182.63509,
+            227.6307,
+            258.14455,
+            238.1907
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "Concretestressof"
+        },
+        {
+          "bbox": [
+            262.43972,
+            229.5214,
+            281.10151,
+            239.2014
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.68,
+          "text": "0.85"
+        },
+        {
+          "bbox": [
+            285.60008,
+            229.5215,
+            288.28601,
+            239.2015
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 9.68,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            291.7199,
+            228.9214,
+            294.10632,
+            238.6014
+          ],
+          "font": "HLMZKI+Symbol",
+          "size": 9.68,
+          "text": ""
+        },
+        {
+          "bbox": [
+            299.51975,
+            227.6306,
+            484.58424,
+            238.1906
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "shallbeassumeduniformlydistributedover"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "HLMZKI+Symbol",
+          "size": 9.68
+        },
+        {
+          "characters": 4,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 9.68
+        },
+        {
+          "characters": 54,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 9.68
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "6.3.2.7.1 Concrete stress of 0.85 f  shall be assumed uniformly distributed over"
+    },
+    {
+      "bbox": [
+        289.68032,
+        235.0874,
+        292.18282,
+        240.7344
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            289.68032,
+            235.0874,
+            292.18282,
+            240.7344
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 5.647,
+          "text": "c"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 5.647
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "c"
+    },
+    {
+      "bbox": [
+        125.99777,
+        243.2306,
+        484.72924,
+        253.7906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99777,
+            243.2306,
+            484.72924,
+            253.7906
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "anequivalentcompressionzoneboundedbyedgesofthecrosssectionandastraight"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "an equivalent compression zone bounded by edges of the cross section and a straight"
+    },
+    {
+      "bbox": [
+        125.99697,
+        255.5906,
+        484.58939,
+        266.75669
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99697,
+            255.5906,
+            360.47416,
+            266.1506
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "linelocatedparalleltotheneutralaxisatadistance"
+        },
+        {
+          "bbox": [
+            366.95893,
+            256.16862,
+            372.24287,
+            266.75662
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 10.588,
+          "text": "a"
+        },
+        {
+          "bbox": [
+            376.1998,
+            256.16862,
+            382.00157,
+            266.75662
+          ],
+          "font": "HLMZKI+Symbol",
+          "size": 10.588,
+          "text": ""
+        },
+        {
+          "bbox": [
+            385.26285,
+            256.16837,
+            394.67851,
+            266.75669
+          ],
+          "font": "HLMZKI+Symbol",
+          "size": 10.58832,
+          "text": ""
+        },
+        {
+          "bbox": [
+            396.11876,
+            256.16862,
+            400.8109,
+            266.75662
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 10.588,
+          "text": "c"
+        },
+        {
+          "bbox": [
+            408.47966,
+            255.5906,
+            484.58939,
+            266.1506
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "fromthefibreof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "HLMZKI+Symbol",
+          "size": 10.588
+        },
+        {
+          "characters": 1,
+          "font": "HLMZKI+Symbol",
+          "size": 10.58832
+        },
+        {
+          "characters": 60,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        },
+        {
+          "characters": 2,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 10.588
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "line located parallel to the neutral axis at a distance a  c from the fibre of"
+    },
+    {
+      "bbox": [
+        392.63838,
+        262.27204,
+        395.72052,
+        268.44804
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            392.63838,
+            262.27204,
+            395.72052,
+            268.44804
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 6.176,
+          "text": "1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 6.176
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "1"
+    },
+    {
+      "bbox": [
+        125.9974,
+        270.2306,
+        252.34128,
+        280.7906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9974,
+            270.2306,
+            252.34128,
+            280.7906
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "maximumcompressivestrain."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "maximum compressive strain."
+    },
+    {
+      "bbox": [
+        125.99754,
+        289.63988,
+        484.60503,
+        300.5906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99754,
+            289.63988,
+            163.26168,
+            300.19988
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.3.2.7.2"
+        },
+        {
+          "bbox": [
+            182.63273,
+            290.0306,
+            484.60503,
+            300.5906
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "Distancefromthefibreofmaximumstraintotheneutralaxis,,shall"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "6.3.2.7.2 Distance from the fibre of maximum strain to the neutral axis, , shall"
+    },
+    {
+      "bbox": [
+        453.48014,
+        298.19348,
+        458.8028,
+        308.75348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            453.48014,
+            298.19348,
+            458.8028,
+            308.75348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "(cid:25)"
+    },
+    {
+      "bbox": [
+        125.99155,
+        303.9506,
+        377.34926,
+        314.5106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99155,
+            303.9506,
+            377.34926,
+            314.5106
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "bemeasuredinadirectionperpendiculartotheneutralaxis."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 52,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "be measured in a direction perpendicular to the neutral axis."
+    },
+    {
+      "bbox": [
+        125.99654,
+        323.59988,
+        484.44454,
+        335.5614
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99654,
+            323.59988,
+            163.26059,
+            334.15988
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.3.2.7.3"
+        },
+        {
+          "bbox": [
+            179.99674,
+            323.9906,
+            194.54668,
+            334.5506
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "For"
+        },
+        {
+          "bbox": [
+            198.7201,
+            325.8814,
+            201.40603,
+            335.5614
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 9.68,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            204.8399,
+            325.2814,
+            207.22632,
+            334.9614
+          ],
+          "font": "HLMZKI+Symbol",
+          "size": 9.68,
+          "text": ""
+        },
+        {
+          "bbox": [
+            209.6349,
+            323.9906,
+            444.37902,
+            334.5506
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "between17and28MPa,shallbetakenas0.85.For"
+        },
+        {
+          "bbox": [
+            448.55963,
+            325.8814,
+            451.24556,
+            335.5614
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 9.68,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            454.6798,
+            325.2814,
+            457.06622,
+            334.9614
+          ],
+          "font": "HLMZKI+Symbol",
+          "size": 9.68,
+          "text": ""
+        },
+        {
+          "bbox": [
+            459.4798,
+            323.9906,
+            484.44454,
+            334.5506
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "above"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "HLMZKI+Symbol",
+          "size": 9.68
+        },
+        {
+          "characters": 48,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        },
+        {
+          "characters": 2,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 9.68
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "6.3.2.7.3 For f between 17 and 28 MPa, shall be taken as 0.85. For f above"
+    },
+    {
+      "bbox": [
+        202.80033,
+        331.44731,
+        455.14237,
+        337.09431
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            202.80033,
+            331.44731,
+            455.14237,
+            337.09431
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 5.647,
+          "text": "cc"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 5.647
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "c c"
+    },
+    {
+      "bbox": [
+        125.99662,
+        338.0306,
+        484.6667,
+        349.411
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99662,
+            338.0306,
+            162.11161,
+            348.5906
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "28MPa,"
+        },
+        {
+          "bbox": [
+            166.19267,
+            339.5003,
+            175.00575,
+            349.411
+          ],
+          "font": "HLMZKI+Symbol",
+          "size": 9.9107,
+          "text": ""
+        },
+        {
+          "bbox": [
+            182.39989,
+            338.0306,
+            484.6667,
+            348.5906
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "shallbereducedlinearlyatarateof0.05foreach7MPaofstrengthin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "HLMZKI+Symbol",
+          "size": 9.9107
+        },
+        {
+          "characters": 64,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "28 MPa,  shall be reduced linearly at a rate of 0.05 for each 7 MPa of strength in"
+    },
+    {
+      "bbox": [
+        173.8799,
+        345.14211,
+        176.76462,
+        350.92311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            345.14211,
+            176.76462,
+            350.92311
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 5.781,
+          "text": "1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 5.781
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "1"
+    },
+    {
+      "bbox": [
+        125.99856,
+        350.41211,
+        484.6696,
+        363.2478
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99856,
+            351.9506,
+            219.76325,
+            362.5106
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "excessof28MPa,but"
+        },
+        {
+          "bbox": [
+            223.5599,
+            350.41211,
+            230.33648,
+            362.77911
+          ],
+          "font": "HLMZKI+Symbol",
+          "size": 12.367,
+          "text": ""
+        },
+        {
+          "bbox": [
+            235.3199,
+            351.9506,
+            390.01408,
+            362.5106
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "shallnotbetakenlessthan0.65.For"
+        },
+        {
+          "bbox": [
+            394.19945,
+            352.6078,
+            397.15175,
+            363.2478
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 10.64,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            400.3198,
+            352.0078,
+            402.94289,
+            362.6478
+          ],
+          "font": "HLMZKI+Symbol",
+          "size": 10.64,
+          "text": ""
+        },
+        {
+          "bbox": [
+            405.1148,
+            351.9506,
+            484.6696,
+            362.5106
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "between28and56"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "HLMZKI+Symbol",
+          "size": 10.64
+        },
+        {
+          "characters": 1,
+          "font": "HLMZKI+Symbol",
+          "size": 12.367
+        },
+        {
+          "characters": 62,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 10.64
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "excess of 28 MPa, but  shall not be taken less than 0.65. For f between 28 and 56"
+    },
+    {
+      "bbox": [
+        229.79996,
+        357.57721,
+        401.02992,
+        364.93449
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            229.79996,
+            357.57721,
+            233.4001,
+            364.79121
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 7.214,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            398.27969,
+            358.72849,
+            401.02992,
+            364.93449
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.206,
+          "text": "c"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 7.214
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.206
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "1 c"
+    },
+    {
+      "bbox": [
+        125.99713,
+        365.9906,
+        310.39404,
+        377.371
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99713,
+            365.9906,
+            148.55198,
+            376.5506
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "MPa,"
+        },
+        {
+          "bbox": [
+            152.39267,
+            367.4603,
+            161.20575,
+            377.371
+          ],
+          "font": "HLMZKI+Symbol",
+          "size": 9.9107,
+          "text": ""
+        },
+        {
+          "bbox": [
+            168.23488,
+            365.9906,
+            310.39404,
+            376.5506
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "maybecalculatedfromEq.6.6.7."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "HLMZKI+Symbol",
+          "size": 9.9107
+        },
+        {
+          "characters": 32,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "MPa,  may be calculated from Eq. 6.6.7."
+    },
+    {
+      "bbox": [
+        160.0799,
+        373.10211,
+        162.96462,
+        378.88311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            160.0799,
+            373.10211,
+            162.96462,
+            378.88311
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 5.781,
+          "text": "1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 5.781
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "1"
+    },
+    {
+      "bbox": [
+        271.79974,
+        384.5456,
+        462.14104,
+        396.5906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            271.79974,
+            384.5456,
+            273.45223,
+            392.1056
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 7.56,
+          "text": "′"
+        },
+        {
+          "bbox": [
+            434.04089,
+            386.0306,
+            462.14104,
+            396.5906
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "(6.6.7)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 7.56
+        },
+        {
+          "characters": 7,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "′ (6.6.7)"
+    },
+    {
+      "bbox": [
+        161.99975,
+        393.83348,
+        404.36275,
+        404.75348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99975,
+            394.19348,
+            168.38695,
+            404.75348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "†"
+        },
+        {
+          "bbox": [
+            167.39947,
+            396.38948,
+            171.7684,
+            403.94948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)"
+        },
+        {
+          "bbox": [
+            175.19963,
+            393.83348,
+            271.11704,
+            404.75348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=0.85−0.007143((cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            269.03999,
+            396.38948,
+            272.85054,
+            403.94948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            275.99974,
+            393.83348,
+            367.10441,
+            404.75348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "−28)2(cid:144)(cid:144)(cid:144)(cid:144)(cid:144)(cid:144)(cid:144)(cid:144)(cid:144)00.65≤†"
+        },
+        {
+          "bbox": [
+            366.12019,
+            396.38948,
+            370.48911,
+            403.94948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)"
+        },
+        {
+          "bbox": [
+            373.92034,
+            394.19348,
+            404.36275,
+            404.75348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "≤0.85"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 49,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "†(cid:28) =0.85−0.007143((cid:6)(cid:2) −28) 2(cid:144)0 0.65≤†(cid:28) ≤0.85"
+    },
+    {
+      "bbox": [
+        126.00044,
+        405.55988,
+        330.84414,
+        416.5106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00044,
+            405.55988,
+            147.6643,
+            416.11988
+          ],
+          "font": "LVJELN+Calibri,Bold",
+          "size": 10.56,
+          "text": "6.3.3"
+        },
+        {
+          "bbox": [
+            162.00091,
+            405.9506,
+            330.84414,
+            416.5106
+          ],
+          "font": "DGSKBM+TimesNewRoman,Bold",
+          "size": 10.56,
+          "text": "GeneralPrinciplesandRequirements"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "DGSKBM+TimesNewRoman,Bold",
+          "size": 10.56
+        },
+        {
+          "characters": 5,
+          "font": "LVJELN+Calibri,Bold",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "6.3.3 General Principles and Requirements"
+    },
+    {
+      "bbox": [
+        125.99944,
+        425.9906,
+        485.99655,
+        436.5506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99944,
+            425.9906,
+            485.99655,
+            436.5506
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "6.3.3.1StressandstraincompatibilityusingassumptionsinSec6.3.2shallbethe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "6.3.3.1 Stress and strain compatibility using assumptions in Sec 6.3.2 shall be the"
+    },
+    {
+      "bbox": [
+        125.99491,
+        440.0306,
+        485.98139,
+        450.5906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99491,
+            440.0306,
+            485.98139,
+            450.5906
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "basisfordesignofcrosssectionssubjecttoflexureoraxialloads,oracombination"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "basis for design of cross sections subject to flexure or axial loads, or a combination"
+    },
+    {
+      "bbox": [
+        125.9999,
+        453.9506,
+        158.39454,
+        464.5106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            453.9506,
+            158.39454,
+            464.5106
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "thereof."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "thereof."
+    },
+    {
+      "bbox": [
+        125.9999,
+        472.4306,
+        486.10709,
+        482.9906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            472.4306,
+            486.10709,
+            482.9906
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "6.3.3.2Acrosssectionshallbeconsideredtobeinbalancedstrainconditionswhen"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "6.3.3.2 A cross section shall be considered to be in balanced strain conditions when"
+    },
+    {
+      "bbox": [
+        125.9999,
+        484.4306,
+        486.10948,
+        494.9906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            484.4306,
+            486.10948,
+            494.9906
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "thetensionreinforcementreachesthestraincorrespondingtojustasconcretein"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "the tension reinforcement reaches the strain corresponding to just as concrete in"
+    },
+    {
+      "bbox": [
+        125.9979,
+        496.4305,
+        367.87035,
+        506.9906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9979,
+            496.4305,
+            367.87035,
+            506.9906
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "compressionreachesitsassumedultimatestrainof0.003."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 50,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "compression reaches its assumed ultimate strain of 0.003."
+    },
+    {
+      "bbox": [
+        394.20235,
+        492.59348,
+        402.69666,
+        503.15348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            394.20235,
+            492.59348,
+            399.99931,
+            503.15348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            397.92027,
+            494.78948,
+            402.69666,
+            502.34948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "(cid:6)(cid:8)"
+    },
+    {
+      "bbox": [
+        125.99771,
+        514.4305,
+        485.88063,
+        524.9905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99771,
+            514.4305,
+            485.88063,
+            524.9905
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "6.3.3.3Sectionsarecompression-controlledifthenettensilestrainintheextreme"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "6.3.3.3 Sections are compression-controlled if the net tensile strain in the extreme"
+    },
+    {
+      "bbox": [
+        125.99871,
+        526.4305,
+        486.10741,
+        536.9905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99871,
+            526.4305,
+            486.10741,
+            536.9905
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "tensionsteel,,isequaltoorlessthanthecompression-controlledstrainlimitwhen"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "tension steel, , is equal to or less than the compression-controlled strain limit when"
+    },
+    {
+      "bbox": [
+        125.99971,
+        534.59338,
+        486.09893,
+        548.9905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99971,
+            538.4305,
+            184.60979,
+            548.9905
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "theconcretei"
+        },
+        {
+          "bbox": [
+            184.07915,
+            534.59338,
+            188.87482,
+            545.15338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)"
+        },
+        {
+          "bbox": [
+            184.55968,
+            538.4305,
+            189.82965,
+            548.9905
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "n"
+        },
+        {
+          "bbox": [
+            188.63947,
+            536.78938,
+            191.95955,
+            544.34938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            193.43978,
+            538.4305,
+            486.09893,
+            548.9905
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "compressionreachesitsassumedstrainlimitof0.003,Figure6.6.3."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 72,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "the concrete i (cid:12) n(cid:5) compression reaches its assumed strain limit of 0.003, Figure 6.6.3."
+    },
+    {
+      "bbox": [
+        125.99968,
+        550.4305,
+        486.05011,
+        560.9905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99968,
+            550.4305,
+            486.05011,
+            560.9905
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "Thecompression-controlledstrainlimitisthenettensilestraininthereinforcement"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "The compression-controlled strain limit is the net tensile strain in the reinforcement"
+    },
+    {
+      "bbox": [
+        125.99968,
+        562.4305,
+        486.1013,
+        572.9905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99968,
+            562.4305,
+            486.1013,
+            572.9905
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "atbalancedstrainconditions.ForGrade420reinforcement,itshallbepermittedto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "at balanced strain conditions. For Grade 420 reinforcement, it shall be permitted to"
+    },
+    {
+      "bbox": [
+        125.99968,
+        574.4305,
+        486.01127,
+        584.9905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99968,
+            574.4305,
+            486.01127,
+            584.9905
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "setthecompression-controlledstrainlimitequalto0.002.Forothergrades"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "set the compression-controlled strain limit equal to 0.002. For other grades"
+    },
+    {
+      "bbox": [
+        125.99968,
+        586.4305,
+        485.99172,
+        596.9905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99968,
+            586.4305,
+            485.99172,
+            596.9905
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "compression-controlledstrainlimitmaybedeterminedbydividingtheyieldstrength"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 43,
+      "margin_candidate": null,
+      "text": "compression-controlled strain limit may be determined by dividing the yield strength"
+    },
+    {
+      "bbox": [
+        125.99469,
+        598.4305,
+        486.04652,
+        608.9905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99469,
+            598.4305,
+            486.04652,
+            608.9905
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "bymodulusofelasticityEandthenroundingthevalueobtainedtofoursignificant"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 44,
+      "margin_candidate": null,
+      "text": "by modulus of elasticity E and then rounding the value obtained to four significant"
+    },
+    {
+      "bbox": [
+        126.00068,
+        610.4305,
+        486.13704,
+        620.9905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00068,
+            610.4305,
+            486.13704,
+            620.9905
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "digitsafterthedecimal.Forexample,forGrade500reinforcement,thecompression-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 45,
+      "margin_candidate": null,
+      "text": "digits after the decimal. For example, for Grade 500 reinforcement, the compression-"
+    },
+    {
+      "bbox": [
+        126.00068,
+        622.4305,
+        309.80034,
+        632.9905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00068,
+            622.4305,
+            309.80034,
+            632.9905
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "controlledstrainlimitshallequalto0.0025."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 40,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 46,
+      "margin_candidate": null,
+      "text": "controlled strain limit shall equal to 0.0025."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 47,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 6"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 438,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "3486 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   6.3.2.5 In axial and flexural calculations of reinforced concrete, the tensile strength of concrete shall be neglected. 6.3.2.6  The relationship between concrete compressive stress distribution and concrete strain shall be assumed to be rectangular, trapezoidal, parabolic, or any other shape that results in prediction of strength in substantial agreement with results of comprehensive tests. 6.3.2.7  An equivalent rectangular concrete stress distribution defined by Sections 6.3.2.7.1 to 6.3.2.7.3 below shall satisfy the requirements of Sec 6.3.2.6. 6.3.2.7.1  Concrete stress of cf85.0 shall be assumed uniformly distributed over an equivalent compression zone bounded by edges of the cross section and a straight line located parallel to the neutral axis at a distance ca1 from the fibre of maximum compressive strain. 6.3.2.7.2  Distance from the fibre of maximum strain to the neutral axis, (cid:25), shall be measured in a direction perpendicular to the neutral axis. 6.3.2.7.3 Forcfbetween 17 and 28 MPa,shall be taken as 0.85. Forcfabove 28 MPa, 1 shall be reduced linearly at a rate of 0.05 for each 7 MPa of strength in excess of 28 MPa, but 1shall not be taken less than 0.65. Forcfbetween 28 and 56 MPa, 1 may be calculated from Eq. 6.6.7. †(cid:28)=0.85−0.007143((cid:6)(cid:2)′−28) 2(cid:144)0  0.65≤†(cid:28)≤0.85 (6.6.7) 6.3.3 General Principles and Requirements 6.3.3.1 Stress and strain compatibility using assumptions in Sec 6.3.2 shall be the basis for design of cross sections subject to flexure or axial loads, or a combination thereof. 6.3.3.2  A cross section shall be considered to be in balanced strain conditions when the tension reinforcement reaches the strain corresponding to (cid:6)(cid:8) just as concrete in compression reaches its assumed ultimate strain of 0.003. 6.3.3.3 Sections are compression-controlled if the net tensile strain in the extreme tension steel, (cid:12)(cid:5), is equal to or less than the compression-controlled strain limit when the concrete in compression reaches its assumed strain limit of 0.003, Figure 6.6.3. The compression-controlled strain limit is the net tensile strain in the reinforcement at balanced strain conditions. For Grade 420 reinforcement, it shall be permitted to set the compression-controlled strain limit equal to 0.002. For other grades compression-controlled strain limit may be determined by dividing the yield strength by modulus of elasticity E and then rounding the value obtained to four significant digits after the decimal. For example, for Grade 500 reinforcement, the compression-controlled strain limit shall equal to 0.0025. BNBC 2020Part VIChapter 6",
+  "raw_text": "3486 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n6.3.2.5 In axial and flexural calculations of reinforced concrete, the tensile strength\nof concrete shall be neglected.\n6.3.2.6 The relationship between concrete compressive stress distribution and\nconcrete strain shall be assumed to be rectangular, trapezoidal, parabolic, or any\nother shape that results in prediction of strength in substantial agreement with results\nof comprehensive tests.\n6.3.2.7 An equivalent rectangular concrete stress distribution defined by Sections\n6.3.2.7.1 to 6.3.2.7.3 below shall satisfy the requirements of Sec 6.3.2.6.\n6.3.2.7.1 Concrete stress of 0.85 f  shall be assumed uniformly distributed over\nc\nan equivalent compression zone bounded by edges of the cross section and a straight\nline located parallel to the neutral axis at a distance a  c from the fibre of\n1\nmaximum compressive strain.\n6.3.2.7.2 Distance from the fibre of maximum strain to the neutral axis, , shall\n(cid:25)\nbe measured in a direction perpendicular to the neutral axis.\n6.3.2.7.3 For f between 17 and 28 MPa, shall be taken as 0.85. For f above\nc c\n28 MPa,  shall be reduced linearly at a rate of 0.05 for each 7 MPa of strength in\n1\nexcess of 28 MPa, but  shall not be taken less than 0.65. For f between 28 and 56\n1 c\nMPa,  may be calculated from Eq. 6.6.7.\n1\n′ (6.6.7)\n†(cid:28) =0.85−0.007143((cid:6)(cid:2) −28) 2(cid:144)0 0.65≤†(cid:28) ≤0.85\n6.3.3 General Principles and Requirements\n6.3.3.1 Stress and strain compatibility using assumptions in Sec 6.3.2 shall be the\nbasis for design of cross sections subject to flexure or axial loads, or a combination\nthereof.\n6.3.3.2 A cross section shall be considered to be in balanced strain conditions when\nthe tension reinforcement reaches the strain corresponding to just as concrete in\ncompression reaches its assumed ultimate strain of 0.003.\n(cid:6)(cid:8)\n6.3.3.3 Sections are compression-controlled if the net tensile strain in the extreme\ntension steel, , is equal to or less than the compression-controlled strain limit when\nthe concrete i (cid:12) n(cid:5) compression reaches its assumed strain limit of 0.003, Figure 6.6.3.\nThe compression-controlled strain limit is the net tensile strain in the reinforcement\nat balanced strain conditions. For Grade 420 reinforcement, it shall be permitted to\nset the compression-controlled strain limit equal to 0.002. For other grades\ncompression-controlled strain limit may be determined by dividing the yield strength\nby modulus of elasticity E and then rounding the value obtained to four significant\ndigits after the decimal. For example, for Grade 500 reinforcement, the compression-\ncontrolled strain limit shall equal to 0.0025.\nBNBC 2020 Part VI Chapter 6",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

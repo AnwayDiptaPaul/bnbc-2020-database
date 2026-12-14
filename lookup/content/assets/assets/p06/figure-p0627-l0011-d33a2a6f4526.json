@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    126.1199,
+    462.12058,
+    486.29357,
+    472.08058
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 2,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 11,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.8.4:at:pdf-0627-line-0011-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.8.4",
+  "official_reference_id": "bnbc:2020:p06:figure:6.8.4",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 627,
+  "raw_line_sha256": "af2e393ff94f1f1f90d7ee901ce1d983262cda4f7ecb78c930ff0a1677bf9131",
+  "raw_page": "raw/part-06/page-0627.json",
+  "raw_page_sha256": "afc1c4baec3940fb0d26d87d2c1b882a7af4b531dc09f707fa7b7a4a4c822e03",
+  "raw_text": "Figure 6.8.4 Transverse Reinforcement Requirements for Flexural Members of Special",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0627-l0011-d33a2a6f4526.png",
+    "pdf_page": 627,
+    "pixel_bbox": [
+      378,
+      638,
+      1459,
+      1417
+    ],
+    "pixels": [
+      1081,
+      779
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "e50d37324d195ef5f410c47184968b92953b105ecb2c129df92d38d4ef1023d9",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    126.1199,
+    212.76,
+    486.29357,
+    472.08058
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:8:clause:8.3.4.3"
+  ],
+  "text_offset": 0
+}

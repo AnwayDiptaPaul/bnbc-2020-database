@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 963 · Hollow block of 240mmx114mmx70mm 3H](../records/07/07b103ed9e190b9c056210bf4aaf3295e0417aee0c52141246772a0b3987a58e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:39`
+- [PWD item 964 · 140 mm non load bearing concrete hollow block](../records/80/80727d74be84d3aebb2f152802632b044dd1f2f032c8dca54c6702d57fecaa82.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:40`
+- [PWD item 965 · Transportation 140/190 mm block](../records/95/952e9e833d7fd1b8b39ce871caa67cb991b8de319e86247c76e55bcb837ca9e4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:41`
+- [PWD item 966 · 140 mm load bearing concrete hollow block](../records/1d/1d8885688e72ca73fcbe57855c95eef8f88ef28b80442560c73d05b4fcc523e7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:42`
+- [PWD item 967 · 190 mm load bearing concrete hollow block](../records/98/9837e0d7d178aab24e8df64706a5f44bde4195d53106b0e609a7c6e74b24d683.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:43`
+- [PWD item 968 · 150 mm concrete ceiling block](../records/14/14099c1373ff2cff500d1539e58a82d571e6138a7e4a884c0983eaa24fc2057a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:44`
+- [PWD item 969 · Transportation 150/200 mm ceiling block](../records/c4/c495945f31d5efb298ef73b5e7ae1ca58248f0bf96de27778064cdc3b5f19ee5.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:3`
+- [PWD item 97 · Hire charge of survey instrument (Level / Theodolite etc.)](../records/a7/a7b2516d1cd528afb052554e5b7475f36a42ce8882b77d6e221e9364823c7fdf.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0017:table:1:row:6`
+- [PWD item 970 · 200 mm concrete ceiling block](../records/b5/b526300c23206ff59b88d6e208c37c167197452dbdcdd5463907e2a546838e06.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:4`
+- [PWD item 971 · External plaster mix](../records/8d/8dcf531756562f89a4a7d0720e89e2661e49d1ac73b709bd6da032f7d020f134.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:5`
+- [PWD item 972 · 60 mm grey Uni- block of 222mmx110mmx60mm](../records/ed/ed54656f589cadc7fe1391cc2c3dd793c95fdd689ef66b16a8d452b94f09b553.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:6`
+- [PWD item 973 · 70 mm grey Uni- block of 222mmx110mmx70mm](../records/e1/e114718bd0000a73a252ccf873fa0d2761d0d0242063b560fc9f67d3272db645.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:7`
+- [PWD item 974 · 70 mm Coloured Uni- block of 222mmx110mmx70mm](../records/5f/5fce93a3ece361d6ce992ccb224c75dcc78e5dcdfbec6f58d3e47f936cb5319f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:8`
+- [PWD item 975 · 80 mm grey Uni- block of 222mmx110mmx80mm](../records/27/2781b92c9ee9180c814054f89398f6472d6f694ff822383a710af7b5dd5b1258.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:9`
+- [PWD item 976 · 80 mm Coloured Uni- block of 222mmx110mmx80mm](../records/78/78dc91f37fc9b7379da16c25a4718a9aa3b55b0c7d25bd34c6662bba9a379e58.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:10`
+- [PWD item 977 · 90 mm grey Uni- block of 222mmx110mmx90mm](../records/ed/ed4820fe5efe6ec1c236d7fd4854ea089f37896941c4d6846a21a15ab2f2fe53.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:11`
+- [PWD item 978 · 90 mm Coloured Uni- block of 222mmx110mmx90mm](../records/ae/aec4a6792fcc986f6ef5e75fe5d74fda239b2d113a890ea3ad7b253fe4b04608.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:12`
+- [PWD item 979 · 100 mm grey Uni- block of 222mmx110mmx100mm](../records/93/939a348e1bd25559c4690adb99f107d60eace2858a9e85d410d6a0b365b17789.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:13`
+- [PWD item 98 · Hire charge of aggregate base paver](../records/5d/5dad0ffb9ab60f3f7fb4e8dd8ac0d43826d786de1a4ec004a573cfa4d835f6b3.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0017:table:1:row:7`
+- [PWD item 980 · 100 mm Coloured Uni- block of 222mmx110mmx100mm](../records/8c/8cad88fb5d372c529ed1353535c5a9db70faacdb6443ad403678ae17fbda57a6.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:14`
+- [PWD item 981 · 60 mm grey uniblock: 15 N/mm2](../records/58/580a84f29def43b33ed2bbb6a6fc183fa228f44c511d770ed2a014e8e90804ae.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:15`
+- [PWD item 982 · 60 mm coloured Uni- block of 222mmx110mmx60mm](../records/df/dfc4fb8265ddcf35c4253990c9c87b1aa6c3f9a9149a41a84ac9b1e620610e24.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:16`
+- [PWD item 983 · Transportation 60/80 mm uniblock/Rec-block](../records/dd/dd210279cc46b2987aa9d809de9d04f10a5ce0d35545b395d8f1f3e14e61b450.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:17`
+- [PWD item 984 · 60 mm grey uniblock: 49 N/mm2](../records/ea/ea5bc05c52457182ebc90ec4571985df6426ec4d890731390657d514c21dcda0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:18`
+- [PWD item 985 · 60 mm coloured uniblock: 49 N/mm2](../records/39/390cbd5ce2bad559042d35345bbdc8baae2b2a2f2001ae1fed4e1b8d68baed64.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:19`
+- [PWD item 986 · 80 mm grey uniblock: 49 N/mm2](../records/ff/ffe658544b484bae4a83b4ccfd6d16d1290f1d4275a9a2f0883556c8535ea4e3.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:20`
+- [PWD item 987 · 80 mm coloured uniblock: 49 N/mm2](../records/cb/cb90f44e623ca132a875da210ef5203bec4c4ba25ec8fa8d5380585280d3c6e0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:21`
+- [PWD item 988 · Solid block of 240mmx114mmx70mm](../records/92/92655afe204f06c09e2f314fc0f660648f8fac45b2f87c1853bada01faddbe19.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:22`
+- [PWD item 989 · Grey rec- block of 200mmx100mmx100mm](../records/21/210f9d23b36596be76e82e26d93781af61e6947cd50c9c7dc5d1805d4f5da855.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:23`
+- [PWD item 99 · Hire charge of Pay loader](../records/67/671b0b615b49949bf57c13928496825743cb66afc0afa98abb47f9228215038f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0017:table:1:row:8`
+- [PWD item 990 · Coloured rec- block of 200mmx100mmx100mm](../records/10/10a5b741e53610f569c014b19cf9630d4d6d07eeed8ef3595cc8908244fd445b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:24`
+- [PWD item 991 · Grey rec- block of 200mmx100mmx80mm](../records/3f/3fcb67e8eb471e148adede0bd4e08da1d953e64af2f41eaa78f2541668439e1c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:25`
+- [PWD item 992 · Coloured rec- block of 200mmx100mmx80mm](../records/5f/5f7d1669efe88b745cd6cf27a2f6493ba39a8fbde9e48b043b90872f8932b4e5.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:26`
+- [PWD item 993 · Rectangular grey block (200mmx100mmx60mm)](../records/b8/b8f5106c35a672ef7d5dd9eaebd7ed49c0026265ae67235c866b9ec195572b0f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:27`
+- [PWD item 994 · Rectangular coloured block (200mmx100mmx60mm)](../records/39/39fdf66b78e11d22b1cf46a2797aaeccd40acadd54524f3523ebd88fdc5a733e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:28`
+- [PWD item 995 · 250 x 250 mm grey engraved CC tiles](../records/49/49f11f0f4a70ca2739c2667f6d66fb44579c4f59820c473c63bc571f5eef2d32.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:29`
+- [PWD item 996 · 250 x 250 mm coloured engraved CC tiles](../records/33/3346c1ae80d7142420f5c82027b90fe17196a6ec308a665e6e48dacec2bc6e59.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:30`
+- [PWD item 997 · Transportation of 250 mm x 250 mm tiles](../records/d3/d30feef115f242863df2289abcb91f00962bf152510f01694223ec46de9d0633.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:31`
+- [PWD item 998 · Roof Engraved Tile](../records/a4/a4f76d36a0887bfc133011c152bcd56f0ef00c1ae34abd2c8d6a902bd2e830c6.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:32`
+- [PWD item 999 · Solid block (215 x 100 x 65) mm](../records/d5/d510641b8b0f4946c180ad01fb0bce3f1e741c4d34f827261501c9aa85783281.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0044:table:1:row:33`

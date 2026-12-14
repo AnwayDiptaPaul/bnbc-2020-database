@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    216.7199,
+    636.23338,
+    395.24837,
+    646.79338
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 27,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.6.30:at:pdf-0521-line-0027-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.6.30",
+  "official_reference_id": "bnbc:2020:p06:figure:6.6.30",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 521,
+  "raw_line_sha256": "b6c26ba8fa5a1e0ae6cba103650ec34ad4d8775ad3013d41122c6eb01d091b38",
+  "raw_page": "raw/part-06/page-0521.json",
+  "raw_page_sha256": "b126701cb62128f9159637ff5ce6fd29acb777e92fc414bdb500dc11ac8a2b60",
+  "raw_text": "Figure 6.6.30 Bearing length on support",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0521-l0027-c1b7a1d99339.png",
+    "pdf_page": 521,
+    "pixel_bbox": [
+      650,
+      1359,
+      1186,
+      1941
+    ],
+    "pixels": [
+      536,
+      582
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "ec638a7dd872e02a979af6c087efea384c6082758c1799872e34a04e8bf7fa19",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    216.7199,
+    453.0,
+    395.24837,
+    646.79338
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.10.6.2.3"
+  ],
+  "text_offset": 0
+}

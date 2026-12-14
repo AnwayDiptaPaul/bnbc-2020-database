@@ -1,0 +1,33 @@
+{
+  "label": "Figure 6.6.28",
+  "pdf_page": 510,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/11/p0510.webp",
+  "labels": [
+    "two pile footprints",
+    "d/2 between each pile and its individual critical perimeter",
+    "overlap",
+    "modified critical perimeter"
+  ],
+  "geometry": "Two dashed perimeters intersect. The modified boundary follows the outer ends and joins their upper and lower extents across the pair. The figure is schematic.",
+  "related_clause": "§6.8.5.4.1–.3 uses pile diameter for reaction attribution at a section. Let s be signed centre distance, positive outside. The fraction is zero through s/d_pile = −0.5, linear between −0.5 and +0.5, and one thereafter.",
+  "signed_distance_over_pile_diameter": [
+    -0.75,
+    -0.5,
+    -0.25,
+    0,
+    0.25,
+    0.5,
+    0.75
+  ],
+  "expected_reaction_fraction": [
+    0,
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1,
+    1
+  ],
+  "verification": "Read both d/2 arrows and the modified outline from the rendered diagram. The separate seven numerical fixtures come from the adjacent clause and use pile diameter."
+}

@@ -1,0 +1,1 @@
+- [The nominal strength of a single anchor or group of anchors in tension, ,](../../../records/de/de7b0094431cd818f54ffa01d26f2c252cd4a8fdf8f250bdf0b82c6441abb20d.json) · PDF 1272

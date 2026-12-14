@@ -1,0 +1,42 @@
+# electrical
+
+- [Scope (n)](../records/6f/6f8ba4c88fcc68f829df752aa0fe8289048801127e08bc31ab7cb2284be540ea.json) · `bnbc:2020:p08:chapter:1:clause:1.1.1:marker:n:pdf-0007-line-0031`
+- [Scope (o)](../records/12/12f065d60229c7fd2bc466021a9c104e413ca4b02863c9a3ab86b4f9b6c66a34.json) · `bnbc:2020:p08:chapter:1:clause:1.1.1:marker:o:pdf-0007-line-0032`
+- [Selection of Appropriate Type of Lamp](../records/92/921de729e1dc8fbeee19c98b8ee0ff985f1ebed6cb5c3e5b092901238ac469f7.json) · `bnbc:2020:p08:chapter:1:clause:1.2.8`
+- [Semi-direct fittings](../records/0d/0d41959ebd617436a68c8fb4adbcc04b7baae9ee58283c0543a4dcdfb32884e2.json) · `bnbc:2020:p08:chapter:1:clause:1.2.6.2:marker:b:pdf-0017-line-0014`
+- [Semi-indirect fittings](../records/cd/cde5098ed480a9027468eca755cc74a0e41c057eba90ebfecb9119bceb99d49e.json) · `bnbc:2020:p08:chapter:1:clause:1.2.6.2:marker:d:pdf-0035-line-0002`
+- [Separate branch circuits for separate control](../records/71/719978517ad70efdae801082caa8a25a8a386b59ef870e4b15ca5767c17f80a5.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.3:marker:a:pdf-0052-line-0017`
+- [Separate branch circuits from Miniature Circuit Breaker (MCB)](../records/50/5050bde5b0019a2c859da62cb56e6c59b9b83d3652914590d17e385195305314.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.3:marker:f:pdf-0053-line-0019`
+- [Single phase socket outlets receiving connection from two different phases](../records/d8/d83eeb8f239bb2d011d2aa8f970f6cd86a47577a0e192ce6b784812309ea0710.json) · `bnbc:2020:p08:chapter:1:clause:1.3.5.4`
+- [Size of cables in a branch circuit shall be at least one size larger than that needed for the computed load current](../records/6b/6b2a94ff6bde40cfbd471beb4a61d2f67ea4b813cc57ec1bc16948ebe419dd55.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.3:marker:k:pdf-0054-line-0012`
+- [Size of the enclosure of a BDB/SDB/DB/FDB/MDB](../records/58/582b89ea7702ce608987c8c3757787ab565def290d4126010261d8d7eb49de17.json) · `bnbc:2020:p08:chapter:1:clause:1.3.12.2`
+- [Socket outlets and plugs](../records/d6/d6ab4471f3c379989211b2e6d27a19c6ee6a3d6ee50df37f1aaff6fe6b157cce.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.2`
+- [Solar photovoltaic panel(s)](../records/5e/5e7579c5c26dcabf120d26c0c5fd8d1393d15d046ac0d260d7f2e4e2aecdbcb5.json) · `bnbc:2020:p08:chapter:1:clause:1.3.19.6:marker:a:pdf-0080-line-0025`
+- [Solar PV Cell Powered LED Lights](../records/d7/d7826ed909f94ac386f352f9b6a317fa787ac7435590b72f81387ad2cb4d26ff.json) · `bnbc:2020:p08:chapter:1:clause:1.2.8:marker:x:pdf-0037-line-0031`
+- [Some circuit breakers are not intended to be maintained, such as miniature circuit](../records/f2/f2559bb4c53262810ba2822a049edc3caa1c413007ba94f88ff5c05d81d2083b.json) · `bnbc:2020:p07:appendix:A:clause:A.15`
+- [Standby Power Supply](../records/78/785009bb7cc288e67d006f1807547f3ae8e7d55a4e0c76ad752acf26f30d6a90.json) · `bnbc:2020:p08:chapter:1:clause:1.3.19`
+- [Suitable socket-outlet](../records/d6/d6e1fa86f63c77f53d77f1d216017045090d719e0f184f7a2ac67da883d501f8.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.4:marker:v:pdf-0048-line-0026`
+- [Surface telecommunication cable wiring](../records/62/62cd89e2c85497fa93eef03bd688309d3296fe8f353870489fbf1c89d297dc0e.json) · `bnbc:2020:p08:chapter:1:clause:1.3.34.3`
+- [Surface wiring or exposed wiring](../records/e3/e3082413f1add5fc5047d95eb2aa0647e595aac5063c8b67eaa8d574221150ed.json) · `bnbc:2020:p08:chapter:1:clause:1.3.6.1`
+- [Surface wiring using PVC channels](../records/1e/1ee697d4b96fef44ed5eff2f7b797f87ad3d04af2db8b21ba8da71a9bcd91f5c.json) · `bnbc:2020:p08:chapter:1:clause:1.3.6.1:marker:c:pdf-0058-line-0008`
+- [Surface wiring using PVC conduits](../records/8b/8be8097b7c1382e66f2a5f9b6dd8a816d36b270124193e994736dee1c62aa05c.json) · `bnbc:2020:p08:chapter:1:clause:1.3.6.1:marker:b:pdf-0058-line-0002`
+- [Surface wiring using Round core flexible cable with plastic clips and nails](../records/99/9971100fdaf22b299de5ad30afd9d1fd4944779c117231b6c5b090ce230746e7.json) · `bnbc:2020:p08:chapter:1:clause:1.3.6.1:marker:d:pdf-0058-line-0016`
+- [Surface wiring using wood battens](../records/12/12d0da9629a2892d522cee8e4972d6c42b6d0c3f077b99dbffb26fce5933aa7e.json) · `bnbc:2020:p08:chapter:1:clause:1.3.6.1:marker:a:pdf-0057-line-0026`
+- [Switch boards](../records/8d/8d163eea78a004c61e20cef3c29c17310cb742524e3f810b04284a1196dbbab7.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.1`
+- [Switches for operating light and fan points](../records/e6/e63bb5a1a2de1e7c17877b70e9fae0fde8e88fdac5f1d59803c06f456c99f447.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.1:marker:g:pdf-0063-line-0028`
+- [Switches for toilets and bath rooms](../records/a2/a27d6a4795deff90374903ef27826d33c418f096fa949f8e6350d76c381d0374.json) · `bnbc:2020:p08:chapter:1:clause:1.3.15.3`
+- [Telecommunications in Buildings](../records/1f/1f11ecc239004d44627570cf3c17ee7d85798a900b0945136190a78fe6ee9a0c.json) · `bnbc:2020:p08:chapter:1:clause:1.3.34`
+- [Telecommunications outlets](../records/18/18173409e3993df3e8b708a9846d4350bb9b2e1dc0489550e457a5c6dfe87236.json) · `bnbc:2020:p08:chapter:1:clause:1.3.34.4`
+- [telephone cables](../records/39/3909b853e20bd642fa2aef9ebddc0a105a6f65daf30e0fe9273e92c44475305d.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13.1:marker:c:pdf-0067-line-0024`
+- [Telephone DP room, patch panel room and digital PABX room](../records/a9/a94df4a3434d479e445b81273432f0c874652a2ecb0cb226bd3030de825c32df.json) · `bnbc:2020:p08:chapter:1:clause:1.3.34.5`
+- [Television antenna outlets/cable television system outlets](../records/04/0420dd8c9e4aa69fcc26c1035ee34580dc6afcf439e4baf96909bc2cd2a2cf4b.json) · `bnbc:2020:p08:chapter:1:clause:1.3.35.2`
+- [Television Antennas/Cable Television system](../records/9c/9c1860bd003addffd282ac4c5ab0dab758660be71df149f7b4e6d76e98387356.json) · `bnbc:2020:p08:chapter:1:clause:1.3.35`
+- [Temporary Electrical Connection for a Building Construction Site](../records/60/6009b4a28fb3b3c66225b2977a0921858de94f108d36ea170cbaced217878fa3.json) · `bnbc:2020:p08:chapter:1:clause:1.3.16`
+- [Temporary Electrical Connection for an Outdoor Concert](../records/87/8701171122be81980c3e74de192566f7068661a4d7cd1276940670b17e5e0e45.json) · `bnbc:2020:p08:chapter:1:clause:1.3.17`
+- [Terminology and Definitions](../records/94/94f396be84c60e7f99cc5bdbc060da11fe56c0449022dedbcaec1b260971cedf.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3`
+- [The detailed/working drawings of all the components of electrical installations](../records/c4/c42cfc1c47e04066eb7841a7797e9eae7706843c543e3600a521d4ffa3c0fe3d.json) · `bnbc:2020:p07:appendix:A:clause:A.2`
+- [The detailed/working drawings of all the components of electrical installations (a)](../records/b3/b34b4719023723dbf790ef520433ddb0ea3c0df148ec61e14fd790db6e3018cb.json) · `bnbc:2020:p07:appendix:A:clause:A.2:marker:a:pdf-0117-line-0010`
+- [The detailed/working drawings of all the components of electrical installations (b)](../records/00/00886a72130d67c014dd44896053db5e21ca614d4c32112e59190ad782844994.json) · `bnbc:2020:p07:appendix:A:clause:A.2:marker:b:pdf-0117-line-0011`
+- [The detailed/working drawings of all the components of electrical installations (c)](../records/65/6523d163677da15a17cf173d189213fb3be9244907265e7131684c2a6b2b7981.json) · `bnbc:2020:p07:appendix:A:clause:A.2:marker:c:pdf-0117-line-0013`
+- [The detailed/working drawings of all the components of electrical installations (d)](../records/7e/7e200f7cde1612d40d6aeaeeda6ea5dda948fdfcf12dc2756435628e9b5e5045.json) · `bnbc:2020:p07:appendix:A:clause:A.2:marker:d:pdf-0117-line-0015`
+- [The detailed/working drawings of all the components of electrical installations (e)](../records/8c/8c1f9b7f0b20452e0856f0e4bb4aee6855189fdba471720eecd661fba4064166.json) · `bnbc:2020:p07:appendix:A:clause:A.2:marker:e:pdf-0117-line-0017`

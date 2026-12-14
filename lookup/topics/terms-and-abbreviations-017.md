@@ -1,0 +1,42 @@
+# terms-and-abbreviations
+
+- [MODAL PARTICIPATION FACTOR](../records/cb/cb6515b0b6a2634898ec19bf7454c6a7cff3cbf7d9878c2286aec6538c20b0bd.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:modal-participation-factor:pdf-0051-line-0030`
+- [MODAL SHAPE COEFFICIENT](../records/f0/f06dd0b8b85e59dd467442548157a3b4f817b1a976e47e9872d68143cc0d517d.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:modal-shape-coefficient:pdf-0051-line-0033`
+- [MOMENT CONNECTION](../records/4e/4e650188d1c0a9cd4f2258070734b0f1fd45150ce499f4e81d1ce485600b3956.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:moment-connection:pdf-0756-line-0007`
+- [MOMENT FRAME](../records/1c/1cf4b8133440049767b85a64aeab81c14e82f1612d3ea479252eb5bfa23e3646.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:moment-frame:pdf-0756-line-0009`
+- [MOMENT RESISTING FRAME](../records/fa/fac84c96ea4095df9aa098cd358ad5936940fc5d74595a7a805b70e3fb7645ea.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:moment-resisting-frame:pdf-0052-line-0002`
+- [MOVING WALK](../records/de/de1adfda2a78ae5ef4d97e00bd1caa2542ba1b1821d2cdd098921feacc6036e2.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:moving-walk:pdf-0252-line-0028`
+- [NET AREA](../records/81/81fa8b39327f084c89f140d06b2daba42661b15c8824790746cf161d99dadaa2.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:net-area:pdf-0756-line-0013`
+- [NEWEL](../records/23/232a5557a8adb2dd1df5824706a33728941ad85b763ed6c7ccddd05c650dcf3d.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:newel:pdf-0252-line-0032`
+- [NODAL BRACE](../records/7e/7efb40245eb0c66f0162e82039b67335aae4cd0e854c2df9a59b76b4313be742.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:nodal-brace:pdf-0756-line-0015`
+- [NOMINAL DIMENSION](../records/e7/e79c3bf88dfa5a24743315cd005f1e12715f2e4d2e8e1335792e2d3e54bce247.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:nominal-dimension:pdf-0756-line-0018`
+- [NOMINAL LOAD](../records/6c/6c37501a494ea89c1f9339d65a12f3195b6575c0f10e584a1ad968046dbe1278.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:nominal-load:pdf-0756-line-0020`
+- [NOMINAL LOADS](../records/be/beb30f0fca605bc5cb9cf637ceecaefe51db818bc0ae6d6fcc7ba6d3a7282dab.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:nominal-loads:pdf-0052-line-0007`
+- [NOMINAL RIB HEIGHT](../records/9e/9e102c7dd722dac5b9bfcfa2a54ff8438c9a122d4e0e6f4e723bec67b03ca2ae.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:nominal-rib-height:pdf-0756-line-0021`
+- [NOMINAL STRENGTH](../records/df/df3a678cb12466aded4e695c09024145593de08ef6cef44ae45522d1bd4691f4.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:nominal-strength:pdf-0052-line-0010`
+- [Non Separated Space Condition](../records/31/31c5426c7147683dfca3df05b3e332f2372b967ed036110bff9ca75da383b457.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:non-separated-space-condition:pdf-0009-line-0038`
+- [NONCOMPACT SECTION](../records/cc/ccbdc71ab6e0a186a439f557c73d21a808ea52696789daae330835b81ce5e094.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:noncompact-section:pdf-0756-line-0028`
+- [NONDESTRUCTIVE TESTING](../records/c2/c2f4b3287eb3eb58b27f299687d3fce4eaca70196d275e2e99405835db3faf1f.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:nondestructive-testing:pdf-0756-line-0031`
+- [NOTCH TOUGHNESS](../records/99/99ac7cae33c1b86e9e52aff46edf100b21bf5c413baa2ea9ba81e2e336689170.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:notch-toughness:pdf-0756-line-0034`
+- [NOTIONAL LOAD](../records/c9/c952dfe5f7287bb0ce924f7df926750e7a8993a8788889338c79c9a116b98998.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:notional-load:pdf-0756-line-0036`
+- [NUMBER OF STOREYS (n)](../records/97/976ac377e8123469fe6c2a8a28266ffb0bd056684d80e85c80f0dd5982c887ae.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:number-of-storeys-n:pdf-0052-line-0017`
+- [OCCUPANCY or USE GROUP](../records/54/54263e42955af8aba4f4f52b545cda8da91c7eb278e102694534569d2432f324.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:occupancy-or-use-group`
+- [OCCUPANCY, MAJOR](../records/b1/b18281e9e3d42efbaced87136c9f2df068f8c9bc5a318bb596b91fb958491e1e.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:occupancy-major`
+- [OCCUPIER](../records/87/873a1950bc8aae5599c04529f915867e2115dd25eb5924bc253e4e9a64e36394.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:occupier`
+- [OMRF · Ordinary Moment Resisting Frame](../records/ee/eefeff5df85345cfbb0716835068aad492618911386e3b669c9dd241ade02823.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:OMRF`
+- [Open Space](../records/20/20a5b2edb5ef5a4b456436a2eb88e52917f80fa279106acce75c597aeac6a491.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:open-space:pdf-0010-line-0006`
+- [OPEN TYPE WELL](../records/99/99c4f8a7cfa98b862773c62d1218f8fe6c8ead5e8097382147e7db03b1789709.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:open-type-well:pdf-0253-line-0002`
+- [Opening, Vertical](../records/0b/0bb35fdcbd8b93950b207d1e81ec3d5a0a39f07dc82bbd23ca972e4491571aba.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:opening-vertical:pdf-0010-line-0004`
+- [Openings](../records/64/641df6f5030686eeacbdd1220166b57ac17a0a3dfb55cef1e89db74ffff18c68.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:openings:pdf-0010-line-0002`
+- [OPENINGS](../records/70/70e822fd2acd92e6fabe6efa8a12042acf68399283690a291726962c050738ce.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:openings:pdf-0052-line-0022`
+- [OPERATING DEVICE](../records/94/94fd6099a3fbfaf8b94690b6539aee4a22b19276ee59f67899e67a1ebecd6c5e.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:operating-device:pdf-0254-line-0030`
+- [OPERATION](../records/ad/adb9c7e4d5fbded27fb229d5b00b2cdc87145dc641046f9b4aa01c3a7be7bb7d.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:operation:pdf-0253-line-0004`
+- [OPERATION, AUTOMATIC](../records/42/42414aa143ab33890ce281cbb05a7f0cd310a8b393ed0a8ee76b598b9b84c333.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:operation-automatic:pdf-0253-line-0006`
+- [OPERATION, CAR SWITCH](../records/03/034de6e548206bb3105601e7e347db8804aa3e7be12a170c950e49e21ab90562.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:operation-car-switch:pdf-0254-line-0021`
+- [OPERATION, DOUBLE BUTTON (CONTINUOUS PRESSURE)](../records/4c/4c5b655e5b6413e2f1bfe0c29ad3971d7c565639eb34de6895f283d0d6174b7a.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:operation-double-button-continuous-pressure:pdf-0254-line-0026`
+- [OPERATION, GROUP AUTOMATIC](../records/3b/3bdcb1fb7343f839b8957bb44c92b93b0ea93d5995e2036113e75ed50ba19c94.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:operation-group-automatic:pdf-0254-line-0002`
+- [OPERATION, NON-SELECTIVE COLLECTIVE AUTOMATIC](../records/3c/3cc14bb27f45d7745b17e02095533a0abe6b08477a691f29052bac49d736d60f.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:operation-non-selective-collective-automatic:pdf-0253-line-0009`
+- [OPERATION, SELECTIVE COLLECTIVE AUTOMATIC](../records/90/906dce2cbf7fa151966c871f2ad5a8013ee6d39ee671ae69d4ee52a4a8dc413c.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:operation-selective-collective-automatic:pdf-0253-line-0019`
+- [OPERATION, SIGNAL](../records/90/904a3b7693c694c7337d0b74e33580d3bb05106be7fd81f5096d1c2a449e63ef.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:operation-signal:pdf-0254-line-0024`
+- [OPERATION, SINGLE AUTOMATIC](../records/70/705cc75ae57ca8410f723c2579c4d6bf93b3984f508d2b14fe3dad0160603b68.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:operation-single-automatic:pdf-0253-line-0034`
+- [ORDINARY CONCENTRICALLY BRACED FRAME (OCBF)](../records/9c/9c0ecadb0caf0f64e6192b3210d5da27030344688d21e3b5872948fd00c9593b.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:ordinary-concentrically-braced-frame-ocbf:pdf-0757-line-0002`

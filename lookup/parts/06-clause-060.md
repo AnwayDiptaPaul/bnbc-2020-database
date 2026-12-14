@@ -1,0 +1,36 @@
+- [9.9.4.3 · For two-way flat slab systems, minimum area and distribution of](../records/d2/d21e555f18a2f9c7d517ee6c0257633baacd270d8d8abd164ec7fcab468514f3.json) · PDF 683
+- [9.9.4.4 · Bonded reinforcement required by Eq. 6.9.10 shall be distributed](../records/e4/e40ba7369183220524c4ccdb1b005c0c1ea7b0bc23a0a6579f4f2bbc446a1386.json) · PDF 684
+- [9.9.4.5 · Minimum length of bonded reinforcement required by Sections 9.9.4.2](../records/b4/b4678da7cdc8a2c492bab8b4b8bc35affb64d92a5bc8bf031fd92e460a1d01c5.json) · PDF 684
+- [9.10 · Statically Indeterminate Structures](../records/9e/9e9ba820ef9fc5cd313445bc5da193fe5788363065e519569c0de6036b4bc731.json) · PDF 684
+- [9.10.1 · Frames and continuous construction of prestressed concrete shall be](../records/d4/d42cbd5fec5eb4b5e4c21304878f8595249c937b983a4231ca5f1127dac64cc2.json) · PDF 684
+- [9.10.2 · Performance at service load conditions shall be determined by elastic](../records/77/77dd0c6956d5487d10db3f9554258439bf7c24e9a38557e88d3ca6c394417855.json) · PDF 684
+- [9.10.3 · Moments used to compute required strength shall be the sum of the](../records/80/8043f6258ee6823457640078e9e0940f5ec66ec9e9a9b18791d450853249e022.json) · PDF 684
+- [9.10.4 · Redistribution of moments in continuous prestressed flexural members](../records/8b/8b9a737a63ef9a810246863878981b01845916b6d03d380d159ad6ac520e669e.json) · PDF 685
+- [9.10.5 · The reduced moment shall be used for calculating redistributed](../records/eb/eb5ab460031638261d2c6ab6165ae6d2de0cee51e12db490df83abc9dde6265b.json) · PDF 685
+- [9.11 · Compression Members - Combined Flexure And Axial Load](../records/61/61ff3cde9a434e3bc50e291bafd9c015af48d29aa0b26306d2aab85c8a5212e8.json) · PDF 685
+- [9.11.1 · Prestressed Concrete Members Subject to Combined Flexure and Axial](../records/b5/b5fc2655197e61b10b51761a92ff2517368695bef419b2bd37217ad442f0e2b1.json) · PDF 685
+- [9.11.2 · Limits for Reinforcement of Prestressed Compression Members](../records/b4/b43590c70ff896fb644d2bce5945e323bdfaebe9f56a1160b97607e01edb0ef4.json) · PDF 685
+- [9.11.2.1 · Members with average compressive stress in concrete less than 1.6](../records/c5/c51962898e352c6c749e74262f9efd92143620536355dfa5910cbdc7cfb7467b.json) · PDF 685
+- [9.11.2.2 · Except for walls, members with average compressive stress in](../records/7c/7ce94322ccc592a2e6a276e7874268ae887740c82146445bd1664ae4d42832f6.json) · PDF 685
+- [9.11.2.3 · For walls with average compressive stress in concrete due to](../records/17/17d914b34145161586f10627171f8781fc3616fde168a6f890af53c0712729f5.json) · PDF 686
+- [9.11.3 · Volumetric Spiral Reinforcement Ratio](../records/fe/fe3eaeed74d38ccad38be3b9b2fcb0031f14fa73cc69f8a1befb6cac2636ce0a.json) · PDF 686
+- [9.12 · Slab Systems](../records/0e/0ea8a8af6dacc03fd989de514a23f574e5252ec51c9d8a45dc252b593e55ee4a.json) · PDF 687
+- [9.12.1 · Factored moments and shears in prestressed slab systems reinforced](../records/0b/0b1dcac9fe1b35b35da4b18fcb175c29a31e5747682e36d27c794e3fa234474d.json) · PDF 687
+- [9.12.2 · of prestressed slabs with loads and load combinations required](../records/48/489997adb76672a09f7aa0db8a29cd4572ff8094a46647538af18e7d45dde91e.json) · PDF 687
+- [9.12.3 · At service load conditions, all serviceability limitations, including limits](../records/e5/e55ae3ca9ab07a8ac5f2e59b6ce8cc8b607d44316f6ad2e9cf0effe358cfd91a.json) · PDF 687
+- [9.12.4 · For uniformly distributed loads, spacing of tendons or groups of](../records/a9/a9f16574ada450b21078598dccf08811629515dcae9a76e6c4a70b780812d653.json) · PDF 687
+- [9.12.5 · In slabs with unbonded tendons, bonded reinforcement shall be](../records/41/41ce2b9ee65650b5a3b6f6212ab69c8aeb36a16e6dad4d32cbfc92fc26c8a5a7.json) · PDF 687
+- [9.12.6 · Except as permitted in Sec 9.12.7, in slabs with unbonded tendons, a](../records/df/df450040e50e5f78cfcbd6bd7d3abbd1b39e4e42cea1869fc59a3a5039499a48.json) · PDF 688
+- [9.12.7 · Prestressed slabs not satisfying Sec 9.12.6 shall be permitted provided](../records/3c/3c3c3882214d55766f9a7f5f04b7aeaf229355181c03dafb29fe4776a8f4632a.json) · PDF 688
+- [9.12.8 · In lift slabs, bonded bottom reinforcement shall be detailed in](../records/dc/dc42b0f7ed57d0ce0e00d1f30dad0dbe7ea40c001e7008bb095985e73ca58451.json) · PDF 688
+- [9.12.9 · In slabs with shear heads and in lift slab construction where it is not](../records/e8/e8f781dc63f3edeb5542c195471a285a278948010a857ddeca58bb56157af3c1.json) · PDF 688
+- [9.13 · Post-Tensioned Tendon Anchorage ones](../records/68/6874d5b050cd9ffcaf5589a94bb45a79c64723ce106bb4a1084b07462318cee4.json) · PDF 689
+- [9.13.1 · Division into ones](../records/44/44320b02a749a118dbfdd082ba130e56a39fcdd762ae88e776413be8d0a66901.json) · PDF 689
+- [9.13.2 · Local one](../records/6d/6d87ddc0ef1b71aa43ca39fbeab97c3a10671ab72da81fbe3d5509c9ca9f596f.json) · PDF 689
+- [9.13.2.1 · Design of local zones shall be based upon the factored prestressing](../records/45/4503b7666a82a52ef5b552411b470d4e1dfd3a6912c42f3840bf44f0fccd8f28.json) · PDF 689
+- [9.13.2.2 · For post-tensioned anchorage zone design, a load factor of 1.2 shall](../records/23/235d4e7fe082d30336c7412949f7b541dafb165e101d27f1beb17782bc79a03b.json) · PDF 689
+- [9.13.2.3 · Local-zone reinforcement shall be provided where required for](../records/f5/f5b42e7bf8def29ad8346904d86a1871db46c7948e11494d7ea69241cec0adeb.json) · PDF 689
+- [9.13.3 · General one](../records/30/3055f78522017abd048048590b83574a57fc79bff096dbc5b442b8c78f517d40.json) · PDF 690
+- [9.13.3.1 · Design of general zones shall be based upon the factored](../records/72/7282418f995ef29f3cc5ec9ea70a5cf1029c5ecb3e8c54d7ca74d0abfba3a453.json) · PDF 690
+- [9.13.3.2 · General-zone reinforcement shall be provided where required to](../records/1b/1bd1ae1b81949665ec1fd345fee31fc2a6c770d63fc04206b2dc0b67dce6ceaf.json) · PDF 690
+- [9.13.4 · Design Methods](../records/51/519f5fd658dd43828b4862d590a7415c0646717fd9b9da0462b56bb7cb054729.json) · PDF 690

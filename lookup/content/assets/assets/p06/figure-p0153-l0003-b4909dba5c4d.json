@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    189.24051,
+    276.41881,
+    422.85717,
+    285.33301
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 3,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.2.27:at:pdf-0153-line-0003-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.27",
+  "official_reference_id": "bnbc:2020:p06:figure:6.2.27",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 153,
+  "raw_line_sha256": "d476493cc8ebff9678d4f5084e0eca60c2fbdc4f6622e12cb98dbf95aaeba13b",
+  "raw_page": "raw/part-06/page-0153.json",
+  "raw_page_sha256": "4eb30d304a2f3963597b4fcf1e89ad88d8fa71b4b6b0aadc73dcb3ad62784102",
+  "raw_text": "Figure 6.2.27 Different types of plan irregularities of buildings",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0153-l0003-b4909dba5c4d.png",
+    "pdf_page": 153,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "24f6975a848c72356e34c649d0461a9caaf5805459357a8911bcc8022583b0c2",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.5.4"
+  ],
+  "text_offset": 0
+}

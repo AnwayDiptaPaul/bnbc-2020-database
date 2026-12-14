@@ -1,0 +1,36 @@
+- [J.2.10.1 · Beams and one-way slabs shall be designed to have adequate stiffness to limit](../records/2e/2e9e5e0d36777a7975851be613885dd4f884b029d8e119077e651d11ba98f8e2.json) · PDF 1245
+- [J.2.10.2 · Minimum thickness stipulated in Table 6.2.5.1 of Chapter 6 shall apply for](../records/ef/ef9ddc69001ceacb8b22488cc48a2409195c5091c6e45894ee9becbd60b5d2ef.json) · PDF 1245
+- [J.2.10.3 · Deflections, when computed, shall be those which occur immediately on](../records/ee/eeaf657ded8621e60d7b7f6b576cc56afa59f94398cfac772b8e9f8c66ce5f9e.json) · PDF 1245
+- [J.2.10.4 · Unless stiffness values are obtained by a more comprehensive analysis,](../records/90/908c279d9c91618f613efddebabd172b7aa1e43910c20291a56fae9b9970d0e9.json) · PDF 1245
+- [J.2.10.5 · For continuous members, effective moment of inertia may be taken as the](../records/3c/3c16b6a2eef625ac9720c2e4f462a5a910878b541bae60f7e077d85e859b01da.json) · PDF 1245
+- [J.2.10.6 · Unless values are obtained by a more comprehensive analysis, additional long-](../records/0d/0dd248dd7be9eb8ebc777e6e9e7d8bbb5f153b90575c5c18c9b12dc3d890253a.json) · PDF 1246
+- [J.2.10.7 · Deflections computed in accordance with Sec J.2.10.3 through J.2.10.6 shall not](../records/72/726bacd040dfbab0a1000831b79468402b353e93a4520f6914d1425d33cb310f.json) · PDF 1246
+- [J.3 · Columns](../records/20/2016593ca368fee2f1f50df2e6da859080b0c6a290a0fa2dfb18aad40f5a14a0.json) · PDF 1246
+- [J.3.1 · Definitions and Notation](../records/cf/cfa51cdef5bf954940968c37eb271e8b818808bc18569809ddb748cd29ec88a9.json) · PDF 1246
+- [J.3.1.1 · Notation](../records/31/31554a10c9e16074c4370108616a7c50b27583524727e1be458efb95115fecfe.json) · PDF 1246
+- [J.3.1.2 · Definitions: The definitions given in Chapter 6 shall apply to this section. In](../records/81/81c33eb6897084c2207ea22650e03d84e98514e55e61f811574e016cdf41e162.json) · PDF 1246
+- [J.3.2 · Design Assumptions](../records/fd/fdb870af473318fee5e0f533bc437e035d048363474ac9de62ee7bf1ccdaa6ed.json) · PDF 1246
+- [J.3.2.1 · The design assumptions specified in Sec J.1.3 are valid for this section.](../records/8f/8fb13ebef523a9b5268671b2290fe3ead38ced67420311770535f7c61ab1c98f.json) · PDF 1246
+- [J.3.2.2 · The provisions of Sec 6.3.8.2 and 6.3.8.3 shall apply to this section.](../records/6b/6b5de57b301e0d7d8834587dd63ae370f2639414045936dc956ed88535b93632.json) · PDF 1246
+- [J.3.3 · General Principles and Requirements](../records/db/dbbd87e22783fd9dda1e5f65922ea8213e3fd6651a29089c20fa214c7ffe2911.json) · PDF 1246
+- [J.3.3.1 · Design of cross-section subject to flexure, or to axial loads, or to combined](../records/b0/b03ea568ffd25e13424ed8693770af077b9274d701843a531a21308f046d91ac.json) · PDF 1246
+- [J.3.3.2 · All compression members, with or without flexure, shall be proportioned using](../records/a9/a97be1aba56384a3060437904adf16e0d359160e750868e64273040b9508dd71.json) · PDF 1246
+- [J.3.3.3 · Combined flexure and axial load capacity of compression members shall be](../records/32/3250eba036e335d3684fb1058581d4c2b490f1fb9579df89ade15950a03de38a.json) · PDF 1246
+- [J.3.3.4 · Design axial load of compression members shall not be taken greater than the](../records/a3/a328de644ca23fc2f02833a7487de3c7f77d3809f4283f6545ad22830d108d10.json) · PDF 1247
+- [J.3.3.5 · Members subject to compressive axial load shall be designed for maximum](../records/cc/ccd3dc237c02b6c622a0ef3eb9d8ed0c94a2612003655e687b4be3340d6d4371.json) · PDF 1247
+- [J.3.4 · Slenderness Effects](../records/4b/4b94d5e3fe4b9547feb617566907f7446dfb780967ce589cdb0f97d2add07149.json) · PDF 1247
+- [J.3.4.1 · Slenderness effects shall be included in accordance with the requirements of](../records/93/93030f6e008517713e0e0c8833c3bb67ee6aaa1f5c878c4bc4975ed3ea749740.json) · PDF 1247
+- [J.3.4.2 · In applying the provisions of Sec. 6.3.10, the following convention and](../records/24/2416b84314b2d9b35f106188fe3e63b351b22ae8aaea7577ce22dfa2beab16fe.json) · PDF 1247
+- [J.3.5 · Reinforcement](../records/bd/bd407e9e0229ad4befb527d1e7c71682cab0a21dd01a9cd093028acdcc4ba783.json) · PDF 1247
+- [J.4 · Flat Plates, Flat Slabs and Edge-Supported Slabs](../records/61/619d6053d2c65b21e95606387986f598c475e32afd0160f4f5dfaab3bb870bbc.json) · PDF 1248
+- [J.4.1 · General](../records/a8/a829e26f1b42a853f60b6733f728c6074cd40df830f627d23d54c5c46038118a.json) · PDF 1248
+- [J.4.2 · The shear strength of slabs in the vicinity of columns, concentrated loads or](../records/cb/cbef25b5efa5fa4809cb37c8b40b97a40c76648f7900fda317bafd01996ddec4.json) · PDF 1248
+- [J.4.3 · Design shear stress shall be computed by](../records/66/66a1e79a6c82e60d5b6cfdbfdde44a2d0be2c22631b097b3d05ef499f9434909.json) · PDF 1248
+- [J.4.4 · Design shear stress shall not exceed given by Eq. 6.J.34 unless shear](../records/c1/c1e917a55d9194b6f454979228945aa93011ad3c0a3eea2e29522538b8aa0ea7.json) · PDF 1248
+- [J.4.5 · If shear reinforcement consisting of bars or wires is used in accordance with](../records/8f/8f475820e139a9d67cf7b9405f1c77402e072df29f46a88b58f73e902110ebba.json) · PDF 1249
+- [J.4.6 · If shear reinforcement in the form of shear heads is used in accordance with](../records/f0/f09b43a2b790e8b24495718e2d5a6c5da17132d857cbe6731c6051c714b2e158.json) · PDF 1249
+- [J.5 · Alternative Design of Two-Way Edge-Supported Slabs](../records/f8/f82304f101f68c0b716a46741c650ba76e6bc81ccf627843ef3a94a374bc9ee0.json) · PDF 1249
+- [J.5.1 · The provisions of this section may be used as alternative to those of Sec J.4 fo](../records/66/668e203c9e0819085c49999134e1522047f6fd160e26ddd73db7e4e0a9b9ea63.json) · PDF 1249
+- [J.5.2 · The provisions of Sec 6.5.8 (except as may be superseded by the provisions of](../records/f5/f5cc343bbfb4048f5c087adcba866bef037017781c8faf4a4ff7117124e00977.json) · PDF 1249
+- [J.5.3 · Analysis by the Coefficient Method](../records/d4/d4f22998eb85d074df2de234b907076b264c56a1e50cf1646b023d590fa63168.json) · PDF 1249
+- [J.5.4 · Flexural Design of Slabs](../records/94/94b4da37898e3ba46c421da20a6d3429a496729c3b57ac85bce8639d84001ebd.json) · PDF 1249

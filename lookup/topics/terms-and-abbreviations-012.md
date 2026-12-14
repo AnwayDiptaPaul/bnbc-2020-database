@@ -1,0 +1,42 @@
+# terms-and-abbreviations
+
+- [ELECTRICAL AND MECHANICAL INTERLOCK](../records/4d/4db24def98716f0e525fd1548186cf3ae03efb00013806cd5743c8b3134be511.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:electrical-and-mechanical-interlock:pdf-0248-line-0026`
+- [ELECTRO-MECHANICAL LOCK](../records/a4/a4b2d5313a32e19da709242976d491f03e74a710b1079570a99a5437925b60e1.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:electro-mechanical-lock:pdf-0248-line-0029`
+- [ELEVATED TEMPERATURES](../records/31/318bfc30d96b6ed3edc454f340987293c42d2c509a76b3ae9aef17b72f1a7b3f.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:elevated-temperatures:pdf-0749-line-0017`
+- [EMERGENCY STOP PUSH OR SWITCH](../records/c7/c75da06a34bb8686da47b630e295c3fbc539c994492ee418304d270fcfb64a70.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:emergency-stop-push-or-switch:pdf-0248-line-0032`
+- [ENCASED COMPOSITE COLUMN](../records/6f/6fc5cdd84a8446e12f251a4f9be33c45f38a9af871199faa72a733764c8c1066.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:encased-composite-column:pdf-0749-line-0020`
+- [ENCLOSED WELL](../records/a9/a9cd71ffccef29134496d2cb424d19380de677ef0c83e7e0f78e2a1ace251b7c.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:enclosed-well:pdf-0249-line-0002`
+- [END PANEL](../records/df/df44c6a79d4f92326b68563ddf035ead3c0f5b36edf75d0c4d74cbe0538192de.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:end-panel:pdf-0749-line-0023`
+- [END RETURN](../records/b6/b6879511de4e26dc4550c05880874aa0c8dc2698305940eced23ddce039f7f6c.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:end-return:pdf-0749-line-0027`
+- [ENGINEER](../records/c3/c3de3fa187dae811d190a4e8b6fbefd31c6d95f1323e42d87369810bd491a610.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:engineer`
+- [ENGINEER OF RECORD](../records/97/9752278c121d8a7ddb83cc08c28f0e1f7fdcc9d620687c1f0a3d5a0c241ce164.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:engineer-of-record:pdf-0749-line-0024`
+- [ENGINEERING GEOLOGIST](../records/b8/b8d85832d71562886d2472bac99c4ba9fdf5bfad05fe20df18af4f8ae7fb4a24.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:engineering-geologist`
+- [EPICENTRE](../records/4c/4c7f2283aee3d3f4b83d695d0f14d903f414f75067c832b318dcf70fecbf79f0.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:epicentre:pdf-0049-line-0013`
+- [ERECT](../records/dd/dddc5c8259236db166f9c9241e499bcbe96e2a09c9fd0d9a6b2e44880a00382b.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:erect`
+- [ESCALATOR](../records/db/db6868211dfc1d100b24c29e30f8decbaf967fa45cf1292d493a0ccb9cfbeeb8.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:escalator:pdf-0249-line-0005`
+- [ESCALATOR LANDING](../records/ce/ce86957a91e40ac8cb556da1e2067cdca1b12d7b79d5569e6495251adb386d01.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:escalator-landing:pdf-0249-line-0007`
+- [ESCALATOR LANDING ZONE](../records/c9/c975e12094c6ccfffad40fd3f2556609ee8c856939bdeae3904cfafd78ad7fdf.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:escalator-landing-zone:pdf-0249-line-0009`
+- [ESCALATOR MACHINE](../records/4a/4ae5e61e5d9a3954774224ccc41f619ee658c468fc02ac45cbabc5b91dfbbe3a.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:escalator-machine:pdf-0249-line-0011`
+- [ESCARPMENT](../records/c5/c5240ef215e6398745e6200337150e4e2de85cd1061e84dd2e5641df8a3ae285.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:escarpment:pdf-0049-line-0015`
+- [ESSENTIAL FACILITIES](../records/22/22b9d737f9bd2f366151be5192a661f8dfea0b361ef8095409cc1697fe24b9b6.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:essential-facilities:pdf-0049-line-0018`
+- [EXEMPTED COLUMN](../records/e0/e0f0d32e9aba5777728e37f6e141e578ee4cc6b6f4d4da60ea6dde2a6c30bd85.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:exempted-column:pdf-0749-line-0035`
+- [EXPANSION ROLLER](../records/e5/e5d766713ec2498135ab5aec6ffef9f754a3cfb8edf905073765125bcd37f6e6.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:expansion-roller:pdf-0749-line-0033`
+- [EXPECTED YIELD STRENGTH](../records/5b/5b246147cde856581e456ef0e36a1920e16644fdbe197932a857723786aa0c3f.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:expected-yield-strength:pdf-0750-line-0002`
+- [EXPECTED YIELD STRESS](../records/69/6920235e46c7b219abbc43be45ebbb779f6bee163f505fdab1ddc707ff4c6c9a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:expected-yield-stress:pdf-0750-line-0005`
+- [EYEBAR](../records/bb/bbc471c367fc8b30e0b354b2b0c363cd96062cf1329465e8daf189e843bc99fd.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:eyebar:pdf-0750-line-0008`
+- [FACTORED LOAD](../records/98/98e45354ff293504a2a57eb20d325b0ba221847481f16266f1d4e84b0fffe4d3.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:factored-load:pdf-0750-line-0013`
+- [FACTORED LOAD](../records/94/9494b3e3328b990a90067bb8cd375a1fbeb6f52d540a6c20b13ae13c0bdf7fdf.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:factored-load:pdf-0049-line-0020`
+- [Far (Floor Area Ratio)](../records/a5/a51d6d8528437ed9fba0cebcdfbd14356baceeaac4812b514a5d361939405d2a.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:far-floor-area-ratio:pdf-0008-line-0005`
+- [FAR · Floor Area Ratio](../records/c3/c3f18ac589df7a966bec6d8f20ff4220bcc4b208fd661d7e8442e6fbc68e5de3.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:FAR`
+- [FATIGUE](../records/83/835ba9f3fe1cfc0cbc669b157927d22662f2dfbe214ee09f4a72a11527afcb20.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:fatigue:pdf-0750-line-0016`
+- [FAYING SURFACE](../records/ff/ff956fca1fbdb0a8f64c8579fde27c7f1907376c085ffc271c0cae38687e1d48.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:faying-surface:pdf-0750-line-0018`
+- [FILLED COMPOSITE COLUMN](../records/65/6544c9b3a04c4fcd474d118c610924e441d0b0fce2e4f310eb46466632260b0c.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:filled-composite-column:pdf-0750-line-0020`
+- [FILLER METAL](../records/8e/8e4494a481b60e6678ae29935a0e6846e32925ceffadcd1a182e4a06ba98f0c9.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:filler-metal:pdf-0750-line-0022`
+- [FILLET WELD](../records/2a/2a5396e4be18801f0f979b4b65ac316a374480c9f8f0a58df5f34c6c8c221c4c.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:fillet-weld:pdf-0750-line-0026`
+- [Fire](../records/70/704c64ed28fdcc4f88ecd8ae89ae5491a14ebec94f585d9aa28fc7d8b9b330b7.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:fire:pdf-0008-line-0011`
+- [FIRE](../records/5d/5d72e0b150536ac23c2a85fe694d1daa83c419825b955f66f5f492378f7c682a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:fire:pdf-0750-line-0028`
+- [FIRE BARRIER](../records/d2/d270cce3a9c8cd04ee9af34ca0857a635d2ea9076afb2e4c18b2a7020d83d434.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:fire-barrier:pdf-0750-line-0030`
+- [FIRE ENDURANCE](../records/3b/3b18ec1bb0b8838763857fa58edc4f9f0209bf17a980f4e763a9685d21e26ce2.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:fire-endurance:pdf-0750-line-0035`
+- [FIRE RESISTANCE](../records/3c/3c01bd0ca434189e95fe83c6259439af79568b9c0e22fba350b8c027d2f5dd6c.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:fire-resistance:pdf-0750-line-0038`
+- [FIRE RESISTANCE RATING](../records/d8/d804ed9f7f793f1930b0738746b8252e29f8d76c343c504f93742402033f02b4.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:fire-resistance-rating:pdf-0751-line-0002`
+- [Fire Separation Distance](../records/d5/d5cf7749c57bfb45a6d04b30f9877b8f05dc2a7fdfaa98a4a3701cc4a1cbf0ff.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:fire-separation-distance:pdf-0008-line-0013`

@@ -1,0 +1,45 @@
+{
+  "label": "Table 6.11.14",
+  "pdf_page": 1042,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/21/p1042.webp",
+  "columns": [
+    "spacing",
+    "stress",
+    "minimum as multiple of shank diameter"
+  ],
+  "rows": [
+    [
+      "end",
+      "tension",
+      12
+    ],
+    [
+      "end",
+      "compression",
+      10
+    ],
+    [
+      "along grain",
+      "tension",
+      10
+    ],
+    [
+      "along grain",
+      "compression",
+      5
+    ],
+    [
+      "edge",
+      "any",
+      5
+    ],
+    [
+      "rows perpendicular to grain",
+      "any",
+      5
+    ]
+  ],
+  "notes": "The perpendicular row spacing can increase if timber width allows with edge distance held constant.",
+  "verification": "Checked six spacing conditions and both notes."
+}

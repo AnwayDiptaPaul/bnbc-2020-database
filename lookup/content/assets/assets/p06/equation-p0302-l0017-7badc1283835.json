@@ -1,0 +1,273 @@
+{
+  "bbox": [
+    282.24083,
+    325.94279,
+    450.13845,
+    336.46179
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 17,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.3.39:at:pdf-0302-line-0017",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.3.39",
+  "official_reference_id": "bnbc:2020:p06:equation:6.3.39",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 302,
+  "raw_line_sha256": "907222d1eaf7a04ada881b15e9e19eeebc28ee224f2d9111c7893055dbecc931",
+  "raw_page": "raw/part-06/page-0302.json",
+  "raw_page_sha256": "1f866cd71ee654c898e0d81640abf7164c02978000d0c8bfc35af33dc2040e00",
+  "raw_text": "T (6.3.39)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99927,
+        242.78278,
+        486.26284,
+        253.30178
+      ],
+      "line": 10,
+      "text": "If soil properties are available, the consolidation settlement (S) may be obtained from"
+    },
+    {
+      "bbox": [
+        125.99927,
+        257.78278,
+        486.15557,
+        268.30178
+      ],
+      "line": 11,
+      "text": "the following equation. The depth of significant stress increase (10%) or the depth of"
+    },
+    {
+      "bbox": [
+        125.99428,
+        272.78278,
+        486.02715,
+        283.30179
+      ],
+      "line": 12,
+      "text": "bed rock whichever is less should be taken for computation of settlement. Stress"
+    },
+    {
+      "bbox": [
+        125.99927,
+        287.78279,
+        375.5968,
+        298.30179
+      ],
+      "line": 13,
+      "text": "distribution may be considered as 2 vertical to 1 horizontal."
+    },
+    {
+      "bbox": [
+        262.08021,
+        317.8582,
+        283.75059,
+        328.232
+      ],
+      "line": 14,
+      "text": "σ′ σ′"
+    },
+    {
+      "bbox": [
+        222.48061,
+        326.91572,
+        237.74707,
+        335.59316
+      ],
+      "line": 15,
+      "text": "+(cid:14)G"
+    },
+    {
+      "bbox": [
+        246.11959,
+        331.27364,
+        277.63116,
+        345.9122
+      ],
+      "line": 16,
+      "text": "S Ýσ³′"
+    },
+    {
+      "bbox": [
+        282.24083,
+        325.94279,
+        450.13845,
+        336.46179
+      ],
+      "line": 17,
+      "text": "T (6.3.39)"
+    },
+    {
+      "bbox": [
+        198.00021,
+        341.0642,
+        259.80953,
+        353.0642
+      ],
+      "line": 18,
+      "text": "C 5 V Q"
+    },
+    {
+      "bbox": [
+        220.19995,
+        345.07364,
+        278.93792,
+        353.59364
+      ],
+      "line": 19,
+      "text": "1³<Ý Ý"
+    },
+    {
+      "bbox": [
+        125.99692,
+        357.86279,
+        156.70165,
+        368.38179
+      ],
+      "line": 20,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        175.68034,
+        377.90279,
+        294.77127,
+        388.42179
+      ],
+      "line": 21,
+      "text": "= Compression index of soil"
+    },
+    {
+      "bbox": [
+        162.00038,
+        392.20052,
+        171.57097,
+        402.76052
+      ],
+      "line": 22,
+      "text": "(cid:30)+"
+    },
+    {
+      "bbox": [
+        176.52074,
+        397.94279,
+        252.5701,
+        408.46179
+      ],
+      "line": 23,
+      "text": "= initial void ratio"
+    },
+    {
+      "bbox": [
+        162.00038,
+        412.24052,
+        171.3644,
+        422.80052
+      ],
+      "line": 24,
+      "text": "P(cid:2)"
+    },
+    {
+      "bbox": [
+        175.20026,
+        417.86279,
+        296.90437,
+        428.38179
+      ],
+      "line": 25,
+      "text": "= Thickness of the clay layer"
+    },
+    {
+      "bbox": [
+        162.00038,
+        432.16052,
+        400.34819,
+        448.7402
+      ],
+      "line": 26,
+      "text": "- σ′ = Initial effective stress at mid-point of the clay layer"
+    },
+    {
+      "bbox": [
+        162.00038,
+        456.7802,
+        168.4561,
+        468.7802
+      ],
+      "line": 27,
+      "text": "σ"
+    },
+    {
+      "bbox": [
+        168.48005,
+        453.43364,
+        173.48879,
+        463.592
+      ],
+      "line": 28,
+      "text": "(cid:2)′"
+    },
+    {
+      "bbox": [
+        174.47963,
+        457.94279,
+        486.11269,
+        468.46179
+      ],
+      "line": 29,
+      "text": "= Increase in effective stress at mid-point of the clay layer due to pile"
+    },
+    {
+      "bbox": [
+        161.99939,
+        471.86279,
+        182.74367,
+        482.38179
+      ],
+      "line": 30,
+      "text": "lo!ad."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0302-l0017-7badc1283835.png",
+    "pdf_page": 302,
+    "pixel_bbox": [
+      367,
+      905,
+      1506,
+      1058
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "bd76e7bfbe6e25e1fa76be433c0223d0ff6e11dbbc97853b68894c6a2f5e4698",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    301.94279,
+    501.84,
+    352.46179
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:3:clause:3.10.5"
+  ],
+  "transcription_status": "not_transcribed"
+}

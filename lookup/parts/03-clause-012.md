@@ -1,0 +1,36 @@
+- [2.14.3.8 · The overflow from secondary containment system shall be directed to a safe](../records/7d/7dd3c40376b36882352656e70f85649f0be6a938d6866de53d6204b81ab39a39.json) · PDF 81
+- [2.14.3.9 · If the secondary containment storage area is open to rainfall it shall be](../records/34/34553cb584f957d4d8417bfbf6469d63838aa5b7478c3754e8e1c60bef11c0f2.json) · PDF 82
+- [2.14.3.10 · Smoke and Heat Vents: Smoke and heat vents shall be provided in areas or](../records/7a/7ac9b33e7033e277587b6111a188405ac57b692a02a2a496fdcf56ee541f3111.json) · PDF 82
+- [2.14.3.11 · Standby Power: Standby power shall be provided in the occupancies where](../records/b9/b99a6a50ce8631af56782f967291ae7fa7ed4c7d1475478429eff394dcef91a6.json) · PDF 82
+- [2.14.4 · Location on Property](../records/67/67aabe8a265a568c41ceb3d5e9db79a4199bf6d95053cf27f16a474955cdfd5f.json) · PDF 82
+- [2.14.5 · Access and Exit Facilities and Emergency Escapes](../records/05/054055dd1f448297162bad1afe81d554b177f3c11d7de0cc9a3ad4583d28e7d6.json) · PDF 82
+- [2.14.6 · Lighting and Ventilation](../records/b8/b8a5e047c091ed12b9fa618bf1df4ffd2da5aafbf2b014e71503ad1c2f2cca11.json) · PDF 82
+- [2.14.6.1 · All spaces and rooms customarily occupied by human beings shall be provided](../records/c3/c36734c4c8f4990ae49a9073d218b31d6b6c879e78d4b7f052ffc0958c137a2e.json) · PDF 82
+- [2.14.6.2 · Ventilation in Hazardous Locations: The rooms, spaces or areas where](../records/03/03406d1399eb00ca83ac8cbe11fe1aa64581ab0711ffd0fa30e4ae3f2b6593ac.json) · PDF 82
+- [2.14.6.3 · The mechanical ventilation of all hazardous uses shall be segregated or](../records/d3/d31320f5da1829fbe09e3b5842c429331f452634019b3941de0e8eb79ba96c6f.json) · PDF 82
+- [2.14.6.4 · Ventilation of Toilets: Toilets shall be provided with fully openable exterior](../records/7a/7a981079b7cebe028b1b0497efc9eb9a76662bc9fc52f3ae2005c05cd138da7f.json) · PDF 82
+- [2.14.6.5 · Other requirements of water closets are specified in Sec 1.12.4 Chapter 1,](../records/7b/7b275d79709aa4e78391afe07a0921929fcf1d683c4585fe242072fc47caf7c6.json) · PDF 82
+- [2.14.7 · Sanitation](../records/76/76edb4b33051c35c1471185501c76fddf699ef0bdf486640f95a6acfb573ab7e.json) · PDF 83
+- [2.14.8 · Shaft and Exit Enclosures](../records/a9/a9266e5cf53ecf678d7fe3f04a26313d2d48c799ff729eda0837ac3ba1264803.json) · PDF 83
+- [2.14.9 · Fire Detection, Alarm, Evacuation and Extinguishment System](../records/23/2363e6a81435abddf6b47c3b4a2fab27a415bd7b35b72f43b90d5b059a21fa45.json) · PDF 83
+- [2.14.10 · Explosion Control](../records/db/db81c380398bb80dbdc786b4237ae727e6198f8cd5402c813f89288b9685f48b.json) · PDF 83
+- [2.14.11 · Special Hazard](../records/e2/e236a5d9e856d31903fe359813abb8bfacda4fa674ae062bdc191b1acb639de6.json) · PDF 84
+- [2.15 · Requirements For Occupancy K–Garage Buildings](../records/9e/9ebb0bf81d15f3ff442fae0de9775ba87c9fcf21cb82347254346c4f0e1623dc.json) · PDF 84
+- [2.15.1 · Construction, Height and Allowable Area](../records/b6/b6259dcc1b40bd9a7d6d19980b5ead573fc437cc90706dd0061cbda8789daff6.json) · PDF 84
+- [2.15.1.1 · Floors: The floors and spaces where motor vehicles are stored, repaired or](../records/e0/e0a5721c6f65d3c9adde8969a8eae3a092c5417cb6a338ed5ae3f71779600d3d.json) · PDF 84
+- [2.15.1.2 · Spill Control: The floors containing hazardous repair or other works shall be](../records/20/204bd3ca574fccb4c96ed3ccd8dbe701d180479f35812fbaaeb0544ed14af7c2.json) · PDF 84
+- [2.15.1.3 · Drainage: The buildings and areas shall be provided with approved drainage](../records/f9/f9b4c8e4b8872edcb5b1413169b631c7bf2f2ffbedce50409e047126d44dbdb4.json) · PDF 84
+- [2.15.1.4 · Smoke and Heat Vents: Smoke and heat vents shall be provided in areas or](../records/bd/bda816bb97b2f256241da2b0ffae38149e0e65652e06e930e4c6138fe2790c15.json) · PDF 85
+- [2.15.2 · Location on Property](../records/97/9727fe634de97ea462845d7714980babac6bb1eac1ee83c7f7c5222ab5e1f10f.json) · PDF 85
+- [2.15.3 · Access and Exit Facilities and Emergency Escapes](../records/74/74a44bb6a8cb5d4be0a035bf9bd7cc031e5e03f673b081cb6b5a0a40eaf76f21.json) · PDF 85
+- [2.15.4 · Lighting, Ventilation and Sanitation](../records/dd/dd87f8ff5c02901977164c95d91fb6f8b2de0650ea5c0b978ec7b035d3a5a66c.json) · PDF 85
+- [2.15.5 · Shaft and Enclosure](../records/7e/7ea727f690eb86bce0caa53a23206a4024a3116806dd67beec0fbe14d7e54921.json) · PDF 85
+- [2.15.6 · Fire Detection, Alarm, Evacuation and Extinguishment System](../records/92/92583d3d1f83e989eba9997bb7a503f9b5b2c8ef76c054735a3b1261c5adcb05.json) · PDF 85
+- [2.16 · Requirements For Occupancy L–Utility Buildings](../records/40/408c77eabfffb65b6f8db59b3dd7176dddbbfcf38b9af863dd588df1edd0f333.json) · PDF 85
+- [2.16.1 · Construction, Height and Allowable Area](../records/d6/d61110b600c88328b1ae8aaa16191e6833a32694d6831de9626526596320c027.json) · PDF 85
+- [2.16.2 · Location on Property](../records/36/3615fd0266a60a2707d157c550b740102e40d5283d2f4879f9f3454a0c4ba52c.json) · PDF 86
+- [2.16.3 · Access and Exit Facilities and Egress System](../records/42/42edda2dc402a281df4db40b6588da434d48d91d4eeab2934c92274dbec374ef.json) · PDF 86
+- [2.16.4 · Lighting, Ventilation and Sanitation](../records/7e/7e004cfe6e4acbdb1483a0253e77c6c397118fa91dcb4f950a744ee324042be8.json) · PDF 86
+- [2.16.5 · Shaft and Enclosure](../records/56/56b354905e1a0689833d585458570cddb4346b8bcc5c2d3c1c53463d378cd245.json) · PDF 86
+- [2.16.6 · Fire Detector, Alarm, Evacuation and Extinguishment System](../records/33/33c6846a9f4276b53f787bb2edc2ba03480662f2ec85764e191078aec37a1a08.json) · PDF 86
+- [2.16.7 · Special Hazard](../records/85/85e87834111db9fa5a15e249ddea0df044e4b7f44e763ad15f495e0c485a7d8c.json) · PDF 86

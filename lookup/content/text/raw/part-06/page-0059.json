@@ -1,0 +1,1882 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3107\n= Total design base shear calculated by equivalent static analysis. (as\n(cid:21) used in Sec 2.5)\n= Unpartitioned internal volume m3\n(cid:21)(cid:11)\n= mean hourly wind speed at height , m/s.\n(cid:21)F/̅\n4̅\n= Total applied lateral force at the first increment of lateral load in\n(cid:21)1 nonlinear static analysis.\n= Effective yield strength determined from a bilinear curve fitted to the\n(cid:21)H capacity curve\n= Total design base shear calculated by response spectrum analysis\n(cid:21)7(cid:26)\n= Total design base shear calculated by time history analysis\n(cid:21)\"3\n= Shear wave velocity of soil layer\n(cid:21)(cid:26)(cid:11) (cid:24)\n= Design storey shear in storey\n(cid:21)(cid:27) (cid:28)\n= Width of building in Figures 6.2.12, 6.2.14(a) and 6.2.14(b), and\nI width of span in Figures 6.2.13 and 6.2.15 in m.\n= Total seismic weight of building. (as used in Sec 2.5)\nI\n= Wind load, or related internal moments and forces. (as used in Sec\nI 2.7)\n= Distance to center of pressure from windward edge in Figure 6.2.18,\nJ in m.\n= Seismic zone coefficient.\nK\n= Width of pressure coefficient zone, in m.\nL\n= Mean hourly wind speed factor in Eq. 6.2.16 from Table 6.2.10\nM\n= 3-s gust speed factor from Table 6.2.10\nMN\n= Turbulence intensity factor in Eq. 6.2.7 from Table 6.2.10\nO\n= Accidental eccentricity of floor mass at level-\nP'(cid:11) (cid:24)\n= Acceleration due to gravity.\nQ\n= Peak factor for background response in Equations 6.2.6 and 6.2.10\nQR\n= Peak factor for resonant response in Eq. 6.2.10\nQS\n= Peak factor for wind response in Equations 6.2.6 and 6.2.10\nQT\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        486.12826,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            486.12826,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213107"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3107"
+    },
+    {
+      "bbox": [
+        178.4406,
+        101.8707,
+        474.46215,
+        112.4307
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.4406,
+            101.8707,
+            474.46215,
+            112.4307
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Totaldesignbaseshearcalculatedbyequivalentstaticanalysis.(as"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "= Total design base shear calculated by equivalent static analysis. (as"
+    },
+    {
+      "bbox": [
+        131.3999,
+        114.88062,
+        260.04958,
+        126.4707
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            114.88062,
+            137.98736,
+            125.44062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)"
+        },
+        {
+          "bbox": [
+            192.8399,
+            115.9107,
+            260.04958,
+            126.4707
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "usedinSec2.5)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 13,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "(cid:21) used in Sec 2.5)"
+    },
+    {
+      "bbox": [
+        178.44057,
+        135.1767,
+        334.19282,
+        146.3907
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44057,
+            135.8307,
+            330.85961,
+            146.3907
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Unpartitionedinternalvolumem"
+        },
+        {
+          "bbox": [
+            330.71943,
+            135.1767,
+            334.19282,
+            142.1367
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.96,
+          "text": "3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.96
+        },
+        {
+          "characters": 29,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "= Unpartitioned internal volume m3"
+    },
+    {
+      "bbox": [
+        131.3999,
+        148.84062,
+        139.20842,
+        159.40062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            148.84062,
+            137.98736,
+            159.40062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)"
+        },
+        {
+          "bbox": [
+            136.5599,
+            149.28462,
+            139.20842,
+            156.84462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "(cid:21)(cid:11)"
+    },
+    {
+      "bbox": [
+        178.43986,
+        155.8707,
+        368.38499,
+        166.4307
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.43986,
+            155.8707,
+            368.38499,
+            166.4307
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=meanhourlywindspeedatheight,m/s."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 33,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "= mean hourly wind speed at height , m/s."
+    },
+    {
+      "bbox": [
+        131.3999,
+        167.08062,
+        140.55154,
+        179.68062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            167.08062,
+            137.98736,
+            179.68062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)F"
+        },
+        {
+          "bbox": [
+            136.5599,
+            169.44462,
+            140.55154,
+            177.12462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "/̅"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "(cid:21)F/̅"
+    },
+    {
+      "bbox": [
+        340.1999,
+        170.20062,
+        345.3599,
+        180.76062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            340.1999,
+            170.20062,
+            345.3599,
+            180.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "4̅"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "4̅"
+    },
+    {
+      "bbox": [
+        178.43986,
+        175.9106,
+        463.14653,
+        186.4706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.43986,
+            175.9106,
+            463.14653,
+            186.4706
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Totalappliedlateralforceatthefirstincrementoflateralloadin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "= Total applied lateral force at the first increment of lateral load in"
+    },
+    {
+      "bbox": [
+        131.3999,
+        188.92052,
+        296.2638,
+        200.3906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            188.92052,
+            137.98736,
+            199.48052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)"
+        },
+        {
+          "bbox": [
+            136.3199,
+            189.36452,
+            140.68882,
+            196.92452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            192.8399,
+            189.8306,
+            296.2638,
+            200.3906
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "nonlinearstaticanalysis."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 24,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "(cid:21)1 nonlinear static analysis."
+    },
+    {
+      "bbox": [
+        178.4404,
+        209.8706,
+        483.21196,
+        220.4306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.4404,
+            209.8706,
+            483.21196,
+            220.4306
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Effectiveyieldstrengthdeterminedfromabilinearcurvefittedtothe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "= Effective yield strength determined from a bilinear curve fitted to the"
+    },
+    {
+      "bbox": [
+        131.3999,
+        223.00052,
+        253.67875,
+        234.4706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            223.00052,
+            137.98736,
+            233.56052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)"
+        },
+        {
+          "bbox": [
+            135.4799,
+            223.44452,
+            140.25629,
+            231.00452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "H"
+        },
+        {
+          "bbox": [
+            192.8399,
+            223.9106,
+            253.67875,
+            234.4706
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "capacitycurve"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 13,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "(cid:21)H capacity curve"
+    },
+    {
+      "bbox": [
+        178.44065,
+        243.8306,
+        466.31221,
+        254.3906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44065,
+            243.8306,
+            466.31221,
+            254.3906
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Totaldesignbaseshearcalculatedbyresponsespectrumanalysis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "= Total design base shear calculated by response spectrum analysis"
+    },
+    {
+      "bbox": [
+        131.3999,
+        256.84052,
+        143.09209,
+        267.40052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            256.84052,
+            137.98736,
+            267.40052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)"
+        },
+        {
+          "bbox": [
+            135.4799,
+            257.28452,
+            143.09209,
+            264.84452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "7(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "(cid:21)7(cid:26)"
+    },
+    {
+      "bbox": [
+        178.44062,
+        263.8706,
+        438.94796,
+        274.4306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44062,
+            263.8706,
+            438.94796,
+            274.4306
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Totaldesignbaseshearcalculatedbytimehistoryanalysis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 52,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "= Total design base shear calculated by time history analysis"
+    },
+    {
+      "bbox": [
+        131.3999,
+        276.88052,
+        144.61329,
+        287.44052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            276.88052,
+            137.98736,
+            287.44052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)"
+        },
+        {
+          "bbox": [
+            136.5599,
+            277.32452,
+            144.61329,
+            284.88452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "\"3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "(cid:21)\"3"
+    },
+    {
+      "bbox": [
+        178.44042,
+        283.9106,
+        330.72335,
+        294.4706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44042,
+            283.9106,
+            330.72335,
+            294.4706
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Shearwavevelocityofsoillayer"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "= Shear wave velocity of soil layer"
+    },
+    {
+      "bbox": [
+        131.3999,
+        296.92052,
+        336.70106,
+        308.80052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            296.92052,
+            137.98736,
+            307.48052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)"
+        },
+        {
+          "bbox": [
+            136.5599,
+            297.36452,
+            142.8085,
+            304.92452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            333.3599,
+            298.24052,
+            336.70106,
+            308.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 16,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "(cid:21)(cid:26)(cid:11) (cid:24)"
+    },
+    {
+      "bbox": [
+        178.44071,
+        303.8306,
+        314.84956,
+        314.3906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44071,
+            303.8306,
+            314.84956,
+            314.3906
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Designstoreyshearinstorey"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "= Design storey shear in storey"
+    },
+    {
+      "bbox": [
+        131.3999,
+        316.84052,
+        323.00714,
+        328.72052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            316.84052,
+            137.98736,
+            327.40052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)"
+        },
+        {
+          "bbox": [
+            135.4799,
+            317.28452,
+            139.93937,
+            324.84452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            317.3999,
+            318.16052,
+            323.00714,
+            328.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 16,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "(cid:21)(cid:27) (cid:28)"
+    },
+    {
+      "bbox": [
+        178.44023,
+        323.8706,
+        485.4816,
+        334.4306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44023,
+            323.8706,
+            485.4816,
+            334.4306
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=WidthofbuildinginFigures6.2.12,6.2.14(a)and6.2.14(b),and"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "= Width of building in Figures 6.2.12, 6.2.14(a) and 6.2.14(b), and"
+    },
+    {
+      "bbox": [
+        131.3999,
+        336.88052,
+        394.61486,
+        348.4706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            336.88052,
+            141.41284,
+            347.44052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "I"
+        },
+        {
+          "bbox": [
+            192.8399,
+            337.9106,
+            394.61486,
+            348.4706
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "widthofspaninFigures6.2.13and6.2.15inm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 39,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "I width of span in Figures 6.2.13 and 6.2.15 in m."
+    },
+    {
+      "bbox": [
+        178.44023,
+        357.8306,
+        416.62381,
+        368.3906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44023,
+            357.8306,
+            416.62381,
+            368.3906
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Totalseismicweightofbuilding.(asusedinSec2.5)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 46,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "= Total seismic weight of building. (as used in Sec 2.5)"
+    },
+    {
+      "bbox": [
+        131.3999,
+        370.84052,
+        141.41284,
+        381.40052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            370.84052,
+            141.41284,
+            381.40052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "I"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "I"
+    },
+    {
+      "bbox": [
+        178.44023,
+        377.8706,
+        485.51917,
+        388.4306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44023,
+            377.8706,
+            485.51917,
+            388.4306
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Windload,orrelatedinternalmomentsandforces.(asusedinSec"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "= Wind load, or related internal moments and forces. (as used in Sec"
+    },
+    {
+      "bbox": [
+        131.3999,
+        390.88052,
+        209.54468,
+        402.4706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            390.88052,
+            141.41284,
+            401.44052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "I"
+        },
+        {
+          "bbox": [
+            192.8399,
+            391.9106,
+            209.54468,
+            402.4706
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "2.7)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 4,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "I 2.7)"
+    },
+    {
+      "bbox": [
+        178.43983,
+        411.8305,
+        485.50772,
+        422.3905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.43983,
+            411.8305,
+            485.50772,
+            422.3905
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=DistancetocenterofpressurefromwindwardedgeinFigure6.2.18,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "= Distance to center of pressure from windward edge in Figure 6.2.18,"
+    },
+    {
+      "bbox": [
+        131.3999,
+        424.84042,
+        214.30998,
+        436.4305
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            424.84042,
+            138.19816,
+            435.40042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "J"
+        },
+        {
+          "bbox": [
+            192.8399,
+            425.8705,
+            214.30998,
+            436.4305
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "inm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 4,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "J in m."
+    },
+    {
+      "bbox": [
+        178.44069,
+        445.9105,
+        298.66328,
+        456.4705
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44069,
+            445.9105,
+            298.66328,
+            456.4705
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Seismiczonecoefficient."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "= Seismic zone coefficient."
+    },
+    {
+      "bbox": [
+        131.3999,
+        458.92042,
+        137.63954,
+        469.48042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            458.92042,
+            137.63954,
+            469.48042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "K"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "K"
+    },
+    {
+      "bbox": [
+        178.44,
+        465.8305,
+        364.88406,
+        476.3905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44,
+            465.8305,
+            364.88406,
+            476.3905
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Widthofpressurecoefficientzone,inm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "= Width of pressure coefficient zone, in m."
+    },
+    {
+      "bbox": [
+        131.3999,
+        478.84042,
+        137.27064,
+        489.40042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            478.84042,
+            137.27064,
+            489.40042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "L"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "L"
+    },
+    {
+      "bbox": [
+        178.44055,
+        485.8705,
+        459.16668,
+        496.4305
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44055,
+            485.8705,
+            459.16668,
+            496.4305
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=MeanhourlywindspeedfactorinEq.6.2.16fromTable6.2.10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 52,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "= Mean hourly wind speed factor in Eq. 6.2.16 from Table 6.2.10"
+    },
+    {
+      "bbox": [
+        131.3999,
+        498.88042,
+        137.08092,
+        509.44042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            498.88042,
+            137.08092,
+            509.44042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "M"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "M"
+    },
+    {
+      "bbox": [
+        178.44055,
+        505.9105,
+        357.91419,
+        516.4705
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44055,
+            505.9105,
+            357.91419,
+            516.4705
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=3-sgustspeedfactorfromTable6.2.10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "= 3-s gust speed factor from Table 6.2.10"
+    },
+    {
+      "bbox": [
+        131.3999,
+        517.48042,
+        137.08092,
+        530.44042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            517.48042,
+            137.08092,
+            530.44042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "MN"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "MN"
+    },
+    {
+      "bbox": [
+        178.44018,
+        525.8305,
+        436.3767,
+        536.3905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44018,
+            525.8305,
+            436.3767,
+            536.3905
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=TurbulenceintensityfactorinEq.6.2.7fromTable6.2.10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "= Turbulence intensity factor in Eq. 6.2.7 from Table 6.2.10"
+    },
+    {
+      "bbox": [
+        131.3999,
+        538.84042,
+        136.24827,
+        549.40042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            538.84042,
+            136.24827,
+            549.40042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "O"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "O"
+    },
+    {
+      "bbox": [
+        178.44002,
+        545.8705,
+        384.71779,
+        556.4305
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44002,
+            545.8705,
+            384.71779,
+            556.4305
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Accidentaleccentricityoffloormassatlevel-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 42,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "= Accidental eccentricity of floor mass at level-"
+    },
+    {
+      "bbox": [
+        131.3999,
+        558.88042,
+        388.06096,
+        570.76042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            558.88042,
+            136.62771,
+            569.44042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "P"
+        },
+        {
+          "bbox": [
+            136.3199,
+            559.32442,
+            143.64851,
+            566.88442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "'(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            384.7198,
+            560.20042,
+            388.06096,
+            570.76042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "P'(cid:11) (cid:24)"
+    },
+    {
+      "bbox": [
+        178.43992,
+        565.9105,
+        309.93881,
+        576.4705
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.43992,
+            565.9105,
+            309.93881,
+            576.4705
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=Accelerationduetogravity."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "= Acceleration due to gravity."
+    },
+    {
+      "bbox": [
+        131.3999,
+        578.92042,
+        137.85034,
+        589.48042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            578.92042,
+            137.85034,
+            589.48042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Q"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "Q"
+    },
+    {
+      "bbox": [
+        178.43997,
+        585.8305,
+        472.51689,
+        596.3905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.43997,
+            585.8305,
+            472.51689,
+            596.3905
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=PeakfactorforbackgroundresponseinEquations6.2.6and6.2.10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 43,
+      "margin_candidate": null,
+      "text": "= Peak factor for background response in Equations 6.2.6 and 6.2.10"
+    },
+    {
+      "bbox": [
+        131.3999,
+        598.84042,
+        142.78675,
+        609.40042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            598.84042,
+            137.85034,
+            609.40042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Q"
+        },
+        {
+          "bbox": [
+            137.5199,
+            599.28442,
+            142.78675,
+            606.84442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "R"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 44,
+      "margin_candidate": null,
+      "text": "QR"
+    },
+    {
+      "bbox": [
+        178.44051,
+        605.8705,
+        389.45886,
+        616.4305
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44051,
+            605.8705,
+            389.45886,
+            616.4305
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=PeakfactorforresonantresponseinEq.6.2.10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 45,
+      "margin_candidate": null,
+      "text": "= Peak factor for resonant response in Eq. 6.2.10"
+    },
+    {
+      "bbox": [
+        131.3999,
+        618.88042,
+        142.47738,
+        629.44042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            618.88042,
+            137.85034,
+            629.44042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Q"
+        },
+        {
+          "bbox": [
+            137.5199,
+            619.32442,
+            142.47738,
+            626.88442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "S"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 46,
+      "margin_candidate": null,
+      "text": "QS"
+    },
+    {
+      "bbox": [
+        178.44051,
+        625.9105,
+        443.93614,
+        636.4705
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.44051,
+            625.9105,
+            443.93614,
+            636.4705
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56,
+          "text": "=PeakfactorforwindresponseinEquations6.2.6and6.2.10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 47,
+      "margin_candidate": null,
+      "text": "= Peak factor for wind response in Equations 6.2.6 and 6.2.10"
+    },
+    {
+      "bbox": [
+        131.3999,
+        638.92042,
+        142.43965,
+        649.48042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            638.92042,
+            137.85034,
+            649.48042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Q"
+        },
+        {
+          "bbox": [
+            137.5199,
+            639.36442,
+            142.43965,
+            646.92442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "T"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 48,
+      "margin_candidate": null,
+      "text": "QT"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 49,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 59,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3107       (cid:21) = Total design base shear calculated by equivalent static analysis. (as used in Sec 2.5) (cid:21)(cid:11) = Unpartitioned internal volume m3 (cid:21)F/̅ = mean hourly wind speed at height  4̅, m/s. (cid:21)1 = Total applied lateral force at the first increment of lateral load in nonlinear static analysis. (cid:21)H = Effective yield strength determined from a bilinear curve fitted to the capacity curve (cid:21)7(cid:26) = Total design base shear calculated by response spectrum analysis (cid:21)\"3 = Total design base shear calculated by time history analysis (cid:21)(cid:26)(cid:11) = Shear wave velocity of soil layer (cid:24) (cid:21)(cid:27) = Design storey shear in storey (cid:28) I = Width of building in Figures 6.2.12, 6.2.14(a) and 6.2.14(b), and width of span in Figures 6.2.13 and 6.2.15 in m. I = Total seismic weight of building. (as used in Sec 2.5) I = Wind load, or related internal moments and forces. (as used in Sec 2.7) J = Distance to center of pressure from windward edge in Figure 6.2.18, in m. K = Seismic zone coefficient. L = Width of pressure coefficient zone, in m. M = Mean hourly wind speed factor in Eq. 6.2.16 from Table 6.2.10 MN = 3-s gust speed factor from Table 6.2.10 O = Turbulence intensity factor in Eq. 6.2.7 from Table 6.2.10 P'(cid:11) = Accidental eccentricity of floor mass at level-(cid:24) Q = Acceleration due to gravity. QR = Peak factor for background response in Equations 6.2.6 and 6.2.10 QS = Peak factor for resonant response in Eq. 6.2.10 QT = Peak factor for wind response in Equations 6.2.6 and 6.2.10 BNBC 2020Part VIChapter 2",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3107\n= Total design base shear calculated by equivalent static analysis. (as\n(cid:21) used in Sec 2.5)\n= Unpartitioned internal volume m3\n(cid:21)(cid:11)\n= mean hourly wind speed at height , m/s.\n(cid:21)F/̅\n4̅\n= Total applied lateral force at the first increment of lateral load in\n(cid:21)1 nonlinear static analysis.\n= Effective yield strength determined from a bilinear curve fitted to the\n(cid:21)H capacity curve\n= Total design base shear calculated by response spectrum analysis\n(cid:21)7(cid:26)\n= Total design base shear calculated by time history analysis\n(cid:21)\"3\n= Shear wave velocity of soil layer\n(cid:21)(cid:26)(cid:11) (cid:24)\n= Design storey shear in storey\n(cid:21)(cid:27) (cid:28)\n= Width of building in Figures 6.2.12, 6.2.14(a) and 6.2.14(b), and\nI width of span in Figures 6.2.13 and 6.2.15 in m.\n= Total seismic weight of building. (as used in Sec 2.5)\nI\n= Wind load, or related internal moments and forces. (as used in Sec\nI 2.7)\n= Distance to center of pressure from windward edge in Figure 6.2.18,\nJ in m.\n= Seismic zone coefficient.\nK\n= Width of pressure coefficient zone, in m.\nL\n= Mean hourly wind speed factor in Eq. 6.2.16 from Table 6.2.10\nM\n= 3-s gust speed factor from Table 6.2.10\nMN\n= Turbulence intensity factor in Eq. 6.2.7 from Table 6.2.10\nO\n= Accidental eccentricity of floor mass at level-\nP'(cid:11) (cid:24)\n= Acceleration due to gravity.\nQ\n= Peak factor for background response in Equations 6.2.6 and 6.2.10\nQR\n= Peak factor for resonant response in Eq. 6.2.10\nQS\n= Peak factor for wind response in Equations 6.2.6 and 6.2.10\nQT\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

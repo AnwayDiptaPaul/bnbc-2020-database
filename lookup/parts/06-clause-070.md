@@ -1,0 +1,36 @@
+- [10.10.3.5 · Maximum spacing and edge distance](../records/f5/f5c8c4fc375db65e10825980dfdf0247d953c14577e89b791963e184f2862a81.json) · PDF 862
+- [10.10.3.6 · Tension and shear strength of bolts and threaded parts](../records/0f/0ff1bae050051ecc201409e27a9b2b226ca50424131f73116f95b9ceb8d5378b.json) · PDF 863
+- [10.10.3.7 · Combined tension and shear in bearing-type connection](../records/ca/ca6bfd521f15a8b6c10dfb2dd57028734919a8baf9bfd2e7cda55e34d0364cd5.json) · PDF 863
+- [10.10.3.8 · High-strength bolts in slip-critical connections](../records/e3/e31c3b54ed7390fc1b8e65ecd137fd0ba9c194a91c94a05e700c5e10b90858b4.json) · PDF 864
+- [10.10.3.9 · Combined tension and shear in slip-critical connections](../records/4d/4d2879246d14d8db7f0f645994b9af3a07f9387bf34bd192066df520490964af.json) · PDF 865
+- [10.10.3.10 · Bearing strength at bolt holes](../records/d0/d058289fad24950ec48d483105b790ec3fbcd40283328eaa817cbd5e09b12d88.json) · PDF 865
+- [10.10.3.11 · Special fasteners](../records/d6/d66bcd9d76db074f8b3cb872ad246c6cb073e79b87d23230d5a2a40cf84bfcc7.json) · PDF 866
+- [10.10.3.12 · Tension fasteners](../records/bb/bb016c5b0e3dc818e10f74a5af8972dcc44d189ce5ba084237990bce71fe9295.json) · PDF 867
+- [10.10.4 · Affected Elements of Members and Connecting Elements](../records/2a/2a1f23007cf55ffc758ed0a072f4168dbb447fee8ac2926c4a3837e2afa86114.json) · PDF 867
+- [10.10.4.1 · Strength of elements in tension](../records/6a/6ac44deb756458f581e8fb4aa3701292cb9f568fb600f2902cfd285b0ca53906.json) · PDF 867
+- [10.10.4.2 · Strength of elements in shear](../records/f0/f087cc6690a3c5b13bef795a4e2e1a4f620cbdec1c2dd1550be20bceb401c572.json) · PDF 867
+- [10.10.4.3 · Block shear strength](../records/ec/ec8e7bd375115a45c5fadc52ff49d9df9a8fc8377ad92394bd59e3bfbdfeccfa.json) · PDF 868
+- [10.10.4.4 · Strength of elements in compression](../records/40/40b30961acf2de6b04c18e742e635fd46396853249cc79a6f477dcef5b859917.json) · PDF 868
+- [10.10.5 · Fillers](../records/06/06857931a5aae6f1dc536748adf0e920a4647b1296f4e4bc35ca247a8b07bfeb.json) · PDF 869
+- [10.10.6 · Splices](../records/e6/e668d640c99bbc01355c12714cfee8daf1b38f761c9dbc841892065a0e8d479f.json) · PDF 869
+- [10.10.7 · Bearing Strength](../records/72/725d11e4e3118109f39c2358648a68a12bd8e85a09b941cbc30b091e3c07eab6.json) · PDF 869
+- [10.10.8 · Column Bases and Bearing on Concrete](../records/f1/f15307c890c488c4cbe807ffd13151786b1b201a9df86b6ef54418c26a34ca13.json) · PDF 870
+- [10.10.9 · Anchor Rods and Embedments](../records/fb/fbc4e2142a9b9d002f3a824cddbcc0773802c4138fccf1f1135ff4343f62a430.json) · PDF 871
+- [10.10.10 · Flanges and Webs with Concentrated Forces](../records/fa/fa7a84d8cce27fcdd3ec91e5363832515c884080a936136c215758655a123521.json) · PDF 871
+- [10.10.10.1 · Flange local bending](../records/94/94c70e88c16a2cde14b2d8fe1f834b49b70e7a807874552f16b755030b86c46a.json) · PDF 872
+- [10.10.10.2 · Web local yielding](../records/d8/d8cb2c62af98c7503e4b3c86a4bfc4187eb00ed20dcf7225bb0f057f371096a7.json) · PDF 872
+- [10.10.10.3 · Web Crippling](../records/d1/d110499955f156adb08bd6036ac5ebd965b959a1eb8030c7b243fb76104151a9.json) · PDF 873
+- [10.10.10.4 · Web sidesway buckling](../records/de/debf22ea6cac43f29b313e8edb4736f7566efe55f6fd40b36f332f8f7eaf8919.json) · PDF 874
+- [10.10.10.5 · Web compression buckling](../records/50/500ddc5278204d755fa4d0838e2678c731e98a87e88f71865f4fb5e9ea8b7c8f.json) · PDF 876
+- [10.10.10.6 · Web panel zone shear](../records/69/69a8784811f5807e5fbaebbdc0d3b64abb19ce330d3a3c75822d4c171c9279c5.json) · PDF 876
+- [10.10.10.7 · Unframed ends of beams and girders](../records/98/98abf65ad32e6ae91ef85bc1d26477fa02f05357c769944621ef4e1c20061107.json) · PDF 878
+- [10.10.10.8 · Additional stiffeners requirements for concentrated forces](../records/4e/4e554939715a6adfd6d8202f821d9bbd5975bebffac661c8a80ef5b5655b5e06.json) · PDF 878
+- [10.10.10.9 · Additional doubler plate requirements for concentrated forces](../records/60/60c01561b7ed264633488f968beab99a89d3678d464e484990a1f387624783f9.json) · PDF 879
+- [10.11 · Design of HSS and Box Member Connections](../records/83/831971d54f3f402e5c081145472917d18182a85cce4e82faddeb837d68a1de81.json) · PDF 879
+- [10.11.1 · Concentrated Forces on HSS](../records/77/77c6ff6dfe543492139a971048e76590db7e84511415933c39b782106a421b96.json) · PDF 879
+- [10.11.1.1 · Notation and definitions](../records/6f/6f856227b0a2484ff484082a4005438b0c3f7c5432a59ba0755f02fa456e6196.json) · PDF 879
+- [10.11.1.2 · Limits of applicability](../records/97/971122fb6b8a384ba7d5236c2bc7c56080bde911583274968603b57a2730d554.json) · PDF 879
+- [10.11.1.3 · Concentrated force distributed transversely](../records/6e/6e3498306d8e2efe5194dfb38d00d65ef2de157e54a111d0fe2b85614ae0fc9c.json) · PDF 880
+- [10.11.1.3.1 · Criterion for round HSS](../records/bf/bfd13106e4a47de63e47254c5a48a59d37fe2453b698cd8630cefa0bdfe55e24.json) · PDF 880
+- [10.11.1.3.2 · Criterion for rectangular HSS](../records/2c/2c9e5d9048ddcb7c84874b6c2ecf944b797507458beabfc47055eee44ce25e91.json) · PDF 880
+- [10.11.1.4 · Concentrated Force distributed longitudinally at the center of the HSS diameter](../records/b8/b843626bdfb372a6fde149a50b5318ab355dd4df83bc12427760e71481d8ff14.json) · PDF 882

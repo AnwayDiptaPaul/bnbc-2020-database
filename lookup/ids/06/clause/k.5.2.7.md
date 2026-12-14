@@ -1,0 +1,1 @@
+- [The modification factor for post-installed anchors designed for uncracked](../../../records/dc/dc8087db41d4f4e4969657509fb82a94cdba42e294915c0af76d0f9aa47f883a.json) · PDF 1279

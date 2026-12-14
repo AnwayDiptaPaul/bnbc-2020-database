@@ -1,0 +1,11 @@
+- [A.11 · If the equipment is ventilated then it should be ensured that the airflow is smo](../records/5a/5a4a36b1f28e112d7d0c0159e1d83f7982fa0a01835d0f1c995e4ca7a6434aef.json) · PDF 118
+- [A.12 · The standby system for tripping and closing supplies should always be kept in](../records/ce/cee50023067f461a0cb681927b83176f03617baf26221f162f4ae5a1636a7fee.json) · PDF 118
+- [A.13 · Tools, spares and instruments should be stored near to the installation. These](../records/e6/e6c812909dbb9737033eb2766727a5bede5659779e7e1a4a360c696932b90629.json) · PDF 118
+- [A.14 · Before the start of maintenance of the circuit switches it should be ensured tha](../records/d6/d6ce7e51e1fb82c2887c4072644de12b67d38b11d8b4e945867dbec25128a5ca.json) · PDF 118
+- [A.15 · Some circuit breakers are not intended to be maintained, such as miniature circu](../records/f2/f2559bb4c53262810ba2822a049edc3caa1c413007ba94f88ff5c05d81d2083b.json) · PDF 118
+- [A.16 · For the maintenance of fuses periodical inspection should be done for correct](../records/83/832de773f4be652613e5731b3a8fd2fa300bd8a1209c8b583bcb72bf31d706e2.json) · PDF 118
+- [A.17 · If a fuse link of certain rating has failed and is replaced, then all fuse-links](../records/f0/f0dfc6d2978ff48ba7c5868b509d64d60ba9f88467cd8d3998dbd423b993221e.json) · PDF 118
+- [A.18 · In order to be reasonably sure that circuit breaker is capable of operation when](../records/2e/2ef014c370ce4ca7f30fad22acb3ef856f0f8b3596b53a33f0d29c14e59f8721.json) · PDF 118
+- [A.19 · Timing devices are mostly designed for specialist maintenance. These should not](../records/ea/eaddd96ebc736bfd4b2b57c80474d782a97ba21ba46826b3587781480d490dbc.json) · PDF 119
+- [A.20 · In case of cable boxes and terminations, security of mounting and earthing shoul](../records/a4/a47a5018aa7f9011b8a642fc79871cd02bf2e451bcc3cb0992cf77da8630d187.json) · PDF 119
+- [A.21 · Battery cells should be inspected for shedding of active material, sedimentation](../records/3a/3a1ec25b5f87dd38c929d16d182f27eaa14609e5aad7af42d44c5562bc41413c.json) · PDF 119

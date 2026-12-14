@@ -1,0 +1,283 @@
+{
+  "bbox": [
+    198.00184,
+    196.5416,
+    486.0788,
+    206.5017
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 9,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.2:at:pdf-0775-line-0009",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.2",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.2",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 775,
+  "raw_line_sha256": "d9a229de1636917ce73fbc295016d7896b1b24ad45fce61f1a8a4e2d8caa15cc",
+  "raw_page": "raw/part-06/page-0775.json",
+  "raw_page_sha256": "55fd38fc852d5e949523a619222a9a193c8e4b5bb944fa1384b04cea8fc84deb",
+  "raw_text": "R  R /  (6.10.2)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        97.05288,
+        411.22721,
+        107.3817
+      ],
+      "line": 2,
+      "text": "10.2.3.4 Design for strength using allowable strength design (ASD)"
+    },
+    {
+      "bbox": [
+        125.9999,
+        114.8217,
+        485.90971,
+        124.7817
+      ],
+      "line": 3,
+      "text": "Design according to the provisions for Allowable Strength Design (ASD) satisfies the"
+    },
+    {
+      "bbox": [
+        125.9999,
+        126.3417,
+        486.06023,
+        136.3017
+      ],
+      "line": 4,
+      "text": "requirements of this Specification when the allowable strength of each structural"
+    },
+    {
+      "bbox": [
+        125.9999,
+        137.8617,
+        485.89669,
+        147.8217
+      ],
+      "line": 5,
+      "text": "component equals or exceeds the required strength determined on the basis of the ASD"
+    },
+    {
+      "bbox": [
+        125.9999,
+        149.3817,
+        486.02932,
+        159.3417
+      ],
+      "line": 6,
+      "text": "load combinations as specified in Chapter 2 of Part 6. All provisions of this Specification,"
+    },
+    {
+      "bbox": [
+        125.9999,
+        160.9017,
+        289.42388,
+        170.8617
+      ],
+      "line": 7,
+      "text": "except those of Sec 10.2.3.3, shall apply."
+    },
+    {
+      "bbox": [
+        125.9999,
+        178.3017,
+        353.78782,
+        188.2617
+      ],
+      "line": 8,
+      "text": "Design shall be performed in accordance with Eq.6.10.2:"
+    },
+    {
+      "bbox": [
+        198.00184,
+        196.5416,
+        486.0788,
+        206.5017
+      ],
+      "line": 9,
+      "text": "R  R /  (6.10.2)"
+    },
+    {
+      "bbox": [
+        204.12019,
+        200.0889,
+        229.37212,
+        208.1289
+      ],
+      "line": 10,
+      "text": "a n"
+    },
+    {
+      "bbox": [
+        125.99759,
+        209.6216,
+        155.12366,
+        219.5816
+      ],
+      "line": 11,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        151.31938,
+        221.9816,
+        256.51968,
+        231.9416
+      ],
+      "line": 12,
+      "text": "= required strength (ASD)"
+    },
+    {
+      "bbox": [
+        139.55977,
+        233.3906,
+        150.75546,
+        243.9506
+      ],
+      "line": 13,
+      "text": "J(cid:26)"
+    },
+    {
+      "bbox": [
+        151.55993,
+        240.3416,
+        370.40151,
+        250.3016
+      ],
+      "line": 14,
+      "text": "= nominal strength, specified in Sections 10.2 to 10.20"
+    },
+    {
+      "bbox": [
+        139.55977,
+        251.7506,
+        150.93655,
+        262.3106
+      ],
+      "line": 15,
+      "text": "J(cid:11)"
+    },
+    {
+      "bbox": [
+        139.55977,
+        257.7416,
+        350.48046,
+        267.7016
+      ],
+      "line": 16,
+      "text": "Ω = safety factor, specified in Sections 10.2 to 10.20"
+    },
+    {
+      "bbox": [
+        164.39846,
+        276.1016,
+        246.06525,
+        286.0616
+      ],
+      "line": 17,
+      "text": "= allowable strength"
+    },
+    {
+      "bbox": [
+        139.55974,
+        287.1506,
+        164.47555,
+        298.0706
+      ],
+      "line": 18,
+      "text": "J(cid:11)⁄Ω"
+    },
+    {
+      "bbox": [
+        125.99756,
+        299.49308,
+        248.23166,
+        309.8216
+      ],
+      "line": 19,
+      "text": "10.2.3.5 Design for stability"
+    },
+    {
+      "bbox": [
+        125.999,
+        317.2616,
+        485.99282,
+        327.2216
+      ],
+      "line": 20,
+      "text": "Stability of the structure and its elements shall be determined in accordance with"
+    },
+    {
+      "bbox": [
+        125.999,
+        328.7816,
+        163.04523,
+        338.7416
+      ],
+      "line": 21,
+      "text": "Sec 10.3."
+    },
+    {
+      "bbox": [
+        125.999,
+        346.17308,
+        259.86371,
+        356.5016
+      ],
+      "line": 22,
+      "text": "10.2.3.6 Design for connection"
+    },
+    {
+      "bbox": [
+        125.999,
+        363.9416,
+        486.10933,
+        373.9016
+      ],
+      "line": 23,
+      "text": "Connection elements shall be designed in accordance with the provisions of Sections 10.10"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0775-l0009-9db0b15da145.png",
+    "pdf_page": 775,
+    "pixel_bbox": [
+      367,
+      517,
+      1506,
+      668
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "0eb7164f27bb29738486952898c62902d5afa9a13a8f3dee229b270333949bcf",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    172.5416,
+    501.84,
+    222.5017
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.2.3.4"
+  ],
+  "transcription_status": "not_transcribed"
+}

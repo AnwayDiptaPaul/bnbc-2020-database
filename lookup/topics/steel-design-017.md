@@ -1,0 +1,42 @@
+# steel-design
+
+- [Column-beam moment ratio](../records/ac/ac9d8e53fe7cea3d7807c1cf9f0373ddf270b30ec627c71761daefdbbc4381e6.json) · `bnbc:2020:p06:chapter:10:clause:10.20.11.6`
+- [Column-beam moment ratio](../records/62/62bd33526f48cbd527baae4f3a62a06d39f1f3ac24e6a08f9f751648e3b005fd.json) · `bnbc:2020:p06:chapter:10:clause:10.20.9.6`
+- [Columns](../records/a0/a0161d8406eaec5fe0336b84ebc11194efaad012f96f96dd6c5a69d43d28c766.json) · `bnbc:2020:p06:chapter:10:clause:10.19.2`
+- [Columns and Other Compression Members](../records/99/99384c1e7a07b5db7f56a2f0bfb70ae3307aac9445159a184576f00d4406ea23.json) · `bnbc:2020:p06:chapter:10:clause:10.15.6`
+- [Combination of welds](../records/50/5075c0bf24d63def53bacdd583fa715fcd492d6b8e22bba31f3b93c6d348c575.json) · `bnbc:2020:p06:chapter:10:clause:10.10.2.5`
+- [Combined systems](../records/93/93cf16c936a0aad2a7d7b7e3bc6d385a66310bf0be3e470114efc725b3968955.json) · `bnbc:2020:p06:chapter:10:clause:10.3.1.2.4`
+- [Combined tension and shear in bearing-type connection](../records/ca/ca6bfd521f15a8b6c10dfb2dd57028734919a8baf9bfd2e7cda55e34d0364cd5.json) · `bnbc:2020:p06:chapter:10:clause:10.10.3.7`
+- [Combined tension and shear in slip-critical connections](../records/4d/4d2879246d14d8db7f0f645994b9af3a07f9387bf34bd192066df520490964af.json) · `bnbc:2020:p06:chapter:10:clause:10.10.3.9`
+- [Compact](../records/32/325b359b356b2b02e33d4c5b579b916a78b4694ea5da76c9eb4a43f03dfe9e00.json) · `bnbc:2020:p06:chapter:10:clause:10.20.8.2.1`
+- [Compression flange local buckling](../records/e3/e354af0d295a5cc5c88e27861871e4ce238c6ae17621f5843d46b4c1ffbec3fb.json) · `bnbc:2020:p06:chapter:10:clause:10.6.3.2`
+- [Compression flange local buckling](../records/9c/9ce74407fe8daf6ffff9f9d567c1b895fd2ac54f5e779e685a1ad3c54b29b467.json) · `bnbc:2020:p06:chapter:10:clause:10.6.4.3`
+- [Compression flange local buckling](../records/e8/e8106a72cb3bba0e63913cde67a90f3ca7a1f8dd107ee34d0e0137ba51e9115b.json) · `bnbc:2020:p06:chapter:10:clause:10.6.5.3`
+- [Compression flange yielding](../records/5c/5c3e81951aeb99e174571c48c2df607ca192ec0ec25cf17342872186943aec2d.json) · `bnbc:2020:p06:chapter:10:clause:10.6.4.1`
+- [Compression flange yielding](../records/aa/aa8e6b8bd59b28dc811bc7d40650ed3bb79092bef3445362c717415c1ec7e7e8.json) · `bnbc:2020:p06:chapter:10:clause:10.6.5.1`
+- [Compression joints](../records/3d/3d04f6542b7a22dde958e7f1f589c1947a8f0d389b96e9c7174289b676941895.json) · `bnbc:2020:p06:chapter:10:clause:10.13.4.6`
+- [Compression members with bearing joints](../records/2e/2edf554d5b08613e1192b04ea1f344f3a2bc6c0c9bfb5aaab900489cf147620e.json) · `bnbc:2020:p06:chapter:10:clause:10.10.1.4`
+- [Compressive Strength](../records/78/785bdd1bff0bcd4437591a716703740a7499823ca5f98fd1227b3ba246afd6a3.json) · `bnbc:2020:p06:chapter:10:clause:10.5.6.1`
+- [Compressive Strength for Flexural Buckling of Members without Slender](../records/2c/2c926d1896e2a900e1d050e45298a0abc7c78435f94e857092d555c1036b231e.json) · `bnbc:2020:p06:chapter:10:clause:10.5.3`
+- [Compressive Strength for Torsional and Flexural-Torsional Buckling of](../records/01/016d5e30b1b2694a6985cb578b15fa4c9f377552fd67098e1876115a836daa6d.json) · `bnbc:2020:p06:chapter:10:clause:10.5.4`
+- [Concentrated axial force on the end of a rectangular HSS with a cap plate](../records/3e/3e65a10f94fa679a03fb796cd374c19bc6516a44ed2ac32f9e4e577df4a6a0ee.json) · `bnbc:2020:p06:chapter:10:clause:10.11.1.6`
+- [Concentrated force distributed longitudinally at center of HSS width and acting](../records/14/14addfb54637cc7cf440431154a839a9a6d23b054e415088809e499a23e4d7ed.json) · `bnbc:2020:p06:chapter:10:clause:10.11.1.5`
+- [Concentrated Force distributed longitudinally at the center of the HSS diameter](../records/b8/b843626bdfb372a6fde149a50b5318ab355dd4df83bc12427760e71481d8ff14.json) · `bnbc:2020:p06:chapter:10:clause:10.11.1.4`
+- [Concentrated force distributed transversely](../records/6e/6e3498306d8e2efe5194dfb38d00d65ef2de157e54a111d0fe2b85614ae0fc9c.json) · `bnbc:2020:p06:chapter:10:clause:10.11.1.3`
+- [Concentrated Forces on HSS](../records/77/77c6ff6dfe543492139a971048e76590db7e84511415933c39b782106a421b96.json) · `bnbc:2020:p06:chapter:10:clause:10.11.1`
+- [Conformance demonstration](../records/c9/c96f2348dfca356afc19169b88050080f1f0d7c943cf0a582aab98a2a9c42358.json) · `bnbc:2020:p06:chapter:10:clause:10.20.10.2.2`
+- [Conformance demonstration](../records/9f/9fa08659418478d5926fcf39bf78696b84399784afa5c5509712974e76c7ea15.json) · `bnbc:2020:p06:chapter:10:clause:10.20.9.2.2`
+- [Connection Slip](../records/39/391c2ee38747234977fcbc19970a2b6185595ef9f3e8597c6322277807107fd0.json) · `bnbc:2020:p06:chapter:10:clause:10.12.8`
+- [Connections](../records/b1/b19d8eb0a4b2596509be7796e7877ff2656ff1fdd6b6baa6595b992ef94f7273.json) · `bnbc:2020:p06:chapter:10:clause:10.10`
+- [Connections](../records/fc/fc9ad5c931556294f57789742e784412c076997354c572e4c4e6e4e8056a9c3c.json) · `bnbc:2020:p06:chapter:10:clause:10.13.6.7`
+- [Connections](../records/24/24c7bd37996e36a8911036e09dc888ebc86d2404aed92e26a8acf71d2227e475.json) · `bnbc:2020:p06:chapter:10:clause:10.15.9`
+- [Connections of webs to boundary elements](../records/78/78a371159ddda685f98e17c19f4ad42f0c76f750ad417ebed8a1f9f5d9366291.json) · `bnbc:2020:p06:chapter:10:clause:10.20.17.3`
+- [Connections, Joints and Fasteners](../records/55/55c5c26fb896232cb06548f3eecfb8f23b88eea6752f8d8ed6b537e024ed98d5.json) · `bnbc:2020:p06:chapter:10:clause:10.20.7`
+- [Constituents of approval](../records/f9/f9977363ccb73bc1078253b416f2e61ed0eca034fcac61ff7ee52e187cfffa6a.json) · `bnbc:2020:p06:chapter:10:clause:10.13.2.4.1`
+- [Contact surfaces](../records/0a/0aa32becd00cbab4b407a70187d6b4a249e43a9ea61144f0d99d0bd60404fd08.json) · `bnbc:2020:p06:chapter:10:clause:10.13.5.3`
+- [Continuity plates](../records/5b/5bc917e070be152cd06be69de12244e30c9f381385aca35f408245391b14bd6e.json) · `bnbc:2020:p06:chapter:10:clause:10.20.10.5`
+- [Continuity plates](../records/ac/accaced63945d2d29da2b335b5383af4d57dc46571d4b98f4d1b82a0a448394c.json) · `bnbc:2020:p06:chapter:10:clause:10.20.11.5`
+- [Continuity plates](../records/87/8716f45513327b5d6dcd501690da077f271dc62eda40a8266ba044bee1f75764.json) · `bnbc:2020:p06:chapter:10:clause:10.20.9.5`
+- [Continuity plates and stiffeners](../records/9f/9f454bd2cdb97474cc8269ff01e2a00818d409c2ed35eb5796eed91bd4763646.json) · `bnbc:2020:p06:chapter:10:clause:10.20.7.3.4`
+- [Cooperation](../records/90/90f06917104ec904620612ada410f3609b8c51f673dfdf503920cb8de1572519.json) · `bnbc:2020:p06:chapter:10:clause:10.13.7.1`
+- [Cover plates](../records/aa/aa8a519780e70b08c2cc9abe9c04ddd4e0e67a10f632b2cbe8655d9c2eeea563.json) · `bnbc:2020:p06:chapter:10:clause:10.6.13.3`

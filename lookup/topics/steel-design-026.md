@@ -1,0 +1,42 @@
+# steel-design
+
+- [Slenderness](../records/1d/1d32cf9c92734546cfec93b55a7658784067087eb9e91e0780db8d2f8caf97a7.json) · `bnbc:2020:p06:chapter:10:clause:10.20.13.2.1`
+- [Slenderness Limitations](../records/57/5758d87aa62a8eeb5e6296b18d0c9ae771f9854c8bd698c5cc3051e79a9354d2.json) · `bnbc:2020:p06:chapter:10:clause:10.19.4`
+- [Slenderness Limitations](../records/7d/7d3c9a444192d44749998cb77dd0007e67533cbd012f85a77a420f19b853fb7f.json) · `bnbc:2020:p06:chapter:10:clause:10.4.1`
+- [Slenderness Limitations and Effective Length](../records/88/88c408ba1f086b66de730fd25e73697d73cbfad4be2d679c554b073c258ad961.json) · `bnbc:2020:p06:chapter:10:clause:10.5.2`
+- [Special bracing configuration requirements](../records/36/36b99e8c0eb9ddbda8cc17f17f13099b731d75494c3f5de842341e69e412c754.json) · `bnbc:2020:p06:chapter:10:clause:10.20.13.4`
+- [Special bracing configuration requirements](../records/55/55daee6cc01ccd289ae1e38148d9b2151a97b9a44bf3aec4d8a229e2757b345f.json) · `bnbc:2020:p06:chapter:10:clause:10.20.14.3`
+- [Special Concentrically Braced Frames (SCBF)](../records/5f/5f1b7e24b7da76b0a0c79570dc01ac176c30959bee97e2eb970c4e18e9c60923.json) · `bnbc:2020:p06:chapter:10:clause:10.20.13`
+- [Special fasteners](../records/d6/d66bcd9d76db074f8b3cb872ad246c6cb073e79b87d23230d5a2a40cf84bfcc7.json) · `bnbc:2020:p06:chapter:10:clause:10.10.3.11`
+- [Special Moment Frames (SMF)](../records/b8/b8a52b1ecd664d7e152d419782e87e6a2622b59603b36f305a21440d3d102adb.json) · `bnbc:2020:p06:chapter:10:clause:10.20.9`
+- [Special Plate Shear Walls (SPSW)](../records/75/75660b535be14b3fed45c9fb79382ed403b76f57714e123ed3fcae2033bafe29.json) · `bnbc:2020:p06:chapter:10:clause:10.20.17`
+- [Special requirements related to bracing configuration](../records/18/1813e84a63676b3fee5beffcd765138bdb841f411973e70e0df46e9b08de2772.json) · `bnbc:2020:p06:chapter:10:clause:10.20.16.4`
+- [Special segment](../records/af/af7e3f309a5d579125eada6cd48f8e5b35bfea4a17e458d07ea7380faebc1227.json) · `bnbc:2020:p06:chapter:10:clause:10.20.12.2`
+- [Special Truss Moment Frames (STMF)](../records/8f/8fe49c6658de7c5a74e8e16be52e9d4f3b3297b2d6221ea7075bb75980921813.json) · `bnbc:2020:p06:chapter:10:clause:10.20.12`
+- [Splices](../records/e6/e668d640c99bbc01355c12714cfee8daf1b38f761c9dbc841892065a0e8d479f.json) · `bnbc:2020:p06:chapter:10:clause:10.10.6`
+- [Splices](../records/4b/4bbb522326b5e1fb874e0484111db9c250449635b57ac2f23ec76f00f0367c7d.json) · `bnbc:2020:p06:chapter:10:clause:10.20.16.5.3`
+- [Splices in heavy sections](../records/34/34a49665af49db5e9b8263cab9ee4ded079c86a6d71d16be8bcae8a536126938.json) · `bnbc:2020:p06:chapter:10:clause:10.10.1.5`
+- [Square and Rectangular HSS and Box-Shaped Members](../records/76/76836f155514c1352d34627573ab60082419c9f861ba9780cacc2b0099fc3bbc.json) · `bnbc:2020:p06:chapter:10:clause:10.6.7`
+- [Stability Analysis and Design](../records/02/024beeb965ea311c1b6c9f93a2b600cad4fdaf6015575f73f17658b90380519c.json) · `bnbc:2020:p06:chapter:10:clause:10.3`
+- [Stability and Second-Order Effects](../records/2d/2d939a7af051c985cf87bbaf928c50706bc29bbd67cac7dd58d9aa95893562c9.json) · `bnbc:2020:p06:chapter:10:clause:10.15.5`
+- [Stability Bracing for Columns and Beams](../records/d2/d20d41c27f0081533ebc06dd068dbd95267634d0778f4555c21b668b29e4188e.json) · `bnbc:2020:p06:chapter:10:clause:10.19`
+- [Stability Design Requirements](../records/18/18206d77c38e1f3b94c81e127ffc485b8e33a5152f61ed5ac55ac1dec72312dc.json) · `bnbc:2020:p06:chapter:10:clause:10.3.1`
+- [Steel castings and forgings](../records/37/3709629fc026770334f49ca33fb68c078723602d23b6ba85a6cd6e3b70dbf882.json) · `bnbc:2020:p06:chapter:10:clause:10.1.3.2`
+- [Steel core](../records/9f/9fd91623612a138f740445f823ea321526da9e7718ac47dcaba3f597461e2aab.json) · `bnbc:2020:p06:chapter:10:clause:10.20.16.2.1`
+- [Stiffened elements](../records/46/464edce6350e7bff9f9fbb843b28a3c8d324200a014883b2036b94f4b4153310.json) · `bnbc:2020:p06:chapter:10:clause:10.2.4.2`
+- [Stiffness of vertical boundary elements](../records/16/168675347489fab76e8483a5a8c8b5216e85e318c1e02fbe52910377df09132b.json) · `bnbc:2020:p06:chapter:10:clause:10.20.17.4.7`
+- [Stock materials](../records/62/622fa9f018604ec2b5337629c9374a52accca44ede55ec3553f40a39ed9ac62d.json) · `bnbc:2020:p06:chapter:10:clause:10.13.3.2`
+- [Strength](../records/7f/7f8c2dd6384e3c00e608970b4e9a270061c351d7f45e417a6a4a9958fb49c7d6.json) · `bnbc:2020:p06:chapter:10:clause:10.10.2.4`
+- [Strength evaluation](../records/4d/4d6463492298b80a417fbef63be826aa538ada1929a28bc8136bdd9658b2c8e4.json) · `bnbc:2020:p06:chapter:10:clause:10.9.3.2`
+- [Strength of elements in compression](../records/40/40b30961acf2de6b04c18e742e635fd46396853249cc79a6f477dcef5b859917.json) · `bnbc:2020:p06:chapter:10:clause:10.10.4.4`
+- [Strength of elements in shear](../records/f0/f087cc6690a3c5b13bef795a4e2e1a4f620cbdec1c2dd1550be20bceb401c572.json) · `bnbc:2020:p06:chapter:10:clause:10.10.4.2`
+- [Strength of elements in tension](../records/6a/6ac44deb756458f581e8fb4aa3701292cb9f568fb600f2902cfd285b0ca53906.json) · `bnbc:2020:p06:chapter:10:clause:10.10.4.1`
+- [Strength of non-HSS members under torsion and combined stress](../records/e1/e1d3c7deca25afcd4e5efbc6a59a68aac7e542a800bac4f62ab4e353245c93cb.json) · `bnbc:2020:p06:chapter:10:clause:10.8.3.3`
+- [Strength of non-special segment members](../records/cd/cde0a3191bb7055481a8f3dc3407b57e1a269c7733208850164874b9d934bf0c.json) · `bnbc:2020:p06:chapter:10:clause:10.20.12.4`
+- [Strength of special segment members](../records/ff/ffb65fc1db13e2d55dbb6eb102610e8169de8b97d9c2a213295d8818701f50c3.json) · `bnbc:2020:p06:chapter:10:clause:10.20.12.3`
+- [Strength requirements and deformation limits](../records/84/8429a0b8938890b1caa04f491ad885dc82ed75edc9df4df0a71dcac10016ab26.json) · `bnbc:2020:p06:chapter:10:clause:10.18.2.4.2`
+- [Structural Design Drawings and Specifications](../records/26/26b2d7eea1c640971b625e90438ac15ccde3f6e42c2ca0516631193f20fa5935.json) · `bnbc:2020:p06:chapter:10:clause:10.1.4`
+- [Structural design drawings and specifications](../records/be/bed02017529e464e1932ec28b19295aca6c717cc2a6fccbe3b0fc90cdb452adf.json) · `bnbc:2020:p06:chapter:10:clause:10.20.5.1`
+- [Structural Design Drawings and Specifications, Shop Drawings, and Erection](../records/da/da414ae60b111bf09a3468595d1acf1ee7e9b6149fa48b5b0ab53c90b831659e.json) · `bnbc:2020:p06:chapter:10:clause:10.20.5`
+- [Structural design requirements](../records/47/47a85fae3f892c4e15152f5ce92b24f1a9cb84223284421332fceb9ab3c3a865.json) · `bnbc:2020:p06:chapter:10:clause:10.18.2.4`
+- [Structural steel materials](../records/46/461c894a5b276d8506e82a67e539cfa6ed44de3133d009f07e1a06932714463a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.3.1`

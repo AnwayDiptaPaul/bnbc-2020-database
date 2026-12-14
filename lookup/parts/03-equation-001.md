@@ -1,0 +1,2 @@
+- [3.4.1 · Total perviousness of the open area of a site](../records/3c/3c0fe6090ccecd897ba7eb517dcd2e749abde82c18abcbbe0b1cd1555a532c32.json) · PDF 150
+- [3.4.2 · Adjusted solar heat gain coefficient with exterior shading](../records/ef/ef8157c3b205088d72518abfac341da8c559f183d87d507b425da53cd7f59c9c.json) · PDF 152

@@ -1,0 +1,36 @@
+- [8.2.9.4 · The Authority shall, within a reasonable time after being requested to do so,](../records/04/044ff0bf9b4305a051cba706e46033297117ac3ac767860f804a9dda6f709ca8.json) · PDF 431
+- [8.2.9.5 · It shall be unlawful to supply gas in a building before the required certificate](../records/42/42d03d916a88760f7d473452ae3955b9edc7672c7784138a57e55002f7345c90.json) · PDF 431
+- [8.2.10 · Check of Leakage](../records/0d/0d1c4ba0dabe16cff0f2aff318353b0d0431bfcdd99ce423c7a9ccfe9b0d4c08.json) · PDF 431
+- [8.2.10.1 · Close All Gas Outlets: Before turning gas under pressure into any piping, all](../records/fb/fb198d46f13422ee1a06b2dd3f55d3e45ce57c592fd3a6ea32111ebf62115900.json) · PDF 431
+- [8.2.10.2 · Check for Leakage: No matches, flames or other sources of ignition shall be](../records/4b/4b19c1cfbc3cd6f75a7e08ebcfadefab5ec6bc80669ce54a8c50bc34d1d8e892.json) · PDF 431
+- [8.2.10.3 · Checking for Leakage with Meter: Immediately after turning gas into the](../records/00/00c144ed77895d09ef8c83a2236169fa4dbf1445b986d8f9abf7638ab87ed304.json) · PDF 432
+- [8.2.10.4 · Checking of Leakage not using a Meter: This may be performed by attaching to](../records/43/43eb8a5d4018d8e33e586f38ed7a0e64fe8dd71ddf2e8fece15d653f94d2d8f0.json) · PDF 432
+- [8.2.10.5 · When Leakage is Indicated: If the meter test hand moves or a pressure drop on](../records/ac/ac403b1d1dab449594e7025937c2d21b81d2a1017feed13525b4aa2dbe2af3c9.json) · PDF 432
+- [8.2.11 · Purging](../records/55/55b7612bd7c4ca0c0ef98e6f42e0f7415f9dcbc0505996a699ab342a7a530a1f.json) · PDF 432
+- [8.2.11.1 · Purging All Gas Piping: After piping has been checked, all gas piping shall be](../records/ae/aef1d29cec55b83bf47abbc69ca8b1dd7de77b09b7b5be666fad62c204676591.json) · PDF 432
+- [8.2.11.2 · Lighting Pilots: After the gas piping has been fully purged, all appliances shal](../records/ee/ee46118cd1cbfe38c25963876564d0e2f030671c0d93941f4dfbe0311a116432.json) · PDF 432
+- [8.2.12 · Rules for Turning Gas On](../records/9b/9b9386803d013234e4521c43e1a73b051bf7a28e2fb5d4f5a77bd61000f0e78a.json) · PDF 432
+- [8.2.12.1 · A person, who is an employee of the gas supply company and authorized by the](../records/13/139790c3cd6cfc42a5489a02b9459c93581f14be6dd8e1ff21e1ee56db524391.json) · PDF 432
+- [8.2.12.2 · Gas shall not be turned on at any meter valve without specific permission from](../records/0d/0db822bc3d3996c3c2fd63c2938ec9a103b7244e32b8b7b4e8b165fa97818bfe.json) · PDF 432
+- [8.2.12.3 · If the gas piping, appliances or meter supply through the meter valve are known](../records/c7/c7a645b4f2dfaa259dc0d6a2eb520e4ca12c7b41f5c8cb7a090763e4bd5146b0.json) · PDF 432
+- [8.2.12.4 · If required inspection of the piping or appliance has not been performed;](../records/e2/e24759869910eb58dd3bcbb6ec139308f21bfbbf24e6dc76928e9efdb8a6db1e.json) · PDF 432
+- [8.2.12.5 · If the gas supply company or the Authority has requested that the gas be left](../records/eb/eb4c121ea886bff41729ee4e9ec48dc66313a012ee42ba41904cfc8d0efe8d93.json) · PDF 433
+- [8.2.12.6 · If the meter valve is found shutoff for some reason not known to the gas fitter.](../records/62/629593ba4cca1caab4b91f5be598041faf79c5b6fa8789e8c0d8b3e197056325.json) · PDF 433
+- [8.2.12.7 · The gas shall not be turned on in the event of fire.](../records/36/362360675ad1ffc9d8cff6e3202ed770e9273c0d7c7fc3962a60328e606db64f.json) · PDF 433
+- [8.2.12.8 · Gas shall not be turned on at any branch line valve if any of the conditions](../records/d2/d23e86282dc71f5a0b0e372bbd9361fda2d5c09921ac0049cde4b5cdc3ef891f.json) · PDF 433
+- [8.2.12.9 · Gas shall not be turned on at either the meter valve or the service line unless ](../records/77/7756f839d8e188f3ab192c867c9d7c9459201efdede1fc405a2d602192f285c1.json) · PDF 433
+- [8.2.13 · Rules for Shutting Off the Gas](../records/40/402f77bb91d5b0f4e32863f56ba5af9e0d26481d9d7e4b146466d5153c399f92.json) · PDF 433
+- [8.2.13.1 · The gas fitter shall put the gas off to any appliance, pipe or piping system and](../records/6f/6f2f5f416ae280030f61c7c8a69ee73b22624818c7e93690a6627d9bf4a57ed3.json) · PDF 433
+- [8.2.13.2 · If ordered to do so by the Authority;](../records/6f/6fbf5fc56a7ad688d4209d993f39899f2ee9b8ec58339e3ea941107a695cd578.json) · PDF 433
+- [8.2.13.3 · If leakage of gas is found, which appears to be sufficient to cause fire,](../records/47/47d45917edb283f791a1b311a5dc8e8b9798c9ea418eae1c19eb06f252d2be68.json) · PDF 433
+- [8.2.13.4 · If an installation is found to be such as to seriously endanger life and propert](../records/1d/1d64931d3bf63cee7d385b8e255cc0a623176a5af250e7132f4e001dc6a2603b.json) · PDF 433
+- [8.2.13.5 · If any condition exists which threatens interruption of gas supply that may](../records/62/621a1dac060528ad659cb8b2a3ee70ebe171deb3a1ecdc2258f67b6bc257bba5.json) · PDF 433
+- [8.2.13.6 · Before turning off the gas at the meter, for the purpose of installation, repair](../records/6d/6d4492ee211258c8f6da7a50e7b30e4b35b89ba85634fb3d6a7e33bf0f1669e9.json) · PDF 433
+- [8.2.14 · Provision for Meter Location](../records/f8/f8e85f120d9b3eca40e7cbea0f533d41ac0ae31a29aedd0f65004a3584f99705.json) · PDF 433
+- [8.2.14.1 · The meter location shall be such that the meter can be easily read and the](../records/61/61524f43f023444a718321a8694c538b39767e11ea9b6091b5fc6cc157b6d374.json) · PDF 433
+- [8.2.14.2 · Meters shall be installed in such a way that there shall be no load transfer fro](../records/50/50836ef47c8451e2ecadf902a1f40dccc6ec19b8f7ecc4ef32a16c66d287ed40.json) · PDF 434
+- [8.2.14.3 · Gas piping at multiple meter installations shall be clearly marked by a metal ta](../records/d2/d29fe1907a8724d38231f4582d7d0ccfb074b31e8e8bf9a883a87436921a67dc.json) · PDF 434
+- [8.3 · Use of Liquefied Petroleum Gas (LPG)](../records/23/238e13ac506dd3a58e67c3082e4147b1b071776da4640c754cfbe5a85e4279de.json) · PDF 434
+- [8.3.1 · LPG Cylinder Installation](../records/4e/4ee2736c1dc479ef3c71b0ab87ee029c5eda533982197ba1d10b8e96247793de.json) · PDF 434
+- [8.3.1.1 · Personnel engaged and responsible for the installation of cylinders, equipment](../records/ad/ad0ca61b9ca55c9335bd36b78cec17e7bcf07bedbbbfd2ea8dba471b3fb291b9.json) · PDF 434
+- [8.3.1.2 · The joining compounds used in the piping system shall be resistant to the action](../records/1c/1c567a7461913113245de4346acafff264bc61f0ce0863f1eaf5608a399a3def.json) · PDF 434

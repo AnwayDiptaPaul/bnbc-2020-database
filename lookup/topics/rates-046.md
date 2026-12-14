@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 1859 · Visual Inspection & Classification of soil for engineering purposes](../records/0d/0d2ec9a5c93dc48ece76cd0695e93895dc4aff465b8321db28cd296d2eed54fc.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:8`
+- [PWD item 186 · 190 mm x 190 mm size glass bricks](../records/49/4954972d50321fc1850d3de4b114974699a4fe92771a0fb32e7f4255e0e3d83a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0019:table:1:row:25`
+- [PWD item 1860 · 250 mm long iron tower bolt](../records/cd/cdb7c929d8c10f04e45a8a9512d56f513491d7b88f91a24a316c1327d20c6646.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:12`
+- [PWD item 1861 · 250 mm long brass tower bolt](../records/ea/ea11dd06e04bc7e87c1e3e52b40c9002e00f53422ca8b8903cad39c87474ede8.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:13`
+- [PWD item 1862 · 200 mm long brass tower bolt](../records/90/90b7a23ce86d950f26acf8b42a6c58a3bcf53bbeeacab9125bb89fdf4d62dc07.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:14`
+- [PWD item 1863 · 150 mm long brass tower bolt](../records/4f/4f21d158a52f324181cc7475f218e1e907e0929393d44a4a694bebb8b74d76ab.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:15`
+- [PWD item 1864 · 250 mm long SS tower bolt](../records/d6/d6a13699d40c5090e80a45b0ca33de7033759ec02bbb8fff25780125574747be.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:16`
+- [PWD item 1865 · 200 mm socket bolt](../records/d8/d85ece2ba19f561fcbed71c26e10f5f607fcc41cea92e1901a9dfcb8f0602d8c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:17`
+- [PWD item 1866 · 200 mm long brass socket bolt](../records/33/33c43dffb9a228bc8e45a27578e9a0a93d2861b416b11e4a236b8215cc1b2612.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:18`
+- [PWD item 1867 · 200 mm long SS socket bolt](../records/9c/9c581305dae8c8979cb5baf34e032931ddd386f76eebb96c1a1e0b04b1c46560.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:19`
+- [PWD item 1868 · 150 mm long SS socket bolt](../records/af/af362017e02ff53268343013ebbfabdb475e0c7bf2879ad79a12fa570da2a02e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:20`
+- [PWD item 1869 · Hatch bolt](../records/92/92dfbb2021031006919d5b4948f4b0e747f6a1433c4a906734bc26b4dcffc70d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:21`
+- [PWD item 187 · Ordinary Portland Cement, BDS-EN - 197-1-CEM-I ,52.5N,](../records/79/798d5448c8847b9c8cdb48eb0573f00e219e5b9def53ef59cc198acdbf5563d6.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0020:table:1:row:4`
+- [PWD item 1870 · 100 mm long hinges nickel plated](../records/0c/0c6a74e0a3e083c4e496b5a608f6f3d652b66fbf835e196dc529b7c97f362715.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:22`
+- [PWD item 1871 · 100 mm longs brass hinge](../records/13/134f36896aaf9ce8760dee38175b02b041305dda203f0c01b2ca4d072ac8fa41.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:23`
+- [PWD item 1872 · 75 mm longs brass hinge](../records/26/26bb9f1e992fdebeb917a8957aaf6155863cf8fdcbd75059b693608126615882.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:24`
+- [PWD item 1873 · 100 mm longs SS hinge](../records/7b/7b1c5c4e7598cb1dd034735b29ce22238c3429180f1ae87be8a9e2f1fddd09d0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:25`
+- [PWD item 1874 · 75 mm longs SS hinge](../records/de/de17727fe0e6057064c0d2cc31d7b521cbe30533470f59915d8aa2b0908332f3.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:26`
+- [PWD item 1875 · Nickel plated handle](../records/fc/fc46b261a2fa8d2e302429049aa2e15379626b79691891c288c7aaa9a82bb619.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:27`
+- [PWD item 1876 · 150 mm Brass handle](../records/2d/2da226139bdee59f0d54971d859daa4b66198f111258dc2038591d2a02f2fca4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:28`
+- [PWD item 1877 · 100 mm Brass handle](../records/06/067751a458fc4b3923cb300bedc1525a8b68b959813a35acc352fcf987b946e6.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:29`
+- [PWD item 1878 · 150 mm SS handle](../records/4d/4dd2f865273e38207f252eaf7f739fff50b7026458bb051133a6020bab8a484f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:30`
+- [PWD item 1879 · 100 mm SS handle](../records/45/4506abae9e3704ac05501e22a30e11bba720cbc4e391f1e14971d128e95f9457.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:31`
+- [PWD item 188 · Portland Composite Cement ,(CEM-II/B-M 42.5N (42.5MPa)](../records/b9/b98d464167660c79044a3f3edb28cda2d184842dbb1b6e4e1d34bfe2c15e6488.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0020:table:1:row:6`
+- [PWD item 1880 · 1'-6'' Long 25 mm SS Handle](../records/bf/bfd2d1f2645ded16938bcf6414d5b1c0a7ba3d8f2ce5898b0a9ea2f328a749d9.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:32`
+- [PWD item 1881 · 3mm thick 2'' x 2'' plate Nos for locking arrangement](../records/34/347454300476d2e939b23184769b25cce394a308bcb032888f2a35c6cecdc6b5.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:33`
+- [PWD item 1882 · Iron screws](../records/3e/3efbd1c8dedce3bd8f43a381a7a0f9efd65565f4ae7c0916590dc9f2bf41bf4a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:34`
+- [PWD item 1883 · Hinged cleats.](../records/67/67c1462e132996e035a4a2aa4db7a912e42264494eac0208e9c43a6a3deac288.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:35`
+- [PWD item 1884 · SS Hinged cleats.](../records/5b/5bc41dfaa3976345d627893864d8097a3e71064a9b28f899403a8ee82f783be2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:36`
+- [PWD item 1885 · Screws for Hinged cleats.](../records/07/0738a448e607bdf0b764600e66fddc6cc3ee04b326cb585b3b909a89dca2b3cd.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:37`
+- [PWD item 1886 · Hinged cleats and buffer block](../records/12/12d742d1fecc555e716ef8c9c68816f889e2067ef831f99124ee435f2d89bc1d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:38`
+- [PWD item 1887 · plastic / rubber buffer block](../records/4c/4c2977bbfef7f30eebdd5a010861d3a024c2529f5a5a8279d87ec7b58f01d103.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:39`
+- [PWD item 1888 · Country made door viewer](../records/4a/4aa9942ddd66914a9270544372c3fcd8ccfbe50d2d3e26de3f861dcd77320833.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:40`
+- [PWD item 1889 · Foreign made door viewer](../records/8a/8ac5084fc19c8cf39dfff60a63306015765cb06331075b3a3a5dc35ce15554db.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:41`
+- [PWD item 189 · White Cement](../records/90/902686398677ebb3e8716b09d980e2310fb6ea25282f7f07c49bf326aa17f22e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0020:table:1:row:8`
+- [PWD item 1890 · Knob catchment](../records/9a/9aaac1d3450a4254e95abefbff442030b1205f3857d55bc545020387c09c0be1.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:42`
+- [PWD item 1891 · Best quality round lock/ rim lock](../records/bf/bfdc0c09cc1fc94c98fde4ea64b8ee68f2ba2debaf1ea0d200ff4029b443f5a4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0070:table:1:row:3`
+- [PWD item 1892 · Best quality security lock](../records/7a/7a366d8a419fbf8bbd08260bfede1ae91863fd5c4e23a493e6012b208131d7be.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0070:table:1:row:4`
+- [PWD item 1893 · 62 mm dia iron rings](../records/9b/9b96a0de38811a095dcfcb102ac1567deaab34a8671a5aef929f2d52e90c9be8.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0070:table:1:row:5`
+- [PWD item 1894 · 250 mm long & 12 mm dia tower bolt](../records/55/55376a0c4db00f438e5270cf8328cd4a7e7af2edd5ff6017e3e5041d50e67cd8.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0070:table:1:row:6`

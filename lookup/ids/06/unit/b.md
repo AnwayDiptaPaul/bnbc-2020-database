@@ -1,0 +1,1 @@
+- [Local Geology, Tectonic Features and Earthquake Occurrence in the Region](../../../records/ae/ae828ae583a69b8cc0ca158347e9cf465220a5b93671218bd2ac5ce1cb015295.json) · PDF 1144

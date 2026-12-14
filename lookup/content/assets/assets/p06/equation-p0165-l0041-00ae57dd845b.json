@@ -1,0 +1,153 @@
+{
+  "bbox": [
+    244.67979,
+    636.68589,
+    450.05432,
+    648.76042
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 41,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.49:at:pdf-0165-line-0041",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.49",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.49",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 165,
+  "raw_line_sha256": "2401ea8a375a6555263f76ce5399b45a641a26a8c8919abcca71de850e3a9200",
+  "raw_page": "raw/part-06/page-0165.json",
+  "raw_page_sha256": "e28d1886a4ad12ef4c20e0d8e51bce0d923ae2896af81eccebfa3ee17c57e89a",
+  "raw_text": "d (6.2.49)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        161.99752,
+        549.52042,
+        418.28255,
+        560.08042
+      ],
+      "line": 33,
+      "text": "(cid:21)(cid:27) 5 Storey shear force acting between levels (cid:28) and (cid:28)−1"
+    },
+    {
+      "bbox": [
+        161.99952,
+        568.48042,
+        310.64376,
+        579.04042
+      ],
+      "line": 34,
+      "text": "ℎ(cid:26)(cid:27) 5 Storey height below level (cid:28)"
+    },
+    {
+      "bbox": [
+        161.99952,
+        587.44042,
+        417.32595,
+        598.00042
+      ],
+      "line": 35,
+      "text": "(cid:30)(cid:31) 5 Deflection amplification factor given in Table 6.2.19"
+    },
+    {
+      "bbox": [
+        125.99905,
+        606.52042,
+        442.34465,
+        617.08042
+      ],
+      "line": 36,
+      "text": "The stability coefficient g shall not exceed g\\' (cid:27)determined as follows:"
+    },
+    {
+      "bbox": [
+        234.8392,
+        616.61927,
+        247.25439,
+        627.58306
+      ],
+      "line": 37,
+      "text": "0.5"
+    },
+    {
+      "bbox": [
+        197.91523,
+        623.69871,
+        277.07013,
+        634.66306
+      ],
+      "line": 38,
+      "text": "  0.25"
+    },
+    {
+      "bbox": [
+        204.35855,
+        628.04589,
+        220.45394,
+        636.98989
+      ],
+      "line": 39,
+      "text": "max"
+    },
+    {
+      "bbox": [
+        230.55774,
+        632.45858,
+        244.93105,
+        643.42306
+      ],
+      "line": 40,
+      "text": "C"
+    },
+    {
+      "bbox": [
+        244.67979,
+        636.68589,
+        450.05432,
+        648.76042
+      ],
+      "line": 41,
+      "text": "d (6.2.49)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0165-l0041-00ae57dd845b.png",
+    "pdf_page": 165,
+    "pixel_bbox": [
+      367,
+      1838,
+      1506,
+      1959
+    ],
+    "pixels": [
+      1139,
+      121
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "fbd9d71e6f61d2f8895a517b06eff64afbac96dc63ede4ff0dc67f7a2fefa2b7",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    612.68589,
+    501.84,
+    652.76042
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.7.9"
+  ],
+  "transcription_status": "not_transcribed"
+}

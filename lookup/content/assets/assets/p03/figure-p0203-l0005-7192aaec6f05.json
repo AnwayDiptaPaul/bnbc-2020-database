@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    221.63912,
+    635.3817,
+    390.1649,
+    645.3417
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 5,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.16:at:pdf-0203-line-0005-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.16",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.16",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 203,
+  "raw_line_sha256": "d4268d19d6885d77a6a4bdb039b6f003a7a2cac41bdcd3238b65e1e6704be503",
+  "raw_page": "raw/part-03/page-0203.json",
+  "raw_page_sha256": "37ccb6fba7a68a3d545159f98d28dbb493d60c4662be4a21f6c350f774794c3f",
+  "raw_text": "Figure 3.D.16 Location at road dividers",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0203-l0005-7192aaec6f05.png",
+    "pdf_page": 203,
+    "pixel_bbox": [
+      481,
+      1335,
+      1350,
+      1937
+    ],
+    "pixels": [
+      869,
+      602
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "db027a86d49ca827d2e3c54b7adfae2a4745f8773431376e6b9ec15b7570ce8a",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    160.44,
+    445.2,
+    449.76,
+    645.3417
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.12.1"
+  ],
+  "text_offset": 0
+}

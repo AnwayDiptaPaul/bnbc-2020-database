@@ -1,0 +1,42 @@
+# alterations-and-change-of-use
+
+- [Adaptive reuse shall follow logical consequence considering public](../records/fa/fa9705e5d1a41b2fbb0d8774800f8d8ab9cf3d947235308c799a31dfb1c931d3.json) · `bnbc:2020:p09:chapter:3:clause:3.8.5.1`
+- [Additions or alterations to an existing building or structure is not to be made if](../records/50/5078e97bd8f233702f5ac4b9d263ee6b36a87d173e8822c3a8c1beed342b1594.json) · `bnbc:2020:p09:chapter:2:clause:2.1.2.1`
+- [Additions to existing buildings shall comply with all the requirements of this](../records/1d/1db132817c5c0fe02a4dfcf641f66fa5682e87c0513413543099db776513ab40.json) · `bnbc:2020:p09:chapter:1:clause:1.2.4.2`
+- [Additions to, alterations or change of use of an existing building or structure](../records/c9/c940be01fb253b8d3c9d53b0035017ee256a39d92dfc5e0797ecbeb36ee36de0.json) · `bnbc:2020:p09:chapter:2:clause:2.1.4.1`
+- [Alterations](../records/ed/ed4cbb48a90b8999bbbd19c105938c3ad6a1ed2cbd5c90290e8f6fb2f72ca6ac.json) · `bnbc:2020:p09:chapter:1:clause:1.2.5`
+- [An existing building or portion thereof which does not comply with the](../records/70/700be4c33c608b7afdebc0f3b86c120962c3bf7b97fc9ee06b2a4bb5a17952b7.json) · `bnbc:2020:p09:chapter:1:clause:1.2.5.1`
+- [Any horizontal or vertical extension of an existing building or any change of use](../records/c8/c847469faaffea20c47f083aa9e8e47184a8c74884f005434d2ddcf0ca5b853b.json) · `bnbc:2020:p03:chapter:1:clause:1.17.2`
+- [Any proposed change in an existing building or structure shall have to satisfy](../records/42/42eb2f1d0712f1fdb1c4c1ad95ecc52a2f599b63f7452179cc331b74907b5d89.json) · `bnbc:2020:p03:chapter:1:clause:1.17.4`
+- [Change of Use](../records/4f/4fb86204073e1e7cfa611ec11070923c491c2ada4b652414c9df05c1888d2751.json) · `bnbc:2020:p03:chapter:2:clause:2.2`
+- [Conservation, rehabilitation and culturally sensitive adaptive reuse of urban,](../records/96/96aae504d1899c3f217e72c6716bb0d0e47506371becbbbd85a6f79080052b96.json) · `bnbc:2020:p09:chapter:3:clause:3.3.1`
+- [Existing Buildings](../records/04/04ac5c59aaa97721ef3f936ba9e8bf6533873c83f6128e79720bf2784833ed17.json) · `bnbc:2020:p03:chapter:1:clause:1.17`
+- [Existing buildings](../records/42/424021da2fed92a51f86fee245f83c87d02063d662441336e4aafbf29b9f41f8.json) · `bnbc:2020:p03:chapter:3:clause:3.1.6.2`
+- [Existing buildings and structures in their present occupancy condition shall not](../records/2d/2d1f5b720891a32688701cd9ab0d321d3356484267253992be148fab9d3af1c9.json) · `bnbc:2020:p03:chapter:1:clause:1.17.1`
+- [Existing buildings §4(1)](../records/dd/ddcb932fc9c43b5c3ac521fdd7757fb3b379ce9b0effb23d05bc7c41b6801012.json) · `bnbc:2020:p01:chapter:1:clause:4:clause:1`
+- [Existing buildings §4(2)](../records/5e/5e07be2d9c8b28283049ba5a4f14b551bec8eef4e9f1b33d96d1709edb61ea43.json) · `bnbc:2020:p01:chapter:1:clause:4:clause:2`
+- [Existing buildings §4(3)](../records/cf/cf938c21cc9907ca6c77406e1e84fb383be22dabf8f1b4622ff7477e1f0eb634.json) · `bnbc:2020:p01:chapter:1:clause:4:clause:3`
+- [Existing buildings §4(4)](../records/2a/2aa15dddda5c5833da089317c88e7eb5fe23a1dd181c2260e5a07a7ad3c5e354.json) · `bnbc:2020:p01:chapter:1:clause:4:clause:4`
+- [Existing buildings §4(5)](../records/25/2529529355dda19eba6b896be200affd72f8df4f24f7bb7e75296ac9a649be03.json) · `bnbc:2020:p01:chapter:1:clause:4:clause:5`
+- [Existing buildings.(1) Buildings which are in existence on the date of](../records/07/07137b98ccc326a1537f7ae179e4c1a0aaaad5d8f916bf01a069159d9a352339.json) · `bnbc:2020:p01:chapter:1:clause:4`
+- [If, in the alteration the present level of safety or sanitation is to be reduced, the](../records/bc/bc719abf0940d07ed94cf715a441a614b74b1ce6893fea1770d6b9c0c2ab47e4.json) · `bnbc:2020:p09:chapter:1:clause:1.2.5.2`
+- [Invalidity of Existing Buildings](../records/23/230b4eb6cd3fdd01b8776872245d31d72a4e2d42ea459aeacee9caf1cff4dcf4.json) · `bnbc:2020:p02:chapter:3:clause:3.13.2`
+- [No change in use of an existing building shall be allowed if the proposed use is](../records/b4/b47e6d0fb60b0a02254471d2292c256fb69ce24ab182ab278ee878ba3b7c1a50.json) · `bnbc:2020:p09:chapter:1:clause:1.2.2.2`
+- [No change in use of any existing building shall be made without permission](../records/49/4953b06235f598bff5f27da155502f3617f5e98c29024a65f79ffc15d1f1b1af.json) · `bnbc:2020:p09:chapter:1:clause:1.2.2.1`
+- [No change in use of any part of an existing building shall be made without](../records/ec/ecf78bc9b5d40884a804a5441327254dbd5892b124666846e8361d75f5da0afd.json) · `bnbc:2020:p09:chapter:1:clause:1.2.3.1`
+- [On evaluation, if the structure of the existing building is found in non-](../records/6d/6dd91d07844a66a1f247014c79c0aa3b2f4db2c3a8d938ab8aeb3d36cdc0f812.json) · `bnbc:2020:p09:chapter:2:clause:2.1.4.2`
+- [Repairs, alterations and additions necessary for the preservation, restoration,](../records/b7/b737d47690335730c9eb3a1aae5765e82b00666b647a9a76d5c9d07f058cd79b.json) · `bnbc:2020:p03:chapter:1:clause:1.18.2`
+- [Structural review for changes to existing buildings](../records/54/54720f3614c4fcb1bd4fe89a577ef992f8b3c570d285b1decc38e69774c8dc52.json) · `bnbc:derived:existing-building-structural-review`
+- [Sustainability Measures for Existing Buildings](../records/80/802c2f8b200d29f9e425b76895aec111f260eccb826b6e6549aa55d4fd21a6fa.json) · `bnbc:2020:p09:chapter:2:clause:2.3`
+- [The combined height and area of the existing buildings and new additions shall](../records/2f/2febe7386f6cb6f147803d5ed1aa17f441f24c0737059c45de1b83ee2805a18b.json) · `bnbc:2020:p09:chapter:1:clause:1.2.4.3`
+- [The existing building together with the addition or alteration shall be capable of](../records/19/19d528101e0bd28d226097426b1e2b7582c2fca08ef4bc32bab55e281755b125.json) · `bnbc:2020:p09:chapter:1:clause:1.3.2.2`
+- [The existing building with proposed alteration or addition shall conform to the](../records/b5/b57bb8fa29a6016b6f47d6f763dcbec72f2c0ff3665a085dd19fba19b446af5f.json) · `bnbc:2020:p09:chapter:2:clause:2.1.1.3`
+- [The owner or lessee of all new and existing buildings shall be responsible to](../records/53/53038d4dec9d1d1f0b3b08c9ce13b2e105e50d2716251f814e3805447af8fe03.json) · `bnbc:2020:p04:chapter:3:clause:3.3.7`
+- [Upgrading and Adaptive Reuse](../records/96/968916a02b882070c8c64f32423cf5aa4077612e845457fad44be553d547f139.json) · `bnbc:2020:p09:chapter:3:clause:3.8.5`
+- [When an evaluation is carried out as described above and the existing building](../records/7b/7bf97a6f381b0f0d397074fd321891b0dda475600241bde5199e953326b5b74a.json) · `bnbc:2020:p09:chapter:2:clause:2.2.1.1`
+- [When there are no proposals for additions, alterations or change of use, to make](../records/36/36ef1fe7173d34f07c7f5338dc1039c2ba6b482d3fa2483afdecff1ebbe94445.json) · `bnbc:2020:p09:chapter:2:clause:2.3.1`
+- [When there are no proposals for additions, alterations or change of use, to make (a) · (a) introduction of renewable energy](../records/e5/e5196e0eb62570cb07972acbabc329f5a9ebd7bf15b8950d8e9a2be94c510768.json) · `bnbc:2020:p09:chapter:2:clause:2.3.1:marker:a:pdf-0010-line-0013`
+- [When there are no proposals for additions, alterations or change of use, to make (b) · (b) installation of rainwater harvesting](../records/33/3352e8b460ac0537dc5b8cab10fde617103031900f64eb304b625f579298b4b8.json) · `bnbc:2020:p09:chapter:2:clause:2.3.1:marker:b:pdf-0010-line-0014`
+- [When there are no proposals for additions, alterations or change of use, to make (c) · (c) installation of ground water recharge systems](../records/73/73ca295727f9194736826695564976239d22abf01f2be44f7b9586af0bb8b165.json) · `bnbc:2020:p09:chapter:2:clause:2.3.1:marker:c:pdf-0010-line-0015`
+- [When there are no proposals for additions, alterations or change of use, to make (d) · (d) introduction of low energy sources](../records/d7/d7079ff14d26fb4e306c64ff2428c1c00a0449cea0ef53cd5751a20f4071767f.json) · `bnbc:2020:p09:chapter:2:clause:2.3.1:marker:d:pdf-0010-line-0016`
+- [Where an existing building is changed to a new use group classification, the](../records/89/8985d989522fc39c4ac3ea8dbc62674a40b953115591c12972b929dd93dd36df.json) · `bnbc:2020:p09:chapter:1:clause:1.2.2.3`

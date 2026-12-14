@@ -1,0 +1,1 @@
+- [The center-to-center spacing of vents within a curtained area shall not exceed](../../../records/04/0484ac07433a076d270ac0ec3bb762272d2a28ecb80ea8f0f163b0bd70697fee.json) · PDF 96

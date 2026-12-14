@@ -1,0 +1,928 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4697\n2.12.2.4 Shading co-efficient of glazing\n(a) The shading co-efficient (SC) and solar heat gain co-efficient (SHGC) shall be\nselected so as to reduce total heat influx through the glazing.\n(b) For any specific value of glazing to wall ratio (GWR) of any wall the shading co-\nefficient and solar heat gain co-efficient shall be based on the Table 8.2.9(a).\nTable 8.2.9(a): SHGC and SC Values Based on GWR Value\nGWR SHGC SC GWR SHGC SC\n10 0.85 0.98 60 0.33 0.38\n20 0.60 0.69 70 0.31 0.36\n30 0.50 0.57 80 0.30 0.34\n40 0.40 0.46 90 0.27 0.31\n50 0.35 0.40\nNotes:\n(i) Solar heat gain co-efficient (SHGC) = Shading Co-efficient (SC) x 0.87\n(ii) Glazing to wall ratio (GWR) = Total glazing area on any wall divided by total\narea of that wall including the glazing area.\n(iii) The Visible Light Transmittance (VLT) of the glazing element shall not be lower\nthan 35 percent.\n(c) For buildings with external shading in the form of overhang and/or vertical fins a\nhigher SHGC can be selected. The adjusted value of SHGC can be found out by\nusing the following equation:\nSHGC  SHGC  AorB (8.2.1)\nadj\nValues of A or B shall be taken from Table 8.2.9(b). Only higher of A & B shall be\ntaken when both overhang and fins are used.\nBNBC 2020 Part VIII Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        73.5603,
+        485.88881,
+        85.5603
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            73.5603,
+            485.88881,
+            85.5603
+          ],
+          "font": "PNZPFQ+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20214697"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "PNZPFQ+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4697"
+    },
+    {
+      "bbox": [
+        125.9999,
+        100.1817,
+        288.67291,
+        110.1417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            100.1817,
+            288.67291,
+            110.1417
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "2.12.2.4Shadingco-efficientofglazing"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "2.12.2.4 Shading co-efficient of glazing"
+    },
+    {
+      "bbox": [
+        125.9999,
+        121.1817,
+        486.01881,
+        131.1417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            121.1817,
+            486.01881,
+            131.1417
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "(a)Theshadingco-efficient(SC)andsolarheatgainco-efficient(SHGC)shallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "(a) The shading co-efficient (SC) and solar heat gain co-efficient (SHGC) shall be"
+    },
+    {
+      "bbox": [
+        150.00021,
+        136.1817,
+        392.41199,
+        146.1417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            150.00021,
+            136.1817,
+            392.41199,
+            146.1417
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "selectedsoastoreducetotalheatinfluxthroughtheglazing."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "selected so as to reduce total heat influx through the glazing."
+    },
+    {
+      "bbox": [
+        125.9999,
+        157.1817,
+        486.12368,
+        167.1417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            157.1817,
+            486.12368,
+            167.1417
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "(b)Foranyspecificvalueofglazingtowallratio(GWR)ofanywalltheshadingco-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "(b) For any specific value of glazing to wall ratio (GWR) of any wall the shading co-"
+    },
+    {
+      "bbox": [
+        150.00121,
+        172.1817,
+        456.97401,
+        182.1417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            150.00121,
+            172.1817,
+            456.97401,
+            182.1417
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "efficientandsolarheatgainco-efficientshallbebasedontheTable8.2.9(a)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "efficient and solar heat gain co-efficient shall be based on the Table 8.2.9(a)."
+    },
+    {
+      "bbox": [
+        125.9999,
+        211.1817,
+        380.15113,
+        221.1417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            211.1817,
+            380.15113,
+            221.1417
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Table8.2.9(a):SHGCandSCValuesBasedonGWRValue"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "Table 8.2.9(a): SHGC and SC Values Based on GWR Value"
+    },
+    {
+      "bbox": [
+        134.40091,
+        236.5017,
+        465.46747,
+        246.4617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            134.40091,
+            236.5017,
+            465.46747,
+            246.4617
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "GWRSHGCSCGWRSHGCSC"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "GWR SHGC SC GWR SHGC SC"
+    },
+    {
+      "bbox": [
+        141.9599,
+        262.0616,
+        468.05931,
+        272.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            141.9599,
+            262.0616,
+            468.05931,
+            272.0216
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "100.850.98600.330.38"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "10 0.85 0.98 60 0.33 0.38"
+    },
+    {
+      "bbox": [
+        141.9599,
+        284.0216,
+        468.05931,
+        293.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            141.9599,
+            284.0216,
+            468.05931,
+            293.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "200.600.69700.310.36"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "20 0.60 0.69 70 0.31 0.36"
+    },
+    {
+      "bbox": [
+        141.9599,
+        305.9816,
+        468.05931,
+        315.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            141.9599,
+            305.9816,
+            468.05931,
+            315.9416
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "300.500.57800.300.34"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "30 0.50 0.57 80 0.30 0.34"
+    },
+    {
+      "bbox": [
+        141.9599,
+        328.0616,
+        468.05931,
+        338.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            141.9599,
+            328.0616,
+            468.05931,
+            338.0216
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "400.400.46900.270.31"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "40 0.40 0.46 90 0.27 0.31"
+    },
+    {
+      "bbox": [
+        141.9599,
+        350.0216,
+        288.05434,
+        359.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            141.9599,
+            350.0216,
+            288.05434,
+            359.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "500.350.40"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "50 0.35 0.40"
+    },
+    {
+      "bbox": [
+        129.9549,
+        394.9016,
+        156.00757,
+        404.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9549,
+            394.9016,
+            156.00757,
+            404.8616
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Notes:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "Notes:"
+    },
+    {
+      "bbox": [
+        130.43998,
+        414.8216,
+        443.60802,
+        424.7816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            130.43998,
+            414.8216,
+            443.60802,
+            424.7816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "(i)Solarheatgainco-efficient(SHGC)=ShadingCo-efficient(SC)x0.87"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "(i) Solar heat gain co-efficient (SHGC) = Shading Co-efficient (SC) x 0.87"
+    },
+    {
+      "bbox": [
+        130.43998,
+        434.8616,
+        481.99045,
+        444.8216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            130.43998,
+            434.8616,
+            481.99045,
+            444.8216
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "(ii)Glazingtowallratio(GWR)=Totalglazingareaonanywalldividedbytotal"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "(ii) Glazing to wall ratio (GWR) = Total glazing area on any wall divided by total"
+    },
+    {
+      "bbox": [
+        156.00132,
+        448.9016,
+        329.15701,
+        458.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            156.00132,
+            448.9016,
+            329.15701,
+            458.8616
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "areaofthatwallincludingtheglazingarea."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "area of that wall including the glazing area."
+    },
+    {
+      "bbox": [
+        130.44097,
+        468.8216,
+        481.93052,
+        478.7816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            130.44097,
+            468.8216,
+            481.93052,
+            478.7816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "(iii)TheVisibleLightTransmittance(VLT)oftheglazingelementshallnotbelower"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "(iii) The Visible Light Transmittance (VLT) of the glazing element shall not be lower"
+    },
+    {
+      "bbox": [
+        156.00132,
+        482.8616,
+        220.05531,
+        492.8216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            156.00132,
+            482.8616,
+            220.05531,
+            492.8216
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "than35percent."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "than 35 percent."
+    },
+    {
+      "bbox": [
+        125.9999,
+        521.3815,
+        485.90289,
+        531.3415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            521.3815,
+            485.90289,
+            531.3415
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "(c)Forbuildingswithexternalshadingintheformofoverhangand/orverticalfinsa"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "(c) For buildings with external shading in the form of overhang and/or vertical fins a"
+    },
+    {
+      "bbox": [
+        150.00021,
+        535.3015,
+        486.08178,
+        545.2615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            150.00021,
+            535.3015,
+            486.08178,
+            545.2615
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "higherSHGCcanbeselected.TheadjustedvalueofSHGCcanbefoundoutby"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "higher SHGC can be selected. The adjusted value of SHGC can be found out by"
+    },
+    {
+      "bbox": [
+        150.00021,
+        549.3415,
+        267.38489,
+        559.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            150.00021,
+            549.3415,
+            267.38489,
+            559.3015
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "usingthefollowingequation:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "using the following equation:"
+    },
+    {
+      "bbox": [
+        186.11746,
+        573.5815,
+        486.07531,
+        585.16136
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            186.11746,
+            576.59736,
+            208.43558,
+            585.16136
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 8.564,
+          "text": "SHGC"
+        },
+        {
+          "bbox": [
+            227.2799,
+            574.88456,
+            231.9726,
+            583.44856
+          ],
+          "font": "INMAYA+Symbol",
+          "size": 8.564,
+          "text": ""
+        },
+        {
+          "bbox": [
+            236.27897,
+            576.59736,
+            258.59709,
+            585.16136
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 8.564,
+          "text": "SHGC"
+        },
+        {
+          "bbox": [
+            267.8399,
+            574.88456,
+            272.5326,
+            583.44856
+          ],
+          "font": "INMAYA+Symbol",
+          "size": 8.564,
+          "text": ""
+        },
+        {
+          "bbox": [
+            277.19996,
+            576.59736,
+            300.18293,
+            585.16136
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 8.564,
+          "text": "AorB"
+        },
+        {
+          "bbox": [
+            459.3643,
+            573.5815,
+            486.07531,
+            583.5415
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "(8.2.1)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "INMAYA+Symbol",
+          "size": 8.564
+        },
+        {
+          "characters": 7,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 12,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 8.564
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "SHGC  SHGC  AorB (8.2.1)"
+    },
+    {
+      "bbox": [
+        215.0404,
+        581.55903,
+        221.41188,
+        586.55403
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            215.0404,
+            581.55903,
+            221.41188,
+            586.55403
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 4.995,
+          "text": "adj"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 4.995
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "adj"
+    },
+    {
+      "bbox": [
+        143.99564,
+        603.7015,
+        486.00697,
+        613.6615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99564,
+            603.7015,
+            486.00697,
+            613.6615
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "ValuesofAorBshallbetakenfromTable8.2.9(b).OnlyhigherofA&Bshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "Values of A or B shall be taken from Table 8.2.9(b). Only higher of A & B shall be"
+    },
+    {
+      "bbox": [
+        143.99564,
+        617.6215,
+        322.17724,
+        627.5815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99564,
+            617.6215,
+            322.17724,
+            627.5815
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "takenwhenbothoverhangandfinsareused."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "taken when both overhang and fins are used."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIIIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 27,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VIII Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 8,
+  "pdf_page": 193,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4697 2.12.2.4  Shading co-efficient of glazing (a) The shading co-efficient (SC) and solar heat gain co-efficient (SHGC) shall be selected so as to reduce total heat influx through the glazing. (b) For any specific value of glazing to wall ratio (GWR) of any wall the shading co-efficient and solar heat gain co-efficient shall be based on the Table 8.2.9(a). Table 8.2.9(a): SHGC and SC Values Based on GWR Value GWR SHGC SC GWR SHGC SC 10 0.85 0.98 60 0.33 0.38 20 0.60 0.69 70 0.31 0.36 30 0.50 0.57 80 0.30 0.34 40 0.40 0.46 90 0.27 0.31 50 0.35 0.40    Notes: (i) Solar heat gain co-efficient (SHGC) = Shading Co-efficient (SC) x 0.87 (ii) Glazing to wall ratio (GWR) = Total glazing area on any wall divided by total area of that wall including the glazing area. (iii) The Visible Light Transmittance (VLT) of the glazing element shall not be lower than 35 percent. (c) For buildings with external shading in the form of overhang and/or vertical fins a higher SHGC can be selected. The adjusted value of SHGC can be found out by using the following equation: BorASHGCSHGCadj  (8.2.1) Values of A or B shall be taken from Table 8.2.9(b). Only higher of A & B shall be taken when both overhang and fins are used. BNBC 2020Part VIIIChapter 2",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4697\n2.12.2.4 Shading co-efficient of glazing\n(a) The shading co-efficient (SC) and solar heat gain co-efficient (SHGC) shall be\nselected so as to reduce total heat influx through the glazing.\n(b) For any specific value of glazing to wall ratio (GWR) of any wall the shading co-\nefficient and solar heat gain co-efficient shall be based on the Table 8.2.9(a).\nTable 8.2.9(a): SHGC and SC Values Based on GWR Value\nGWR SHGC SC GWR SHGC SC\n10 0.85 0.98 60 0.33 0.38\n20 0.60 0.69 70 0.31 0.36\n30 0.50 0.57 80 0.30 0.34\n40 0.40 0.46 90 0.27 0.31\n50 0.35 0.40\nNotes:\n(i) Solar heat gain co-efficient (SHGC) = Shading Co-efficient (SC) x 0.87\n(ii) Glazing to wall ratio (GWR) = Total glazing area on any wall divided by total\narea of that wall including the glazing area.\n(iii) The Visible Light Transmittance (VLT) of the glazing element shall not be lower\nthan 35 percent.\n(c) For buildings with external shading in the form of overhang and/or vertical fins a\nhigher SHGC can be selected. The adjusted value of SHGC can be found out by\nusing the following equation:\nSHGC  SHGC  AorB (8.2.1)\nadj\nValues of A or B shall be taken from Table 8.2.9(b). Only higher of A & B shall be\ntaken when both overhang and fins are used.\nBNBC 2020 Part VIII Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p08",
+  "source_pdf": "Sources/BNBC_2020_Part-VIII.pdf",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "width": 612.0
+}

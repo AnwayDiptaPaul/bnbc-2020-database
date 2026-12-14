@@ -1,0 +1,133 @@
+{
+  "bbox": [
+    198.00093,
+    641.80042,
+    450.29064,
+    652.72042
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 35,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.22:at:pdf-0091-line-0035",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.22",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.22",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 91,
+  "raw_line_sha256": "5a71f6a88807da1ba2a03570238a9f9b96238962b8c0afdc3dae0feb44d1c3ef",
+  "raw_page": "raw/part-06/page-0091.json",
+  "raw_page_sha256": "e6542c773854468dfc7b62072007a73919d7a1dafdf0adaa497ca118d10c8618",
+  "raw_text": "W! 5X!,(cid:30)!) (kN⁄m ) (6.2.22)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99774,
+        560.20042,
+        486.08319,
+        570.76042
+      ],
+      "line": 29,
+      "text": "Where, X, X(cid:11), (cid:30)!, and ,(cid:30)!(cid:11) are as defined in Sec 2.4.11.2 and ,(cid:25)5 gust effect"
+    },
+    {
+      "bbox": [
+        125.99774,
+        574.24042,
+        264.96017,
+        584.80042
+      ],
+      "line": 30,
+      "text": "factor is defined as in Sec 2.4.8."
+    },
+    {
+      "bbox": [
+        125.99735,
+        594.16042,
+        485.9583,
+        604.72042
+      ],
+      "line": 31,
+      "text": "Parapets: The design wind pressure for the effect of parapets on MWFRSs of"
+    },
+    {
+      "bbox": [
+        125.99999,
+        608.20042,
+        486.10592,
+        618.76042
+      ],
+      "line": 32,
+      "text": "rigid, low-rise, or flexible buildings with flat, gable, or hip roofs shall be"
+    },
+    {
+      "bbox": [
+        125.99999,
+        622.24042,
+        297.86334,
+        632.80042
+      ],
+      "line": 33,
+      "text": "determined by the following equation:"
+    },
+    {
+      "bbox": [
+        292.20061,
+        636.60442,
+        296.56953,
+        644.16442
+      ],
+      "line": 34,
+      "text": "(cid:15)"
+    },
+    {
+      "bbox": [
+        198.00093,
+        641.80042,
+        450.29064,
+        652.72042
+      ],
+      "line": 35,
+      "text": "W! 5X!,(cid:30)!) (kN⁄m ) (6.2.22)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0091-l0035-250ab109f027.png",
+    "pdf_page": 91,
+    "pixel_bbox": [
+      367,
+      1853,
+      1506,
+      1971
+    ],
+    "pixels": [
+      1139,
+      118
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "6f2ac80c828c0344a48e864294835956f4e04fba8c38a2edf3348f4628a3d8f7",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    617.80042,
+    501.84,
+    656.72042
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.4.11.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

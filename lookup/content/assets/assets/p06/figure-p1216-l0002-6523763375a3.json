@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    131.39962,
+    447.5814,
+    460.22642,
+    457.5415
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.I.1:at:pdf-1216-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.I.1",
+  "official_reference_id": "bnbc:2020:p06:figure:6.I.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1216,
+  "raw_line_sha256": "dfd6d526ccb0ad55e0458a51f8385af258f08c9f41dc7bedbb6f7d59169d0518",
+  "raw_page": "raw/part-06/page-1216.json",
+  "raw_page_sha256": "fabd7d0efe96d8617868143fb3d8239ec250468bad05ee4c18f5ad94b2ea2ef6",
+  "raw_text": "Figure 6.I.1 D-Regions and Figure 6.I.2 Description of deep and",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1216-l0002-6523763375a3.png",
+    "pdf_page": 1216,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "1794a403b54ee8fa0a11b9bae522b09b6cf376d6acfaf669dbb9ebc6ef54aa95",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:I:clause:I.1"
+  ],
+  "text_offset": 0
+}

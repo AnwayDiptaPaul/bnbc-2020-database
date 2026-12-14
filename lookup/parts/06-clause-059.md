@@ -1,0 +1,36 @@
+- [9.4.5.7 · Prestressing Steel: Appropriate applicable standards for prestressing](../records/81/81157a6a5872d4052988704e7275bd9b38da6eb7557373b84c603d8d4caeee6d.json) · PDF 673
+- [9.4.5.8 · Modulus of elasticity, (cid:3)(cid:4) : Where it is not possible to ascertain th](../records/42/424018f4c7dc7b3fbb9cf9ba89d3339972b5fa8d5dc94c13c83df216755c8f35.json) · PDF 673
+- [9.5 · Serviceability Requirements – Flexural Members](../records/9b/9b5412bf4c87d985ee6de06cff8dc857f21a53b3e82b9b13726f9e8b3ceb3d42.json) · PDF 674
+- [9.5.1 · Stress in Concrete At Transfer](../records/87/87b90d736db35b091e424692a8b7b546f0581333c173cb485909f81c6d26bc10.json) · PDF 674
+- [9.5.2 · Permissible stresses in Sections 9.5.1 and 9.5.2 shall be permitted to be](../records/a1/a1921356ae0bbded60d33bb14cb3eb8933dd083f0e2296fd94dbe4f626317b11.json) · PDF 674
+- [9.5.3 · Reinforcement Spacing](../records/e9/e98200cd0e735b90d9979d7ab0418dcd9faa0c0e69d7a82b9ba9567a4ba2438f.json) · PDF 674
+- [9.5.3.1 · For Class C prestressed flexural members not subject to fatigue or to](../records/2c/2c2faf482870b709a0a740fc1c938ff78edd2ba948d509cf83224b0befca07ec.json) · PDF 674
+- [9.5.3.2 · The spacing requirements Sec 9.5.3.1 shall be met by nonprestressed](../records/db/db60b98dc98a994ea87fd12c5749610393000f1167e1fd4176825edb93bc2a8a.json) · PDF 675
+- [9.5.4 · Permissible Stresses in Prestressing Steel](../records/be/bec714cb5dc3901d7a57291874fce9c43504240e740db4fd7fc517e2264da7fa.json) · PDF 675
+- [9.6 · Losses of Prestress](../records/8a/8a9087204e4a7f5a40adced1c665c794d96994cf4716bcb1b9f54f4a469010a3.json) · PDF 676
+- [9.6.1 · Immediate Losses](../records/64/64b1341b0ce622ae95375e3039eacf43d21c7df6c2812a663af00d1e2c1d7245.json) · PDF 676
+- [9.6.2 · Long-term Losses](../records/fa/fad4002d4b86f2989332b58396963812a5103938a7390bfefe670c073d8ed37c.json) · PDF 676
+- [9.6.3 · Loss due to Elastic Shortening of Concrete](../records/91/919f671f968fac785ef44bf5d690e1f6f36693127d526fc32d65aa0ce2977f4a.json) · PDF 676
+- [9.6.4 · Loss due to Prestressing Steel Seating at Transfer (Anchorage Slip)](../records/7a/7a2596a1aae87034503fad0ab38c705c69524657d06383385736d1039eca77ed.json) · PDF 676
+- [9.6.5 · Loss due to Relaxation of Prestressing Steel Stress](../records/34/3429ad55ab8c9979086d0bb533f9a75e4257d74195f34d18da3cc2196be2daef.json) · PDF 677
+- [9.6.6 · Loss due to Creep of Concrete](../records/ca/ca3b8a41f360f886855eb87cf49b59f7f25bb0e52fc797975b3f6a0cf7ede4a5.json) · PDF 677
+- [9.6.7 · Loss due to Shrinkage of Concrete](../records/13/13d5e5db312776abac705f08bc2f0b714d31ebe94a8352c2df82ce9ef1f21ede.json) · PDF 678
+- [9.6.8 · Loss due to Friction (For Post-tensioned Tendons Only)](../records/eb/ebb0f7062d32185a9dce40d373776020ca717a461c80a16e804cc18d8e1c1f01.json) · PDF 679
+- [9.6.9 · Values of wobble and curvature friction coefficients used in design shall](../records/05/0585164407c0200e2575a6862ea6620333be27006165bf5a912d620c13b91c7e.json) · PDF 680
+- [9.6.10 · The effect of reverse friction shall be taken into consideration in such](../records/41/41f9922a411da218837326851bf479333aa4489bdb10e3fac8fe8654136c3777.json) · PDF 680
+- [9.6.11 · Where loss of prestress in a member occurs due to connection of](../records/55/55f1aed2792a6d53ff9a98dcd1946cd133c6697698a88a6a60e6c46748ab1b9e.json) · PDF 680
+- [9.7 · Control of Deflection](../records/c6/c64eea4910cf590fa8b23ecb792531fe09b9b3e266d6ce174d3f6ed5a1e61340.json) · PDF 680
+- [9.7.1 · For prestressed concrete flexural members, designed in accordance](../records/2a/2a03445de06ea6e695c27459566669a62b6410cc1304d85c57591f23bc73a923.json) · PDF 680
+- [9.7.2 · For Class C and Class T flexural members, deflection calculations shall](../records/c7/c76b84e8a526162a7562b52dcbeac4da9d483b39d30da7cc04cbd808149cd02e.json) · PDF 680
+- [9.7.3 · Additional long-term deflection of prestressed concrete members shall](../records/fd/fd597cf22ef29031c87ad5567d8fc7e8ec1ab9c3e13e49d50c0e56edc60b4c18.json) · PDF 680
+- [9.8 · Flexural Strength](../records/be/be87728e556e8964e94f4fcdbfac7497a142442755cd90e201a96dce63316db2.json) · PDF 680
+- [9.8.1 · Design moment strength of flexural members shall be computed by the](../records/9d/9ddb755060f2746c6b702972690a7501dd459cf2857daaceff67d3247ea849fe.json) · PDF 680
+- [9.8.2 · As an alternative to a more accurate determination of ps based on](../records/a5/a57ba14ca6c11a214d53a7d7c571f1dd67093b51b4f4ff7b9887af0290947b70.json) · PDF 681
+- [9.8.3 · Non prestressed reinforcement conforming to Sec 5.3 Chapter 5 of this](../records/40/401a26b8f90156fdad40fdeada3a450c68ab9b90bd4785362aae162399f8fbf5.json) · PDF 681
+- [9.9 · Limits For Flexural Reinforcement](../records/78/78199c5c6ec9b5b35eaf3ac291acc3c86c0d68776284f1c57f312495ac81fbcc.json) · PDF 682
+- [9.9.1 · Prestressed concrete sections shall be classified as either tension-](../records/6b/6bd94cffbc7b2f20d9bf36c98669d73d0e868d1590cdb517f3743173ee42ceb5.json) · PDF 682
+- [9.9.2 · The appropriate strength reduction factor, , shall apply as given in (a)](../records/76/76a4c72f45bf3b4e03b0379d68646ffa9d049d28b018a95581df0214f3cc43d3.json) · PDF 682
+- [9.9.3 · Total amount of prestressed and non-prestressed reinforcement in](../records/b7/b74717925ac0a68869de201ffad563bc6e0c6f94d9f95b606f896e2582097b6a.json) · PDF 683
+- [9.9.4 · Minimum Bonded Reinforcement](../records/be/bed3949f23547ba84517dc916243d00ab489ad50190a44d3b023f07f637214ec.json) · PDF 683
+- [9.9.4.1 · A minimum area of bonded reinforcement shall be provided in all](../records/08/08981ace1abf8e3ac07378704ec35e05928dc324e4d648b947c85e8ee8dfaa3c.json) · PDF 683
+- [9.9.4.2 · Except as provided in Sec 9.9.4.3, minimum area of bonded](../records/bd/bd286d62eccf423cba5e5de75a04e895ddd8a10f6da64ed046f95c693e981bd3.json) · PDF 683

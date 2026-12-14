@@ -1,0 +1,253 @@
+{
+  "bbox": [
+    444.35896,
+    289.1816,
+    486.07052,
+    299.1416
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 13,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.178:at:pdf-0868-line-0013",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.178",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.178",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 868,
+  "raw_line_sha256": "0decc93cc186e631af01d26f56e27511d5782656dfe0e47f5d2c4c175d1cf032",
+  "raw_page": "raw/part-06/page-0868.json",
+  "raw_page_sha256": "d32037e91da73db0a263763680404e2c77efbd48a68465abea140b9107ed10e3",
+  "raw_text": "(6.10.178)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        162.9606,
+        193.6335,
+        290.87303,
+        204.3417
+      ],
+      "line": 8,
+      "text": "= net area subject to shear, mm2"
+    },
+    {
+      "bbox": [
+        143.9997,
+        205.7907,
+        159.90276,
+        216.3507
+      ],
+      "line": 9,
+      "text": "(cid:1)(cid:11)(cid:13)"
+    },
+    {
+      "bbox": [
+        125.9939,
+        217.77318,
+        253.13761,
+        228.1017
+      ],
+      "line": 10,
+      "text": "10.10.4.3 Block shear strength"
+    },
+    {
+      "bbox": [
+        125.99501,
+        241.4216,
+        486.10276,
+        251.3816
+      ],
+      "line": 11,
+      "text": "The available strength for the limit state of block shear rupture along a shear failure path"
+    },
+    {
+      "bbox": [
+        125.99501,
+        258.5816,
+        393.90184,
+        268.5416
+      ],
+      "line": 12,
+      "text": "or path(s) and a perpendicular tension failure path shall be taken as"
+    },
+    {
+      "bbox": [
+        444.35896,
+        289.1816,
+        486.07052,
+        299.1416
+      ],
+      "line": 13,
+      "text": "(6.10.178)"
+    },
+    {
+      "bbox": [
+        197.99994,
+        300.7538,
+        440.68971,
+        311.7938
+      ],
+      "line": 14,
+      "text": "J(cid:11) =0.60 (cid:24)(cid:1)(cid:11)(cid:13) +Q(cid:2)(cid:15) (cid:24)(cid:1)(cid:11)(cid:12) — 0.6 %(cid:1)(cid:10)(cid:13) +Q(cid:2)(cid:15) (cid:24)(cid:1)(cid:11)(cid:12)"
+    },
+    {
+      "bbox": [
+        207.95888,
+        321.4616,
+        339.30973,
+        331.4216
+      ],
+      "line": 15,
+      "text": "= 0.75 (LRFD) = 2.00 (ASD)"
+    },
+    {
+      "bbox": [
+        197.99894,
+        332.8706,
+        282.1949,
+        343.4306
+      ],
+      "line": 16,
+      "text": "{ Ω"
+    },
+    {
+      "bbox": [
+        125.99301,
+        345.2216,
+        155.12266,
+        355.1816
+      ],
+      "line": 17,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        162.35978,
+        364.3934,
+        299.15347,
+        375.1016
+      ],
+      "line": 18,
+      "text": "= gross area subject to shear, mm2"
+    },
+    {
+      "bbox": [
+        143.99973,
+        376.5506,
+        159.54365,
+        387.1106
+      ],
+      "line": 19,
+      "text": "(cid:1)(cid:10)(cid:13)"
+    },
+    {
+      "bbox": [
+        161.99956,
+        385.8734,
+        297.71421,
+        396.5816
+      ],
+      "line": 20,
+      "text": "= net area subject to tension, mm2"
+    },
+    {
+      "bbox": [
+        143.99883,
+        398.0306,
+        158.95919,
+        408.5906
+      ],
+      "line": 21,
+      "text": "(cid:1)(cid:11)(cid:12)"
+    },
+    {
+      "bbox": [
+        165.48044,
+        406.0334,
+        293.39398,
+        416.7416
+      ],
+      "line": 22,
+      "text": "= net area subject to shear, mm2"
+    },
+    {
+      "bbox": [
+        143.99983,
+        418.1906,
+        159.90249,
+        428.7506
+      ],
+      "line": 23,
+      "text": "(cid:1)(cid:11)(cid:13)"
+    },
+    {
+      "bbox": [
+        125.99464,
+        426.8216,
+        468.46398,
+        436.7816
+      ],
+      "line": 24,
+      "text": "Where, the tension stress is uniform, = 1; where the tension stress is non-uniform,"
+    },
+    {
+      "bbox": [
+        274.07991,
+        438.2306,
+        485.45211,
+        448.7906
+      ],
+      "line": 25,
+      "text": "Q(cid:2)(cid:15) Q(cid:2)(cid:15)"
+    },
+    {
+      "bbox": [
+        125.98981,
+        444.4616,
+        149.23649,
+        454.4216
+      ],
+      "line": 26,
+      "text": "= 0.5."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0868-l0013-0d69c958c2ba.png",
+    "pdf_page": 868,
+    "pixel_bbox": [
+      367,
+      795,
+      1506,
+      946
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "6f2daa6feed704ff5440ab2a4c3a72e0adc98dade162395d192dd017781111db",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    265.1816,
+    501.84,
+    315.1416
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.10.4.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,323 @@
+{
+  "bbox": [
+    131.52039,
+    503.1415,
+    480.40878,
+    513.1015
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "identity_reconciliation": {
+    "case_id": "A48-02",
+    "classification": "caption_candidate",
+    "kind": "table",
+    "occurrence_id": "bnbc:2020:p08:table:8.1.10:at:pdf-0021-line-0024-char-0000",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Caption/formula is a source definition or explicitly repeated source expression.",
+    "review_scope": "source identity/layout only; all values/conditions unreviewed"
+  },
+  "kind": "table",
+  "line": 24,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p08:table:8.1.10:at:pdf-0021-line-0024-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "8.1.10",
+  "official_reference_id": "bnbc:2020:p08:table:8.1.10",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 8,
+  "pdf_page": 21,
+  "raw_line_sha256": "c30d0b3d09e743b5e2f50d857abe1fa34f8c2951b1fe1eb0a92fedf32fea4256",
+  "raw_page": "raw/part-08/page-0021.json",
+  "raw_page_sha256": "cbfe0923355a2876b6729aa21955cbf5c164c4543a2249674cd85b8c67ce4d73",
+  "raw_text": "Table 8.1.10: Recommended Values of Illumination for Industrial Buildings and",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p08/table-p0021-l0024-efc5395d4e8e.png",
+    "pdf_page": 21,
+    "pixel_bbox": [
+      361,
+      1455,
+      1506,
+      1928
+    ],
+    "pixels": [
+      1145,
+      473
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "c4ffe2a7c2d38489b9f6d614b7b5014c67355a7dfa39d3c3a5b94ebff609a539",
+    "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p08",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "source_region_bbox": [
+    120.4,
+    485.1415,
+    501.84,
+    642.5015
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p08:chapter:1:clause:1.2.6.2"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        131.52039,
+        503.1415,
+        155.85831,
+        513.1015
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        159.24477,
+        503.1415,
+        187.75578,
+        513.1015
+      ],
+      "text": "8.1.10:"
+    },
+    {
+      "bbox": [
+        191.04562,
+        503.1415,
+        254.17436,
+        513.1015
+      ],
+      "text": "Recommended"
+    },
+    {
+      "bbox": [
+        257.64735,
+        503.1415,
+        286.4787,
+        513.1015
+      ],
+      "text": "Values"
+    },
+    {
+      "bbox": [
+        289.81186,
+        503.1415,
+        298.16238,
+        513.1015
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        301.5722,
+        503.1415,
+        354.8714,
+        513.1015
+      ],
+      "text": "Illumination"
+    },
+    {
+      "bbox": [
+        358.22441,
+        503.1415,
+        371.03834,
+        513.1015
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        374.30473,
+        503.1415,
+        417.03293,
+        513.1015
+      ],
+      "text": "Industrial"
+    },
+    {
+      "bbox": [
+        420.39303,
+        503.1415,
+        460.98813,
+        513.1015
+      ],
+      "text": "Buildings"
+    },
+    {
+      "bbox": [
+        464.32128,
+        503.1415,
+        480.40878,
+        513.1015
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        192.60211,
+        517.0615,
+        233.07024,
+        527.0215
+      ],
+      "text": "Processes"
+    },
+    {
+      "bbox": [
+        235.56329,
+        517.0615,
+        268.63454,
+        527.0215
+      ],
+      "text": "(contd.)"
+    },
+    {
+      "bbox": [
+        240.2399,
+        539.0215,
+        261.29083,
+        548.9815
+      ],
+      "text": "Area"
+    },
+    {
+      "bbox": [
+        263.8806,
+        539.0215,
+        273.33455,
+        548.9815
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        275.8809,
+        539.0215,
+        309.65919,
+        548.9815
+      ],
+      "text": "Activity"
+    },
+    {
+      "bbox": [
+        427.80485,
+        539.0215,
+        478.79051,
+        548.9815
+      ],
+      "text": "Illuminance"
+    },
+    {
+      "bbox": [
+        443.28538,
+        551.0215,
+        463.15975,
+        560.9815
+      ],
+      "text": "(lux)"
+    },
+    {
+      "bbox": [
+        131.5199,
+        574.0615,
+        153.77092,
+        584.0215
+      ],
+      "text": "Body"
+    },
+    {
+      "bbox": [
+        156.24052,
+        574.0615,
+        221.21624,
+        584.0215
+      ],
+      "text": "Manufacturing"
+    },
+    {
+      "bbox": [
+        167.52095,
+        592.5415,
+        187.59194,
+        602.5015
+      ],
+      "text": "Parts"
+    },
+    {
+      "bbox": [
+        445.80861,
+        592.5415,
+        460.85944,
+        602.5015
+      ],
+      "text": "200"
+    },
+    {
+      "bbox": [
+        167.52088,
+        610.5415,
+        207.5324,
+        620.5015
+      ],
+      "text": "Assembly"
+    },
+    {
+      "bbox": [
+        445.80861,
+        610.5415,
+        460.85944,
+        620.5015
+      ],
+      "text": "300"
+    },
+    {
+      "bbox": [
+        167.52088,
+        628.5415,
+        205.25938,
+        638.5015
+      ],
+      "text": "Finishing"
+    },
+    {
+      "bbox": [
+        207.72908,
+        628.5415,
+        222.05985,
+        638.5015
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        224.64952,
+        628.5415,
+        265.74816,
+        638.5015
+      ],
+      "text": "inspection"
+    },
+    {
+      "bbox": [
+        445.80861,
+        628.5415,
+        460.85944,
+        638.5015
+      ],
+      "text": "700"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

@@ -1,0 +1,42 @@
+# bnbc-part-09
+
+- [A clear space around each monument shall be formed as an immediate](../records/a9/a984dff44efd10de05bac409cf9afb89e9297439399e036ebb8c93adb4938ad0.json) · `bnbc:2020:p09:chapter:3:clause:3.8.2.1`
+- [Additions](../records/96/96496b0ae67c09a2d53db2c6bee35c774aa6cf011413722ed6c7f56ccce61fd2.json) · `bnbc:2020:p09:chapter:1:clause:1.2.4`
+- [Aim and Objectives of Listing](../records/7d/7dde74d8092e8f6572ed5b69b074540725fcb94b6529f1b32aefd5fc1a4c46e5.json) · `bnbc:2020:p09:chapter:3:clause:3.7.1`
+- [Aims of Conservation](../records/1e/1e1a279a8fbe9455576104c44740b9ffb1f2a05d3020886c60f3e371afebba70.json) · `bnbc:2020:p09:chapter:3:clause:3.3`
+- [Any construction within the site which does not have approval of the](../records/2d/2df0a3ecc7d65c551a3d8db2dce307bb0cd2a6bc3e08c3d64f650b65d233b8bd.json) · `bnbc:2020:p09:chapter:1:clause:1.2.6.1`
+- [Any sustainability and/or energy efficiency measure suggested shall comply](../records/7d/7dac7235ee04f43d4ba892836fab7f345e5bba5b0465920ddb567c38dcca8aad.json) · `bnbc:2020:p09:chapter:2:clause:2.3.2`
+- [Applicability](../records/13/1364485a69640f3dc56c5d667f621e96b2836b49bbb032ae65353668fd8dab7d.json) · `bnbc:2020:p09:chapter:1:clause:1.2`
+- [Area Conservation/Historic Districts](../records/b1/b1fbdb2a5bd3bdd045815148033d416a3793e531ea3698a004ed1a3afa138d71.json) · `bnbc:2020:p09:chapter:3:clause:3.2.3`
+- [Buildings that cannot be made structurally safe will be declared ‘unfit for](../records/cb/cb81cd5205cf4de9ff1365f3ab6f289224266b5133d85ddf928d099199dca9b1.json) · `bnbc:2020:p09:chapter:2:clause:2.1.4.4`
+- [Change in Use](../records/00/0070040aac220a84736c180292115445ea43333394db9343ff44bef384e5fd59.json) · `bnbc:2020:p09:chapter:1:clause:1.2.2`
+- [Community Participation](../records/5a/5aec912e7f2f230340b7ea9ecafddf44b8fd153a9e89275661ffc2b05b32aea6.json) · `bnbc:2020:p09:chapter:3:clause:3.8.1`
+- [Compliance](../records/62/62fc1ed9a2c021476ad9a8184bf2fa200ba90fd52a3302866abd5780a35d4a02.json) · `bnbc:2020:p09:chapter:2:clause:2.2`
+- [Conservation](../records/62/627e123272ce11d2fee7295ef6504f30c5bbf1e56816e7426503f27b68f9279b.json) · `bnbc:2020:p09:chapter:3:clause:3.2.1`
+- [Detailed Format for all Listed Properties](../records/8f/8fd74561ba5a837cb0d8309ce5b817f2fc9c48d2e3299654cfe4b08fe2803a29.json) · `bnbc:2020:p09:chapter:3:clause:3.7.6`
+- [Detailed Format for all Listed Properties (a) · (a) Each proforma shall contain information about persons engaged in the process](../records/15/158219fc3f51b3ef1eb94a831226deb845c3cf357690766fec2b9b9a7b6a52a3.json) · `bnbc:2020:p09:chapter:3:clause:3.7.6:marker:a:pdf-0016-line-0005`
+- [Detailed Format for all Listed Properties (b) · (b) At least one photograph of the property/building shall be recorded for](../records/f8/f83fc7664fc466e68b6922a9a190728400d324bfa98ce852de5df05305aff251.json) · `bnbc:2020:p09:chapter:3:clause:3.7.6:marker:b:pdf-0016-line-0008`
+- [Detailed Format for all Listed Properties (c) · (c) A conceptual plan (if available, a measured drawing) should be given for each](../records/9a/9a1b3666c33e68dfef0451c7985c0d64cc8eaeeff35c92e2d7d77041c8086c41.json) · `bnbc:2020:p09:chapter:3:clause:3.7.6:marker:c:pdf-0016-line-0011`
+- [Detailed Format for all Listed Properties (d) · (d) Any additional information related to or affecting the built heritage of the](../records/0f/0fa37e175d36f74eadc34e5cb9c8a48ad5083f01cbe47aa02dc48a775fd22c9a.json) · `bnbc:2020:p09:chapter:3:clause:3.7.6:marker:d:pdf-0016-line-0013`
+- [Determination of Compliance](../records/9a/9a3dd7c373a76d5d58fabbada089938da3d88381c6d3ae81c1485628e299a44b.json) · `bnbc:2020:p09:chapter:1:clause:1.3.4`
+- [Environmental Requirements](../records/45/457c9ea9a05442a31a4e49721f898214a386b6d849540963e0a221e8ff28803c.json) · `bnbc:2020:p09:chapter:2:clause:2.1.5`
+- [Ethics of Conservation](../records/04/042a3b65727dbf692626469adefa824ee87b8c51d1f7ddf6e5b341c5ef4b6f82.json) · `bnbc:2020:p09:chapter:3:clause:3.5`
+- [Ethics of Conservation (a) · (a) The condition of the building must be recorded before any intervention.](../records/e6/e65d5ce34328c9a494e0004a6f7c2b14761a591ed89866739647407b0042858f.json) · `bnbc:2020:p09:chapter:3:clause:3.5:marker:a:pdf-0013-line-0026`
+- [Ethics of Conservation (b) · (b) Historic evidence must not be destroyed, falsified or removed.](../records/91/91986e62c93ac36a8a1742ad57db3d83d9daca232def1d2962f1b90c3c1c79bd.json) · `bnbc:2020:p09:chapter:3:clause:3.5:marker:b:pdf-0013-line-0027`
+- [Ethics of Conservation (c) · (c) Any intervention must be the minimum necessary.](../records/6c/6c8bc4f3710b1cfed493b22317675f069ca44dc1d0ce323207c920e7ca8b026e.json) · `bnbc:2020:p09:chapter:3:clause:3.5:marker:c:pdf-0013-line-0028`
+- [Ethics of Conservation (d) · (d) Any intervention must be governed by unswerving respect for the aesthetic,](../records/d8/d801a8b4dd5e8ad107076cdca543b4dc07c1fc3a90876fd8a6299cfcae343503.json) · `bnbc:2020:p09:chapter:3:clause:3.5:marker:d:pdf-0013-line-0029`
+- [Ethics of Conservation (e) · (e) All method and material used during treatment must be documented.](../records/c1/c11239cf49902d8df528780dc30b74de159cf762891868d0df304281373ce9dd.json) · `bnbc:2020:p09:chapter:3:clause:3.5:marker:e:pdf-0013-line-0031`
+- [Evaluation](../records/dd/dd87eeeb4f2779a0db012fb1e4ad3e9be9be6f8b8418321ac4305d910071ebeb.json) · `bnbc:2020:p09:chapter:2:clause:2.1`
+- [For all buildings identified as an ‘unsafe building’ the authorities shall identify](../records/44/44dc1fb05ccfb9e11b0153af62eb8d1d663f7e7eea99a55368881fdd518e96a5.json) · `bnbc:2020:p09:chapter:2:clause:2.1.4.3`
+- [For all new developments in area conservation and for the conservation of any](../records/67/67f024e74d0399e9425f4acc0d5ee35ddf315d6adf3d793e9f96eacf65be2c3d.json) · `bnbc:2020:p09:chapter:3:clause:3.8.4.2`
+- [For Detail Engineering Assessment (DEA) of existing light manufacturing](../records/ca/ca003a8844f10fd7cdf79211c11a38461c465b7dbe5d4cdf8cc4a61c46a84bc3.json) · `bnbc:2020:p09:chapter:1:clause:1.3.2.3`
+- [General](../records/9b/9b63d19a4d1eb7bd72ce3605c539477624ef1998de2b5c320fdc5e544d4ae883.json) · `bnbc:2020:p09:chapter:1:clause:1.1`
+- [General](../records/2d/2d60e79bd5cb735688902e983668185658b786d0a07dd01d1903f2affe6733ca.json) · `bnbc:2020:p09:chapter:1:clause:1.2.1`
+- [Grading of Historic Buildings](../records/16/16428ebb9162d7f2d810fab60bac033241e74159913852725caa318b6f256649.json) · `bnbc:2020:p09:chapter:3:clause:3.7.7`
+- [Grading of Historic Buildings (i) · (i) Grade 1 and I* – Buildings of outstanding merits, in which every effort should](../records/cf/cf03c9733d07e67335d0557b42e9cf46a41635e30577b10a20db2a229ccfb0b7.json) · `bnbc:2020:p09:chapter:3:clause:3.7.7:marker:i:pdf-0016-line-0027`
+- [Grading of Historic Buildings (ii) · (ii) Grade II – Buildings of special merits; in which efforts should be made to](../records/80/8032aa9540ad707d8c9059fd6b2da6741281bbe582f561edad56eea4c1b1d2f8.json) · `bnbc:2020:p09:chapter:3:clause:3.7.7:marker:ii:pdf-0016-line-0030`
+- [Grading of Historic Buildings (iii) · (iii) Grade III – Buildings of some merit; in which preservation in some form would](../records/86/86eadb8c2526aa20d57b9f81ecfe9278fefd0843401d606175aa9c011f8b8f0e.json) · `bnbc:2020:p09:chapter:3:clause:3.7.7:marker:iii:pdf-0016-line-0032`
+- [Guidelines for Conservation](../records/0b/0b20ded707db7a4de42c7dd105c1daf1489f00d45f356e97c58d631e8fa52745.json) · `bnbc:2020:p09:chapter:3:clause:3.6`
+- [Guidelines for Conservation (a) · (a) be reversible or repeatable, if technically possible, or](../records/9f/9f414b2f7928e9dc15cc41173f9078cf5882efd7cb5c30c18638f56a5df4614a.json) · `bnbc:2020:p09:chapter:3:clause:3.6:marker:a:pdf-0014-line-0004`
+- [Guidelines for Conservation (b) · (b) not prejudice a future intervention whenever this may become necessary;](../records/df/df8edcfd04eaaf5b3d951f6d4b01e3a08a0b92ff5b905d6cb45bda9ce29d00cf.json) · `bnbc:2020:p09:chapter:3:clause:3.6:marker:b:pdf-0014-line-0005`
+- [Guidelines for Conservation (c) · (c) not hinder the possibility of later access to all evidence incorporated in the](../records/a5/a5c23232501f0dd01068d308da39458b13933b244892370c6d4fb292b57c84a0.json) · `bnbc:2020:p09:chapter:3:clause:3.6:marker:c:pdf-0014-line-0006`

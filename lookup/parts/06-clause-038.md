@@ -1,0 +1,36 @@
+- [6.5.6.9.2 · At an interior support, supporting elements above and below the slab](../records/7b/7b0629fb7fd0d486b7480a650b7bf94aabc0b9e0b24063d1a3dd4f8e4d6b17d5.json) · PDF 489
+- [6.5.7 · Equivalent Frame Method](../records/a2/a283453ad738f082b1d944523c5f6b7910a47f82e5eb5ffd1fbcd97d5db9922e.json) · PDF 489
+- [6.5.7.1 · Design of slab systems by the equivalent frame method shall be based on](../records/af/aff7fd0e7122e322a0b61bfa1c39ba9b7216d53c08703ce1340ad6f61ab4182b.json) · PDF 489
+- [6.5.7.1.1 · Where metal column capitals are used, it shall be permitted to take](../records/f1/f178d7cdf4fa67b32d9e4a33666eaedd8574abd1aa552e7e9523848986e04413.json) · PDF 489
+- [6.5.7.1.2 · It shall be permitted to neglect the change in length of columns and](../records/06/068b676999868fa5be72be02c9063982b2b70afaf16b53489a7d46b64cc7b681.json) · PDF 489
+- [6.5.7.2 · Equivalent frame](../records/a9/a969450ed88b7b6edfd46a25b1c58670285f2347fefcf23f95852d27c609ea6f.json) · PDF 489
+- [6.5.7.2.1 · The structure shall be considered to be made up of equivalent frames on](../records/a5/a56198531a14b956f0ec79fd6811d32e2023dc197c040b1402b8a80df23a1e0f.json) · PDF 489
+- [6.5.7.2.2 · Each frame shall consist of a row of columns or supports and slab-beam](../records/9c/9c6a993ed9da0ba2506644cbf983f20207fa10576ebf448e72e2b8500d586381.json) · PDF 489
+- [6.5.7.2.3 · Columns or supports shall be assumed to be attached to slab-beam](../records/db/db1ff645c136b039be9be183af74c4b8d92452e4c90f18c3d7eff8309cf4b03f.json) · PDF 490
+- [6.5.7.2.4 · Frames adjacent and parallel to an edge shall be bounded by that edge](../records/a1/a16320ab0561d0f881c82da68d272e818234bf51544d577e9f90da1e62dae872.json) · PDF 490
+- [6.5.7.2.5 · Analysis of each equivalent frame in its entirety shall be permitted.](../records/50/50ed68030767954d7d5689d0ddfb54e50f5e32365a731d4513f3ca1d1a119999.json) · PDF 490
+- [6.5.7.2.6 · Where slab-beams are analyzed separately, determination of moment at](../records/8f/8f642c6383bed88cfcfcb8a51e9dd7c32091a30c337839a5f67c8c53ee586276.json) · PDF 490
+- [6.5.7.3 · Slab-beams](../records/59/598bd32c8ec543cbb7b0e82bcb2b862b1bf2e4c48123b9737d79c5ca43c33802.json) · PDF 490
+- [6.5.7.3.1 · Determination of the moment of inertia of slab-beams at any cross](../records/61/61c850b7d2bc951b1b308f8c7a3f8be9810b54dc1fc204eb1521ca4c63ba75df.json) · PDF 490
+- [6.5.7.3.2 · Variation in moment of inertia along axis of slab-beams shall be taken](../records/7d/7d752bca6b325ee0341b9c38d8fc645777334e38b67478302cff3dcf6bc8231d.json) · PDF 490
+- [6.5.7.3.3 · Moment of inertia of slab-beams from center of column to face of](../records/2f/2fcb6742659ec45b36a32d1d2a98771064143d80d7e294e23423477510d21e5d.json) · PDF 490
+- [6.5.7.4 · Columns](../records/e8/e810a31d2fec7d275ac33d788d0ec1b433cc6b99216f363052597acfa6c2d7b0.json) · PDF 490
+- [6.5.7.4.1 · Determination of the moment of inertia of columns at any cross section](../records/2d/2d117123e4a37985acae2558ede6dd80c1f8e4d85efabc586f23d9e464559f2b.json) · PDF 490
+- [6.5.7.4.2 · Variation in moment of inertia along axis of columns shall be taken into](../records/e1/e13f95869b3d646ce8d74ed78df9fa5929f9a0e3a7134142b5335a846cc9e171.json) · PDF 490
+- [6.5.7.4.3 · Moment of inertia of columns from top to bottom of the slab-beam at a](../records/ae/ae1f4bae4f449342ec26d3c7945a2087da7d4087a9aff377fd812b42a01250fe.json) · PDF 490
+- [6.5.7.5 · Torsional members](../records/61/6139c53ee050699afacd882df3e7f7854d56f1a5844a231cfaf59833c9ca63ac.json) · PDF 490
+- [6.5.7.5.1 · Torsional members (see Sec 6.5.7.2.3) shall be assumed to have a](../records/3c/3ce2ced885e6259defd2f6552a2872a3a0c216ec16a4804c2527cd15c023b421.json) · PDF 491
+- [6.5.7.5.2 · Where beams frame into columns in the direction of the span for which](../records/b6/b6de38b54aca2e390926324cf9481f40d8ab52f25c14810330fe4ed1633ecdb4.json) · PDF 491
+- [6.5.7.5.3 · StiffnessK of the torsional members shall be calculated by the](../records/1b/1b5ff06956388c617125f9247b45ec95a04c8759e6bea3d19f1d47277a98042c.json) · PDF 491
+- [6.5.7.6 · Arrangement of live load](../records/8d/8d8d1774f92368bd1785032dfe982fbdbfb167bde7d8401a2ae4d0f224455455.json) · PDF 492
+- [6.5.7.6.1 · When the loading pattern is known, the equivalent frame shall be](../records/bd/bd95cd15f5862c0183f09e4509d31700a18e6b3ca04e5bae555412ef5bc6ed82.json) · PDF 492
+- [6.5.7.6.2 · When the unfactored live load is variable but does not exceed three-](../records/29/292437e41fe9e2335c80260e42b4e253116c9e32e9eda911c844c75e4ec69b8a.json) · PDF 492
+- [6.5.7.6.3 · For loading conditions other than those defined in Sec 6.5.7.6.2, it shall](../records/fd/fd4d9f76771adf917066fb56bf6859b947210428732d33d38a45ffd7bc21c720.json) · PDF 493
+- [6.5.7.6.4 · Factored moments shall be taken not less than those occurring with full](../records/14/14e7ec326fa39e29cd9b1ad634f7ef7b6fddfcfa730d519948dfcd0102824c04.json) · PDF 493
+- [6.5.7.7 · Factored moments](../records/94/94b78c5b216ae4b72b8af2a758a83455793db841c8a36ac1fa194a9f00f0ab05.json) · PDF 493
+- [6.5.7.7.1 · At interior supports, the critical section for negative factored moment](../records/76/769545f57870c76c86e578fc2ef9d0bd50bd11b0aeb7f758a2f62186a5d7203b.json) · PDF 493
+- [6.5.7.7.2 · At exterior supports with brackets or capitals, the critical section for](../records/86/86b1094e33cd0e9a91a78eb187c9e65af492c96d153b72a175703c0cba3721d6.json) · PDF 493
+- [6.5.7.7.3 · Circular or regular polygon-shaped supports shall be treated as square](../records/1b/1ba97c6f82116644b06ecb8f9e3e96ae957d4b21cff3684154f1b5c521a03024.json) · PDF 493
+- [6.5.7.7.4 · Where slab systems within limitations of Sec 6.5.6.1 are analyzed by](../records/d4/d476ef88da2338f08a6897a7c6aa3b0207a0ad31072e69271a470ebe529692fc.json) · PDF 493
+- [6.5.7.7.5 · Distribution of moments at critical sections across the slab-beam strip of](../records/90/90e4f528608767cf4327cdddc6b7ae51a0a6f8c9bd4a366debede6942d248ae9.json) · PDF 493
+- [6.5.8 · Alternative Design of Two-Way Edge-Supported Slabs](../records/df/dfcf0ea16cd308bb89bb48687a2e709cda67eef2b75414651ca5568328411d61.json) · PDF 493

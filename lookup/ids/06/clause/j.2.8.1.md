@@ -1,0 +1,1 @@
+- [At any section of a beam or one-way slab, except as provided in Sec J.2.8.2 and](../../../records/05/05b8edd1cfbd8fdf1d6816f9c5917fe3d7b4783a835a519feb37828bbaef585f.json) · PDF 1244

@@ -1,0 +1,199 @@
+{
+  "label": "Figure 6.M.6",
+  "pdf_page": 1311,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/27/p1311.webp",
+  "radius_ratio_R1_R2": 1.05,
+  "width_depth_ratio": 5,
+  "columns": [
+    "plan angle β degrees",
+    "coefficient"
+  ],
+  "curves": {
+    "k2, 20°": [
+      [
+        90,
+        0.46
+      ],
+      [
+        135,
+        0.93
+      ],
+      [
+        180,
+        1.32
+      ],
+      [
+        225,
+        1.62
+      ],
+      [
+        270,
+        1.87
+      ],
+      [
+        315,
+        2.11
+      ],
+      [
+        360,
+        2.34
+      ]
+    ],
+    "k2, 25°": [
+      [
+        90,
+        0.46
+      ],
+      [
+        135,
+        0.85
+      ],
+      [
+        180,
+        1.14
+      ],
+      [
+        225,
+        1.38
+      ],
+      [
+        270,
+        1.58
+      ],
+      [
+        315,
+        1.76
+      ],
+      [
+        360,
+        1.95
+      ]
+    ],
+    "k2, 30°": [
+      [
+        90,
+        0.46
+      ],
+      [
+        135,
+        0.78
+      ],
+      [
+        180,
+        1
+      ],
+      [
+        225,
+        1.18
+      ],
+      [
+        270,
+        1.35
+      ],
+      [
+        315,
+        1.51
+      ],
+      [
+        360,
+        1.7
+      ]
+    ],
+    "k1, shown trace": [
+      [
+        90,
+        0.06
+      ],
+      [
+        135,
+        0.05
+      ],
+      [
+        180,
+        0.02
+      ],
+      [
+        225,
+        -0.04
+      ],
+      [
+        270,
+        -0.17
+      ],
+      [
+        315,
+        -0.34
+      ],
+      [
+        360,
+        -0.55
+      ]
+    ],
+    "k3, 30°": [
+      [
+        90,
+        -0.12
+      ],
+      [
+        135,
+        -0.16
+      ],
+      [
+        180,
+        -0.2
+      ],
+      [
+        225,
+        -0.28
+      ],
+      [
+        270,
+        -0.51
+      ],
+      [
+        315,
+        -0.95
+      ],
+      [
+        360,
+        -1.49
+      ]
+    ],
+    "k3, 20°": [
+      [
+        90,
+        -0.16
+      ],
+      [
+        135,
+        -0.25
+      ],
+      [
+        180,
+        -0.31
+      ],
+      [
+        225,
+        -0.38
+      ],
+      [
+        270,
+        -0.57
+      ],
+      [
+        315,
+        -0.98
+      ],
+      [
+        360,
+        -1.44
+      ]
+    ]
+  },
+  "notes": [
+    "The angle in the curve label is the helix slope φ. Where the chart shows coincident or unlabeled traces, no extra curve label is inferred.",
+    "Values are approximate graphical readings. The accompanying text permits interpolation at intermediate R1/R2 and b/h."
+  ],
+  "verification": "Compared the printed trend family, each visible branch and its full span at seven plan-angle stations. Mapped the two ratio parameters to the figure caption."
+}

@@ -1,0 +1,36 @@
+- [8.2.17.3 · Heads shall not be considered effective in developing bars in](../records/c6/c6bf8acfb9b00bd2a54c565337f75b0f71fb26aa576e9a9b1cdf188f95b134e3.json) · PDF 619
+- [8.2.17.4 · Any mechanical attachment or device capable of developing (cid:6)(cid:8) of](../records/1d/1d577f8090ceaba0ae895443afb598f9e148122de6af21402ad6d6c84f417dfa.json) · PDF 619
+- [8.2.18 · Development of Welded Deformed Wire Reinforcement in Tension](../records/d5/d5f9f765c50de21d117f97990b5a8713daa18e61d4c0f051596ad857eb841694.json) · PDF 620
+- [8.2.18.1 · Development length for welded deformed wire reinforcement in](../records/63/63c8f801610272a1ae9adf9db6bb43eb729d6974676c1974977c3c76cd33d6ea.json) · PDF 620
+- [8.2.18.2 · For welded deformed wire reinforcement with at least one cross wire](../records/67/677b70e20530fd10c0169d9d10d0d6480cecbdcf3105cb75960ba0db87ffd94d.json) · PDF 620
+- [8.2.18.3 · For welded deformed wire reinforcement with no cross wires within](../records/4d/4d0c4eb2d44e466e2ca2dded924fdeb049991e1f7ea6b65a21fe0f574f5ca972.json) · PDF 620
+- [8.2.18.4 · Where any plain wires, or deformed wires larger than ASTM D 31, are](../records/92/92d979f19e1be9b6f85031095fe2ec1fcca6e45473ca1c5345db66f77b591948.json) · PDF 620
+- [8.2.19 · Development of Welded Plain Wire Reinforcement in Tension](../records/93/93f92f18c36af073c4af08b774fb9b9a7ee807d7d0e29355c3271e482b6e2089.json) · PDF 620
+- [8.2.20 · Splices of Welded Deformed Wire Reinforcement in Tension](../records/a2/a27181353798f2cb320b6e84f767107cad64b5b1825e1459bb0dabd1155a40ff.json) · PDF 620
+- [8.2.20.1 · Minimum lap splice length of welded deformed wire reinforcement](../records/e6/e6141114387a30cb6ac54df22e4d41b313eb262d082815b65b4743c9e205ab0d.json) · PDF 620
+- [8.2.20.2 · Lap splices of welded deformed wire reinforcement, with no cross](../records/5e/5e3b81763476dd13de35667ffd89556240d88f6c469acb0b1e1f74036fd667bf.json) · PDF 621
+- [8.2.20.3 · Where any plain wires, or deformed wires larger than ASTM MD200,](../records/c1/c18507fdadaf8151355883750121691a371203d35dfaf847ce9448f3a89b1571.json) · PDF 621
+- [8.2.21 · Splices of Welded Plain Wire Reinforcement in Tension](../records/43/43484b7c34c40155e24834ce749b54780f4b7f22dc7e8c98a39d73683e0081d7.json) · PDF 621
+- [8.2.21.1 · Where -(cid:4) provided is less than twice that required by analysis at](../records/4c/4ca6c68e16d00617d3f89a7a669ded85b901efe42ca5bf42b5f683a4875c5d9f.json) · PDF 621
+- [8.2.21.2 · Where -(cid:4) provided is at least twice that required by analysis at splice](../records/3f/3fce0bbe8c55777da68a3b489fea07caeac00693976a8e0a6018b82b9ebed072.json) · PDF 621
+- [8.3 · Earthquake-Resistant Design Provisions](../records/a7/a7cf316b99df67d92490e7029ff642d2133c046fc92d62cde26e318a955ace7b.json) · PDF 621
+- [8.3.1 · Scope](../records/29/2944f8a2a29e1d3c1a735ae505193c72c0e71ad6b31b718cbb60ef1e6f6d57b5.json) · PDF 621
+- [8.3.2 · Provisions](../records/4b/4b611b760f7b3071303d55a4e6df30ff5d8d14c74b6ad75d7921310722536753.json) · PDF 621
+- [8.3.3 · General Requirements](../records/0e/0e1486d00d2f6a4a6a2b10fa7a1c809a6feff0966e05229f38aa42369eddd9ee.json) · PDF 622
+- [8.3.3.1 · Analysis and proportioning of structural members](../records/01/01e940af4a8489954019737162cd649a206f411821081a57e9f5405f38c450c3.json) · PDF 622
+- [8.3.3.2 · Strength reduction factors](../records/60/60220ea3bedebae850da7f6f09807c78c68fcf859899ebaec5737abf76733c39.json) · PDF 622
+- [8.3.3.3 · Concrete in special moment frames and special structural walls](../records/48/48a8e2046ebdd93c5dd3c0c6a14acce4800a2a86c558231cda516a40577d7a0e.json) · PDF 622
+- [8.3.3.4 · Reinforcement in special moment frames and special structural walls](../records/38/38ddd1ea31ba445b516bac7207f129494668481f980d19a6b5368826ccd9fff0.json) · PDF 622
+- [8.3.3.5 · Welding](../records/40/4093b464fa43b095b00f19aeaaa3e99cc9702d417ca1fdb7fc6d2fcb9045ab32.json) · PDF 623
+- [8.3.4 · Flexural Members of Special Moment Frames](../records/23/234231c16668577c9a5d7725200f05310c78e4a8839d794fe24a675ca22cfb69.json) · PDF 623
+- [8.3.4.1 · Scope](../records/7a/7a74ed2357856f205c20f94212748e4aced17b1ef57256e977f57263918841c3.json) · PDF 623
+- [8.3.4.2 · Longitudinal reinforcement](../records/2c/2c400d7baeb60a06918e2a832c4db619d0fd16d317f1342b2aebf434cc9c9d85.json) · PDF 624
+- [8.3.4.3 · Transverse reinforcement](../records/0e/0e27ebf42e663f186076d72b183fe7d0cf197c1f28c410d204fdaad96517606d.json) · PDF 626
+- [8.3.5 · Special Moment Frame Members Subjected to Bending and Axial Load](../records/a1/a108583224cbdc759e247bf0b9f2a8bbc6fbcbaf0b584982886bed88ef10c555.json) · PDF 628
+- [8.3.5.1 · Scope](../records/92/922cc035d6c3ba31bff2c846e9335ffbf4702bec77ca7d53c9dfa33731df78d8.json) · PDF 628
+- [8.3.5.2 · Minimum flexural strength of columns](../records/19/195aaf16ab835d1e7dc155d1125288f59c0915506941add9448df0b506d92efb.json) · PDF 629
+- [8.3.5.3 · Longitudinal reinforcement](../records/43/4300b31e2533e56b668e020764af6f56dcb103196146a931448e3ccb542a25f0.json) · PDF 629
+- [8.3.5.4 · Transverse reinforcement](../records/79/7956a8bb5adafb8a781db1a65a0e86adac7827495d094b20a6a629265b71d4bb.json) · PDF 630
+- [8.3.6 · Special Structural Walls and Coupling Beams](../records/2a/2a0183bc4226cb05a8a1dfa0f665f1b6e6c93076513d19b41deba2fb227a313b.json) · PDF 633
+- [8.3.6.1 · Scope: Requirements of Sec 8.3.6 apply to special structural walls and](../records/27/279bf53c03fe9151f030c79faa91896f2112816967dd298d8822a22604b7c119.json) · PDF 633
+- [8.3.6.2 · Reinforcement](../records/a7/a738d471d0c67044a1111555542a29a730dc8f68460d6b5261489b6290812105.json) · PDF 633

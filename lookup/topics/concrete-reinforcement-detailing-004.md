@@ -1,0 +1,42 @@
+# concrete-reinforcement-detailing
+
+- [Development of Flexural Reinforcement - General](../records/52/52ddd8e276619b6d153c1309e765d68c7761c4937d0eef26f573b41d85f4c65a.json) · `bnbc:2020:p06:chapter:8:clause:8.2.7`
+- [Development of headed and mechanically anchored deformed bars in](../records/06/06d0fc023cda927cf9ce3acd94a9d854bcbe4e63947f80e313d568d3b4686ecd.json) · `bnbc:2020:p06:chapter:8:clause:8.2.17`
+- [Development of Negative Moment Reinforcement](../records/06/06e6c5a76331102fd88f87cb0ef5e72b959879996e1d7ec6a56451d12e7e1fac.json) · `bnbc:2020:p06:chapter:8:clause:8.2.9`
+- [Development of Plain Bars](../records/6b/6bafe97a92c5f6346c6fe4699e7777e0cb6c2ef6874643f21844a0127d149afa.json) · `bnbc:2020:p06:chapter:8:clause:8.2.11`
+- [Development of Positive Moment Reinforcement](../records/e3/e32c0116fc0664e4194cc1bec1854f1cb8593cb468cc2385ce89b6f7c43cfd83.json) · `bnbc:2020:p06:chapter:8:clause:8.2.8`
+- [Development of Reinforcement - General](../records/fd/fd494b69149883ad87244e85fa92b41e9bcfeeb97934d4bfa152492b62050ed4.json) · `bnbc:2020:p06:chapter:8:clause:8.2.1`
+- [Development of Shear Reinforcement](../records/94/946fdd29494c95c22ee52672ff1d12cc43d4c4c7a4f89645fd35c70e2fbd1ed5.json) · `bnbc:2020:p06:chapter:8:clause:8.2.10`
+- [Development of Standard Hooks in Tension](../records/f7/f7b7b8e425ce4183b4905f320cce1f7c46cdb5483f99d2bd2d81c2974fc8c7ff.json) · `bnbc:2020:p06:chapter:8:clause:8.2.6`
+- [Development of Welded Deformed Wire Reinforcement in Tension](../records/d5/d5f9f765c50de21d117f97990b5a8713daa18e61d4c0f051596ad857eb841694.json) · `bnbc:2020:p06:chapter:8:clause:8.2.18`
+- [Development of Welded Plain Wire Reinforcement in Tension](../records/93/93f92f18c36af073c4af08b774fb9b9a7ee807d7d0e29355c3271e482b6e2089.json) · `bnbc:2020:p06:chapter:8:clause:8.2.19`
+- [Discontinuous walls: Columns supporting discontinuous structural](../records/8d/8d9f6848d2b20e6772bad7fca8ddec308674a6ec626cb67719503c65d6fa64d0.json) · `bnbc:2020:p06:chapter:8:clause:8.3.6.10`
+- [Each bend in the continuous portion of a simple U-stirrup or multiple](../records/16/161743f8530963c5c4a9e5aae2ca3b14299b88a172b1fccbc79b74a5ff3f22c0.json) · `bnbc:2020:p06:chapter:8:clause:8.2.10.3`
+- [Enclosure shall be provided for splices of continuing reinforcement](../records/1d/1dbc3f54db13973fe769a9d431522aac7b7c107ce124826655988d2af590dc0d.json) · `bnbc:2020:p06:chapter:8:clause:8.1.13.1`
+- [End bearing splices](../records/7b/7ba6e96436edcab91f1c581d360ba812e7a39ef93a9bce39eacabc5b038d188e.json) · `bnbc:2020:p06:chapter:8:clause:8.2.14.4`
+- [End bearing splices in columns: End bearing splices complying with](../records/5f/5fed8a49f4267ada43f93fdf2dba03a01762e0e7e833fc70ca53407e63411aba.json) · `bnbc:2020:p06:chapter:8:clause:8.2.15.4`
+- [Excess Reinforcement: Development length may be reduced by the](../records/2e/2e30217e24104dcd6c9eea2fc6b995780162c468f8bf4d2647a3c364c5384c92.json) · `bnbc:2020:p06:chapter:8:clause:8.2.3.5`
+- [Exposure Condition and Cover to Reinforcement](../records/03/036b85c0d4aaf849856d81da414041c994daabec211f0fce67662e57dabe2567.json) · `bnbc:2020:p06:chapter:8:clause:8.1.7`
+- [External concrete or internal closed ties, spirals, or stirrups shall be](../records/fd/fdf53c5db242717f5138d13f57b8b9246bf653798b6ecd0dbce6c2707c0285c8.json) · `bnbc:2020:p06:chapter:8:clause:8.1.13.2`
+- [Flexural Members of Special Moment Frames](../records/23/234231c16668577c9a5d7725200f05310c78e4a8839d794fe24a675ca22cfb69.json) · `bnbc:2020:p06:chapter:8:clause:8.3.4`
+- [For bars being developed by a standard hook at discontinuous ends of](../records/bd/bd0d8bfc46d4655127f60fb69fa733a7bcb2b43c1c274c2a8b76014f07c8e0e6.json) · `bnbc:2020:p06:chapter:8:clause:8.2.6.4`
+- [For compression members, the clear distance between longitudinal](../records/ba/baa5f7b89bc0add3a23b7ff2dd186fb9d60d5e3a6ba3dba6e55abe65c9ecbef4.json) · `bnbc:2020:p06:chapter:8:clause:8.1.6.3`
+- [For concrete cast against and permanently exposed to earth, minimum](../records/96/96ad2bb33a0ddc9ea8f77f6cbec87b9c01abac5c7ef81187b7da3ff801a3b1c8.json) · `bnbc:2020:p06:chapter:8:clause:8.1.7.4`
+- [For deformed bars and deformed wire, ‡w(cid:2) shall be taken as the larger](../records/df/dfd99cea8d20bde31c835f6bc50f1508e190b316f684709976b40b3d75d3567b.json) · `bnbc:2020:p06:chapter:8:clause:8.2.4.2`
+- [For deformed bars or deformed wire, ‡w shall be](../records/04/04f0a14f28ce70bf913b4d109c01ea9dd6cddc7b7c9f69ffbcb7bc85ba49af39.json) · `bnbc:2020:p06:chapter:8:clause:8.2.3.3`
+- [For deformed bars or deformed wire, ‡w shall be as follows:](../records/e6/e6803ef6415e2c6513915e5c9c4eb84238f2da1cf033073ea535705be3656e33.json) · `bnbc:2020:p06:chapter:8:clause:8.2.3.2`
+- [For deformed bars, ‡wZ shall be ².qî](../records/da/dabfc32b1c393556dfeb8c043d678e202e5fdee64be6de02649d500fc7aadf3c.json) · `bnbc:2020:p06:chapter:8:clause:8.2.6.2`
+- [For determining the appropriate spacing and cover values in Sec](../records/68/68bdead0199d28f06648c719946fc3402148cae8e33291d25a7065d37d29c54f.json) · `bnbc:2020:p06:chapter:8:clause:8.2.5.2`
+- [For headed deformed bars, development length in tension ‡w(cid:5) shall be](../records/84/84adb064503f7799a621706dfd91b587d40d3c861aa44a51cfbd49f59cf98b67.json) · `bnbc:2020:p06:chapter:8:clause:8.2.17.2`
+- [For temperature steel, maximum spacing shall not exceed 5 times the](../records/4b/4ba3deb1aa2cd77e00ad90361a523d89883c6e0437a605827bed1dbfbb6a8341.json) · `bnbc:2020:p06:chapter:8:clause:8.1.6.7`
+- [For two-way slabs, maximum spacing of bars shall not exceed twice](../records/8b/8b5bb29381c01bc369b5569ec52974b655095cde7c4651e73f1de633ae79163f.json) · `bnbc:2020:p06:chapter:8:clause:8.1.6.6`
+- [For welded deformed wire reinforcement with at least one cross wire](../records/67/677b70e20530fd10c0169d9d10d0d6480cecbdcf3105cb75960ba0db87ffd94d.json) · `bnbc:2020:p06:chapter:8:clause:8.2.18.2`
+- [For welded deformed wire reinforcement with no cross wires within](../records/4d/4d0c4eb2d44e466e2ca2dded924fdeb049991e1f7ea6b65a21fe0f574f5ca972.json) · `bnbc:2020:p06:chapter:8:clause:8.2.18.3`
+- [Future Extension: Exposed reinforcement, inserts, and plates intended](../records/cc/ccf7c122da91c36374673fa4965c831b27a027de2aa543b720437304a6ca6fdc.json) · `bnbc:2020:p06:chapter:8:clause:8.1.7.6`
+- [General Requirements](../records/0e/0e1486d00d2f6a4a6a2b10fa7a1c809a6feff0966e05229f38aa42369eddd9ee.json) · `bnbc:2020:p06:chapter:8:clause:8.3.3`
+- [General requirements](../records/ed/edbbd8a5584da1a36a30a86055fa9cfad5dd2024e1e90396001b7320cd34f618.json) · `bnbc:2020:p06:chapter:8:clause:8.3.7.1`
+- [Grade beams and slabs-on-ground](../records/b1/b17440a9e1121ca5ef107666fa995a0ae22321b5c3b095d04a7b80425a94630f.json) · `bnbc:2020:p06:chapter:8:clause:8.3.11.3`
+- [Heads shall not be considered effective in developing bars in](../records/c6/c6bf8acfb9b00bd2a54c565337f75b0f71fb26aa576e9a9b1cdf188f95b134e3.json) · `bnbc:2020:p06:chapter:8:clause:8.2.17.3`
+- [Hooks shall not be considered effective in developing bars in](../records/48/48285d3d499bc515cfe1ec557c0423a7de8c8e3dc3d0fbb31221592b7e634bd3.json) · `bnbc:2020:p06:chapter:8:clause:8.2.6.5`
+- [If extended into the region of tension, longitudinal bars bent to act as](../records/18/18a924de8611100ddd9843bcf42e1e49e3f3aac1be4a72f8dfb292c36e625043.json) · `bnbc:2020:p06:chapter:8:clause:8.2.10.4`
+- [In the detailing of reinforcement and connections, members of a](../records/a0/a03ff4ad71205257b7afe680d8d65308ae7a296236d7ab9592dd60a9d5df5105.json) · `bnbc:2020:p06:chapter:8:clause:8.1.12.1`

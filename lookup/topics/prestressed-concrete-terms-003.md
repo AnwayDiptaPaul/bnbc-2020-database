@@ -1,0 +1,22 @@
+# prestressed-concrete-terms
+
+- [RESTORABILITY](../records/33/33c0e8e8d8eeeb084c6a3778e0b7151e12afcffe05e6864b6f41cfb98af0dbbd.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:restorability:pdf-0665-line-0011`
+- [ROBUSTNESS](../records/57/574eb6b0d81151a9d78f599e37b7d71d8111c9f042088fbeefe569de08b660e5.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:robustness:pdf-0665-line-0016`
+- [SAFETY](../records/f2/f24f94449b1f49e41654cdb5ff578cc8b9f3b5307067a97b563eb1ce0458de15.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:safety:pdf-0665-line-0021`
+- [SERVICE LIFE](../records/78/78772f2629ed1aca8ef64940f3ed94dd5a3a5703d0013416db93f1dfda8b3050.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:service-life:pdf-0665-line-0025`
+- [SERVICEABILITY](../records/61/61295589db54edce820e9317e19c3598346345cb9bf0e257b8cd38ace8ef9d79.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:serviceability:pdf-0665-line-0028`
+- [SETTLEMENT OF CONCRETE](../records/7c/7c0878e171ffa4e5e94626a34402422fef0f4dafa76cc7c14097cb70f7110da8.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:settlement-of-concrete:pdf-0665-line-0032`
+- [SHRINKAGE LOSS](../records/e3/e353136438123143c8eef9c14a0959c304feb62d7cca0b2165da671b49de50b2.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:shrinkage-loss:pdf-0664-line-0033`
+- [SPECIAL CONCRETE](../records/ee/ee705a544571484f4df29f22df679d7c0ad725dfef3724d77e8069da3ae56938.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:special-concrete:pdf-0665-line-0035`
+- [STIFF AND FLEXIBLE STRUCURES](../records/d1/d1daf51a0cf8e3ddab6d5794b2dbd093fb6b808513d8ac5b6456c7e9dee3f207.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:stiff-and-flexible-strucures:pdf-0665-line-0039`
+- [STRENGTHENING](../records/5c/5c44cbfde3d837cd30f26d1f8c4b08af677d580e1d0c8ee843af6f564b23d3a9.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:strengthening:pdf-0665-line-0043`
+- [STRESS AT TRANSFER](../records/07/07fd2e4a8a801ca1397765b5b4d374a0ebfeae30cf96fed8439ad4ddb41ade46.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:stress-at-transfer:pdf-0666-line-0002`
+- [TEMPERATURE CRACKING](../records/b9/b93be3c8b1029093247c4dc82dde2b5aa26b8ca608c802113a42f052b8e63d2c.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:temperature-cracking:pdf-0666-line-0005`
+- [TENDON](../records/15/15a771eba668bbca670c3711bdb89b6bb49bbf983ac0efce9443a1017b0c7433.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:tendon:pdf-0666-line-0007`
+- [THRESHOLD LEVEL OF PERFORMANCE](../records/89/8942e2ebe7e00a889e932e998a1189ad4e61f61a115e939904f7387cf9c6dfec.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:threshold-level-of-performance:pdf-0666-line-0010`
+- [TRANSFER](../records/b9/b900339729918adc252a211939abffbd50c05c67ff385d40811acdcabb37fa93.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:transfer:pdf-0666-line-0013`
+- [TRANSFER LENGTH](../records/4f/4f46ec9ae9d271239a7fd7e0f2db65cabb9ffe1c857f29086ecefde782052088.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:transfer-length:pdf-0666-line-0015`
+- [ULTIMATE LIMIT STATE](../records/9e/9e15eb3e07ce4ab560fa9610144d302e319889f9a74b4d6fd6025cdd65bbf577.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:ultimate-limit-state:pdf-0666-line-0018`
+- [VARIABLE ACTION](../records/d8/d89669a0873450a52ab6ccdf01f548d9362853d2af5a557d51cba9311821bf59.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:variable-action:pdf-0666-line-0020`
+- [WOBBLE FRICTION](../records/92/92e307ae46b781a4e912c21c218b687f3e8198bbb825efa638104f838ed62b7c.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:wobble-friction:pdf-0666-line-0024`
+- [WORKABILITY](../records/45/453a879bb0afd07ab89ffe29f2e0799a5a285a02df091991b9b14eda08b56722.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:workability:pdf-0666-line-0026`

@@ -1,0 +1,1 @@
+- [Orange B 46 · Yarn production or spinning mill](../../../records/19/191cf6697ff85eb2a10cfba100a07007d1b06fc32bb5bf6fc51fef5fbd084d11.json) · PDF 477

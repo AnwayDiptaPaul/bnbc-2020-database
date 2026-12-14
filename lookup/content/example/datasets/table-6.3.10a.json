@@ -1,0 +1,46 @@
+{
+  "label": "Table 6.3.10a",
+  "pdf_page": 283,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/06/p0283.webp",
+  "columns": [
+    "structure",
+    "life in years",
+    "probability of failure as exponent of 10",
+    "good",
+    "normal",
+    "poor",
+    "very poor"
+  ],
+  "rows": [
+    [
+      "Monument",
+      "> 100",
+      -5,
+      2.3,
+      3.0,
+      3.5,
+      4.0
+    ],
+    [
+      "Permanent",
+      "25 -100",
+      -4,
+      2.0,
+      2.5,
+      2.8,
+      3.0
+    ],
+    [
+      "Temporary",
+      "< 25",
+      -3,
+      1.4,
+      2.0,
+      2.3,
+      2.8
+    ]
+  ],
+  "scope": "Design factors for upward and downward load in the driven precast pile discussion in §3.10.1.18. Read the accompanying overall and partial factor provisions and construction-control table before applying.",
+  "verification": "Read the printed superscripts and four control columns and reconciled each row with the PDF text."
+}

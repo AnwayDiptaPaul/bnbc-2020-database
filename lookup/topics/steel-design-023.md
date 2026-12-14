@@ -1,0 +1,42 @@
+# steel-design
+
+- [Members under Torsion and Combined Torsion, Flexure, Shear and/or](../records/f3/f3922f9dcaf796fab407c48689e96f7b74c7d885ef1a8015366bf89a8863fa86.json) · `bnbc:2020:p06:chapter:10:clause:10.8.3`
+- [Members with Slender Elements](../records/6d/6db7408b5e0a3f5b1cd73e349efea267faf21895863bca38d7f74dd8d63d1714.json) · `bnbc:2020:p06:chapter:10:clause:10.5.7`
+- [Members with Unstiffened or Stiffened Webs](../records/3e/3e78d221a795512be99b41de3b4b09df51ec9fa00f752baad5a68fa110d3a990.json) · `bnbc:2020:p06:chapter:10:clause:10.7.2`
+- [Methods of analysis](../records/90/9080dd2e6d3d52493e347a1a5b5ff002533ad72250604c6689930bbcd7361d25.json) · `bnbc:2020:p06:chapter:10:clause:10.18.2.4.3`
+- [Methods of second-order analysis](../records/0d/0dc653aa3d2c58362d30e1ccd6bff96e96192cd3cf9cacbf412f390db6cb442e.json) · `bnbc:2020:p06:chapter:10:clause:10.3.2.1`
+- [Mill materials](../records/e6/e622aa293a54f7e8484db5330c12592a49c6aaae8f569eeb5cabb562e32aaab0.json) · `bnbc:2020:p06:chapter:10:clause:10.13.3.1`
+- [Minimum edge distance](../records/ad/ad7376aa603ee92b916642fab6642ab2a19cf44fb33a51558ee5a3ea9def5189.json) · `bnbc:2020:p06:chapter:10:clause:10.10.3.4`
+- [Minimum spacing](../records/77/7706be5bb5d7165f079a474f0553c4f1ec78696c849b4ead55fe32e26379b0bb.json) · `bnbc:2020:p06:chapter:10:clause:10.10.3.3`
+- [Mixed weld metal](../records/9b/9b5fe792b085b91395afa2b5020331ea5813bb6307c23eabf2ec3ea72a92ab61.json) · `bnbc:2020:p06:chapter:10:clause:10.10.2.7`
+- [Moment connection](../records/47/478abd8398c0a774af1140185185f0b6fae2ba2ee213a743de171db8d85e25de.json) · `bnbc:2020:p06:chapter:10:clause:10.10.1.3`
+- [Moment connection](../records/bd/bd4b8f2d3b061a79bdef11120da56352c31dece5aced7a631fe03bd6dbefdf53.json) · `bnbc:2020:p06:chapter:10:clause:10.2.3.6.2`
+- [Moment frame systems](../records/db/db86873973b64dfada5e7caa89256884113203fc2527fb5727b50566fa9861fa.json) · `bnbc:2020:p06:chapter:10:clause:10.3.1.2.2`
+- [Moment frames](../records/fe/fe44904ea941bb794e77b77c5214b4cb5418577eedffafc999f9f80204cf391a.json) · `bnbc:2020:p06:chapter:10:clause:10.15.5.2`
+- [Moment Redistribution](../records/fc/fc09808b21559ff9ce98d5dc6ec7dfbb640e8e6e0334f4b35a38ca579a6ac2a0.json) · `bnbc:2020:p06:chapter:10:clause:10.15.3`
+- [Net area](../records/bf/bff2370cd1b3bc264f46ddf37e3a4e77314aac403812c17ecdb10eb52b420956.json) · `bnbc:2020:p06:chapter:10:clause:10.2.3.13.2`
+- [Net area](../records/5a/5a1b35482ff922ceadc00c92aab09338dda74322d503cb522e4b52ed306312a1.json) · `bnbc:2020:p06:chapter:10:clause:10.4.3.2`
+- [Nodal bracing](../records/af/afd5baec18dd6fd1bbc635d9783a1e1841566a629ba296b89947b7bea58d5495.json) · `bnbc:2020:p06:chapter:10:clause:10.19.2.2`
+- [Nominal shear strength](../records/10/10bba166e20bea55aba332ccb1458e9c8e0e753184a963c175e0006da6d64f75.json) · `bnbc:2020:p06:chapter:10:clause:10.7.2.1`
+- [Nominal shear strength with tension field action](../records/fd/fda07ab1dfb1c0f27d85d1c49c04537f8166beeba218ee61629f94b4da55e724.json) · `bnbc:2020:p06:chapter:10:clause:10.7.3.2`
+- [Nominal strength](../records/94/9452467f90b25d3b940a1e962c0f6e0032dbf741005832fc3d5fe24310e18897.json) · `bnbc:2020:p06:chapter:10:clause:10.20.4.2`
+- [Non-structural elements](../records/16/16546c4385588e5359abdbf54bb29f2825b7bcff382100525ba9a152332ba0f3.json) · `bnbc:2020:p06:chapter:10:clause:10.13.1.2.2`
+- [Notation and definitions](../records/6f/6f856227b0a2484ff484082a4005438b0c3f7c5432a59ba0755f02fa456e6196.json) · `bnbc:2020:p06:chapter:10:clause:10.11.1.1`
+- [Notation and Definitions](../records/5a/5a857bc7ea2ebed13fd357027d38c9a18ee99553d8af42e79c7a5bb3ee91390b.json) · `bnbc:2020:p06:chapter:10:clause:10.11.2.1`
+- [Notation and definitions](../records/bf/bfc1aacf9ce5c1219c8bd97fe6f26aa9f24d8d69e1cabdce0f02b241bc4cce8e.json) · `bnbc:2020:p06:chapter:10:clause:10.11.3.1`
+- [Notional Loads](../records/09/099b9ca031f47b00ef299ad93e731a9577d3c59eca9539c3e97d70d138a3ff9c.json) · `bnbc:2020:p06:chapter:10:clause:10.14.2`
+- [numbered asset context · bnbc:2020:p06:table:6.10.1](../records/e4/e46aada8d639f3319516fc0a5a92dd1118d2131ca2c7170cc8e6689d6330d6be.json) · `grids:bnbc:2020:p06:table:6.10.1`
+- [numbered asset context · bnbc:2020:p06:table:6.10.14a](../records/d6/d62e2f116fd2ec78be450c8dc7fe449fa3b17ef3ab35b1609a4532cc185041e7.json) · `grids:bnbc:2020:p06:table:6.10.14a`
+- [numbered asset context · bnbc:2020:p06:table:6.10.15](../records/f5/f5f019eed962e96755d5d8e879f6c8668a66d9d835da1f90b02a5504483319f4.json) · `grids:bnbc:2020:p06:table:6.10.15`
+- [numbered asset context · bnbc:2020:p06:table:6.10.2](../records/d2/d20ddc5bc649c58b083d4357576385e8cb501955f76c0de2c2f0bafb909a06f8.json) · `grids:bnbc:2020:p06:table:6.10.2`
+- [numbered asset context · bnbc:2020:p06:table:6.10.3](../records/92/92737f3d7b85965993b8666ec2a0a6c76e9a309a18bf653c45a0a94c7d92f7a7.json) · `grids:bnbc:2020:p06:table:6.10.3`
+- [numbered asset context · bnbc:2020:p06:table:6.10.4](../records/85/854304632800f686b44fb2dff823b2c345a0948b3ae66f8716ea7f7197bf6d73.json) · `grids:bnbc:2020:p06:table:6.10.4`
+- [numbered asset context · bnbc:2020:p06:table:6.10.8](../records/ed/ed238a5fee5e42493e765757f930770110076f1d0073d736e60a7ddd3f492ac2.json) · `grids:bnbc:2020:p06:table:6.10.8`
+- [Openings in webs](../records/e3/e3b2a38742409df43e822582f44771c654ecf7e7851e8809fe7969a0914ce646.json) · `bnbc:2020:p06:chapter:10:clause:10.20.17.2.3`
+- [Ordinary Concentrically Braced Frames (OCBF)](../records/f8/f8c4104f7d8eedd68ab090209b459add13039cb1a53200a70daba5514eba5369.json) · `bnbc:2020:p06:chapter:10:clause:10.20.14`
+- [Ordinary Moment Frames (OMF)](../records/a0/a01a0f759b5dbe37212f0c8d1ff355272fde6d8b1afcb4de3b8ee19578572708.json) · `bnbc:2020:p06:chapter:10:clause:10.20.11`
+- [Other I-Shaped Members with Compact or Noncompact Webs Bent about](../records/55/55efd43a6f7c12fb774b59367aced5cf529e8f9fc42a9dd0a99054c7972dcfeb.json) · `bnbc:2020:p06:chapter:10:clause:10.6.4`
+- [Owner responsibility](../records/9f/9f6ccaeee3ecdddc44393b0e2e7a7c1032ba75c686aa96472d158b91e468d616.json) · `bnbc:2020:p06:chapter:10:clause:10.13.2.1`
+- [Painting information](../records/c4/c4786cebfd2fb52bf61f9a8f11bbbc230ac74ee129929e136171dc21f880c406.json) · `bnbc:2020:p06:chapter:10:clause:10.13.1.2.4`
+- [Panel aspect ratio](../records/3d/3de0de7704bf849109ee09c24cadfb4d912c29cca49d0a228fa7d07a8c5da9b6.json) · `bnbc:2020:p06:chapter:10:clause:10.20.17.2.2`
+- [Panel zone doubler plates](../records/11/115a9be289f02bb6c848aa79acb4118058b511f8efbea2135b96f76150bd5a36.json) · `bnbc:2020:p06:chapter:10:clause:10.20.9.3.3`

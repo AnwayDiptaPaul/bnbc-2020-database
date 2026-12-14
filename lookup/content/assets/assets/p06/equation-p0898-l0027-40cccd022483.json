@@ -1,0 +1,263 @@
+{
+  "bbox": [
+    444.36247,
+    451.3015,
+    486.07549,
+    461.2615
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 27,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.245:at:pdf-0898-line-0027",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.245",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.245",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 898,
+  "raw_line_sha256": "68e4128ca52894e190705f3f4aed64e4a2b7ad6dd489cbeb88c646694b23704d",
+  "raw_page": "raw/part-06/page-0898.json",
+  "raw_page_sha256": "e78d88b6b4d64a733e11872be74d8eb3c35d9da3b8f80adb352bd46428b9b969",
+  "raw_text": "(6.10.245)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99355,
+        352.4216,
+        484.84565,
+        362.3816
+      ],
+      "line": 22,
+      "text": "10.11.3.2.3 Branches with out-of-plane bending moments in T-, Y- and cross-connections"
+    },
+    {
+      "bbox": [
+        125.99475,
+        378.5816,
+        485.87741,
+        388.5416
+      ],
+      "line": 23,
+      "text": "The design strength, and the allowable strength, , shall be the lowest value"
+    },
+    {
+      "bbox": [
+        213.71976,
+        389.9906,
+        376.39373,
+        400.5506
+      ],
+      "line": 24,
+      "text": "ϕ(cid:23)(cid:11) (cid:23)(cid:11)/Ω"
+    },
+    {
+      "bbox": [
+        125.99276,
+        396.1016,
+        486.03254,
+        406.0616
+      ],
+      "line": 25,
+      "text": "obtained according to the limit states of chord plastification and shear yielding (punching)."
+    },
+    {
+      "bbox": [
+        125.9931,
+        421.4216,
+        290.0454,
+        431.3816
+      ],
+      "line": 26,
+      "text": "For the limit state of chord plastification,"
+    },
+    {
+      "bbox": [
+        444.36247,
+        451.3015,
+        486.07549,
+        461.2615
+      ],
+      "line": 27,
+      "text": "(6.10.245)"
+    },
+    {
+      "bbox": [
+        265.67919,
+        455.3738,
+        310.04784,
+        465.8138
+      ],
+      "line": 28,
+      "text": "(cid:21) ×.Ê"
+    },
+    {
+      "bbox": [
+        198.00002,
+        462.8737,
+        337.81429,
+        474.0338
+      ],
+      "line": 29,
+      "text": "(cid:23)(cid:11)sin = %(cid:18) (cid:30)(cid:2)È ÉI(cid:8)"
+    },
+    {
+      "bbox": [
+        230.04003,
+        467.3737,
+        320.15152,
+        479.55524
+      ],
+      "line": 30,
+      "text": "θ (cid:20)EÊ.Í(cid:20) :"
+    },
+    {
+      "bbox": [
+        241.19906,
+        482.9815,
+        375.4299,
+        492.9415
+      ],
+      "line": 31,
+      "text": "(LRFD) (ASD)"
+    },
+    {
+      "bbox": [
+        197.9994,
+        494.3905,
+        346.51916,
+        504.9505
+      ],
+      "line": 32,
+      "text": "ϕ=0.90 Ω=1.67"
+    },
+    {
+      "bbox": [
+        125.99247,
+        508.5415,
+        315.35616,
+        518.5015
+      ],
+      "line": 33,
+      "text": "For the limit state of shear yielding (punching),"
+    },
+    {
+      "bbox": [
+        444.36161,
+        535.7815,
+        486.07489,
+        545.7415
+      ],
+      "line": 34,
+      "text": "(6.10.246)"
+    },
+    {
+      "bbox": [
+        264.24137,
+        542.0137,
+        353.24622,
+        550.2937
+      ],
+      "line": 35,
+      "text": "(cid:21) (cid:21)"
+    },
+    {
+      "bbox": [
+        198.00047,
+        546.8737,
+        375.49471,
+        558.3937
+      ],
+      "line": 36,
+      "text": "(cid:23)(cid:11) = 0.6 %(cid:18)(cid:30)(cid:2)Î(3+sin )/4sin ÏI(cid:8)"
+    },
+    {
+      "bbox": [
+        312.60032,
+        552.99514,
+        359.78749,
+        564.03514
+      ],
+      "line": 37,
+      "text": "θ θ"
+    },
+    {
+      "bbox": [
+        240.96002,
+        563.9815,
+        375.43129,
+        573.9415
+      ],
+      "line": 38,
+      "text": "(LRFD) (ASD)"
+    },
+    {
+      "bbox": [
+        197.9998,
+        575.3905,
+        346.52056,
+        585.9505
+      ],
+      "line": 39,
+      "text": "ϕ=0.95 Ω=1.58"
+    },
+    {
+      "bbox": [
+        125.99387,
+        590.3815,
+        363.68507,
+        600.3415
+      ],
+      "line": 40,
+      "text": "This limit state need not be checked when ."
+    },
+    {
+      "bbox": [
+        296.27749,
+        601.4305,
+        361.13647,
+        612.3505
+      ],
+      "line": 41,
+      "text": "m >(1−1⁄r)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0898-l0027-40cccd022483.png",
+    "pdf_page": 898,
+    "pixel_bbox": [
+      367,
+      1281,
+      1506,
+      1432
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "4d57cc6e5bb7dea7fa78da96a5083a096ea54b59accd5ade85c466c1d4665b3a",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    427.3015,
+    501.84,
+    477.2615
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.11.3.2.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,213 @@
+{
+  "bbox": [
+    197.99984,
+    169.12062,
+    450.0516,
+    179.68062
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 5,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.27:at:pdf-0095-line-0005",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.27",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.27",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 95,
+  "raw_line_sha256": "b51126ee37220d9c5afa5b0abc92372ac7debe9f6d6daf1563ba5f23033019c3",
+  "raw_page": "raw/part-06/page-0095.json",
+  "raw_page_sha256": "0767e7afa0a0ec445ac980e1e53b8d478e87e25fc8b0d161e59990c817903b70",
+  "raw_text": "W 5X3,(cid:30) (6.2.27)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        113.56032,
+        327.6955,
+        124.12062
+      ],
+      "line": 2,
+      "text": "2.4.12.2 Main wind-force resisting systems"
+    },
+    {
+      "bbox": [
+        125.9999,
+        134.08062,
+        486.09765,
+        144.64062
+      ],
+      "line": 3,
+      "text": "The net design pressure for the MWFRSs of monoslope, pitched, or troughed"
+    },
+    {
+      "bbox": [
+        125.9999,
+        148.60062,
+        360.02636,
+        159.16062
+      ],
+      "line": 4,
+      "text": "roofs shall be determined by the following equation:"
+    },
+    {
+      "bbox": [
+        197.99984,
+        169.12062,
+        450.0516,
+        179.68062
+      ],
+      "line": 5,
+      "text": "W 5X3,(cid:30) (6.2.27)"
+    },
+    {
+      "bbox": [
+        125.9989,
+        189.52062,
+        158.27637,
+        200.08062
+      ],
+      "line": 6,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        161.99955,
+        209.08048,
+        486.10486,
+        219.64062
+      ],
+      "line": 7,
+      "text": "X3 5 Velocity pressure evaluated at mean roof heighth using the"
+    },
+    {
+      "bbox": [
+        188.99743,
+        223.60052,
+        486.09338,
+        234.16052
+      ],
+      "line": 8,
+      "text": "exposure as defined in Sec 2.4.6.3 that results in the highest wind"
+    },
+    {
+      "bbox": [
+        188.99743,
+        238.12052,
+        361.30405,
+        248.68052
+      ],
+      "line": 9,
+      "text": "loads for any wind direction at the site"
+    },
+    {
+      "bbox": [
+        161.99683,
+        257.56052,
+        330.67126,
+        268.12052
+      ],
+      "line": 10,
+      "text": ", 5 Gust effect factor from Sec 2.4.8"
+    },
+    {
+      "bbox": [
+        161.99683,
+        277.12052,
+        486.07738,
+        287.68052
+      ],
+      "line": 11,
+      "text": "(cid:30) 5 Net pressure coefficient determined from Figures 6.2.18(a) to"
+    },
+    {
+      "bbox": [
+        189.00042,
+        291.52052,
+        233.40111,
+        302.08052
+      ],
+      "line": 12,
+      "text": "6.2.18(d)."
+    },
+    {
+      "bbox": [
+        125.99976,
+        312.16052,
+        486.09803,
+        322.72052
+      ],
+      "line": 13,
+      "text": "For free roofs with an angle of plane of roof from horizontal g less than or equal"
+    },
+    {
+      "bbox": [
+        125.99765,
+        326.56052,
+        146.35691,
+        337.12052
+      ],
+      "line": 14,
+      "text": "to 5"
+    },
+    {
+      "bbox": [
+        146.39982,
+        321.98132,
+        150.08855,
+        328.94132
+      ],
+      "line": 15,
+      "text": "o"
+    },
+    {
+      "bbox": [
+        154.43951,
+        326.56052,
+        486.13086,
+        337.12052
+      ],
+      "line": 16,
+      "text": "and containing fascia panels, the fascia panel shall be considered an"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0095-l0005-10ef04d9e72d.png",
+    "pdf_page": 95,
+    "pixel_bbox": [
+      367,
+      435,
+      1506,
+      588
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "430e1aa533780af1d2dbc0f7d1d80f18e1172f2af8b7a884f37856cbc2a21289",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    145.12062,
+    501.84,
+    195.68062
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.4.12.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

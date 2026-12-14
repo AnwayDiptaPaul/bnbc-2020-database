@@ -1,0 +1,42 @@
+# related-documents
+
+- [Red 06 · Power generation plants](../records/8b/8b7892e95a59948e0544fa91c907179e6f7f8016dad947e80a9a13c52b2e31d6.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-06`
+- [Red 07 · Mineral projects including coal, limestone, hard rock, natural gas and mineral oil](../records/35/35480b706f82aa40ac43ab252fd0d019e2f361806cac68aafc3ffba7f31cf700.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-07`
+- [Red 08 · Cement](../records/99/99d2bdbfc0c559f7fed503977ff8cdc023c4064a29075371b122942c12e238e7.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-08`
+- [Red 09 · Fuel-oil refinery](../records/a8/a8924bdadeb3297d9fdc99f59cef1778f9611415087e95610eabcd8fa1ef9bb0.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-09`
+- [Red 10 · Synthetic rubber](../records/28/28437a5dc393546f7de55c8ef19273f2e71aa14ffb5e7a49790419bae5f5e3be.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-10`
+- [Red 11 · Paper and pulp](../records/87/87dc6301ccca117c4c372aef088c5a7c7dd190bdd25c1d3c4ee0765c347bd255.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-11`
+- [Red 12 · Sugar](../records/01/01e1931e3658f64a7eb3542d0ead359e8942982f4fef5d808daca73d553f7b8b.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-12`
+- [Red 13 · Distillery](../records/2b/2b877e771880106a0962be68df052bba5baaa2da06a8eb77b3ba92885a37dce5.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-13`
+- [Red 14 · Textile dyeing and chemical processing](../records/42/429cc74bf6e0ba1c9eea8c69c72897c781c4e461e21b389110b72fd45e804447.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-14`
+- [Red 15 · Caustic soda and potash](../records/aa/aae4510e79e20057631ead994d68b8e0b97f796a358e10af30446a3ca64d5102.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-15`
+- [Red 16 · Other alkalis](../records/d9/d96c54da261721913395f1eeffe73c76a178db7f840e22fddbdf7c742f670db3.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-16`
+- [Red 17 · Iron and steel production](../records/34/34c149f4ef254a37456cc9dc5cee132b3cd26485ea33464cbd2e27a66fb32f15.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-17`
+- [Red 18 · Drug raw materials and basic pharmaceuticals](../records/56/564b6d41b3ee4fcfcc2296a44534eabca2eee4ca4436716f3bf8be3845b11f99.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-18`
+- [Red 19 · Electroplating](../records/51/519130b32690d7e18a2ab55e2c35da484d29ce9f6d04e018f4a2a60fd97e1535.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-19`
+- [Red 20 · Photographic film, paper and chemicals](../records/28/28461692819087026c87f9fff40cec922a53596631bb68ca1a6883dc124e59aa.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-20`
+- [Red 21 · Petroleum and coal products](../records/26/26e14e43f439d8bb5cd2d5e5a84bfa184c88aa74d6cd715ecc33c9d8ef2544ae.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-21`
+- [Red 22 · Explosives](../records/bb/bb9cd47d7e9e756a6c6aad8ba48c2a48139b87bbd1bf43e3123151859907225f.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-22`
+- [Red 23 · Acids and their salts](../records/f4/f4d6442778f782d0e525ee2ea412211cf5e49f220a5e1dd30e44a69731462f94.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-23`
+- [Red 24 · Nitrogen compounds](../records/de/decc2029efe7106abd9883343bfdc37fc868c54c5bd98a72365c39096f9e425e.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-24`
+- [Red 25 · Plastic raw materials production](../records/61/61af970f51181d1d698c305cf105bcb818de26e8576506f70e692678e2ad1833.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-25`
+- [Red 26 · Asbestos](../records/9a/9af59bf314edb5c490d12f8ffcd7bf2e020084e52643d7efab1a71ba96e88814.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-26`
+- [Red 27 · Fibreglass](../records/14/14e83288193b3a496abef7757a44ed222ce1d795f978d29a301973e195838425.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-27`
+- [Red 28 · Insecticides, fungicides and herbicides](../records/06/0662ac5260e2dc771f6f951249b297c02e043bfdc8f9d6f68b4181689d7a10f6.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-28`
+- [Red 29 · Phosphorus and its compounds](../records/ff/ff24472a99b4d9faade89c43cf273f9b430fae8a5005232eb515532792800c04.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-29`
+- [Red 30 · Chlorine, fluorine, bromine and iodine and their compounds](../records/cf/cf43557ec9a3b8dc1d351776dd67ae8a06c81aebfb78756094ba0570b4f3d541.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-30`
+- [Red 31 · Industrial gases excluding nitrogen, oxygen and carbon dioxide](../records/a6/a695806569b462ec3fa93e34f888d3414ff84cd9c0339def54aca75e79b9b8ad.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-31`
+- [Red 32 · Waste incinerator](../records/e5/e5fdcf4fa9b61124d38747d79552cadadb32444c4f974b1393061a0709f659a3.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-32`
+- [Red 33 · Other chemicals](../records/25/25fd04d2a2df94c314cb0f31baf4c6f73effdf07457f7e3b2f136f2303898003.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-33`
+- [Red 34 · Arms and military equipment](../records/87/87d18ba278c44e6afa8ba51d2a06662e20e60af6201630969814191930ff9cf2.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-34`
+- [Red 35 · Nuclear power](../records/69/69dcb88517372fc4ac359d87b802bd3be97e7d8b3fd05973d33b9c28f41d263d.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-35`
+- [Red 36 · Alcohol](../records/1a/1a0cf8092cb36c9b7c5886cde0fdf966e5678cbd8fa858abb28f25530ef72c23.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-36`
+- [Red 37 · Nonmetal chemicals not otherwise specified](../records/57/572c2daae5da0ba7cddf3c53d1f5d8dd7c7392626dcf11ab2bd3461f95812a1a.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-37`
+- [Red 38 · Nonmetals not otherwise specified](../records/8b/8bc4092d2a6d137cceb65f4ee191d42300d68ad403d419e7061a60e35ede2a22.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-38`
+- [Red 39 · Industrial estate](../records/e2/e28f355a4361f138ca3e07428f95ebecac47177ec587d56145e0c34b84454676.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-39`
+- [Red 40 · Basic industrial chemicals](../records/98/9888cf8ff4e779a8d104d4acff831104ffa6a7d0bad36c7c2c3683349ec050d6.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-40`
+- [Red 41 · Basic nonferrous metals](../records/ac/accec9676844f8abd7c6b46962e5bbc140da298f544a90905be6a45f8dbb8512.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-41`
+- [Red 42 · Detergent](../records/b8/b81a5607b10459ea8a4777270bd68350a0b419beb1f3f3a2620dcfdf2f6bc24a.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-42`
+- [Red 43 · Landfill using industrial, domestic or commercial waste](../records/15/159706fdf07ec6428a7e5f2521f6ced5b33f3f94b25c1ef01a453ce6f88de011.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-43`
+- [Red 45 · Life-saving drugs](../records/bb/bba6e5eef6f446a74c0dfbf4b87bd8fe719f384cec3a10933d310e1117f4e01d.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-45`
+- [Red 46 · Animal glue](../records/26/26aaa672bc135764f678ccf39efa51b7104b2019d5d1fad8ff64725b6076a304.json) · `dap:2022-2035:v1:appendix:3.2:industry:red-46`

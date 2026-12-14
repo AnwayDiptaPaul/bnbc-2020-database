@@ -1,0 +1,40 @@
+{
+  "label": "Table 6.10.13",
+  "pdf_page": 862,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/18/p0862.webp",
+  "columns": [
+    "nominal fastener diameter mm",
+    "oversized mm",
+    "short slot perpendicular mm",
+    "long slot perpendicular mm",
+    "slot parallel mm"
+  ],
+  "rows": [
+    [
+      "≤22",
+      2,
+      3,
+      "0.75d",
+      0
+    ],
+    [
+      24,
+      3,
+      3,
+      "0.75d",
+      0
+    ],
+    [
+      "≥27",
+      3,
+      5,
+      "0.75d",
+      0
+    ]
+  ],
+  "notes": "If the actual long slot is shorter than permitted by Table 6.10.11, the 0.75d increment may be reduced by half that difference.",
+  "reconciled_grid": "layout/18/p0862-grid-01.json",
+  "grid_review": "Restored the missing first and last columns and expanded the merged long-slot cell over all rows.",
+  "verification": "Checked all three diameter bands, slot orientations and the footnote."
+}

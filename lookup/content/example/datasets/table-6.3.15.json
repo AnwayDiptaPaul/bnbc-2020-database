@@ -1,0 +1,44 @@
+{
+  "label": "Table 6.3.15",
+  "pdf_page": 307,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/07/p0307.webp",
+  "friction_ratio_phi_s_over_phi": [
+    [
+      "open hole or temporary casing",
+      1
+    ],
+    [
+      "slurry, minimal cake",
+      1
+    ],
+    [
+      "slurry, heavy cake",
+      0.8
+    ],
+    [
+      "permanent casing",
+      0.7
+    ]
+  ],
+  "lateral_pressure_ratio_K_over_K0": [
+    [
+      "dry, low side disturbance and prompt concrete",
+      1
+    ],
+    [
+      "slurry, good workmanship",
+      1
+    ],
+    [
+      "slurry, poor workmanship",
+      "2/3"
+    ],
+    [
+      "casing under water",
+      "5/6"
+    ]
+  ],
+  "scope": "The two construction-method columns are separate lookups. Applies to drilled-shaft side resistance in cohesionless soils in the adjacent discussion.",
+  "verification": "Read the two independent method headings and all eight ratios, preserving exact rational values."
+}

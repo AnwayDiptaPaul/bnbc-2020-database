@@ -1,0 +1,1663 @@
+{
+  "clean_text": "3158 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nEnclosed, Partially Enclosed Buildings: Low-rise Walls & Roofs\nRoof Building Surface\nAngle θ\n(degrees)\n1 2 3 4 5 6 1E 2E 3E 4E\n0-5 0.40 -0.69 -0.37 -0.29 -0.45 -0.45 0.61 -1.07 -0.53 -0.43\n20 0.53 -0.69 -0.48 -0.43 -0.45 -0.45 0.80 -1.07 -0.69 -0.64\n30-45 0.56 0.21 -0.43 -0.37 -0.45 -0.45 0.69 0.27 -0.53 -0.48\n90 0.56 0.56 -0.37 -0.37 -0.45 -0.45 0.69 0.69 -0.48 -0.48\nNo tes:\n1. Plus and minus signs signify pressures acting toward and away from the surfaces, respectively.\n2. For values oθf other than those shown, linear interpolation is permitted.\n3. The building must be designed for all wind directions using the 8 loading patterns shown. The load\npatterns are applied to each building corner in turn as the Reference Corner.\n4. Combinations of external and internal pressures (see Figure 6.2.5) shall be evaluated as required\nto obtain the most severe loadings.\n5. For the torsional load cases shown below, the pressures in zones designated with a “T” (1T, 2T, 3T,\n4T) shall be 25% of the full design wind pressures (zones 1, 2, 3, 4).\nException: One story buildings withh less than or equal to 9.1m, buildings two stories or less\nframed with light frame construction, and buildings two stories or less designed with flexible\ndiaphragms need not be designed for the torsional load cases.\nTorsional loading shall apply to all eight basic load patterns using the figures below applied at each\nreference corner.\n6. Except for moment-resisting frames, the total horizontal shear shall not be less than that\ndetermined by neglecting wind forces on roof surfaces.\n7. For the design of the MWFRS providing lateral resistance in a direction parallel to a ridge line or for flat\nroofs, use θ 5 0° and locate the zone 2/3 boundary at the mid-length of the building.\n8. The roof pressure coefficientG Cpf, when negative in Zone 2 or2 E, shall be applied in Zone2 /2E for\na distance from the edge of roof equal to 0.5 times the horizontal dimension of the building parallel\nto the direction of the MWFRS being designed or 2.5 times the eave height, he, at the windward\nwall, whichever is less; the remainder of Zone2 /2E extending to the ridge line shall use the\npressure coefficientG Cpf for Zone3 /3E.\n9. Notation:\na: 10 percent of least horizontal dimension or0 .4h, whichever is smaller, but not less than either\n4% of least horizontal dimension or 0.9 m.\nh: Mean roof height, in meters, except that eave height shall be used forθ ≤ 10°.\n: Angle of plane of roof from horizontal, in degrees.\nFigure 6.2.10 (Contd.) External pressure coefficients, GC for main wind force\npf\nresisting system - Method 2 (h ≤ 18.3 m)\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25666,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25666,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "3158evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "3158 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        131.39962,
+        100.4136,
+        431.57336,
+        111.4536
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.39962,
+            100.4136,
+            431.57336,
+            111.4536
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 11.04,
+          "text": "Enclosed,PartiallyEnclosedBuildings:Low-riseWalls&Roofs"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 55,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 11.04
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Enclosed, Partially Enclosed Buildings: Low-rise Walls & Roofs"
+    },
+    {
+      "bbox": [
+        142.4399,
+        124.2153,
+        359.31039,
+        133.3353
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            142.4399,
+            124.2153,
+            359.31039,
+            133.3353
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.0,
+          "text": "RoofBuildingSurface"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 19,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.0
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Roof Building Surface"
+    },
+    {
+      "bbox": [
+        136.91941,
+        134.2953,
+        166.32933,
+        143.2953
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            136.91941,
+            134.2953,
+            166.32933,
+            143.2953
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.0,
+          "text": "Angleθ"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.0
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "Angle θ"
+    },
+    {
+      "bbox": [
+        134.03889,
+        144.2553,
+        168.95125,
+        153.2553
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            134.03889,
+            144.2553,
+            168.95125,
+            153.2553
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.0,
+          "text": "(degrees)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.0
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "(degrees)"
+    },
+    {
+      "bbox": [
+        183.2399,
+        148.2153,
+        461.64043,
+        157.2153
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            183.2399,
+            148.2153,
+            461.64043,
+            157.2153
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.0,
+          "text": "1234561E2E3E4E"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.0
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "1 2 3 4 5 6 1E 2E 3E 4E"
+    },
+    {
+      "bbox": [
+        145.5599,
+        160.6952,
+        465.77789,
+        169.6952
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            145.5599,
+            160.6952,
+            465.77789,
+            169.6952
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "0-50.40-0.69-0.37-0.29-0.45-0.450.61-1.07-0.53-0.43"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "0-5 0.40 -0.69 -0.37 -0.29 -0.45 -0.45 0.61 -1.07 -0.53 -0.43"
+    },
+    {
+      "bbox": [
+        147.1199,
+        173.1752,
+        465.77789,
+        182.1752
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            147.1199,
+            173.1752,
+            465.77789,
+            182.1752
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "200.53-0.69-0.48-0.43-0.45-0.450.80-1.07-0.69-0.64"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 50,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "20 0.53 -0.69 -0.48 -0.43 -0.45 -0.45 0.80 -1.07 -0.69 -0.64"
+    },
+    {
+      "bbox": [
+        141.1199,
+        185.6552,
+        465.77799,
+        194.6552
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            141.1199,
+            185.6552,
+            465.77799,
+            194.6552
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "30-450.560.21-0.43-0.37-0.45-0.450.690.27-0.53-0.48"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "30-45 0.56 0.21 -0.43 -0.37 -0.45 -0.45 0.69 0.27 -0.53 -0.48"
+    },
+    {
+      "bbox": [
+        147.1199,
+        205.3352,
+        465.77799,
+        214.3352
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            147.1199,
+            205.3352,
+            465.77799,
+            214.3352
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "900.560.56-0.37-0.37-0.45-0.450.690.69-0.48-0.48"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 48,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "90 0.56 0.56 -0.37 -0.37 -0.45 -0.45 0.69 0.69 -0.48 -0.48"
+    },
+    {
+      "bbox": [
+        131.3999,
+        236.43908,
+        153.31895,
+        244.47908
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            236.43908,
+            153.31895,
+            244.47908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "Notes:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "No tes:"
+    },
+    {
+      "bbox": [
+        132.59962,
+        247.35908,
+        466.41116,
+        255.39908
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            132.59962,
+            247.35908,
+            466.41116,
+            255.39908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "1.Plusandminussignssignifypressuresactingtowardandawayfromthesurfaces,respectively."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 83,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "1. Plus and minus signs signify pressures acting toward and away from the surfaces, respectively."
+    },
+    {
+      "bbox": [
+        132.59962,
+        258.39908,
+        391.52989,
+        266.44005
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            132.59962,
+            258.39908,
+            185.22168,
+            266.43908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "2.Forvalueso"
+        },
+        {
+          "bbox": [
+            185.04467,
+            258.39943,
+            192.17958,
+            266.44005
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04061,
+          "text": "θ"
+        },
+        {
+          "bbox": [
+            185.28067,
+            258.39908,
+            391.52989,
+            266.43908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "fotherthanthoseshown,linearinterpolationispermitted."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04061
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "2. For values oθf other than those shown, linear interpolation is permitted."
+    },
+    {
+      "bbox": [
+        132.5984,
+        269.31908,
+        480.74047,
+        277.35908
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            132.5984,
+            269.31908,
+            480.74047,
+            277.35908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "3.Thebuildingmustbedesignedforallwinddirectionsusingthe8loadingpatternsshown.Theload"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 84,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "3. The building must be designed for all wind directions using the 8 loading patterns shown. The load"
+    },
+    {
+      "bbox": [
+        143.63839,
+        278.43908,
+        403.77022,
+        286.47908
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.63839,
+            278.43908,
+            403.77022,
+            286.47908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "patternsareappliedtoeachbuildingcornerinturnastheReferenceCorner."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "patterns are applied to each building corner in turn as the Reference Corner."
+    },
+    {
+      "bbox": [
+        132.5984,
+        289.35908,
+        480.74095,
+        297.39908
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            132.5984,
+            289.35908,
+            480.74095,
+            297.39908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "4.Combinationsofexternalandinternalpressures(seeFigure6.2.5)shallbeevaluatedasrequired"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 86,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "4. Combinations of external and internal pressures (see Figure 6.2.5) shall be evaluated as required"
+    },
+    {
+      "bbox": [
+        143.63839,
+        298.47908,
+        262.4064,
+        306.51908
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.63839,
+            298.47908,
+            262.4064,
+            306.51908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "toobtainthemostsevereloadings."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "to obtain the most severe loadings."
+    },
+    {
+      "bbox": [
+        132.5984,
+        309.39908,
+        480.69238,
+        317.43908
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            132.5984,
+            309.39908,
+            480.69238,
+            317.43908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "5.Forthetorsionalloadcasesshownbelow,thepressuresinzonesdesignatedwitha“T”(1T,2T,3T,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 84,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "5. For the torsional load cases shown below, the pressures in zones designated with a “T” (1T, 2T, 3T,"
+    },
+    {
+      "bbox": [
+        143.63839,
+        318.39908,
+        374.0092,
+        326.43908
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.63839,
+            318.39908,
+            374.0092,
+            326.43908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "4T)shallbe25%ofthefulldesignwindpressures(zones1,2,3,4)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "4T) shall be 25% of the full design wind pressures (zones 1, 2, 3, 4)."
+    },
+    {
+      "bbox": [
+        143.637,
+        329.31908,
+        480.69606,
+        337.36005
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.637,
+            329.31908,
+            270.46979,
+            337.35908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "Exception:Onestorybuildingswith"
+        },
+        {
+          "bbox": [
+            269.16467,
+            329.31943,
+            276.3397,
+            337.36005
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04061,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            280.91829,
+            329.31908,
+            480.69606,
+            337.35908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "lessthanorequalto9.1m,buildingstwostoriesorless"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04061
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "Exception: One story buildings withh less than or equal to 9.1m, buildings two stories or less"
+    },
+    {
+      "bbox": [
+        143.63652,
+        338.43908,
+        480.68154,
+        346.47908
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.63652,
+            338.43908,
+            480.68154,
+            346.47908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "framedwithlightframeconstruction,andbuildingstwostoriesorlessdesignedwithflexible"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 81,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "framed with light frame construction, and buildings two stories or less designed with flexible"
+    },
+    {
+      "bbox": [
+        143.63652,
+        347.43908,
+        353.72685,
+        355.47908
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.63652,
+            347.43908,
+            353.72685,
+            355.47908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "diaphragmsneednotbedesignedforthetorsionalloadcases."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 52,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "diaphragms need not be designed for the torsional load cases."
+    },
+    {
+      "bbox": [
+        143.6351,
+        358.35908,
+        480.71516,
+        366.39908
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.6351,
+            358.35908,
+            480.71516,
+            366.39908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "Torsionalloadingshallapplytoalleightbasicloadpatternsusingthefiguresbelowappliedateach"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 86,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "Torsional loading shall apply to all eight basic load patterns using the figures below applied at each"
+    },
+    {
+      "bbox": [
+        143.63652,
+        367.47908,
+        202.52305,
+        375.51908
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.63652,
+            367.47908,
+            202.52305,
+            375.51908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "referencecorner."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "reference corner."
+    },
+    {
+      "bbox": [
+        132.59654,
+        378.39908,
+        480.67724,
+        386.43908
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            132.59654,
+            378.39908,
+            480.67724,
+            386.43908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "6.Exceptformoment-resistingframes,thetotalhorizontalshearshallnotbelessthanthat"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 79,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "6. Except for moment-resisting frames, the total horizontal shear shall not be less than that"
+    },
+    {
+      "bbox": [
+        143.63652,
+        387.39908,
+        330.80677,
+        395.43908
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.63652,
+            387.39908,
+            330.80677,
+            395.43908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "determinedbyneglectingwindforcesonroofsurfaces."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 47,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "determined by neglecting wind forces on roof surfaces."
+    },
+    {
+      "bbox": [
+        132.59654,
+        398.31908,
+        480.6775,
+        406.35908
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            132.59654,
+            398.31908,
+            480.6775,
+            406.35908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "7.ForthedesignoftheMWFRSprovidinglateralresistanceinadirectionparalleltoaridgelineorforflat"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 91,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "7. For the design of the MWFRS providing lateral resistance in a direction parallel to a ridge line or for flat"
+    },
+    {
+      "bbox": [
+        143.63652,
+        407.43908,
+        413.12788,
+        415.47908
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.63652,
+            407.43908,
+            413.12788,
+            415.47908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "roofs,useθ50°andlocatethezone2/3boundaryatthemid-lengthofthebuilding."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "roofs, use θ 5 0° and locate the zone 2/3 boundary at the mid-length of the building."
+    },
+    {
+      "bbox": [
+        132.59554,
+        417.12338,
+        480.56223,
+        426.40005
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            132.59554,
+            418.35908,
+            242.35026,
+            426.39908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "8.Theroofpressurecoefficient"
+        },
+        {
+          "bbox": [
+            239.88467,
+            418.35943,
+            251.94849,
+            426.40005
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04061,
+          "text": "GC"
+        },
+        {
+          "bbox": [
+            250.85559,
+            417.12338,
+            256.86027,
+            422.16391
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 5.04053,
+          "text": "pf"
+        },
+        {
+          "bbox": [
+            257.8799,
+            418.35908,
+            354.32174,
+            426.39908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": ",whennegativeinZone2or"
+        },
+        {
+          "bbox": [
+            351.84467,
+            418.35943,
+            363.52469,
+            426.40005
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04061,
+          "text": "2E"
+        },
+        {
+          "bbox": [
+            365.1599,
+            418.35908,
+            449.59518,
+            426.39908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": ",shallbeappliedinZone"
+        },
+        {
+          "bbox": [
+            447.12457,
+            418.35943,
+            467.20541,
+            426.40005
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04061,
+          "text": "2/2E"
+        },
+        {
+          "bbox": [
+            470.6398,
+            418.35908,
+            480.56223,
+            426.39908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "for"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 5.04053
+        },
+        {
+          "characters": 74,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04061
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "8. The roof pressure coefficientG Cpf, when negative in Zone 2 or2 E, shall be applied in Zone2 /2E for"
+    },
+    {
+      "bbox": [
+        143.6313,
+        427.47908,
+        480.7341,
+        435.51908
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.6313,
+            427.47908,
+            480.7341,
+            435.51908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "adistancefromtheedgeofroofequalto0.5timesthehorizontaldimensionofthebuildingparallel"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 84,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "a distance from the edge of roof equal to 0.5 times the horizontal dimension of the building parallel"
+    },
+    {
+      "bbox": [
+        143.6313,
+        436.47908,
+        480.73322,
+        444.51908
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.6313,
+            436.47908,
+            480.73322,
+            444.51908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "tothedirectionoftheMWFRSbeingdesignedor2.5timestheeaveheight,he,atthewindward"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "to the direction of the MWFRS being designed or 2.5 times the eave height, he, at the windward"
+    },
+    {
+      "bbox": [
+        143.6313,
+        445.47898,
+        480.67957,
+        453.51995
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.6313,
+            445.47908,
+            311.11141,
+            453.51908
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "wall,whicheverisless;theremainderofZone"
+        },
+        {
+          "bbox": [
+            310.20467,
+            445.47933,
+            330.28551,
+            453.51995
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04061,
+          "text": "2/2E"
+        },
+        {
+          "bbox": [
+            335.2799,
+            445.47898,
+            480.67957,
+            453.51898
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "extendingtotheridgelineshallusethe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 4,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04061
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "wall, whichever is less; the remainder of Zone2 /2E extending to the ridge line shall use the"
+    },
+    {
+      "bbox": [
+        143.63472,
+        453.24328,
+        276.31664,
+        462.51995
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.63472,
+            454.47898,
+            211.14879,
+            462.51898
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "pressurecoefficient"
+        },
+        {
+          "bbox": [
+            208.68467,
+            454.47933,
+            220.74849,
+            462.51995
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04061,
+          "text": "GC"
+        },
+        {
+          "bbox": [
+            219.65559,
+            453.24328,
+            225.66027,
+            458.28381
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 5.04053,
+          "text": "pf"
+        },
+        {
+          "bbox": [
+            228.47827,
+            454.47898,
+            257.11489,
+            462.51898
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "forZone"
+        },
+        {
+          "bbox": [
+            254.52467,
+            454.47933,
+            276.31664,
+            462.51995
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04061,
+          "text": "3/3E."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 5.04053
+        },
+        {
+          "characters": 26,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 7,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04061
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "pressure coefficientG Cpf for Zone3 /3E."
+    },
+    {
+      "bbox": [
+        132.59631,
+        465.39898,
+        175.75555,
+        473.43898
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            132.59631,
+            465.39898,
+            175.75555,
+            473.43898
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "9.Notation:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "9. Notation:"
+    },
+    {
+      "bbox": [
+        139.32383,
+        476.31898,
+        480.68435,
+        484.35995
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            139.32383,
+            476.31933,
+            145.98524,
+            484.35995
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04061,
+          "text": "a"
+        },
+        {
+          "bbox": [
+            147.5999,
+            476.31898,
+            302.7259,
+            484.35898
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": ":10percentofleasthorizontaldimensionor"
+        },
+        {
+          "bbox": [
+            300.72467,
+            476.31933,
+            318.46076,
+            484.35995
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04061,
+          "text": "0.4h"
+        },
+        {
+          "bbox": [
+            319.9199,
+            476.31898,
+            480.68435,
+            484.35898
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": ",whicheverissmaller,butnotlessthaneither"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 5,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04061
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "a: 10 percent of least horizontal dimension or0 .4h, whichever is smaller, but not less than either"
+    },
+    {
+      "bbox": [
+        143.63548,
+        485.43898,
+        288.0841,
+        493.47898
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.63548,
+            485.43898,
+            288.0841,
+            493.47898
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "4%ofleasthorizontaldimensionor0.9m."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 35,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "4% of least horizontal dimension or 0.9 m."
+    },
+    {
+      "bbox": [
+        139.32467,
+        495.7351,
+        425.80206,
+        505.90852
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            139.32467,
+            496.35933,
+            146.4997,
+            504.39995
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04061,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            143.63141,
+            495.7351,
+            148.3115,
+            504.7351
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 9.0,
+          "text": ""
+        },
+        {
+          "bbox": [
+            148.0799,
+            496.35898,
+            328.03694,
+            504.39898
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": ":Meanroofheight,inmeters,exceptthateaveheight"
+        },
+        {
+          "bbox": [
+            330.11837,
+            496.9081,
+            392.8793,
+            505.9081
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.0,
+          "text": "shallbeusedfor"
+        },
+        {
+          "bbox": [
+            390.08955,
+            496.90825,
+            398.07549,
+            505.90852
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.00026,
+          "text": "θ"
+        },
+        {
+          "bbox": [
+            401.8798,
+            496.9081,
+            425.80206,
+            505.9081
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.0,
+          "text": "≤10°."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 45,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04061
+        },
+        {
+          "characters": 19,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.0
+        },
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.00026
+        },
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 9.0
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "h: Mean roof height, in meters, except that eave height shall be used forθ ≤ 10°."
+    },
+    {
+      "bbox": [
+        148.3115,
+        507.9481,
+        342.62901,
+        516.9481
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            148.3115,
+            507.9481,
+            342.62901,
+            516.9481
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.0,
+          "text": ":Angleofplaneofrooffromhorizontal,indegrees."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.0
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": ": Angle of plane of roof from horizontal, in degrees."
+    },
+    {
+      "bbox": [
+        125.9999,
+        625.1815,
+        485.98398,
+        635.1415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            625.1815,
+            485.98398,
+            635.1415
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Figure6.2.10(Contd.)Externalpressurecoefficients,GCformainwindforce"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "Figure 6.2.10 (Contd.) External pressure coefficients, GC for main wind force"
+    },
+    {
+      "bbox": [
+        379.67999,
+        628.3933,
+        385.43386,
+        634.8733
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            379.67999,
+            628.3933,
+            385.43386,
+            634.8733
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 6.48,
+          "text": "pf"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 6.48
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "pf"
+    },
+    {
+      "bbox": [
+        185.99469,
+        635.2615,
+        356.11667,
+        645.2215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            185.99469,
+            635.2615,
+            356.11667,
+            645.2215
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "resistingsystem-Method2(h≤18.3m)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "resisting system - Method 2 (h ≤ 18.3 m)"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 42,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 110,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "3158 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   Enclosed, Partially Enclosed Buildings: Low-rise Walls & Roofs Notes: 1. Plus and minus signs signify pressures acting toward and away from the surfaces, respectively. 2. For values of θ other than those shown, linear interpolation is permitted. 3. The building must be designed for all wind directions using the 8 loading patterns shown. The load patterns are applied to each building corner in turn as the Reference Corner. 4. Combinations of external and internal pressures (see Figure 6.2.5) shall be evaluated as required to obtain the most severe loadings. 5. For the torsional load cases shown below, the pressures in zones designated with a “T” (1T, 2T, 3T, 4T) shall be 25% of the full design wind pressures (zones 1, 2, 3, 4).   Exception: One story buildings with h less than or equal to 9.1m, buildings two stories or less framed with light frame construction, and buildings two stories or less designed with flexible diaphragms need not be designed for the torsional load cases.   Torsional loading shall apply to all eight basic load patterns using the figures below applied at each reference corner. 6. Except for moment-resisting frames, the total horizontal shear shall not be less than that determined by neglecting wind forces on roof surfaces. 7. For the design of the MWFRS providing lateral resistance in a direction parallel to a ridge line or for flat roofs, use θ 5 0° and locate the zone 2/3 boundary at the mid-length of the building. 8. The roof pressure coefficient GCpf, when negative in Zone 2 or 2E, shall be applied in Zone 2/2E for a distance from the edge of roof equal to 0.5 times the horizontal dimension of the building parallel to the direction of the MWFRS being designed or 2.5 times the eave height, he, at the windward wall, whichever is less; the remainder of Zone 2/2E extending to the ridge line shall use the pressure coefficient GCpf for Zone 3/3E. 9. Notation:  a: 10 percent of least horizontal dimension or 0.4h, whichever is smaller, but not less than either 4% of least horizontal dimension or 0.9 m. h: Mean roof height, in meters, except that eave height shall be used for θ ≤ 10°. : Angle of plane of roof from horizontal, in degrees.  Roof Angle θ (degrees) Building Surface 1 2 3 4 5 6 1E 2E 3E 4E 0-5 0.40 -0.69 -0.37 -0.29 -0.45 -0.45 0.61 -1.07 -0.53 -0.43 20 0.53 -0.69 -0.48 -0.43 -0.45 -0.45 0.80 -1.07 -0.69 -0.64 30-45 0.56 0.21 -0.43 -0.37 -0.45 -0.45 0.69 0.27 -0.53 -0.48 90 0.56 0.56 -0.37 -0.37 -0.45 -0.45 0.69 0.69 -0.48 -0.48 Figure 6.2.10 (Contd.) External pressure coefficients, GCpf for  main wind force   resisting system - Method 2 (h ≤ 18.3 m) BNBC 2020Part VIChapter 2",
+  "raw_text": "3158 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nEnclosed, Partially Enclosed Buildings: Low-rise Walls & Roofs\nRoof Building Surface\nAngle θ\n(degrees)\n1 2 3 4 5 6 1E 2E 3E 4E\n0-5 0.40 -0.69 -0.37 -0.29 -0.45 -0.45 0.61 -1.07 -0.53 -0.43\n20 0.53 -0.69 -0.48 -0.43 -0.45 -0.45 0.80 -1.07 -0.69 -0.64\n30-45 0.56 0.21 -0.43 -0.37 -0.45 -0.45 0.69 0.27 -0.53 -0.48\n90 0.56 0.56 -0.37 -0.37 -0.45 -0.45 0.69 0.69 -0.48 -0.48\nNo tes:\n1. Plus and minus signs signify pressures acting toward and away from the surfaces, respectively.\n2. For values oθf other than those shown, linear interpolation is permitted.\n3. The building must be designed for all wind directions using the 8 loading patterns shown. The load\npatterns are applied to each building corner in turn as the Reference Corner.\n4. Combinations of external and internal pressures (see Figure 6.2.5) shall be evaluated as required\nto obtain the most severe loadings.\n5. For the torsional load cases shown below, the pressures in zones designated with a “T” (1T, 2T, 3T,\n4T) shall be 25% of the full design wind pressures (zones 1, 2, 3, 4).\nException: One story buildings withh less than or equal to 9.1m, buildings two stories or less\nframed with light frame construction, and buildings two stories or less designed with flexible\ndiaphragms need not be designed for the torsional load cases.\nTorsional loading shall apply to all eight basic load patterns using the figures below applied at each\nreference corner.\n6. Except for moment-resisting frames, the total horizontal shear shall not be less than that\ndetermined by neglecting wind forces on roof surfaces.\n7. For the design of the MWFRS providing lateral resistance in a direction parallel to a ridge line or for flat\nroofs, use θ 5 0° and locate the zone 2/3 boundary at the mid-length of the building.\n8. The roof pressure coefficientG Cpf, when negative in Zone 2 or2 E, shall be applied in Zone2 /2E for\na distance from the edge of roof equal to 0.5 times the horizontal dimension of the building parallel\nto the direction of the MWFRS being designed or 2.5 times the eave height, he, at the windward\nwall, whichever is less; the remainder of Zone2 /2E extending to the ridge line shall use the\npressure coefficientG Cpf for Zone3 /3E.\n9. Notation:\na: 10 percent of least horizontal dimension or0 .4h, whichever is smaller, but not less than either\n4% of least horizontal dimension or 0.9 m.\nh: Mean roof height, in meters, except that eave height shall be used forθ ≤ 10°.\n: Angle of plane of roof from horizontal, in degrees.\nFigure 6.2.10 (Contd.) External pressure coefficients, GC for main wind force\npf\nresisting system - Method 2 (h ≤ 18.3 m)\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

@@ -1,0 +1,36 @@
+- [4.1.3 · Fixed type fire protection system means there shall be a pipe circuit to cover f](../records/20/20e9ff37960f12764b4c189d2df28f0be016cf4f834e341c1c75ae544d48e3aa.json) · PDF 48
+- [4.1.4 · Fire Classification](../records/52/520a80feb2a78a20bada26247f3351cf247bf01b4b6add48c220e78deac2fe81.json) · PDF 48
+- [4.2 · Fixed Type Fire Hydrant System](../records/64/641193488bb3810f3d6d47abe8b535bea6ed5bab8dd157f1d4a4e6f76681a220.json) · PDF 49
+- [4.2.1 · Water Quantity for Fire Protection](../records/65/65f77678f54771afbb917d549de1e7fbe911d876117f36e4afbc90a2e0755e86.json) · PDF 49
+- [4.2.2 · Water Sources for Fire Protection](../records/e3/e370dd04c3844469880e77ee02b8f45d26df39febc2ff4da677c6da928bc694d.json) · PDF 49
+- [4.2.2.1 · Direct connection to water main](../records/bc/bcb3d460e50831cd910754d3040406e6d15f12d54a6365891a70b4fca6e15638.json) · PDF 50
+- [4.2.2.2 · Roof gravity tanks](../records/4e/4ec7e00f097539f595a7b69f302c52f8bdae1a57d0f1488b75a3a4b6beb73fc3.json) · PDF 50
+- [4.2.2.3 · Storage tank](../records/8f/8f142afa79f30b48e70075cde60c8b4ad4d8fb0c5dc255ac991b14d55eccafb6.json) · PDF 52
+- [4.2.2.4 · Water supply test](../records/80/808d32f60c310a18a699ee728e4bf9262a3558880f117afaf31c51a3b16715a3.json) · PDF 52
+- [4.2.2.5 · Fire pump](../records/56/56975f10a644bfcfa62ba7642d948a3f72de63ef907d926bc44c789598c0ab3b.json) · PDF 52
+- [4.2.3 · Design Considerations for Standpipe and Hose System](../records/c9/c9acaee7ab28bb761287d63030999632b77552554f9e87c142ff2c49059fd670.json) · PDF 53
+- [4.2.3.1 · The fire protection system shall be designed for their effective use either by](../records/90/90b30258992694bdb7d5e4277b2e3b66e78e2902fe89f932fdae3df961ff9460.json) · PDF 53
+- [4.2.3.2 · All standpipes in standpipe system shall be sized so that they will provide a](../records/88/8890c6dba0350158bd1e2d9c728e6ca701841bb426ac2d7fa6d62b589a09ed98.json) · PDF 53
+- [4.2.3.3 · The minimum pressure for standpipes supplying a 50 mm or larger diameter](../records/2a/2ad1ede8b1ef2ac5553ad26399eab3559965cc72c3278907180d4f594ac497af.json) · PDF 54
+- [4.2.3.4 · Diameter of the standpipe termed as size shall comply with flow and capacity](../records/ae/ae40ac40244ab90569ec3399f90fa91e36fc39d904dcb853399b3e7a1c9a9e80.json) · PDF 55
+- [4.2.3.5 · The water supply required for combined system (for partial automatic sprinkler](../records/71/71b46a809558a08e26918a34438fd63f56595b04c58ee715f2e530cfd6d95b3c.json) · PDF 55
+- [4.2.3.6 · The system for firefighting purpose may be designed with automatic fire pump](../records/78/78f72b3cafb4d62f317c678e3f009dacfacb19854275491b4d16bd2a1dbb1fdf.json) · PDF 55
+- [4.2.3.7 · The water stored in storage tank for firefighting operation shall not be used fo](../records/b2/b2492e0e7c1d3dd447bce59cc0f4effafb1fbf2e271d31e2b51c67b68325a012.json) · PDF 55
+- [4.2.3.8 · The ground storage tank shall be easily accessible to fire engine of Fire](../records/26/2624ccaa5bed5ef7f2979803f4a294d7037541612454f0fe03e001eae11eb644.json) · PDF 56
+- [4.2.3.9 · The standpipe shall be located such as intermediate stair landing, vestibules or](../records/b4/b4ec1ce2541a92974e4274f1239e840837e797155fa14632e163f00497f22d36.json) · PDF 56
+- [4.2.3.10 · The hose shall be connected to the standpipe within a height not more than 1.5](../records/56/56109c2b78ad83ccc898962d6b5785dbbbe1eb6307d87d3000020b86c78a0e52.json) · PDF 56
+- [4.2.3.11 · The hose connection to a standpipe for large stream shall be at least 100 mm](../records/8c/8c8e0c42862dd341d116846c4ad12720354fb52d245638defa36da53c878c854.json) · PDF 56
+- [4.2.3.12 · Different piping materials and fittings for standpipe system presented in Tables](../records/78/78891330c593b495d399be5167754d53197b1ef817080ab705aa1b252ada5a19.json) · PDF 56
+- [4.2.3.13 · The standpipe riser shall be supported at the top and at the lowest level. The](../records/00/00b7aec73bbf89d17a46ab87cb4c30c6321f2319d010fa16d9c4613179d4cf14.json) · PDF 57
+- [4.2.3.14 · The horizontal standpipe shall have hangers with a spacing not more than](../records/30/30a77f046c0cef16ee7ad23a263737b979b4707f3e9ab08e6751ecd49f061721.json) · PDF 57
+- [4.2.3.15 · There shall be Siamese connection also termed as firemen connection to the](../records/d1/d12eb0e4db8e8244a70ab4ff1f0a370504d25c9844b2394f8015ac69464b01f2.json) · PDF 57
+- [4.2.3.16 · The system shall be provided with adequate drainage piping to discharge under](../records/79/79fbae1e1ea0a7d5405fde551c0c1dbdae1542a17e148897a9022a434a9666ad.json) · PDF 57
+- [4.2.3.17 · All control valves shall be designed to withstand the pressure specified](../records/81/8100a281b4e7b7ef646f3f9c40894a856bb1192aab04d476454b7f78d4eb7907.json) · PDF 57
+- [4.2.4 · Wet Riser](../records/70/70181c1041d4a0dd302533ceaa0b063ec82c5a7b188e504db0b1bdd67b5bd37e.json) · PDF 57
+- [4.2.5 · Down Comer](../records/ae/aeed5d69c2f7527cc26d19b8ca29f220a207911582a7117677b408c0c47dc89e.json) · PDF 57
+- [4.2.6 · High Velocity Water Spraying Projector System](../records/20/207983cc007f5cc3dbf7eda343585f7370d00e6a53461ba030f5cfa23d2fdcdc.json) · PDF 58
+- [4.2.7 · Water Mist Technology](../records/02/02a53d69c980dd492cdb149a3b33f991d686e8fc172ca57026764bb8f0fb9287.json) · PDF 58
+- [4.2.8 · Drenchers](../records/64/64dcb31f707777aa298665f9a7e61dacbe42f2e3f8230555f1bd303ec187eed6.json) · PDF 58
+- [4.2.9 · Dry Riser System](../records/1c/1c711578ca292116aa945f88109f1fc8c070a8e3a9205975677ab3cb94ec1d57.json) · PDF 58
+- [4.2.10 · Design Consideration of Sprinkler System](../records/c9/c9c64466f5507319612603e61e3215e1dfe2508f1b5ce852ce273b72d7a34b18.json) · PDF 58
+- [4.2.10.1 · A system of water pipes fitted with sprinkler heads as per manufacturers](../records/00/0015b63115add615c5263cc175582bdecdbb0e7532f3a53341069c10c8152c3c.json) · PDF 58

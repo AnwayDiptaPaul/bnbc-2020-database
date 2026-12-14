@@ -1,0 +1,163 @@
+{
+  "bbox": [
+    444.36506,
+    569.5015,
+    486.07812,
+    579.4615
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 32,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.179:at:pdf-0868-line-0032",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.179",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.179",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 868,
+  "raw_line_sha256": "ea46c1a1fc53a4de9322a094dd71c3db5400a5a035828fc569af803fd7241ba0",
+  "raw_page": "raw/part-06/page-0868.json",
+  "raw_page_sha256": "d32037e91da73db0a263763680404e2c77efbd48a68465abea140b9107ed10e3",
+  "raw_text": "(6.10.179)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99012,
+        491.1415,
+        486.12086,
+        501.1015
+      ],
+      "line": 28,
+      "text": "The available strength of connecting elements in compression for the limit states of"
+    },
+    {
+      "bbox": [
+        125.99012,
+        508.4215,
+        339.81889,
+        518.3815
+      ],
+      "line": 29,
+      "text": "yielding and buckling shall be determined as follows."
+    },
+    {
+      "bbox": [
+        125.99012,
+        538.5415,
+        139.86075,
+        548.5015
+      ],
+      "line": 30,
+      "text": "For"
+    },
+    {
+      "bbox": [
+        142.43981,
+        549.5905,
+        191.95956,
+        560.5105
+      ],
+      "line": 31,
+      "text": "<=⁄_ —25"
+    },
+    {
+      "bbox": [
+        444.36506,
+        569.5015,
+        486.07812,
+        579.4615
+      ],
+      "line": 32,
+      "text": "(6.10.179)"
+    },
+    {
+      "bbox": [
+        198.00004,
+        581.0737,
+        244.93609,
+        592.1137
+      ],
+      "line": 33,
+      "text": "H(cid:11) = %(cid:1)(cid:10)"
+    },
+    {
+      "bbox": [
+        207.95907,
+        601.6615,
+        341.83003,
+        611.6215
+      ],
+      "line": 34,
+      "text": "= 0.90 (LRFD) = 1.67 (ASD)"
+    },
+    {
+      "bbox": [
+        197.99913,
+        613.0705,
+        282.1951,
+        623.6305
+      ],
+      "line": 35,
+      "text": "{ Ω"
+    },
+    {
+      "bbox": [
+        125.9932,
+        632.1415,
+        326.1433,
+        642.1015
+      ],
+      "line": 36,
+      "text": "For the provisions of Sec 10.5 apply."
+    },
+    {
+      "bbox": [
+        142.91998,
+        643.1905,
+        192.55861,
+        654.1105
+      ],
+      "line": 37,
+      "text": "<=⁄_ >25"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0868-l0032-c221a833ce58.png",
+    "pdf_page": 868,
+    "pixel_bbox": [
+      367,
+      1636,
+      1506,
+      1787
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "1c669b14a86d538ef35731ac5266afaeec6cc6a9567ea39372096dec2b4b8469",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    545.5015,
+    501.84,
+    595.4615
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.10.4.4"
+  ],
+  "transcription_status": "not_transcribed"
+}

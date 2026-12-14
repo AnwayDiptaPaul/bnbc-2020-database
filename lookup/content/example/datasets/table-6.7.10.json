@@ -1,0 +1,25 @@
+{
+  "label": "Table 6.7.10",
+  "pdf_page": 551,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/12/p0551.webp",
+  "columns": [
+    "minimum nominal thickness mm",
+    "ground height m for permanent wall load <50 kN/m",
+    "ground height m for permanent wall load >50 kN/m"
+  ],
+  "rows": [
+    [
+      375,
+      2.0,
+      2.5
+    ],
+    [
+      250,
+      1.4,
+      1.8
+    ]
+  ],
+  "notes": "The ground-height datum is basement floor level. Exactly 50 kN/m is absent from the printed headings. Apply the preceding basement-wall eligibility and structural-analysis conditions.",
+  "verification": "Read both rows, unit basis and strict load-band headings."
+}

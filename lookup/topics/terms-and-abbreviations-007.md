@@ -1,0 +1,42 @@
+# terms-and-abbreviations
+
+- [Accessibility](../records/17/17e7a27608da6b6605a2087864f488fb564a761e9d185d38f324fce496a97cac.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:accessibility:pdf-0006-line-0016`
+- [Accessibility Route](../records/ab/abb4035ef27b929a269a6f5b276efa14c48e1c604aab0f469ff7844564eb55c5.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:accessibility-route:pdf-0006-line-0020`
+- [Accessible](../records/2a/2ade06aaef7eb0c119271060e2da5ebdfefa65348a3bcdcfd5209d7afc102ebd.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:accessible:pdf-0006-line-0023`
+- [ACCESSORY USE](../records/ff/ff2fcbb4713e217a3769d59e26563add1965a14aaa65206eed4cb9344dd2e558.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:accessory-use`
+- [ACTIVE FIRE PROTECTION](../records/1f/1f2a16ffd0c3b0c6fa2959416312cdf18afa5f00c96bf4e8a7c08efb95dde1ea.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:active-fire-protection:pdf-0743-line-0013`
+- [ADJUSTED BRACE STRENGTH](../records/0f/0f7245d8cafb8d272837a8f04e39f36e27454524df82d62db65bd251d9deb5a0.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:adjusted-brace-strength:pdf-0743-line-0016`
+- [ALLOWABLE STRESS](../records/5d/5d8506fe2dcd0359dc376cde3a12cda4cef3f6a35c47404c9846e223e1179ddf.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:allowable-stress:pdf-0743-line-0022`
+- [ALLOWABLE STRESS DESIGN METHOD (ASD)](../records/62/62d769ea60b0c9ed29a44dd2ac36cbce10b81b6719c270ac47b98e10d71ef3e6.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:allowable-stress-design-method-asd:pdf-0045-line-0024`
+- [ALTERATION](../records/4e/4e5c2396b3ab4684623c05dde141d68a372f49ad6f259fb04e59591ae5a3c7a4.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:alteration`
+- [AMPLIFICATION FACTOR](../records/8a/8a37cb051d3204a73924442071acc775c6954e7f641ec6890769f18700a5d661.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:amplification-factor:pdf-0743-line-0025`
+- [AMPLIFIED SEISMIC LOAD](../records/fc/fcbb7251b94cbdcc686623803540115779341c31e68a90fb67c5fdadf069051c.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:amplified-seismic-load:pdf-0743-line-0027`
+- [APPLICABLE BUILDING CODE](../records/4b/4bcac0b935a2a044b7236bbad66793d2fd24f570f9b80b7d10cda02f5dd76f44.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:applicable-building-code:pdf-0743-line-0031`
+- [APPLICANT](../records/84/84ae45547be5b8728de3bf15a63fb9a1cd9105f460481e007abcdca556a3b4e3.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:applicant`
+- [APPROVED](../records/1e/1e0dc36cb3a52c8db43694a38e12b2119fd0b11ac53da266c0cd5a696ea0026a.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:approved`
+- [APPROVED](../records/c4/c48fe640cc71d5db2c1ca12fdc022108285e59d82d27fe3f9c0ea39f9ad5245c.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:approved:pdf-0045-line-0028`
+- [APPROVED PLAN](../records/a5/a5f7e69fce9832d154ebb09f8f7afe56b24abb8582bc255dd2a87ae3db2dcb53.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:approved-plan`
+- [ARCHITECT](../records/dc/dcc827db285cc086050f522219b9e1301483f6b666d9773f895241d17015e861.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:architect`
+- [Area Planning Authority](../records/6c/6c6748abf207860b061fdab1d46b4c2ac8b1d634b74846e54416f2591e957d2d.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:area-planning-authority:pdf-0006-line-0028`
+- [ASD LOAD COMBINATION](../records/22/22c43cd1f718a3b950a8535852c720bce0a37772e2b31bdbf5d5c6c0b9a4eade.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:asd-load-combination:pdf-0743-line-0037`
+- [ASD(ALLOWABLE STRENGTH DESIGN)](../records/b5/b53843bb18fe7528b1b6bcd33b65ca4ae75607ad7ab8befef76a6e45eb4ee7a8.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:asd-allowable-strength-design:pdf-0743-line-0033`
+- [Assembly](../records/dc/dcbb6d7d71755a87beaeaec2188813c89df14df49fb2c52299b7524fe0e33d8e.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:assembly:pdf-0006-line-0031`
+- [Atrium](../records/dd/ddaf0eab11b29295fc0f1898cb57ad7630b434c04e1d4d87e9c9d1cfb9666a3c.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:atrium:pdf-0006-line-0036`
+- [AUTHORITY](../records/ed/ed63738e98e6f8e18436fe00fc42e34fd7ee103162f6554807a5c9d276d6ac54.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:authority`
+- [AUTHORITY HAVING JURISDICTION](../records/c6/c6bd9108e4a2a54c6d81501f679c6bb1318530fe391ebe1a34a0cef9ef7ecbd3.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:authority-having-jurisdiction:pdf-0744-line-0002`
+- [AUTHORITY HAVING JURISDICTION (AHJ)](../records/1a/1aa739ba7e19c5221616fd98b0d53b1e5fdbe167e3abe3eadc54fda9ab7791ec.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:authority-having-jurisdiction-ahj:pdf-0744-line-0011`
+- [AUTHORIZED OFFICER](../records/e9/e93ebd76c2dd33d01b8abdb5a0bc8550d1fb022023b8a9674b1984ca58349243.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:authorized-officer`
+- [AUTOMATIC RESCUE DEVICE](../records/81/81a83c104f8dd4ae133650d044e0a142aed45afe3d5fd7dbd4c87f96bad856b8.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:automatic-rescue-device:pdf-0244-line-0028`
+- [AVERAGE RIB WIDTH](../records/48/48012fe6547d8bdf4f9e210a72e80a3933a5c8ead9ec9cf2379d5f1666a8de8e.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:average-rib-width:pdf-0744-line-0009`
+- [Balcony](../records/f8/f8ff092e1997aa9fb5d935b39322072666e1eb83b5c88114dda8ebe77aa4b355.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:balcony:pdf-0007-line-0002`
+- [Baluster](../records/5c/5c2647ab20e6ef2a6656ee1eb1642fb4fc175b8e58f4bda9496d927a34bc58df.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:baluster:pdf-0007-line-0008`
+- [BALUSTER](../records/3a/3abe0e96ed9551a424afb2f3e28e4e91faf1ae26e0973c64d88fccd1357ca4b5.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:baluster:pdf-0245-line-0002`
+- [Balustrade](../records/2e/2e19c5deaf8a854fde509edb301679b3139afdf8e39b852476b0c15e796d63a9.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:balustrade:pdf-0007-line-0010`
+- [BALUSTRADE](../records/1a/1a0407695606ff8457c065750dbafa1b94302971f5ac1ad5fc0867178ed96a06.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:balustrade:pdf-0245-line-0003`
+- [Barrier](../records/f5/f55939c2f1dc65636f8ca7d1b03729ebc03798f1cbf48f4d714b83035bffe300.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:barrier:pdf-0007-line-0011`
+- [BASE](../records/37/3760f163c5c64afcaaddd4dbbdb79f83425ae709c8c40dc091e5509a9c0ff400.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:base:pdf-0045-line-0029`
+- [BASE SHEAR](../records/95/95a4328c0b8c915981195a8ef2a5d5c1165f1802ee5544eb2909ffa76a1986df.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:base-shear:pdf-0045-line-0032`
+- [BASEMENT](../records/a9/a97d1513c4e06aa3ba7c7a7638d74a0400031adc033c4bca979789ecea9b3e3e.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:basement`
+- [Basement](../records/a6/a6f2e2fb2c244072610b0140fdfeb94431d524987ca4f4c5448d06cc9eb96f88.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:basement:pdf-0007-line-0015`
+- [BASEMENT STOREY](../records/4f/4f5b089642d29e8d3390d00ac4165393196076ff784cf6f93bdfee7ebb82e56b.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:basement-storey:pdf-0245-line-0005`
+- [BASIC WIND SPEED, V](../records/4a/4a5bf886461391f57ef13f831bd5bafb9cae6b90034e7c298ec69e8a41799226.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:basic-wind-speed-v:pdf-0046-line-0002`

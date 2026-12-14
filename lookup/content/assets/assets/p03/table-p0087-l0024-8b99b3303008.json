@@ -1,0 +1,655 @@
+{
+  "bbox": [
+    125.99491,
+    490.3203,
+    343.2288,
+    502.3017
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "grid_alternatives_unreviewed",
+  "grid_alternatives": [
+    {
+      "bbox": [
+        126.0,
+        537.3,
+        486.0,
+        553.74
+      ],
+      "cell_bboxes": [
+        [
+          [
+            126.0,
+            537.3,
+            131.4,
+            553.74
+          ],
+          [
+            131.4,
+            537.3,
+            480.59999999999997,
+            553.74
+          ],
+          [
+            480.59999999999997,
+            537.3,
+            486.0,
+            553.74
+          ]
+        ]
+      ],
+      "method": "pdfplumber_line_grid",
+      "numeric_use": "prohibited",
+      "review_status": "unreviewed",
+      "rows": [
+        [
+          "",
+          "A",
+          ""
+        ]
+      ]
+    },
+    {
+      "bbox": [
+        228.6,
+        553.74,
+        393.12,
+        647.28
+      ],
+      "cell_bboxes": [
+        [
+          [
+            228.6,
+            553.74,
+            393.12,
+            594.24
+          ]
+        ],
+        [
+          [
+            228.6,
+            594.24,
+            393.12,
+            620.76
+          ]
+        ],
+        [
+          [
+            228.6,
+            620.76,
+            393.12,
+            647.28
+          ]
+        ]
+      ],
+      "method": "pdfplumber_line_grid",
+      "numeric_use": "prohibited",
+      "review_status": "unreviewed",
+      "rows": [
+        [
+          "Excluding manufacture of basic\ncomponents"
+        ],
+        [
+          ""
+        ],
+        [
+          "Including repairs"
+        ]
+      ]
+    }
+  ],
+  "headers": null,
+  "kind": "table",
+  "line": 24,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:table:3.2.6:at:pdf-0087-line-0024-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.2.6",
+  "official_reference_id": "bnbc:2020:p03:table:3.2.6",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 87,
+  "raw_line_sha256": "2a7ee2a2b9793b1f299768272cc12b14d9013e1660c379d7f1d2d190fd56dfb7",
+  "raw_page": "raw/part-03/page-0087.json",
+  "raw_page_sha256": "a001cde5ab98aa1bd549322a50f907b51597923d82c1df508d9383ef06b6ce00",
+  "raw_text": "Table 3.2.6: AZ List of Occupancy Classification",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/table-p0087-l0024-8b99b3303008.png",
+    "pdf_page": 87,
+    "pixel_bbox": [
+      361,
+      1416,
+      1506,
+      1947
+    ],
+    "pixels": [
+      1145,
+      531
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "c6ab17e8436c75b5d5dd692c6ef9c71fdc5e0cba3532f98d97867cc6ebf674a2",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    120.4,
+    472.3203,
+    501.84,
+    648.8615
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:chapter:2:clause:2.17.6"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.99491,
+        472.3203,
+        138.60239,
+        478.3017
+      ],
+      "text": "All"
+    },
+    {
+      "bbox": [
+        141.1176,
+        472.3203,
+        178.48096,
+        478.3017
+      ],
+      "text": "buildings"
+    },
+    {
+      "bbox": [
+        180.97401,
+        472.3203,
+        199.82167,
+        478.3017
+      ],
+      "text": "shall"
+    },
+    {
+      "bbox": [
+        202.34178,
+        472.3203,
+        236.35661,
+        478.3017
+      ],
+      "text": "conform"
+    },
+    {
+      "bbox": [
+        238.70274,
+        472.3203,
+        246.4369,
+        478.3017
+      ],
+      "text": "to"
+    },
+    {
+      "bbox": [
+        249.14664,
+        472.3203,
+        293.46543,
+        478.3017
+      ],
+      "text": "regulations"
+    },
+    {
+      "bbox": [
+        295.95848,
+        472.3203,
+        307.12239,
+        478.3017
+      ],
+      "text": "set"
+    },
+    {
+      "bbox": [
+        309.64249,
+        472.3203,
+        329.01695,
+        478.3017
+      ],
+      "text": "forth"
+    },
+    {
+      "bbox": [
+        331.48665,
+        472.3203,
+        339.33719,
+        478.3017
+      ],
+      "text": "in"
+    },
+    {
+      "bbox": [
+        341.80689,
+        472.3203,
+        358.01091,
+        478.3017
+      ],
+      "text": "Part"
+    },
+    {
+      "bbox": [
+        360.53101,
+        472.3203,
+        365.50155,
+        478.3017
+      ],
+      "text": "4"
+    },
+    {
+      "bbox": [
+        367.97125,
+        472.3203,
+        376.32173,
+        478.3017
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        378.77157,
+        472.3203,
+        393.2025,
+        478.3017
+      ],
+      "text": "this"
+    },
+    {
+      "bbox": [
+        395.69566,
+        472.3203,
+        419.30149,
+        478.3017
+      ],
+      "text": "Code."
+    },
+    {
+      "bbox": [
+        125.99491,
+        492.3417,
+        150.33278,
+        502.3017
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.87914,
+        492.3417,
+        176.35004,
+        502.3017
+      ],
+      "text": "3.2.6:"
+    },
+    {
+      "bbox": [
+        178.91985,
+        490.3203,
+        202.82797,
+        502.3017
+      ],
+      "text": "AZ"
+    },
+    {
+      "bbox": [
+        205.08038,
+        492.3417,
+        221.71433,
+        502.3017
+      ],
+      "text": "List"
+    },
+    {
+      "bbox": [
+        224.28374,
+        492.3417,
+        232.63453,
+        502.3017
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        235.20446,
+        492.3415,
+        282.89617,
+        502.3015
+      ],
+      "text": "Occupancy"
+    },
+    {
+      "bbox": [
+        285.48584,
+        492.3415,
+        343.2288,
+        502.3015
+      ],
+      "text": "Classification"
+    },
+    {
+      "bbox": [
+        138.35882,
+        512.7415,
+        153.813,
+        522.7015
+      ],
+      "text": "Use"
+    },
+    {
+      "bbox": [
+        156.35935,
+        512.7415,
+        165.8133,
+        522.7015
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        168.35965,
+        512.7415,
+        216.05136,
+        522.7015
+      ],
+      "text": "Occupancy"
+    },
+    {
+      "bbox": [
+        274.08245,
+        512.7415,
+        295.75696,
+        522.7015
+      ],
+      "text": "Brief"
+    },
+    {
+      "bbox": [
+        298.32677,
+        512.7415,
+        347.6606,
+        522.7015
+      ],
+      "text": "Description"
+    },
+    {
+      "bbox": [
+        415.6849,
+        512.7415,
+        463.3766,
+        522.7015
+      ],
+      "text": "Occupancy"
+    },
+    {
+      "bbox": [
+        406.68603,
+        524.6215,
+        472.24693,
+        534.5815
+      ],
+      "text": "Class/Sub-class"
+    },
+    {
+      "bbox": [
+        302.3999,
+        541.1815,
+        309.57736,
+        551.1415
+      ],
+      "text": "A"
+    },
+    {
+      "bbox": [
+        131.3999,
+        557.7415,
+        172.94798,
+        567.7015
+      ],
+      "text": "Adhesives"
+    },
+    {
+      "bbox": [
+        234.00258,
+        557.7415,
+        275.09769,
+        567.7015
+      ],
+      "text": "Excluding"
+    },
+    {
+      "bbox": [
+        277.68736,
+        557.7415,
+        327.46261,
+        567.7015
+      ],
+      "text": "manufacture"
+    },
+    {
+      "bbox": [
+        330.00896,
+        557.7415,
+        338.35955,
+        567.7015
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        340.80439,
+        557.7415,
+        361.42714,
+        567.7015
+      ],
+      "text": "basic"
+    },
+    {
+      "bbox": [
+        398.52739,
+        557.7415,
+        405.70485,
+        567.7015
+      ],
+      "text": "G"
+    },
+    {
+      "bbox": [
+        408.24766,
+        557.7415,
+        416.59818,
+        567.7015
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        419.168,
+        557.7415,
+        423.03508,
+        567.7015
+      ],
+      "text": "J"
+    },
+    {
+      "bbox": [
+        425.52813,
+        557.7415,
+        467.10326,
+        567.7015
+      ],
+      "text": "depending"
+    },
+    {
+      "bbox": [
+        469.57296,
+        557.7415,
+        479.5836,
+        567.7015
+      ],
+      "text": "on"
+    },
+    {
+      "bbox": [
+        131.3999,
+        569.6215,
+        181.29496,
+        579.5815
+      ],
+      "text": "manufacture"
+    },
+    {
+      "bbox": [
+        234.00258,
+        569.6215,
+        282.27092,
+        579.5815
+      ],
+      "text": "components"
+    },
+    {
+      "bbox": [
+        398.52739,
+        569.7415,
+        423.34534,
+        579.7015
+      ],
+      "text": "nature"
+    },
+    {
+      "bbox": [
+        425.89169,
+        569.7415,
+        434.24228,
+        579.7015
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        436.81199,
+        569.7415,
+        473.44712,
+        579.7015
+      ],
+      "text": "materials"
+    },
+    {
+      "bbox": [
+        398.52739,
+        581.6215,
+        433.38237,
+        591.5815
+      ],
+      "text": "involved"
+    },
+    {
+      "bbox": [
+        131.3999,
+        597.4615,
+        178.61864,
+        607.4215
+      ],
+      "text": "Advertising"
+    },
+    {
+      "bbox": [
+        181.08834,
+        597.4615,
+        213.88329,
+        607.4215
+      ],
+      "text": "displays"
+    },
+    {
+      "bbox": [
+        435.96812,
+        597.4615,
+        443.14558,
+        607.4215
+      ],
+      "text": "G"
+    },
+    {
+      "bbox": [
+        131.3999,
+        608.5015,
+        181.29496,
+        618.4615
+      ],
+      "text": "manufacture"
+    },
+    {
+      "bbox": [
+        131.3999,
+        623.9815,
+        180.13532,
+        633.9415
+      ],
+      "text": "Agricultural"
+    },
+    {
+      "bbox": [
+        182.77539,
+        623.9815,
+        224.95048,
+        633.9415
+      ],
+      "text": "machinery"
+    },
+    {
+      "bbox": [
+        234.00258,
+        623.9815,
+        272.21767,
+        633.9415
+      ],
+      "text": "Including"
+    },
+    {
+      "bbox": [
+        274.68737,
+        623.9815,
+        301.95853,
+        633.9415
+      ],
+      "text": "repairs"
+    },
+    {
+      "bbox": [
+        435.9761,
+        623.9815,
+        443.15356,
+        633.9415
+      ],
+      "text": "G"
+    },
+    {
+      "bbox": [
+        131.3999,
+        634.9015,
+        181.29496,
+        644.8615
+      ],
+      "text": "manufacture"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

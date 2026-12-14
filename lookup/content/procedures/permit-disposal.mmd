@@ -1,0 +1,12 @@
+%% Derived from BNBC 2020 Part II §§3.5.1–3.5.2 and Table 2.3.2, PDF 16–17.
+flowchart TD
+    A{"Correct and complete application under §3.2?"} -->|No| B["The time limit in §3.5.1 requires a correct and complete application"]
+    A -->|Yes| C["Identify the permit type and deadline in Table 2.3.2"]
+    C --> D{"Did the Building Official notify the applicant of approval or refusal within that period?"}
+    D -->|Yes| E["Use the decision communicated by the Building Official"]
+    D -->|No| J{"Has the specified period expired?"}
+    J -->|No| K["The application is still within the decision period"]
+    J -->|Yes| F{"Was the absence of notice brought to the Building Official's attention?"}
+    F -->|No| G["§3.5.2's notice condition remains unmet"]
+    F -->|Yes| H["Deemed approval under §3.5.2"]
+    H --> I["Lease and title terms, applicable regulations, bylaws, ordinances and Code requirements still govern"]

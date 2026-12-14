@@ -1,0 +1,1617 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3223\nexceed expected values considering material over-strength and strain\nhardening. The properties of elements and components after yielding shall\naccount for strength and stiffness degradation due to softening, buckling, or\nfracture as indicated by principles of mechanics or test data.\nA control point shall be selected for the model. For normal buildings, the control\npoint sh all be at the center of mass of the highest level (roof) of the structure.\n2.5.12.2 Analysis procedure (NSA)\nThe lateral forces shall be applied at the center of mass of each level and shall be\nproportional to the distribution obtained from a modal analysis for the\nfundamental mode of response in the direction under consideration. The lateral\nloads shall be increased incrementally in a monotonic manner.\n\"3\nAt the d increment of lateral loading, the total lateral force applied to the\nmodel shall be characterized by the term (cid:21)(cid:22). The incremental increases in\napplied lateral force should be in steps that are sufficiently small to permit\nsignificant changes in individual element behavior (such as yielding, buckling or\nfailure) to be detected. The first increment in lateral loading shall result in linear\nelastic behavior. At each loading step, the total applied lateral force, (cid:21)(cid:22) the\nlateral displacement of the control point, (cid:23)(cid:22) and the forces and deformations in\neach element shall be recorded. The analysis shall be continued until the\ndisplacement of the control point is at least 150 percent of the target\ndisplacement determined in accordance with Sec.2.5.12.3. The structure shall be\ndesigned so that the total applied lateral force does not decrease in any load\nincrement for control point displacements less than or equal to 125 percent of\nthe target displacement.\n2.5.12.3 Effective period and target displacement (NSA)\nA bilinear curve shall be fitted to the capacity curve, such that the first segment\nof the bilinear curve coincides with the capacity curve at 60 percent of the\neffective yield strength, the second segment coincides with the capacity curve at\nthe target displacement, and the area under the bilinear curve equals the area\nunder the capacity curve, between the origin and the target displacement. The\neffective yield strength, (cid:21)H corresponds to the total applied lateral force at the\nintersection of the two line segments. The effective yield displacement, (cid:23)H\ncorresponds to the control point displacement at the intersection of the two line\nsegments. The effective fundamental period, E< of the structure in the direction\nunder consideration shall be determined using Eq. 6.2.51 as follows:\nV \nT T 1 1\ne 1\nV \ny y (6.2.51)\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.8968,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.8968,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213223"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3223"
+    },
+    {
+      "bbox": [
+        125.9999,
+        113.20032,
+        486.12923,
+        123.76032
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            113.20032,
+            486.12923,
+            123.76032
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "exceedexpectedvaluesconsideringmaterialover-strengthandstrain"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "exceed expected values considering material over-strength and strain"
+    },
+    {
+      "bbox": [
+        125.9999,
+        127.24032,
+        486.10684,
+        137.80062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            127.24032,
+            486.10684,
+            137.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "hardening.Thepropertiesofelementsandcomponentsafteryieldingshall"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "hardening. The properties of elements and components after yielding shall"
+    },
+    {
+      "bbox": [
+        125.9999,
+        141.16062,
+        486.177,
+        151.72062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            141.16062,
+            486.177,
+            151.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "accountforstrengthandstiffnessdegradationduetosoftening,buckling,or"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "account for strength and stiffness degradation due to softening, buckling, or"
+    },
+    {
+      "bbox": [
+        125.9999,
+        155.20062,
+        394.80695,
+        165.76062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            155.20062,
+            394.80695,
+            165.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "fractureasindicatedbyprinciplesofmechanicsortestdata."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "fracture as indicated by principles of mechanics or test data."
+    },
+    {
+      "bbox": [
+        125.9999,
+        174.52062,
+        486.10393,
+        185.08062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            174.52062,
+            486.10393,
+            185.08062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Acontrolpointshallbeselectedforthemodel.Fornormalbuildings,thecontrol"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "A control point shall be selected for the model. For normal buildings, the control"
+    },
+    {
+      "bbox": [
+        125.9999,
+        187.48062,
+        471.84628,
+        198.04062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            187.48062,
+            471.84628,
+            198.04062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "pointshallbeatthecenterofmassofthehighestlevel(roof)ofthestructure."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "point sh all be at the center of mass of the highest level (roof) of the structure."
+    },
+    {
+      "bbox": [
+        125.9999,
+        206.44062,
+        290.45691,
+        217.00062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            206.44062,
+            290.45691,
+            217.00062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.5.12.2Analysisprocedure(NSA)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "2.5.12.2 Analysis procedure (NSA)"
+    },
+    {
+      "bbox": [
+        125.9999,
+        225.52062,
+        486.10828,
+        236.08062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            225.52062,
+            486.10828,
+            236.08062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Thelateralforcesshallbeappliedatthecenterofmassofeachlevelandshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "The lateral forces shall be applied at the center of mass of each level and shall be"
+    },
+    {
+      "bbox": [
+        125.9999,
+        238.48062,
+        486.11144,
+        249.04062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            238.48062,
+            486.11144,
+            249.04062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "proportionaltothedistributionobtainedfromamodalanalysisforthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "proportional to the distribution obtained from a modal analysis for the"
+    },
+    {
+      "bbox": [
+        125.9999,
+        251.44062,
+        486.10743,
+        262.00062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            251.44062,
+            486.10743,
+            262.00062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "fundamentalmodeofresponseinthedirectionunderconsideration.Thelateral"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "fundamental mode of response in the direction under consideration. The lateral"
+    },
+    {
+      "bbox": [
+        125.9999,
+        264.52062,
+        405.61179,
+        275.08062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            264.52062,
+            405.61179,
+            275.08062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "loadsshallbeincreasedincrementallyinamonotonicmanner."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "loads shall be increased incrementally in a monotonic manner."
+    },
+    {
+      "bbox": [
+        166.20037,
+        277.92462,
+        174.25057,
+        285.48462
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            166.20037,
+            277.92462,
+            174.25057,
+            285.48462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "\"3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "\"3"
+    },
+    {
+      "bbox": [
+        125.9999,
+        283.48062,
+        486.10962,
+        294.04062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            283.48062,
+            486.10962,
+            294.04062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Atthedincrementoflateralloading,thetotallateralforceappliedtothe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "At the d increment of lateral loading, the total lateral force applied to the"
+    },
+    {
+      "bbox": [
+        125.9999,
+        296.44052,
+        486.12342,
+        307.00062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            296.44052,
+            337.18216,
+            307.00062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "modelshallbecharacterizedbytheterm(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)"
+        },
+        {
+          "bbox": [
+            334.8004,
+            296.88452,
+            338.3393,
+            304.44452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)"
+        },
+        {
+          "bbox": [
+            339.12017,
+            296.44052,
+            486.12342,
+            307.00052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ".Theincrementalincreasesin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 68,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "model shall be characterized by the term (cid:21)(cid:22). The incremental increases in"
+    },
+    {
+      "bbox": [
+        125.99788,
+        309.52052,
+        486.08389,
+        320.08052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            309.52052,
+            486.08389,
+            320.08052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "appliedlateralforceshouldbeinstepsthataresufficientlysmalltopermit"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "applied lateral force should be in steps that are sufficiently small to permit"
+    },
+    {
+      "bbox": [
+        125.9976,
+        322.48052,
+        486.17758,
+        333.04052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9976,
+            322.48052,
+            486.17758,
+            333.04052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "significantchangesinindividualelementbehavior(suchasyielding,bucklingor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "significant changes in individual element behavior (such as yielding, buckling or"
+    },
+    {
+      "bbox": [
+        125.9976,
+        335.44052,
+        486.17261,
+        346.00052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9976,
+            335.44052,
+            486.17261,
+            346.00052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "failure)tobedetected.Thefirstincrementinlateralloadingshallresultinlinear"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "failure) to be detected. The first increment in lateral loading shall result in linear"
+    },
+    {
+      "bbox": [
+        125.9976,
+        348.52052,
+        486.10049,
+        359.08052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9976,
+            348.52052,
+            464.75174,
+            359.08052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "elasticbehavior.Ateachloadingstep,thetotalappliedlateralforce,(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)"
+        },
+        {
+          "bbox": [
+            462.3593,
+            348.96452,
+            465.8982,
+            356.52452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)"
+        },
+        {
+          "bbox": [
+            471.47684,
+            348.52052,
+            486.10049,
+            359.08052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "the"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 73,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "elastic behavior. At each loading step, the total applied lateral force, (cid:21)(cid:22) the"
+    },
+    {
+      "bbox": [
+        125.99561,
+        361.48052,
+        486.12284,
+        372.04052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99561,
+            361.48052,
+            320.31327,
+            372.04052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "lateraldisplacementofthecontrolpoint,(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            318.96,
+            361.92452,
+            322.49891,
+            369.48452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)"
+        },
+        {
+          "bbox": [
+            326.27757,
+            361.48052,
+            486.12284,
+            372.04052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "andtheforcesanddeformationsin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 74,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "lateral displacement of the control point, (cid:23)(cid:22) and the forces and deformations in"
+    },
+    {
+      "bbox": [
+        125.99833,
+        374.44052,
+        486.10868,
+        385.00052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99833,
+            374.44052,
+            486.10868,
+            385.00052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "eachelementshallberecorded.Theanalysisshallbecontinueduntilthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "each element shall be recorded. The analysis shall be continued until the"
+    },
+    {
+      "bbox": [
+        125.99845,
+        387.52052,
+        486.08396,
+        398.08052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99845,
+            387.52052,
+            486.08396,
+            398.08052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "displacementofthecontrolpointisatleast150percentofthetarget"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "displacement of the control point is at least 150 percent of the target"
+    },
+    {
+      "bbox": [
+        125.99845,
+        400.48052,
+        486.11064,
+        411.04052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99845,
+            400.48052,
+            486.11064,
+            411.04052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "displacementdeterminedinaccordancewithSec.2.5.12.3.Thestructureshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "displacement determined in accordance with Sec.2.5.12.3. The structure shall be"
+    },
+    {
+      "bbox": [
+        125.99845,
+        413.44052,
+        486.09627,
+        424.00052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99845,
+            413.44052,
+            486.09627,
+            424.00052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "designedsothatthetotalappliedlateralforcedoesnotdecreaseinanyload"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "designed so that the total applied lateral force does not decrease in any load"
+    },
+    {
+      "bbox": [
+        125.99845,
+        426.52052,
+        486.08019,
+        437.08052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99845,
+            426.52052,
+            486.08019,
+            437.08052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "incrementforcontrolpointdisplacementslessthanorequalto125percentof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "increment for control point displacements less than or equal to 125 percent of"
+    },
+    {
+      "bbox": [
+        125.99845,
+        439.48052,
+        234.36133,
+        450.04052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99845,
+            439.48052,
+            234.36133,
+            450.04052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "thetargetdisplacement."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "the target displacement."
+    },
+    {
+      "bbox": [
+        125.99845,
+        459.16052,
+        385.61517,
+        469.72052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99845,
+            459.16052,
+            385.61517,
+            469.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.5.12.3Effectiveperiodandtargetdisplacement(NSA)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 49,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "2.5.12.3 Effective period and target displacement (NSA)"
+    },
+    {
+      "bbox": [
+        125.99845,
+        478.48052,
+        485.96651,
+        489.04052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99845,
+            478.48052,
+            485.96651,
+            489.04052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Abilinearcurveshallbefittedtothecapacitycurve,suchthatthefirstsegment"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "A bilinear curve shall be fitted to the capacity curve, such that the first segment"
+    },
+    {
+      "bbox": [
+        125.99845,
+        491.44052,
+        486.09948,
+        502.00052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99845,
+            491.44052,
+            486.09948,
+            502.00052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "ofthebilinearcurvecoincideswiththecapacitycurveat60percentofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "of the bilinear curve coincides with the capacity curve at 60 percent of the"
+    },
+    {
+      "bbox": [
+        125.99845,
+        504.52052,
+        486.08491,
+        515.08052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99845,
+            504.52052,
+            486.08491,
+            515.08052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "effectiveyieldstrength,thesecondsegmentcoincideswiththecapacitycurveat"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "effective yield strength, the second segment coincides with the capacity curve at"
+    },
+    {
+      "bbox": [
+        125.99845,
+        517.48052,
+        486.1109,
+        528.04052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99845,
+            517.48052,
+            486.1109,
+            528.04052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "thetargetdisplacement,andtheareaunderthebilinearcurveequalsthearea"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "the target displacement, and the area under the bilinear curve equals the area"
+    },
+    {
+      "bbox": [
+        125.99845,
+        530.44052,
+        486.10827,
+        541.00052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99845,
+            530.44052,
+            486.10827,
+            541.00052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "underthecapacitycurve,betweentheoriginandthetargetdisplacement.The"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "under the capacity curve, between the origin and the target displacement. The"
+    },
+    {
+      "bbox": [
+        125.99845,
+        543.52052,
+        486.10724,
+        554.08052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99845,
+            543.52052,
+            243.10817,
+            554.08052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "effectiveyieldstrength,(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)"
+        },
+        {
+          "bbox": [
+            240.60029,
+            543.96452,
+            245.37668,
+            551.52452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "H"
+        },
+        {
+          "bbox": [
+            249.47779,
+            543.52052,
+            486.10724,
+            554.08052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "correspondstothetotalappliedlateralforceatthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 76,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "effective yield strength, (cid:21)H corresponds to the total applied lateral force at the"
+    },
+    {
+      "bbox": [
+        125.99945,
+        556.48042,
+        485.3757,
+        567.04052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99945,
+            556.48042,
+            480.99722,
+            567.04052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "intersectionofthetwolinesegments.Theeffectiveyielddisplacement,(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            480.59931,
+            556.92442,
+            485.3757,
+            564.48442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "H"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 71,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "intersection of the two line segments. The effective yield displacement, (cid:23)H"
+    },
+    {
+      "bbox": [
+        125.99534,
+        569.44042,
+        486.10632,
+        580.00042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99534,
+            569.44042,
+            486.10632,
+            580.00042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "correspondstothecontrolpointdisplacementattheintersectionofthetwoline"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "corresponds to the control point displacement at the intersection of the two line"
+    },
+    {
+      "bbox": [
+        125.99611,
+        582.52042,
+        486.12114,
+        593.08042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99611,
+            582.52042,
+            336.27312,
+            593.08042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "segments.Theeffectivefundamentalperiod,E"
+        },
+        {
+          "bbox": [
+            334.79963,
+            582.96442,
+            338.88936,
+            590.52442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "<"
+        },
+        {
+          "bbox": [
+            341.87725,
+            582.52042,
+            486.12114,
+            593.08042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "ofthestructureinthedirection"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 68,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "segments. The effective fundamental period, E< of the structure in the direction"
+    },
+    {
+      "bbox": [
+        125.99711,
+        595.48042,
+        431.06313,
+        606.04042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99711,
+            595.48042,
+            431.06313,
+            606.04042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "underconsiderationshallbedeterminedusingEq.6.2.51asfollows:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "under consideration shall be determined using Eq. 6.2.51 as follows:"
+    },
+    {
+      "bbox": [
+        235.19991,
+        602.34604,
+        255.41255,
+        612.38097
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            235.19991,
+            602.37697,
+            240.94128,
+            612.38097
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.004,
+          "text": "V"
+        },
+        {
+          "bbox": [
+            247.06534,
+            602.34604,
+            255.41255,
+            612.35043
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.00439,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.004
+        },
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 10.00439
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "V "
+    },
+    {
+      "bbox": [
+        198.83893,
+        606.29488,
+        256.44462,
+        618.86097
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.83893,
+            608.85697,
+            204.57031,
+            618.86097
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.004,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            210.47962,
+            608.82696,
+            215.96138,
+            618.83096
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.004,
+          "text": ""
+        },
+        {
+          "bbox": [
+            217.19917,
+            608.85697,
+            222.93056,
+            618.86097
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.004,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            239.75978,
+            606.29488,
+            256.44462,
+            614.47987
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.185,
+          "text": "11"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.004
+        },
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 10.004
+        },
+        {
+          "characters": 2,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.185
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "T T 1 1"
+    },
+    {
+      "bbox": [
+        203.76075,
+        612.77487,
+        225.48456,
+        620.98443
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            203.76075,
+            612.79943,
+            207.49419,
+            620.98443
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.185,
+          "text": "e"
+        },
+        {
+          "bbox": [
+            221.39984,
+            612.77487,
+            225.48456,
+            620.95988
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.185,
+          "text": "1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.185
+        },
+        {
+          "characters": 1,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.185
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "e 1"
+    },
+    {
+      "bbox": [
+        232.44016,
+        616.86665,
+        255.653,
+        626.90097
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            232.44016,
+            616.89697,
+            238.18153,
+            626.90097
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.004,
+          "text": "V"
+        },
+        {
+          "bbox": [
+            247.3058,
+            616.86665,
+            255.653,
+            626.87104
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.00439,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.004
+        },
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 10.00439
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "V "
+    },
+    {
+      "bbox": [
+        238.91972,
+        620.71943,
+        450.05643,
+        631.72042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            238.91972,
+            620.71943,
+            258.39785,
+            628.90443
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.185,
+          "text": "yy"
+        },
+        {
+          "bbox": [
+            413.63928,
+            621.16042,
+            450.05643,
+            631.72042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(6.2.51)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 2,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.185
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "y y (6.2.51)"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 43,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 175,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3223       exceed expected values considering material over-strength and strain hardening. The properties of elements and components after yielding shall account for strength and stiffness degradation due to softening, buckling, or fracture as indicated by principles of mechanics or test data.  A control point shall be selected for the model. For normal buildings, the control point shall be at the center of mass of the highest level (roof) of the structure. 2.5.12.2 Analysis procedure (NSA) The lateral forces shall be applied at the center of mass of each level and shall be proportional to the distribution obtained from a modal analysis for the fundamental mode of response in the direction under consideration. The lateral loads shall be increased incrementally in a monotonic manner. At the  d\"3 increment of lateral loading, the total lateral force applied to the model shall be characterized by the term (cid:21)(cid:22). The incremental increases in applied lateral force should be in steps that are sufficiently small to permit significant changes in individual element behavior (such as yielding, buckling or failure) to be detected. The first increment in lateral loading shall result in linear elastic behavior. At each loading step, the total applied lateral force, (cid:21)(cid:22) the lateral displacement of the control point, (cid:23)(cid:22) and the forces and deformations in each element shall be recorded. The analysis shall be continued until the displacement of the control point is at least 150 percent of the target displacement determined in accordance with Sec.2.5.12.3. The structure shall be designed so that the total applied lateral force does not decrease in any load increment for control point displacements less than or equal to 125 percent of the target displacement. 2.5.12.3 Effective period and target displacement (NSA) A bilinear curve shall be fitted to the capacity curve, such that the first segment of the bilinear curve coincides with the capacity curve at 60 percent of the effective yield strength, the second segment coincides with the capacity curve at the target displacement, and the area under the bilinear curve equals the area under the capacity curve, between the origin and the target displacement. The effective yield strength, (cid:21)H corresponds to the total applied lateral force at the intersection of the two line segments. The effective yield displacement, (cid:23)H corresponds to the control point displacement at the intersection of the two line segments. The effective fundamental period, E< of the structure in the direction under consideration shall be determined using Eq. 6.2.51 as follows: yyeVVTT111  (6.2.51) BNBC 2020Part VIChapter 2",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3223\nexceed expected values considering material over-strength and strain\nhardening. The properties of elements and components after yielding shall\naccount for strength and stiffness degradation due to softening, buckling, or\nfracture as indicated by principles of mechanics or test data.\nA control point shall be selected for the model. For normal buildings, the control\npoint sh all be at the center of mass of the highest level (roof) of the structure.\n2.5.12.2 Analysis procedure (NSA)\nThe lateral forces shall be applied at the center of mass of each level and shall be\nproportional to the distribution obtained from a modal analysis for the\nfundamental mode of response in the direction under consideration. The lateral\nloads shall be increased incrementally in a monotonic manner.\n\"3\nAt the d increment of lateral loading, the total lateral force applied to the\nmodel shall be characterized by the term (cid:21)(cid:22). The incremental increases in\napplied lateral force should be in steps that are sufficiently small to permit\nsignificant changes in individual element behavior (such as yielding, buckling or\nfailure) to be detected. The first increment in lateral loading shall result in linear\nelastic behavior. At each loading step, the total applied lateral force, (cid:21)(cid:22) the\nlateral displacement of the control point, (cid:23)(cid:22) and the forces and deformations in\neach element shall be recorded. The analysis shall be continued until the\ndisplacement of the control point is at least 150 percent of the target\ndisplacement determined in accordance with Sec.2.5.12.3. The structure shall be\ndesigned so that the total applied lateral force does not decrease in any load\nincrement for control point displacements less than or equal to 125 percent of\nthe target displacement.\n2.5.12.3 Effective period and target displacement (NSA)\nA bilinear curve shall be fitted to the capacity curve, such that the first segment\nof the bilinear curve coincides with the capacity curve at 60 percent of the\neffective yield strength, the second segment coincides with the capacity curve at\nthe target displacement, and the area under the bilinear curve equals the area\nunder the capacity curve, between the origin and the target displacement. The\neffective yield strength, (cid:21)H corresponds to the total applied lateral force at the\nintersection of the two line segments. The effective yield displacement, (cid:23)H\ncorresponds to the control point displacement at the intersection of the two line\nsegments. The effective fundamental period, E< of the structure in the direction\nunder consideration shall be determined using Eq. 6.2.51 as follows:\nV \nT T 1 1\ne 1\nV \ny y (6.2.51)\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

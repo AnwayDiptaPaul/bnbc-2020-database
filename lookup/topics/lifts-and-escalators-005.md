@@ -1,0 +1,42 @@
+# lifts-and-escalators
+
+- [For the purpose of population estimation, the density of people shall be based](../records/f6/f6be888f1205e34e9504d9e035c2326e249e19ccf84f44848559f35e9caa6b1c.json) · `bnbc:2020:p08:chapter:4:clause:4.3.1.4`
+- [For the safety considerations of lift installations and effective utilization of lift](../records/09/098fba2be2bcde39fe7a00cd6d50f48002fbf0580d8415e50c05148d60a2e27c.json) · `bnbc:2020:p08:chapter:4:clause:4.1.4.6`
+- [General](../records/68/685e09a25b5af2a7b0448be7b1b08b5bac0a538c0bc83b122446edd7c44dc028.json) · `bnbc:2020:p08:chapter:4:clause:4.1`
+- [General](../records/ff/ff77fb97c166c6922308def86eb06a25d94b8694dd1db28359dbdde015ae53f5.json) · `bnbc:2020:p08:chapter:4:clause:4.2.1`
+- [General](../records/0c/0c7bfda421d3a043c3e82aef4d9d38915097332e26cec863d8c9e8b7b5111a33.json) · `bnbc:2020:p08:chapter:4:clause:4.4.1`
+- [General](../records/b8/b8609dfa4fa7e29da1669e6f14bafeba062ef3a7349acf3ebfa2bd0c357fd3ec.json) · `bnbc:2020:p08:chapter:4:clause:4.6.1`
+- [Generally lifts, escalators and moving walks shall not be regarded as](../records/c4/c4020c2fee8cee26c112059f03d5819046a99cb74bf25bfeebc41dbffa82aafa.json) · `bnbc:2020:p04:chapter:3:clause:3.2.3`
+- [Grooves of drums, sheaves and pulleys of lifts shall also be examined when](../records/a9/a95d1a7afda7a8bda2ac8e0f3f9ce225568d39785e8ad914e10c11846c89c6c0.json) · `bnbc:2020:p08:chapter:4:clause:4.8.4`
+- [Guide Rails](../records/60/60f3270877071fcf949f6d9aa923cdfadf6d668873a018cca9f5710789ec51c5.json) · `bnbc:2020:p08:chapter:4:clause:4.2.5`
+- [Guide rails shall be made of high quality steel, straight and of proper thickness.](../records/c9/c9953b914439094e6a94f7e52435fe122ac3972406938bfc1329047815ccb2a0.json) · `bnbc:2020:p08:chapter:4:clause:4.2.5.1`
+- [Hall buttons](../records/01/010e4338fdca31fd054d83314840bc22409bbcd0086f0409ece562a331c117dc.json) · `bnbc:2020:p08:chapter:4:clause:4.2.9.1`
+- [Hall Buttons, Hall Lanterns and Special Signs](../records/51/514a4a64ec557b2a08248ca7d7fd2b1646a8b9cdfbe1020a61be65e75b4188df.json) · `bnbc:2020:p08:chapter:4:clause:4.2.9`
+- [Hall lantern](../records/d7/d76b053936a514f1f326713048d04706cab169b7020d95bd37f41eee64be37f2.json) · `bnbc:2020:p08:chapter:4:clause:4.2.9.2`
+- [Hand or finger guards shall be provided at the point where the handrails enter](../records/d3/d3059d029c0f8a529d851a007d986bfc77a279d378a0807a718c6595449479d6.json) · `bnbc:2020:p08:chapter:4:clause:4.5.3.3`
+- [Handling capacity and interval](../records/ae/ae0487d1ef44ea110c0a295ed7572640753b44f2b8e8bb0c72fd496a2a4daff4.json) · `bnbc:2020:p08:chapter:4:clause:4.3.1.6`
+- [Handrails](../records/20/206b65f97985b5729c614be4358cc8d78d9777f678fb342dc4ce3fc1d860f9b4.json) · `bnbc:2020:p08:chapter:4:clause:4.4.2.6`
+- [Handrails](../records/f3/f3552828c0bb21d6f7b9d6314cdf9e7c5a0f2b467817cc06ac6f987b5b1adff4.json) · `bnbc:2020:p08:chapter:4:clause:4.5.3`
+- [Height of the entrance to the lift car shall not be less than 2 m.](../records/f9/f9e7e7728d08ccf8300d443cf1763da25f68c42ff9404ffa64b1945aa518d177.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.7`
+- [High speed lifts with gearless machine shall, in all cases, have machine room](../records/bd/bdde0a6fa8ea32d769e9aa3a12e3e37dc69e10967e8f7a8db74ad514b2526e05.json) · `bnbc:2020:p08:chapter:4:clause:4.3.4.3`
+- [If a machine room on the lift well is impracticable for architectural or other](../records/51/510c695b0f6689705a129fc78bd970e0a7a01a4976d30941810f874a999078d6.json) · `bnbc:2020:p08:chapter:4:clause:4.3.4.2`
+- [If an unloading area is restricted, such restrictions as doors or gates shall be](../records/67/67a9951daed84af494b8d5e9ceb217ae8ca9bebf55ad32067b3ab06cd02c64cc.json) · `bnbc:2020:p08:chapter:4:clause:4.4.1.3`
+- [In addition, an audible signal shall preferably be installed which shall sound to](../records/10/10cb64baeca756fc0053c858089ad160d285a3dd5fa75e83e7ee7ddc9e20c617.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.17`
+- [In case of a group of two or more lift wells, arrangements shall be provided to](../records/a7/a7a7dc7fb5fdad31a132a02bd4dafa796ac80db29c85345eea283cc8e97701d9.json) · `bnbc:2020:p08:chapter:4:clause:4.2.6.5`
+- [In case of escalators and moving walks, periodic examination of balustrades,](../records/f1/f15e9724fd97a1acde466b78ae824285e754cffaacf3696f99eba37b79101ef6.json) · `bnbc:2020:p08:chapter:4:clause:4.8.5`
+- [In case of lift, periodic examination of wire ropes, components of landing and](../records/db/db1c274e9470d0a949604a10bb12451d5ec7987451992555af2e82f3a7fd4cc4.json) · `bnbc:2020:p08:chapter:4:clause:4.8.3`
+- [In case of passenger lifts, solid sliding doors shall preferably be provided for](../records/15/15b1e630adc8d5c65e33538da0868d8bea1555adbcf591011d7dd813f93d6080.json) · `bnbc:2020:p08:chapter:4:clause:4.2.4.4`
+- [In installations with more than two lifts in a bank, a telephone or other device](../records/e8/e84b68b5e481c4b1292066584952bf4d914746fc0febf23e8ac26ab21748268e.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.19`
+- [In lift slabs, bonded bottom reinforcement shall be detailed in](../records/dc/dc42b0f7ed57d0ce0e00d1f30dad0dbe7ea40c001e7008bb095985e73ca58451.json) · `bnbc:2020:p06:chapter:9:clause:9.12.8`
+- [In multi-story residential buildings, hotels and hospitals, lift well shall be](../records/9f/9f7f754efc82d6e1dd126873090e9f706f4957ea95a9443acefa89b85dda9d72.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.22`
+- [In slabs with shear heads and in lift slab construction where it is not](../records/e8/e8f781dc63f3edeb5542c195471a285a278948010a857ddeca58bb56157af3c1.json) · `bnbc:2020:p06:chapter:9:clause:9.12.9`
+- [In slabs with shearheads and in lift-slab construction where it is not](../records/31/319a48c7df012ebf4739aa83f930b68990704f71c9b0c22db86258c5dda8b836.json) · `bnbc:2020:p06:chapter:6:clause:6.5.3.8.6`
+- [Independent door closing push button shall be provided in the lift car to allow](../records/75/7594cf879aafa5da85c3a26c728473b3ccaea51e523780deabd578b8b0ffd1fb.json) · `bnbc:2020:p08:chapter:4:clause:4.3.6.7`
+- [Inspection and Certification](../records/1d/1d93f7b749348ce1662c4d262057522c6e8125deba830451ed87ce490cb703c8.json) · `bnbc:2020:p08:chapter:4:clause:4.7`
+- [It shall be unlawful to install, extend, alter, repair or maintain lift, escalator or](../records/54/5401b17b6c17c7a8343f9ae2629a3b829989de9c899292e725ced0a468c2dfc9.json) · `bnbc:2020:p08:chapter:4:clause:4.1.2.4`
+- [It shall have facility to level or re-level the lift car within  13 mm. The leveling](../records/aa/aa5e23bf9bf63593125edb454785c60799064965c3a7a949ac865855aec4da75.json) · `bnbc:2020:p08:chapter:4:clause:4.3.6.4`
+- [Landing Doors](../records/75/75dcd124028caa4679e5b0f234f6fdbc0e73879d4247d3b6e8eb9c6d781b1556.json) · `bnbc:2020:p08:chapter:4:clause:4.2.4`
+- [Landings](../records/9a/9ae679d0f8eb448da96bc6b20293794c048950f8d72cb964e49ac128606e09fc.json) · `bnbc:2020:p08:chapter:4:clause:4.4.2.8`
+- [Landings](../records/fc/fcb8c64a5ed14cc5928ba1d0ca222827561ae7dc09c8a42d7a909b7336f5bb22.json) · `bnbc:2020:p08:chapter:4:clause:4.5.5`
+- [Lift](../records/bd/bd9d89c6eb56ac6036180710b2e35add8d857c48c714cd8b9ac42a0cc107c271.json) · `bnbc:2020:p08:chapter:4:clause:4.6.2.1`
+- [Lift](../records/24/24ef51e16122d8cf906cb89be91d3dc383cc922e440f24e1943813337ec8b941.json) · `bnbc:2020:p08:chapter:4:clause:4.7.3.1`

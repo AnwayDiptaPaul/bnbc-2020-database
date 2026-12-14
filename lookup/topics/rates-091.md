@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 458 · Sealer for exterior emulsion paint](../records/fb/fb334c03225f20053c83d6c5658b4ce3afee5d6ddd44488995dc9c3628c65f3b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0028:table:1:row:25`
+- [PWD item 459 · Standard Silicon based paint/coating](../records/f1/f13917c177d647bf1211433dc06693cce8d8fd6cb64ab75285c89edab8b93823.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0028:table:1:row:26`
+- [PWD item 46 · Hire charge of diesel operated 1/4 cusec capacity water pump](../records/d6/d65588e9e8fa9de6315525198eb41b421f9cd778936be76ed5128b4c61b9631f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0015:table:1:row:22`
+- [PWD item 460 · Premium Silicon based paint/coating](../records/d5/d54866f04b3cab22ed8355285e892354f6c6e93f6fc260138bd2ff32953c4c8f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0028:table:1:row:27`
+- [PWD item 461 · Ready-mix putty ( exterior)](../records/70/709afb1e5741ad1a1306385f6a84e72b7093dc3595084d0214edbfb58a3e931b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0028:table:1:row:28`
+- [PWD item 462 · Ready-mix putty ( interior)](../records/0a/0a36ee5cbf87eb55f6f29c090047e291f02031c512f2a8b1a4c302119d885d1f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0028:table:1:row:29`
+- [PWD item 463 · Thinner for oil-based paint (turpentine) for general purpose](../records/9f/9faf3cb53c8453e0444c5a5fe1a5aebce4d8a6313ae4deddc03f6ec2b1e98bd9.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0028:table:1:row:30`
+- [PWD item 464 · Synthetic polyvinyl (S.P.) distemper](../records/e0/e0978bd8e55380e1cc3a0b9f88c819580afb4193fcf4a91d6f3e6c9a4b0a1ce3.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0028:table:1:row:31`
+- [PWD item 465 · Synthetic polyvinyl (S.P.) distemper primer /sealer](../records/fd/fdca9927090d959fb7c477771d8f4e1cc1018afcd453a959bb18ac6dbf6e577e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0028:table:1:row:32`
+- [PWD item 466 · Acrylic plastic emulsion paint (plastic/matt finish)](../records/ea/ea40488fb143f1ded325f8a08a4e603f54ffa01de303855cc9246b91fe9b4461.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0028:table:1:row:33`
+- [PWD item 467 · Acrylic plastic emulsion paint (silky finish)](../records/f6/f6fb4eead80c9f7d9366be081fd96ce3d23083de3b966e7e9888deaba35f49e0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0028:table:1:row:34`
+- [PWD item 468 · Acrylic plastic emulsion paint (odorless)](../records/a2/a2c120f946b1882597b1955889cdc144bd9bfc98ec1c0199f179de296bee6119.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0028:table:1:row:35`
+- [PWD item 469 · Sealer for acrylic plastic emulsion paint](../records/69/692e58bc32fc840ed2125f955bc2e6a8a707472a5b9e88edc327ff37505c9c64.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0028:table:1:row:36`
+- [PWD item 47 · Hire charge of electricity operated 1 cusec capacity water pump](../records/dc/dc2ef272e4a5c22ba893e31390fa41c54dd60e4887383673b7c4c6569381b476.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0015:table:1:row:23`
+- [PWD item 470 · Standard synthetic enamel paint](../records/e8/e87502ecf947014834dd4e5fca3fba138fcc4b381fc6db12ca6c1376d4a205ca.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0028:table:1:row:37`
+- [PWD item 471 · Premium synthetic enamel paint](../records/96/9694afe45b5243effa7e59f9594c8bb89ce45a389daa152598b5cdb5c39e6154.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0028:table:1:row:38`
+- [PWD item 472 · Oil based anticorrosive primer](../records/5a/5ae363c0adbf065c478f3730b455d6eb867c6e69f0be8d912387a1de3984563f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0028:table:1:row:39`
+- [PWD item 473 · Thinner for oil-based paint (turpentine) for general purpose](../records/87/87216aa27a388fcd028b72a6a96e9ecbe03350015189fbba7b0c57770572b6c7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0028:table:1:row:40`
+- [PWD item 474 · Chlorinated rubber paint](../records/c5/c51613814d6a8d42b5e3b0a70446703850825f4cff8349b1447dd87ae778a035.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0028:table:1:row:41`
+- [PWD item 475 · Chlorinated rubber sealer](../records/79/79f0227f6339a8096da98cfe709d8d468f9e1e3944323515d94c73098b5d65d6.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0028:table:1:row:42`
+- [PWD item 476 · Chlorinated rubber paint thinner](../records/80/80a71db81044c23daba77a0917624bdd7890a15ea809885473b815c43626f7a8.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0028:table:1:row:43`
+- [PWD item 478 · Standard Duco Paint](../records/5d/5da0d628bb2cc50b753500db230fa513debb8f3df66cd20bcb952c25eed262fb.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0029:table:1:row:4`
+- [PWD item 479 · Premium Duco Paint](../records/19/19f772720658cc024cc36b75c6f26c54fd2ded9e5583a08a74481621ade45773.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0029:table:1:row:5`
+- [PWD item 48 · Hire charge of 1 cusec capacity diesel operated water pump](../records/f4/f4634e954f46adaa09561b35f9cbad8ec05e1f8ea61bd2ff6eebefab92993831.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0015:table:1:row:24`
+- [PWD item 480 · Standard Tua colour](../records/e4/e4e45262ac3a6e87fe2f059d8c8e688057dc3e25334c338f1115c30ba1a9a35f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0029:table:1:row:6`
+- [PWD item 481 · Premium Tua colour](../records/c7/c74ed9bf433613d861ee43bb6fb3b94c0e189400f34533ccf16fb8f39d7e8f2e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0029:table:1:row:7`
+- [PWD item 482 · Standard NC Thinner for duco paint](../records/ec/ecb4d437934d94018adaedf1a73a56bcf8f0a3d6d0923851508f94b8384aeb6d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0029:table:1:row:8`
+- [PWD item 483 · Premium NC Thinner for duco paint](../records/4b/4b40efec79e38148077cca717d0590f22680530f50ea7c795ba897fcca828672.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0029:table:1:row:9`
+- [PWD item 484 · Standard Al Karin Astor](../records/c6/c651a2e272a9dec9696d8cb92175cc18ef2a6d455718fc2c0e272d9ebc1cfb8e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0029:table:1:row:10`
+- [PWD item 485 · Premium Al Karin Astor](../records/54/54287562cd769199fc76e6ec78618a400ebab7bf48c67708a9072e7f7f36cab7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0029:table:1:row:11`
+- [PWD item 486 · Hardener (putty) for doco paint](../records/27/277b8cf2c520fb1f6329e734d8fdd74883a85ad96a9817d8a8752ab01d2b69b4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0029:table:1:row:12`
+- [PWD item 487 · Hardener( hyco.mat)](../records/c7/c7d1f455402c2f69d05809372f68ebedd3d04d56050b90a841d781c05df2a036.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0029:table:1:row:13`
+- [PWD item 488 · steel Formica](../records/56/56c80c7ecf5d8d6a18db015148b219aa7ca798c4494c359463128cce337ad793.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0029:table:1:row:14`
+- [PWD item 489 · Wood grain filler](../records/a4/a44abe509627b43a1a1911520cced7a0221ea1d29109738ceb9ba5fe2665b660.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0029:table:1:row:15`
+- [PWD item 49 · Fuel & lubricant for mixer machine, vibrator, pump etc.](../records/dc/dc3f9b79e94c0ce41fbda0421c143966e069dabc77a4026ca527d39874f264bf.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0015:table:1:row:25`
+- [PWD item 490 · PU base coat clear sealer](../records/52/52b17de3a1f295305ae523f754ce91a77d380b24b823457012a099715e597154.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0029:table:1:row:16`
+- [PWD item 491 · PU top coat pigmented](../records/95/951162afb455499871898224375e45c0ea5ec5616d7606a2f36246d5d08cadac.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0029:table:1:row:17`
+- [PWD item 492 · PU general purpose hardener](../records/05/05525a04838ccb521f2441760df8d7fb723fcf834ca4fdd6669d20bf7cbb904d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0029:table:1:row:18`
+- [PWD item 493 · Wood putty clear](../records/f4/f47c83fabf5f5106c7ae6871825787b951e5ec22c0b14554e47f0ca6f0098c04.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0029:table:1:row:19`
+- [PWD item 494 · Solvent stain teak](../records/ce/ce3d91087d914fd085f6866c4f3798eaf29457211a579eef7ccdca0e05b16d74.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0029:table:1:row:20`

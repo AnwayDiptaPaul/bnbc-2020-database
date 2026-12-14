@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    186.24023,
+    389.3816,
+    425.80215,
+    399.3416
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 9,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.42:at:pdf-0219-line-0009-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.42",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.42",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 219,
+  "raw_line_sha256": "ad0e00e09ea3ec5d0500478ce06974403eec4a10b249a6d27a45ba707c4a57ab",
+  "raw_page": "raw/part-03/page-0219.json",
+  "raw_page_sha256": "447faf0f2bf2aaa7a8bb3805c71fc9d117d42309447bab5693e6bb2181626c95",
+  "raw_text": "Figure 3.D.42 Service Identification Signs at Destination",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0219-l0009-b79b4af98903.png",
+    "pdf_page": 219,
+    "pixel_bbox": [
+      443,
+      817,
+      1390,
+      1199
+    ],
+    "pixels": [
+      947,
+      382
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "cd2b0f9aab1a10c50aede98819618d8294e6768b137e17023e0cd201b81d0c8e",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    147.96,
+    272.64,
+    463.2,
+    399.3416
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.26.4"
+  ],
+  "text_offset": 0
+}

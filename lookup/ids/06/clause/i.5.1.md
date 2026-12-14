@@ -1,0 +1,1 @@
+- [The Nominal compression strength of a nodal zone, F , shall be](../../../records/c5/c5a24eae7730c3a0eab1250c0c07452663d5c4de1d3c2d0153a0e98d2257394b.json) · PDF 1227

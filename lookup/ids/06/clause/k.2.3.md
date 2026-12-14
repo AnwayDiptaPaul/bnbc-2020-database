@@ -1,0 +1,1 @@
+- [Headed bolts and headed studs having a geometry that has been demonstrated to](../../../records/24/2489af77f5a7051cd522db9d1ee84481e2fed36db2ffceef57bef4f3808fb031.json) · PDF 1263

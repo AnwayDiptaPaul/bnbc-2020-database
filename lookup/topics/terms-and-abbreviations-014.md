@@ -1,0 +1,42 @@
+# terms-and-abbreviations
+
+- [GLAZING](../records/96/963ec3b6a74f054260d7f6e53680e290b80a593758176091133f0d74d46212c6.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:glazing:pdf-0049-line-0035`
+- [GLAZING, IMPACT RESISTANT](../records/82/82ee412d8c6928aae6d0f33aadc8af664232dcff0505970d46fdccf4dbeac21b.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:glazing-impact-resistant:pdf-0050-line-0002`
+- [GOODS LIFT](../records/cb/cbd00a835b798180a8dcdb3ba6852830130e5ad4cf98ae93488d21ec074673ca.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:goods-lift:pdf-0249-line-0032`
+- [GOUGE](../records/77/7724ca376e3638978ed47387e12edb02247bd07e0025e1861cc70b484068cd56.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:gouge:pdf-0752-line-0014`
+- [GOVERNMENT](../records/76/764b67035660b6cf453908c7b5a9e7569d83faed208819573111b27d3178b661.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:government`
+- [GOVERNOR](../records/52/525592b22d6ffb0c7abc6e6e880c7d61fc2d681a0930a5cd31f7b193bc305ff8.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:governor:pdf-0250-line-0002`
+- [GRADE](../records/cf/cfcabe1ae108e0cfe806c4b79548d332c4cd26d5ea1cb8a559ea2bb587d02368.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:grade`
+- [GRAVITY AXIS](../records/14/148808946ec4e2b3550fb92043a692b6d6517a99426a7e206c53e1a7d9e48d1a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:gravity-axis:pdf-0752-line-0017`
+- [GRAVITY FRAME](../records/81/81d5c9dfed8db596e496cb23ed0668157d5d966cb42add138167e40164e1bae9.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:gravity-frame:pdf-0752-line-0019`
+- [GRAVITY LOAD](../records/3f/3f6c0a6e76fb772a3d9487e0775d2531b0a4e03a48c14595d740ddb9a04dc29b.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:gravity-load:pdf-0752-line-0021`
+- [GRIP (OF BOLT)](../records/92/92321ab2cf51c1deaf9d65cfd5acfc6a556710f11568aabfe4eca07641876d10.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:grip-of-bolt:pdf-0752-line-0023`
+- [GROOVE WELD](../records/7f/7f23d9c26f338faf98e91202795590ff5de6a0da2687dbae12d17bee2f65acb0.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:groove-weld:pdf-0752-line-0024`
+- [Guard](../records/18/1882814bd173699fe80d691b8bb309e80f56ad2c8041643bf031cc46d858af26.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:guard:pdf-0009-line-0002`
+- [GUIDE RAILS](../records/ec/ec4a9fcb9836ce58d770456f24e71f71fdb32268dd10bc8d47a06b475c848897.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:guide-rails:pdf-0250-line-0006`
+- [GUIDE RAILS FIXING](../records/2c/2ccecf90d54c802f2eff428d1d060224798207730ced2170208cb454f882fa0b.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:guide-rails-fixing:pdf-0250-line-0008`
+- [GUIDE RAILS SHOE](../records/86/86fa7177bd082c2b4209d9def73502b2bf428d082cd5b0ed0a4f9fc99e38bb51.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:guide-rails-shoe:pdf-0250-line-0010`
+- [GUSSET PLATE](../records/97/97e2e8be522f892dccd179dc7619443b7c5ba8b8151b7df829320ea6e5215078.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:gusset-plate:pdf-0752-line-0026`
+- [HANDLING CAPACITY](../records/a5/a55cc522d02314df1a1c01db2b93a0d2c594b38af51229d5e6f53dd27f113b20.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:handling-capacity:pdf-0250-line-0012`
+- [Head Room Clearance](../records/c8/c8e70b16cd8d2bb3e64088ed8ae4a99efa49695dcb6f6a15380c98582e1e3fbb.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:head-room-clearance:pdf-0009-line-0004`
+- [HEAT FLUX](../records/94/940d5dd0723c61bdd1bac14aa0ee81da18eb0023d7d95083245f754728cf81f1.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:heat-flux:pdf-0752-line-0028`
+- [HEAT RELEASE RATE](../records/d0/d0cfa4dcacd32a53ba4e01127fb4c3842eac23f7271e508f75a7f8eaf3076c7d.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:heat-release-rate:pdf-0752-line-0029`
+- [HEIGHT OF BUILDING](../records/84/84395412ae85680ef6e84f8701abef1ae9a9cfe5a0ba003ebc6e48313eac0c54.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:height-of-building`
+- [Helistop](../records/50/5054b92b6d9f3b87ab585060bf27cf1a98e466fd56808671981ad54c6ff237c7.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:helistop:pdf-0009-line-0011`
+- [HIGH RISE BUILDING](../records/62/62915385f3ddd0820fff981034417af0a2c23ffa07d22d80aae9709bfd57e309.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:high-rise-building`
+- [High Rise Building](../records/6f/6fb2d2280670aa3fdefd99a0d14bb4d3281c95536b05a121132878ba6fa33eb6.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:high-rise-building:pdf-0009-line-0014`
+- [HILL](../records/cf/cf731700bb47b8470e631331a9b637710f316511a62094ee6ac83b58ed63fbcc.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:hill:pdf-0050-line-0007`
+- [HOISTING BEAM](../records/c1/c1d3a214f82209bfcca111514306dac22e847f08101f597e91bacd317d44f5c3.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:hoisting-beam:pdf-0250-line-0015`
+- [HORIZONTAL BRACING SYSTEM](../records/17/1765bcdd7fb4b6a9f6f2070830343cf48ca56ae0ccf688302cee14f36bda47a8.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:horizontal-bracing-system:pdf-0050-line-0010`
+- [HORIZONTAL SHEAR](../records/82/828a7046b87c019be4e1a290e57753d32a9240da5bab4d02facb016e7e5c28b5.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:horizontal-shear:pdf-0752-line-0031`
+- [HOSPITAL LIFT](../records/32/32a8e02ccdf449636b259e142f901ceb056714d12f6a17749efb5b9fd9d45f4f.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:hospital-lift:pdf-0250-line-0018`
+- [HSS](../records/df/df4a994fe95bda458abb0f0ca69921c1b249bcc0eceec74093f819c77cc40ea1.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:hss:pdf-0752-line-0033`
+- [HYDRAULIC LIFT](../records/8d/8d37240a4140b80354a9977eb0b66eeb04068993bdf0daff8e29bac6d91b6f56.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:hydraulic-lift:pdf-0250-line-0023`
+- [IBC · International Building Code](../records/90/9066067a6315f6b4145f2da2cd720c203d2d952e8ba5e9b406316caf0a798727.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:IBC`
+- [IMPACT RESISTANT COVERING](../records/d5/d5c0f1e4e15f075ca46000d1b9eec061fc28ee124da443a1d9199cdd9279a1c7.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:impact-resistant-covering:pdf-0050-line-0013`
+- [IMPORTANCE FACTOR, EARTHQUAKE LOAD](../records/10/107e98cf1310d582fd0fdb2f77428a70ee0b04fb5542009425b515e176ecf1b3.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:importance-factor-earthquake-load:pdf-0050-line-0022`
+- [IMPORTANCE FACTOR, WIND LOAD](../records/f0/f0611fa76d20d37e5cf89ac97e30c535f302a72897de55aa10d24e68e1b456b6.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:importance-factor-wind-load:pdf-0050-line-0019`
+- [IMRF · Intermediate Moment Resisting Frame](../records/74/7404583a58f894cd1e7318f855ba56ab1149b1aae609a150c2335448c2ee4b0f.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:IMRF`
+- [IN-PLANE INSTABILITY](../records/bc/bc9b95f80fb4b7847b6f7a2aeae87854a9a0cb3f79901488854001ef85b56b78.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:in-plane-instability:pdf-0753-line-0002`
+- [INELASTIC ANALYSIS](../records/6e/6eb5503f3a00864b854cfd505600cd4d0504ebf52c9f30ef8a0543024fff10c9.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:inelastic-analysis:pdf-0752-line-0036`
+- [INSTABILITY](../records/23/239c34f5eee94f708c0d45c9aa569be4ccb503ba5c238a62736f5d0a04bf13ae.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:instability:pdf-0753-line-0005`

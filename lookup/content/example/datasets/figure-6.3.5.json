@@ -1,0 +1,45 @@
+{
+  "label": "Figure 6.3.5",
+  "pdf_page": 344,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/07/p0344.webp",
+  "review_scope": "visual reference",
+  "panels": [
+    {
+      "panel": "a",
+      "reference": "Richart (1962)",
+      "axis_scale": "log-log",
+      "axes": [
+        "frequency, cycles per minute",
+        "vertical displacement amplitude, inches"
+      ],
+      "indicated_limits": [
+        "Machine foundation",
+        "Limit for machines and people",
+        "Danger to structures",
+        "Caution to structures",
+        "Severe to persons",
+        "Troublesome to persons",
+        "Easily noticeable to persons",
+        "Barely noticeable to persons",
+        "Not noticeable to persons"
+      ]
+    },
+    {
+      "panel": "b",
+      "reference": "IS 2974 Part 1 (1982)",
+      "axis_scale": "log-log",
+      "axes": [
+        "disturbing frequency, Hz",
+        "vibration amplitude, micrometres"
+      ],
+      "labeled_paths": {
+        "ADD′": "avoid damage to buildings",
+        "ACC′": "avoid severe discomfort to persons",
+        "ABB′": "ensure reasonable comfort to persons"
+      },
+      "note": "The limits include no factor of safety."
+    }
+  ],
+  "verification": "Checked both plot axes, scales, labels, references and the printed factor-of-safety note. Numerical readings require the corresponding curve in the source image."
+}

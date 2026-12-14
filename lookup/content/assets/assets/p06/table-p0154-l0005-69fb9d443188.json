@@ -1,0 +1,1648 @@
+{
+  "bbox": [
+    126.12005,
+    415.13901,
+    444.2402,
+    424.05301
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "explicit_hash_bound_source_page_bundle_unreviewed",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "scoped_source_repair_pending_independent_review",
+  "grid_alternatives": [
+    {
+      "bbox": [
+        250.32,
+        432.96,
+        382.08,
+        501.96
+      ],
+      "cell_bboxes": [
+        [
+          [
+            250.32000000000002,
+            432.96000000000004,
+            288.0,
+            501.96000000000004
+          ],
+          [
+            288.0,
+            432.96000000000004,
+            335.04,
+            501.96000000000004
+          ],
+          [
+            335.04,
+            432.96000000000004,
+            382.08,
+            501.96000000000004
+          ]
+        ]
+      ],
+      "method": "pdfplumber_line_grid",
+      "numeric_use": "prohibited",
+      "review_status": "unreviewed",
+      "rows": [
+        [
+          "rent Struc\nResponse\nReduction\nFactor, R",
+          "tural System\nSystem\nOverstrength\nFactor, Ω\n(cid:2)",
+          "s\nDeflection\nAmplification\nFactor,\n\"(cid:7)"
+        ]
+      ]
+    },
+    {
+      "bbox": [
+        250.32,
+        530.52,
+        382.08,
+        643.08
+      ],
+      "cell_bboxes": [
+        [
+          [
+            250.32000000000002,
+            530.52,
+            288.0,
+            643.08
+          ],
+          [
+            288.0,
+            530.52,
+            335.04,
+            643.08
+          ],
+          [
+            335.04,
+            530.52,
+            382.08,
+            643.08
+          ]
+        ]
+      ],
+      "method": "pdfplumber_line_grid",
+      "numeric_use": "prohibited",
+      "review_status": "unreviewed",
+      "rows": [
+        [
+          "5\n4\n2\n1.5",
+          "2.5\n2.5\n2.5\n2.5",
+          "5\n4\n1.75\n1.25"
+        ]
+      ]
+    }
+  ],
+  "headers": null,
+  "kind": "table",
+  "line": 5,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.2.19:at:pdf-0154-line-0005-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.19",
+  "official_reference_id": "bnbc:2020:p06:table:6.2.19",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 154,
+  "raw_line_sha256": "a7b99cee49c8d79174d4977cf6c87d9bbb5524ed90cd9e98c30939981653b2eb",
+  "raw_page": "raw/part-06/page-0154.json",
+  "raw_page_sha256": "28822240f7cb9c78fb9a515cee791db846fa3b18650588ef29fb574d8857fcde",
+  "raw_text": "Table 6.2.19: Response Reduction Factor, Deflection Amplification Factor and Height",
+  "repair_evidence": {
+    "first_reader": "Codex",
+    "independent_review": null,
+    "manifest_entry_sha256": "bd944dbd3c51eecee6757b0f8ba8f22f09d93a0e3184a57afe3c54edcddec3b0",
+    "method": "source_visual_transcription_or_crop_selection",
+    "source_visual_evidence": {
+      "path": "reports/asset-repair-review/table6219-0154.png",
+      "sha256": "b2fbfa8ee12b7552709586a840844f71c86f218bd8a79b6e678b3622fbf5ba22"
+    }
+  },
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p0154-l0005-69fb9d443188.png",
+    "pdf_page": 154,
+    "pixel_bbox": [
+      372,
+      1197,
+      1464,
+      1941
+    ],
+    "pixels": [
+      1092,
+      744
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "94641fbe0ec79994f3e4e495c47346891e40fd4cd4335fba6b58d002334853ba",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    124,
+    399,
+    488,
+    647
+  ],
+  "source_segments": [
+    {
+      "pdf_page": 154,
+      "raw_page": "raw/part-06/page-0154.json",
+      "raw_page_sha256": "28822240f7cb9c78fb9a515cee791db846fa3b18650588ef29fb574d8857fcde",
+      "scope": "full source page retaining table continuation, headers, units, notes and adjacent context; not an isolated crop or approved numeric data",
+      "source_crop": {
+        "path": "assets/p06/table-p0154-l0005-69fb9d443188-segment-01.png",
+        "pdf_page": 154,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "285a513e1fae9eb737f80332128b0d7de83ebe409a26719a20c3b0bdff68a8b4",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "source_visual_evidence": {
+        "path": "reports/asset-repair-review/table6219-0154.png",
+        "sha256": "b2fbfa8ee12b7552709586a840844f71c86f218bd8a79b6e678b3622fbf5ba22"
+      }
+    },
+    {
+      "pdf_page": 155,
+      "raw_page": "raw/part-06/page-0155.json",
+      "raw_page_sha256": "7700cbf7d9885bebfc39369a4b9be863050259c4a300934f7196bd1622b6e7d1",
+      "scope": "full source page retaining table continuation, headers, units, notes and adjacent context; not an isolated crop or approved numeric data",
+      "source_crop": {
+        "path": "assets/p06/table-p0154-l0005-69fb9d443188-segment-02.png",
+        "pdf_page": 155,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "8d8729ee791e1917fab7534b6ecc2a28531bc26b0276aec9f1217a8ff63828a8",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "source_visual_evidence": {
+        "path": "reports/asset-repair-review/table6219-0155.png",
+        "sha256": "42fbe6f942e7104076b1b892a9564c244285535d8e16f83a4d8440438d948f19"
+      }
+    },
+    {
+      "pdf_page": 156,
+      "raw_page": "raw/part-06/page-0156.json",
+      "raw_page_sha256": "bf4a85e85ac548f34ebb9f98639ffb0405dd2b02d2fca185332be66875e4f6c2",
+      "scope": "full source page retaining table continuation, headers, units, notes and adjacent context; not an isolated crop or approved numeric data",
+      "source_crop": {
+        "path": "assets/p06/table-p0154-l0005-69fb9d443188-segment-03.png",
+        "pdf_page": 156,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "1a1cce2ee87116eb27044054c890620c259b9d07f54f2edf3cc6ec5e702f23c6",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "source_visual_evidence": {
+        "path": "reports/asset-repair-review/table6219-0156.png",
+        "sha256": "51cd47c691b62d77b18e9233df2a9d9331f79ef2ad8c5e480851b27e5217af8c"
+      }
+    },
+    {
+      "pdf_page": 157,
+      "raw_page": "raw/part-06/page-0157.json",
+      "raw_page_sha256": "ea47d548890f5a61135c0a68650f00530e84caba5ad1ac8284469acea0aa7ff0",
+      "scope": "full source page retaining table continuation, headers, units, notes and adjacent context; not an isolated crop or approved numeric data",
+      "source_crop": {
+        "path": "assets/p06/table-p0154-l0005-69fb9d443188-segment-04.png",
+        "pdf_page": 157,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "54c8e4320bfef44688643f4db8e9e4eaae835e3af50ca1897c74bdc72318ca05",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "source_visual_evidence": {
+        "path": "reports/asset-repair-review/table6219-0157.png",
+        "sha256": "3c978791d6cbe0d6d6498850ba7a28067b445ae95a728969f7aa380bf93a8094"
+      }
+    }
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.5.4"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        126.12005,
+        415.13901,
+        147.37731,
+        424.05301
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        149.27996,
+        415.13901,
+        174.78797,
+        424.05301
+      ],
+      "text": "6.2.19:"
+    },
+    {
+      "bbox": [
+        176.75949,
+        415.13901,
+        213.0201,
+        424.05301
+      ],
+      "text": "Response"
+    },
+    {
+      "bbox": [
+        214.91886,
+        415.13901,
+        253.36215,
+        424.05301
+      ],
+      "text": "Reduction"
+    },
+    {
+      "bbox": [
+        255.23736,
+        415.13901,
+        281.54024,
+        424.05301
+      ],
+      "text": "Factor,"
+    },
+    {
+      "bbox": [
+        283.43622,
+        415.13901,
+        321.99943,
+        424.05301
+      ],
+      "text": "Deflection"
+    },
+    {
+      "bbox": [
+        323.87464,
+        415.13901,
+        374.79755,
+        424.05301
+      ],
+      "text": "Amplification"
+    },
+    {
+      "bbox": [
+        376.67266,
+        415.13901,
+        401.11511,
+        424.05301
+      ],
+      "text": "Factor"
+    },
+    {
+      "bbox": [
+        403.07157,
+        415.13901,
+        417.25398,
+        424.05301
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        419.03527,
+        415.13901,
+        444.2402,
+        424.05301
+      ],
+      "text": "Height"
+    },
+    {
+      "bbox": [
+        175.80037,
+        429.17901,
+        219.10464,
+        438.09301
+      ],
+      "text": "Limitations"
+    },
+    {
+      "bbox": [
+        221.03864,
+        429.17901,
+        232.04178,
+        438.09301
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        233.99823,
+        429.17901,
+        267.84425,
+        438.09301
+      ],
+      "text": "Different"
+    },
+    {
+      "bbox": [
+        269.75679,
+        429.17901,
+        307.80662,
+        438.09301
+      ],
+      "text": "Structural"
+    },
+    {
+      "bbox": [
+        309.71537,
+        429.17901,
+        340.90007,
+        438.09301
+      ],
+      "text": "Systems"
+    },
+    {
+      "bbox": [
+        253.3228,
+        438.4886,
+        284.7033,
+        446.5286
+      ],
+      "text": "Response"
+    },
+    {
+      "bbox": [
+        299.64463,
+        438.4885,
+        323.01512,
+        446.5285
+      ],
+      "text": "System"
+    },
+    {
+      "bbox": [
+        342.48034,
+        438.4885,
+        374.2214,
+        446.5285
+      ],
+      "text": "Deflection"
+    },
+    {
+      "bbox": [
+        386.75983,
+        438.4885,
+        411.65966,
+        446.5285
+      ],
+      "text": "Seismic"
+    },
+    {
+      "bbox": [
+        421.32104,
+        438.4885,
+        446.22087,
+        446.5285
+      ],
+      "text": "Seismic"
+    },
+    {
+      "bbox": [
+        456.0002,
+        438.4885,
+        480.90003,
+        446.5285
+      ],
+      "text": "Seismic"
+    },
+    {
+      "bbox": [
+        252.96249,
+        450.4885,
+        285.06355,
+        458.5285
+      ],
+      "text": "Reduction"
+    },
+    {
+      "bbox": [
+        290.76453,
+        450.4885,
+        331.98582,
+        458.5285
+      ],
+      "text": "Overstrength"
+    },
+    {
+      "bbox": [
+        337.68048,
+        450.3685,
+        379.26177,
+        458.4085
+      ],
+      "text": "Amplification"
+    },
+    {
+      "bbox": [
+        388.31986,
+        450.4885,
+        410.22073,
+        458.5285
+      ],
+      "text": "Design"
+    },
+    {
+      "bbox": [
+        422.88107,
+        450.4885,
+        444.78194,
+        458.5285
+      ],
+      "text": "Design"
+    },
+    {
+      "bbox": [
+        457.56023,
+        450.4885,
+        479.4611,
+        458.5285
+      ],
+      "text": "Design"
+    },
+    {
+      "bbox": [
+        131.39989,
+        464.6486,
+        156.29969,
+        472.6886
+      ],
+      "text": "Seismic"
+    },
+    {
+      "bbox": [
+        158.0406,
+        464.6486,
+        209.1018,
+        472.6886
+      ],
+      "text": "Force–Resisting"
+    },
+    {
+      "bbox": [
+        210.96148,
+        464.6486,
+        234.33198,
+        472.6886
+      ],
+      "text": "System"
+    },
+    {
+      "bbox": [
+        254.88284,
+        462.3685,
+        276.87293,
+        470.4085
+      ],
+      "text": "Factor,"
+    },
+    {
+      "bbox": [
+        278.6436,
+        460.6801,
+        283.39424,
+        468.7201
+      ],
+      "text": "R"
+    },
+    {
+      "bbox": [
+        295.20508,
+        462.3685,
+        317.19517,
+        470.4085
+      ],
+      "text": "Factor,"
+    },
+    {
+      "bbox": [
+        318.84607,
+        462.3685,
+        323.83745,
+        470.4085
+      ],
+      "text": "Ω"
+    },
+    {
+      "bbox": [
+        342.1199,
+        464.4085,
+        364.11,
+        472.4485
+      ],
+      "text": "Factor,"
+    },
+    {
+      "bbox": [
+        384.96025,
+        462.4885,
+        413.4602,
+        470.5285
+      ],
+      "text": "Category"
+    },
+    {
+      "bbox": [
+        419.5198,
+        462.4885,
+        448.01971,
+        470.5285
+      ],
+      "text": "Category"
+    },
+    {
+      "bbox": [
+        454.1998,
+        462.4885,
+        482.69971,
+        470.5285
+      ],
+      "text": "Category"
+    },
+    {
+      "bbox": [
+        323.8799,
+        473.55754,
+        327.12468,
+        479.07754
+      ],
+      "text": "(cid:2)"
+    },
+    {
+      "bbox": [
+        365.7609,
+        470.56714,
+        374.34767,
+        478.60714
+      ],
+      "text": "\"(cid:7)"
+    },
+    {
+      "bbox": [
+        396.96041,
+        474.3685,
+        401.71105,
+        482.4085
+      ],
+      "text": "B"
+    },
+    {
+      "bbox": [
+        431.5198,
+        474.3685,
+        436.27044,
+        482.4085
+      ],
+      "text": "C"
+    },
+    {
+      "bbox": [
+        466.1998,
+        474.3685,
+        470.95044,
+        482.4085
+      ],
+      "text": "D"
+    },
+    {
+      "bbox": [
+        407.1598,
+        490.1701,
+        430.13276,
+        499.1701
+      ],
+      "text": "Height"
+    },
+    {
+      "bbox": [
+        432.12067,
+        490.1701,
+        447.29339,
+        499.1701
+      ],
+      "text": "limit"
+    },
+    {
+      "bbox": [
+        449.28121,
+        490.1701,
+        460.85388,
+        499.1701
+      ],
+      "text": "(m)"
+    },
+    {
+      "bbox": [
+        212.51946,
+        513.6241,
+        217.63972,
+        522.6241
+      ],
+      "text": "Y"
+    },
+    {
+      "bbox": [
+        131.3999,
+        518.93891,
+        138.86358,
+        527.85291
+      ],
+      "text": "A."
+    },
+    {
+      "bbox": [
+        143.9999,
+        518.93891,
+        180.39755,
+        527.85291
+      ],
+      "text": "BEARING"
+    },
+    {
+      "bbox": [
+        182.5211,
+        518.93891,
+        206.01812,
+        527.85291
+      ],
+      "text": "WALL"
+    },
+    {
+      "bbox": [
+        208.08017,
+        518.93891,
+        212.49311,
+        527.85291
+      ],
+      "text": "S"
+    },
+    {
+      "bbox": [
+        217.67964,
+        518.93891,
+        244.28794,
+        527.85291
+      ],
+      "text": "STEMS"
+    },
+    {
+      "bbox": [
+        143.9999,
+        530.81891,
+        157.48389,
+        539.73291
+      ],
+      "text": "(no"
+    },
+    {
+      "bbox": [
+        159.59934,
+        530.81891,
+        186.09079,
+        539.73291
+      ],
+      "text": "frame)"
+    },
+    {
+      "bbox": [
+        131.3999,
+        547.37891,
+        138.26366,
+        556.29291
+      ],
+      "text": "1."
+    },
+    {
+      "bbox": [
+        143.9999,
+        547.37891,
+        171.25007,
+        556.29291
+      ],
+      "text": "Special"
+    },
+    {
+      "bbox": [
+        173.2788,
+        547.37891,
+        213.37536,
+        556.29291
+      ],
+      "text": "reinforced"
+    },
+    {
+      "bbox": [
+        266.6399,
+        547.37891,
+        271.56887,
+        556.29291
+      ],
+      "text": "5"
+    },
+    {
+      "bbox": [
+        305.6399,
+        547.37891,
+        317.40858,
+        556.29291
+      ],
+      "text": "2.5"
+    },
+    {
+      "bbox": [
+        356.0399,
+        547.37891,
+        360.96887,
+        556.29291
+      ],
+      "text": "5"
+    },
+    {
+      "bbox": [
+        393.9598,
+        547.37891,
+        404.8573,
+        556.29291
+      ],
+      "text": "NL"
+    },
+    {
+      "bbox": [
+        428.5198,
+        547.37891,
+        439.4173,
+        556.29291
+      ],
+      "text": "NL"
+    },
+    {
+      "bbox": [
+        463.6798,
+        547.37891,
+        473.64853,
+        556.29291
+      ],
+      "text": "50"
+    },
+    {
+      "bbox": [
+        143.9999,
+        559.37891,
+        177.26057,
+        568.29291
+      ],
+      "text": "concrete"
+    },
+    {
+      "bbox": [
+        179.39858,
+        559.37891,
+        200.7213,
+        568.29291
+      ],
+      "text": "shear"
+    },
+    {
+      "bbox": [
+        202.67776,
+        559.37891,
+        222.70281,
+        568.29291
+      ],
+      "text": "walls"
+    },
+    {
+      "bbox": [
+        131.3999,
+        575.33891,
+        138.26366,
+        584.25291
+      ],
+      "text": "2."
+    },
+    {
+      "bbox": [
+        143.9999,
+        575.33891,
+        178.84288,
+        584.25291
+      ],
+      "text": "Ordinary"
+    },
+    {
+      "bbox": [
+        180.83856,
+        575.33891,
+        220.93512,
+        584.25291
+      ],
+      "text": "reinforced"
+    },
+    {
+      "bbox": [
+        266.6399,
+        575.33891,
+        271.56887,
+        584.25291
+      ],
+      "text": "4"
+    },
+    {
+      "bbox": [
+        305.6399,
+        575.33891,
+        317.40858,
+        584.25291
+      ],
+      "text": "2.5"
+    },
+    {
+      "bbox": [
+        356.0399,
+        575.33891,
+        360.96887,
+        584.25291
+      ],
+      "text": "4"
+    },
+    {
+      "bbox": [
+        393.9598,
+        575.33891,
+        404.8573,
+        584.25291
+      ],
+      "text": "NL"
+    },
+    {
+      "bbox": [
+        428.5198,
+        575.33891,
+        439.4173,
+        584.25291
+      ],
+      "text": "NL"
+    },
+    {
+      "bbox": [
+        462.9598,
+        575.33891,
+        474.13311,
+        584.25291
+      ],
+      "text": "NP"
+    },
+    {
+      "bbox": [
+        143.9999,
+        587.33891,
+        177.26057,
+        596.25291
+      ],
+      "text": "concrete"
+    },
+    {
+      "bbox": [
+        179.39858,
+        587.33891,
+        200.7213,
+        596.25291
+      ],
+      "text": "shear"
+    },
+    {
+      "bbox": [
+        202.67776,
+        587.33891,
+        222.70281,
+        596.25291
+      ],
+      "text": "walls"
+    },
+    {
+      "bbox": [
+        131.3999,
+        603.41891,
+        138.26366,
+        612.33291
+      ],
+      "text": "3."
+    },
+    {
+      "bbox": [
+        143.9999,
+        603.41891,
+        178.84288,
+        612.33291
+      ],
+      "text": "Ordinary"
+    },
+    {
+      "bbox": [
+        180.83856,
+        603.41891,
+        220.93512,
+        612.33291
+      ],
+      "text": "reinforced"
+    },
+    {
+      "bbox": [
+        266.6399,
+        603.41891,
+        271.56887,
+        612.33291
+      ],
+      "text": "2"
+    },
+    {
+      "bbox": [
+        305.6399,
+        603.41891,
+        317.40858,
+        612.33291
+      ],
+      "text": "2.5"
+    },
+    {
+      "bbox": [
+        350.1599,
+        603.41891,
+        366.96844,
+        612.33291
+      ],
+      "text": "1.75"
+    },
+    {
+      "bbox": [
+        393.9598,
+        603.41891,
+        404.8573,
+        612.33291
+      ],
+      "text": "NL"
+    },
+    {
+      "bbox": [
+        428.9998,
+        603.41891,
+        438.96853,
+        612.33291
+      ],
+      "text": "50"
+    },
+    {
+      "bbox": [
+        462.9598,
+        603.41891,
+        474.13311,
+        612.33291
+      ],
+      "text": "NP"
+    },
+    {
+      "bbox": [
+        143.9999,
+        615.29891,
+        177.76294,
+        624.21291
+      ],
+      "text": "masonry"
+    },
+    {
+      "bbox": [
+        179.8786,
+        615.29891,
+        201.20132,
+        624.21291
+      ],
+      "text": "shear"
+    },
+    {
+      "bbox": [
+        203.27775,
+        615.29891,
+        223.18294,
+        624.21291
+      ],
+      "text": "walls"
+    },
+    {
+      "bbox": [
+        131.3999,
+        631.37891,
+        138.26366,
+        640.29291
+      ],
+      "text": "4."
+    },
+    {
+      "bbox": [
+        143.9999,
+        631.37891,
+        178.84288,
+        640.29291
+      ],
+      "text": "Ordinary"
+    },
+    {
+      "bbox": [
+        180.83856,
+        631.37891,
+        200.20261,
+        640.29291
+      ],
+      "text": "plain"
+    },
+    {
+      "bbox": [
+        202.1978,
+        631.37891,
+        235.96084,
+        640.29291
+      ],
+      "text": "masonry"
+    },
+    {
+      "bbox": [
+        263.2799,
+        631.37891,
+        275.04858,
+        640.29291
+      ],
+      "text": "1.5"
+    },
+    {
+      "bbox": [
+        305.6399,
+        631.37891,
+        317.40858,
+        640.29291
+      ],
+      "text": "2.5"
+    },
+    {
+      "bbox": [
+        350.1599,
+        631.37891,
+        366.96844,
+        640.29291
+      ],
+      "text": "1.25"
+    },
+    {
+      "bbox": [
+        394.5598,
+        631.49891,
+        404.40856,
+        640.41291
+      ],
+      "text": "18"
+    },
+    {
+      "bbox": [
+        428.2798,
+        631.37891,
+        439.45311,
+        640.29291
+      ],
+      "text": "NP"
+    },
+    {
+      "bbox": [
+        462.9598,
+        631.37891,
+        474.13311,
+        640.29291
+      ],
+      "text": "NP"
+    },
+    {
+      "bbox": [
+        143.9999,
+        643.37891,
+        165.32262,
+        652.29291
+      ],
+      "text": "shear"
+    },
+    {
+      "bbox": [
+        167.39905,
+        643.37891,
+        187.42421,
+        652.29291
+      ],
+      "text": "walls"
+    }
+  ],
+  "text_offset": 0,
+  "transcription": {
+    "caption": "Table 6.2.19: Response Reduction Factor, Deflection Amplification Factor and Height Limitations for Different Structural Systems",
+    "header_groups": [
+      {
+        "columns": [
+          "B",
+          "C",
+          "D"
+        ],
+        "label": "Height limit (m)"
+      }
+    ],
+    "notes": [
+      "1. Seismic design category, NL = No height restriction, NP = Not permitted. Number represents maximum allowable height (m).",
+      "2. Dual Systems include buildings which consist of both moment resisting frame and shear walls (or braced frame) where both systems resist the total design forces in proportion to their lateral stiffness.",
+      "3. See Sec. 10.20 of Chapter 10 of this Part for additional values of R and C_d and height limits for some other types of steel structures not covered in this Table.",
+      "4. Where data specific to a structure type is not available in this Table, reference may be made to Table 12.2-1 of ASCE 7-05."
+    ],
+    "scope": "all 28 system rows and four notes on PDF pages 154-157 read visually; independent cell/header/note review and applicability review pending",
+    "sections": [
+      {
+        "headers": [
+          "Seismic Force-Resisting System",
+          "Response Reduction Factor, R",
+          "System Overstrength Factor, Ω_o",
+          "Deflection Amplification Factor, C_d",
+          "Seismic Design Category B: Height limit (m)",
+          "Seismic Design Category C: Height limit (m)",
+          "Seismic Design Category D: Height limit (m)"
+        ],
+        "row_pdf_pages": [
+          154,
+          154,
+          154,
+          154
+        ],
+        "rows": [
+          [
+            "1. Special reinforced concrete shear walls",
+            "5",
+            "2.5",
+            "5",
+            "NL",
+            "NL",
+            "50"
+          ],
+          [
+            "2. Ordinary reinforced concrete shear walls",
+            "4",
+            "2.5",
+            "4",
+            "NL",
+            "NL",
+            "NP"
+          ],
+          [
+            "3. Ordinary reinforced masonry shear walls",
+            "2",
+            "2.5",
+            "1.75",
+            "NL",
+            "50",
+            "NP"
+          ],
+          [
+            "4. Ordinary plain masonry shear walls",
+            "1.5",
+            "2.5",
+            "1.25",
+            "18",
+            "NP",
+            "NP"
+          ]
+        ],
+        "title": "A. BEARING WALL SYSTEMS (no frame)"
+      },
+      {
+        "headers": [
+          "Seismic Force-Resisting System",
+          "Response Reduction Factor, R",
+          "System Overstrength Factor, Ω_o",
+          "Deflection Amplification Factor, C_d",
+          "Seismic Design Category B: Height limit (m)",
+          "Seismic Design Category C: Height limit (m)",
+          "Seismic Design Category D: Height limit (m)"
+        ],
+        "row_pdf_pages": [
+          155,
+          155,
+          155,
+          155,
+          155,
+          155,
+          155,
+          155
+        ],
+        "rows": [
+          [
+            "1. Steel eccentrically braced frames, moment resisting connections at columns away from links",
+            "8",
+            "2",
+            "4",
+            "NL",
+            "NL",
+            "50"
+          ],
+          [
+            "2. Steel eccentrically braced frames, non-moment-resisting, connections at columns away from links",
+            "7",
+            "2",
+            "4",
+            "NL",
+            "NL",
+            "50"
+          ],
+          [
+            "3. Special steel concentrically braced frames",
+            "6",
+            "2",
+            "5",
+            "NL",
+            "NL",
+            "50"
+          ],
+          [
+            "4. Ordinary steel concentrically braced frames",
+            "3.25",
+            "2",
+            "3.25",
+            "NL",
+            "NL",
+            "11"
+          ],
+          [
+            "5. Special reinforced concrete shear walls",
+            "6",
+            "2.5",
+            "5",
+            "NL",
+            "NL",
+            "50"
+          ],
+          [
+            "6. Ordinary reinforced concrete shear walls",
+            "5",
+            "2.5",
+            "4.25",
+            "NL",
+            "NL",
+            "NP"
+          ],
+          [
+            "7. Ordinary reinforced masonry shear walls",
+            "2",
+            "2.5",
+            "2",
+            "NL",
+            "50",
+            "NP"
+          ],
+          [
+            "8. Ordinary plain masonry shear walls",
+            "1.5",
+            "2.5",
+            "1.25",
+            "18",
+            "NP",
+            "NP"
+          ]
+        ],
+        "title": "B. BUILDING FRAME SYSTEMS (with bracing or shear wall)"
+      },
+      {
+        "headers": [
+          "Seismic Force-Resisting System",
+          "Response Reduction Factor, R",
+          "System Overstrength Factor, Ω_o",
+          "Deflection Amplification Factor, C_d",
+          "Seismic Design Category B: Height limit (m)",
+          "Seismic Design Category C: Height limit (m)",
+          "Seismic Design Category D: Height limit (m)"
+        ],
+        "row_pdf_pages": [
+          155,
+          155,
+          155,
+          156,
+          156,
+          156
+        ],
+        "rows": [
+          [
+            "1. Special steel moment frames",
+            "8",
+            "3",
+            "5.5",
+            "NL",
+            "NL",
+            "NL"
+          ],
+          [
+            "2. Intermediate steel moment frames",
+            "4.5",
+            "3",
+            "4",
+            "NL",
+            "NL",
+            "35"
+          ],
+          [
+            "3. Ordinary steel moment frames",
+            "3.5",
+            "3",
+            "3",
+            "NL",
+            "NL",
+            "NP"
+          ],
+          [
+            "4. Special reinforced concrete moment frames",
+            "8",
+            "3",
+            "5.5",
+            "NL",
+            "NL",
+            "NL"
+          ],
+          [
+            "5. Intermediate reinforced concrete moment frames",
+            "5",
+            "3",
+            "4.5",
+            "NL",
+            "NL",
+            "NP"
+          ],
+          [
+            "5. Ordinary reinforced concrete moment frames",
+            "3",
+            "3",
+            "2.5",
+            "NL",
+            "NP",
+            "NP"
+          ]
+        ],
+        "title": "C. MOMENT RESISTING FRAME SYSTEMS (no shear wall)"
+      },
+      {
+        "headers": [
+          "Seismic Force-Resisting System",
+          "Response Reduction Factor, R",
+          "System Overstrength Factor, Ω_o",
+          "Deflection Amplification Factor, C_d",
+          "Seismic Design Category B: Height limit (m)",
+          "Seismic Design Category C: Height limit (m)",
+          "Seismic Design Category D: Height limit (m)"
+        ],
+        "row_pdf_pages": [
+          156,
+          156,
+          156,
+          156
+        ],
+        "rows": [
+          [
+            "1. Steel eccentrically braced frames",
+            "8",
+            "2.5",
+            "4",
+            "NL",
+            "NL",
+            "NL"
+          ],
+          [
+            "2. Special steel concentrically braced frames",
+            "7",
+            "2.5",
+            "5.5",
+            "NL",
+            "NL",
+            "NL"
+          ],
+          [
+            "3. Special reinforced concrete shear walls",
+            "7",
+            "2.5",
+            "5.5",
+            "NL",
+            "NL",
+            "NL"
+          ],
+          [
+            "4. Ordinary reinforced concrete shear walls",
+            "6",
+            "2.5",
+            "5",
+            "NL",
+            "NL",
+            "NP"
+          ]
+        ],
+        "title": "D. DUAL SYSTEMS: SPECIAL MOMENT FRAMES CAPABLE OF RESISTING AT LEAST 25% OF PRESCRIBED SEISMIC FORCES (with bracing or shear wall)"
+      },
+      {
+        "headers": [
+          "Seismic Force-Resisting System",
+          "Response Reduction Factor, R",
+          "System Overstrength Factor, Ω_o",
+          "Deflection Amplification Factor, C_d",
+          "Seismic Design Category B: Height limit (m)",
+          "Seismic Design Category C: Height limit (m)",
+          "Seismic Design Category D: Height limit (m)"
+        ],
+        "row_pdf_pages": [
+          156,
+          156,
+          156,
+          157
+        ],
+        "rows": [
+          [
+            "1. Special steel concentrically braced frames",
+            "6",
+            "2.5",
+            "5",
+            "NL",
+            "NL",
+            "11"
+          ],
+          [
+            "2. Special reinforced concrete shear walls",
+            "6.5",
+            "2.5",
+            "5",
+            "NL",
+            "NL",
+            "50"
+          ],
+          [
+            "3. Ordinary reinforced masonry shear walls",
+            "3",
+            "3",
+            "3",
+            "NL",
+            "50",
+            "NP"
+          ],
+          [
+            "4. Ordinary reinforced concrete shear walls",
+            "5.5",
+            "2.5",
+            "4.5",
+            "NL",
+            "NL",
+            "NP"
+          ]
+        ],
+        "title": "E. DUAL SYSTEMS: INTERMEDIATE MOMENT FRAMES CAPABLE OF RESISTING AT LEAST 25% OF PRESCRIBED SEISMIC FORCES (with bracing or shear wall)"
+      },
+      {
+        "headers": [
+          "Seismic Force-Resisting System",
+          "Response Reduction Factor, R",
+          "System Overstrength Factor, Ω_o",
+          "Deflection Amplification Factor, C_d",
+          "Seismic Design Category B: Height limit (m)",
+          "Seismic Design Category C: Height limit (m)",
+          "Seismic Design Category D: Height limit (m)"
+        ],
+        "row_pdf_pages": [
+          157
+        ],
+        "rows": [
+          [
+            "ORDINARY REINFORCED CONCRETE MOMENT FRAMES AND ORDINARY REINFORCED CONCRETE SHEAR WALLS",
+            "4.5",
+            "2.5",
+            "4",
+            "NL",
+            "NP",
+            "NP"
+          ]
+        ],
+        "title": "F. DUAL SHEAR WALL-FRAME SYSTEM"
+      },
+      {
+        "headers": [
+          "Seismic Force-Resisting System",
+          "Response Reduction Factor, R",
+          "System Overstrength Factor, Ω_o",
+          "Deflection Amplification Factor, C_d",
+          "Seismic Design Category B: Height limit (m)",
+          "Seismic Design Category C: Height limit (m)",
+          "Seismic Design Category D: Height limit (m)"
+        ],
+        "row_pdf_pages": [
+          157
+        ],
+        "rows": [
+          [
+            "",
+            "3",
+            "3",
+            "3",
+            "NL",
+            "NL",
+            "NP"
+          ]
+        ],
+        "title": "G. STEEL SYSTEMS NOT SPECIFICALLY DETAILED FOR SEISMIC RESISTANCE"
+      }
+    ],
+    "source_numbering_issues": [
+      "Section C prints label 5 twice; both source labels are retained. No renumbering is inferred."
+    ],
+    "units": {
+      "B/C/D": "m, except source tokens NL and NP",
+      "R/Ω_o/C_d": "dimensionless coefficients; system/conditions defined in source"
+    }
+  },
+  "transcription_status": "visual_transcription_pending_independent_review",
+  "units": null
+}

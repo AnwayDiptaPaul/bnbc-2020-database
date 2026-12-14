@@ -1,0 +1,36 @@
+# rates
+
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 69](../records/78/780aa20fc49a357244209ea2376ee1b4f1696388ef5ebda4cccb32ced9f978af.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 7](../records/cd/cda340df775e23a5837265a916f1308f5b1ea05656c2de39820978395d75ae1f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0007`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 70](../records/d4/d48721c1a9f2c4c28f3db56afa67547dff2cf5bde15a80604cb22da6cdf08168.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0070`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 71](../records/62/62d0ccb127d59ff2d0988c41573a5cb6584898b3c7eed19694359405890773be.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0071`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 72](../records/35/35e3a21b12680df25c2d8dc7b7612f8b8f1a072f01786056313bb6a5f99a12bd.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 73](../records/47/47cbedb9aa1dce81e13cf0c907a29a19520a20ab457d6320b6e0b16c78ce90c6.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0073`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 74](../records/df/dfd201fe190282c1d5d1983ccf151fce96310ac852319509e25cd236a5e5208e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0074`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 75](../records/da/da2bcf01c17713d1fb2a2fe5718daf2f7b37c185ef0e5103a346a366481d3f47.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0075`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 76](../records/82/82120e39683ff1a8c9ebad650958461a2fa0523cb3a1f1563b7058f7359f5f22.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0076`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 77](../records/fc/fce94c7e348ed7c51e365a37712f471d6f08725b217c730f5fd53de84ec6276a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0077`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 78](../records/ec/ec6a3479b92966fbe96c16569645b25dd58036cfce47b64ba51bbdc596c7fbd6.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0078`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 79](../records/d7/d7d0be68da91f99eecf612b88429cb6a66e65d0d3750709990d9723f032df257.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0079`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 8](../records/37/372095c520ff43e605f9d9f8609934d03034a5e32daff4d07fa8c383f53f2255.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0008`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 80](../records/87/871423e2b46f7c680bd751d42059114fd2ed9a4af5b930fa3abfaaa9384ffd08.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0080`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 81](../records/93/9303b21bddb8d83328bfbec33f6dfc87173a40bb9918fae85e9088e0b8aac44d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0081`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 82](../records/da/da630dd0cf799bb26eb70020d877f61ad534b1e4ec679a145f905a3276e39a48.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0082`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 83](../records/65/65adaf132b20bdd6c8cc8817e3636eaf86b7e9b8d481d37f794f52078558e9e7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0083`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 84](../records/3e/3e6b1d9a7e3062e60e89bf82d1f2907abf3f459ddfb3bd512b76830757650741.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0084`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 85](../records/d6/d6c59663b4e7de44782838663ac3308db6ebfd5ff5c1176234a7b2eeac4b8ef9.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0085`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 86](../records/02/026775a6da3c7646379db03b05fd6f9a65de34be40a7ce21df0c7717dae408ed.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0086`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 87](../records/2a/2aad47b681b2169646f2827c94ebb8e41af49673e5c41434b60a86934a240b53.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0087`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 88](../records/8f/8f14d79e40ef391d5aae2ef1fb410b2ba8cd06622d38130ce8dbf81e7c27bfaf.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0088`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 89](../records/22/224e6f586e94f61adeb5e91856c4ef03c590cffd0c367f27ad0c42ddb4898788.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0089`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 9](../records/cf/cf10b818aac43062a0be023d50a60c089fd835945af98bc2e317040be142823c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0009`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 90](../records/a0/a05dfd1f4028878a5a59113feff10b5bb75f7a009f53e7e7d7342c747c9783a7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0090`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 91](../records/ed/ed1e466a0c5cf7cd1a475029e18f8e13684ade58467e20a8531d36dddc5b3c87.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0091`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 92](../records/d6/d6857a2d84a1366d12784091e84f397266de553ef943d3e2cd303f7b312c8ffc.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0092`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 93](../records/e0/e058b8b7150ec81020a4c3784916bc82d1b13640a486e0e864edf5e7cb382923.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0093`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 94](../records/ff/ffe31170a534dbc5f13279a6e0c1400ee6ac505ad39aa9bd88fe7a8cde1d866a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0094`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 95](../records/55/55f0fd347c71a1c90f99fea9fc0591ee1cd64dece107f0f90f3df50326ca2607.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0095`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 96](../records/26/263d7c157c2089510bebd77fd84186db14c9cf758942712a5cb414da05856003.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0096`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 97](../records/cb/cb1f2bebb2b2f29668e2f6325b0964952a1c62853d8fce07b832b56c17f62b6b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0097`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 98](../records/55/557d103363ca0a5f6fa321074b4d5809f5182c7d1c37556f9d016548fe94a7cf.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0098`
+- [PWDSoR2022-Revised-2.3.23-Website · PDF 99](../records/a2/a2b66ccb654fe4766544b84aa62e1100a45e95f5fc434923a6f7ca7c1f27fc9c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0099`

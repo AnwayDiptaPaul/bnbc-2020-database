@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    132.4799,
+    637.9351,
+    479.51895,
+    646.9351
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 38,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.2.19(c):at:pdf-0128-line-0038-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.19(c)",
+  "official_reference_id": "bnbc:2020:p06:figure:6.2.19(c)",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": "c",
+  "part": 6,
+  "pdf_page": 128,
+  "raw_line_sha256": "6c93bd92799db914fa98784f61d9dbfe4c55693cf853e450a630a9504e7299b3",
+  "raw_page": "raw/part-06/page-0128.json",
+  "raw_page_sha256": "5e5f14d5111605db263972cb8e1ea61902961a3c782f6a768400658d9012125a",
+  "raw_text": "Figure 6.2.19(c) Net pressure coefficient, CN for components and cladding (0.25< h/L < 1.0)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0128-l0038-ed3bd31327e2.png",
+    "pdf_page": 128,
+    "pixel_bbox": [
+      397,
+      354,
+      1439,
+      1941
+    ],
+    "pixels": [
+      1042,
+      1587
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "a7ccdde5383903a7fa9dcd399522923bb12d89157f87e76381382305e9598aba",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    132.4799,
+    118.32,
+    479.51895,
+    646.9351
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.4.17"
+  ],
+  "text_offset": 0
+}

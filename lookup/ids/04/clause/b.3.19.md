@@ -1,0 +1,1 @@
+- [For equivalent explosion pressure release, larger closed vents will be required](../../../records/7f/7f71eba44632d015d2ccba71c51639dbcc00ddfb00a6a9c348bf987975368831.json) · PDF 99

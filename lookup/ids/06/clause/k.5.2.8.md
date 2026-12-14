@@ -1,0 +1,1 @@
+- [Where an additional plate or washer is added at the head of the anchor, it shall](../../../records/07/07f6bbbf289cb33ebf028f3348d1851de94463cb7ff73fa93876e4e4323d28a0.json) · PDF 1279

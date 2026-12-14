@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 927 · 50 mm flange W/N 150 R/F](../records/b7/b7a1c1892083b992517a46602e65bc2d04e54d90197a7f2d3036877bd3fb6964.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:39`
+- [PWD item 928 · 5/8" x 3" long nut bolt including washer](../records/6d/6d3c8a0d985fe052db7434055016b1964535b558d2b6b38157123b1807d83cc7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:40`
+- [PWD item 929 · Valve Pit (Titas Gas T&D Co. Ltd. design & plan.) (for 2" dia above)](../records/93/93f6781730caa822bc98e57446fc4820cf0c11676aee9025f907994405503e60.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:41`
+- [PWD item 93 · Chisel for heavy duty power hammer (100 sft capacity)](../records/5e/5e6656ddcab2ebb5fac1383b5a7600f4cdca63b1178622a56b06d3784477441f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:38`
+- [PWD item 930 · M.S. sheet cover supplied by Titas Gas T & D Co. Ltd.(for 2" dia above)](../records/57/57b053fcf833849650c65a5da0525d4d89595b05ece5607c040f0a3f0d5a12f4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:42`
+- [PWD item 931 · Testing & purging](../records/5f/5fb92945a63cb6b0baaefdba08b6d5c4723f857b03297dc4fe6829555d5bada3.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0042:table:1:row:43`
+- [PWD item 932 · Material cost for cathode protection in gas connection works](../records/6e/6e104b9fb31b669ac5ccd004a94f354475d4c740596728e3c0853fcb8cf14c5f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:3`
+- [PWD item 933 · 1st stage regulator for gas line works](../records/68/68a0d4da0653b20d548aadf63a2bd172188e2b87214b871c9d2244223f3663a3.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:4`
+- [PWD item 934 · MS seamless Schedule 40- 2" dia pipe line](../records/ff/ffa09dc3ca39a534841b2c23f6a3726b8534acfcd9245306f70833f09fdb99e7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:5`
+- [PWD item 935 · Cylinder heading line](../records/af/af21a16e3ae80fd2ae6ea7f4e0679efdd9615d29d203d4947c9d40fda4a03403.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:6`
+- [PWD item 936 · LP gas pigtal, ball valve and other necessary fittings](../records/5a/5a5429c67e88fe398a915da59e3cebeab43a2f2bc180814fce4947b6437bd8c1.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:7`
+- [PWD item 937 · Supply and installation of 45KG LPG Cylinder](../records/74/740072afae1e6600eab003165417e08ee60e90e4ba8ac50761a97e88aa943b6d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:8`
+- [PWD item 938 · 50 mm ND dia ball valve class 150 R.F.](../records/af/af3fe4216eca09815169069294a64286590b2422966531cf17c6761c02b1cd96.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:9`
+- [PWD item 939 · 25 mm ND dia plug valve class 150 R.F.](../records/34/340d875347c210da3b9665100219a65ea7b79cffb91d4ed71db7751c5dbf838a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:10`
+- [PWD item 94 · Hire charge of heavy duty chisel machine](../records/8f/8fe244ed4f3adf3a25bb689f49dc5fd8def163eee2673af9d8e9a3793e8bcae0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0017:table:1:row:3`
+- [PWD item 940 · 25 mm dia flange W/N 150 R.F.](../records/63/63d051154ed286ff815db6ed53368e972203a140cdd95b0d74019a004b90a379.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:11`
+- [PWD item 941 · 50 mm dia flange W/N 150 R.F.](../records/8b/8b18b0c7a1b0629c01fac1e697c4145f34cb503de2104226ed671d040836e943.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:12`
+- [PWD item 942 · 50 mm dia gasket](../records/17/176148138bfb066f276da39fc0e470d731ec48cbe359dcc262f4f01be8a7a6e4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:13`
+- [PWD item 943 · 25 mm dia gasket (asbestos)](../records/9f/9f7d2bf68e3919509197cf675bb37731bb7535d884604cdc7a73b04858842cc3.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:14`
+- [PWD item 944 · 1/2" x 2.5" nut-bolt](../records/43/43eb3bbf1d72c803c3862642d77bde4d4317eae7c60f53d0b90807c875203d3e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:15`
+- [PWD item 945 · 3/4" dia G.I. pipe (NTL or eqv.)](../records/2b/2b2cac905fb06ef441af80411c192eb87d59d47cb0c412cbe4e7e53927fd93c1.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:16`
+- [PWD item 946 · 1/2" dia G.I. pipe (NTL or eqv.)](../records/e1/e11f7864ac11b733c34602a7fac859f0a92d0761a5dad132dde3e1b042fb216c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:17`
+- [PWD item 947 · 12 x 6 mm gas stop cock](../records/54/54295871adfcd6628011f9af031d4bcf6e07620386d097dce4c1d7939fabae6f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:18`
+- [PWD item 948 · 20 x 20 mm gas stop cock](../records/c2/c2c036fe899ea50842dc9bad9b830b195f0b43f0bbdc61289b83a8d312cf63be.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:19`
+- [PWD item 949 · DURS BAN 20 EC](../records/21/2195125243cbd4700efb7b2fc7f6ec11aba7e3d62dce145b9aa7b7ff0cd08799.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:22`
+- [PWD item 95 · Shuttering including prop for partial dismantling of R.C.C.](../records/3f/3f74bab1afc5ed218feef33547d016a6a41c281d509c012833d8aadd618c2485.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0017:table:1:row:4`
+- [PWD item 950 · NEOCIDOL-60](../records/8f/8fa690cb8e40f420329763c5f2fb7bf78da2cb4e75261328e0e9c5fa7a492987.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:23`
+- [PWD item 951 · Kerosene / Diesel](../records/af/af11c900a69e866a4739e4b3de7a38c6f0fe598f3a8552b553a2474e30c8a2c9.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:24`
+- [PWD item 952 · 70 mm non load bearing concrete hollow block](../records/46/4649e9dee38e34da48dd5961e90d3fbc428cdd21810ff22f4a5f2aa14df3e302.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:28`
+- [PWD item 953 · Transportation 70 mm block](../records/27/2763dd04fc742e43be40d23c0d6c63df2cbc59501d482cbd7103e312170e1863.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:29`
+- [PWD item 954 · Mortar mix](../records/3d/3d7d57d7e13f3c794e6b9205835e1f8ca9e38ec313a3eea9085b2912d06233c9.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:30`
+- [PWD item 955 · 90 mm non load bearing concrete hollow block](../records/f9/f995ca31bfa8fb5e3915023037dd2a2e68a90694884a1fd0ccb5799e67fb8e7b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:31`
+- [PWD item 956 · Transportation 90 mm block](../records/70/70ea5e1b798eb5a526b8b79fe0c5851955a5b088e591e4e3c1bc88f888193415.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:32`
+- [PWD item 957 · AAC block of 600mmx200mmx240mm](../records/e3/e37b9ab9cfee8090194b31bee4ac799eb39b70f6a43ce1cc52a9fdcb25a0b680.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:33`
+- [PWD item 958 · AAC block of 600mmx200mmx200mm](../records/f1/f13e53b3abe3d21f0e3c7eded30e551148adf79f0425fb4b7e9c9b7ff9f2a21d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:34`
+- [PWD item 959 · AAC block of 600mmx200mmx150mm](../records/ff/ffcb20f067c33a0d1a41e35f85d58146152294418f6d9b5a654291923983bd99.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:35`
+- [PWD item 96 · Hire charge of welding machine](../records/d8/d87abbb49c7db4569fe7645a64b900a08e2812767a5f0902dc4a59709b2ffb23.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0017:table:1:row:5`
+- [PWD item 960 · Polymer Modified Adhesive Mortar (40 kgs bag)](../records/6c/6cd4c246bff020116d7ff9763894d60d17821f1208cbf10c70a0c4cca2bf4e36.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:36`
+- [PWD item 961 · Hollow block of 390mmx190mmx240mm](../records/c8/c8eab8ce4cb1f28c9553a5f4b984ec7878f20999778753964bbabdfa2e9f6a9f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:37`
+- [PWD item 962 · Hollow block of 390mmx190mmx112mm](../records/05/0596071a598d7619c8bf533e5243f9da2a3e4b6b301e9f526c6d2a03878a670f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0043:table:1:row:38`

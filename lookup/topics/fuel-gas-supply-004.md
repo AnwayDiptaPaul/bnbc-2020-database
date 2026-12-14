@@ -1,0 +1,42 @@
+# fuel-gas-supply
+
+- [If any of the diaphragms of the regulator ruptures, the gas shall be directed to](../records/3d/3d67a313ae0e2690a6f8a107405131c2f4effb083f2979a1a98cb9d742128756.json) · `bnbc:2020:p08:chapter:8:clause:8.2.6.3`
+- [If cylinders are mounted on a trolley shall be stable, where necessary the](../records/9b/9baf1e7724b49dfff2ee678d94bc029337a14a83d48ff3979d7c9d164b21d9fe.json) · `bnbc:2020:p08:chapter:8:clause:8.3.2.21`
+- [If installed inside a building, the regulator shall comply with the following:](../records/bf/bfdcb4d3944c4ac5c1975754f85aa5a7c91559d29483dae25df24bd730ce3c79.json) · `bnbc:2020:p08:chapter:8:clause:8.2.6.2`
+- [If leakage of gas is found, which appears to be sufficient to cause fire,](../records/47/47d45917edb283f791a1b311a5dc8e8b9798c9ea418eae1c19eb06f252d2be68.json) · `bnbc:2020:p08:chapter:8:clause:8.2.13.3`
+- [If ordered to do so by the Authority;](../records/6f/6fbf5fc56a7ad688d4209d993f39899f2ee9b8ec58339e3ea941107a695cd578.json) · `bnbc:2020:p08:chapter:8:clause:8.2.13.2`
+- [If pressure regulators, manifold headers, automatic change over devices, etc.](../records/ce/ce18da729855fd6c42538cbe98f8176b51e6d543ebf6d00d3656a81e0cf32663.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3.1`
+- [If required inspection of the piping or appliance has not been performed;](../records/e2/e24759869910eb58dd3bcbb6ec139308f21bfbbf24e6dc76928e9efdb8a6db1e.json) · `bnbc:2020:p08:chapter:8:clause:8.2.12.4`
+- [If the gas piping, appliances or meter supply through the meter valve are known](../records/c7/c7a645b4f2dfaa259dc0d6a2eb520e4ca12c7b41f5c8cb7a090763e4bd5146b0.json) · `bnbc:2020:p08:chapter:8:clause:8.2.12.3`
+- [If the gas pressure at the outlet of the regulator falls below 50 percent of the](../records/8f/8ff2e927a251a6ad41b52044f747b0dbf18ec29063c037bb517edbc3c99697ea.json) · `bnbc:2020:p08:chapter:8:clause:8.2.6.4`
+- [If the gas supply company or the Authority has requested that the gas be left](../records/eb/eb4c121ea886bff41729ee4e9ec48dc66313a012ee42ba41904cfc8d0efe8d93.json) · `bnbc:2020:p08:chapter:8:clause:8.2.12.5`
+- [If the meter valve is found shutoff for some reason not known to the gas fitter.](../records/62/629593ba4cca1caab4b91f5be598041faf79c5b6fa8789e8c0d8b3e197056325.json) · `bnbc:2020:p08:chapter:8:clause:8.2.12.6`
+- [If the regulator is fitted with a relief valve, care should be taken in positioning](../records/f7/f7b3dc8a99c9748c1d4a8a730003e8fc33ffa27db5c38b840d306703fa8219b3.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3.15`
+- [Illuminating appliance designed for post mounting shall be firmly attached to a](../records/2e/2e674725f59fc5cc73a0e9d86c4f2e864918c7307679d0534479a463a1ae23aa.json) · `bnbc:2020:p08:chapter:8:clause:8.5.3.4`
+- [Illuminating Appliances](../records/7b/7b9499f2c282f4458258703d6ed7f601c06f2ab877bab206b928844a8164cf1a.json) · `bnbc:2020:p08:chapter:8:clause:8.5.3`
+- [Illuminating appliances designed for wall or ceiling mounting shall be firmly](../records/3c/3c0329feb70e9b5508e284c1c60eee7fcb36fa89a255fafd85880e1ddc73f2ef.json) · `bnbc:2020:p08:chapter:8:clause:8.5.3.3`
+- [In the event of malfunctioning of this safety device, a supplementary device](../records/13/13d2d15daafe8f9bd514b85ed32465b15a8a27e9bf66a5eea203d8d743f3c07b.json) · `bnbc:2020:p08:chapter:8:clause:8.2.6.5`
+- [Inspection of Services](../records/68/689718e495f98e5b17b67ab0b06b88c12af4fb2a14a9e606caeff584e4e653fa.json) · `bnbc:2020:p08:chapter:8:clause:8.2.9`
+- [Installation of Gas Pipes](../records/6c/6c8cf4b01bfdbfffae47a938942e0decca3c3819a856ba841c0ed3a2e571b607.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5`
+- [Installation of Specific Appliances](../records/3d/3dbd18ab576aed10667746026c4990a5782994ece5fe8b9271371143d62716df.json) · `bnbc:2020:p08:chapter:8:clause:8.5`
+- [Installation, repair and replacement of gas piping or appliances shall be](../records/f6/f632668bfb0daf715cac9e6107100edf59058787bede052384bfd3c73efaa38c.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5.1`
+- [Installed in the open air or](../records/00/006c8f0b227f6ae3e50418394bef41da26ae9ed051fdc54e299cfe97288416c5.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3.3`
+- [Instructions to Consumers: Necessary instructions dealing with the following](../records/f7/f7291cf1f64902c82581882316b68d2c484619947eaac61003b4c73075b5c9ec.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3.17`
+- [It is recommended that joints in manifold headers which do not have to be](../records/28/2867a2c9418bfba848f70c95303b7679dd48db7742c2680ddf4162c83932b357.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3.11`
+- [It shall be determined whether the appliance has been designed for use with the](../records/74/74a7fd20386a9b00cd13837524bdf260fed3fc177e802187a20c1e290cd044c2.json) · `bnbc:2020:p08:chapter:8:clause:8.5.1.2`
+- [It shall be unlawful to supply gas in a building before the required certificate](../records/42/42d03d916a88760f7d473452ae3955b9edc7672c7784138a57e55002f7345c90.json) · `bnbc:2020:p08:chapter:8:clause:8.2.9.5`
+- [Joints and joining compounds if used in LPG installation shall be resistant to](../records/ae/ae704ba5132b9c453fe72b59d105c352c3f5a5da16d9954aedfca3d6377f0dab.json) · `bnbc:2020:p08:chapter:8:clause:8.2.4.7`
+- [Length of piping and number of fittings](../records/07/07efdc699ddd6eaa01c114c4c36877d299e927d07c2b2460d428bde9f1786f63.json) · `bnbc:2020:p08:chapter:8:clause:8.2.2.5`
+- [Lighting Pilots: After the gas piping has been fully purged, all appliances shall](../records/ee/ee46118cd1cbfe38c25963876564d0e2f030671c0d93941f4dfbe0311a116432.json) · `bnbc:2020:p08:chapter:8:clause:8.2.11.2`
+- [Liquefied petroleum gas shall not be transferred from the cylinders in which it](../records/7f/7ff4961e8453542802978310a2bd62d9ec0e08dd9df7c67e6ff22fe508c0704c.json) · `bnbc:2020:p08:chapter:8:clause:8.3.1.4`
+- [List of Related Appendices](../records/22/22b18ad06c849c57b8c141a6013a53ffaae877c27eba655826c364970a838151.json) · `bnbc:2020:p08:chapter:8:clause:8.7`
+- [Listed (labeled) illuminating appliances shall be installed in accordance with](../records/4d/4d24d1d918caa43b599b044f5057af2faf0131036355f2e18bf42fb86847ec92.json) · `bnbc:2020:p08:chapter:8:clause:8.5.3.1`
+- [Listed (labeled) water heaters shall be installed in accordance with their listing](../records/22/2240b5d221ff157b715e59f62969b0bb2695975b56d4f2c7ea27be9610fe373f.json) · `bnbc:2020:p08:chapter:8:clause:8.5.4.4`
+- [Listed appliance connectors and only one connector shall be used per appliance](../records/e7/e783a08db5f0bd60701f8c2cc4a5dbaf25434c4082ff8f003c6392587cd92231.json) · `bnbc:2020:p08:chapter:8:clause:8.5.1.12`
+- [Listed cookers/burners when installed on combustible floors shall be set on](../records/89/8995204cc6bf2d9a08cac68b5b1c94ade4b4ebcc5a6b72eef8ddc6f78f1ef414.json) · `bnbc:2020:p08:chapter:8:clause:8.5.2.2`
+- [Listed gas hose connectors to be used as approved.](../records/a0/a08d6e71b5fc8986a50ce4594e910985ecf1f1f98906decbf1758668581241c2.json) · `bnbc:2020:p08:chapter:8:clause:8.5.1.14`
+- [LPG Bulk Storage Installations](../records/7b/7bda297f61cf117265efa959eb5d9cc09ff251f495bfcd39e9a1d3a536b05d85.json) · `bnbc:2020:p08:chapter:8:clause:8.4`
+- [LPG Cylinder Installation](../records/4e/4ee2736c1dc479ef3c71b0ab87ee029c5eda533982197ba1d10b8e96247793de.json) · `bnbc:2020:p08:chapter:8:clause:8.3.1`
+- [Manifolds and Pressure Regulators](../records/9e/9eecdd6a78353087f10f5f71cf9be5c638cd09a07a0170674268539bd09bff2b.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3`
+- [Maximum gas consumption to be provided](../records/28/28ca865a1ef5c10154adeddb1a3fcb5de0d9c64b5f3b5a98f990528e98a1e150.json) · `bnbc:2020:p08:chapter:8:clause:8.2.2.4`
+- [Metallic pipes shall be threaded in accordance with approved standard](../records/77/77fd0c7d4238a0171e415410f413d8d43e884a822d967a56c05db73226d15145.json) · `bnbc:2020:p08:chapter:8:clause:8.2.4.4`

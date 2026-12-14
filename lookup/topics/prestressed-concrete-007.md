@@ -1,0 +1,42 @@
+# prestressed-concrete
+
+- [Prestressed concrete sections shall be classified as either tension-](../records/6b/6bd94cffbc7b2f20d9bf36c98669d73d0e868d1590cdb517f3743173ee42ceb5.json) · `bnbc:2020:p06:chapter:9:clause:9.9.1`
+- [Prestressed members shall be designed for adequate strength in](../records/10/10da2e657089346af6d288b038543b10fb27005dbec272673ecec00924f44876.json) · `bnbc:2020:p06:chapter:9:clause:9.4.1.1`
+- [Prestressing force shall be determined by both of (a) and (b):](../records/14/14c0651177ef276535a62949c6b4e6f08cb5d8738bca67455364f3422207484f.json) · `bnbc:2020:p06:chapter:9:clause:9.20.7.1`
+- [Prestressing Steel and Applicable ASTM Standards](../records/3f/3fb9c05fdb2421d7d426370850aa6c3f5cd372f43771165e39e0a7d4f50460db.json) · `bnbc:2020:p06:chapter:9:clause:9.19.3`
+- [Prestressing Steel: Appropriate applicable standards for prestressing](../records/81/81157a6a5872d4052988704e7275bd9b38da6eb7557373b84c603d8d4caeee6d.json) · `bnbc:2020:p06:chapter:9:clause:9.4.5.7`
+- [Proportions of materials for grout shall be based on either (a) or (b)](../records/33/33580f2a4e38323ac2f86f68abb225cee0731931d1af581c084b30badabe06e0.json) · `bnbc:2020:p06:chapter:9:clause:9.20.4.1`
+- [Protection for Prestressing Steel During Welding](../records/9a/9a69590a026cf24a1d733c4ea7716f0a823509c7caa5f7f558f93c0a3ed12c46.json) · `bnbc:2020:p06:chapter:9:clause:9.20.6`
+- [Provisions of this Chapter shall apply to members prestressed with](../records/d8/d87f72ceff682e739f29b836a74f2e275a572f000de0999d4c78c4a706c3acc7.json) · `bnbc:2020:p06:chapter:9:clause:9.2.1`
+- [Provisions shall be made for effects on adjoining construction of elastic](../records/91/91c9dcfb0906361b6c1e7d0568022c48e3e9e72b0d60f79e091d9c35f114e78c.json) · `bnbc:2020:p06:chapter:9:clause:9.4.1.5`
+- [Record](../records/06/06cf520c800d3f8fd5dd09a77f3aa4d9eeca0b5d9b5cfcf61c3f46c352321919.json) · `bnbc:2020:p06:chapter:9:clause:9.27.5`
+- [Redistribution of moments in continuous prestressed flexural members](../records/8b/8b9a737a63ef9a810246863878981b01845916b6d03d380d159ad6ac520e669e.json) · `bnbc:2020:p06:chapter:9:clause:9.10.4`
+- [Regular Inspection](../records/af/afb7810285813f4f7b86a93d1516aa4c03e2d20c0e8e7434aff002b315d6c3ac.json) · `bnbc:2020:p06:chapter:9:clause:9.25.4`
+- [Reinforcement Spacing](../records/e9/e98200cd0e735b90d9979d7ab0418dcd9faa0c0e69d7a82b9ba9567a4ba2438f.json) · `bnbc:2020:p06:chapter:9:clause:9.5.3`
+- [Reinforcing Steel and Applicable Standards](../records/2b/2b541a652c56e03f8c785964d20f257b9a36f8fb20a3421fe66c4a0c3c393ee2.json) · `bnbc:2020:p06:chapter:9:clause:9.19.2`
+- [Reinforcing steel: Appropriate applicable standards for reinforcing steel](../records/63/63e88f03a7a1c5f7287bfbf75127b32adb1e8fa90c013c509240ef47e0cd524f.json) · `bnbc:2020:p06:chapter:9:clause:9.4.5.5`
+- [Remedial Action](../records/10/107f1cf65f9f0f3e1ed7ed71cb328339d91349e471a47ec30a79068891217152.json) · `bnbc:2020:p06:chapter:9:clause:9.27`
+- [Repair](../records/ea/eabf7ea2fe5cfac5fae7fe6eb6bdadb5b1d8be48c4ba13875865d2ec43d10407.json) · `bnbc:2020:p06:chapter:9:clause:9.27.3`
+- [Requirements of Sec 9.4.2.5 are satisfied by an equivalent rectangular](../records/f1/f16b838b0d6c3b0c77cbf4448d8b0353e3adba8a313f21b34c6395c4ad125eb8.json) · `bnbc:2020:p06:chapter:9:clause:9.4.2.6`
+- [Routine Inspections](../records/5d/5dc6587be5e39de6b0b04d0a12d18e0f1bdf06510864919afcb6261a450987d6.json) · `bnbc:2020:p06:chapter:9:clause:9.25.3`
+- [Sand, if used, shall conform to Sec 9.19.1 except that gradation shall](../records/bf/bf00d558144ea7e153c5a756c327e2708871fc0477664f4027d0e9669663fda9.json) · `bnbc:2020:p06:chapter:9:clause:9.20.3.5`
+- [Scope](../records/78/78a1998ca766989eeac3b2d60432324db12be737a119fe8496b08908aa32e19f.json) · `bnbc:2020:p06:chapter:9:clause:9.2`
+- [Selection of Grout Proportions](../records/5f/5fbaf5af9ee4b1e528d27dcf6550588fe62fd9a469e9f80e3b2e3fd691c5d5e1.json) · `bnbc:2020:p06:chapter:9:clause:9.20.4`
+- [Selection of Remedial Action](../records/e4/e47a5a28b49db2e9c88334672adbce5d01d27aee5742067e961ba5650953f70d.json) · `bnbc:2020:p06:chapter:9:clause:9.27.2`
+- [Serviceability Requirements – Flexural Members](../records/9b/9b5412bf4c87d985ee6de06cff8dc857f21a53b3e82b9b13726f9e8b3ceb3d42.json) · `bnbc:2020:p06:chapter:9:clause:9.5`
+- [Shapes of Beams and Girders](../records/15/155ef120599b7c79ecc68384c788c6e12c293e1d3b28744035f7a507768a0744.json) · `bnbc:2020:p06:chapter:9:clause:9.4.4`
+- [Sheathing shall be watertight and continuous over entire length to](../records/12/12ccca531ab66c0f62d3ac75237c5d4956a77fcbc68b15be98708f13ff6079d0.json) · `bnbc:2020:p06:chapter:9:clause:9.20.1.2`
+- [Simplified equations shall not be used where member cross-sections](../records/10/1026a7c9c1e602c379085079dee2f220ef6677b66e9f110996d56ab46a441e7c.json) · `bnbc:2020:p06:chapter:9:clause:9.13.4.2`
+- [Slab Systems](../records/0e/0ea8a8af6dacc03fd989de514a23f574e5252ec51c9d8a45dc252b593e55ee4a.json) · `bnbc:2020:p06:chapter:9:clause:9.12`
+- [Special Anchorage Devices](../records/5f/5f52b9beee83719c571deec64cb28762b15b6c8355cca1eb006992d73d29a2f3.json) · `bnbc:2020:p06:chapter:9:clause:9.15.2`
+- [Statically Indeterminate Structures](../records/9e/9e9ba820ef9fc5cd313445bc5da193fe5788363065e519569c0de6036b4bc731.json) · `bnbc:2020:p06:chapter:9:clause:9.10`
+- [Strains in steel and concrete shall be assumed to be directly](../records/89/8958f8847d80820d9c759d78bbc8c8c2d474918481c1cec911d23b9c316789a9.json) · `bnbc:2020:p06:chapter:9:clause:9.4.2.2`
+- [Strength design of prestressed members for flexure and axial loads shall](../records/ed/ed19859cad1103e14a736d70cb54f41b7ed81e8359a7e733bfcf02ab2615c38f.json) · `bnbc:2020:p06:chapter:9:clause:9.4.2.1`
+- [Strengthening](../records/3a/3a384878574d161df272444b3124bb9b66a1209a61be164eb44cd2de8b6bcd04.json) · `bnbc:2020:p06:chapter:9:clause:9.27.4`
+- [Stress concentrations due to prestressing shall be considered in design.](../records/e8/e8830766d812434053b3b75c70e5a92d5906d20199a8880609e2e454873a8aa8.json) · `bnbc:2020:p06:chapter:9:clause:9.4.1.4`
+- [Stress in Concrete At Transfer](../records/87/87b90d736db35b091e424692a8b7b546f0581333c173cb485909f81c6d26bc10.json) · `bnbc:2020:p06:chapter:9:clause:9.5.1`
+- [Temperature of members at time of grouting shall be above 2 C and](../records/3e/3e75e2b60b0ef423371ef06c7e7577bab118655b1facecc3532818ed5a1e3eb2.json) · `bnbc:2020:p06:chapter:9:clause:9.20.5.2`
+- [Tensile strength of concrete shall be neglected in calculations of](../records/4b/4bacd7494f677537877516a5151f4cb97134f677d78cc1d1e94dece8108e9ab3.json) · `bnbc:2020:p06:chapter:9:clause:9.13.4.8`
+- [Tensile stress at nominal strength of bonded reinforcement is limited](../records/7f/7fe59c7c678e9b7f20a1a0ad0b6206991d2b17717ddb8ccc33ddfa15d21de697.json) · `bnbc:2020:p06:chapter:9:clause:9.13.5.1`
+- [The appropriate strength reduction factor, , shall apply as given in (a)](../records/76/76a4c72f45bf3b4e03b0379d68646ffa9d049d28b018a95581df0214f3cc43d3.json) · `bnbc:2020:p06:chapter:9:clause:9.9.2`
+- [The effect of reverse friction shall be taken into consideration in such](../records/41/41f9922a411da218837326851bf479333aa4489bdb10e3fac8fe8654136c3777.json) · `bnbc:2020:p06:chapter:9:clause:9.6.10`

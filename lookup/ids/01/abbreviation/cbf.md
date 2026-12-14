@@ -1,0 +1,1 @@
+- [CBF · Concentric Braced Frame](../../../records/26/2673e2bac87cd9e94acc3082656d1edc6c5d7fe7e96fbc36ee3516efc114262a.json) · PDF 13

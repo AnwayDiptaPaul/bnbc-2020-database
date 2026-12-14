@@ -1,0 +1,293 @@
+{
+  "bbox": [
+    227.40039,
+    472.21049,
+    449.93283,
+    485.80042
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 38,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.54:at:pdf-0176-line-0038",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.54",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.54",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 176,
+  "raw_line_sha256": "1a4b98c4b8a720fae8fe6d6b9b3c9cd0a4dbee59bca37a9733f2ba508c720320",
+  "raw_page": "raw/part-06/page-0176.json",
+  "raw_page_sha256": "a53bbbbaa1bfd31e29ba0f1a76b86626f25f7062d34336c3b808a614c02084cc",
+  "raw_text": "d  e  (6.2.54)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        161.99993,
+        377.68052,
+        171.84874,
+        388.24052
+      ],
+      "line": 27,
+      "text": "k(cid:11)"
+    },
+    {
+      "bbox": [
+        125.99946,
+        394.94279,
+        486.10483,
+        405.46179
+      ],
+      "line": 28,
+      "text": "Where the effective fundamental period, T , is greater than T (defined in Sec."
+    },
+    {
+      "bbox": [
+        317.76027,
+        398.7382,
+        409.59841,
+        405.6452
+      ],
+      "line": 29,
+      "text": "e C"
+    },
+    {
+      "bbox": [
+        125.99531,
+        408.98279,
+        485.87277,
+        419.50179
+      ],
+      "line": 30,
+      "text": "2.5.4.3), the coefficient C shall be taken as 1.0. Otherwise, the value of the"
+    },
+    {
+      "bbox": [
+        243.59995,
+        412.77821,
+        247.04689,
+        419.6852
+      ],
+      "line": 31,
+      "text": "1"
+    },
+    {
+      "bbox": [
+        125.99782,
+        423.02269,
+        312.65136,
+        433.54179
+      ],
+      "line": 32,
+      "text": "coefficient C shall be calculated as follows:"
+    },
+    {
+      "bbox": [
+        180.60022,
+        426.81811,
+        184.04716,
+        433.7251
+      ],
+      "line": 33,
+      "text": "1"
+    },
+    {
+      "bbox": [
+        224.51987,
+        449.87353,
+        305.47183,
+        465.16853
+      ],
+      "line": 34,
+      "text": "1   R 1  T "
+    },
+    {
+      "bbox": [
+        199.31984,
+        457.50826,
+        305.47183,
+        471.38993
+      ],
+      "line": 35,
+      "text": "C  1 d s "
+    },
+    {
+      "bbox": [
+        204.9601,
+        464.6809,
+        305.47183,
+        476.15649
+      ],
+      "line": 36,
+      "text": "1  "
+    },
+    {
+      "bbox": [
+        221.15927,
+        469.12393,
+        278.30628,
+        480.26993
+      ],
+      "line": 37,
+      "text": "R T"
+    },
+    {
+      "bbox": [
+        227.40039,
+        472.21049,
+        449.93283,
+        485.80042
+      ],
+      "line": 38,
+      "text": "d  e  (6.2.54)"
+    },
+    {
+      "bbox": [
+        126.00006,
+        498.98269,
+        253.73174,
+        509.50169
+      ],
+      "line": 39,
+      "text": "Where, R is given as follows:"
+    },
+    {
+      "bbox": [
+        166.32031,
+        502.77811,
+        169.76725,
+        509.68511
+      ],
+      "line": 40,
+      "text": "d"
+    },
+    {
+      "bbox": [
+        233.88003,
+        523.09656,
+        239.24787,
+        534.27756
+      ],
+      "line": 41,
+      "text": "S"
+    },
+    {
+      "bbox": [
+        199.79991,
+        527.44636,
+        450.13864,
+        541.54169
+      ],
+      "line": 42,
+      "text": "R  a (6.2.55)"
+    },
+    {
+      "bbox": [
+        206.40034,
+        534.64636,
+        211.18479,
+        543.79436
+      ],
+      "line": 43,
+      "text": "d"
+    },
+    {
+      "bbox": [
+        224.04023,
+        539.05656,
+        252.87904,
+        550.23756
+      ],
+      "line": 44,
+      "text": "V W"
+    },
+    {
+      "bbox": [
+        231.95969,
+        543.40636,
+        236.15977,
+        552.55436
+      ],
+      "line": 45,
+      "text": "y"
+    },
+    {
+      "bbox": [
+        125.99787,
+        586.22268,
+        310.33952,
+        596.74168
+      ],
+      "line": 46,
+      "text": "2.5.12.4 Structure member design (NSA)"
+    },
+    {
+      "bbox": [
+        125.99886,
+        605.30268,
+        486.12521,
+        615.82169
+      ],
+      "line": 47,
+      "text": "For each nonlinear static analysis the design response parameters, including the"
+    },
+    {
+      "bbox": [
+        125.99927,
+        618.26268,
+        486.01624,
+        628.78168
+      ],
+      "line": 48,
+      "text": "individual member forces and member deformations shall be taken as the values"
+    },
+    {
+      "bbox": [
+        125.99927,
+        631.22268,
+        468.35996,
+        641.74168
+      ],
+      "line": 49,
+      "text": "obtained from the analysis at the step at which the target displacement is reached."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0176-l0038-1301b0ccb11a.png",
+    "pdf_page": 176,
+    "pixel_bbox": [
+      367,
+      1344,
+      1506,
+      1506
+    ],
+    "pixels": [
+      1139,
+      162
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "21e38c24ea110b422de5a93eb9d49dcb994b13eb6f25e6a7b2d329ea41563abd",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    448.21049,
+    501.84,
+    501.80042
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.12.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

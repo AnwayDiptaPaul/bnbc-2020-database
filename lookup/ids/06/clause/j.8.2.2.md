@@ -1,0 +1,1 @@
+- [Shear strength of deep beams shall be provided in accordance with Sec J.8.4](../../../records/d2/d2ec2265c85b2ceb399b82682c2ab814a071b2908fbd7d7d03fd3317b5680d9b.json) · PDF 1252

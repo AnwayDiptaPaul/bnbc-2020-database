@@ -1,0 +1,1524 @@
+{
+  "clean_text": "4160 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n(a) For increased flexibility resulting from partial shear connection and interfacial\nslip, the deflections shall be calculated using an effective moment of inertia given\nby\n(6.13.18)\nv.wh\njX =j(cid:23)+0.85| ;j(cid:20)−j(cid:23)<\nWhere,\n= moment of inertia of a steel beam, or of a steel joist or truss adjusted to\nj* include the effect of shear deformations, which may be taken into\naccount by decreasing the moment of inertia based on the cross-sectional\nareas of the top and bottom chords by 15% or by a more detailed analysis\n= fraction of full shear connection\n|\n= 1.00 for full shear connection\n= transformed moment of inertia of composite beam based on the modular\nj} ration .\n)=(cid:1)⁄(cid:1)(cid:22)\n(b) For creep, elastic deflections caused by dead loads and long-term live loads, as\ncalculated in Item (a), need to be increased by 15% and\n(c) For shrinkage of concrete, using a selected free shrinkage strain, strain\ncompatibility between the steel and concrete, and an age-adjusted effective\nmodulus of elasticity of concrete as it shrinks and creeps, the deflection of a\nsimply supported composite beam, joist, or truss shall be calculated as follows:\nH H (6.13.19)\ne e €(cid:15)SF'\nΔ(cid:23) = (cid:127) = $\nx x (cid:31)T(cid:19)^T\nWhere,\n= span of the beam, joist, or truss\nl = curvature along length of the beam, joist, or truss due to shrinkage\n(cid:127) of concrete\n= empirical coefficient used to match theory with test results\n$ (accounting for cracking of concrete in tension, the non-linear\nstress-strain relationship of concrete, and other factors) free\nshrinkage strain of concrete\nBNBC 2020 Part VI Chapter 13",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25666,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25666,
+            83.8923
+          ],
+          "font": "KCJWIT+SutonnyMJ",
+          "size": 12.0,
+          "text": "4160evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "KCJWIT+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "4160 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        143.99964,
+        97.1814,
+        486.06268,
+        107.1414
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99964,
+            97.1814,
+            486.06268,
+            107.1414
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "(a)Forincreasedflexibilityresultingfrompartialshearconnectionandinterfacial"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "(a) For increased flexibility resulting from partial shear connection and interfacial"
+    },
+    {
+      "bbox": [
+        161.99937,
+        112.1814,
+        485.99212,
+        122.1417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99937,
+            112.1814,
+            485.99212,
+            122.1417
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "slip,thedeflectionsshallbecalculatedusinganeffectivemomentofinertiagiven"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "slip, the deflections shall be calculated using an effective moment of inertia given"
+    },
+    {
+      "bbox": [
+        161.99464,
+        127.0617,
+        172.01018,
+        137.0217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99464,
+            127.0617,
+            172.01018,
+            137.0217
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "by"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "by"
+    },
+    {
+      "bbox": [
+        449.28575,
+        153.2217,
+        486.07611,
+        163.1817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            449.28575,
+            153.2217,
+            486.07611,
+            163.1817
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.13.18)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "(6.13.18)"
+    },
+    {
+      "bbox": [
+        265.68127,
+        161.34318,
+        280.25275,
+        168.90318
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            265.68127,
+            161.34318,
+            280.25275,
+            168.90318
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 7.56,
+          "text": "v.wh"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "FVLHHP+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "v.wh"
+    },
+    {
+      "bbox": [
+        198.0001,
+        166.46718,
+        316.6167,
+        177.38718
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.0001,
+            166.82718,
+            201.99474,
+            177.38718
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 10.56,
+          "text": "j"
+        },
+        {
+          "bbox": [
+            201.35971,
+            167.34318,
+            205.44944,
+            174.90318
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 7.56,
+          "text": "X"
+        },
+        {
+          "bbox": [
+            209.04009,
+            166.82718,
+            223.71411,
+            177.38718
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 10.56,
+          "text": "=j"
+        },
+        {
+          "bbox": [
+            223.08036,
+            167.34318,
+            226.73245,
+            174.90318
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            229.6808,
+            166.46718,
+            288.99612,
+            177.38718
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 10.56,
+          "text": "+0.85|;j"
+        },
+        {
+          "bbox": [
+            288.36209,
+            167.34318,
+            291.68217,
+            174.90318
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)"
+        },
+        {
+          "bbox": [
+            294.48244,
+            166.82718,
+            308.67638,
+            177.38718
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 10.56,
+          "text": "−j"
+        },
+        {
+          "bbox": [
+            308.04263,
+            167.34318,
+            311.69471,
+            174.90318
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            312.24263,
+            166.46718,
+            316.6167,
+            177.02718
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 10.56,
+          "text": "<"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "FVLHHP+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 14,
+          "font": "FVLHHP+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "jX =j(cid:23)+0.85| ;j(cid:20)−j(cid:23)<"
+    },
+    {
+      "bbox": [
+        164.51546,
+        180.3417,
+        193.64143,
+        190.3017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            164.51546,
+            180.3417,
+            193.64143,
+            190.3017
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        190.19997,
+        202.1817,
+        486.09862,
+        212.1417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            190.19997,
+            202.1817,
+            486.09862,
+            212.1417
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "=momentofinertiaofasteelbeam,orofasteeljoistortrussadjustedto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "= moment of inertia of a steel beam, or of a steel joist or truss adjusted to"
+    },
+    {
+      "bbox": [
+        179.99609,
+        215.45838,
+        485.96918,
+        227.2617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.99609,
+            215.45838,
+            183.76376,
+            225.41838
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96,
+          "text": "j"
+        },
+        {
+          "bbox": [
+            183.72,
+            215.97438,
+            186.92942,
+            222.93438
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96,
+          "text": "*"
+        },
+        {
+          "bbox": [
+            197.99982,
+            217.3016,
+            485.96918,
+            227.2617
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "includetheeffectofsheardeformations,whichmaybetakeninto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 55,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "j* include the effect of shear deformations, which may be taken into"
+    },
+    {
+      "bbox": [
+        197.9998,
+        232.3016,
+        485.92801,
+        242.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.9998,
+            232.3016,
+            485.92801,
+            242.2616
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "accountbydecreasingthemomentofinertiabasedonthecross-sectional"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "account by decreasing the moment of inertia based on the cross-sectional"
+    },
+    {
+      "bbox": [
+        197.9998,
+        247.1816,
+        485.94035,
+        257.1416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.9998,
+            247.1816,
+            485.94035,
+            257.1416
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "areasofthetopandbottomchordsby15%orbyamoredetailedanalysis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "areas of the top and bottom chords by 15% or by a more detailed analysis"
+    },
+    {
+      "bbox": [
+        188.15953,
+        268.5416,
+        326.35144,
+        278.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            188.15953,
+            268.5416,
+            326.35144,
+            278.5016
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "=fractionoffullshearconnection"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "= fraction of full shear connection"
+    },
+    {
+      "bbox": [
+        179.99906,
+        281.81828,
+        185.54618,
+        291.77828
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.99906,
+            281.81828,
+            185.54618,
+            291.77828
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96,
+          "text": "|"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "|"
+    },
+    {
+      "bbox": [
+        187.55927,
+        289.4216,
+        316.02747,
+        299.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            187.55927,
+            289.4216,
+            316.02747,
+            299.3816
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "=1.00forfullshearconnection"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "= 1.00 for full shear connection"
+    },
+    {
+      "bbox": [
+        189.48002,
+        311.1416,
+        485.86822,
+        321.1016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            189.48002,
+            311.1416,
+            485.86822,
+            321.1016
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "=transformedmomentofinertiaofcompositebeambasedonthemodular"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "= transformed moment of inertia of composite beam based on the modular"
+    },
+    {
+      "bbox": [
+        179.99906,
+        324.41828,
+        266.9666,
+        336.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.99906,
+            324.41828,
+            183.76673,
+            334.37828
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96,
+          "text": "j"
+        },
+        {
+          "bbox": [
+            183.71998,
+            324.93428,
+            186.46396,
+            331.89428
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96,
+          "text": "}"
+        },
+        {
+          "bbox": [
+            198.0008,
+            326.7416,
+            266.9666,
+            336.7016
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "ration."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 7,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "j} ration ."
+    },
+    {
+      "bbox": [
+        223.55924,
+        339.65828,
+        263.78845,
+        349.97828
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            223.55924,
+            339.65828,
+            260.85922,
+            349.97828
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96,
+          "text": ")=(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)⁄(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            260.28033,
+            340.41428,
+            263.78845,
+            347.37428
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 17,
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": ")=(cid:1)⁄(cid:1)(cid:22)"
+    },
+    {
+      "bbox": [
+        143.99669,
+        353.6216,
+        486.0734,
+        363.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99669,
+            353.6216,
+            486.0734,
+            363.5816
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "(b)Forcreep,elasticdeflectionscausedbydeadloadsandlong-termliveloads,as"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "(b) For creep, elastic deflections caused by dead loads and long-term live loads, as"
+    },
+    {
+      "bbox": [
+        161.99775,
+        368.5016,
+        383.72061,
+        378.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99775,
+            368.5016,
+            383.72061,
+            378.4616
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "calculatedinItem(a),needtobeincreasedby15%and"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 45,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "calculated in Item (a), need to be increased by 15% and"
+    },
+    {
+      "bbox": [
+        143.99801,
+        395.5016,
+        485.95924,
+        405.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99801,
+            395.5016,
+            485.95924,
+            405.4616
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "(c)Forshrinkageofconcrete,usingaselectedfreeshrinkagestrain,strain"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "(c) For shrinkage of concrete, using a selected free shrinkage strain, strain"
+    },
+    {
+      "bbox": [
+        161.99775,
+        410.3816,
+        485.88979,
+        420.3416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99775,
+            410.3816,
+            485.88979,
+            420.3416
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "compatibilitybetweenthesteelandconcrete,andanage-adjustedeffective"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "compatibility between the steel and concrete, and an age-adjusted effective"
+    },
+    {
+      "bbox": [
+        161.99775,
+        425.3816,
+        485.90046,
+        435.3416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99775,
+            425.3816,
+            485.90046,
+            435.3416
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "modulusofelasticityofconcreteasitshrinksandcreeps,thedeflectionofa"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "modulus of elasticity of concrete as it shrinks and creeps, the deflection of a"
+    },
+    {
+      "bbox": [
+        161.99775,
+        440.3816,
+        478.25319,
+        450.3416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99775,
+            440.3816,
+            478.25319,
+            450.3416
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "simplysupportedcompositebeam,joist,ortrussshallbecalculatedasfollows:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "simply supported composite beam, joist, or truss shall be calculated as follows:"
+    },
+    {
+      "bbox": [
+        225.8399,
+        472.1815,
+        486.07577,
+        482.1415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            225.8399,
+            474.2881,
+            260.00276,
+            480.2881
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.0,
+          "text": "HH"
+        },
+        {
+          "bbox": [
+            449.28444,
+            472.1815,
+            486.07577,
+            482.1415
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.13.19)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.0
+        },
+        {
+          "characters": 9,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "H H (6.13.19)"
+    },
+    {
+      "bbox": [
+        222.1203,
+        477.30298,
+        290.37629,
+        485.46308
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            222.1203,
+            477.30298,
+            272.84265,
+            485.46308
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 7.56,
+          "text": "ee€"
+        },
+        {
+          "bbox": [
+            272.8799,
+            478.0081,
+            276.68228,
+            484.0081
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.0,
+          "text": "(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        },
+        {
+          "bbox": [
+            277.0799,
+            477.30298,
+            282.07511,
+            484.86298
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 7.56,
+          "text": "S"
+        },
+        {
+          "bbox": [
+            281.9999,
+            478.0081,
+            285.21546,
+            484.0081
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.0,
+          "text": "F"
+        },
+        {
+          "bbox": [
+            285.5999,
+            477.30298,
+            290.37629,
+            484.86298
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 7.56,
+          "text": "'"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.0
+        },
+        {
+          "characters": 5,
+          "font": "FVLHHP+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "e e €(cid:15)SF'"
+    },
+    {
+      "bbox": [
+        198.00021,
+        485.78698,
+        266.92827,
+        496.34708
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00021,
+            485.78708,
+            204.28201,
+            496.34708
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 10.56,
+          "text": "Δ"
+        },
+        {
+          "bbox": [
+            204.24033,
+            486.30308,
+            207.89242,
+            493.86308
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            211.44063,
+            485.78698,
+            266.92827,
+            496.34708
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 10.56,
+          "text": "=(cid:127)(cid:127)(cid:127)(cid:127)(cid:127)(cid:127)(cid:127)(cid:127)(cid:127)=$"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FVLHHP+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 13,
+          "font": "FVLHHP+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "Δ(cid:23) = (cid:127) = $"
+    },
+    {
+      "bbox": [
+        223.7999,
+        489.42298,
+        288.32378,
+        496.98298
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            223.7999,
+            489.42298,
+            275.85689,
+            496.98298
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 7.56,
+          "text": "xx(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)"
+        },
+        {
+          "bbox": [
+            275.8799,
+            490.1281,
+            278.84396,
+            496.1281
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.0,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            279.2399,
+            489.42298,
+            281.90351,
+            496.98298
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:19)(cid:19)(cid:19)(cid:19)(cid:19)(cid:19)(cid:19)(cid:19)"
+        },
+        {
+          "bbox": [
+            281.8799,
+            490.1281,
+            288.32378,
+            496.1281
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.0,
+          "text": "^T"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "FVLHHP+CambriaMath",
+          "size": 6.0
+        },
+        {
+          "characters": 18,
+          "font": "FVLHHP+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "x x (cid:31)T(cid:19)^T"
+    },
+    {
+      "bbox": [
+        161.99633,
+        503.8615,
+        191.1223,
+        513.8215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99633,
+            503.8615,
+            191.1223,
+            513.8215
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        211.55838,
+        525.2215,
+        345.52008,
+        535.1815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            211.55838,
+            525.2215,
+            345.52008,
+            535.1815
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "=spanofthebeam,joist,ortruss"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "= span of the beam, joist, or truss"
+    },
+    {
+      "bbox": [
+        197.9978,
+        538.49818,
+        485.8893,
+        550.4215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.9978,
+            538.49818,
+            203.28645,
+            548.45818
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96,
+          "text": "l"
+        },
+        {
+          "bbox": [
+            211.55828,
+            540.4615,
+            485.8893,
+            550.4215
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "=curvaturealonglengthofthebeam,joist,ortrussduetoshrinkage"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 58,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "l = curvature along length of the beam, joist, or truss due to shrinkage"
+    },
+    {
+      "bbox": [
+        197.9978,
+        553.73818,
+        265.17733,
+        565.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.9978,
+            553.73818,
+            204.99632,
+            563.69818
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:127)(cid:127)(cid:127)(cid:127)(cid:127)(cid:127)(cid:127)(cid:127)(cid:127)"
+        },
+        {
+          "bbox": [
+            220.55885,
+            555.3415,
+            265.17733,
+            565.3015
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "ofconcrete"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 10,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "(cid:127) of concrete"
+    },
+    {
+      "bbox": [
+        211.55769,
+        570.7015,
+        486.07176,
+        580.6615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            211.55769,
+            570.7015,
+            486.07176,
+            580.6615
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "=empiricalcoefficientusedtomatchtheorywithtestresults"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "= empirical coefficient used to match theory with test results"
+    },
+    {
+      "bbox": [
+        197.9978,
+        583.97818,
+        485.86153,
+        595.5415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.9978,
+            583.97818,
+            202.57069,
+            593.93818
+          ],
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96,
+          "text": "$"
+        },
+        {
+          "bbox": [
+            220.55785,
+            585.5815,
+            485.86153,
+            595.5415
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "(accountingforcrackingofconcreteintension,thenon-linear"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FVLHHP+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 55,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "$ (accounting for cracking of concrete in tension, the non-linear"
+    },
+    {
+      "bbox": [
+        220.55785,
+        600.4615,
+        486.00844,
+        610.4215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            220.55785,
+            600.4615,
+            486.00844,
+            610.4215
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "stress-strainrelationshipofconcrete,andotherfactors)free"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "stress-strain relationship of concrete, and other factors) free"
+    },
+    {
+      "bbox": [
+        220.55785,
+        615.4615,
+        331.18171,
+        625.4215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            220.55785,
+            615.4615,
+            331.18171,
+            625.4215
+          ],
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96,
+          "text": "shrinkagestrainofconcrete"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "YKFWDJ+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "shrinkage strain of concrete"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter13"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 37,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 13"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 1112,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "4160 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021  (a) For increased flexibility resulting from partial shear connection and interfacial slip,  the deflections shall be calculated using an effective moment of inertia given by jX=j(cid:23)+0.85|v.wh;j(cid:20)−j(cid:23)< (6.13.18)  Where,  j* = moment of inertia of a steel beam, or of a steel joist or truss adjusted to include the effect of shear deformations, which may be taken into account by decreasing the moment of inertia based on the cross-sectional areas of the top and bottom chords by 15% or by a more detailed analysis | =  fraction of full shear connection     =  1.00 for full shear connection j} =  transformed moment of inertia of composite beam based on the modular ration )=(cid:1)(cid:1)(cid:22)⁄. (b) For creep, elastic deflections caused by dead loads and long-term live loads, as calculated in Item (a), need to be increased by 15% and (c) For shrinkage of concrete, using a selected free shrinkage strain, strain compatibility between the steel and concrete, and an age-adjusted effective modulus of elasticity of concrete as it shrinks and creeps, the deflection of a simply supported composite beam, joist, or truss shall be calculated as follows:  Δ(cid:23)=eHx(cid:127)=eHx$€(cid:15)SF'(cid:31)T(cid:19)^T (6.13.19) Where, l   = span of the beam, joist, or truss (cid:127)  = curvature along length of the beam, joist, or truss due to shrinkage of concrete  $   = empirical coefficient used to match theory with test results (accounting for cracking of concrete in tension, the non-linear stress-strain relationship of concrete, and other factors) free shrinkage strain of concrete  BNBC 2020Part VIChapter 13",
+  "raw_text": "4160 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n(a) For increased flexibility resulting from partial shear connection and interfacial\nslip, the deflections shall be calculated using an effective moment of inertia given\nby\n(6.13.18)\nv.wh\njX =j(cid:23)+0.85| ;j(cid:20)−j(cid:23)<\nWhere,\n= moment of inertia of a steel beam, or of a steel joist or truss adjusted to\nj* include the effect of shear deformations, which may be taken into\naccount by decreasing the moment of inertia based on the cross-sectional\nareas of the top and bottom chords by 15% or by a more detailed analysis\n= fraction of full shear connection\n|\n= 1.00 for full shear connection\n= transformed moment of inertia of composite beam based on the modular\nj} ration .\n)=(cid:1)⁄(cid:1)(cid:22)\n(b) For creep, elastic deflections caused by dead loads and long-term live loads, as\ncalculated in Item (a), need to be increased by 15% and\n(c) For shrinkage of concrete, using a selected free shrinkage strain, strain\ncompatibility between the steel and concrete, and an age-adjusted effective\nmodulus of elasticity of concrete as it shrinks and creeps, the deflection of a\nsimply supported composite beam, joist, or truss shall be calculated as follows:\nH H (6.13.19)\ne e €(cid:15)SF'\nΔ(cid:23) = (cid:127) = $\nx x (cid:31)T(cid:19)^T\nWhere,\n= span of the beam, joist, or truss\nl = curvature along length of the beam, joist, or truss due to shrinkage\n(cid:127) of concrete\n= empirical coefficient used to match theory with test results\n$ (accounting for cracking of concrete in tension, the non-linear\nstress-strain relationship of concrete, and other factors) free\nshrinkage strain of concrete\nBNBC 2020 Part VI Chapter 13",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

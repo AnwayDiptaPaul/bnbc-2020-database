@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    126.11979,
+    402.7322,
+    484.85358,
+    411.7322
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 5,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.8.9:at:pdf-0634-line-0005-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.8.9",
+  "official_reference_id": "bnbc:2020:p06:figure:6.8.9",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 634,
+  "raw_line_sha256": "ec1d6eed0eb257ba47b8011e4282b4e9de45d6d57ee34778392877b171e63b8c",
+  "raw_page": "raw/part-06/page-0634.json",
+  "raw_page_sha256": "d7f5d6f885bad06e6832c9401282a0d617bd42a850ddd9a46d0eb551ea949fc8",
+  "raw_text": "Figure 6.8.9 Transverse reinforcement requirements- spiral hoop (SMF) (Sections 8.1.9.3,",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0634-l0005-588e4875e515.png",
+    "pdf_page": 634,
+    "pixel_bbox": [
+      378,
+      402,
+      1455,
+      1236
+    ],
+    "pixels": [
+      1077,
+      834
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "42e0c49160bcc8a459f8225005e04c48fb4577ffd96cb20edcf427b8628cfafe",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    126.11979,
+    134.04,
+    484.85358,
+    411.7322
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:8:clause:8.3.6.2"
+  ],
+  "text_offset": 0
+}

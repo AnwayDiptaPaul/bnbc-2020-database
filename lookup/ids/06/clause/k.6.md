@@ -1,0 +1,1 @@
+- [Design Requirements for Shear Loading](../../../records/fa/fa25f0679d33da959aa01a6a5a3ec166fb446fc4677790a8c761be60dc432b0a.json) · PDF 1283

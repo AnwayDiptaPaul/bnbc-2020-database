@@ -1,0 +1,1 @@
+- [The average pressure drop in kPa per meter of equivalent pipe length may be](../../../records/4b/4b74a5611a9d09b3b10bff569365aa90a33f9cd30b9b41929ff978937bc14c8f.json) · PDF 472

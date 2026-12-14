@@ -1,0 +1,1 @@
+- [When the reaction, in the direction of applied shear, introduces compression](../../../records/01/015a4cd27028bbafed55e167a443db089ffafe569fcd9b826ecd16151daf3a62.json) · PDF 1238

@@ -1,0 +1,34 @@
+{
+  "label": "Table 6.7.8",
+  "pdf_page": 547,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/11/p0547.webp",
+  "columns": [
+    "end conditions",
+    "effective length divided by L"
+  ],
+  "rows": [
+    [
+      "continuous with cross-wall support and no opening within H/8 of cross-wall face, or continuous with qualifying pier/buttress support",
+      0.8
+    ],
+    [
+      "supported at one end and continuous at the other",
+      0.9
+    ],
+    [
+      "supported at both ends",
+      1
+    ],
+    [
+      "free at one end and continuous at the other",
+      1.5
+    ],
+    [
+      "free at one end and supported at the other",
+      2
+    ]
+  ],
+  "scope": "Masonry. Each row includes the printed cross-wall and pier/buttress alternatives. Pier/buttress arrangements must conform to §7.4.3.3(c).",
+  "verification": "Read every row pair and multiplier on page 547. The H/8 opening restriction is attached to the first cross-wall alternative."
+}

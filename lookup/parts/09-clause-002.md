@@ -1,0 +1,36 @@
+- [2.1.1.4 · To promote the preservation of historic buildings, open space or unique](../records/f1/f13c495dbfc65a348e025019a452da05327c50849d944ab2847fae88e794f0c7.json) · PDF 7
+- [2.1.2 · Safety Requirements](../records/29/29139fcabce289ad9266121dee35fdc79dd36ec0f676fbe0148bbc74cd6c7401.json) · PDF 7
+- [2.1.2.1 · Additions or alterations to an existing building or structure is not to be made ](../records/50/5078e97bd8f233702f5ac4b9d263ee6b36a87d173e8822c3a8c1beed342b1594.json) · PDF 7
+- [2.1.2.2 · The fire safety requirement shall take into consideration the structural fire](../records/22/2274d44edee17168411bde460119a4321ff7e3a273fb08f60708c878cfc645b3.json) · PDF 8
+- [2.1.2.3 · The fire resistance of the wall used for compartmentalization of a building shal](../records/5b/5b03cc774658a8fc8ff1e9917b4f55dd1526333ce32e9ba04dcca9c99a9ec04c.json) · PDF 8
+- [2.1.2.4 · Duct penetrations of this wall shall not be permitted. Ferrous or copper piping](../records/54/54f84446875fcedf04a00f24abec79e593e271ac7af22b000c5dd846890c8ff5.json) · PDF 8
+- [2.1.2.5 · The fire door between compartments serving as horizontal exit shall be so](../records/11/1162395709ef95745ab5b04c00af9894c4ca3811ce56be268bc710aa3c637e9c.json) · PDF 8
+- [2.1.2.6 · The floor/ceiling shall be of such construction that the fire resistive integrit](../records/ac/ac755c128215baa6976309e38c894f1985d8d4678bf584f0a5ca8f8fcd29a0aa.json) · PDF 8
+- [2.1.2.7 · The smoke detection capability within the facility based on the location and](../records/98/98d9febf289108836daee11f17c97c52c21f36c56c159c3370d1885213ef35ed.json) · PDF 8
+- [2.1.2.8 · Where a fire protecting alarm and signaling system is provided, the capability](../records/33/333f9520d49eb24da116e780ef44a37f8dc2a461baabb414e12356a0dcc88eb8.json) · PDF 8
+- [2.1.2.9 · The ability of the natural or mechanical venting, exhaust or pressurization](../records/53/53dc295147f3422d2a028e188395074b815ab069a1dee971521bf78855203aa0.json) · PDF 8
+- [2.1.2.10 · The shaft and exit enclosures shall satisfy the fire protection requirements as](../records/d1/d1e9da9ab5673a3861b1db43757fc5b5992d025b4e79dfd72fe18899b41f2264.json) · PDF 8
+- [2.1.2.11 · The configuration, characteristics and support features for means of egress in](../records/d8/d8f14074ba6431dc2c14303de4db9c32e175759d732a86f716f258eadb3471ca.json) · PDF 8
+- [2.1.2.12 · The efficiency and effectiveness of the elevator equipment and controls that are](../records/63/63c827842400a20899a8969193747b775d20b109d2eaaf6acccb03cb31076bb4.json) · PDF 8
+- [2.1.2.13 · The presence of and reliability of means of egress emergency lighting system](../records/83/8373644e6c8905c9b49c37869032c27880bfcc1b9e0bca40499cd4d153117cf7.json) · PDF 9
+- [2.1.2.14 · The ability to suppress fire based on the installation of automatic sprinkler an](../records/e1/e1d5e374810ba04b23a44a4b60bfdd51da5df7cab73b6509da8919f7af2daf44.json) · PDF 9
+- [2.1.2.15 · The lightning protection of the building shall satisfy the requirements specifie](../records/45/45425a586e78d6072507c0c275bf018db559d909a0b9050f54a4ac54b032f661.json) · PDF 9
+- [2.1.3 · Egress Requirements](../records/dd/dd607a85cf4f972c91ec21ea382be26573525f17d28417a29c7afe5897a95124.json) · PDF 9
+- [2.1.3.1 · Addition to or alteration or changes of use of a building shall not be permitted](../records/2f/2f6069428e2d05ade13e45f3d4887a22ff339f17e990bcb8e4935f3a12a7b786.json) · PDF 9
+- [2.1.3.2 · Permissions shall not be granted for any such work that will obstruct or block o](../records/09/0930cfc7d5f8548050d2f4648a1f52106a048597656b31f2c4a22b9014d8984a.json) · PDF 9
+- [2.1.4 · Structural Requirements](../records/fb/fb208615cdfe20149d9bbaab19decd47c0fd70847a0c4a4e0ebae0c9d77152d4.json) · PDF 9
+- [2.1.4.1 · Additions to, alterations or change of use of an existing building or structure](../records/c9/c940be01fb253b8d3c9d53b0035017ee256a39d92dfc5e0797ecbeb36ee36de0.json) · PDF 9
+- [2.1.4.2 · On evaluation, if the structure of the existing building is found in non-](../records/6d/6dd91d07844a66a1f247014c79c0aa3b2f4db2c3a8d938ab8aeb3d36cdc0f812.json) · PDF 9
+- [2.1.4.3 · For all buildings identified as an ‘unsafe building’ the authorities shall ident](../records/44/44dc1fb05ccfb9e11b0153af62eb8d1d663f7e7eea99a55368881fdd518e96a5.json) · PDF 9
+- [2.1.4.4 · Buildings that cannot be made structurally safe will be declared ‘unfit for](../records/cb/cb81cd5205cf4de9ff1365f3ab6f289224266b5133d85ddf928d099199dca9b1.json) · PDF 9
+- [2.1.5 · Environmental Requirements](../records/45/457c9ea9a05442a31a4e49721f898214a386b6d849540963e0a221e8ff28803c.json) · PDF 9
+- [2.2 · Compliance](../records/62/62fc1ed9a2c021476ad9a8184bf2fa200ba90fd52a3302866abd5780a35d4a02.json) · PDF 9
+- [2.2.1.1 · When an evaluation is carried out as described above and the existing building](../records/7b/7bf97a6f381b0f0d397074fd321891b0dda475600241bde5199e953326b5b74a.json) · PDF 9
+- [2.2.1.2 · The owner shall fully comply with the results of such evaluation for the existin](../records/71/7151941bbe9882a86a46cfe82cb19b265f58b26efb4ed80c53ede037babbf603.json) · PDF 10
+- [2.3 · Sustainability Measures for Existing Buildings](../records/80/802c2f8b200d29f9e425b76895aec111f260eccb826b6e6549aa55d4fd21a6fa.json) · PDF 10
+- [2.3.1 · When there are no proposals for additions, alterations or change of use, to make](../records/36/36ef1fe7173d34f07c7f5338dc1039c2ba6b482d3fa2483afdecff1ebbe94445.json) · PDF 10
+- [2.3.1(a) · When there are no proposals for additions, alterations or change of use, to make](../records/e5/e5196e0eb62570cb07972acbabc329f5a9ebd7bf15b8950d8e9a2be94c510768.json) · PDF 10
+- [2.3.1(b) · When there are no proposals for additions, alterations or change of use, to make](../records/33/3352e8b460ac0537dc5b8cab10fde617103031900f64eb304b625f579298b4b8.json) · PDF 10
+- [2.3.1(c) · When there are no proposals for additions, alterations or change of use, to make](../records/73/73ca295727f9194736826695564976239d22abf01f2be44f7b9586af0bb8b165.json) · PDF 10
+- [2.3.1(d) · When there are no proposals for additions, alterations or change of use, to make](../records/d7/d7079ff14d26fb4e306c64ff2428c1c00a0449cea0ef53cd5751a20f4071767f.json) · PDF 10
+- [2.3.2 · Any sustainability and/or energy efficiency measure suggested shall comply](../records/7d/7dac7235ee04f43d4ba892836fab7f345e5bba5b0465920ddb567c38dcca8aad.json) · PDF 10

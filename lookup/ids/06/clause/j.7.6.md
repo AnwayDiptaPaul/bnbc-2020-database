@@ -1,0 +1,1 @@
+- [Design](../../../records/3b/3bae28df0a5f360ad803e8364ca21d9937a85050ce8c56017244369d64e0fe2b.json) · PDF 1252

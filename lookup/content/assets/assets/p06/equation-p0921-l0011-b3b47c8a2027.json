@@ -1,0 +1,263 @@
+{
+  "bbox": [
+    444.36512,
+    252.8216,
+    486.07832,
+    262.7817
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 11,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.262:at:pdf-0921-line-0011",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.262",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.262",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 921,
+  "raw_line_sha256": "46694764695e2adde19f4b774227e6fb1b858fdbcb80735960f48cc36aad6c45",
+  "raw_page": "raw/part-06/page-0921.json",
+  "raw_page_sha256": "9798e644c642b3981c482ccaaba1c098f53782021c721500296449a62abf28ce",
+  "raw_text": "(6.10.262)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        143.9999,
+        162.69318,
+        388.55129,
+        173.0217
+      ],
+      "line": 6,
+      "text": "results shall be divided by 1.6 to obtain the required strengths."
+    },
+    {
+      "bbox": [
+        143.9989,
+        184.17318,
+        485.90494,
+        194.5017
+      ],
+      "line": 7,
+      "text": "Methods of analysis that neglect the effects of P - δ on the lateral displacement of"
+    },
+    {
+      "bbox": [
+        143.9989,
+        199.65318,
+        485.8571,
+        209.61318
+      ],
+      "line": 8,
+      "text": "the structure are permitted where the axial loads in all members whose flexural"
+    },
+    {
+      "bbox": [
+        143.9989,
+        215.13318,
+        485.80903,
+        225.09318
+      ],
+      "line": 9,
+      "text": "stiffnesses are considered to contribute to the lateral stability of the structure satisfy"
+    },
+    {
+      "bbox": [
+        143.9989,
+        231.2217,
+        221.6658,
+        241.1817
+      ],
+      "line": 10,
+      "text": "the following limit:"
+    },
+    {
+      "bbox": [
+        444.36512,
+        252.8216,
+        486.07832,
+        262.7817
+      ],
+      "line": 11,
+      "text": "(6.10.262)"
+    },
+    {
+      "bbox": [
+        198.0001,
+        264.3939,
+        265.98894,
+        275.4339
+      ],
+      "line": 12,
+      "text": "iH(cid:29) ž 0.15 H(cid:7))"
+    },
+    {
+      "bbox": [
+        143.99714,
+        270.2216,
+        173.12321,
+        280.1816
+      ],
+      "line": 13,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        173.28039,
+        288.4616,
+        485.99631,
+        298.4216
+      ],
+      "line": 14,
+      "text": "= required axial compressive strength under LRFD or ASD load combinations,"
+    },
+    {
+      "bbox": [
+        161.99887,
+        299.8706,
+        170.55183,
+        310.4306
+      ],
+      "line": 15,
+      "text": "NH(cid:29)"
+    },
+    {
+      "bbox": [
+        229.55926,
+        318.4616,
+        362.47292,
+        328.4216
+      ],
+      "line": 16,
+      "text": "evaluated in the plane of bending"
+    },
+    {
+      "bbox": [
+        196.67985,
+        325.0106,
+        226.84866,
+        332.5706
+      ],
+      "line": 17,
+      "text": "(cid:21) (cid:21)"
+    },
+    {
+      "bbox": [
+        161.99987,
+        329.8706,
+        223.04502,
+        340.4306
+      ],
+      "line": 18,
+      "text": "H(cid:7)) =ë (cid:31):/="
+    },
+    {
+      "bbox": [
+        143.99753,
+        338.9816,
+        295.63437,
+        348.9416
+      ],
+      "line": 19,
+      "text": "And, = 1.0 (LRFD) α = 1.6 (ASD)"
+    },
+    {
+      "bbox": [
+        166.19927,
+        350.3906,
+        172.52323,
+        360.9506
+      ],
+      "line": 20,
+      "text": "i"
+    },
+    {
+      "bbox": [
+        125.99904,
+        357.3416,
+        485.88398,
+        367.3016
+      ],
+      "line": 21,
+      "text": "(2) A notional load, , applied independently in two orthogonal directions,"
+    },
+    {
+      "bbox": [
+        213.23992,
+        368.7506,
+        269.88864,
+        379.3106
+      ],
+      "line": 22,
+      "text": "3(cid:3) =0.002S(cid:3)"
+    },
+    {
+      "bbox": [
+        143.99673,
+        374.8616,
+        486.13595,
+        384.8216
+      ],
+      "line": 23,
+      "text": "shall be applied as a lateral load in all load combinations. This load shall be in addition"
+    },
+    {
+      "bbox": [
+        143.99645,
+        392.1416,
+        256.30935,
+        402.1016
+      ],
+      "line": 24,
+      "text": "to other lateral loads, if any,"
+    },
+    {
+      "bbox": [
+        143.99645,
+        415.4216,
+        173.12242,
+        425.3816
+      ],
+      "line": 25,
+      "text": "Where,"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0921-l0011-b3b47c8a2027.png",
+    "pdf_page": 921,
+    "pixel_bbox": [
+      367,
+      686,
+      1506,
+      837
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "5a9de383597f0ebd3ac3132b6c8b9276866a3ffe28dc34cf6555f5eac329dd35",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    228.8216,
+    501.84,
+    278.7817
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.14.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

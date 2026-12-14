@@ -1,0 +1,1 @@
+- [Truss analogy method](../../../records/64/648a934dbf42baa3ac6b21f16a1c81619ef2d97e39565f03cecf570c5b9e30ec.json) · PDF 1256

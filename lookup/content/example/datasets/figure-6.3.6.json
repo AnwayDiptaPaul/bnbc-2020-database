@@ -1,0 +1,17 @@
+{
+  "label": "Figure 6.3.6",
+  "pdf_page": 345,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/07/p0345.webp",
+  "labels": {
+    "mf": "combined mass of machine and foundation",
+    "ms": "participating soil mass",
+    "m": "combined lumped mass of foundation, machine and participating soil"
+  },
+  "details": [
+    "The machine is centered over the foundation and the soil interface is below the adjacent ground level.",
+    "The vibrating soil boundary is drawn as a dashed bulb below the base. The soil mass and lumped mass use the same vertical axis."
+  ],
+  "adjacent_equation": "m=mf+ms, Eq. 6.3.51",
+  "verification": "Matched the three mass labels and dashed boundary to the explanatory text."
+}

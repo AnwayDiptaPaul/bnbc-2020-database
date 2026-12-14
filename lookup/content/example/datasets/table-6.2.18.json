@@ -1,0 +1,76 @@
+{
+  "label": "Table 6.2.18",
+  "pdf_page": 150,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/03/p0150.webp",
+  "rows": [
+    [
+      "SA",
+      "B",
+      "C",
+      "C",
+      "D",
+      "C",
+      "D",
+      "D",
+      "D"
+    ],
+    [
+      "SB",
+      "B",
+      "C",
+      "D",
+      "D",
+      "C",
+      "D",
+      "D",
+      "D"
+    ],
+    [
+      "SC",
+      "B",
+      "C",
+      "D",
+      "D",
+      "C",
+      "D",
+      "D",
+      "D"
+    ],
+    [
+      "SD",
+      "C",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+    ],
+    [
+      "SE, S1, S2",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+    ]
+  ],
+  "columns": [
+    "site_classes",
+    "occupancy_I_II_III_zone_1",
+    "occupancy_I_II_III_zone_2",
+    "occupancy_I_II_III_zone_3",
+    "occupancy_I_II_III_zone_4",
+    "occupancy_IV_zone_1",
+    "occupancy_IV_zone_2",
+    "occupancy_IV_zone_3",
+    "occupancy_IV_zone_4"
+  ],
+  "verification": "Both occupancy group headings, all zone and site-class labels and 40 category cells checked visually and compared row-wise to PDF text.",
+  "scope": "Building design category under Section 2.5.5.2. Site class and occupancy are inputs; this table supplies no spectrum for special sites."
+}

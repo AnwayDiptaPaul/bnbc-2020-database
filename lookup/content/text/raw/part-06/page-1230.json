@@ -1,0 +1,2213 @@
+{
+  "clean_text": "4278 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n= Width of rectangular beam, or effective width of compression flange for\nB T-beam\n= Web width, or diameter of circular section\nBC\nd,d = Distance of extreme compression fibre to centroid of compression\nreinforcement\n= Thickness of concrete cover measured from the extreme tension fibre to\nD4 centre of bar or wire located closest thereto\n= Allowable stress in concrete\n34\n= Specified compressive strength of concrete, N/mm2\n5\n34\n= Allowable/Permissible tensile stress in reinforcement, N/mm2\n3(cid:10)\n= Specified yield strength of reinforcement, N/mm2\n3E\n= Overall thickness of members, mm.\nℎ\n= Beam constants defined in Sec J.2.6.1\n@,?\n= Effective span, mm\nG\n= Clear span measured face-to-face of supports, mm\nG0\n= Modular ratio,\n(cid:8) 8(cid:10)/84\n= Stress ratio,\n(cid:19) 3(cid:10)/34\n= Spacing of shear or torsion reinforcement in direction parallel to\nH\nlongitudinal reinforcement, mm\n= Spacing of shear or torsion reinforcement in direction perpendicular to\nH=\nlongitudinal reinforcement, mm\n= Thickness of compression flange of T-beams\n(cid:25)\n= Design shear stress, N/mm2\nI\n= Permissible shear stress carried by concrete, N/mm2\nI4\n= lever arm used in Sec J.8.3\nJ\n= Ratio of long side to short side of concentrated load or reaction area.\n(cid:24)4\n= Elastically computed first order lateral deflection due to H at the top of the\n∆ storey relative to the bottom of the storey.\n= Ratio of tension reinforcement, =\nL (cid:5)(cid:10)/BD\n= A b d\ns w\nLC\nFor all other symbols reference shall be made to Sec 6.1.1.\nBNBC 2020 Part VI Appendix",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25666,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25666,
+            83.8923
+          ],
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0,
+          "text": "4278evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "4278 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        152.64066,
+        100.1817,
+        479.15237,
+        110.1417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.64066,
+            100.1817,
+            479.15237,
+            110.1417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=Widthofrectangularbeam,oreffectivewidthofcompressionflangefor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "= Width of rectangular beam, or effective width of compression flange for"
+    },
+    {
+      "bbox": [
+        131.3999,
+        108.71358,
+        205.01624,
+        121.6617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            108.71358,
+            137.08092,
+            119.27358
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "B"
+        },
+        {
+          "bbox": [
+            173.8799,
+            111.7017,
+            205.01624,
+            121.6617
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "T-beam"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "B T-beam"
+    },
+    {
+      "bbox": [
+        152.6399,
+        129.2217,
+        343.40182,
+        139.1817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.6399,
+            129.2217,
+            343.40182,
+            139.1817
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=Webwidth,ordiameterofcircularsection"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 37,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "= Web width, or diameter of circular section"
+    },
+    {
+      "bbox": [
+        131.3999,
+        137.75358,
+        142.85223,
+        148.31358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            137.75358,
+            137.08092,
+            148.31358
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "B"
+        },
+        {
+          "bbox": [
+            136.6799,
+            139.94958,
+            142.85223,
+            147.50958
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "C"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "BC"
+    },
+    {
+      "bbox": [
+        127.19933,
+        147.4617,
+        479.12862,
+        158.30152
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            127.19933,
+            148.3017,
+            139.73007,
+            158.2617
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "d,d"
+        },
+        {
+          "bbox": [
+            139.05546,
+            148.34161,
+            144.91014,
+            158.30152
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 9.95991,
+          "text": ""
+        },
+        {
+          "bbox": [
+            152.64003,
+            147.4617,
+            479.12862,
+            157.4217
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=Distanceofextremecompressionfibretocentroidofcompression"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 3,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 9.95991
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "d,d = Distance of extreme compression fibre to centroid of compression"
+    },
+    {
+      "bbox": [
+        173.88059,
+        158.9817,
+        229.80919,
+        168.9417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.88059,
+            158.9817,
+            229.80919,
+            168.9417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "reinforcement"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "reinforcement"
+    },
+    {
+      "bbox": [
+        152.64057,
+        176.5016,
+        479.24256,
+        186.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.64057,
+            176.5016,
+            479.24256,
+            186.4616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=Thicknessofconcretecovermeasuredfromtheextremetensionfibreto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "= Thickness of concrete cover measured from the extreme tension fibre to"
+    },
+    {
+      "bbox": [
+        131.3999,
+        185.03348,
+        346.76209,
+        197.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            185.03348,
+            137.51306,
+            195.59348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "D"
+        },
+        {
+          "bbox": [
+            137.5199,
+            187.22948,
+            141.33045,
+            194.78948
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "4"
+        },
+        {
+          "bbox": [
+            173.88113,
+            188.0216,
+            346.76209,
+            197.9816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "centreofbarorwirelocatedclosestthereto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "D4 centre of bar or wire located closest thereto"
+    },
+    {
+      "bbox": [
+        152.64,
+        205.5416,
+        286.79556,
+        215.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.64,
+            205.5416,
+            286.79556,
+            215.5016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=Allowablestressinconcrete"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "= Allowable stress in concrete"
+    },
+    {
+      "bbox": [
+        131.3999,
+        214.07348,
+        138.93045,
+        224.63348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            214.07348,
+            137.19686,
+            224.63348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            135.1199,
+            216.26948,
+            138.93045,
+            223.82948
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "34"
+    },
+    {
+      "bbox": [
+        152.6399,
+        223.0334,
+        379.79349,
+        233.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.6399,
+            223.7816,
+            376.63533,
+            233.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=Specifiedcompressivestrengthofconcrete,N/mm"
+        },
+        {
+          "bbox": [
+            376.55964,
+            223.0334,
+            379.79349,
+            229.5134
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        },
+        {
+          "characters": 44,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "= Specified compressive strength of concrete, N/mm2"
+    },
+    {
+      "bbox": [
+        137.8799,
+        228.50948,
+        140.56615,
+        236.06948
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            137.8799,
+            228.50948,
+            140.56615,
+            236.06948
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "5"
+    },
+    {
+      "bbox": [
+        131.3999,
+        232.31348,
+        138.93045,
+        242.87348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            232.31348,
+            137.19686,
+            242.87348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            135.1199,
+            234.50948,
+            138.93045,
+            242.06948
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "34"
+    },
+    {
+      "bbox": [
+        152.64054,
+        241.3934,
+        420.95378,
+        252.1016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.64054,
+            242.1416,
+            417.69756,
+            252.1016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=Allowable/Permissibletensilestressinreinforcement,N/mm"
+        },
+        {
+          "bbox": [
+            417.71993,
+            241.3934,
+            420.95378,
+            247.8734
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        },
+        {
+          "characters": 55,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "= Allowable/Permissible tensile stress in reinforcement, N/mm2"
+    },
+    {
+      "bbox": [
+        131.3999,
+        250.67348,
+        138.77199,
+        261.23348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            250.67348,
+            137.19686,
+            261.23348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            135.1199,
+            252.86948,
+            138.77199,
+            260.42948
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "3(cid:10)"
+    },
+    {
+      "bbox": [
+        152.6399,
+        259.6334,
+        371.99334,
+        270.3416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.6399,
+            260.3816,
+            368.84213,
+            270.3416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=Specifiedyieldstrengthofreinforcement,N/mm"
+        },
+        {
+          "bbox": [
+            368.75949,
+            259.6334,
+            371.99334,
+            266.1134
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        },
+        {
+          "characters": 43,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "= Specified yield strength of reinforcement, N/mm2"
+    },
+    {
+      "bbox": [
+        131.3999,
+        269.03348,
+        139.89629,
+        279.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            269.03348,
+            137.19686,
+            279.59348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            135.1199,
+            271.22948,
+            139.89629,
+            278.78948
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "E"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "3E"
+    },
+    {
+      "bbox": [
+        152.63989,
+        279.9416,
+        316.42068,
+        289.9016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.63989,
+            279.9416,
+            316.42068,
+            289.9016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=Overallthicknessofmembers,mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "= Overall thickness of members, mm."
+    },
+    {
+      "bbox": [
+        131.3999,
+        288.47348,
+        137.24956,
+        299.03348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            288.47348,
+            137.24956,
+            299.03348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "ℎ"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "ℎ"
+    },
+    {
+      "bbox": [
+        152.6399,
+        298.3016,
+        325.62597,
+        308.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.6399,
+            298.3016,
+            325.62597,
+            308.2616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=BeamconstantsdefinedinSecJ.2.6.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 33,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "= Beam constants defined in Sec J.2.6.1"
+    },
+    {
+      "bbox": [
+        131.3999,
+        306.83348,
+        145.01794,
+        317.39348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            306.83348,
+            145.01794,
+            317.39348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "@,?"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "@,?"
+    },
+    {
+      "bbox": [
+        152.64032,
+        316.5416,
+        251.8245,
+        326.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.64032,
+            316.5416,
+            251.8245,
+            326.5016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=Effectivespan,mm"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 17,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "= Effective span, mm"
+    },
+    {
+      "bbox": [
+        131.3999,
+        325.07348,
+        134.73052,
+        335.63348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            325.07348,
+            134.73052,
+            335.63348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "G"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "G"
+    },
+    {
+      "bbox": [
+        152.64014,
+        334.9016,
+        375.19192,
+        344.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.64014,
+            334.9016,
+            375.19192,
+            344.8616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=Clearspanmeasuredface-to-faceofsupports,mm"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 43,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "= Clear span measured face-to-face of supports, mm"
+    },
+    {
+      "bbox": [
+        131.3999,
+        343.43348,
+        139.65702,
+        353.99348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            343.43348,
+            134.73052,
+            353.99348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "G"
+        },
+        {
+          "bbox": [
+            134.7599,
+            345.62948,
+            139.65702,
+            353.18948
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "G0"
+    },
+    {
+      "bbox": [
+        152.64034,
+        353.2616,
+        231.69833,
+        364.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.64034,
+            353.2616,
+            231.69833,
+            364.0616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=Modularratio,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "= Modular ratio,"
+    },
+    {
+      "bbox": [
+        131.3999,
+        361.79348,
+        259.29045,
+        372.35348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            361.79348,
+            240.70736,
+            372.35348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)8"
+        },
+        {
+          "bbox": [
+            240.1199,
+            363.98948,
+            243.77199,
+            371.54948
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        },
+        {
+          "bbox": [
+            244.3199,
+            361.79348,
+            256.06736,
+            372.35348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "/8"
+        },
+        {
+          "bbox": [
+            255.4799,
+            363.98948,
+            259.29045,
+            371.54948
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 10,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "(cid:8) 8(cid:10)/84"
+    },
+    {
+      "bbox": [
+        152.64052,
+        371.5016,
+        221.01821,
+        382.3016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.64052,
+            371.5016,
+            221.01821,
+            382.3016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=Stressratio,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "= Stress ratio,"
+    },
+    {
+      "bbox": [
+        131.3999,
+        380.03348,
+        244.17045,
+        390.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            380.03348,
+            229.35686,
+            390.59348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:19)(cid:19)(cid:19)(cid:19)(cid:19)(cid:19)(cid:19)(cid:19)3"
+        },
+        {
+          "bbox": [
+            227.2799,
+            382.22948,
+            230.93199,
+            389.78948
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        },
+        {
+          "bbox": [
+            231.4799,
+            380.03348,
+            242.43686,
+            390.59348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "/3"
+        },
+        {
+          "bbox": [
+            240.3599,
+            382.22948,
+            244.17045,
+            389.78948
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 11,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "(cid:19) 3(cid:10)/34"
+    },
+    {
+      "bbox": [
+        152.64035,
+        392.8616,
+        479.13638,
+        402.8216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.64035,
+            392.8616,
+            479.13638,
+            402.8216
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=Spacingofshearortorsionreinforcementindirectionparallelto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "= Spacing of shear or torsion reinforcement in direction parallel to"
+    },
+    {
+      "bbox": [
+        131.3999,
+        400.55348,
+        136.26935,
+        411.11348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            400.55348,
+            136.26935,
+            411.11348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "H"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "H"
+    },
+    {
+      "bbox": [
+        173.88163,
+        407.8616,
+        301.27688,
+        417.8216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.88163,
+            407.8616,
+            301.27688,
+            417.8216
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "longitudinalreinforcement,mm"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "longitudinal reinforcement, mm"
+    },
+    {
+      "bbox": [
+        152.64022,
+        428.8615,
+        479.26289,
+        438.8215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.64022,
+            428.8615,
+            479.26289,
+            438.8215
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=Spacingofshearortorsionreinforcementindirectionperpendicularto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "= Spacing of shear or torsion reinforcement in direction perpendicular to"
+    },
+    {
+      "bbox": [
+        131.3999,
+        436.55338,
+        140.20882,
+        447.11338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            436.55338,
+            136.26935,
+            447.11338
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "H"
+        },
+        {
+          "bbox": [
+            135.8399,
+            438.74938,
+            140.20882,
+            446.30938
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "="
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "H="
+    },
+    {
+      "bbox": [
+        173.88039,
+        443.8615,
+        301.27565,
+        453.8215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.88039,
+            443.8615,
+            301.27565,
+            453.8215
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "longitudinalreinforcement,mm"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "longitudinal reinforcement, mm"
+    },
+    {
+      "bbox": [
+        152.63992,
+        461.8615,
+        354.04337,
+        471.8215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.63992,
+            461.8615,
+            354.04337,
+            471.8215
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=ThicknessofcompressionflangeofT-beams"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "= Thickness of compression flange of T-beams"
+    },
+    {
+      "bbox": [
+        131.3999,
+        470.39338,
+        135.56317,
+        480.95338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            470.39338,
+            135.56317,
+            480.95338
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "(cid:25)"
+    },
+    {
+      "bbox": [
+        152.63989,
+        479.3533,
+        284.15354,
+        490.0615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.63989,
+            480.1015,
+            280.98483,
+            490.0615
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=Designshearstress,N/mm"
+        },
+        {
+          "bbox": [
+            280.91969,
+            479.3533,
+            284.15354,
+            485.8333
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        },
+        {
+          "characters": 23,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "= Design shear stress, N/mm2"
+    },
+    {
+      "bbox": [
+        131.3999,
+        488.63338,
+        137.13362,
+        499.19338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            488.63338,
+            137.13362,
+            499.19338
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "I"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "I"
+    },
+    {
+      "bbox": [
+        152.64074,
+        497.7133,
+        381.71367,
+        508.4215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.64074,
+            498.4615,
+            378.55492,
+            508.4215
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=Permissibleshearstresscarriedbyconcrete,N/mm"
+        },
+        {
+          "bbox": [
+            378.47983,
+            497.7133,
+            381.71367,
+            504.1933
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        },
+        {
+          "characters": 45,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "= Permissible shear stress carried by concrete, N/mm2"
+    },
+    {
+      "bbox": [
+        131.3999,
+        506.99338,
+        140.37045,
+        517.55338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            506.99338,
+            137.13362,
+            517.55338
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "I"
+        },
+        {
+          "bbox": [
+            136.5599,
+            509.18938,
+            140.37045,
+            516.74938
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "I4"
+    },
+    {
+      "bbox": [
+        152.64052,
+        516.8215,
+        281.34202,
+        526.7815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.64052,
+            516.8215,
+            281.34202,
+            526.7815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=leverarmusedinSecJ.8.3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 43,
+      "margin_candidate": null,
+      "text": "= lever arm used in Sec J.8.3"
+    },
+    {
+      "bbox": [
+        131.3999,
+        525.35338,
+        136.49069,
+        535.91338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            525.35338,
+            136.49069,
+            535.91338
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "J"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 44,
+      "margin_candidate": null,
+      "text": "J"
+    },
+    {
+      "bbox": [
+        152.63988,
+        535.0615,
+        447.97295,
+        545.0215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.63988,
+            535.0615,
+            447.97295,
+            545.0215
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=Ratiooflongsidetoshortsideofconcentratedloadorreactionarea."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 45,
+      "margin_candidate": null,
+      "text": "= Ratio of long side to short side of concentrated load or reaction area."
+    },
+    {
+      "bbox": [
+        131.3999,
+        543.59338,
+        140.85045,
+        554.15338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            543.59338,
+            137.7871,
+            554.15338
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)"
+        },
+        {
+          "bbox": [
+            137.0399,
+            545.78938,
+            140.85045,
+            553.34938
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 46,
+      "margin_candidate": null,
+      "text": "(cid:24)4"
+    },
+    {
+      "bbox": [
+        152.64003,
+        553.4215,
+        479.03756,
+        563.3815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.64003,
+            553.4215,
+            400.90803,
+            563.3815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=Elasticallycomputedfirstorderlateraldeflectiondueto"
+        },
+        {
+          "bbox": [
+            403.92268,
+            553.4215,
+            411.10014,
+            563.3815
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "H"
+        },
+        {
+          "bbox": [
+            414.3678,
+            553.4215,
+            479.03756,
+            563.3815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "atthetopofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 47,
+      "margin_candidate": null,
+      "text": "= Elastically computed first order lateral deflection due to H at the top of the"
+    },
+    {
+      "bbox": [
+        131.3999,
+        562.54762,
+        341.52353,
+        574.9015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            562.54762,
+            137.96724,
+            573.58762
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 11.04,
+          "text": "∆"
+        },
+        {
+          "bbox": [
+            173.8816,
+            564.9415,
+            341.52353,
+            574.9015
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "storeyrelativetothebottomofthestorey."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 37,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 48,
+      "margin_candidate": null,
+      "text": "∆ storey relative to the bottom of the storey."
+    },
+    {
+      "bbox": [
+        152.63989,
+        582.3415,
+        307.06494,
+        593.1415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.63989,
+            582.3415,
+            307.06494,
+            593.1415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=Ratiooftensionreinforcement,="
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 49,
+      "margin_candidate": null,
+      "text": "= Ratio of tension reinforcement, ="
+    },
+    {
+      "bbox": [
+        131.3999,
+        590.87338,
+        337.43307,
+        601.43338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            590.87338,
+            316.27168,
+            601.43338
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "L(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            316.3199,
+            593.06938,
+            319.97199,
+            600.62938
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        },
+        {
+          "bbox": [
+            320.5199,
+            590.87338,
+            337.43307,
+            601.43338
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "/BD"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 11,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 50,
+      "margin_candidate": null,
+      "text": "L (cid:5)(cid:10)/BD"
+    },
+    {
+      "bbox": [
+        152.6399,
+        600.7015,
+        203.03222,
+        610.6615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.6399,
+            600.7015,
+            158.24667,
+            610.6615
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "="
+        },
+        {
+          "bbox": [
+            175.92092,
+            602.1313,
+            203.03222,
+            609.8113
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.68,
+          "text": "Abd"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 3,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.68
+        }
+      ],
+      "line": 51,
+      "margin_candidate": null,
+      "text": "= A b d"
+    },
+    {
+      "bbox": [
+        181.32073,
+        605.5585,
+        197.87448,
+        611.3185
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            181.32073,
+            605.5585,
+            197.87448,
+            611.3185
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 5.76,
+          "text": "sw"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 5.76
+        }
+      ],
+      "line": 52,
+      "margin_candidate": null,
+      "text": "s w"
+    },
+    {
+      "bbox": [
+        131.3999,
+        609.23338,
+        143.21223,
+        619.79338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            609.23338,
+            137.34442,
+            619.79338
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "L"
+        },
+        {
+          "bbox": [
+            137.0399,
+            611.42938,
+            143.21223,
+            618.98938
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "C"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 53,
+      "margin_candidate": null,
+      "text": "LC"
+    },
+    {
+      "bbox": [
+        131.39822,
+        620.2615,
+        366.11116,
+        630.2215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.39822,
+            620.2615,
+            366.11116,
+            630.2215
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "ForallothersymbolsreferenceshallbemadetoSec6.1.1."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 49,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 54,
+      "margin_candidate": null,
+      "text": "For all other symbols reference shall be made to Sec 6.1.1."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.00301,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.00301,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIAppendix"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 55,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Appendix"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 1230,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "4278 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   B = Width of rectangular beam, or effective width of compression flange for  T-beam BC = Web width, or diameter of circular section d,d = Distance of extreme compression fibre to centroid of compression reinforcement D4 = Thickness of concrete cover measured from the extreme tension fibre to centre of bar or wire located closest thereto  34  = Allowable stress in concrete 345  = Specified compressive strength of concrete, N/mm2 3(cid:10)  = Allowable/Permissible tensile stress in reinforcement, N/mm2 3E  = Specified yield strength of reinforcement, N/mm2 ℎ = Overall thickness of members, mm. @,? = Beam constants defined in Sec J.2.6.1 G = Effective span, mm G0 = Clear span measured face-to-face of supports, mm  (cid:8) = Modular ratio, 8(cid:10)/84 (cid:19) = Stress ratio, 3(cid:10)/34 H = Spacing of shear or torsion reinforcement in direction parallel to longitudinal reinforcement, mm H= = Spacing of shear or torsion reinforcement in direction perpendicular to longitudinal reinforcement, mm (cid:25) = Thickness of compression flange of T-beams I = Design shear stress, N/mm2 I4 = Permissible shear stress carried by concrete, N/mm2 J = lever arm used in Sec J.8.3  (cid:24)4 = Ratio of long side to short side of concentrated load or reaction area. ∆ = Elastically computed first order lateral deflection due to H at the top of the storey relative to the bottom of the storey. L = Ratio of tension reinforcement, = (cid:5)(cid:10)/BD LC = dbAws For all other symbols reference shall be made to Sec 6.1.1. BNBC 2020Part VIAppendix",
+  "raw_text": "4278 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n= Width of rectangular beam, or effective width of compression flange for\nB T-beam\n= Web width, or diameter of circular section\nBC\nd,d = Distance of extreme compression fibre to centroid of compression\nreinforcement\n= Thickness of concrete cover measured from the extreme tension fibre to\nD4 centre of bar or wire located closest thereto\n= Allowable stress in concrete\n34\n= Specified compressive strength of concrete, N/mm2\n5\n34\n= Allowable/Permissible tensile stress in reinforcement, N/mm2\n3(cid:10)\n= Specified yield strength of reinforcement, N/mm2\n3E\n= Overall thickness of members, mm.\nℎ\n= Beam constants defined in Sec J.2.6.1\n@,?\n= Effective span, mm\nG\n= Clear span measured face-to-face of supports, mm\nG0\n= Modular ratio,\n(cid:8) 8(cid:10)/84\n= Stress ratio,\n(cid:19) 3(cid:10)/34\n= Spacing of shear or torsion reinforcement in direction parallel to\nH\nlongitudinal reinforcement, mm\n= Spacing of shear or torsion reinforcement in direction perpendicular to\nH=\nlongitudinal reinforcement, mm\n= Thickness of compression flange of T-beams\n(cid:25)\n= Design shear stress, N/mm2\nI\n= Permissible shear stress carried by concrete, N/mm2\nI4\n= lever arm used in Sec J.8.3\nJ\n= Ratio of long side to short side of concentrated load or reaction area.\n(cid:24)4\n= Elastically computed first order lateral deflection due to H at the top of the\n∆ storey relative to the bottom of the storey.\n= Ratio of tension reinforcement, =\nL (cid:5)(cid:10)/BD\n= A b d\ns w\nLC\nFor all other symbols reference shall be made to Sec 6.1.1.\nBNBC 2020 Part VI Appendix",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

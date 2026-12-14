@@ -1,0 +1,36 @@
+- [6.2.35a · Normalized acceleration response spectrum, branch a](../records/0a/0ae2376793fde7fc2e8f0e7d201788e318ea7d87e7eef392be2344ab568882a4.json) · PDF 145
+- [6.2.35b · Normalized acceleration response spectrum, branch b](../records/95/950b80ab3e9d4de3bd8cce16dc4ece627368af2be1fb3296333e091241ba334a.json) · PDF 145
+- [6.2.35c · Normalized acceleration response spectrum, branch c](../records/25/25d4d8419c99dc790311d9151f6240e4c526f33848d2d872df286b4bd85e03fe.json) · PDF 145
+- [6.2.35d · Normalized acceleration response spectrum, branch d](../records/df/dff92809b62698b97a433482c156b3018b1f2d32b3eddd5389bf12edfe47e313.json) · PDF 145
+- [6.2.36 · Seismic damping correction factor](../records/a3/a361e3fc05fe9211b2ffd5314806fa0d082af10fdc4c26e60311c4a0add72b19.json) · PDF 146
+- [6.2.37 · Seismic design base shear by equivalent static analysis](../records/c6/c6c785de87168589c4ac3e1ee7eb738b7064ccc2890d1d9b4743906666b11d60.json) · PDF 159
+- [6.2.38 · Approximate fundamental building period](../records/58/587c260f043f459c37106814b639b9b3950ae99593cf256e754cf3759d14e0a7.json) · PDF 160
+- [6.2.39 · Approximate fundamental period of a shear-wall building](../records/6d/6deead2d8371d1b325d5b310cd64a765145046f83e89852f109062814e605a55.json) · PDF 160
+- [6.2.40 · Shear-wall coefficient for the building-period estimate](../records/73/7303260b65df01c881a8cb21fd6fcb1d2e108bd4a52d9d5dd7a7ee1c6fe077e1.json) · PDF 160
+- [6.2.41 · Vertical distribution of seismic lateral force](../records/e0/e0af7134002957e7dd74b758cb111d0ade61b268de46694982c3a8a5b9b7500c.json) · PDF 162
+- [6.2.42 · Design storey shear](../records/ad/ad4243a64b83899ffcae7a729ec42419f54cbb17da48b08cf7a7de6d696a4d87.json) · PDF 162
+- [6.2.43 · Accidental seismic torsional moment at a level](../records/00/0014e0c639edad659a1dd2290c53679765e10f7156feed005dc9d16767ac62b1.json) · PDF 163
+- [6.2.44 · Seismic torsional amplification factor](../records/2f/2f0267c8908eb45659d28492074a616e34ed6870d74ec2e239a01f1955f17a3d.json) · PDF 163
+- [6.2.45 · Design seismic deflection at the centre of mass](../records/0a/0a8079460abdc45eb7961cf65539b2fbb7ce3675bd5bba124105af2ccd278510.json) · PDF 164
+- [6.2.46 · Design storey drift](../records/e7/e75eddd9a29c00eed0794cc1268a35c8e052a2bb4a0243319607ea7500fc720a.json) · PDF 164
+- [6.2.47 · Seismic overturning moment at a level](../records/70/70130219b7564cacc6ee8b2ec11509d8539c97bd0a2dba2119cb5cba1f6d2522.json) · PDF 165
+- [6.2.48 · P-delta storey stability coefficient](../records/10/1091172e1159d2a43b3e2f9bfccc65ed33bc27cb96ecad35d239fff0f67de570.json) · PDF 165
+- [6.2.49 · Maximum P-delta stability coefficient](../records/00/00ae57dd845b2d44540bd0256795eafa14d8d5dfd370669d48af83349f355894.json) · PDF 165
+- [6.2.50 · Peak lateral force in response spectrum analysis](../records/b0/b0475b750e40db1794a8349e7488b356cd3cf347770f54a95bea3434b5b98533.json) · PDF 168
+- [6.2.51 · Effective fundamental period for nonlinear static analysis](../records/59/599fee83c41a10226842a90f4b6d7262b1b6b07a6da3efe8bcaa27b44efe3fd2.json) · PDF 175
+- [6.2.52 · Target displacement for nonlinear static analysis](../records/6b/6b632b591590f83f89334598e0c72caf98a3d620d49ed8c8452319ba3e121c01.json) · PDF 176
+- [6.2.53 · Modal shape coefficient for target displacement](../records/e9/e9390d2de446061d36e61f6bd08a5b2f1a12e05330fb7e856145eaf7d3dde160.json) · PDF 176
+- [6.2.54 · Nonlinear static target displacement coefficient C1](../records/13/1301b0ccb11acb55ff18e243e7e18e85cd6a141b02c58abfc8e95f477302c991.json) · PDF 176
+- [6.2.55 · Nonlinear static strength ratio](../records/78/78c0a4bab665c4d1d77bcce4c79d5ae6460a54e0693aee054a2dad65aa935769.json) · PDF 176
+- [6.2.56 · Vertical earthquake load effect from horizontal peak ground acceleration](../records/0b/0bffa9dad801df0153345fb34fb8ec21464bcf6f89f539737a198867c4a816e9.json) · PDF 178
+- [6.2.57 · Horizontal seismic design force for a nonstructural component](../records/11/11de21779fcbdb9c2090abe39a57c85e55041261bb501aaed62c8152af7671d6.json) · PDF 184
+- [6.2.58 · Seismic relative displacement of component supports on the same structure](../records/5f/5f4868596707bfca5c01309b50aac991ebccc77fb642b03e75da5ae991085f85.json) · PDF 184
+- [6.2.59 · Maximum seismic relative displacement on the same structure](../records/70/7015095500df3a5249435483ead9b038721a2499a7e78fd7cae2946bad0af7aa.json) · PDF 185
+- [6.2.60 · Seismic relative displacement of component supports on separate structures](../records/96/96f2da0419ba004cc1c6782515f6f33b8c7d29e52af52cb8ae45af4f03481296.json) · PDF 185
+- [6.2.61 · Maximum seismic relative displacement on separate structures](../records/14/14869876d365f7fa1f828a351e24451a809bd689d734c12d6495b5c60b09fac0.json) · PDF 185
+- [6.2.62 · Design displacement of a seismic isolation system](../records/ec/ecaf6725041b3bac6ed5843bdb6bb4c0a9dc34e23500dd0190a5fc61e3f03f13.json) · PDF 191
+- [6.2.63 · Effective period of a seismic isolation system at design displacement](../records/1d/1d9ea64299f60713e85d5797e41cb4b96b1dcce9e1acdd375bd5ab4bb3285103.json) · PDF 192
+- [6.2.64 · Maximum displacement of the seismic isolation system](../records/d4/d4f2a045ae34b04ed88e24245c11edcc61e14a114876483bc7d10d38b1591e61.json) · PDF 193
+- [6.2.65 · Effective period of a seismic isolation system at maximum displacement](../records/5d/5d35fdd720aa997c797a633aaf74fc1f0b603a1a6ce972c2e5bc87a914b3063b.json) · PDF 193
+- [6.2.66 · Minimum lateral seismic force above the isolation system](../records/29/29fa217b7b81672e49c66608f663bbf9e5f38c20865c9b5b54e09da842fd14df.json) · PDF 193
+- [6.2.67 · Minimum lateral seismic force at and below the isolation system](../records/04/049d8094f33dee7907811ff4089c28da91fd23b939864b5327b5326846936d3d.json) · PDF 194

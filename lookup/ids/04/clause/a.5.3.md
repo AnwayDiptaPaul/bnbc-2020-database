@@ -1,0 +1,1 @@
+- [Stairs and Elevators Identification](../../../records/7c/7c68b41bac8c0566ef08bb421f2c9991ad86a46a4981840e79ae897922e73010.json) · PDF 88

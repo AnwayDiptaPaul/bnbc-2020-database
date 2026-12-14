@@ -1,0 +1,922 @@
+{
+  "bbox": [
+    419.52029,
+    265.07348,
+    450.05529,
+    275.63348
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "continuation_status": "explicit_hash_bound_source_page_bundle_unreviewed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "scoped_source_repair_pending_independent_review",
+  "kind": "equation",
+  "latex": null,
+  "line": 20,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.6.4:at:pdf-0434-line-0020",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.6.4",
+  "official_reference_id": "bnbc:2020:p06:equation:6.6.4",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 434,
+  "raw_line_sha256": "5206852cab5f7e6ec299df2ef07877050658306122cdc8cce494915b02d02a6d",
+  "raw_page": "raw/part-06/page-0434.json",
+  "raw_page_sha256": "30ab2d9ba538ed04a9429c8a16828e55f0852c7ccfe6f85fd232af3ad9c00e65",
+  "raw_text": "(6.6.4)",
+  "repair_evidence": {
+    "first_reader": "Codex",
+    "independent_review": null,
+    "manifest_entry_sha256": "589bf7f153aaf936e90b5c38bf44061e71fc7b9b8941f6556590564b80efe6c5",
+    "method": "source_visual_transcription_or_crop_selection",
+    "source_visual_evidence": {
+      "path": "reports/graphics-equation-review-v1/p06-page0434.png",
+      "sha256": "6a1f0568fba5be3ca6df5eae16970473e0e337fb8dd597fafc391e3abbaf2f7e"
+    }
+  },
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99804,
+        174.43998,
+        163.26218,
+        184.99998
+      ],
+      "line": 9,
+      "text": "6.2.5.2.5"
+    },
+    {
+      "bbox": [
+        179.99824,
+        182.99358,
+        484.68498,
+        193.55358
+      ],
+      "line": 10,
+      "text": "If the values are not obtained by a more comprehensive analysis,"
+    },
+    {
+      "bbox": [
+        125.99704,
+        197.03358,
+        484.6671,
+        207.59358
+      ],
+      "line": 11,
+      "text": "additional long-term deflection resulting from creep and shrinkage of flexural"
+    },
+    {
+      "bbox": [
+        125.99704,
+        211.07358,
+        484.71062,
+        221.63358
+      ],
+      "line": 12,
+      "text": "members (normal weight or lightweight concrete) shall be determined by"
+    },
+    {
+      "bbox": [
+        125.99704,
+        224.99358,
+        484.68633,
+        235.55358
+      ],
+      "line": 13,
+      "text": "multiplying the immediate deflection caused by the sustained load considered,"
+    },
+    {
+      "bbox": [
+        186.4799,
+        229.27088,
+        193.29922,
+        241.71588
+      ],
+      "line": 14,
+      "text": "(cid:5)"
+    },
+    {
+      "bbox": [
+        194.7599,
+        232.6802,
+        198.62111,
+        239.1602
+      ],
+      "line": 15,
+      "text": "∆"
+    },
+    {
+      "bbox": [
+        125.99704,
+        239.03358,
+        182.68108,
+        249.59358
+      ],
+      "line": 16,
+      "text": "by the factor"
+    },
+    {
+      "bbox": [
+        236.76095,
+        258.62372,
+        241.11035,
+        266.66372
+      ],
+      "line": 17,
+      "text": "Ä"
+    },
+    {
+      "bbox": [
+        198.00073,
+        265.06772,
+        222.07179,
+        276.10772
+      ],
+      "line": 18,
+      "text": "¥△ ="
+    },
+    {
+      "bbox": [
+        225.12011,
+        268.24244,
+        252.9546,
+        278.66372
+      ],
+      "line": 19,
+      "text": "(cid:28)'(cid:29)²+Å"
+    },
+    {
+      "bbox": [
+        419.52029,
+        265.07348,
+        450.05529,
+        275.63348
+      ],
+      "line": 20,
+      "text": "(6.6.4)"
+    },
+    {
+      "bbox": [
+        167.28046,
+        287.18948,
+        169.9667,
+        294.74948
+      ],
+      "line": 21,
+      "text": "r"
+    },
+    {
+      "bbox": [
+        125.99804,
+        290.99348,
+        486.09327,
+        301.55348
+      ],
+      "line": 22,
+      "text": "Where, (cid:13) shall be the value at midspan for simple and continuous spans, and at"
+    },
+    {
+      "bbox": [
+        126.00055,
+        305.03348,
+        486.08941,
+        315.59348
+      ],
+      "line": 23,
+      "text": "support for cantilevers. It shall be permitted to assume §, the time-dependent"
+    },
+    {
+      "bbox": [
+        126.00019,
+        319.07348,
+        307.58512,
+        329.63348
+      ],
+      "line": 24,
+      "text": "factor for sustained loads, to be equal to:"
+    },
+    {
+      "bbox": [
+        197.9999,
+        338.99348,
+        299.83976,
+        349.55348
+      ],
+      "line": 25,
+      "text": "5 years or more 2.0"
+    },
+    {
+      "bbox": [
+        197.9999,
+        359.03348,
+        299.83976,
+        369.59348
+      ],
+      "line": 26,
+      "text": "12 months 1.4"
+    },
+    {
+      "bbox": [
+        197.9999,
+        379.07348,
+        299.83976,
+        389.63348
+      ],
+      "line": 27,
+      "text": "6 months 1.2"
+    },
+    {
+      "bbox": [
+        197.9999,
+        398.99348,
+        299.83976,
+        409.55348
+      ],
+      "line": 28,
+      "text": "3 months 1.0"
+    },
+    {
+      "bbox": [
+        125.9999,
+        409.75978,
+        163.26395,
+        420.31978
+      ],
+      "line": 29,
+      "text": "6.2.5.2.6"
+    },
+    {
+      "bbox": [
+        180.0001,
+        418.31338,
+        484.65651,
+        428.87338
+      ],
+      "line": 30,
+      "text": "The value of deflection computed in accordance with Sections"
+    },
+    {
+      "bbox": [
+        125.9999,
+        431.27338,
+        429.12852,
+        441.83338
+      ],
+      "line": 31,
+      "text": "6.2.5.2.2 to 6.2.5.2.5 shall not exceed limits stipulated in Table 6.6.2."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0434-l0020-85a6382937c7.png",
+    "pdf_page": 434,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "d0095e4521a6d291ba9c71cc0b9883a3bfff45aa58addda68ee8645198808bab",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_segments": [
+    {
+      "pdf_page": 421,
+      "raw_page": "raw/part-06/page-0421.json",
+      "raw_page_sha256": "63322b95a3b2bed3a77efa26eee9f4a8360bd30d48e8b514bb4987441f2b753c",
+      "scope": "Complete source context; source-read transcription with independent review pending",
+      "source_crop": {
+        "path": "assets/p06/equation-p0434-l0020-85a6382937c7-segment-01.png",
+        "pdf_page": 421,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "5eb6dff07b402163445647fe55fa84c0b9b8bbf86521a52d59375a6876286c84",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612.0,
+        792.0
+      ],
+      "source_visual_evidence": {
+        "path": "reports/graphics-equation-review-v1/p06-page0421.png",
+        "sha256": "ba8d1fe231563c1eb3c07af3516566d1033679a49ff1f35b83605a6800ba347f"
+      }
+    },
+    {
+      "pdf_page": 432,
+      "raw_page": "raw/part-06/page-0432.json",
+      "raw_page_sha256": "fac09c10adaa75540bfae9cc05e8469d30283abd96c471f131a75482c1fc4fc4",
+      "scope": "Complete source context; source-read transcription with independent review pending",
+      "source_crop": {
+        "path": "assets/p06/equation-p0434-l0020-85a6382937c7-segment-02.png",
+        "pdf_page": 432,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "4b0d6b995080d61d5f0a85809f04efa27a7e41d714574619dffb3b8e89189f38",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612.0,
+        792.0
+      ],
+      "source_visual_evidence": {
+        "path": "reports/graphics-equation-review-v1/p06-page0432.png",
+        "sha256": "32044b0a891c136517b4a88b038000bce0ebaea9290f1920f6a8c5a033107edd"
+      }
+    },
+    {
+      "pdf_page": 433,
+      "raw_page": "raw/part-06/page-0433.json",
+      "raw_page_sha256": "8fe2e4f5c1c0b68214e3823d00769862b44487a79a110e7b2bd34fca8b179dd0",
+      "scope": "Complete source context; source-read transcription with independent review pending",
+      "source_crop": {
+        "path": "assets/p06/equation-p0434-l0020-85a6382937c7-segment-03.png",
+        "pdf_page": 433,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "458f3b91c3ead887ccc6058f8c88748388e7c592839c7e818f9608ce79e437c8",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612.0,
+        792.0
+      ],
+      "source_visual_evidence": {
+        "path": "reports/graphics-equation-review-v1/p06-page0433.png",
+        "sha256": "3cb73a3ef7b7ce5ac2f2a0fa6531b7cb97adf8d5ad07555b243aec57849d1fd7"
+      }
+    },
+    {
+      "pdf_page": 434,
+      "raw_page": "raw/part-06/page-0434.json",
+      "raw_page_sha256": "30ab2d9ba538ed04a9429c8a16828e55f0852c7ccfe6f85fd232af3ad9c00e65",
+      "scope": "Complete source context; source-read transcription with independent review pending",
+      "source_crop": {
+        "path": "assets/p06/equation-p0434-l0020-85a6382937c7-segment-04.png",
+        "pdf_page": 434,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "d0095e4521a6d291ba9c71cc0b9883a3bfff45aa58addda68ee8645198808bab",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612.0,
+        792.0
+      ],
+      "source_visual_evidence": {
+        "path": "reports/graphics-equation-review-v1/p06-page0434.png",
+        "sha256": "6a1f0568fba5be3ca6df5eae16970473e0e337fb8dd597fafc391e3abbaf2f7e"
+      }
+    },
+    {
+      "pdf_page": 435,
+      "raw_page": "raw/part-06/page-0435.json",
+      "raw_page_sha256": "80169a3e7de474470b43950b669a33454188b0d800647de1ee3d25256c929748",
+      "scope": "Complete source context; source-read transcription with independent review pending",
+      "source_crop": {
+        "path": "assets/p06/equation-p0434-l0020-85a6382937c7-segment-05.png",
+        "pdf_page": 435,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "5206476fd958b305ed8d93435098470cdb1af8f2f6d810f9e79aea7dd8dd7ffc",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612.0,
+        792.0
+      ],
+      "source_visual_evidence": {
+        "path": "reports/graphics-equation-review-v1/p06-page0435.png",
+        "sha256": "0897a24ff84b1c54bba131e96ed2e68b9dacb56f0b0aa802e6388e1a5da2b400"
+      }
+    }
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.2.5.2.5"
+  ],
+  "transcription": {
+    "additional_conditions": [
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 9,
+              "sha256": "73cbd581556413cd6734461f84fd9458bb63ea1dba9a50e97ec10d0786318bb2"
+            },
+            {
+              "line": 10,
+              "sha256": "fd034b78f62e039a6c22c5362c9c0ad66edcf407d5e889fb6f9316c0ebe1f056"
+            },
+            {
+              "line": 11,
+              "sha256": "8d57308539be75736607f94f480c9262aa9ad8727f42facb5d9c2c5559a51a7f"
+            },
+            {
+              "line": 12,
+              "sha256": "306f7040ccd7dec070c25677e3fd7f8c8fc9016d5780fb474b1117df955cb737"
+            },
+            {
+              "line": 13,
+              "sha256": "9f7b82e31640491068d5bb5cc02746d2a35d67d812cbe19fb5980be6afc5e81d"
+            },
+            {
+              "line": 14,
+              "sha256": "0129efd0f2ed119d52475d2cdb89f21f538b23146b15a45cf0d1517dbaba1ca3"
+            },
+            {
+              "line": 15,
+              "sha256": "8ee1f1664b5c132a8230771bca64d97cf781397039591389513b4966546acad8"
+            },
+            {
+              "line": 16,
+              "sha256": "375a786936d89769dcc779db3d5f1ad0db2d35c02782c4c50a628221bcafe20e"
+            },
+            {
+              "line": 17,
+              "sha256": "2fe5ca1c1a3d50bd92f1d3cf6da34ceddabe02022b2a0183ab0b805ada6f787a"
+            },
+            {
+              "line": 18,
+              "sha256": "fc99b354243770c34216721797830f2403235af835af967acbae16a3dc1f5229"
+            },
+            {
+              "line": 19,
+              "sha256": "69697237555d71e4ec5037d5e2431850f04da9d519897580dc6277e96b1a40c2"
+            },
+            {
+              "line": 20,
+              "sha256": "5206852cab5f7e6ec299df2ef07877050658306122cdc8cce494915b02d02a6d"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 434,
+          "raw_page": "raw/part-06/page-0434.json",
+          "raw_page_sha256": "30ab2d9ba538ed04a9429c8a16828e55f0852c7ccfe6f85fd232af3ad9c00e65",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "text": "Unless obtained by more comprehensive analysis, additional long-term deflection from creep and shrinkage of normal weight or lightweight flexural members equals the immediate deflection from the sustained load considered multiplied by lambda_Delta."
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 21,
+              "sha256": "454349e422f05297191ead13e21d3db520e5abef52055e4964b82fb213f593a1"
+            },
+            {
+              "line": 22,
+              "sha256": "38de5ac62d76f082184e0a2dec91e3066f9ee4461c6badb6e4ad06eef0e71efe"
+            },
+            {
+              "line": 23,
+              "sha256": "23e52208d42be845dfeb4cbbdb20995de225f933a5793e43a996c12eacbace6b"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 434,
+          "raw_page": "raw/part-06/page-0434.json",
+          "raw_page_sha256": "30ab2d9ba538ed04a9429c8a16828e55f0852c7ccfe6f85fd232af3ad9c00e65",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "text": "rho' is taken at midspan for simple and continuous spans, and at support for cantilevers."
+      }
+    ],
+    "conditions": [
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 2,
+              "sha256": "e3ce8cd4a9c8160fc7a78c53244d184c650e4d6f977ddfbf4ba510fae2532e6d"
+            },
+            {
+              "line": 3,
+              "sha256": "c46aa0d6b9b9d5fb11dd1fba20e4361880d77260b1a9bd24a9fa9eb5e0c2eb59"
+            },
+            {
+              "line": 4,
+              "sha256": "9b9c66abfa8944f686967a958edcd89b8106fd04eb7109eda300a00f088b0759"
+            },
+            {
+              "line": 5,
+              "sha256": "626765f235c867719516c143fce2afc6308c5557383fe3fb7a22ceb7bf207dfa"
+            },
+            {
+              "line": 6,
+              "sha256": "f76f9dfed2a2fd57cd4aa794d3cdf12660b532aa6ee6163cba3d71a37609d9a9"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 433,
+          "raw_page": "raw/part-06/page-0433.json",
+          "raw_page_sha256": "8fe2e4f5c1c0b68214e3823d00769862b44487a79a110e7b2bd34fca8b179dd0",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "text": "One-way construction (non prestressed); immediate deflection by usual elastic methods considering cracking and reinforcement on member stiffness."
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 7,
+              "sha256": "c58f60026dc16e86cf9fd2f3573aafc9a3a70ac05dbfd3035c6706a07627615d"
+            },
+            {
+              "line": 8,
+              "sha256": "9c620f4dcd3b4e29a0ad2c3efcb78741559a783077f2ddeeabc57ffe3ebd2561"
+            },
+            {
+              "line": 9,
+              "sha256": "105e0ce48c1812a9d5a70286eef21d8cfc7522044dc126a7cf2dd540361c4801"
+            },
+            {
+              "line": 10,
+              "sha256": "c4a197c09de3b0f78d7974f55e05f9541a6d27d679592dad0fd76712e6734b97"
+            },
+            {
+              "line": 11,
+              "sha256": "1380b9bc2f115ce8d0c3eb681a24d4f64664db099457021396605c89c8b6d049"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 433,
+          "raw_page": "raw/part-06/page-0433.json",
+          "raw_page_sha256": "8fe2e4f5c1c0b68214e3823d00769862b44487a79a110e7b2bd34fca8b179dd0",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "text": "If not stiffness values are obtained by a more comprehensive analysis, immediate deflection uses E_c under 6.1.7.1 and I_e, but not greater than I_g."
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 2,
+              "sha256": "6ae3d4008afabc6597b652217d034f9e73520f4605a38e06e2cf9b6c758a3110"
+            },
+            {
+              "line": 3,
+              "sha256": "f70491c7aa71f9c88df17d3530d09a4c8e3b33aa36d99a1b8056fb9a612d98c1"
+            },
+            {
+              "line": 4,
+              "sha256": "b41760fbe23aa08f2ae7a272d4065abd98cd866628787c61a53c87ee89f05d02"
+            },
+            {
+              "line": 5,
+              "sha256": "7bd2478f71844b49672b8a7d1e79d9526d3f60b166c6ca9f5f3fb37b566175fc"
+            },
+            {
+              "line": 6,
+              "sha256": "4de786781968c462ff807b8510609ec987d0b2eebef1c81d9b7563037b039c23"
+            },
+            {
+              "line": 7,
+              "sha256": "cf3ffd751edd5908d2a615c1665dc97d7cfde0ff127ad6e19d9ac2ccecbe6cf3"
+            },
+            {
+              "line": 8,
+              "sha256": "89be2b5e2df7a290e37ae364f6777cf06547516a85f5ec43727a5bd2e378e8e0"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 434,
+          "raw_page": "raw/part-06/page-0434.json",
+          "raw_page_sha256": "30ab2d9ba538ed04a9429c8a16828e55f0852c7ccfe6f85fd232af3ad9c00e65",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "text": "For continuous members, I_e may be the average from critical positive and negative moment sections. For prismatic members, it may be taken at midspan for simple and continuous spans, and at support for cantilevers."
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 29,
+              "sha256": "14cff3064bfb34fcdd82b9c8368bc7aa02ee0e996e19ee1c61b5f9ea007fa556"
+            },
+            {
+              "line": 30,
+              "sha256": "564c3beebec324f0ae01661491ec886a4408a2d9d1a9c14ba1c76237714080b1"
+            },
+            {
+              "line": 31,
+              "sha256": "8ea20adc5b3992302775cb197520cd82a753352c028db1ac029dfbd355d9fec9"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 434,
+          "raw_page": "raw/part-06/page-0434.json",
+          "raw_page_sha256": "30ab2d9ba538ed04a9429c8a16828e55f0852c7ccfe6f85fd232af3ad9c00e65",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "text": "Deflections computed under 6.2.5.2.2 to 6.2.5.2.5 shall not exceed Table 6.6.2 limits."
+      }
+    ],
+    "conditions_status": "source_read_pending_independent_engineering_review",
+    "duration_binding": {
+      "lines": [
+        {
+          "line": 25,
+          "sha256": "d6e6dfec29ca068883d0945a919a69a25fa00a9331c0e1e6ecc5eead1582adc7"
+        },
+        {
+          "line": 26,
+          "sha256": "98c5ff7269f885faa4a87ae57c9b06c937e2006046e934728acc460781038c30"
+        },
+        {
+          "line": 27,
+          "sha256": "9cfd71047e7be9f27183ef934eaa6228e499b05708f594f3710495a2336982c3"
+        },
+        {
+          "line": 28,
+          "sha256": "968f68dfff22723af22b43144d4e4be89109406c862b8702d9740776025d6874"
+        }
+      ],
+      "part": 6,
+      "pdf_page": 434,
+      "raw_page": "raw/part-06/page-0434.json",
+      "raw_page_sha256": "30ab2d9ba538ed04a9429c8a16828e55f0852c7ccfe6f85fd232af3ad9c00e65",
+      "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+    },
+    "formula_binding": {
+      "lines": [
+        {
+          "line": 9,
+          "sha256": "73cbd581556413cd6734461f84fd9458bb63ea1dba9a50e97ec10d0786318bb2"
+        },
+        {
+          "line": 10,
+          "sha256": "fd034b78f62e039a6c22c5362c9c0ad66edcf407d5e889fb6f9316c0ebe1f056"
+        },
+        {
+          "line": 11,
+          "sha256": "8d57308539be75736607f94f480c9262aa9ad8727f42facb5d9c2c5559a51a7f"
+        },
+        {
+          "line": 12,
+          "sha256": "306f7040ccd7dec070c25677e3fd7f8c8fc9016d5780fb474b1117df955cb737"
+        },
+        {
+          "line": 13,
+          "sha256": "9f7b82e31640491068d5bb5cc02746d2a35d67d812cbe19fb5980be6afc5e81d"
+        },
+        {
+          "line": 14,
+          "sha256": "0129efd0f2ed119d52475d2cdb89f21f538b23146b15a45cf0d1517dbaba1ca3"
+        },
+        {
+          "line": 15,
+          "sha256": "8ee1f1664b5c132a8230771bca64d97cf781397039591389513b4966546acad8"
+        },
+        {
+          "line": 16,
+          "sha256": "375a786936d89769dcc779db3d5f1ad0db2d35c02782c4c50a628221bcafe20e"
+        },
+        {
+          "line": 17,
+          "sha256": "2fe5ca1c1a3d50bd92f1d3cf6da34ceddabe02022b2a0183ab0b805ada6f787a"
+        },
+        {
+          "line": 18,
+          "sha256": "fc99b354243770c34216721797830f2403235af835af967acbae16a3dc1f5229"
+        },
+        {
+          "line": 19,
+          "sha256": "69697237555d71e4ec5037d5e2431850f04da9d519897580dc6277e96b1a40c2"
+        },
+        {
+          "line": 20,
+          "sha256": "5206852cab5f7e6ec299df2ef07877050658306122cdc8cce494915b02d02a6d"
+        },
+        {
+          "line": 21,
+          "sha256": "454349e422f05297191ead13e21d3db520e5abef52055e4964b82fb213f593a1"
+        },
+        {
+          "line": 22,
+          "sha256": "38de5ac62d76f082184e0a2dec91e3066f9ee4461c6badb6e4ad06eef0e71efe"
+        },
+        {
+          "line": 23,
+          "sha256": "23e52208d42be845dfeb4cbbdb20995de225f933a5793e43a996c12eacbace6b"
+        },
+        {
+          "line": 24,
+          "sha256": "80894a77221ebea55ed771d1e16c93b4eb1532e41234fe6211327a307ed80bd5"
+        }
+      ],
+      "part": 6,
+      "pdf_page": 434,
+      "raw_page": "raw/part-06/page-0434.json",
+      "raw_page_sha256": "30ab2d9ba538ed04a9429c8a16828e55f0852c7ccfe6f85fd232af3ad9c00e65",
+      "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+    },
+    "label": "6.6.4",
+    "latex": "\\lambda_\\Delta=\\xi/(1+50\\rho')",
+    "scope": "Printed formulas, notation definitions and one-way nonprestressed context; independent review pending",
+    "source_anomalies": [
+      {
+        "pdf_page": 433,
+        "text": "If not stiffness values are obtained by a more comprehensive analysis,",
+        "treatment": "Printed wording retained; no editorial correction is represented as source text."
+      }
+    ],
+    "source_bounds": [],
+    "source_context_records": [
+      "bnbc:2020:p06:chapter:6:clause:6.2.5.2.1",
+      "bnbc:2020:p06:chapter:6:clause:6.2.5.2.2",
+      "bnbc:2020:p06:chapter:6:clause:6.2.5.2.3",
+      "bnbc:2020:p06:chapter:6:clause:6.2.5.2.4",
+      "bnbc:2020:p06:chapter:6:clause:6.2.5.2.5",
+      "bnbc:2020:p06:chapter:6:clause:6.2.5.2.6"
+    ],
+    "sustained_load_duration_factors": [
+      [
+        "5 years or more",
+        "2.0"
+      ],
+      [
+        "12 months",
+        "1.4"
+      ],
+      [
+        "6 months",
+        "1.2"
+      ],
+      [
+        "3 months",
+        "1.0"
+      ]
+    ],
+    "symbol_distinction": "lambda_Delta in (6.6.4) is the additional-deflection multiplier; lambda in (6.6.3) is the lightweight-concrete modification factor.",
+    "unresolved_dependencies": [
+      "Independent equation/operator/unit review",
+      "Complete lambda applicability under 6.1.8.1 and cross-referenced provisions",
+      "Project-specific inputs and applicability are not evaluated"
+    ],
+    "variables": [
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 20,
+              "sha256": "e2cc9faed33b2f3f1479d800b24f764810965909374dbf6f2490544f00f84db2"
+            },
+            {
+              "line": 21,
+              "sha256": "73cbd581556413cd6734461f84fd9458bb63ea1dba9a50e97ec10d0786318bb2"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 421,
+          "raw_page": "raw/part-06/page-0421.json",
+          "raw_page_sha256": "63322b95a3b2bed3a77efa26eee9f4a8360bd30d48e8b514bb4987441f2b753c",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "source_definition": "Multiplier for additional deflection due to long-term effects",
+        "source_visual_evidence": {
+          "path": "reports/graphics-equation-review-v1/p06-page0421.png",
+          "sha256": "ba8d1fe231563c1eb3c07af3516566d1033679a49ff1f35b83605a6800ba347f"
+        },
+        "symbol": "lambda_Delta",
+        "units": "no unit printed in definition"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 23,
+              "sha256": "84e5a31a3721a931417a61bb85e7051c236a1f32475aac2efc9ef38250e8685f"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 421,
+          "raw_page": "raw/part-06/page-0421.json",
+          "raw_page_sha256": "63322b95a3b2bed3a77efa26eee9f4a8360bd30d48e8b514bb4987441f2b753c",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "source_definition": "Time-dependent factor for sustained load",
+        "source_visual_evidence": {
+          "path": "reports/graphics-equation-review-v1/p06-page0421.png",
+          "sha256": "ba8d1fe231563c1eb3c07af3516566d1033679a49ff1f35b83605a6800ba347f"
+        },
+        "symbol": "xi",
+        "units": "no unit printed in definition"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 25,
+              "sha256": "ba3dadd1b04e6ec092927312ed63e7e38d89dc9a7ed28c45dc344fc3d4225bd5"
+            },
+            {
+              "line": 26,
+              "sha256": "3d7d10f5c12dde836ea40bfa2ae028af5f2365cccb0152fabd70302a0546dd45"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 421,
+          "raw_page": "raw/part-06/page-0421.json",
+          "raw_page_sha256": "63322b95a3b2bed3a77efa26eee9f4a8360bd30d48e8b514bb4987441f2b753c",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "source_definition": "Ratio of A'_s to bd",
+        "source_visual_evidence": {
+          "path": "reports/graphics-equation-review-v1/p06-page0421.png",
+          "sha256": "ba8d1fe231563c1eb3c07af3516566d1033679a49ff1f35b83605a6800ba347f"
+        },
+        "symbol": "rho'",
+        "units": "ratio; no unit printed in definition"
+      }
+    ]
+  },
+  "transcription_status": "visual_transcription_pending_independent_review"
+}

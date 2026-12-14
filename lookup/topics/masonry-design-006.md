@@ -1,0 +1,42 @@
+# masonry-design
+
+- [Deflection calculation](../records/4d/4d24d8e353ca548bcd72dc602ca86922fbe840a0fbb2b30c731b4035e53569c9.json) · `bnbc:2020:p06:chapter:7:clause:7.7.1.3`
+- [Design Assumptions for Nominal Strength](../records/14/14753e3b7062655977c5d7cee6207bd7a310ef89b1d3014ca48caa63b876ac46.json) · `bnbc:2020:p06:chapter:7:clause:7.7.2.3`
+- [Design Considerations](../records/05/05326d3ae4e397115ff568819aae619baa41bb57f4e7b855591c2a33f9f04d21.json) · `bnbc:2020:p06:chapter:7:clause:7.4.2`
+- [Design loads](../records/d4/d4dabdd37be9e6faacadf48903aa9779bdb6217193fd4326a9486c75dc773160.json) · `bnbc:2020:p06:chapter:7:clause:7.4.8.1`
+- [Design of Arches](../records/c0/c0145079ebda1ad98c9307841db6759282e91b1981559e356c8330c175b416a0.json) · `bnbc:2020:p06:chapter:7:clause:7.5.6`
+- [Design of Members Subjected to Axial Compression](../records/38/3896aabee37d14f223b9d5c993b12cc9cb352110c4cf80b2a70fd5747c192ec6.json) · `bnbc:2020:p06:chapter:7:clause:7.5.2`
+- [Design of Members Subjected to Axial Compression](../records/2d/2d443377038cd5dd5e73642f41515fd7b7c8bff6b26005b70d56a14da342a38f.json) · `bnbc:2020:p06:chapter:7:clause:7.6.2`
+- [Design of Members Subjected to Combined Bending and Axial](../records/84/84f6ae7ab50b4a3f642cfb14a74f357fed118268fda3f0ac0a04d07b41fabb3e.json) · `bnbc:2020:p06:chapter:7:clause:7.5.3`
+- [Design of Members Subjected to Combined Bending and Axial](../records/e4/e46fb06caf5028e91059158215d05f16b6944d68a96255ef675c16a1e4d92382.json) · `bnbc:2020:p06:chapter:7:clause:7.6.3`
+- [Design of Members Subjected to Flexural Stress](../records/31/31f70ea67de644abb58a6312514321c6d2534927936e6a675ef3ffde86e73ba9.json) · `bnbc:2020:p06:chapter:7:clause:7.6.5`
+- [Design of Members Subjected to Flexure](../records/7b/7bebff878e1aedbbdb52e7a94e2856381176efc12120d98fff284614a4bb0616.json) · `bnbc:2020:p06:chapter:7:clause:7.5.4`
+- [Design of Members Subjected to Shear](../records/20/206d188149696fead41bc63c926856aaa78dae911c800574a6083ac8897c815e.json) · `bnbc:2020:p06:chapter:7:clause:7.5.5`
+- [Design of Members Subjected to Shear Force](../records/2f/2f259be2501c7c95ce554cba51322b09ef0ba3eba8bf67e2b6c753c2282a1192.json) · `bnbc:2020:p06:chapter:7:clause:7.6.4`
+- [Design of Reinforced Masonry](../records/29/29cc017ae0c0b7713c8af9643e9abe0e345c11282f7d691a795118f22f930d77.json) · `bnbc:2020:p06:chapter:7:clause:7.6`
+- [Design of Shear Walls](../records/76/76176061a0046935c9aa326880413a0947e87e8e0777d5b60e1dcc77f4c0168f.json) · `bnbc:2020:p06:chapter:7:clause:7.7.2`
+- [Design of Slender Walls](../records/95/95e96a8da29b1e214c245f3eb19ff722ba59d027d134d4c8d2fae4d0cb8f4461.json) · `bnbc:2020:p06:chapter:7:clause:7.7.1`
+- [Design of Unreinforced Masonry](../records/c3/c31bcbdd6149686c8a4051d0015506c19c93dfc6239d605e05d74db729f9e806.json) · `bnbc:2020:p06:chapter:7:clause:7.5`
+- [Design strength](../records/9d/9dcf8a12a2f2432368bf644d54ada8003f8ce70c256adaa0f0d5baeb0465386f.json) · `bnbc:2020:p06:chapter:7:clause:7.7.2.2`
+- [Difference of Confined Masonry from RC Frame Construction](../records/3a/3a6c79fd1803e8bb3f96be54dc0c813de6b4562aba74a3268e9d79e6b2b5db53.json) · `bnbc:2020:p06:chapter:7:clause:7.11.2`
+- [Distribution of concentrated vertical loads in walls](../records/f8/f822d2f730ad9084ff605b1648f1aab5b69629d623e1570854a01ee89707c292.json) · `bnbc:2020:p06:chapter:7:clause:7.4.8.3`
+- [Drainage](../records/b4/b44089e11a9e8e073fd10bf5515748b8b0e7297c5c394b9343401ebd3f69aa70.json) · `bnbc:2020:p06:chapter:7:clause:7.9.5`
+- [Effective area](../records/6b/6bfe224153a163464bd752cdb4b75da7ff05c48e41c6fbc8f54187251d704f27.json) · `bnbc:2020:p06:chapter:7:clause:7.4.2.6`
+- [Effective height](../records/78/7807eb815013a5fbb8e154faef0535e4901330c3ed581f7f97535a575a5e881d.json) · `bnbc:2020:p06:chapter:7:clause:7.4.2.2`
+- [Effective length](../records/f6/f6c2efeaf01971d9da05bfcab2e1324a60d0aeb10b1d7e18e095f22052c75d8e.json) · `bnbc:2020:p06:chapter:7:clause:7.4.2.3`
+- [Effective thickness](../records/b5/b508ab119d4907f65b376e4c33867bcbbdd9831ead0a9e9f4b1b0c1783a368e7.json) · `bnbc:2020:p06:chapter:7:clause:7.4.2.4`
+- [Effective width](../records/66/667d166c263c7a6179c514a384a70e4c47a1768608b1b9a2fc662a9d01ac90cf.json) · `bnbc:2020:p06:chapter:7:clause:7.6.5.4`
+- [Effective width of intersecting walls](../records/78/785af5e11735801dbaf89ce1e19c1242ab22b4763684b356abd7d097feae81e0.json) · `bnbc:2020:p06:chapter:7:clause:7.4.2.8`
+- [Figure 6.7.16(a) Figure 6.7.16 (a) Toothed wall construction; (b) Horizontal dowels at the wall-to-](../records/96/96789f9171666b6880cf58bce755f56c8aca45645f90406cda1304873cd22617.json) · `bnbc:2020:p06:figure:6.7.16(a):at:pdf-0594-line-0004-char-0000`
+- [Figure 6.7.7(a) Figure 6.7.7 (a) RC frame construction; (b) Confined masonry construction](../records/86/86e979a6708a61ee01e55e34001cf54c589dacbbac70e6453f4a4fc90b93e080.json) · `bnbc:2020:p06:figure:6.7.7(a):at:pdf-0587-line-0036-char-0000`
+- [Flexural resistance of cavity walls](../records/af/af36d757566e71fb1e88407c54862a9a8c4267ee659f50cac6be4d90e7df6751.json) · `bnbc:2020:p06:chapter:7:clause:7.4.2.7`
+- [Floor and roof diaphragms shall be properly connected to masonry](../records/cc/cc51712fe82f1def2bd7aa6ffb871e8d51e14d5023990fd9c2de70b6623c36be.json) · `bnbc:2020:p06:chapter:7:clause:7.9.8.2`
+- [Floor and Roof Systems](../records/89/8928ea84f447a359a8516b690142cdebe2751caedf02832accf8f362b65bbf23.json) · `bnbc:2020:p06:chapter:7:clause:7.9.7`
+- [Free standing wall](../records/99/99e3892b7060bec08c36268f0396f916c20abad24671f48fce154d55f2373450.json) · `bnbc:2020:p06:chapter:7:clause:7.4.4.7`
+- [General](../records/e9/e9145cc0c9442c958c357f7f6d4e7267a5a97639ea924442c1f92a4c394ec744.json) · `bnbc:2020:p06:chapter:7:clause:7.10.1`
+- [General](../records/46/4627494e9bb10c06b2ae6ebeb78995c29a0a383eb7e3ce86c0daecd2b3b8ff26.json) · `bnbc:2020:p06:chapter:7:clause:7.11.1`
+- [General](../records/d9/d98e419cd9614307dc784969d04a5749de0bc843b700c1756c3013f300d3ba75.json) · `bnbc:2020:p06:chapter:7:clause:7.2.1`
+- [General](../records/30/3069b4ce0fb27f1f0c1808fe19158ad0825abf7c00384c86eaa8f139d4614a73.json) · `bnbc:2020:p06:chapter:7:clause:7.3.1`
+- [General](../records/ca/ca9cec19f274d2e08dd208e1048e177c9f929275db019765aea829e799055234.json) · `bnbc:2020:p06:chapter:7:clause:7.4.1`
+- [General](../records/80/80a1cba80e2895bc6632723333c58c3b37e58e1a57d071e86f3a7abe4c436d86.json) · `bnbc:2020:p06:chapter:7:clause:7.5.1`
+- [General](../records/d7/d7ae5ba55ac6a704cd6dd8a32e746eb9335c84bac46b6a39a322f831f8f2c10b.json) · `bnbc:2020:p06:chapter:7:clause:7.6.1`

@@ -1,0 +1,36 @@
+- [6.1.13 · Construction of T-beam](../records/3a/3a4d808b0413f34ec9740fe4aa4d52967af546aedce82be2230fa84ecdf83cdf.json) · PDF 427
+- [6.1.13.1 · In the construction of T-beam, the flange and web shall be built](../records/b8/b8c751aa6c29b6d9269f5cce7c85e73eb81a941e0831f48ae7c42120be4b6747.json) · PDF 427
+- [6.1.13.2 · Width of slab effective as a T-beam flange shall not exceed one-quarter](../records/6b/6b5b254c0053249cf200a3d71a0312c0ed104fa9170eb3ad32216a1f9abc1d76.json) · PDF 427
+- [6.1.13.3 · The effective overhanging flange width for beams with a slab on one](../records/37/375fad770ab9a52985de7c28b3f83d736316edcec1d7585c93fbba94f77527e0.json) · PDF 428
+- [6.1.13.4 · Isolated beams, in which the T-shape is used to provide a flange for](../records/45/456fe4521ef38cdcff0a78b5dbbbc709dd119dd0de0d3c1f906e8b436770dc68.json) · PDF 428
+- [6.1.13.5 · When primary flexural reinforcement in a slab that is considered as a](../records/de/dee5f533b31315472b79ca10dbae86886d2522289b51169184ac9b5f26e111f2.json) · PDF 428
+- [6.1.13.5.1 · Transverse reinforcement shall be designed to carry the factored](../records/7d/7d648511db4e82ef840b3248b012fe41564324e42a3ba77d8da282bce8e44b15.json) · PDF 428
+- [6.1.13.5.2 · Spacing of transverse reinforcement shall be not farther apart than](../records/b1/b15a6b47913004edca3eed5b69599b3ad23ea70ed11de3681a1bafbe275c756b.json) · PDF 428
+- [6.1.14 · Construction of Joist](../records/b9/b94f28a2d9088f7637bf7f8b27e58092480f9dc2cea4b00fd4f8efc4bbfdb6a0.json) · PDF 428
+- [6.1.14.1 · Construction of joist consists of a monolithic combination of regularly](../records/99/995add4bd8a2bdae43ed2d60d06b5ba811511ee26e9fa562ae22e43a98daa5e9.json) · PDF 428
+- [6.1.14.2 · Width of ribs shall not be less than 100 mm, and the ribs shall have a](../records/28/28bc06b30258e739ec0877f50d4ba65a47d40894b8d22ee7606a75753921b96f.json) · PDF 428
+- [6.1.14.3 · Clear spacing between ribs shall not exceed 750 mm.](../records/3d/3d2676fa80ed774a614946168f6d444b7b8c964b82d56f38ac719485420f3252.json) · PDF 428
+- [6.1.14.4 · Joist construction not meeting the limitations of Sections 6.1.15.1 to](../records/1f/1fd13c7fcd4a66068c3212141107986991d07efedac1b23d34af0c052ec4f7a0.json) · PDF 428
+- [6.1.14.5 · When permanent burned clay or concrete tile fillers of material having](../records/43/43b85144041d007d4447378b0e8703d95e8e5225e3e2680c0ea5fd22aab3ab43.json) · PDF 428
+- [6.1.14.5.1 · For shear and negative moment strength computations, the vertical](../records/d4/d4a0c1cf108f661810c2c921faac4d0edff05ef58383688ae81e06331b1212f9.json) · PDF 428
+- [6.1.14.5.2 · Slab thickness over permanent fillers shall be not less than 1/12th](../records/62/62586a45314c8e6c58300437950e279a39a811fa3859542a85bac70be24d55ac.json) · PDF 428
+- [6.1.14.5.3 · Reinforcement normal to the ribs shall be provided in the in one-](../records/c4/c424bba1de6dc4083f4a402a8ba94137753014ed5039f5ac9d68ec3b35bfa822.json) · PDF 429
+- [6.1.14.6 · When removable forms or fillers are used, which do not comply with](../records/d7/d7a483492972348754102edb41fb68aff1425df0cc651d20dd440ecfe7fd2f10.json) · PDF 429
+- [6.1.14.6.1 · Slab thickness shall be not less than 1/12th the clear distance](../records/96/96285287986ef589fab300433825fee3aa0b2c18fc00d1b27505ee2b88793fd8.json) · PDF 429
+- [6.1.14.6.2 · Reinforcement normal to the ribs shall be provided in the slab as](../records/37/37e1828c3a73afb90f4d2d80eec2996807948dceff432d24e3c2b461af506c59.json) · PDF 429
+- [6.1.14.7 · Where conduits or pipes as permitted by relevant provisions of](../records/3e/3ed8906a48edbf5002c735c2013e038a62d2e4d17a449da0e6562a03a9d6edfc.json) · PDF 429
+- [6.1.14.8 · For joist construction, ’(cid:2) shall be permitted to be 10 percent more than](../records/d8/d8ef9ca675189f02c98cadad7b42f42e0af5cd1ec1fa5cebc5fa953b7724d42c.json) · PDF 429
+- [6.1.15 · Separate Floor Finish](../records/4a/4a7c0b96a9ed1ae9d349f3234508fdc117e3aaee7ee8cad9a65faefeebabd861.json) · PDF 429
+- [6.1.15.1 · Unless placed monolithically with the floor slab or designed in](../records/0b/0beded46c6ea31f74471beb1a95b882e0fbbe20057f765880e5c6bcf3cb852bd.json) · PDF 429
+- [6.1.15.2 · All concrete floor finishes shall be permitted to be considered as part](../records/b7/b7086160d8ceec7a5fc2ab75a89e9139bb530ae0cc5f69e2224c1532116b2ee5.json) · PDF 429
+- [6.2 · Strength and Serviceability Requirements](../records/f7/f722a212f8231ccb75a4fb1c1ff9818021ae5633f4d4353c448e9f2897d24c4c.json) · PDF 429
+- [6.2.1 · General](../records/f4/f452697496f5b86a2b7d69975091a259382165c5ab78c1515e1d55a7588d1a71.json) · PDF 429
+- [6.2.1.1 · Structures and structural members shall be designed to have design](../records/5d/5d56264d30a5eb7a6976081907cd64005cb1ff9978f1ede1f678e577c768cc92.json) · PDF 429
+- [6.2.1.2 · Members also shall meet all other requirements of this Code to ensure](../records/34/3414672debeb41ee84fa1b6ed5b9c23571860b405102c944d706fbd3e5829fd4.json) · PDF 429
+- [6.2.2 · Required Strength](../records/3a/3a017b8d76ef5ee83b6805fa6e40594e950076b2dc7b4218a0e6d81dac343eb5.json) · PDF 429
+- [6.2.2.1 · Required strength œshall be at least equal to the effects of factored loads](../records/8a/8a7c008068ba0e1c524a8a3614dc527b71e18058b60cbdb2525e402624753103.json) · PDF 429
+- [6.2.2.2 · If resistance to impact effects is taken into account in design, such](../records/ff/ffbeae277191aaa864242bc5d3852e173ea76319bd0fedda2c89ecf3f444a286.json) · PDF 429
+- [6.2.2.3 · Estimations of differential settlement, creep, shrinkage, expansion of](../records/23/23fb814d0727b674e1242efba8f0f51b3856cafa23a610a0ed8e43bcc63116e6.json) · PDF 430
+- [6.2.2.4 · For structures like emergency preparedness centre, cyclone shelters](../records/c7/c72693d275521fcd6a3853f0c6f236858934780e4a862db259441492a273c606.json) · PDF 430
+- [6.2.3 · Design Strength](../records/3c/3c579e731a8b7eba55330d28b4a536a17b2e6e446cd0775a2effc1c841b5c195.json) · PDF 430
+- [6.2.3.1 · Design strength provided by a member, and its connections to other](../records/2a/2a7e7587c52828c85ad0e55614c370c0c4bccb5541b4a45abc14d0534a2027f8.json) · PDF 430

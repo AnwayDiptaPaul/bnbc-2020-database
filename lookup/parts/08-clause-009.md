@@ -1,0 +1,36 @@
+- [1.3.19.1 · Provision for standby power supply](../records/b3/b31d217611950f89f365738c6ba8d3d109c6677869b6ccb781ff5dd7aba93ac1.json) · PDF 77
+- [1.3.19.2 · Capacity of a standby generating set](../records/b8/b8a77307ad248621d1d575c8a8d7fb5c95ded34109a90ab8ca984391cac236e4.json) · PDF 78
+- [1.3.19.2(i) · Capacity of a standby generating set 1.3.19.2(i)](../records/01/019ff8857a0df37cabc4907128c0977eec3841ed10b83002fc5b31f0bb187191.json) · PDF 78
+- [1.3.19.2(ii) · Capacity of a standby generating set 1.3.19.2(ii)](../records/c0/c056a741f2ee58c19914492a8dba2c087aaad818e413867ec6afadc3f219421a.json) · PDF 78
+- [1.3.19.3 · Generator room](../records/b1/b1ae5bf703f96ed9e46c8bea2a368919e505f32467df3e9208a33b5486b02195.json) · PDF 78
+- [1.3.19.4 · Changeover switch of a generator](../records/e6/e6fd77ee60ec56b4bf6d185af733d582ab1eef0b34fcd0c8410206192dce899d.json) · PDF 79
+- [1.3.19.5 · Installation of an IPS or a UPS](../records/d1/d159ab887902f165cc58a55db2a83246c7b895820f2f25bf946572eaf2d6334d.json) · PDF 79
+- [1.3.19.5(a) · Installation of an IPS or a UPS 1.3.19.5(a)](../records/86/86db2c6293dcdde773699350c98095624ed64f1166e0ed580988bb846749d881.json) · PDF 79
+- [1.3.19.5(b) · Installation of an IPS or a UPS 1.3.19.5(b)](../records/71/710e9719e1e2c43fad29ce531447032ed46c39f39ab13db00c8209c4a7556e13.json) · PDF 79
+- [1.3.19.5(c) · Installation of an IPS or a UPS 1.3.19.5(c)](../records/22/22823f55eef9ed04946a8c668fc031984927bd28b9e5cb5b58d0f193b55ff21d.json) · PDF 79
+- [1.3.19.5(d) · Installation of an IPS or a UPS 1.3.19.5(d)](../records/06/06b6beab180c8500f58a69027617a2ea6599949abc9fd0ebaa3b7a4446fd8901.json) · PDF 80
+- [1.3.19.5(e) · Installation of an IPS or a UPS 1.3.19.5(e)](../records/9f/9f75dfc58643be3794999a27a92dd03042a5d9f92d1c5e7de8e95d2dcb7e048f.json) · PDF 80
+- [1.3.19.5(f) · Installation of an IPS or a UPS 1.3.19.5(f)](../records/10/107c3611a66324ab30fe4136fbc7a0a1210869878475f9d5a3ed429fbd05af0f.json) · PDF 80
+- [1.3.19.6 · Installation of a solar photovoltaic system on top of a building](../records/6a/6adf2a45878209b023bec6fb4ac04748240d4cb0c7985e5afbe4899d5700bb7d.json) · PDF 80
+- [1.3.19.6(a) · Solar photovoltaic panel(s)](../records/5e/5e7579c5c26dcabf120d26c0c5fd8d1393d15d046ac0d260d7f2e4e2aecdbcb5.json) · PDF 80
+- [1.3.19.6(b) · Battery charge controller](../records/76/7679dd27bc9760b6b60a0e098f438e717b2ff7a218be0eca38640ce449174cd5.json) · PDF 80
+- [1.3.19.6(c) · Inverter](../records/27/27f20f9ccd913b7708a120f397295ae0d8af5da48a404b5764cc32129ca37d53.json) · PDF 80
+- [1.3.19.6(d) · Cables between the solar photovoltaic panel(s) and the battery charge controller](../records/fc/fc23012fea1339ffbc71431a480d39eee89218041620ce27f4a81cbc9947dd61.json) · PDF 80
+- [1.3.19.6(e) · Cables between the battery and the battery charge controller](../records/55/55cbfde0f847ca0cddb740ef97a7773dbe043100b3923fe68855ccb8d60da189.json) · PDF 80
+- [1.3.19.6(f) · Cables between the inverter and the distribution board (DB/SDB/BDB)](../records/28/28814dda6007cf5c5fd741383576c43f95dd26aa2b820ad5dbee42fd66f87ed9.json) · PDF 80
+- [1.3.19.6(g) · Other cables and accessories.](../records/72/72ac5b4a7e8b7073e1cd2af0682bbfa358f3fe45a63e52fe9f7c85ebb507d73c.json) · PDF 80
+- [1.3.19.7 · Installation of a Solar Photovoltaic System on the exterior Glass of a](../records/aa/aa121a058e3d70b49ba131be85781e5cf1838e058aa35f86af2fae1910a31e00.json) · PDF 81
+- [1.3.20 · Electrical Distribution System](../records/cc/ccff5b35c15563f98a51df0b87eabf7b51987555138d59e9af55fb139d6ac6e8.json) · PDF 81
+- [1.3.20.1 · Design, selection and choice of the type of connection](../records/ad/ad4899ba0df44600344e3bd0afabbf87170f4cf9d6cabdb78b31b1660b6e7014.json) · PDF 81
+- [1.3.20.2 · Equipment and accessories](../records/9f/9f34e3b45582c4e9a10127b67968c3b282db20532e04d6b9e2a2723f984a9ba1.json) · PDF 82
+- [1.3.21 · Transformers](../records/2c/2cb19fe0ea757ac67117ed5128012bbd7351cb3df04f21959779a3996412a70a.json) · PDF 83
+- [1.3.22 · Precautions regarding Rotating Machines](../records/e9/e98b38096b7a0abe369ba182d1743d771b3a51e893a84c173cc772bb968c7008.json) · PDF 84
+- [1.3.23 · LT Energy Meters](../records/f6/f6845e3e499645d9dc7c34a2ca17fae5064ad729954426acaaea9dde00cab6da.json) · PDF 84
+- [1.3.24 · Laying of LT Underground Cables](../records/f2/f248a481d3356af618a83b791f6eb6496a11a4d363919716bd7a8ba7fc99b0bc.json) · PDF 85
+- [1.3.25 · Laying of HT Underground Cables](../records/6c/6c2c8e117f21ced363c3af8b25ed2341ffd4dc9c98f1a6b08b5f8551fe905210.json) · PDF 85
+- [1.3.26 · Main Switch and Switchboards](../records/ff/ff004269719b5ef83a3fd3ef671e08e4ac82c4ac4a059e11b8e2fe733a6b6727.json) · PDF 86
+- [1.3.26.1 · Metal clad enclosed type](../records/83/832fcc3cb26c54168624a5805fc4197a84d06662143ba6bdffe5b515c9990c67.json) · PDF 86
+- [1.3.26.2 · Circuit breakers on each live conductor](../records/2c/2c1cca5ae766e1cd4f481ca07d097503507a9d27fb175c0f274870b440ee4af6.json) · PDF 86
+- [1.3.26.3 · Location](../records/21/21fae2b8b88813d037e0f2efc4ee411c3daf52dcc2d80ac02fe973cf35cc55e2.json) · PDF 86
+- [1.3.27 · Mounting of Metal clad switchgear](../records/47/47ab526745ff634afe8c3bb557e87609efffa1ec363f00bb25721d5a39163101.json) · PDF 89
+- [1.3.28 · Wooden Boards as Main Boards or Sub-Boards Containing Fused Cutouts](../records/4d/4dfdfd3f576d2e986056b9d115d386667c4ef17b4b650d978ae3f7991b320943.json) · PDF 90

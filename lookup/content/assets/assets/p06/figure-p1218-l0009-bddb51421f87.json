@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    125.9999,
+    624.0151,
+    484.11316,
+    633.0151
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 9,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.I.4:at:pdf-1218-line-0009-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.I.4",
+  "official_reference_id": "bnbc:2020:p06:figure:6.I.4",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1218,
+  "raw_line_sha256": "3acb6d7fec58795a2be5322666d313ffca941e97d259e6458d2064180654d09a",
+  "raw_page": "raw/part-06/page-1218.json",
+  "raw_page_sha256": "bd83c6d69be750134cc35d9858d1460a24310eed5c12b778b814876d4bf758c3",
+  "raw_text": "Figure 6.I.4 Hydrostatic nodes Figure 6.I.5 Extended nodal zone showing the",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1218-l0009-bddb51421f87.png",
+    "pdf_page": 1218,
+    "pixel_bbox": [
+      377,
+      558,
+      1457,
+      1900
+    ],
+    "pixels": [
+      1080,
+      1342
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "3a29ad619f0950e3dd54c77e55724121cd6e279f8dde1e78a10f62e50fce20c5",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    125.9999,
+    186.0,
+    485.64,
+    633.0151
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:I:clause:I.1"
+  ],
+  "text_offset": 0
+}

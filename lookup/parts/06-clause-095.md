@@ -1,0 +1,36 @@
+- [J.2.1 · Notation](../records/0b/0b15e7d98ed4eae68d9001d08e26c233c0615c8b4cb91a575d70e5aca72e28ad.json) · PDF 1235
+- [J.2.2 · Span Length](../records/67/6733cf23e4c8e16bdaaddeeb6c8552998800577d7b0e1d24b82ba014f6caaf5f.json) · PDF 1235
+- [J.2.3 · Design Assumptions](../records/e9/e96a35cb09af379eb3996cb78aca46cb5fef367ff03977d4d93d7f139d1f7ff2.json) · PDF 1235
+- [J.2.4 · General Principles and Requirements](../records/99/9929cb5a0fcd7e10251c97b11ae9b46015299a789dcd82bb60525afef5bed814.json) · PDF 1235
+- [J.2.4.1 · Design of cross section subject to flexural or combined flexure and axial loads](../records/95/95d300b62d9c6b3236215825943e608b83b227f42d8e3e75b44ac8636e30af47.json) · PDF 1235
+- [J.2.4.2 · Compression reinforcement in conjunction with additional tension](../records/8c/8caf2827d8286a87415dc2f96951aa54d772c058c6d33acd1374cb08162747ef.json) · PDF 1235
+- [J.2.4.3 · The effective depth, d, of a beam or slab shall be taken as the distance from th](../records/24/2493c496723e1de813c34520b5513511ea9059a7a1cae7082cf6dbdd51d32488.json) · PDF 1235
+- [J.2.4.4 · The effects of lateral eccentricity of load shall be taken into account in](../records/87/87e1a161c50c6c7095fb6b53d81697fc3b2d6b22b5a4b089c44861951a90a59e.json) · PDF 1235
+- [J.2.4.5 · Requirements of T-beams](../records/42/426429af755bc3f3633ef075775c0d58ab3b6818ff64498500b58c63756aede7.json) · PDF 1235
+- [J.2.5 · Continuous Beams](../records/ca/cafe22cc451d28cc0fd9abb2d4b45d0a8d3d4a88f5b63ccc729b2532c1e1a4d6.json) · PDF 1236
+- [J.2.5.1 · Arrangement of Live Loads: Arrangement of live loads shall be in accordance](../records/4b/4b600f1609a58fabafc3d0199401c8ea132375b50b3c2fbf21f76fd1bfa4ddd4.json) · PDF 1236
+- [J.2.5.2 · Methods of analysis](../records/73/73171e65210213331f607c38bf44b8f3fe6f69cee234c967fdbf8ff517ab2fbc.json) · PDF 1236
+- [J.2.6 · Design for Flexure](../records/42/424bcebaad60414425e758dbd30eac2c890e8f021952869ecb26d5bf7ada64a2.json) · PDF 1236
+- [J.2.6.1 · The following equations are applicable to singly and doubly reinforced](../records/d4/d45af4280c35b4059deb6ac49f7e15ef2a80ba844a9219a3b99be4e8d11e4957.json) · PDF 1236
+- [J.2.6.2 · Formulae for Singly Reinforced Rectangular Beams: If external bending](../records/4a/4af779900abed9292bb7a93747149603b3f3e8df5dbdd600ecf2a65dac2d5925.json) · PDF 1237
+- [J.2.6.3 · Formulae for Doubly Reinforced Beams : If the beam shall be](../records/6a/6afb0570bc16fa77793fa4f43ddb6328613901275d2a41d839e387512c86b353.json) · PDF 1237
+- [J.2.6.4 · Design of T-beams: A T-beam, where the flange is on the compression side,](../records/b9/b99527052a14de753586e45b263ddcafdf5223b34dba8167a5aebf3e5c88b710.json) · PDF 1237
+- [J.2.7 · Shear and Torsion](../records/cf/cf34b176b73fe5f074f746fc28658a10d2312d6f058728b402fe95aeff6b6179.json) · PDF 1238
+- [J.2.7.1 · The design shear force shall not exceed the sum of the shear strength provided](../records/70/70ab3f219bfe0cfee9932ddbac2f81b4029df80fa22b97502b284b2c86cce486.json) · PDF 1238
+- [J.2.7.2 · When the reaction, in the direction of applied shear, introduces compression](../records/01/015a4cd27028bbafed55e167a443db089ffafe569fcd9b826ecd16151daf3a62.json) · PDF 1238
+- [J.2.7.3 · Shear strength provided by concrete](../records/f6/f60b6a327f4102c90bd0d1d9c9f89414c960b323170d503fb3bbc60cefb3fe12.json) · PDF 1238
+- [J.2.7.4 · Shear strength provided by shear reinforcement](../records/48/4820b20f42cb22cb84b09d60a0a70027b200186948b466807e3dd8b85e37b272.json) · PDF 1239
+- [J.2.7.5 · Combined shear and torsion](../records/9f/9fe93eb469d76f2ea1fb6bfc997424e164705bf7a250d5b8ca87c310d8562f94.json) · PDF 1241
+- [J.2.8 · Reinforcement](../records/42/4259200cf3a5bf4a9e5d2c033669587483043ad01917d57ed448d6cc6f062415.json) · PDF 1244
+- [J.2.8.1 · At any section of a beam or one-way slab, except as provided in Sec J.2.8.2 and](../records/05/05b8edd1cfbd8fdf1d6816f9c5917fe3d7b4783a835a519feb37828bbaef585f.json) · PDF 1244
+- [J.2.8.2 · Alternatively, area of reinforcement provided at every section, positive or](../records/f4/f400f1551823a6cc002c23cbdbbcc2aa6f5ecb2e3b65aab47f4a4203e8633127.json) · PDF 1244
+- [J.2.8.3 · For structural slabs of uniform thickness, minimum area and maximum spacing](../records/41/414454f7aa9f928ed19acb07e74671e795b6b1a95b9c6a931ebc3c4b24da1479.json) · PDF 1244
+- [J.2.8.4 · Where the principal reinforcement in a slab which is considered as the flange of](../records/62/621ebf83b5703ae135dfad4af8f01e62f2817cd37579358846750546c7b136ae.json) · PDF 1244
+- [J.2.9 · Crack Control](../records/c8/c80d74006ba32c9e25630f02d0041bb069f54ce32a604f0f72c754b6c8a8348f.json) · PDF 1244
+- [J.2.9.1 · This section prescribes rules for distribution of flexural reinforcement to cont](../records/17/1743edc1284bea551dd202defe2baf9a2a0f34dc0701591f7a8b6b6bbbd99879.json) · PDF 1244
+- [J.2.9.2 · Flexural tension reinforcement shall be well distributed within the maximum](../records/84/84aa35b1595f56fe8e6f062fd2004c01ae21479a5540fce3739d01105cfb8b35.json) · PDF 1244
+- [J.2.9.3 · When design yield strength for tension reinforcement exceeds 275 N/mm2,](../records/a2/a2d68516ee344c841a7a36500bc63503624ee82a8633ad538e867c0ab42f623d.json) · PDF 1244
+- [J.2.9.4 · Provisions of Sec J.2.8.3 are not sufficient for structures subject to very](../records/52/527355720e788047fa75006aefadda1483000387d18b41206e5056ff56f5da04.json) · PDF 1245
+- [J.2.9.5 · When flanges of T-beam construction are in tension, part of the flexural tension](../records/49/49a0be8e84d7736e2c775235ab49456f3cd40e551177491a470099a58435f1a3.json) · PDF 1245
+- [J.2.9.6 · If the depth of the web exceeds 900 mm, longitudinal skin reinforcement shall](../records/1f/1f4ecf5fc27fb86b18f3d688f344f31b876bb10a7d73e472eeecb6d6ad8566d7.json) · PDF 1245
+- [J.2.10 · Deflection](../records/d3/d37da6279684fe38ba544bddf022e193af9d45ed654a07da69902075936caec1.json) · PDF 1245

@@ -1,0 +1,36 @@
+{
+  "label": "Table 6.3.9b",
+  "pdf_page": 270,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/06/p0270.webp",
+  "columns": [
+    "consistency",
+    "unconfined compressive strength kN/m² (printed band)",
+    "k, kN/m³"
+  ],
+  "rows": [
+    [
+      "stiff",
+      "100 to 200",
+      27000
+    ],
+    [
+      "very stiff",
+      "200 to 400",
+      [
+        27000,
+        54000
+      ]
+    ],
+    [
+      "hard",
+      "400 and over",
+      [
+        54000,
+        108000
+      ]
+    ]
+  ],
+  "scope": "Preliminary 300 mm square plate values assume average load intensity at most half the ultimate bearing capacity. Retain shared printed endpoints for review.",
+  "verification": "Checked visible strength bands, k values, units and both footnote restrictions against the source text."
+}

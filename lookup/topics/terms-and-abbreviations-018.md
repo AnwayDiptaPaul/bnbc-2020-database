@@ -1,0 +1,42 @@
+# terms-and-abbreviations
+
+- [ORDINARY MOMENT FRAME (OMF)](../records/bb/bb6d810db8df65aa19fd92e508bc62380942665a45841d4cd67b95b26df92b90.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:ordinary-moment-frame-omf:pdf-0757-line-0005`
+- [ORDINARY MOMENT FRAME (OMF)](../records/0f/0fd2b09cafc0847f43632c1ec55033f3cd3cc3ac5c68c5620b8e24000ec023b0.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:ordinary-moment-frame-omf:pdf-0052-line-0025`
+- [OUT-OF-PLANE BUCKLING](../records/60/60da7c7fad870f9ca71aa9879af56085e2f716f59e956ff17a1ece1b63189568.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:out-of-plane-buckling:pdf-0756-line-0039`
+- [OVER STRENGTH FACTOR, ΩO](../records/b2/b28626c50f6fa3c1c2ecebb1ad2ef587dd28584744535b2287a952c838df1918.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:over-strength-factor-o:pdf-0757-line-0009`
+- [OVERHEAD BEAMS (LIFT)](../records/53/532b965af9012b64b72099ef23eee7ecd484ca419fb14fa4cea130a8eb88b8d9.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:overhead-beams-lift:pdf-0254-line-0032`
+- [OVERHEAD PULLEY](../records/6a/6ac65a46ad937a9f048b56848320870fcbd2997758a42fea134de108dd8b4f61.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:overhead-pulley:pdf-0254-line-0035`
+- [OVERLAP CONNECTION](../records/f1/f103eccf51527730dbbba059e0b9211fc9136c6f73694b28b0cf3ec492d2fc5b.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:overlap-connection:pdf-0757-line-0007`
+- [OWNER OF A BUILDING](../records/99/996b5bb0a91fcd2a13934b7b94e3be0ae4257b4c790989f855b4ba3f67126e69.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:owner-of-a-building`
+- [P - EFFECT](../records/c8/c81cbf191b2ec8e38f3a3dd3898ff10d54a349dd9157aa79d3c40290e4823286.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:p-effect:pdf-0759-line-0010`
+- [P-DELTA EFFECT](../records/b7/b7abfcd3ab0591aa17a5ddf0e7cbf4c040c2a83069d116c51040f2e546e73067.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:p-delta-effect:pdf-0052-line-0030`
+- [P-∆ EFFECT](../records/eb/eb4569ac9a1f0e832daf017332695950fd35e552f553ba2db2a8d7428a52b20e.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:p-effect:pdf-0759-line-0012`
+- [PANEL ZONE](../records/b3/b379a34c1c5b094611679101279f8630c343562aec2cd9b798db81162718d4db.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:panel-zone:pdf-0757-line-0013`
+- [PARTIAL-JOINT-PENETRATION GROOVE WELD (PJP)](../records/4a/4a7c02bbb65fbbc63fce7dd2c98f53936389fe682fc71167b3bca15c4a058f6f.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:partial-joint-penetration-groove-weld-pjp:pdf-0757-line-0017`
+- [PARTIALLY RESTRAINED MOMENT CONNECTION](../records/a2/a29c6afb22245ce53c5c23c860e1c323d9f6eb1ccd1c2f961c63ad8ada9c6a85.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:partially-restrained-moment-connection:pdf-0757-line-0020`
+- [PASSENGER LIFT](../records/4f/4fae7949a9734aa0d3514684a0303d3b74df98509ce80b8ea2cb4550856b319d.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:passenger-lift:pdf-0254-line-0036`
+- [PASSIVE FIRE PROTECTION](../records/6a/6a73782341ff2a0995e68b840de08dc0121b61b6e029960ee91451abe3a6f943.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:passive-fire-protection:pdf-0757-line-0023`
+- [PERCENT ELONGATION](../records/96/96d4f130fb481f7af3cf291908e3737970baf377e2129a97fcd17bca28a129ed.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:percent-elongation:pdf-0757-line-0032`
+- [PERFORMANCE-BASED DESIGN](../records/3c/3c9fc0cd8c0459dc2dfbcb1bc443416b3bfffaa6fa0c3d37d6d51dafea710286.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:performance-based-design:pdf-0757-line-0026`
+- [PERIOD OF BUILDING](../records/20/203256f65f1b3e591806aa909e96be46e0af81e8cb1269575388fa9e00df809e.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:period-of-building:pdf-0052-line-0028`
+- [PERMANENT LOAD](../records/f1/f139358b343b5facce9196a63856ec56054c6915aadcf05f780d8a22b2b0b9f8.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:permanent-load:pdf-0757-line-0035`
+- [PERMIT](../records/4d/4dee3d428924e99fe95aebef421cbe4c6be3f7ab41377bdf3ba2e38f3d150796.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:permit`
+- [PIPE](../records/28/285e6ae25d77e285802219a9fd97631111ab4c7942cb28106b7105b33082912b.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:pipe:pdf-0757-line-0037`
+- [PITCH](../records/06/064f6e2a0b7ad0630cf8ebbd3b2edda5d1b839bdfb0887730cce6d3093471854.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:pitch:pdf-0757-line-0038`
+- [PLANNER](../records/9c/9c22ffc2b2e83219769dee20a8c1031050dc8ea4d1a50ad6656518150e3e0847.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:planner`
+- [PLASTIC ANALYSIS](../records/dd/dd29ea670469c4bb38226a3274f9fa872c47369b93f7cedee4dd46f99c619a2c.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:plastic-analysis:pdf-0758-line-0002`
+- [PLASTIC HINGE](../records/1c/1cb532a520323976b5fd0686db0ff14f2806bc4b640f6f5968e79ca6a76027ef.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:plastic-hinge:pdf-0758-line-0006`
+- [PLASTIC MOMENT](../records/84/84376f8d9c54ff25e91a7c24605db279fdecb4f008db479e350155dd809fdcc5.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:plastic-moment:pdf-0758-line-0010`
+- [PLASTIC STRESS DISTRIBUTION METHOD](../records/45/45f9d514d7b9f7f33607e20074595b895ff25596f7bfaedcac96129f9ac0f813.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:plastic-stress-distribution-method:pdf-0758-line-0012`
+- [PLASTIFICATION](../records/17/1778be83cab0f3276ffdcd105c2a7630337d8d9b342e00890903c2c81fa0140a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:plastification:pdf-0758-line-0015`
+- [PLATE GIRDER](../records/61/61daa2f6c18a3fc788f3b8e42ca9d1e31a1c85a6f6d906c79a3a27631b1fca29.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:plate-girder:pdf-0758-line-0018`
+- [Plinth](../records/42/428504a84e2f1412f0057196fcd9f32dc0b09326e040961c51dbcf372715b33d.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:plinth:pdf-0010-line-0008`
+- [PLINTH AREA](../records/17/17aa11f7dbd42b820f1b3d73f47aa9d260a22016cbb9dfaf025e96e95e802c11.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:plinth-area`
+- [Plinth Area](../records/d3/d3e681c747bdbd37846a10ae4e89043440c8e52807a01ad2fd30ac8b0be850c9.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:plinth-area:pdf-0010-line-0013`
+- [PLINTH LEVEL](../records/a3/a3fd0c034ba27b42936550b425144030902214c9d0fa6d38ff1ece1df1b26ea9.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:plinth-level`
+- [Plinth Level](../records/69/6932916fc063bb0eabce4b05bca325e9593e03588c96f2eddf6253986fa7262f.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:plinth-level:pdf-0010-line-0010`
+- [PLOT](../records/29/29786704de4efd58ef99a7e412114ae16e7a46b0c57025c1c3e2e113756c0b93.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:plot`
+- [Plot](../records/c3/c3cde0ac61104777ee031166271851be368130e5ce7b35e0807109a71d016cb3.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:plot:pdf-0010-line-0018`
+- [PLUG WELD](../records/4e/4e55090895acb8c0a28d6344eb24465d3395d15faa3e47de1a94284d1f4a4e36.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:plug-weld:pdf-0758-line-0019`
+- [PLUMBING ENGINEER](../records/11/11127f8769ac5daf9e8f53153aa45db9895ecb30820b13b03d2c3c2b273fb4c8.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:plumbing-engineer`
+- [PONDING](../records/80/80b3f9f39ff98351e9f831b1d0412c45b1fc80e0df0c61b4ac712d3f567cb2a9.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:ponding:pdf-0758-line-0021`

@@ -1,0 +1,1438 @@
+{
+  "clean_text": "3538 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n6.5.7.2.3 Columns or supports shall be assumed to be attached to slab-beam\nstrips by torsional members (see Sec 6.5.7.5) transverse to the direction of the span\nfor which moments are being determined and extending to bounding lateral panel\ncenterlines on each side of a column.\n6.5.7.2.4 Frames adjacent and parallel to an edge shall be bounded by that edge\nand the centerline of adjacent panel.\n6.5.7.2.5 Analysis of each equivalent frame in its entirety shall be permitted.\nAlternatively, for gravity loading, a separate analysis of each floor or roof with far\nends of columns considered fixed shall be permitted.\n6.5.7.2.6 Where slab-beams are analyzed separately, determination of moment at\na given support assuming that the slab-beam is fixed at any support two panels\ndistant therefrom, shall be permitted, provided the slab continues beyond that point.\n6.5.7.3 Slab-beams\n6.5.7.3.1 Determination of the moment of inertia of slab-beams at any cross\nsection outside of joints or column capitals using the gross area of concrete shall be\npermitted.\n6.5.7.3.2 Variation in moment of inertia along axis of slab-beams shall be taken\ninto account.\n6.5.7.3.3 Moment of inertia of slab-beams from center of column to face of\ncolumn, bracket, or capital shall be assumed equal to the moment of inertia of the\nslab-beam at face of column, bracket, or capital divided by the quantity\n(1-c /l )2where c and l are measured transverse to the direction of the span\n2 2 2 2\nfor which moments are being determined.\n6.5.7.4 Columns\n6.5.7.4.1 Determination of the moment of inertia of columns at any cross section\noutside of joints or column capitals using the gross area of concrete shall be\npermitted.\n6.5.7.4.2 Variation in moment of inertia along axis of columns shall be taken into\naccount (Figure 6.6.23).\n6.5.7.4.3 Moment of inertia of columns from top to bottom of the slab-beam at a\njoint shall be assumed to be infinite.\n6.5.7.5 Torsional members\nBNBC 2020 Part VI Chapter 6",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25527,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25527,
+            83.8923
+          ],
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0,
+          "text": "3538evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "3538 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        99.31968,
+        484.5778,
+        110.26459
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            99.31968,
+            163.26395,
+            109.87968
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.5.7.2.3"
+        },
+        {
+          "bbox": [
+            182.64013,
+            99.73159,
+            484.5778,
+            110.26459
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Columnsorsupportsshallbeassumedtobeattachedtoslab-beam"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 54,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "6.5.7.2.3 Columns or supports shall be assumed to be attached to slab-beam"
+    },
+    {
+      "bbox": [
+        125.9999,
+        114.73159,
+        484.53297,
+        125.2649
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            114.73159,
+            484.53297,
+            125.2649
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "stripsbytorsionalmembers(seeSec6.5.7.5)transversetothedirectionofthespan"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "strips by torsional members (see Sec 6.5.7.5) transverse to the direction of the span"
+    },
+    {
+      "bbox": [
+        125.9997,
+        129.7319,
+        484.59983,
+        140.2649
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9997,
+            129.7319,
+            484.59983,
+            140.2649
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "forwhichmomentsarebeingdeterminedandextendingtoboundinglateralpanel"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "for which moments are being determined and extending to bounding lateral panel"
+    },
+    {
+      "bbox": [
+        125.9997,
+        144.7319,
+        281.38658,
+        155.2649
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9997,
+            144.7319,
+            281.38658,
+            155.2649
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "centerlinesoneachsideofacolumn."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "centerlines on each side of a column."
+    },
+    {
+      "bbox": [
+        125.9997,
+        165.31998,
+        484.54535,
+        176.2649
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9997,
+            165.31998,
+            163.26374,
+            175.87998
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.5.7.2.4"
+        },
+        {
+          "bbox": [
+            182.7599,
+            165.7319,
+            484.54535,
+            176.2649
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Framesadjacentandparalleltoanedgeshallbeboundedbythatedge"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "6.5.7.2.4 Frames adjacent and parallel to an edge shall be bounded by that edge"
+    },
+    {
+      "bbox": [
+        125.9987,
+        180.73179,
+        277.66531,
+        191.2649
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9987,
+            180.73179,
+            277.66531,
+            191.2649
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "andthecenterlineofadjacentpanel."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "and the centerline of adjacent panel."
+    },
+    {
+      "bbox": [
+        125.9997,
+        201.31988,
+        484.54651,
+        212.26479
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9997,
+            201.31988,
+            163.26374,
+            211.87988
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.5.7.2.5"
+        },
+        {
+          "bbox": [
+            179.9999,
+            201.73179,
+            484.54651,
+            212.26479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Analysisofeachequivalentframeinitsentiretyshallbepermitted."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "6.5.7.2.5 Analysis of each equivalent frame in its entirety shall be permitted."
+    },
+    {
+      "bbox": [
+        125.9997,
+        216.73179,
+        484.57795,
+        227.26479
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9997,
+            216.73179,
+            484.57795,
+            227.26479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Alternatively,forgravityloading,aseparateanalysisofeachfloororroofwithfar"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "Alternatively, for gravity loading, a separate analysis of each floor or roof with far"
+    },
+    {
+      "bbox": [
+        125.9997,
+        231.73179,
+        347.5071,
+        242.26479
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9997,
+            231.73179,
+            347.5071,
+            242.26479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "endsofcolumnsconsideredfixedshallbepermitted."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 45,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "ends of columns considered fixed shall be permitted."
+    },
+    {
+      "bbox": [
+        125.9997,
+        252.31988,
+        484.48041,
+        263.26479
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9997,
+            252.31988,
+            163.26374,
+            262.87988
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.5.7.2.6"
+        },
+        {
+          "bbox": [
+            179.9999,
+            252.73179,
+            484.48041,
+            263.26479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Whereslab-beamsareanalyzedseparately,determinationofmomentat"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "6.5.7.2.6 Where slab-beams are analyzed separately, determination of moment at"
+    },
+    {
+      "bbox": [
+        125.9987,
+        267.73179,
+        484.44604,
+        278.26479
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9987,
+            267.73179,
+            484.44604,
+            278.26479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "agivensupportassumingthattheslab-beamisfixedatanysupporttwopanels"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "a given support assuming that the slab-beam is fixed at any support two panels"
+    },
+    {
+      "bbox": [
+        125.9987,
+        282.73179,
+        477.70509,
+        293.26479
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9987,
+            282.73179,
+            477.70509,
+            293.26479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "distanttherefrom,shallbepermitted,providedtheslabcontinuesbeyondthatpoint."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "distant therefrom, shall be permitted, provided the slab continues beyond that point."
+    },
+    {
+      "bbox": [
+        125.9987,
+        302.8918,
+        210.84824,
+        313.42479
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9987,
+            302.8918,
+            210.84824,
+            313.42479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "6.5.7.3Slab-beams"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 17,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "6.5.7.3 Slab-beams"
+    },
+    {
+      "bbox": [
+        125.9987,
+        323.35988,
+        484.44651,
+        334.30479
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9987,
+            323.35988,
+            163.26275,
+            333.91988
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.5.7.3.1"
+        },
+        {
+          "bbox": [
+            179.9989,
+            323.77179,
+            484.44651,
+            334.30479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Determinationofthemomentofinertiaofslab-beamsatanycross"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 55,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "6.5.7.3.1 Determination of the moment of inertia of slab-beams at any cross"
+    },
+    {
+      "bbox": [
+        125.9977,
+        338.77179,
+        484.66396,
+        349.3048
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9977,
+            338.77179,
+            484.66396,
+            349.3048
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "sectionoutsideofjointsorcolumncapitalsusingthegrossareaofconcreteshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "section outside of joints or column capitals using the gross area of concrete shall be"
+    },
+    {
+      "bbox": [
+        125.99371,
+        353.7718,
+        168.82671,
+        364.3048
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99371,
+            353.7718,
+            168.82671,
+            364.3048
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "permitted."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "permitted."
+    },
+    {
+      "bbox": [
+        125.9997,
+        374.35988,
+        475.53418,
+        385.3048
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9997,
+            374.35988,
+            163.26374,
+            384.91988
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.5.7.3.2"
+        },
+        {
+          "bbox": [
+            179.9999,
+            374.7718,
+            475.53418,
+            385.3048
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Variationinmomentofinertiaalongaxisofslab-beamsshallbetaken"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "6.5.7.3.2 Variation in moment of inertia along axis of slab-beams shall be taken"
+    },
+    {
+      "bbox": [
+        125.9987,
+        389.7718,
+        180.34596,
+        400.3048
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9987,
+            389.7718,
+            180.34596,
+            400.3048
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "intoaccount."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 12,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "into account."
+    },
+    {
+      "bbox": [
+        125.9997,
+        408.07988,
+        484.5791,
+        419.0248
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9997,
+            408.07988,
+            163.26374,
+            418.63988
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.5.7.3.3"
+        },
+        {
+          "bbox": [
+            179.9999,
+            408.4918,
+            484.5791,
+            419.0248
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Momentofinertiaofslab-beamsfromcenterofcolumntofaceof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "6.5.7.3.3 Moment of inertia of slab-beams from center of column to face of"
+    },
+    {
+      "bbox": [
+        125.9997,
+        420.4918,
+        484.66393,
+        431.0248
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9997,
+            420.4918,
+            484.66393,
+            431.0248
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "column,bracket,orcapitalshallbeassumedequaltothemomentofinertiaofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "column, bracket, or capital shall be assumed equal to the moment of inertia of the"
+    },
+    {
+      "bbox": [
+        125.9997,
+        432.6118,
+        484.65375,
+        443.14479
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9997,
+            432.6118,
+            484.65375,
+            443.14479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "slab-beamatfaceofcolumn,bracket,orcapitaldividedbythequantity"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "slab-beam at face of column, bracket, or capital divided by the quantity"
+    },
+    {
+      "bbox": [
+        127.55895,
+        445.5852,
+        484.65557,
+        458.99323
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            127.55895,
+            446.95982,
+            142.3395,
+            458.93482
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 11.975,
+          "text": "(1-"
+        },
+        {
+          "bbox": [
+            144.1212,
+            446.96924,
+            149.42268,
+            458.93224
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 11.963,
+          "text": "c"
+        },
+        {
+          "bbox": [
+            155.76012,
+            446.95982,
+            159.08285,
+            458.93482
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 11.975,
+          "text": "/"
+        },
+        {
+          "bbox": [
+            161.04099,
+            448.52668,
+            163.80988,
+            458.50568
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 9.979,
+          "text": "l"
+        },
+        {
+          "bbox": [
+            168.6006,
+            446.95982,
+            172.5807,
+            458.93482
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 11.975,
+          "text": ")"
+        },
+        {
+          "bbox": [
+            172.92038,
+            445.5852,
+            176.41373,
+            452.5852
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 7.0,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            178.56164,
+            448.09179,
+            204.22919,
+            458.62479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "where"
+        },
+        {
+          "bbox": [
+            209.7599,
+            447.30424,
+            214.93996,
+            458.99323
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 11.689,
+          "text": "c"
+        },
+        {
+          "bbox": [
+            224.87946,
+            448.0917,
+            240.09585,
+            458.62469
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "and"
+        },
+        {
+          "bbox": [
+            245.3999,
+            447.30424,
+            248.64327,
+            458.99323
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 11.689,
+          "text": "l"
+        },
+        {
+          "bbox": [
+            259.19988,
+            448.0917,
+            484.65557,
+            458.62469
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "aremeasuredtransversetothedirectionofthespan"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 7.0
+        },
+        {
+          "characters": 52,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 5,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 11.975
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 9.979
+        },
+        {
+          "characters": 2,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 11.689
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 11.963
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "(1-c /l )2where c and l are measured transverse to the direction of the span"
+    },
+    {
+      "bbox": [
+        149.28138,
+        453.8652,
+        252.28276,
+        460.94597
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.28138,
+            453.88247,
+            152.76375,
+            460.86047
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.978,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            163.92051,
+            453.8652,
+            167.41386,
+            460.8652
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 7.0,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            214.9199,
+            454.12797,
+            252.28276,
+            460.94597
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.818,
+          "text": "22"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 7.0
+        },
+        {
+          "characters": 2,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.818
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.978
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "2 2 2 2"
+    },
+    {
+      "bbox": [
+        125.9982,
+        462.61169,
+        301.54503,
+        473.14469
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9982,
+            462.61169,
+            301.54503,
+            473.14469
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "forwhichmomentsarebeingdetermined."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "for which moments are being determined."
+    },
+    {
+      "bbox": [
+        125.99816,
+        482.4117,
+        199.9289,
+        492.94469
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99816,
+            482.4117,
+            199.9289,
+            492.94469
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "6.5.7.4Columns"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "6.5.7.4 Columns"
+    },
+    {
+      "bbox": [
+        125.99915,
+        501.91978,
+        484.53375,
+        512.86469
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99915,
+            501.91978,
+            163.2632,
+            512.47978
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.5.7.4.1"
+        },
+        {
+          "bbox": [
+            179.99936,
+            502.3317,
+            484.53375,
+            512.86469
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Determinationofthemomentofinertiaofcolumnsatanycrosssection"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "6.5.7.4.1 Determination of the moment of inertia of columns at any cross section"
+    },
+    {
+      "bbox": [
+        125.99816,
+        516.3717,
+        484.66339,
+        526.90469
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99816,
+            516.3717,
+            484.66339,
+            526.90469
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "outsideofjointsorcolumncapitalsusingthegrossareaofconcreteshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "outside of joints or column capitals using the gross area of concrete shall be"
+    },
+    {
+      "bbox": [
+        125.99271,
+        530.4117,
+        168.82571,
+        540.9447
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99271,
+            530.4117,
+            168.82571,
+            540.9447
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "permitted."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "permitted."
+    },
+    {
+      "bbox": [
+        125.9997,
+        549.91978,
+        484.4148,
+        560.86469
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9997,
+            549.91978,
+            163.26374,
+            560.47978
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.5.7.4.2"
+        },
+        {
+          "bbox": [
+            179.9999,
+            550.33169,
+            484.4148,
+            560.86469
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Variationinmomentofinertiaalongaxisofcolumnsshallbetakeninto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "6.5.7.4.2 Variation in moment of inertia along axis of columns shall be taken into"
+    },
+    {
+      "bbox": [
+        125.9997,
+        564.3717,
+        227.26707,
+        574.90469
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9997,
+            564.3717,
+            227.26707,
+            574.90469
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "account(Figure6.6.23)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "account (Figure 6.6.23)."
+    },
+    {
+      "bbox": [
+        125.9997,
+        583.99978,
+        484.54551,
+        594.94469
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9997,
+            583.99978,
+            163.26374,
+            594.55978
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.5.7.4.3"
+        },
+        {
+          "bbox": [
+            179.9999,
+            584.4117,
+            484.54551,
+            594.94469
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Momentofinertiaofcolumnsfromtoptobottomoftheslab-beamata"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "6.5.7.4.3 Moment of inertia of columns from top to bottom of the slab-beam at a"
+    },
+    {
+      "bbox": [
+        125.99371,
+        598.33169,
+        277.90549,
+        608.86469
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99371,
+            598.33169,
+            277.90549,
+            608.86469
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "jointshallbeassumedtobeinfinite."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "joint shall be assumed to be infinite."
+    },
+    {
+      "bbox": [
+        125.9987,
+        618.3717,
+        243.24802,
+        628.90469
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9987,
+            618.3717,
+            243.24802,
+            628.90469
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "6.5.7.5Torsionalmembers"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "6.5.7.5 Torsional members"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 35,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 6"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 490,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "3538 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   6.5.7.2.3  Columns or supports shall be assumed to be attached to slab-beam strips by torsional members (see Sec 6.5.7.5) transverse to the direction of the span for which moments are being determined and extending to bounding lateral panel centerlines on each side of a column. 6.5.7.2.4  Frames adjacent and parallel to an edge shall be bounded by that edge and the centerline of adjacent panel. 6.5.7.2.5 Analysis of each equivalent frame in its entirety shall be permitted. Alternatively, for gravity loading, a separate analysis of each floor or roof with far ends of columns considered fixed shall be permitted. 6.5.7.2.6 Where slab-beams are analyzed separately, determination of moment at a given support assuming that the slab-beam is fixed at any support two panels distant therefrom, shall be permitted, provided the slab continues beyond that point. 6.5.7.3 Slab-beams 6.5.7.3.1 Determination of the moment of inertia of slab-beams at any cross section outside of joints or column capitals using the gross area of concrete shall be permitted. 6.5.7.3.2 Variation in moment of inertia along axis of slab-beams shall be taken into account. 6.5.7.3.3 Moment of inertia of slab-beams from center of column to face of column, bracket, or capital shall be assumed equal to the moment of inertia of the slab-beam at face of column, bracket, or capital divided by the quantity  22)/-(1l2cwhere 2c and 2l are measured transverse to the direction of the span for which moments are being determined. 6.5.7.4 Columns 6.5.7.4.1 Determination of the moment of inertia of columns at any cross section outside of joints or column capitals using the gross area of concrete shall be permitted. 6.5.7.4.2 Variation in moment of inertia along axis of columns shall be taken into account (Figure 6.6.23). 6.5.7.4.3 Moment of inertia of columns from top to bottom of the slab-beam at a joint shall be assumed to be infinite. 6.5.7.5 Torsional members BNBC 2020Part VIChapter 6",
+  "raw_text": "3538 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n6.5.7.2.3 Columns or supports shall be assumed to be attached to slab-beam\nstrips by torsional members (see Sec 6.5.7.5) transverse to the direction of the span\nfor which moments are being determined and extending to bounding lateral panel\ncenterlines on each side of a column.\n6.5.7.2.4 Frames adjacent and parallel to an edge shall be bounded by that edge\nand the centerline of adjacent panel.\n6.5.7.2.5 Analysis of each equivalent frame in its entirety shall be permitted.\nAlternatively, for gravity loading, a separate analysis of each floor or roof with far\nends of columns considered fixed shall be permitted.\n6.5.7.2.6 Where slab-beams are analyzed separately, determination of moment at\na given support assuming that the slab-beam is fixed at any support two panels\ndistant therefrom, shall be permitted, provided the slab continues beyond that point.\n6.5.7.3 Slab-beams\n6.5.7.3.1 Determination of the moment of inertia of slab-beams at any cross\nsection outside of joints or column capitals using the gross area of concrete shall be\npermitted.\n6.5.7.3.2 Variation in moment of inertia along axis of slab-beams shall be taken\ninto account.\n6.5.7.3.3 Moment of inertia of slab-beams from center of column to face of\ncolumn, bracket, or capital shall be assumed equal to the moment of inertia of the\nslab-beam at face of column, bracket, or capital divided by the quantity\n(1-c /l )2where c and l are measured transverse to the direction of the span\n2 2 2 2\nfor which moments are being determined.\n6.5.7.4 Columns\n6.5.7.4.1 Determination of the moment of inertia of columns at any cross section\noutside of joints or column capitals using the gross area of concrete shall be\npermitted.\n6.5.7.4.2 Variation in moment of inertia along axis of columns shall be taken into\naccount (Figure 6.6.23).\n6.5.7.4.3 Moment of inertia of columns from top to bottom of the slab-beam at a\njoint shall be assumed to be infinite.\n6.5.7.5 Torsional members\nBNBC 2020 Part VI Chapter 6",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

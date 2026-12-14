@@ -1,0 +1,422 @@
+{
+  "bbox": [
+    126.11672,
+    550.19338,
+    460.18778,
+    560.75338
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 34,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.9.1:at:pdf-0673-line-0034-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.9.1",
+  "official_reference_id": "bnbc:2020:p06:table:6.9.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 673,
+  "raw_line_sha256": "1cd57047d8d61960358a2602323acfe40a0857e7f1aa962d8ffc76b515852e7b",
+  "raw_page": "raw/part-06/page-0673.json",
+  "raw_page_sha256": "d1b856ee37cc76af7d2c3a94345c5d0156f5892c406cfaa312e9887a67f963b2",
+  "raw_text": "Table 6.9.1: Modulus of Elasticity of Prestressing Steel and Cold Drawn Wire",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p0673-l0034-fb1e823b656a.png",
+    "pdf_page": 673,
+    "pixel_bbox": [
+      361,
+      1596,
+      1506,
+      1941
+    ],
+    "pixels": [
+      1145,
+      345
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "ffc95ad43320bb2d68e30b07287055ec6ef763e31814deb56e1a5f68b8df321d",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    532.19338,
+    501.84,
+    646.84058
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:9:clause:9.4.5.8"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.99722,
+        532.19338,
+        151.1803,
+        540.59338
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        153.47662,
+        532.19338,
+        175.15576,
+        540.59338
+      ],
+      "text": "6.9.1"
+    },
+    {
+      "bbox": [
+        177.47674,
+        532.19338,
+        196.70898,
+        540.59338
+      ],
+      "text": "may"
+    },
+    {
+      "bbox": [
+        198.9569,
+        532.19338,
+        209.86045,
+        540.59338
+      ],
+      "text": "be"
+    },
+    {
+      "bbox": [
+        212.15708,
+        532.19338,
+        236.29976,
+        540.59338
+      ],
+      "text": "used:"
+    },
+    {
+      "bbox": [
+        126.11672,
+        550.19338,
+        150.94039,
+        560.75338
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.99698,
+        550.19338,
+        177.26095,
+        560.75338
+      ],
+      "text": "6.9.1:"
+    },
+    {
+      "bbox": [
+        179.27852,
+        550.19338,
+        217.77101,
+        560.75338
+      ],
+      "text": "Modulus"
+    },
+    {
+      "bbox": [
+        219.83887,
+        550.19338,
+        228.55252,
+        560.75338
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        230.75902,
+        550.19338,
+        271.47149,
+        560.75338
+      ],
+      "text": "Elasticity"
+    },
+    {
+      "bbox": [
+        273.71941,
+        550.19338,
+        282.43306,
+        560.75338
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        284.51948,
+        550.19338,
+        339.52665,
+        560.75338
+      ],
+      "text": "Prestressing"
+    },
+    {
+      "bbox": [
+        341.7596,
+        550.19338,
+        363.21839,
+        560.75338
+      ],
+      "text": "Steel"
+    },
+    {
+      "bbox": [
+        365.52221,
+        550.19338,
+        382.17277,
+        560.75338
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        384.24253,
+        550.19338,
+        404.13227,
+        560.75338
+      ],
+      "text": "Cold"
+    },
+    {
+      "bbox": [
+        406.20272,
+        550.19338,
+        436.20416,
+        560.75338
+      ],
+      "text": "Drawn"
+    },
+    {
+      "bbox": [
+        438.36416,
+        550.19338,
+        460.18778,
+        560.75338
+      ],
+      "text": "Wire"
+    },
+    {
+      "bbox": [
+        199.3199,
+        570.48058,
+        220.49349,
+        580.44058
+      ],
+      "text": "Type"
+    },
+    {
+      "bbox": [
+        222.59905,
+        570.48058,
+        230.77286,
+        580.44058
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        232.91876,
+        570.48058,
+        252.77611,
+        580.44058
+      ],
+      "text": "steel"
+    },
+    {
+      "bbox": [
+        332.6399,
+        570.48058,
+        369.07802,
+        580.44058
+      ],
+      "text": "Modulus"
+    },
+    {
+      "bbox": [
+        371.16061,
+        570.48058,
+        379.45645,
+        580.44058
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        381.60226,
+        570.48058,
+        421.44464,
+        580.44058
+      ],
+      "text": "elasticity,"
+    },
+    {
+      "bbox": [
+        423.60453,
+        570.48058,
+        432.0209,
+        580.44058
+      ],
+      "text": "Es"
+    },
+    {
+      "bbox": [
+        433.4398,
+        568.00234,
+        478.12782,
+        580.44058
+      ],
+      "text": "(kN/mm2)"
+    },
+    {
+      "bbox": [
+        131.3999,
+        590.88058,
+        195.95843,
+        600.84058
+      ],
+      "text": "Plain/indented"
+    },
+    {
+      "bbox": [
+        198.2399,
+        590.88058,
+        247.47036,
+        600.84058
+      ],
+      "text": "cold-drawn"
+    },
+    {
+      "bbox": [
+        249.71963,
+        590.88058,
+        269.2133,
+        600.84058
+      ],
+      "text": "wire"
+    },
+    {
+      "bbox": [
+        397.3198,
+        590.88058,
+        413.87008,
+        600.84058
+      ],
+      "text": "200"
+    },
+    {
+      "bbox": [
+        131.3999,
+        611.88058,
+        151.4102,
+        621.84058
+      ],
+      "text": "High"
+    },
+    {
+      "bbox": [
+        153.59916,
+        611.88058,
+        182.09243,
+        621.84058
+      ],
+      "text": "tensile"
+    },
+    {
+      "bbox": [
+        184.31804,
+        611.88058,
+        204.41307,
+        621.84058
+      ],
+      "text": "steel"
+    },
+    {
+      "bbox": [
+        206.75722,
+        611.88058,
+        225.43395,
+        621.84058
+      ],
+      "text": "bars"
+    },
+    {
+      "bbox": [
+        227.75652,
+        611.88058,
+        252.95852,
+        621.84058
+      ],
+      "text": "rolled"
+    },
+    {
+      "bbox": [
+        255.23766,
+        611.88058,
+        264.63763,
+        621.84058
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        266.75937,
+        611.88058,
+        319.92407,
+        621.84058
+      ],
+      "text": "heat-treated"
+    },
+    {
+      "bbox": [
+        397.3198,
+        611.88058,
+        413.87008,
+        621.84058
+      ],
+      "text": "205"
+    },
+    {
+      "bbox": [
+        131.3999,
+        632.88058,
+        163.9992,
+        642.84058
+      ],
+      "text": "Strands"
+    },
+    {
+      "bbox": [
+        397.3198,
+        632.88058,
+        413.87008,
+        642.84058
+      ],
+      "text": "195"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

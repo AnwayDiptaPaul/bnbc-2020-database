@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    221.75385,
+    608.8615,
+    389.99351,
+    618.8215
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 2,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 3,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p08:figure:8.O.8:at:pdf-0486-line-0003-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "8.O.8",
+  "official_reference_id": "bnbc:2020:p08:figure:8.O.8",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 8,
+  "pdf_page": 486,
+  "raw_line_sha256": "93f20a39f1dcca77c04a934e990a9a22b88cd37e1255f1d0e54db5fa34fa20cb",
+  "raw_page": "raw/part-08/page-0486.json",
+  "raw_page_sha256": "da73d69195e2d5c0c1227a8caec2e0f4daad3e27639bee64138e722717d7d93e",
+  "raw_text": "Figure 8.O.8 Friction loss in rough pipe",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p08/figure-p0486-l0003-21c838c0a411.png",
+    "pdf_page": 486,
+    "pixel_bbox": [
+      511,
+      1181,
+      1325,
+      1857
+    ],
+    "pixels": [
+      814,
+      676
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "2765492991defcef59d5ffefc5574a9ead487c6c66e0b177ab8ff8aa825bc391",
+    "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p08",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "source_region_bbox": [
+    170.52,
+    393.96,
+    441.36,
+    618.8215
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p08:appendix:O:clause:O.10"
+  ],
+  "text_offset": 0
+}

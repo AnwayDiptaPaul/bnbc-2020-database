@@ -1,0 +1,42 @@
+# electrical
+
+- [Distribution board 1.3.4.2(b)](../records/22/2271ab47bbfaa4636812d3e2c9cfee7c2e73264453353847b263f540fa625e8a.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.2:marker:b:pdf-0051-line-0031`
+- [Distribution board 1.3.4.2(c)](../records/f8/f8ff40de262ed932e101af8bc0031ff497c8cb68888ce977655efe3eca22e45e.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.2:marker:c:pdf-0051-line-0034`
+- [Distribution board 1.3.4.2(d)](../records/fd/fd69a94ea2248f53579425ee7a9c31899a22578fa99482bf63c4115886f065a9.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.2:marker:d:pdf-0052-line-0002`
+- [Distribution board 1.3.4.2(e)](../records/6e/6efca58f884a657fcb1e40f2e9d968f5a213ab8e15c7746537a37b62c8fa44fa.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.2:marker:e:pdf-0052-line-0005`
+- [Distribution board 1.3.4.2(f)](../records/ff/ffb126fbf5b94e3b8aeaf5c89f27bd89a3b7fa59277c391398c8274b97cf3675.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.2:marker:f:pdf-0052-line-0007`
+- [Distribution Wiring in a Building](../records/74/74fb40ac4ecee570e1a866f4a5421ed2d0c6c01049c07f0821be6da60ab1644c.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4`
+- [Each final circuit shall be connected to a separate way in a distribution board](../records/95/9587dde76e9a7b58ef0bbf3bea3451ef8e5ab8d072edd70a9b0e6c0fba367cdb.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.3:marker:j:pdf-0054-line-0007`
+- [Earth Continuity Conductor (ECC) for a socket](../records/e5/e51559638ca37c8aa641143cfaa32328c141293b002ba3fd971d423cf7aee5e0.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.2:marker:d:pdf-0045-line-0027`
+- [Earth continuity conductors (ECC)](../records/ff/ff29125826bf78640fcd088d7309462e1d77007fb4306283c5b21b45c17a1f0a.json) · `bnbc:2020:p08:chapter:1:clause:1.3.32.5`
+- [Earth electrodes and their installation](../records/70/70a33d7ca5975791fcfd63f8cad760c1deca9dd9c45d117a0e894b55218ea36d.json) · `bnbc:2020:p08:chapter:1:clause:1.3.32.7`
+- [Earth lead cable/wire](../records/20/20ff715cf78f3157d610441cc53ad584bd00790665299d59d88cb95b0f06c8d8.json) · `bnbc:2020:p08:chapter:1:clause:1.3.32.6`
+- [Earthing](../records/9e/9e549894f19ae2e75527b87827cd29f8d49fe05b1e2fbcc38d4bff88468ec744.json) · `bnbc:2020:p08:chapter:1:clause:1.3.32`
+- [Earthing busbars](../records/4e/4ed00b8959f77586ca4be9cb7a326fe6181584fcad49e64c090f778d57036ac9.json) · `bnbc:2020:p08:chapter:1:clause:1.3.32.9`
+- [Earthing pit](../records/ad/add7d71103b14217f1bb287ac1ae239d7c34fc6419079dffe7b68cb62148bbf7.json) · `bnbc:2020:p08:chapter:1:clause:1.3.32.10`
+- [Earthing used in electrical installation for buildings](../records/0b/0b098f95a07669459fb7d483017782b0f570dcfcde44585c3bb17d6d278623e9.json) · `bnbc:2020:p08:chapter:1:clause:1.3.32.2`
+- [Electric supply feeder cables or riser mains](../records/94/946fbb88aefdc80d27f0fcd65fcd88cfefc59fa70ae6fd78d87decd8e0619e83.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13.1:marker:a:pdf-0067-line-0022`
+- [ELECTRICAL AND ELECTRONIC INSTALLATIONS IN BUILDINGS](../records/b8/b805caf6d5781fcf89a347c1da939a57c30250a4a71280e333332e6a54d46104.json) · `bnbc:2020:p08:chapter:1:clause:1.3`
+- [Electrical Distribution System](../records/cc/ccff5b35c15563f98a51df0b87eabf7b51987555138d59e9af55fb139d6ac6e8.json) · `bnbc:2020:p08:chapter:1:clause:1.3.20`
+- [Electrical Hazards](../records/f6/f6c639ff9698857f86ace45f6fe792a9583352c7a59eba030ff12610901bafdc.json) · `bnbc:2020:p07:chapter:3:clause:3.5.6.3`
+- [Electrical Layout and Installation Drawings](../records/11/113e0551903aed1d68559612a9979e907cc85ac8e81db68871e11f0743f55742.json) · `bnbc:2020:p08:chapter:1:clause:1.3.5`
+- [Electrical Layout drawings for industrial premises](../records/e9/e95b89e7641de0f5bd39d000e9b466cfa984f9b5d8b4d48ab5c6b062c26b4e25.json) · `bnbc:2020:p08:chapter:1:clause:1.3.5.5`
+- [Electrical Records](../records/41/41bb7737e8b93833678f016dfd731af6a725729b7e48b81dc95c5edbf13b862c.json) · `bnbc:2020:p07:chapter:5:clause:5.5.4`
+- [Electrical Records (a)](../records/15/1597c714df4fe299a343d85d62808f990738564d4be44de391a069f719b7294f.json) · `bnbc:2020:p07:chapter:5:clause:5.5.4:marker:a:pdf-0109-line-0004`
+- [Electrical Records (a)](../records/3c/3c0a06a526f027f27bddf839d334b6f9a05b2ee4a904d6e0f3b129f1e2fc3141.json) · `bnbc:2020:p07:chapter:5:clause:5.5.4:marker:a:pdf-0109-line-0014`
+- [Electrical Records (a)](../records/31/31c846e926c67677ca12cd59dbdd4c5fdc452c4d985bf07e1f3d7f675452a649.json) · `bnbc:2020:p07:chapter:5:clause:5.5.4:marker:a:pdf-0109-line-0027`
+- [Electrical Records (b)](../records/33/3304ac71e80fcff1009194393656f54595146f2f96a370d5e2289e63f0dabacf.json) · `bnbc:2020:p07:chapter:5:clause:5.5.4:marker:b:pdf-0109-line-0007`
+- [Electrical Records (b)](../records/f0/f0f1861343492cb39c7a66cf1cdc620a720796ec6870624a4d73e4f257f5f34f.json) · `bnbc:2020:p07:chapter:5:clause:5.5.4:marker:b:pdf-0109-line-0016`
+- [Electrical Records (b)](../records/97/973e1150de8d9e5ab6661b0e78ba4b7a52837d380191deb08707f74b662df1dc.json) · `bnbc:2020:p07:chapter:5:clause:5.5.4:marker:b:pdf-0109-line-0030`
+- [Electrical Records (c)](../records/47/47aa682d61c1dddd4e1b237f5813e8b70bc3b6d5fbc155fcd48ffcb5b1010dce.json) · `bnbc:2020:p07:chapter:5:clause:5.5.4:marker:c:pdf-0109-line-0019`
+- [Electrical Records (c)](../records/5b/5bdcf8fcb3981ec241f8b3a7bd8c4377c50f2cc7d9ad736599cc7c9bb25a8f86.json) · `bnbc:2020:p07:chapter:5:clause:5.5.4:marker:c:pdf-0110-line-0002`
+- [Electrical Records (d)](../records/f4/f4154bf6a32e4fdf44a0b1ac0de6ade88e312f57623ca397003287d7f282dce7.json) · `bnbc:2020:p07:chapter:5:clause:5.5.4:marker:d:pdf-0109-line-0020`
+- [Electrical Records (d)](../records/55/553681bca312764b885fbdb7f80242257812db4426c4e607951cb59fc148cabb.json) · `bnbc:2020:p07:chapter:5:clause:5.5.4:marker:d:pdf-0110-line-0007`
+- [Electrical Records (e)](../records/40/4023181201b1423a7027deac18621f619767e824a9a73620853bdaf47840e4f1.json) · `bnbc:2020:p07:chapter:5:clause:5.5.4:marker:e:pdf-0109-line-0022`
+- [Electrical Records (e)](../records/de/de2f323ab0fb94d37920857106df697d76493f5392d262bbc12c2c7b86bc916e.json) · `bnbc:2020:p07:chapter:5:clause:5.5.4:marker:e:pdf-0110-line-0008`
+- [Electrical Records (f)](../records/c5/c5268564a0cff6c7791bc6035f1716dc8f93f272c707a783ef428493ee9661b6.json) · `bnbc:2020:p07:chapter:5:clause:5.5.4:marker:f:pdf-0109-line-0024`
+- [Electrical Records (f)](../records/d2/d26f58c9ab3e11d060fc0bc5becaf97b76c4304679ba54441b74627dd6c5176f.json) · `bnbc:2020:p07:chapter:5:clause:5.5.4:marker:f:pdf-0110-line-0011`
+- [Electrical Records (g)](../records/ff/ffbe458d22d8ca065eb4e1b7498f139f416d52e6e64e37604f252a7a8545ef08.json) · `bnbc:2020:p07:chapter:5:clause:5.5.4:marker:g:pdf-0110-line-0013`
+- [Electrical Records (h)](../records/56/5649fba537ddbdd1245cb23b2447472e6abcd0c7cb1d3c89a4f5ff18300644e0.json) · `bnbc:2020:p07:chapter:5:clause:5.5.4:marker:h:pdf-0110-line-0016`
+- [Electrical Services Shafts, Bus Ducts, L.T. Riser Cables and L.T. Busbar](../records/9f/9faf7b1ccfc909d57a3f4953962b64f6399dc098ed6548dabec0dfd9125b39b0.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13`
+- [Electrical wiring for boundary light](../records/43/437643e7a96f6aae53059b062e440458971215810c1669a74afeac0c58b2efc4.json) · `bnbc:2020:p08:chapter:1:clause:1.3.11.3`

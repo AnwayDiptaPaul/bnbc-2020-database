@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    126.1199,
+    632.88058,
+    486.16987,
+    642.84058
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 13,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.8.5:at:pdf-0627-line-0013-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.8.5",
+  "official_reference_id": "bnbc:2020:p06:figure:6.8.5",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 627,
+  "raw_line_sha256": "a1b19525c65e92bda7238274b3d474845c4773453c186853b97756685a3583fd",
+  "raw_page": "raw/part-06/page-0627.json",
+  "raw_page_sha256": "afc1c4baec3940fb0d26d87d2c1b882a7af4b531dc09f707fa7b7a4a4c822e03",
+  "raw_text": "Figure 6.8.5 Hoop Reinforcement Requirements for Flexural Members of Special",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0627-l0013-54940d68be0f.png",
+    "pdf_page": 627,
+    "pixel_bbox": [
+      378,
+      1455,
+      1459,
+      1929
+    ],
+    "pixels": [
+      1081,
+      474
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "c158a344b6ed1d99d823e5b185812b4f43af0095a95c43a77db67469ff109ca5",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    126.1199,
+    485.16,
+    486.16987,
+    642.84058
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:8:clause:8.3.4.3"
+  ],
+  "text_offset": 0
+}

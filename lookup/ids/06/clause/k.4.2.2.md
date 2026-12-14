@@ -1,0 +1,1 @@
+- [When anchor diameters are not greater than 50 mm, and tensile embedments are](../../../records/54/54909ec5fc1acb5f186ce806621da61812d1c2bac3a6dae5de5b430279b9427c.json) · PDF 1269

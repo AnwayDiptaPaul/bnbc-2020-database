@@ -1,0 +1,910 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3197\nTable 6.2.16: Site Dependent Soil Factor and Other Parameters Defining Elastic Response\nSpectrum\nSoil type S TB(s) TC (s) TD (s)\nSA 1.0 0.15 0.40 2.0\nSB 1.2 0.15 0.50 2.0\nSC 1.15 0.20 0.60 2.0\nSD 1.35 0.20 0.80 2.0\nSE 1.4 0.15 0.50 2.0\nFigure 6.2.26 Normalized design acceleration response spectrum for different site classes.\n2.5.5 Building Categories\n2.5.5.1 Importance factor\nBuildings are classified in four occupancy categories in Chapter 1 (Table 6.1.1),\ndepending on the consequences of collapse for human life, on their importance\nfor public safety and civil protection in the immediate post-earthquake period,\nand on the social and economic consequences of collapse. Depending on\noccupancy category, buildings may be designed for higher seismic forces using\nimportance factor greater than one. Table 6.2.17 defines different occupancy\ncategories and corresponding importance factor.\nTable 6.2.17: Importance Factors for Buildings and Structures for Earthquake design\nOccupancy Category Importance factor I\nI, II 1.00\nIII 1.25\nIV 1.50\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        486.00798,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            486.00798,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213197"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3197"
+    },
+    {
+      "bbox": [
+        126.11967,
+        112.37881,
+        486.24457,
+        121.29281
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.11967,
+            112.37881,
+            486.24457,
+            121.29281
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.914,
+          "text": "Table6.2.16:SiteDependentSoilFactorandOtherParametersDefiningElasticResponse"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.914
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Table 6.2.16: Site Dependent Soil Factor and Other Parameters Defining Elastic Response"
+    },
+    {
+      "bbox": [
+        126.11967,
+        126.41881,
+        162.55975,
+        135.33281
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.11967,
+            126.41881,
+            162.55975,
+            135.33281
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.914,
+          "text": "Spectrum"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.914
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Spectrum"
+    },
+    {
+      "bbox": [
+        163.7999,
+        142.66686,
+        472.00558,
+        154.13742
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            163.7999,
+            144.17742,
+            200.09412,
+            154.13742
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "Soiltype"
+        },
+        {
+          "bbox": [
+            264.05627,
+            144.17737,
+            336.71052,
+            154.13729
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.95991,
+          "text": "ST"
+        },
+        {
+          "bbox": [
+            335.16222,
+            142.66686,
+            341.32581,
+            149.14686
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.48,
+          "text": "B"
+        },
+        {
+          "bbox": [
+            342.4799,
+            144.17742,
+            354.88569,
+            154.13742
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "(s)"
+        },
+        {
+          "bbox": [
+            390.05617,
+            144.17737,
+            399.35042,
+            154.13729
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.95991,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            397.80212,
+            142.66686,
+            403.6553,
+            149.14686
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.48,
+          "text": "C"
+        },
+        {
+          "bbox": [
+            407.0398,
+            144.17742,
+            419.44559,
+            154.13742
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "(s)"
+        },
+        {
+          "bbox": [
+            442.01617,
+            144.17737,
+            451.31042,
+            154.13729
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.95991,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            449.76212,
+            142.66686,
+            456.25553,
+            149.14686
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.48,
+          "text": "D"
+        },
+        {
+          "bbox": [
+            459.5998,
+            144.17742,
+            472.00558,
+            154.13742
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "(s)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 4,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.95991
+        },
+        {
+          "characters": 17,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "Soil type S TB(s) TC (s) TD (s)"
+    },
+    {
+      "bbox": [
+        176.1599,
+        159.53742,
+        466.06521,
+        169.49742
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            176.1599,
+            159.53742,
+            466.06521,
+            169.49742
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "SA1.00.150.402.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "SA 1.0 0.15 0.40 2.0"
+    },
+    {
+      "bbox": [
+        176.2799,
+        174.53732,
+        466.06521,
+        184.49732
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            176.2799,
+            174.53732,
+            466.06521,
+            184.49732
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "SB1.20.150.502.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "SB 1.2 0.15 0.50 2.0"
+    },
+    {
+      "bbox": [
+        176.5199,
+        189.53732,
+        466.06521,
+        199.49732
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            176.5199,
+            189.53732,
+            466.06521,
+            199.49732
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "SC1.150.200.602.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 17,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "SC 1.15 0.20 0.60 2.0"
+    },
+    {
+      "bbox": [
+        176.0399,
+        204.53732,
+        466.06521,
+        214.49732
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            176.0399,
+            204.53732,
+            466.06521,
+            214.49732
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "SD1.350.200.802.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 17,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "SD 1.35 0.20 0.80 2.0"
+    },
+    {
+      "bbox": [
+        176.3999,
+        219.53732,
+        466.06521,
+        229.49732
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            176.3999,
+            219.53732,
+            466.06521,
+            229.49732
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "SE1.40.150.502.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "SE 1.4 0.15 0.50 2.0"
+    },
+    {
+      "bbox": [
+        137.16253,
+        426.89891,
+        475.09357,
+        435.81301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            137.16253,
+            426.89891,
+            475.09357,
+            435.81301
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.914,
+          "text": "Figure6.2.26Normalizeddesignaccelerationresponsespectrumfordifferentsiteclasses."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 80,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.914
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "Figure 6.2.26 Normalized design acceleration response spectrum for different site classes."
+    },
+    {
+      "bbox": [
+        126.11992,
+        452.32042,
+        248.13329,
+        462.88042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.11992,
+            452.32042,
+            248.13329,
+            462.88042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.5.5BuildingCategories"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "2.5.5 Building Categories"
+    },
+    {
+      "bbox": [
+        126.00014,
+        470.20042,
+        243.04416,
+        480.76042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00014,
+            470.20042,
+            243.04416,
+            480.76042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.5.5.1Importancefactor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "2.5.5.1 Importance factor"
+    },
+    {
+      "bbox": [
+        125.99899,
+        488.20042,
+        486.12706,
+        498.76042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99899,
+            488.20042,
+            486.12706,
+            498.76042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "BuildingsareclassifiedinfouroccupancycategoriesinChapter1(Table6.1.1),"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "Buildings are classified in four occupancy categories in Chapter 1 (Table 6.1.1),"
+    },
+    {
+      "bbox": [
+        125.99899,
+        500.20042,
+        486.11529,
+        510.76042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99899,
+            500.20042,
+            486.11529,
+            510.76042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "dependingontheconsequencesofcollapseforhumanlife,ontheirimportance"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "depending on the consequences of collapse for human life, on their importance"
+    },
+    {
+      "bbox": [
+        125.99899,
+        512.20042,
+        486.12943,
+        522.76042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99899,
+            512.20042,
+            486.12943,
+            522.76042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "forpublicsafetyandcivilprotectionintheimmediatepost-earthquakeperiod,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "for public safety and civil protection in the immediate post-earthquake period,"
+    },
+    {
+      "bbox": [
+        125.99899,
+        524.20042,
+        486.13087,
+        534.76042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99899,
+            524.20042,
+            486.13087,
+            534.76042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "andonthesocialandeconomicconsequencesofcollapse.Dependingon"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "and on the social and economic consequences of collapse. Depending on"
+    },
+    {
+      "bbox": [
+        125.99899,
+        536.20042,
+        486.17334,
+        546.76042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99899,
+            536.20042,
+            486.17334,
+            546.76042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "occupancycategory,buildingsmaybedesignedforhigherseismicforcesusing"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "occupancy category, buildings may be designed for higher seismic forces using"
+    },
+    {
+      "bbox": [
+        125.99899,
+        548.20042,
+        486.03958,
+        558.76042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99899,
+            548.20042,
+            486.03958,
+            558.76042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "importancefactorgreaterthanone.Table6.2.17definesdifferentoccupancy"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "importance factor greater than one. Table 6.2.17 defines different occupancy"
+    },
+    {
+      "bbox": [
+        125.99899,
+        560.20042,
+        344.04323,
+        570.76042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99899,
+            560.20042,
+            344.04323,
+            570.76042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "categoriesandcorrespondingimportancefactor."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 43,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "categories and corresponding importance factor."
+    },
+    {
+      "bbox": [
+        126.11976,
+        583.37891,
+        444.15758,
+        592.29291
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.11976,
+            583.37891,
+            444.15758,
+            592.29291
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.914,
+          "text": "Table6.2.17:ImportanceFactorsforBuildingsandStructuresforEarthquakedesign"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.914
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "Table 6.2.17: Importance Factors for Buildings and Structures for Earthquake design"
+    },
+    {
+      "bbox": [
+        159.5999,
+        600.65722,
+        396.93994,
+        610.61722
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            159.5999,
+            600.65722,
+            396.93994,
+            610.61722
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "OccupancyCategoryImportancefactorI"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "Occupancy Category Importance factor I"
+    },
+    {
+      "bbox": [
+        195.7199,
+        615.41891,
+        364.56887,
+        624.33291
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            195.7199,
+            615.41891,
+            364.56887,
+            624.33291
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.914,
+          "text": "I,II1.00"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.914
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "I, II 1.00"
+    },
+    {
+      "bbox": [
+        197.6399,
+        630.41891,
+        364.56844,
+        639.33291
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.6399,
+            630.41891,
+            364.56844,
+            639.33291
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.914,
+          "text": "III1.25"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.914
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "III 1.25"
+    },
+    {
+      "bbox": [
+        197.8799,
+        645.41891,
+        364.56887,
+        654.33291
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.8799,
+            645.41891,
+            364.56887,
+            654.33291
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.914,
+          "text": "IV1.50"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.914
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "IV 1.50"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 25,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 149,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3197       Table 6.2.16: Site Dependent Soil Factor and Other Parameters Defining Elastic Response Spectrum Soil type S TB(s) TC (s) TD (s) SA 1.0 0.15 0.40 2.0 SB 1.2 0.15 0.50 2.0 SC 1.15 0.20 0.60 2.0 SD 1.35 0.20 0.80 2.0 SE 1.4 0.15 0.50 2.0          Figure 6.2.26 Normalized design acceleration response spectrum for different site classes. 2.5.5 Building Categories 2.5.5.1 Importance factor Buildings are classified in four occupancy categories in Chapter 1 (Table 6.1.1), depending on the consequences of collapse for human life, on their importance for public safety and civil protection in the immediate post-earthquake period, and on the social and economic consequences of collapse. Depending on occupancy category, buildings may be designed for higher seismic forces using importance factor greater than one. Table 6.2.17 defines different occupancy categories and corresponding importance factor.  Table 6.2.17: Importance Factors for Buildings and Structures for Earthquake design Occupancy Category Importance factor I I, II 1.00 III 1.25 IV 1.50 BNBC 2020Part VIChapter 2",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3197\nTable 6.2.16: Site Dependent Soil Factor and Other Parameters Defining Elastic Response\nSpectrum\nSoil type S TB(s) TC (s) TD (s)\nSA 1.0 0.15 0.40 2.0\nSB 1.2 0.15 0.50 2.0\nSC 1.15 0.20 0.60 2.0\nSD 1.35 0.20 0.80 2.0\nSE 1.4 0.15 0.50 2.0\nFigure 6.2.26 Normalized design acceleration response spectrum for different site classes.\n2.5.5 Building Categories\n2.5.5.1 Importance factor\nBuildings are classified in four occupancy categories in Chapter 1 (Table 6.1.1),\ndepending on the consequences of collapse for human life, on their importance\nfor public safety and civil protection in the immediate post-earthquake period,\nand on the social and economic consequences of collapse. Depending on\noccupancy category, buildings may be designed for higher seismic forces using\nimportance factor greater than one. Table 6.2.17 defines different occupancy\ncategories and corresponding importance factor.\nTable 6.2.17: Importance Factors for Buildings and Structures for Earthquake design\nOccupancy Category Importance factor I\nI, II 1.00\nIII 1.25\nIV 1.50\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

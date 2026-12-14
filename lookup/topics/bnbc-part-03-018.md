@@ -1,0 +1,42 @@
+# bnbc-part-03
+
+- [Requirements of Building Design](../records/7e/7edb15cfacf07c6e941c52448ad5cacced6f00ab8a288a6151ec2313b8595a7c.json) · `bnbc:2020:p03:appendix:C:clause:C.3.1`
+- [Requirements of Parts of Buildings](../records/bd/bd937441b121335b5272b4f463700dd60023845b87b9d079bb31af33e99323d3.json) · `bnbc:2020:p03:chapter:1:clause:1.14`
+- [Requirements of Plots](../records/af/af5d730e5d101711f50ef4ce9cd82a6c046c08e115e7fe16082f58bea35c8682.json) · `bnbc:2020:p03:chapter:1:clause:1.5`
+- [Research and Testing Laboratories (E2)](../records/5b/5b816fc0a2cd29c107652bb35c33fce485d305826da6d59126a65c2661f0c8e6.json) · `bnbc:2020:p03:chapter:2:clause:2.1.9.2`
+- [Residential Plots](../records/d0/d03cdf68cb81042ab6b9a771c251c01120eba89ec5e36e502e217ba75f69d586.json) · `bnbc:2020:p03:appendix:A:clause:A.6.1`
+- [Restriction for mixed construction](../records/61/614721f96bba8b43f0fe74d1bb3e285d41e526c4fe5a52839c05a66643cc775d.json) · `bnbc:2020:p03:chapter:3:clause:3.1.4.1`
+- [Restrictions on temporary constructions](../records/19/19d4bc62d69068612ef39807aa721ec157ee26a2e60d01a9649b2f1705a63979.json) · `bnbc:2020:p03:chapter:3:clause:3.1.5.6`
+- [Reuse of Grey Water](../records/4d/4d75196b42152a62739f7fc056982e3e275d16a275f9cf1bcca8713699e0459a.json) · `bnbc:2020:p03:chapter:4:clause:4.6.1`
+- [Right to Build in Sky](../records/6f/6fa2739a1e5776cd56885023d4c7094f91069326e4649f6529a242f77fb8b934.json) · `bnbc:2020:p03:appendix:C:clause:C.2.9`
+- [Road Hierarchy Guidelines For New Development](../records/af/af8f5dfecb0379b8c1f3424f178fdcd78d95282c139bf24a409760e69ef40f18.json) · `bnbc:2020:p03:appendix:F:clause:F.3`
+- [Road level shall be lower than the habitable formation level of an area, except](../records/c9/c9e5a50ec313bb2b5c642a0d67fd25ba631d4ecc27bb2d6be76fb1ea06ca813e.json) · `bnbc:2020:p03:chapter:1:clause:1.5.3.1`
+- [Road Level, Formation Level and Plinth Levels](../records/77/7705ee318263acc630cd892f4ce0fd4b1ee89f7b16ef5ad2c9cd1e148a8669af.json) · `bnbc:2020:p03:chapter:1:clause:1.5.3`
+- [Roof Drainage](../records/ad/ad5ba38375a51bd9ecabe1f738c850b4639e631bd424190102e038dfed3e39e6.json) · `bnbc:2020:p03:chapter:1:clause:1.14.13`
+- [Roof Insulation and Green Roofing System](../records/13/134bc7230cd1be7c09c026a525d6d4bfb38fdf146e919b5bf5b6b7e363cb11e2.json) · `bnbc:2020:p03:chapter:4:clause:4.4.4`
+- [Room Dimensions](../records/37/377dce5ea5391ed8381a6e98cffad84a3d35248b58179f3b30f9069f571d3c4e.json) · `bnbc:2020:p03:chapter:1:clause:1.14.2`
+- [Room sizes](../records/5e/5eca8be57505b023abfc1d35a1abb1d6de2a2272764c9b3875275946a153892b.json) · `bnbc:2020:p03:chapter:1:clause:1.14.2.2`
+- [Rooms or groups of rooms sharing a common space where flammable liquids,](../records/27/275e7ea0436716db2f6fe8d41061e651f762eab46431b6d7b6383bbe3806bb3a.json) · `bnbc:2020:p03:chapter:2:clause:2.6.1.1`
+- [Rooms or groups of rooms, sharing a common space or having separate](../records/1a/1aef7048f2a78c4bd84441dbf3958466618f94b96f2a4c6055fe9d4b7452322e.json) · `bnbc:2020:p03:chapter:2:clause:2.6.1.2`
+- [Row Type Building](../records/58/5839d97f596db8109cff4b958f3331a7f54f3df711499168bbe7c870b0c1e35a.json) · `bnbc:2020:p03:appendix:E:clause:E.2.1`
+- [Rubbish and linen chute termination rooms:](../records/22/220e4880ff54a617a303c27598ca9077b8f2354bdde56cfb7bb6635eb8bac17d.json) · `bnbc:2020:p03:chapter:3:clause:3.1.11.5`
+- [Sanitary Provisions](../records/a5/a56da35e094efe321befc87f50fc878611ddb8620b5d059192818aab47b4c01d.json) · `bnbc:2020:p03:appendix:D:clause:D.14`
+- [Sanitation](../records/76/76edb4b33051c35c1471185501c76fddf699ef0bdf486640f95a6acfb573ab7e.json) · `bnbc:2020:p03:chapter:2:clause:2.14.7`
+- [Sanitation](../records/76/767195f6350867729eb91b7a5a15785c3935632984b474d0f7a13d3824a00cb9.json) · `bnbc:2020:p03:chapter:2:clause:2.5.5`
+- [Scope](../records/b1/b1029519aa5394288eaaab733b4394056009d2abbe15fc648337620020bb5811.json) · `bnbc:2020:p03:appendix:A:clause:A.1`
+- [Scope](../records/58/5826ef3cc9838c619adcd24026fa4d2e4f41452533345d6b20a0dc662d8afc0b.json) · `bnbc:2020:p03:appendix:D:clause:D.1`
+- [Scope](../records/2a/2a788f5ea6540f8b174c97ffd3312d736251e3c974cf4433063bb43197132932.json) · `bnbc:2020:p03:chapter:1:clause:1.1`
+- [Scope](../records/6c/6cf5d82b21d1bc47afd2b8fd49422b319636559742856014b4f946fd37197b5e.json) · `bnbc:2020:p03:chapter:4:clause:4.1`
+- [Seating](../records/2d/2da4f6031f3bc9ca16f2244ffe2faa80284d43691ca1029dffa00f6c12829184.json) · `bnbc:2020:p03:appendix:D:clause:D.23.2`
+- [Semi-detached Building](../records/05/0529d5cc0fba0ad7d285005c9e54ab6cd39cfb1b3018dd2a31748af48d747a84.json) · `bnbc:2020:p03:appendix:E:clause:E.2.2`
+- [Separate drainage system shall be designed for materials which react with each](../records/56/562a062a154bad90416f0f17615e8baa8eff2c68388dd66254a271aedb4202e2.json) · `bnbc:2020:p03:chapter:2:clause:2.14.3.6`
+- [Separated Occupancy and Construction](../records/5c/5c18fc9297e329976926cc73551e669403714b6e3d0741292a28660b0202112e.json) · `bnbc:2020:p03:chapter:3:clause:3.1.4`
+- [Separation of Buildings in the Same Plot](../records/4c/4cc2f6f55a69c6a8694493539312240be40df0223db309bcd106865902c81baa.json) · `bnbc:2020:p03:chapter:1:clause:1.8.7`
+- [Septic Tank](../records/84/84db6e9652237768f47a03cdf67c266bd8d720ca5348a818249443e5ad68725d.json) · `bnbc:2020:p03:chapter:1:clause:1.14.15`
+- [Service Hot Water and Pumping](../records/a0/a0722b111c7f3f6cf9c8d4918c62a63c4ce47646891079f8d48f7856bec01584.json) · `bnbc:2020:p03:chapter:4:clause:4.6.3`
+- [Service Identification Signs](../records/ed/ed83c47adf8508ed3eb1bc83f0a7072aa774c3a7bbb6dee4f99161ec8ecb635c.json) · `bnbc:2020:p03:appendix:D:clause:D.26.4`
+- [Shading](../records/6c/6cad227bcfa0372fa9c719e75e843f778d288b3aeb7a527de712a16eb4a18081.json) · `bnbc:2020:p03:chapter:4:clause:4.4.3`
+- [Shaft and Enclosure](../records/35/35f646cf7222498c8358af4a33a0b1ba4588858816e23303d7e53b4fd3e0838f.json) · `bnbc:2020:p03:chapter:2:clause:2.10.5`
+- [Shaft and Enclosure](../records/c7/c73db5a9a5cc2a3d07da7a572199af4c7c1adacdae1043b63dfda227a352063b.json) · `bnbc:2020:p03:chapter:2:clause:2.11.5`
+- [Shaft and Enclosure](../records/39/396e8a4260f4fd362385a392de56418f74fa5ab4f95e35a17cf24f52e394b321.json) · `bnbc:2020:p03:chapter:2:clause:2.12.5`
+- [Shaft and Enclosure](../records/9f/9ffb596095f00158a416cae04062fcc9075821140adc223baed43306722471f7.json) · `bnbc:2020:p03:chapter:2:clause:2.13.5`

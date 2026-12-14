@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    146.03975,
+    384.2217,
+    465.7566,
+    394.1817
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 11,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.F.12:at:pdf-0242-line-0011-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.F.12",
+  "official_reference_id": "bnbc:2020:p03:figure:3.F.12",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 242,
+  "raw_line_sha256": "b867d6efe627166c3f035731e484c0bf189ad17b76827d192e26b879eb1e22b7",
+  "raw_page": "raw/part-03/page-0242.json",
+  "raw_page_sha256": "d33924cfe4afe67bb2f6e506b73a22c387444196ddf64855a48e72ad4cc654c4",
+  "raw_text": "Figure 3.F.12 Queuing space and loading from and unloading to same road",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0242-l0011-ca108127fc36.png",
+    "pdf_page": 242,
+    "pixel_bbox": [
+      438,
+      670,
+      1398,
+      1183
+    ],
+    "pixels": [
+      960,
+      513
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "35f78688295b2abb2c86d8f79e1e346c7c700851da9a6cf66eff1bc244c2c948",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    146.03975,
+    223.44,
+    465.7566,
+    394.1817
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:F:clause:F.10.3"
+  ],
+  "text_offset": 0
+}

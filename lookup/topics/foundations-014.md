@@ -1,0 +1,42 @@
+# foundations
+
+- [Selection of soil and rock properties](../records/8d/8d8a5220b1bd5e7c25acd3653aa013ff4138baba9e1dcb874995166187e22319.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.7`
+- [Selection of soil properties for drilled shaft](../records/04/0476eea9b06915dd3132456d7250d3aa7f6c021689620d3738cff87cf41fde0f.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.5`
+- [Settlement of Driven and Bored Piles](../records/e6/e60bfd3f1cfc8ac99c5e97d40285c7e204dd06718b4b139e39f8d2bcac0f74a3.json) · `bnbc:2020:p06:chapter:3:clause:3.10.5`
+- [Settlement of Shallow Foundation](../records/3a/3aa9ae2c455624ad7df53eaf7de8b445e0fc27609437eb966ee90eef5e10414b.json) · `bnbc:2020:p06:chapter:3:clause:3.9.4`
+- [Shallow Foundation](../records/07/079bd509114dd430279b73c77481527cb875956ba49c61c68aea7a57ce0b456c.json) · `bnbc:2020:p06:chapter:3:clause:3.8`
+- [Shallow Foundations](../records/e6/e6863eb47ccaa28411d5ae2c726a48262e2a1a095a756e1c1b43330639186ce7.json) · `bnbc:2020:p06:chapter:3:clause:3.7.1`
+- [Shape](../records/dd/dde53ce07cf5fd20880907607a3fdd63a4d75829bb04b1f01d49c6dbacee410b.json) · `bnbc:2020:p06:chapter:3:clause:3.10.2.1`
+- [Shape and size](../records/c5/c51c3b65d664e8e780a273f3b02818a74579ba5a378043b5f07554736fd1e8fd.json) · `bnbc:2020:p06:chapter:3:clause:3.10.3.1`
+- [Shape and size](../records/22/22287dd7d4164a3a210bbddeddc9c34636c79227a634352fadc36ef3a9fca612.json) · `bnbc:2020:p06:chapter:3:clause:3.10.4.1`
+- [Shear in Footings](../records/d0/d0555ac72560207d80fcf337f865fc73ca4f904666489852f498ddd0d0b0dcd6.json) · `bnbc:2020:p06:appendix:J:clause:J.10.8`
+- [Shear in Footings](../records/70/70f774bccbb7d1d58f5a61b45ecc3ab39374c5a06a79c7461afc8810abb3d690.json) · `bnbc:2020:p06:chapter:6:clause:6.8.5`
+- [Shear strength of footings supported on soil or rock shall be in](../records/4e/4e9c109efa9dbb1fa1bb939edcf065ec95152764c5463b78114b0a8831ab2ff7.json) · `bnbc:2020:p06:chapter:6:clause:6.8.5.1`
+- [Shell requirements](../records/6b/6b51d712634a8fe8f1faf526afbfec329611ec2adefc9bfb92a7d1ad0d02d90b.json) · `bnbc:2020:p06:chapter:3:clause:3.10.2.5`
+- [Site grading](../records/ed/ed04103252befc617a4145358364249ab5386c8989a820ebe6379949ad4b4b28.json) · `bnbc:2020:p06:chapter:3:clause:3.17.2.2`
+- [Site Investigations](../records/4f/4f0394b17138eae3081cc60503345450a81dbc4b493e32e017a5db4fbd1c8cbd.json) · `bnbc:2020:p06:chapter:3:clause:3.4`
+- [Slope Stability of Adjoining Buildings](../records/1a/1a93f46dd19301d0a946f0008bb8eea553ad8c91be2550e5ce34ed09819405e7.json) · `bnbc:2020:p06:chapter:3:clause:3.14`
+- [Sloped or stepped footings designed as a unit shall be constructed to](../records/68/68c4bd0627ea87f456578a4eb36a8c02997f7e22461efb6a70310aedf704cbc6.json) · `bnbc:2020:p06:chapter:6:clause:6.8.9.2`
+- [Soil and Rock Property Selection](../records/c9/c9aa094adc7d0e11ae3192eaaffcace1f3501c56ea3dc7bcf152efc8eafaf391.json) · `bnbc:2020:p06:chapter:3:clause:3.8.5`
+- [Soil Reinforcement](../records/fb/fb7abdefd4fcb42fa3e8379e043a7f2b0d8c895620dda476f884c2245bc456f4.json) · `bnbc:2020:p06:chapter:3:clause:3.19.3`
+- [Some factors influencing interpretations of load test results for axial](../records/1c/1c07f467a68f48a3faac5595246fe74ac7e16e11563b18086a2e13d4780cf8dc.json) · `bnbc:2020:p06:chapter:3:clause:3.11.2.2`
+- [Sounding and Penetration Tests](../records/3c/3c328496bd861026b377b38252d2578828208db2f45425946eb9145de2c625ad.json) · `bnbc:2020:p06:chapter:3:clause:3.4.6`
+- [Specifications](../records/7d/7ddf834aa8175c17f45ebda6b7e358fcc6fc5fe6ee3e4a7aeb5615caa24d82cc.json) · `bnbc:2020:p06:chapter:3:clause:3.15.3`
+- [Splices](../records/fa/fac06eedbf1531be81806985d4e24e858715b581661e9172ccebe318382b9b81.json) · `bnbc:2020:p06:chapter:3:clause:3.10.2.6`
+- [Static bearing capacity equations for driven precast pile capacity](../records/e6/e6d4bd6f6d51e972f66fb6c53fb71150cfa6ed731cf6686b0628df2bdd8a19b8.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.11`
+- [Steel](../records/dd/dd2e3afc152482247052f54153e34074ad4e55ec5ccbad2fefc508b06f5ede47.json) · `bnbc:2020:p06:chapter:3:clause:3.6.2`
+- [Steel pile corrosion below ground and recent fill exception](../records/f3/f32826b87ba7e789b15b396ee7b7f1ab1350f33a080d6568375aabf46ca29253.json) · `bnbc:2020:p06:chapter:3:clause:3.6.2:underground`
+- [Steel pile corrosion by marine exposure zone](../records/f3/f393a79c46e9d1e8e3afcdd7033cdc1ac79529e67cc5673af7b9aac2ae6b5d8d.json) · `bnbc:2020:p06:chapter:3:clause:3.6.2:marine`
+- [Steel piles in fresh water](../records/ac/acbd02e44d12484e049e88443df75909c618f292b63701acb2bc4b706cf6ba10.json) · `bnbc:2020:p06:chapter:3:clause:3.6.2:fresh-water`
+- [Stepped or Sloped Footings](../records/71/7114914ee030870891e1ca0e718b5814949da320f664006fc42dd6975c66e2bc.json) · `bnbc:2020:p06:chapter:6:clause:6.8.9`
+- [Structural capacity of bored concrete pile/drilled shaft](../records/61/6182eb7d1597b1ca984617e5e53e5d10d024bee559b9bc797ca778a1bb25ddea.json) · `bnbc:2020:p06:chapter:3:clause:3.10.4.9`
+- [Structural capacity of driven precast pile section](../records/b5/b5b363bae0450c9b2fcb1ae53edd4d71249f7bcdffcbc5dac34471e57206e112.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.31`
+- [Structural Design of Shallow Foundations](../records/d5/d59ee59f2b2e6025b86761b30d2046424cade6437b3458001aa13c6f062a5f54.json) · `bnbc:2020:p06:chapter:3:clause:3.9.6`
+- [Structural integrity](../records/e0/e0d65cc3b742b73c82ca3f09a3effa62378e2c9df75636f0de74d6845d91a939.json) · `bnbc:2020:p06:chapter:3:clause:3.10.2.10`
+- [Structural shaft design, shaft dimensions and shaft spacing](../records/44/442568a156017cc5ed93c98fcfa3bf16b8d987ad47d320d9dae32848e32360ec.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.21`
+- [Sub-Soil Investigations](../records/3b/3beb77833741bce00c36f0c5723bd2c00e8b61a98f64beadb54df7d376f55f79.json) · `bnbc:2020:p06:chapter:3:clause:3.4.2`
+- [Sub-Surface Survey](../records/43/4320f82365d08323a97e6e8db85833d967af3de51752b1cc66c8dfae3773d2d2.json) · `bnbc:2020:p06:chapter:3:clause:3.4.1`
+- [Superstructure-to-Foundation Connection](../records/3d/3d748a77148fe8a0730238c82e460690e08aa69af39dc0f4fcda8752c3f88d29.json) · `bnbc:2020:p06:chapter:1:clause:1.8.3`
+- [Symbols and Notation](../records/9a/9a47d18ce46584d8deb42a3fb7f27cc09431f138633cdd98d5f1fb660a015ab4.json) · `bnbc:2020:p06:chapter:3:clause:3.3.2`
+- [Tension in H-piles](../records/d5/d57ce81cec323a8bafea0d2294d880cf479b4297158c5747df473d36b363d206.json) · `bnbc:2020:p06:chapter:10:clause:10.20.8.6.3`
+- [The provisions of Sec 6.8.9 for sloped or stepped footings and Sec 6.8.10 for](../records/44/441d38c4b75e05788ee3af723567f61140f10a3244b8bfaa4e352eb68dd20b7c.json) · `bnbc:2020:p06:appendix:J:clause:J.10.7`

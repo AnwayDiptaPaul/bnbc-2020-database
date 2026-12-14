@@ -1,0 +1,42 @@
+# related-documents
+
+- [4.6.3.1 নির্দেশনা](../records/ca/cad95fa820d7557b9813df6959fcee8d4fa65a4f27860447083909521c612192.json) · `dap:2022-2035:v1:pdf:0237:region:000`
+- [4.6.3.2 ব্যারেল টাইপ কম্পোস্টিং](../records/58/58e24d5668848c36ee3760e89c048fc302d80bef3798082d9ca32ab0d23f35ca.json) · `dap:2022-2035:v1:pdf:0237:region:015`
+- [4.6.3.3 এলাকাভিত্তিক কম্পোস্ট প্ল্যান্ট](../records/f2/f24e24a907d49d59bb386c3538a4be57a514a6a99f8086fc3e2a6046cc5ad777.json) · `dap:2022-2035:v1:pdf:0238`
+- [4.6.3.3 এলাকাভিত্তিক কম্পোস্ট প্ল্যান্ট](../records/9b/9bf5cf87cf6460690a7d35a707caca6818f95a4e227d05e1a9cb5a4f2cbb5b42.json) · `dap:2022-2035:v1:pdf:0238:region:001`
+- [4.6.3.4 কেন্দ্রীয় কম্পোস্ট প্ল্যান্ট](../records/17/17b38fe024009a2b8fe267f9ea4b095a43118b98aab599fda46861d722866c0b.json) · `dap:2022-2035:v1:pdf:0238:region:008`
+- [4.6.4 কেন্দ্রীয় কম্পোস্ট প্ল্যান্ট ও পু নঃচক্রায়ন সেন্টার](../records/ee/ee0890a74a535a1c9c7aabd9763025b77201bc0a9c166db2b27809faa7246153.json) · `dap:2022-2035:v1:pdf:0239`
+- [4.6.4 কেন্দ্রীয় কম্পোস্ট প্ল্যান্ট ও পু নঃচক্রায়ন সেন্টার](../records/44/44b5bf2c98e5797896f3cf8fd13b8871223bcb809df19a1e03dee1ea0a99be1e.json) · `dap:2022-2035:v1:pdf:0239:region:001`
+- [4.6.5 পয়ঃবর্জ্য ব্যবস্থাপনা](../records/26/26d04e89180460a4ef73ba740949a861a7beba06ecd4ecc324284050b54271a2.json) · `dap:2022-2035:v1:pdf:0239:region:026`
+- [4.6.5.1 বিকেন্দ্রীভূ ত প�ৌরসভা ভিত্তিক পয়ঃবর্জ্য ব্যবস্থাপনা](../records/26/2656aed2af92e8ff7070887e89034798cf60d42c143f6e8a0c3614a99531a8a9.json) · `dap:2022-2035:v1:pdf:0240`
+- [4.6.5.1 বিকেন্দ্রীভূ ত প�ৌরসভা ভিত্তিক পয়ঃবর্জ্য ব্যবস্থাপনা](../records/5e/5e50d05bda68c0ef93ea1103293139cda16797f37b0648da98c0e42ec60a6769.json) · `dap:2022-2035:v1:pdf:0240:region:001`
+- [4.6.6 ইলেকট্রনিক বর্জ্য ব্যবস্থাপনা](../records/99/99d02568c72c35add5cc4c81e5d55c9bfbdf507e42d53082e2632c665f103f10.json) · `dap:2022-2035:v1:pdf:0241:region:009`
+- [4.6.6.1 নির্দেশনা](../records/72/7205b7befd39027575a699ff268b3ccaf8ae34938f9463ebc02f26cf94b16d6c.json) · `dap:2022-2035:v1:pdf:0241:region:019`
+- [4.6.7 মেডিকেল বর্জ্য](../records/77/77af601b785f48a8211b93ba7bcabaab8684d7584d8102ae1153eab687a3b9ca.json) · `dap:2022-2035:v1:pdf:0242`
+- [4.6.7 মেডিকেল বর্জ্য](../records/36/36f7c63f0b66ca2c79c4549c07f4939785d281f6fee1e9d5dd7ce5bdbec8e14f.json) · `dap:2022-2035:v1:pdf:0242:region:000`
+- [4.6.7.1 নির্দেশনা](../records/77/773f6ca725b7d275c136db13882c6808d49f0c7f4827533c3be42c4cb2f1fb56.json) · `dap:2022-2035:v1:pdf:0242:region:007`
+- [4.6.8 শিল্পকারখানার বর্জ্য](../records/29/29f5b60637b06775640eb9d2bccfba1b93ec61d7d7ca764633572e6aa609847a.json) · `dap:2022-2035:v1:pdf:0242:region:019`
+- [4.6.9 বর্জ্য পরিশ�োধনের জন্য পরিবেশবান্ধব প্রযু ক্তি](../records/c8/c8c558e9a0e77c5e2bb745b90362de85d6f84fe3bd26b1b296a3b5b2c3b936fb.json) · `dap:2022-2035:v1:pdf:0243:region:011`
+- [4.7 দু র্য োগ ও নিরাপত্তা সংক্রান্ত নির্দেশনা](../records/84/84da5a6b2caba260f6a7431ea61b44b8c000b7c711e306e894eb3d06f32a198f.json) · `dap:2022-2035:v1:pdf:0243:region:021`
+- [4.7.1 দু র্য োগ প্রতির�োধ: সাধারণ নির্দেশনা](../records/17/17c4009559988748b576dbb5e599cfa2a3d1918c26e71fc99bbff64befa33ad3.json) · `dap:2022-2035:v1:pdf:0243:region:023`
+- [4.7.2 অগ্নি নিয়ন্ত্রণ ও প্রতির�োধ](../records/83/83247fe2d1f0ebe9c86a7548e6d3bd3d8a481feefbf8ca8aebe545e80833204a.json) · `dap:2022-2035:v1:pdf:0245:region:002`
+- [4.7.3 সামাজিক নিরাপত্তা ও স্বাচ্ছন্দ্য](../records/a3/a38ad73240cd9021ce35a56aa636a6184deed364f47e1a22302c16cd0c53e892.json) · `dap:2022-2035:v1:pdf:0245:region:025`
+- [5.0 এলাকা-ভিত্তিক কর্মপরিকল্পনা](../records/17/17c0b7d7edd11d04f852e318ab0aba6135dea5e2d2a40599aa92aa0f415f030d.json) · `dap:2022-2035:v1:pdf:0038`
+- [5.0 এলাকা-ভিত্তিক কর্মপরিকল্পনা](../records/a9/a9393ec772cb9f974773b9a7010898c132d619ca5e05cab2cac826a85b62b532.json) · `dap:2022-2035:v1:pdf:0038:region:000`
+- [5.1 বিদ্যালয় কেন্দ্রিক মহল্লা কর্মপরিকল্পনা](../records/c7/c7814e77a940c7cb0ad88586aeff9418cb48af8a873e6708aa9bc13aac12df0a.json) · `dap:2022-2035:v1:pdf:0252`
+- [5.1 বিদ্যালয় কেন্দ্রিক মহল্লা কর্মপরিকল্পনা](../records/a2/a2fb2d311fd20567267158f3c69497ae34f45138e97967f4c32f0b017133bc1f.json) · `dap:2022-2035:v1:pdf:0252:region:000`
+- [5.1.1 সূ চনা](../records/8c/8c3bd70042e0b1e27b363fe7e8857676f4fa552bf822b443683bc790d68d7c84.json) · `dap:2022-2035:v1:pdf:0252:region:001`
+- [5.1.2 কার্যপদ্ধতি](../records/54/5437032ef9fb036f64b8e945dc6fbe0e1ae6c5d6bbf5854b479ff505b04af390.json) · `dap:2022-2035:v1:pdf:0252:region:003`
+- [5.1.3 এলাকা নির্বাচন](../records/41/41dd637ab03742e47e86491b65f347535781f6fb72c04382f3b8a3a89fdf487a.json) · `dap:2022-2035:v1:pdf:0253`
+- [5.1.3 এলাকা নির্বাচন](../records/4e/4ea63b80786b3ffd4e8141eee719e50b5890aef4061610934105fe52d0edb667.json) · `dap:2022-2035:v1:pdf:0253:region:000`
+- [5.1.4 উপাত্ত সংগ্রহ](../records/b6/b69e26f7bc84f96a6cdd5e52d21bfaa181730a5912b0022265113e2b8deb87f5.json) · `dap:2022-2035:v1:pdf:0253:region:003`
+- [5.1.4.1 ভ�ৌত জরিপ](../records/b6/b6bd8856764d07ffd465d69ce8838bb2d741c8ee2bc7bf9ac2ccc92d510c5d08.json) · `dap:2022-2035:v1:pdf:0253:region:004`
+- [5.1.4.2 কর্মশালা](../records/36/3696f14010c08a5a2d177d2d7e4af181f79900c16c237862db8f7199a3ac8017.json) · `dap:2022-2035:v1:pdf:0255`
+- [5.1.4.2 কর্মশালা](../records/68/688e2c3461ef3630bd5c2b26b59452d7b5c47f55b4b1a4de9059ce484a8415c7.json) · `dap:2022-2035:v1:pdf:0255:region:000`
+- [5.1.5 উচ্চ অগ্রাধিকারসম্পন্ন খাত](../records/8a/8a0a89d4de79cefd54746d3537afe142c94bc60a3ac12e9dd0204d7baf1bb33e.json) · `dap:2022-2035:v1:pdf:0255:region:004`
+- [5.1.5.1 শিক্ষা খাতে প্রস্তাব](../records/41/4104a17f896361065e39b2d462ec870e599f49b5d197ecd43af1c05c148d54ae.json) · `dap:2022-2035:v1:pdf:0255:region:006`
+- [5.1.5.2 চিকিৎসা খাতে প্রস্তাব](../records/22/223dbafac5555eab9944c02a2c7f409582a78cbde16fb14fe76e8443e44c6751.json) · `dap:2022-2035:v1:pdf:0260`
+- [5.1.5.2 চিকিৎসা খাতে প্রস্তাব](../records/7d/7d8e9953fc71798ce9ded34b7a57318259e50a1265d2460106c0c3c6186bda38.json) · `dap:2022-2035:v1:pdf:0260:region:000`
+- [5.1.5.3 স্থানীয় রাস্তার প্রস্তাব](../records/cf/cf41e6884a9edcf519e42f53e7374b7fded7d0a445cfe4c7f24fab80c576dc2e.json) · `dap:2022-2035:v1:pdf:0262`
+- [5.1.5.3 স্থানীয় রাস্তার প্রস্তাব](../records/fb/fbf82ca7a86ffe3a1806dafcf180d0c395a02fb79906c2f76019511f3649c5b0.json) · `dap:2022-2035:v1:pdf:0262:region:000`
+- [5.1.5.4 বর্জ্য ব্যবস্থাপনা](../records/ca/cad333b176147f01d254740e096aef32d4882146525edef7247ff18beafe84ac.json) · `dap:2022-2035:v1:pdf:0264`

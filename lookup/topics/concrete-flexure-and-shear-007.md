@@ -1,0 +1,34 @@
+# concrete-flexure-and-shear
+
+- [Transfer of Moments to Columns](../records/a2/a2750b25de13ad0bd580b68fb26d86ba05cc3cb458d24b066361c665a7b610d8.json) · `bnbc:2020:p06:chapter:6:clause:6.4.9`
+- [Transverse torsional reinforcement shall be anchored by one of the](../records/45/45a7f6ec43caed1a3d709ef16d9856b9ae1ab05aae6bdae58c86521706b40d2b.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.4.2`
+- [Types of shear reinforcement](../records/63/635b3a754b733dca47caa61550a9f578fd7fcf3c5e880ae2f7b85dc1ddd3c831.json) · `bnbc:2020:p06:chapter:6:clause:6.4.3.1`
+- [V s shall not be taken greater than 0.66 fc dwd.](../records/7e/7e7245f015619e0610a1da9f1247b1acab738aa2f9df9a234dbadce71c8aed31.json) · `bnbc:2020:p06:chapter:6:clause:6.4.3.6.9`
+- [V shall not be taken greater than. 0.5 fbd](../records/fb/fb07c512fc371384b45f19e1dec881de885474d1ff36fdb1e2c878fc8ec2ff5f.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.3.2`
+- [V shall not be taken larger than 0.33 fb d on the critical section](../records/6c/6c593210bd9a0c3274c009308a4471a3b6dfb3745b9c9b2f5ec8335df9bea096.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.4.8`
+- [Vertical Shear Strength](../records/fc/fced6566d122a01674db639928efdb9e16794dc3d90c5c72fbdf2949034fa45d.json) · `bnbc:2020:p06:chapter:6:clause:6.12.4`
+- [When flanges of T-beam construction are in tension, part of the flexural](../records/ba/ba0b5d87e65309df0236023554e51c3b90ee2d3ef27ca1c12fa1b04bc0341699.json) · `bnbc:2020:p06:chapter:6:clause:6.3.6.6`
+- [When flexural tension controls the out-of-plane design of a wall, the](../records/fb/fba77905fccef85d1558ca465ea3c5538bae9f7badca07e5d4d1d9371fd95bef.json) · `bnbc:2020:p06:chapter:6:clause:6.6.8.1`
+- [When primary flexural reinforcement in a slab that is considered as a](../records/de/dee5f533b31315472b79ca10dbae86886d2522289b51169184ac9b5f26e111f2.json) · `bnbc:2020:p06:chapter:6:clause:6.1.13.5`
+- [When shear is transferred between as-rolled steel and concrete using](../records/5e/5ee8194d616286da99c092874c376faee3a3f05cc47a1e11f64933f426170026.json) · `bnbc:2020:p06:chapter:6:clause:6.4.5.10`
+- [When shear reinforcement consisting of structural steel I- or channel-](../records/f6/f6194bb1bda2e1274b5d9865764b8e9a52eb55c5f0c0d5f26a39ff5655546349.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.7.3`
+- [When unbalanced moments are considered, the shearhead must have](../records/95/95e011acfca20f9f8a357925cefd82ca7889c96bffbcaa699747a9f0925398ae.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.4.10`
+- [Where circular ties, hoops, or spirals are used as shear reinforcement,](../records/d0/d04ec28e22f3032644aa2acc677178585714ed93f5fe7ecae2c75016cd790fa3.json) · `bnbc:2020:p06:chapter:6:clause:6.4.3.6.3`
+- [Where inclined stirrups are used as shear reinforcement,](../records/01/019131c6ab9820082dc5c52108bbc742a436dc450a4a2d84faf2b7a514f9da80.json) · `bnbc:2020:p06:chapter:6:clause:6.4.3.6.4`
+- [Where is less than , reinforcement shall be provided in accordance](../records/c7/c76037ad720bbaad5e119c12801931d9c3c8d0fc8b01a35a731c69ed2310a36b.json) · `bnbc:2020:p06:chapter:6:clause:6.4.8.8`
+- [Where more than one type of shear reinforcement is used to reinforce](../records/14/14f8c78d39498e9f1aed263e464f46aa92163d6ad14d8cbedcb82229affe26eb.json) · `bnbc:2020:p06:chapter:6:clause:6.4.3.6.8`
+- [Where shear reinforcement consists of a series of parallel bent-up bars](../records/e9/e995101c06bc0cb5a0bd9164b0ef4d6d9e84991b0786d07fe9e853bfb6301462.json) · `bnbc:2020:p06:chapter:6:clause:6.4.3.6.6`
+- [Where shear reinforcement consists of a single bar or a single group of](../records/ea/eaba398745c77d95e5661a3193fd40e769263116d05539447e58110116137a3a.json) · `bnbc:2020:p06:chapter:6:clause:6.4.3.6.5`
+- [Where shear reinforcement is required by Sec 6.4.3.5.1 or for strength](../records/ca/ca5ede0592ee980048c9879c9b77b9c73a2c5169093f41b68bd8e0cb2501038a.json) · `bnbc:2020:p06:chapter:6:clause:6.4.3.5.3`
+- [Where shear reinforcement perpendicular to axis of member is used,](../records/7a/7abbad7fe6c4fe0f7490c91a292e323c42b69e44af9443ab025f38af1195032e.json) · `bnbc:2020:p06:chapter:6:clause:6.4.3.6.2`
+- [Where shear-friction reinforcement is inclined to the shear plane, such](../records/cd/cdff20970aa1243fd9067e671d7cef16afb13d7ed0b2bd6bbe4187c691c14496.json) · `bnbc:2020:p06:chapter:6:clause:6.4.5.4.2`
+- [Where shear-friction reinforcement is perpendicular to the shear plane,](../records/4f/4f3c1b62c9c81b1a654f3ece756e958e9c72de5b192e8f7f77d777b134907e57.json) · `bnbc:2020:p06:chapter:6:clause:6.4.5.4.1`
+- [Where T exceeds the threshold torsion, design of the cross section](../records/f5/f5067b05c9875d3fa8694093ec6b90aa543e09385d78729a39c709a0b640f4f6.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.3.5`
+- [Where ties are provided to transfer horizontal shear, tie area shall](../records/2e/2e081dbf1c9c570bb64ecff609a7bcf78c18d092f983e77db1d5d0bedc663f0e.json) · `bnbc:2020:p06:chapter:6:clause:6.12.6.1`
+- [Where ties provided to resist horizontal shear are designed to](../records/75/7583d17be21b305d05f510cb9a984d5a22d4151c293a1b082e72bc69cae3d3a2.json) · `bnbc:2020:p06:chapter:6:clause:6.12.5.4.1`
+- [Where torsional reinforcement is required by Sec 6.4.4.5.1, the](../records/b3/b38271ea64f34021796060d983001b786dc32abecf1a5ffbe83f01ad9e379b10.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.5.2`
+- [Where torsional reinforcement is required by Sec 6.4.4.5.1, the](../records/90/901e2ad90cb5a5f6dcfd8ea92241172b4d3d5054f06b40409074e577a19e9cdb.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.5.3`
+- [Where V exceeds V , horizontal shear reinforcement shall be](../records/1a/1af498be30fc46eec4c31f409cefdd2842557becdececef1d202206de0c7eec5.json) · `bnbc:2020:p06:chapter:6:clause:6.4.8.9.1`
+- [Where V exceeds V , shear reinforcement shall be provided to](../records/6f/6f7dd1eaad754ffd540b49bfcb9ce15cede2484fa51650b946d2475173ac4879.json) · `bnbc:2020:p06:chapter:6:clause:6.4.3.6.1`
+- [Where, V exceeds 0.33 fb d maximum spacing given in Sections](../records/7a/7a0949dfa2cb35a8451475792ac2b22dc988acd65dd77204dcc6dcdfc97b03d3.json) · `bnbc:2020:p06:chapter:6:clause:6.4.3.4.3`
+- [Width of slab effective as a T-beam flange shall not exceed one-quarter](../records/6b/6b5b254c0053249cf200a3d71a0312c0ed104fa9170eb3ad32216a1f9abc1d76.json) · `bnbc:2020:p06:chapter:6:clause:6.1.13.2`

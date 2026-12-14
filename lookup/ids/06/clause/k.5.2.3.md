@@ -1,0 +1,1 @@
+- [If anchors are located less than from three or more edges, the value of](../../../records/da/da81db8c6e0e82cf6429b37116d5a3836bb6c088368dd5db67e7daa33bf63e65.json) · PDF 1275

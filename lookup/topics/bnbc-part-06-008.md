@@ -1,0 +1,42 @@
+# bnbc-part-06
+
+- [SPT Hammer Efficiencies › Donut · Cathead + 2 turns](../records/5e/5e98d291ed67f833f43259b8a4c5408f9dd934656f4ffaad0decaccc908d2fdd.json) · `bnbc:2020:p06:table:6.D.4:at:pdf-1161-line-0035-char-0000:source-row:003`
+- [SPT Hammer Efficiencies › Donut · Hand dropped](../records/8d/8df78bb444c7d70191cf6310a4d701fe879764ef2df5c73c0da83caeb91979a1.json) · `bnbc:2020:p06:table:6.D.4:at:pdf-1161-line-0035-char-0000:source-row:002`
+- [SPT Hammer Efficiencies › Drop/Pin · Hand dropped](../records/64/6492a88adbfe00e8f9e33ec103741a3e26ad7d43ef5d2bb9a298997bb11defef.json) · `bnbc:2020:p06:table:6.D.4:at:pdf-1161-line-0035-char-0000:source-row:005`
+- [SPT Hammer Efficiencies › Safety · Cathead + 2 turns](../records/e3/e3a375f500724d948e7487bcfc7e82007b8f8f83bf9afaa368358fe6232a1bbb.json) · `bnbc:2020:p06:table:6.D.4:at:pdf-1161-line-0035-char-0000:source-row:004`
+- [SPT overburden-normalized value and printed operator](../records/3b/3b427a4eb66c7c3c495e32de228e16e65271ed1c83868d26e16cb0ec5012d8a5.json) · `bnbc:2020:p06:equation:6.D.3:at:pdf-1163-line-0020`
+- [SPT Penetration Resistance and Cohesionless Soil Properties](../records/8c/8c7ffc2620f593e1fdec33661dccccd6595bb7a5428035aebce30956b54d2bd6.json) · `bnbc:2020:p06:table:6.D.6:at:pdf-1164-line-0041-char-0000`
+- [SPT Penetration Resistance and Cohesionless Soil Properties › Dense](../records/e0/e0c40499dd32c2b60b1789423925a3cd73ddce7f8fa0c626e952c6b6abf1434c.json) · `bnbc:2020:p06:table:6.D.6:at:pdf-1164-line-0041-char-0000:source-row:004`
+- [SPT Penetration Resistance and Cohesionless Soil Properties › Loose](../records/1a/1af1b3e9c09d25ca1ea437159b6a544c1482a9b4f7a924077bfec91ae7c501f0.json) · `bnbc:2020:p06:table:6.D.6:at:pdf-1164-line-0041-char-0000:source-row:002`
+- [SPT Penetration Resistance and Cohesionless Soil Properties › Medium](../records/2b/2b0e3fccbd952a8d61761f4cbe66d40e683f031f507f9374f86612bd29fd5255.json) · `bnbc:2020:p06:table:6.D.6:at:pdf-1164-line-0041-char-0000:source-row:003`
+- [SPT Penetration Resistance and Cohesionless Soil Properties › Very dense](../records/ac/aca02bbca8f87513d3d6fa9aff6975aff4112f18846c1d79326e84e0a32a3998.json) · `bnbc:2020:p06:table:6.D.6:at:pdf-1164-line-0041-char-0000:source-row:005`
+- [SPT Penetration Resistance and Cohesionless Soil Properties › Very loose](../records/d8/d8a565ab80f4e0e1d6c501ed703e4274808c8ae7b9a6670d10f9451a6f42fdfe.json) · `bnbc:2020:p06:table:6.D.6:at:pdf-1164-line-0041-char-0000:source-row:001`
+- [Square-root SPT correlation for peak internal friction angle](../records/67/674f73eb9ace9b8a2a8c9ae99f6e7026ed01064b9acaefdd884162ba8d80c2c9.json) · `bnbc:2020:p06:equation:6.D.6:at:pdf-1164-line-0035`
+- [Steel shear strength for cast-in headed studs](../records/18/1875b8ca8dcb49c385c657c78da6d70a9297e2b504d3d2edc9372ae1ed5d5d10.json) · `bnbc:2020:p06:equation:6.K.19:at:pdf-1283-line-0011`
+- [Steel shear strength for headed or hooked bolts and qualifying post-installed anchors](../records/d3/d357f642064afc695b18b6bca8fd08c562ab8a455427c387faec5b453ed95004.json) · `bnbc:2020:p06:equation:6.K.20:at:pdf-1283-line-0020`
+- [Storey drift limitation](../records/7a/7a3835b7b5489322c119eb2724c2b8bf7e6a96070e74cc8a8a0fc821d89b7f9d.json) · `bnbc:2020:p06:chapter:1:clause:1.5.6.1`
+- [Storey overturning moment from lateral forces](../records/8f/8f641cdc9c9a2f798fe3a7a72202563e0614ab6701774cc18f867d72d18703bf.json) · `bnbc:2020:p06:equation:6.1.1:at:pdf-0032-line-0017`
+- [Structural Bamboo Safe Working Stresses by Species › A](../records/37/37801969a6eaba4d370b22df12a5d826f1b85fb1f3b17f2c2a3e1fecb9eebc07.json) · `bnbc:2020:p06:table:6.4.6:at:pdf-0357-line-0024-char-0000:source-section:001`
+- [Structural Bamboo Safe Working Stresses by Species › B](../records/37/37c01f1a55d5d461050412b9b3588a25333e941334321059369fffa510598252.json) · `bnbc:2020:p06:table:6.4.6:at:pdf-0357-line-0024-char-0000:source-section:002`
+- [Structural Bamboo Safe Working Stresses by Species › C](../records/4c/4cdfb22bc0303602d931d47ae95ac9cf6f78cdc13c923965641242cecee6c4f7.json) · `bnbc:2020:p06:table:6.4.6:at:pdf-0357-line-0024-char-0000:source-section:003`
+- [Strut-and-tie model of a bottle-shaped strut](../records/98/98d722bc2693ca1fd131b4185045b633d64a51e2668447e92c0cdca76f8cf6ad.json) · `bnbc:2020:p06:figure:6.I.8(b):at:pdf-1220-source-region`
+- [Strut-and-tie strength check for struts, ties and nodes](../records/29/29f7e7eaf7c19289d2b7feb76925621664027ba4caf4faed243d06ed0353ebf9.json) · `bnbc:2020:p06:equation:6.I.1:at:pdf-1221-line-0016`
+- [Subdivision of nodal zone](../records/34/3410109add349f0eab71afc939ec982da83a93385ef3c313243ad4295d454b69.json) · `bnbc:2020:p06:figure:6.I.6:at:pdf-1219-line-0002-char-0000`
+- [Table 6.D.7: Penetration Resistance and Soil Properties on the Basis of SPT (Cohesive Soil)](../records/ea/eafa412c7474005a7f9c11c9eb586e55847561e5889aa6d953dbe950d64eec7d.json) · `bnbc:2020:p06:table:6.D.7:at:pdf-1165-line-0002-char-0000`
+- [Table 6.D.7: Soil Type and q_c Value](../records/96/96e4a974e6260a7b4f7c927b15983bfecdb0f2baf6d23ed83a832d833a1425d3.json) · `bnbc:2020:p06:table:6.D.7:at:pdf-1175-line-0002-char-0000`
+- [Tension breakout eccentricity factor](../records/8e/8e40af34287709a5e0debb1aeb1f37401026d18419517ae1cee0c54e7dc1b7e6.json) · `bnbc:2020:p06:equation:6.K.9:at:pdf-1276-line-0030`
+- [Tension breakout edge factor at sufficient edge distance](../records/a5/a5dd1ccdce812bf18a12b4936147fa3c47ce17b3a128c19e5ef75dc3eeba7339.json) · `bnbc:2020:p06:equation:6.K.10:at:pdf-1277-line-0007`
+- [Tension breakout edge factor near an edge](../records/f7/f74863c8c1f4fec2481438e072811e8353138dc4bab568cba8158f97379f04ab.json) · `bnbc:2020:p06:equation:6.K.11:at:pdf-1277-line-0014`
+- [Tension splitting factor at reduced edge distance](../records/fb/fbeee6adf185286a51232811dfe528e154f83415e22664f5e924367008f5fc27.json) · `bnbc:2020:p06:equation:6.K.13:at:pdf-1279-line-0018`
+- [Tension splitting factor at sufficient edge distance](../records/2f/2fe811b5050856c12be1da0ae45fe80bcfb79befeb154deaf6870971ffb05220.json) · `bnbc:2020:p06:equation:6.K.12:at:pdf-1279-line-0010`
+- [True T-beam tensile reinforcement under working stress](../records/5d/5daf72659ee9d1fff869d37ee39258d10f7756f544365f7020949e87ce8b4978.json) · `bnbc:2020:p06:equation:6.J.6:at:pdf-1237-line-0043`
+- [Tube Sampler Characteristics](../records/28/28c867dc02818ba811440d74fd8f8a71cea8c19aa4145b82bca46de41bb85581.json) · `bnbc:2020:p06:table:6.D.1:at:pdf-1154-line-0030-char-0000`
+- [Tube Sampler Characteristics › Cutting shoe · 10% area ratio](../records/50/5081f7e499ac57001d6775d3c7eae7444879df27b1e5d1428e58d880cb9c2503.json) · `bnbc:2020:p06:table:6.D.1:at:pdf-1154-line-0030-char-0000:source-row:004`
+- [Tube Sampler Characteristics › Cutting shoe · 20% area ratio](../records/af/af96abaa258bc5915327fd059bbd06614bb48adc825f3f3d2f27627c31b0befa.json) · `bnbc:2020:p06:table:6.D.1:at:pdf-1154-line-0030-char-0000:source-row:005`
+- [Tube Sampler Characteristics › Cutting shoe · 40% area ratio](../records/5a/5ad4faa63c2804ec2a30723601a5ef6b7bd873705189f8a2cbe4c6b192b59c98.json) · `bnbc:2020:p06:table:6.D.1:at:pdf-1154-line-0030-char-0000:source-row:006`
+- [Tube Sampler Characteristics › Cutting shoe · 5% area ratio](../records/71/712216d48c1ce9fc359e764f20575db890f6e121cb18856aab911cd58bc34b67.json) · `bnbc:2020:p06:table:6.D.1:at:pdf-1154-line-0030-char-0000:source-row:003`
+- [Tube Sampler Characteristics › Cutting shoe · 80% area ratio](../records/98/9819e0c87e751548db471fc8971877067241598987b79679b089de81fbea60f4.json) · `bnbc:2020:p06:table:6.D.1:at:pdf-1154-line-0030-char-0000:source-row:007`
+- [Tube Sampler Characteristics › Leading edge · Cohesive soils](../records/1e/1e13cddd54b1104844db9924598cd8b11a70fa0dbf32d6437507f773975023cb.json) · `bnbc:2020:p06:table:6.D.1:at:pdf-1154-line-0030-char-0000:source-row:001`
+- [Tube Sampler Characteristics › Leading edge · Granular soils](../records/a3/a3bf7aac89a26fc817f635b0ecfd853422e13dc214943e352c4393acfd1deb57.json) · `bnbc:2020:p06:table:6.D.1:at:pdf-1154-line-0030-char-0000:source-row:002`
+- [Tube Sampler Characteristics › Maximum L/D · Clay sensitivity 5–30](../records/4c/4c199b71f2231a888aea60c3811df27b79521e8836f293d39a72323816a58fae.json) · `bnbc:2020:p06:table:6.D.1:at:pdf-1154-line-0030-char-0000:source-row:009`
+- [Tube Sampler Characteristics › Maximum L/D · Clay sensitivity <5](../records/37/37e85a680f61b597a54eb333bd2843edf07c8bfa4f0a3a99fa4d9d9c939181dd.json) · `bnbc:2020:p06:table:6.D.1:at:pdf-1154-line-0030-char-0000:source-row:010`

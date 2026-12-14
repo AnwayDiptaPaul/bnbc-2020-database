@@ -1,0 +1,42 @@
+# loads
+
+- [External pressure coefficients](../records/9c/9c6ec83e772517ce5c7a1c27686987c495db2004a35f513d89f3a7a1bb6ae832.json) · `bnbc:2020:p06:chapter:2:clause:2.4.10.2`
+- [Figure 3.F.12 Figure 3.F.12 Queuing space and loading from and unloading to same road](../records/ca/ca108127fc36d118114aa6053d0353396270c6a52b25b9a1cc2eee2790856bf5.json) · `bnbc:2020:p03:figure:3.F.12:at:pdf-0242-line-0011-char-0000`
+- [Figure 3.F.13 Figure 3.F.13 Queuing space and loading from and unloading to different roads](../records/42/42d1deaf9ce2db3fb294c0c8d81c55c9efa419c6ba89ee760ae26319ecfbe86c.json) · `bnbc:2020:p03:figure:3.F.13:at:pdf-0242-line-0012-char-0000`
+- [Figure 6.2.15 Figure 6.2.15 External pressure coefficients, GC for components and cladding–](../records/c7/c717593278dbf086f99dda2b8887c0ae6c82fa3635b15ffa4101178cf0677df6.json) · `bnbc:2020:p06:figure:6.2.15:at:pdf-0119-line-0019-char-0000`
+- [Figure 6.2.16 Figure 6.2.16 External pressure coefficients, GCp for components and cladding – Method 2](../records/25/2568260f77ad633e93b47fa239725992e0d06d8699e91d3dbb59394af3af5559.json) · `bnbc:2020:p06:figure:6.2.16:at:pdf-0120-line-0020-char-0000`
+- [Figure 6.2.18(b) · Net pressure coefficients for open buildings with pitched free roofs](../records/c8/c8c0face0361617bb88d3f0465afba6a0746cc3dd88b4f649f6d8df0ea9354bf.json) · `bnbc:2020:p06:figure:6.2.18(b):at:pdf-0123-line-0039-char-0000`
+- [Figure 6.2.19(a) Figure 6.2.19(a) Net pressure coefficient, CN for components and cladding (0.25< h/L < 1.0)](../records/19/19ae789dbda68b7f9f0093c60273dff9c63b0f0c85b63845705f0d27535ae41b.json) · `bnbc:2020:p06:figure:6.2.19(a):at:pdf-0126-line-0040-char-0000`
+- [Figure 6.2.19(b) Figure 6.2.19(b) Net pressure coefficientC, N for components and cladding (0.25<h /L < 1.0)](../records/b5/b59f3598a47f6fac4ca7d057d69dc34e5f596183a1dfc72f4fc902fde97522d7.json) · `bnbc:2020:p06:figure:6.2.19(b):at:pdf-0127-line-0037-char-0000`
+- [Figure 6.2.19(c) Figure 6.2.19(c) Net pressure coefficient, CN for components and cladding (0.25< h/L < 1.0)](../records/ed/ed3bd31327e2a97df3d2d1b3c87fa813d808fe9bbba2a197f0ab9db406896e38.json) · `bnbc:2020:p06:figure:6.2.19(c):at:pdf-0128-line-0038-char-0000`
+- [Figure 6.2.33(b) Figure 6.2.33(b).](../records/1a/1a2ecd86544b94c453dcc087f5c248ffd6622d9b15864f746015e0c491ce0fca.json) · `bnbc:2020:p06:figure:6.2.33(b):at:pdf-0214-line-0011-char-0000`
+- [figure · bnbc:2020:p06:figure:6.2.2](../records/35/3588640ba453a5a9bd973ea3d0bfa99fb00684fe2b62d89be251e825661fb635.json) · `graphics:bnbc:2020:p06:figure:6.2.2`
+- [figure · bnbc:2020:p06:figure:6.2.20](../records/66/66cc60eb8dbc7f545b931a4355a1c1e4b87505ac7897d4e594e296796228fc49.json) · `graphics:bnbc:2020:p06:figure:6.2.20`
+- [figure · bnbc:2020:p06:figure:6.2.27](../records/e1/e12fcfb843fe14ee876c675971b2c49a429c8859b8a42385ddb4ea2cfd1ccf99.json) · `graphics:bnbc:2020:p06:figure:6.2.27`
+- [figure · bnbc:2020:p06:figure:6.2.4](../records/b3/b3bd98d68bd34e6b8433930303503858454987551a3bc75b76f3cb4f951d94f8.json) · `graphics:bnbc:2020:p06:figure:6.2.4`
+- [Flat, pitched, and curved roofs.](../records/c4/c486e0bd81e2b7b7c1317779e3bf1afc644e1e5f7e351b18db05541c90c98892.json) · `bnbc:2020:p06:chapter:2:clause:2.3.14.1`
+- [Flexible or dynamically sensitive structures](../records/a8/a8f78bf5749206b322c5f0d819e36f992d4d4da4dc9b2175283a1727eb1993a7.json) · `bnbc:2020:p06:chapter:2:clause:2.4.8.2`
+- [Force coefficients](../records/70/7076287ebc227bd915a282ccdb4f718075a00443b4d126048ddc10ef93a660b5.json) · `bnbc:2020:p06:chapter:2:clause:2.4.10.3`
+- [General](../records/3e/3e6c5f53fdb74716eb57cf009333e917ed61d1d1c4283c805af986bfb9c320ac.json) · `bnbc:2020:p06:chapter:2:clause:2.2.1`
+- [General](../records/55/55ba79784c676f77672919978c7c24c5eabfe158127d2a06c7531b3f9d2fbf69.json) · `bnbc:2020:p06:chapter:2:clause:2.3.1`
+- [General](../records/56/56a97cd9c6ff22a39454ebfdcee60fc103b6fecb9d272c9a9bc3b19e356f781c.json) · `bnbc:2020:p06:chapter:2:clause:2.3.13.1`
+- [General](../records/a1/a1d58d143225e0e7931bc8aaa077f80820cb89d3e2a092d464b5291af740175d.json) · `bnbc:2020:p06:chapter:2:clause:2.4.1`
+- [General](../records/26/265467969189786b79804fe5d5bdbf4d52fcd7f47a6e3d59ab9697017e0593eb.json) · `bnbc:2020:p06:chapter:2:clause:2.4.11.1`
+- [General](../records/74/74d76bc72db088943aafc1996ceb22caffca1561f3c0dd19153ebd1b9bb194f6.json) · `bnbc:2020:p06:chapter:2:clause:2.4.12.1`
+- [General](../records/1c/1ceb44e8cb21464b85ecada91a21820d8ce49cd8e7cc03b46d686965f6fb24a1.json) · `bnbc:2020:p06:chapter:2:clause:2.4.9.1`
+- [General](../records/e5/e59cdd36189717d70a4b9852783ab86a82e5e7371d24f435cad6e9ffe3d60c3b.json) · `bnbc:2020:p06:chapter:2:clause:2.5.1`
+- [General](../records/f3/f35c27f58c7e0b673347705771293e04b47825a04ab77c59e850b424dcf13b25.json) · `bnbc:2020:p06:chapter:2:clause:2.6.1`
+- [General](../records/f6/f61a7dccdb07be77d40dbc71f48e09f3da8c181e277f0804c569edec6ea62d87.json) · `bnbc:2020:p06:chapter:2:clause:2.7.1`
+- [General principles](../records/38/3871c308eada3363574cdbe3738f962537ba981e331da420944d89b10b019145.json) · `bnbc:2020:p06:chapter:2:clause:2.5.2.1`
+- [General requirements for isolation system](../records/91/91525734619ea951fdd182c7baf6e0a6d508dd3c3557c64d1f1bc6f50d41366e.json) · `bnbc:2020:p06:chapter:2:clause:2.5.16.1`
+- [Gravity Loads: For building frames with reasonably regular outline, not](../records/10/10d7df2b0fd607b72e1ddc0d5c1b8124fe2fe4930309ed9d59c67cf13e1e4897.json) · `bnbc:2020:p06:appendix:J:clause:J.7.5.1`
+- [Ground motion (LTHA)](../records/35/358eba3dfa81a0772cb6e4ad274f57f73e96d774985b40dc9f5577ac8fad7149.json) · `bnbc:2020:p06:chapter:2:clause:2.5.10.2`
+- [Ground motion (NTHA)](../records/2e/2ee1b44e1a8ffe6cafe125e231e78055329cdb05de2589e85032e2e760332f42.json) · `bnbc:2020:p06:chapter:2:clause:2.5.11.2`
+- [Gust Effect Factor](../records/e4/e49cb70a598fc10da1a6a63bece4706fde758f44916df5970115a8062d9e98ae.json) · `bnbc:2020:p06:chapter:2:clause:2.4.8`
+- [Heavy live loads](../records/80/808b30d77b8ca6a7ee46e1cebccf373699d5239de33148ea4c9f61ae688c6a68.json) · `bnbc:2020:p06:chapter:2:clause:2.3.13.2`
+- [Horizontal torsional moments](../records/5d/5d0692edc7dc7a1bd7746b740a19c509fdea4c1aa841bd677c417ce5810a38d6.json) · `bnbc:2020:p06:chapter:2:clause:2.5.7.6`
+- [Hospitals](../records/66/66e303d5b2d1fbaf8a6816cc40f26c80579d0684e7fdde81988f3b650722270c.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:group:r032`
+- [Hotels and multifamily houses](../records/0e/0e274fa285c6085bd735b768df032b8e226799a0ef7d475d49da3ec46fec8cd0.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:group:r062`
+- [Hydrodynamic loads](../records/ca/cacc6618da3e7e58175d09aa1ed02cba012d9dd1edd0b278e9212991d3901641.json) · `bnbc:2020:p06:chapter:2:clause:2.6.3.2.2`
+- [Hydrostatic Loads](../records/91/9114ece2f2420042ccedd376afb09b490c51e02a75d4294c0544904cf2c7b21c.json) · `bnbc:2020:p06:chapter:2:clause:2.6.3.2.1`
+- [Impact and Dynamic Loads](../records/52/52af55cfa884ff5467165190eedd8143988cd295a0e6640e0484686d4ff08514.json) · `bnbc:2020:p06:chapter:2:clause:2.3.12`

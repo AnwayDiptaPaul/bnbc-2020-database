@@ -1,0 +1,42 @@
+# bnbc-part-04
+
+- [Occupancy E: Business](../records/91/918b9159c28f1b57a5ad81c7b6b3514766ff1b01b2bed15cf57e69b39c98ea1c.json) · `bnbc:2020:p04:chapter:2:clause:2.12.5`
+- [Occupancy E: Business](../records/6b/6b9c1f6f8cc056651b2318cc55b764eccc3c18c23357878bb57cd2832ea3807b.json) · `bnbc:2020:p04:chapter:5:clause:5.7`
+- [Occupancy F1: Small Shops and Markets](../records/3b/3b7eb5a480d4971de07648a0e4660d770840faaecefd5355bc3ac4871fc2dde7.json) · `bnbc:2020:p04:chapter:5:clause:5.8.1`
+- [Occupancy F2: Large Shops and Markets](../records/83/83241cb11e329ea46fb853deff8079fc7583b0e7a5533fd8db0a4b039178107e.json) · `bnbc:2020:p04:chapter:5:clause:5.8.2`
+- [Occupancy F3: Petrol and CNG Stations](../records/9b/9bd2b50839867e58505d22854288aee448f04e518dc0ffcba7a7029ef751161c.json) · `bnbc:2020:p04:chapter:5:clause:5.8.3`
+- [Occupancy F: Mercantile](../records/a9/a9b828a2c0e0fef57f5bad56e2282e6a605b55f9dc8591774936c59a71c8c7a3.json) · `bnbc:2020:p04:chapter:2:clause:2.12.6`
+- [Occupancy F: Mercantile](../records/cb/cb4457158d53e38f5785bb611e417d0508170b8f27077801b8b01717b5e490bf.json) · `bnbc:2020:p04:chapter:5:clause:5.8`
+- [Occupancy G1: Low Hazard Industries](../records/81/81f95d4f441b08a14eb4a77f44f458c25e998e503501ac99073125af97e11fd2.json) · `bnbc:2020:p04:chapter:5:clause:5.9.1`
+- [Occupancy G2: Moderate Hazard Industries](../records/b8/b8f94ae4e0f055013f8fd570122bb99e4d546ad79ee81db94b0b3987bf857741.json) · `bnbc:2020:p04:chapter:5:clause:5.9.2`
+- [Occupancy G: Industrial](../records/8a/8a81b2e34817ebbf4b9a1aa5557fc4ba8485ecf7e081d0969761997eec35ff6a.json) · `bnbc:2020:p04:chapter:2:clause:2.12.7`
+- [Occupancy G: Industrial](../records/df/df21b9c4357f0a72b4edb8b4869c2d222ecb6e8534083621e96c1a43b6cb5429.json) · `bnbc:2020:p04:chapter:5:clause:5.9`
+- [Occupancy H: Storage](../records/1f/1fb6a8ea2be631d0015146d90a5873e862dd8e0d5de03647c2d1f2d6e889c7f9.json) · `bnbc:2020:p04:chapter:2:clause:2.12.8`
+- [Occupancy H: Storage](../records/38/386dfc7c1883a7b3ae0fa2d9e35e6982ae51a173b3660914f47249dcc21b5a8e.json) · `bnbc:2020:p04:chapter:5:clause:5.10`
+- [Occupancy I1: Large Assembly with Fixed Seats](../records/8c/8c43e22e3a908853ee1342db93457c64c739eca8b176d45eb107d1e85a72164a.json) · `bnbc:2020:p04:chapter:5:clause:5.11.1`
+- [Occupancy I2: Small Assembly with Fixed Seats](../records/bd/bd450dd8047605eaaec3575df72d33bec6be3a9d53d1f7c378d3ab3c8750c865.json) · `bnbc:2020:p04:chapter:5:clause:5.11.2`
+- [Occupancy I3: Large Assembly without Fixed Seats](../records/ba/bab3f55b7917e643c903aa07ce1fb1d34f64d7e29f1518467550e6d9902982cc.json) · `bnbc:2020:p04:chapter:5:clause:5.11.3`
+- [Occupancy I4: Small Assembly without Fixed Seats](../records/b7/b73177806320d845d7e43d68f0840855141911116e0a7b74d0682877b6a07a8e.json) · `bnbc:2020:p04:chapter:5:clause:5.11.4`
+- [Occupancy I5: Sports Facilities](../records/fa/fa576f191e1ecf1502ad53cf3ec35f065e5516d1fd69f27beea30f4c684111ac.json) · `bnbc:2020:p04:chapter:5:clause:5.11.5`
+- [Occupancy I: Assembly](../records/c0/c0a70f2387d86b0a48a3ed8082070255ff534da6fe47a49e8366d2a349190666.json) · `bnbc:2020:p04:chapter:2:clause:2.12.9`
+- [Occupancy I: Assembly](../records/b0/b00d83bff992d244a0107991933862826e7be0cc839fffa180c6b376d0a5e7f5.json) · `bnbc:2020:p04:chapter:5:clause:5.11`
+- [Occupancy J: Hazardous](../records/61/617428e165b3f83221f771cc3479715550c70101f128950149b9430059014114.json) · `bnbc:2020:p04:chapter:2:clause:2.12.10`
+- [Occupancy J: Hazardous](../records/a2/a2be4bb8e9523ef19425a7cd5ca5f4f1f6ffaceb2b5a088d129a1cde681da744.json) · `bnbc:2020:p04:chapter:5:clause:5.12`
+- [Occupancy K: Garage](../records/de/de6c1a0e3a3b31dc0f67bfef944ddde06fcd32f2fa873fbabedf196b209170e2.json) · `bnbc:2020:p04:chapter:2:clause:2.12.11`
+- [Occupancy K: Garages](../records/82/82855eddafd53cbaf5d13156a6dbacfe341b74d4f609592fecf2da6d3e73efcd.json) · `bnbc:2020:p04:chapter:5:clause:5.13`
+- [Occupancy L: Utilities](../records/40/400b6ce3acb8e87fa9d9b0b066439d49c66f1fd30e5e7e5abc15ed5eaf5106b4.json) · `bnbc:2020:p04:chapter:5:clause:5.14`
+- [Occupancy L: Utility](../records/25/252cae640f2ba69016ff0782bfe80cd0f9180e0ed0299f217aa5720012eaf2a6.json) · `bnbc:2020:p04:chapter:2:clause:2.12.12`
+- [Occupancy M: Miscellaneous](../records/a2/a2cb1081ba2cec624e3f1c9f90e28fdd2e0ef1dfbfa97c3916d34f54a57291a6.json) · `bnbc:2020:p04:chapter:5:clause:5.15`
+- [Occupancy M: Miscellaneous Buildings](../records/43/434d92414f15443c7fe376ab5a9b7ae88557373b148619bb0ad58a1df220864f.json) · `bnbc:2020:p04:chapter:2:clause:2.12.13`
+- [Openings In Separation Wall](../records/5b/5b4886fab939f09e2c6da0f489d904e3e2b16a71eb7279346902e54c88510446.json) · `bnbc:2020:p04:chapter:2:clause:2.5`
+- [Openings In Separation Wall (a) · (a) The openings in occupancy separation wall shall conform to the provisions](../records/7b/7b084aa5f46c020f0abff6d0b7212eccbf83557c54d3b89758af1728fc9b2741.json) · `bnbc:2020:p04:chapter:2:clause:2.5:marker:a:pdf-0014-line-0007`
+- [Optical smoke detectors](../records/ee/ee7a0031f45944ec8c7d40f690b33730ac903081000e1d294fa2bddce7f2a26e.json) · `bnbc:2020:p04:appendix:C:clause:C.2.4.1`
+- [Placed at the top or bottom, the hinged or projected movable sash shall be](../records/88/88b76ffe850056d2791417c915fc8a54dd3c0c29cdf81adfc5b880932d84561e.json) · `bnbc:2020:p04:appendix:B:clause:B.3.15`
+- [Purpose of the plan is to delineate details of systematic safe and orderly](../records/22/2229920121cae33e86901b47863ed89f85772a4f4c369bd19cb8a28531e16a45.json) · `bnbc:2020:p04:appendix:A:clause:A.6.4`
+- [Ramp is a sloping surface steeper than 1 in 20 but not steeper than 1 in 8 used by](../records/13/13b4e61841d2cf2fc405a4bc01a48c86ea7f23005f014a1644988651d770a804.json) · `bnbc:2020:p04:chapter:3:clause:3.11.1`
+- [Ramps](../records/9d/9d4c208768b17978da5e2e5a518ee403918dc1371e1909dcfa1f0ea0945af2fd.json) · `bnbc:2020:p04:chapter:3:clause:3.11`
+- [Ramps shall be straight, in case of changes in the travel direction that shall be](../records/e3/e3bf09b59405e0c2b794509f389c639f8fda1b5774eef1b8c1947fbf786e83db.json) · `bnbc:2020:p04:chapter:3:clause:3.11.5`
+- [Rate of Rise Heat Detectors](../records/a7/a7a0ae7f3d6036247d57a7ec195c920123d5eb50e1c850540a4ae27de38d0578.json) · `bnbc:2020:p04:appendix:C:clause:C.2.3`
+- [Related Appendix](../records/e7/e70f8182d5c259e3fbde8cbbee2fc697880109b9e8fccc9598e9d0c3e04e042a.json) · `bnbc:2020:p04:chapter:1:clause:1.6`
+- [RELATED APPENDIX](../records/24/242023b7ac57a86d70d2c10e9f3325ce5d4ad7abaf0c48ff7f0998cfe5579fdd.json) · `bnbc:2020:p04:chapter:2:clause:2.13`
+- [Related Appendix](../records/88/88ec257dee05875d8a455906894719a640f005016b44de2b5af7a6e7ac1c93ac.json) · `bnbc:2020:p04:chapter:4:clause:4.7`

@@ -1,0 +1,223 @@
+{
+  "bbox": [
+    444.24326,
+    155.8617,
+    485.95639,
+    165.8217
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 6,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.301:at:pdf-0986-line-0006",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.301",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.301",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 986,
+  "raw_line_sha256": "8fdff3a5c63d3f9e5fb927ff5548a00af38daf2b95f381336ad1d183bfc77264",
+  "raw_page": "raw/part-06/page-0986.json",
+  "raw_page_sha256": "b7fbd32004c8f507f5e71af9a891738eb94dbb923ec39b098954804a5d34ee68",
+  "raw_text": "(6.10.301)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        100.5414,
+        486.19986,
+        110.5017
+      ],
+      "line": 2,
+      "text": "(4) For FR moment connections, the required shear strength, or , as appropriate, of"
+    },
+    {
+      "bbox": [
+        143.99365,
+        111.9504,
+        485.90132,
+        125.2617
+      ],
+      "line": 3,
+      "text": "the connection shall be determined using the following q R u(cid:24)antit R y(cid:26) for the earthquake"
+    },
+    {
+      "bbox": [
+        143.99271,
+        130.1817,
+        198.7234,
+        140.1417
+      ],
+      "line": 4,
+      "text": "load effect :"
+    },
+    {
+      "bbox": [
+        189.00003,
+        141.5907,
+        195.58749,
+        152.1507
+      ],
+      "line": 5,
+      "text": "(cid:31)"
+    },
+    {
+      "bbox": [
+        444.24326,
+        155.8617,
+        485.95639,
+        165.8217
+      ],
+      "line": 6,
+      "text": "(6.10.301)"
+    },
+    {
+      "bbox": [
+        227.99991,
+        167.4339,
+        323.04693,
+        178.5939
+      ],
+      "line": 7,
+      "text": "(cid:31) = 2Ã1.1J%(cid:23)(cid:14)Ä/=(cid:2)"
+    },
+    {
+      "bbox": [
+        125.99414,
+        184.1817,
+        485.96503,
+        194.1417
+      ],
+      "line": 8,
+      "text": "Where this is used in ASD load combinations that are additive with other transient loads"
+    },
+    {
+      "bbox": [
+        171.60033,
+        195.5907,
+        178.18779,
+        206.1507
+      ],
+      "line": 9,
+      "text": "(cid:31)"
+    },
+    {
+      "bbox": [
+        125.99913,
+        198.9416,
+        486.07949,
+        208.9017
+      ],
+      "line": 10,
+      "text": "and that are based on Chapter 2 Part 6, the 0.75 combination factor for transient loads"
+    },
+    {
+      "bbox": [
+        125.99896,
+        213.7016,
+        226.28505,
+        223.6616
+      ],
+      "line": 11,
+      "text": "shall not be applied to ."
+    },
+    {
+      "bbox": [
+        216.84003,
+        225.1106,
+        223.42749,
+        235.6706
+      ],
+      "line": 12,
+      "text": "(cid:31)"
+    },
+    {
+      "bbox": [
+        125.99696,
+        234.5816,
+        486.0847,
+        244.5416
+      ],
+      "line": 13,
+      "text": "Alternatively, a lesser value of or is permitted if justified by analysis. The required"
+    },
+    {
+      "bbox": [
+        125.99635,
+        245.9906,
+        485.98732,
+        259.3016
+      ],
+      "line": 14,
+      "text": "shear strength need not exceed t R h(cid:24)e she R a(cid:26)r resulting from the application of appropriate load"
+    },
+    {
+      "bbox": [
+        125.99635,
+        264.1016,
+        364.06203,
+        274.0616
+      ],
+      "line": 15,
+      "text": "combinations in the Code using the amplified seismic load."
+    },
+    {
+      "bbox": [
+        125.99635,
+        284.9816,
+        355.84418,
+        294.9416
+      ],
+      "line": 16,
+      "text": "10.20.11.2.2 Requirements for PR moment connections"
+    },
+    {
+      "bbox": [
+        125.99635,
+        305.7416,
+        447.40894,
+        315.7016
+      ],
+      "line": 17,
+      "text": "PR moment connections are permitted when the following requirements are met:"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0986-l0006-28e45c35f093.png",
+    "pdf_page": 986,
+    "pixel_bbox": [
+      367,
+      395,
+      1506,
+      546
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "1d6dd37e7e3250d5006b5a6078cfe440c8db41b4f8a78c4e20f0ff37201fb1b5",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    131.8617,
+    501.84,
+    181.8217
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.20.11.2.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

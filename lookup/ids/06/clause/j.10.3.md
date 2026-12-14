@@ -1,0 +1,1 @@
+- [Footings (combined or isolated), mats or pile caps shall be designed to resist t](../../../records/1a/1a8adf6da03683a39e2ce32dd6f880c6a521599cba543594dc0017db3a06b524.json) · PDF 1254

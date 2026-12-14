@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    208.68051,
+    410.8616,
+    403.11433,
+    420.8216
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 10,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.25:at:pdf-0210-line-0010-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.25",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.25",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 210,
+  "raw_line_sha256": "ba70c5a8cb49371a7a1e8088cefd075729dd0e6b792f654cee7e3c1143e5f770",
+  "raw_page": "raw/part-03/page-0210.json",
+  "raw_page_sha256": "1161af99260595f74ebd9736d03cd57051e101a762dbba66cc6e1eb37a2cb261",
+  "raw_text": "Figure 3.D.25 Details of accessible wash basin",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0210-l0010-3deb0637fb0c.png",
+    "pdf_page": 210,
+    "pixel_bbox": [
+      395,
+      637,
+      1440,
+      1263
+    ],
+    "pixels": [
+      1045,
+      626
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "3f490cea5d7dfcda5c9014be644c224a2042b22403436e545860f3bdb9c85e46",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    131.88,
+    212.64,
+    479.76,
+    420.8216
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.20.1"
+  ],
+  "text_offset": 0
+}

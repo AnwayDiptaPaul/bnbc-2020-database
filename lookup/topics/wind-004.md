@@ -1,0 +1,22 @@
+# wind
+
+- [Velocity Pressure Exposure Coefficients, K_h and K_z › Height 30.5 m](../records/3e/3e3b2c4bd1d24d8c32e3820a8930b2e9e284e6a83a11389d96329314e4c07ca9.json) · `bnbc:2020:p06:table:6.2.11:at:pdf-0135-line-0011-char-0000:source-row:011`
+- [Velocity Pressure Exposure Coefficients, K_h and K_z › Height 36.6 m](../records/34/340c825ca81bd261c0a964e633fef02d411bc0ae5e3a5c564870ba8a1b4369d9.json) · `bnbc:2020:p06:table:6.2.11:at:pdf-0135-line-0011-char-0000:source-row:012`
+- [Velocity Pressure Exposure Coefficients, K_h and K_z › Height 42.7 m](../records/36/36a1b71413d6edd293f6f6db503962d81d2a448d6001a8d47d9d8cb81e999f32.json) · `bnbc:2020:p06:table:6.2.11:at:pdf-0135-line-0011-char-0000:source-row:013`
+- [Velocity Pressure Exposure Coefficients, K_h and K_z › Height 48.8 m](../records/8b/8b478b8b8b691b1024ad860fbf85b4ff5ebc8d0ce5b7884a487b4d1793021fe1.json) · `bnbc:2020:p06:table:6.2.11:at:pdf-0135-line-0011-char-0000:source-row:014`
+- [Velocity Pressure Exposure Coefficients, K_h and K_z › Height 54.9 m](../records/32/32ba09fef50b1aa24edf10624046e355dee63f964ef1db2e3e2ee4f068c82fb1.json) · `bnbc:2020:p06:table:6.2.11:at:pdf-0135-line-0011-char-0000:source-row:015`
+- [Velocity Pressure Exposure Coefficients, K_h and K_z › Height 6.1 m](../records/a8/a8cfb816c23ac3e6dd51eb0f415826f4724d48c05122d92f3436ffa1f9009d4e.json) · `bnbc:2020:p06:table:6.2.11:at:pdf-0135-line-0011-char-0000:source-row:002`
+- [Velocity Pressure Exposure Coefficients, K_h and K_z › Height 61.0 m](../records/d3/d3ca5a53abe876a54200ff1ed00ff8d374f0144eedba58f86b3d410e8eda855d.json) · `bnbc:2020:p06:table:6.2.11:at:pdf-0135-line-0011-char-0000:source-row:016`
+- [Velocity Pressure Exposure Coefficients, K_h and K_z › Height 7.6 m](../records/7f/7ffe2f379240750e79c581a03b26fe7a2b773ad710722251292aa8145acd5a9f.json) · `bnbc:2020:p06:table:6.2.11:at:pdf-0135-line-0011-char-0000:source-row:003`
+- [Velocity Pressure Exposure Coefficients, K_h and K_z › Height 76.2 m](../records/39/396571bb67739580b473a00e0cdffca182ff99daa8b1a4dfc92ec0ad571d243c.json) · `bnbc:2020:p06:table:6.2.11:at:pdf-0135-line-0011-char-0000:source-row:017`
+- [Velocity Pressure Exposure Coefficients, K_h and K_z › Height 9.1 m](../records/e8/e8681301d5399d793560804bb7bdd93f116f90f5ffc0b8e3f94b89be3c95fe98.json) · `bnbc:2020:p06:table:6.2.11:at:pdf-0135-line-0011-char-0000:source-row:004`
+- [Velocity Pressure Exposure Coefficients, K_h and K_z › Height 91.4 m](../records/17/17bfb58200145ff151f9ef09ae2624d4e8fd0a7a3f9544fa5e8974fb3ad54335.json) · `bnbc:2020:p06:table:6.2.11:at:pdf-0135-line-0011-char-0000:source-row:018`
+- [Wind force coefficients for chimneys, tanks and roof equipment, Method 2](../records/e7/e74199792ec2c5654c247bf240da0e73c1ffff74330357b191443d255f38bbb5.json) · `bnbc:2020:p06:figure:6.2.21:at:pdf-0131-line-0033-char-0000`
+- [Wind force coefficients for open signs and lattice frameworks, Method 2](../records/1f/1fec79ddda2a2fef6a4842bc656fcd307f173adc568184a6b4be40d14bff741d.json) · `bnbc:2020:p06:figure:6.2.22:at:pdf-0132-line-0024-char-0000`
+- [Wind force coefficients for trussed towers, Method 2](../records/fa/faa4e8ba96b129ccaa96f16d04fd3ae66c9a2183b84123b61ee07fc293619df8.json) · `bnbc:2020:p06:figure:6.2.23:at:pdf-0134-line-0031-char-0000`
+- [Wind pressure on cladding above 18.3 metres](../records/75/75e7e667133583099749a35f24808be65e39cb8d748ff931426a56f773bbabba.json) · `bnbc:2020:p06:equation:6.2.25:at:pdf-0093-line-0017`
+- [Wind pressure on cladding for low-rise buildings](../records/33/3327948ae471bf7a5c0042078e85a6f7486f309c6035565d962759f3e11535f8.json) · `bnbc:2020:p06:equation:6.2.24:at:pdf-0093-line-0007`
+- [Wind pressure on components and cladding of an open roof](../records/ec/ec39bf2377c4aa306bc2f85275f404453a22fdb527cb54c44fce3bc2d3f06e8f.json) · `bnbc:2020:p06:equation:6.2.28:at:pdf-0095-line-0023`
+- [Wind pressure on parapet components and cladding](../records/91/913c1f83769fc166a7f892391815fc2a4fe8990d6a2fbfc7d48603c48049c39d.json) · `bnbc:2020:p06:equation:6.2.26:at:pdf-0094-line-0012`
+- [Wind pressure on the main system of an open roof](../records/10/10ef04d9e72d6714f8e7c43b8645652981101ccb03954ae0f4f31f25e1ecd69f.json) · `bnbc:2020:p06:equation:6.2.27:at:pdf-0095-line-0005`
+- [Wind velocity pressure at height z](../records/4a/4a8ef4b0a0e6f1404edcf99005e9c8cdc8c66e4b241cfa1bce56fbcb8ce971cc.json) · `bnbc:2020:p06:equation:6.2.17:at:pdf-0089-line-0006`

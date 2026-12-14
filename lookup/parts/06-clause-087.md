@@ -1,0 +1,36 @@
+- [12.4.4.3 · Corrosion durability](../records/3c/3ce794508ad0645fcda420e0cbe6f8c964279e9d81682a05f3d3cb2ed9b87bb3.json) · PDF 1085
+- [12.4.4.4 · Deflection limitation](../records/21/213819231269f2b8e1b6bf81cc291edaa87752f0bff2a42f7727ed1bd9c86798.json) · PDF 1085
+- [12.4.5 · Particular Design Parameters](../records/84/84b746ee8b467c0ce0864d4da6a489a5ce38ec4a530d3a22660144616f560be3.json) · PDF 1085
+- [12.4.5.1 · The cover of the reinforcement shall be about twice the diameter of the mesh wir](../records/93/9320e3790733d7af92736edd034eff063c2d5b419025b39bb2a1c735c2a69f4f.json) · PDF 1085
+- [12.4.5.2 · For a given ferrocement cross-section of total thickness h, the mesh opening sha](../records/5f/5f4202e0c8bf2194177dc3827d917ac785db9955fd7758038e86c6d260b36831.json) · PDF 1085
+- [12.4.5.3 · For nonprestressed water retaining structures the total volume fraction of](../records/8b/8b017422f01fafdae75022240070c17d923f2f24da72ca2c88eeae03e43eb879.json) · PDF 1085
+- [12.4.5.4 · In computing the specific surface of the reinforcement, the contribution of fibr](../records/26/265de1cb4b8a42b879a617c10e151fc9be1fafbed588492d330ae01e28358bdc.json) · PDF 1085
+- [12.4.5.5 · If skeletal reinforcement is used, the skeletal reinforcement shall not occupy m](../records/ad/adfa829a22ed3833f4e752732e990bc70d6f53ed323702ba30597901e68f8d8b.json) · PDF 1086
+- [12.4.5.6 · For a given volume fraction of reinforcement, better performance in terms of](../records/a6/a6d5ccfb27579f855d891eb75fc9c8f3c49ea188f30493020d758118fe6b085c.json) · PDF 1086
+- [12.4.6 · Design Aids](../records/50/5015d4d6861f1398e70781906772cb80eedca5bcb9d65cbcea749d1561829875.json) · PDF 1086
+- [12.5 · Fabrication](../records/22/2214d26d04dc277c0297260aa6072239b5f3cb2b1ec3b1e137f855fa931c73f5.json) · PDF 1086
+- [12.5.1 · General Requirements](../records/01/01438c8a0260b4ebb8ed022f53ec99d5a62708054d47d9ecfbab5e41c79f2697.json) · PDF 1086
+- [12.5.1.1 · Planning](../records/20/20d33bdfa386fe2f2fc279e56c9dedc9b2fb324ec5aa224bae7f556d1afc23e5.json) · PDF 1086
+- [12.5.1.2 · Mixing](../records/cf/cf6c66706e452d4864435534986d1f288116de97f66fae89ca3b82b9137db320.json) · PDF 1087
+- [12.5.1.3 · Mortar placement](../records/c2/c29da6a0d4dc9668fa181e26af1ee37e3a9036dd5d1bd8ea31d3a423275097f6.json) · PDF 1087
+- [12.5.1.4 · Finishing](../records/78/789d7b39779ed5104ac042c7b290b6ebaa29cadd35432508088b57f1531b25d0.json) · PDF 1087
+- [12.5.1.5 · Curing](../records/2b/2bf0d72f042f4c78406c2f15f281810e692b11d7f5ad223fa7104ec696bf83bc.json) · PDF 1088
+- [12.5.2 · Construction Methods](../records/18/1821c01fa12f4847c66f2a61f1435df0d392142ef09df13d8f865ac9c48914f8.json) · PDF 1088
+- [12.5.2.1 · Armature system](../records/18/18bccf01ed5d0179831da87e38b3bfbc3cfcf0ce8dbd54978b1da487e80ff1ea.json) · PDF 1088
+- [12.5.2.2 · Closed-mould system](../records/42/421cc12be11fc37e44573588b837c008b98f09f7d7ee25fc291ce635665ecbba.json) · PDF 1088
+- [12.5.2.3 · Integral-mould system](../records/f8/f858c0ad1911723c07cfe1048cfac0288633c566db7db25326bd840515b0bb3d.json) · PDF 1089
+- [12.5.2.4 · Open-mould system](../records/ba/bacc5a82aa5a8bca36a791e0c15ede30cadc3bde66ea399ae544da2ca410094b.json) · PDF 1089
+- [12.6 · Maintenance](../records/61/6193b23b67f2bc362c00488123604503e982ee95a8c3e8eafd924b8ab695e0b4.json) · PDF 1089
+- [12.6.1 · General](../records/55/552fa0cadda32b7e9a29329d6d3be161188ef83d3c3d68b0d635f4d308768799.json) · PDF 1089
+- [12.6.2 · Blemish and Stain Removal](../records/1a/1a3d6e418b90a007a44f7812fa7cbbb84aa94350f45a5342962c9d31b886959e.json) · PDF 1090
+- [12.6.2.1 · General](../records/41/41d38ee18bc5beeb948e7812a9bbaa1eea812d1cfea7e60141f6ed39f25dd734.json) · PDF 1090
+- [12.6.2.2 · Construction blemishes](../records/9d/9df815fc89b37139f38132ab9199d7899f893d351592dbb04377297a139088b4.json) · PDF 1090
+- [12.6.2.3 · Stain removal](../records/6f/6f731698276f2bd95cbc72a8fbe3e5f0e0febc1b29b74f2525368634ac4dde31.json) · PDF 1090
+- [12.6.2.4 · Efflorescence:](../records/9e/9ef5b0318c49494550aeab71d05e37ac5b314d991528f3707521d81817ec6560.json) · PDF 1091
+- [12.6.3 · Protective Surface Treatments](../records/60/6045104876bfd0257e665cc629168691f01485fba75db96ddde049149be3966e.json) · PDF 1093
+- [12.6.3.1 · General](../records/78/78a09990622e0437571efc0d89a1a7f3b957b6d6fa702dc364c2d5583f5746dc.json) · PDF 1093
+- [12.6.3.2 · Hardeners](../records/c2/c22e58d6d4edd70eb7278066973a7cad85ed7b203b6e074f630ae119d785ec9b.json) · PDF 1093
+- [12.6.3.3 · Coatings](../records/6e/6e168069426ca1fe5c6481fd920efa82d1d73698207ca8b7fc1484699dc7284e.json) · PDF 1093
+- [12.7 · Damage Repair](../records/c8/c8334f6d77c5c0ba6edb8cf8d36eb6a67f21495bb19dfd103ac64b22fc72a869.json) · PDF 1094
+- [12.7.1 · Common Types of Damage](../records/c1/c1306945c8ce6354970a367715c087e14f2aa15a7639a9b653657c4d8ed7bcc8.json) · PDF 1094
+- [12.7.1.1 · Delaminations](../records/f1/f12dd9fd21dbc19893f0b70974206881a963d0988393ac4a2c4c8adaa38cf3d0.json) · PDF 1094

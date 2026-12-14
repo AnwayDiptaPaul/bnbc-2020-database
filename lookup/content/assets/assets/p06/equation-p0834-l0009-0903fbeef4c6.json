@@ -1,0 +1,283 @@
+{
+  "bbox": [
+    248.63962,
+    211.0616,
+    486.07781,
+    221.0216
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 9,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.148:at:pdf-0834-line-0009",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.148",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.148",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 834,
+  "raw_line_sha256": "75c48af760e71406adb37cd97bc2e504325dabab73298e11d18c2d4c4a8c61a8",
+  "raw_page": "raw/part-06/page-0834.json",
+  "raw_page_sha256": "543611d231d29fc9557a24e640fc6686147419d71dd45e85d91d298b934551fa",
+  "raw_text": "(cid:21) (6.10.148)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        114.4614,
+        265.53811,
+        124.4217
+      ],
+      "line": 3,
+      "text": "approach provided in Sec 10.8.1.1."
+    },
+    {
+      "bbox": [
+        125.9999,
+        138.4617,
+        480.17054,
+        148.4217
+      ],
+      "line": 4,
+      "text": "(a) For the limit state of in-plane instability, Eq.6.10.147 shall be used with , , and"
+    },
+    {
+      "bbox": [
+        431.51931,
+        149.8707,
+        460.23089,
+        160.4307
+      ],
+      "line": 5,
+      "text": "H(cid:5) (cid:23)(cid:29)"
+    },
+    {
+      "bbox": [
+        159.3593,
+        156.9417,
+        301.42311,
+        166.9017
+      ],
+      "line": 6,
+      "text": "determined in the plane of bending."
+    },
+    {
+      "bbox": [
+        143.99964,
+        168.3507,
+        156.21019,
+        178.9107
+      ],
+      "line": 7,
+      "text": "(cid:23)(cid:5)"
+    },
+    {
+      "bbox": [
+        125.9979,
+        180.5817,
+        315.08314,
+        190.5417
+      ],
+      "line": 8,
+      "text": "(b) For the limit state of out-of-plane buckling"
+    },
+    {
+      "bbox": [
+        248.63962,
+        211.0616,
+        486.07781,
+        221.0216
+      ],
+      "line": 9,
+      "text": "(cid:21) (6.10.148)"
+    },
+    {
+      "bbox": [
+        199.91989,
+        215.1338,
+        240.91372,
+        223.1739
+      ],
+      "line": 10,
+      "text": "M¢ \"¢"
+    },
+    {
+      "bbox": [
+        212.6399,
+        222.6338,
+        282.58698,
+        233.6738
+      ],
+      "line": 11,
+      "text": "+¯ ± — 1.0"
+    },
+    {
+      "bbox": [
+        197.99955,
+        227.1338,
+        242.90137,
+        235.1739
+      ],
+      "line": 12,
+      "text": "M’â \"’š"
+    },
+    {
+      "bbox": [
+        125.99579,
+        233.9816,
+        155.12176,
+        243.9416
+      ],
+      "line": 13,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        157.32016,
+        257.9816,
+        411.48545,
+        267.9416
+      ],
+      "line": 14,
+      "text": "= available compressive strength out of the plane of bending, N"
+    },
+    {
+      "bbox": [
+        143.99951,
+        269.3906,
+        156.8443,
+        279.9506
+      ],
+      "line": 15,
+      "text": "H(cid:5)F"
+    },
+    {
+      "bbox": [
+        161.16084,
+        282.4616,
+        485.90631,
+        292.4216
+      ],
+      "line": 16,
+      "text": "= available flexural-torsional strength for strong axis flexure determined from Sec"
+    },
+    {
+      "bbox": [
+        144.00051,
+        293.8706,
+        160.70008,
+        304.4306
+      ],
+      "line": 17,
+      "text": "(cid:23)(cid:5)&"
+    },
+    {
+      "bbox": [
+        143.99951,
+        300.1016,
+        192.53483,
+        310.0616
+      ],
+      "line": 18,
+      "text": "10.6, N-mm"
+    },
+    {
+      "bbox": [
+        125.99784,
+        323.5016,
+        486.0146,
+        333.4616
+      ],
+      "line": 19,
+      "text": "If bending occurs only about the weak axis, the moment ratio in Eq.6.10.148 shall be"
+    },
+    {
+      "bbox": [
+        125.99784,
+        336.7016,
+        166.77126,
+        346.6616
+      ],
+      "line": 20,
+      "text": "neglected."
+    },
+    {
+      "bbox": [
+        125.99784,
+        359.8616,
+        485.99754,
+        369.8216
+      ],
+      "line": 21,
+      "text": "For members with significant biaxial moments, in both directions, the"
+    },
+    {
+      "bbox": [
+        338.04019,
+        364.0106,
+        347.68108,
+        371.5706
+      ],
+      "line": 22,
+      "text": "\"¢"
+    },
+    {
+      "bbox": [
+        332.88001,
+        371.2706,
+        386.6024,
+        381.9506
+      ],
+      "line": 23,
+      "text": "¯ ±œ0.05"
+    },
+    {
+      "bbox": [
+        125.98753,
+        375.5306,
+        347.61546,
+        387.8216
+      ],
+      "line": 24,
+      "text": "provisions of Sec10.8.1.1 shall be followed. \"’"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0834-l0009-0903fbeef4c6.png",
+    "pdf_page": 834,
+    "pixel_bbox": [
+      367,
+      561,
+      1506,
+      712
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "dc542d49969b5ecff493770eb86363df295a129bf0f9d0c5c947da9eaee4739f",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    187.0616,
+    501.84,
+    237.0216
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.8.1.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

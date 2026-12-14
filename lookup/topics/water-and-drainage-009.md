@@ -1,0 +1,42 @@
+# water-and-drainage
+
+- [Outside casing](../records/56/56e8d4ff61a8c7ba07e6ef45212d5e3a4abbe77b02dd0445fc8dd987cf55ebb5.json) · `bnbc:2020:p08:chapter:5:clause:5.23.6.2`
+- [Over flow Pipe](../records/9b/9be04d05af59518c2d22c1ea211bf6ae269ca0de08254ebbe37e88d320f18672.json) · `bnbc:2020:p08:chapter:5:clause:5.22.2`
+- [Permit For Water Connection](../records/5f/5f367083820705c6a408139be437e1ea4f231a639994ba5c2f8f777ab91a2445.json) · `bnbc:2020:p08:chapter:5:clause:5.3`
+- [Permits and Approvals](../records/3f/3fbf2dcd2d951191cfcc070f74ea02bb474ddd3586dad10b9e0933ffedcf3b92.json) · `bnbc:2020:p08:chapter:5:clause:5.3.5`
+- [Pipe Fittings](../records/5c/5cc6ca7af1a0a247c07ad3be1d630b4ad86dd59857897f8317fe29145dd4f1b9.json) · `bnbc:2020:p08:chapter:5:clause:5.13.2`
+- [Pipe Size Computation](../records/6f/6f3acc687901731504322ab4695618ce973450e000ced46ff1fe4945c3cc3038.json) · `bnbc:2020:p08:chapter:5:clause:5.10.3`
+- [Pipes and Pipe Fittings for Water Supply and Sanitation](../records/a3/a3257ed1e0805df1f596edb78c14cafbcf23b460868aae8446af321ea1d75825.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2`
+- [Potable water supply connection to any cistern or apparatus containing](../records/30/302fffcd83f9760fd786c75f3cd6937d43162ed6084f2ba1886dbc604355a990.json) · `bnbc:2020:p08:chapter:5:clause:5.18.7`
+- [Probable simultaneous demand (Hunter Curve)](../records/ac/ac43465a06351eb1e3c076fff80dedc4db79d0bc122d08b3796a772f4d20c555.json) · `bnbc:2020:p08:chapter:5:clause:5.10.2.2`
+- [Prohibited Connections](../records/cd/cd408d40ad5706695ad7e3093616de661a354220818b491b4d3ee3c3dc279221.json) · `bnbc:2020:p08:chapter:5:clause:5.14.4`
+- [Protection of Potable Water Supply](../records/c9/c9cac17445c7da80727a5e7ef1c6fa64c8b9e944a7b3bf668488d0b6fb191a69.json) · `bnbc:2020:p08:chapter:5:clause:5.18`
+- [Provision shall be made by the owner of the building for water supply](../records/f3/f3da18209770b07591308a5bb7bbedaa69a877bd554ff9f371ef62dc5094fd39.json) · `bnbc:2020:p08:chapter:5:clause:5.5.3.2`
+- [Public Water Mains](../records/53/5377a8f51bdbca05b8b67de552e09acd50d93b9f90ca1de2476e3925a9b6b772.json) · `bnbc:2020:p08:chapter:5:clause:5.14.1`
+- [Pumping Equipment](../records/42/42b47bc976226dcd0dc1427ec107c5020b561064c79c764bbb13a6a2b21b6735.json) · `bnbc:2020:p08:chapter:5:clause:5.23.7`
+- [Purpose and Scope](../records/6b/6b50448080c808ee26f2867f64edf0e0a965e6af83e0ab7b4fb5da35d9feb6d2.json) · `bnbc:2020:p08:chapter:5:clause:5.1`
+- [Quality of Water](../records/75/75062e3360d8210d5563b76da12610aafc9e0be466fd0c245df16e40fa7ca1ff.json) · `bnbc:2020:p08:chapter:5:clause:5.23.3`
+- [Quality of Water](../records/0c/0c8e5cb276518f890dcaa0c1bc315f89ae7078484b280b8bab4ca3d28a512f96.json) · `bnbc:2020:p08:chapter:5:clause:5.7.2`
+- [Rate of Flow of Water](../records/0e/0e383eb97a6a98963aa03c5fa5dcfaa82a08d1e1de8c0851ba76e96e2f16dbe3.json) · `bnbc:2020:p08:chapter:5:clause:5.10.1`
+- [Recirculation of Waste Water](../records/56/56c2b57288ac9e4e77f801a5d490b77e4eaba7b95fe112e28bdd6abe37d4c030.json) · `bnbc:2020:p08:chapter:5:clause:5.11.2`
+- [Requirement of Permit](../records/aa/aaf08a3d2315383f4444863153caf652f056e87dfd9f8d96bf8595ae6a6e2d2a.json) · `bnbc:2020:p08:chapter:5:clause:5.3.1`
+- [Roof storage tank](../records/6a/6acfb60ae7de3fdada44b57f0d99004c32296aa63fa5a12181531686005a2885.json) · `bnbc:2020:p08:chapter:5:clause:5.9.2.2`
+- [Safe Conveyance and Distribution of Water & Prevention of Backflow](../records/40/401e643708494171c035dfb590f762e51f265036b4cd9d89b4b189b28186d0b0.json) · `bnbc:2020:p08:chapter:5:clause:5.15`
+- [Safety Devices](../records/db/db480e0c16fa98d76fb02b5c641bb820f879726fd7c6180bcc53f076070f38d3.json) · `bnbc:2020:p08:chapter:5:clause:5.12.9`
+- [Sources of Water](../records/89/89c645d3164a83edc5103b21dbcd5054b72c0ad097cc1d5efaffeebc43433597.json) · `bnbc:2020:p08:chapter:5:clause:5.7.1`
+- [Special Care for Rat Proofing](../records/3a/3add49e25e4b0063ccb8c6771553b6a1711834541fc60c0deadf5b9c6df8faeb.json) · `bnbc:2020:p08:chapter:5:clause:5.16.6`
+- [Storage Capacity](../records/a8/a8f67c757daf26398edc835e7775b9af42227266ad68929d279409150402908a.json) · `bnbc:2020:p08:chapter:5:clause:5.12.3`
+- [Storage of Water](../records/9d/9d98f34be97e120ca112417dca67306f334b7fb0cdd389a1b7d5108a0e53d3e9.json) · `bnbc:2020:p08:chapter:5:clause:5.9`
+- [Storage Temperature](../records/05/05c6e7d818d16b4a6dff81bed426596ae344def8e48f1d1b7fe3651d1657263b.json) · `bnbc:2020:p08:chapter:5:clause:5.12.2`
+- [Submerged outlet](../records/c7/c76e013c3220d0997983f25297b486f89be07467a29ca17b22a5e1930eb3d50a.json) · `bnbc:2020:p08:chapter:5:clause:5.18.2`
+- [System Incorporating Balancing Roof Tank](../records/2c/2cadcc9c47c4311ec79f6fa94eff14b6658c3f1c56575c9b7b6d68b5569d1741.json) · `bnbc:2020:p08:chapter:5:clause:5.8.2`
+- [System Incorporating Ground Tank](../records/b9/b9befd3238df1547a82385701c1f4f32134ff4bef0177f9f7279706a75f1c4e4.json) · `bnbc:2020:p08:chapter:5:clause:5.8.3`
+- [Terminology](../records/12/12778d8526c2b74c01107b77ec69353527fd6b0c3969b3e6b641f7ef80f83e9d.json) · `bnbc:2020:p08:chapter:5:clause:5.2`
+- [Testing](../records/5a/5a39f68471c8e40fbb187655fc5f0754d1f091698945e7292cb9c05135f5d072.json) · `bnbc:2020:p08:chapter:5:clause:5.21.2`
+- [The Authority shall make provision to meet the water supply requirements for](../records/1b/1b86c9044b1903036cb1d5f144f0573823d926d615b53039bdd1a5b50d757438.json) · `bnbc:2020:p08:chapter:5:clause:5.5.3.1`
+- [The design consideration of hot water piping shall be such that hot water will](../records/0b/0b069cf3712b6c1531f21c0f45d335e0fa3d0ef51b11ee4f2556499c8a8e6133.json) · `bnbc:2020:p08:chapter:5:clause:5.12.6.2`
+- [The design of water distribution system shall conform to approve engineering](../records/2f/2fad0eb07d551208b97e50d3006690bd77b8283a106d8df2de78e8460296e628.json) · `bnbc:2020:p08:chapter:5:clause:5.10.4.6`
+- [The distribution system shall be maintained at a pressure not less than those](../records/71/71b29c05f7ab5bf4814775d92f2bbf7050e8394601c269e11cf952e7b0c4ff0d.json) · `bnbc:2020:p08:chapter:5:clause:5.10.4.3`
+- [The minimum size of supply pipe for different fixtures shall be in accordance](../records/e0/e0933e99f9ef1092ea089e0dbf0563e8042703f60dc2632b18000246de7d32ba.json) · `bnbc:2020:p08:chapter:5:clause:5.10.4.4`
+- [The procedure for sizing may be the same as that for cold water distribution](../records/29/29a519251ff4b4df6c66a59a7cbdae26d013932ef29dd8adb0edaeb08e59dc91.json) · `bnbc:2020:p08:chapter:5:clause:5.12.6.1`
+- [The provisions stated herein do not cover the requirements of water supply for](../records/9d/9dc2d96e2fe886783f2c15ac3984137e22f7d49555bee791d6e250d150e5b421.json) · `bnbc:2020:p08:chapter:5:clause:5.1.3`

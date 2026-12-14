@@ -1,0 +1,23 @@
+- [2.15.3 · Joints and Connections Between Pipes and Fittings](../records/93/937f31b5afdacfc63d805fce84ce7170e221d4b79f789bd24f00d70b2a41e3d2.json) · PDF 80
+- [2.15.4 · Taps and Valves](../records/dd/dd5ed4dc09ba351b5ef33d46cf22fa78a86c96e7c60cc13232e7fd00181b1219.json) · PDF 81
+- [2.16 · Miscellaneous Materials](../records/6c/6c8a7abd56cb22d35dccba5265190f7a8565349f0c3567876049b94d6278c28a.json) · PDF 82
+- [2.16.1 · Ferrocement](../records/16/1664e0e2f4c7265d976b3d3701e60ef42704762acfe58dc30e75f747b17263cb.json) · PDF 82
+- [2.16.2 · Plastics](../records/c4/c445a6044d25a65a6a3b319b30bb70f1125334dcb492ce8e95bbfd748195fe1f.json) · PDF 82
+- [2.16.2.1 · Light Transmitting Plastics](../records/eb/ebd448ed14f3c275cbeba877cba7b018785a043ef1397add5df2084a0350c4b3.json) · PDF 83
+- [2.16.2.2 · Foam Plastics](../records/d3/d3f4a6e48a09937b7333267c26c806078f99341e27b2de01cb4ff93aeb6824b0.json) · PDF 83
+- [2.16.2.3 · Applicable Standards](../records/3f/3f2e106c9469c88df404398f98f9521594af3fd46a23ee984ead0c68ffcff29d.json) · PDF 84
+- [2.16.3 · Ballies and Wood Poles](../records/c5/c5462b8ea44a32675fc85085a1557fc70dec208c28e88b81ad5e00e01a254513.json) · PDF 86
+- [2.16.4 · Bamboos](../records/af/af08e370894639cb7027f906e7ad8b3b8d55cc22ad7f2470ed8e58063f8fe448.json) · PDF 86
+- [2.16.5 · Fillers, Stoppers and Putties](../records/27/27c2600989c2c7e82de5c28da243c6f03c0e643a37430857940aa89679894a53.json) · PDF 86
+- [2.16.6 · Wire Ropes and Wire Products](../records/98/98c1d3eb3c01e434565dc536975b94324543107c204b92e80c419157f9186383.json) · PDF 87
+- [2.16.7 · Waterproofing and Damp-proofing Materials](../records/51/51020a1d92fbf182e4df4bf777b843a2142af44f5f66bd35cd7f2e132eb06ab3.json) · PDF 88
+- [2.16.8 · Glazed Tiles and Tile-setting Mortars](../records/05/055a789f8ebb8203cc1a017d8f02a173e98b67518c90f9c80b94938f6125eef4.json) · PDF 89
+- [2.16.8.1 · Mortars for Ceramic Wall and Floor Tile](../records/2e/2ebb4091bf174b7806a4bbac1065bbf772ec965e9a262eb5391e956800396672.json) · PDF 89
+- [2.16.8.2 · Applicable Standards](../records/c1/c1e6ee03423b23719334ce892a359e63dd54a982a375e3eed92beb68fd9f5c5d.json) · PDF 90
+- [2.16.9 · Refractories](../records/09/09e75588349b88edef03a2e10d472c6edf8caf2e8b80b7c03b1e464257a7bb91.json) · PDF 93
+- [2.16.10 · Thermal Insulating Materials](../records/1f/1f51aee614141c925e038ff00ac244689f8ea3b402d4816c627012f8370c8448.json) · PDF 95
+- [2.16.11 · Screw Threads and Rivets](../records/de/de829dea6228c939f9eaafc218483f042fa63cc7b5dcaba4d42723a1ebe59560.json) · PDF 97
+- [2.16.12 · Sealants](../records/70/700579aa3a0506adfa5e1887bc9f7511ac93d900bede7dae3dadc7078bc94ce5.json) · PDF 98
+- [2.16.13 · Joints and Jointing Products](../records/d2/d2338ee4a677e2dbb484a691f889c2083e496c3a021ce12412e0c518d332dcd1.json) · PDF 99
+- [2.16.14 · Glass and Glazing](../records/c3/c3ac83be5bff4a5b324a2e15c03ba3d950d9b178ea3dd56ff6a7037349162ece.json) · PDF 101
+- [2.17 · Cgi Sheet Roofing and Walling](../records/c7/c7f7c1c12cf266d0ab189edae7b57fe660058ea7e9f6be4b88ccc39eeafd155d.json) · PDF 101

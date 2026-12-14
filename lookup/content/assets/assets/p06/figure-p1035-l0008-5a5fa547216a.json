@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    246.4799,
+    480.3415,
+    370.11396,
+    490.3015
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 8,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.11.1:at:pdf-1035-line-0008-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.11.1",
+  "official_reference_id": "bnbc:2020:p06:figure:6.11.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1035,
+  "raw_line_sha256": "05c1989f2bc90cebca940a02cfa0c5ad92ce21b91823a91933f3e736a38aca06",
+  "raw_page": "raw/part-06/page-1035.json",
+  "raw_page_sha256": "29c8bbcf64e470a5575d4b207318c3c546bb98d225593acf985d7da053fee420",
+  "raw_text": "Figure 6.11.1 Notched beams",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1035-l0008-5a5fa547216a.png",
+    "pdf_page": 1035,
+    "pixel_bbox": [
+      601,
+      1166,
+      1250,
+      1471
+    ],
+    "pixels": [
+      649,
+      305
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "a92b38d3bc7c3943905bbfe4fe854eb6a7e1b7b78850863744c0e572f088ccb6",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    200.64,
+    388.8,
+    416.64,
+    490.3015
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:11:clause:11.6.6.7.4"
+  ],
+  "text_offset": 0
+}

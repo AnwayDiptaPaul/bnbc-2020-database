@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    125.9999,
+    637.7287,
+    458.79779,
+    645.7687
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 2,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 40,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.2.18(c):at:pdf-0124-line-0040-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.18(c)",
+  "official_reference_id": "bnbc:2020:p06:figure:6.2.18(c)",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": "c",
+  "part": 6,
+  "pdf_page": 124,
+  "raw_line_sha256": "9fa4d08f63165b96f84da0cab54dd42c64ff70a0f4478d0ee91087d02f157cb1",
+  "raw_page": "raw/part-06/page-0124.json",
+  "raw_page_sha256": "3a5cc100500d5b35dedb4bd97d74dcad54b080848ab93ad4c74d1d38147ccd19",
+  "raw_text": "Figure 6.2.18(c) Net pressure coefficient, CN for main wind force resisting system (0.25< h/L < 1.0)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0124-l0040-5ee03b56cb7f.png",
+    "pdf_page": 124,
+    "pixel_bbox": [
+      377,
+      363,
+      1407,
+      1938
+    ],
+    "pixels": [
+      1030,
+      1575
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "1b55a1656783a459f5637b8af88b6500b08c6108bdb75848158f5ace80176aa1",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    125.9999,
+    121.08,
+    468.72,
+    645.7687
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.4.17"
+  ],
+  "text_offset": 0
+}

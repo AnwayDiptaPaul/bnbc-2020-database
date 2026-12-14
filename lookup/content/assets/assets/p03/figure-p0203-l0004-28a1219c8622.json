@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    189.83965,
+    423.3417,
+    421.98741,
+    433.3017
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 4,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.15:at:pdf-0203-line-0004-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.15",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.15",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 203,
+  "raw_line_sha256": "dc6feea7e44cafc0e5a962a5b59b8274b1e0d0f07cc0b04f5a1593faf2ef99ae",
+  "raw_page": "raw/part-03/page-0203.json",
+  "raw_page_sha256": "37ccb6fba7a68a3d545159f98d28dbb493d60c4662be4a21f6c350f774794c3f",
+  "raw_text": "Figure 3.D.15 Location of curb ramp at street crossing",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0203-l0004-28a1219c8622.png",
+    "pdf_page": 203,
+    "pixel_bbox": [
+      457,
+      399,
+      1371,
+      1300
+    ],
+    "pixels": [
+      914,
+      901
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "f511b0459ce7028a8cca66a8568a7f60c66d4e8a8a313dc34c029d702cf194e4",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    152.52,
+    133.08,
+    456.84,
+    433.3017
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.12.1"
+  ],
+  "text_offset": 0
+}

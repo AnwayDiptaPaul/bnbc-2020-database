@@ -1,0 +1,243 @@
+{
+  "bbox": [
+    449.2795,
+    270.9416,
+    486.07083,
+    280.9016
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 14,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.11:at:pdf-0787-line-0014",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.11",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.11",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 787,
+  "raw_line_sha256": "248bedc4e4dde2a469d85712d6b0f446d25ea98da0fb95dea8c2659f6650e0d4",
+  "raw_page": "raw/part-06/page-0787.json",
+  "raw_page_sha256": "bb681ef5c3d63683f479eea5fdc39a95618ddb2fa9c25e948000ab344a7aa31a",
+  "raw_text": "(6.10.11)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9989,
+        183.2214,
+        232.21635,
+        193.1817
+      ],
+      "line": 9,
+      "text": "10.4.2 Tensile Strength"
+    },
+    {
+      "bbox": [
+        125.99779,
+        202.9017,
+        485.93883,
+        212.8617
+      ],
+      "line": 10,
+      "text": "The design tensile strength, , and the allowable tensile strength, , of tension"
+    },
+    {
+      "bbox": [
+        125.9908,
+        213.9507,
+        486.00366,
+        226.3017
+      ],
+      "line": 11,
+      "text": "members, shall be the lower v{a(cid:12)lHu(cid:11)e obtained according to the limit statesH o(cid:11)f⁄ tΩen(cid:12)sile yielding"
+    },
+    {
+      "bbox": [
+        125.99075,
+        229.5416,
+        352.80565,
+        239.5016
+      ],
+      "line": 12,
+      "text": "in the gross section and tensile rupture in the net section."
+    },
+    {
+      "bbox": [
+        125.99973,
+        248.71988,
+        306.14172,
+        259.5416
+      ],
+      "line": 13,
+      "text": "(a) For tensile yielding in the gross section:"
+    },
+    {
+      "bbox": [
+        449.2795,
+        270.9416,
+        486.07083,
+        280.9016
+      ],
+      "line": 14,
+      "text": "(6.10.11)"
+    },
+    {
+      "bbox": [
+        197.99984,
+        282.5138,
+        244.93589,
+        293.5538
+      ],
+      "line": 15,
+      "text": "H(cid:11) = %(cid:1)(cid:10)"
+    },
+    {
+      "bbox": [
+        244.92042,
+        292.5416,
+        376.87169,
+        302.5016
+      ],
+      "line": 16,
+      "text": "(LRFD) (ASD)"
+    },
+    {
+      "bbox": [
+        197.99984,
+        303.9506,
+        350.48282,
+        314.5106
+      ],
+      "line": 17,
+      "text": "{(cid:12) =0.90 Ω(cid:12) =1.67"
+    },
+    {
+      "bbox": [
+        125.99491,
+        331.0706,
+        296.30492,
+        341.6306
+      ],
+      "line": 18,
+      "text": "(b) For tensile rupture in the net section:"
+    },
+    {
+      "bbox": [
+        447.71964,
+        351.31988,
+        486.07362,
+        361.87988
+      ],
+      "line": 19,
+      "text": "(6.10.12)"
+    },
+    {
+      "bbox": [
+        176.40013,
+        363.7538,
+        222.98912,
+        374.7938
+      ],
+      "line": 20,
+      "text": "H(cid:11) = (cid:24)(cid:1)(cid:7)"
+    },
+    {
+      "bbox": [
+        220.79937,
+        372.07988,
+        340.6355,
+        382.63988
+      ],
+      "line": 21,
+      "text": "(LRFD) (ASD)"
+    },
+    {
+      "bbox": [
+        173.9997,
+        384.3506,
+        314.48241,
+        394.9106
+      ],
+      "line": 22,
+      "text": "{(cid:12) =0.75 Ω(cid:12) =2.00"
+    },
+    {
+      "bbox": [
+        143.99974,
+        392.8616,
+        173.12599,
+        402.8216
+      ],
+      "line": 23,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        172.79991,
+        416.8334,
+        273.47302,
+        427.5416
+      ],
+      "line": 24,
+      "text": "= effective net area, mm2"
+    },
+    {
+      "bbox": [
+        161.99947,
+        428.9906,
+        172.46231,
+        439.5506
+      ],
+      "line": 25,
+      "text": "(cid:1)V"
+    },
+    {
+      "bbox": [
+        176.15916,
+        436.0334,
+        294.35327,
+        446.7416
+      ],
+      "line": 26,
+      "text": "= gross area of member, mm2"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0787-l0014-3ed1b647f2fc.png",
+    "pdf_page": 787,
+    "pixel_bbox": [
+      367,
+      740,
+      1506,
+      891
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "a7f79dfe9863781545726d3a006868ac3d8462684088e6e80571ed53d77b385f",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    246.9416,
+    501.84,
+    296.9016
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.4.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

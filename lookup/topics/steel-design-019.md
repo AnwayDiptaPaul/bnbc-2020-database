@@ -1,0 +1,42 @@
+# steel-design
+
+- [Design wall thickness for HSS](../records/ed/ed9cd89d8d205e77197441b1d17073a4b4b69335207b748d98c77345f694a5d7.json) · `bnbc:2020:p06:chapter:10:clause:10.2.3.12`
+- [Design-Analysis Constraints](../records/ec/ec8c90e50ccafc6ef881479a3ab6a567c1d9846343cb42154d373e8d2f2dd08c.json) · `bnbc:2020:p06:chapter:10:clause:10.14.3`
+- [Designer's responsibility](../records/c4/c44d3d7272d1bd43d8360c85bd189ad247c70892c34fa1ae65acd85e4956cc0a.json) · `bnbc:2020:p06:chapter:10:clause:10.13.1.2`
+- [Detailing of components](../records/27/2727ee446a765344f1e6af4c84500a38164d42df8c3f963b2803fd0e279206ee.json) · `bnbc:2020:p06:chapter:10:clause:10.13.1.1`
+- [Determination of load rating by testing](../records/fb/fb2c1f543fe4522af0c3653db8c3f06601e8c19d83202b8b4a3fe7c6097c5960.json) · `bnbc:2020:p06:chapter:10:clause:10.9.4.1`
+- [Diagonal brace](../records/4e/4e589cd504b81c4eeb9fdb4436327d8f5835bae5ac27df0a48be999ba3f5527f.json) · `bnbc:2020:p06:chapter:10:clause:10.20.15.6.1`
+- [Diagonal brace and beam outside of link](../records/d1/d157a1bbcd5a4a7c0408baef9c3075502b49abb919622726256e8b0e8e27e431.json) · `bnbc:2020:p06:chapter:10:clause:10.20.15.6`
+- [Dimensional data](../records/12/12386a638aaa48ed469b4fbc68a734c53e252773d2efc823e3d6712cf5bf5651.json) · `bnbc:2020:p06:chapter:10:clause:10.9.3.1`
+- [Dimensional requirements](../records/28/28091bfec8075cfdadcf7cb54a70447645836f8db976f78f99bbe9cb7397fd1b.json) · `bnbc:2020:p06:chapter:10:clause:10.4.6.2`
+- [Dimensional requirements](../records/8c/8c5b3d9487a1d8cc83675500b47cc64fccaf65f107b50ea39c35a187f0a1aefd.json) · `bnbc:2020:p06:chapter:10:clause:10.5.6.2`
+- [Dimensional requirements 1.33b](../records/60/60b7aec87ee7b288945b42a3b22a541429fd2b883a15bedaa1b62df7f90e0783.json) · `bnbc:2020:p06:chapter:10:clause:10.4.5.2`
+- [Dimensional tolerances](../records/5e/5e8262390577f0d0ace56f9d307bd934d7de25277fc285fb1a1e4052aae166d1.json) · `bnbc:2020:p06:chapter:10:clause:10.13.4.7`
+- [Direct Analysis Method](../records/a6/a6807535527e00c378b9918f619d2f0037bfed76d7a0a9e7d5437d7c31b8611b.json) · `bnbc:2020:p06:chapter:10:clause:10.14`
+- [Discrepancies](../records/24/246ce5d9c096e8d4b7aec2d798c062cbc5a820ad15e352983d54e4eb3eb86a8f.json) · `bnbc:2020:p06:chapter:10:clause:10.13.1.4`
+- [Doubly and singly symmetric members in flexure and compression](../records/18/18f77e66b11cdb6df29802cc5e62909163c25ecae9caa8c8e52701d221e436e2.json) · `bnbc:2020:p06:chapter:10:clause:10.8.1.1`
+- [Doubly and singly symmetric members in flexure and tension](../records/17/178193b5987d548e4cf9e6cb44eed5057ca1e7fe449c218bb2b656c61ac3c5ac.json) · `bnbc:2020:p06:chapter:10:clause:10.8.1.2`
+- [Doubly and Singly Symmetric Members Subject to Flexure and Axial Force](../records/74/7403e152cf5ed5bfa7bd72c9e367426d5d64c53e9b0d6fb998df775ce82e2582.json) · `bnbc:2020:p06:chapter:10:clause:10.8.1`
+- [Doubly Symmetric and Singly Symmetric I-Shaped Members with Slender](../records/45/45f1389fae226a47850c60097de278e4e00c3258b1f12b53f7812f91d2cd2d4f.json) · `bnbc:2020:p06:chapter:10:clause:10.6.5`
+- [Doubly Symmetric Compact I-Shaped Members and Channels Bent about](../records/b5/b5c8f9e6bb4d01a7f3b68edf3671d965e7edac6b93846ca2366afbb4aad267d7.json) · `bnbc:2020:p06:chapter:10:clause:10.6.2`
+- [Doubly Symmetric I-Shaped Members with Compact Webs and Noncompact](../records/05/051aab7a61c236e88d6fd225af80e746e76570e3a43c767b5ae15293e4bc9b55.json) · `bnbc:2020:p06:chapter:10:clause:10.6.3`
+- [Doubly symmetric members in single axis flexure and compression](../records/48/48f2db8dd533637574e8d17c0d2bef35b8689f08caec316060f624ebf007d791.json) · `bnbc:2020:p06:chapter:10:clause:10.8.1.3`
+- [Drain holes](../records/71/7179fd4b7d236216c74d843e840ea1d22af5fd9d6530038c48313b0f602d820d.json) · `bnbc:2020:p06:chapter:10:clause:10.13.4.10`
+- [Drift](../records/95/9508a384a60ad3fa2eb68f4f8560d449c3135414839093ed6d038a90fa455e9d.json) · `bnbc:2020:p06:chapter:10:clause:10.12.4`
+- [Eccentrically Braced Frames (EBF)](../records/d1/d17153b02d7ad660f021a184d63f19d9657e43261c278157fd6afc819ee5d877.json) · `bnbc:2020:p06:chapter:10:clause:10.20.15`
+- [Effective area](../records/bc/bc541404ff1484642f7c9e1a878b30c90b7e6d82653bdc202a3f70a2e8295075.json) · `bnbc:2020:p06:chapter:10:clause:10.10.2.1.1`
+- [Effective area](../records/e2/e2ebf66595dfe8ff80b44648d80a81e96dc1d1c96621cf89efaeab364166e61e.json) · `bnbc:2020:p06:chapter:10:clause:10.10.2.2.1`
+- [Effective area](../records/b4/b4d09e4ad7237869fee582e4db7dc686eafe8a45bd3df90e5d526d6bd520b0ac.json) · `bnbc:2020:p06:chapter:10:clause:10.10.2.3.1`
+- [Effective net area](../records/b9/b992dabbd52ef24fa881d3455a93ca7624a20c2f2d9c26c78717b1cf539d7a88.json) · `bnbc:2020:p06:chapter:10:clause:10.4.3.3`
+- [Erection](../records/0f/0fd9cfeafdade95136cefae8d074f427c4a278676442e034ba8047590230e2a3.json) · `bnbc:2020:p06:chapter:10:clause:10.13.6`
+- [Erection drawings](../records/0b/0b8693a40197667a188c683d4bfd224db8fdf8bad6fd27091c6cd4ebe524de43.json) · `bnbc:2020:p06:chapter:10:clause:10.13.2.7`
+- [Erection drawings](../records/55/5533b5df4b503a18264021a4441fdd8dba7c9fbf5d050e1c0026adc217ebf8cc.json) · `bnbc:2020:p06:chapter:10:clause:10.20.5.3`
+- [Evaluation by Load Tests](../records/b5/b5d8d7e2b5cac526f831568db0c68db871ac66bf1c124fbdbee384eb1d4e45cb.json) · `bnbc:2020:p06:chapter:10:clause:10.9.4`
+- [Evaluation by Structural Analysis](../records/12/1249be37626b0cc48484b19e1abd8910b659b9c0f98f5791fe0b605016337a62.json) · `bnbc:2020:p06:chapter:10:clause:10.9.3`
+- [Evaluation of Existing Structures](../records/b7/b74f6a0b564eb7671cf8adc5564145538d40a55e0baa63a1dc2bdfc6d0e52d38.json) · `bnbc:2020:p06:chapter:10:clause:10.9`
+- [Evaluation Report](../records/19/197fee7db1f1379eccb96d49855555a7101e5b4ef3e061336c7931b9170a5fff.json) · `bnbc:2020:p06:chapter:10:clause:10.9.5`
+- [Expansion and Contraction](../records/63/63cb4afe329221dfe837406f3f19d18d1f60ecf23baf1e941ad2de5b76ce0096.json) · `bnbc:2020:p06:chapter:10:clause:10.12.7`
+- [Eyebars](../records/3b/3b540203c323d699daf83ed56894ef77bcfad251dc4180c168d405b23ebf9e30.json) · `bnbc:2020:p06:chapter:10:clause:10.4.6`
+- [Fabrication](../records/b5/b5be6c925682f2b8b33f8395ed8b29be8b87ffe80db2e3447df01e9f636abbda.json) · `bnbc:2020:p06:chapter:10:clause:10.13.4`
+- [Fabrication, Erection and Quality](../records/f3/f3531effc941834cd4c090ba5b64017103ee59a45702f95d965ba5c6afc3b00a.json) · `bnbc:2020:p06:chapter:10:clause:10.2.5`
+- [Fabrication, Erection and Quality Control](../records/fa/fad1ae138ecdf97289b2b75575eb661fb50b90b3c569a4ddd545a512953be6c5.json) · `bnbc:2020:p06:chapter:10:clause:10.13`

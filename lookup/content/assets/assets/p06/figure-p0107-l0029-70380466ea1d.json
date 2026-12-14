@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    125.9999,
+    432.0151,
+    485.87697,
+    441.0151
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 29,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.2.8:at:pdf-0107-line-0029-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.8",
+  "official_reference_id": "bnbc:2020:p06:figure:6.2.8",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 107,
+  "raw_line_sha256": "8e9c6ef928b287f23f0d60e3c3497b5824579165e524b35fdad5a35d8a9be7dc",
+  "raw_page": "raw/part-06/page-0107.json",
+  "raw_page_sha256": "5b6fd5b6140433bce3183d1cff67ca8beb89dd8a2050744c5fa1d4545c3d6c19",
+  "raw_text": "Figure 6.2.8 External pressure coefficients, Cp main wind force resisting system component",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0107-l0029-70380466ea1d.png",
+    "pdf_page": 107,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "635211a1f99db92845d15429be706bf7ccdf2abb2c6b07ba0e5d4de392685f07",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.4.17"
+  ],
+  "text_offset": 0
+}

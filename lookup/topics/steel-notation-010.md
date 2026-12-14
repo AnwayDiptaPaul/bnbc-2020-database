@@ -1,0 +1,42 @@
+# steel-notation
+
+- [Notation for Required compressive strength using LRFD load](../records/e3/e34c96688959ba4fe032b5e38e5bef04670f35fe4e121a5077922c60a97b8752.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0728-line-0044`
+- [Notation for Required flexural strength](../records/46/46d5a5421a9f88a5de45fbe7d592c3dcf8e2c6693a5a993f64b41265716bb436.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0725-line-0015`
+- [Notation for Required flexural strength](../records/ba/ba58dbb9704d86ca88ee34c661eed1587987f8b3525504b9e4f4c74a915b514b.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0726-line-0030`
+- [Notation for Required flexural strength in chord](../records/2f/2ffd6b8c640fd12a72c2a8884acdb508590975b4d46ee193d471bbf772025716.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0725-line-0012`
+- [Notation for Required flexural strength in chord](../records/8e/8e770d1fc701f2fd229fa0a482338b0779f625dc88e372cd47f4922f4849bc0a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0726-line-0022`
+- [Notation for Required flexural strength in chord](../records/81/813bd59d2b15e3ab41e069cd00792b19b22c6994f06c67b3668f1608355f0bfe.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0726-line-0033`
+- [Notation for Required flexural strength using LRFD or ASD load](../records/92/92f4e46d7123f2260fdfc0902d95a977bda3998c93289a5221327fba1c189f6d.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0726-line-0019`
+- [Notation for Required flexural stress at the point of consideration (major](../records/53/538d4c47b5b787cf694237f7ebb8db2e6b4cc4d4606cbea74212ad8edee31834.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0734-line-0028`
+- [Notation for Required in-plane flexural strength in branch](../records/cd/cd1e93cb43efda278162cbb54c7ac5482af679f180e39c2324f80747d499cf1f.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0726-line-0026`
+- [Notation for Required out-of-plane flexural strength in branch](../records/cf/cf4f1e883b510764ed592c1266244aaa356f83a4a1f0d11beca9895fc96df917.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0726-line-0028`
+- [Notation for Required second-order axial strength using LRFD or ASD load](../records/bc/bc5037bee20b81b276006e019d106c55c1659441f6cbe3313e0a7d8daaa34c60.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0728-line-0022`
+- [Notation for Required second-order flexural strength under LRFD or ASD](../records/3c/3c7ed7b2fd782a23bd07056a406554fded1f0c1dc9d2f53a596509997459ff06.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0726-line-0016`
+- [Notation for Required shear strength at the location of the stiffener](../records/fe/fe9604bdede263bb83e116cde25cca7dbbfbc3db204b56219306b9d1cf832d45.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0731-line-0039`
+- [Notation for Required shear strength per unit area](../records/fc/fc3213d74b25b60ba45fea6a37b86857d688863f8700aa89c2ccd62f4721edec.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0734-line-0037`
+- [Notation for Required shear strength using ASD load combinations](../records/2b/2b6a6f2a6003ea7debfd9aaf4aa1d545ca2073b2993a170b676c70c070cc5817.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0731-line-0024`
+- [Notation for Required shear strength using LRFD load combinations](../records/75/7584dfff2cb4ef9da2bdd200616bf8e8d4275e262eced4af5cbb75ed803b1c6a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0731-line-0044`
+- [Notation for Required shear strength using LRFD or ASD load](../records/a3/a3ad2c56981e489fe7a6ff0fb1748a4300941d7fc0b85e3246c1da6042f45636.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0731-line-0041`
+- [Notation for Required strength](../records/d4/d46b313bc8e5d894e5bb6823eb98201eb4bed30809a0bcd0b93ff326e753bb14.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0728-line-0031`
+- [Notation for Required strength](../records/49/49507435c3317f5ddbd69d2192baee44cb6833a9bc159dd32c2c7965a8482379.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0730-line-0009`
+- [Notation for Required strength (ASD)](../records/7b/7bcbf5eca2d334a25513e998f12948b3af6bbc169512c194c7213de2c7060d47.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0729-line-0024`
+- [Notation for Required strength (LRFD)](../records/88/885973ba6ed53b28348df36f54d39c5a13ca5ecaf0cc4f146a73b27adc978061.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0730-line-0007`
+- [Notation for Required strength of lateral brace at ends of the link](../records/1e/1ed1003ff0b916e8bab98d6e45ec09cfc658d0703a1f6dd1c45717fc9eac8b5a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0727-line-0029`
+- [Notation for Required tensile strength using LRFD or ASD load](../records/20/209274609992dc1fd78e94c6ffea7514e2a95a74e4120154c34d6f5915c977d4.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0728-line-0028`
+- [Notation for Required torsional strength](../records/8d/8da2b0c2d227ff6a359360ce0568164222679a3b1272beed3c7fc24ae26cbbb5.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0731-line-0009`
+- [Notation for Resistance factor](../records/6e/6e18d996e8bbccd09976858676155108aa5e55127553b8775e929e35bd202603.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0741-line-0028`
+- [Notation for Resistance factor](../records/a5/a56957ed5d0bd9247917c8a9ea674db1f16fb7fb1e697a1950d78c239d666820.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0741-line-0030`
+- [Notation for Resistance factor for compression](../records/f8/f89ff1c4c431270c579b8bbd765f717763b3c51a5b94daef33c66919ee637ef6.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0741-line-0036`
+- [Notation for Resistance factor for compression](../records/30/3059cbe03ce5de93506a0e69bad881b1b88c7046b825f76c86955b65300dcbc9.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0741-line-0038`
+- [Notation for Resistance factor for flexure](../records/c5/c5673980bf625d9d471824181a02cf189396549d3fa60047decf50e3019db4fb.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0741-line-0032`
+- [Notation for Resistance factor for flexure](../records/e6/e69ae37141658dfb42d2c9b42ded4fc33db1095d22b1edfc49e832b5bec7c40b.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0741-line-0034`
+- [Notation for Resistance factor for shear](../records/76/76820d91c986f9125d1391afacd22ffa21301d4d99946936c1f4e6c734b5dcb9.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0741-line-0046`
+- [Notation for Resistance factor for shear](../records/22/22c11934b530b4990ebf885e1f529e687fab670200cdb5904823321adf1385a3.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0742-line-0005`
+- [Notation for Resistance factor for shear on the failure path](../records/49/4943d7fa50e29db727d2ea1cea6c50d2e13aece51e4d0b7e682fc4c704ebfe89.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0741-line-0040`
+- [Notation for Resistance factor for shear strength of panel zone of beam-](../records/ab/ab17bea238712f75657e23f57b24c457e6df8aeb45a78079d61940e7ee2f5e48.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0742-line-0003`
+- [Notation for Resistance factor for tension](../records/f7/f779f8ed1b3e3c0e79615e74d5cfc05e3dde720699589956ff4faa8d9f1dbbf3.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0741-line-0044`
+- [Notation for Resistance factor for torsion](../records/7f/7f699f211f943c09b37531483de2e553b3676beb8b8141a6d6c921e962ed68ca.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0741-line-0042`
+- [Notation for Roller diameter](../records/00/00bc2c651539648aa20d1178daf0c838ded7208c2d37802b708d1b7ed66ea042.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0734-line-0007`
+- [Notation for Safety factor](../records/1e/1ee87c0990c8bb3f5d65b4aad6a7b7ccfe2f792166057357a31b6a8c05d9c511.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0742-line-0009`
+- [Notation for Safety factor](../records/e4/e44866a06a44ad777ae763ba2034de4ad1f544722e19ce0034c015715ea01948.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0742-line-0011`
+- [Notation for Safety factor for compression](../records/ea/ea71c6fc29b1dd35f5635bb30c47b2fe2f700f6ca683f8bb1693f1b7fd1c9504.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0742-line-0017`

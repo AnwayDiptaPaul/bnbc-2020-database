@@ -1,0 +1,36 @@
+- [6.9.2.3 · Equilibrium checks of internal resistances and external loads shall be](../records/b6/b6765f960b15fed489842d01061a4ec7f82c1e5b3a91cb253bef4b4f0ceabab8.json) · PDF 514
+- [6.9.2.4 · Experimental or numerical analysis procedures shall be permitted](../records/c5/c543fea6443c8a58a2f278d9e2d9d9c69009f5be822f20b349237efa75e32a2d.json) · PDF 514
+- [6.9.2.5 · Approximate methods of analysis shall be permitted where it can be](../records/bb/bba6f1b2b410a784327d06202d937a44a07f9ad410bec7479b4e532ed60ec8ed.json) · PDF 514
+- [6.9.2.6 · The thickness of a shell and its reinforcement shall be proportioned for](../records/02/02defd5cd394c9c48ee3ec8b0df024d180acad80f627f89740b214bc60fe4e44.json) · PDF 514
+- [6.9.2.7 · Shell instability shall be investigated and shown by design to be](../records/99/99d86c46f445a37cba45851d6eaa065a6b51e3679f88bf9d449edbf49c2512a7.json) · PDF 514
+- [6.9.2.8 · Auxiliary members shall be designed according to the applicable](../records/a0/a06802de0d4664bbadac35b6dfb6d0ff9a870d3332d4c003130d1b4cc4fdcf38.json) · PDF 515
+- [6.9.2.9 · Strength design of shell slabs for membrane and bending forces shall be](../records/f5/f5c8a2c59eed0a34cde7dbdd73666fd1dd1962f27c1139405d0e08ad62b7462b.json) · PDF 515
+- [6.9.2.10 · In a region where membrane cracking is predicted, the nominal](../records/ad/ad163622c328258b350ee9698fa64decde646920ca25c752187724824a25f25b.json) · PDF 515
+- [6.9.3 · Design Strength of Materials](../records/52/5272c9c53cf61b365ee0cb931eb95c8ff350298bd479467d94c94428ec16be96.json) · PDF 515
+- [6.9.3.1 · r](../records/6b/6bb220fcb03f0b46824deabb4d16ddbdbfa3d9a27f37bb689ab2d02f9b47f0f4.json) · PDF 515
+- [6.9.3.2 · Specified yield strength of reinforcement (cid:6)(cid:8) shall not exceed 420 MP](../records/7a/7a50300bccdf6f9fccd983da22ea03e75611b48e7d007a429f39b95ee7c014a2.json) · PDF 515
+- [6.9.4 · Shell Reinforcement](../records/79/797a2ed5b7d4e250e1c957be49d70c741c3a14275114cd855b311451374bd3e9.json) · PDF 515
+- [6.9.4.1 · Shell reinforcement shall be provided to resist tensile stresses from](../records/35/356f66027c86de6e679a419940e8f00679bfb6a051f632224c85e915b8c143a0.json) · PDF 515
+- [6.9.4.2 · Tensile reinforcement shall be provided in two or more directions and](../records/01/01c17606e8e5681624a594a306ae06191d2c69491661f93779ad2c70e35aed05.json) · PDF 515
+- [6.9.4.3 · The area of shell reinforcement at any section as measured in two](../records/1c/1c9c610e7d2a6d054b282a6ef7966c5a300d605e5d0c3717d282dfd8fd96651b.json) · PDF 515
+- [6.9.4.4 · Reinforcement for shear and bending moments about axes in the plane](../records/30/30a2195288abd4b9bec704797ed1bf5e45e80536ffa329a5129043d559d893f6.json) · PDF 515
+- [6.9.4.5 · The area of shell tension reinforcement shall be limited so that the](../records/93/93037ab3269176abcc17a144497ea4017e2c97c9658e338d2314bea872cdc0c6.json) · PDF 515
+- [6.9.4.6 · In regions of high tension, membrane reinforcement shall, if practical,](../records/48/480cfe6f1f6c4213c0408657f99c5d55aa044fe282e164eb7c056b7aa91d59ab.json) · PDF 516
+- [6.9.4.7 · If the direction of reinforcement varies more than 10o from the](../records/ac/ac57a274f66b8ef9a0e7cae5199acb038ef1fd6e828d93ea9f0259e538f51ab8.json) · PDF 516
+- [6.9.4.8 · Where the magnitude of the principal tensile membrane stress within](../records/64/648deb8c1890260efc9e4d079c08a9b0a5b43d3716c96f56be95cab5e3ffb9d4.json) · PDF 516
+- [6.9.4.9 · Reinforcement required to resist shell bending moments shall be](../records/2b/2b2ea520371470db0eb1175ced2cc80f8b86c7ef50dc4b42c8a07609771ad97f.json) · PDF 516
+- [6.9.4.10 · Shell reinforcement in any direction shall not be spaced farther apart](../records/d9/d96b7a38b20d1edd4222d6de6034f48c07c14fc0c82ab9fd60d72e04007225af.json) · PDF 516
+- [6.9.4.11 · Shell reinforcement at the junction of the shell and supporting](../records/71/718edd76c28825b5011f2c50c3d8f0ce2b230f95a4cabd289d62bab46b0102ff.json) · PDF 516
+- [6.9.4.12 · Splice lengths of shell reinforcement shall be governed by the](../records/98/98bd3e072dcb34ec6a8583f1d218ed2fa498bb9a9fbc41bac1384476288b9e72.json) · PDF 516
+- [6.9.5 · Construction](../records/4e/4eb8d83f43694d068659e32de1eb71138963488face82064d63f32def49c8fbe.json) · PDF 517
+- [6.9.5.1 · When removal of formwork is based on a specific modulus of elasticity](../records/5f/5f66ce127527b6f34637cf486334f42f822de2e6f532be6c3bd2889107f7dc56.json) · PDF 517
+- [6.9.5.2 · Contract documents shall specify the tolerances for the shape of the](../records/d3/d32ea7fe46bd1cd8ffa52323dfe0719a65afd1417f97cfa7560423713c80a4e6.json) · PDF 517
+- [6.10 · Precast Concrete](../records/b9/b9d0ca1c941c4706b89867a3c1e3be9b664fd258c0bef61040310cb75719cb61.json) · PDF 517
+- [6.10.1 · Scope](../records/fe/fe728d3649f56d51ef5d0a7e3b875ec6835fc224b009671efeb5eb1500903545.json) · PDF 517
+- [6.10.1.1 · All provisions of this Code, not specifically excluded and not in](../records/09/09534ca5d95675cf55621f9037a498301f7d8bc1f7152901473bd6a6d8761c37.json) · PDF 517
+- [6.10.2 · General](../records/d3/d3394f20bbc3f10420d4e5314ce7982b5ddd3759acf6054c5222ce758cff6cb2.json) · PDF 517
+- [6.10.2.1 · Design of precast members and connections shall include loading and](../records/d3/d3d2537d256bb6fcef895a451387a2064e3dd6c201f8326cc1481e651c307807.json) · PDF 517
+- [6.10.2.2 · When precast members are incorporated into a structural system, the](../records/85/85caa69e7584e7ffde0f8655ead7c6dad0bdb06109615cdf0dc5e0e4c553a606.json) · PDF 517
+- [6.10.2.3 · Tolerances for both precast members and interfacing members shall](../records/b0/b0785fcbdc21289670f894df369cf2b482e84ceb4b1ede6fad3a5a287953aad9.json) · PDF 517
+- [6.10.2.4 · In addition to the requirements for drawings and specifications in](../records/2f/2f692788e542419048200258f9027d0aecb80b2cbcb83918391c62fca1fa62e3.json) · PDF 517
+- [6.10.3 · Distribution of Forces in Members](../records/c3/c3a581bfc6af8069318a55ba2c64aa721fcea34256cb8fab3723237854f21698.json) · PDF 517

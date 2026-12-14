@@ -1,0 +1,36 @@
+- [E.3.7 · Utility Lines and Drainages](../records/38/38d2def9339bff67f6fad7e095f04ab8f6a088522718b2de784877e73d521ad6.json) · PDF 226
+- [E.3.7.1 · Underground or surface lines and drainages](../records/33/33b1ab68a866bb3fd749c90870a4291926a61e411635c4589fcdc123118dd688.json) · PDF 226
+- [E.3.7.2 · Vertical utility lines or drainages](../records/1b/1b2b3d632803e39de66cccf5f2c10477e2228951c6c4fda1caa1d6fc301534a3.json) · PDF 226
+- [E.3.7.3 · Prevention of leakage](../records/69/692905917500837c60cf8664a334e3dcf471ef226e08d8709a9aabc780bb688d.json) · PDF 226
+- [E.4 · Other Requirements](../records/52/522bd985121c937641bd8eeada5c1585f48f3c4d6048eee6f7aeb2d07ee2d33e.json) · PDF 226
+- [F.1 · Introduction](../records/5a/5a6bd4519eb2982a0322305bf7e445c4f292dbf06d83beeb50df0e3eab659c41.json) · PDF 227
+- [F.2 · DEFINITIONS](../records/93/9308316a38771f5b46b85fd6857590c4c6591a0a15c6ed7e4b7e16c0e4d646ad.json) · PDF 227
+- [F.3 · Road Hierarchy Guidelines For New Development](../records/af/af8f5dfecb0379b8c1f3424f178fdcd78d95282c139bf24a409760e69ef40f18.json) · PDF 228
+- [F.4 · Guidelines For Pedestrian Walkway](../records/a7/a787754b1299eb36f1356ded5a035bb4abccf0b2af1201845e05a4d40f4f5782.json) · PDF 231
+- [F.4.1 · Any pedestrian path should be part of a pedestrian network connecting building](../records/3f/3f2ff70c6e795c0b2253a8459330e136c9e8e7996be9e4a11fabe414c7b8912c.json) · PDF 231
+- [F.4.2 · Pedestrian path or walkways should be separated and protected from vehicular](../records/bf/bf6ebd65b7bfc700f9c014c36132d8a1dc3d9622a37c5d1ed0b466599b51b266.json) · PDF 231
+- [F.4.3 · The minimum width of a pedestrian walkway which is not enclosed by adjacent](../records/a9/a9dc32deefbcd213596ffac5e80d610a0a6af294ae3d3db4057a9d2da632d785.json) · PDF 231
+- [F.4.4 · All public transport terminal and stoppages shall have dedicated planning for](../records/99/9921b82fc6fc32c07d718b86e1a33eef553b23bd60ca2fbaad248cd315d3c44b.json) · PDF 232
+- [F.5 · Guidelines For On-Street Parking](../records/df/df96aad87f17df0620ae7579e2772d0bbc52a160c54e3ef41c9f832a61d1cd99.json) · PDF 232
+- [F.5.1 · Parking along Primary Road](../records/76/7689d6ca9dc9e45f08066ae78f679c4761427fea312138621ca4f9fd8d56ee3d.json) · PDF 232
+- [F.5.2 · Parking along Non-Primary Roads](../records/fb/fb8e7227fe6bef9cd500da19d1b6345aa54eeedf0cbf13725f4daaa45764dd1b.json) · PDF 232
+- [F.5.3 · Parking for Service Vehicles](../records/91/912f7097b6104115647ca93760638b755986cb38effbe172923f13672b055bc1.json) · PDF 232
+- [F.5.4 · Omission and Conversion of Existing Parking](../records/f9/f99248010c27d649a8ea26aa751cb8545d65fc5710d96f8d62ca3db7865f5d49.json) · PDF 233
+- [F.5.5 · Parking Design Considerations](../records/91/919f8aef7f773a6788247b64c9eeeea16a580b858395e1d14c0a90c463c332de.json) · PDF 233
+- [F.6 · Minimum Requirement For off-Street Parking](../records/68/6873d0ea01a605af70d0d78013e9c9486371fdb17dd2915821e3a55c850e0702.json) · PDF 233
+- [F.7 · Car Parking Layout Guidelines](../records/bc/bc81be37ec86d6d57f67ec92f376b5918d824f0e61e2dbda8b13d18d5ec53cc0.json) · PDF 236
+- [F.7.1 · Parking Stalls](../records/ea/ea7fb99cbb194def70e00c9466fe42084b09af567d9c47a5c0d77b1600800199.json) · PDF 236
+- [F.7.2 · Minimum Width of Driveway](../records/71/71d2f97ce3f5896776e5597e3fc79c75f374824d880477a4c3b993e6689d92f0.json) · PDF 237
+- [F.7.3 · Minimum Dimension for Carriageway Ramps](../records/eb/ebc659993033a7b9ca219cc57fdb52d6d0030343e30f0dd3a7d05bed5e74efb2.json) · PDF 238
+- [F.7.3.1 · Width of carriageway ramp](../records/c8/c80c22805f6245d2bb4d486127491d479e9386369d600e0ef2a74374091d5328.json) · PDF 238
+- [F.7.3.2 · Carriageway ramp gradient](../records/6e/6ee3a3bcb1d9948314630d37f1ae8c2338e9c6425bbedec9846f94b73fc9547e.json) · PDF 239
+- [F.7.3.3 · Parking ramp](../records/5a/5a07262b7213fcd3aa14fe13369c3f9944d6e51c9c1d227cee203c81a0d9d66c.json) · PDF 239
+- [F.7.4 · Minimum Headroom](../records/52/5243ba5fa93d3e054ed70ec309dd0f73ff9e095cefaa49b10a936a8bbd1cd17b.json) · PDF 239
+- [F.8 · Motorcycle Parking Provisions](../records/8d/8dc10d2e264acd82f3007f800c3cd0ef683688ce7ec7d4cef465a24511d1373f.json) · PDF 240
+- [F.8.1 · Motorcycle Parking Stall Dimensions](../records/66/667d024df0bb03b96aa42109fe4f8a60730657437d5dab788ffa7e6926b7d2b3.json) · PDF 240
+- [F.8.2 · Stall Location](../records/4d/4d18d462246b3dda358a488cde25bbcabd575fdf2fd7536d7cdc47f28880ced5.json) · PDF 240
+- [F.9 · Provisions For Large Vehicles](../records/68/685a603ddcd0547ea93c398e964edc75c2a5223d6dc1a82c906c31a600d05d55.json) · PDF 241
+- [F.10 · Provisions For Car Lift and Mechanized Parking](../records/76/761bdb5a598bc600ee9b047a56adee15238e641168e1cc1e868bd53cd2b8c929.json) · PDF 241
+- [F.10.1 · General](../records/68/68e0f40ae71d45505ca4bafffc351a049fb7f7bd690684007bef7493aaee5d56.json) · PDF 241
+- [F.10.2 · Guidelines for car lifts in a parking](../records/a2/a2994579c083016a97adb89a300bc83d263e3a596e4030eb356628fa99f0f540.json) · PDF 241
+- [F.10.3 · Guidelines for Mechanized Parking](../records/c9/c9d717edba1369bc4dc0fc58ccde36bc802c54e472a23cafd911b7f8fe5f66ab.json) · PDF 242

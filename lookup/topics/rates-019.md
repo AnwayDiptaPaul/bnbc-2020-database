@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 1185 · CP Single lever pillar cock](../records/cc/ccf0cfdd6969eefe5618e4b3d3cc953a91a681be58b5e10de781dc67bfbdc82f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0050:table:1:row:40`
+- [PWD item 1186 · CP Single lever pillar cock (High top 8")](../records/39/395f43a184aeb11b6ade8cbdd0e904e538b118e0b1151750e0bb3fc1ba155353.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0050:table:1:row:41`
+- [PWD item 1187 · CP Single lever pillar cock (High top 12")](../records/32/327f0a2df5e8b2733eb7fd3273064ebb1a3d3a0ba47e24a4832e64a65311fb1f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:3`
+- [PWD item 1188 · CP Single lever moving pillar cock](../records/c6/c6d9c670116e4a20c35a2f153343943868bb5eaabb0c950907fe5db8d6a2cb61.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:4`
+- [PWD item 1189 · CP Elbow action Pillar cock](../records/f7/f7ad1f80b690b7cf0eef33e8b1b8a9ede3819380864911142f4fed00a5cfe5e0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:5`
+- [PWD item 119 · Sieve No. 4](../records/eb/eb5a9a4144c17a80a295006b5ee3151b2c8c7862e8798aa0eb9fa9e76eee38c5.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0017:table:1:row:28`
+- [PWD item 1190 · CP One way Swan Cock](../records/ec/ec2efffbf3e46809a8a0a9efc115b2e633d5a488f85ee579c649b2a89f4ea4cb.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:6`
+- [PWD item 1191 · CP Two way Swan Cock](../records/98/986859c7a82807901afd6c9761311bc47eac6bcad914649acedb805cf22b7c79.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:7`
+- [PWD item 1192 · CP Tree way Swan Cock](../records/59/5939fcd4a1e7adbe24131bcfed66bbc0b2631e6843455ef4b00bfa33ccb3d558.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:8`
+- [PWD item 1193 · Sensor Type self closing pillar cock](../records/ad/ad91f6398f11f3df818ded95f81a1273af7e58dc1128a1c393722241ce530811.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:9`
+- [PWD item 1194 · Push Type Self closing pillar cock](../records/61/6183ecc5a3466b908dff98c22be558a0a0039553f63ee208eded506dd3bbca98.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:10`
+- [PWD item 1195 · 12 mm CP concealed fixed sink cock](../records/8b/8b344ebae8dd87bd668549b7ff0970694b2e066e3c13d6601f2fe3dce4b756b3.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:11`
+- [PWD item 1196 · 12 mm CP concealed super quality moving sink cock](../records/2a/2ad705e0a25abe7906cd781ec59b63d56af9a7c6c12fce3e7c392860ac7dfeea.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:12`
+- [PWD item 1197 · 12 mm CP concealed special moving sink cock](../records/f0/f07e1027e13a819bf07565453a42af9294607e09d1a0565a4a20f1f3575d3321.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:13`
+- [PWD item 1198 · Single handle/ lever basin mixer](../records/b4/b473651969c758dde9c56ca78cb7ffc6375f6f203736b8ab5399cc6c7f137a49.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:14`
+- [PWD item 1199 · Fixed basin mixer](../records/13/13affd55480e1bb33a314aba8933fb239faec8cb8a79923a6618f8d24ba776aa.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:15`
+- [PWD item 12 · Mosaic mistry](../records/a3/a3184f77a28c92e0c5e770a82c03db91ca9dbc05561d8968f95c9553029d1752.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0014:table:1:row:21`
+- [PWD item 12.1.1.1 · Kathal (SS Fittings)](../records/97/97e9eaf9c9c0eeb5afe027abe1f554f79c78f8c962ca04a84d42c6df6b4c72f6.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0151:table:1:row:5`
+- [PWD item 12.1.1.2 · Kathal (Brass Fittings)](../records/25/256719bcc12423235f747aa06353c5d9bc186f6a482070324a86c57f48af0d78.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0151:table:1:row:7`
+- [PWD item 12.1.2.1 · Gamari (SS Fittings)](../records/d1/d17ba0d976fa760b6efcd69ba4a0db6df7bb389a3dab18ba1d862e80920afbe6.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0151:table:1:row:9`
+- [PWD item 12.1.2.2 · Gamari (Brass Fittings)](../records/10/10a558b73d3c733d115c0bff4315645fdcee4bc6d069ff4e8038009ef806c40d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0151:table:1:row:11`
+- [PWD item 12.1.3.1 · Chattogram Teak (SS Fittings)](../records/5e/5efa0f05a1a08d9e623eaaee3b25e53c174c22d56a9e97d1d0597816d2ec4318.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0151:table:1:row:13`
+- [PWD item 12.1.3.2 · Chattogram Teak ( Brass Fittings)](../records/aa/aadd747f656928ef6a2aafda77adb68f26f7b82ea297bc278e97a1dca5fb261a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0151:table:1:row:15`
+- [PWD item 12.1.4.1 · Myanmar(Burma) Teak (SS Fittings)](../records/1d/1dbe607ccda18805be68de0eb0c61ef593f25d52bd0d3ca942aab46fc6ff04ae.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0151:table:1:row:17`
+- [PWD item 12.1.4.2 · Myanmar(Burma) Teak (Brass Fittings)](../records/88/88d4c0bd53b7f2ca5266208731c08286280652e363887331fa7849de177bc29e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0151:table:1:row:19`
+- [PWD item 12.10.1 · Gamari](../records/37/37f346739b891727704c546f87830e2415d3af3da56541cd4ec5605284e9cf36.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0155:table:1:row:11`
+- [PWD item 12.10.2 · Chapalish](../records/c8/c8eb78182bd4c827b80cce6cd92b5a6341fd2f2091d5e7bd2d547691f1b3cf66.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0155:table:1:row:13`
+- [PWD item 12.10.3 · Chattogram Teak](../records/fc/fc57f7e517d2840d50b2af52f69da7df720c1186fa94e1a18ae0d709bb611a4b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0155:table:1:row:15`
+- [PWD item 12.10.4 · Myanmar (Burma) Teak](../records/9e/9e7fa47443812252bbe324e8781ed692a284b8011f3e7fdba25a586cd9f36a89.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0155:table:1:row:17`
+- [PWD item 12.11.1 · Gamari](../records/73/73c59f7d6729f6a8dad49ee2df6cdba77f4e019a6c8ddb519454a3dbd81ab19b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0155:table:1:row:21`
+- [PWD item 12.11.2 · Chapalish](../records/18/18f18af83304abe6f08785479c6dc61ee979819975cdff87bcd32610a37432ef.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0155:table:1:row:23`
+- [PWD item 12.11.3 · Chattogram Teak](../records/4e/4e97e3ed3d8b052985fa4c3d352f6dd1f2280cd80f6ac3bcb61574fd4913dd82.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0155:table:1:row:25`
+- [PWD item 12.11.4 · Myanmar(Burma) Teak](../records/58/582f4df2fe16859d9700d68c470f8aa276b0ced985a2355f63ecedd24f5ec23a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0155:table:1:row:27`
+- [PWD item 12.12.1.1 · Chattogram Teak (SS Fittings)](../records/80/807ed52727d2f949c44439a0f9aff926c61340a75db036a22f252c6fba061cb6.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0156:table:1:row:5`
+- [PWD item 12.12.1.2 · Chattogram Teak (Brass Fittings)](../records/eb/eb3d6cee4da25ae770795cc9a91a8999d7b6b6112c9c7596d879c2730baae512.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0156:table:1:row:7`
+- [PWD item 12.12.2.1 · Silkarai (SS Fittings)](../records/3a/3a970236c24569bc4b54e24b18598138894149b4d10904f692d8d1c47b73d873.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0156:table:1:row:9`
+- [PWD item 12.12.2.2 · Silkarai (Brass Fittings)](../records/19/193be8013391623413a42c50246c882f58d422779aed7f4a4d8fb57afcf8a4a7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0156:table:1:row:11`
+- [PWD item 12.12.3.1 · Myanmar(Burma) Teak (SS Fittings)](../records/c4/c485be72fafd3a9532c8e06158afa1a8df82321010731f2a0b41dea574c623c9.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0156:table:1:row:13`
+- [PWD item 12.12.3.2 · Myanmar(Burma) Teak (Brass Fittings)](../records/ec/ec5b25e2106eac62ba7241f7492fd4f5ef949b6af18d06302bc399ee31025000.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0156:table:1:row:15`
+- [PWD item 12.13.1.1 · Kathal (SS Fittings)](../records/9d/9d96b0f2dc7971577f79807074bcb9d51c7eddce0115fa52e2f0074b13da77fa.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0156:table:1:row:19`

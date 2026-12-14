@@ -1,0 +1,42 @@
+# steel-notation
+
+- [Notation for Threads per mm.](../records/d2/d219f08b3f921039387f3593e3f088c3d6486bf9363ca6de442ec89749c183b0.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0736-line-0005`
+- [Notation for Threshold fatigue stress range](../records/ee/eea04fe96d3e7343c60db2750b4a99ae3487da8399baa9aa089c1224f4a3305d.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0720-line-0034`
+- [Notation for Torsional constant](../records/6c/6c4cb2d7ca3179e14890e796e4e4bf985b34893478dbb96d96920bc0add53e34.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0723-line-0026`
+- [Notation for Total cross-sectional area of member](../records/3e/3ecc9da07887332ea7fef3d31a4fb15087fb6cdff298f1917d6b69ff4f2cac75.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0715-line-0038`
+- [Notation for Total effective weld length of groove and fillet welds to](../records/fd/fda12a887dfd01b09569e40484a9eb24a095cb5acdd89533766465c52128331d.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0724-line-0030`
+- [Notation for Total nominal strength of longitudinally loaded fillet welds](../records/66/6632ca2596a063c59f52a8f554bfd073eae3e2ce504e142dededab5a94eca65f.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0730-line-0013`
+- [Notation for Total nominal strength of transversely loaded fillet welds](../records/94/94afa305525ff6ec84940cf28173562a55f227ce9765cfda0d59c51ca8fc20d0.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0730-line-0016`
+- [Notation for Total thickness of fillers](../records/85/85a2addd9471562a696bb52ae63520ab2903993e257b5039549cb3fabd4d8671.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0737-line-0023`
+- [Notation for Transverse center-to-center spacing (gage) between fastener](../records/63/634e303b21a7e565999759c1d6c2719a584638568a952ed77f73b81cc7c85c96.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0734-line-0039`
+- [Notation for Twice the distance from plastic neutral axis to the nearest line](../records/82/8296a9ce7549ad097af4f28dc6482c592aa1ae998361d9e48d1ed968d61affe8.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0735-line-0018`
+- [Notation for Twice the distance from the centroid to the following: the](../records/86/8692f29fb0bd8c6c73e3ca8eaaeabba1b4ae8a259fc3c49f6abe89bb1e7799b8.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0735-line-0009`
+- [Notation for Ultimate strength of HSS member](../records/d4/d4c15284a5a4e0c464e9c234c557815096c1eb69bc7e8e2d7731662c9900c468.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0720-line-0047`
+- [Notation for Unbraced length between stitches of built-up bracing](../records/44/44ddaab17e6f8e4430c85a3a46e786afa4a07dbf7901921fd3ad3befcc1b469f.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0735-line-0044`
+- [Notation for Unbraced length of compression or bracing member](../records/19/190bf4241bcc82a051a48c468a1aaf9cc6f4e2648373f66ebf9fda22fbb561eb.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0735-line-0047`
+- [Notation for Utilization ratio](../records/a8/a8c7abb4439280c537706e92fdaa9e2cbac06360ad88421ae633a6a7abc24320.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0731-line-0015`
+- [Notation for Value of deformation quantity](../records/68/68d860b726e5b7ac6f7aa6029c8bb6c90a3b3b0e4ac5fd375a3875f331055c75.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0740-line-0008`
+- [Notation for Value of deformation quantity](../records/84/84f74772818f54da48410eee9fb426a15cc40c2a40035ed32838e51dd338ceab.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0740-line-0011`
+- [Notation for Value of deformation quantity δ at first significant yield of test Appendix](../records/4b/4bc8bb1aa862b2668bde4aa5c1efbd6389eab28c46357d42e6e3e0fa8e1690c0.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0740-line-0029`
+- [Notation for Wall thickness](../records/df/df2480889e933d1b4963e844ccc43912bdf70cacf38dfc9078fc7593e06ca149.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0737-line-0009`
+- [Notation for Warping constant](../records/ed/eda87031108f52002b39b8257d1590a488770dd9d7bf9e3fd9cdbb3ccd6cc687.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0718-line-0035`
+- [Notation for Web area](../records/54/54104d4c45150411aaec75d09af8d0e791531c6de7a874390692e08e5f655c5a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0717-line-0015`
+- [Notation for Web distortional stiffness](../records/cd/cdd24de0dcddf88f9f96e41e62ac9b0cedb1680c39834ba7db1c88ea1fafd3b8.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0739-line-0039`
+- [Notation for Web plastification factor](../records/eb/eb16d277ea0be4a51f58ad6837b0daa6cf16359ab66c4b0fdb6e7726c213f616.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0729-line-0039`
+- [Notation for Web plastification factor corresponding to the tension flange](../records/60/608e06fdbc77ea94caa6499d46a7be47f3a71dec9b2a0bf16e59bbecc5c39884.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0729-line-0044`
+- [Notation for Web plate buckling coefficient](../records/d1/d12a7faa37768df9dd831c5d5a9c3afb1fe5524b38338a5346efda65063a5211.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0735-line-0035`
+- [Notation for Web shear coefficient](../records/04/04f51be1795fe5d8d784bfbabf29ee1e4c67df11405a8ece66b86167f81b73b4.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0718-line-0033`
+- [Notation for Web stiffener thickness](../records/57/57eb91dee1fe93743043eee089e5e6c6bbf3c62606de527a7932e9d906b24f2c.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0738-line-0023`
+- [Notation for Web thickness](../records/c2/c271016368c6eefa300ce929f9af8ea917f1e5492bab9755b11c90f44525a361.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0738-line-0025`
+- [Notation for Weld leg size](../records/6b/6b495dad6cb42fce142c38787e3718c5902bbd7d0737f6d4076c4227d05a5a05.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0738-line-0037`
+- [Notation for Width of column flange](../records/c3/c3033982f9160324784761a7e745899cbdc0c1d9a4cfa4136b4089883795f3e1.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0733-line-0012`
+- [Notation for Width of column flange](../records/6d/6d6fe1bd36d37dcee969d7366ac4a40b1ca9d9a6453320f355df387d99eab8e0.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0733-line-0014`
+- [Notation for Width of compression element as defined in Specification Sec](../records/f0/f099e092f29603a8660cc05faacf674d663d262091079828de470be46fb87b05.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0733-line-0009`
+- [Notation for Width of cover plate](../records/e6/e6ef292cba65bdc13f1dadcf9fb656773d07589f52a1bc6ff675a3b4c7c54e38.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0738-line-0035`
+- [Notation for Width of panel zone between column flanges](../records/b7/b7f0ad959f195e368083718df8b76b9f706974a449520b1ac4382e23a79cd0be.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0738-line-0044`
+- [Notation for Width of plate](../records/42/42fcb7804eea210832cb62a56837f9e737da7a77a23034d2c0170d69a7bbc609.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0717-line-0042`
+- [Notation for Width of plate](../records/da/da8cb98a4751f8228615f77fc63bb6d866af365ceaac57b2aacb1da25d3540ff.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0717-line-0044`
+- [Notation for Width of rectangular bar parallel to axis of bending](../records/b7/b72747e88f776a64d9bc3b8992f9b5cb9583caf7f8a5ba5e23fc4422d9d4aa08.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0737-line-0013`
+- [Notation for Width of tension flange](../records/0f/0f3c918191169df004178127972cd40f38e53fbcb2097810f8451cac171d37f3.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0733-line-0032`
+- [Notation for Width of the angle leg resisting the shear force](../records/62/624dab0ae6f6c55d8c6e12fcc37edec768c8a2e335b20947209ffdfbec262d06.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0733-line-0007`
+- [Notation for Width of unstiffened compression element; for flanges of](../records/f9/f9c1349c3ad3e2de853f9167e4a6da44be1faaccfe1803a42b13dc91f9604c09.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0732-line-0034`

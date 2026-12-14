@@ -1,0 +1,46 @@
+{
+  "label": "Table 6.D.6",
+  "pdf_page": 1164,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/24/p1164.webp",
+  "columns": [
+    "N range as printed",
+    "condition",
+    "relative density percent",
+    "friction angle degrees"
+  ],
+  "rows": [
+    [
+      "0–4",
+      "very loose",
+      "0–15",
+      "<28"
+    ],
+    [
+      "4–10",
+      "loose",
+      "15–35",
+      "28–30"
+    ],
+    [
+      "10–30",
+      "medium",
+      "35–65",
+      "30–36"
+    ],
+    [
+      "30–50",
+      "dense",
+      "65–85",
+      "36–42"
+    ],
+    [
+      ">50",
+      "very dense",
+      ">85",
+      ">42"
+    ]
+  ],
+  "notes": "Printed bands share endpoints. The surrounding text describes SPT soil correlations as approximate.",
+  "verification": "Checked five property rows, percentage and degree units, and the last three open-ended limits."
+}

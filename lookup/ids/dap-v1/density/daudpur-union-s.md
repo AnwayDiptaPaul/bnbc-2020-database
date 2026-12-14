@@ -1,0 +1,1 @@
+- [Area-based FAR · Rupganj and Kaliganj unions › Daudpur Union-S · Rupganj and Kal](../../../records/a6/a66266481798c9f00bf9798434769b6cf1406841327625869b1a72e90fe4e32e.json) · PDF 497

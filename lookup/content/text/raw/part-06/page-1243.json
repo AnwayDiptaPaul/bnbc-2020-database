@@ -1,0 +1,3219 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4291\n(h) Design of Torsion Reinforcement\n(i) Where torsional moment exceeds torsional moment strength , torsion\nA A4\nreinforcement shall be provided to satisfy Eq. 6.J.23, where torsional moment\nstrength shall be computed by\nA(cid:10)\nA t(cid:1)t x 1 y 1 f y\nT s  0.55 (6.J.25)\ns\nWhere is the area of one leg of closed stirrup resisting torsion within a\ndistance (cid:5) (cid:6)s and t 2y 1 x 1  3,but not more than 1.5. Longitudinal bars\ndistributed around the perimeter of the closed stirrup shall be provided in\naccordance with (iii) below.\n(cid:5)(cid:6)\n(ii) A minimum area of closed stirrup shall be provided in accordance with Sec\nJ.2.7.4(e).\n(iii) Required area of longitudinal bar distributed around the perimeter of the\n(cid:5)d\nclosed stirrup shall be computed by :\n(cid:5)(cid:6)\nx y \nA 2A 1 1\nl t  s  (6.J.26)\n   \n   \nA   2.8xs  T   2A   x 1  y 1  \nor, l  f  V  t s  (6.J.27)\n y T   \n  3C t  \n   \n   \nA  2.8xs T   b w s  x 1  y 1 \nor, l  f  V  3f  s  (6.J.28)\n y T   y \n  3C t  \nWhichever is the greatest\n(iv) Torsional moment strength shall not exceed\nA(cid:10) 4A4\n(i) Spacing Limits for Torsion Reinforcement\n(i) Spacing of closed stirrups shall not exceed the smaller of fghEg , or 300 mm.\ne j\ni\n(ii) Spacing of longitudinal bars, not less than 10 mm diameter, distributed around\nthe perimeter of the closed stirrup shall not exceed 300 mm. At least one\nlongitudinal bar shall be placed in each corner of the closed stirrups.\nBNBC 2020 Part VI Appendix",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.83002,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.83002,
+            83.8923
+          ],
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20214291"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4291"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.75968,
+        278.61626,
+        108.56291
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            97.75968,
+            137.9536,
+            108.31968
+          ],
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56,
+          "text": "(h)"
+        },
+        {
+          "bbox": [
+            143.99964,
+            98.68891,
+            278.61626,
+            108.56291
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "DesignofTorsionReinforcement"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 3,
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "(h) Design of Torsion Reinforcement"
+    },
+    {
+      "bbox": [
+        143.99964,
+        120.64891,
+        486.00624,
+        130.52321
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99964,
+            120.64891,
+            486.00624,
+            130.52321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(i)Wheretorsionalmomentexceedstorsionalmomentstrength,torsion"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "(i) Where torsional moment exceeds torsional moment strength , torsion"
+    },
+    {
+      "bbox": [
+        275.03945,
+        128.27358,
+        448.89031,
+        138.83358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            275.03945,
+            128.27358,
+            446.55116,
+            138.83358
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "AA"
+        },
+        {
+          "bbox": [
+            445.07976,
+            130.46958,
+            448.89031,
+            138.02958
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 2,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "A A4"
+    },
+    {
+      "bbox": [
+        162.00063,
+        133.72921,
+        485.85168,
+        143.60321
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00063,
+            133.72921,
+            485.85168,
+            143.60321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "reinforcementshallbeprovidedtosatisfyEq.6.J.23,wheretorsionalmoment"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "reinforcement shall be provided to satisfy Eq. 6.J.23, where torsional moment"
+    },
+    {
+      "bbox": [
+        162.00212,
+        146.68921,
+        293.52667,
+        156.56321
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00212,
+            146.68921,
+            293.52667,
+            156.56321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "strengthshallbecomputedby"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "strength shall be computed by"
+    },
+    {
+      "bbox": [
+        196.68111,
+        154.31358,
+        205.13306,
+        164.87358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            196.68111,
+            154.31358,
+            202.95237,
+            164.87358
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "A"
+        },
+        {
+          "bbox": [
+            201.48097,
+            156.50958,
+            205.13306,
+            164.06958
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "A(cid:10)"
+    },
+    {
+      "bbox": [
+        245.28051,
+        176.52797,
+        290.25104,
+        188.99483
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            245.28051,
+            176.52797,
+            251.61369,
+            186.91297
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.385,
+          "text": "A"
+        },
+        {
+          "bbox": [
+            251.52067,
+            181.20583,
+            253.6819,
+            188.99483
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.789,
+          "text": "t"
+        },
+        {
+          "bbox": [
+            254.64203,
+            178.42415,
+            261.55645,
+            186.90294
+          ],
+          "font": "AFOOVZ+MalgunGothic",
+          "size": 8.4788,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            256.43932,
+            181.20583,
+            258.60054,
+            188.99483
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.789,
+          "text": "t"
+        },
+        {
+          "bbox": [
+            260.64343,
+            176.52797,
+            265.24561,
+            186.91297
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.385,
+          "text": "x"
+        },
+        {
+          "bbox": [
+            265.07925,
+            181.20583,
+            268.96635,
+            188.99483
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 7.789,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            270.60165,
+            176.52797,
+            275.20383,
+            186.91297
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.385,
+          "text": "y"
+        },
+        {
+          "bbox": [
+            275.27923,
+            181.20583,
+            279.16633,
+            188.99483
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 7.789,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            281.87966,
+            176.52797,
+            284.76121,
+            186.91297
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.385,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            286.7993,
+            181.20583,
+            290.25104,
+            188.99483
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.789,
+          "text": "y"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "AFOOVZ+MalgunGothic",
+          "size": 8.4788
+        },
+        {
+          "characters": 2,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 7.789
+        },
+        {
+          "characters": 3,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.789
+        },
+        {
+          "characters": 4,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.385
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "A t(cid:1)t x 1 y 1 f y"
+    },
+    {
+      "bbox": [
+        199.08028,
+        184.80797,
+        484.60032,
+        197.27483
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            199.08028,
+            184.80797,
+            204.84337,
+            195.19297
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.385,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            205.3224,
+            189.48583,
+            208.34656,
+            197.27483
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.789,
+          "text": "s"
+        },
+        {
+          "bbox": [
+            212.8799,
+            184.84951,
+            218.57043,
+            195.23451
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.385,
+          "text": ""
+        },
+        {
+          "bbox": [
+            221.75935,
+            184.80797,
+            241.00447,
+            195.19297
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 10.385,
+          "text": "0.55"
+        },
+        {
+          "bbox": [
+            453.95998,
+            186.64911,
+            484.60032,
+            196.52311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(6.J.25)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 4,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 10.385
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.789
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.385
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 10.385
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "T s  0.55 (6.J.25)"
+    },
+    {
+      "bbox": [
+        266.5199,
+        195.00583,
+        269.54406,
+        202.79483
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            266.5199,
+            195.00583,
+            269.54406,
+            202.79483
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.789,
+          "text": "s"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.789
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "s"
+    },
+    {
+      "bbox": [
+        162.00137,
+        211.36911,
+        484.37057,
+        221.24311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00137,
+            211.36911,
+            484.37057,
+            221.24311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "Whereistheareaofonelegofclosedstirrupresistingtorsionwithina"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "Where is the area of one leg of closed stirrup resisting torsion within a"
+    },
+    {
+      "bbox": [
+        162.00137,
+        218.99348,
+        484.5493,
+        235.2527
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00137,
+            223.36911,
+            194.57344,
+            233.24311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "distance"
+        },
+        {
+          "bbox": [
+            193.20098,
+            218.99348,
+            199.87276,
+            229.55348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            199.92119,
+            221.18948,
+            203.24127,
+            228.74948
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            200.51743,
+            223.36911,
+            224.4047,
+            233.24311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "sand"
+        },
+        {
+          "bbox": [
+            230.67931,
+            225.26253,
+            237.96272,
+            232.76275
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 7.50022,
+          "text": ""
+        },
+        {
+          "bbox": [
+            236.51929,
+            227.7527,
+            238.60032,
+            235.2527
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.5,
+          "text": "t"
+        },
+        {
+          "bbox": [
+            242.63834,
+            223.3102,
+            248.11791,
+            233.3102
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.0,
+          "text": ""
+        },
+        {
+          "bbox": [
+            250.0799,
+            220.80866,
+            253.103,
+            234.01166
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 13.203,
+          "text": ""
+        },
+        {
+          "bbox": [
+            252.95829,
+            223.2702,
+            257.94879,
+            233.2702
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 10.0,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            259.31888,
+            223.3102,
+            264.79845,
+            233.3102
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.0,
+          "text": ""
+        },
+        {
+          "bbox": [
+            267.35918,
+            223.2702,
+            271.79074,
+            233.2702
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.0,
+          "text": "y"
+        },
+        {
+          "bbox": [
+            271.19927,
+            227.7527,
+            274.94214,
+            235.2527
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 7.5,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            279.95959,
+            223.2702,
+            284.39116,
+            233.2702
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.0,
+          "text": "x"
+        },
+        {
+          "bbox": [
+            283.55974,
+            227.7527,
+            287.30261,
+            235.2527
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 7.5,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            288.1199,
+            220.80866,
+            291.143,
+            234.01166
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 13.203,
+          "text": ""
+        },
+        {
+          "bbox": [
+            294.47975,
+            223.2702,
+            302.25515,
+            233.2702
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 10.0,
+          "text": "3,"
+        },
+        {
+          "bbox": [
+            303.3549,
+            223.36911,
+            484.5493,
+            233.24311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "butnotmorethan1.5.Longitudinalbars"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 7.5
+        },
+        {
+          "characters": 46,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 3,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 10.0
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.5
+        },
+        {
+          "characters": 2,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.0
+        },
+        {
+          "characters": 7,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 7,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 7.50022
+        },
+        {
+          "characters": 2,
+          "font": "VYVCCJ+Symbol",
+          "size": 10.0
+        },
+        {
+          "characters": 2,
+          "font": "VYVCCJ+Symbol",
+          "size": 13.203
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "distance (cid:5) (cid:6)s and t 2y 1 x 1  3,but not more than 1.5. Longitudinal bars"
+    },
+    {
+      "bbox": [
+        161.99999,
+        235.36911,
+        484.68622,
+        245.24311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99999,
+            235.36911,
+            484.68622,
+            245.24311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "distributedaroundtheperimeteroftheclosedstirrupshallbeprovidedin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "distributed around the perimeter of the closed stirrup shall be provided in"
+    },
+    {
+      "bbox": [
+        162.00098,
+        247.36911,
+        274.0207,
+        257.24311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00098,
+            247.36911,
+            274.0207,
+            257.24311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "accordancewith(iii)below."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "accordance with (iii) below."
+    },
+    {
+      "bbox": [
+        387.84007,
+        242.99348,
+        397.88036,
+        253.55348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            387.84007,
+            242.99348,
+            394.51185,
+            253.55348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            394.56028,
+            245.18948,
+            397.88036,
+            252.74948
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 7,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "(cid:5)(cid:6)"
+    },
+    {
+      "bbox": [
+        144.00065,
+        268.36911,
+        485.80825,
+        278.24311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00065,
+            268.36911,
+            485.80825,
+            278.24311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(ii)AminimumareaofclosedstirrupshallbeprovidedinaccordancewithSec"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "(ii) A minimum area of closed stirrup shall be provided in accordance with Sec"
+    },
+    {
+      "bbox": [
+        162.00038,
+        283.36911,
+        202.02361,
+        293.24311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00038,
+            283.36911,
+            202.02361,
+            293.24311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "J.2.7.4(e)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "J.2.7.4(e)."
+    },
+    {
+      "bbox": [
+        144.00016,
+        304.36911,
+        485.81215,
+        314.24311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00016,
+            304.36911,
+            485.81215,
+            314.24311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(iii)Requiredareaoflongitudinalbardistributedaroundtheperimeterofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "(iii) Required area of longitudinal bar distributed around the perimeter of the"
+    },
+    {
+      "bbox": [
+        307.1995,
+        311.99348,
+        316.87005,
+        322.55348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            307.1995,
+            311.99348,
+            313.87128,
+            322.55348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            313.9197,
+            314.18948,
+            316.87005,
+            321.74948
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "d"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 7,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "(cid:5)d"
+    },
+    {
+      "bbox": [
+        162.0009,
+        319.36911,
+        323.73833,
+        329.24311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.0009,
+            319.36911,
+            323.73833,
+            329.24311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "closedstirrupshallbecomputedby:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "closed stirrup shall be computed by :"
+    },
+    {
+      "bbox": [
+        218.6409,
+        326.99348,
+        228.68119,
+        337.55348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            218.6409,
+            326.99348,
+            225.31268,
+            337.55348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            225.36111,
+            329.18948,
+            228.68119,
+            336.74948
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 7,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "(cid:5)(cid:6)"
+    },
+    {
+      "bbox": [
+        260.03955,
+        345.0602,
+        298.59914,
+        357.9482
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            260.03955,
+            345.9482,
+            264.63879,
+            357.9482
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 12.0,
+          "text": ""
+        },
+        {
+          "bbox": [
+            266.04002,
+            345.0602,
+            271.3579,
+            357.0602
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.0,
+          "text": "x"
+        },
+        {
+          "bbox": [
+            276.00016,
+            345.1082,
+            282.57565,
+            357.1082
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 12.0,
+          "text": ""
+        },
+        {
+          "bbox": [
+            284.40017,
+            345.0602,
+            289.71805,
+            357.0602
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.0,
+          "text": "y"
+        },
+        {
+          "bbox": [
+            293.9999,
+            345.9482,
+            298.59914,
+            357.9482
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 12.0,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.0
+        },
+        {
+          "characters": 3,
+          "font": "VYVCCJ+Symbol",
+          "size": 12.0
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "x y "
+    },
+    {
+      "bbox": [
+        226.79972,
+        351.9852,
+        298.59914,
+        365.6282
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            226.79972,
+            353.1002,
+            234.11779,
+            365.1002
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.0,
+          "text": "A"
+        },
+        {
+          "bbox": [
+            238.43967,
+            353.1482,
+            245.01515,
+            365.1482
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 12.0,
+          "text": ""
+        },
+        {
+          "bbox": [
+            245.75973,
+            353.1002,
+            251.74833,
+            365.1002
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 12.0,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            251.39999,
+            353.1002,
+            258.71806,
+            365.1002
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.0,
+          "text": "A"
+        },
+        {
+          "bbox": [
+            260.03955,
+            353.6282,
+            264.63879,
+            365.6282
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 12.0,
+          "text": ""
+        },
+        {
+          "bbox": [
+            270.11856,
+            351.9852,
+            292.09153,
+            358.9852
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 7.0,
+          "text": "11"
+        },
+        {
+          "bbox": [
+            293.9999,
+            353.6282,
+            298.59914,
+            365.6282
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 12.0,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 7.0
+        },
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 12.0
+        },
+        {
+          "characters": 2,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.0
+        },
+        {
+          "characters": 3,
+          "font": "VYVCCJ+Symbol",
+          "size": 12.0
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "A 2A 1 1"
+    },
+    {
+      "bbox": [
+        232.31932,
+        358.6112,
+        484.59944,
+        376.5482
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            232.31932,
+            358.6112,
+            235.35154,
+            365.6112
+          ],
+          "font": "GZQSJW+MTExtra",
+          "size": 7.0,
+          "text": "l"
+        },
+        {
+          "bbox": [
+            256.79971,
+            360.0252,
+            258.74202,
+            367.0252
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.0,
+          "text": "t"
+        },
+        {
+          "bbox": [
+            260.03955,
+            364.5482,
+            264.63879,
+            376.5482
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 12.0,
+          "text": ""
+        },
+        {
+          "bbox": [
+            277.08011,
+            362.5802,
+            281.73924,
+            374.5802
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.0,
+          "text": "s"
+        },
+        {
+          "bbox": [
+            293.9999,
+            364.5482,
+            298.59914,
+            376.5482
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 12.0,
+          "text": ""
+        },
+        {
+          "bbox": [
+            453.9584,
+            359.80911,
+            484.59944,
+            369.68311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(6.J.26)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GZQSJW+MTExtra",
+          "size": 7.0
+        },
+        {
+          "characters": 8,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.0
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.0
+        },
+        {
+          "characters": 2,
+          "font": "VYVCCJ+Symbol",
+          "size": 12.0
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "l t  s  (6.J.26)"
+    },
+    {
+      "bbox": [
+        243.00261,
+        387.00486,
+        364.17968,
+        398.74786
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            243.00261,
+            387.00486,
+            364.17968,
+            398.74786
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "   "
+    },
+    {
+      "bbox": [
+        243.00261,
+        394.92486,
+        364.17968,
+        408.34786
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            243.00261,
+            394.92486,
+            364.17968,
+            408.34786
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "   "
+    },
+    {
+      "bbox": [
+        218.64098,
+        402.44124,
+        410.9786,
+        421.18786
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            218.64098,
+            409.52124,
+            225.29006,
+            420.42424
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.903,
+          "text": "A"
+        },
+        {
+          "bbox": [
+            233.16234,
+            407.88486,
+            247.1814,
+            420.46786
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903,
+          "text": ""
+        },
+        {
+          "bbox": [
+            249.121,
+            402.68124,
+            263.80251,
+            413.58424
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 10.903,
+          "text": "2.8"
+        },
+        {
+          "bbox": [
+            265.08058,
+            402.68124,
+            274.14552,
+            413.58424
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.903,
+          "text": "xs"
+        },
+        {
+          "bbox": [
+            277.68159,
+            405.36486,
+            281.86039,
+            416.26786
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903,
+          "text": ""
+        },
+        {
+          "bbox": [
+            299.64079,
+            402.68124,
+            305.69134,
+            413.58424
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.903,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            325.68122,
+            405.36486,
+            338.61534,
+            420.46786
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903,
+          "text": ""
+        },
+        {
+          "bbox": [
+            341.63984,
+            409.52124,
+            347.08098,
+            420.42424
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 10.903,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            348.95991,
+            409.52124,
+            355.60898,
+            420.42424
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.903,
+          "text": "A"
+        },
+        {
+          "bbox": [
+            360.00089,
+            403.32486,
+            369.21909,
+            421.18786
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903,
+          "text": ""
+        },
+        {
+          "bbox": [
+            372.71891,
+            402.44124,
+            377.55065,
+            413.34424
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.903,
+          "text": "x"
+        },
+        {
+          "bbox": [
+            377.75988,
+            408.7675,
+            380.93384,
+            415.1275
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.36,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            384.48029,
+            402.48486,
+            390.45466,
+            413.38786
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903,
+          "text": ""
+        },
+        {
+          "bbox": [
+            394.91942,
+            402.44124,
+            399.75115,
+            413.34424
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.903,
+          "text": "y"
+        },
+        {
+          "bbox": [
+            400.08059,
+            408.7675,
+            403.25455,
+            415.1275
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.36,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            406.7998,
+            403.32486,
+            410.9786,
+            421.18786
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.36
+        },
+        {
+          "characters": 4,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 10.903
+        },
+        {
+          "characters": 7,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.903
+        },
+        {
+          "characters": 11,
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "A   2.8xs  T   2A   x 1  y 1  "
+    },
+    {
+      "bbox": [
+        162.00046,
+        414.44278,
+        484.59981,
+        430.42786
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00046,
+            415.36911,
+            172.86412,
+            425.24311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "or,"
+        },
+        {
+          "bbox": [
+            225.47996,
+            414.44278,
+            228.23496,
+            420.80278
+          ],
+          "font": "GZQSJW+MTExtra",
+          "size": 6.36,
+          "text": "l"
+        },
+        {
+          "bbox": [
+            243.00261,
+            418.32486,
+            247.1814,
+            429.22786
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903,
+          "text": ""
+        },
+        {
+          "bbox": [
+            258.48114,
+            417.92124,
+            261.50642,
+            428.82424
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.903,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            277.68159,
+            415.80486,
+            281.86039,
+            426.70786
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903,
+          "text": ""
+        },
+        {
+          "bbox": [
+            308.40111,
+            416.72124,
+            315.05019,
+            427.62424
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.903,
+          "text": "V"
+        },
+        {
+          "bbox": [
+            325.68122,
+            415.80486,
+            329.86002,
+            426.70786
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903,
+          "text": ""
+        },
+        {
+          "bbox": [
+            355.68011,
+            415.7275,
+            357.44483,
+            422.0875
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.36,
+          "text": "t"
+        },
+        {
+          "bbox": [
+            360.00089,
+            418.32486,
+            369.21909,
+            430.42786
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903,
+          "text": ""
+        },
+        {
+          "bbox": [
+            386.03932,
+            417.92124,
+            390.27253,
+            428.82424
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.903,
+          "text": "s"
+        },
+        {
+          "bbox": [
+            406.7998,
+            419.52486,
+            410.9786,
+            430.42786
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903,
+          "text": ""
+        },
+        {
+          "bbox": [
+            453.95915,
+            415.36901,
+            484.59981,
+            425.24301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(6.J.27)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GZQSJW+MTExtra",
+          "size": 6.36
+        },
+        {
+          "characters": 11,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.36
+        },
+        {
+          "characters": 3,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.903
+        },
+        {
+          "characters": 6,
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "or, l  f  V  t s  (6.J.27)"
+    },
+    {
+      "bbox": [
+        243.00261,
+        423.56124,
+        364.17968,
+        439.66786
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            243.00261,
+            428.76486,
+            247.1814,
+            439.66786
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903,
+          "text": ""
+        },
+        {
+          "bbox": [
+            263.51755,
+            424.2475,
+            266.33603,
+            430.6075
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.36,
+          "text": "y"
+        },
+        {
+          "bbox": [
+            277.68159,
+            426.24486,
+            281.86039,
+            437.14786
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903,
+          "text": ""
+        },
+        {
+          "bbox": [
+            284.16126,
+            423.56124,
+            290.21181,
+            434.46424
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.903,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            294.60138,
+            423.60486,
+            364.17968,
+            439.66786
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.36
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.903
+        },
+        {
+          "characters": 5,
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": " y T   "
+    },
+    {
+      "bbox": [
+        243.00261,
+        431.96124,
+        364.17968,
+        446.74786
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            243.00261,
+            434.88486,
+            281.86039,
+            446.74786
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903,
+          "text": ""
+        },
+        {
+          "bbox": [
+            304.44065,
+            431.96124,
+            309.88179,
+            442.86424
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 10.903,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            310.08092,
+            431.96124,
+            317.3394,
+            442.86424
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.903,
+          "text": "C"
+        },
+        {
+          "bbox": [
+            318.5987,
+            438.2875,
+            320.36342,
+            444.6475
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.36,
+          "text": "t"
+        },
+        {
+          "bbox": [
+            325.68122,
+            434.88486,
+            364.17968,
+            446.74786
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 10.903
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.36
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.903
+        },
+        {
+          "characters": 4,
+          "font": "VYVCCJ+Symbol",
+          "size": 10.903
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "  3C t  "
+    },
+    {
+      "bbox": [
+        241.68352,
+        456.14314,
+        346.41491,
+        467.24814
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            241.68352,
+            456.14314,
+            346.41491,
+            467.24814
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "   "
+    },
+    {
+      "bbox": [
+        241.68352,
+        463.58314,
+        346.41491,
+        476.24814
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            241.68352,
+            463.58314,
+            346.41491,
+            476.24814
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "   "
+    },
+    {
+      "bbox": [
+        220.68349,
+        470.74208,
+        386.25407,
+        488.36813
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            220.68349,
+            477.46208,
+            226.94349,
+            487.72708
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.265,
+          "text": "A"
+        },
+        {
+          "bbox": [
+            233.16274,
+            475.82314,
+            245.61779,
+            487.76814
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265,
+          "text": ""
+        },
+        {
+          "bbox": [
+            246.72248,
+            470.98208,
+            259.64582,
+            481.24708
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 10.265,
+          "text": "2.8"
+        },
+        {
+          "bbox": [
+            260.16234,
+            470.98208,
+            268.69684,
+            481.24708
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.265,
+          "text": "xs"
+        },
+        {
+          "bbox": [
+            270.84201,
+            473.42314,
+            274.77628,
+            483.68814
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265,
+          "text": ""
+        },
+        {
+          "bbox": [
+            289.56138,
+            470.98208,
+            295.25787,
+            481.24708
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.265,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            311.64134,
+            473.42314,
+            323.14593,
+            487.76814
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265,
+          "text": ""
+        },
+        {
+          "bbox": [
+            326.39739,
+            470.74208,
+            331.52014,
+            481.00708
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.265,
+          "text": "b"
+        },
+        {
+          "bbox": [
+            331.56043,
+            476.61952,
+            335.54683,
+            482.60752
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 5.988,
+          "text": "w"
+        },
+        {
+          "bbox": [
+            336.47906,
+            470.74208,
+            340.46456,
+            481.00708
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.265,
+          "text": "s"
+        },
+        {
+          "bbox": [
+            342.48064,
+            471.62313,
+            350.61491,
+            488.36813
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265,
+          "text": ""
+        },
+        {
+          "bbox": [
+            353.27825,
+            470.74208,
+            357.82725,
+            481.00708
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.265,
+          "text": "x"
+        },
+        {
+          "bbox": [
+            357.47911,
+            476.73952,
+            360.46742,
+            482.72752
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 5.988,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            363.35989,
+            470.78313,
+            368.98467,
+            481.04814
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265,
+          "text": ""
+        },
+        {
+          "bbox": [
+            372.11822,
+            470.74208,
+            376.66722,
+            481.00708
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.265,
+          "text": "y"
+        },
+        {
+          "bbox": [
+            376.55877,
+            476.73952,
+            379.54708,
+            482.72752
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 5.988,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            382.3198,
+            471.62313,
+            386.25407,
+            488.36813
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 5.988
+        },
+        {
+          "characters": 3,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 10.265
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 5.988
+        },
+        {
+          "characters": 8,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.265
+        },
+        {
+          "characters": 11,
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "A  2.8xs T   b w s  x 1  y 1 "
+    },
+    {
+      "bbox": [
+        162.00086,
+        481.12901,
+        484.59984,
+        497.24813
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00086,
+            481.12901,
+            172.86373,
+            491.00301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "or,"
+        },
+        {
+          "bbox": [
+            226.56031,
+            482.12994,
+            229.15416,
+            488.11794
+          ],
+          "font": "GZQSJW+MTExtra",
+          "size": 5.988,
+          "text": "l"
+        },
+        {
+          "bbox": [
+            241.68352,
+            485.66314,
+            245.61779,
+            495.92814
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265,
+          "text": ""
+        },
+        {
+          "bbox": [
+            254.52208,
+            485.50208,
+            257.37033,
+            495.76708
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.265,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            270.84201,
+            483.26314,
+            274.77628,
+            493.52814
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265,
+          "text": ""
+        },
+        {
+          "bbox": [
+            297.12099,
+            484.30208,
+            303.38098,
+            494.56708
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.265,
+          "text": "V"
+        },
+        {
+          "bbox": [
+            311.64134,
+            483.26314,
+            315.57562,
+            493.52814
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265,
+          "text": ""
+        },
+        {
+          "bbox": [
+            325.80039,
+            485.50208,
+            330.92314,
+            495.76708
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 10.265,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            332.75914,
+            485.50208,
+            335.60739,
+            495.76708
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.265,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            342.48064,
+            485.66313,
+            350.61491,
+            497.24813
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265,
+          "text": ""
+        },
+        {
+          "bbox": [
+            364.55861,
+            485.50208,
+            368.54411,
+            495.76708
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.265,
+          "text": "s"
+        },
+        {
+          "bbox": [
+            382.3198,
+            486.98313,
+            386.25407,
+            497.24813
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265,
+          "text": ""
+        },
+        {
+          "bbox": [
+            453.95943,
+            481.12901,
+            484.59984,
+            491.00301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(6.J.28)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GZQSJW+MTExtra",
+          "size": 5.988
+        },
+        {
+          "characters": 11,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 10.265
+        },
+        {
+          "characters": 4,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.265
+        },
+        {
+          "characters": 6,
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "or, l  f  V  3f  s  (6.J.28)"
+    },
+    {
+      "bbox": [
+        241.68352,
+        490.78208,
+        346.41491,
+        505.76814
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            241.68352,
+            495.50314,
+            245.61779,
+            505.76814
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265,
+          "text": ""
+        },
+        {
+          "bbox": [
+            258.84285,
+            491.37952,
+            261.49647,
+            497.36752
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 5.988,
+          "text": "y"
+        },
+        {
+          "bbox": [
+            270.84201,
+            493.10314,
+            274.77628,
+            503.36814
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265,
+          "text": ""
+        },
+        {
+          "bbox": [
+            276.24173,
+            490.78208,
+            281.93823,
+            501.04708
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.265,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            285.2416,
+            490.82314,
+            315.57562,
+            503.36814
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265,
+          "text": ""
+        },
+        {
+          "bbox": [
+            337.07992,
+            491.37952,
+            339.73354,
+            497.36752
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 5.988,
+          "text": "y"
+        },
+        {
+          "bbox": [
+            342.48064,
+            495.50313,
+            346.41491,
+            505.76813
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 5.988
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.265
+        },
+        {
+          "characters": 5,
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": " y T   y "
+    },
+    {
+      "bbox": [
+        241.68352,
+        498.70208,
+        346.41491,
+        512.60814
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            241.68352,
+            501.50314,
+            274.77628,
+            512.60814
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265,
+          "text": ""
+        },
+        {
+          "bbox": [
+            293.64161,
+            498.70208,
+            298.76436,
+            508.96708
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 10.265,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            298.3207,
+            498.70208,
+            305.15445,
+            508.96708
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.265,
+          "text": "C"
+        },
+        {
+          "bbox": [
+            305.521,
+            504.69952,
+            307.1825,
+            510.68752
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 5.988,
+          "text": "t"
+        },
+        {
+          "bbox": [
+            311.64134,
+            501.50314,
+            346.41491,
+            512.60814
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 10.265
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 5.988
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.265
+        },
+        {
+          "characters": 4,
+          "font": "VYVCCJ+Symbol",
+          "size": 10.265
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "  3C t  "
+    },
+    {
+      "bbox": [
+        162.00167,
+        520.84901,
+        263.25908,
+        530.72301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00167,
+            520.84901,
+            263.25908,
+            530.72301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "Whicheveristhegreatest"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "Whichever is the greatest"
+    },
+    {
+      "bbox": [
+        144.0022,
+        538.84901,
+        348.48833,
+        548.72301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.0022,
+            538.84901,
+            348.48833,
+            548.72301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(iv)Torsionalmomentstrengthshallnotexceed"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "(iv) Torsional moment strength shall not exceed"
+    },
+    {
+      "bbox": [
+        272.88186,
+        546.47338,
+        365.73092,
+        557.03338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            272.88186,
+            546.47338,
+            279.15313,
+            557.03338
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "A"
+        },
+        {
+          "bbox": [
+            277.68173,
+            548.66938,
+            281.33382,
+            556.22938
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        },
+        {
+          "bbox": [
+            351.2417,
+            546.47338,
+            363.39491,
+            557.03338
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "4A"
+        },
+        {
+          "bbox": [
+            361.92037,
+            548.66938,
+            365.73092,
+            556.22938
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 3,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "A(cid:10) 4A4"
+    },
+    {
+      "bbox": [
+        125.99947,
+        555.91978,
+        314.37361,
+        566.72301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99947,
+            555.91978,
+            134.83346,
+            566.47978
+          ],
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56,
+          "text": "(i)"
+        },
+        {
+          "bbox": [
+            143.99921,
+            556.84901,
+            314.37361,
+            566.72301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "SpacingLimitsforTorsionReinforcement"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 3,
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "(i) Spacing Limits for Torsion Reinforcement"
+    },
+    {
+      "bbox": [
+        143.99837,
+        580.24901,
+        480.78262,
+        590.12301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99837,
+            580.24901,
+            389.9149,
+            590.12301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(i)Spacingofclosedstirrupsshallnotexceedthesmallerof"
+        },
+        {
+          "bbox": [
+            398.51939,
+            580.81786,
+            403.54515,
+            589.33786
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 8.52,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            403.5598,
+            582.51658,
+            407.69313,
+            589.47658
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "g"
+        },
+        {
+          "bbox": [
+            408.12012,
+            580.81786,
+            419.74711,
+            589.33786
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 8.52,
+          "text": "hE"
+        },
+        {
+          "bbox": [
+            419.27987,
+            582.51658,
+            423.4132,
+            589.47658
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "g"
+        },
+        {
+          "bbox": [
+            429.59984,
+            580.24901,
+            480.78262,
+            590.12301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": ",or300mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 2,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 3,
+          "font": "SWEKKN+CambriaMath",
+          "size": 8.52
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "(i) Spacing of closed stirrups shall not exceed the smaller of fghEg , or 300 mm."
+    },
+    {
+      "bbox": [
+        392.63459,
+        587.8561,
+        429.70863,
+        599.8561
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            392.63459,
+            587.8561,
+            429.70863,
+            599.8561
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 12.0,
+          "text": "ej"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "SWEKKN+CambriaMath",
+          "size": 12.0
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "e j"
+    },
+    {
+      "bbox": [
+        408.6002,
+        593.89786,
+        413.52391,
+        602.41786
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            408.6002,
+            593.89786,
+            413.52391,
+            602.41786
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 8.52,
+          "text": "i"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 8.52
+        }
+      ],
+      "line": 43,
+      "margin_candidate": null,
+      "text": "i"
+    },
+    {
+      "bbox": [
+        144.00051,
+        602.44901,
+        485.87869,
+        612.32301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00051,
+            602.44901,
+            485.87869,
+            612.32301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(ii)Spacingoflongitudinalbars,notlessthan10mmdiameter,distributedaround"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 44,
+      "margin_candidate": null,
+      "text": "(ii) Spacing of longitudinal bars, not less than 10 mm diameter, distributed around"
+    },
+    {
+      "bbox": [
+        161.99921,
+        614.44901,
+        485.80652,
+        624.32301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99921,
+            614.44901,
+            485.80652,
+            624.32301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "theperimeteroftheclosedstirrupshallnotexceed300mm.Atleastone"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 45,
+      "margin_candidate": null,
+      "text": "the perimeter of the closed stirrup shall not exceed 300 mm. At least one"
+    },
+    {
+      "bbox": [
+        161.9999,
+        626.44901,
+        435.05793,
+        636.32301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.9999,
+            626.44901,
+            435.05793,
+            636.32301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "longitudinalbarshallbeplacedineachcorneroftheclosedstirrups."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 46,
+      "margin_candidate": null,
+      "text": "longitudinal bar shall be placed in each corner of the closed stirrups."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.00301,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.00301,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIAppendix"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 47,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Appendix"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 1243,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4291  (h) Design of Torsion Reinforcement  (i) Where torsional moment A exceeds torsional moment strength A4, torsion reinforcement shall be provided to satisfy Eq. 6.J.23, where torsional moment strength A(cid:10) shall be computed by  syttsfyxAT1155.0(cid:1) (6.J.25) Where (cid:5)(cid:6) is the area of one leg of closed stirrup resisting torsion within a distance s and ,3211xytbut not more than 1.5. Longitudinal bars distributed around the perimeter of the closed stirrup (cid:5)(cid:6) shall be provided in accordance with (iii) below. (ii) A minimum area of closed stirrup shall be provided in accordance with Sec J.2.7.4(e). (iii) Required area of longitudinal bar (cid:5)d distributed around the perimeter of the closed stirrup (cid:5)(cid:6) shall be computed by  :  syxAAt112l (6.J.26) or, syxACVTTfxsAtty11238.2l (6.J.27) or,  syxfsbCVTTfxsAywty11338.2l (6.J.28)  Whichever is the greatest (iv) Torsional moment strength A(cid:10) shall not exceed 4A4 (i) Spacing Limits for Torsion Reinforcement  (i) Spacing of closed stirrups shall not exceed the smaller of efghEgij, or 300 mm. (ii) Spacing of longitudinal bars, not less than 10 mm diameter, distributed around the perimeter of the closed stirrup shall not exceed 300 mm. At least one longitudinal bar shall be placed in each corner of the closed stirrups.  BNBC 2020Part VIAppendix",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4291\n(h) Design of Torsion Reinforcement\n(i) Where torsional moment exceeds torsional moment strength , torsion\nA A4\nreinforcement shall be provided to satisfy Eq. 6.J.23, where torsional moment\nstrength shall be computed by\nA(cid:10)\nA t(cid:1)t x 1 y 1 f y\nT s  0.55 (6.J.25)\ns\nWhere is the area of one leg of closed stirrup resisting torsion within a\ndistance (cid:5) (cid:6)s and t 2y 1 x 1  3,but not more than 1.5. Longitudinal bars\ndistributed around the perimeter of the closed stirrup shall be provided in\naccordance with (iii) below.\n(cid:5)(cid:6)\n(ii) A minimum area of closed stirrup shall be provided in accordance with Sec\nJ.2.7.4(e).\n(iii) Required area of longitudinal bar distributed around the perimeter of the\n(cid:5)d\nclosed stirrup shall be computed by :\n(cid:5)(cid:6)\nx y \nA 2A 1 1\nl t  s  (6.J.26)\n   \n   \nA   2.8xs  T   2A   x 1  y 1  \nor, l  f  V  t s  (6.J.27)\n y T   \n  3C t  \n   \n   \nA  2.8xs T   b w s  x 1  y 1 \nor, l  f  V  3f  s  (6.J.28)\n y T   y \n  3C t  \nWhichever is the greatest\n(iv) Torsional moment strength shall not exceed\nA(cid:10) 4A4\n(i) Spacing Limits for Torsion Reinforcement\n(i) Spacing of closed stirrups shall not exceed the smaller of fghEg , or 300 mm.\ne j\ni\n(ii) Spacing of longitudinal bars, not less than 10 mm diameter, distributed around\nthe perimeter of the closed stirrup shall not exceed 300 mm. At least one\nlongitudinal bar shall be placed in each corner of the closed stirrups.\nBNBC 2020 Part VI Appendix",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

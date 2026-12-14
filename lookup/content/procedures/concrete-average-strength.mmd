@@ -1,0 +1,19 @@
+%% Derived from BNBC 2020 Part VI §§5.6.2.1–5.6.2.3, PDF 380–383.
+flowchart TD
+    A{"Similar materials, quality control and conditions? Proposed variations in materials and proportions more restricted? Specified strengths within 7 N/mm²? · §5.6.2.1(a)(i)–(ii), PDFs 380–381"}
+    A -->|Yes| B{"At least 30 consecutive strength tests, or two consecutive groups totaling at least 30? Count strength tests as defined in §5.12.2.4 · PDFs 381 and 387"}
+    A -->|No| F
+    B -->|Yes| C["Calculate standard deviation from the qualifying records · PDF 380–381"]
+    B -->|No| D{"Does one record meeting (a)(i)–(ii) contain 15–29 consecutive tests over at least 45 calendar days?"}
+    D -->|Yes| E["Modify the calculated standard deviation using Table 6.5.4 and interpolate where needed · PDF 381"]
+    D -->|No| F["Use the specified-strength band in Table 6.5.5 · PDF 382"]
+    C --> G["Take the larger result of Eqs. 6.5.1 and 6.5.2 · §5.6.2.2(a), PDF 381"]
+    E --> G
+    F --> H{"Can qualifying field records document the required average strength under §5.6.2.3(a)?"}
+    G --> H
+    H -->|Yes| I["Document field results under §5.6.2.3(a). A record of 10–29 consecutive tests must cover at least 45 days. Preserve the source conditions for materials and any interpolation · PDF 382"]
+    H -->|No| J["Use trial mixtures and document results under §5.6.2.3(b)(i)–(vi) · PDF 382–383"]
+    I --> K{"Does the documentation demonstrate that the proposed proportions reach or exceed the required average strength? · §5.6.2.3, PDF 382"}
+    J --> K
+    K -->|Yes| L["Document the demonstrated average strength for the proposed proportions"]
+    K -->|No or unknown| M["The required average strength remains unsubstantiated for these proportions"]

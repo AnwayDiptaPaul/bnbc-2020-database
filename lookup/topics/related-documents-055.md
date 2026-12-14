@@ -1,0 +1,42 @@
+# related-documents
+
+- [Ring roads · আভ্যন্তরীণ রিং রোড · row 7](../records/c5/c5b6efe33ec8f311c4850259d802da0d3306925a991b72f1ce2378f26b97ac44.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:7`
+- [Ring roads · আভ্যন্তরীণ রিং রোড · row 8](../records/1e/1ee433965ad2903709f2cd2e5ad443a1611e7473b6f35e0fd2c015c8edfc5dcf.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:8`
+- [Ring roads · আভ্যন্তরীণ রিং রোড · row 9](../records/84/842d2d43cabb63f59a32af35a2135a64e47be430754bcd7c2a64cb521c609fca.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:9`
+- [Ring roads · কদমতলি-সোয়ারিঘাট · row 24](../records/ef/ef455184b45a019009033ba24f5fc594a1d33eb1b2b71f1441cd481160b6122d.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:24`
+- [Ring roads · কাঞ্চন সেতু (মধ্যস্থ রিং রোড) · row 41](../records/35/35fdefdaef60e5b4f4e1037171572b45140e4922327bd1653fab5563842ba13a.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:41`
+- [Ring roads · চাষাড়া-চিটাগাং রোড · row 19](../records/6d/6dbaec29bb3e1a45abc4071389fb4f6130fd7aa1959f8a1bd14c784cfcb01814.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:19`
+- [Ring roads · চাষাড়া-পঞ্চবটি রোড · row 20](../records/27/27709b76a6de18f9176df3863362ad93b95b39d5e30e3b065808c6dc99f5e544.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:20`
+- [Ring roads · ডেমরা-চিটাগাং রোড · row 18](../records/e7/e771fa6001315fcd608aae4b1faf42f87afe4883ca8a9241efaa0cd794d2ce9e.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:18`
+- [Ring roads · ঢাকা মহানগর বাইপাস (মধ্যস্থ রিং রোড) · row 36](../records/e2/e27b5a1a034612b7d48a178b9b72351840435edec45aa41bb5d380ad60877087.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:36`
+- [Ring roads · ঢাকা মহানগর বাইপাস (মধ্যস্থ রিং রোড) · row 37](../records/b6/b6135b07adc566d4008ebbce95b5ff3b83b365ea73ed243991bc3e3c1e149a88.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:37`
+- [Ring roads · ঢাকা মহানগর বাইপাস (মধ্যস্থ রিং রোড) · row 38](../records/35/35e579984cc8d9de2b3f4f958cbcae9e698aaf2179791f621423555f4132860f.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:38`
+- [Ring roads · ঢাকা মহানগর বাইপাস (মধ্যস্থ রিং রোড) · row 39](../records/22/22a52c56a1d899da2e23f852d0ea0c735537500fe2a178f5d9be331ab6de5dad.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:39`
+- [Ring roads · ঢাকা মহানগর বাইপাস (মধ্যস্থ রিং রোড) · row 40](../records/ff/ff63b3a4e56be58c9177d72cccf71dbca33910700ce365837d638e257dd1bb46.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:40`
+- [Ring roads · ঢাকা মহানগর বাইপাস (মধ্যস্থ রিং রোড) · row 58](../records/36/36b639726b35bbe3420fe1cddfb2931963268fc7af9201b2b0cb8acfcd671edc.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:58`
+- [Ring roads · ঢাকা-মাওয়া মহাসড়ক · row 48](../records/dc/dc966fae4324032b10b0ec22d6a52afed9d2e939427a4243cf69789a0e36a1ab.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:48`
+- [Ring roads · পোস্তগোলা - যিলমিল রোড (ঢাকা-মাওয়া মহাসড়ক এর অংশ) · row 22](../records/d9/d987fd93353b41049cc4b7404c116dc9b25a9eb09e1cecb7990955e11205e60e.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:22`
+- [Ring roads · পোস্তগোলা -পঞ্চবটি রোড · row 21](../records/be/beba126b3c9b95ccc007655d33846f0dbae7acd77bd5d019dde7596e7820ca31.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:21`
+- [Ring roads · বন্দর- মদনপরু মহাসড়ক · row 45](../records/8d/8dbf92fdb299309357e36f00eee110453c4099dd8b26a8f5aea803d2440d5dd9.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:45`
+- [Ring roads · বন্দর- মদনপরু মহাসড়ক · row 46](../records/af/afba5339e2e469d29655f646825ac412f3266a32f3e4e73c38a25f6380ca1e30.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:46`
+- [Ring roads · ভুলতা-বস্তাইল সড়ক, ঢাকা বাইপাস (মধ্যস্থ রিং রোড) · row 42](../records/70/702f47af59daa3fd1c6afd587da56028eca6dd2dfcbe3f16eda3af07d81c87a1.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:42`
+- [Ring roads · মদনপরু - নরসিংধি রোড · row 43](../records/07/072ecc0d35d0f5f4efae96d729b5671f8d67c18597685a47d5ef2f43de0f12e9.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:43`
+- [Ring roads · মধ্যস্থ রিং রোড · row 44](../records/44/440c222d0d195f82ccdb8505197f394e31d34a1fb9bfaf57219397fe14578572.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:44`
+- [Ring roads · মধ্যস্থ রিং রোড · row 47](../records/df/dfaf5882adf1af32f09a713312b01d07b595bcef254d0faf639980e14aa6ff15.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:47`
+- [Ring roads · মধ্যস্থ রিং রোড · row 49](../records/62/62a148dd8ed70735921d7eff08a2bce44ca69690f7e57040af865e2c92ea4246.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:49`
+- [Ring roads · মধ্যস্থ রিং রোড · row 50](../records/21/21c73ad238ac359d0c31551ec2c50760acd1591b4f02d51138f53874ab8ffb1f.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:50`
+- [Ring roads · মধ্যস্থ রিং রোড · row 51](../records/f6/f64f3e4fc3b4d40a7e6b6092ff6d2e144580edfd7cbd17d890cd93d38014a76c.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:51`
+- [Ring roads · মধ্যস্থ রিং রোড · row 52](../records/72/72f10863d534638cc07d5ae50f7ba0ba608b980b0e5fff5f4e60cd6de16f4311.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:52`
+- [Ring roads · মধ্যস্থ রিং রোড · row 53](../records/2c/2c705b85296f107aedc644fb81a604dc028955161eefe2b0608cedd256ac7eca.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:53`
+- [Ring roads · মধ্যস্থ রিং রোড · row 54](../records/aa/aa0109071eb1ee0fb3dcb36b69bddcd71fc5873aac9157707765a8d64aa2a018.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:54`
+- [Ring roads · মধ্যস্থ রিং রোড · row 55](../records/05/05db56fe8ac9ef0be8214e17d1881097654046e59fd5e8a6958ad82b774ee98d.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:55`
+- [Ring roads · মধ্যস্থ রিং রোড · row 56](../records/49/49162c39a0326a67ca8f504a9c2f53fb1596f2d2b3e0e96ddc11f7fe24c7db2d.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:56`
+- [Ring roads · মধ্যস্থ রিং রোড · row 57](../records/b9/b93c44964824a23a3cb944a2da62b060c55de0d44241bcfb28561221f1047ccb.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:57`
+- [Ring roads · মিরপরু – বেড়িবাঁধ রাস্তা · row 27](../records/fb/fb64ecd47ffbf6c43a4490267b96f65a3407703b89ac45922fd3c319e85e20b4.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:27`
+- [Ring roads · মিরপরু – বেড়িবাঁধ রাস্তা · row 28](../records/27/273e6ac9025fef279a7432366879933d8a8e4deee772dd51a538b3af695ef3cc.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:28`
+- [Ring roads · মিরপরু – বেড়িবাঁধ রাস্তা · row 29](../records/9e/9e237fbefba2dfa88340b886a53f3cd8ee47affaf81b73037b360bfbbf2c647a.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:29`
+- [Ring roads · মিরপরু – বেড়িবাঁধ রাস্তা · row 30](../records/57/57b19d5d5053786784546bb976f787efe91189463ba14d25abe36c5c3ec880f7.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:30`
+- [Ring roads · মিরপরু – বেড়িবাঁধ রাস্তা · row 31](../records/32/3270050148a2e20e7fce0b84418a1d57eed2316f567bd077f5ec881ce752280d.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:31`
+- [Ring roads · মিরপরু – বেড়িবাঁধ রাস্তা · row 32](../records/ef/ef5853692aa258da3865ff5f4adc25260cc03ba55a01c3e10bd736a82db361c2.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:32`
+- [Ring roads · মিরপরু – বেড়িবাঁধ রাস্তা · row 33](../records/69/69fe057da930f8f52d9b9965e6a51d1ff64b4eff1577623448dea780f6829a40.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:33`
+- [Ring roads · মিরপরু – বেড়িবাঁধ রাস্তা · row 34](../records/0b/0b8f53e54c36a3547ece36a2d2d34b108af4799e26f0b58c1a779631b6506e5e.json) · `dap:2022-2035:v1:pdf:0417:region:000:road:34`

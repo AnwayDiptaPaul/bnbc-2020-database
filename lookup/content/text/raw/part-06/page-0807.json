@@ -1,0 +1,2976 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3855\n10.6.2.2 Lateral –torsional buckling\n(a) When ≤ , the limit state of lateral-torsional buckling does not apply.\n=(cid:2) =(cid:14)\n(b) When < ≤\n=(cid:14) =(cid:2) =(cid:29)\n(6.10.57)\n)ÐE)“\n(cid:23)(cid:11) =(cid:25)(cid:2)Û(cid:23)(cid:14)−Ã(cid:23)(cid:14)−0.7 %O&Ä• –Ü—(cid:23)(cid:14)\n)¢E)“\n(c) When >\n=(cid:2) =(cid:29)\n(6.10.58)\nWhere,\n(cid:23)(cid:11) = (cid:5)(cid:29)O& —(cid:23)(cid:14)\n= length between points that are either braced against lateral displacement of\n=co(cid:2)mpression flange or braced against twist of the cross section, mm\n@Ð« © ' N(cid:5) )Ð (cid:21) (6.10.59)\n(cid:5)(cid:29) =\n¯\nÀÐ\n±\n© ‹1+0.078 +š/Ç ¯ (cid:29)›á ±\nAnd where, ¢›á\n= modulus of elasticity of steel = 200000 MPa\n(cid:31)\n= torsional constant, mm4\n;\n= elastic section modulus taken about the x-axis, mm3\nO&\nThe limiting lengths and are determined as follows:\n=(cid:14) =(cid:29)\n(6.10.60)\n'\n=(cid:14) =1.76_%‹\nK”\n' N(cid:5) Ê.ËK”+š/â (cid:21) (6.10.61)\n=(cid:29) =1.95_(cid:12)(cid:15) ‹ ã1+‹1+6.76¯ ±\nÊ.ËK” +š/â ' N(cid:5)\nWhere,\n(6.10.62)\n(cid:21)\n(cid:143)L”@™\nAnd,\n_(cid:12)(cid:15) =\n+š\nFor a doubly symmetric I-shape: c = 1 (6.10.63a)\nFor a channel: (6.10.63b)\n/â L”\nÑ = ‹\n(cid:21) @™\nWhere, h = distance between the flange centroids, mm\no\nBNBC 2020 Part VI Chapter 10",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.90611,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.90611,
+            83.8923
+          ],
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213855"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3855"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.05288,
+        279.31807,
+        107.3817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            97.05288,
+            158.7607,
+            107.01288
+          ],
+          "font": "MVZVLT+Calibri",
+          "size": 9.96,
+          "text": "10.6.2.2"
+        },
+        {
+          "bbox": [
+            171.00123,
+            97.4214,
+            279.31807,
+            107.3817
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Lateral–torsionalbuckling"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "MVZVLT+Calibri",
+          "size": 9.96
+        },
+        {
+          "characters": 25,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "10.6.2.2 Lateral –torsional buckling"
+    },
+    {
+      "bbox": [
+        144.00063,
+        117.5817,
+        454.70249,
+        127.5417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00063,
+            117.5817,
+            454.70249,
+            127.5417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(a)When≤,thelimitstateoflateral-torsionalbucklingdoesnotapply."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "(a) When ≤ , the limit state of lateral-torsional buckling does not apply."
+    },
+    {
+      "bbox": [
+        190.92032,
+        128.9907,
+        217.38717,
+        139.5507
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            190.92032,
+            128.9907,
+            196.52756,
+            139.5507
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            196.56058,
+            130.1307,
+            201.08042,
+            137.6907
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            207.00071,
+            128.9907,
+            212.60795,
+            139.5507
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            212.64097,
+            130.1307,
+            217.38717,
+            137.6907
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "=(cid:2) =(cid:14)"
+    },
+    {
+      "bbox": [
+        143.99864,
+        135.9417,
+        220.97914,
+        145.9017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99864,
+            135.9417,
+            220.97914,
+            145.9017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(b)When<≤"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "(b) When < ≤"
+    },
+    {
+      "bbox": [
+        188.40011,
+        147.3507,
+        233.07331,
+        157.9107
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            188.40011,
+            147.3507,
+            194.00736,
+            157.9107
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            194.04038,
+            148.4907,
+            198.78658,
+            156.0507
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)"
+        },
+        {
+          "bbox": [
+            204.84082,
+            147.3507,
+            210.44806,
+            157.9107
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            210.48108,
+            148.4907,
+            215.00092,
+            156.0507
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            223.44141,
+            147.3507,
+            229.04865,
+            157.9107
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            229.08167,
+            148.4907,
+            233.07331,
+            156.0507
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 3,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "=(cid:14) =(cid:2) =(cid:29)"
+    },
+    {
+      "bbox": [
+        449.28128,
+        159.2216,
+        486.07403,
+        169.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            449.28128,
+            159.2216,
+            486.07403,
+            169.1816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.57)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "(6.10.57)"
+    },
+    {
+      "bbox": [
+        344.16235,
+        162.7707,
+        366.1297,
+        170.3307
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            344.16235,
+            162.7707,
+            348.28982,
+            170.3307
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": ")"
+        },
+        {
+          "bbox": [
+            348.2399,
+            163.8003,
+            352.09018,
+            169.8003
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "Ð"
+        },
+        {
+          "bbox": [
+            352.4399,
+            162.7707,
+            362.09093,
+            170.3307
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "E)"
+        },
+        {
+          "bbox": [
+            362.0399,
+            163.8003,
+            366.1297,
+            169.8003
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "“"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0
+        },
+        {
+          "characters": 3,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": ")ÐE)“"
+    },
+    {
+      "bbox": [
+        198.00184,
+        170.6306,
+        402.42571,
+        181.3107
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00184,
+            170.6307,
+            206.97132,
+            181.1907
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            206.40185,
+            171.7707,
+            211.29896,
+            179.3307
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            214.68208,
+            170.6307,
+            231.77362,
+            181.1907
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "=(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)"
+        },
+        {
+          "bbox": [
+            231.24231,
+            171.7707,
+            235.76215,
+            179.3307
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            237.96252,
+            170.6307,
+            250.89246,
+            181.3107
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "Û(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            250.32299,
+            171.7707,
+            255.06919,
+            179.3307
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)"
+        },
+        {
+          "bbox": [
+            257.8826,
+            170.6307,
+            281.72912,
+            181.1907
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "−Ã(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            281.16228,
+            171.7707,
+            285.90849,
+            179.3307
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)"
+        },
+        {
+          "bbox": [
+            288.60212,
+            170.6307,
+            312.68438,
+            181.1907
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "−0.7"
+        },
+        {
+          "bbox": [
+            317.04198,
+            171.7707,
+            321.81837,
+            179.3307
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "%"
+        },
+        {
+          "bbox": [
+            322.4417,
+            170.6307,
+            328.01733,
+            181.1907
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "O"
+        },
+        {
+          "bbox": [
+            327.48211,
+            171.7707,
+            331.94158,
+            179.3307
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "&"
+        },
+        {
+          "bbox": [
+            332.64228,
+            170.6306,
+            398.24938,
+            181.3106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "Ä•–Ü—(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            397.67951,
+            171.7706,
+            402.42571,
+            179.3306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 54,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "(cid:23)(cid:11) =(cid:25)(cid:2)Û(cid:23)(cid:14)−Ã(cid:23)(cid:14)−0.7 %O&Ä• –Ü—(cid:23)(cid:14)"
+    },
+    {
+      "bbox": [
+        344.3999,
+        174.8906,
+        365.8897,
+        182.4506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            344.3999,
+            174.8906,
+            348.52736,
+            182.4506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": ")"
+        },
+        {
+          "bbox": [
+            348.4799,
+            175.9202,
+            351.88108,
+            181.9202
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "¢"
+        },
+        {
+          "bbox": [
+            352.1999,
+            174.8906,
+            361.85093,
+            182.4506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "E)"
+        },
+        {
+          "bbox": [
+            361.7999,
+            175.9202,
+            365.8897,
+            181.9202
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "“"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0
+        },
+        {
+          "characters": 3,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": ")¢E)“"
+    },
+    {
+      "bbox": [
+        143.99255,
+        182.1416,
+        207.20765,
+        192.1016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99255,
+            182.1416,
+            207.20765,
+            192.1016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(c)When>"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "(c) When >"
+    },
+    {
+      "bbox": [
+        190.92021,
+        193.5506,
+        216.87305,
+        204.1106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            190.92021,
+            193.5506,
+            196.52746,
+            204.1106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            196.56048,
+            194.6906,
+            201.08031,
+            202.2506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            207.24114,
+            193.5506,
+            212.84839,
+            204.1106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            212.88141,
+            194.6906,
+            216.87305,
+            202.2506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "=(cid:2) =(cid:29)"
+    },
+    {
+      "bbox": [
+        449.28738,
+        199.4216,
+        486.07699,
+        209.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            449.28738,
+            199.4216,
+            486.07699,
+            209.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.58)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "(6.10.58)"
+    },
+    {
+      "bbox": [
+        125.99577,
+        213.9416,
+        155.12184,
+        223.9016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99577,
+            213.9416,
+            155.12184,
+            223.9016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        198.00173,
+        210.8306,
+        275.22896,
+        221.3906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00173,
+            210.8306,
+            206.97122,
+            221.3906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            206.40174,
+            211.9706,
+            211.29886,
+            219.5306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            214.68198,
+            210.8306,
+            222.55531,
+            221.3906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            229.92197,
+            211.9706,
+            237.7537,
+            219.5306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)"
+        },
+        {
+          "bbox": [
+            238.32198,
+            210.8306,
+            243.89761,
+            221.3906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "O"
+        },
+        {
+          "bbox": [
+            243.48216,
+            211.9706,
+            247.94163,
+            219.5306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "&"
+        },
+        {
+          "bbox": [
+            251.28231,
+            210.8306,
+            271.05168,
+            221.3906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "—(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            270.48276,
+            211.9706,
+            275.22896,
+            219.5306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 19,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "(cid:23)(cid:11) = (cid:5)(cid:29)O& —(cid:23)(cid:14)"
+    },
+    {
+      "bbox": [
+        162.60038,
+        233.8616,
+        486.00613,
+        243.8216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.60038,
+            233.8616,
+            486.00613,
+            243.8216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=lengthbetweenpointsthatareeitherbracedagainstlateraldisplacementof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "= length between points that are either braced against lateral displacement of"
+    },
+    {
+      "bbox": [
+        143.99949,
+        245.2706,
+        414.8008,
+        257.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99949,
+            245.2706,
+            149.60674,
+            255.8306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            144.00049,
+            247.3016,
+            153.41132,
+            257.2616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "co"
+        },
+        {
+          "bbox": [
+            149.63976,
+            246.4106,
+            154.15959,
+            253.9706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            153.48119,
+            247.3016,
+            414.8008,
+            257.2616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "mpressionflangeorbracedagainsttwistofthecrosssection,mm"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 57,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "=co(cid:2)mpression flange or braced against twist of the cross section, mm"
+    },
+    {
+      "bbox": [
+        224.51995,
+        275.5016,
+        486.07371,
+        287.2106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            224.51995,
+            279.6506,
+            229.09261,
+            287.2106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "@"
+        },
+        {
+          "bbox": [
+            229.0799,
+            280.6802,
+            232.93018,
+            286.6802
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "Ð"
+        },
+        {
+          "bbox": [
+            233.2799,
+            279.6506,
+            238.26002,
+            287.2106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "«"
+        },
+        {
+          "bbox": [
+            238.4399,
+            276.3602,
+            242.00276,
+            282.3602
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "©"
+        },
+        {
+          "bbox": [
+            242.2799,
+            279.6506,
+            330.40763,
+            287.2106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "'N(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5))"
+        },
+        {
+          "bbox": [
+            330.3599,
+            280.6802,
+            334.21018,
+            286.6802
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "Ð"
+        },
+        {
+          "bbox": [
+            340.32031,
+            276.6506,
+            344.68923,
+            284.2106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)"
+        },
+        {
+          "bbox": [
+            449.28239,
+            275.5016,
+            486.07371,
+            285.4616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.59)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0
+        },
+        {
+          "characters": 20,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 9,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "@Ð« © ' N(cid:5) )Ð (cid:21) (6.10.59)"
+    },
+    {
+      "bbox": [
+        202.43998,
+        286.9106,
+        221.59284,
+        297.4706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            202.43998,
+            288.0506,
+            210.27171,
+            295.6106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)"
+        },
+        {
+          "bbox": [
+            213.71951,
+            286.9106,
+            221.59284,
+            297.4706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "(cid:5)(cid:29) ="
+    },
+    {
+      "bbox": [
+        225.59965,
+        294.7706,
+        229.29701,
+        302.3306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            225.59965,
+            294.7706,
+            229.29701,
+            302.3306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "¯"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "¯"
+    },
+    {
+      "bbox": [
+        230.1599,
+        289.3202,
+        237.60997,
+        297.2402
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            230.1599,
+            289.3202,
+            237.60997,
+            297.2402
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "ÀÐ"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "ÀÐ"
+    },
+    {
+      "bbox": [
+        238.7999,
+        294.7706,
+        242.49726,
+        302.3306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            238.7999,
+            294.7706,
+            242.49726,
+            302.3306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "±"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "±"
+    },
+    {
+      "bbox": [
+        242.3999,
+        285.9506,
+        340.44447,
+        298.7306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            242.3999,
+            286.9202,
+            245.96276,
+            292.9202
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "©"
+        },
+        {
+          "bbox": [
+            248.9999,
+            285.9506,
+            300.8053,
+            297.4706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "‹1+0.078"
+        },
+        {
+          "bbox": [
+            302.40025,
+            291.1706,
+            306.57298,
+            298.7306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "+"
+        },
+        {
+          "bbox": [
+            306.2399,
+            292.2002,
+            310.03629,
+            298.2002
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "š"
+        },
+        {
+          "bbox": [
+            310.4399,
+            291.1706,
+            315.13329,
+            298.7306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "/"
+        },
+        {
+          "bbox": [
+            315.1199,
+            292.2002,
+            318.68276,
+            298.2002
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "Ç"
+        },
+        {
+          "bbox": [
+            320.6399,
+            287.0306,
+            325.80447,
+            297.5906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "¯"
+        },
+        {
+          "bbox": [
+            325.7999,
+            291.1706,
+            329.79154,
+            298.7306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)"
+        },
+        {
+          "bbox": [
+            329.0399,
+            292.2002,
+            334.88379,
+            298.2002
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "›á"
+        },
+        {
+          "bbox": [
+            335.2799,
+            287.0306,
+            340.44447,
+            297.5906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "±"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0
+        },
+        {
+          "characters": 10,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 10,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "© ‹1+0.078 +š/Ç ¯ (cid:29)›á ±"
+    },
+    {
+      "bbox": [
+        125.9938,
+        298.2002,
+        238.5238,
+        310.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9938,
+            300.7016,
+            172.52035,
+            310.6616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Andwhere,"
+        },
+        {
+          "bbox": [
+            229.31958,
+            298.2002,
+            238.5238,
+            305.7602
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "¢›á"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0
+        },
+        {
+          "characters": 9,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "And where, ¢›á"
+    },
+    {
+      "bbox": [
+        161.99956,
+        318.8216,
+        347.88334,
+        328.7816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99956,
+            318.8216,
+            347.88334,
+            328.7816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=modulusofelasticityofsteel=200000MPa"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 37,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "= modulus of elasticity of steel = 200000 MPa"
+    },
+    {
+      "bbox": [
+        143.99953,
+        330.2306,
+        150.58699,
+        340.7906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99953,
+            330.2306,
+            150.58699,
+            340.7906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "(cid:31)"
+    },
+    {
+      "bbox": [
+        161.99956,
+        336.5534,
+        264.59296,
+        347.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99956,
+            337.3016,
+            261.43396,
+            347.2616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=torsionalconstant,mm"
+        },
+        {
+          "bbox": [
+            261.35912,
+            336.5534,
+            264.59296,
+            343.0334
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 6.48,
+          "text": "4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 6.48
+        },
+        {
+          "characters": 21,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "= torsional constant, mm4"
+    },
+    {
+      "bbox": [
+        143.99953,
+        348.7106,
+        148.02578,
+        359.2706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99953,
+            348.7106,
+            148.02578,
+            359.2706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": ";"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": ";"
+    },
+    {
+      "bbox": [
+        162.00036,
+        355.0334,
+        377.63378,
+        365.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00036,
+            355.7816,
+            374.48872,
+            365.7416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=elasticsectionmodulustakenaboutthex-axis,mm"
+        },
+        {
+          "bbox": [
+            374.39993,
+            355.0334,
+            377.63378,
+            361.5134
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 6.48,
+          "text": "3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 6.48
+        },
+        {
+          "characters": 44,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "= elastic section modulus taken about the x-axis, mm3"
+    },
+    {
+      "bbox": [
+        143.99953,
+        367.1906,
+        153.61918,
+        377.7506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99953,
+            367.1906,
+            149.57515,
+            377.7506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "O"
+        },
+        {
+          "bbox": [
+            149.1597,
+            368.3306,
+            153.61918,
+            375.8906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "&"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "O&"
+    },
+    {
+      "bbox": [
+        125.99181,
+        380.3816,
+        353.17808,
+        390.3416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99181,
+            380.3816,
+            353.17808,
+            390.3416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Thelimitinglengthsandaredeterminedasfollows:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "The limiting lengths and are determined as follows:"
+    },
+    {
+      "bbox": [
+        209.64003,
+        391.7906,
+        246.99217,
+        402.3506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            209.64003,
+            391.7906,
+            215.24728,
+            402.3506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            215.2803,
+            392.9306,
+            220.0265,
+            400.4906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)"
+        },
+        {
+          "bbox": [
+            237.36026,
+            391.7906,
+            242.96751,
+            402.3506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            243.00053,
+            392.9306,
+            246.99217,
+            400.4906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "=(cid:14) =(cid:29)"
+    },
+    {
+      "bbox": [
+        449.28544,
+        412.0615,
+        486.07682,
+        422.0215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            449.28544,
+            412.0615,
+            486.07682,
+            422.0215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.60)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "(6.10.60)"
+    },
+    {
+      "bbox": [
+        260.28163,
+        416.2106,
+        265.10329,
+        423.7706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            260.28163,
+            416.2106,
+            265.10329,
+            423.7706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "'"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "'"
+    },
+    {
+      "bbox": [
+        198.00119,
+        423.4706,
+        258.70663,
+        435.2306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00119,
+            423.4706,
+            203.60844,
+            434.0306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            203.64145,
+            424.6106,
+            208.38766,
+            432.1706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)"
+        },
+        {
+          "bbox": [
+            211.80192,
+            423.4706,
+            247.30215,
+            434.0306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "=1.76_"
+        },
+        {
+          "bbox": [
+            245.40196,
+            424.6106,
+            250.17834,
+            432.1706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "%"
+        },
+        {
+          "bbox": [
+            250.80168,
+            424.6706,
+            258.70663,
+            435.2306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "‹"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "=(cid:14) =1.76_%‹"
+    },
+    {
+      "bbox": [
+        258.7216,
+        427.7306,
+        266.43964,
+        435.2906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            258.7216,
+            427.7306,
+            263.44517,
+            435.2906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            262.3199,
+            428.7601,
+            266.43964,
+            434.7601
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "”"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "K”"
+    },
+    {
+      "bbox": [
+        261.24041,
+        448.6615,
+        486.07186,
+        460.3705
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            261.24041,
+            452.2105,
+            394.96838,
+            460.3705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "'N(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)Ê.ËK"
+        },
+        {
+          "bbox": [
+            393.8398,
+            453.2401,
+            397.95954,
+            459.2401
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "”"
+        },
+        {
+          "bbox": [
+            400.0798,
+            452.8105,
+            404.25254,
+            460.3705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "+"
+        },
+        {
+          "bbox": [
+            403.9198,
+            453.8401,
+            407.71619,
+            459.8401
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "š"
+        },
+        {
+          "bbox": [
+            408.1198,
+            452.8105,
+            412.81319,
+            460.3705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "/"
+        },
+        {
+          "bbox": [
+            412.7998,
+            453.8401,
+            416.57224,
+            459.8401
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "â"
+        },
+        {
+          "bbox": [
+            422.03998,
+            449.8105,
+            426.4089,
+            457.3705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)"
+        },
+        {
+          "bbox": [
+            449.28044,
+            448.6615,
+            486.07186,
+            458.6215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.61)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0
+        },
+        {
+          "characters": 23,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 9,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "' N(cid:5) Ê.ËK”+š/â (cid:21) (6.10.61)"
+    },
+    {
+      "bbox": [
+        197.99979,
+        458.0305,
+        422.04437,
+        471.2305
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99979,
+            460.0705,
+            203.60704,
+            470.6305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            203.64006,
+            461.2105,
+            207.6317,
+            468.7705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)"
+        },
+        {
+          "bbox": [
+            211.19967,
+            460.0705,
+            246.57992,
+            470.6305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "=1.95_"
+        },
+        {
+          "bbox": [
+            245.39956,
+            461.2105,
+            252.41175,
+            468.7705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        },
+        {
+          "bbox": [
+            274.6799,
+            458.0305,
+            422.04437,
+            471.2305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "‹ã1+‹1+6.76¯±"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 20,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "=(cid:29) =1.95_(cid:12)(cid:15) ‹ ã1+‹1+6.76¯ ±"
+    },
+    {
+      "bbox": [
+        254.63997,
+        464.3305,
+        411.93041,
+        471.8905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            254.63997,
+            464.3305,
+            269.5685,
+            471.8905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "Ê.ËK"
+        },
+        {
+          "bbox": [
+            268.4399,
+            465.3601,
+            272.55964,
+            471.3601
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "”"
+        },
+        {
+          "bbox": [
+            282.59982,
+            464.3305,
+            286.77256,
+            471.8905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "+"
+        },
+        {
+          "bbox": [
+            286.4399,
+            465.3601,
+            290.23629,
+            471.3601
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "š"
+        },
+        {
+          "bbox": [
+            290.6399,
+            464.3305,
+            295.33329,
+            471.8905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "/"
+        },
+        {
+          "bbox": [
+            295.3199,
+            465.3601,
+            299.09234,
+            471.3601
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "â"
+        },
+        {
+          "bbox": [
+            386.6398,
+            464.3305,
+            411.93041,
+            471.8905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "'N(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0
+        },
+        {
+          "characters": 15,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "Ê.ËK” +š/â ' N(cid:5)"
+    },
+    {
+      "bbox": [
+        125.99127,
+        471.7015,
+        155.11731,
+        481.6615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99127,
+            471.7015,
+            155.11731,
+            481.6615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        449.28555,
+        491.1415,
+        486.07693,
+        501.1015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            449.28555,
+            491.1415,
+            486.07693,
+            501.1015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.62)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "(6.10.62)"
+    },
+    {
+      "bbox": [
+        203.51969,
+        497.5705,
+        207.88861,
+        505.1305
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            203.51969,
+            497.5705,
+            207.88861,
+            505.1305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "(cid:21)"
+    },
+    {
+      "bbox": [
+        223.08045,
+        494.3305,
+        245.1194,
+        502.9705
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            223.08045,
+            494.3305,
+            231.67106,
+            502.9705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)L"
+        },
+        {
+          "bbox": [
+            231.2399,
+            495.3601,
+            235.35964,
+            501.3601
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "”"
+        },
+        {
+          "bbox": [
+            235.6799,
+            494.3305,
+            240.25256,
+            501.8905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "@"
+        },
+        {
+          "bbox": [
+            239.8799,
+            495.3601,
+            245.1194,
+            501.3601
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "™"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0
+        },
+        {
+          "characters": 11,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 43,
+      "margin_candidate": null,
+      "text": "(cid:143)L”@™"
+    },
+    {
+      "bbox": [
+        125.99697,
+        509.0215,
+        145.6427,
+        518.9815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99697,
+            509.0215,
+            145.6427,
+            518.9815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "And,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 44,
+      "margin_candidate": null,
+      "text": "And,"
+    },
+    {
+      "bbox": [
+        198.00019,
+        502.5505,
+        220.15334,
+        513.1105
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00019,
+            502.5505,
+            203.0172,
+            513.1105
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "_"
+        },
+        {
+          "bbox": [
+            201.83989,
+            503.8105,
+            208.85207,
+            511.3705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        },
+        {
+          "bbox": [
+            212.28001,
+            502.5505,
+            220.15334,
+            513.1105
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 45,
+      "margin_candidate": null,
+      "text": "_(cid:12)(cid:15) ="
+    },
+    {
+      "bbox": [
+        230.2799,
+        506.8105,
+        237.91629,
+        514.3705
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            230.2799,
+            506.8105,
+            234.45264,
+            514.3705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "+"
+        },
+        {
+          "bbox": [
+            234.1199,
+            507.8401,
+            237.91629,
+            513.8401
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "š"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 46,
+      "margin_candidate": null,
+      "text": "+š"
+    },
+    {
+      "bbox": [
+        197.9989,
+        522.2215,
+        486.07652,
+        532.1815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.9989,
+            522.2215,
+            328.57657,
+            532.1815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ForadoublysymmetricI-shape:"
+        },
+        {
+          "bbox": [
+            331.08256,
+            522.2215,
+            335.4964,
+            532.1815
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "c"
+        },
+        {
+          "bbox": [
+            338.04232,
+            522.2215,
+            486.07652,
+            532.1815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=1(6.10.63a)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 39,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 47,
+      "margin_candidate": null,
+      "text": "For a doubly symmetric I-shape: c = 1 (6.10.63a)"
+    },
+    {
+      "bbox": [
+        197.9989,
+        543.3415,
+        486.07569,
+        553.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.9989,
+            543.3415,
+            486.07569,
+            553.3015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Forachannel:(6.10.63b)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 48,
+      "margin_candidate": null,
+      "text": "For a channel: (6.10.63b)"
+    },
+    {
+      "bbox": [
+        276.60028,
+        546.8905,
+        303.03964,
+        555.0505
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            276.60028,
+            547.4905,
+            281.29366,
+            555.0505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "/"
+        },
+        {
+          "bbox": [
+            281.2799,
+            548.5201,
+            285.05234,
+            554.5201
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "â"
+        },
+        {
+          "bbox": [
+            296.28031,
+            546.8905,
+            299.23065,
+            554.4505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "L"
+        },
+        {
+          "bbox": [
+            298.9199,
+            547.9201,
+            303.03964,
+            553.9201
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "”"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0
+        },
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 49,
+      "margin_candidate": null,
+      "text": "/â L”"
+    },
+    {
+      "bbox": [
+        257.76014,
+        554.7505,
+        294.94485,
+        565.6705
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            257.76014,
+            554.7505,
+            294.94485,
+            565.6705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "Ñ=‹"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 50,
+      "margin_candidate": null,
+      "text": "Ñ = ‹"
+    },
+    {
+      "bbox": [
+        278.7599,
+        559.0105,
+        304.3994,
+        566.5705
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            278.7599,
+            559.0105,
+            299.53256,
+            566.5705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)@"
+        },
+        {
+          "bbox": [
+            299.1599,
+            560.0401,
+            304.3994,
+            566.0401
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "™"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0
+        },
+        {
+          "characters": 9,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 51,
+      "margin_candidate": null,
+      "text": "(cid:21) @™"
+    },
+    {
+      "bbox": [
+        125.99528,
+        569.0215,
+        347.12034,
+        578.9815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99528,
+            569.0215,
+            155.12125,
+            578.9815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,"
+        },
+        {
+          "bbox": [
+            157.67597,
+            569.0215,
+            162.64651,
+            578.9815
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            168.4803,
+            569.0215,
+            347.12034,
+            578.9815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=distancebetweentheflangecentroids,mm"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 43,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 52,
+      "margin_candidate": null,
+      "text": "Where, h = distance between the flange centroids, mm"
+    },
+    {
+      "bbox": [
+        162.72036,
+        572.7133,
+        165.95421,
+        579.1933
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.72036,
+            572.7133,
+            165.95421,
+            579.1933
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "o"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 53,
+      "margin_candidate": null,
+      "text": "o"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 54,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 10"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 807,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3855  10.6.2.2 Lateral –torsional buckling (a)  When =(cid:2)≤=(cid:14), the limit state of lateral-torsional buckling does not apply.  (b) When =(cid:14)<=(cid:2)≤ =(cid:29) (cid:23)(cid:11)=(cid:25)(cid:2)Û(cid:23)(cid:14)−Ã(cid:23)(cid:14)−0.7 %O&Ä•)ÐE)“)¢E)“–Ü—(cid:23)(cid:14) (6.10.57) (c) When  =(cid:2)>=(cid:29) (cid:23)(cid:11)= (cid:5)(cid:29)O&—(cid:23)(cid:14) (6.10.58) Where,  =(cid:2)  = length between points that are either braced against lateral displacement of compression flange or braced against twist of the cross section, mm  (cid:5)(cid:29)=@Ð«©'¯ÀÐ¢›á±©‹1+0.078 N(cid:5)+š/Ç¯)Ð(cid:29)›á±(cid:21) (6.10.59) And where, (cid:31) = modulus of elasticity of steel = 200000 MPa ;  = torsional constant, mm4  O& = elastic section modulus taken about the x-axis, mm3  The limiting lengths =(cid:14)and =(cid:29)are determined as follows: =(cid:14)=1.76_%‹'K” (6.10.60) =(cid:29)=1.95_(cid:12)(cid:15)'Ê.ËK”‹N(cid:5)+š/âã1+‹1+6.76¯Ê.ËK”'+š/âN(cid:5)±(cid:21) (6.10.61) Where, _(cid:12)(cid:15)(cid:21)=(cid:143)L”@™+š (6.10.62) And, For a doubly symmetric I-shape: c = 1 (6.10.63a) For a channel: Ñ=/â(cid:21)‹L”@™ (6.10.63b) Where, ho = distance between the flange centroids, mm BNBC 2020Part VIChapter 10",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3855\n10.6.2.2 Lateral –torsional buckling\n(a) When ≤ , the limit state of lateral-torsional buckling does not apply.\n=(cid:2) =(cid:14)\n(b) When < ≤\n=(cid:14) =(cid:2) =(cid:29)\n(6.10.57)\n)ÐE)“\n(cid:23)(cid:11) =(cid:25)(cid:2)Û(cid:23)(cid:14)−Ã(cid:23)(cid:14)−0.7 %O&Ä• –Ü—(cid:23)(cid:14)\n)¢E)“\n(c) When >\n=(cid:2) =(cid:29)\n(6.10.58)\nWhere,\n(cid:23)(cid:11) = (cid:5)(cid:29)O& —(cid:23)(cid:14)\n= length between points that are either braced against lateral displacement of\n=co(cid:2)mpression flange or braced against twist of the cross section, mm\n@Ð« © ' N(cid:5) )Ð (cid:21) (6.10.59)\n(cid:5)(cid:29) =\n¯\nÀÐ\n±\n© ‹1+0.078 +š/Ç ¯ (cid:29)›á ±\nAnd where, ¢›á\n= modulus of elasticity of steel = 200000 MPa\n(cid:31)\n= torsional constant, mm4\n;\n= elastic section modulus taken about the x-axis, mm3\nO&\nThe limiting lengths and are determined as follows:\n=(cid:14) =(cid:29)\n(6.10.60)\n'\n=(cid:14) =1.76_%‹\nK”\n' N(cid:5) Ê.ËK”+š/â (cid:21) (6.10.61)\n=(cid:29) =1.95_(cid:12)(cid:15) ‹ ã1+‹1+6.76¯ ±\nÊ.ËK” +š/â ' N(cid:5)\nWhere,\n(6.10.62)\n(cid:21)\n(cid:143)L”@™\nAnd,\n_(cid:12)(cid:15) =\n+š\nFor a doubly symmetric I-shape: c = 1 (6.10.63a)\nFor a channel: (6.10.63b)\n/â L”\nÑ = ‹\n(cid:21) @™\nWhere, h = distance between the flange centroids, mm\no\nBNBC 2020 Part VI Chapter 10",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

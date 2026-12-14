@@ -1,0 +1,1 @@
+- [Effective span of cantilevered beams or slabs shall be taken as its span to the](../../../records/78/782f04db8d30440cd8dc3bd39355dd093898a6c2a8420c8903fda32e1a5f015c.json) · PDF 1232

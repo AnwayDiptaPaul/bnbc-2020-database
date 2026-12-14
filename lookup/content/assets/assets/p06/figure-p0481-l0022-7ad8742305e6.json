@@ -1,0 +1,74 @@
+{
+  "bbox": [
+    136.43982,
+    625.3318,
+    472.09885,
+    635.86479
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "identity_reconciliation": {
+    "case_id": "A27-02",
+    "classification": "caption_candidate",
+    "kind": "figure",
+    "occurrence_id": "bnbc:2020:p06:figure:6.6.20:at:pdf-0481-line-0022-char-0000",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Caption/formula is a source definition or explicitly repeated source expression.",
+    "review_scope": "source identity/layout only; all values/conditions unreviewed"
+  },
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 22,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.6.20:at:pdf-0481-line-0022-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.6.20",
+  "official_reference_id": "bnbc:2020:p06:figure:6.6.20",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 481,
+  "raw_line_sha256": "f66b477ad57c262c96f637e66f34c771f780d86b720cb3112034e021acbad7bd",
+  "raw_page": "raw/part-06/page-0481.json",
+  "raw_page_sha256": "28b8ce58ff1f273c335cd93802e97360c600bb7bbd37bfd22fbd7c536dd368ad",
+  "raw_text": "Figure 6.6.20 Minimum extensions for reinforcement in slabs without beams for",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0481-l0022-7ad8742305e6.png",
+    "pdf_page": 481,
+    "pixel_bbox": [
+      406,
+      1071,
+      1434,
+      1908
+    ],
+    "pixels": [
+      1028,
+      837
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "4add83d37f4b356c4f313732037f5c58553a3fada0290be91684391ce462fcae",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    135.6,
+    357.24,
+    477.84,
+    635.86479
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.5.3.8.6"
+  ],
+  "text_offset": 0
+}

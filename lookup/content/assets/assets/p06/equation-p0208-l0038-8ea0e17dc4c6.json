@@ -1,0 +1,123 @@
+{
+  "bbox": [
+    197.99959,
+    639.04042,
+    450.05084,
+    649.60042
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 38,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.78:at:pdf-0208-line-0038",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.78",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.78",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 208,
+  "raw_line_sha256": "2845849f009a814195221e0d2b6782409dc765fd51563a6db7f52a48a9dd3f6b",
+  "raw_page": "raw/part-06/page-0208.json",
+  "raw_page_sha256": "ccce46e4d2f513aca3cff081a1c2a4de3bca746be42aef16f1b8828f03100ec0",
+  "raw_text": "&\" 51.1(cid:30)!ð> (cid:26) +1.9ð> (cid:26) (6.2.78)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.98967,
+        552.74268,
+        485.8638,
+        563.26168
+      ],
+      "line": 33,
+      "text": "balancing the static component of the wave force on the outside of the wall. If free"
+    },
+    {
+      "bbox": [
+        125.99466,
+        567.74268,
+        485.98793,
+        578.26168
+      ],
+      "line": 34,
+      "text": "water exists behind the wall, a portion of the hydrostatic component of the wave"
+    },
+    {
+      "bbox": [
+        125.98967,
+        582.74268,
+        486.10515,
+        593.26168
+      ],
+      "line": 35,
+      "text": "pressure and force disappears (Figure 6.2.32) and the net force shall be computed by"
+    },
+    {
+      "bbox": [
+        125.99466,
+        597.74268,
+        485.15568,
+        608.26168
+      ],
+      "line": 36,
+      "text": "Eq. 6.2.78 (the maximum combined wave pressure is still computed with Eq. 6.2.76)."
+    },
+    {
+      "bbox": [
+        256.92043,
+        632.74666,
+        316.48927,
+        643.30666
+      ],
+      "line": 37,
+      "text": "(cid:11)(cid:15) (cid:11)(cid:15)"
+    },
+    {
+      "bbox": [
+        197.99959,
+        639.04042,
+        450.05084,
+        649.60042
+      ],
+      "line": 38,
+      "text": "&\" 51.1(cid:30)!ð> (cid:26) +1.9ð> (cid:26) (6.2.78)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0208-l0038-8ea0e17dc4c6.png",
+    "pdf_page": 208,
+    "pixel_bbox": [
+      367,
+      1845,
+      1506,
+      1961
+    ],
+    "pixels": [
+      1139,
+      116
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "b1ca5cde5e2b514cde3127817c55243402e79564e6581ace4c1e862dce1763fb",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    615.04042,
+    501.84,
+    653.60042
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.6.3.4.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,138 @@
+{
+  "label": "Figure 6.5.3",
+  "pdf_page": 392,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/08/p0392.webp",
+  "columns": [
+    "ambient relative humidity percent",
+    "thermal expansion coefficient in 10⁻⁶/°C"
+  ],
+  "curves": {
+    "normally cured cement paste": [
+      [
+        26.5,
+        13.6
+      ],
+      [
+        35,
+        14.6
+      ],
+      [
+        45,
+        16.7
+      ],
+      [
+        55,
+        18.2
+      ],
+      [
+        65,
+        18.7
+      ],
+      [
+        75,
+        18.1
+      ],
+      [
+        80,
+        17
+      ],
+      [
+        85,
+        15.3
+      ],
+      [
+        90,
+        13.1
+      ],
+      [
+        95,
+        11.3
+      ],
+      [
+        100,
+        9.9
+      ]
+    ],
+    "autoclaved cement paste": [
+      [
+        26,
+        10.4
+      ],
+      [
+        100,
+        10.4
+      ]
+    ],
+    "quartz aggregate concrete": [
+      [
+        29,
+        10.0
+      ],
+      [
+        40,
+        10.6
+      ],
+      [
+        50,
+        10.9
+      ],
+      [
+        60,
+        11.1
+      ],
+      [
+        70,
+        10.9
+      ],
+      [
+        80,
+        10.4
+      ],
+      [
+        90,
+        9.8
+      ],
+      [
+        100,
+        9
+      ]
+    ],
+    "limestone aggregate concrete": [
+      [
+        29,
+        6.5
+      ],
+      [
+        40,
+        6.7
+      ],
+      [
+        50,
+        7
+      ],
+      [
+        60,
+        7.1
+      ],
+      [
+        70,
+        7
+      ],
+      [
+        80,
+        6.6
+      ],
+      [
+        90,
+        5.8
+      ],
+      [
+        100,
+        4.6
+      ]
+    ]
+  },
+  "notes": "Graphical ordinates are approximate. The dashed cement-paste curves are distinct from the solid concrete curves.",
+  "verification": "Matched all four complete curves, the cure and aggregate labels, humidity conditions and axes."
+}

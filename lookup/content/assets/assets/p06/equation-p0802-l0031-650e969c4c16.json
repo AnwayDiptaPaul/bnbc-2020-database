@@ -1,0 +1,303 @@
+{
+  "bbox": [
+    449.40517,
+    403.9016,
+    486.07657,
+    413.8616
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 31,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.51:at:pdf-0802-line-0031",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.51",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.51",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 802,
+  "raw_line_sha256": "32614885cea8cd7aa510d2285556dcb1d45156a02499d726c6f94d7a1fcc32a9",
+  "raw_page": "raw/part-06/page-0802.json",
+  "raw_page_sha256": "1c76b4b0798f4779e11ca014d2da764c4de0bfaff7bc392d6bec9e41147eab98",
+  "raw_text": "(6.10.51)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        161.99974,
+        311.2706,
+        168.11291,
+        321.8306
+      ],
+      "line": 24,
+      "text": "(cid:17)"
+    },
+    {
+      "bbox": [
+        168.95939,
+        324.3416,
+        279.79058,
+        334.3016
+      ],
+      "line": 25,
+      "text": "= thickness of element, mm"
+    },
+    {
+      "bbox": [
+        161.99974,
+        335.7506,
+        166.16302,
+        346.3106
+      ],
+      "line": 26,
+      "text": "(cid:18)"
+    },
+    {
+      "bbox": [
+        125.99828,
+        348.45308,
+        300.84604,
+        358.7902
+      ],
+      "line": 27,
+      "text": "10.5.7.2 Slender unstiffened elements, Q"
+    },
+    {
+      "bbox": [
+        300.95983,
+        353.6652,
+        303.67765,
+        360.6652
+      ],
+      "line": 28,
+      "text": "s"
+    },
+    {
+      "bbox": [
+        125.99489,
+        375.4616,
+        435.9978,
+        385.4216
+      ],
+      "line": 29,
+      "text": "The reduction factor, , for slender stiffened elements is defined as follows:"
+    },
+    {
+      "bbox": [
+        212.63985,
+        386.8706,
+        224.19585,
+        397.4306
+      ],
+      "line": 30,
+      "text": "I(cid:26)"
+    },
+    {
+      "bbox": [
+        449.40517,
+        403.9016,
+        486.07657,
+        413.8616
+      ],
+      "line": 31,
+      "text": "(6.10.51)"
+    },
+    {
+      "bbox": [
+        225.11909,
+        407.2538,
+        242.30639,
+        415.2938
+      ],
+      "line": 32,
+      "text": "?£ÙÙ"
+    },
+    {
+      "bbox": [
+        197.99972,
+        415.4738,
+        222.07078,
+        426.5138
+      ],
+      "line": 33,
+      "text": "I(cid:26) ="
+    },
+    {
+      "bbox": [
+        231.23944,
+        419.9738,
+        236.55181,
+        428.0138
+      ],
+      "line": 34,
+      "text": "?"
+    },
+    {
+      "bbox": [
+        171.00026,
+        425.1134,
+        347.7538,
+        435.8216
+      ],
+      "line": 35,
+      "text": "= total cross-sectional area of member, mm2"
+    },
+    {
+      "bbox": [
+        143.99967,
+        437.2706,
+        150.56605,
+        447.8306
+      ],
+      "line": 36,
+      "text": "A"
+    },
+    {
+      "bbox": [
+        171.00007,
+        450.3416,
+        485.95766,
+        460.3016
+      ],
+      "line": 37,
+      "text": "= summation of effective areas of the cross section based on the reduced"
+    },
+    {
+      "bbox": [
+        143.99967,
+        461.7506,
+        163.88744,
+        472.3106
+      ],
+      "line": 38,
+      "text": "(cid:1)(cid:7)(cid:8)(cid:8)"
+    },
+    {
+      "bbox": [
+        171.00027,
+        469.3933,
+        272.48515,
+        480.1016
+      ],
+      "line": 39,
+      "text": "effective width, , mm2."
+    },
+    {
+      "bbox": [
+        236.28007,
+        481.5505,
+        245.64975,
+        492.1105
+      ],
+      "line": 40,
+      "text": "(cid:9)(cid:7)"
+    },
+    {
+      "bbox": [
+        125.99601,
+        494.6215,
+        358.69988,
+        504.5815
+      ],
+      "line": 41,
+      "text": "The reduced effective width, , is determined as follows:"
+    },
+    {
+      "bbox": [
+        243.47938,
+        506.0305,
+        252.84907,
+        516.5905
+      ],
+      "line": 42,
+      "text": "(cid:9)(cid:7)"
+    },
+    {
+      "bbox": [
+        134.9959,
+        525.7015,
+        485.91569,
+        535.6615
+      ],
+      "line": 43,
+      "text": "(a) For uniformly compressed slender elements, with , except flanges"
+    },
+    {
+      "bbox": [
+        367.19957,
+        529.8505,
+        418.10146,
+        537.4105
+      ],
+      "line": 44,
+      "text": "(cid:2) '"
+    },
+    {
+      "bbox": [
+        374.8799,
+        537.1105,
+        413.26483,
+        548.2705
+      ],
+      "line": 45,
+      "text": "œ1.49‹"
+    },
+    {
+      "bbox": [
+        367.79943,
+        541.3705,
+        417.92695,
+        548.9305
+      ],
+      "line": 46,
+      "text": "(cid:12) (cid:8)"
+    },
+    {
+      "bbox": [
+        152.99265,
+        549.9415,
+        377.057,
+        559.9015
+      ],
+      "line": 47,
+      "text": "of square and rectangular sections of uniform thickness:"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0802-l0031-650e969c4c16.png",
+    "pdf_page": 802,
+    "pixel_bbox": [
+      367,
+      1139,
+      1506,
+      1290
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "523c5326af37db17ba94aa92940a62027591666e183d20715d05925cf4d5035e",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    379.9016,
+    501.84,
+    429.8616
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.5.7.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

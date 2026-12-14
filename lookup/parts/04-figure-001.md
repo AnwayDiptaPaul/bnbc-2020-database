@@ -1,0 +1,8 @@
+- [4.4.1 · Figure 4.4.1 Figure 4.4.1 Typical diagram for standpipe and hose system connecte](../records/10/104b53b0df4b0a19074c1464b52d6c8fb360f4ec0bf22c5365d82e584f8578c9.json) · PDF 50
+- [4.4.2 · Figure 4.4.2 Figure 4.4.2 Typical diagram showing required static head of gravit](../records/da/da8757afb3bf43f19ec83fa3944b0dc370d4757a0920a1cabb6ec156c5a28cbf.json) · PDF 51
+- [4.4.3 · Figure 4.4.3 Figure 4.4.3 Typical diagram for gravity roof tank with adequate do](../records/6f/6f4becd50512bafbec1a73018a3c865eeadf53ce72a71c3dfc708ce9ba5f6057.json) · PDF 53
+- [4.4.4 · Figure 4.4.4 Figure 4.4.4 Typical diagram for gravity roof tank with adequate do](../records/ef/effdfcf224834f61e2c33570c58f93e236dba93db767f4983463935f006d95ac.json) · PDF 54
+- [4.4.5 · Figure 4.4.5 Figure 4.4.5 Typical diagram for fire protection with ground tank a](../records/65/6546d698bc188dfc01dbe6ef4f7b5ff554ab3084047ba974e1870718b1ce935b.json) · PDF 55
+- [4.4.6 · Figure 4.4.6 Figure 4.4.6 Typical diagram for storage tank (ground or overhead) ](../records/10/10b3763315575a97a760a2e10fc3f72cc713bce0e5fe22e20eefd0bc6540b71f.json) · PDF 56
+- [4.4.7 · Figure 4.4.7 Figure 4.4.7 Typical diagram for fire protection in different water](../records/7b/7b1ce167488d57a501a0dd7a2e258b547dfafce9fa31562c203e7b584e965d60.json) · PDF 67
+- [4.4.8 · Figure 4.4.8 Figure 4.4.8 Typical diagram for fire protection in different water](../records/62/62a55897acd1787b46e528e9db46a00862852c58ec78c561ac65898c6d28162a.json) · PDF 68

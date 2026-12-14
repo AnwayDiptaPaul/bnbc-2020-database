@@ -1,0 +1,1 @@
+- [The design of continuous deep beams for shear shall be based on Sections](../../../records/8d/8d6a1c7c1f3a63e44ef98d39d3d4bdc2391c1b1370f3865b9f62897a1671eff0.json) · PDF 1253

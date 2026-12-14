@@ -1,0 +1,1 @@
+- [The stress-strain relation for concrete is a straight line under working loads](../../../records/26/26af0144e29fde35077b37697f072ea6d7865907fc57c6c5146a47ec619c3a7f.json) · PDF 1231

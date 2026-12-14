@@ -1,0 +1,1 @@
+- [Design for flexure shall be in accordance with Sec J.2.6.](../../../records/c6/c65f0b3045c676d6208b61c424e49117e8e25b07cecb778c2324c1260e5cae89.json) · PDF 1258

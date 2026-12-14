@@ -1,0 +1,42 @@
+# foundations
+
+- [Dynamic Ground Stability or Liquefaction Potential for Foundation Soils](../records/f1/f1491cf62232311bf5cca822892cfbabf7efd3e7dc522082ca22d70a8260985e.json) · `bnbc:2020:p06:chapter:3:clause:3.9.5`
+- [Dynamic monitoring of driven precast pile](../records/d6/d669f5c0198ef8cbc8eef6c356cacb1e67b76058a81e9b177c0ccf333513c042.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.26`
+- [Eccentricity](../records/fd/fd4dda4598d9ab682ac95435b32cdeca9cbb9d1811b3af1491e2622e12911139.json) · `bnbc:2020:p06:chapter:3:clause:3.8.10.2`
+- [Effect of buoyancy in driven precast pile](../records/11/11cfe74b3ebf8fc279dca4fa6ee435ee38fa14146b0782ef5e707ab71f3cebb3.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.28`
+- [Effect of Dynamic Forces](../records/80/809feada28a974c633a932c08949eaa52b6b675b217c90b464625df30e82805a.json) · `bnbc:2020:p06:chapter:3:clause:3.20.1`
+- [Elastic/distortion settlement](../records/ab/ab613a97f1469673974fcc3d70c7e6bf980b6122e46e517080798d280755b819.json) · `bnbc:2020:p06:chapter:3:clause:3.9.4.2`
+- [Embedment for Drilled Shaft](../records/c7/c7b38675e7b642cb387d26fe5a8d209b9a410bbcaf3970425da12dc785ac2daf.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.3`
+- [Engineering Classification of Soils](../records/cb/cb523e06be2b91c85871efb7a14b8f0feaa29c13063636ef137c5ea5ef4cd708.json) · `bnbc:2020:p06:chapter:3:clause:3.5.3`
+- [Enlarged base of drilled shaft](../records/1d/1dc82907c0f190e7eb5087b8ef2d2c50523a82b4239f0490b8f8ac60dea2c38e.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.22`
+- [Entire reaction from any pile with its center located or more](../records/99/99ae12e65dcef29545fc2a2dd8bdcc6d3a048fde9292100ca60ae8872e4e270d.json) · `bnbc:2020:p06:chapter:6:clause:6.8.5.4.1`
+- [Erection of Pile Rig](../records/a6/a6e32132034146e19587b794118ec62d3c1061a02e8788fa08c421b4326a263c.json) · `bnbc:2020:p07:chapter:3:clause:3.4.1`
+- [Erosion protection](../records/c6/c6770e456e86b49e0f718f0073f7dbd433b147d8507ecd311c2a90a38ca558d0.json) · `bnbc:2020:p06:chapter:3:clause:3.17.2.3`
+- [Estimated pile length](../records/fd/fd508f69413453b528573c256abcfa2a6d23d1e70eedf0b2a3d26d3db653db34.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.4`
+- [Excavation](../records/2c/2cbf914976997221152e6e6cd800cd6be66e40d98f3f06a51a6b1f1d43bae473.json) · `bnbc:2020:p06:chapter:3:clause:3.12`
+- [Excavation and Foundation Work](../records/c2/c29e2e7338c4218a5a425f1b69783a099530dbd0e0088a1203ed85b5bbb58c81.json) · `bnbc:2020:p07:chapter:3:clause:3.3`
+- [Excavation Work](../records/fc/fc0769e27cac4d0cbcc180f5d122bb8a417952cbbcf5c3967e11cde95d4d7dc8.json) · `bnbc:2020:p06:chapter:3:clause:3.12.2`
+- [Expansive soils](../records/b3/b365d8ca65db42ba651b1a4228b022c5aa920a315881d533089c62bb51432f63.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.19`
+- [External moment on any section of a footing shall be determined by](../records/82/82a2b27c6f8afc90b9ff2efc69a1b2fed512c6bf374d6e6151567eed8a1996db.json) · `bnbc:2020:p06:chapter:6:clause:6.8.4.1`
+- [Factor of safety for drilled shaft](../records/91/9183432f9656a18f83da600b4121cec8e8883562d80673afcaa5f1ee856aeab4.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.9`
+- [Field Tests for Driven Piles and Drilled Shafts](../records/bf/bf321800c7f1b6ef073360eeadacfb721cb4ee9719636a1d1508f1d0e8ab9a82.json) · `bnbc:2020:p06:chapter:3:clause:3.11`
+- [Fills](../records/3e/3e1303458ddd3f3d450e271b12f9f9fb460f06ba6f841874e2b91ff8959b6c64.json) · `bnbc:2020:p06:chapter:3:clause:3.15`
+- [Floor damp-proofing](../records/da/dab48bfacc14d155dec4f71a97499f8b93f8c7047ac21726d7cef6a71ec65d0e.json) · `bnbc:2020:p06:chapter:3:clause:3.17.1.5`
+- [Floor waterproofing](../records/3b/3b24c355a18fe61390621d85967b8bc8c04c0fa2fe08dfc0e93034ade9b1a723.json) · `bnbc:2020:p06:chapter:3:clause:3.17.1.2`
+- [Footing](../records/4e/4e55741774207d85de014728d2a57d6ca1b13ad17d8c66f0a5c30949db29eef8.json) · `bnbc:2020:p06:chapter:3:clause:3.7.2`
+- [Footing interconnection](../records/6b/6b681ca5bf4cdfb8f3e7d7c67c043653e0109a2e6415c80fb2ce904116b8b1d4.json) · `bnbc:2020:p06:chapter:1:clause:1.8.5.2`
+- [Footings](../records/35/358e99229a4b83a70ccdf79323fafca2b960b4b6b547c61cfc0f12afe9527beb.json) · `bnbc:2020:p06:appendix:J:clause:J.10`
+- [Footings](../records/17/176f96fde0eff76c28f12f96a1c7dcff280c0a13c64f631424aab5f353560d90.json) · `bnbc:2020:p06:chapter:6:clause:6.8`
+- [Footings (combined or isolated), mats or pile caps shall be designed to resist the](../records/1a/1a8adf6da03683a39e2ce32dd6f880c6a521599cba543594dc0017db3a06b524.json) · `bnbc:2020:p06:appendix:J:clause:J.10.3`
+- [Footings and Corbels](../records/45/45ffe9e0434f5f7649f01b50a27974c8d152431296b033785d64f050c88d1907.json) · `bnbc:2020:p06:chapter:7:clause:7.5.7`
+- [Footings in Fill Soil](../records/7d/7d5770039bb9014abc776d4d7304fdcddf1f807f33440d84ec02149168d9a1d8.json) · `bnbc:2020:p06:chapter:3:clause:3.8.4`
+- [Footings on Filled up Ground](../records/47/47158c33e31c5312cdac537eccc0a42127bd81d763950bfd16e3aa3818673358.json) · `bnbc:2020:p06:chapter:3:clause:3.19.1`
+- [Footings shall be proportioned to resist the factored loads and induced](../records/1d/1de6d049a3196a3c4eaa406cb4601ae5244ff2fdf89b039a59e787d1288fcaec.json) · `bnbc:2020:p06:chapter:6:clause:6.8.2.1`
+- [Footings supporting more than one column, pedestal, or wall](../records/25/253a50cc50786dface2752891bd497309115185e90542b77e4faad408f841574.json) · `bnbc:2020:p06:chapter:6:clause:6.8.10.1`
+- [Footings, foundation mats, and pile caps](../records/f1/f148a3fddc55fa4a7f0f78d52fa44d10373862de4ed020b5b88e8b15b14b7b80.json) · `bnbc:2020:p06:chapter:8:clause:8.3.11.2`
+- [For deep beams, brackets and corbels, walls, and slabs and footings, the](../records/f6/f6066efdf487cc53477f6ee77d5b8c9d45501ce954ea29a091d204f905cff1d2.json) · `bnbc:2020:p06:chapter:6:clause:6.4.1.4`
+- [For flexural design of footings, the provisions of Sec 6.8.4 shall be applicable.](../records/ee/ee3a4c188101bf3b9002bb6c5c7e61df59a6d5427c4d9922e59b7cae86c53377.json) · `bnbc:2020:p06:appendix:J:clause:J.10.4`
+- [For footings on piles, computations for moments and shears shall be](../records/fe/fe4debfef3aaa5ed727084a4f5a284fa38bdf1b195a43be6118ede4aaf4b14a2.json) · `bnbc:2020:p06:chapter:6:clause:6.8.2.3`
+- [For intermediate positions of pile center, the portion of the pile](../records/21/218da2a555f810e0aa189e053b8ce03fab8fe1dbc5ed9b9756f3e1ba29f3b4ed.json) · `bnbc:2020:p06:chapter:6:clause:6.8.5.4.3`
+- [For structural slabs and footings including raft that help support the structure](../records/24/24cbba0b38792b47857c6dfa972da7a975036334deb7fc259a764e2fa8d04f56.json) · `bnbc:2020:p06:chapter:6:clause:6.3.5.4`
+- [For two-way action, the design of a slab or footing is based on Equations](../records/0a/0a9d6d1d3e2a278b43fc2efd4c412d7cdb8955dba83f50b62aedd7e33be037ac.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.2`

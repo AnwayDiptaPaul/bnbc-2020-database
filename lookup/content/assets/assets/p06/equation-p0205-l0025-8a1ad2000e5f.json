@@ -1,0 +1,263 @@
+{
+  "bbox": [
+    198.00062,
+    422.90269,
+    450.13891,
+    441.46676
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 25,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.72:at:pdf-0205-line-0025",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.72",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.72",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 205,
+  "raw_line_sha256": "fd8a72362b1befd73b8ac82b55b2cf4e7a30472cde0fd3d887e1a1a61ee9b8ae",
+  "raw_page": "raw/part-06/page-0205.json",
+  "raw_page_sha256": "cb8985267e797de0a693fd3f0ba10ba8031a042f8054ed0d628379bed6952c1b",
+  "raw_text": "(cid:11) ℎ 'T È (6.2.72)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99706,
+        336.74279,
+        171.63571,
+        347.26179
+      ],
+      "line": 18,
+      "text": "Exception:"
+    },
+    {
+      "bbox": [
+        125.99706,
+        357.74279,
+        486.0519,
+        368.26179
+      ],
+      "line": 19,
+      "text": "Where water velocities do not exceed 3.0 m/s, dynamic effects of moving water shall"
+    },
+    {
+      "bbox": [
+        125.99207,
+        372.7106,
+        486.1368,
+        383.2706
+      ],
+      "line": 20,
+      "text": "be permitted to be converted into equivalent hydrostatic loads by increasing H for"
+    },
+    {
+      "bbox": [
+        465.24027,
+        376.53821,
+        470.21765,
+        383.4452
+      ],
+      "line": 21,
+      "text": "m"
+    },
+    {
+      "bbox": [
+        125.99507,
+        387.7106,
+        486.09366,
+        398.2706
+      ],
+      "line": 22,
+      "text": "design purposes by an equivalent surcharge depth, d , on the headwater side and"
+    },
+    {
+      "bbox": [
+        358.80001,
+        391.53821,
+        362.24695,
+        398.4452
+      ],
+      "line": 23,
+      "text": "h"
+    },
+    {
+      "bbox": [
+        125.99618,
+        402.74279,
+        282.08469,
+        413.26179
+      ],
+      "line": 24,
+      "text": "above the ground level only, equal to"
+    },
+    {
+      "bbox": [
+        198.00062,
+        422.90269,
+        450.13891,
+        441.46676
+      ],
+      "line": 25,
+      "text": "(cid:11) ℎ 'T È (6.2.72)"
+    },
+    {
+      "bbox": [
+        211.2005,
+        437.20052,
+        219.07383,
+        447.76052
+      ],
+      "line": 26,
+      "text": "5"
+    },
+    {
+      "bbox": [
+        125.99838,
+        440.76442,
+        233.58303,
+        453.46169
+      ],
+      "line": 27,
+      "text": "Where, (cid:15)(cid:7)"
+    },
+    {
+      "bbox": [
+        157.68007,
+        462.8305,
+        310.08349,
+        473.3905
+      ],
+      "line": 28,
+      "text": "V = average velocity of water in m/s"
+    },
+    {
+      "bbox": [
+        157.68007,
+        482.25811,
+        330.44669,
+        493.4305
+      ],
+      "line": 29,
+      "text": "g = acceleration due to gravity, 9.81 m/s2"
+    },
+    {
+      "bbox": [
+        157.68007,
+        502.9105,
+        399.86837,
+        513.4705
+      ],
+      "line": 30,
+      "text": "a = coefficient of drag or shape factor (not less than 1.25)"
+    },
+    {
+      "bbox": [
+        125.99937,
+        529.6705,
+        485.86004,
+        540.2305
+      ],
+      "line": 31,
+      "text": "In absence of more authentic site specific data, the velocity of water, V, may be"
+    },
+    {
+      "bbox": [
+        125.99327,
+        544.6705,
+        486.12391,
+        555.2305
+      ],
+      "line": 32,
+      "text": "estimated such that d ≤ V ≤ where g is the acceleration due to gravity and d is"
+    },
+    {
+      "bbox": [
+        215.03999,
+        548.49811,
+        477.04165,
+        555.40511
+      ],
+      "line": 33,
+      "text": "s s"
+    },
+    {
+      "bbox": [
+        260.75996,
+        552.70666,
+        266.87312,
+        563.26666
+      ],
+      "line": 34,
+      "text": "(cid:11)"
+    },
+    {
+      "bbox": [
+        125.99409,
+        559.00042,
+        486.10403,
+        570.2305
+      ],
+      "line": 35,
+      "text": "defined in Sec 2.6.3.4. SeletctQion(cid:26) of the correct value of drag-coefficient a in Eq."
+    },
+    {
+      "bbox": [
+        125.99409,
+        574.70268,
+        485.87482,
+        585.22168
+      ],
+      "line": 36,
+      "text": "6.2.72 will depend upon the shape and roughness of the object exposed to flood flow,"
+    },
+    {
+      "bbox": [
+        125.99449,
+        589.70268,
+        485.86366,
+        600.22168
+      ],
+      "line": 37,
+      "text": "as well as the flow condition. As a general rule, the smoother and more streamlined"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0205-l0025-8a1ad2000e5f.png",
+    "pdf_page": 205,
+    "pixel_bbox": [
+      367,
+      1196,
+      1506,
+      1373
+    ],
+    "pixels": [
+      1139,
+      177
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "24bac53f955989276f8a364f512dbcd43b57a1aa7958de50ea84fa063c3030f1",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    398.90269,
+    501.84,
+    457.46676
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.6.3.2.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

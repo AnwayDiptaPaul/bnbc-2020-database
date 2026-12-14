@@ -1,0 +1,1 @@
+- [Scope and Definitions](../../../records/02/02589ec9e670aafbadc200d24555930738990290b82ca1a1254e40f98a50a644.json) · PDF 1214

@@ -1,0 +1,1 @@
+- [The value of ℎ for an expansion or undercut post-installed anchor shall not](../../../records/bd/bd207895a02e8d87cbc2c38eb0170f725367d8d86cfc871f3c98a275456a4de5.json) · PDF 1296

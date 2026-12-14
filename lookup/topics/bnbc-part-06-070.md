@@ -1,0 +1,42 @@
+# bnbc-part-06
+
+- [Table 6.4.7](../records/be/be1899fc6498cc100dab1fa9c7390afd8dce9b98f25e873af4ecc2b17d104d14.json) · `example:bnbc:2020:p06:GREEN-BAMBOO-LIMITING-VALUES`
+- [Table 6.4.8](../records/80/8091c59952e146939db904060bdad4ac7841bfc466842408cb10adf333ec2311.json) · `example:bnbc:2020:p06:BAMBOO-LONG-TERM-STRESS-PER-DENSITY`
+- [Table 6.5.1](../records/92/92a4b8b600ada1140667e09b2e5fafd8750b746e8253c6836b1e909d4947fa46.json) · `example:bnbc:2020:p06:CONCRETE-WORKABILITY-GUIDE`
+- [Table 6.5.1 · suggested grid](../records/8f/8fc69c9d6650ea0cd854fcd4c82d91f22fa53f03de793b112e2c93d7a0b1d641.json) · `grids:bnbc:2020:p06:table:6.5.1:at:pdf-0378-line-0016-char-0000:unreviewed`
+- [Table 6.5.2](../records/d7/d71a6483148f4b510d2050b3a4501945ed891a2a07806f109a1ede90a326ac14.json) · `example:bnbc:2020:p06:SULPHATE-EXPOSURE-CONCRETE-LIMITS`
+- [Table 6.5.2 · suggested grid](../records/91/9148b2ef5964d08c0b038720260b42bd715c825fa6cb514c39d5d85d509cce96.json) · `grids:bnbc:2020:p06:table:6.5.2:at:pdf-0379-line-0002-char-0000:unreviewed`
+- [Table 6.5.3](../records/9a/9a73f92b893c1e00ea04f2efb865ce17dd7236385761484f86cdbba31698a311.json) · `example:bnbc:2020:p06:WATER-SOLUBLE-CHLORIDE-LIMITS`
+- [Table 6.5.3 · suggested grid](../records/90/90fcec97322ddf607e92d12b9d556ba7b705e2810e8009ac14073797f5becc3c.json) · `grids:bnbc:2020:p06:table:6.5.3:at:pdf-0379-line-0019-char-0000:unreviewed`
+- [Table 6.5.4](../records/36/360b072abd051ef9804edbe38e318ef3dd678ea94b0f51ef57986424b9c39c16.json) · `example:bnbc:2020:p06:CONCRETE-STANDARD-DEVIATION-SAMPLE-FACTOR`
+- [Table 6.5.4 · suggested grid](../records/bc/bc506add9fb6966e1b8d813887827fc2689c12b5151aa5481d53084b0ef20cdd.json) · `grids:bnbc:2020:p06:table:6.5.4:at:pdf-0381-line-0015-char-0000:unreviewed`
+- [Table 6.5.5](../records/61/61dad56680b70fe6891820ff0b13df8ce5e292ee996ea00190f862386018f829.json) · `example:bnbc:2020:p06:CONCRETE-TARGET-STRENGTH-WITHOUT-DEVIATION`
+- [Table 6.5.5 · suggested grid](../records/a3/a311ee730bfa4aa3f847cfa24839bd4d3c091590b629c2d7ce954a6b81fb76c8.json) · `grids:bnbc:2020:p06:table:6.5.5:at:pdf-0382-line-0007-char-0000:unreviewed`
+- [Table 6.5.6](../records/5e/5ee47ff44dc5a7fc0ac80c9b8b5a6e082c9c51eebd5bf458cf3b096fe825150e.json) · `example:bnbc:2020:p06:WATER-CEMENT-RATIO-WITHOUT-STRENGTH-DATA`
+- [Table 6.5.6 · suggested grid](../records/e4/e47348d81aa8f8d3e62de3734b9cbd58d973cd03e1d136d8a4c000f911646b37.json) · `grids:bnbc:2020:p06:table:6.5.6:at:pdf-0384-line-0002-char-0000:unreviewed`
+- [Table 6.5.7](../records/00/0023654807a48233f5f94ec27232cad2c8437c9a08d086e0efb78b544387c8c2.json) · `example:bnbc:2020:p06:AGGREGATE-AND-CONCRETE-THERMAL-EXPANSION`
+- [Table 6.5.7 · suggested grid](../records/ea/ea9b816bc0d34ae1e6b7ab4253306ed14868511d199ece38c4d158be4b6fc068.json) · `grids:bnbc:2020:p06:table:6.5.7:at:pdf-0392-line-0002-char-0000:unreviewed`
+- [Table 6.6.1](../records/03/03e3e08fad6b599a2f2800fd3e2cd9bd591bd49b07b476b2e64098c840706496.json) · `example:bnbc:2020:p06:ONE-WAY-CONCRETE-MINIMUM-THICKNESS`
+- [Table 6.6.10](../records/1f/1f5c50b69f3e7dbded007bf173126e6a546225c5f80e555dfc6e88db8c0df8ac.json) · `example:bnbc:2020:p06:RC-TWO-WAY-SLAB-LIVE-POSITIVE-COEFFICIENTS`
+- [Table 6.6.11](../records/20/20f260751987dd047dc084e3a6e32db41a63e40ddb3642568cc060f79ec87d64.json) · `example:bnbc:2020:p06:RC-TWO-WAY-SLAB-LOAD-RATIOS`
+- [Table 6.6.2](../records/af/af47c7f896eec346061f1f4973c177aefa969eca23226ac899060e80a2445473.json) · `example:bnbc:2020:p06:COMPUTED-CONCRETE-DEFLECTION-LIMITS`
+- [Table 6.6.3](../records/4e/4e39213d9f5920def7a19292ce5cc7e3a8aa16d3bdf9a459af982b0748db3c15.json) · `example:bnbc:2020:p06:TWO-WAY-SLAB-MINIMUM-THICKNESS-WITHOUT-INTERIOR-BEAMS`
+- [Table 6.6.3 · suggested grid](../records/3c/3c64d75d7afe7db68996ab91526ff6434c14af3ca482f5c6a428f187516fbba5.json) · `grids:bnbc:2020:p06:table:6.6.3:at:pdf-0435-line-0038-char-0000:unreviewed`
+- [Table 6.6.4](../records/15/158e5baf3fa99ee7457a96e43be0460319cbd9129c267adbae05932910db325a.json) · `example:bnbc:2020:p06:RC-END-SPAN-STATIC-MOMENT-FRACTIONS`
+- [Table 6.6.5](../records/16/164ef696909acf6431c7f605f74f02bfd64a8641d76a859081cc15535155bb3e.json) · `example:bnbc:2020:p06:RC-COLUMN-STRIP-INTERIOR-NEGATIVE-MOMENT-PERCENT`
+- [Table 6.6.5 · suggested grid](../records/ea/ea64febb4bdbcefbcc69b92ddc74d311c505827b0da13561341a7ec632261f23.json) · `grids:bnbc:2020:p06:table:6.6.5:at:pdf-0486-line-0012-char-0000:unreviewed`
+- [Table 6.6.6](../records/95/95d4d7f2ec4197ba6fa9ef3e8320c85e8d50a4482e39e57564fa24f542ef0973.json) · `example:bnbc:2020:p06:RC-COLUMN-STRIP-EXTERIOR-NEGATIVE-MOMENT-PERCENT`
+- [Table 6.6.7](../records/f1/f154fc371d6c063e7df05de0f58e06fab8f722bc97cc0757106dad6296df2686.json) · `example:bnbc:2020:p06:RC-COLUMN-STRIP-POSITIVE-MOMENT-PERCENT`
+- [Table 6.6.7 · suggested grid](../records/a4/a490bd7c4ab40a72380b1bfb95786c189984a71f21a555d26d10677daa290bb2.json) · `grids:bnbc:2020:p06:table:6.6.7:at:pdf-0487-line-0020-char-0000:unreviewed`
+- [Table 6.6.8](../records/24/2419b835f4b2511c80c5d08574fc266ff12b8a4b497e8bdb74d26eaafb25f99b.json) · `example:bnbc:2020:p06:RC-TWO-WAY-SLAB-NEGATIVE-COEFFICIENTS`
+- [Table 6.6.9](../records/de/de81a8e33d4810b5f08c46c5fcb5c8d841a5a4c9927f327186fcff4506c0eec7.json) · `example:bnbc:2020:p06:RC-TWO-WAY-SLAB-DEAD-POSITIVE-COEFFICIENTS`
+- [Table 6.6.9 · source illustrations](../records/1b/1bdaa43dbe34ac110def11b51bc13c96d7d19ebb71ee4d47cd07de5b8618c630.json) · `graphics:bnbc:2020:p06:table:6.6.9`
+- [Table 6.7.1](../records/0d/0df700956b7ac4d46adc980a41e70402aeb15b1c9b42624e95e02555c9b68a3e.json) · `example:bnbc:2020:p06:MASONRY-MORTAR-MIX-AND-STRENGTH`
+- [Table 6.7.1 · suggested grid](../records/3a/3a79216cb35b0560d3b17bd13cffbe619a8d84bb304053ec686e34217da25b72.json) · `grids:bnbc:2020:p06:table:6.7.1:at:pdf-0537-line-0014-char-0000:unreviewed`
+- [Table 6.7.10](../records/fb/fb003687241753db96d239ad75cbfc138c9212b792878b0bd45a5ff6a9c74d05.json) · `example:bnbc:2020:p06:MASONRY-BASEMENT-WALL-MINIMUM-THICKNESS`
+- [Table 6.7.10 · suggested grid](../records/12/1275b246ecd1cc224570c07fc837058b21519eeef1b75171977c3d78d8292593.json) · `grids:bnbc:2020:p06:table:6.7.10:at:pdf-0551-line-0002-char-0000:unreviewed`
+- [Table 6.7.11](../records/4e/4e154002e61490e70d2c208ffbc1483509487603a647a5b04bce4c64889ff05c.json) · `example:bnbc:2020:p06:MASONRY-FREESTANDING-WALL-HEIGHT-RATIO`
+- [Table 6.7.12 · suggested grid](../records/e7/e73e762ddfca98467adbed26da388ba7380ea50ed7908a09bd8a2037053015bc.json) · `grids:bnbc:2020:p06:table:6.7.12:at:pdf-0562-line-0023-char-0000:unreviewed`
+- [Table 6.7.13](../records/77/77bba8529aee722149d9e45dd5824f30e53c2b8f91b85ca44370340b39566bcd.json) · `example:bnbc:2020:p06:MASONRY-MODULUS-OF-RUPTURE`
+- [Table 6.7.13 · suggested grid](../records/41/4145fd327d533048eed96258593625dc6cbd8e617806664c8c7aacaabdc1ce97.json) · `grids:bnbc:2020:p06:table:6.7.13:at:pdf-0566-line-0006-char-0000:unreviewed`
+- [Table 6.7.14](../records/04/04ae4b878d294f8270a254d9dd706d8bc37afcc3d0c4f7e9d96a8ab660082f64.json) · `example:bnbc:2020:p06:MASONRY-NOMINAL-SHEAR-STRENGTH-CAPS`

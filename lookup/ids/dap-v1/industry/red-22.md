@@ -1,0 +1,1 @@
+- [Red 22 · Explosives](../../../records/bb/bb9cd47d7e9e756a6c6aad8ba48c2a48139b87bbd1bf43e3123151859907225f.json) · PDF 479

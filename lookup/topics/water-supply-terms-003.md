@@ -1,0 +1,34 @@
+# water-supply-terms
+
+- [PLUMBING APPLIANCES](../records/ae/aebd358bfc637e1196d934f6c57499e819fce944535dfb6ba308ec9ad28640f7.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:plumbing-appliances:pdf-0305-line-0016`
+- [PLUMBING APPURTENANCE](../records/29/295bf501002c798f8734721e2bf30b0afcdf9a18a5c6c4d565cfc40b2e0710fe.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:plumbing-appurtenance:pdf-0305-line-0020`
+- [PLUMBING FIXTURE](../records/40/40a19d233056304e7806657e3960372a5617e20cc79a3d7575290b398b1c5aec.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:plumbing-fixture:pdf-0305-line-0025`
+- [PLUMBING SYSTEM](../records/d7/d7314246ee0a8007f15101d0846c7ac62fcf932fe4228230004a8dac26117d34.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:plumbing-system:pdf-0305-line-0033`
+- [POTABLE WATER](../records/a3/a39f18b298320f8eda6ffd8172b1d78e075bd742dcc472c1e15092e8c4b97476.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:potable-water:pdf-0306-line-0002`
+- [PRIVATE/PRIVATE USE](../records/df/df1e89927c9b0428bbf61a7f0c6375051341b90e25fcbbd032e904ad7a0997d3.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:private-private-use:pdf-0306-line-0005`
+- [QUICK CLOSING VALVE](../records/7f/7f194440e3cfde5eecb465ed1a942732d28c77c7673df55d7de67b1de52bea8e.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:quick-closing-valve:pdf-0306-line-0008`
+- [RECEPTOR](../records/c2/c29d447cafd6b5186a87d8647b1e92db97d0ba5f259318af4a2307d790a58d21.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:receptor:pdf-0306-line-0011`
+- [RESIDUAL HEAD](../records/a3/a3388f0af799f64a0887d4fddc3d160474b787eb24866439af94d863b84c6931.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:residual-head:pdf-0306-line-0015`
+- [RESTRICTED FACILITIES](../records/9f/9f612d2fb34c79476aba55e9e4533b594eb1dfefc3332d322460ed7243621329.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:restricted-facilities:pdf-0306-line-0017`
+- [RIM](../records/9b/9bfc84f439473bb0c415ea5b4f306e5a6944af057459f1a1eabce20f01b0722e.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:rim:pdf-0306-line-0019`
+- [RISER](../records/2f/2fc2bf799cdc6f044f0e813d63798ac5990a3e0b1c35ffb64c3b9f258b8b0a51.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:riser:pdf-0306-line-0020`
+- [ROUGHING-IN](../records/02/0201f2d54d627be9d4dd436d1db4ccdf998cc9c32bcb13326c647d154f3bbde6.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:roughing-in:pdf-0306-line-0022`
+- [SERVICE PIPE](../records/f8/f833a82f79be12b4a3f20b66f87ee6802c24940b793216b8d69147b8d9108dbd.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:service-pipe:pdf-0306-line-0025`
+- [SLIP JOINT](../records/82/82c3c84dc874d034745762fd7d8da1509e5219b4e867198bcd44a331da5043d5.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:slip-joint:pdf-0306-line-0029`
+- [SOLDERED JOINT](../records/3d/3dc9528abfde294063fb632784a995b6519f20ce5fa5f72be1de3f1e239f17b8.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:soldered-joint:pdf-0306-line-0032`
+- [STOP VALVE](../records/bc/bc13b120790f82137eca92b6a05d725130a82167d73f971f5b747cefd5ceaf46.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:stop-valve:pdf-0307-line-0002`
+- [STORAGE CISTERN](../records/65/65cc454f64267a9f876bec160d64db1d768e646a3137350753da57e75b8e53b9.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:storage-cistern:pdf-0307-line-0004`
+- [SUPPORTS](../records/8b/8b9bc67349561bb5777ae8503829aafc6849075e7204b9dab848be15adfc9e7e.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:supports:pdf-0307-line-0009`
+- [TEMPERED WATER](../records/4d/4d53361e711d715402ed80301e53a2728a83aede6be5c0cbdaad3e5add91f94f.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:tempered-water:pdf-0307-line-0012`
+- [ULL OPEN VALVE](../records/d5/d5fa5143078d9cdf01640043eba5a9ec53ecbed5e6f295b756fb04beeee2aacf.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:ull-open-valve:pdf-0304-line-0017`
+- [VACUUM BREAKER](../records/52/5281cdc96579923d47a3b5102c686016c5ac8ee051370e37807280545bb3812b.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:vacuum-breaker:pdf-0307-line-0014`
+- [VERTICAL PIPE](../records/c4/c4c5351550d3a005528b8bfb04508a5e617fc069aab4ef7e5ff06eaa800fc624.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:vertical-pipe:pdf-0307-line-0016`
+- [WARMING PIPE](../records/f9/f9bf403bc7b24af7f4d8eecbaa8c1ded61516d578624e997f3b5f10fb8fdcc65.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:warming-pipe:pdf-0307-line-0018`
+- [WASHOUT VALVE](../records/98/98f1dbed1cc60e8c4047af4b8434103a45d3e82b4d1ca4fe0bd0c21ea630cc19.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:washout-valve:pdf-0307-line-0021`
+- [WATER CONDITIONING OR TREATING DEVICE](../records/c1/c1df25a9263e9d210e50773addaebbe57431cf8aa27e5a5ffb902d209878d059.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:water-conditioning-or-treating-device:pdf-0307-line-0023`
+- [WATER HAMMER ARRESTER](../records/b7/b7aa49587bd12f448fe9e672c8b30b4dd720283e552ab7fc8f29606337534e89.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:water-hammer-arrester:pdf-0307-line-0027`
+- [WATER HEATER](../records/d1/d1fa6019a842a15b4f3c1e3ac7f55c58ecadcc938df86899ed355d9d6bf6bf83.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:water-heater:pdf-0307-line-0030`
+- [WATER LINE](../records/7f/7ff652ca18e520794091d4c25bef14f05960f710680567aa8210c7f22f232890.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:water-line:pdf-0307-line-0032`
+- [WATER OUTLET](../records/0e/0e5f83caf1b62a13ec9e589f57c75d681b3720614cda6b9424ede36a61f97cf5.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:water-outlet:pdf-0308-line-0002`
+- [WATER SUPPLY SYSTEM](../records/c5/c520fe5a7db9bff78750ba1bc542e963a4e4d1e20389549f6a0de865678228c3.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:water-supply-system:pdf-0308-line-0007`
+- [WELDED JOINTS OR SEAM](../records/37/372d1777cc306449fc9d48031edfe4f2cff9f32c76045df193c79205808a4152.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:welded-joints-or-seam:pdf-0308-line-0011`

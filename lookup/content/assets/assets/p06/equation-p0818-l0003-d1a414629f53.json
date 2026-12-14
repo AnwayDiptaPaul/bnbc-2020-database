@@ -1,0 +1,203 @@
+{
+  "bbox": [
+    444.36486,
+    123.7017,
+    486.07785,
+    133.6617
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 3,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.109:at:pdf-0818-line-0003",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.109",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.109",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 818,
+  "raw_line_sha256": "11e33e3fc15c70369c06a764e8fca3dfcc7e78447034ef8ee29b65150351e305",
+  "raw_page": "raw/part-06/page-0818.json",
+  "raw_page_sha256": "e7409cae4c4c26b0548812c00cc51371e89e17a48d3fcc8e8c5411e7a080d3cf",
+  "raw_text": "(6.10.109)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        100.41288,
+        286.4948,
+        110.7417
+      ],
+      "line": 2,
+      "text": "10.6.9.3 Flange local buckling of tees"
+    },
+    {
+      "bbox": [
+        444.36486,
+        123.7017,
+        486.07785,
+        133.6617
+      ],
+      "line": 3,
+      "text": "(6.10.109)"
+    },
+    {
+      "bbox": [
+        197.99984,
+        135.2739,
+        254.61251,
+        146.3139
+      ],
+      "line": 4,
+      "text": "(cid:23)(cid:11) = (cid:5)(cid:29)O&(cid:5)"
+    },
+    {
+      "bbox": [
+        142.5593,
+        145.9017,
+        401.77112,
+        155.8617
+      ],
+      "line": 5,
+      "text": "is the elastic section modulus referred to the compression flange."
+    },
+    {
+      "bbox": [
+        125.99893,
+        157.3107,
+        139.40976,
+        167.8707
+      ],
+      "line": 6,
+      "text": "O&(cid:5)"
+    },
+    {
+      "bbox": [
+        143.87859,
+        170.3817,
+        243.98256,
+        180.3417
+      ],
+      "line": 7,
+      "text": "is determined as follows:"
+    },
+    {
+      "bbox": [
+        130.43847,
+        182.9307,
+        138.2702,
+        190.4907
+      ],
+      "line": 8,
+      "text": "(cid:5)(cid:29)"
+    },
+    {
+      "bbox": [
+        143.99866,
+        194.0216,
+        467.42086,
+        203.9817
+      ],
+      "line": 9,
+      "text": "(a) For compact sections, the limit state of flange local buckling does not apply."
+    },
+    {
+      "bbox": [
+        143.99908,
+        217.3016,
+        261.88014,
+        227.2616
+      ],
+      "line": 10,
+      "text": "(b) For noncompact sections"
+    },
+    {
+      "bbox": [
+        444.36231,
+        254.1416,
+        486.07477,
+        264.1016
+      ],
+      "line": 11,
+      "text": "(6.10.110)"
+    },
+    {
+      "bbox": [
+        307.44064,
+        257.4938,
+        342.36966,
+        265.5338
+      ],
+      "line": 12,
+      "text": "(cid:2)Ù K”"
+    },
+    {
+      "bbox": [
+        202.5606,
+        265.2338,
+        349.04482,
+        276.8738
+      ],
+      "line": 13,
+      "text": "(cid:5)(cid:29) = %ì1.19−0.50• –‹ í"
+    },
+    {
+      "bbox": [
+        305.76083,
+        270.2138,
+        340.76803,
+        278.2538
+      ],
+      "line": 14,
+      "text": "(cid:21)(cid:12)Ù '"
+    },
+    {
+      "bbox": [
+        143.99408,
+        290.6216,
+        241.95365,
+        300.5816
+      ],
+      "line": 15,
+      "text": "(c) For slender sections"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0818-l0003-d1a414629f53.png",
+    "pdf_page": 818,
+    "pixel_bbox": [
+      367,
+      299,
+      1506,
+      449
+    ],
+    "pixels": [
+      1139,
+      150
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "5ff955ee703ac6249ed7dad78fb5ad8b1f153fd6b60a7a94a366e20f48a27041",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    99.7017,
+    501.84,
+    149.6617
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.6.9.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,1 @@
+- [Shear strength provided by concrete](../../../records/f6/f60b6a327f4102c90bd0d1d9c9f89414c960b323170d503fb3bbc60cefb3fe12.json) · PDF 1238

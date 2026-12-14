@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    152.8806,
+    644.33901,
+    459.44871,
+    653.25301
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 27,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.3.3:at:pdf-0305-line-0027-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.3.3",
+  "official_reference_id": "bnbc:2020:p06:figure:6.3.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 305,
+  "raw_line_sha256": "53bce94441125c47a62b62cfe0f154ae8879d180197c9d62e0467599b3d47886",
+  "raw_page": "raw/part-06/page-0305.json",
+  "raw_page_sha256": "c74d35ee09153b9398159097fbdce761f5f148598b2fdf0caf5d89c40319953e",
+  "raw_text": "Figure 6.3.3 Adhesion factor for drilled shaft (after Kulhawy and ackson, 1989)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0305-l0027-0741142b6fab.png",
+    "pdf_page": 305,
+    "pixel_bbox": [
+      458,
+      1283,
+      1379,
+      1960
+    ],
+    "pixels": [
+      921,
+      677
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "83c8b24f81d9b4862e9d6b7cee911b0e8b3b2be365de45d34b95a01a55b14bef",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    152.8806,
+    427.68,
+    459.44871,
+    653.25301
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:3:clause:3.10.6.7"
+  ],
+  "text_offset": 0
+}

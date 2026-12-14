@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 1516 · 1.5" PP-R pipe (minimum wall thickness 6.59 mm)](../records/3f/3fcdf0f7be00836a2ece3e86ff865485d2990f25c4fac2b4659229862482bca2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:15`
+- [PWD item 1517 · 2" PP-R pipe (minimum wall thickness 8.6 mm)](../records/da/da86a411b166e3d6bd69d83f08501bbbd1b4e97b77e82f5e5af521d7af4ffbd1.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:16`
+- [PWD item 1518 · 1/2" PP-R elbow](../records/08/089dc7301910e90dd1f2ac352a17f1e698d455690e6d0f23cacc0438b37d8372.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:19`
+- [PWD item 1519 · 1/2" PP-R tee](../records/8b/8baead93d8a68bf38753a26d8ae81de199e5b71758c737b0aa0dab55a43a6e06.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:20`
+- [PWD item 152 · Carrying cost of timber](../records/d4/d4fccae86346bbc8fe37bdab26ae05273a2cfcf3eb62b5ab8d57b5eca4ef9806.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:27`
+- [PWD item 1520 · 1/2" PP-R end cap](../records/ea/eafb4c6eaf6bde556ed4c5bfcf78db683073fe108728d99ca59b991684ae4998.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:21`
+- [PWD item 1521 · 1/2" PP-R plug](../records/c9/c9000aaefcd0a845e9d224a2d6e3660aad220043f0aba1e574e6db9233b68d47.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:22`
+- [PWD item 1522 · 1/2" PP-R reducer](../records/67/6755a4cd81e5e29ba054fec44416e0cb67375bfcbfeb4b5e3ccd4be571de6a56.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:23`
+- [PWD item 1523 · 1/2" PP-R socket](../records/0b/0bc96538a5c0947f2beaf3d53023a587d820dbe305d452fc443614a4bec2bc8e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:24`
+- [PWD item 1524 · 3/4" PP-R elbow](../records/24/24dda4762f33d304ac4c1b991f4debabf364686ed18b9d6df346a2f203c73d81.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:25`
+- [PWD item 1525 · 3/4" PP-R tee](../records/48/4879fa2d7a2944898de7e5ea9804db57e38459931b25cbe6889290cc7f943c88.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:26`
+- [PWD item 1526 · 3/4" PP-R end cap](../records/88/88fa858a8d2540b1fd45c3a2b77201fc08f2e2257ad37c6284b9314cb20098da.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:27`
+- [PWD item 1527 · 3/4" PP-R plug](../records/18/180fb857fe44a6d180dffed3373c50c0891943b98b9b1c2fcdbfb3c15cba5ffb.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:28`
+- [PWD item 1528 · 3/4" PP-R reducer](../records/48/48afb316153134218a2e142e6d8f2c9e9b0cbb334f64ab21bdc36d19d3afcecb.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:29`
+- [PWD item 1529 · 3/4" PP-R socket](../records/38/382f208180cc3bcc9433f7fddd046aafb86f09e0b17ad0f16b181d626ecae414.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:30`
+- [PWD item 153 · Seasoning of timber in plant](../records/f8/f8f58a4ccba5cec2fe1a7ed1032214f2f0198f29ebeb7ccc3a64d2c219dca4e5.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:28`
+- [PWD item 1530 · 1" PP-R elbow](../records/45/45b801098c58945bfd2f77836955a1f565532877977ab812e77e365fbb55de4a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:31`
+- [PWD item 1531 · 1" PP-R tee](../records/80/80a62356789e6ecbbe1bdd93060cd6ab18d11c08e9a0c719322b2dcc7279e722.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:32`
+- [PWD item 1532 · 1" PP-R end cap](../records/15/1549115f21c9a9a163330ab5fbb747732b5ab780f30872198a9d54a11d5fede2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:33`
+- [PWD item 1533 · 1" PP-R plug](../records/74/74258766e0ac390a9f2895425535256787dbb825be1e35652ee4535c6a0e843f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:34`
+- [PWD item 1534 · 1" PP-R reducer](../records/10/10519eda73aaa08221ed0fb41a97da7566aeeb86eb91af0bba7c59da30089ad2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:35`
+- [PWD item 1535 · 1" PP-R socket](../records/1c/1cc3621695cb23a82e8a4e99cf47f6f68249658f9baa6eeb58098ad2b9b5a0a6.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:36`
+- [PWD item 1536 · 1.25" PP-R elbow](../records/27/271585d9994b822081cfacf938c10e95b507bcf5635033cf1b7a62acee7838ab.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:37`
+- [PWD item 1537 · 1.25" PP-R tee](../records/95/9582698fe64a844f90b642c0b4dd670bd2e1389d01ca7be4831997321739b787.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:38`
+- [PWD item 1538 · 1.25" PP-R end cap](../records/3e/3eccb10fe96f981a3ca04b0310c7502f6a4dccfe2c6b08aba76b8e865246c4ab.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:39`
+- [PWD item 1539 · 1.25" PP-R plug](../records/6c/6c8d88889b1d377a4640434ea27ed540c15682cab88252e188485fe6032f0954.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:40`
+- [PWD item 154 · Carrying cost of steel door and window](../records/eb/eb8961c9f77f785583a4bc7a22b96738d5226ec6ebdcf9838a86147073335a91.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:29`
+- [PWD item 1540 · 1.25" PP-R reducer](../records/f0/f069c8a1981a9c80d3200e02120e588e111e7dc8a7e183065875027fddb541aa.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:41`
+- [PWD item 1541 · 1.25" PP-R socket](../records/1b/1b176133c6b5567f16017b3d9707d2682a16404ab6ca0505b845938a33f7119f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:42`
+- [PWD item 1542 · 1.5" PP-R elbow](../records/f3/f325e40247842a274aa5aac2a21b19f3cec970131dacf27ad13dd32cf8372fb4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:43`
+- [PWD item 1543 · 1.5" PP-R tee](../records/14/143c6fefe188570759058fc6e20e23ee0268fa1d93726a90045aed963e3fc163.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0059:table:1:row:44`
+- [PWD item 1544 · 1.5" PP-R end cap](../records/e3/e363c835cb0a660e338ee7ca84fa7a220bc878870178445cd2ee94135ca88a73.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:3`
+- [PWD item 1545 · 1.5" PP-R plug](../records/55/55c0e3800be54d7f3fe0fa7652f5acc13c4b24ded3c5fcbc23dccbe90291f354.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:4`
+- [PWD item 1546 · 1.5" PP-R reducer](../records/48/4868bba8ee2e55c969c0b90cc99b3df60a92b6ff27c6d583bd825974ce1277e1.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:5`
+- [PWD item 1547 · 1.5" PP-R socket](../records/61/61aee3b773892b3631e79c5a8adb4da9614ab4d87d72bad0c06d90d5ae583616.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:6`
+- [PWD item 1548 · 2" PP-R elbow](../records/10/1044a420c8af72837a9ad43be4a54398cb6116957fe2b8b1efc1480ea5ebc9cd.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:7`
+- [PWD item 1549 · 2" PP-R tee](../records/ae/ae4dfc3613e05685ac26d1d943e20055f6ae64ad85d8f9a7dbb56b6f1f234812.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:8`
+- [PWD item 155 · Fabrication and erection of mild steel truss](../records/d0/d0a609f6f8d5051c1866850bfe876216a8fb22acff952521d8eaca2e4e1e85ff.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:30`
+- [PWD item 1550 · 2" PP-R end cap](../records/a9/a94f1ca99c6e363001b599c5bb3bf1c64f506e8278640152acc8c14c7df86a0e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:9`
+- [PWD item 1551 · 2" PP-R plug](../records/b1/b1e3903b12b160064146afb2117b3454115393b22d93bece3d53a3b03936f520.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:10`

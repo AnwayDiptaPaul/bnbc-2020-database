@@ -1,0 +1,2369 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4327\nK.5.2.7 The modification factor for post-installed anchors designed for uncracked\nconcrete in accordance with Sec K.5.2.6 without supplementary reinforcement to control\nsplitting, , shall be computed as follows using the critical distance c as defined in\nac\n‚4,`\nSec K.8.6.\nFor, c c\na,min ac\n 1.0 (6.K.12)\ncp,N\nFor, c c\na,min ac\nc\na,min\n \ncp,N\nc (6.K.13)\nac\nBut determined from Eq. 6.K.13 shall not be taken less than ℎ , where the\n‚4{,` 1.5 n|/ˆ}4\ncritical distance is defined in Sec K.8.6. For all other cases, including cast-in\nˆ}4\nanchors, shall be taken as 1.0.\n‚4{,`\nClarification for Section K.5.2.7: The design provisions in K.5 are based on the\nassumption that the basic concrete breakout strength can be achieved if the minimum\nedge distance, , equals ℎ . However, test resultsK.22 indicate that many torque-\nˆ},€(cid:141)0 1.5 n|\ncontrolled and displacement-controlled expansion anchors and some undercut anchors\nrequire minimum edge distances exceeding ℎ to achieve the basic concrete breakout\n1.5 n|\nstrength when tested in uncracked concrete without supplementary reinforcement to\ncontrol splitting. When a tension load is applied, the resulting tensile stresses at the\nembedded end of the anchor are added to the tensile stresses induced due to anchor\ninstallation, and splitting failure may occur before reaching the concrete breakout\nstrength defined in Sec K.5.2.1. To account for this potential splitting mode of failure,\nthe basic concrete breakout strength is reduced by a factor if is less than the\n‚4{,` ˆ},€(cid:141)0\ncritical edge distance . If supplementary reinforcement to control splitting is present\nˆ}4\nor if the anchors are located in a region where analysis indicates cracking of the concrete\nat service loads, then the reduction factor is taken as 1.0. The presence of\n‚4{,`\nsupplementary reinforcement to control splitting does not affect the selection of\nCondition A or B in Sec K.4.4.\nK.5.2.8 Where an additional plate or washer is added at the head of the anchor, it shall\nbe permitted to calculate the projected area of the failure surface by projecting the failure\nsurface outward ℎ from the effective perimeter of the plate or washer. The effective\n1.5 n|\nperimeter shall not exceed the value at a section projected outward more than the\nthickness of the washer or plate from the outer edge of the head of the anchor.\nBNBC 2020 Part VI Appendix",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.88841,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.88841,
+            83.8923
+          ],
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20214327"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4327"
+    },
+    {
+      "bbox": [
+        125.9999,
+        99.40891,
+        484.31846,
+        109.28291
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            99.40891,
+            484.31846,
+            109.28291
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "K.5.2.7Themodificationfactorforpost-installedanchorsdesignedforuncracked"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "K.5.2.7 The modification factor for post-installed anchors designed for uncracked"
+    },
+    {
+      "bbox": [
+        125.9999,
+        113.44891,
+        484.52929,
+        123.32321
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            113.44891,
+            484.52929,
+            123.32321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "concreteinaccordancewithSecK.5.2.6withoutsupplementaryreinforcementtocontrol"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "concrete in accordance with Sec K.5.2.6 without supplementary reinforcement to control"
+    },
+    {
+      "bbox": [
+        125.9999,
+        127.36921,
+        484.44619,
+        137.24321
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            127.36921,
+            414.64873,
+            137.24321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "splitting,,shallbecomputedasfollowsusingthecriticaldistance"
+        },
+        {
+          "bbox": [
+            417.95812,
+            127.36921,
+            422.33385,
+            137.24321
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.874,
+          "text": "c"
+        },
+        {
+          "bbox": [
+            431.87962,
+            127.36921,
+            484.44619,
+            137.24321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "asdefinedin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.874
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "splitting, , shall be computed as follows using the critical distance c as defined in"
+    },
+    {
+      "bbox": [
+        422.51944,
+        131.00292,
+        428.62581,
+        137.47092
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            422.51944,
+            131.00292,
+            428.62581,
+            137.47092
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.468,
+          "text": "ac"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.468
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "ac"
+    },
+    {
+      "bbox": [
+        164.51957,
+        135.00078,
+        182.01164,
+        144.96078
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            164.51957,
+            135.00078,
+            171.51809,
+            144.96078
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "‚"
+        },
+        {
+          "bbox": [
+            171.47932,
+            137.07678,
+            182.01164,
+            144.03678
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "4,`"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "‚4,`"
+    },
+    {
+      "bbox": [
+        126.0009,
+        141.40921,
+        167.70422,
+        151.28321
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            141.40921,
+            167.70422,
+            151.28321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "SecK.8.6."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "Sec K.8.6."
+    },
+    {
+      "bbox": [
+        126.00191,
+        171.20353,
+        192.22831,
+        183.68215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00191,
+            173.44921,
+            142.38541,
+            183.32321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "For,"
+        },
+        {
+          "bbox": [
+            146.40085,
+            171.20353,
+            151.90884,
+            183.63253
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.429,
+          "text": "c"
+        },
+        {
+          "bbox": [
+            177.7199,
+            171.25315,
+            184.53046,
+            183.68215
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 12.429,
+          "text": ""
+        },
+        {
+          "bbox": [
+            186.72032,
+            171.20353,
+            192.22831,
+            183.63253
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.429,
+          "text": "c"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 2,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.429
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 12.429
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "For, c c"
+    },
+    {
+      "bbox": [
+        151.91957,
+        176.76243,
+        201.02406,
+        186.08453
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            151.91957,
+            176.76253,
+            156.57171,
+            186.08453
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.322,
+          "text": "a"
+        },
+        {
+          "bbox": [
+            156.83982,
+            176.76243,
+            174.19737,
+            186.08443
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.322,
+          "text": ",min"
+        },
+        {
+          "bbox": [
+            192.24081,
+            176.76253,
+            201.02406,
+            186.08453
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.322,
+          "text": "ac"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.322
+        },
+        {
+          "characters": 3,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.322
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "a,min ac"
+    },
+    {
+      "bbox": [
+        197.07091,
+        197.12343,
+        486.0405,
+        209.60217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.07091,
+            197.1731,
+            209.823,
+            209.60217
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 12.42907,
+          "text": ""
+        },
+        {
+          "bbox": [
+            231.1199,
+            197.17315,
+            237.93046,
+            209.60215
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 12.429,
+          "text": ""
+        },
+        {
+          "bbox": [
+            239.40017,
+            197.12343,
+            254.60278,
+            209.55243
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 12.429,
+          "text": "1.0"
+        },
+        {
+          "bbox": [
+            452.15933,
+            199.36911,
+            486.0405,
+            209.24311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(6.K.12)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 3,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 12.429
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 12.429
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 12.42907
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": " 1.0 (6.K.12)"
+    },
+    {
+      "bbox": [
+        207.83983,
+        202.68243,
+        226.04586,
+        212.00443
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            207.83983,
+            202.68243,
+            216.62308,
+            212.00443
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.322,
+          "text": "cp"
+        },
+        {
+          "bbox": [
+            216.47985,
+            202.68243,
+            218.80592,
+            212.00443
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.322,
+          "text": ","
+        },
+        {
+          "bbox": [
+            219.8399,
+            202.68243,
+            226.04586,
+            212.00443
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.322,
+          "text": "N"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.322
+        },
+        {
+          "characters": 3,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.322
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "cp,N"
+    },
+    {
+      "bbox": [
+        128.52015,
+        223.16343,
+        194.86858,
+        235.64215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            128.52015,
+            225.40911,
+            144.90369,
+            235.28311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "For,"
+        },
+        {
+          "bbox": [
+            148.92116,
+            223.16343,
+            154.42915,
+            235.59243
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.429,
+          "text": "c"
+        },
+        {
+          "bbox": [
+            180.1199,
+            223.21315,
+            186.93046,
+            235.64215
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 12.429,
+          "text": ""
+        },
+        {
+          "bbox": [
+            189.36059,
+            223.16343,
+            194.86858,
+            235.59243
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.429,
+          "text": "c"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 2,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.429
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 12.429
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "For, c c"
+    },
+    {
+      "bbox": [
+        154.3193,
+        228.72243,
+        203.54356,
+        238.04443
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            154.3193,
+            228.72243,
+            158.97144,
+            238.04443
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.322,
+          "text": "a"
+        },
+        {
+          "bbox": [
+            159.11982,
+            228.72243,
+            176.47737,
+            238.04443
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.322,
+          "text": ",min"
+        },
+        {
+          "bbox": [
+            194.76031,
+            228.72243,
+            203.54356,
+            238.04443
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.322,
+          "text": "ac"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.322
+        },
+        {
+          "characters": 3,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.322
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "a,min ac"
+    },
+    {
+      "bbox": [
+        242.27966,
+        246.6602,
+        247.59753,
+        258.6602
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            242.27966,
+            246.6602,
+            247.59753,
+            258.6602
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.0,
+          "text": "c"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.0
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "c"
+    },
+    {
+      "bbox": [
+        247.91992,
+        252.0152,
+        269.93701,
+        261.0152
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            247.91992,
+            252.0152,
+            252.41137,
+            261.0152
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "a"
+        },
+        {
+          "bbox": [
+            252.83956,
+            252.0152,
+            269.93701,
+            261.0152
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.0,
+          "text": ",min"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.0
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.0
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "a,min"
+    },
+    {
+      "bbox": [
+        196.98268,
+        255.82793,
+        238.53479,
+        267.82828
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            196.98268,
+            255.82793,
+            209.29617,
+            267.82828
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 12.00035,
+          "text": ""
+        },
+        {
+          "bbox": [
+            231.9593,
+            255.8282,
+            238.53479,
+            267.8282
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 12.0,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 12.0
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 12.00035
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": " "
+    },
+    {
+      "bbox": [
+        208.19833,
+        261.1352,
+        226.67037,
+        270.1352
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            208.19833,
+            261.1352,
+            216.67819,
+            270.1352
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "cp"
+        },
+        {
+          "bbox": [
+            217.1984,
+            261.1352,
+            219.44413,
+            270.1352
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.0,
+          "text": ","
+        },
+        {
+          "bbox": [
+            220.67878,
+            261.1352,
+            226.67037,
+            270.1352
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "N"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.0
+        },
+        {
+          "characters": 3,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.0
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "cp,N"
+    },
+    {
+      "bbox": [
+        249.11964,
+        264.40911,
+        486.04023,
+        277.1402
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            249.11964,
+            265.1402,
+            254.43751,
+            277.1402
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.0,
+          "text": "c"
+        },
+        {
+          "bbox": [
+            452.15905,
+            264.40911,
+            486.04023,
+            274.28311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(6.K.13)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 12.0
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "c (6.K.13)"
+    },
+    {
+      "bbox": [
+        254.7599,
+        270.4952,
+        263.23976,
+        279.4952
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            254.7599,
+            270.4952,
+            263.23976,
+            279.4952
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "ac"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.0
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "ac"
+    },
+    {
+      "bbox": [
+        125.99993,
+        295.36911,
+        484.37494,
+        305.24311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99993,
+            295.36911,
+            392.16215,
+            305.24311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "ButdeterminedfromEq.6.K.13shallnotbetakenlessthan"
+        },
+        {
+          "bbox": [
+            407.52002,
+            295.36911,
+            412.44764,
+            305.24311
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.874,
+          "text": "ℎ"
+        },
+        {
+          "bbox": [
+            440.04012,
+            295.36911,
+            484.37494,
+            305.24311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": ",wherethe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.874
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "But determined from Eq. 6.K.13 shall not be taken less than ℎ , where the"
+    },
+    {
+      "bbox": [
+        143.16026,
+        303.00068,
+        439.34864,
+        312.96068
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.16026,
+            303.00068,
+            150.15878,
+            312.96068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "‚"
+        },
+        {
+          "bbox": [
+            150.12001,
+            305.07668,
+            164.97174,
+            312.03668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "4{,`"
+        },
+        {
+          "bbox": [
+            394.43792,
+            303.00068,
+            407.50622,
+            312.96068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "1.5"
+        },
+        {
+          "bbox": [
+            412.56043,
+            305.07668,
+            420.44863,
+            312.03668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "n|"
+        },
+        {
+          "bbox": [
+            421.19998,
+            303.00068,
+            432.05264,
+            312.96068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "/ˆ"
+        },
+        {
+          "bbox": [
+            431.52034,
+            305.07668,
+            439.34864,
+            312.03668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "}4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 6,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "‚4{,` 1.5 n|/ˆ}4"
+    },
+    {
+      "bbox": [
+        126.00093,
+        309.40911,
+        484.44081,
+        319.28311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00093,
+            309.40911,
+            484.44081,
+            319.28311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "criticaldistanceisdefinedinSecK.8.6.Forallothercases,includingcast-in"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "critical distance is defined in Sec K.8.6. For all other cases, including cast-in"
+    },
+    {
+      "bbox": [
+        197.03938,
+        317.04068,
+        210.2674,
+        327.00068
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.03938,
+            317.04068,
+            202.9742,
+            327.00068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "ˆ"
+        },
+        {
+          "bbox": [
+            202.4391,
+            319.11668,
+            210.2674,
+            326.07668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "}4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "ˆ}4"
+    },
+    {
+      "bbox": [
+        125.99961,
+        323.44911,
+        270.18226,
+        333.32311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99961,
+            323.44911,
+            270.18226,
+            333.32311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "anchors,shallbetakenas1.0."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "anchors, shall be taken as 1.0."
+    },
+    {
+      "bbox": [
+        162.12087,
+        331.08068,
+        183.81228,
+        341.04068
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.12087,
+            331.08068,
+            169.11939,
+            341.04068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "‚"
+        },
+        {
+          "bbox": [
+            169.08062,
+            333.15668,
+            183.81228,
+            340.11668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "4{,`"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "‚4{,`"
+    },
+    {
+      "bbox": [
+        126.00063,
+        343.36911,
+        484.36513,
+        353.24311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00063,
+            343.36911,
+            484.36513,
+            353.24311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "ClarificationforSectionK.5.2.7:ThedesignprovisionsinK.5arebasedonthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "Clarification for Section K.5.2.7: The design provisions in K.5 are based on the"
+    },
+    {
+      "bbox": [
+        126.00015,
+        357.40911,
+        484.41868,
+        367.28311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00015,
+            357.40911,
+            484.41868,
+            367.28311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "assumptionthatthebasicconcretebreakoutstrengthcanbeachievediftheminimum"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "assumption that the basic concrete breakout strength can be achieved if the minimum"
+    },
+    {
+      "bbox": [
+        126.00015,
+        370.64282,
+        484.47818,
+        381.32311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00015,
+            371.44911,
+            242.27258,
+            381.32311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "edgedistance,,equals"
+        },
+        {
+          "bbox": [
+            258.47896,
+            371.44911,
+            263.40658,
+            381.32311
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.874,
+          "text": "ℎ"
+        },
+        {
+          "bbox": [
+            272.03914,
+            371.44911,
+            362.27079,
+            381.32311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": ".However,testresults"
+        },
+        {
+          "bbox": [
+            362.27936,
+            370.64282,
+            375.10734,
+            377.11082
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.468,
+          "text": "K.22"
+        },
+        {
+          "bbox": [
+            377.99884,
+            371.44911,
+            484.47818,
+            381.32311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "indicatethatmanytorque-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.468
+        },
+        {
+          "characters": 63,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.874
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "edge distance, , equals ℎ . However, test resultsK.22 indicate that many torque-"
+    },
+    {
+      "bbox": [
+        185.99993,
+        379.08068,
+        271.40757,
+        389.04068
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            185.99993,
+            379.08068,
+            191.93475,
+            389.04068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "ˆ"
+        },
+        {
+          "bbox": [
+            191.39965,
+            381.15668,
+            210.79164,
+            388.11668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "},€(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)0"
+        },
+        {
+          "bbox": [
+            245.27909,
+            379.08068,
+            258.34739,
+            389.04068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "1.5"
+        },
+        {
+          "bbox": [
+            263.51936,
+            381.15668,
+            271.40757,
+            388.11668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "n|"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 4,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "ˆ},€(cid:141)0 1.5 n|"
+    },
+    {
+      "bbox": [
+        126.00015,
+        385.36911,
+        484.42433,
+        395.24311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00015,
+            385.36911,
+            484.42433,
+            395.24311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "controlledanddisplacement-controlledexpansionanchorsandsomeundercutanchors"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "controlled and displacement-controlled expansion anchors and some undercut anchors"
+    },
+    {
+      "bbox": [
+        126.00103,
+        399.40911,
+        484.53645,
+        409.28311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00103,
+            399.40911,
+            299.64461,
+            409.28311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "requireminimumedgedistancesexceeding"
+        },
+        {
+          "bbox": [
+            315.48033,
+            399.40911,
+            320.40795,
+            409.28311
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.874,
+          "text": "ℎ"
+        },
+        {
+          "bbox": [
+            331.80026,
+            399.40911,
+            484.53645,
+            409.28311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "toachievethebasicconcretebreakout"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.874
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "require minimum edge distances exceeding ℎ to achieve the basic concrete breakout"
+    },
+    {
+      "bbox": [
+        302.40023,
+        407.04068,
+        328.40894,
+        417.00068
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            302.40023,
+            407.04068,
+            315.46853,
+            417.00068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "1.5"
+        },
+        {
+          "bbox": [
+            320.52074,
+            409.11668,
+            328.40894,
+            416.07668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "n|"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 3,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "1.5 n|"
+    },
+    {
+      "bbox": [
+        126.00103,
+        413.44911,
+        484.31884,
+        423.32311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00103,
+            413.44911,
+            484.31884,
+            423.32311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "strengthwhentestedinuncrackedconcretewithoutsupplementaryreinforcementto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "strength when tested in uncracked concrete without supplementary reinforcement to"
+    },
+    {
+      "bbox": [
+        126.00164,
+        427.36911,
+        484.36788,
+        437.24311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00164,
+            427.36911,
+            484.36788,
+            437.24311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "controlsplitting.Whenatensionloadisapplied,theresultingtensilestressesatthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "control splitting. When a tension load is applied, the resulting tensile stresses at the"
+    },
+    {
+      "bbox": [
+        126.00164,
+        441.40911,
+        484.47515,
+        451.28311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00164,
+            441.40911,
+            484.47515,
+            451.28311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "embeddedendoftheanchorareaddedtothetensilestressesinducedduetoanchor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "embedded end of the anchor are added to the tensile stresses induced due to anchor"
+    },
+    {
+      "bbox": [
+        126.00164,
+        455.44911,
+        484.41112,
+        465.32311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00164,
+            455.44911,
+            484.41112,
+            465.32311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "installation,andsplittingfailuremayoccurbeforereachingtheconcretebreakout"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "installation, and splitting failure may occur before reaching the concrete breakout"
+    },
+    {
+      "bbox": [
+        126.00164,
+        469.36911,
+        484.49589,
+        479.24311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00164,
+            469.36911,
+            484.49589,
+            479.24311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "strengthdefinedinSecK.5.2.1.Toaccountforthispotentialsplittingmodeoffailure,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "strength defined in Sec K.5.2.1. To account for this potential splitting mode of failure,"
+    },
+    {
+      "bbox": [
+        126.00164,
+        483.40911,
+        484.37366,
+        493.28311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00164,
+            483.40911,
+            484.37366,
+            493.28311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "thebasicconcretebreakoutstrengthisreducedbyafactorifislessthanthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "the basic concrete breakout strength is reduced by a factor if is less than the"
+    },
+    {
+      "bbox": [
+        363.48057,
+        491.04068,
+        422.23173,
+        501.00068
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            363.48057,
+            491.04068,
+            370.47908,
+            501.00068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "‚"
+        },
+        {
+          "bbox": [
+            370.44032,
+            493.11668,
+            385.29205,
+            500.07668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "4{,`"
+        },
+        {
+          "bbox": [
+            397.44092,
+            491.04068,
+            403.37574,
+            501.00068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "ˆ"
+        },
+        {
+          "bbox": [
+            402.84064,
+            493.11668,
+            422.23173,
+            500.07668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "},€(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 17,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 2,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "‚4{,` ˆ},€(cid:141)0"
+    },
+    {
+      "bbox": [
+        126.00064,
+        497.44901,
+        484.41252,
+        507.32311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00064,
+            497.44901,
+            484.41252,
+            507.32311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "criticaledgedistance.Ifsupplementaryreinforcementtocontrolsplittingispresent"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "critical edge distance . If supplementary reinforcement to control splitting is present"
+    },
+    {
+      "bbox": [
+        214.55778,
+        505.08058,
+        227.78849,
+        515.04058
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.55778,
+            505.08058,
+            220.4926,
+            515.04058
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "ˆ"
+        },
+        {
+          "bbox": [
+            219.96019,
+            507.15658,
+            227.78849,
+            514.11658
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "}4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "ˆ}4"
+    },
+    {
+      "bbox": [
+        126.00106,
+        511.36901,
+        484.36603,
+        521.24301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00106,
+            511.36901,
+            484.36603,
+            521.24301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "oriftheanchorsarelocatedinaregionwhereanalysisindicatescrackingoftheconcrete"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "or if the anchors are located in a region where analysis indicates cracking of the concrete"
+    },
+    {
+      "bbox": [
+        126.00075,
+        525.40901,
+        484.47722,
+        535.28301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00075,
+            525.40901,
+            484.47722,
+            535.28301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "atserviceloads,thenthereductionfactoristakenas1.0.Thepresenceof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 43,
+      "margin_candidate": null,
+      "text": "at service loads, then the reduction factor is taken as 1.0. The presence of"
+    },
+    {
+      "bbox": [
+        313.67948,
+        533.04058,
+        335.3709,
+        543.00058
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            313.67948,
+            533.04058,
+            320.678,
+            543.00058
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "‚"
+        },
+        {
+          "bbox": [
+            320.63924,
+            535.11658,
+            335.3709,
+            542.07658
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "4{,`"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 44,
+      "margin_candidate": null,
+      "text": "‚4{,`"
+    },
+    {
+      "bbox": [
+        125.99975,
+        539.44901,
+        484.47278,
+        549.32301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99975,
+            539.44901,
+            484.47278,
+            549.32301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "supplementaryreinforcementtocontrolsplittingdoesnotaffecttheselectionof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 45,
+      "margin_candidate": null,
+      "text": "supplementary reinforcement to control splitting does not affect the selection of"
+    },
+    {
+      "bbox": [
+        126.00166,
+        553.36901,
+        250.14263,
+        563.24301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00166,
+            553.36901,
+            250.14263,
+            563.24301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "ConditionAorBinSecK.4.4."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 46,
+      "margin_candidate": null,
+      "text": "Condition A or B in Sec K.4.4."
+    },
+    {
+      "bbox": [
+        126.00166,
+        573.40901,
+        484.53301,
+        583.28301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00166,
+            573.40901,
+            484.53301,
+            583.28301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "K.5.2.8Whereanadditionalplateorwasherisaddedattheheadoftheanchor,itshall"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 47,
+      "margin_candidate": null,
+      "text": "K.5.2.8 Where an additional plate or washer is added at the head of the anchor, it shall"
+    },
+    {
+      "bbox": [
+        125.99766,
+        587.44901,
+        484.49018,
+        597.32301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99766,
+            587.44901,
+            484.49018,
+            597.32301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "bepermittedtocalculatetheprojectedareaofthefailuresurfacebyprojectingthefailure"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 79,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 48,
+      "margin_candidate": null,
+      "text": "be permitted to calculate the projected area of the failure surface by projecting the failure"
+    },
+    {
+      "bbox": [
+        126.00265,
+        601.36901,
+        484.49044,
+        611.24301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00265,
+            601.36901,
+            190.20886,
+            611.24301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "surfaceoutward"
+        },
+        {
+          "bbox": [
+            206.28084,
+            601.36901,
+            211.20846,
+            611.24301
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.874,
+          "text": "ℎ"
+        },
+        {
+          "bbox": [
+            222.60077,
+            601.36901,
+            484.49044,
+            611.24301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "fromtheeffectiveperimeteroftheplateorwasher.Theeffective"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.874
+        }
+      ],
+      "line": 49,
+      "margin_candidate": null,
+      "text": "surface outward ℎ from the effective perimeter of the plate or washer. The effective"
+    },
+    {
+      "bbox": [
+        193.08096,
+        609.00058,
+        219.20944,
+        618.96058
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            193.08096,
+            609.00058,
+            206.27063,
+            618.96058
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "1.5"
+        },
+        {
+          "bbox": [
+            211.32124,
+            611.07658,
+            219.20944,
+            618.03658
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "n|"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 3,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 50,
+      "margin_candidate": null,
+      "text": "1.5 n|"
+    },
+    {
+      "bbox": [
+        125.99567,
+        615.40901,
+        484.36495,
+        625.28301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99567,
+            615.40901,
+            484.36495,
+            625.28301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "perimetershallnotexceedthevalueatasectionprojectedoutwardmorethanthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 51,
+      "margin_candidate": null,
+      "text": "perimeter shall not exceed the value at a section projected outward more than the"
+    },
+    {
+      "bbox": [
+        125.99979,
+        629.44901,
+        438.0555,
+        639.32301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99979,
+            629.44901,
+            438.0555,
+            639.32301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "thicknessofthewasherorplatefromtheouteredgeoftheheadoftheanchor."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 52,
+      "margin_candidate": null,
+      "text": "thickness of the washer or plate from the outer edge of the head of the anchor."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.00301,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.00301,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIAppendix"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 53,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Appendix"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 1279,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4327  K.5.2.7 The modification factor for post-installed anchors designed for uncracked concrete in accordance with Sec K.5.2.6 without supplementary reinforcement to control splitting, ‚4,`, shall be computed as follows using the critical distance cac as defined in Sec K.8.6. For, acaccmin,    0.1,Ncp (6.K.12)  For, acaccmin,  acaNcpccmin,, (6.K.13) But ‚4{,` determined from Eq. 6.K.13 shall not be taken less than 1.5ℎn|/ˆ}4, where the critical distance ˆ}4 is defined in Sec K.8.6. For all other cases, including cast-in anchors, ‚4{,` shall be taken as 1.0. Clarification for Section K.5.2.7: The design provisions in K.5 are based on the assumption that the basic concrete breakout strength can be achieved if the minimum edge distance, ˆ},€(cid:141)0, equals 1.5ℎn|. However, test resultsK.22 indicate that many torque-controlled and displacement-controlled expansion anchors and some undercut anchors require minimum edge distances exceeding 1.5ℎn| to achieve the basic concrete breakout strength when tested in uncracked concrete without supplementary reinforcement to control splitting. When a tension load is applied, the resulting tensile stresses at the embedded end of the anchor are added to the tensile stresses induced due to anchor installation, and splitting failure may occur before reaching the concrete breakout strength defined in Sec K.5.2.1. To account for this potential splitting mode of failure, the basic concrete breakout strength is reduced by a factor ‚4{,` if ˆ},€(cid:141)0 is less than the critical edge distance ˆ}4. If supplementary reinforcement to control splitting is present or if the anchors are located in a region where analysis indicates cracking of the concrete at service loads, then the reduction factor ‚4{,` is taken as 1.0. The presence of supplementary reinforcement to control splitting does not affect the selection of Condition A or B in Sec K.4.4. K.5.2.8 Where an additional plate or washer is added at the head of the anchor, it shall be permitted to calculate the projected area of the failure surface by projecting the failure surface outward 1.5ℎn| from the effective perimeter of the plate or washer. The effective perimeter shall not exceed the value at a section projected outward more than the thickness of the washer or plate from the outer edge of the head of the anchor. BNBC 2020Part VIAppendix",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4327\nK.5.2.7 The modification factor for post-installed anchors designed for uncracked\nconcrete in accordance with Sec K.5.2.6 without supplementary reinforcement to control\nsplitting, , shall be computed as follows using the critical distance c as defined in\nac\n‚4,`\nSec K.8.6.\nFor, c c\na,min ac\n 1.0 (6.K.12)\ncp,N\nFor, c c\na,min ac\nc\na,min\n \ncp,N\nc (6.K.13)\nac\nBut determined from Eq. 6.K.13 shall not be taken less than ℎ , where the\n‚4{,` 1.5 n|/ˆ}4\ncritical distance is defined in Sec K.8.6. For all other cases, including cast-in\nˆ}4\nanchors, shall be taken as 1.0.\n‚4{,`\nClarification for Section K.5.2.7: The design provisions in K.5 are based on the\nassumption that the basic concrete breakout strength can be achieved if the minimum\nedge distance, , equals ℎ . However, test resultsK.22 indicate that many torque-\nˆ},€(cid:141)0 1.5 n|\ncontrolled and displacement-controlled expansion anchors and some undercut anchors\nrequire minimum edge distances exceeding ℎ to achieve the basic concrete breakout\n1.5 n|\nstrength when tested in uncracked concrete without supplementary reinforcement to\ncontrol splitting. When a tension load is applied, the resulting tensile stresses at the\nembedded end of the anchor are added to the tensile stresses induced due to anchor\ninstallation, and splitting failure may occur before reaching the concrete breakout\nstrength defined in Sec K.5.2.1. To account for this potential splitting mode of failure,\nthe basic concrete breakout strength is reduced by a factor if is less than the\n‚4{,` ˆ},€(cid:141)0\ncritical edge distance . If supplementary reinforcement to control splitting is present\nˆ}4\nor if the anchors are located in a region where analysis indicates cracking of the concrete\nat service loads, then the reduction factor is taken as 1.0. The presence of\n‚4{,`\nsupplementary reinforcement to control splitting does not affect the selection of\nCondition A or B in Sec K.4.4.\nK.5.2.8 Where an additional plate or washer is added at the head of the anchor, it shall\nbe permitted to calculate the projected area of the failure surface by projecting the failure\nsurface outward ℎ from the effective perimeter of the plate or washer. The effective\n1.5 n|\nperimeter shall not exceed the value at a section projected outward more than the\nthickness of the washer or plate from the outer edge of the head of the anchor.\nBNBC 2020 Part VI Appendix",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

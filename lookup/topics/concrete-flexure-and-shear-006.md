@@ -1,0 +1,42 @@
+# concrete-flexure-and-shear
+
+- [Shear stress due to factored shear force and moment shall not exceed](../records/d6/d69eeae57f603fc26a50d3146dcada40a7ac0aa9adb9db75d720dd5b1a445c43.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.5.4`
+- [Shear-Friction](../records/dd/dd31d35c3c1e96a3885bf1951dfd750ebddcb4fdb3792eb61793ca17f17f26a5.json) · `bnbc:2020:p06:chapter:6:clause:6.4.5`
+- [Shear-friction reinforcement shall be appropriately placed along the shear](../records/ba/babf5d975eaccc733d63e728e800b7d92f4029cb130b0422406429acedb45bf8.json) · `bnbc:2020:p06:chapter:6:clause:6.4.5.8`
+- [Slab shear reinforcement shall satisfy the anchorage requirements of](../records/67/67a963b5c3626baf53f8d395c7514075e79cf5b65d4f761dc0ad3cfb3e0fa760.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.3.4`
+- [Spacing of horizontal shear reinforcement shall not exceed the smallest](../records/ec/ecd3f3905428dd4e29a8d795835bcd390868ea864aeb20fb023e27e24fdf4089.json) · `bnbc:2020:p06:chapter:6:clause:6.4.8.9.3`
+- [Spacing of Lateral Supports for Flexural Members](../records/72/72b9336b3820ebfac13ba7818044d5f0206e12817706608820d85d33ba9624fa.json) · `bnbc:2020:p06:chapter:6:clause:6.3.4`
+- [Spacing of shear reinforcement placed perpendicular to member axis](../records/a7/a741277539eee63a361f6267ee478051ed169cd5078d4e6f98e5d7b02170ddbf.json) · `bnbc:2020:p06:chapter:6:clause:6.4.3.4.1`
+- [Spacing of torsion reinforcement](../records/8d/8d988e964590046781b6332526c09cb671adc2767d19a87159884088953bfacc.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.6`
+- [Spacing of vertical shear reinforcement shall not exceed the smallest of](../records/6b/6b021c2e6a35e357f604efb56cb7f2d3e91f53eee3355cec05515486ff36581d.json) · `bnbc:2020:p06:chapter:6:clause:6.4.8.9.5`
+- [ß&± shall not be less than `± .](../records/d8/d80fa200e34714bc7f549839d2ae5a2e727a12bf548b5033b313f2e9295285cc.json) · `bnbc:2020:p06:chapter:6:clause:6.4.7.5`
+- [Stirrups and other bars or wires used as shear reinforcement shall extend to a](../records/93/93ac3226360db79d0b335a650b50ee2d10ef7876b6c4df7ed4ec836bee8fc900.json) · `bnbc:2020:p06:chapter:6:clause:6.4.3.3`
+- [Strength reduction factor (cid:141) shall be 0.60 for flexure, compression,](../records/4e/4e75c26272ddba25b47648a451c9c99d450627bbf7c1cc5738a288258316e50a.json) · `bnbc:2020:p06:chapter:6:clause:6.2.3.4`
+- [T shall be computed by](../records/5f/5fc8b2f8766c932bc66cf086b946af9b4151c0e231d2428407506c9aee1bf212.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.3.6`
+- [The additional area of longitudinal reinforcement to resist torsion, A ,](../records/83/83b78eeb97a3cac82a2ed0c89295a5382e7783fa052a0cf951a8461fad0b76fd.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.3.7`
+- [The area of shear reinforcement parallel to the flexural tension](../records/4e/4e9cf99772c07a46e0487a1abe1f1707f76c01688a9408052d476da9c545deee.json) · `bnbc:2020:p06:chapter:6:clause:6.4.6.5`
+- [The area of shear reinforcement perpendicular to the flexural tension](../records/7c/7cb12373199f4e279188af5a7708b518cd83016b89d0badcfd9ede713ea13185.json) · `bnbc:2020:p06:chapter:6:clause:6.4.6.4`
+- [The coefficient of friction μ in Eq. 6.6.66 and Eq. 6.6.67 shall be taken](../records/4b/4bedda0f439d66acfd3c66d385015f803f95ae5b9ae131b60e13b7008ca35af3.json) · `bnbc:2020:p06:chapter:6:clause:6.4.5.4.3`
+- [The critical slab section for shear shall be perpendicular to the plane of](../records/de/de63fe543612b2ff6e0a08a8b4792eba7cc2bf6089a1d160f838be0e7e5a8a2b.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.4.7`
+- [The cross-sectional dimensions shall be such that:](../records/e0/e0606faf2c7e13f0e1ce6997aedbea049f6064d5797068d4af2190e5cd22dc8b.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.3.1`
+- [The distance from the column face to the first line of stirrup legs that](../records/3b/3b4977d5ce830978d499941f3b6e9698e91e7272191dc49c22f2dbd173cc725d.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.3.3`
+- [The effect of any openings in members shall be considered in](../records/f7/f70d9207f864962baa3c6e68cc89289d357c038c9e3d8cfff918a55b3a3c055f.json) · `bnbc:2020:p06:chapter:6:clause:6.4.1.1.1`
+- [The fraction of unbalanced moment not transferred by flexure shall be](../records/0e/0ead70ea32c16e1a301ea0ff1860f1527b8b2fcebe9b18e02a012aedd8666676.json) · `bnbc:2020:p06:chapter:6:clause:6.5.5.3.1`
+- [The longitudinal reinforcement required for torsion shall be distributed](../records/90/9021359a82294f8d470b7d2363b4eb4ed91ec9854f81be8de68733099c2f85b1.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.6.2`
+- [The provisions of Sec 6.4.6 shall apply to members with not exceeding](../records/e0/e01948524c610798254399ac01e53be87fcb38f25f7cad8fdcc270f259976e1a.json) · `bnbc:2020:p06:chapter:6:clause:6.4.6.1`
+- [The ratio α between the flexural stiffness of each shearhead arm and](../records/f8/f8a639ae047471b1218f5a4aff6cf90e9749280f8d8242b5800792d0d54356f6.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.4.5`
+- [The shear stress resulting from moment transfer by eccentricity of shear](../records/ef/ef02917317d0f36fa0a8a872498b2ac759e1e4d46181343bf7d7d8dae181c3f5.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.7.2`
+- [The spacing between adjacent shear reinforcement elements, measured](../records/0e/0ecc99e8b87580a7d4827e6dd2512f68a330886dc2f245af00b436b5c409e452.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.5.3`
+- [The spacing between the column face and the first peripheral line of](../records/80/80e2123130517748aaf0af850aced2c6d8db7943d6cffeb6e4ba8642c0baae65.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.5.2`
+- [The spacing of inclined stirrups and bent longitudinal reinforcement](../records/62/62e847e238ff9f8d506344fb717f8ac8eb082b31459152e28a4329fc17ef595b.json) · `bnbc:2020:p06:chapter:6:clause:6.4.3.4.2`
+- [The spacing of transverse torsion reinforcement shall not exceed the](../records/aa/aa00758c0b13448561941d8911752c3d6c8b56a76da7f85851be7c7f03a9e4de.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.6.1`
+- [The value of used for design of shear-friction reinforcement shall not](../records/5c/5ca8f614e5d636a9b2c24921e05d3c5eaa3d4db410fa5ea9a83473662e85eb52.json) · `bnbc:2020:p06:chapter:6:clause:6.4.5.6`
+- [The values of and used in design of shear reinforcement shall not](../records/97/9782eb9d65011a88fd3fdcbb915f91f11f56fbe8346db13971e5e4c7a267e29e.json) · `bnbc:2020:p06:chapter:6:clause:6.4.3.2`
+- [The values of f and f used for design of torsional reinforcement](../records/0e/0e52195ec94dfc417a9e91cf46d74e43be1ce5e89468204774e183e3b283c122.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.3.4`
+- [Ties for Horizontal Shear](../records/9e/9e528311340228fa3b06eaccf7ae2142c6c2ba21fdce4d2e4b4b4e51c29d7e2a.json) · `bnbc:2020:p06:chapter:6:clause:6.12.6`
+- [Ties for horizontal shear shall consist of single bars or wire,](../records/a9/a9e002ddaa67785a2b00dad43f1dbd7a4b8fb7309ab6f291340f4bca0d943093.json) · `bnbc:2020:p06:chapter:6:clause:6.12.6.2`
+- [Torsion reinforcement shall consist of longitudinal bars or tendons and](../records/cc/cc023479ee8f504c400dc072f53ec8e3ea9530489790987a54f07b267cb5eef9.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.4.1`
+- [Torsional moment strength](../records/0c/0c15eabf75842d05d96b0e1082ebc2a448a0b15097d01704503d28697ac9d795.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.3`
+- [Torsional reinforcement shall be provided for a distance of at least](../records/c5/c5e0f2630ec6412b49598e6a6e91226907b236a2a3dad5e4de4dfe3b052144a3.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.6.3`
+- [Total area, , of closed stirrups or ties parallel to primary tension](../records/49/49aa0b0bca280c8cf3306518a6d624d0fe9f2223333b339c4c1384243cdadd7d.json) · `bnbc:2020:p06:chapter:6:clause:6.4.7.4`
+- [Transfer of moment in slab-column connections](../records/e6/e6893b86c821d8f4d2d867c2c4cb6d4da1697c3be1c446e44b4ca65ae74e04b7.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.7`

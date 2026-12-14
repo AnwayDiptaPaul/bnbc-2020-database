@@ -1,0 +1,260 @@
+{
+  "bbox": [
+    125.99113,
+    636.4615,
+    361.40395,
+    646.4215
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 34,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.D.8:at:pdf-1175-line-0034-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.D.8",
+  "official_reference_id": "bnbc:2020:p06:table:6.D.8",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1175,
+  "raw_line_sha256": "0f00ce3bd912fd739bbd6b865babfa1d15725c74f40765d438b8885f3666f41d",
+  "raw_page": "raw/part-06/page-1175.json",
+  "raw_page_sha256": "c5c8f6c0d2eb9c9cad876fdd06cbd916c75a5ae880dc0909782f6209a53e46c7",
+  "raw_text": "Table 6.D.8: Soil Classification Based on Friction Ratio",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p1175-l0034-03fccbd83a07.png",
+    "pdf_page": 1175,
+    "pixel_bbox": [
+      361,
+      1855,
+      1506,
+      1952
+    ],
+    "pixels": [
+      1145,
+      97
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "9ea2134cdf65077c8bec2a02a7a31d78847cdf354a64bdb3c0749a21176e73be",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    618.4615,
+    501.84,
+    650.4215
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:D:clause:D.7.13"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.99113,
+        618.4615,
+        155.30241,
+        622.7815
+      ],
+      "text": "various"
+    },
+    {
+      "bbox": [
+        157.79556,
+        618.4615,
+        178.94307,
+        622.7815
+      ],
+      "text": "types"
+    },
+    {
+      "bbox": [
+        181.43623,
+        618.4615,
+        189.78671,
+        622.7815
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        192.35652,
+        618.4615,
+        210.63107,
+        622.7815
+      ],
+      "text": "soils"
+    },
+    {
+      "bbox": [
+        213.12412,
+        618.4615,
+        219.75482,
+        622.7815
+      ],
+      "text": "is"
+    },
+    {
+      "bbox": [
+        222.36794,
+        618.4615,
+        259.6229,
+        622.7815
+      ],
+      "text": "generally"
+    },
+    {
+      "bbox": [
+        261.97262,
+        618.4615,
+        270.3231,
+        622.7815
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        272.77294,
+        618.4615,
+        284.98702,
+        622.7815
+      ],
+      "text": "the"
+    },
+    {
+      "bbox": [
+        287.53337,
+        618.4615,
+        308.72424,
+        622.7815
+      ],
+      "text": "order"
+    },
+    {
+      "bbox": [
+        311.29405,
+        618.4615,
+        333.42854,
+        622.7815
+      ],
+      "text": "given"
+    },
+    {
+      "bbox": [
+        335.89844,
+        618.4615,
+        343.63259,
+        622.7815
+      ],
+      "text": "in"
+    },
+    {
+      "bbox": [
+        346.10279,
+        618.4615,
+        369.00063,
+        622.7815
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        371.54699,
+        618.4615,
+        396.35278,
+        622.7815
+      ],
+      "text": "6.D.8."
+    },
+    {
+      "bbox": [
+        125.99113,
+        636.4615,
+        150.32905,
+        646.4215
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.8755,
+        636.4615,
+        178.50643,
+        646.4215
+      ],
+      "text": "6.D.8:"
+    },
+    {
+      "bbox": [
+        181.07625,
+        636.4615,
+        197.16374,
+        646.4215
+      ],
+      "text": "Soil"
+    },
+    {
+      "bbox": [
+        199.68385,
+        636.4615,
+        257.4267,
+        646.4215
+      ],
+      "text": "Classification"
+    },
+    {
+      "bbox": [
+        259.93968,
+        636.4615,
+        285.50754,
+        646.4215
+      ],
+      "text": "Based"
+    },
+    {
+      "bbox": [
+        288.02046,
+        636.4615,
+        298.5879,
+        646.4215
+      ],
+      "text": "on"
+    },
+    {
+      "bbox": [
+        301.10081,
+        636.4615,
+        335.55598,
+        646.4215
+      ],
+      "text": "Friction"
+    },
+    {
+      "bbox": [
+        338.06929,
+        636.4615,
+        361.40395,
+        646.4215
+      ],
+      "text": "Ratio"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

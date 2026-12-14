@@ -1,0 +1,25 @@
+# steel-design
+
+- [Weld metal](../records/91/91d313c11d778f3ac423701f3c4317662ab879e170db2c95629aa2c7c7caf431.json) · `bnbc:2020:p06:chapter:10:clause:10.9.2.4`
+- [Welded construction](../records/a3/a3844191710d053d50ab8eeb4670a9e9c46fbdfd56d4ee9c777157118455098f.json) · `bnbc:2020:p06:chapter:10:clause:10.13.4.4`
+- [Welded Joints](../records/4d/4da4a29074702a6e3c8fa211b3e249711b206ed64be55011e88c4271e11f29dd.json) · `bnbc:2020:p06:chapter:10:clause:10.20.7.3`
+- [Welds](../records/c5/c59b29bee306f0995836a0a26e5b0d9c8e31c1e1f88b7f5ac446924b1c914ff3.json) · `bnbc:2020:p06:chapter:10:clause:10.10.2`
+- [Welds](../records/6c/6cbeea38ecfde4091c8cb8119ec8198775c2c79ae24b174663ed99bd53b89bcb.json) · `bnbc:2020:p06:chapter:10:clause:10.20.10.2.3`
+- [Welds](../records/1c/1c1a9ee5946671c966ad56f7ad0bdaf69d1b7c6838128ac7f22a00f9e115d0f1.json) · `bnbc:2020:p06:chapter:10:clause:10.20.11.2.3`
+- [Welds](../records/14/14f5b66a561351d36947e4b232ee31f35e14b5efbaf8781c3f1f800c71698a82.json) · `bnbc:2020:p06:chapter:10:clause:10.20.9.2.3`
+- [Welds to branches](../records/dd/dde310c288677fbb564aebf54e0e8068a2fa2e721e936045a03b9977dd4276fa.json) · `bnbc:2020:p06:chapter:10:clause:10.11.2.3.5`
+- [Width-thickness limitations](../records/b2/b2492b21581f4766915153d9f7eb61151c322972e0ee012080e35710889572ba.json) · `bnbc:2020:p06:chapter:10:clause:10.20.10.4.1`
+- [Width-thickness limitations](../records/9b/9b9cad0f5043ae422f7ad5d60ec54f583fc52a6e98a28f50d95bd8d1e96e3861.json) · `bnbc:2020:p06:chapter:10:clause:10.20.12.5`
+- [Width-thickness limitations](../records/63/63233fb1436f147d33b7f819b115caf97848437eacd5035ca038f3078d2cf6bb.json) · `bnbc:2020:p06:chapter:10:clause:10.20.13.2.4`
+- [Width-thickness limitations](../records/fc/fc45198f0f92df54b4a6634a481ab4e14415d69d57e03e19b375b037070b2000.json) · `bnbc:2020:p06:chapter:10:clause:10.20.16.5.1`
+- [Width-thickness limitations](../records/af/afd5d259bb4bd5505e6a09fb8506825c8abe361616ca0c3edfd7ac4155c45057.json) · `bnbc:2020:p06:chapter:10:clause:10.20.17.4.3`
+- [Width-thickness limitations](../records/ca/ca36297b10baa5a08b0e62cc16d079618ecd0bd0ef7b395c4046a845fd05fd8b.json) · `bnbc:2020:p06:chapter:10:clause:10.20.9.4.1`
+- [Wind-Induced Motion](../records/54/547ba98fab2e4590fe94b2a905ae5760cb566568017e42e2a0eff8858175e9f0.json) · `bnbc:2020:p06:chapter:10:clause:10.12.6`
+- [Yielding](../records/02/02bf04674eb5011a1fd154cd9e3525db25924f92604b63cbe2a36fd840993729.json) · `bnbc:2020:p06:chapter:10:clause:10.6.10.1`
+- [Yielding](../records/17/174eecc7c8e51e9635f57a155662d477db76e4ddc50003ead10dad0735e31f3e.json) · `bnbc:2020:p06:chapter:10:clause:10.6.11.1`
+- [Yielding](../records/9b/9b3f47fddd5f43f38cf3070259fb2a0772dc032a3dfa19ff9a1290fbfc7d384f.json) · `bnbc:2020:p06:chapter:10:clause:10.6.12.1`
+- [Yielding](../records/3e/3e95b6d9d91d99d387ed9c2ae055f348b27966d7dafdc9b1b2667d2771052cce.json) · `bnbc:2020:p06:chapter:10:clause:10.6.2.1`
+- [Yielding](../records/d7/d753dcb24f3432ae0a215b753d30c3becb165da29dd8dc52ec8142e2930dc819.json) · `bnbc:2020:p06:chapter:10:clause:10.6.6.1`
+- [Yielding](../records/c1/c1b6e12c1cb7a2ea0c876533ffaaa7b90b7e6b07de1d826cc0eb1e30bf7af836.json) · `bnbc:2020:p06:chapter:10:clause:10.6.7.1`
+- [Yielding](../records/3f/3f3934a0fecdc81287bb93f4053349f30e76b66dccd67694958b880703de2e0b.json) · `bnbc:2020:p06:chapter:10:clause:10.6.8.1`
+- [Yielding](../records/c6/c665d55323fe1f737bf7b30bf217de523b3049f4262907121b97ea748fa5f7f6.json) · `bnbc:2020:p06:chapter:10:clause:10.6.9.1`

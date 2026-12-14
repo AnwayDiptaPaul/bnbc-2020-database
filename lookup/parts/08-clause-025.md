@@ -1,0 +1,36 @@
+- [4.2.4.3 · No automatic fire door or shutter which operates by means of a fusible link or](../records/54/545a375bcb55c45320a91b5fc7f628523ea18995dd21ae84188f93bba7c948c1.json) · PDF 273
+- [4.2.4.4 · In case of passenger lifts, solid sliding doors shall preferably be provided for](../records/15/15b1e630adc8d5c65e33538da0868d8bea1555adbcf591011d7dd813f93d6080.json) · PDF 274
+- [4.2.5 · Guide Rails](../records/60/60f3270877071fcf949f6d9aa923cdfadf6d668873a018cca9f5710789ec51c5.json) · PDF 277
+- [4.2.5.1 · Guide rails shall be made of high quality steel, straight and of proper thicknes](../records/c9/c9953b914439094e6a94f7e52435fe122ac3972406938bfc1329047815ccb2a0.json) · PDF 277
+- [4.2.5.2 · Lift car and counterweight guide rails shall be continuous throughout the entire](../records/05/057684d4a0d0ac704eaee930ef3d9a8ccd7c3fc8844276abbfbed6cf07f595cc.json) · PDF 277
+- [4.2.5.3 · For passenger and goods lifts having a rated speed of 0.5 m/s or more, the car](../records/0f/0ffda02e89da5d7585c1604f2636eb8fce36da89fbe5ca0f350d0359e5da96a3.json) · PDF 277
+- [4.2.6 · Lift Pits](../records/20/2073885413c73b43864c3938fbf206ac52b118f75a54a21b2a5a67af6d83d9ff.json) · PDF 277
+- [4.2.6.1 · A lift pit shall be provided at the bottom of every lift well. The minimum depth](../records/09/090ac5002ed1c3886d68d7522a8bc70a0ccaf8870650dfd696b97a9183df140c.json) · PDF 277
+- [4.2.6.2 · Lift pits shall be of sound construction and shall be maintained in dry and clea](../records/1f/1f05be2d27c7f240b04db36fdfd503b0a209aceee298d0cfbfcb226279240639.json) · PDF 277
+- [4.2.6.3 · Lift pits having depth more than 1.6 m shall be provided with a suitable](../records/d1/d19c1c967f886149f968949ef2933871e910b137f6b1826f1135fb39af9a6ba3.json) · PDF 277
+- [4.2.6.4 · Light points shall be provided in all lift pits for facility of repair and](../records/cc/cccd329312abfa650e2a5fb4eb59ebac73fbfde3e7d621d1ef2132250daa2f42.json) · PDF 277
+- [4.2.6.5 · In case of a group of two or more lift wells, arrangements shall be provided to](../records/a7/a7a7dc7fb5fdad31a132a02bd4dafa796ac80db29c85345eea283cc8e97701d9.json) · PDF 277
+- [4.2.7 · Buffers](../records/f7/f7d4525381be8e153edee020b5717160092cbbf73a3dd8011fe338922c218abd.json) · PDF 277
+- [4.2.7.1 · Buffers of spring or oil shall be used for safety. Buffers shall be fitted under](../records/e0/e0890b0ebde93ba87beada75554fffeabd9e5d778320b90d4a2b749e88e1c83e.json) · PDF 277
+- [4.2.7.2 · The minimum stroke of oil buffers shall be such that the car or the](../records/a6/a66543c9c6f9c201bd38ffa866632314f4ad55db8d6336939e9532bca50d546b.json) · PDF 277
+- [4.2.7.3 · When buffers are struck with an initial speed of less than 115 percent of the](../records/b2/b25ba62eeea26bc42f9d8fdba5224a84ecbf12da300640c6aa479a28be60433f.json) · PDF 278
+- [4.2.8 · Machine Room and Overhead Structures](../records/70/702ed0b87f30fe01cff3d2272697325a96cf1d3e046286cb6e6ef028892eb480.json) · PDF 278
+- [4.2.8.1 · The lift machine room shall only be used for housing lift machinery, controller](../records/53/5354217906fe3bc89562cddce7449951aeec0e4f1c84e6fc1551917982026ecb.json) · PDF 278
+- [4.2.8.2 · Lift machine room and other associated equipment rooms shall be fire proof,](../records/c0/c02bedf19dcb581fa14c6f2f1fe19cb98e7c9966c270f34d4ca2cde1b72da5ba.json) · PDF 278
+- [4.2.8.3 · The height of the machine room shall not be less than 2.30 m throughout under](../records/a9/a99e860fd0c1e2e720c037f3b30236e817cc322361c6fec76f195757691a7c16.json) · PDF 278
+- [4.2.8.4 · The machine room shall be adequately sized and shall have sufficient floor area](../records/56/56c794ddee2fc9f7a26400f5d953d2c093972bf47835f14f14666fbade1f7ee8.json) · PDF 278
+- [4.2.8.5 · The room shall be kept closed, except to those who are concerned with the](../records/bd/bd947db4b024866e358fe65554fa4e0a5ef59a9216ec5f4b56d9bc97ea0841c9.json) · PDF 278
+- [4.2.8.6 · Machine room floor shall not have holes/punches in it except for necessary](../records/9c/9ca497f43ba39d3530d57413e068f6f28c66c6059f65f3ab9e611d3422facba8.json) · PDF 278
+- [4.2.8.7 · All machines, pulleys, over speed governors and similar units shall be securely](../records/84/848db88a9a7b452eae772df477daa2dba2fd327b1c5b31e0b452766c9b48fc32.json) · PDF 278
+- [4.2.8.8 · Adequate artificial light shall be provided in the machine room. A 15 amps 3](../records/e1/e1c83f0454fde396094400e3142915e8c294964f050d918e4ad783acf4c0b021.json) · PDF 279
+- [4.2.8.9 · Access to Machine Room](../records/96/96749be89aabb77a2fb04c4645d60a827bf80feff963e57fc564696e7b0d5411.json) · PDF 279
+- [4.2.8.10 · The space at secondary level in which the overhead pulleys, overspeed](../records/cf/cf1f85153d862e5422f509a8ce927c29eedd12f945760ff1eaf26a3e4f4a3c41.json) · PDF 279
+- [4.2.9 · Hall Buttons, Hall Lanterns and Special Signs](../records/51/514a4a64ec557b2a08248ca7d7fd2b1646a8b9cdfbe1020a61be65e75b4188df.json) · PDF 279
+- [4.2.9.1 · Hall buttons](../records/01/010e4338fdca31fd054d83314840bc22409bbcd0086f0409ece562a331c117dc.json) · PDF 279
+- [4.2.9.2 · Hall lantern](../records/d7/d76b053936a514f1f326713048d04706cab169b7020d95bd37f41eee64be37f2.json) · PDF 280
+- [4.2.9.3 · Special signs](../records/95/95f0cb55e3f2e8c515a1a288d0d76069bd3ea3cd7d19f6ab389013f1bfa6882e.json) · PDF 280
+- [4.2.10 · Electrical Wiring and Apparatus](../records/5e/5e9fd05e115a80bdb618d5397ff76991daa761755e8820f418668cbfb8b608e9.json) · PDF 280
+- [4.2.10.1 · Construction, installation and maintenance of all electrical supply lines and](../records/1e/1ef904221859f686621178bdbf1e742834d533789a016f3841fe87b0d6500113.json) · PDF 280
+- [4.2.10.2 · Electrical circuits for lights and ventilation fans, and supply to 3 pin and 2 p](../records/11/117fd973dca6a366c9357d6af475537757e59d3adec5e245995b39ab051233b5.json) · PDF 281
+- [4.2.10.3 · Suitable cautionary notice shall be affixed near every motor or other apparatus](../records/7b/7b168d161cbdbbb4f4ec2d90809215150ffed9036f1add47d79ade7cefb52029.json) · PDF 281
+- [4.2.10.4 · Travelling cable](../records/ff/ff19d84b22139154dd7a7cd45be87e43967f8c910c5dda9d5286072d8cbeb3ad.json) · PDF 281

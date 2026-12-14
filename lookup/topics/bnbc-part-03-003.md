@@ -1,0 +1,42 @@
+# bnbc-part-03
+
+- [Floor construction including beams](../records/1f/1f366f636852eec4013f011416121e479a24c1afe2980402e70c9abbdae617c2.json) · `bnbc:2020:p03:table:3.3.1(a):at:pdf-0133-line-0022-char-0000:row:r015`
+- [Floor construction including beams](../records/69/6979e975886901113f61cd938c3a56bdd7e969fe486465574a2972be51a30ce1.json) · `bnbc:2020:p03:table:3.3.1(b):at:pdf-0135-line-0018-char-0000:row:r015`
+- [Forward or side approach to table or counter](../records/07/07b295fd41394f50daf75480d783329c1b689fff7b28f4235bc136f61060f5ad.json) · `bnbc:2020:p03:figure:3.D.24:at:pdf-0207-line-0002-char-0000`
+- [Hand rail extension (to floor or wall)](../records/ff/ff3215674e57d5410959d2133b0de3f80dc5dbd1aba268b3983b49b7c480cce1.json) · `bnbc:2020:p03:figure:3.D.19:at:pdf-0205-line-0002-char-0000`
+- [Highly toxic](../records/2c/2c1f8865f774d5bda1ac9a4a1dc7599f62406ce0a16195541353854f0416209c.json) · `bnbc:2020:p03:table:3.2.5(b):at:pdf-0080-line-0029-char-0000:row:r002`
+- [Individual Water Closet Compartment](../records/d8/d80aba0a3023ea0b85a036c208a48ce4c82bc0ba50885adad4c8d0df2e582020.json) · `bnbc:2020:p03:appendix:D:clause:D.18`
+- [Interior bearing walls and bearing partitions](../records/ce/cec4983c2060eeab28bb4e676e094fb6e50fb377ce4aa03a1dd7640222f272fe.json) · `bnbc:2020:p03:table:3.3.1(a):at:pdf-0133-line-0022-char-0000:row:r009`
+- [Interior bearing walls and bearing partitions](../records/48/48ace5eca41dcc041aacccb07634d8aa1e6ae6850a657927f4f40a53f4675aec.json) · `bnbc:2020:p03:table:3.3.1(b):at:pdf-0135-line-0018-char-0000:row:r009`
+- [Maximum Length of Internal Access Roads in Non-Residential Plots](../records/a5/a58b253444f316722c5bc784c4a3cc89a5bd33a411f08a512713e37e6fee3fa6.json) · `bnbc:2020:p03:table:3.1.4:at:pdf-0018-line-0015-char-0000`
+- [Minimum Carriageway Ramp Width and Turning Radius](../records/10/101d91e0eca315610b43d748f2827858fb0cd2091c0ef300b72d4c8682088531.json) · `bnbc:2020:p03:table:3.F.5:at:pdf-0238-line-0018-char-0000`
+- [Minimum Ceiling Heights for Different Occupancies](../records/da/da2b514fd601ac36740e56fea16d696ba4a7156bb0e8fadef997eff8cc2a2306.json) · `bnbc:2020:p03:table:3.1.9:at:pdf-0032-line-0025-char-0000`
+- [Minimum Ceiling Heights for Different Occupancies › Educational, Institutional, Health Care, Assembly.](../records/d1/d12052341b2ca3e57acf82ad592b595f7e33cbb0ce32e332683cf71c98418a1e.json) · `bnbc:2020:p03:table:3.1.9:at:pdf-0032-line-0025-char-0000:source-row:001`
+- [Minimum Ceiling Heights for Different Occupancies › Industrial, Storage, Hazardous.](../records/5f/5f1b6767c1d6c675980f84796db7b75eb69f561c64385184eeba62f021e95645.json) · `bnbc:2020:p03:table:3.1.9:at:pdf-0032-line-0025-char-0000:source-row:002`
+- [Minimum Clear Atrium Opening and Area](../records/d3/d36cdb07bb4a6cf3f5ca02256008045e617d4a165599194ccd4d60f8e7cf80b1.json) · `bnbc:2020:p03:table:3.3.3:at:pdf-0146-line-0002-char-0000`
+- [Minimum clear floor space (both frontal parallel approach)](../records/86/8632a40cd80008ad1d702c3ef2764d6125b5457d9d96050f46e848f782201bdd.json) · `bnbc:2020:p03:figure:3.D.2:at:pdf-0192-line-0002-char-0000`
+- [Minimum Dimensions of Lighting and Ventilation Shaft](../records/b0/b0e5b4530110617e6f1ca0e4170cc688e8112d13a0b3d91286017fd8bc1c4501.json) · `bnbc:2020:p03:table:3.1.11:at:pdf-0034-line-0013-char-0000`
+- [Minimum Distances from Overhead Electric Lines](../records/d0/d0d2f160ff9fb8c04729bb7d74b7c8dc4375db164327b01acb2f2972ddf5c611.json) · `bnbc:2020:p03:table:3.1.3:at:pdf-0016-line-0012-char-0000`
+- [Minimum Plot Size for Assembly Occupancy](../records/1f/1fe2426073205d0691254adf042cb890309584b07cebcfb0a337e8e76d46e38e.json) · `bnbc:2020:p03:table:3.A.2:at:pdf-0166-line-0002-char-0000`
+- [Minimum Public Access Widths for New Residential Development](../records/5b/5b82e1b21aec35fe460a17d48cae0494ecf494765be4f159191a0dffd33c5e04.json) · `bnbc:2020:p03:table:3.F.1:at:pdf-0231-line-0009-char-0000`
+- [Minimum Residential Plot Frontage](../records/6a/6a0340b460ca40ab16feb21198dabc93d5b8a24e35a3c00d2678b6eeef1f6134.json) · `bnbc:2020:p03:table:3.A.1:at:pdf-0165-line-0011-char-0000`
+- [Minimum Width Guideline for Community Open Space](../records/76/76915700a94d3d62e6652a28ad8a52ed821a617dc74691c397b63c217df3512c.json) · `bnbc:2020:p03:table:3.B.1:at:pdf-0173-line-0026-char-0000`
+- [More than 0.9m but less than 4.5m](../records/ce/ce0f2d30bc606c156a3747cf4cd6c5be0b2c1906c07953567e6d4a3b8780957b.json) · `bnbc:2020:p03:table:3.3.1(a):at:pdf-0133-line-0022-char-0000:row:r003`
+- [More than 0.9m but less than 4.5m](../records/c1/c11d2cf94144d1be1b384b1f9270421344a9ba3914e3fb4bac0a69e157be4b6b.json) · `bnbc:2020:p03:table:3.3.1(a):at:pdf-0133-line-0022-char-0000:row:r004`
+- [More than 0.9m but less than 4.5m](../records/3e/3ec3ab5b43a2d69155e1c96301f7ee912731f00b1c4ab97305ac68a68bd712de.json) · `bnbc:2020:p03:table:3.3.1(b):at:pdf-0135-line-0018-char-0000:row:r003`
+- [More than 0.9m but less than 4.5m](../records/a7/a765087fcb8d43f50b2aa3d942c4d2e4ac41d6550b34777368ddc1aa9fdff432.json) · `bnbc:2020:p03:table:3.3.1(b):at:pdf-0135-line-0018-char-0000:row:r004`
+- [More than 0.9m but less than 4.5m › 4.5m or more but less than 9.0m](../records/d4/d4a65798a7677662999a4d471483eaa08f791f6716943eadb1ad1df788b867d9.json) · `bnbc:2020:p03:table:3.3.1(a):at:pdf-0133-line-0022-char-0000:row:r005`
+- [More than 0.9m but less than 4.5m › 4.5m or more but less than 9.0m](../records/1a/1a73792fbb876cefa006556b4b045653cba8ace658f033b577197a698be44a16.json) · `bnbc:2020:p03:table:3.3.1(a):at:pdf-0133-line-0022-char-0000:row:r006`
+- [More than 0.9m but less than 4.5m › 4.5m or more but less than 9.0m](../records/83/83ae2607ba4230f0ea849ca952dc3ede1351135792d297b64058dbfeaf254f29.json) · `bnbc:2020:p03:table:3.3.1(b):at:pdf-0135-line-0018-char-0000:row:r005`
+- [More than 0.9m but less than 4.5m › 4.5m or more but less than 9.0m](../records/4b/4b503777d3958119f15ec6e0081f8d5284e0081c7e71c75af77e54a0cf6e5f87.json) · `bnbc:2020:p03:table:3.3.1(b):at:pdf-0135-line-0018-char-0000:row:r006`
+- [Opening Protection Assembly Rating for Exterior Walls](../records/bb/bb75d7bc7bbdfeb2521d5f1380d1032eb75690b35ca48bcbb4b8423b56c81f72.json) · `bnbc:2020:p03:table:3.2.3:at:pdf-0059-line-0002-char-0000`
+- [Plan of straight ramp and landing](../records/ae/ae569ea72960b2e8c3434404be48ecb9b7da1ac8cb289574cfa0987a7378002a.json) · `bnbc:2020:p03:figure:3.D.17:at:pdf-0204-line-0002-char-0000`
+- [Preference of door handles](../records/84/8448baddd5b0d6be987ed17e997ead00f04f403d7118a2dbd007263f5f13702d.json) · `bnbc:2020:p03:figure:3.D.10:at:pdf-0199-line-0003-char-0000`
+- [Ramps with the same gradient and change in gradient](../records/45/451a03c3385c0c89be4dfd1c99949cd57bd458966286a5be149f27c8ad191dc1.json) · `bnbc:2020:p03:figure:3.F.10:at:pdf-0239-line-0025-char-0000`
+- [Recommended Pedestrian Walkway Width by Frequency of Use](../records/73/73ba5929e062a9385640d44c2bfa13a4721d8fc2f6ae56fb80ef0099b9ccf76f.json) · `bnbc:2020:p03:table:3.F.2:at:pdf-0232-line-0007-char-0000`
+- [Reference to Figure 3.D.34(B)](../records/a2/a26855f872d653cdb25fef30a171fade89d96d6bd8ed26c2aeffdd5ebf2ff547.json) · `bnbc:2020:p03:figure:3.D.34(B):at:pdf-0214-line-0012-char-0000`
+- [Relationship between floor-to-floor height, ramp gradient and ramp length](../records/05/05c20416f6bbf20d4f99e11c94068c98fde54a0c7553200fee1d4375aeb54571.json) · `bnbc:2020:p03:figure:3.F.11:at:pdf-0240-line-0002-char-0000`
+- [Run-Off Coefficients of Various Surfaces](../records/ff/ff6c21da2f4637ed268aa14812eb15c00f829fa8b8de70592b18e281aba8ea4e.json) · `bnbc:2020:p03:table:3.4.1:at:pdf-0151-line-0002-char-0000`
+- [Run-Off Coefficients of Various Surfaces › Brick paving](../records/f0/f04a635fd488d74dc3b82aa6af8c7dfad7117279d8956735b6ada43c11264738.json) · `bnbc:2020:p03:table:3.4.1:at:pdf-0151-line-0002-char-0000:source-row:005`
+- [Run-Off Coefficients of Various Surfaces › Concrete paving](../records/7c/7cb477a4140114cc843d8dd66112f45c19a587c6fed018932485103d5920df5c.json) · `bnbc:2020:p03:table:3.4.1:at:pdf-0151-line-0002-char-0000:source-row:003`
+- [Run-Off Coefficients of Various Surfaces › Conventional roofs](../records/ad/ad7048d37177f021d7f8dd4d58dbba1209f08f97da90ac7dfc6cd9f2013b70bc.json) · `bnbc:2020:p03:table:3.4.1:at:pdf-0151-line-0002-char-0000:source-row:001`

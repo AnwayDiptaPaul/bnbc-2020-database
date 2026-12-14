@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    181.31959,
+    624.8216,
+    430.73519,
+    634.7816
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 11,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.26:at:pdf-0210-line-0011-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.26",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.26",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 210,
+  "raw_line_sha256": "ab1b2e5541a1198bc17ca76681305854cc996e4b78ea124b4b7a68982b7dfd00",
+  "raw_page": "raw/part-03/page-0210.json",
+  "raw_page_sha256": "1161af99260595f74ebd9736d03cd57051e101a762dbba66cc6e1eb37a2cb261",
+  "raw_text": "Figure 3.D.26 Accessible water closet for wheel chair users",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0210-l0011-1f3a7a05d7ed.png",
+    "pdf_page": 210,
+    "pixel_bbox": [
+      384,
+      1309,
+      1453,
+      1905
+    ],
+    "pixels": [
+      1069,
+      596
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "e46136f3344e90d31990249a6b9264e3690528659af659f514ec1f188e1fb5da",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    128.16,
+    436.56,
+    484.32,
+    634.7816
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.20.1"
+  ],
+  "text_offset": 0
+}

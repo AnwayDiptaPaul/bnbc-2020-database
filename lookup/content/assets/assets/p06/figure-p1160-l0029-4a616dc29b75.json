@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    188.87196,
+    637.6615,
+    422.87348,
+    647.6215
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 2,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 29,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.D.2:at:pdf-1160-line-0029-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.D.2",
+  "official_reference_id": "bnbc:2020:p06:figure:6.D.2",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1160,
+  "raw_line_sha256": "5dad206a45689abf2d383989c2c45e6b4ebec5c51f45f45816866f7e7568b72b",
+  "raw_page": "raw/part-06/page-1160.json",
+  "raw_page_sha256": "3ff4619c058e81a4583cb7abb16d9c69ca05317be406947707363967e7dcf0c8",
+  "raw_text": "Figure 6.D.2 Schematic diagram of split spoon sampler",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1160-l0029-4a616dc29b75.png",
+    "pdf_page": 1160,
+    "pixel_bbox": [
+      378,
+      1472,
+      1458,
+      1943
+    ],
+    "pixels": [
+      1080,
+      471
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "3948f46571adbdd86b8d0307b3821d502a92150a474b0582b6dadca0315232f5",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    126.12,
+    490.68,
+    485.76,
+    647.6215
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:D:clause:D.5"
+  ],
+  "text_offset": 0
+}

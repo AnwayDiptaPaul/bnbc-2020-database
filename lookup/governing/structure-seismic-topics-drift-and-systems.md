@@ -1,0 +1,26 @@
+# Storey drift, seismic systems, base shear and detailing
+
+- Masonry cantilever shear-wall seismic drift limit · [Evidence](../records/16/16337e2d0c662242dd0104aa2dafb6fedaefece3d07966402ec755935b99e5e2.json)
+- Other masonry shear-wall seismic drift limit · [Evidence](../records/e6/e6e8ec8df850a5eea53dd31c03670bcabf9a5b6751c9b6d275ca30b272882940.json)
+- Seismic relative displacement for two points on the same structure · [Evidence](../records/5f/5f4868596707bfca5c01309b50aac991ebccc77fb642b03e75da5ae991085f85.json)
+- Seismic relative displacement for points on separate structures · [Evidence](../records/96/96f2da0419ba004cc1c6782515f6f33b8c7d29e52af52cb8ae45af4f03481296.json)
+- Seismic steel compression-element compactness limits · [Evidence](../records/c3/c3ca36897e101a84c28b35349349bbd6eb78f329bf3b60b6e95a3f5a4fbf91da.json) · Identify the section and element geometry, stress condition, and applicable seismic framing system.
+- Earthquake storey drift limits by occupancy and structural system · [Evidence](../records/b3/b37e10bf0766ee4ab5eee0dd59dda5881f1273e3a3e1e1fc7798b40a46070048.json)
+- Calculation of design seismic storey drift · [Evidence](../records/e7/e75eddd9a29c00eed0794cc1268a35c8e052a2bb4a0243319607ea7500fc720a.json)
+- Seismic reinforcement welding and splice exceptions · [Evidence](../records/40/4093b464fa43b095b00f19aeaaa3e99cc9702d417ca1fdb7fc6d2fcb9045ab32.json) · Identify the member type and whether the work is a welded splice or an attachment to longitudinal reinforcement. Check the unresolved printed reference if it affects the project.
+- Maximum P-delta stability coefficient · [Evidence](../records/00/00ae57dd845b2d44540bd0256795eafa14d8d5dfd370669d48af83349f355894.json)
+- Special moment frame dual system · [Evidence](../records/36/36fa77a1638da579db53ad2f5018172474fd047555ff6940aa2acced2dc68c29.json)
+- Intermediate moment frame dual system · [Evidence](../records/aa/aabcfd0133d2f33253b1189eda070d59b25e5cd9d05eeeeeaac822c10400331c.json)
+- Approximate building period equation · [Evidence](../records/58/587c260f043f459c37106814b639b9b3950ae99593cf256e754cf3759d14e0a7.json)
+- Concrete moment-resisting frames approximate period coefficients · [Evidence](../records/ef/efc0a854d2060d7745592d6066f32fb19986197e72fed33d9963af217d3805d0.json)
+- Steel moment-resisting frames approximate period coefficients · [Evidence](../records/1a/1a162e71882d16843e8d5bd0ee0b5811beafc298e24c902c1d58774acca8000c.json)
+- Eccentrically braced steel frame approximate period coefficients · [Evidence](../records/be/beb7b062b7627bd362028390a2b8dad7bfbad9ab1dad72aeb8e6992d75c830be.json)
+- Equivalent static seismic design base shear and alternative minimum · [Evidence](../records/c6/c6c785de87168589c4ac3e1ee7eb738b7064ccc2890d1d9b4743906666b11d60.json)
+- Seismic Importance Factor for Buildings and Structures · [Evidence](../records/5b/5b679ce85329c7bc995ce01aedf6a5d349c8ba04a1e7dddd3cf9bd579f4d3f3f.json)
+- Seismic Design Category of Buildings · [Evidence](../records/e6/e68dd0cf7ca971a7629f17c1a28ba790dfa3bbfe685bdf68369d36f8712a5124.json)
+- Basic structural systems in Part VI · [Evidence](../records/ac/acf13931681a2fb51a92e7a9eba3c0b9171e7fa42b34b1e79356ee215d8e1530.json)
+- In-plane discontinuity · [Evidence](../records/85/8564f01603d692d9d750b5c540a8ec8079331d9ab5f5247c5396ceb90e7a329a.json)
+- P-delta storey stability coefficient · [Evidence](../records/10/1091172e1159d2a43b3e2f9bfccc65ed33bc27cb96ecad35d239fff0f67de570.json)
+- Dual structural systems by moment frame type · [Special moment frame](../records/36/36fa77a1638da579db53ad2f5018172474fd047555ff6940aa2acced2dc68c29.json) · [Intermediate moment frame](../records/aa/aabcfd0133d2f33253b1189eda070d59b25e5cd9d05eeeeeaac822c10400331c.json) · [Ordinary concrete frame and wall](../records/8f/8f4898a7eef48425d240011c2a51f039747446b98f3299a50d19d714d853d598.json) · Identify the moment frame type and bracing or shear wall system.
+- Approximate building period coefficients by structural system · [Evidence](../records/d5/d56d642ad39d143cbbc3a998136054b09f7b8d64db2fb6f8e1d0866d426a9f90.json) · Identify the structural system. Check the note before using a moment-resisting-frame row.
+- Storey drift by loading and analysis case · [Evidence](../records/7a/7a3835b7b5489322c119eb2724c2b8bf7e6a96070e74cc8a8a0fc821d89b7f9d.json) · [Evidence](../records/b3/b37e10bf0766ee4ab5eee0dd59dda5881f1273e3a3e1e1fc7798b40a46070048.json) · [Evidence](../records/81/81ba9b5a1af1423b5e4056682838501a42d42a38164905d3ccebbeaea9dab9fd.json) · [Evidence](../records/bf/bf4a1697cb8719b329eb9d1da7f002652e373a8c50fda43cc054f7674fdfc726.json) · Identify the load type, whether the building has seismic isolation, and whether you need the calculation or the governing limit.

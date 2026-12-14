@@ -1,0 +1,36 @@
+- [D.3 · Provisions For Accessibility](../records/2b/2bfef3b1ab82f0727b7902044424cb0152efa79bb2c02cc5c02f0722445dbf19.json) · PDF 188
+- [D.3.1 · Barrier-Free Accessibility](../records/90/906816009f430fb6b4327e659f65b2e23f56ec931853872317f05f54e8b51d3d.json) · PDF 188
+- [D.3.2 · Minimum Accessible Provisions](../records/29/2931272a8e8e61a1a0e1118f387ee208cbe2d1c0cc0334f4c746e36497792a65.json) · PDF 189
+- [D.3.2.1 · Mess, dormitories and hostels](../records/19/1926f00323159c97950514b3759366a3638828340ac04dc1e53733940036e963.json) · PDF 189
+- [D.3.2.2 · Hotels and lodging houses](../records/0e/0e6d1258558cce72fc0f194daafcda8d312adaa3254454fc14d5c5dac710f682.json) · PDF 189
+- [D.3.2.3 · Banks, ticketing offices and counter services](../records/54/544a41dbed5f39c47bf5bd64a1244be21df949819d3f1726fcda36408eb9c7d6.json) · PDF 189
+- [D.3.2.4 · Large shops and markets, foyers and public concourses](../records/d5/d531dd3f9be296acf5fabf0e72126d5a3a97d8b1c1de50dfb821f52789ac1fe5.json) · PDF 190
+- [D.3.2.5 · Movie theatres, theatres, stadiums or other places of fixed-seat assemblies](../records/10/10311d861843dcd96c97f72e053b217fe113bc26c9f85615667bf06c53115026.json) · PDF 190
+- [D.3.2.6 · Eating outlets](../records/7f/7fb11bf72f04cdf839fefeeb7b373237819b794181268fd8077434cfa929831e.json) · PDF 190
+- [D.3.2.7 · Public transport terminals, bus stops, railway stations](../records/1b/1b30b281707816bf74c499340409e837380025869e0319446383b2249abcd67b.json) · PDF 190
+- [D.4 · Minimum Space Allowances](../records/f9/f9fcdfece861ed8cf8b7cf8e777766f5568ad401a5cf84ad8e26affec19f55ee.json) · PDF 191
+- [D.4.1 · Minimum Space Requirement for Wheel Chair Users](../records/5b/5ba070ae681918141ffd9ab5e0e85ea2aad3abf1a390b84e8d3468772aed4f2a.json) · PDF 191
+- [D.4.2 · Projection, Protrusion and Obstacles in an Accessible Route](../records/c6/c61f508ceb155f86398e3e5b1dfdd5f3a08a2a755b5970a3474fc08d6ec3c263.json) · PDF 191
+- [D.5 · Surface Quality of Floor Space](../records/cc/ccb640dde3aa761b16c4bbb3c4d4ed7d1dad0ed325f5b3b9d2a73dad3cb51cf9.json) · PDF 193
+- [D.5.1 · General](../records/b9/b90f2753421a2121770cb7b34ef0db03c84c7bc1726e2157d2c6fadf375b9ca6.json) · PDF 193
+- [D.5.2 · Change in Level](../records/d7/d75fa2dcc35b2022e0315262e3999fe9dd7d6155687d7d3ebf93caa69ff69765.json) · PDF 193
+- [D.5.3 · Gratings](../records/dc/dc38e5e9ab97e333ff8cff56d2b1523cc586e7ec028154aab6b76b5100f80851.json) · PDF 193
+- [D.5.4 · Surface Texture](../records/48/48fb40d547886d6d5ef7d713d2f98263b0ee15869bf8ebd40baedb2c904592e3.json) · PDF 194
+- [D.6 · Approaches](../records/4f/4f50fa03da4d608c552d40ac578bc01b5bef3de184ae354012c4e48a444698d6.json) · PDF 195
+- [D.6.1 · Public Access Ways](../records/24/246c306a22783c2f04ac4f810e38a6361078ad0c6764290e470c57c8163b65ab.json) · PDF 195
+- [D.6.2 · Vehicular Approach to Building](../records/13/1396d3168e50b7fc829300c9343c625c89800e39efadbc2c7ecc675a0db2a2cf.json) · PDF 195
+- [D.6.3 · Access to Building](../records/aa/aa468b75e7fbdbcac9f4670f2f70e97a55b9fad84f06196c3f74805ffa2c8868.json) · PDF 195
+- [D.6.3.1 · Directional signs](../records/62/6279ee30af9c4e06e1c7cb43fbceb025653b4febad67b24978023eebcdf78637.json) · PDF 195
+- [D.7 · Accessible Routes, Corridors or Paths](../records/0a/0a41938e087b6e2eafdb2a56032fbb160ae533e6bd6a92986e3cfe2c771f7d8f.json) · PDF 195
+- [D.7.1 · Length Width and Height](../records/4d/4d5af625b9867236ec70ea2b1c217a4a65f49d3070d39f215969f9a0ff628e78.json) · PDF 195
+- [D.7.2 · Surface Finishes](../records/0b/0b660d21a05dbfdc360968a0db9fc5ac3877e605f6bb20d00c95a973094704a7.json) · PDF 196
+- [D.7.3 · Obstruction or Protrusion on Accessible Route](../records/64/64740cc3eeec68ad501b070b421c56885fd28d5b2fd80b4e347cf2eaed9f2417.json) · PDF 196
+- [D.7.4 · Warning for Overhead Hazard](../records/dd/dd994cb2870e1b2a7cab52865b89aee03a94cce4bb0b39d2ce0f431a7180f473.json) · PDF 196
+- [D.7.5 · Physical Cue and Tactile Guidance](../records/cd/cdf0d09e7fa124c4bdf37a4722fce91a07347f0b841448e15bb9f08c7d7704d4.json) · PDF 196
+- [D.8 · Accessible Doors](../records/cd/cd4530c6fa9b864d29bc716f51e99e0d652ce4b558b9a3ce1e9a7cf07f9e9708.json) · PDF 196
+- [D.8.1 · General](../records/17/175f1f11f504d685ab9ae9239bc63d372480d282422ef522e3eb94f804b02f8e.json) · PDF 196
+- [D.8.2 · Width of Accessible Door](../records/73/73adbb419596cbfdbbf718fe14d9a45b9819b2a0c74c871dfb7f54a6f9d549bb.json) · PDF 197
+- [D.8.3 · Unobstructed Spaces for Operating Doors](../records/5d/5d61b4271cb9110edde950586f054db6047ba3f1de17f969dbd48ee3594385e5.json) · PDF 197
+- [D.8.4 · Door Operating Hardware](../records/9e/9e25f8ed1f671204b3e24ef61e485d0961adcf64f8daa75ff79eb40cb6fa3440.json) · PDF 197
+- [D.8.5 · Vision Panels](../records/16/16297b57d6e26f35ea34b92647c1ca35d36d899b611558d67f920b4493579d82.json) · PDF 198
+- [D.8.6 · Turnstiles](../records/88/884be313dc5f119bca2e2fe8d4224fb77b60676d9e300da4b9743433a9a04f97.json) · PDF 198

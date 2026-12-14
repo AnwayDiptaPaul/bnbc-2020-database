@@ -1,0 +1,253 @@
+{
+  "bbox": [
+    198.36015,
+    143.5017,
+    486.07706,
+    154.4403
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 4,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.300:at:pdf-0978-line-0004",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.300",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.300",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 978,
+  "raw_line_sha256": "b6923d41fb9f3b5b2537248618ec91503d8449b218ebe981c8566488feff14af",
+  "raw_page": "raw/part-06/page-0978.json",
+  "raw_page_sha256": "31d6687151fb2850c8e039dfa17e6a5437f935eda25d3bc696374bc190f636ba",
+  "raw_text": "∑\"“ ∗ ’ (6.10.300)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        100.41288,
+        282.43119,
+        110.7417
+      ],
+      "line": 2,
+      "text": "10.20.9.6 Column-beam moment ratio"
+    },
+    {
+      "bbox": [
+        126.0009,
+        121.7817,
+        433.14013,
+        131.7417
+      ],
+      "line": 3,
+      "text": "The following relationship shall be satisfied at beam-to-column connections:"
+    },
+    {
+      "bbox": [
+        198.36015,
+        143.5017,
+        486.07706,
+        154.4403
+      ],
+      "line": 4,
+      "text": "∑\"“ ∗ ’ (6.10.300)"
+    },
+    {
+      "bbox": [
+        197.9999,
+        154.7067,
+        244.30829,
+        166.8003
+      ],
+      "line": 5,
+      "text": "∑\"“ ∗ Ð >1.0"
+    },
+    {
+      "bbox": [
+        168.36046,
+        173.5017,
+        485.89231,
+        183.4617
+      ],
+      "line": 6,
+      "text": "the sum of the moments in the column above and below the joint at the"
+    },
+    {
+      "bbox": [
+        144.48041,
+        180.0507,
+        148.12495,
+        187.6107
+      ],
+      "line": 7,
+      "text": "∗"
+    },
+    {
+      "bbox": [
+        125.99959,
+        184.5507,
+        163.5135,
+        195.4707
+      ],
+      "line": 8,
+      "text": "∑(cid:23)(cid:14)(cid:5) ="
+    },
+    {
+      "bbox": [
+        125.99959,
+        192.5816,
+        485.86839,
+        202.5417
+      ],
+      "line": 9,
+      "text": "intersection of the beam and column centerlines. is determined by summing the"
+    },
+    {
+      "bbox": [
+        349.5606,
+        199.1306,
+        353.20514,
+        206.6906
+      ],
+      "line": 10,
+      "text": "∗"
+    },
+    {
+      "bbox": [
+        331.07978,
+        203.6306,
+        357.33085,
+        214.5506
+      ],
+      "line": 11,
+      "text": "∑(cid:23)(cid:14)(cid:5)"
+    },
+    {
+      "bbox": [
+        125.98919,
+        211.5416,
+        485.89773,
+        221.5016
+      ],
+      "line": 12,
+      "text": "projections of the nominal flexural strengths of the columns (including haunches where"
+    },
+    {
+      "bbox": [
+        125.99359,
+        230.5016,
+        486.02436,
+        240.4616
+      ],
+      "line": 13,
+      "text": "used) above and below the joint to the beam centerline with a reduction for the axial force"
+    },
+    {
+      "bbox": [
+        125.99359,
+        249.5816,
+        486.07122,
+        259.5416
+      ],
+      "line": 14,
+      "text": "in the column. It is permitted to take (LRFD) or"
+    },
+    {
+      "bbox": [
+        325.0796,
+        256.1306,
+        328.72415,
+        263.6906
+      ],
+      "line": 15,
+      "text": "∗"
+    },
+    {
+      "bbox": [
+        306.71955,
+        260.6306,
+        432.41272,
+        271.5506
+      ],
+      "line": 16,
+      "text": "∑(cid:23)(cid:14)(cid:5) =∑T(cid:5)Ã %(cid:5)−H(cid:24)(cid:5)⁄(cid:1)(cid:10)Ä"
+    },
+    {
+      "bbox": [
+        233.87892,
+        268.5416,
+        486.05208,
+        278.5016
+      ],
+      "line": 17,
+      "text": "(ASD), as appropriate. When the centerlines of opposing beams"
+    },
+    {
+      "bbox": [
+        125.99958,
+        279.5906,
+        232.01221,
+        290.5106
+      ],
+      "line": 18,
+      "text": "∑T(cid:5)Ã %(cid:5)⁄1.5−H(cid:26)(cid:5)⁄(cid:1)(cid:10)Ä"
+    },
+    {
+      "bbox": [
+        125.99629,
+        287.5016,
+        448.34853,
+        297.4616
+      ],
+      "line": 19,
+      "text": "in the same joint do not coincide, the mid-line between centerlines shall be used."
+    },
+    {
+      "bbox": [
+        166.55977,
+        309.4616,
+        485.97899,
+        319.4216
+      ],
+      "line": 20,
+      "text": "the sum of the moments in the beams at the intersection of the beam and column"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0978-l0004-a0d5bebe16c2.png",
+    "pdf_page": 978,
+    "pixel_bbox": [
+      367,
+      358,
+      1506,
+      512
+    ],
+    "pixels": [
+      1139,
+      154
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "5cfeb8759efca35ff290fd849b53e4284358a29514d4e0c7c55584481adf038e",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    119.5017,
+    501.84,
+    170.4403
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.20.9.6"
+  ],
+  "transcription_status": "not_transcribed"
+}

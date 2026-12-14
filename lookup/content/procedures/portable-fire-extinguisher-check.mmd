@@ -1,0 +1,8 @@
+%% Derived from BNBC 2020 Part IV §§4.4.2–4.4.4, PDF 64–65.
+flowchart TD
+    A["Determine the minimum number for each fire class from occupancy hazard, manufacturer specifications and the NFPA 10 reference · §4.4.2"] --> B["Keep extinguishers fully charged, operable, readily accessible and conspicuously located. Keep them unobstructed and in view · §4.4.3"]
+    B --> C{"Large room?"}
+    C -->|Yes| D["Provide a means to indicate the extinguisher location · §4.4.3"]
+    C -->|No| E["Check protection from impact, vibration and adverse environment · §4.4.4"]
+    D --> E
+    E --> F["Check that temperature stays within the listed range on the extinguisher label · §4.4.4"]

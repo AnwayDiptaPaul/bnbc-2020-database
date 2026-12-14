@@ -1,0 +1,485 @@
+{
+  "bbox": [
+    131.04038,
+    435.3416,
+    390.16891,
+    445.3016
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 22,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.3.6a:at:pdf-0250-line-0022-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.3.6a",
+  "official_reference_id": "bnbc:2020:p06:table:6.3.6a",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 250,
+  "raw_line_sha256": "a63f32fd05335b23fe1b640749a52935e740a6d3e02891afb689974124a8ae68",
+  "raw_page": "raw/part-06/page-0250.json",
+  "raw_page_sha256": "f2e4008ca901a3430c8add65cc50222c2396bfcc2ac0c1841c513a8ef105fccd",
+  "raw_text": "Table 6.3.6a: Soil Corrosivity Scores for Various Parameters",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p0250-l0022-0f3552584ec5.png",
+    "pdf_page": 250,
+    "pixel_bbox": [
+      361,
+      1252,
+      1506,
+      1908
+    ],
+    "pixels": [
+      1145,
+      656
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "a5d7dcab22c82c50679d4379efb62aeb9acab83e75664a0368dc28e4f731c788",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    417.3416,
+    501.84,
+    635.9351
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:3:clause:3.6.2"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        131.04038,
+        435.3416,
+        155.37835,
+        445.3016
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        157.92471,
+        435.3416,
+        186.31574,
+        445.3016
+      ],
+      "text": "6.3.6a:"
+    },
+    {
+      "bbox": [
+        188.88555,
+        435.3416,
+        204.97305,
+        445.3016
+      ],
+      "text": "Soil"
+    },
+    {
+      "bbox": [
+        207.49315,
+        435.3416,
+        256.26848,
+        445.3016
+      ],
+      "text": "Corrosivity"
+    },
+    {
+      "bbox": [
+        258.85815,
+        435.3416,
+        286.60586,
+        445.3016
+      ],
+      "text": "Scores"
+    },
+    {
+      "bbox": [
+        289.09901,
+        435.3416,
+        301.91304,
+        445.3016
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        304.4594,
+        435.3416,
+        338.20729,
+        445.3016
+      ],
+      "text": "Various"
+    },
+    {
+      "bbox": [
+        340.70064,
+        435.3416,
+        390.16891,
+        445.3016
+      ],
+      "text": "Parameters"
+    },
+    {
+      "bbox": [
+        131.40099,
+        461.1415,
+        199.54029,
+        471.1016
+      ],
+      "text": "Item/Parameter"
+    },
+    {
+      "bbox": [
+        246.96789,
+        461.1415,
+        289.69617,
+        471.1015
+      ],
+      "text": "Measured"
+    },
+    {
+      "bbox": [
+        292.20919,
+        461.1415,
+        314.9871,
+        471.1015
+      ],
+      "text": "value"
+    },
+    {
+      "bbox": [
+        429.00909,
+        461.1415,
+        480.14107,
+        471.1015
+      ],
+      "text": "Score/Mark"
+    },
+    {
+      "bbox": [
+        131.3999,
+        483.3751,
+        146.01757,
+        492.3751
+      ],
+      "text": "Soil"
+    },
+    {
+      "bbox": [
+        148.32048,
+        483.3751,
+        192.77325,
+        492.3751
+      ],
+      "text": "composition"
+    },
+    {
+      "bbox": [
+        246.96391,
+        483.3751,
+        289.17097,
+        492.3751
+      ],
+      "text": "Calcareous,"
+    },
+    {
+      "bbox": [
+        291.48536,
+        483.3751,
+        312.41742,
+        492.3751
+      ],
+      "text": "marly"
+    },
+    {
+      "bbox": [
+        314.5262,
+        483.3751,
+        351.93309,
+        492.3751
+      ],
+      "text": "limestone,"
+    },
+    {
+      "bbox": [
+        354.24748,
+        483.3751,
+        375.2995,
+        492.3751
+      ],
+      "text": "sandy"
+    },
+    {
+      "bbox": [
+        377.52816,
+        483.3751,
+        396.09442,
+        492.3751
+      ],
+      "text": "marl,"
+    },
+    {
+      "bbox": [
+        398.40881,
+        483.3751,
+        415.08057,
+        492.3751
+      ],
+      "text": "non-"
+    },
+    {
+      "bbox": [
+        449.77084,
+        483.3751,
+        459.3025,
+        492.3751
+      ],
+      "text": "+2"
+    },
+    {
+      "bbox": [
+        246.96391,
+        496.3351,
+        278.81626,
+        505.3351
+      ],
+      "text": "stratified"
+    },
+    {
+      "bbox": [
+        281.16509,
+        496.3351,
+        297.65689,
+        505.3351
+      ],
+      "text": "sand"
+    },
+    {
+      "bbox": [
+        246.96391,
+        517.3351,
+        269.57596,
+        526.3351
+      ],
+      "text": "Sandy"
+    },
+    {
+      "bbox": [
+        271.68474,
+        517.3351,
+        284.97084,
+        526.3351
+      ],
+      "text": "silt,"
+    },
+    {
+      "bbox": [
+        287.28523,
+        517.3351,
+        308.33726,
+        526.3351
+      ],
+      "text": "sandy"
+    },
+    {
+      "bbox": [
+        310.44604,
+        517.3351,
+        327.57222,
+        526.3351
+      ],
+      "text": "clay,"
+    },
+    {
+      "bbox": [
+        329.88661,
+        517.3351,
+        353.45874,
+        526.3351
+      ],
+      "text": "clayey"
+    },
+    {
+      "bbox": [
+        355.56752,
+        517.3351,
+        366.58474,
+        526.3351
+      ],
+      "text": "silt"
+    },
+    {
+      "bbox": [
+        452.29105,
+        517.3351,
+        456.7825,
+        526.3351
+      ],
+      "text": "0"
+    },
+    {
+      "bbox": [
+        246.96391,
+        538.3351,
+        266.13022,
+        547.3351
+      ],
+      "text": "Clay,"
+    },
+    {
+      "bbox": [
+        268.44461,
+        538.3351,
+        283.97643,
+        547.3351
+      ],
+      "text": "silty"
+    },
+    {
+      "bbox": [
+        286.08521,
+        538.3351,
+        301.25703,
+        547.3351
+      ],
+      "text": "clay"
+    },
+    {
+      "bbox": [
+        450.85079,
+        538.3351,
+        458.34233,
+        547.3351
+      ],
+      "text": "-2"
+    },
+    {
+      "bbox": [
+        246.96391,
+        559.3351,
+        264.81014,
+        568.3351
+      ],
+      "text": "Peat,"
+    },
+    {
+      "bbox": [
+        267.12463,
+        559.3351,
+        293.45671,
+        568.3351
+      ],
+      "text": "marshy"
+    },
+    {
+      "bbox": [
+        295.56549,
+        559.3351,
+        308.62313,
+        568.3351
+      ],
+      "text": "soil"
+    },
+    {
+      "bbox": [
+        450.84979,
+        559.3351,
+        458.34123,
+        568.3351
+      ],
+      "text": "-4"
+    },
+    {
+      "bbox": [
+        131.3989,
+        580.9351,
+        158.93109,
+        589.9351
+      ],
+      "text": "Ground"
+    },
+    {
+      "bbox": [
+        161.27992,
+        580.9351,
+        181.07173,
+        589.9351
+      ],
+      "text": "water"
+    },
+    {
+      "bbox": [
+        246.95792,
+        580.9351,
+        266.55221,
+        589.9351
+      ],
+      "text": "None"
+    },
+    {
+      "bbox": [
+        452.29005,
+        580.9351,
+        456.7815,
+        589.9351
+      ],
+      "text": "0"
+    },
+    {
+      "bbox": [
+        246.96391,
+        601.9351,
+        265.42167,
+        610.9351
+      ],
+      "text": "Exist"
+    },
+    {
+      "bbox": [
+        450.85079,
+        601.9351,
+        458.34233,
+        610.9351
+      ],
+      "text": "-1"
+    },
+    {
+      "bbox": [
+        246.96391,
+        622.9351,
+        265.01575,
+        631.9351
+      ],
+      "text": "Vary"
+    },
+    {
+      "bbox": [
+        450.85079,
+        622.9351,
+        458.34233,
+        631.9351
+      ],
+      "text": "-2"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

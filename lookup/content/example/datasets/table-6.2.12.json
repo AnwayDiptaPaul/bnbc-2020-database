@@ -1,0 +1,65 @@
+{
+  "label": "Table 6.2.12",
+  "pdf_page": 136,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/03/p0136.webp",
+  "columns": [
+    "structure",
+    "subtype",
+    "Kd_dimensionless"
+  ],
+  "rows": [
+    [
+      "Buildings",
+      "Main wind force resisting system",
+      0.85
+    ],
+    [
+      "Buildings",
+      "Components and cladding",
+      0.85
+    ],
+    [
+      "Arched roofs",
+      null,
+      0.85
+    ],
+    [
+      "Chimneys, tanks and similar structures",
+      "Square",
+      0.9
+    ],
+    [
+      "Chimneys, tanks and similar structures",
+      "Hexagonal",
+      0.95
+    ],
+    [
+      "Chimneys, tanks and similar structures",
+      "Round",
+      0.95
+    ],
+    [
+      "Solid signs",
+      null,
+      0.85
+    ],
+    [
+      "Open signs and lattice framework",
+      null,
+      0.85
+    ],
+    [
+      "Trussed towers",
+      "Triangular, square, rectangular",
+      0.85
+    ],
+    [
+      "Trussed towers",
+      "All other cross sections",
+      0.95
+    ]
+  ],
+  "footnote": "Calibrated for Section 2.7 combinations. Apply only with the load combinations in Sections 2.7.2 and 2.7.3.",
+  "verification": "Ten factors, their hierarchical row labels and starred condition checked against both printed column groups. Numeric cells matched in PDF text column order."
+}

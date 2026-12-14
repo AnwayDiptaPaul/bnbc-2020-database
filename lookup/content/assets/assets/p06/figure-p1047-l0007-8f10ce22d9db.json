@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    137.8799,
+    623.8615,
+    484.80479,
+    633.8215
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 7,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.11.5:at:pdf-1047-line-0007-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.11.5",
+  "official_reference_id": "bnbc:2020:p06:figure:6.11.5",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1047,
+  "raw_line_sha256": "6dcb894d15aa4036d3092cbc7cadd8eacf755b5374e345af14d61fb2f7a50010",
+  "raw_page": "raw/part-06/page-1047.json",
+  "raw_page_sha256": "8a1c5a870346a0806a8ad2bc1f77b555b5357417e1a1ca4c2f7386538228655a",
+  "raw_text": "Figure 6.11.5 Spacing of nails at node where members are inclined to one another",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1047-l0007-8f10ce22d9db.png",
+    "pdf_page": 1047,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "472738eb3a35acfe1fcc74c4769310e7d8d86fb690a036f7a56fa47999003abd",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:11:clause:11.7.8.3"
+  ],
+  "text_offset": 0
+}

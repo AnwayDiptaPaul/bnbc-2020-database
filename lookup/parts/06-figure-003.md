@@ -1,0 +1,36 @@
+- [6.6.8 · Figure 6.6.8 Figure 6.6.8 Design torque may not be Figure 6.6.9 Design torque ma](../records/ae/ae1f80f13e01c987c87469c8e326417c834d49e98f403e2f5fb6917d60b1461a.json) · PDF 460
+- [6.6.9 · Figure 6.6.9 Figure 6.6.9, the maximum T shall be permitted to be reduced to the](../records/c2/c2d892dd2d281163974718841f015611e0587818ac2d06d4cb4e14b308889cd0.json) · PDF 460
+- [6.6.10 · Figure 6.6.10 Figure 6.6.10 Superposition of torsional and shear stresses](../records/fd/fd3efe11034f3e5f57a240130887b4431c3c58707429ed0079889b59e1ee9e2f.json) · PDF 461
+- [6.6.10(b) · Figure 6.6.10(b) Figure 6.6.10(b).](../records/0a/0a1fe3a46a87f8b798c5333253e53d955800680a86721fa4420ac84d841897ed.json) · PDF 461
+- [6.6.11 · Figure 6.6.11 Figure 6.6.11 Shear-friction reinforcement at an angle to assumed ](../records/4d/4d0ac2846e032383ada1449e7845e2f0f04e0b19c68dc88960dea0ec9c48a88b.json) · PDF 465
+- [6.6.12 · Structural action of a corbel](../records/a9/a93a1652d60b9d7dabc35410b8947ddd9f7648d109bab46998fa75f842889463.json) · PDF 467
+- [6.6.13 · Notation used in Section 6.4.7](../records/02/020e7212dc154095821bb2cf9d3966193a347386e170e9f9bf8d38fa49267983.json) · PDF 467
+- [6.6.14 · Figure 6.6.14 · Slab stirrup shear reinforcement around an interior column](../records/3d/3dbcb1e3435de1ff1eab67a67ca7cadee0b47ddaef4889bcd413b5cf8e9082ea.json) · PDF 472
+- [6.6.15 · Figure 6.6.15 · Slab stirrup shear reinforcement around an edge column](../records/cd/cdcab4eca4d44b274186c4c9e65da6edebadddaaa21ef90bbc563a324dc5de78.json) · PDF 472
+- [6.6.16 · Figure 6.6.16 Figure 6.6.16 Effective perimeter (in dashed lines) to consider ef](../records/74/7439ea334b4dc091fe0e9c77031fde2417b60ef7fc863f3f76fac4f26834e486.json) · PDF 475
+- [6.6.17 · Figure 6.6.17 Figure 6.6.17 Transfer of moment from slab to column: (a) forces r](../records/32/324b972127ed9ecf3acffdd8228ec8103cf0f80abbc5a5939da099e450377b50.json) · PDF 477
+- [6.6.18 · Figure 6.6.18 Figure 6.6.18 Portion of slab to be included with the beam](../records/fb/fbffabdf8e5e7c919e0711634b83ea54902ed21717eb864dd007437f0dd52d14.json) · PDF 479
+- [6.6.19 · Figure 6.6.19 Figure 6.6.19 Corner reinforcement in slabs](../records/75/757129fac108a7db02bb89e0cdeaddcb2b4ce58dca8c986336a33836e42b0d5e.json) · PDF 480
+- [6.6.20 · Figure 6.6.20 Figure 6.6.20 Minimum extensions for reinforcement in slabs withou](../records/7a/7ad8742305e6b7bbe3d53eec09a5b0c5db509a20695e1163e70d07ce04b8838a.json) · PDF 481
+- [6.6.21 · Figure 6.6.21 Figure 6.6.21 Tributary area for shear on an interior beam](../records/da/dae1a4960bdb223dddced643fed3ac75b4d0fcb59d58c84b87ef1831a665392c.json) · PDF 488
+- [6.6.22 · Figure 6.6.22 Figure 6.6.22 Definitions of equivalent frame.](../records/12/12dffffa62401ab7682f07782524b08d911cb3d88d39be113099adaebdcb0b67.json) · PDF 491
+- [6.6.23 · Figure 6.6.23 Figure 6.6.23 Equivalent column (column plus torsional members).](../records/f7/f70da6648ad39a70673413358af4111d5a10d299d067459039e2aff239b461fb.json) · PDF 492
+- [6.6.24 · Figure 6.6.24 Figure 6.6.24 Different forms of stairs and landing arrangements](../records/cb/cbd38fde1b5e730c049a19ee563f7b5aeb03db420c77e4f670c20acaae95a719.json) · PDF 506
+- [6.6.25 · Figure 6.6.25 Figure 6.6.25 Effective Span for Stairs Supported at Each End by L](../records/4b/4bcf8de1125a25f8c02a3adb118ed51019940a4df9e0ace3b43f4c6caa80260f.json) · PDF 507
+- [6.6.26 · Figure 6.6.26 Figure 6.6.26 Loading on stairs Built in a wall](../records/69/6944e060d84ff5bc64567bdc2ba606939cfe16b913a34547d01578b576f1ee88.json) · PDF 508
+- [6.6.27 · Figure 6.6.27 Figure 6.6.27 Loading of stairs with open wells](../records/b0/b0e37a72141bc3d2e0805722135d2fec6f96dba2c7627d5ad55de6a2b4d584d5.json) · PDF 508
+- [6.6.28 · Figure 6.6.28 Figure 6.6.28 Modified critical perimeter for shear with over-lapp](../records/f2/f2305fd3ac0662eaead9b9145bf4987bb078e842218006559632b8da26d8a376.json) · PDF 510
+- [6.6.29 · Figure 6.6.29 Figure 6.6.29 Typical arrangement of tensile ties in large panel s](../records/0d/0dc874b5291b07a367552cc5c4ccf56746260407e9f3743b7c886d584860c2a1.json) · PDF 520
+- [6.6.30 · Figure 6.6.30 Figure 6.6.30 Bearing length on support](../records/c1/c1b7a1d99339717e200a843456e48e2922fee5bf624968d887efe04dfa3613a9.json) · PDF 521
+- [6.7.1 · Figure 6.7.1 Figure 6.7.1 Typical details of vertical reinforcement in brick mas](../records/cd/cde837bfbc8d0b3ffb9b51120d126b73eb307d575f9dd5c6e6e053eafbbaaf5b.json) · PDF 576
+- [6.7.2 · Figure 6.7.2 Figure 6.7.2 Typical details of vertical reinforcement in hollow bl](../records/68/686c2dcece0e44148523dfa2b8040c729e050701a25f49ecb15db98a36d86906.json) · PDF 577
+- [6.7.3 · Figure 6.7.3 Figure 6.7.3 Minimum reinforcement in walls and around openings in ](../records/3f/3f770c557a7ad0d564e8cae6945b7b03981480e974dbf052b12c3c88f4163cc3.json) · PDF 577
+- [6.7.4 · Figure 6.7.4 Figure 6.7.4 Continuous tie from roof to foundation of masonry stru](../records/6e/6e8620945c6fa84e255b8ab13cbcd04253ae2f4ea503e45076342be513135616.json) · PDF 580
+- [6.7.5 · Figure 6.7.5 Figure 6.7.5 Masonry walls required in high wind regions](../records/e0/e08f317d138b185ee2754470a7ff8b5afd3b2aa3a8aff50ced25e1c80a7adb8c.json) · PDF 581
+- [6.7.6 · Figure 6.7.6 Figure 6.7.6 Typical confined masonry building](../records/ea/ea554b3d2fb219dce6ed99fbc31d95996b2aca929635b787091f834aa0f4075d.json) · PDF 585
+- [6.7.7 · RC frame construction and confined masonry construction](../records/41/417e39f5e90ff1b90534f26f0e32c838153a3b3e2e8c58f7ccd23856406c0c6a.json) · PDF 587
+- [6.7.7(a) · Figure 6.7.7(a) Figure 6.7.7 (a) RC frame construction; (b) Confined masonry con](../records/86/86e979a6708a61ee01e55e34001cf54c589dacbbac70e6453f4a4fc90b93e080.json) · PDF 587
+- [6.7.8 · Figure 6.7.8 Figure 6.7.8 Confined masonry building: (a) Vertical truss model; (](../records/9a/9aa997f212fcf116922246abef5773bb61234c97bee2198e5bf892a6288df58f.json) · PDF 588
+- [6.7.9 · Figure 6.7.9 Figure 6.7.9 Shear failure of Figure 6.7.10 Plastic hinge developed](../records/02/02a0f87dab08198c2b2d4226756cd99b31a1fca158eff6c618710c77a1cb7b4f.json) · PDF 588
+- [6.7.10 · Figure 6.7.10 Figure 6.7.9 Shear failure of Figure 6.7.10 Plastic hinge develope](../records/40/4017c64c5fc938b6d40fead4b7abf4df90e3a34ce5c09711224c86557a32d3d6.json) · PDF 588
+- [6.7.11 · Figure 6.7.11 Figure 6.7.11 Flexural failure of Figure 6.7.12 Horizontal reinfor](../records/77/7796af46d30b3583f65ccf1a0b108d0eacc3a7051e5aaab50804409943895c58.json) · PDF 590

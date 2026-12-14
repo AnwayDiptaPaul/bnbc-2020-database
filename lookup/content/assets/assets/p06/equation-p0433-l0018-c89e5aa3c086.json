@@ -1,0 +1,1026 @@
+{
+  "bbox": [
+    197.99965,
+    283.06772,
+    450.05452,
+    294.10772
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "continuation_status": "explicit_hash_bound_source_page_bundle_unreviewed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "scoped_source_repair_pending_independent_review",
+  "kind": "equation",
+  "latex": null,
+  "line": 18,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.6.2:at:pdf-0433-line-0018",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.6.2",
+  "official_reference_id": "bnbc:2020:p06:equation:6.6.2",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 433,
+  "raw_line_sha256": "53bda464b5589d8b7c65c087d6b001262e69221f7059e5da52a0bdfecc222214",
+  "raw_page": "raw/part-06/page-0433.json",
+  "raw_page_sha256": "8fe2e4f5c1c0b68214e3823d00769862b44487a79a110e7b2bd34fca8b179dd0",
+  "raw_text": "p(cid:2)(cid:7) = (6.6.2)",
+  "repair_evidence": {
+    "first_reader": "Codex",
+    "independent_review": null,
+    "manifest_entry_sha256": "c761181a19efc08531d44b813e0289e88ed6074a2353bc352dc02364eb65655d",
+    "method": "source_visual_transcription_or_crop_selection",
+    "source_visual_evidence": {
+      "path": "reports/graphics-equation-review-v1/p06-page0433.png",
+      "sha256": "3cb73a3ef7b7ce5ac2f2a0fa6531b7cb97adf8d5ad07555b243aec57849d1fd7"
+    }
+  },
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9989,
+        182.99358,
+        484.60466,
+        193.55358
+      ],
+      "line": 9,
+      "text": "immediate deflection shall be computed with the modulus of elasticity for"
+    },
+    {
+      "bbox": [
+        125.9989,
+        197.03348,
+        484.53276,
+        207.59358
+      ],
+      "line": 10,
+      "text": "concrete,E C, as specified in 6.1.7.1 (normal weight or lightweight concrete) and"
+    },
+    {
+      "bbox": [
+        125.99895,
+        211.07348,
+        452.61956,
+        221.63348
+      ],
+      "line": 11,
+      "text": "with the effective moment of inertia,I e, as follows, but not greater thanI g"
+    },
+    {
+      "bbox": [
+        245.87962,
+        227.30372,
+        327.68594,
+        235.34372
+      ],
+      "line": 12,
+      "text": "½ ½"
+    },
+    {
+      "bbox": [
+        226.31999,
+        230.54372,
+        317.23439,
+        238.72244
+      ],
+      "line": 13,
+      "text": "¹±º ¹±º"
+    },
+    {
+      "bbox": [
+        197.9999,
+        236.98772,
+        450.05496,
+        248.14772
+      ],
+      "line": 14,
+      "text": "(cid:129)! = ¸ ¼ (cid:129)U+¾1−¸ ¼ ¿(cid:129)(cid:2)(cid:7) (6.6.1)"
+    },
+    {
+      "bbox": [
+        227.76025,
+        242.54372,
+        315.88636,
+        250.72244
+      ],
+      "line": 15,
+      "text": "¹» ¹»"
+    },
+    {
+      "bbox": [
+        125.99971,
+        257.03348,
+        158.28065,
+        267.59348
+      ],
+      "line": 16,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        230.03966,
+        275.90372,
+        244.59511,
+        284.08244
+      ],
+      "line": 17,
+      "text": "`ºÀÁ"
+    },
+    {
+      "bbox": [
+        197.99965,
+        283.06772,
+        450.05452,
+        294.10772
+      ],
+      "line": 18,
+      "text": "p(cid:2)(cid:7) = (6.6.2)"
+    },
+    {
+      "bbox": [
+        233.39926,
+        288.62372,
+        241.13857,
+        296.80244
+      ],
+      "line": 19,
+      "text": "(cid:8)#"
+    },
+    {
+      "bbox": [
+        125.99529,
+        302.98772,
+        147.33042,
+        314.02772
+      ],
+      "line": 20,
+      "text": "And,"
+    },
+    {
+      "bbox": [
+        241.80084,
+        314.4938,
+        247.85028,
+        325.5338
+      ],
+      "line": 21,
+      "text": "(cid:5)"
+    },
+    {
+      "bbox": [
+        262.80086,
+        319.10372,
+        265.65766,
+        327.14372
+      ],
+      "line": 22,
+      "text": "r"
+    },
+    {
+      "bbox": [
+        197.99622,
+        323.02772,
+        450.0545,
+        334.18772
+      ],
+      "line": 23,
+      "text": "(cid:6)(cid:7) = 0.62 (cid:30)(cid:6)(cid:2) (6.6.3)"
+    },
+    {
+      "bbox": [
+        126.11703,
+        343.19348,
+        486.45298,
+        353.75348
+      ],
+      "line": 24,
+      "text": "Table 6.6.1: Minimum Thickness of Non prestressed beams or one-Way slabs"
+    },
+    {
+      "bbox": [
+        126.11832,
+        357.11348,
+        270.57058,
+        367.67348
+      ],
+      "line": 25,
+      "text": "Unless Deflections are calculated"
+    },
+    {
+      "bbox": [
+        164.3999,
+        379.56068,
+        408.16256,
+        389.64068
+      ],
+      "line": 26,
+      "text": "Member Minimum thickness, Â"
+    },
+    {
+      "bbox": [
+        261.1199,
+        398.16068,
+        480.63771,
+        408.12068
+      ],
+      "line": 27,
+      "text": "Simply One end Both ends Cantilever"
+    },
+    {
+      "bbox": [
+        253.7999,
+        412.20068,
+        425.83645,
+        422.16068
+      ],
+      "line": 28,
+      "text": "supported continuous continuous"
+    },
+    {
+      "bbox": [
+        243.2399,
+        430.56058,
+        484.9553,
+        440.52058
+      ],
+      "line": 29,
+      "text": "Members not supporting or attached to partitions or other"
+    },
+    {
+      "bbox": [
+        243.2399,
+        444.60058,
+        472.15874,
+        454.56058
+      ],
+      "line": 30,
+      "text": "construction likely to be damaged by large deflections"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0433-l0018-c89e5aa3c086.png",
+    "pdf_page": 433,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "458f3b91c3ead887ccc6058f8c88748388e7c592839c7e818f9608ce79e437c8",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_segments": [
+    {
+      "pdf_page": 410,
+      "raw_page": "raw/part-06/page-0410.json",
+      "raw_page_sha256": "5a6ff90663aa53e1990b9949a58dfc62459106426db078e2a64460f537a5c68e",
+      "scope": "Complete source context; source-read transcription with independent review pending",
+      "source_crop": {
+        "path": "assets/p06/equation-p0433-l0018-c89e5aa3c086-segment-01.png",
+        "pdf_page": 410,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "b5bcfd490fc86bcd6decbc75c62d2fba139c96f2ccc73c0b240adc6067e2d877",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612.0,
+        792.0
+      ],
+      "source_visual_evidence": {
+        "path": "reports/graphics-equation-review-v1/p06-page0410.png",
+        "sha256": "ee33f7666c01673c219539cb118f85475cbc658659e0e830eb94109f6901a45a"
+      }
+    },
+    {
+      "pdf_page": 411,
+      "raw_page": "raw/part-06/page-0411.json",
+      "raw_page_sha256": "737f1bdf97c3b8cb889bd8aa77e2614d7d39c57fafa932f92bc56aab115f26e6",
+      "scope": "Complete source context; source-read transcription with independent review pending",
+      "source_crop": {
+        "path": "assets/p06/equation-p0433-l0018-c89e5aa3c086-segment-02.png",
+        "pdf_page": 411,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "e9182f51587285f9ad09889795e25ba1e73fbc845416e14eb6df320b86207b2a",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612.0,
+        792.0
+      ],
+      "source_visual_evidence": {
+        "path": "reports/graphics-equation-review-v1/p06-page0411.png",
+        "sha256": "f199b6f2432bd47549eaf3caed120bd0c8aa748ad3b5ef6be5e04972e0672dfb"
+      }
+    },
+    {
+      "pdf_page": 412,
+      "raw_page": "raw/part-06/page-0412.json",
+      "raw_page_sha256": "2adaaabaf8057c74c9fb10416c7a81f9948fbbed29f4e172173eb0081bcf6768",
+      "scope": "Complete source context; source-read transcription with independent review pending",
+      "source_crop": {
+        "path": "assets/p06/equation-p0433-l0018-c89e5aa3c086-segment-03.png",
+        "pdf_page": 412,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "adc139959589f5e663a6078d7040ad7bd121fe53f2be9bb8bfc62d67f4cfe7e7",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612.0,
+        792.0
+      ],
+      "source_visual_evidence": {
+        "path": "reports/graphics-equation-review-v1/p06-page0412.png",
+        "sha256": "8257db9dc0fb737f126e662ae8ce9fd8255549f2c3e7333d125a907f2aa57511"
+      }
+    },
+    {
+      "pdf_page": 414,
+      "raw_page": "raw/part-06/page-0414.json",
+      "raw_page_sha256": "847d781cfca217282e7c51b46639ce9254e67bc351ae57d4f39cd657067d02b9",
+      "scope": "Complete source context; source-read transcription with independent review pending",
+      "source_crop": {
+        "path": "assets/p06/equation-p0433-l0018-c89e5aa3c086-segment-04.png",
+        "pdf_page": 414,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "8ada557b14ce7d25981f8f2cebe85978f1e3da3ca5370d8bee221a90f10a0840",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612.0,
+        792.0
+      ],
+      "source_visual_evidence": {
+        "path": "reports/graphics-equation-review-v1/p06-page0414.png",
+        "sha256": "dc5a5ba394e9bc8dd7ae38b7b9f89e744f9d4d8e59924c444b1acb1b998eb110"
+      }
+    },
+    {
+      "pdf_page": 419,
+      "raw_page": "raw/part-06/page-0419.json",
+      "raw_page_sha256": "bfb73cf7ac13d317816391e465c77848415879e7f3adf9b0be91b80313c5cd69",
+      "scope": "Complete source context; source-read transcription with independent review pending",
+      "source_crop": {
+        "path": "assets/p06/equation-p0433-l0018-c89e5aa3c086-segment-05.png",
+        "pdf_page": 419,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "61dce720e28225bfd5650d4c9006174051ca49b38e5873b0dd003a66bd30ff54",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612.0,
+        792.0
+      ],
+      "source_visual_evidence": {
+        "path": "reports/graphics-equation-review-v1/p06-page0419.png",
+        "sha256": "16d2a785491b28477a021356e7d33fd947ce8cac71f1a2ef24e3e579a2b82f87"
+      }
+    },
+    {
+      "pdf_page": 421,
+      "raw_page": "raw/part-06/page-0421.json",
+      "raw_page_sha256": "63322b95a3b2bed3a77efa26eee9f4a8360bd30d48e8b514bb4987441f2b753c",
+      "scope": "Complete source context; source-read transcription with independent review pending",
+      "source_crop": {
+        "path": "assets/p06/equation-p0433-l0018-c89e5aa3c086-segment-06.png",
+        "pdf_page": 421,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "5eb6dff07b402163445647fe55fa84c0b9b8bbf86521a52d59375a6876286c84",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612.0,
+        792.0
+      ],
+      "source_visual_evidence": {
+        "path": "reports/graphics-equation-review-v1/p06-page0421.png",
+        "sha256": "ba8d1fe231563c1eb3c07af3516566d1033679a49ff1f35b83605a6800ba347f"
+      }
+    },
+    {
+      "pdf_page": 425,
+      "raw_page": "raw/part-06/page-0425.json",
+      "raw_page_sha256": "60d30431571ca972c6764f8d618605571419f0096e3fc4f2e3b0bda30b00cddc",
+      "scope": "Complete source context; source-read transcription with independent review pending",
+      "source_crop": {
+        "path": "assets/p06/equation-p0433-l0018-c89e5aa3c086-segment-07.png",
+        "pdf_page": 425,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "d156d5efaa152f19917ea7739d59ccbd0775a7a5ea4e300696771a03ef0e790e",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612.0,
+        792.0
+      ],
+      "source_visual_evidence": {
+        "path": "reports/graphics-equation-review-v1/p06-page0425.png",
+        "sha256": "20e28bbc82a0b6a824ddbe0106c40800496ee2678f88cf7d8fb2de8d68c380b2"
+      }
+    },
+    {
+      "pdf_page": 432,
+      "raw_page": "raw/part-06/page-0432.json",
+      "raw_page_sha256": "fac09c10adaa75540bfae9cc05e8469d30283abd96c471f131a75482c1fc4fc4",
+      "scope": "Complete source context; source-read transcription with independent review pending",
+      "source_crop": {
+        "path": "assets/p06/equation-p0433-l0018-c89e5aa3c086-segment-08.png",
+        "pdf_page": 432,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "4b0d6b995080d61d5f0a85809f04efa27a7e41d714574619dffb3b8e89189f38",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612.0,
+        792.0
+      ],
+      "source_visual_evidence": {
+        "path": "reports/graphics-equation-review-v1/p06-page0432.png",
+        "sha256": "32044b0a891c136517b4a88b038000bce0ebaea9290f1920f6a8c5a033107edd"
+      }
+    },
+    {
+      "pdf_page": 433,
+      "raw_page": "raw/part-06/page-0433.json",
+      "raw_page_sha256": "8fe2e4f5c1c0b68214e3823d00769862b44487a79a110e7b2bd34fca8b179dd0",
+      "scope": "Complete source context; source-read transcription with independent review pending",
+      "source_crop": {
+        "path": "assets/p06/equation-p0433-l0018-c89e5aa3c086-segment-09.png",
+        "pdf_page": 433,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "458f3b91c3ead887ccc6058f8c88748388e7c592839c7e818f9608ce79e437c8",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612.0,
+        792.0
+      ],
+      "source_visual_evidence": {
+        "path": "reports/graphics-equation-review-v1/p06-page0433.png",
+        "sha256": "3cb73a3ef7b7ce5ac2f2a0fa6531b7cb97adf8d5ad07555b243aec57849d1fd7"
+      }
+    },
+    {
+      "pdf_page": 434,
+      "raw_page": "raw/part-06/page-0434.json",
+      "raw_page_sha256": "30ab2d9ba538ed04a9429c8a16828e55f0852c7ccfe6f85fd232af3ad9c00e65",
+      "scope": "Complete source context; source-read transcription with independent review pending",
+      "source_crop": {
+        "path": "assets/p06/equation-p0433-l0018-c89e5aa3c086-segment-10.png",
+        "pdf_page": 434,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "d0095e4521a6d291ba9c71cc0b9883a3bfff45aa58addda68ee8645198808bab",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612.0,
+        792.0
+      ],
+      "source_visual_evidence": {
+        "path": "reports/graphics-equation-review-v1/p06-page0434.png",
+        "sha256": "6a1f0568fba5be3ca6df5eae16970473e0e337fb8dd597fafc391e3abbaf2f7e"
+      }
+    },
+    {
+      "pdf_page": 435,
+      "raw_page": "raw/part-06/page-0435.json",
+      "raw_page_sha256": "80169a3e7de474470b43950b669a33454188b0d800647de1ee3d25256c929748",
+      "scope": "Complete source context; source-read transcription with independent review pending",
+      "source_crop": {
+        "path": "assets/p06/equation-p0433-l0018-c89e5aa3c086-segment-11.png",
+        "pdf_page": 435,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "5206476fd958b305ed8d93435098470cdb1af8f2f6d810f9e79aea7dd8dd7ffc",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612.0,
+        792.0
+      ],
+      "source_visual_evidence": {
+        "path": "reports/graphics-equation-review-v1/p06-page0435.png",
+        "sha256": "0897a24ff84b1c54bba131e96ed2e68b9dacb56f0b0aa802e6388e1a5da2b400"
+      }
+    }
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.2.5.2.3"
+  ],
+  "transcription": {
+    "conditions": [
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 2,
+              "sha256": "e3ce8cd4a9c8160fc7a78c53244d184c650e4d6f977ddfbf4ba510fae2532e6d"
+            },
+            {
+              "line": 3,
+              "sha256": "c46aa0d6b9b9d5fb11dd1fba20e4361880d77260b1a9bd24a9fa9eb5e0c2eb59"
+            },
+            {
+              "line": 4,
+              "sha256": "9b9c66abfa8944f686967a958edcd89b8106fd04eb7109eda300a00f088b0759"
+            },
+            {
+              "line": 5,
+              "sha256": "626765f235c867719516c143fce2afc6308c5557383fe3fb7a22ceb7bf207dfa"
+            },
+            {
+              "line": 6,
+              "sha256": "f76f9dfed2a2fd57cd4aa794d3cdf12660b532aa6ee6163cba3d71a37609d9a9"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 433,
+          "raw_page": "raw/part-06/page-0433.json",
+          "raw_page_sha256": "8fe2e4f5c1c0b68214e3823d00769862b44487a79a110e7b2bd34fca8b179dd0",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "text": "One-way construction (non prestressed); immediate deflection by usual elastic methods considering cracking and reinforcement on member stiffness."
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 7,
+              "sha256": "c58f60026dc16e86cf9fd2f3573aafc9a3a70ac05dbfd3035c6706a07627615d"
+            },
+            {
+              "line": 8,
+              "sha256": "9c620f4dcd3b4e29a0ad2c3efcb78741559a783077f2ddeeabc57ffe3ebd2561"
+            },
+            {
+              "line": 9,
+              "sha256": "105e0ce48c1812a9d5a70286eef21d8cfc7522044dc126a7cf2dd540361c4801"
+            },
+            {
+              "line": 10,
+              "sha256": "c4a197c09de3b0f78d7974f55e05f9541a6d27d679592dad0fd76712e6734b97"
+            },
+            {
+              "line": 11,
+              "sha256": "1380b9bc2f115ce8d0c3eb681a24d4f64664db099457021396605c89c8b6d049"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 433,
+          "raw_page": "raw/part-06/page-0433.json",
+          "raw_page_sha256": "8fe2e4f5c1c0b68214e3823d00769862b44487a79a110e7b2bd34fca8b179dd0",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "text": "If not stiffness values are obtained by a more comprehensive analysis, immediate deflection uses E_c under 6.1.7.1 and I_e, but not greater than I_g."
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 2,
+              "sha256": "6ae3d4008afabc6597b652217d034f9e73520f4605a38e06e2cf9b6c758a3110"
+            },
+            {
+              "line": 3,
+              "sha256": "f70491c7aa71f9c88df17d3530d09a4c8e3b33aa36d99a1b8056fb9a612d98c1"
+            },
+            {
+              "line": 4,
+              "sha256": "b41760fbe23aa08f2ae7a272d4065abd98cd866628787c61a53c87ee89f05d02"
+            },
+            {
+              "line": 5,
+              "sha256": "7bd2478f71844b49672b8a7d1e79d9526d3f60b166c6ca9f5f3fb37b566175fc"
+            },
+            {
+              "line": 6,
+              "sha256": "4de786781968c462ff807b8510609ec987d0b2eebef1c81d9b7563037b039c23"
+            },
+            {
+              "line": 7,
+              "sha256": "cf3ffd751edd5908d2a615c1665dc97d7cfde0ff127ad6e19d9ac2ccecbe6cf3"
+            },
+            {
+              "line": 8,
+              "sha256": "89be2b5e2df7a290e37ae364f6777cf06547516a85f5ec43727a5bd2e378e8e0"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 434,
+          "raw_page": "raw/part-06/page-0434.json",
+          "raw_page_sha256": "30ab2d9ba538ed04a9429c8a16828e55f0852c7ccfe6f85fd232af3ad9c00e65",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "text": "For continuous members, I_e may be the average from critical positive and negative moment sections. For prismatic members, it may be taken at midspan for simple and continuous spans, and at support for cantilevers."
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 29,
+              "sha256": "14cff3064bfb34fcdd82b9c8368bc7aa02ee0e996e19ee1c61b5f9ea007fa556"
+            },
+            {
+              "line": 30,
+              "sha256": "564c3beebec324f0ae01661491ec886a4408a2d9d1a9c14ba1c76237714080b1"
+            },
+            {
+              "line": 31,
+              "sha256": "8ea20adc5b3992302775cb197520cd82a753352c028db1ac029dfbd355d9fec9"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 434,
+          "raw_page": "raw/part-06/page-0434.json",
+          "raw_page_sha256": "30ab2d9ba538ed04a9429c8a16828e55f0852c7ccfe6f85fd232af3ad9c00e65",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "text": "Deflections computed under 6.2.5.2.2 to 6.2.5.2.5 shall not exceed Table 6.6.2 limits."
+      }
+    ],
+    "conditions_status": "source_read_pending_independent_engineering_review",
+    "formula_binding": {
+      "lines": [
+        {
+          "line": 12,
+          "sha256": "c3d9a3134f778a7713478823042c3460450b0584a7b1089e9eb833745c124637"
+        },
+        {
+          "line": 13,
+          "sha256": "8c84b26a2ca05008623d0c44129b39f4243700ecb1f42ec38cbc4d096c3e2feb"
+        },
+        {
+          "line": 14,
+          "sha256": "cea4af30e901818d66b899ddcd397038ce2e0b961a2b492d657dfa75835d7f4c"
+        },
+        {
+          "line": 15,
+          "sha256": "0641cb9aac12a52bf95e54509042e7321b86b190c0558325452633146e619fd1"
+        },
+        {
+          "line": 16,
+          "sha256": "367e02c40aba7cb8ef150b4683f055f8f22b9503dc57468a06ac3fa1c0fdcf17"
+        },
+        {
+          "line": 17,
+          "sha256": "6135a42ac322e78bc5af7e689d4ba17afee97d72493c5cfdf2f490cd0d7e96d9"
+        },
+        {
+          "line": 18,
+          "sha256": "53bda464b5589d8b7c65c087d6b001262e69221f7059e5da52a0bdfecc222214"
+        },
+        {
+          "line": 19,
+          "sha256": "48c82b66ef615bb97413dfa17a730cac087f560cb7bc0860096fa94e4e90c73a"
+        },
+        {
+          "line": 20,
+          "sha256": "e90088ec73f012468b39c3eec86982606e8f14a994d294640c7ca1d84473dbe9"
+        },
+        {
+          "line": 21,
+          "sha256": "0129efd0f2ed119d52475d2cdb89f21f538b23146b15a45cf0d1517dbaba1ca3"
+        },
+        {
+          "line": 22,
+          "sha256": "454349e422f05297191ead13e21d3db520e5abef52055e4964b82fb213f593a1"
+        },
+        {
+          "line": 23,
+          "sha256": "8efbc5cbd06f5b0ebf560d981c2f10659dd9e60ad118b3acf0378b86820c7a17"
+        }
+      ],
+      "part": 6,
+      "pdf_page": 433,
+      "raw_page": "raw/part-06/page-0433.json",
+      "raw_page_sha256": "8fe2e4f5c1c0b68214e3823d00769862b44487a79a110e7b2bd34fca8b179dd0",
+      "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+    },
+    "label": "6.6.2",
+    "latex": "M_{cr}=f_r I_g/y_t",
+    "scope": "Printed formulas, notation definitions and one-way nonprestressed context; independent review pending",
+    "source_anomalies": [
+      {
+        "pdf_page": 433,
+        "text": "If not stiffness values are obtained by a more comprehensive analysis,",
+        "treatment": "Printed wording retained; no editorial correction is represented as source text."
+      }
+    ],
+    "source_bounds": [
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 11,
+              "sha256": "1380b9bc2f115ce8d0c3eb681a24d4f64664db099457021396605c89c8b6d049"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 433,
+          "raw_page": "raw/part-06/page-0433.json",
+          "raw_page_sha256": "8fe2e4f5c1c0b68214e3823d00769862b44487a79a110e7b2bd34fca8b179dd0",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "latex": "I_e\\leq I_g",
+        "text": "but not greater than I_g"
+      }
+    ],
+    "source_context_records": [
+      "bnbc:2020:p06:chapter:6:clause:6.2.5.2.1",
+      "bnbc:2020:p06:chapter:6:clause:6.2.5.2.2",
+      "bnbc:2020:p06:chapter:6:clause:6.2.5.2.3",
+      "bnbc:2020:p06:chapter:6:clause:6.2.5.2.4",
+      "bnbc:2020:p06:chapter:6:clause:6.2.5.2.5",
+      "bnbc:2020:p06:chapter:6:clause:6.2.5.2.6"
+    ],
+    "unresolved_dependencies": [
+      "Independent equation/operator/unit review",
+      "Complete lambda applicability under 6.1.8.1 and cross-referenced provisions",
+      "Project-specific inputs and applicability are not evaluated"
+    ],
+    "variables": [
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 22,
+              "sha256": "1445af71a8ca2d3f1cd28dbd69c6d55e03b81a7ebf345495c045d9d879f81e55"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 414,
+          "raw_page": "raw/part-06/page-0414.json",
+          "raw_page_sha256": "847d781cfca217282e7c51b46639ce9254e67bc351ae57d4f39cd657067d02b9",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "source_definition": "Cracking moment",
+        "source_visual_evidence": {
+          "path": "reports/graphics-equation-review-v1/p06-page0414.png",
+          "sha256": "dc5a5ba394e9bc8dd7ae38b7b9f89e744f9d4d8e59924c444b1acb1b998eb110"
+        },
+        "symbol": "M_cr",
+        "units": "N mm"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 9,
+              "sha256": "b4d73b82c0dd6faafc0147c2f8c4da408ba8de791c266dcf4c7102b07fa7c8ce"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 411,
+          "raw_page": "raw/part-06/page-0411.json",
+          "raw_page_sha256": "737f1bdf97c3b8cb889bd8aa77e2614d7d39c57fafa932f92bc56aab115f26e6",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "source_definition": "Modulus of rupture of concrete",
+        "source_visual_evidence": {
+          "path": "reports/graphics-equation-review-v1/p06-page0411.png",
+          "sha256": "f199b6f2432bd47549eaf3caed120bd0c8aa748ad3b5ef6be5e04972e0672dfb"
+        },
+        "symbol": "f_r",
+        "units": "MPa"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 24,
+              "sha256": "f66258ab7afe66aceae8facfae39c99a6189728811f69f0bfaf39fbc38fac49b"
+            },
+            {
+              "line": 25,
+              "sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+            },
+            {
+              "line": 26,
+              "sha256": "5ecc88abb96b08e215fc740907e038eff1962d017eabb3ac11a3be413cbfe1e7"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 412,
+          "raw_page": "raw/part-06/page-0412.json",
+          "raw_page_sha256": "2adaaabaf8057c74c9fb10416c7a81f9948fbbed29f4e172173eb0081bcf6768",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "source_definition": "Moment of inertia of gross concrete section about centroidal axis, neglecting reinforcement",
+        "source_visual_evidence": {
+          "path": "reports/graphics-equation-review-v1/p06-page0412.png",
+          "sha256": "8257db9dc0fb737f126e662ae8ce9fd8255549f2c3e7333d125a907f2aa57511"
+        },
+        "symbol": "I_g",
+        "units": "mm^4"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 14,
+              "sha256": "16eb75ca21a0ef30457a99f31af6cca2813f033518e342d2234ea79a31ee6747"
+            },
+            {
+              "line": 15,
+              "sha256": "14891fce7bceaaea27cfc87752d7aac877c1ec6e8d19ea7ec993b28b88f4ddf1"
+            }
+          ],
+          "part": 6,
+          "pdf_page": 419,
+          "raw_page": "raw/part-06/page-0419.json",
+          "raw_page_sha256": "bfb73cf7ac13d317816391e465c77848415879e7f3adf9b0be91b80313c5cd69",
+          "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+        },
+        "source_definition": "Distance from centroidal axis of gross section, neglecting reinforcement, to tension face",
+        "source_visual_evidence": {
+          "path": "reports/graphics-equation-review-v1/p06-page0419.png",
+          "sha256": "16d2a785491b28477a021356e7d33fd947ce8cac71f1a2ef24e3e579a2b82f87"
+        },
+        "symbol": "y_t",
+        "units": "mm"
+      }
+    ]
+  },
+  "transcription_status": "visual_transcription_pending_independent_review"
+}

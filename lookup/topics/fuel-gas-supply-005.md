@@ -1,0 +1,42 @@
+# fuel-gas-supply
+
+- [Metallic pipes with threads which are damaged or defective shall not be used.](../records/4e/4ea1ad943ce9a74645afdcaeb24dce78fef5a5eb15066691cf602a4d9dad79e3.json) · `bnbc:2020:p08:chapter:8:clause:8.2.4.3`
+- [Meters shall be installed in such a way that there shall be no load transfer from](../records/50/50836ef47c8451e2ecadf902a1f40dccc6ec19b8f7ecc4ef32a16c66d287ed40.json) · `bnbc:2020:p08:chapter:8:clause:8.2.14.2`
+- [No devices using or dependent upon electricity shall be used to control or ignite](../records/95/95509e88a0f44259272ddcd118e93553cfae02aaafc960a5fafde0e8befe231e.json) · `bnbc:2020:p08:chapter:8:clause:8.5.1.20`
+- [No person shall use or permit the use of a new system or an extension of an old](../records/2d/2d2555fa63a9fd47731e5eccea32333b615edfd19d43cfb38711b25386c0dd2e.json) · `bnbc:2020:p08:chapter:8:clause:8.2.9.1`
+- [No Smoking: When working on piping which contains or has contained gas,](../records/d7/d70f75039648714d7bb294f6bc7fcf398d14225bb44a3fe6d064ba1eeedb4390.json) · `bnbc:2020:p08:chapter:8:clause:8.1.3.8`
+- [Nothing herein shall prohibit the continued use of an existing gas piping system](../records/80/80685adb1f4807e3a54d98216aaa30d8b23694176f62e7f11160aa10f4fd8f17.json) · `bnbc:2020:p08:chapter:8:clause:8.2.8.1`
+- [Notification of Completion](../records/e5/e5d3c22ae3da9412aecf06b1e6f1a399b5e5903f63455b414d0d35f3955c18b6.json) · `bnbc:2020:p08:chapter:8:clause:8.1.4`
+- [Notification of Interrupted Service: It shall be the responsibility of the installing](../records/15/1502750360245a125c3bf634916aa041fa3ff374eb01b3b812d3c232d56f4339.json) · `bnbc:2020:p08:chapter:8:clause:8.1.3.2`
+- [Operation of the whole system;](../records/e5/e5f389156b96853ab9ff00ed2e6ad1c772af72219571513b396adee1ed79ac2b.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3.18`
+- [Personnel engaged and responsible for the installation of cylinders, equipment](../records/ad/ad0ca61b9ca55c9335bd36b78cec17e7bcf07bedbbbfd2ea8dba471b3fb291b9.json) · `bnbc:2020:p08:chapter:8:clause:8.3.1.1`
+- [Pipe, tubing, fittings and valves removed from any existing installation shall](../records/59/596753c05912d69a8d1a9fff18f934a3a665499c8404aff581feb073f88c6349.json) · `bnbc:2020:p08:chapter:8:clause:8.2.4.2`
+- [Piping Entrance to Buildings: When gas pipe enters a building through a wall](../records/4d/4dc311853348a52ed07f1dd17db4c059c902787cc8f9ded42d7bd08ee97449be.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5.9`
+- [Piping in Floors: Piping in solid floors, such as concrete, shall be laid in](../records/07/07adf3c53f92a7dce4ab60b2283e5c1776d9bd6a83bbf35829bdd8247e6d2dac.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5.10`
+- [Piping material shall be one of the materials listed in Table 8.8.1 conforming to](../records/d7/d742e44c78363119288e924130c99b433226f086390c0a9eed7d9179097c5b75.json) · `bnbc:2020:p08:chapter:8:clause:8.2.3.1`
+- [Piping Plan and Approval](../records/dd/ddf68c19407b0fb14be4c8e23662e6cc2346bff096fbdc4a3d3e679f6f1c3253.json) · `bnbc:2020:p08:chapter:8:clause:8.2.1`
+- [Piping Supports: Gas piping in buildings, shall be supported with pipe hooks,](../records/7c/7c6559f34ebe972e715258bb331e6017644be6dd4d941260c924f0cd36c261fd.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5.8`
+- [Piping systems covered here are limited to a maximum operating pressure of](../records/61/618d23781732f3aec78183f465366ef52774a24b472a0c4f2ad40afd1bb17d96.json) · `bnbc:2020:p08:chapter:8:clause:8.1.1.5`
+- [Piping Through Foundation Wall: Underground gas piping, when installed](../records/a1/a1e991b4166389cf2ec0fc97d8709c426c7601e78dc178cc2bf2f64a243f3662.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5.5`
+- [Piping Underground beneath Buildings: If the laying of gas piping underground](../records/f5/f5fce253b4df55ca7f53768f507be147080a477b369ac538e6365f3d3a40fa88.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5.6`
+- [Plans for installation of gas piping system and gas appliances shall be prepared](../records/de/de41856b047246692a5713877bafbd56feb4d09b97fc67d53bdd38fe7083da95.json) · `bnbc:2020:p08:chapter:8:clause:8.2.1.1`
+- [Portable Installations](../records/c7/c7eb0a2b764dbba038abce613127c8ad40ab7d6afad419837ff54731673fa23d.json) · `bnbc:2020:p08:chapter:8:clause:8.3.2.16`
+- [Precautions shall be taken that safety valve outlets do not get blocked with dust](../records/08/08b3c7a21e949a93e84d2ad1ae06676f383244d76fff7a746be3e2aab30c8796.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3.5`
+- [Pressure regulator fitted with a safety valve shall be either:](../records/fd/fd346f2ca9089d0321102e3befc671dac0b0fcd8193cb6f15b1687c113a3a63e.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3.2`
+- [Pressure Regulators](../records/88/8830cd45e7cf54060e6ae869f3489d98dbc22abfca7bb0aed49713c8b73ef138.json) · `bnbc:2020:p08:chapter:8:clause:8.2.6`
+- [Pressure regulators and other control devices shall be adequately supported.](../records/31/31c85669146842460cf3b859e1604496104560986bc27002a846b18f775f6bde.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3.16`
+- [Pressure regulators and other devices used to control the gas shall comply with](../records/e5/e5c29040df25ef6bacef6fdb535c797d68cea36fd4d6d8a5d6288192a624afd6.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3.13`
+- [Prohibited Devices: No device shall be placed inside the gas pipe or fittings that](../records/2c/2c1640bba98c37a0dc58dde65a23e60a3201b1ddafb5f58a7f40559e482bdfda.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5.16`
+- [Protection against Corrosion: Gas piping in contact with earth or other](../records/dc/dce194c0191a56b91c1ab331613109f873602842457c01419dc78f28420187c8.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5.3`
+- [Protection of Piping: Piping shall be buried to a minimum depth of 1 m covered](../records/b9/b96ad0ec82ce433fc38af29623e3d3017fbc72f44631d7d6cf9af64e8b11cfa9.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5.2`
+- [Provide Drips where Necessary: A drip shall be provided at any point in the](../records/ba/bad205103b4d9e08499e8bf4d44bd8bc38e09406fcbf279a644d89fe04318837.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5.14`
+- [Provision for Meter Location](../records/f8/f8e85f120d9b3eca40e7cbea0f533d41ac0ae31a29aedd0f65004a3584f99705.json) · `bnbc:2020:p08:chapter:8:clause:8.2.14`
+- [Purging](../records/55/55b7612bd7c4ca0c0ef98e6f42e0f7415f9dcbc0505996a699ab342a7a530a1f.json) · `bnbc:2020:p08:chapter:8:clause:8.2.11`
+- [Purging All Gas Piping: After piping has been checked, all gas piping shall be](../records/ae/aef1d29cec55b83bf47abbc69ca8b1dd7de77b09b7b5be666fad62c204676591.json) · `bnbc:2020:p08:chapter:8:clause:8.2.11.1`
+- [Related Codes and Standards](../records/f1/f1c244abfdd04bec81361772d3bc5ec3ece179cdf8178890866086fdd63654fc.json) · `bnbc:2020:p08:chapter:8:clause:8.6`
+- [Rigid metallic pipe and fittings](../records/d3/d3efc1a63730d13f9750cff0e785970ce351656d935c24865f4e85ee49e13f93.json) · `bnbc:2020:p08:chapter:8:clause:8.5.1.10`
+- [Rules for Shutting Off the Gas](../records/40/402f77bb91d5b0f4e32863f56ba5af9e0d26481d9d7e4b146466d5153c399f92.json) · `bnbc:2020:p08:chapter:8:clause:8.2.13`
+- [Rules for Turning Gas On](../records/9b/9b9386803d013234e4521c43e1a73b051bf7a28e2fb5d4f5a77bd61000f0e78a.json) · `bnbc:2020:p08:chapter:8:clause:8.2.12`
+- [Safety shutoff devices of the complete shutoff type shall be installed on](../records/58/58bceeb1ccbad2a08ba4b948a9132cffa53818e8b054fa4a626f72d339a0ddf7.json) · `bnbc:2020:p08:chapter:8:clause:8.5.1.3`
+- [Scope](../records/21/215d26f62dba7dd1d00aa9ea0fe686dc956d5a1a4612cff9c3415cc6d153c48d.json) · `bnbc:2020:p08:chapter:8:clause:8.1.1`
+- [Semi-rigid metallic tubing and metallic fittings. Aluminum-alloy tubing shall](../records/4d/4d73b995b38f9a62785b90674df0a889aed9002a853769747aa5a2c2f74a584e.json) · `bnbc:2020:p08:chapter:8:clause:8.5.1.11`

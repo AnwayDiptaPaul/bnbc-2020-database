@@ -1,0 +1,243 @@
+{
+  "bbox": [
+    268.6799,
+    142.92931,
+    449.93321,
+    155.80062
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 8,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.59:at:pdf-0185-line-0008",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.59",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.59",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 185,
+  "raw_line_sha256": "dd187d64e547c3d3f230f75b82fb6c20d67de7696754c7342f7dccf2cc28ba1b",
+  "raw_page": "raw/part-06/page-0185.json",
+  "raw_page_sha256": "c7e819106b46bff6369359d9337e8be4188c2d8c4d9aaf7cff062247403f8007",
+  "raw_text": "sx (6.2.59)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        113.20032,
+        285.38209,
+        133.11172
+      ],
+      "line": 2,
+      "text": "# +shall not exceed #+ \\'(cid:27) given by:"
+    },
+    {
+      "bbox": [
+        244.44001,
+        119.61573,
+        288.60879,
+        131.45314
+      ],
+      "line": 3,
+      "text": "h h "
+    },
+    {
+      "bbox": [
+        249.84108,
+        124.32931,
+        299.33633,
+        133.98531
+      ],
+      "line": 4,
+      "text": "x y aA"
+    },
+    {
+      "bbox": [
+        199.91879,
+        128.97573,
+        238.7861,
+        140.81314
+      ],
+      "line": 5,
+      "text": "D "
+    },
+    {
+      "bbox": [
+        206.64,
+        133.56931,
+        229.65695,
+        143.22531
+      ],
+      "line": 6,
+      "text": "cmax"
+    },
+    {
+      "bbox": [
+        263.39995,
+        138.37114,
+        269.64313,
+        150.17314
+      ],
+      "line": 7,
+      "text": "h"
+    },
+    {
+      "bbox": [
+        268.6799,
+        142.92931,
+        449.93321,
+        155.80062
+      ],
+      "line": 8,
+      "text": "sx (6.2.59)"
+    },
+    {
+      "bbox": [
+        125.99807,
+        192.16062,
+        158.27492,
+        202.72062
+      ],
+      "line": 9,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        179.99927,
+        208.48062,
+        359.36704,
+        219.04062
+      ],
+      "line": 10,
+      "text": "(cid:23)(cid:27)w 5 Deflection at level x of structure A"
+    },
+    {
+      "bbox": [
+        180.00027,
+        227.44062,
+        359.96734,
+        238.00062
+      ],
+      "line": 11,
+      "text": "(cid:23)Hw 5 Deflection at level y of structure A"
+    },
+    {
+      "bbox": [
+        180.00027,
+        246.52062,
+        369.80343,
+        257.08062
+      ],
+      "line": 12,
+      "text": "∆'w 5 Allowable story drift for structure A"
+    },
+    {
+      "bbox": [
+        180.00027,
+        251.65158,
+        484.40952,
+        261.61158
+      ],
+      "line": 13,
+      "text": "h = Height (above base) of level x to which upper connection point is"
+    },
+    {
+      "bbox": [
+        185.28022,
+        254.85294,
+        188.18421,
+        261.33294
+      ],
+      "line": 14,
+      "text": "x"
+    },
+    {
+      "bbox": [
+        199.19972,
+        264.61158,
+        238.0763,
+        274.57158
+      ],
+      "line": 15,
+      "text": "attached."
+    },
+    {
+      "bbox": [
+        179.99927,
+        283.69148,
+        484.41383,
+        293.65158
+      ],
+      "line": 16,
+      "text": "h = Height (above base) of level y to which lower connection point is"
+    },
+    {
+      "bbox": [
+        185.28022,
+        286.89294,
+        188.25536,
+        293.37294
+      ],
+      "line": 17,
+      "text": "y"
+    },
+    {
+      "bbox": [
+        199.20088,
+        296.65148,
+        238.07766,
+        306.61148
+      ],
+      "line": 18,
+      "text": "attached."
+    },
+    {
+      "bbox": [
+        180.00043,
+        315.61148,
+        444.75545,
+        325.57148
+      ],
+      "line": 19,
+      "text": "h = Story height used in the definition of the allowable drift "
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0185-l0008-7015095500df.png",
+    "pdf_page": 185,
+    "pixel_bbox": [
+      367,
+      356,
+      1506,
+      516
+    ],
+    "pixels": [
+      1139,
+      160
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "cf03fb815acbad4906df77226cf1f5bcac3fa145bc675cffa166c01503ac5155",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    118.92931,
+    501.84,
+    171.80062
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.15.4"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,1032 @@
+{
+  "bbox": [
+    126.00014,
+    435.3416,
+    479.95206,
+    445.3016
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "explicit_hash_bound_source_page_bundle_unreviewed",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "scoped_source_repair_pending_independent_review",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 20,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.3.7:at:pdf-0261-line-0020-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.3.7",
+  "official_reference_id": "bnbc:2020:p06:table:6.3.7",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 261,
+  "raw_line_sha256": "d68406c229c9f89ee1e4cca8a0fafc63da2b950735a5411e40f2fd19d1abb1d4",
+  "raw_page": "raw/part-06/page-0261.json",
+  "raw_page_sha256": "eae7ca0e50974a5a9d2ce28b3421858e1231798643f07f631b8703df6e873007",
+  "raw_text": "Table 6.3.7: Presumptive Values of Bearing Capacity for Lightly Loaded Structures*",
+  "repair_evidence": {
+    "first_reader": "Codex",
+    "independent_review": null,
+    "manifest_entry_sha256": "068f2b8bdb937e5a870b6fa468e99afe9ff0e2c2ce024434912cc06cdb118ade",
+    "method": "source_visual_transcription_or_crop_selection",
+    "source_visual_evidence": {
+      "path": "reports/relation-review-v1/part06-page0261.png",
+      "sha256": "283d7c0c3d680332ccee8f4eddd1f9c5d8a98c83a399ae9c6789e085d64af4ce"
+    }
+  },
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p0261-l0020-04238a72fd90.png",
+    "pdf_page": 261,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "938a9a03b9abe3ac46abea6068ec4147afc31f3faae60ab83436a3d5dc212321",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612,
+    792
+  ],
+  "source_segments": [
+    {
+      "pdf_page": 261,
+      "raw_page": "raw/part-06/page-0261.json",
+      "raw_page_sha256": "eae7ca0e50974a5a9d2ce28b3421858e1231798643f07f631b8703df6e873007",
+      "scope": "full source page retaining all table continuation rows, units, notes and adjacent applicability context; engineering review pending",
+      "source_crop": {
+        "path": "assets/p06/table-p0261-l0020-04238a72fd90-segment-01.png",
+        "pdf_page": 261,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "938a9a03b9abe3ac46abea6068ec4147afc31f3faae60ab83436a3d5dc212321",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "source_visual_evidence": {
+        "path": "reports/relation-review-v1/part06-page0261.png",
+        "sha256": "283d7c0c3d680332ccee8f4eddd1f9c5d8a98c83a399ae9c6789e085d64af4ce"
+      }
+    },
+    {
+      "pdf_page": 262,
+      "raw_page": "raw/part-06/page-0262.json",
+      "raw_page_sha256": "3ee4fe2ec63da6ed943423d5ec89330fab7cf724efc8a3f2f728ca3e359c2fcf",
+      "scope": "full source page retaining all table continuation rows, units, notes and adjacent applicability context; engineering review pending",
+      "source_crop": {
+        "path": "assets/p06/table-p0261-l0020-04238a72fd90-segment-02.png",
+        "pdf_page": 262,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "c2f757813a1ae77329f9694dd865ef5ca9b120838a63d278fd701f3dc96e9d05",
+        "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "source_visual_evidence": {
+        "path": "reports/relation-review-v1/part06-page0262.png",
+        "sha256": "7529151f02be673a24f882e010a6ca1ff0a18a7288b53e65d15bf2be5f775aac"
+      }
+    }
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:3:clause:3.9.3.2"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        126.00014,
+        435.3416,
+        149.97809,
+        445.3016
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.2844,
+        435.3416,
+        175.15536,
+        445.3016
+      ],
+      "text": "6.3.7:"
+    },
+    {
+      "bbox": [
+        177.48513,
+        435.3416,
+        230.26033,
+        445.3016
+      ],
+      "text": "Presumptive"
+    },
+    {
+      "bbox": [
+        232.56664,
+        435.3416,
+        260.91801,
+        445.3016
+      ],
+      "text": "Values"
+    },
+    {
+      "bbox": [
+        263.17113,
+        435.3416,
+        271.40164,
+        445.3016
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        273.73141,
+        435.3416,
+        307.02627,
+        445.3016
+      ],
+      "text": "Bearing"
+    },
+    {
+      "bbox": [
+        309.37591,
+        435.3416,
+        346.9874,
+        445.3016
+      ],
+      "text": "Capacity"
+    },
+    {
+      "bbox": [
+        349.33723,
+        435.3416,
+        361.91162,
+        445.3016
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        364.21793,
+        435.3416,
+        394.62886,
+        445.3016
+      ],
+      "text": "Lightly"
+    },
+    {
+      "bbox": [
+        396.97879,
+        435.3416,
+        428.66654,
+        445.3016
+      ],
+      "text": "Loaded"
+    },
+    {
+      "bbox": [
+        431.05979,
+        435.3416,
+        479.95206,
+        445.3016
+      ],
+      "text": "Structures*"
+    },
+    {
+      "bbox": [
+        132.60057,
+        463.5416,
+        148.68866,
+        473.5016
+      ],
+      "text": "Soil"
+    },
+    {
+      "bbox": [
+        242.7599,
+        463.5415,
+        258.84739,
+        473.5015
+      ],
+      "text": "Soil"
+    },
+    {
+      "bbox": [
+        261.3675,
+        463.5415,
+        310.70293,
+        473.5015
+      ],
+      "text": "Description"
+    },
+    {
+      "bbox": [
+        414.484,
+        463.5415,
+        432.81818,
+        473.5015
+      ],
+      "text": "Safe"
+    },
+    {
+      "bbox": [
+        435.36464,
+        463.5415,
+        469.25946,
+        473.5015
+      ],
+      "text": "Bearing"
+    },
+    {
+      "bbox": [
+        129.84082,
+        479.5016,
+        151.41597,
+        489.4616
+      ],
+      "text": "Type"
+    },
+    {
+      "bbox": [
+        411.84503,
+        479.5015,
+        452.73497,
+        489.4615
+      ],
+      "text": "Capacity,"
+    },
+    {
+      "bbox": [
+        455.28981,
+        479.5015,
+        471.78074,
+        489.4615
+      ],
+      "text": "kPa"
+    },
+    {
+      "bbox": [
+        137.7599,
+        502.12273,
+        142.69151,
+        512.00473
+      ],
+      "text": "1"
+    },
+    {
+      "bbox": [
+        158.75942,
+        502.12273,
+        175.30123,
+        512.00473
+      ],
+      "text": "Soft"
+    },
+    {
+      "bbox": [
+        177.83919,
+        502.12273,
+        198.97047,
+        512.00473
+      ],
+      "text": "Rock"
+    },
+    {
+      "bbox": [
+        201.47879,
+        502.12273,
+        209.80316,
+        512.00473
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        212.39852,
+        502.12273,
+        234.4175,
+        512.00473
+      ],
+      "text": "Shale"
+    },
+    {
+      "bbox": [
+        434.98709,
+        502.12273,
+        449.99855,
+        512.00473
+      ],
+      "text": "440"
+    },
+    {
+      "bbox": [
+        137.7599,
+        524.08273,
+        142.69151,
+        533.96473
+      ],
+      "text": "2"
+    },
+    {
+      "bbox": [
+        158.75942,
+        524.08273,
+        188.34472,
+        533.96473
+      ],
+      "text": "Gravel,"
+    },
+    {
+      "bbox": [
+        190.91892,
+        524.08273,
+        214.32706,
+        533.96473
+      ],
+      "text": "sandy"
+    },
+    {
+      "bbox": [
+        216.71532,
+        524.08273,
+        244.14062,
+        533.96473
+      ],
+      "text": "gravel,"
+    },
+    {
+      "bbox": [
+        246.71473,
+        524.08273,
+        263.88303,
+        533.96473
+      ],
+      "text": "silty"
+    },
+    {
+      "bbox": [
+        266.39126,
+        524.08273,
+        289.79941,
+        533.96473
+      ],
+      "text": "sandy"
+    },
+    {
+      "bbox": [
+        292.30763,
+        524.08273,
+        320.0092,
+        533.96473
+      ],
+      "text": "gravel;"
+    },
+    {
+      "bbox": [
+        322.54727,
+        524.08273,
+        340.31865,
+        533.96473
+      ],
+      "text": "very"
+    },
+    {
+      "bbox": [
+        342.7069,
+        524.08273,
+        365.44224,
+        533.96473
+      ],
+      "text": "dense"
+    },
+    {
+      "bbox": [
+        368.02284,
+        524.08273,
+        382.43431,
+        533.96473
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        158.75893,
+        540.04273,
+        178.00313,
+        549.92473
+      ],
+      "text": "offer"
+    },
+    {
+      "bbox": [
+        180.59849,
+        540.04273,
+        198.36986,
+        549.92473
+      ],
+      "text": "high"
+    },
+    {
+      "bbox": [
+        200.87819,
+        540.04273,
+        240.17051,
+        549.92473
+      ],
+      "text": "resistance"
+    },
+    {
+      "bbox": [
+        242.7512,
+        540.04273,
+        250.44275,
+        549.92473
+      ],
+      "text": "to"
+    },
+    {
+      "bbox": [
+        253.06616,
+        540.04273,
+        298.08198,
+        549.92473
+      ],
+      "text": "penetration"
+    },
+    {
+      "bbox": [
+        300.59021,
+        540.04273,
+        326.64152,
+        549.92473
+      ],
+      "text": "during"
+    },
+    {
+      "bbox": [
+        329.14974,
+        540.04273,
+        372.48059,
+        549.92473
+      ],
+      "text": "excavation"
+    },
+    {
+      "bbox": [
+        374.98882,
+        540.04273,
+        392.72735,
+        549.92473
+      ],
+      "text": "(soil"
+    },
+    {
+      "bbox": [
+        430.06746,
+        537.04273,
+        455.03822,
+        549.92473
+      ],
+      "text": "400**"
+    },
+    {
+      "bbox": [
+        158.75893,
+        556.12273,
+        177.45755,
+        566.00473
+      ],
+      "text": "shall"
+    },
+    {
+      "bbox": [
+        179.99541,
+        556.12273,
+        209.45424,
+        566.00473
+      ],
+      "text": "include"
+    },
+    {
+      "bbox": [
+        212.03484,
+        556.12273,
+        224.09398,
+        566.00473
+      ],
+      "text": "the"
+    },
+    {
+      "bbox": [
+        226.79454,
+        556.12273,
+        253.91092,
+        566.00473
+      ],
+      "text": "groups"
+    },
+    {
+      "bbox": [
+        256.43083,
+        556.12273,
+        275.57629,
+        566.00473
+      ],
+      "text": "GW,"
+    },
+    {
+      "bbox": [
+        278.15039,
+        556.12273,
+        293.45596,
+        566.00473
+      ],
+      "text": "GP,"
+    },
+    {
+      "bbox": [
+        296.03016,
+        556.12273,
+        314.57575,
+        566.00473
+      ],
+      "text": "GM,"
+    },
+    {
+      "bbox": [
+        317.14976,
+        556.12273,
+        334.23404,
+        566.00473
+      ],
+      "text": "GC)"
+    },
+    {
+      "bbox": [
+        137.7589,
+        578.08273,
+        142.69051,
+        587.96473
+      ],
+      "text": "3"
+    },
+    {
+      "bbox": [
+        158.75846,
+        578.08273,
+        178.56985,
+        587.96473
+      ],
+      "text": "Sand"
+    },
+    {
+      "bbox": [
+        181.19805,
+        578.08273,
+        205.00216,
+        587.96473
+      ],
+      "text": "(other"
+    },
+    {
+      "bbox": [
+        207.59762,
+        578.08273,
+        224.76893,
+        587.96473
+      ],
+      "text": "than"
+    },
+    {
+      "bbox": [
+        227.27726,
+        578.08273,
+        242.69631,
+        587.96473
+      ],
+      "text": "fine"
+    },
+    {
+      "bbox": [
+        245.27689,
+        578.08273,
+        269.45917,
+        587.96473
+      ],
+      "text": "sand),"
+    },
+    {
+      "bbox": [
+        272.03328,
+        578.08273,
+        304.80461,
+        587.96473
+      ],
+      "text": "gravelly"
+    },
+    {
+      "bbox": [
+        307.31283,
+        578.08273,
+        328.1352,
+        587.96473
+      ],
+      "text": "sand,"
+    },
+    {
+      "bbox": [
+        330.7093,
+        578.08273,
+        347.8776,
+        587.96473
+      ],
+      "text": "silty"
+    },
+    {
+      "bbox": [
+        350.38593,
+        578.08273,
+        371.3644,
+        587.96473
+      ],
+      "text": "sand;"
+    },
+    {
+      "bbox": [
+        373.90237,
+        578.08273,
+        387.35388,
+        587.96473
+      ],
+      "text": "dry"
+    },
+    {
+      "bbox": [
+        430.06646,
+        583.12273,
+        455.03723,
+        596.00473
+      ],
+      "text": "200**"
+    },
+    {
+      "bbox": [
+        158.75793,
+        594.04273,
+        176.49647,
+        603.92473
+      ],
+      "text": "(soil"
+    },
+    {
+      "bbox": [
+        179.03434,
+        594.04273,
+        197.73283,
+        603.92473
+      ],
+      "text": "shall"
+    },
+    {
+      "bbox": [
+        202.7907,
+        594.04273,
+        232.24954,
+        603.92473
+      ],
+      "text": "include"
+    },
+    {
+      "bbox": [
+        234.83023,
+        594.04273,
+        246.88928,
+        603.92473
+      ],
+      "text": "the"
+    },
+    {
+      "bbox": [
+        249.58984,
+        594.04273,
+        276.70632,
+        603.92473
+      ],
+      "text": "groups"
+    },
+    {
+      "bbox": [
+        279.34629,
+        594.04273,
+        296.81174,
+        603.92473
+      ],
+      "text": "SW,"
+    },
+    {
+      "bbox": [
+        299.38594,
+        594.04273,
+        313.01159,
+        603.92473
+      ],
+      "text": "SP,"
+    },
+    {
+      "bbox": [
+        315.5858,
+        594.04273,
+        332.45118,
+        603.92473
+      ],
+      "text": "SM,"
+    },
+    {
+      "bbox": [
+        335.02538,
+        594.04273,
+        350.42965,
+        603.92473
+      ],
+      "text": "SC)"
+    },
+    {
+      "bbox": [
+        137.7579,
+        616.12273,
+        142.68952,
+        626.00473
+      ],
+      "text": "4"
+    },
+    {
+      "bbox": [
+        158.75746,
+        616.12273,
+        175.73651,
+        626.00473
+      ],
+      "text": "Fine"
+    },
+    {
+      "bbox": [
+        177.95719,
+        616.12273,
+        198.21883,
+        626.00473
+      ],
+      "text": "sand;"
+    },
+    {
+      "bbox": [
+        200.39677,
+        616.12273,
+        220.61579,
+        626.00473
+      ],
+      "text": "loose"
+    },
+    {
+      "bbox": [
+        222.83636,
+        616.12273,
+        230.50995,
+        626.00473
+      ],
+      "text": "&"
+    },
+    {
+      "bbox": [
+        232.67623,
+        616.12273,
+        245.64764,
+        626.00473
+      ],
+      "text": "dry"
+    },
+    {
+      "bbox": [
+        249.95575,
+        616.12273,
+        266.97755,
+        626.00473
+      ],
+      "text": "(soil"
+    },
+    {
+      "bbox": [
+        269.1555,
+        616.12273,
+        287.13726,
+        626.00473
+      ],
+      "text": "shall"
+    },
+    {
+      "bbox": [
+        289.31521,
+        616.12273,
+        317.45405,
+        626.00473
+      ],
+      "text": "include"
+    },
+    {
+      "bbox": [
+        319.67473,
+        616.12273,
+        331.37386,
+        626.00473
+      ],
+      "text": "the"
+    },
+    {
+      "bbox": [
+        333.59443,
+        616.12273,
+        359.75064,
+        626.00473
+      ],
+      "text": "groups"
+    },
+    {
+      "bbox": [
+        361.91382,
+        616.12273,
+        378.89928,
+        626.00473
+      ],
+      "text": "SW,"
+    },
+    {
+      "bbox": [
+        381.11345,
+        616.12273,
+        395.07765,
+        626.00473
+      ],
+      "text": "SP)"
+    },
+    {
+      "bbox": [
+        430.0798,
+        613.12273,
+        455.05056,
+        626.00473
+      ],
+      "text": "100**"
+    }
+  ],
+  "text_offset": 0,
+  "transcription": {
+    "caption": "Table 6.3.7: Presumptive Values of Bearing Capacity for Lightly Loaded Structures*",
+    "conditions_status": "not independently adjudicated; retain complete source context and distinguish preliminary design, groundwater qualification and wind/earthquake provisions",
+    "footnote_links": {
+      "caption": [
+        "*"
+      ],
+      "rows_2_3_4_capacity_cells": [
+        "**"
+      ]
+    },
+    "headers": [
+      "Soil Type",
+      "Soil Description",
+      "Safe Bearing Capacity, kPa"
+    ],
+    "notes": [
+      "* Two stories or less (Occupancy category A, B, C and D)",
+      "** 50% of these values shall be used where water table is above the base, or below it within a distance equal to the least dimension of foundation"
+    ],
+    "row_pdf_pages": [
+      261,
+      261,
+      261,
+      261,
+      262,
+      262,
+      262,
+      262,
+      262,
+      262
+    ],
+    "rows": [
+      [
+        "1",
+        "Soft Rock or Shale",
+        "440"
+      ],
+      [
+        "2",
+        "Gravel, sandy gravel, silty sandy gravel; very dense and offer high resistance to penetration during excavation (soil shall include the groups GW, GP, GM, GC)",
+        "400**"
+      ],
+      [
+        "3",
+        "Sand (other than fine sand), gravelly sand, silty sand; dry (soil shall include the groups SW, SP, SM, SC)",
+        "200**"
+      ],
+      [
+        "4",
+        "Fine sand; loose & dry (soil shall include the groups SW, SP)",
+        "100**"
+      ],
+      [
+        "5",
+        "Silt, clayey silt, clayey sand; dry lumps which can be easily crushed by finger (soil shall include the groups ML, SC & MH)",
+        "150"
+      ],
+      [
+        "6",
+        "Clay, sandy clay; can be indented with strong thumb pressure (soil shall include the groups CL & CH)",
+        "150"
+      ],
+      [
+        "7",
+        "Soft clay; can be indented with modest thumb pressure (soil shall include the groups CL & CH)",
+        "100"
+      ],
+      [
+        "8",
+        "Very soft clay; can be penetrated several centimeters with thumb pressure (soil shall include the groups CL & CH)",
+        "50"
+      ],
+      [
+        "9",
+        "Organic clay & Peat (soil shall include the groups OH, OL, Pt)",
+        "To be determined after investigation."
+      ],
+      [
+        "10",
+        "Fills",
+        "To be determined after investigation."
+      ]
+    ],
+    "scope": "ten rows and both footnotes read visually on PDF261-262; strings and footnote markers retained; no interpolation or calculation approval",
+    "source_context_records": [
+      "bnbc:2020:p06:chapter:3:clause:3.9.3.1",
+      "bnbc:2020:p06:chapter:3:clause:3.9.3.2"
+    ],
+    "units": {
+      "safe_bearing_capacity": "kPa"
+    }
+  },
+  "transcription_status": "visual_transcription_pending_independent_review",
+  "units": null
+}

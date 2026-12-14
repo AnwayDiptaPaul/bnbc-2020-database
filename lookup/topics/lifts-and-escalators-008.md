@@ -1,0 +1,42 @@
+# lifts-and-escalators
+
+- [The deflection of the overhead beams under the minimum static load calculated](../records/38/38c72cdf957740d6cda6ff0c086eb2df0886cef729af85601146c9e798260467.json) · `bnbc:2020:p08:chapter:4:clause:4.3.5.4`
+- [The dimensions of the car platform shall be such that the car will not exceed its](../records/8a/8a5b01ddc80412cf9e6dd2fe6127c8f5a8382a7336fc7324d3156ae818febd7a.json) · `bnbc:2020:p08:chapter:4:clause:4.3.2.2`
+- [The efficiency and effectiveness of the elevator equipment and controls that are](../records/63/63c827842400a20899a8969193747b775d20b109d2eaaf6acccb03cb31076bb4.json) · `bnbc:2020:p09:chapter:2:clause:2.1.2.12`
+- [The equivalent dead loads imposed upon the building by the lift installations](../records/d0/d0b5cc2a43d6b544b84a9166569ab18e17620d8b5efb1e8bed44fb24344a24d6.json) · `bnbc:2020:p08:chapter:4:clause:4.3.5.8`
+- [The escalator shall have provision to run in both upward and downward](../records/d8/d8471db83cd684cf9287ce9e8ff7ba74839f461caddd75f1ad9008183f8e02c7.json) · `bnbc:2020:p08:chapter:4:clause:4.4.1.4`
+- [The floor shall be a smooth nonslip surface. If carpeting is used, it shall be](../records/36/36727f3cb33d3ea311d4d1127dec2e655982b86e938f96a636a48d1ab0fc69b5.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.5`
+- [The height of the machine room shall not be less than 2.30 m throughout under](../records/a9/a99e860fd0c1e2e720c037f3b30236e817cc322361c6fec76f195757691a7c16.json) · `bnbc:2020:p08:chapter:4:clause:4.2.8.3`
+- [The horizontal distance between the centre lines of two handrails shall not](../records/a5/a51439bb2aeb2949405c4a53c5dbf52fbc2aa38c18799d1670dcbebbfa03f49e.json) · `bnbc:2020:p08:chapter:4:clause:4.5.3.4`
+- [The inside surfaces of the lift well enclosures facing any car entrance shall](../records/68/68108afbaf3d4d158002972894414002d8ed9cec27fea1dd8cc6bc0e0a75faa2.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.29`
+- [The lift car and its counterweight shall travel in juxtaposition to each other.](../records/7e/7ec11bff0f4942146de03e6f39a3f03f63864203951717090a4da89a3db4132d.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.25`
+- [The lift car doors, shall be power operated horizontally sliding type (non-](../records/b2/b2f1f1ad4cd7cc73ad980863219c88ff90230193ab36851c1a6c7b6c7d5a934a.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.8`
+- [The lift car shall be provided with a self-leveling feature that will automatically](../records/bc/bc3fd50e94deb5ad63903b9f00b50f036c2571bb8ea6bb843d599e3fd1a60bc9.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.13`
+- [The lift machine room shall only be used for housing lift machinery, controller](../records/53/5354217906fe3bc89562cddce7449951aeec0e4f1c84e6fc1551917982026ecb.json) · `bnbc:2020:p08:chapter:4:clause:4.2.8.1`
+- [The lift well shall not form part of the ventilation system of the building.](../records/98/9803f316fe75683f0921f60b68ede9ee537476af8265c2d3fe9dd524b8db2fa4.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.21`
+- [The lift, escalator or moving walk shall be inspected periodically to ensure](../records/96/96efdd350e52f2aef09ff04602188d4abbcf5857035172e55787399e1fefc1a4.json) · `bnbc:2020:p08:chapter:4:clause:4.7.6`
+- [The lift, escalator or moving walk shall receive regular cleaning and lubrication](../records/a2/a260463efa30e37d9e977543734d87594dbb6d4cec25daddc25c4c370ac9a164.json) · `bnbc:2020:p08:chapter:4:clause:4.8.2`
+- [The lifts shall be easily accessible from all entrances to the building. For](../records/c2/c22e260d0498fcab5e7403ed333715af5b1b52383385169f6b7ed7c8a8ef0087.json) · `bnbc:2020:p08:chapter:4:clause:4.3.3.2`
+- [The machine room shall be adequately sized and shall have sufficient floor area](../records/56/56c794ddee2fc9f7a26400f5d953d2c093972bf47835f14f14666fbade1f7ee8.json) · `bnbc:2020:p08:chapter:4:clause:4.2.8.4`
+- [The machine room shall, as far as practicable, be placed immediately above the](../records/5a/5ab61f1396dfe44bfaf7c46b1d9df845e61f661ded012ae61ef81267c164289a.json) · `bnbc:2020:p08:chapter:4:clause:4.3.4.1`
+- [The minimum stroke of oil buffers shall be such that the car or the](../records/a6/a66543c9c6f9c201bd38ffa866632314f4ad55db8d6336939e9532bca50d546b.json) · `bnbc:2020:p08:chapter:4:clause:4.2.7.2`
+- [The number of lifts, car capacity and speed of the lift shall be selected to have](../records/65/6509ac3ff202c1cb9c8a213e06092c2d2b2c2e56219273805f880bff96c1e747.json) · `bnbc:2020:p08:chapter:4:clause:4.3.1.1`
+- [The operating speeds of moving walk at different inclinations and different](../records/b0/b0acbbab83b3fb1ef592a92f746a299cffb3142e2cea875e8596320af29634df.json) · `bnbc:2020:p08:chapter:4:clause:4.5.1.2`
+- [The owner shall be responsible for the safe operation and maintenance of each](../records/f9/f9539776f754b420a258e4752092714650f11205037ca6e98cf71f3db719b84b.json) · `bnbc:2020:p08:chapter:4:clause:4.8.1`
+- [The passenger handling capacity (H) of a lift system for different occupancies in](../records/1c/1c38d37456d5c95957d1deb7fd7e713bc5aefe4f88a83e260498cd6cb579e16b.json) · `bnbc:2020:p08:chapter:4:clause:4.3.1.3`
+- [The provisions of this Chapter shall apply to the erection, installation, alteration,](../records/77/77f05a041863cbedfe20b097c666cfed0f6bd165711c5e5ac89e32f8ab88be2f.json) · `bnbc:2020:p08:chapter:4:clause:4.1.2.1`
+- [The roof of the machine room shall be strong enough to take up the pulley](../records/7b/7b6f01348d7fd5071fc97d8d0cb5b73cefd7ce5906dd3a832e3919c072d9a000.json) · `bnbc:2020:p08:chapter:4:clause:4.3.5.7`
+- [The room shall be kept closed, except to those who are concerned with the](../records/bd/bd947db4b024866e358fe65554fa4e0a5ef59a9216ec5f4b56d9bc97ea0841c9.json) · `bnbc:2020:p08:chapter:4:clause:4.2.8.5`
+- [The space at secondary level in which the overhead pulleys, overspeed](../records/cf/cf1f85153d862e5422f509a8ce927c29eedd12f945760ff1eaf26a3e4f4a3c41.json) · `bnbc:2020:p08:chapter:4:clause:4.2.8.10`
+- [The speed of the escalator, measured along the incline shall not be more than](../records/5c/5ca6243ab82e9c3627b9768fe9ab8fc66198e67c7c48b0526f5279543548108a.json) · `bnbc:2020:p08:chapter:4:clause:4.4.2.2`
+- [The total load on overhead beams and their supporting structural members shall](../records/45/45ab414c65f3307c5c2f745d6f15a4e75c62a3ff5f76b67ab94e961ab9aee372.json) · `bnbc:2020:p08:chapter:4:clause:4.3.5.3`
+- [The tread surface of the tread way shall be slotted in a direction parallel to the](../records/c6/c65c52ce50b300285607699dc789d16659085ce4ff6e34ec3783619cab7991a5.json) · `bnbc:2020:p08:chapter:4:clause:4.5.4.1`
+- [There shall be comb plates at the entrance and exit of each moving walk. The](../records/4b/4b5bf866f0da6cdeaa2ae7a8d4ebc4147c6af145cd418c0a6d13af3f3d2cfe63.json) · `bnbc:2020:p08:chapter:4:clause:4.5.6.1`
+- [There shall be no opening in the lift well enclosure for access to the lift well](../records/4c/4c1270daebf6029c7e2c820b50abece55fa42d9351b973de9e29f86e00b7d5bb.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.28`
+- [There shall be provisions for elastic isolators between metal parts to ensure low](../records/13/13ecfd8fc8d960beb3b25de52a8f2644bbdf1a7c8b29fa9cf792eb58907a83df.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.3`
+- [Top car clearance, Goods lift](../records/f5/f5de212a0f11343820d26f12c03fd571e8b8d311d6c38260f3cf1b2835d84dd8.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.38`
+- [Top car clearance, passenger and service lift](../records/21/21be9dc071dcb8f2113d46394b969fb6702ff6fe37fb05fd213fb3621f567dad.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.34`
+- [Top counterweight clearance, goods lift](../records/e5/e5eb18a5c6fb9dfefd9ec529cc4faac9259bb8a8f6bf40f3895a7e09951bf6f5.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.40`
+- [Top Counterweight Clearances, passenger and service lift](../records/d8/d82f3d54411158f3737a26e6f93781626d618e21b7b7594ec9be18c653ad9f7b.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.37`
+- [Top surfaces of vertically formed lifts shall be generally level.](../records/ee/ee8bcf5e35be2969c529c8be53595c72b698e0b2422e34bb5ed29da40de2d5a5.json) · `bnbc:2020:p06:chapter:5:clause:5.10.6`
+- [Totally enclosed wells](../records/d4/d4dfc7bf0e13f6202111bbb3acbca6f5721c2a6b655591690e0c741078494484.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.26`

@@ -1,0 +1,56 @@
+{
+  "label": "Table 6.6.3",
+  "pdf_page": 435,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/09/p0435.webp",
+  "continuation_page": 436,
+  "columns": [
+    "fy MPa",
+    "no drop exterior no edge beam",
+    "no drop exterior with edge beam",
+    "no drop interior",
+    "drop exterior no edge beam",
+    "drop exterior with edge beam",
+    "drop interior"
+  ],
+  "denominators_of_long_clear_span": [
+    [
+      280,
+      33,
+      36,
+      36,
+      36,
+      40,
+      40
+    ],
+    [
+      420,
+      30,
+      33,
+      33,
+      33,
+      36,
+      36
+    ],
+    [
+      520,
+      28,
+      31,
+      31,
+      31,
+      34,
+      34
+    ]
+  ],
+  "notes": [
+    "Long clear span is face-to-face of supports in slabs without beams or face-to-face of beams or other supports in other cases.",
+    "Linearly interpolate minimum thickness for intermediate fy. Drop panels must comply with §6.5.2.5.",
+    "The qualifying exterior edge beam has alpha_f ≥0.8. See §6.2.5.3.2 for the span ratio and absolute 125 mm and 100 mm minima."
+  ],
+  "reconciled_grid": "layout/09/p0435-grid-01.json",
+  "additional_reconciled_grids": [
+    "layout/09/p0436-grid-01.json"
+  ],
+  "grid_review": "The first extracted grid corrupts the symbolic numerator and omits the final 520 MPa row. The second is a footnote fragment on the continuation page with corrupted span and edge-beam symbols. The corrected dataset restores all six subdivisions, three yield strengths and four complete notes.",
+  "verification": "Read every denominator, merged header and both printed pages, including the exact edge-beam inequality."
+}

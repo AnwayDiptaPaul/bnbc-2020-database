@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    125.9999,
+    573.5815,
+    485.92214,
+    583.5415
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 19,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.11.6:at:pdf-1048-line-0019-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.11.6",
+  "official_reference_id": "bnbc:2020:p06:figure:6.11.6",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1048,
+  "raw_line_sha256": "05931150652a2105935be60aebb6175e591e1c04e8d1c6c0fa6a847d4de7c817",
+  "raw_page": "raw/part-06/page-1048.json",
+  "raw_page_sha256": "91b7c9f85805f9b89518e32827cfa843d6a8cf6b5ae8772b299137a3dad8c6d1",
+  "raw_text": "Figure 6.11.6 Plan and elevation of a typical nailed laminated timber beam (all",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1048-l0019-5a5e1de7933e.png",
+    "pdf_page": 1048,
+    "pixel_bbox": [
+      377,
+      1106,
+      1458,
+      1751
+    ],
+    "pixels": [
+      1081,
+      645
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "88a1cf0dafa82ee452af5423904b88dcd9a459642e8a912ec815c8913c4d1d7e",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    125.9999,
+    368.76,
+    486.0,
+    583.5415
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:11:clause:11.8.2.3"
+  ],
+  "text_offset": 0
+}

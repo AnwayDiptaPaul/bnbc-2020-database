@@ -1,0 +1,42 @@
+# signs-and-outdoor-displays
+
+- [Projection Over Public Property](../records/97/9714b5bb257b5660b2fe1d48362e61580fc3ec26f57de65c24e0277be62c58fb.json) · `bnbc:2020:p10:chapter:1:clause:1.9`
+- [Purpose and Scope](../records/8d/8d03b72f581b5cddf4522142c23bcd46f11bc70f17ee0d975db53afc80ccc9b7.json) · `bnbc:2020:p10:chapter:1:clause:1.1`
+- [Related Appendix](../records/6d/6d60908422ca9f61464397442ba1579429160ce04c53c6fa6643c3fa68db84cf.json) · `bnbc:2020:p10:chapter:1:clause:1.11`
+- [Requirement of Permit](../records/25/253fdbec12be79239d7b02e3f1f3e573590933b727554c0e72a8e519ac25b9a3.json) · `bnbc:2020:p10:chapter:1:clause:1.4.1`
+- [Responsibility of the Owner](../records/82/8294bedaa0752498cbb63920efc53436a46f341d22b8a745bb5f2570b07e17e6.json) · `bnbc:2020:p10:chapter:1:clause:1.5.1`
+- [Restricted Sign Zone](../records/02/02b966efe697b03c6286b55fc44c227ef4be707e7c6c1fa99ed64ea64741d5fb.json) · `bnbc:2020:p10:chapter:1:clause:1.6.1`
+- [Restrictions](../records/29/29e5dad0c147468e415c1e2b154e408280b119907b8e022a00517d7cb4dc5e86.json) · `bnbc:2020:p10:chapter:1:clause:1.6`
+- [Roof Signs](../records/ba/bacf2f3d1f77aeefba2d62971e890e05c66be949bde91ea076f49c159881adb1.json) · `bnbc:2020:p10:chapter:3:clause:3.3`
+- [Sanction or Refusal of Permit](../records/59/59412b461e75390ea453e15edb4257357df53331a26402d80cfed2028194ca27.json) · `bnbc:2020:p10:chapter:1:clause:1.4.5`
+- [Servicing Devices](../records/ef/ef9cd858179558f10a32026391ede948a1077b05248959f003ccca8dd56e877a.json) · `bnbc:2020:p10:chapter:2:clause:2.4`
+- [Signs and sign structures shall project neither into public property nor into roads](../records/14/1475b4b33c1f40e38b00f33fc5dbf2ec6e092d21dcfee0772f6a99e97d9382be.json) · `bnbc:2020:p10:chapter:1:clause:1.9.2`
+- [Signs on Highways and Roads](../records/a2/a217f6349973e73642e2356a5d3ed273c5b4947e6fd1e3dc6b83e06a08dc1b4f.json) · `bnbc:2020:p10:chapter:1:clause:1.6.3`
+- [Signs on Highways and Roads (a) · (a) No sign shall obscure or otherwise hinder interpretation of official traffic signs.](../records/50/503c467742d4ce6fbc3d9d2977439ffcd11d58501270111bcbca4fcd9bfb343c.json) · `bnbc:2020:p10:chapter:1:clause:1.6.3:marker:a:pdf-0013-line-0019`
+- [Signs on Highways and Roads (b) · (b) Signs on the sides of over-bridges or flyovers across the carriageway shall not](../records/03/031b98f07dba7be50d6d78754658ca20e9a0d76693c7dc9f7b36aa9eb7c4b942.json) · `bnbc:2020:p10:chapter:1:clause:1.6.3:marker:b:pdf-0013-line-0020`
+- [Signs on Highways and Roads (c) · (c) No sign shall be erected within the right of way of the road nor within 10 m of](../records/60/60d28c7c030323db5b500523ff869eb890fbf9719fc2e5c78de19ba3331ba891.json) · `bnbc:2020:p10:chapter:1:clause:1.6.3:marker:c:pdf-0013-line-0022`
+- [Signs on Highways and Roads (d) · (d) No sign shall be erected in such manner or at such places as to obstruct or](../records/84/84ac72fbef1c7e26d536a67c7c5bdc28b037be221fd08ad53be9a1f6d3d7c734.json) · `bnbc:2020:p10:chapter:1:clause:1.6.3:marker:d:pdf-0013-line-0027`
+- [Signs on Highways and Roads (e) · (e) No sign shall be erected within 100 m of a bridge, railway level crossing or road](../records/01/01e314723bb4b763ec40ead4f853e068a3a14b54a5ba83dcd7e4c1620e3be4db.json) · `bnbc:2020:p10:chapter:1:clause:1.6.3:marker:e:pdf-0013-line-0029`
+- [Signs on Highways and Roads (f) · (f) No sign shall be erected in such a way as to hinder visibility at pedestrian](../records/f2/f2bbf5747e23dcef58930df5523e5d590de0deb3bada617845289fb011707664.json) · `bnbc:2020:p10:chapter:1:clause:1.6.3:marker:f:pdf-0013-line-0031`
+- [Size](../records/e9/e90419b6b5f7cd70df1d78a63e323b47d2d0e98c1a10bb92174f0a20a71f6057.json) · `bnbc:2020:p10:chapter:3:clause:3.6.3`
+- [Size](../records/cc/cc2c065d166672fc855e005f6c37fc4c1829f9b72fe5d36ab804bd0c6558c015.json) · `bnbc:2020:p10:chapter:3:clause:3.7.2`
+- [Size](../records/a5/a5be405d1dfdf05531ba81d6feb23e37f652c31424de0532c9ae30ce596a3cca.json) · `bnbc:2020:p10:chapter:3:clause:3.9.1`
+- [Small towns](../records/5a/5a49b41b22c61c06ad364783bd810aee387a28b9c0e48d55e2229a677b5468a3.json) · `bnbc:2020:p10:chapter:3:clause:3.10.2.1`
+- [Support](../records/6c/6cc189280068171ec33bb441c97b87e69e5d0ccb0af21af95bad67e449271207.json) · `bnbc:2020:p10:chapter:3:clause:3.9.3`
+- [Temporary Signs](../records/f5/f5053c6fc95b2182369536dddc8e05987a1d3e5f73f09edce15c34e1bb2ffd05.json) · `bnbc:2020:p10:chapter:3:clause:3.9`
+- [Temporary Signs: Temporary signs of the following character shall not require a](../records/8b/8b1ad851f23b2e83ccf00a961d45ee81e48be0f090a1d6873c8850b7e899c3b7.json) · `bnbc:2020:p10:chapter:1:clause:1.4.2.3`
+- [Temporary Signs: Temporary signs of the following character shall not require a (a) · (a) Construction site signs displaying the owner or builder's identity or the project](../records/90/907cb84e7c0fb36b3b7305b72f4a015a9e73f2102654ee9895ee2dfa72e06082.json) · `bnbc:2020:p10:chapter:1:clause:1.4.2.3:marker:a:pdf-0008-line-0015`
+- [Temporary Signs: Temporary signs of the following character shall not require a (b) · (b) Special and decorative displays used for festivities, fairs, circuses, public](../records/f5/f57b89d7af51faa17e217ba11ad9be9db7d5483f01d60e7288b0f5eca010a008.json) · `bnbc:2020:p10:chapter:1:clause:1.4.2.3:marker:b:pdf-0008-line-0017`
+- [Terminology](../records/5c/5c4da733ae3b7e14a3203bda95df186120f70bb66975fac200a08968cba0567e.json) · `bnbc:2020:p10:chapter:1:clause:1.2`
+- [The Authority may, in the interest of aesthetics, moral values or public welfare,](../records/70/709580ed54cf10ca4821a909d6f6916778958ee7417b3fd6c8b23c7b2c7b5f7c.json) · `bnbc:2020:p10:chapter:1:clause:1.6.1.1`
+- [The erection or display of signs within the restricted sign zone shall be prohibited](../records/22/22eddb6f5961d10fbbaef02f62d6280b8c12e88b12c7f6ea076e319a90d714ac.json) · `bnbc:2020:p10:chapter:1:clause:1.6.1.2`
+- [The purpose of this part of the Code is to provide minimum standards to](../records/f8/f85bd4ad3023273b70b6573f3595718a19ee56170e95bca61320a19404a376e2.json) · `bnbc:2020:p10:chapter:1:clause:1.1.1`
+- [The regulations of this Code are not intended, and shall not be understood to](../records/61/612fca410ddf8b4f1b61eb3e932a0771be0913cdb815d527eacd805ca00737dd.json) · `bnbc:2020:p10:chapter:1:clause:1.1.3`
+- [The restriction on signs in a restricted sign zone shall apply within a distance of](../records/77/77616a62a78a61fe6ed94f4ce610d8dca275f7cb8e95c5be5d9dd8c46890e318.json) · `bnbc:2020:p10:chapter:1:clause:1.6.1.4`
+- [The tolerance criteria for the permission granted towards putting up any signs](../records/cf/cf5238f54e07e49afc65a441229b652210b9bed200be61db821d586bb9feca87.json) · `bnbc:2020:p10:chapter:3:clause:3.10.2`
+- [The unrestrained placement of advertising signs mars the landscape with](../records/28/285e92d0a7197fe9de2566b0dbd5624cd9fd2ec6da82190329ec366afc62862a.json) · `bnbc:2020:p10:chapter:1:clause:1.1.2`
+- [The urban environment may be susceptible to confusion and chaos due to](../records/d6/d6a9702e695c51638c4578fdb72bea7f76fe61a576bfb42fd3e4b0c36d0abea4.json) · `bnbc:2020:p10:chapter:3:clause:3.11.1`
+- [The urban environment may be susceptible to confusion and chaos due to (a) · (a) The aesthetic and harmonious development of the visual environment.](../records/6c/6c11ca5e8d48b116ee197dd10a45094e23e73eace0ad0aa8e250263b54508e4a.json) · `bnbc:2020:p10:chapter:3:clause:3.11.1:marker:a:pdf-0026-line-0019`
+- [The urban environment may be susceptible to confusion and chaos due to (b) · (b) Signage for the handicapped at all grade changes, entry points to buildings and](../records/4c/4c8e2f3d0d9a97d20877e34d8fea5465ee40e78affea01144fc9312728cdd544.json) · `bnbc:2020:p10:chapter:3:clause:3.11.1:marker:b:pdf-0026-line-0020`
+- [The urban environment may be susceptible to confusion and chaos due to (c) · (c) Environmental graphics should be creatively designed to cater to the basic](../records/e5/e530e689339a527d69806c080eb244ab173f18a7e8722cba99c7dd15d9b91e8a.json) · `bnbc:2020:p10:chapter:3:clause:3.11.1:marker:c:pdf-0026-line-0026`
+- [The urban environment may be susceptible to confusion and chaos due to (d) · (d) Safety aspects.](../records/c1/c13fe9d2a26c5f259049f95d446a82719fdf52d300fd55f499a56906c870aa53.json) · `bnbc:2020:p10:chapter:3:clause:3.11.1:marker:d:pdf-0026-line-0029`

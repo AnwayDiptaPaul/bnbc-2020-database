@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    215.15945,
+    614.8615,
+    396.76562,
+    624.8215
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 21,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.14:at:pdf-0201-line-0021-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.14",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.14",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 201,
+  "raw_line_sha256": "53e2f01dd8c70ba30f7d855951bdd9da223ed60559f1e220f2fe1663e9793132",
+  "raw_page": "raw/part-03/page-0201.json",
+  "raw_page_sha256": "52ee918f9f658b7171e87633caf6fdd4bd0b5b2caf19f676217825e88c49e812",
+  "raw_text": "Figure 3.D.14 Curb ramp with flared sides",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0201-l0021-ac7564595f7b.png",
+    "pdf_page": 201,
+    "pixel_bbox": [
+      482,
+      1242,
+      1350,
+      1875
+    ],
+    "pixels": [
+      868,
+      633
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "d36400ce4eda5ae832093993a633a2715722464d671bbad6ccdbacf6db619a07",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    160.8,
+    414.0,
+    449.88,
+    624.8215
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.10.2"
+  ],
+  "text_offset": 0
+}

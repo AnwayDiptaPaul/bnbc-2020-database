@@ -1,0 +1,25 @@
+{
+  "label": "Table 6.7.13",
+  "pdf_page": 566,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/12/p0566.webp",
+  "columns": [
+    "masonry",
+    "fully grouted fr",
+    "partially grouted fr"
+  ],
+  "rows": [
+    [
+      "solid",
+      "min(0.17*sqrt(fm_prime),0.65)",
+      "not allowed"
+    ],
+    [
+      "hollow unit",
+      "min(0.33*sqrt(fm_prime),1.2)",
+      "min(0.21*sqrt(fm_prime),0.65)"
+    ]
+  ],
+  "units": "N/mm²",
+  "verification": "Read the three radicals and caps and the prohibited solid partially grouted entry."
+}

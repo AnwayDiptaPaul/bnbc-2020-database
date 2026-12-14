@@ -1,0 +1,36 @@
+- [6.4.8.3 · at any horizontal section for shear in plane of wall shall not be taken](../records/0e/0e50cb0e6e8cab1196cbe912116b8be561558cbe1750855162f53be8fc35f962.json) · PDF 468
+- [6.4.8.4 · For design for horizontal shear forces in plane of wall, shall be taken equal](../records/e6/e68345d835ae39f78e920ab0971f22a9556bcfdeeebbc174386978816bdf55dd.json) · PDF 469
+- [6.4.8.5 · If a more detailed calculation is not made in accordance with Sec 6.4.8.6,](../records/0a/0aaa306ff529884f7a7fdb1d89896f45953d8f5e552220242ca9f1c1d3b42dbc.json) · PDF 469
+- [6.4.8.6 · shall be permitted to be the lesser of the values computed from Equations](../records/0e/0ec6cf76c2b34388171576e3fe3d597bdc4eefc031a5a19605d584b7077aeaeb.json) · PDF 469
+- [6.4.8.7 · Sections located closer to wall base than a distance eâ or one-half the wall](../records/78/7843d1cf6db862958aaff68e7b8077c49cfeaa686ccddb835fbca79fbf55bcb2.json) · PDF 469
+- [6.4.8.8 · Where is less than , reinforcement shall be provided in accordance](../records/c7/c76037ad720bbaad5e119c12801931d9c3c8d0fc8b01a35a731c69ed2310a36b.json) · PDF 469
+- [6.4.8.9 · Design of shear reinforcement for walls](../records/12/128cf4585fdc0228fc5535ff0b37f98326bf49f06125c7c894b2a528cab2c2ae.json) · PDF 469
+- [6.4.8.9.1 · Where V exceeds V , horizontal shear reinforcement shall be](../records/1a/1af498be30fc46eec4c31f409cefdd2842557becdececef1d202206de0c7eec5.json) · PDF 469
+- [6.4.8.9.2 · Ratio of horizontal shear reinforcement area to gross concrete area of](../records/52/52fb7218ab0d67b6bb6373cd26071d9b508322af92ddb5ea0f68d099925749ac.json) · PDF 469
+- [6.4.8.9.3 · Spacing of horizontal shear reinforcement shall not exceed the smallest](../records/ec/ecd3f3905428dd4e29a8d795835bcd390868ea864aeb20fb023e27e24fdf4089.json) · PDF 469
+- [6.4.8.9.4 · Ratio of vertical shear reinforcement area to gross concrete area of](../records/7e/7e870c11d137e6dfdd6e68690c15809d9511cbd9e4c34a46a1a97b1346f1f202.json) · PDF 470
+- [6.4.8.9.5 · Spacing of vertical shear reinforcement shall not exceed the smallest of](../records/6b/6b021c2e6a35e357f604efb56cb7f2d3e91f53eee3355cec05515486ff36581d.json) · PDF 470
+- [6.4.9 · Transfer of Moments to Columns](../records/a2/a2750b25de13ad0bd580b68fb26d86ba05cc3cb458d24b066361c665a7b610d8.json) · PDF 470
+- [6.4.9.1 · When gravity load, wind, earthquake, or other lateral forces cause transfer of](../records/c1/c12aa8118b08d7ccb7721325d7f19f1f474eb04cf947a193c21cbad4a958c788.json) · PDF 470
+- [6.4.9.2 · Except for connections not part of a primary seismic load-resisting system](../records/f7/f7ab15e82c62b04f91deb403e82f13f7f4fbb4b0d46685dd00aa8bd676d8e890.json) · PDF 470
+- [6.4.10 · Provisions for Footings and Slabs](../records/c1/c10404bdb622b6d686d79800fac16c28f57d5f93381b9398d2aaafb24dd5316e.json) · PDF 470
+- [6.4.10.1 · The shear strength of footings and slabs in the vicinity of columns,](../records/85/85676313214e41bd264d81382e54bd9ca0c8b2341fcef2949307451377f17041.json) · PDF 470
+- [6.4.10.1.1 · Beam action where each critical section to be investigated extends in a](../records/63/63484c001e9980cd7e6497f3d89abcad82c154a58556fc12c87cf910302c19db.json) · PDF 470
+- [6.4.10.1.2 · For two-way action, each of the critical sections to be investigated](../records/ff/ff7ac6ba61c801ee46946cf3bc4ea64988a8a80eccb00b2e8057fb81b971a1c0.json) · PDF 470
+- [6.4.10.1.3 · For square or rectangular columns, concentrated loads, or reaction areas,](../records/07/07585636b3be719134ece70aa0c967a0a0440d5fba259ad43cd03518101a0532.json) · PDF 470
+- [6.4.10.2 · For two-way action, the design of a slab or footing is based on Equations](../records/0a/0a9d6d1d3e2a278b43fc2efd4c412d7cdb8955dba83f50b62aedd7e33be037ac.json) · PDF 471
+- [6.4.10.2.1 · For slabs and footings, Vc shall be the smallest of the values given by](../records/df/dfaacdb58dc9a07ec0b1970085231928bae74beeb2862cff25c1b90c2a62447c.json) · PDF 471
+- [6.4.10.3 · Bars or wires and single- or multiple-leg stirrups as shear reinforcement](../records/d1/d11df01b82ea17d3da3c592623fb9408b2559152bce454c8835e70377d138785.json) · PDF 471
+- [6.4.10.3.1 · For computing V , Eq. 6.6.48 shall be used and V shall not be taken](../records/d8/d8dfb83aebc20a180cead2b5e3b2066a15e5fed9b60d9fb46f775374ee807b8c.json) · PDF 471
+- [6.4.10.3.2 · V shall not be taken greater than. 0.5 fbd](../records/fb/fb07c512fc371384b45f19e1dec881de885474d1ff36fdb1e2c878fc8ec2ff5f.json) · PDF 471
+- [6.4.10.3.3 · The distance from the column face to the first line of stirrup legs that](../records/3b/3b4977d5ce830978d499941f3b6e9698e91e7272191dc49c22f2dbd173cc725d.json) · PDF 471
+- [6.4.10.3.4 · Slab shear reinforcement shall satisfy the anchorage requirements of](../records/67/67a963b5c3626baf53f8d395c7514075e79cf5b65d4f761dc0ad3cfb3e0fa760.json) · PDF 472
+- [6.4.10.4 · Shear reinforcement consisting of structural steel I- or channel-shaped](../records/55/5529fa9b9eec01268658fa30540b978b3e05ae19bcf55bfd262985fbc127b506.json) · PDF 472
+- [6.4.10.4.1 · Each shearhead shall consist of steel shapes fabricated by welding with](../records/2f/2fa96c70088b20486c25382f1502be1c50b81a7274e3541ac5723356af078ddc.json) · PDF 472
+- [6.4.10.4.2 · A shearhead shall not be deeper than 70 times the web thickness of the](../records/f9/f9057be429f030634ae52238bccb38d323a516ee6bff8db4e2dd76b0a94a0a27.json) · PDF 472
+- [6.4.10.4.3 · The ends of each shearhead arm shall be permitted to be cut at angles](../records/71/71d9890b65da49e37b8f90344391f965393415c4338761f72a71d6aaa887f6ff.json) · PDF 472
+- [6.4.10.4.4 · All compression flanges of steel shapes shall be located within 0.3d of](../records/e3/e3bc8e0acb640b8b78eccf8287505a2ac33daf415ef7c94eb5c779300840023c.json) · PDF 472
+- [6.4.10.4.5 · The ratio α between the flexural stiffness of each shearhead arm and](../records/f8/f8a639ae047471b1218f5a4aff6cf90e9749280f8d8242b5800792d0d54356f6.json) · PDF 473
+- [6.4.10.4.6 · Plastic moment strength, M ,required for each arm of the shearhead](../records/cb/cb3d9bc97f7af4a2f32a9247740c27ed897033f5dba1bbe5538bee0b7ad4aac3.json) · PDF 473
+- [6.4.10.4.7 · The critical slab section for shear shall be perpendicular to the plane of](../records/de/de63fe543612b2ff6e0a08a8b4792eba7cc2bf6089a1d160f838be0e7e5a8a2b.json) · PDF 473
+- [6.4.10.4.8 · V shall not be taken larger than 0.33 fb d on the critical section](../records/6c/6c593210bd9a0c3274c009308a4471a3b6dfb3745b9c9b2f5ec8335df9bea096.json) · PDF 473

@@ -1,0 +1,1355 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3181\nTable 6.2.8: Basic Wind Speeds, V, for Selected Locations in Bangladesh\nLocation Basic Wind Location Basic Wind\nSpeed (m/s) Speed (m/s)\nAngarpota 47.8 Lalmonirhat 63.7\nBagerhat 77.5 Madaripur 68.1\nBandarban 62.5 Magura 65.0\nBarguna 80.0 Manikganj 58.2\nBarisal 78.7 Meherpur 58.2\nBhola 69.5 Maheshkhali 80.0\nBogra 61.9 Moulvibazar 53.0\nBrahmanbaria 56.7 Munshiganj 57.1\nChandpur 50.6 Mymensingh 67.4\nChapai Nawabganj 41.4 Naogaon 55.2\nChittagong 80.0 Narail 68.6\nChuadanga 61.9 Narayanganj 61.1\nComilla 61.4 Narsinghdi 59.7\nCox’s Bazar 80.0 Natore 61.9\nDahagram 47.8 Netrokona 65.6\nDhaka 65.7 Nilphamari 44.7\nDinajpur 41.4 Noakhali 57.1\nFaridpur 63.1 Pabna 63.1\nFeni 64.1 Panchagarh 41.4\nGaibandha 65.6 Patuakhali 80.0\nGazipur 66.5 Pirojpur 80.0\nGopalganj 74.5 Rajbari 59.1\nHabiganj 54.2 Rajshahi 49.2\nHatiya 80.0 Rangamati 56.7\nIshurdi 69.5 Rangpur 65.3\nJoypurhat 56.7 Satkhira 57.6\nJamalpur 56.7 Shariatpur 61.9\nJessore 64.1 Sherpur 62.5\nJhalakati 80.0 Sirajganj 50.6\nJhenaidah 65.0 Srimangal 50.6\nKhagrachhari 56.7 St. Martin’s Island 80.0\nKhulna 73.3 Sunamganj 61.1\nKutubdia 80.0 Sylhet 61.1\nKishoreganj 64.7 Sandwip 80.0\nKurigram 65.6 Tangail 50.6\nKushtia 66.9 Teknaf 80.0\nLakshmipur 51.2 Thakurgaon 41.4\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.94899,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.94899,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213181"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3181"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.7814,
+        433.71121,
+        107.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            97.7814,
+            262.29931,
+            107.7414
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Table6.2.8:BasicWindSpeeds,"
+        },
+        {
+          "bbox": [
+            264.84359,
+            97.7814,
+            271.47429,
+            107.7414
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 9.96,
+          "text": "V"
+        },
+        {
+          "bbox": [
+            271.44403,
+            97.7814,
+            433.71121,
+            107.7417
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": ",forSelectedLocationsinBangladesh"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 9.96
+        },
+        {
+          "characters": 60,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Table 6.2.8: Basic Wind Speeds, V, for Selected Locations in Bangladesh"
+    },
+    {
+      "bbox": [
+        152.40064,
+        113.6217,
+        470.78699,
+        123.5817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.40064,
+            113.6217,
+            470.78699,
+            123.5817
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "LocationBasicWindLocationBasicWind"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Location Basic Wind Location Basic Wind"
+    },
+    {
+      "bbox": [
+        235.44256,
+        125.7417,
+        471.07912,
+        135.7017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            235.44256,
+            125.7417,
+            471.07912,
+            135.7017
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Speed(m/s)Speed(m/s)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "Speed (m/s) Speed (m/s)"
+    },
+    {
+      "bbox": [
+        129.9599,
+        141.9417,
+        455.09075,
+        151.9017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            141.9417,
+            455.09075,
+            151.9017
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Angarpota47.8Lalmonirhat63.7"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "Angarpota 47.8 Lalmonirhat 63.7"
+    },
+    {
+      "bbox": [
+        129.9599,
+        155.9817,
+        455.09075,
+        165.9417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            155.9817,
+            455.09075,
+            165.9417
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Bagerhat77.5Madaripur68.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "Bagerhat 77.5 Madaripur 68.1"
+    },
+    {
+      "bbox": [
+        129.9599,
+        169.9016,
+        455.09075,
+        179.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            169.9016,
+            455.09075,
+            179.8616
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Bandarban62.5Magura65.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "Bandarban 62.5 Magura 65.0"
+    },
+    {
+      "bbox": [
+        129.9599,
+        183.9416,
+        455.09936,
+        193.9016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            183.9416,
+            455.09936,
+            193.9016
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Barguna80.0Manikganj58.2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Barguna 80.0 Manikganj 58.2"
+    },
+    {
+      "bbox": [
+        129.9599,
+        199.0616,
+        455.09075,
+        209.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            199.0616,
+            455.09075,
+            209.0216
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Barisal78.7Meherpur58.2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "Barisal 78.7 Meherpur 58.2"
+    },
+    {
+      "bbox": [
+        129.9599,
+        213.1016,
+        455.09075,
+        223.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            213.1016,
+            455.09075,
+            223.0616
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Bhola69.5Maheshkhali80.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "Bhola 69.5 Maheshkhali 80.0"
+    },
+    {
+      "bbox": [
+        129.9599,
+        227.0216,
+        455.09075,
+        236.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            227.0216,
+            455.09075,
+            236.9816
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Bogra61.9Moulvibazar53.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "Bogra 61.9 Moulvibazar 53.0"
+    },
+    {
+      "bbox": [
+        129.9599,
+        241.0616,
+        455.09075,
+        251.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            241.0616,
+            455.09075,
+            251.0216
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Brahmanbaria56.7Munshiganj57.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "Brahmanbaria 56.7 Munshiganj 57.1"
+    },
+    {
+      "bbox": [
+        129.9599,
+        255.1016,
+        455.09075,
+        265.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            255.1016,
+            455.09075,
+            265.0616
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Chandpur50.6Mymensingh67.4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "Chandpur 50.6 Mymensingh 67.4"
+    },
+    {
+      "bbox": [
+        129.9599,
+        269.0216,
+        455.09075,
+        278.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            269.0216,
+            455.09075,
+            278.9816
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "ChapaiNawabganj41.4Naogaon55.2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "Chapai Nawabganj 41.4 Naogaon 55.2"
+    },
+    {
+      "bbox": [
+        129.9599,
+        283.0616,
+        455.09075,
+        293.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            283.0616,
+            455.09075,
+            293.0216
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Chittagong80.0Narail68.6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "Chittagong 80.0 Narail 68.6"
+    },
+    {
+      "bbox": [
+        129.9599,
+        297.1016,
+        455.09075,
+        307.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            297.1016,
+            455.09075,
+            307.0616
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Chuadanga61.9Narayanganj61.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "Chuadanga 61.9 Narayanganj 61.1"
+    },
+    {
+      "bbox": [
+        129.9599,
+        311.0216,
+        455.09075,
+        320.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            311.0216,
+            455.09075,
+            320.9816
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Comilla61.4Narsinghdi59.7"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "Comilla 61.4 Narsinghdi 59.7"
+    },
+    {
+      "bbox": [
+        129.9599,
+        325.0616,
+        455.09075,
+        335.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            325.0616,
+            455.09075,
+            335.0216
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Cox’sBazar80.0Natore61.9"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "Cox’s Bazar 80.0 Natore 61.9"
+    },
+    {
+      "bbox": [
+        129.9599,
+        339.1016,
+        455.09075,
+        349.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            339.1016,
+            455.09075,
+            349.0616
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Dahagram47.8Netrokona65.6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "Dahagram 47.8 Netrokona 65.6"
+    },
+    {
+      "bbox": [
+        129.9599,
+        353.0216,
+        455.09075,
+        362.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            353.0216,
+            455.09075,
+            362.9816
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Dhaka65.7Nilphamari44.7"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "Dhaka 65.7 Nilphamari 44.7"
+    },
+    {
+      "bbox": [
+        129.9599,
+        367.0616,
+        455.09075,
+        377.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            367.0616,
+            455.09075,
+            377.0216
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Dinajpur41.4Noakhali57.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "Dinajpur 41.4 Noakhali 57.1"
+    },
+    {
+      "bbox": [
+        129.9599,
+        381.1016,
+        455.09075,
+        391.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            381.1016,
+            455.09075,
+            391.0616
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Faridpur63.1Pabna63.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "Faridpur 63.1 Pabna 63.1"
+    },
+    {
+      "bbox": [
+        129.9599,
+        395.0216,
+        455.09075,
+        404.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            395.0216,
+            455.09075,
+            404.9816
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Feni64.1Panchagarh41.4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "Feni 64.1 Panchagarh 41.4"
+    },
+    {
+      "bbox": [
+        129.9599,
+        409.0616,
+        455.09075,
+        419.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            409.0616,
+            455.09075,
+            419.0216
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Gaibandha65.6Patuakhali80.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "Gaibandha 65.6 Patuakhali 80.0"
+    },
+    {
+      "bbox": [
+        129.9599,
+        423.1015,
+        455.09075,
+        433.0615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            423.1015,
+            455.09075,
+            433.0615
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Gazipur66.5Pirojpur80.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "Gazipur 66.5 Pirojpur 80.0"
+    },
+    {
+      "bbox": [
+        129.9599,
+        437.0215,
+        455.09075,
+        446.9815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            437.0215,
+            455.09075,
+            446.9815
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Gopalganj74.5Rajbari59.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "Gopalganj 74.5 Rajbari 59.1"
+    },
+    {
+      "bbox": [
+        129.9599,
+        450.1015,
+        455.09075,
+        460.0615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            450.1015,
+            455.09075,
+            460.0615
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Habiganj54.2Rajshahi49.2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "Habiganj 54.2 Rajshahi 49.2"
+    },
+    {
+      "bbox": [
+        129.9599,
+        463.0615,
+        455.09075,
+        473.0215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            463.0615,
+            455.09075,
+            473.0215
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Hatiya80.0Rangamati56.7"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "Hatiya 80.0 Rangamati 56.7"
+    },
+    {
+      "bbox": [
+        129.9599,
+        476.1415,
+        455.09075,
+        486.1015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            476.1415,
+            455.09075,
+            486.1015
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Ishurdi69.5Rangpur65.3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "Ishurdi 69.5 Rangpur 65.3"
+    },
+    {
+      "bbox": [
+        129.9599,
+        489.1015,
+        455.09075,
+        499.0615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            489.1015,
+            455.09075,
+            499.0615
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Joypurhat56.7Satkhira57.6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "Joypurhat 56.7 Satkhira 57.6"
+    },
+    {
+      "bbox": [
+        129.9599,
+        502.0615,
+        455.09075,
+        512.0215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            502.0615,
+            455.09075,
+            512.0215
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Jamalpur56.7Shariatpur61.9"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "Jamalpur 56.7 Shariatpur 61.9"
+    },
+    {
+      "bbox": [
+        129.9599,
+        515.1415,
+        455.09075,
+        525.1015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            515.1415,
+            455.09075,
+            525.1015
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Jessore64.1Sherpur62.5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "Jessore 64.1 Sherpur 62.5"
+    },
+    {
+      "bbox": [
+        129.9599,
+        528.1015,
+        455.09075,
+        538.0615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            528.1015,
+            455.09075,
+            538.0615
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Jhalakati80.0Sirajganj50.6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "Jhalakati 80.0 Sirajganj 50.6"
+    },
+    {
+      "bbox": [
+        129.9599,
+        541.0615,
+        455.09075,
+        551.0215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            541.0615,
+            455.09075,
+            551.0215
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Jhenaidah65.0Srimangal50.6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "Jhenaidah 65.0 Srimangal 50.6"
+    },
+    {
+      "bbox": [
+        129.9599,
+        554.1415,
+        455.09075,
+        564.1015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            554.1415,
+            455.09075,
+            564.1015
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Khagrachhari56.7St.Martin’sIsland80.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 37,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "Khagrachhari 56.7 St. Martin’s Island 80.0"
+    },
+    {
+      "bbox": [
+        129.9599,
+        567.1015,
+        455.09075,
+        577.0615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            567.1015,
+            455.09075,
+            577.0615
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Khulna73.3Sunamganj61.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "Khulna 73.3 Sunamganj 61.1"
+    },
+    {
+      "bbox": [
+        129.9599,
+        580.0615,
+        455.09075,
+        590.0215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            580.0615,
+            455.09075,
+            590.0215
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Kutubdia80.0Sylhet61.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "Kutubdia 80.0 Sylhet 61.1"
+    },
+    {
+      "bbox": [
+        129.9599,
+        593.1415,
+        455.09075,
+        603.1015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            593.1415,
+            455.09075,
+            603.1015
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Kishoreganj64.7Sandwip80.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "Kishoreganj 64.7 Sandwip 80.0"
+    },
+    {
+      "bbox": [
+        129.9599,
+        606.1015,
+        455.09075,
+        616.0615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            606.1015,
+            455.09075,
+            616.0615
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Kurigram65.6Tangail50.6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "Kurigram 65.6 Tangail 50.6"
+    },
+    {
+      "bbox": [
+        129.9599,
+        619.0615,
+        455.09075,
+        629.0215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            619.0615,
+            455.09075,
+            629.0215
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Kushtia66.9Teknaf80.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "Kushtia 66.9 Teknaf 80.0"
+    },
+    {
+      "bbox": [
+        129.9599,
+        633.1015,
+        455.09936,
+        643.0615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.9599,
+            633.1015,
+            455.09936,
+            643.0615
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "Lakshmipur51.2Thakurgaon41.4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "Lakshmipur 51.2 Thakurgaon 41.4"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 42,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 133,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3181       Table 6.2.8: Basic Wind Speeds, V, for Selected Locations in Bangladesh Location Basic Wind Speed (m/s) Location Basic Wind Speed (m/s) Angarpota 47.8 Lalmonirhat 63.7 Bagerhat 77.5 Madaripur 68.1 Bandarban 62.5 Magura 65.0 Barguna 80.0 Manikganj 58.2 Barisal  78.7 Meherpur 58.2 Bhola 69.5 Maheshkhali 80.0 Bogra 61.9 Moulvibazar 53.0 Brahmanbaria 56.7 Munshiganj 57.1 Chandpur 50.6 Mymensingh 67.4 Chapai Nawabganj 41.4 Naogaon 55.2 Chittagong 80.0 Narail 68.6 Chuadanga 61.9 Narayanganj 61.1 Comilla 61.4 Narsinghdi 59.7 Cox’s Bazar 80.0 Natore 61.9 Dahagram 47.8 Netrokona 65.6 Dhaka 65.7 Nilphamari 44.7 Dinajpur 41.4 Noakhali 57.1 Faridpur 63.1 Pabna 63.1 Feni 64.1 Panchagarh 41.4 Gaibandha 65.6 Patuakhali 80.0 Gazipur 66.5 Pirojpur 80.0 Gopalganj 74.5 Rajbari 59.1 Habiganj 54.2 Rajshahi 49.2 Hatiya 80.0 Rangamati 56.7 Ishurdi 69.5 Rangpur 65.3 Joypurhat 56.7 Satkhira 57.6 Jamalpur 56.7 Shariatpur 61.9 Jessore 64.1 Sherpur 62.5 Jhalakati 80.0 Sirajganj 50.6 Jhenaidah 65.0 Srimangal 50.6 Khagrachhari 56.7 St. Martin’s Island 80.0 Khulna 73.3 Sunamganj 61.1 Kutubdia 80.0 Sylhet 61.1 Kishoreganj 64.7 Sandwip 80.0 Kurigram 65.6 Tangail 50.6 Kushtia 66.9 Teknaf 80.0 Lakshmipur 51.2 Thakurgaon 41.4 BNBC 2020Part VIChapter 2",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3181\nTable 6.2.8: Basic Wind Speeds, V, for Selected Locations in Bangladesh\nLocation Basic Wind Location Basic Wind\nSpeed (m/s) Speed (m/s)\nAngarpota 47.8 Lalmonirhat 63.7\nBagerhat 77.5 Madaripur 68.1\nBandarban 62.5 Magura 65.0\nBarguna 80.0 Manikganj 58.2\nBarisal 78.7 Meherpur 58.2\nBhola 69.5 Maheshkhali 80.0\nBogra 61.9 Moulvibazar 53.0\nBrahmanbaria 56.7 Munshiganj 57.1\nChandpur 50.6 Mymensingh 67.4\nChapai Nawabganj 41.4 Naogaon 55.2\nChittagong 80.0 Narail 68.6\nChuadanga 61.9 Narayanganj 61.1\nComilla 61.4 Narsinghdi 59.7\nCox’s Bazar 80.0 Natore 61.9\nDahagram 47.8 Netrokona 65.6\nDhaka 65.7 Nilphamari 44.7\nDinajpur 41.4 Noakhali 57.1\nFaridpur 63.1 Pabna 63.1\nFeni 64.1 Panchagarh 41.4\nGaibandha 65.6 Patuakhali 80.0\nGazipur 66.5 Pirojpur 80.0\nGopalganj 74.5 Rajbari 59.1\nHabiganj 54.2 Rajshahi 49.2\nHatiya 80.0 Rangamati 56.7\nIshurdi 69.5 Rangpur 65.3\nJoypurhat 56.7 Satkhira 57.6\nJamalpur 56.7 Shariatpur 61.9\nJessore 64.1 Sherpur 62.5\nJhalakati 80.0 Sirajganj 50.6\nJhenaidah 65.0 Srimangal 50.6\nKhagrachhari 56.7 St. Martin’s Island 80.0\nKhulna 73.3 Sunamganj 61.1\nKutubdia 80.0 Sylhet 61.1\nKishoreganj 64.7 Sandwip 80.0\nKurigram 65.6 Tangail 50.6\nKushtia 66.9 Teknaf 80.0\nLakshmipur 51.2 Thakurgaon 41.4\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

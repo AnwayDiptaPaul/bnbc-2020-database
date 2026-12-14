@@ -1,0 +1,1 @@
+- [For struts in tension members, or the tension flanges of members, βs = 0.40](../../../records/ad/ad94f129c864ec201f8035f9fc0c9ca36ef0c833dffc428e3b7d7a9aa3e2c001.json) · PDF 1222

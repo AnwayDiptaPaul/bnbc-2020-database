@@ -1,0 +1,1621 @@
+{
+  "clean_text": "4276 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nI.5.2.1 In nodal zones bounded by struts or bearing areas, or both, β = 1.0\nn\nI.5.2.2 In nodal zones anchoring one tie, β = 0.80 or\nn\nI.5.2.3 β = 0.80, β = 0.60\nn n\nClarification for I.5.2 - In two-dimensional members, such as deep beams, the nodes can\nbe classified as C-C-C if all the members intersecting at the node are in compression; as\nC-C-T nodes if one of the members acting on the node is in tension; and so on, as shown\nin Figure 6.I.7. The effective compressive strength of the nodal zone is given by Eq. 6.I.8,\nas modified by Section I.5.2.1 to I.5.2.3 apply to C-C-C nodes, C-C-T nodes, and C-T-T\nor T-T-T nodes, respectively.\nThe increasing degree of disruption of the nodal zones due to the incompatibility of\ntension strains in the ties and compression strains in the struts is reflected by the β\nn\nvalues. The stress on any face of the nodal zone or on any section through the nodal zone\nshould not exceed the value given by Eq. 6.I.8, as modified by Sections I.5.2.1 to I.5.2.3.\nI.5.3 In a three-dimensional strut-and-tie model, the area of each face of a nodal zone\nshall not be less than that given in I.5.1, and the shape of each face of the nodal zones\nshall be similar to the shape of the projection of the end of the struts onto the\ncorresponding faces of the nodal zones.\nClarification for Sections I.5.3: In order to simplify the calculations of the geometry of\na three-dimensional strut-and-tie model, this description of the shape and orientation of\nthe faces of the nodal zones is introduced.\nI.6 Related References to Appendix I\nI.1. Schlaich, J.; Schäfer, K.; and Jennewein, M., “Toward a Consistent Design of\nStructural Concrete,” PCI Journal, V. 32, No. 3, May-June 1987, pp. 74-150.\nI.2. Collins, M. P., and Mitchell, D., Prestressed Concrete Structures, Prentice Hall Inc.,\nEnglewood Cliffs, NJ, 1991, 766 pp.\nI.3. MacGregor, J. G., Reinforced Concrete: Mechanics and Design, 3rd Edition., Prentice\nHall, Englewood Cliffs, NJ, 1997, 939 pp.\nI.4. FIP Recommendations, Practical Design of Structural Concrete, FIP-Commission 3,\n“Practical Design,” Pub.: SETO, London, Sept. 1999.\nI.5. Menn, C., Prestressed Concrete Bridges, Birkhäuser, Basle, 535 pp.\nI.6. Muttoni, I.; Schwartz, J.; and Thürlimann, B., Design of Concrete Structures with\nStress Fields, Birkhauser, Boston, MA, 1997, 143 pp.\nI.7. Joint ACI-ASCE Committee 445, “Recent Approaches to Shear Design of Structural\nConcrete (ACI 445R-99),” American Concrete Institute, Farmington Hills, MI, 1999,\n55 pp.\nI.8. Bergmeister, K.; Breen, J. E.; and Jirsa, J. O., “Dimensioning of the Nodes and\nDevelopment of Reinforcement,” IABSE Colloquium Stuttgart 1991, International\nAssociation for Bridge and Structural Engineering, Zurich, 1991, pp. 551-556.\nBNBC 2020 Part VI Appendix",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25675,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25675,
+            83.8923
+          ],
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0,
+          "text": "4276evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "4276 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.7814,
+        430.37003,
+        107.7414
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            97.7814,
+            152.45099,
+            107.7414
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "I.5.2.1"
+        },
+        {
+          "bbox": [
+            162.00137,
+            97.7814,
+            396.3505,
+            107.7414
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Innodalzonesboundedbystrutsorbearingareas,orboth,"
+        },
+        {
+          "bbox": [
+            398.88643,
+            97.7814,
+            403.83708,
+            107.7414
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "β"
+        },
+        {
+          "bbox": [
+            409.67888,
+            97.7814,
+            430.37003,
+            107.7414
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=1.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 7,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "I.5.2.1 In nodal zones bounded by struts or bearing areas, or both, β = 1.0"
+    },
+    {
+      "bbox": [
+        403.91885,
+        101.4732,
+        407.15269,
+        107.9532
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            403.91885,
+            101.4732,
+            407.15269,
+            107.9532
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "n"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "n"
+    },
+    {
+      "bbox": [
+        125.99092,
+        115.7814,
+        344.47156,
+        125.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99092,
+            115.7814,
+            152.44356,
+            125.7414
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "I.5.2.2"
+        },
+        {
+          "bbox": [
+            161.9935,
+            115.7817,
+            294.69663,
+            125.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Innodalzonesanchoringonetie,"
+        },
+        {
+          "bbox": [
+            297.23705,
+            115.7817,
+            302.18771,
+            125.7417
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "β"
+        },
+        {
+          "bbox": [
+            307.91972,
+            115.7817,
+            344.47156,
+            125.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=0.80or"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 35,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 7,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "I.5.2.2 In nodal zones anchoring one tie, β = 0.80 or"
+    },
+    {
+      "bbox": [
+        302.15968,
+        119.4735,
+        305.39352,
+        125.9535
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            302.15968,
+            119.4735,
+            305.39352,
+            125.9535
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "n"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "n"
+    },
+    {
+      "bbox": [
+        125.99503,
+        133.7817,
+        239.8111,
+        143.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99503,
+            133.7817,
+            152.44701,
+            143.7417
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "I.5.2.3"
+        },
+        {
+          "bbox": [
+            161.9965,
+            133.7817,
+            166.94715,
+            143.7417
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "β"
+        },
+        {
+          "bbox": [
+            172.67955,
+            133.7817,
+            200.96544,
+            143.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=0.80,"
+        },
+        {
+          "bbox": [
+            203.51984,
+            133.7817,
+            208.4705,
+            143.7417
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "β"
+        },
+        {
+          "bbox": [
+            214.19951,
+            133.7817,
+            239.8111,
+            143.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=0.60"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 7,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 2,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "I.5.2.3 β = 0.80, β = 0.60"
+    },
+    {
+      "bbox": [
+        166.91913,
+        137.4735,
+        211.67332,
+        143.9535
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            166.91913,
+            137.4735,
+            211.67332,
+            143.9535
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "nn"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "n n"
+    },
+    {
+      "bbox": [
+        125.99841,
+        151.7817,
+        485.94531,
+        161.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99841,
+            151.7817,
+            217.26507,
+            161.7417
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ClarificationforI.5.2"
+        },
+        {
+          "bbox": [
+            219.84027,
+            151.7817,
+            485.94531,
+            161.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "-Intwo-dimensionalmembers,suchasdeepbeams,thenodescan"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 21,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Clarification for I.5.2 - In two-dimensional members, such as deep beams, the nodes can"
+    },
+    {
+      "bbox": [
+        125.99202,
+        163.7817,
+        485.9466,
+        173.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99202,
+            163.7817,
+            485.9466,
+            173.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "beclassifiedasC-C-Cifallthemembersintersectingatthenodeareincompression;as"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "be classified as C-C-C if all the members intersecting at the node are in compression; as"
+    },
+    {
+      "bbox": [
+        125.99601,
+        175.7817,
+        485.95176,
+        185.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99601,
+            175.7817,
+            485.95176,
+            185.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "C-C-Tnodesifoneofthemembersactingonthenodeisintension;andsoon,asshown"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "C-C-T nodes if one of the members acting on the node is in tension; and so on, as shown"
+    },
+    {
+      "bbox": [
+        125.99601,
+        187.7817,
+        486.10993,
+        197.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99601,
+            187.7817,
+            486.10993,
+            197.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "inFigure6.I.7.TheeffectivecompressivestrengthofthenodalzoneisgivenbyEq.6.I.8,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "in Figure 6.I.7. The effective compressive strength of the nodal zone is given by Eq. 6.I.8,"
+    },
+    {
+      "bbox": [
+        125.99601,
+        199.7817,
+        485.98631,
+        209.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99601,
+            199.7817,
+            485.98631,
+            209.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "asmodifiedbySectionI.5.2.1toI.5.2.3applytoC-C-Cnodes,C-C-Tnodes,andC-T-T"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "as modified by Section I.5.2.1 to I.5.2.3 apply to C-C-C nodes, C-C-T nodes, and C-T-T"
+    },
+    {
+      "bbox": [
+        125.99601,
+        211.7817,
+        243.33299,
+        221.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99601,
+            211.7817,
+            243.33299,
+            221.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "orT-T-Tnodes,respectively."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "or T-T-T nodes, respectively."
+    },
+    {
+      "bbox": [
+        125.99601,
+        229.7817,
+        486.11582,
+        239.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99601,
+            229.7817,
+            486.11582,
+            239.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Theincreasingdegreeofdisruptionofthenodalzonesduetotheincompatibilityof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "The increasing degree of disruption of the nodal zones due to the incompatibility of"
+    },
+    {
+      "bbox": [
+        125.99601,
+        241.7817,
+        482.55634,
+        251.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99601,
+            241.7817,
+            473.18167,
+            251.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "tensionstrainsinthetiesandcompressionstrainsinthestrutsisreflectedbythe"
+        },
+        {
+          "bbox": [
+            477.60568,
+            241.7817,
+            482.55634,
+            251.7417
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "β"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "tension strains in the ties and compression strains in the struts is reflected by the β"
+    },
+    {
+      "bbox": [
+        482.6401,
+        245.4735,
+        485.87394,
+        251.9535
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            482.6401,
+            245.4735,
+            485.87394,
+            251.9535
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "n"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "n"
+    },
+    {
+      "bbox": [
+        125.99002,
+        253.7816,
+        486.00383,
+        263.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99002,
+            253.7816,
+            486.00383,
+            263.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "values.Thestressonanyfaceofthenodalzoneoronanysectionthroughthenodalzone"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "values. The stress on any face of the nodal zone or on any section through the nodal zone"
+    },
+    {
+      "bbox": [
+        125.99012,
+        265.7816,
+        481.55035,
+        275.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99012,
+            265.7816,
+            481.55035,
+            275.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "shouldnotexceedthevaluegivenbyEq.6.I.8,asmodifiedbySectionsI.5.2.1toI.5.2.3."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "should not exceed the value given by Eq. 6.I.8, as modified by Sections I.5.2.1 to I.5.2.3."
+    },
+    {
+      "bbox": [
+        125.99012,
+        283.7816,
+        485.88296,
+        293.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99012,
+            283.7816,
+            144.881,
+            293.7416
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "I.5.3"
+        },
+        {
+          "bbox": [
+            161.99059,
+            283.7816,
+            485.88296,
+            293.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Inathree-dimensionalstrut-and-tiemodel,theareaofeachfaceofanodalzone"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 5,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "I.5.3 In a three-dimensional strut-and-tie model, the area of each face of a nodal zone"
+    },
+    {
+      "bbox": [
+        125.98912,
+        295.7816,
+        485.94237,
+        305.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98912,
+            295.7816,
+            485.94237,
+            305.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "shallnotbelessthanthatgiveninI.5.1,andtheshapeofeachfaceofthenodalzones"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "shall not be less than that given in I.5.1, and the shape of each face of the nodal zones"
+    },
+    {
+      "bbox": [
+        125.98912,
+        307.7816,
+        485.88126,
+        317.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98912,
+            307.7816,
+            485.88126,
+            317.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "shallbesimilartotheshapeoftheprojectionoftheendofthestrutsontothe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "shall be similar to the shape of the projection of the end of the struts onto the"
+    },
+    {
+      "bbox": [
+        125.98912,
+        319.7816,
+        284.24645,
+        329.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98912,
+            319.7816,
+            284.24645,
+            329.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "correspondingfacesofthenodalzones."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "corresponding faces of the nodal zones."
+    },
+    {
+      "bbox": [
+        125.98912,
+        337.7816,
+        485.97938,
+        347.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98912,
+            337.7816,
+            256.14077,
+            347.7416
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ClarificationforSectionsI.5.3"
+        },
+        {
+          "bbox": [
+            256.19227,
+            337.7816,
+            485.97938,
+            347.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":Inordertosimplifythecalculationsofthegeometryof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 48,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 29,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "Clarification for Sections I.5.3: In order to simplify the calculations of the geometry of"
+    },
+    {
+      "bbox": [
+        125.98912,
+        349.7816,
+        485.99989,
+        359.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98912,
+            349.7816,
+            485.99989,
+            359.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "athree-dimensionalstrut-and-tiemodel,thisdescriptionoftheshapeandorientationof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "a three-dimensional strut-and-tie model, this description of the shape and orientation of"
+    },
+    {
+      "bbox": [
+        125.98912,
+        361.7816,
+        293.73389,
+        371.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98912,
+            361.7816,
+            293.73389,
+            371.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "thefacesofthenodalzonesisintroduced."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "the faces of the nodal zones is introduced."
+    },
+    {
+      "bbox": [
+        125.98912,
+        386.6216,
+        287.30412,
+        396.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98912,
+            386.6216,
+            287.30412,
+            396.5816
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "I.6RelatedReferencestoAppendixI"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "I.6 Related References to Appendix I"
+    },
+    {
+      "bbox": [
+        125.9999,
+        406.3016,
+        485.98835,
+        416.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            406.3016,
+            485.98835,
+            416.2616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "I.1.Schlaich,J.;Schäfer,K.;andJennewein,M.,“TowardaConsistentDesignof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "I.1. Schlaich, J.; Schäfer, K.; and Jennewein, M., “Toward a Consistent Design of"
+    },
+    {
+      "bbox": [
+        125.9999,
+        418.3016,
+        433.90788,
+        428.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            418.3016,
+            433.90788,
+            428.2616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "StructuralConcrete,”PCIJournal,V.32,No.3,May-June1987,pp.74-150."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "Structural Concrete,” PCI Journal, V. 32, No. 3, May-June 1987, pp. 74-150."
+    },
+    {
+      "bbox": [
+        125.9999,
+        436.3016,
+        485.90553,
+        446.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            436.3016,
+            485.90553,
+            446.2616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "I.2.Collins,M.P.,andMitchell,D.,PrestressedConcreteStructures,PrenticeHallInc.,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 79,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "I.2. Collins, M. P., and Mitchell, D., Prestressed Concrete Structures, Prentice Hall Inc.,"
+    },
+    {
+      "bbox": [
+        125.9999,
+        448.3016,
+        272.97633,
+        458.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            448.3016,
+            272.97633,
+            458.2616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "EnglewoodCliffs,NJ,1991,766pp."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "Englewood Cliffs, NJ, 1991, 766 pp."
+    },
+    {
+      "bbox": [
+        125.9999,
+        465.5534,
+        486.11322,
+        476.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            466.3016,
+            407.95673,
+            476.2616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "I.3.MacGregor,J.G.,ReinforcedConcrete:MechanicsandDesign,3"
+        },
+        {
+          "bbox": [
+            408.00008,
+            465.5534,
+            413.39405,
+            472.0334
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "rd"
+        },
+        {
+          "bbox": [
+            416.15985,
+            466.3016,
+            486.11322,
+            476.2616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Edition.,Prentice"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        },
+        {
+          "characters": 75,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "I.3. MacGregor, J. G., Reinforced Concrete: Mechanics and Design, 3rd Edition., Prentice"
+    },
+    {
+      "bbox": [
+        125.99192,
+        478.3015,
+        295.29839,
+        488.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99192,
+            478.3015,
+            295.29839,
+            488.2616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Hall,EnglewoodCliffs,NJ,1997,939pp."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 35,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "Hall, Englewood Cliffs, NJ, 1997, 939 pp."
+    },
+    {
+      "bbox": [
+        125.99191,
+        496.3015,
+        486.12377,
+        506.2615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99191,
+            496.3015,
+            486.12377,
+            506.2615
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "I.4.FIPRecommendations,PracticalDesignofStructuralConcrete,FIP-Commission3,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "I.4. FIP Recommendations, Practical Design of Structural Concrete, FIP-Commission 3,"
+    },
+    {
+      "bbox": [
+        125.99191,
+        508.3015,
+        340.5411,
+        518.2615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99191,
+            508.3015,
+            340.5411,
+            518.2615
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "“PracticalDesign,”Pub.:SETO,London,Sept.1999."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 45,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "“Practical Design,” Pub.: SETO, London, Sept. 1999."
+    },
+    {
+      "bbox": [
+        125.99191,
+        525.8215,
+        412.7832,
+        535.7815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99191,
+            525.8215,
+            412.7832,
+            535.7815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "I.5.Menn,C.,PrestressedConcreteBridges,Birkhäuser,Basle,535pp."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "I.5. Menn, C., Prestressed Concrete Bridges, Birkhäuser, Basle, 535 pp."
+    },
+    {
+      "bbox": [
+        125.99191,
+        543.3415,
+        485.9713,
+        553.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99191,
+            543.3415,
+            485.9713,
+            553.3015
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "I.6.Muttoni,I.;Schwartz,J.;andThürlimann,B.,DesignofConcreteStructureswith"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "I.6. Muttoni, I.; Schwartz, J.; and Thürlimann, B., Design of Concrete Structures with"
+    },
+    {
+      "bbox": [
+        125.99191,
+        554.8615,
+        340.18092,
+        564.8215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99191,
+            554.8615,
+            340.18092,
+            564.8215
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "StressFields,Birkhauser,Boston,MA,1997,143pp."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 45,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "Stress Fields, Birkhauser, Boston, MA, 1997, 143 pp."
+    },
+    {
+      "bbox": [
+        125.99191,
+        572.2615,
+        486.03124,
+        582.2215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99191,
+            572.2615,
+            486.03124,
+            582.2215
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "I.7.JointACI-ASCECommittee445,“RecentApproachestoShearDesignofStructural"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "I.7. Joint ACI-ASCE Committee 445, “Recent Approaches to Shear Design of Structural"
+    },
+    {
+      "bbox": [
+        125.99191,
+        583.7815,
+        486.11985,
+        593.7415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99191,
+            583.7815,
+            486.11985,
+            593.7415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Concrete(ACI445R-99),”AmericanConcreteInstitute,FarmingtonHills,MI,1999,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "Concrete (ACI 445R-99),” American Concrete Institute, Farmington Hills, MI, 1999,"
+    },
+    {
+      "bbox": [
+        125.99191,
+        595.3015,
+        151.03774,
+        605.2615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99191,
+            595.3015,
+            151.03774,
+            605.2615
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "55pp."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "55 pp."
+    },
+    {
+      "bbox": [
+        125.99191,
+        612.8215,
+        485.95733,
+        622.7815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99191,
+            612.8215,
+            485.95733,
+            622.7815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "I.8.Bergmeister,K.;Breen,J.E.;andJirsa,J.O.,“DimensioningoftheNodesand"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "I.8. Bergmeister, K.; Breen, J. E.; and Jirsa, J. O., “Dimensioning of the Nodes and"
+    },
+    {
+      "bbox": [
+        125.99191,
+        624.3415,
+        485.92567,
+        634.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99191,
+            624.3415,
+            485.92567,
+            634.3015
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "DevelopmentofReinforcement,”IABSEColloquiumStuttgart1991,International"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "Development of Reinforcement,” IABSE Colloquium Stuttgart 1991, International"
+    },
+    {
+      "bbox": [
+        125.99191,
+        635.8615,
+        439.91789,
+        645.8215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99191,
+            635.8615,
+            439.91789,
+            645.8215
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "AssociationforBridgeandStructuralEngineering,Zurich,1991,pp.551-556."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 43,
+      "margin_candidate": null,
+      "text": "Association for Bridge and Structural Engineering, Zurich, 1991, pp. 551-556."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.00301,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.00301,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIAppendix"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 44,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Appendix"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 1228,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "4276 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   I.5.2.1 In nodal zones bounded by struts or bearing areas, or both, βn = 1.0 I.5.2.2 In nodal zones anchoring one tie, βn = 0.80 or I.5.2.3 βn = 0.80, βn = 0.60 Clarification for I.5.2 - In two-dimensional members, such as deep beams, the nodes can be classified as C-C-C if all the members intersecting at the node are in compression; as C-C-T nodes if one of the members acting on the node is in tension; and so on, as shown in Figure 6.I.7. The effective compressive strength of the nodal zone is given by Eq. 6.I.8, as modified by Section I.5.2.1 to I.5.2.3 apply to C-C-C nodes, C-C-T nodes, and C-T-T or T-T-T nodes, respectively. The increasing degree of disruption of the nodal zones due to the incompatibility of tension strains in the ties and compression strains in the struts is reflected by the βn values. The stress on any face of the nodal zone or on any section through the nodal zone should not exceed the value given by Eq. 6.I.8, as modified by Sections I.5.2.1 to I.5.2.3. I.5.3 In a three-dimensional strut-and-tie model, the area of each face of a nodal zone shall not be less than that given in I.5.1, and the shape of each face of the nodal zones shall be similar to the shape of the projection of the end of the struts onto the corresponding faces of the nodal zones. Clarification for Sections I.5.3: In order to simplify the calculations of the geometry of a three-dimensional strut-and-tie model, this description of the shape and orientation of the faces of the nodal zones is introduced. I.6 Related References to Appendix I I.1. Schlaich, J.; Schäfer, K.; and Jennewein, M., “Toward a Consistent Design of Structural Concrete,” PCI Journal, V. 32, No. 3, May-June 1987, pp. 74-150. I.2. Collins, M. P., and Mitchell, D., Prestressed Concrete Structures, Prentice Hall Inc., Englewood Cliffs, NJ, 1991, 766 pp. I.3. MacGregor, J. G., Reinforced Concrete: Mechanics and Design, 3rd Edition., Prentice Hall, Englewood Cliffs, NJ, 1997, 939 pp. I.4. FIP Recommendations, Practical Design of Structural Concrete, FIP-Commission 3, “Practical Design,” Pub.: SETO, London, Sept. 1999. I.5. Menn, C., Prestressed Concrete Bridges, Birkhäuser, Basle, 535 pp. I.6. Muttoni, I.; Schwartz, J.; and Thürlimann, B., Design of Concrete Structures with Stress Fields, Birkhauser, Boston, MA, 1997, 143 pp. I.7. Joint ACI-ASCE Committee 445, “Recent Approaches to Shear Design of Structural Concrete (ACI 445R-99),” American Concrete Institute, Farmington Hills, MI, 1999,  55 pp. I.8. Bergmeister, K.; Breen, J. E.; and Jirsa, J. O., “Dimensioning of the Nodes and Development of Reinforcement,” IABSE Colloquium Stuttgart 1991, International Association for Bridge and Structural Engineering, Zurich, 1991, pp. 551-556. BNBC 2020Part VIAppendix",
+  "raw_text": "4276 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nI.5.2.1 In nodal zones bounded by struts or bearing areas, or both, β = 1.0\nn\nI.5.2.2 In nodal zones anchoring one tie, β = 0.80 or\nn\nI.5.2.3 β = 0.80, β = 0.60\nn n\nClarification for I.5.2 - In two-dimensional members, such as deep beams, the nodes can\nbe classified as C-C-C if all the members intersecting at the node are in compression; as\nC-C-T nodes if one of the members acting on the node is in tension; and so on, as shown\nin Figure 6.I.7. The effective compressive strength of the nodal zone is given by Eq. 6.I.8,\nas modified by Section I.5.2.1 to I.5.2.3 apply to C-C-C nodes, C-C-T nodes, and C-T-T\nor T-T-T nodes, respectively.\nThe increasing degree of disruption of the nodal zones due to the incompatibility of\ntension strains in the ties and compression strains in the struts is reflected by the β\nn\nvalues. The stress on any face of the nodal zone or on any section through the nodal zone\nshould not exceed the value given by Eq. 6.I.8, as modified by Sections I.5.2.1 to I.5.2.3.\nI.5.3 In a three-dimensional strut-and-tie model, the area of each face of a nodal zone\nshall not be less than that given in I.5.1, and the shape of each face of the nodal zones\nshall be similar to the shape of the projection of the end of the struts onto the\ncorresponding faces of the nodal zones.\nClarification for Sections I.5.3: In order to simplify the calculations of the geometry of\na three-dimensional strut-and-tie model, this description of the shape and orientation of\nthe faces of the nodal zones is introduced.\nI.6 Related References to Appendix I\nI.1. Schlaich, J.; Schäfer, K.; and Jennewein, M., “Toward a Consistent Design of\nStructural Concrete,” PCI Journal, V. 32, No. 3, May-June 1987, pp. 74-150.\nI.2. Collins, M. P., and Mitchell, D., Prestressed Concrete Structures, Prentice Hall Inc.,\nEnglewood Cliffs, NJ, 1991, 766 pp.\nI.3. MacGregor, J. G., Reinforced Concrete: Mechanics and Design, 3rd Edition., Prentice\nHall, Englewood Cliffs, NJ, 1997, 939 pp.\nI.4. FIP Recommendations, Practical Design of Structural Concrete, FIP-Commission 3,\n“Practical Design,” Pub.: SETO, London, Sept. 1999.\nI.5. Menn, C., Prestressed Concrete Bridges, Birkhäuser, Basle, 535 pp.\nI.6. Muttoni, I.; Schwartz, J.; and Thürlimann, B., Design of Concrete Structures with\nStress Fields, Birkhauser, Boston, MA, 1997, 143 pp.\nI.7. Joint ACI-ASCE Committee 445, “Recent Approaches to Shear Design of Structural\nConcrete (ACI 445R-99),” American Concrete Institute, Farmington Hills, MI, 1999,\n55 pp.\nI.8. Bergmeister, K.; Breen, J. E.; and Jirsa, J. O., “Dimensioning of the Nodes and\nDevelopment of Reinforcement,” IABSE Colloquium Stuttgart 1991, International\nAssociation for Bridge and Structural Engineering, Zurich, 1991, pp. 551-556.\nBNBC 2020 Part VI Appendix",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

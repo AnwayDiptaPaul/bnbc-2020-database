@@ -1,0 +1,1 @@
+- [In nodal zones anchoring one tie, β = 0.80 or](../../../records/27/27d68206f6f60aa60d694be1a5443f2f56f947d6f0059c7b8816ae2395a8d4f2.json) · PDF 1228

@@ -1,0 +1,36 @@
+- [3.1.1 · Figure 3.1.1 Figure 3.1.1 Separation distance for variation in occupancies and h](../records/55/5594940e346486f5113c9fb8717d6b6d38b2bade70419a08287c2f01a8d5c2e0.json) · PDF 20
+- [3.1.2 · Figure 3.1.2 Figure 3.1.2 Definition of front, side and rear of a plot](../records/c8/c83b3dc816612974e27b64bb70074fe9dd4680d58abbebb179a2ef24b8700491.json) · PDF 21
+- [3.1.3 · Figure 3.1.3 Figure 3.1.3 Restrictions for corner-plots](../records/1d/1d26f077517261ba40f227548f743bfca1590903c445299c711b746688212091.json) · PDF 21
+- [3.1.4 · Figure 3.1.4 Figure 3.1.4 Limiting envelope for stepped tower structures](../records/86/86cb8500471e445be7c798603b209bda92802afa9005acfb3b7dbd7e83103d7e.json) · PDF 30
+- [3.4.1 · Figure 3.4.1 Figure 3.4.1 Selection of glazing SHGC based on WWR](../records/03/0324e3926d2742caa57d8e94fcc1d9ffdf1a817e05f6339fcab46a8d1c4c6f44.json) · PDF 151
+- [3.4.2 · Figure 3.4.2 Figure 3.4.2 Horizontal shade: x ≥ 0.234y](../records/95/95910d6b5a2c7676c9c1753474c43ff7886d7a1167ab95064ef813f23110b8f5.json) · PDF 155
+- [3.4.3 · Figure 3.4.3 Figure 3.4.3 Horizontal Louvres: relationship between depth (x) and](../records/17/17ecb72b676ac72698e7e88f40eec08edd94333e4831da8d5735d95f35bb4179.json) · PDF 155
+- [3.4.4 · Figure 3.4.4 Figure 3.4.4 Vertical shading or louvres: relationship between dept](../records/31/314b40c22cf3bae6c960be858766ee937e158ac48fc06d244fe6e101ccf92ec8.json) · PDF 156
+- [3.B.1 · Figure 3.B.1 Figure 3.B.1 Row type development](../records/17/1729c0bcdd9baf92f30f7383dbb0e0899837689075fb34c8e0f87ee01c5a3fb4.json) · PDF 168
+- [3.B.2 · Figure 3.B.2 Figure 3.B.2 Tower block development](../records/1a/1af51b6c8718a50b9658fc637bd99df0f6f66a32eab9eb1c1bcb845c458dba4e.json) · PDF 170
+- [3.B.3 · Figure 3.B.3 Figure 3.B.3 Perimeter block development](../records/87/8718f3ae52195d88e9d73ab6fcccc043cfadfa34d5e38f14b577d455698b247d.json) · PDF 171
+- [3.B.4 · Figure 3.B.4 Figure 3.B.4 Cluster type development](../records/58/58587c6aee4d41024bc7f942f83ee8f6dad990393ca5de6604bc73e5a237adb3.json) · PDF 171
+- [3.C.1 · Figure 3.C.1 Figure 3.C.1 Cluster type Housing](../records/af/afccf006f2b58f461fd8ed0be8d6e5e5797f4135ff5e338c0f55b30e8f21469d.json) · PDF 181
+- [3.C.2 · Figure 3.C.2 Figure 3.C.2 Back to back cluster](../records/2f/2fe3cb30c080fc64a8494891103db21017c24f28f4a429d88db7ebfcd639875b.json) · PDF 182
+- [3.C.3 · Figure 3.C.3 Figure 3.C.3 Closed cluster](../records/42/42fb4cf29219aa0d1850dc2bc3c7930865f18f68661dbda8f5427a732e19ce04.json) · PDF 182
+- [3.C.4 · Figure 3.C.4 Figure 3.C.4 Cul-de-sac cluster](../records/08/08941d85f03cb6adc72d196af487ecb8e809adb9dc092888334af42afa83a64c.json) · PDF 183
+- [3.D.1 · Figure 3.D.1 Figure 3.D.1 Minimum clear floor space](../records/c8/c87518bb8a1c3a93f3cc81353f040c3fb98b284e068c8bdd38606e03ed88c0b6.json) · PDF 191
+- [3.D.2 · Minimum clear floor space (both frontal parallel approach)](../records/86/8632a40cd80008ad1d702c3ef2764d6125b5457d9d96050f46e848f782201bdd.json) · PDF 192
+- [3.D.3 · Figure 3.D.3 Figure 3.D.3 Minimum width of accessible routes](../records/df/dfd916f91ebfae823967206a45ae3cb6b0e97a217999ab04337fed3a6609e39b.json) · PDF 192
+- [3.D.4 · Figure 3.D.4 Figure 3.D.4 Limit of protruding objects](../records/f0/f0c0449375b5bde6a7ade90ce5707b5c43410d38bcf064402cebfced27da0700.json) · PDF 193
+- [3.D.5 · Figure 3.D.5 Figure 3.D.5 Limit for free-standing objects mounted on post](../records/2c/2c3ad80b3617fff6b18e64446f15c93fdacd7d014097e5440d5357bae330eb65.json) · PDF 194
+- [3.D.6 · Figure 3.D.6 Figure 3.D.6 Markings on an internal ramp](../records/52/5276cdb1b120a8d544a2411854194b28f9c5c540f380bcc1a60d2bf44914d582.json) · PDF 194
+- [3.D.7 · Figure 3.D.7 Figure 3.D.7 Protection from overhead hazard](../records/be/be32d9ecb1c2d469837fd75d8f19197511626ff4bf8e96ed55787710012fb8fd.json) · PDF 197
+- [3.D.8 · Figure 3.D.8 Figure 3.D.8 Clear width of accessible door](../records/95/95c61d0292eae7e3e40fddd61d56cdcadf5cf67052cc06cb793007e45f322f6e.json) · PDF 198
+- [3.D.9 · Figure 3.D.9 Figure 3.D.9 Minimum unobstructed space at doorway](../records/28/28dcd4fd8dd7e75577a848e8e6336804f9b5a8f6ab3504413baa81949e228ff9.json) · PDF 198
+- [3.D.10 · Preference of door handles](../records/84/8448baddd5b0d6be987ed17e997ead00f04f403d7118a2dbd007263f5f13702d.json) · PDF 199
+- [3.D.11 · Figure 3.D.11 Figure 3.D.11 Dimensions and location of vision panel](../records/fd/fd5bda59c73aa5c9b4aea660ee9113cb69c21fc5d00e99dade18934fe7218dea.json) · PDF 199
+- [3.D.12 · Figure 3.D.12 Figure 3.D.12 Access provision for turnstiles](../records/c8/c8e030b32e70d2c38f37374b1af53a6973b246139c8f866200eab0fb035e1e22.json) · PDF 199
+- [3.D.13 · Figure 3.D.13 Figure 3.D.13 Handrails](../records/cf/cf5047088e4d1982caa0b7e881fb4ab015077c548e4d7f2de9bbe444a46cdecf.json) · PDF 200
+- [3.D.14 · Figure 3.D.14 Figure 3.D.14 Curb ramp with flared sides](../records/ac/ac7564595f7ba8b332f0de504cc90e1d2fd8a2965a4e091805f7fe014f18a296.json) · PDF 201
+- [3.D.15 · Figure 3.D.15 Figure 3.D.15 Location of curb ramp at street crossing](../records/28/28a1219c862215709db5c0fc4150e96386347e12fe9a7c720e8435fbf38c03c0.json) · PDF 203
+- [3.D.16 · Figure 3.D.16 Figure 3.D.16 Location at road dividers](../records/71/7192aaec6f052087c8f39cb25d8a0c02ea49fe8967cf0c568cffb4063a87bf97.json) · PDF 203
+- [3.D.17 · Plan of straight ramp and landing](../records/ae/ae569ea72960b2e8c3434404be48ecb9b7da1ac8cb289574cfa0987a7378002a.json) · PDF 204
+- [3.D.18 · Figure 3.D.18 Figure 3.D.18 Plan of right-angled ramp and landing](../records/a6/a6e3af1601b18e48d0132c6dab7e9575ff96915dde1c78d49fbb6f90169875f1.json) · PDF 204
+- [3.D.19 · Hand rail extension (to floor or wall)](../records/ff/ff3215674e57d5410959d2133b0de3f80dc5dbd1aba268b3983b49b7c480cce1.json) · PDF 205
+- [3.D.20 · Stair detail](../records/0c/0c776a626fa9191488f5c627fc7377aa9868235024cb66b35878afa0e2ba4fde.json) · PDF 205

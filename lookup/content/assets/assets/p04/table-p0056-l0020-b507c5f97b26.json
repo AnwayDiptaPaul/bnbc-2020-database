@@ -1,0 +1,431 @@
+{
+  "bbox": [
+    125.9989,
+    543.3416,
+    300.85858,
+    553.3016
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 20,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p04:table:4.4.3:at:pdf-0056-line-0020-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "4.4.3",
+  "official_reference_id": "bnbc:2020:p04:table:4.4.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 4,
+  "pdf_page": 56,
+  "raw_line_sha256": "e97a7962da62ab3796daeae8d9eae185f3aa09620bfff4550b7d1932d3cf926b",
+  "raw_page": "raw/part-04/page-0056.json",
+  "raw_page_sha256": "6eb23b72410ff1a392af948f27b53c28a36bcaa49873df66912eeba18eb2e68c",
+  "raw_text": "Table 4.4.3: Piping for Standpipe System",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p04/table-p0056-l0020-b507c5f97b26.png",
+    "pdf_page": 56,
+    "pixel_bbox": [
+      361,
+      1576,
+      1506,
+      1941
+    ],
+    "pixels": [
+      1145,
+      365
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "42c009757087db3293a3968d81624e393248b6ee2df51e8fe1d1377e85b78ee9",
+    "source_pdf_sha256": "424375fd72f2db6f01111398a41fb13c88d841323299c34d3d49bdba53464a05",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p04",
+  "source_pdf_sha256": "424375fd72f2db6f01111398a41fb13c88d841323299c34d3d49bdba53464a05",
+  "source_region_bbox": [
+    120.4,
+    525.3416,
+    501.84,
+    646.7015
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p04:chapter:4:clause:4.2.3.12"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.9989,
+        525.3416,
+        133.73306,
+        533.7416
+      ],
+      "text": "to"
+    },
+    {
+      "bbox": [
+        136.32263,
+        525.3416,
+        148.42022,
+        533.7416
+      ],
+      "text": "the"
+    },
+    {
+      "bbox": [
+        150.96658,
+        525.3416,
+        186.01102,
+        533.7416
+      ],
+      "text": "approval"
+    },
+    {
+      "bbox": [
+        188.53112,
+        525.3416,
+        196.88161,
+        533.7416
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        199.33135,
+        525.3416,
+        211.42894,
+        533.7416
+      ],
+      "text": "the"
+    },
+    {
+      "bbox": [
+        214.09527,
+        525.3416,
+        255.34878,
+        533.7416
+      ],
+      "text": "Authority."
+    },
+    {
+      "bbox": [
+        125.9989,
+        543.3416,
+        150.33677,
+        553.3016
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.88313,
+        543.3416,
+        176.35403,
+        553.3016
+      ],
+      "text": "4.4.3:"
+    },
+    {
+      "bbox": [
+        178.92384,
+        543.3416,
+        206.58213,
+        553.3016
+      ],
+      "text": "Piping"
+    },
+    {
+      "bbox": [
+        209.1718,
+        543.3416,
+        221.98593,
+        553.3016
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        224.53228,
+        543.3416,
+        267.59071,
+        553.3016
+      ],
+      "text": "Standpipe"
+    },
+    {
+      "bbox": [
+        270.13707,
+        543.3416,
+        300.85858,
+        553.3016
+      ],
+      "text": "System"
+    },
+    {
+      "bbox": [
+        179.28047,
+        566.1416,
+        216.60859,
+        576.1016
+      ],
+      "text": "Material"
+    },
+    {
+      "bbox": [
+        336.9653,
+        566.1416,
+        376.93348,
+        576.1016
+      ],
+      "text": "Standard"
+    },
+    {
+      "bbox": [
+        129.9599,
+        584.8615,
+        159.43095,
+        594.8215
+      ],
+      "text": "Copper"
+    },
+    {
+      "bbox": [
+        161.88078,
+        584.8615,
+        182.49505,
+        594.8215
+      ],
+      "text": "Tube"
+    },
+    {
+      "bbox": [
+        273.96377,
+        584.8615,
+        301.76191,
+        594.8215
+      ],
+      "text": "ASTM"
+    },
+    {
+      "bbox": [
+        304.3246,
+        584.8615,
+        323.49042,
+        594.8215
+      ],
+      "text": "B75,"
+    },
+    {
+      "bbox": [
+        326.04526,
+        584.8615,
+        353.72335,
+        594.8215
+      ],
+      "text": "ASTM"
+    },
+    {
+      "bbox": [
+        356.28607,
+        584.8615,
+        372.89697,
+        594.8215
+      ],
+      "text": "B88"
+    },
+    {
+      "bbox": [
+        129.9599,
+        600.8215,
+        159.43098,
+        610.7815
+      ],
+      "text": "Copper"
+    },
+    {
+      "bbox": [
+        162.00078,
+        600.8215,
+        176.33155,
+        610.7815
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        178.92122,
+        600.8215,
+        234.42028,
+        610.7815
+      ],
+      "text": "Copper-Alloy"
+    },
+    {
+      "bbox": [
+        236.7699,
+        600.8215,
+        257.50413,
+        610.7815
+      ],
+      "text": "Tube"
+    },
+    {
+      "bbox": [
+        273.96377,
+        600.8215,
+        301.76191,
+        610.7815
+      ],
+      "text": "ASTM"
+    },
+    {
+      "bbox": [
+        304.3246,
+        600.8215,
+        325.97569,
+        610.7815
+      ],
+      "text": "B251"
+    },
+    {
+      "bbox": [
+        129.9599,
+        616.7815,
+        149.88757,
+        626.7415
+      ],
+      "text": "Steel"
+    },
+    {
+      "bbox": [
+        152.40767,
+        616.7815,
+        170.26187,
+        626.7415
+      ],
+      "text": "Pipe"
+    },
+    {
+      "bbox": [
+        273.96377,
+        616.7815,
+        301.76191,
+        626.7415
+      ],
+      "text": "ASTM"
+    },
+    {
+      "bbox": [
+        304.3246,
+        616.7815,
+        323.97036,
+        626.7415
+      ],
+      "text": "A55,"
+    },
+    {
+      "bbox": [
+        326.52526,
+        616.7815,
+        354.20336,
+        626.7415
+      ],
+      "text": "ASTM"
+    },
+    {
+      "bbox": [
+        356.76608,
+        616.7815,
+        381.45195,
+        626.7415
+      ],
+      "text": "A120,"
+    },
+    {
+      "bbox": [
+        384.00686,
+        616.7815,
+        411.80497,
+        626.7415
+      ],
+      "text": "ASTM"
+    },
+    {
+      "bbox": [
+        414.36769,
+        616.7815,
+        436.49873,
+        626.7415
+      ],
+      "text": "A135"
+    },
+    {
+      "bbox": [
+        129.9599,
+        632.7415,
+        165.3644,
+        642.7015
+      ],
+      "text": "Wrought"
+    },
+    {
+      "bbox": [
+        167.8844,
+        632.7415,
+        187.93214,
+        642.7015
+      ],
+      "text": "Steel"
+    },
+    {
+      "bbox": [
+        190.45224,
+        632.7415,
+        198.80273,
+        642.7015
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        201.37253,
+        632.7415,
+        218.10335,
+        642.7015
+      ],
+      "text": "Iron"
+    },
+    {
+      "bbox": [
+        273.96377,
+        632.7415,
+        297.19467,
+        642.7015
+      ],
+      "text": "ANSI"
+    },
+    {
+      "bbox": [
+        299.76449,
+        632.7415,
+        328.97573,
+        642.7015
+      ],
+      "text": "B36.10"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

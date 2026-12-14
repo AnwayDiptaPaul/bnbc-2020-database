@@ -1,0 +1,163 @@
+{
+  "bbox": [
+    197.99874,
+    128.87358,
+    450.05339,
+    139.43358
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 3,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.7.42:at:pdf-0566-line-0003",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.7.42",
+  "official_reference_id": "bnbc:2020:p06:equation:6.7.42",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 566,
+  "raw_line_sha256": "cf38207121d285ab500abc5152c74816a3073a680ea579d81f499e0b701378c2",
+  "raw_page": "raw/part-06/page-0566.json",
+  "raw_page_sha256": "f84346b1268fadafe267d302d0d85f8f9bb6b66c22d2eacf4b65fd9dc0ad71c4",
+  "raw_text": "p(cid:2)(cid:7) = (cid:6)(cid:8) (6.7.42)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        107.87328,
+        441.86459,
+        118.43358
+      ],
+      "line": 2,
+      "text": "The cracking moment strength of the wall p(cid:2)(cid:7) shall be determined by:"
+    },
+    {
+      "bbox": [
+        197.99874,
+        128.87358,
+        450.05339,
+        139.43358
+      ],
+      "line": 3,
+      "text": "p(cid:2)(cid:7) = (cid:6)(cid:8) (6.7.42)"
+    },
+    {
+      "bbox": [
+        228.47972,
+        135.04062,
+        234.05535,
+        145.60062
+      ],
+      "line": 4,
+      "text": "."
+    },
+    {
+      "bbox": [
+        125.9988,
+        149.87358,
+        419.76419,
+        160.43358
+      ],
+      "line": 5,
+      "text": "The modulus of rupture, (cid:6)(cid:7) shall be determined form Table 6.7.13."
+    },
+    {
+      "bbox": [
+        126.11863,
+        172.31358,
+        345.8119,
+        182.99358
+      ],
+      "line": 6,
+      "text": "Table 6.7.13: Values of the Modulus of Rupture, (cid:23)(cid:26)"
+    },
+    {
+      "bbox": [
+        146.8799,
+        196.56068,
+        462.96456,
+        206.52068
+      ],
+      "line": 7,
+      "text": "Type of Masonry Fully Grouted Partially Grouted"
+    },
+    {
+      "bbox": [
+        129.9599,
+        214.72244,
+        449.94381,
+        226.9322
+      ],
+      "line": 8,
+      "text": "Solid Masonry 0.17(cid:30)(cid:6)f r ≤0.65 N/mm q Not allowed"
+    },
+    {
+      "bbox": [
+        129.9599,
+        236.20244,
+        474.02459,
+        248.4122
+      ],
+      "line": 9,
+      "text": "Hollow Unit Masonry 0.33(cid:30)(cid:6)f r ≤1.2 N/mm q 0.21(cid:30)(cid:6)f r ≤0.65 N/mm q"
+    },
+    {
+      "bbox": [
+        126.1199,
+        269.99348,
+        257.3747,
+        280.55348
+      ],
+      "line": 10,
+      "text": "7.7.2 Design of Shear Walls"
+    },
+    {
+      "bbox": [
+        126.00013,
+        289.31348,
+        486.09553,
+        299.87348
+      ],
+      "line": 11,
+      "text": "Based on ultimate strength design, the procedures described below may be used"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0566-l0003-b256ee831103.png",
+    "pdf_page": 566,
+    "pixel_bbox": [
+      367,
+      314,
+      1506,
+      467
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "8063d6b27f1eb0200b8b3215237cd87a504382628f4c3e9d4401fdbbefa47bdf",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    104.87358,
+    501.84,
+    155.43358
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.7.1.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

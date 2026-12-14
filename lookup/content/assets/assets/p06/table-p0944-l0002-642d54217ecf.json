@@ -1,0 +1,602 @@
+{
+  "bbox": [
+    129.71982,
+    100.4214,
+    445.78714,
+    110.3814
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "grid_alternatives_unreviewed",
+  "grid_alternatives": [
+    {
+      "bbox": [
+        125.29,
+        116.64,
+        485.28,
+        643.2
+      ],
+      "cell_bboxes": [
+        [
+          [
+            125.29,
+            116.63999999999999,
+            485.28,
+            168.48000000000002
+          ],
+          null,
+          null
+        ],
+        [
+          [
+            125.29,
+            168.48000000000002,
+            485.28,
+            211.98000000000008
+          ],
+          null,
+          null
+        ],
+        [
+          [
+            125.29,
+            211.98000000000008,
+            129.0,
+            247.14000000000004
+          ],
+          [
+            129.0,
+            211.98000000000008,
+            481.79999999999995,
+            229.56000000000006
+          ],
+          [
+            481.79999999999995,
+            211.98000000000008,
+            485.28,
+            247.14000000000004
+          ]
+        ],
+        [
+          null,
+          [
+            129.0,
+            229.56000000000006,
+            481.79999999999995,
+            247.14000000000004
+          ],
+          null
+        ],
+        [
+          [
+            125.29,
+            247.14000000000004,
+            485.28,
+            303.84000000000003
+          ],
+          null,
+          null
+        ],
+        [
+          [
+            125.29,
+            303.84000000000003,
+            485.28,
+            365.04
+          ],
+          null,
+          null
+        ],
+        [
+          [
+            125.29,
+            365.04,
+            485.28,
+            411.48
+          ],
+          null,
+          null
+        ],
+        [
+          [
+            125.29,
+            411.48,
+            485.28,
+            452.28000000000003
+          ],
+          null,
+          null
+        ],
+        [
+          [
+            125.29,
+            452.28000000000003,
+            485.28,
+            515.4
+          ],
+          null,
+          null
+        ],
+        [
+          [
+            125.29,
+            515.4,
+            485.28,
+            562.5
+          ],
+          null,
+          null
+        ],
+        [
+          [
+            125.29,
+            562.5,
+            129.0,
+            586.14
+          ],
+          [
+            129.0,
+            562.5,
+            481.79999999999995,
+            586.14
+          ],
+          [
+            481.79999999999995,
+            562.5,
+            485.28,
+            586.14
+          ]
+        ],
+        [
+          [
+            125.29,
+            586.14,
+            485.28,
+            643.2
+          ],
+          null,
+          null
+        ]
+      ],
+      "method": "pdfplumber_line_grid",
+      "numeric_use": "prohibited",
+      "review_status": "unreviewed",
+      "rows": [
+        [
+          "",
+          null,
+          null
+        ],
+        [
+          "",
+          null,
+          null
+        ],
+        [
+          "",
+          "SECTION 3– WELDED JOINTS JOINING COMPONENTS OF BUILT-UP",
+          ""
+        ],
+        [
+          null,
+          "MEMBERS",
+          null
+        ],
+        [
+          "",
+          null,
+          null
+        ],
+        [
+          "3.2",
+          null,
+          null
+        ],
+        [
+          "",
+          null,
+          null
+        ],
+        [
+          "",
+          null,
+          null
+        ],
+        [
+          "3.5",
+          null,
+          null
+        ],
+        [
+          "",
+          null,
+          null
+        ],
+        [
+          "",
+          "SECTION 4– LONGITUDINAL FILLET WELDED END CONNECTIONS",
+          ""
+        ],
+        [
+          "4.1",
+          null,
+          null
+        ]
+      ]
+    }
+  ],
+  "headers": null,
+  "identity_reconciliation": {
+    "case_id": "A36-02",
+    "classification": "caption_candidate",
+    "kind": "table",
+    "occurrence_id": "bnbc:2020:p06:table:6.10.14b:at:pdf-0944-line-0002-char-0000",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Caption/formula is a source definition or explicitly repeated source expression.",
+    "review_scope": "source identity/layout only; all values/conditions unreviewed"
+  },
+  "kind": "table",
+  "line": 2,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.10.14b:at:pdf-0944-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.10.14b",
+  "official_reference_id": "bnbc:2020:p06:table:6.10.14b",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 944,
+  "raw_line_sha256": "6b806e4eb9309c88e116045f8b6178eaa33d9ad0685a70e44c6c6693f525f8f3",
+  "raw_page": "raw/part-06/page-0944.json",
+  "raw_page_sha256": "d1c6bd9267913ffe5b8257830da86a766890ffab0bd1e9618c90244621f23a45",
+  "raw_text": "Table 6.10.14b: Fatigue Design Parameters (Illustrated Typical Examples)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p0944-l0002-642d54217ecf.png",
+    "pdf_page": 944,
+    "pixel_bbox": [
+      361,
+      247,
+      1506,
+      1923
+    ],
+    "pixels": [
+      1145,
+      1676
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "fcc919cbf4c0b185b025e528d12e3653a45a3a2f8fe3c1424cfc7926545683d3",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    82.4214,
+    501.84,
+    640.8215
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.17.5"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.9999,
+        82.4214,
+        150.5281,
+        83.8923
+      ],
+      "text": "3992"
+    },
+    {
+      "bbox": [
+        214.6751,
+        82.4214,
+        249.67517,
+        83.8923
+      ],
+      "text": "evsjv‡`k"
+    },
+    {
+      "bbox": [
+        252.96111,
+        82.4214,
+        281.41335,
+        83.8923
+      ],
+      "text": "†M‡RU,"
+    },
+    {
+      "bbox": [
+        284.6432,
+        82.4214,
+        319.68939,
+        83.8923
+      ],
+      "text": "AwZwi³,"
+    },
+    {
+      "bbox": [
+        323.04501,
+        82.4214,
+        355.57697,
+        83.8923
+      ],
+      "text": "†deªæqvwi"
+    },
+    {
+      "bbox": [
+        358.80483,
+        82.4214,
+        372.12937,
+        83.8923
+      ],
+      "text": "11,"
+    },
+    {
+      "bbox": [
+        375.3694,
+        82.4214,
+        397.26074,
+        83.8923
+      ],
+      "text": "2021"
+    },
+    {
+      "bbox": [
+        129.71982,
+        100.4214,
+        154.05769,
+        110.3814
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        156.60405,
+        100.4214,
+        195.67531,
+        110.3814
+      ],
+      "text": "6.10.14b:"
+    },
+    {
+      "bbox": [
+        198.24512,
+        100.4214,
+        230.02494,
+        110.3814
+      ],
+      "text": "Fatigue"
+    },
+    {
+      "bbox": [
+        232.45123,
+        100.4214,
+        261.26262,
+        110.3814
+      ],
+      "text": "Design"
+    },
+    {
+      "bbox": [
+        263.41562,
+        100.4214,
+        312.76402,
+        110.3814
+      ],
+      "text": "Parameters"
+    },
+    {
+      "bbox": [
+        315.25707,
+        100.4214,
+        363.63096,
+        110.3814
+      ],
+      "text": "(Illustrated"
+    },
+    {
+      "bbox": [
+        366.14388,
+        100.4214,
+        398.43199,
+        110.3814
+      ],
+      "text": "Typical"
+    },
+    {
+      "bbox": [
+        400.9521,
+        100.4214,
+        445.78714,
+        110.3814
+      ],
+      "text": "Examples)"
+    },
+    {
+      "bbox": [
+        140.1599,
+        219.4616,
+        185.01847,
+        229.4216
+      ],
+      "text": "SECTION"
+    },
+    {
+      "bbox": [
+        187.56123,
+        219.4616,
+        197.57197,
+        229.4216
+      ],
+      "text": "3–"
+    },
+    {
+      "bbox": [
+        200.16154,
+        219.4616,
+        244.54006,
+        229.4216
+      ],
+      "text": "WELDED"
+    },
+    {
+      "bbox": [
+        247.08292,
+        219.4616,
+        283.21097,
+        229.4216
+      ],
+      "text": "JOINTS"
+    },
+    {
+      "bbox": [
+        285.72398,
+        219.4616,
+        328.49913,
+        229.4216
+      ],
+      "text": "JOINING"
+    },
+    {
+      "bbox": [
+        330.96523,
+        219.4616,
+        402.61438,
+        229.4216
+      ],
+      "text": "COMPONENTS"
+    },
+    {
+      "bbox": [
+        405.12729,
+        219.4616,
+        419.00152,
+        229.4216
+      ],
+      "text": "OF"
+    },
+    {
+      "bbox": [
+        421.56784,
+        219.4616,
+        469.16302,
+        229.4216
+      ],
+      "text": "BUILT-UP"
+    },
+    {
+      "bbox": [
+        278.7599,
+        230.9816,
+        330.36848,
+        240.9416
+      ],
+      "text": "MEMBERS"
+    },
+    {
+      "bbox": [
+        128.9999,
+        348.7016,
+        141.53065,
+        358.6616
+      ],
+      "text": "3.2"
+    },
+    {
+      "bbox": [
+        128.9999,
+        499.0615,
+        141.53065,
+        509.0215
+      ],
+      "text": "3.5"
+    },
+    {
+      "bbox": [
+        141.5999,
+        569.9815,
+        186.45847,
+        579.9415
+      ],
+      "text": "SECTION"
+    },
+    {
+      "bbox": [
+        189.00123,
+        569.9815,
+        199.01197,
+        579.9415
+      ],
+      "text": "4–"
+    },
+    {
+      "bbox": [
+        201.60154,
+        569.9815,
+        280.95427,
+        579.9415
+      ],
+      "text": "LONGITUDINAL"
+    },
+    {
+      "bbox": [
+        283.44383,
+        569.9815,
+        320.07539,
+        579.9415
+      ],
+      "text": "FILLET"
+    },
+    {
+      "bbox": [
+        322.68502,
+        569.9815,
+        367.06354,
+        579.9415
+      ],
+      "text": "WELDED"
+    },
+    {
+      "bbox": [
+        369.6063,
+        569.9815,
+        390.7042,
+        579.9415
+      ],
+      "text": "END"
+    },
+    {
+      "bbox": [
+        393.24696,
+        569.9815,
+        467.6559,
+        579.9415
+      ],
+      "text": "CONNECTIONS"
+    },
+    {
+      "bbox": [
+        128.9999,
+        626.8615,
+        141.53065,
+        636.8215
+      ],
+      "text": "4.1"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

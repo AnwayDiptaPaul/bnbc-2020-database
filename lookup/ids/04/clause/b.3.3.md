@@ -1,0 +1,1 @@
+- [Deflagration venting is provided for enclosures to minimize structural damage to](../../../records/04/04ccd7eaf13b52495ee6a7c0570da5d1f7d7d9050dc9f4a919e2c92b57d4ea1a.json) · PDF 97

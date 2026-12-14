@@ -1,0 +1,1769 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3211\n2.5.7.6 Horizontal torsional moments\nDesign shall accommodate increase in storey shear forces resulting from\nprobable horizontal torsional moments on rigid floor diaphragms. Computation\nof such moments shall be as follows:\n2.5.7.6.1 In-built torsional effects: When there is in-built eccentricity between\ncentre of mass and centre of rigidity (lateral resistance) at floor levels, rigid\ndiaphrag ms at each level will be subject to torsional moment 9\".\n2.5.7.6.2 Accidental torsional effects: In order to account for uncertainties in\nthe location of masses and in the spatial variation of the seismic motion,\naccidental torsional effects need to be always considered. The accidental\nmoment 9\"' is determined assuming the storey mass to be displaced from the\ncalculated centre of mass a distance equal to 5 percent of the building\ndimension at that level perpendicular to the direction of the force under\nconsideration. The accidental torsional moment 9\"'(cid:11) at level (cid:24) is given as:\nM e F\ntai ai i\n(6.2.43)\nWhere,\ne \nai\naccidental eccentricity of floor mass at level i applied in the same\n±\ndirection at all floors 5 0.056(cid:11)\n6(cid:11) 5 floor dimension perpendicular to the direction of seismic force\nconsidered.\nWhere torsional irregularity exists (Sec 2.5.5.3.1) for Seismic Design Category\nC or D, the irregularity effects shall be accounted for by increasing the\naccidental torsion 9\"' at each level by a torsional amplification factor, (cid:1)(cid:27) as\nillustrated in Figure 6.2.29 determined from the following equation:\n&(cid:28)(cid:29)(cid:30) (cid:15)\n% '\n(cid:1)(cid:27) 5 &(cid:29) ≤ 3.0 (6.2.44)\n1.(cid:15) ·Þ\nWhere,\n(cid:23)\\'(cid:27) 5 Maximum displacement at level-x computed assuming (cid:1)(cid:28) 51.\n(cid:23)'¼(cid:7) 5 Average displacements at extreme points of the building at level-x\ncomputed assuming (cid:1)(cid:28) 51.\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.9496,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.9496,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213211"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3211"
+    },
+    {
+      "bbox": [
+        125.9999,
+        113.20032,
+        296.85322,
+        123.76032
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            113.20032,
+            296.85322,
+            123.76032
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.5.7.6Horizontaltorsionalmoments"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 33,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "2.5.7.6 Horizontal torsional moments"
+    },
+    {
+      "bbox": [
+        125.9999,
+        133.24032,
+        486.13802,
+        143.80062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            133.24032,
+            486.13802,
+            143.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Designshallaccommodateincreaseinstoreyshearforcesresultingfrom"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Design shall accommodate increase in storey shear forces resulting from"
+    },
+    {
+      "bbox": [
+        125.9999,
+        147.16062,
+        486.12721,
+        157.72062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            147.16062,
+            486.12721,
+            157.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "probablehorizontaltorsionalmomentsonrigidfloordiaphragms.Computation"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "probable horizontal torsional moments on rigid floor diaphragms. Computation"
+    },
+    {
+      "bbox": [
+        125.9999,
+        161.20062,
+        288.62402,
+        171.76062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            161.20062,
+            288.62402,
+            171.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "ofsuchmomentsshallbeasfollows:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "of such moments shall be as follows:"
+    },
+    {
+      "bbox": [
+        125.9999,
+        181.24062,
+        484.69021,
+        191.80062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            181.24062,
+            484.69021,
+            191.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.5.7.6.1In-builttorsionaleffects:Whenthereisin-builteccentricitybetween"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "2.5.7.6.1 In-built torsional effects: When there is in-built eccentricity between"
+    },
+    {
+      "bbox": [
+        125.9999,
+        195.16062,
+        484.65611,
+        205.72062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            195.16062,
+            484.65611,
+            205.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "centreofmassandcentreofrigidity(lateralresistance)atfloorlevels,rigid"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "centre of mass and centre of rigidity (lateral resistance) at floor levels, rigid"
+    },
+    {
+      "bbox": [
+        125.9999,
+        209.20062,
+        414.48054,
+        219.76062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            209.20062,
+            409.05318,
+            219.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "diaphragmsateachlevelwillbesubjecttotorsionalmoment9"
+        },
+        {
+          "bbox": [
+            408.48017,
+            209.64462,
+            411.80025,
+            217.20462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "\""
+        },
+        {
+          "bbox": [
+            412.31986,
+            209.20062,
+            414.48054,
+            219.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 53,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "diaphrag ms at each level will be subject to torsional moment 9\"."
+    },
+    {
+      "bbox": [
+        125.99691,
+        229.24052,
+        484.68791,
+        239.80062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99691,
+            229.24052,
+            484.68791,
+            239.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.5.7.6.2Accidentaltorsionaleffects:Inordertoaccountforuncertaintiesin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "2.5.7.6.2 Accidental torsional effects: In order to account for uncertainties in"
+    },
+    {
+      "bbox": [
+        125.99685,
+        243.16052,
+        484.68591,
+        253.72052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99685,
+            243.16052,
+            484.68591,
+            253.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "thelocationofmassesandinthespatialvariationoftheseismicmotion,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "the location of masses and in the spatial variation of the seismic motion,"
+    },
+    {
+      "bbox": [
+        125.99685,
+        257.20052,
+        484.65825,
+        267.76052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99685,
+            257.20052,
+            484.65825,
+            267.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "accidentaltorsionaleffectsneedtobealwaysconsidered.Theaccidental"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "accidental torsional effects need to be always considered. The accidental"
+    },
+    {
+      "bbox": [
+        125.99685,
+        271.24052,
+        484.66796,
+        281.80052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99685,
+            271.24052,
+            175.64674,
+            281.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "moment9"
+        },
+        {
+          "bbox": [
+            175.07941,
+            271.68452,
+            183.15554,
+            279.24452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "\"'"
+        },
+        {
+          "bbox": [
+            186.59699,
+            271.24052,
+            484.66796,
+            281.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "isdeterminedassumingthestoreymasstobedisplacedfromthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 60,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "moment 9\"' is determined assuming the storey mass to be displaced from the"
+    },
+    {
+      "bbox": [
+        125.99885,
+        285.16052,
+        484.73219,
+        295.72052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99885,
+            285.16052,
+            484.73219,
+            295.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "calculatedcentreofmassadistanceequalto5percentofthebuilding"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "calculated centre of mass a distance equal to 5 percent of the building"
+    },
+    {
+      "bbox": [
+        125.99955,
+        299.20052,
+        484.7306,
+        309.76052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99955,
+            299.20052,
+            484.7306,
+            309.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "dimensionatthatlevelperpendiculartothedirectionoftheforceunder"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "dimension at that level perpendicular to the direction of the force under"
+    },
+    {
+      "bbox": [
+        125.99955,
+        313.24052,
+        453.62071,
+        323.80052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99955,
+            313.24052,
+            351.2155,
+            323.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "consideration.Theaccidentaltorsionalmoment9"
+        },
+        {
+          "bbox": [
+            350.63992,
+            313.68452,
+            361.20866,
+            321.24452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "\"'(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            364.19721,
+            313.24052,
+            453.62071,
+            323.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "atlevel(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)isgivenas:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 68,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "consideration. The accidental torsional moment 9\"'(cid:11) at level (cid:24) is given as:"
+    },
+    {
+      "bbox": [
+        195.11634,
+        328.4663,
+        245.05089,
+        339.47221
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            195.11634,
+            328.49921,
+            203.79045,
+            339.47221
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.973,
+          "text": "M"
+        },
+        {
+          "bbox": [
+            218.15831,
+            328.4663,
+            224.17104,
+            339.4393
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.973,
+          "text": ""
+        },
+        {
+          "bbox": [
+            226.07822,
+            328.49921,
+            245.05089,
+            339.47221
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.973,
+          "text": "eF"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.973
+        },
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 10.973
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "M e F"
+    },
+    {
+      "bbox": [
+        203.99577,
+        332.8193,
+        246.8677,
+        341.7973
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            203.99577,
+            332.8193,
+            246.8677,
+            341.7973
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.978,
+          "text": "taiaii"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.978
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "tai ai i"
+    },
+    {
+      "bbox": [
+        413.63839,
+        339.16052,
+        450.05555,
+        349.72052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            413.63839,
+            339.16052,
+            450.05555,
+            349.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(6.2.43)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "(6.2.43)"
+    },
+    {
+      "bbox": [
+        125.998,
+        371.20052,
+        158.27495,
+        381.76052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.998,
+            371.20052,
+            158.27495,
+            381.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        163.55995,
+        376.3746,
+        186.42306,
+        388.5346
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            163.55995,
+            376.3746,
+            168.94873,
+            388.5346
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 12.16,
+          "text": "e"
+        },
+        {
+          "bbox": [
+            179.7599,
+            376.3746,
+            186.42306,
+            388.5346
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 12.16,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 12.16
+        },
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 12.16
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "e "
+    },
+    {
+      "bbox": [
+        168.8399,
+        381.881,
+        175.92178,
+        391.001
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            168.8399,
+            381.881,
+            175.92178,
+            391.001
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.12,
+          "text": "ai"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.12
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "ai"
+    },
+    {
+      "bbox": [
+        190.91787,
+        392.08052,
+        486.10989,
+        402.64052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            190.91787,
+            392.08052,
+            486.10989,
+            402.64052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "accidentaleccentricityoffloormassatleveliappliedinthesame"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "accidental eccentricity of floor mass at level i applied in the same"
+    },
+    {
+      "bbox": [
+        268.32031,
+        400.78676,
+        276.19364,
+        411.34676
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            268.32031,
+            400.78676,
+            276.19364,
+            411.34676
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56,
+          "text": "±"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "IIZKYS+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "±"
+    },
+    {
+      "bbox": [
+        161.99992,
+        407.08052,
+        304.08878,
+        417.64052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99992,
+            407.08052,
+            301.40986,
+            417.64052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "directionatallfloors50.056"
+        },
+        {
+          "bbox": [
+            301.44026,
+            407.52452,
+            304.08878,
+            415.08452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 26,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "direction at all floors 5 0.056(cid:11)"
+    },
+    {
+      "bbox": [
+        161.9987,
+        428.08052,
+        486.11031,
+        438.64052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.9987,
+            428.08052,
+            167.60595,
+            438.64052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "6"
+        },
+        {
+          "bbox": [
+            167.63996,
+            428.52452,
+            170.28848,
+            436.08452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            173.88008,
+            428.08052,
+            486.11031,
+            438.64052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5floordimensionperpendiculartothedirectionofseismicforce"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 57,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "6(cid:11) 5 floor dimension perpendicular to the direction of seismic force"
+    },
+    {
+      "bbox": [
+        162.0007,
+        443.08042,
+        213.96128,
+        453.64052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.0007,
+            443.08042,
+            213.96128,
+            453.64052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "considered."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "considered."
+    },
+    {
+      "bbox": [
+        126.00004,
+        470.08042,
+        484.71917,
+        480.64042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00004,
+            470.08042,
+            484.71917,
+            480.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Wheretorsionalirregularityexists(Sec2.5.5.3.1)forSeismicDesignCategory"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "Where torsional irregularity exists (Sec 2.5.5.3.1) for Seismic Design Category"
+    },
+    {
+      "bbox": [
+        126.00004,
+        485.08042,
+        484.67177,
+        495.64042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00004,
+            485.08042,
+            484.67177,
+            495.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "CorD,theirregularityeffectsshallbeaccountedforbyincreasingthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "C or D, the irregularity effects shall be accounted for by increasing the"
+    },
+    {
+      "bbox": [
+        126.00004,
+        500.08042,
+        484.6493,
+        510.64042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00004,
+            500.08042,
+            220.89283,
+            510.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "accidentaltorsion9"
+        },
+        {
+          "bbox": [
+            220.3195,
+            500.52442,
+            228.39562,
+            508.08442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "\"'"
+        },
+        {
+          "bbox": [
+            232.79705,
+            500.08042,
+            465.91417,
+            510.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "ateachlevelbyatorsionalamplificationfactor,(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            465.95889,
+            500.52442,
+            470.41836,
+            508.08442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            474.95707,
+            500.08042,
+            484.6493,
+            510.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "as"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 70,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "accidental torsion 9\"' at each level by a torsional amplification factor, (cid:1)(cid:27) as"
+    },
+    {
+      "bbox": [
+        125.99605,
+        515.08042,
+        429.74325,
+        525.64042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99605,
+            515.08042,
+            429.74325,
+            525.64042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "illustratedinFigure6.2.29determinedfromthefollowingequation:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "illustrated in Figure 6.2.29 determined from the following equation:"
+    },
+    {
+      "bbox": [
+        233.03978,
+        534.27898,
+        266.36622,
+        542.72458
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            233.03978,
+            534.52714,
+            237.83054,
+            542.56714
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 8.04,
+          "text": "&"
+        },
+        {
+          "bbox": [
+            237.83965,
+            536.24458,
+            252.74066,
+            542.72458
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 6.48,
+          "text": "(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)"
+        },
+        {
+          "bbox": [
+            261.7199,
+            534.27898,
+            266.36622,
+            542.31898
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 24,
+          "font": "IIZKYS+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 1,
+          "font": "IIZKYS+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "&(cid:28)(cid:29)(cid:30) (cid:15)"
+    },
+    {
+      "bbox": [
+        224.64077,
+        541.05514,
+        261.69611,
+        552.09514
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            224.64077,
+            541.05514,
+            261.69611,
+            552.09514
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 11.04,
+          "text": "%'"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "IIZKYS+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "% '"
+    },
+    {
+      "bbox": [
+        198.00049,
+        546.52714,
+        450.05326,
+        558.55498
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00049,
+            547.51498,
+            204.97553,
+            558.55498
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            204.96024,
+            548.07898,
+            209.70285,
+            556.11898
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            213.36025,
+            547.51498,
+            221.59146,
+            558.55498
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04,
+          "text": "5"
+        },
+        {
+          "bbox": [
+            239.87976,
+            546.52714,
+            244.67052,
+            554.56714
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 8.04,
+          "text": "&"
+        },
+        {
+          "bbox": [
+            244.67963,
+            548.24458,
+            249.04532,
+            554.72458
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 6.48,
+          "text": "(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)"
+        },
+        {
+          "bbox": [
+            269.7596,
+            547.51498,
+            295.5465,
+            558.55498
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04,
+          "text": "≤3.0"
+        },
+        {
+          "bbox": [
+            413.75848,
+            547.24042,
+            450.05326,
+            557.80042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(6.2.44)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 12,
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04
+        },
+        {
+          "characters": 8,
+          "font": "IIZKYS+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 1,
+          "font": "IIZKYS+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "(cid:1)(cid:27) 5 &(cid:29) ≤ 3.0 (6.2.44)"
+    },
+    {
+      "bbox": [
+        228.83978,
+        551.31898,
+        257.19396,
+        559.35898
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            228.83978,
+            551.31898,
+            239.84875,
+            559.35898
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "1.(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        },
+        {
+          "bbox": [
+            248.9994,
+            552.10666,
+            257.19396,
+            558.58666
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.48,
+          "text": "·Þ"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 10,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "1.(cid:15) ·Þ"
+    },
+    {
+      "bbox": [
+        125.99827,
+        591.16042,
+        158.27597,
+        601.72042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99827,
+            591.16042,
+            158.27597,
+            601.72042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        153.00028,
+        611.20042,
+        469.08138,
+        622.51498
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            153.00028,
+            611.47498,
+            158.92851,
+            622.51498
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            158.51977,
+            612.03898,
+            175.86269,
+            620.07898
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "\\'(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            179.5198,
+            611.47498,
+            187.75101,
+            622.51498
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04,
+          "text": "5"
+        },
+        {
+          "bbox": [
+            189.95803,
+            611.20042,
+            432.88784,
+            621.76042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Maximumdisplacementatlevel-xcomputedassuming"
+        },
+        {
+          "bbox": [
+            435.12023,
+            611.47498,
+            442.09527,
+            622.51498
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            442.07998,
+            611.91898,
+            446.34914,
+            619.95898
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)"
+        },
+        {
+          "bbox": [
+            449.76036,
+            611.47498,
+            467.02434,
+            622.51498
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04,
+          "text": "51"
+        },
+        {
+          "bbox": [
+            466.92069,
+            611.20042,
+            469.08138,
+            621.76042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 45,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 18,
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "(cid:23)\\'(cid:27) 5 Maximum displacement at level-x computed assuming (cid:1)(cid:28) 51."
+    },
+    {
+      "bbox": [
+        153.00128,
+        631.24042,
+        486.05705,
+        642.55498
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            153.00128,
+            631.51498,
+            158.92951,
+            642.55498
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            158.52077,
+            632.07898,
+            173.41731,
+            640.11898
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "'¼(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)"
+        },
+        {
+          "bbox": [
+            177.00059,
+            631.51498,
+            185.2318,
+            642.55498
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04,
+          "text": "5"
+        },
+        {
+          "bbox": [
+            187.91861,
+            631.24042,
+            486.05705,
+            641.80042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Averagedisplacementsatextremepointsofthebuildingatlevel-x"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 57,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "(cid:23)'¼(cid:7) 5 Average displacements at extreme points of the building at level-x"
+    },
+    {
+      "bbox": [
+        153.00128,
+        645.16042,
+        279.23984,
+        656.47498
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            153.00128,
+            645.16042,
+            243.16951,
+            655.72042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "computedassuming"
+        },
+        {
+          "bbox": [
+            245.39946,
+            645.43498,
+            252.3745,
+            656.47498
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            252.35921,
+            645.87898,
+            256.62836,
+            653.91898
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)"
+        },
+        {
+          "bbox": [
+            259.91882,
+            645.43498,
+            277.18279,
+            656.47498
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04,
+          "text": "51"
+        },
+        {
+          "bbox": [
+            277.07915,
+            645.16042,
+            279.23984,
+            655.72042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 17,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "computed assuming (cid:1)(cid:28) 51."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 39,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 163,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3211       2.5.7.6 Horizontal torsional moments   Design shall accommodate increase in storey shear forces resulting from probable horizontal torsional moments on rigid floor diaphragms. Computation of such moments shall be as follows: 2.5.7.6.1 In-built torsional effects: When there is in-built eccentricity between centre of mass and centre of rigidity (lateral resistance) at floor levels, rigid diaphragms at each level will be subject to torsional moment 9\". 2.5.7.6.2 Accidental torsional effects: In order to account for uncertainties in the location of masses and in the spatial variation of the seismic motion, accidental torsional effects need to be always considered. The accidental moment 9\"' is determined assuming the storey mass to be displaced from the calculated centre of mass a distance equal to 5 percent of the building dimension at that level perpendicular to the direction of the force under consideration. The accidental torsional moment 9\"'(cid:11) at level (cid:24) is given as:   (6.2.43) Where, aie accidental eccentricity of floor mass at level i applied in the same direction at all floors 5±0.056(cid:11)  6(cid:11)5 floor dimension perpendicular to the direction of seismic force considered. Where torsional irregularity exists (Sec 2.5.5.3.1) for Seismic Design Category  C or D, the irregularity effects shall be accounted for by increasing the accidental torsion 9\"' at each level by a torsional amplification factor, (cid:1)(cid:27) as illustrated in Figure 6.2.29 determined from the following equation: (cid:1)(cid:27)5%&(cid:28)(cid:29)(cid:30)1.(cid:15)&(cid:29)·Þ'(cid:15)≤3.0 (6.2.44) Where,  (cid:23)\\'(cid:27)5 Maximum displacement at level-x computed assuming (cid:1)(cid:28)51. (cid:23)'¼(cid:7)5 Average displacements at extreme points of the building at level-x computed assuming (cid:1)(cid:28)51. iaitaiFeMBNBC 2020Part VIChapter 2",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3211\n2.5.7.6 Horizontal torsional moments\nDesign shall accommodate increase in storey shear forces resulting from\nprobable horizontal torsional moments on rigid floor diaphragms. Computation\nof such moments shall be as follows:\n2.5.7.6.1 In-built torsional effects: When there is in-built eccentricity between\ncentre of mass and centre of rigidity (lateral resistance) at floor levels, rigid\ndiaphrag ms at each level will be subject to torsional moment 9\".\n2.5.7.6.2 Accidental torsional effects: In order to account for uncertainties in\nthe location of masses and in the spatial variation of the seismic motion,\naccidental torsional effects need to be always considered. The accidental\nmoment 9\"' is determined assuming the storey mass to be displaced from the\ncalculated centre of mass a distance equal to 5 percent of the building\ndimension at that level perpendicular to the direction of the force under\nconsideration. The accidental torsional moment 9\"'(cid:11) at level (cid:24) is given as:\nM e F\ntai ai i\n(6.2.43)\nWhere,\ne \nai\naccidental eccentricity of floor mass at level i applied in the same\n±\ndirection at all floors 5 0.056(cid:11)\n6(cid:11) 5 floor dimension perpendicular to the direction of seismic force\nconsidered.\nWhere torsional irregularity exists (Sec 2.5.5.3.1) for Seismic Design Category\nC or D, the irregularity effects shall be accounted for by increasing the\naccidental torsion 9\"' at each level by a torsional amplification factor, (cid:1)(cid:27) as\nillustrated in Figure 6.2.29 determined from the following equation:\n&(cid:28)(cid:29)(cid:30) (cid:15)\n% '\n(cid:1)(cid:27) 5 &(cid:29) ≤ 3.0 (6.2.44)\n1.(cid:15) ·Þ\nWhere,\n(cid:23)\\'(cid:27) 5 Maximum displacement at level-x computed assuming (cid:1)(cid:28) 51.\n(cid:23)'¼(cid:7) 5 Average displacements at extreme points of the building at level-x\ncomputed assuming (cid:1)(cid:28) 51.\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    172.6799,
+    356.2616,
+    443.93584,
+    366.2216
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 6,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.11.14:at:pdf-1066-line-0006-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.11.14",
+  "official_reference_id": "bnbc:2020:p06:figure:6.11.14",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1066,
+  "raw_line_sha256": "cc0f41f758b0815a91a3ed30f2fca95a9b52f42dc9cd7d4e8ce5c74a4d3f26bb",
+  "raw_page": "raw/part-06/page-1066.json",
+  "raw_page_sha256": "965a2cc29075cd0732b6e1fda717590a1e30712b83ca1b963aa68982f4744f59",
+  "raw_text": "Figure 6.11.14 Sandwich construction in structural applications",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1066-l0006-f25164fe7007.png",
+    "pdf_page": 1066,
+    "pixel_bbox": [
+      439,
+      492,
+      1412,
+      1099
+    ],
+    "pixels": [
+      973,
+      607
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "152f49ecddc853db7a287b432d6bf8c1fc058a2b549e7c9f5c2e898f9a52d2bc",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    146.64,
+    164.04,
+    470.64,
+    366.2216
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:11:clause:11.16.1"
+  ],
+  "text_offset": 0
+}

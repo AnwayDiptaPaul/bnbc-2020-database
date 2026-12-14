@@ -1,0 +1,36 @@
+- [K.6.3.1 · The nominal pryout strength, or shall not exceed:](../records/29/29a4e63b0cafe7ff29beb4fa83bb15a3e9b5f931480b11acfec75145983deaae.json) · PDF 1293
+- [K.7 · Interaction of Tensile and Shear Forces](../records/b7/b79758ba48ffa1cf904734c3fdef6f459449dff0a15d1a088844ba15d1f7968c.json) · PDF 1293
+- [K.7.1 · If , then full strength in tension shall be permitted: .](../records/b4/b4990dc82a798c230537153173e003f0c8d0930ccf00571196127008e288b09c.json) · PDF 1294
+- [K.7.2 · If , then full strength in tension shall be permitted: .](../records/ce/cecf79c4a26b8e5dacaeabeb461abd2b10628b54ed984e6c3bccd7c2424c3e0e.json) · PDF 1294
+- [K.7.3 · If and , then](../records/71/7195e7382df6cd15173005a86c324596373f4b9bbd1bf1d19be391c4b666a19a.json) · PDF 1294
+- [K.8 · Edge Distance, Spacing & Thickness Required Against Splitting Failure](../records/48/48c85d94fcb5731d2998e8a19a9138fae230b5178dfbad4c12c605f711c967e1.json) · PDF 1294
+- [K.8.1 · Unless determined in accordance with Sec K.8.4, minimum center-to-center](../records/f8/f87399ddd0fa4733f11d91bc5e8841a78d66f5008254b4776fa93ad865c1a23f.json) · PDF 1295
+- [K.8.2 · Unless determined in accordance with Sec K.8.4, minimum edge distances for](../records/88/886b44931d37bb4c24bb19b19354fa819613a2be15a998192e8f6df63d13c71d.json) · PDF 1295
+- [K.8.3 · Unless determined in accordance with Sec K.8.4, minimum edge distances for](../records/d0/d0c82c10060a83901a2665cd99357b2c3865266fa8a33a77ca37297868a176e9.json) · PDF 1295
+- [K.8.4 · For anchors where installation does not produce a splitting force and that will](../records/cf/cfbc2963a48a6fdde06f4237c9cb4e0fadba8a9f248f234795db72b6a2407904.json) · PDF 1296
+- [K.8.5 · The value of ℎ for an expansion or undercut post-installed anchor shall not](../records/bd/bd207895a02e8d87cbc2c38eb0170f725367d8d86cfc871f3c98a275456a4de5.json) · PDF 1296
+- [K.8.6 · Unless determined from tension tests in accordance with ACI 355.2, the critical](../records/1c/1c01b1390c872d51bfd43bff2cc4b324b346ca153ddeccb323139a96d4332ae3.json) · PDF 1296
+- [K.8.7 · Project drawings and project specifications shall specify use of anchors with a](../records/d1/d1f9eab3e8f0bbb41743d4c483903bb37e02ecfe8c5d8a1ecdfea1ebc67a1c59.json) · PDF 1296
+- [K.9 · Installation of Anchors](../records/0e/0e5c145034073c13c6b721fbd25f6823fe73fe8a370012cd5e4d860e87c71cad.json) · PDF 1297
+- [K.9.1 · Anchors shall be installed in accordance with the project drawings and project](../records/81/819650c5b6566719c769726a29e3494e72242a21da08887d24a13645463be4c6.json) · PDF 1297
+- [M.1 · Free Standing Stair (Landing Unsupported)](../records/0a/0aa6309aca6134a63a8280aac71c0bdece0a3c73e6941da661f6b436278f647b.json) · PDF 1304
+- [M.1.1 · Span and Geometry](../records/d9/d98f18d706aea8bb311dfcd4479989993e61f92b17164fca537194fc7074f488.json) · PDF 1304
+- [M.1.2 · Loading and Load combinations](../records/34/34ae86f921f39afc821d037e9ad613d53a578db48d3bd0b0a4651ec2ccae2c8a.json) · PDF 1304
+- [M.1.3 · Design](../records/64/64a9955cfa152605a1c6ecff0e86db2d4ccd49eff1378b31fd4cc62dba7abf34.json) · PDF 1305
+- [M.1.3.1 · Empirical expressions for forces and moments (Fig.6.M.1) at critical](../records/f7/f774f8973477a9fdfab83155461f0f18585271ec8cd849b2d661c9d4b60e214e.json) · PDF 1305
+- [M.1.3.2 · The empirical expressions of forces and moments given above provide](../records/c1/c196d338944f58ac16e6ebac3345d7680e4b3c7a2dad97bde001e3e0706fa5fa.json) · PDF 1306
+- [M.1.3.3 · Moments M , M and M are such that they produce tension in the top fiber](../records/4e/4e08e66b73bdb93a2f8d4788bfcbb7d0056aa745a8651e52dbdeeb43afe40c3e.json) · PDF 1306
+- [M.1.3.4 · Apart from maintaining the standard code provisions in detailing the](../records/a1/a16f1be6de31c086562bbab599f6c9763b5290233fa9c0b9ebf55573c416c80a.json) · PDF 1307
+- [M.2 · Sawtooth Stair](../records/94/94a7f4cae0c0031f6dde3f1a9ce0f3130bb64700ded4a83a536ea1736af4920c.json) · PDF 1307
+- [M.2.1 · Loading](../records/93/9301392f928b02dfc90e5f47b4118ea8fcd8642db1dca93588df50250e93c158.json) · PDF 1307
+- [M.2.2 · Distribution of Loading](../records/18/18fc8efee2239410961a08a850e8cef72c690dbf28e3ea2265b5584e26a62a61.json) · PDF 1307
+- [M.2.3 · Effective Span](../records/68/68c373d6ea42964ed79af412191a08895d9fb90fed8273d84d5db3e19442997a.json) · PDF 1308
+- [M.2.3.1 · Design](../records/9f/9f56830e971264f671be9da9598b692436f02d876fb9e22bbc272285208bbba2.json) · PDF 1308
+- [M.2.4 · Detailing](../records/89/8941dbb3762e9fe9ddd7bff8af00110befd0c4ae107be2639a5b15c8d1e7698b.json) · PDF 1309
+- [M.3 · Helicoidal Stair](../records/00/00843739462e3c0d91c298b7dc3c6495cfecf1efaf16c88200c04f53921775dc.json) · PDF 1309
+- [M.3.1 · Loading](../records/51/51d23a9f655eda6423ef17e96f6131b293d40edadf5fc0151c93a6f2d06fb7bf.json) · PDF 1309
+- [M.3.2 · Geometry](../records/7c/7cbc6a769ceed27219ef2db64dac38439a342c1b715a444f9076927cce3e1489.json) · PDF 1309
+- [M.3.3 · Effective Span](../records/5c/5cce71e538f6df14b7d8faf044d38e9ef7d40976ee1cfd6826ab837784df4a34.json) · PDF 1310
+- [M.3.4 · Depth of Section](../records/40/409f9fac25028509be4a91a2ef85becc8fd8477fd4ee5be4ed4f84574c096748.json) · PDF 1310
+- [M.3.5 · Design](../records/22/227f012ded715e46204d6f3b0d545e2e6a1f0409e54deb794f4f3c3feb15c999.json) · PDF 1310
+- [N.1 · Scope](../records/62/6214a0f269d4738bda32560d6b3b92ddb706c650ca2bb3d11a1c5db4a3b2ede3.json) · PDF 1312

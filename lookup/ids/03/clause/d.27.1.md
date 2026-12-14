@@ -1,0 +1,1 @@
+- [Specifications for Characters and Symbols](../../../records/e6/e6c46e5bf5075215ad61fb509e21a292f2be2080eed11a5804961db3049fde1b.json) · PDF 219

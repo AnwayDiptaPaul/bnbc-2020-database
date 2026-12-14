@@ -1,0 +1,213 @@
+{
+  "bbox": [
+    161.99844,
+    167.20058,
+    450.0564,
+    177.76062
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 6,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.17:at:pdf-0089-line-0006",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.17",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.17",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 89,
+  "raw_line_sha256": "8238b152076edc37d670284bb950d376b4b4194972124a336dc38f733bf3276e",
+  "raw_page": "raw/part-06/page-0089.json",
+  "raw_page_sha256": "564c3527329f42ef12218afcc1bb3f6b2bf02da5b0b9820b1cf8271c16639138",
+  "raw_text": "X/ 50.0006130/0/\"0(cid:31)(cid:21) . ; (kN/m )V, in m/s (6.2.17)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        113.20032,
+        240.34436,
+        123.76032
+      ],
+      "line": 2,
+      "text": "2.4.9.5 Velocity pressure"
+    },
+    {
+      "bbox": [
+        125.9999,
+        133.24032,
+        486.16366,
+        143.80062
+      ],
+      "line": 3,
+      "text": "Velocity pressure, X/ evaluated at heightz shall be calculated by the following"
+    },
+    {
+      "bbox": [
+        125.99797,
+        147.16062,
+        168.62214,
+        157.72062
+      ],
+      "line": 4,
+      "text": "equation:"
+    },
+    {
+      "bbox": [
+        273.23968,
+        161.64462,
+        329.04828,
+        169.58142
+      ],
+      "line": 5,
+      "text": "(cid:15) 2"
+    },
+    {
+      "bbox": [
+        161.99844,
+        167.20058,
+        450.0564,
+        177.76062
+      ],
+      "line": 6,
+      "text": "X/ 50.0006130/0/\"0(cid:31)(cid:21) . ; (kN/m )V, in m/s (6.2.17)"
+    },
+    {
+      "bbox": [
+        125.99743,
+        187.24062,
+        486.10334,
+        197.80062
+      ],
+      "line": 7,
+      "text": "Where 0(cid:31) is the wind directionality factor, 0/ is the velocity pressure exposure"
+    },
+    {
+      "bbox": [
+        125.99842,
+        201.16052,
+        486.08991,
+        211.72062
+      ],
+      "line": 8,
+      "text": "coefficient defined in Sec 2.4.6.6, 0/\" is the topographic factor defined in Sec"
+    },
+    {
+      "bbox": [
+        125.99864,
+        215.20052,
+        486.07754,
+        225.76052
+      ],
+      "line": 9,
+      "text": "2.4.7.2, and X/ is the velocity pressure calculated using Eq. 6.2.17 at mean roof"
+    },
+    {
+      "bbox": [
+        125.99865,
+        229.24052,
+        486.10738,
+        239.80052
+      ],
+      "line": 10,
+      "text": "height ℎ. The numerical coefficient 0.000613 shall be used except where"
+    },
+    {
+      "bbox": [
+        125.99874,
+        243.16052,
+        486.07775,
+        253.72052
+      ],
+      "line": 11,
+      "text": "sufficient climatic data are available to justify the selection of a different value of"
+    },
+    {
+      "bbox": [
+        125.99874,
+        257.20052,
+        280.92345,
+        267.76052
+      ],
+      "line": 12,
+      "text": "this factor for a design application."
+    },
+    {
+      "bbox": [
+        126.11951,
+        277.36052,
+        302.37585,
+        287.92052
+      ],
+      "line": 13,
+      "text": "2.4.10 Pressure And Force Coefficients"
+    },
+    {
+      "bbox": [
+        125.99974,
+        297.16052,
+        305.61479,
+        307.72052
+      ],
+      "line": 14,
+      "text": "2.4.10.1 Internal pressure coefficients"
+    },
+    {
+      "bbox": [
+        125.99824,
+        317.20052,
+        486.10126,
+        327.76052
+      ],
+      "line": 15,
+      "text": "Internal Pressure Coefficient. Internal pressure coefficients, ,(cid:30)!(cid:11) shall be"
+    },
+    {
+      "bbox": [
+        125.99725,
+        331.24052,
+        486.09536,
+        341.80052
+      ],
+      "line": 16,
+      "text": "determined from Figure 6.2.5 based on building enclosure classifications"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0089-l0006-4a8ef4b0a0e6.png",
+    "pdf_page": 89,
+    "pixel_bbox": [
+      367,
+      429,
+      1506,
+      582
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "91e0731ad639aff4d793acacacf1649b16319c96331c1f4a838e751f81e6ed50",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    143.20058,
+    501.84,
+    193.76062
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.4.9.5"
+  ],
+  "transcription_status": "not_transcribed"
+}

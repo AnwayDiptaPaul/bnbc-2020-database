@@ -1,0 +1,36 @@
+- [11.19.3 · Wood Preservatives](../records/fc/fcdcfc86a8dab6963f590e4850e1525a81bb15d6b61fc33827947895f96c0022.json) · PDF 1071
+- [11.19.4 · Constructional Method](../records/1f/1f0a317265af72856dba82690554ddf0d018b771e39bfaebd9090be91da61b3a.json) · PDF 1071
+- [12.1 · Scope](../records/a4/a4b5b9338cce740969a16c0a3a0babc265820a74708bce144fe1e68de3120dd4.json) · PDF 1072
+- [12.2 · Terminology](../records/cf/cf439f23592cc937937f764e5e9614b180397c2dbed781eb37d8c6c7dcab9390.json) · PDF 1072
+- [12.2.1 · Reinforcement Parameters](../records/68/68a6dae97c2160de55395a16067d106b934411a018b9d0d25118bbd9bb5c7607.json) · PDF 1072
+- [12.2.2 · Illustration of Terminologies](../records/31/3118cbd9cccdd6aadf43ac812fd0bc8a620d306d2b257d1b7d4051bf10e922d1.json) · PDF 1073
+- [12.2.3 · Notation and Symbols](../records/23/2378646f41fd57a58e9a3cac97229fa13522fb275ab9b478b8205844272833e4.json) · PDF 1073
+- [12.3 · Materials](../records/fd/fdef373f9ca6fd5039b9e1d179ba1b5e6ba95ba9c51c3f70f2d4863271cfe817.json) · PDF 1075
+- [12.3.1 · Cement](../records/59/596876340088c9a3b2a74861cafc22d7cbc2a956212012aa1efe1d5ddb03b41a.json) · PDF 1075
+- [12.3.2 · Aggregates](../records/04/043d6208bbf4476600eecd508cd112ad2639c66eabfe8ff870de523e71bd66d9.json) · PDF 1076
+- [12.3.3 · Water](../records/eb/ebd27dab174dc05676d630e26ebb95d4db27e27fa3e0e9fc6298ac517da94274.json) · PDF 1077
+- [12.3.4 · Admixtures](../records/44/44fdfe99e3e27a17b29ebecf5d5d8c6d1b02f65d5961dafb0f4622cb68c8ba92.json) · PDF 1077
+- [12.3.5 · Mix Proportioning](../records/cf/cf22a213d5d2963cd1f34d6f103b78a075abb6026ef34dbc2012083a7dc3ea23.json) · PDF 1078
+- [12.3.6 · Reinforcement](../records/84/840ddc21b284933d7d9653347fe364ba2c357e607a19a45faefeb1f27270b008.json) · PDF 1078
+- [12.3.6.1 · Wire mesh](../records/80/80572b959ee6e403886e221e78c2056051a94f2ebac78e4748bdcdec1cdb7698.json) · PDF 1078
+- [12.3.6.2 · Welded wire fabric](../records/92/92d0c3989dd404c857956e68a980e642a914cdc6c3fa3db1e396ecb543a81cdc.json) · PDF 1078
+- [12.3.6.3 · Expanded metal mesh reinforcement](../records/7e/7e2ecf08974fff57b8dc817a861f749853213c6c0463ebb2b0c70c38469b819c.json) · PDF 1079
+- [12.3.6.4 · Bars, wires and prestressing strands](../records/0c/0cfb1006e8c334e3f71a0218086d58a32ccf3fcfa44ea12419ba0522c65ba4cc.json) · PDF 1079
+- [12.3.6.5 · Discontinuous fibres and nonmetallic reinforcement](../records/da/dad75c4bffa5f7290681c45e0395920f8c5af91ac7c091afa13dd744f7b10f05.json) · PDF 1079
+- [12.4 · Design](../records/18/18ca6632267dbc2826f4b43391b85e827cc556f50403fcfcbe32c6ffdbb7a4ae.json) · PDF 1079
+- [12.4.1 · General Principles and Requirements](../records/86/86bb5d0a8c64e3aff728427f76523e7b7bd67050964c1ef6b684f7ad43904856.json) · PDF 1079
+- [12.4.1.1 · The analysis of a ferrocement cross-section subject to either bending, or to](../records/78/78d92b9c284f458f8d41e2f2f686d14a1f13e5b15c09a596b1bc5cde0484ec2e.json) · PDF 1079
+- [12.4.1.2 · In the design of ferrocement structures, members shall be proportioned for](../records/72/72b72eceac843b2fee1fd355ec8ef346afc4b4163fa56d5ccf57b96b11fbc3b7.json) · PDF 1079
+- [12.4.1.3 · Ferrocement members may alternatively be designed using service loads and](../records/71/711b12743a7b6c072e23e18d0e6941da90d333eedd17045d4c50b69b5cf2405e.json) · PDF 1079
+- [12.4.1.4 · All members shall also be designed to satisfy serviceability criteria in](../records/fa/fa861af3449977360f8746a2b948b7185b3aaed401ee9b7ac8fd937b6a8f8171.json) · PDF 1079
+- [12.4.2 · Strength Requirements](../records/ad/ad8c1b09ae02a35316d9f14512697b48df859dec658bfb30fd6a1bddc8d0d319.json) · PDF 1080
+- [12.4.2.1 · Flexure](../records/d8/d84fd2061d8919680049d0c0710ea3ab648dff9352c3b9716d97f3358599f68e.json) · PDF 1081
+- [12.4.2.2 · Tension](../records/d0/d007f3c4f8dd89da938532b46bfbecc3b8f6d321244b9f76f4baf332239d57d0.json) · PDF 1083
+- [12.4.2.3 · Compression](../records/43/4316c431c5037771b4f6023b8f2417f01771bf58aaf7a80b1b8300667cf13f83.json) · PDF 1083
+- [12.4.3 · Service Load Design](../records/94/943e9234d455214da4861213e47bcee2a74b335c588cef71a6b653dac87500ba.json) · PDF 1084
+- [12.4.3.1 · Flexure](../records/af/af265b8b30db551227334cf6c23b719e258f62c711d78fae2d65dcc42fdeda50.json) · PDF 1084
+- [12.4.3.2 · Allowable tensile stress](../records/b5/b5df0c195bd7eba7706c6a16bbd3636cbf96c6f8d552ac45e691c83a1f7bfd16.json) · PDF 1084
+- [12.4.3.3 · Allowable compressive stress](../records/3a/3a3790869c1c8d697b5e9d0935a73d57ecbb5f4b5824f21fa216b1d749d1b8c7.json) · PDF 1084
+- [12.4.4 · Serviceability Requirements](../records/99/9927215bbe50300352d8e4bf40f0c02b2f91777bfd3c53cde9a96a645f251e97.json) · PDF 1085
+- [12.4.4.1 · Crack width limitations](../records/2d/2ddff4ff3efdc20a7389c643e9d43b8c2288446788563bfbb83770199358f7e3.json) · PDF 1085
+- [12.4.4.2 · Fatigue stress range](../records/c7/c757d5aeba7ff95c35ff34509e77c00d82c582c846b2613597ff0255e050a23f.json) · PDF 1085

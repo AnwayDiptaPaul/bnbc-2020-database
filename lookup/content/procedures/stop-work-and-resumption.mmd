@@ -1,0 +1,13 @@
+%% Derived from BNBC 2020 Part II §§21(15)–(18), PDF 11.
+flowchart TD
+    A{"Has the Building Official issued a stop-work order?"}
+    A -->|No| B["Under §21(15), the Building Official may order immediate discontinuation and cancel a previous permit on the stated grounds"]
+    A -->|Yes| C["Under §21(16), the Building Official gives the owner written reasons and the conditions under which work may resume"]
+    C --> D{"Has the order been served?"}
+    D -->|No| E["§21(18) addresses work continued after service"]
+    D -->|Yes| F{"Has the person been directed to remove a violation or unsafe condition?"}
+    F -->|Yes| G["§21(18) excepts that directed remedial work"]
+    F -->|No| H["Continuing work after service is subject to the prescribed penalties under §21(18)"]
+    G --> I["Use the written resumption conditions for the cited work under §21(16)"]
+    H --> I
+    C -->|If compliance evidence is insufficient| J["Under §21(17), the Building Official may require a test by an approved agency at no expense to the office"]

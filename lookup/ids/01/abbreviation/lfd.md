@@ -1,0 +1,1 @@
+- [LFD · Load Factor Design](../../../records/bc/bc56c2001bde6a46cff0dda7e3c0c1ae5b209a1776a1ae485f216fc163437baf.json) · PDF 14

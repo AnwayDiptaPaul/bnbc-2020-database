@@ -1,0 +1,1 @@
+- [For flexural design of footings, the provisions of Sec 6.8.4 shall be applicable](../../../records/ee/ee3a4c188101bf3b9002bb6c5c7e61df59a6d5427c4d9922e59b7cae86c53377.json) · PDF 1254

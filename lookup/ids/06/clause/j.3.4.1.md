@@ -1,0 +1,1 @@
+- [Slenderness effects shall be included in accordance with the requirements of](../../../records/93/93030f6e008517713e0e0c8833c3bb67ee6aaa1f5c878c4bc4975ed3ea749740.json) · PDF 1247

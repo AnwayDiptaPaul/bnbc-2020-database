@@ -1,0 +1,1 @@
+- [Rotary Drilling](../../../records/bf/bf725ef90e65f40e7e1c426f3e31dbce48f1e76a51a4e5f30c2ec312e579bdc9.json) · PDF 1152

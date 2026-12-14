@@ -1,0 +1,8 @@
+- [8.1.1 · Lightning protection clearance](../records/ee/ee6c0b3e0e34a9059e3055c051972cda77cd8e7cbabd359bdff98150e0cb2544.json) · PDF 105
+- [8.2.1 · Adjusted solar heat gain coefficient for external shading](../records/83/831e2f4f22eb667332e62e7b773427b021dddddb0b4755054772161df127bb07.json) · PDF 193
+- [8.5.1 · Peak water demand for water supply pipe sizing](../records/33/336f2338ed0e34ec2a46594415512cab34d685d43b21833c0a0776758b778493.json) · PDF 320
+- [8.5.2 · Water supply pump horsepower](../records/46/46e9b4c265103c5ecf5d33c07d113a6f1f25340e47468f962598e153c3472212.json) · PDF 325
+- [8.5.3 · Velocity head at the roof-tank discharge point](../records/8c/8ca3b66c91e9d7b44e5696366619a40ecbce024483b482cc89b334b6a9afb6bf.json) · PDF 325
+- [8.6.1 · Imhoff tank digestion chamber sludge volume per capita](../records/ff/ff04510867cffb5334e16e3f881be882f2be89249a8b0e7e261161afa5c2f852.json) · PDF 384
+- [8.O.1 · Available pressure loss per equivalent length of water-supply pipe](../records/dc/dcba88881eb106bdb8433765a8f2d6a1919196b4aeeed2fda2e9aaa4ff3d5e98.json) · PDF 472
+- [8.S.1 · Septic tank volume and printed Appendix S discrepancies](../records/44/441d23ac05181c77eaf93d9de9915c7d67989abcaab9baeddeb9f264c4af33bc.json) · PDF 491

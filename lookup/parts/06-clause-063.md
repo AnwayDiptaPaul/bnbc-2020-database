@@ -1,0 +1,36 @@
+- [9.20.7.2 · Where the transfer of force from the bulk- heads of pretensioning bed](../records/71/71a8066c091da24eb875a5cd228d8380b729a6a891a27834be0c5ca5fce8bf19.json) · PDF 704
+- [9.20.7.3 · Long lengths of exposed pretensioned strand shall be cut near the](../records/d4/d49c0e6389ec9199a173cea4670ea40aa4c9a6a1e7e5dd3769b054ba0bf1ce5a.json) · PDF 704
+- [9.20.7.4 · Total loss of prestress due to unreplaced broken prestressing steel](../records/87/874e447ed23a0c8784b84d1c7fc8c186bf64b58d108102c2ac8db75489e6446a.json) · PDF 704
+- [9.20.8 · Post-tensioning Anchorages and Couplers](../records/ef/ef595bbc324021fca6b26a10916526af6c5e9af7ea936338ae93b9ee4807e364.json) · PDF 705
+- [9.20.8.1 · Anchorages and couplers for bonded and unbonded tendons shall](../records/61/619e4c1f09c564d38f732681ead3c1e5760584d83d2019243d30e80aa1298c53.json) · PDF 705
+- [9.20.8.2 · Couplers shall be placed in areas approved by the licensed design](../records/05/05db3197cdc14c5a749ddf70fbc5885d3086e1a274b61668447ac6815497bca8.json) · PDF 705
+- [9.20.8.3 · In unbonded construction subject to repetitive loads, attention shall](../records/f7/f721165b5f0c5d02508923ef5435604855dd4c077fffccf479f48c1c37345986.json) · PDF 705
+- [9.20.8.4 · Anchorages, couplers, and end fittings shall be permanently](../records/4b/4b854dd792fded0964682cd3b88003cc97056744e7a68e581071b9b660833548.json) · PDF 705
+- [9.21 · Performance Requirement of Material](../records/84/84c429225dff00bb9b29759708be2b2009b6ebba1e348263facf8dd9832da419.json) · PDF 705
+- [9.21.1 · The fundamental performance requirement of materials forming the](../records/a5/a54a0c9f94ef89fe15b8c6b80c0206e0bc3d3842bb48b50607f9c0a01d14928d.json) · PDF 705
+- [9.21.2 · Materials forming the structure should not reach unexpected limit](../records/5f/5f2c7d760e29b0423a8e602eb6cd655e78396eb5e470f683981e71ce845cbe9f.json) · PDF 705
+- [9.21.3 · Materials-related energy consumption and CO2 discharges should be](../records/bd/bdedcdd578b27796e98d3d521bc9387d62df7053fbf00a6aa2d933347a188825.json) · PDF 705
+- [9.22 · General](../records/df/df18b408f5b76c72dd7effa06c1335dd307e857b8e3848609e2a3682f2ffb963.json) · PDF 706
+- [9.23 · Classification of Maintenance Action](../records/03/0385aabbb359123442aee1408b0e8d20e1309ff3a6bab27ea8d9e712dae22278.json) · PDF 707
+- [9.23.1 · Category A : Preventive Maintenance](../records/60/6009daf4435776b8055e367a01e770cd2644cba0c6c88e90088698f16a7d75a3.json) · PDF 707
+- [9.23.2 · Category B : Corrective Maintenance](../records/34/3405332cedecddf3f0bf92f9dd355968c4d495e1dd4cd2323db0002d41eb59e8.json) · PDF 707
+- [9.23.3 · Category C : Observational Maintenance](../records/df/df752a8c1ade9dc5956890acb7135c40ea50c59361461e26cb4b463f1c248405.json) · PDF 707
+- [9.23.4 · Category D : Indirect Maintenance](../records/f8/f822ff5614785a5029042c70b553811c1d193e858b08fef2c6d613892cb2f564.json) · PDF 707
+- [9.24 · Maintenance Record](../records/0b/0b2f7d9aa9ace660c3758ee6c5452ae910112111e47bbc9ae9c82eba778f43c5.json) · PDF 708
+- [9.25 · Inspection](../records/66/666457bb700f7e988435f0ca4f0a61267010b28b862512eff5051b2c52dda815.json) · PDF 708
+- [9.25.1 · General](../records/e4/e4902497065528799ac28d66491e8f241d97addbc671c64d97f8566034777817.json) · PDF 708
+- [9.25.2 · Initial Inspection](../records/36/36fbeaf0da06b3d2ed5e732fbdd0e0773f8dc8a2928d79f38e463afa7416f435.json) · PDF 708
+- [9.25.3 · Routine Inspections](../records/5d/5dc6587be5e39de6b0b04d0a12d18e0f1bdf06510864919afcb6261a450987d6.json) · PDF 708
+- [9.25.4 · Regular Inspection](../records/af/afb7810285813f4f7b86a93d1516aa4c03e2d20c0e8e7434aff002b315d6c3ac.json) · PDF 709
+- [9.25.5 · Detailed Inspection](../records/68/6888abe218c49b894badf6650da689fb57c0ccf7f1e9787fd88f0d0eaec4c1ae.json) · PDF 709
+- [9.25.6 · Extraordinary Inspection](../records/8b/8b021cb04627ffb077877322c50f46132424f791c691036ebc8663f34d05693f.json) · PDF 709
+- [9.26 · Monitoring](../records/8b/8b262b645b9023edff6ecb5fdab5ee1b81f96bac82abac358b30a120cf75acf6.json) · PDF 709
+- [9.26.1 · Deterioration Mechanism and Prediction](../records/17/1725586cd653f1739d07e04b95ddf61b9dcde9d7ce661d5db5aaa2b33e9ea774.json) · PDF 709
+- [9.26.1.1 · General](../records/c0/c08c7dd7ca714199f90d6c78f67dfb81aae8ecdb7b7351e0d0410b7dcb13f70d.json) · PDF 709
+- [9.26.1.2 · Identification of deterioration mechanisms](../records/1a/1a9377c743820e70878c88f2dc2e63d126aa48a13ecdd8a6711f673e622f0f24.json) · PDF 710
+- [9.26.1.3 · Deterioration factors](../records/b3/b3dd09134ad6773050152d614901edfece8a67eff24e8e1dff83ed60eca9211e.json) · PDF 710
+- [9.26.1.4 · Determination of deterioration levels and rates](../records/98/9822a65cc0c4de35bbcd6f582c48f6fdf63eab7e18a56fd40b17d7efe872c55e.json) · PDF 710
+- [9.26.2 · Evaluation and Decision Making](../records/69/69b7b7d3769782fd8ba56accd67c16588dcc79e49b531e0865af08a925198089.json) · PDF 711
+- [9.26.2.1 · General](../records/17/177321156ea57b6fd60f431c8ff127841d8934d7a533242e2800e8d663291ed9.json) · PDF 711
+- [9.26.2.2 · Threshold level](../records/70/70734b0bb5873fb660a02a52dc113a7c70a528d70fb5b4658adcca5c64bd0d53.json) · PDF 711
+- [9.26.2.3 · Evaluation of inspection results](../records/24/248f45ae97ab4f458054219bdb7d53b0fcc4179bc2406ad895da27690713b1f3.json) · PDF 711

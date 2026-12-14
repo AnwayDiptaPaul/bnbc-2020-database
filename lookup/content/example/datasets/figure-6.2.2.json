@@ -1,0 +1,90 @@
+{
+  "label": "Figure 6.2.2",
+  "pdf_page": 99,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/02/p0099.webp",
+  "source_pages": [
+    98,
+    99
+  ],
+  "adjustment_columns": [
+    "mean roof height m",
+    "exposure A",
+    "exposure B",
+    "exposure C"
+  ],
+  "adjustment_factors": [
+    [
+      4.6,
+      1,
+      1.21,
+      1.47
+    ],
+    [
+      6,
+      1,
+      1.29,
+      1.55
+    ],
+    [
+      7.6,
+      1,
+      1.35,
+      1.61
+    ],
+    [
+      9.1,
+      1,
+      1.4,
+      1.66
+    ],
+    [
+      10.7,
+      1.05,
+      1.45,
+      1.7
+    ],
+    [
+      12.2,
+      1.09,
+      1.49,
+      1.74
+    ],
+    [
+      13.7,
+      1.12,
+      1.53,
+      1.78
+    ],
+    [
+      15.2,
+      1.16,
+      1.56,
+      1.81
+    ],
+    [
+      16.8,
+      1.19,
+      1.59,
+      1.84
+    ],
+    [
+      18.3,
+      1.22,
+      1.62,
+      1.87
+    ]
+  ],
+  "details": [
+    "The transverse and longitudinal drawings identify pressure zones A and C on walls, B and D on roof elevations, and E through H on the roof plan.",
+    "End zones A, B, E and F are distinct from interior zones C, D, G and H. E and G are windward, F and H leeward.",
+    "Horizontal pressures sum windward and leeward effects on the vertical projection. Vertical pressures include internal and external effects on the horizontal projection.",
+    "The method applies up to h=18.3 m. Reference exposure A, h=9.1 m, importance factor 1.0 and topographic factor 1.0. Apply the pattern at each reference corner in turn.",
+    "For longitudinal MWFRS the notes specify θ=0° and a mid-length E/F and G/H boundary. Check cases 1 and 2 for 25° through 45° and use the 25° case 2 only to interpolate to 30°.",
+    "Use the horizontal force lower bound based on zero pressure in B and D. Windward overhangs in E or G use the EOH or GOH pressure; other overhangs keep the basic zone pressure.",
+    "Dimension a is the smaller of 10% of the least horizontal dimension and 0.4h, with lower bounds of 4% of that dimension and 0.9 m."
+  ],
+  "reconciled_grid": "layout/02/p0099-grid-01.json",
+  "grid_review": "Matched the factor table and linked it to the preceding full-page drawings and notes.",
+  "verification": "Verified the published extent of Figure 6.2.2 over both pages, including the two load directions and 30 factors."
+}

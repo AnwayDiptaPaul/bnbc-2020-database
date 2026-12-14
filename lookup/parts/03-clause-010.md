@@ -1,0 +1,36 @@
+- [2.8.6 · Fire Detection, Alarm, Evacuation and Extinguishment System](../records/20/20218d04d2f4a09e00307fb65f254b99a227227059dccbe6b39c730947c8a1b3.json) · PDF 65
+- [2.9 · Requirements For Occupancy E–Business](../records/a1/a13065936e54438f86c783ead5c21942bc104086cfb18d1c3c678956c8040c8c.json) · PDF 65
+- [2.9.1 · Construction, Height and Allowable Area](../records/9b/9b17854159c7a228167d68399014759ebb0fb45071262127194189e2607df674.json) · PDF 65
+- [2.9.2 · Location on Property](../records/7b/7bbc8a495c1462f185d13de1bf30e040809ad961097a7b201b639758de1ac8cc.json) · PDF 66
+- [2.9.3 · Access and Exit Facilities and Egress System](../records/eb/eb9091f414c0563902cff3d3259a3d6cb0ec2c38187392e07c4dd47346557def.json) · PDF 66
+- [2.9.4 · Lighting, Ventilation and Sanitation](../records/33/3306d94e7926400f01f8ae59e9aa93b52019e938db55cd660c0e6ba0454bb51c.json) · PDF 66
+- [2.9.5 · Shaft and Enclosure](../records/b4/b4901537f0465b9557bfc5d27344c00383c3454e8fdc4153c7bbde526b06e7e7.json) · PDF 66
+- [2.9.6 · Fire Detection, Alarm, Evacuation and Extinguishment System](../records/fb/fbf0db4b9365be0c698640928a548ec2be08dfeabd0dd36483a401113918dec5.json) · PDF 66
+- [2.10 · Requirements For Occupancy F–Mercantile Buildings](../records/83/83f1cbc48e6d12b2f9d51dd08fb739e46f68302eca2f6aebe6a84d549e64f356.json) · PDF 66
+- [2.10.1 · Construction, Height and Allowable Area](../records/ea/eac2e0d90eb6a7ed9f9fbd80c290d6068da830e7d5423a695d68fc81353f910d.json) · PDF 66
+- [2.10.2 · Location on Property](../records/e0/e0e4ac18a76452604c078568d68656c3b27870a0f7b12f5a7cac122d702ef236.json) · PDF 66
+- [2.10.3 · Access and Exit Facilities and Emergency Escapes](../records/4e/4e5731ac9461baa9df889398d1d271dc3e4959fb64c3f2072e103809788ec0e3.json) · PDF 66
+- [2.10.4 · Lighting, Ventilation and Sanitation](../records/36/36f7257a9e9334e6b219e143ec3f0ad44e8c6a8142eaa4e2e9290ff1706a0422.json) · PDF 66
+- [2.10.5 · Shaft and Enclosure](../records/35/35f646cf7222498c8358af4a33a0b1ba4588858816e23303d7e53b4fd3e0838f.json) · PDF 67
+- [2.10.6 · Fire Detection, Alarm, Evacuation and Extinguishment System](../records/77/779200b66a49389c690e4294ccb48e903c393a2a46448b16e21eb1ce6433bc2c.json) · PDF 67
+- [2.10.7 · Special Hazards](../records/91/9164bc371dcd97a97bfc0460539db04bd7dda720e15efce12f2cc39e2f86b46a.json) · PDF 67
+- [2.11 · Requirements For Occupancy G–Industrial Buildings](../records/90/90db022e6b35b347302b54a74b64b5550b898433f1f331a24af27b4baf2055c6.json) · PDF 67
+- [2.11.1 · Construction, Height and Allowable Area](../records/7a/7a81466acff1b5223d9159f83d6b9ab8f84ef1aabd5fa6c9e2190c2b90d0a260.json) · PDF 67
+- [2.11.2 · Location on Property](../records/31/319bd9e29a953c4987d4961fda4713ce88a8b4c6e62be43a49eb365634a40fc3.json) · PDF 67
+- [2.11.3 · Access and Exit Facilities and Egress System](../records/3f/3fbad59b6cec6212510b7388c804d026dbfae8ce0f749cc3bff115616cc96927.json) · PDF 67
+- [2.11.4 · Lighting, Ventilation and Sanitation](../records/a4/a4f0af705c2968da183a1d6597d0fb6932ff2936db584fb73b33a26df0eb5dcf.json) · PDF 68
+- [2.11.5 · Shaft and Enclosure](../records/c7/c73db5a9a5cc2a3d07da7a572199af4c7c1adacdae1043b63dfda227a352063b.json) · PDF 68
+- [2.11.6 · Fire Detection, Alarm, Evacuation and Extinguishment System](../records/19/19f6c182a442ee2d10a20023b49400a3498258a0e0f191ba3141cb12c1533a50.json) · PDF 68
+- [2.11.7 · Special Hazards](../records/a4/a47c99eb68c135710a28823bec4c0c132d7e0bb41b44ece5c82fbb24627b548c.json) · PDF 68
+- [2.12 · Requirements For Occupancy H–Storage Buildings](../records/a9/a92dbf78b9267c1d3671cfa57053a42829f0033650520ed896054b8f98392ae4.json) · PDF 68
+- [2.12.1 · Construction, Height and Allowable Area](../records/19/19652e6f770382b97940f4c377992d91975ee62a2e75c0d20aaa175106d18f2c.json) · PDF 68
+- [2.12.2 · Location on Property](../records/27/2796f1628d84728daa8ff1e12359caa9168511c0973b6c39a6453fcc7803fc77.json) · PDF 69
+- [2.12.3 · Access and Exit Facilities and Egress System](../records/e3/e3d953d8225613cc928a46792aee33eb48ac345b3393b8abdab1668bf8110017.json) · PDF 69
+- [2.12.4 · Lighting, Ventilation and Sanitation](../records/b1/b14bf5716c2644b5f5b99968f37bcc5447caa6d73e1202e54d8153fca40d9b57.json) · PDF 69
+- [2.12.4.1 · Special provision](../records/1b/1b851bf2cb7f3f0410111b936f704a3c5b76a852ba2e77cf9d8d63f625c3a1d0.json) · PDF 69
+- [2.12.4.2 · Though inhabitable, the minimum air quality of such indoor spaces shall be](../records/59/59e0cb7d7e467605202ef492fa05e801c91a6e00972900cdd242625b7135552d.json) · PDF 69
+- [2.12.5 · Shaft and Enclosure](../records/39/396e8a4260f4fd362385a392de56418f74fa5ab4f95e35a17cf24f52e394b321.json) · PDF 69
+- [2.12.6 · Fire Detection, Alarm, Evacuation and Extinguishment System](../records/de/de265eeca850311fd62d11b67a73bc07f8dc3835d1bde3aecb25241af6f8d4e4.json) · PDF 69
+- [2.12.7 · Special Hazards](../records/70/70c37b8ba02b6396bbb94b0246fe64b0158047d7eeed3ba9311808cd77354168.json) · PDF 69
+- [2.13 · Requirements For Occupancy I–Assembly Buildings](../records/cc/ccb2900f226ae6313ced81202354fb60fe1ccc3abcd2d23f70c0de41d2356f9e.json) · PDF 70
+- [2.13.1 · Construction, Height and Allowable Area](../records/5b/5b6c9c4c668d70b02f03962c68b97eb91e980b52e7cd47053e5840d0b23ac7f4.json) · PDF 70

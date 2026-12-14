@@ -1,0 +1,50 @@
+{
+  "label": "Table 6.10.9",
+  "pdf_page": 858,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/18/p0858.webp",
+  "columns": [
+    "nominal bolt size",
+    "A325M kN",
+    "A490M kN"
+  ],
+  "rows": [
+    [
+      "M16",
+      91,
+      114
+    ],
+    [
+      "M20",
+      142,
+      179
+    ],
+    [
+      "M22",
+      176,
+      221
+    ],
+    [
+      "M24",
+      205,
+      257
+    ],
+    [
+      "M27",
+      267,
+      334
+    ],
+    [
+      "M30",
+      326,
+      408
+    ],
+    [
+      "M36",
+      475,
+      595
+    ]
+  ],
+  "notes": "Footnote gives 0.70 times minimum tensile strength rounded to nearest kN for the listed bolts with UNC threads. Check §10.10.3.1 for permitted exceptions and installation basis.",
+  "verification": "Checked fourteen forces, size labels, matching bolt grades and footnote."
+}

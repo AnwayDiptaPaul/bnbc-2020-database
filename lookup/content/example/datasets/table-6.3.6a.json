@@ -1,0 +1,151 @@
+{
+  "label": "Table 6.3.6a",
+  "pdf_page": 250,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/05/p0250.webp",
+  "continuation_page": 251,
+  "rows": {
+    "soil composition": [
+      [
+        "calcareous, marly limestone, sandy marl, nonstratified sand",
+        2
+      ],
+      [
+        "sandy silt, sandy clay, clayey silt",
+        0
+      ],
+      [
+        "clay or silty clay",
+        -2
+      ],
+      [
+        "peat or marsh soil",
+        -4
+      ]
+    ],
+    "groundwater": [
+      [
+        "none",
+        0
+      ],
+      [
+        "exists",
+        -1
+      ],
+      [
+        "varies",
+        -2
+      ]
+    ],
+    "resistivity ohm cm": [
+      [
+        "10000 or more",
+        0
+      ],
+      [
+        "10000–5000",
+        -1
+      ],
+      [
+        "5000–2300",
+        -2
+      ],
+      [
+        "2300–1000",
+        -3
+      ],
+      [
+        "1000 or less",
+        -4
+      ]
+    ],
+    "moisture percent": [
+      [
+        "20 or less",
+        0
+      ],
+      [
+        "more than 20",
+        -1
+      ]
+    ],
+    "pH": [
+      [
+        "6 or more",
+        0
+      ],
+      [
+        "less than 6",
+        -2
+      ]
+    ],
+    "sulphide and hydrogen sulphide": [
+      [
+        "none",
+        0
+      ],
+      [
+        "trace",
+        -2
+      ],
+      [
+        "exists",
+        -4
+      ]
+    ],
+    "carbonate percent": [
+      [
+        "5 or more",
+        2
+      ],
+      [
+        "5–1",
+        1
+      ],
+      [
+        "less than 1",
+        0
+      ]
+    ],
+    "chloride mg/kg": [
+      [
+        "100 or less",
+        0
+      ],
+      [
+        "more than 100",
+        1
+      ]
+    ],
+    "sulphate mg/kg": [
+      [
+        "200 or less",
+        0
+      ],
+      [
+        "200–500",
+        -1
+      ],
+      [
+        "500–1000",
+        -2
+      ],
+      [
+        "more than 1000",
+        -3
+      ]
+    ],
+    "cinder and coke": [
+      [
+        "none",
+        0
+      ],
+      [
+        "exists",
+        -4
+      ]
+    ]
+  },
+  "scope": "The chloride score above 100 mg/kg is printed as +1. Several measured bands share endpoints. Preserve all printed signs and obtain a reviewed convention before automating boundary decisions.",
+  "verification": "Checked both rendered pages, ten parameter headings, 30 scores, units and both positive and negative signs."
+}

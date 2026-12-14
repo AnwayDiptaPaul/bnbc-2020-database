@@ -1,0 +1,1887 @@
+{
+  "clean_text": "4270 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nClarification for Section I.3.1: The smaller dimension perpendicular to the axis of the\nstrut at the ends of the strut is taken as the width of strut w used to compute A . This\ns cs\nstrut width is illustrated in Figures 6.I.4(a), 6.I.5(a) and 6.I.5(b). The thickness of the\nstruts may be taken as the width of the member in two-dimensional structures, such as\ndeep beams.\nI.3.2 The effective compressive strength of the concrete, f , in a strut shall be taken as\nce\nf 0.85 f ' (6.I.3)\nce s c\nClarification for Section I.3.2: The strength coefficient, in Eq. 6.I.3 represents\n5\n0.8534,\nthe effective concrete strength under sustained compression, similar to that used in\nEquations 6.6.8 and 6.6.9.\nI.3.2.1 When a strut has uniform cross-sectional area over its length, β = 1.0\ns\nClarification for Section I.3.2.1: The value of βs in Sec I.3.2.1 applies to a strut\nequivalent to the rectangular stress block in a compression zone in a beam or column.\nI.3.2.2 For struts located such that the width of the midsection of the strut is larger than\nthe width at the nodes (bottle-shaped struts):\n(a) With reinforcement satisfying Sec I.3.3, βs = 0.75\n(b) Without reinforcement satisfying Sec I.3.3, βs = 0.60λ\nWhere the value of λ is defined in Sec 6.1.8.1.\nClarification for Section I.3.2.2: The value of βs given in Sec I.3.2.2 applies to bottle-\nshaped struts as shown in Figure 6.I.3. The internal lateral spread of the compression\nforces can lead to splitting parallel to the axis of the strut near the ends of the strut, as\nshown in Figure 6.I.8. Reinforcement placed to resist the splitting force restrains crack\nwidth, allows the strut to resist more axial load, and permits some redistribution of force.\nThe value given for β in Sec I.3.2.2(b) includes the correction factor, λ, for lightweight\ns\nconcrete because the strength of a strut without transverse reinforcement is assumed to be\nlimited to less than the load at which longitudinal cracking develops.\nI.3.2.3 For struts in tension members, or the tension flanges of members, βs = 0.40\nClarification for Section I.3.2.3: The value given for βs in Sec I.3.2.3 applies, for\nexample, to compression struts in a strut-and-tie model used to design the longitudinal\nand transverse reinforcement of the tension flanges of beams, box girders, and walls. The\nlow value of βs reflects that these struts need to transfer compression across cracks in a\ntension zone.\nBNBC 2020 Part VI Appendix",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25667,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25667,
+            83.8923
+          ],
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0,
+          "text": "4270evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "4270 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        98.9814,
+        485.89516,
+        108.9417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            98.9814,
+            253.63161,
+            108.9414
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ClarificationforSectionI.3.1"
+        },
+        {
+          "bbox": [
+            253.68384,
+            98.9814,
+            485.89516,
+            108.9417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":Thesmallerdimensionperpendiculartotheaxisofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 47,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 28,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Clarification for Section I.3.1: The smaller dimension perpendicular to the axis of the"
+    },
+    {
+      "bbox": [
+        126.0009,
+        112.5417,
+        486.03102,
+        122.5017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            112.5417,
+            486.03102,
+            122.5017
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "strutattheendsofthestrutistakenasthewidthofstrutwusedtocomputeA.This"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "strut at the ends of the strut is taken as the width of strut w used to compute A . This"
+    },
+    {
+      "bbox": [
+        372.84001,
+        116.2335,
+        462.23618,
+        122.7135
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            372.84001,
+            116.2335,
+            462.23618,
+            122.7135
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "scs"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "s cs"
+    },
+    {
+      "bbox": [
+        125.99092,
+        125.9817,
+        485.90036,
+        135.9417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99092,
+            125.9817,
+            485.90036,
+            135.9417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "strutwidthisillustratedinFigures6.I.4(a),6.I.5(a)and6.I.5(b).Thethicknessofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "strut width is illustrated in Figures 6.I.4(a), 6.I.5(a) and 6.I.5(b). The thickness of the"
+    },
+    {
+      "bbox": [
+        125.99089,
+        139.5417,
+        486.05734,
+        149.5017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99089,
+            139.5417,
+            486.05734,
+            149.5017
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "strutsmaybetakenasthewidthofthememberintwo-dimensionalstructures,suchas"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "struts may be taken as the width of the member in two-dimensional structures, such as"
+    },
+    {
+      "bbox": [
+        125.99089,
+        152.9817,
+        175.27746,
+        162.9417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99089,
+            152.9817,
+            175.27746,
+            162.9417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "deepbeams."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "deep beams."
+    },
+    {
+      "bbox": [
+        125.99089,
+        172.5417,
+        480.40807,
+        182.5017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99089,
+            172.5417,
+            144.88177,
+            182.5017
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "I.3.2"
+        },
+        {
+          "bbox": [
+            155.99178,
+            172.5417,
+            480.40807,
+            182.5017
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Theeffectivecompressivestrengthoftheconcrete,f,inastrutshallbetakenas"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 5,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "I.3.2 The effective compressive strength of the concrete, f , in a strut shall be taken as"
+    },
+    {
+      "bbox": [
+        366.36032,
+        176.2335,
+        372.11211,
+        182.7135
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            366.36032,
+            176.2335,
+            372.11211,
+            182.7135
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "ce"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "ce"
+    },
+    {
+      "bbox": [
+        203.51912,
+        197.2941,
+        486.07411,
+        208.94061
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            203.51912,
+            197.2941,
+            206.73779,
+            208.8941
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 11.6,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            216.8399,
+            197.3406,
+            223.1962,
+            208.9406
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 11.6,
+          "text": ""
+        },
+        {
+          "bbox": [
+            225.83787,
+            197.2941,
+            246.17614,
+            208.8941
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 11.6,
+          "text": "0.85"
+        },
+        {
+          "bbox": [
+            245.61288,
+            197.34058,
+            255.92819,
+            208.94061
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 11.60002,
+          "text": ""
+        },
+        {
+          "bbox": [
+            259.07935,
+            197.2941,
+            262.29803,
+            208.8941
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 11.6,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            267.11905,
+            197.2941,
+            269.20308,
+            208.8941
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 11.6,
+          "text": "'"
+        },
+        {
+          "bbox": [
+            461.04308,
+            198.3417,
+            486.07411,
+            208.3017
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.I.3)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 5,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 11.6
+        },
+        {
+          "characters": 2,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 11.6
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 11.6
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 11.60002
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "f 0.85 f ' (6.I.3)"
+    },
+    {
+      "bbox": [
+        207.24004,
+        203.96879,
+        265.79767,
+        210.73479
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            207.24004,
+            203.96879,
+            265.79767,
+            210.73479
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.766,
+          "text": "cesc"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.766
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "ce s c"
+    },
+    {
+      "bbox": [
+        125.99343,
+        224.0216,
+        485.91527,
+        233.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99343,
+            224.0216,
+            253.14505,
+            233.9816
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ClarificationforSectionI.3.2"
+        },
+        {
+          "bbox": [
+            253.19728,
+            224.0216,
+            485.91527,
+            233.9816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":Thestrengthcoefficient,inEq.6.I.3represents"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 28,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "Clarification for Section I.3.2: The strength coefficient, in Eq. 6.I.3 represents"
+    },
+    {
+      "bbox": [
+        388.43884,
+        227.90948,
+        391.12508,
+        235.46948
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            388.43884,
+            227.90948,
+            391.12508,
+            235.46948
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "5"
+    },
+    {
+      "bbox": [
+        362.27963,
+        231.71348,
+        393.59981,
+        242.27348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            362.27963,
+            231.71348,
+            387.76055,
+            242.27348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "0.853"
+        },
+        {
+          "bbox": [
+            385.67909,
+            233.90948,
+            389.48963,
+            241.46948
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "4"
+        },
+        {
+          "bbox": [
+            391.43912,
+            231.71348,
+            393.59981,
+            242.27348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": ","
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 6,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "0.8534,"
+    },
+    {
+      "bbox": [
+        125.99143,
+        237.4616,
+        485.97991,
+        247.4216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99143,
+            237.4616,
+            485.97991,
+            247.4216
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "theeffectiveconcretestrengthundersustainedcompression,similartothatusedin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "the effective concrete strength under sustained compression, similar to that used in"
+    },
+    {
+      "bbox": [
+        125.99256,
+        251.0216,
+        230.48761,
+        260.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99256,
+            251.0216,
+            230.48761,
+            260.9816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Equations6.6.8and6.6.9."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "Equations 6.6.8 and 6.6.9."
+    },
+    {
+      "bbox": [
+        125.99256,
+        274.4216,
+        433.01127,
+        284.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99256,
+            274.4216,
+            151.72373,
+            284.3816
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "I.3.2.1"
+        },
+        {
+          "bbox": [
+            161.99403,
+            274.4216,
+            433.01127,
+            284.3816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Whenastruthasuniformcross-sectionalareaoveritslength,β=1.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 7,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "I.3.2.1 When a strut has uniform cross-sectional area over its length, β = 1.0"
+    },
+    {
+      "bbox": [
+        407.99973,
+        278.1134,
+        410.51566,
+        284.5934
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            407.99973,
+            278.1134,
+            410.51566,
+            284.5934
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "s"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "s"
+    },
+    {
+      "bbox": [
+        125.99256,
+        299.9816,
+        486.02131,
+        309.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99256,
+            299.9816,
+            266.70451,
+            309.9416
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ClarificationforSectionI.3.2.1"
+        },
+        {
+          "bbox": [
+            266.75624,
+            299.9816,
+            330.67549,
+            309.9416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":Thevalueof"
+        },
+        {
+          "bbox": [
+            335.99843,
+            299.9816,
+            340.94909,
+            309.9416
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "β"
+        },
+        {
+          "bbox": [
+            340.92006,
+            301.88444,
+            343.43599,
+            308.36444
+          ],
+          "font": "LOUAAT+TimesNewRoman,BoldItalic",
+          "size": 6.48,
+          "text": "s"
+        },
+        {
+          "bbox": [
+            347.87981,
+            299.9816,
+            486.02131,
+            309.9416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "inSecI.3.2.1appliestoastrut"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 30,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "LOUAAT+TimesNewRoman,BoldItalic",
+          "size": 6.48
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "Clarification for Section I.3.2.1: The value of βs in Sec I.3.2.1 applies to a strut"
+    },
+    {
+      "bbox": [
+        125.9932,
+        313.5416,
+        468.25729,
+        323.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9932,
+            313.5416,
+            468.25729,
+            323.5016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "equivalenttotherectangularstressblockinacompressionzoneinabeamorcolumn."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "equivalent to the rectangular stress block in a compression zone in a beam or column."
+    },
+    {
+      "bbox": [
+        125.99329,
+        338.9816,
+        485.99201,
+        348.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99329,
+            338.9816,
+            152.44437,
+            348.9416
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "I.3.2.2"
+        },
+        {
+          "bbox": [
+            161.99475,
+            338.9816,
+            485.99201,
+            348.9416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Forstrutslocatedsuchthatthewidthofthemidsectionofthestrutislargerthan"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 7,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "I.3.2.2 For struts located such that the width of the midsection of the strut is larger than"
+    },
+    {
+      "bbox": [
+        125.99429,
+        352.5416,
+        303.7511,
+        362.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99429,
+            352.5416,
+            303.7511,
+            362.5016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "thewidthatthenodes(bottle-shapedstruts):"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 40,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "the width at the nodes (bottle-shaped struts):"
+    },
+    {
+      "bbox": [
+        144.00001,
+        371.11988,
+        360.53126,
+        381.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00001,
+            371.11988,
+            155.47367,
+            381.67988
+          ],
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56,
+          "text": "(a)"
+        },
+        {
+          "bbox": [
+            161.99974,
+            371.9816,
+            322.42728,
+            381.9416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "WithreinforcementsatisfyingSecI.3.3,"
+        },
+        {
+          "bbox": [
+            324.96452,
+            371.9816,
+            329.91518,
+            381.9416
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "β"
+        },
+        {
+          "bbox": [
+            329.88016,
+            373.88444,
+            332.3961,
+            380.36444
+          ],
+          "font": "LOUAAT+TimesNewRoman,BoldItalic",
+          "size": 6.48,
+          "text": "s"
+        },
+        {
+          "bbox": [
+            334.92057,
+            371.9816,
+            360.53126,
+            381.9416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=0.75"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "LOUAAT+TimesNewRoman,BoldItalic",
+          "size": 6.48
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96
+        },
+        {
+          "characters": 3,
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "(a) With reinforcement satisfying Sec I.3.3, βs = 0.75"
+    },
+    {
+      "bbox": [
+        144.00001,
+        390.67988,
+        378.14227,
+        401.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00001,
+            390.67988,
+            155.95341,
+            401.23988
+          ],
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56,
+          "text": "(b)"
+        },
+        {
+          "bbox": [
+            161.99974,
+            391.5416,
+            335.15099,
+            401.5016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "WithoutreinforcementsatisfyingSecI.3.3,"
+        },
+        {
+          "bbox": [
+            337.68384,
+            391.5416,
+            342.6345,
+            401.5016
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "β"
+        },
+        {
+          "bbox": [
+            342.59948,
+            393.44444,
+            345.11541,
+            399.92444
+          ],
+          "font": "LOUAAT+TimesNewRoman,BoldItalic",
+          "size": 6.48,
+          "text": "s"
+        },
+        {
+          "bbox": [
+            347.63989,
+            391.5416,
+            378.14227,
+            401.5016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=0.60λ"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 45,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "LOUAAT+TimesNewRoman,BoldItalic",
+          "size": 6.48
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96
+        },
+        {
+          "characters": 3,
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "(b) Without reinforcement satisfying Sec I.3.3, βs = 0.60λ"
+    },
+    {
+      "bbox": [
+        125.99382,
+        410.9816,
+        311.13659,
+        420.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99382,
+            410.9816,
+            311.13659,
+            420.9416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "WherethevalueofλisdefinedinSec6.1.8.1."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "Where the value of λ is defined in Sec 6.1.8.1."
+    },
+    {
+      "bbox": [
+        125.99403,
+        436.5416,
+        486.09939,
+        446.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99403,
+            436.5416,
+            260.82584,
+            446.5016
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ClarificationforSectionI.3.2.2"
+        },
+        {
+          "bbox": [
+            260.87826,
+            436.5416,
+            319.15736,
+            446.5016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":Thevalueof"
+        },
+        {
+          "bbox": [
+            322.44007,
+            436.5416,
+            327.39073,
+            446.5016
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "β"
+        },
+        {
+          "bbox": [
+            327.35971,
+            438.44444,
+            329.87564,
+            444.92444
+          ],
+          "font": "LOUAAT+TimesNewRoman,BoldItalic",
+          "size": 6.48,
+          "text": "s"
+        },
+        {
+          "bbox": [
+            333.35998,
+            436.5416,
+            486.09939,
+            446.5016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "giveninSecI.3.2.2appliestobottle-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 30,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "LOUAAT+TimesNewRoman,BoldItalic",
+          "size": 6.48
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "Clarification for Section I.3.2.2: The value of βs given in Sec I.3.2.2 applies to bottle-"
+    },
+    {
+      "bbox": [
+        125.99403,
+        449.9815,
+        485.97132,
+        459.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99403,
+            449.9815,
+            485.97132,
+            459.9416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "shapedstrutsasshowninFigure6.I.3.Theinternallateralspreadofthecompression"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "shaped struts as shown in Figure 6.I.3. The internal lateral spread of the compression"
+    },
+    {
+      "bbox": [
+        125.99402,
+        463.5415,
+        485.97224,
+        473.5015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99402,
+            463.5415,
+            485.97224,
+            473.5015
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "forcescanleadtosplittingparalleltotheaxisofthestrutneartheendsofthestrut,as"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "forces can lead to splitting parallel to the axis of the strut near the ends of the strut, as"
+    },
+    {
+      "bbox": [
+        125.99402,
+        476.9815,
+        486.09768,
+        486.9415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99402,
+            476.9815,
+            486.09768,
+            486.9415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "showninFigure6.I.8.Reinforcementplacedtoresistthesplittingforcerestrainscrack"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "shown in Figure 6.I.8. Reinforcement placed to resist the splitting force restrains crack"
+    },
+    {
+      "bbox": [
+        125.99402,
+        490.5415,
+        481.82331,
+        500.5015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99402,
+            490.5415,
+            481.82331,
+            500.5015
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "width,allowsthestruttoresistmoreaxialload,andpermitssomeredistributionofforce."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "width, allows the strut to resist more axial load, and permits some redistribution of force."
+    },
+    {
+      "bbox": [
+        125.99402,
+        509.6215,
+        485.916,
+        519.5815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99402,
+            509.6215,
+            485.916,
+            519.5815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "ThevaluegivenforβinSecI.3.2.2(b)includesthecorrectionfactor,λ,forlightweight"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "The value given for β in Sec I.3.2.2(b) includes the correction factor, λ, for lightweight"
+    },
+    {
+      "bbox": [
+        215.03951,
+        513.3133,
+        217.55544,
+        519.7933
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            215.03951,
+            513.3133,
+            217.55544,
+            519.7933
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "s"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "s"
+    },
+    {
+      "bbox": [
+        125.99701,
+        522.5815,
+        486.02456,
+        532.5415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99701,
+            522.5815,
+            486.02456,
+            532.5415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "concretebecausethestrengthofastrutwithouttransversereinforcementisassumedtobe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "concrete because the strength of a strut without transverse reinforcement is assumed to be"
+    },
+    {
+      "bbox": [
+        125.9972,
+        535.6615,
+        401.30415,
+        545.6215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9972,
+            535.6615,
+            401.30415,
+            545.6215
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "limitedtolessthantheloadatwhichlongitudinalcrackingdevelops."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "limited to less than the load at which longitudinal cracking develops."
+    },
+    {
+      "bbox": [
+        125.9972,
+        557.6215,
+        462.5316,
+        567.5815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9972,
+            557.6215,
+            152.44829,
+            567.5815
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "I.3.2.3"
+        },
+        {
+          "bbox": [
+            161.99867,
+            557.6215,
+            424.31964,
+            567.5815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Forstrutsintensionmembers,orthetensionflangesofmembers,"
+        },
+        {
+          "bbox": [
+            426.8465,
+            557.6215,
+            431.79715,
+            567.5815
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "β"
+        },
+        {
+          "bbox": [
+            431.76014,
+            559.52434,
+            434.27608,
+            566.00434
+          ],
+          "font": "LOUAAT+TimesNewRoman,BoldItalic",
+          "size": 6.48,
+          "text": "s"
+        },
+        {
+          "bbox": [
+            436.80045,
+            557.6215,
+            462.5316,
+            567.5815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=0.40"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 7,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "LOUAAT+TimesNewRoman,BoldItalic",
+          "size": 6.48
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "I.3.2.3 For struts in tension members, or the tension flanges of members, βs = 0.40"
+    },
+    {
+      "bbox": [
+        125.99221,
+        579.5815,
+        485.96348,
+        589.5415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99221,
+            579.5815,
+            265.62385,
+            589.5415
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ClarificationforSectionI.3.2.3"
+        },
+        {
+          "bbox": [
+            265.67576,
+            579.5815,
+            359.11594,
+            589.5415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":Thevaluegivenfor"
+        },
+        {
+          "bbox": [
+            364.07844,
+            579.5815,
+            369.02909,
+            589.5415
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "β"
+        },
+        {
+          "bbox": [
+            369.00007,
+            581.48434,
+            371.516,
+            587.96434
+          ],
+          "font": "LOUAAT+TimesNewRoman,BoldItalic",
+          "size": 6.48,
+          "text": "s"
+        },
+        {
+          "bbox": [
+            375.5995,
+            579.5815,
+            485.96348,
+            589.5415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "inSecI.3.2.3applies,for"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 40,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 30,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "LOUAAT+TimesNewRoman,BoldItalic",
+          "size": 6.48
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "Clarification for Section I.3.2.3: The value given for βs in Sec I.3.2.3 applies, for"
+    },
+    {
+      "bbox": [
+        125.99266,
+        592.6615,
+        486.06145,
+        602.6215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99266,
+            592.6615,
+            486.06145,
+            602.6215
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "example,tocompressionstrutsinastrut-and-tiemodelusedtodesignthelongitudinal"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "example, to compression struts in a strut-and-tie model used to design the longitudinal"
+    },
+    {
+      "bbox": [
+        125.99296,
+        605.6215,
+        486.12917,
+        615.5815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99296,
+            605.6215,
+            486.12917,
+            615.5815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "andtransversereinforcementofthetensionflangesofbeams,boxgirders,andwalls.The"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "and transverse reinforcement of the tension flanges of beams, box girders, and walls. The"
+    },
+    {
+      "bbox": [
+        125.99296,
+        618.5815,
+        485.88453,
+        628.5415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99296,
+            618.5815,
+            177.67173,
+            628.5415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "lowvalueof"
+        },
+        {
+          "bbox": [
+            180.95433,
+            618.5815,
+            185.90499,
+            628.5415
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "β"
+        },
+        {
+          "bbox": [
+            185.87995,
+            620.48434,
+            188.39588,
+            626.96434
+          ],
+          "font": "LOUAAT+TimesNewRoman,BoldItalic",
+          "size": 6.48,
+          "text": "s"
+        },
+        {
+          "bbox": [
+            191.76026,
+            618.5815,
+            485.88453,
+            628.5415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "reflectsthatthesestrutsneedtotransfercompressionacrosscracksina"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "LOUAAT+TimesNewRoman,BoldItalic",
+          "size": 6.48
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "low value of βs reflects that these struts need to transfer compression across cracks in a"
+    },
+    {
+      "bbox": [
+        125.99894,
+        631.6615,
+        178.6535,
+        641.6215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99894,
+            631.6615,
+            178.6535,
+            641.6215
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "tensionzone."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 12,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "tension zone."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.00301,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.00301,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIAppendix"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 41,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Appendix"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 1222,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "4270 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   Clarification for Section I.3.1: The smaller dimension perpendicular to the axis of the strut at the ends of the strut is taken as the width of strut ws used to compute Acs. This strut width is illustrated in Figures 6.I.4(a),  6.I.5(a) and 6.I.5(b). The thickness of the struts may be taken as the width of the member in two-dimensional structures, such as deep beams. I.3.2   The effective compressive strength of the concrete, fce, in a strut shall be taken as   (6.I.3) Clarification for Section I.3.2: The strength coefficient, 0.85345, in Eq. 6.I.3 represents the effective concrete strength under sustained compression, similar to that used in Equations 6.6.8 and 6.6.9. I.3.2.1 When a strut has uniform cross-sectional area over its length, βs = 1.0 Clarification for Section I.3.2.1: The value of βs in Sec I.3.2.1 applies to a strut equivalent to the rectangular stress block in a compression zone in a beam or column. I.3.2.2 For struts located such that the width of the midsection of the strut is larger than the width at the nodes (bottle-shaped struts): (a) With reinforcement satisfying Sec I.3.3, βs = 0.75 (b) Without reinforcement satisfying Sec I.3.3, βs = 0.60λ Where the value of λ is defined in Sec 6.1.8.1. Clarification for Section I.3.2.2: The value of βs given in Sec I.3.2.2 applies to bottle-shaped struts as shown in Figure 6.I.3. The internal lateral spread of the compression forces can lead to splitting parallel to the axis of the strut near the ends of the strut, as shown in Figure 6.I.8. Reinforcement placed to resist the splitting force restrains crack width, allows the strut to resist more axial load, and permits some redistribution of force. The value given for βs in Sec I.3.2.2(b) includes the correction factor, λ, for lightweight concrete because the strength of a strut without transverse reinforcement is assumed to be limited to less than the load at which longitudinal cracking develops. I.3.2.3 For struts in tension members, or the tension flanges of members, βs = 0.40 Clarification for Section I.3.2.3: The value given for βs in Sec I.3.2.3 applies, for example, to compression struts in a strut-and-tie model used to design the longitudinal and transverse reinforcement of the tension flanges of beams, box girders, and walls. The low value of βs reflects that these struts need to transfer compression across cracks in a tension zone. '85.0csceffBNBC 2020Part VIAppendix",
+  "raw_text": "4270 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nClarification for Section I.3.1: The smaller dimension perpendicular to the axis of the\nstrut at the ends of the strut is taken as the width of strut w used to compute A . This\ns cs\nstrut width is illustrated in Figures 6.I.4(a), 6.I.5(a) and 6.I.5(b). The thickness of the\nstruts may be taken as the width of the member in two-dimensional structures, such as\ndeep beams.\nI.3.2 The effective compressive strength of the concrete, f , in a strut shall be taken as\nce\nf 0.85 f ' (6.I.3)\nce s c\nClarification for Section I.3.2: The strength coefficient, in Eq. 6.I.3 represents\n5\n0.8534,\nthe effective concrete strength under sustained compression, similar to that used in\nEquations 6.6.8 and 6.6.9.\nI.3.2.1 When a strut has uniform cross-sectional area over its length, β = 1.0\ns\nClarification for Section I.3.2.1: The value of βs in Sec I.3.2.1 applies to a strut\nequivalent to the rectangular stress block in a compression zone in a beam or column.\nI.3.2.2 For struts located such that the width of the midsection of the strut is larger than\nthe width at the nodes (bottle-shaped struts):\n(a) With reinforcement satisfying Sec I.3.3, βs = 0.75\n(b) Without reinforcement satisfying Sec I.3.3, βs = 0.60λ\nWhere the value of λ is defined in Sec 6.1.8.1.\nClarification for Section I.3.2.2: The value of βs given in Sec I.3.2.2 applies to bottle-\nshaped struts as shown in Figure 6.I.3. The internal lateral spread of the compression\nforces can lead to splitting parallel to the axis of the strut near the ends of the strut, as\nshown in Figure 6.I.8. Reinforcement placed to resist the splitting force restrains crack\nwidth, allows the strut to resist more axial load, and permits some redistribution of force.\nThe value given for β in Sec I.3.2.2(b) includes the correction factor, λ, for lightweight\ns\nconcrete because the strength of a strut without transverse reinforcement is assumed to be\nlimited to less than the load at which longitudinal cracking develops.\nI.3.2.3 For struts in tension members, or the tension flanges of members, βs = 0.40\nClarification for Section I.3.2.3: The value given for βs in Sec I.3.2.3 applies, for\nexample, to compression struts in a strut-and-tie model used to design the longitudinal\nand transverse reinforcement of the tension flanges of beams, box girders, and walls. The\nlow value of βs reflects that these struts need to transfer compression across cracks in a\ntension zone.\nBNBC 2020 Part VI Appendix",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

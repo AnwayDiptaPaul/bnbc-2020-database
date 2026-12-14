@@ -1,0 +1,1 @@
+- [The limiting bearing stress in Sec 6.8.8.1.1 and 6.3.14.1 shall be instead](../../../records/ad/ad39db64a6403d4017a5a228ddd63633bc5babafb3bdbe9dba85d47df7b9c335.json) · PDF 1255

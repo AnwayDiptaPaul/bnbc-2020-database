@@ -1,0 +1,77 @@
+{
+  "label": "Table 6.3.7",
+  "pdf_page": 261,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/06/p0261.webp",
+  "continuation_page": 262,
+  "columns": [
+    "type",
+    "soil description",
+    "safe bearing pressure kPa",
+    "groundwater footnote"
+  ],
+  "rows": [
+    [
+      1,
+      "soft rock or shale",
+      440,
+      false
+    ],
+    [
+      2,
+      "very dense gravel or gravel mixes, GW GP GM GC",
+      400,
+      true
+    ],
+    [
+      3,
+      "dry sand excluding fine sand, gravelly or silty sand, SW SP SM SC",
+      200,
+      true
+    ],
+    [
+      4,
+      "loose dry fine sand, SW SP",
+      100,
+      true
+    ],
+    [
+      5,
+      "silt, clayey silt or sand with dry lumps easily crushed by finger, ML SC MH",
+      150,
+      false
+    ],
+    [
+      6,
+      "clay or sandy clay indented with strong thumb pressure, CL CH",
+      150,
+      false
+    ],
+    [
+      7,
+      "soft clay indented with modest thumb pressure, CL CH",
+      100,
+      false
+    ],
+    [
+      8,
+      "very soft clay penetrated several centimetres by thumb, CL CH",
+      50,
+      false
+    ],
+    [
+      9,
+      "organic clay and peat, OH OL Pt",
+      null,
+      false
+    ],
+    [
+      10,
+      "fill",
+      null,
+      false
+    ]
+  ],
+  "notes": "§3.9.3.1 introduces these presumptive values for uniform soil in absence of test results for lightly loaded small structures or preliminary design. The table footnote specifies at most two storeys and prints categories A–D. Investigate organic material and fill. Halve starred values where water is above the base or below by no more than the least foundation dimension.",
+  "verification": "Read all ten rows across both pages. Preserved the groundwater markers on rows 2–4 and the printed category notation."
+}

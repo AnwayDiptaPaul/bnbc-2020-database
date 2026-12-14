@@ -1,0 +1,1 @@
+- [In Equations 6.K.1 and 6.K.2, and are the lowest design strengths](../../../records/91/915c510186e9c1738c83f0364b95508f7755e7699d33977d875a024938abe271.json) · PDF 1268

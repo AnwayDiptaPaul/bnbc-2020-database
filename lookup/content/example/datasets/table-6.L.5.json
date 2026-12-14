@@ -1,0 +1,88 @@
+{
+  "label": "Table 6.L.5",
+  "pdf_page": 1303,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/27/p1303.webp",
+  "columns": [
+    "nominal diameter mm",
+    "nominal cross-sectional area mm²",
+    "nominal mass kg/m",
+    "permissible mass deviation ±%"
+  ],
+  "rows": [
+    [
+      6,
+      28.3,
+      0.222,
+      8
+    ],
+    [
+      8,
+      50.3,
+      0.395,
+      8
+    ],
+    [
+      10,
+      78.5,
+      0.617,
+      6
+    ],
+    [
+      12,
+      113,
+      0.888,
+      6
+    ],
+    [
+      14,
+      154,
+      1.21,
+      5
+    ],
+    [
+      16,
+      201,
+      1.58,
+      5
+    ],
+    [
+      20,
+      314,
+      2.47,
+      5
+    ],
+    [
+      25,
+      491,
+      3.85,
+      4
+    ],
+    [
+      28,
+      616,
+      4.84,
+      4
+    ],
+    [
+      32,
+      804,
+      6.31,
+      4
+    ],
+    [
+      40,
+      1257,
+      9.86,
+      4
+    ],
+    [
+      50,
+      1964,
+      15.42,
+      4
+    ]
+  ],
+  "notes": "Area An = 0.7854 d². Mass per unit length = 0.00785 An. Tolerance applies to a single bar. Sizes over 50 mm require agreement between manufacturer and purchaser and have ±4% mass deviation.",
+  "verification": "Checked 12 sizes and the 6% band for 10 and 12 mm. Compared all mass and tolerance footnotes."
+}

@@ -1,0 +1,36 @@
+- [6.10.2.2 · The maximum number of fixture units that may be connected to a given size of](../records/0c/0cd2ebd0527a5afa95f97465b217d69d97db3dc4cf14943bae57dfabd6f82359.json) · PDF 391
+- [6.10.3 · Size of Vent Piping](../records/35/353e2d5355dfe2dddb03925f0c3d55c4fcf1fcc36979c7d8bf97f70bce159d42.json) · PDF 391
+- [6.10.3.1 · The size of vent piping shall be determined from its length and the total number](../records/3c/3c7ac1957f5b0c2da87a14cb1c0578010220318b947a935d14827e0cd244b6af.json) · PDF 391
+- [6.10.3.2 · The branch vent shall be sized in accordance with Table 8.6.17.](../records/06/066c883c769d8662bf617531ae8bebc69a6e7cbf919ff03525e376184260d419.json) · PDF 391
+- [6.11 · Construction Relating to Conveyance of Sanitary Wastes](../records/97/97f604638857e2bf34b5a2ee0b8ee1c86b1d1332fc8295e8b53680ec9d4f4419.json) · PDF 392
+- [6.11.1 · Conveyance of Sanitary Wastes](../records/82/82afc80a57f534d97f41d70cee180b25485fce81f7d82676bd32508ebdb23475.json) · PDF 392
+- [6.11.2 · The layout of drainage systems shall be simple. Change of direction and](../records/8b/8b22d1fe04a742b11ee072e1e56bc2fe3a95eba5f49b61902a211e92a00a9415.json) · PDF 392
+- [6.11.3 · The excavation, where necessary, shall be made in accordance with Table](../records/f8/f8a6b4f0eea431742e35f960dddcb361d8eb5746e5c1c2209a993cd15f71f751.json) · PDF 392
+- [6.11.4 · The depth of cover shall be in accordance with Sec 6.9.9.](../records/91/91e8073fc260afba218597088cb2033f79bc851c9fc9491f3bea399e69765492.json) · PDF 392
+- [6.11.5 · The pipe shall be laid to even gradients and change of gradient shall be](../records/89/8954d192e77e0de38e69412aa2dc8838e5f80436cb4ce7aa29dcb2f411cbc968.json) · PDF 392
+- [6.11.6 · The joints and connection in drainage and venting system shall be gastight and](../records/ec/ece13e15469beefd68acf8844595d6b656f3e72b0b99abe02e03fdcf0fa893a0.json) · PDF 392
+- [6.11.7 · Piping in drainage and venting system shall be installed without undue strains](../records/20/209210cbaa1bab22e54e8394b3bea62e4e1c825586efe1f77534ddff31a146a2.json) · PDF 393
+- [6.12 · Refuse Chute System](../records/10/108c9b0efdcae2304a93d93418dd81f09f5c7789896c55aa5117b221a13afc80.json) · PDF 396
+- [6.12.1 · All buildings higher than 6-storeys shall be provided with refuse chute system](../records/f1/f1c52f5a65b1cc966e9004bd183aba3e016ef430856b3a08e20a6147eb152e6e.json) · PDF 396
+- [6.12.2 · The refuse chute, inlet hopper and collection chamber shall be constructed with](../records/d9/d981402f215b4287977998e3070fb744a58929e326c6f785b0ad52ea88446712.json) · PDF 396
+- [6.12.3 · The hopper shall be self-cleaning and shall be fitted with self-closing shutter ](../records/24/24a7f5a55ff4c18eb41b2174d6c15dcd3d2576bac1d84f4d089a80af98a1787c.json) · PDF 396
+- [6.12.4 · The diameter of the chute shall not be less than 300 mm. It shall be adequately](../records/8f/8ff66a1e1fd8f2fb62b2ca1aaee3a54e2bc72599e8673d780c7fd2dcc6fdd7e3.json) · PDF 396
+- [6.13 · Basement Floor Drainage System](../records/b3/b36b7b154b98a6e1d209f7096dd618666339277b7c3ca1178deb040773dfa960.json) · PDF 397
+- [6.13.1 · All buildings having basement floor below the surrounding sewer system and](../records/b9/b9ac280c3a45c5e3bec4dffb4370da8da40b49fb7ead906475e8385ddac98fe6.json) · PDF 397
+- [6.13.2 · All buildings having basement floor below the surrounding sewer system and](../records/7f/7f4465a827bed5244110029e07bcd32ab144a5fe3bed66ecee4d35b91762f7f0.json) · PDF 397
+- [6.13.3 · For more than one sump pit, pits shall be connected to a master sump pit from](../records/0a/0ac58bd847dcb00e42959aa5b4ef0a80538814c5bae720e77aebb8f2c228ef85.json) · PDF 397
+- [6.13.4 · For wastewater and sewage drainage from basement floor separate drainage](../records/51/518f785b0d6dc20e15fb4c670db7bf1edd55a73f01faf773706be336f38c1d59.json) · PDF 397
+- [6.13.5 · The collection chamber shall be of suitable size and located at ground level.](../records/6a/6ad39610ee47430a1347071cf2bc157e7798c3e983b365b1044756dfe7fe386a.json) · PDF 397
+- [6.13.6 · The design and arrangement of the system shall be in accordance with](../records/2e/2e79be9c8f013e2cae317d22d59b7a951b87b62d61a99ab91e8f8c57e22b4e00.json) · PDF 397
+- [6.14 · Health Care Drainage System](../records/bf/bf0cc6cfb759741008c7d8306423428d9f033f194368a7c8cddf09ef6d9e7c8e.json) · PDF 397
+- [6.14.1 · General](../records/1b/1ba01d7ce4e5489c88ccc70d410f8d30b509ea3c1dddafc683eadeacae4b19d7.json) · PDF 397
+- [6.14.2 · Special Fixtures and Equipment](../records/e4/e491bffca82f49475d338cd27f77ef12aae275bd39394bd5466edc55afb294a9.json) · PDF 397
+- [6.14.3 · Bedpan Washer and Clinical Sink](../records/76/76848a4e3590fe4560f5084c28bbe538d3890b8c9cea5bfc07d49884eb476982.json) · PDF 397
+- [6.14.4 · Sterilizer Vent Stack](../records/16/16d905a96e2f3e998dd1d46b2056c5bcf027ff0827ca2d87b8743c6e9c34b7c3.json) · PDF 398
+- [6.14.4.1 · Pressure sterilizers](../records/ab/ab12c73b7b1aea94acf8e5683401f14d9e080e8071402e241199c61564b43ece.json) · PDF 398
+- [6.14.4.2 · Pressure instrument washer sterilizers](../records/50/50ef6316513e5f81c3e10dc4d286c97fe032b33bcbc8e40306436af45dcaa060.json) · PDF 399
+- [6.14.4.3 · Non-pressure sterilizers](../records/dc/dcd61413d48ea0b3932854b5c86135fa6fef0790dfb58e2670f99c6e25ae9751.json) · PDF 399
+- [6.14.4.4 · Bedpan steamers](../records/ed/edf3467510f8f8eb96762d35d084030ec30ceaf7a334dd984377f467da085c76.json) · PDF 399
+- [6.14.5 · Vent Extension](../records/bb/bbb5da00bba345a194712c072be93fd10312ae68764c9987edd5e31797af3eb8.json) · PDF 399
+- [6.14.6 · Special Fixture Drainage](../records/7b/7bad5d4d148ad286d826fd47b5a0a524813b4e2e7714dd1a1e3440e417a1dd3c.json) · PDF 399
+- [6.14.7 · Mental Health Care Centre and Prisoners Cell](../records/79/79cb566fe960882c0a328e689b0710c520958e158d8b835607c1eb922a6a4ea8.json) · PDF 399

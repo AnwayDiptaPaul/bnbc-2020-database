@@ -1,0 +1,36 @@
+- [5.12 · HOT WATER SUPPLY INSTALLATION](../records/85/8535c5ce7faaf24260f759e9c798836a134bc3b90c520667264804b4d792fad7.json) · PDF 327
+- [5.12.1 · Hot Water Requirements](../records/da/da02d18083561bd3f5b25f4443c5a28172e894f6dda185aa9de7650ee54456f1.json) · PDF 327
+- [5.12.2 · Storage Temperature](../records/05/05c6e7d818d16b4a6dff81bed426596ae344def8e48f1d1b7fe3651d1657263b.json) · PDF 327
+- [5.12.3 · Storage Capacity](../records/a8/a8f67c757daf26398edc835e7775b9af42227266ad68929d279409150402908a.json) · PDF 327
+- [5.12.4 · Hot Water Heater](../records/90/90ed3430b2af8de130b4deb1b2f43453a46dc95f5edb7f6e5fdb89ddaf1b043d.json) · PDF 327
+- [5.12.5 · Cold Water Supply Connection to Water Heaters](../records/d4/d446165d2f6403619321f97bcc37e5e92a6b48ecb692868383c92fb25b5771cb.json) · PDF 327
+- [5.12.6 · Hot Water Distribution Piping](../records/ed/ed8dd423ffb924751830c68e4db85e50a3cf60b9bc8405ab426b38aa0f06384a.json) · PDF 328
+- [5.12.6.1 · The procedure for sizing may be the same as that for cold water distribution](../records/29/29a519251ff4b4df6c66a59a7cbdae26d013932ef29dd8adb0edaeb08e59dc91.json) · PDF 328
+- [5.12.6.2 · The design consideration of hot water piping shall be such that hot water will](../records/0b/0b069cf3712b6c1531f21c0f45d335e0fa3d0ef51b11ee4f2556499c8a8e6133.json) · PDF 328
+- [5.12.7 · Vent Pipe](../records/49/499c85876ecdf20dcf5c7a480321d7a46df41f02aa6557c63ff11a9019d73d54.json) · PDF 329
+- [5.12.8 · Capacity of Cold Water Storage Tank](../records/2f/2fd4b7151778761e1fdb27efcfbcb6cdcaba6c54b70dc32c1ed070fe0a977b7c.json) · PDF 329
+- [5.12.9 · Safety Devices](../records/db/db480e0c16fa98d76fb02b5c641bb820f879726fd7c6180bcc53f076070f38d3.json) · PDF 329
+- [5.12.10 · Wastes from Relief Valve](../records/48/48dc55a843844c98a3ce3db14c57e9e527fa7cd4d4838b8f009cddd5e0970e82.json) · PDF 329
+- [5.12.11 · Drain Cock](../records/54/54977db8064f183f9760f136b5477d159f0c391b5f01f825270928949d344410.json) · PDF 329
+- [5.13 · Materials, Fittings and Appliances](../records/4e/4ecc28d5d6bb4020ae26f03f5ab0e4497afd3a9ea8b8d816b72412e41b4594d0.json) · PDF 330
+- [5.13.1 · Water Supply Service and Distribution Pipes](../records/99/9976bb3a90573fe1dd11337bdf6451793081b951aaac4a1712da6b0156f0dbe5.json) · PDF 330
+- [5.13.2 · Pipe Fittings](../records/5c/5cc6ca7af1a0a247c07ad3be1d630b4ad86dd59857897f8317fe29145dd4f1b9.json) · PDF 330
+- [5.13.3 · Concrete, Pre-stressed or Ferro-cement Structures](../records/00/004124efc3ede8a6d8578d693880bf6f01c787139475e2e71f82b15c0ed12f2c.json) · PDF 330
+- [5.14 · General Requirement for Pipe Work](../records/df/df53f106f207b1d4f85876e53019c62e9b613528b326e2a8b9019c25a1443454.json) · PDF 333
+- [5.14.1 · Public Water Mains](../records/53/5377a8f51bdbca05b8b67de552e09acd50d93b9f90ca1de2476e3925a9b6b772.json) · PDF 333
+- [5.14.2 · Interconnection Pipes from Water Main](../records/9b/9bb05423dd25713a4a509f6ac84f483805c0c6eb32611472b1b7ae9ab624dd3a.json) · PDF 333
+- [5.14.3 · User/Consumer Pipes](../records/c8/c8f7c545be7543bab3cb574fd487b141eb774d21458208250325b5d36950f1ea.json) · PDF 334
+- [5.14.4 · Prohibited Connections](../records/cd/cd408d40ad5706695ad7e3093616de661a354220818b491b4d3ee3c3dc279221.json) · PDF 335
+- [5.15 · Safe Conveyance and Distribution of Water & Prevention of Backflow](../records/40/401e643708494171c035dfb590f762e51f265036b4cd9d89b4b189b28186d0b0.json) · PDF 335
+- [5.15.1 · Basic Principles](../records/a6/a624b9a436b37f56d29eb4fd711e1af09b848271da47381dfd5cafe4d38ed603.json) · PDF 335
+- [5.15.2 · Backflow Prevention](../records/c4/c4b345197bc795db12184fa09f11879d10e9e6b8e2a77f020a65a2981480d4b0.json) · PDF 337
+- [5.16 · Laying of Pipes on Site](../records/a8/a8384c8434eea89b1cb5cbdd56641f555c1230dbb3a847c361aaae76d9d2005a.json) · PDF 338
+- [5.16.1 · Excavation of Trenches and Refilling](../records/fd/fd304a85e66a841926389074693a3a3714e680ab5ed45e1fe13cde4ee07c979e.json) · PDF 338
+- [5.16.2 · Laying of Pipe](../records/49/49cfd69081617f9580771d9e3cc83b5b97946781b484d83c0f5d449c1ace6a1c.json) · PDF 338
+- [5.16.3 · Laying of Pipe Through Ducts, Chases, Notches or Holes](../records/2b/2b31e76e1fdf410f50295f3448ccafa26e68a6de2ac018c1bf8841edb4a65702.json) · PDF 339
+- [5.16.4 · Lagged Piping](../records/66/666c24224edba56edbfbaa3a9c85df09a684deb58c5bac9ff7f91da474c38757.json) · PDF 339
+- [5.16.5 · Jointing of Pipes](../records/a4/a4c59bb30844137959431c9096c89985aaa7edf5be98cfb5c67af2668c847424.json) · PDF 339
+- [5.16.6 · Special Care for Rat Proofing](../records/3a/3add49e25e4b0063ccb8c6771553b6a1711834541fc60c0deadf5b9c6df8faeb.json) · PDF 339
+- [5.17 · Hangers and Support](../records/c7/c786dcda0fc0c561c632680a024ef60a0a255908956de2baf7d09f452b4b8044.json) · PDF 340
+- [5.17.1 · Galvanic action](../records/93/936f7dd4b1f2f17eb57a23025a1deb14467fc7de70cffc45fc484f43b2572fc3.json) · PDF 340
+- [5.17.2 · Hanger Spacing](../records/b5/b599e434492e4395c33e8e0905cc722707725be486a0f1540f8826970fe64490.json) · PDF 340

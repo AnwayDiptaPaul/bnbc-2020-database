@@ -1,0 +1,263 @@
+{
+  "bbox": [
+    207.12035,
+    436.79338,
+    450.05306,
+    449.20363
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 24,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.7.27:at:pdf-0557-line-0024",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.7.27",
+  "official_reference_id": "bnbc:2020:p06:equation:6.7.27",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 557,
+  "raw_line_sha256": "87a9a85b7039de2f59908c04393d4147dafa375cf76b214f71246beab7fee2d2",
+  "raw_page": "raw/part-06/page-0557.json",
+  "raw_page_sha256": "4ce5f4a05b90677eab523a40f34bbe45f2411ff4c9fc5edff47328e8b39a224c",
+  "raw_text": "ν F d (6.7.27)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99888,
+        352.43348,
+        486.12758,
+        362.99348
+      ],
+      "line": 17,
+      "text": "When the computed shear stress exceeds the allowable value, web"
+    },
+    {
+      "bbox": [
+        125.99888,
+        366.35348,
+        486.12627,
+        376.91348
+      ],
+      "line": 18,
+      "text": "reinforcement shall be provided and designed to carry the total shear force."
+    },
+    {
+      "bbox": [
+        125.99888,
+        380.39348,
+        486.11077,
+        390.95348
+      ],
+      "line": 19,
+      "text": "Both vertical and horizontal shear stresses shall be considered. The area"
+    },
+    {
+      "bbox": [
+        125.99888,
+        394.43348,
+        486.10271,
+        404.99348
+      ],
+      "line": 20,
+      "text": "required for shear reinforcement placed perpendicular to the longitudinal"
+    },
+    {
+      "bbox": [
+        125.99888,
+        408.35348,
+        366.50416,
+        418.91348
+      ],
+      "line": 21,
+      "text": "reinforcement shall be computed by Eq. 6.7.27 below:"
+    },
+    {
+      "bbox": [
+        226.79989,
+        424.67464,
+        237.02942,
+        434.92363
+      ],
+      "line": 22,
+      "text": "sV"
+    },
+    {
+      "bbox": [
+        200.76046,
+        431.03464,
+        219.93566,
+        441.28364
+      ],
+      "line": 23,
+      "text": "A "
+    },
+    {
+      "bbox": [
+        207.12035,
+        436.79338,
+        450.05306,
+        449.20363
+      ],
+      "line": 24,
+      "text": "ν F d (6.7.27)"
+    },
+    {
+      "bbox": [
+        231.71953,
+        444.82737,
+        234.04055,
+        450.80537
+      ],
+      "line": 25,
+      "text": "s"
+    },
+    {
+      "bbox": [
+        125.99851,
+        467.75338,
+        486.12675,
+        478.31338
+      ],
+      "line": 26,
+      "text": "Spacing of vertical shear reinforcement shall not exceed d/2, nor 600 mm."
+    },
+    {
+      "bbox": [
+        125.99851,
+        479.63338,
+        486.07782,
+        490.55338
+      ],
+      "line": 27,
+      "text": "Inclined shear reinforcement shall have a maximum spacing of 0.3750(1+"
+    },
+    {
+      "bbox": [
+        125.99851,
+        491.99338,
+        486.09414,
+        502.91338
+      ],
+      "line": 28,
+      "text": "$ ›u), but not greater than 600 mm, where is the acute angle between inclined"
+    },
+    {
+      "bbox": [
+        130.79837,
+        498.52042,
+        327.17,
+        509.08042
+      ],
+      "line": 29,
+      "text": "(cid:5) α"
+    },
+    {
+      "bbox": [
+        125.99851,
+        504.59338,
+        228.11707,
+        515.15338
+      ],
+      "line": 30,
+      "text": "bar and the horizontal."
+    },
+    {
+      "bbox": [
+        126.11828,
+        523.07338,
+        370.77402,
+        533.63338
+      ],
+      "line": 31,
+      "text": "7.6.5 Design of Members Subjected to Flexural Stress"
+    },
+    {
+      "bbox": [
+        125.99851,
+        541.31338,
+        266.61383,
+        551.87338
+      ],
+      "line": 32,
+      "text": "7.6.5.1 Rectangular elements"
+    },
+    {
+      "bbox": [
+        125.99779,
+        559.55338,
+        486.10782,
+        570.11338
+      ],
+      "line": 33,
+      "text": "Rectangular flexural elements shall be designed in accordance with the"
+    },
+    {
+      "bbox": [
+        125.99779,
+        571.91338,
+        462.72364,
+        582.47338
+      ],
+      "line": 34,
+      "text": "following equations or other methods based on the simplified assumptions."
+    },
+    {
+      "bbox": [
+        149.99811,
+        590.15338,
+        333.14491,
+        600.71338
+      ],
+      "line": 35,
+      "text": "(a) Compressive stress in the masonry:"
+    },
+    {
+      "bbox": [
+        225.36111,
+        608.1045,
+        265.61393,
+        618.3845
+      ],
+      "line": 36,
+      "text": "M  2 "
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0557-l0024-b10754ec74e2.png",
+    "pdf_page": 557,
+    "pixel_bbox": [
+      367,
+      1238,
+      1506,
+      1396
+    ],
+    "pixels": [
+      1139,
+      158
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "c6964cd6bd33236791f9ac80c0126a84787d19eb26cbb87f67c2657083f85570",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    412.79338,
+    501.84,
+    465.20363
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.6.4"
+  ],
+  "transcription_status": "not_transcribed"
+}

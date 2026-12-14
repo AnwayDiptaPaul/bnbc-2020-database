@@ -1,0 +1,450 @@
+{
+  "bbox": [
+    144.3599,
+    587.77853,
+    398.15278,
+    599.01293
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "grid_alternatives_unreviewed",
+  "grid_alternatives": [
+    {
+      "bbox": [
+        143.96308,
+        602.16,
+        467.13231,
+        647.88
+      ],
+      "cell_bboxes": [
+        [
+          [
+            143.96307692307693,
+            602.16,
+            383.28,
+            617.4
+          ],
+          [
+            383.28,
+            602.16,
+            427.34,
+            617.4
+          ],
+          [
+            427.34,
+            602.16,
+            467.1323076923076,
+            617.4
+          ]
+        ],
+        [
+          [
+            143.96307692307693,
+            617.4,
+            383.28,
+            632.58
+          ],
+          [
+            383.28,
+            617.4,
+            427.34,
+            632.58
+          ],
+          [
+            427.34,
+            617.4,
+            467.1323076923076,
+            632.58
+          ]
+        ],
+        [
+          [
+            143.96307692307693,
+            632.58,
+            383.28,
+            647.88
+          ],
+          [
+            383.28,
+            632.58,
+            427.34,
+            647.88
+          ],
+          [
+            427.34,
+            632.58,
+            467.1323076923076,
+            647.88
+          ]
+        ]
+      ],
+      "method": "pdfplumber_line_grid",
+      "numeric_use": "prohibited",
+      "review_status": "unreviewed",
+      "rows": [
+        [
+          "Structure Type",
+          "Cr",
+          "x"
+        ],
+        [
+          "Buckling-Restrained Braced Frames",
+          "0.03",
+          "0.75"
+        ],
+        [
+          "Special Plate Shear Walls",
+          "0.02",
+          "0.75"
+        ]
+      ]
+    }
+  ],
+  "headers": null,
+  "kind": "table",
+  "line": 39,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.P.2:at:pdf-1323-line-0039-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.P.2",
+  "official_reference_id": "bnbc:2020:p06:table:6.P.2",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1323,
+  "raw_line_sha256": "640e45cda385c854545803621fdcf22e6db39b690ccae5a9c7f652a52fff9e55",
+  "raw_page": "raw/part-06/page-1323.json",
+  "raw_page_sha256": "7eb11517efa284e6de0cc9c98b6d4cf94effbf743a256a9226c8f93dbacd33d9",
+  "raw_text": "Table 6.P.2 Values of Approximate Period Parameters C r and x",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p1323-l0039-adb66b788b0a.png",
+    "pdf_page": 1323,
+    "pixel_bbox": [
+      361,
+      1709,
+      1506,
+      1950
+    ],
+    "pixels": [
+      1145,
+      241
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "5d305b0508f6759569c95a4002a741d66377590d4e9cf41e3a4ad0d62212722f",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    569.77853,
+    501.84,
+    649.69293
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:P:clause:P.4"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        144.3599,
+        570.81093,
+        157.07174,
+        580.17293
+      ],
+      "text": "P.4"
+    },
+    {
+      "bbox": [
+        178.19882,
+        570.81093,
+        216.27312,
+        580.17293
+      ],
+      "text": "VALUES"
+    },
+    {
+      "bbox": [
+        218.63741,
+        570.81093,
+        231.7865,
+        580.17293
+      ],
+      "text": "OF"
+    },
+    {
+      "bbox": [
+        233.99699,
+        570.81093,
+        305.02736,
+        580.17293
+      ],
+      "text": "APPROXIMATE"
+    },
+    {
+      "bbox": [
+        307.43458,
+        570.81093,
+        343.94011,
+        580.17293
+      ],
+      "text": "PERIOD"
+    },
+    {
+      "bbox": [
+        346.43325,
+        570.81093,
+        412.10655,
+        580.17293
+      ],
+      "text": "PARAMETERS"
+    },
+    {
+      "bbox": [
+        144.3599,
+        589.65093,
+        167.22815,
+        599.01293
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        169.67908,
+        589.65093,
+        189.47068,
+        599.01293
+      ],
+      "text": "6.P.2"
+    },
+    {
+      "bbox": [
+        191.99826,
+        589.65093,
+        218.91244,
+        599.01293
+      ],
+      "text": "Values"
+    },
+    {
+      "bbox": [
+        221.39731,
+        589.65093,
+        229.18872,
+        599.01293
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        231.7169,
+        589.65093,
+        284.82399,
+        599.01293
+      ],
+      "text": "Approximate"
+    },
+    {
+      "bbox": [
+        287.15475,
+        589.65093,
+        313.82912,
+        599.01293
+      ],
+      "text": "Period"
+    },
+    {
+      "bbox": [
+        316.19351,
+        589.65093,
+        362.54688,
+        599.01293
+      ],
+      "text": "Parameters"
+    },
+    {
+      "bbox": [
+        365.04181,
+        587.77853,
+        371.2744,
+        597.14053
+      ],
+      "text": "C"
+    },
+    {
+      "bbox": [
+        371.27993,
+        591.84046,
+        373.64483,
+        597.93147
+      ],
+      "text": "r"
+    },
+    {
+      "bbox": [
+        376.08079,
+        589.65093,
+        391.11532,
+        599.01293
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        393.48067,
+        587.77853,
+        398.15278,
+        597.14053
+      ],
+      "text": "x"
+    },
+    {
+      "bbox": [
+        233.15886,
+        605.73093,
+        271.6274,
+        615.09293
+      ],
+      "text": "Structure"
+    },
+    {
+      "bbox": [
+        273.47838,
+        605.73093,
+        293.3467,
+        615.09293
+      ],
+      "text": "Type"
+    },
+    {
+      "bbox": [
+        399.59956,
+        603.85853,
+        409.35343,
+        614.06053
+      ],
+      "text": "Cr"
+    },
+    {
+      "bbox": [
+        445.3205,
+        603.85853,
+        449.9926,
+        613.22053
+      ],
+      "text": "x"
+    },
+    {
+      "bbox": [
+        149.1599,
+        620.97093,
+        226.6708,
+        630.33293
+      ],
+      "text": "Buckling-Restrained"
+    },
+    {
+      "bbox": [
+        228.95855,
+        620.97093,
+        255.46986,
+        630.33293
+      ],
+      "text": "Braced"
+    },
+    {
+      "bbox": [
+        257.99744,
+        620.97093,
+        285.03012,
+        630.33293
+      ],
+      "text": "Frames"
+    },
+    {
+      "bbox": [
+        397.92135,
+        620.97093,
+        414.35308,
+        630.33293
+      ],
+      "text": "0.03"
+    },
+    {
+      "bbox": [
+        441.95982,
+        620.97093,
+        458.39154,
+        630.33293
+      ],
+      "text": "0.75"
+    },
+    {
+      "bbox": [
+        149.1599,
+        636.33093,
+        176.5968,
+        645.69293
+      ],
+      "text": "Special"
+    },
+    {
+      "bbox": [
+        179.51893,
+        636.33093,
+        198.30726,
+        645.69293
+      ],
+      "text": "Plate"
+    },
+    {
+      "bbox": [
+        200.75819,
+        636.33093,
+        221.98924,
+        645.69293
+      ],
+      "text": "Shear"
+    },
+    {
+      "bbox": [
+        224.27739,
+        636.33093,
+        245.79307,
+        645.69293
+      ],
+      "text": "Walls"
+    },
+    {
+      "bbox": [
+        397.92335,
+        636.33093,
+        414.35507,
+        645.69293
+      ],
+      "text": "0.02"
+    },
+    {
+      "bbox": [
+        441.96182,
+        636.33093,
+        458.39353,
+        645.69293
+      ],
+      "text": "0.75"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

@@ -1,0 +1,1 @@
+- [Beam shear in pile cap shall be checked at critical sections extending across](../../../records/7b/7bca8afb45cadc7d8d778c8b136f935edd0db0706abf22258a3a104cbba5d02b.json) · PDF 1256

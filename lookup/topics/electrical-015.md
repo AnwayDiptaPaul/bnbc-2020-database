@@ -1,0 +1,42 @@
+# electrical
+
+- [LT Busducts](../records/46/4601c57ac1d8e5832ae76cac12b09d720c356c06bf5449af20d0c1f3c366b577.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13.4`
+- [LT Energy Meters](../records/f6/f6845e3e499645d9dc7c34a2ca17fae5064ad729954426acaaea9dde00cab6da.json) · `bnbc:2020:p08:chapter:1:clause:1.3.23`
+- [LT Riser main cables](../records/77/77cb9193de97eb935a1d04c956e938739b4d029a97d0ae84f60513b4a901e79e.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13.2`
+- [LT Riser main cables 1.3.13.2(a)](../records/ed/eddf493438e018d5232c9244463eda45e13a8be26376120a69f356f1dc9ca2bb.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13.2:marker:a:pdf-0068-line-0011`
+- [LT Riser main cables 1.3.13.2(b)](../records/59/59863598ea87f4572fae9bf480e3505801143e637431b97004d24477991549a6.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13.2:marker:b:pdf-0068-line-0015`
+- [LT Riser main cables 1.3.13.2(c)](../records/ec/ec7568843d3f31f73c980f1dd36c726d778683c18572b54d9703a75421a5dd75.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13.2:marker:c:pdf-0068-line-0017`
+- [LT Riser main cables 1.3.13.2(d)](../records/a0/a0e0ff538e77228e192e65f5dba96abdcd6d398e2adf934bcdb277121165c67c.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13.2:marker:d:pdf-0068-line-0019`
+- [LT Riser main cables 1.3.13.2(e)](../records/8c/8c61ab41be1ed473d9cf9bd8e1dc17802042537b1101b3e825bf7c479801534f.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13.2:marker:e:pdf-0068-line-0021`
+- [LT Riser main cables 1.3.13.2(f)](../records/8e/8e262052283e391f8f0cf2d26a468c16b153fbccf62ca6e4c005b4a412e1a70d.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13.2:marker:f:pdf-0068-line-0029`
+- [LT Riser main cables 1.3.13.2(g)](../records/ca/caabadb651e32936fc9ddcfb2dce627e50f43c5e493715b70c20bfb1f194ae23.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13.2:marker:g:pdf-0068-line-0031`
+- [Luminaire designed for direct wiring](../records/56/560095a76d7a34d15a99054c8d88ecca71d8ed2d9b0c6dd218e9e5c312d55c0b.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.4:marker:iv:pdf-0048-line-0025`
+- [Luminaire supporting coupler](../records/fb/fbf953d122546bcd3476a3872d2e1643e6184aeee957a526df10084d6e63f4e2.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.4:marker:ii:pdf-0048-line-0023`
+- [Luminaire supporting coupler restriction](../records/53/53aa1270869a30d9ea3c85fd76da74b04f8ce3d3d378c50ab75de71b83ccbe15.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.3:marker:e:pdf-0047-line-0027`
+- [Main Switch and Switchboards](../records/ff/ff004269719b5ef83a3fd3ef671e08e4ac82c4ac4a059e11b8e2fe733a6b6727.json) · `bnbc:2020:p08:chapter:1:clause:1.3.26`
+- [Maintenance of Electrical Appliances](../records/d1/d18990825ca7bb96f020fee3b40ef764118007d72d6ca4bc0aeac2ae0a3e5de1.json) · `bnbc:2020:p07:chapter:5:clause:5.7`
+- [Maximum demand and diversity](../records/98/98c598f8170280762a9533da9d898de34cd3681147d90ca7874a0ed6e3d6a802.json) · `bnbc:2020:p08:chapter:1:clause:1.3.2.1`
+- [Means of Escape Lighting](../records/f2/f219fdbba82e9731b62e0a65365613d0d5b25c98892b9991f05509e16d3fed33.json) · `bnbc:2020:p08:chapter:1:clause:1.2.7.2`
+- [Mercury Vapour Lamp](../records/8c/8ca60065ed6942f36c6840a4c22e9e748fcab178caf5114e3410e6fd38a05c71.json) · `bnbc:2020:p08:chapter:1:clause:1.2.8:marker:vi:pdf-0037-line-0012`
+- [Metal Boxes for Switch Boards](../records/a4/a4c5f0236af82aeca49e36286429f418fa6fb7bbb90d236a9131c08e014116c9.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.1:marker:f:pdf-0063-line-0024`
+- [Metal clad enclosed type](../records/83/832fcc3cb26c54168624a5805fc4197a84d06662143ba6bdffe5b515c9990c67.json) · `bnbc:2020:p08:chapter:1:clause:1.3.26.1`
+- [Metal Halide Lamp](../records/e8/e82713e249f2d73e80bc813c516cd5d748c7fbb0eab105d02a2e4d99999166bd.json) · `bnbc:2020:p08:chapter:1:clause:1.2.8:marker:vii:pdf-0037-line-0017`
+- [Metal/steel conduits](../records/d9/d9836022320a49d7ba0541fdb33cc0f18fd8243703c9656e91489bd2574f26f5.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.1:marker:d:pdf-0063-line-0002`
+- [Methods of Circuit Wiring](../records/05/0588dbdc0922cbee7f0f611692332079f96b31185b2d51b68970b4725ef04df4.json) · `bnbc:2020:p08:chapter:1:clause:1.3.7.2`
+- [Methods of Circuit Wiring 1.3.7.2(a)](../records/5c/5c9abfd3ef70338199c9b50381b8b684341d5db988438901c324e16337321c24.json) · `bnbc:2020:p08:chapter:1:clause:1.3.7.2:marker:a:pdf-0061-line-0003`
+- [Methods of Circuit Wiring 1.3.7.2(b)](../records/cc/cc8075a9dac3e02d75aff4417ce578c53dfdfd21b73d91d11eff9515a32ac961.json) · `bnbc:2020:p08:chapter:1:clause:1.3.7.2:marker:b:pdf-0061-line-0005`
+- [Methods of Circuit Wiring 1.3.7.2(c)](../records/b0/b04a562cd1c9a233c5b2b63e7934533d23681f89439bbf5b4660c92ae4772812.json) · `bnbc:2020:p08:chapter:1:clause:1.3.7.2:marker:c:pdf-0061-line-0007`
+- [Methods of Circuit Wiring 1.3.7.2(d)](../records/35/35a315b3680b4ee03f127534beef06ee0cb02e8f7f36087d70fc0f28e62d07bc.json) · `bnbc:2020:p08:chapter:1:clause:1.3.7.2:marker:d:pdf-0061-line-0009`
+- [Methods of Point Wiring](../records/0e/0e6e563ef853503a0fdb6b3cdd03c24cd667cef7bce5ae17ade846a6137cc703.json) · `bnbc:2020:p08:chapter:1:clause:1.3.7.1`
+- [Methods of Point Wiring and Circuit Wiring](../records/7c/7c16b16a53a862b4dc02793db8c0ca9b7b9e9ca5a9b903cad00038da1a94f59c.json) · `bnbc:2020:p08:chapter:1:clause:1.3.7`
+- [Mounting height of a three pin switched socket outlet](../records/18/1883e4dd5eb22ab0335b8877080bd81644149fdff1e51287130861d5e569c194.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.2:marker:e:pdf-0045-line-0031`
+- [Mounting height of light and fan switch boards](../records/cb/cb711ac35aa731fc4b5310ebf15cd832d1c92b7b866b999673621c866812e84d.json) · `bnbc:2020:p08:chapter:1:clause:1.3.6.5`
+- [Mounting of Metal clad switchgear](../records/47/47ab526745ff634afe8c3bb557e87609efffa1ec363f00bb25721d5a39163101.json) · `bnbc:2020:p08:chapter:1:clause:1.3.27`
+- [Mounting regulators of ceiling fans](../records/5b/5b8ccf54a175ae89d819b4a138650215c7b0477f7ad0bedb4edfe1dce24ef71b.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.1:marker:h:pdf-0064-line-0002`
+- [Number of socket outlets in a room/in a building](../records/92/92ff6242a836108c096fa9df1bc69600ccb58a1b95463acb95c72ad46471de48.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.2:marker:h:pdf-0046-line-0008`
+- [numbered asset context · bnbc:2020:p08:table:8.1.17](../records/b8/b8c562cd694256054571b4dcf5c7a96565d2d98e1fd1698bc98264d5f5b0abd7.json) · `grids:bnbc:2020:p08:table:8.1.17`
+- [numbered asset context · bnbc:2020:p08:table:8.1.25](../records/43/43e97a1f25093f7dfad482bea73a142e3d36f1750e657f35f05052a28b58ba07.json) · `grids:bnbc:2020:p08:table:8.1.25`
+- [One spare circuit must be allowed in the distribution board for each five circuits in use.](../records/ad/ad9d965158e7c99d81ef8bd0a226bf5633756ccc25157718178d18c368c687f0.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.3:marker:i:pdf-0054-line-0002`
+- [Openings In Separation Wall (e) · (e) Openings of service lines like cables, electrical wirings, telephone cables,](../records/3e/3e8070f13a1431dcf707b4f8c57ae4bc3db641ee8db5691f1880f67eec2377c1.json) · `bnbc:2020:p04:chapter:2:clause:2.5:marker:e:pdf-0014-line-0026`
+- [Other cables and accessories.](../records/72/72ac5b4a7e8b7073e1cd2af0682bbfa358f3fe45a63e52fe9f7c85ebb507d73c.json) · `bnbc:2020:p08:chapter:1:clause:1.3.19.6:marker:g:pdf-0080-line-0031`
+- [Other signal cables](../records/57/57ae0bd0c1cf7b865feefcf5391858f3fd72eddd20137a9cf6f106b051dc9a09.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13.1:marker:g:pdf-0067-line-0028`

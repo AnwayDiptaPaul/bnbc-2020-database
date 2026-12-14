@@ -1,0 +1,36 @@
+- [A.6.7 · Petrol Filling Stations](../records/2e/2e0cba829166b91a59f8e4651f4ddde11c47e6c86defe81d3f29697138d6900a.json) · PDF 166
+- [A.6.8 · Plots for Other Uses](../records/e9/e9c628b779809fdc62f6ca6e81cbc480eb09166ec15c4ab5505670c2d6bd5654.json) · PDF 166
+- [B.1 · General](../records/b2/b2fce09cf7f891ffa8fa821252597eca66696646c633cc40675803fc7b4469b6.json) · PDF 167
+- [B.1.1 · Government bodies or public agencies may designate an area in the master](../records/f1/f14a856fc7f9da2c182df4182415a9384ca60aa2f2c0d4df1e73a947540e0505.json) · PDF 167
+- [B.1.2 · A minimum standard community housing is a housing that confirms to the basic](../records/fc/fc27bf7aced8a0be52ac702067392617232acdbd2d2e4db5d211fd0bacad6496.json) · PDF 167
+- [B.1.3 · Minimum Standard Transitional Housings are housing facilities on a transient](../records/17/17e21aa162bce58ed654c8d0f60c6cdbbfeceed0b85b4ca135e3d21d29ba2d38.json) · PDF 167
+- [B.1.4 · Only government bodies or public agencies should be responsible for planning](../records/ea/eac30058be59e5ee9ad0e7a33d7ef0c605a2ed6895e678f2ead16d8989773096.json) · PDF 167
+- [B.1.5 · The guidelines and requirements regarding design and construction of buildings](../records/92/9222ad22f8b59b91c966113577a9cd92d55f464dc7893eeb87a5cd4ecf41a8f1.json) · PDF 167
+- [B.2 · Types Of Development](../records/f4/f4b933fb3eb214baa86a07c4d84e4a610b55a2df6867c70121e403f7ba6c1e74.json) · PDF 168
+- [B.2.1 · Single Unit Plots of Row Type Housing](../records/14/140f7a11d2ddc23a2686ae63271d74ac213a96b663698594123d4ae7d346bfa1.json) · PDF 168
+- [B.2.2 · Multi-Storied Flats of Row Type Housing](../records/59/5942c2f3280cd90a1f20e586c1919a5d91ad6dcc42b3b2dfe279ba6c5235d5a5.json) · PDF 169
+- [B.2.3 · Block Development as a Group Housing](../records/7a/7a5c1f99d776181db15ef4035f70494e09a1611c0d1ba3e80413e37b77490793.json) · PDF 169
+- [B.2.4 · Cluster Housing](../records/7c/7ca8243f58f1cd3792bd4eea9344d3f28cb0359aa7f01a1885ca4fa73ce67c90.json) · PDF 170
+- [B.2.5 · Site and Service Schemes](../records/64/64d72596400cfbdc9e6fe8d224f611fce4ec2fb41f4e5d12bbc2e942ebbda2a1.json) · PDF 171
+- [B.3 · Planning](../records/88/8815e64f9a81eb14874f92c3a8abd8c81424d4db96c2532c8c50995237d51e7e.json) · PDF 172
+- [B.3.1 · A minimum standard housing shall ensure quality living for all its inhabitants.](../records/52/52d347a6beb9db0d3e46c694504927c0f1c322723d397ac064dff1e2e58766e5.json) · PDF 172
+- [B.3.2 · Density](../records/f8/f8337549460580ddfb9c3b3f57f0907e29ce3d5623c9b2fa320df533c04b0b8f.json) · PDF 172
+- [B.3.3 · Basic Requirements for Community Facilities and Facilities for Locality](../records/5f/5fe6f0782a64a624c1d3c45514c90d95cc1888925eb371f4f128eef5394e4a1b.json) · PDF 172
+- [B.3.3.1 · Open space within a site area](../records/f5/f5ee4f8394433628dd9a616334a66d9f4692ad6b9fa90fa179fbadf280aa67c8.json) · PDF 172
+- [B.3.3.2 · Community open space shall not be less than 1 m² per occupant.](../records/aa/aa7b2cff1837b1e23c3d007a2c7b472609f42d2f5046e5e2b25fd529bbd6e472.json) · PDF 173
+- [B.3.3.3 · Community facilities consist of two components :](../records/1b/1b36a22f9c98ae9d0deecdcc29712778793a51d6b86c5197c0a516632f877100.json) · PDF 173
+- [B.3.3.4 · Facilities for Locality (FL) : Facilities for localities are shared facilities](../records/4d/4dc40f0cc4f7d1d37e9d97e1a225e5638aa7100b9c78740de105b3fe6d8fb2ae.json) · PDF 173
+- [B.3.4 · Size of Plot](../records/c4/c47025c42c1b2afbda170f58e3c54f7ec14886462a090d037abea7370d1d13df.json) · PDF 177
+- [B.3.4.1 · Minimum standard community housing](../records/08/08d56a63f3f1b59af2101c87f8c9dbe2e8c88c135898ee82dbc509bc5e901364.json) · PDF 177
+- [B.3.4.2 · Minimum standard transitional housing](../records/b8/b8e317bd38bd55b2018c7e43f07014a6935101393c2802a21be4336e43adb9bc.json) · PDF 177
+- [B.3.5 · Internal Roads and Walkways](../records/bf/bfa45d67d876a3c7280c96604694600b4f5fd244f1e77f4669307e2a9d2316c9.json) · PDF 177
+- [B.4 · General Building Requirements](../records/0f/0f427f60cb4f6fd2ed6521af98bc1c4c522c09750e5ddf302c03b38c24bac135.json) · PDF 178
+- [B.4.1 · Plinth Coverage](../records/3f/3fc8bccebbdbe1ea51bc1aef1adc7f137a6306969832a7270143f04b77ac1710.json) · PDF 178
+- [B.4.2 · Height Limitation](../records/19/19f1ccf21490abe20df874b25a8ed787bb86ffd44954fdeef751481551dfb469.json) · PDF 178
+- [B.4.3 · Plinth Level](../records/d9/d9ed95d2276155afd24b4b42a0c6ae02cce9bf7bbfad8e6e2694dd9286aaf464.json) · PDF 178
+- [B.4.4 · Habitable Room](../records/c0/c0f984caf4c2d6def897f20bfb6a6f079ad4274e186b34441cec4ed177db8074.json) · PDF 178
+- [B.4.4.1 · All dimension stated in this Section do not include area or dimension required](../records/2f/2f142c957133270b7159eb0c99ea5c67656e4510fb5fef4f519e118ab719a268.json) · PDF 178
+- [B.4.4.2 · Overcrowding](../records/f6/f601be441f717b4b45f37dfa571605689af581c0f8176af71937411fc0782d77.json) · PDF 178
+- [B.4.5 · Kitchen](../records/90/9016b247b961cd7d96e581d4e4d42af1834b62e27da032239124d898146cf2ba.json) · PDF 179
+- [B.4.5.1 · Criteria for kitchen shall follow the basic guidelines of Part 3 Chapter 1.](../records/bf/bf1286eae7f76ea19548f78d1a507a85337fbfbff1384c0b058ee12460d32121.json) · PDF 179
+- [B.4.5.2 · Exception: For minimum standard transitional housing](../records/4b/4b8ab50b7e502d853f0931da48e65a959e7516daa4cb000e071fed1a2096d95e.json) · PDF 179

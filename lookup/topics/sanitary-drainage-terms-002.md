@@ -1,0 +1,42 @@
+# sanitary-drainage-terms
+
+- [BEDDING FACTOR](../records/26/262cdc2f4b5cc0aea33e8a8b6f0fd4804936429da08bddf679af2ed0bbb5a5c7.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:bedding-factor:pdf-0346-line-0024`
+- [BRANCH](../records/c9/c9cbb914aa84b433a8ee84eb75848e6b91bf6ff3342b64d2cba3f06ee8bbe097.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:branch:pdf-0346-line-0026`
+- [BRANCH INTERVAL](../records/88/88f2f2331a25002d811374b65704f4fdad2f49f838bf451aa2c2c3d5d7e6ab79.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:branch-interval:pdf-0346-line-0027`
+- [BRANCH VENT](../records/c7/c79b5738c700955250c9b8741068f6cb9c11db0057c821e1f779d4d696427c4e.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:branch-vent:pdf-0346-line-0031`
+- [BUILDING DRAIN](../records/1c/1cabf4d24e17195172cb2d35e57b5288d7688cf2712ea9173934d0ada141add9.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:building-drain:pdf-0346-line-0033`
+- [BUILDING SEWER](../records/0b/0b0c4921780be9bf757fbbefeb64a33e4054af489e1736f594bc962cbb2cadb5.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:building-sewer:pdf-0347-line-0002`
+- [CIRCUIT VENT](../records/ed/edfdc9b391ae45a86e17db496be8dc39b62cbc4425d676f3be11fb8ccce24669.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:circuit-vent:pdf-0347-line-0008`
+- [DRAIN](../records/8e/8e71eb5860403aac9f5dfc04e327f32296364886e74229e7ec7b9be7cf52a839.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:drain:pdf-0347-line-0010`
+- [DRAINAGE SYSTEM](../records/51/5128f03c36239736e07b95304d6b9b9e7b020d7f2d946868c3f552df404e3c40.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:drainage-system:pdf-0347-line-0012`
+- [DRINKING FOUNTAIN](../records/78/782d612d280f7c652278fa6f995a3e484bf2f1c7e508d519b0048e57cbd06c43.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:drinking-fountain:pdf-0347-line-0017`
+- [EXISTING WORK](../records/12/1201651dd913eb966d4c037af32e28366037f8052b3bfc0b247e35cf9d16268d.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:existing-work:pdf-0347-line-0019`
+- [FIXTURE UNIT](../records/29/296ff0f115f4045c96bb042cbaebe6148ee975ded9906cbee1fa536ee00fba7c.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:fixture-unit:pdf-0347-line-0021`
+- [FLUSH VALVES](../records/ab/abd2ca7130bba25f8b37784107b392a0675a59ba0799ecf0136b1b37c02e48cf.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:flush-valves:pdf-0347-line-0024`
+- [FRENCH DRAIN](../records/f1/f1fa51e201975ff18f846cb169aaeabde5d18f46cbb10a5fe6fa3eb6aa6bbf00.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:french-drain:pdf-0347-line-0026`
+- [GRADE](../records/a2/a211b3b86be10c7576e9c7551b35e73d539bd94d8e98898dcba052ce0fe0d9aa.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:grade:pdf-0347-line-0028`
+- [HORIZONTAL BRANCH](../records/a0/a0b2abbb3430051f2ccbebc4db6ed751cf58159d17eb436688fdc604e949af80.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:horizontal-branch:pdf-0347-line-0031`
+- [HORIZONTAL PIPE](../records/bb/bbeabdee9071d161106f1ac09e604f33e5c8cf869de8740f75984f497de5c2fb.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:horizontal-pipe:pdf-0348-line-0002`
+- [IMHOFF TANK](../records/c0/c0ee768ec70dcbecb809b4c4eba905b52ca8bdad1bb0814b9c76c57998041818.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:imhoff-tank:pdf-0348-line-0005`
+- [INDIVIDUAL VENT](../records/fd/fda69abe4714768e05b325faede3b3e2c6f79dccc4099864f38c60bdedc4b1aa.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:individual-vent:pdf-0348-line-0008`
+- [INTERCEPTOR](../records/51/51180233dcca883ee1166d6ff4298988cc384dd7c136c3fea48a08f1ab0417fc.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:interceptor:pdf-0348-line-0011`
+- [INVERT](../records/41/4184d8c40a48cf55c0493ba225f09946a9aa4c3f4b962bd9abf190e0e3701dbe.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:invert:pdf-0348-line-0015`
+- [KITCHEN SINK](../records/99/9969b7f875727e49ee65a7e45f8bd51a497fb566c5fb5410b91be5dd403e8f84.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:kitchen-sink:pdf-0348-line-0017`
+- [LEADER](../records/12/12c01cc892000ccce3e2d02f71152dbeb3dd3e76d384633ffd69aec820dd92cf.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:leader:pdf-0348-line-0019`
+- [LIQUID WASTE](../records/ac/ac96e064652e371ccb3a24060f444c8a31bdfba746e7a58bef0ca907bdb831f6.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:liquid-waste:pdf-0348-line-0022`
+- [LOAD FACTOR](../records/84/84bdedf2cfd637ec884145c115ca6881d65a1c5513460479559d968965fb7b1d.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:load-factor:pdf-0348-line-0025`
+- [LOCAL VENT STACK](../records/4f/4f0637f9e0b3e65a23d8ee171487bfb2145e1d7d403e5c33c8fcb7153520f2a5.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:local-vent-stack:pdf-0348-line-0030`
+- [LOOP VENT](../records/98/9843354e56eff47beac829ce9bbb4375b63757d82dcda261dd0bde72e25b5e22.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:loop-vent:pdf-0348-line-0033`
+- [MAIN](../records/ca/cac410beed4192be484e9a09951bf4938acf0a6c2645e446056c4d8ead5ce0de.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:main:pdf-0348-line-0034`
+- [MAIN VENT](../records/cc/cc34552fbdebb6128362f5441c0ef026057ef98a74437c9aa7317d39f601e246.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:main-vent:pdf-0349-line-0003`
+- [MANHOLE](../records/51/51f5c427fc714ddc90ca9cb7a8e08f416291810ca658b383984579d408a8452c.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:manhole:pdf-0349-line-0005`
+- [MANHOLE CHAMBER](../records/7b/7b11bc8b904a9ed1b9b07651e73475bd6b73b86d5c59c0cd6d438cf48cb0a01b.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:manhole-chamber:pdf-0349-line-0008`
+- [NON SERVICE LATRINE](../records/71/711654ae47264f2a0dd3f51766554e558cbdb4986501d77177cdb8dadc548124.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:non-service-latrine:pdf-0349-line-0010`
+- [OFFSET](../records/15/15506a4c4063fcbba423f9d2d30c91e724c787cf115d3fab5848e4f875b36f3a.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:offset:pdf-0349-line-0012`
+- [PIPE SYSTEM](../records/44/44f2a559bb88c4194be06ea5db055b15ba9dd7caeab90a9d9458de6be1516066.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:pipe-system:pdf-0349-line-0015`
+- [PLUMBING](../records/aa/aa7374961ec9710b054e5ecc05411647ce4e4ed56bc847d2da795d2fd7125eeb.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:plumbing:pdf-0349-line-0032`
+- [PLUMBING FIXTURES](../records/ce/ce0c969c40eaf3160aba5f5f9e8dee6c59d296991aa934eb8446a0c616983d8d.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:plumbing-fixtures:pdf-0350-line-0009`
+- [PLUMBING SYSTEM](../records/e7/e7d7685476129687c4947d913a4cfbe8ccfca2e02327a24592ece43bc6b4cec0.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:plumbing-system:pdf-0350-line-0014`
+- [PUBLIC SEWER](../records/42/42046340180df54c6271c0cf9e3ed2dece9ccd2a28371a53b940053d9d2539eb.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:public-sewer:pdf-0350-line-0019`
+- [RELIEF VENT](../records/a9/a90098d998b82067d5d649087b4fd97dfbab449af1f71a91d3f1c917d24efa0b.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:relief-vent:pdf-0350-line-0021`
+- [RISER](../records/40/40d6f9c0dd31a474c2e4d8c5951eaf61fbd856ac5ffc9421a75769df6029f752.json) · `bnbc:2020:p08:chapter:6:clause:6.3:definition:riser:pdf-0350-line-0023`

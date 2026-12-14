@@ -1,0 +1,64 @@
+{
+  "label": "Table 6.3.1",
+  "pdf_page": 240,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/05/p0240.webp",
+  "columns": [
+    "soil type",
+    "size band mm in printed order",
+    "retained sieve"
+  ],
+  "rows": [
+    [
+      "boulder",
+      ">300",
+      "12 in"
+    ],
+    [
+      "cobble",
+      "300–75",
+      "3 in"
+    ],
+    [
+      "coarse gravel",
+      "75–19",
+      "3/4 in"
+    ],
+    [
+      "medium gravel",
+      "19–9.5",
+      "3/8 in"
+    ],
+    [
+      "fine gravel",
+      "9.5–4.75",
+      "No. 4"
+    ],
+    [
+      "coarse sand",
+      "4.75–2.00",
+      "No. 10"
+    ],
+    [
+      "medium sand",
+      "2.00–0.425",
+      "No. 40"
+    ],
+    [
+      "fine sand",
+      "0.425–0.075",
+      "No. 200"
+    ],
+    [
+      "silt",
+      "0.075–0.002",
+      null
+    ],
+    [
+      "clay",
+      "<0.002",
+      null
+    ]
+  ],
+  "verification": "Checked all size intervals and sieve identifiers in the printed three-column table. Dashed sieve cells are null. Preserve adjacent band endpoints."
+}

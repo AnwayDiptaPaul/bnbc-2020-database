@@ -1,0 +1,36 @@
+- [8.3.12.4 · Two-way slabs without beams](../records/49/49a7d8056f151dbdd3a2b6136450115f0e7d5d86679f3076dca4f423fb40f986.json) · PDF 657
+- [9.1 · General](../records/84/847b03b94853edf5f3d43df4361d8bcc17d395bf429d0293cc699261b01ff757.json) · PDF 658
+- [9.2 · Scope](../records/78/78a1998ca766989eeac3b2d60432324db12be737a119fe8496b08908aa32e19f.json) · PDF 658
+- [9.2.1 · Provisions of this Chapter shall apply to members prestressed with](../records/d8/d87f72ceff682e739f29b836a74f2e275a572f000de0999d4c78c4a706c3acc7.json) · PDF 658
+- [9.2.2 · All provisions of this Code not specifically excluded, and not in conflict](../records/84/840f1d05ddabe14848789d8d25f6343f607bcee71817a08645f97106fa2f2713.json) · PDF 658
+- [9.3 · Definitions, Symbols and Notation](../records/0a/0a579dc8c1662a3b3bb6773067529fff23b6f5fc7223cd4e14de72c3240cec80.json) · PDF 658
+- [9.3.1 · Definitions](../records/40/406fcde9826c519988e0b08518a2093ed8a4635a192b44e4fd37fb75f35b3ebb.json) · PDF 658
+- [9.3.2 · Notation and Symbols](../records/9f/9f0021eba35d98dc5e039caea895b1ba6d1ae866a1b355e0aed19d43471f2b68.json) · PDF 666
+- [9.4 · Analysis and Design](../records/a3/a363ca41a223ef441e1b5f473d46c70c5f3911ad93d43640d6817ceeaec42b0e.json) · PDF 670
+- [9.4.1 · General](../records/9f/9fc7d9590cdeaf107eff69554f22d5e86498b790159f5a67ea17d46ee7f95fa9.json) · PDF 670
+- [9.4.1.1 · Prestressed members shall be designed for adequate strength in](../records/10/10da2e657089346af6d288b038543b10fb27005dbec272673ecec00924f44876.json) · PDF 670
+- [9.4.1.2 · Unless specifically excluded or superseded by the provisions of this](../records/03/039822c471004d17de0261f86a45e96ffa2c145b0829d9859f94597cbd7725cd.json) · PDF 670
+- [9.4.1.3 · Design of prestressed members shall be based on strength and on the](../records/73/73e3d8446f9a6b67facf2ed42d00b9ed5183e9714a9880d955de171c7f6ee22d.json) · PDF 670
+- [9.4.1.4 · Stress concentrations due to prestressing shall be considered in design.](../records/e8/e8830766d812434053b3b75c70e5a92d5906d20199a8880609e2e454873a8aa8.json) · PDF 670
+- [9.4.1.5 · Provisions shall be made for effects on adjoining construction of elastic](../records/91/91c9dcfb0906361b6c1e7d0568022c48e3e9e72b0d60f79e091d9c35f114e78c.json) · PDF 670
+- [9.4.1.6 · The possibility of buckling in a member between points where there is](../records/49/49c834902da6828b9b326ed1e413735a0f217c8945603454a13815bc45395558.json) · PDF 670
+- [9.4.1.7 · In computing section properties before bonding of prestressing steel,](../records/93/9349e0275c229c4bd04057f7f037c9c1e352c755db95d2da324ad926401883ba.json) · PDF 670
+- [9.4.1.8 · Thermal gradient and differential shrinkage shall be considered in](../records/7f/7f01900ceb8e9de472d8227bb3bfdaf3a548390d62b72dd8686b3d0091fba4f2.json) · PDF 671
+- [9.4.1.9 · In evaluating the slenderness effects during lifting of slender beams,](../records/f4/f43efe8e18435ae9ae15e60dd42fad7022035f1aa4b611a98bf1f60997f6f5ee.json) · PDF 671
+- [9.4.2 · Design Assumptions](../records/81/81a7958dc6eb6d69a2ed624c747ecd792716634e1dd644c484da80a445baa263.json) · PDF 671
+- [9.4.2.1 · Strength design of prestressed members for flexure and axial loads shall](../records/ed/ed19859cad1103e14a736d70cb54f41b7ed81e8359a7e733bfcf02ab2615c38f.json) · PDF 671
+- [9.4.2.2 · Strains in steel and concrete shall be assumed to be directly](../records/89/8958f8847d80820d9c759d78bbc8c8c2d474918481c1cec911d23b9c316789a9.json) · PDF 671
+- [9.4.2.3 · If nonprestressed reinforcement conforming to Sec 5.3.2 is used then,](../records/a1/a109e52bca6e5b626d4c727e2487915119b5a600622ecce29f57f917e9ef3271.json) · PDF 671
+- [9.4.2.4 · Maximum usable strain at extreme concrete compression fiber shall be](../records/32/32742f2550b52e356d4df9011a274cbe5b25561c7e3d61cb54bcfc6d8a0bec73.json) · PDF 671
+- [9.4.2.5 · The relationship between concrete compressive stress distribution and](../records/d2/d28365e3c2f917b740f7d271a82fa00dad91ec145f3e0a213a76f7052eb43fcb.json) · PDF 671
+- [9.4.2.6 · Requirements of Sec 9.4.2.5 are satisfied by an equivalent rectangular](../records/f1/f16b838b0d6c3b0c77cbf4448d8b0353e3adba8a313f21b34c6395c4ad125eb8.json) · PDF 671
+- [9.4.2.7 · For investigation of stresses at transfer of prestress, at service loads,](../records/bd/bd96f90fc56ed00ffd742e8c1196efe05211feb4a3e60fea493fcee6d6a3c43a.json) · PDF 672
+- [9.4.3 · Classification of Prestressed Concrete Members](../records/d9/d9ef50fc7584e9ff733ce51320651ebf6c5774170cfc684ef7bd12ffb6666988.json) · PDF 672
+- [9.4.4 · Shapes of Beams and Girders](../records/15/155ef120599b7c79ecc68384c788c6e12c293e1d3b28744035f7a507768a0744.json) · PDF 672
+- [9.4.5 · Material Properties for Design](../records/fa/fab0a2aacdad7d4b2d4b68fd05fce33d33b8a2ec7dddd1c0b5eb1311defcfad1.json) · PDF 672
+- [9.4.5.1 · Concrete Preparation and Design: Concrete shall be prepared, conveyed,](../records/58/581300a330a0f7ada46754140face072e3d21010258311b8f8c9062aca5fdf91.json) · PDF 672
+- [9.4.5.2 · Class: The Class of concrete is defined by the specified strength of](../records/ad/adff1ab36ba003b1a7edb1655feb9779948108ff88e7dca172a826c7b2254f8c.json) · PDF 673
+- [9.4.5.3 · Modulus of Elasticity, (cid:3)(cid:2): Modulus of elasticity, (cid:3)(cid:2) for](../records/0a/0ae0dbf1b2201c0c435656c4800b13e0566acad23f8db5bb6fc4ed26f39273fd.json) · PDF 673
+- [9.4.5.4 · Modulus of Rupture, (cid:6)(cid:7): Modulus of rupture, (cid:6)(cid:7) for concr](../records/d5/d5b7efb0a214e41f0a808270a8ba142644ea36e358c7a2fa73754ed800e57a87.json) · PDF 673
+- [9.4.5.5 · Reinforcing steel: Appropriate applicable standards for reinforcing steel](../records/63/63e88f03a7a1c5f7287bfbf75127b32adb1e8fa90c013c509240ef47e0cd524f.json) · PDF 673
+- [9.4.5.6 · Modulus of elasticity, (cid:3)(cid:4): Where it is not possible to ascertain the](../records/9d/9d174d6cfea471b3ea53aed17e948e365f8ae0f0380fcbb81f560fd831756739.json) · PDF 673

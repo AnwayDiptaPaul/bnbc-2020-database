@@ -1,0 +1,42 @@
+# reinforced-concrete-design
+
+- [A composite member strength shall be computed for the same limiting](../records/d8/d8f5d93cde953162ac757b1d5505a50cad0988f4710c392ff2299c67d8647b77.json) · `bnbc:2020:p06:chapter:6:clause:6.3.13.2`
+- [A cross section shall be considered to be in balanced strain conditions when](../records/e5/e56775bc33f98c509c4585a497e86d00fa14c2decc5acea116d3e632e6dfbcca.json) · `bnbc:2020:p06:chapter:6:clause:6.3.3.2`
+- [A fraction of the unbalanced moment given by  M shall be](../records/5c/5c6675bdc669549702e1816f318a3a3c12066c2e1f598cb64d15c56eb1abba57.json) · `bnbc:2020:p06:chapter:6:clause:6.5.5.3.2`
+- [A load test shall not be made until that portion of the structure to be](../records/70/70203683b7738ac0766c0c62373a3cfd23d28a818a9329fca91f5094419ee687.json) · `bnbc:2020:p06:chapter:6:clause:6.11.3.3`
+- [A longitudinal bar shall be located at every corner of a rectangular cross](../records/ca/ca495c0bb81c924c1dcafbe5d3c13db1f290a513c9fd30d5073401c7f98e8209.json) · `bnbc:2020:p06:chapter:6:clause:6.3.13.8.6`
+- [A middle strip adjacent to and parallel with a wall-supported edge shall](../records/a5/a5d321c314ba0d6ea83ca95af2b7553a4a45de0e98aeae972ec03ca7873631f1.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.6.3`
+- [A set of final response measurements shall be made 24 hours after](../records/dc/dc65f4ad4e355c2983b53105a38d554438ea06944889e02c9865c48fba16b645.json) · `bnbc:2020:p06:chapter:6:clause:6.11.4.6`
+- [A set of response measurements shall be made after each load](../records/3f/3f78c69023b8f85b4b3eec2ce56066b74f9761981f68cab46a6ffbb1ee5f6b1a.json) · `bnbc:2020:p06:chapter:6:clause:6.11.4.4`
+- [Absolute sum of positive and average negative factored moments in](../records/25/258b28b6ec0346224f44ecb83df83f748baf67c83f950f6224f0ad0c5f5679cf.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.2.2`
+- [Acceptance Criteria](../records/56/56ecccf8bb997ec4ab557729df8d71259fe0940b1433da201a9597cbdc55143e.json) · `bnbc:2020:p06:chapter:6:clause:6.11.5`
+- [All axial load strength not assigned to concrete of a composite member](../records/92/92ab83b0fe26c0f43acfcea777642a3d1b439f7788fd8fc0d3acc4418f494230.json) · `bnbc:2020:p06:chapter:6:clause:6.3.13.4`
+- [All elements shall be designed to support all loads introduced prior](../records/2e/2ecfe514f174d4ee0421ab897aa2ed67f1c0a4bf8453593f2247d6662e5ea045.json) · `bnbc:2020:p06:chapter:6:clause:6.12.2.5`
+- [All loads shall be due to gravity only and uniformly distributed over an](../records/fd/fd4f4adf96c288704d2d317b8d54ce6ae6413b5689ad8d0d132a3b7dd896dcba.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.1.5`
+- [All members reinforced longitudinally with structural steel shapes, pipe, or](../records/45/45825f3343b3c7eacff70c951e0f6232474fc8a338628a823052cc29d267e87a.json) · `bnbc:2020:p06:chapter:6:clause:6.3.13.1`
+- [All provisions of this Code not specifically excluded, and not in conflict](../records/a4/a44fba8ef72c9334cc0358a8963350835155cd9e070f30709919b910b2d5f787.json) · `bnbc:2020:p06:chapter:6:clause:6.9.1.2`
+- [All provisions of this Code, not specifically excluded and not in](../records/09/09534ca5d95675cf55621f9037a498301f7d8bc1f7152901473bd6a6d8761c37.json) · `bnbc:2020:p06:chapter:6:clause:6.10.1.1`
+- [All ties shall be fully anchored into interconnected elements in](../records/67/67ec3c1f664d9953f4f0202a3498f40d361616c303875737a311ebcb6dfa2aec.json) · `bnbc:2020:p06:chapter:6:clause:6.12.6.3`
+- [Alternative Design of Slender Walls](../records/6d/6dd2e5dfc3664dfcf5f325b24387f79e015e8c1318cb65d22e749564d017be08.json) · `bnbc:2020:p06:chapter:6:clause:6.6.8`
+- [An equivalent rectangular concrete stress distribution defined by Sections](../records/d4/d404b199f1680d96dc6d9fb131b3b0f0b209adf4ae4ce6edc3c74af1c0257c22.json) · `bnbc:2020:p06:chapter:6:clause:6.3.2.7`
+- [Analysis and design](../records/61/613e7f5f0c939f0cbc5f76e154135673237984bdc0ef3a2ce60fdf9ddefe0bd7.json) · `bnbc:2020:p06:chapter:6:clause:6.5.9.2`
+- [Analysis and Design](../records/59/597cf446be783f5879d2649f4461cfc88b282e750af3aa40022de0fc55c2696d.json) · `bnbc:2020:p06:chapter:6:clause:6.9.2`
+- [Analysis and Design - General Considerations](../records/ed/edad598bbea83c5dc55a078c6381db4ca3b53e8eea5773e9e1515e0d9bff5481.json) · `bnbc:2020:p06:chapter:6:clause:6.1`
+- [Analysis by the Coefficient Method](../records/fb/fb194fa38fc2cd44e8d1af02e3ecfdef59a8069e0765e9d7f275ae6f7efe0c71.json) · `bnbc:2020:p06:chapter:6:clause:6.5.8.3`
+- [Anchor bolts and mechanical connections shall be designed to reach](../records/f9/f9ca6c90d288a5438ebb4145ac13814b5890e7d66a981fd8ed192e1674123199.json) · `bnbc:2020:p06:chapter:6:clause:6.8.8.3.3`
+- [Any axial load strength assigned to concrete of a composite member shall](../records/c3/c342cae6865bf579e3be4bb3001d8fb15d9207ea16f12c7849684556503ff4ff.json) · `bnbc:2020:p06:chapter:6:clause:6.3.13.3`
+- [Area of reinforcement in each direction shall be determined from](../records/91/918931fcd51d170f18995818d444f82c5dba6a99ddc060e76d7565cfe2e19b7c.json) · `bnbc:2020:p06:chapter:6:clause:6.5.8.6.1`
+- [Arrangement of live load](../records/8d/8d8d1774f92368bd1785032dfe982fbdbfb167bde7d8401a2ae4d0f224455455.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.6`
+- [As an alternate to analysis required by Sec 6.5.4.1, openings shall be](../records/18/185db25718efe3a3f9d6f46169d8fd88d639d5824724070a38cff689d9ad5e7b.json) · `bnbc:2020:p06:chapter:6:clause:6.5.4.2`
+- [At all other sections within the spans, the reduced moment shall be used](../records/03/0363702b7d027395340d5e93a589aa54d201ca369c5c356c784fb309561ab800.json) · `bnbc:2020:p06:chapter:6:clause:6.1.5.3`
+- [At exterior supports with brackets or capitals, the critical section for](../records/86/86b1094e33cd0e9a91a78eb187c9e65af492c96d153b72a175703c0cba3721d6.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.7.2`
+- [At interior supports, the critical section for negative factored moment](../records/76/769545f57870c76c86e578fc2ef9d0bd50bd11b0aeb7f758a2f62186a5d7203b.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.7.1`
+- [Auxiliary members](../records/04/044aa42eccead89ab5a91940dcf6ceb05cd6e475c3873e3b1093d5b4ed14938c.json) · `bnbc:2020:p06:chapter:6:clause:6.9.1.6`
+- [Auxiliary members shall be designed according to the applicable](../records/a0/a06802de0d4664bbadac35b6dfb6d0ff9a870d3332d4c003130d1b4cc4fdcf38.json) · `bnbc:2020:p06:chapter:6:clause:6.9.2.8`
+- [Beams between supports shall be proportioned to resist 85 percent of](../records/a2/a2cec62f4a35cd98688b7866d4a307f40b1ce696c805631934df7e1655449ce6.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.5.1`
+- [Beams with α l 2 /l 1 equal to or greater than 1.0 shall be proportioned](../records/3d/3d27b332b14478255a2d77776e1095aae8c1de71a01f7b035053853d924b314b.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.8.1`
+- [Bearing for precast floor and roof members on simple supports](../records/b0/b08668ee0070317ba0ba7e0f1ea110a823952d6504877270fbe475c8ba56b692.json) · `bnbc:2020:p06:chapter:6:clause:6.10.6.2`
+- [Bearing strength](../records/cc/cc7654674fa83a236b8639a3539390326730d7467da44d56ac9664bf08da8c4f.json) · `bnbc:2020:p06:chapter:6:clause:6.3.14`
+- [Bearing stress on concrete at contact surface between supported](../records/31/314b6d576244f5bb43f2548b6a2bc7b254051a7efbf1b7603084b9e9bc57b77b.json) · `bnbc:2020:p06:chapter:6:clause:6.8.8.1.1`
+- [Both in determining moments and in design of members, effect of](../records/81/81094cdf8fc0aae965de53dd161d1a053546f63f5f19f520e10e3f6cfb8f9aff.json) · `bnbc:2020:p06:chapter:6:clause:6.1.9.2`
+- [Calculated tension or compression in reinforcement at each section](../records/d5/d59aa6ddfa1dd8934dfbd10e4dcdab6c9073f0930dbd4cce593e0113d6cb6ff5.json) · `bnbc:2020:p06:chapter:6:clause:6.8.6.2`

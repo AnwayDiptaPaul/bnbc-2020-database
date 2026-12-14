@@ -1,0 +1,1 @@
+- [When an entire composite member is assumed to resist vertical shear, design](../../../records/e0/e07e922061aededee615f696808052ae7d7b18b9ec043f082434c9a181b1cd93.json) · PDF 1258

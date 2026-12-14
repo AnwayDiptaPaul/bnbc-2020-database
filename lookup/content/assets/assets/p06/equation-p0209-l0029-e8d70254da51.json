@@ -1,0 +1,213 @@
+{
+  "bbox": [
+    416.76035,
+    510.86269,
+    450.13809,
+    521.38169
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 29,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.80:at:pdf-0209-line-0029",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.80",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.80",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 209,
+  "raw_line_sha256": "a4d9367b276af597a99f6250ea2518fe0171ca11245bf19fa706b499bfc1ac4f",
+  "raw_page": "raw/part-06/page-0209.json",
+  "raw_page_sha256": "885e7c1c998cafda882c8ea930520a27f25ecead608fab12c6360bdfba8fcfe2",
+  "raw_text": "(6.2.80)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        144.00011,
+        414.16052,
+        427.90954,
+        427.42179
+      ],
+      "line": 23,
+      "text": "&\" = vertical angle between nonvertical surface and the horizontal."
+    },
+    {
+      "bbox": [
+        144.00011,
+        431.20052,
+        150.32407,
+        441.76052
+      ],
+      "line": 24,
+      "text": "a"
+    },
+    {
+      "bbox": [
+        126.00037,
+        442.94269,
+        408.71254,
+        453.46179
+      ],
+      "line": 25,
+      "text": "2.6.3.4.4 Breaking Wave Loads from Obliquely Incident Waves."
+    },
+    {
+      "bbox": [
+        125.99873,
+        462.86269,
+        485.97563,
+        473.38169
+      ],
+      "line": 26,
+      "text": "Breaking wave forces given by Equations 6.2.77 and 6.2.78 shall be modified in"
+    },
+    {
+      "bbox": [
+        125.99884,
+        476.90269,
+        486.15153,
+        487.42169
+      ],
+      "line": 27,
+      "text": "instances where waves are obliquely incident. Breaking wave forces from non-"
+    },
+    {
+      "bbox": [
+        125.99884,
+        490.94269,
+        303.33622,
+        501.46169
+      ],
+      "line": 28,
+      "text": "normally incident waves shall be given by"
+    },
+    {
+      "bbox": [
+        416.76035,
+        510.86269,
+        450.13809,
+        521.38169
+      ],
+      "line": 29,
+      "text": "(6.2.80)"
+    },
+    {
+      "bbox": [
+        247.3189,
+        519.60442,
+        251.68782,
+        527.16442
+      ],
+      "line": 30,
+      "text": "(cid:15)"
+    },
+    {
+      "bbox": [
+        197.99978,
+        525.16042,
+        258.44272,
+        535.72042
+      ],
+      "line": 31,
+      "text": "&(cid:2)(cid:11) 5&\"sin a"
+    },
+    {
+      "bbox": [
+        125.99732,
+        536.90269,
+        156.70206,
+        547.42169
+      ],
+      "line": 32,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        159.60041,
+        556.94268,
+        478.42538,
+        567.46168
+      ],
+      "line": 33,
+      "text": "= horizontal component of obliquely incident breaking wave force in kN/m."
+    },
+    {
+      "bbox": [
+        144.00005,
+        571.24042,
+        486.04293,
+        584.38168
+      ],
+      "line": 34,
+      "text": "&(cid:2) (cid:11) = net breaking wave force (normally incident waves) acting on a vertical"
+    },
+    {
+      "bbox": [
+        144.00005,
+        587.90269,
+        243.58889,
+        598.72042
+      ],
+      "line": 35,
+      "text": "&\" surface in kN/m."
+    },
+    {
+      "bbox": [
+        153.24095,
+        604.94268,
+        485.91898,
+        615.46168
+      ],
+      "line": 36,
+      "text": "= horizontal angle between the direction of wave approach and the vertical"
+    },
+    {
+      "bbox": [
+        144.00049,
+        618.86268,
+        206.39042,
+        629.80042
+      ],
+      "line": 37,
+      "text": "a surface."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0209-l0029-e8d70254da51.png",
+    "pdf_page": 209,
+    "pixel_bbox": [
+      367,
+      1460,
+      1506,
+      1613
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "802702c51a3a3d403aeb0bfaf2d6c321d833b678778a3581d06a469d6da7dc06",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    486.86269,
+    501.84,
+    537.38169
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.6.3.4.4"
+  ],
+  "transcription_status": "not_transcribed"
+}

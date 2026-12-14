@@ -1,0 +1,42 @@
+# steel-concrete-composite-design
+
+- [Nominal Strength of Connections](../records/d9/d9d6f347ee9965ee88de45eb5160dc948c4c3f07a823ec5259c2ef7a589bbbae.json) · `bnbc:2020:p06:chapter:13:clause:13.4.2`
+- [Parallel reinforcement](../records/63/63dc3bda8b6c221ee0a6c5f54bc716d0584f3b49442243e0abdd6e39e5cd87ab.json) · `bnbc:2020:p06:chapter:13:clause:13.3.3.2`
+- [Plastic stress distribution method](../records/05/0588061f253740f46b1a2466485baf98f9587a29593d90ec95163d28b32bf2c5.json) · `bnbc:2020:p06:chapter:13:clause:13.1.3.2.1`
+- [Positive flexural strength](../records/06/0617f9fe226eda638079ef08c29e2f994cf82561439e5db8c230ea0be2c76274.json) · `bnbc:2020:p06:chapter:13:clause:13.3.2.1`
+- [Referenced Specifications, Codes and Standards](../records/b7/b7ed0a61bbfc9e529bd90925423a1e789901d98291dadff4035cd5f95d329ed6.json) · `bnbc:2020:p06:chapter:13:clause:13.6`
+- [Reinforced concrete encased composite columns](../records/c3/c359404c4db5518b124b615acfa15de9a42191e2e24f2b242c81b3e91053cb0c.json) · `bnbc:2020:p06:chapter:13:clause:13.5.5.3`
+- [Reinforcement shall be provided to resist all tensile forces in reinforced concrete](../records/79/7943105344ca877dcaf0e65183d0f9064671f5573deb9ba74ea412e812797dcb.json) · `bnbc:2020:p06:chapter:13:clause:13.4.2.5`
+- [Required number of shear connectors](../records/f1/f12acc5b4065a2e95fba1a3174ff0b342bfa6950d067afc7f8f654ddc5e835a2.json) · `bnbc:2020:p06:chapter:13:clause:13.3.2.4.5`
+- [Resistance prior to composite action](../records/0b/0b7de0733a4f21c2c271d8b40d6ea2605c8f50a32abe15f427deca5d2eea4b0c.json) · `bnbc:2020:p06:chapter:13:clause:13.1.3.1`
+- [Scope](../records/33/33839d9e4c03fff1472fbeb65942d0f6171c41c00c55056281ca2c2b30487a9d.json) · `bnbc:2020:p06:chapter:13:clause:13.1.1`
+- [Scope](../records/21/212a40102391642d4ec126071701fb1c859f4efa9b53ade3dbb91b378d0bff1f.json) · `bnbc:2020:p06:chapter:13:clause:13.2.1.1`
+- [Scope](../records/5c/5c15ad530a0c31daad8e8a8c4895ebcdb1b690ad0e4f5b300e92473bb9578fc1.json) · `bnbc:2020:p06:chapter:13:clause:13.2.2.1`
+- [Scope](../records/93/934e8488a207b508ef4d964cfd75309eab5af6bc6abb7bac08f4d222171b393f.json) · `bnbc:2020:p06:chapter:13:clause:13.5.1`
+- [Scope](../records/af/af11beac6ff06c739a173e399e1a1809ce17ffa75fa3fd2e8f375535a554d540.json) · `bnbc:2020:p06:chapter:13:clause:13.5.6.1`
+- [Shear connector placement and spacing](../records/f1/f172420ee0654e80b711f22e9ae24c85fc3bee5598a8d325edf0081b92679d8a.json) · `bnbc:2020:p06:chapter:13:clause:13.3.2.4.6`
+- [Shear connectors](../records/87/876f31ced0e924a2e480293f7f76c1f9ab5e23b60fffd14feab8bc8d677e87de.json) · `bnbc:2020:p06:chapter:13:clause:13.1.3.2.3`
+- [Shear connectors](../records/f3/f31a4bf6fd0e92fba177fbea4a3db5acffef642ea47f64ee029ee716d6ca28db.json) · `bnbc:2020:p06:chapter:13:clause:13.2.1.6.3`
+- [Shear connectors](../records/e4/e4af5ca2808779afff16239a7f0bd2c8eb691575cbf43672d3f96315b6740c11.json) · `bnbc:2020:p06:chapter:13:clause:13.3.2.4`
+- [Shear strength](../records/b6/b629de17640a4e8aa542694ea21517e8fb0abb1858855a4a5dbf5e84c0be4212.json) · `bnbc:2020:p06:chapter:13:clause:13.2.1.4`
+- [Shear strength](../records/24/24c7a560441bb0ad14e13a7972f79d7f204ab91ff812cb150f2a7344492b0f5c.json) · `bnbc:2020:p06:chapter:13:clause:13.2.2.4`
+- [Shear strength](../records/88/88e342a6184edb972baa94d851d65d5604410eb4ce56b904e4e4bf2df17996f6.json) · `bnbc:2020:p06:chapter:13:clause:13.3.1.3`
+- [Slab Reinforcement](../records/8f/8fcb83d25b01fc882b1347696d10709b3c3c9bf8ce7ba87264e83a4345a69559.json) · `bnbc:2020:p06:chapter:13:clause:13.3.3`
+- [Special Cases](../records/09/09bd2090be56a25d3ba918c30ba5a52870b4a119a753fad6677171931963d1cc.json) · `bnbc:2020:p06:chapter:13:clause:13.3.6`
+- [Strain-compatibility method](../records/be/be48fe3255911384520209e190b7142eb6fd1b43a50e5a6aef626231f5040f7b.json) · `bnbc:2020:p06:chapter:13:clause:13.1.3.2.2`
+- [Strength during construction](../records/06/066e205ef7294c714137733006cabf7e1475091b6f7f5908e81f395746170a4c.json) · `bnbc:2020:p06:chapter:13:clause:13.3.1.4`
+- [Strength of channel shear connectors](../records/f2/f22e4693d9523b89bd24f866275155b34468e1015d75f50b4ae6ac07dfbd04bc.json) · `bnbc:2020:p06:chapter:13:clause:13.3.2.4.4`
+- [Strength of composite beams with formed steel deck](../records/20/20c126127b4bc0fd8111210d9a0d340d505e0ce7c49417040aa4edf0ad5441f1.json) · `bnbc:2020:p06:chapter:13:clause:13.3.2.3`
+- [Strength of Composite Beams with Shear Connectors](../records/b7/b76dccda7ca1fc02c514849deab3545b893856d5f22d06ab02a6745f3891e939.json) · `bnbc:2020:p06:chapter:13:clause:13.3.2`
+- [Strength of stud shear connectors](../records/4b/4b642f11b8f3b7c407383c5621c599a7801cecc09d9f3b898ab1b490d141f3d5.json) · `bnbc:2020:p06:chapter:13:clause:13.2.1.7`
+- [Strength of stud shear connectors](../records/b4/b4b9e3736b2e18ecdc6ed4d2c6ca4c1e05d244cfdb8104dce2d0d1be9d2cc60a.json) · `bnbc:2020:p06:chapter:13:clause:13.3.2.4.3`
+- [Structural Steel](../records/91/91fddbc9500bea3bbc9d3e31e4ebec2d68eadf3895acc08874a3668d947f9a2f.json) · `bnbc:2020:p06:chapter:13:clause:13.5.4.1`
+- [Tensile strength](../records/cb/cb51512a223206b862340a504045aa93cfd3d900c4f1aabbc90e28ae7d6ae52e.json) · `bnbc:2020:p06:chapter:13:clause:13.2.1.3`
+- [Tensile strength](../records/5b/5bd38523797c552a5dfaac9159ca5dc5f8683630ad5e0dc000853f68924fe72f.json) · `bnbc:2020:p06:chapter:13:clause:13.2.2.3`
+- [The Design Strengths of structural steel components in composite connections,](../records/fa/fa953f5d8eeb787be1d5e327de24d28659a38949f1afb1f7a60b232863117578.json) · `bnbc:2020:p06:chapter:13:clause:13.4.2.3`
+- [The nominal bearing and shear-friction strengths shall meet the requirements in](../records/fc/fc3da9da49ada84f2802946da8cef1e88aac2a6e076b8776c7b01f85e7448577.json) · `bnbc:2020:p06:chapter:13:clause:13.4.2.2`
+- [The nominal shear strength of reinforced-concrete-encased steel Panel Zones in](../records/c6/c6a0fd989f11591c6693f767250553a4d51147df4630b66ef1f1ae4f9e9a6ede.json) · `bnbc:2020:p06:chapter:13:clause:13.4.2.4`
+- [The nominal strength of the cross section of a composite member subjected to](../records/a8/a87881921572c072e905178e3506f4a9594dbcc133ede6999f010364c767b8fa.json) · `bnbc:2020:p06:chapter:13:clause:13.3.5.1`
+- [To account for the influence of length effects on the axial strength of the](../records/45/458b62d5822fb8c078371f3b523ad0125ce29c2ba2f2e0f8e7befdbec00d031d.json) · `bnbc:2020:p06:chapter:13:clause:13.3.5.2`
+- [Transverse reinforcement- ribbed slabs](../records/3c/3c60f7aa891300db02006457458422899a75e44664a3e4a285d3120408f09ff5.json) · `bnbc:2020:p06:chapter:13:clause:13.3.3.4`
+- [Transverse reinforcement-concrete slab on metal deck](../records/d3/d3e1cf45bff2eaa86f26a922d8bdc171ec1a8c4bf5dd28960bf4f30ea6fd407d.json) · `bnbc:2020:p06:chapter:13:clause:13.3.3.3`

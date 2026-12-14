@@ -1,0 +1,36 @@
+- [2.6.1.4 · Design air conditioning, heating and ventilation system taking consideration](../records/96/965231027b34263f418e8f2423c8c34642ddca838d864090cde59e2db76118fa.json) · PDF 129
+- [2.6.2 · Building Planning](../records/b3/b39023c02b38b84bd341b8416526d762f329c77aa3e533c889180b875c056fbc.json) · PDF 129
+- [2.6.2.1 · Orientation of building](../records/bd/bda1ac2bd83033b9a4b62f0ec7ec78902ec5bc60d4a6b4b7f1f46a7e55d3d8ec.json) · PDF 129
+- [2.6.2.2 · Building design and use of materials](../records/56/560c990065820b6d7b27431cee92b90afb43d3bc6315d99b6da387d28f40554e.json) · PDF 129
+- [2.6.2.3 · Equipment space](../records/27/2752bae21d697614e51da245258211ee50989eeccace31ef8df0c951edc6f836.json) · PDF 130
+- [2.6.2.4 · Equipment space planning for central air conditioning plant](../records/2a/2ab5bfa15307d848fb633b2c7cacb1dbc32c73403027fc9822bc70ccc492762d.json) · PDF 130
+- [2.6.2.5 · Space planning for air cooled chillers](../records/b0/b0eba5c6d81910746ba27b0308b20908f9e5c6905cbb63effb1f3ab6fa07bb17.json) · PDF 131
+- [2.6.2.6 · Planning equipment room for air handling units and package units](../records/29/2906d9857a977f4b603c9a2a52b57b49f854958ff99fff2dcba2e2200380eaba.json) · PDF 131
+- [2.6.2.7 · Planning of pipe shafts](../records/0e/0ed3281e73a07623b2d5a69361f60b160fe9bbdb21d6114567503d8bd2f77c05.json) · PDF 133
+- [2.6.2.8 · Planning for supply air ducts and return air](../records/f5/f5954c1378a96e4a31f34d6dda3c122345a3f35504e0b5d78b1c5f84405a15cc.json) · PDF 133
+- [2.6.2.9 · Space planning for cooling tower](../records/39/39d7386197331befb9044ea894b063e865ae348f25de4aaeeb844dd077b97334.json) · PDF 133
+- [2.6.2.10 · Building structure](../records/57/57728bc38164c0d6d646773889eace04253fa73780284f6d874b5139edd726b5.json) · PDF 134
+- [2.6.2.11 · Design drawings](../records/5f/5fba9e5a505bba88da9232fe71440ef33449f272e5fffc878375eaec8163eef1.json) · PDF 134
+- [2.7 · Air-Conditioning System Design](../records/9f/9f2c3dc2507fc37ecf593d4ba7e6a291a16ca77e6a6566e78c7526c42dd9e5af.json) · PDF 135
+- [2.7.1 · Building Design Requirements](../records/f4/f46f42dbd30fc26584529607d122797b49c062428169ae31457dc112281fdefb.json) · PDF 135
+- [2.7.1.1 · Glazing](../records/2c/2c1961866ed8edd90349b8bb8f012bc6cb47970471a190aaf4ca2a08783045df.json) · PDF 135
+- [2.7.1.2 · Roof insulation](../records/e8/e8c15f02dc893217e79e00e74efe43b95d28baa724c506f8f2b0871ebeb07a9b.json) · PDF 135
+- [2.7.2 · Design Conditions](../records/b1/b1bc6a4a78effa8b91123de6d9c2add754e906186c939b58b0f12b76719c05bb.json) · PDF 136
+- [2.7.2.1 · Inside design conditions](../records/f6/f6cc8ec1c7bf8ccfbce4b1d625a4dc3d0c498ea4fa2bba3089195d7f6c971e23.json) · PDF 136
+- [2.7.2.2 · Outside design conditions](../records/7d/7da6e6abee29126c93228dae240ba4b17a1e829c3f8c597c282a1c6c841b6ccf.json) · PDF 137
+- [2.7.2.3 · Ventilation air](../records/f3/f3fb574d21db9b25782940b305a741c3336d5eaeed0439d3d5b140f5624872c1.json) · PDF 138
+- [2.7.3 · Noise and Vibration](../records/a9/a92c5744fe7c94c326fd8cc3d52a8c66542e6d3b91205d97c477862ea85ae9f1.json) · PDF 138
+- [2.7.3.1 · General](../records/cd/cde5329734b254292b533eba6cb55d5188436e5cb17c761863d245e7dbb11fd4.json) · PDF 138
+- [2.7.3.2 · Equipment room](../records/6f/6f9345565be7bb105587ea0f8eb14fca8f1465bb2a39c94e385aecd3f68b01e4.json) · PDF 138
+- [2.7.3.3 · Selection of equipment](../records/a8/a874b7bf77ee37f64d884f27f0737e6684a0406a777cc7fa551267659096dc3e.json) · PDF 139
+- [2.7.3.4 · Noise control](../records/e2/e24d7303e0b82623f0f77ec6c38603038812b292a55cd28b992ec1c4cb1b7bf1.json) · PDF 147
+- [2.7.3.5 · Vibration control](../records/03/03d8d38b29f38568ef7f553690d9692a495d2929ddacd1376d8c662b34b00e4f.json) · PDF 148
+- [2.8 · Air Distribution System](../records/47/471f8f3d49eebbfb893ce7ea186a1a0a4d930adc89f6774f5f55845a4ced060e.json) · PDF 148
+- [2.8.1 · Duct Work](../records/05/0505f22eedc8db4db107199c5613f10e31acb88675320d4d06ffbb8f2144dd30.json) · PDF 148
+- [2.8.1.1 · General](../records/63/63a83a501f6d2d3ccb62589499d8327cd7160b5981a66934b87e2764c36adc09.json) · PDF 148
+- [2.8.1.2 · Material](../records/2b/2b0aeeaf05f3c6f9031a7ddedb3b4fc3f7e1c6fe3cb4b5ca067de0cf3b9493d4.json) · PDF 148
+- [2.8.1.3 · Combustibles within ducts or plenums](../records/09/09df6df10b305f66d49ab21472af74c0cd71110776f713bc6b7fa77fa546cabe.json) · PDF 149
+- [2.8.1.4 · Duct construction](../records/a6/a6566bbf81a074d8977b8471584595e31df7a7f11fd91b59a3dcb99eb5edf888.json) · PDF 149
+- [2.8.1.5 · Duct coverings](../records/8f/8fee72fbc5a4291730e0818cd6db59c551389a28f93802b18948e2323df992e9.json) · PDF 150
+- [2.8.1.6 · Duct installation](../records/7a/7ae3b7eec7186702302dbbacff94a8681606287736d65a08a83bcb107c750524.json) · PDF 151
+- [2.8.1.7 · Fire damper](../records/66/66769e759c6471cfd9fa5609ced9c6c650bf46985589a6fd17eb8923d22aca4b.json) · PDF 151

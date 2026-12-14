@@ -1,0 +1,36 @@
+- [6.3.11 · Axially Loaded Members Supporting Slab System](../records/46/46654673112fbc5f061670527c415be5bd71c2964931c290ff20bc7b9e24a390.json) · PDF 448
+- [6.3.12 · Column Load Transmission through Floor System](../records/0d/0d3807c16a2e1921950080d5dd566fb9216e948a3d5fbaaf76bff17381cc03b5.json) · PDF 448
+- [6.3.12.1 · Concrete of strength specified for the column shall be placed in the floor at](../records/3d/3d711129cea80626afd59698bae444e9670edfa9dad893c1202ca9a9826d579a.json) · PDF 448
+- [6.3.12.2 · Strength of a column through a floor system shall be based on the lower](../records/78/7869860b00fae6ab947641db5da3a6c615e4eafdb8b6e0297ba9a3d8a6f79e60.json) · PDF 448
+- [6.3.12.3 · For columns laterally supported on four sides by beams of approximately](../records/58/583585851e0df3d4df1f096fe9c4d97cc834c1d84277d59b6e651f745b07738f.json) · PDF 449
+- [6.3.13 · Composite Compression Members](../records/2e/2e7ea542afb108b1858f5ed8fd1de2e185d5f773a87bef89a095817435a2f4ed.json) · PDF 449
+- [6.3.13.1 · All members reinforced longitudinally with structural steel shapes, pipe, or](../records/45/45825f3343b3c7eacff70c951e0f6232474fc8a338628a823052cc29d267e87a.json) · PDF 449
+- [6.3.13.2 · A composite member strength shall be computed for the same limiting](../records/d8/d8f5d93cde953162ac757b1d5505a50cad0988f4710c392ff2299c67d8647b77.json) · PDF 449
+- [6.3.13.3 · Any axial load strength assigned to concrete of a composite member shall](../records/c3/c342cae6865bf579e3be4bb3001d8fb15d9207ea16f12c7849684556503ff4ff.json) · PDF 449
+- [6.3.13.4 · All axial load strength not assigned to concrete of a composite member](../records/92/92ab83b0fe26c0f43acfcea777642a3d1b439f7788fd8fc0d3acc4418f494230.json) · PDF 449
+- [6.3.13.5 · For evaluation of slenderness effects, radius of gyration, , of a composite](../records/3a/3a22864f82cba3a3fc67d1d26c5d87f91578baf96ae7ece184d749845b5423a5.json) · PDF 449
+- [6.3.13.6 · Concrete core encased by structural steel](../records/0c/0c2d9002671bd3b8b3ac6eb2e3818d5b85b3e831d02713023caef2f10a88cef9.json) · PDF 449
+- [6.3.13.6.1 · When a composite member is a structural steel encased concrete core,](../records/b7/b7307cf8a2d1a3605f745dd8f9e6e05ce09bd96625934960cbaa898d359f6e29.json) · PDF 449
+- [6.3.13.6.2 · When computing A sx and I sx, longitudinal bars located within the](../records/da/dabf6c1f4f69dc305f2ac568fa34acbd3db4a9940c6bbce246fa7b201df4fb0e.json) · PDF 449
+- [6.3.13.7 · Spiral reinforcement around structural steel core](../records/fb/fbc7036e8bd069a38f56739c3ed892ed27d02da97f62f7e63ecf602d2a67f32c.json) · PDF 449
+- [6.3.13.7.1 · Design yield strength of structural steel core shall be the specified](../records/15/156e58d51a45e893883b3b513b9c6e8c897c617dcd0597e368059df028fef099.json) · PDF 450
+- [6.3.13.7.2 · Spiral reinforcement shall conform to Sec 6.3.9.3.](../records/86/868a2ba12d1eb58969a844f0c1d27673b47de9d9e0eefc570b02410170db5f37.json) · PDF 450
+- [6.3.13.7.3 · Longitudinal bars located within the spiral shall be not less than 0.01](../records/a5/a5af8b8177f98669770b7bb03438add903445f29842c96597ee597ed2520c350.json) · PDF 450
+- [6.3.13.7.4 · Longitudinal bars located within the spiral shall be permitted to be used](../records/65/65960c06ea181a2f33211aa88856c24e9c0b91945ae98a1a448e0dc19008cd84.json) · PDF 450
+- [6.3.13.8 · Tie reinforcement around structural steel core](../records/15/15110f4d51d54d633212de4512b83a769bdaee3e6dffa2985ebc53428081c23a.json) · PDF 450
+- [6.3.13.8.1 · Design yield strength of structural steel core shall be the specified](../records/03/03488c862a5d478ec4950cbb89b7fab6d24653aaf96c22249c940cd3c0a0fc01.json) · PDF 450
+- [6.3.13.8.2 · Lateral ties shall extend completely around the structural steel core.](../records/51/5179b679acc33cdfe499f165ac51bea4a3335a5c233480761f49aaa959305e36.json) · PDF 450
+- [6.3.13.8.3 · Lateral ties shall have a diameter not less than 0.02 times the greatest](../records/65/659eccc957bcfe8023788df04cc9a88c1e01fe3a3ceef76fac2f167c79bde836.json) · PDF 450
+- [6.3.13.8.4 · Vertical spacing of lateral ties shall not exceed 16 longitudinal bar](../records/18/186f02f6bf2ae45fa1d057d05ffff30b0b3105240f6e8c8d148d9eed8c75794f.json) · PDF 450
+- [6.3.13.8.5 · Longitudinal bars located within the ties shall be not less than 0.01 nor](../records/c5/c5c07e00b2c177dea0826a872c7007ad429eb17bec06031f1861d13b9d4fac4c.json) · PDF 450
+- [6.3.13.8.6 · A longitudinal bar shall be located at every corner of a rectangular cross](../records/ca/ca495c0bb81c924c1dcafbe5d3c13db1f290a513c9fd30d5073401c7f98e8209.json) · PDF 450
+- [6.3.13.8.7 · Longitudinal bars located within the ties shall be permitted to be used in](../records/21/212bb5c8dd0017d1136f62f7c6b15f0119063a8caf8670570532e4a087e1c17d.json) · PDF 450
+- [6.3.14 · Bearing strength](../records/cc/cc7654674fa83a236b8639a3539390326730d7467da44d56ac9664bf08da8c4f.json) · PDF 451
+- [6.3.14.1 · Design bearing strength of concrete shall not exceed ′ , except](../records/31/31d240e23910cbb6766835c3e770bd8703b3895445361de6aaa40470b5b820c6.json) · PDF 451
+- [6.3.15 · Design for Flexure](../records/97/9760582fb04d782d3cff72a65cb3a1eebf38f0bd01541eb4a162d0284d03432e.json) · PDF 451
+- [6.3.15.1 · Design of Rectangular Beams](../records/1b/1b3322de79a4217042753397dd8f5a7b4c3fcdf1ad52ea72e0c6eb953fd6ea71.json) · PDF 451
+- [6.3.15.2 · Design of T-Beams](../records/3c/3c572f1320b8ba1834810513bd8013fda8822d67e95c16292d8a5d5a70d18c50.json) · PDF 453
+- [6.4 · Shear and Torsion](../records/55/557b5784ce93a7a854d0d6f5e05a739b6512d244df601fc0ecadab86db1e85a5.json) · PDF 454
+- [6.4.1 · Shear Strength](../records/1c/1ca9c23a9b3c20954fd669a3082eecd4c4178a456bffdc38ed1c5b7f08cc7bc2.json) · PDF 454
+- [6.4.1.1 · Except for members designed in accordance with Appendix I, design of](../records/32/3271ae93d2849cef68f7d576fdc2e174bb510a1a8439c0b3167043cdab92e255.json) · PDF 454
+- [6.4.1.1.1 · The effect of any openings in members shall be considered in](../records/f7/f70d9207f864962baa3c6e68cc89289d357c038c9e3d8cfff918a55b3a3c055f.json) · PDF 454

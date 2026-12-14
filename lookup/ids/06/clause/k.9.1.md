@@ -1,0 +1,1 @@
+- [Anchors shall be installed in accordance with the project drawings and project](../../../records/81/819650c5b6566719c769726a29e3494e72242a21da08887d24a13645463be4c6.json) · PDF 1297

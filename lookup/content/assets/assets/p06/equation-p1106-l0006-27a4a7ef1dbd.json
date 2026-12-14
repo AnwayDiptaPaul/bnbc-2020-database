@@ -1,0 +1,243 @@
+{
+  "bbox": [
+    226.0799,
+    146.2617,
+    486.0771,
+    156.2217
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 6,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.13.5:at:pdf-1106-line-0006",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.13.5",
+  "official_reference_id": "bnbc:2020:p06:equation:6.13.5",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 1106,
+  "raw_line_sha256": "7f7c4f7dbb83d6dfc0524e3ddd5cf8b75841accecfb65e0feaabfa5e3381fde1",
+  "raw_page": "raw/part-06/page-1106.json",
+  "raw_page_sha256": "4009de0e1545aeffeee853f3f384ca84e832c11f20167d5db7f3dfc902032f5e",
+  "raw_text": "H (6.13.5)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        162.00037,
+        97.1814,
+        191.12634,
+        107.1414
+      ],
+      "line": 2,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        454.3239,
+        115.6614,
+        486.07613,
+        125.6214
+      ],
+      "line": 3,
+      "text": "(6.13.4)"
+    },
+    {
+      "bbox": [
+        332.63954,
+        123.78288,
+        335.32578,
+        131.34288
+      ],
+      "line": 4,
+      "text": "&"
+    },
+    {
+      "bbox": [
+        198.00084,
+        129.26688,
+        333.81011,
+        139.82688
+      ],
+      "line": 5,
+      "text": "V(cid:7) =(cid:21)(cid:23)Q'+(cid:21)(cid:23)(cid:2)Q'(cid:2)+0.85(cid:21)(cid:22)%(cid:22)"
+    },
+    {
+      "bbox": [
+        226.0799,
+        146.2617,
+        486.0771,
+        156.2217
+      ],
+      "line": 6,
+      "text": "H (6.13.5)"
+    },
+    {
+      "bbox": [
+        220.92028,
+        151.26318,
+        255.86789,
+        158.94318
+      ],
+      "line": 7,
+      "text": "b L0c^(cid:15)(cid:15)N"
+    },
+    {
+      "bbox": [
+        197.99991,
+        159.86718,
+        247.88276,
+        171.06318
+      ],
+      "line": 8,
+      "text": "VX = ;de<H"
+    },
+    {
+      "bbox": [
+        161.99731,
+        174.2217,
+        208.52375,
+        184.1817
+      ],
+      "line": 9,
+      "text": "And where,"
+    },
+    {
+      "bbox": [
+        201.84007,
+        191.5935,
+        327.35354,
+        202.3017
+      ],
+      "line": 10,
+      "text": "= area of the steel section, mm2"
+    },
+    {
+      "bbox": [
+        180.00004,
+        205.94718,
+        190.37234,
+        216.50718
+      ],
+      "line": 11,
+      "text": "(cid:21)(cid:23)"
+    },
+    {
+      "bbox": [
+        201.23911,
+        215.9535,
+        296.87256,
+        226.6617
+      ],
+      "line": 12,
+      "text": "= area of concrete, mm2"
+    },
+    {
+      "bbox": [
+        179.99904,
+        230.30718,
+        190.5298,
+        240.86718
+      ],
+      "line": 13,
+      "text": "(cid:21)(cid:22)"
+    },
+    {
+      "bbox": [
+        202.43893,
+        240.4335,
+        374.03268,
+        251.1417
+      ],
+      "line": 14,
+      "text": "= area of continuous reinforcing bars, mm2"
+    },
+    {
+      "bbox": [
+        179.99805,
+        254.78718,
+        194.30998,
+        265.34718
+      ],
+      "line": 15,
+      "text": "(cid:21)(cid:23)(cid:2)"
+    },
+    {
+      "bbox": [
+        197.99778,
+        267.7016,
+        430.89409,
+        277.6617
+      ],
+      "line": 16,
+      "text": "= modulus of elasticity of concrete = MPa"
+    },
+    {
+      "bbox": [
+        381.59728,
+        275.82318,
+        409.12524,
+        284.10318
+      ],
+      "line": 17,
+      "text": "(cid:27).h &"
+    },
+    {
+      "bbox": [
+        179.99904,
+        281.30718,
+        407.48979,
+        292.34718
+      ],
+      "line": 18,
+      "text": "(cid:1)(cid:22) 0.043g(cid:22) i%(cid:22)"
+    },
+    {
+      "bbox": [
+        197.9994,
+        310.3016,
+        367.2026,
+        320.2616
+      ],
+      "line": 19,
+      "text": "= modulus of elasticity of steel = 210 GPa"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p1106-l0006-27a4a7ef1dbd.png",
+    "pdf_page": 1106,
+    "pixel_bbox": [
+      367,
+      366,
+      1506,
+      517
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "35edcf8b0c88357f55766913ff42458f9f5ea193db83e3219bfdbf2fd2162b38",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    122.2617,
+    501.84,
+    172.2217
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:13:clause:13.2.1.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

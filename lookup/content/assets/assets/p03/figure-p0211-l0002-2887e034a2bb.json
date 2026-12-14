@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    193.19967,
+    245.3814,
+    418.73093,
+    255.3414
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.27:at:pdf-0211-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.27",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.27",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 211,
+  "raw_line_sha256": "6c9c771afb946c0c5b30e9a4adfc053de0513a157cbd6f06798081d5eae09ec8",
+  "raw_page": "raw/part-03/page-0211.json",
+  "raw_page_sha256": "01bf04008397171ad5d33d2b141b54084389418bfbadf840465bae860de71254",
+  "raw_text": "Figure 3.D.27 Basic dimensions for accessible urinals",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0211-l0002-2887e034a2bb.png",
+    "pdf_page": 211,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "9c8778dd4f0be740538695b68f3b567bfe67df07863a68cd55e2413f2ade7685",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.20.1"
+  ],
+  "text_offset": 0
+}

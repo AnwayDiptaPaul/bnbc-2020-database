@@ -1,0 +1,42 @@
+# prestressed-concrete
+
+- [Design of prestressed members shall be based on strength and on the](../records/73/73e3d8446f9a6b67facf2ed42d00b9ed5183e9714a9880d955de171c7f6ee22d.json) · `bnbc:2020:p06:chapter:9:clause:9.4.1.3`
+- [Detailed Inspection](../records/68/6888abe218c49b894badf6650da689fb57c0ccf7f1e9787fd88f0d0eaec4c1ae.json) · `bnbc:2020:p06:chapter:9:clause:9.25.5`
+- [Detailing Requirements](../records/b4/b47417d9d20acff04ffad5c7a11f83f5f0e62188690de23191002e9404d28ca6.json) · `bnbc:2020:p06:chapter:9:clause:9.13.6`
+- [Deterioration factors](../records/b3/b3dd09134ad6773050152d614901edfece8a67eff24e8e1dff83ed60eca9211e.json) · `bnbc:2020:p06:chapter:9:clause:9.26.1.3`
+- [Deterioration Mechanism and Prediction](../records/17/1725586cd653f1739d07e04b95ddf61b9dcde9d7ce661d5db5aaa2b33e9ea774.json) · `bnbc:2020:p06:chapter:9:clause:9.26.1`
+- [Determination of deterioration levels and rates](../records/98/9822a65cc0c4de35bbcd6f582c48f6fdf63eab7e18a56fd40b17d7efe872c55e.json) · `bnbc:2020:p06:chapter:9:clause:9.26.1.4`
+- [Division into ones](../records/44/44320b02a749a118dbfdd082ba130e56a39fcdd762ae88e776413be8d0a66901.json) · `bnbc:2020:p06:chapter:9:clause:9.13.1`
+- [Ducts for grouted multiple wire, multiple strand, or multiple bar](../records/ba/ba50c27445d711122bf5d57e4322f9a1b845dd9c8c4aaf3408209bc7d246de3c.json) · `bnbc:2020:p06:chapter:9:clause:9.20.2.3`
+- [Ducts for grouted single-wire, single-strand, or single-bar tendons](../records/88/888141043ec9578d3d0a1e1782ca1e6e610c9b90d001596fee069ef9bb890bb3.json) · `bnbc:2020:p06:chapter:9:clause:9.20.2.2`
+- [Ducts for grouted tendons shall be mortar- tight and nonreactive](../records/cb/cb139662093bd229ffee3c63e6441a898b74f2a8d515e1c39ae7a5c61cb094b6.json) · `bnbc:2020:p06:chapter:9:clause:9.20.2.1`
+- [Ducts shall be maintained free of ponded water if members to be](../records/6c/6ca3aa4a5f58745a074514de05d1add5086d1d4e508b518ba90ddde982bc2619.json) · `bnbc:2020:p06:chapter:9:clause:9.20.2.4`
+- [Evaluation and Decision Making](../records/69/69b7b7d3769782fd8ba56accd67c16588dcc79e49b531e0865af08a925198089.json) · `bnbc:2020:p06:chapter:9:clause:9.26.2`
+- [Evaluation of inspection results](../records/24/248f45ae97ab4f458054219bdb7d53b0fcc4179bc2406ad895da27690713b1f3.json) · `bnbc:2020:p06:chapter:9:clause:9.26.2.3`
+- [Except as provided in Sec 9.9.4.3, minimum area of bonded](../records/bd/bd286d62eccf423cba5e5de75a04e895ddd8a10f6da64ed046f95c693e981bd3.json) · `bnbc:2020:p06:chapter:9:clause:9.9.4.2`
+- [Except for concrete confined within spirals or hoops providing](../records/e4/e4a83f523579cf1c034088965114a21d814a7574504a401b5e6abef523339ad7.json) · `bnbc:2020:p06:chapter:9:clause:9.13.5.2`
+- [Except for mono-strand tendons in slabs or where analysis shows](../records/79/79e07eb2144e040b1973b8be73413dc21bc499e91e7b583c6ef492a694cb22c5.json) · `bnbc:2020:p06:chapter:9:clause:9.13.4.7`
+- [Except for walls, members with average compressive stress in](../records/7c/7ce94322ccc592a2e6a276e7874268ae887740c82146445bd1664ae4d42832f6.json) · `bnbc:2020:p06:chapter:9:clause:9.11.2.2`
+- [External Post-Tensioning](../records/0a/0af46a145106e9c11b362e90f88d9e14672c7380d25ef85b1fb37ef4d1c85cc6.json) · `bnbc:2020:p06:chapter:9:clause:9.17`
+- [External tendons and tendon anchorage regions shall be protected](../records/8d/8d65758bf8e4a2d6fac71e3edc78b85906c08032d8ccfd665affa8c3541befbb.json) · `bnbc:2020:p06:chapter:9:clause:9.17.4`
+- [External tendons shall be attached to the concrete member in a manner](../records/de/de07dc182b2ed057f52122eac2a2f64724dcc3626ffd4f906d7662316614661c.json) · `bnbc:2020:p06:chapter:9:clause:9.17.3`
+- [External tendons shall be considered as unbonded tendons when](../records/f0/f0a0d71040ba12c7c40bccfd83379620b07ba91abaa93e739cfb08a0f08620b4.json) · `bnbc:2020:p06:chapter:9:clause:9.17.2`
+- [Extraordinary Inspection](../records/8b/8b021cb04627ffb077877322c50f46132424f791c691036ebc8663f34d05693f.json) · `bnbc:2020:p06:chapter:9:clause:9.25.6`
+- [Factored moments and shears in prestressed slab systems reinforced](../records/0b/0b1dcac9fe1b35b35da4b18fcb175c29a31e5747682e36d27c794e3fa234474d.json) · `bnbc:2020:p06:chapter:9:clause:9.12.1`
+- [Flexural Strength](../records/be/be87728e556e8964e94f4fcdbfac7497a142442755cd90e201a96dce63316db2.json) · `bnbc:2020:p06:chapter:9:clause:9.8`
+- [For anchorage devices located away from the end of the member,](../records/86/86cab10ef3a396bbf3005e002454f5cea2bc351227021be11dc1bcf31c0927e5.json) · `bnbc:2020:p06:chapter:9:clause:9.13.4.5`
+- [For anchorage devices not conforming to Sec 9.14.2.1, minimum](../records/ad/ad1228261c781da64405e18caa28ab08c732595ceb9a9d03ac1ffe5bf93128f1.json) · `bnbc:2020:p06:chapter:9:clause:9.14.2.4`
+- [For anchorage devices of 12.7 mm diameter or smaller diameter](../records/82/8269eeaf7815d53f7edf289af47434040e429438e5c9edeb3523799b5c33c627.json) · `bnbc:2020:p06:chapter:9:clause:9.14.2.1`
+- [For applications in corrosive environments, the sheathing shall be](../records/a1/a1e396c14b99077e1019838102d0125eae1ef50c3fdf57e4f19b25c48b8d789e.json) · `bnbc:2020:p06:chapter:9:clause:9.20.1.3`
+- [For Class C and Class T flexural members, deflection calculations shall](../records/c7/c76b84e8a526162a7562b52dcbeac4da9d483b39d30da7cc04cbd808149cd02e.json) · `bnbc:2020:p06:chapter:9:clause:9.7.2`
+- [For Class C prestressed flexural members not subject to fatigue or to](../records/2c/2c2faf482870b709a0a740fc1c938ff78edd2ba948d509cf83224b0befca07ec.json) · `bnbc:2020:p06:chapter:9:clause:9.5.3.1`
+- [For investigation of stresses at transfer of prestress, at service loads,](../records/bd/bd96f90fc56ed00ffd742e8c1196efe05211feb4a3e60fea493fcee6d6a3c43a.json) · `bnbc:2020:p06:chapter:9:clause:9.4.2.7`
+- [For post-tensioned anchorage zone design, a load factor of 1.2 shall](../records/23/235d4e7fe082d30336c7412949f7b541dafb165e101d27f1beb17782bc79a03b.json) · `bnbc:2020:p06:chapter:9:clause:9.13.2.2`
+- [For prestressed concrete flexural members, designed in accordance](../records/2a/2a03445de06ea6e695c27459566669a62b6410cc1304d85c57591f23bc73a923.json) · `bnbc:2020:p06:chapter:9:clause:9.7.1`
+- [For two-way flat slab systems, minimum area and distribution of](../records/d2/d21e555f18a2f9c7d517ee6c0257633baacd270d8d8abd164ec7fcab468514f3.json) · `bnbc:2020:p06:chapter:9:clause:9.9.4.3`
+- [For uniformly distributed loads, spacing of tendons or groups of](../records/a9/a9f16574ada450b21078598dccf08811629515dcae9a76e6c4a70b780812d653.json) · `bnbc:2020:p06:chapter:9:clause:9.12.4`
+- [For walls with average compressive stress in concrete due to](../records/17/17d914b34145161586f10627171f8781fc3616fde168a6f890af53c0712729f5.json) · `bnbc:2020:p06:chapter:9:clause:9.11.2.3`
+- [Frames and continuous construction of prestressed concrete shall be](../records/d4/d42cbd5fec5eb4b5e4c21304878f8595249c937b983a4231ca5f1127dac64cc2.json) · `bnbc:2020:p06:chapter:9:clause:9.10.1`
+- [General](../records/84/847b03b94853edf5f3d43df4361d8bcc17d395bf429d0293cc699261b01ff757.json) · `bnbc:2020:p06:chapter:9:clause:9.1`
+- [General](../records/df/df18b408f5b76c72dd7effa06c1335dd307e857b8e3848609e2a3682f2ffb963.json) · `bnbc:2020:p06:chapter:9:clause:9.22`
+- [General](../records/e4/e4902497065528799ac28d66491e8f241d97addbc671c64d97f8566034777817.json) · `bnbc:2020:p06:chapter:9:clause:9.25.1`

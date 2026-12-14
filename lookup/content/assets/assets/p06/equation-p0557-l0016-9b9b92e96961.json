@@ -1,0 +1,263 @@
+{
+  "bbox": [
+    204.84034,
+    319.79348,
+    450.05341,
+    332.44374
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 16,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.7.26:at:pdf-0557-line-0016",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.7.26",
+  "official_reference_id": "bnbc:2020:p06:equation:6.7.26",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 557,
+  "raw_line_sha256": "6cda889cd279b333a6d6e20ae217ee0f8eb2423511d9e1af4127bdc64c19492c",
+  "raw_page": "raw/part-06/page-0557.json",
+  "raw_page_sha256": "4ce5f4a05b90677eab523a40f34bbe45f2411ff4c9fc5edff47328e8b39a224c",
+  "raw_text": "ν bjd (6.7.26)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99837,
+        225.47348,
+        486.1721,
+        236.03348
+      ],
+      "line": 9,
+      "text": "into account influence of axial loads and variable moment of inertia on member"
+    },
+    {
+      "bbox": [
+        125.99837,
+        240.47348,
+        486.13014,
+        251.03348
+      ],
+      "line": 10,
+      "text": "stiffness and fixed end moments, effect of deflections on moments and forces,"
+    },
+    {
+      "bbox": [
+        125.99837,
+        255.47348,
+        283.08296,
+        266.03348
+      ],
+      "line": 11,
+      "text": "and the effects of duration of loads."
+    },
+    {
+      "bbox": [
+        126.11814,
+        276.59348,
+        360.10513,
+        287.15348
+      ],
+      "line": 12,
+      "text": "7.6.4 Design of Members Subjected to Shear Force"
+    },
+    {
+      "bbox": [
+        125.99837,
+        297.47348,
+        466.1138,
+        308.03348
+      ],
+      "line": 13,
+      "text": "Shearing stresses in flexural members and shear walls shall be computed by"
+    },
+    {
+      "bbox": [
+        225.2395,
+        307.55474,
+        231.48975,
+        317.80374
+      ],
+      "line": 14,
+      "text": "V"
+    },
+    {
+      "bbox": [
+        201.72028,
+        314.03474,
+        217.53587,
+        324.28374
+      ],
+      "line": 15,
+      "text": "f "
+    },
+    {
+      "bbox": [
+        204.84034,
+        319.79348,
+        450.05341,
+        332.44374
+      ],
+      "line": 16,
+      "text": "ν bjd (6.7.26)"
+    },
+    {
+      "bbox": [
+        125.99888,
+        352.43348,
+        486.12758,
+        362.99348
+      ],
+      "line": 17,
+      "text": "When the computed shear stress exceeds the allowable value, web"
+    },
+    {
+      "bbox": [
+        125.99888,
+        366.35348,
+        486.12627,
+        376.91348
+      ],
+      "line": 18,
+      "text": "reinforcement shall be provided and designed to carry the total shear force."
+    },
+    {
+      "bbox": [
+        125.99888,
+        380.39348,
+        486.11077,
+        390.95348
+      ],
+      "line": 19,
+      "text": "Both vertical and horizontal shear stresses shall be considered. The area"
+    },
+    {
+      "bbox": [
+        125.99888,
+        394.43348,
+        486.10271,
+        404.99348
+      ],
+      "line": 20,
+      "text": "required for shear reinforcement placed perpendicular to the longitudinal"
+    },
+    {
+      "bbox": [
+        125.99888,
+        408.35348,
+        366.50416,
+        418.91348
+      ],
+      "line": 21,
+      "text": "reinforcement shall be computed by Eq. 6.7.27 below:"
+    },
+    {
+      "bbox": [
+        226.79989,
+        424.67464,
+        237.02942,
+        434.92363
+      ],
+      "line": 22,
+      "text": "sV"
+    },
+    {
+      "bbox": [
+        200.76046,
+        431.03464,
+        219.93566,
+        441.28364
+      ],
+      "line": 23,
+      "text": "A "
+    },
+    {
+      "bbox": [
+        207.12035,
+        436.79338,
+        450.05306,
+        449.20363
+      ],
+      "line": 24,
+      "text": "ν F d (6.7.27)"
+    },
+    {
+      "bbox": [
+        231.71953,
+        444.82737,
+        234.04055,
+        450.80537
+      ],
+      "line": 25,
+      "text": "s"
+    },
+    {
+      "bbox": [
+        125.99851,
+        467.75338,
+        486.12675,
+        478.31338
+      ],
+      "line": 26,
+      "text": "Spacing of vertical shear reinforcement shall not exceed d/2, nor 600 mm."
+    },
+    {
+      "bbox": [
+        125.99851,
+        479.63338,
+        486.07782,
+        490.55338
+      ],
+      "line": 27,
+      "text": "Inclined shear reinforcement shall have a maximum spacing of 0.3750(1+"
+    },
+    {
+      "bbox": [
+        125.99851,
+        491.99338,
+        486.09414,
+        502.91338
+      ],
+      "line": 28,
+      "text": "$ ›u), but not greater than 600 mm, where is the acute angle between inclined"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0557-l0016-9b9b92e96961.png",
+    "pdf_page": 557,
+    "pixel_bbox": [
+      367,
+      887,
+      1506,
+      1046
+    ],
+    "pixels": [
+      1139,
+      159
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "a8eec57b6b924600f37dc6c7db3d6fb00f0fdfc02ff750ed41def75ab9bb99c6",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    295.79348,
+    501.84,
+    348.44374
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.6.4"
+  ],
+  "transcription_status": "not_transcribed"
+}

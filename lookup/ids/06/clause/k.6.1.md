@@ -1,0 +1,1 @@
+- [Steel Strength of Anchor in Shear](../../../records/a7/a7ecd31fafbb38e7b0d3ffa89d130e664f65c5c450cf7d08223c909eecb113e3.json) · PDF 1283

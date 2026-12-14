@@ -1,0 +1,422 @@
+{
+  "bbox": [
+    125.9999,
+    98.8704,
+    437.73897,
+    109.4304
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 2,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.5.7:at:pdf-0392-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.5.7",
+  "official_reference_id": "bnbc:2020:p06:table:6.5.7",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 392,
+  "raw_line_sha256": "f3f460151d8e37a41201f1ca633c18b1e30b6ef7c4df87f2aac9c324157dab3b",
+  "raw_page": "raw/part-06/page-0392.json",
+  "raw_page_sha256": "6c03aba3e0adc8b1955d8880f75624a2c228eaefb76fe2b97aff2987edcd69da",
+  "raw_text": "Table 6.5.7: Thermal Expansion of Rock Group and Related Concrete",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p0392-l0002-a897a4599153.png",
+    "pdf_page": 392,
+    "pixel_bbox": [
+      361,
+      242,
+      1506,
+      1410
+    ],
+    "pixels": [
+      1145,
+      1168
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "da10ac94f8a88c28e49db7d68f079ed0dce8489c6691c99cca4f86cc0bb7dd7c",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    80.8704,
+    501.84,
+    469.7815
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:5:clause:5.14.3"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.9999,
+        80.8704,
+        148.52432,
+        83.8923
+      ],
+      "text": "3440"
+    },
+    {
+      "bbox": [
+        214.6751,
+        80.8704,
+        249.67567,
+        83.8923
+      ],
+      "text": "evsjv‡`k"
+    },
+    {
+      "bbox": [
+        252.96162,
+        80.8704,
+        281.41385,
+        83.8923
+      ],
+      "text": "†M‡RU,"
+    },
+    {
+      "bbox": [
+        284.64371,
+        80.8704,
+        319.68989,
+        83.8923
+      ],
+      "text": "AwZwi³,"
+    },
+    {
+      "bbox": [
+        323.04551,
+        80.8704,
+        355.57748,
+        83.8923
+      ],
+      "text": "†deªæqvwi"
+    },
+    {
+      "bbox": [
+        358.80114,
+        80.8704,
+        372.12568,
+        83.8923
+      ],
+      "text": "11,"
+    },
+    {
+      "bbox": [
+        375.36572,
+        80.8704,
+        397.25705,
+        83.8923
+      ],
+      "text": "2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        99.3414,
+        150.33777,
+        109.3014
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.88413,
+        99.3414,
+        176.35503,
+        109.3014
+      ],
+      "text": "6.5.7:"
+    },
+    {
+      "bbox": [
+        178.91996,
+        98.8704,
+        218.08981,
+        109.4304
+      ],
+      "text": "Thermal"
+    },
+    {
+      "bbox": [
+        220.67469,
+        98.8704,
+        267.93523,
+        109.4304
+      ],
+      "text": "Expansion"
+    },
+    {
+      "bbox": [
+        270.59007,
+        98.8704,
+        279.25995,
+        109.4304
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        281.87019,
+        98.8704,
+        305.37027,
+        109.4304
+      ],
+      "text": "Rock"
+    },
+    {
+      "bbox": [
+        307.78508,
+        98.8704,
+        337.64517,
+        109.4304
+      ],
+      "text": "Group"
+    },
+    {
+      "bbox": [
+        340.30001,
+        98.8704,
+        357.20025,
+        109.4304
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        359.74011,
+        98.8704,
+        394.27998,
+        109.4304
+      ],
+      "text": "Related"
+    },
+    {
+      "bbox": [
+        396.81984,
+        98.8704,
+        437.73897,
+        109.4304
+      ],
+      "text": "Concrete"
+    },
+    {
+      "bbox": [
+        163.68017,
+        121.9014,
+        205.17859,
+        131.8614
+      ],
+      "text": "Aggregate"
+    },
+    {
+      "bbox": [
+        207.72494,
+        121.9014,
+        228.21923,
+        131.8614
+      ],
+      "text": "Type"
+    },
+    {
+      "bbox": [
+        270.00676,
+        121.9014,
+        300.49473,
+        131.8614
+      ],
+      "text": "Typical"
+    },
+    {
+      "bbox": [
+        303.01483,
+        121.9014,
+        347.90663,
+        131.8614
+      ],
+      "text": "Coefficient"
+    },
+    {
+      "bbox": [
+        350.42663,
+        121.9014,
+        358.77722,
+        131.8614
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        361.22726,
+        121.9014,
+        403.64303,
+        131.8614
+      ],
+      "text": "Expansion"
+    },
+    {
+      "bbox": [
+        406.11263,
+        121.9014,
+        414.44336,
+        131.8614
+      ],
+      "text": "(1"
+    },
+    {
+      "bbox": [
+        417.03243,
+        121.9014,
+        422.6392,
+        131.8614
+      ],
+      "text": "×"
+    },
+    {
+      "bbox": [
+        425.19304,
+        121.1532,
+        456.55006,
+        131.8614
+      ],
+      "text": "10-6/oC)"
+    },
+    {
+      "bbox": [
+        277.4399,
+        140.3817,
+        321.45484,
+        150.3417
+      ],
+      "text": "Aggregate"
+    },
+    {
+      "bbox": [
+        389.88285,
+        140.3817,
+        428.73762,
+        150.3417
+      ],
+      "text": "Concrete"
+    },
+    {
+      "bbox": [
+        169.4399,
+        163.5752,
+        188.72619,
+        172.5752
+      ],
+      "text": "Flint,"
+    },
+    {
+      "bbox": [
+        191.04058,
+        163.5752,
+        222.50997,
+        172.5752
+      ],
+      "text": "quartzite"
+    },
+    {
+      "bbox": [
+        294.96395,
+        163.5752,
+        304.01552,
+        172.5752
+      ],
+      "text": "11"
+    },
+    {
+      "bbox": [
+        404.8877,
+        163.5752,
+        413.93926,
+        172.5752
+      ],
+      "text": "12"
+    },
+    {
+      "bbox": [
+        169.7999,
+        183.6152,
+        198.92655,
+        192.6152
+      ],
+      "text": "Granite,"
+    },
+    {
+      "bbox": [
+        201.23655,
+        183.6152,
+        222.2188,
+        192.6152
+      ],
+      "text": "basalt"
+    },
+    {
+      "bbox": [
+        297.12452,
+        183.6152,
+        301.61597,
+        192.6152
+      ],
+      "text": "7"
+    },
+    {
+      "bbox": [
+        404.88838,
+        183.6152,
+        413.93995,
+        192.6152
+      ],
+      "text": "10"
+    },
+    {
+      "bbox": [
+        177.00019,
+        203.6552,
+        214.94976,
+        212.6552
+      ],
+      "text": "Limestone"
+    },
+    {
+      "bbox": [
+        297.12452,
+        203.6552,
+        301.61597,
+        212.6552
+      ],
+      "text": "6"
+    },
+    {
+      "bbox": [
+        407.04827,
+        203.6552,
+        411.53972,
+        212.6552
+      ],
+      "text": "8"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

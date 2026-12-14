@@ -1,0 +1,42 @@
+# bnbc-part-03
+
+- [Shaft and Enclosure](../records/7e/7ea727f690eb86bce0caa53a23206a4024a3116806dd67beec0fbe14d7e54921.json) · `bnbc:2020:p03:chapter:2:clause:2.15.5`
+- [Shaft and Enclosure](../records/56/56b354905e1a0689833d585458570cddb4346b8bcc5c2d3c1c53463d378cd245.json) · `bnbc:2020:p03:chapter:2:clause:2.16.5`
+- [Shaft and Enclosure](../records/44/44399402c689f0e2d65c3c7b72a1aa7cd4b959a1c3a9f6ae768b81e63d310231.json) · `bnbc:2020:p03:chapter:2:clause:2.7.5`
+- [Shaft and Enclosure](../records/63/63308fa109759fea9951c50fd3292c1ddb4cd4c24eb1a81651c52788ae72c29f.json) · `bnbc:2020:p03:chapter:2:clause:2.8.5`
+- [Shaft and Enclosure](../records/b4/b4901537f0465b9557bfc5d27344c00383c3454e8fdc4153c7bbde526b06e7e7.json) · `bnbc:2020:p03:chapter:2:clause:2.9.5`
+- [Shaft Enclosures](../records/78/78ed7bba39f1ef1aff0aa79b8e968c75387d9ff41e82c042da081118dc58592a.json) · `bnbc:2020:p03:chapter:3:clause:3.1.11`
+- [Shared Parti-Wall](../records/e5/e5cec255eed91c8fa96c3aae04e15166e8c39cfc925e975cb1386e22c8c61c68.json) · `bnbc:2020:p03:appendix:E:clause:E.3.2`
+- [Side and Rear Separation Distances](../records/8a/8aa868688028b26defb40b76e9dc717421caacdc73769e5f51e516624407b9e3.json) · `bnbc:2020:p03:chapter:1:clause:1.8.9`
+- [Signage](../records/a1/a185d86ef1e81c0eea73299e2a9ef6903a7d9923f9c7d3b412002f512b693c8d.json) · `bnbc:2020:p03:appendix:D:clause:D.25.1`
+- [SIGNAGE](../records/66/66995c9762079b3faef7f606f3078d695b5716f9b4b13ad2ab06601710381dff.json) · `bnbc:2020:p03:appendix:D:clause:D.27`
+- [Signs at washroom entrances](../records/b7/b7fc3d72937ebc312d4d63ef0c3d95a06e0df876fe1f1a19407df61d8eaad08b.json) · `bnbc:2020:p03:appendix:D:clause:D.14.2.5`
+- [Since the nature of use of this occupancy involves hazard, special](../records/e7/e7089f7021b1c897d4546e42441cbc3a98cba56e20b3655f673b389554d70f63.json) · `bnbc:2020:p03:chapter:2:clause:2.16.7.1`
+- [Single Family Dwelling (A1)](../records/d1/d1e15094045603f7adf7fbe52deaa020f422d7cc15ffd747e1eb670eee24eddd.json) · `bnbc:2020:p03:chapter:2:clause:2.1.5.1`
+- [Single Unit Plots of Row Type Housing](../records/14/140f7a11d2ddc23a2686ae63271d74ac213a96b663698594123d4ae7d346bfa1.json) · `bnbc:2020:p03:appendix:B:clause:B.2.1`
+- [Site and Service Schemes](../records/64/64d72596400cfbdc9e6fe8d224f611fce4ec2fb41f4e5d12bbc2e942ebbda2a1.json) · `bnbc:2020:p03:appendix:B:clause:B.2.5`
+- [Site Drainage and Run-Off Coefficient](../records/72/72c4376aa0c4580cbe62a094cb306137694aa77f7a7ccdc82da9e96fa556476b.json) · `bnbc:2020:p03:chapter:4:clause:4.3.2`
+- [Site Sustainability](../records/82/824775b84a3e7bcea835c71a5753edc93664c7747e9cffd428721ef2653f5fde.json) · `bnbc:2020:p03:chapter:4:clause:4.3`
+- [Size](../records/3e/3e83d65acaa6ba3a679b489289115fb19ca3fff2146bb36913c729f196b914b6.json) · `bnbc:2020:p03:chapter:2:clause:2.4.5.2`
+- [Size of Cluster](../records/81/81b343971115e6913a29d530489f68ff8ec2f1384f913558a6ff41f899ce2da0.json) · `bnbc:2020:p03:appendix:C:clause:C.2.6`
+- [Size of Cluster Open Space](../records/6f/6f064b4419e0bab94910349edb735ab5c14c0989b2bf964041c3a956a6fb8a6e.json) · `bnbc:2020:p03:appendix:C:clause:C.2.7`
+- [Size of Plot](../records/c4/c47025c42c1b2afbda170f58e3c54f7ec14886462a090d037abea7370d1d13df.json) · `bnbc:2020:p03:appendix:B:clause:B.3.4`
+- [Sloping drive way steeper than 1 vertical to 8 horizontal shall not be credited as](../records/8c/8c3ceab0c591adea8cee8b02108d55f3b2ea15ea25d66c5c9cb6de5870c6a639.json) · `bnbc:2020:p03:chapter:1:clause:1.10.2`
+- [Small Assembly with Fixed Seats (I2)](../records/a3/a3d31574e44b4bef83f74cbf081b942ad23b8f8d24657bf66f1d4014f351c436.json) · `bnbc:2020:p03:chapter:2:clause:2.1.13.2`
+- [Small Assembly without Fixed Seats (I4)](../records/34/3495a190cf966557d777cdee9ea8c99ca5af4e30e390e37768d2d70684961bf5.json) · `bnbc:2020:p03:chapter:2:clause:2.1.13.4`
+- [Small Shops and Market (F1)](../records/1b/1bcf7a7bff427c87b5fa4b4da64e5da5f016f270cdb3d4b5c79ed5e3b8fed09d.json) · `bnbc:2020:p03:chapter:2:clause:2.1.10.1`
+- [Smoke and Heat Vents: Smoke and heat vents shall be provided in areas or](../records/7a/7ac9b33e7033e277587b6111a188405ac57b692a02a2a496fdcf56ee541f3111.json) · `bnbc:2020:p03:chapter:2:clause:2.14.3.10`
+- [Smoke and Heat Vents: Smoke and heat vents shall be provided in areas or](../records/bd/bda816bb97b2f256241da2b0ffae38149e0e65652e06e930e4c6138fe2790c15.json) · `bnbc:2020:p03:chapter:2:clause:2.15.1.4`
+- [Smoke control system](../records/22/2231b51e3fcce1c50ff883790c3dab143a4a983bf187354d20cd4eb187b2142f.json) · `bnbc:2020:p03:chapter:3:clause:3.1.19.2`
+- [Solid boundary walls of a plot or in between plots shall not be higher than 1.5](../records/af/aff57e281dff38c98cef9cab87c2e9c607e969dea83a79f74325c0cda4583cf9.json) · `bnbc:2020:p03:chapter:1:clause:1.5.4.1`
+- [Sound Insulation](../records/3b/3b39906e4df750b25b64291c74cf3a4e04f641268e9477d2fa79a56e750eb2d3.json) · `bnbc:2020:p03:chapter:1:clause:1.22`
+- [Space under slope roof termed lofts shall not be used as a habitable space](../records/21/21b3e1ca18176a306b001cac08f221b414007a0eaa58517a3dfd6d398a1e0d5c.json) · `bnbc:2020:p03:chapter:1:clause:1.14.7.1`
+- [Special Hazard](../records/e2/e236a5d9e856d31903fe359813abb8bfacda4fa674ae062bdc191b1acb639de6.json) · `bnbc:2020:p03:chapter:2:clause:2.14.11`
+- [Special Hazard](../records/85/85e87834111db9fa5a15e249ddea0df044e4b7f44e763ad15f495e0c485a7d8c.json) · `bnbc:2020:p03:chapter:2:clause:2.16.7`
+- [Special Hazards](../records/91/9164bc371dcd97a97bfc0460539db04bd7dda720e15efce12f2cc39e2f86b46a.json) · `bnbc:2020:p03:chapter:2:clause:2.10.7`
+- [Special Hazards](../records/a4/a47c99eb68c135710a28823bec4c0c132d7e0bb41b44ece5c82fbb24627b548c.json) · `bnbc:2020:p03:chapter:2:clause:2.11.7`
+- [Special Hazards](../records/70/70c37b8ba02b6396bbb94b0246fe64b0158047d7eeed3ba9311808cd77354168.json) · `bnbc:2020:p03:chapter:2:clause:2.12.7`
+- [Special provision](../records/1b/1b851bf2cb7f3f0410111b936f704a3c5b76a852ba2e77cf9d8d63f625c3a1d0.json) · `bnbc:2020:p03:chapter:2:clause:2.12.4.1`
+- [Special provision](../records/3e/3e236ce74b4d20978726c10e78be2514ed46c6b4c9a290f6d66c5235bff6ac18.json) · `bnbc:2020:p03:chapter:3:clause:3.1.11.3`
+- [Special Provision For Storage of Dangerous Goods and Their](../records/a0/a02e72a09661440aa699d8ac8ecff4a89c05f1bbf1c61e76d55afc82ca5c803c.json) · `bnbc:2020:p03:chapter:1:clause:1.28`
+- [Special Provisions](../records/23/23f4d9d3a186c570d69b61f024cecf9946355f931d653c3557ca9009119ad875.json) · `bnbc:2020:p03:chapter:2:clause:2.14.2`

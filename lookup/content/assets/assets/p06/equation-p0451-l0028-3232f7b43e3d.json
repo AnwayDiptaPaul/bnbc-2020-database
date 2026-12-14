@@ -1,0 +1,243 @@
+{
+  "bbox": [
+    238.07992,
+    532.93169,
+    450.14198,
+    543.4647
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 28,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.6.31:at:pdf-0451-line-0028",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.6.31",
+  "official_reference_id": "bnbc:2020:p06:equation:6.6.31",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 451,
+  "raw_line_sha256": "991d57e0c221d4bbbd0b159af86312bb2e08fa872deed3f20fc4767a02678617",
+  "raw_page": "raw/part-06/page-0451.json",
+  "raw_page_sha256": "a679db0783b449c5a78529bfadb1424dd0b3a5fcf4cae5dace5cbfa4edd403ee",
+  "raw_text": "¹Ë (6.6.31)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99987,
+        450.8517,
+        287.6488,
+        461.38479
+      ],
+      "line": 23,
+      "text": "6.3.15.1 Design of Rectangular Beams"
+    },
+    {
+      "bbox": [
+        150.00021,
+        470.8917,
+        484.54604,
+        481.4247
+      ],
+      "line": 24,
+      "text": "(a) Formula for singly reinforced beams: The following equations which are"
+    },
+    {
+      "bbox": [
+        173.99507,
+        484.9317,
+        484.5334,
+        495.4647
+      ],
+      "line": 25,
+      "text": "based on the simplified stress block of Sec 6.3.2.7, are applicable to"
+    },
+    {
+      "bbox": [
+        173.9989,
+        498.8517,
+        484.5448,
+        509.3847
+      ],
+      "line": 26,
+      "text": "singly reinforced rectangular beams along with T-beams where the"
+    },
+    {
+      "bbox": [
+        173.9989,
+        512.8917,
+        316.42596,
+        523.4247
+      ],
+      "line": 27,
+      "text": "neutral axis lies within the flange."
+    },
+    {
+      "bbox": [
+        238.07992,
+        532.93169,
+        450.14198,
+        543.4647
+      ],
+      "line": 28,
+      "text": "¹Ë (6.6.31)"
+    },
+    {
+      "bbox": [
+        198.00021,
+        541.07338,
+        219.67328,
+        551.63338
+      ],
+      "line": 29,
+      "text": "-(cid:4) ="
+    },
+    {
+      "bbox": [
+        224.8799,
+        545.90938,
+        262.09208,
+        553.9681
+      ],
+      "line": 30,
+      "text": "`Ï(wØ{/q)"
+    },
+    {
+      "bbox": [
+        143.99868,
+        552.85169,
+        174.70672,
+        563.38469
+      ],
+      "line": 31,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        225.12026,
+        572.8917,
+        450.14037,
+        583.42469
+      ],
+      "line": 32,
+      "text": "ß&`Ï (6.6.32)"
+    },
+    {
+      "bbox": [
+        197.99988,
+        578.8501,
+        240.71115,
+        591.59338
+      ],
+      "line": 33,
+      "text": "2 = ′"
+    },
+    {
+      "bbox": [
+        220.0799,
+        586.34938,
+        245.95974,
+        594.1681
+      ],
+      "line": 34,
+      "text": "².Í(cid:29)`±1"
+    },
+    {
+      "bbox": [
+        173.99597,
+        592.93169,
+        484.65429,
+        603.4647
+      ],
+      "line": 35,
+      "text": "By estimating an initial value of a, Equation 6.6.31 can be used to"
+    },
+    {
+      "bbox": [
+        173.99693,
+        606.85169,
+        484.65556,
+        617.38469
+      ],
+      "line": 36,
+      "text": "determine an approximate value of . The value can be substituted in"
+    },
+    {
+      "bbox": [
+        328.79814,
+        614.99338,
+        339.17233,
+        625.55338
+      ],
+      "line": 37,
+      "text": "-(cid:4)"
+    },
+    {
+      "bbox": [
+        173.99772,
+        620.8917,
+        480.03579,
+        631.42469
+      ],
+      "line": 38,
+      "text": "Equation 6.6.32 to get a better estimate of and hence a new {"
+    },
+    {
+      "bbox": [
+        363.11746,
+        629.03338,
+        484.61387,
+        639.59338
+      ],
+      "line": 39,
+      "text": "2 (0− )"
+    },
+    {
+      "bbox": [
+        173.99477,
+        634.34938,
+        479.92824,
+        645.4647
+      ],
+      "line": 40,
+      "text": "can be determined for substitution in Equation 6.6.31. q"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0451-l0028-3232f7b43e3d.png",
+    "pdf_page": 451,
+    "pixel_bbox": [
+      367,
+      1526,
+      1506,
+      1679
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "f46302493ec672b786afae6d97c325e9f758359f077f676c308c9556645c744a",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    508.93169,
+    501.84,
+    559.4647
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.3.15.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

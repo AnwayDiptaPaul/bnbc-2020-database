@@ -1,0 +1,1700 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3979\n10.17.3 Design Stress Range\nThe range of stress at service loads shall not exceed the design stress range computed as\nfollows.\n(a) For stress categories A, B, B’, C, D, E and E’ (see Table 6.10.14) the design stress\nrange, F , shall be determined by Eq. 10.17.3.1 or 10.17.3.2.\nSR\n@Ù× ×(cid:21)Õ Ê.××× (6.10.276)\n+, = ¯ ± œ -.\nWhere, \"\n= design stress range, MPa.\n+,\n= constant from Table 6.10.14 for the category\n(cid:25)(cid:8)\n= number of stress range fluctuations in design life\nN = number of stress range fluctuations per day × 365 × years of design life\n= threshold fatigue stress (MPa) range, maximum stress range for indefinite\nde-s.i gn life from Table 6.10.14.\n(b) For stress category F, the design stress range, , shall be determined by Eq.\n6.10.277. +,\nô Ê.(cid:20)ÔË (6.10.277)\n@Ù× (cid:20)(cid:20)\n×\n(cid:20)Ê\n+, = ¯ ± œ -.\n\"\n(c) For tension-loaded plate elements connected at their end by cruciform, T, or corner\ndetails with complete-joint-penetration (CJP) groove welds or partial- joint-\npenetration (PJP) groove welds, fillet welds, or combinations of the preceding,\ntransverse to the direction of stress, the design stress range on the cross section of the\ntension-loaded plate element at the toe of the weld shall be determined as follows:\n(i) Based upon crack initiation from the toe of the weld on the tension loaded\nplate element the design stress range, F , shall be determined by Eq.\nSR\n10.17.3.3 for stress category C which is equal to\n¤¤ Ê.××× (6.10.278)\n(cid:20)˜.˜ (cid:20)Ê\n×\n+, = ¯ ± œ 68.9\n\"\nBNBC 2020 Part VI Chapter 10",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.93891,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.93891,
+            83.8923
+          ],
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213979"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3979"
+    },
+    {
+      "bbox": [
+        125.9999,
+        101.0214,
+        248.62103,
+        110.9814
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            101.0214,
+            248.62103,
+            110.9814
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "10.17.3DesignStressRange"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "10.17.3 Design Stress Range"
+    },
+    {
+      "bbox": [
+        125.9999,
+        121.7814,
+        485.95762,
+        131.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            121.7814,
+            485.95762,
+            131.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Therangeofstressatserviceloadsshallnotexceedthedesignstressrangecomputedas"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "The range of stress at service loads shall not exceed the design stress range computed as"
+    },
+    {
+      "bbox": [
+        125.9999,
+        136.7817,
+        158.37307,
+        146.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            136.7817,
+            158.37307,
+            146.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "follows."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "follows."
+    },
+    {
+      "bbox": [
+        125.9999,
+        157.7817,
+        485.94252,
+        167.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            157.7817,
+            485.94252,
+            167.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(a)ForstresscategoriesA,B,B’,C,D,EandE’(seeTable6.10.14)thedesignstress"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "(a) For stress categories A, B, B’, C, D, E and E’ (see Table 6.10.14) the design stress"
+    },
+    {
+      "bbox": [
+        143.99964,
+        172.7817,
+        389.74592,
+        182.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99964,
+            172.7817,
+            168.56555,
+            182.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "range,"
+        },
+        {
+          "bbox": [
+            171.12001,
+            172.7817,
+            177.19401,
+            182.7417
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "F"
+        },
+        {
+          "bbox": [
+            184.44065,
+            172.7817,
+            389.74592,
+            182.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": ",shallbedeterminedbyEq.10.17.3.1or10.17.3.2."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 50,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "range, F , shall be determined by Eq. 10.17.3.1 or 10.17.3.2."
+    },
+    {
+      "bbox": [
+        177.24036,
+        176.4735,
+        184.42596,
+        182.9535
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            177.24036,
+            176.4735,
+            184.42596,
+            182.9535
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "SR"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "SR"
+    },
+    {
+      "bbox": [
+        235.68111,
+        197.6216,
+        486.07569,
+        213.12234
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            235.68111,
+            200.9739,
+            240.54409,
+            209.0139
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "@"
+        },
+        {
+          "bbox": [
+            240.60074,
+            202.1235,
+            244.70773,
+            208.6035
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "Ù"
+        },
+        {
+          "bbox": [
+            245.04029,
+            205.08234,
+            250.76995,
+            213.12234
+          ],
+          "font": "VPRKZL+CambriaMath",
+          "size": 8.04,
+          "text": "×"
+        },
+        {
+          "bbox": [
+            250.80033,
+            198.3338,
+            290.12904,
+            209.0139
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "×(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)ÕÊ.×××"
+        },
+        {
+          "bbox": [
+            444.3627,
+            197.6216,
+            486.07569,
+            207.5816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.276)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 16,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 10,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "VPRKZL+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "@Ù× ×(cid:21)Õ Ê.××× (6.10.276)"
+    },
+    {
+      "bbox": [
+        203.16101,
+        209.1938,
+        324.02628,
+        220.2339
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            203.16101,
+            210.4539,
+            212.87093,
+            218.4939
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "+,"
+        },
+        {
+          "bbox": [
+            216.60143,
+            209.1938,
+            301.7731,
+            220.2339
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "=¯±œ"
+        },
+        {
+          "bbox": [
+            313.07961,
+            210.4538,
+            324.02628,
+            218.4938
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "-."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 4,
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "+, = ¯ ± œ -."
+    },
+    {
+      "bbox": [
+        143.9945,
+        217.80234,
+        252.90656,
+        228.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9945,
+            218.7416,
+            173.12047,
+            228.7016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,"
+        },
+        {
+          "bbox": [
+            246.83987,
+            217.80234,
+            252.90656,
+            225.84234
+          ],
+          "font": "VPRKZL+CambriaMath",
+          "size": 8.04,
+          "text": "\""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "VPRKZL+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "Where, \""
+    },
+    {
+      "bbox": [
+        179.28133,
+        236.9816,
+        289.29544,
+        246.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.28133,
+            236.9816,
+            289.29544,
+            246.9416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=designstressrange,MPa."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "= design stress range, MPa."
+    },
+    {
+      "bbox": [
+        167.04063,
+        249.5306,
+        176.19819,
+        257.0906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            167.04063,
+            249.5306,
+            176.19819,
+            257.0906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "+,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "+,"
+    },
+    {
+      "bbox": [
+        173.88061,
+        255.3416,
+        360.79451,
+        265.3016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.88061,
+            255.3416,
+            360.79451,
+            265.3016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=constantfromTable6.10.14forthecategory"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 39,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "= constant from Table 6.10.14 for the category"
+    },
+    {
+      "bbox": [
+        162.00022,
+        266.7506,
+        171.68778,
+        277.3106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00022,
+            266.7506,
+            168.29257,
+            277.3106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)"
+        },
+        {
+          "bbox": [
+            167.1604,
+            267.8906,
+            171.68778,
+            275.4506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "(cid:25)(cid:8)"
+    },
+    {
+      "bbox": [
+        171.72049,
+        274.9016,
+        374.99712,
+        284.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            171.72049,
+            274.9016,
+            374.99712,
+            284.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=numberofstressrangefluctuationsindesignlife"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "= number of stress range fluctuations in design life"
+    },
+    {
+      "bbox": [
+        162.0,
+        291.70676,
+        465.36778,
+        302.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.0,
+            291.70676,
+            169.17769,
+            302.26676
+          ],
+          "font": "VPRKZL+CambriaMath",
+          "size": 10.56,
+          "text": "N"
+        },
+        {
+          "bbox": [
+            172.08041,
+            292.4216,
+            465.36778,
+            302.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=numberofstressrangefluctuationsperday×365×yearsofdesignlife"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "VPRKZL+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "N = number of stress range fluctuations per day × 365 × years of design life"
+    },
+    {
+      "bbox": [
+        180.12011,
+        310.7816,
+        486.01183,
+        320.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            180.12011,
+            310.7816,
+            486.01183,
+            320.7416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=thresholdfatiguestress(MPa)range,maximumstressrangeforindefinite"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "= threshold fatigue stress (MPa) range, maximum stress range for indefinite"
+    },
+    {
+      "bbox": [
+        161.99961,
+        322.1816,
+        286.18407,
+        332.1416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99961,
+            322.1816,
+            171.45365,
+            332.1416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "de"
+        },
+        {
+          "bbox": [
+            167.63987,
+            323.3306,
+            172.27289,
+            330.8906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "-"
+        },
+        {
+          "bbox": [
+            171.4803,
+            322.1816,
+            175.34738,
+            332.1416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "s"
+        },
+        {
+          "bbox": [
+            172.32,
+            323.3306,
+            177.98677,
+            330.8906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "."
+        },
+        {
+          "bbox": [
+            175.32003,
+            322.1816,
+            286.18407,
+            332.1416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ignlifefromTable6.10.14."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 27,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "de-s.i gn life from Table 6.10.14."
+    },
+    {
+      "bbox": [
+        125.99793,
+        349.3016,
+        485.97905,
+        359.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99793,
+            349.3016,
+            485.97905,
+            359.2616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(b)ForstresscategoryF,thedesignstressrange,,shallbedeterminedbyEq."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "(b) For stress category F, the design stress range, , shall be determined by Eq."
+    },
+    {
+      "bbox": [
+        143.99367,
+        361.8506,
+        360.51749,
+        374.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99367,
+            364.3016,
+            181.64225,
+            374.2616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "6.10.277."
+        },
+        {
+          "bbox": [
+            351.35992,
+            361.8506,
+            360.51749,
+            369.4106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "+,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 9,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "6.10.277. +,"
+    },
+    {
+      "bbox": [
+        275.15923,
+        389.9738,
+        486.07589,
+        400.7816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            275.15923,
+            390.6434,
+            279.00751,
+            397.1234
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "ô"
+        },
+        {
+          "bbox": [
+            284.63985,
+            389.9738,
+            304.88904,
+            398.0138
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "Ê.(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)ÔË"
+        },
+        {
+          "bbox": [
+            444.3628,
+            390.8216,
+            486.07589,
+            400.7816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.277)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 12,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 10,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "ô Ê.(cid:20)ÔË (6.10.277)"
+    },
+    {
+      "bbox": [
+        235.68038,
+        394.1738,
+        260.12637,
+        406.32224
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            235.68038,
+            394.1738,
+            240.54337,
+            402.2138
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "@"
+        },
+        {
+          "bbox": [
+            240.60002,
+            395.3234,
+            244.707,
+            401.8034
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "Ù"
+        },
+        {
+          "bbox": [
+            245.03957,
+            398.28224,
+            250.76922,
+            406.32224
+          ],
+          "font": "VPRKZL+CambriaMath",
+          "size": 8.04,
+          "text": "×"
+        },
+        {
+          "bbox": [
+            250.7996,
+            394.1738,
+            260.12637,
+            402.2138
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 17,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 1,
+          "font": "VPRKZL+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "@Ù× (cid:20)(cid:20)"
+    },
+    {
+      "bbox": [
+        260.15978,
+        398.28224,
+        265.88944,
+        406.32224
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            260.15978,
+            398.28224,
+            265.88944,
+            406.32224
+          ],
+          "font": "VPRKZL+CambriaMath",
+          "size": 8.04,
+          "text": "×"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "VPRKZL+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "×"
+    },
+    {
+      "bbox": [
+        265.80005,
+        394.1738,
+        275.12691,
+        402.2138
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            265.80005,
+            394.1738,
+            275.12691,
+            402.2138
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)Ê"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "(cid:20)Ê"
+    },
+    {
+      "bbox": [
+        203.16029,
+        402.3938,
+        338.78628,
+        413.4338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            203.16029,
+            403.6538,
+            212.87021,
+            411.6938
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "+,"
+        },
+        {
+          "bbox": [
+            216.6007,
+            402.3938,
+            316.5331,
+            413.4338
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "=¯±œ"
+        },
+        {
+          "bbox": [
+            327.83961,
+            403.6538,
+            338.78628,
+            411.6938
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "-."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 4,
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "+, = ¯ ± œ -."
+    },
+    {
+      "bbox": [
+        254.27898,
+        411.00224,
+        260.34567,
+        419.04224
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            254.27898,
+            411.00224,
+            260.34567,
+            419.04224
+          ],
+          "font": "VPRKZL+CambriaMath",
+          "size": 8.04,
+          "text": "\""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "VPRKZL+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "\""
+    },
+    {
+      "bbox": [
+        125.99386,
+        421.4216,
+        486.11324,
+        431.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99386,
+            421.4216,
+            486.11324,
+            431.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(c)Fortension-loadedplateelementsconnectedattheirendbycruciform,T,orcorner"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "(c) For tension-loaded plate elements connected at their end by cruciform, T, or corner"
+    },
+    {
+      "bbox": [
+        143.9936,
+        436.4216,
+        486.12693,
+        446.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9936,
+            436.4216,
+            486.12693,
+            446.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "detailswithcomplete-joint-penetration(CJP)grooveweldsorpartial-joint-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "details with complete-joint-penetration (CJP) groove welds or partial- joint-"
+    },
+    {
+      "bbox": [
+        143.98861,
+        451.4216,
+        486.01073,
+        461.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.98861,
+            451.4216,
+            486.01073,
+            461.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "penetration(PJP)groovewelds,filletwelds,orcombinationsofthepreceding,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "penetration (PJP) groove welds, fillet welds, or combinations of the preceding,"
+    },
+    {
+      "bbox": [
+        143.9936,
+        466.4216,
+        485.90587,
+        476.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9936,
+            466.4216,
+            485.90587,
+            476.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "transversetothedirectionofstress,thedesignstressrangeonthecrosssectionofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "transverse to the direction of stress, the design stress range on the cross section of the"
+    },
+    {
+      "bbox": [
+        143.9936,
+        481.4216,
+        472.38691,
+        491.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9936,
+            481.4216,
+            472.38691,
+            491.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "tension-loadedplateelementatthetoeoftheweldshallbedeterminedasfollows:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "tension-loaded plate element at the toe of the weld shall be determined as follows:"
+    },
+    {
+      "bbox": [
+        161.99334,
+        508.4216,
+        485.97201,
+        518.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99334,
+            508.4216,
+            485.97201,
+            518.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(i)Baseduponcrackinitiationfromthetoeoftheweldonthetensionloaded"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "(i) Based upon crack initiation from the toe of the weld on the tension loaded"
+    },
+    {
+      "bbox": [
+        179.98808,
+        523.4216,
+        485.97968,
+        533.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.98808,
+            523.4216,
+            342.10037,
+            533.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "plateelementthedesignstressrange,"
+        },
+        {
+          "bbox": [
+            347.27762,
+            523.4216,
+            353.35162,
+            533.3816
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "F"
+        },
+        {
+          "bbox": [
+            360.60026,
+            523.4216,
+            485.97968,
+            533.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": ",shallbedeterminedbyEq."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "plate element the design stress range, F , shall be determined by Eq."
+    },
+    {
+      "bbox": [
+        353.39997,
+        527.1134,
+        360.58557,
+        533.5934
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            353.39997,
+            527.1134,
+            360.58557,
+            533.5934
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "SR"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "SR"
+    },
+    {
+      "bbox": [
+        179.99507,
+        538.4215,
+        372.91386,
+        548.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.99507,
+            538.4215,
+            372.91386,
+            548.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "10.17.3.3forstresscategoryCwhichisequalto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "10.17.3.3 for stress category C which is equal to"
+    },
+    {
+      "bbox": [
+        266.39922,
+        564.0937,
+        486.07566,
+        574.1815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            266.39922,
+            564.7633,
+            274.08739,
+            571.2433
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "¤¤"
+        },
+        {
+          "bbox": [
+            279.83962,
+            564.0937,
+            299.96885,
+            572.1337
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "Ê.×××"
+        },
+        {
+          "bbox": [
+            444.36243,
+            564.2215,
+            486.07566,
+            574.1815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.278)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 5,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 10,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "¤¤ Ê.××× (6.10.278)"
+    },
+    {
+      "bbox": [
+        235.6807,
+        568.2937,
+        266.3666,
+        576.3337
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            235.6807,
+            568.2937,
+            266.3666,
+            576.3337
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)˜.˜(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)Ê"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "(cid:20)˜.˜ (cid:20)Ê"
+    },
+    {
+      "bbox": [
+        251.40077,
+        572.40214,
+        257.13043,
+        580.44214
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            251.40077,
+            572.40214,
+            257.13043,
+            580.44214
+          ],
+          "font": "VPRKZL+CambriaMath",
+          "size": 8.04,
+          "text": "×"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "VPRKZL+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "×"
+    },
+    {
+      "bbox": [
+        203.1606,
+        575.7937,
+        337.6613,
+        586.8337
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            203.1606,
+            577.0537,
+            212.87052,
+            585.0937
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "+,"
+        },
+        {
+          "bbox": [
+            216.60102,
+            575.7937,
+            337.6613,
+            586.8337
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "=¯±œ68.9"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "+, = ¯ ± œ 68.9"
+    },
+    {
+      "bbox": [
+        251.75909,
+        584.40214,
+        257.82578,
+        592.44214
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            251.75909,
+            584.40214,
+            257.82578,
+            592.44214
+          ],
+          "font": "VPRKZL+CambriaMath",
+          "size": 8.04,
+          "text": "\""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "VPRKZL+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "\""
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 41,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 10"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 931,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3979  10.17.3 Design Stress Range The range of stress at service loads shall not exceed the design stress range computed as follows. (a) For stress categories A, B, B’, C, D, E and E’ (see Table 6.10.14) the design stress range, FSR, shall be determined by Eq. 10.17.3.1 or 10.17.3.2.  +,= ¯@Ù××(cid:21)Õ\"±Ê.×××œ  -.  (6.10.276) Where,  +, = design stress range, MPa. (cid:25)(cid:8) = constant from Table 6.10.14 for the category N = number of stress range fluctuations in design life     = number of stress range fluctuations per day × 365 × years of design life  -. = threshold fatigue stress (MPa) range, maximum stress range for indefinite design life from Table 6.10.14. (b) For stress category F, the design stress range,  +,, shall be determined by Eq. 6.10.277.  +,= ¯@Ù×(cid:20)(cid:20)×(cid:20)Êô\"±Ê.(cid:20)ÔËœ  -.  (6.10.277) (c) For tension-loaded plate elements connected at their end by cruciform, T, or corner details with complete-joint-penetration (CJP) groove welds or partial- joint-penetration (PJP) groove welds, fillet welds, or combinations of the preceding, transverse to the direction of stress, the design stress range on the cross section of the tension-loaded plate element at the toe of the weld shall be determined as follows: (i) Based upon crack initiation from the toe of the weld on the tension loaded plate element the design stress range, FSR, shall be determined by Eq. 10.17.3.3 for stress category C which is equal to  +,= ¯(cid:20)˜.˜×(cid:20)Ê¤¤\"±Ê.×××œ 68.9 (6.10.278)   BNBC 2020Part VIChapter 10",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3979\n10.17.3 Design Stress Range\nThe range of stress at service loads shall not exceed the design stress range computed as\nfollows.\n(a) For stress categories A, B, B’, C, D, E and E’ (see Table 6.10.14) the design stress\nrange, F , shall be determined by Eq. 10.17.3.1 or 10.17.3.2.\nSR\n@Ù× ×(cid:21)Õ Ê.××× (6.10.276)\n+, = ¯ ± œ -.\nWhere, \"\n= design stress range, MPa.\n+,\n= constant from Table 6.10.14 for the category\n(cid:25)(cid:8)\n= number of stress range fluctuations in design life\nN = number of stress range fluctuations per day × 365 × years of design life\n= threshold fatigue stress (MPa) range, maximum stress range for indefinite\nde-s.i gn life from Table 6.10.14.\n(b) For stress category F, the design stress range, , shall be determined by Eq.\n6.10.277. +,\nô Ê.(cid:20)ÔË (6.10.277)\n@Ù× (cid:20)(cid:20)\n×\n(cid:20)Ê\n+, = ¯ ± œ -.\n\"\n(c) For tension-loaded plate elements connected at their end by cruciform, T, or corner\ndetails with complete-joint-penetration (CJP) groove welds or partial- joint-\npenetration (PJP) groove welds, fillet welds, or combinations of the preceding,\ntransverse to the direction of stress, the design stress range on the cross section of the\ntension-loaded plate element at the toe of the weld shall be determined as follows:\n(i) Based upon crack initiation from the toe of the weld on the tension loaded\nplate element the design stress range, F , shall be determined by Eq.\nSR\n10.17.3.3 for stress category C which is equal to\n¤¤ Ê.××× (6.10.278)\n(cid:20)˜.˜ (cid:20)Ê\n×\n+, = ¯ ± œ 68.9\n\"\nBNBC 2020 Part VI Chapter 10",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

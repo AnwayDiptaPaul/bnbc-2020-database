@@ -1,0 +1,1535 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3151\nParameters for Speed-Up Over Hills and Escarpments\nHill Shape K/(H/L) γ μ\n1 h\nUpwind of Downwind\nExposure A Exposure B Exposure C\ncrest of Crest\n2-dimensional ridges 1.30 1.45 1.55 3 1.5 1.5\n(or valleys with negative\nH in K1/(H/Lh)\n2-dimensional 0.75 0.85 0.95 2.5 1.5 4\nescarpments\n3-dimensional axisym. 0.95 1.05 1.15 4 1.5 1.5\nHill\nFigure 6.2.4 Topographic factor, K - Method 2\nzt\nEnclosed, Partially Enclosed, and Open Buildings: Walls & Roofs\nEnclosure Classification GCpi Notes:\n1. Plus and minus signs signify pressures acting\nOpen Building 0.00\ntoward and away from the internal surfaces,\nPartially Enclosed Building +0.55\nrespectively.\n-0.55\n2. Values of GCpi shall be used with qz or qh as\nEnclosed Building +0.18 specified in Sec 2.4.11.\n-0.18 3. Two cases shall be considered to determine the\ncritical load requirements for the appropriate\ncondition:\n(i) a positive value of GCpi applied to all internal\nsurfaces\n(ii) a negative value of GCpi applied to all internal\nsurfaces.\nFigure 6.2.5 Internal pressure coefficient, GC main wind force resisting system\npi\ncomponent and cladding - Method 2 (All Heights)\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        486.06907,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            486.06907,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213151"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3151"
+    },
+    {
+      "bbox": [
+        201.48021,
+        106.575,
+        410.30129,
+        115.575
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            201.48021,
+            106.575,
+            410.30129,
+            115.575
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.0,
+          "text": "ParametersforSpeed-UpOverHillsandEscarpments"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.0
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Parameters for Speed-Up Over Hills and Escarpments"
+    },
+    {
+      "bbox": [
+        160.3199,
+        127.8321,
+        444.29084,
+        136.3521
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            160.3199,
+            127.8321,
+            198.41665,
+            136.3521
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 8.52,
+          "text": "HillShape"
+        },
+        {
+          "bbox": [
+            287.28321,
+            127.8321,
+            444.29084,
+            136.3521
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 8.52,
+          "text": "K/(H/L)γμ"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 8.52
+        },
+        {
+          "characters": 9,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 8.52
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Hill Shape K/(H/L) γ μ"
+    },
+    {
+      "bbox": [
+        292.9199,
+        131.1471,
+        318.18288,
+        136.6671
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            292.9199,
+            131.1471,
+            318.18288,
+            136.6671
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 5.52,
+          "text": "1h"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 5.52
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "1 h"
+    },
+    {
+      "bbox": [
+        402.2398,
+        144.3921,
+        485.08894,
+        152.9121
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            402.2398,
+            144.3921,
+            485.08894,
+            152.9121
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 8.52,
+          "text": "UpwindofDownwind"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 8.52
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "Upwind of Downwind"
+    },
+    {
+      "bbox": [
+        235.7999,
+        150.3921,
+        374.66075,
+        158.9121
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            235.7999,
+            150.3921,
+            374.66075,
+            158.9121
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 8.52,
+          "text": "ExposureAExposureBExposureC"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 8.52
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "Exposure A Exposure B Exposure C"
+    },
+    {
+      "bbox": [
+        412.5598,
+        156.2721,
+        479.95237,
+        164.7921
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            412.5598,
+            156.2721,
+            479.95237,
+            164.7921
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 8.52,
+          "text": "crestofCrest"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 12,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 8.52
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "crest of Crest"
+    },
+    {
+      "bbox": [
+        131.3999,
+        176.7752,
+        470.94062,
+        185.7752
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            176.7752,
+            470.94062,
+            185.7752
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "2-dimensionalridges1.301.451.5531.51.5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "2-dimensional ridges 1.30 1.45 1.55 3 1.5 1.5"
+    },
+    {
+      "bbox": [
+        131.3999,
+        195.7352,
+        227.31129,
+        204.7352
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            195.7352,
+            227.31129,
+            204.7352
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "(orvalleyswithnegative"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "(or valleys with negative"
+    },
+    {
+      "bbox": [
+        131.3999,
+        211.8152,
+        183.95121,
+        220.8152
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            211.8152,
+            137.88555,
+            220.8152
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "H"
+        },
+        {
+          "bbox": [
+            140.16064,
+            211.8152,
+            147.17217,
+            220.8152
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "in"
+        },
+        {
+          "bbox": [
+            149.5214,
+            211.8152,
+            155.513,
+            220.8152
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            155.5199,
+            214.6502,
+            158.5139,
+            220.6502
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.0,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            158.5159,
+            211.8152,
+            177.91087,
+            220.8152
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "/(H/L"
+        },
+        {
+          "bbox": [
+            177.9599,
+            214.6502,
+            180.9539,
+            220.6502
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.0,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            180.9599,
+            211.8152,
+            183.95121,
+            220.8152
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": ")"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.0
+        },
+        {
+          "characters": 7,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 3,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "H in K1/(H/Lh)"
+    },
+    {
+      "bbox": [
+        131.3999,
+        234.2552,
+        467.46223,
+        243.2552
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            234.2552,
+            467.46223,
+            243.2552
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "2-dimensional0.750.850.952.51.54"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "2-dimensional 0.75 0.85 0.95 2.5 1.5 4"
+    },
+    {
+      "bbox": [
+        131.3999,
+        250.3352,
+        175.81126,
+        259.3352
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            250.3352,
+            175.81126,
+            259.3352
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "escarpments"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "escarpments"
+    },
+    {
+      "bbox": [
+        131.3999,
+        272.7752,
+        470.94227,
+        281.7752
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            272.7752,
+            470.94227,
+            281.7752
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "3-dimensionalaxisym.0.951.051.1541.51.5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 39,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "3-dimensional axisym. 0.95 1.05 1.15 4 1.5 1.5"
+    },
+    {
+      "bbox": [
+        131.3999,
+        288.7352,
+        145.41754,
+        297.7352
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            288.7352,
+            145.41754,
+            297.7352
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "Hill"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "Hill"
+    },
+    {
+      "bbox": [
+        125.9999,
+        311.8616,
+        327.53153,
+        321.8216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            311.8616,
+            264.93593,
+            321.8216
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Figure6.2.4Topographicfactor,"
+        },
+        {
+          "bbox": [
+            267.48357,
+            311.8616,
+            274.11427,
+            321.8216
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 9.96,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            280.91989,
+            311.8616,
+            327.53153,
+            321.8216
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "-Method2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 9.96
+        },
+        {
+          "characters": 37,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "Figure 6.2.4 Topographic factor, K - Method 2"
+    },
+    {
+      "bbox": [
+        274.07702,
+        315.0734,
+        278.39835,
+        321.5534
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            274.07702,
+            315.0734,
+            278.39835,
+            321.5534
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 6.48,
+          "text": "zt"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 6.48
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "zt"
+    },
+    {
+      "bbox": [
+        131.39563,
+        344.3816,
+        411.06476,
+        354.3416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.39563,
+            344.3816,
+            411.06476,
+            354.3416
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Enclosed,PartiallyEnclosed,andOpenBuildings:Walls&Roofs"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 55,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "Enclosed, Partially Enclosed, and Open Buildings: Walls & Roofs"
+    },
+    {
+      "bbox": [
+        135.1199,
+        374.5352,
+        300.69942,
+        386.5352
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            135.1199,
+            377.5352,
+            227.83729,
+            386.5352
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.0,
+          "text": "EnclosureClassification"
+        },
+        {
+          "bbox": [
+            248.04394,
+            377.5352,
+            260.51573,
+            386.5352
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 9.0,
+          "text": "GC"
+        },
+        {
+          "bbox": [
+            260.5169,
+            380.3702,
+            265.18435,
+            386.3702
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 6.0,
+          "text": "pi"
+        },
+        {
+          "bbox": [
+            277.19606,
+            374.5352,
+            300.69942,
+            383.5352
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "Notes:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 6.0
+        },
+        {
+          "characters": 2,
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 9.0
+        },
+        {
+          "characters": 23,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.0
+        },
+        {
+          "characters": 6,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "Enclosure Classification GCpi Notes:"
+    },
+    {
+      "bbox": [
+        277.20006,
+        391.4552,
+        476.93792,
+        400.4552
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            277.20006,
+            391.4552,
+            476.93792,
+            400.4552
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "1.Plusandminussignssignifypressuresacting"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "1. Plus and minus signs signify pressures acting"
+    },
+    {
+      "bbox": [
+        135.1199,
+        398.6552,
+        264.53534,
+        407.6552
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            135.1199,
+            398.6552,
+            264.53534,
+            407.6552
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "OpenBuilding0.00"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "Open Building 0.00"
+    },
+    {
+      "bbox": [
+        289.80007,
+        408.4952,
+        476.97195,
+        417.4952
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            289.80007,
+            408.4952,
+            476.97195,
+            417.4952
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "towardandawayfromtheinternalsurfaces,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 37,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "toward and away from the internal surfaces,"
+    },
+    {
+      "bbox": [
+        135.1199,
+        419.0551,
+        267.17559,
+        428.0551
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            135.1199,
+            419.0551,
+            267.17559,
+            428.0551
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "PartiallyEnclosedBuilding+0.55"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "Partially Enclosed Building +0.55"
+    },
+    {
+      "bbox": [
+        289.80007,
+        425.5352,
+        335.36732,
+        434.5352
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            289.80007,
+            425.5352,
+            335.36732,
+            434.5352
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "respectively."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "respectively."
+    },
+    {
+      "bbox": [
+        247.32331,
+        436.0951,
+        266.09515,
+        445.0951
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            247.32331,
+            436.0951,
+            266.09515,
+            445.0951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "-0.55"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "-0.55"
+    },
+    {
+      "bbox": [
+        277.20006,
+        442.4551,
+        477.13468,
+        451.4552
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            277.20006,
+            442.4552,
+            327.47285,
+            451.4552
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "2.Valuesof"
+        },
+        {
+          "bbox": [
+            332.40197,
+            442.4552,
+            344.87373,
+            451.4552
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "GC"
+        },
+        {
+          "bbox": [
+            344.8769,
+            445.2901,
+            349.54435,
+            451.2901
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.0,
+          "text": "pi"
+        },
+        {
+          "bbox": [
+            354.60011,
+            442.4551,
+            427.49382,
+            451.4551
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "shallbeusedwith"
+        },
+        {
+          "bbox": [
+            432.60282,
+            442.4551,
+            437.09427,
+            451.4551
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "q"
+        },
+        {
+          "bbox": [
+            437.1598,
+            445.2901,
+            439.48913,
+            451.2901
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.0,
+          "text": "z"
+        },
+        {
+          "bbox": [
+            444.48001,
+            442.4551,
+            452.03143,
+            451.4551
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "or"
+        },
+        {
+          "bbox": [
+            457.08022,
+            442.4551,
+            461.57167,
+            451.4551
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "q"
+        },
+        {
+          "bbox": [
+            461.6398,
+            445.2901,
+            464.6338,
+            451.2901
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.0,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            469.68021,
+            442.4551,
+            477.13468,
+            451.4551
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "as"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.0
+        },
+        {
+          "characters": 4,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 29,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "2. Values of GCpi shall be used with qz or qh as"
+    },
+    {
+      "bbox": [
+        135.1199,
+        456.6151,
+        373.8831,
+        468.4951
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            135.1199,
+            456.6151,
+            373.8831,
+            468.4951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "EnclosedBuilding+0.18specifiedinSec2.4.11."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 42,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "Enclosed Building +0.18 specified in Sec 2.4.11."
+    },
+    {
+      "bbox": [
+        247.32331,
+        473.6551,
+        477.02943,
+        485.5351
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            247.32331,
+            473.6551,
+            477.02943,
+            485.5351
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "-0.183.Twocasesshallbeconsideredtodeterminethe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 46,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "-0.18 3. Two cases shall be considered to determine the"
+    },
+    {
+      "bbox": [
+        289.79464,
+        493.4551,
+        477.14916,
+        502.4551
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            289.79464,
+            493.4551,
+            477.14916,
+            502.4551
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "criticalloadrequirementsfortheappropriate"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "critical load requirements for the appropriate"
+    },
+    {
+      "bbox": [
+        289.79464,
+        510.4951,
+        326.37311,
+        519.4951
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            289.79464,
+            510.4951,
+            326.37311,
+            519.4951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "condition:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "condition:"
+    },
+    {
+      "bbox": [
+        289.79464,
+        527.5351,
+        477.09993,
+        536.5351
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            289.79464,
+            527.5351,
+            372.1086,
+            536.5351
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "(i)apositivevalueof"
+        },
+        {
+          "bbox": [
+            375.5973,
+            527.5351,
+            388.0691,
+            536.5351
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "GC"
+        },
+        {
+          "bbox": [
+            388.0768,
+            530.3701,
+            392.74425,
+            536.3701
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.0,
+          "text": "pi"
+        },
+        {
+          "bbox": [
+            396.35995,
+            527.5351,
+            477.09993,
+            536.5351
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "appliedtoallinternal"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.0
+        },
+        {
+          "characters": 2,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 39,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "(i) a positive value of GCpi applied to all internal"
+    },
+    {
+      "bbox": [
+        289.7968,
+        544.4551,
+        319.21196,
+        553.4551
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            289.7968,
+            544.4551,
+            319.21196,
+            553.4551
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "surfaces"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "surfaces"
+    },
+    {
+      "bbox": [
+        289.7968,
+        564.4951,
+        469.65918,
+        573.4951
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            289.7968,
+            564.4951,
+            371.2707,
+            573.4951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "(ii)anegativevalueof"
+        },
+        {
+          "bbox": [
+            373.43958,
+            564.4951,
+            385.91137,
+            573.4951
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "GC"
+        },
+        {
+          "bbox": [
+            385.9168,
+            567.3301,
+            390.58425,
+            573.3301
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.0,
+          "text": "pi"
+        },
+        {
+          "bbox": [
+            392.87946,
+            564.4951,
+            469.65918,
+            573.4951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "appliedtoallinternal"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.0
+        },
+        {
+          "characters": 2,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 40,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "(ii) a negative value of GCpi applied to all internal"
+    },
+    {
+      "bbox": [
+        289.79569,
+        581.5351,
+        321.4424,
+        590.5351
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            289.79569,
+            581.5351,
+            321.4424,
+            590.5351
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "surfaces."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "surfaces."
+    },
+    {
+      "bbox": [
+        125.9999,
+        611.3815,
+        486.1393,
+        621.3415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            611.3815,
+            486.1393,
+            621.3415
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Figure6.2.5Internalpressurecoefficient,GCmainwindforceresistingsystem"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "Figure 6.2.5 Internal pressure coefficient, GC main wind force resisting system"
+    },
+    {
+      "bbox": [
+        331.20028,
+        614.5933,
+        336.47845,
+        621.0733
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            331.20028,
+            614.5933,
+            336.47845,
+            621.0733
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 6.48,
+          "text": "pi"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 6.48
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "pi"
+    },
+    {
+      "bbox": [
+        185.39583,
+        625.3015,
+        396.80564,
+        635.2615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            185.39583,
+            625.3015,
+            396.80564,
+            635.2615
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "componentandcladding-Method2(AllHeights)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 40,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "component and cladding - Method 2 (All Heights)"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 37,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 103,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3151       Parameters for Speed-Up Over Hills and Escarpments Hill Shape K1/(H/Lh) γ μ Exposure A Exposure B Exposure C Upwind of  crest Downwind of Crest 2-dimensional ridges (or valleys with negative H in K1/(H/Lh) 1.30 1.45 1.55 3 1.5 1.5 2-dimensional escarpments 0.75 0.85 0.95 2.5 1.5 4 3-dimensional axisym. Hill 0.95 1.05 1.15 4 1.5 1.5 Figure 6.2.4 Topographic factor, Kzt - Method 2 Enclosed, Partially Enclosed, and Open Buildings: Walls & Roofs Enclosure Classification GCpi Notes: 1.  Plus and minus signs signify pressures acting toward and away from the internal surfaces, respectively.  2.  Values of GCpi shall be used with qz or qh as specified in Sec 2.4.11.  3. Two cases shall be considered to determine the critical load requirements for the appropriate condition:  (i) a positive value of GCpi applied to all internal surfaces  (ii) a negative value of GCpi applied to all internal surfaces. Open Building  0.00 Partially Enclosed Building  +0.55 -0.55 Enclosed Building +0.18 -0.18  Figure 6.2.5  Internal pressure coefficient, GCpi main wind force resisting system component and cladding - Method 2 (All Heights) BNBC 2020Part VIChapter 2",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3151\nParameters for Speed-Up Over Hills and Escarpments\nHill Shape K/(H/L) γ μ\n1 h\nUpwind of Downwind\nExposure A Exposure B Exposure C\ncrest of Crest\n2-dimensional ridges 1.30 1.45 1.55 3 1.5 1.5\n(or valleys with negative\nH in K1/(H/Lh)\n2-dimensional 0.75 0.85 0.95 2.5 1.5 4\nescarpments\n3-dimensional axisym. 0.95 1.05 1.15 4 1.5 1.5\nHill\nFigure 6.2.4 Topographic factor, K - Method 2\nzt\nEnclosed, Partially Enclosed, and Open Buildings: Walls & Roofs\nEnclosure Classification GCpi Notes:\n1. Plus and minus signs signify pressures acting\nOpen Building 0.00\ntoward and away from the internal surfaces,\nPartially Enclosed Building +0.55\nrespectively.\n-0.55\n2. Values of GCpi shall be used with qz or qh as\nEnclosed Building +0.18 specified in Sec 2.4.11.\n-0.18 3. Two cases shall be considered to determine the\ncritical load requirements for the appropriate\ncondition:\n(i) a positive value of GCpi applied to all internal\nsurfaces\n(ii) a negative value of GCpi applied to all internal\nsurfaces.\nFigure 6.2.5 Internal pressure coefficient, GC main wind force resisting system\npi\ncomponent and cladding - Method 2 (All Heights)\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

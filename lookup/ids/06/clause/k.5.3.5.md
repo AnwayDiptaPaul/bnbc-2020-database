@@ -1,0 +1,1 @@
+- [For a single hooked bolt, the pullout strength in tension, , for use in Eq.](../../../records/ad/ad5726ea5dc99eff5e1ded15e4fc4b456b0cc367872620828b3a035247e0c34f.json) · PDF 1281

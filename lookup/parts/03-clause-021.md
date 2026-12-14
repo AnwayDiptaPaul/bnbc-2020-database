@@ -1,0 +1,36 @@
+- [D.23 · Eating Outlets](../records/07/07421e2410bbb04830a3cc44e17343140ebf5e53971114010c7f0cd4f71b619a.json) · PDF 216
+- [D.23.1 · General](../records/bd/bdc01bad9aab62afc230ef0ee64fc86e6e094eb6d6a6b6d68757a376e6b67936.json) · PDF 216
+- [D.23.2 · Seating](../records/2d/2da4f6031f3bc9ca16f2244ffe2faa80284d43691ca1029dffa00f6c12829184.json) · PDF 216
+- [D.24 · Accessible Parking Area](../records/11/11ab49c89f5410461925d30ace119ecb4dcbecaabf49d6d20d2d57cacf76cf26.json) · PDF 216
+- [D.24.1 · Parking Provision](../records/c0/c05ae814d1f209c1551ca3282e81719ccbd866a1686651905433b2a561402b1f.json) · PDF 216
+- [D.24.2 · Symbols and Signage](../records/d7/d7c392793ebe1047abc62998144eb24b74cd34dc879c746bacec8cad83625fa9.json) · PDF 217
+- [D.25 · Accessible Vehicle Parking Stalls](../records/dc/dc55343ef70faf1437782dbe4a928b076540c52e9cf5ff8ff814a1988f989e41.json) · PDF 217
+- [D.25.1 · Signage](../records/a1/a185d86ef1e81c0eea73299e2a9ef6903a7d9923f9c7d3b412002f512b693c8d.json) · PDF 217
+- [D.26 · The Symbol of Accessibility](../records/59/595762699d81186e91517677e0869f4e5faa44ceec4378dc770fadb21fe9b95b.json) · PDF 218
+- [D.26.1 · General](../records/2b/2be5ea620a60b5fc02e2a6cc4a57fe6f2957fa02e2f891420983a45acd5e7136.json) · PDF 218
+- [D.26.2 · Symbol of Access](../records/c9/c986adb913ed5b57eb61a1ab8cd51a446004ff61f8eeb3c521dc363d470d0783.json) · PDF 218
+- [D.26.3 · Directional Signs](../records/29/29b984ee1addb72238ae34d5d603515f32cc4cd211978fc28180d8d4627ff213.json) · PDF 218
+- [D.26.4 · Service Identification Signs](../records/ed/ed83c47adf8508ed3eb1bc83f0a7072aa774c3a7bbb6dee4f99161ec8ecb635c.json) · PDF 219
+- [D.27 · SIGNAGE](../records/66/66995c9762079b3faef7f606f3078d695b5716f9b4b13ad2ab06601710381dff.json) · PDF 219
+- [D.27.1 · Specifications for Characters and Symbols](../records/e6/e6c46e5bf5075215ad61fb509e21a292f2be2080eed11a5804961db3049fde1b.json) · PDF 219
+- [D.27.2 · The Size of Symbols](../records/3b/3b17bc33a44d638fdd8568e852f246f21478747b01fc858c70fee7825ab41d9d.json) · PDF 219
+- [D.27.3 · The Height of Letters](../records/c9/c931f2c7a2cba984c05fb674cc438c0a0c3aa34a8431e063ca1522d52e83db0d.json) · PDF 220
+- [D.27.4 · Location of Signs](../records/b7/b7a9817be237cce7d770cd87267eac3a8a9b12d5f572fd216cd0c97992e75832.json) · PDF 220
+- [D.27.5 · Tactile Characters or Symbols](../records/7a/7aa707e510763cd5627b94168811ebe0470a345992147eb2d00f3cbd0857e679.json) · PDF 220
+- [D.27.6 · Braille and Pictographs](../records/4b/4be2c959a4510e182926379f43c468a7d9a186266771b0761348daa2c6c7ccf4.json) · PDF 220
+- [D.28 · Grading of Slip Resistance](../records/52/520326d5638e0bccd635f49be0648c9e2efd18bf1e627b69fbd02d20610df558.json) · PDF 220
+- [D.29 · Tactile Ground Surface Indicators](../records/e9/e961b300431f54140250ac46a4cf7b730650f7fd397ce73c8e2d086d62ee4bc3.json) · PDF 221
+- [D.29.1 · Path of Travel and Mobility](../records/59/59311275b1188568ccf2c52fb2d1404c2e422a25bfbae3b68bd9662ce9cf8824.json) · PDF 221
+- [D.29.2 · Physical Cues](../records/fb/fb71f8a6a7a50fa37fe3da7eab88f0e0622c70986b2ad234c2f8bb1ce1bf9f09.json) · PDF 221
+- [E.1 · General](../records/3f/3f9f554ba6fe2e1a5e659b25dbaa06461a9543e5a3d510e53a7ce5a8eb45aa7c.json) · PDF 223
+- [E.2 · Definition and Typology](../records/44/445e28d34f35ed219fc2915441a1d97697876fdfc8c86f37734e2ee132c8734a.json) · PDF 223
+- [E.2.1 · Row Type Building](../records/58/5839d97f596db8109cff4b958f3331a7f54f3df711499168bbe7c870b0c1e35a.json) · PDF 223
+- [E.2.2 · Semi-detached Building](../records/05/0529d5cc0fba0ad7d285005c9e54ab6cd39cfb1b3018dd2a31748af48d747a84.json) · PDF 223
+- [E.2.3 · Detached Building](../records/9e/9ea870fd7330cba24bb1fcc55594a41d4b8403d41957d20a439e0b3082e04608.json) · PDF 224
+- [E.3 · Special Provisions For Construction of the Wall Abutting Parti-Line/](../records/ed/edfc482c27e6cc75d5ead954c688f2af4bf876afcc645439a11fc3c38fce6090.json) · PDF 225
+- [E.3.1 · General Requirements](../records/f6/f691d5ca58eaa8680c809cfb2d4d781e1849998abf0444188d2cc481860ff226.json) · PDF 225
+- [E.3.2 · Shared Parti-Wall](../records/e5/e5cec255eed91c8fa96c3aae04e15166e8c39cfc925e975cb1386e22c8c61c68.json) · PDF 225
+- [E.3.3 · Independent Parti-Wall](../records/e9/e923941a2608db676a64acaa2d5de4b0e2b05bd64ded2be2b291be97cae28793.json) · PDF 225
+- [E.3.4 · Non-Crossing of Parti/Property Line](../records/08/082b6bc8e291b45d1c1772d24d0515eadea451e7c7e512ce3d777a38be2bcd8d.json) · PDF 225
+- [E.3.5 · Foundation of Parti-Wall](../records/a6/a6bbecc1262abfa8d71809f6886a4d73d286819af406d1d0117eea57011623ef.json) · PDF 225
+- [E.3.6 · Structural Independence](../records/26/26adcde8ce644fc8a84706789115cf62f19f23e59a2f5298cb87419cc4137d11.json) · PDF 226

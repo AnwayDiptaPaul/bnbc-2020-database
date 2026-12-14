@@ -1,0 +1,42 @@
+# bnbc-part-06
+
+- [Figure 6.K.7](../records/e0/e02dba2a0013a2c4dcfc23f603eb7cbbb854c3489d247cba07b9198cd9edac1f.json) · `example:bnbc:2020:p06:ANCHOR-TENSION-REINFORCEMENT`
+- [Figure 6.K.9](../records/90/907fd915736bdd9263536feadbff22e81696e592334eb3221a23015d5dd6f3ca.json) · `example:bnbc:2020:p06:ANCHOR-SHEAR-THREE-OR-MORE-EDGES`
+- [Figure 6.M.1](../records/f9/f924ed5454dd1d975627eefbe8ba52aba2661f88bc2785fefa84983593dcc822.json) · `example:bnbc:2020:p06:FREE-STANDING-STAIR-GEOMETRY-AND-FORCES`
+- [Figure 6.M.2](../records/c9/c94232d7d0ef8f1579c4443d0b526a55d2a73f2865ebf8a956c3c5d1205a775e.json) · `example:bnbc:2020:p06:FREE-STANDING-STAIR-REINFORCEMENT-LAYOUT`
+- [Figure 6.M.3](../records/f3/f338485a5a2496eb9548a4cef79c6d7981862b03bb181f54e69329dcfe33415b.json) · `example:bnbc:2020:p06:SAWTOOTH-STAIR-LOADS-AND-REINFORCEMENT`
+- [Figure 6.M.5](../records/9b/9b8d4961120a39701f3b34c3b537fe29669eb06ebd10c47156a49205b666f628.json) · `example:bnbc:2020:p06:HELICOIDAL-STAIR-ELEMENTS-AND-RESULTANTS`
+- [Figure 6.M.6](../records/69/698641f6577ced292a9a2f3b2eb4c20ac844b5a0f31018257ca963bec6054cda.json) · `example:bnbc:2020:p06:HELICOIDAL-STAIR-COEFFICIENTS-6.M.6`
+- [Figure 6.M.8](../records/9d/9d8dd189e12bb71fb0b51eed984c83bd22b7f199169a5d381a9b8efd61332751.json) · `example:bnbc:2020:p06:HELICOIDAL-STAIR-COEFFICIENTS-6.M.8`
+- [Force distribution in wooden dowel joint](../records/31/314b8dd268d8d572c1c723201d431acbcc543a4061faa2ef408ae2f6f8ae8a1c.json) · `example:bnbc:2020:p06:TIMBER-FIGURE-6.11.9-P1056`
+- [Information on Steel Reinforcement](../records/af/af54420536b580eedc3c81850d4d2f03f88500c061ce38fe15258708b2eba9ae.json) · `bnbc:2020:p06:appendix:L:unit:L`
+- [Limiting flexibility coefficient for the primary brace](../records/cd/cd9387c24a994368dd83400105e389e659f42c31d25eeac89b29dd2090b4eb60.json) · `example:bnbc:2020:p06:STEEL-PRIMARY-BRACE-FLEXIBILITY`
+- [Limiting flexibility coefficient for the secondary brace](../records/29/2996eeaa64cb2e30f795556bc405b0f0391654680fad4cac12acceb471379ccf.json) · `example:bnbc:2020:p06:STEEL-SECONDARY-BRACE-FLEXIBILITY`
+- [Masonry Structures](../records/c6/c6c907b1d0514149c984f4f139eee4fa54879d3263559d6fd8f71d11a4ae880d.json) · `bnbc:2020:p06:chapter:7:unit:7`
+- [Methods of Soil Exploration, Sampling and Groundwater Measurements](../records/fa/fa29191dbbef14cb7b744ab8c753f2fd86e2a40596712d3c84e76bf655e12c42.json) · `bnbc:2020:p06:appendix:D:unit:D`
+- [Nail spacing at inclined node joints](../records/34/3410de8324b28e98bae743c23acea00bc3433c4b45cd3b79ece1ba29cccd2f2d.json) · `example:bnbc:2020:p06:TIMBER-FIGURE-6.11.5-P1047`
+- [Nail spacing at right-angle joints](../records/f7/f7f40c75ee34e27509dd8b1a69048d316f8d6cb696288469c1f3f5fb4eb91097.json) · `example:bnbc:2020:p06:TIMBER-FIGURE-6.11.4-P1046`
+- [Nail spacing in lengthening joints, continuation panel d](../records/d0/d056f20cd83bbc07ba8788e061635ea5bf7c670e0ad0d79beb0eb018b9ad6a63.json) · `example:bnbc:2020:p06:TIMBER-FIGURE-6.11.3-P1045`
+- [Nail-laminated timber beam plan and elevation](../records/ea/eacedc2ff41ba2075c2528f6db62e43b83830816366307ab1a1b58f1a8a727f3.json) · `example:bnbc:2020:p06:TIMBER-FIGURE-6.11.6-P1048`
+- [Notched beams](../records/47/47ecdb7cacdeaef232daa6680134e1090020502e7fcbb2ddb9fbeb856093b1ce.json) · `example:bnbc:2020:p06:TIMBER-FIGURE-6.11.1-P1035`
+- [one-second design spectral acceleration](../records/f0/f0aa79bed2a69e7a6a08c14f7a160b67a95e582edce321253940954f22286dd8.json) · `example:bnbc:2020:p06:ALTERNATIVE-SEISMIC-SD1`
+- [one-second site coefficient](../records/68/687fdf41776eedddd899684459758af1ab18201b336686930074962cfc5a6c57.json) · `example:bnbc:2020:p06:ALTERNATIVE-SEISMIC-FV`
+- [Plywood-web beam configurations](../records/8c/8c1c7e0ff4210a14f6eba815582421a59e9ceca5cc27c8636d1892765936064f.json) · `example:bnbc:2020:p06:TIMBER-FIGURE-6.11.12-P1063`
+- [Position of end bearings](../records/11/11809336ba52f52d7b0e1f29e9b4d5a8b759e8e31c36662307be6b94a7eb8348.json) · `example:bnbc:2020:p06:TIMBER-FIGURE-6.11.2-P1036`
+- [Prequalification of Beam-Column and Link-to-Column Connections](../records/07/07a3b7523e34f9ab1e7644f0afa5c70eef523316cf0f407de6cfd33afb90ca0c.json) · `bnbc:2020:p06:appendix:N:unit:N`
+- [Prestressed Concrete Structures](../records/60/603a180165e7c103dd518602f70a86de36953ef6035b0faa2cc74c6518dd433c.json) · `bnbc:2020:p06:chapter:9:unit:9`
+- [Qualifying Cyclic Tests of Beam-to-Column and Link-to-Column Connections](../records/17/174291fd3062dba91fb064bcbce2278e0c3b474bac277533b1e1210989b843ab.json) · `bnbc:2020:p06:appendix:Q:unit:Q`
+- [Qualifying Cyclic Tests of Buckling-restrained Braces](../records/18/187dc9cfe59732c9f54490c78b2a56cad00ec9bac282983df0fd02cd6651e036.json) · `bnbc:2020:p06:appendix:R:unit:R`
+- [Quality Assurance Plan](../records/d9/d9f10ef8dba5f5d64b503455ca9ca1e7108ccb23fb4331e39b095bdf78469840.json) · `bnbc:2020:p06:appendix:O:unit:O`
+- [Recommended Criteria for Identification and Classification of Expansive Soil](../records/f7/f74214aa0aa0d59ca7b33932e38ddf3b4a682abc50f7193c48d64457da19b728.json) · `bnbc:2020:p06:appendix:E:unit:E`
+- [short-period design spectral acceleration](../records/b2/b294f633f1513372519046ab0cc8fcaa11c45235731bc947330fed432dbfe1f5.json) · `example:bnbc:2020:p06:ALTERNATIVE-SEISMIC-SDS`
+- [short-period site coefficient](../records/ec/ec094878b90a8244f6f9f24cb0b49d2d2df524452505d868f99cb79733d8dbd0.json) · `example:bnbc:2020:p06:ALTERNATIVE-SEISMIC-FA`
+- [Single- or double-skin stressed panel](../records/0a/0a426a44fb6988bdd8255a75694e5499fae641eadf0925eddcfab13cc91fd6c2.json) · `example:bnbc:2020:p06:TIMBER-FIGURE-6.11.13-P1064`
+- [Special Types of Stairs](../records/3b/3bb2d615fe2e545dafc67ec65a95ad73e9ebc79cee05b60427e28ef51f1323bf.json) · `bnbc:2020:p06:appendix:M:unit:M`
+- [Steel Structures](../records/24/24cb55d7bd1dbd072a70c9c0380fa9bd01db09899b57c59d38bb594ea920b064.json) · `bnbc:2020:p06:chapter:10:unit:10`
+- [Steel-Concrete Composite Structural Members](../records/44/44d193828c647018eac7aee018acbc52d9ba2ffa1c0a06039ec09c0e5a1c2a9b.json) · `bnbc:2020:p06:chapter:13:unit:13`
+- [Strength Design Of Reinforced Concrete Structures](../records/31/316bea3cb044974aee77f3470f5a677f19fd091dcf8d3a14a6a1b5d30b821253.json) · `bnbc:2020:p06:chapter:6:unit:6`
+- [Stress distribution at split-ring connector](../records/2a/2a00f3baafacb77f2ec58316234a515372d157342c576a5ae0bb060bc55b144f.json) · `example:bnbc:2020:p06:TIMBER-FIGURE-6.11.8-P1054`
+- [Structural sandwich panel](../records/71/71bebf3c16d313ea294daac5dd790b4a36589147a1bcce4318668c528a10bc4c.json) · `example:bnbc:2020:p06:TIMBER-FIGURE-6.11.14-P1066`
+- [Strut-and-Tie Models](../records/fa/faba6d4fedf0a65519a655fbaf30b4d882fb7726b62fb27b30b6fe515fc42462.json) · `bnbc:2020:p06:appendix:I:unit:I`
+- [Table 6.1.1](../records/bc/bc24810135a98648470b37adf9a4f723ece6429e1d7edb687e7d0d6c0cbe680d.json) · `example:bnbc:2020:p06:BUILDING-OCCUPANCY`

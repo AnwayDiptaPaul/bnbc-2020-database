@@ -1,0 +1,1 @@
+- [In this Appendix design requirements are provided for anchors in concrete](../../../records/bf/bf2d0315a41ea8577cb654f72a3cf2f5684782b69b77eaebe194ae3f0e1e6908.json) · PDF 1263

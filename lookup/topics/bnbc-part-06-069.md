@@ -1,0 +1,42 @@
+# bnbc-part-06
+
+- [Table 6.3.1 · suggested grid](../records/f6/f63cc49ecd7aaec34ad75dbbfa877b7fa58bb1373ff80361dd5e7174287726c3.json) · `grids:bnbc:2020:p06:table:6.3.1:at:pdf-0240-line-0006-char-0000:unreviewed`
+- [Table 6.3.10a](../records/13/1363322a1c7d7b8b634133edf0bfc710ce375c78dd44676ca278b17aefa7a4c2.json) · `example:bnbc:2020:p06:PILE-SAFETY-FACTORS`
+- [Table 6.3.10a · suggested grid](../records/50/504b6ef1bd7af82ef7a546aedbb1cca747390b87cd6a79d8a1e2a4259e7a6ba9.json) · `grids:bnbc:2020:p06:table:6.3.10a:at:pdf-0283-line-0016-char-0000:unreviewed`
+- [Table 6.3.10b](../records/bf/bf1426f13acb224ab1cfe647244d186164aa2081926c033addc310e45a120380.json) · `example:bnbc:2020:p06:PILE-CONSTRUCTION-CONTROL`
+- [Table 6.3.11](../records/47/4756b1b7b7f175dd31fabb95a5a2b8895bbeee7ca372eb4f1e038d7c051046b0.json) · `example:bnbc:2020:p06:BORED-PILE-CAGE-GUIDANCE`
+- [Table 6.3.11 · suggested grid](../records/a3/a3e61b92cd40d7941ed8ec5d068928d5e4b2f9cb82a2c0f81ab8097fc2ee8a7f.json) · `grids:bnbc:2020:p06:table:6.3.11:at:pdf-0297-line-0002-char-0000:unreviewed`
+- [Table 6.3.12](../records/cc/ccfc9ffa39930fa8d7448a6ee7ae0b9868448afc1aaac822920d7b2c648f212a.json) · `example:bnbc:2020:p06:BORED-PILE-SLUMP`
+- [Table 6.3.13](../records/4a/4a0bc4e7cdf41439ea01dacb2201f3566f06b99a7c603ec4e0e617ff56d8b2e6.json) · `example:bnbc:2020:p06:SINGLE-PILE-SETTLEMENT-TIP-COEFFICIENT`
+- [Table 6.3.13 · suggested grid](../records/32/328900d116b526d3e08d79a1aa1fcc86469414622ef6d10733641485617cfe70.json) · `grids:bnbc:2020:p06:table:6.3.13:at:pdf-0300-line-0036-char-0000:unreviewed`
+- [Table 6.3.14](../records/8c/8cca7d077cf8bc7812b9c6d7bf02981f77fea71d5b39122c3034bf987c078d75.json) · `example:bnbc:2020:p06:SOIL-SETTLEMENT-MODULUS-AND-EXPONENT`
+- [Table 6.3.14 · suggested grid](../records/94/9491384cd81dcc563f9fa98a045f1e2f0a09b5c84bb1db4597a4fe27de4a6b87.json) · `grids:bnbc:2020:p06:table:6.3.14:at:pdf-0303-line-0017-char-0000:unreviewed`
+- [Table 6.3.15](../records/ad/ad2c467cad1943e452b576c126cca8e87d2a963818fbfb9f310a2fcf886b6ef9.json) · `example:bnbc:2020:p06:DRILLED-SHAFT-INTERFACE-FACTORS`
+- [Table 6.3.15 · suggested grid](../records/25/25cb04911f10c6da3d97002748655e650a158aef25205114ca48324e03d9e069.json) · `grids:bnbc:2020:p06:table:6.3.15:at:pdf-0307-line-0032-char-0000:unreviewed`
+- [Table 6.3.16](../records/61/61f7f0d8bf76a26035b82e841c907f44c48c87201421788d96d1685cf6226222.json) · `example:bnbc:2020:p06:DRILLED-SHAFT-LATERAL-GROUP-RATIO`
+- [Table 6.3.16 · suggested grid](../records/7f/7f516c233a297d6b064b3d1135ec837f3f7273879419a27f04912642100d7c8d.json) · `grids:bnbc:2020:p06:table:6.3.16:at:pdf-0311-line-0028-char-0000:unreviewed`
+- [Table 6.3.17](../records/73/73935da1fdc2d6b12cfc61422256728f029f64de5fa9a8b86dc4711448cebc2f.json) · `example:bnbc:2020:p06:BENTONITE-SLURRY`
+- [Table 6.3.17 · suggested grid](../records/35/35d80578a5d7a3ccbdee744a9a2d3f2785474f665e8cbd8381c24ea343212c54.json) · `grids:bnbc:2020:p06:table:6.3.17:at:pdf-0316-line-0024-char-0000:unreviewed`
+- [Table 6.3.3](../records/52/529ca8c5544b3f63651d5e0f7d0d8bf6d538d751cd975c57964acabc8da8a7dd.json) · `example:bnbc:2020:p06:ORGANIC-SOIL-CONTENT-CLASSIFICATION`
+- [Table 6.3.4](../records/6f/6f02e5348d451a9bdf246b73958aacbdf9d69d43db3633f92a418f73d06e0c9f.json) · `example:bnbc:2020:p06:DISPERSIVE-SOIL-PINHOLE-CLASSIFICATION`
+- [Table 6.3.5](../records/d7/d7a3258b4d68cb8d214f6a6a6824a64bac63490bcf0df765f69c25494811b3dc.json) · `example:bnbc:2020:p06:FOUNDATION-CONCRETE-PROPERTIES`
+- [Table 6.3.6a](../records/d4/d4b68644ea5840add782f976fc7f3be04be8b3268c0eac3b94e0b73ccd079baa.json) · `example:bnbc:2020:p06:SOIL-CORROSIVITY-SCORING`
+- [Table 6.3.6a · suggested grid](../records/9c/9c07bb741176f551617e439b979f95c6756412ef9c7b6d867c8704c9b4cfc056.json) · `grids:bnbc:2020:p06:table:6.3.6a:at:pdf-0250-line-0022-char-0000:unreviewed`
+- [Table 6.3.6b](../records/ea/eae58d064af1f351b64196eee2e289739f4c30aa4e18b7c0bdde2a62e95b1457.json) · `example:bnbc:2020:p06:SOIL-CORROSIVITY-RATING`
+- [Table 6.3.7](../records/ff/ff165402744c1328437c5776debd170270f45409d7348435014082aa8b649d69.json) · `example:bnbc:2020:p06:PRESUMPTIVE-SHALLOW-BEARING-PRESSURE`
+- [Table 6.3.8](../records/74/7477f99931dd15f942c46a161242650a4632e78654da3d0e71625b1d1bb48f98.json) · `example:bnbc:2020:p06:SHALLOW-SETTLEMENT-GUIDE`
+- [Table 6.3.9a](../records/3d/3d0782cd859cb1df77513765c573539eafbc3e8f4e7bb7d424a6c83addc4eac1.json) · `example:bnbc:2020:p06:GRANULAR-SUBGRADE-MODULUS`
+- [Table 6.3.9a · suggested grid](../records/ed/ed42b6c036dea5fad652bbecfbcf401ebbb9fa7539e067e388409a61ff87f91b.json) · `grids:bnbc:2020:p06:table:6.3.9a:at:pdf-0269-line-0030-char-0000:unreviewed`
+- [Table 6.3.9b](../records/ec/ec10d18c8bd03a913d356578282499fb4b635942369f4e3fa9fed2dac9ef23e3.json) · `example:bnbc:2020:p06:COHESIVE-SUBGRADE-MODULUS`
+- [Table 6.3.9b · suggested grid](../records/0c/0c6442151afdf471a1fd3a16a75358f1a7d73f0f091a2512a10fb5818245bab5.json) · `grids:bnbc:2020:p06:table:6.3.9b:at:pdf-0270-line-0002-char-0000:unreviewed`
+- [Table 6.4.1](../records/48/48d53bd6bd2e8c05ec2ad9eb8023c786611eb75e25f3463ab8f1c212052171e7.json) · `example:bnbc:2020:p06:BAMBOO-MOISTURE-AND-SPECIFIC-GRAVITY`
+- [Table 6.4.1 · suggested grid](../records/c8/c856a6fe44926bd84818873ea1671ad694b949fa55d9b3717e9a3dc5ec133a55.json) · `grids:bnbc:2020:p06:table:6.4.1:at:pdf-0354-line-0002-char-0000:unreviewed`
+- [Table 6.4.2](../records/ec/ecc8f71e54deb2443a244d6dee9f1427f31748acf296f14d7247ede2e58b7313.json) · `example:bnbc:2020:p06:BAMBOO-SHRINKAGE`
+- [Table 6.4.2 · suggested grid](../records/0a/0aaf8b0ae5074e063262d345a6a8f19726c0a020f30bdf9d3a34b2e9d04da62c.json) · `grids:bnbc:2020:p06:table:6.4.2:at:pdf-0354-line-0015-char-0000:unreviewed`
+- [Table 6.4.3](../records/d3/d308a9b4f7622b5797a7f5b08bc2ec881b56c1a5f5d6f0907e8c9a9e8ebab8e7.json) · `example:bnbc:2020:p06:BAMBOO-COMPRESSION-PARALLEL-TO-GRAIN`
+- [Table 6.4.3 · suggested grid](../records/a0/a06e8b0a55f5297bd0a279b04c2d9a5b856ae7433432577398ef352b37c49f5b.json) · `grids:bnbc:2020:p06:table:6.4.3:at:pdf-0354-line-0026-char-0000:unreviewed`
+- [Table 6.4.4](../records/89/89943b354ac4334ebfe4208d061689221672cdde2bdb391a5c6e3a7581122d4c.json) · `example:bnbc:2020:p06:BAMBOO-ELASTICITY-AND-RUPTURE`
+- [Table 6.4.4 · suggested grid](../records/bc/bcc2089b530be0785927826c3a373d76f0e6ccd72f298b19c27cfa2fdf18f224.json) · `grids:bnbc:2020:p06:table:6.4.4:at:pdf-0355-line-0002-char-0000:unreviewed`
+- [Table 6.4.5](../records/a3/a33d443cbabebac2ed3b34771e6cf0697019731dd0aa4d07a3d1a1ab136e8877.json) · `example:bnbc:2020:p06:ROUND-BAMBOO-MATERIAL-PROPERTIES`
+- [Table 6.4.6](../records/45/4581af49649af0c53e65ca95a2e92afdff2b8ea818e817575328347fada71a03.json) · `example:bnbc:2020:p06:BAMBOO-SAFE-WORKING-STRESSES`
+- [Table 6.4.6 · suggested grid](../records/61/619a9429199b5f89cb8f8c11d60c7436789f27eb1c549cf0bcf1ec75dace2601.json) · `grids:bnbc:2020:p06:table:6.4.6:at:pdf-0357-line-0024-char-0000:unreviewed`

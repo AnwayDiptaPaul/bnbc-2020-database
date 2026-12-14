@@ -1,0 +1,36 @@
+- [J.5.5 · Shear Strength of Slabs](../records/38/385f537c2819ee6c20e278b4fb40d52ca920dc2ea5882a164ac361218f22a550.json) · PDF 1249
+- [J.6 · Ribbed and Hollow Slabs](../records/6a/6a427514ed7b1d8722d2bd41ab98f4d07827f53cbce7a6a92789359759e81dad.json) · PDF 1250
+- [J.6.1 · In applying the provisions of Sec 6.5.9, the word factored shall be read as](../records/88/88289b34465fe11d1d4d3263b7fc5579a5be90da2a7635f64b8d0a8cc3cf653a.json) · PDF 1250
+- [J.6.2 · Ribbed and hollow slabs shall be designed for flexure in accordance with](../records/c5/c5e9bbb5455b5834cd550b35752964d21760c5b3527e0dac7b5049dd27e73326.json) · PDF 1250
+- [J.6.3 · The shear strength of ribbed and hollow slabs shall be provided to satisfy the](../records/6e/6e70de59d43f7dd6e29e321a6f2fd5311c5d70a1fd7374e7388e637771980d88.json) · PDF 1250
+- [J.6.4 · For one-way ribbed and hollow slab construction, contribution of concrete to](../records/1c/1ce726fe040fcc8484f4fee8ab4d15528a498235356677b6a1392d0fb8949663.json) · PDF 1250
+- [J.7 · Framed Structures](../records/ef/efdefd2e950f2ea6e916bf8d9e441681c656e0f5fd06e6f5be4327b7e207833b.json) · PDF 1250
+- [J.7.1 · Scope](../records/c6/c62dbf64ca89d1469a3872d38e30504a156199dbfaed26991f38738a0c29b0ff.json) · PDF 1250
+- [J.7.2 · Continuity](../records/f1/f14c83ab81a2fa474555bda58e4b6ada974f1332ce1e226825b5c45fbb4a2b98.json) · PDF 1250
+- [J.7.3 · Placement of Loads](../records/c1/c1bc0dd114fdb47cb87ee98095f8c0482c9a89d6d5399898a0e37071df6cf36b.json) · PDF 1250
+- [J.7.4 · Idealization](../records/28/2870d8997740f4cc7af02b6b38cac66d8b5a68e2395def94409340d8d73969b5.json) · PDF 1251
+- [J.7.4.1 · For the purpose of analysis, the members of the frame shall be represented by](../records/4b/4b61b3f5c68752c8a9580be163255eee60dcd3599e4430357d5b031f2d807682.json) · PDF 1251
+- [J.7.4.2 · Use of any set of reasonable assumptions is permitted for computing relative](../records/ed/edc811595d4557736a0acd769debf4b9442b553981e172f0db6f55d918fccd26.json) · PDF 1251
+- [J.7.4.3 · The moment of inertia of the frame members shall be based on the gross](../records/dc/dcd8eeedd75f37b43b4ea947148ee0c75b19e0b975bd0864055ed26bfd98a2f2.json) · PDF 1251
+- [J.7.4.4 · Effect of haunches shall be considered both in determining moments and in the](../records/66/663e41b63c5b8975ba6d29d7d29abcafc97b76113b0e4b13824ae3a2be4c8989.json) · PDF 1251
+- [J.7.4.5 · Columns having their bases monolithically cast in a substantial foundation,](../records/70/703cbe44e4673de1b17dac3cf0d9b2b1dc511eef1b5eebf2f5ea936d2d9f0b82.json) · PDF 1251
+- [J.7.5 · Method of Analysis](../records/12/1295f77a355974c5805395bc126e2a862f0a3f41be7c433ba2078d04511a383d.json) · PDF 1251
+- [J.7.5.1 · Gravity Loads: For building frames with reasonably regular outline, not](../records/10/10d7df2b0fd607b72e1ddc0d5c1b8124fe2fe4930309ed9d59c67cf13e1e4897.json) · PDF 1251
+- [J.7.5.2 · Lateral Loads: Any method of elastic analysis that satisfies equilibrium and](../records/92/92dd4ec485cd7caebf34898f6f40ab83f3e7b84bd3bb863ae3cbd5f7ae2e5647.json) · PDF 1251
+- [J.7.6 · Design](../records/3b/3bae28df0a5f360ad803e8364ca21d9937a85050ce8c56017244369d64e0fe2b.json) · PDF 1252
+- [J.8 · Deep Beams](../records/87/877d5eaa6848dea46cee03d5ec58a7aa823184b8f7974828d552586df7e83104.json) · PDF 1252
+- [J.8.1 · Notation](../records/41/41198417c57dd0b1db0c90c663fc78199ec971f450ff84f84324d2d686d32062.json) · PDF 1252
+- [J.8.2 · General](../records/be/be42963885b7f9719bf9363c30577316b3819448ada3d172899d5dce41eccd5c.json) · PDF 1252
+- [J.8.2.1 · Flexural members with overall depth to clear span ratio greater than 0.4 for](../records/f2/f21a104149dd9bcd6af02ff72235dfbe803fd6559d6fb9f4d800ceefe1db3a07.json) · PDF 1252
+- [J.8.2.2 · Shear strength of deep beams shall be provided in accordance with Sec J.8.4](../records/d2/d2ec2265c85b2ceb399b82682c2ab814a071b2908fbd7d7d03fd3317b5680d9b.json) · PDF 1252
+- [J.8.2.3 · Minimum flexural tension reinforcement shall conform to Sec J.2.8.](../records/e3/e338ceb8dc89e975b923b911876a63da5398b69c492981204f0bef3636f1fdb4.json) · PDF 1252
+- [J.8.2.4 · Minimum horizontal and vertical reinforcement in the side faces of deep beams](../records/53/531d0b8ad8779dd5bc1a8bf7c12c005c449070573bedc26a922a7575abf8ce3d.json) · PDF 1252
+- [J.8.3 · Flexure](../records/68/6828ee0b21fd975a6091c9e3c60da1df8a80b559b7cdbe3a48c78360cd8b2bf9.json) · PDF 1252
+- [J.8.4 · Shear](../records/9a/9a5bcd5dbe841f50e78698c8b77b33792a65663973d0ca1527fdf06e964e4fd5.json) · PDF 1252
+- [J.8.4.1 · The provisions of this section shall apply to members with qr less than 5 that a](../records/40/40fb15bd733312f93c646c4e3d6b2d3ecca83be688bdca44ce00f0ca495b6f63.json) · PDF 1252
+- [J.8.4.2 · The design of simply supported deep beams for shear shall be based on Sec](../records/fb/fb705d9794211df4de6131d6e121017e575cb0fb523199fd794f376eaa0b59a1.json) · PDF 1252
+- [J.8.4.3 · The design of continuous deep beams for shear shall be based on Sections](../records/8d/8d6a1c7c1f3a63e44ef98d39d3d4bdc2391c1b1370f3865b9f62897a1671eff0.json) · PDF 1253
+- [J.8.4.4 · Shear strength for deep beams shall not be taken greater than ′](../records/75/75cf93711fdc59010ae932481fca6e937a7cc182d485146ab2f82b57cea6ed17.json) · PDF 1253
+- [J.8.4.5 · Critical section for shear shall be taken at a distance of 0.15 n for uniformly](../records/26/2663d11d94ac909feb84398ac7fad95ff9210a1c4e971387e0ab907bd2923769.json) · PDF 1253
+- [J.8.4.6 · Unless a more detailed calculation is made in accordance with Sec J.8.4.7,](../records/e0/e0eb34df9afe69a959f1df47a905b8ee9acbd8a71e993a2934feae4871e6daf8.json) · PDF 1253
+- [J.8.4.7 · Shear strength Vc may be computed more accurately by](../records/ff/ffa42ba7583c0ee2297a24aef74d2f2fe50caecf3f81706298a82345dfc0294e.json) · PDF 1253

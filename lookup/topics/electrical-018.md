@@ -1,0 +1,24 @@
+# electrical
+
+- [Transformers](../records/2c/2cb19fe0ea757ac67117ed5128012bbd7351cb3df04f21959779a3996412a70a.json) · `bnbc:2020:p08:chapter:1:clause:1.3.21`
+- [Treatment of cable ends/cable terminations](../records/57/57f339bc1cbaa115bf27471541a7964c7ee767f35e47e51acd5980ea3098018a.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.2:marker:d:pdf-0065-line-0010`
+- [Type of connection between a substation transformer and its LT panel](../records/1b/1b0eb6282cbb5533e7b56a11a067ca5ca49092b1bf1bfb5447781537471ec8d4.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.5`
+- [Type of terrain](../records/72/72cd7b2cbcde98df7cedc0668dd043aa4406769d49f267fcc6f3870d24176b41.json) · `bnbc:2020:p08:chapter:1:clause:1.3.33.2`
+- [Types of Electrical Wiring for Exterior Lighting and other exterior](../records/9c/9c7d3b5f5f1df350cbffae9e98f9f0bb186d7ed1cb530a82546a2d47d06a6cdc.json) · `bnbc:2020:p08:chapter:1:clause:1.3.11`
+- [Unless the reflection factors are known to the lighting designer, the triplet](../records/50/50cc5b767f4f04c30432b6d22778d246c4ec6ba301031cee2c4474ee203ee49d.json) · `bnbc:2020:p08:chapter:1:clause:1.2.3.2`
+- [Use of common neutral for more than one circuit is prohibited](../records/22/229207542d089414ec16013effdc17928fe699282995698b4f486b041cb02a7d.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.3:marker:n:pdf-0054-line-0027`
+- [Ventilation of a substation](../records/b8/b8bc6b5b682dc5ade66ba23b36d961fcc344604bd32474da71360e709e88f675.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.6`
+- [Vertical service shaft for electrical risers](../records/08/0804198b03fbc0639a3608a739cdaec7d563106a2b4768a7a2f8085dfafbc9bc.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13.1`
+- [Voltage Ratings](../records/be/be78dd94f286202dbb0efda9d23f182c6e9c7257af58ba7b67178f8305efee97.json) · `bnbc:2020:p08:chapter:1:clause:1.1.4`
+- [Voltage scope](../records/95/95d78c5e4c381e5a7652d7ac57806f58ce2fc7040d9e80d2c79acb3c28fd8830.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.3:marker:a:pdf-0047-line-0020`
+- [Wall mounted bracket fan](../records/e5/e5d13a7955e9a7b7d9cf23c54aa8add0d1ff83f1fb6b75d561584f70ef83d59c.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.5:marker:b:pdf-0049-line-0028`
+- [When the brightness appropriate to an occupation has been determined, the](../records/9b/9b3636f975772454e0f8c052fb42c3fdd22f27664afea9f6d17c65facf4b7217.json) · `bnbc:2020:p08:chapter:1:clause:1.2.2.3`
+- [Where work takes place over the whole utilizable area of a room, the general](../records/0c/0cf1b086c1bbe467278a6575759f6da4b8ee905dbb41c37c548fd6d45ba7ad5e.json) · `bnbc:2020:p08:chapter:1:clause:1.2.2.2`
+- [Wiring inside suspended ceilings (false ceilings)](../records/91/91f70dcd0d2072c854b317021ca2fb4019450f85ef3c904feaf2c11ea463c3e7.json) · `bnbc:2020:p08:chapter:1:clause:1.3.6.3`
+- [Wiring of sub-distribution boards](../records/c2/c24b8d7221f366ffccc25efe29ad7d17e8710d5b79a0f8cb3fa2b3d8bcac432e.json) · `bnbc:2020:p08:chapter:1:clause:1.3.12.4`
+- [Wiring of sub-distribution boards 1.3.12.4(a)](../records/ed/ed238a09af2270114e1e573b92d1cc0bada63fd173c5868904b36cdda2941ee5.json) · `bnbc:2020:p08:chapter:1:clause:1.3.12.4:marker:a:pdf-0067-line-0007`
+- [Wiring of sub-distribution boards 1.3.12.4(b)](../records/dc/dcf8cbc3c30cfd2a60671debb5aa5ed6009d85c3eae64381f7112758022d68e4.json) · `bnbc:2020:p08:chapter:1:clause:1.3.12.4:marker:b:pdf-0067-line-0010`
+- [Wiring of sub-distribution boards 1.3.12.4(c)](../records/5a/5a6eb78db762d622f3ffff3fc57c039874f19f4a6b7a011a51964438f58f6e81.json) · `bnbc:2020:p08:chapter:1:clause:1.3.12.4:marker:c:pdf-0067-line-0013`
+- [Wiring System](../records/23/2395f910f33d4a64da9a4e28566e403ea48a30ee7b9b7a12fb9b53cf80627226.json) · `bnbc:2020:p07:chapter:3:clause:3.10.1`
+- [Wiring through cable tray](../records/f2/f2bc0dadd5a487440ada5a4334e790b4e72ddd6ca87e19df576c634ec7f2d212.json) · `bnbc:2020:p08:chapter:1:clause:1.3.6.4`
+- [Wooden Boards as Main Boards or Sub-Boards Containing Fused Cutouts](../records/4d/4dfdfd3f576d2e986056b9d115d386667c4ef17b4b650d978ae3f7991b320943.json) · `bnbc:2020:p08:chapter:1:clause:1.3.28`

@@ -1,0 +1,42 @@
+# bnbc-part-06
+
+- [Table 6.7.15](../records/3d/3dbfc4ca107f8b559d55e55c9f030e97f2490491488e3ccd22f03bd1a0bb3c5c.json) · `example:bnbc:2020:p06:MASONRY-SEISMIC-STRENGTHENING`
+- [Table 6.7.15 · suggested grid](../records/3b/3b917e6fccf0a79f5efeee6c4e2088f122b11fc16545554902157076f0ba663a.json) · `grids:bnbc:2020:p06:table:6.7.15:at:pdf-0573-line-0024-char-0000:unreviewed`
+- [Table 6.7.16](../records/3c/3c67a21bebd9897ab7dcfe6574ba0be838a0d06a716eaf667d3e0d41b6c2ed91.json) · `example:bnbc:2020:p06:MASONRY-SEISMIC-BAND-REINFORCEMENT`
+- [Table 6.7.16 · suggested grid](../records/9a/9a7255c1e8b25eb673bbef06f4e5aa27a5b55ed556b6c89d73a74ebbc034211d.json) · `grids:bnbc:2020:p06:table:6.7.16:at:pdf-0574-line-0028-char-0000:unreviewed`
+- [Table 6.7.17](../records/24/24e2f31ac9b972a5946c0929c429d3c6694e1906647fa3cdf6bccb3bbaaaf688.json) · `example:bnbc:2020:p06:MASONRY-VERTICAL-REINFORCEMENT`
+- [Table 6.7.18](../records/17/176b3c5532dd0177abf2ff12e3fb144eb8687e24dcf914efe0f61d77f8d69086.json) · `example:bnbc:2020:p06:HIGH-WIND-MASONRY-MINIMUM-THICKNESS`
+- [Table 6.7.18 · suggested grid](../records/6f/6f1fa337aac56c871116c99cebd25a58205f67c258f08b9ebb421a01cc9354ff.json) · `grids:bnbc:2020:p06:table:6.7.18:at:pdf-0579-line-0005-char-0000:unreviewed`
+- [Table 6.7.19](../records/8d/8de85f141e77f2d14f80e95a1923464c34508cf1656bfb7337b59ab173c67663.json) · `example:bnbc:2020:p06:MASONRY-GROUTING-LIMITS`
+- [Table 6.7.19 · suggested grid](../records/5c/5c5d12ff58c2813b01f1bbab9efef96010bc191abd3b448ba5f5b4c30bd9fd34.json) · `grids:bnbc:2020:p06:table:6.7.19:at:pdf-0583-line-0032-char-0000:unreviewed`
+- [Table 6.7.2](../records/f0/f0d9a0d67baeeeef9c2f69068234269d23e686939eb90b757f9ac9cca785e0c9.json) · `example:bnbc:2020:p06:MASONRY-FLEXURAL-TENSION`
+- [Table 6.7.20](../records/17/17e6a0d5c7d51597e0c4d4b704f590855fece3664e30301dcb14b834fca4a1aa.json) · `example:bnbc:2020:p06:CONFINED-MASONRY-VERSUS-RC-FRAME`
+- [Table 6.7.20 · suggested grid](../records/dc/dc0e3dd16ecb0d39cc1ec69f7824d631ac0bb5b9afd0751721baa9ab4829023f.json) · `grids:bnbc:2020:p06:table:6.7.20:at:pdf-0586-line-0019-char-0000:unreviewed`
+- [Table 6.7.3](../records/0a/0aedf272f09ee5999dc64e01c9ea0cf5eafa7aebe313f4d711a167aec1c5da36.json) · `example:bnbc:2020:p06:MASONRY-HEAD-JOINT-TENSION`
+- [Table 6.7.3 · suggested grid](../records/4f/4f52c37dbd10eed2e1de0a484c51fdc238da8e7ca4fd0f79b745cabb04920a77.json) · `grids:bnbc:2020:p06:table:6.7.3:at:pdf-0539-line-0017-char-0000:unreviewed`
+- [Table 6.7.4](../records/d7/d7c3c08fc6c536b69809d3de9da14245ff02f3363d8f424c83c70d480ebb07f6.json) · `example:bnbc:2020:p06:REINFORCED-MASONRY-SHEAR-STRESS`
+- [Table 6.7.4 · suggested grid](../records/b8/b8450608c058a4ed807148d5d62fd4e6c6f6224cb477695fe9838639e844a113.json) · `grids:bnbc:2020:p06:table:6.7.4:at:pdf-0540-line-0007-char-0000:unreviewed`
+- [Table 6.7.5](../records/91/910f55f2dc7cff6b6315244f133d0331ce9810d986bf97560b1f605573ddeff1.json) · `example:bnbc:2020:p06:MASONRY-ANCHOR-ALLOWABLE-SHEAR`
+- [Table 6.7.5 · suggested grid](../records/f8/f80b28d1a934ce7f19a3d13490fe2eb8347a0a742d38c3dad46bcebfa1effd79.json) · `grids:bnbc:2020:p06:table:6.7.5:at:pdf-0542-line-0026-char-0000:unreviewed`
+- [Table 6.7.6](../records/bb/bb66db44a8999db11fa92d2ab93dbc3a7934251fae77883e684061c0d67d8e0a.json) · `example:bnbc:2020:p06:MASONRY-ANCHOR-ALLOWABLE-TENSION-SUBSTRATE`
+- [Table 6.7.6 · suggested grid](../records/84/8432125450b66bcf03c086b94911bb881ed108b9db3f31ff983c728e0c50891d.json) · `grids:bnbc:2020:p06:table:6.7.6:at:pdf-0543-line-0002-char-0000:unreviewed`
+- [Table 6.7.7](../records/9e/9e6b1622b9cfc947e565333ba40431b83c772e9668e7310149ebc7fb644d63c5.json) · `example:bnbc:2020:p06:MASONRY-ANCHOR-ALLOWABLE-TENSION-STEEL`
+- [Table 6.7.7 · suggested grid](../records/10/109c1e9d1025a5d09b8240e6e9d70b1dfaafd60aafee656212346d119480a01c.json) · `grids:bnbc:2020:p06:table:6.7.7:at:pdf-0543-line-0021-char-0000:unreviewed`
+- [Table 6.7.8](../records/41/41add1ff330459039b4e09d1c0834242dfe296b2890593b478bcd4eb86d4cca8.json) · `example:bnbc:2020:p06:MASONRY-WALL-EFFECTIVE-LENGTH`
+- [Table 6.7.8 · suggested grid](../records/64/6442c270c622055ecad6f55924f5e58a0ff0eb51f956aaccb8e56ffa8e39ac11.json) · `grids:bnbc:2020:p06:table:6.7.8:at:pdf-0547-line-0002-char-0000:unreviewed`
+- [Table 6.7.9](../records/98/988dc6c9645168abeeeee6baa3ff7d0026c92720e40511cbb9f0859e7529c165.json) · `example:bnbc:2020:p06:MASONRY-STIFFENING-WALL-DIMENSIONS`
+- [Table 6.8.1](../records/f0/f08840756c7007eafffe1ac40542e22eb553c181e0dc5cfcef81be982140a996.json) · `example:bnbc:2020:p06:REINFORCEMENT-MINIMUM-BEND-DIAMETERS`
+- [Table 6.8.1 · suggested grid](../records/b0/b0cedfde04c73a7751af2d167eae03e2c257a4348492af884f81c2314fbb95d2.json) · `grids:bnbc:2020:p06:table:6.8.1:at:pdf-0599-line-0022-char-0000:unreviewed`
+- [Table 6.8.2](../records/90/9028064bf4434a6850c6571131eda327b38126e7da5a9c8da628524c5cf63ef2.json) · `example:bnbc:2020:p06:REINFORCEMENT-PLACEMENT-TOLERANCES`
+- [Table 6.8.2 · suggested grid](../records/39/394d5d1a9b34221f1eca598e7c0518e2910d656e2306b1bf10b1cc23fb3fb572.json) · `grids:bnbc:2020:p06:table:6.8.2:at:pdf-0600-line-0025-char-0000:unreviewed`
+- [Table 6.8.3](../records/31/3159620b87ab9e9a577e8b86f5b2b44dd740c77bbf9c93f292efa6a0da12479f.json) · `example:bnbc:2020:p06:CONCRETE-COVER-BY-EXPOSURE`
+- [Table 6.9.1](../records/3d/3de55a44f4e884be5beaa795f63d4c0e3edf821c26ea9cc5a5b0550a1fe7341e.json) · `example:bnbc:2020:p06:PRESTRESSING-STEEL-MODULUS`
+- [Table 6.9.10](../records/67/670b0862b4ee388478fbe49aa110a9f86a85cddffb4ea706cb215595b94bb8b4.json) · `example:bnbc:2020:p06:REINFORCING-STEEL-REFERENCE-STANDARDS`
+- [Table 6.9.11](../records/2c/2c0fcdf10712d1417271e88a32ea2176d868cedbf7fa48f39a00b83c233356c4.json) · `example:bnbc:2020:p06:PRESTRESSING-STEEL-REFERENCE-STANDARDS`
+- [Table 6.9.11 · suggested grid](../records/3c/3cbdd95cca6ef63002f876dbd331e8e0f1d9620cde76aa3c0a89744e2058f2d0.json) · `grids:bnbc:2020:p06:table:6.9.11:at:pdf-0702-line-0017-char-0000:unreviewed`
+- [Table 6.9.2](../records/45/453553c73d73e11942aa1748b2aa17553551924e80a11abc0af8c89fbb901e6f.json) · `example:bnbc:2020:p06:PRESTRESS-RELAXATION-AT-1000-HOURS`
+- [Table 6.9.2 · suggested grid](../records/18/1898c29af3f2e09778bb73a3e95bd4d4a9bb64b3debda0ca87c6d8b3a9557b78.json) · `grids:bnbc:2020:p06:table:6.9.2:at:pdf-0677-line-0007-char-0000:unreviewed`
+- [Table 6.9.3](../records/89/8929d9262ef1aa3874726e70256d7cf32fc3c5d7d2495467ce17a655971ebb27.json) · `example:bnbc:2020:p06:PRESTRESSED-CONCRETE-CREEP-COEFFICIENT`
+- [Table 6.9.4](../records/ea/ea57d85bc1b7c640f3b0bb971f11b05757d888ef98359a4622593321ea8a164d.json) · `example:bnbc:2020:p06:PRESTRESS-FRICTION-AND-WOBBLE-FALLBACKS`
+- [Table 6.9.5](../records/dd/dd3e8ec6adfc6be4859b762bd1a42382292455523d49b4f42ee5334c162ec1e6.json) · `example:bnbc:2020:p06:COLD-DRAWN-WIRE-MINIMA`
+- [Table 6.9.5 · suggested grid](../records/7d/7d6297d19a43bc0858d508e64c675c4e55f0767432c9aed026aba59098dabe73.json) · `grids:bnbc:2020:p06:table:6.9.5:at:pdf-0695-line-0014-char-0000:unreviewed`

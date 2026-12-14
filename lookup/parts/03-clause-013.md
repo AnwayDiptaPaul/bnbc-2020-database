@@ -1,0 +1,36 @@
+- [2.16.7.1 · Since the nature of use of this occupancy involves hazard, special](../records/e7/e7089f7021b1c897d4546e42441cbc3a98cba56e20b3655f673b389554d70f63.json) · PDF 86
+- [2.16.7.2 · Chimneys and vents and ventilation ducts shall be of noncombustible](../records/d8/d8c23be1532f0569379078ff4240ec3c8aaee4917e3789646eaa25343ab610e8.json) · PDF 86
+- [2.17 · Requirements For Occupancy M–Miscellaneous Buildings](../records/af/af5eec694b9aaa307d935826fe6d5347acea4717fbfbfec114342444142bde26.json) · PDF 87
+- [2.17.1 · General](../records/04/048f631377a1cee55d61971da7a86e81f6abbf76f777c803aed8f517a1e9f97e.json) · PDF 87
+- [2.17.2 · Location on Property](../records/f4/f445872bcf7a77c38686da5beddf2e5f79370d37239ca66600a86276aaf2e23f.json) · PDF 87
+- [2.17.3 · Access and Exit Facilities and Emergency Escapes](../records/df/df1206e9104178822ba0da78913ee3b1c98b06d5226d355c8c188bbbdb49263f.json) · PDF 87
+- [2.17.4 · Lighting, Ventilation and Sanitation](../records/44/4454c9e62ef4b3a6f6ce3cfaae7c8a7f6c68164b21c954f2f7519da47e343651.json) · PDF 87
+- [2.17.5 · Shaft and Exit Enclosures](../records/15/15b359cbd05832dac93db17f5be1d926afd3f046539b211576b564f44ba60eae.json) · PDF 87
+- [2.17.6 · Fire Detection, Alarm, Evacuation and Extinguishment System](../records/b6/b60807340349c882469582dc2868e2a8e06710b87d4e11e60ad761a7d14017c5.json) · PDF 87
+- [3.1 · General](../records/cd/cd6f58bb34e3c8f49d187891db0e5192e43dcbd2c075a87d2b540b81051f3b43.json) · PDF 131
+- [3.1.1 · Classification by Type of Construction](../records/f7/f78d34a19aaa2fe267d6d9b6ee075354375cbeeea18aa21d2e2edac24a9c1b3f.json) · PDF 131
+- [3.1.2 · Group I: Non-Combustible Construction](../records/54/5418787ad8782e2cb8203b5c152965a487f8d43c37080bb77200b680790ee3f9.json) · PDF 132
+- [3.1.2.1 · Construction Type I-A](../records/57/57569ac9a6c210d50aa2a9174f97c28638d6ecdcc479b240b76579c9b679cabd.json) · PDF 132
+- [3.1.2.2 · Construction Type I-B](../records/94/94afd40b8ba24fbf5875aa201455c3e12ec3db9441a1e514a749c8eeb05e2149.json) · PDF 132
+- [3.1.2.3 · Construction Type I-C](../records/c9/c954fa146ea497218941da8d49685d3558e679c3d14060121f3e874405f6d3d0.json) · PDF 132
+- [3.1.2.4 · Construction Type I-D](../records/55/55ea77cfab434910c3d68eaf1d429dc3ccfff2a3b48679f99387191aa47d0b45.json) · PDF 132
+- [3.1.2.5 · Construction Type I-E](../records/01/01c0ab8d15de02eb1877f011d26d160efd3348b10e8ecffed01ab759e81bd20e.json) · PDF 132
+- [3.1.3 · Group II: Combustible Construction](../records/99/9971330e7798275f27a5c97febdb706fe6f50a80d31fc55b65577bc45c26ea51.json) · PDF 132
+- [3.1.3.1 · Construction Type II-A](../records/6e/6eaced825dd4701fba362170c5d49b90a0fdfe1c9fb367df53cee1837dac3fd8.json) · PDF 133
+- [3.1.3.2 · Construction Type II-B](../records/61/61556bc6b47a36e160d4ffea87eea89b803256b9905881774d91cd1084bab9f3.json) · PDF 133
+- [3.1.3.3 · Construction Type II-C](../records/85/85da172b0962ce9c42215dc11494affab31640a0e854814a276dc40540c575d2.json) · PDF 138
+- [3.1.3.4 · Construction Type II-D](../records/53/53005e74c658305e45a1438d52b3f441a23433b2244b5b3c0ae7d4144b62e5f7.json) · PDF 138
+- [3.1.3.5 · Construction Type II-E](../records/5d/5d1bfb2c1f1a27409a9726f65df6f63cac5a5f90ce89ba20883f1c5a8b44cef4.json) · PDF 139
+- [3.1.4 · Separated Occupancy and Construction](../records/5c/5c18fc9297e329976926cc73551e669403714b6e3d0741292a28660b0202112e.json) · PDF 139
+- [3.1.4.1 · Restriction for mixed construction](../records/61/614721f96bba8b43f0fe74d1bb3e285d41e526c4fe5a52839c05a66643cc775d.json) · PDF 139
+- [3.1.5 · Fire Zones](../records/50/50dc955f9f8ba405c2162bb9ad831bdc3002aaaa97ee72d9a5a6866d25f276a8.json) · PDF 139
+- [3.1.5.1 · Fire Zone 1](../records/eb/eb9472fe9d6fa0d1eedd75b029a53a0fd4fafad870e629a2580e9652a67e5468.json) · PDF 139
+- [3.1.5.2 · Fire Zone 2](../records/be/bec36539c5f7060bb5ab39325c93ecdc43855391f01c1926fb7f9f0277c03f81.json) · PDF 140
+- [3.1.5.3 · Fire Zone 3](../records/e4/e45099834d4702eadc09d679bfdf6bb2156261008a89189cd72b88c2b7a960d8.json) · PDF 140
+- [3.1.5.4 · Change in Fire Zone Boundaries](../records/7b/7b97c4864e5caf8ebbb99f6d7daf4ae4a6c2056c5ce29c8548f434527426ef9c.json) · PDF 140
+- [3.1.5.5 · Buildings on overlapping fire zones](../records/73/73800cae771d72aad8780f627b7433ea84d1c29b0168e6d1e84b7e8564782104.json) · PDF 140
+- [3.1.5.6 · Restrictions on temporary constructions](../records/19/19d4bc62d69068612ef39807aa721ec157ee26a2e60d01a9649b2f1705a63979.json) · PDF 140
+- [3.1.6 · Permissible Types of Construction for Various Occupancies](../records/b0/b0bedfe31d5b9e04be48809cc2df43c1952f17205963c70d0f2ff06829d75bec.json) · PDF 140
+- [3.1.6.1 · New buildings](../records/00/003ad030b8bf3f7b304d8a718571bb1c229d0d6b3406adfe0446e1740029b97c.json) · PDF 140
+- [3.1.6.2 · Existing buildings](../records/42/424021da2fed92a51f86fee245f83c87d02063d662441336e4aafbf29b9f41f8.json) · PDF 140
+- [3.1.7 · Exterior Walls](../records/d8/d8072c3f4e5a4c5c69b3222288397e930c815a5b545d2595aa977e78d1520cf8.json) · PDF 141

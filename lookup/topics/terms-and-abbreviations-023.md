@@ -1,0 +1,42 @@
+# terms-and-abbreviations
+
+- [TERMINAL SLOW DOWN SWITCH](../records/75/756a50bb5efcf8c812d32116538347f6e7c029530584d543ab3f870088d1ea6c.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:terminal-slow-down-switch:pdf-0256-line-0020`
+- [TERMINAL STOPPING DEVICE FINAL](../records/af/affc255bf825888879605b1807badb61cca730178b534b7415cf9d5913c0adf0.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:terminal-stopping-device-final:pdf-0256-line-0028`
+- [TERMINAL STOPPING SWITCH NORMAL](../records/4b/4bbe31e7d301701efa713e6ed50eda10d0a86480cf1ed4928511320a86a43c0d.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:terminal-stopping-switch-normal:pdf-0256-line-0024`
+- [Terrace](../records/b2/b28b9201ac16015c15f599e423ba1a0f5503fc5bef11e88793ec33e624cca2fd.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:terrace:pdf-0012-line-0015`
+- [TESTED CONNECTION](../records/02/0222f76d6ca158aba0c0bf06f60086a6062507e73479e657d54579e0854f5866.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:tested-connection:pdf-0764-line-0024`
+- [THERMALLY CUT](../records/7a/7af017d3ed7b3561f60a26eb7c5ae1edd6e29e67d0c54bcf8da45cf6400b954f.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:thermally-cut:pdf-0764-line-0026`
+- [TIE PLATE](../records/75/75bbd96fd164fa3894a550b267299acf81c90d5e4ecf0177f72cbc8f55eba8df.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:tie-plate:pdf-0764-line-0027`
+- [TOE OF FILLET](../records/d4/d4bffc31f1824f4d20ec4d1c1ab093f3e1bae273f946e967d023f9fc4e6ef65e.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:toe-of-fillet:pdf-0764-line-0031`
+- [TOP CAR CLEARANCE](../records/bc/bcae9b8d0f5fb59c37e9ed6c0c024fc56eb27dd265928de99d08fedcc4e85be8.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:top-car-clearance:pdf-0256-line-0034`
+- [TOP COUNTERWEIGHT CLEARANCE](../records/12/12af14ca2322aa14cebe43712de713a0372e7884ce8440e530e3d42cc54cf2cb.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:top-counterweight-clearance:pdf-0257-line-0002`
+- [TORSIONAL BRACING](../records/12/12891d9dc60e644369f33cbaa25dcb5038776c964f3d88138e3d5107dfd30da5.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:torsional-bracing:pdf-0764-line-0033`
+- [TORSIONAL BUCKLING](../records/21/21806af2b3866cbcd4629c15a579a3eefbf40961386cd74fda39223583f5e26d.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:torsional-buckling:pdf-0764-line-0034`
+- [TORSIONAL YIELDING](../records/52/5287724a394818e5a73e3a46f5fdc7b87f014c5a9b2e925a48776668955deebb.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:torsional-yielding:pdf-0764-line-0036`
+- [TOTAL HEADROOM](../records/31/3103da6277142c58512fd4629bdd65e78155f1e07a29243560f9093321163886.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:total-headroom:pdf-0257-line-0006`
+- [TRANSVERSE REINFORCEMENT](../records/d9/d9086e6383bfa75fd7ed1219edb2a964b602ef339037de8ac5ac8e7b1f1bfdbd.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:transverse-reinforcement:pdf-0764-line-0037`
+- [TRANSVERSE STIFFENER](../records/b7/b72a843580e271eed188a8f7a0dfef41ed4f32f511f98a862d80b7b50eded3f5.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:transverse-stiffener:pdf-0765-line-0002`
+- [TRAVEL (LIFT)](../records/9c/9c16b917b65a5f9ba076ab483791f22fdaf9db24daf0aff11b46a4b5609ade9b.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:travel-lift:pdf-0257-line-0008`
+- [TUBING](../records/2b/2b6e3c1f2fb604d13a213a8f074092f958f6f0df370394ac8705e382dcc28da2.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:tubing:pdf-0765-line-0004`
+- [TURN-OF-NUT METHOD](../records/6c/6c46cae161842d504238c5ca509574418123885855e44f3d37a18d7e85310fd4.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:turn-of-nut-method:pdf-0765-line-0005`
+- [UBC · Uniform Building Code](../records/cd/cdea2cdbfae8924d9af76b9ef065dcc844d6a8d6b62a2c68e2e6a3e5c4363078.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:UBC`
+- [UNBRACED LENGTH](../records/08/087e452f74d06b558a352fa7bae998efe4c69508644d349fc8c06619e8224f7c.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:unbraced-length:pdf-0765-line-0009`
+- [UNEVEN LOAD DISTRIBUTION](../records/17/175117ea3ca813b808f45a8870d17777e2ab345f0c7f4a692319d55a8efedcb2.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:uneven-load-distribution:pdf-0765-line-0012`
+- [UNFRAMED END](../records/94/9428ef8f32df4b784f146d5579c90d4aa061f595747ccf6fe36539054207eda3.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:unframed-end:pdf-0765-line-0016`
+- [Unprotected](../records/8c/8c3eaac9ea37f4e4a141eb6475655f1300945ed35b502ed87f7262377958841d.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:unprotected:pdf-0012-line-0022`
+- [UNRESTRAINED CONSTRUCTION](../records/ff/ff7c3f6399f15b00ddd13dec80f7408804a77e4d0d3aba3944d56cecdf44c0f7.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:unrestrained-construction:pdf-0765-line-0018`
+- [UNSAFE BUILDING](../records/c2/c28a669b3a0fede3b267f0bef3c5089bee8daabae3aff0d47118127b711de5ac.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:unsafe-building`
+- [UNSTIFFENED ELEMENT](../records/9b/9bdb1df52fd4cead561a21ca2190bab2caad374b84d1d63c5bbad3f2264cefa3.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:unstiffened-element:pdf-0765-line-0022`
+- [V-BRACED FRAME](../records/6a/6ae08aabb596b5046d8fcb4d94a847cb32fe92c612320d9b20994da08bbbb540.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:v-braced-frame:pdf-0765-line-0025`
+- [VARIABLE LOAD](../records/90/90b0362d7cdee4496cf137a3cef01585d2097487c36fdb6eccf56f3a890addcd.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:variable-load:pdf-0765-line-0031`
+- [VENT](../records/cf/cf474624237edf2ba7c4e3599c8c99391ca7b0a604df215ed806b059ac5f9c33.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:vent:pdf-0257-line-0010`
+- [Ventilation Shaft, Natural](../records/4e/4eb06e9925e54ac35e6c79fb116bf071d263ad239630e24ba8566b6240a2fcdd.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:ventilation-shaft-natural:pdf-0012-line-0024`
+- [Verandah](../records/54/542383abc7a16e4d91b0a920bdd5c40bcf0ea9e76f40ebc903f5e0c21a7923a5.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:verandah:pdf-0012-line-0028`
+- [VERTICAL BRACING SYSTEM](../records/74/74f1098a4ca885c21d7826ce3aa8dae0bd51caa37f2558da41104b089792e2a2.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:vertical-bracing-system:pdf-0765-line-0032`
+- [VERTICAL LOAD-CARRYING FRAME](../records/0f/0fd7040468131efdd7d020375c7f1858d2372e3fbc51fd61e56b0f63f7e30348.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:vertical-load-carrying-frame:pdf-0054-line-0021`
+- [Walkup Building](../records/b8/b8da80035e21c6b350e5b061ae6a09dffea8ff656309596abdcde351b3b8aaaa.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:walkup-building:pdf-0012-line-0031`
+- [WEAK AXIS](../records/a3/a345df1185c68ff1ddf6485f3a269a0202e726425ce3f2f72cd85028ac3c120b.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:weak-axis:pdf-0765-line-0034`
+- [WEAK STOREY](../records/3b/3b9026e5ee28c185e97588546025728c9ecd83ba70ba4cdfa7d6095098aaa4b8.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:weak-storey:pdf-0054-line-0024`
+- [WEATHERING STEEL](../records/e5/e5d91752c197b195630a10700f3b6c39e8856b9e8af16a2cebc55393ff11412f.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:weathering-steel:pdf-0765-line-0035`
+- [WEB BUCKLING](../records/5d/5dc861e8bffd243d238740c1f218e771bf0865b10745ec6864ceb127e6162ee5.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:web-buckling:pdf-0765-line-0039`
+- [WEB COMPRESSION BUCKLING](../records/a9/a966a81215fdb1aa5fe526e06028deccfed1a22bb0c275ed183ebe2a2e386e41.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:web-compression-buckling:pdf-0766-line-0002`

@@ -1,0 +1,263 @@
+{
+  "bbox": [
+    447.71964,
+    351.31988,
+    486.07362,
+    361.87988
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 19,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.12:at:pdf-0787-line-0019",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.12",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.12",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 787,
+  "raw_line_sha256": "ef0348daaf4ecfa325c8ce621ab383a2deaecb7e0fdcb9aae71acd4ab9a71803",
+  "raw_page": "raw/part-06/page-0787.json",
+  "raw_page_sha256": "bb681ef5c3d63683f479eea5fdc39a95618ddb2fa9c25e948000ab344a7aa31a",
+  "raw_text": "(6.10.12)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        449.2795,
+        270.9416,
+        486.07083,
+        280.9016
+      ],
+      "line": 14,
+      "text": "(6.10.11)"
+    },
+    {
+      "bbox": [
+        197.99984,
+        282.5138,
+        244.93589,
+        293.5538
+      ],
+      "line": 15,
+      "text": "H(cid:11) = %(cid:1)(cid:10)"
+    },
+    {
+      "bbox": [
+        244.92042,
+        292.5416,
+        376.87169,
+        302.5016
+      ],
+      "line": 16,
+      "text": "(LRFD) (ASD)"
+    },
+    {
+      "bbox": [
+        197.99984,
+        303.9506,
+        350.48282,
+        314.5106
+      ],
+      "line": 17,
+      "text": "{(cid:12) =0.90 Ω(cid:12) =1.67"
+    },
+    {
+      "bbox": [
+        125.99491,
+        331.0706,
+        296.30492,
+        341.6306
+      ],
+      "line": 18,
+      "text": "(b) For tensile rupture in the net section:"
+    },
+    {
+      "bbox": [
+        447.71964,
+        351.31988,
+        486.07362,
+        361.87988
+      ],
+      "line": 19,
+      "text": "(6.10.12)"
+    },
+    {
+      "bbox": [
+        176.40013,
+        363.7538,
+        222.98912,
+        374.7938
+      ],
+      "line": 20,
+      "text": "H(cid:11) = (cid:24)(cid:1)(cid:7)"
+    },
+    {
+      "bbox": [
+        220.79937,
+        372.07988,
+        340.6355,
+        382.63988
+      ],
+      "line": 21,
+      "text": "(LRFD) (ASD)"
+    },
+    {
+      "bbox": [
+        173.9997,
+        384.3506,
+        314.48241,
+        394.9106
+      ],
+      "line": 22,
+      "text": "{(cid:12) =0.75 Ω(cid:12) =2.00"
+    },
+    {
+      "bbox": [
+        143.99974,
+        392.8616,
+        173.12599,
+        402.8216
+      ],
+      "line": 23,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        172.79991,
+        416.8334,
+        273.47302,
+        427.5416
+      ],
+      "line": 24,
+      "text": "= effective net area, mm2"
+    },
+    {
+      "bbox": [
+        161.99947,
+        428.9906,
+        172.46231,
+        439.5506
+      ],
+      "line": 25,
+      "text": "(cid:1)V"
+    },
+    {
+      "bbox": [
+        176.15916,
+        436.0334,
+        294.35327,
+        446.7416
+      ],
+      "line": 26,
+      "text": "= gross area of member, mm2"
+    },
+    {
+      "bbox": [
+        161.99922,
+        448.1906,
+        173.33736,
+        458.7506
+      ],
+      "line": 27,
+      "text": "(cid:1)X"
+    },
+    {
+      "bbox": [
+        178.07931,
+        457.4216,
+        457.20568,
+        467.3816
+      ],
+      "line": 28,
+      "text": "= specified minimum yield stress of the type of steel being used, MPa"
+    },
+    {
+      "bbox": [
+        168.47888,
+        470.0906,
+        172.70444,
+        477.6506
+      ],
+      "line": 29,
+      "text": "f"
+    },
+    {
+      "bbox": [
+        178.19908,
+        478.4216,
+        473.42038,
+        488.3816
+      ],
+      "line": 30,
+      "text": "= specified minimum tensile strength of the type of steel being used, MPa"
+    },
+    {
+      "bbox": [
+        168.47888,
+        491.0906,
+        172.81008,
+        498.6506
+      ],
+      "line": 31,
+      "text": "²"
+    },
+    {
+      "bbox": [
+        125.99775,
+        502.3015,
+        485.97743,
+        512.2616
+      ],
+      "line": 32,
+      "text": "When members without holes are fully connected by welds, the effective net area used in"
+    },
+    {
+      "bbox": [
+        125.99868,
+        519.5815,
+        485.96783,
+        529.5415
+      ],
+      "line": 33,
+      "text": "Eq.6.10.12 shall be as defined in Sec10.4.3. When holes are present in a member with"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0787-l0019-46c3c62c8342.png",
+    "pdf_page": 787,
+    "pixel_bbox": [
+      367,
+      981,
+      1506,
+      1134
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "16d5958112db4aaf4788f3cea98b715687c91780a774d49cfc889d7682110cd2",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    327.31988,
+    501.84,
+    377.87988
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.4.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

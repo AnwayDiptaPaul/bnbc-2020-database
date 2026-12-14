@@ -1,0 +1,1 @@
+- [For the purpose of analysis, the members of the frame shall be represented by](../../../records/4b/4b61b3f5c68752c8a9580be163255eee60dcd3599e4430357d5b031f2d807682.json) · PDF 1251

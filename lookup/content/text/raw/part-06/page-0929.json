@@ -1,0 +1,1309 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3977\n10.17 Design for Fatigue\nThis Section applies to members and connections subject to high cyclic loading within the\nelastic range of stresses of frequency and magnitude sufficient to initiate cracking and\nprogressive failure, which defines the limit state of fatigue.\n10.17.1 General\nThe provisions of this Section apply to stresses calculated on the basis of service loads.\nThe maximum permitted stress due to unfactored loads is .\n0.66 %\nStress range is defined as the magnitude of the change in stress due to the application or\nremoval of the service live load. In the case of a stress reversal, the stress range shall be\ncomputed as the numerical sum of maximum repeated tensile and compressive stresses or\nthe numerical sum of maximum shearing stresses of opposite direction at the point of\nprobable crack initiation.\nIn the case of complete-joint-penetration butt welds, the maximum design stress range\ncalculated by Eq. 6.10.276 applies only to welds with internal soundness meeting the\nacceptance requirements of Sec 6.12.2 or Sec 6.13.2 of AWS D1.1.\nNo evaluation of fatigue resistance is required if the live load stress range is less than the\nthreshold stress range, FTH. See Table 6.10.14.\nNo evaluation of fatigue resistance is required if the number of cycles of application of live\nload is less than 20,000.\nThe cyclic load resistance determined by the provisions of this Section is applicable to\nstructures with suitable corrosion protection or subject only to mildly corrosive\natmospheres, such as normal atmospheric conditions.\nThe cyclic load resistance determined by the provisions of this Section is applicable only\nto structures subject to temperatures not exceeding 150o C.\nThe engineer of record shall provide either complete details including weld sizes or shall\nspecify the planned cycle life and the maximum range of moments, shears and reactions\nfor the connections.\n10.17.2 Calculation of Maximum Stresses and Stress Ranges\nCalculated stresses shall be based upon elastic analysis. Stresses shall not be amplified by\nstress concentration factors for geometrical discontinuities.\nFor bolts and threaded rods subject to axial tension, the calculated stresses shall include\nthe effects of prying action, if any. In the case of axial stress combined with bending, the\nmaximum stresses, of each kind, shall be those determined for concurrent arrangements of\nthe applied load.\nFor members having symmetric cross sections, the fasteners and welds shall be arranged\nsymmetrically about the axis of the member, or the total stresses including those due to\neccentricity shall be included in the calculation of the stress range.\nBNBC 2020 Part VI Chapter 10",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.8929,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.8929,
+            83.8923
+          ],
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213977"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3977"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.5414,
+        240.94438,
+        107.5014
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            97.5414,
+            240.94438,
+            107.5014
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "10.17DesignforFatigue"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "10.17 Design for Fatigue"
+    },
+    {
+      "bbox": [
+        125.9999,
+        117.9417,
+        485.92489,
+        127.9017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            117.9417,
+            485.92489,
+            127.9017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ThisSectionappliestomembersandconnectionssubjecttohighcyclicloadingwithinthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "This Section applies to members and connections subject to high cyclic loading within the"
+    },
+    {
+      "bbox": [
+        125.9999,
+        129.4617,
+        485.86695,
+        139.4217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            129.4617,
+            485.86695,
+            139.4217
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "elasticrangeofstressesoffrequencyandmagnitudesufficienttoinitiatecrackingand"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "elastic range of stresses of frequency and magnitude sufficient to initiate cracking and"
+    },
+    {
+      "bbox": [
+        125.99491,
+        140.8617,
+        361.92727,
+        150.8217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99491,
+            140.8617,
+            361.92727,
+            150.8217
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "progressivefailure,whichdefinesthelimitstateoffatigue."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 54,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "progressive failure, which defines the limit state of fatigue."
+    },
+    {
+      "bbox": [
+        125.9999,
+        161.1417,
+        196.32582,
+        171.1017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            161.1417,
+            196.32582,
+            171.1017
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "10.17.1General"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "10.17.1 General"
+    },
+    {
+      "bbox": [
+        125.9999,
+        180.9417,
+        486.02925,
+        190.9017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            180.9417,
+            486.02925,
+            190.9017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "TheprovisionsofthisSectionapplytostressescalculatedonthebasisofserviceloads."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "The provisions of this Section apply to stresses calculated on the basis of service loads."
+    },
+    {
+      "bbox": [
+        125.9999,
+        193.7817,
+        389.6051,
+        203.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            193.7817,
+            389.6051,
+            203.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Themaximumpermittedstressduetounfactoredloadsis."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 48,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "The maximum permitted stress due to unfactored loads is ."
+    },
+    {
+      "bbox": [
+        357.7179,
+        205.1907,
+        386.61627,
+        215.7507
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            357.7179,
+            205.1907,
+            377.4809,
+            215.7507
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "0.66"
+        },
+        {
+          "bbox": [
+            381.83988,
+            206.3307,
+            386.61627,
+            213.8907
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "%"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 4,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "0.66 %"
+    },
+    {
+      "bbox": [
+        125.99291,
+        212.3816,
+        485.98865,
+        222.3417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99291,
+            212.3816,
+            485.98865,
+            222.3417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Stressrangeisdefinedasthemagnitudeofthechangeinstressduetotheapplicationor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "Stress range is defined as the magnitude of the change in stress due to the application or"
+    },
+    {
+      "bbox": [
+        125.99289,
+        223.9016,
+        486.01951,
+        233.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99289,
+            223.9016,
+            486.01951,
+            233.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "removaloftheserviceliveload.Inthecaseofastressreversal,thestressrangeshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "removal of the service live load. In the case of a stress reversal, the stress range shall be"
+    },
+    {
+      "bbox": [
+        125.99289,
+        235.4216,
+        486.10529,
+        245.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99289,
+            235.4216,
+            486.10529,
+            245.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "computedasthenumericalsumofmaximumrepeatedtensileandcompressivestressesor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "computed as the numerical sum of maximum repeated tensile and compressive stresses or"
+    },
+    {
+      "bbox": [
+        125.99289,
+        246.9416,
+        485.999,
+        256.9016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99289,
+            246.9416,
+            485.999,
+            256.9016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "thenumericalsumofmaximumshearingstressesofoppositedirectionatthepointof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "the numerical sum of maximum shearing stresses of opposite direction at the point of"
+    },
+    {
+      "bbox": [
+        125.9879,
+        258.3416,
+        226.18554,
+        268.3016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9879,
+            258.3416,
+            226.18554,
+            268.3016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "probablecrackinitiation."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "probable crack initiation."
+    },
+    {
+      "bbox": [
+        125.99289,
+        275.8616,
+        485.89262,
+        285.8216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99289,
+            275.8616,
+            485.89262,
+            285.8216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Inthecaseofcomplete-joint-penetrationbuttwelds,themaximumdesignstressrange"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "In the case of complete-joint-penetration butt welds, the maximum design stress range"
+    },
+    {
+      "bbox": [
+        125.99289,
+        287.3816,
+        486.01979,
+        297.3416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99289,
+            287.3816,
+            486.01979,
+            297.3416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "calculatedbyEq.6.10.276appliesonlytoweldswithinternalsoundnessmeetingthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "calculated by Eq. 6.10.276 applies only to welds with internal soundness meeting the"
+    },
+    {
+      "bbox": [
+        125.99289,
+        298.9016,
+        395.4967,
+        308.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99289,
+            298.9016,
+            395.4967,
+            308.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "acceptancerequirementsofSec6.12.2orSec6.13.2ofAWSD1.1."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 54,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "acceptance requirements of Sec 6.12.2 or Sec 6.13.2 of AWS D1.1."
+    },
+    {
+      "bbox": [
+        125.9879,
+        316.4216,
+        486.0279,
+        326.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9879,
+            316.4216,
+            486.0279,
+            326.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Noevaluationoffatigueresistanceisrequirediftheliveloadstressrangeislessthanthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "No evaluation of fatigue resistance is required if the live load stress range is less than the"
+    },
+    {
+      "bbox": [
+        125.99289,
+        327.9416,
+        318.93753,
+        337.9016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99289,
+            327.9416,
+            318.93753,
+            337.9016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "thresholdstressrange,FTH.SeeTable6.10.14."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "threshold stress range, FTH. See Table 6.10.14."
+    },
+    {
+      "bbox": [
+        125.9879,
+        346.9016,
+        486.02001,
+        356.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9879,
+            346.9016,
+            486.02001,
+            356.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Noevaluationoffatigueresistanceisrequiredifthenumberofcyclesofapplicationoflive"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 79,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "No evaluation of fatigue resistance is required if the number of cycles of application of live"
+    },
+    {
+      "bbox": [
+        125.99289,
+        359.9816,
+        222.21489,
+        369.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99289,
+            359.9816,
+            222.21489,
+            369.9416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "loadislessthan20,000."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "load is less than 20,000."
+    },
+    {
+      "bbox": [
+        125.99289,
+        378.9416,
+        485.99409,
+        388.9016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99289,
+            378.9416,
+            485.99409,
+            388.9016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ThecyclicloadresistancedeterminedbytheprovisionsofthisSectionisapplicableto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "The cyclic load resistance determined by the provisions of this Section is applicable to"
+    },
+    {
+      "bbox": [
+        125.99289,
+        391.9016,
+        486.02299,
+        401.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99289,
+            391.9016,
+            486.02299,
+            401.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "structureswithsuitablecorrosionprotectionorsubjectonlytomildlycorrosive"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "structures with suitable corrosion protection or subject only to mildly corrosive"
+    },
+    {
+      "bbox": [
+        125.99289,
+        404.9816,
+        338.85819,
+        414.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99289,
+            404.9816,
+            338.85819,
+            414.9416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "atmospheres,suchasnormalatmosphericconditions."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 46,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "atmospheres, such as normal atmospheric conditions."
+    },
+    {
+      "bbox": [
+        125.99289,
+        423.9416,
+        486.23097,
+        433.9016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99289,
+            423.9416,
+            486.23097,
+            433.9016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ThecyclicloadresistancedeterminedbytheprovisionsofthisSectionisapplicableonly"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "The cyclic load resistance determined by the provisions of this Section is applicable only"
+    },
+    {
+      "bbox": [
+        125.99289,
+        436.1534,
+        360.20476,
+        446.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99289,
+            436.9016,
+            346.16166,
+            446.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "tostructuressubjecttotemperaturesnotexceeding150"
+        },
+        {
+          "bbox": [
+            346.1997,
+            436.1534,
+            349.43354,
+            442.6334
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 6.48,
+          "text": "o"
+        },
+        {
+          "bbox": [
+            351.11933,
+            436.9016,
+            360.20476,
+            446.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "C."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 6.48
+        },
+        {
+          "characters": 50,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "to structures subject to temperatures not exceeding 150o C."
+    },
+    {
+      "bbox": [
+        125.99289,
+        455.9815,
+        485.94069,
+        465.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99289,
+            455.9815,
+            485.94069,
+            465.9416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Theengineerofrecordshallprovideeithercompletedetailsincludingweldsizesorshall"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "The engineer of record shall provide either complete details including weld sizes or shall"
+    },
+    {
+      "bbox": [
+        125.99345,
+        468.9415,
+        486.0595,
+        478.9015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99345,
+            468.9415,
+            486.0595,
+            478.9015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "specifytheplannedcyclelifeandthemaximumrangeofmoments,shearsandreactions"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "specify the planned cycle life and the maximum range of moments, shears and reactions"
+    },
+    {
+      "bbox": [
+        125.99345,
+        481.9015,
+        205.05138,
+        491.8615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99345,
+            481.9015,
+            205.05138,
+            491.8615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "fortheconnections."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "for the connections."
+    },
+    {
+      "bbox": [
+        125.99345,
+        502.1815,
+        385.71863,
+        512.1415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99345,
+            502.1815,
+            385.71863,
+            512.1415
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "10.17.2CalculationofMaximumStressesandStressRanges"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 50,
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "10.17.2 Calculation of Maximum Stresses and Stress Ranges"
+    },
+    {
+      "bbox": [
+        125.99345,
+        519.3415,
+        486.22446,
+        529.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99345,
+            519.3415,
+            486.22446,
+            529.3015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Calculatedstressesshallbebaseduponelasticanalysis.Stressesshallnotbeamplifiedby"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 79,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "Calculated stresses shall be based upon elastic analysis. Stresses shall not be amplified by"
+    },
+    {
+      "bbox": [
+        125.99345,
+        530.8615,
+        361.93598,
+        540.8215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99345,
+            530.8615,
+            361.93598,
+            540.8215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "stressconcentrationfactorsforgeometricaldiscontinuities."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "stress concentration factors for geometrical discontinuities."
+    },
+    {
+      "bbox": [
+        125.99345,
+        548.3815,
+        486.03784,
+        558.3415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99345,
+            548.3815,
+            486.03784,
+            558.3415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Forboltsandthreadedrodssubjecttoaxialtension,thecalculatedstressesshallinclude"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "For bolts and threaded rods subject to axial tension, the calculated stresses shall include"
+    },
+    {
+      "bbox": [
+        125.99345,
+        559.9015,
+        485.90401,
+        569.8615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99345,
+            559.9015,
+            485.90401,
+            569.8615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "theeffectsofpryingaction,ifany.Inthecaseofaxialstresscombinedwithbending,the"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "the effects of prying action, if any. In the case of axial stress combined with bending, the"
+    },
+    {
+      "bbox": [
+        125.99345,
+        571.4215,
+        486.0993,
+        581.3815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99345,
+            571.4215,
+            486.0993,
+            581.3815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "maximumstresses,ofeachkind,shallbethosedeterminedforconcurrentarrangementsof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "maximum stresses, of each kind, shall be those determined for concurrent arrangements of"
+    },
+    {
+      "bbox": [
+        125.99345,
+        582.9415,
+        192.45454,
+        592.9015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99345,
+            582.9415,
+            192.45454,
+            592.9015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "theappliedload."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "the applied load."
+    },
+    {
+      "bbox": [
+        125.99345,
+        600.3415,
+        485.96994,
+        610.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99345,
+            600.3415,
+            485.96994,
+            610.3015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Formembershavingsymmetriccrosssections,thefastenersandweldsshallbearranged"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "For members having symmetric cross sections, the fasteners and welds shall be arranged"
+    },
+    {
+      "bbox": [
+        125.99345,
+        611.8615,
+        485.98363,
+        621.8215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99345,
+            611.8615,
+            485.98363,
+            621.8215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "symmetricallyabouttheaxisofthemember,orthetotalstressesincludingthosedueto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "symmetrically about the axis of the member, or the total stresses including those due to"
+    },
+    {
+      "bbox": [
+        125.99345,
+        623.3815,
+        391.57266,
+        633.3415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99345,
+            623.3815,
+            391.57266,
+            633.3415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "eccentricityshallbeincludedinthecalculationofthestressrange."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "eccentricity shall be included in the calculation of the stress range."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 40,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 10"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 929,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3977  10.17 Design for Fatigue This Section applies to members and connections subject to high cyclic loading within the elastic range of stresses of frequency and magnitude sufficient to initiate cracking and progressive failure, which defines the limit state of fatigue. 10.17.1 General The provisions of this Section apply to stresses calculated on the basis of service loads. The maximum permitted stress due to unfactored loads is 0.66 %. Stress range is defined as the magnitude of the change in stress due to the application or removal of the service live load. In the case of a stress reversal, the stress range shall be computed as the numerical sum of maximum repeated tensile and compressive stresses or the numerical sum of maximum shearing stresses of opposite direction at the point of probable crack initiation. In the case of complete-joint-penetration butt welds, the maximum design stress range calculated by Eq. 6.10.276 applies only to welds with internal soundness meeting the acceptance requirements of Sec 6.12.2 or Sec 6.13.2 of AWS D1.1. No evaluation of fatigue resistance is required if the live load stress range is less than the threshold stress range, FTH.  See Table 6.10.14. No evaluation of fatigue resistance is required if the number of cycles of application of live load is less than 20,000. The cyclic load resistance determined by the provisions of this Section is applicable to structures with suitable corrosion protection or subject only to mildly corrosive atmospheres, such as normal atmospheric conditions. The cyclic load resistance determined by the provisions of this Section is applicable only to structures subject to temperatures not exceeding 150o C. The engineer of record shall provide either complete details including weld sizes or shall specify the planned cycle life and the maximum range of moments, shears and reactions for the connections. 10.17.2 Calculation of Maximum Stresses and Stress Ranges Calculated stresses shall be based upon elastic analysis. Stresses shall not be amplified by stress concentration factors for geometrical discontinuities. For bolts and threaded rods subject to axial tension, the calculated stresses shall include the effects of prying action, if any. In the case of axial stress combined with bending, the maximum stresses, of each kind, shall be those determined for concurrent arrangements of the applied load. For members having symmetric cross sections, the fasteners and welds shall be arranged symmetrically about the axis of the member, or the total stresses including those due to eccentricity shall be included in the calculation of the stress range. BNBC 2020Part VIChapter 10",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3977\n10.17 Design for Fatigue\nThis Section applies to members and connections subject to high cyclic loading within the\nelastic range of stresses of frequency and magnitude sufficient to initiate cracking and\nprogressive failure, which defines the limit state of fatigue.\n10.17.1 General\nThe provisions of this Section apply to stresses calculated on the basis of service loads.\nThe maximum permitted stress due to unfactored loads is .\n0.66 %\nStress range is defined as the magnitude of the change in stress due to the application or\nremoval of the service live load. In the case of a stress reversal, the stress range shall be\ncomputed as the numerical sum of maximum repeated tensile and compressive stresses or\nthe numerical sum of maximum shearing stresses of opposite direction at the point of\nprobable crack initiation.\nIn the case of complete-joint-penetration butt welds, the maximum design stress range\ncalculated by Eq. 6.10.276 applies only to welds with internal soundness meeting the\nacceptance requirements of Sec 6.12.2 or Sec 6.13.2 of AWS D1.1.\nNo evaluation of fatigue resistance is required if the live load stress range is less than the\nthreshold stress range, FTH. See Table 6.10.14.\nNo evaluation of fatigue resistance is required if the number of cycles of application of live\nload is less than 20,000.\nThe cyclic load resistance determined by the provisions of this Section is applicable to\nstructures with suitable corrosion protection or subject only to mildly corrosive\natmospheres, such as normal atmospheric conditions.\nThe cyclic load resistance determined by the provisions of this Section is applicable only\nto structures subject to temperatures not exceeding 150o C.\nThe engineer of record shall provide either complete details including weld sizes or shall\nspecify the planned cycle life and the maximum range of moments, shears and reactions\nfor the connections.\n10.17.2 Calculation of Maximum Stresses and Stress Ranges\nCalculated stresses shall be based upon elastic analysis. Stresses shall not be amplified by\nstress concentration factors for geometrical discontinuities.\nFor bolts and threaded rods subject to axial tension, the calculated stresses shall include\nthe effects of prying action, if any. In the case of axial stress combined with bending, the\nmaximum stresses, of each kind, shall be those determined for concurrent arrangements of\nthe applied load.\nFor members having symmetric cross sections, the fasteners and welds shall be arranged\nsymmetrically about the axis of the member, or the total stresses including those due to\neccentricity shall be included in the calculation of the stress range.\nBNBC 2020 Part VI Chapter 10",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

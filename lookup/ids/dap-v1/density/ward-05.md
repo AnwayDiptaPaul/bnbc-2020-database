@@ -1,0 +1,1 @@
+- [Area-based FAR · Gazipur City Corporation · 40 wards, first panel › Ward-05 · Ga](../../../records/37/37b1418732400774250f0ce77f4a5b929bc961457f94f2762885031af3533ece.json) · PDF 493

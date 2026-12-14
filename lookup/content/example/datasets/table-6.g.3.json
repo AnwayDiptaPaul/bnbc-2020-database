@@ -1,0 +1,39 @@
+{
+  "label": "Table 6.G.3",
+  "pdf_page": 1205,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/25/p1205.webp",
+  "columns": [
+    "interface",
+    "delta/phi′ min",
+    "delta/phi′ max"
+  ],
+  "rows": [
+    [
+      "smooth coated steel and sand",
+      0.5,
+      0.7
+    ],
+    [
+      "rough corrugated steel and sand",
+      0.7,
+      0.9
+    ],
+    [
+      "precast concrete and sand",
+      0.8,
+      1
+    ],
+    [
+      "cast-in-place concrete and sand",
+      1,
+      1
+    ],
+    [
+      "timber and sand",
+      0.8,
+      0.9
+    ]
+  ],
+  "verification": "Checked all five interface rows and the effective soil friction angle in each multiplier."
+}

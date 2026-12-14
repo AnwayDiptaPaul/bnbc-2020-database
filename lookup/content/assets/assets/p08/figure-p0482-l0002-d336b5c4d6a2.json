@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    145.19069,
+    577.7815,
+    466.84816,
+    587.7415
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p08:figure:8.O.3(c):at:pdf-0482-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "8.O.3(c)",
+  "official_reference_id": "bnbc:2020:p08:figure:8.O.3(c)",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": "c",
+  "part": 8,
+  "pdf_page": 482,
+  "raw_line_sha256": "34cf6553c59251f24c1e311372a5222c542eae1165ec3b57c4476272cd6a3597",
+  "raw_page": "raw/part-08/page-0482.json",
+  "raw_page_sha256": "3cae30b81a9044a03144ff3ae915a671746d415901fbda4fb8aff949193bccf5",
+  "raw_text": "Figure 8.O.3(c) Gravity water supply system with pressure–reducing valves",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p08/figure-p0482-l0002-d336b5c4d6a2.png",
+    "pdf_page": 482,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "b2d7ae3ce22432839c1a307d01280db0c440336cb28da1c2ee5ff3c41e6ca2d6",
+    "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p08",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p08:appendix:O:clause:O.10"
+  ],
+  "text_offset": 0
+}

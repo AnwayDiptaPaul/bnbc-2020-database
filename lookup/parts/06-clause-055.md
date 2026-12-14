@@ -1,0 +1,36 @@
+- [8.2.9.1 · Negative moment reinforcement in a continuous, restrained, or](../records/1a/1afd1d715e3718e38c4189874679331ad50c093353aee00c9347ba938f11a7f4.json) · PDF 614
+- [8.2.9.2 · Negative moment reinforcement shall have an embedment length into](../records/88/8806e0e242a74a7315a2da0c9c0452f539683b6ea46a7c4960bbe17336765a24.json) · PDF 614
+- [8.2.9.3 · At least one-third of the total tension reinforcement provided for](../records/0a/0a9eb031c7f7748b7c93dceade60bdee71fb3ff289ed4751fbd432f3abbad2f2.json) · PDF 614
+- [8.2.9.4 · At interior supports of deep flexural members, negative moment](../records/b7/b721970f762609bc4f4dc4a57b3cf97629172a61bcce003781053269f8a145d3.json) · PDF 614
+- [8.2.10 · Development of Shear Reinforcement](../records/94/946fdd29494c95c22ee52672ff1d12cc43d4c4c7a4f89645fd35c70e2fbd1ed5.json) · PDF 615
+- [8.2.10.1 · Shear reinforcement shall be carried as close to compression and](../records/4f/4ff2c1c4e5cdccf1e24fbefa3772c1bfcfb361acb27f00149ed8b70771d4dcd3.json) · PDF 615
+- [8.2.10.2 · The ends of single leg, simple U, or multiple U-stirrups shall be](../records/41/411b13ad13df48731daff3d70488f531a20679e3d5b3583cb669b68f0ec3f16b.json) · PDF 615
+- [8.2.10.3 · Each bend in the continuous portion of a simple U-stirrup or multiple](../records/16/161743f8530963c5c4a9e5aae2ca3b14299b88a172b1fccbc79b74a5ff3f22c0.json) · PDF 615
+- [8.2.10.4 · If extended into the region of tension, longitudinal bars bent to act as](../records/18/18a924de8611100ddd9843bcf42e1e49e3f3aac1be4a72f8dfb292c36e625043.json) · PDF 615
+- [8.2.10.5 · Pairs of U-stirrups or ties so placed as to form a closed unit shall be](../records/ab/ab258ef52c29cfb1790ac09f7cbe8f253bd59d8a248b19e4e239109a0f8b793c.json) · PDF 615
+- [8.2.11 · Development of Plain Bars](../records/6b/6bafe97a92c5f6346c6fe4699e7777e0cb6c2ef6874643f21844a0127d149afa.json) · PDF 616
+- [8.2.12 · Splices of Reinforcement - General](../records/e8/e87fc4bd555fe00487d0e2744111cfa41981f0694880dd7ba2e962824decf829.json) · PDF 616
+- [8.2.12.1 · Splices of reinforcement shall be made only as required or permitted](../records/37/3788b2042d07e4b918e3eb942f0f6f2855dc955cbe382587447cafc8cf193f45.json) · PDF 616
+- [8.2.12.2 · Lap splices](../records/ac/ac06a0d00b3b213ab99d475785a7c944fb1fb3587967bf2ce533c2de4f233186.json) · PDF 616
+- [8.2.12.3 · Welded splices and mechanical connections](../records/06/06d40a4fb8371d776c528a15ba31a90458bf06ba3197ed4960bed945d4fe3f90.json) · PDF 616
+- [8.2.13 · Splices of Deformed Bars and Deformed Wire in Tension](../records/b7/b7b944ce1c96349955b9f930695746395915c8d8542722f4beb4527511b3790d.json) · PDF 616
+- [8.2.13.1 · The minimum length of lap for tension splices shall be as required for](../records/f8/f88a85eb830aece9a3d302958deb5a21e753ee45941cd76226db357261e4e1fa.json) · PDF 616
+- [8.2.13.2 · Lap splices of deformed bars and deformed wire in tension shall be](../records/38/381619f43a48b3d8e5febea43e9bb50d85f037dff6718dc9da304076b906b194.json) · PDF 617
+- [8.2.13.3 · Where area of reinforcement provided is less than twice that required](../records/b0/b0eabe0fc9a0f5b5a93c0d86472dc9f260b9190859a269302fc6be38da477792.json) · PDF 617
+- [8.2.13.4 · Welded splices or mechanical connections not meeting the](../records/fa/fa113d110f0889fe7c59d70fcf086c455d738d87037f046c9458c9cc8717eed2.json) · PDF 617
+- [8.2.13.5 · When bars of different size are lap spliced in tension, splice length](../records/bf/bff7720ff82f09e4800af6ad4969243f90f0d4c1b2642e7534daed70a13b47df.json) · PDF 617
+- [8.2.13.6 · Splices in tension tie members shall be made with a full welded splice](../records/6f/6fd50d302a6b2b6dcc6db4b1e5cee762c7ad02ce35337aa17bb760d9e8e1261b.json) · PDF 617
+- [8.2.14 · Splices of Deformed Bars in Compression](../records/0a/0a087a530a53e95aa75db158b66bf53b976b710e9a0192d36d2fba91f179a804.json) · PDF 617
+- [8.2.14.1 · The minimum length of lap for compression splice shall be](../records/41/41f8c5da6d56dc2216984e81b56f7c5a02640e5d53ad8d5391bcd9313f174cc3.json) · PDF 617
+- [8.2.14.2 · When bars of different diameters are lap spliced in compression, the](../records/7b/7b57284c5e340fc8e138db39b078cb8f65a72763d3cf349edab27faa7373b295.json) · PDF 617
+- [8.2.14.3 · Welded splices or mechanical connections used in compression shall](../records/1b/1b26d844db9fd63a3900d914f597b42416233798b46656de6b9146be1f1bb17c.json) · PDF 618
+- [8.2.14.4 · End bearing splices](../records/7b/7ba6e96436edcab91f1c581d360ba812e7a39ef93a9bce39eacabc5b038d188e.json) · PDF 618
+- [8.2.15 · Special Splice Requirements for Columns](../records/ac/ac8265e7cba42d7ae6d6fa6e7ccee73f577d507dd43f15983079777f3fd28cd8.json) · PDF 618
+- [8.2.15.1 · Lap splices, butt welded splices, mechanical connections, or end-](../records/cb/cb1ce38058c02f3b8ec9a19480db94c206c035ddb01197f9c59c42f45fe27c45.json) · PDF 618
+- [8.2.15.2 · Lap splices in columns](../records/e3/e38a7ad6b733f6a9a3c663d56052952639019621524f8f7f20f55a59ae09af19.json) · PDF 618
+- [8.2.15.3 · Welded splices or mechanical connectors in columns: Welded splices](../records/d5/d58077b187f40b87788c5851240ad8d3ae41b6d9a94008f754239f120395a8b9.json) · PDF 619
+- [8.2.15.4 · End bearing splices in columns: End bearing splices complying with](../records/5f/5fed8a49f4267ada43f93fdf2dba03a01762e0e7e833fc70ca53407e63411aba.json) · PDF 619
+- [8.2.16 · Splices of Plain Bars](../records/04/04d9c1fd21b9c36a81699ef779acdd5fbd107aea40260dba4b6c5eda9f3c5e57.json) · PDF 619
+- [8.2.17 · Development of headed and mechanically anchored deformed bars in](../records/06/06d0fc023cda927cf9ce3acd94a9d854bcbe4e63947f80e313d568d3b4686ecd.json) · PDF 619
+- [8.2.17.1 · Development length for headed deformed bars in tension, ‡w(cid:5) shall be](../records/a8/a887f05da7825e50d82cc370ebf4470a18f538f042d769f4b9a1bdc214057d07.json) · PDF 619
+- [8.2.17.2 · For headed deformed bars, development length in tension ‡w(cid:5) shall be](../records/84/84adb064503f7799a621706dfd91b587d40d3c861aa44a51cfbd49f59cf98b67.json) · PDF 619

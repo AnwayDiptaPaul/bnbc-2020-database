@@ -1,0 +1,36 @@
+- [4.2.3.12 · Any vision panel in a car door shall be fire resisting and shall be of safety wi](../records/84/84d687f188c2f2366e36dff3c6628f4f28e05bdd8801b37592feb85313486e2a.json) · PDF 267
+- [4.2.3.13 · The lift car shall be provided with a self-leveling feature that will automatica](../records/bc/bc3fd50e94deb5ad63903b9f00b50f036c2571bb8ea6bb843d599e3fd1a60bc9.json) · PDF 267
+- [4.2.3.14 · Car operating panels shall be conveniently located on the side near the door so](../records/e2/e29200b8e0317bd6693fe5a27323ca5da1bf1290c37ea1bb9fcdd70c1d6c637d.json) · PDF 267
+- [4.2.3.15 · A suitable battery operated alarm system shall be installed inside the lift car ](../records/4a/4a086a6570a846955997ff60086e14e2119f5c301fcb2b8067d3acde83c86ce6.json) · PDF 267
+- [4.2.3.16 · A car position indicator shall be provided above the car operating panel or over](../records/cb/cb52cbb9f17f6a9f6dfd5a44165975b6c2278a5d94a8fadd37beac0e68e57090.json) · PDF 267
+- [4.2.3.17 · In addition, an audible signal shall preferably be installed which shall sound t](../records/10/10cb64baeca756fc0053c858089ad160d285a3dd5fa75e83e7ee7ddc9e20c617.json) · PDF 267
+- [4.2.3.18 · Each lift car shall be fitted with a light and the car shall be kept illuminated](../records/cc/ccf78b2202881e473aaab41b9e2f63d55ee43cd60ff50d759cdb22495780ac83.json) · PDF 267
+- [4.2.3.19 · In installations with more than two lifts in a bank, a telephone or other device](../records/e8/e84b68b5e481c4b1292066584952bf4d914746fc0febf23e8ac26ab21748268e.json) · PDF 267
+- [4.2.3.20 · Lift well and lift well enclosures](../records/95/95bf787ad3cf2668c388d6c09266db6f5eaf003d2b438df0a26dbdc9c55cf715.json) · PDF 268
+- [4.2.3.21 · The lift well shall not form part of the ventilation system of the building.](../records/98/9803f316fe75683f0921f60b68ede9ee537476af8265c2d3fe9dd524b8db2fa4.json) · PDF 268
+- [4.2.3.22 · In multi-story residential buildings, hotels and hospitals, lift well shall be](../records/9f/9f7f754efc82d6e1dd126873090e9f706f4957ea95a9443acefa89b85dda9d72.json) · PDF 268
+- [4.2.3.23 · Lift well shall not be located above any room, passage or thoroughfare.](../records/bb/bb65bffcb5922b8ca778475d91f1eafe0469664652194fb2cabe7e0a6361faae.json) · PDF 268
+- [4.2.3.24 · When there are three or fewer lift cars in a building, they may be located withi](../records/d2/d2bce313e1e82c017eda655d8b22cd5310b0d6d989a50c779438625f50ed7d3b.json) · PDF 268
+- [4.2.3.25 · The lift car and its counterweight shall travel in juxtaposition to each other.](../records/7e/7ec11bff0f4942146de03e6f39a3f03f63864203951717090a4da89a3db4132d.json) · PDF 268
+- [4.2.3.26 · Totally enclosed wells](../records/d4/d4dfc7bf0e13f6202111bbb3acbca6f5721c2a6b655591690e0c741078494484.json) · PDF 268
+- [4.2.3.27 · Open type wells](../records/7a/7a1dfb96c01bd3772f2eeea9c816cc7d71311835a1f3b46fe2bc6106b2fe43c7.json) · PDF 268
+- [4.2.3.28 · There shall be no opening in the lift well enclosure for access to the lift well](../records/4c/4c1270daebf6029c7e2c820b50abece55fa42d9351b973de9e29f86e00b7d5bb.json) · PDF 269
+- [4.2.3.29 · The inside surfaces of the lift well enclosures facing any car entrance shall](../records/68/68108afbaf3d4d158002972894414002d8ed9cec27fea1dd8cc6bc0e0a75faa2.json) · PDF 269
+- [4.2.3.30 · Sufficient clearance space shall be provided between the guides for the car and](../records/60/606ca7f5968377fbfaacfdf1727b360aafe387df0369d863576b5da2a7e67b4f.json) · PDF 269
+- [4.2.3.31 · Maximum clearance between the inner surface of well enclosure on the landing](../records/1e/1e83449359c72753cf485f9b5033fb0005759f280bfd8471c414f06aef17d377.json) · PDF 270
+- [4.2.3.32 · Each lift well serving more than two floors shall have vent(s) properly located ](../records/8b/8b2669ce7d86be5580068603ca6349f03823a10c994f34c68e93285c308dc307.json) · PDF 270
+- [4.2.3.33 · Bottom car clearance, passenger and service lift](../records/c8/c87c13fa0f7b97a5c867704a379fc3c9349a74aa18d2f35b9e33f5db24e2b3d8.json) · PDF 270
+- [4.2.3.34 · Top car clearance, passenger and service lift](../records/21/21be9dc071dcb8f2113d46394b969fb6702ff6fe37fb05fd213fb3621f567dad.json) · PDF 270
+- [4.2.3.35 · Bottom runby for cars and counterweights, passenger and service lift](../records/21/21c69f06f380e019a83f8016e347005cd81538667ffd2e1a95d0c13cf2750609.json) · PDF 271
+- [4.2.3.36 · Maximum bottom runby, passenger and service lift](../records/3f/3f4712fb836750faeb95591abc5f96e56ceb424b7d292af8a8f8412365e792ef.json) · PDF 272
+- [4.2.3.37 · Top Counterweight Clearances, passenger and service lift](../records/d8/d82f3d54411158f3737a26e6f93781626d618e21b7b7594ec9be18c653ad9f7b.json) · PDF 272
+- [4.2.3.38 · Top car clearance, Goods lift](../records/f5/f5de212a0f11343820d26f12c03fd571e8b8d311d6c38260f3cf1b2835d84dd8.json) · PDF 272
+- [4.2.3.39 · Bottom car clearance, goods lift](../records/0d/0d837de2bb1668c7c86405314caa71be183837f45220fb04248dc715e34ebd60.json) · PDF 272
+- [4.2.3.40 · Top counterweight clearance, goods lift](../records/e5/e5eb18a5c6fb9dfefd9ec529cc4faac9259bb8a8f6bf40f3895a7e09951bf6f5.json) · PDF 273
+- [4.2.3.41 · Runby for cars and counterweights, goods lift](../records/9f/9fe5d0d9b7154d0a8c48aa17ed89eee049a93f723d83a4f8c4f17080288ec42d.json) · PDF 273
+- [4.2.3.42 · Maximum bottom runby, goods lift](../records/bc/bc51312d760d8a97583e49049e7d05cc7e8c6c2af20ca6160065e303a802f91f.json) · PDF 273
+- [4.2.3.43 · Overhead Height](../records/58/585f022aba4034819469ad12a35f4801d020ba94cbb2b7b2e88e5ac5a4a836b5.json) · PDF 273
+- [4.2.3.44 · Lift well dimensions](../records/03/038d9d87ac05505bb27bbbd828ed8bc15d65aaeec11d160dcbb9783614d07527.json) · PDF 273
+- [4.2.4 · Landing Doors](../records/75/75dcd124028caa4679e5b0f234f6fdbc0e73879d4247d3b6e8eb9c6d781b1556.json) · PDF 273
+- [4.2.4.1 · Every landing, where there is access from the landing to the lift car, shall be](../records/32/32a379b2257ccbec2c9d9a78a70569935948084750f8a1301611babc79dd835d.json) · PDF 273
+- [4.2.4.2 · Where landing doors are manually operated and no indicators are provided,](../records/96/96d11de36094a8140301827f3c476891838dad47248abad42fe9f7d47aa30863.json) · PDF 273

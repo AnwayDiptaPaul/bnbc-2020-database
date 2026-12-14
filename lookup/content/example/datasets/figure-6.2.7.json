@@ -1,0 +1,133 @@
+{
+  "label": "Figure 6.2.7",
+  "pdf_page": 106,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/03/p0106.webp",
+  "columns": [
+    "rise divided by dome diameter f/D",
+    "Cp"
+  ],
+  "curves": [
+    [
+      "A",
+      "hD/D=0",
+      [
+        [
+          0.05,
+          0.15
+        ],
+        [
+          0.5,
+          0.8
+        ]
+      ]
+    ],
+    [
+      "A",
+      "hD/D=0.25",
+      [
+        [
+          0.05,
+          -1.4
+        ],
+        [
+          0.5,
+          0.8
+        ]
+      ]
+    ],
+    [
+      "A",
+      "hD/D≥1",
+      [
+        [
+          0.05,
+          -1.4
+        ],
+        [
+          0.1,
+          -1.7
+        ],
+        [
+          0.33,
+          -1.4
+        ],
+        [
+          0.5,
+          0.8
+        ]
+      ]
+    ],
+    [
+      "B",
+      "hD/D=0",
+      [
+        [
+          0.05,
+          -0.25
+        ],
+        [
+          0.5,
+          -1.2
+        ]
+      ]
+    ],
+    [
+      "B",
+      "hD/D≥0.5",
+      [
+        [
+          0.04,
+          -0.5
+        ],
+        [
+          0.1,
+          -0.8
+        ],
+        [
+          0.26,
+          -1.2
+        ],
+        [
+          0.5,
+          -1.5
+        ]
+      ]
+    ],
+    [
+      "C",
+      "hD/D=0",
+      [
+        [
+          0.05,
+          0
+        ],
+        [
+          0.5,
+          0
+        ]
+      ]
+    ],
+    [
+      "C",
+      "hD/D≥0.5",
+      [
+        [
+          0.04,
+          -0.5
+        ],
+        [
+          0.5,
+          -0.5
+        ]
+      ]
+    ]
+  ],
+  "notes": [
+    "Angle is zero at the springline and 90° at the crown. Plan marks A upwind, C downwind and the mid-dome B–B arc.",
+    "Case A interpolates between A, B and C along arcs parallel to wind. Case B holds coefficient A through θ≤25° and interpolates from 25° to B and from B to C.",
+    "Use pressure at hD+f. The coefficient is constant on arcs perpendicular to wind. Interpolation is permitted between labeled hD/D curves. For f/D<0.05 use Figure 6.2.6.",
+    "Check horizontal shear against the result obtained neglecting roof wind forces."
+  ],
+  "verification": "Checked each visible straight segment and all changes of slope, including the common starting knot of the two inclined A curves. Graphical knots are approximate."
+}

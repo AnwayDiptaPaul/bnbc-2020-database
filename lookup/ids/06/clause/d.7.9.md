@@ -1,0 +1,1 @@
+- [Cone Resistance q and Local Side Friction fc](../../../records/b9/b935600317774fa624f094c6e621e40e538810265b571013f79877bb122c4725.json) · PDF 1173

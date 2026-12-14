@@ -1,0 +1,66 @@
+{
+  "label": "Figure 6.2.24",
+  "pdf_page": 147,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/03/p0147.webp",
+  "map_axes": {
+    "longitude_east_tick_degrees": [
+      88,
+      90,
+      92
+    ],
+    "latitude_north_tick_degrees": [
+      22,
+      24,
+      26
+    ]
+  },
+  "scale_km": [
+    0,
+    37.5,
+    75,
+    150
+  ],
+  "zone_legend": [
+    [
+      "I",
+      "green",
+      0.12
+    ],
+    [
+      "II",
+      "yellow",
+      0.2
+    ],
+    [
+      "III",
+      "violet",
+      0.28
+    ],
+    [
+      "IV",
+      "pink",
+      0.36
+    ]
+  ],
+  "controls": [
+    [
+      "southwestern band around Khulna and Barisal",
+      "I"
+    ],
+    [
+      "central Dhaka band and northwest pocket",
+      "II"
+    ],
+    [
+      "Rangpur belt and separate eastern hill districts",
+      "III"
+    ],
+    [
+      "northeastern districts including Sylhet",
+      "IV"
+    ]
+  ],
+  "notes": "District boundaries and rivers are separate legend entries. The printed image supplies the zone polygons; Table 6.2.15 supplies listed town coefficients.",
+  "verification": "Matched every legend colour to the labeled map patches and to the four zone coefficients in neighboring Table 6.2.14. Checked the north arrow and map scale."
+}

@@ -1,0 +1,27 @@
+# mechanical-services-terms
+
+- [INTEGRATED PART LOAD VALUE (IPLV)](../records/f5/f58c82c8cf75d9f3940f32250a632ecc8890d3a58aceb0313fe77a71299322b7.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:integrated-part-load-value-iplv:pdf-0125-line-0020`
+- [MECHANICAL REFRIGERATION EQUIPMENT](../records/94/946fbd92bcf8468031f337ff7ecabe29514a6d1bfa45df85e55e8fb6f737164c.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:mechanical-refrigeration-equipment:pdf-0125-line-0032`
+- [NON-STANDARD PART LOAD VALUE (NPLV)](../records/e7/e74185e6c70e51f996aeda3f6156e827175a509f722cc4a872c5e838d3f6370a.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:non-standard-part-load-value-nplv:pdf-0125-line-0035`
+- [OVERALL HEAT TRANSFER COEFFICIENT (U)](../records/4c/4cf7c1125ed07d9443cea4da548a165edcea39c15f434253e34544b1a6d20499.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:overall-heat-transfer-coefficient-u:pdf-0125-line-0039`
+- [OZONE DEPLETION POTENTIAL (ODP)](../records/20/205e4f750e6d622952f97043e7256de32b808ecdb594c3cecb0fa201cb1d0e55.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:ozone-depletion-potential-odp:pdf-0126-line-0002`
+- [PACKAGED AIR CONDITIONER](../records/82/82aa1a4b9705b1d0836ee6c3df23a8dd3d288bbc971103612b166ee6f5cca0d5.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:packaged-air-conditioner:pdf-0126-line-0015`
+- [PLENUM](../records/fe/feee9cef926ae32f87b0b9606718f85be75e538ab5d65c1bfde03b7a07003085.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:plenum:pdf-0126-line-0027`
+- [POSITIVE VENTILATION](../records/8e/8ea82e8e364e16687b731d38b58b604bd538de4438663660549d2295085e35a7.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:positive-ventilation:pdf-0126-line-0029`
+- [PSYCHROMETRIC CHART](../records/30/30aaea8fc89dcb5e28890d2d97bb02bfce06e7ac15970838830e839738148dce.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:psychrometric-chart:pdf-0126-line-0035`
+- [PSYCHROMETRY](../records/1e/1e823b5df69ee7fb6c935c5a6c866a81fb04455edb2a5c617c977551148f8cae.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:psychrometry:pdf-0126-line-0031`
+- [REFRIGERANT](../records/18/1855bb42954885c5601266dba3b873972f7574ab73f6df437c561fd93b6b120f.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:refrigerant:pdf-0127-line-0002`
+- [REHEATING](../records/b7/b76a731b8ce7ba1976382f0d5c7e0c2e94fb71bc512dc330c00c342bb59e53e3.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:reheating:pdf-0127-line-0006`
+- [RETURN AIR GRILLE](../records/5e/5e571e87f6e784033095f556a1eeec1ac7695fc54582658b9545ef1301d3340d.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:return-air-grille:pdf-0127-line-0009`
+- [ROOM AIR-CONDITIONER](../records/90/9075ffb002e56f82d24bc8ef1720fd86d5e8ca9c9d0bdf7e136fb581c8199e5b.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:room-air-conditioner:pdf-0127-line-0012`
+- [SHADE FACTOR](../records/48/481d92eab4c6790d6883571875af639b93ba840815c1937b3350f0d8e9cce59f.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:shade-factor:pdf-0127-line-0020`
+- [SPLIT AIR CONDITIONER](../records/f9/f915abc557efced889d0074d4b0c6d9e721b66be74fe52d62e7759e3cb1661f8.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:split-air-conditioner:pdf-0127-line-0025`
+- [SUPPLY AIR](../records/26/2629ac982b099988636712323c67eea240c843251761b76348108eaf5b53ab61.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:supply-air:pdf-0127-line-0022`
+- [SUPPLY AIR DIFFUSERS/ GRILLES](../records/fe/fe31384d750a0c7f169f1137b6813517169f907d0bfeeaf765d28fedc64e5c82.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:supply-air-diffusers-grilles:pdf-0127-line-0032`
+- [TEMPERATURE, DRY BULB](../records/af/afc03d6ca5d7dc5a5048fe3fb742ac5f47d82426c8fb451c6e13bce137d92479.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:temperature-dry-bulb:pdf-0127-line-0035`
+- [TEMPERATURE, WET BULB](../records/03/032999832b55259800b518b6b0c1d8ad652863d4fb69e9a5c5a34900c9b82c9b.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:temperature-wet-bulb:pdf-0127-line-0037`
+- [THERMAL ENERGY STORAGE](../records/31/31236aee3f4bab3fe5d3233c7317f014c66bc633c8d1572801faefbd7a0ee1f6.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:thermal-energy-storage:pdf-0128-line-0006`
+- [THERMAL TRANSMIT-TANCE](../records/3a/3aff715d1bc80f4feed2d680493c8f540b60be376e6bf0f0982fff9042f9b968.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:thermal-transmit-tance:pdf-0128-line-0002`
+- [VARIABLE REFRIGERANT FLOW (VRF) SYSTEM](../records/a5/a5648f326946fd433dcb72752eb86a4f24ca2549b177ad7ad3680e775bcc44ad.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:variable-refrigerant-flow-vrf-system:pdf-0128-line-0010`
+- [VENTILATION](../records/69/69a1aa550aeba5ca8fcecadf909932c5cb3467b554f48e64de03b5ecfbd29d30.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:ventilation:pdf-0128-line-0024`
+- [WATER CONDITIONING](../records/06/0687d7806717db210839a0e3036530b3207ed7c53f44a3306a7234945f1cc5da.json) · `bnbc:2020:p08:chapter:2:clause:2.4:definition:water-conditioning:pdf-0128-line-0027`

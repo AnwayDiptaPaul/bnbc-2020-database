@@ -1,0 +1,1 @@
+- [Shear](../../../records/9a/9a5bcd5dbe841f50e78698c8b77b33792a65663973d0ca1527fdf06e964e4fd5.json) · PDF 1252

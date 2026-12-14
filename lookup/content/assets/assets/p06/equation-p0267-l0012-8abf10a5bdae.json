@@ -1,0 +1,313 @@
+{
+  "bbox": [
+    221.63979,
+    223.94278,
+    450.13937,
+    234.46178
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 12,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.3.6:at:pdf-0267-line-0012",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.3.6",
+  "official_reference_id": "bnbc:2020:p06:equation:6.3.6",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 267,
+  "raw_line_sha256": "8d236f96f08da33b0044adb7d68ddf58edd261375f302f4690b9a04603468c09",
+  "raw_page": "raw/part-06/page-0267.json",
+  "raw_page_sha256": "16028c22f4ad1f8d13e7a8762bb3f25c6d858083badfedc2ca247174917e45b5",
+  "raw_text": "+ (6.3.6)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        124.22289,
+        485.98142,
+        134.74189
+      ],
+      "line": 4,
+      "text": "liquefaction or whatever level of shear strain amplitude is deemed intolerable in"
+    },
+    {
+      "bbox": [
+        125.9999,
+        137.18289,
+        485.98528,
+        147.70189
+      ],
+      "line": 5,
+      "text": "design. Usually, the occurrence of 5% double amplitude (DA) axial strain is adopted"
+    },
+    {
+      "bbox": [
+        125.9999,
+        150.14289,
+        485.99713,
+        160.66189
+      ],
+      "line": 6,
+      "text": "to define the cyclic strength consistent with 100% porewater pressure build-up. The"
+    },
+    {
+      "bbox": [
+        125.9999,
+        163.22289,
+        486.11761,
+        173.74189
+      ],
+      "line": 7,
+      "text": "corresponding strength (CRR) can be obtained by several procedures. Thus, the"
+    },
+    {
+      "bbox": [
+        125.9999,
+        176.1507,
+        485.86455,
+        186.7107
+      ],
+      "line": 8,
+      "text": "liquefaction potential of a sand deposit is evaluated in terms of factor of safety F ,"
+    },
+    {
+      "bbox": [
+        478.07967,
+        179.97831,
+        481.91267,
+        186.88531
+      ],
+      "line": 9,
+      "text": "L"
+    },
+    {
+      "bbox": [
+        125.99386,
+        189.14279,
+        486.11066,
+        199.66179
+      ],
+      "line": 10,
+      "text": "defined as in Eq. 6.3.6. The externally applied cyclic stress ratio (CSR) can be"
+    },
+    {
+      "bbox": [
+        125.99386,
+        202.22279,
+        340.18636,
+        212.74179
+      ],
+      "line": 11,
+      "text": "evaluated using Equations 6.3.7a, 6.3.7b and 6.3.8."
+    },
+    {
+      "bbox": [
+        221.63979,
+        223.94278,
+        450.13937,
+        234.46178
+      ],
+      "line": 12,
+      "text": "+ (6.3.6)"
+    },
+    {
+      "bbox": [
+        226.20011,
+        230.28452,
+        236.07784,
+        237.84452
+      ],
+      "line": 13,
+      "text": "SS"
+    },
+    {
+      "bbox": [
+        197.99979,
+        237.29876,
+        230.73331,
+        248.80052
+      ],
+      "line": 14,
+      "text": "&B 5 +(cid:15)"
+    },
+    {
+      "bbox": [
+        230.76042,
+        241.80452,
+        235.71791,
+        249.36452
+      ],
+      "line": 15,
+      "text": "S"
+    },
+    {
+      "bbox": [
+        125.99883,
+        245.18278,
+        486.12159,
+        255.70178
+      ],
+      "line": 16,
+      "text": "If the factor of safety is < 1, liquefaction is said to take place. Otherwise,"
+    },
+    {
+      "bbox": [
+        125.9999,
+        258.14279,
+        486.10484,
+        270.04052
+      ],
+      "line": 17,
+      "text": "liquefaction does not oc&cuBr. The factor of safety obtained in this way is generally"
+    },
+    {
+      "bbox": [
+        125.9999,
+        271.22279,
+        485.98869,
+        281.74179
+      ],
+      "line": 18,
+      "text": "used to identify the depth to which liquefaction is expected to occur in a future"
+    },
+    {
+      "bbox": [
+        125.9999,
+        284.18279,
+        486.11304,
+        294.70179
+      ],
+      "line": 19,
+      "text": "earthquake. This information is necessary if countermeasure is to be taken in an in"
+    },
+    {
+      "bbox": [
+        125.9999,
+        297.14279,
+        214.20093,
+        307.66179
+      ],
+      "line": 20,
+      "text": "situ deposit of sands."
+    },
+    {
+      "bbox": [
+        125.9999,
+        316.22279,
+        486.11731,
+        326.74179
+      ],
+      "line": 21,
+      "text": "The cyclic shear stress induced at any point in level ground during an earthquake due"
+    },
+    {
+      "bbox": [
+        125.9999,
+        329.18279,
+        486.01329,
+        339.70179
+      ],
+      "line": 22,
+      "text": "to the upward propagation of shear waves can be assessed by means of a simple"
+    },
+    {
+      "bbox": [
+        125.99491,
+        342.1106,
+        486.09759,
+        352.6706
+      ],
+      "line": 23,
+      "text": "procedure proposed. If a soil column to a depth z is assumed to move horizontally"
+    },
+    {
+      "bbox": [
+        125.99691,
+        355.22278,
+        486.00736,
+        365.74178
+      ],
+      "line": 24,
+      "text": "and if the peak horizontal acceleration on the ground surface is , the maximum"
+    },
+    {
+      "bbox": [
+        125.99463,
+        368.18278,
+        419.05941,
+        380.08052
+      ],
+      "line": 25,
+      "text": "shear stress acting at the bottom of the soil column is given L b\\y' (cid:27)"
+    },
+    {
+      "bbox": [
+        176.75703,
+        376.18676,
+        181.58432,
+        386.74676
+      ],
+      "line": 26,
+      "text": "E"
+    },
+    {
+      "bbox": [
+        181.56035,
+        382.92452,
+        197.78004,
+        390.48452
+      ],
+      "line": 27,
+      "text": "\\'(cid:27)"
+    },
+    {
+      "bbox": [
+        417.36148,
+        391.94279,
+        450.13834,
+        402.46179
+      ],
+      "line": 28,
+      "text": "(6.3.7a)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0267-l0012-8abf10a5bdae.png",
+    "pdf_page": 267,
+    "pixel_bbox": [
+      367,
+      599,
+      1506,
+      752
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "b58f363051822f8d4d380ab345a6f27e1060f3e0f92e90af10357e8cde0d8943",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    199.94278,
+    501.84,
+    250.46178
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:3:clause:3.9.5"
+  ],
+  "transcription_status": "not_transcribed"
+}

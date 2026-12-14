@@ -1,0 +1,1 @@
+- [In a three-dimensional strut-and-tie model, the area of each face of a nodal zon](../../../records/bf/bf699f33683fa1be6843bc8302f5dbd0948138d9ab7c134ff9b9e3d686cdff80.json) · PDF 1228

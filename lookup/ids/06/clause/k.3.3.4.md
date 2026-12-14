@@ -1,0 +1,1 @@
+- [Anchors shall be designed to be governed by the steel strength of a ductile stee](../../../records/76/7639278270f022f8ead05a85f786c44cb868f2b4d9a633f4da62d23173fc6fb2.json) · PDF 1266

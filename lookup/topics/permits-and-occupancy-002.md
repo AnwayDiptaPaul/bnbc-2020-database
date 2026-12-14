@@ -1,0 +1,42 @@
+# permits-and-occupancy
+
+- [A column in a structure shall be permitted to be assumed as nonsway if](../records/64/64a3093cc91664eaec7abe7c6b90e96a72ec4940a6f140861d6304d367b34dcc.json) · `bnbc:2020:p06:chapter:6:clause:6.3.10.5.1`
+- [A permit to demolish a building shall not be issued until a clearance is obtained](../records/e3/e3277dbc90f13955c0cec3ea6bae8400d4b11dcac621eb7fa3f66a1c6485361c.json) · `bnbc:2020:p09:chapter:1:clause:1.2.6.3`
+- [A story within a structure is permitted to be assumed as nonsway, if:](../records/1d/1d10573e09e78074754e827ad42cc34809a6e80bda27ced423f5a3903a49e239.json) · `bnbc:2020:p06:chapter:6:clause:6.3.10.5.2`
+- [Addition to or alteration or changes of use of a building shall not be permitted if](../records/2f/2f6069428e2d05ade13e45f3d4887a22ff339f17e990bcb8e4935f3a12a7b786.json) · `bnbc:2020:p09:chapter:2:clause:2.1.3.1`
+- [All concrete floor finishes shall be permitted to be considered as part](../records/b7/b7086160d8ceec7a5fc2ab75a89e9139bb530ae0cc5f69e2224c1532116b2ee5.json) · `bnbc:2020:p06:chapter:6:clause:6.1.15.2`
+- [Alternatively, it shall be permitted to calculate  as](../records/4a/4adfe95c63de89f338bad4b3f9380fd0ba712bbe27df94676025358200e86310.json) · `bnbc:2020:p06:chapter:6:clause:6.3.10.7.4`
+- [Analysis of each equivalent frame in its entirety shall be permitted.](../records/50/50ed68030767954d7d5689d0ddfb54e50f5e32365a731d4513f3ca1d1a119999.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.2.5`
+- [Application For Permit](../records/eb/eb19b74298a4bbc8b5bd1ce948ec5852c51ba02db78cd77bd075fc3a3e00d644.json) · `bnbc:2020:p02:chapter:3:clause:3.4`
+- [Application for permit for any work under the provisions of this Code shall be](../records/6b/6bf43c3fbc5246d022ea0dbf30714583e596a925ffedd1366a49f1e18fa45a98.json) · `bnbc:2020:p02:chapter:3:clause:3.4.2`
+- [Approximate methods of analysis shall be permitted where it can be](../records/bb/bba6f1b2b410a784327d06202d937a44a07f9ad410bec7479b4e532ed60ec8ed.json) · `bnbc:2020:p06:chapter:6:clause:6.9.2.5`
+- [Arrangement of live load shall be permitted to be assumed to be](../records/d8/d823a021c2b6542425c93e8819c38725439c89e24890ca1190b7e05b7e877424.json) · `bnbc:2020:p06:chapter:6:clause:6.1.12.2`
+- [As an alternative to Sec 6.12.5.3, horizontal shear shall be permitted](../records/e9/e97d6e3f3cffbb26d6c79afb09a5f1ad6f882a2a12b2f40a164a42c909d9ab39.json) · `bnbc:2020:p06:chapter:6:clause:6.12.5.4`
+- [Authorities having jurisdiction shall permit the built area and building height for](../records/c1/c12cd06ac5f949f26993aa600a2bac8cf160f4e9071d1e4fd3eccfaa4c079f4b.json) · `bnbc:2020:p03:chapter:1:clause:1.9.1`
+- [Bent bars shall be permitted only when depth-span ratio permits use of](../records/52/52085360c91a7a2eca58c1fe0b615074e51c8b5d8dcfb3019fe200f5164aab3f.json) · `bnbc:2020:p06:chapter:6:clause:6.5.3.8.3`
+- [Conduits, pipes and sleeves shall be permitted to be considered as](../records/af/af933d059ca75f883b33e8b87ac4e528fbe4cb8466274c33ea8aa55f9a776490.json) · `bnbc:2020:p06:chapter:5:clause:5.16.3.6`
+- [Constitution of Building Permit Committees](../records/d3/d3eb25af7292b9cb1fc2afb16ff40f0c3612047bda2c279ecacb50b93bfad258.json) · `bnbc:2020:p02:chapter:3:clause:3.3`
+- [Curved stairs or circular stairs shall be permitted as a component of means of](../records/e7/e76475a33ad5012f38e0db6779492eeed610804f02e6385e352096b1c2775e3b.json) · `bnbc:2020:p04:chapter:3:clause:3.10.7.2`
+- [Design on the basis of moments at faces of support shall be permitted](../records/68/688a96dde2df8e8ca70151e16e8f0fe89c0fac07eccb376a31110e8e9623b103.json) · `bnbc:2020:p06:chapter:6:clause:6.1.6.3`
+- [Experimental or numerical analysis procedures shall be permitted](../records/c5/c543fea6443c8a58a2f278d9e2d9d9c69009f5be822f20b349237efa75e32a2d.json) · `bnbc:2020:p06:chapter:6:clause:6.9.2.4`
+- [Extended and anchored shear reinforcement shall be permitted to](../records/4c/4c447502898dc1dad1d67a8d410b5ebe7078906ba9e9210e89f27ad7ce2b28bc.json) · `bnbc:2020:p06:chapter:6:clause:6.12.4.3`
+- [For Air-conditioned buildings with external shading, permitted SGHC limit may](../records/ef/ef99193795e077f3bece9fc994ccc1ddab215f96233df91ce49389911edd8d27.json) · `bnbc:2020:p03:chapter:4:clause:4.4.1.3`
+- [For approved row type residential, mercantile or office as may be permitted by](../records/36/36362d5193d8ae60f37cbd1f4a337e608a99137391e323d458cdcbca38f1b905.json) · `bnbc:2020:p03:chapter:1:clause:1.8.9.2`
+- [For f′ not exceeding 40 MPa, the requirement of Sec I.3.3 shall be permitted to](../records/37/375189b1fd52cc33831b2313583d66951c90d9eb6560716dd8d6232bdb9f62e0.json) · `bnbc:2020:p06:appendix:I:clause:I.3.3.1`
+- [For joist construction, ’(cid:2) shall be permitted to be 10 percent more than](../records/d8/d8ef9ca675189f02c98cadad7b42f42e0af5cd1ec1fa5cebc5fa953b7724d42c.json) · `bnbc:2020:p06:chapter:6:clause:6.1.14.8`
+- [For members subject to axial compression, it shall be permitted to](../records/a7/a72d632d7e799608655484ddafff790b502a95e2d9b1a32774f76617b75b5a55.json) · `bnbc:2020:p06:chapter:6:clause:6.4.2.2.2`
+- [For Occupancy in which unlimited FAR is permitted, the minimum open](../records/7d/7d3ed070e5c56c20067dd5998b1eb50491f2800dffbccb1b39d850d6c8fa3e8d.json) · `bnbc:2020:p03:chapter:1:clause:1.9.3.2`
+- [Forces shall be permitted to be transferred between members by](../records/c2/c2d210d04ed4696e4c56179165377bd1d2f72f708a4149be14a1d1ff9aee17b5.json) · `bnbc:2020:p06:chapter:6:clause:6.10.6.1`
+- [Frame analysis by approximate methods shall be permitted for](../records/b8/b8767700f744b00bc77dc4ae06447bcc795c321ebe8fdc6295cb8fa9733dc167.json) · `bnbc:2020:p06:chapter:6:clause:6.1.4.2:at:pdf-0423-line-0041`
+- [If , then full strength in tension shall be permitted: .](../records/b4/b4990dc82a798c230537153173e003f0c8d0930ccf00571196127008e288b09c.json) · `bnbc:2020:p06:appendix:K:clause:K.7.1`
+- [If , then full strength in tension shall be permitted: .](../records/ce/cecf79c4a26b8e5dacaeabeb461abd2b10628b54ed984e6c3bccd7c2424c3e0e.json) · `bnbc:2020:p06:appendix:K:clause:K.7.2`
+- [Inelastic analyses shall be permitted to be used where it can be shown](../records/6c/6c524698d01cbd69dbd57fc7fb30ba7b02b468d655208b3c3d3e6f2fd9aad0b9.json) · `bnbc:2020:p06:chapter:6:clause:6.9.2.2`
+- [It shall be permitted to analyze solid or ribbed slabs built integrally with](../records/79/79bb3b98d767a076332430dddae920b91f668f63e22669859139a8edf21e3a7d.json) · `bnbc:2020:p06:chapter:6:clause:6.1.6.4`
+- [It shall be permitted to assume far ends of columns built integrally](../records/e2/e2ba1d1dfa0dc3bb79641a40756d40aea2c4f9aeee1fdb4e7e39254a32dbe7d1.json) · `bnbc:2020:p06:chapter:6:clause:6.1.11.3`
+- [It shall be permitted to decrease factored moments calculated by elastic](../records/47/476d2cfebdc27a1115ee71f60178ece6bcadb0b95bccdc4d9ed05e304f968396.json) · `bnbc:2020:p06:chapter:6:clause:6.1.5.1`
+- [It shall be permitted to evaluate the pullout strength in tension for single cast-in](../records/10/106f84ef46d4c46527a715aa10f7cc7cc4396613fcb1b18965698974e082c5c7.json) · `bnbc:2020:p06:appendix:K:clause:K.5.3.3`
+- [It shall be permitted to neglect the change in length of columns and](../records/06/068b676999868fa5be72be02c9063982b2b70afaf16b53489a7d46b64cc7b681.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.1.2`
+- [It shall be permitted to provide reinforcement satisfying Sec I.3.3 Appendix](../records/0d/0d81301d03bd086b99d0427da5ff936fbcc6161a36e3e0ce3a5aa8521885ac3f.json) · `bnbc:2020:p06:chapter:6:clause:6.4.6.6`
+- [It shall be permitted to reduce the area of longitudinal torsion](../records/c0/c043cebe71aec2587985e11fe9de6b2550197ff6cac521dcea412c47e59a1600.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.3.9`
+- [It shall be permitted to take the radius of gyration, requal to 0.30 times](../records/3f/3f5da923868a2653c126b6a0dbb552b1fb02502120dbdfaf20bf5229b9d91425.json) · `bnbc:2020:p06:chapter:6:clause:6.3.10.1.2`
+- [It shall be permitted to take the torsional loading from a slab as](../records/6d/6d5e81f2d2f7e81761c347afc37f187d4d95f205bbe5bd4a46e131ca196e9785.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.2.3`

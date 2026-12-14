@@ -1,0 +1,1 @@
+- [The provisions of Sec 6.8.9 for sloped or stepped footings and Sec 6.8.10 for](../../../records/44/441d38c4b75e05788ee3af723567f61140f10a3244b8bfaa4e352eb68dd20b7c.json) · PDF 1255

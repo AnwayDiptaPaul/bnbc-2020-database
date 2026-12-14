@@ -1,0 +1,1 @@
+- [Area-based FAR · Rupganj and Kaliganj unions › Nagari Union-S · Rupganj and Kali](../../../records/1d/1dbf64d84ce5fc800d5f734616216820907ac1caa4ee297e735286f325f8a30c.json) · PDF 497

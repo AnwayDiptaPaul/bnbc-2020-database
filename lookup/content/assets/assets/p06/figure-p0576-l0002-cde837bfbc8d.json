@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    174.60138,
+    645.132,
+    437.85587,
+    654.1321
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.7.1:at:pdf-0576-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.7.1",
+  "official_reference_id": "bnbc:2020:p06:figure:6.7.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 576,
+  "raw_line_sha256": "9d452851b1e3a2594cbd8c4392f9f3d0c465297915b07af33547cd64def3ca29",
+  "raw_page": "raw/part-06/page-0576.json",
+  "raw_page_sha256": "7e6d2ade88283641f4bc97211f9f37ba777516855ecb734f4482e0eb928627e9",
+  "raw_text": "Figure 6.7.1 Typical details of vertical reinforcement in brick masonry",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0576-l0002-cde837bfbc8d.png",
+    "pdf_page": 576,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "0d530decce44cbabf1508733a116dda5012aa3ba9fa44b06854d5761f2ac6043",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.8.6.6"
+  ],
+  "text_offset": 0
+}

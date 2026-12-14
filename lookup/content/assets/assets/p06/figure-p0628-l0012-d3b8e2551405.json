@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    126.8399,
+    559.80058,
+    486.10935,
+    569.76058
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 12,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.8.6:at:pdf-0628-line-0012-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.8.6",
+  "official_reference_id": "bnbc:2020:p06:figure:6.8.6",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 628,
+  "raw_line_sha256": "2454b596702720d93759ffc57f1b206a68b6241770b8be112d64a27898ea7994",
+  "raw_page": "raw/part-06/page-0628.json",
+  "raw_page_sha256": "1da4368e202a14531ce55f8d6f52998adc76e7d9c3af9d2714c15632524dc2f8",
+  "raw_text": "Figure 6.8.6 General requirements for special moment frames subjected to bending",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0628-l0012-d3b8e2551405.png",
+    "pdf_page": 628,
+    "pixel_bbox": [
+      380,
+      1046,
+      1459,
+      1710
+    ],
+    "pixels": [
+      1079,
+      664
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "07908242503bdbe85fb2928a9b690264130acf96d2ecccd5a3cefa774e3bbeef",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    126.8399,
+    348.96,
+    486.10935,
+    569.76058
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:8:clause:8.3.5.1"
+  ],
+  "text_offset": 0
+}

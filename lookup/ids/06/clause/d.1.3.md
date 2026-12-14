@@ -1,0 +1,1 @@
+- [Shell and Auger Boring](../../../records/bb/bbc9a8c429a7d1811352749cb8c4df86c3f69c7a9707f0f5b1800c7aa3ed84b6.json) · PDF 1150

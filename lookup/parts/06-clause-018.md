@@ -1,0 +1,36 @@
+- [4.5.1 · Factor of Safety](../records/22/22ea717c1b2d9b5dd360a01912a6324b39bb90d569293b99824753c4b53e27a6.json) · PDF 361
+- [4.5.2 · Coefficient of Variation](../records/44/44a43cf66890c8456cb45ac3d8124173c0c3e8959568f9be331e1a8efda8adce.json) · PDF 361
+- [4.5.3 · Solid bamboos or bamboos whose wall thickness (w) is comparatively more](../records/bd/bdaa8b8adcc6acc0c42f6842dffd844dc4477669d5d2289fee0940346b22037b.json) · PDF 361
+- [4.5.4 · The safe working stresses for 18 species of bamboos are given in](../records/3e/3eda93930c4bb8a1f80fd39c4c049bd60b4d8b07a284153fa61f57f146055efe.json) · PDF 361
+- [4.5.5 · For change in duration of load other than continuous (long-term), the](../records/f3/f37df038fca5a7bbd0eb83aaad811d785e87514c7bf73947b38cca6a6e37573d.json) · PDF 361
+- [4.6 · Design Considerations](../records/7d/7db7b70ef04b71bc8db88a9f9d1c8c360e28f7ced61015327b9b8f944fd79074.json) · PDF 362
+- [4.6.1 · All structural members, assemblies or framework in a building shall be](../records/ea/ea88d921fa582443038731580d3d1a6f06469d30aaee4cd7df8f77194f242f85.json) · PDF 362
+- [4.6.2 · Unlike timber, bamboo properties do not relate well to species, being](../records/a9/a9e7f3605885c4e2d37eae0584661096c6ec37ac9aca1d6c13705c17ac09cda2.json) · PDF 362
+- [4.6.3 · Net Section](../records/9c/9c82142d0ab10cbced0ec09203db87b6da82b6da75adebb7749062a58ff8ac12.json) · PDF 362
+- [4.6.4 · Loads](../records/3e/3e2bdfdfbf9271ffa29336f1a6d76ced3974115ce44b0ed8ff95d9a620f6f493.json) · PDF 362
+- [4.6.5 · Structural Forms](../records/8d/8d70911e4edf2eb2a0908dc5aba80000b6caf228121d34772e195dad33cdcb06.json) · PDF 362
+- [4.6.5.1 · Main structural components in bamboo may include roof and floor](../records/0e/0ec0f078df1c5cede3f29a6d185d335a9c91d8a8a3259ff687289016e463c9bf.json) · PDF 362
+- [4.6.5.2 · Schematization of bamboo as a structural material](../records/f3/f3361be6ddae18e41c6b6968a72cbb827e817d2ce01da4f983b9869e67d2cfe3.json) · PDF 362
+- [4.6.6 · Flexural Members](../records/b7/b7b531138b8cc382673ca42b5e290a8c98015861bf539410433870323a508e79.json) · PDF 363
+- [4.6.6.1 · All flexural members maybe designed using the principles of beam theory.](../records/e4/e42eba52d75b7c3d823f19dc39a9be96ebdc6608067450d9a5b8a4db624f5b81.json) · PDF 363
+- [4.6.6.2 · The tendency of bamboo beams to acquire a large deflection under long](../records/81/8193efd77b537fb06656a05ffd406a302a7151d95953e4788ca976ae0e50eb15.json) · PDF 363
+- [4.6.6.3 · The moment of inertia, I shall be determined as follows:](../records/28/28e5c7fda6780ddf84c0bfc43e908d60e68dc02a00c68e0b18d87bd6dd3885b1.json) · PDF 363
+- [4.6.6.4 · The maximum bending stress shall be calculated and compared with the](../records/0f/0f108b6547331b5062d793c5c8029248d2ed3eb5204378bd13fc1041aadc4bac.json) · PDF 363
+- [4.6.6.5 · For shear checks, conventional design procedure in accordance with Chapter](../records/d6/d692a893a03aa0d487153a211617ce83ac33920a64c6143705b7c5d42c60031a.json) · PDF 363
+- [4.6.6.6 · Forces acting on a beam, being loads or reaction forces at supports, shall act](../records/9d/9deb10fcbf8f73b78c86178ef6760a7a34739d7649299575c6c6b59e9e05fb79.json) · PDF 364
+- [4.6.7 · Bamboo Column (Predominantly Loaded in Axial Direction)](../records/3d/3df0bbd368fec358a543cad101d12ab08d28826796216ed85c8783e511360d26.json) · PDF 364
+- [4.6.7.1 · Columns and struts are essential components sustaining compressive forces](../records/e4/e440398707e5d46ceaae7a6e7f5f23a9b19ccecf19522652dd44f55e39512ae8.json) · PDF 364
+- [4.6.7.2 · Design of columns shall be based on one of the following two criteria:](../records/44/4428e68468be472d1e2d6be747f31368de1682f47908eba825a0242fa00ee8be.json) · PDF 364
+- [4.6.7.3 · Buckling calculation shall be according to Euler, with a reduction to 90](../records/40/40978859d0ed7c4246b1593e400df85060bc2cd6b1bb19b6a0fd2c5b9ae7d30b.json) · PDF 364
+- [4.6.7.4 · For strength and stability, larger diameter thick walled sections of bamboo](../records/37/370d8d1a97db6b19f42309fc0620337167eec1c4b685eafe569d8f084e9a993b.json) · PDF 364
+- [4.6.8 · Assemblies, Roof Trusses](../records/95/95624a5ede580aa6295d4f4f4615a501707766d6c2a1c0c98e532ec7cf7f85a7.json) · PDF 364
+- [4.6.8.1 · A truss is essentially a plane structure which is very stiff in the plane of the](../records/5e/5e0ae1a78ca2c7c8daf33de759681ea0d539ca39c387612c0ad71821195569ba.json) · PDF 364
+- [4.6.8.2 · Truss shall be analysed from principles of structural mechanics for the](../records/ba/ba8815624e84f783e2a95cbc2663e4f865c612037a5dd9619f38dbeda44389c5.json) · PDF 364
+- [4.6.8.3 · The truss height shall exceed 0.15 times the span in case of a triangular truss](../records/99/99481b7dc9da83c90651bebb318ed223c6cebd13bd8ce7e914948e9db8245672.json) · PDF 365
+- [4.6.8.4 · For members in compression, the effective length for in-plane strength](../records/48/484ad447f121a2f3b73aaeb45b180af564b903965b3f712d6a72b9e734b1f35a.json) · PDF 365
+- [4.6.8.5 · For strength verification of members in compression and connections, the](../records/87/8780c4a49a6422d73705f70028e98d27311cddcfe753facd3ff3ca8c8fb637cd.json) · PDF 365
+- [4.6.8.6 · The spacing of trusses shall be consistent with use of bamboo purlins (2 m to](../records/6d/6d663d3626016fdc69982db4f4751d8897962378d3308a79558e52aa1a199072.json) · PDF 365
+- [4.6.8.7 · The ends in open beams, joists, rafters, purlins shall be suitably plugged.](../records/11/11214b1638303b94a02e017ca9f2ecf90cb9f4fa2129c7d26e8ff54defad4746.json) · PDF 365
+- [4.7 · Design and Techniques of Joints](../records/d0/d07039a7c8c15abc8482d6cf100acadbd6cb0dbc814143456302061e24d797a8.json) · PDF 365
+- [4.7.1 · Bamboo Joints](../records/6e/6ec8c212e18fa7a81bd276c2381e4183852a53b0a10fa4446f607928134ae61b.json) · PDF 365
+- [4.7.1.1 · Traditional practices](../records/b8/b805ac599b059f9241dd50164e81dbc0f99aad1cf178c500475f22d9ef39ec7a.json) · PDF 365

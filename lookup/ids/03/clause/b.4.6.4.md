@@ -1,0 +1,1 @@
+- [The minimum clear height of bathrooms and water closets shall be 2.15 m.](../../../records/dc/dcbcab29a2c2a0d74c86e1315f358abdaad14d485c0bd2244c5dead41da962b5.json) · PDF 180

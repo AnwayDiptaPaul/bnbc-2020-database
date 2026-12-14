@@ -1,0 +1,94 @@
+{
+  "label": "Table 6.9.4",
+  "pdf_page": 679,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/14/p0679.webp",
+  "columns": [
+    "tendon",
+    "K per metre",
+    "mu per radian"
+  ],
+  "rows": [
+    [
+      "grouted in metal sheath, wire",
+      [
+        0.0033,
+        0.0049
+      ],
+      [
+        0.15,
+        0.25
+      ]
+    ],
+    [
+      "grouted in metal sheath, high-strength bar",
+      [
+        0.0003,
+        0.002
+      ],
+      [
+        0.08,
+        0.3
+      ]
+    ],
+    [
+      "grouted in metal sheath, seven-wire strand",
+      [
+        0.0016,
+        0.0066
+      ],
+      [
+        0.15,
+        0.25
+      ]
+    ],
+    [
+      "unbonded mastic-coated wire",
+      [
+        0.0033,
+        0.0066
+      ],
+      [
+        0.05,
+        0.15
+      ]
+    ],
+    [
+      "unbonded mastic-coated seven-wire strand",
+      [
+        0.0033,
+        0.0066
+      ],
+      [
+        0.05,
+        0.15
+      ]
+    ],
+    [
+      "unbonded pre-greased wire",
+      [
+        0.001,
+        0.0066
+      ],
+      [
+        0.05,
+        0.15
+      ]
+    ],
+    [
+      "unbonded pre-greased seven-wire strand",
+      [
+        0.001,
+        0.0066
+      ],
+      [
+        0.05,
+        0.15
+      ]
+    ]
+  ],
+  "scope": "Post-tensioned tendons. Prefer experiment or manufacturer recommendations and check during stressing. See §9.6.8 for the force relation.",
+  "reconciled_grid": "layout/14/p0679-grid-01.json",
+  "grid_review": "Restored merged tendon construction and subtype headings and visually checked all seven K and mu range pairs.",
+  "verification": "Read seven rows and the units per metre and per radian from the printed table."
+}

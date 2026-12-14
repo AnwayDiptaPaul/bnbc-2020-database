@@ -1,0 +1,203 @@
+{
+  "bbox": [
+    449.28009,
+    530.7415,
+    486.07142,
+    540.7015
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 26,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.99:at:pdf-0816-line-0026",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.99",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.99",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 816,
+  "raw_line_sha256": "1704dcd2ce320d12b3a4bc4cd1b055221c8d71e9663c7da01d3757e2ef97506e",
+  "raw_page": "raw/part-06/page-0816.json",
+  "raw_page_sha256": "6889e2bd82f6d765bdcf576db29bfebb09148b3d97a281a37db431402852e1f7",
+  "raw_text": "(6.10.99)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99341,
+        451.77308,
+        249.30132,
+        462.1016
+      ],
+      "line": 23,
+      "text": "10.6.7.3 Web local buckling"
+    },
+    {
+      "bbox": [
+        125.99341,
+        475.4216,
+        441.01,
+        485.3816
+      ],
+      "line": 24,
+      "text": "(a) For compact sections, the limit state of web local buckling does not apply."
+    },
+    {
+      "bbox": [
+        125.99241,
+        498.5816,
+        287.19828,
+        508.5416
+      ],
+      "line": 25,
+      "text": "(b) For sections with noncompact webs"
+    },
+    {
+      "bbox": [
+        449.28009,
+        530.7415,
+        486.07142,
+        540.7015
+      ],
+      "line": 26,
+      "text": "(6.10.99)"
+    },
+    {
+      "bbox": [
+        343.92156,
+        534.2905,
+        368.07964,
+        542.4506
+      ],
+      "line": 27,
+      "text": "/ K”"
+    },
+    {
+      "bbox": [
+        198.00033,
+        541.6705,
+        439.26581,
+        552.7106
+      ],
+      "line": 28,
+      "text": "(cid:23)(cid:11) =(cid:23)(cid:14)−Ã(cid:23)(cid:14)− %O&Äì0.305 ‹ −0.738í—(cid:23)(cid:14)"
+    },
+    {
+      "bbox": [
+        341.88144,
+        546.4105,
+        366.74156,
+        553.9706
+      ],
+      "line": 29,
+      "text": "(cid:12)™ '"
+    },
+    {
+      "bbox": [
+        125.99092,
+        562.5415,
+        212.16063,
+        572.5015
+      ],
+      "line": 30,
+      "text": "10.6.8 Round HSS"
+    },
+    {
+      "bbox": [
+        125.98995,
+        589.0615,
+        380.70089,
+        599.0215
+      ],
+      "line": 31,
+      "text": "This Section applies to round HSS having D/t ratios of less than"
+    },
+    {
+      "bbox": [
+        380.75996,
+        593.2105,
+        400.22428,
+        600.7705
+      ],
+      "line": 32,
+      "text": "Ê.˜Ì'"
+    },
+    {
+      "bbox": [
+        386.52,
+        604.7305,
+        394.23954,
+        612.2905
+      ],
+      "line": 33,
+      "text": "K”"
+    },
+    {
+      "bbox": [
+        125.99224,
+        619.3015,
+        485.92081,
+        629.2615
+      ],
+      "line": 34,
+      "text": "The nominal flexural strength, , shall be the lower value obtained according to the limit"
+    },
+    {
+      "bbox": [
+        249.23963,
+        630.7105,
+        262.53675,
+        641.2705
+      ],
+      "line": 35,
+      "text": "(cid:23)(cid:11)"
+    },
+    {
+      "bbox": [
+        125.99524,
+        636.9415,
+        343.68209,
+        646.9015
+      ],
+      "line": 36,
+      "text": "states of yielding (plastic moment) and local buckling."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0816-l0026-e7c05fd1f37e.png",
+    "pdf_page": 816,
+    "pixel_bbox": [
+      367,
+      1520,
+      1506,
+      1671
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "67fd8270fc41b834bcb8bcca0067f276be23830959fd3a931f443d08ffa48749",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    506.7415,
+    501.84,
+    556.7015
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.6.7.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

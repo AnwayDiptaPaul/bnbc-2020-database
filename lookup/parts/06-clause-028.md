@@ -1,0 +1,36 @@
+- [6.3.2.5 · In axial and flexural calculations of reinforced concrete, the tensile strength](../records/a2/a2a47aae140495dee41683c26d8e187c8be19bad507c60d77bcb30bfce5844d0.json) · PDF 438
+- [6.3.2.6 · The relationship between concrete compressive stress distribution and](../records/60/602a8ebe05972d5bda6e4e71b3e326b9c2d5e780fe5500dbad768bc88cdeee59.json) · PDF 438
+- [6.3.2.7 · An equivalent rectangular concrete stress distribution defined by Sections](../records/d4/d404b199f1680d96dc6d9fb131b3b0f0b209adf4ae4ce6edc3c74af1c0257c22.json) · PDF 438
+- [6.3.2.7.1 · Concrete stress of 0.85 f  shall be assumed uniformly distributed over](../records/7f/7fd3746fb8725f4a7fc9940e045d1683d86949ecb3ebf58dd779e7e0afeecdb3.json) · PDF 438
+- [6.3.2.7.2 · Distance from the fibre of maximum strain to the neutral axis, , shall](../records/73/7322d5eacec18df3db9c701533ab4caa2b699a96697b12153f63cb6fbf016fd3.json) · PDF 438
+- [6.3.2.7.3 · For f between 17 and 28 MPa, shall be taken as 0.85. For f above](../records/ad/ad4bd9a6e72e71952c949db8e6840211d8083c6f2190a117100cc0ddcf83e90c.json) · PDF 438
+- [6.3.3 · General Principles and Requirements](../records/aa/aa3fc31d690c0dbe50f94698597206cb9e7b3e2a1e395cc5603685b9a89bdcde.json) · PDF 438
+- [6.3.3.1 · Stress and strain compatibility using assumptions in Sec 6.3.2 shall be the](../records/41/4127effa7d64cf5a15c54eb554e4c77b8742c9cfc19dcad8aff2b37246bcba4a.json) · PDF 438
+- [6.3.3.2 · A cross section shall be considered to be in balanced strain conditions when](../records/e5/e56775bc33f98c509c4585a497e86d00fa14c2decc5acea116d3e632e6dfbcca.json) · PDF 438
+- [6.3.3.3 · Sections are compression-controlled if the net tensile strain in the extreme](../records/72/72c9f490b3d4fb99ba07ae70000519db9974c489a7e88c932507f4a8eb0a4e21.json) · PDF 438
+- [6.3.3.4 · Sections are tension-controlled if the net tensile strain in the extreme tension](../records/3e/3e286946cd88a69de65faa0395463dde221f122db83336fc6b3d1a4a0275d21a.json) · PDF 439
+- [6.3.3.5 · Net tensile strain in the extreme tension steel at nominal strength, shall](../records/0e/0e51ac724e2c675f3d881883da6fbbc471ede3c3f9cc243642be53a164339b08.json) · PDF 439
+- [6.3.3.5.1 · Use of compression reinforcement shall be permitted in conjunction](../records/b5/b5f478099fb157443e3f96fba088801fe2afc9c8a3ba696b84893a99510ad80e.json) · PDF 439
+- [6.3.3.6 · For compression members, design axial strength shall not be taken](../records/a0/a001b32b8d154e802eb94b131fa03e2b160d3a74fefe82e1ca250d3f3eed1b6e.json) · PDF 439
+- [6.3.3.6.1 · For non prestressed members with spiral reinforcement conforming to](../records/8f/8f15b91370e08ae94e4172b0261ca54aa0853945bca3923a70d830c8ab320671.json) · PDF 439
+- [6.3.3.6.2 · For non prestressed members with tie reinforcement conforming to Sec.](../records/85/85de5949055a99b2674f87364ff50c8a2a833cea102f78c4ed7c1aab571afeb9.json) · PDF 439
+- [6.3.3.7 · Members subject to compressive axial load shall be designed for the](../records/fb/fb0727427e7a26424d9fa8e11c76309ffbc4b84469044cd4b9fb4d2b8f4f7aaa.json) · PDF 440
+- [6.3.4 · Spacing of Lateral Supports for Flexural Members](../records/72/72b9336b3820ebfac13ba7818044d5f0206e12817706608820d85d33ba9624fa.json) · PDF 440
+- [6.3.4.1 · Distance between lateral supports for a beam shall not exceed 50 times , the](../records/bb/bb6ad533e5944e1ea7cc5298679ab47eda1bbc0824084ed84f6f40f6467e2ca2.json) · PDF 440
+- [6.3.4.2 · Effects of lateral eccentricity of load shall be taken into account in](../records/c6/c6ff584899900389305c6dcdd74e8cfca22e5498360081e22775c1814abea0f6.json) · PDF 440
+- [6.3.5 · Minimum Reinforcement for Members in Flexure](../records/4f/4ffc86ef386786365927c8be3edb59c1f77c2cbba5ccb358bb2b64b7fce90e23.json) · PDF 440
+- [6.3.5.1 · At every section of a flexural member where tensile reinforcement is](../records/ca/cabea80937be789f8819c7ff92a38725e7b3c7bf7f7104db238a1d15f41ace8f.json) · PDF 440
+- [6.3.5.2 · For statically determinate members with a flange in tension, shall not](../records/b3/b34140b059d5e5e8aeb3f069d0be633b78329cc300021edf5fb55d431e8f1c4c.json) · PDF 440
+- [6.3.5.3 · If, at every section, provided is at least one-third greater than that](../records/7c/7c3b222762833d29caf224bfbddce11ca08ac587de1d8de9ad6bb1878510cdab.json) · PDF 440
+- [6.3.5.4 · For structural slabs and footings including raft that help support the structure](../records/24/24cbba0b38792b47857c6dfa972da7a975036334deb7fc259a764e2fa8d04f56.json) · PDF 440
+- [6.3.6 · Distribution of Flexural Reinforcement in One-Way Slabs and Beams](../records/b1/b1668576ce1b6ee908607d523a8488d0e66cdb8e467cf4bb3f39d39ec31d5322.json) · PDF 440
+- [6.3.6.1 · Rules for distribution of flexural reinforcement to control flexural cracking](../records/4f/4fa3f896266e042f3c44a3ef241eba5fecf8e95316d947b33017dcfbd8f7d668.json) · PDF 440
+- [6.3.6.2 · Distribution of flexural reinforcement in two-way slabs shall be as required](../records/0c/0c7aa43fa1adf898b18e8d44ed84f43a8e8b06c1d61f07d6a98fdfb366161b64.json) · PDF 440
+- [6.3.6.3 · As stated in Sec 6.3.6.4, flexural tension reinforcement shall be well](../records/02/02e1bf40ade09bc800bee0bc91c16c3290355a6a391171e0f20d1d6959ccc326.json) · PDF 440
+- [6.3.6.4 · The spacing of reinforcement closest to the tension face, , shall be less than](../records/7a/7a0b57507267c1a00d9b18bc7323a000d54752bb5127cc40424e3f08c646a57f.json) · PDF 441
+- [6.3.6.5 · For structures subject to very aggressive exposure or designed to be](../records/15/156976f31be428c54a0a555b519880b4ef4642e875483fcf98760ddb9468ba4c.json) · PDF 441
+- [6.3.6.6 · When flanges of T-beam construction are in tension, part of the flexural](../records/ba/ba0b5d87e65309df0236023554e51c3b90ee2d3ef27ca1c12fa1b04bc0341699.json) · PDF 441
+- [6.3.6.7 · Longitudinal skin reinforcement shall be uniformly distributed along both](../records/1a/1a05aa6a8a4f8ccc511574047f60f5c0b933eeab5790eb497d1b69a931204fc0.json) · PDF 441
+- [6.3.7 · Deep Beams](../records/43/4326608630c0e1bc195cf98c99cc6c933396c1ad4ffead1edf1ec3e235605b3d.json) · PDF 442
+- [6.3.7.1 · Deep beams are members loaded on one face and supported on the opposite](../records/df/df20ceb28fbf11a0018aa7b2d05532226f302d04344e591467f090baeed46ae1.json) · PDF 442
+- [6.3.7.2 · of deep beams shall be in accordance with Sec 6.4.6.](../records/7b/7ba06b940b724deae496539c609bb358c7c655c8b63f96827616734e89876894.json) · PDF 442

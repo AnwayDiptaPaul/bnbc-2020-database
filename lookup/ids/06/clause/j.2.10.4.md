@@ -1,0 +1,1 @@
+- [Unless stiffness values are obtained by a more comprehensive analysis,](../../../records/90/908c279d9c91618f613efddebabd172b7aa1e43910c20291a56fae9b9970d0e9.json) · PDF 1245

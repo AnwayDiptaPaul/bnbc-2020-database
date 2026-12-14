@@ -1,0 +1,108 @@
+{
+  "label": "Table 6.10.11",
+  "pdf_page": 861,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/18/p0861.webp",
+  "columns": [
+    "bolt",
+    "standard diameter mm",
+    "oversized diameter mm",
+    "short slot width×length mm",
+    "long slot width×length mm"
+  ],
+  "rows": [
+    [
+      "M16",
+      18,
+      20,
+      [
+        18,
+        22
+      ],
+      [
+        18,
+        40
+      ]
+    ],
+    [
+      "M20",
+      22,
+      24,
+      [
+        22,
+        26
+      ],
+      [
+        22,
+        50
+      ]
+    ],
+    [
+      "M22",
+      24,
+      28,
+      [
+        24,
+        30
+      ],
+      [
+        24,
+        55
+      ]
+    ],
+    [
+      "M24",
+      27,
+      30,
+      [
+        27,
+        32
+      ],
+      [
+        27,
+        60
+      ]
+    ],
+    [
+      "M27",
+      30,
+      35,
+      [
+        30,
+        37
+      ],
+      [
+        30,
+        67
+      ]
+    ],
+    [
+      "M30",
+      33,
+      38,
+      [
+        33,
+        40
+      ],
+      [
+        33,
+        75
+      ]
+    ],
+    [
+      "≥M36",
+      "d+3",
+      "d+8",
+      [
+        "d+3",
+        "d+10"
+      ],
+      [
+        "d+3",
+        "2.5d"
+      ]
+    ]
+  ],
+  "notes": "The standard M24 hole has a footnote permitting a 25 mm bolt if desired.",
+  "verification": "Checked six bolt rows and the formula row, distinguishing diameters from slot width and length."
+}

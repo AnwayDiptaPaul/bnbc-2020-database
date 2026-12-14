@@ -1,0 +1,1 @@
+- [SMRF · Special Moment Resisting Frame](../../../records/66/66fda6c7646986ac91d15b0bbcffd265d186c900cd906aae41d1807a73ab312a.json) · PDF 14

@@ -1,0 +1,213 @@
+{
+  "bbox": [
+    444.36396,
+    500.1415,
+    486.07639,
+    510.1015
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 37,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.223:at:pdf-0891-line-0037",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.223",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.223",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 891,
+  "raw_line_sha256": "f62fa895c5b1ba9bdda12cd443afa514796107b7fb0a5636ad87201fe0b44d36",
+  "raw_page": "raw/part-06/page-0891.json",
+  "raw_page_sha256": "5f6fe99d7d41bd5dc4b95a425940610fc754e5b8cf58a809d55af27b715be41f",
+  "raw_text": "(6.10.223)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99185,
+        413.9816,
+        300.2201,
+        423.9416
+      ],
+      "line": 32,
+      "text": "be made in accordance with Section 10.7.5."
+    },
+    {
+      "bbox": [
+        125.99653,
+        434.8616,
+        485.88945,
+        444.8216
+      ],
+      "line": 33,
+      "text": "This limit state need not be checked unless the chord member and branch member have"
+    },
+    {
+      "bbox": [
+        125.99653,
+        450.7016,
+        214.9908,
+        460.6616
+      ],
+      "line": 34,
+      "text": "same width ( )"
+    },
+    {
+      "bbox": [
+        177.6003,
+        462.1106,
+        211.8831,
+        472.6706
+      ],
+      "line": 35,
+      "text": "m =1.0"
+    },
+    {
+      "bbox": [
+        125.99753,
+        471.8215,
+        267.24157,
+        481.7816
+      ],
+      "line": 36,
+      "text": "For the limit state of local yielding,"
+    },
+    {
+      "bbox": [
+        444.36396,
+        500.1415,
+        486.07639,
+        510.1015
+      ],
+      "line": 37,
+      "text": "(6.10.223)"
+    },
+    {
+      "bbox": [
+        197.99994,
+        511.2337,
+        310.57764,
+        522.7537
+      ],
+      "line": 38,
+      "text": "H(cid:11)6(cid:19)78 = 2 %(cid:18)Î5[+3Ï"
+    },
+    {
+      "bbox": [
+        241.19906,
+        529.7815,
+        375.4299,
+        539.7415
+      ],
+      "line": 39,
+      "text": "(LRFD) (ASD)"
+    },
+    {
+      "bbox": [
+        197.9994,
+        541.1905,
+        346.51916,
+        551.7505
+      ],
+      "line": 40,
+      "text": "{ =1.00 Ω=1.50"
+    },
+    {
+      "bbox": [
+        125.99247,
+        556.9015,
+        155.12103,
+        566.8615
+      ],
+      "line": 41,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        143.99421,
+        577.9015,
+        485.85708,
+        587.8615
+      ],
+      "line": 42,
+      "text": "k = outside corner radius of the HSS, which is permitted to be taken as 1.5t if unknown,"
+    },
+    {
+      "bbox": [
+        143.99528,
+        592.7815,
+        161.84097,
+        602.7415
+      ],
+      "line": 43,
+      "text": "mm."
+    },
+    {
+      "bbox": [
+        143.99029,
+        614.6215,
+        485.9643,
+        624.5815
+      ],
+      "line": 44,
+      "text": "N = bearing length of the load, parallel to the axis of the HSS main member, ,"
+    },
+    {
+      "bbox": [
+        143.98929,
+        629.7415,
+        161.83607,
+        639.7015
+      ],
+      "line": 45,
+      "text": "mm."
+    },
+    {
+      "bbox": [
+        444.23973,
+        625.6705,
+        483.17356,
+        636.5905
+      ],
+      "line": 46,
+      "text": "2(cid:2)⁄sin8"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0891-l0037-4db007be08bf.png",
+    "pdf_page": 891,
+    "pixel_bbox": [
+      367,
+      1428,
+      1506,
+      1579
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "c27e0c87bc3c663f0a674a2472a5c0d9686efa35b03b53dbb4f515754f4a5b70",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    476.1415,
+    501.84,
+    526.1015
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.11.2.3.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

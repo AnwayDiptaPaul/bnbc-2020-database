@@ -1,0 +1,32 @@
+# loads
+
+- [Symbols and Notation](../records/d4/d4e5dc740b6141629597609fd7c417419ef27f0438b27396bfd6e867f8ae3538.json) · `bnbc:2020:p06:chapter:2:clause:2.1.4`
+- [Temperature Effects](../records/95/95ba2afdfc92c5b9cc71b7f17566943fefcc5fd034647e01a9e1d38e337f677a.json) · `bnbc:2020:p06:chapter:2:clause:2.6.4`
+- [Terminology](../records/d3/d3ecdfb09cd943360e65d576d81e6b29c801343e745a23609455ba157ceced6a.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3`
+- [Test conditions](../records/43/43ebcfa117c24209dd2623b7ee0b8b4fe0c5bd414430d68fa02d3c11e1905c03.json) · `bnbc:2020:p06:chapter:2:clause:2.4.16.2`
+- [Testing](../records/e1/e1804de7a062f70d01df32def3b4256bf1062a29effd61203cf6b09ee7bafd82.json) · `bnbc:2020:p06:chapter:2:clause:2.5.16.4`
+- [The effects of lateral eccentricity of load shall be taken into account in](../records/87/87e1a161c50c6c7095fb6b53d81697fc3b2d6b22b5a4b089c44861951a90a59e.json) · `bnbc:2020:p06:appendix:J:clause:J.2.4.4`
+- [The hanger in sprinkler system shall be designed to carry a load equal to five](../records/66/66690f1c474c3655edb54f068b43aea39c7c501b6957de2fafca1a9df1b4766b.json) · `bnbc:2020:p04:chapter:4:clause:4.2.10.6`
+- [The peak demand load (or maximum probable flow) in liter per minute may be](../records/6e/6e7abad4e025e8f0b2cdeeffe247bb2a79aa7b30e0171e8c87a8fe80b39bb7f8.json) · `bnbc:2020:p08:appendix:O:clause:O.4`
+- [The shear strength of slabs in the vicinity of columns, concentrated loads or](../records/cb/cbef25b5efa5fa4809cb37c8b40b97a40c76648f7900fda317bafd01996ddec4.json) · `bnbc:2020:p06:appendix:J:clause:J.4.2`
+- [The stress-strain relation for concrete is a straight line under working loads](../records/26/26af0144e29fde35077b37697f072ea6d7865907fc57c6c5146a47ec619c3a7f.json) · `bnbc:2020:p06:appendix:J:clause:J.1.3.3`
+- [The terms and shall be replaced by their working load values and](../records/c4/c4513855c6a19ef39192d2cb94bd65a3612cdea583e579f886250f03ae4e0408.json) · `bnbc:2020:p06:appendix:J:clause:J.9.4.3`
+- [This Appendix does not cover the load applications that are predominantly high](../records/df/dffdacf923e6ac903e40209c8d8a73336fde61231b0bbe90b29223afb57f3e1d.json) · `bnbc:2020:p06:appendix:K:clause:K.2.4`
+- [Topographic factor](../records/ca/ca933ba70db84d25c68fd2c309eba1f8ef19c0af4516e372d63d6ed2e8464a5d.json) · `bnbc:2020:p06:chapter:2:clause:2.4.7.2`
+- [Type of structural systems](../records/c1/c1c9698f1b3145ee067cd981d7fc06464686de81fe99f05714eeeea560b66f5f.json) · `bnbc:2020:p06:chapter:2:clause:2.5.5.4`
+- [Under the applied loads and the reactions, the strut-and-tie model shall be in](../records/f8/f8ef32f019844ef48631c0ad458281a211b7fd028b974f3d0ccbf3f1b45ead4f.json) · `bnbc:2020:p06:appendix:I:clause:I.2.2`
+- [Uniformly Distributed Loads](../records/ff/ffeb1cc23efac04069768ef4ba10db514c5167a5b39e1536f1c73033996e3c95.json) · `bnbc:2020:p06:chapter:2:clause:2.3.4`
+- [Uplift on floors:](../records/7d/7d4e1904022184e9d15b22d0563c2347667e30a0996c4165f470f320517276bc.json) · `bnbc:2020:p06:chapter:2:clause:2.6.5.2`
+- [Vertical distribution of lateral forces](../records/8b/8bcbc37d49099a31bdf3a798dbebbb09fbfa0bbab5b0046146e2ff17e1828dba.json) · `bnbc:2020:p06:chapter:2:clause:2.5.7.4`
+- [Vertical distribution of lateral forces: The total lateral force shall be](../records/3d/3d0d81b9077e1e4b13ade9db3c63ff3ccadf5f1abc804d379800a1a21bc672d1.json) · `bnbc:2020:p06:chapter:2:clause:2.5.16.2.3`
+- [Vertical Forces on Air Raid Shelters](../records/4a/4a398f1a100f6059cafaaefff07d0562b2b4ea1b45ac0b3218afa675897c76b2.json) · `bnbc:2020:p06:chapter:2:clause:2.6.7`
+- [Vertical Irregularity: Following are different types of irregularities](../records/61/6105af5df75487f70775236950c0c8053dd4adee26551c1fd9d928f6de3660c8.json) · `bnbc:2020:p06:chapter:2:clause:2.5.5.3.2`
+- [Walls shall be designed in accordance with Sec 6.6 with flexural and axial load](../records/dd/dd95158fecba53dedcadca92570675df4f5a718669eb770bdaf1eed92c858d19.json) · `bnbc:2020:p06:appendix:J:clause:J.9.2`
+- [Wave loads](../records/5b/5b24c38f03dbdd0cc69172fdc1431696ff9d07333b3fb79155c62b900455c7e5.json) · `bnbc:2020:p06:chapter:2:clause:2.6.3.4`
+- [Weight of Fixed Service Equipment](../records/65/6532fd6608892fb9de5ee57a00564fe17b4fc3c9e5171e712f58c0763a454795.json) · `bnbc:2020:p06:chapter:2:clause:2.2.6`
+- [Weight of Materials and Constructions](../records/00/00f26ebef5e897f7adb5ce73e5ffd30d75a244425459ac5dfad2c4ff09b0e2e6.json) · `bnbc:2020:p06:chapter:2:clause:2.2.4`
+- [Weight of Permanent Partitions](../records/c2/c26cf8be38b9004751d4fdd40a1fc873cdd0006f443db61addaa9bceeeb27c9e.json) · `bnbc:2020:p06:chapter:2:clause:2.2.5`
+- [When dead load reduces effects of other loads, members shall be designed for](../records/65/65d1cc16cb140e2be81d740869d1f3488e03fc1683647e9d21b4dc754962bd9e.json) · `bnbc:2020:p06:appendix:J:clause:J.1.4.5`
+- [Wind directionality factor](../records/c0/c01ee95e24f93920a5b09886092a352bd0aef27a1fa0844276d8c21c1a4fcf99.json) · `bnbc:2020:p06:chapter:2:clause:2.4.4.3`
+- [Wind directions and sectors](../records/9a/9a63d40c25f8774d4866a986f2eb470970dbf95f42909bdce39920f78335bdec.json) · `bnbc:2020:p06:chapter:2:clause:2.4.6.1`
+- [Wind-borne debris](../records/0c/0c2d4d5f5755365542fa21971d5c2399b9492ac00e2c64343f29ee837bc06833.json) · `bnbc:2020:p06:chapter:2:clause:2.4.9.3`

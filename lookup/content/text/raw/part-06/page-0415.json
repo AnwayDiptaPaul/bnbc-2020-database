@@ -1,0 +1,2003 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3463\nphq = Additional nominal flexural strength at section due to added\nr\ncompression steel -(cid:4) and additional tension steel -(cid:4)q, Sec 6.3.15.1,\nand moment of resistance developed by the web of a T-beam, Sec\n6.3.15.2\npo = Total factored static moment, N⋅mm, Sec 6.5\np\\ = Required plastic moment strength of shear head cross section, N⋅mm,\nSec 6.4\np\\(cid:7) = Probable flexural strength of members, with or without axial load,\ndetermined using the properties of the member at the joint faces\nassuming a tensile stress in the longitudinal bars of at least 1.25(cid:6)(cid:8)\nand a strength reduction factor, (cid:141), of 1.0, N⋅mm, Sec 8.3.8\np(cid:4) = Factored moment due to loads causing appreciable sway, N⋅mm, Sec\n6.3\npk = Factored moment at section, N⋅mm, Sections 6.3, 6.4, 6.5, 6.6, 8.3.6\npk{ = Moment at mid height of wall due to factored lateral and eccentric\nvertical loads, not including Ž(cid:143) effects, N⋅mm, Sec 6.6\npM = Moment resistance contributed by shear head reinforcement, N⋅mm,\nSec 6.4\np(cid:28) = Smaller factored end moment on a compression member, to be taken\nas positive if member is bent in single curvature, and negative if bent\nin double curvature, N⋅mm, Sec 6.3\np(cid:28)h(cid:4) = Factored end moment on a compression member at the end at which\nM1acts, due to loads that cause no appreciable side sway, calculated\nusing a first-order elastic frame analysis, N⋅mm, Sec 6.3\nM1s = Factored end moment on compression member at the end at which\nM1acts, due to loads that cause appreciable side sway, calculated\nusing a first-order elastic frame analysis, N⋅mm, Sec 6.3\nM2 = Larger factored end moment on compression member. If transverse\nloading occurs between supports, pq is taken as the largest moment\noccurring in member. Value of pq is always positive, N⋅mm, Sec 6.3\npq,fgh= Minimum value of pq, N⋅mm, Sec 6.3\npqh(cid:4) = Factored end moment on compression member at the end at which\nM2acts, due to loads that cause no appreciable side sway, calculated\nusing a first-order elastic frame analysis, N⋅mm, Sec 6.3\nBNBC 2020 Part VI Chapter 6",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.67011,
+        71.8923,
+        485.89161,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.67011,
+            71.8923,
+            485.89161,
+            83.8923
+          ],
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213463"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3463"
+    },
+    {
+      "bbox": [
+        131.3999,
+        113.03358,
+        484.29731,
+        123.59358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            113.04078,
+            139.85976,
+            123.00078
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            139.3199,
+            115.11678,
+            147.90208,
+            122.07678
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "hq"
+        },
+        {
+          "bbox": [
+            160.7999,
+            113.03358,
+            484.29731,
+            123.59358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Additionalnominalflexuralstrengthatsectionduetoadded"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 53,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "phq = Additional nominal flexural strength at section due to added"
+    },
+    {
+      "bbox": [
+        267.12013,
+        123.26958,
+        269.80637,
+        130.82958
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            267.12013,
+            123.26958,
+            269.80637,
+            130.82958
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "r"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "r"
+    },
+    {
+      "bbox": [
+        173.8799,
+        127.07358,
+        484.20159,
+        137.63358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            127.07358,
+            267.19168,
+            137.63358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "compressionsteel-"
+        },
+        {
+          "bbox": [
+            267.2399,
+            129.26958,
+            270.89199,
+            136.82958
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)"
+        },
+        {
+          "bbox": [
+            273.7199,
+            127.07358,
+            413.11158,
+            137.63358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "andadditionaltensionsteel-"
+        },
+        {
+          "bbox": [
+            413.1598,
+            129.26958,
+            421.12971,
+            136.82958
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)q"
+        },
+        {
+          "bbox": [
+            421.4398,
+            127.07358,
+            484.20159,
+            137.63358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": ",Sec6.3.15.1,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 56,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "compression steel -(cid:4) and additional tension steel -(cid:4)q, Sec 6.3.15.1,"
+    },
+    {
+      "bbox": [
+        173.8799,
+        140.99358,
+        484.28798,
+        151.55358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            140.99358,
+            484.28798,
+            151.55358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "andmomentofresistancedevelopedbythewebofaT-beam,Sec"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "and moment of resistance developed by the web of a T-beam, Sec"
+    },
+    {
+      "bbox": [
+        173.8799,
+        155.03358,
+        209.47995,
+        165.59358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            155.03358,
+            209.47995,
+            165.59358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "6.3.15.2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "6.3.15.2"
+    },
+    {
+      "bbox": [
+        131.3999,
+        175.07348,
+        371.12083,
+        185.63348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            175.08068,
+            139.85976,
+            185.04068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            139.3199,
+            177.15668,
+            143.41155,
+            184.11668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "o"
+        },
+        {
+          "bbox": [
+            160.7999,
+            175.07348,
+            371.12083,
+            185.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Totalfactoredstaticmoment,N⋅mm,Sec6.5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 38,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "po = Total factored static moment, N⋅mm, Sec 6.5"
+    },
+    {
+      "bbox": [
+        131.3999,
+        194.99348,
+        484.32071,
+        205.55348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            195.00068,
+            139.85976,
+            204.96068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            139.3199,
+            197.07668,
+            143.68942,
+            204.03668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "\\"
+        },
+        {
+          "bbox": [
+            160.7999,
+            194.99348,
+            484.32071,
+            205.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Requiredplasticmomentstrengthofshearheadcrosssection,N⋅mm,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 59,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "p\\ = Required plastic moment strength of shear head cross section, N⋅mm,"
+    },
+    {
+      "bbox": [
+        173.8799,
+        209.03348,
+        205.03997,
+        219.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            209.03348,
+            205.03997,
+            219.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Sec6.4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "Sec 6.4"
+    },
+    {
+      "bbox": [
+        131.3999,
+        229.07348,
+        484.32081,
+        239.63348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            229.08068,
+            139.85976,
+            239.04068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            139.3199,
+            231.15668,
+            147.43493,
+            238.11668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "\\(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)"
+        },
+        {
+          "bbox": [
+            160.7999,
+            229.07348,
+            484.32081,
+            239.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Probableflexuralstrengthofmembers,withorwithoutaxialload,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 58,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "p\\(cid:7) = Probable flexural strength of members, with or without axial load,"
+    },
+    {
+      "bbox": [
+        173.8799,
+        242.99348,
+        484.17686,
+        253.55348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            242.99348,
+            484.17686,
+            253.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "determinedusingthepropertiesofthememberatthejointfaces"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 54,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "determined using the properties of the member at the joint faces"
+    },
+    {
+      "bbox": [
+        173.8799,
+        257.03348,
+        483.67711,
+        267.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            257.03348,
+            453.08966,
+            267.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "assumingatensilestressinthelongitudinalbarsofatleast"
+        },
+        {
+          "bbox": [
+            456.9598,
+            257.04068,
+            481.14739,
+            267.00068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "1.25(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            479.2798,
+            259.11668,
+            483.67711,
+            266.07668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 11,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 52,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "assuming a tensile stress in the longitudinal bars of at least 1.25(cid:6)(cid:8)"
+    },
+    {
+      "bbox": [
+        173.8799,
+        271.07348,
+        429.43914,
+        281.63348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            271.07348,
+            315.36555,
+            281.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "andastrengthreductionfactor,"
+        },
+        {
+          "bbox": [
+            317.5199,
+            271.08068,
+            324.30965,
+            281.04068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)"
+        },
+        {
+          "bbox": [
+            324.5999,
+            271.07348,
+            429.43914,
+            281.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": ",of1.0,N⋅mm,Sec8.3.8"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 48,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "and a strength reduction factor, (cid:141), of 1.0, N⋅mm, Sec 8.3.8"
+    },
+    {
+      "bbox": [
+        131.3999,
+        290.99348,
+        484.28892,
+        301.55348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            291.00068,
+            139.85976,
+            300.96068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            139.3199,
+            293.07668,
+            142.68214,
+            300.03668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)"
+        },
+        {
+          "bbox": [
+            160.7999,
+            290.99348,
+            484.28892,
+            301.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Factoredmomentduetoloadscausingappreciablesway,N⋅mm,Sec"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 56,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "p(cid:4) = Factored moment due to loads causing appreciable sway, N⋅mm, Sec"
+    },
+    {
+      "bbox": [
+        173.8799,
+        305.03348,
+        187.75976,
+        315.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            305.03348,
+            187.75976,
+            315.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "6.3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "6.3"
+    },
+    {
+      "bbox": [
+        131.3999,
+        325.07348,
+        470.00804,
+        335.63348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            325.08068,
+            139.85976,
+            335.04068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            139.3199,
+            327.15668,
+            143.82836,
+            334.11668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "k"
+        },
+        {
+          "bbox": [
+            160.7999,
+            325.07348,
+            470.00804,
+            335.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Factoredmomentatsection,N⋅mm,Sections6.3,6.4,6.5,6.6,8.3.6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 59,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "pk = Factored moment at section, N⋅mm, Sections 6.3, 6.4, 6.5, 6.6, 8.3.6"
+    },
+    {
+      "bbox": [
+        131.3999,
+        344.99348,
+        484.2913,
+        355.55348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            345.00068,
+            139.85976,
+            354.96068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            139.3199,
+            347.07668,
+            148.22189,
+            354.03668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "k{"
+        },
+        {
+          "bbox": [
+            160.7999,
+            344.99348,
+            484.2913,
+            355.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Momentatmidheightofwallduetofactoredlateralandeccentric"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 56,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "pk{ = Moment at mid height of wall due to factored lateral and eccentric"
+    },
+    {
+      "bbox": [
+        173.8799,
+        359.03348,
+        408.56024,
+        369.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            359.03348,
+            297.53108,
+            369.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "verticalloads,notincluding"
+        },
+        {
+          "bbox": [
+            299.8799,
+            359.04068,
+            306.04337,
+            369.00068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "Ž"
+        },
+        {
+          "bbox": [
+            304.5599,
+            361.11668,
+            308.94331,
+            368.07668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)"
+        },
+        {
+          "bbox": [
+            311.6399,
+            359.03348,
+            408.56024,
+            369.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "effects,N⋅mm,Sec6.6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 45,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "vertical loads, not including Ž(cid:143) effects, N⋅mm, Sec 6.6"
+    },
+    {
+      "bbox": [
+        131.3999,
+        379.07348,
+        484.32069,
+        389.63348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            379.08068,
+            139.85976,
+            389.04068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            139.3199,
+            381.15668,
+            143.24483,
+            388.11668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "M"
+        },
+        {
+          "bbox": [
+            160.7999,
+            379.07348,
+            484.32069,
+            389.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Momentresistancecontributedbyshearheadreinforcement,N⋅mm,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 58,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "pM = Moment resistance contributed by shear head reinforcement, N⋅mm,"
+    },
+    {
+      "bbox": [
+        173.8799,
+        392.99348,
+        205.03997,
+        403.55348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            392.99348,
+            205.03997,
+            403.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Sec6.4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "Sec 6.4"
+    },
+    {
+      "bbox": [
+        131.3999,
+        413.03348,
+        484.32735,
+        423.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            413.04068,
+            139.85976,
+            423.00068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            139.0799,
+            415.11668,
+            143.10208,
+            422.07668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)"
+        },
+        {
+          "bbox": [
+            160.7999,
+            413.03348,
+            484.32735,
+            423.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Smallerfactoredendmomentonacompressionmember,tobetaken"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 55,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "p(cid:28) = Smaller factored end moment on a compression member, to be taken"
+    },
+    {
+      "bbox": [
+        173.8799,
+        427.07338,
+        484.29171,
+        437.63338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            427.07338,
+            484.29171,
+            437.63338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "aspositiveifmemberisbentinsinglecurvature,andnegativeifbent"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "as positive if member is bent in single curvature, and negative if bent"
+    },
+    {
+      "bbox": [
+        173.8799,
+        440.99338,
+        329.83946,
+        451.55338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            440.99338,
+            329.83946,
+            451.55338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "indoublecurvature,N⋅mm,Sec6.3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "in double curvature, N⋅mm, Sec 6.3"
+    },
+    {
+      "bbox": [
+        131.3999,
+        460.31338,
+        484.26207,
+        470.87338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            460.32058,
+            139.85976,
+            470.28058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            139.0799,
+            462.39658,
+            151.0824,
+            469.35658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)h(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)"
+        },
+        {
+          "bbox": [
+            160.7999,
+            460.31338,
+            484.26207,
+            470.87338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Factoredendmomentonacompressionmemberattheendatwhich"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 53,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "p(cid:28)h(cid:4) = Factored end moment on a compression member at the end at which"
+    },
+    {
+      "bbox": [
+        170.52144,
+        473.27338,
+        484.28932,
+        483.83338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            170.52144,
+            473.28058,
+            182.02258,
+            483.2405
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.95991,
+          "text": "M"
+        },
+        {
+          "bbox": [
+            179.85418,
+            473.80234,
+            185.64916,
+            480.28234
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.48,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            185.6399,
+            473.27338,
+            484.28932,
+            483.83338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "acts,duetoloadsthatcausenoappreciablesidesway,calculated"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.95991
+        },
+        {
+          "characters": 56,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "M1acts, due to loads that cause no appreciable side sway, calculated"
+    },
+    {
+      "bbox": [
+        173.8799,
+        486.35338,
+        421.04016,
+        496.91338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            486.35338,
+            421.04016,
+            496.91338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "usingafirst-orderelasticframeanalysis,N⋅mm,Sec6.3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 49,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "using a first-order elastic frame analysis, N⋅mm, Sec 6.3"
+    },
+    {
+      "bbox": [
+        127.83911,
+        505.31338,
+        484.26558,
+        515.87338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            127.83911,
+            505.31338,
+            140.03312,
+            515.87331
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.55993,
+          "text": "M"
+        },
+        {
+          "bbox": [
+            140.0399,
+            505.85962,
+            142.82648,
+            510.89962
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 5.04,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            141.10025,
+            505.85961,
+            144.98362,
+            510.90014
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 5.04053,
+          "text": "s"
+        },
+        {
+          "bbox": [
+            160.7999,
+            505.31338,
+            484.26558,
+            515.87338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Factoredendmomentoncompressionmemberattheendatwhich"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 5.04
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 5.04053
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 52,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "M1s = Factored end moment on compression member at the end at which"
+    },
+    {
+      "bbox": [
+        170.31911,
+        518.27338,
+        484.29014,
+        528.83338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            170.31911,
+            518.27338,
+            182.51312,
+            528.83331
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.55993,
+          "text": "M"
+        },
+        {
+          "bbox": [
+            182.5199,
+            519.27658,
+            186.36841,
+            526.23658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            186.3599,
+            518.27338,
+            484.29014,
+            528.83338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "acts,duetoloadsthatcauseappreciablesidesway,calculated"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 54,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "M1acts, due to loads that cause appreciable side sway, calculated"
+    },
+    {
+      "bbox": [
+        173.8799,
+        531.35338,
+        421.04016,
+        541.91338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            531.35338,
+            421.04016,
+            541.91338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "usingafirst-orderelasticframeanalysis,N⋅mm,Sec6.3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 49,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "using a first-order elastic frame analysis, N⋅mm, Sec 6.3"
+    },
+    {
+      "bbox": [
+        127.83911,
+        550.31338,
+        484.31161,
+        560.87338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            127.83911,
+            550.31338,
+            140.03312,
+            560.87331
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.55993,
+          "text": "M"
+        },
+        {
+          "bbox": [
+            140.0399,
+            551.31658,
+            143.88841,
+            558.27658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            160.7999,
+            550.31338,
+            484.31161,
+            560.87338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Largerfactoredendmomentoncompressionmember.Iftransverse"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 56,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "M2 = Larger factored end moment on compression member. If transverse"
+    },
+    {
+      "bbox": [
+        173.8799,
+        563.27338,
+        484.16772,
+        573.83338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            563.27338,
+            326.64439,
+            573.83338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "loadingoccursbetweensupports,"
+        },
+        {
+          "bbox": [
+            329.5199,
+            563.28058,
+            337.97975,
+            573.24058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            337.4399,
+            565.35658,
+            341.46208,
+            572.31658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "q"
+        },
+        {
+          "bbox": [
+            344.1599,
+            563.27338,
+            484.16772,
+            573.83338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "istakenasthelargestmoment"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 54,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "loading occurs between supports, pq is taken as the largest moment"
+    },
+    {
+      "bbox": [
+        173.8799,
+        576.35338,
+        471.80074,
+        586.91338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            576.35338,
+            309.19783,
+            586.91338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "occurringinmember.Valueof"
+        },
+        {
+          "bbox": [
+            311.3999,
+            576.36058,
+            319.85975,
+            586.32058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            319.3199,
+            578.43658,
+            323.34208,
+            585.39658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "q"
+        },
+        {
+          "bbox": [
+            325.3199,
+            576.35338,
+            471.80074,
+            586.91338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "isalwayspositive,N⋅mm,Sec6.3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 53,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "occurring in member. Value of pq is always positive, N⋅mm, Sec 6.3"
+    },
+    {
+      "bbox": [
+        131.3999,
+        595.31338,
+        337.28084,
+        605.87338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            595.32058,
+            139.85976,
+            605.28058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            139.3199,
+            597.39658,
+            158.22882,
+            604.35658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "q,fgh"
+        },
+        {
+          "bbox": [
+            160.7999,
+            595.31338,
+            255.07556,
+            605.87338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Minimumvalueof"
+        },
+        {
+          "bbox": [
+            257.2799,
+            595.32058,
+            265.73975,
+            605.28058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            265.1999,
+            597.39658,
+            269.22208,
+            604.35658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "q"
+        },
+        {
+          "bbox": [
+            269.6399,
+            595.31338,
+            337.28084,
+            605.87338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": ",N⋅mm,Sec6.3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 2,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 27,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "pq,fgh= Minimum value of pq, N⋅mm, Sec 6.3"
+    },
+    {
+      "bbox": [
+        131.3999,
+        614.27338,
+        484.26558,
+        624.83338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            614.28058,
+            139.85976,
+            624.24058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            139.3199,
+            616.35658,
+            151.3224,
+            623.31658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "qh(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)"
+        },
+        {
+          "bbox": [
+            160.7999,
+            614.27338,
+            484.26558,
+            624.83338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Factoredendmomentoncompressionmemberattheendatwhich"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 52,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "pqh(cid:4) = Factored end moment on compression member at the end at which"
+    },
+    {
+      "bbox": [
+        170.52144,
+        627.35338,
+        484.29244,
+        637.91338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            170.52144,
+            627.36058,
+            182.02258,
+            637.3205
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.95991,
+          "text": "M"
+        },
+        {
+          "bbox": [
+            179.85418,
+            627.88234,
+            185.64916,
+            634.36234
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.48,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            185.6399,
+            627.35338,
+            484.29244,
+            637.91338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "acts,duetoloadsthatcausenoappreciablesidesway,calculated"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.95991
+        },
+        {
+          "characters": 56,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "M2acts, due to loads that cause no appreciable side sway, calculated"
+    },
+    {
+      "bbox": [
+        173.8799,
+        640.31338,
+        421.04016,
+        650.87338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            640.31338,
+            421.04016,
+            650.87338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "usingafirst-orderelasticframeanalysis,N⋅mm,Sec6.3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 49,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "using a first-order elastic frame analysis, N⋅mm, Sec 6.3"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 37,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 6"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 415,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3463   phq =Additional nominal flexural strength at section due to added compression steel -(cid:4)r and additional tension steel -(cid:4)q, Sec 6.3.15.1, and moment of resistance developed by the web of a T-beam, Sec 6.3.15.2 po =Total factored static moment, N⋅mm, Sec 6.5 p\\ =Required plastic moment strength of shear head cross section, N⋅mm, Sec 6.4 p\\(cid:7) =Probable flexural strength of members, with or without axial load, determined using the properties of the member at the joint faces assuming a tensile stress in the longitudinal bars of at least 1.25(cid:6)(cid:8) and a strength reduction factor, (cid:141), of 1.0, N⋅mm, Sec 8.3.8 p(cid:4) =Factored moment due to loads causing appreciable sway, N⋅mm, Sec 6.3 pk =Factored moment at section, N⋅mm, Sections 6.3, 6.4, 6.5, 6.6, 8.3.6 pk{ =Moment at mid height of wall due to factored lateral and eccentric vertical loads, not including Ž(cid:143) effects, N⋅mm, Sec 6.6 pM =Moment resistance contributed by shear head reinforcement, N⋅mm, Sec 6.4 p(cid:28) =Smaller factored end moment on a compression member, to be taken as positive if member is bent in single curvature, and negative if bent in double curvature, N⋅mm, Sec 6.3 p(cid:28)h(cid:4) =Factored end moment on a compression member at the end at which M1acts, due to loads that cause no appreciable side sway, calculated using a first-order elastic frame analysis, N⋅mm, Sec 6.3 M1s =Factored end moment on compression member at the end at which M1acts, due to loads that cause appreciable side sway, calculated using a first-order elastic frame analysis, N⋅mm, Sec 6.3 M2 =Larger factored end moment on compression member. If transverse loading occurs between supports, pq is taken as the largest moment occurring in member. Value of pq is always positive, N⋅mm, Sec 6.3 pq,fgh=Minimum value of pq, N⋅mm, Sec 6.3 pqh(cid:4) =Factored end moment on compression member at the end at which M2acts, due to loads that cause no appreciable side sway, calculated using a first-order elastic frame analysis, N⋅mm, Sec 6.3 BNBC 2020Part VIChapter 6",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3463\nphq = Additional nominal flexural strength at section due to added\nr\ncompression steel -(cid:4) and additional tension steel -(cid:4)q, Sec 6.3.15.1,\nand moment of resistance developed by the web of a T-beam, Sec\n6.3.15.2\npo = Total factored static moment, N⋅mm, Sec 6.5\np\\ = Required plastic moment strength of shear head cross section, N⋅mm,\nSec 6.4\np\\(cid:7) = Probable flexural strength of members, with or without axial load,\ndetermined using the properties of the member at the joint faces\nassuming a tensile stress in the longitudinal bars of at least 1.25(cid:6)(cid:8)\nand a strength reduction factor, (cid:141), of 1.0, N⋅mm, Sec 8.3.8\np(cid:4) = Factored moment due to loads causing appreciable sway, N⋅mm, Sec\n6.3\npk = Factored moment at section, N⋅mm, Sections 6.3, 6.4, 6.5, 6.6, 8.3.6\npk{ = Moment at mid height of wall due to factored lateral and eccentric\nvertical loads, not including Ž(cid:143) effects, N⋅mm, Sec 6.6\npM = Moment resistance contributed by shear head reinforcement, N⋅mm,\nSec 6.4\np(cid:28) = Smaller factored end moment on a compression member, to be taken\nas positive if member is bent in single curvature, and negative if bent\nin double curvature, N⋅mm, Sec 6.3\np(cid:28)h(cid:4) = Factored end moment on a compression member at the end at which\nM1acts, due to loads that cause no appreciable side sway, calculated\nusing a first-order elastic frame analysis, N⋅mm, Sec 6.3\nM1s = Factored end moment on compression member at the end at which\nM1acts, due to loads that cause appreciable side sway, calculated\nusing a first-order elastic frame analysis, N⋅mm, Sec 6.3\nM2 = Larger factored end moment on compression member. If transverse\nloading occurs between supports, pq is taken as the largest moment\noccurring in member. Value of pq is always positive, N⋅mm, Sec 6.3\npq,fgh= Minimum value of pq, N⋅mm, Sec 6.3\npqh(cid:4) = Factored end moment on compression member at the end at which\nM2acts, due to loads that cause no appreciable side sway, calculated\nusing a first-order elastic frame analysis, N⋅mm, Sec 6.3\nBNBC 2020 Part VI Chapter 6",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

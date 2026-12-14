@@ -1,0 +1,3060 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4331\nK.6 Design Requirements for Shear Loading\nK.6.1 Steel Strength of Anchor in Shear\nK.6.1.1 For an anchor in shear, the nominal strength governed by steel, , shall be\nevaluated by calculations based on the properties of the anchor material and ; t(cid:10)h}e physical\ndimensions of the anchor.\nK.6.1.2 For a single anchor or group of anchors in shear, the nominal strength, , shall\nnot exceed (a) to (c):\n;(cid:10)}\n(a) For cast-in headed stud anchor\n(6.K.19)\n;(cid:10)} =(cid:8)(cid:5)(cid:10)n,’32(cid:6)}\nWhere, is the number of anchors in the group, is the effective cross-\nsectional area of (cid:8) a single anchor in shear, mm2, and sha (cid:5) ll(cid:10) nn,’ot be taken greater than\nthe smaller of 1.9f and 860 MPa.\n32(cid:6)}\nya\n(b) For cast-in headed bolt and hooked bolt anchors and for post-installed anchors where\nsleeves do not extend through the shear plane\n(6.K.20)\n;(cid:10)} =0.6(cid:8)(cid:5)(cid:10)n,’32(cid:6)}\nWhere, n is the number of anchors in the group, is the effective cross-sectional area\nof a single anchor in shear, mm2, and shall (cid:5) n(cid:10)ont,’ be taken greater than the smaller of\nand 860 MPa.\n32(cid:6)}\n1.93E}\n(c) For post-installed anchors where sleeves extend through the shear plane, shall be\nbased on the results of tests performed and evaluated according to A\n;(cid:10)C}I\n355.2.\nAlternatively, Eq. 6.K.20 shall be permitted to be used.\nClarification for Section K.6.1.2: The nominal shear strength of anchors is best\nrepresented as a function of rather than because the large majority of anchor\nmaterials do not exhibit a wel 3 l2-d(cid:6)}e fined yield p 3 oEi}nt. Welded studs develop a higher steel\nshear strength than headed anchors due to the fixity provided by the weld between the\nstuds and the base plate. The use of Eq. 6.K.19 and 6.K.20 with 6.2.2 load factors and the\n-factors of K.4.4 give design strengths consistent with the AISC Load and Resistance\n(cid:12)\nFactor Design Specifications. K.19\nThe limitation of on is to ensure that, under service load conditions, the\n1.93E} 32(cid:6)}\nanchor stress does not exceed . The limit on of was determined by\nconverting the LRFD provisions t 3 oE }corresponding ser 3 v2i(cid:6)c}e leve 1 l . c 9 o 3En}ditions as discussed in\nClarification for K.5.1.2.\nThe effective cross-sectional area of an anchor should be provided by the manufacturer\nof expansion anchors with reduced cross-sectional area for the expansion mechanism.\nFor threaded bolts, ANSI/ASME B1.1K.1 defines as\n(cid:5)(cid:10)n,’\n2\n 0.9743\nA  d  \nse,V  a \n4 n\nt\n\nBNBC 2020 Part VI Appendix",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.9483,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.9483,
+            83.8923
+          ],
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20214331"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4331"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.5414,
+        334.14667,
+        107.5014
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            97.5414,
+            334.14667,
+            107.5014
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "K.6DesignRequirementsforShearLoading"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "K.6 Design Requirements for Shear Loading"
+    },
+    {
+      "bbox": [
+        125.9999,
+        116.3817,
+        306.10412,
+        126.3417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            116.3817,
+            306.10412,
+            126.3417
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "K.6.1SteelStrengthofAnchorinShear"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 33,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "K.6.1 Steel Strength of Anchor in Shear"
+    },
+    {
+      "bbox": [
+        125.9989,
+        133.96921,
+        484.49322,
+        143.84321
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            133.96921,
+            484.49322,
+            143.84321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "K.6.1.1Forananchorinshear,thenominalstrengthgovernedbysteel,,shallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "K.6.1.1 For an anchor in shear, the nominal strength governed by steel, , shall be"
+    },
+    {
+      "bbox": [
+        125.9999,
+        141.60078,
+        484.41182,
+        155.36321
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            145.48921,
+            433.08056,
+            155.36321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "evaluatedbycalculationsbasedonthepropertiesoftheanchormaterialand"
+        },
+        {
+          "bbox": [
+            433.43865,
+            141.60078,
+            439.65183,
+            151.56078
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": ";"
+        },
+        {
+          "bbox": [
+            436.07287,
+            145.48921,
+            438.81262,
+            155.36321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "t"
+        },
+        {
+          "bbox": [
+            437.27835,
+            143.67678,
+            440.64058,
+            150.63678
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        },
+        {
+          "bbox": [
+            438.83318,
+            145.48921,
+            443.7608,
+            155.36321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            440.64058,
+            143.67678,
+            444.98232,
+            150.63678
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "}"
+        },
+        {
+          "bbox": [
+            443.75282,
+            145.48921,
+            484.41182,
+            155.36321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "ephysical"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 9,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "evaluated by calculations based on the properties of the anchor material and ; t(cid:10)h}e physical"
+    },
+    {
+      "bbox": [
+        126.00135,
+        157.00921,
+        229.26276,
+        166.88321
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00135,
+            157.00921,
+            229.26276,
+            166.88321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "dimensionsoftheanchor."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "dimensions of the anchor."
+    },
+    {
+      "bbox": [
+        126.00135,
+        174.64921,
+        484.41894,
+        184.52321
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00135,
+            174.64921,
+            484.41894,
+            184.52321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "K.6.1.2Forasingleanchororgroupofanchorsinshear,thenominalstrength,,shall"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "K.6.1.2 For a single anchor or group of anchors in shear, the nominal strength, , shall"
+    },
+    {
+      "bbox": [
+        126.00135,
+        186.16911,
+        209.37833,
+        196.04321
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00135,
+            186.16911,
+            209.37833,
+            196.04321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "notexceed(a)to(c):"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "not exceed (a) to (c):"
+    },
+    {
+      "bbox": [
+        448.2,
+        182.28078,
+        459.74367,
+        192.24078
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            448.2,
+            182.28078,
+            454.41317,
+            192.24078
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": ";"
+        },
+        {
+          "bbox": [
+            452.03969,
+            184.35678,
+            459.74367,
+            191.31678
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)}"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": ";(cid:10)}"
+    },
+    {
+      "bbox": [
+        126.00144,
+        203.68911,
+        262.2401,
+        213.56311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00144,
+            203.68911,
+            262.2401,
+            213.56311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(a)Forcast-inheadedstudanchor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "(a) For cast-in headed stud anchor"
+    },
+    {
+      "bbox": [
+        452.16056,
+        221.68911,
+        486.04097,
+        231.56311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            452.16056,
+            221.68911,
+            486.04097,
+            231.56311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(6.K.19)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "(6.K.19)"
+    },
+    {
+      "bbox": [
+        198.00038,
+        229.32068,
+        265.34323,
+        239.28068
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00038,
+            229.32068,
+            204.21356,
+            239.28068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": ";"
+        },
+        {
+          "bbox": [
+            201.84007,
+            231.39668,
+            209.54405,
+            238.35668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)}"
+        },
+        {
+          "bbox": [
+            212.99983,
+            229.32068,
+            235.36739,
+            239.28068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "=(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            235.44011,
+            231.39668,
+            248.73139,
+            238.35668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)n,’"
+        },
+        {
+          "bbox": [
+            249.36061,
+            229.32068,
+            254.82821,
+            239.28068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            253.32107,
+            231.39668,
+            265.34323,
+            238.35668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "2(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)}"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 17,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": ";(cid:10)} =(cid:8)(cid:5)(cid:10)n,’32(cid:6)}"
+    },
+    {
+      "bbox": [
+        162.00072,
+        240.16911,
+        484.47867,
+        250.04311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00072,
+            240.16911,
+            484.47867,
+            250.04311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "Where,isthenumberofanchorsinthegroup,istheeffectivecross-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "Where, is the number of anchors in the group, is the effective cross-"
+    },
+    {
+      "bbox": [
+        126.00144,
+        247.80068,
+        484.44554,
+        262.28311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00144,
+            252.40911,
+            192.88089,
+            262.28311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "sectionalareaof"
+        },
+        {
+          "bbox": [
+            195.0009,
+            247.80068,
+            200.70708,
+            257.76068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)"
+        },
+        {
+          "bbox": [
+            196.07891,
+            252.40911,
+            314.38367,
+            262.28311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "asingleanchorinshear,mm"
+        },
+        {
+          "bbox": [
+            314.401,
+            251.60282,
+            317.62885,
+            258.07082
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.468,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            317.64083,
+            252.40911,
+            374.0962,
+            262.28311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": ",andsha"
+        },
+        {
+          "bbox": [
+            370.80025,
+            247.80068,
+            377.09295,
+            257.76068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            374.16038,
+            252.40911,
+            379.66005,
+            262.28311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "ll"
+        },
+        {
+          "bbox": [
+            377.16014,
+            249.87668,
+            384.28753,
+            256.83668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)n"
+        },
+        {
+          "bbox": [
+            382.92025,
+            252.40911,
+            387.84786,
+            262.28311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "n"
+        },
+        {
+          "bbox": [
+            384.48136,
+            249.87668,
+            390.44992,
+            256.83668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": ",’"
+        },
+        {
+          "bbox": [
+            387.84008,
+            252.40911,
+            484.44554,
+            262.28311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "otbetakengreaterthan"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.468
+        },
+        {
+          "characters": 68,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 11,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 14,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "sectional area of (cid:8) a single anchor in shear, mm2, and sha (cid:5) ll(cid:10) nn,’ot be taken greater than"
+    },
+    {
+      "bbox": [
+        126.00164,
+        263.92911,
+        263.22264,
+        273.80311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00164,
+            263.92911,
+            195.84535,
+            273.80311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "thesmallerof1.9"
+        },
+        {
+          "bbox": [
+            195.96083,
+            263.92911,
+            198.70058,
+            273.80311
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.874,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            207.36013,
+            263.92911,
+            263.22264,
+            273.80311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "and860MPa."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.874
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "the smaller of 1.9f and 860 MPa."
+    },
+    {
+      "bbox": [
+        341.16105,
+        260.04068,
+        357.14367,
+        270.00068
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            341.16105,
+            260.04068,
+            346.62865,
+            270.00068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            345.12152,
+            262.11668,
+            357.14367,
+            269.07668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "2(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)}"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "32(cid:6)}"
+    },
+    {
+      "bbox": [
+        198.71658,
+        267.56282,
+        204.82764,
+        274.03082
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.71658,
+            267.56282,
+            204.82764,
+            274.03082
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.468,
+          "text": "ya"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.468
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "ya"
+    },
+    {
+      "bbox": [
+        126.00001,
+        281.32911,
+        484.36596,
+        291.20311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00001,
+            281.32911,
+            484.36596,
+            291.20311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(b)Forcast-inheadedboltandhookedboltanchorsandforpost-installedanchorswhere"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "(b) For cast-in headed bolt and hooked bolt anchors and for post-installed anchors where"
+    },
+    {
+      "bbox": [
+        126.00098,
+        292.84911,
+        307.73259,
+        302.72311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00098,
+            292.84911,
+            307.73259,
+            302.72311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "sleevesdonotextendthroughtheshearplane"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "sleeves do not extend through the shear plane"
+    },
+    {
+      "bbox": [
+        452.1611,
+        310.84911,
+        486.04081,
+        320.72311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            452.1611,
+            310.84911,
+            486.04081,
+            320.72311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(6.K.20)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "(6.K.20)"
+    },
+    {
+      "bbox": [
+        198.00092,
+        318.48068,
+        278.42386,
+        328.44068
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00092,
+            318.48068,
+            204.21409,
+            328.44068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": ";"
+        },
+        {
+          "bbox": [
+            201.84061,
+            320.55668,
+            209.54458,
+            327.51668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)}"
+        },
+        {
+          "bbox": [
+            213.00037,
+            318.48068,
+            248.45189,
+            328.44068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "=0.6(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            248.52075,
+            320.55668,
+            261.81203,
+            327.51668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)n,’"
+        },
+        {
+          "bbox": [
+            262.44125,
+            318.48068,
+            267.90884,
+            328.44068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            266.40171,
+            320.55668,
+            278.42386,
+            327.51668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "2(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)}"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 20,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": ";(cid:10)} =0.6(cid:8)(cid:5)(cid:10)n,’32(cid:6)}"
+    },
+    {
+      "bbox": [
+        126.00115,
+        329.32911,
+        484.49326,
+        339.20311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00115,
+            329.32911,
+            155.10436,
+            339.20311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "Where,"
+        },
+        {
+          "bbox": [
+            157.80062,
+            329.32911,
+            162.72824,
+            339.20311
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.874,
+          "text": "n"
+        },
+        {
+          "bbox": [
+            165.481,
+            329.32911,
+            484.49326,
+            339.20311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "isthenumberofanchorsinthegroup,istheeffectivecross-sectionalarea"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.874
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "Where, n is the number of anchors in the group, is the effective cross-sectional area"
+    },
+    {
+      "bbox": [
+        126.00215,
+        336.96068,
+        484.47756,
+        351.44311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00215,
+            341.56911,
+            255.46426,
+            351.44311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "ofasingleanchorinshear,mm"
+        },
+        {
+          "bbox": [
+            255.47969,
+            340.76282,
+            258.70754,
+            347.23082
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.468,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            258.71952,
+            341.56911,
+            320.49931,
+            351.44311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": ",andshall"
+        },
+        {
+          "bbox": [
+            321.12072,
+            336.96068,
+            327.41342,
+            346.92068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            323.7594,
+            341.56911,
+            328.68702,
+            351.44311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "n"
+        },
+        {
+          "bbox": [
+            327.48061,
+            339.03668,
+            330.84285,
+            345.99668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        },
+        {
+          "bbox": [
+            328.67933,
+            341.56911,
+            333.60695,
+            351.44311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "o"
+        },
+        {
+          "bbox": [
+            330.84285,
+            339.03668,
+            334.608,
+            345.99668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "n"
+        },
+        {
+          "bbox": [
+            333.71924,
+            341.56911,
+            336.459,
+            351.44311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "t"
+        },
+        {
+          "bbox": [
+            334.9231,
+            339.03668,
+            340.89186,
+            345.99668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": ",’"
+        },
+        {
+          "bbox": [
+            339.59424,
+            341.56911,
+            484.47756,
+            351.44311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "betakengreaterthanthesmallerof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.468
+        },
+        {
+          "characters": 67,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 11,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 7,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "of a single anchor in shear, mm2, and shall (cid:5) n(cid:10)ont,’ be taken greater than the smaller of"
+    },
+    {
+      "bbox": [
+        154.5608,
+        353.44911,
+        210.42428,
+        363.32311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            154.5608,
+            353.44911,
+            210.42428,
+            363.32311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "and860MPa."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "and 860 MPa."
+    },
+    {
+      "bbox": [
+        281.9992,
+        349.20068,
+        297.98182,
+        359.16068
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            281.9992,
+            349.20068,
+            287.4668,
+            359.16068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            285.95967,
+            351.27668,
+            297.98182,
+            358.23668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "2(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)}"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "32(cid:6)}"
+    },
+    {
+      "bbox": [
+        126.00017,
+        361.08068,
+        151.46288,
+        371.04068
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00017,
+            361.08068,
+            144.55203,
+            371.04068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "1.93"
+        },
+        {
+          "bbox": [
+            142.68041,
+            363.15668,
+            151.46288,
+            370.11668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "E}"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 4,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "1.93E}"
+    },
+    {
+      "bbox": [
+        126.00039,
+        372.16911,
+        484.49467,
+        382.04311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00039,
+            372.16911,
+            484.49467,
+            382.04311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(c)Forpost-installedanchorswheresleevesextendthroughtheshearplane,shallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "(c) For post-installed anchors where sleeves extend through the shear plane, shall be"
+    },
+    {
+      "bbox": [
+        125.99648,
+        383.68911,
+        443.0693,
+        393.56311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99648,
+            383.68911,
+            443.0693,
+            393.56311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "basedontheresultsoftestsperformedandevaluatedaccordingtoA"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "based on the results of tests performed and evaluated according to A"
+    },
+    {
+      "bbox": [
+        437.99954,
+        379.80068,
+        452.91516,
+        393.56311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            437.99954,
+            379.80068,
+            444.21271,
+            389.76068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": ";"
+        },
+        {
+          "bbox": [
+            441.83923,
+            381.87668,
+            445.20147,
+            388.83668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        },
+        {
+          "bbox": [
+            443.03357,
+            383.68911,
+            449.60701,
+            393.56311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "C"
+        },
+        {
+          "bbox": [
+            445.20147,
+            381.87668,
+            449.54321,
+            388.83668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "}"
+        },
+        {
+          "bbox": [
+            449.63336,
+            383.68911,
+            452.91516,
+            393.56311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "I"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 9,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": ";(cid:10)C}I"
+    },
+    {
+      "bbox": [
+        459.47328,
+        383.68911,
+        484.61641,
+        393.56311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            459.47328,
+            383.68911,
+            484.61641,
+            393.56311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "355.2."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "355.2."
+    },
+    {
+      "bbox": [
+        126.00273,
+        395.20911,
+        346.74126,
+        405.08311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00273,
+            395.20911,
+            346.74126,
+            405.08311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "Alternatively,Eq.6.K.20shallbepermittedtobeused."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 48,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "Alternatively, Eq. 6.K.20 shall be permitted to be used."
+    },
+    {
+      "bbox": [
+        126.00273,
+        412.72911,
+        484.41411,
+        422.60311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00273,
+            412.72911,
+            484.41411,
+            422.60311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "ClarificationforSectionK.6.1.2:Thenominalshearstrengthofanchorsisbest"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "Clarification for Section K.6.1.2: The nominal shear strength of anchors is best"
+    },
+    {
+      "bbox": [
+        126.00273,
+        424.60911,
+        484.35901,
+        434.48311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00273,
+            424.60911,
+            484.35901,
+            434.48311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "representedasafunctionofratherthanbecausethelargemajorityofanchor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "represented as a function of rather than because the large majority of anchor"
+    },
+    {
+      "bbox": [
+        126.00174,
+        432.24068,
+        484.4096,
+        446.96311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00174,
+            437.08901,
+            248.01529,
+            446.96311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "materialsdonotexhibitawel"
+        },
+        {
+          "bbox": [
+            246.72093,
+            432.24068,
+            252.18852,
+            442.20068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            248.15552,
+            437.08901,
+            250.89528,
+            446.96301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "l"
+        },
+        {
+          "bbox": [
+            250.68139,
+            434.31668,
+            255.18985,
+            441.27668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            250.91544,
+            437.08901,
+            259.08293,
+            446.96301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "-d"
+        },
+        {
+          "bbox": [
+            255.24165,
+            434.31668,
+            262.70355,
+            441.27668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)}"
+        },
+        {
+          "bbox": [
+            259.19511,
+            437.08901,
+            315.59689,
+            446.96301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "efinedyieldp"
+        },
+        {
+          "bbox": [
+            314.04178,
+            432.24068,
+            319.50937,
+            442.20068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            315.71388,
+            437.08901,
+            320.6415,
+            446.96301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "o"
+        },
+        {
+          "bbox": [
+            317.64193,
+            434.31668,
+            322.03924,
+            441.27668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "E"
+        },
+        {
+          "bbox": [
+            320.75368,
+            437.08901,
+            323.49343,
+            446.96301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "i"
+        },
+        {
+          "bbox": [
+            322.08215,
+            434.31668,
+            326.42389,
+            441.27668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "}"
+        },
+        {
+          "bbox": [
+            323.5136,
+            437.08901,
+            484.4096,
+            446.96301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "nt.Weldedstudsdevelopahighersteel"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 11,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 2,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "materials do not exhibit a wel 3 l2-d(cid:6)}e fined yield p 3 oEi}nt. Welded studs develop a higher steel"
+    },
+    {
+      "bbox": [
+        126.00053,
+        448.60901,
+        484.36836,
+        458.48301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00053,
+            448.60901,
+            484.36836,
+            458.48301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "shearstrengththanheadedanchorsduetothefixityprovidedbytheweldbetweenthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "shear strength than headed anchors due to the fixity provided by the weld between the"
+    },
+    {
+      "bbox": [
+        126.00053,
+        460.12901,
+        484.36863,
+        470.00301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00053,
+            460.12901,
+            484.36863,
+            470.00301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "studsandthebaseplate.TheuseofEq.6.K.19and6.K.20with6.2.2loadfactorsandthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "studs and the base plate. The use of Eq. 6.K.19 and 6.K.20 with 6.2.2 load factors and the"
+    },
+    {
+      "bbox": [
+        133.07905,
+        471.76901,
+        484.48626,
+        481.64301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            133.07905,
+            471.76901,
+            484.48626,
+            481.64301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "-factorsofK.4.4givedesignstrengthsconsistentwiththeAISCLoadandResistance"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "-factors of K.4.4 give design strengths consistent with the AISC Load and Resistance"
+    },
+    {
+      "bbox": [
+        125.99953,
+        479.40058,
+        132.78928,
+        489.36058
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99953,
+            479.40058,
+            132.78928,
+            489.36058
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "(cid:12)"
+    },
+    {
+      "bbox": [
+        125.99953,
+        482.48272,
+        259.309,
+        493.16301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99953,
+            483.28901,
+            243.90115,
+            493.16301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "FactorDesignSpecifications."
+        },
+        {
+          "bbox": [
+            246.48103,
+            482.48272,
+            259.309,
+            488.95072
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.468,
+          "text": "K.19"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.468
+        },
+        {
+          "characters": 27,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "Factor Design Specifications. K.19"
+    },
+    {
+      "bbox": [
+        126.00137,
+        501.16901,
+        484.49054,
+        511.04301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00137,
+            501.16901,
+            484.49054,
+            511.04301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "Thelimitationofonistoensurethat,underserviceloadconditions,the"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "The limitation of on is to ensure that, under service load conditions, the"
+    },
+    {
+      "bbox": [
+        202.20063,
+        508.80058,
+        261.0237,
+        518.76058
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            202.20063,
+            508.80058,
+            220.75219,
+            518.76058
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "1.93"
+        },
+        {
+          "bbox": [
+            218.88088,
+            510.87658,
+            227.66284,
+            517.83658
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "E}"
+        },
+        {
+          "bbox": [
+            245.04108,
+            508.80058,
+            250.50867,
+            518.76058
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            249.00154,
+            510.87658,
+            261.0237,
+            517.83658
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "2(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)}"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 5,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "1.93E} 32(cid:6)}"
+    },
+    {
+      "bbox": [
+        126.00069,
+        514.00901,
+        484.56434,
+        523.88301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00069,
+            514.00901,
+            484.56434,
+            523.88301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "anchorstressdoesnotexceed.Thelimitonofwasdeterminedby"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "anchor stress does not exceed . The limit on of was determined by"
+    },
+    {
+      "bbox": [
+        126.00098,
+        521.64058,
+        484.43776,
+        536.48301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00098,
+            526.60901,
+            260.85654,
+            536.48301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "convertingtheLRFDprovisionst"
+        },
+        {
+          "bbox": [
+            258.95993,
+            521.64058,
+            264.42752,
+            531.60058
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            260.87671,
+            526.60901,
+            265.80433,
+            536.48301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "o"
+        },
+        {
+          "bbox": [
+            262.56007,
+            523.71658,
+            271.34203,
+            530.67658
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "E}"
+        },
+        {
+          "bbox": [
+            268.43652,
+            526.60901,
+            339.75541,
+            536.48301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "correspondingser"
+        },
+        {
+          "bbox": [
+            338.52047,
+            521.64058,
+            343.98806,
+            531.60058
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            339.83306,
+            526.60901,
+            344.76068,
+            536.48301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "v"
+        },
+        {
+          "bbox": [
+            342.48093,
+            523.71658,
+            346.98939,
+            530.67658
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            344.7529,
+            526.60901,
+            347.49265,
+            536.48301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "i"
+        },
+        {
+          "bbox": [
+            347.04119,
+            523.71658,
+            350.09777,
+            530.67658
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            347.51292,
+            526.60901,
+            351.88864,
+            536.48301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "c"
+        },
+        {
+          "bbox": [
+            350.16135,
+            523.71658,
+            354.50309,
+            530.67658
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "}"
+        },
+        {
+          "bbox": [
+            351.95272,
+            526.60901,
+            375.52798,
+            536.48301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "eleve"
+        },
+        {
+          "bbox": [
+            373.32023,
+            521.64058,
+            378.82758,
+            531.60058
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            375.59216,
+            526.60901,
+            378.33192,
+            536.48301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "l"
+        },
+        {
+          "bbox": [
+            378.84315,
+            521.64058,
+            380.88107,
+            531.60058
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "."
+        },
+        {
+          "bbox": [
+            380.87208,
+            526.60901,
+            385.24781,
+            536.48301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "c"
+        },
+        {
+          "bbox": [
+            380.88107,
+            521.64058,
+            386.38843,
+            531.60058
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "9"
+        },
+        {
+          "bbox": [
+            385.31189,
+            526.60901,
+            390.23951,
+            536.48301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "o"
+        },
+        {
+          "bbox": [
+            386.40409,
+            521.64058,
+            391.87169,
+            531.60058
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            390.00047,
+            523.71658,
+            394.39778,
+            530.67658
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "E"
+        },
+        {
+          "bbox": [
+            390.352,
+            526.60901,
+            395.27962,
+            536.48301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "n"
+        },
+        {
+          "bbox": [
+            394.441,
+            523.71658,
+            398.78273,
+            530.67658
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "}"
+        },
+        {
+          "bbox": [
+            395.27183,
+            526.60901,
+            484.43776,
+            536.48301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "ditionsasdiscussedin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 13,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 6,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 43,
+      "margin_candidate": null,
+      "text": "converting the LRFD provisions t 3 oE }corresponding ser 3 v2i(cid:6)c}e leve 1 l . c 9 o 3En}ditions as discussed in"
+    },
+    {
+      "bbox": [
+        126.00117,
+        538.12901,
+        225.54277,
+        548.00301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00117,
+            538.12901,
+            225.54277,
+            548.00301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "ClarificationforK.5.1.2."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 44,
+      "margin_candidate": null,
+      "text": "Clarification for K.5.1.2."
+    },
+    {
+      "bbox": [
+        126.00117,
+        555.52901,
+        484.35752,
+        565.40301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00117,
+            555.52901,
+            484.35752,
+            565.40301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "Theeffectivecross-sectionalareaofananchorshouldbeprovidedbythemanufacturer"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 45,
+      "margin_candidate": null,
+      "text": "The effective cross-sectional area of an anchor should be provided by the manufacturer"
+    },
+    {
+      "bbox": [
+        126.00117,
+        567.04901,
+        484.37594,
+        576.92301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00117,
+            567.04901,
+            484.37594,
+            576.92301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "ofexpansionanchorswithreducedcross-sectionalareafortheexpansionmechanism."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 46,
+      "margin_candidate": null,
+      "text": "of expansion anchors with reduced cross-sectional area for the expansion mechanism."
+    },
+    {
+      "bbox": [
+        126.00117,
+        578.24272,
+        353.9936,
+        588.92301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00117,
+            579.04901,
+            279.36529,
+            588.92301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "Forthreadedbolts,ANSI/ASMEB1.1"
+        },
+        {
+          "bbox": [
+            279.48001,
+            578.24272,
+            288.94788,
+            584.71072
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.468,
+          "text": "K.1"
+        },
+        {
+          "bbox": [
+            291.47986,
+            579.04901,
+            353.9936,
+            588.92301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "definesas"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.468
+        },
+        {
+          "characters": 39,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 47,
+      "margin_candidate": null,
+      "text": "For threaded bolts, ANSI/ASME B1.1K.1 defines as"
+    },
+    {
+      "bbox": [
+        322.79954,
+        586.68058,
+        342.45072,
+        596.64058
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            322.79954,
+            586.68058,
+            329.09224,
+            596.64058
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            329.15943,
+            588.75658,
+            342.45072,
+            595.71658
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)n,’"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 7,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 48,
+      "margin_candidate": null,
+      "text": "(cid:5)(cid:10)n,’"
+    },
+    {
+      "bbox": [
+        296.9999,
+        597.52509,
+        300.78569,
+        605.11109
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            296.9999,
+            597.52509,
+            300.78569,
+            605.11109
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 7.586,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 7.586
+        }
+      ],
+      "line": 49,
+      "margin_candidate": null,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        229.76363,
+        601.94028,
+        296.79545,
+        612.77531
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            229.76363,
+            602.66019,
+            238.75956,
+            612.77531
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.11512,
+          "text": ""
+        },
+        {
+          "bbox": [
+            239.04123,
+            601.94028,
+            242.91801,
+            612.05528
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.115,
+          "text": ""
+        },
+        {
+          "bbox": [
+            264.24023,
+            602.61982,
+            291.87166,
+            612.73483
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 10.115,
+          "text": "0.9743"
+        },
+        {
+          "bbox": [
+            292.91867,
+            601.94029,
+            296.79545,
+            612.05528
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.115,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 10.115
+        },
+        {
+          "characters": 2,
+          "font": "VYVCCJ+Symbol",
+          "size": 10.115
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 10.11512
+        }
+      ],
+      "line": 50,
+      "margin_candidate": null,
+      "text": " 0.9743"
+    },
+    {
+      "bbox": [
+        200.28264,
+        608.42028,
+        296.79545,
+        619.13528
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            200.28264,
+            608.97982,
+            206.45116,
+            619.09482
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.115,
+          "text": "A"
+        },
+        {
+          "bbox": [
+            222.48062,
+            608.42028,
+            242.91801,
+            619.13528
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.115,
+          "text": ""
+        },
+        {
+          "bbox": [
+            243.96087,
+            608.97982,
+            249.00876,
+            619.09482
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.115,
+          "text": "d"
+        },
+        {
+          "bbox": [
+            256.20057,
+            608.42029,
+            296.79545,
+            619.13528
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.115,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.115
+        },
+        {
+          "characters": 4,
+          "font": "VYVCCJ+Symbol",
+          "size": 10.115
+        }
+      ],
+      "line": 51,
+      "margin_candidate": null,
+      "text": "A  d  "
+    },
+    {
+      "bbox": [
+        205.68088,
+        612.98028,
+        296.79545,
+        623.09528
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            205.68088,
+            613.48509,
+            211.98801,
+            621.07109
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.586,
+          "text": "se"
+        },
+        {
+          "bbox": [
+            212.03863,
+            613.48509,
+            213.93153,
+            621.07109
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 7.586,
+          "text": ","
+        },
+        {
+          "bbox": [
+            213.59966,
+            613.48509,
+            218.2259,
+            621.07109
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.586,
+          "text": "V"
+        },
+        {
+          "bbox": [
+            239.04123,
+            612.98028,
+            242.91801,
+            623.09528
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.115,
+          "text": ""
+        },
+        {
+          "bbox": [
+            249.48036,
+            613.48509,
+            253.26615,
+            621.07109
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.586,
+          "text": "a"
+        },
+        {
+          "bbox": [
+            292.91867,
+            612.98028,
+            296.79545,
+            623.09528
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.115,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 7.586
+        },
+        {
+          "characters": 4,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.586
+        },
+        {
+          "characters": 2,
+          "font": "VYVCCJ+Symbol",
+          "size": 10.115
+        }
+      ],
+      "line": 52,
+      "margin_candidate": null,
+      "text": "se,V  a "
+    },
+    {
+      "bbox": [
+        231.84194,
+        616.77982,
+        279.12742,
+        629.57528
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            231.84194,
+            616.77983,
+            236.88983,
+            626.89482
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 10.115,
+          "text": "4"
+        },
+        {
+          "bbox": [
+            239.04123,
+            619.46028,
+            242.91801,
+            629.57528
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.115,
+          "text": ""
+        },
+        {
+          "bbox": [
+            274.07953,
+            616.77982,
+            279.12742,
+            626.89482
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.115,
+          "text": "n"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 10.115
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.115
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 10.115
+        }
+      ],
+      "line": 53,
+      "margin_candidate": null,
+      "text": "4 n"
+    },
+    {
+      "bbox": [
+        278.75962,
+        623.27035,
+        280.1628,
+        628.32735
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            278.75962,
+            623.27035,
+            280.1628,
+            628.32735
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 5.057,
+          "text": "t"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 5.057
+        }
+      ],
+      "line": 54,
+      "margin_candidate": null,
+      "text": "t"
+    },
+    {
+      "bbox": [
+        292.91867,
+        619.46028,
+        296.79545,
+        629.57529
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            292.91867,
+            619.46028,
+            296.79545,
+            629.57529
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.115,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 10.115
+        }
+      ],
+      "line": 55,
+      "margin_candidate": null,
+      "text": ""
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.00301,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.00301,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIAppendix"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 56,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Appendix"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 1283,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4331  K.6 Design Requirements for Shear Loading K.6.1 Steel Strength of Anchor in Shear K.6.1.1 For an anchor in shear, the nominal strength governed by steel, ;(cid:10)}, shall be evaluated by calculations based on the properties of the anchor material and the physical dimensions of the anchor. K.6.1.2 For a single anchor or group of anchors in shear, the nominal strength, ;(cid:10)}, shall not exceed (a) to (c):  (a) For cast-in headed stud anchor ;(cid:10)}=(cid:8)(cid:5)(cid:10)n,’32(cid:6)} (6.K.19)  Where, (cid:8) is the number of anchors in the group, (cid:5)(cid:10)n,’ is the effective cross-sectional area of a single anchor in shear, mm2, and 32(cid:6)} shall not be taken greater than the smaller of 1.9fya and 860 MPa. (b) For cast-in headed bolt and hooked bolt anchors and for post-installed anchors where sleeves do not extend through the shear plane ;(cid:10)}=0.6(cid:8)(cid:5)(cid:10)n,’32(cid:6)} (6.K.20) Where, n is the number of anchors in the group, (cid:5)(cid:10)n,’ is the effective cross-sectional area of a single anchor in shear, mm2, and 32(cid:6)} shall not be taken greater than the smaller of 1.93E} and 860 MPa.  (c) For post-installed anchors where sleeves extend through the shear plane, ;(cid:10)} shall be based on the results of tests performed and evaluated according to ACI 355.2. Alternatively, Eq. 6.K.20 shall be permitted to be used. Clarification for Section K.6.1.2: The nominal shear strength of anchors is best represented as a function of 32(cid:6)} rather than 3E} because the large majority of anchor materials do not exhibit a well-defined yield point. Welded studs develop a higher steel shear strength than headed anchors due to the fixity provided by the weld between the studs and the base plate. The use of Eq. 6.K.19 and 6.K.20 with 6.2.2 load factors and the (cid:12)-factors of K.4.4 give design strengths consistent with the AISC Load and Resistance Factor Design Specifications. K.19  The limitation of 1.93E} on 32(cid:6)} is to ensure that, under service load conditions, the anchor stress does not exceed 3E}. The limit on 32(cid:6)} of 1.93E} was determined by converting the LRFD provisions to corresponding service level conditions as discussed in Clarification for K.5.1.2.  The effective cross-sectional area of an anchor should be provided by the manufacturer of expansion anchors with reduced cross-sectional area for the expansion mechanism. For threaded bolts, ANSI/ASME B1.1K.1 defines (cid:5)(cid:10)n,’ as  2,9743.04tndAaVse  BNBC 2020Part VIAppendix",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4331\nK.6 Design Requirements for Shear Loading\nK.6.1 Steel Strength of Anchor in Shear\nK.6.1.1 For an anchor in shear, the nominal strength governed by steel, , shall be\nevaluated by calculations based on the properties of the anchor material and ; t(cid:10)h}e physical\ndimensions of the anchor.\nK.6.1.2 For a single anchor or group of anchors in shear, the nominal strength, , shall\nnot exceed (a) to (c):\n;(cid:10)}\n(a) For cast-in headed stud anchor\n(6.K.19)\n;(cid:10)} =(cid:8)(cid:5)(cid:10)n,’32(cid:6)}\nWhere, is the number of anchors in the group, is the effective cross-\nsectional area of (cid:8) a single anchor in shear, mm2, and sha (cid:5) ll(cid:10) nn,’ot be taken greater than\nthe smaller of 1.9f and 860 MPa.\n32(cid:6)}\nya\n(b) For cast-in headed bolt and hooked bolt anchors and for post-installed anchors where\nsleeves do not extend through the shear plane\n(6.K.20)\n;(cid:10)} =0.6(cid:8)(cid:5)(cid:10)n,’32(cid:6)}\nWhere, n is the number of anchors in the group, is the effective cross-sectional area\nof a single anchor in shear, mm2, and shall (cid:5) n(cid:10)ont,’ be taken greater than the smaller of\nand 860 MPa.\n32(cid:6)}\n1.93E}\n(c) For post-installed anchors where sleeves extend through the shear plane, shall be\nbased on the results of tests performed and evaluated according to A\n;(cid:10)C}I\n355.2.\nAlternatively, Eq. 6.K.20 shall be permitted to be used.\nClarification for Section K.6.1.2: The nominal shear strength of anchors is best\nrepresented as a function of rather than because the large majority of anchor\nmaterials do not exhibit a wel 3 l2-d(cid:6)}e fined yield p 3 oEi}nt. Welded studs develop a higher steel\nshear strength than headed anchors due to the fixity provided by the weld between the\nstuds and the base plate. The use of Eq. 6.K.19 and 6.K.20 with 6.2.2 load factors and the\n-factors of K.4.4 give design strengths consistent with the AISC Load and Resistance\n(cid:12)\nFactor Design Specifications. K.19\nThe limitation of on is to ensure that, under service load conditions, the\n1.93E} 32(cid:6)}\nanchor stress does not exceed . The limit on of was determined by\nconverting the LRFD provisions t 3 oE }corresponding ser 3 v2i(cid:6)c}e leve 1 l . c 9 o 3En}ditions as discussed in\nClarification for K.5.1.2.\nThe effective cross-sectional area of an anchor should be provided by the manufacturer\nof expansion anchors with reduced cross-sectional area for the expansion mechanism.\nFor threaded bolts, ANSI/ASME B1.1K.1 defines as\n(cid:5)(cid:10)n,’\n2\n 0.9743\nA  d  \nse,V  a \n4 n\nt\n\nBNBC 2020 Part VI Appendix",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

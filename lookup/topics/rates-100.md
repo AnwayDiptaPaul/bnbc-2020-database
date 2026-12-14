@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 783 · Bracket/metal intermediate bracket](../records/96/969f0b3cc9bf0c5a7a11a63f71b62df592364f839911fd7a84c9a1fbb3bd7492.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:40`
+- [PWD item 784 · Bottom cap / end cap for head rail](../records/1b/1b6583a11e0bb921eedeaaf761bbee92019ad67611676fd117adf8a6e64f48f9.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:41`
+- [PWD item 785 · Tape holder](../records/76/765cec99d7089109e1dabecd60a6143a01c0cf96cdf6654696f7486e80c95547.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:42`
+- [PWD item 786 · Steel washer](../records/45/4555c88f33de37119b3207641c3e01a5044742abc96e409ab7f23c903d0c9937.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:43`
+- [PWD item 787 · Head cap set](../records/4d/4d0f8d616249328aed0edc42c9288f5541069473e9d97be21bd4bf3f69e8bb55.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:44`
+- [PWD item 788 · Handling cord](../records/fb/fbc367a998a63864c6c46ad41356506254d0342ce165b80fd15080b863662d24.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:3`
+- [PWD item 789 · Labour cost](../records/3f/3f21bd44b1b68bcdc7e86d988029c1775e9d3564abe53be1d4b05bf41dd46a1e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:4`
+- [PWD item 79 · Hire charge of MS steel tank (6'-6" x 10'-0" x 4'-0")](../records/f2/f252a954580aa01c4585fbf22372e4791e5c789021342e35b902338a84b616df.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:24`
+- [PWD item 790 · Head control tube, 38mm aluminium tube with wall thickness 1mm](../records/3d/3d0f05aca14a4faa5e707f12d9933ffc465f398c713e2700791fcd699b30cd4a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:7`
+- [PWD item 791 · one idler aluminium rod](../records/ee/ee11b66742ea49abed478a5465ab424f9b8e58bad9ac062edc14e4f474192701.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:8`
+- [PWD item 792 · End cap set/end closure set](../records/37/37aded0b94c7bd4f75325bfae6fd33a3585cdcf454792039cb6138f3dfdead37.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:9`
+- [PWD item 793 · Weight plate/weight bar](../records/09/09cdee12854106870f1f6c2c5d58b2a0b5b14b70e8458c9c25f8d0133b8be75b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:10`
+- [PWD item 794 · Link chain/weight chain](../records/b7/b7352b29ea596d392859fdde01cec5611b542f46f73687939a4543c8e5561383.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:11`
+- [PWD item 795 · Ball chain/plastic chain](../records/b0/b087059d430f8037234afd0f955f88e09428703de491b7a5b25b9183523341ae.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:12`
+- [PWD item 796 · Plastic washer/fabricupper clip](../records/d5/d5972ad00411a44a56a74f77673aebd744ddaf4ae0e0d5aacc83aa12101c9385.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:13`
+- [PWD item 797 · Mounting brackets cover](../records/3e/3e0ce98a866de099f7d3e0c82120aa960e7ddff25e570e9c436acdfabc026c1c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:14`
+- [PWD item 798 · Handling cord/nylon cord](../records/25/25f5f84af10cca22ee55ff8db1c6aff7b2857e876996f7e9f15605ccc1f5656f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:15`
+- [PWD item 799 · Thread bar](../records/cc/ccd5e87455ac8efff55649e09969cf99066fc9b241167448423187392082da7f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:16`
+- [PWD item 8 · Foreman/Supervisor](../records/be/bebb163ef1f1f7d9baa95deef87fa4121ac15e6a62bff6bad35772c863fac96d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0014:table:1:row:17`
+- [PWD item 80 · Truck fare for carrying diesel hammer mounted rig](../records/3c/3c05e399e5ad7ec7076815930dd3a05142bc873cdbc2faaa1df91af298cefadc.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:25`
+- [PWD item 800 · Angle clip](../records/bc/bc304dd2c922fef124f8efef147af4543798d4b22088ad76d1dc68c18022c735.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:17`
+- [PWD item 801 · Plastic runner](../records/d3/d33bbdf4dc70bc7f9fe8e345fe8db07044ec87556d85e3c2cd1273d2ed0e68b0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:18`
+- [PWD item 802 · PVC/ vinyl laminated fiberglass fabrics](../records/16/1684ac6eb733a69c49a6ea6fd8d14c4d53065274f4056c91907927bff7c11db6.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:19`
+- [PWD item 803 · Polypropylene(PP) fiber carpet tiles - size 20" x 20" & thickness 5mm](../records/df/df43e32f476e502b55b96fa4b49720682e48d231b79e2a1e574067bbf55e3bb3.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:20`
+- [PWD item 804 · Angle](../records/cd/cd0df4486466db227150ab9385bda61bdf02dc7c13352054033556d01418dd5e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:21`
+- [PWD item 805 · clip in brackets with cover](../records/08/0851b43eb4ea5a47ab23d50b1a434495d9caa61961ff809f6dba167f8f9b8f09.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:22`
+- [PWD item 806 · 38mm clutch](../records/53/53e968b0ef89fd2893c4782f1515a7f2b58b9cfde470e250dec963dae268cde6.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:23`
+- [PWD item 807 · piano wire flat springs](../records/53/53c43a27b97a0f2a28697e90094eddf9605884b9d6e281f38c29e71d61cfff60.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:24`
+- [PWD item 808 · elastic spindle](../records/80/80dfc77f76fffd32d4d907ec8bbe9f468efeaf0a825116de947cc46c0c465269.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:25`
+- [PWD item 809 · 38mm thick rope chain bead clutch](../records/03/03ec9cf07286877ab0e931c152a1ca3865940fec4529e5dcf3f7b6164ebe4430.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:26`
+- [PWD item 81 · Hire charge of 8 - 12 ton road roller](../records/19/1929256e72ee11b559b5a941282066ae68fe6e457b9296efb6e868c7d88345be.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:26`
+- [PWD item 810 · bead chain](../records/55/55625a8289d810ead9cf56042fc62d5502416c051d0e012e40e088404d2d5a58.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:27`
+- [PWD item 811 · 25mm thick bottom aluminum tube with 1mm wall thickness](../records/3a/3a76d1fea77427b098ca7b70122a4116efc7fea802fff477f9bbd7d37ce04c27.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:28`
+- [PWD item 812 · lifting plastic kit](../records/43/43b3a4ffdea4aefce7942258aa09cd1bcaac541a968a43388090384220d0efde.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:29`
+- [PWD item 813 · clutch connectors](../records/53/53d7b4ed92c77a1f0eb8b85e02abfc62ea73694f942f5e0f15d9da77a84b79d8.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:30`
+- [PWD item 814 · mounting profile for outside mount of roller tube](../records/ea/ea1a80c3703e74557f7a4fc99872ba70148deb22538f6598fc19eddeb83f3a3d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:31`
+- [PWD item 815 · bottom bar end cap](../records/8c/8ced5c675d29d7871edc7732b7cdbfe5058633b260cfd370195d515376356b16.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:32`
+- [PWD item 816 · pull with tassel](../records/cf/cf79c25e8b6f073982438281d36dff047b36f709e6581b830524da2c3b13007a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:33`
+- [PWD item 817 · Fitting-fixing charge](../records/5c/5cda1ad3868b7b13bd9a9406a869119d72a0f5abd0f6fcb46940d1f29a8c6729.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:34`
+- [PWD item 818 · Wall grade 3/4" / 19 mm dia pipe, 1.2mm thick](../records/7a/7a1354f9f1cf4ffcfc1364837f1c7de6a0208617be8ac6f28da4e4b8108b0594.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:38`

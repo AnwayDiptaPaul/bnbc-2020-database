@@ -1,0 +1,1 @@
+- [Ribbed and hollow slabs shall be designed for flexure in accordance with](../../../records/c5/c5e9bbb5455b5834cd550b35752964d21760c5b3527e0dac7b5049dd27e73326.json) · PDF 1250

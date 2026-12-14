@@ -1,0 +1,1111 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3307\n3.8.10 Design Considerations for Raft foundation\nDesign provisions given in Sec 3.9.2 shall generally apply. In case the raft supports\nstructure consisting of several parts with varying loads and height, it is advisable to\nprovide separate joints between these parts. Joints shall also be provided wherever\nthere is a change in the direction of the raft. The minimum depth of foundation shall\ngenerally be not less than 1.5 m in cohesive soil and 2 m in cohesionless soils.\nFoundations subject to heavy vibratory loads shall preferably be isolated.\n3.8.10.1 Dimensioning\nThe size and shape of the foundation shall be decided taking into consideration the\nmagnitude of subgrade modulus, the long term deformation of the supporting soil\nand the distribution of contact pressure.\nDistribution of contact pressure underneath a raft is affected by the physical\ncharacteristics of the supporting soil. Consideration shall be given to the increased\ncontact pressure developed along the edges of foundation on cohesive soils and the\ndecrease in pressure on granular soils. Both long term and short term deformation\nand settlement effects shall be considered in the design.\n3.8.10.2 Eccentricity\nSince raft foundation usually occupies the entire area of a building, it may not be\nfeasible to proportion the raft so that the centroid of the raft coincides with the line of\naction of the resultant force due to building. In such cases, the effect of eccentricity\non the contact pressure distribution shall be considered in the design.\n3.8.10.3 Rigidity of Foundation\nThe rigidity of foundation affects soil pressure distribution which in turn produces\nadditional stresses in the raft due to moments etc. A rigid foundation also generates\nhigh secondary stresses. The effects of such rigidity shall be taken into consideration\nin designing rafts.\n3.8.10.4 Methods of Analysis\nThe essential part of analysis of a raft foundation is the determination of distribution\nof contact pressure below the mat which is a complex function of the rigidity of raft,\nand the rigidity of the superstructure and the supporting soil. Any analytical method\nshall therefore use simplifying assumptions which are reasonably valid for the\ncondition analysed. Choice of a particular method shall therefore be governed by the\nvalidity of the assumptions in the particular case.\nBNBC 2020 Part VI Chapter 3",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        486.00759,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            486.00759,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213307"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3307"
+    },
+    {
+      "bbox": [
+        125.9999,
+        98.8704,
+        352.90105,
+        109.4304
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            98.8704,
+            352.90105,
+            109.4304
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 10.56,
+          "text": "3.8.10DesignConsiderationsforRaftfoundation"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 43,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "3.8.10 Design Considerations for Raft foundation"
+    },
+    {
+      "bbox": [
+        125.9999,
+        118.94258,
+        486.02826,
+        129.46188
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            118.94258,
+            486.02826,
+            129.46188
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "DesignprovisionsgiveninSec3.9.2shallgenerallyapply.Incasetheraftsupports"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Design provisions given in Sec 3.9.2 shall generally apply. In case the raft supports"
+    },
+    {
+      "bbox": [
+        125.9999,
+        132.86288,
+        486.00218,
+        143.38188
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            132.86288,
+            486.00218,
+            143.38188
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "structureconsistingofseveralpartswithvaryingloadsandheight,itisadvisableto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "structure consisting of several parts with varying loads and height, it is advisable to"
+    },
+    {
+      "bbox": [
+        125.99491,
+        146.90288,
+        486.04393,
+        157.42188
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99491,
+            146.90288,
+            486.04393,
+            157.42188
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "provideseparatejointsbetweentheseparts.Jointsshallalsobeprovidedwherever"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "provide separate joints between these parts. Joints shall also be provided wherever"
+    },
+    {
+      "bbox": [
+        125.9999,
+        160.94288,
+        486.04213,
+        171.46188
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            160.94288,
+            486.04213,
+            171.46188
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "thereisachangeinthedirectionoftheraft.Theminimumdepthoffoundationshall"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "there is a change in the direction of the raft. The minimum depth of foundation shall"
+    },
+    {
+      "bbox": [
+        125.9999,
+        174.86288,
+        485.90125,
+        185.38188
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            174.86288,
+            485.90125,
+            185.38188
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "generallybenotlessthan1.5mincohesivesoiland2mincohesionlesssoils."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "generally be not less than 1.5 m in cohesive soil and 2 m in cohesionless soils."
+    },
+    {
+      "bbox": [
+        125.9999,
+        188.90288,
+        433.32482,
+        199.42188
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            188.90288,
+            433.32482,
+            199.42188
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Foundationssubjecttoheavyvibratoryloadsshallpreferablybeisolated."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Foundations subject to heavy vibratory loads shall preferably be isolated."
+    },
+    {
+      "bbox": [
+        125.9999,
+        208.94288,
+        228.69319,
+        219.46188
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            208.94288,
+            228.69319,
+            219.46188
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "3.8.10.1Dimensioning"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "3.8.10.1 Dimensioning"
+    },
+    {
+      "bbox": [
+        125.9989,
+        228.86278,
+        486.113,
+        239.38188
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            228.86278,
+            486.113,
+            239.38188
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Thesizeandshapeofthefoundationshallbedecidedtakingintoconsiderationthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "The size and shape of the foundation shall be decided taking into consideration the"
+    },
+    {
+      "bbox": [
+        125.99914,
+        242.90278,
+        485.93358,
+        253.42178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99914,
+            242.90278,
+            485.93358,
+            253.42178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "magnitudeofsubgrademodulus,thelongtermdeformationofthesupportingsoil"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "magnitude of subgrade modulus, the long term deformation of the supporting soil"
+    },
+    {
+      "bbox": [
+        125.99914,
+        256.94278,
+        292.31584,
+        267.46178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99914,
+            256.94278,
+            292.31584,
+            267.46178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "andthedistributionofcontactpressure."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "and the distribution of contact pressure."
+    },
+    {
+      "bbox": [
+        125.99914,
+        277.70278,
+        485.93779,
+        288.22178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99914,
+            277.70278,
+            485.93779,
+            288.22178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Distributionofcontactpressureunderneatharaftisaffectedbythephysical"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "Distribution of contact pressure underneath a raft is affected by the physical"
+    },
+    {
+      "bbox": [
+        125.99914,
+        292.70278,
+        486.11677,
+        303.22178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99914,
+            292.70278,
+            486.11677,
+            303.22178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "characteristicsofthesupportingsoil.Considerationshallbegiventotheincreased"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "characteristics of the supporting soil. Consideration shall be given to the increased"
+    },
+    {
+      "bbox": [
+        125.99914,
+        307.70278,
+        486.12577,
+        318.22178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99914,
+            307.70278,
+            486.12577,
+            318.22178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "contactpressuredevelopedalongtheedgesoffoundationoncohesivesoilsandthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "contact pressure developed along the edges of foundation on cohesive soils and the"
+    },
+    {
+      "bbox": [
+        125.99914,
+        322.70278,
+        485.99269,
+        333.22178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99914,
+            322.70278,
+            485.99269,
+            333.22178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "decreaseinpressureongranularsoils.Bothlongtermandshorttermdeformation"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "decrease in pressure on granular soils. Both long term and short term deformation"
+    },
+    {
+      "bbox": [
+        125.99914,
+        337.70278,
+        359.76396,
+        348.22178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99914,
+            337.70278,
+            359.76396,
+            348.22178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "andsettlementeffectsshallbeconsideredinthedesign."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 49,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "and settlement effects shall be considered in the design."
+    },
+    {
+      "bbox": [
+        125.99914,
+        358.70278,
+        220.0493,
+        369.22178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99914,
+            358.70278,
+            220.0493,
+            369.22178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "3.8.10.2Eccentricity"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "3.8.10.2 Eccentricity"
+    },
+    {
+      "bbox": [
+        128.63512,
+        379.70278,
+        485.86446,
+        390.22178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            128.63512,
+            379.70278,
+            485.86446,
+            390.22178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Sinceraftfoundationusuallyoccupiestheentireareaofabuilding,itmaynotbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "Since raft foundation usually occupies the entire area of a building, it may not be"
+    },
+    {
+      "bbox": [
+        126.00014,
+        394.70278,
+        486.14753,
+        405.22179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00014,
+            394.70278,
+            486.14753,
+            405.22179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "feasibletoproportiontheraftsothatthecentroidoftheraftcoincideswiththelineof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "feasible to proportion the raft so that the centroid of the raft coincides with the line of"
+    },
+    {
+      "bbox": [
+        125.99993,
+        409.70279,
+        486.10082,
+        420.22179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99993,
+            409.70279,
+            486.10082,
+            420.22179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "actionoftheresultantforceduetobuilding.Insuchcases,theeffectofeccentricity"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "action of the resultant force due to building. In such cases, the effect of eccentricity"
+    },
+    {
+      "bbox": [
+        125.99993,
+        424.70279,
+        415.68853,
+        435.22179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99993,
+            424.70279,
+            415.68853,
+            435.22179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "onthecontactpressuredistributionshallbeconsideredinthedesign."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "on the contact pressure distribution shall be considered in the design."
+    },
+    {
+      "bbox": [
+        125.99993,
+        445.70279,
+        265.40903,
+        456.22179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99993,
+            445.70279,
+            265.40903,
+            456.22179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "3.8.10.3RigidityofFoundation"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "3.8.10.3 Rigidity of Foundation"
+    },
+    {
+      "bbox": [
+        125.99893,
+        466.70269,
+        486.14295,
+        477.22179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99893,
+            466.70269,
+            486.14295,
+            477.22179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Therigidityoffoundationaffectssoilpressuredistributionwhichinturnproduces"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "The rigidity of foundation affects soil pressure distribution which in turn produces"
+    },
+    {
+      "bbox": [
+        125.99914,
+        481.70269,
+        486.14713,
+        492.22169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99914,
+            481.70269,
+            486.14713,
+            492.22169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "additionalstressesintheraftduetomomentsetc.Arigidfoundationalsogenerates"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "additional stresses in the raft due to moments etc. A rigid foundation also generates"
+    },
+    {
+      "bbox": [
+        125.99914,
+        496.70269,
+        486.12409,
+        507.22169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99914,
+            496.70269,
+            486.12409,
+            507.22169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "highsecondarystresses.Theeffectsofsuchrigidityshallbetakenintoconsideration"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "high secondary stresses. The effects of such rigidity shall be taken into consideration"
+    },
+    {
+      "bbox": [
+        125.99914,
+        511.70269,
+        201.59194,
+        522.22168
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99914,
+            511.70269,
+            201.59194,
+            522.22168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "indesigningrafts."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 17,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "in designing rafts."
+    },
+    {
+      "bbox": [
+        125.99914,
+        532.70268,
+        256.57201,
+        543.22168
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99914,
+            532.70268,
+            256.57201,
+            543.22168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "3.8.10.4MethodsofAnalysis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "3.8.10.4 Methods of Analysis"
+    },
+    {
+      "bbox": [
+        125.99914,
+        553.70268,
+        485.87355,
+        564.22168
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99914,
+            553.70268,
+            485.87355,
+            564.22168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Theessentialpartofanalysisofaraftfoundationisthedeterminationofdistribution"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "The essential part of analysis of a raft foundation is the determination of distribution"
+    },
+    {
+      "bbox": [
+        125.99914,
+        568.70268,
+        485.9955,
+        579.22168
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99914,
+            568.70268,
+            485.9955,
+            579.22168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "ofcontactpressurebelowthematwhichisacomplexfunctionoftherigidityofraft,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "of contact pressure below the mat which is a complex function of the rigidity of raft,"
+    },
+    {
+      "bbox": [
+        125.99914,
+        583.70268,
+        486.10429,
+        594.22168
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99914,
+            583.70268,
+            486.10429,
+            594.22168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "andtherigidityofthesuperstructureandthesupportingsoil.Anyanalyticalmethod"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "and the rigidity of the superstructure and the supporting soil. Any analytical method"
+    },
+    {
+      "bbox": [
+        125.99914,
+        598.70268,
+        485.88867,
+        609.22168
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99914,
+            598.70268,
+            485.88867,
+            609.22168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "shallthereforeusesimplifyingassumptionswhicharereasonablyvalidforthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "shall therefore use simplifying assumptions which are reasonably valid for the"
+    },
+    {
+      "bbox": [
+        125.99914,
+        613.70268,
+        485.98842,
+        624.22168
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99914,
+            613.70268,
+            485.98842,
+            624.22168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "conditionanalysed.Choiceofaparticularmethodshallthereforebegovernedbythe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "condition analysed. Choice of a particular method shall therefore be governed by the"
+    },
+    {
+      "bbox": [
+        125.99914,
+        628.70268,
+        332.03992,
+        639.22168
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99914,
+            628.70268,
+            332.03992,
+            639.22168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "validityoftheassumptionsintheparticularcase."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "validity of the assumptions in the particular case."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 35,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 3"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 259,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3307       3.8.10 Design Considerations for Raft foundation Design provisions given in Sec 3.9.2 shall generally apply. In case the raft supports structure consisting of several parts with varying loads and height, it is advisable to provide separate joints between these parts. Joints shall also be provided wherever there is a change in the direction of the raft. The minimum depth of foundation shall generally be not less than 1.5 m in cohesive soil and 2 m in cohesionless soils. Foundations subject to heavy vibratory loads shall preferably be isolated.  3.8.10.1 Dimensioning The size and shape of the foundation shall be decided taking into consideration the magnitude of subgrade modulus, the long term deformation of the supporting soil and the distribution of contact pressure. Distribution of contact pressure underneath a raft is affected by the physical characteristics of the supporting soil. Consideration shall be given to the increased contact pressure developed along the edges of foundation on cohesive soils and the decrease in pressure on granular soils. Both long term and short term deformation and settlement effects shall be considered in the design. 3.8.10.2 Eccentricity  Since raft foundation usually occupies the entire area of a building, it may not be feasible to proportion the raft so that the centroid of the raft coincides with the line of action of the resultant force due to building. In such cases, the effect of eccentricity on the contact pressure distribution shall be considered in the design. 3.8.10.3 Rigidity of Foundation The rigidity of foundation affects soil pressure distribution which in turn produces additional stresses in the raft due to moments etc. A rigid foundation also generates high secondary stresses. The effects of such rigidity shall be taken into consideration in designing rafts. 3.8.10.4 Methods of Analysis The essential part of analysis of a raft foundation is the determination of distribution of contact pressure below the mat which is a complex function of the rigidity of raft, and the rigidity of the superstructure and the supporting soil. Any analytical method shall therefore use simplifying assumptions which are reasonably valid for the condition analysed. Choice of a particular method shall therefore be governed by the validity of the assumptions in the particular case. BNBC 2020Part VIChapter 3",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3307\n3.8.10 Design Considerations for Raft foundation\nDesign provisions given in Sec 3.9.2 shall generally apply. In case the raft supports\nstructure consisting of several parts with varying loads and height, it is advisable to\nprovide separate joints between these parts. Joints shall also be provided wherever\nthere is a change in the direction of the raft. The minimum depth of foundation shall\ngenerally be not less than 1.5 m in cohesive soil and 2 m in cohesionless soils.\nFoundations subject to heavy vibratory loads shall preferably be isolated.\n3.8.10.1 Dimensioning\nThe size and shape of the foundation shall be decided taking into consideration the\nmagnitude of subgrade modulus, the long term deformation of the supporting soil\nand the distribution of contact pressure.\nDistribution of contact pressure underneath a raft is affected by the physical\ncharacteristics of the supporting soil. Consideration shall be given to the increased\ncontact pressure developed along the edges of foundation on cohesive soils and the\ndecrease in pressure on granular soils. Both long term and short term deformation\nand settlement effects shall be considered in the design.\n3.8.10.2 Eccentricity\nSince raft foundation usually occupies the entire area of a building, it may not be\nfeasible to proportion the raft so that the centroid of the raft coincides with the line of\naction of the resultant force due to building. In such cases, the effect of eccentricity\non the contact pressure distribution shall be considered in the design.\n3.8.10.3 Rigidity of Foundation\nThe rigidity of foundation affects soil pressure distribution which in turn produces\nadditional stresses in the raft due to moments etc. A rigid foundation also generates\nhigh secondary stresses. The effects of such rigidity shall be taken into consideration\nin designing rafts.\n3.8.10.4 Methods of Analysis\nThe essential part of analysis of a raft foundation is the determination of distribution\nof contact pressure below the mat which is a complex function of the rigidity of raft,\nand the rigidity of the superstructure and the supporting soil. Any analytical method\nshall therefore use simplifying assumptions which are reasonably valid for the\ncondition analysed. Choice of a particular method shall therefore be governed by the\nvalidity of the assumptions in the particular case.\nBNBC 2020 Part VI Chapter 3",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

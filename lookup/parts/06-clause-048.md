@@ -1,0 +1,36 @@
+- [7.4.2.4 · Effective thickness](../records/b5/b508ab119d4907f65b376e4c33867bcbbdd9831ead0a9e9f4b1b0c1783a368e7.json) · PDF 545
+- [7.4.2.5 · Slenderness ratio](../records/e8/e8ae8da2672b843cc0692fc933f5670991f68dcfd966fa44ebc672b6cc3be23c.json) · PDF 547
+- [7.4.2.6 · Effective area](../records/6b/6bfe224153a163464bd752cdb4b75da7ff05c48e41c6fbc8f54187251d704f27.json) · PDF 547
+- [7.4.2.7 · Flexural resistance of cavity walls](../records/af/af36d757566e71fb1e88407c54862a9a8c4267ee659f50cac6be4d90e7df6751.json) · PDF 548
+- [7.4.2.8 · Effective width of intersecting walls](../records/78/785af5e11735801dbaf89ce1e19c1242ab22b4763684b356abd7d097feae81e0.json) · PDF 548
+- [7.4.3 · Supports](../records/51/51bc02fbd3fb36b0848537c594797ac3f8dbbb591c8b7bd36f48cc120758384f.json) · PDF 548
+- [7.4.3.1 · Vertical support](../records/32/3215ca6b9c10efbc26e622d4f16bc75fcb64cf323a09e4dd0a86eed24e50d327.json) · PDF 548
+- [7.4.3.2 · Vertical deflection](../records/28/28edb96b1be3195eaf3f0b59e12a3827c07c1488df6afa5abf546a4ad8c8a670.json) · PDF 548
+- [7.4.3.3 · Lateral support](../records/df/dfcc7b0ec2828f0e43ca7869db139bc1f01666f6b6f3d6d2f0ccc728b45bb4b2.json) · PDF 548
+- [7.4.4 · Stability](../records/29/29ec1ce4fb390ef7ec4bdf307734a711879ccd970a640a1be7e004d741ee8af8.json) · PDF 549
+- [7.4.4.1 · In case of load bearing buildings up to five storeys, stability](../records/f9/f99b574f3921970be642a08b033accfe91fd5f04c898f172c9cc8b2955b142b6.json) · PDF 549
+- [7.4.4.2 · In case of walls exceeding 8 m in length, safety and adequacy of lateral](../records/e9/e9df1796d0bd633e025b1ee131b3b0e081952dca3a9b37f9795c1209bd6af5b4.json) · PDF 550
+- [7.4.4.3 · A trussed roofing may not provide lateral support unless special](../records/3e/3ef0957e2262a145006df3b57348b4348cb6ab235d14339bebf445c8a9b7ffc6.json) · PDF 550
+- [7.4.4.4 · In case of walls exceeding 8 m in length, safety and adequacy of lateral](../records/0e/0e2aeefcf2af17d73a4206b2c5314229287c9381be2b307062a464ff6e1da420.json) · PDF 550
+- [7.4.4.5 · A trussed roofing may not provide lateral support unless special](../records/67/67b095a6ed7404c591b74ab93d488f44492c544ef0f5e3a29cff0a2eb5c744f7.json) · PDF 550
+- [7.4.4.6 · In case of external walls of basement and plinth, stability requirements](../records/b2/b2e63932e01d8fc529da4106ebc9f53ecd8d7dc248e7e077f70b35b63c28d6bc.json) · PDF 550
+- [7.4.4.7 · Free standing wall](../records/99/99e3892b7060bec08c36268f0396f916c20abad24671f48fce154d55f2373450.json) · PDF 551
+- [7.4.5 · Structural Continuity](../records/fa/fa7d23d8e7070471bbcaf591cc75994e4a819b01172d3b30b95ae62f98d41621.json) · PDF 551
+- [7.4.5.1 · Multi-wythe Walls](../records/b2/b24259c237532cf13cde0404c1a2007e54eb007fd4a8b07f4889f7007a4e18a6.json) · PDF 552
+- [7.4.6 · Joint Reinforcement and Protection of Ties](../records/e8/e8f43ccae0e1be4b4e9dbbd02148c4113ae04a8d5c35da3e3ab462cda8298110.json) · PDF 553
+- [7.4.7 · Pipes and Conduits](../records/f0/f00add9faba6409106dfe6bd4b0aa9bc6be8d4b833ef210ef097bd54fe02ffb6.json) · PDF 553
+- [7.4.8 · Loads and Load Combination](../records/21/21e06d06116165bf110344a6a698defaa682a83cb418364aaf6d727cb57a0aa7.json) · PDF 553
+- [7.4.8.1 · Design loads](../records/d4/d4dabdd37be9e6faacadf48903aa9779bdb6217193fd4326a9486c75dc773160.json) · PDF 553
+- [7.4.8.2 · Load dispersion](../records/a5/a5cc86b81b2ec06d277f882e874b3eb41f3cf6af509b8a12450d6c64a119dfc8.json) · PDF 553
+- [7.4.8.3 · Distribution of concentrated vertical loads in walls](../records/f8/f822d2f730ad9084ff605b1648f1aab5b69629d623e1570854a01ee89707c292.json) · PDF 553
+- [7.4.8.4 · Loads on non-bearing wall](../records/91/91388b7d7187724f0006f18d54fb51c0b7f26ceee45a2313f06a40c95db4a621.json) · PDF 554
+- [7.4.8.5 · Load combinations](../records/75/755377c9eb2b34d5047548138c1c9834d7745cdb2e22c97937015551ec751379.json) · PDF 554
+- [7.4.9 · Minimum Design Dimensions](../records/e3/e3cedb886b2263a7a9fe9c96230eaf3c5c42491d4d802f6f201b059fb4d6a579.json) · PDF 554
+- [7.4.9.1 · Minimum thickness of load bearing walls](../records/ae/aeb3b5bb4d6574008be52721c33bbcf6e761bb41839e877c47cb34fc543be7ab.json) · PDF 554
+- [7.4.9.2 · Variation in thickness](../records/14/14008624858065e9c34197b624c8fddb3e92bb11be2a8380b5b65562daaed1ab.json) · PDF 554
+- [7.4.9.3 · Decrease in thickness](../records/c4/c46806664724fca3af0d74b9d387ba95c58a7a76d58e9e713de7c30ffa284540.json) · PDF 554
+- [7.4.9.4 · Parapet wall](../records/6f/6f0a7d84cc76a704ce4d2d3aab90912ba2b7eaebd28cd1d01d0f6afac24b76ee.json) · PDF 554
+- [7.5 · Design of Unreinforced Masonry](../records/c3/c31bcbdd6149686c8a4051d0015506c19c93dfc6239d605e05d74db729f9e806.json) · PDF 555
+- [7.5.1 · General](../records/80/80a1cba80e2895bc6632723333c58c3b37e58e1a57d071e86f3a7abe4c436d86.json) · PDF 555
+- [7.5.2 · Design of Members Subjected to Axial Compression](../records/38/3896aabee37d14f223b9d5c993b12cc9cb352110c4cf80b2a70fd5747c192ec6.json) · PDF 555
+- [7.5.3 · Design of Members Subjected to Combined Bending and Axial](../records/84/84f6ae7ab50b4a3f642cfb14a74f357fed118268fda3f0ac0a04d07b41fabb3e.json) · PDF 555

@@ -1,0 +1,303 @@
+{
+  "bbox": [
+    449.28398,
+    303.8216,
+    486.07623,
+    313.7816
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 18,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.10:at:pdf-0786-line-0018",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.10",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.10",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 786,
+  "raw_line_sha256": "bd79507fe0c533384a8692a3039bbf3ba625afa83be85c4b73680e8eca7d31ff",
+  "raw_page": "raw/part-06/page-0786.json",
+  "raw_page_sha256": "d75fb443bf9cae3ab053ba9b27c42a120daece7c845148c83be0b7311a8a6f71",
+  "raw_text": "(6.10.10)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        196.08027,
+        215.3816,
+        320.83205,
+        225.3416
+      ],
+      "line": 10,
+      "text": "(LRFD) (ASD)"
+    },
+    {
+      "bbox": [
+        162.00014,
+        226.7906,
+        292.04075,
+        237.3506
+      ],
+      "line": 11,
+      "text": "i =1.0 α=1.6"
+    },
+    {
+      "bbox": [
+        171.12178,
+        233.7416,
+        484.38329,
+        243.7016
+      ],
+      "line": 12,
+      "text": "= required axial compressive strength under LRFD or ASD load combinations"
+    },
+    {
+      "bbox": [
+        162.00114,
+        245.1506,
+        170.5531,
+        255.7106
+      ],
+      "line": 13,
+      "text": "H(cid:29)"
+    },
+    {
+      "bbox": [
+        171.84241,
+        252.1016,
+        315.92822,
+        262.0616
+      ],
+      "line": 14,
+      "text": "= member yield strength (= ), N."
+    },
+    {
+      "bbox": [
+        162.00214,
+        263.5106,
+        297.33899,
+        274.0706
+      ],
+      "line": 15,
+      "text": "H% (cid:1) %"
+    },
+    {
+      "bbox": [
+        125.99768,
+        270.7016,
+        486.00858,
+        280.6616
+      ],
+      "line": 16,
+      "text": "(b) All load combinations include an additional lateral load, Ni , applied in combination"
+    },
+    {
+      "bbox": [
+        143.99576,
+        282.2216,
+        353.28486,
+        292.1816
+      ],
+      "line": 17,
+      "text": "with other loads at each level of the structure, where"
+    },
+    {
+      "bbox": [
+        449.28398,
+        303.8216,
+        486.07623,
+        313.7816
+      ],
+      "line": 18,
+      "text": "(6.10.10)"
+    },
+    {
+      "bbox": [
+        242.52021,
+        307.9706,
+        247.01741,
+        315.5306
+      ],
+      "line": 19,
+      "text": "∆"
+    },
+    {
+      "bbox": [
+        197.99996,
+        315.2306,
+        314.04898,
+        325.9106
+      ],
+      "line": 20,
+      "text": "3(cid:3) =2.1¯ ±S(cid:3) œ0.0042S(cid:3)"
+    },
+    {
+      "bbox": [
+        242.52021,
+        319.4906,
+        246.64767,
+        327.0506
+      ],
+      "line": 21,
+      "text": ")"
+    },
+    {
+      "bbox": [
+        143.99474,
+        324.5816,
+        485.96893,
+        334.5416
+      ],
+      "line": 22,
+      "text": "Y = gravity load from the LRFD load combination or 1.6 times the ASD load"
+    },
+    {
+      "bbox": [
+        149.52022,
+        328.2734,
+        151.31824,
+        334.7534
+      ],
+      "line": 23,
+      "text": "i"
+    },
+    {
+      "bbox": [
+        143.99973,
+        336.1016,
+        275.04669,
+        346.0616
+      ],
+      "line": 24,
+      "text": "combination applied at level i, N"
+    },
+    {
+      "bbox": [
+        143.99923,
+        353.6216,
+        402.13907,
+        363.5816
+      ],
+      "line": 25,
+      "text": "Δ/L = the maximum ratio of ∆ to L for all stories in the structure"
+    },
+    {
+      "bbox": [
+        143.99923,
+        371.1416,
+        485.89479,
+        381.1016
+      ],
+      "line": 26,
+      "text": "∆ = first-order interstory drift due to the design loads, mm. Where ∆ varies over the"
+    },
+    {
+      "bbox": [
+        143.99524,
+        382.5416,
+        486.1871,
+        392.5016
+      ],
+      "line": 27,
+      "text": "plan area of the structure, ∆ shall be average drift weighted in proportion to vertical"
+    },
+    {
+      "bbox": [
+        144.00023,
+        394.0616,
+        294.71438,
+        404.0216
+      ],
+      "line": 28,
+      "text": "load or, alternatively, maximum drift."
+    },
+    {
+      "bbox": [
+        143.99524,
+        411.5816,
+        238.26779,
+        421.5416
+      ],
+      "line": 29,
+      "text": "L = story height, mm"
+    },
+    {
+      "bbox": [
+        144.00023,
+        429.1016,
+        486.06786,
+        439.0616
+      ],
+      "line": 30,
+      "text": "This additional lateral load shall be considered independently in two orthogonal"
+    },
+    {
+      "bbox": [
+        144.00023,
+        440.6216,
+        185.8571,
+        450.5816
+      ],
+      "line": 31,
+      "text": "directions."
+    },
+    {
+      "bbox": [
+        125.9995,
+        458.1416,
+        485.88807,
+        468.1016
+      ],
+      "line": 32,
+      "text": "(c) The non-sway amplification of beam-column moments is considered by applying the"
+    },
+    {
+      "bbox": [
+        143.99923,
+        469.5416,
+        377.15155,
+        479.5016
+      ],
+      "line": 33,
+      "text": "B1 amplifier of Sec10.3.2.1 to the total member moments."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0786-l0018-a5e8d5b7add6.png",
+    "pdf_page": 786,
+    "pixel_bbox": [
+      367,
+      839,
+      1506,
+      990
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "66577b343107ebd06ebed414a200e2ef53627a95f31dc49dd135b73ca1b1a422",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    279.8216,
+    501.84,
+    329.7816
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.3.2.2.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

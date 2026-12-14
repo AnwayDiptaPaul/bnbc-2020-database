@@ -1,0 +1,36 @@
+- [4.5.4 · Ceiling/ Wall Mounted Fans](../records/fc/fc1842e0cb5a92ea2cb154f49904c3c38a7682690575e0d05175e12966ae757f.json) · PDF 158
+- [4.5.4.1 · For naturally ventilated buildings of occupancy A, ceiling/wall mounted fans](../records/ea/ea7b99c783103e97a076d8f481ae3a27476fb842d22d67442d3c11fa0e7bc056.json) · PDF 158
+- [4.5.4.2 · For buildings of occupancy B, C, D, E and I, ceiling/wall mounted fans shall be](../records/a0/a0aa30a49124adbe0720d255f113ba31842ef4e8296b82fac4a5027add3bf19e.json) · PDF 158
+- [4.5.5 · Lift and Escalator Efficiencies](../records/3f/3f4d873005315a34e3d2a755ff7e6820ba82fd2d538b8fef35e009b450389d8a.json) · PDF 159
+- [4.5.5.1 · Escalators, in buildings of all occupancies, shall be fitted with controls to re](../records/b7/b799f23c7a63ecc29d900bbd8cde005388346965876b9813de6ebf677be2a90f.json) · PDF 159
+- [4.5.5.2 · Such escalators shall be designed with one of the energy saving features as](../records/75/75890577b44c38cabadedd2ca8324894f45f906492c5aeb0a16e88e777f131e7.json) · PDF 159
+- [4.5.5.3 · Elevators (lift) in buildings of occupancy A5, D1, E1, E2, F1, F2, I1 and I3](../records/c9/c953f1334f0428f5afaab0c580d697e8b652621261dd5a997375564af1afbad5.json) · PDF 159
+- [4.5.6 · Renewable Energy Options](../records/0e/0efe5302864ec748a9464d23394caa73a90fa17bd60fb52aa4e98758375c9128.json) · PDF 159
+- [4.5.6.1 · Buildings of occupancy A shall use Solar or other renewable sources of energy](../records/73/73a195f61fc6d23766cf291818cde701c5549b79c8309b1669ccfe497952b0a3.json) · PDF 159
+- [4.5.6.2 · Buildings of all occupancies other than A, shall use Solar or other renewable](../records/32/3252f85b580ec14a2f2aae6ab539df0432b61611938b05c13fd00e6e92d2a1a7.json) · PDF 159
+- [4.5.6.3 · For all occupancies, the solar or other renewable energy connection shall power](../records/2d/2d19c08ca462b2a79bd1dbca86c71fb0d5381ccf900f03d407b6b16047e2bc3c.json) · PDF 159
+- [4.5.7 · Heating Ventilation and Air-conditioning (HVAC) System](../records/63/634de8ab562f5f42edbcd5cfcf05b94506edf7da781fd797b2cec5449cc00f18.json) · PDF 159
+- [4.6 · Internal Water Management](../records/a2/a2f65a9d22eea21fb0fe50cce61d93975f9edc06b593407ac619af277ba64564.json) · PDF 160
+- [4.6.1 · Reuse of Grey Water](../records/4d/4d75196b42152a62739f7fc056982e3e275d16a275f9cf1bcca8713699e0459a.json) · PDF 160
+- [4.6.2 · Efficient Fittings in Toilets](../records/6b/6b4ce204e4282c9b629894d530e5038ae00b81ca53407ada21846110fe79d03c.json) · PDF 160
+- [4.6.3 · Service Hot Water and Pumping](../records/a0/a0722b111c7f3f6cf9c8d4918c62a63c4ce47646891079f8d48f7856bec01584.json) · PDF 160
+- [A.1 · Scope](../records/b1/b1029519aa5394288eaaab733b4394056009d2abbe15fc648337620020bb5811.json) · PDF 161
+- [A.2 · Land Use Classification](../records/58/584f326cc7a2888632aa736fa32f305d7901377f6f60695fc3448f64acde6bcd.json) · PDF 161
+- [A.3 · General Guidelines For Residential Density Planning](../records/cd/cd18c47856558370a395c33703e7e1c805878bbb0aea97c854088a65068e26c2.json) · PDF 161
+- [A.3.1 · Control of residential density is a fundamental component of effective land use](../records/52/52e8c7db0fb416b179254823867adefede45f0a22add1c00ba71520523439e5b.json) · PDF 161
+- [A.3.2 · Along with this integrated approach, the following factors shall also guide the](../records/d6/d606742507fb7165efa9d6b96f0a4cc2ec3715241419a850639ba17e80351bf9.json) · PDF 161
+- [A.3.3 · The maximum allowable density of a residential development shall be guided by](../records/3d/3dc300a9411042d981ca43486a89de343643f7447c5b0231cdd510d2166ae085.json) · PDF 162
+- [A.4 · General Planning Guidelines For Open Space Requirements](../records/c2/c2f484e11ba069f6a6fe371cf41234487bcf2c04294407807cfa72293610976c.json) · PDF 162
+- [A.4.1 · Every locality should have Local Open Space which is required to meet](../records/33/33078d835eaedac3f87225c38fb679c7b0d84f3fe660b24f8f7f40a87cae1991.json) · PDF 163
+- [A.4.2 · Every ward in a city or town or union should have Ward Open Space which is](../records/45/4550d7a9502cf14021453c7777a2332567528271bc1185fb7df18aa0592d643d.json) · PDF 163
+- [A.4.3 · Every region should have Regional Open Space which is required to meet wider](../records/89/89ab3e083a2459c2fbd679932eb220d714afe4af58c4969b929556e3b84a34c6.json) · PDF 163
+- [A.5 · Community Open Space And Amenities](../records/f3/f3564e0a66599723dc85724b46e2a0b96eb7d01f1c9ec5aa47223f9c639c0c76.json) · PDF 163
+- [A.5.1 · Community Space for a Single Tall Building or Group of Buildings In a](../records/09/095a69c1279bda272f30c4c75c5f557cdfe99681b50e49fb75f4e1f531c16a1c.json) · PDF 163
+- [A.5.2 · Community Open Space and Amenities in Area Layouts](../records/2c/2c6f621dfcdfa43dfefe000744406275ff18e599b779c913206580dce7081b19.json) · PDF 164
+- [A.6 · Plot Size](../records/60/60ec645abb3a5eda603c93eddf2718b5397be46fdbcfb9fa71d73a0b72e91944.json) · PDF 164
+- [A.6.1 · Residential Plots](../records/d0/d03cdf68cb81042ab6b9a771c251c01120eba89ec5e36e502e217ba75f69d586.json) · PDF 164
+- [A.6.2 · Plots for Educational Buildings](../records/51/51b267fe2b1e418cd702a1ebfa09c9e5fcfa193b1f6574456f22936e94a7276d.json) · PDF 165
+- [A.6.3 · Plots for Assembly Halls, Theatres, Cinema](../records/47/4701a3a93d5a88064c99294d538c8942896ec1cb1547d4ffccdf1a4f4ab73235.json) · PDF 165
+- [A.6.4 · Plots for Community Centers](../records/95/95afa3cabfd802a8b3f77f3499591344bf86aeaabd30af6ecd362dc2290be05c.json) · PDF 166
+- [A.6.5 · Business and Mercantile Plots](../records/1a/1aaced809e482593918f35386be59be7ee39234a60a13707f645a7e2e0c8660f.json) · PDF 166
+- [A.6.6 · Industrial Plots](../records/5c/5c436166c5c3ba29270522eb372bc870b9520a222f3fadfbe1df7a02692bf28e.json) · PDF 166

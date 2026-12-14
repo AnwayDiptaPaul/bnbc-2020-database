@@ -1,0 +1,42 @@
+# bnbc-part-06
+
+- [General requirements for and analysis of reinforced concrete walls for design by](../records/29/29a90c29773218b87fe3f79c6a3ee0627f11ec09015a8ac39e9cbc1bda6452f1.json) · `bnbc:2020:p06:appendix:J:clause:J.9.1`
+- [General Requirements for Strength of Anchors](../records/b3/b3b73fddba92c28de749f2fd46a54ba747239fd5f1bf55a365f18b56f4d62be8.json) · `bnbc:2020:p06:appendix:K:clause:K.4`
+- [General Structural Integrity](../records/19/191e402651c03fa5fdff5ad6bbdd9aa1c5d4d99f316e55859f8eceb832d271d2.json) · `bnbc:2020:p06:chapter:1:clause:1.2.12`
+- [Geometry](../records/7c/7cbc6a769ceed27219ef2db64dac38439a342c1b715a444f9076927cce3e1489.json) · `bnbc:2020:p06:appendix:M:clause:M.3.2`
+- [Geophysical Methods](../records/31/3172470adb9a302ba345ec3e963633a95b9e491d95a1efadb58a105a6611f695.json) · `bnbc:2020:p06:appendix:D:clause:D.1.6`
+- [Geophysical Methods of Exploration](../records/d0/d0c08688884fa6aa1f958343d0bc0463fbdd7a3f8353b6a95d3c613e7736ba64.json) · `bnbc:2020:p06:appendix:D:clause:D.8`
+- [Ground Water Measurements in Soil](../records/fe/fe7017cdb700dcf2f7daf6ace892fd8d665dfc442c7d437c64dac8044e9b6552.json) · `bnbc:2020:p06:appendix:D:clause:D.4`
+- [Headed bolts and headed studs having a geometry that has been demonstrated to](../records/24/2489af77f5a7051cd522db9d1ee84481e2fed36db2ffceef57bef4f3808fb031.json) · `bnbc:2020:p06:appendix:K:clause:K.2.3`
+- [Height limits](../records/31/310818e247563c9139ae0484490c96ac511ec89a33a24e0b7edaf840c650d1e1.json) · `bnbc:2020:p06:chapter:1:clause:1.5.3.8`
+- [Height limits](../records/06/065c4d6a9f471aed31a78c733cfc4a0ead5b00b8589b11344af50a4b6a5c2886.json) · `bnbc:2020:p06:chapter:1:clause:1.5.4.8`
+- [Helicoidal Stair](../records/00/00843739462e3c0d91c298b7dc3c6495cfecf1efaf16c88200c04f53921775dc.json) · `bnbc:2020:p06:appendix:M:clause:M.3`
+- [Horizontal Torsional Moments](../records/3e/3e7bcf5a7dc92a14face3011e09ffc0755b167c722569d63db3e46d9acbf9c93.json) · `bnbc:2020:p06:chapter:1:clause:1.2.9`
+- [Idealization](../records/28/2870d8997740f4cc7af02b6b38cac66d8b5a68e2395def94409340d8d73969b5.json) · `bnbc:2020:p06:appendix:J:clause:J.7.4`
+- [If anchors are influenced by three or more edges, the value of used in Eq.](../records/95/9527128f4a7af6d79d3b82a1b4703d743da108a3dc91f460307cb9984bb09f70.json) · `bnbc:2020:p06:appendix:K:clause:K.6.2.4`
+- [If anchors are located less than from three or more edges, the value of](../records/da/da81db8c6e0e82cf6429b37116d5a3836bb6c088368dd5db67e7daa33bf63e65.json) · `bnbc:2020:p06:appendix:K:clause:K.5.2.3`
+- [If and , then](../records/71/7195e7382df6cd15173005a86c324596373f4b9bbd1bf1d19be391c4b666a19a.json) · `bnbc:2020:p06:appendix:K:clause:K.7.3`
+- [If shear reinforcement consisting of bars or wires is used in accordance with](../records/8f/8f475820e139a9d67cf7b9405f1c77402e072df29f46a88b58f73e902110ebba.json) · `bnbc:2020:p06:appendix:J:clause:J.4.5`
+- [If shear reinforcement in the form of shear heads is used in accordance with](../records/f0/f09b43a2b790e8b24495718e2d5a6c5da17132d857cbe6731c6051c714b2e158.json) · `bnbc:2020:p06:appendix:J:clause:J.4.6`
+- [If the depth of the web exceeds 900 mm, longitudinal skin reinforcement shall](../records/1f/1f4ecf5fc27fb86b18f3d688f344f31b876bb10a7d73e472eeecb6d6ad8566d7.json) · `bnbc:2020:p06:appendix:J:clause:J.2.9.6`
+- [If the specified value of βs in Sec I.3.2.2(a) is used, the axis of the strut shall be](../records/c9/c98584529332f3317d7ea91cc04f0b2d99762c12481f1641befd77df035414ab.json) · `bnbc:2020:p06:appendix:I:clause:I.3.3`
+- [If the total torsional stiffness in the plane of a continuous system at a joint does](../records/c1/c1b31521cc98d8745ee43eef533c3756f575be7e7e690ca3c2e344d06caae037.json) · `bnbc:2020:p06:appendix:J:clause:J.1.5.3`
+- [In a three-dimensional strut-and-tie model, the area of each face of a nodal zone](../records/bf/bf699f33683fa1be6843bc8302f5dbd0948138d9ab7c134ff9b9e3d686cdff80.json) · `bnbc:2020:p06:appendix:I:clause:I.5.3`
+- [In applying the provisions of Sec 6.5.9, the word factored shall be read as](../records/88/88289b34465fe11d1d4d3263b7fc5579a5be90da2a7635f64b8d0a8cc3cf653a.json) · `bnbc:2020:p06:appendix:J:clause:J.6.1`
+- [In applying the provisions of Sec. 6.3.10, the following convention and](../records/24/2416b84314b2d9b35f106188fe3e63b351b22ae8aaea7577ce22dfa2beab16fe.json) · `bnbc:2020:p06:appendix:J:clause:J.3.4.2`
+- [In computing the effect of slenderness, the quantity shall be taken as 2.5P](../records/11/11957e48ce8baefe76f45abf4c284b2a97eee0fd7bef08a06ed0a063a46aaf9c.json) · `bnbc:2020:p06:appendix:J:clause:J.9.3`
+- [In computing the value of I for relative flexural stiffness of slabs, beams,](../records/2d/2dabd956cf722b36c2ecb1c659416131771d84f7cb7867bc3c60eef659897d6c.json) · `bnbc:2020:p06:appendix:J:clause:J.1.5.2`
+- [In determining moments in frames or continuous construction, span lengths shall](../records/9f/9f9561e463a8ade8da78e39d991efd7e2e1418be4e74ebfc8b9900a4970ff72b.json) · `bnbc:2020:p06:appendix:J:clause:J.1.6.2`
+- [In doubly reinforced beams the compression reinforcement shall be transformed](../records/13/13cd5976e66cfd0d58303613bd0fd5d42adc9f2c499974dd7f0f6a7e16ae5e89.json) · `bnbc:2020:p06:appendix:J:clause:J.1.3.5`
+- [In Equations 6.K.1 and 6.K.2, and are the lowest design strengths](../records/91/915c510186e9c1738c83f0364b95508f7755e7699d33977d875a024938abe271.json) · `bnbc:2020:p06:appendix:K:clause:K.4.1.2`
+- [In nodal zones anchoring one tie, β = 0.80 or](../records/27/27d68206f6f60aa60d694be1a5443f2f56f947d6f0059c7b8816ae2395a8d4f2.json) · `bnbc:2020:p06:appendix:I:clause:I.5.2.2`
+- [In nodal zones bounded by struts or bearing areas, or both, β = 1.0](../records/4b/4bffd45028d857dd10fec49240fafc31a038ba378662d72bb7082e09dbf1c6ba.json) · `bnbc:2020:p06:appendix:I:clause:I.5.2.1`
+- [In satisfying requirements of Sec 8.2.8.3, shall be taken as computed](../records/b8/b84307bc4d64d071f49abda2994dbb0f3cf75c96e61ba504b44c157def917019.json) · `bnbc:2020:p06:appendix:J:clause:J.1.12.2`
+- [In the strut-and-tie model, the axis of the reinforcement in a tie shall coincide](../records/16/168b930c5d3b82a0ee2e634f3166e5c13176e75c77df79d9a4acc93c569e9ffd.json) · `bnbc:2020:p06:appendix:I:clause:I.4.2`
+- [In this Appendix design requirements are provided for anchors in concrete](../records/bf/bf2d0315a41ea8577cb654f72a3cf2f5684782b69b77eaebe194ae3f0e1e6908.json) · `bnbc:2020:p06:appendix:K:clause:K.2.1`
+- [In this Appendix, modification factor for lightweight concrete shall be in](../records/87/87ab0df2ad8753a1630ddcbe1060ee5d34bb8cfbf60b27b67b46eaf15a9c7ea0.json) · `bnbc:2020:p06:appendix:K:clause:K.3.4`
+- [In using the provisions of Sec 6.4.10 and 6.8, the word factored shall be read as](../records/e4/e4ccd177c4cd4f2fe8c230fe9674d13ccc62e2bbfa2b57f09a0adbb8de994738.json) · `bnbc:2020:p06:appendix:J:clause:J.10.2`
+- [Inspection and Nondestructive Testing Personnel](../records/d1/d1e8b1e2918b23f29cfe77d42017e0df41f6c27fcf21614adfce246b7a62929a.json) · `bnbc:2020:p06:appendix:O:clause:O.2`
+- [Inspection of Bolting](../records/25/250fa9566e3a96cdf7b977a5018c3aa6a770b7a5f1f79627f8f4d5ba8863e199.json) · `bnbc:2020:p06:appendix:O:clause:O.5.3`
+- [Inspection Points and Frequencies](../records/81/81ad461cff5fe1d3add76d3029dd1d82a01671d9054708012333a048ac72c2b8.json) · `bnbc:2020:p06:appendix:O:clause:O.5`
+- [Installation of Anchors](../records/0e/0e5c145034073c13c6b721fbd25f6823fe73fe8a370012cd5e4d860e87c71cad.json) · `bnbc:2020:p06:appendix:K:clause:K.9`

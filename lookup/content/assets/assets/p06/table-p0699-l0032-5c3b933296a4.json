@@ -1,0 +1,305 @@
+{
+  "bbox": [
+    126.1199,
+    546.71338,
+    343.65648,
+    557.27338
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 32,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.9.8:at:pdf-0699-line-0032-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.9.8",
+  "official_reference_id": "bnbc:2020:p06:table:6.9.8",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 699,
+  "raw_line_sha256": "f26737709c4ffc69593715b627c03cbd3391aa44eaa6c4f881c5ec3bcda0613e",
+  "raw_page": "raw/part-06/page-0699.json",
+  "raw_page_sha256": "ed21424e223529a2b3c32b716c5966b7d7158289e88872935a1195e95e8db02d",
+  "raw_text": "Table 6.9.8: Standard Values of Structural Factors",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p0699-l0032-5c3b933296a4.png",
+    "pdf_page": 699,
+    "pixel_bbox": [
+      361,
+      1586,
+      1506,
+      1934
+    ],
+    "pixels": [
+      1145,
+      348
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "4e6e2a4c761332003c8f4a9dce4093de213c5b0d73c10bad82e506d7aa31bd20",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    528.71338,
+    501.84,
+    644.56058
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:9:clause:9.18.3"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        126.1199,
+        546.71338,
+        150.94357,
+        557.27338
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        153.00015,
+        546.71338,
+        177.26413,
+        557.27338
+      ],
+      "text": "6.9.8:"
+    },
+    {
+      "bbox": [
+        179.40166,
+        546.71338,
+        219.69287,
+        557.27338
+      ],
+      "text": "Standard"
+    },
+    {
+      "bbox": [
+        221.76323,
+        546.71338,
+        251.01562,
+        557.27338
+      ],
+      "text": "Values"
+    },
+    {
+      "bbox": [
+        253.20356,
+        546.71338,
+        261.9172,
+        557.27338
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        264.1236,
+        546.71338,
+        308.50038,
+        557.27338
+      ],
+      "text": "Structural"
+    },
+    {
+      "bbox": [
+        310.68412,
+        546.71338,
+        343.65648,
+        557.27338
+      ],
+      "text": "Factors"
+    },
+    {
+      "bbox": [
+        157.0799,
+        570.12058,
+        211.49447,
+        580.08058
+      ],
+      "text": "Performance"
+    },
+    {
+      "bbox": [
+        213.48008,
+        570.12058,
+        232.67785,
+        580.08058
+      ],
+      "text": "item"
+    },
+    {
+      "bbox": [
+        272.3999,
+        570.12058,
+        314.81861,
+        580.08058
+      ],
+      "text": "Structural"
+    },
+    {
+      "bbox": [
+        316.92278,
+        570.12058,
+        341.68225,
+        580.08058
+      ],
+      "text": "factor"
+    },
+    {
+      "bbox": [
+        351.7199,
+        572.07658,
+        354.29715,
+        579.03658
+      ],
+      "text": "õ"
+    },
+    {
+      "bbox": [
+        345.7199,
+        575.81722,
+        351.71437,
+        585.77722
+      ],
+      "text": "f"
+    },
+    {
+      "bbox": [
+        131.3999,
+        590.52058,
+        174.2986,
+        600.48058
+      ],
+      "text": "Structural"
+    },
+    {
+      "bbox": [
+        176.52281,
+        590.52058,
+        202.05763,
+        600.48058
+      ],
+      "text": "safety"
+    },
+    {
+      "bbox": [
+        297.2399,
+        590.52058,
+        310.30957,
+        600.48058
+      ],
+      "text": "1.0"
+    },
+    {
+      "bbox": [
+        316.5599,
+        590.52058,
+        329.62957,
+        600.48058
+      ],
+      "text": "1.2"
+    },
+    {
+      "bbox": [
+        312.4799,
+        594.82666,
+        314.32319,
+        601.30666
+      ],
+      "text": "῀"
+    },
+    {
+      "bbox": [
+        131.3999,
+        610.56058,
+        189.33356,
+        620.52058
+      ],
+      "text": "Serviceability"
+    },
+    {
+      "bbox": [
+        191.63996,
+        610.56058,
+        215.55743,
+        620.52058
+      ],
+      "text": "(User"
+    },
+    {
+      "bbox": [
+        217.79912,
+        610.56058,
+        255.88423,
+        620.52058
+      ],
+      "text": "comfort)"
+    },
+    {
+      "bbox": [
+        306.9599,
+        610.56058,
+        320.02957,
+        620.52058
+      ],
+      "text": "1.0"
+    },
+    {
+      "bbox": [
+        131.3999,
+        630.60058,
+        174.57412,
+        640.56058
+      ],
+      "text": "Durability"
+    },
+    {
+      "bbox": [
+        176.88053,
+        630.60058,
+        210.41593,
+        640.56058
+      ],
+      "text": "(fatigue"
+    },
+    {
+      "bbox": [
+        212.6399,
+        630.60058,
+        260.3286,
+        640.56058
+      ],
+      "text": "resistance)"
+    },
+    {
+      "bbox": [
+        306.9599,
+        630.60058,
+        320.02957,
+        640.56058
+      ],
+      "text": "1.0"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

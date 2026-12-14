@@ -1,0 +1,1 @@
+- [Beams and one-way slabs shall be designed to have adequate stiffness to limit](../../../records/2e/2e9e5e0d36777a7975851be613885dd4f884b029d8e119077e651d11ba98f8e2.json) · PDF 1245

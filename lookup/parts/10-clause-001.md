@@ -1,0 +1,36 @@
+- [1.1 · Purpose and Scope](../records/8d/8d03b72f581b5cddf4522142c23bcd46f11bc70f17ee0d975db53afc80ccc9b7.json) · PDF 3
+- [1.1.1 · The purpose of this part of the Code is to provide minimum standards to](../records/f8/f85bd4ad3023273b70b6573f3595718a19ee56170e95bca61320a19404a376e2.json) · PDF 3
+- [1.1.2 · The unrestrained placement of advertising signs mars the landscape with](../records/28/285e92d0a7197fe9de2566b0dbd5624cd9fd2ec6da82190329ec366afc62862a.json) · PDF 3
+- [1.1.3 · The regulations of this Code are not intended, and shall not be understood to](../records/61/612fca410ddf8b4f1b61eb3e932a0771be0913cdb815d527eacd805ca00737dd.json) · PDF 3
+- [1.1.4 · No sign shall be erected in a manner that would confuse or obstruct the view or](../records/04/04456503948aa1dc430fc542fff5185e07b65e7cdcb7a6b09cb445f658be525e.json) · PDF 3
+- [1.2 · Terminology](../records/5c/5c4da733ae3b7e14a3203bda95df186120f70bb66975fac200a08968cba0567e.json) · PDF 3
+- [1.3 · Classification of Signs](../records/fe/fe6b95452ee2aefc434d8af535f0fb2e5b80aeb84bc74c750a7c4e8ad126af30.json) · PDF 5
+- [1.4 · Application and Permit](../records/2a/2a1cc2a0922f702fa403e45bc7c49694f2af8f760f53d9b2d8c828550e7d42a5.json) · PDF 6
+- [1.4.1 · Requirement of Permit](../records/25/253fdbec12be79239d7b02e3f1f3e573590933b727554c0e72a8e519ac25b9a3.json) · PDF 6
+- [1.4.2 · Exemptions](../records/79/79beae4aa6e4990002351350b389a180c42d0a387e5cb29868da9658aab64a82.json) · PDF 6
+- [1.4.2(a) · Exemptions (a) · Change of painted or printed advertising copy on an existing si](../records/64/64c02e2f818eb8e1a5183eea3e83680702bddb002497e393e44f5697cb5f6ec7.json) · PDF 6
+- [1.4.2(a) · Exemptions (a) · signs that may be erected](../records/af/afdc3086f0dcb96ae003832b1626354db0bc8195d2c2392a76092cd37c85437c.json) · PDF 6
+- [1.4.2(b) · Exemptions (b) · signs that may be erected](../records/34/3489fa1398dda753badfa04e169bdd3e304f6df54321cc31015a12dfffb2941c.json) · PDF 6
+- [1.4.2(b) · Exemptions (b) · work on existing signs](../records/f4/f41e43e298f63ce3f273375a16ee46e64db77135c9610b7e082d879254855ace.json) · PDF 6
+- [1.4.2(c) · Exemptions (c) · signs that may be erected](../records/f5/f56981f5b2c4ff8a3c17fad286bbd2a1c0666ce699ef0f3f3aae784490320417.json) · PDF 6
+- [1.4.2(d) · Exemptions (d) · signs that may be erected](../records/62/62803b92a7306eb1480a115ae98a0e773e71ed148e397130fcef1a901923312a.json) · PDF 6
+- [1.4.2.1 · Wall Signs: Wall signs listed below shall not require a permit:](../records/2a/2aff90c4db3814a090d1f943f74383a6f1cb4247e0fd288f8862df142a48d393.json) · PDF 6
+- [1.4.2.1(a) · Wall Signs: Wall signs listed below shall not require a permit: (a) · (a) Shop S](../records/2f/2f76202ecc1899c6ecab76b95e8cdf77d98045c9d89ff7873619fa4abca421df.json) · PDF 6
+- [1.4.2.1(b) · Wall Signs: Wall signs listed below shall not require a permit: (b) · (b) Buildi](../records/08/08ea9c1dbc634b9225f72c77d0e965dfdb8c487e30447612e19fb715b701a109.json) · PDF 6
+- [1.4.2.1(c) · Wall Signs: Wall signs listed below shall not require a permit: (c) · (c) Name P](../records/96/96cecb3a132fa18f54c91d806c0ce7fb29fd1bd99febf95ebbeff9b493d3b59d.json) · PDF 6
+- [1.4.2.1(d) · Wall Signs: Wall signs listed below shall not require a permit: (d) · (d) Bounda](../records/ff/ffd58dee00ea75cf1cd8a65c55100cf466a3fd69d66be299504ea0b7885cd3c7.json) · PDF 6
+- [1.4.2.2 · Ground Signs Erected on or Visible from Highways: Ground signs erected on or](../records/8e/8ea58ce0b5c06eeda059a6ccce09bdfc42cf7b3e7aa23d211ca334c5a9f09fea.json) · PDF 7
+- [1.4.2.2(a) · Ground Signs Erected on or Visible from Highways: Ground signs erected on or (a)](../records/98/98e36acfe7f2c1c20ced6aa65f19b9100d04019f903c45079ccc345e57d6aa70.json) · PDF 7
+- [1.4.2.2(b) · Ground Signs Erected on or Visible from Highways: Ground signs erected on or (b)](../records/ca/ca8c83e90d3381b22f0798ecec0860f5100cdfc1f8f3d1918a09baf368438191.json) · PDF 7
+- [1.4.2.2(c) · Ground Signs Erected on or Visible from Highways: Ground signs erected on or (c)](../records/63/63f9b53248ea5929fc642566c81531b55dbe7fd504da5e53cdc10447d7692ec5.json) · PDF 7
+- [1.4.2.2(d) · Ground Signs Erected on or Visible from Highways: Ground signs erected on or (d)](../records/e2/e21d60b033851c3c6ea17c9595ee6cb545351e978c19f24060b4e12fd1cc3494.json) · PDF 7
+- [1.4.2.2(e) · Ground Signs Erected on or Visible from Highways: Ground signs erected on or (e)](../records/fc/fc843bc1f7380963188d5cca79ba80e996d7c3d851e2e7f433caa1fe7c00a8fd.json) · PDF 7
+- [1.4.2.2(f) · Ground Signs Erected on or Visible from Highways: Ground signs erected on or (f)](../records/cf/cf5730fc0a3c3b2a6cec083feba714a6aa1cd47e065ffd39dbf05a20ee6c59b8.json) · PDF 7
+- [1.4.2.2(g) · Ground Signs Erected on or Visible from Highways: Ground signs erected on or (g)](../records/d7/d7627a4729016cac034c113f9c54d0aa25832c98fdf9a048f72f7b36310ba196.json) · PDF 7
+- [1.4.2.2(h) · Ground Signs Erected on or Visible from Highways: Ground signs erected on or (h)](../records/6d/6d41e86e0ff43aa38aae47aefe0cda46312d4d06d9738eb57302d77929eeac53.json) · PDF 7
+- [1.4.2.2(i) · Ground Signs Erected on or Visible from Highways: Ground signs erected on or (i)](../records/f0/f0da43ea93cec3deab32cc2b187cadfa7d2d3b7c3ab253264f2cda64d829c330.json) · PDF 7
+- [1.4.2.2(j) · Ground Signs Erected on or Visible from Highways: Ground signs erected on or (j)](../records/5f/5f14920dcef3c1d8d8d522aaa4c806da487559d284f536bacfa71ce0d27d8066.json) · PDF 7
+- [1.4.2.2(k) · Ground Signs Erected on or Visible from Highways: Ground signs erected on or (k)](../records/31/3138a55fc53acc099cb364404946b6f705270b9efe9f6056e50bdc0a8482cd7d.json) · PDF 7
+- [1.4.2.2(l) · Ground Signs Erected on or Visible from Highways: Ground signs erected on or (l)](../records/67/67d942cd49d8328ad5ef02b8217f331427b028a24a35551a3191992f50e0a13a.json) · PDF 7
+- [1.4.2.2(m) · Ground Signs Erected on or Visible from Highways: Ground signs erected on or (m)](../records/b7/b77faa9b0b8cd576623d13a957cc2918aed23ca082fb96d3113806f1dbfa25f5.json) · PDF 7
+- [1.4.2.3 · Temporary Signs: Temporary signs of the following character shall not require a](../records/8b/8b1ad851f23b2e83ccf00a961d45ee81e48be0f090a1d6873c8850b7e899c3b7.json) · PDF 8

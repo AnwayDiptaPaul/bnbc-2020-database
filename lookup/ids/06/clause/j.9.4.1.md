@@ -1,0 +1,1 @@
+- [Shear strengths provided by concrete and the limiting maximum strengths for](../../../records/2a/2aa4f83f4ca5e2f7b3ab68d79232ff86b25020b26cf7630c18cbde8748f03bce.json) · PDF 1254

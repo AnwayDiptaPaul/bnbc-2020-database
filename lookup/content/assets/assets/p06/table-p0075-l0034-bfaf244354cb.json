@@ -1,0 +1,494 @@
+{
+  "bbox": [
+    126.0001,
+    518.1751,
+    276.81081,
+    527.1751
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 34,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.2.7:at:pdf-0075-line-0034-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.7",
+  "official_reference_id": "bnbc:2020:p06:table:6.2.7",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 75,
+  "raw_line_sha256": "0b015359d2da4efffc0eb21eafa692530e80d11b6c9854999c4616692ed0fe84",
+  "raw_page": "raw/part-06/page-0075.json",
+  "raw_page_sha256": "4715cf92f485f4345134ab0fccefaf1ff29996d8d6cbbba28953d04ac2285256",
+  "raw_text": "Table 6.2.7: Live Load Element Factor,",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p0075-l0034-bfaf244354cb.png",
+    "pdf_page": 75,
+    "pixel_bbox": [
+      361,
+      1500,
+      1506,
+      1931
+    ],
+    "pixels": [
+      1145,
+      431
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "2722e9925bdc68132e9f848a95a0c23f25d5279506d79e5152b80b9715185c9f",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    500.1751,
+    501.84,
+    643.4951
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.3.13.1"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.99583,
+        500.1751,
+        138.26623,
+        501.4705
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        140.87177,
+        500.1751,
+        179.2905,
+        501.4705
+      ],
+      "text": "members"
+    },
+    {
+      "bbox": [
+        181.90552,
+        500.1751,
+        226.89085,
+        501.4705
+      ],
+      "text": "supporting"
+    },
+    {
+      "bbox": [
+        229.53591,
+        500.1751,
+        245.246,
+        501.4705
+      ],
+      "text": "two"
+    },
+    {
+      "bbox": [
+        247.89106,
+        500.1751,
+        256.6809,
+        501.4705
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        259.28614,
+        500.1751,
+        280.76595,
+        501.4705
+      ],
+      "text": "more"
+    },
+    {
+      "bbox": [
+        283.40094,
+        500.1751,
+        310.51609,
+        501.4705
+      ],
+      "text": "floors."
+    },
+    {
+      "bbox": [
+        126.0001,
+        518.1751,
+        147.86907,
+        527.1751
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        150.12089,
+        518.1751,
+        171.35287,
+        527.1751
+      ],
+      "text": "6.2.7:"
+    },
+    {
+      "bbox": [
+        173.64171,
+        518.1751,
+        190.59055,
+        527.1751
+      ],
+      "text": "Live"
+    },
+    {
+      "bbox": [
+        192.84236,
+        518.1751,
+        212.71734,
+        527.1751
+      ],
+      "text": "Load"
+    },
+    {
+      "bbox": [
+        214.92313,
+        518.1751,
+        246.83538,
+        527.1751
+      ],
+      "text": "Element"
+    },
+    {
+      "bbox": [
+        249.24429,
+        518.1751,
+        276.81081,
+        527.1751
+      ],
+      "text": "Factor,"
+    },
+    {
+      "bbox": [
+        279.24538,
+        530.3881,
+        293.58105,
+        539.3881
+      ],
+      "text": "}~~"
+    },
+    {
+      "bbox": [
+        134.9999,
+        538.3015,
+        169.98509,
+        548.2615
+      ],
+      "text": "Element"
+    },
+    {
+      "bbox": [
+        421.7998,
+        538.3015,
+        426.77034,
+        548.2615
+      ],
+      "text": "*"
+    },
+    {
+      "bbox": [
+        405.8398,
+        551.81722,
+        421.41189,
+        561.77722
+      ],
+      "text": "}~~"
+    },
+    {
+      "bbox": [
+        134.9999,
+        555.4951,
+        162.11198,
+        564.4951
+      ],
+      "text": "Interior"
+    },
+    {
+      "bbox": [
+        164.16088,
+        555.4951,
+        194.53617,
+        564.4951
+      ],
+      "text": "columns"
+    },
+    {
+      "bbox": [
+        414.1198,
+        555.4951,
+        418.46005,
+        564.4951
+      ],
+      "text": "4"
+    },
+    {
+      "bbox": [
+        134.9999,
+        569.5351,
+        164.51208,
+        578.5351
+      ],
+      "text": "Exterior"
+    },
+    {
+      "bbox": [
+        166.56098,
+        569.5351,
+        197.05623,
+        578.5351
+      ],
+      "text": "columns"
+    },
+    {
+      "bbox": [
+        199.08207,
+        569.5351,
+        226.54008,
+        578.5351
+      ],
+      "text": "without"
+    },
+    {
+      "bbox": [
+        228.60305,
+        569.5351,
+        263.63674,
+        578.5351
+      ],
+      "text": "cantilever"
+    },
+    {
+      "bbox": [
+        265.56557,
+        569.5351,
+        283.58047,
+        578.5351
+      ],
+      "text": "slabs"
+    },
+    {
+      "bbox": [
+        414.1198,
+        569.5351,
+        418.46005,
+        578.5351
+      ],
+      "text": "4"
+    },
+    {
+      "bbox": [
+        134.9999,
+        586.0951,
+        153.50876,
+        595.0951
+      ],
+      "text": "Edge"
+    },
+    {
+      "bbox": [
+        155.64061,
+        586.0951,
+        186.13585,
+        595.0951
+      ],
+      "text": "columns"
+    },
+    {
+      "bbox": [
+        188.16169,
+        586.0951,
+        204.05353,
+        595.0951
+      ],
+      "text": "with"
+    },
+    {
+      "bbox": [
+        206.28228,
+        586.0951,
+        241.31598,
+        595.0951
+      ],
+      "text": "cantilever"
+    },
+    {
+      "bbox": [
+        243.24491,
+        586.0951,
+        261.37968,
+        595.0951
+      ],
+      "text": "slabs"
+    },
+    {
+      "bbox": [
+        414.1198,
+        586.0951,
+        418.46005,
+        595.0951
+      ],
+      "text": "3"
+    },
+    {
+      "bbox": [
+        134.9999,
+        602.5351,
+        160.07198,
+        611.5351
+      ],
+      "text": "Corner"
+    },
+    {
+      "bbox": [
+        162.12078,
+        602.5351,
+        192.61615,
+        611.5351
+      ],
+      "text": "columns"
+    },
+    {
+      "bbox": [
+        194.64189,
+        602.5351,
+        210.53373,
+        611.5351
+      ],
+      "text": "with"
+    },
+    {
+      "bbox": [
+        212.76259,
+        602.5351,
+        247.79629,
+        611.5351
+      ],
+      "text": "cantilever"
+    },
+    {
+      "bbox": [
+        249.72512,
+        602.5351,
+        267.73992,
+        611.5351
+      ],
+      "text": "slabs"
+    },
+    {
+      "bbox": [
+        414.1198,
+        602.5351,
+        418.46005,
+        611.5351
+      ],
+      "text": "2"
+    },
+    {
+      "bbox": [
+        134.9999,
+        616.4551,
+        153.50879,
+        625.4551
+      ],
+      "text": "Edge"
+    },
+    {
+      "bbox": [
+        155.63621,
+        616.4551,
+        178.4556,
+        625.4551
+      ],
+      "text": "beams"
+    },
+    {
+      "bbox": [
+        180.60152,
+        616.4551,
+        208.17951,
+        625.4551
+      ],
+      "text": "without"
+    },
+    {
+      "bbox": [
+        210.24248,
+        616.4551,
+        245.27618,
+        625.4551
+      ],
+      "text": "cantilever"
+    },
+    {
+      "bbox": [
+        247.20501,
+        616.4551,
+        265.33987,
+        625.4551
+      ],
+      "text": "slabs"
+    },
+    {
+      "bbox": [
+        414.1198,
+        616.4551,
+        418.46005,
+        625.4551
+      ],
+      "text": "2"
+    },
+    {
+      "bbox": [
+        134.9999,
+        630.4951,
+        162.11197,
+        639.4951
+      ],
+      "text": "Interior"
+    },
+    {
+      "bbox": [
+        164.03651,
+        630.4951,
+        186.85587,
+        639.4951
+      ],
+      "text": "beams"
+    },
+    {
+      "bbox": [
+        414.1198,
+        630.4951,
+        418.46005,
+        639.4951
+      ],
+      "text": "2"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

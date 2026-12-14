@@ -1,0 +1,74 @@
+{
+  "bbox": [
+    224.64013,
+    633.8215,
+    387.3825,
+    643.7815
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "identity_reconciliation": {
+    "case_id": "A09-02",
+    "classification": "caption_candidate",
+    "kind": "figure",
+    "occurrence_id": "bnbc:2020:p03:figure:3.F.9:at:pdf-0238-line-0028-char-0000",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Caption/formula is a source definition or explicitly repeated source expression.",
+    "review_scope": "source identity/layout only; all values/conditions unreviewed"
+  },
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 28,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.F.9:at:pdf-0238-line-0028-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.F.9",
+  "official_reference_id": "bnbc:2020:p03:figure:3.F.9",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 238,
+  "raw_line_sha256": "cf2929b9f11b211d24fbd814f491ef963dd261188a87d9891052333c2598bfbb",
+  "raw_page": "raw/part-03/page-0238.json",
+  "raw_page_sha256": "2bbff282672ea77f78fe9f4c440ba04b9ae680e3212f30a11eff21f4c89c9acb",
+  "raw_text": "Figure 3.F.9 Carriageway ramp width",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0238-l0028-ba1e85fb1f5c.png",
+    "pdf_page": 238,
+    "pixel_bbox": [
+      395,
+      1416,
+      1438,
+      1932
+    ],
+    "pixels": [
+      1043,
+      516
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "9d264c05a9f21601f2c01760c6d21d952e2cc97ab183d6bc9cf82f8d80b4ae54",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    131.76,
+    472.2,
+    479.04,
+    643.7815
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:F:clause:F.7.3.1"
+  ],
+  "text_offset": 0
+}

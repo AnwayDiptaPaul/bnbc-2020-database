@@ -1,0 +1,30 @@
+# Prestressed concrete and tendon requirements
+
+- Unbonded prestressing steel stress for span-to-depth ratio at most 35 · [Evidence](../records/3e/3e99cc13513142911a6c52133d45f494b673c642afb329c59b8eff1b514c5a57.json)
+- Unbonded prestressing steel stress for span-to-depth ratio above 35 · [Evidence](../records/7c/7c1c6101c768b727882d7bd37b5f0c0a8e264398291fbf8aa9a114038b570867.json)
+- Bonded prestressing steel stress at nominal flexural strength · [Evidence](../records/44/44b49201626261cc776663c253f940286f6bf16eaf3fe009a84883345e404ec9.json)
+- Bottom bonded steel exception for prestressed slab integrity · [Evidence](../records/2f/2f7fe8305f1ef3b825dcecccfd0958c7b7e0399442aa150193a0161b4990e11f.json)
+- Tendon force after curvature and wobble friction · [Evidence](../records/43/43c1688185a6bddf397f6334f1838d97754bf06e267bcc2b729eaea437d31eff.json)
+- Alternative tendon force formula above the friction threshold · [Evidence](../records/10/105d3e6713accca28b82ba6665b60e8167c0d818c492890279440f714826b68e.json)
+- Prestressed flat slab bonded steel in positive-moment areas · [Evidence](../records/9c/9c31e95d548cc8f48f9d2f129fcdcb7b4fa57b31816389cea58733fd8e2975ba.json)
+- Prestressed flat slab bonded steel over column supports · [Evidence](../records/08/08b5927cfb085e8bfc3b84d52070546459dc0c6dd28e2cc9c88e75dc8f9724a6.json)
+- Class C prestressed reinforcement spacing · [Evidence](../records/da/da0f768313f10c01327c051eee78cd8b2688391304191a158dfebf804d5bdbb3.json)
+- Effective inertia for Class C or T prestressed member deflection · [Evidence](../records/8d/8d97e52418cf7612496eecf4ed1da62c51811fcc95f11f30048e14e3e0723587.json)
+- Cracking moment for prestressed member effective inertia · [Evidence](../records/18/18750ae2b0ce69866dec89c958dc3c27528e1c770dc67ac87e0d09cf3215cd96.json)
+- Concrete ingredient and test standards for prestressed concrete · [Evidence](../records/08/08a8874873beea3f767a686755b9e1f92300996692f80c64737d7fdb36c1cca6.json)
+- Reinforcing steel standards for prestressed concrete · [Evidence](../records/96/96b550c00bdc684fd1191283ec10b2890e940d82a15d682ee00582e40aa17a30.json)
+- Post-tensioned slab anchorage device minimum reinforcement · [Evidence](../records/82/8269eeaf7815d53f7edf289af47434040e429438e5c9edeb3523799b5c33c627.json) · Confirm normal-weight concrete, strand diameter, anchorage spacing and whether the printed detailed-analysis exception applies.
+- Unbonded prestressed slab structural integrity and bottom reinforcement exception · [Evidence](../records/df/df450040e50e5f78cfcbd6bd7d3abbd1b39e4e42cea1869fc59a3a5039499a48.json)
+- Prestressing tendon nominal diameter, area and mass by type and grade · [Evidence](../records/d3/d3cd1b713a7134c1a511f5a8542c30038fe5ce93f674ec2abde5764117047fe7.json)
+- Modulus of elasticity of prestressing steel · [Evidence](../records/fb/fb1e823b656aeeb6d81126a25403d18ec29102f4640df2e34a9665ae4504527a.json)
+- Prestressing steel relaxation loss · [Evidence](../records/c3/c3124ef7978cc13f017e189ff23269596643a16c4ed75df248283e98fb41e17a.json)
+- Creep coefficient for prestressed concrete · [Evidence](../records/b8/b8c5e52eec751fad8efb8b85a39fbdc2f41bb269d4a323ba975bbadf2685a7de.json)
+- Cold-drawn wire tensile strength and elongation · [Evidence](../records/4e/4eac9d5beea976ec6e58a252d87a35d64a0e02d43d5e6545b120f5aad34dff09.json)
+- Prestressed concrete performance requirements · [Evidence](../records/a2/a25bba66e1e71c22b944ce97ea3b63e8ad3980c1102d625e1270d44dfeb3ae26.json)
+- Prestressed concrete partial factors · [Evidence](../records/1d/1d58b268d2d0df0f65cddceb49477b197b827ea9e6c3c811a03044ca252b8523.json)
+- Prestressed concrete structural factor · [Evidence](../records/5c/5c3b933296a457bea2a11b25c2d454f52a2d41a4b98dbda6617059766032214a.json)
+- Prestressing wire, strand and bar standards · [Evidence](../records/e9/e9352d3a25d87d539f9ddc483edc1aabf1a9c83839ab5c5f00a586b92e6fa3fb.json)
+- BNBC verification of safety flowchart for prestressed concrete · [Evidence](../records/a1/a119da8318a64dc4409b8103cd7d0b963ffeac33a9b86d63efbd512189812462.json)
+- Unbonded prestressing steel stress by span-to-depth ratio · [Span-to-depth ratio at most 35](../records/3e/3e99cc13513142911a6c52133d45f494b673c642afb329c59b8eff1b514c5a57.json) · [Span-to-depth ratio above 35](../records/7c/7c1c6101c768b727882d7bd37b5f0c0a8e264398291fbf8aa9a114038b570867.json) · Provide the span-to-depth ratio and effective prestress after losses.
+- Prestressing steel stress at nominal flexural strength · [Bonded tendon](../records/44/44b49201626261cc776663c253f940286f6bf16eaf3fe009a84883345e404ec9.json) · [Unbonded, span-to-depth ratio at most 35](../records/3e/3e99cc13513142911a6c52133d45f494b673c642afb329c59b8eff1b514c5a57.json) · [Unbonded, span-to-depth ratio above 35](../records/7c/7c1c6101c768b727882d7bd37b5f0c0a8e264398291fbf8aa9a114038b570867.json) · Identify whether the tendon is bonded. For unbonded tendons, provide the span-to-depth ratio. Check the required effective stress after losses in either case.
+- Minimum bonded reinforcement in prestressed two-way flat slabs · [Positive-moment part of the slab](../records/9c/9c31e95d548cc8f48f9d2f129fcdcb7b4fa57b31816389cea58733fd8e2975ba.json) · [Negative moment at a column support](../records/08/08b5927cfb085e8bfc3b84d52070546459dc0c6dd28e2cc9c88e75dc8f9724a6.json) · Identify the moment region. For positive moment, provide service tension after prestress losses.

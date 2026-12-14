@@ -1,0 +1,1 @@
+- [Effect of Rate of Penetration](../../../records/91/91361d234af26f35864c21e7a9b4378688ffb790f2e7bbe6e860b976bd42608f.json) · PDF 1172

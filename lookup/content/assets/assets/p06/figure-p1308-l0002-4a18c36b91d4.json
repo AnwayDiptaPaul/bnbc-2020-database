@@ -1,0 +1,74 @@
+{
+  "bbox": [
+    182.63679,
+    341.97103,
+    428.69791,
+    351.33303
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "identity_reconciliation": {
+    "case_id": "A34-01",
+    "classification": "caption_candidate",
+    "kind": "figure",
+    "occurrence_id": "bnbc:2020:p06:figure:6.M.4:at:pdf-1308-line-0002-char-0000",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Caption/formula is a source definition or explicitly repeated source expression.",
+    "review_scope": "source identity/layout only; all values/conditions unreviewed"
+  },
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.M.4:at:pdf-1308-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.M.4",
+  "official_reference_id": "bnbc:2020:p06:figure:6.M.4",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1308,
+  "raw_line_sha256": "2e46ce278b64107ef69ffd0da1bf9dea211afbecfc37acd8ed83aaf66fee4fcf",
+  "raw_page": "raw/part-06/page-1308.json",
+  "raw_page_sha256": "0cee3f076bb8990f447b1be51550cbb921002968afe0d7726669d2607f8deb6e",
+  "raw_text": "Figure 6.M.4 Support moment coefficients for saw-tooth stair",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1308-l0002-4a18c36b91d4.png",
+    "pdf_page": 1308,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "187a2a69bee8dac37478dd23852d4113c728aab8dbdfd662bc4829c25420415d",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:M:clause:M.2.2"
+  ],
+  "text_offset": 0
+}

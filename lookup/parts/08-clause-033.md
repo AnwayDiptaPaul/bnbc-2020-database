@@ -1,0 +1,36 @@
+- [5.23.6.4 · Drainage from well platform or pump house](../records/96/961e07166f10d3d08a5db67945b082a70514be5d325ff3196e2da7eadf6ee57c.json) · PDF 345
+- [5.23.7 · Pumping Equipment](../records/42/42b47bc976226dcd0dc1427ec107c5020b561064c79c764bbb13a6a2b21b6735.json) · PDF 345
+- [5.24 · List of Related Appendices](../records/21/21b6e58f1892d02796e49095117bf9be00c1d96ae39aa1aa7e8e6df38961eaf7.json) · PDF 345
+- [6.1 · Purpose](../records/48/480ae4444eb0cf9d5e1280df786908a67aad3f252d9416962ef8c1f6d8aa6fed.json) · PDF 346
+- [6.2 · Scope](../records/02/02ec34053fd0b68c180632c678b7d3196efcea80c4000a690cfca0f8bd41454f.json) · PDF 346
+- [6.2.1 · This Chapter specifies the general requirements for environmental sanitation for](../records/60/6073c665d008dace461f7d846ffd088685aaf40074ca6bc430a249680c20feea.json) · PDF 346
+- [6.2.2 · This Chapter also covers the design, installation and maintenance of drainage](../records/4b/4b1c8c374322901f4307d58e3b4b30ae86d1d65f7def4fd763351789da3fb7ed.json) · PDF 346
+- [6.2.3 · The disposal of wastes from industries, nuclear plants, slaughter houses, etc. a](../records/46/4610a684fe37ec8e5d8a2d0f9478f71081c82794bb3def537c61b8805acdb501.json) · PDF 346
+- [6.3 · Terminology](../records/9f/9f84f0c65c03670d88913f0db94a7a1628aa3e7d6aa1ca9aca2c4f5695311ae1.json) · PDF 346
+- [6.4 · Drainage and Sanitation Plans](../records/48/4848744c4fc81818a74e1eebb9e1fa0882ad68446f433d9cad7eed2429f7c042.json) · PDF 352
+- [6.4.1 · Requirement of Permit](../records/03/0399995ece561d4523ffc90e71564a0191ce0437fd637915744073d9f5bf3d44.json) · PDF 352
+- [6.4.2 · Application for Permit](../records/85/853158264390ada1aee516116d6f803e668862ce20212b89a9eca2fcc2a9dbe2.json) · PDF 353
+- [6.4.3 · In addition to drainage plan a separate site plan of the building shall be](../records/02/02777e07de3c6fb48a2428719dedb9db7e1bcb8066cfb1f87031efb009acef38.json) · PDF 353
+- [6.4.4 · For high rise buildings, design calculations and specifications for various item](../records/63/6335c637d618984986bd07cac9180536bdd8b6518a1247098286e196b34d2c85.json) · PDF 353
+- [6.4.5 · Permits and Approvals](../records/18/18efb68b7503b743baf0096b591f8b03c90ca08f4c29406adc381c130599f19f.json) · PDF 354
+- [6.5 · Licensing of Plumber](../records/93/935d9f8828188068786a20fc560333ac07052f4d54f6dad6fa9a522166aacf50.json) · PDF 354
+- [6.5.1 · License Requirement](../records/0e/0e3384ed80662538eef1c1b9afabe317c10923579822a31cb94dac7ab4a231c9.json) · PDF 354
+- [6.5.2 · Examination and Certification](../records/0e/0e7b63f16933cc00be1260a309bf2a2de7573b9f2a0b640468c5d545bd108b89.json) · PDF 354
+- [6.5.3 · Annulment of License](../records/7b/7b4d91b9253b2b0c8788a8709baf9db8ab48cd7ba16fa4436fb33485c555ed14.json) · PDF 354
+- [6.6 · Drainage and Sanitation Requirement](../records/bd/bd34891a33afd9aa77c34a6e2d03ca94d3ac0358d3005b916aa0fb1f0cea9c88.json) · PDF 354
+- [6.6.1 · General](../records/27/277d60d2257f36bc96c718af5ce6b72d0e1f3b9a3204a1f2469bb372d73b1c26.json) · PDF 354
+- [6.6.2 · Minimum Number of Fixtures](../records/90/90c48f21475a37c0de8f7806c469cc9064c27b8dc7b9b56caa18d3fa5d96b3c6.json) · PDF 355
+- [6.6.2.1 · The size of drainage pipe of fixtures shall be provided as shown in Table 8.6.2.](../records/68/68cc8f53ade34a8a23282052f88d37c474fb6b765e98faa89792e95d86002088.json) · PDF 355
+- [6.6.2.2 · Automatic clothes washers](../records/cb/cb4d4cc1f2b6974e6b6c0874a98c78637a6bb47aa7a279a8692177a3b698e114.json) · PDF 355
+- [6.6.2.3 · Floor drains](../records/4f/4fb2b9c201d533b256760b9c011d79087fe44cbbf0e09ebef2d76f5818db4e8b.json) · PDF 355
+- [6.6.2.4 · Physically handicapped plumbing facilities](../records/5f/5f06e5f8b4e9135ec6e197c000e355ca139ac377cac7dd98a849d04e847c95f9.json) · PDF 355
+- [6.6.2.5 · Drainage and sanitation requirements for traffic terminal stations](../records/90/90c4995d562fe39e234cad5eb2e1eba63b2baea190e372230b94afca2b6d57bc.json) · PDF 355
+- [6.6.3 · Accessibility](../records/60/60e899f9acc8f3c73c2a7d701e107c5b0832a63e5831fa56b4dc9810aac2d8e9.json) · PDF 356
+- [6.7 · Materials and Appliances](../records/53/5356af132903fe14bc991be79ea96d6510f3d0cfcda7bd6c70727bf24488a250.json) · PDF 364
+- [6.8 · Hangers and Support and Pipe Jointing](../records/70/7019f49f5d6300ee910206ed69042ef53ace75220f6caa6267d9c66ee33abd43.json) · PDF 366
+- [6.8.1 · Hangers and Support](../records/fb/fb6b195eb51c5559b7bf4fef8d41bfc873bc48ddf0e3705356e039382ac3f083.json) · PDF 366
+- [6.8.2 · Pipe Joints](../records/f4/f48e45255e54515da8bf5c9a51a7f6b5ae12a277447d793da396a70bd487dcde.json) · PDF 366
+- [6.9 · Design Considerations](../records/97/97f70da410d7df66dc5346f68382e9baf8fcbfce5af612f31d57f86566950ee2.json) · PDF 367
+- [6.9.1 · Objective](../records/6f/6f674f70bd56bd1b997411c4838f2c7c79b9908cd55c418cedf2443f48cc979f.json) · PDF 367
+- [6.9.2 · General](../records/c3/c3e1389837c5368806c7403314742cb1c421d1cef47ca41b916890f315a26d80.json) · PDF 367
+- [6.9.3 · Different Building Drainage Systems](../records/ba/babff489b4a1bc48d3481e3c86df20d92ffc1e024a372e621e707f7940c7ca18.json) · PDF 367

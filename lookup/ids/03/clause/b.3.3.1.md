@@ -1,0 +1,1 @@
+- [Open space within a site area](../../../records/f5/f5ee4f8394433628dd9a616334a66d9f4692ad6b9fa90fa179fbadf280aa67c8.json) · PDF 172

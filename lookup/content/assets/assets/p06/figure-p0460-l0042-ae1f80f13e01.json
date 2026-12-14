@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    128.9999,
+    622.6021,
+    462.50032,
+    631.6021
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 42,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.6.8:at:pdf-0460-line-0042-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.6.8",
+  "official_reference_id": "bnbc:2020:p06:figure:6.6.8",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 460,
+  "raw_line_sha256": "577b22cf364d5c032d12f3167638b82181aadb85ae8b33628f6594ad92e002d3",
+  "raw_page": "raw/part-06/page-0460.json",
+  "raw_page_sha256": "fbbe53d2c08345ac99be4e1b4ce297496efc552255e24e5360ab2f8e779f1dca",
+  "raw_text": "Figure 6.6.8 Design torque may not be Figure 6.6.9 Design torque may be reduced",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0460-l0042-ae1f80f13e01.png",
+    "pdf_page": 460,
+    "pixel_bbox": [
+      386,
+      1343,
+      1388,
+      1895
+    ],
+    "pixels": [
+      1002,
+      552
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "033059c0b8f65a6b1da26b8d0e61b8f0ea6c2782dd4034f98900d769f02dad83",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    128.9999,
+    447.84,
+    462.50032,
+    631.6021
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.4.4.2.2"
+  ],
+  "text_offset": 0
+}

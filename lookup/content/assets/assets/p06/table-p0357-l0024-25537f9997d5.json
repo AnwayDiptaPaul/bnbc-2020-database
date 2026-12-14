@@ -1,0 +1,485 @@
+{
+  "bbox": [
+    126.00389,
+    514.7367,
+    457.71341,
+    525.9507
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 24,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.4.6:at:pdf-0357-line-0024-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.4.6",
+  "official_reference_id": "bnbc:2020:p06:table:6.4.6",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 357,
+  "raw_line_sha256": "6e6b85bf17ff184483192e59da50f46a5956acbaa6f6dad32eedf63512d93bce",
+  "raw_page": "raw/part-06/page-0357.json",
+  "raw_page_sha256": "fba56d58f5856d6057ebc529c2392f41528dbf428ef6bb08dad0500d10350035",
+  "raw_text": "Table 6.4.6: Safe Working Stresses of Bamboos for Structural Designing(1)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p0357-l0024-25537f9997d5.png",
+    "pdf_page": 357,
+    "pixel_bbox": [
+      361,
+      1490,
+      1506,
+      1944
+    ],
+    "pixels": [
+      1145,
+      454
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "871d2aa0690e8f9750248729bbe47a3d275d0f35e489b4fa234761a2f873708e",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    496.7367,
+    501.84,
+    647.8151
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:4:clause:4.4.4"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        126.00389,
+        515.3907,
+        151.80377,
+        525.9507
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        154.43875,
+        515.3907,
+        178.93869,
+        525.9507
+      ],
+      "text": "6.4.6:"
+    },
+    {
+      "bbox": [
+        181.54383,
+        515.3907,
+        200.74366,
+        525.9507
+      ],
+      "text": "Safe"
+    },
+    {
+      "bbox": [
+        203.37865,
+        515.3907,
+        243.44861,
+        525.9507
+      ],
+      "text": "Working"
+    },
+    {
+      "bbox": [
+        246.21863,
+        515.3907,
+        281.87803,
+        525.9507
+      ],
+      "text": "Stresses"
+    },
+    {
+      "bbox": [
+        284.49305,
+        515.3907,
+        293.16292,
+        525.9507
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        295.88814,
+        515.3907,
+        337.30848,
+        525.9507
+      ],
+      "text": "Bamboos"
+    },
+    {
+      "bbox": [
+        339.80852,
+        515.3907,
+        353.36832,
+        525.9507
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        356.00331,
+        515.3907,
+        402.73287,
+        525.9507
+      ],
+      "text": "Structural"
+    },
+    {
+      "bbox": [
+        405.20576,
+        514.7367,
+        457.71341,
+        525.9507
+      ],
+      "text": "Designing(1)"
+    },
+    {
+      "bbox": [
+        131.40062,
+        533.6385,
+        160.88507,
+        543.1185
+      ],
+      "text": "Species"
+    },
+    {
+      "bbox": [
+        311.88505,
+        533.6385,
+        346.56712,
+        543.1185
+      ],
+      "text": "Extreme"
+    },
+    {
+      "bbox": [
+        366.2405,
+        533.6383,
+        402.2019,
+        543.1183
+      ],
+      "text": "Modulus"
+    },
+    {
+      "bbox": [
+        404.64136,
+        533.6383,
+        412.47229,
+        543.1183
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        432.00054,
+        533.6383,
+        472.8026,
+        543.1183
+      ],
+      "text": "Allowable"
+    },
+    {
+      "bbox": [
+        304.9243,
+        545.7585,
+        327.0065,
+        555.2385
+      ],
+      "text": "Fibre"
+    },
+    {
+      "bbox": [
+        329.40697,
+        545.7583,
+        353.6101,
+        555.2383
+      ],
+      "text": "Stress"
+    },
+    {
+      "bbox": [
+        370.4405,
+        545.6383,
+        408.41335,
+        555.1183
+      ],
+      "text": "Elasticity"
+    },
+    {
+      "bbox": [
+        426.2405,
+        545.7583,
+        478.32484,
+        555.2383
+      ],
+      "text": "Compressive"
+    },
+    {
+      "bbox": [
+        307.20424,
+        557.6383,
+        315.10521,
+        567.1183
+      ],
+      "text": "in"
+    },
+    {
+      "bbox": [
+        317.5245,
+        557.6383,
+        351.29717,
+        567.1183
+      ],
+      "text": "Bending"
+    },
+    {
+      "bbox": [
+        369.00024,
+        558.8101,
+        409.6738,
+        569.0383
+      ],
+      "text": "103N/mm2"
+    },
+    {
+      "bbox": [
+        424.80024,
+        557.6383,
+        449.00355,
+        567.1183
+      ],
+      "text": "Stress"
+    },
+    {
+      "bbox": [
+        451.443,
+        556.8901,
+        479.6338,
+        567.1183
+      ],
+      "text": "N/mm2"
+    },
+    {
+      "bbox": [
+        315.12416,
+        570.8101,
+        343.3139,
+        581.0383
+      ],
+      "text": "N/mm2"
+    },
+    {
+      "bbox": [
+        131.3999,
+        589.3351,
+        163.76938,
+        598.3351
+      ],
+      "text": "GROUP"
+    },
+    {
+      "bbox": [
+        166.08107,
+        589.3351,
+        172.56673,
+        598.3351
+      ],
+      "text": "A"
+    },
+    {
+      "bbox": [
+        131.3999,
+        606.8551,
+        165.50937,
+        615.8551
+      ],
+      "text": "Barnbusa"
+    },
+    {
+      "bbox": [
+        167.76108,
+        606.8551,
+        210.61681,
+        615.8551
+      ],
+      "text": "glancescens"
+    },
+    {
+      "bbox": [
+        212.88259,
+        606.8551,
+        230.60884,
+        615.8551
+      ],
+      "text": "(syn."
+    },
+    {
+      "bbox": [
+        232.92333,
+        606.8551,
+        241.16924,
+        615.8551
+      ],
+      "text": "B."
+    },
+    {
+      "bbox": [
+        243.48363,
+        606.8551,
+        263.39553,
+        615.8551
+      ],
+      "text": "nana)"
+    },
+    {
+      "bbox": [
+        321.36628,
+        606.8551,
+        337.13812,
+        615.8551
+      ],
+      "text": "20.7"
+    },
+    {
+      "bbox": [
+        381.6086,
+        606.8551,
+        397.38037,
+        615.8551
+      ],
+      "text": "3.28"
+    },
+    {
+      "bbox": [
+        444.49089,
+        606.8551,
+        460.26274,
+        615.8551
+      ],
+      "text": "15.4"
+    },
+    {
+      "bbox": [
+        131.3999,
+        620.8951,
+        187.81602,
+        629.8951
+      ],
+      "text": "Dendrocalamus"
+    },
+    {
+      "bbox": [
+        190.0818,
+        620.8951,
+        216.13689,
+        629.8951
+      ],
+      "text": "strictus"
+    },
+    {
+      "bbox": [
+        321.36628,
+        620.8951,
+        337.13812,
+        629.8951
+      ],
+      "text": "18.4"
+    },
+    {
+      "bbox": [
+        381.6086,
+        620.8951,
+        397.38037,
+        629.8951
+      ],
+      "text": "2.66"
+    },
+    {
+      "bbox": [
+        444.49089,
+        620.8951,
+        460.26274,
+        629.8951
+      ],
+      "text": "10.3"
+    },
+    {
+      "bbox": [
+        131.3999,
+        634.8151,
+        184.34997,
+        643.8151
+      ],
+      "text": "Oxytenanthera"
+    },
+    {
+      "bbox": [
+        186.60178,
+        634.8151,
+        206.53663,
+        643.8151
+      ],
+      "text": "abyss"
+    },
+    {
+      "bbox": [
+        208.80241,
+        634.8151,
+        228.8714,
+        643.8151
+      ],
+      "text": "inicia"
+    },
+    {
+      "bbox": [
+        321.36628,
+        634.8151,
+        337.13812,
+        643.8151
+      ],
+      "text": "20.9"
+    },
+    {
+      "bbox": [
+        381.6086,
+        634.8151,
+        397.38037,
+        643.8151
+      ],
+      "text": "3.31"
+    },
+    {
+      "bbox": [
+        444.49089,
+        634.8151,
+        460.26274,
+        643.8151
+      ],
+      "text": "13.3"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

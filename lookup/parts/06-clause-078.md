@@ -1,0 +1,36 @@
+- [10.20.13.1 · Scope](../records/b2/b2d2be480753f87b59a24cce8d73338458051d628e8b829af5e14964553cb4be.json) · PDF 991
+- [10.20.13.2 · Members](../records/8c/8cbfc9480f53183e3c4514a01012b6c4134eb58ed4b450ec55353f59122c2cd8.json) · PDF 991
+- [10.20.13.2.1 · Slenderness](../records/1d/1d32cf9c92734546cfec93b55a7658784067087eb9e91e0780db8d2f8caf97a7.json) · PDF 991
+- [10.20.13.2.2 · Required strength](../records/fd/fd67987c6779136ff5881878c0ff00dc053ea2046a900cb8bd92d7627eb6f919.json) · PDF 992
+- [10.20.13.2.3 · Lateral force distribution](../records/15/153ba17ce5870d90e274557517d06cd1eaed66e8093b58a91bfd2dbc63eb92e6.json) · PDF 992
+- [10.20.13.2.4 · Width-thickness limitations](../records/63/63233fb1436f147d33b7f819b115caf97848437eacd5035ca038f3078d2cf6bb.json) · PDF 992
+- [10.20.13.2.5 · Built-up members](../records/80/805fbdf926dfbaef931732343987aed73edaa41d6ac1e54a9076f6a85a70670e.json) · PDF 992
+- [10.20.13.3 · Required strength of bracing connections](../records/92/92fd546902df346547675caf815098515c6d123a23844dca5b6201ea7727e870.json) · PDF 993
+- [10.20.13.3.1 · Required tensile strength](../records/18/18c754acdcdf4a30afb62cb2bff16ddd3f542c026c0e72fa444858083ef56c30.json) · PDF 993
+- [10.20.13.3.2 · Required flexural strength](../records/f5/f5cb2f254402944c129ea0b590960ca8004ea799c454a2a723434dbd7ba879c9.json) · PDF 993
+- [10.20.13.3.3 · Required compressive strength](../records/f0/f040e049f33ced77705a307455e8ee8fa559063174bdfa805e673223c5874dd1.json) · PDF 993
+- [10.20.13.4 · Special bracing configuration requirements](../records/36/36b99e8c0eb9ddbda8cc17f17f13099b731d75494c3f5de842341e69e412c754.json) · PDF 994
+- [10.20.13.4.1 · V-type and inverted-V-type bracing](../records/fb/fb4253d451c421bcef64260fe0cad23c88cbfcbc5f497a4630758ff9a89a0d13.json) · PDF 994
+- [10.20.13.4.2 · K-type bracing](../records/54/54307d57f07ca7516ade5d8605f5f22b460aa9f4f6caedeffb7c91060bfddad3.json) · PDF 994
+- [10.20.13.5 · Column splices](../records/37/377a40d915d356a1407d7d466e47eb33c577ab31d8617a82eb33f108b5254258.json) · PDF 994
+- [10.20.13.6 · Protected zone](../records/a3/a38acb5ef5e3bb885409ff898caa66251df122c33d7a2240ff3a26a0418ff2e2.json) · PDF 994
+- [10.20.14 · Ordinary Concentrically Braced Frames (OCBF)](../records/f8/f8c4104f7d8eedd68ab090209b459add13039cb1a53200a70daba5514eba5369.json) · PDF 995
+- [10.20.14.1 · Scope](../records/79/799478dcfb38a8b5ae66251a34510035cfda22cf39e8b5606ac6889f2db0042b.json) · PDF 995
+- [10.20.14.2 · Bracing members](../records/da/dac27d698adaafe2e4252438875d5892da6824c216ab99f31d11c9c8ece8250d.json) · PDF 995
+- [10.20.14.3 · Special bracing configuration requirements](../records/55/55daee6cc01ccd289ae1e38148d9b2151a97b9a44bf3aec4d8a229e2757b345f.json) · PDF 995
+- [10.20.14.4 · Bracing connections](../records/ec/ec922ff156690f97653e7f138cab9a146e638f808237d0d1d5ecb80f3bcbe325.json) · PDF 996
+- [10.20.14.5 · OCBF above seismic isolation systems](../records/45/4541c3a6f47abacfe47382f0c28572206331a04d0a64d3bb878d81193099784b.json) · PDF 996
+- [10.20.14.5.1 · Bracing members](../records/26/2645e1b8d50b786023349468e3838c667b7f42adbff8c94d9649f44d7f6fcce4.json) · PDF 996
+- [10.20.14.5.2 · K-type bracing](../records/56/56a4d38cf763ada59cc212ec34f53713485617f19db018b7033f67bd1d4a9519.json) · PDF 996
+- [10.20.14.5.3 · V-type and inverted-V-type bracing](../records/13/13ef7ecce29978418321896de843131ecbb5fb3fcd6abd008de741fbef3ed032.json) · PDF 996
+- [10.20.15 · Eccentrically Braced Frames (EBF)](../records/d1/d17153b02d7ad660f021a184d63f19d9657e43261c278157fd6afc819ee5d877.json) · PDF 997
+- [10.20.15.1 · Scope](../records/27/27509210c9ad6ae887d13cb1ee6728a16c30f84472de222fd073f23eec31d659.json) · PDF 997
+- [10.20.15.2 · Links](../records/c8/c88743384e849293bddd29c25711f600e00938d2c410d2a7c0d86827ba9da00b.json) · PDF 997
+- [10.20.15.2.1 · Limitations](../records/fc/fcbd74e190a41c202fec2ed20613bf5498cd339c4936039d74fb2a8913e2db2f.json) · PDF 997
+- [10.20.15.2.2 · Shear strength](../records/86/86a4bc9a3abd05049330fe1cb0a125399128c6e90cd3cf79accd05e1e4ea2631.json) · PDF 997
+- [10.20.15.2.3 · Link rotation angle](../records/68/68169db1ca51fec509ec8de4cd1ac841f6870f743e2d8713cd5cae1ed105ebb8.json) · PDF 999
+- [10.20.15.3 · Link stiffeners](../records/8e/8ea827e5876aeea9efb011be4c0efe6d26b703dea82aa862b7922aaa62146202.json) · PDF 999
+- [10.20.15.4 · Link-to-column connections](../records/ff/ff022fc5c4d834920d7bd0fb75d7769003f97af0c10497eba64ee515564e7a38.json) · PDF 1000
+- [10.20.15.5 · Lateral bracing of link](../records/95/9563d42283f0104a06b54cce7744ec98a614106d65809d49ff829035d293a812.json) · PDF 1001
+- [10.20.15.6 · Diagonal brace and beam outside of link](../records/d1/d157a1bbcd5a4a7c0408baef9c3075502b49abb919622726256e8b0e8e27e431.json) · PDF 1002
+- [10.20.15.6.1 · Diagonal brace](../records/4e/4e589cd504b81c4eeb9fdb4436327d8f5835bae5ac27df0a48be999ba3f5527f.json) · PDF 1002

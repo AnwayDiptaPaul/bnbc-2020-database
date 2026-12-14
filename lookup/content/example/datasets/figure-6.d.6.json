@@ -1,0 +1,80 @@
+{
+  "label": "Figure 6.D.6",
+  "pdf_page": 1167,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/24/p1167.webp",
+  "axes": {
+    "x": "unconfined strength in kgf/cm²",
+    "y": "SPT N as labeled",
+    "x_range": [
+      0,
+      4
+    ],
+    "y_range": [
+      0,
+      40
+    ]
+  },
+  "lines": [
+    {
+      "legend": "N/10",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          30
+        ],
+        [
+          4,
+          40
+        ]
+      ]
+    },
+    {
+      "legend": "Terzaghi and Peck N/7.5",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          7.5
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          3,
+          22.5
+        ],
+        [
+          4,
+          30
+        ]
+      ]
+    }
+  ],
+  "side_bands": [
+    "very soft",
+    "soft",
+    "medium",
+    "stiff",
+    "very stiff",
+    "hard"
+  ],
+  "notes": "The abscissa text says U.C. shear strength, while the caption specifies unconfined compressive strength qu. The plotted lines describe separate historical correlations.",
+  "verification": "Checked endpoints, the straight-line slopes, side bands, abscissa and the printed caption."
+}

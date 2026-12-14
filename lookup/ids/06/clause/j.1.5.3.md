@@ -1,0 +1,1 @@
+- [If the total torsional stiffness in the plane of a continuous system at a joint ](../../../records/c1/c1b31521cc98d8745ee43eef533c3756f575be7e7e690ca3c2e344d06caae037.json) · PDF 1232

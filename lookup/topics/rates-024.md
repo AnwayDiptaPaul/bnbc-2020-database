@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 1264 · 12 mm dia uPVC plain socket](../records/16/16a9896dcccf545b0ec4335662aea5ae30e314fce80850273b53f49e04fa2fbc.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:3`
+- [PWD item 1265 · 12 mm dia uPVC thread plug](../records/ae/aedf3cd36ebc037fcb5cbce32a78db76609e1899e43ffb1dc7c9284d4e917a22.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:4`
+- [PWD item 1266 · 19 mm dia uPVC pipe](../records/73/73576b504bac534c53efae3378fd38600a2efaafd58784ddfe35d34d8521dc0c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:5`
+- [PWD item 1267 · 19 mm dia uPVC plain tee](../records/d2/d278cbabd4cfe03351d22e8661b38688a23e2d591d592e75d54f04d7308cfca5.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:6`
+- [PWD item 1268 · 19 mm dia uPVC plain elbow](../records/90/90a33943ee614c664d671eb03c4503eb65c35ef4cade9086efc58d20bf8b5f1a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:7`
+- [PWD item 1269 · 19 mm dia uPVC plain socket](../records/bb/bbaf34c86e14c2b00312fe63d42d675a329c30ee0a69a6a20d1382cfd99e2e76.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:8`
+- [PWD item 127 · Lid Cover for sieves](../records/a0/a029fc669aff18a17bf9dd2a7cd9d304b08f532af48c90ad6fdb2960ce530acb.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0017:table:1:row:36`
+- [PWD item 1270 · 19mm x 12 mm dia uPVC reduced tee](../records/38/3848b90e76ff55a4b661fed668da93700b12050094658f28c47bfd3e4393f60e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:9`
+- [PWD item 1271 · 19mm x 12 mm dia uPVC reduced elbow](../records/47/47a16e239a0e853d84633608ae6d3122d252ec953a82432cb2587e2e44143824.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:10`
+- [PWD item 1272 · 25 mm dia uPVC pipe](../records/65/65c01c3383e6b691fda56479fbe3d6c355b11b8984fb94762cb0b2028f1b6289.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:11`
+- [PWD item 1273 · 25 mm x 19 mm dia reduced tee](../records/13/134eb5b8d492658f5ef754c9e8347f03e9f5c46f1e5af8c58956068ec5910829.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:12`
+- [PWD item 1274 · 32 mm dia uPVC pipe](../records/78/78aa22bdb8850dc0aff38cdf399db8fb1ce7d530bbebb6223dd0da0c08adc3f2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:13`
+- [PWD item 1275 · 32 mm dia uPVC tee](../records/0e/0ef316a5945238c0fa0bc31e6b9094796ec8a3fc3241a06289e43ee8287c8931.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:14`
+- [PWD item 1276 · 32 mm dia uPVC socket](../records/3d/3dd01ff9b90c90e0aea4dc0a83be9a8e5bb930181fa1a11907b3f869ae625e33.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:15`
+- [PWD item 1277 · 32 mm dia elbow](../records/a7/a780269dbc1fcaa0a3e6a554e0e23a4439f99f73617022c8a1559318227c1e42.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:16`
+- [PWD item 1278 · 32 mm plain bend 900](../records/20/2069a88497a84ff537f1b6ddbdbce1e7801353559fa72088ad1a7315d48b8eec.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:17`
+- [PWD item 1279 · 37 mm dia uPVC pipe](../records/ba/ba22864e1dd0baf8509027684583aa47418802ae0fbd05332daa836c537325fd.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:18`
+- [PWD item 128 · Sieve Brush](../records/6d/6dca67064553997f7503659701219fe6e2bd506e57cfea6f4dd0656570533e3c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0017:table:1:row:37`
+- [PWD item 1280 · 37 mm dia uPVC tee](../records/16/16ccbef23b640427ae50160a539bd290d503b4e1902ab9b881d4553a64aeb388.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:19`
+- [PWD item 1281 · 37 mm dia uPVC socket](../records/41/411bf6a8ce35f5ed4f5430a8457ec46d0f747a80b26ef5867a867775147ce613.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:20`
+- [PWD item 1282 · 37 mm dia uPVC elbow](../records/9c/9c3e8b3c059e14b84365968b8771dc00a6fb606cff3e0bc31fbd3238ed183f93.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:21`
+- [PWD item 1283 · 50 mm dia uPVC pipe: 20 foot (6m) long](../records/09/09ddb97ec23923a2c7dfba76682848213bb16e133892a50f3fa09b88b0ca781f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:22`
+- [PWD item 1284 · 50 mm dia uPVC bend/offset](../records/cf/cf12772d343ddee8c2733e829200b48dfbbb5ba1556e0253eb40cdcffc31f3b3.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:23`
+- [PWD item 1285 · 50 mm dia uPVC Tee/T-Y/Y (50 x 50 mm)](../records/28/28752150987ad4c51b234c56efcad6f497bbe6f00bd94d2c7633338d94d5f60c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:24`
+- [PWD item 1286 · 60 mm dia uPVC pipe](../records/a7/a7aa128bdfbc8a47e849611bded81958d2d198dc251672c1925888eb0cec9517.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:25`
+- [PWD item 1287 · 60 mm tee](../records/ac/acce9edf54624e56c5ea0381310b71f486a960e92b72b3d5f85503adb4669b70.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:26`
+- [PWD item 1288 · 60 mm socket](../records/2c/2ca8ef0b1dbc549a839866d9a83dfad1e5103589b0a4b9105e8cc890d85ceff1.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:27`
+- [PWD item 1289 · 60 mm elbow](../records/da/da31c1fba22a7a31395b332b4d647778378f0623467ad767c9a1e4fca56a38bc.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:28`
+- [PWD item 129 · Weighing balance, 0.1g sensitivity, 16kg capacity, pan size 330mm ~ 220mm](../records/96/96ea21ac6042742be46a0414535745ec0382b7e964bfc6ce8a4591e9f8163315.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0017:table:1:row:38`
+- [PWD item 1290 · 75 mm dia uPVC pipe](../records/29/29228256a9ed85fdf8e0595211e5bab6242376706ff5e6912669358fc6a0c47c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:29`
+- [PWD item 1291 · 75 mm dia tee](../records/79/79993cd1afa390e86edab3c7124b0e6d8616e4cd782dbc183583a1452d71317c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:30`
+- [PWD item 1292 · 75 mm dia socket](../records/90/9078905dc17e467aa85e9946973aa3afe5300eb8ae14f65d843e17c9dfc134ec.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:31`
+- [PWD item 1293 · 75 mm dia elbow](../records/ee/ee2aae8e904fd972854c30bc8a791d249123671427c13c175d93ed0c5e1b082a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:32`
+- [PWD item 1294 · 88 mm dia uPVC pipe](../records/fc/fc1b937e74617c67422ae4eb9648f40d4c3b6545b972c05dc66d7098b4df256f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:33`
+- [PWD item 1295 · 88 mm dia tee](../records/8e/8ec6b70d1698bae767e67d8aae574e7a2b396a33ecaf7d3a0d9a64df72487e82.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:34`
+- [PWD item 1296 · 88 mm dia socket](../records/76/76775935d4edce46c12619269279007362472e839a53cea4f7c871f931daf48e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:35`
+- [PWD item 1297 · 88 mm dia elbow](../records/20/2045ff23369d592dc4a43d491cb0110549f47e45d25053c149e605a7fd7062fb.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:36`
+- [PWD item 1298 · 114 mm dia uPVC pipe](../records/e7/e763bf6e8dcb9d768bf495a9abdb3d6064ad934322472cd568d82231845438d0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:37`
+- [PWD item 1299 · 114 mm dia tee](../records/57/57ca6a442f6ef1186dd144b16aa539d90e06fc64ec5fb2f41af3c86f37418b17.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0053:table:1:row:38`
+- [PWD item 13 · Plumber](../records/8a/8acef6bcde2afefdbf22b411abe722ea59b95174ec934b02231990a1c608c23b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0014:table:1:row:22`

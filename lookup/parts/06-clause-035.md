@@ -1,0 +1,36 @@
+- [6.4.10.4.9 · Moment resistance M contributed to each slab column strip by a](../records/c9/c99efb87cf279509f388c76932b2a09c6a84e557466d2402d03938cae4b22162.json) · PDF 473
+- [6.4.10.4.10 · When unbalanced moments are considered, the shearhead must have](../records/95/95e011acfca20f9f8a357925cefd82ca7889c96bffbcaa699747a9f0925398ae.json) · PDF 473
+- [6.4.10.5 · Headed shear stud reinforcement, placed perpendicular to the plane of a](../records/95/9512bacf2fb205cbf862340fb40f639a522d69630aac469527b94558af8b5334.json) · PDF 474
+- [6.4.10.5.1 · For the critical section defined in Sec 6.4.10.1.2, V shall be computed](../records/48/48c27b34c6b2f5aa226e228cca55082fcb6a5946fccc602d698f6f83d65c45f8.json) · PDF 474
+- [6.4.10.5.2 · The spacing between the column face and the first peripheral line of](../records/80/80e2123130517748aaf0af850aced2c6d8db7943d6cffeb6e4ba8642c0baae65.json) · PDF 474
+- [6.4.10.5.3 · The spacing between adjacent shear reinforcement elements, measured](../records/0e/0ecc99e8b87580a7d4827e6dd2512f68a330886dc2f245af00b436b5c409e452.json) · PDF 474
+- [6.4.10.5.4 · Shear stress due to factored shear force and moment shall not exceed](../records/d6/d69eeae57f603fc26a50d3146dcada40a7ac0aa9adb9db75d720dd5b1a445c43.json) · PDF 474
+- [6.4.10.6 · Openings in slabs](../records/d2/d20394dcebad44423788a6f120e028d86eed0b35bf1d8dcee0713c319ffb84eb.json) · PDF 475
+- [6.4.10.6.1 · For slabs without shearheads, that part of the perimeter of the critical](../records/a8/a87228abc8e6ec6e710201ea91862cd2fa7d69702f0073677fe60895c3e6a516.json) · PDF 475
+- [6.4.10.6.2 · For slabs with shearheads, the ineffective portion of the perimeter shall](../records/d1/d1942895a024fc9fe10bc117af60541e89889b458fa0d7ba0f4de6aea306a84d.json) · PDF 475
+- [6.4.10.7 · Transfer of moment in slab-column connections](../records/e6/e6893b86c821d8f4d2d867c2c4cb6d4da1697c3be1c446e44b4ca65ae74e04b7.json) · PDF 475
+- [6.4.10.7.1 · Where gravity load, wind, earthquake, or other lateral forces cause](../records/9e/9e5e90963af6d326faeb144188a12058f400a9cf09e76080533ca3a35ba52dc9.json) · PDF 475
+- [6.4.10.7.2 · The shear stress resulting from moment transfer by eccentricity of shear](../records/ef/ef02917317d0f36fa0a8a872498b2ac759e1e4d46181343bf7d7d8dae181c3f5.json) · PDF 476
+- [6.4.10.7.3 · When shear reinforcement consisting of structural steel I- or channel-](../records/f6/f6194bb1bda2e1274b5d9865764b8e9a52eb55c5f0c0d5f26a39ff5655546349.json) · PDF 477
+- [6.5 · Two-Way Slab Systems: Flat Plates, Flat Slabs and Edge-Supported Slabs](../records/d6/d65ac6f2d3a94f7ae2f2680b557fe69ab9de5ec56a004cbff45246a210b18b08.json) · PDF 478
+- [6.5.1 · Scope](../records/a8/a83f8adae96a96876313e8b017002adb6e252280f9728ba2b49fa24590ea0527.json) · PDF 478
+- [6.5.1.1 · For a slab system supported by columns or walls, dimensions , , and](../records/36/360a9c092d4253318a07418f5648d4369be4bccd3dde8188673d8c2c91afec42.json) · PDF 478
+- [6.5.1.2 · Minimum thickness of slabs designed in accordance with Sec. 6.5 shall be as](../records/8c/8c41d615c4e4efa9483948932f4030df1398a78609b44144c1bedc093541d39e.json) · PDF 478
+- [6.5.2 · General](../records/62/6266590be7094e2fbb6d25e81f76729aaaebd52e9a75b1b2fa40faa313474484.json) · PDF 478
+- [6.5.2.1 · Column strip is a design strip with a width on each side of a column](../records/f7/f7c810fa1d90339603a1bf006931cd02abd41188348b77347da979b374e86afa.json) · PDF 478
+- [6.5.2.2 · Middle strip is a design strip bounded by two column strips.](../records/2a/2ab3c1074759d6f49e26936ede711a4419419e962f22e7bbbb0627888abc525a.json) · PDF 478
+- [6.5.2.3 · A panel is bounded by column, beam, or wall centerlines on all sides.](../records/a2/a250e892e925449904f5daf676576615ef1e7f805f0a5ba1fd198e824f671956.json) · PDF 478
+- [6.5.2.4 · For monolithic or fully composite construction, a beam includes that portion](../records/f7/f71c0ef85f784a56464c336e7133e4845531a1a3cfaf66d0dc04e19ae4ec060f.json) · PDF 478
+- [6.5.2.5 · When used to reduce the amount of negative moment reinforcement over a](../records/01/01f1a249e99fcf7bfaa69e69aaf8b7e7e465eb6a961f398205e4c58eb979ef53.json) · PDF 478
+- [6.5.3 · Slab Reinforcement](../records/59/59368b96b0d5a504efd4335160fd6c7d0e873b6d19a3dcf5eb8232995f23b88f.json) · PDF 479
+- [6.5.3.1 · Area of reinforcement in each direction for two-way slab systems shall be](../records/6f/6fb3733414aef0a4da88d5811240c2d67186bdf3765bf7a0421d5d269742bd94.json) · PDF 479
+- [6.5.3.2 · Spacing of reinforcement at critical sections shall not exceed two times the](../records/0f/0fd44ce32b41206a125c7d96b63b172c0b439bef56a0f74d6edef794019b15f5.json) · PDF 479
+- [6.5.3.3 · Positive moment reinforcement perpendicular to a discontinuous edge shall](../records/26/265873448facabd743b863614a2c117b19b47ed1a81b6822716e41d4d566671f.json) · PDF 479
+- [6.5.3.4 · Negative moment reinforcement perpendicular to a discontinuous edge shall](../records/3e/3e32cd55c4110b4b24f3f4b99f67ab80f89243fa66553555f38d3df3518b0c13.json) · PDF 479
+- [6.5.3.5 · Where a slab is not supported by a spandrel beam or wall at a discontinuous](../records/3c/3c72b23a8fad8f4770903d964b66af94a9446fbfb1524a4c67b7cdad0080d657.json) · PDF 479
+- [6.5.3.6 · At exterior corners of slabs supported by edge walls or where one or more](../records/c5/c52e882bd89aebedf098ef76778a644c67165f1a93a986514e443c4768141246.json) · PDF 479
+- [6.5.3.6.1 · Corner reinforcement in both top and bottom of slab shall be sufficient](../records/0d/0d08a56cad3a7dd43d65bd21eee55e36264eabcdbc9f40a7345f38107a213f9a.json) · PDF 479
+- [6.5.3.6.2 · The moment shall be assumed to be about an axis perpendicular to the](../records/93/934b6427431d9716c84e6d63fc1098ef0a55d95c2065fc02728a5c3c28ec7e23.json) · PDF 480
+- [6.5.3.6.3 · Corner reinforcement shall be provided for a distance in each direction](../records/da/da09cdaf941d7f9257f4222fb47e0e23968e2d04dd31a601d775903f0cc4fd7a.json) · PDF 480
+- [6.5.3.6.4 · Corner reinforcement shall be placed parallel to the diagonal in the top](../records/1f/1f481dd864f692fb4c3097699628296a5e5fbc9676a2f5ff718e0d0739b17400.json) · PDF 480
+- [6.5.3.7 · When a drop panel is used to reduce the amount of negative moment](../records/8d/8d3cc720d3b938a84687bf8044f7765cb71049056b6e2568ee3eb0acb8d41b54.json) · PDF 480

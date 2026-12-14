@@ -1,0 +1,1 @@
+- [Combined flexure and axial load capacity of compression members shall be](../../../records/32/3250eba036e335d3684fb1058581d4c2b490f1fb9579df89ade15950a03de38a.json) · PDF 1246

@@ -1,0 +1,38 @@
+# Timber design, connections and grading
+
+- Grade I timber stress and properties by species · [Choose printed species name](timber-species.md) · Use the Grade I column for the relevant stress type and inside, outside, or wet location.
+- Timber compression notch longer than full beam depth · [Evidence](../records/f7/f7cc9acecb35cca8d847ceb8194b60eac6b807da63b5933ee47879157fec81fb.json)
+- Timber compression notch shorter than full beam depth · [Evidence](../records/cc/cc08b628dd86e60c1ed8754fc59dd4b1c6a7d3fd2e30e30e9c9b71af80d2de39.json)
+- Short solid timber column compression · [Evidence](../records/3e/3e446c770d50d5d3aa8c0ec6fb2eb1ce5f5834c447a45be395dc57e0edb0e7fb.json)
+- Intermediate solid timber column compression · [Evidence](../records/61/613186b09f022e53b1f1e7cdd6f9a7fdc3156f70ed991654ae39047eadd16740.json)
+- Long solid timber column compression · [Evidence](../records/9d/9d54d0fc8bcd11b91e10c7e9ca5a126a5588e93d59febe7513721328c2693960.json)
+- Timber joint allowable bolt load at an angle to grain · [Evidence](../records/11/11ebba09bebf0c57d34db2c5bcdfeceb34f52ad1b7f033dc0c7d9a7c4df88553.json)
+- Form factor for rectangular timber beams · [Evidence](../records/3e/3ef8f8feeb28ee380e7ea4e963d193195238a932f47bcd3b9f181c308993a03f.json)
+- Timber beam horizontal shear at a tension notch · [Evidence](../records/97/97535732cce97b0a01cf12d9c9b4897169c2b6f8029b062d17f0b02e57d4dda0.json)
+- Timber lengthening joint nail spacing diagram, all panels · [Evidence](../records/ee/ee91548be71f7c9040e6153bd79ae5dfe29e3adb6573d274e9d3311535c431ce.json)
+- Timber lengthening joint nail spacing and notes · [Evidence](../records/03/03afcf49175af94223bcf7c61ff3f81cb1fbd03d25b741ee55ebe54c53ee7ec6.json)
+- Form factor for timber box and I-beams · [Evidence](../records/c9/c9ce09387f0775a26bb99ab56699f7fd412cbe914b6079934a2c3aba552cce05.json)
+- Timber beam deflection by support and loading pattern · [Evidence](../records/be/bead00f0fa7e3d0db1e1cfd2361371942a349bd974828200e8c6ebad21bc4cd3.json)
+- Double-shear timber bolt stress percentages · [Evidence](../records/e2/e247d29ead37999de4cf345f22402dcd7082bf407315beba3ae7647d1a4c3135.json)
+- Timber group limits and bending-stress location · [Evidence](../records/e5/e5c345619b4d205ba112adc044fe1da3cc92dd4292fc1025cd6c906eac0f2249.json)
+- Outside use of low-durability structural timber · [Evidence](../records/2d/2da8b8909bb1402c4948a7d430c3803170d9da933d4eb888e4bcf8faa9e76d98.json) · Use the strength group and grade with the low-durability treatment and outside stress requirements.
+- Nailed laminated beam plank and nail sizes · [Evidence](../records/e7/e7552866158a225361e399d43714a47bcf4b81fce3ec6cc456e7cea3fc362141.json)
+- Modulus of rupture · [Evidence](../records/76/76cd357f1e0638992ccced358d4061e7406f19e367e2e92d86858b7a7bdc100e.json)
+- Modulus of elasticity · [Evidence](../records/8f/8ffab41c54627670ba0d3909ada97e39dafb9a414b399ba34def699fc97059a6.json)
+- Tensile strength parallel to grain · [Evidence](../records/d5/d50dae105d70c3219a308dbe13e0834d1b126ec38ce0411b7c1c70bbc7920e36.json)
+- Thickness swelling after 2 h water soaking · [Evidence](../records/6e/6e28291a05fac89e72fb373242b0459c1a68cd5cfec6f1d28f7fdf6bf9e8a36f.json)
+- Timber bolt diameter factors by diameter · [Evidence](../records/92/9212b7ed259ff5bf4be34e58c813ffbd4eac98a276eab0ee8c153df812444c56.json)
+- Minimum nail spacing in timber lengthening joints · [Evidence](../records/03/03afcf49175af94223bcf7c61ff3f81cb1fbd03d25b741ee55ebe54c53ee7ec6.json) · Check the joint type, spacing direction and, where specified, tension or compression.
+- Permissible structural timber defects by grade and face width · [Evidence](../records/03/03688653d1a5e99727aca11284ac117c67f99290a0006713d48cb3a2a8ede433.json)
+- Use of a timber species outside the printed species schedule · [Evidence](../records/c3/c35d286fe5a588b97dc4f9f13cfb01b7c21fe87396e38e8a3f859264910ad993.json)
+- Select Grade and Grade II timber stress factors · [Evidence](../records/2d/2da8b8909bb1402c4948a7d430c3803170d9da933d4eb888e4bcf8faa9e76d98.json) · Identify the strength group, grade, stress direction, durability and inside, outside or wet location.
+- Timber Permissible Percentage Moisture Content Values · [Evidence](../records/3d/3d7e363220e10cd05c4981c197460aea7c88c8dd8e7c303aef7fd2aec657b0c5.json)
+- Moisture limits for timber laminations at gluing · [Evidence](../records/02/021c50c37fcc80ebdd81b892abc441061eb4d2956e151fbbe1d641b3fde884e9.json)
+- Timber Modification Factor K₂ for Change in Duration of Loading · [Evidence](../records/b8/b8ea1d19f0fbfd5abe291902066eec13505934f7842e3bbf350e3a383f35adf5.json)
+- Timber beam horizontal shear with a support notch · [Tension-face notch](../records/97/97535732cce97b0a01cf12d9c9b4897169c2b6f8029b062d17f0b02e57d4dda0.json) · [Compression-face notch longer than beam depth](../records/f7/f7cc9acecb35cca8d847ceb8194b60eac6b807da63b5933ee47879157fec81fb.json) · [Compression-face notch shorter than beam depth](../records/cc/cc08b628dd86e60c1ed8754fc59dd4b1c6a7d3fd2e30e30e9c9b71af80d2de39.json) · Identify which face is notched. For a compression-face notch, compare the notch length from the inner support edge with the full depth.
+- Solid timber column compression by slenderness · [Short](../records/3e/3e446c770d50d5d3aa8c0ec6fb2eb1ce5f5834c447a45be395dc57e0edb0e7fb.json) · [Intermediate](../records/61/613186b09f022e53b1f1e7cdd6f9a7fdc3156f70ed991654ae39047eadd16740.json) · [Long](../records/9d/9d54d0fc8bcd11b91e10c7e9ca5a126a5588e93d59febe7513721328c2693960.json) · Provide unsupported length and the least column dimension. The short branch ends at slenderness 11. The source names the intermediate-to-long threshold K_g.
+- Timber box column compression by slenderness · [Short](../records/8a/8a370c08e77a31948edb13a66f0c8da1bbaa31e273e9a4474c569a3a09ee58e9.json) · [Intermediate](../records/ef/effe2104d7d16c477960a2b1a009ad65ef5aca01ae7af94561be8f75e7467fb0.json) · [Long](../records/da/dab7f07879d58bf8d7e787be6e167797ff0a793f3decab18f241f61621e7baf4.json) · Provide unsupported length, the overall and core dimensions, and plank thickness to determine the slenderness branch.
+- Timber joint allowable bolt load by grain direction · [Parallel](../records/47/47bddfc39d33d3d69f4bcb997f62b2ada0e815e6c52a2092f582edafbe0e1ba8.json) · [Perpendicular](../records/81/815bf145a2c2b3f52f6a06bfb1d0f57d63ddbb1d7d9d910245e2299759d3c4ec.json) · [At an angle](../records/11/11ebba09bebf0c57d34db2c5bcdfeceb34f52ad1b7f033dc0c7d9a7c4df88553.json) · Identify the load angle relative to the grain and the main member thickness and bolt diameter.
+- Timber beam bending stress form factor by section shape · [Rectangular solid section](../records/3e/3ef8f8feeb28ee380e7ea4e963d193195238a932f47bcd3b9f181c308993a03f.json) · [Box beam or I-beam](../records/c9/c9ce09387f0775a26bb99ab56699f7fd412cbe914b6079934a2c3aba552cce05.json) · Identify whether the member is rectangular or a box or I-beam. A solid rectangular beam uses the form factor only above 300 mm. Circular and square shape factors are in §11.6.6.4.
+- Timber species stress schedule when the species is unknown · [Evidence](../records/c1/c181d3188bebe73066093bf9488e0c16f49f638924350d594502ebbab915eba1.json) · Identify the printed botanical or trade name, structural grade, and location. For an unlisted species use the §11.4.2 reference.
+- Laminated veneer lumber property requirements · [Evidence](../records/f1/f17dd9fdca39744891b8bad76736a21dcb3d411fe5e54abf14418c6ca464ee1e.json)

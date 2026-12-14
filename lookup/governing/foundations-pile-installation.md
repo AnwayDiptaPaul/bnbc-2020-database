@@ -1,0 +1,22 @@
+# Pile driving, steel pile corrosion and protection
+
+- General Characteristics of Pile Driving Hammers · Drop · [Evidence](../records/76/76ac404671f177a1b6ac80debdf4644390a10c0c145fca262a037efba4f8e66d.json)
+- General Characteristics of Pile Driving Hammers · Single acting · [Evidence](../records/60/6053d29e11385c682be24b487edd184290284568d426e1042e3f74ea77afe7d7.json)
+- General Characteristics of Pile Driving Hammers · Double acting / Differential · [Evidence](../records/5b/5be135d66e5425c0c8e17848574a37a25fcfc25b002df8cf268f79a807762c6d.json)
+- General Characteristics of Pile Driving Hammers · Diesel · [Evidence](../records/f7/f76b8cceaef0dcaa91d18c1ff7fd6c4d1bf18703ebabbc91aa974cd666eeabe7.json)
+- Observed Noise Levels During Pile Driving · Pressing (jacking) · [Evidence](../records/b8/b826cc7bf8a466a883f32dfa0bad43de88c18fe87fb6b8ccdd9828d6dcd5cfd4.json)
+- Observed Noise Levels During Pile Driving · Vibratory (medium frequency) · [Evidence](../records/26/267fb33d86c2e4f70fc073630ebe3a8a1cee890e57ac5d0a9aeab0e8b902b878.json)
+- Observed Noise Levels During Pile Driving · Drop hammer · [Evidence](../records/6b/6bc1a9a2d96a23045e7255c9e61d65bb426be6a31427d2dc438f5618b08d0e14.json)
+- Observed Noise Levels During Pile Driving · Light diesel hammer · [Evidence](../records/9b/9bf4f5a4965c0e15854e16d985eba772ab871b2b8b035f59f11c134082220879.json)
+- Buried steel pile corrosion and the recent-fill exception · [Evidence](../records/f3/f32826b87ba7e789b15b396ee7b7f1ab1350f33a080d6568375aabf46ca29253.json)
+- Atmospheric steel pile corrosion · [Evidence](../records/c9/c91fd37ce74492fa97ff5a2a25a33656fc9fdaa2fa2ebdc2cfb64eb4bc00fa46.json)
+- Freshwater steel pile corrosion · [Evidence](../records/ac/acbd02e44d12484e049e88443df75909c618f292b63701acb2bc4b706cf6ba10.json)
+- Steel pile corrosion by marine exposure zone · [Evidence](../records/f3/f393a79c46e9d1e8e3afcdd7033cdc1ac79529e67cc5673af7b9aac2ae6b5d8d.json)
+- Pile driving system components and positioning · [Evidence](../records/8d/8d496e7ce598c8ffe9a434ad83a9d61707a07850a42e4f44ad0f5326d96d1343.json)
+- Soil corrosivity parameter scores · [Evidence](../records/0f/0f3552584ec59ee18a8ee7376a0924ddde9f79cdab452a314e8360225bb4d81a.json)
+- Soil corrosivity rating · [Evidence](../records/89/8969193aa2ef90a93ade4dd3ce7bef38c75b89dc0ec581ae357b3dec851a44d2.json)
+- Cathodic protection of marine steel piling and the half-tide limit · [Evidence](../records/2b/2bf76bf90f58f4206b69f95d934de9fbc950cfc388d5f9b702f4a08c7c08e12d.json)
+- General Characteristics of Pile Driving Hammers · [Evidence](../records/b7/b7315d4c8b4a0de2f3c36c3579039dcc2f2f73c53855fe337ea957489b6d429a.json)
+- Observed Noise Levels During Pile Driving · [Evidence](../records/bf/bf98f57db061ea0aea45d198d69217f85c57efc120d229d2ad04fc22d16619b0.json)
+- Steel pile corrosion where the exposure zone is unspecified · [Buried](../records/f3/f32826b87ba7e789b15b396ee7b7f1ab1350f33a080d6568375aabf46ca29253.json) · [Atmospheric](../records/c9/c91fd37ce74492fa97ff5a2a25a33656fc9fdaa2fa2ebdc2cfb64eb4bc00fa46.json) · [Fresh water](../records/ac/acbd02e44d12484e049e88443df75909c618f292b63701acb2bc4b706cf6ba10.json) · [Marine](../records/f3/f393a79c46e9d1e8e3afcdd7033cdc1ac79529e67cc5673af7b9aac2ae6b5d8d.json) · Identify whether the steel is buried in soil, exposed to air, in fresh water or in a specific marine zone.
+- Soil corrosivity scoring and rating for steel piles · [Evidence](../records/ed/ed3e7460790f1f152fd1408fe6aa819d48b618db5fc3547f14ced12448e800f9.json)

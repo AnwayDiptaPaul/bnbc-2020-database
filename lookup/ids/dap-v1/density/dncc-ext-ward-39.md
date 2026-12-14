@@ -1,0 +1,1 @@
+- [Area-based FAR · Dhaka North extended area › DNCC_Ext_Ward-39 · Badda, Bhatara](../../../records/83/831d813674812367080bf872edc9687c5172e3102985b86eaba3ffe30761844b.json) · PDF 491

@@ -1,0 +1,77 @@
+{
+  "label": "Table 6.1.2",
+  "pdf_page": 15,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/01/p0015.webp",
+  "source_pages": [
+    15,
+    16
+  ],
+  "columns": [
+    "condition",
+    "L span divisor",
+    "W span divisor",
+    "D+L span divisor"
+  ],
+  "rows": [
+    [
+      "roof member, plaster ceiling",
+      360,
+      360,
+      240
+    ],
+    [
+      "roof member, non-plaster ceiling",
+      240,
+      240,
+      180
+    ],
+    [
+      "roof member, no ceiling",
+      180,
+      180,
+      120
+    ],
+    [
+      "floor member",
+      360,
+      null,
+      240
+    ],
+    [
+      "wall or partition, brittle finish",
+      null,
+      240,
+      null
+    ],
+    [
+      "wall or partition, flexible finish",
+      null,
+      120,
+      null
+    ],
+    [
+      "farm building",
+      null,
+      180,
+      null
+    ],
+    [
+      "greenhouse",
+      null,
+      120,
+      null
+    ]
+  ],
+  "notes": {
+    "a": "Formed metal roofing/siding total load limit l/60. Secondary roof members l/150 live, secondary wall members l/90 design wind. Roof exception is for metal sheets without covering.",
+    "b": "Partitions at most 2 m high and flexible, folding and portable partitions are exempt.",
+    "c": "For cantilevers use twice the cantilever length as l.",
+    "d": "Dry-use timber installed below 16% moisture may use deflection from L+0.5D for the combined case.",
+    "e": "Check ponding separately when slope or camber is insufficient for drainage.",
+    "f": "Wind may be 0.7 times component and cladding load for this check.",
+    "g": "Dead load includes instant and long-term deflections.",
+    "h": "Specified aluminium framing without edge glass support and without sandwich panels is limited to l/60 total. For continuous aluminium with edge-supported glass apply the stricter of l/175 per glass lite and l/60 over the member. Aluminium sandwich panel limit l/120."
+  },
+  "verification": "Checked eight limit rows, blank positions, load headings and all eight cross-page notes."
+}

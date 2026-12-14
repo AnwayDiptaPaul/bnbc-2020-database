@@ -1,0 +1,31 @@
+# concrete-reinforcement-detailing
+
+- [The minimum requirements for cast-in-place construction shall be:](../records/3a/3aa3c717e7b8a14ac826103ab0d77263b3d43c5bb87824cd5e4ad089cf98381d.json) · `bnbc:2020:p06:chapter:8:clause:8.1.12.2`
+- [The nominal concrete cover to all reinforcement (including links),](../records/fe/fe0dea36def4265325c8f73807ef1ff54afa37b85d88e2833de45a2555a9e905.json) · `bnbc:2020:p06:chapter:8:clause:8.1.7.1`
+- [Tie requirements](../records/30/30885073e70bdbf61088bb3b8230b2d1cfe9da21ac0bf1a932af738c61960ecb.json) · `bnbc:2020:p06:chapter:8:clause:8.3.9.2`
+- [Ties: Tie reinforcement for compression members shall conform to the](../records/6e/6e5a917eb20ea5cf23490ce1a112ab3ba796a341fc56578351165a0e0867675f.json) · `bnbc:2020:p06:chapter:8:clause:8.1.9.4`
+- [To effectively tie elements together, tension ties shall be provided in](../records/09/09b61d28b9a555aaed99ba0140dcd5e94eb4f66de0b0fcc97c5d248bfe0e72d1.json) · `bnbc:2020:p06:chapter:8:clause:8.1.12.3`
+- [Transverse reinforcement](../records/0e/0e27ebf42e663f186076d72b183fe7d0cf197c1f28c410d204fdaad96517606d.json) · `bnbc:2020:p06:chapter:8:clause:8.3.4.3`
+- [Transverse reinforcement](../records/79/7956a8bb5adafb8a781db1a65a0e86adac7827495d094b20a6a629265b71d4bb.json) · `bnbc:2020:p06:chapter:8:clause:8.3.5.4`
+- [Transverse reinforcement](../records/4f/4ff96d90c16c5a69aeda08aa445be30412362f089c722105e334e2314f683d1c.json) · `bnbc:2020:p06:chapter:8:clause:8.3.7.2`
+- [Transverse reinforcement in frame members](../records/03/031568ee27eb03063c2cd2f0f09f8c89bb1ab6cf624dce2e627cb5014e185f10.json) · `bnbc:2020:p06:chapter:8:clause:8.3.8.2`
+- [Two-way slabs without beams](../records/55/55bad13405d220c6e83a794d26fdfc79d6346c9a7af54851e2e52398800239bb.json) · `bnbc:2020:p06:chapter:8:clause:8.3.10.6`
+- [Two-way slabs without beams](../records/49/49a7d8056f151dbdd3a2b6136450115f0e7d5d86679f3076dca4f423fb40f986.json) · `bnbc:2020:p06:chapter:8:clause:8.3.12.4`
+- [Wall piers](../records/9a/9ab77812aa4aaae74d60dbe273ad211ef3b67d7f2d3956042c0b388292018d66.json) · `bnbc:2020:p06:chapter:8:clause:8.3.6.8`
+- [Welded splices and mechanical connections](../records/06/06d40a4fb8371d776c528a15ba31a90458bf06ba3197ed4960bed945d4fe3f90.json) · `bnbc:2020:p06:chapter:8:clause:8.2.12.3`
+- [Welded splices or mechanical connections not meeting the](../records/fa/fa113d110f0889fe7c59d70fcf086c455d738d87037f046c9458c9cc8717eed2.json) · `bnbc:2020:p06:chapter:8:clause:8.2.13.4`
+- [Welded splices or mechanical connections used in compression shall](../records/1b/1b26d844db9fd63a3900d914f597b42416233798b46656de6b9146be1f1bb17c.json) · `bnbc:2020:p06:chapter:8:clause:8.2.14.3`
+- [Welded splices or mechanical connectors in columns: Welded splices](../records/d5/d58077b187f40b87788c5851240ad8d3ae41b6d9a94008f754239f120395a8b9.json) · `bnbc:2020:p06:chapter:8:clause:8.2.15.3`
+- [Welded wire reinforcement (with ASTM wire size not greater than](../records/1d/1de9ecf311c543dddec7990c3d08c33b9e8aecf3784c0881dfe85e4eae393bbf.json) · `bnbc:2020:p06:chapter:8:clause:8.1.5.3`
+- [When bars of different diameters are lap spliced in compression, the](../records/7b/7b57284c5e340fc8e138db39b078cb8f65a72763d3cf349edab27faa7373b295.json) · `bnbc:2020:p06:chapter:8:clause:8.2.14.2`
+- [When bars of different size are lap spliced in tension, splice length](../records/bf/bff7720ff82f09e4800af6ad4969243f90f0d4c1b2642e7534daed70a13b47df.json) · `bnbc:2020:p06:chapter:8:clause:8.2.13.5`
+- [When concrete is placed, metal reinforcement shall be free from mud,](../records/86/8638dc07ff0f9cef63c63ba26cf76f833dece7ef18c1a7afd2c1f2a785e2f0fe.json) · `bnbc:2020:p06:chapter:8:clause:8.1.4.1`
+- [When the flexural member is a part of the primary lateral load](../records/25/2527eacf707855b859d5070356b0b3c9fe1b5e0f25a54e4210e8f83d966e6024.json) · `bnbc:2020:p06:chapter:8:clause:8.2.8.2`
+- [Where -(cid:4) provided is at least twice that required by analysis at splice](../records/3f/3fce0bbe8c55777da68a3b489fea07caeac00693976a8e0a6018b82b9ebed072.json) · `bnbc:2020:p06:chapter:8:clause:8.2.21.2`
+- [Where -(cid:4) provided is less than twice that required by analysis at](../records/4c/4ca6c68e16d00617d3f89a7a669ded85b901efe42ca5bf42b5f683a4875c5d9f.json) · `bnbc:2020:p06:chapter:8:clause:8.2.21.1`
+- [Where any plain wires, or deformed wires larger than ASTM D 31, are](../records/92/92d979f19e1be9b6f85031095fe2ec1fcca6e45473ca1c5345db66f77b591948.json) · `bnbc:2020:p06:chapter:8:clause:8.2.18.4`
+- [Where any plain wires, or deformed wires larger than ASTM MD200,](../records/c1/c18507fdadaf8151355883750121691a371203d35dfaf847ce9448f3a89b1571.json) · `bnbc:2020:p06:chapter:8:clause:8.2.20.3`
+- [Where area of reinforcement provided is less than twice that required](../records/b0/b0eabe0fc9a0f5b5a93c0d86472dc9f260b9190859a269302fc6be38da477792.json) · `bnbc:2020:p06:chapter:8:clause:8.2.13.3`
+- [Where parallel reinforcement is placed in two or more layers, bars in](../records/c4/c4826232b8892a574a1ed359e1f23e12f2387de478882939992b33442c7e55cf.json) · `bnbc:2020:p06:chapter:8:clause:8.1.6.2`
+- [Where the flexural reinforcement extends in one direction only,](../records/32/322968cc7ec960a149a0730fe27057d6dc7a3b37fb0941e5f9ee2b3a54b92b3d.json) · `bnbc:2020:p06:chapter:8:clause:8.1.11.1`
+- [Where the reinforcement stress is not directly proportional to](../records/b7/b73a623de9587be60c97df8ee8fbfb9362b124ccb584d320781f7c88aef1aada.json) · `bnbc:2020:p06:chapter:8:clause:8.2.7.6`

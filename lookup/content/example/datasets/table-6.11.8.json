@@ -1,0 +1,238 @@
+{
+  "label": "Table 6.11.8",
+  "pdf_page": 1026,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/21/p1026.webp",
+  "source_pages": [
+    1026,
+    1027
+  ],
+  "grades": [
+    "select",
+    "I",
+    "II"
+  ],
+  "wane_fraction_of_face_width": [
+    "1/8",
+    "1/6",
+    "1/4"
+  ],
+  "wormholes": "All three grades permit wormholes other than those due to powder-post beetles.",
+  "maximum_grain_slopes": [
+    "1:20",
+    "1:15",
+    "1:12"
+  ],
+  "live_knots": {
+    "columns": [
+      "maximum wide-face width",
+      "select edge",
+      "select centre",
+      "I edge",
+      "I centre",
+      "II edge",
+      "II centre"
+    ],
+    "edge_zone": "narrow faces and outer quarter of wide face at each edge",
+    "centre_zone": "remaining central half of wide face",
+    "rows": [
+      [
+        75,
+        10,
+        10,
+        19,
+        19,
+        29,
+        30
+      ],
+      [
+        100,
+        13,
+        13,
+        25,
+        25,
+        38,
+        39
+      ],
+      [
+        150,
+        19,
+        19,
+        38,
+        38,
+        57,
+        57
+      ],
+      [
+        200,
+        22,
+        25,
+        44,
+        50,
+        66,
+        75
+      ],
+      [
+        250,
+        25,
+        29,
+        50,
+        57,
+        66,
+        87
+      ],
+      [
+        300,
+        27,
+        38,
+        54,
+        75,
+        81,
+        114
+      ],
+      [
+        350,
+        29,
+        41,
+        57,
+        81,
+        87,
+        123
+      ],
+      [
+        400,
+        32,
+        44,
+        63,
+        87,
+        96,
+        132
+      ],
+      [
+        450,
+        33,
+        47,
+        66,
+        93,
+        99,
+        141
+      ],
+      [
+        500,
+        35,
+        50,
+        69,
+        100,
+        105,
+        150
+      ],
+      [
+        550,
+        36,
+        52,
+        72,
+        103,
+        108,
+        156
+      ],
+      [
+        600,
+        38,
+        53,
+        75,
+        106,
+        114,
+        159
+      ]
+    ]
+  },
+  "checks_and_shakes": {
+    "columns": [
+      "maximum face width",
+      "select maximum depth",
+      "I maximum depth",
+      "II maximum depth"
+    ],
+    "rows": [
+      [
+        75,
+        12,
+        25,
+        36
+      ],
+      [
+        100,
+        18,
+        35,
+        54
+      ],
+      [
+        150,
+        25,
+        50,
+        75
+      ],
+      [
+        200,
+        33,
+        65,
+        99
+      ],
+      [
+        250,
+        40,
+        81,
+        120
+      ],
+      [
+        300,
+        50,
+        100,
+        150
+      ],
+      [
+        350,
+        57,
+        115,
+        171
+      ],
+      [
+        400,
+        66,
+        131,
+        198
+      ],
+      [
+        450,
+        76,
+        150,
+        225
+      ],
+      [
+        500,
+        83,
+        165,
+        249
+      ],
+      [
+        550,
+        90,
+        181,
+        270
+      ],
+      [
+        600,
+        100,
+        200,
+        300
+      ]
+    ]
+  },
+  "reconciled_grid": "layout/21/p1026-grid-01.json",
+  "additional_reconciled_grids": [
+    "layout/21/p1027-grid-01.json",
+    "layout/21/p1027-grid-02.json"
+  ],
+  "grid_review": "Recovered all grades and split the packed values into 12 rows in each continuation. The grids omit the rightmost grade columns.",
+  "verification": "Checked the five defect groups, all 108 continuation dimensions and the grade headers."
+}

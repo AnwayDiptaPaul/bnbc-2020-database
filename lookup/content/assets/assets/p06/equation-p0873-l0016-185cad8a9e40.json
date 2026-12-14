@@ -1,0 +1,243 @@
+{
+  "bbox": [
+    444.36577,
+    328.0616,
+    486.07784,
+    338.0216
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 16,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.187:at:pdf-0873-line-0016",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.187",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.187",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 873,
+  "raw_line_sha256": "ee7b2e1c76548d524c110169d67ea201846b87b236046bc797047b1bcbf6d4ba",
+  "raw_page": "raw/part-06/page-0873.json",
+  "raw_page_sha256": "d36ac65770e378366b3eb214ca3b548854b6c9b136bdeeae99703dd329ebfa07",
+  "raw_text": "(6.10.187)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        302.6376,
+        228.1106,
+        308.75077,
+        238.6706
+      ],
+      "line": 10,
+      "text": "(cid:17)"
+    },
+    {
+      "bbox": [
+        444.36471,
+        247.6616,
+        486.07775,
+        257.6216
+      ],
+      "line": 11,
+      "text": "(6.10.186)"
+    },
+    {
+      "bbox": [
+        197.99969,
+        259.2338,
+        295.64454,
+        270.2738
+      ],
+      "line": 12,
+      "text": "J(cid:11) =(5[+3) %(cid:16)(cid:18)(cid:16)"
+    },
+    {
+      "bbox": [
+        125.99483,
+        278.9816,
+        485.85842,
+        288.9416
+      ],
+      "line": 13,
+      "text": "When the concentrated force to be resisted is applied at a distance from the member end"
+    },
+    {
+      "bbox": [
+        125.99483,
+        297.1016,
+        344.12559,
+        307.0616
+      ],
+      "line": 14,
+      "text": "that is less than or equal to the depth of the member ,"
+    },
+    {
+      "bbox": [
+        335.15776,
+        308.5106,
+        341.27093,
+        319.0706
+      ],
+      "line": 15,
+      "text": "(cid:17)"
+    },
+    {
+      "bbox": [
+        444.36577,
+        328.0616,
+        486.07784,
+        338.0216
+      ],
+      "line": 16,
+      "text": "(6.10.187)"
+    },
+    {
+      "bbox": [
+        198.00076,
+        339.6338,
+        304.04561,
+        350.6738
+      ],
+      "line": 17,
+      "text": "J(cid:11) =(2.5[+3) %(cid:16)(cid:18)(cid:16)"
+    },
+    {
+      "bbox": [
+        125.99482,
+        353.3816,
+        155.12079,
+        363.3416
+      ],
+      "line": 18,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        162.72031,
+        377.5016,
+        446.98915,
+        387.4616
+      ],
+      "line": 19,
+      "text": "= distance from outer face of the flange to the web toe of the fillet, mm"
+    },
+    {
+      "bbox": [
+        143.99955,
+        388.9106,
+        149.81759,
+        399.4706
+      ],
+      "line": 20,
+      "text": "["
+    },
+    {
+      "bbox": [
+        161.51919,
+        402.1016,
+        362.99623,
+        412.0616
+      ],
+      "line": 21,
+      "text": "= specified minimum yield stress of the web, MPa"
+    },
+    {
+      "bbox": [
+        148.43909,
+        414.6506,
+        159.41157,
+        422.2106
+      ],
+      "line": 22,
+      "text": "%(cid:16)"
+    },
+    {
+      "bbox": [
+        161.99978,
+        427.6616,
+        419.60309,
+        437.6216
+      ],
+      "line": 23,
+      "text": "= length of bearing (not less than k for end beam reactions), mm"
+    },
+    {
+      "bbox": [
+        143.99955,
+        439.0706,
+        151.71478,
+        449.6306
+      ],
+      "line": 24,
+      "text": "3"
+    },
+    {
+      "bbox": [
+        162.36019,
+        452.1416,
+        247.38363,
+        462.1016
+      ],
+      "line": 25,
+      "text": "= web thickness, mm"
+    },
+    {
+      "bbox": [
+        143.99955,
+        463.5506,
+        154.25211,
+        474.1106
+      ],
+      "line": 26,
+      "text": "(cid:18)(cid:16)"
+    },
+    {
+      "bbox": [
+        125.99881,
+        475.7815,
+        453.48744,
+        485.7416
+      ],
+      "line": 27,
+      "text": "When required, a pair of transverse stiffeners or a doubler plate shall be provided."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0873-l0016-185cad8a9e40.png",
+    "pdf_page": 873,
+    "pixel_bbox": [
+      367,
+      912,
+      1506,
+      1063
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "fb4141e2e1bfa5100b47fed7b5694625fe61bd9e4f8be235d5eb77eb79f5e79b",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    304.0616,
+    501.84,
+    354.0216
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.10.10.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

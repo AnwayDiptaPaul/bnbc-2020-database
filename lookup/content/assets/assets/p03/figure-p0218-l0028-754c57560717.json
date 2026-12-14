@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    125.9999,
+    618.7687,
+    480.26894,
+    626.8087
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 28,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.39:at:pdf-0218-line-0028-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.39",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.39",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 218,
+  "raw_line_sha256": "72c6fe3ad989421177065bb3c8cfd009e896261f5cd92634e0e073912269d97a",
+  "raw_page": "raw/part-03/page-0218.json",
+  "raw_page_sha256": "345ff476b219719b15787047e526a791c212f7c393ef7fcb9aa1ed6a53dbcad4",
+  "raw_text": "Figure 3.D.39 Symbol of access for persons with disabilities Figure 3.D.40 Accessible directional sign",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0218-l0028-754c57560717.png",
+    "pdf_page": 218,
+    "pixel_bbox": [
+      377,
+      1405,
+      1441,
+      1881
+    ],
+    "pixels": [
+      1064,
+      476
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "f0ca6c4a6eb97e4edbf091669569a8f8a1e7d7baed616b947c6c7ef319002852",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    125.9999,
+    468.36,
+    480.26894,
+    626.8087
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.26.3"
+  ],
+  "text_offset": 0
+}

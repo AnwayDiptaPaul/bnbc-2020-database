@@ -1,0 +1,26 @@
+{
+  "label": "Table 6.9.3",
+  "pdf_page": 677,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/14/p0677.webp",
+  "rows": [
+    [
+      "7 days",
+      2.2
+    ],
+    [
+      "28 days",
+      1.6
+    ],
+    [
+      "1 year",
+      1.1
+    ]
+  ],
+  "columns": [
+    "concrete age at loading",
+    "ultimate creep strain over elastic strain at loading"
+  ],
+  "scope": "Fallback in the absence of test data. The adjacent stress-basis rule is in §9.6.6(a).",
+  "verification": "Read time units and all three factors visually."
+}

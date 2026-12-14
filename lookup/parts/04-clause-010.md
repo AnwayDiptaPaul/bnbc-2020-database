@@ -1,0 +1,36 @@
+- [A.5.5 · Command Station](../records/dd/dd94688d942f36fe101c3af9d597998751e70c5a021092bcf581b52cd52ac2c0.json) · PDF 88
+- [A.5.6 · Two Way Communications and Fire Alarm](../records/6b/6b53ad185bd87c64bedf4aba1161f445b894e44bbe7dec4989403c0f94711e52.json) · PDF 88
+- [A.6 · Fire Safety Plan](../records/0f/0fc5220a200748a71240636b122c976feac030e3e39404cc3ec11f5da2e6f289.json) · PDF 88
+- [A.6.1 · A fire safety plan shall be developed in line with the details elaborated as bel](../records/26/26d0da3f20c1bb1347fde5b0d3f2047bbeff448fd0c0eafc4b4b3b320287eafe.json) · PDF 88
+- [A.6.2 · Fire safety plan elaborates the purpose and objective of the plan with details o](../records/55/55c885bd2bb6c2d7e7678aea574cd8f2c3e09a6ac644cbd851c9825672979fa5.json) · PDF 88
+- [A.6.3 · Fire safety plan starts with the location, address of the building with telephon](../records/1f/1fc893a44f77a055b5e97925fe459acdcc21de8b927867441b5a9d1b91dde9d9.json) · PDF 89
+- [A.6.4 · Purpose of the plan is to delineate details of systematic safe and orderly](../records/22/2229920121cae33e86901b47863ed89f85772a4f4c369bd19cb8a28531e16a45.json) · PDF 89
+- [A.6.5 · Objective of the plan is to provide continued education to the inmates and the](../records/5c/5c73c70b153f9c1ae6cdd7e1d68fdf4d9a3ec7a0bfde40fa43c058554e080e32.json) · PDF 89
+- [A.6.6 · Once the plan is accorded after approval by the Department of Fire Service and](../records/38/3828221ccfa29a290706be00332dc893e7f83ce6033eed699e46be06410284a0.json) · PDF 89
+- [A.6.7 · If the building is owned by an individual or a single corporate body and the](../records/ae/aec6986d40d6710eee3d9c575ccccdbbe00288ffa925829f9780933f5a16fc68.json) · PDF 89
+- [A.6.8 · All major changes in the safety plan shall be promptly reported to Department of](../records/16/1609d47b61e4300d737fbd1bd671c3fc9826cce25a046395f3f5514a68b7529a.json) · PDF 89
+- [A.7 · Fire Drills](../records/df/df1149689cd24ebd84182d8d9c95751eb26aaf68b98f6b2009e51cfecb1e2bb3.json) · PDF 89
+- [A.7.1 · Fire drill shall be conducted as detailed under the fire safety plan. The](../records/09/099d1ff320b6783870e75ef99debda427adb34fe7f567757b179fe95be22884e.json) · PDF 89
+- [A.7.2 · A record of such drills shall be kept in writing for at least 3 years for the](../records/bb/bbba2171d7e6cf68794bcabefa29ce8c9ccb2d41713a9f599bbf0d3f29cc5605.json) · PDF 89
+- [A.8 · Organization Chart For Fire Drill And Evacuation Assignment](../records/53/539c27f5a35989d8e9f53fb2f98e0c90bd8ee04b9cbf568d927d4942a381f483.json) · PDF 90
+- [A.9 · Instruction to Inmates of The Building](../records/95/95e094be10b17062e8a8d1152ddca58a3d6ec5f1bfc68c4c7c2bb3c77aaa5fe4.json) · PDF 91
+- [A.9.1 · Fire Prevention and Protection Program](../records/e8/e89664935c9724bf2521dae053dae1affd028a8e3e440ead5c32e57b0526a462.json) · PDF 91
+- [A.9.2 · Personal Fire Instruction Card](../records/1e/1eb4a0516c1d4120ef66d33617df740f7e834a3651c26e8915d2e2f5b6ed4366.json) · PDF 91
+- [A.9.3 · Detailed Building Information](../records/00/00fa7a217646f8498840df89b9df9f4eb64506f6dd3b06419c6183a12a115efe.json) · PDF 91
+- [A.10 · English Text of Instructions](../records/5a/5a5ed238f5aef44870f9a859af992e9b3d3da28ded5d2fb80e4486f755cce6f9.json) · PDF 93
+- [A.11 · Bangla Text of Instructions (evsjvq wb‡`©kvejx)](../records/3b/3bfe23aee6e276423a56b04be6fcef52e6ed7933fd6fb3b88736b72dd8455f23.json) · PDF 94
+- [B.1 · Scope](../records/82/8221f04e50f19ee65bfeae64a4d51f1405ba84b60020d16e3658768a3e5fd0d2.json) · PDF 95
+- [B.1.1 · This Appendix covers venting requirements in industrial buildings.](../records/1e/1e6db773e224dc6640c8dfb6ad568e374307d559e1ff3210d9645be5ec01f7d9.json) · PDF 95
+- [B.1.2 · This Appendix shall not apply to ventilation designed for personnel comfort,](../records/1b/1b061f165ec1cd0dbb888611786d2f862eab734eb4d67c9ff2388ceaeacaf928.json) · PDF 95
+- [B.1.3 · This Appendix shall apply to fire and smoke of two criteria: (a) Fire or smoke](../records/e5/e58664e2a1d02d9c9bfa9dbd9a32fa876445f8e57020990718bb63ba7547e696.json) · PDF 95
+- [B.2 · Venting of Fire And Smoke That Does Not Enhance the Burning](../records/14/148cf771f2794fa6c23b85c1b8097f53903137c1c62dfeff8e29ef727d852dd4.json) · PDF 95
+- [B.2.1 · Determination of precise venting requirements is difficult, as variables like ra](../records/9c/9c98c64f51dac3573751adfae1c6e055847d786f679eb613f6075898a382f4c5.json) · PDF 95
+- [B.2.2 · Vent system designs shall be computed by calculating the vent area required to](../records/b1/b124f982449bf93c8fbce755b87d1f1b9143ab3a8c524df1bd8eadc32598e181.json) · PDF 95
+- [B.2.3 · Venting devices are to be so designed and installed that they operate](../records/66/66be96ad0bb67dd1379db077c8f8cc66e32b591cd08a820a98768474f4e51e45.json) · PDF 95
+- [B.2.4 · The smoke and fire venting system shall be so designed and installed as to keep](../records/d9/d9fd3e3d71a2d67ed243fc669b7896b2abac8939ebb3e7924d4ac89f3e9467fa.json) · PDF 95
+- [B.2.5 · To achieve full efficiency in vents total area of all vents must be more than th](../records/a3/a32fb7af7a2e26de8dac59ebb7a644724df711b001709f3012bacdc0f16e5455.json) · PDF 95
+- [B.2.6 · The area of unit vent shall not exceed 2d2, where d is the design depth of the](../records/e3/e32b6f6a043844e550888813af1b6ab0bee8909778e4d30b6b00a295214d039e.json) · PDF 95
+- [B.2.7 · The center-to-center spacing of vents within a curtained area shall not exceed](../records/04/0484ac07433a076d270ac0ec3bb762272d2a28ecb80ea8f0f163b0bd70697fee.json) · PDF 96
+- [B.2.8 · The spacing of vents shall be such that the horizontal distance from any point o](../records/cc/cc5918fe25d14317744f45b999072fbe97f0d8879ff8f16450a77128b25b0ef0.json) · PDF 96
+- [B.2.9 · The total vent area per curtained area shall be sized to meet the design objecti](../records/1a/1a5e3f94929ef3e01d7b45005d83a0e443cb6ca5f3ab29cce432770ea0017c74.json) · PDF 96
+- [B.2.10 · The design of venting for sprinkled building shall be based on performance](../records/11/1181ab522464eec4c7c8f4ee69e6f1e7e73894483d4bbbe91786430488f31196.json) · PDF 96

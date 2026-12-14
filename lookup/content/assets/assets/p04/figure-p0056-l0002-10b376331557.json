@@ -1,0 +1,74 @@
+{
+  "bbox": [
+    125.98738,
+    290.535,
+    486.02787,
+    299.5353
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "identity_reconciliation": {
+    "case_id": "A16-02",
+    "classification": "caption_candidate",
+    "kind": "figure",
+    "occurrence_id": "bnbc:2020:p04:figure:4.4.6:at:pdf-0056-line-0002-char-0000",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Caption/formula is a source definition or explicitly repeated source expression.",
+    "review_scope": "source identity/layout only; all values/conditions unreviewed"
+  },
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p04:figure:4.4.6:at:pdf-0056-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "4.4.6",
+  "official_reference_id": "bnbc:2020:p04:figure:4.4.6",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 4,
+  "pdf_page": 56,
+  "raw_line_sha256": "f87c0f56c75bc1893dd26ca855231c9d36d3a51f558f59746179fcdec644f1ed",
+  "raw_page": "raw/part-04/page-0056.json",
+  "raw_page_sha256": "6eb23b72410ff1a392af948f27b53c28a36bcaa49873df66912eeba18eb2e68c",
+  "raw_text": "Figure 4.4.6 Typical diagram for storage tank (ground or overhead) with domestic and fire",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p04/figure-p0056-l0002-10b376331557.png",
+    "pdf_page": 56,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "8511468d404864446422345fc49f2e1f6405bcc69fd2e287291c4a7e2b146ab6",
+    "source_pdf_sha256": "424375fd72f2db6f01111398a41fb13c88d841323299c34d3d49bdba53464a05",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p04",
+  "source_pdf_sha256": "424375fd72f2db6f01111398a41fb13c88d841323299c34d3d49bdba53464a05",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p04:chapter:4:clause:4.2.3.7"
+  ],
+  "text_offset": 0
+}

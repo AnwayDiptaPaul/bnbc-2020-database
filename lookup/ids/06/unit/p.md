@@ -1,0 +1,1 @@
+- [Seismic Design Coefficients and Approximate Period Parameters](../../../records/87/871035f586cc5aab316f5b9c747ea1321fd88d37343ac3fb5ace3f3134adbd24.json) · PDF 1323

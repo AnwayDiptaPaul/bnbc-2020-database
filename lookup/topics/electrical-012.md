@@ -1,0 +1,42 @@
+# electrical
+
+- [Electrical wiring for garden lighting](../records/c2/c220086493a87a96833ac15e590453441df96689a7df3ad51c60dccaed88a68e.json) · `bnbc:2020:p08:chapter:1:clause:1.3.11.1`
+- [Electrical wiring for street lighting](../records/35/35be8561a4f379a356323ee494d5930dcd47a5c3996022218f055385be5029bc.json) · `bnbc:2020:p08:chapter:1:clause:1.3.11.2`
+- [Electrical Wiring in the Interior of Buildings](../records/33/337338f1325798da64ffd3a747227794352862ecd4dd48114bc33a6c4af230c5.json) · `bnbc:2020:p08:chapter:1:clause:1.3.6`
+- [Electrical, Gas and Hvac Services](../records/a4/a4649355d2b174f0c1ce07584741140e3c79ef5a2c014554f3c18608cd1c7611.json) · `bnbc:2020:p04:chapter:2:clause:2.7`
+- [Electrical, Gas and Hvac Services (a) · (a) Air-conditioning and ventilation systems shall be installed and maintained as per](../records/9e/9e5a042770d2b2f347e2145577c1e2092f67b8a3120ecabb190534a6aa4015ac.json) · `bnbc:2020:p04:chapter:2:clause:2.7:marker:a:pdf-0016-line-0005`
+- [Electrical, Gas and Hvac Services (c) · (c) For large assembly areas, department stores and hotels with more than 100](../records/3e/3e9696c37af36fe1842e33f5ec785d21f280d0580d8c4b6824401c07907caa29.json) · `bnbc:2020:p04:chapter:2:clause:2.7:marker:c:pdf-0016-line-0010`
+- [Enclosure/box](../records/a9/a9e0f7d26ee91059a55aa264cfaaa486ad59b0675c5b54826cb87ddd7e2f8092.json) · `bnbc:2020:p08:chapter:1:clause:1.3.12.1`
+- [Entry lobbies, mechanical and electrical rooms and other similar uses](../records/ad/adbd76c0e0fe02737f0406ad98f7f41b8753671248777bde8f04140ffb22f33a.json) · `bnbc:2020:p03:chapter:2:clause:2.4.3.4`
+- [Equipment and accessories](../records/9f/9f34e3b45582c4e9a10127b67968c3b282db20532e04d6b9e2a2723f984a9ba1.json) · `bnbc:2020:p08:chapter:1:clause:1.3.20.2`
+- [Estimating the Load of a Building/Complex](../records/eb/ebc2090294b85a66e71d48a111bfa7923cba64f863e9ef438a6f5ebd4a144c29.json) · `bnbc:2020:p08:chapter:1:clause:1.3.2`
+- [Estimation of load in kW, in kVA and in Amperes](../records/1f/1f3f4a0f52ab61b7fb729c6d1b728b8e2d427c3a45f425fcb7b5f1bc305161bb.json) · `bnbc:2020:p08:chapter:1:clause:1.3.2.2`
+- [Exit signs](../records/c9/c9b7553f691159775879b177884ef1cf858d377578bcebd7ec32d408ece40a8d.json) · `bnbc:2020:p08:chapter:1:clause:1.2.7.1`
+- [Exterior/outdoor sockets](../records/e9/e908ac99867eadd494fd3f932422dd0a9c340d923d14b96075c4aa497e5bd26d.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.2:marker:j:pdf-0047-line-0007`
+- [Exterior/outdoor switches](../records/d9/d961f5ccf7592b41ed166aaac961946003fd9f898c5159d712fb9af72bb9fc90.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.2:marker:k:pdf-0047-line-0012`
+- [Fan hooks](../records/af/af107dcd7c669d1e62b8df67806cdd76e7a940cf45c0d83c2f16679c8719e768.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.5:marker:f:pdf-0050-line-0017`
+- [Fans](../records/84/8461dd7fdf6cadaab1d567562159987c5e3958210873bebb492064e5eea08417.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.5`
+- [Feeder Wiring between SDB and BDB, DB and SDB, FDB to DB, MDB to](../records/b7/b76bf7e41b1c8efb29bfabcdeaa9d0727260770eacfbd2254af3824521f579ef.json) · `bnbc:2020:p08:chapter:1:clause:1.3.8`
+- [Figure 8.1.1 Figure 8.1.1 Existing and harmonised colour code by IEC recommended for use in](../records/ca/ca4934a598b078d1d33654a638f1640f710ac60d04ae0777a3f175869be219d3.json) · `bnbc:2020:p08:figure:8.1.1:at:pdf-0055-line-0016-char-0000`
+- [Fire Alarm and Emergency Lighting Circuits](../records/d9/d994deeb29b9c7a5e8d548c8f31afc7331104d44a14d57cf2139835dc31441c2.json) · `bnbc:2020:p08:chapter:1:clause:1.3.31`
+- [fire alarm cables](../records/aa/aa2e95b686a79da8b1c3451ba6fc89583a486566aec4f480e3248c5897596a72.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13.1:marker:e:pdf-0067-line-0026`
+- [Fire Detection and Alarm System inside a Building](../records/0b/0b308e160cd3ae38c2a8b656d134df6d0c02d15336000f357c52434b08510c49.json) · `bnbc:2020:p08:chapter:1:clause:1.3.37`
+- [Fittings, Fixtures and Accessories](../records/39/39b411e323d5f10a9b79d7320f319a1e34a1f0121fda5a866809f45b91934fba.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3`
+- [Floor Distribution board/sub-distribution boards for individual floors.](../records/b5/b51048349e59f9733caab0605e1bba9e0fd7a2aabd13beb1aa42a070593fe892.json) · `bnbc:2020:p08:chapter:1:clause:1.3.13.1:marker:i:pdf-0067-line-0030`
+- [Fluorescent Lamps (FL)](../records/48/483ef5f1d14fa8fb04fc922dbf0e4e7de1beabd4439fc6a252676f602167da23.json) · `bnbc:2020:p08:chapter:1:clause:1.2.8:marker:ii:pdf-0036-line-0018`
+- [Following the appropriate new colour codes of cables](../records/22/2233e7da2fc6a8b7483f8969f0989cace774a247b15b52083ce9b77fbf41003a.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.3:marker:o:pdf-0054-line-0030`
+- [Foot lights and stage electrical equipment](../records/ec/ec1f60ed6e09147f77267d18eee72d40164128c912251e4a32a1823c8b1021ef.json) · `bnbc:2020:p03:chapter:2:clause:2.13.6.5`
+- [For domestic and office buildings](../records/bd/bde9f0f4bf37f7dca04a778315980bd423f8f2b5912c2159076ecfcf9891c641.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.3:marker:b:pdf-0052-line-0031`
+- [For industrial/factory buildings having large open floor areas](../records/d0/d0582e02ba89dfa6e47a05521c813749d194ee4eec34a0d73683756bfcf0fb59.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.3:marker:d:pdf-0053-line-0007`
+- [For industrial/factory buildings/warehouses having too large open floor areas](../records/7c/7ce1a9290dd79699e01b4792500891c453c5db5259d298b2c1ad1f52357c2352.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.3:marker:e:pdf-0053-line-0010`
+- [For office and commercial buildings having large open floor areas](../records/c0/c0b7218b27c224fe29005ec733ae526a1623c45e0918177b0c51994d74e065b5.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.3:marker:c:pdf-0053-line-0002`
+- [Fuse terminal restriction](../records/f7/f74a60b23480ddd657ede1883a20141aa0bec83818416b3ed91cc5cfd3e2315d.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.3:marker:c:pdf-0047-line-0025`
+- [General](../records/e2/e215bfcdc6437a542b044ba3811a4997a0b0145f2e0fb6451b0068bb2ed811f7.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.1`
+- [General](../records/95/952231cf8ab80f6fd874f2854ffd90dd4fbdf16d59b393e964e34cb08ff2bedb.json) · `bnbc:2020:p08:chapter:1:clause:1.3.32.1`
+- [General](../records/66/66ead8ae36d3a32a740bf9e7fcadcc9a6e72477b2788fcfa9406a898cf12229f.json) · `bnbc:2020:p08:chapter:1:clause:1.3.34.1`
+- [General](../records/1c/1c889a84852d64c399c8fc34c89e48af38c4426181c8d9e62211d58fad68e419.json) · `bnbc:2020:p08:chapter:1:clause:1.3.4.1`
+- [General](../records/cc/cc6b18fe4524c27ad2e0405a15a2283ae0bb4774b420606f41b2b497abeda8d6.json) · `bnbc:2020:p08:chapter:1:clause:1.3.42.1`
+- [General diffusing fittings](../records/01/0175aaf37146d06849a732ee59586f499e122111b29a796e32977d904b90df4b.json) · `bnbc:2020:p08:chapter:1:clause:1.2.6.2:marker:c:pdf-0017-line-0017`
+- [General requirements of socket outlets](../records/30/303218c48cf826ff1b31debef918116ed1106fbf10bbd06085a4fbff1e50d9b9.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.2:marker:a:pdf-0044-line-0014`
+- [General Service Lamps (GLS)/Incandescent Lamps](../records/b8/b80696980c788bb1b8e2e7cae641a677cd8c45ee27b801dce1de54f08a272802.json) · `bnbc:2020:p08:chapter:1:clause:1.2.8:marker:i:pdf-0036-line-0005`
+- [Generator room](../records/b1/b1ae5bf703f96ed9e46c8bea2a368919e505f32467df3e9208a33b5486b02195.json) · `bnbc:2020:p08:chapter:1:clause:1.3.19.3`

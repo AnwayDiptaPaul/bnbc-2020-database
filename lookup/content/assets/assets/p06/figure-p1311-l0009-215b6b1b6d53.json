@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    147.7165,
+    377.37103,
+    463.50364,
+    386.73303
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 2,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 9,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.M.6:at:pdf-1311-line-0009-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.M.6",
+  "official_reference_id": "bnbc:2020:p06:figure:6.M.6",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1311,
+  "raw_line_sha256": "c81e9de237b1a4a2ce1669158d9284437b7e97ea42e9e380d29ed8986024d9da",
+  "raw_page": "raw/part-06/page-1311.json",
+  "raw_page_sha256": "0457e37c4fb17be6969880b3004477d167b81da75fbc28f706a939da0cf80cd9",
+  "raw_text": "Figure 6.M.6 Design charts for Figure 6.M.7 Design charts for",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1311-l0009-215b6b1b6d53.png",
+    "pdf_page": 1311,
+    "pixel_bbox": [
+      433,
+      417,
+      1422,
+      1161
+    ],
+    "pixels": [
+      989,
+      744
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "f4636820c1b294ce42f7f1beabdc6cb564f70099d8b15bb18d4d1b86a419e096",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    144.36,
+    139.08,
+    474.0,
+    386.73303
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:M:clause:M.3.5"
+  ],
+  "text_offset": 0
+}

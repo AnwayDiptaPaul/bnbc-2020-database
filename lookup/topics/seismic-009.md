@@ -1,0 +1,42 @@
+# seismic
+
+- [Minimum design seismic force](../records/55/55de42c9836caf23afe0fae527e79ac453debf685628e35464b3275b491e226d.json) · `bnbc:2020:p06:chapter:1:clause:1.5.4.5`
+- [Minimum pward Force for Horizontal Cantilevers for Seismic](../records/02/0255ae862de8663f2b17746ee89a17368291f3a788a960487d96d3ee7fa49306.json) · `bnbc:2020:p06:chapter:2:clause:2.5.13.6`
+- [OCBF above seismic isolation systems](../records/45/4541c3a6f47abacfe47382f0c28572206331a04d0a64d3bb878d81193099784b.json) · `bnbc:2020:p06:chapter:10:clause:10.20.14.5`
+- [Ordinary seismic system requirements](../records/c0/c0eef87219bf516c56da663b915516c9df8e246bbeadc31e2db9b6762ccb5b43.json) · `bnbc:2020:p06:chapter:13:clause:13.5.5.3.1`
+- [Periodic inspection and maintenance of the isolation system](../records/91/91043be353acb05b28d7d49a7fbed728aa76d60de8e6d528d9f8468c16dd141b.json) · `bnbc:2020:p06:chapter:2:clause:2.5.16.1:item:12`
+- [Preinstallation testing and quality control of isolator units](../records/dd/dd7c4dd865c62616ed571e584e63bbe6b9b163615f3d242a87d9d3780c717091.json) · `bnbc:2020:p06:chapter:2:clause:2.5.16.1:item:10`
+- [Professional direction for retrofit or repair at the isolation interface](../records/70/70d676d5502183ede6ff260fed2af4bdd427f0a0f9a00a310294ced9cb475079.json) · `bnbc:2020:p06:chapter:2:clause:2.5.16.1:item:13`
+- [Provisions for Seismic one 2 and 3](../records/19/193e48035ef4510e8dbebbdfb02baad5749b5a6ff31b5482ca9602e3adaa949c.json) · `bnbc:2020:p06:chapter:7:clause:7.8.4`
+- [Provisions for Seismic one 4](../records/30/300c90af5efaeef19d957a7cbb011af3261230da5ab700bec16b62726ddfb46c.json) · `bnbc:2020:p06:chapter:7:clause:7.8.5`
+- [Regional seismicity](../records/0f/0fb70547a782b85710242092ca3daf747c368cbc0270e402d5123393f5c1ef5a.json) · `bnbc:2020:p06:chapter:2:clause:2.5.4.1`
+- [Repairs and Seismic Strengthening of Buildings](../records/c8/c80519066e3f010116df61ed5ff541eddc75f80f6c2ce310acb1eda4cf63e6e7.json) · `bnbc:2020:p07:chapter:5:clause:5.10`
+- [Requirement Members not Designated as Part of the Seismic-Force-](../records/b8/b88159f281c1d85542f1bb9c7cced547fc8dd972ee0f027e4ee2d25201f6cdbc.json) · `bnbc:2020:p06:chapter:8:clause:8.3.12`
+- [Seismic Design Categories](../records/8c/8cc56e8833f6826db565008124132fffa00886f9660462eaecb5cc3819cbdfbc.json) · `bnbc:2020:p06:chapter:13:clause:13.5.2`
+- [Seismic design category](../records/b4/b42de6f948a382746fc60d2b70405c18701a5b70bc3039d59287b7c2c0ee07e0.json) · `bnbc:2020:p06:chapter:2:clause:2.5.5.2`
+- [Seismic Design For Nonstructural Components](../records/e8/e8d7984d0135bc7f73d3622a840c0685f57a52ad35875d3b66c1cf2357a2c757.json) · `bnbc:2020:p06:chapter:2:clause:2.5.15`
+- [Seismic design force](../records/25/2578b452a0198c7b3a17bbbd56bca480570c55c5c1a0237c0696a7dea5c8ebd5.json) · `bnbc:2020:p06:chapter:2:clause:2.5.15.3`
+- [Seismic Load Effect Including Overstrength Factor](../records/c5/c5fba76ec2393e7f3e4b0f39ffa51ff5a4af345a2c336620aa8d2fa03e2a531e.json) · `bnbc:2020:p06:chapter:2:clause:2.5.13.4`
+- [Seismic Provisions for Composite Structural Systems](../records/4b/4bdab89bf3a14f5ba7c7e911623ec7964896ca4d8ba019c4f3a326cf04fb0ce3.json) · `bnbc:2020:p06:chapter:13:clause:13.5`
+- [Seismic Provisions for Structural Steel Buildings](../records/57/576428602f8052716fb1c91d86aa7de248cf560511d8e28aaa7e1972377e9191.json) · `bnbc:2020:p06:chapter:10:clause:10.20`
+- [Seismic Refraction Survey](../records/ca/ca4d0c1b7fd97dc035edad09be737f800e4bf63da22fdbbe7049e321b5962ad5.json) · `bnbc:2020:p06:appendix:D:clause:D.8.1`
+- [Seismic relative displacements](../records/70/7085e33eaf5b472bf3515ad6d549e9587df33f9a62c8fa6f5bc41131a33263cc.json) · `bnbc:2020:p06:chapter:2:clause:2.5.15.4`
+- [Seismic Retrofitting](../records/b3/b3549551db2fbc6995d48dbdaaeebed4c7b224db05cc6468e583c440d6693aa8.json) · `bnbc:2020:p07:chapter:5:clause:5.10.4`
+- [Seismic Strengthening](../records/13/135295eb83ebbcac9a0e7639256165a28cecba89083ee4b656a441d60624538e.json) · `bnbc:2020:p07:chapter:5:clause:5.10.3`
+- [Seismic Strengthening (a)](../records/d4/d40caea5787f8f3afb53ab3e634f51d904031716e062c14396d305a6496e94b3.json) · `bnbc:2020:p07:chapter:5:clause:5.10.3:marker:a:pdf-0115-line-0019`
+- [Seismic Strengthening (b)](../records/ad/ad4bfe53b4ac60c79b5a48f62b9cfe48d35cfdaf94ac9ecfc481dab5be235698.json) · `bnbc:2020:p07:chapter:5:clause:5.10.3:marker:b:pdf-0115-line-0021`
+- [Seismic Strengthening (c)](../records/e7/e79c39ae355928dbba5583b5614c31406e5bd5044f19f3f71bec36e9bff2fe98.json) · `bnbc:2020:p07:chapter:5:clause:5.10.3:marker:c:pdf-0115-line-0026`
+- [Seismic Strengthening (d)](../records/82/825bf94ed46ba35a5cec85718cd206761648c80a88f299154aa3910f61005106.json) · `bnbc:2020:p07:chapter:5:clause:5.10.3:marker:d:pdf-0115-line-0031`
+- [Seismic weight](../records/45/45f299de0fedd5c18f1f050501a7debca25f1907a3b14f014c1238383bda87ae.json) · `bnbc:2020:p06:chapter:2:clause:2.5.7.3`
+- [Seismic zoning](../records/3c/3c694274c114cff258963156d91294844f4d2812288982ad7d561ba9661b4623.json) · `bnbc:2020:p06:chapter:2:clause:2.5.4.2`
+- [Seismically compact](../records/fa/fa976943b0db28174bc569ddf0f50f097cc8841a8e7f819f9763dd066a113d5a.json) · `bnbc:2020:p06:chapter:10:clause:10.20.8.2.2`
+- [Seismotectonics and Earthquake Occurrence in and Around Bangladesh](../records/bc/bc1df48d86e3a90c2a4ef40b83bb3bd685fdef5910c321ae9abf62f27e929d04.json) · `bnbc:2020:p06:appendix:B:clause:B.1`
+- [Special deformation requirement for seismic design category D](../records/2d/2ddd8c685ebb8e6cf5f1c04ef8dedde5684c6b4f4a35c13234b9278d3ecfe087.json) · `bnbc:2020:p06:chapter:2:clause:2.5.14.4`
+- [Special Requirements for Footings, Piles and Caissons in Seismic Zones](../records/e2/e22f8f796a9406e7a99f9d82b657a087a44c0a279ee40472a5ed96792c55359b.json) · `bnbc:2020:p06:chapter:1:clause:1.8.5`
+- [Special seismic system requirements](../records/4f/4fdcf9b98d91a5dbf5f4aa5889883cf6d285a2f745e3496d14086228f8f1cefd.json) · `bnbc:2020:p06:chapter:13:clause:13.5.5.3.3`
+- [To ensure the effectiveness of tie-beams in resisting earthquake](../records/cd/cd284917643cb749056fd71f8457e2e1d5409a1cd22a1451ab8a8fb5d978db81.json) · `bnbc:2020:p06:chapter:7:clause:7.11.8.8`
+- [Vertical components of seismic forces](../records/a4/a4b5154a322bb411b3b88096a0103f4987e6be9acc070333884d507d6648080d.json) · `bnbc:2020:p06:chapter:1:clause:1.5.4.7`
+- [Vertical earthquake loadingE, v](../records/88/8812278504f261be2b581432f7ebf6b32f8b56b65bc7746bf4e09c0fc8c9f307.json) · `bnbc:2020:p06:chapter:2:clause:2.5.13.2`
+- [When anchor design includes earthquake forces for structures assigned to](../records/83/8358835a79af1dd8124d6486fd0fe85a09fd7dd821ca7cd4d70fd46fd768d08d.json) · `bnbc:2020:p06:appendix:K:clause:K.3.3`
+- [When gravity load, wind, earthquake, or other lateral forces cause transfer of](../records/c1/c12aa8118b08d7ccb7721325d7f19f1f474eb04cf947a193c21cbad4a958c788.json) · `bnbc:2020:p06:chapter:6:clause:6.4.9.1`
+- [When gravity load, wind, earthquake, or other lateral forces cause transfer of](../records/2c/2ce5936d23793017ff60ef8535a6a5873f278e20cbe542f36ba711349e1be243.json) · `bnbc:2020:p06:chapter:6:clause:6.5.5.3`

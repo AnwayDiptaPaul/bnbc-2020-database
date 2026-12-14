@@ -1,0 +1,449 @@
+{
+  "bbox": [
+    125.99942,
+    559.1815,
+    448.25611,
+    569.1415
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 33,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.3.12:at:pdf-0298-line-0033-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.3.12",
+  "official_reference_id": "bnbc:2020:p06:table:6.3.12",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 298,
+  "raw_line_sha256": "8810091ff42701d08228f9400df0f9554528a47bfe179e0b04bf66398cce3c2e",
+  "raw_page": "raw/part-06/page-0298.json",
+  "raw_page_sha256": "62b60f5cdf0160b77500b70ae4c63e1e4dcc6710f61de4ffe81159acec0c7b49",
+  "raw_text": "Table 6.3.12: Recommended Concrete Slumps for Cast-in-place Bored Piles",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p0298-l0033-a58b9d3e829e.png",
+    "pdf_page": 298,
+    "pixel_bbox": [
+      361,
+      1623,
+      1506,
+      1938
+    ],
+    "pixels": [
+      1145,
+      315
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "7a8127fde27d3eb5d6a4542cf406dc0c4d1f3a6efe26328d5cc623742da66ce0",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    541.1815,
+    501.84,
+    645.96473
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:3:clause:3.10.4.9"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.99942,
+        541.1815,
+        185.48882,
+        542.26168
+      ],
+      "text": "recommended"
+    },
+    {
+      "bbox": [
+        188.15929,
+        541.1815,
+        200.98088,
+        542.26168
+      ],
+      "text": "are"
+    },
+    {
+      "bbox": [
+        203.63928,
+        541.1815,
+        226.88874,
+        542.26168
+      ],
+      "text": "given"
+    },
+    {
+      "bbox": [
+        229.55922,
+        541.1815,
+        237.68872,
+        542.26168
+      ],
+      "text": "in"
+    },
+    {
+      "bbox": [
+        240.35929,
+        541.1815,
+        264.22073,
+        542.26168
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        266.87912,
+        541.1815,
+        295.78425,
+        542.26168
+      ],
+      "text": "6.3.12."
+    },
+    {
+      "bbox": [
+        125.99942,
+        559.1815,
+        150.33729,
+        569.1415
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.88364,
+        559.1815,
+        181.39465,
+        569.1415
+      ],
+      "text": "6.3.12:"
+    },
+    {
+      "bbox": [
+        183.96446,
+        559.1815,
+        246.97322,
+        569.1415
+      ],
+      "text": "Recommended"
+    },
+    {
+      "bbox": [
+        249.60621,
+        559.1815,
+        288.46107,
+        569.1415
+      ],
+      "text": "Concrete"
+    },
+    {
+      "bbox": [
+        291.00743,
+        559.1815,
+        322.59886,
+        569.1415
+      ],
+      "text": "Slumps"
+    },
+    {
+      "bbox": [
+        325.09191,
+        559.1815,
+        337.90594,
+        569.1415
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        340.45229,
+        559.1815,
+        397.07437,
+        569.1415
+      ],
+      "text": "Cast-in-place"
+    },
+    {
+      "bbox": [
+        399.62072,
+        559.1815,
+        425.78858,
+        569.1415
+      ],
+      "text": "Bored"
+    },
+    {
+      "bbox": [
+        428.30149,
+        559.1815,
+        448.25611,
+        569.1415
+      ],
+      "text": "Piles"
+    },
+    {
+      "bbox": [
+        135.3596,
+        582.5815,
+        152.69491,
+        592.5415
+      ],
+      "text": "Mix"
+    },
+    {
+      "bbox": [
+        168.12473,
+        582.5815,
+        195.7368,
+        592.5415
+      ],
+      "text": "Slump"
+    },
+    {
+      "bbox": [
+        198.25036,
+        582.5815,
+        221.60203,
+        592.5415
+      ],
+      "text": "(mm)"
+    },
+    {
+      "bbox": [
+        320.04551,
+        582.5815,
+        366.64089,
+        592.5415
+      ],
+      "text": "Conditions"
+    },
+    {
+      "bbox": [
+        369.13394,
+        582.5815,
+        377.48442,
+        592.5415
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        380.05423,
+        582.5815,
+        393.82835,
+        592.5415
+      ],
+      "text": "use"
+    },
+    {
+      "bbox": [
+        140.3999,
+        602.20273,
+        147.52115,
+        612.08473
+      ],
+      "text": "A"
+    },
+    {
+      "bbox": [
+        187.43745,
+        602.20273,
+        202.44888,
+        612.08473
+      ],
+      "text": "125"
+    },
+    {
+      "bbox": [
+        233.39666,
+        602.20273,
+        261.72785,
+        612.08473
+      ],
+      "text": "Poured"
+    },
+    {
+      "bbox": [
+        271.07605,
+        602.20273,
+        286.44747,
+        612.08473
+      ],
+      "text": "into"
+    },
+    {
+      "bbox": [
+        295.91565,
+        602.20273,
+        336.65414,
+        612.08473
+      ],
+      "text": "water-free"
+    },
+    {
+      "bbox": [
+        345.95464,
+        602.20273,
+        375.84594,
+        612.08473
+      ],
+      "text": "unlined"
+    },
+    {
+      "bbox": [
+        385.18925,
+        602.20273,
+        405.53952,
+        612.08473
+      ],
+      "text": "bore."
+    },
+    {
+      "bbox": [
+        414.83353,
+        602.20273,
+        444.24475,
+        612.08473
+      ],
+      "text": "Widely"
+    },
+    {
+      "bbox": [
+        453.35291,
+        602.20273,
+        480.60576,
+        612.08473
+      ],
+      "text": "spaced"
+    },
+    {
+      "bbox": [
+        233.39587,
+        617.20273,
+        289.29701,
+        627.08473
+      ],
+      "text": "reinforcement"
+    },
+    {
+      "bbox": [
+        292.67487,
+        617.20273,
+        322.08609,
+        627.08473
+      ],
+      "text": "leaving"
+    },
+    {
+      "bbox": [
+        325.31444,
+        617.20273,
+        349.73187,
+        627.08473
+      ],
+      "text": "ample"
+    },
+    {
+      "bbox": [
+        353.15236,
+        617.20273,
+        374.26577,
+        627.08473
+      ],
+      "text": "room"
+    },
+    {
+      "bbox": [
+        377.512,
+        617.20273,
+        389.0765,
+        627.08473
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        392.39188,
+        617.20273,
+        407.81086,
+        627.08473
+      ],
+      "text": "free"
+    },
+    {
+      "bbox": [
+        411.23155,
+        617.20273,
+        453.33281,
+        627.08473
+      ],
+      "text": "movement"
+    },
+    {
+      "bbox": [
+        456.71088,
+        617.20273,
+        465.03534,
+        627.08473
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        468.23076,
+        617.20273,
+        480.40988,
+        627.08473
+      ],
+      "text": "the"
+    },
+    {
+      "bbox": [
+        233.39587,
+        632.08273,
+        267.17467,
+        641.96473
+      ],
+      "text": "concrete"
+    },
+    {
+      "bbox": [
+        269.75046,
+        632.08273,
+        303.00647,
+        641.96473
+      ],
+      "text": "between"
+    },
+    {
+      "bbox": [
+        305.50981,
+        632.08273,
+        322.19126,
+        641.96473
+      ],
+      "text": "bars"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

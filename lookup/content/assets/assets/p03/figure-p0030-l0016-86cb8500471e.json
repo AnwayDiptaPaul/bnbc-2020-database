@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    174.0082,
+    601.3017,
+    427.61655,
+    611.2617
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 16,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.1.4:at:pdf-0030-line-0016-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.1.4",
+  "official_reference_id": "bnbc:2020:p03:figure:3.1.4",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 30,
+  "raw_line_sha256": "4fb6485385202d55444d2a838fde9798295ded625dcf718a2a23e4ec930e592a",
+  "raw_page": "raw/part-03/page-0030.json",
+  "raw_page_sha256": "7640aa6940af7a73eccb5cfb7f88f45abdc9f013ff12fa0121a7e0a01a07f8cf",
+  "raw_text": "Figure 3.1.4 Limiting envelope for stepped tower structures",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0030-l0016-86cb8500471e.png",
+    "pdf_page": 30,
+    "pixel_bbox": [
+      376,
+      691,
+      1456,
+      1834
+    ],
+    "pixels": [
+      1080,
+      1143
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "6f3bfb3f4781c12839626a7afb8e333280ab9c5a8dac3232317a297615fb5bce",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    125.52,
+    230.4,
+    485.04,
+    611.2617
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:chapter:1:clause:1.9.3.5"
+  ],
+  "text_offset": 0
+}

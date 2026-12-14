@@ -1,0 +1,204 @@
+{
+  "label": "Table 6.10.8",
+  "pdf_page": 852,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/18/p0852.webp",
+  "source_pages": [
+    852,
+    853,
+    854
+  ],
+  "columns": [
+    "joint group",
+    "action",
+    "metal or condition",
+    "phi",
+    "Omega",
+    "stress basis",
+    "effective area reference"
+  ],
+  "rows": [
+    [
+      "complete penetration",
+      "tension normal",
+      "base governs",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "complete penetration",
+      "compression normal",
+      "base governs",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "complete penetration",
+      "tension or compression parallel",
+      "parallel action need not be considered for joining weld",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "complete penetration",
+      "shear",
+      "base governs",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "partial penetration incl. flare grooves",
+      "tension normal",
+      "base",
+      0.9,
+      1.67,
+      "Fy",
+      "§10.10.4"
+    ],
+    [
+      "partial penetration incl. flare grooves",
+      "tension normal",
+      "weld",
+      0.8,
+      1.88,
+      "0.60 FEXX",
+      "§10.10.2.1.1"
+    ],
+    [
+      "partial penetration incl. flare grooves",
+      "compression, column base or splice finished to bear per §10.10.1.4(a)",
+      "compression need not be checked in joining weld",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "partial penetration incl. flare grooves",
+      "compression, bearing other than columns per §10.10.1.4(b)",
+      "base",
+      0.9,
+      1.67,
+      "Fy",
+      "§10.10.4"
+    ],
+    [
+      "partial penetration incl. flare grooves",
+      "compression, bearing other than columns per §10.10.1.4(b)",
+      "weld",
+      0.8,
+      1.88,
+      "0.60 FEXX",
+      "§10.10.2.1.1"
+    ],
+    [
+      "partial penetration incl. flare grooves",
+      "compression, not finished to bear",
+      "base",
+      0.9,
+      1.67,
+      "Fy",
+      "§10.10.4"
+    ],
+    [
+      "partial penetration incl. flare grooves",
+      "compression, not finished to bear",
+      "weld",
+      0.8,
+      1.88,
+      "0.90 FEXX",
+      "§10.10.2.1.1"
+    ],
+    [
+      "partial penetration incl. flare grooves",
+      "tension or compression parallel",
+      "parallel action need not be considered for joining weld",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "partial penetration incl. flare grooves",
+      "shear",
+      "base governs by §10.10.4",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "partial penetration incl. flare grooves",
+      "shear",
+      "weld",
+      0.75,
+      2.0,
+      "0.60 FEXX",
+      "§10.10.2.1.1"
+    ],
+    [
+      "fillet incl. holes, slots and skewed T",
+      "shear",
+      "base governs by §10.10.4",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "fillet incl. holes, slots and skewed T",
+      "shear",
+      "weld",
+      0.75,
+      2.0,
+      "0.60 FEXX [d]",
+      "§10.10.2.2.1"
+    ],
+    [
+      "fillet incl. holes, slots and skewed T",
+      "tension or compression parallel",
+      "parallel action need not be considered for joining weld",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "plug and slot",
+      "shear parallel to faying surface",
+      "base governs by §10.10.4",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "plug and slot",
+      "shear parallel to faying surface",
+      "weld",
+      0.75,
+      2.0,
+      "0.60 FEXX [d]",
+      "§10.10.2.3.1"
+    ]
+  ],
+  "filler_notes": [
+    "Complete penetration normal tension requires matching filler, with notch toughness for specified T and corner joints with backing left in place.",
+    "For complete penetration normal compression the table permits matching or one strength level less. For parallel actions it permits matching or less. Complete-penetration shear calls for matching subject to note c.",
+    "The partial-penetration, fillet, plug and slot groups permit filler at or below matching level as indicated.",
+    "Footnote a refers to AWS D1.1 §3.3. Footnote b permits one strength level above matching.",
+    "Footnote c allows the described lower-strength filler for built-up web/flange shear joints or high restraint. Use material thickness as throat, phi=0.80, Omega=1.88 and 0.60 FEXX.",
+    "Footnote d permits deformation-compatible alternatives under §10.10.2.4(a–c)."
+  ],
+  "reconciled_grid": "layout/18/p0853-grid-01.json",
+  "grid_review": "Reconstructed the merged partial penetration rows using the entire three-page source table. The continuation grid is only one part of the schedule.",
+  "verification": "Read CJP, PJP, fillet and plug or slot groups, both design factors, strength and area fields, and full filler-metal footnotes."
+}

@@ -1,0 +1,1 @@
+- [In Sec 6.4.8.6, shall be replaced by 2 times the design axial load for tension](../../../records/7b/7be6dc611c680ec8a7ab57a93c986038b54a750c5f51ed3fdcecd0654d976e8c.json) · PDF 1254

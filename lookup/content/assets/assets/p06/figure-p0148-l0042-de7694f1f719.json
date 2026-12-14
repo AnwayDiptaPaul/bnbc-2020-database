@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    167.28032,
+    641.9521,
+    445.01464,
+    652.05291
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 42,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.2.25:at:pdf-0148-line-0042-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.25",
+  "official_reference_id": "bnbc:2020:p06:figure:6.2.25",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 148,
+  "raw_line_sha256": "17bad2bab0033a8ce5ec05028cef957d06d0c950a89ea2f4ececc2bc6a2f1efd",
+  "raw_page": "raw/part-06/page-0148.json",
+  "raw_page_sha256": "9c5f5d03645e27824992cbe7c2a7fd75ca5e9ce896779023b7ecb1fa921e9f36",
+  "raw_text": "Figure 6.2.25 Typical shape of the elastic response spectrum coefficient Cs",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0148-l0042-de7694f1f719.png",
+    "pdf_page": 148,
+    "pixel_bbox": [
+      501,
+      1652,
+      1336,
+      1957
+    ],
+    "pixels": [
+      835,
+      305
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "4d59ae7098ad2d2eca8fabc8cf6861cc22ee81b3965ebb619a9084487b4a41dd",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    167.28032,
+    550.8,
+    445.01464,
+    652.05291
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.4.3"
+  ],
+  "text_offset": 0
+}

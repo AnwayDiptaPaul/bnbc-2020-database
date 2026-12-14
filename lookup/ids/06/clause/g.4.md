@@ -1,0 +1,1 @@
+- [Design Charts for Estimation of Settlement for Drilled Shafts](../../../records/39/392a35a729c10e94153c23784b77ba8f8eb73790e2ffadb90445d84da1724011.json) · PDF 1205

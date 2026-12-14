@@ -1,0 +1,42 @@
+# signs-and-outdoor-displays
+
+- [A sign shall not be attached in any form, shape or manner to a fire escape, nor be](../records/40/40df9594a2bba1944cf395c37fb18bd6b224e27ac244e287385494b3852ad65e.json) · `bnbc:2020:p10:chapter:1:clause:1.8.2`
+- [Additional Guidelines for Signs in Urban and Rural Areas](../records/71/715a1c37ce15808c3becc432ea6d1c595dd8482ca7d08afefeffc9d578b3f48d.json) · `bnbc:2020:p10:chapter:3:clause:3.10`
+- [An outdoor display sign shall not be erected, constructed or maintained so as to](../records/de/de8953a2bb1e97dd81a1fb3a773d68ce2fe7f6eaa565b3e7deb3ff61ce3ddffd.json) · `bnbc:2020:p10:chapter:1:clause:1.8.1`
+- [Anchorage](../records/f3/f3e0e76440469dae6cfe5b5f0ea3e032248d8a9f54b4f3b76877524e9d86af8c.json) · `bnbc:2020:p10:chapter:2:clause:2.2.3`
+- [Application and Permit](../records/2a/2a1cc2a0922f702fa403e45bc7c49694f2af8f760f53d9b2d8c828550e7d42a5.json) · `bnbc:2020:p10:chapter:1:clause:1.4`
+- [Application for Alteration of Sign](../records/06/06aac85471ce527d291c15c365bcfc59a880350b690a8cd74423f18fb12df83c.json) · `bnbc:2020:p10:chapter:1:clause:1.4.6`
+- [Application for Permit](../records/80/8017d95acafeb72cb69dd4a31dd02a9f47210872057166bb3158e8ae90d46609.json) · `bnbc:2020:p10:chapter:1:clause:1.4.3`
+- [Application for Permit (a) · (a) Full specification of the sign in a sketch showing the length, height and weight](../records/c9/c976f5709173c3aeb6bdde263cb4fca6565b6ecebb87f0144ecb9f739a694920.json) · `bnbc:2020:p10:chapter:1:clause:1.4.3:marker:a:pdf-0008-line-0027`
+- [Application for Permit (b) · (b) A location plan showing the position of the sign on the site, an elevation](../records/01/01d19e6abcbcb529d69f40b9109d56dc1e4e45cd795f84507bce5da6df9ddfb1.json) · `bnbc:2020:p10:chapter:1:clause:1.4.3:marker:b:pdf-0008-line-0030`
+- [Application for Permit (c) · (c) Detail drawings of the sign structure indicating the size of all members and the](../records/13/137a1e90a548a80044f0b3f2c499148406abad25960ad3f18df39c950ff41f36.json) · `bnbc:2020:p10:chapter:1:clause:1.4.3:marker:c:pdf-0008-line-0032`
+- [Application for Permit (d) · (d) Any other information as may be required by the Authority.](../records/4a/4aded872af3e13772b6ce4500ab66618fcaf25f811a116e0645a3b88748e9c64.json) · `bnbc:2020:p10:chapter:1:clause:1.4.3:marker:d:pdf-0008-line-0035`
+- [Application for Permit (e) · (e) Required fee as may be decided by the Authority from time to time.](../records/5b/5ba52a22111b066cb0e1c23a60af8632bcc4e5da0e971ca1b8a3db7472078482.json) · `bnbc:2020:p10:chapter:1:clause:1.4.3:marker:e:pdf-0008-line-0036`
+- [Approved Plastics](../records/30/30034e63e0a294204d99d9020f0c24fb16f08e5e870d4710fbaac304f5b6531c.json) · `bnbc:2020:p10:chapter:2:clause:2.2.5`
+- [Attachment](../records/de/de1e441de1174cc976b3b7355feba509b7234fa5960de512fad92b2dbc5ff2e2.json) · `bnbc:2020:p10:chapter:3:clause:3.4.5`
+- [Balcony Signs](../records/44/44fdaf4555f02b8f8ddc085c484616192fb892c67a976784032b5172503218b7.json) · `bnbc:2020:p10:chapter:3:clause:3.6`
+- [Classification of Signs](../records/fe/fe6b95452ee2aefc434d8af535f0fb2e5b80aeb84bc74c750a7c4e8ad126af30.json) · `bnbc:2020:p10:chapter:1:clause:1.3`
+- [Clearance](../records/3e/3e72d76a482838b6d079e1dd5fb824594cd81ce2cbe8ea354ce96e608ca739ea.json) · `bnbc:2020:p10:chapter:3:clause:3.2.4`
+- [Clearance](../records/b2/b237ddf7de20d5181c0339c76e3f483393dae973b1c6a94c9d67f6f5cec6be5d.json) · `bnbc:2020:p10:chapter:3:clause:3.3.3`
+- [Clearance](../records/5a/5a312e8dba5f9e95d9103ee19e370e46f00bc90416bd5548b30622471f39e550.json) · `bnbc:2020:p10:chapter:3:clause:3.5.3`
+- [Clearance](../records/2d/2db7384d57295ea6eb2a838d1ac9bd2ed1f648b72f5c254919c91eb31c2a058f.json) · `bnbc:2020:p10:chapter:3:clause:3.7.3`
+- [CLEARANCE FROM POWER LINES](../records/40/406b713026fe6b7dfcb4426b43edafb77ce313a932965e767f8d524c545d75af.json) · `bnbc:2020:p10:chapter:1:clause:1.10`
+- [Combination Signs](../records/6b/6b66c1db1ce8a1e96f733536c036eadf72db0f240ca40f41404d1c1f42b95238.json) · `bnbc:2020:p10:chapter:3:clause:3.8`
+- [Condition for Grant of Permit](../records/df/dfa4da320be3014be362457f6117d3a3fa12785eb4af4ea1d407fbaf1d8a9bd6.json) · `bnbc:2020:p10:chapter:1:clause:1.4.4`
+- [Condition for Grant of Permit (a) · (a) An application for the grant of permit shall be made to the Authority in the](../records/b6/b6371791a61578727bf0fa967234b77e8484db197ccff259e1b762dc616117de.json) · `bnbc:2020:p10:chapter:1:clause:1.4.4:marker:a:pdf-0009-line-0004`
+- [Condition for Grant of Permit (b) · (b) The applicants must possess right over the property, building or premises upon](../records/b7/b763c6ded892378f0d048383fae90dc33fdf149d07c140016fb36edbbc9973de.json) · `bnbc:2020:p10:chapter:1:clause:1.4.4:marker:b:pdf-0009-line-0006`
+- [Condition for Grant of Permit (e) · (e) The permission or the renewal of permission granted by the Authority shall](../records/11/119cc9ac2747e88a2d8c13f8e8c8877784f6a86e20b0fc8ef7223cbbfc593405.json) · `bnbc:2020:p10:chapter:1:clause:1.4.4:marker:e:pdf-0009-line-0014`
+- [Condition for Grant of Permit (f) · (f) The Authority may, in the interest of the public, suspend the license before](../records/b9/b9242dce690f860b6b02b2f074bbbc2414d6dc2cb6d3ddbae1caf623048c9aaf.json) · `bnbc:2020:p10:chapter:1:clause:1.4.4:marker:f:pdf-0009-line-0025`
+- [Condition for Grant of Permit (g) · (g) The licensee shall maintain the sign and the building or structure supporting or](../records/9e/9e6e6c4c39c695d4dcc34e341af4823eaf9d2701cfceb462df0a65d7bb1936d9.json) · `bnbc:2020:p10:chapter:1:clause:1.4.4:marker:g:pdf-0009-line-0027`
+- [Condition for Grant of Permit (h) · (h) The sign shall not, in the opinion of the Authority, mar the aesthetic beauty of](../records/c1/c13bb58ef54967b5748799d265f88c84742dcf0ed3f447d8d36fd273f66cfdee.json) · `bnbc:2020:p10:chapter:1:clause:1.4.4:marker:h:pdf-0009-line-0029`
+- [Condition for Grant of Permit (i) · (i) No sign other than that pertaining to the building concerned shall be allowed to](../records/3b/3bba8a981bcab4dcc372f9bc9e08b6993641f47b6dc216f9aac9eb4ce9f0fc7a.json) · `bnbc:2020:p10:chapter:1:clause:1.4.4:marker:i:pdf-0009-line-0031`
+- [Condition for Grant of Permit (j) · (j) No sign or hoarding shall be allowed to obstruct light and ventilation of](../records/ea/ea462c6e40ec3251d8ba885c34945a229380436dc8f76c5393a0ad07d30e9d5b.json) · `bnbc:2020:p10:chapter:1:clause:1.4.4:marker:j:pdf-0010-line-0002`
+- [Condition for Grant of Permit (k) · (k) No sign shall bear any objectionable, unlawful or obscene display.](../records/b8/b81a136ad545b185b3f2d84a33188bc81476d765333c1ca7acb2f738817b11e3.json) · `bnbc:2020:p10:chapter:1:clause:1.4.4:marker:k:pdf-0010-line-0004`
+- [Condition for Grant of Permit (l) · (l) Any hoarding or sign erected on the highways shall also require the express](../records/67/674ee150d522b3dcced2b6f0deb17568d5665f9080f0f9b671f9308ac5ccca93.json) · `bnbc:2020:p10:chapter:1:clause:1.4.4:marker:l:pdf-0010-line-0005`
+- [Condition for Grant of Permit (m) · (m) In addition, all signs shall at all times conform to the requirements given in this](../records/1f/1fb7e93ef1ac9ae01cab515e704518103c7781803b221f914897d95ef0d7c734.json) · `bnbc:2020:p10:chapter:1:clause:1.4.4:marker:m:pdf-0010-line-0007`
+- [Construction](../records/ff/ff79e7e6d638bafe9f903e39cb1568bb72b0026c6a1dd2b786d8c19c929b3a3f.json) · `bnbc:2020:p10:chapter:2:clause:2.2`
+- [Design](../records/c4/c401e594b9cf3368a7d2bc37923291874e58e74e92cc6427535e0a6c740a6451.json) · `bnbc:2020:p10:chapter:2:clause:2.1`
+- [Design](../records/5f/5f4d8e1bf5eb5fdb994c1a06bf3ae074f3253ee616bf05a7680442ac12072491.json) · `bnbc:2020:p10:chapter:3:clause:3.2.3`
+- [Design](../records/23/23c9c8bd056454b2220591fe0f29384722154a83c9c43093ff9ea43c5ae26c25.json) · `bnbc:2020:p10:chapter:3:clause:3.3.2`
+- [Design](../records/28/28b626fb990c7a94237bcf26f87c40b8ba84aa6fa73013bbc8a3398645ca3b80.json) · `bnbc:2020:p10:chapter:3:clause:3.4.2`
+- [Design](../records/36/363ea40f22cbe1d2be0f420a5355d1bfb94d827e269aae4eadae5d6b3524cee7.json) · `bnbc:2020:p10:chapter:3:clause:3.5.2`

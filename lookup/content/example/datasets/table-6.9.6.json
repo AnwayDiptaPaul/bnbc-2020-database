@@ -1,0 +1,69 @@
+{
+  "label": "Table 6.9.6",
+  "pdf_page": 696,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/14/p0696.webp",
+  "columns": [
+    "requirement",
+    "performance item",
+    "check example",
+    "index example"
+  ],
+  "rows": [
+    [
+      "safety",
+      "structural",
+      "structure and components, stability and deformation",
+      "stress resultant or stress"
+    ],
+    [
+      "safety",
+      "public",
+      "injury to users and third parties",
+      null
+    ],
+    [
+      "serviceability",
+      "live load operation",
+      "soundness and rigidity under usual conditions",
+      "floor flatness or girder deformation"
+    ],
+    [
+      "serviceability",
+      "comfort",
+      "walking vibration",
+      "main girder natural frequency"
+    ],
+    [
+      "restorability",
+      "restoration after hazards",
+      "damage and ease of restoration",
+      "damage response over performance limit"
+    ],
+    [
+      "durability",
+      "fatigue",
+      "variable-action fatigue",
+      "equivalent over allowable stress range"
+    ],
+    [
+      "durability",
+      "corrosion",
+      "rust prevention and protective performance",
+      "corrosion environment, surface finish or coating"
+    ],
+    [
+      "durability",
+      "material deterioration",
+      "concrete deterioration",
+      "water-cement ratio or cover"
+    ],
+    [
+      "durability",
+      "maintainability",
+      "ease of inspection, repair and restoration",
+      null
+    ]
+  ],
+  "verification": "Read the nine complete subrows and preserve dash indices as null."
+}

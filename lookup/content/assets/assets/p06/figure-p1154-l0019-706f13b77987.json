@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    131.3954,
+    289.7817,
+    473.36978,
+    299.7417
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 19,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.D.1:at:pdf-1154-line-0019-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.D.1",
+  "official_reference_id": "bnbc:2020:p06:figure:6.D.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1154,
+  "raw_line_sha256": "68baf42af9847007c729e6ba08eca0053eda152d81ef2f71ec4f5c5e34b79d23",
+  "raw_page": "raw/part-06/page-1154.json",
+  "raw_page_sha256": "86f94d08145585386c69a5783823cb03942b26cdba2062e3fa1dc53d666c4737",
+  "raw_text": "Figure 6.D.1 Dimensions of a tube sample r and terms used to define geometry of",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1154-l0019-706f13b77987.png",
+    "pdf_page": 1154,
+    "pixel_bbox": [
+      394,
+      468,
+      1421,
+      900
+    ],
+    "pixels": [
+      1027,
+      432
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "be91d949dde79ee13cc5fa9ec9b040d89af8d7edac792195cb11fccb8407f2e0",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    131.3954,
+    156.0,
+    473.36978,
+    299.7417
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:D:clause:D.3"
+  ],
+  "text_offset": 0
+}

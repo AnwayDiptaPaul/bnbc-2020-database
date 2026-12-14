@@ -1,0 +1,1 @@
+- [Design Procedure for Strut-and-Tie Model](../../../records/75/7598444ec054a523dde1312e7d64fc77ef96ce5614e5fca23362083a05e25902.json) · PDF 1219

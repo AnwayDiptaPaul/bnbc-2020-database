@@ -1,0 +1,36 @@
+- [2.12.2.4 · Shading co-efficient of glazing](../records/17/1741fb2f28a887d5fdc32c5e2c8e4a9fcc3928543e674ecf25deaf9b2eba8f24.json) · PDF 193
+- [2.12.3 · System Design](../records/8f/8fbb1f413865525879a2a3e2b8fd552f4cb8474fd927af088ac716b71f41fe13.json) · PDF 194
+- [2.12.3.1 · Load variation](../records/8c/8ccade77fd579016514f6b3a644987110d50d18e595f0163b6f51b8005544893.json) · PDF 194
+- [2.12.3.2 · Temperature of cooling media](../records/8e/8ef37c09dd2cecefe9e6844b2c8ef06d3b95ddcd06fa46633284b1197cc1a213.json) · PDF 194
+- [2.12.3.3 · Energy recovery](../records/a2/a2c65b25363bf1bbafbbb3257ae3929209a0d1b9186dc0803a91aff0a73b69ba.json) · PDF 194
+- [2.12.4 · Equipment and Control](../records/72/72b6a2425918c1ca6dfe9f8c3720ef9ebbeee6d0662972f7725b3ca25bfeb1f4.json) · PDF 195
+- [2.12.4.1 · General](../records/8a/8a470fd5236e4944dfb61bd0d3f3f05a3fe82d0697d49e50063d7e5748ba83d8.json) · PDF 195
+- [2.12.4.2 · Cooling with outdoor air](../records/77/777a34831de570653ed2881a67ed494d4952ff7874d718f6378ab8be009bcf36.json) · PDF 195
+- [2.12.4.3 · Mechanical ventilation](../records/f0/f0c121a6bf842818b0167ab9d383aed13b1410b7aeb0a8d3a67b2983a9ee6f1e.json) · PDF 195
+- [2.12.4.4 · Maintenance](../records/66/661df6152747eb3f8e082a12234b9f1c8988eef8c2d70605a1d1cfda291dc33f.json) · PDF 195
+- [2.12.4.5 · Minimum equipment efficiencies](../records/ef/efb2513bea892f22464898d8a939ef8fed8c928a0c67a3f6395ebf0c63b57e92.json) · PDF 195
+- [2.12.4.6 · Controls](../records/f9/f924ccd98e5ca9b8a7723b7d5b8d51797cbcc03d26d9bba5fe2d51d00e8084b1.json) · PDF 197
+- [2.12.5 · System Balancing](../records/83/833ea3c99d4e7649551d408321977bfdc84815d2c574782b76040898ed5a17b4.json) · PDF 198
+- [2.12.5.1 · General](../records/0f/0f8997bad4af74ef881ad00187b63c656dfe94905e027597fb6b72b8645f2a50.json) · PDF 198
+- [2.12.6 · Condensers](../records/f8/f8c3b85849e01c2e9f775f056e3a5221296d32245364ff8e26ff0f2b5234e0f7.json) · PDF 198
+- [2.12.6.1 · Condenser locations](../records/b3/b3d3a53ace81e4bd205116785c7ce26d4fecf42cb02d2e7c5364f3be9d9e9ca2.json) · PDF 198
+- [2.12.6.2 · Treatment water for condensers](../records/4a/4a7c47b79f8eecdf43cd5f77284f0b43d1db9bd2908ac7f3fec004a6bf1ba8a8.json) · PDF 198
+- [2.12.7 · Economizers](../records/6a/6a1f64a01c383d6502ed08bd3e99b83ffea890cc868ca0fb54bd1ec6ba1f90de.json) · PDF 198
+- [2.12.7.1 · Air side economizer: Each individual cooling fan system that has a design](../records/2a/2ac4958be60c1193e688db0ddf032d17cea7553cbf1bab590d28f2b0b5af7cf6.json) · PDF 198
+- [2.12.7.2 · Where required by Sec 2.12.7.1 economizers shall be capable of providing](../records/27/275beae770035ca7aeccb71065e35630b00fa04babb5ae38bb896643857a5e4c.json) · PDF 199
+- [2.12.8 · Variable Flow-Hydronic Systems](../records/95/956b9b818fd196a64f4446da033f1ff9394e7d022e7b0564862350f9ace6212a.json) · PDF 199
+- [2.12.8.1 · Chilled or hot-water systems shall be designed for variable fluid flow and shall](../records/b9/b933ecada8a159417c9b18dea94e1aa05fa436277a115fa37087d987aba81f8e.json) · PDF 199
+- [2.12.8.2 · Water cooled air-conditioning or heat pump units with a circulation pump](../records/28/28a9b31909e21e4a9e42a8300a0a27e1b1efcc11df947c07b3bd4b3439e02cc4.json) · PDF 199
+- [2.12.8.3 · Chilled water or condenser water systems that must comply with either Sec](../records/38/38decbf68b87d9e1671eef584d8fc4b1f15049f14a280ec99a05fa81b2a5a88e.json) · PDF 199
+- [2.12.9 · Variable Air Flow Systems](../records/ee/eebbb77d715dedc2ebc5a00f0d98567ddff00277b510a42d9fec5329517a38f3.json) · PDF 199
+- [2.12.9.1 · Air conditioning air distribution system shall be designed for variable air flow](../records/49/49b8a3e6adc405c4292f02162503b9cac412bba7313079a0ec5414f2ba85ac92.json) · PDF 199
+- [2.12.9.2 · Air handling units that has fan capacity greater than 7.5 kW shall be controlled](../records/a8/a87db5fef4f5ed796025a6cb41af73cf2bffe23c010490893a7b2d7d4a6bc9ff.json) · PDF 199
+- [2.13 · Inspection, Testing and Commissioning](../records/d9/d9ede892632d0cd607d0b23198f73e6dc2335d2cf95a2d5ef7fb58c9772d0448.json) · PDF 200
+- [2.13.1 · Inspection and Testing](../records/9b/9bd2defad1b3e8024b194ba21c45a9b8ad21fb58574ae320756228c245a1ec31.json) · PDF 200
+- [2.13.1.1 · General](../records/39/391aa665feb413baf3b02973e92cf61b74710a9e75ac51dd43f48cb25a551aec.json) · PDF 200
+- [2.13.1.2 · Inspection](../records/74/743a18e906402e2c41e60d4cea7c9ee1fbcc0f54db53c162eb8a3e9a64755f4a.json) · PDF 200
+- [2.13.1.3 · Testing](../records/f7/f7353e459d0420261ce21c139bfba32936dc97308544fc587610c142bb6a8ec9.json) · PDF 200
+- [2.13.2 · Commissioning](../records/eb/ebbe3dc291ec02b4d7d834fe9ef49e2a71167d3569d4d34916e61afab2ca394f.json) · PDF 201
+- [2.14 · Operation and Maintenance](../records/02/0235fc4919d65d23a39f2a2c4bf7e0be44fbd75c79fe21077484924a7256decf.json) · PDF 201
+- [2.14.1 · General](../records/f7/f7c16281aa0700f8242b66d3ee66747dc4cb80fe41e92058d5f27e8abfb0aae5.json) · PDF 201
+- [2.14.2 · Operation](../records/3a/3a56f802c507ffc625792e21968e1097a3a7e92811fbcc5fa2bfe1cbc450bd71.json) · PDF 201

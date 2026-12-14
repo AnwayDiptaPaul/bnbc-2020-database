@@ -1,0 +1,42 @@
+# related-documents
+
+- [ছ ২ · রাসায়নিক · Chemical industry](../records/df/df5d2dfb0a60bbb07d3c8ceb138248061b555a06055bab0cf9c29ca6de86e0f9.json) · `dap:2022-2035:v1:appendix:3.1:class:chha-02`
+- [ছ ৩ · কুটির শিল্প · Cottage industry](../records/03/03dc153d3f6248e0e977d6422ab2c224900691b5dff04152c4c14fb6325aeb06.json) · `dap:2022-2035:v1:appendix:3.1:class:chha-03`
+- [ছ ৪ · খাদ্য প্রস্তুতকরণ · Food processing](../records/a8/a8fec9cdc50825d60fa4c2acf2cf6f1c51db09767d50c60160c1d415318736ab.json) · `dap:2022-2035:v1:appendix:3.1:class:chha-04`
+- [ছ ৫ · তৈরি পোশাক · Ready-made garments](../records/e3/e3b55b086f0c7d9d7ce0b27e541cf3b028a6e8f52ba00144b8d1b5f497e08886.json) · `dap:2022-2035:v1:appendix:3.1:class:chha-05`
+- [ছ ৬ · চামড়া · Leather](../records/43/43c2fd05a3725444ddca6fb80ebe409a0f740e6e97c6903a0b423da0859b0e6d.json) · `dap:2022-2035:v1:appendix:3.1:class:chha-06`
+- [ছ ৭ · ধাতব পণ্য · Metal products](../records/fe/fe7b80a631300b2e8bdc9ef53a3921128bfcf1360618911f62df786aeb1c4cc1.json) · `dap:2022-2035:v1:appendix:3.1:class:chha-07`
+- [ছ ৮ · কাগজ · Paper](../records/cd/cd8f894d49c9d9ce716f81d76d0011318641901cc2b5c0de87a0664931ec4dc2.json) · `dap:2022-2035:v1:appendix:3.1:class:chha-08`
+- [ছ ৯ · ঔষধ প্রস্তুতকারক · Pharmaceutical manufacturing](../records/45/4563683bf5820cd582e3e0995a09711632c851ac126404da1d3be9412e137500.json) · `dap:2022-2035:v1:appendix:3.1:class:chha-09`
+- [জ ১ · ধর্মীয় কেন্দ্র/উপাসনালয় · Places of worship](../records/77/77832b05166f4374ddd34ba8644f37e33f0eb87bd8f308f66aea6a83d636d9b0.json) · `dap:2022-2035:v1:appendix:3.1:class:ja-01`
+- [জ ২ · ইউটিলিটি সেবা · Utility services](../records/f1/f12731b6d8484d49539bafe8dad681cbad4f470ebd399246e56753787f083f46.json) · `dap:2022-2035:v1:appendix:3.1:class:ja-02`
+- [জ ৩ · বর্জ্য ব্যবস্থাপনা · Waste management](../records/6b/6be3969911bebd4aa904945bf968432d84de80ba6499961565bf4d84e36f8a39.json) · `dap:2022-2035:v1:appendix:3.1:class:ja-03`
+- [জ ৪ · সামাজিক সংগঠন · Social organisations](../records/8f/8fbc3a8b13e3d2a63283e1988ac8a008befcdc03196381fdf784ac954912b0ea.json) · `dap:2022-2035:v1:appendix:3.1:class:ja-04`
+- [জ ৫ · জরুরী এবং নিরাপত্তা · Emergency and safety](../records/19/190db80e9c08701da074f720d8a922bc031770a0150b1853026edc26b83a7418.json) · `dap:2022-2035:v1:appendix:3.1:class:ja-05`
+- [জ ৭ · সামাজিক সুবিধা · Social facilities](../records/e0/e0d523b7c81820af1d693a10246944987208513ba5d894482459a6a054f2a7c4.json) · `dap:2022-2035:v1:appendix:3.1:class:ja-07`
+- [জ ৮ · বিবিধ সুযোগ-সুবিধা · Miscellaneous amenities](../records/a3/a3e2eb18daab3644583bdf86c02e946b466ae298fc341bbb8495e0682a3cf35a.json) · `dap:2022-2035:v1:appendix:3.1:class:ja-08`
+- [জিরাবো, আশুলিয়া · DAP affordable housing site 25](../records/64/64ac56ae513ea620db73c4f50061b70ebb1a2d39a70c5d50e686f7a23a47005e.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:25`
+- [জেনেভা ক্যাম্প, আদমজী, নারায়ণগঞ্জ সিটি কর্পোরেশন · DAP affordable housing site 51](../records/2c/2ca309932bb2514537b064f39351462d84c5191484f299d09c903d5ed18a764f.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:51`
+- [ঝ ১ · প্রতিরক্ষা ও নিরাপত্তা · Defence and security](../records/1b/1b9b186f1c0c4670045c269098298f4cc93c929e7495aa9b51bed6b1bf3a0a5f.json) · `dap:2022-2035:v1:appendix:3.1:class:jha-01`
+- [ঝ ২ · সংরক্ষিত আবাসিক সুবিধাদি · Restricted residential facilities](../records/36/36c0291fd3ce1308c89f6108b713511af963ee19d4aeb4ccec2a9cdbbb01c1e9.json) · `dap:2022-2035:v1:appendix:3.1:class:jha-02`
+- [ঝ ৩ · কেপিআই (কি পয়েন্ট ইনস্টলেশন) · Key point installations](../records/54/5493b32f58a1e11633827f42d99886dc901df7a8328c83b6c608de67ee06b173.json) · `dap:2022-2035:v1:appendix:3.1:class:jha-03`
+- [ঞ ১ · পরিবহণ টার্মিনাল · Transport terminals](../records/4d/4de3ca98a119f4d863b713b78dc348e68b28dd6d1efd16934ec8ad278dff16cb.json) · `dap:2022-2035:v1:appendix:3.1:class:nya-01`
+- [ঞ ২ · বিবিধ সুবিধাদি · Miscellaneous transport facilities](../records/8d/8d202cc770ca3c1b3c9226ed49287d537cb24e805a5a307825d303759c6fde54.json) · `dap:2022-2035:v1:appendix:3.1:class:nya-02`
+- [ট ১ · মৎস্য সম্পদ · Fisheries](../records/2a/2a6bc20780cc0c99b62f1b86b6419d219f7926a137a9a008cea411659f625937.json) · `dap:2022-2035:v1:appendix:3.1:class:ta-01`
+- [ট ২ · বৃক্ষগুল্মাদির চাষ · Tree and shrub cultivation](../records/94/94a106292e31c5f16fdca3cfda45cbebf98bffc049349a5c5f995b2fcc27e7c9.json) · `dap:2022-2035:v1:appendix:3.1:class:ta-02`
+- [ট ৩ · অন্যান্য কৃষি · Other agriculture](../records/71/71c39944db0d8b431c66448ad4147a17706a76df39d8f259d5d61b6bef07d98a.json) · `dap:2022-2035:v1:appendix:3.1:class:ta-03`
+- [টঙ্গী শিল্প এলাকা, টঙ্গী · DAP affordable housing site 22](../records/bf/bfc0aaf0bc3016ce55a2a613b598a3f8341b92f9d60645fc01fbd7f49f9ef200.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:22`
+- [টঙ্গী, গাজীপুর · DAP affordable housing site 39](../records/99/997f540a2947700975a7c3d9354e98031278ca605f08d4109faa15cfe93b02d0.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:39`
+- [ট্রানজিটভিত্তিক উন্নয়ন · TOD station influence and land use](../records/aa/aac7789fe0b9324d8677f95507f661131b787f56dfaf8833de229edaf684411e.json) · `dap:2022-2035:v1:pdf:0174:region:016`
+- [ঠ ১ · বিবিধ · Miscellaneous facilities](../records/eb/eb33ab0198787d045c0f468af7418d59eec5583b64c5b2925faba7c91de770a4.json) · `dap:2022-2035:v1:appendix:3.1:class:tha-01`
+- [তলা ও বেসমেন্ট · Floors and basements](../records/61/61d631deea58092f007772f0f0aae3b6ede5458277e5d58121501d5b8943d305.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:53`
+- [তল্লা, চানমারী, নারায়ণগঞ্জ সিটি কর্পোরেশন · DAP affordable housing site 54](../records/fd/fd9a92ea48b34f44599405a66f26c2c9d598e31efce7e6f78c629d4f2a0c4984.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:54`
+- [দক্ষিণ খান, ঢাকা উত্তর সিটি কর্পোরেশন (শহীদ লতিফ রোড এর নিকটে) · DAP affordable housing site 41](../records/23/23d6f978d46e6bbb82f833b78ad8fcaf69bf6a5ce9f92deee52956c5fa551d43.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:41`
+- [দামালকোট, মিরপুর সেকশন-১৪ · DAP affordable housing site 15](../records/07/0711f07fe3dea18ade646f835a1d508c8091aa9d2b0a3d4007f041687944bc56.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:15`
+- [নগর উন্নয়ন কমিটি · Urban Development Committee](../records/cb/cb3741765949b0bba60166afcbec4ffd7f1a3987c67bfe8bb5c980cf7db49053.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:33`
+- [নারায়ণগঞ্জ উপ-অঞ্চল ০২ এর প্রস্তাবিত ভূমি ব্যবহার](../records/99/99b2b294c0dae09770154b095d27315384debf1cb31a4f08505d0ce0aa4a8917.json) · `dap:2022-2035:v2:pages-0393-0400:tables/3`
+- [নারায়ণগঞ্জ উপ-অঞ্চল ০২ এর প্রস্তাবিত রাস্তার নেটওয়ার্ক](../records/63/634df870d7254090c92107a4034a139c5f5908ee66833b73e691b821b848f9b0.json) · `dap:2022-2035:v2:pages-0393-0400:tables/4`
+- [নারায়ণগঞ্জ উপ-অঞ্চল ০৪ এর প্রস্তাবিত ভূমি ব্যবহার](../records/64/6430a17bdd4c9b7225509e561d49388a7d9a5e480e14f74fc7435c6e6416d407.json) · `dap:2022-2035:v2:pages-0401-0408:tables/1`
+- [নারায়ণগঞ্জ উপ-অঞ্চল ০৪ এর প্রস্তাবিত রাস্তার নেটওয়ার্ক](../records/49/4942303493606a0cdce267ee81dbd38758374a9c13e4891cba4fde08cb0b4031.json) · `dap:2022-2035:v2:pages-0401-0408:tables/2`
+- [নারায়ণগঞ্জ উপ-অঞ্চল ০৪ এর বিদ্যমান এবং চাহিদা অনুযায়ী বাড়তি প্রয়োজনীয় নাগরিক সুবিধাদি](../records/9c/9c3fffcdeb6c5f36a4533f5e87aa0c1b3000641cc62c95a09795d43b1780b9da.json) · `dap:2022-2035:v2:pages-0401-0408:tables/0`
+- [নারায়ণগঞ্জ উপ-অঞ্চল ০৪ এর বিদ্যমান এবং ২০২৫ সাল পর্যন্ত সম্ভাব্য জনসংখ্যা](../records/1e/1e8a9bb722836b392053336d42e610c281fbec32ffa6ae303140ecdad0d921f0.json) · `dap:2022-2035:v2:pages-0393-0400:tables/5`

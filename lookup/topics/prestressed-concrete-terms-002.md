@@ -1,0 +1,42 @@
+# prestressed-concrete-terms
+
+- [DYNAMIC APPROACH](../records/af/af8c1459b93f770688455a5e236885576ab0b30ce6c00553347b079132b8961c.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:dynamic-approach:pdf-0662-line-0002`
+- [DYNAMIC RESPONSE FACTOR](../records/f7/f73b10d05365f8e4b1008dee65e41aa28428f61dbabe2ce410af85ee447d86d2.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:dynamic-response-factor:pdf-0662-line-0006`
+- [EARLY AGE STATE](../records/4b/4bd304befb23543e7e3ba66a9690beb84cf3880aad6815d14cdd7a022bc42ed8.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:early-age-state:pdf-0662-line-0009`
+- [EFFECTIVE PRESTRESS](../records/d2/d27ba9a6d5fb87c0c370543a416f4588c0eb3c7dda6bb806a01257038ef3bbc5.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:effective-prestress:pdf-0662-line-0012`
+- [ENVIRONMENTAL ACTIONS](../records/fa/fa8177c81638b13f9478a9b2266820092d5a4e91ed3a8276e776053f61121482.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:environmental-actions:pdf-0662-line-0015`
+- [FATIGUE LOADS](../records/01/01b6ea3813c0713552aa23613967357aa19a937a0e43031431110dda9696e5ff.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:fatigue-loads:pdf-0662-line-0020`
+- [FINAL PRESTRESS](../records/c5/c51f2c19ea6f0b0e0b943d7654d5cffb0adcd0791f5d77939223dbe4ac5357bf.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:final-prestress:pdf-0662-line-0022`
+- [FINAL TENSION](../records/45/459b8115c1265c4e177ec1708a45d6e75d09e503d71bb5df4b4e3b766c911a57.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:final-tension:pdf-0662-line-0024`
+- [FORMWORK](../records/2b/2b0f947342eecf03fa96dc0835ea3ca767e38500e22ba7079097bb09b6950a76.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:formwork:pdf-0662-line-0026`
+- [FUNCTION](../records/a3/a385e8cfb57cd34ae2734f3f6d54ba746fa6822e49a268e9fd4cdd37bfdbcf0a.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:function:pdf-0662-line-0029`
+- [GENERAL ZONE](../records/46/464d760a1583b58a4128804c0c031ca9cd458c6605cca7aedff5582cebad0241.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:general-zone:pdf-0662-line-0030`
+- [GROUT](../records/27/27d0a869941ea057829f7ace44bebc2e77bee0bd929d63cf516319bc0cbc3181.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:grout:pdf-0662-line-0035`
+- [INITIAL PRESTRESS](../records/e2/e221282bea21b94ac08448717df6c09cc3f1c8519db405711f553d2ea0c7afdb.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:initial-prestress:pdf-0662-line-0037`
+- [INITIAL TENSION](../records/22/22a0d79b1b56f3b242c643862db21f643992317bb2a3d4aeabe095bf9f8c1ab6.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:initial-tension:pdf-0662-line-0039`
+- [JACKING FORCE](../records/43/433010124b3043f4cfb6748f97a8fafb7dc52a71868b6e070c8c50db8402337c.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:jacking-force:pdf-0663-line-0002`
+- [LIMIT STATE](../records/42/42c96cd77918cdfff9c32a4f22cd98d565497099b4edd074bb663db5f8a96082.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:limit-state:pdf-0663-line-0004`
+- [LIMITS OF DISPLACEMENT](../records/17/17a8f5161001f721377f58dea98c4a967d84ebd7275d4532ecc4b3ce88474997.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:limits-of-displacement:pdf-0663-line-0007`
+- [LOCAL ZONE](../records/f8/f8f55cdc798a5c638a544786931d7535c5c883619e8b29b1a226ce56f39ecc3a.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:local-zone:pdf-0663-line-0015`
+- [LONG-TERM PERFORMANCE INDEX](../records/b9/b9db11244461abde27392856441ae7268dd421bb594fd738196b4ba7ac1656ea.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:long-term-performance-index:pdf-0663-line-0011`
+- [MAINTENANCE](../records/bc/bc6f191c4bd39385ddebd1294780b532b738268f61f9dc32666d04d3f84803fd.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:maintenance:pdf-0663-line-0019`
+- [MECHANICAL FORCES](../records/fc/fc54b38916ac9c74fa1190ae3213a25838a4f1a3bb494b624f8fa5a33a605dc5.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:mechanical-forces:pdf-0663-line-0022`
+- [MODEL](../records/05/054a89d3c4fb1822b12acef12f7624cb66a4e1e1012c19fc930fd5ee0c37bd34.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:model:pdf-0663-line-0024`
+- [MONITORING](../records/9f/9fa1f7c0cefe5d9deea532f7b693eab3d91997b4000ba60c63a154f6d6405169.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:monitoring:pdf-0663-line-0027`
+- [NOMINAL STRENGTH OF MATERIAL](../records/2c/2c6233ba362f713add9599db782bf17610cdef40376e3af89dbf3f2beb803174.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:nominal-strength-of-material:pdf-0663-line-0030`
+- [NORMAL CONCRETE](../records/aa/aa5cbaee06e3e579c935aed2262aacb7f5af9001bb1eba21b269e8d570f5b344.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:normal-concrete:pdf-0663-line-0033`
+- [OVERALL PERFORMANCE INDEX](../records/80/803ec60327239c1acff4517c38eafa75f7c8326fd1696bdb9730a6fd12ed4cf4.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:overall-performance-index:pdf-0664-line-0002`
+- [PARTIAL PERFORMANCE INDEX](../records/97/97b85d8ba561c7196f640e52ce18b3252018211d3b43f33edcdf0a7cd84261d8.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:partial-performance-index:pdf-0664-line-0006`
+- [PARTIAL SAFETY FACTOR FOR MATERIAL](../records/a2/a28f7aa77cdb29b46d937baf1229d2433b60a7d7731d439a2bbad430cdb82afb.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:partial-safety-factor-for-material:pdf-0664-line-0010`
+- [PERFORMANCE](../records/e1/e17edb7e3d2d349285266ec1ae34812ef2f7e9a98a8b084009ab95ddc906f618.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:performance:pdf-0664-line-0014`
+- [PERFORMANCE INDEX](../records/b9/b961a164c42aa211aadf1fd3ea8a49530fb659040603a4b2f5d15d3273bbcd46.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:performance-index:pdf-0664-line-0016`
+- [PERMANENT ACTIONS](../records/22/22d6d6a52bee3f3a2de1842a739ea5ba96ca66cbe256a1593591e4f7c603a690.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:permanent-actions:pdf-0664-line-0019`
+- [PLASTIC SHRINKAGE](../records/51/5191298518fe3865ef9c1217a78aef78a37a5dd6fd330e8a9ef1ad4b3c771e9b.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:plastic-shrinkage:pdf-0664-line-0021`
+- [PLASTIC STATE](../records/d7/d79c2efaec23938ede9f7aecec96c09e3271abc218ec10b25dfbcf5104587fb9.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:plastic-state:pdf-0664-line-0024`
+- [POST-TENSIONING](../records/83/83a130c5903dc401b8b22dd38f5571ff7b72ef0da8c0d5836b3570cde8b2d009.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:post-tensioning:pdf-0664-line-0026`
+- [PRESTRESSED CONCRETE](../records/ae/ae0c1b44083e0c10ab1a5ee450ff15aeee74d41463f036d2d7eb3c18ec908430.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:prestressed-concrete:pdf-0664-line-0028`
+- [PRETENSIONING](../records/9d/9d9d9db540b3db830ec5c91f28c162a7c75bf94bd7e2af6487c8ea81055bab03.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:pretensioning:pdf-0664-line-0031`
+- [RELIABILITY](../records/f2/f2d8ed66466dd86efc3b8ad34d81da7e9ab96ffbf45c6f09f04999f35e24685b.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:reliability:pdf-0664-line-0035`
+- [REMAINING SERVICE LIFE](../records/58/5853998f42f214815151339b4a3d3b403c53f0726538761ab234a6c12b269c9f.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:remaining-service-life:pdf-0664-line-0038`
+- [REMEDIAL ACTION](../records/d7/d73fc020877db5ac5fcb6d968f92010c54f8e97e1131444236329630264ac9ab.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:remedial-action:pdf-0665-line-0002`
+- [REPAIR](../records/85/85fe3c20a8da298d32e2c1bca384b86f3b8261d60c2f4142fe1974230b2d10de.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:repair:pdf-0665-line-0007`

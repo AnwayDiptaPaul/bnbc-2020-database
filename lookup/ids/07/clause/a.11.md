@@ -1,0 +1,1 @@
+- [If the equipment is ventilated then it should be ensured that the airflow is smo](../../../records/5a/5a4a36b1f28e112d7d0c0159e1d83f7982fa0a01835d0f1c995e4ca7a6434aef.json) · PDF 118

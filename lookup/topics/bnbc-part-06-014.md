@@ -1,0 +1,42 @@
+# bnbc-part-06
+
+- [Appendix A · Sec 8.3.4.2(a)](../records/fa/fa016b336a10fa6e389d2359e59074fa97ef272eafd17045c9923fd5ad59a347.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1142-row004`
+- [Appendix A · Sec 8.3.6.2(a)](../records/68/68337a3b5f7779919cd492b8012f6b76c20affae578e1350adb14dc0da7ca309.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1142-row006`
+- [Appendix A · Sec 8.3.6.2(b)](../records/70/70f2e3a2857c1a29ac8ad00acc4b5c24f2a074f0c33d84e74282e38161bf108d.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1142-row007`
+- [Appendix A · Sec 8.3.6.7 (b)](../records/72/720ea4ed123847cf1d69202c86f9d639812cb98965851e89d4c14f9ea1796385.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1142-row009`
+- [Appendix A · Sec 8.3.8.3(f)](../records/c4/c4dd090462386fc946b46607c7eeb409edae095a70264710efd3137d6ba1fac5.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1143-row001`
+- [Appendix A · Sec 8.3.8.3(g)](../records/15/153f6e4ffaed3d56ff50324c2ce040046d6e4f60173ebc08a073207a71399990.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1143-row002`
+- [Appendix A · Sec 6.1.8.1](../records/b1/b1f6259dd132c0c16ad3e760f7af596c156740c91d560c1cf527a3cdb57eecfa.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1138-row007`
+- [Appendix A · Sec 6.1.9.1](../records/bd/bd0a5f4b9647d4039547f79a095d4db7cb8b82c2550d473c21d292ce143ca89d.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1138-row008`
+- [Appendix A · Sec 6.4.1.2](../records/72/721131f2dcf2498c61cca87d1be1a28a4ea6a95f7ae4fc1011208644bb0ffd5a.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1138-row009`
+- [Appendix A · Sec 6.4.5.5](../records/65/65ed9c249d3c6fd79cc7e2c10d245ecea5079b5f64c6facd3028e053717c971c.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1139-row008`
+- [Appendix A · Sec 6.4.6.3](../records/e7/e78ef413b791f17d221d2da9e7a1270f131544eb7870d38d4786a3fec0cce522.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1139-row009`
+- [Appendix A · Sec 6.4.8.3](../records/13/137dbb9da495a540fd09144680cd5915077294361fa30d9de80bf207f3e246b2.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1140-row001`
+- [Appendix A · Sec 6.4.8.5](../records/30/309416c1df24fc834bdd8fb7bffdf8da9e369d24dc19930877cee0896eb32c85.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1140-row002`
+- [Appendix A · Sec 8.2.2](../records/83/83834adc34f18073505b14e4ad2caa41026a052aa4f96b76d8b8f043fadfc922.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1141-row003`
+- [Appendix A · Sec 8.2.3.2](../records/bb/bba44472e79bd27663dff0222c9a03304e1e8dddd1d5ebd855debc1c6d6147d0.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1141-row004`
+- [Appendix A · Sec 8.2.4.2](../records/38/38855ef7c546ef4b850e34d3938b56a3495926e2e4c15bad716690dbaeba7ac9.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1141-row005`
+- [Appendix A · Sec 8.2.6.2](../records/ae/ae4b242bb0347c21943ce3865772d4f1393b01d66d235783b2a2fc0dbb4f0058.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1141-row006`
+- [Appendix A · Sec 8.3.5.4 & Figure 6.8.8](../records/0c/0c3f7329fc3f894a9a15d733f006d812c52067bc419b0bf8721b3d396d181ab7.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1142-row005`
+- [Appendix A · Sec 8.3.6.6](../records/cb/cbb08344458c12e339ec0b414e28c1b5fc178dcb001ea223fa405108a11fb311.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1142-row008`
+- [Appendix A · Sec 8.3.7.3](../records/31/315b3bf352000acaf7758fcbade0b002254cc36098e1be637cc353abaac42820.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1142-row010`
+- [Appendix A · Table 6.6.1](../records/ea/eae37d014d2eb16c3ee27c32c9951a016fa72bf8d010be284f814e40e5fcabfc.json) · `bnbc:2020:p06:appendix:A:source-row:p06-page1143-row004`
+- [Area of shear reinforcement shall not be less than 0.0015 , and s shall](../records/9c/9ce9e43ad9ace08fdf709903b352ff292b5d3d0d07a6dc2bd6aea202a00b3d76.json) · `bnbc:2020:p06:appendix:J:clause:J.8.4.9`
+- [At any cross section, plane sections before bending remain plane after bending;](../records/4b/4b2bddf57aeb91431c166a5a18e394083b785ff15caa0bf8a125024d490dd623.json) · `bnbc:2020:p06:appendix:J:clause:J.1.3.1`
+- [At any section of a beam or one-way slab, except as provided in Sec J.2.8.2 and](../records/05/05b8edd1cfbd8fdf1d6816f9c5917fe3d7b4783a835a519feb37828bbaef585f.json) · `bnbc:2020:p06:appendix:J:clause:J.2.8.1`
+- [At nodal zones anchoring one tie, the tie force shall be developed at the point](../records/13/13a09f8df5b3cefa861e5e114ea13c1b4c73aa8abb6a96000e5a650065b61f56.json) · `bnbc:2020:p06:appendix:I:clause:I.4.3.2`
+- [At nodal zones anchoring two or more ties, the tie force in each direction shall](../records/ba/bab87918dffab5b7a2e609eb51e318a8dd8746723959eb09949defbd5c53cea7.json) · `bnbc:2020:p06:appendix:I:clause:I.4.3.3`
+- [Auger Boring](../records/07/07907cd49c7208c23dbc9895c3431754d1fafab09facc00c75af43d63b6d4bc5.json) · `bnbc:2020:p06:appendix:D:clause:D.1.2`
+- [Authority for Prequalification](../records/e8/e8ce7257517d8c5351080b9d22a7ecc89191d6719fc7628ec647950def916ba0.json) · `bnbc:2020:p06:appendix:N:clause:N.2.2`
+- [Basic Considerations](../records/ad/adc26ca402bc94872616d2a0deb77452a21ab0233a21e52fae7aee36ad4b873d.json) · `bnbc:2020:p06:chapter:1:clause:1.2`
+- [Basic design consideration](../records/c9/c93ab701e83d245a9aaa13add8837dab3d93c63e97782f578bbbbc9d0270ee14.json) · `bnbc:2020:p06:chapter:1:clause:1.5.4.1`
+- [Basic Structural Systems](../records/5f/5f8c86f246be61d9d29fc4aa86cc2d3ffce809a375024affb1ff7f2ab457f184.json) · `bnbc:2020:p06:chapter:1:clause:1.3.2`
+- [Basis for Prequalification](../records/eb/eb86bc53d03e15cf1297432b043dfd39c141c60c396fc0a82c8890bd4bd700a2.json) · `bnbc:2020:p06:appendix:N:clause:N.2.1`
+- [Beams and One-Way Slabs](../records/2e/2eee266a1c42c26b4d23aefb6c3f897a8750cfb35028c1f7c2e61b9108ce9ae9.json) · `bnbc:2020:p06:appendix:J:clause:J.2`
+- [Beams and one-way slabs shall be designed to have adequate stiffness to limit](../records/2e/2e9e5e0d36777a7975851be613885dd4f884b029d8e119077e651d11ba98f8e2.json) · `bnbc:2020:p06:appendix:J:clause:J.2.10.1`
+- [Bearing wall system](../records/3c/3c758f3a4df09a9bbb1ff26d3ea1a1a5025353267a261c0954d74e8707fa640e.json) · `bnbc:2020:p06:chapter:1:clause:1.3.2.1`
+- [Bolts](../records/0c/0c5c40f3cd717d28b6864bbedc4bb6a53f787339470038b5a193e0b17be89f5f.json) · `bnbc:2020:p06:appendix:Q:clause:Q.5.7`
+- [Bottom Flange Welding Sequence](../records/f3/f3dfec51a8e082da38368ede2b710ad5c23d3f0ab2a2826238920bc109c64859.json) · `bnbc:2020:p06:appendix:S:clause:S.6.6`
+- [Boundary members](../records/b5/b59cce80f4954906bb324810d74c88eb9f7a6bc7983f2b37a651fba73b940144.json) · `bnbc:2020:p06:chapter:1:clause:1.7.3.7`
+- [Brace Test Specimen](../records/69/691f5685b4c6f186b3a899bd5eafad3986ded06c187288c7f10d0308b23c1346.json) · `bnbc:2020:p06:appendix:R:clause:R.5`
+- [Building and Structure Occupancy Categories](../records/8f/8f4bd332af15ac412b3b0f3c90a650103a4998ffea9927655de532d97cec48bb.json) · `bnbc:2020:p06:chapter:1:clause:1.2.3`

@@ -1,0 +1,1784 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3833\n= effective length factor in the plane of bending, calculated based on a sideway\nb<u(cid:21)ckling analysis\n= first-order interstory drift due to lateral forces, mm. Where varies over the\npΔl.an area of the structure, shall be the average drift weighteΔd .in proportion to\nvertical load or, alternativelyΔ,. the maximum drift.\n= story shear produced by the lateral forces used to compute , N\n∑2 Δ.\n10.3.2.2 Design requirements\nThese requirements apply to all types of braced, moment, and combined framing systems.\nWhere the ratio of second-order drift to first-order drift is equal to or less than 1.5, the\nrequired strengths of members, connections and other elements shall be determined by one\nof the methods specified in Sections 10.3.2.2.1 or 10.3.2.2.2, or by the Direct Analysis\nMethod of Sec 10.14. Where the ratio of second-order drift to first-order drift is greater\nthan 1.5, the required strengths shall be determined by the Direct Analysis Method of Sec\n10.14.\nFor the methods specified in Sections 10.3.2.2.1 or 10.3.2.2.2:\nAnalyses shall be conducted according to the design and loading requirements specified in\neither Section 10.2.3.3 (LRFD) or Section 10.2.3.4 (ASD).\nThe structure shall be analyzed using the nominal geometry and the nominal elastic\nstiffness for all elements.\n10.3.2.2.1 Design by second-order analysis\nWhere required strengths are determined by a second-order analysis:\n(a) The provisions of Sec10.3.2.1 shall be satisfied.\n(b) For design by ASD, analyses shall be carried out under 1.6 times the ASD load\ncombinations and the results shall be divided by 1.6 to obtain the required\nstrengths.\n(c) All gravity-only load combinations shall include a minimum lateral load applied\nat each level of the structure of 0.002Y, where Y is the design gravity load applied\ni i\nat level i. This minimum lateral load shall be considered independently in two\northogonal directions.\n(d) Where the ratio of second-order drift to first-order drift is less than or equal to 1.1,\nmembers are permitted to be designed using K = 1.0. Otherwise, columns and\nbeam-columns in moment frames shall be designed using a K factor or column\nbuckling stress, F, determined from a sidesway buckling analysis of the structure.\ne\nStiffness reduction adjustment due to column inelasticity is permitted in the\ndetermination of the K factor. For braced frames,K for compression members shall\nbe taken as 1.0, unless structural analysis indicates a smaller value may be used.\nBNBC 2020 Part VI Chapter 10",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.89213,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.89213,
+            83.8923
+          ],
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213833"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3833"
+    },
+    {
+      "bbox": [
+        161.99937,
+        98.0214,
+        486.09599,
+        107.9814
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99937,
+            98.0214,
+            486.09599,
+            107.9814
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=effectivelengthfactorintheplaneofbending,calculatedbasedonasideway"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "= effective length factor in the plane of bending, calculated based on a sideway"
+    },
+    {
+      "bbox": [
+        143.99564,
+        109.4304,
+        213.63834,
+        119.9904
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99564,
+            109.5414,
+            148.96618,
+            119.5014
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "b"
+        },
+        {
+          "bbox": [
+            143.99964,
+            109.4304,
+            151.35651,
+            119.9904
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "<"
+        },
+        {
+          "bbox": [
+            149.04104,
+            109.5414,
+            154.01158,
+            119.5014
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "u"
+        },
+        {
+          "bbox": [
+            150.4793,
+            110.5704,
+            154.84822,
+            118.1304
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)"
+        },
+        {
+          "bbox": [
+            153.96167,
+            109.5414,
+            213.63834,
+            119.5017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "cklinganalysis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 16,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "b<u(cid:21)ckling analysis"
+    },
+    {
+      "bbox": [
+        162.0008,
+        127.7817,
+        485.86364,
+        137.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.0008,
+            127.7817,
+            485.86364,
+            137.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=first-orderinterstorydriftduetolateralforces,mm.Wherevariesoverthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "= first-order interstory drift due to lateral forces, mm. Where varies over the"
+    },
+    {
+      "bbox": [
+        143.98839,
+        139.1907,
+        485.96571,
+        150.1017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.98839,
+            140.1417,
+            148.95893,
+            150.1017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            144.00037,
+            139.1907,
+            150.28217,
+            149.7507
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "Δ"
+        },
+        {
+          "bbox": [
+            149.0325,
+            140.1417,
+            151.79612,
+            150.1017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "l"
+        },
+        {
+          "bbox": [
+            150.24049,
+            140.3307,
+            155.90727,
+            147.8907
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "."
+        },
+        {
+          "bbox": [
+            151.79612,
+            140.1417,
+            411.35247,
+            150.1017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "anareaofthestructure,shallbetheaveragedriftweighte"
+        },
+        {
+          "bbox": [
+            411.12088,
+            139.1907,
+            417.40268,
+            149.7507
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "Δ"
+        },
+        {
+          "bbox": [
+            411.37932,
+            140.1417,
+            416.34986,
+            150.1017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "d"
+        },
+        {
+          "bbox": [
+            417.361,
+            140.3307,
+            423.02777,
+            147.8907
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "."
+        },
+        {
+          "bbox": [
+            420.37899,
+            140.1417,
+            485.96571,
+            150.1017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "inproportionto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 67,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "pΔl.an area of the structure, shall be the average drift weighteΔd .in proportion to"
+    },
+    {
+      "bbox": [
+        143.99706,
+        151.5507,
+        341.88416,
+        162.1107
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99706,
+            151.6617,
+            259.51995,
+            161.6217
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "verticalloador,alternatively"
+        },
+        {
+          "bbox": [
+            255.24029,
+            151.5507,
+            261.52209,
+            162.1107
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "Δ"
+        },
+        {
+          "bbox": [
+            259.34957,
+            151.6617,
+            261.83484,
+            161.6217
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": ","
+        },
+        {
+          "bbox": [
+            261.48041,
+            152.6907,
+            267.14719,
+            160.2507
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "."
+        },
+        {
+          "bbox": [
+            264.50975,
+            151.6617,
+            341.88416,
+            161.6217
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "themaximumdrift."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 45,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "vertical load or, alternativelyΔ,. the maximum drift."
+    },
+    {
+      "bbox": [
+        161.16075,
+        169.9017,
+        427.05361,
+        179.8617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.16075,
+            169.9017,
+            427.05361,
+            179.8617
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=storyshearproducedbythelateralforcesusedtocompute,N"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 52,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "= story shear produced by the lateral forces used to compute , N"
+    },
+    {
+      "bbox": [
+        144.00041,
+        180.9507,
+        414.26749,
+        191.8707
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00041,
+            180.9507,
+            408.6424,
+            191.8707
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "∑2Δ"
+        },
+        {
+          "bbox": [
+            408.60072,
+            182.4507,
+            414.26749,
+            190.0107
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 3,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "∑2 Δ."
+    },
+    {
+      "bbox": [
+        125.99269,
+        193.29318,
+        253.95393,
+        203.6217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99269,
+            193.29318,
+            158.75298,
+            203.25318
+          ],
+          "font": "MVZVLT+Calibri",
+          "size": 9.96,
+          "text": "10.3.2.2"
+        },
+        {
+          "bbox": [
+            170.99303,
+            193.6616,
+            253.95393,
+            203.6217
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Designrequirements"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "MVZVLT+Calibri",
+          "size": 9.96
+        },
+        {
+          "characters": 18,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "10.3.2.2 Design requirements"
+    },
+    {
+      "bbox": [
+        125.99166,
+        211.0616,
+        485.87225,
+        221.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99166,
+            211.0616,
+            485.87225,
+            221.0216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Theserequirementsapplytoalltypesofbraced,moment,andcombinedframingsystems."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "These requirements apply to all types of braced, moment, and combined framing systems."
+    },
+    {
+      "bbox": [
+        125.99166,
+        222.5816,
+        486.02554,
+        232.5416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99166,
+            222.5816,
+            486.02554,
+            232.5416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Wheretheratioofsecond-orderdrifttofirst-orderdriftisequaltoorlessthan1.5,the"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "Where the ratio of second-order drift to first-order drift is equal to or less than 1.5, the"
+    },
+    {
+      "bbox": [
+        125.99166,
+        234.1016,
+        486.0108,
+        244.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99166,
+            234.1016,
+            486.0108,
+            244.0616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "requiredstrengthsofmembers,connectionsandotherelementsshallbedeterminedbyone"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "required strengths of members, connections and other elements shall be determined by one"
+    },
+    {
+      "bbox": [
+        125.99166,
+        245.6216,
+        486.06108,
+        255.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99166,
+            245.6216,
+            486.06108,
+            255.5816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ofthemethodsspecifiedinSections10.3.2.2.1or10.3.2.2.2,orbytheDirectAnalysis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "of the methods specified in Sections 10.3.2.2.1 or 10.3.2.2.2, or by the Direct Analysis"
+    },
+    {
+      "bbox": [
+        125.99166,
+        257.1416,
+        486.11461,
+        267.1016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99166,
+            257.1416,
+            486.11461,
+            267.1016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "MethodofSec10.14.Wheretheratioofsecond-orderdrifttofirst-orderdriftisgreater"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "Method of Sec 10.14. Where the ratio of second-order drift to first-order drift is greater"
+    },
+    {
+      "bbox": [
+        125.99166,
+        268.5416,
+        485.89426,
+        278.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99166,
+            268.5416,
+            485.89426,
+            278.5016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "than1.5,therequiredstrengthsshallbedeterminedbytheDirectAnalysisMethodofSec"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "than 1.5, the required strengths shall be determined by the Direct Analysis Method of Sec"
+    },
+    {
+      "bbox": [
+        125.99166,
+        280.0616,
+        151.03748,
+        290.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99166,
+            280.0616,
+            151.03748,
+            290.0216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "10.14."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "10.14."
+    },
+    {
+      "bbox": [
+        125.99166,
+        297.5816,
+        374.90305,
+        307.5416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99166,
+            297.5816,
+            374.90305,
+            307.5416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ForthemethodsspecifiedinSections10.3.2.2.1or10.3.2.2.2:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 55,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "For the methods specified in Sections 10.3.2.2.1 or 10.3.2.2.2:"
+    },
+    {
+      "bbox": [
+        125.99166,
+        315.1016,
+        486.09865,
+        325.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99166,
+            315.1016,
+            486.09865,
+            325.0616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Analysesshallbeconductedaccordingtothedesignandloadingrequirementsspecifiedin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "Analyses shall be conducted according to the design and loading requirements specified in"
+    },
+    {
+      "bbox": [
+        125.99166,
+        326.6216,
+        360.9449,
+        336.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99166,
+            326.6216,
+            360.9449,
+            336.5816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "eitherSection10.2.3.3(LRFD)orSection10.2.3.4(ASD)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 50,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "either Section 10.2.3.3 (LRFD) or Section 10.2.3.4 (ASD)."
+    },
+    {
+      "bbox": [
+        125.99166,
+        344.1416,
+        486.01213,
+        354.1016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99166,
+            344.1416,
+            486.01213,
+            354.1016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Thestructureshallbeanalyzedusingthenominalgeometryandthenominalelastic"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "The structure shall be analyzed using the nominal geometry and the nominal elastic"
+    },
+    {
+      "bbox": [
+        125.99166,
+        355.5416,
+        226.42083,
+        365.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99166,
+            355.5416,
+            226.42083,
+            365.5016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "stiffnessforallelements."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "stiffness for all elements."
+    },
+    {
+      "bbox": [
+        125.99166,
+        372.8216,
+        305.67094,
+        382.7816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99166,
+            372.8216,
+            305.67094,
+            382.7816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "10.3.2.2.1Designbysecond-orderanalysis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "10.3.2.2.1 Design by second-order analysis"
+    },
+    {
+      "bbox": [
+        125.99166,
+        389.8616,
+        401.34916,
+        399.8216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99166,
+            389.8616,
+            398.08421,
+            399.8216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Whererequiredstrengthsaredeterminedbyasecond-orderanalysis"
+        },
+        {
+          "bbox": [
+            398.03878,
+            389.8616,
+            401.34916,
+            399.8216
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": ":"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "Where required strengths are determined by a second-order analysis:"
+    },
+    {
+      "bbox": [
+        143.99239,
+        406.9016,
+        353.62387,
+        416.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99239,
+            406.9016,
+            353.62387,
+            416.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(a)TheprovisionsofSec10.3.2.1shallbesatisfied."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 46,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "(a) The provisions of Sec10.3.2.1 shall be satisfied."
+    },
+    {
+      "bbox": [
+        143.99139,
+        423.8216,
+        485.93459,
+        433.7816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99139,
+            423.8216,
+            444.11114,
+            433.7816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(b)FordesignbyASD,analysesshallbecarriedoutunder1.6timesthe"
+        },
+        {
+          "bbox": [
+            447.23513,
+            423.8216,
+            465.57291,
+            433.7816
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "ASD"
+        },
+        {
+          "bbox": [
+            468.72023,
+            423.8216,
+            485.93459,
+            433.7816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "load"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 3,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "(b) For design by ASD, analyses shall be carried out under 1.6 times the ASD load"
+    },
+    {
+      "bbox": [
+        161.99213,
+        434.8616,
+        485.98141,
+        444.8216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99213,
+            434.8616,
+            485.98141,
+            444.8216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "combinationsandtheresultsshallbedividedby1.6toobtaintherequired"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "combinations and the results shall be divided by 1.6 to obtain the required"
+    },
+    {
+      "bbox": [
+        161.99213,
+        445.9016,
+        200.48551,
+        455.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99213,
+            445.9016,
+            200.48551,
+            455.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "strengths."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "strengths."
+    },
+    {
+      "bbox": [
+        143.99139,
+        465.2216,
+        485.98517,
+        475.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99139,
+            465.2216,
+            485.98517,
+            475.1816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(c)Allgravity-onlyloadcombinationsshallincludeaminimumlateralloadapplied"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "(c) All gravity-only load combinations shall include a minimum lateral load applied"
+    },
+    {
+      "bbox": [
+        161.99113,
+        479.2616,
+        486.07536,
+        489.2216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99113,
+            479.2616,
+            308.21991,
+            489.2216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ateachlevelofthestructureof0.002"
+        },
+        {
+          "bbox": [
+            308.27566,
+            479.2616,
+            313.8029,
+            489.2216
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "Y"
+        },
+        {
+          "bbox": [
+            315.59972,
+            479.2616,
+            344.4943,
+            489.2216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": ",where"
+        },
+        {
+          "bbox": [
+            346.68055,
+            479.2616,
+            352.20779,
+            489.2216
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "Y"
+        },
+        {
+          "bbox": [
+            355.43987,
+            479.2616,
+            486.07536,
+            489.2216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "isthedesigngravityloadapplied"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 2,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "at each level of the structure of 0.002Y, where Y is the design gravity load applied"
+    },
+    {
+      "bbox": [
+        313.80014,
+        482.9534,
+        353.99806,
+        489.4334
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            313.80014,
+            482.9534,
+            353.99806,
+            489.4334
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "ii"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "i i"
+    },
+    {
+      "bbox": [
+        161.99412,
+        493.3015,
+        485.84638,
+        503.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99412,
+            493.3016,
+            192.00685,
+            503.2616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "atlevel"
+        },
+        {
+          "bbox": [
+            195.59516,
+            493.3016,
+            198.35878,
+            503.2616
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "i"
+        },
+        {
+          "bbox": [
+            198.3589,
+            493.3015,
+            485.84638,
+            503.2616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": ".Thisminimumlateralloadshallbeconsideredindependentlyintwo"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "at level i. This minimum lateral load shall be considered independently in two"
+    },
+    {
+      "bbox": [
+        161.99415,
+        507.2215,
+        249.69943,
+        517.1815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99415,
+            507.2215,
+            249.69943,
+            517.1815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "orthogonaldirections."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "orthogonal directions."
+    },
+    {
+      "bbox": [
+        143.99341,
+        525.1015,
+        486.14134,
+        535.0615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99341,
+            525.1015,
+            486.14134,
+            535.0615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(d)Wheretheratioofsecond-orderdrifttofirst-orderdriftislessthanorequalto1.1,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "(d) Where the ratio of second-order drift to first-order drift is less than or equal to 1.1,"
+    },
+    {
+      "bbox": [
+        161.99415,
+        536.6215,
+        485.82133,
+        546.5815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99415,
+            536.6215,
+            345.18749,
+            546.5815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "membersarepermittedtobedesignedusing"
+        },
+        {
+          "bbox": [
+            348.7147,
+            536.6215,
+            355.3454,
+            546.5815
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            358.92027,
+            536.6215,
+            485.82133,
+            546.5815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=1.0.Otherwise,columnsand"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "members are permitted to be designed using K = 1.0. Otherwise, columns and"
+    },
+    {
+      "bbox": [
+        161.99015,
+        548.1415,
+        486.06176,
+        558.1015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99015,
+            548.1415,
+            404.62636,
+            558.1015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "beam-columnsinmomentframesshallbedesignedusinga"
+        },
+        {
+          "bbox": [
+            408.00184,
+            548.1415,
+            414.63254,
+            558.1015
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            417.96238,
+            548.1415,
+            486.06176,
+            558.1015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "factororcolumn"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "beam-columns in moment frames shall be designed using a K factor or column"
+    },
+    {
+      "bbox": [
+        161.99015,
+        559.5415,
+        485.87062,
+        569.5015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99015,
+            559.5415,
+            223.64901,
+            569.5015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "bucklingstress,"
+        },
+        {
+          "bbox": [
+            225.71684,
+            559.5415,
+            231.79084,
+            569.5015
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "F"
+        },
+        {
+          "bbox": [
+            234.71971,
+            559.5415,
+            485.87062,
+            569.5015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": ",determinedfromasideswaybucklinganalysisofthestructure."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "buckling stress, F, determined from a sidesway buckling analysis of the structure."
+    },
+    {
+      "bbox": [
+        231.84019,
+        563.2333,
+        234.71184,
+        569.7133
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            231.84019,
+            563.2333,
+            234.71184,
+            569.7133
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "e"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "e"
+    },
+    {
+      "bbox": [
+        161.99814,
+        571.0615,
+        485.92277,
+        581.0215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99814,
+            571.0615,
+            485.92277,
+            581.0215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Stiffnessreductionadjustmentduetocolumninelasticityispermittedinthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "Stiffness reduction adjustment due to column inelasticity is permitted in the"
+    },
+    {
+      "bbox": [
+        161.99833,
+        582.5815,
+        485.89763,
+        592.5415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99833,
+            582.5815,
+            241.78488,
+            592.5415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "determinationofthe"
+        },
+        {
+          "bbox": [
+            243.71578,
+            582.5815,
+            250.34647,
+            592.5415
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            252.24055,
+            582.5815,
+            353.85218,
+            592.5415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "factor.Forbracedframes,"
+        },
+        {
+          "bbox": [
+            353.87807,
+            582.5815,
+            360.50877,
+            592.5415
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            362.52361,
+            582.5815,
+            485.89763,
+            592.5415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "forcompressionmembersshall"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 2,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "determination of the K factor. For braced frames,K for compression members shall"
+    },
+    {
+      "bbox": [
+        161.99334,
+        594.1015,
+        482.40848,
+        604.0615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99334,
+            594.1015,
+            482.40848,
+            604.0615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "betakenas1.0,unlessstructuralanalysisindicatesasmallervaluemaybeused."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "be taken as 1.0, unless structural analysis indicates a smaller value may be used."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 41,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 10"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 785,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3833  <(cid:21) = effective length factor in the plane of bending, calculated based on a sideway buckling analysis Δ. = first-order interstory drift due to lateral forces, mm. Where Δ. varies over the plan area of the structure, Δ. shall be the average drift weighted in proportion to vertical load or, alternatively, the maximum drift. ∑2= story shear produced by the lateral forces used to computeΔ., N 10.3.2.2 Design requirements These requirements apply to all types of braced, moment, and combined framing systems. Where the ratio of second-order drift to first-order drift is equal to or less than 1.5, the required strengths of members, connections and other elements shall be determined by one of the methods specified in Sections 10.3.2.2.1 or 10.3.2.2.2, or by the Direct Analysis Method of Sec 10.14. Where the ratio of second-order drift to first-order drift is greater than 1.5, the required strengths shall be determined by the Direct Analysis Method of Sec 10.14. For the methods specified in Sections 10.3.2.2.1 or 10.3.2.2.2: Analyses shall be conducted according to the design and loading requirements specified in either Section 10.2.3.3 (LRFD) or Section 10.2.3.4 (ASD). The structure shall be analyzed using the nominal geometry and the nominal elastic stiffness for all elements. 10.3.2.2.1 Design by second-order analysis Where required strengths are determined by a second-order analysis: (a) The provisions of Sec10.3.2.1 shall be satisfied. (b) For design by ASD, analyses shall be carried out under 1.6 times the ASD load combinations and the results shall be divided by 1.6 to obtain the required strengths. (c) All gravity-only load combinations shall include a minimum lateral load applied at each level of the structure of 0.002Yi, where Yi is the design gravity load applied at level i. This minimum lateral load shall be considered independently in two orthogonal directions. (d) Where the ratio of second-order drift to first-order drift is less than or equal to 1.1, members are permitted to be designed using K = 1.0. Otherwise, columns and beam-columns in moment frames shall be designed using a K factor or column buckling stress, Fe, determined from a sidesway buckling analysis of the structure. Stiffness reduction adjustment due to column inelasticity is permitted in the determination of the K factor. For braced frames,K for compression members shall be taken as 1.0, unless structural analysis indicates a smaller value may be used. BNBC 2020Part VIChapter 10",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3833\n= effective length factor in the plane of bending, calculated based on a sideway\nb<u(cid:21)ckling analysis\n= first-order interstory drift due to lateral forces, mm. Where varies over the\npΔl.an area of the structure, shall be the average drift weighteΔd .in proportion to\nvertical load or, alternativelyΔ,. the maximum drift.\n= story shear produced by the lateral forces used to compute , N\n∑2 Δ.\n10.3.2.2 Design requirements\nThese requirements apply to all types of braced, moment, and combined framing systems.\nWhere the ratio of second-order drift to first-order drift is equal to or less than 1.5, the\nrequired strengths of members, connections and other elements shall be determined by one\nof the methods specified in Sections 10.3.2.2.1 or 10.3.2.2.2, or by the Direct Analysis\nMethod of Sec 10.14. Where the ratio of second-order drift to first-order drift is greater\nthan 1.5, the required strengths shall be determined by the Direct Analysis Method of Sec\n10.14.\nFor the methods specified in Sections 10.3.2.2.1 or 10.3.2.2.2:\nAnalyses shall be conducted according to the design and loading requirements specified in\neither Section 10.2.3.3 (LRFD) or Section 10.2.3.4 (ASD).\nThe structure shall be analyzed using the nominal geometry and the nominal elastic\nstiffness for all elements.\n10.3.2.2.1 Design by second-order analysis\nWhere required strengths are determined by a second-order analysis:\n(a) The provisions of Sec10.3.2.1 shall be satisfied.\n(b) For design by ASD, analyses shall be carried out under 1.6 times the ASD load\ncombinations and the results shall be divided by 1.6 to obtain the required\nstrengths.\n(c) All gravity-only load combinations shall include a minimum lateral load applied\nat each level of the structure of 0.002Y, where Y is the design gravity load applied\ni i\nat level i. This minimum lateral load shall be considered independently in two\northogonal directions.\n(d) Where the ratio of second-order drift to first-order drift is less than or equal to 1.1,\nmembers are permitted to be designed using K = 1.0. Otherwise, columns and\nbeam-columns in moment frames shall be designed using a K factor or column\nbuckling stress, F, determined from a sidesway buckling analysis of the structure.\ne\nStiffness reduction adjustment due to column inelasticity is permitted in the\ndetermination of the K factor. For braced frames,K for compression members shall\nbe taken as 1.0, unless structural analysis indicates a smaller value may be used.\nBNBC 2020 Part VI Chapter 10",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

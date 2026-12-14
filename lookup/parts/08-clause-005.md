@@ -1,0 +1,36 @@
+- [1.3.4.3(m) · Length of a lighting circuit](../records/bc/bc8c22082d95a0d6c2db0cbe4ab3597fe407d73144f0070b931cb5cad7417523.json) · PDF 54
+- [1.3.4.3(n) · Use of common neutral for more than one circuit is prohibited](../records/22/229207542d089414ec16013effdc17928fe699282995698b4f486b041cb02a7d.json) · PDF 54
+- [1.3.4.3(o) · Following the appropriate new colour codes of cables](../records/22/2233e7da2fc6a8b7483f8969f0989cace774a247b15b52083ce9b77fbf41003a.json) · PDF 54
+- [1.3.4.3(p) · Balancing of circuits in three phase SDBs, DBs, FDBs, and MDBs.](../records/3b/3b5497f8e3eb2623f2406931688c8d92e01bd72dca487074ad6fa81884c8a0ae.json) · PDF 55
+- [1.3.5 · Electrical Layout and Installation Drawings](../records/11/113e0551903aed1d68559612a9979e907cc85ac8e81db68871e11f0743f55742.json) · PDF 56
+- [1.3.5.1 · Locating positions of the points on the plan of the building](../records/37/37f2b873e10602e86aaa72a957e7551c079d30d32d253077173f4cc3d13bea15.json) · PDF 56
+- [1.3.5.2 · Light and fan circuits must not be mixed with the socket circuits](../records/b2/b2f48f7fb4af38896eab1bbeeecd2827e98d4cff27b20682b84bf8833c591c3f.json) · PDF 56
+- [1.3.5.3 · Balancing of circuits in three phase distribution boxes is a must](../records/d0/d0a72c94b68c761b8191fbb3dc26b04bfa554fb31d1cedf67f6dc83098bcbf4d.json) · PDF 56
+- [1.3.5.4 · Single phase socket outlets receiving connection from two different phases](../records/d8/d83eeb8f239bb2d011d2aa8f970f6cd86a47577a0e192ce6b784812309ea0710.json) · PDF 56
+- [1.3.5.5 · Electrical Layout drawings for industrial premises](../records/e9/e95b89e7641de0f5bd39d000e9b466cfa984f9b5d8b4d48ab5c6b062c26b4e25.json) · PDF 56
+- [1.3.5.6 · Preparation of detailed circuit diagram](../records/9e/9eef582f7235c24ba656e4fece693e4ad64fa3e6c2f09ab1ee33449f62325f6f.json) · PDF 57
+- [1.3.5.7 · Preparation of electrical distribution and wiring design drawing by an](../records/9c/9cc41d02d91637fa6c98051cc391c00a414a7bff3edd6cc1a41cee541bc61b20.json) · PDF 57
+- [1.3.6 · Electrical Wiring in the Interior of Buildings](../records/33/337338f1325798da64ffd3a747227794352862ecd4dd48114bc33a6c4af230c5.json) · PDF 57
+- [1.3.6.1 · Surface wiring or exposed wiring](../records/e3/e3082413f1add5fc5047d95eb2aa0647e595aac5063c8b67eaa8d574221150ed.json) · PDF 57
+- [1.3.6.1(a) · Surface wiring using wood battens](../records/12/12d0da9629a2892d522cee8e4972d6c42b6d0c3f077b99dbffb26fce5933aa7e.json) · PDF 57
+- [1.3.6.1(b) · Surface wiring using PVC conduits](../records/8b/8be8097b7c1382e66f2a5f9b6dd8a816d36b270124193e994736dee1c62aa05c.json) · PDF 58
+- [1.3.6.1(c) · Surface wiring using PVC channels](../records/1e/1ee697d4b96fef44ed5eff2f7b797f87ad3d04af2db8b21ba8da71a9bcd91f5c.json) · PDF 58
+- [1.3.6.1(d) · Surface wiring using Round core flexible cable with plastic clips and nails](../records/99/9971100fdaf22b299de5ad30afd9d1fd4944779c117231b6c5b090ce230746e7.json) · PDF 58
+- [1.3.6.2 · Concealed wiring](../records/c8/c8bbea950fa1da2254990ffaf5e19e8b1edcf8ae3065b745840072532e5d4eba.json) · PDF 58
+- [1.3.6.3 · Wiring inside suspended ceilings (false ceilings)](../records/91/91f70dcd0d2072c854b317021ca2fb4019450f85ef3c904feaf2c11ea463c3e7.json) · PDF 59
+- [1.3.6.4 · Wiring through cable tray](../records/f2/f2bc0dadd5a487440ada5a4334e790b4e72ddd6ca87e19df576c634ec7f2d212.json) · PDF 59
+- [1.3.6.5 · Mounting height of light and fan switch boards](../records/cb/cb711ac35aa731fc4b5310ebf15cd832d1c92b7b866b999673621c866812e84d.json) · PDF 59
+- [1.3.6.6 · Restriction on the use of plastic/PVC insulated flexible chords/cables](../records/48/48d0c0d378ffcdf426793b6b01422a2dba0242caf5b824f855c4482cae1fdce0.json) · PDF 60
+- [1.3.6.7 · Cable joints and cable joint boxes in concealed and surface wiring](../records/70/70d9a460dfa1c6d34e4301d3c97231d66425196996ba07d1d678d11a3f1b0bea.json) · PDF 60
+- [1.3.7 · Methods of Point Wiring and Circuit Wiring](../records/7c/7c16b16a53a862b4dc02793db8c0ca9b7b9e9ca5a9b903cad00038da1a94f59c.json) · PDF 60
+- [1.3.7.1 · Methods of Point Wiring](../records/0e/0e6e563ef853503a0fdb6b3cdd03c24cd667cef7bce5ae17ade846a6137cc703.json) · PDF 60
+- [1.3.7.2 · Methods of Circuit Wiring](../records/05/0588dbdc0922cbee7f0f611692332079f96b31185b2d51b68970b4725ef04df4.json) · PDF 60
+- [1.3.7.2(a) · Methods of Circuit Wiring 1.3.7.2(a)](../records/5c/5c9abfd3ef70338199c9b50381b8b684341d5db988438901c324e16337321c24.json) · PDF 61
+- [1.3.7.2(b) · Methods of Circuit Wiring 1.3.7.2(b)](../records/cc/cc8075a9dac3e02d75aff4417ce578c53dfdfd21b73d91d11eff9515a32ac961.json) · PDF 61
+- [1.3.7.2(c) · Methods of Circuit Wiring 1.3.7.2(c)](../records/b0/b04a562cd1c9a233c5b2b63e7934533d23681f89439bbf5b4660c92ae4772812.json) · PDF 61
+- [1.3.7.2(d) · Methods of Circuit Wiring 1.3.7.2(d)](../records/35/35a315b3680b4ee03f127534beef06ee0cb02e8f7f36087d70fc0f28e62d07bc.json) · PDF 61
+- [1.3.8 · Feeder Wiring between SDB and BDB, DB and SDB, FDB to DB, MDB to](../records/b7/b76bf7e41b1c8efb29bfabcdeaa9d0727260770eacfbd2254af3824521f579ef.json) · PDF 61
+- [1.3.9 · Conduits, Channels, Cables, Conductors and related Accessories](../records/76/76b37fdadaffdfaec7ccb547da6501cdec40043b741748d01d7107a4fdcfe04a.json) · PDF 61
+- [1.3.9.1 · Conduits and conduit fittings](../records/5d/5dd4fb536e29cfb98fe4d4935bdc0f1ae601396d64f7eb91717b18c119652e84.json) · PDF 62
+- [1.3.9.1(a) · PVC conduits](../records/7f/7f755514e84d2cb973995d55c64a70ece58745685d0c569ee92a8910ad0e1463.json) · PDF 62
+- [1.3.9.1(a)(i) · Conduits and conduit fittings 1.3.9.1(a)(i)](../records/ed/ed3d077e2c2511cd0c6e3b8a708b54a3844792c6b0817ab5a984632dc62562e6.json) · PDF 62

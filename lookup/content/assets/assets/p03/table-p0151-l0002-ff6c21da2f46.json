@@ -1,0 +1,584 @@
+{
+  "bbox": [
+    125.9999,
+    97.7814,
+    354.2874,
+    107.7414
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "identity_reconciliation": {
+    "case_id": "A14-02",
+    "classification": "caption_candidate",
+    "kind": "table",
+    "occurrence_id": "bnbc:2020:p03:table:3.4.1:at:pdf-0151-line-0002-char-0000",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Caption/formula is a source definition or explicitly repeated source expression.",
+    "review_scope": "source identity/layout only; all values/conditions unreviewed"
+  },
+  "kind": "table",
+  "line": 2,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:table:3.4.1:at:pdf-0151-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.4.1",
+  "official_reference_id": "bnbc:2020:p03:table:3.4.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 151,
+  "raw_line_sha256": "655bd694c1459e9d704567936f581c1c53a678e38245d44f1bdcaff6f4069d11",
+  "raw_page": "raw/part-03/page-0151.json",
+  "raw_page_sha256": "192f1d2e2671a4bdd09c49e0073451116c0b1c739e918dade302d338ef549092",
+  "raw_text": "Table 3.4.1: Run-Off Coefficients of Various Surfaces",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/table-p0151-l0002-ff6c21da2f46.png",
+    "pdf_page": 151,
+    "pixel_bbox": [
+      361,
+      239,
+      1506,
+      956
+    ],
+    "pixels": [
+      1145,
+      717
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "5329f1f52390191e8443567ebe976a4f8a738c399bce4d719cb3704c30c42bb3",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    120.4,
+    79.7814,
+    501.84,
+    318.5816
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:chapter:4:clause:4.3.4.2"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        214.6751,
+        79.7814,
+        249.67517,
+        83.8923
+      ],
+      "text": "evsjv‡`k"
+    },
+    {
+      "bbox": [
+        252.96102,
+        79.7814,
+        281.41336,
+        83.8923
+      ],
+      "text": "†M‡RU,"
+    },
+    {
+      "bbox": [
+        284.64322,
+        79.7814,
+        319.6894,
+        83.8923
+      ],
+      "text": "AwZwi³,"
+    },
+    {
+      "bbox": [
+        323.04502,
+        79.7814,
+        355.57699,
+        83.8923
+      ],
+      "text": "†deªæqvwi"
+    },
+    {
+      "bbox": [
+        358.80065,
+        79.7814,
+        372.12519,
+        83.8923
+      ],
+      "text": "11,"
+    },
+    {
+      "bbox": [
+        375.36522,
+        79.7814,
+        397.25666,
+        83.8923
+      ],
+      "text": "2021"
+    },
+    {
+      "bbox": [
+        463.45851,
+        79.7814,
+        485.88851,
+        83.8923
+      ],
+      "text": "2767"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.7814,
+        150.33777,
+        107.7414
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.88413,
+        97.7814,
+        176.35503,
+        107.7414
+      ],
+      "text": "3.4.1:"
+    },
+    {
+      "bbox": [
+        178.92484,
+        97.7814,
+        214.99603,
+        107.7414
+      ],
+      "text": "Run-Off"
+    },
+    {
+      "bbox": [
+        217.56584,
+        97.7814,
+        267.88129,
+        107.7414
+      ],
+      "text": "Coefficients"
+    },
+    {
+      "bbox": [
+        270.37435,
+        97.7814,
+        278.72493,
+        107.7414
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        281.29464,
+        97.7814,
+        315.1662,
+        107.7414
+      ],
+      "text": "Various"
+    },
+    {
+      "bbox": [
+        317.65925,
+        97.7814,
+        354.2874,
+        107.7414
+      ],
+      "text": "Surfaces"
+    },
+    {
+      "bbox": [
+        210.00199,
+        116.6214,
+        242.7379,
+        126.5814
+      ],
+      "text": "Surface"
+    },
+    {
+      "bbox": [
+        245.28483,
+        116.6217,
+        266.85918,
+        126.5817
+      ],
+      "text": "Type"
+    },
+    {
+      "bbox": [
+        353.88609,
+        116.6217,
+        389.95729,
+        126.5817
+      ],
+      "text": "Run-Off"
+    },
+    {
+      "bbox": [
+        392.52709,
+        116.6217,
+        441.7007,
+        126.5817
+      ],
+      "text": "Coefficient,"
+    },
+    {
+      "bbox": [
+        444.25563,
+        116.6217,
+        451.43309,
+        126.5817
+      ],
+      "text": "C"
+    },
+    {
+      "bbox": [
+        131.7599,
+        131.1417,
+        158.00578,
+        141.1017
+      ],
+      "text": "Roofs,"
+    },
+    {
+      "bbox": [
+        160.56072,
+        131.1417,
+        212.17265,
+        141.1017
+      ],
+      "text": "conventional"
+    },
+    {
+      "bbox": [
+        393.84699,
+        131.1417,
+        411.41795,
+        141.1017
+      ],
+      "text": "0.95"
+    },
+    {
+      "bbox": [
+        131.7599,
+        145.6617,
+        156.17102,
+        155.6217
+      ],
+      "text": "Green"
+    },
+    {
+      "bbox": [
+        158.64062,
+        145.6617,
+        182.54825,
+        155.6217
+      ],
+      "text": "Roofs"
+    },
+    {
+      "bbox": [
+        185.0414,
+        145.6617,
+        238.86389,
+        155.6217
+      ],
+      "text": "(soil/growing"
+    },
+    {
+      "bbox": [
+        241.45356,
+        145.6617,
+        274.27196,
+        155.6217
+      ],
+      "text": "medium"
+    },
+    {
+      "bbox": [
+        276.6181,
+        145.6617,
+        298.87266,
+        155.6217
+      ],
+      "text": "depth"
+    },
+    {
+      "bbox": [
+        301.34226,
+        145.6617,
+        306.79991,
+        155.6217
+      ],
+      "text": "≥"
+    },
+    {
+      "bbox": [
+        309.38249,
+        145.6617,
+        324.43334,
+        155.6217
+      ],
+      "text": "300"
+    },
+    {
+      "bbox": [
+        327.02301,
+        145.6617,
+        345.6939,
+        155.6217
+      ],
+      "text": "mm)"
+    },
+    {
+      "bbox": [
+        393.8398,
+        145.6617,
+        411.41075,
+        155.6217
+      ],
+      "text": "0.45"
+    },
+    {
+      "bbox": [
+        131.7599,
+        160.9016,
+        167.73813,
+        170.8616
+      ],
+      "text": "Concrete"
+    },
+    {
+      "bbox": [
+        170.27959,
+        160.9016,
+        197.45559,
+        170.8616
+      ],
+      "text": "paving"
+    },
+    {
+      "bbox": [
+        393.84699,
+        160.9016,
+        411.41795,
+        170.8616
+      ],
+      "text": "0.95"
+    },
+    {
+      "bbox": [
+        131.7599,
+        175.4216,
+        158.88424,
+        185.3816
+      ],
+      "text": "Gravel"
+    },
+    {
+      "bbox": [
+        393.84699,
+        175.4216,
+        411.41795,
+        185.3816
+      ],
+      "text": "0.75"
+    },
+    {
+      "bbox": [
+        131.7599,
+        189.9416,
+        154.01456,
+        199.9016
+      ],
+      "text": "Brick"
+    },
+    {
+      "bbox": [
+        156.47937,
+        189.9416,
+        183.65896,
+        199.9016
+      ],
+      "text": "paving"
+    },
+    {
+      "bbox": [
+        393.84699,
+        189.9416,
+        411.41795,
+        199.9016
+      ],
+      "text": "0.85"
+    },
+    {
+      "bbox": [
+        131.7599,
+        204.4616,
+        178.33541,
+        214.4216
+      ],
+      "text": "Vegetation:"
+    },
+    {
+      "bbox": [
+        227.64238,
+        216.5816,
+        249.24357,
+        226.5416
+      ],
+      "text": "1-3%"
+    },
+    {
+      "bbox": [
+        393.84699,
+        216.5816,
+        411.41795,
+        226.5416
+      ],
+      "text": "0.20"
+    },
+    {
+      "bbox": [
+        225.24195,
+        228.5816,
+        251.88326,
+        238.5416
+      ],
+      "text": "3-10%"
+    },
+    {
+      "bbox": [
+        393.84699,
+        228.5816,
+        411.41795,
+        238.5416
+      ],
+      "text": "0.25"
+    },
+    {
+      "bbox": [
+        226.56243,
+        240.5816,
+        250.56375,
+        250.5416
+      ],
+      "text": ">10%"
+    },
+    {
+      "bbox": [
+        393.84699,
+        240.5816,
+        411.41795,
+        250.5416
+      ],
+      "text": "0.30"
+    },
+    {
+      "bbox": [
+        131.7599,
+        254.9816,
+        149.59068,
+        264.9416
+      ],
+      "text": "Turf"
+    },
+    {
+      "bbox": [
+        152.04052,
+        254.9816,
+        181.44844,
+        264.9416
+      ],
+      "text": "Slopes:"
+    },
+    {
+      "bbox": [
+        227.64238,
+        266.9816,
+        249.24357,
+        276.9416
+      ],
+      "text": "0-1%"
+    },
+    {
+      "bbox": [
+        393.84699,
+        266.9816,
+        411.41795,
+        276.9416
+      ],
+      "text": "0.25"
+    },
+    {
+      "bbox": [
+        227.64238,
+        278.9816,
+        249.24357,
+        288.9416
+      ],
+      "text": "1-3%"
+    },
+    {
+      "bbox": [
+        393.84699,
+        278.9816,
+        411.41795,
+        288.9416
+      ],
+      "text": "0.35"
+    },
+    {
+      "bbox": [
+        225.24195,
+        290.9816,
+        251.88326,
+        300.9416
+      ],
+      "text": "3-10%"
+    },
+    {
+      "bbox": [
+        393.84699,
+        290.9816,
+        411.41795,
+        300.9416
+      ],
+      "text": "0.40"
+    },
+    {
+      "bbox": [
+        226.56243,
+        302.9816,
+        250.56375,
+        312.9416
+      ],
+      "text": ">10%"
+    },
+    {
+      "bbox": [
+        393.84699,
+        302.9816,
+        411.41795,
+        312.9416
+      ],
+      "text": "0.45"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

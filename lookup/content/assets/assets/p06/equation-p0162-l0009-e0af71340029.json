@@ -1,0 +1,233 @@
+{
+  "bbox": [
+    232.1999,
+    197.05291,
+    450.05608,
+    213.9315
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 9,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.41:at:pdf-0162-line-0009",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.41",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.41",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 162,
+  "raw_line_sha256": "68d913419a551249bbf4b11470f726930fa6ba2bace0c08892902975f282718b",
+  "raw_page": "raw/part-06/page-0162.json",
+  "raw_page_sha256": "2346c24b2be319228690ce6c5acb3ea5c14b4c0cb16805ab35ad3dd29fce91ce",
+  "raw_text": "w h k (6.2.41)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        114.04032,
+        327.09506,
+        124.60032
+      ],
+      "line": 2,
+      "text": "2.5.7.4 Vertical distribution of lateral forces"
+    },
+    {
+      "bbox": [
+        125.9999,
+        135.04032,
+        486.08966,
+        145.60062
+      ],
+      "line": 3,
+      "text": "In the absence of a more rigorous procedure, the total seismic lateral force at"
+    },
+    {
+      "bbox": [
+        125.9999,
+        150.04062,
+        486.08093,
+        160.60062
+      ],
+      "line": 4,
+      "text": "the base level, in other words the base shear V, shall be considered as the sum of"
+    },
+    {
+      "bbox": [
+        125.9999,
+        165.04062,
+        486.09476,
+        175.60062
+      ],
+      "line": 5,
+      "text": "lateral forces &(cid:27) induced at different floor levels, these forces may be calculated"
+    },
+    {
+      "bbox": [
+        259.55982,
+        173.89291,
+        263.96678,
+        182.77691
+      ],
+      "line": 6,
+      "text": "k"
+    },
+    {
+      "bbox": [
+        125.9999,
+        177.50846,
+        258.50075,
+        195.32746
+      ],
+      "line": 7,
+      "text": "as: F  V w x h x"
+    },
+    {
+      "bbox": [
+        205.43984,
+        188.77291,
+        239.70356,
+        200.53691
+      ],
+      "line": 8,
+      "text": "x n"
+    },
+    {
+      "bbox": [
+        232.1999,
+        197.05291,
+        450.05608,
+        213.9315
+      ],
+      "line": 9,
+      "text": "w h k (6.2.41)"
+    },
+    {
+      "bbox": [
+        252.00047,
+        204.97291,
+        262.56266,
+        213.85691
+      ],
+      "line": 10,
+      "text": "i i"
+    },
+    {
+      "bbox": [
+        231.3595,
+        214.06626,
+        243.83276,
+        222.97691
+      ],
+      "line": 11,
+      "text": "i1"
+    },
+    {
+      "bbox": [
+        132.83827,
+        260.20052,
+        165.23518,
+        270.76052
+      ],
+      "line": 12,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        161.99906,
+        281.92048,
+        367.94685,
+        292.48052
+      ],
+      "line": 13,
+      "text": "&(cid:27) 5 Part of base shear force induced at leve xl"
+    },
+    {
+      "bbox": [
+        161.9999,
+        303.88052,
+        486.10516,
+        314.44052
+      ],
+      "line": 14,
+      "text": "[(cid:11) and [(cid:27) 5 Part of the total effective seismic weight of the structure"
+    },
+    {
+      "bbox": [
+        160.77436,
+        319.84048,
+        279.62914,
+        330.40052
+      ],
+      "line": 15,
+      "text": "W( ) assigned to leveil orx"
+    },
+    {
+      "bbox": [
+        161.99865,
+        341.92048,
+        385.58904,
+        352.48052
+      ],
+      "line": 16,
+      "text": "ℎ (cid:11) and ℎ(cid:27) 5 the height from the base to leveil orx"
+    },
+    {
+      "bbox": [
+        283.67962,
+        347.90279,
+        289.44358,
+        358.42179
+      ],
+      "line": 17,
+      "text": ""
+    },
+    {
+      "bbox": [
+        161.99726,
+        362.20052,
+        310.05433,
+        372.76052
+      ],
+      "line": 18,
+      "text": "m 51 For structure period 0.5s"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0162-l0009-e0af71340029.png",
+    "pdf_page": 162,
+    "pixel_bbox": [
+      367,
+      519,
+      1506,
+      690
+    ],
+    "pixels": [
+      1139,
+      171
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "6a990c0d0b910b636d71dbe7bd9931bf394cdbfede51d4f688f359d3ed6222cc",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    173.05291,
+    501.84,
+    229.9315
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.7.4"
+  ],
+  "transcription_status": "not_transcribed"
+}

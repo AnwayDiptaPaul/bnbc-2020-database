@@ -1,0 +1,42 @@
+# reinforced-concrete-design
+
+- [Circular or regular polygon-shaped supports shall be treated as square](../records/1b/1ba97c6f82116644b06ecb8f9e3e96ae957d4b21cff3684154f1b5c521a03024.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.7.3`
+- [Clear spacing between ribs shall not exceed 750 mm.](../records/3d/3d2676fa80ed774a614946168f6d444b7b8c964b82d56f38ac719485420f3252.json) · `bnbc:2020:p06:chapter:6:clause:6.1.14.3`
+- [Combining the results of the gravity load analysis with the results of the](../records/e3/e37ac63aebbde6749aa9230f090487f1ae3a9a2bccd3d3f5fe91d3acb6515d87.json) · `bnbc:2020:p06:chapter:6:clause:6.5.5.1.3`
+- [Composite construction](../records/03/03c0d97290195e8e6834022a1c6b4d40e5938571dc218bf6cf515bd0224af672.json) · `bnbc:2020:p06:chapter:6:clause:6.2.5.4`
+- [Composite members shall meet requirements for control of](../records/4d/4dbd93affc2b4c9f766d4b5d89ad59d884c2681f9fef0627223c7f214807e527.json) · `bnbc:2020:p06:chapter:6:clause:6.12.2.7`
+- [Concentrated gravity loads applied to the wall above the design](../records/06/06fe6832dfaf28c8070237526555bbd5dbec4aae253e079f9e867a345d08d797.json) · `bnbc:2020:p06:chapter:6:clause:6.6.8.2.5`
+- [Concrete core encased by structural steel](../records/0c/0c2d9002671bd3b8b3ac6eb2e3818d5b85b3e831d02713023caef2f10a88cef9.json) · `bnbc:2020:p06:chapter:6:clause:6.3.13.6`
+- [Concrete stress of 0.85 f  shall be assumed uniformly distributed over](../records/7f/7fd3746fb8725f4a7fc9940e045d1683d86949ecb3ebf58dd779e7e0afeecdb3.json) · `bnbc:2020:p06:chapter:6:clause:6.3.2.7.1`
+- [Connection and Bearing Design](../records/75/75442526d3b46330b018a4182c9961992c0f2a441e6302e34f119784b0ab5cbd.json) · `bnbc:2020:p06:chapter:6:clause:6.10.6`
+- [Connection between precast walls and supporting members shall](../records/68/686488965459acc9f320877d7ca00b7d35ee9c605bdb110f48f2ad2b23cfaf62.json) · `bnbc:2020:p06:chapter:6:clause:6.8.8.3.2`
+- [Connection details that rely solely on friction caused by gravity](../records/43/43a733d623a1dbc3feb1fdcd253db9bedeca877c4c129e623ca5da529435590c.json) · `bnbc:2020:p06:chapter:6:clause:6.10.5.1.4`
+- [Construction](../records/4e/4eb8d83f43694d068659e32de1eb71138963488face82064d63f32def49c8fbe.json) · `bnbc:2020:p06:chapter:6:clause:6.9.5`
+- [Construction of Joist](../records/b9/b94f28a2d9088f7637bf7f8b27e58092480f9dc2cea4b00fd4f8efc4bbfdb6a0.json) · `bnbc:2020:p06:chapter:6:clause:6.1.14`
+- [Construction of joist consists of a monolithic combination of regularly](../records/99/995add4bd8a2bdae43ed2d60d06b5ba811511ee26e9fa562ae22e43a98daa5e9.json) · `bnbc:2020:p06:chapter:6:clause:6.1.14.1`
+- [Contract documents shall specify the tolerances for the shape of the](../records/d3/d32ea7fe46bd1cd8ffa52323dfe0719a65afd1417f97cfa7560423713c80a4e6.json) · `bnbc:2020:p06:chapter:6:clause:6.9.5.2`
+- [Corner reinforcement](../records/60/60af8f12420b9253e8bc1de0cc8f06d0f2f49e9613888b2c9d398c8385c41e98.json) · `bnbc:2020:p06:chapter:6:clause:6.5.8.6.5`
+- [Corner reinforcement shall be placed parallel to the diagonal in the top](../records/1f/1f481dd864f692fb4c3097699628296a5e5fbc9676a2f5ff718e0d0739b17400.json) · `bnbc:2020:p06:chapter:6:clause:6.5.3.6.4`
+- [Corner reinforcement shall be provided for a distance in each direction](../records/da/da09cdaf941d7f9257f4222fb47e0e23968e2d04dd31a601d775903f0cc4fd7a.json) · `bnbc:2020:p06:chapter:6:clause:6.5.3.6.3`
+- [Critical sections for development of reinforcement shall be assumed at](../records/64/64ca60fcd2f6ccc7fa00d53b2ab2a954ba44351702c14a194914620f25077315.json) · `bnbc:2020:p06:chapter:6:clause:6.8.6.3`
+- [Deep Beams](../records/43/4326608630c0e1bc195cf98c99cc6c933396c1ad4ffead1edf1ec3e235605b3d.json) · `bnbc:2020:p06:chapter:6:clause:6.3.7`
+- [Deep beams are members loaded on one face and supported on the opposite](../records/df/df20ceb28fbf11a0018aa7b2d05532226f302d04344e591467f090baeed46ae1.json) · `bnbc:2020:p06:chapter:6:clause:6.3.7.1`
+- [Definitions](../records/cb/cba4997fc67659cb3dcaa9435cd03cb6688b9e00ebe3375db0b39bb542ee53a1.json) · `bnbc:2020:p06:chapter:6:clause:6.1.1`
+- [Depth of section](../records/a1/a1727cddb06e381843e1af758958e58bcb71d6c9f52f9738afcb3bda19ebdc56.json) · `bnbc:2020:p06:chapter:6:clause:6.7.1.4`
+- [Design](../records/a8/a8e47766bac7e720f1bd5fa7e4ad49b6aeb1edaab2f2aa2db9d6190faf0499fe.json) · `bnbc:2020:p06:chapter:6:clause:6.7.1.5`
+- [Design Assumptions](../records/5e/5e76cd1a360d62ed1fa681a4ba424437504708ee56795e5c5b2e13c856c4d089.json) · `bnbc:2020:p06:chapter:6:clause:6.3.2`
+- [Design axial strength (cid:141)Žh of a wall satisfying limitations of Sec 6.6.5.1](../records/da/dac3db8d2443b1502694df5dbb29bf45e7dab7bd669c2d8ac5de45688ca4ae19.json) · `bnbc:2020:p06:chapter:6:clause:6.6.5.2`
+- [Design bearing strength of concrete shall not exceed ′ , except](../records/31/31d240e23910cbb6766835c3e770bd8703b3895445361de6aaa40470b5b820c6.json) · `bnbc:2020:p06:chapter:6:clause:6.3.14.1`
+- [Design of precast members and connections shall include loading and](../records/d3/d3d2537d256bb6fcef895a451387a2064e3dd6c201f8326cc1481e651c307807.json) · `bnbc:2020:p06:chapter:6:clause:6.10.2.1`
+- [Design of reinforced concrete members using Working Stress Design](../records/21/21136dc5ac6166e85a58c74f256640c2265052cee9a2192a3cac1b66ee080158.json) · `bnbc:2020:p06:chapter:6:clause:6.1.3.2`
+- [Design Procedures](../records/e5/e5a7f9a265878f8ef3ecf4f6b78fb26f20f1b709f32ecd372fd1694c9a3b24de.json) · `bnbc:2020:p06:chapter:6:clause:6.5.5`
+- [Design Strength](../records/3c/3c579e731a8b7eba55330d28b4a536a17b2e6e446cd0775a2effc1c841b5c195.json) · `bnbc:2020:p06:chapter:6:clause:6.2.3`
+- [Design Strength for Reinforcement](../records/04/04e4c1cca4a1b387998350b32654a70b5eadaf13b0d4ff0d176100e2bc178478.json) · `bnbc:2020:p06:chapter:6:clause:6.2.4`
+- [Design Strength of Materials](../records/52/5272c9c53cf61b365ee0cb931eb95c8ff350298bd479467d94c94428ec16be96.json) · `bnbc:2020:p06:chapter:6:clause:6.9.3`
+- [Design strength of reinforcement represented by the values of (cid:6)(cid:8) and (cid:6)(cid:8)(cid:5)](../records/ce/ce3e2ad32516608dddfc435623c508c7d3da22d650cf3e7901d05d536e4c2420.json) · `bnbc:2020:p06:chapter:6:clause:6.1.3.5`
+- [Design strength provided by a member, and its connections to other](../records/2a/2a7e7587c52828c85ad0e55614c370c0c4bccb5541b4a45abc14d0534a2027f8.json) · `bnbc:2020:p06:chapter:6:clause:6.2.3.1`
+- [Design yield strength of structural steel core shall be the specified](../records/15/156e58d51a45e893883b3b513b9c6e8c897c617dcd0597e368059df028fef099.json) · `bnbc:2020:p06:chapter:6:clause:6.3.13.7.1`
+- [Design yield strength of structural steel core shall be the specified](../records/03/03488c862a5d478ec4950cbb89b7fab6d24653aaf96c22249c940cd3c0a0fc01.json) · `bnbc:2020:p06:chapter:6:clause:6.3.13.8.1`
+- [Determination of Material Properties and Required Dimensions](../records/a3/a3cb7b091ff89d51b1578df1a029b601b465ba09b03c78a4e806c2501f41ca0e.json) · `bnbc:2020:p06:chapter:6:clause:6.11.2`
+- [Dimensions of the structural elements shall be established at critical](../records/d0/d0d9939543871941b150541321b71b53ab19498d4e584412e8161292290e96f7.json) · `bnbc:2020:p06:chapter:6:clause:6.11.2.1`
+- [Direct Design Method](../records/27/276b0f8f2b15a1dcb47c6906a92414f9a61e9af1d1b6e47250aa35fa4da442cc.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6`

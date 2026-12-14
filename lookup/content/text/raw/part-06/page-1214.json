@@ -1,0 +1,1194 @@
+{
+  "clean_text": "4262 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nPART VI\nAppendix I\nStrut-and-Tie Models\nI.1 Scope and Definitions\nScope: Strut-and-Tie model is elaborated in this Appendix. Sec. I.1 introduces the basic\ndefinitions. The design procedure by Strut-and-Tie model is described in Sec. I.2.\nStrength of struts, ties and nodal zones are given in Sections I.3, I.4 and I.5 respectively.\nDefinitions and clauses in the above sections are followed by clarifications as necessary.\nB-region: A region of a member where the plane sections assumption of flexure theory\nfrom Sec 6.3.2.2 can be applied. In general, B-region is any portion of a member outside\nof a D-region.\nDiscontinuity: An abrupt change in loading or geometry.\nClarification for Discontinuity: It is assumed that discontinuities extend a distance h\nfrom the section where the load or change in geometry occurs. Figure 6.I.1(a) shows\ntypical geometric discontinuities, and Figure 6.I.1(b) shows combined geometrical and\nloading discontinuities.\nD-region: The region of a member within a distance, h, from a force discontinuity or a\ngeometric discontinuity.\nClarification for D-region: Typical D-regions are the shaded regions in Figure 6.I.1(a)\nand Figure 6.I.1(b). The plane sections assumption of Sec 6.3.2.2 is not applicable in such\nregions. Each shear span of the beam in Figure 6.I.2(a) is a D-region.\nWhen two D-regions overlap or meet as shown in Figure 6.I.2(b), they can be considered\nas a single D-region for design purposes. The maximum length-to-depth ratio of such a\nD-region would be approximately 2. Thus, the smallest angle between the strut and the tie\nin a D-region is arctan ½ = 26.5o, rounded to 25o.\nWhen there is a B-region between the D-regions in a shear span, as shown in Figure\n6.I.2(c), the strength of the shear span is governed by the strength of the B-region if the\nB- and D-regions have similar geometry and reinforcement, as because the shear strength\nof a B-region is less than the shear strength of a comparable D-region. Shear spans\ncontaining B-regions-the usual case in beam design-are designed for shear using the\ntraditional shear design procedures from Sections 6.4.1 to 6.4.4 ignoring D-regions.\nBNBC 2020 Part VI Appendix",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25666,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25666,
+            83.8923
+          ],
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0,
+          "text": "4262evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "4262 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        441.12003,
+        97.5336,
+        486.08165,
+        108.5736
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            441.12003,
+            97.5336,
+            486.08165,
+            108.5736
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 11.04,
+          "text": "PARTVI"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 11.04
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "PART VI"
+    },
+    {
+      "bbox": [
+        428.28047,
+        110.22,
+        486.09443,
+        122.22
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            428.28047,
+            110.22,
+            486.09443,
+            122.22
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 12.0,
+          "text": "AppendixI"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 12.0
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Appendix I"
+    },
+    {
+      "bbox": [
+        373.55964,
+        124.02,
+        484.53452,
+        136.0203
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            373.55964,
+            124.02,
+            484.53452,
+            136.0203
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 12.0,
+          "text": "Strut-and-TieModels"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 19,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 12.0
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "Strut-and-Tie Models"
+    },
+    {
+      "bbox": [
+        126.00122,
+        162.00702,
+        262.69852,
+        173.04702
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00122,
+            162.00702,
+            262.69852,
+            173.04702
+          ],
+          "font": "AJZIBG+Cambria,Bold",
+          "size": 11.04,
+          "text": "I.1ScopeandDefinitions"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "AJZIBG+Cambria,Bold",
+          "size": 11.04
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "I.1 Scope and Definitions"
+    },
+    {
+      "bbox": [
+        125.9999,
+        184.7816,
+        486.0302,
+        194.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            184.7816,
+            150.93424,
+            194.7416
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Scope"
+        },
+        {
+          "bbox": [
+            150.96038,
+            184.7816,
+            486.0302,
+            194.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":Strut-and-TiemodeliselaboratedinthisAppendix.Sec.I.1introducesthebasic"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 5,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "Scope: Strut-and-Tie model is elaborated in this Appendix. Sec. I.1 introduces the basic"
+    },
+    {
+      "bbox": [
+        125.9999,
+        199.7816,
+        486.12405,
+        209.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            199.7816,
+            486.12405,
+            209.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "definitions.ThedesignprocedurebyStrut-and-TiemodelisdescribedinSec.I.2."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "definitions. The design procedure by Strut-and-Tie model is described in Sec. I.2."
+    },
+    {
+      "bbox": [
+        125.9999,
+        214.7816,
+        485.89465,
+        224.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            214.7816,
+            485.89465,
+            224.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Strengthofstruts,tiesandnodalzonesaregiveninSectionsI.3,I.4andI.5respectively."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Strength of struts, ties and nodal zones are given in Sections I.3, I.4 and I.5 respectively."
+    },
+    {
+      "bbox": [
+        125.9999,
+        229.7816,
+        479.90533,
+        239.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            229.7816,
+            479.90533,
+            239.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Definitionsandclausesintheabovesectionsarefollowedbyclarificationsasnecessary."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "Definitions and clauses in the above sections are followed by clarifications as necessary."
+    },
+    {
+      "bbox": [
+        125.9999,
+        250.7816,
+        486.09328,
+        260.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            250.7816,
+            163.33156,
+            260.7416
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "B-region"
+        },
+        {
+          "bbox": [
+            163.32086,
+            250.7816,
+            486.09328,
+            260.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":Aregionofamemberwheretheplanesectionsassumptionofflexuretheory"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 8,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "B-region: A region of a member where the plane sections assumption of flexure theory"
+    },
+    {
+      "bbox": [
+        125.9999,
+        265.7816,
+        485.88579,
+        275.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            265.7816,
+            485.88579,
+            275.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "fromSec6.3.2.2canbeapplied.Ingeneral,B-regionisanyportionofamemberoutside"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "from Sec 6.3.2.2 can be applied. In general, B-region is any portion of a member outside"
+    },
+    {
+      "bbox": [
+        125.9999,
+        280.7816,
+        182.25006,
+        290.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            280.7816,
+            182.25006,
+            290.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "ofaD-region."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 12,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "of a D-region."
+    },
+    {
+      "bbox": [
+        125.9999,
+        301.7816,
+        355.78981,
+        311.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            301.7816,
+            183.18262,
+            311.7416
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Discontinuity"
+        },
+        {
+          "bbox": [
+            183.24193,
+            301.7816,
+            355.78981,
+            311.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":Anabruptchangeinloadingorgeometry."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 35,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 13,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "Discontinuity: An abrupt change in loading or geometry."
+    },
+    {
+      "bbox": [
+        125.9999,
+        322.7816,
+        485.98609,
+        332.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            322.7816,
+            258.31885,
+            332.7416
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ClarificationforDiscontinuity"
+        },
+        {
+          "bbox": [
+            258.36393,
+            322.7816,
+            485.98609,
+            332.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":Itisassumedthatdiscontinuitiesextendadistanceh"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 47,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 29,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "Clarification for Discontinuity: It is assumed that discontinuities extend a distance h"
+    },
+    {
+      "bbox": [
+        125.9999,
+        337.7816,
+        485.92852,
+        347.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            337.7816,
+            485.92852,
+            347.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "fromthesectionwheretheloadorchangeingeometryoccurs.Figure6.I.1(a)shows"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "from the section where the load or change in geometry occurs. Figure 6.I.1(a) shows"
+    },
+    {
+      "bbox": [
+        125.9999,
+        352.7816,
+        485.86607,
+        362.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            352.7816,
+            485.86607,
+            362.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "typicalgeometricdiscontinuities,andFigure6.I.1(b)showscombinedgeometricaland"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "typical geometric discontinuities, and Figure 6.I.1(b) shows combined geometrical and"
+    },
+    {
+      "bbox": [
+        125.9999,
+        367.7816,
+        219.23248,
+        377.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            367.7816,
+            219.23248,
+            377.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "loadingdiscontinuities."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "loading discontinuities."
+    },
+    {
+      "bbox": [
+        125.9999,
+        388.7816,
+        485.89292,
+        398.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            388.7816,
+            163.80975,
+            398.7416
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "D-region"
+        },
+        {
+          "bbox": [
+            163.80094,
+            388.7816,
+            485.89292,
+            398.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":Theregionofamemberwithinadistance,h,fromaforcediscontinuityora"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 8,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "D-region: The region of a member within a distance, h, from a force discontinuity or a"
+    },
+    {
+      "bbox": [
+        125.9999,
+        403.7816,
+        223.06197,
+        413.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            403.7816,
+            223.06197,
+            413.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "geometricdiscontinuity."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "geometric discontinuity."
+    },
+    {
+      "bbox": [
+        125.9999,
+        425.6216,
+        486.10901,
+        435.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            425.6216,
+            237.74786,
+            435.5816
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ClarificationforD-region"
+        },
+        {
+          "bbox": [
+            237.72322,
+            425.6216,
+            486.10901,
+            435.5816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":TypicalD-regionsaretheshadedregionsinFigure6.I.1(a)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 52,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 24,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "Clarification for D-region: Typical D-regions are the shaded regions in Figure 6.I.1(a)"
+    },
+    {
+      "bbox": [
+        126.0009,
+        441.7016,
+        485.98479,
+        451.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            441.7016,
+            485.98479,
+            451.6616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "andFigure6.I.1(b).TheplanesectionsassumptionofSec6.3.2.2isnotapplicableinsuch"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "and Figure 6.I.1(b). The plane sections assumption of Sec 6.3.2.2 is not applicable in such"
+    },
+    {
+      "bbox": [
+        126.0009,
+        457.6616,
+        402.58519,
+        467.6216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            457.6616,
+            402.58519,
+            467.6216
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "regions.EachshearspanofthebeaminFigure6.I.2(a)isaD-region."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "regions. Each shear span of the beam in Figure 6.I.2(a) is a D-region."
+    },
+    {
+      "bbox": [
+        126.0009,
+        479.6216,
+        485.96392,
+        489.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            479.6216,
+            485.96392,
+            489.5816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "WhentwoD-regionsoverlapormeetasshowninFigure6.I.2(b),theycanbeconsidered"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "When two D-regions overlap or meet as shown in Figure 6.I.2(b), they can be considered"
+    },
+    {
+      "bbox": [
+        126.0009,
+        495.7016,
+        485.89356,
+        505.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            495.7016,
+            485.89356,
+            505.6616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "asasingleD-regionfordesignpurposes.Themaximumlength-to-depthratioofsucha"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "as a single D-region for design purposes. The maximum length-to-depth ratio of such a"
+    },
+    {
+      "bbox": [
+        126.0009,
+        511.6616,
+        485.91073,
+        521.6216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            511.6616,
+            485.91073,
+            521.6216
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "D-regionwouldbeapproximately2.Thus,thesmallestanglebetweenthestrutandthetie"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "D-region would be approximately 2. Thus, the smallest angle between the strut and the tie"
+    },
+    {
+      "bbox": [
+        126.0009,
+        526.8734,
+        323.12465,
+        537.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            527.6216,
+            253.50557,
+            537.5816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "inaD-regionisarctan½=26.5"
+        },
+        {
+          "bbox": [
+            253.56007,
+            526.8734,
+            256.79392,
+            533.3534
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "o"
+        },
+        {
+          "bbox": [
+            256.79991,
+            527.6216,
+            317.33558,
+            537.5816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ",roundedto25"
+        },
+        {
+          "bbox": [
+            317.39955,
+            526.8734,
+            320.63339,
+            533.3534
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "o"
+        },
+        {
+          "bbox": [
+            320.63938,
+            527.6216,
+            323.12465,
+            537.5816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        },
+        {
+          "characters": 38,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "in a D-region is arctan ½ = 26.5o, rounded to 25o."
+    },
+    {
+      "bbox": [
+        125.99391,
+        549.7015,
+        485.99925,
+        559.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99391,
+            549.7015,
+            485.99925,
+            559.6616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "WhenthereisaB-regionbetweentheD-regionsinashearspan,asshowninFigure"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "When there is a B-region between the D-regions in a shear span, as shown in Figure"
+    },
+    {
+      "bbox": [
+        125.99443,
+        565.6615,
+        485.88696,
+        575.6215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99443,
+            565.6615,
+            485.88696,
+            575.6215
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "6.I.2(c),thestrengthoftheshearspanisgovernedbythestrengthoftheB-regionifthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "6.I.2(c), the strength of the shear span is governed by the strength of the B-region if the"
+    },
+    {
+      "bbox": [
+        125.99443,
+        581.6215,
+        485.96069,
+        591.5815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99443,
+            581.6215,
+            485.96069,
+            591.5815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "B-andD-regionshavesimilargeometryandreinforcement,asbecausetheshearstrength"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "B- and D-regions have similar geometry and reinforcement, as because the shear strength"
+    },
+    {
+      "bbox": [
+        125.99443,
+        597.7015,
+        485.93698,
+        607.6615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99443,
+            597.7015,
+            485.93698,
+            607.6615
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "ofaB-regionislessthantheshearstrengthofacomparableD-region.Shearspans"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "of a B-region is less than the shear strength of a comparable D-region. Shear spans"
+    },
+    {
+      "bbox": [
+        125.99443,
+        613.6615,
+        485.88015,
+        623.6215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99443,
+            613.6615,
+            485.88015,
+            623.6215
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "containingB-regions-theusualcaseinbeamdesign-aredesignedforshearusingthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "containing B-regions-the usual case in beam design-are designed for shear using the"
+    },
+    {
+      "bbox": [
+        125.99443,
+        629.6215,
+        460.68854,
+        639.5815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99443,
+            629.6215,
+            460.68854,
+            639.5815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "traditionalsheardesignproceduresfromSections6.4.1to6.4.4ignoringD-regions."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "traditional shear design procedures from Sections 6.4.1 to 6.4.4 ignoring D-regions."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.00301,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.00301,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIAppendix"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 33,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Appendix"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 1214,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "4262 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   PART VI Appendix I Strut-and-Tie Models  I.1 Scope and Definitions Scope: Strut-and-Tie model is elaborated in this Appendix. Sec. I.1 introduces the basic definitions. The design procedure by Strut-and-Tie model is described in Sec. I.2. Strength of struts, ties and nodal zones are given in Sections I.3, I.4 and I.5 respectively. Definitions and clauses in the above sections are followed by clarifications as necessary.    B-region: A region of a member where the plane sections assumption of flexure theory from Sec 6.3.2.2 can be applied. In general, B-region is any portion of a member outside of a D-region. Discontinuity: An abrupt change in loading or geometry.  Clarification for Discontinuity: It is assumed that discontinuities extend a distance h from the section where the load or change in geometry occurs. Figure 6.I.1(a) shows typical geometric discontinuities, and Figure 6.I.1(b) shows combined geometrical and loading discontinuities. D-region: The region of a member within a distance, h, from a force discontinuity or a geometric discontinuity.  Clarification for D-region: Typical D-regions are the shaded regions in Figure 6.I.1(a) and Figure 6.I.1(b). The plane sections assumption of Sec 6.3.2.2 is not applicable in such regions. Each shear span of the beam in Figure 6.I.2(a) is a D-region. When two D-regions overlap or meet as shown in Figure 6.I.2(b), they can be considered as a single D-region for design purposes. The maximum length-to-depth ratio of such a D-region would be approximately 2. Thus, the smallest angle between the strut and the tie in a D-region is arctan ½ = 26.5o, rounded to 25o. When there is a B-region between the D-regions in a shear span, as shown in Figure 6.I.2(c), the strength of the shear span is governed by the strength of the B-region if the B- and D-regions have similar geometry and reinforcement, as because the shear strength of a B-region is less than the shear strength of a comparable D-region. Shear spans containing B-regions-the usual case in beam design-are designed for shear using the traditional shear design procedures from Sections 6.4.1 to 6.4.4 ignoring D-regions. BNBC 2020Part VIAppendix",
+  "raw_text": "4262 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nPART VI\nAppendix I\nStrut-and-Tie Models\nI.1 Scope and Definitions\nScope: Strut-and-Tie model is elaborated in this Appendix. Sec. I.1 introduces the basic\ndefinitions. The design procedure by Strut-and-Tie model is described in Sec. I.2.\nStrength of struts, ties and nodal zones are given in Sections I.3, I.4 and I.5 respectively.\nDefinitions and clauses in the above sections are followed by clarifications as necessary.\nB-region: A region of a member where the plane sections assumption of flexure theory\nfrom Sec 6.3.2.2 can be applied. In general, B-region is any portion of a member outside\nof a D-region.\nDiscontinuity: An abrupt change in loading or geometry.\nClarification for Discontinuity: It is assumed that discontinuities extend a distance h\nfrom the section where the load or change in geometry occurs. Figure 6.I.1(a) shows\ntypical geometric discontinuities, and Figure 6.I.1(b) shows combined geometrical and\nloading discontinuities.\nD-region: The region of a member within a distance, h, from a force discontinuity or a\ngeometric discontinuity.\nClarification for D-region: Typical D-regions are the shaded regions in Figure 6.I.1(a)\nand Figure 6.I.1(b). The plane sections assumption of Sec 6.3.2.2 is not applicable in such\nregions. Each shear span of the beam in Figure 6.I.2(a) is a D-region.\nWhen two D-regions overlap or meet as shown in Figure 6.I.2(b), they can be considered\nas a single D-region for design purposes. The maximum length-to-depth ratio of such a\nD-region would be approximately 2. Thus, the smallest angle between the strut and the tie\nin a D-region is arctan ½ = 26.5o, rounded to 25o.\nWhen there is a B-region between the D-regions in a shear span, as shown in Figure\n6.I.2(c), the strength of the shear span is governed by the strength of the B-region if the\nB- and D-regions have similar geometry and reinforcement, as because the shear strength\nof a B-region is less than the shear strength of a comparable D-region. Shear spans\ncontaining B-regions-the usual case in beam design-are designed for shear using the\ntraditional shear design procedures from Sections 6.4.1 to 6.4.4 ignoring D-regions.\nBNBC 2020 Part VI Appendix",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

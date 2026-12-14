@@ -1,0 +1,163 @@
+{
+  "bbox": [
+    336.60215,
+    602.63951,
+    480.65236,
+    613.31231
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 36,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p08:equation:8.5.1:at:pdf-0320-line-0036",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "8.5.1",
+  "official_reference_id": "bnbc:2020:p08:equation:8.5.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 8,
+  "pdf_page": 320,
+  "raw_line_sha256": "0556ba2977f1986d04fc5201bc0acd099ed04d7d3fd72fb52f1d9abdaee396cd",
+  "raw_page": "raw/part-08/page-0320.json",
+  "raw_page_sha256": "9126035f71f8416e369fb7dc5855d9d01c1be71457063cabd80ab5f033036ab1",
+  "raw_text": "PeakFactor(usually2.2) (8.5.1)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9989,
+        509.8615,
+        486.04025,
+        519.8215
+      ],
+      "line": 29,
+      "text": "available is less, there will be large number of fittings in use simultaneously and the rate"
+    },
+    {
+      "bbox": [
+        125.9989,
+        523.9015,
+        277.54614,
+        533.8615
+      ],
+      "line": 30,
+      "text": "of flow will be correspondingly large."
+    },
+    {
+      "bbox": [
+        125.9989,
+        543.1015,
+        473.44873,
+        553.0615
+      ],
+      "line": 31,
+      "text": "The data required for determining the size of the communication and service pipes are:"
+    },
+    {
+      "bbox": [
+        143.99964,
+        562.1815,
+        486.0766,
+        572.1415
+      ],
+      "line": 32,
+      "text": "(a) the maximum rate of discharge required at peak demand period (Peak hourly"
+    },
+    {
+      "bbox": [
+        161.99937,
+        575.1415,
+        232.39506,
+        585.1015
+      ],
+      "line": 33,
+      "text": "demand of water)"
+    },
+    {
+      "bbox": [
+        154.68445,
+        602.63951,
+        159.55798,
+        611.53351
+      ],
+      "line": 34,
+      "text": ""
+    },
+    {
+      "bbox": [
+        192.48357,
+        598.89831,
+        304.50478,
+        607.79231
+      ],
+      "line": 35,
+      "text": "Totaldailyrequirement ofwater"
+    },
+    {
+      "bbox": [
+        336.60215,
+        602.63951,
+        480.65236,
+        613.31231
+      ],
+      "line": 36,
+      "text": "PeakFactor(usually2.2) (8.5.1)"
+    },
+    {
+      "bbox": [
+        162.36418,
+        611.37831,
+        334.87714,
+        620.27231
+      ],
+      "line": 37,
+      "text": "Hoursofwaterconsumption(usually15to17hours)"
+    },
+    {
+      "bbox": [
+        143.99081,
+        632.0215,
+        266.5758,
+        641.9815
+      ],
+      "line": 38,
+      "text": "(b) the length of the pipe; and"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p08/equation-p0320-l0036-336f2338ed0e.png",
+    "pdf_page": 320,
+    "pixel_bbox": [
+      367,
+      1735,
+      1506,
+      1888
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "6acdb87c020f7d7e16eb13bc6bc265f8d978a35c36bba914a42675d27f960a14",
+    "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p08",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "source_region_bbox": [
+    122.4,
+    578.63951,
+    501.84,
+    629.31231
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p08:chapter:5:clause:5.10.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

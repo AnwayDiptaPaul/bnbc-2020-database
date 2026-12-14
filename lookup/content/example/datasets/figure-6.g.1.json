@@ -1,0 +1,200 @@
+{
+  "label": "Figure 6.G.1",
+  "pdf_page": 1206,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/25/p1206.webp",
+  "title": "cohesive soil, shaft resistance",
+  "columns": [
+    "settlement divided by diameter, percent",
+    "mobilized divided by ultimate resistance"
+  ],
+  "diameter": "shaft D",
+  "axes": {
+    "x_limits": [
+      0,
+      2
+    ],
+    "y_limits": [
+      0,
+      1.2
+    ]
+  },
+  "curves": {
+    "upper bound": [
+      [
+        0,
+        0
+      ],
+      [
+        0.05,
+        0.45
+      ],
+      [
+        0.096,
+        0.737
+      ],
+      [
+        0.187,
+        0.888
+      ],
+      [
+        0.288,
+        0.962
+      ],
+      [
+        0.393,
+        1.0
+      ],
+      [
+        0.594,
+        1.016
+      ],
+      [
+        0.795,
+        1.01
+      ],
+      [
+        0.991,
+        1.005
+      ],
+      [
+        1.192,
+        0.997
+      ],
+      [
+        1.397,
+        0.986
+      ],
+      [
+        1.598,
+        0.972
+      ],
+      [
+        1.799,
+        0.956
+      ],
+      [
+        1.973,
+        0.94
+      ]
+    ],
+    "trend": [
+      [
+        0,
+        0
+      ],
+      [
+        0.046,
+        0.211
+      ],
+      [
+        0.087,
+        0.385
+      ],
+      [
+        0.187,
+        0.707
+      ],
+      [
+        0.288,
+        0.834
+      ],
+      [
+        0.393,
+        0.894
+      ],
+      [
+        0.598,
+        0.945
+      ],
+      [
+        0.785,
+        0.951
+      ],
+      [
+        0.991,
+        0.94
+      ],
+      [
+        1.192,
+        0.921
+      ],
+      [
+        1.397,
+        0.899
+      ],
+      [
+        1.598,
+        0.875
+      ],
+      [
+        1.799,
+        0.851
+      ],
+      [
+        1.968,
+        0.829
+      ]
+    ],
+    "lower bound": [
+      [
+        0,
+        0
+      ],
+      [
+        0.046,
+        0.157
+      ],
+      [
+        0.091,
+        0.279
+      ],
+      [
+        0.187,
+        0.482
+      ],
+      [
+        0.288,
+        0.631
+      ],
+      [
+        0.393,
+        0.745
+      ],
+      [
+        0.594,
+        0.861
+      ],
+      [
+        0.795,
+        0.886
+      ],
+      [
+        0.991,
+        0.872
+      ],
+      [
+        1.192,
+        0.848
+      ],
+      [
+        1.397,
+        0.821
+      ],
+      [
+        1.598,
+        0.794
+      ],
+      [
+        1.799,
+        0.764
+      ],
+      [
+        1.986,
+        0.731
+      ]
+    ]
+  },
+  "interpolation": "Approximate graphical polylines within the extent of each original stroke.",
+  "verification": "Read all line styles, bounded plots and axis labels. Confirmed full-span guide knots against dark pixels of the visible traces; resolution is limited by the underlying figure."
+}

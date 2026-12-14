@@ -1,0 +1,313 @@
+{
+  "bbox": [
+    413.63586,
+    488.20042,
+    450.05291,
+    498.76042
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 21,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.45:at:pdf-0164-line-0021",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.45",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.45",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 164,
+  "raw_line_sha256": "1f0ce4930bf91af4e0790c862caebe73f1a3fc81396d2de94e91e66190275232",
+  "raw_page": "raw/part-06/page-0164.json",
+  "raw_page_sha256": "8c12f3439be0a53b9fa6dcb6ff73505a995fb9b2b16bb87bfe49ee4a26f28691",
+  "raw_text": "(6.2.45)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        180.12155,
+        400.1522,
+        432.14305,
+        410.25301
+      ],
+      "line": 12,
+      "text": "Figure 6.2.29 Torsional amplification factor Ax for plan irregularity."
+    },
+    {
+      "bbox": [
+        125.99944,
+        422.20052,
+        279.80647,
+        432.76052
+      ],
+      "line": 13,
+      "text": "2.5.7.7 Deflection and storey drift"
+    },
+    {
+      "bbox": [
+        125.99944,
+        442.15508,
+        486.12131,
+        453.55508
+      ],
+      "line": 14,
+      "text": "The deflections ((cid:23)(cid:27)) of level (cid:28) at the center of the mass shall be determined in"
+    },
+    {
+      "bbox": [
+        125.9989,
+        456.16042,
+        305.66332,
+        466.72052
+      ],
+      "line": 15,
+      "text": "accordance with the following equation:"
+    },
+    {
+      "bbox": [
+        227.5199,
+        466.00001,
+        249.65679,
+        476.98851
+      ],
+      "line": 16,
+      "text": "C "
+    },
+    {
+      "bbox": [
+        235.07901,
+        470.23025,
+        257.34551,
+        479.19425
+      ],
+      "line": 17,
+      "text": "d xe"
+    },
+    {
+      "bbox": [
+        198.51637,
+        473.67964,
+        223.20332,
+        484.63564
+      ],
+      "line": 18,
+      "text": " "
+    },
+    {
+      "bbox": [
+        207.23851,
+        478.03025,
+        211.2557,
+        486.99425
+      ],
+      "line": 19,
+      "text": "x"
+    },
+    {
+      "bbox": [
+        241.9199,
+        482.35251,
+        245.41916,
+        493.30851
+      ],
+      "line": 20,
+      "text": "I"
+    },
+    {
+      "bbox": [
+        413.63586,
+        488.20042,
+        450.05291,
+        498.76042
+      ],
+      "line": 21,
+      "text": "(6.2.45)"
+    },
+    {
+      "bbox": [
+        125.99837,
+        520.24042,
+        158.27522,
+        530.80042
+      ],
+      "line": 22,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        163.31955,
+        524.09188,
+        184.14306,
+        536.30188
+      ],
+      "line": 23,
+      "text": "C "
+    },
+    {
+      "bbox": [
+        169.4399,
+        528.82792,
+        174.66471,
+        538.81792
+      ],
+      "line": 24,
+      "text": "d"
+    },
+    {
+      "bbox": [
+        188.15737,
+        540.16042,
+        419.36555,
+        550.72042
+      ],
+      "line": 25,
+      "text": "Deflection amplification factor given in Table 6.2.19"
+    },
+    {
+      "bbox": [
+        162.30364,
+        544.0949,
+        188.22306,
+        556.30535
+      ],
+      "line": 26,
+      "text": " "
+    },
+    {
+      "bbox": [
+        169.7999,
+        548.86792,
+        178.83364,
+        558.85792
+      ],
+      "line": 27,
+      "text": "xe"
+    },
+    {
+      "bbox": [
+        191.87766,
+        560.20042,
+        388.65655,
+        570.76042
+      ],
+      "line": 28,
+      "text": "Deflection determined by an elastic analysis"
+    },
+    {
+      "bbox": [
+        164.0399,
+        565.8578,
+        176.90687,
+        576.67014
+      ],
+      "line": 29,
+      "text": "I "
+    },
+    {
+      "bbox": [
+        182.03766,
+        580.24042,
+        367.52162,
+        590.80042
+      ],
+      "line": 30,
+      "text": "Importance factor defined in Table 6.2.17"
+    },
+    {
+      "bbox": [
+        125.99924,
+        600.16042,
+        486.1087,
+        610.72042
+      ],
+      "line": 31,
+      "text": "The design storey drift at storey (cid:28) shall be computed as the difference of the"
+    },
+    {
+      "bbox": [
+        125.99924,
+        614.20042,
+        486.05385,
+        624.76042
+      ],
+      "line": 32,
+      "text": "deflections at the centers of mass at the top and bottom of the story under"
+    },
+    {
+      "bbox": [
+        125.99924,
+        628.24042,
+        190.70359,
+        638.80042
+      ],
+      "line": 33,
+      "text": "consideration:"
+    },
+    {
+      "bbox": [
+        199.9199,
+        631.67561,
+        260.70414,
+        644.21636
+      ],
+      "line": 34,
+      "text": "  "
+    },
+    {
+      "bbox": [
+        208.79891,
+        636.586,
+        273.79988,
+        646.87678
+      ],
+      "line": 35,
+      "text": "x x x1"
+    },
+    {
+      "bbox": [
+        413.63947,
+        648.16042,
+        450.05712,
+        658.72042
+      ],
+      "line": 36,
+      "text": "(6.2.46)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0164-l0021-0a8079460abd.png",
+    "pdf_page": 164,
+    "pixel_bbox": [
+      367,
+      1392,
+      1506,
+      1545
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "9cf7bc261949d3df9d905de7ee990725e876afafbef0ffe184c9637792ad3413",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    464.20042,
+    501.84,
+    514.76042
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.7.7"
+  ],
+  "transcription_status": "not_transcribed"
+}

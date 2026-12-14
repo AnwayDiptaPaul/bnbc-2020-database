@@ -1,0 +1,1173 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3219\n2.5.11 Non-Linear Time History Analysis (NTHA)\nNonlinear time history analysis (NTHA) shall consist of analysis of a\nmathematical model of the structure which incorporates the nonlinear\nhysteretic behavior of the structure’s components to determine its response,\nthrough methods of numerical integration, to ground acceleration time histories\ncompatible with the design response spectrum for the site. The analysis shall be\nperformed in accordance with the requirements of this Section. For the\npurposes of analysis, the structure shall be permitted to be considered to be\nfixed at the base or, alternatively, it shall be permitted to use realistic\nassumptions with regard to the stiffness of foundations. The acceleration time\nhistory (ground motion) is applied at the base of the structure. The advantage of\nthis procedure is that actual time dependent behavior of the structural response\nconsidering inelastic deformations in the structure can be obtained.\n2.5.11.1 Modeling (NTHA)\nA mathematical model of the structure shall be constructed that represents the\nspatial distribution of mass throughout the structure. The hysteretic behavior of\nelements shall be modeled consistent with suitable laboratory test data and\nshall account for all significant yielding, strength degradation, stiffness\ndegradation, and hysteretic pinching indicated by such test data. Strength of\nelements shall be based on expected values considering material over-strength,\nstrain hardening, and hysteretic strength degradation. As a minimum, a bilinear\nforce deformation relationship should be used at the element level. In\nreinforced concrete and masonry buildings, the elastic stiffness should\ncorrespond to that of cracked sections. Linear properties, consistent with the\nprovisions of Chapter 5 shall be permitted to be used for those elements\ndemonstrated by the analysis to remain within their linear range of response.\nThe structure shall be assumed to have a fixed base or, alternatively, it shall be\npermitted to use realistic assumptions with regard to the stiffness and load\ncarrying characteristics of the foundations consistent with site-specific soils\ndata and rational principles of engineering mechanics.\nFor regular structures with independent orthogonal seismic-force-resisting\nsystems, independent two dimensional models shall be permitted to be\nconstructed to represent each system. For structures having plan irregularity or\nstructures without independent orthogonal systems, a three-dimensional model\nincorporating a minimum of three dynamic degrees of freedom consisting of\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.93463,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.93463,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213219"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3219"
+    },
+    {
+      "bbox": [
+        126.11967,
+        113.32032,
+        348.89657,
+        123.88032
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.11967,
+            113.32032,
+            348.89657,
+            123.88032
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.5.11Non-LinearTimeHistoryAnalysis(NTHA)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "2.5.11 Non-Linear Time History Analysis (NTHA)"
+    },
+    {
+      "bbox": [
+        125.9999,
+        134.08032,
+        486.11068,
+        144.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            134.08032,
+            486.11068,
+            144.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Nonlineartimehistoryanalysis(NTHA)shallconsistofanalysisofa"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Nonlinear time history analysis (NTHA) shall consist of analysis of a"
+    },
+    {
+      "bbox": [
+        125.99788,
+        149.08062,
+        486.16795,
+        159.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            149.08062,
+            486.16795,
+            159.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "mathematicalmodelofthestructurewhichincorporatesthenonlinear"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "mathematical model of the structure which incorporates the nonlinear"
+    },
+    {
+      "bbox": [
+        125.99788,
+        164.08062,
+        486.12325,
+        174.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            164.08062,
+            486.12325,
+            174.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "hystereticbehaviorofthestructure’scomponentstodetermineitsresponse,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "hysteretic behavior of the structure’s components to determine its response,"
+    },
+    {
+      "bbox": [
+        125.99788,
+        179.08062,
+        486.10049,
+        189.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            179.08062,
+            486.10049,
+            189.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "throughmethodsofnumericalintegration,togroundaccelerationtimehistories"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "through methods of numerical integration, to ground acceleration time histories"
+    },
+    {
+      "bbox": [
+        125.99788,
+        194.08062,
+        486.1048,
+        204.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            194.08062,
+            486.1048,
+            204.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "compatiblewiththedesignresponsespectrumforthesite.Theanalysisshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "compatible with the design response spectrum for the site. The analysis shall be"
+    },
+    {
+      "bbox": [
+        125.99788,
+        209.08062,
+        486.10874,
+        219.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            209.08062,
+            486.10874,
+            219.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "performedinaccordancewiththerequirementsofthisSection.Forthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "performed in accordance with the requirements of this Section. For the"
+    },
+    {
+      "bbox": [
+        125.99788,
+        224.08062,
+        486.10667,
+        234.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            224.08062,
+            486.10667,
+            234.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "purposesofanalysis,thestructureshallbepermittedtobeconsideredtobe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "purposes of analysis, the structure shall be permitted to be considered to be"
+    },
+    {
+      "bbox": [
+        125.99788,
+        239.08062,
+        486.09227,
+        249.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            239.08062,
+            486.09227,
+            249.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "fixedatthebaseor,alternatively,itshallbepermittedtouserealistic"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "fixed at the base or, alternatively, it shall be permitted to use realistic"
+    },
+    {
+      "bbox": [
+        125.99788,
+        254.08062,
+        486.10908,
+        264.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            254.08062,
+            486.10908,
+            264.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "assumptionswithregardtothestiffnessoffoundations.Theaccelerationtime"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "assumptions with regard to the stiffness of foundations. The acceleration time"
+    },
+    {
+      "bbox": [
+        125.99788,
+        269.08062,
+        486.07767,
+        279.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            269.08062,
+            486.07767,
+            279.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "history(groundmotion)isappliedatthebaseofthestructure.Theadvantageof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "history (ground motion) is applied at the base of the structure. The advantage of"
+    },
+    {
+      "bbox": [
+        125.99788,
+        284.08062,
+        486.10805,
+        294.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            284.08062,
+            486.10805,
+            294.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "thisprocedureisthatactualtimedependentbehaviorofthestructuralresponse"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "this procedure is that actual time dependent behavior of the structural response"
+    },
+    {
+      "bbox": [
+        125.99788,
+        299.08062,
+        428.5267,
+        309.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            299.08062,
+            428.5267,
+            309.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "consideringinelasticdeformationsinthestructurecanbeobtained."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "considering inelastic deformations in the structure can be obtained."
+    },
+    {
+      "bbox": [
+        125.99788,
+        320.08062,
+        254.09216,
+        330.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            320.08062,
+            254.09216,
+            330.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.5.11.1Modeling(NTHA)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "2.5.11.1 Modeling (NTHA)"
+    },
+    {
+      "bbox": [
+        125.99788,
+        341.08062,
+        486.10431,
+        351.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            341.08062,
+            486.10431,
+            351.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Amathematicalmodelofthestructureshallbeconstructedthatrepresentsthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "A mathematical model of the structure shall be constructed that represents the"
+    },
+    {
+      "bbox": [
+        125.99788,
+        356.08062,
+        486.07685,
+        366.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            356.08062,
+            486.07685,
+            366.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "spatialdistributionofmassthroughoutthestructure.Thehystereticbehaviorof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "spatial distribution of mass throughout the structure. The hysteretic behavior of"
+    },
+    {
+      "bbox": [
+        125.99788,
+        371.08062,
+        486.09119,
+        381.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            371.08062,
+            486.09119,
+            381.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "elementsshallbemodeledconsistentwithsuitablelaboratorytestdataand"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "elements shall be modeled consistent with suitable laboratory test data and"
+    },
+    {
+      "bbox": [
+        125.99788,
+        386.08062,
+        485.98254,
+        396.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            386.08062,
+            485.98254,
+            396.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "shallaccountforallsignificantyielding,strengthdegradation,stiffness"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "shall account for all significant yielding, strength degradation, stiffness"
+    },
+    {
+      "bbox": [
+        125.99788,
+        401.08062,
+        486.08338,
+        411.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            401.08062,
+            486.08338,
+            411.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "degradation,andhystereticpinchingindicatedbysuchtestdata.Strengthof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "degradation, and hysteretic pinching indicated by such test data. Strength of"
+    },
+    {
+      "bbox": [
+        125.99788,
+        416.08062,
+        486.12467,
+        426.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            416.08062,
+            486.12467,
+            426.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "elementsshallbebasedonexpectedvaluesconsideringmaterialover-strength,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "elements shall be based on expected values considering material over-strength,"
+    },
+    {
+      "bbox": [
+        125.99788,
+        431.08062,
+        486.17618,
+        441.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            431.08062,
+            486.17618,
+            441.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "strainhardening,andhystereticstrengthdegradation.Asaminimum,abilinear"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "strain hardening, and hysteretic strength degradation. As a minimum, a bilinear"
+    },
+    {
+      "bbox": [
+        125.99788,
+        446.08062,
+        486.12638,
+        456.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            446.08062,
+            486.12638,
+            456.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "forcedeformationrelationshipshouldbeusedattheelementlevel.In"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "force deformation relationship should be used at the element level. In"
+    },
+    {
+      "bbox": [
+        125.99788,
+        461.08062,
+        486.09685,
+        471.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            461.08062,
+            486.09685,
+            471.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "reinforcedconcreteandmasonrybuildings,theelasticstiffnessshould"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "reinforced concrete and masonry buildings, the elastic stiffness should"
+    },
+    {
+      "bbox": [
+        125.99788,
+        476.08062,
+        486.10769,
+        486.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            476.08062,
+            486.10769,
+            486.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "correspondtothatofcrackedsections.Linearproperties,consistentwiththe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "correspond to that of cracked sections. Linear properties, consistent with the"
+    },
+    {
+      "bbox": [
+        125.99788,
+        491.08062,
+        486.09421,
+        501.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            491.08062,
+            486.09421,
+            501.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "provisionsofChapter5shallbepermittedtobeusedforthoseelements"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "provisions of Chapter 5 shall be permitted to be used for those elements"
+    },
+    {
+      "bbox": [
+        125.99788,
+        506.08062,
+        486.12881,
+        516.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            506.08062,
+            486.12881,
+            516.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "demonstratedbytheanalysistoremainwithintheirlinearrangeofresponse."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "demonstrated by the analysis to remain within their linear range of response."
+    },
+    {
+      "bbox": [
+        125.99788,
+        521.08062,
+        486.10632,
+        531.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            521.08062,
+            486.10632,
+            531.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Thestructureshallbeassumedtohaveafixedbaseor,alternatively,itshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "The structure shall be assumed to have a fixed base or, alternatively, it shall be"
+    },
+    {
+      "bbox": [
+        125.99788,
+        536.08062,
+        486.09021,
+        546.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            536.08062,
+            486.09021,
+            546.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "permittedtouserealisticassumptionswithregardtothestiffnessandload"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "permitted to use realistic assumptions with regard to the stiffness and load"
+    },
+    {
+      "bbox": [
+        125.99788,
+        551.08062,
+        486.09482,
+        561.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            551.08062,
+            486.09482,
+            561.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "carryingcharacteristicsofthefoundationsconsistentwithsite-specificsoils"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "carrying characteristics of the foundations consistent with site-specific soils"
+    },
+    {
+      "bbox": [
+        125.99788,
+        566.08062,
+        368.28948,
+        576.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            566.08062,
+            368.28948,
+            576.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "dataandrationalprinciplesofengineeringmechanics."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 48,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "data and rational principles of engineering mechanics."
+    },
+    {
+      "bbox": [
+        125.99788,
+        587.08062,
+        486.1713,
+        597.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            587.08062,
+            486.1713,
+            597.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Forregularstructureswithindependentorthogonalseismic-force-resisting"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "For regular structures with independent orthogonal seismic-force-resisting"
+    },
+    {
+      "bbox": [
+        125.99788,
+        602.08062,
+        485.99407,
+        612.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            602.08062,
+            485.99407,
+            612.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "systems,independenttwodimensionalmodelsshallbepermittedtobe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "systems, independent two dimensional models shall be permitted to be"
+    },
+    {
+      "bbox": [
+        125.99788,
+        617.08062,
+        486.16757,
+        627.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            617.08062,
+            486.16757,
+            627.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "constructedtorepresenteachsystem.Forstructureshavingplanirregularityor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "constructed to represent each system. For structures having plan irregularity or"
+    },
+    {
+      "bbox": [
+        125.99788,
+        632.08062,
+        486.10193,
+        642.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            632.08062,
+            486.10193,
+            642.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "structureswithoutindependentorthogonalsystems,athree-dimensionalmodel"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "structures without independent orthogonal systems, a three-dimensional model"
+    },
+    {
+      "bbox": [
+        125.99788,
+        647.08062,
+        486.08056,
+        657.64062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99788,
+            647.08062,
+            486.08056,
+            657.64062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "incorporatingaminimumofthreedynamicdegreesoffreedomconsistingof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "incorporating a minimum of three dynamic degrees of freedom consisting of"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 37,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 171,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3219       2.5.11 Non-Linear Time History Analysis (NTHA) Nonlinear time history analysis (NTHA) shall consist of analysis of a mathematical model of the structure which incorporates the nonlinear hysteretic behavior of the structure’s components to determine its response, through methods of numerical integration, to ground acceleration time histories compatible with the design response spectrum for the site. The analysis shall be performed in accordance with the requirements of this Section. For the purposes of analysis, the structure shall be permitted to be considered to be fixed at the base or, alternatively, it shall be permitted to use realistic assumptions with regard to the stiffness of foundations. The acceleration time history (ground motion) is applied at the base of the structure. The advantage of this procedure is that actual time dependent behavior of the structural response considering inelastic deformations in the structure can be obtained. 2.5.11.1 Modeling (NTHA) A mathematical model of the structure shall be constructed that represents the spatial distribution of mass throughout the structure. The hysteretic behavior of elements shall be modeled consistent with suitable laboratory test data and shall account for all significant yielding, strength degradation, stiffness degradation, and hysteretic pinching indicated by such test data. Strength of elements shall be based on expected values considering material over-strength, strain hardening, and hysteretic strength degradation. As a minimum, a bilinear force deformation relationship should be used at the element level. In reinforced concrete and masonry buildings, the elastic stiffness should correspond to that of cracked sections. Linear properties, consistent with the provisions of Chapter 5 shall be permitted to be used for those elements demonstrated by the analysis to remain within their linear range of response. The structure shall be assumed to have a fixed base or, alternatively, it shall be permitted to use realistic assumptions with regard to the stiffness and load carrying characteristics of the foundations consistent with site-specific soils data and rational principles of engineering mechanics. For regular structures with independent orthogonal seismic-force-resisting systems, independent two dimensional models shall be permitted to be constructed to represent each system. For structures having plan irregularity or structures without independent orthogonal systems, a three-dimensional model incorporating a minimum of three dynamic degrees of freedom consisting of BNBC 2020Part VIChapter 2",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3219\n2.5.11 Non-Linear Time History Analysis (NTHA)\nNonlinear time history analysis (NTHA) shall consist of analysis of a\nmathematical model of the structure which incorporates the nonlinear\nhysteretic behavior of the structure’s components to determine its response,\nthrough methods of numerical integration, to ground acceleration time histories\ncompatible with the design response spectrum for the site. The analysis shall be\nperformed in accordance with the requirements of this Section. For the\npurposes of analysis, the structure shall be permitted to be considered to be\nfixed at the base or, alternatively, it shall be permitted to use realistic\nassumptions with regard to the stiffness of foundations. The acceleration time\nhistory (ground motion) is applied at the base of the structure. The advantage of\nthis procedure is that actual time dependent behavior of the structural response\nconsidering inelastic deformations in the structure can be obtained.\n2.5.11.1 Modeling (NTHA)\nA mathematical model of the structure shall be constructed that represents the\nspatial distribution of mass throughout the structure. The hysteretic behavior of\nelements shall be modeled consistent with suitable laboratory test data and\nshall account for all significant yielding, strength degradation, stiffness\ndegradation, and hysteretic pinching indicated by such test data. Strength of\nelements shall be based on expected values considering material over-strength,\nstrain hardening, and hysteretic strength degradation. As a minimum, a bilinear\nforce deformation relationship should be used at the element level. In\nreinforced concrete and masonry buildings, the elastic stiffness should\ncorrespond to that of cracked sections. Linear properties, consistent with the\nprovisions of Chapter 5 shall be permitted to be used for those elements\ndemonstrated by the analysis to remain within their linear range of response.\nThe structure shall be assumed to have a fixed base or, alternatively, it shall be\npermitted to use realistic assumptions with regard to the stiffness and load\ncarrying characteristics of the foundations consistent with site-specific soils\ndata and rational principles of engineering mechanics.\nFor regular structures with independent orthogonal seismic-force-resisting\nsystems, independent two dimensional models shall be permitted to be\nconstructed to represent each system. For structures having plan irregularity or\nstructures without independent orthogonal systems, a three-dimensional model\nincorporating a minimum of three dynamic degrees of freedom consisting of\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

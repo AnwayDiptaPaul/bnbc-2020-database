@@ -1,0 +1,42 @@
+# masonry-design
+
+- [General](../records/b1/b1c5aaa491a299183bae4af9278ab2cd26660c79bd7d5209bff15550872af602.json) · `bnbc:2020:p06:chapter:7:clause:7.8.1`
+- [General](../records/22/22aefa4ff1f4df81c6a99c3f4c591d2fe43933bf13e5fa861347b8fa9ea41488.json) · `bnbc:2020:p06:chapter:7:clause:7.9.1`
+- [Grouted Masonry](../records/cb/cb51ab561d5987e700350463ad9965312b981f0cdf965d7e076b9cd10eea54eb.json) · `bnbc:2020:p06:chapter:7:clause:7.10.6`
+- [Hook](../records/03/03e2da8a9d978a35702f86ead5933db442eab9c59130b0a0c1891af267790dd9.json) · `bnbc:2020:p06:chapter:7:clause:7.8.5.6`
+- [Hooks](../records/c9/c942619db06dde8b8ca71c32a5da55e0f58e0c9fe5522b8a10743d5d831b92a8.json) · `bnbc:2020:p06:chapter:7:clause:7.6.6.6`
+- [Horizontal confining elements shall be placed in the plane of the wall](../records/da/da80966cf74744bea2e39da8aae7101985d4058e7666fab1d3b642dd2b19e45c.json) · `bnbc:2020:p06:chapter:7:clause:7.11.8.4`
+- [Horizontal wall reinforcement](../records/b2/b2346738373d6633523b1feb1726d2009979cd99abf5e863e594d98a6182f72e.json) · `bnbc:2020:p06:chapter:7:clause:7.11.4.4`
+- [In case of external walls of basement and plinth, stability requirements](../records/b2/b2e63932e01d8fc529da4106ebc9f53ecd8d7dc248e7e077f70b35b63c28d6bc.json) · `bnbc:2020:p06:chapter:7:clause:7.4.4.6`
+- [In case of load bearing buildings up to five storeys, stability](../records/f9/f99b574f3921970be642a08b033accfe91fd5f04c898f172c9cc8b2955b142b6.json) · `bnbc:2020:p06:chapter:7:clause:7.4.4.1`
+- [In case of walls exceeding 8 m in length, safety and adequacy of lateral](../records/e9/e9df1796d0bd633e025b1ee131b3b0e081952dca3a9b37f9795c1209bd6af5b4.json) · `bnbc:2020:p06:chapter:7:clause:7.4.4.2`
+- [In case of walls exceeding 8 m in length, safety and adequacy of lateral](../records/0e/0e2aeefcf2af17d73a4206b2c5314229287c9381be2b307062a464ff6e1da420.json) · `bnbc:2020:p06:chapter:7:clause:7.4.4.4`
+- [In the verification of confined masonry members subjected to](../records/43/43eb0fbbbfc4394f53b529f27b33dc68af29fbb0cec408f387f8024bcfee4740.json) · `bnbc:2020:p06:chapter:7:clause:7.11.5.1`
+- [In the verification of confined masonry members subjected to lateral](../records/a6/a67cfdee1b367f9ab3c48590f7eed1560f6d8fb582e70895e366df07f7476424.json) · `bnbc:2020:p06:chapter:7:clause:7.11.5.3`
+- [In the verification of confined masonry members subjected to shear](../records/1d/1db109202f2b030e63463a4a1a642cd495f176e484a8d089e2ebcef00a2a857c.json) · `bnbc:2020:p06:chapter:7:clause:7.11.5.2`
+- [Introduction](../records/c5/c53fb99f4bd756aa775380eb6d3f197c2e8426753dcc2101fc0317916ddac0df.json) · `bnbc:2020:p06:chapter:7:clause:7.1`
+- [Joint Reinforcement and Protection of Ties](../records/e8/e8f43ccae0e1be4b4e9dbbd02148c4113ae04a8d5c35da3e3ab462cda8298110.json) · `bnbc:2020:p06:chapter:7:clause:7.4.6`
+- [Lap splices may not be less than 60 bar diameters or 500 mm in](../records/f4/f4d48ebc088208656b8783ef1cdfa8cd54684e01a2872d4cccadc0506ee174ea.json) · `bnbc:2020:p06:chapter:7:clause:7.11.8.11`
+- [Lateral Force Resistance](../records/f5/f5ba16143292d13556fc6fde4e6093396e7f8750ed522a87d6d418cfd3dba2fa.json) · `bnbc:2020:p06:chapter:7:clause:7.9.8`
+- [Lateral support](../records/df/dfcc7b0ec2828f0e43ca7869db139bc1f01666f6b6f3d6d2f0ccc728b45bb4b2.json) · `bnbc:2020:p06:chapter:7:clause:7.4.3.3`
+- [Lateral support](../records/a0/a01e27b946f5b03e043eb9fba055d5cb1b2a52e6b7e1bf93f2ba7e882251a58f.json) · `bnbc:2020:p06:chapter:7:clause:7.6.5.3`
+- [Load combinations](../records/75/755377c9eb2b34d5047548138c1c9834d7745cdb2e22c97937015551ec751379.json) · `bnbc:2020:p06:chapter:7:clause:7.4.8.5`
+- [Load dispersion](../records/a5/a5cc86b81b2ec06d277f882e874b3eb41f3cf6af509b8a12450d6c64a119dfc8.json) · `bnbc:2020:p06:chapter:7:clause:7.4.8.2`
+- [Load Test](../records/ed/ed2e94f45a40eda9a1cadf464cc44300529ecca6e268d7c3178f1bd8382f797f.json) · `bnbc:2020:p06:chapter:7:clause:7.3.10`
+- [Loads](../records/24/247de6f84994132fb916ced1a52122b98e62a9d15e5a40cd362c5c9533ff4fa4.json) · `bnbc:2020:p06:chapter:7:clause:7.8.2`
+- [Loads and Load Combination](../records/21/21e06d06116165bf110344a6a698defaa682a83cb418364aaf6d727cb57a0aa7.json) · `bnbc:2020:p06:chapter:7:clause:7.4.8`
+- [Loads on non-bearing wall](../records/91/91388b7d7187724f0006f18d54fb51c0b7f26ceee45a2313f06a40c95db4a621.json) · `bnbc:2020:p06:chapter:7:clause:7.4.8.4`
+- [Masonry Prism Testing: The compressive strength of masonry based on](../records/f6/f6cb9156fbafa587177d34522398b07dba9ec992b88ab7eca2cb59c8684fa472.json) · `bnbc:2020:p06:chapter:7:clause:7.3.3.1`
+- [Masonry structures shall be designed based on working stress and](../records/e1/e18d7e15765611ccb189da70cd65263ea4ebda84cf99abf446671e2e779db18a.json) · `bnbc:2020:p06:chapter:7:clause:7.4.2.1`
+- [Masonry Units](../records/cc/cce0126ac4061d3aea0c5d7089ed0281ff1a1416e221d3e35238dc1820a5fc36.json) · `bnbc:2020:p06:chapter:7:clause:7.2.2`
+- [Masonry units and mortar](../records/8a/8a6dfa9087af9d2b457a0d9a5b14f9c6e7af3004c86c2378c194a36dfcce1156.json) · `bnbc:2020:p06:chapter:7:clause:7.11.4.2`
+- [Masonry walls shall be provided around all sides of floor and roof](../records/74/74ecbdd55db50994b30610a7bcb15444ff4480b9e84555138e41f373a489e0ef.json) · `bnbc:2020:p06:chapter:7:clause:7.9.8.3`
+- [Materials](../records/e6/e63d97ea2c7c98c9862ddfcf2772b97f357858f42ab6409e35a30c45fbf3f152.json) · `bnbc:2020:p06:chapter:7:clause:7.2`
+- [Materials](../records/17/17561e058e0c5bf260f052e0ca73894ad85a7164ce76b4d53c79b03f7143e656.json) · `bnbc:2020:p06:chapter:7:clause:7.8.3`
+- [Materials](../records/ec/ec8ea5682228835f95b78b1f8e847350ddf60f94e5e0c8ca1f3bcad0a427f116.json) · `bnbc:2020:p06:chapter:7:clause:7.9.2`
+- [Maximum reinforcement size](../records/ee/ee1b73e1f634814c7ab8adc42bd644c82d33ec8222f3e6c3ecf6a5536320ee1c.json) · `bnbc:2020:p06:chapter:7:clause:7.6.6.2`
+- [Minimum Design Dimensions](../records/e3/e3cedb886b2263a7a9fe9c96230eaf3c5c42491d4d802f6f201b059fb4d6a579.json) · `bnbc:2020:p06:chapter:7:clause:7.4.9`
+- [Minimum dimension](../records/67/67650360a2297aa995037665f15cf2c4356a8dc870975e843ac264eb040a89de.json) · `bnbc:2020:p06:chapter:7:clause:7.8.5.4`
+- [Minimum edge distance, ‡1!](../records/8c/8c52c5c52dd96c0d80381968f0fad2148b45c9e4f95b83f9c59ba8098b6b03ce.json) · `bnbc:2020:p06:chapter:7:clause:7.3.9.6`
+- [Minimum embedment depth, ‡1](../records/6c/6cd6a81a103d381e1070b33dda8183e2f3365e372ba49bac1f71fb577a45baa1.json) · `bnbc:2020:p06:chapter:7:clause:7.3.9.7`
+- [Minimum spacing between bolts](../records/89/8999f5e721246212b251564c7ffe5e2a7d1df7799e7f8492f14e601f4f939e8a.json) · `bnbc:2020:p06:chapter:7:clause:7.3.9.8`

@@ -1,0 +1,233 @@
+{
+  "bbox": [
+    449.40379,
+    408.9416,
+    486.07693,
+    418.9016
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 20,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.98:at:pdf-0816-line-0020",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.98",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.98",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 816,
+  "raw_line_sha256": "78468dc9afca1a4fcc66f229d7b96875800e8eed7ac4bcccba46a8f8f50b1a39",
+  "raw_page": "raw/part-06/page-0816.json",
+  "raw_page_sha256": "6889e2bd82f6d765bdcf576db29bfebb09148b3d97a281a37db431402852e1f7",
+  "raw_text": "(6.10.98)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        169.19327,
+        310.1816,
+        318.76262,
+        320.1416
+      ],
+      "line": 14,
+      "text": "(b) For sections with slender flanges"
+    },
+    {
+      "bbox": [
+        449.28594,
+        334.3016,
+        486.07764,
+        344.2616
+      ],
+      "line": 15,
+      "text": "(6.10.97)"
+    },
+    {
+      "bbox": [
+        198.00029,
+        345.7106,
+        253.52821,
+        356.2706
+      ],
+      "line": 16,
+      "text": "(cid:23)(cid:11) = %O(cid:7)(cid:8)(cid:8)"
+    },
+    {
+      "bbox": [
+        188.99749,
+        359.9816,
+        485.90049,
+        369.9416
+      ],
+      "line": 17,
+      "text": "Where, is the effective section modulus determined with the effective"
+    },
+    {
+      "bbox": [
+        220.68018,
+        371.3906,
+        239.00791,
+        381.9506
+      ],
+      "line": 18,
+      "text": "O(cid:7)(cid:8)(cid:8)"
+    },
+    {
+      "bbox": [
+        188.99849,
+        378.9416,
+        355.46231,
+        388.9016
+      ],
+      "line": 19,
+      "text": "width of the compression flange taken as:"
+    },
+    {
+      "bbox": [
+        449.40379,
+        408.9416,
+        486.07693,
+        418.9016
+      ],
+      "line": 20,
+      "text": "(6.10.98)"
+    },
+    {
+      "bbox": [
+        255.23997,
+        413.0905,
+        316.34152,
+        420.6506
+      ],
+      "line": 21,
+      "text": "' Ê.×Í '"
+    },
+    {
+      "bbox": [
+        197.99994,
+        420.3506,
+        341.44075,
+        432.1706
+      ],
+      "line": 22,
+      "text": "(cid:9)(cid:7) =1.92(cid:18)‹ K” Û1− (cid:2)⁄(cid:12) ‹ K” Ü—(cid:9)"
+    },
+    {
+      "bbox": [
+        125.99341,
+        451.77308,
+        249.30132,
+        462.1016
+      ],
+      "line": 23,
+      "text": "10.6.7.3 Web local buckling"
+    },
+    {
+      "bbox": [
+        125.99341,
+        475.4216,
+        441.01,
+        485.3816
+      ],
+      "line": 24,
+      "text": "(a) For compact sections, the limit state of web local buckling does not apply."
+    },
+    {
+      "bbox": [
+        125.99241,
+        498.5816,
+        287.19828,
+        508.5416
+      ],
+      "line": 25,
+      "text": "(b) For sections with noncompact webs"
+    },
+    {
+      "bbox": [
+        449.28009,
+        530.7415,
+        486.07142,
+        540.7015
+      ],
+      "line": 26,
+      "text": "(6.10.99)"
+    },
+    {
+      "bbox": [
+        343.92156,
+        534.2905,
+        368.07964,
+        542.4506
+      ],
+      "line": 27,
+      "text": "/ K”"
+    },
+    {
+      "bbox": [
+        198.00033,
+        541.6705,
+        439.26581,
+        552.7106
+      ],
+      "line": 28,
+      "text": "(cid:23)(cid:11) =(cid:23)(cid:14)−Ã(cid:23)(cid:14)− %O&Äì0.305 ‹ −0.738í—(cid:23)(cid:14)"
+    },
+    {
+      "bbox": [
+        341.88144,
+        546.4105,
+        366.74156,
+        553.9706
+      ],
+      "line": 29,
+      "text": "(cid:12)™ '"
+    },
+    {
+      "bbox": [
+        125.99092,
+        562.5415,
+        212.16063,
+        572.5015
+      ],
+      "line": 30,
+      "text": "10.6.8 Round HSS"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0816-l0020-b851420d552f.png",
+    "pdf_page": 816,
+    "pixel_bbox": [
+      367,
+      1154,
+      1506,
+      1305
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "c6813a6bd1694f5aa348bc806ebf5708ace990729cfd169aeb930109e75a5726",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    384.9416,
+    501.84,
+    434.9016
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.6.7.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

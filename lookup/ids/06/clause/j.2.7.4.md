@@ -1,0 +1,1 @@
+- [Shear strength provided by shear reinforcement](../../../records/48/4820b20f42cb22cb84b09d60a0a70027b200186948b466807e3dd8b85e37b272.json) · PDF 1239

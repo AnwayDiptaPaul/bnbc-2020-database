@@ -1,0 +1,29 @@
+{
+  "label": "Table 6.4.7",
+  "pdf_page": 358,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/08/p0358.webp",
+  "columns": [
+    "group",
+    "rupture R′ N/mm²",
+    "bending E 10³ N/mm²"
+  ],
+  "rows": [
+    [
+      "A",
+      "R′ > 70",
+      "E > 9"
+    ],
+    [
+      "B",
+      "50 < R′ ≤ 70",
+      "6 < E ≤ 9"
+    ],
+    [
+      "C",
+      "30 < R′ ≤ 50",
+      "3 < E ≤ 6"
+    ]
+  ],
+  "verification": "Read the three pairs of strict and inclusive inequalities in the image."
+}

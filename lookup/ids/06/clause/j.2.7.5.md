@@ -1,0 +1,1 @@
+- [Combined shear and torsion](../../../records/9f/9fe93eb469d76f2ea1fb6bfc997424e164705bf7a250d5b8ca87c310d8562f94.json) · PDF 1241

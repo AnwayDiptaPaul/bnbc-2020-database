@@ -1,0 +1,1 @@
+- [In nodal zones bounded by struts or bearing areas, or both, β = 1.0](../../../records/4b/4bffd45028d857dd10fec49240fafc31a038ba378662d72bb7082e09dbf1c6ba.json) · PDF 1228

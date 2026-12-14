@@ -1,0 +1,233 @@
+{
+  "bbox": [
+    444.36562,
+    451.0615,
+    486.07863,
+    461.0216
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 26,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.162:at:pdf-0855-line-0026",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.162",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.162",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 855,
+  "raw_line_sha256": "d68c67d10fbf40762f3de8caea64458e623b2d389f43c81ab7a6c0d84b846640",
+  "raw_page": "raw/part-06/page-0855.json",
+  "raw_page_sha256": "f8213c568b54f7313f113a2f2ed1800f9d98e9596def93095dc6db5f29284376",
+  "raw_text": "(6.10.162)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        392.87799,
+        355.5002,
+        411.35833,
+        364.5002
+      ],
+      "line": 20,
+      "text": "{ J(cid:11)"
+    },
+    {
+      "bbox": [
+        125.99303,
+        361.9016,
+        385.84486,
+        371.8616
+      ],
+      "line": 21,
+      "text": "strength, of welds is permitted to be determined as follows:"
+    },
+    {
+      "bbox": [
+        162.7178,
+        372.7802,
+        183.5776,
+        381.7802
+      ],
+      "line": 22,
+      "text": "J(cid:11)/Ω"
+    },
+    {
+      "bbox": [
+        206.88034,
+        391.0616,
+        333.31247,
+        401.0216
+      ],
+      "line": 23,
+      "text": "= 0.75 (LRFD) = 2.00 (ASD)"
+    },
+    {
+      "bbox": [
+        198.00064,
+        401.9402,
+        276.09959,
+        410.9402
+      ],
+      "line": 24,
+      "text": "{ Ω"
+    },
+    {
+      "bbox": [
+        125.99633,
+        420.3416,
+        419.36703,
+        430.3016
+      ],
+      "line": 25,
+      "text": "(a) For a linear weld group loaded in-plane through the center of gravity"
+    },
+    {
+      "bbox": [
+        444.36562,
+        451.0615,
+        486.07863,
+        461.0216
+      ],
+      "line": 26,
+      "text": "(6.10.162)"
+    },
+    {
+      "bbox": [
+        197.99961,
+        462.6338,
+        250.2838,
+        473.6738
+      ],
+      "line": 27,
+      "text": "J(cid:11) = (cid:16)(cid:1)(cid:16)"
+    },
+    {
+      "bbox": [
+        143.99744,
+        480.9415,
+        173.12351,
+        490.9015
+      ],
+      "line": 28,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        444.36427,
+        512.0215,
+        486.07511,
+        521.9815
+      ],
+      "line": 29,
+      "text": "(6.10.163)"
+    },
+    {
+      "bbox": [
+        334.44152,
+        518.4937,
+        345.45048,
+        526.5337
+      ],
+      "line": 30,
+      "text": "(cid:20).Ì"
+    },
+    {
+      "bbox": [
+        202.55996,
+        523.2337,
+        356.89438,
+        534.6337
+      ],
+      "line": 31,
+      "text": "(cid:16) = 0.60 '(((1.0+0.506(cid:19)7 8)"
+    },
+    {
+      "bbox": [
+        143.99293,
+        542.0215,
+        163.63865,
+        551.9815
+      ],
+      "line": 32,
+      "text": "And,"
+    },
+    {
+      "bbox": [
+        185.51978,
+        572.0215,
+        342.48261,
+        581.9815
+      ],
+      "line": 33,
+      "text": "= electrode classification number, MPa"
+    },
+    {
+      "bbox": [
+        167.2796,
+        584.5705,
+        182.43116,
+        592.1305
+      ],
+      "line": 34,
+      "text": "'(("
+    },
+    {
+      "bbox": [
+        170.51943,
+        598.5415,
+        448.02676,
+        608.5015
+      ],
+      "line": 35,
+      "text": "= angle of loading measured from the weld longitudinal axis, degrees"
+    },
+    {
+      "bbox": [
+        161.99965,
+        609.9505,
+        167.93363,
+        620.5105
+      ],
+      "line": 36,
+      "text": "8"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0855-l0026-f8ea166d1d97.png",
+    "pdf_page": 855,
+    "pixel_bbox": [
+      367,
+      1281,
+      1506,
+      1432
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "2ed7a6ec6e67ce567c3cf758463bf687b50f476824d7bee101299b83d7c5ef92",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    427.0615,
+    501.84,
+    477.0216
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.10.2.4"
+  ],
+  "transcription_status": "not_transcribed"
+}

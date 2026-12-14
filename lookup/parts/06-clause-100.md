@@ -1,0 +1,36 @@
+- [K.5.2 · Concrete Breakout Strength of Anchor in Tension](../records/f5/f5b0c56094b661213d4cb9d876866ad9581522675eda362cafca27bffd24ad0a.json) · PDF 1273
+- [K.5.2.1 · The nominal concrete breakout strength, or , of a single anchor or](../records/9a/9a647d5e5b5ca1118ea243457545d4f450d43ceb68c837993a231071cdca8ff6.json) · PDF 1273
+- [K.5.2.2 · The basic concrete breakout strength of a single anchor in tension in cracked](../records/1e/1ebc01dc9014d9cc75376863f755c362251e9c89b9bfd6f3b2be29bd5e375395.json) · PDF 1274
+- [K.5.2.3 · If anchors are located less than from three or more edges, the value of](../records/da/da81db8c6e0e82cf6429b37116d5a3836bb6c088368dd5db67e7daa33bf63e65.json) · PDF 1275
+- [K.5.2.4 · The modification factor for anchor groups loaded eccentrically in tension,](../records/74/74d898ee0fe7468037095f9252bcefd663ba5fa8d270400c4e3f58233c9ba528.json) · PDF 1276
+- [K.5.2.5 · For single anchors or anchor groups loaded in tension, the modification factor](../records/2a/2a8cf0de0c87abae7be9e99cc651138c80828eb0024d6459caf26b9099399d75.json) · PDF 1277
+- [K.5.2.6 · When anchors are located in a region of a concrete member where analysis](../records/08/08fce11c5cb74ebb335093dffa8a09641ec589e772b4f5b5d9bcfde80d36e319.json) · PDF 1278
+- [K.5.2.7 · The modification factor for post-installed anchors designed for uncracked](../records/dc/dc8087db41d4f4e4969657509fb82a94cdba42e294915c0af76d0f9aa47f883a.json) · PDF 1279
+- [K.5.2.8 · Where an additional plate or washer is added at the head of the anchor, it shall](../records/07/07f6bbbf289cb33ebf028f3348d1851de94463cb7ff73fa93876e4e4323d28a0.json) · PDF 1279
+- [K.5.2.9 · Where anchor reinforcement is developed in accordance with Sec. 8.3 on both](../records/9b/9b17fc91bd8455524e7092c0799c908c090a3b1359f6cd2e57542c2b3fe0efaa.json) · PDF 1280
+- [K.5.3 · Pullout Strength of Anchor in Tension](../records/ee/ee503103c7fefc809a5348227f939b24fec3d0a39e41f7c87ee029fbbf6656ca.json) · PDF 1281
+- [K.5.3.1 · The nominal pullout strength of a single anchor in tension, , shall not exceed](../records/9c/9c0fc4fef293e9be6260bf95d06e6e29b00b42fb8937ec4bd7b2e273eeab5629.json) · PDF 1281
+- [K.5.3.2 · The values of for post-installed expansion and undercut anchors shall be](../records/7b/7bb56bca7682b1d21ee9d35997f537db4685421dc381adf14e18092a0377dabb.json) · PDF 1281
+- [K.5.3.3 · It shall be permitted to evaluate the pullout strength in tension for single cas](../records/10/106f84ef46d4c46527a715aa10f7cc7cc4396613fcb1b18965698974e082c5c7.json) · PDF 1281
+- [K.5.3.4 · For a single headed stud or headed bolt, the pullout strength in tension, , for](../records/88/885e64c6a54962cf3b73fad3575c8b00d16785b90ffaa597ba27c2bbc181e1ae.json) · PDF 1281
+- [K.5.3.5 · For a single hooked bolt, the pullout strength in tension, , for use in Eq.](../records/ad/ad5726ea5dc99eff5e1ded15e4fc4b456b0cc367872620828b3a035247e0c34f.json) · PDF 1281
+- [K.5.3.6 · When an anchor is located in a region of a concrete member where analysis](../records/b2/b2ba955d38b85e767d808d71de4c838ba19768a4c2957d929c7b699043257fb3.json) · PDF 1282
+- [K.5.4 · Concrete Side-Face Blowout Strength of a Headed Anchor in Tension](../records/a8/a859a82bdb914021cbfbddc259cf465f687985d6476fdef3899d6304140bafe0.json) · PDF 1282
+- [K.5.4.1 · With deep embedment close to an edge ℎ , the nominal side-face](../records/25/2508ca3a0279ca76b993146f2531db0e814504ad696ef433be4d1d87c88b3d67.json) · PDF 1282
+- [K.5.4.2 · For multiple headed anchors with deep embedment close to an edge (ℎ](../records/f0/f0730d81af1630bab1507d4e40aac86fee761adbd46b18e9d97bd9028f9d80a8.json) · PDF 1282
+- [K.6 · Design Requirements for Shear Loading](../records/fa/fa25f0679d33da959aa01a6a5a3ec166fb446fc4677790a8c761be60dc432b0a.json) · PDF 1283
+- [K.6.1 · Steel Strength of Anchor in Shear](../records/a7/a7ecd31fafbb38e7b0d3ffa89d130e664f65c5c450cf7d08223c909eecb113e3.json) · PDF 1283
+- [K.6.1.1 · For an anchor in shear, the nominal strength governed by steel, , shall be](../records/66/663a7d70ea8bccbe4fc21bff09f594c5bc3e6df798da8c6891d02b17a9bb44a4.json) · PDF 1283
+- [K.6.1.2 · For a single anchor or group of anchors in shear, the nominal strength, , shall](../records/fb/fb3ee96d4eb71fd1630fe515460f21af786df783ccfff55f19abe8a3dd672bdf.json) · PDF 1283
+- [K.6.1.3 · Where anchors are used with built-up grout pads, the nominal strengths of Sec](../records/30/303372b16fcb608084c73ad5d10bfb4a7925454fab12c592e4a96c3f9f528c59.json) · PDF 1284
+- [K.6.2 · Concrete Breakout Strength of Anchor in Shear](../records/58/58d02c81e3560ce99358421918594046a165dfdbe021b65115816708be2c881d.json) · PDF 1284
+- [K.6.2.1 · The nominal concrete breakout strength, or , in shear of a single anchor](../records/8e/8ee36fbf0e2d9570056d220b285d5fcf5c0c18b7f1fce55279325c52af6a51b5.json) · PDF 1284
+- [K.6.2.2 · For a single anchor in cracked concrete, the basic concrete breakout strength in](../records/f2/f2a1c9b629277c5e9aae5fde5ff69a5abb79c9f1ae6b18f06dc0784e7ee88920.json) · PDF 1286
+- [K.6.2.3 · For cast-in headed studs, headed bolts, or hooked bolts that are continuously](../records/c2/c2cb3d88953c640d8df8c719de94f11f2868fb3d3f6175a023b92f63198114bf.json) · PDF 1288
+- [K.6.2.4 · If anchors are influenced by three or more edges, the value of used in Eq.](../records/95/9527128f4a7af6d79d3b82a1b4703d743da108a3dc91f460307cb9984bb09f70.json) · PDF 1289
+- [K.6.2.5 · The modification factor for anchor groups loaded eccentrically in shear, ,](../records/ea/eab5a8f78866c61ea1d6fbd0c257eaaba9bef30a2b254eb24c404d10777c8f54.json) · PDF 1289
+- [K.6.2.6 · The modification factor for edge effect for a single anchor or group of anchors](../records/34/343d745931cc156a66a874fba7c87b5712cdd7c532db958802123a9ec17667a0.json) · PDF 1290
+- [K.6.2.7 · For anchors located in a region of a concrete member where analysis indicates](../records/d5/d5da0dee47210fe2a48f3176b13a3a96e05b82518dcb3fa0237ed17f58116ef3.json) · PDF 1291
+- [K.6.2.8 · The modification factor for anchors located in a concrete member where ℎ](../records/cc/ccb073cf04642e5a64bbbbe7c7d1804c3c5d1330e45aee7281064127f63aeb74.json) · PDF 1291
+- [K.6.2.9 · Where anchor reinforcement is either developed in accordance with Sec 8.2 on](../records/21/21fcf77c1f28152ee29b4de07f62ea8bd52a56b94c43423ad2a5ab7a5f3bee73.json) · PDF 1291
+- [K.6.3 · Concrete Pryout Strength of Anchor in Shear](../records/c0/c04dc9679c98aa4255669ac274865fce33716d246713520850da35492c752c23.json) · PDF 1293

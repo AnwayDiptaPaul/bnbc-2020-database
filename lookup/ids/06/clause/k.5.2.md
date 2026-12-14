@@ -1,0 +1,1 @@
+- [Concrete Breakout Strength of Anchor in Tension](../../../records/f5/f5b0c56094b661213d4cb9d876866ad9581522675eda362cafca27bffd24ad0a.json) · PDF 1273

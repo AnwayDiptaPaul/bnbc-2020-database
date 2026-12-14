@@ -1,0 +1,273 @@
+{
+  "bbox": [
+    444.36196,
+    128.7417,
+    486.07565,
+    138.7017
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 3,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.221:at:pdf-0891-line-0003",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.221",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.221",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 891,
+  "raw_line_sha256": "cd6acb2e7c1ca85eb156e8c069a803339b27631a3ff70beb51f75336689cf812",
+  "raw_page": "raw/part-06/page-0891.json",
+  "raw_page_sha256": "5f6fe99d7d41bd5dc4b95a425940610fc754e5b8cf58a809d55af27b715be41f",
+  "raw_text": "(6.10.221)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        97.1814,
+        309.73984,
+        107.1414
+      ],
+      "line": 2,
+      "text": "For the limit state of chord wall plastification,"
+    },
+    {
+      "bbox": [
+        444.36196,
+        128.7417,
+        486.07565,
+        138.7017
+      ],
+      "line": 3,
+      "text": "(6.10.221)"
+    },
+    {
+      "bbox": [
+        263.27957,
+        132.8136,
+        328.52584,
+        144.96204
+      ],
+      "line": 4,
+      "text": "(cid:21) (cid:21) 0 ˜"
+    },
+    {
+      "bbox": [
+        197.99984,
+        140.3136,
+        274.26127,
+        151.4736
+      ],
+      "line": 5,
+      "text": "H(cid:11)6(cid:19)78 = %(cid:18) È"
+    },
+    {
+      "bbox": [
+        274.31856,
+        144.4536,
+        297.20958,
+        152.8536
+      ],
+      "line": 6,
+      "text": "((cid:20)E )"
+    },
+    {
+      "bbox": [
+        299.5199,
+        140.3139,
+        307.75111,
+        151.3539
+      ],
+      "line": 7,
+      "text": "+"
+    },
+    {
+      "bbox": [
+        310.19957,
+        144.4539,
+        324.08462,
+        152.8539
+      ],
+      "line": 8,
+      "text": "((cid:20)E"
+    },
+    {
+      "bbox": [
+        329.75934,
+        140.3139,
+        360.13429,
+        152.4939
+      ],
+      "line": 9,
+      "text": ")Ç.þÉI(cid:8)"
+    },
+    {
+      "bbox": [
+        288.11929,
+        148.92204,
+        329.50426,
+        156.96234
+      ],
+      "line": 10,
+      "text": ", ,"
+    },
+    {
+      "bbox": [
+        241.19932,
+        159.9417,
+        375.43016,
+        169.9017
+      ],
+      "line": 11,
+      "text": "(LRFD) (ASD)"
+    },
+    {
+      "bbox": [
+        197.99966,
+        171.3507,
+        346.51942,
+        181.9107
+      ],
+      "line": 12,
+      "text": "{ =1.00 Ω=1.50"
+    },
+    {
+      "bbox": [
+        125.99273,
+        186.1016,
+        343.88476,
+        196.0617
+      ],
+      "line": 13,
+      "text": "This limit state need not be checked when ."
+    },
+    {
+      "bbox": [
+        301.43956,
+        197.5106,
+        341.48296,
+        208.0706
+      ],
+      "line": 14,
+      "text": "m >0.85"
+    },
+    {
+      "bbox": [
+        125.99355,
+        205.4216,
+        315.35657,
+        215.3816
+      ],
+      "line": 15,
+      "text": "For the limit state of shear yielding (punching),"
+    },
+    {
+      "bbox": [
+        444.3629,
+        225.9416,
+        486.07581,
+        235.9016
+      ],
+      "line": 16,
+      "text": "(6.10.222)"
+    },
+    {
+      "bbox": [
+        197.99988,
+        237.0338,
+        344.6567,
+        248.5538
+      ],
+      "line": 17,
+      "text": "H(cid:11)6(cid:19)78 = 0.6 %(cid:18)(cid:22)Î2t+2m(cid:7)FMÏ"
+    },
+    {
+      "bbox": [
+        241.19948,
+        247.5416,
+        375.43032,
+        257.5016
+      ],
+      "line": 18,
+      "text": "(LRFD) (ASD)"
+    },
+    {
+      "bbox": [
+        197.99982,
+        258.9506,
+        346.51958,
+        269.5106
+      ],
+      "line": 19,
+      "text": "{ =0.95 Ω=1.58"
+    },
+    {
+      "bbox": [
+        125.99289,
+        267.7016,
+        485.89185,
+        277.6616
+      ],
+      "line": 20,
+      "text": "In Eq. 6.10.222, the effective outside punching parameter shall not"
+    },
+    {
+      "bbox": [
+        125.99155,
+        278.7506,
+        442.93624,
+        291.8216
+      ],
+      "line": 21,
+      "text": "exceed . m(cid:7)FM =5m⁄r"
+    },
+    {
+      "bbox": [
+        156.118,
+        293.2706,
+        162.5052,
+        303.8306
+      ],
+      "line": 22,
+      "text": "m"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0891-l0003-4b673cdbee46.png",
+    "pdf_page": 891,
+    "pixel_bbox": [
+      367,
+      314,
+      1506,
+      465
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "2591a54cf188a390dadecd66e30f6ce8e77e34fb324da97c71f67b6fe5db1cf5",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    104.7417,
+    501.84,
+    154.7017
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.11.2.3.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

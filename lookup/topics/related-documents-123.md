@@ -1,0 +1,42 @@
+# related-documents
+
+- [evsjv‡`k](../records/bc/bcd9efbdc6690470d9e5d0f38b7124f68922f09dd923e5b97bcd81f66a66b7bc.json) · `dap:2022-2035:v2:pdf:0003`
+- [Grid Index on RS Mouza of DMDP Area](../records/8e/8e29b43cc362cfefd9c181343c2a1681c10ec13252591b14904ce326fbf30a08.json) · `related-Dhaka Green Index Map:pdf:0001`
+- [i. ফু টপাত ক�োথায় দেওয়া হবে](../records/4b/4b1b6f8b4a87a4c3574311bce159e0eef50fe2470f8ee37bdb5c80500144c2b0.json) · `dap:2022-2035:v1:pdf:0197`
+- [i. বিবরণ](../records/81/810d12fbb3a46b3b5ff8555c0d2f6288daf31feacec2ffb3e971612cdf52c64d.json) · `dap:2022-2035:v1:pdf:0094`
+- [ii. উদ্দেশ্য এবং কাঙ্ক্ষিত ফল](../records/f0/f0e38fcbfdcfdab23709e0d874924e8358001f0196a8797edd8d17d5418b4616.json) · `dap:2022-2035:v1:pdf:0096`
+- [ii. উদ্দেশ্য এবং কাঙ্ক্ষিত ফল](../records/95/95905e3182980ba753d27a0051674a9ff4203f4218c9500b7ced21d5d2a3d7b6.json) · `dap:2022-2035:v1:pdf:0102`
+- [ii. ফু টপাতের প্রস্থসংক্রান্ত নির্দেশিকা](../records/85/85093ead9a0447aaeba36d2ca14d8ab2d02860699b13011c3fa3df7be0e7b48f.json) · `dap:2022-2035:v1:pdf:0198`
+- [ii. বাস্তবায়ন সময়কাল](../records/99/990763f21a778433386a657a87a48e43022806c18715eea76c4f1277ee65b19a.json) · `dap:2022-2035:v1:pdf:0353`
+- [iii. ভূ মি ব্যবহার নির্দেশনা](../records/15/150d8116c3f96ac780eddaed344b3bb15bf7183ec13e13c7879ba11284d6158b.json) · `dap:2022-2035:v1:pdf:0095`
+- [iii. ভূ মি ব্যবহার নির্দেশনা](../records/83/8301a2f129e1e3f0e960a66b7009821a0b4cf572a6e512180a7851cbb9f0c4a1.json) · `dap:2022-2035:v1:pdf:0099`
+- [iii. ভূ মি ব্যবহার নির্দেশনা](../records/45/45d2fe3ee475c511d3f95a3b11e8612a881ebddd3a280969dc9499926e199fad.json) · `dap:2022-2035:v1:pdf:0101`
+- [iii. ভূ মি ব্যবহার নির্দেশনা](../records/31/3175c4f95d65094d9df9dfbdc23e6fc74f0cd3c8f063522203ad162a2e419465.json) · `dap:2022-2035:v1:pdf:0104`
+- [iii. ভূ মি ব্যবহার নির্দেশনা](../records/21/21734c4f03742167221d914abe5d1f30b8b7a0f703b0c748b00864fd3ec7fa67.json) · `dap:2022-2035:v1:pdf:0105`
+- [MASTER PLAN](../records/68/689be7e293dfe4a0f6454ace7a0ec11c7485c7c6f35a44526e5a324c8fd45b98.json) · `dap:2022-2035:v1:pdf:0001`
+- [MASTER PLAN](../records/1d/1d4adda73422de6969073ee6bcc2cda201ad54b7fc5060db81e31c931a082821.json) · `dap:2022-2035:v2:pdf:0001`
+- [Private Residential Land Development Rules](../records/03/031851372f243c1ca1e16968d5bd6c85d18fea6b500d304780ef9b2498d908f2.json) · `dap:2022-2035:v1:pdf:0455`
+- [Private Residential Land Development Rules, 2004](../records/b5/b59b8c4b9fda6c8c6b0302ec633efb8a6e98a8d325082ef138ddf872463bec25.json) · `dap:2022-2035:v1:pdf:0454`
+- [Private Residential Land Development Rules, 2004](../records/54/545d504b551fbc6da206b1fabafe2324ee45b9ed22acceb77b109bc456279567.json) · `dap:2022-2035:v1:pdf:0456`
+- [PROJECT TEAM](../records/67/67e5e95e7ba5aa8c82a8a003c90cbfb551c4f4e6712fcd936a0e9520e579af94.json) · `dap:2022-2035:v1:pdf:0461`
+- [Recommendation](../records/50/503f5b17526fbe526d30d4f1686a149e67f7518e65a5d851fc4641fda69af2d9.json) · `dap:2022-2035:v1:pdf:0453`
+- [Section-1.3](../records/84/84c26a816fbef21bca6342a9ae203a845bd75dcbcb5c6f174a28163ba11170e6.json) · `dap:2022-2035:v1:pdf:0451`
+- [Space Syntax Analysis এর ফলাফল এবং](../records/0c/0c18705219b32376c8302f0ba3599b86f5a50aa5b0925e6c61bbe7326ae36996.json) · `dap:2022-2035:v1:pdf:0189`
+- [SUPPORT STAFF: OFFICE ASSISTANT](../records/81/8155a2506021d50d846abf3ddf8b26b10e567fde91f76b94d087e494bd4a1b9b.json) · `dap:2022-2035:v1:pdf:0463`
+- [v. MRT/BRT যাত্রা সাশ্রয়ী কী?](../records/f1/f13b315290122c0063e057f53bdbfacca5b95e3bfc47a7eb7a50c1a7599cc843.json) · `dap:2022-2035:v1:pdf:0356`
+- [Zdwmj](../records/69/69bc5b7d82e11bc0209184b32edeae90ff012d0bcedd6836addb4c2fb2334cfa.json) · `dap:2022-2035:v1:pdf:0004`
+- [Zdwmj](../records/d1/d14cefbd7fae9aa9732ab4bb36dfccbb5ab858db22e4c9e521a30e76c54b3250.json) · `dap:2022-2035:v2:pdf:0004`
+- [অতি ঘনবসতি এলাকায় সয়েল সেল সিস্টেম (Soil Cell System)](../records/b5/b5706889ae2dd887c42ae59065857857b194ac3a29b761a82a227eb5fbfdfee5.json) · `dap:2022-2035:v1:pdf:0220`
+- [অধ্যায় ০২ রেফারেন্স:](../records/1b/1b1cc50a7ce8bd0a579a4ebeccdb5913a057220843db0cfb33052ba839d71dad.json) · `dap:2022-2035:v1:pdf:0071`
+- [অধ্যায়-05: এলাকা-ভিত্তিক কর্মপরিকল্পনা](../records/9d/9dfb157dcf5fd4b0b61b2e4078146922ef43ddb6d48db3a4a6f3e17487541f46.json) · `dap:2022-2035:v1:pdf:0017`
+- [অননুম�োদিত স্থাপনার তালিকা](../records/8b/8bd519faf32818b8a4907786c8a61b44e897e5cb78fc1a6448f565adb9ef7cf8.json) · `dap:2022-2035:v1:pdf:0164`
+- [অন্তর্ভুক্ত অংশীদারদের তালিকা -](../records/c4/c4017e69356bcf75d87fdae164ef2c86e626709eb94a5c7f00accf915470d5bf.json) · `dap:2022-2035:v1:pdf:0399`
+- [অবকাঠাম�ো সেবা ও অন্যান্য উন্নয়ন ব্যবস্থাপনা](../records/27/273f81369d41aea824a3aa67af5959271e7917c172d92c21a0dd39bc32066e32.json) · `dap:2022-2035:v1:pdf:0181`
+- [অভ্যন্তরীণ রিং র�োড এর পূ র্ব অংশ (ইস্টার্ণ বাইপাস) বিষয়ে ঢাকা ওয়াসা ড্রেইনেজ মহাপরিকল্পনার বক্তব্যঃ Recommendation on Proposed Eastern Bypass](../records/1f/1fcc2952775b8e6625c6d2c7796386b4e41602944e85ad42b051734df77051d0.json) · `dap:2022-2035:v1:pdf:0368`
+- [আবাসিক ভবনের অভ্যন্তরে পরিবেশবান্ধব বহুমাত্রিক সেবা](../records/00/004f2abe798f910b17cb3676725381ddd4e77c3cd61f0969daa145b55bbde7a9.json) · `dap:2022-2035:v1:pdf:0229`
+- [উচ্চ প্রভাবশালী ক্ষেত্র (Leverage Point)* সমূহের বহুমাত্রত্রক প্রভাব](../records/53/53686c6261c0014b1832be08518b5e57db773ce09d23bfd55cc42c4d1ce5f88c.json) · `dap:2022-2035:v1:pdf:0028`
+- [উদাহরণ (কৃ ষি জমির ক্ষেত্রে):](../records/4c/4cb48b8216ca2f6e78de4a755e797e46a62a99e7c4cc5136633c0b3a30a1a724.json) · `dap:2022-2035:v1:pdf:0396`
+- [উন্নয়নের ধরণ চিহ্নিতকরণে বিদ্যমান সড়ক বিন্যাস](../records/f3/f3061c01e4ce724d6b6f1d333d5c8af1c8e20be5d114ceffc2b8890f6d1d7f65.json) · `dap:2022-2035:v2:pdf:0018`
+- [উন্নয়ন নির্দেশিকা:](../records/1f/1fc51228a01fcda6eaa114697100e49aed6bb0d1d9cf03bef29709e99e7059b6.json) · `dap:2022-2035:v1:pdf:0402`
+- [উন্নয়ন সংস্থা (উন্নয়ন প্রকল্প অনু ম�োদন/ পরিকল্পনা ও বাস্তবায়ন)](../records/1d/1da29e12e7013c9ebdd77493d33113de053172d2330ced73934f0d17a2e3eb64.json) · `dap:2022-2035:v1:pdf:0054`
+- [উন্নয়নের পরের চিত্র](../records/45/45ec6ff609510f8c4914daba7df386c1d4d77d7ba7cf1d1268c7fe1b44e22e5e.json) · `dap:2022-2035:v1:pages-0217-0224:pictures/1`

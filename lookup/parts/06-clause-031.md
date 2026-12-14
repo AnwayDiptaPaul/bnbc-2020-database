@@ -1,0 +1,36 @@
+- [6.4.1.1.2 · In evaluating V , whenever applicable, effects of axial tension due to](../records/c4/c478b17b4aa2b382ff9ebe74e51abd787081604e2f1232a22f72f4ff4890d3e9.json) · PDF 454
+- [6.4.1.2 · Except as allowed in Sec 6.4.1.2.1, the values of ′ used in this Chapter](../records/16/16fdfdfb7ac6f99cde7d55ce39a21eb84362457c3c19d8be4852e33c3f896769.json) · PDF 454
+- [6.4.1.2.1 · Values of f  greater than 8.3 MPa shall be permitted in computing](../records/1a/1af4c6caf0f9242799b22313308390a492f859010f4c233112bef7b19fd048f2.json) · PDF 455
+- [6.4.1.3 · Computation of maximum at supports in accordance with Sec 6.4.1.3.1](../records/da/dac4b140b7dbba5d366d125d5837ccafdce7092fd93dae9166b7c238fd197498.json) · PDF 455
+- [6.4.1.3.1 · Sections located less than a distance d from face of support shall be](../records/a1/a1d9e7dd48081bf783981672c3c9cc16a1019c9ce5a94d4355cab83795238e92.json) · PDF 455
+- [6.4.1.4 · For deep beams, brackets and corbels, walls, and slabs and footings, the](../records/f6/f6066efdf487cc53477f6ee77d5b8c9d45501ce954ea29a091d204f905cff1d2.json) · PDF 455
+- [6.4.2 · Contribution of Concrete to Shear Strength](../records/0c/0c285c7b8cde2d1dc24b9a619cea26825e2cfe7b46519ba7ea066fdb15f6ee3e.json) · PDF 455
+- [6.4.2.1 · shall be computed by provisions of Sections 6.4.2.1.1 to 6.4.2.1.3, unless](../records/38/38bac7a420dd052f1afbeab07e98fd6c0ecdbac9103b5716a984527fb985c10d.json) · PDF 455
+- [6.4.2.1.1 · For members subject to shear and flexure only,](../records/31/31309375ee7e97c31fe67582615ef7e32cd805b91d3dddbc0ae8889bc382b473.json) · PDF 455
+- [6.4.2.1.2 · For members subject to axial compression,](../records/2a/2abb0ce24bee48b8e618dc474b31ffc393ad1299f0aa64bf717e1cedb85fa8bb.json) · PDF 455
+- [6.4.2.1.3 · For members subject to significant axial tension, V shall be taken as](../records/7d/7d7d3e3f31d2c381a24372597f248c3e61ea61a4a1ca2a0fcd079b4fe828432a.json) · PDF 455
+- [6.4.2.2 · shall be permitted to be computed by more detailed calculation of](../records/0a/0a187b63f4ed00802a3cae949bc1181dd8b95f1692a627e6719c45fdbf92cf22.json) · PDF 455
+- [6.4.2.2.1 · For members subject to shear and flexure only,](../records/f5/f520e36a0fa9e414ae53ff6045e13f768d702f051a80c79b9dc531f7765fd67a.json) · PDF 455
+- [6.4.2.2.2 · For members subject to axial compression, it shall be permitted to](../records/a7/a72d632d7e799608655484ddafff790b502a95e2d9b1a32774f76617b75b5a55.json) · PDF 456
+- [6.4.2.2.3 · For members subject to significant axial tension,](../records/17/172b290f37f37595f8a5b9ec250619464c0651a085126806f5cad6b51f692459.json) · PDF 456
+- [6.4.2.3 · For circular members, the area used to compute shall be taken as the](../records/fb/fb7b081ca39393c402e1c2c410f524e232271e06458bc7adadcd02b7a4f8d360.json) · PDF 456
+- [6.4.3 · Shear Strength Contribution of Reinforcement](../records/61/612d52ae91779c97df2c2ccc38f980b2dab47c6f570f7b46d1fcd5776bb9e0cd.json) · PDF 456
+- [6.4.3.1 · Types of shear reinforcement](../records/63/635b3a754b733dca47caa61550a9f578fd7fcf3c5e880ae2f7b85dc1ddd3c831.json) · PDF 456
+- [6.4.3.1.1 · The following types of shear reinforcement shall be permitted:](../records/47/471d354439afb340449e22438fd0d3f0cbf9c8c4e17497399b7f1cd8de42fe1b.json) · PDF 456
+- [6.4.3.2 · The values of and used in design of shear reinforcement shall not](../records/97/9782eb9d65011a88fd3fdcbb915f91f11f56fbe8346db13971e5e4c7a267e29e.json) · PDF 457
+- [6.4.3.3 · Stirrups and other bars or wires used as shear reinforcement shall extend to a](../records/93/93ac3226360db79d0b335a650b50ee2d10ef7876b6c4df7ed4ec836bee8fc900.json) · PDF 457
+- [6.4.3.4 · Limits in spacing for shear reinforcement](../records/fe/fef27043bce7386ed0e7be2425e747dc1931293a1ba320d36e2d4bdd32fbfabf.json) · PDF 457
+- [6.4.3.4.1 · Spacing of shear reinforcement placed perpendicular to member axis](../records/a7/a741277539eee63a361f6267ee478051ed169cd5078d4e6f98e5d7b02170ddbf.json) · PDF 457
+- [6.4.3.4.2 · The spacing of inclined stirrups and bent longitudinal reinforcement](../records/62/62e847e238ff9f8d506344fb717f8ac8eb082b31459152e28a4329fc17ef595b.json) · PDF 457
+- [6.4.3.4.3 · Where, V exceeds 0.33 fb d maximum spacing given in Sections](../records/7a/7a0949dfa2cb35a8451475792ac2b22dc988acd65dd77204dcc6dcdfc97b03d3.json) · PDF 457
+- [6.4.3.5 · Minimum shear reinforcement](../records/19/198a92f130acf6bd62277eac826351a3bd4653636e0d637bca2db46ef8f7c0aa.json) · PDF 457
+- [6.4.3.5.1 · A minimum area of shear reinforcement, A , shall be provided in all](../records/d2/d22c8f257236658523648c238749767d3dfebb07d00988122ad7e404a8ccf2b5.json) · PDF 457
+- [6.4.3.5.2 · Minimum shear reinforcement requirements of Sec 6.4.3.5.1 shall be](../records/00/001167a247df26f56864fd4f0576db7bf1959ec07edbaaae5d7ee2e26b436821.json) · PDF 457
+- [6.4.3.5.3 · Where shear reinforcement is required by Sec 6.4.3.5.1 or for strength](../records/ca/ca5ede0592ee980048c9879c9b77b9c73a2c5169093f41b68bd8e0cb2501038a.json) · PDF 458
+- [6.4.3.6 · Design of shear reinforcement](../records/5a/5a312362ea6613ea57de4508842408300df3afc8448f902e4ec9b9c936b4148f.json) · PDF 458
+- [6.4.3.6.1 · Where V exceeds V , shear reinforcement shall be provided to](../records/6f/6f7dd1eaad754ffd540b49bfcb9ce15cede2484fa51650b946d2475173ac4879.json) · PDF 458
+- [6.4.3.6.2 · Where shear reinforcement perpendicular to axis of member is used,](../records/7a/7abbad7fe6c4fe0f7490c91a292e323c42b69e44af9443ab025f38af1195032e.json) · PDF 458
+- [6.4.3.6.3 · Where circular ties, hoops, or spirals are used as shear reinforcement,](../records/d0/d04ec28e22f3032644aa2acc677178585714ed93f5fe7ecae2c75016cd790fa3.json) · PDF 458
+- [6.4.3.6.4 · Where inclined stirrups are used as shear reinforcement,](../records/01/019131c6ab9820082dc5c52108bbc742a436dc450a4a2d84faf2b7a514f9da80.json) · PDF 458
+- [6.4.3.6.5 · Where shear reinforcement consists of a single bar or a single group of](../records/ea/eaba398745c77d95e5661a3193fd40e769263116d05539447e58110116137a3a.json) · PDF 458
+- [6.4.3.6.6 · Where shear reinforcement consists of a series of parallel bent-up bars](../records/e9/e995101c06bc0cb5a0bd9164b0ef4d6d9e84991b0786d07fe9e853bfb6301462.json) · PDF 459

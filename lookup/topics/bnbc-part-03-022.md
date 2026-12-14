@@ -1,0 +1,42 @@
+# bnbc-part-03
+
+- [The total open area in a plot on which a building of any occupancy, except those](../records/80/80118f4d70a9ce4cd0713123de7f9789ae4798af84e50f9bb7c1935cd3ddfade.json) · `bnbc:2020:p03:chapter:1:clause:1.8.4`
+- [The total open area in a plot on which a building of educational, institutional,](../records/c8/c8fb9fe5452265d063527b7844f78c6b615a3b4f8f6c629216ef49db112473ed.json) · `bnbc:2020:p03:chapter:1:clause:1.8.3`
+- [The types of construction for any occupancy shall conform to the](../records/b8/b8acb1ec3b27d1b63128f43ba06fdcb5dbef8d92991d68b94e0d302d27c99e4c.json) · `bnbc:2020:p03:chapter:2:clause:2.4.3.1`
+- [The walkways shall not be used for any other purpose than pedestrian](../records/4b/4b4ddd985cf0ff0ce72a2f6a3b048fffb0e69b12c5166f0df4e26904f396b4d4.json) · `bnbc:2020:p03:chapter:1:clause:1.7.2.2`
+- [The walls and floors of the basement shall be damp-proof and water-proof as](../records/e5/e541a1ce4f36374ba1aeed10d0ab2fb8036c865f56e36aa9dcf7828b1d72aa15.json) · `bnbc:2020:p03:chapter:1:clause:1.14.11.2`
+- [The width of access roads and drive ways in a plot or an area shall be decided](../records/6d/6d12523522d2f0d0bf74d901e6a218389b9681c49212ffd12884b84aec63df70.json) · `bnbc:2020:p03:chapter:1:clause:1.7.1.1`
+- [Thermal Insulation](../records/70/7041eee33a96bd71138b15ac2a28aedcb63de41e169678f8f5e5071b415a379b.json) · `bnbc:2020:p03:chapter:1:clause:1.23`
+- [Though inhabitable, the minimum air quality of such indoor spaces shall be](../records/59/59e0cb7d7e467605202ef492fa05e801c91a6e00972900cdd242625b7135552d.json) · `bnbc:2020:p03:chapter:2:clause:2.12.4.2`
+- [To achieve the desired indoor air quality by natural means, an interior space](../records/ce/ce86b7b0611dc439681a737ee472790e2a3d9d31f1be3099f961cf5f36492e56.json) · `bnbc:2020:p03:chapter:1:clause:1.19.9.1`
+- [To determine the separation distance between buildings of same height and](../records/51/51e8fb19900ed6b13ac79a3fe1d4cd2e4b155eb6c693f9a85ea06d346b2a1a94.json) · `bnbc:2020:p03:chapter:1:clause:1.8.7.2`
+- [Toilet and bathroom windows shall open to the exterior or an approved](../records/e7/e702af648e318fb6bd65ac1d7639d88920c23369d8f4f70a4c40e24f09ae5658.json) · `bnbc:2020:p03:chapter:1:clause:1.19.6.2`
+- [Trap doors](../records/ea/ea5c29e2d26080dc5da87674fb40ca985f0f90b672b38534001843613326a534.json) · `bnbc:2020:p03:chapter:2:clause:2.13.6.3`
+- [Tread, Riser and Nosing](../records/b0/b09979e249d8efab077ab3cfb72bb1f2cefcc15cb653d45f335b4e2a75785251.json) · `bnbc:2020:p03:appendix:D:clause:D.12.2`
+- [Trees and shrubs shall be planted judiciously to meet the requirements of shade](../records/9a/9a247a1184bd3a994e8b927b2747dc6cb8113d5eea72a1207fbd2b4d48422964.json) · `bnbc:2020:p03:chapter:1:clause:1.15.2`
+- [Trim, finish and decorative hangings](../records/6f/6f02200c00d55d4f0dcf17d9eddf64e2ac03fc49ae3a5c727fc1a31fd3d599bb.json) · `bnbc:2020:p03:chapter:2:clause:2.13.6.6`
+- [Turnstiles](../records/88/884be313dc5f119bca2e2fe8d4224fb77b60676d9e300da4b9743433a9a04f97.json) · `bnbc:2020:p03:appendix:D:clause:D.8.6`
+- [Two Family Dwelling (A2)](../records/e0/e08ee75635f3f8624f4017d7e40806daf1f2498abe8dda16065dfe9e426510cb.json) · `bnbc:2020:p03:chapter:2:clause:2.1.5.2`
+- [Type of construction](../records/d2/d2b6364e829c6b66954a7112ac2f6162d5907c48ca948b72fd8aab310fcc5112.json) · `bnbc:2020:p03:chapter:2:clause:2.4.4.2`
+- [Types Of Development](../records/f4/f4b933fb3eb214baa86a07c4d84e4a610b55a2df6867c70121e403f7ba6c1e74.json) · `bnbc:2020:p03:appendix:B:clause:B.2`
+- [Types of Occupancy Separation](../records/46/463374f0c54489171440a4aa8adbc044aa33695602031b14636f76a86908b281.json) · `bnbc:2020:p03:chapter:2:clause:2.3.3`
+- [Underground or surface lines and drainages](../records/33/33b1ab68a866bb3fd749c90870a4291926a61e411635c4589fcdc123118dd688.json) · `bnbc:2020:p03:appendix:E:clause:E.3.7.1`
+- [Unobstructed Spaces for Operating Doors](../records/5d/5d61b4271cb9110edde950586f054db6047ba3f1de17f969dbd48ee3594385e5.json) · `bnbc:2020:p03:appendix:D:clause:D.8.3`
+- [Utilities under Occupancy L is incidental to operation in all other type of](../records/bd/bdda0d5c289707a70622c4da3760bebc9d7ae4143b6b423f12f925c03352d945.json) · `bnbc:2020:p03:chapter:2:clause:2.1.2`
+- [Utility Lines and Drainages](../records/38/38d2def9339bff67f6fad7e095f04ab8f6a088522718b2de784877e73d521ad6.json) · `bnbc:2020:p03:appendix:E:clause:E.3.7`
+- [Vegetation Plan](../records/28/28eecb99a47081544c7d499a73d9d7ddcffe5c7b77b65ae0d9afa082826048a9.json) · `bnbc:2020:p03:chapter:4:clause:4.3.3`
+- [Vehicular Access](../records/99/99fff672ae75625e2927c209a1e26cba5b2d1860ab43d77e8e2fc9223e6bea34.json) · `bnbc:2020:p03:appendix:C:clause:C.2.10`
+- [Vehicular Approach to Building](../records/13/1396d3168e50b7fc829300c9343c625c89800e39efadbc2c7ecc675a0db2a2cf.json) · `bnbc:2020:p03:appendix:D:clause:D.6.2`
+- [Ventilation in Hazardous Locations: The rooms, spaces or areas where](../records/03/03406d1399eb00ca83ac8cbe11fe1aa64581ab0711ffd0fa30e4ae3f2b6593ac.json) · `bnbc:2020:p03:chapter:2:clause:2.14.6.2`
+- [Ventilation of Toilets: Toilets shall be provided with fully openable exterior](../records/7a/7a981079b7cebe028b1b0497efc9eb9a76662bc9fc52f3ae2005c05cd138da7f.json) · `bnbc:2020:p03:chapter:2:clause:2.14.6.4`
+- [Ventilation, Lighting and Sanitation](../records/47/4710bf876e34037e32625edb2e618132002e7b245f103f42c8df56a20a531d65.json) · `bnbc:2020:p03:chapter:1:clause:1.19`
+- [Vertical Shading devices shall be provided on the West, depth of which shall be](../records/be/bec9482fc038ad3fd12b8226f107433e398f591150d3582468536b65f28b2fde.json) · `bnbc:2020:p03:chapter:4:clause:4.4.3.2`
+- [Vertical utility lines or drainages](../records/1b/1b2b3d632803e39de66cccf5f2c10477e2228951c6c4fda1caa1d6fc301534a3.json) · `bnbc:2020:p03:appendix:E:clause:E.3.7.2`
+- [Vision Panels](../records/16/16297b57d6e26f35ea34b92647c1ca35d36d899b611558d67f920b4493579d82.json) · `bnbc:2020:p03:appendix:D:clause:D.8.5`
+- [Walls and floors separating dwelling units in the same building shall not be](../records/3a/3a915ca714e8b004e25914c7db0106c30c6440e5f64fbe09706026a0f2f74b67.json) · `bnbc:2020:p03:chapter:2:clause:2.5.1.2`
+- [Warning for Overhead Hazard](../records/dd/dd994cb2870e1b2a7cab52865b89aee03a94cce4bb0b39d2ce0f431a7180f473.json) · `bnbc:2020:p03:appendix:D:clause:D.7.4`
+- [Warning Indicators](../records/6a/6ad413208746061b819658902adf3c620f643674c514e47e4523b8563713d788.json) · `bnbc:2020:p03:appendix:D:clause:D.12.3`
+- [Washroom accessories](../records/82/82be65f7721f301d6f83ed25cfc64b1c35e672348435b08f5f1d49502d2fce6e.json) · `bnbc:2020:p03:appendix:D:clause:D.14.2.4`
+- [Water from the roof shall not be discharged into the adjacent property or](../records/4e/4e09524c200823ad0e47de3ac658678643213fe11344449eee77a2c7fd6d0841.json) · `bnbc:2020:p03:chapter:1:clause:1.14.13.2`
+- [Water reservoirs, septic tanks, inspection pits, sewer and other underground or](../records/01/019de752bcdd995c62e400286a50e954685199d22b1b93d67aee4e732187e909.json) · `bnbc:2020:p03:chapter:1:clause:1.8.11.7`
+- [Waterproofing weather-exposed areas](../records/cc/ccadd4ea54a330c4e99cb549ac8f248e2d557123c78a8e96c0c920161fe456bb.json) · `bnbc:2020:p03:chapter:3:clause:3.1.13.3`

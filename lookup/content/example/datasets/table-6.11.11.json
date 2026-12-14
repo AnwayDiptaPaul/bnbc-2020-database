@@ -1,0 +1,37 @@
+{
+  "label": "Table 6.11.11",
+  "pdf_page": 1030,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/21/p1030.webp",
+  "columns": [
+    "duration",
+    "K2"
+  ],
+  "rows": [
+    [
+      "continuous normal",
+      1
+    ],
+    [
+      "two months",
+      1.15
+    ],
+    [
+      "seven days",
+      1.25
+    ],
+    [
+      "wind and earthquake",
+      1.33
+    ],
+    [
+      "instantaneous or impact",
+      2
+    ]
+  ],
+  "notes": [
+    "Check the shortest-duration load combination and verify the other longer-duration combinations independently.",
+    "The accompanying text applies K2 to timber-column modulus and to wood-governed mechanical fastener capacity."
+  ],
+  "verification": "Matched all five factors and the adjacent applicability paragraphs."
+}

@@ -1,0 +1,42 @@
+# foundations
+
+- [Settlement Parameters M and j by Soil Type › Till · Very dense to dense](../records/4f/4f610fbc66b4a197a305f779cfc73f4511e0adf522e8d5501de5e008bad06590.json) · `bnbc:2020:p06:table:6.3.14:at:pdf-0303-line-0017-char-0000:source-row:001`
+- [Shaft friction of a driven pile in layered soil](../records/b8/b86e0860441953e6496ab68884737906ae7b0fcb533ddf7d1c9a730c5d083602.json) · `bnbc:2020:p06:equation:6.3.15:at:pdf-0277-line-0005`
+- [Shear capacity of footings in the vicinity of concentrated loads or reactions is](../records/8d/8d9d331d90f54b9c67d6c2f0db7319c1c0748e9442a616963789b57200166b03.json) · `bnbc:2020:p06:appendix:J:clause:J.10.8.1`
+- [Short-direction reinforcement distribution in a rectangular footing](../records/a4/a48eb6c78c85afd213b97f8d99a3f73c7be86a1f60786c54ed66995037cf1958.json) · `bnbc:2020:p06:equation:6.3.10:at:pdf-0271-line-0037`
+- [Short-term pile group settlement from its smallest dimension](../records/1d/1d4976f6145ca12c8988bfe672e83e68e0344c0a02d6dccd8eeb45a5b2da0818.json) · `bnbc:2020:p06:equation:6.3.37:at:pdf-0301-line-0026`
+- [Short-term pile group settlement ratio from the pile count](../records/ef/ef1af0e576f50709028e815a9c94675bf5c330e05fe91681864a2b52803b63e0.json) · `bnbc:2020:p06:equation:6.3.38:at:pdf-0301-line-0040`
+- [Single-pile axial deformation settlement](../records/1d/1dfa3145c97b99243eac09505b285f1a7bf6c563245f98e59c3cdfc93f2d748d.json) · `bnbc:2020:p06:equation:6.3.35b:at:pdf-0300-line-0004`
+- [Single-pile shaft resistance by the theory of plasticity](../records/05/05c00a9c63fd20b17ce00e3c03d2c852b9ad724d3401fbcbb1e0ec8434ef23ee.json) · `bnbc:2020:p06:equation:6.G.4:at:pdf-1203-line-0029`
+- [Single-pile skin friction settlement](../records/0f/0f7f55ca289ee6728e625fa407e97d8e1299bad312c5b452cfda3338374dff21.json) · `bnbc:2020:p06:equation:6.3.36:at:pdf-0301-line-0007`
+- [Single-pile tip settlement](../records/46/461ac29d022f9321b1b52e8b7079a94f863c33cae68ec31e23c727ffd7e71c2b.json) · `bnbc:2020:p06:equation:6.3.35c:at:pdf-0300-line-0024`
+- [Single-pile toe resistance by the theory of plasticity](../records/fe/febe1000aed15cc26225d1c40f5949af43a12eaadd05084cc6356eaf27dcaab1.json) · `bnbc:2020:p06:equation:6.G.3:at:pdf-1203-line-0008`
+- [Single-pile ultimate static resistance by the theory of plasticity](../records/39/39687f63055791c335b47c25f90f9eb4b8b661f96d623c528787f072661f68ce.json) · `bnbc:2020:p06:equation:6.G.2:at:pdf-1203-line-0005`
+- [Soil Corrosivity Rating](../records/89/8969193aa2ef90a93ade4dd3ce7bef38c75b89dc0ec581ae357b3dec851a44d2.json) · `bnbc:2020:p06:table:6.3.6b:at:pdf-0251-line-0027-char-0000`
+- [Soil Corrosivity Scores by Parameter](../records/0f/0f3552584ec59ee18a8ee7376a0924ddde9f79cdab452a314e8360225bb4d81a.json) · `bnbc:2020:p06:table:6.3.6a:at:pdf-0250-line-0022-char-0000`
+- [Soil sample quality classes and laboratory sample weights](../records/dc/dce2946cb54f93c30ebcf5727c2f50daf3ad7172de091b46f910944fb6d442a4.json) · `bnbc:2020:p06:appendix:D:clause:D.3:laboratory-quality`
+- [Spacing of Bore Holes by building and soil stratification](../records/f6/f6ac25c65f180469529277c331e86038ba2cf36eaa5e654aeefdaa698cbb7722.json) · `grids:bnbc:2020:p06:source-schedule:borehole-spacing`
+- [Spacing of Bore Holes by building and soil stratification › Multistoried buildings](../records/4a/4a67b5cb252bcfbe2afbe4a2bec32d52d349aaf6d436df7b4e809af8b24cbeec.json) · `grids:bnbc:2020:p06:source-schedule:borehole-spacing:main:row:002`
+- [Spacing of Bore Holes by building and soil stratification › Small buildings](../records/06/06f5bebbbc1e38090858659a14b884521ff09ae7ca058156323150216c2f2f89.json) · `grids:bnbc:2020:p06:source-schedule:borehole-spacing:main:row:001`
+- [Specifications of Bentonite Slurry](../records/bf/bfbcd9ac1c2c28b4ab8b686119f1bc098bd679fc0a6b7c51b8329a301df4b36b.json) · `bnbc:2020:p06:table:6.3.17:at:pdf-0316-line-0024-char-0000`
+- [Specifications of Bentonite Slurry › Density during drilling to support excavation](../records/74/743b1bcaba7ada4c10f4c20ab14a25158aea3c5a7d2af0eee0517589f0e4e36e.json) · `bnbc:2020:p06:table:6.3.17:at:pdf-0316-line-0024-char-0000:source-row:001`
+- [Specifications of Bentonite Slurry › Density prior to concreting](../records/ff/ff04ba6ea075445b99cb5e5a8a4e192d43251adb47e9655b2da7f146356fa6f1.json) · `bnbc:2020:p06:table:6.3.17:at:pdf-0316-line-0024-char-0000:source-row:002`
+- [Specifications of Bentonite Slurry › Liquid limit](../records/e3/e3877d2f7cf4a9ae70da7bf2fc4bd2f3f0dc761f6b26139b119978fb39a1ee7a.json) · `bnbc:2020:p06:table:6.3.17:at:pdf-0316-line-0024-char-0000:source-row:005`
+- [Specifications of Bentonite Slurry › pH](../records/f8/f822ef38ad5c6bffcc571ddf08a91b10084f7c2bdef21c5f0e50eb10262ddedb.json) · `bnbc:2020:p06:table:6.3.17:at:pdf-0316-line-0024-char-0000:source-row:004`
+- [Specifications of Bentonite Slurry › Viscosity](../records/c2/c2b255fc4b0b0614545a5e658670683f25bab3983a958c65ea63541614cc71c4.json) · `bnbc:2020:p06:table:6.3.17:at:pdf-0316-line-0024-char-0000:source-row:003`
+- [SPT estimate of pile end bearing in cohesive soil](../records/da/da991c7715021bcf84ef19bd75d0309a96c6e4ce7b167d49c69a52fda460e700.json) · `bnbc:2020:p06:equation:6.3.22:at:pdf-0280-line-0012`
+- [SPT estimate of pile shaft resistance in cohesive soil](../records/86/861ac86c3ce58927b4ba360672cc47225165b89fcb9dbfed5f88c112a93a1ad2.json) · `bnbc:2020:p06:equation:6.3.21:at:pdf-0280-line-0008`
+- [Static end bearing of a driven precast pile](../records/2c/2c441cf3e2b65fcfb72fddb85a8ecc3004e65e54bb9fc075ceef7bc143055f47.json) · `bnbc:2020:p06:equation:6.3.14b:at:pdf-0276-line-0052`
+- [Static shaft friction of a driven precast pile](../records/b2/b29ac77963cae368891b685b1167d98e84df86b3d775f68becb186e3da4de006.json) · `bnbc:2020:p06:equation:6.3.14a:at:pdf-0276-line-0049`
+- [Stress reduction coefficient for liquefaction assessment](../records/90/9020433433465b1c6191777ee1bb81d31939d8142fb10fde0c10b206bd47928d.json) · `bnbc:2020:p06:equation:6.3.7b:at:pdf-0267-line-0031`
+- [Tomlinson design ultimate unit pile skin friction](../records/0c/0c2eb98d961de9a4a39b50d8ac30b2cc600db10aea7f0ea81f19d1a2160a14fa.json) · `bnbc:2020:p06:equation:6.G.5:at:pdf-1204-line-0025`
+- [Tomlinson pile base resistance](../records/ac/acfd81738b4590807b45c1ffa1caf17bed198d3284cdcf3938423f33c52321e6.json) · `bnbc:2020:p06:equation:6.G.6:at:pdf-1205-line-0025`
+- [Total participating mass for machine foundation vibration](../records/bc/bc45a0e7cf52a0d1b0e9790121548a6de656d04f4c7369c45bcbbebdcdbe48a1.json) · `bnbc:2020:p06:equation:6.3.51:at:pdf-0345-line-0014`
+- [Total settlement of a single driven or bored pile](../records/68/68d73eca2afbd2356e9d1b60b02cda38ce92b50320db9be4af822e71de97083a.json) · `bnbc:2020:p06:equation:6.3.35a:at:pdf-0299-line-0041`
+- [Tube sampler geometry and cutting-edge taper](../records/68/68fc72354ee2a69c40e6ef909f008e6ee96f69758c180477b6258c3427119659.json) · `bnbc:2020:p06:appendix:D:clause:D.3:cutting-shoe`
+- [Two-way rectangular footing short-direction reinforcement in center band](../records/86/860dbf89ced4c097137b83206d9fcfa45a9e4dcf7efa287af8f1262680f07545.json) · `bnbc:2020:p06:equation:6.6.100:at:pdf-0509-line-0046`
+- [Two-way slab or footing punching shear aspect-ratio limit](../records/89/8930df9fc6187567e3126dc9c5fe38bd83dab100e472e16104a04b8037b24cf3.json) · `bnbc:2020:p06:equation:6.6.72:at:pdf-0471-line-0011`
+- [Two-way slab or footing punching shear column-location limit](../records/43/43b65991d420c794322519d96364a985343ba57951f6b28c52be24758aa107bf.json) · `bnbc:2020:p06:equation:6.6.73:at:pdf-0471-line-0016`
+- [Two-way slab or footing punching shear upper concrete limit](../records/c3/c32727b15ea5e11ae757f4901709b37a428a8e5c7afb4627093283c2d71dd508.json) · `bnbc:2020:p06:equation:6.6.74:at:pdf-0471-line-0022`
+- [Typical C_p Coefficients for Single-Pile Tip Settlement](../records/71/7172df7b449dc56af40f1984c94bdbcb1360aa8d58aa5ccb4e7c06236794847c.json) · `bnbc:2020:p06:table:6.3.13:at:pdf-0300-line-0036-char-0000`
+- [Typical C_p Coefficients for Single-Pile Tip Settlement › Dense sand](../records/5f/5fdd248c3bde1abf1204d794e67318884b506e6b80d07390cf50f30356ab5beb.json) · `bnbc:2020:p06:table:6.3.13:at:pdf-0300-line-0036-char-0000:source-row:001`

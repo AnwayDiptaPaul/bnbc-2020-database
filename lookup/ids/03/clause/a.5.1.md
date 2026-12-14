@@ -1,0 +1,1 @@
+- [Community Space for a Single Tall Building or Group of Buildings In a](../../../records/09/095a69c1279bda272f30c4c75c5f557cdfe99681b50e49fb75f4e1f531c16a1c.json) · PDF 163

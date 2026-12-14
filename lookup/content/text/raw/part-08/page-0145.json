@@ -1,0 +1,1352 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4649\nOccupancy Classification Outdoor Outdoor Default Exhaust\nAirflow Rate in Airflow Occupant Airflow\nBreathing Rate in Densitya Ratea\nZone Breathing\nZonea\nl/s per person l/s per m2 No./100 m2 l/s per m2\nSports and amusement\nDisco/dance floors 10 0.3 100 -\nBowling alleys (seating areas) 5 0.6 40 -\nGame arcades 3.75 0.9 20 -\nIce arenas without combustion\n- 0.30 - 2.5\nengines\nGym, stadium, arena (play\n- 0.30 - -\narea)\nSpectator areas 3.75 0.3 150 -\nSwimming pools (pool and\n- 2.4 --\ndeck area)\nHealth club/aerobics room 10 0.3 40 -\nHealth club/weight room 10 0.3 10 -\nStorage\nRepair garages, enclosed\n- - - 3.75\nparking garages b,d\nWarehouses - 0.3 - -\nTheaters\nAuditoriums (see education) - - --\nLobbies 2.5 0.3 150 -\nStages, studios 5 0.3 70 -\nTicket booths 2.5 0.3 60 -\nTransportation\nPlatforms 3.75 0.3 100 -\nTransportation waiting 3.75 0.3 100 -\nBNBC 2020 Part VIII Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        73.5603,
+        485.93492,
+        85.5603
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            73.5603,
+            485.93492,
+            85.5603
+          ],
+          "font": "PNZPFQ+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20214649"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "PNZPFQ+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4649"
+    },
+    {
+      "bbox": [
+        133.5599,
+        99.9417,
+        473.95279,
+        109.9017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            133.5599,
+            99.9417,
+            473.95279,
+            109.9017
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "OccupancyClassificationOutdoorOutdoorDefaultExhaust"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Occupancy Classification Outdoor Outdoor Default Exhaust"
+    },
+    {
+      "bbox": [
+        250.9199,
+        111.4617,
+        472.90586,
+        121.4217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            250.9199,
+            111.4617,
+            472.90586,
+            121.4217
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "AirflowRateinAirflowOccupantAirflow"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 35,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Airflow Rate in Airflow Occupant Airflow"
+    },
+    {
+      "bbox": [
+        262.5599,
+        122.1135,
+        468.23405,
+        132.8217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            262.5599,
+            122.8617,
+            409.25462,
+            132.8217
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "BreathingRateinDensity"
+        },
+        {
+          "bbox": [
+            409.31958,
+            122.1135,
+            412.55342,
+            128.5935
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 6.48,
+          "text": "a"
+        },
+        {
+          "bbox": [
+            444.96035,
+            122.8617,
+            464.97459,
+            132.8217
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Rate"
+        },
+        {
+          "bbox": [
+            465.0002,
+            122.1135,
+            468.23405,
+            128.5935
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 6.48,
+          "text": "a"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 2,
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 6.48
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "Breathing Rate in Densitya Ratea"
+    },
+    {
+      "bbox": [
+        273.1198,
+        134.3817,
+        361.85506,
+        144.3417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            273.1198,
+            134.3817,
+            361.85506,
+            144.3417
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ZoneBreathing"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "Zone Breathing"
+    },
+    {
+      "bbox": [
+        328.0799,
+        145.1535,
+        352.91363,
+        155.8617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            328.0799,
+            145.9017,
+            349.65424,
+            155.8617
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Zone"
+        },
+        {
+          "bbox": [
+            349.67978,
+            145.1535,
+            352.91363,
+            151.6335
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 6.48,
+          "text": "a"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 6.48
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "Zonea"
+    },
+    {
+      "bbox": [
+        254.9999,
+        161.4734,
+        476.63403,
+        172.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            254.9999,
+            162.2216,
+            264.38584,
+            172.1816
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 9.96,
+          "text": "l/s"
+        },
+        {
+          "bbox": [
+            266.88015,
+            162.2216,
+            312.72843,
+            172.1816
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "perperson"
+        },
+        {
+          "bbox": [
+            320.28163,
+            162.2216,
+            329.66755,
+            172.1816
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 9.96,
+          "text": "l/s"
+        },
+        {
+          "bbox": [
+            332.16188,
+            162.2216,
+            357.48327,
+            172.1816
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "perm"
+        },
+        {
+          "bbox": [
+            357.36005,
+            161.4734,
+            360.59389,
+            167.9534
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 6.48,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            371.6399,
+            162.2216,
+            415.08547,
+            172.1816
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "No./100m"
+        },
+        {
+          "bbox": [
+            414.83966,
+            161.4734,
+            418.07351,
+            167.9534
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 6.48,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            436.31977,
+            162.2216,
+            445.70621,
+            172.1816
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 9.96,
+          "text": "l/s"
+        },
+        {
+          "bbox": [
+            448.20056,
+            162.2216,
+            473.52188,
+            172.1816
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "perm"
+        },
+        {
+          "bbox": [
+            473.40019,
+            161.4734,
+            476.63403,
+            167.9534
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 6.48,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 6.48
+        },
+        {
+          "characters": 25,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 9,
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "l/s per person l/s per m2 No./100 m2 l/s per m2"
+    },
+    {
+      "bbox": [
+        125.99052,
+        185.9816,
+        223.62535,
+        195.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99052,
+            185.9816,
+            223.62535,
+            195.9416
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Sportsandamusement"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Sports and amusement"
+    },
+    {
+      "bbox": [
+        125.9999,
+        209.5016,
+        457.87981,
+        219.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            209.5016,
+            457.87981,
+            219.4616
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Disco/dancefloors100.3100-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "Disco/dance floors 10 0.3 100 -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        227.9816,
+        457.87518,
+        237.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            227.9816,
+            457.87518,
+            237.9416
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Bowlingalleys(seatingareas)50.640-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "Bowling alleys (seating areas) 5 0.6 40 -"
+    },
+    {
+      "bbox": [
+        125.99527,
+        245.9816,
+        457.87518,
+        255.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99527,
+            245.9816,
+            457.87518,
+            255.9416
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Gamearcades3.750.920-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "Game arcades 3.75 0.9 20 -"
+    },
+    {
+      "bbox": [
+        125.99527,
+        263.9816,
+        248.47118,
+        273.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99527,
+            263.9816,
+            248.47118,
+            273.9416
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Icearenaswithoutcombustion"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "Ice arenas without combustion"
+    },
+    {
+      "bbox": [
+        282.00393,
+        269.9816,
+        462.53986,
+        279.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            282.00393,
+            269.9816,
+            462.53986,
+            279.9416
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "-0.30-2.5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "- 0.30 - 2.5"
+    },
+    {
+      "bbox": [
+        125.9999,
+        275.9816,
+        156.50774,
+        285.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            275.9816,
+            156.50774,
+            285.9416
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "engines"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "engines"
+    },
+    {
+      "bbox": [
+        125.9999,
+        293.9816,
+        232.38402,
+        303.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            293.9816,
+            232.38402,
+            303.9416
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Gym,stadium,arena(play"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "Gym, stadium, arena (play"
+    },
+    {
+      "bbox": [
+        282.00393,
+        299.9816,
+        457.87881,
+        309.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            282.00393,
+            299.9816,
+            457.87881,
+            309.9416
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "-0.30--"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "- 0.30 - -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        305.9816,
+        145.99074,
+        315.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            305.9816,
+            145.99074,
+            315.9416
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "area)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "area)"
+    },
+    {
+      "bbox": [
+        125.9999,
+        323.9816,
+        457.87981,
+        333.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            323.9816,
+            457.87981,
+            333.9416
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Spectatorareas3.750.3150-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "Spectator areas 3.75 0.3 150 -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        341.9816,
+        234.66027,
+        351.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            341.9816,
+            234.66027,
+            351.9416
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Swimmingpools(pooland"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "Swimming pools (pool and"
+    },
+    {
+      "bbox": [
+        282.00393,
+        347.9816,
+        397.87744,
+        357.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            282.00393,
+            347.9816,
+            397.87744,
+            357.9416
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "-2.4--"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "- 2.4 --"
+    },
+    {
+      "bbox": [
+        125.9999,
+        353.9816,
+        167.35137,
+        363.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            353.9816,
+            167.35137,
+            363.9416
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "deckarea)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "deck area)"
+    },
+    {
+      "bbox": [
+        125.9999,
+        371.9816,
+        457.87981,
+        381.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            371.9816,
+            457.87981,
+            381.9416
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Healthclub/aerobicsroom100.340-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "Health club/aerobics room 10 0.3 40 -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        389.9816,
+        457.87981,
+        399.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            389.9816,
+            457.87981,
+            399.9416
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Healthclub/weightroom100.310-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "Health club/weight room 10 0.3 10 -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        411.4616,
+        158.85448,
+        421.4216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            411.4616,
+            158.85448,
+            421.4216
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Storage"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "Storage"
+    },
+    {
+      "bbox": [
+        125.9999,
+        435.9415,
+        225.54009,
+        445.9015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            435.9415,
+            225.54009,
+            445.9015
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Repairgarages,enclosed"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "Repair garages, enclosed"
+    },
+    {
+      "bbox": [
+        282.00293,
+        441.9415,
+        465.05764,
+        451.9015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            282.00293,
+            441.9415,
+            465.05764,
+            451.9015
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "---3.75"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "- - - 3.75"
+    },
+    {
+      "bbox": [
+        125.99491,
+        447.1933,
+        200.15124,
+        457.9015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99491,
+            447.9415,
+            189.51196,
+            457.9015
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "parkinggarages"
+        },
+        {
+          "bbox": [
+            192.00026,
+            447.1933,
+            200.15124,
+            453.6733
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "b,d"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 3,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "parking garages b,d"
+    },
+    {
+      "bbox": [
+        125.9999,
+        465.9415,
+        457.87881,
+        475.9015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            465.9415,
+            457.87881,
+            475.9015
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Warehouses-0.3--"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "Warehouses - 0.3 - -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        487.4215,
+        163.70795,
+        497.3815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            487.4215,
+            163.70795,
+            497.3815
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Theaters"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "Theaters"
+    },
+    {
+      "bbox": [
+        125.9999,
+        512.0215,
+        397.87716,
+        521.9815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            512.0215,
+            397.87716,
+            521.9815
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Auditoriums(seeeducation)----"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "Auditoriums (see education) - - --"
+    },
+    {
+      "bbox": [
+        125.9999,
+        530.0215,
+        457.87881,
+        539.9815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            530.0215,
+            457.87881,
+            539.9815
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Lobbies2.50.3150-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 17,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "Lobbies 2.5 0.3 150 -"
+    },
+    {
+      "bbox": [
+        125.9989,
+        548.0215,
+        457.87881,
+        557.9815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            548.0215,
+            457.87881,
+            557.9815
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Stages,studios50.370-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "Stages, studios 5 0.3 70 -"
+    },
+    {
+      "bbox": [
+        125.9989,
+        566.0215,
+        457.87881,
+        575.9815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            566.0215,
+            457.87881,
+            575.9815
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Ticketbooths2.50.360-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "Ticket booths 2.5 0.3 60 -"
+    },
+    {
+      "bbox": [
+        125.9989,
+        587.5015,
+        191.53132,
+        597.4615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            587.5015,
+            191.53132,
+            597.4615
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Transportation"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "Transportation"
+    },
+    {
+      "bbox": [
+        125.9999,
+        611.9815,
+        457.87881,
+        621.9415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            611.9815,
+            457.87881,
+            621.9415
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Platforms3.750.3100-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "Platforms 3.75 0.3 100 -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        629.9815,
+        457.87981,
+        639.9415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            629.9815,
+            457.87981,
+            639.9415
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Transportationwaiting3.750.3100-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "Transportation waiting 3.75 0.3 100 -"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIIIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 37,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VIII Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 8,
+  "pdf_page": 145,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4649 Occupancy Classification Outdoor Airflow Rate in Breathing  Zone Outdoor Airflow Rate in Breathing Zonea Default Occupant  Densitya Exhaust Airflow  Ratea l/s per person l/s per m2 No./100 m2 l/s per m2 Sports and amusement     Disco/dance floors 10 0.3 100 - Bowling alleys (seating areas) 5 0.6 40 - Game arcades 3.75 0.9 20 - Ice arenas without combustion engines - 0.30 - 2.5 Gym, stadium, arena (play area) - 0.30 - - Spectator areas 3.75 0.3 150 - Swimming pools (pool and deck area) - 2.4 --  Health club/aerobics room 10 0.3 40 - Health club/weight room 10 0.3 10 - Storage     Repair garages, enclosed parking garages b,d - - - 3.75 Warehouses - 0.3 - - Theaters     Auditoriums (see education) - - --  Lobbies 2.5 0.3 150 - Stages, studios 5 0.3 70 - Ticket booths 2.5 0.3 60 - Transportation     Platforms 3.75 0.3 100 - Transportation waiting 3.75 0.3 100 - BNBC 2020Part VIIIChapter 2",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4649\nOccupancy Classification Outdoor Outdoor Default Exhaust\nAirflow Rate in Airflow Occupant Airflow\nBreathing Rate in Densitya Ratea\nZone Breathing\nZonea\nl/s per person l/s per m2 No./100 m2 l/s per m2\nSports and amusement\nDisco/dance floors 10 0.3 100 -\nBowling alleys (seating areas) 5 0.6 40 -\nGame arcades 3.75 0.9 20 -\nIce arenas without combustion\n- 0.30 - 2.5\nengines\nGym, stadium, arena (play\n- 0.30 - -\narea)\nSpectator areas 3.75 0.3 150 -\nSwimming pools (pool and\n- 2.4 --\ndeck area)\nHealth club/aerobics room 10 0.3 40 -\nHealth club/weight room 10 0.3 10 -\nStorage\nRepair garages, enclosed\n- - - 3.75\nparking garages b,d\nWarehouses - 0.3 - -\nTheaters\nAuditoriums (see education) - - --\nLobbies 2.5 0.3 150 -\nStages, studios 5 0.3 70 -\nTicket booths 2.5 0.3 60 -\nTransportation\nPlatforms 3.75 0.3 100 -\nTransportation waiting 3.75 0.3 100 -\nBNBC 2020 Part VIII Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p08",
+  "source_pdf": "Sources/BNBC_2020_Part-VIII.pdf",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "width": 612.0
+}

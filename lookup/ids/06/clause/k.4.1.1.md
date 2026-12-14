@@ -1,0 +1,1 @@
+- [Except as required in Sec K.3.3, the design of anchors shall satisfy,](../../../records/50/507310cf8bbc648affcc8bf48638abf5423171b67e8df912a20092022dda4911.json) · PDF 1267

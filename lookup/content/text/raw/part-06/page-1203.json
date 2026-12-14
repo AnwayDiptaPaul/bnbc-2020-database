@@ -1,0 +1,3035 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4251\nThe ultimate static resistance, R of a single pile is a function of the sum of the toe and\nshaft resistance, and , as follows:\n(cid:1)(cid:6) (cid:1)(cid:10)\n(6.G.2)\n(cid:1) =(cid:1)(cid:6)+(cid:1)(cid:10)\nWhere for toe resistance:\n′ (6.G.3)\n(cid:1)(cid:6) =(cid:5)(cid:6)(cid:19)(cid:6) =(cid:5)(cid:6)(cid:20)(cid:21)(cid:4)(cid:6)\nWhere,\n= cross-sectional area of pile at toe\n(cid:5)(cid:6)\n= unit toe resistance = \nD\n(cid:19)(cid:6) (cid:4)(cid:6)\n′ = unit effective vertical stress at the pile toe = D (below the critical depth,\n(cid:20)(cid:21)\nD = D)\nc\n′= submerged unit weight of soil\n(cid:22)\n= embedment length of the pile in soil\n(cid:9)\n= bearing-capacity coefficient as recommended by Canadian Foundation\n(cid:4)(cid:6)\nEngineering Manual\nThe expression for shaft resistance is as follows:\nD D D\nR   A r   A '   A MK tan '' (6.G.4)\ns s s s z s s z\nZ0 Z0 Z0\nWhere,\n= shaft area per unit length of pile\n(cid:5)(cid:10)\n= unit shaft resistance along the pile\n(cid:19)(cid:10)\n′ = effective vertical stress at depth z (below the critical depth, z =D , use\nC\n(cid:20)(cid:23)\n)\nz\n= shaft resistance coefficient = K M ′\ns\n(cid:24) (cid:25)(cid:26)(cid:8)(cid:12)\n= ratio between the horizontal effective soil stress to the vertical effective\n(cid:27)(cid:10)\nsoil stress at the pile shaft\n= ′/ ′\n(cid:28) (cid:25)(cid:26)(cid:8)(cid:29) (cid:25)(cid:26)(cid:8)(cid:12)\n′= soil friction\n(cid:25)(cid:26)(cid:8)(cid:12)\n′= soil-pile friction\n(cid:25)(cid:26)(cid:8)(cid:29)\nThe value of is influenced by the angle of shearing resistance, the method of\ninstallation, the (cid:27) c(cid:10)ompressibility and original state of stress in the ground, and the size and\nshape of the pile. It increases with the in-situ density and angle of shearing resistance of\nthe soil and with the amount of displacement. It is higher for displacement-type piles than\nfor low-displacement-type piles such as H-piles. For bored piles, the value of is\nusually assumed equal to the coefficient of earth pressure at rest, . For d (cid:27) ri(cid:10)ven\ndisplacement-type piles, the value of is normally assumed to be twice (cid:27) t(cid:16)he value of .\n(cid:27)(cid:10) (cid:27)(cid:16)\nBNBC 2020 Part VI Appendix",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.95009,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.95009,
+            83.8923
+          ],
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20214251"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4251"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.7814,
+        485.86764,
+        107.7414
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            97.7814,
+            485.86764,
+            107.7414
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Theultimatestaticresistance,Rofasinglepileisafunctionofthesumofthetoeand"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "The ultimate static resistance, R of a single pile is a function of the sum of the toe and"
+    },
+    {
+      "bbox": [
+        125.9999,
+        109.7814,
+        279.49197,
+        119.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            109.7814,
+            279.49197,
+            119.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "shaftresistance,and,asfollows:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "shaft resistance, and , as follows:"
+    },
+    {
+      "bbox": [
+        192.36157,
+        117.48078,
+        230.4018,
+        127.44078
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            192.36157,
+            117.48078,
+            198.69404,
+            127.44078
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            198.5997,
+            119.55678,
+            201.65628,
+            126.51678
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            220.80044,
+            117.48078,
+            227.1329,
+            127.44078
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            227.03956,
+            119.55678,
+            230.4018,
+            126.51678
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 14,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "(cid:1)(cid:6) (cid:1)(cid:10)"
+    },
+    {
+      "bbox": [
+        457.08464,
+        127.7817,
+        486.07701,
+        137.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            457.08464,
+            127.7817,
+            486.07701,
+            137.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.G.2)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "(6.G.2)"
+    },
+    {
+      "bbox": [
+        197.99884,
+        135.48078,
+        249.12116,
+        145.44078
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99884,
+            135.48078,
+            224.00868,
+            145.44078
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)=(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            223.9195,
+            137.55678,
+            226.97608,
+            144.51678
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            229.79931,
+            135.48078,
+            245.85119,
+            145.44078
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "+(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            245.75892,
+            137.55678,
+            249.12116,
+            144.51678
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 23,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "(cid:1) =(cid:1)(cid:6)+(cid:1)(cid:10)"
+    },
+    {
+      "bbox": [
+        125.99679,
+        145.7817,
+        226.09398,
+        155.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99679,
+            145.7817,
+            226.09398,
+            155.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Wherefortoeresistance:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "Where for toe resistance:"
+    },
+    {
+      "bbox": [
+        267.84118,
+        162.4167,
+        486.07642,
+        173.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            267.84118,
+            162.4167,
+            269.36252,
+            169.3767
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.96,
+          "text": "′"
+        },
+        {
+          "bbox": [
+            457.08493,
+            163.7817,
+            486.07642,
+            173.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.G.3)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "′ (6.G.3)"
+    },
+    {
+      "bbox": [
+        197.99913,
+        171.48078,
+        281.57643,
+        181.44078
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99913,
+            171.48078,
+            204.33159,
+            181.44078
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            204.24025,
+            173.55678,
+            207.29683,
+            180.51678
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            210.71991,
+            171.48078,
+            227.21222,
+            181.44078
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "=(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            227.28039,
+            173.55678,
+            230.33697,
+            180.51678
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            231.00031,
+            171.48078,
+            235.73226,
+            181.44078
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:19)(cid:19)(cid:19)(cid:19)(cid:19)(cid:19)(cid:19)(cid:19)"
+        },
+        {
+          "bbox": [
+            234.60045,
+            173.55678,
+            237.65703,
+            180.51678
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            241.08012,
+            171.48078,
+            257.57242,
+            181.44078
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "=(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            257.64059,
+            173.55678,
+            260.69718,
+            180.51678
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            261.36051,
+            171.48078,
+            267.17604,
+            181.44078
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)"
+        },
+        {
+          "bbox": [
+            266.52069,
+            173.67678,
+            271.49458,
+            180.63678
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)"
+        },
+        {
+          "bbox": [
+            272.04018,
+            171.48078,
+            279.31705,
+            181.44078
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)"
+        },
+        {
+          "bbox": [
+            278.51985,
+            173.55678,
+            281.57643,
+            180.51678
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 43,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 46,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "(cid:1)(cid:6) =(cid:5)(cid:6)(cid:19)(cid:6) =(cid:5)(cid:6)(cid:20)(cid:21)(cid:4)(cid:6)"
+    },
+    {
+      "bbox": [
+        125.99619,
+        181.7816,
+        155.12205,
+        191.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99619,
+            181.7816,
+            155.12205,
+            191.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        174.23949,
+        199.7816,
+        316.20233,
+        209.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            174.23949,
+            199.7816,
+            316.20233,
+            209.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=cross-sectionalareaofpileattoe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "= cross-sectional area of pile at toe"
+    },
+    {
+      "bbox": [
+        161.99779,
+        207.48068,
+        171.41627,
+        217.44068
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99779,
+            207.48068,
+            168.2905,
+            217.44068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            168.35968,
+            209.55668,
+            171.41627,
+            216.51668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 7,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "(cid:5)(cid:6)"
+    },
+    {
+      "bbox": [
+        173.7604,
+        217.7816,
+        275.57289,
+        227.78144
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.7604,
+            217.7816,
+            264.58577,
+            227.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=unittoeresistance="
+        },
+        {
+          "bbox": [
+            267.12297,
+            217.82144,
+            275.57289,
+            227.78144
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 9.96,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 19,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 2,
+          "font": "VYVCCJ+Symbol",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "= unit toe resistance = "
+    },
+    {
+      "bbox": [
+        275.63976,
+        221.4734,
+        280.30943,
+        227.9534
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            275.63976,
+            221.4734,
+            280.30943,
+            227.9534
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "D"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "D"
+    },
+    {
+      "bbox": [
+        161.99879,
+        225.48068,
+        292.49607,
+        235.44068
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99879,
+            225.48068,
+            166.73075,
+            235.44068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:19)(cid:19)(cid:19)(cid:19)(cid:19)(cid:19)(cid:19)(cid:19)"
+        },
+        {
+          "bbox": [
+            165.59994,
+            227.55668,
+            168.65652,
+            234.51668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            282.95983,
+            225.48068,
+            290.23669,
+            235.44068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)"
+        },
+        {
+          "bbox": [
+            289.43949,
+            227.55668,
+            292.49607,
+            234.51668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 15,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "(cid:19)(cid:6) (cid:4)(cid:6)"
+    },
+    {
+      "bbox": [
+        168.47975,
+        234.4166,
+        484.55755,
+        245.78144
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            168.47975,
+            234.4166,
+            170.0011,
+            241.3766
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.96,
+          "text": "′"
+        },
+        {
+          "bbox": [
+            174.95942,
+            235.7816,
+            364.21689,
+            245.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=uniteffectiveverticalstressatthepiletoe="
+        },
+        {
+          "bbox": [
+            367.08643,
+            235.82144,
+            373.62077,
+            245.78144
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 9.96,
+          "text": ""
+        },
+        {
+          "bbox": [
+            373.68686,
+            235.7816,
+            484.55755,
+            245.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "D(belowthecriticaldepth,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.96
+        },
+        {
+          "characters": 2,
+          "font": "VYVCCJ+Symbol",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "′ = unit effective vertical stress at the pile toe = D (below the critical depth,"
+    },
+    {
+      "bbox": [
+        161.9961,
+        243.48068,
+        172.13316,
+        253.44068
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.9961,
+            243.48068,
+            167.81163,
+            253.44068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)"
+        },
+        {
+          "bbox": [
+            167.15927,
+            245.67668,
+            172.13316,
+            252.63668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 8,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "(cid:20)(cid:21)"
+    },
+    {
+      "bbox": [
+        216.00166,
+        247.7816,
+        247.26982,
+        257.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            216.00166,
+            247.7816,
+            247.26982,
+            257.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "D=D)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "D = D)"
+    },
+    {
+      "bbox": [
+        241.07992,
+        251.4734,
+        243.95157,
+        257.9534
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            241.07992,
+            251.4734,
+            243.95157,
+            257.9534
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "c"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "c"
+    },
+    {
+      "bbox": [
+        167.87927,
+        264.4166,
+        299.54113,
+        275.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            167.87927,
+            264.4166,
+            169.40061,
+            271.3766
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.96,
+          "text": "′"
+        },
+        {
+          "bbox": [
+            171.9595,
+            265.7816,
+            299.54113,
+            275.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=submergedunitweightofsoil"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "′= submerged unit weight of soil"
+    },
+    {
+      "bbox": [
+        161.99746,
+        273.48068,
+        167.21653,
+        283.44068
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99746,
+            273.48068,
+            167.21653,
+            283.44068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "(cid:22)"
+    },
+    {
+      "bbox": [
+        174.24016,
+        283.7816,
+        329.19811,
+        293.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            174.24016,
+            283.7816,
+            329.19811,
+            293.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=embedmentlengthofthepileinsoil"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "= embedment length of the pile in soil"
+    },
+    {
+      "bbox": [
+        161.99946,
+        291.48068,
+        168.87868,
+        301.44068
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99946,
+            291.48068,
+            168.87868,
+            301.44068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "(cid:9)"
+    },
+    {
+      "bbox": [
+        174.35922,
+        301.7816,
+        484.52785,
+        311.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            174.35922,
+            301.7816,
+            484.52785,
+            311.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=bearing-capacitycoefficientasrecommendedbyCanadianFoundation"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "= bearing-capacity coefficient as recommended by Canadian Foundation"
+    },
+    {
+      "bbox": [
+        161.99975,
+        309.48068,
+        171.536,
+        319.44068
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99975,
+            309.48068,
+            169.27662,
+            319.44068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)"
+        },
+        {
+          "bbox": [
+            168.47941,
+            311.55668,
+            171.536,
+            318.51668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 7,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "(cid:4)(cid:6)"
+    },
+    {
+      "bbox": [
+        216.00095,
+        313.7816,
+        300.36839,
+        323.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            216.00095,
+            313.7816,
+            300.36839,
+            323.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "EngineeringManual"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 17,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "Engineering Manual"
+    },
+    {
+      "bbox": [
+        125.99785,
+        331.7816,
+        319.94816,
+        341.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99785,
+            331.7816,
+            319.94816,
+            341.7416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Theexpressionforshaftresistanceisasfollows:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 43,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "The expression for shaft resistance is as follows:"
+    },
+    {
+      "bbox": [
+        228.00208,
+        349.87309,
+        340.04076,
+        356.81209
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            228.00208,
+            349.87309,
+            340.04076,
+            356.81209
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.939,
+          "text": "DDD"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.939
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "D D D"
+    },
+    {
+      "bbox": [
+        200.04106,
+        353.9816,
+        486.07157,
+        371.77718
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            200.04106,
+            358.49738,
+            205.68329,
+            367.74938
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.252,
+          "text": "R"
+        },
+        {
+          "bbox": [
+            214.68244,
+            358.53439,
+            219.75214,
+            367.78639
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 9.252,
+          "text": ""
+        },
+        {
+          "bbox": [
+            224.39866,
+            356.35718,
+            235.37223,
+            371.77718
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 15.42,
+          "text": ""
+        },
+        {
+          "bbox": [
+            239.63962,
+            358.49738,
+            253.91355,
+            367.74938
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.252,
+          "text": "Ar"
+        },
+        {
+          "bbox": [
+            261.84167,
+            358.53439,
+            266.91136,
+            367.78639
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 9.252,
+          "text": ""
+        },
+        {
+          "bbox": [
+            271.55893,
+            356.35718,
+            282.5325,
+            371.77718
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 15.42,
+          "text": ""
+        },
+        {
+          "bbox": [
+            286.92192,
+            358.49738,
+            292.56415,
+            367.74938
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.252,
+          "text": "A"
+        },
+        {
+          "bbox": [
+            297.02957,
+            358.53438,
+            310.82526,
+            367.78639
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 9.25201,
+          "text": ""
+        },
+        {
+          "bbox": [
+            312.48186,
+            358.49738,
+            314.14405,
+            367.74938
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.252,
+          "text": "'"
+        },
+        {
+          "bbox": [
+            321.84045,
+            358.53439,
+            326.91015,
+            367.78639
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 9.252,
+          "text": ""
+        },
+        {
+          "bbox": [
+            331.44018,
+            356.35718,
+            342.41375,
+            371.77718
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 15.42,
+          "text": ""
+        },
+        {
+          "bbox": [
+            346.80003,
+            358.49738,
+            371.57178,
+            367.74938
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.252,
+          "text": "AMK"
+        },
+        {
+          "bbox": [
+            381.98806,
+            358.49738,
+            393.27252,
+            367.74938
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.252,
+          "text": "tan"
+        },
+        {
+          "bbox": [
+            395.06831,
+            358.53438,
+            403.03709,
+            367.78639
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 9.25201,
+          "text": ""
+        },
+        {
+          "bbox": [
+            404.39814,
+            358.49738,
+            406.06034,
+            367.74938
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.252,
+          "text": "'"
+        },
+        {
+          "bbox": [
+            405.86828,
+            358.53438,
+            414.59427,
+            367.78639
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 9.25201,
+          "text": ""
+        },
+        {
+          "bbox": [
+            414.95978,
+            358.49738,
+            416.62197,
+            367.74938
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.252,
+          "text": "'"
+        },
+        {
+          "bbox": [
+            457.08068,
+            353.9816,
+            486.07157,
+            363.9416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.G.4)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.252
+        },
+        {
+          "characters": 7,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 7,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.252
+        },
+        {
+          "characters": 3,
+          "font": "VYVCCJ+Symbol",
+          "size": 9.252
+        },
+        {
+          "characters": 4,
+          "font": "VYVCCJ+Symbol",
+          "size": 9.25201
+        },
+        {
+          "characters": 3,
+          "font": "VYVCCJ+Symbol",
+          "size": 15.42
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "R   A r   A '   A MK tan '' (6.G.4)"
+    },
+    {
+      "bbox": [
+        207.00206,
+        362.59308,
+        420.55504,
+        369.53209
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            207.00206,
+            362.59309,
+            377.93394,
+            369.53209
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.939,
+          "text": "sssszss"
+        },
+        {
+          "bbox": [
+            417.47998,
+            362.59308,
+            420.55504,
+            369.53208
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.939,
+          "text": "z"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.939
+        },
+        {
+          "characters": 7,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.939
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "s s s s z s s z"
+    },
+    {
+      "bbox": [
+        223.80208,
+        371.35308,
+        344.74394,
+        378.31984
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            223.80208,
+            371.35309,
+            227.65283,
+            378.29209
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.939,
+          "text": "Z"
+        },
+        {
+          "bbox": [
+            229.44234,
+            371.38084,
+            233.24462,
+            378.31984
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 6.939,
+          "text": ""
+        },
+        {
+          "bbox": [
+            234.12302,
+            371.35308,
+            237.58593,
+            378.29208
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.939,
+          "text": "0"
+        },
+        {
+          "bbox": [
+            270.96131,
+            371.35309,
+            274.81206,
+            378.29209
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.939,
+          "text": "Z"
+        },
+        {
+          "bbox": [
+            276.72134,
+            371.38084,
+            280.52361,
+            378.31984
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 6.939,
+          "text": ""
+        },
+        {
+          "bbox": [
+            281.28225,
+            371.35308,
+            284.74516,
+            378.29208
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.939,
+          "text": "0"
+        },
+        {
+          "bbox": [
+            330.84032,
+            371.35309,
+            334.69107,
+            378.29209
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.939,
+          "text": "Z"
+        },
+        {
+          "bbox": [
+            336.60035,
+            371.38084,
+            340.40263,
+            378.31984
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 6.939,
+          "text": ""
+        },
+        {
+          "bbox": [
+            341.28103,
+            371.35308,
+            344.74394,
+            378.29208
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.939,
+          "text": "0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.939
+        },
+        {
+          "characters": 3,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.939
+        },
+        {
+          "characters": 3,
+          "font": "VYVCCJ+Symbol",
+          "size": 6.939
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "Z0 Z0 Z0"
+    },
+    {
+      "bbox": [
+        125.99202,
+        380.6216,
+        155.11947,
+        390.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99202,
+            380.6216,
+            155.11947,
+            390.5816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        181.08109,
+        398.6216,
+        316.92258,
+        408.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            181.08109,
+            398.6216,
+            316.92258,
+            408.5816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=shaftareaperunitlengthofpile"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "= shaft area per unit length of pile"
+    },
+    {
+      "bbox": [
+        161.99349,
+        406.32068,
+        171.72261,
+        416.28068
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99349,
+            406.32068,
+            168.28619,
+            416.28068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            168.36037,
+            408.39668,
+            171.72261,
+            415.35668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 7,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "(cid:5)(cid:10)"
+    },
+    {
+      "bbox": [
+        181.68105,
+        416.6216,
+        325.93104,
+        426.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            181.68105,
+            416.6216,
+            325.93104,
+            426.5816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=unitshaftresistancealongthepile"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "= unit shaft resistance along the pile"
+    },
+    {
+      "bbox": [
+        161.99942,
+        424.32068,
+        168.36194,
+        434.28068
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99942,
+            424.32068,
+            166.73137,
+            434.28068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:19)(cid:19)(cid:19)(cid:19)(cid:19)(cid:19)(cid:19)(cid:19)"
+        },
+        {
+          "bbox": [
+            164.9997,
+            426.39668,
+            168.36194,
+            433.35668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 8,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "(cid:19)(cid:10)"
+    },
+    {
+      "bbox": [
+        168.48021,
+        433.27309,
+        484.41407,
+        444.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            168.48021,
+            433.27309,
+            169.99696,
+            440.21209
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.939,
+          "text": "′"
+        },
+        {
+          "bbox": [
+            180.84068,
+            434.6216,
+            484.41407,
+            444.5816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=effectiveverticalstressatdepthz(belowthecriticaldepth,z=D,use"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.939
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "′ = effective vertical stress at depth z (below the critical depth, z =D , use"
+    },
+    {
+      "bbox": [
+        460.67897,
+        438.3134,
+        464.99292,
+        444.7934
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            460.67897,
+            438.3134,
+            464.99292,
+            444.7934
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "C"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "C"
+    },
+    {
+      "bbox": [
+        161.99955,
+        442.32068,
+        171.45978,
+        452.28068
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99955,
+            442.32068,
+            167.81508,
+            452.28068
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)"
+        },
+        {
+          "bbox": [
+            167.15972,
+            444.51668,
+            171.45978,
+            451.47668
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 8,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "(cid:20)(cid:23)"
+    },
+    {
+      "bbox": [
+        197.99203,
+        446.6216,
+        212.71069,
+        456.62144
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99203,
+            446.66144,
+            206.44705,
+            456.62144
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 9.96,
+          "text": ""
+        },
+        {
+          "bbox": [
+            209.40031,
+            446.6216,
+            212.71069,
+            456.5816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ")"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 2,
+          "font": "VYVCCJ+Symbol",
+          "size": 9.96
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": ")"
+    },
+    {
+      "bbox": [
+        206.52079,
+        450.3134,
+        209.39245,
+        456.7934
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            206.52079,
+            450.3134,
+            209.39245,
+            456.7934
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "z"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "z"
+    },
+    {
+      "bbox": [
+        180.95849,
+        463.27298,
+        353.23673,
+        474.5815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            180.95849,
+            464.6215,
+            326.47747,
+            474.5815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=shaftresistancecoefficient=KM"
+        },
+        {
+          "bbox": [
+            351.71998,
+            463.27298,
+            353.23673,
+            470.21198
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.939,
+          "text": "′"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.939
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "= shaft resistance coefficient = K M ′"
+    },
+    {
+      "bbox": [
+        313.43985,
+        468.3133,
+        315.95578,
+        474.7933
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            313.43985,
+            468.3133,
+            315.95578,
+            474.7933
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "s"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 43,
+      "margin_candidate": null,
+      "text": "s"
+    },
+    {
+      "bbox": [
+        161.99709,
+        472.32058,
+        351.19032,
+        482.28058
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99709,
+            472.32058,
+            351.19032,
+            482.28058
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 39,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 44,
+      "margin_candidate": null,
+      "text": "(cid:24) (cid:25)(cid:26)(cid:8)(cid:12)"
+    },
+    {
+      "bbox": [
+        178.68138,
+        482.6215,
+        484.48716,
+        492.5815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.68138,
+            482.6215,
+            484.48716,
+            492.5815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=ratiobetweenthehorizontaleffectivesoilstresstotheverticaleffective"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 45,
+      "margin_candidate": null,
+      "text": "= ratio between the horizontal effective soil stress to the vertical effective"
+    },
+    {
+      "bbox": [
+        161.99514,
+        490.32058,
+        171.48272,
+        500.28058
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99514,
+            490.32058,
+            168.93401,
+            500.28058
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            168.12048,
+            492.39658,
+            171.48272,
+            499.35658
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 8,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 46,
+      "margin_candidate": null,
+      "text": "(cid:27)(cid:10)"
+    },
+    {
+      "bbox": [
+        198.00065,
+        494.6215,
+        300.98765,
+        504.5815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00065,
+            494.6215,
+            300.98765,
+            504.5815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "soilstressatthepileshaft"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 47,
+      "margin_candidate": null,
+      "text": "soil stress at the pile shaft"
+    },
+    {
+      "bbox": [
+        178.31962,
+        511.27298,
+        236.59573,
+        522.5815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.31962,
+            512.6215,
+            183.92639,
+            522.5815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "="
+        },
+        {
+          "bbox": [
+            207.83983,
+            511.27298,
+            209.35658,
+            518.21198
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.939,
+          "text": "′"
+        },
+        {
+          "bbox": [
+            209.6394,
+            512.6215,
+            212.40302,
+            522.5815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "/"
+        },
+        {
+          "bbox": [
+            235.07897,
+            511.27298,
+            236.59573,
+            518.21198
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.939,
+          "text": "′"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 2,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.939
+        }
+      ],
+      "line": 48,
+      "margin_candidate": null,
+      "text": "= ′/ ′"
+    },
+    {
+      "bbox": [
+        161.99909,
+        520.32058,
+        234.55319,
+        530.28058
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99909,
+            520.32058,
+            234.55319,
+            530.28058
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 49,
+      "margin_candidate": null,
+      "text": "(cid:28) (cid:25)(cid:26)(cid:8)(cid:29) (cid:25)(cid:26)(cid:8)(cid:12)"
+    },
+    {
+      "bbox": [
+        184.80068,
+        529.27298,
+        243.18986,
+        540.5815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            184.80068,
+            529.27298,
+            186.31744,
+            536.21198
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.939,
+          "text": "′"
+        },
+        {
+          "bbox": [
+            188.76115,
+            530.6215,
+            243.18986,
+            540.5815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=soilfriction"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.939
+        }
+      ],
+      "line": 50,
+      "margin_candidate": null,
+      "text": "′= soil friction"
+    },
+    {
+      "bbox": [
+        161.99709,
+        538.32058,
+        184.26794,
+        548.28058
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99709,
+            538.32058,
+            184.26794,
+            548.28058
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 51,
+      "margin_candidate": null,
+      "text": "(cid:25)(cid:26)(cid:8)(cid:12)"
+    },
+    {
+      "bbox": [
+        183.47978,
+        547.27298,
+        260.35671,
+        558.5815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            183.47978,
+            547.27298,
+            184.99654,
+            554.21198
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.939,
+          "text": "′"
+        },
+        {
+          "bbox": [
+            187.56001,
+            548.6215,
+            260.35671,
+            558.5815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "=soil-pilefriction"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.939
+        }
+      ],
+      "line": 52,
+      "margin_candidate": null,
+      "text": "′= soil-pile friction"
+    },
+    {
+      "bbox": [
+        161.99867,
+        556.32058,
+        182.82776,
+        566.28058
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99867,
+            556.32058,
+            182.82776,
+            566.28058
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 53,
+      "margin_candidate": null,
+      "text": "(cid:25)(cid:26)(cid:8)(cid:29)"
+    },
+    {
+      "bbox": [
+        125.99749,
+        565.7815,
+        485.97656,
+        575.7415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99749,
+            565.7815,
+            485.97656,
+            575.7415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Thevalueofisinfluencedbytheangleofshearingresistance,themethodof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 54,
+      "margin_candidate": null,
+      "text": "The value of is influenced by the angle of shearing resistance, the method of"
+    },
+    {
+      "bbox": [
+        125.99798,
+        573.48058,
+        485.99777,
+        586.7815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99798,
+            576.8215,
+            187.67654,
+            586.7815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "installation,the"
+        },
+        {
+          "bbox": [
+            188.15965,
+            573.48058,
+            195.09852,
+            583.44058
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            190.34297,
+            576.8215,
+            194.7568,
+            586.7815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "c"
+        },
+        {
+          "bbox": [
+            194.28,
+            575.55658,
+            197.64224,
+            582.51658
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        },
+        {
+          "bbox": [
+            194.78306,
+            576.8215,
+            485.99777,
+            586.7815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "ompressibilityandoriginalstateofstressintheground,andthesizeand"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 80,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 8,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 8,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 55,
+      "margin_candidate": null,
+      "text": "installation, the (cid:27) c(cid:10)ompressibility and original state of stress in the ground, and the size and"
+    },
+    {
+      "bbox": [
+        125.99733,
+        587.7415,
+        485.99398,
+        597.7015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99733,
+            587.7415,
+            485.99398,
+            597.7015
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "shapeofthepile.Itincreaseswiththein-situdensityandangleofshearingresistanceof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 56,
+      "margin_candidate": null,
+      "text": "shape of the pile. It increases with the in-situ density and angle of shearing resistance of"
+    },
+    {
+      "bbox": [
+        125.99733,
+        598.7815,
+        485.98429,
+        608.7415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99733,
+            598.7815,
+            485.98429,
+            608.7415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "thesoilandwiththeamountofdisplacement.Itishigherfordisplacement-typepilesthan"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 57,
+      "margin_candidate": null,
+      "text": "the soil and with the amount of displacement. It is higher for displacement-type piles than"
+    },
+    {
+      "bbox": [
+        125.99733,
+        609.8215,
+        486.03088,
+        619.7815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99733,
+            609.8215,
+            486.03088,
+            619.7815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "forlow-displacement-typepilessuchasH-piles.Forboredpiles,thevalueofis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 58,
+      "margin_candidate": null,
+      "text": "for low-displacement-type piles such as H-piles. For bored piles, the value of is"
+    },
+    {
+      "bbox": [
+        125.99034,
+        617.52058,
+        486.05511,
+        630.7015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99034,
+            620.7415,
+            465.53087,
+            630.7015
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "usuallyassumedequaltothecoefficientofearthpressureatrest,.Ford"
+        },
+        {
+          "bbox": [
+            464.88721,
+            617.52058,
+            471.82609,
+            627.48058
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            465.60054,
+            620.7415,
+            471.72424,
+            630.7015
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "ri"
+        },
+        {
+          "bbox": [
+            470.99958,
+            619.59658,
+            474.36182,
+            626.55658
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        },
+        {
+          "bbox": [
+            471.72424,
+            620.7415,
+            486.05511,
+            630.7015
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "ven"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 8,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 8,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 59,
+      "margin_candidate": null,
+      "text": "usually assumed equal to the coefficient of earth pressure at rest, . For d (cid:27) ri(cid:10)ven"
+    },
+    {
+      "bbox": [
+        125.9911,
+        628.44058,
+        486.08499,
+        641.7415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9911,
+            631.7815,
+            419.74801,
+            641.7415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "displacement-typepiles,thevalueofisnormallyassumedtobetwice"
+        },
+        {
+          "bbox": [
+            417.47822,
+            628.44058,
+            424.41709,
+            638.40058
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            422.65448,
+            631.7815,
+            425.4181,
+            641.7415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "t"
+        },
+        {
+          "bbox": [
+            423.59957,
+            630.51658,
+            427.69122,
+            637.47658
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)"
+        },
+        {
+          "bbox": [
+            425.4181,
+            631.7815,
+            486.08499,
+            641.7415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "hevalueof."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 8,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 8,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 60,
+      "margin_candidate": null,
+      "text": "displacement-type piles, the value of is normally assumed to be twice (cid:27) t(cid:16)he value of ."
+    },
+    {
+      "bbox": [
+        276.95609,
+        639.48058,
+        482.89151,
+        649.44058
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            276.95609,
+            639.48058,
+            283.89496,
+            649.44058
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            283.07943,
+            641.55658,
+            286.44167,
+            648.51658
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        },
+        {
+          "bbox": [
+            472.6825,
+            639.48058,
+            479.62137,
+            649.44058
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            478.79986,
+            641.55658,
+            482.89151,
+            648.51658
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)(cid:16)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "SWEKKN+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 16,
+          "font": "SWEKKN+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 61,
+      "margin_candidate": null,
+      "text": "(cid:27)(cid:10) (cid:27)(cid:16)"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.00301,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.00301,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIAppendix"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 62,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Appendix"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 1203,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4251  The ultimate static resistance, R of a single pile is a function of the sum of the toe and shaft resistance, (cid:1)(cid:6) and (cid:1)(cid:10), as follows: (cid:1)=(cid:1)(cid:6)+(cid:1)(cid:10) (6.G.2) Where for toe resistance: (cid:1)(cid:6)=(cid:5)(cid:6)(cid:19)(cid:6)=(cid:5)(cid:6)(cid:20)(cid:21)′(cid:4)(cid:6) (6.G.3) Where, (cid:5)(cid:6) =  cross-sectional area of pile at toe (cid:19)(cid:6)  =  unit toe resistance = D (cid:4)(cid:6) (cid:20)(cid:21)′ =  unit effective vertical stress at the pile toe = D (below the critical depth, D = Dc) (cid:22)′ = submerged unit weight of soil (cid:9)  =  embedment length of the pile in soil (cid:4)(cid:6) =  bearing-capacity coefficient as recommended by Canadian Foundation Engineering  Manual  The expression for shaft resistance is as follows: z000''  tan'sDZszDZssDZssMKAArAR (6.G.4) Where, (cid:5)(cid:10)    = shaft area per unit length of pile (cid:19)(cid:10)     = unit shaft resistance along the pile  (cid:20)(cid:23)′    = effective vertical stress at depth z (below the critical depth, z =DC, use z) (cid:24)     = shaft resistance coefficient = Ks M (cid:25)(cid:26)(cid:8)(cid:12)′ (cid:27)(cid:10)   = ratio between the horizontal effective soil stress to the vertical effective soil stress at the pile shaft (cid:28)   = (cid:25)(cid:26)(cid:8)(cid:29)′/(cid:25)(cid:26)(cid:8)(cid:12)′ (cid:25)(cid:26)(cid:8)(cid:12)′ = soil friction  (cid:25)(cid:26)(cid:8)(cid:29)′ = soil-pile friction The value of (cid:27)(cid:10) is influenced by the angle of shearing resistance, the method of  installation, the compressibility and original state of stress in the ground, and the size and shape of the pile. It increases with the in-situ density and angle of shearing resistance of the soil and with the amount of displacement. It is higher for displacement-type piles than for low-displacement-type piles such as H-piles.  For bored piles, the value of (cid:27)(cid:10) is usually assumed equal to the coefficient of earth pressure at rest, (cid:27)(cid:16).  For driven displacement-type piles, the value of (cid:27)(cid:10) is normally assumed to be twice the value of (cid:27)(cid:16). BNBC 2020Part VIAppendix",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4251\nThe ultimate static resistance, R of a single pile is a function of the sum of the toe and\nshaft resistance, and , as follows:\n(cid:1)(cid:6) (cid:1)(cid:10)\n(6.G.2)\n(cid:1) =(cid:1)(cid:6)+(cid:1)(cid:10)\nWhere for toe resistance:\n′ (6.G.3)\n(cid:1)(cid:6) =(cid:5)(cid:6)(cid:19)(cid:6) =(cid:5)(cid:6)(cid:20)(cid:21)(cid:4)(cid:6)\nWhere,\n= cross-sectional area of pile at toe\n(cid:5)(cid:6)\n= unit toe resistance = \nD\n(cid:19)(cid:6) (cid:4)(cid:6)\n′ = unit effective vertical stress at the pile toe = D (below the critical depth,\n(cid:20)(cid:21)\nD = D)\nc\n′= submerged unit weight of soil\n(cid:22)\n= embedment length of the pile in soil\n(cid:9)\n= bearing-capacity coefficient as recommended by Canadian Foundation\n(cid:4)(cid:6)\nEngineering Manual\nThe expression for shaft resistance is as follows:\nD D D\nR   A r   A '   A MK tan '' (6.G.4)\ns s s s z s s z\nZ0 Z0 Z0\nWhere,\n= shaft area per unit length of pile\n(cid:5)(cid:10)\n= unit shaft resistance along the pile\n(cid:19)(cid:10)\n′ = effective vertical stress at depth z (below the critical depth, z =D , use\nC\n(cid:20)(cid:23)\n)\nz\n= shaft resistance coefficient = K M ′\ns\n(cid:24) (cid:25)(cid:26)(cid:8)(cid:12)\n= ratio between the horizontal effective soil stress to the vertical effective\n(cid:27)(cid:10)\nsoil stress at the pile shaft\n= ′/ ′\n(cid:28) (cid:25)(cid:26)(cid:8)(cid:29) (cid:25)(cid:26)(cid:8)(cid:12)\n′= soil friction\n(cid:25)(cid:26)(cid:8)(cid:12)\n′= soil-pile friction\n(cid:25)(cid:26)(cid:8)(cid:29)\nThe value of is influenced by the angle of shearing resistance, the method of\ninstallation, the (cid:27) c(cid:10)ompressibility and original state of stress in the ground, and the size and\nshape of the pile. It increases with the in-situ density and angle of shearing resistance of\nthe soil and with the amount of displacement. It is higher for displacement-type piles than\nfor low-displacement-type piles such as H-piles. For bored piles, the value of is\nusually assumed equal to the coefficient of earth pressure at rest, . For d (cid:27) ri(cid:10)ven\ndisplacement-type piles, the value of is normally assumed to be twice (cid:27) t(cid:16)he value of .\n(cid:27)(cid:10) (cid:27)(cid:16)\nBNBC 2020 Part VI Appendix",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

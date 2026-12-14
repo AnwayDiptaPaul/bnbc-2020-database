@@ -1,0 +1,183 @@
+{
+  "bbox": [
+    199.67937,
+    614.64151,
+    450.01904,
+    628.4903
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 40,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.68:at:pdf-0194-line-0040",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.68",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.68",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 194,
+  "raw_line_sha256": "aae6dff81cabdd9e362777b8f36f14d4e36a9148c7b2477acb4ddcca97af3984",
+  "raw_page": "raw/part-06/page-0194.json",
+  "raw_page_sha256": "7e4dd0d629d6f85b73010fec42e3b2fe47b9e4b5de624236f5adc6c30b79cc41",
+  "raw_text": "F V x x (6.2.68)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99786,
+        521.18268,
+        486.02852,
+        531.70168
+      ],
+      "line": 34,
+      "text": "In all cases, shall not be taken less than the maximum force in the isolation system"
+    },
+    {
+      "bbox": [
+        125.99886,
+        531.41866,
+        399.4674,
+        546.04042
+      ],
+      "line": 35,
+      "text": "at any displa(cid:21)c4ement up to and including the design displacement."
+    },
+    {
+      "bbox": [
+        125.99869,
+        553.22268,
+        484.67286,
+        563.74168
+      ],
+      "line": 36,
+      "text": "2.5.16.2.3 Vertical distribution of lateral forces: The total lateral force shall be"
+    },
+    {
+      "bbox": [
+        125.99869,
+        566.18268,
+        484.65879,
+        576.70168
+      ],
+      "line": 37,
+      "text": "distributed over the height of the structure above the isolation interface in"
+    },
+    {
+      "bbox": [
+        125.99927,
+        579.14269,
+        288.64582,
+        589.66169
+      ],
+      "line": 38,
+      "text": "accordance with Eq. 6.2.68 as follows:"
+    },
+    {
+      "bbox": [
+        240.48071,
+        610.4813,
+        261.01473,
+        621.1703
+      ],
+      "line": 39,
+      "text": "w h"
+    },
+    {
+      "bbox": [
+        199.67937,
+        614.64151,
+        450.01904,
+        628.4903
+      ],
+      "line": 40,
+      "text": "F V x x (6.2.68)"
+    },
+    {
+      "bbox": [
+        205.92241,
+        621.96151,
+        233.01445,
+        630.70651
+      ],
+      "line": 41,
+      "text": "x s"
+    },
+    {
+      "bbox": [
+        240.35987,
+        625.44151,
+        245.02956,
+        634.18651
+      ],
+      "line": 42,
+      "text": "n"
+    },
+    {
+      "bbox": [
+        237.7199,
+        633.72018,
+        266.77476,
+        647.32517
+      ],
+      "line": 43,
+      "text": "w h"
+    },
+    {
+      "bbox": [
+        257.28065,
+        638.64151,
+        269.00524,
+        647.38651
+      ],
+      "line": 44,
+      "text": "i i"
+    },
+    {
+      "bbox": [
+        237.00027,
+        647.61527,
+        248.92407,
+        656.38651
+      ],
+      "line": 45,
+      "text": "i1"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0194-l0040-21ce0463f6ee.png",
+    "pdf_page": 194,
+    "pixel_bbox": [
+      367,
+      1771,
+      1506,
+      1934
+    ],
+    "pixels": [
+      1139,
+      163
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "5eebab84a662219238bfba0585185cd83e54016f10dab8f8ddcc2834e2269a2a",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    590.64151,
+    501.84,
+    644.4903
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.16.2.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

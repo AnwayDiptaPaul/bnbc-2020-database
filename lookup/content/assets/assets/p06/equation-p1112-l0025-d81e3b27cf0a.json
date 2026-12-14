@@ -1,0 +1,223 @@
+{
+  "bbox": [
+    225.8399,
+    472.1815,
+    486.07577,
+    482.1415
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 25,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.13.19:at:pdf-1112-line-0025",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.13.19",
+  "official_reference_id": "bnbc:2020:p06:equation:6.13.19",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 1112,
+  "raw_line_sha256": "a5c2c461ec21d363e8e1e8281f7a02d410c92de2bdd762ac9311e039a4fd93ab",
+  "raw_page": "raw/part-06/page-1112.json",
+  "raw_page_sha256": "8d07f1526436408192e99a0e31ecb0cb83d32c784bf2d5f5381f6388d005865c",
+  "raw_text": "H H (6.13.19)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        143.99801,
+        395.5016,
+        485.95924,
+        405.4616
+      ],
+      "line": 21,
+      "text": "(c) For shrinkage of concrete, using a selected free shrinkage strain, strain"
+    },
+    {
+      "bbox": [
+        161.99775,
+        410.3816,
+        485.88979,
+        420.3416
+      ],
+      "line": 22,
+      "text": "compatibility between the steel and concrete, and an age-adjusted effective"
+    },
+    {
+      "bbox": [
+        161.99775,
+        425.3816,
+        485.90046,
+        435.3416
+      ],
+      "line": 23,
+      "text": "modulus of elasticity of concrete as it shrinks and creeps, the deflection of a"
+    },
+    {
+      "bbox": [
+        161.99775,
+        440.3816,
+        478.25319,
+        450.3416
+      ],
+      "line": 24,
+      "text": "simply supported composite beam, joist, or truss shall be calculated as follows:"
+    },
+    {
+      "bbox": [
+        225.8399,
+        472.1815,
+        486.07577,
+        482.1415
+      ],
+      "line": 25,
+      "text": "H H (6.13.19)"
+    },
+    {
+      "bbox": [
+        222.1203,
+        477.30298,
+        290.37629,
+        485.46308
+      ],
+      "line": 26,
+      "text": "e e €(cid:15)SF'"
+    },
+    {
+      "bbox": [
+        198.00021,
+        485.78698,
+        266.92827,
+        496.34708
+      ],
+      "line": 27,
+      "text": "Δ(cid:23) = (cid:127) = $"
+    },
+    {
+      "bbox": [
+        223.7999,
+        489.42298,
+        288.32378,
+        496.98298
+      ],
+      "line": 28,
+      "text": "x x (cid:31)T(cid:19)^T"
+    },
+    {
+      "bbox": [
+        161.99633,
+        503.8615,
+        191.1223,
+        513.8215
+      ],
+      "line": 29,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        211.55838,
+        525.2215,
+        345.52008,
+        535.1815
+      ],
+      "line": 30,
+      "text": "= span of the beam, joist, or truss"
+    },
+    {
+      "bbox": [
+        197.9978,
+        538.49818,
+        485.8893,
+        550.4215
+      ],
+      "line": 31,
+      "text": "l = curvature along length of the beam, joist, or truss due to shrinkage"
+    },
+    {
+      "bbox": [
+        197.9978,
+        553.73818,
+        265.17733,
+        565.3015
+      ],
+      "line": 32,
+      "text": "(cid:127) of concrete"
+    },
+    {
+      "bbox": [
+        211.55769,
+        570.7015,
+        486.07176,
+        580.6615
+      ],
+      "line": 33,
+      "text": "= empirical coefficient used to match theory with test results"
+    },
+    {
+      "bbox": [
+        197.9978,
+        583.97818,
+        485.86153,
+        595.5415
+      ],
+      "line": 34,
+      "text": "$ (accounting for cracking of concrete in tension, the non-linear"
+    },
+    {
+      "bbox": [
+        220.55785,
+        600.4615,
+        486.00844,
+        610.4215
+      ],
+      "line": 35,
+      "text": "stress-strain relationship of concrete, and other factors) free"
+    },
+    {
+      "bbox": [
+        220.55785,
+        615.4615,
+        331.18171,
+        625.4215
+      ],
+      "line": 36,
+      "text": "shrinkage strain of concrete"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p1112-l0025-d81e3b27cf0a.png",
+    "pdf_page": 1112,
+    "pixel_bbox": [
+      367,
+      1344,
+      1506,
+      1495
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "b1f65ca09358de0463d0579eca0700928d0508369fe48fcb9a8981a621f1302b",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    448.1815,
+    501.84,
+    498.1415
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:13:clause:13.3.1.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

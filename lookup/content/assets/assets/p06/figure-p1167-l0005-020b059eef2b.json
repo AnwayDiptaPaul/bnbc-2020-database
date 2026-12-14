@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    163.07168,
+    516.2215,
+    449.01506,
+    526.1815
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 5,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.D.7:at:pdf-1167-line-0005-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.D.7",
+  "official_reference_id": "bnbc:2020:p06:figure:6.D.7",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1167,
+  "raw_line_sha256": "8e25421c4bcb8db3b7764c93e8f9a77274569e75142c2333b5632537b2e756fd",
+  "raw_page": "raw/part-06/page-1167.json",
+  "raw_page_sha256": "c339778e28dd12052ad085614bb413c1a7f106979f15e3ee6b03989554785542",
+  "raw_text": "Figure 6.D.7 Typical cone details for dynamic cone penetration test",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1167-l0005-020b059eef2b.png",
+    "pdf_page": 1167,
+    "pixel_bbox": [
+      432,
+      1002,
+      1396,
+      1579
+    ],
+    "pixels": [
+      964,
+      577
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "8b2cdcf3ffa3cffe46913cd66f930b577ca40e2c45402f65e16fc4d54b443b5f",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    144.12,
+    334.2,
+    465.12,
+    526.1815
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:D:clause:D.6"
+  ],
+  "text_offset": 0
+}

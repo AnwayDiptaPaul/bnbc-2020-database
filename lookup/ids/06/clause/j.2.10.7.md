@@ -1,0 +1,1 @@
+- [Deflections computed in accordance with Sec J.2.10.3 through J.2.10.6 shall not](../../../records/72/726bacd040dfbab0a1000831b79468402b353e93a4520f6914d1425d33cb310f.json) · PDF 1246

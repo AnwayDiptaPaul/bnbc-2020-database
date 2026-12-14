@@ -1,0 +1,42 @@
+# bnbc-part-08
+
+- [BNBC part-08 PDF page 84](../records/c2/c2b3e82136e8a6a4638a73cc94e8cc1efb585f6ca01d87e6243766d9bc695045.json) · `bnbc:2020:p08:pdf:0084`
+- [BNBC part-08 PDF page 85](../records/9d/9dfbc4d6f6e105f9669f398be12405c6c100cb92aaad8b7a44f0113b5f438d4f.json) · `bnbc:2020:p08:pdf:0085`
+- [BNBC part-08 PDF page 86](../records/ec/ecab4861a5b2d7fe32a86810bc0ede9c06adce8341999aeed8a88964d59c05a3.json) · `bnbc:2020:p08:pdf:0086`
+- [BNBC part-08 PDF page 87](../records/cb/cb0544b424b5b5b00a9698eb0f2bcf0ea46e48315df5fb135390ccdcf806225d.json) · `bnbc:2020:p08:pdf:0087`
+- [BNBC part-08 PDF page 88](../records/82/82141a261faa94464a5fc14c29d467e9a640ea82438a65c4091f9e08ef81b7ea.json) · `bnbc:2020:p08:pdf:0088`
+- [BNBC part-08 PDF page 89](../records/a8/a8c896248c0a6793286b434715f98d0fdb0439b9c26fe7560c9e6f2a0ee42750.json) · `bnbc:2020:p08:pdf:0089`
+- [BNBC part-08 PDF page 9](../records/4e/4eb85c44f588c73eef2fc1f43621592cea8c331e67a4f19218c49488e8111846.json) · `bnbc:2020:p08:pdf:0009`
+- [BNBC part-08 PDF page 90](../records/66/66cf3e8fea3b23ef6a02a56f613f3eabc87f114d4c6d9a772b0023f5d8a7ff02.json) · `bnbc:2020:p08:pdf:0090`
+- [BNBC part-08 PDF page 91](../records/7a/7ae202bf8fbb4d0755452f5cbb819c2abd9d40ca1dda77f7ce68fba1de295af8.json) · `bnbc:2020:p08:pdf:0091`
+- [BNBC part-08 PDF page 92](../records/fa/fa7919b610870c0ce5140690d80685fac3b0d3e65545a8f7d95417f564447374.json) · `bnbc:2020:p08:pdf:0092`
+- [BNBC part-08 PDF page 93](../records/76/7670e36f3af2d0f5ffc93fa833f568a8f91f9b4ead49c417f35a340404eea4e8.json) · `bnbc:2020:p08:pdf:0093`
+- [BNBC part-08 PDF page 94](../records/1f/1f5479190cda784ae3f96d6dd2106b7761b3f5710bb42378fb2f47f399db01c0.json) · `bnbc:2020:p08:pdf:0094`
+- [BNBC part-08 PDF page 95](../records/d4/d434def56af0d36d92b3d3ffed97210d0a77aee424aac9465e3d07581b7ea2f0.json) · `bnbc:2020:p08:pdf:0095`
+- [BNBC part-08 PDF page 96](../records/6a/6afbddd98df41d197fd0807e02000b4dfcddce472ae919ddd991de335fecb381.json) · `bnbc:2020:p08:pdf:0096`
+- [BNBC part-08 PDF page 97](../records/5c/5c897b8936f8ebb9393df4fd1a6ae5bb181012e9db3daa2e020dc3db8b72915b.json) · `bnbc:2020:p08:pdf:0097`
+- [BNBC part-08 PDF page 98](../records/7c/7cb4246708bcb105645abb3b9b407f38b41482d3925db225190c95fb78a435f1.json) · `bnbc:2020:p08:pdf:0098`
+- [BNBC part-08 PDF page 99](../records/60/60d4851fb0ebdfeafb3796121bd2ee5a66836054270f300b9daecbc4bc427c51.json) · `bnbc:2020:p08:pdf:0099`
+- [Building Acoustics](../records/19/19505727477307af5e0a9bcabffac389488b3240cba3ced187aaf755564d5353.json) · `bnbc:2020:p08:chapter:3:unit:3`
+- [Completion Certificate (Drainage and Sanitation Works)](../records/e8/e821688485b10f8f2bb7bfa2ec4f86562ef516a9132b946fc94fab9ba2d8b496.json) · `bnbc:2020:p08:appendix:T:unit:T`
+- [Design Guideline of a Septic Tank](../records/d0/d08680182fcd265c20cd25c9fe76d86152185f8e532c8d786ccb832dfe18a33b.json) · `bnbc:2020:p08:appendix:S:unit:S`
+- [Determining Catchments Area for a Flat Surface](../records/e9/e9b4177edae6e4509e7d1817d5ab30dbe69ec3238523b8ea348f89eb08c550fb.json) · `bnbc:2020:p08:appendix:U:unit:U`
+- [Documentation for Piping Installation](../records/b2/b20799ecf077112b5a0306c8506eab6d65bf925c015b92601494bf4f22b2c21c.json) · `bnbc:2020:p08:appendix:W:unit:W`
+- [Fuel Gas Supply](../records/58/58711fe5d3f101c556957595ffd956f8ddddeaeeffecf3bc5e5f885ddae141a0.json) · `bnbc:2020:p08:chapter:8:unit:8`
+- [Maximum Demand and Diversity](../records/61/61d039e819ec5de4dce150e50b5e466a43a71a0ebff9b9746a9be3f6de4c4e8d.json) · `bnbc:2020:p08:appendix:A:unit:A`
+- [NC, NCB and Recommended Criteria for Sound Insulation](../records/f3/f3e66617455b88a91c114f26e7986526dcb6b988dd675e68613805a39e1a9215.json) · `bnbc:2020:p08:appendix:D:unit:D`
+- [Noise Levels and Subjective Evaluation](../records/60/60cfdbcea288eed578ae3b08bc890fd21c0184f177630ac21991fd085c2196e4.json) · `bnbc:2020:p08:appendix:H:unit:H`
+- [One-Hour Rainfall](../records/ec/eccc14a05470720876132438dee88462c84a572dc7113758864ccb15fa2b049c.json) · `bnbc:2020:p08:appendix:R:unit:R`
+- [PSA and Liveliness](../records/72/7262bd6df730b5157063b32f849128652110c2ffc6a9adffacc4252ff589cb4c.json) · `bnbc:2020:p08:appendix:I:unit:I`
+- [Rainwater Management](../records/fe/febc1a80c4ad5a1d0f047675e2d2ea2bd3caef269b089441a15ce2d3ebb9ff45.json) · `bnbc:2020:p08:chapter:7:unit:7`
+- [Recommended Water Quality for Domestic Purposes](../records/3d/3df892c88d627ad1287f5f84e991966c9d794fbd0020eb8fc9919c8ca1f4871c.json) · `bnbc:2020:p08:appendix:P:unit:P`
+- [Sound Absorption Coefficients](../records/51/51fa51bfd79dbd56add9aafe39470e4d2f6ad32253d992801c4c1211de5351ef.json) · `bnbc:2020:p08:appendix:K:unit:K`
+- [Speech Privacy Analysis Sheet](../records/2c/2c81512f382967a3fb0626c6666e9a4ee9fe7d3ded5e9d1e6f9b513b2af52f75.json) · `bnbc:2020:p08:appendix:J:unit:J`
+- [STC, Aural Field and Proportion of Space](../records/e6/e615950d88447d10819298617ac7073c7b1f8c6e6a4c96576390131e5b1718b9.json) · `bnbc:2020:p08:appendix:E:unit:E`
+- [Table 8.1.10 · suggested grid](../records/87/871554be6b2e16a37414d4712ef83c418b6d7e8763f72c02ee57a3baaf1a2715.json) · `grids:bnbc:2020:p08:table:8.1.10:at:pdf-0021-line-0002-char-0000:unreviewed`
+- [Table 8.1.10 · suggested grid](../records/0b/0b9a07f17cf54afa0e4b9aa84b393ea22d3110a01356b1ccfc5d1fc3afe69c35.json) · `grids:bnbc:2020:p08:table:8.1.10:at:pdf-0022-line-0002-char-0000:unreviewed`
+- [Table 8.1.10 · suggested grid](../records/6f/6f87e1ac410dc5222eef4817f75957a6c9550f767e54d3d771d6678a4038fcfe.json) · `grids:bnbc:2020:p08:table:8.1.10:at:pdf-0023-line-0002-char-0000:unreviewed`
+- [Table 8.1.10 · suggested grid](../records/0d/0d568fea4b4bb13b7275fb3ed11fdf9d4b975394c39277aec09228de2ceee25f.json) · `grids:bnbc:2020:p08:table:8.1.10:at:pdf-0024-line-0002-char-0000:unreviewed`
+- [Table 8.1.10 · suggested grid](../records/75/75e48b50640a27d2d19e22a7fd2baf7c8854e48a57baa7e8d4b3378aa1a6c466.json) · `grids:bnbc:2020:p08:table:8.1.10:at:pdf-0025-line-0002-char-0000:unreviewed`
+- [Table 8.1.10 · suggested grid](../records/ed/ed1f82f81e1933c81ea8cdbea50edc3481fba65f0f47e8f2ba76815672f6f4d3.json) · `grids:bnbc:2020:p08:table:8.1.10:at:pdf-0026-line-0002-char-0000:unreviewed`
+- [Table 8.1.10 · suggested grid](../records/5a/5a584fa471d6686ae89d15130c2b2ff49b69455b80376cb6d4171b6ffe42a15e.json) · `grids:bnbc:2020:p08:table:8.1.10:at:pdf-0027-line-0002-char-0000:unreviewed`

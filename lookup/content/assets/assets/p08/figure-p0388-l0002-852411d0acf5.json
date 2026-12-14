@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    235.5599,
+    369.5816,
+    375.5684,
+    379.5416
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p08:figure:8.6.17:at:pdf-0388-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "8.6.17",
+  "official_reference_id": "bnbc:2020:p08:figure:8.6.17",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 8,
+  "pdf_page": 388,
+  "raw_line_sha256": "76512b09c88034610c3b008d42c5df42d5b33e50950f7ada8f0a19abb44b4f60",
+  "raw_page": "raw/part-08/page-0388.json",
+  "raw_page_sha256": "c5836f964b14e1b24cbdc0356da0f9e8418a30ac00c01892845f9db25cd6f544",
+  "raw_text": "Figure 8.6.17 Typical seepage pit",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p08/figure-p0388-l0002-852411d0acf5.png",
+    "pdf_page": 388,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "9b006635eb5ffec574c2b2d90485bc3fea4a248371fa9d66b1d8b18ddfc8a91a",
+    "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p08",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p08:chapter:6:clause:6.9.15.9"
+  ],
+  "text_offset": 0
+}

@@ -1,0 +1,25 @@
+# lighting-design
+
+- [Adequate illumination shall be provided at comb plates.](../records/4e/4ea6d2b7a395c67d7912c051e559cf570ce48be33e4e98a7cdba4053177cf625.json) · `bnbc:2020:p08:chapter:4:clause:4.5.6.3`
+- [Determination of Illumination Levels for Different Application (Principle of](../records/ae/aefd1991953b34129aa91f3ee2af62dfb008be9f48417793e4733bb6de7f9c83.json) · `bnbc:2020:p08:chapter:1:clause:1.2.1`
+- [Determination of Illumination Levels for Different Application (Principle of (a)](../records/bd/bdf97654fb2a294ce1d5a92013601c7a53416bb3ccc0315edde52af18a4ff36f.json) · `bnbc:2020:p08:chapter:1:clause:1.2.1:marker:a:pdf-0013-line-0021`
+- [Determination of Illumination Levels for Different Application (Principle of (a)](../records/05/05159c226f5f016b458a29e37dcfad6fb8e21d5bf6a4c56f631536baa7304273.json) · `bnbc:2020:p08:chapter:1:clause:1.2.1:marker:a:pdf-0013-line-0026`
+- [Determination of Illumination Levels for Different Application (Principle of (b)](../records/4e/4e9161c0adc2a482fa4cf008468b03517eb33de9f1599a011a0b487bb851d4cc.json) · `bnbc:2020:p08:chapter:1:clause:1.2.1:marker:b:pdf-0013-line-0022`
+- [Determination of Illumination Levels for Different Application (Principle of (b)](../records/c8/c8c0f22b484e47e5e99d0c67e7b8584a5b02db502560c6144596dad934033069.json) · `bnbc:2020:p08:chapter:1:clause:1.2.1:marker:b:pdf-0013-line-0030`
+- [Determination of Illumination Levels for Different Application (Principle of (c)](../records/88/88039022ca2678b14d856cd9a14bad1a918d49b89960d29028501510963a20e8.json) · `bnbc:2020:p08:chapter:1:clause:1.2.1:marker:c:pdf-0013-line-0023`
+- [Determination of Illumination Levels for Different Application (Principle of (c)](../records/de/de63fbf5a9b69e7108f174530ea1b6200f06005096e958bd8264c7d458b5f534.json) · `bnbc:2020:p08:chapter:1:clause:1.2.1:marker:c:pdf-0013-line-0031`
+- [Determination of Illumination Levels for Different Application (Principle of (d)](../records/c9/c9c0c3af1c76288e0fbcf4a4c6524f365cf786ba288d88087d998c2f204d6a8b.json) · `bnbc:2020:p08:chapter:1:clause:1.2.1:marker:d:pdf-0013-line-0024`
+- [Determination of Illumination Levels for Different Application (Principle of (d)](../records/60/604221556fa6e99481f4f3c12e575c543d35258e064c685543b0244c5903ef89.json) · `bnbc:2020:p08:chapter:1:clause:1.2.1:marker:d:pdf-0014-line-0002`
+- [Determination of Illumination Levels for Different Application (Principle of (e)](../records/52/52d1b64db24b8c277fe989892624cbe04291beae91a9a372ad7809521790633e.json) · `bnbc:2020:p08:chapter:1:clause:1.2.1:marker:e:pdf-0014-line-0004`
+- [Determination of Illumination Levels for Different Application (Principle of (f)](../records/fb/fb8845a7d47eb161995445ac097cf13b536b07d585b31e617462b030fbcdd695.json) · `bnbc:2020:p08:chapter:1:clause:1.2.1:marker:f:pdf-0014-line-0006`
+- [Illumination and contrast](../records/e8/e8ddb08bb0b2ccde5fae2f4baa29dec67e05997dfa42c46c8b73fd0113b9703a.json) · `bnbc:2020:p08:chapter:1:clause:1.2.7.1:marker:b:pdf-0035-line-0017`
+- [Illumination of Exit Signs and Means of Escape](../records/7c/7c94bb4c926764223bc865e4523bd75ae54c5bb7d9293563745fdecb4ff27fc8.json) · `bnbc:2020:p08:chapter:1:clause:1.2.7`
+- [Light fitting](../records/e6/e6dc5927b801c70eae6841f9b5320c1df2834934c46e0593e71a4635b9d51189.json) · `bnbc:2020:p08:chapter:1:clause:1.2.6.1`
+- [Light fitting](../records/b4/b4a11fd86be8f50f8835388dee11154ea0eadded7deb894c0e36cef7680b95ea.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.4`
+- [Lighting and Illumination](../records/a4/a41c389969e0736629c56f8ed0fea8580c0b5b3259a5abdfce402aba33385f6f.json) · `bnbc:2020:p08:chapter:1:clause:1.2`
+- [Minimum floor-level illumination](../records/f7/f7885e1b292855e3e40200e61dcb1a47c31ca18bb0841de91c5b3ec235262112.json) · `bnbc:2020:p08:chapter:1:clause:1.2.7.2:marker:b:pdf-0035-line-0030`
+- [Recommended Illumination Values](../records/51/51dfc54295b4dd56a66d9a05f3a44e9067f455f76c2e54d425acf0a83116f0d5.json) · `bnbc:2020:p08:chapter:1:clause:1.2.4`
+- [Selection of Appropriate Light Fittings](../records/2a/2a0da99b213bc597f2f58b1eabb939a7a32d1ea98ef5452fe53d509de0bab4b8.json) · `bnbc:2020:p08:chapter:1:clause:1.2.6`
+- [The illumination of all work areas within a building shall be a minimum of 150](../records/5e/5e0313ebde9837575db7fcea69d3bfd35a7d1824ee1c35005bc16b2543f3e34f.json) · `bnbc:2020:p08:chapter:1:clause:1.2.2.1`
+- [Use of Lights: Artificial illumination used in connection with a search for gas](../records/0d/0d2e21ba7044ef29c667d1a46274c9cefd8fccd63f940eeb3be098bcb615dd5f.json) · `bnbc:2020:p08:chapter:8:clause:8.1.3.5`
+- [Wires/cables used inside light fittings and any other fitting](../records/c7/c700f24615a633c039421d70acc95fc24019d0ea1b0d1b7ed902e30c521f919f.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.4:marker:b:pdf-0048-line-0031`

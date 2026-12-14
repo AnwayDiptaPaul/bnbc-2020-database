@@ -1,0 +1,42 @@
+# bnbc-part-03
+
+- [General](../records/ad/ad9d857135b16f9aaf08ba23b863b6a5635dd9f55cbf5ea9ccecaea4a70171b5.json) · `bnbc:2020:p03:appendix:D:clause:D.14.1`
+- [General](../records/63/635b3783c464abfaa90b0f30d9d1bcd5b762633633542b217e66cc5493410eca.json) · `bnbc:2020:p03:appendix:D:clause:D.20.1`
+- [General](../records/ce/ce909fe4053106bd0ab10af776281fffe93d4c26b01a259c1b6211c795609588.json) · `bnbc:2020:p03:appendix:D:clause:D.22.1`
+- [General](../records/bd/bdc01bad9aab62afc230ef0ee64fc86e6e094eb6d6a6b6d68757a376e6b67936.json) · `bnbc:2020:p03:appendix:D:clause:D.23.1`
+- [General](../records/2b/2be5ea620a60b5fc02e2a6cc4a57fe6f2957fa02e2f891420983a45acd5e7136.json) · `bnbc:2020:p03:appendix:D:clause:D.26.1`
+- [General](../records/b9/b90f2753421a2121770cb7b34ef0db03c84c7bc1726e2157d2c6fadf375b9ca6.json) · `bnbc:2020:p03:appendix:D:clause:D.5.1`
+- [General](../records/17/175f1f11f504d685ab9ae9239bc63d372480d282422ef522e3eb94f804b02f8e.json) · `bnbc:2020:p03:appendix:D:clause:D.8.1`
+- [General](../records/31/317a0e1d80fb528dc60667015cf1d01a028ac8c741ee727dbef8e8350225fc70.json) · `bnbc:2020:p03:appendix:D:clause:D.9.1`
+- [General](../records/3f/3f9f554ba6fe2e1a5e659b25dbaa06461a9543e5a3d510e53a7ce5a8eb45aa7c.json) · `bnbc:2020:p03:appendix:E:clause:E.1`
+- [General](../records/68/68e0f40ae71d45505ca4bafffc351a049fb7f7bd690684007bef7493aaee5d56.json) · `bnbc:2020:p03:appendix:F:clause:F.10.1`
+- [General](../records/3f/3fbe3c3dddfc65a8b92f57f1f8016c5b3eb0396e9c7c555a8d9538741aec8485.json) · `bnbc:2020:p03:chapter:2:clause:2.14.1`
+- [General](../records/04/048f631377a1cee55d61971da7a86e81f6abbf76f777c803aed8f517a1e9f97e.json) · `bnbc:2020:p03:chapter:2:clause:2.17.1`
+- [General](../records/29/293ba49b17617ef674e605db019c07561b75777b70ec31e2d1771a6b733bc16c.json) · `bnbc:2020:p03:chapter:2:clause:2.4.5.1`
+- [General](../records/cd/cd6f58bb34e3c8f49d187891db0e5192e43dcbd2c075a87d2b540b81051f3b43.json) · `bnbc:2020:p03:chapter:3:clause:3.1`
+- [General](../records/88/88a8b9b35ac94a2f9d98ed258f7cff6bf664239e978ba5746f99d7f3acc8a27e.json) · `bnbc:2020:p03:chapter:3:clause:3.1.11.1`
+- [General](../records/db/db8e96203b2f0ca05c1ee3be39d37f92a4b81c6e3e7781e8ff397260c82afbde.json) · `bnbc:2020:p03:chapter:3:clause:3.1.19.1`
+- [General Building Requirements](../records/0f/0f427f60cb4f6fd2ed6521af98bc1c4c522c09750e5ddf302c03b38c24bac135.json) · `bnbc:2020:p03:appendix:B:clause:B.4`
+- [General Height and Area Limitations](../records/aa/aa67d786ba2245fd7f0d1bbd43c32648d77ace30946abe6c4a7fff86c4f5fbf3.json) · `bnbc:2020:p03:chapter:1:clause:1.9`
+- [General Provision for High-Rise Buildings](../records/9c/9c619ca6645e4cab59450ffa7fa601cf31b558f3d2f936b9ddb91824538a59b8.json) · `bnbc:2020:p03:chapter:2:clause:2.4.4`
+- [General Requirements](../records/f6/f691d5ca58eaa8680c809cfb2d4d781e1849998abf0444188d2cc481860ff226.json) · `bnbc:2020:p03:appendix:E:clause:E.3.1`
+- [General Requirements](../records/b8/b8977dd6f3873a0b292c9223ed5343b723539a3535e38d10ff6a32721cd5ce50.json) · `bnbc:2020:p03:chapter:1:clause:1.5.1`
+- [GENERAL REQUIREMENTS OF ALL OCCUPANCIES](../records/37/370520925020f016a4d1097ee9a3474226d3bc3424b8cd8b35b9a64be8dfcef0.json) · `bnbc:2020:p03:chapter:2:clause:2.4`
+- [Government bodies or public agencies may designate an area in the master](../records/f1/f14a856fc7f9da2c182df4182415a9384ca60aa2f2c0d4df1e73a947540e0505.json) · `bnbc:2020:p03:appendix:B:clause:B.1.1`
+- [Grab Bars](../records/ed/ed3c343d289742dcd5904c9966b09d3893f16daa50aedf06db76f4522b1e5bf1.json) · `bnbc:2020:p03:appendix:D:clause:D.16`
+- [Grading of Slip Resistance](../records/52/520326d5638e0bccd635f49be0648c9e2efd18bf1e627b69fbd02d20610df558.json) · `bnbc:2020:p03:appendix:D:clause:D.28`
+- [Gratings](../records/dc/dc38e5e9ab97e333ff8cff56d2b1523cc586e7ec028154aab6b76b5100f80851.json) · `bnbc:2020:p03:appendix:D:clause:D.5.3`
+- [Group Housing](../records/b7/b7991d6077f821a134e6ee6ccfe220ab995530689f32907997a3e33b8bc215c1.json) · `bnbc:2020:p03:appendix:C:clause:C.2.5`
+- [Group I: Non-Combustible Construction](../records/54/5418787ad8782e2cb8203b5c152965a487f8d43c37080bb77200b680790ee3f9.json) · `bnbc:2020:p03:chapter:3:clause:3.1.2`
+- [Group II: Combustible Construction](../records/99/9971330e7798275f27a5c97febdb706fe6f50a80d31fc55b65577bc45c26ea51.json) · `bnbc:2020:p03:chapter:3:clause:3.1.3`
+- [Group Toilet for Transitional Housing](../records/af/af2c64a888ef0dcb7147728d7cea46b6fd18cd290b6c7839f2806ecb0acde493.json) · `bnbc:2020:p03:appendix:C:clause:C.2.14`
+- [Guards](../records/a2/a297af7f17299ad1324c0603ead6d9c249cd8c5ed7d5a0e4042c3ec4420e9a90.json) · `bnbc:2020:p03:chapter:3:clause:3.1.17.1`
+- [Guards and Stoppers](../records/cd/cd1033472d2b2629d8fce860837a28dc052b3c611e5477f056cba08bf62db8ae.json) · `bnbc:2020:p03:chapter:3:clause:3.1.17`
+- [Guidelines For Pedestrian Walkway](../records/a7/a787754b1299eb36f1356ded5a035bb4abccf0b2af1201845e05a4d40f4f5782.json) · `bnbc:2020:p03:appendix:F:clause:F.4`
+- [Habitable Room](../records/c0/c0f984caf4c2d6def897f20bfb6a6f079ad4274e186b34441cec4ed177db8074.json) · `bnbc:2020:p03:appendix:B:clause:B.4.4`
+- [Handrails and Grab Bars](../records/65/6529e832b20e15a7462a4b17520eedc445dbee7ed44a05e1ac3619f548748298.json) · `bnbc:2020:p03:appendix:D:clause:D.9`
+- [Handrails shall have a minimum height of 0.9 m measured from the nose of](../records/69/69aadf6b44f1a65505ca9a3bd03696d45594af8e63aa287d808b3970e8a8d066.json) · `bnbc:2020:p03:chapter:1:clause:1.14.5.6`
+- [Heating Ventilation and Air-conditioning (HVAC) System](../records/63/634de8ab562f5f42edbcd5cfcf05b94506edf7da781fd797b2cec5449cc00f18.json) · `bnbc:2020:p03:chapter:4:clause:4.5.7`
+- [Height Limitation](../records/19/19f1ccf21490abe20df874b25a8ed787bb86ffd44954fdeef751481551dfb469.json) · `bnbc:2020:p03:appendix:B:clause:B.4.2`
+- [Helipads](../records/e7/e759c51b1649076a0adf06d0381a14abd9c9298e6961ad0fa7d006c3248146e6.json) · `bnbc:2020:p03:chapter:2:clause:2.4.5`
+- [Horizontal roof slabs, which are not covered by green roofing system, will have](../records/de/de4a124c1bfd9f1324d91fbcc6f6e8292fff3f95c77e2d4793d1d72193ac3011.json) · `bnbc:2020:p03:chapter:4:clause:4.4.4.2`

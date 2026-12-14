@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    180.12155,
+    400.1522,
+    432.14305,
+    410.25301
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 11,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 12,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.2.29:at:pdf-0164-line-0012-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.29",
+  "official_reference_id": "bnbc:2020:p06:figure:6.2.29",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 164,
+  "raw_line_sha256": "cd186d89db0c8847e8c6828a083a545d4c4e46579611db111f8eb5c8887ecb55",
+  "raw_page": "raw/part-06/page-0164.json",
+  "raw_page_sha256": "8c12f3439be0a53b9fa6dcb6ff73505a995fb9b2b16bb87bfe49ee4a26f28691",
+  "raw_text": "Figure 6.2.29 Torsional amplification factor Ax for plan irregularity.",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0164-l0012-79dd4690dc6b.png",
+    "pdf_page": 164,
+    "pixel_bbox": [
+      540,
+      718,
+      1297,
+      1231
+    ],
+    "pixels": [
+      757,
+      513
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "8e2513baeb6bf605308c545cfaf029d4b1816a35774b1333ba862b431a62ce6b",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    180.12155,
+    239.64,
+    432.14305,
+    410.25301
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.7.6.3"
+  ],
+  "text_offset": 0
+}

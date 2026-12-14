@@ -1,0 +1,121 @@
+{
+  "label": "Table 6.11.15",
+  "pdf_page": 1049,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/21/p1049.webp",
+  "columns": [
+    "beam width mm",
+    "plank count",
+    "individual plank thicknesses mm",
+    "nail length mm",
+    "nail diameter mm"
+  ],
+  "rows": [
+    [
+      50,
+      2,
+      [
+        25,
+        25
+      ],
+      80,
+      3.55
+    ],
+    [
+      60,
+      3,
+      [
+        20,
+        20,
+        20
+      ],
+      80,
+      3.55
+    ],
+    [
+      70,
+      3,
+      [
+        25,
+        25,
+        20
+      ],
+      80,
+      3.55
+    ],
+    [
+      80,
+      4,
+      [
+        20,
+        20,
+        20,
+        20
+      ],
+      100,
+      4
+    ],
+    [
+      90,
+      3,
+      [
+        30,
+        30,
+        30
+      ],
+      100,
+      4
+    ],
+    [
+      100,
+      4,
+      [
+        25,
+        25,
+        25,
+        25
+      ],
+      125,
+      5
+    ],
+    [
+      110,
+      4,
+      [
+        30,
+        30,
+        30,
+        20
+      ],
+      125,
+      5
+    ],
+    [
+      120,
+      4,
+      [
+        30,
+        30,
+        30,
+        30
+      ],
+      125,
+      5
+    ],
+    [
+      150,
+      5,
+      [
+        30,
+        30,
+        30,
+        30,
+        30
+      ],
+      150,
+      5
+    ]
+  ],
+  "notes": "Other combinations are permitted within the applicable minimum and maximum individual plank thicknesses.",
+  "verification": "Checked nine rows and both mixed-thickness entries. All plank counts and width sums match."
+}

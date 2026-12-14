@@ -1,0 +1,25 @@
+# prestressed-concrete
+
+- [The fundamental performance requirement of materials forming the](../records/a5/a54a0c9f94ef89fe15b8c6b80c0206e0bc3d3842bb48b50607f9c0a01d14928d.json) · `bnbc:2020:p06:chapter:9:clause:9.21.1`
+- [The possibility of buckling in a member between points where there is](../records/49/49c834902da6828b9b326ed1e413735a0f217c8945603454a13815bc45395558.json) · `bnbc:2020:p06:chapter:9:clause:9.4.1.6`
+- [The reduced moment shall be used for calculating redistributed](../records/eb/eb5ab460031638261d2c6ab6165ae6d2de0cee51e12db490df83abc9dde6265b.json) · `bnbc:2020:p06:chapter:9:clause:9.10.5`
+- [The relationship between concrete compressive stress distribution and](../records/d2/d28365e3c2f917b740f7d271a82fa00dad91ec145f3e0a213a76f7052eb43fcb.json) · `bnbc:2020:p06:chapter:9:clause:9.4.2.5`
+- [The spacing requirements Sec 9.5.3.1 shall be met by nonprestressed](../records/db/db60b98dc98a994ea87fd12c5749610393000f1167e1fd4176825edb93bc2a8a.json) · `bnbc:2020:p06:chapter:9:clause:9.5.3.2`
+- [The stressing sequence shall be considered in the design and](../records/d5/d50704384905287694e24dc0eaff5e1febca49f05a304843a298a3d2e1f065a9.json) · `bnbc:2020:p06:chapter:9:clause:9.13.4.3`
+- [Thermal gradient and differential shrinkage shall be considered in](../records/7f/7f01900ceb8e9de472d8227bb3bfdaf3a548390d62b72dd8686b3d0091fba4f2.json) · `bnbc:2020:p06:chapter:9:clause:9.4.1.8`
+- [Three-dimensional effects shall be considered in design and analyzed](../records/c1/c177a9343f822446c0ec9af28162f6aac1e997eb74607ed1300154d0b5d2e298.json) · `bnbc:2020:p06:chapter:9:clause:9.13.4.4`
+- [Threshold level](../records/70/70734b0bb5873fb660a02a52dc113a7c70a528d70fb5b4658adcca5c64bd0d53.json) · `bnbc:2020:p06:chapter:9:clause:9.26.2.2`
+- [Total amount of prestressed and non-prestressed reinforcement in](../records/b7/b74717925ac0a68869de201ffad563bc6e0c6f94d9f95b606f896e2582097b6a.json) · `bnbc:2020:p06:chapter:9:clause:9.9.3`
+- [Total loss of prestress due to unreplaced broken prestressing steel](../records/87/874e447ed23a0c8784b84d1c7fc8c186bf64b58d108102c2ac8db75489e6446a.json) · `bnbc:2020:p06:chapter:9:clause:9.20.7.4`
+- [Two horizontal bars at least 12 mm diameter in size shall be](../records/75/7592a76809043188073ca9943e9879e1032ce4e0b8eaecf3bdfb0a6efd00149e.json) · `bnbc:2020:p06:chapter:9:clause:9.14.2.2`
+- [Unbonded prestressing steel shall be encased with sheathing. The](../records/32/3275b3dc6c3879e6bdcac460cb23509b862f36079b6131e018978578d87dc187.json) · `bnbc:2020:p06:chapter:9:clause:9.20.1.1`
+- [Unbonded single-strand tendons shall be protected against corrosion in](../records/f5/f5859a05bac0928b3399245df8f28a4f593d30a61d156d77887af4880030686d.json) · `bnbc:2020:p06:chapter:9:clause:9.20.1.4`
+- [Unless specifically excluded or superseded by the provisions of this](../records/03/039822c471004d17de0261f86a45e96ffa2c145b0829d9859f94597cbd7725cd.json) · `bnbc:2020:p06:chapter:9:clause:9.4.1.2`
+- [Values of wobble and curvature friction coefficients used in design shall](../records/05/0585164407c0200e2575a6862ea6620333be27006165bf5a912d620c13b91c7e.json) · `bnbc:2020:p06:chapter:9:clause:9.6.9`
+- [Volumetric Spiral Reinforcement Ratio](../records/fe/fe3eaeed74d38ccad38be3b9b2fcb0031f14fa73cc69f8a1befb6cac2636ce0a.json) · `bnbc:2020:p06:chapter:9:clause:9.11.3`
+- [Water content shall be minimum necessary for proper pumping of](../records/57/57a29e366e535aa5f47d86524a300f59fe7d813b38d0804b7e3f4894f0df3fd0.json) · `bnbc:2020:p06:chapter:9:clause:9.20.4.3`
+- [Water shall conform to Sec 9.19.1.](../records/27/270d4abf12f47b90e3bdec482ac662ab8b9a6ca7fcd1c02a2146fb08cab6f025.json) · `bnbc:2020:p06:chapter:9:clause:9.20.3.4`
+- [Water shall not be added to increase grout flowability that has been](../records/29/2902ba346e294effe8953c8a28f7c1472ecbad5c12a5f3f4805e6623cec6b407.json) · `bnbc:2020:p06:chapter:9:clause:9.20.4.4`
+- [Where loss of prestress in a member occurs due to connection of](../records/55/55f1aed2792a6d53ff9a98dcd1946cd133c6697698a88a6a60e6c46748ab1b9e.json) · `bnbc:2020:p06:chapter:9:clause:9.6.11`
+- [Where tendons are curved in the general zone, except for mono-](../records/bc/bc5816863d52c0fa016217e340db9dd2e86714abe3cecb1d6c3d6e9896024007.json) · `bnbc:2020:p06:chapter:9:clause:9.13.4.6`
+- [Where the transfer of force from the bulk- heads of pretensioning bed](../records/71/71a8066c091da24eb875a5cd228d8380b729a6a891a27834be0c5ca5fce8bf19.json) · `bnbc:2020:p06:chapter:9:clause:9.20.7.2`

@@ -1,0 +1,42 @@
+# bnbc-part-06
+
+- [Working-stress longitudinal torsion reinforcement using the web-width term](../records/37/379e580d2c96b6c6fc176e9d083e769481abef0146f0fb4888258ff042b0d412.json) · `bnbc:2020:p06:equation:6.J.28:at:pdf-1243-line-0034`
+- [Working-stress minimum closed stirrups with torsion](../records/b4/b4bf60f161150179d0791693f2e37c520a1fbd9d624cf01aeec682c52fe88688.json) · `bnbc:2020:p06:equation:6.J.19:at:pdf-1240-line-0031`
+- [Working-stress minimum positive reinforcement ratio](../records/76/76a114af8ddcb6770c8bfae9c9a7b97ba4167cfe76ff954b6b1691741de0fd38.json) · `bnbc:2020:p06:equation:6.J.29:at:pdf-1244-line-0008`
+- [Working-stress minimum shear reinforcement area](../records/f0/f068358f140095aef35ed4acdad4be04f46ea1fbbfd1c2b29266543f981e189a.json) · `bnbc:2020:p06:equation:6.J.18:at:pdf-1240-line-0024`
+- [Working-stress neutral axis from known steel ratio](../records/06/06b48d65dedc980877a17ee5771565a12ee5c7bc0265bd560a772bb8cd4c6ad6.json) · `bnbc:2020:p06:equation:6.J.2:at:pdf-1236-line-0031`
+- [Working-stress neutral axis from known stress ratio](../records/d8/d829869730806b9d1aba9e2c6174cc067ec27bf381bce7b706d9bc18a5d16c62.json) · `bnbc:2020:p06:equation:6.J.1:at:pdf-1236-line-0027`
+- [Working-stress rectangular lever-arm ratio](../records/bb/bb5d512c24b59c8282c8d526f5ad184c5f426dde0390134461c54ce0b611bdc6.json) · `bnbc:2020:p06:equation:6.J.3:at:pdf-1236-line-0032`
+- [Working-stress rectangular resisting-moment coefficient](../records/05/05e76fc474d577c96c75012a41d387c28bfcd6cc99cd071f599bcbd370559891.json) · `bnbc:2020:p06:equation:6.J.4:at:pdf-1236-line-0033`
+- [Working-stress resisting moment of a rectangular beam](../records/82/8253e40ab506e4df4f40b3332a02ac888cd49e7313afe214eef8b0d9e6180d30.json) · `bnbc:2020:p06:equation:6.J.5:at:pdf-1236-line-0034`
+- [Working-stress shear reinforcement from a single bent-up bar group](../records/ee/eed039735a4a58218d0b9946877b4304cd1b1bbd1351ff3bbf035b533d00204e.json) · `bnbc:2020:p06:equation:6.J.22:at:pdf-1241-line-0011`
+- [Working-stress shear reinforcement perpendicular to the member axis](../records/7f/7f38054e57480e936d546007cb72a546ba4cadda439b557c8ab42b7b17592b61.json) · `bnbc:2020:p06:equation:6.J.20:at:pdf-1240-line-0047`
+- [Working-stress shear-strength cap for deep beams](../records/20/203f612758b385898bcad865d5f37a8a7b4b7ffa573accf05b21a8f59528c1f3.json) · `bnbc:2020:p06:equation:6.J.35:at:pdf-1253-line-0011`
+- [Working-stress simplified concrete shear strength of a deep beam](../records/54/542dbb9244dc527960f1799da3777272c7c07a6afac1783d38c366744f831251.json) · `bnbc:2020:p06:equation:6.J.36:at:pdf-1253-line-0020`
+- [Working-stress stress in compression reinforcement](../records/95/95c9e5e157cc574bd0fd9f45e329528902aab948cec85404e0fb62d2a506bd5f.json) · `bnbc:2020:p06:equation:6.J.8:at:pdf-1237-line-0018`
+- [Working-stress T-beam internal lever-arm ratio](../records/35/35568c372f8a32cb2355b0748cb2eead76a91b84523cdb628a8ed2566c5fb739.json) · `bnbc:2020:p06:equation:6.J.11:at:pdf-1237-line-0041`
+- [Working-stress T-beam neutral-axis ratio](../records/79/7954fa1e9f757ea4310000be5a8b153eb0616ad4b8a0de6434593ad915c0a538.json) · `bnbc:2020:p06:equation:6.J.10:at:pdf-1237-line-0030`
+- [Working-stress tension reinforcement area for a doubly reinforced beam](../records/ca/ca4b0d6cce08fef3c2a05924e724498b77e20c77bd7e63ee09ee96ad112fe171.json) · `bnbc:2020:p06:equation:6.J.9:at:pdf-1237-line-0022`
+- [Working-stress torsion resistance of closed stirrups](../records/52/5266b51c2a9c2b555f8feccb002b8f24768928f752d7f5c1d0b855f47f94455b.json) · `bnbc:2020:p06:equation:6.J.25:at:pdf-1243-line-0009`
+- [Working-stress torsional moment strength](../records/a8/a8162e0b0cd6581d26465d7bb97784a7fefa2db845d42a5ebc359d9b86abb8b8.json) · `bnbc:2020:p06:equation:6.J.23:at:pdf-1241-line-0049`
+- [Working-stress torsional moment strength provided by concrete](../records/6a/6a77e1e3fa67db5ac5b322439457115f3bef56bf171c766c802fe3816e7c8c5a.json) · `bnbc:2020:p06:equation:6.J.24:at:pdf-1242-line-0019`
+- [Working-stress two-way shear stress at a slab critical section](../records/9d/9d9786ba58380874f4a5282d2c53c95a797fccf7879f6ff0c34817fea44f0541.json) · `bnbc:2020:p06:equation:6.J.33:at:pdf-1248-line-0026`
+- [WPS Toughness Verification Test Welding and Preheat Conditions](../records/0c/0c322527a3c448071165537e43bcf603077cc70d86fdde99eb338a6e307909a2.json) · `bnbc:2020:p06:table:6.T.1:at:pdf-1343-line-0035-char-0000`
+- [WRI Wire Reinforcement Sizes, Areas and Weights](../records/7f/7f4fe9cda543c3370f20091d378846f96729ed94265bb47208d8ec23f4ce5152.json) · `bnbc:2020:p06:table:6.L.3:at:pdf-1302-line-0002-char-0000`
+- [WRI Wire Reinforcement Sizes, Areas and Weights › MW10](../records/83/8312589bb5bc01446269c9dfdd456532a4bce63f1fa44ba676d6827ae9c8eaad.json) · `bnbc:2020:p06:table:6.L.3:at:pdf-1302-line-0002-char-0000:source-row:020`
+- [WRI Wire Reinforcement Sizes, Areas and Weights › MW100 / MD100](../records/44/44fd2e0c6e6c29afacc6fd0a814ebb322438a70b4e48b5d885beed3d662a57df.json) · `bnbc:2020:p06:table:6.L.3:at:pdf-1302-line-0002-char-0000:source-row:005`
+- [WRI Wire Reinforcement Sizes, Areas and Weights › MW120 / MD120](../records/c2/c2773122071966485d6752f45906af3fbad2c27d74aceb1ca64f644b9de83516.json) · `bnbc:2020:p06:table:6.L.3:at:pdf-1302-line-0002-char-0000:source-row:004`
+- [WRI Wire Reinforcement Sizes, Areas and Weights › MW130 / MD130](../records/9a/9a8da26254bfe93c67969a92511fcc4d31211b7d7da3f031251373a8fc6dcec1.json) · `bnbc:2020:p06:table:6.L.3:at:pdf-1302-line-0002-char-0000:source-row:003`
+- [WRI Wire Reinforcement Sizes, Areas and Weights › MW15](../records/01/01f38c10b1e592b47e432552db3a913db3c7a659b2031a1a3da5153c5bedbf9a.json) · `bnbc:2020:p06:table:6.L.3:at:pdf-1302-line-0002-char-0000:source-row:019`
+- [WRI Wire Reinforcement Sizes, Areas and Weights › MW20](../records/3d/3df113516ae02da9e6b0f8cbd75692066adae125296a1f4b8cc6b320d9381a79.json) · `bnbc:2020:p06:table:6.L.3:at:pdf-1302-line-0002-char-0000:source-row:018`
+- [WRI Wire Reinforcement Sizes, Areas and Weights › MW200 / MD200](../records/35/35a374269b38ef5db42c24595930f8736853ed3189e5ccd7a8bef01cfe21b47f.json) · `bnbc:2020:p06:table:6.L.3:at:pdf-1302-line-0002-char-0000:source-row:002`
+- [WRI Wire Reinforcement Sizes, Areas and Weights › MW25 / MD25](../records/96/96981e85f1e586a1bc682a23a5a3712bfe951c05004297d86a96c10f029de6be.json) · `bnbc:2020:p06:table:6.L.3:at:pdf-1302-line-0002-char-0000:source-row:017`
+- [WRI Wire Reinforcement Sizes, Areas and Weights › MW290 / MD290](../records/84/8408cfd4035fbc493e725082d59fe866175e6ca2327b56db80124f4ee58cb51d.json) · `bnbc:2020:p06:table:6.L.3:at:pdf-1302-line-0002-char-0000:source-row:001`
+- [WRI Wire Reinforcement Sizes, Areas and Weights › MW30 / MD30](../records/7e/7e2a5f6f91e03528fcbfbbb4cb40b76e16fecb69c495c083196a46229acb44b2.json) · `bnbc:2020:p06:table:6.L.3:at:pdf-1302-line-0002-char-0000:source-row:016`
+- [WRI Wire Reinforcement Sizes, Areas and Weights › MW35 / MD35](../records/fa/fad7625355e39a035231f9ccf41563ff92c8f7db98f8a966178b6bc3463bc78a.json) · `bnbc:2020:p06:table:6.L.3:at:pdf-1302-line-0002-char-0000:source-row:015`
+- [WRI Wire Reinforcement Sizes, Areas and Weights › MW40 / MD40](../records/c3/c39fdda53bde5e3e125b67f0e9f02168fd877f2bd42102a5240733ae37fd055e.json) · `bnbc:2020:p06:table:6.L.3:at:pdf-1302-line-0002-char-0000:source-row:014`
+- [WRI Wire Reinforcement Sizes, Areas and Weights › MW45 / MD45](../records/b3/b3b75614aea4fcbbc03d48b5fec51def8f053669f74ec3cbefb51fbdfa514c51.json) · `bnbc:2020:p06:table:6.L.3:at:pdf-1302-line-0002-char-0000:source-row:013`
+- [WRI Wire Reinforcement Sizes, Areas and Weights › MW5](../records/05/05dd8d31e3711e7a3a2d90b917c8931331ef342559d15c93aa610bf4312a65fe.json) · `bnbc:2020:p06:table:6.L.3:at:pdf-1302-line-0002-char-0000:source-row:021`
+- [WRI Wire Reinforcement Sizes, Areas and Weights › MW50 / MD50](../records/c2/c278279e7da5645e643250c01a949a2e9e5a28cf536a6b7ec04f478ce544f12f.json) · `bnbc:2020:p06:table:6.L.3:at:pdf-1302-line-0002-char-0000:source-row:012`
+- [WRI Wire Reinforcement Sizes, Areas and Weights › MW55 / MD55](../records/bc/bc2546352ce5b7a20113f456c3375077f6da5a74cc6e6da1efb6f27f4f7ec194.json) · `bnbc:2020:p06:table:6.L.3:at:pdf-1302-line-0002-char-0000:source-row:011`
+- [WRI Wire Reinforcement Sizes, Areas and Weights › MW60 / MD60](../records/9e/9e2d363447ec63dc4c877245e6be4230ce5e42db2930161e67cbfde1d71d6378.json) · `bnbc:2020:p06:table:6.L.3:at:pdf-1302-line-0002-char-0000:source-row:010`

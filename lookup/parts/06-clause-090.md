@@ -1,0 +1,36 @@
+- [13.3.2.3.2 · Deck ribs oriented perpendicular to steel beam](../records/de/deec2dd8fe3906dfd2097ba074dca5eec2daf046ddafdf35554988f7dd021147.json) · PDF 1115
+- [13.3.2.3.3 · Deck ribs oriented parallel to steel beam](../records/39/390c19a4f35d9a81237f6234f1ddc37346791aabb599eecad96342f1e4c112b8.json) · PDF 1116
+- [13.3.2.4 · Shear connectors](../records/e4/e4af5ca2808779afff16239a7f0bd2c8eb691575cbf43672d3f96315b6740c11.json) · PDF 1116
+- [13.3.2.4.1 · Load transfer for positive moment](../records/40/402b152ac55f6b6b0c579aba2acb41560b2ee606b93cfe40b12b1d53bddc04c1.json) · PDF 1116
+- [13.3.2.4.2 · Load transfer for negative moment](../records/5d/5da4c00a43b51c46c5e1aa20dda4ca827c8d9de778bc4dcc1c0d1de0ff9c894d.json) · PDF 1117
+- [13.3.2.4.3 · Strength of stud shear connectors](../records/b4/b4b9e3736b2e18ecdc6ed4d2c6ca4c1e05d244cfdb8104dce2d0d1be9d2cc60a.json) · PDF 1117
+- [13.3.2.4.4 · Strength of channel shear connectors](../records/f2/f22e4693d9523b89bd24f866275155b34468e1015d75f50b4ae6ac07dfbd04bc.json) · PDF 1118
+- [13.3.2.4.5 · Required number of shear connectors](../records/f1/f12acc5b4065a2e95fba1a3174ff0b342bfa6950d067afc7f8f654ddc5e835a2.json) · PDF 1119
+- [13.3.2.4.6 · Shear connector placement and spacing](../records/f1/f172420ee0654e80b711f22e9ae24c85fc3bee5598a8d325edf0081b92679d8a.json) · PDF 1119
+- [13.3.3 · Slab Reinforcement](../records/8f/8fcb83d25b01fc882b1347696d10709b3c3c9bf8ce7ba87264e83a4345a69559.json) · PDF 1119
+- [13.3.3.1 · General](../records/57/57879a7f9d4a16ec5e2473deb70141f1c7a40973600a08e5d70d1945c6dc1ddb.json) · PDF 1119
+- [13.3.3.2 · Parallel reinforcement](../records/63/63dc3bda8b6c221ee0a6c5f54bc716d0584f3b49442243e0abdd6e39e5cd87ab.json) · PDF 1119
+- [13.3.3.3 · Transverse reinforcement-concrete slab on metal deck](../records/d3/d3e1cf45bff2eaa86f26a922d8bdc171ec1a8c4bf5dd28960bf4f30ea6fd407d.json) · PDF 1120
+- [13.3.3.4 · Transverse reinforcement- ribbed slabs](../records/3c/3c60f7aa891300db02006457458422899a75e44664a3e4a285d3120408f09ff5.json) · PDF 1120
+- [13.3.4 · Flexural Strength of Concrete-Encased and Filled Members](../records/16/16f675e1c65d32bfa8908bc1497d8a0d0428314ec8464008c839c36016ed85c0.json) · PDF 1120
+- [13.3.5 · Combined Axial Force and Flexure](../records/01/016fce23bee5a524a43cc12db90bcbf7ca2949c9f7a4d91209a65c784b1588f0.json) · PDF 1121
+- [13.3.5.1 · The nominal strength of the cross section of a composite member subjected to](../records/a8/a87881921572c072e905178e3506f4a9594dbcc133ede6999f010364c767b8fa.json) · PDF 1121
+- [13.3.5.2 · To account for the influence of length effects on the axial strength of the](../records/45/458b62d5822fb8c078371f3b523ad0125ce29c2ba2f2e0f8e7befdbec00d031d.json) · PDF 1121
+- [13.3.6 · Special Cases](../records/09/09bd2090be56a25d3ba918c30ba5a52870b4a119a753fad6677171931963d1cc.json) · PDF 1121
+- [13.4 · Composite Connections](../records/f8/f8f2cce3e81c60db33a915c0d3e98293de39b74b1f7650878a2aab6f35d9895f.json) · PDF 1121
+- [13.4.1 · General](../records/55/557a1616e2b5b8a5342241766934653935ccf799431965053db88771f1977eea.json) · PDF 1121
+- [13.4.2 · Nominal Strength of Connections](../records/d9/d9d6f347ee9965ee88de45eb5160dc948c4c3f07a823ec5259c2ef7a589bbbae.json) · PDF 1122
+- [13.4.2.1 · When required, force shall be transferred between structural steel and reinforce](../records/f7/f7d46593198f9523c73a29e08f4d7a5a736db9917cf92177d61e34aad139b6cf.json) · PDF 1122
+- [13.4.2.2 · The nominal bearing and shear-friction strengths shall meet the requirements in](../records/fc/fc3da9da49ada84f2802946da8cef1e88aac2a6e076b8776c7b01f85e7448577.json) · PDF 1122
+- [13.4.2.3 · The Design Strengths of structural steel components in composite connections,](../records/fa/fa953f5d8eeb787be1d5e327de24d28659a38949f1afb1f7a60b232863117578.json) · PDF 1122
+- [13.4.2.4 · The nominal shear strength of reinforced-concrete-encased steel Panel Zones in](../records/c6/c6a0fd989f11591c6693f767250553a4d51147df4630b66ef1f1ae4f9e9a6ede.json) · PDF 1122
+- [13.4.2.5 · Reinforcement shall be provided to resist all tensile forces in reinforced concr](../records/79/7943105344ca877dcaf0e65183d0f9064671f5573deb9ba74ea412e812797dcb.json) · PDF 1123
+- [13.5 · Seismic Provisions for Composite Structural Systems](../records/4b/4bdab89bf3a14f5ba7c7e911623ec7964896ca4d8ba019c4f3a326cf04fb0ce3.json) · PDF 1123
+- [13.5.1 · Scope](../records/93/934e8488a207b508ef4d964cfd75309eab5af6bc6abb7bac08f4d222171b393f.json) · PDF 1124
+- [13.5.2 · Seismic Design Categories](../records/8c/8cc56e8833f6826db565008124132fffa00886f9660462eaecb5cc3819cbdfbc.json) · PDF 1124
+- [13.5.3 · Loads, Load Combinations, and Nominal Strengths](../records/96/96ff1a1343d57668a855ad79597d37bb0de1a5a8b64496859dceb39a0e2f1947.json) · PDF 1124
+- [13.5.4 · Materials](../records/9f/9ff33f9886747a932e7f11f59fa7d417c88d7bc6c1ffcdda3fb54f705ace7d7c.json) · PDF 1124
+- [13.5.4.1 · Structural Steel](../records/91/91fddbc9500bea3bbc9d3e31e4ebec2d68eadf3895acc08874a3668d947f9a2f.json) · PDF 1124
+- [13.5.4.2 · Concrete and steel reinforcement](../records/7f/7f845fff7e25992df099342ee1eaf5ac887b10ecccb3d5cb7237bc5c0390bc62.json) · PDF 1125
+- [13.5.5 · Composite Members](../records/22/2215c047306008d567ce396bab5ce143cb84bed283ad25b93e6b9fe9b23476de.json) · PDF 1125
+- [13.5.5.1 · Composite floor and roof slabs](../records/bd/bd9c6ab048ea379b0cc5c6d3a93531fc32ec4525be559fa17ba7490879c22b6c.json) · PDF 1125

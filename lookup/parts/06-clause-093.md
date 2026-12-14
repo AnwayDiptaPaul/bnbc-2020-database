@@ -1,0 +1,36 @@
+- [I.2.1 · It shall be allowed to design structural concrete members, or D-regions in such](../records/f9/f9149a7289da0bc8f8de539477e26110546c3913068ae62f0ef03d191783382b.json) · PDF 1219
+- [I.2.2 · Under the applied loads and the reactions, the strut-and-tie model shall be in](../records/f8/f8ef32f019844ef48631c0ad458281a211b7fd028b974f3d0ccbf3f1b45ead4f.json) · PDF 1220
+- [I.2.3 · The dimensions of the struts, ties, and nodal zones shall be taken into account ](../records/a5/a51badaa0c25bbdd993a916a4259b596a1be42c1df913df5c1e7dd8e9e8aca3f.json) · PDF 1220
+- [I.2.4 · Ties shall be permitted to cross struts. Struts shall cross or overlap only at n](../records/0c/0cca40ed4e354b290b7872ab60c92fa8b80c85ab1c4125a0acb8abd3d427b171.json) · PDF 1221
+- [I.2.5 · The angle, θ, between the axes of any strut and any tie entering a single node](../records/a8/a8928f5048022bc2f377b6645428720a912f1cadac6130f8d7c242ea50a743d1.json) · PDF 1221
+- [I.2.6 · Struts, ties, and nodal zones shall be designed based on](../records/20/20e3ff3f57b289179c8c7b750945bb1ce6a85f76d6fb6beaf660df93aeb9fe21.json) · PDF 1221
+- [I.3 · Strength of Struts](../records/f6/f6597ec08c941469df1056758db9936d3c0bbd97564ee2d66479da928fc1bac4.json) · PDF 1221
+- [I.3.1 · For a strut without longitudinal reinforcement, the nominal compressive](../records/c3/c3eb54d94d809215c735dabace03c99b5834b07158bbc2feb39f14e1f16e8f82.json) · PDF 1221
+- [I.3.2 · The effective compressive strength of the concrete, f , in a strut shall be take](../records/be/befbc6d69c071a7910a309ea0b97811408abe1477a2c94a7d896fc3e44f09a34.json) · PDF 1222
+- [I.3.2.1 · When a strut has uniform cross-sectional area over its length, β = 1.0](../records/e4/e41c9c5a8548f2b97743f08b9066fd76127504b30393008a04ed3dceffcd3d51.json) · PDF 1222
+- [I.3.2.2 · For struts located such that the width of the midsection of the strut is larger ](../records/2b/2b6e34a10d22328c17026ab240e695c01f32ecec25cd6f49cc4d56b39fb0bda8.json) · PDF 1222
+- [I.3.2.3 · For struts in tension members, or the tension flanges of members, βs = 0.40](../records/ad/ad94f129c864ec201f8035f9fc0c9ca36ef0c833dffc428e3b7d7a9aa3e2c001.json) · PDF 1222
+- [I.3.2.4 · For all other cases, β = 0.60λ](../records/91/91a9a912aaf2543343f4195e1b79ff83f42240223a033e06a1c4dbbea29b0484.json) · PDF 1223
+- [I.3.3 · If the specified value of βs in Sec I.3.2.2(a) is used, the axis of the strut sh](../records/c9/c98584529332f3317d7ea91cc04f0b2d99762c12481f1641befd77df035414ab.json) · PDF 1223
+- [I.3.3.1 · For f′ not exceeding 40 MPa, the requirement of Sec I.3.3 shall be permitted to](../records/37/375189b1fd52cc33831b2313583d66951c90d9eb6560716dd8d6232bdb9f62e0.json) · PDF 1224
+- [I.3.3.2 · The reinforcement necessary in Sec I.3.3 shall be placed in either two](../records/ab/ab7dc5af9a81fd2efb8e266ba491e9e045ed77a3dddc48d86fb4740219f0acdf.json) · PDF 1224
+- [I.3.4 · It shall be permitted to use an increased effective compressive strength of a st](../records/2b/2b081c8c47df774626743a64357612ece8ec47a462a742fc7f11ca12f58f0538.json) · PDF 1224
+- [I.4 · Strength of Ties](../records/8d/8d5a9b2db62401994585cb6d62816d4b0ea4ef70a51055ca4fd4c08cb43fa5ab.json) · PDF 1225
+- [I.4.1 · The nominal strength of a tie, F , shall be taken as](../records/f4/f4d37bcbafb635993de165d39e862ef72cb88cb3e1b58ab7360b82ffea5e3794.json) · PDF 1225
+- [I.4.2 · In the strut-and-tie model, the axis of the reinforcement in a tie shall coincid](../records/16/168b930c5d3b82a0ee2e634f3166e5c13176e75c77df79d9a4acc93c569e9ffd.json) · PDF 1225
+- [I.4.3 · Anchorage of tie reinforcement by mechanical devices, post-tensioning](../records/25/25c47fa10228126208bd47dc28e8ac66cdc345b298fd27017dfb26527f58885a.json) · PDF 1225
+- [I.4.3.1 · Nodal zones shall develop the difference between the tie force on one side of th](../records/15/15a8d319f09723edd8fe1ed4f24ec1f62b4af2e936f1ff2e9bdef08b4d46c5a4.json) · PDF 1226
+- [I.4.3.2 · At nodal zones anchoring one tie, the tie force shall be developed at the point](../records/13/13a09f8df5b3cefa861e5e114ea13c1b4c73aa8abb6a96000e5a650065b61f56.json) · PDF 1226
+- [I.4.3.3 · At nodal zones anchoring two or more ties, the tie force in each direction shall](../records/ba/bab87918dffab5b7a2e609eb51e318a8dd8746723959eb09949defbd5c53cea7.json) · PDF 1226
+- [I.4.3.4 · The transverse reinforcement required by Sec I.3.3 shall be anchored in](../records/cb/cba69893b318f742cb4e2b9bccaa557af438e20b09e7426f6ca95d8ac922b2f2.json) · PDF 1226
+- [I.5 · Strength of Nodal Zones](../records/bc/bcb36a9810f0cf209661fab122929cd89fc26aa7d7e84a4dcb4599e7019ad70a.json) · PDF 1227
+- [I.5.1 · The Nominal compression strength of a nodal zone, F , shall be](../records/c5/c5a24eae7730c3a0eab1250c0c07452663d5c4de1d3c2d0153a0e98d2257394b.json) · PDF 1227
+- [I.5.2 · The calculated effective compressive stress, f , on a face of a nodal zone due t](../records/09/099fce7192d19a4aca9abb465be6cce82ec97ac565131bf01e7bf2cf592bced8.json) · PDF 1227
+- [I.5.2.1 · In nodal zones bounded by struts or bearing areas, or both, β = 1.0](../records/4b/4bffd45028d857dd10fec49240fafc31a038ba378662d72bb7082e09dbf1c6ba.json) · PDF 1228
+- [I.5.2.2 · In nodal zones anchoring one tie, β = 0.80 or](../records/27/27d68206f6f60aa60d694be1a5443f2f56f947d6f0059c7b8816ae2395a8d4f2.json) · PDF 1228
+- [I.5.2.3 · β = 0.80, β = 0.60](../records/75/756233531cd2bba515f44132c5fa790de908595bb1f53e6e02523469d4056fb6.json) · PDF 1228
+- [I.5.3 · In a three-dimensional strut-and-tie model, the area of each face of a nodal zon](../records/bf/bf699f33683fa1be6843bc8302f5dbd0948138d9ab7c134ff9b9e3d686cdff80.json) · PDF 1228
+- [I.6 · Related References to Appendix I](../records/85/85d243161e16166bb02fe1ac1276eb50fc86eb8a73b6d3187471bb0ca3d97fea.json) · PDF 1228
+- [J.1 · Analysis and Design - General Consideration](../records/e7/e732f14468e8d044d29251319d1af16bae930d35149cb4edc06671b691c5a9c5.json) · PDF 1229
+- [J.1.1 · Notation](../records/96/96055d6f965058f27ab570fa1e12692e1a336671e9f0678342c233aeae424129.json) · PDF 1229
+- [J.1.2 · Design Methods](../records/d5/d597cb5e17389e08fdf5401555446b8d8a5a9683f02ef724d97936b8fd3c35f4.json) · PDF 1231

@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    135.71897,
+    619.60052,
+    476.28114,
+    630.16052
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 3,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 30,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.3.5:at:pdf-0344-line-0030-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.3.5",
+  "official_reference_id": "bnbc:2020:p06:figure:6.3.5",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 344,
+  "raw_line_sha256": "61ee86218fe28b56ef058ca711089a6646ce1dbc7e3c118ed7e37571c0625f1e",
+  "raw_page": "raw/part-06/page-0344.json",
+  "raw_page_sha256": "9297223c64137ae72e7ff894e4921e7b5ea917dfdc3a11b3e3180f13881e91b5",
+  "raw_text": "Figure 6.3.5. Limits o(fa f)r equency and amplitudes of founda(tbio)n ; (a) Richart (1962) chart;",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0344-l0030-9f586765bca5.png",
+    "pdf_page": 344,
+    "pixel_bbox": [
+      407,
+      1363,
+      1457,
+      1891
+    ],
+    "pixels": [
+      1050,
+      528
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "5daec963366476bbd3a042df3e26aa5b8dbd1b82db410c9ae99aa86127c9ecf1",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    135.71897,
+    454.56,
+    485.52,
+    630.16052
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:3:clause:3.20.2.4"
+  ],
+  "text_offset": 0
+}

@@ -1,0 +1,42 @@
+# electrical
+
+- [Estimated Load for Different Fittings/Fixtures › Table fans](../records/e0/e022f6ec3819562721310e92a62e21d4afe8fa6748f256118d37e4e1aefb3d45.json) · `bnbc:2020:p08:table:8.1.16:at:pdf-0041-line-0027-char-0000:source-row:012`
+- [Estimated Load for Different Fittings/Fixtures › Television (medium size)](../records/63/63dfc7e0cc7eee40d7e00c680f59e3ccb0a112ddbde72a5bec97dbedc203a031.json) · `bnbc:2020:p08:table:8.1.16:at:pdf-0041-line-0027-char-0000:source-row:007`
+- [Estimated Load for Different Fittings/Fixtures › Toaster (domestic)](../records/f5/f59e048bfd01830ba4416fd949be1bc7883a3cf2d970029556d679ec7d761d3f.json) · `bnbc:2020:p08:table:8.1.16:at:pdf-0041-line-0027-char-0000:source-row:021`
+- [Estimated Load for Different Fittings/Fixtures › Washing machine (domestic)](../records/fc/fc32bde8f2c43ae635f80d1cb0c208c9e79833979eda19129f3e8162b0e8d9eb.json) · `bnbc:2020:p08:table:8.1.16:at:pdf-0041-line-0027-char-0000:source-row:006`
+- [Estimated Load for Different Fittings/Fixtures › Window type A.C. machine (12000 BTU/hr)](../records/81/817f176037ed6023445598a38e8ba5f02a70a386da598511818b87830f8dd93e.json) · `bnbc:2020:p08:table:8.1.16:at:pdf-0041-line-0027-char-0000:source-row:018`
+- [Estimation of electrical load in Watts](../records/67/67a44e23bc8b210c4c35d01a47947cff1fff96a997d15fb94bd52eee75a5c3ad.json) · `bnbc:2020:p08:chapter:1:clause:1.3.2.3`
+- [F](../records/a0/a07b29b95cd2a91f7468802e7d50f47fda96c694436cabb5be016ff11ada271c.json) · `bnbc:2020:p08:table:8.1.25:at:pdf-0087-line-0002-char-0000:row:r006`
+- [Figure 6.D.11 Figure 6.D.11 Electrical static cone penetrometer](../records/28/28f3a76792c639ce32b4f72b63727b457df5ed3b87e5b0f3e1769969a9294d4f.json) · `bnbc:2020:p06:figure:6.D.11:at:pdf-1172-line-0002-char-0000`
+- [Figure 6.D.20 Figure 6.D.20 Electrical resistivity survey; (a) Wenner method of placing](../records/01/01d9e6a6ac4e222dbe5b9b27398cf82a13c68c99cd49003adbcf1b3e873ecd88.json) · `bnbc:2020:p06:figure:6.D.20:at:pdf-1183-line-0010-char-0000`
+- [G](../records/5e/5eba56b2222136cffb43eaec353a894f790d57fd8ff0d82f9a7a1b1ab858f00e.json) · `bnbc:2020:p08:table:8.1.25:at:pdf-0087-line-0002-char-0000:row:r007`
+- [H](../records/f4/f47e633a8500f13ccafa4155d66f8705619d348aa9f00bd86e41a38858cf9e51.json) · `bnbc:2020:p08:table:8.1.25:at:pdf-0087-line-0002-char-0000:row:r008`
+- [Inspection of earthing terminal, earthing bus](../records/fd/fda04a37f323b9defec189278c5d844ae28350129865488071f38883fc37732c.json) · `bnbc:2020:p08:chapter:1:clause:1.3.42.3:item:ii:pdf-0111-line-0021`
+- [Inspection of Lighting Circuits](../records/02/0259872c0e4f8ababd15c26cca3a3abf55b8aab7080b4b01f879df51d0936e71.json) · `bnbc:2020:p08:chapter:1:clause:1.3.42.3:checklist:lighting:pdf-0116-line-0029`
+- [Inspection of Low Tension (LT) Installation](../records/fa/fa0a2b8dc6ac46cba5447eb32c3ba58c66785b3e1947f66eb44a0157c2ffdac9.json) · `bnbc:2020:p08:chapter:1:clause:1.3.42.3:checklist:low-tension:pdf-0115-line-0002`
+- [Inspection of Overhead Lines](../records/cb/cb64e826e24243932b43d098fa050477f57818ffe890e03aa5d67cb275a7d6a7.json) · `bnbc:2020:p08:chapter:1:clause:1.3.42.3:checklist:overhead-lines:pdf-0116-line-0002`
+- [Inspection of Substation Installations](../records/0a/0a75db9ac20cef87404baf0b62f114ea69bbd82f042915a04a8bbc87e71f8687.json) · `bnbc:2020:p08:chapter:1:clause:1.3.42.3:checklist:substation:pdf-0113-line-0012`
+- [Inspection of the colour identification of cables of wiring](../records/4a/4a24facc97a972228d6ffb0a2ffcad19badcd48657d9ce4023b5595b607f4597.json) · `bnbc:2020:p08:chapter:1:clause:1.3.42.3:item:i:pdf-0111-line-0017`
+- [Inspection of the Installation](../records/b9/b907f5180114ecb0076f1ffb0afb73b8376915028e3f6692b8c77f4d7ab7fa71.json) · `bnbc:2020:p08:chapter:1:clause:1.3.42.3:item:v:pdf-0113-line-0006`
+- [Insulation Tests](../records/ce/ce87a10ac88144e1a1cb75575bb33bf6e7b39fc87c675e2a5b0a60980d7dba2a.json) · `bnbc:2020:p08:chapter:1:clause:1.3.42.3:item:iii:pdf-0111-line-0031`
+- [J](../records/c5/c5e307eb282d50a28a1f883728b5c2af8c0c817edd86630f1855ffbadb10de91.json) · `bnbc:2020:p08:table:8.1.25:at:pdf-0087-line-0002-char-0000:row:r009`
+- [K](../records/65/65ac8c4d53cbf076f6b1f746525256765a52f2e0e8373c129112e78162a708b8.json) · `bnbc:2020:p08:table:8.1.25:at:pdf-0087-line-0002-char-0000:row:r010`
+- [L](../records/a5/a5223bc9ab31e884f70ea356dd3a60bb74f0ac9abde153047b3d041e3494cd7c.json) · `bnbc:2020:p08:table:8.1.25:at:pdf-0087-line-0002-char-0000:row:r011`
+- [Lamp Colour Rendering Groups](../records/7c/7cd0cd38b75166c05329465cdbda9ecffe1191417fc7adc1d5f918360092b13d.json) · `bnbc:2020:p08:table:8.1.2:at:pdf-0014-line-0021-char-0000`
+- [Lamp Colour Rendering Groups › Group 1 cool](../records/b5/b5b7da7e3185b2c494cb899c4e8ba7f318af3dae1726dce422f5291c12db22e3.json) · `bnbc:2020:p08:table:8.1.2:at:pdf-0014-line-0021-char-0000:source-row:001`
+- [Lamp Colour Rendering Groups › Group 1 intermediate](../records/34/34b387f3478967800031900d40eb68c0db3af8056945603229c2851e34621ce8.json) · `bnbc:2020:p08:table:8.1.2:at:pdf-0014-line-0021-char-0000:source-row:002`
+- [Lamp Colour Rendering Groups › Group 1 warm](../records/65/657230fbfbf1ded58531f53cb46fbd1fcbb87b18183333bcce2879db62c2dc67.json) · `bnbc:2020:p08:table:8.1.2:at:pdf-0014-line-0021-char-0000:source-row:003`
+- [Lamp Colour Rendering Groups › Group 2 intermediate](../records/f3/f3fed5dcc10c9a6724f3d4a867f6b7bf8ea57cf35b8997688c670f640c90b721.json) · `bnbc:2020:p08:table:8.1.2:at:pdf-0014-line-0021-char-0000:source-row:004`
+- [Lamp Colour Rendering Groups › Group 3](../records/15/1501b300a57ae1ec41ac93e7da253fc6c3632d188d3b31dfeb9a23024b90063d.json) · `bnbc:2020:p08:table:8.1.2:at:pdf-0014-line-0021-char-0000:source-row:005`
+- [List of Symbols used for Electrical Drawings](../records/a9/a950cc6db3f1456a2de8315d5258c892c1ee75c955854064ad980c1003ba7593.json) · `bnbc:2020:p08:chapter:1:clause:1.3.1`
+- [M](../records/9c/9c8df7818680f3289753fd797022b25c9a3bdef996413a5655120f45fa22b04a.json) · `bnbc:2020:p08:table:8.1.25:at:pdf-0087-line-0002-char-0000:row:r012`
+- [Maximum Suspended Lighting Weight on Twin Flexible Cords](../records/78/780dff81235ef4418a1d66cc1a19a933b07538a27104623f21cb33b015f08ce7.json) · `bnbc:2020:p08:table:8.1.19:at:pdf-0048-line-0007-char-0000`
+- [Minimum 13 A Flat-Pin Socket Outlets in Residential Buildings](../records/a7/a73e71bb9c722d16aec45b48b2540ec1cb765ff9c170ab34e66bf4fc58170428.json) · `bnbc:2020:p08:table:8.1.18:at:pdf-0046-line-0019-char-0000`
+- [Minimum 13 A Flat-Pin Socket Outlets in Residential Buildings › Air-conditioner](../records/49/49f7885f87c116fd6e7d0c0c52393b1e89a217db1706fd998209af652d30486f.json) · `bnbc:2020:p08:table:8.1.18:at:pdf-0046-line-0019-char-0000:source-row:010`
+- [Minimum 13 A Flat-Pin Socket Outlets in Residential Buildings › Bathroom](../records/05/050eb72406106346f333fa64e9e600e47ab07e415efe30f80883d2a50005e671.json) · `bnbc:2020:p08:table:8.1.18:at:pdf-0046-line-0019-char-0000:source-row:007`
+- [Minimum 13 A Flat-Pin Socket Outlets in Residential Buildings › Bedroom](../records/71/71ad5d7855fe692dc1d562ef66e23ac9fc3fdaa659aa461512224f416c455d45.json) · `bnbc:2020:p08:table:8.1.18:at:pdf-0046-line-0019-char-0000:source-row:001`
+- [Minimum 13 A Flat-Pin Socket Outlets in Residential Buildings › Dining room](../records/20/20d707fe65978fb6b8352dd56fa6fd908f9677aa478b50ba979652ce458c2bdc.json) · `bnbc:2020:p08:table:8.1.18:at:pdf-0046-line-0019-char-0000:source-row:004`
+- [Minimum 13 A Flat-Pin Socket Outlets in Residential Buildings › Drawing room](../records/59/590ed867019e0a0e2426a6c3c98d5bc40de685513601f04cc76fc4ca4d1c055e.json) · `bnbc:2020:p08:table:8.1.18:at:pdf-0046-line-0019-char-0000:source-row:003`
+- [Minimum 13 A Flat-Pin Socket Outlets in Residential Buildings › Kitchen](../records/09/098c78e0fc43110f794806c699a9125e502d3e66e0df5712e52d8ec1cb60c724.json) · `bnbc:2020:p08:table:8.1.18:at:pdf-0046-line-0019-char-0000:source-row:006`
+- [Minimum 13 A Flat-Pin Socket Outlets in Residential Buildings › Living room](../records/6a/6a5b94b293ffcc78c2a53fb99d7ad12cba7c9d57593a8821d85edb585a6c3dd9.json) · `bnbc:2020:p08:table:8.1.18:at:pdf-0046-line-0019-char-0000:source-row:002`
+- [Minimum 13 A Flat-Pin Socket Outlets in Residential Buildings › Refrigerator](../records/69/692a839b08e0d4b812d837f8457dc79bce86ccd711d89ca2359c103b35a84591.json) · `bnbc:2020:p08:table:8.1.18:at:pdf-0046-line-0019-char-0000:source-row:009`

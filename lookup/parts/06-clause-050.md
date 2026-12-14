@@ -1,0 +1,36 @@
+- [7.7.2.7 · Boundary member](../records/51/513b170f2b0aa39b652ca822b44e56786022c9cd30645c5f615d9ff494e23b13.json) · PDF 569
+- [7.8 · Earthquake Resistant Design](../records/39/397729dfc0a931a4654720096b041fe6bdb933c0dcd2060293c27741d36a74bb.json) · PDF 569
+- [7.8.1 · General](../records/b1/b1c5aaa491a299183bae4af9278ab2cd26660c79bd7d5209bff15550872af602.json) · PDF 569
+- [7.8.2 · Loads](../records/24/247de6f84994132fb916ced1a52122b98e62a9d15e5a40cd362c5c9533ff4fa4.json) · PDF 569
+- [7.8.3 · Materials](../records/17/17561e058e0c5bf260f052e0ca73894ad85a7164ce76b4d53c79b03f7143e656.json) · PDF 569
+- [7.8.4 · Provisions for Seismic one 2 and 3](../records/19/193e48035ef4510e8dbebbdfb02baad5749b5a6ff31b5482ca9602e3adaa949c.json) · PDF 570
+- [7.8.4.1 · Wall Reinforcement](../records/5b/5b64228533c343f688ba6d36374fc1f054433a57489634baa26b5b9f60dbc76e.json) · PDF 570
+- [7.8.4.2 · Stack bond](../records/a9/a9ae8cdd11edcd706381953c6b050802bff3427478325e64b4cc2156a983c033.json) · PDF 570
+- [7.8.4.3 · Columns](../records/05/050831a61a6bb51aa8d1bdffe2836d788b936ac310a8050d5f7a8371f9ee2c4e.json) · PDF 570
+- [7.8.5 · Provisions for Seismic one 4](../records/30/300c90af5efaeef19d957a7cbb011af3261230da5ab700bec16b62726ddfb46c.json) · PDF 570
+- [7.8.5.1 · Wall reinforcement](../records/c8/c8cb2394d5810b3ddc98bb87b48d0de6f46d1530bdf955933efe6af643cc2f61.json) · PDF 570
+- [7.8.5.2 · Column reinforcement](../records/c8/c8b1fb241b7e2ea34a2a6bde82e8dd9c8af9ae9f680a66d129726e18b630cef7.json) · PDF 571
+- [7.8.5.3 · Stack bond](../records/66/66956fda2bd6719bd7a7f822c57ee42347974a1858005efd7a1baf82a2682990.json) · PDF 571
+- [7.8.5.4 · Minimum dimension](../records/67/67650360a2297aa995037665f15cf2c4356a8dc870975e843ac264eb040a89de.json) · PDF 571
+- [7.8.5.5 · Shear wall](../records/1a/1aff60feaa8b62d71077769bed58c58e520248b353066c2ec345de1666d91112.json) · PDF 571
+- [7.8.5.6 · Hook](../records/03/03e2da8a9d978a35702f86ead5933db442eab9c59130b0a0c1891af267790dd9.json) · PDF 572
+- [7.8.5.7 · Mortar joints between masonry and concrete](../records/f5/f5859dfc9924edf6a94aa8f0c18494942cee3deda1b8c5fa3b0538ed7b8394bf.json) · PDF 572
+- [7.8.6 · Additional Requirements](../records/79/795388b77c6711e92e62b576b21dc399de822518c5a19e1e44939104b8d188e0.json) · PDF 572
+- [7.8.6.1 · Opening in bearing walls](../records/7e/7ea66ec2f593900295ac58399fa18011c2df6c209d31ff2de36302060404d812.json) · PDF 572
+- [7.8.6.2 · Strengthening arrangements](../records/fe/fe19b8a4d78e869c34da36f65eb42028ec9177c9bcd0b889f39408272c466ceb.json) · PDF 573
+- [7.8.6.3 · Bands](../records/26/26f3c07aa6f874452a4973b83372af575afefa275ee552aee92cf151793bc37f.json) · PDF 574
+- [7.8.6.4 · Strengthening of corner and junctions](../records/2f/2fc92b4312e6927de3d7d64f97190b8c9d6c8f668ec86b04d59f16af7b016b5f.json) · PDF 575
+- [7.8.6.5 · Strengthening of jambs of openings](../records/70/7014c8ab86f704f16ea49dce22d4bcab37a7712b7fcfb7ac565d28e206c9769e.json) · PDF 575
+- [7.8.6.6 · Walls adjoining structural framing](../records/f2/f2f95df48d11f10281d985a3cf52c29b1a0c5fb9c2f2174c351b376930a0bcf2.json) · PDF 575
+- [7.9 · Provisions For High Wind Regions](../records/c8/c80d30e749dc4e6ec18f099612f81653dde2e3975516073ec1035a97a837500a.json) · PDF 578
+- [7.9.1 · General](../records/22/22aefa4ff1f4df81c6a99c3f4c591d2fe43933bf13e5fa861347b8fa9ea41488.json) · PDF 578
+- [7.9.2 · Materials](../records/ec/ec8ea5682228835f95b78b1f8e847350ddf60f94e5e0c8ca1f3bcad0a427f116.json) · PDF 578
+- [7.9.3 · Construction Requirements](../records/3d/3dd3d18c58199dbcf680b4f2a59dfd13a8cad158bb8f2515d54becaac9c6e6ac.json) · PDF 578
+- [7.9.4 · Foundation](../records/84/847ec92b3114adc9ec0eb880aa6dbeb551c3f3b8796e0ad049bfe898dd779c56.json) · PDF 578
+- [7.9.5 · Drainage](../records/b4/b44089e11a9e8e073fd10bf5515748b8b0e7297c5c394b9343401ebd3f69aa70.json) · PDF 578
+- [7.9.6 · Wall Construction](../records/d4/d46a4094a397eb5bddf1eb3805be199f6da1840d4370102a76ac87add58cca9c.json) · PDF 578
+- [7.9.6.1 · Minimum thickness of different types of wall shall be as given in Table](../records/bb/bbc6cf9d6760e12db3508479e425767634a7031e6c7194fa64c0e21c823e9054.json) · PDF 578
+- [7.9.6.2 · All walls shall be laterally supported at the top and bottom. The](../records/2e/2e56479a559d352a9352c70a404eedd290f00a74a31e6ebb1a4bc5d823838d1d.json) · PDF 578
+- [7.9.6.3 · The span of lintels over openings shall not exceed 3.5 m. All lintels shall](../records/96/960898f2696424aed59883ddfb1738a44591541b9eb120988f6c6d75d8985b47.json) · PDF 578
+- [7.9.6.4 · Walls shall be adequately reinforced.](../records/fc/fc2890d79680ef014780ef2fe3c6ff4ea81218ef3ff55c763ce7cffe9b22f524.json) · PDF 579
+- [7.9.6.5 · Anchors between walls and floors or roofs shall be embedded in](../records/5d/5d8eeea7f5f911051fac58e35b7cc52da2cdd47d434ab56ce20e6dc90880bdcd.json) · PDF 579

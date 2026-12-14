@@ -1,0 +1,34 @@
+# water-and-drainage
+
+- [The purpose of this Chapter of the Code is to provide minimum standards for the](../records/10/105a0627b541df567d355bba3f16edcc03dc301d8318a5a159f9eabc82303e45.json) · `bnbc:2020:p08:chapter:5:clause:5.1.1`
+- [The regulations of this Chapter also provide guidelines for water requirements](../records/41/41a0204779ea7aceda8e2b49ed41ee02c792386d820613eb2ace51fddfa716a1.json) · `bnbc:2020:p08:chapter:5:clause:5.1.2`
+- [The requirements regarding water supply in storage tanks, capacity of fire](../records/f4/f43b65f151e965eb2015c2d590f5dfd8544b5aa14b9d515f539fa8494562ae45.json) · `bnbc:2020:p08:chapter:5:clause:5.5.3.3`
+- [The size and volume of a storage tank shall be calculated considering the](../records/17/17fcc5e8e849fefaf580d099daf97ec8f32ff2d1e1c9719a44181d71dd1e66d7.json) · `bnbc:2020:p08:chapter:5:clause:5.9.1.2`
+- [The type and capacity of a storage tank shall be determined considering the](../records/d0/d0be957fbc65cd0b92056da928a0df3efef986c5e4ccf5e480b1401124e2bb88.json) · `bnbc:2020:p08:chapter:5:clause:5.9.1.1`
+- [The water flow velocity in the distribution system shall be controlled to](../records/93/93d7f6a2dc88a7b763498721b184ea82c092dbea0f52028373597a162aea5d13.json) · `bnbc:2020:p08:chapter:5:clause:5.10.4.5`
+- [The water supply required for combined system (for partial automatic sprinkler](../records/71/71b46a809558a08e26918a34438fd63f56595b04c58ee715f2e530cfd6d95b3c.json) · `bnbc:2020:p04:chapter:4:clause:4.2.3.5`
+- [The water supply system shall be designed to supply minimum but requisite](../records/1d/1d1f7edf85c099baf09dc5c6c581b9202d7d8f0d1e57d6eb2439fbd4aa4ddfdb.json) · `bnbc:2020:p08:chapter:5:clause:5.10.4.1`
+- [To determine the present and future water requirement:](../records/5e/5e193cf9dd61f51d5096517202cf165debc58f6337e363f8e855321a2119751f.json) · `bnbc:2020:p08:chapter:5:clause:5.6.5`
+- [To estimate office building occupancy, allow 7.4 to 9.3 m2 (80 to 100 ft2) of](../records/49/49660742db1f59e17f50e7c347273674be62e13075e3ee9c2414761b8e95ebca.json) · `bnbc:2020:p08:chapter:5:clause:5.6.4`
+- [User/Consumer Pipes](../records/c8/c8f7c545be7543bab3cb574fd487b141eb774d21458208250325b5d36950f1ea.json) · `bnbc:2020:p08:chapter:5:clause:5.14.3`
+- [Vent Pipe](../records/49/499c85876ecdf20dcf5c7a480321d7a46df41f02aa6557c63ff11a9019d73d54.json) · `bnbc:2020:p08:chapter:5:clause:5.12.7`
+- [Waste Water Reclamation](../records/c8/c86990d46bb84509faa8a84eed69e3509095579c3a8fa45d55138143618246e3.json) · `bnbc:2020:p08:chapter:5:clause:5.7.3`
+- [Wastes from Relief Valve](../records/48/48dc55a843844c98a3ce3db14c57e9e527fa7cd4d4838b8f009cddd5e0970e82.json) · `bnbc:2020:p08:chapter:5:clause:5.12.10`
+- [Water Distribution in Tall Buildings](../records/65/65ae7abec4e78bc500214c735cd7aede489c18c5bc613fee55264e8d3778bcb0.json) · `bnbc:2020:p08:chapter:5:clause:5.11`
+- [Water Quality](../records/a9/a98b899ee513f5cb256080fa54ff176e781a5a1bb8764d34c5f290f897ac8ebb.json) · `bnbc:2020:p08:chapter:5:clause:5.22.3`
+- [Water Requirement for Domestic Use](../records/78/780547ff33a17c306e5fe2400f80edca9b26363da1e7c894e31068cdb900f6bf.json) · `bnbc:2020:p08:chapter:5:clause:5.5.2`
+- [Water Requirement for Fire Fighting](../records/59/5986ebbf07d88eca34028cc1928fb89cf6ceb9dcb77da2d0d2f6948a5a69031a.json) · `bnbc:2020:p08:chapter:5:clause:5.5.3`
+- [Water Requirement for Special Equipment](../records/9e/9e48ebfba7ab5a9e90eae5ffcfcd42b6995e1fbeb1d92891a7987167a64d2f59.json) · `bnbc:2020:p08:chapter:5:clause:5.5.4`
+- [Water Requirements](../records/0d/0df9b769fbf863d23a7bed6090786011dddb92b577354a8a9d7ba0184e1e505a.json) · `bnbc:2020:p08:chapter:5:clause:5.23.2`
+- [Water Sources and Quality](../records/da/da8ab685bf2150373fdaf58a2c81c128214b2170cbb34cd39b943b3c69e53154.json) · `bnbc:2020:p08:chapter:5:clause:5.7`
+- [Water Supply](../records/36/36f78b94a0315013a173efb6af1a18105326192e7d3337c8331a6be746acd561.json) · `bnbc:2020:p03:appendix:B:clause:B.4.9`
+- [Water supply in many buildings is also required for many other applications](../records/98/98cfc8e0ce11adaf2d1046d42f0520e859a1b4b4290f2311e88b2fba8e813063.json) · `bnbc:2020:p08:chapter:5:clause:5.5.4.1`
+- [Water supply piping and fittings for sprinkler system shall conform to the](../records/3e/3e33980817e7292ae55db796a7fc4611e7ac0013dda23797358363249eadbdfb.json) · `bnbc:2020:p04:chapter:4:clause:4.2.10.4`
+- [Water Supply Protection](../records/38/38d9324950e7e7c2d21255bc3da49f5c0be41c730ec4dc042e1892d7d9cc4ee5.json) · `bnbc:2020:p08:chapter:5:clause:5.19.3`
+- [Water Supply Requirements](../records/dd/ddb1ced15eead6110b1f04e8dca02779b9a771a2c16b4191d2bee8b7753fb7d3.json) · `bnbc:2020:p08:chapter:5:clause:5.5`
+- [Water Supply Service and Distribution Pipes](../records/99/9976bb3a90573fe1dd11337bdf6451793081b951aaac4a1712da6b0156f0dbe5.json) · `bnbc:2020:p08:chapter:5:clause:5.13.1`
+- [Water Supply System](../records/26/260af0542c97f025e3b735f4b29c3799cd4cd837c739e32b1a883b5d5d006e99.json) · `bnbc:2020:p08:chapter:5:clause:5.8`
+- [Water supply test](../records/80/808d32f60c310a18a699ee728e4bf9262a3558880f117afaf31c51a3b16715a3.json) · `bnbc:2020:p04:chapter:4:clause:4.2.2.4`
+- [Well Construction](../records/8a/8a6ff6f554fa34f4f7b537e7d5fb3e48c426d1eafa6f00f396005e0756bd43f4.json) · `bnbc:2020:p08:chapter:5:clause:5.23.6`
+- [Well cover](../records/8c/8c181227e4d5525a4ba70404ba4f99d839a791c0f8f511df5c618747379f893d.json) · `bnbc:2020:p08:chapter:5:clause:5.23.6.3`
+- [পরিশিষ্ট 4.3 · Park and open-space stormwater detention example](../records/d1/d1625f5961235e31e41e9a98e942f7ba7b9129b3fa44a4fac5eb3b6f297eb0c3.json) · `dap:2022-2035:v1:appendix:4.3`

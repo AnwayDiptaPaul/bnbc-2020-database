@@ -1,0 +1,42 @@
+# bnbc-part-04
+
+- [Capacity Factors for Assembly Seating](../records/7f/7f6f127c60a034e529817188ad2f84d14c2a931d5049f43b9de37e9ed9f2f521.json) · `bnbc:2020:p04:table:4.3.3:at:pdf-0033-line-0002-char-0000`
+- [Ceiling Area and Spacing for a Sprinkler](../records/03/039ac327f9a1ba972379011ce7712fa56eb34778f91c6a2163a02362806ad7c6.json) · `bnbc:2020:p04:table:4.4.7:at:pdf-0060-line-0035-char-0000`
+- [Combination of Risers and Treads](../records/a3/a34ac01d26505061d2acebbf09452ee19f4cd556487cb730099d6500d659ba91.json) · `bnbc:2020:p04:table:4.3.5:at:pdf-0037-line-0002-char-0000`
+- [Interior Finish Flame Spread Classes](../records/c3/c3d924f19a1c717c2c5e0c48684aa5a4c7bdb7d3f237b53a6a7107888ccd9e69.json) · `bnbc:2020:p04:table:4.2.2:at:pdf-0017-line-0002-char-0000`
+- [Interior Finish Flame Spread Classes › A1 Detached single-family dwelling](../records/88/889e13ad970db7021c6a4b7500c83cb462610686233ac4fa79ea0afb2d8b31b5.json) · `bnbc:2020:p04:table:4.2.2:at:pdf-0017-line-0002-char-0000:source-row:001`
+- [Interior Finish Flame Spread Classes › A2 Two-family dwelling](../records/ed/ed33d1e83820e2848c94635ca14fcba36154dbfa3c40d1d3fc7a3ba796ac852d.json) · `bnbc:2020:p04:table:4.2.2:at:pdf-0017-line-0002-char-0000:source-row:002`
+- [Interior Finish Flame Spread Classes › A3 Flats or apartments](../records/3d/3d439ac940f904fafe69e9305d2c377a712683cd511c25164daf09d3d61258e4.json) · `bnbc:2020:p04:table:4.2.2:at:pdf-0017-line-0002-char-0000:source-row:003`
+- [Interior Finish Flame Spread Classes › A5 Hotels and lodging](../records/ed/ede13fd22c02cbc7fbd629034ac380fb4df82ca25b4c1aaa58931670e56b5f1e.json) · `bnbc:2020:p04:table:4.2.2:at:pdf-0017-line-0002-char-0000:source-row:004`
+- [Interior Finish Flame Spread Classes › B Educational](../records/d7/d775ee68d980c77f89c4b92e2df782f34c83075532801c07c8f98b7369b1037e.json) · `bnbc:2020:p04:table:4.2.2:at:pdf-0017-line-0002-char-0000:source-row:005`
+- [Interior Finish Flame Spread Classes › C1 and C2 Institutional residential and custodial](../records/cb/cbf5701ff633d6be76d04bb3c0bfa99b8cbb94efab17331be831f4c5d771eeaa.json) · `bnbc:2020:p04:table:4.2.2:at:pdf-0017-line-0002-char-0000:source-row:006`
+- [Interior Finish Flame Spread Classes › C3 Institutional incapacitated](../records/c1/c158ff33a6a0e562b1576bb0c9030d5dd03178f43754b12a4cfd70197661196a.json) · `bnbc:2020:p04:table:4.2.2:at:pdf-0017-line-0002-char-0000:source-row:007`
+- [Interior Finish Flame Spread Classes › C4 Institutional restrained](../records/a1/a13048a1d8e5287885a8a159402b3c1851ba0071fea40e63f1e2f3c89f3317ee.json) · `bnbc:2020:p04:table:4.2.2:at:pdf-0017-line-0002-char-0000:source-row:008`
+- [Interior Finish Flame Spread Classes › D Health care](../records/aa/aae6d3a025f4a82213fd25e12dfad972c65302df3e5404f763d08acddef1e68d.json) · `bnbc:2020:p04:table:4.2.2:at:pdf-0017-line-0002-char-0000:source-row:009`
+- [Interior Finish Flame Spread Classes › E Business](../records/fc/fc67c7446862ca47a4b24c6304aa1ebce6b5cdca9e16ebd8fd95df4fdfcd8e5a.json) · `bnbc:2020:p04:table:4.2.2:at:pdf-0017-line-0002-char-0000:source-row:010`
+- [Interior Finish Flame Spread Classes › F Mercantile](../records/cc/ccf30379793c62655457501d23f3f2a356d9980a4dba82f0c10aab675d4f1151.json) · `bnbc:2020:p04:table:4.2.2:at:pdf-0017-line-0002-char-0000:source-row:011`
+- [Interior Finish Flame Spread Classes › G Industrial](../records/8d/8dc6ac3b4ac669d919c8e5165fa30f4ea5d6454dfa78988637bf2852d4726c4f.json) · `bnbc:2020:p04:table:4.2.2:at:pdf-0017-line-0002-char-0000:source-row:012`
+- [Interior Finish Flame Spread Classes › H Storage](../records/71/717b7a5835d8bbf4e9bdf1238f97096f38058a904da5db66337c5d91e11ac305.json) · `bnbc:2020:p04:table:4.2.2:at:pdf-0017-line-0002-char-0000:source-row:013`
+- [Interior Finish Flame Spread Classes › I1 Large assembly with fixed seats](../records/2b/2b979574bd51ce38c176d9c2313a9a055b5b67fb7f98cb056016163781cf4d5c.json) · `bnbc:2020:p04:table:4.2.2:at:pdf-0017-line-0002-char-0000:source-row:014`
+- [Interior Finish Flame Spread Classes › I2 Small assembly with fixed seats](../records/aa/aaaac93932ff0ff7a925e2cf57c4b59cad0f69e4d9edd574692aeb8e729812dc.json) · `bnbc:2020:p04:table:4.2.2:at:pdf-0017-line-0002-char-0000:source-row:015`
+- [Interior Finish Flame Spread Classes › I3 Large assembly without fixed seats](../records/23/231f9abac28211c068e73edad4513ac91744fc597483368198006e6c3c409a3e.json) · `bnbc:2020:p04:table:4.2.2:at:pdf-0017-line-0002-char-0000:source-row:016`
+- [Interior Finish Flame Spread Classes › I4 Small assembly without fixed seats](../records/70/70fa386edebd59cac7c5238cfe78a45ad57dc6b74fff8e2365973d6e9cc1eea7.json) · `bnbc:2020:p04:table:4.2.2:at:pdf-0017-line-0002-char-0000:source-row:017`
+- [Interior Finish Flame Spread Classes › J Hazardous](../records/e0/e0786e88dc826bbc2c639fd3c7cf6416747efa1d0591f0ca040f49e7d66794a9.json) · `bnbc:2020:p04:table:4.2.2:at:pdf-0017-line-0002-char-0000:source-row:018`
+- [Materials and Standards for Sprinkler Piping](../records/bb/bb8ceb45020b3ac0dd770280f54d7a127f429908667b4a786869c5b4420332f8.json) · `bnbc:2020:p04:table:4.4.8:at:pdf-0061-line-0006-char-0000`
+- [Piping for Standpipe System](../records/b5/b507c5f97b26f8e77a611b99a9fb2eeebcb92652bc2e867853d2a408e1ede176.json) · `bnbc:2020:p04:table:4.4.3:at:pdf-0056-line-0020-char-0000`
+- [Smoke and Heat Vent Size and Spacing](../records/45/45170da29e9b5dc9eea4b44be4353ef4cd44636e8375f96bbddd4bea2f7f08be.json) · `bnbc:2020:p04:table:4.2.1:at:pdf-0015-line-0026-char-0000`
+- [Smoke and Heat Vent Size and Spacing › H1 storage](../records/10/109f093e56be1fb066cf3d7b6cb70f6b3da9e8777fcca1db3d11d44964a06bf1.json) · `bnbc:2020:p04:table:4.2.1:at:pdf-0015-line-0026-char-0000:source-row:001`
+- [Smoke and Heat Vent Size and Spacing › H2 storage](../records/fd/fd462b48f56d252eb0feadfe502850d664773b7d85f0983725e01fdc0404bab0.json) · `bnbc:2020:p04:table:4.2.1:at:pdf-0015-line-0026-char-0000:source-row:002`
+- [Smoke and Heat Vent Size and Spacing › J1 high hazard](../records/28/2868c54ae9baf0b2cb77857e33604f1ecd65df0dd9c7c4b5e0acb92f4cf16809.json) · `bnbc:2020:p04:table:4.2.1:at:pdf-0015-line-0026-char-0000:source-row:003`
+- [Smoke and Heat Vent Size and Spacing › J2 J3 J4 high hazard](../records/a4/a498661f15c568af0c1c2374eae71208ce3c541fc99f3aa8375bc6a1eecaa855.json) · `bnbc:2020:p04:table:4.2.1:at:pdf-0015-line-0026-char-0000:source-row:004`
+- [Smoke and Heat Vent Size and Spacing › K1 K3 low hazard](../records/5f/5f4b41e0b5480c02f63befc7b40a5fe4ed75989cc6787e7afe36dc5869984165.json) · `bnbc:2020:p04:table:4.2.1:at:pdf-0015-line-0026-char-0000:source-row:005`
+- [Stairway width · All others](../records/c7/c7fa35b17fdbc7a17b7b340927155765c1975359ce563bcd9cadc9a5933c2faa.json) · `bnbc:2020:p04:table:4.3.6:at:pdf-0038-line-0002-char-0000:width:8`
+- [Stairway width · Assembly › I1, I2, I3, I4, I5](../records/f9/f9305635054a647c1e62ca352a42d3f1e05a7ff2dbafd1999f852150a1792bb5.json) · `bnbc:2020:p04:table:4.3.6:at:pdf-0038-line-0002-char-0000:width:7`
+- [Stairway width · Hospital › Patient area](../records/e9/e94e2d294a539fa85421b63f3b1a13ac8e050de6b4a463bd381cd8584c499f96.json) · `bnbc:2020:p04:table:4.3.6:at:pdf-0038-line-0002-char-0000:width:5`
+- [Stairway width · Hospital › Staff area](../records/22/2255b1ea7b69f53b67202802ce3ee87e69d43493a2458f1ea2b9255f74e6b685.json) · `bnbc:2020:p04:table:4.3.6:at:pdf-0038-line-0002-char-0000:width:6`
+- [Stairway width · Residential › A1, A2](../records/82/8239a06a936c3ef7c507e4dcaba4779d8879f2e1052d0e31dbaa75e580753241.json) · `bnbc:2020:p04:table:4.3.6:at:pdf-0038-line-0002-char-0000:width:1`
+- [Stairway width · Residential › A3, A4, A5](../records/d4/d404ed787e4937a13fbf9b352c91c2f96418e4bc9cf66042be23285973bd0ef5.json) · `bnbc:2020:p04:table:4.3.6:at:pdf-0038-line-0002-char-0000:width:2`
+- [Standpipe Fittings](../records/21/21aa16785bc7e168bceb853826847321de3895b6a71990f59b0a778be4c130c6.json) · `bnbc:2020:p04:table:4.4.4:at:pdf-0057-line-0002-char-0000`
+- [Stepped assembly aisle riser-height factor](../records/d2/d26f316abba643b0e8e3cef2e9aa1dc9f1f4d2625acdec44f596ca9057276dba.json) · `bnbc:2020:p04:equation:4.3.1:at:pdf-0032-line-0032`
+- [There shall be provision to access enclosed stairways through vestibule or an](../records/00/00f270054b9a0b89dcdc877ba55dad4349801c7d4c85c00ca537ece5b734d66c.json) · `bnbc:2020:p04:chapter:3:clause:3.13.3`
+- [Wired Glass Limits for Protective Openings](../records/27/277de785096ec3122adc013bdbae14cb55d585f7d012e2bf444649c30c73b64a.json) · `bnbc:2020:p04:table:4.2.3:at:pdf-0018-line-0029-char-0000`

@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    142.0799,
+    635.03338,
+    470.97506,
+    645.59338
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 21,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.6.25:at:pdf-0507-line-0021-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.6.25",
+  "official_reference_id": "bnbc:2020:p06:figure:6.6.25",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 507,
+  "raw_line_sha256": "b31e6cd5251b43398823f6b34d2baedd628b57d7de74a939be3580d729b5df5e",
+  "raw_page": "raw/part-06/page-0507.json",
+  "raw_page_sha256": "20d75225965263fba16b1ed3c47d50a369dbf2bac84bbf0f29816a5d2f32870d",
+  "raw_text": "Figure 6.6.25 Effective Span for Stairs Supported at Each End by Landings",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0507-l0021-4bcf8de1125a.png",
+    "pdf_page": 507,
+    "pixel_bbox": [
+      426,
+      1012,
+      1413,
+      1937
+    ],
+    "pixels": [
+      987,
+      925
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "bb6bd5d08f1415213d17721b58d92133235eeac406fbac5f8a5358918a0c00a8",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    142.0799,
+    337.44,
+    470.97506,
+    645.59338
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.7.2"
+  ],
+  "text_offset": 0
+}

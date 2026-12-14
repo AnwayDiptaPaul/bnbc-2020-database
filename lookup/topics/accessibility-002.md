@@ -1,0 +1,42 @@
+# accessibility
+
+- [Accessible Bathtub](../records/0c/0ca158c8fdc1205910c03f7dba91e884d98dfe02cdb2b4ba62d42010649981df.json) · `bnbc:2020:p03:appendix:D:clause:D.20.2`
+- [Accessible Doors](../records/cd/cd4530c6fa9b864d29bc716f51e99e0d652ce4b558b9a3ce1e9a7cf07f9e9708.json) · `bnbc:2020:p03:appendix:D:clause:D.8`
+- [Accessible Ramps](../records/47/47657ad3217c0cd8a90e0e90f9f3063d1b626a58932106dcdf2109d12cd4da4b.json) · `bnbc:2020:p03:appendix:D:clause:D.11`
+- [Accessible Routes, Corridors or Paths](../records/0a/0a41938e087b6e2eafdb2a56032fbb160ae533e6bd6a92986e3cfe2c771f7d8f.json) · `bnbc:2020:p03:appendix:D:clause:D.7`
+- [Accessible Seating Space and Counter Services](../records/c0/c083d9717eb6a5338becc9d91acc2de45809dea863024ca660847165317039b6.json) · `bnbc:2020:p03:appendix:D:clause:D.13`
+- [Accessible Stairs](../records/fb/fb821456cc72bb339e7a63591051cfd63136f7f2eccb0a50f0a908b0c2d52b3c.json) · `bnbc:2020:p03:appendix:D:clause:D.12`
+- [Accessible urinals](../records/e1/e1709c5b91a7cedf4d88fb4301f896bd075d61137a236b9d003fb709c28e9aae.json) · `bnbc:2020:p03:appendix:D:clause:D.14.2.3`
+- [Accessible wash basin](../records/1c/1c0e4758c7e7309f0cd72084dfe8078dc620e03127ef9d7b07599faa2ba8f570.json) · `bnbc:2020:p03:appendix:D:clause:D.14.2.1`
+- [Accessible water closet](../records/a4/a405080eefed32044570b582b39999f6a9a5feb3a59d3c557fb311dd5aab3920.json) · `bnbc:2020:p03:appendix:D:clause:D.14.2.2`
+- [All exits shall be easily discernible and accessible from the areas served by](../records/f8/f813974d26217de484822d54299d03c81cbf3a07778e1700fba8025f14e13aa8.json) · `bnbc:2020:p04:chapter:3:clause:3.4.1`
+- [Barrier-Free Accessibility](../records/90/906816009f430fb6b4327e659f65b2e23f56ec931853872317f05f54e8b51d3d.json) · `bnbc:2020:p03:appendix:D:clause:D.3.1`
+- [Buildings have universal accessibility shall have accessible egress system.](../records/d1/d1fc9f71ebc6a32869486c724ed5e0df24155b26adce80d8c6f6b869623a2b24.json) · `bnbc:2020:p03:chapter:2:clause:2.4.6.2`
+- [Curb Ramps](../records/36/367be459c657622379876130dfffab2b26953ff58a639f5d1223ef3b7a84fed3.json) · `bnbc:2020:p03:appendix:D:clause:D.10`
+- [Details for requirement of adaptable or accessible toilets shall follow the](../records/54/54682172bd90429ceac2d064457462aaefb120f39d3eb3a20351cc8fbc955721.json) · `bnbc:2020:p03:chapter:1:clause:1.14.4.3`
+- [Doors of Accessible Washroom and Water Closet Compartment](../records/c4/c4f42715813743605a2e5e0c524542dd8848ef3f91983e99bb6da5953d17fd68.json) · `bnbc:2020:p03:appendix:D:clause:D.15`
+- [Figure 3.D.14 Figure 3.D.14 Curb ramp with flared sides](../records/ac/ac7564595f7ba8b332f0de504cc90e1d2fd8a2965a4e091805f7fe014f18a296.json) · `bnbc:2020:p03:figure:3.D.14:at:pdf-0201-line-0021-char-0000`
+- [Figure 3.D.15 Figure 3.D.15 Location of curb ramp at street crossing](../records/28/28a1219c862215709db5c0fc4150e96386347e12fe9a7c720e8435fbf38c03c0.json) · `bnbc:2020:p03:figure:3.D.15:at:pdf-0203-line-0004-char-0000`
+- [Figure 3.D.25 Figure 3.D.25 Details of accessible wash basin](../records/3d/3deb0637fb0ccce4cb7219dc2fe5e437f4d675edbfd3937067f3f27202c33078.json) · `bnbc:2020:p03:figure:3.D.25:at:pdf-0210-line-0010-char-0000`
+- [Figure 3.D.26 Figure 3.D.26 Accessible water closet for wheel chair users](../records/1f/1f3a7a05d7ed12f045d002b04021db621a800ea3b3c9ee64f734fd2984a90520.json) · `bnbc:2020:p03:figure:3.D.26:at:pdf-0210-line-0011-char-0000`
+- [Figure 3.D.3 Figure 3.D.3 Minimum width of accessible routes](../records/df/dfd916f91ebfae823967206a45ae3cb6b0e97a217999ab04337fed3a6609e39b.json) · `bnbc:2020:p03:figure:3.D.3:at:pdf-0192-line-0003-char-0000`
+- [Figure 3.D.43 Figure 3.D.43 Directional indicators on ground of accessible route](../records/92/92e685231704fd480b7fa2450679de50ef2da6ff823b6745e212fb75282054e6.json) · `bnbc:2020:p03:figure:3.D.43:at:pdf-0221-line-0031-char-0000`
+- [Figure 3.D.45 Figure 3.D.45 Use of tactile indicators in accessible route](../records/fb/fb98af9998ce1c12260ce4c782be10c397f5a8e173f81ef9f78b9ae9e12723d9.json) · `bnbc:2020:p03:figure:3.D.45:at:pdf-0222-line-0011-char-0000`
+- [Figure 3.D.8 Figure 3.D.8 Clear width of accessible door](../records/95/95c61d0292eae7e3e40fddd61d56cdcadf5cf67052cc06cb793007e45f322f6e.json) · `bnbc:2020:p03:figure:3.D.8:at:pdf-0198-line-0012-char-0000`
+- [Fixtures and Accessories of Accessible Toilets](../records/05/05a7b9a8cd1a47cfd432420b65d0fbf6ae767e9d2a1984408e25b2637c0f57dd.json) · `bnbc:2020:p03:appendix:D:clause:D.14.2`
+- [For area with high public transport accessibility and high FAR the requirement](../records/ac/ac1c5acd51c3291e30e966d977837a2b5e3e9a8a6c1cd19efc41d617b0a0087c.json) · `bnbc:2020:p03:chapter:1:clause:1.9.3.4`
+- [Gradient, Width and Surface of Accessible Ramp](../records/c4/c443cb30f5e284aede40ce38832ad41d935f484097ffb23bd8397b1f0ed2fac4.json) · `bnbc:2020:p03:appendix:D:clause:D.11.1`
+- [Gradient, Width and Surface of Curb ramp](../records/97/97852236e4beb31b241ac6a049d5350aef35c3e9ae69db1912d3aae8928b4ed3.json) · `bnbc:2020:p03:appendix:D:clause:D.10.2`
+- [It is recommended that all kitchens should be designed as accessible kitchens](../records/97/979f3aca59beecfbbf44fc48eb36059967d1c6e42227e31622a0c22356f5dc2b.json) · `bnbc:2020:p03:chapter:1:clause:1.14.3.6`
+- [Location of Curb Ramps](../records/53/53213515ef833932f2d1a58767740adf81ceed32587cd25ba22c0f29990d41af.json) · `bnbc:2020:p03:appendix:D:clause:D.10.3`
+- [Minimum Accessible Provisions](../records/29/2931272a8e8e61a1a0e1118f387ee208cbe2d1c0cc0334f4c746e36497792a65.json) · `bnbc:2020:p03:appendix:D:clause:D.3.2`
+- [Objectives of Conservation (j) · (j) Ensure that the accessibility concerns of people with disabilities are incorporated](../records/dc/dca35aa25eee40e0b085c8e7342d9c6c0a4685cea13f9a73fcee6bab9324da8e.json) · `bnbc:2020:p09:chapter:3:clause:3.4:marker:j:pdf-0013-line-0021`
+- [Obstruction or Protrusion on Accessible Route](../records/64/64740cc3eeec68ad501b070b421c56885fd28d5b2fd80b4e347cf2eaed9f2417.json) · `bnbc:2020:p03:appendix:D:clause:D.7.3`
+- [Pedestrian walkways as accessibility route in public buildings shall comply with](../records/d6/d6fc2564be8453c399ce112aed35cb52526479aa680c2ec3b55b7b782b919829.json) · `bnbc:2020:p03:chapter:1:clause:1.7.2.4`
+- [Projection, Protrusion and Obstacles in an Accessible Route](../records/c6/c61f508ceb155f86398e3e5b1dfdd5f3a08a2a755b5970a3474fc08d6ec3c263.json) · `bnbc:2020:p03:appendix:D:clause:D.4.2`
+- [Provisions For Accessibility](../records/2b/2bfef3b1ab82f0727b7902044424cb0152efa79bb2c02cc5c02f0722445dbf19.json) · `bnbc:2020:p03:appendix:D:clause:D.3`
+- [The ground storage tank shall be easily accessible to fire engine of Fire](../records/26/2624ccaa5bed5ef7f2979803f4a294d7037541612454f0fe03e001eae11eb644.json) · `bnbc:2020:p04:chapter:4:clause:4.2.3.8`
+- [The Symbol of Accessibility](../records/59/595762699d81186e91517677e0869f4e5faa44ceec4378dc770fadb21fe9b95b.json) · `bnbc:2020:p03:appendix:D:clause:D.26`
+- [Universal Accessibility](../records/96/96fb7047cc9bd04e97359fd1aae77871bcb1ead97fa6afbe0a9f5eb315496796.json) · `bnbc:2020:p03:chapter:2:clause:2.4.6`
+- [Where two accessible means of egress are required, the exits serving such means](../records/bf/bf806bf471a4e20100480d093aba08b0580aa545a9c284d9eeefa2a4be885520.json) · `bnbc:2020:p04:chapter:3:clause:3.14.4`
+- [Width of Accessible Door](../records/73/73adbb419596cbfdbbf718fe14d9a45b9819b2a0c74c871dfb7f54a6f9d549bb.json) · `bnbc:2020:p03:appendix:D:clause:D.8.2`

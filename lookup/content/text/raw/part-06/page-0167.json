@@ -1,0 +1,1231 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3215\n2.5.9 Response Spectrum Analysis (RSA)\nA response spectrum analysis shall consist of the analysis of a linear\nmathematical model of the structure to determine the maximum accelerations,\nforces, and displacements resulting from the dynamic response to ground\nshaking represented by the design acceleration response spectrum (presented\nin Sec 2.5.4.3). Response spectrum analysis is also called a modal analysis\nprocedure because it considers different modes of vibration of the structure and\ncombines effects of different modes.\n2.5.9.1 Modeling (RSA)\nA mathematical model of the structure shall be constructed that represents the\nspatial distribution of mass and stiffness throughout the structure. For regular\nstructures with independent orthogonal seismic-force-resisting systems,\nindependent two-dimensional models are permitted to be constructed to\nrepresent each system. For irregular structures or structures without\nindependent orthogonal systems, a three-dimensional model incorporating a\nminimum of three dynamic degrees of freedom consisting of translation in two\northogonal plan directions and torsional rotation about the vertical axis shall be\nincluded at each level of the structure. Where the diaphragms are not rigid\ncompared to the vertical elements of the lateral-force-resisting system, the\nmodel should include representation of the diaphragm’s flexibility and such\nadditional dynamic degrees of freedom as are required to account for the\nparticipation of the diaphragm in the structure’s dynamic response. The\nstructure shall be considered to be fixed at the base or, alternatively, it shall be\npermitted to use realistic assumptions with regard to the stiffness of\nfoundations. In addition, the model shall comply with the following:\n(a) Stiffness properties of concrete and masonry elements shall consider the\neffects of cracked sections\n(b) The contribution of panel zone deformations to overall story drift shall be\nincluded for steel moment frame resisting systems.\n2.5.9.2 Number of modes (RSA)\nAn analysis shall be conducted using the masses and elastic stiffnesses of the\nseismic-force-resisting system to determine the natural modes of vibration for\nthe structure including the period of each mode, the modal shape vector k, the\nmodal participation factor P and modal mass M. The analysis shall include a\nsufficient number of modes to obtain a combined modal mass participation of at\nleast 90 percent of the actual mass in each of two orthogonal directions.\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        486.03045,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            486.03045,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213215"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3215"
+    },
+    {
+      "bbox": [
+        126.11967,
+        113.32032,
+        317.21584,
+        123.88032
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.11967,
+            113.32032,
+            317.21584,
+            123.88032
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.5.9ResponseSpectrumAnalysis(RSA)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "2.5.9 Response Spectrum Analysis (RSA)"
+    },
+    {
+      "bbox": [
+        126.0009,
+        133.24032,
+        486.16988,
+        143.80062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            133.24032,
+            486.16988,
+            143.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Aresponsespectrumanalysisshallconsistoftheanalysisofalinear"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "A response spectrum analysis shall consist of the analysis of a linear"
+    },
+    {
+      "bbox": [
+        125.99857,
+        147.16062,
+        486.12524,
+        157.72062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            147.16062,
+            486.12524,
+            157.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "mathematicalmodelofthestructuretodeterminethemaximumaccelerations,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "mathematical model of the structure to determine the maximum accelerations,"
+    },
+    {
+      "bbox": [
+        125.99857,
+        161.20062,
+        486.0986,
+        171.76062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            161.20062,
+            486.0986,
+            171.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "forces,anddisplacementsresultingfromthedynamicresponsetoground"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "forces, and displacements resulting from the dynamic response to ground"
+    },
+    {
+      "bbox": [
+        125.99857,
+        175.24062,
+        486.10202,
+        185.80062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            175.24062,
+            486.10202,
+            185.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "shakingrepresentedbythedesignaccelerationresponsespectrum(presented"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "shaking represented by the design acceleration response spectrum (presented"
+    },
+    {
+      "bbox": [
+        125.99857,
+        189.16062,
+        486.09854,
+        199.72062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            189.16062,
+            486.09854,
+            199.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "inSec2.5.4.3).Responsespectrumanalysisisalsocalledamodalanalysis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "in Sec 2.5.4.3). Response spectrum analysis is also called a modal analysis"
+    },
+    {
+      "bbox": [
+        125.99857,
+        203.20062,
+        486.09803,
+        213.76062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            203.20062,
+            486.09803,
+            213.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "procedurebecauseitconsidersdifferentmodesofvibrationofthestructureand"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "procedure because it considers different modes of vibration of the structure and"
+    },
+    {
+      "bbox": [
+        125.99857,
+        217.24062,
+        287.52314,
+        227.80062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            217.24062,
+            287.52314,
+            227.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "combineseffectsofdifferentmodes."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "combines effects of different modes."
+    },
+    {
+      "bbox": [
+        125.99857,
+        237.16062,
+        233.21266,
+        247.72062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            237.16062,
+            233.21266,
+            247.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.5.9.1Modeling(RSA)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "2.5.9.1 Modeling (RSA)"
+    },
+    {
+      "bbox": [
+        125.99857,
+        257.20062,
+        486.105,
+        267.76062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            257.20062,
+            486.105,
+            267.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Amathematicalmodelofthestructureshallbeconstructedthatrepresentsthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "A mathematical model of the structure shall be constructed that represents the"
+    },
+    {
+      "bbox": [
+        125.99857,
+        271.24062,
+        486.16819,
+        281.80062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            271.24062,
+            486.16819,
+            281.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "spatialdistributionofmassandstiffnessthroughoutthestructure.Forregular"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "spatial distribution of mass and stiffness throughout the structure. For regular"
+    },
+    {
+      "bbox": [
+        125.99857,
+        285.16062,
+        486.12532,
+        295.72062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            285.16062,
+            486.12532,
+            295.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "structureswithindependentorthogonalseismic-force-resistingsystems,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "structures with independent orthogonal seismic-force-resisting systems,"
+    },
+    {
+      "bbox": [
+        125.99857,
+        299.20062,
+        486.08023,
+        309.76062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            299.20062,
+            486.08023,
+            309.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "independenttwo-dimensionalmodelsarepermittedtobeconstructedto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "independent two-dimensional models are permitted to be constructed to"
+    },
+    {
+      "bbox": [
+        125.99857,
+        313.24062,
+        486.08188,
+        323.80062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            313.24062,
+            486.08188,
+            323.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "representeachsystem.Forirregularstructuresorstructureswithout"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "represent each system. For irregular structures or structures without"
+    },
+    {
+      "bbox": [
+        125.99857,
+        327.16062,
+        486.11315,
+        337.72062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            327.16062,
+            486.11315,
+            337.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "independentorthogonalsystems,athree-dimensionalmodelincorporatinga"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "independent orthogonal systems, a three-dimensional model incorporating a"
+    },
+    {
+      "bbox": [
+        125.99857,
+        341.20062,
+        486.08762,
+        351.76062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            341.20062,
+            486.08762,
+            351.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "minimumofthreedynamicdegreesoffreedomconsistingoftranslationintwo"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "minimum of three dynamic degrees of freedom consisting of translation in two"
+    },
+    {
+      "bbox": [
+        125.99857,
+        355.24062,
+        486.11234,
+        365.80062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            355.24062,
+            486.11234,
+            365.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "orthogonalplandirectionsandtorsionalrotationabouttheverticalaxisshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "orthogonal plan directions and torsional rotation about the vertical axis shall be"
+    },
+    {
+      "bbox": [
+        125.99857,
+        369.16062,
+        486.09321,
+        379.72062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            369.16062,
+            486.09321,
+            379.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "includedateachlevelofthestructure.Wherethediaphragmsarenotrigid"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "included at each level of the structure. Where the diaphragms are not rigid"
+    },
+    {
+      "bbox": [
+        125.99857,
+        383.20062,
+        486.10799,
+        393.76062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            383.20062,
+            486.10799,
+            393.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "comparedtotheverticalelementsofthelateral-force-resistingsystem,the"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "compared to the vertical elements of the lateral-force-resisting system, the"
+    },
+    {
+      "bbox": [
+        125.99857,
+        397.24062,
+        486.06376,
+        407.80062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            397.24062,
+            486.06376,
+            407.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "modelshouldincluderepresentationofthediaphragm’sflexibilityandsuch"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "model should include representation of the diaphragm’s flexibility and such"
+    },
+    {
+      "bbox": [
+        125.99857,
+        411.16062,
+        486.10761,
+        421.72062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            411.16062,
+            486.10761,
+            421.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "additionaldynamicdegreesoffreedomasarerequiredtoaccountforthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "additional dynamic degrees of freedom as are required to account for the"
+    },
+    {
+      "bbox": [
+        125.99857,
+        425.20062,
+        486.11078,
+        435.76062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            425.20062,
+            486.11078,
+            435.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "participationofthediaphragminthestructure’sdynamicresponse.The"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "participation of the diaphragm in the structure’s dynamic response. The"
+    },
+    {
+      "bbox": [
+        125.99857,
+        439.24062,
+        486.10866,
+        449.80062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            439.24062,
+            486.10866,
+            449.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "structureshallbeconsideredtobefixedatthebaseor,alternatively,itshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "structure shall be considered to be fixed at the base or, alternatively, it shall be"
+    },
+    {
+      "bbox": [
+        125.99857,
+        453.16062,
+        486.07577,
+        463.72062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            453.16062,
+            486.07577,
+            463.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "permittedtouserealisticassumptionswithregardtothestiffnessof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "permitted to use realistic assumptions with regard to the stiffness of"
+    },
+    {
+      "bbox": [
+        125.99857,
+        467.20062,
+        428.18644,
+        477.76062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            467.20062,
+            428.18644,
+            477.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "foundations.Inaddition,themodelshallcomplywiththefollowing:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "foundations. In addition, the model shall comply with the following:"
+    },
+    {
+      "bbox": [
+        125.99857,
+        487.24062,
+        486.10881,
+        497.80062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            487.24062,
+            486.10881,
+            497.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(a)Stiffnesspropertiesofconcreteandmasonryelementsshallconsiderthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "(a) Stiffness properties of concrete and masonry elements shall consider the"
+    },
+    {
+      "bbox": [
+        143.9983,
+        501.16062,
+        260.97281,
+        511.72062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9983,
+            501.16062,
+            260.97281,
+            511.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "effectsofcrackedsections"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "effects of cracked sections"
+    },
+    {
+      "bbox": [
+        125.99857,
+        521.20062,
+        486.10475,
+        531.76062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99857,
+            521.20062,
+            486.10475,
+            531.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(b)Thecontributionofpanelzonedeformationstooverallstorydriftshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "(b) The contribution of panel zone deformations to overall story drift shall be"
+    },
+    {
+      "bbox": [
+        143.9993,
+        535.24062,
+        372.48565,
+        545.80062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9993,
+            535.24062,
+            372.48565,
+            545.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "includedforsteelmomentframeresistingsystems."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "included for steel moment frame resisting systems."
+    },
+    {
+      "bbox": [
+        125.99957,
+        555.16062,
+        271.37518,
+        565.72062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99957,
+            555.16062,
+            271.37518,
+            565.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.5.9.2Numberofmodes(RSA)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "2.5.9.2 Number of modes (RSA)"
+    },
+    {
+      "bbox": [
+        125.99957,
+        575.20062,
+        486.11157,
+        585.76062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99957,
+            575.20062,
+            486.11157,
+            585.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Ananalysisshallbeconductedusingthemassesandelasticstiffnessesofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "An analysis shall be conducted using the masses and elastic stiffnesses of the"
+    },
+    {
+      "bbox": [
+        125.99957,
+        589.24062,
+        486.16984,
+        599.80062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99957,
+            589.24062,
+            486.16984,
+            599.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "seismic-force-resistingsystemtodeterminethenaturalmodesofvibrationfor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "seismic-force-resisting system to determine the natural modes of vibration for"
+    },
+    {
+      "bbox": [
+        125.99957,
+        603.16038,
+        486.10114,
+        613.72062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99957,
+            603.16062,
+            466.08468,
+            613.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "thestructureincludingtheperiodofeachmode,themodalshapevectork"
+        },
+        {
+          "bbox": [
+            460.65426,
+            603.16038,
+            466.41896,
+            613.72031
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993,
+          "text": ","
+        },
+        {
+          "bbox": [
+            471.47759,
+            603.16042,
+            486.10114,
+            613.72042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "the"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 64,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "the structure including the period of each mode, the modal shape vector k, the"
+    },
+    {
+      "bbox": [
+        125.99676,
+        617.20042,
+        486.1092,
+        627.76042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99676,
+            617.20042,
+            486.1092,
+            627.76042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "modalparticipationfactorPandmodalmassM.Theanalysisshallincludea"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "modal participation factor P and modal mass M. The analysis shall include a"
+    },
+    {
+      "bbox": [
+        125.99676,
+        631.24042,
+        486.08653,
+        641.80042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99676,
+            631.24042,
+            486.08653,
+            641.80042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "sufficientnumberofmodestoobtainacombinedmodalmassparticipationofat"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "sufficient number of modes to obtain a combined modal mass participation of at"
+    },
+    {
+      "bbox": [
+        125.99676,
+        645.16042,
+        446.76281,
+        655.72042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99676,
+            645.16042,
+            446.76281,
+            655.72042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "least90percentoftheactualmassineachoftwoorthogonaldirections."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "least 90 percent of the actual mass in each of two orthogonal directions."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 38,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 167,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3215       2.5.9 Response Spectrum Analysis (RSA) A response spectrum analysis shall consist of the analysis of a linear mathematical model of the structure to determine the maximum accelerations, forces, and displacements resulting from the dynamic response to ground shaking represented by the design acceleration response spectrum (presented in Sec 2.5.4.3). Response spectrum analysis is also called a modal analysis procedure because it considers different modes of vibration of the structure and combines effects of different modes. 2.5.9.1 Modeling (RSA)  A mathematical model of the structure shall be constructed that represents the spatial distribution of mass and stiffness throughout the structure. For regular structures with independent orthogonal seismic-force-resisting systems, independent two-dimensional models are permitted to be constructed to represent each system. For irregular structures or structures without independent orthogonal systems, a three-dimensional model incorporating a minimum of three dynamic degrees of freedom consisting of translation in two orthogonal plan directions and torsional rotation about the vertical axis shall be included at each level of the structure. Where the diaphragms are not rigid compared to the vertical elements of the lateral-force-resisting system, the model should include representation of the diaphragm’s flexibility and such additional dynamic degrees of freedom as are required to account for the participation of the diaphragm in the structure’s dynamic response. The structure shall be considered to be fixed at the base or, alternatively, it shall be permitted to use realistic assumptions with regard to the stiffness of foundations. In addition, the model shall comply with the following: (a) Stiffness properties of concrete and masonry elements shall consider the effects of cracked sections (b) The contribution of panel zone deformations to overall story drift shall be included for steel moment frame resisting systems. 2.5.9.2 Number of modes (RSA)  An analysis shall be conducted using the masses and elastic stiffnesses of the seismic-force-resisting system to determine the natural modes of vibration for the structure including the period of each mode, the modal shape vector k, the modal participation factor P and modal mass M. The analysis shall include a sufficient number of modes to obtain a combined modal mass participation of at least 90 percent of the actual mass in each of two orthogonal directions. BNBC 2020Part VIChapter 2",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3215\n2.5.9 Response Spectrum Analysis (RSA)\nA response spectrum analysis shall consist of the analysis of a linear\nmathematical model of the structure to determine the maximum accelerations,\nforces, and displacements resulting from the dynamic response to ground\nshaking represented by the design acceleration response spectrum (presented\nin Sec 2.5.4.3). Response spectrum analysis is also called a modal analysis\nprocedure because it considers different modes of vibration of the structure and\ncombines effects of different modes.\n2.5.9.1 Modeling (RSA)\nA mathematical model of the structure shall be constructed that represents the\nspatial distribution of mass and stiffness throughout the structure. For regular\nstructures with independent orthogonal seismic-force-resisting systems,\nindependent two-dimensional models are permitted to be constructed to\nrepresent each system. For irregular structures or structures without\nindependent orthogonal systems, a three-dimensional model incorporating a\nminimum of three dynamic degrees of freedom consisting of translation in two\northogonal plan directions and torsional rotation about the vertical axis shall be\nincluded at each level of the structure. Where the diaphragms are not rigid\ncompared to the vertical elements of the lateral-force-resisting system, the\nmodel should include representation of the diaphragm’s flexibility and such\nadditional dynamic degrees of freedom as are required to account for the\nparticipation of the diaphragm in the structure’s dynamic response. The\nstructure shall be considered to be fixed at the base or, alternatively, it shall be\npermitted to use realistic assumptions with regard to the stiffness of\nfoundations. In addition, the model shall comply with the following:\n(a) Stiffness properties of concrete and masonry elements shall consider the\neffects of cracked sections\n(b) The contribution of panel zone deformations to overall story drift shall be\nincluded for steel moment frame resisting systems.\n2.5.9.2 Number of modes (RSA)\nAn analysis shall be conducted using the masses and elastic stiffnesses of the\nseismic-force-resisting system to determine the natural modes of vibration for\nthe structure including the period of each mode, the modal shape vector k, the\nmodal participation factor P and modal mass M. The analysis shall include a\nsufficient number of modes to obtain a combined modal mass participation of at\nleast 90 percent of the actual mass in each of two orthogonal directions.\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 855 · Hollow bit](../records/67/67ef06300445ea26eab9647897059b5ab776038225f66e0015409f781d6dba08.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:38`
+- [PWD item 856 · Screw for hollow partition](../records/40/40054417e8880f56363e10b8405a81df7a3d4d31941d9ee4c155fbe21b331f00.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:39`
+- [PWD item 857 · T-inner joint clamp](../records/e3/e3c9ebb3dab5610c4aa7ca820ea93e1c8c5e86e3fe651fe18b41b0c097408561.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:40`
+- [PWD item 858 · L-inner joint clamp](../records/a6/a667720781b38f5588a2d9b357a1239018c759256bcb6f2d305486d611a82bfb.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:41`
+- [PWD item 859 · Glass bit](../records/d7/d7768c9d672ba735e41017b80f971cca1755c45866238b5f7ab022c2940485b1.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:42`
+- [PWD item 86 · Hire charge of dump truck/ tripping trucks](../records/80/80b51ab19fcf8b6ff82101f98932afab90aebae721cffba26b72374e2073618e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:31`
+- [PWD item 860 · Round rubber bit](../records/ec/ec1482742f3fbaaab10417089150c8d98ee81642733a1acc26203cf20719eed2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:3`
+- [PWD item 861 · Rubber bit](../records/c1/c1d5fd0c0cede87acd1703f933df7498bc7485c1457e343d50744f832954324f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:4`
+- [PWD item 862 · Adhesive](../records/cf/cfa4ef735f1208fab619c107e2fc54d7cb57cee26705b4752520cb7d88cf0daa.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:5`
+- [PWD item 863 · 10mm glass for partition wall](../records/25/25c74627b960c8bbc00df6e7b028fe37a4621ff37de6b0c6f37b49f4814ab54b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:6`
+- [PWD item 864 · 8 mm thick PVC sheet](../records/a6/a69f4633e3fa290bb6e29e93f68e139c758d7aa399e76d29bdc377d5260fca00.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:9`
+- [PWD item 865 · Partition frame (Profile)](../records/00/00e5214d4a5d6d99f32cb3374e808e1398891263b5f3ffd0ba2d6109c61714ae.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:10`
+- [PWD item 866 · 4" New sash (Profile)](../records/0b/0bff34c8e19e41acf0a4137444f07fe985c3dbf02b8731583bc0c2b3b53ee53f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:11`
+- [PWD item 867 · Sliding glass bead (Profile)](../records/5a/5a74787004568b16fc68faaf1e28b446f0d24a5677151ea401cf0533428d310f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:12`
+- [PWD item 868 · Partition frame (Reinforcement)](../records/aa/aa1284ec2b9c4b2915d66a0fe3e55a82b319704de57b635a2c47119c9606caef.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:13`
+- [PWD item 869 · Rubber](../records/38/3806c41e3a329982bd4cd6ad5e46fa61b2140110d7fe4e473f9cd0ac7ce558f8.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:14`
+- [PWD item 87 · Hire charge of distributor](../records/fc/fc685206916d36ef9e15eebb95e4c64dd7bb43e4bf3618c1d308e947a523a6c7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:32`
+- [PWD item 870 · Screw](../records/f2/f22be1170cceef4ee63fb5e46cf175f3ba8cfd2d2b0f7cb6aeee8814d3a78b1f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:15`
+- [PWD item 871 · Hinge](../records/ba/baaafa1a72f30c27b87fd77937c7e36844142a1f5ade6842ab214084ff5cea1f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:16`
+- [PWD item 872 · Sitkani](../records/ad/aded745b0c33fc746725edbef819740d1b543a40a7ed8cea4ae4399441a6b603.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:17`
+- [PWD item 873 · Handle](../records/c4/c4a07cfec91c6df9872fbe4ce4659efa19647733bbecc58a321fb1a037ad4bd4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:18`
+- [PWD item 874 · Steel clamp (8")](../records/70/7022009fd0c3634b9f2f0f3e30268b9fc0f6117720f5f6d6224e83f72d8cee7a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:19`
+- [PWD item 875 · Partition glass bit](../records/a1/a197104d0c2fa96c054127efd05bb943e134a17ee62f772a13b6406f47210c9f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:20`
+- [PWD item 876 · Sliding frame](../records/b5/b5172839f386033c28e80f6119d4a8bea0d75e0e2c4f4709b19879cff393c963.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:21`
+- [PWD item 877 · Sliding sash](../records/42/4256ccdef89b06d731f158d11216b7f8e677159ae333a96a6d4ebb16ad60d391.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:22`
+- [PWD item 878 · Sliding interlock](../records/7f/7fd7cda42f79c0a4b053b719b4649bd89e404ceae4bde069aab99226299a064a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:23`
+- [PWD item 879 · Brush](../records/28/28498f6596ed9b88ad867a2f36fe904f7bd607e335983a27a32794d5cb6516a7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:24`
+- [PWD item 88 · Hire charge of water tanker (truck mounted)](../records/a3/a315a9fe4ed15cba4e7d0441c2899d63300b7682ae53af310264b17a2f72b226.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:33`
+- [PWD item 880 · Lock (2")](../records/c3/c35b2b139d0681c4490970c82f60b5be081dc0f38a5f815b0464d1957fff9f9b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:25`
+- [PWD item 881 · Sliding frame: reinforcement](../records/c2/c2a566bd08225dd2e69561299a26cc84390ff7a0b88f883d051b67deea1b3efe.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:26`
+- [PWD item 882 · Sliding sash: reinforcement](../records/11/110b7a6a228731e8f1768745dbee12a8eb62ef10eb35ecea9f695115876e7408.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:27`
+- [PWD item 883 · 5 mm clear glass](../records/04/04ce8ca83b8c1a0db83d004d570310077c4362c37704f0a0f3925dbb587175de.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:28`
+- [PWD item 884 · 3 mm thick plastic wood](../records/48/482faf2563f2c6c0b70c0c8c92365ff98c4a0369ae646d023777ef76ff25ea49.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:29`
+- [PWD item 885 · 2" Screw](../records/44/444a404bbd4e0d006b8470a453ca580d06f8e540805cca37da555d1953d5abc8.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:30`
+- [PWD item 886 · Wall bit (9/64)](../records/dd/ddf3dc0f8901e0a4f38dffedad5437a87669ae15acf4306f7327158ab9b146e2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:31`
+- [PWD item 887 · Super bit](../records/7c/7cbe404bf3e7c2c6ec2f750f1b94335cb29ba65508aa0ec979edba69c3e22cda.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:32`
+- [PWD item 888 · Sun-star Glue](../records/da/da553f364c9135203c61c863bb0d0b7c23743e0c265d696a08f876fab9a83762.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:33`
+- [PWD item 889 · Tarpin](../records/7e/7e41b62cfdfca0565c3af77130093e9cb870a52e625ca1c2572883868d604355.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:34`
+- [PWD item 89 · Hire-charge of chain dozer](../records/cb/cbb3dfba311d15fd017f96e0c2fe3e91b16f2f8015ee7747ef4e61c1f131dec4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:34`
+- [PWD item 890 · Super Glue](../records/99/99fdcdaa957ac6624fbbf3fb79117ce7cd8f19190c414c9a880faaebf465753e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0041:table:1:row:35`

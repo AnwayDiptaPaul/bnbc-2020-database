@@ -1,0 +1,293 @@
+{
+  "bbox": [
+    198.9593,
+    318.86279,
+    450.13816,
+    330.32625
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 22,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.65:at:pdf-0193-line-0022",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.65",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.65",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 193,
+  "raw_line_sha256": "9df1912b6c41fbcf3ed43269be4bf00902de6c847093982805eff91f51302e84",
+  "raw_page": "raw/part-06/page-0193.json",
+  "raw_page_sha256": "2fac228702ba05999c49433b2f5e98282322a2a4fe3ce18de79b1a281299ecb2",
+  "raw_text": "T 2 (6.2.65)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        189.35674,
+        222.14279,
+        379.30447,
+        232.66179
+      ],
+      "line": 13,
+      "text": "the maximum considered earthquake (MCE)."
+    },
+    {
+      "bbox": [
+        161.99934,
+        241.1906,
+        486.10055,
+        251.7506
+      ],
+      "line": 14,
+      "text": "B = numerical coefficient related to the effective damping β of the"
+    },
+    {
+      "bbox": [
+        168.47901,
+        245.01821,
+        452.64739,
+        251.92521
+      ],
+      "line": 15,
+      "text": "M M"
+    },
+    {
+      "bbox": [
+        189.35427,
+        254.18278,
+        485.98814,
+        264.70179
+      ],
+      "line": 16,
+      "text": "isolation system at the maximum displacement, as set forth in Table"
+    },
+    {
+      "bbox": [
+        189.35499,
+        267.14279,
+        218.37971,
+        277.66179
+      ],
+      "line": 17,
+      "text": "6.2.24."
+    },
+    {
+      "bbox": [
+        162.00007,
+        286.1906,
+        486.02362,
+        296.7506
+      ],
+      "line": 18,
+      "text": "T = effective period of seismic-isolated structure at the maximum"
+    },
+    {
+      "bbox": [
+        167.87987,
+        290.01821,
+        173.62247,
+        296.92521
+      ],
+      "line": 19,
+      "text": "M"
+    },
+    {
+      "bbox": [
+        189.35998,
+        299.18279,
+        470.33061,
+        309.70179
+      ],
+      "line": 20,
+      "text": "displacement in the direction under consideration as prescribed by:"
+    },
+    {
+      "bbox": [
+        255.47971,
+        313.30325,
+        264.69366,
+        323.60625
+      ],
+      "line": 21,
+      "text": "W"
+    },
+    {
+      "bbox": [
+        198.9593,
+        318.86279,
+        450.13816,
+        330.32625
+      ],
+      "line": 22,
+      "text": "T 2 (6.2.65)"
+    },
+    {
+      "bbox": [
+        204.60211,
+        324.00794,
+        211.26532,
+        332.43794
+      ],
+      "line": 23,
+      "text": "M"
+    },
+    {
+      "bbox": [
+        243.59997,
+        328.18325,
+        278.60785,
+        338.48625
+      ],
+      "line": 24,
+      "text": "k g"
+    },
+    {
+      "bbox": [
+        249.1199,
+        332.28794,
+        271.91246,
+        340.71794
+      ],
+      "line": 25,
+      "text": "Mmin"
+    },
+    {
+      "bbox": [
+        161.99809,
+        365.90279,
+        192.70459,
+        376.42179
+      ],
+      "line": 26,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        233.15998,
+        383.78278,
+        485.98912,
+        394.30179
+      ],
+      "line": 27,
+      "text": "minimum effective stiffness of the isolation system at the"
+    },
+    {
+      "bbox": [
+        194.8802,
+        394.01876,
+        201.52036,
+        401.57876
+      ],
+      "line": 28,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        188.99909,
+        398.08052,
+        486.13477,
+        409.30179
+      ],
+      "line": 29,
+      "text": "mma x\\im(cid:11))u5m displacement in the horizontal direction under"
+    },
+    {
+      "bbox": [
+        188.9992,
+        413.78279,
+        248.268,
+        424.30179
+      ],
+      "line": 30,
+      "text": "consideration."
+    },
+    {
+      "bbox": [
+        125.99813,
+        440.78279,
+        486.01722,
+        451.30179
+      ],
+      "line": 31,
+      "text": "The total design displacement, D , and the total maximum displacement, D , of"
+    },
+    {
+      "bbox": [
+        269.88023,
+        444.57821,
+        470.52987,
+        451.48521
+      ],
+      "line": 32,
+      "text": "TD TM"
+    },
+    {
+      "bbox": [
+        125.99513,
+        455.78269,
+        486.16657,
+        466.30179
+      ],
+      "line": 33,
+      "text": "elements of the isolation system shall include additional displacement due to inherent"
+    },
+    {
+      "bbox": [
+        125.99387,
+        470.78269,
+        486.04412,
+        481.30169
+      ],
+      "line": 34,
+      "text": "and accidental torsion calculated considering the spatial distribution of the lateral"
+    },
+    {
+      "bbox": [
+        125.99387,
+        485.78269,
+        486.00334,
+        496.30169
+      ],
+      "line": 35,
+      "text": "stiffness of the isolation system and the most disadvantageous location of eccentric"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0193-l0022-5d35fdd720aa.png",
+    "pdf_page": 193,
+    "pixel_bbox": [
+      367,
+      884,
+      1506,
+      1039
+    ],
+    "pixels": [
+      1139,
+      155
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "e14a3f067d8945b1a8d0c96c896be263b399f8937ef98ff1675d2200433f4b43",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    294.86279,
+    501.84,
+    346.32625
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.16.2.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,42 @@
+# bnbc-part-04
+
+- [The design of deflagration vents and vents closures necessitates consideration of](../records/85/85bba2e4cb500389ec5a5ff8d860e1d801bf101d755e4c86c9285eeb5abe0a96.json) · `bnbc:2020:p04:appendix:B:clause:B.3.2`
+- [The design of venting for sprinkled building shall be based on performance](../records/11/1181ab522464eec4c7c8f4ee69e6f1e7e73894483d4bbbe91786430488f31196.json) · `bnbc:2020:p04:appendix:B:clause:B.2.10`
+- [The gaseous system shall be only used where water or foam cannot be used for](../records/ad/ade3ec651a232566d01efc07eb70210022b0c2ee315e38d634e1e047b0953cc3.json) · `bnbc:2020:p04:chapter:4:clause:4.1.2`
+- [The height of guards shall not be less than 105 mm measured vertically from the](../records/0f/0f29708755c0840bd329d0ef1bb5a8f972aca38f9f29ec57df8a5ae01bc2997e.json) · `bnbc:2020:p04:chapter:3:clause:3.10.5`
+- [The horizontal standpipe shall have hangers with a spacing not more than](../records/30/30a77f046c0cef16ee7ad23a263737b979b4707f3e9ab08e6751ecd49f061721.json) · `bnbc:2020:p04:chapter:4:clause:4.2.3.14`
+- [The hose connection to a standpipe for large stream shall be at least 100 mm](../records/8c/8c8e0c42862dd341d116846c4ad12720354fb52d245638defa36da53c878c854.json) · `bnbc:2020:p04:chapter:4:clause:4.2.3.11`
+- [The hose shall be connected to the standpipe within a height not more than 1.5](../records/56/56109c2b78ad83ccc898962d6b5785dbbbe1eb6307d87d3000020b86c78a0e52.json) · `bnbc:2020:p04:chapter:4:clause:4.2.3.10`
+- [The minimum ceiling height of the corridors and passageways used as a means](../records/e8/e8dcca8d6c2192608e272f557563cb06d49afb93e214ffed78c4af9452cfe144.json) · `bnbc:2020:p04:chapter:3:clause:3.7.3`
+- [The minimum clear gap between rows, measured as the clear horizontal distance](../records/3f/3f9a16d9e0e1a5b271fa70a5c09c9c5498f1a69d8ecc34a5965c3d2c9eafe38d.json) · `bnbc:2020:p04:chapter:3:clause:3.8.5`
+- [The minimum pressure for standpipes supplying a 50 mm or larger diameter](../records/2a/2ad1ede8b1ef2ac5553ad26399eab3559965cc72c3278907180d4f594ac497af.json) · `bnbc:2020:p04:chapter:4:clause:4.2.3.3`
+- [The minimum width of level or ramped aisles shall be as specified below:](../records/e1/e1e9100ba7693338acd7ff967fe3c6f4d051f644fb86aa9da9c1b3b54ff57de1.json) · `bnbc:2020:p04:chapter:3:clause:3.8.3`
+- [The minimum width of stepped aisles shall be as specified below:](../records/b8/b854397443bbf6848ce80895bb543e81adfc25a89f31af05267d38cdbbdcd93d.json) · `bnbc:2020:p04:chapter:3:clause:3.8.4`
+- [The need for deflagration vents can be eliminated by the application of](../records/7c/7c88eadc4750eb0387275b9f0b970a14cd0bc1d4ed55aca94f82708c5ab12e46.json) · `bnbc:2020:p04:appendix:B:clause:B.3.6`
+- [The pipe schedule sizing to supply different number of sprinklers for their](../records/8b/8b4467bc877ebc743d09151129d176b4f0395875883c294da25400faa50937b6.json) · `bnbc:2020:p04:chapter:4:clause:4.2.10.2`
+- [The required width of corridors and passageways shall be calculated on the basis](../records/74/74e90707ee85d9f0d03e3faa2b094de15390f2b33f95d779ad57184b5b4cb1c3.json) · `bnbc:2020:p04:chapter:3:clause:3.7.2`
+- [The rise and tread dimensions in a stairway shall be identical and the headroom](../records/bc/bc3d1eca7e61099a4792463e19379e843f13ae2e8e062a82ac325922d0a57b1b.json) · `bnbc:2020:p04:chapter:3:clause:3.10.3`
+- [The spacing of vents shall be such that the horizontal distance from any point on](../records/cc/cc5918fe25d14317744f45b999072fbe97f0d8879ff8f16450a77128b25b0ef0.json) · `bnbc:2020:p04:appendix:B:clause:B.2.8`
+- [The sprinkler system shall be provided with adequate drainage arrangement.](../records/d4/d4f6b4d853c433bacf1f6c5ec5351a238a8d5e1cd60e4b8d366758d9f3756c68.json) · `bnbc:2020:p04:chapter:4:clause:4.2.11.3`
+- [The sprinkler system shall be provided with adequate support or made flexible](../records/21/21d62c92fb573f64e592c40c9a9c5f0ffc5d419241c6b63ffe05537062f3aa95.json) · `bnbc:2020:p04:chapter:4:clause:4.2.10.5`
+- [The standpipe riser shall be supported at the top and at the lowest level. The](../records/00/00b7aec73bbf89d17a46ab87cb4c30c6321f2319d010fa16d9c4613179d4cf14.json) · `bnbc:2020:p04:chapter:4:clause:4.2.3.13`
+- [The standpipe shall be located such as intermediate stair landing, vestibules or](../records/b4/b4ec1ce2541a92974e4274f1239e840837e797155fa14632e163f00497f22d36.json) · `bnbc:2020:p04:chapter:4:clause:4.2.3.9`
+- [The system shall be provided with adequate drainage piping to discharge under](../records/79/79fbae1e1ea0a7d5405fde551c0c1dbdae1542a17e148897a9022a434a9666ad.json) · `bnbc:2020:p04:chapter:4:clause:4.2.3.16`
+- [The total vent area per curtained area shall be sized to meet the design objectives](../records/1a/1a5e3f94929ef3e01d7b45005d83a0e443cb6ca5f3ab29cce432770ea0017c74.json) · `bnbc:2020:p04:appendix:B:clause:B.2.9`
+- [The vent area shall be distributed as symmetrically and as evenly as possible.](../records/bb/bb5907ddb5c84679e6f320bd9456d799a63fad600e801c2008fd983d7c3cdd62.json) · `bnbc:2020:p04:appendix:B:clause:B.3.5`
+- [The vent closure shall be designed to function as rapid as is practical. The mass](../records/71/71619eab39dd747fc1a4019a4fc60102de25ea6d4cafac131665aa02bf57cd64.json) · `bnbc:2020:p04:appendix:B:clause:B.3.7`
+- [The vestibule shall have adequate natural ventilation. Each vestibule shall have a](../records/1a/1a1647ed88fdfba3c4ecae8e2d0783b00d4b14f08f3cf8bbb36d3f00700bb0bb.json) · `bnbc:2020:p04:chapter:3:clause:3.13.6`
+- [The width of a door shall not be less than 1 m and the height shall be not less](../records/ac/ac47476822af823f44a5a4617673fbc1394d7b6c60969ed5b9d3df6b5c65e32d.json) · `bnbc:2020:p04:chapter:3:clause:3.9.3`
+- [There shall be no variation in excess of 5 mm in depth of adjacent treads or in](../records/0c/0cc9bb7f307025f0ada87b1c3ed2ddd776a41017f0af924acd890dd8700ea6f1.json) · `bnbc:2020:p04:chapter:3:clause:3.10.6`
+- [There shall be Siamese connection to the sprinkler system located outside the](../records/72/72062744e569cffe0b7820a78fcb26fbba7ad3843c85ba53923438f5453fb377.json) · `bnbc:2020:p04:chapter:4:clause:4.2.11.1`
+- [This Appendix covers venting requirements in industrial buildings.](../records/1e/1e6db773e224dc6640c8dfb6ad568e374307d559e1ff3210d9645be5ec01f7d9.json) · `bnbc:2020:p04:appendix:B:clause:B.1.1`
+- [This Appendix shall not apply to ventilation designed for personnel comfort,](../records/1b/1b061f165ec1cd0dbb888611786d2f862eab734eb4d67c9ff2388ceaeacaf928.json) · `bnbc:2020:p04:appendix:B:clause:B.1.2`
+- [To achieve full efficiency in vents total area of all vents must be more than the](../records/a3/a32fb7af7a2e26de8dac59ebb7a644724df711b001709f3012bacdc0f16e5455.json) · `bnbc:2020:p04:appendix:B:clause:B.2.5`
+- [Travel Path](../records/05/05e51bfc860d47aa0fd57d69299925bba2ea257d50a7a5fa53f1081f2ffef9b8.json) · `bnbc:2020:p04:chapter:3:clause:3.15`
+- [Travel path shall be measured along the center line of a natural and unobstructed](../records/f8/f80cfe6c23afa1a4e9649b0696f767e54e1105cc00d98fad932e5887b5a90d9c.json) · `bnbc:2020:p04:chapter:3:clause:3.15.1`
+- [Unit width shall be 560 mm and fraction of unit width less than 280 mm shall](../records/24/246a42da4b794b8501f0f99ead1cd8d338893290c0a18d1f3b38f1e739570b5d.json) · `bnbc:2020:p04:chapter:3:clause:3.15.3`
+- [Unobstructed vent opening is the most effective pressure release vent structures.](../records/c6/c61072240791de92b70c2ff5150f8d3e57ca0de499cdab33496d54b46ef6737f.json) · `bnbc:2020:p04:appendix:B:clause:B.3.11`
+- [Utilities (Occupancy L) and Exempted Quantities of Hazardous](../records/b1/b1b570cea17f8bc1d91a3ef8d8014311a5d102d115c1a18cf181208a5d310f19.json) · `bnbc:2020:p04:chapter:2:clause:2.12`
+- [Vaporizing liquid installation](../records/18/18d7c98b58d993d6d9870ecfd805c6ed9debb95b32c3923ccc0a878e530655d2.json) · `bnbc:2020:p04:chapter:4:clause:4.3.1.3`
+- [Vent spacing shall be designed considering the fact that higher number of](../records/75/75cf02270dfa783d794c0510cafee79f7b383a85376e11f330027ab9d582c991.json) · `bnbc:2020:p04:appendix:B:clause:B.2.22`
+- [Vent system designs shall be computed by calculating the vent area required to](../records/b1/b124f982449bf93c8fbce755b87d1f1b9143ab3a8c524df1bd8eadc32598e181.json) · `bnbc:2020:p04:appendix:B:clause:B.2.2`

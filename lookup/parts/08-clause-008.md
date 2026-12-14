@@ -1,0 +1,36 @@
+- [1.3.14(k) · L T Main Incoming Cable and Service Connection 1.3.14(k)](../records/7e/7ee717f3a783e4b9c2844dd7fed9fe219f3c9aa236a457232ade4766830026ab.json) · PDF 71
+- [1.3.15 · Design for Electrical Wiring](../records/22/22f8274194a42f06db38d4f725013329b97bd52f91384e018ff38eb2273445b0.json) · PDF 71
+- [1.3.15.1 · Design for electrical wiring in bedrooms and drawing rooms](../records/94/942524f289a150da553b3d21e8017267347052949274791d11df6e3e4ce853f2.json) · PDF 71
+- [1.3.15.2 · Design for electrical wiring in a kitchen.](../records/d9/d93e18f8d3c655cc359455991cbba7f14f3cc149f5c455405d3c8a976b359b09.json) · PDF 72
+- [1.3.15.3 · Switches for toilets and bath rooms](../records/a2/a27d6a4795deff90374903ef27826d33c418f096fa949f8e6350d76c381d0374.json) · PDF 72
+- [1.3.15.4 · Design for electrical wiring in office rooms](../records/1b/1be68163cbf8f273d7dd8aaeec08618b480f5f9c07d9eec07f3619792b0ea4b2.json) · PDF 72
+- [1.3.16 · Temporary Electrical Connection for a Building Construction Site](../records/60/6009b4a28fb3b3c66225b2977a0921858de94f108d36ea170cbaced217878fa3.json) · PDF 73
+- [1.3.17 · Temporary Electrical Connection for an Outdoor Concert](../records/87/8701171122be81980c3e74de192566f7068661a4d7cd1276940670b17e5e0e45.json) · PDF 73
+- [1.3.18 · 11 kV/ 0.4 kV Electrical Substation in a Building](../records/59/59679f0c5cfb4ae4e74ce622647da8fc8093bc71a7f683e4dd5759a3361f02a2.json) · PDF 73
+- [1.3.18.1 · General](../records/e2/e215bfcdc6437a542b044ba3811a4997a0b0145f2e0fb6451b0068bb2ed811f7.json) · PDF 73
+- [1.3.18.2 · Location of an electrical substation](../records/85/855de3f3e28112da400c88d1214c7b1e7529c9b903e5a151c416c03eeb81912b.json) · PDF 73
+- [1.3.18.2(i) · Location of an electrical substation 1.3.18.2(i)](../records/d2/d21fbb6940c6cea2371cc1bcbb269508e72a464bfe202c0329574c02a444bd88.json) · PDF 74
+- [1.3.18.2(ii) · Location of an electrical substation 1.3.18.2(ii)](../records/78/78501eb68e4c2790e69c63a306cf6915160512e5bcdb8de46c3b11678e64d49a.json) · PDF 74
+- [1.3.18.2(iii) · Location of an electrical substation 1.3.18.2(iii)](../records/c2/c2a61b509519bf41916d7a0b2341704264dd9650a8e5f530664c5c2215c29f13.json) · PDF 74
+- [1.3.18.3 · Height, area, floor level and other requirements of a substation room](../records/32/323cb9fb534b89b4ebd63754e7eb652b9710cc8d1bc9f0e8824ec87848bbb9eb.json) · PDF 74
+- [1.3.18.3(a) · Height, area, floor level and other requirements of a substation room 1.3.18.3(a](../records/f4/f441c01ced4716833b2f90e34581f2590882d63dc2f5bfd355eeae2eabbfbefd.json) · PDF 74
+- [1.3.18.3(b) · Height, area, floor level and other requirements of a substation room 1.3.18.3(b](../records/35/356b8d79f4b286589d00de0a1718dc890024058ed472f570982decbc8df5104a.json) · PDF 74
+- [1.3.18.3(b)(i) · Height, area, floor level and other requirements of a substation room 1.3.18.3(b](../records/d1/d1a5c3d828e0487ffba3b05d95c46b0489a7f305a868fe0056f03d5df2c251fd.json) · PDF 74
+- [1.3.18.3(b)(ii) · Height, area, floor level and other requirements of a substation room 1.3.18.3(b](../records/38/3895f5c6fb3432a0fcb4a7ad44776aa954b5bcda5e8fb7883657d8026eb1ab28.json) · PDF 74
+- [1.3.18.3(b)(iii) · Height, area, floor level and other requirements of a substation room 1.3.18.3(b](../records/0d/0de21e53052d98af7b94cbdaed7ebadfea9edf3741b27e104edef9b28f4004a7.json) · PDF 74
+- [1.3.18.3(b)(iv) · Height, area, floor level and other requirements of a substation room 1.3.18.3(b](../records/2a/2ad61da3b2c435bfdb6232dae63f99a83fee55aee24314e0f9dbd4d6c3705ce7.json) · PDF 74
+- [1.3.18.3(c) · Height, area, floor level and other requirements of a substation room 1.3.18.3(c](../records/b0/b06fbb17482f3d525abb7e887e6bb361b2e7ad6d90323081c04c4384b249fe00.json) · PDF 75
+- [1.3.18.4 · 11kV/0.4kV Distribution transformer for the substation of a building](../records/80/80bf816e86088b07ec2286e29e82b3653f0fd01f882efdc2a57527914eb4569d.json) · PDF 76
+- [1.3.18.5 · Type of connection between a substation transformer and its LT panel](../records/1b/1b0eb6282cbb5533e7b56a11a067ca5ca49092b1bf1bfb5447781537471ec8d4.json) · PDF 76
+- [1.3.18.6 · Ventilation of a substation](../records/b8/b8bc6b5b682dc5ade66ba23b36d961fcc344604bd32474da71360e709e88f675.json) · PDF 76
+- [1.3.18.7 · Layout of a substation](../records/c7/c72f92ebcbeb118e1ed48036bd8c3ef2ba15578515707071674b5fda56e6b766.json) · PDF 77
+- [1.3.18.7(a) · Layout of a substation 1.3.18.7(a)](../records/08/085f190892b4e513b8669aa436ac9f178ee28ce9cd10e396d8f43d19d2fdc924.json) · PDF 77
+- [1.3.18.7(b) · Layout of a substation 1.3.18.7(b)](../records/b3/b320c585e534e999104bbe17ea0e1145af94b85bcf2697e4aedf3662a9dc99e1.json) · PDF 77
+- [1.3.18.7(c) · Layout of a substation 1.3.18.7(c)](../records/4a/4a9d9b38438b82e0144bb44b9da16176445ffec80a646dc399d2946ec3fc32f2.json) · PDF 77
+- [1.3.18.7(d) · Layout of a substation 1.3.18.7(d)](../records/50/50ca6438d2c8a98beabad02cb23408987fd0ab78347601b94b05786baff59ca9.json) · PDF 77
+- [1.3.18.7(e) · Layout of a substation 1.3.18.7(e)](../records/ab/abaeab06ba0d17fb1cf70841d3fdf22027bec500b96e39a849ba5ee10021504e.json) · PDF 77
+- [1.3.18.7(f) · Layout of a substation 1.3.18.7(f)](../records/c1/c1cf7726f0967d7ce4c38b2a935ec77979657a081635e61f91c6ebc3b2ff37d2.json) · PDF 77
+- [1.3.18.7(g) · Layout of a substation 1.3.18.7(g)](../records/f0/f00415f38d0b158b34a7346ab61a024da58570d5da9a07120c13b63a0a69fa9f.json) · PDF 77
+- [1.3.18.7(h) · Layout of a substation 1.3.18.7(h)](../records/f9/f944c848d1d2c561354de209b4d37f69a6cd93f3fd51a4151dc2c5364d2f0822.json) · PDF 77
+- [1.3.18.7(i) · Layout of a substation 1.3.18.7(i)](../records/ac/ac5e6b1b47dd4bf3a47259467f6c291c27250c1c53672f5baf6d345563df9c12.json) · PDF 77
+- [1.3.19 · Standby Power Supply](../records/78/785009bb7cc288e67d006f1807547f3ae8e7d55a4e0c76ad752acf26f30d6a90.json) · PDF 77

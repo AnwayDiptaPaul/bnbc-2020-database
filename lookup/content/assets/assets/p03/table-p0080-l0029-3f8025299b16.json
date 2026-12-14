@@ -1,0 +1,1105 @@
+{
+  "bbox": [
+    125.9999,
+    490.9015,
+    486.03477,
+    500.8615
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "explicit_hash_bound_source_page_bundle_unreviewed",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "scoped_source_repair_pending_independent_review",
+  "grid_alternatives": [
+    {
+      "bbox": [
+        186.0,
+        521.76,
+        413.4,
+        647.28
+      ],
+      "cell_bboxes": [
+        [
+          [
+            185.99999999999997,
+            521.76,
+            249.0,
+            556.8
+          ],
+          null,
+          null
+        ],
+        [
+          null,
+          [
+            249.0,
+            539.28,
+            328.91999999999996,
+            556.8
+          ],
+          [
+            328.91999999999996,
+            539.28,
+            413.4,
+            556.8
+          ]
+        ],
+        [
+          [
+            185.99999999999997,
+            556.8,
+            249.0,
+            647.28
+          ],
+          [
+            249.0,
+            556.8,
+            328.91999999999996,
+            647.28
+          ],
+          [
+            328.91999999999996,
+            556.8,
+            413.4,
+            647.28
+          ]
+        ]
+      ],
+      "method": "pdfplumber_line_grid",
+      "numeric_use": "prohibited",
+      "review_status": "unreviewed",
+      "rows": [
+        [
+          "Class/State",
+          null,
+          null
+        ],
+        [
+          null,
+          "Single Storage",
+          "Closed Systems"
+        ],
+        [
+          "Not applicable\nNot applicable\nNot applicable",
+          "2270 kg or 1892\nliters or 23 m3 NTP\n4.54 kg or 0.57 m3\nNTP\n227 kg or 23 m3\nNTP",
+          "227kg or 1892\nliters or 23 m3 NTP\n4.54 kg or 0.57 m3\nNTP\n227 kg"
+        ]
+      ]
+    }
+  ],
+  "headers": null,
+  "kind": "table",
+  "line": 29,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:table:3.2.5(b):at:pdf-0080-line-0029-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.2.5(b)",
+  "official_reference_id": "bnbc:2020:p03:table:3.2.5(b)",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": "b",
+  "part": 3,
+  "pdf_page": 80,
+  "raw_line_sha256": "db2b66e6973617def184cb27fca1fd7823607144d60d3444a6719f47cd1695a3",
+  "raw_page": "raw/part-03/page-0080.json",
+  "raw_page_sha256": "a0f18343eb00c6d40d1f17dfb523a99ba85c53cc86852b99f7f1a45a9d7cce1f",
+  "raw_text": "Table 3.2.5(b): Exempted Amounts of Hazardous Materials in Terms Health",
+  "repair_evidence": {
+    "first_reader": "Codex",
+    "independent_review": null,
+    "manifest_entry_sha256": "9a9dc75b3faa7ea189debe826eca25283b9a67ac8733caef62238678dc79299b",
+    "method": "source_visual_transcription_or_crop_selection",
+    "source_visual_evidence": {
+      "path": "reports/relation-review-v1/part03-page0080.png",
+      "sha256": "521bf4136cb45103849915d32d8d7306fefcf280aeb3d894c9c5e255910c89fa"
+    }
+  },
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/table-p0080-l0029-3f8025299b16.png",
+    "pdf_page": 80,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "d33f6178122a8464f825a26e42382a9a7678ca3ed302bf7f0198e5f93dac795a",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    0,
+    0,
+    612,
+    792
+  ],
+  "source_segments": [
+    {
+      "pdf_page": 80,
+      "raw_page": "raw/part-03/page-0080.json",
+      "raw_page_sha256": "a0f18343eb00c6d40d1f17dfb523a99ba85c53cc86852b99f7f1a45a9d7cce1f",
+      "scope": "full source page retaining all table continuation rows, units, notes and adjacent applicability context; engineering review pending",
+      "source_crop": {
+        "path": "assets/p03/table-p0080-l0029-3f8025299b16-segment-01.png",
+        "pdf_page": 80,
+        "pixel_bbox": [
+          0,
+          0,
+          1836,
+          2376
+        ],
+        "pixels": [
+          1836,
+          2376
+        ],
+        "renderer": "pypdfium2",
+        "renderer_version": "5.13.0",
+        "scale": 3,
+        "sha256": "d33f6178122a8464f825a26e42382a9a7678ca3ed302bf7f0198e5f93dac795a",
+        "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+        "status": "rendered_source_unreviewed"
+      },
+      "source_region_bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "source_visual_evidence": {
+        "path": "reports/relation-review-v1/part03-page0080.png",
+        "sha256": "521bf4136cb45103849915d32d8d7306fefcf280aeb3d894c9c5e255910c89fa"
+      }
+    }
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:chapter:2:clause:2.14.3.4"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.9999,
+        490.9015,
+        150.33777,
+        500.8615
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        156.60425,
+        490.9015,
+        192.31388,
+        500.8615
+      ],
+      "text": "3.2.5(b):"
+    },
+    {
+      "bbox": [
+        198.6037,
+        490.9015,
+        241.81203,
+        500.8615
+      ],
+      "text": "Exempted"
+    },
+    {
+      "bbox": [
+        248.28511,
+        490.9015,
+        287.07151,
+        500.8615
+      ],
+      "text": "Amounts"
+    },
+    {
+      "bbox": [
+        293.40465,
+        490.9015,
+        301.75523,
+        500.8615
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        308.04516,
+        490.9015,
+        354.75337,
+        500.8615
+      ],
+      "text": "Hazardous"
+    },
+    {
+      "bbox": [
+        360.96665,
+        490.9015,
+        402.28519,
+        500.8615
+      ],
+      "text": "Materials"
+    },
+    {
+      "bbox": [
+        408.49836,
+        490.9015,
+        416.78922,
+        500.8615
+      ],
+      "text": "in"
+    },
+    {
+      "bbox": [
+        423.14232,
+        490.9015,
+        450.77015,
+        500.8615
+      ],
+      "text": "Terms"
+    },
+    {
+      "bbox": [
+        457.10339,
+        490.9015,
+        486.03477,
+        500.8615
+      ],
+      "text": "Health"
+    },
+    {
+      "bbox": [
+        125.9999,
+        504.8215,
+        158.28791,
+        514.7815
+      ],
+      "text": "Hazard"
+    },
+    {
+      "bbox": [
+        160.80082,
+        504.8215,
+        169.09168,
+        514.7815
+      ],
+      "text": "in"
+    },
+    {
+      "bbox": [
+        171.6046,
+        504.8215,
+        176.57513,
+        514.7815
+      ],
+      "text": "a"
+    },
+    {
+      "bbox": [
+        179.1648,
+        504.8215,
+        212.52757,
+        514.7815
+      ],
+      "text": "Control"
+    },
+    {
+      "bbox": [
+        215.04758,
+        504.8215,
+        236.09861,
+        514.7815
+      ],
+      "text": "Area"
+    },
+    {
+      "bbox": [
+        316.32559,
+        526.5415,
+        360.72752,
+        536.5015
+      ],
+      "text": "Maximum"
+    },
+    {
+      "bbox": [
+        363.24691,
+        526.5415,
+        407.68402,
+        536.5015
+      ],
+      "text": "Quantities"
+    },
+    {
+      "bbox": [
+        410.17707,
+        526.5415,
+        418.46793,
+        536.5015
+      ],
+      "text": "in"
+    },
+    {
+      "bbox": [
+        137.4002,
+        535.3015,
+        174.72831,
+        545.2615
+      ],
+      "text": "Material"
+    },
+    {
+      "bbox": [
+        193.80529,
+        535.3015,
+        240.94736,
+        545.2615
+      ],
+      "text": "Class/State"
+    },
+    {
+      "bbox": [
+        258.1199,
+        544.0615,
+        284.14148,
+        554.0215
+      ],
+      "text": "Single"
+    },
+    {
+      "bbox": [
+        286.68784,
+        544.0615,
+        319.54103,
+        554.0215
+      ],
+      "text": "Storage"
+    },
+    {
+      "bbox": [
+        338.16786,
+        544.0615,
+        366.97935,
+        554.0215
+      ],
+      "text": "Closed"
+    },
+    {
+      "bbox": [
+        369.49227,
+        544.0615,
+        403.83873,
+        554.0215
+      ],
+      "text": "Systems"
+    },
+    {
+      "bbox": [
+        419.05216,
+        544.0615,
+        442.33988,
+        554.0215
+      ],
+      "text": "Open"
+    },
+    {
+      "bbox": [
+        444.85289,
+        544.0615,
+        479.19935,
+        554.0215
+      ],
+      "text": "Systems"
+    },
+    {
+      "bbox": [
+        137.7599,
+        562.3351,
+        173.30933,
+        571.3351
+      ],
+      "text": "Corrosive"
+    },
+    {
+      "bbox": [
+        190.67727,
+        562.3351,
+        204.22029,
+        571.3351
+      ],
+      "text": "Not"
+    },
+    {
+      "bbox": [
+        206.5232,
+        562.3351,
+        243.51267,
+        571.3351
+      ],
+      "text": "applicable"
+    },
+    {
+      "bbox": [
+        259.20372,
+        562.4551,
+        277.25562,
+        571.4551
+      ],
+      "text": "2270"
+    },
+    {
+      "bbox": [
+        279.60444,
+        562.4551,
+        288.53604,
+        571.4551
+      ],
+      "text": "kg"
+    },
+    {
+      "bbox": [
+        290.7648,
+        562.4551,
+        298.31622,
+        571.4551
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        300.48509,
+        562.4551,
+        318.53696,
+        571.4551
+      ],
+      "text": "1892"
+    },
+    {
+      "bbox": [
+        344.76083,
+        562.4551,
+        367.37285,
+        571.4551
+      ],
+      "text": "227kg"
+    },
+    {
+      "bbox": [
+        369.6017,
+        562.4551,
+        377.15312,
+        571.4551
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        379.32199,
+        562.4551,
+        397.37382,
+        571.4551
+      ],
+      "text": "1892"
+    },
+    {
+      "bbox": [
+        415.08035,
+        562.3351,
+        437.69236,
+        571.3351
+      ],
+      "text": "454kg"
+    },
+    {
+      "bbox": [
+        439.92122,
+        562.3351,
+        447.47264,
+        571.3351
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        449.64151,
+        562.3351,
+        463.13322,
+        571.3351
+      ],
+      "text": "379"
+    },
+    {
+      "bbox": [
+        465.48194,
+        562.3351,
+        483.37677,
+        571.3351
+      ],
+      "text": "liters"
+    },
+    {
+      "bbox": [
+        253.56345,
+        575.4151,
+        271.57835,
+        584.4151
+      ],
+      "text": "liters"
+    },
+    {
+      "bbox": [
+        273.84414,
+        575.4151,
+        281.39556,
+        584.4151
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        283.56444,
+        575.4151,
+        292.616,
+        584.4151
+      ],
+      "text": "23"
+    },
+    {
+      "bbox": [
+        294.96483,
+        574.7701,
+        304.7939,
+        584.4151
+      ],
+      "text": "m3"
+    },
+    {
+      "bbox": [
+        307.07557,
+        575.4151,
+        323.95593,
+        584.4151
+      ],
+      "text": "NTP"
+    },
+    {
+      "bbox": [
+        335.76096,
+        575.4151,
+        353.77586,
+        584.4151
+      ],
+      "text": "liters"
+    },
+    {
+      "bbox": [
+        356.04165,
+        575.4151,
+        363.59307,
+        584.4151
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        365.76194,
+        575.4151,
+        374.81351,
+        584.4151
+      ],
+      "text": "23"
+    },
+    {
+      "bbox": [
+        377.16234,
+        574.7701,
+        386.9938,
+        584.4151
+      ],
+      "text": "m3"
+    },
+    {
+      "bbox": [
+        389.27547,
+        575.4151,
+        406.15583,
+        584.4151
+      ],
+      "text": "NTP"
+    },
+    {
+      "bbox": [
+        132.8399,
+        592.3351,
+        157.85208,
+        601.3351
+      ],
+      "text": "Highly"
+    },
+    {
+      "bbox": [
+        159.96077,
+        592.3351,
+        177.98964,
+        601.3351
+      ],
+      "text": "toxic"
+    },
+    {
+      "bbox": [
+        190.67739,
+        592.3351,
+        204.2204,
+        601.3351
+      ],
+      "text": "Not"
+    },
+    {
+      "bbox": [
+        206.52331,
+        592.3351,
+        243.51279,
+        601.3351
+      ],
+      "text": "applicable"
+    },
+    {
+      "bbox": [
+        255.36366,
+        592.4551,
+        271.13547,
+        601.4551
+      ],
+      "text": "4.54"
+    },
+    {
+      "bbox": [
+        273.48429,
+        592.4551,
+        282.41589,
+        601.4551
+      ],
+      "text": "kg"
+    },
+    {
+      "bbox": [
+        284.64465,
+        592.4551,
+        292.19607,
+        601.4551
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        294.48491,
+        592.4551,
+        310.13671,
+        601.4551
+      ],
+      "text": "0.57"
+    },
+    {
+      "bbox": [
+        312.48544,
+        591.8101,
+        322.3139,
+        601.4551
+      ],
+      "text": "m3"
+    },
+    {
+      "bbox": [
+        337.56193,
+        592.4551,
+        353.33373,
+        601.4551
+      ],
+      "text": "4.54"
+    },
+    {
+      "bbox": [
+        355.68255,
+        592.4551,
+        364.61415,
+        601.4551
+      ],
+      "text": "kg"
+    },
+    {
+      "bbox": [
+        366.84291,
+        592.4551,
+        374.39433,
+        601.4551
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        376.68317,
+        592.4551,
+        392.33498,
+        601.4551
+      ],
+      "text": "0.57"
+    },
+    {
+      "bbox": [
+        394.6837,
+        591.8101,
+        404.5138,
+        601.4551
+      ],
+      "text": "m3"
+    },
+    {
+      "bbox": [
+        433.44288,
+        592.3351,
+        453.77481,
+        601.3351
+      ],
+      "text": "1.362"
+    },
+    {
+      "bbox": [
+        456.12364,
+        592.3351,
+        465.05523,
+        601.3351
+      ],
+      "text": "kg"
+    },
+    {
+      "bbox": [
+        280.3159,
+        605.4151,
+        297.19627,
+        614.4151
+      ],
+      "text": "NTP"
+    },
+    {
+      "bbox": [
+        362.5159,
+        605.4151,
+        379.39627,
+        614.4151
+      ],
+      "text": "NTP"
+    },
+    {
+      "bbox": [
+        144.9599,
+        622.3351,
+        165.86889,
+        631.3351
+      ],
+      "text": "Toxic"
+    },
+    {
+      "bbox": [
+        190.67707,
+        622.3351,
+        204.22019,
+        631.3351
+      ],
+      "text": "Not"
+    },
+    {
+      "bbox": [
+        206.5231,
+        622.3351,
+        243.51259,
+        631.3351
+      ],
+      "text": "applicable"
+    },
+    {
+      "bbox": [
+        259.92405,
+        622.4551,
+        273.5358,
+        631.4551
+      ],
+      "text": "227"
+    },
+    {
+      "bbox": [
+        275.76456,
+        622.4551,
+        284.69616,
+        631.4551
+      ],
+      "text": "kg"
+    },
+    {
+      "bbox": [
+        286.92492,
+        622.4551,
+        294.47644,
+        631.4551
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        296.76529,
+        622.4551,
+        305.69689,
+        631.4551
+      ],
+      "text": "23"
+    },
+    {
+      "bbox": [
+        308.04561,
+        621.8101,
+        317.8739,
+        631.4551
+      ],
+      "text": "m3"
+    },
+    {
+      "bbox": [
+        358.801,
+        622.3351,
+        372.41275,
+        631.3351
+      ],
+      "text": "227"
+    },
+    {
+      "bbox": [
+        374.64151,
+        622.3351,
+        383.57311,
+        631.3351
+      ],
+      "text": "kg"
+    },
+    {
+      "bbox": [
+        433.44391,
+        622.3351,
+        453.77591,
+        631.3351
+      ],
+      "text": "56.75"
+    },
+    {
+      "bbox": [
+        456.12464,
+        622.3351,
+        465.05624,
+        631.3351
+      ],
+      "text": "kg"
+    },
+    {
+      "bbox": [
+        280.43418,
+        635.4151,
+        297.31452,
+        644.4151
+      ],
+      "text": "NTP"
+    }
+  ],
+  "text_offset": 0,
+  "transcription": {
+    "blank_cell_policy": "null means a visibly blank cell or an explicitly covered merged cell; zero, Not applicable, Not limited, N.P and N.L retain their distinct printed meanings",
+    "caption": "Table 3.2.5(b): Exempted Amounts of Hazardous Materials in Terms Health Hazard in a Control Area",
+    "conditions_status": "source-read transcription; independent cell/symbol/applicability review pending; numerical use prohibited",
+    "footnote_links": [],
+    "header_caption_legend_bindings": [
+      {
+        "lines": [
+          {
+            "line": 29,
+            "sha256": "db2b66e6973617def184cb27fca1fd7823607144d60d3444a6719f47cd1695a3"
+          },
+          {
+            "line": 30,
+            "sha256": "5e472bb70d4f95c5d4e657634c35b4dcb58113cc43d688e2da8dd4f2b7ff78b9"
+          },
+          {
+            "line": 31,
+            "sha256": "58dce4fc3516935b445e0ab7b81c0ea3d3d657408516be153ddcb0ca3c59be0d"
+          },
+          {
+            "line": 32,
+            "sha256": "1af45be0097f143a0c4e3aa172db417252cb8e312768ec231053020df5dadb48"
+          },
+          {
+            "line": 33,
+            "sha256": "b49100b7d7349677805ee538909df90a1cb90875833bd2e4d8faf5ac465bda20"
+          }
+        ],
+        "pdf_page": 80,
+        "raw_page": "raw/part-03/page-0080.json",
+        "raw_page_sha256": "a0f18343eb00c6d40d1f17dfb523a99ba85c53cc86852b99f7f1a45a9d7cce1f",
+        "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187"
+      }
+    ],
+    "header_merges": [
+      {
+        "column": 0,
+        "column_span": 1,
+        "row": 0,
+        "row_span": 2
+      },
+      {
+        "column": 1,
+        "column_span": 1,
+        "row": 0,
+        "row_span": 2
+      },
+      {
+        "column": 2,
+        "column_span": 3,
+        "row": 0,
+        "row_span": 1
+      }
+    ],
+    "header_rows": [
+      [
+        "Material",
+        "Class/State",
+        "Maximum Quantities in",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "Single Storage",
+        "Closed Systems",
+        "Open Systems"
+      ]
+    ],
+    "headers": [
+      "Material",
+      "Class/State",
+      "Maximum Quantities in / Single Storage",
+      "Maximum Quantities in / Closed Systems",
+      "Maximum Quantities in / Open Systems"
+    ],
+    "merged_cells": [],
+    "note_records": [],
+    "notes": [],
+    "row_metadata": [
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 34,
+              "sha256": "338771ac451db2fca5c363dfdbc7b7763bfb250bdbab29596f740faa6250b177"
+            },
+            {
+              "line": 35,
+              "sha256": "bf1881d16c163898389e714b60bf1c08036621358dcb4fd6476db1ba1e2ef26d"
+            }
+          ],
+          "pdf_page": 80,
+          "raw_page": "raw/part-03/page-0080.json",
+          "raw_page_sha256": "a0f18343eb00c6d40d1f17dfb523a99ba85c53cc86852b99f7f1a45a9d7cce1f",
+          "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r001"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 36,
+              "sha256": "9803d4c73e0d75c1775620fa09080f48579be9169987703aaeb5b725f8ce7d0e"
+            },
+            {
+              "line": 37,
+              "sha256": "da9b60a640606d6f8b9d1994c54622097954e42456aa9df111577f9c71bfa91b"
+            }
+          ],
+          "pdf_page": 80,
+          "raw_page": "raw/part-03/page-0080.json",
+          "raw_page_sha256": "a0f18343eb00c6d40d1f17dfb523a99ba85c53cc86852b99f7f1a45a9d7cce1f",
+          "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r002"
+      },
+      {
+        "binding": {
+          "lines": [
+            {
+              "line": 38,
+              "sha256": "e7bc5ff78e2767fe8b1483d3f1d1fb53e9fae5bd68907ebfaecf16ce1a51b1d2"
+            },
+            {
+              "line": 39,
+              "sha256": "0a88a0706ea90eee5f75cccbca0e61aef91f4bc55904ae6b16133def6e9f2a60"
+            }
+          ],
+          "pdf_page": 80,
+          "raw_page": "raw/part-03/page-0080.json",
+          "raw_page_sha256": "a0f18343eb00c6d40d1f17dfb523a99ba85c53cc86852b99f7f1a45a9d7cce1f",
+          "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187"
+        },
+        "parent_row_id": null,
+        "role": "data",
+        "row_id": "r003"
+      }
+    ],
+    "rows": [
+      [
+        "Corrosive",
+        "Not applicable",
+        "2270 kg or 1892 liters or 23 m³ NTP",
+        "227kg or 1892 liters or 23 m³ NTP",
+        "454kg or 379 liters"
+      ],
+      [
+        "Highly toxic",
+        "Not applicable",
+        "4.54 kg or 0.57 m³ NTP",
+        "4.54 kg or 0.57 m³ NTP",
+        "1.362 kg"
+      ],
+      [
+        "Toxic",
+        "Not applicable",
+        "227 kg or 23 m³ NTP",
+        "227 kg",
+        "56.75 kg"
+      ]
+    ],
+    "scope": "All three health-hazard rows and every alternative/qualifier on PDF80; no footnote is printed within this panel.",
+    "source_anomalies": [
+      "Corrosive storage 2270 kg versus closed-system 227kg is printed in source; not silently equalized."
+    ],
+    "source_context_records": [
+      "bnbc:2020:p03:chapter:2:clause:2.14.3.4"
+    ],
+    "units": {
+      "quantity_cells": "printed kg, liters or m³ with NTP qualifiers; no conversion"
+    }
+  },
+  "transcription_status": "visual_transcription_pending_independent_review",
+  "units": null
+}

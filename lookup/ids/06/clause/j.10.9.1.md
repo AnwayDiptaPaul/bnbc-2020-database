@@ -1,0 +1,1 @@
+- [Pile caps shall be designed either by bending theory or by truss analogy.](../../../records/47/47eb07c3a680fd9c52d6e3aee70efda3bf9cc9d3e2246deef1ff7bfbec547901.json) · PDF 1256

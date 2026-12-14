@@ -1,0 +1,1 @@
+- [Orange B 51 · Cattle farm, over 10 head in towns or over 25 in villages](../../../records/ea/ea27c5d0a12925350139ef7fdfc3dfd5c07a2761a6d647dcda64532219f8aaf2.json) · PDF 477

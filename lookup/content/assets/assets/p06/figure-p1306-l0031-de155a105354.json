@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    146.27627,
+    642.69093,
+    464.93459,
+    652.05293
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 23,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 31,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.M.2:at:pdf-1306-line-0031-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.M.2",
+  "official_reference_id": "bnbc:2020:p06:figure:6.M.2",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1306,
+  "raw_line_sha256": "9d375dcb4d4c21a442fea75fab80ff690446b6e0bd141d809060444ae6ffa657",
+  "raw_page": "raw/part-06/page-1306.json",
+  "raw_page_sha256": "589760263f403f5fc2593be53326ed048102c950eb683f0876cb1a23fbb4206e",
+  "raw_text": "Figure 6.M.2 Recommended reinforcement layout details for free standing stair",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1306-l0031-de155a105354.png",
+    "pdf_page": 1306,
+    "pixel_bbox": [
+      438,
+      938,
+      1395,
+      1957
+    ],
+    "pixels": [
+      957,
+      1019
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "8bd7def5312799ac23a088b8dfb4745fe3a5ab0a9e1f273e6439d286d815d183",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    146.27627,
+    312.96,
+    464.93459,
+    652.05293
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:M:clause:M.1.3.3"
+  ],
+  "text_offset": 0
+}

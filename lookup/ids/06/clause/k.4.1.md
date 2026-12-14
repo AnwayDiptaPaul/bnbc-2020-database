@@ -1,0 +1,1 @@
+- [Strength design of anchors shall be based either on computation using design](../../../records/92/92257bb7057071eae16249cb201dba6512f02a61c74770e0164749be3a7105f0.json) · PDF 1267

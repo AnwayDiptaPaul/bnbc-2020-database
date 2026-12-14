@@ -1,0 +1,153 @@
+{
+  "bbox": [
+    203.99984,
+    641.27338,
+    450.05309,
+    651.83338
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 39,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.7.16:at:pdf-0541-line-0039",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.7.16",
+  "official_reference_id": "bnbc:2020:p06:equation:6.7.16",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 541,
+  "raw_line_sha256": "217fa5fd7b834630be0d2723afb83fcb8ba43bd6f28b5dc47732b9d31b3e1fd0",
+  "raw_page": "raw/part-06/page-0541.json",
+  "raw_page_sha256": "6d23aaa47e048ac513bc1a947fea3500c2b1fd220c21b8cff1756a9ab6855724",
+  "raw_text": "M =0.12-1(cid:6)(cid:8) (6.7.16)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99833,
+        546.35338,
+        162.83942,
+        556.91338
+      ],
+      "line": 32,
+      "text": "the bolt."
+    },
+    {
+      "bbox": [
+        125.99833,
+        565.31338,
+        266.50125,
+        575.87338
+      ],
+      "line": 33,
+      "text": "7.3.9.3 Allowable shear force"
+    },
+    {
+      "bbox": [
+        125.99833,
+        584.27338,
+        486.10652,
+        594.83338
+      ],
+      "line": 34,
+      "text": "Allowable loads in shear shall be according to Table 6.7.5 or lesser of the value"
+    },
+    {
+      "bbox": [
+        125.99833,
+        597.35338,
+        297.02156,
+        607.91338
+      ],
+      "line": 35,
+      "text": "obtained from the following formulae:"
+    },
+    {
+      "bbox": [
+        256.67956,
+        618.50938,
+        289.85129,
+        626.06938
+      ],
+      "line": 36,
+      "text": "r (cid:28)/î"
+    },
+    {
+      "bbox": [
+        203.99984,
+        621.95338,
+        450.05292,
+        632.87338
+      ],
+      "line": 37,
+      "text": "M =1070((cid:6)f-1) (6.7.15)"
+    },
+    {
+      "bbox": [
+        197.99927,
+        628.48042,
+        204.91346,
+        639.04042
+      ],
+      "line": 38,
+      "text": ","
+    },
+    {
+      "bbox": [
+        203.99984,
+        641.27338,
+        450.05309,
+        651.83338
+      ],
+      "line": 39,
+      "text": "M =0.12-1(cid:6)(cid:8) (6.7.16)"
+    },
+    {
+      "bbox": [
+        197.99927,
+        647.44042,
+        204.91346,
+        658.00042
+      ],
+      "line": 40,
+      "text": ","
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0541-l0039-a08c3d0b0826.png",
+    "pdf_page": 541,
+    "pixel_bbox": [
+      367,
+      1851,
+      1506,
+      1973
+    ],
+    "pixels": [
+      1139,
+      122
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "0c47d6997df6d2b231287eac7e4835fcfce396cdadf2df2ebd46f19bb4f24d74",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    617.27338,
+    501.84,
+    657.36
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.3.9.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

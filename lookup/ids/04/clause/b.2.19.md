@@ -1,0 +1,1 @@
+- [Vents shall be properly sited, at the highest point in each area to be covered.](../../../records/2e/2e37c1d21e038cb7f78b01d34c0768809f0a0c071f8f7e21f9a96c76f9037ec4.json) · PDF 97

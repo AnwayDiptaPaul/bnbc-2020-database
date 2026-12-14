@@ -1,0 +1,36 @@
+- [1.1 · Scope](../records/2a/2a788f5ea6540f8b174c97ffd3312d736251e3c974cf4433063bb43197132932.json) · PDF 6
+- [1.2 · Terminology](../records/96/9655656bc47d082f233ccabac74e669044be52888150618e688494d6abd7d556.json) · PDF 6
+- [1.3 · Land Use Classification](../records/68/686eaf19204b5d6c1de3165292128ef4d32f7396bb936d06cef314e60e3f148f.json) · PDF 13
+- [1.4 · Occupancy and Construction Classification of Buildings](../records/79/79f3b05a8437b6793bb9694d011434c1edce2e2920102b91b7e7b06b3b2ed75d.json) · PDF 13
+- [1.5 · Requirements of Plots](../records/af/af5d730e5d101711f50ef4ce9cd82a6c046c08e115e7fe16082f58bea35c8682.json) · PDF 15
+- [1.5.1 · General Requirements](../records/b8/b8977dd6f3873a0b292c9223ed5343b723539a3535e38d10ff6a32721cd5ce50.json) · PDF 15
+- [1.5.1.1 · No building shall be constructed on any site which is water logged, or on any](../records/a6/a6e849f9674ccaa0396344d50aaffb7f649b2d2490d9c03b676702d94a3901c4.json) · PDF 15
+- [1.5.1.2 · Provision shall be kept for any space within the plot left vacant after the](../records/23/23b48c57504a6b6c53fccfe8c48944a02b69a4b399b8665f75afb158d5215c4f.json) · PDF 15
+- [1.5.1.3 · Basic minimum sanitary waste and excreta disposal facility shall be created on](../records/1c/1c66d244783a5baf1b90e96f45bf3548d3ecb9b96deffdb321695edf6deec468.json) · PDF 16
+- [1.5.1.4 · Written approval of the Authority or the appropriate drainage and sanitation](../records/5c/5cc694d960837d30d743c64ec9191eaf389a50d355058b81690ada69134b8b26.json) · PDF 16
+- [1.5.2 · Clearance from Overhead Electric Lines](../records/22/22894ae5195e272f5ce8b304de8794e341dc279c6dd012da6982ddb5fe7acf99.json) · PDF 16
+- [1.5.3 · Road Level, Formation Level and Plinth Levels](../records/77/7705ee318263acc630cd892f4ce0fd4b1ee89f7b16ef5ad2c9cd1e148a8669af.json) · PDF 16
+- [1.5.3.1 · Road level shall be lower than the habitable formation level of an area, except](../records/c9/c9e5a50ec313bb2b5c642a0d67fd25ba631d4ecc27bb2d6be76fb1ea06ca813e.json) · PDF 16
+- [1.5.3.2 · The formation level of a plot shall not be lower than the adjacent road levels,](../records/50/5049910feb78919164715e51e286123c479f7af8165c4a283163e33661aa65ef.json) · PDF 16
+- [1.5.3.3 · The plinth level of a building shall be at least 450 mm above the surface level](../records/ae/ae93a0fd7a880ff6959b60ea565a665ec6ab7ccef3078e0b996ce3f2873928c3.json) · PDF 16
+- [1.5.4 · Boundary Wall](../records/73/7382cd445ac8e6b9cf8265f7b1cdb270b49d03a29c53019644e56b506cfa259e.json) · PDF 17
+- [1.5.4.1 · Solid boundary walls of a plot or in between plots shall not be higher than 1.5](../records/af/aff57e281dff38c98cef9cab87c2e9c607e969dea83a79f74325c0cda4583cf9.json) · PDF 17
+- [1.5.4.2 · Construction of a boundary wall shall be capable to resist collapsing as per](../records/38/3882bf454d324cc126f2422fa15f6a798ad9e4d040e7a50ba49d2b8f03b5d70e.json) · PDF 17
+- [1.6 · Plot Sizes](../records/0a/0ad7535b91aa0024e84f125c920daf5c903c758a0731a8c8e0574b3aea74aa9b.json) · PDF 17
+- [1.7 · Means of Access](../records/a9/a9d95e325b4647dd56ad19dea49aafc2ae91818b7fc64b96b533820cf9f85707.json) · PDF 17
+- [1.7.1 · Internal Access Road](../records/c4/c4fa87a842b9bb7a017d289ecbf6282562efc5cb7d3310a152c15ed2d63935be.json) · PDF 18
+- [1.7.1.1 · The width of access roads and drive ways in a plot or an area shall be decided](../records/6d/6d12523522d2f0d0bf74d901e6a218389b9681c49212ffd12884b84aec63df70.json) · PDF 18
+- [1.7.2 · Pedestrian Path or Walkway or Footpath](../records/7f/7fe619a9301542644ae0b94fef16e42ee10cac3d6481bcad52a55e350fd147fe.json) · PDF 18
+- [1.7.2.1 · An uncovered paved pedestrian path that links buildings and the approach road](../records/d3/d3610b944303ee9e52a1387741008ce0504f2563833980bcb324525a08e84f59.json) · PDF 18
+- [1.7.2.2 · The walkways shall not be used for any other purpose than pedestrian](../records/4b/4b4ddd985cf0ff0ce72a2f6a3b048fffb0e69b12c5166f0df4e26904f396b4d4.json) · PDF 18
+- [1.7.2.3 · The minimum width of the pedestrian path shall not be less than the calculated](../records/5f/5f39db23222e7fd3384fc67fc6452d1ddd5f977d5bb8c62e97384d6877e2684d.json) · PDF 18
+- [1.7.2.4 · Pedestrian walkways as accessibility route in public buildings shall comply with](../records/d6/d6fc2564be8453c399ce112aed35cb52526479aa680c2ec3b55b7b782b919829.json) · PDF 19
+- [1.8 · Open Spaces Within a Plot](../records/ba/ba50fd1259a476314663e151d821c3254c7492b55576273a58b843d74ffcc675.json) · PDF 19
+- [1.8.1 · Minimum open space requirements for the sides, rear and frontages of a plot](../records/2d/2dfd4026a1d1106a75b07b2abcab66d7220a67348ed82d6ae46986c0ebc2fc80.json) · PDF 19
+- [1.8.2 · At least 50 percent of the minimum open space in a plot shall remain unpaved](../records/93/939aaf6a72a562ff751c721988c02c0b144866d771503f9f408da60e0ef1254f.json) · PDF 19
+- [1.8.3 · The total open area in a plot on which a building of educational, institutional,](../records/c8/c8fb9fe5452265d063527b7844f78c6b615a3b4f8f6c629216ef49db112473ed.json) · PDF 19
+- [1.8.4 · The total open area in a plot on which a building of any occupancy, except those](../records/80/80118f4d70a9ce4cd0713123de7f9789ae4798af84e50f9bb7c1935cd3ddfade.json) · PDF 19
+- [1.8.5 · For the purpose of Sec 1.8.2, Sec 1.8.3 and Sec 1.8.4, the total open area shall](../records/26/26aae9e575c82e44a4004d869c1bf5d38117a58fa2e6a6e43c18f8f1bc816053.json) · PDF 19
+- [1.8.6 · For approved row type or cluster type housing or site and service schemes, the](../records/a4/a4b718c977d62b44843ce60622731e5b6fcff51a0b0a479cff446a5b479fe41f.json) · PDF 19
+- [1.8.7 · Separation of Buildings in the Same Plot](../records/4c/4cc2f6f55a69c6a8694493539312240be40df0223db309bcd106865902c81baa.json) · PDF 19
+- [1.8.7.1 · More than one building in a plot shall comply with the requirements of means](../records/a5/a532bc1fc037057a9bf0e037fb9686d4f221f404cb6487b22d7a1997829c1cad.json) · PDF 19

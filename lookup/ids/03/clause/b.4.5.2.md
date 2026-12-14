@@ -1,0 +1,1 @@
+- [Exception: For minimum standard transitional housing](../../../records/4b/4b8ab50b7e502d853f0931da48e65a959e7516daa4cb000e071fed1a2096d95e.json) · PDF 179

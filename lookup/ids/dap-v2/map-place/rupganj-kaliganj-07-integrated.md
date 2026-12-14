@@ -1,0 +1,1 @@
+- [Integrated development plan for Rupganj–Kaliganj subregion 07](../../../records/7f/7f9f71db7d5c5648c42136ca2114c10fed9e7c15431da837d220bde6c1120565.json) · PDF 352

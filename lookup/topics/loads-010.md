@@ -1,0 +1,42 @@
+# loads
+
+- [Access floor systems](../records/80/805142c6473a82b5943778cfdd3b3d05075a82bf1b71b77aa3b11bec366172e1.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:group:r002`
+- [Accidental torsional effects: In order to account for uncertainties in](../records/8b/8bc58e17967e7588cf51f632d1e7445391b05cf661db563802a633bbe8c54b4d.json) · `bnbc:2020:p06:chapter:2:clause:2.5.7.6.2`
+- [Additional Loads](../records/78/780893c56c31c3e7e0645d1f75a7e95c31d8c9d694fc26682a36003773f697e6.json) · `bnbc:2020:p06:chapter:2:clause:2.2.7`
+- [Air permeable cladding](../records/ff/ff6ac5287b888ad39b105ac23ec350d794315def1cd43388e9fd99c0bc20baa8.json) · `bnbc:2020:p06:chapter:2:clause:2.4.2.4.3`
+- [Air permeable cladding](../records/25/25cf15709aee18616b804b9a13b52fb1b31a251ec448ac957ba9ec52dba2314b.json) · `bnbc:2020:p06:chapter:2:clause:2.4.3.3`
+- [Allowable Stress Increase for Load Combinations with Overstrength](../records/71/7161f1da6fbdadcc291a3da842eaaeddb5b285c2ce57d220fcc70ab639aa0dc0.json) · `bnbc:2020:p06:chapter:2:clause:2.5.13.5`
+- [Analysis procedure (NSA)](../records/2e/2e2f5e013be058b00bda1e482610bd0621a6147bf3d0040bb242098fb6389ba9.json) · `bnbc:2020:p06:chapter:2:clause:2.5.12.2`
+- [Arrangement of Live Loads](../records/ea/ea04fc2a38a0c523bef5f94315ca5471ad02d7ab3de8a30f62ab95ef1412f235.json) · `bnbc:2020:p06:appendix:J:clause:J.1.7`
+- [Arrangement of Live Loads: Arrangement of live loads shall be in accordance](../records/4b/4b600f1609a58fabafc3d0199401c8ea132375b50b3c2fbf21f76fd1bfa4ddd4.json) · `bnbc:2020:p06:appendix:J:clause:J.2.5.1`
+- [Assembly areas and theaters](../records/e5/e5568d3bb9a91ea5a8fdf3c1cf061eb0f3195166cc8c1e2c5922950e31dee96b.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:group:r006`
+- [Assessment of Dead Load](../records/25/250fe0a84b69981a41b9fc35d12cc930ba1cd31e0af78688ba38e2b729b9b5e2.json) · `bnbc:2020:p06:chapter:2:clause:2.2.3`
+- [Awnings and canopies](../records/66/66b17eb01a5e22e92bc7a82f738054d4338d6ec0e1c59449aaca51d30c12fcb0.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:group:r072`
+- [Basic combinations](../records/ab/ab04893ac526f684f9300bb5a3bb980001da391af7ecbb903db068f7b94bbfb6.json) · `bnbc:2020:p06:chapter:2:clause:2.7.2.1`
+- [Basic combinations](../records/79/799f3be2ccd458bfad1b92f63640baf388dcf14721b673325a5b6eca64b0ff01.json) · `bnbc:2020:p06:chapter:2:clause:2.7.3.1`
+- [Blocked drains](../records/84/84033340db4129fd986a14d29c7dbfa6b04afcbcc50d9691ebf9d4c52e72945c.json) · `bnbc:2020:p06:chapter:2:clause:2.6.2.1`
+- [Breakaway walls](../records/a9/a942b5e3ee64ded57e11ad6b6fbc655ba40269a5fc365e7e3def8acd28aa9e1b.json) · `bnbc:2020:p06:chapter:2:clause:2.6.3.3`
+- [Breaking Wave Loads from Obliquely Incident Waves.](../records/94/943c889da26037dc2cd290fb16817589667be64347ef86bf650244dc7cb9d10c.json) · `bnbc:2020:p06:chapter:2:clause:2.6.3.4.4`
+- [Breaking wave loads on nonvertical walls](../records/7d/7deea3b3b51e7f4b99bdafee1d28b7e382dc24eaf58a61c96519f945f5aa2bac.json) · `bnbc:2020:p06:chapter:2:clause:2.6.3.4.3`
+- [Breaking wave loads on vertical pilings and columns](../records/55/551987bb866004c22edc52e05245486867860f8becc7542d3894041c7e43c303.json) · `bnbc:2020:p06:chapter:2:clause:2.6.3.4.1`
+- [Breaking wave loads on vertical walls](../records/ac/ac642d175f5c85ce413bb2cc28f19dcc28f0085e22034feb4fb58a46b722ddf6.json) · `bnbc:2020:p06:chapter:2:clause:2.6.3.4.2`
+- [Building Categories](../records/02/02bdf8ca1c3087bca5dbe70430a42e05a9540c17d62cd727ecad1dd7ab987ea9.json) · `bnbc:2020:p06:chapter:2:clause:2.5.5`
+- [Building irregularity](../records/11/114128488271eb452e631cbb71cc46156eaee9c28ab25be0bfa5f2d9d054d8eb.json) · `bnbc:2020:p06:chapter:2:clause:2.5.5.3`
+- [Building period](../records/0c/0c3a109251200232da99a6b442fa1480ea35e6ccc50579dd470017d82dfdf991.json) · `bnbc:2020:p06:chapter:2:clause:2.5.7.2`
+- [Buildings with Soft Storey](../records/d6/d6c20fbbe46214a9384960e6e3ccb4aa8ae1549e878904f5107506c8059d0267.json) · `bnbc:2020:p06:chapter:2:clause:2.5.17`
+- [Characteristic vertical loads](../records/25/252571d7cd92edee1bc5ad01a2b99dcd008b29feba5e6b9415da86af838e3c30.json) · `bnbc:2020:p06:chapter:2:clause:2.6.7.1`
+- [Collector Elements Requiring Load Combinations with Overstrength](../records/f8/f83fd4152a66c51d734382166807e542ef0f3362a8216477e855a07d9686361c.json) · `bnbc:2020:p06:chapter:2:clause:2.5.5.6.3`
+- [Combination of structural systems](../records/78/786ea7671dbc69743b62fc0e4f1adeb87056252ee3caf7b80bb97029e0a99d01.json) · `bnbc:2020:p06:chapter:2:clause:2.5.5.5`
+- [Combinations of Elements Supporting Discontinuous Walls or](../records/28/28717aa3454af2781f2dbdc5e1dd824297708604cebf3fed89e96f73e41a0e07.json) · `bnbc:2020:p06:chapter:2:clause:2.5.5.6.1`
+- [Combinations of Load effects for Allowable Stress/Strength Design Method](../records/83/83da8063f929aced9b4b34d9ba8b6dfde99be1a29dbf261a1d939cd87334aa9f.json) · `bnbc:2020:p06:chapter:2:clause:2.7.2`
+- [Combinations of Load effects for Strength Design Method](../records/ea/ea4922629a36bc8133f10e2bfffe0598722f77867576549511061f98f72620b6.json) · `bnbc:2020:p06:chapter:2:clause:2.7.3`
+- [Combinations of Loads](../records/17/178d5ea89c2aea91ae8de47045fe93262b9ea64f5c01972c800ae1b505b28ee6.json) · `bnbc:2020:p06:chapter:2:clause:2.7`
+- [Combinations of Structural Systems in Different Directions: Different](../records/8b/8b101d8540d8c03ebb64220f6a0430057d57c4744c1468e591056a549c569868.json) · `bnbc:2020:p06:chapter:2:clause:2.5.5.5.1`
+- [Combinations of Structural Systems in the Same Direction: Where](../records/1c/1c4064910806f1fa3bfdcfd08c8c5d2a167800fa47b8258e2bcf353d92ab7a76.json) · `bnbc:2020:p06:chapter:2:clause:2.5.5.5.2`
+- [Combined flexure and axial load capacity of compression members shall be](../records/32/3250eba036e335d3684fb1058581d4c2b490f1fb9579df89ade15950a03de38a.json) · `bnbc:2020:p06:appendix:J:clause:J.3.3.3`
+- [Component and cladding elements](../records/38/38382fc047a7181ed7491a519844cf1ea349b3b75cd2eb9edb2c355621c3049d.json) · `bnbc:2020:p06:chapter:2:clause:2.4.12.3`
+- [Component force transfer](../records/aa/aaca9f66b9cac00e5eab2ddfee8e9c7f3fcf75413e61202e2331f402315a9e80.json) · `bnbc:2020:p06:chapter:2:clause:2.5.15.2`
+- [Component importance factor](../records/cc/ccb8f74ecd34f480a2b21caf017155da2a700b8d6abb73a2202fdb314870fa3e.json) · `bnbc:2020:p06:chapter:2:clause:2.5.15.1`
+- [Components and cladding](../records/d0/d01e30e43c6318a00e1bc57001d82916eb638a58363c0123c8c91fddf257466f.json) · `bnbc:2020:p06:chapter:2:clause:2.4.2.3`
+- [Components and cladding.](../records/71/71a3b87f235ec51ba9dc9f568c76eebc3d747dbe5ad9fe09afab44e5dee0e782.json) · `bnbc:2020:p06:chapter:2:clause:2.4.11.4`
+- [Consideration shall be given to effects of forces due to crane loads, vibration,](../records/69/69ec96358ec6215167fdcf2d9a089f968ad49cb0f352e9840d3c764f8d2edaa9.json) · `bnbc:2020:p06:appendix:J:clause:J.1.4.4`

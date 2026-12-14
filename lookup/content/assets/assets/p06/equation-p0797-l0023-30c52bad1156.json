@@ -1,0 +1,293 @@
+{
+  "bbox": [
+    203.15909,
+    408.43978,
+    485.95333,
+    421.0106
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 23,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.35:at:pdf-0797-line-0023",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.35",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.35",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 797,
+  "raw_line_sha256": "b60999efc4dc02860884ef7026bcd0aa52352f14d00b73f37196238ec45f9807",
+  "raw_page": "raw/part-06/page-0797.json",
+  "raw_page_sha256": "68496b8b86eb9bc8e84cb8d0cb9dcb34cb36303edf2a8eb5ec76797f03d34d18",
+  "raw_text": "¬) ¬) (cid:21) ¡© (cid:26) (cid:21) (6.10.35)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        162.00037,
+        325.9017,
+        391.73354,
+        335.8617
+      ],
+      "line": 17,
+      "text": "(i) For intermediate connectors that are snug-tight bolted:"
+    },
+    {
+      "bbox": [
+        271.07962,
+        353.83988,
+        486.07353,
+        364.39988
+      ],
+      "line": 18,
+      "text": "(cid:21) (cid:21) (6.10.34)"
+    },
+    {
+      "bbox": [
+        203.39956,
+        358.7738,
+        300.33493,
+        366.8139
+      ],
+      "line": 19,
+      "text": "¬) ¬) (cid:26)"
+    },
+    {
+      "bbox": [
+        197.99984,
+        365.5538,
+        306.95922,
+        377.3139
+      ],
+      "line": 20,
+      "text": "¯ ± = ‹¯ ± +¯ ±"
+    },
+    {
+      "bbox": [
+        206.28008,
+        370.7738,
+        301.10447,
+        380.9738
+      ],
+      "line": 21,
+      "text": "(cid:29) (cid:28) (cid:29) Ê (cid:29)b"
+    },
+    {
+      "bbox": [
+        161.99944,
+        379.75988,
+        471.30725,
+        390.31988
+      ],
+      "line": 22,
+      "text": "(ii) For intermediate connectors that are welded or pretensioned bolted:"
+    },
+    {
+      "bbox": [
+        203.15909,
+        408.43978,
+        485.95333,
+        421.0106
+      ],
+      "line": 23,
+      "text": "¬) ¬) (cid:21) ¡© (cid:26) (cid:21) (6.10.35)"
+    },
+    {
+      "bbox": [
+        197.99891,
+        419.9905,
+        353.40447,
+        434.6905
+      ],
+      "line": 24,
+      "text": "¯ (cid:29) ± (cid:28) =‹¯ (cid:29) ± Ê +0.82 ((cid:20)Á¡©) ¯ (cid:29)bÐ ±"
+    },
+    {
+      "bbox": [
+        179.9999,
+        434.1415,
+        209.12587,
+        444.1015
+      ],
+      "line": 25,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        225.59969,
+        457.3015,
+        431.13696,
+        467.2615
+      ],
+      "line": 26,
+      "text": "= modified column slenderness of built-up member"
+    },
+    {
+      "bbox": [
+        203.15981,
+        461.4505,
+        212.68739,
+        469.0105
+      ],
+      "line": 27,
+      "text": "¬)"
+    },
+    {
+      "bbox": [
+        197.99963,
+        468.8305,
+        218.04447,
+        479.3905
+      ],
+      "line": 28,
+      "text": "¯ ±"
+    },
+    {
+      "bbox": [
+        205.91956,
+        472.9705,
+        225.09525,
+        482.6905
+      ],
+      "line": 29,
+      "text": "(cid:29) (cid:28)"
+    },
+    {
+      "bbox": [
+        222.72017,
+        482.7415,
+        485.88644,
+        492.7015
+      ],
+      "line": 30,
+      "text": "= column slenderness of built-up member acting as a unit in the"
+    },
+    {
+      "bbox": [
+        203.1594,
+        486.8905,
+        212.68698,
+        494.4505
+      ],
+      "line": 31,
+      "text": "¬)"
+    },
+    {
+      "bbox": [
+        197.99923,
+        494.2705,
+        218.04447,
+        504.8305
+      ],
+      "line": 32,
+      "text": "¯ ±"
+    },
+    {
+      "bbox": [
+        205.91915,
+        498.4105,
+        377.59385,
+        511.1815
+      ],
+      "line": 33,
+      "text": "(cid:29) Ê buckling direction being considered"
+    },
+    {
+      "bbox": [
+        216.00069,
+        518.1415,
+        358.98919,
+        528.1015
+      ],
+      "line": 34,
+      "text": "= distance between connectors, mm"
+    },
+    {
+      "bbox": [
+        197.99996,
+        529.5505,
+        203.8707,
+        540.1105
+      ],
+      "line": 35,
+      "text": "U"
+    },
+    {
+      "bbox": [
+        215.99959,
+        535.3015,
+        458.01149,
+        545.2615
+      ],
+      "line": 36,
+      "text": "= minimum radius of gyration of individual component, mm"
+    },
+    {
+      "bbox": [
+        197.99996,
+        546.7105,
+        204.48817,
+        557.2705
+      ],
+      "line": 37,
+      "text": "_(cid:3)"
+    },
+    {
+      "bbox": [
+        215.99899,
+        552.4615,
+        486.08329,
+        562.4215
+      ],
+      "line": 38,
+      "text": "= radius of gyration of individual component relative to its"
+    },
+    {
+      "bbox": [
+        197.99896,
+        563.8705,
+        449.02223,
+        575.8615
+      ],
+      "line": 39,
+      "text": "_(cid:3)(cid:2) centroidal axis parallel to member axis of buckling, mm"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0797-l0023-30c52bad1156.png",
+    "pdf_page": 797,
+    "pixel_bbox": [
+      367,
+      1153,
+      1506,
+      1312
+    ],
+    "pixels": [
+      1139,
+      159
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "f6c183986a3ee7a13efa121ea5292e25742dbc3be1e0b204b05824863f2a9090",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    384.43978,
+    501.84,
+    437.0106
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.5.6.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

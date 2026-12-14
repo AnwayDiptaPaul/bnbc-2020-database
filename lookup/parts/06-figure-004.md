@@ -1,0 +1,36 @@
+- [6.7.12 · Figure 6.7.12 Figure 6.7.11 Flexural failure of Figure 6.7.12 Horizontal reinfor](../records/69/693477fedff710180f40540426f89788fd1b20ededb250e8ca1e5e0304c29564.json) · PDF 590
+- [6.7.13 · Figure 6.7.13 Figure 6.7.13 Failure modes in the confined masonry walls with ope](../records/77/7729db392565cbce79bd2093001263d2bd43465b5d109113d589affb375d9e17.json) · PDF 590
+- [6.7.14 · Tie-beam construction at wall intersections and hooked anchorage](../records/7d/7d5a05c7c4936a6b9fad8f5f9ebf22044b2d1d7c4c8282bd59e7e499d845dd74.json) · PDF 593
+- [6.7.15 · Figure 6.7.15 Figure 6.7.15: Detailing requirement for the tie-beam-to-tie-colum](../records/bd/bd0c89e8423122f484d375f05c2b46b5f055cbd0c1f524f3b9612239a4cbcbd2.json) · PDF 594
+- [6.7.16(a) · Figure 6.7.16(a) Figure 6.7.16 (a) Toothed wall construction; (b) Horizontal dow](../records/96/96789f9171666b6880cf58bce755f56c8aca45645f90406cda1304873cd22617.json) · PDF 594
+- [6.7.16(b) · Horizontal dowels at a confined masonry wall-to-column interface](../records/1b/1b0e037d021a71128d7dbc4539409a3dc6e2a9b44ee4c6ac1d938eb225e4ccd3.json) · PDF 594
+- [6.7.17 · Figure 6.7.17 Figure 6.7.17 Foundation construction: (a) RC plinth band and ston](../records/0b/0bdbdd0747a3ed64c04daa534fbb223689867bcb5e409e7e382e659f6ccb8ba5.json) · PDF 594
+- [6.8.1 · Figure 6.8.1 Figure 6.8.1. General requirement for flexural members of special m](../records/3d/3dd96ee4af24c95b27a047e17e259196d983fe672762421bfbfb141477514cc3.json) · PDF 625
+- [6.8.2 · Figure 6.8.2 Figure 6.8.2 Flexural Requirements for Flexural Members of Special ](../records/f5/f5f87161ad15391881c7dfefbc32d114b87d8f8f0b53d5dcf3cf7d251c30d7b7.json) · PDF 625
+- [6.8.3 · Figure 6.8.3 Figure 6.8.3 Lap splice requirements for flexural members of specia](../records/1e/1ecffe0c9ae2802bf69059267b0590b4652a8197d9311358be3c40be79a6519a.json) · PDF 626
+- [6.8.4 · Figure 6.8.4 Figure 6.8.4 Transverse Reinforcement Requirements for Flexural Mem](../records/d3/d33a2a6f4526693d3d1a26d3771a764456451a3f39b0684bfecbdd28d8bf9557.json) · PDF 627
+- [6.8.5 · Figure 6.8.5 Figure 6.8.5 Hoop Reinforcement Requirements for Flexural Members o](../records/54/54940d68be0f436cf5e8d1c3885ddbd672b1e85c38df91c5cad5729e6da21948.json) · PDF 627
+- [6.8.6 · Figure 6.8.6 Figure 6.8.6 General requirements for special moment frames subject](../records/d3/d3b8e25514059d1b4812f9ffc6434b66dc1783db70893ad9aaf275935c34a606.json) · PDF 628
+- [6.8.7 · Figure 6.8.7 Figure 6.8.7 Longitudinal reinforcement requirements (SMF) (Sec 8.3](../records/7d/7dab369a7136bd15f5fa00acc06ba6c42393f4e3dd72327f20bb17c2d4b433e6.json) · PDF 630
+- [6.8.8 · Transverse reinforcement requirements for rectangular hoops](../records/29/291f201b39a92e88ab043ab54e310f780b32907b578854e70e6390ac44fb8ba8.json) · PDF 632
+- [6.8.9 · Figure 6.8.9 Figure 6.8.9 Transverse reinforcement requirements- spiral hoop (SM](../records/58/588e4875e51530c12a66e73f6a393ae60691477649a6bf145e5a8aa01ba1069d.json) · PDF 634
+- [6.8.10 · Figure 6.8.10 Figure 6.8.10 Wall with openings](../records/ca/ca8c3fb85989f277d6095ec3e35a56733a31cf010ffd91300e969d087104f026.json) · PDF 635
+- [6.8.11 · Figure 6.8.11 Figure 6.8.11 Development of wall horizontal reinforcement in conf](../records/7f/7fbc5ecb4aeb04289b611f3ab11e7de4cc6046295c66706749081815fdbf7dad.json) · PDF 637
+- [6.8.12 · Figure 6.8.12 Figure 6.8.12 Longitudinal reinforcement ratios for typical wall b](../records/2a/2a4a1be62064eb440a9a47f86183dcb9b8358daf90265863baf66ae275b988f3.json) · PDF 638
+- [6.8.13 · Figure 6.8.13 Figure 6.8.13 Coupling beams with diagonally oriented reinforcemen](../records/9a/9a801433f5fec0ffed48bd0d1e111b0cd18e08225be6ea0cb3f5ee0aa02b8361.json) · PDF 640
+- [6.8.13(a) · Individual confinement of diagonal coupling-beam reinforcement](../records/a3/a35d746aed1f88306716c3e52265d402443526ca3f87ae59bde3862fb4366d2e.json) · PDF 640
+- [6.8.13(b) · Full-section confinement of diagonal coupling-beam reinforcement](../records/8f/8f900811d69e5bb1a6be17604fe4b0311af08d8bb87a9a664d7477da98d84cd6.json) · PDF 640
+- [6.8.14 · Figure 6.8.14 Figure 6.8.14 Required horizontal reinforcement in wall segments a](../records/fd/fdcb1ffaf32b2f34e204befccc4bd26f4aa6e7bed441c54305b216691af35ddb.json) · PDF 641
+- [6.8.15 · Figure 6.8.15 Figure 6.8.15 General requirements and transverse reinforcement re](../records/3b/3b0f5abf1c18f75037c2984369b0c818bb0ed5b67da45661357b9cf554c435bf.json) · PDF 642
+- [6.8.16 · Figure 6.8.16 Figure 6.8.16 Transverse reinforcement requirements for joints con](../records/d3/d3883f47aa99d115c30e5457ff2083bc504e013ac41d285056be8e22ec4c1cd7.json) · PDF 643
+- [6.8.17 · Figure 6.8.17 Figure 6.8.17 Flexural requirements for beams (IMF)](../records/ee/ee738ba5851ca80515da64aa6c4e27fb2a38b1ae7c64537a18755080e9d74d09.json) · PDF 648
+- [6.8.18 · Figure 6.8.18 Figure 6.8.18 Transverse reinforcement requirements for beams (IMF](../records/3e/3e1fc44fd57f865393ed504ab6252aa8768c1825665e1c6b9e8e64be27076778.json) · PDF 649
+- [6.8.19 · Figure 6.8.19 Figure 6.8.19 Transverse reinforcement requirements for columns (I](../records/72/72d5ce2b7f5eb507ef51c872d38c4f5037a8309d4316e5935b7a3d527783899d.json) · PDF 650
+- [6.8.20 · Figure 6.8.20 Figure 6.8.20 Reinforcement details at support of two-way slabs wi](../records/9b/9b33acd2e7f23dceaeda951b85a55a00ab53415dcc6dc123fa635339b4354b8e.json) · PDF 651
+- [6.8.21 · Figure 6.8.21 Figure 6.8.21 Reinforcement Details in Two-way Slabs without beams](../records/da/daeccf47131e5b438c05be7e66c0e962b2150b4d9707d2a9d6b08ca57777ffd1.json) · PDF 651
+- [6.8.22 · Figure 6.8.22 Figure 6.8.22 Reinforcement details in two-way slabs without beams](../records/39/39ac2e316e66c5a709b23dfcc77b1d90d11fadf00390bc3fde75e271c1c9cb06.json) · PDF 652
+- [6.8.23 · Figure 6.8.23 Figure 6.8.23 Effective width for reinforcement placement in edge ](../records/80/80ffb9e6e5f4d69791151a1ebf47f5a6128668989ac10aef980bc0a880e0dfef.json) · PDF 652
+- [6.8.24 · Figure 6.8.24 Figure 6.8.24 Spiral details of cast-in-situ pile in seismic zone ](../records/65/652c80966c977b444809aa5ad41de9aa0e26dad183993fa5f4c20e29aab3aff8.json) · PDF 655
+- [6.9.1 · Figure 6.9.1 Figure 6.9.1 Anchorage zones](../records/4e/4ede7d230ee8e4b74d5e5209722cdc4668e86d940587898d749254a47fc2f7f6.json) · PDF 689
+- [6.9.2 · Flow chart explaining the concept of verification of safety](../records/a1/a119da8318a64dc4409b8103cd7d0b963ffeac33a9b86d63efbd512189812462.json) · PDF 698
+- [6.10.1 · Figure 6.10.1 Figure 6.10.1 Limiting flexibility coefficient for the primary sys](../records/ea/ead923342e0980e441dc7a0aeac56f4b6b18d325354f9bf0e868bb4c489fff0e.json) · PDF 930

@@ -1,0 +1,36 @@
+- [20(3) · Damage Suit.(1) In the process of discharging the official duties as required (](../records/45/45bc0f206f3c72d4e33fc5535bd1e30da3f189f7144309c71c70ac1489193923.json) · PDF 9
+- [21 · Powers and duties of the Building Official.(1) The Building Official shall](../records/26/26af41ef0fa93c0bcec3504df22e5b6a94c0e63e8008c0db01622bce87eebdff.json) · PDF 10
+- [21(1) · Powers and duties of the Building Official.(1) The Building Official shall (1) ](../records/5c/5c72b6dcc0138b2e12de6d23799f6b3198692be8ce2d5aa63c49ab88acde0b81.json) · PDF 10
+- [21(2) · Powers and duties of the Building Official.(1) The Building Official shall (2) ](../records/a6/a6b0152cca4ba924bc3a23fc4fd8082216dae93325bc17c48724f254c15b48cc.json) · PDF 10
+- [21(3) · Powers and duties of the Building Official.(1) The Building Official shall (3) ](../records/aa/aa45a84b16075a85c5b0e812ec06e4f57c5d7d40fb435999bd0ef608cb270517.json) · PDF 10
+- [21(4) · Powers and duties of the Building Official.(1) The Building Official shall (4) ](../records/97/97eb8a35c06bb5866aa7dfbfa99f4bb546b975a97d483e7d07a9a4474124315d.json) · PDF 10
+- [21(5) · Powers and duties of the Building Official.(1) The Building Official shall (5) ](../records/1c/1ce4f0ab9956edb94fc4b0df9a63cb296c6cd1588976d4db1a39d39fb7bc1b94.json) · PDF 10
+- [21(5)(a) · Powers and duties of the Building Official.(1) The Building Official shall (a) ](../records/b7/b780dca32b0ad09bbd53eade14d8585bcbfbf4cc9e8ea70387e8b24c8a7b378f.json) · PDF 10
+- [21(5)(b) · Powers and duties of the Building Official.(1) The Building Official shall (b) ](../records/cb/cb471ac7a504781d9729580c4693db0fc018328fbb5ae7fe6fa9c678ce88e7ab.json) · PDF 10
+- [21(6) · Powers and duties of the Building Official.(1) The Building Official shall (6) ](../records/04/043d3abeba048599bb4c2bb52715edb464b0212ab8a9cb3379f740927bc3f2d5.json) · PDF 10
+- [21(7) · Powers and duties of the Building Official.(1) The Building Official shall (7) ](../records/c7/c7e239abfaf616c313fa16f3c9b563588aa096ca02f85bb0c40e75cb96758925.json) · PDF 10
+- [21(8) · Powers and duties of the Building Official.(1) The Building Official shall (8) ](../records/08/080ae14b23ca5323f51f4a7306c0a3192f6c79ae228ec1a35b0bfb3b420e92db.json) · PDF 10
+- [21(9) · Powers and duties of the Building Official.(1) The Building Official shall (9) ](../records/61/618f17ba548bba20a1c4d626e490fb83bc3e0fc6573dac2b4376b1d01ebaefcd.json) · PDF 10
+- [21(10) · Powers and duties of the Building Official.(1) The Building Official shall (10)](../records/0b/0bc744c65e252764e552b1b11d248930c6d65bdba0d3ca9ac7b8d925e42fe2c6.json) · PDF 10
+- [21(11) · Powers and duties of the Building Official.(1) The Building Official shall (11)](../records/4e/4e0818746d6f845ba5e0fe28a7b3fe5d4f6ae0143a0587fa429433966169489b.json) · PDF 11
+- [21(12) · Powers and duties of the Building Official.(1) The Building Official shall (12)](../records/9f/9feda8238a34e233419ba11ff1c0a70fd99bc5a625dc54fb29c0c98f4545fe33.json) · PDF 11
+- [21(13) · Powers and duties of the Building Official.(1) The Building Official shall (13)](../records/b0/b010237b0df7a23be5e7b5f6944a8b4f688436d22992776c369185f187610ab5.json) · PDF 11
+- [21(14) · Powers and duties of the Building Official.(1) The Building Official shall (14)](../records/96/967a5320a8ec8073435284a033203f2fa8fcdc757c3dfa10c5e33d1626f30aad.json) · PDF 11
+- [21(15) · Powers and duties of the Building Official.(1) The Building Official shall (15)](../records/77/7771fcfed07a005872de519cfa8f8bda3706f6036737426106dc061251e3fb08.json) · PDF 11
+- [21(15)(a) · Powers and duties of the Building Official.(1) The Building Official shall (a) ](../records/d1/d15936becd898d477a700f1ce91875d11a244b9ecc8a8daf9ab7fe2c86db4b5f.json) · PDF 10
+- [21(15)(b) · Powers and duties of the Building Official.(1) The Building Official shall (b) ](../records/de/ded292c7d00777973b2c36e1cf28bbd44ec59d71edf1344d09db73ba414763a7.json) · PDF 10
+- [21(16) · Powers and duties of the Building Official.(1) The Building Official shall (16)](../records/13/1313adb4752b2e4745f21f41dfb4cb138b601a2bd742f5bc0a23f7402d3ffe08.json) · PDF 11
+- [21(17) · Powers and duties of the Building Official.(1) The Building Official shall (17)](../records/de/deb534141983d695cbd426ff345490df1c45d750b0df8e3a644633a1d0e2a3d9.json) · PDF 11
+- [21(18) · Powers and duties of the Building Official.(1) The Building Official shall (18)](../records/90/90c87edfae8c247695c4997254d49d872fd4d44c2132760489b0c6d6234a0361.json) · PDF 11
+- [21(19) · Powers and duties of the Building Official.(1) The Building Official shall (19)](../records/39/39eb503ddcdda0692bce0d61ec006d80a0ec12a0f96bcd3aad6f38ba2e349eaf.json) · PDF 11
+- [21(20) · Powers and duties of the Building Official.(1) The Building Official shall (20)](../records/fc/fce8fa35e366595f902d1ff8551b14a9cd8d68d23176d0637a89b064ca656973.json) · PDF 10
+- [21(21) · Powers and duties of the Building Official.(1) The Building Official shall (21)](../records/c8/c8083049e755feb8bbdb4381c65130dd53b608d84bb7a1cb7cfb0bb95174b2bd.json) · PDF 10
+- [21(22) · Powers and duties of the Building Official.(1) The Building Official shall (22)](../records/0f/0fd6ba0120db82d56bf0932142140e0c63b350d3af279b2e14b7e34d01e66ff2.json) · PDF 10
+- [22 · Board of Appeal.(1) The Authority may, with the approval of the](../records/a0/a0c5f211bbe8970c90f1a16c93e48b805b8cd7d69d9ee1bee865ffc7037f213d.json) · PDF 12
+- [22(1) · Board of Appeal.(1) The Authority may, with the approval of the (1) · 22. Board](../records/3d/3de316dd4248e84719f28f9649006a305af72efd62fcb2d463941cdce00acd2d.json) · PDF 12
+- [22(2) · Board of Appeal.(1) The Authority may, with the approval of the (2) · (2) The B](../records/9d/9db3448f5b786e49f6631388ec8bb85bf6225fba9ca5e9fad8cc1b552ed6272a.json) · PDF 12
+- [22(3) · Board of Appeal.(1) The Authority may, with the approval of the (3) · (3) The B](../records/4a/4a044a91fa403420662c11cfe87462852ed74cbba85c9e5be5a61f5866aa5a58.json) · PDF 12
+- [22(4) · Board of Appeal.(1) The Authority may, with the approval of the (4) · (4) The B](../records/b7/b7d5cab40ffe8fc6a0f40b6cdfa6dbbc65ee14c169d36913cdc43783617247f2.json) · PDF 12
+- [22(5) · Board of Appeal.(1) The Authority may, with the approval of the (5) · (5) The B](../records/c4/c4c470f2a19b53a8b139e320e518583c5f74f00879c8ba5b47b014b6949d139d.json) · PDF 12
+- [23 · Requirement of certification of work.Any planning, design, supervision of](../records/c2/c268c1f00420c7c86e40131b5133f9eb8bab7b77cfcf7ccbd588b3c36f060972.json) · PDF 12
+- [24 · Limits of professional conduct.(1) Any licensed architect, engineer or](../records/f3/f3028f9880576f253fc972d5da7d9fd915b2da332d9a057a2eccdd001ae026ad.json) · PDF 12

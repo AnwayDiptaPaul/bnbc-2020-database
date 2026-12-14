@@ -1,0 +1,30 @@
+# accessibility
+
+- [Accessibility Sign Symbol Size by Viewing Distance](../records/50/5061a084f7df29f74dc27549f23da96a8560205ba9d344c0d7a2dc6c10f4cc18.json) · `bnbc:2020:p03:table:3.D.4:at:pdf-0219-line-0018-char-0000`
+- [Accessible assembly seating and approach](../records/ad/ad06ce1782bb63d092939da0b270b2348ce21bfa70f04c0b98c57a281bcb92c2.json) · `related-dhaka-imarat-nirman-bidhimala-2008:appendix:2:topic:seating`
+- [Accessible directional sign](../records/c8/c817922991eee5500ac9008f557abe4696555ab2824aec076a0af26b0acb5880.json) · `bnbc:2020:p03:figure:3.D.40:at:pdf-0218-source-region`
+- [Accessible doors and approach clearances](../records/76/76efc8f7580a7b257debd92381f8153f2328a2d130c5993b42973a89f2e524c4.json) · `related-dhaka-imarat-nirman-bidhimala-2008:appendix:2:topic:door`
+- [Accessible handrails and grab rails](../records/70/70796a1ff861e25f25f5a9bad84ced63414aa4c8a82f14078c396c27c3d26170.json) · `related-dhaka-imarat-nirman-bidhimala-2008:appendix:2:topic:rail`
+- [Accessible kitchen clearance](../records/dd/dd86da9fe67e84f90658255a4f03622ec8fedf44337e91ec52634d461ae68323.json) · `bnbc:2020:p03:figure:3.D.34:at:pdf-0215-line-0012-char-0000`
+- [Accessible kitchen clearance, panel A](../records/45/4587f224a7812b79d20325a8265f21a362e8a4264813696cdb91805f090f67aa.json) · `bnbc:2020:p03:figure:3.D.34(A):at:pdf-0215-source-region`
+- [Accessible kitchen clearance, panel B](../records/ad/adcb0aac2652b23067602737e32f60451bc5bbcf6d8ba31dc29a0a2b066fd593.json) · `bnbc:2020:p03:figure:3.D.34(B):at:pdf-0215-source-region`
+- [Accessible lift cars, doors and controls](../records/75/75264be497dad64aee880370d97a869d84456bd580bae14f1406edd814d07acd.json) · `related-dhaka-imarat-nirman-bidhimala-2008:appendix:2:topic:lift`
+- [Accessible ramps, landings and wheelchair turns](../records/4a/4a71c5181a2bc9d2826212f9cd94c82fd2678616f807b569a3c58880662c5436.json) · `related-dhaka-imarat-nirman-bidhimala-2008:appendix:2:topic:ramp`
+- [Accessible route widths, wheelchair turning and projections](../records/37/37bc9294aee50895a115f94ccd72cc1bb52f10db34a744ec06f967c69b53777f.json) · `related-dhaka-imarat-nirman-bidhimala-2008:appendix:2:topic:route`
+- [Accessible Shower Stall](../records/c4/c47ea7ea2a17ff094ce1c480f58c0effc2bc9e0962c2ed40729959dd87820a1d.json) · `bnbc:2020:p03:appendix:D:clause:D.20.3`
+- [Accessible shower stall for wheelchair user](../records/f5/f5f1639c9a605f857b5d451831b2fa6229bd0c84b37bada288a34f451114f553.json) · `bnbc:2020:p03:figure:3.D.33:at:pdf-0214-line-0002-char-0000`
+- [Accessible Sign Letter Height by Viewing Distance](../records/c1/c1e9acdd05153089e26f66cd8a19fe8b24b3e8135893f9b2c84e1205a9fb218f.json) · `bnbc:2020:p03:table:3.D.5:at:pdf-0220-line-0005-char-0000`
+- [Accessible stair dimensions and handrails](../records/75/75aa14fd1f72fb910663640a69af53774d60b59bd9e6edbfd271aa00323a6d28.json) · `related-dhaka-imarat-nirman-bidhimala-2008:appendix:2:topic:stair`
+- [Accessible toilet numbers, clearances and fittings](../records/e7/e73e36dd5a4123c476227b2d2e8299841c78c621190e908382bdbd670785c162.json) · `related-dhaka-imarat-nirman-bidhimala-2008:appendix:2:topic:toilet`
+- [Barrier-Free Accessibility Requirements by Occupancy](../records/31/31d5f4c5c72bb88cc8016faaae52aec26757744360481fe661a808d690f9c73e.json) · `bnbc:2020:p03:table:3.D.1:at:pdf-0188-line-0006-char-0000`
+- [Basic dimensions for accessible urinals](../records/28/2887e034a2bb4fdc53287c3a51fafa4963c5909c70219b99c6c38f442408339b.json) · `bnbc:2020:p03:figure:3.D.27:at:pdf-0211-line-0002-char-0000`
+- [Clearance for accessible seating](../records/76/7608a4a7a2a056ab7c509f65a32fb0f4c99743824c5bf33ab4e8fbf524ebfb05.json) · `bnbc:2020:p03:figure:3.D.37:at:pdf-0216-line-0013-char-0055`
+- [Gradient for Changes in Levels](../records/e2/e2fae941eaf9445e205d9c5f4324fcb3068d615a89a85e4f6c5ef3b2a60b99f5.json) · `bnbc:2020:p03:table:3.D.2:at:pdf-0194-line-0009-char-0000`
+- [Planning requirements and printed references › Universal accessibility requirements](../records/b3/b30e2cf1ae3abac4b4026a36682098d1bc06891dced16bdada1a034ce4452369.json) · `grids:bnbc:2020:p09:source-schedule:planning-requirement-references:main:row:005`
+- [Powers and duties of the Building Official.(1) The Building Official shall (10) · Work that must remain accessible and uncovered until inspection approval](../records/0b/0bc744c65e252764e552b1b11d248930c6d65bdba0d3ca9ac7b8d925e42fe2c6.json) · `bnbc:2020:p02:chapter:2:clause:21:marker:10:pdf-0010-line-0036`
+- [Scuttles, skylight ribs, and accessible ceilings](../records/01/018d1cf8da72fbaeef15f0d23fd21a95e4b31d676d1d5fa72a953ced8847dd5f.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r083`
+- [Slip Resistance Grades for Accessible Floor Finishes](../records/4e/4e1e62fb7988bb9181595507908a2cdd698df9a5e3f4ddcf9ce01893366bfae5.json) · `bnbc:2020:p03:table:3.D.6:at:pdf-0221-line-0002-char-0000`
+- [Space requirement for accessible seating](../records/e9/e92d083badde8ca1869e548dccf46e575b2c3b99aed4cb448b17c0ee5df0d490.json) · `bnbc:2020:p03:figure:3.D.36:at:pdf-0216-line-0013-char-0000`
+- [Warning indicators on ground of accessible route](../records/59/59a41293c98069b10f74f8dba1d0009ec788e55ce8b07d1d1f843300d1107726.json) · `bnbc:2020:p03:figure:3.D.44:at:pdf-0222-line-0010-char-0000`
+- [পরিশিষ্ট ২ · Minimum accessibility standards](../records/68/68002c1fadc0a0a90d227c6dce29bff93a0a943b80285b2cf57836dde5d3ae98.json) · `related-dhaka-imarat-nirman-bidhimala-2008:appendix:2`
+- [প্রতিবন্ধীসহ সার্বজনীনগম্যতা · Accessibility scope and counts](../records/7a/7a44c972087355f82f8d123e81690ff11268d3313cfc75e4c1cb5f8b824107b0.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:64`

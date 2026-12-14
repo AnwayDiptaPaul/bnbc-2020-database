@@ -1,0 +1,42 @@
+# fuel-gas-supply
+
+- [A person, who is an employee of the gas supply company and authorized by the](../records/13/139790c3cd6cfc42a5489a02b9459c93581f14be6dd8e1ff21e1ee56db524391.json) · `bnbc:2020:p08:chapter:8:clause:8.2.12.1`
+- [Acceptable Piping Materials](../records/f5/f515787a7ddb0b705c87707974c5b6c12fab440c9f683aad8398172ced4469d8.json) · `bnbc:2020:p08:chapter:8:clause:8.2.3`
+- [Action to be taken in case of damage to, or failure of any part of the](../records/df/df73dc1f0526836d211ccc02e6405563113a4e5a0b80a55e93c2818b32a3e94d.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3.22`
+- [Action to be taken in case of fire; and](../records/25/254d278874db340196488db3ba98e6e660213958f3a6400c94a421a3e999cbb8.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3.21`
+- [Action to be taken in case of leakage;](../records/4b/4bdf806edf2a40d41724f29a7667ef9e0bc4c1677e640643a5f6f3bd6d1c8982.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3.20`
+- [All appliances shall be located with respect to building construction and other](../records/d2/d28a9d04c9ca1e7e4764488962546825b607e0ff2160ac175dff045d18acea48.json) · `bnbc:2020:p08:chapter:8:clause:8.5.1.8`
+- [All gas services installation operating at pressure greater than 3.45 kPa shall be](../records/d1/d15561cd5b9a8753cc5f842c5a2797a1821614a7840d2d89b3612aaf9215a50e.json) · `bnbc:2020:p08:chapter:8:clause:8.2.7.3`
+- [All joints and connections shall be of an approved type and material for gas](../records/ef/efaf816da91e09bd9704fe3cb0655e1df43e66ffe4ee234fa7a5bb3f70e1b9f9.json) · `bnbc:2020:p08:chapter:8:clause:8.2.3.3`
+- [All joints between manifold headers and cylinder connectors shall be readily](../records/3b/3bdf30a60084fc77166eb86abb2290f931489874175fb8e42f5b64452185eab6.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3.12`
+- [All materials, fittings, etc. used in cylinder manifold system shall comply with](../records/6d/6d9c4cdde92204c6f36961d71059aedf274dd7aac54704e7bd8cceeeee2db219.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3.8`
+- [All the piping within the premises where it has to run on the wall shall be](../records/20/20decb7f3c0c257c077073d570d507ef9ddfd011098fb0bdff110e97acf2a535.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5.4`
+- [Allowable pressure drop from meter or service regulator, when there is no](../records/78/787a04cf6057c4d6995d8c0255db2c63d4a2985ce81e76bef594e1f33221e723.json) · `bnbc:2020:p08:chapter:8:clause:8.2.2.3`
+- [Aluminum-alloy tubing and connectors shall be factory coated to protect](../records/94/94de26f19074f932ea35180ca2ca7c118c3c4f12916f1e2813fc457adb1d61f0.json) · `bnbc:2020:p08:chapter:8:clause:8.5.1.16`
+- [Any appliance connected to a piping system shall have an accessible approved](../records/f2/f2db08b07a96632c6bef0f0a68aca1e21ea96620ee8624dfd80b16bf996773bd.json) · `bnbc:2020:p08:chapter:8:clause:8.5.1.17`
+- [Appliance connectors may be connected to building piping by a listed quick](../records/e0/e09aa4794bcbe94023083091d3b887fbdf9c48ffdfc53dd6a4fa1179f5660bf0.json) · `bnbc:2020:p08:chapter:8:clause:8.5.1.18`
+- [Appliances shall be installed so that the top or oven racks are level.](../records/bb/bb6cc014dfb0fe01d4e67d3a9a775c62c08c5e77ba5d06be655f8bbecbff117f.json) · `bnbc:2020:p08:chapter:8:clause:8.5.2.5`
+- [Appliances shall be vented in accordance with the instructions of their](../records/78/78c536c2fca6a804b59cf69f48c160a959a180b0b14236d04531f800c0df2785.json) · `bnbc:2020:p08:chapter:8:clause:8.5.1.5`
+- [Appliances shall have a vertical clearance above the cooking top of not less](../records/70/709d2a8887350b0b1f702f670fb284635a9550fdda71da42a454f0fe4ea1a1fe.json) · `bnbc:2020:p08:chapter:8:clause:8.5.2.4`
+- [Approved plans shall bear the authorized seal and signatures of the gas supply](../records/aa/aab1abe37ce9f40f813dad37bbe2341305151fa6f96b89d540d2716f43e5a09d.json) · `bnbc:2020:p08:chapter:8:clause:8.2.1.3`
+- [At any time the total quantity of gas at portable installations shall not exceed](../records/d4/d46165d06a0a5afed7034ca2a4a0ce42f2147c829a7f88aeff2be002344f5971.json) · `bnbc:2020:p08:chapter:8:clause:8.3.2.20`
+- [Before appliances are connected, the piping systems shall be tested at a](../records/96/964a4be787105e53d198214ab8d18197f6bc0afad8eb23d24dff1b18ece4dbe8.json) · `bnbc:2020:p08:chapter:8:clause:8.2.9.3`
+- [Before Turning Gas Off: Before turning off the gas to premises for the purpose](../records/b7/b790ca08ef831b158a1299bf1f4a696f6a01391388b8587339f84feb89bc087b.json) · `bnbc:2020:p08:chapter:8:clause:8.1.3.3`
+- [Before turning off the gas at the meter, for the purpose of installation, repair,](../records/6d/6d4492ee211258c8f6da7a50e7b30e4b35b89ba85634fb3d6a7e33bf0f1669e9.json) · `bnbc:2020:p08:chapter:8:clause:8.2.13.6`
+- [Branch Pipe Connection: All branch pipe connections and outlets shall be taken](../records/e8/e812d7aca7061647f5ec016a9c6af513d04cf5762a877df8626ecda151aa61be.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5.17`
+- [Building Structure: The building shall not be weakened by the installation of](../records/25/2598bc55d500e5ea12d93a1b8cecbd141308f99f087f347a481c01996cf3f744.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5.7`
+- [Cap All Outlets: Each outlet, including a valve or cock outlet, shall be firmly](../records/3e/3e855c8c6392bce8bb9d725c0c0001da1458fdde478f5c75735b413d468edc23.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5.15`
+- [Care shall be taken that safety of a metal vent pipe connected to the safety](../records/60/6016c6c27ad52c71bf6d6712df34dce7f89902de3a000667f0c484adcdcc2c6f.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3.14`
+- [Certain requirements related to work on the gas supply system are listed in](../records/72/722055998d03394f5781407c0a07f5d9ed955aef87026d33f15c7a3bc2fd8896.json) · `bnbc:2020:p08:chapter:8:clause:8.1.3.11`
+- [Changes in direction of gas pipe shall be made by the use of approved fittings,](../records/97/97dcf6e2624aa1b31ebe3fe4663d32f883f42e340bd2a50c30cd58874bd3db60.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5.12`
+- [Check for Leakage: No matches, flames or other sources of ignition shall be](../records/4b/4b19c1cfbc3cd6f75a7e08ebcfadefab5ec6bc80669ce54a8c50bc34d1d8e892.json) · `bnbc:2020:p08:chapter:8:clause:8.2.10.2`
+- [Check of Leakage](../records/0d/0d1c4ba0dabe16cff0f2aff318353b0d0431bfcdd99ce423c7a9ccfe9b0d4c08.json) · `bnbc:2020:p08:chapter:8:clause:8.2.10`
+- [Checking for Gas Leaks: Soap and water solution or other material approved](../records/f7/f78614ced76eede11c032fdab6bb4756609da4af7dbb0f4b24f9f70477e41a49.json) · `bnbc:2020:p08:chapter:8:clause:8.1.3.4`
+- [Checking for Leakage with Meter: Immediately after turning gas into the](../records/00/00c144ed77895d09ef8c83a2236169fa4dbf1445b986d8f9abf7638ab87ed304.json) · `bnbc:2020:p08:chapter:8:clause:8.2.10.3`
+- [Checking of Leakage not using a Meter: This may be performed by attaching to](../records/43/43eb8a5d4018d8e33e586f38ed7a0e64fe8dd71ddf2e8fece15d653f94d2d8f0.json) · `bnbc:2020:p08:chapter:8:clause:8.2.10.4`
+- [Close All Gas Outlets: Before turning gas under pressure into any piping, all](../records/fb/fb198d46f13422ee1a06b2dd3f55d3e45ce57c592fd3a6ea32111ebf62115900.json) · `bnbc:2020:p08:chapter:8:clause:8.2.10.1`
+- [Connecting Appliances and Equipment: Appliances and equipment shall be](../records/0d/0d19c10371dd1e88aef80a3b80384caee73416149281fc5a7f44f2e275246f2f.json) · `bnbc:2020:p08:chapter:8:clause:8.5.1.9`
+- [Cookers/Burners](../records/52/52a19f5c16883092bb0a24e7c3e5d3c87f2e13e534becadab610f85984b011ed.json) · `bnbc:2020:p08:chapter:8:clause:8.5.2`
+- [Cylinder Location](../records/73/739aa64083aa6b68c05c26b6148db3a3dcdad83a9c07d85359c2332a8085140e.json) · `bnbc:2020:p08:chapter:8:clause:8.3.2`
+- [Cylinders shall be placed on a firm and dry base such as concrete or brick floor.](../records/c8/c8d6096aa2ce08ce96b823d752c153fcaf25ca67808f2b2edac59f7db6d0acd7.json) · `bnbc:2020:p08:chapter:8:clause:8.3.2.10`
+- [Cylinders shall be placed upright with the valve uppermost.](../records/b2/b2688df5c026d9ae934941af0e3592b15d55a5b590575223335e6edeb5a00b16.json) · `bnbc:2020:p08:chapter:8:clause:8.3.2.9`

@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 12.9.1.2 · Myanmar(Burma) Teak veneered (Brass Fittings)](../records/d7/d768616ea761b8d138c55b6f5eadf36e4042052b757caf583387eaef63898e61.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0154:table:1:row:29`
+- [PWD item 12.9.2.1 · Champ veneered (SS Fittings)](../records/3d/3da0497dab051e7391995f35629c37a67669d04b3cc0d4491cc6673653936ff3.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0154:table:1:row:31`
+- [PWD item 12.9.2.2 · Champ veneered (Brass Fittings)](../records/2d/2d9b94fc30fea57eca9800d6d95c06a3e1d5f014b51e3c3fb9338751bbc1b785.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0154:table:1:row:33`
+- [PWD item 12.9.3.1 · Chapalish veneered (SS Fittings)](../records/95/95f94c33f0a065aeb00da6355e799bed9941a9268a74af85f6a9310dad545b2e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0154:table:1:row:35`
+- [PWD item 12.9.3.2 · Chapalish veneered (Brass Fittings)](../records/74/7498d70dec4e57e68f582427e77939e40daa911cbf128eb495da0c830a5fd6aa.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0154:table:1:row:37`
+- [PWD item 12.9.4.1 · Garjan veneered (SS Fittings)](../records/da/daac2d5873affc7fe4a05d2800c4c2d30b7c251215e4883fb950663187514f65.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0154:table:1:row:39`
+- [PWD item 12.9.4.2 · Garjan veneered (Brass Fittings)](../records/f2/f2fb33225b0aa4f57e0a06456aa7aabd61477d836968eeb30f808bad54d7bcf6.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0155:table:1:row:3`
+- [PWD item 12.9.5.1 · For Formica laminated Door (Commercial Lipping) (SS Fittings)](../records/ba/ba8cde61a8c87358ad782e9bb2415bbd6ec6c16dfea6a169fefc6611e47fa255.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0155:table:1:row:5`
+- [PWD item 12.9.5.2 · For Formica laminated Door (Commercial Lipping) (Brass Fittings)](../records/95/95ce6d220a5b840d460ffb0b1c18096b0a082f8ff322fd77e469bac16bd34763.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0155:table:1:row:7`
+- [PWD item 120 · Sieve No. 8](../records/3d/3d9d1c9f8c9228e029d98341f0b1acd76bce2621c18594b5ef2f74448be6e08d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0017:table:1:row:29`
+- [PWD item 1200 · Moving basin mixer](../records/41/41326235e93c86b261ecc421fc11be7ca60adf25a589717302a36c2124dcc844.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:16`
+- [PWD item 1201 · Moving sink mixer](../records/85/8509920312312a16fa6afc49311c2719fc094ae123940980adc85b99d2fb81a9.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:17`
+- [PWD item 1202 · CP shower mixture including shower head only](../records/5f/5fc488994f92b0e31935b55da6f50069e356c8b8f1f20541244ec21ad4286ebf.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:18`
+- [PWD item 1203 · CP shower mixture including shower head and faucet](../records/4f/4f1a04fd08e1667bec266657951a971e4366464bc2508cccd5210c3169dd4d02.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:19`
+- [PWD item 1204 · Bathtub mixer without hand shower](../records/cf/cf9333f5230de9df519b5490441551102acf1568eb9da5bca05e294f5724af1b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:20`
+- [PWD item 1205 · Bathtub mixer including hand shower](../records/7e/7e79c60bea81589c743aa4be6f1a8ab9ab0bc50bac066336fb03735749c2e58b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:21`
+- [PWD item 1206 · Single lever angle stop mixer](../records/0a/0af3b91dcda48059d8ea50d7514549475bde8ac3be7ea7492848c2cba1df562f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:22`
+- [PWD item 1207 · Moving type 100 mm CP shower head](../records/c0/c0831d05639e26697fb16b2a329fd5fc8fce1f60123a8267876c04bc34681d89.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:23`
+- [PWD item 1208 · Moving type 150 mm CP shower head](../records/82/82b2ac21f9dd8815063f2732acd6dbba10ee5dbb2502006413e92d89556dd992.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:24`
+- [PWD item 1209 · Moving type 200 mm CP shower head](../records/19/194b4f1f35dc34b11d7a5a506986a332dcf2c50233d24ff8487547d2ab7e08bd.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:25`
+- [PWD item 121 · Sieve No. 16](../records/9f/9f43f30a8d6f88b6ac425d075be5b43d45340751617fd38d3b191fc2650ca7a7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0017:table:1:row:30`
+- [PWD item 1210 · Moving type 250 mm CP shower head](../records/f0/f01214320513144f134347e4ef370c96daa7bd037b5f891ced6f1a88aeb39d0b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:26`
+- [PWD item 1211 · Moving type hand shower](../records/61/6159003cb2c50ca9cc9f360e68843d49999c8af753c1e3fabbee35476807c591.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:27`
+- [PWD item 1212 · Moving type push shower](../records/dd/ddfe0a5a427551399d79e7df3f706dbfe9835a06d694329e4ed8e2d2cb380c53.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:28`
+- [PWD item 1213 · 110 mm dia HDPE pipe](../records/56/56cd9f82701c02dfd5c0439c42964b86b6e5f2a70c2643b15b1c65bbd253ed73.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:32`
+- [PWD item 1214 · 110 mm HDPE plain tee/T-Y](../records/ea/eabaf9b45485e4563f5204052fe52e0c924edc7cfb09b0263ee0f4e43db06a22.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:33`
+- [PWD item 1215 · 110 mm HDPE plain bend](../records/96/96ecfda2812b1e372871b70b29e7b4f2a2cec23bf31720d5a4abf730543d0a16.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:34`
+- [PWD item 1216 · 160 mm dia HDPE pipe](../records/78/7806dd394300e69c6617ff99f12ebd0bf6297629cd87c681022f39f468a7c37c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:35`
+- [PWD item 1217 · 160 mm HDPE plain tee/T-Y](../records/b9/b9af8532f2012a1ec49813978d57d76010adb71690e49d61b8212994221ce6c2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:36`
+- [PWD item 1218 · 160 mm HDPE plain bend](../records/ca/ca20b524075ad68334730bcc844be7d076d7dc3b033ce7d71754a4d7eeb05551.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:37`
+- [PWD item 1219 · 200 mm dia HDPE pipe](../records/26/264a58e0979357842713483494b123b4a3f5ac32bea78be807dd7cca869a169d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:38`
+- [PWD item 122 · Sieve No. 30](../records/01/01333d215b53672a3d4fdf0c78fecadc7abc5d0bd8774927f7b5eb2648749a53.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0017:table:1:row:31`
+- [PWD item 1220 · 200 mm HDPE plain tee/T-Y](../records/31/313043992c31f2490133ab54e26a44b193973152edb4a7231727ef5680d3a88b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:39`
+- [PWD item 1221 · 200 mm HDPE plain bend](../records/ee/ee683169ceeda91c67ea3cb4d5d68b52fa2a50016b8f57ad7252226620c292b3.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:40`
+- [PWD item 1222 · 250 mm dia HDPE pipe](../records/d3/d3ae16158fd7a05c5d636ef61bfc2016578b1ad51bd51faf6fab7e30b73549c1.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:41`
+- [PWD item 1223 · 250 mm HDPE plain tee/T-Y](../records/71/7150ba54d63af0163f95df441a5cba80c5946ff844b29c0495603e7a2690c9f8.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:42`
+- [PWD item 1224 · 250 mm HDPE plain bend](../records/20/203d0a6e34e41147e746a0a6c7b08340a7697b9b7d789042193ddb5231fc60c0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:43`
+- [PWD item 1225 · Electro fusion welding joint(up to 110 mm)](../records/5d/5df6606ba7c31b310043fa35f5be02bcbac00cee9471009629a77fe6791e3059.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0051:table:1:row:44`
+- [PWD item 1226 · Electro fusion welding joint(over 110 mm)](../records/83/833ed892fd725c92e317ea49180a4b10f5f46e7c65992497f6f3898a2f04de0c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:3`
+- [PWD item 1227 · 110 mm dia HDPE pipe for under-ground](../records/50/506b6297ebcc5272d215da36ece0144030017ac3af3c023896841e39abfcdb5b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0052:table:1:row:4`

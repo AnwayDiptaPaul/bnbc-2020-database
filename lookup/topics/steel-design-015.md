@@ -1,0 +1,42 @@
+# steel-design
+
+- [Additional doubler plate requirements for concentrated forces](../records/60/60c01561b7ed264633488f968beab99a89d3678d464e484990a1f387624783f9.json) · `bnbc:2020:p06:chapter:10:clause:10.10.10.9`
+- [Additional stiffeners requirements for concentrated forces](../records/4e/4e554939715a6adfd6d8202f821d9bbd5975bebffac661c8a80ef5b5655b5e06.json) · `bnbc:2020:p06:chapter:10:clause:10.10.10.8`
+- [Adjusted brace strength](../records/bc/bc99f27ac7933b272dca106889bf25114c2472884601d85696ee7bebcacdb75c.json) · `bnbc:2020:p06:chapter:10:clause:10.20.16.2.4`
+- [Affected Elements of Members and Connecting Elements](../records/2a/2a1f23007cf55ffc758ed0a072f4168dbb447fee8ac2926c4a3837e2afa86114.json) · `bnbc:2020:p06:chapter:10:clause:10.10.4`
+- [Alignment of column bases](../records/1b/1b26ebe7c9e306fc7eb74b16d22564bbe2edd922176a0b02945705c80cbdee25.json) · `bnbc:2020:p06:chapter:10:clause:10.13.6.1`
+- [Alignment of structural elements](../records/93/93f0e530c7d0a2d517445e06cfe9136353f5724c373a18222e00ce5187d6eaef.json) · `bnbc:2020:p06:chapter:10:clause:10.13.6.3`
+- [Anchor Rods and Embedments](../records/fb/fbc4e2142a9b9d002f3a824cddbcc0773802c4138fccf1f1135ff4343f62a430.json) · `bnbc:2020:p06:chapter:10:clause:10.10.9`
+- [Anchor rods and threaded rods](../records/32/32465cc0a984be73b4f5f0cf453574a0b0d8ec655013485fa9eda1090c5165b0.json) · `bnbc:2020:p06:chapter:10:clause:10.1.3.4`
+- [Approval](../records/f1/f1eb550b0adc53b11d293a2c15bd88387718998b1ee4192b5f90a8a37b0e980c.json) · `bnbc:2020:p06:chapter:10:clause:10.13.2.4`
+- [Area Determination](../records/ad/add434ecf5266a053c8b9e5b38f593f3e24db620f8b60d81be245f394ee13884.json) · `bnbc:2020:p06:chapter:10:clause:10.4.3`
+- [Authorization by owner](../records/51/5128c4248eab0a240472952cc93b068e92584a7516a98827ec8e62fcd1e87129.json) · `bnbc:2020:p06:chapter:10:clause:10.13.2.4.2`
+- [Base metal notch toughness](../records/73/73d978667b75e731b325848809bacf774c23f390032d29149728b923ef01b0cc.json) · `bnbc:2020:p06:chapter:10:clause:10.9.2.3`
+- [Beam and column limitations](../records/63/638c6180b9e2d213a2d9b9fb6369e5041306fc6c0dbfe5f23e9b28ccbeba7849.json) · `bnbc:2020:p06:chapter:10:clause:10.20.10.4`
+- [Beam and column limitations](../records/42/425b1af4d1dddce948fd600bff56def3c70979bfb5909a9e76065c383c9afdb3.json) · `bnbc:2020:p06:chapter:10:clause:10.20.11.4`
+- [Beam and column limitations](../records/00/005676d80413afa82d84604be3efdf2659e925a287a00a822067b6715eadfcc3.json) · `bnbc:2020:p06:chapter:10:clause:10.20.9.4`
+- [Beam copes and weld access holes](../records/f4/f4e2948ceed4deffcd4e5172ee09c0cda99881202a1b0d10f6fcb6fdf2edce2d.json) · `bnbc:2020:p06:chapter:10:clause:10.10.1.6`
+- [Beam flanges](../records/70/709e4ff2bef1988fb99697e5ed15d27fe98df43cf42ad5d430a593fb91103e51.json) · `bnbc:2020:p06:chapter:10:clause:10.20.10.4.2`
+- [Beam flanges](../records/f9/f94503b8658e6114021ec4c7c35f98e61c316b94855ec23f9a30a697969ab9bb.json) · `bnbc:2020:p06:chapter:10:clause:10.20.9.4.2`
+- [Beam outside link](../records/74/745b7dff0925128085ca32e1b8e6dd3bf271782edd4553c4de8a5687dc22ee74.json) · `bnbc:2020:p06:chapter:10:clause:10.20.15.6.2`
+- [Beam-to-column connections](../records/42/428102d6af850458a2e677edb76e134e90c4b9cbcf0360dedc416b6418c5fbdd.json) · `bnbc:2020:p06:chapter:10:clause:10.20.10.2`
+- [Beam-to-column connections](../records/7f/7fb44540a8f56eb95a493a58721c5c9f85480867f9d298f6f8cfd5300a126d11.json) · `bnbc:2020:p06:chapter:10:clause:10.20.11.2`
+- [Beam-to-column connections](../records/a2/a2da90704698813b4a6031d3dbf37ad488dfa96d6b1d4f7cfbe624ca975b4a35.json) · `bnbc:2020:p06:chapter:10:clause:10.20.15.7`
+- [Beam-to-column connections](../records/65/6527edfef56b9b96f334fe7e3eeb4727bea58fba7e91c3000e8c94704432c439.json) · `bnbc:2020:p06:chapter:10:clause:10.20.9.2`
+- [Beams](../records/5c/5ce5a962360b59e49c44e70254767854237b1b1c8d5f71b5fde70056dadc5223.json) · `bnbc:2020:p06:chapter:10:clause:10.19.3`
+- [Beams and columns](../records/be/be81a5e9202823c11298fd6f76834215bddc146e843e3e3b05fef9f33f4c41d1.json) · `bnbc:2020:p06:chapter:10:clause:10.20.16.5`
+- [Beams and Girders with Web Openings](../records/d8/d833d6c8206bce1c0a5123c42efef8a893489693a6c12045d7cb7d4ff4036a6a.json) · `bnbc:2020:p06:chapter:10:clause:10.7.8`
+- [Beams and Other Flexural Members](../records/51/5154769d073d9cc8f4ca25e36c696ca04ff46f59f3fa4cf55fd09d57f8a4662a.json) · `bnbc:2020:p06:chapter:10:clause:10.15.7`
+- [Bearing Strength](../records/72/725d11e4e3118109f39c2358648a68a12bd8e85a09b941cbc30b091e3c07eab6.json) · `bnbc:2020:p06:chapter:10:clause:10.10.7`
+- [Bearing strength at bolt holes](../records/d0/d058289fad24950ec48d483105b790ec3fbcd40283328eaa817cbd5e09b12d88.json) · `bnbc:2020:p06:chapter:10:clause:10.10.3.10`
+- [Block shear strength](../records/ec/ec8e7bd375115a45c5fadc52ff49d9df9a8fc8377ad92394bd59e3bfbdfeccfa.json) · `bnbc:2020:p06:chapter:10:clause:10.10.4.3`
+- [Bolted construction](../records/fc/fc96398702882f749236bfb7859f0d8b7a01f115da6029d87d83cb98d48e44c2.json) · `bnbc:2020:p06:chapter:10:clause:10.13.4.5`
+- [Bolted joints](../records/8e/8eed60c776154d2317d6055f20127e38f69cde47e4593b2d43f83ec0e4fba14d.json) · `bnbc:2020:p06:chapter:10:clause:10.20.7.2`
+- [Bolts and rivets](../records/c3/c3eca23f9d26f12c9bf0ccd00ddc05a824951d3cbc4848e4ba427ced9c75941d.json) · `bnbc:2020:p06:chapter:10:clause:10.9.2.5`
+- [Bolts and Threaded Parts](../records/7e/7ec83e73b034a35e7dbb4014a3a47f966bd9983ff8bc774c440853632b973f53.json) · `bnbc:2020:p06:chapter:10:clause:10.10.3`
+- [Bolts and Threaded Parts](../records/5a/5af15ab4dc5e57e01460723bfc989170b665344c93359b04da2e610d44123ae1.json) · `bnbc:2020:p06:chapter:10:clause:10.17.4`
+- [Bolts in combination with welds](../records/a0/a030762d1cfaf01b771e4d3a2508e23ab9503ff989961ea57ecaf7cd02069f27.json) · `bnbc:2020:p06:chapter:10:clause:10.10.1.8`
+- [Bolts, washers and nuts](../records/fa/fa28f6d98f633445105337d92a8774be7a672aae5af72aedadb885cccd6eea4b.json) · `bnbc:2020:p06:chapter:10:clause:10.1.3.3`
+- [Braced connections](../records/31/31daf7287f98cdc5a7951ed60121051eba8a38575705b2ebe6c650ca4b9c492c.json) · `bnbc:2020:p06:chapter:10:clause:10.20.9.7.1`
+- [Braced frames](../records/f5/f5d44da58536b59b1f98a758e68029b3d95f3f01a7ff181bf6fff200d7a15559.json) · `bnbc:2020:p06:chapter:10:clause:10.15.5.1`
+- [Braced-frame and shear-wall systems](../records/b2/b2cb96f93fae48406afa592dcc5234a3f6287d4892aa7f3a0533ea8d542429d5.json) · `bnbc:2020:p06:chapter:10:clause:10.3.1.2.1`

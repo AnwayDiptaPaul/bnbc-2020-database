@@ -1,0 +1,2377 @@
+{
+  "clean_text": "3266 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n2.7.3 Combinations of Load effects for Strength Design Method\nWhen strength design method is used, structural members and foundations shall be\ndesigned to have strength not less than that required to resist the most unfavorable\neffect of the combinations of factored loads listed in the following Sections:\n2.7.3.1 Basic combinations\n1. 1.4(D + F)\n2. 1.2(D + F + T) + 1.6(L + H) + 0.5(L or R)\nr\n3. 1.2D + 1.6(L or R) + (L or 0.8W)\nr\n4. 1.2D + 1.6W + L + 0.5(L or R)\nr\n5. 1.2D + 1.0E + 1.0L\n6. 0.9D + 1.6W + 1.6H\n7. 0.9D + 1.0E + 1.6H\nEach relevant strength limit state shall be investigated. Effects of one or more loads\nnot acting shall be investigated. The most unfavorable effect from both wind and\nearthquake loads shall be investigated, where appropriate, but they need not be\nconsidered to act simultaneously.\nExceptions:\n1. The load factor on live load L in combinations (3), (4), and (5) is\npermitted to be reduced to 0.5 for all occupancies in which minimum\nspecified uniformly distributed live load is less than or equal to 5.0\nkN/m2, with the exception of garages or areas occupied as places of\npublic assembly.\n2. The load factor on H shall be set equal to zero in combinations (6) and (7)\nif the structural action due to H counteracts that due to W or E. Where\nlateral earth pressure provides resistance to structural actions from other\nforces, it shall not be included in H but shall be included in the design\nresistance.\n3. For structures designed in accordance with the provisions of Chapter 6,\nPart 6 of this Code (reinforced concrete structures), where wind load W\nhas not been reduced by a directionality factor, it shall be permitted to use\n1.3W in place of 1.6W in (4) and (6) above.\nWhen a structure is located in a flood zone or in tidal surge zone, the following load\ncombinations shall be considered:\n1. In Coastal Zones vulnerable to tidal surges, 1.6W shall be replaced by\n1.6W+2.0F in combinations (4) and (6).\na\n2. In Non-coastal Zones, 1.6W shall be replaced by 0.8W+1.0F in combinations\na\n(4) and (6).\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25488,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25488,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "3266evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "3266 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.3104,
+        424.52157,
+        107.8704
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            97.3104,
+            424.52157,
+            107.8704
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 10.56,
+          "text": "2.7.3CombinationsofLoadeffectsforStrengthDesignMethod"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "2.7.3 Combinations of Load effects for Strength Design Method"
+    },
+    {
+      "bbox": [
+        125.9999,
+        115.34258,
+        486.13394,
+        125.86188
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            115.34258,
+            486.13394,
+            125.86188
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Whenstrengthdesignmethodisused,structuralmembersandfoundationsshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "When strength design method is used, structural members and foundations shall be"
+    },
+    {
+      "bbox": [
+        125.9999,
+        127.34288,
+        486.00906,
+        137.86188
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            127.34288,
+            486.00906,
+            137.86188
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "designedtohavestrengthnotlessthanthatrequiredtoresistthemostunfavorable"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "designed to have strength not less than that required to resist the most unfavorable"
+    },
+    {
+      "bbox": [
+        125.9999,
+        139.34288,
+        445.37402,
+        149.86188
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            139.34288,
+            445.37402,
+            149.86188
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "effectofthecombinationsoffactoredloadslistedinthefollowingSections:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "effect of the combinations of factored loads listed in the following Sections:"
+    },
+    {
+      "bbox": [
+        125.9999,
+        157.34288,
+        244.56756,
+        167.86188
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            157.34288,
+            244.56756,
+            167.86188
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "2.7.3.1Basiccombinations"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "2.7.3.1 Basic combinations"
+    },
+    {
+      "bbox": [
+        161.99893,
+        175.3107,
+        243.37582,
+        185.8707
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99893,
+            175.34288,
+            214.69441,
+            185.86188
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "1.1.4("
+        },
+        {
+          "bbox": [
+            214.68009,
+            175.3107,
+            222.28992,
+            185.8707
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "D"
+        },
+        {
+          "bbox": [
+            224.8802,
+            175.34288,
+            230.80164,
+            185.86188
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "+"
+        },
+        {
+          "bbox": [
+            233.39998,
+            175.3107,
+            239.83988,
+            185.8707
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "F"
+        },
+        {
+          "bbox": [
+            239.87965,
+            175.34288,
+            243.37582,
+            185.86188
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": ")"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 8,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "1. 1.4(D + F)"
+    },
+    {
+      "bbox": [
+        161.99686,
+        190.3106,
+        377.17437,
+        200.8707
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99686,
+            190.34288,
+            214.69242,
+            200.86188
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "2.1.2("
+        },
+        {
+          "bbox": [
+            214.67962,
+            190.3107,
+            222.28945,
+            200.8707
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "D"
+        },
+        {
+          "bbox": [
+            224.88045,
+            190.34278,
+            230.8019,
+            200.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "+"
+        },
+        {
+          "bbox": [
+            233.40023,
+            190.3106,
+            239.84014,
+            200.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "F"
+        },
+        {
+          "bbox": [
+            242.51993,
+            190.34278,
+            248.44137,
+            200.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "+"
+        },
+        {
+          "bbox": [
+            251.03966,
+            190.3106,
+            256.89986,
+            200.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            256.91946,
+            190.34278,
+            288.25556,
+            200.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": ")+1.6("
+        },
+        {
+          "bbox": [
+            288.11907,
+            190.3106,
+            293.97928,
+            200.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "L"
+        },
+        {
+          "bbox": [
+            296.63891,
+            190.34278,
+            302.56035,
+            200.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "+"
+        },
+        {
+          "bbox": [
+            305.15863,
+            190.3106,
+            312.76847,
+            200.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "H"
+        },
+        {
+          "bbox": [
+            312.83901,
+            190.34278,
+            344.17511,
+            200.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": ")+0.5("
+        },
+        {
+          "bbox": [
+            344.03862,
+            190.3106,
+            373.63843,
+            200.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "LorR"
+        },
+        {
+          "bbox": [
+            373.6782,
+            190.34278,
+            377.17437,
+            200.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": ")"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 22,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "2. 1.2(D + F + T) + 1.6(L + H) + 0.5(L or R)"
+    },
+    {
+      "bbox": [
+        349.91843,
+        194.1382,
+        352.60015,
+        201.04521
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            349.91843,
+            194.1382,
+            352.60015,
+            201.04521
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907,
+          "text": "r"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "r"
+    },
+    {
+      "bbox": [
+        161.99482,
+        205.3106,
+        338.77318,
+        215.8706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99482,
+            205.34278,
+            211.1638,
+            215.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "3.1.2"
+        },
+        {
+          "bbox": [
+            211.1995,
+            205.3106,
+            218.80933,
+            215.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "D"
+        },
+        {
+          "bbox": [
+            221.39883,
+            205.34278,
+            246.61443,
+            215.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "+1.6("
+        },
+        {
+          "bbox": [
+            246.59881,
+            205.3106,
+            252.45902,
+            215.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "L"
+        },
+        {
+          "bbox": [
+            257.75862,
+            205.34278,
+            266.53475,
+            215.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "or"
+        },
+        {
+          "bbox": [
+            269.15887,
+            205.3106,
+            275.59877,
+            215.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "R"
+        },
+        {
+          "bbox": [
+            275.63853,
+            205.34278,
+            293.77469,
+            215.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": ")+("
+        },
+        {
+          "bbox": [
+            293.75804,
+            205.3106,
+            299.61825,
+            215.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "L"
+        },
+        {
+          "bbox": [
+            302.1578,
+            205.34278,
+            326.60729,
+            215.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "or0.8"
+        },
+        {
+          "bbox": [
+            326.63745,
+            205.3106,
+            335.41722,
+            215.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "W"
+        },
+        {
+          "bbox": [
+            335.277,
+            205.34278,
+            338.77318,
+            215.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": ")"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 21,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "3. 1.2D + 1.6(L or R) + (L or 0.8W)"
+    },
+    {
+      "bbox": [
+        252.47862,
+        209.1382,
+        255.16034,
+        216.04521
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            252.47862,
+            209.1382,
+            255.16034,
+            216.04521
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907,
+          "text": "r"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "r"
+    },
+    {
+      "bbox": [
+        161.99582,
+        220.3106,
+        329.05258,
+        230.8706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99582,
+            220.34278,
+            211.16469,
+            230.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "4.1.2"
+        },
+        {
+          "bbox": [
+            211.1992,
+            220.3106,
+            218.80903,
+            230.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "D"
+        },
+        {
+          "bbox": [
+            221.39864,
+            220.34278,
+            243.08771,
+            230.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "+1.6"
+        },
+        {
+          "bbox": [
+            243.11834,
+            220.3106,
+            251.89811,
+            230.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "W"
+        },
+        {
+          "bbox": [
+            254.39792,
+            220.34278,
+            260.31937,
+            230.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "+"
+        },
+        {
+          "bbox": [
+            263.03742,
+            220.3106,
+            268.89763,
+            230.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "L"
+        },
+        {
+          "bbox": [
+            271.43718,
+            220.34278,
+            296.65335,
+            230.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "+0.5("
+        },
+        {
+          "bbox": [
+            296.63746,
+            220.3106,
+            302.49766,
+            230.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "L"
+        },
+        {
+          "bbox": [
+            307.79697,
+            220.34278,
+            316.57319,
+            230.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "or"
+        },
+        {
+          "bbox": [
+            319.07674,
+            220.3106,
+            325.51665,
+            230.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "R"
+        },
+        {
+          "bbox": [
+            325.55641,
+            220.34278,
+            329.05258,
+            230.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": ")"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 18,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "4. 1.2D + 1.6W + L + 0.5(L or R)"
+    },
+    {
+      "bbox": [
+        302.51727,
+        224.1382,
+        305.19899,
+        231.04521
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            302.51727,
+            224.1382,
+            305.19899,
+            231.04521
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907,
+          "text": "r"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "r"
+    },
+    {
+      "bbox": [
+        161.99623,
+        235.3106,
+        279.69856,
+        245.8706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99623,
+            235.34278,
+            211.1652,
+            245.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "5.1.2"
+        },
+        {
+          "bbox": [
+            211.1991,
+            235.3106,
+            218.80894,
+            245.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "D"
+        },
+        {
+          "bbox": [
+            221.39923,
+            235.34278,
+            243.0882,
+            245.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "+1.0"
+        },
+        {
+          "bbox": [
+            243.11884,
+            235.3106,
+            249.55874,
+            245.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "E"
+        },
+        {
+          "bbox": [
+            252.11876,
+            235.34278,
+            273.8082,
+            245.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "+1.0"
+        },
+        {
+          "bbox": [
+            273.83836,
+            235.3106,
+            279.69856,
+            245.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "L"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 13,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "5. 1.2D + 1.0E + 1.0L"
+    },
+    {
+      "bbox": [
+        161.99682,
+        250.3106,
+        283.72736,
+        260.8706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99682,
+            250.34278,
+            211.16568,
+            260.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "6.0.9"
+        },
+        {
+          "bbox": [
+            211.1996,
+            250.3106,
+            218.80943,
+            260.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "D"
+        },
+        {
+          "bbox": [
+            221.39873,
+            250.34278,
+            243.08771,
+            260.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "+1.6"
+        },
+        {
+          "bbox": [
+            243.11835,
+            250.3106,
+            251.89811,
+            260.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "W"
+        },
+        {
+          "bbox": [
+            254.39793,
+            250.34278,
+            276.08736,
+            260.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "+1.6"
+        },
+        {
+          "bbox": [
+            276.11753,
+            250.3106,
+            283.72736,
+            260.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "H"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 13,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "6. 0.9D + 1.6W + 1.6H"
+    },
+    {
+      "bbox": [
+        161.99653,
+        265.3106,
+        281.3287,
+        275.8706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99653,
+            265.34278,
+            211.16551,
+            275.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "7.0.9"
+        },
+        {
+          "bbox": [
+            211.20011,
+            265.3106,
+            218.80994,
+            275.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "D"
+        },
+        {
+          "bbox": [
+            221.39944,
+            265.34278,
+            243.08848,
+            275.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "+1.0"
+        },
+        {
+          "bbox": [
+            243.11911,
+            265.3106,
+            249.55901,
+            275.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "E"
+        },
+        {
+          "bbox": [
+            252.11903,
+            265.34278,
+            273.80848,
+            275.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "+1.6"
+        },
+        {
+          "bbox": [
+            273.71886,
+            265.3106,
+            281.3287,
+            275.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "H"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 13,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "7. 0.9D + 1.0E + 1.6H"
+    },
+    {
+      "bbox": [
+        125.99607,
+        283.34278,
+        486.14059,
+        293.86178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99607,
+            283.34278,
+            486.14059,
+            293.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Eachrelevantstrengthlimitstateshallbeinvestigated.Effectsofoneormoreloads"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "Each relevant strength limit state shall be investigated. Effects of one or more loads"
+    },
+    {
+      "bbox": [
+        125.9975,
+        295.34278,
+        486.09866,
+        305.86178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9975,
+            295.34278,
+            486.09866,
+            305.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "notactingshallbeinvestigated.Themostunfavorableeffectfrombothwindand"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "not acting shall be investigated. The most unfavorable effect from both wind and"
+    },
+    {
+      "bbox": [
+        125.9975,
+        307.34278,
+        485.99011,
+        317.86178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9975,
+            307.34278,
+            485.99011,
+            317.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "earthquakeloadsshallbeinvestigated,whereappropriate,buttheyneednotbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "earthquake loads shall be investigated, where appropriate, but they need not be"
+    },
+    {
+      "bbox": [
+        125.9975,
+        319.34278,
+        265.91438,
+        329.86178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9975,
+            319.34278,
+            265.91438,
+            329.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "consideredtoactsimultaneously."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "considered to act simultaneously."
+    },
+    {
+      "bbox": [
+        125.9975,
+        337.34278,
+        175.71448,
+        347.86178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9975,
+            337.34278,
+            175.71448,
+            347.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Exceptions:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "Exceptions:"
+    },
+    {
+      "bbox": [
+        149.99781,
+        355.3106,
+        486.00709,
+        365.8706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.99781,
+            355.34278,
+            305.72686,
+            365.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "1.Theloadfactoronliveload"
+        },
+        {
+          "bbox": [
+            311.39956,
+            355.3106,
+            317.25977,
+            365.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "L"
+        },
+        {
+          "bbox": [
+            322.91928,
+            355.34278,
+            486.00709,
+            365.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "incombinations(3),(4),and(5)is"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 55,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "1. The load factor on live load L in combinations (3), (4), and (5) is"
+    },
+    {
+      "bbox": [
+        173.99213,
+        367.34278,
+        486.00852,
+        377.86178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99213,
+            367.34278,
+            486.00852,
+            377.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "permittedtobereducedto0.5foralloccupanciesinwhichminimum"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "permitted to be reduced to 0.5 for all occupancies in which minimum"
+    },
+    {
+      "bbox": [
+        173.99765,
+        379.34278,
+        485.97904,
+        389.86178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99765,
+            379.34278,
+            485.97904,
+            389.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "specifieduniformlydistributedliveloadislessthanorequalto5.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "specified uniformly distributed live load is less than or equal to 5.0"
+    },
+    {
+      "bbox": [
+        173.99765,
+        390.6982,
+        486.03296,
+        401.86178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99765,
+            391.34278,
+            198.00593,
+            401.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "kN/m"
+        },
+        {
+          "bbox": [
+            197.88019,
+            390.6982,
+            201.32713,
+            397.6052
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.907,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            201.36057,
+            391.34278,
+            486.03296,
+            401.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": ",withtheexceptionofgaragesorareasoccupiedasplacesof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.907
+        },
+        {
+          "characters": 55,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "kN/m2, with the exception of garages or areas occupied as places of"
+    },
+    {
+      "bbox": [
+        173.99566,
+        403.34278,
+        244.43194,
+        413.86178
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99566,
+            403.34278,
+            244.43194,
+            413.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "publicassembly."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "public assembly."
+    },
+    {
+      "bbox": [
+        149.99967,
+        421.3106,
+        486.02948,
+        431.8706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.99967,
+            421.34278,
+            251.48899,
+            431.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "2.Theloadfactoron"
+        },
+        {
+          "bbox": [
+            254.16039,
+            421.3106,
+            261.77022,
+            431.8706
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "H"
+        },
+        {
+          "bbox": [
+            264.4808,
+            421.34278,
+            486.02948,
+            431.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "shallbesetequaltozeroincombinations(6)and(7)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 61,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "2. The load factor on H shall be set equal to zero in combinations (6) and (7)"
+    },
+    {
+      "bbox": [
+        173.99898,
+        433.3105,
+        486.10143,
+        443.8705
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99898,
+            433.34269,
+            301.53053,
+            443.86178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "ifthestructuralactiondueto"
+        },
+        {
+          "bbox": [
+            305.51975,
+            433.3105,
+            313.12958,
+            443.8705
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "H"
+        },
+        {
+          "bbox": [
+            317.04017,
+            433.34269,
+            415.7734,
+            443.86169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "counteractsthatdueto"
+        },
+        {
+          "bbox": [
+            419.64051,
+            433.3105,
+            428.42027,
+            443.8705
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "W"
+        },
+        {
+          "bbox": [
+            432.24007,
+            433.34269,
+            441.01619,
+            443.86169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "or"
+        },
+        {
+          "bbox": [
+            444.96031,
+            433.3105,
+            451.40021,
+            443.8705
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "E"
+        },
+        {
+          "bbox": [
+            451.43997,
+            433.34269,
+            486.10143,
+            443.86169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": ".Where"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 54,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "if the structural action due to H counteracts that due to W or E. Where"
+    },
+    {
+      "bbox": [
+        173.99512,
+        445.34269,
+        485.91838,
+        455.86169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99512,
+            445.34269,
+            485.91838,
+            455.86169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "lateralearthpressureprovidesresistancetostructuralactionsfromother"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "lateral earth pressure provides resistance to structural actions from other"
+    },
+    {
+      "bbox": [
+        173.99495,
+        457.3105,
+        486.09343,
+        467.8705
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99495,
+            457.34269,
+            319.29231,
+            467.86169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "forces,itshallnotbeincludedin"
+        },
+        {
+          "bbox": [
+            323.16,
+            457.3105,
+            330.76983,
+            467.8705
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "H"
+        },
+        {
+          "bbox": [
+            334.7953,
+            457.34269,
+            486.09343,
+            467.86169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "butshallbeincludedinthedesign"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 58,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "forces, it shall not be included in H but shall be included in the design"
+    },
+    {
+      "bbox": [
+        173.99794,
+        469.34269,
+        218.0304,
+        479.86169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99794,
+            469.34269,
+            218.0304,
+            479.86169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "resistance."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "resistance."
+    },
+    {
+      "bbox": [
+        149.99716,
+        487.34269,
+        486.12171,
+        497.86169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.99716,
+            487.34269,
+            486.12171,
+            497.86169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "3.ForstructuresdesignedinaccordancewiththeprovisionsofChapter6,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "3. For structures designed in accordance with the provisions of Chapter 6,"
+    },
+    {
+      "bbox": [
+        173.99747,
+        499.3105,
+        486.01998,
+        509.8705
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99747,
+            499.34269,
+            473.49891,
+            509.86169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Part6ofthisCode(reinforcedconcretestructures),wherewindload"
+        },
+        {
+          "bbox": [
+            477.24021,
+            499.3105,
+            486.01998,
+            509.8705
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "W"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 59,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "Part 6 of this Code (reinforced concrete structures), where wind load W"
+    },
+    {
+      "bbox": [
+        173.99547,
+        511.34269,
+        485.9873,
+        521.86169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99547,
+            511.34269,
+            485.9873,
+            521.86169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "hasnotbeenreducedbyadirectionalityfactor,itshallbepermittedtouse"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "has not been reduced by a directionality factor, it shall be permitted to use"
+    },
+    {
+      "bbox": [
+        173.99474,
+        523.3105,
+        355.90349,
+        533.8705
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99474,
+            523.34269,
+            187.16423,
+            533.86169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "1.3"
+        },
+        {
+          "bbox": [
+            187.1996,
+            523.3105,
+            195.97937,
+            533.8705
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "W"
+        },
+        {
+          "bbox": [
+            198.47918,
+            523.34269,
+            258.68848,
+            533.86169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "inplaceof1.6"
+        },
+        {
+          "bbox": [
+            258.71945,
+            523.3105,
+            267.49922,
+            533.8705
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "W"
+        },
+        {
+          "bbox": [
+            269.99904,
+            523.34269,
+            355.90349,
+            533.86169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "in(4)and(6)above."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 32,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "1.3W in place of 1.6W in (4) and (6) above."
+    },
+    {
+      "bbox": [
+        125.99711,
+        542.18268,
+        485.97941,
+        552.70168
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99711,
+            542.18268,
+            485.97941,
+            552.70168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Whenastructureislocatedinafloodzoneorintidalsurgezone,thefollowingload"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "When a structure is located in a flood zone or in tidal surge zone, the following load"
+    },
+    {
+      "bbox": [
+        125.998,
+        555.14269,
+        268.6089,
+        565.66169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.998,
+            555.14269,
+            268.6089,
+            565.66169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "combinationsshallbeconsidered:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "combinations shall be considered:"
+    },
+    {
+      "bbox": [
+        130.55832,
+        574.1905,
+        486.21309,
+        584.7505
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            130.55832,
+            574.22268,
+            373.30404,
+            584.74168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "1.InCoastalZonesvulnerabletotidalsurges,1.6"
+        },
+        {
+          "bbox": [
+            373.32019,
+            574.1905,
+            382.09996,
+            584.7505
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "W"
+        },
+        {
+          "bbox": [
+            389.03972,
+            574.22268,
+            486.21309,
+            584.74168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "shallbereplacedby"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 60,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "1. In Coastal Zones vulnerable to tidal surges, 1.6W shall be replaced by"
+    },
+    {
+      "bbox": [
+        143.99574,
+        587.1505,
+        315.10707,
+        597.7105
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99574,
+            587.18268,
+            157.16523,
+            597.70168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "1.6"
+        },
+        {
+          "bbox": [
+            157.1996,
+            587.1505,
+            165.97937,
+            597.7105
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "W"
+        },
+        {
+          "bbox": [
+            165.83916,
+            587.18268,
+            185.00825,
+            597.70168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "+2.0"
+        },
+        {
+          "bbox": [
+            184.91884,
+            587.1505,
+            191.35874,
+            597.7105
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "F"
+        },
+        {
+          "bbox": [
+            197.51891,
+            587.18268,
+            315.10707,
+            597.70168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "incombinations(4)and(6)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 31,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "1.6W+2.0F in combinations (4) and (6)."
+    },
+    {
+      "bbox": [
+        191.3985,
+        590.97811,
+        194.84544,
+        597.88511
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            191.3985,
+            590.97811,
+            194.84544,
+            597.88511
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907,
+          "text": "a"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "a"
+    },
+    {
+      "bbox": [
+        130.55737,
+        606.1105,
+        486.00428,
+        616.6705
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            130.55737,
+            606.14269,
+            257.13542,
+            616.66169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "2.InNon-coastalZones,1.6"
+        },
+        {
+          "bbox": [
+            257.16034,
+            606.1105,
+            265.94011,
+            616.6705
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "W"
+        },
+        {
+          "bbox": [
+            270.00065,
+            606.14269,
+            375.33399,
+            616.66169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "shallbereplacedby0.8"
+        },
+        {
+          "bbox": [
+            375.36033,
+            606.1105,
+            384.1401,
+            616.6705
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "W"
+        },
+        {
+          "bbox": [
+            384.12066,
+            606.14269,
+            403.29015,
+            616.66169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "+1.0"
+        },
+        {
+          "bbox": [
+            403.20034,
+            606.1105,
+            409.64024,
+            616.6705
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "F"
+        },
+        {
+          "bbox": [
+            417.24036,
+            606.14269,
+            486.00428,
+            616.66169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "incombinations"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 62,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "2. In Non-coastal Zones, 1.6W shall be replaced by 0.8W+1.0F in combinations"
+    },
+    {
+      "bbox": [
+        409.68,
+        609.9381,
+        413.12694,
+        616.8451
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            409.68,
+            609.9381,
+            413.12694,
+            616.8451
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907,
+          "text": "a"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "a"
+    },
+    {
+      "bbox": [
+        143.99576,
+        619.22268,
+        191.62054,
+        629.74168
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99576,
+            619.22268,
+            191.62054,
+            629.74168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "(4)and(6)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 43,
+      "margin_candidate": null,
+      "text": "(4) and (6)."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 44,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 218,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "3266 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   2.7.3 Combinations of Load effects for  Strength Design Method When strength design method is used, structural members and foundations shall be designed to have strength not less than that required to resist the most unfavorable effect of the combinations of factored loads listed in the following Sections: 2.7.3.1 Basic combinations  1. 1.4(D + F)  2. 1.2(D + F + T) + 1.6(L + H) + 0.5(Lr or R)  3. 1.2D + 1.6(Lr or R) + (L or 0.8W)  4. 1.2D + 1.6W + L + 0.5(Lr or R)  5. 1.2D + 1.0E + 1.0L  6. 0.9D + 1.6W + 1.6H  7. 0.9D + 1.0E + 1.6H Each relevant strength limit state shall be investigated. Effects of one or more loads not acting shall be investigated. The most unfavorable effect from both wind and earthquake loads shall be investigated, where appropriate, but they need not be considered to act simultaneously. Exceptions:  1.  The load factor on live load L in combinations (3), (4), and (5) is permitted to be reduced to 0.5 for all occupancies in which minimum specified uniformly distributed live load is less than or equal to 5.0 kN/m2, with the exception of garages or areas occupied as places of public assembly. 2.  The load factor on H shall be set equal to zero in combinations (6) and (7) if the structural action due to H counteracts that due to W or E. Where lateral earth pressure provides resistance to structural actions from other forces, it shall not be included in H but shall be included in the design resistance. 3.  For structures designed in accordance with the provisions of Chapter 6, Part 6 of this Code (reinforced concrete structures), where wind load W has not been reduced by a directionality factor, it shall be permitted to use 1.3W in place of 1.6W in (4) and (6) above. When a structure is located in a flood zone or in tidal surge zone, the following load combinations shall be considered: 1.  In Coastal Zones vulnerable to tidal surges, 1.6W shall be replaced by 1.6W+2.0Fa in combinations (4) and (6).  2.  In Non-coastal Zones, 1.6W shall be replaced by 0.8W+1.0Fa in combinations (4) and (6). BNBC 2020Part VIChapter 2",
+  "raw_text": "3266 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n2.7.3 Combinations of Load effects for Strength Design Method\nWhen strength design method is used, structural members and foundations shall be\ndesigned to have strength not less than that required to resist the most unfavorable\neffect of the combinations of factored loads listed in the following Sections:\n2.7.3.1 Basic combinations\n1. 1.4(D + F)\n2. 1.2(D + F + T) + 1.6(L + H) + 0.5(L or R)\nr\n3. 1.2D + 1.6(L or R) + (L or 0.8W)\nr\n4. 1.2D + 1.6W + L + 0.5(L or R)\nr\n5. 1.2D + 1.0E + 1.0L\n6. 0.9D + 1.6W + 1.6H\n7. 0.9D + 1.0E + 1.6H\nEach relevant strength limit state shall be investigated. Effects of one or more loads\nnot acting shall be investigated. The most unfavorable effect from both wind and\nearthquake loads shall be investigated, where appropriate, but they need not be\nconsidered to act simultaneously.\nExceptions:\n1. The load factor on live load L in combinations (3), (4), and (5) is\npermitted to be reduced to 0.5 for all occupancies in which minimum\nspecified uniformly distributed live load is less than or equal to 5.0\nkN/m2, with the exception of garages or areas occupied as places of\npublic assembly.\n2. The load factor on H shall be set equal to zero in combinations (6) and (7)\nif the structural action due to H counteracts that due to W or E. Where\nlateral earth pressure provides resistance to structural actions from other\nforces, it shall not be included in H but shall be included in the design\nresistance.\n3. For structures designed in accordance with the provisions of Chapter 6,\nPart 6 of this Code (reinforced concrete structures), where wind load W\nhas not been reduced by a directionality factor, it shall be permitted to use\n1.3W in place of 1.6W in (4) and (6) above.\nWhen a structure is located in a flood zone or in tidal surge zone, the following load\ncombinations shall be considered:\n1. In Coastal Zones vulnerable to tidal surges, 1.6W shall be replaced by\n1.6W+2.0F in combinations (4) and (6).\na\n2. In Non-coastal Zones, 1.6W shall be replaced by 0.8W+1.0F in combinations\na\n(4) and (6).\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

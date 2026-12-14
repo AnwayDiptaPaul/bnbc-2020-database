@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    194.27992,
+    637.7817,
+    417.62395,
+    647.7417
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 13,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.F.3:at:pdf-0229-line-0013-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.F.3",
+  "official_reference_id": "bnbc:2020:p03:figure:3.F.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 229,
+  "raw_line_sha256": "78e9d4b46fd6dc555dd3f2a003113db127d8c09c2c5b3d93904d0bd13899d612",
+  "raw_page": "raw/part-03/page-0229.json",
+  "raw_page_sha256": "2739e8c93b058c9d5ba20b55923b5efb3ddf3f56e0a30def59459ecdcaadc232",
+  "raw_text": "Figure 3.F.3 Minimum dimensions for primary road",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0229-l0013-6ba5a835594b.png",
+    "pdf_page": 229,
+    "pixel_bbox": [
+      469,
+      1262,
+      1362,
+      1944
+    ],
+    "pixels": [
+      893,
+      682
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "9d87506ce418acb0df29d03214114fc58e9e0726cd0d8bf155c0a2fc6ac2f391",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    156.6,
+    420.84,
+    453.84,
+    647.7417
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:F:clause:F.3"
+  ],
+  "text_offset": 0
+}

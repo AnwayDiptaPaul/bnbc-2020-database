@@ -1,0 +1,1 @@
+- [Orange B 40 · Re-rolling](../../../records/f9/f95da75a6c20af21d721192208619bd4ba5d6331ac28e9eed905931bb6b5a718.json) · PDF 477

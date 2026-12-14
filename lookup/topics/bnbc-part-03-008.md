@@ -1,0 +1,42 @@
+# bnbc-part-03
+
+- [Construction Type I-C](../records/c9/c954fa146ea497218941da8d49685d3558e679c3d14060121f3e874405f6d3d0.json) · `bnbc:2020:p03:chapter:3:clause:3.1.2.3`
+- [Construction Type I-D](../records/55/55ea77cfab434910c3d68eaf1d429dc3ccfff2a3b48679f99387191aa47d0b45.json) · `bnbc:2020:p03:chapter:3:clause:3.1.2.4`
+- [Construction Type I-E](../records/01/01c0ab8d15de02eb1877f011d26d160efd3348b10e8ecffed01ab759e81bd20e.json) · `bnbc:2020:p03:chapter:3:clause:3.1.2.5`
+- [Construction Type II-A](../records/6e/6eaced825dd4701fba362170c5d49b90a0fdfe1c9fb367df53cee1837dac3fd8.json) · `bnbc:2020:p03:chapter:3:clause:3.1.3.1`
+- [Construction Type II-C](../records/85/85da172b0962ce9c42215dc11494affab31640a0e854814a276dc40540c575d2.json) · `bnbc:2020:p03:chapter:3:clause:3.1.3.3`
+- [Construction Type II-D](../records/53/53005e74c658305e45a1438d52b3f441a23433b2244b5b3c0ae7d4144b62e5f7.json) · `bnbc:2020:p03:chapter:3:clause:3.1.3.4`
+- [Construction Type II-E](../records/5d/5d1bfb2c1f1a27409a9726f65df6f63cac5a5f90ce89ba20883f1c5a8b44cef4.json) · `bnbc:2020:p03:chapter:3:clause:3.1.3.5`
+- [Construction, Height and Allowable Area](../records/ea/eac2e0d90eb6a7ed9f9fbd80c290d6068da830e7d5423a695d68fc81353f910d.json) · `bnbc:2020:p03:chapter:2:clause:2.10.1`
+- [Construction, Height and Allowable Area](../records/7a/7a81466acff1b5223d9159f83d6b9ab8f84ef1aabd5fa6c9e2190c2b90d0a260.json) · `bnbc:2020:p03:chapter:2:clause:2.11.1`
+- [Construction, Height and Allowable Area](../records/19/19652e6f770382b97940f4c377992d91975ee62a2e75c0d20aaa175106d18f2c.json) · `bnbc:2020:p03:chapter:2:clause:2.12.1`
+- [Construction, Height and Allowable Area](../records/5b/5b6c9c4c668d70b02f03962c68b97eb91e980b52e7cd47053e5840d0b23ac7f4.json) · `bnbc:2020:p03:chapter:2:clause:2.13.1`
+- [Construction, Height and Allowable Area](../records/1b/1b590fa90437f9360b4257949cefee755cc937273a7848467c78fe4db307cde6.json) · `bnbc:2020:p03:chapter:2:clause:2.14.3`
+- [Construction, Height and Allowable Area](../records/b6/b6259dcc1b40bd9a7d6d19980b5ead573fc437cc90706dd0061cbda8789daff6.json) · `bnbc:2020:p03:chapter:2:clause:2.15.1`
+- [Construction, Height and Allowable Area](../records/d6/d61110b600c88328b1ae8aaa16191e6833a32694d6831de9626526596320c027.json) · `bnbc:2020:p03:chapter:2:clause:2.16.1`
+- [Construction, Height and Allowable Area](../records/79/799e25497cbadc3b8ab33ec51d6bbccfaab330f726faa7f9f7142cc0cabbef8a.json) · `bnbc:2020:p03:chapter:2:clause:2.5.1`
+- [Construction, Height and Allowable Area](../records/3c/3cb3af2bc18d7983d56dc24c0db6c42613cbe375da06417adb28d90c31f2053a.json) · `bnbc:2020:p03:chapter:2:clause:2.6.1`
+- [Construction, Height and Allowable Area](../records/ea/ea8c46d81c5624731c571ea5735ff3b16c91053863d6b7d148045d01b1154d18.json) · `bnbc:2020:p03:chapter:2:clause:2.7.1`
+- [Construction, Height and Allowable Area](../records/99/993e8fa92a768f083c10596ea6d518d5f9c5fa6d6e1efca47e3c230ed33a94bf.json) · `bnbc:2020:p03:chapter:2:clause:2.8.1`
+- [Construction, Height and Allowable Area](../records/9b/9b17854159c7a228167d68399014759ebb0fb45071262127194189e2607df674.json) · `bnbc:2020:p03:chapter:2:clause:2.9.1`
+- [Containment: The outflow from the drains shall be directed to a containment](../records/f1/f1b9cf240d99617bab81db7cc4f0b2d41911863ca45a4d807d856a8607485575.json) · `bnbc:2020:p03:chapter:2:clause:2.14.3.7`
+- [Control of residential density is a fundamental component of effective land use](../records/52/52e8c7db0fb416b179254823867adefede45f0a22add1c00ba71520523439e5b.json) · `bnbc:2020:p03:appendix:A:clause:A.3.1`
+- [Criteria for kitchen shall follow the basic guidelines of Part 3 Chapter 1.](../records/bf/bf1286eae7f76ea19548f78d1a507a85337fbfbff1384c0b058ee12460d32121.json) · `bnbc:2020:p03:appendix:B:clause:B.4.5.1`
+- [Custodial Institution for Physically Capable Adults (C2)](../records/6f/6ff225ed248950497e9676633ce515bd6eccc437e2e13d6c49daa041c9c00075.json) · `bnbc:2020:p03:chapter:2:clause:2.1.7.2`
+- [Custodial Institution for the Incapable Adults (C3)](../records/ad/adfe566c5a2ab8c0188cf6609f8b5922466cfbe17a2a07c2e73f2f9a1cdb4b3f.json) · `bnbc:2020:p03:chapter:2:clause:2.1.7.3`
+- [Damp-Proofing and Waterproofing](../records/d0/d055bb53d608e8f2504c52b6ab16b6c21c707605d97b5f39e9361c14a3029b9b.json) · `bnbc:2020:p03:chapter:1:clause:1.16`
+- [Daylighting and Supplementary Lighting System](../records/df/df8fac32ec6cb22098490a576ffdf41fdfce35ffb21e4fce601ccda0ca43f845.json) · `bnbc:2020:p03:chapter:4:clause:4.5.1`
+- [Definition and Typology](../records/44/445e28d34f35ed219fc2915441a1d97697876fdfc8c86f37734e2ee132c8734a.json) · `bnbc:2020:p03:appendix:E:clause:E.2`
+- [Definitions](../records/fc/fc07316a21d61d8c3892f0152223cf9609d98fe25b9c884275e79a7c060c8681.json) · `bnbc:2020:p03:appendix:D:clause:D.2.1`
+- [DEFINITIONS](../records/93/9308316a38771f5b46b85fd6857590c4c6591a0a15c6ed7e4b7e16c0e4d646ad.json) · `bnbc:2020:p03:appendix:F:clause:F.2`
+- [Definitions](../records/f7/f72ed9ab49e68d19e15f4963ceedf8637a1a55361c56586f934f2a8b5600867b.json) · `bnbc:2020:p03:chapter:4:clause:4.2`
+- [Density](../records/f8/f8337549460580ddfb9c3b3f57f0907e29ce3d5623c9b2fa320df533c04b0b8f.json) · `bnbc:2020:p03:appendix:B:clause:B.3.2`
+- [Density](../records/5a/5ad70a9d78e25df7472e47bda65e1908ac4116213a6e8db8b4000982975bc387.json) · `bnbc:2020:p03:appendix:C:clause:C.2.13`
+- [Detached Building](../records/9e/9ea870fd7330cba24bb1fcc55594a41d4b8403d41957d20a439e0b3082e04608.json) · `bnbc:2020:p03:appendix:E:clause:E.2.3`
+- [Directional Signs](../records/29/29b984ee1addb72238ae34d5d603515f32cc4cd211978fc28180d8d4627ff213.json) · `bnbc:2020:p03:appendix:D:clause:D.26.3`
+- [Directional signs](../records/62/6279ee30af9c4e06e1c7cb43fbceb025653b4febad67b24978023eebcdf78637.json) · `bnbc:2020:p03:appendix:D:clause:D.6.3.1`
+- [Door Operating Hardware](../records/9e/9e25f8ed1f671204b3e24ef61e485d0961adcf64f8daa75ff79eb40cb6fa3440.json) · `bnbc:2020:p03:appendix:D:clause:D.8.4`
+- [Drainage: The buildings and areas shall be provided with approved drainage](../records/a7/a73a02e836b505ea8dacb2e7ca8bcc64b6fe99e7db8b1bc493b521903ef11996.json) · `bnbc:2020:p03:chapter:2:clause:2.14.3.4`
+- [Drainage: The buildings and areas shall be provided with approved drainage](../records/f9/f9b4c8e4b8872edcb5b1413169b631c7bf2f2ffbedce50409e047126d44dbdb4.json) · `bnbc:2020:p03:chapter:2:clause:2.15.1.3`
+- [Due to the common walls, row or semi-detached houses shall be treated](../records/4c/4caa74189b1be185e08e6a3f9c7f02ad172a7f9e03dcb82cca8e7d6d447add44.json) · `bnbc:2020:p03:chapter:1:clause:1.8.7.5`
+- [Dwellings separation walls in semi-detached or row type development shall](../records/b4/b44174cb579a8459a37360f466e153143e8e6406063b13613829a37b78c88026.json) · `bnbc:2020:p03:chapter:2:clause:2.4.1.6`

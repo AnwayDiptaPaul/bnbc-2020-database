@@ -1,0 +1,9 @@
+# Compartment walls and sustainability upgrades
+
+- Duct and piping penetrations of an existing-building fire compartment wall · [Evidence](../records/54/54f84446875fcedf04a00f24abec79e593e271ac7af22b000c5dd846890c8ff5.json)
+  - BNBC 2020 Part 9, §2.1.2.4, PDF 8 · 2.1.2.4 Duct penetrations of this wall shall not be permitted. Ferrous or copper piping and conduit shall be allowed to penetrate or pass through the wall if the openings around such piping and conduit are sealed with impervious noncombustible materials sufficiently tight to prevent fire transfer of smoke or combustible gases from one side of the wall to the other side and are so maintained. (review: unreviewed; numeric use: prohibited)
+  - BNBC 2020 Part 9, §2.1.2.3, PDF 8 · 2.1.2.3 The fire resistance of the wall used for compartmentalization of a building shall not be less than that specified in subsections of Sec 2.4, Part 3 of this Code. (review: unreviewed; numeric use: prohibited)
+
+- Authority sustainability measures without alterations to an existing building · [Evidence](../records/36/36ef1fe7173d34f07c7f5338dc1039c2ba6b482d3fa2483afdecff1ebbe94445.json)
+  - BNBC 2020 Part 9, §2.3.1, PDF 10 · 2.3.1 When there are no proposals for additions, alterations or change of use, to make existing building stock sustainable, environmentally responsive and energy efficient, the Authority may propose necessary measures after evaluating the condition of the existing buildings. When it is found that environmental degradation is taking place or such is feared by experts, the measures to be proposed may include, but not restricted to the following: (a) introduction of renewable energy (b) installation of rainwater harvesting (c) installation of ground water recharge systems (d) introduction of low energy sources (review: unreviewed; numeric use: prohibited)
+

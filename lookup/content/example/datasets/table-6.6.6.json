@@ -1,0 +1,47 @@
+{
+  "label": "Table 6.6.6",
+  "pdf_page": 486,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/10/p0486.webp",
+  "l2_over_l1": [
+    0.5,
+    1,
+    2
+  ],
+  "rows": [
+    [
+      "alpha_f1*l2/l1 = 0",
+      "beta_t = 0",
+      100,
+      100,
+      100
+    ],
+    [
+      "alpha_f1*l2/l1 = 0",
+      "beta_t ≥ 2.5",
+      75,
+      75,
+      75
+    ],
+    [
+      "alpha_f1*l2/l1 ≥ 1",
+      "beta_t = 0",
+      100,
+      100,
+      100
+    ],
+    [
+      "alpha_f1*l2/l1 ≥ 1",
+      "beta_t ≥ 2.5",
+      90,
+      75,
+      45
+    ]
+  ],
+  "notes": "Interpolate between shown values. Read Eqs. 6.6.85–86 for beta_t and C and the continued interpolation note on page 487.",
+  "source_pages": [
+    486,
+    487
+  ],
+  "verification": "Checked both stiffness-group braces, all 12 percentages and interpolation notes."
+}

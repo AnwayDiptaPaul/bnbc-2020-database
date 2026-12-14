@@ -1,0 +1,36 @@
+- [3.6.3 · Sound Pressure Level](../records/8d/8d06eece3dacd8bc140081a5a766ae9a0c7e3bd2dbf6af75a00677b26e4118a0.json) · PDF 220
+- [3.6.4 · Diffusion of Sound](../records/fb/fb8e764094126bb5613d3a865bf0e1eebc43503dc6fe979c98b8b6ebc31a2833.json) · PDF 221
+- [3.7 · Speech Privacy](../records/63/6354fd357743f92da3e7a3d05bb7e8965c57d85d8de78550d5c49ddc98d06969.json) · PDF 221
+- [3.7.1 · Principle of Speech Privacy between Enclosed Spaces](../records/15/15cce3452f09bb13939261408a013076e54f83f58de9ab943585eb42ff269784.json) · PDF 221
+- [3.7.1.1 · When noise carries information, productivity and noise are related inversely.](../records/ff/ff78833c83b4da0b507819f3f9c1f67a12c61db906a6e7b060e40478592d8850.json) · PDF 221
+- [3.7.1.2 · The degree of speech privacy in a space is a function of following two factors:](../records/42/422ff4d1956cf5fec88cc4a94c1636aeab94864194b4b6e3cce73c8c9d241925.json) · PDF 221
+- [3.7.1.3 · In case of an airtight barrier between two rooms, the sound intensity level of t](../records/25/258ad88e7914e1091b60aa8501545480eb2ddee123cae579376cef1179f01d75.json) · PDF 221
+- [3.7.1.4 · Transmitted noise level IL is not annoying to a majority of adults, if a properl](../records/80/8095f1e35bf1b30c5ce69ed11d7056026d353b7e150258053f077b3d2ff8a5d0.json) · PDF 221
+- [3.7.1.5 · The upper intensity level of usable background masking sound is usually taken](../records/01/01f3c65ee9c9e7d30f970ac347df69340d15b8d863784102aa6ec57fc49c9fab.json) · PDF 221
+- [3.7.2 · Sound Isolation Descriptor](../records/84/8474b945e0f020aac47b7814f16eb9ad5ee243da7898f499c8e98a0874790b46.json) · PDF 221
+- [3.7.2.1 · For speech sound, a descriptive scale is shown in Table 8.3.6](../records/86/86720f9945ec923217911d0c7b77afab1b1355dfde7b6f31702f3c3f900cf15b.json) · PDF 221
+- [3.7.2.2 · Relation between barrier STC and hearing condition on receiving side with](../records/87/87d707ebb8d12c9c4d51f3123ebd1df34efeae59dbab3a17cc62b316e06ae3d4.json) · PDF 222
+- [3.7.3 · Speech Privacy Design for Enclosed Space](../records/de/de2ae5686ccf207ca0cf83424438a834c269195f48885028a5a9dc27435c6742.json) · PDF 223
+- [3.7.3.1 · Figure 8.J.1, Appendix J shows a Speech Privacy Analysis Sheet, which shall be](../records/b5/b58e7a0e4473d68c4cc8bbe032f65cfed89f8053e8560ac25a1b005da8ab76ce.json) · PDF 223
+- [3.7.3.2 · Following factors are involved in speech privacy rating of enclosed-space:](../records/03/03e2bbda0de1fed3913d4c6ad2e5991b2ba68093849c833375ddcb02621c4e77.json) · PDF 223
+- [3.8 · Sound Amplification System](../records/4d/4d898a123993f7df40e5eddf7633ad731afedca66888aca923b7576b8960f228.json) · PDF 224
+- [3.8.1 · Objectives and Design Criteria](../records/c5/c55c2b8637d73b24bf52bf6814c01e202767f11b12a58e942b071de21846ac03.json) · PDF 224
+- [3.8.1.1 · A well designed sound amplification system should augment the natural](../records/3f/3f2245c353ebc6bbdfc23752c83c4f3f901faa40e1fc60608f5f9c4ea4ff434d.json) · PDF 224
+- [3.8.1.2 · An ideal sound amplification system shall give the listener the desired loudness](../records/4b/4b3fa4c904a3d1d009a77633a2b715d3fcf496efd8befd5cc9bd7db1e373a4ec.json) · PDF 224
+- [3.8.1.3 · Spaces seating less than 500 (approximately, 1400 m3 volume) should not](../records/6b/6b10d864648277a243231adbed5cb69c991717550428b689c4a6fa8dd01f92f7.json) · PDF 224
+- [3.8.1.4 · The central type amplification system is preferred, in which a loudspeaker or a](../records/3e/3e07df46e7a5865e2d7c8ad24a937e7cb65dc003a8cf00fb482188a685a115b0.json) · PDF 224
+- [3.8.1.5 · A careful location of microphone should be chosen to avoid feedback of sound](../records/8e/8e4a67bd38fb1a8077df9702ae61f4d33a4014e094bdd77e6846b32ac1ea27fc.json) · PDF 224
+- [3.9 · Occupancy A: Residential Buildings](../records/7a/7af20f18425e4180a88860e1d3dc24f29a0fff8d4644721f0714e2fb68d042db.json) · PDF 224
+- [3.9.1 · Controlling Noise](../records/df/df6079214513ca84711bfe43e9ee4cf4084ef5bbc67e79fe97734dbdd12b82b4.json) · PDF 224
+- [3.9.2 · Space Layout](../records/55/55101edf821827eb3fd63377498be44929a4f36239f766cfc531a089620a3eec.json) · PDF 224
+- [3.9.3 · Sound Insulation Factors](../records/d0/d07e3b65445a2514486db328c285091dead4a8f83e25b2c64ea0cc225899f355.json) · PDF 225
+- [3.10 · Occupancy B: Educational and Occupancy C: Institutional Buildings](../records/5f/5f7ee0e35ee9e3a9f233ed353b5846295a8f293d5e76e2d5f7ae3d1b7eac4a6f.json) · PDF 226
+- [3.10.1 · Sources of Noise](../records/de/de0d5e221a68040ca1e742165c51d6e63d1f4930455150a0c9fb639ace5ba452.json) · PDF 226
+- [3.10.1.1 · Outdoor Noise: Measures shall be taken in planning and design to control noise](../records/e5/e53a309c9a282b2d5161b6fc4dc4389c4d6408580f2b9dca1b28b99b786e4f9b.json) · PDF 226
+- [3.10.1.2 · Indoor Noise:](../records/78/7863c7d5cd7f1a9e23c9f217902bc10b61fdf92f37a48504e37bd136efc7e282.json) · PDF 226
+- [3.10.2 · Planning and Design Requirements](../records/18/182c8292c9cc6e0697462e9413d71dd806a12f6cdea04d9f1cb44f71c2964534.json) · PDF 227
+- [3.10.2.1 · Site Planning: The school building shall be located as far away as possible](../records/5d/5db5a4ebc7c928be9042cc4d5f3d1649b7e25f17bdaeefa9f64c68879eef0466.json) · PDF 227
+- [3.10.2.2 · Activities and Space Layout: The minimum requirement for sound insulation in](../records/12/122082b775e69308ac2bcf074622e92ae5329443449f8b1ae609dcf32037e3b8.json) · PDF 227
+- [3.10.2.3 · Halls and Circulation Areas: The lobby, lounge areas etc. or other circulation](../records/d4/d4ed5bf9d731728f12468a8c7e962da3dc2cbdb9c6b7b6fa3699b18e65a0bae6.json) · PDF 227
+- [3.10.2.4 · Noise Reduction within Rooms: Lecture halls of educational institutions (with a](../records/f4/f456927804c7cd2bbd2bc3f79ed1d82bf8cf1b2fb317c24e9bcf9280387cfaac.json) · PDF 227
+- [3.11 · Occupancy D: Health Care Buildings](../records/49/49593caffd4ada14c657e998e74ef91d339abb331ae31e658250ffba78061ba0.json) · PDF 228

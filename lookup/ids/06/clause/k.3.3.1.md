@@ -1,0 +1,1 @@
+- [The provisions of Appendix K are not applicable to the design of anchors in](../../../records/2c/2cf53dad07312fd7c717c1a9aa431839d07c9ae4ad3b5280d181300df0cad837.json) · PDF 1265

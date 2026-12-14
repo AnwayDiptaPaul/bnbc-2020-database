@@ -1,0 +1,36 @@
+- [6.10.42 · Steel built-up compression element unstiffened reduction factor below lower limi](../records/c5/c519e93570d8694cf664b03a9b29180ca3a435aec697ff9ca42a12291647f758.json) · PDF 800
+- [6.10.43 · Steel built-up compression element unstiffened reduction factor in transition ra](../records/f6/f66d19c55477c82a3131e5a985d06ffb336b357f8d62bb91b1ad07322bb2e53d.json) · PDF 801
+- [6.10.44 · Steel built-up compression element unstiffened reduction factor at high width-to](../records/f3/f3a7019f987bacffc7744fec7f7bef2071d4267bc106e3cec1315bff0d6d7af1.json) · PDF 801
+- [6.10.45 · Single steel angle unstiffened reduction factor below lower limit](../records/6c/6ccc48d6a50b1e00a41a3ee954574ad0e3bf518abf4b1b62e4c792f8c440a7e9.json) · PDF 801
+- [6.10.46 · Single steel angle unstiffened reduction factor in transition range](../records/f4/f4bf66633e651a1f53af4476d146298900c41203e38276b11f0b5eb64f37f243.json) · PDF 801
+- [6.10.47 · Single steel angle unstiffened reduction factor at high width-to-thickness ratio](../records/88/881292529e6ce1e916280a60ef20b0495e5675aaae60fdfa2bb293cc90fd5567.json) · PDF 801
+- [6.10.48 · Steel tee stem unstiffened reduction factor below lower limit](../records/be/be3cf214292185ee10c4c8191a70b1a4baa37ac6e7d8ca147c5dc13c42654c03.json) · PDF 801
+- [6.10.49 · Steel tee stem unstiffened reduction factor in transition range](../records/ed/ed4b976a4701054562851aa57b1db6ea9c921ce52d1369bc57c48ec7d2ac1577.json) · PDF 802
+- [6.10.50 · Steel tee stem unstiffened reduction factor at high depth-to-thickness ratio](../records/7b/7bdb0e01789ce74e5292f895a7fa049a7ca6782032155f87663cf10f83eee986.json) · PDF 802
+- [6.10.51 · Reduction factor for stiffened slender steel compression elements](../records/65/650e969c4c16465c651964eaae7c891689b62c92d0720fa46a5423da9af8bbb2.json) · PDF 802
+- [6.10.52 · Effective width of uniformly compressed slender steel elements outside the squar](../records/c1/c12e04db4a8fe1676ffacdfcaa87da3170a558b49906f342f97ed5bd688d1d28.json) · PDF 802
+- [6.10.53 · Effective flange width of uniform-thickness square or rectangular slender steel ](../records/19/1928ab42dcfed25604efefc14af95a902682acf9d325951dec691ff21dd5438e.json) · PDF 803
+- [6.10.54 · Slenderness reduction for axially loaded circular steel sections](../records/76/769f0ae28860ef300e5e55202a9d679607e7c09b4d03ae5325d640e0ab98728a.json) · PDF 803
+- [6.10.55 · Steel lateral-torsional buckling moment-gradient factor Cb](../records/1a/1a5c1a0629eff044b9ceb988f45bf786492c7c695ef7ffb2386698fe257b6b60.json) · PDF 804
+- [6.10.56 · Yielding strength of compact steel I-shapes and channels bent about the major ax](../records/f7/f722fa204b01d85fcccb9b64d6780844dedb16ed7b50117599f43fb627ec9147.json) · PDF 806
+- [6.10.57 · Inelastic lateral-torsional buckling strength for compact steel I-shapes and cha](../records/76/7633338ea0182202a7b78a0ec95fdb358537b7f8215ef4eb5f2ad58889e9971e.json) · PDF 807
+- [6.10.58 · Elastic lateral-torsional buckling strength for compact steel I-shapes and chann](../records/fc/fcd334bcc9e34c257f1eb84de64d9887c0153433cb37b055b65974f4609ae7d2.json) · PDF 807
+- [6.10.59 · Elastic lateral-torsional buckling stress for compact steel I-shapes and channel](../records/43/437165aed51525e6a19bc12f0970de081b95bc5a7008699cb7a6867a7d9b23ce.json) · PDF 807
+- [6.10.60 · Yielding boundary unbraced length Lp for compact steel I-shapes and channels](../records/56/56198d57ca2cee0df3ba71a27b31479f910031a78a5e8028a331b63d634b3741.json) · PDF 807
+- [6.10.61 · Inelastic lateral-torsional buckling boundary Lr for compact steel I-shapes and ](../records/d7/d76d9244cbfd8f4e9e7aa09d76b2d1a18250994045b9f294005a0a407da0f555.json) · PDF 807
+- [6.10.62 · Effective radius rts for lateral-torsional buckling of compact steel I-shapes an](../records/ec/ec7b3ebcab0d82b820602bc917a98a1fa50f4ca92cc87f1957bd6bcb13edb272.json) · PDF 807
+- [6.10.63a · Lateral-torsional buckling coefficient c for a doubly symmetric steel I-shape](../records/10/1030ce0c8bf454b1a17d64a05d3f15f4f91ca2b580aa23644df4e742829d0fd6.json) · PDF 807
+- [6.10.63b · Lateral-torsional buckling coefficient c for a steel channel](../records/fc/fcfd4e765165e536b2c4e9c582364e3c2ec83caac6ce9c1144f8cc1a932fefff.json) · PDF 807
+- [6.10.64 · Compression flange local buckling strength for noncompact flanges on doubly symm](../records/bb/bb85e622aad6fa7793e46e86eb450a0607b382c08458d3b2dbd758e0b1d5ec72.json) · PDF 808
+- [6.10.65 · Compression flange local buckling strength for slender flanges on doubly symmetr](../records/42/42838543ceab716c3f22cc52537d9c91d7bf39a16d754307ad17798ecd4579a1.json) · PDF 808
+- [6.10.66 · Steel other I-shape major-axis compression flange yielding](../records/96/9653019a6f96778cb6f94dad236853031e1fababf8347a10dd1681e917436d55.json) · PDF 809
+- [6.10.67 · Inelastic lateral-torsional buckling strength for other steel I-shapes](../records/02/0260975ec9f48b7503f85f15d62aa6f1f729af3dd04504a8ea92c59931fd91ea.json) · PDF 809
+- [6.10.68 · Elastic lateral-torsional buckling strength for other steel I-shapes](../records/3f/3fc06fd37109cdc36b9cdee089db51a8f86215ab88dd7dda174137e388e5d548.json) · PDF 809
+- [6.10.69 · Compression flange yield moment for other steel I-shapes](../records/7e/7e7b6eda218ed9729d91163c3ce6adeacf795c477523a2d05834c293567c4e5d.json) · PDF 809
+- [6.10.70 · Elastic lateral-torsional buckling stress for other steel I-shapes](../records/1d/1d7fb1f9ca4fd03b99716490a22783e0855f8485d737b4b138362c2c6fc6e41a.json) · PDF 809
+- [6.10.71a · Flexural limiting stress FL for other steel I-shapes with Sxt/Sxc at least 0.7](../records/c0/c001b07becbdc6d4701d96bdea2218d071576811adacc03343b731fdbeeea6dd.json) · PDF 809
+- [6.10.71b · Flexural limiting stress FL for other steel I-shapes with Sxt/Sxc below 0.7](../records/be/be47fa064f03798627efa61bdc19b2d0164aca57d81fa0f5577052d099eead9a.json) · PDF 809
+- [6.10.72 · Yielding boundary Lp for other steel I-shapes](../records/41/415f5f6484aba7cc4881d7a46c1411a7860e9e47a01f494f8547a0daa658d51c.json) · PDF 810
+- [6.10.73 · Inelastic lateral-torsional buckling boundary Lr for other steel I-shapes](../records/ac/ac9740ec23f4c9fa61da05b36e97d51dbf62e35df54b489ff0bf00fe927f1558.json) · PDF 810
+- [6.10.74a · Compression-side web plastification factor for compact steel webs](../records/10/1000ce08d36ca719b17ffe2c26fb5e89486699acc8166aeb0dcfdcff25d979ad.json) · PDF 810
+- [6.10.74b · Compression-side web plastification factor above the compact steel web limit](../records/a0/a0618eb8ca1fffaf2e54e36f6e887ac29b4894b0a0990a1f53115b5fb45f1140.json) · PDF 810

@@ -1,0 +1,36 @@
+- [3.4.4(j) · Operation and Maintenance of Utility Services (j) · (j) Any other services which](../records/b5/b55266835e90f2ea295b3905b328e05d03e543c569f89a779cf33702af14f855.json) · PDF 16
+- [3.5 · Disposal of Application](../records/1b/1b75c587de0c9b933ffdc597419807b632886216f0f6a7f1c1dc190efe3e9925.json) · PDF 16
+- [3.5.1 · Subject to the submission of correct and complete application for the permits](../records/44/444c08a639cce3337e3a698a7d099e71b690b82a81571de42451aceb64fedb02.json) · PDF 16
+- [3.5.2 · The Building Official shall notify the applicant according to above table as the](../records/31/310a0e7ee5c07ac912c0af61ac8b4e666700aba75821e94843a3d2834e69911b.json) · PDF 17
+- [3.5.3 · Refusal of permit shall be accompanied with reason and the Building Official](../records/8d/8d0ed73a1480cc88d5bcde99201e4d03c783976a63e183a20e183c58811f0433.json) · PDF 17
+- [3.6 · Preparation And Signing of Drawings](../records/9a/9a1ca9ec1b96773efb8f1f8bab9beafd7d75e755bf78d5b0bd7b8ca6324e4466.json) · PDF 17
+- [3.6.1 · All drawings submitted for approval shall be prepared and signed by registered](../records/8e/8ea470caaa1aaf6feb409f7b91a636769efc9c983339ff17369f7a456e74058c.json) · PDF 17
+- [3.6.2 · The drawings shall also contain the signature, name and address of the owner.](../records/27/2754c29c0c4ae4145632291ddad13d20c1ffe87b3c8f6dcbfc31eeccadf8405d.json) · PDF 17
+- [3.6.3 · Subject to the classification and use of buildings, all drawings for approval an](../records/60/60346c674cbf5d633ddd61088dc526d7d830acef70df1771a433cd9c165e69a6.json) · PDF 17
+- [3.7 · Fees](../records/da/da40936fc8a28787b0d50e85bd717476c842f31aeb51d096d6794f31a8ea3a0f.json) · PDF 20
+- [3.8 · Responsibilities and Duties of The Owner](../records/5c/5c815813ec65a78eefef35e3541594a9640425fbe33cff91c56c48c100269ca7.json) · PDF 20
+- [3.8.1 · General](../records/ed/ed99ae095747914d13b8f173c2491d2c1412c7c9a1807c11dc63bb7fdc0b87d7.json) · PDF 20
+- [3.8.2 · Employment of Technical Personnel](../records/d7/d76e9cd72a979cb2d87307353b29e60d4f4c5ebcf1bd059c4eb4c7bc74f759a2.json) · PDF 20
+- [3.8.3 · Right of Entry](../records/82/828871c29624eb08ecbba227cf37b52a1592e231f187d4034252d44fe023b016.json) · PDF 20
+- [3.8.4 · Permits from Other Agencies](../records/f8/f8dd2d047bb2d491b65640b87fd32da9d861a9b5885f04eaad9a689d5dce59a5.json) · PDF 20
+- [3.8.5 · Information on Progressive Work](../records/1d/1d9067138135587d6facd5fbf0c0b8ccc7bc2314b416e8a720f99dee8f55455f.json) · PDF 20
+- [3.8.6 · Safety Measures](../records/26/26a8d6a186f28f46c433a6cf7a38ca578491e8772ad5a0ac17f26e3f75a3d19c.json) · PDF 20
+- [3.8.7 · Notice of Completion](../records/31/31c35321ad2a628b08ee7ba8f32b6eac64efa5f05ffdda8defec3c714ac103f5.json) · PDF 20
+- [3.8.8 · Documents at Site](../records/38/3821777041715482685a51ed81d436620a291ffe201866b0f865229920202822.json) · PDF 20
+- [3.8.9 · Live Load Posted](../records/94/94e6d43e0f9324edd6316d8a39f122b1241196e23d8308d813aa152c46d94f85.json) · PDF 21
+- [3.9 · Responsibilities and Duties of Technical Personnel](../records/ff/fff910a0e01ce0a38bc37e3f30acfdc4bbc6c9be14f9201b2377a2cbccf00b55.json) · PDF 21
+- [3.9.1 · To qualify as Architect, Engineer, Construction Supervisor (Architect or](../records/c9/c95bf7e0ef52ce5b2c451924eb5122de4ad3c0b3ba1f191376c466cc171b5c08.json) · PDF 21
+- [3.9.2 · Only technical professionals qualified under Sec 3.9.1 shall design, execute and](../records/a9/a9faee28faa8a824e95a56ff7ddea4c8f9c753c38ae5413122a72d26956f4f36.json) · PDF 21
+- [3.9.3 · Any lapses on the part of the technical personnel in delivering the requirements](../records/b3/b35a8e474c2aee618e294a361c0e7f68bef44e35906b7f9803a47b8d1d5fb0bd.json) · PDF 21
+- [3.10 · Inspection](../records/8d/8d41a327cd808f0795950f3c0fb7bea94812a3e2c989fe05e495ecdc59081417.json) · PDF 21
+- [3.11 · Unsafe Buildings](../records/7e/7ec5f2660cd027ca2cb57b18b34ee67edbe15f0c9126a5abbc67c72eabe6a2a9.json) · PDF 21
+- [3.11.1 · General](../records/93/93dd8450eefeace3b0cd416687cf32524fe6c8f76293efbcc760ea8a080147f6.json) · PDF 21
+- [3.11.2 · Examination](../records/3c/3c4f7e4167b0c08937abfd9cb318e58480b659cbf3e3eeb19010d71c7d14bf2e.json) · PDF 21
+- [3.11.3 · Notification](../records/8a/8a6bcccba00a20b2eb6aa1e577ab83f2436a44138f9c54dbfb6fc69e5ade09e0.json) · PDF 21
+- [3.11.4 · Disregard of Notice](../records/86/86c56733d355b6b8cce33d91ff84a8c0888bbed87b019bf1ec39f48ccae24530.json) · PDF 22
+- [3.11.5 · Cases of Emergency](../records/45/4506610a675f1c823a472d02c840e2f7f0ec254e97069c6b6d835ade7d7b82c3.json) · PDF 22
+- [3.12 · Demolition of Buildings](../records/d0/d0a60a9f7c41e34fc3bc2601f90c5bd39908fc2559d6a5b29efa3e9f5bdec031.json) · PDF 22
+- [3.13 · Validity of This Code](../records/9d/9dc5019e46aaef79b18c7c6e0c6e303c5ef656be308be310cd83d1c23e4f7c47.json) · PDF 22
+- [3.13.1 · Partial Invalidity](../records/0e/0ec2839f4f9104da55e597633c98621d5049fb53efb931b8e30f3f8038b99415.json) · PDF 22
+- [3.13.2 · Invalidity of Existing Buildings](../records/23/230b4eb6cd3fdd01b8776872245d31d72a4e2d42ea459aeacee9caf1cff4dcf4.json) · PDF 22
+- [3.14 · Architectural and Environmental Control](../records/be/be57c88490811515d2945d01f0facca3a7d13e1e7ac94aaebfa702f00142ad50.json) · PDF 23

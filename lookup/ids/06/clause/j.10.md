@@ -1,0 +1,1 @@
+- [Footings](../../../records/35/358e99229a4b83a70ccdf79323fafca2b960b4b6b547c61cfc0f12afe9527beb.json) · PDF 1254

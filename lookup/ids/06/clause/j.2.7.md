@@ -1,0 +1,1 @@
+- [Shear and Torsion](../../../records/cf/cf34b176b73fe5f074f746fc28658a10d2312d6f058728b402fe95aeff6b6179.json) · PDF 1238

@@ -1,0 +1,42 @@
+# bnbc-part-06
+
+- [Driving System Components](../records/f4/f4c6676bdab90ca9cc8eb2fac9b1edf3e923228d865713a4e7c34ba18df44815.json) · `bnbc:2020:p06:appendix:F:clause:F.6`
+- [Dual system](../records/b2/b28e625dab95cfeca83591fef0ab49fd6f4fdbec793f27e89b466de1b5532ff6.json) · `bnbc:2020:p06:chapter:1:clause:1.3.2.4`
+- [Dynamic Cone Penetration Test](../records/22/2219cc0914f977417ea6d3f77da1e8a1f23d1c98e1d5e035350088c477be5a1b.json) · `bnbc:2020:p06:appendix:D:clause:D.6`
+- [Dynamic effects](../records/f3/f3a46e5b1812c8da7045b9889bd209274b6ed7e60aa541933b1fd4ebfc24ebec.json) · `bnbc:2020:p06:chapter:1:clause:1.5.3.4`
+- [Edge Distance, Spacing & Thickness Required Against Splitting Failure](../records/48/48c85d94fcb5731d2998e8a19a9138fae230b5178dfbad4c12c605f711c967e1.json) · `bnbc:2020:p06:appendix:K:clause:K.8`
+- [Effect of haunches shall be considered both in determining moments and in the](../records/66/663e41b63c5b8975ba6d29d7d29abcafc97b76113b0e4b13824ae3a2be4c8989.json) · `bnbc:2020:p06:appendix:J:clause:J.7.4.4`
+- [Effect of haunches shall be considered both in determining the moments and in](../records/de/defbd5f4ec244f5fdd036a7a684747db8b46846cc05e42a6622ea605cd1bd65c.json) · `bnbc:2020:p06:appendix:J:clause:J.1.5.4`
+- [Effect of Rate of Penetration](../records/91/91361d234af26f35864c21e7a9b4378688ffb790f2e7bbe6e860b976bd42608f.json) · `bnbc:2020:p06:appendix:D:clause:D.7.8`
+- [Effective Span](../records/68/68c373d6ea42964ed79af412191a08895d9fb90fed8273d84d5db3e19442997a.json) · `bnbc:2020:p06:appendix:M:clause:M.2.3`
+- [Effective Span](../records/5c/5cce71e538f6df14b7d8faf044d38e9ef7d40976ee1cfd6826ab837784df4a34.json) · `bnbc:2020:p06:appendix:M:clause:M.3.3`
+- [Effective span of cantilevered beams or slabs shall be taken as its span to the](../records/78/782f04db8d30440cd8dc3bd39355dd093898a6c2a8420c8903fda32e1a5f015c.json) · `bnbc:2020:p06:appendix:J:clause:J.1.6.5`
+- [Empirical expressions for forces and moments (Fig.6.M.1) at critical](../records/f7/f774f8973477a9fdfab83155461f0f18585271ec8cd849b2d661c9d4b60e214e.json) · `bnbc:2020:p06:appendix:M:clause:M.1.3.1`
+- [Erection Drawings](../records/f7/f7401d89b44bec1119e1cb466864f18b0c7a22e2eb164e7a6b77525f626c3bd5.json) · `bnbc:2020:p06:appendix:S:clause:S.2.3`
+- [Essential Test Variables](../records/8d/8daabe3223ae1ae1778747228c948a96e8299ac6551a89000a115c1d89ad9905.json) · `bnbc:2020:p06:appendix:Q:clause:Q.5`
+- [Except as required in Sec K.3.3, the design of anchors shall satisfy,](../records/50/507310cf8bbc648affcc8bf48638abf5423171b67e8df912a20092022dda4911.json) · `bnbc:2020:p06:appendix:K:clause:K.4.1.1`
+- [Exposure Limitations on FCAW Electrodes](../records/dc/dcf1a14963c658495524b166707b54a62d149985fcc8ec7440ac3512ccc9ceaf.json) · `bnbc:2020:p06:appendix:S:clause:S.7.3`
+- [Figure 6.D.2 Figure 6.D.2 Schematic diagram of split spoon sampler](../records/4a/4a616dc29b753ca5da92f0127c4f018d34483653bec7fe6eeef4db08ebb8ba29.json) · `bnbc:2020:p06:figure:6.D.2:at:pdf-1160-line-0029-char-0000`
+- [Figure 6.F.4(a) Figure 6.F.4 (a) Driving system components; (b) Positioning of the components](../records/ab/ab5be38a2d48096d78b0263b04a0c4de91f139823c365b1844063f186cc69524.json) · `bnbc:2020:p06:figure:6.F.4(a):at:pdf-1193-line-0004-char-0000`
+- [Figure 6.I.4(a) Figure 6.I.4(a). If the stresses on the face of the nodal zone are the same in all three struts,](../records/8f/8fb8468418a6dedec78270476c1b90bcd15484a8f4c68533a759670d19e74892.json) · `bnbc:2020:p06:figure:6.I.4(a):at:pdf-1215-line-0012-char-0000`
+- [Figure 6.K.11(a) Figure 6.K.11(a) Hairpin anchor Figure 6.K.11(b) Edge reinforcement and](../records/a7/a771f34365dfb6907b746a9e1fa9709d8314c9c144a14d1e2d9496e2495bae15.json) · `bnbc:2020:p06:figure:6.K.11(a):at:pdf-1292-line-0017-char-0000`
+- [Figure 6.K.4(a) Figure 6.K.4(a) Calculation of ; and (b) calculation of for single anchors and](../records/0a/0a0fdc2872a0723634a52fc33b6529cb20e96fe8b6c936b8670bdbd1d356c0b8.json) · `bnbc:2020:p06:figure:6.K.4(a):at:pdf-1274-line-0008-char-0000`
+- [Figure 6.K.5 Figure 6.K.5 Tension in narrow members.](../records/25/2597c21be9549eb00e95ba12ccf5baa8ba992fee9baf60d04a09188597f4eccf.json) · `bnbc:2020:p06:figure:6.K.5:at:pdf-1275-line-0034-char-0000`
+- [Figure 6.K.8(a) Figure 6.K.8 (a) Calculation of . Figure 6.K.8 (b) Calculation of for](../records/29/29348ee02c9efa610b20ba6923b87787cdf9de4b69144713adb07f32b290f982.json) · `bnbc:2020:p06:figure:6.K.8(a):at:pdf-1287-line-0002-char-0000`
+- [Figure 6.K.8(c) Figure 6.K.8(c) Shear force parallel Figure 6.K.8(d) Shear force near a](../records/ee/ee2b0bb2b1314ef01b4c29e3e5a53c542421fce6ed5516b831a103d21706a831.json) · `bnbc:2020:p06:figure:6.K.8(c):at:pdf-1287-line-0004-char-0000`
+- [Figure 6.M.4 Figure 6.M.4 Support moment coefficients for saw-tooth stair](../records/4a/4a18c36b91d420b9033ff39240e3f4271fa7396c8642a27467f3e41caafe4555.json) · `bnbc:2020:p06:figure:6.M.4:at:pdf-1308-line-0002-char-0000`
+- [Filler Metal Diffusible Hydrogen](../records/38/38ab5c190ba9acd0a31aad927f1bd41948c7d4e2ed79d6c8dd570fc523f5032e.json) · `bnbc:2020:p06:appendix:S:clause:S.6.2`
+- [Filler Metal Packaging](../records/38/3818bd3c1e8e0e5179d4947b913b27687050bdbf68526a36e636ddb95a1a8f28.json) · `bnbc:2020:p06:appendix:S:clause:S.7.2`
+- [Flat Plates, Flat Slabs and Edge-Supported Slabs](../records/61/619d6053d2c65b21e95606387986f598c475e32afd0160f4f5dfaab3bb870bbc.json) · `bnbc:2020:p06:appendix:J:clause:J.4`
+- [Flexural Design of Slabs](../records/94/94b4da37898e3ba46c421da20a6d3429a496729c3b57ac85bce8639d84001ebd.json) · `bnbc:2020:p06:appendix:J:clause:J.5.4`
+- [Flexural members with overall depth to clear span ratio greater than 0.4 for](../records/f2/f21a104149dd9bcd6af02ff72235dfbe803fd6559d6fb9f4d800ceefe1db3a07.json) · `bnbc:2020:p06:appendix:J:clause:J.8.2.1`
+- [Flexural tension reinforcement shall be well distributed within the maximum](../records/84/84aa35b1595f56fe8e6f062fd2004c01ae21479a5540fce3739d01105cfb8b35.json) · `bnbc:2020:p06:appendix:J:clause:J.2.9.2`
+- [Flexure](../records/68/6828ee0b21fd975a6091c9e3c60da1df8a80b559b7cdbe3a48c78360cd8b2bf9.json) · `bnbc:2020:p06:appendix:J:clause:J.8.3`
+- [Floor and roof diaphragms](../records/ed/edff9217605ccd6c16b657ad58a7c59550f18df8d95c09bb082277271cf37686.json) · `bnbc:2020:p06:chapter:1:clause:1.7.3.8`
+- [Floor Design](../records/f1/f1b81fdc404407e17182690b01854e3e9e75ba7f8d64f0b898b171b8aedf6ca7.json) · `bnbc:2020:p06:chapter:1:clause:1.4.2`
+- [Floor Finish](../records/31/31c2f6ff619ab5bcf29b259b88e17402a76cabdec9291af2bedc6e0dda56afd8.json) · `bnbc:2020:p06:appendix:J:clause:J.1.8`
+- [For a single anchor in cracked concrete, the basic concrete breakout strength in](../records/f2/f2a1c9b629277c5e9aae5fde5ff69a5abb79c9f1ae6b18f06dc0784e7ee88920.json) · `bnbc:2020:p06:appendix:K:clause:K.6.2.2`
+- [For a single anchor or group of anchors in shear, the nominal strength, , shall](../records/fb/fb3ee96d4eb71fd1630fe515460f21af786df783ccfff55f19abe8a3dd672bdf.json) · `bnbc:2020:p06:appendix:K:clause:K.6.1.2`
+- [For a single headed stud or headed bolt, the pullout strength in tension, , for](../records/88/885e64c6a54962cf3b73fad3575c8b00d16785b90ffaa597ba27c2bbc181e1ae.json) · `bnbc:2020:p06:appendix:K:clause:K.5.3.4`
+- [For a single hooked bolt, the pullout strength in tension, , for use in Eq.](../records/ad/ad5726ea5dc99eff5e1ded15e4fc4b456b0cc367872620828b3a035247e0c34f.json) · `bnbc:2020:p06:appendix:K:clause:K.5.3.5`
+- [For a strut without longitudinal reinforcement, the nominal compressive](../records/c3/c3eb54d94d809215c735dabace03c99b5834b07158bbc2feb39f14e1f16e8f82.json) · `bnbc:2020:p06:appendix:I:clause:I.3.1`

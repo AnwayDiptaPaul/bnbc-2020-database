@@ -1,0 +1,42 @@
+# bnbc-part-06
+
+- [For all other cases, β = 0.60λ](../records/91/91a9a912aaf2543343f4195e1b79ff83f42240223a033e06a1c4dbbea29b0484.json) · `bnbc:2020:p06:appendix:I:clause:I.3.2.4`
+- [For an anchor in shear, the nominal strength governed by steel, , shall be](../records/66/663a7d70ea8bccbe4fc21bff09f594c5bc3e6df798da8c6891d02b17a9bb44a4.json) · `bnbc:2020:p06:appendix:K:clause:K.6.1.1`
+- [For anchors in concrete, strength reduction factor shall be as follows when the](../records/77/7764ff7180099d7599f9f71137a8043a97bba7fdaf3efd489d5d3b407c32d906.json) · `bnbc:2020:p06:appendix:K:clause:K.4.4`
+- [For anchors located in a region of a concrete member where analysis indicates](../records/d5/d5da0dee47210fe2a48f3176b13a3a96e05b82518dcb3fa0237ed17f58116ef3.json) · `bnbc:2020:p06:appendix:K:clause:K.6.2.7`
+- [For anchors where installation does not produce a splitting force and that will](../records/cf/cfbc2963a48a6fdde06f4237c9cb4e0fadba8a9f248f234795db72b6a2407904.json) · `bnbc:2020:p06:appendix:K:clause:K.8.4`
+- [For any anchor or group of anchors, the nominal strength shall be based on](../records/24/241d239116cadcc91ed1b011058516311368427b0dc7c520360a72f94e8d3eb2.json) · `bnbc:2020:p06:appendix:K:clause:K.4.2`
+- [For cast-in headed studs, headed bolts, or hooked bolts that are continuously](../records/c2/c2cb3d88953c640d8df8c719de94f11f2868fb3d3f6175a023b92f63198114bf.json) · `bnbc:2020:p06:appendix:K:clause:K.6.2.3`
+- [For continuous members, effective moment of inertia may be taken as the](../records/3c/3c16b6a2eef625ac9720c2e4f462a5a910878b541bae60f7e077d85e859b01da.json) · `bnbc:2020:p06:appendix:J:clause:J.2.10.5`
+- [For design of beams built integrally with supports, the use of moments at faces](../records/44/44c8fe201406bb16e79e38b8eae58135cb77a43840fe7816d7b4551b697c3462.json) · `bnbc:2020:p06:appendix:J:clause:J.1.6.3`
+- [For design of composite concrete flexural members, allowable horizontal shear](../records/33/334a3ee788ebe07148d9cd72160b2786075dad466410748a8c94dee89542b9b3.json) · `bnbc:2020:p06:appendix:J:clause:J.13.1`
+- [For multiple headed anchors with deep embedment close to an edge (ℎ](../records/f0/f0730d81af1630bab1507d4e40aac86fee761adbd46b18e9d97bd9028f9d80a8.json) · `bnbc:2020:p06:appendix:K:clause:K.5.4.2`
+- [For one-way ribbed and hollow slab construction, contribution of concrete to](../records/1c/1ce726fe040fcc8484f4fee8ab4d15528a498235356677b6a1392d0fb8949663.json) · `bnbc:2020:p06:appendix:J:clause:J.6.4`
+- [For single anchors or anchor groups loaded in tension, the modification factor](../records/2a/2a8cf0de0c87abae7be9e99cc651138c80828eb0024d6459caf26b9099399d75.json) · `bnbc:2020:p06:appendix:K:clause:K.5.2.5`
+- [For structural slabs of uniform thickness, minimum area and maximum spacing](../records/41/414454f7aa9f928ed19acb07e74671e795b6b1a95b9c6a931ebc3c4b24da1479.json) · `bnbc:2020:p06:appendix:J:clause:J.2.8.3`
+- [For struts in tension members, or the tension flanges of members, βs = 0.40](../records/ad/ad94f129c864ec201f8035f9fc0c9ca36ef0c833dffc428e3b7d7a9aa3e2c001.json) · `bnbc:2020:p06:appendix:I:clause:I.3.2.3`
+- [For struts located such that the width of the midsection of the strut is larger than](../records/2b/2b6e34a10d22328c17026ab240e695c01f32ecec25cd6f49cc4d56b39fb0bda8.json) · `bnbc:2020:p06:appendix:I:clause:I.3.2.2`
+- [For the purpose of analysis, the members of the frame shall be represented by](../records/4b/4b61b3f5c68752c8a9580be163255eee60dcd3599e4430357d5b031f2d807682.json) · `bnbc:2020:p06:appendix:J:clause:J.7.4.1`
+- [Formulae for Doubly Reinforced Beams : If the beam shall be](../records/6a/6afb0570bc16fa77793fa4f43ddb6328613901275d2a41d839e387512c86b353.json) · `bnbc:2020:p06:appendix:J:clause:J.2.6.3`
+- [Formulae for Singly Reinforced Rectangular Beams: If external bending](../records/4a/4af779900abed9292bb7a93747149603b3f3e8df5dbdd600ecf2a65dac2d5925.json) · `bnbc:2020:p06:appendix:J:clause:J.2.6.2`
+- [Framed Structures](../records/ef/efdefd2e950f2ea6e916bf8d9e441681c656e0f5fd06e6f5be4327b7e207833b.json) · `bnbc:2020:p06:appendix:J:clause:J.7`
+- [Framing below the base](../records/f7/f74754281dc77e423d9e8f44d86491ee3d58e17c4b2a9cb1e71dbd899321402a.json) · `bnbc:2020:p06:chapter:1:clause:1.7.3.9`
+- [Free Standing Stair (Landing Unsupported)](../records/0a/0aa6309aca6134a63a8280aac71c0bdece0a3c73e6941da661f6b436278f647b.json) · `bnbc:2020:p06:appendix:M:clause:M.1`
+- [Friction Ratio, R](../records/cf/cff29c23ba2d34031de8e4d42488d4757352ad29cb7fd7a561f3341f2d0904e3.json) · `bnbc:2020:p06:appendix:D:clause:D.7.10`
+- [Gas-Shielded Welding Processes](../records/0d/0de93a04c3ef78e6f9f5c794595d915ab9357d9c8432092a1870bd51ee6b5a34.json) · `bnbc:2020:p06:appendix:S:clause:S.6.3`
+- [General](../records/6f/6f483294feb05d0f0d85b591aaaff306825dd08974a2a937492f34ad6940cba5.json) · `bnbc:2020:p06:appendix:B:clause:B.1.1`
+- [General](../records/a8/a829e26f1b42a853f60b6733f728c6074cd40df830f627d23d54c5c46038118a.json) · `bnbc:2020:p06:appendix:J:clause:J.4.1`
+- [General](../records/be/be42963885b7f9719bf9363c30577316b3819448ada3d172899d5dce41eccd5c.json) · `bnbc:2020:p06:appendix:J:clause:J.8.2`
+- [General](../records/bc/bc6f23ea873c5c999d5a8e99586f83caf2c417f238301260064d1c3b62f350bc.json) · `bnbc:2020:p06:chapter:1:clause:1.2.1`
+- [General](../records/d2/d29277865811b50ca09c04db5159da37c3870cb54dab60a092c573e60759971c.json) · `bnbc:2020:p06:chapter:1:clause:1.3.1`
+- [General](../records/4f/4f5ce6543b909c5944f71a6238eec6b744cd6e754cafe6658ae644f5bc2e11ea.json) · `bnbc:2020:p06:chapter:1:clause:1.4.1`
+- [General](../records/d0/d0528c41c5ab89dd690e22d5721f12218d0304d86a3086702a22fb02361d21c5.json) · `bnbc:2020:p06:chapter:1:clause:1.5.1`
+- [General](../records/09/0905abd53069a1da54b4880816c28b7b6feac6f0c9ef0b07fb277c22c2ea3b12.json) · `bnbc:2020:p06:chapter:1:clause:1.6.1`
+- [General](../records/03/03cf2ec1e1b0594436924ccb6e92f54f393642ea85f91c16df2259fce34e18e3.json) · `bnbc:2020:p06:chapter:1:clause:1.7.1`
+- [General](../records/f6/f6794457fc5102a0b7f8e54603983e359510d1529dbad2f69857e8e2592445f0.json) · `bnbc:2020:p06:chapter:1:clause:1.8.1`
+- [General Principles and Requirements](../records/99/9929cb5a0fcd7e10251c97b11ae9b46015299a789dcd82bb60525afef5bed814.json) · `bnbc:2020:p06:appendix:J:clause:J.2.4`
+- [General Principles and Requirements](../records/db/dbbd87e22783fd9dda1e5f65922ea8213e3fd6651a29089c20fa214c7ffe2911.json) · `bnbc:2020:p06:appendix:J:clause:J.3.3`
+- [General Requirements](../records/aa/aa92419cb8a3aa18a644df929353f82a3f2da8a8e7fb30e69a6dd3349696b885.json) · `bnbc:2020:p06:appendix:K:clause:K.3`
+- [General Requirements](../records/e7/e7c5466d9b9222c96ad041aad9297469549f87a6f28fa0fdcc1efa29b7f1633c.json) · `bnbc:2020:p06:appendix:N:clause:N.2`
+- [General Requirements](../records/31/313e48ffe4c8b6e290f71e0f168eba50e252098feb17dcd8f8ee7299c6940171.json) · `bnbc:2020:p06:appendix:Q:clause:Q.6.1`
+- [General Requirements](../records/8c/8c099e1a850fb5a8df0fb8d570066c04f5d55d66f225735150bd83a5b24e76ec.json) · `bnbc:2020:p06:appendix:R:clause:R.6.1`

@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    125.9999,
+    620.1481,
+    486.086,
+    630.8551
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "source_bound_literal_bold_font_runs",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_shared_caption_page_context_unreviewed",
+  "force_full_page_context": true,
+  "identity_reconciliation": {
+    "classification": "caption_candidate",
+    "force_full_page_context": true,
+    "kind": "figure",
+    "literal_caption_label": "Figure 6.2.18(b)",
+    "occurrence_id": "bnbc:2020:p06:figure:6.2.18(b):at:pdf-0123-line-0039-char-0000",
+    "official_id": "6.2.18(b)",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Source visual grid reconciliation confirms a separate printed figure caption; no number inferred.",
+    "recover_from_font_runs": true
+  },
+  "image_tile_count": 2,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 39,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.2.18(b):at:pdf-0123-line-0039-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.18(b)",
+  "official_reference_id": "bnbc:2020:p06:figure:6.2.18(b)",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": "b",
+  "part": 6,
+  "pdf_page": 123,
+  "raw_line_sha256": "616bee7f9c1f53982b7df444295628425223d5d830d96fb302acc7009bf5ac3b",
+  "raw_page": "raw/part-06/page-0123.json",
+  "raw_page_sha256": "28fbeebb81a8a6b12255e1260b174d5d095bd6f37300e8a741dd6a60ffbac586",
+  "raw_text": "Figur e: 6a.2n.g1l8e( bo)f pNlaent ep orfe rsosuorf ef rocome fhfiocriieznotn, tCal N , dfeogrr emesain wind force resisting system (0.25<",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0123-l0039-c8c0face0361.png",
+    "pdf_page": 123,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "4a08195f0bc8fb93a5f2a32451c185f2021e3c1f90c0c61f0c3db0484659be1d",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_font_caption_label": "Figure 6.2.18(b)",
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.4.17"
+  ],
+  "text_offset": 0
+}

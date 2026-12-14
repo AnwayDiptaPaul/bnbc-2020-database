@@ -1,0 +1,54 @@
+{
+  "label": "Table 6.C.2",
+  "pdf_page": 1148,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/23/p1148.webp",
+  "title": "short-period site coefficient",
+  "columns": [
+    "soil type",
+    "Zone 1",
+    "Zone 2",
+    "Zone 3",
+    "Zone 4"
+  ],
+  "rows": [
+    [
+      "SA",
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      "SB",
+      1.2,
+      1.2,
+      1.2,
+      1.2
+    ],
+    [
+      "SC",
+      1.15,
+      1.15,
+      1.15,
+      1.15
+    ],
+    [
+      "SD",
+      1.35,
+      1.35,
+      1.35,
+      1.35
+    ],
+    [
+      "SE",
+      1.4,
+      1.4,
+      1.4,
+      1.4
+    ]
+  ],
+  "reconciled_grid": "layout/23/p1148-grid-02.json",
+  "grid_review": "Matched the five soil rows and four seismic-zone columns to the image.",
+  "verification": "Checked the 20 printed values. Matched the relevant short- or one-second spectrum to its source site coefficients within 0.001."
+}

@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    208.5547,
+    628.65298,
+    402.01678,
+    638.61308
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 22,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.K.7:at:pdf-1280-line-0022-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.K.7",
+  "official_reference_id": "bnbc:2020:p06:figure:6.K.7",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1280,
+  "raw_line_sha256": "20b5451e3577f7b866122e3dafd0412e610c34533b9ad1f2e4be87812ca4fb1b",
+  "raw_page": "raw/part-06/page-1280.json",
+  "raw_page_sha256": "f40432fb3357111993542da76df3633ee15e4d2e6fec2f312a76c225fd6085ca",
+  "raw_text": "Figure 6.K.7 Anchor reinforcement for tension.",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1280-l0022-27b078701f44.png",
+    "pdf_page": 1280,
+    "pixel_bbox": [
+      625,
+      1037,
+      1210,
+      1916
+    ],
+    "pixels": [
+      585,
+      879
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "60d509df22d390c2390d53e50b539743be4804f52e7fc1078a52899a484694e7",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    208.5547,
+    345.96,
+    403.08,
+    638.61308
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:K:clause:K.5.2.9"
+  ],
+  "text_offset": 0
+}

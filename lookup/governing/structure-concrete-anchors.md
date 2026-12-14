@@ -1,0 +1,37 @@
+# Anchors in concrete
+
+- Single anchor concrete tension breakout · [Evidence](../records/14/1406aef29aac968af8fc535264dee427345a0023304760dea5d8cab3c312a11d.json)
+- Anchor group concrete tension breakout · [Evidence](../records/c0/c05804987edc0e2119cdb7ba6ba1c5c7734ada3bed5e25d7805f5323fcac7d44.json)
+- Reference projected tension breakout area · [Evidence](../records/e6/e651ad67bfe31b30ca201660eb84278a2e7b15e957beb09879c0b3b37da70151.json)
+- Basic tension breakout strength · [Evidence](../records/61/617bb5025e5026682bbd4d476f4dd5ce3f1aa59739a478536cd47b03a392bf5d.json)
+- Basic tension breakout strength for deeply embedded anchors · [Evidence](../records/8f/8fe565fe8b02f0c32a6d38b3d68754a2448e540b2dc84efbbbf6d4fecf30598a.json)
+- Steel shear strength of cast-in headed studs · [Evidence](../records/18/1875b8ca8dcb49c385c657c78da6d70a9297e2b504d3d2edc9372ae1ed5d5d10.json)
+- Steel shear strength of bolts and qualifying post-installed anchors · [Evidence](../records/d3/d357f642064afc695b18b6bca8fd08c562ab8a455427c387faec5b453ed95004.json)
+- Single anchor concrete shear breakout · [Evidence](../records/4b/4b1188ccbeae47bbad8e5ba9fc777df8df67776093242766f4b64c11605a1b6e.json)
+- Anchor group concrete shear breakout · [Evidence](../records/17/17e1227380a32a9154f1ca258716bc6f7ce4b8c635a2bbe1751ee4dc182ae77b.json)
+- Reference projected shear breakout area · [Evidence](../records/70/704d71ec797e6d578ac24b078a34e34de8a45a137691d84d328efedda34449e2.json)
+- Basic concrete shear breakout near an edge · [Evidence](../records/4e/4ec520f137689edaafabbb809c2bb1894c990eca5ddb747ad9cad44ae1091df1.json)
+- Basic concrete shear breakout for continuously welded anchors · [Evidence](../records/91/91deff6a1b89660afab174beba2179788baf146d7c1ee7067fac715a567ae711.json)
+- Concrete shear breakout for a thin member · [Evidence](../records/fb/fbbf0d58bfa15cd61c17a03d630a34129d43c6d8d9cfc3010b3cb94790535c57.json)
+- Anchor interaction under combined shear and tension · [Evidence](../records/be/be253329f1a421fc35eca4ff5001b66ce0086612e50879fac167bd03731843e8.json)
+- Anchor design tension strength · [Evidence](../records/fe/fe7c53e4bce8b131f8953a032efcbb9245014f9defa6d942fb625a5e0b653d3c.json)
+- Anchor design shear strength · [Evidence](../records/c8/c832a506e615d1322b886d0c10bd1328be4b3b08c4961cf6e87cb4a89ec13f6a.json)
+- Anchor steel tension strength · [Evidence](../records/2c/2c9414ff72051d0c87f0385d640659ddfb97a89dee4758798d0acae821d8feb5.json)
+- Tension breakout eccentricity · [Evidence](../records/8e/8e40af34287709a5e0debb1aeb1f37401026d18419517ae1cee0c54e7dc1b7e6.json)
+- Pullout for cast-in headed anchors · [Evidence](../records/15/153f31e2d458fd7f2852ecc2c300c8db4fa47dbc06737f18c548ae1e5b555ae8.json)
+- Pullout for cast-in hooked anchors · [Evidence](../records/7d/7d5c303fee0c21616377ec568c0ec399b7c632bd5442becfe4ed7848dbecdc06.json)
+- Single headed anchor side-face blowout · [Evidence](../records/0b/0bd90291871c76cb73905077e6c4f3c4d495b043086a453ee7bfaa64dcb81070.json)
+- Headed anchor group side-face blowout · [Evidence](../records/41/417ef492eb6192e5c5ceb94326e4dcb999d8f396c63af80da841e94511f89ae8.json)
+- Shear breakout eccentricity · [Evidence](../records/3f/3fe509af8bd494f494868bae25ba2af4e68c94e9c3aa25eccd1b2e416922bd9d.json)
+- Single anchor concrete shear pryout · [Evidence](../records/ee/eec27eecb415b2b1890575a2f67e54ee3a149413c91faf1c0bb8be731d3e3ffa.json)
+- Anchor group concrete shear pryout · [Evidence](../records/b0/b047e5e0f69659da307f242269797abf8acb3e319cc9954a967f6c473edf1084.json)
+- Nominal anchor pullout strength · [Evidence](../records/30/3007062553d9bdc33c0d879dcdb5e1ddcc5bfb02e55ec1b3095acff6c834f258.json)
+- Concrete tension breakout by anchor arrangement · [Single anchor](../records/14/1406aef29aac968af8fc535264dee427345a0023304760dea5d8cab3c312a11d.json) · [Anchor group](../records/c0/c05804987edc0e2119cdb7ba6ba1c5c7734ada3bed5e25d7805f5323fcac7d44.json) · Identify whether one anchor or a group is loaded in tension.
+- Tension breakout edge factor by distance · [At least 1.5 times embedment](../records/a5/a5dd1ccdce812bf18a12b4936147fa3c47ce17b3a128c19e5ef75dc3eeba7339.json) · [Below 1.5 times embedment](../records/f7/f74863c8c1f4fec2481438e072811e8353138dc4bab568cba8158f97379f04ab.json) · Compare the minimum edge distance with 1.5 times the effective embedment.
+- Anchor tension splitting factor by edge clearance · [At or above critical edge distance](../records/2f/2fe811b5050856c12be1da0ae45fe80bcfb79befeb154deaf6870971ffb05220.json) · [Below critical edge distance](../records/fb/fbeee6adf185286a51232811dfe528e154f83415e22664f5e924367008f5fc27.json) · Identify whether the anchor is post-installed in uncracked concrete without reinforcement that controls splitting, then compare minimum and critical edge distances.
+- Anchor steel shear strength by anchor type · [Cast-in headed stud](../records/18/1875b8ca8dcb49c385c657c78da6d70a9297e2b504d3d2edc9372ae1ed5d5d10.json) · [Headed or hooked bolt, or qualifying post-installed anchor](../records/d3/d357f642064afc695b18b6bca8fd08c562ab8a455427c387faec5b453ed95004.json) · Identify the anchor type, whether the sleeve crosses the shear plane and whether there is a built-up grout pad.
+- Concrete shear breakout by anchor arrangement · [Single anchor](../records/4b/4b1188ccbeae47bbad8e5ba9fc777df8df67776093242766f4b64c11605a1b6e.json) · [Anchor group](../records/17/17e1227380a32a9154f1ca258716bc6f7ce4b8c635a2bbe1751ee4dc182ae77b.json) · Identify the anchor arrangement and direction of shear relative to the edge.
+- Shear breakout side-edge factor by distance · [Side edge at least 1.5 times loaded edge distance](../records/da/da2a9d70da8194a41c669e0284734b151016b91604520cc7064b8ab9558b1c33.json) · [Side edge below 1.5 times loaded edge distance](../records/12/125a4cb37e759a12694de162e7f8e498a8846cc3f6bbde33612f1efc8340aee0.json) · Compare the distance to the perpendicular edge with 1.5 times the distance to the loaded edge.
+- Anchor design strength by load direction · [Tension](../records/fe/fe7c53e4bce8b131f8953a032efcbb9245014f9defa6d942fb625a5e0b653d3c.json) · [Shear](../records/c8/c832a506e615d1322b886d0c10bd1328be4b3b08c4961cf6e87cb4a89ec13f6a.json) · Identify the load direction and the governing failure mode.
+- Concrete side-face blowout by anchor arrangement · [Single headed anchor](../records/0b/0bd90291871c76cb73905077e6c4f3c4d495b043086a453ee7bfaa64dcb81070.json) · [Headed anchor group](../records/41/417ef492eb6192e5c5ceb94326e4dcb999d8f396c63af80da841e94511f89ae8.json) · Identify the anchor arrangement, effective embedment, spacing and distances to both edges.
+- Concrete shear pryout by anchor arrangement · [Single anchor](../records/ee/eec27eecb415b2b1890575a2f67e54ee3a149413c91faf1c0bb8be731d3e3ffa.json) · [Anchor group](../records/b0/b047e5e0f69659da307f242269797abf8acb3e319cc9954a967f6c473edf1084.json) · Identify whether one anchor or a group is loaded and whether effective embedment is at least 65 mm.

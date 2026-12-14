@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    133.0799,
+    617.7415,
+    467.90042,
+    627.7015
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 26,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p08:figure:8.1.5:at:pdf-0103-line-0026-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "8.1.5",
+  "official_reference_id": "bnbc:2020:p08:figure:8.1.5",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 8,
+  "pdf_page": 103,
+  "raw_line_sha256": "b0560d55884de19a24e5dbc0c63a062e76d13f208bfe6b9bce9f403195ff61f1",
+  "raw_page": "raw/part-08/page-0103.json",
+  "raw_page_sha256": "17db1a87b283efa86dc05a8a30bb64c42a1605aec1a9ae4f17384d612a79bc40",
+  "raw_text": "Figure 8.1.5 Protected zone for Figure 8.1.6 Protected zone for horizontal",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p08/figure-p0103-l0026-eba67bb75b75.png",
+    "pdf_page": 103,
+    "pixel_bbox": [
+      399,
+      1368,
+      1404,
+      1884
+    ],
+    "pixels": [
+      1005,
+      516
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "3eca51278a96a85731f366c5e3ca3baee4e0293aeac8df94b8a94b38b1223d0b",
+    "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p08",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "source_region_bbox": [
+    133.0799,
+    456.12,
+    467.90042,
+    627.7015
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p08:chapter:1:clause:1.3.33.8"
+  ],
+  "text_offset": 0
+}

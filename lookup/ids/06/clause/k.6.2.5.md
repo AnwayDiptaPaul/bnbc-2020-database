@@ -1,0 +1,1 @@
+- [The modification factor for anchor groups loaded eccentrically in shear, ,](../../../records/ea/eab5a8f78866c61ea1d6fbd0c257eaaba9bef30a2b254eb24c404d10777c8f54.json) · PDF 1289

@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    192.71989,
+    244.095,
+    419.18198,
+    253.095
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.3.6:at:pdf-0345-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.3.6",
+  "official_reference_id": "bnbc:2020:p06:figure:6.3.6",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 345,
+  "raw_line_sha256": "a173dc83b32b93da653c537c1c8031d01940d9a88e1ab28370f82145c0d1f01b",
+  "raw_page": "raw/part-06/page-0345.json",
+  "raw_page_sha256": "879ae2ee93e62faf2c2b5c354e8988ea5957ccb5e038bd1c3b5360d8d4c4704c",
+  "raw_text": "Figure 6.3.6. Machine foundation supported on a soil mass",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0345-l0002-36e18a24cdc6.png",
+    "pdf_page": 345,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "f47193fce39ebbc49f68d159ba08bfda23155607eebefe115d12f9aaa09b070d",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:3:clause:3.20.2.4"
+  ],
+  "text_offset": 0
+}

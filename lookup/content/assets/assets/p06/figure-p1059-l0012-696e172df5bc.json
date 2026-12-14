@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    217.0799,
+    615.5815,
+    405.55339,
+    625.5415
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 12,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.11.10:at:pdf-1059-line-0012-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.11.10",
+  "official_reference_id": "bnbc:2020:p06:figure:6.11.10",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1059,
+  "raw_line_sha256": "7b2e7a6cb4cb0b47882eda08b9c93cc58ceb6df174c3e3dbef505c07568b9a55",
+  "raw_page": "raw/part-06/page-1059.json",
+  "raw_page_sha256": "ad33c865fdd08047ae73724c9e938bf4ddf39e143e734d9adfce6e47a2c55388",
+  "raw_text": "Figure 6.11.10 Typical finger joint geometry",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1059-l0012-696e172df5bc.png",
+    "pdf_page": 1059,
+    "pixel_bbox": [
+      631,
+      830,
+      1237,
+      1877
+    ],
+    "pixels": [
+      606,
+      1047
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "680d74ecd669a7b9d08f5b01a8b4f075f4c5375485094b9bbb782bfe5e3617f5",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    210.6,
+    276.96,
+    412.2,
+    625.5415
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:11:clause:11.11.2.6"
+  ],
+  "text_offset": 0
+}

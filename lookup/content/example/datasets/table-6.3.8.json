@@ -1,0 +1,162 @@
+{
+  "label": "Table 6.3.8",
+  "pdf_page": 266,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/06/p0266.webp",
+  "reconciled_grid": "layout/06/p0266-grid-01.json",
+  "grid_review": "The rotated column headings are backwards in the grid text and the load-bearing wall raft cells are merged. The reviewed dataset restores heading order and explicit nulls. Numeric values and notes were compared with the source rendering.",
+  "conditions": [
+    "isolated / sand and hard clay",
+    "isolated / plastic clay",
+    "raft / sand and hard clay",
+    "raft / plastic clay"
+  ],
+  "quantities": [
+    "total settlement mm",
+    "differential settlement as coefficient times L",
+    "angular distortion denominator for 1/n"
+  ],
+  "rows": {
+    "Steel Structure": [
+      [
+        50,
+        0.0033,
+        300
+      ],
+      [
+        50,
+        0.0033,
+        300
+      ],
+      [
+        75,
+        0.0033,
+        300
+      ],
+      [
+        100,
+        0.0033,
+        300
+      ]
+    ],
+    "RCC Structures": [
+      [
+        50,
+        0.0015,
+        666
+      ],
+      [
+        75,
+        0.0015,
+        666
+      ],
+      [
+        75,
+        0.0021,
+        500
+      ],
+      [
+        100,
+        0.002,
+        500
+      ]
+    ],
+    "panel walls": [
+      [
+        60,
+        0.002,
+        500
+      ],
+      [
+        75,
+        0.002,
+        500
+      ],
+      [
+        75,
+        0.0025,
+        400
+      ],
+      [
+        125,
+        0.0033,
+        300
+      ]
+    ],
+    "L/H = 2": [
+      [
+        60,
+        0.0002,
+        5000
+      ],
+      [
+        60,
+        0.0002,
+        5000
+      ],
+      null,
+      null
+    ],
+    "L/H = 7": [
+      [
+        60,
+        0.0004,
+        2500
+      ],
+      [
+        60,
+        0.0004,
+        2500
+      ],
+      null,
+      null
+    ],
+    "Silos": [
+      [
+        50,
+        0.0015,
+        666
+      ],
+      [
+        75,
+        0.0015,
+        666
+      ],
+      [
+        100,
+        0.0025,
+        400
+      ],
+      [
+        125,
+        0.0025,
+        400
+      ]
+    ],
+    "Water Tank": [
+      [
+        50,
+        0.0015,
+        666
+      ],
+      [
+        75,
+        0.0015,
+        666
+      ],
+      [
+        100,
+        0.0025,
+        400
+      ],
+      [
+        125,
+        0.0025,
+        400
+      ]
+    ]
+  },
+  "interpretation": "Panel walls are a multistorey RCC or steel frame. L/H rows apply to load-bearing walls. Null means the table describes that combination as unlikely.",
+  "notes": "The designer selects project limits. L is deflected wall or raft length or column centre spacing. H is the wall height from the footing. Intermediate L/H ratios may be interpolated.",
+  "verification": "Each visible row was compared in print order with the source text, including the distinct 0.0021 L and 0.002 L raft values for RCC."
+}

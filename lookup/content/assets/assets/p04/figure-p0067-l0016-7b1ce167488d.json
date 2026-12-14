@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    125.9999,
+    613.7817,
+    486.09268,
+    623.7417
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 2,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 16,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p04:figure:4.4.7:at:pdf-0067-line-0016-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "4.4.7",
+  "official_reference_id": "bnbc:2020:p04:figure:4.4.7",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 4,
+  "pdf_page": 67,
+  "raw_line_sha256": "8defc98c81ac7ac6b0225364a65cfc13575e80e5429c3b083b0d5a956c70a470",
+  "raw_page": "raw/part-04/page-0067.json",
+  "raw_page_sha256": "ebee5a937d6d4c9c22381f0222f958f20ba0c571e2aae3cbfb35d3033e3aa88d",
+  "raw_text": "Figure 4.4.7 Typical diagram for fire protection in different water supply zones of a",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p04/figure-p0067-l0016-7b1ce167488d.png",
+    "pdf_page": 67,
+    "pixel_bbox": [
+      377,
+      959,
+      1459,
+      1872
+    ],
+    "pixels": [
+      1082,
+      913
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "bd19eedeebaad4cc749f9c327ea988323ea1577b1f19dd333932539ce48aee66",
+    "source_pdf_sha256": "424375fd72f2db6f01111398a41fb13c88d841323299c34d3d49bdba53464a05",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p04",
+  "source_pdf_sha256": "424375fd72f2db6f01111398a41fb13c88d841323299c34d3d49bdba53464a05",
+  "source_region_bbox": [
+    125.9999,
+    319.68,
+    486.09268,
+    623.7417
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p04:chapter:4:clause:4.6.2.1"
+  ],
+  "text_offset": 0
+}

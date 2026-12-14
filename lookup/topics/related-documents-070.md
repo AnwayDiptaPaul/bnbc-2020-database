@@ -1,0 +1,42 @@
+# related-documents
+
+- [* পরিবেশগত পরিষেবার মূ ল্য প্রদান (Payment for Ecosystem Services)](../records/06/06095f4da3a3a72da960b1ce747aae7a605519639d8fa98e45e3f611f82a2063.json) · `dap:2022-2035:v1:pdf:0395`
+- [1.0 সূ চনা](../records/37/3752720fefef46f5414af7431c054ac8b603c52f2e0007384b2642efca8d0dd9.json) · `dap:2022-2035:v1:pdf:0029`
+- [1.0 সূ চনা](../records/e8/e81b0466ec339094504197a74bc3d83539b504f8a9681a16343c645cd0ad8ce0.json) · `dap:2022-2035:v1:pdf:0029:region:000`
+- [1.1 প্রেক্ষাপট](../records/7b/7b3fd871cbad0ccf76dc62ed61015c3b87e671cb04169a854cddddf85a49b0ab.json) · `dap:2022-2035:v1:pdf:0046`
+- [1.1 প্রেক্ষাপট](../records/bd/bd51c8f487d6fd4a268530d5eb699e83498c18b1608ca130c7ee58d223a87396.json) · `dap:2022-2035:v1:pdf:0046:region:000`
+- [1.1 সূ চনা](../records/19/19061aa8279e2b625924bde62af2ee03588adf1bc5855e51b793b89fb10bf638.json) · `dap:2022-2035:v2:pdf:0013:region:001`
+- [1.2 জনসংখ্যা প্রাক্কলন ও বিন্যাস](../records/90/9032e163aba5ba19b2d5cf662331b16fb9fb00f796af2589c612097c047aa71c.json) · `dap:2022-2035:v2:pdf:0014`
+- [1.2 জনসংখ্যা প্রাক্কলন ও বিন্যাস](../records/ed/edc75099b563b4a179c17a6c78a9bce38e1412b50dec8e15257cfa510d32a05e.json) · `dap:2022-2035:v2:pdf:0014:region:001`
+- [1.2 পরিকল্পনা এলাকা](../records/2a/2a8303fd278a912dde942098cd20e20aac645f8a5eb86927b3f9ab2e5ca7f538.json) · `dap:2022-2035:v1:pdf:0046:region:008`
+- [1.2.1 মহানগর অঞ্চল (Metropolitan Region): ধারণা ও ঢাকার বাস্তবতা](../records/80/805df63263bdf3872f769d16054586e3798817a0e472d10cae3222de6891dd9a.json) · `dap:2022-2035:v1:pdf:0046:region:010`
+- [1.2.2 পরিকল্পনা এলাকার ব্যাপ্তি ও গঠন](../records/d7/d7b672e70b94a5d7dc5f08a961705705e19d7ba0aab87ef5a9c7281534035755.json) · `dap:2022-2035:v1:pdf:0047`
+- [1.2.2 পরিকল্পনা এলাকার ব্যাপ্তি ও গঠন](../records/d1/d1fc365a2b5050779ba97606ac6a43f0685a376817c8f123b9178ebbfd30b004.json) · `dap:2022-2035:v1:pdf:0047:region:000`
+- [1.2.3 একনজরে পরিকল্পনার কিছু ম�ৌলিক উপাত্ত](../records/27/27782a649f705b260d9a9f4eb6994e7436364b95211e766575f308b190e392ff.json) · `dap:2022-2035:v1:pdf:0050`
+- [1.2.3 একনজরে পরিকল্পনার কিছু ম�ৌলিক উপাত্ত](../records/f7/f78e1f4474e639464790b8554104a37fb566473705c3e5fa17a1b27b8fba1b57.json) · `dap:2022-2035:v1:pdf:0050:region:000`
+- [1.3 উপ-অঞ্চল বিভাজন প্রক্রিয়া](../records/14/142e1ffc96f1b62658d287028da0fb7e73bbc89f8b64d0105624ba5528ccb8f8.json) · `dap:2022-2035:v2:pdf:0017`
+- [1.3 উপ-অঞ্চল বিভাজন প্রক্রিয়া](../records/2d/2d7aba75ca359b8c7b3a0c4742fea5537a17921ccbb0c00e2f7dfdd8a5ea3806.json) · `dap:2022-2035:v2:pdf:0017:region:000`
+- [1.3 বিশদ অঞ্চল পরিকল্পনা (DAP): শুরুর কথা](../records/d0/d093b1ea5a0206d8a2b0f100bd470696e2686354310ac336aff8452d9519428e.json) · `dap:2022-2035:v1:pdf:0051`
+- [1.3 বিশদ অঞ্চল পরিকল্পনা (DAP): শুরুর কথা](../records/cd/cdcbb3d81fd6cac1a17fdc85b1a41e5b3a407dc0e7047c40282a241e0dd60315.json) · `dap:2022-2035:v1:pdf:0051:region:000`
+- [1.4 উপ-অঞ্চলভিত্তিক নাগরিক সু বিধাদি](../records/5c/5ca2cb8405cef426d238f21870ea52d37ce6e42fe977e25998a7ea6854528c0b.json) · `dap:2022-2035:v2:pdf:0029`
+- [1.4 উপ-অঞ্চলভিত্তিক নাগরিক সু বিধাদি](../records/a5/a56846253cad729ebd45a7c8a3cac52aedae77afe1ffd22a794e796de7d11981.json) · `dap:2022-2035:v2:pdf:0029:region:000`
+- [1.4 বিশদ অঞ্চল পরিকল্পনার গঠন](../records/65/6536f5ad1d9ba7bf4f4a7a4786ca069360f1e2ecec0a9127d43e7dea7e69df49.json) · `dap:2022-2035:v1:pdf:0052:region:001`
+- [1.5 পরিকল্পনা প্রতিবেদনের বিন্যাস ও ব্যবহার পদ্ধতি](../records/e4/e4a37bd33409c634be22d404c0e405628339b7cd62ef01a5f232c55655e566b0.json) · `dap:2022-2035:v1:pdf:0053`
+- [1.5 পরিকল্পনা প্রতিবেদনের বিন্যাস ও ব্যবহার পদ্ধতি](../records/ee/ee408e57fb24af801b22094fcae9ebb2e0ca0cb55647e6dc665bde4d696c8ab1.json) · `dap:2022-2035:v1:pdf:0053:region:000`
+- [1.5.1 পরিকল্পনার 1ম খন্ডঃ বিষয় ও কার্যকারীতা](../records/71/7103ad31a70996f4a3f531aa0ce88fc89b72c18aeaf62139a9d47fb2a7699e48.json) · `dap:2022-2035:v1:pdf:0053:region:003`
+- [1.5.2 পরিকল্পনার 2য় খন্ডঃ বিষয় ও কার্যকারীতা](../records/ab/ab21d7dd1a214e3f27202bf73d2693b59a32fafcc7fb4f98fd513da7e5d7251d.json) · `dap:2022-2035:v1:pdf:0054:region:010`
+- [2.0 পরিকল্পনার ভিত](../records/d9/d9c60329dc01d1288bec3d1b71f695c838c876f03b8877f319fa90404891a30f.json) · `dap:2022-2035:v1:pdf:0031`
+- [2.0 পরিকল্পনার ভিত](../records/1f/1f423f59b0a67e26d099c814775bf65dc995199a1e9d1ce892bcbacdcd96c321.json) · `dap:2022-2035:v1:pdf:0031:region:000`
+- [2.1 ঢাকা (কেন্দ্রীয়) অঞ্চল](../records/9f/9f01bc99ae073520878983bb8245f7a67bf58f859748f70542f358a637f47289.json) · `dap:2022-2035:v2:pdf:0035`
+- [2.1 ঢাকা (কেন্দ্রীয়) অঞ্চল](../records/a4/a4a684398370da6dba9f378bf1dfedd3e8467b61d3361dc8f403c2c33a970318.json) · `dap:2022-2035:v2:pdf:0035:region:000`
+- [2.1 পরিকল্পনার অন্তর্নি হিত দর্শন](../records/7c/7ce637f32a1f094e28aa584b8a62e0ed751047ab52c39f989a07607ceae09be0.json) · `dap:2022-2035:v1:pdf:0057:region:001`
+- [2.1.1 ঢাকা কেন্দ্রীয় নগর এলাকা](../records/96/96a0df5404504d251f57da8a541b479452eda6586d4c4c34c503ed0efeb6045d.json) · `dap:2022-2035:v2:pdf:0039`
+- [2.1.1 ঢাকা কেন্দ্রীয় নগর এলাকা](../records/53/530ce139af1c2b724d5f8984b5ea5509d13a5c0d5c8ab354bb3d146c83875ce0.json) · `dap:2022-2035:v2:pdf:0039:region:000`
+- [2.2 পরিকল্পনার নীতিমালা](../records/76/764a20630cc4682b83b929e26748b9d2a4952c6320518eb03022a84d3cce5672.json) · `dap:2022-2035:v1:pdf:0058`
+- [2.2 পরিকল্পনার নীতিমালা](../records/85/853561387aa03f833d866abcafd6d745286635bb1c8c9d8fafa32f565d12f0ad.json) · `dap:2022-2035:v1:pdf:0058:region:002`
+- [2.2.1 নগর-প্রকৃ তি আর নাগরিকের জীবন ও জীবনযাত্রা](../records/4d/4d81650858f95d3cc5dbaf1cf2f0e4032f8b3520d52b5a192fba10df75c12488.json) · `dap:2022-2035:v1:pdf:0058:region:004`
+- [2.2.2 অংশীজনের অগ্রাধিকার ও চাহিদা](../records/6d/6dcb8f7e27364b6df9ea8a47e63a86b57cd9c6aac93ef83ea8f7f65aa7b84e96.json) · `dap:2022-2035:v1:pdf:0059:region:008`
+- [2.2.3 পরিকল্পনার মূ লনীতি](../records/23/23b42dc957c324452f8231b1d33f2f6e895d6c2486cbe2c9f31a203855cea19f.json) · `dap:2022-2035:v1:pdf:0059`
+- [2.2.3 পরিকল্পনার মূ লনীতি](../records/6e/6e79981f661f05cfb875a9520e0459769295d974f673dd53a65be47ad24aa13b.json) · `dap:2022-2035:v1:pdf:0059:region:004`
+- [2.2.4 পরিকল্পনার লক্ষ্য](../records/0d/0d715b5b66ed35378b35b5154ac56f62c82f8a24be9c86cd85b183c1a26a7f9f.json) · `dap:2022-2035:v1:pdf:0060`
+- [2.2.4 পরিকল্পনার লক্ষ্য](../records/bf/bf796dfcc502709b7acdede6353b6e856f78aeb03e50e3a07fd7c63b58c0bbb1.json) · `dap:2022-2035:v1:pdf:0060:region:000`

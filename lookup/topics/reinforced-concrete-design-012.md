@@ -1,0 +1,42 @@
+# reinforced-concrete-design
+
+- [Tie reinforcement around structural steel core](../records/15/15110f4d51d54d633212de4512b83a769bdaee3e6dffa2985ebc53428081c23a.json) · `bnbc:2020:p06:chapter:6:clause:6.3.13.8`
+- [Ties around the perimeter of each floor and roof, within 1.2 m of the](../records/39/39511f8edfc96966487afc6e20989684bf31773b5cb8c5b364d37d9f63b1b99d.json) · `bnbc:2020:p06:chapter:6:clause:6.10.5.2.4`
+- [To account for the use of lightweight concrete, unless specifically noted](../records/74/74d144098d31506be8a71bc4bccf85bf91d43d63fead8b91fd7dff255e7de0bf.json) · `bnbc:2020:p06:chapter:6:clause:6.1.8.1`
+- [Tolerances for both precast members and interfacing members shall](../records/b0/b0785fcbdc21289670f894df369cf2b482e84ceb4b1ede6fad3a5a287953aad9.json) · `bnbc:2020:p06:chapter:6:clause:6.10.2.3`
+- [Torsional members](../records/61/6139c53ee050699afacd882df3e7f7854d56f1a5844a231cfaf59833c9ca63ac.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.5`
+- [Torsional members (see Sec 6.5.7.2.3) shall be assumed to have a](../records/3c/3ce2ced885e6259defd2f6552a2872a3a0c216ec16a4804c2527cd15c023b421.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.5.1`
+- [Total factored static moment for a span](../records/5b/5bcc85e9d7aaf40e3cc91dfbeeb4e191c888a2e0eb76a311df3eb7385740a6bb.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.2`
+- [Total factored static moment, M ,for a span shall be determined in a](../records/07/0735028bb5fd65569b29f2006483395c42ef4fa353caff82bdced26aa826fbe6.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.2.1`
+- [Total test load shall be removed immediately after all response](../records/bb/bbd1c01d1c4bcb7b6c96fa2edbb159933a63153979660983ae965770b80f6a0a.json) · `bnbc:2020:p06:chapter:6:clause:6.11.4.5`
+- [Transverse reinforcement shall be designed to carry the factored](../records/7d/7d648511db4e82ef840b3248b012fe41564324e42a3ba77d8da282bce8e44b15.json) · `bnbc:2020:p06:chapter:6:clause:6.1.13.5.1`
+- [Two-way construction (non prestressed)](../records/a9/a999271b744890c7edc5837e8266e22ddc0f5dcb3803d4922191afc8f0bba8fc.json) · `bnbc:2020:p06:chapter:6:clause:6.2.5.3`
+- [Uniform test load shall be applied in a manner to ensure uniform](../records/5b/5b20f1d0a54e1dc762a84db77bc825cbe60cd430a5e9c205e0612c803be7ede1.json) · `bnbc:2020:p06:chapter:6:clause:6.11.4.3`
+- [Unless calculated in accordance with Sec 6.12.5.4, design of cross](../records/94/9418068703a57e71f05f49555155738428bd18e74fecfaaaab4639f88950de52.json) · `bnbc:2020:p06:chapter:6:clause:6.12.5.3`
+- [Unless otherwise demonstrated by an analysis, the horizontal length of wall](../records/76/76072b1c7555cf6723c865b33e316b61804e75094179c34d0f7a86cd9df7ec25.json) · `bnbc:2020:p06:chapter:6:clause:6.6.2.4`
+- [Unless shown by test or analysis that performance will not be](../records/cd/cdeafc1787196b5e123b8c52278286290d821a326131d2fd0b22673263b311d7.json) · `bnbc:2020:p06:chapter:6:clause:6.10.6.2.2`
+- [Unshored construction](../records/6e/6e13dccaf4e103ae7f2543c810d550c02bfd2dda40333591cf4cf98840e33834.json) · `bnbc:2020:p06:chapter:6:clause:6.2.5.4.2`
+- [V (3.5b d)](../records/98/985dec161c7a7e02873daf4f8a93e6ab406322bff43c858a0bbd1fd9ca2f895e.json) · `bnbc:2020:p06:chapter:6:clause:6.12.5.3.4`
+- [Vertical and horizontal reinforcement shall not be spaced farther apart](../records/99/9906c1338d648399d0d29e5e3244291f2aa22661de5aea3efbeb7597763e4d5a.json) · `bnbc:2020:p06:chapter:6:clause:6.6.3.5`
+- [Vertical reinforcement need not be enclosed by lateral ties if vertical](../records/6c/6c3b992e809119a21fb1514e9eb4e66a10d14060a6917ca2ad1fec4e68b53ef2.json) · `bnbc:2020:p06:chapter:6:clause:6.6.3.6`
+- [Vertical spacing of lateral ties shall not exceed 16 longitudinal bar](../records/18/186f02f6bf2ae45fa1d057d05ffff30b0b3105240f6e8c8d148d9eed8c75794f.json) · `bnbc:2020:p06:chapter:6:clause:6.3.13.8.4`
+- [Vertical tension tie requirements of Sec 8.1.12.3 shall apply to all](../records/97/973205f0b1dca8f76891338575e416b6a466d93677ab10e8a4f66db878f2fd78.json) · `bnbc:2020:p06:chapter:6:clause:6.10.5.1.3`
+- [Vertical tension ties shall be provided in all walls and shall be](../records/05/05157df1b12c13bbee7a765fa9a519c8fc01bd30ad6cc76654c9faa31f5fd0a1.json) · `bnbc:2020:p06:chapter:6:clause:6.10.5.2.5`
+- [Volumetric spiral reinforcement ratio, , shall be not less than the value](../records/75/75c337d3efb437b7cee524bb11711dd28f135d645e8eb9fa5936579fdc4d7b03.json) · `bnbc:2020:p06:chapter:6:clause:6.3.9.3`
+- [Walls](../records/e4/e4db80cd7d79a5c5800220e740e95cec21e0788906dfeeab6eb819e97a9e782c.json) · `bnbc:2020:p06:chapter:6:clause:6.6`
+- [Walls as Grade Beams](../records/cc/cc3029c587b4e0ebf5ac22286671cca59bff46d2ac9a6a08a0bca365d5e0ef7e.json) · `bnbc:2020:p06:chapter:6:clause:6.6.7`
+- [Walls designed as grade beams shall have top and bottom](../records/99/99f2436b1bdcbb5348b653c37ce70f778bbacd5829eb67cd0a4d926a2822c609.json) · `bnbc:2020:p06:chapter:6:clause:6.6.7.1`
+- [Walls designed by the provisions of Sec 6.6.8 shall satisfy Sections](../records/dc/dca77c0a4967b0adcafdc08bd399ba6e41b3240ccd83f01e7c43511caad1e430.json) · `bnbc:2020:p06:chapter:6:clause:6.6.8.2`
+- [Walls more than 250 mm thick, except basement walls, shall have](../records/90/900d4fcfb21c6725d7b1d148a592bf27b8d7055b6863ce8dd522ce361082eb96.json) · `bnbc:2020:p06:chapter:6:clause:6.6.3.4`
+- [Walls shall be anchored to intersecting elements, such as floors and roofs; or](../records/3e/3e2b1ae84dbdfbfe53d92b5fd3f89a56144cd923d063f7b00c047c48b7527eb7.json) · `bnbc:2020:p06:chapter:6:clause:6.6.2.6`
+- [Walls shall be designed for eccentric loads and any lateral or other loads to](../records/7e/7ea72e2cc246be54cf44db9779ec79dedac8a8ddaed9a448cd3e9246d321305f.json) · `bnbc:2020:p06:chapter:6:clause:6.6.2.1`
+- [Walls subject to axial loads shall be designed in accordance with Sections](../records/98/988f51ae1bc3decdc8f756a0ad5062d9a97b91a20e7aa098cfcc4f72feb1a5c5.json) · `bnbc:2020:p06:chapter:6:clause:6.6.2.2`
+- [When a composite member is a structural steel encased concrete core,](../records/b7/b7307cf8a2d1a3605f745dd8f9e6e05ce09bd96625934960cbaa898d359f6e29.json) · `bnbc:2020:p06:chapter:6:clause:6.3.13.6.1`
+- [When a drop panel is used to reduce the amount of negative moment](../records/8d/8d3cc720d3b938a84687bf8044f7765cb71049056b6e2568ee3eb0acb8d41b54.json) · `bnbc:2020:p06:chapter:6:clause:6.5.3.7`
+- [When approved by the designer, embedded items (such as dowels or](../records/0c/0c89a27fc0de331020dd176e49bf5486992765a97bccbc37d4f64cc8eba2f391.json) · `bnbc:2020:p06:chapter:6:clause:6.10.7.1`
+- [When burnt tile or concrete tile fillers of material having the same](../records/9c/9c6b4db146217bde556da0fe0fb42cae8f85f0d8da4e03a9681da6215b273f59.json) · `bnbc:2020:p06:chapter:6:clause:6.5.9.3.1`
+- [When computing A sx and I sx, longitudinal bars located within the](../records/da/dabf6c1f4f69dc305f2ac568fa34acbd3db4a9940c6bbce246fa7b201df4fb0e.json) · `bnbc:2020:p06:chapter:6:clause:6.3.13.6.2`
+- [When designing a connection using materials with different](../records/a1/a156141f6d55122c60d12b1588666e0fd90faed3f3c125bb897f26c5dd43297d.json) · `bnbc:2020:p06:chapter:6:clause:6.10.6.1.2`
+- [When permanent burned clay or concrete tile fillers of material having](../records/43/43b85144041d007d4447378b0e8703d95e8e5225e3e2680c0ea5fd22aab3ab43.json) · `bnbc:2020:p06:chapter:6:clause:6.1.14.5`
+- [When precast members are incorporated into a structural system, the](../records/85/85caa69e7584e7ffde0f8655ead7c6dad0bdb06109615cdf0dc5e0e4c553a606.json) · `bnbc:2020:p06:chapter:6:clause:6.10.2.2`
+- [When removable forms or fillers are used, which do not comply with](../records/d7/d7a483492972348754102edb41fb68aff1425df0cc651d20dd440ecfe7fd2f10.json) · `bnbc:2020:p06:chapter:6:clause:6.1.14.6`

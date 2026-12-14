@@ -1,0 +1,42 @@
+# bamboo-structures
+
+- [A truss is essentially a plane structure which is very stiff in the plane of the](../records/5e/5e0ae1a78ca2c7c8daf33de759681ea0d539ca39c387612c0ad71821195569ba.json) · `bnbc:2020:p06:chapter:4:clause:4.6.8.1`
+- [Accelerated air seasoning method gives good results. In this method, the](../records/38/3873ece6e40672e9c344462fe28a0d18e48d8b285b171268818e73073a4efad4.json) · `bnbc:2020:p06:chapter:4:clause:4.4.3.2`
+- [Air seasoning of split or half-round bamboo does not pose much problem](../records/35/355c1368f5dff02e4d65880a7e337f3cc91b0b5e5fb9bcd81b3610327920900d.json) · `bnbc:2020:p06:chapter:4:clause:4.4.3.1`
+- [All flexural members maybe designed using the principles of beam theory.](../records/e4/e42eba52d75b7c3d823f19dc39a9be96ebdc6608067450d9a5b8a4db624f5b81.json) · `bnbc:2020:p06:chapter:4:clause:4.6.6.1`
+- [All structural members, assemblies or framework in a building shall be](../records/ea/ea88d921fa582443038731580d3d1a6f06469d30aaee4cd7df8f77194f242f85.json) · `bnbc:2020:p06:chapter:4:clause:4.6.1`
+- [Anatomical Purpose Definitions](../records/c4/c4f1603a0dab30d518a41e5550db7557951756ea0a3ad09a45a4bd480498f949.json) · `bnbc:2020:p06:chapter:4:clause:4.2.1`
+- [Assemblies, Roof Trusses](../records/95/95624a5ede580aa6295d4f4f4615a501707766d6c2a1c0c98e532ec7cf7f85a7.json) · `bnbc:2020:p06:chapter:4:clause:4.6.8`
+- [Bamboo Column (Predominantly Loaded in Axial Direction)](../records/3d/3df0bbd368fec358a543cad101d12ab08d28826796216ed85c8783e511360d26.json) · `bnbc:2020:p06:chapter:4:clause:4.6.7`
+- [Bamboo Joints](../records/6e/6ec8c212e18fa7a81bd276c2381e4183852a53b0a10fa4446f607928134ae61b.json) · `bnbc:2020:p06:chapter:4:clause:4.7.1`
+- [Bearing joints](../records/f6/f6c9f7e60ef2dc149dbf5ea0f5621f03d1c0b9f35e10a16602563e344ca8ffbe.json) · `bnbc:2020:p06:chapter:4:clause:4.7.1.1.2`
+- [Boucherie Process](../records/a1/a1129fc9aa6e9e956ee7b8c2cba735f18d6635b4c1792bc7b1cfa31a39adb173.json) · `bnbc:2020:p06:chapter:4:clause:4.4.6.3`
+- [Broken, damaged and discolored bamboo shall be rejected.](../records/30/306287d670a2664a2d10c1d67842dbd305b5b36c1a82bb0b7c691a360b161849.json) · `bnbc:2020:p06:chapter:4:clause:4.4.5.3.3`
+- [Buckling calculation shall be according to Euler, with a reduction to 90](../records/40/40978859d0ed7c4246b1593e400df85060bc2cd6b1bb19b6a0fd2c5b9ae7d30b.json) · `bnbc:2020:p06:chapter:4:clause:4.6.7.3`
+- [Coefficient of Variation](../records/44/44a43cf66890c8456cb45ac3d8124173c0c3e8959568f9be331e1a8efda8adce.json) · `bnbc:2020:p06:chapter:4:clause:4.5.2`
+- [Columns and struts are essential components sustaining compressive forces](../records/e4/e440398707e5d46ceaae7a6e7f5f23a9b19ccecf19522652dd44f55e39512ae8.json) · `bnbc:2020:p06:chapter:4:clause:4.6.7.1`
+- [Curvature](../records/2f/2fe1e1a1f0a8dc8357586ae0b82b57f1dbe71583cc49407092c067ba123e7a19.json) · `bnbc:2020:p06:chapter:4:clause:4.4.5.1`
+- [Dead and immature bamboos, bore/GHOON holes, decay, collapse,](../records/08/085221150a16dc46c90b9799beb015be4fd70c55e186ec15b2b621b21e9b0abc.json) · `bnbc:2020:p06:chapter:4:clause:4.4.5.3.1`
+- [Defects and permissible characteristics](../records/b0/b0b95c31dcfb5dcf678acdce91c464fcaa7a80cc8a8a9a348943a56708cd7723.json) · `bnbc:2020:p06:chapter:4:clause:4.4.5.3`
+- [Definitions Relating to Defects](../records/e9/e9fa694ffe6f19b55cfdc61faedfc507d1fb655bb0fbbd13dd30f709f64281a3.json) · `bnbc:2020:p06:chapter:4:clause:4.2.3`
+- [Definitions Relating to Drying Degrades](../records/f6/f6cf039eda91ae6cd5473ebdf438cf9ef25364b602d3af1b91fc7410d59721ba.json) · `bnbc:2020:p06:chapter:4:clause:4.2.4`
+- [Design and Techniques of Joints](../records/d0/d07039a7c8c15abc8482d6cf100acadbd6cb0dbc814143456302061e24d797a8.json) · `bnbc:2020:p06:chapter:4:clause:4.7`
+- [Design Considerations](../records/7d/7db7b70ef04b71bc8db88a9f9d1c8c360e28f7ced61015327b9b8f944fd79074.json) · `bnbc:2020:p06:chapter:4:clause:4.6`
+- [Design of columns shall be based on one of the following two criteria:](../records/44/4428e68468be472d1e2d6be747f31368de1682f47908eba825a0242fa00ee8be.json) · `bnbc:2020:p06:chapter:4:clause:4.6.7.2`
+- [Diameter and length](../records/e4/e4344a30d569047d1ea3956909e726e8b74e8e427086bb53ed78f029daf2571f.json) · `bnbc:2020:p06:chapter:4:clause:4.4.4.1`
+- [Durability](../records/82/82cd3950edb1c791ef867943b638de676bd27c1b47024d8c2cc0b26d39339e65.json) · `bnbc:2020:p06:chapter:4:clause:4.4.6.1`
+- [Durability and Treatability](../records/61/619bc8e55e2b6136ccfc5bd5df29c343a8ec4c5a02be1c11f9578699cee21556.json) · `bnbc:2020:p06:chapter:4:clause:4.4.6`
+- [Factor of Safety](../records/22/22ea717c1b2d9b5dd360a01912a6324b39bb90d569293b99824753c4b53e27a6.json) · `bnbc:2020:p06:chapter:4:clause:4.5.1`
+- [Fish Plates/Gusset Plated Joints](../records/b6/b6e45a3f8c430ade12903d5624e1921fd254961999c41e27727bdcb3067c0e8a.json) · `bnbc:2020:p06:chapter:4:clause:4.7.1.3.4`
+- [Fixing methods and fastening devices](../records/f3/f31447aea2829b3bc364bfd2970a288edb29857c052fd3890c8d7f045cbd4373.json) · `bnbc:2020:p06:chapter:4:clause:4.7.1.3`
+- [Flexural Members](../records/b7/b7b531138b8cc382673ca42b5e290a8c98015861bf539410433870323a508e79.json) · `bnbc:2020:p06:chapter:4:clause:4.6.6`
+- [For any complete joint alternative for a given load and geometry, description](../records/d8/d86bc87afdf249fea43d8ca3b500714c8bfe38ef3b93d94470b170fdf6df946b.json) · `bnbc:2020:p06:chapter:4:clause:4.7.1.4`
+- [For change in duration of load other than continuous (long-term), the](../records/f3/f37df038fca5a7bbd0eb83aaad811d785e87514c7bf73947b38cca6a6e37573d.json) · `bnbc:2020:p06:chapter:4:clause:4.5.5`
+- [For members in compression, the effective length for in-plane strength](../records/48/484ad447f121a2f3b73aaeb45b180af564b903965b3f712d6a72b9e734b1f35a.json) · `bnbc:2020:p06:chapter:4:clause:4.6.8.4`
+- [For shear checks, conventional design procedure in accordance with Chapter](../records/d6/d692a893a03aa0d487153a211617ce83ac33920a64c6143705b7c5d42c60031a.json) · `bnbc:2020:p06:chapter:4:clause:4.6.6.5`
+- [For strength and stability, larger diameter thick walled sections of bamboo](../records/37/370d8d1a97db6b19f42309fc0620337167eec1c4b685eafe569d8f084e9a993b.json) · `bnbc:2020:p06:chapter:4:clause:4.6.7.4`
+- [For strength verification of members in compression and connections, the](../records/87/8780c4a49a6422d73705f70028e98d27311cddcfe753facd3ff3ca8c8fb637cd.json) · `bnbc:2020:p06:chapter:4:clause:4.6.8.5`
+- [Forces acting on a beam, being loads or reaction forces at supports, shall act](../records/9d/9deb10fcbf8f73b78c86178ef6760a7a34739d7649299575c6c6b59e9e05fb79.json) · `bnbc:2020:p06:chapter:4:clause:4.6.6.6`
+- [Gradation according to the Mean Outer Diameter](../records/01/0126dc1aa2cbef76ff58f12a15e9491560aa9cfcc95d8054cb800d9a6fdbbf7c.json) · `bnbc:2020:p06:chapter:4:clause:4.4.4.1.1`
+- [Grading of Structural Bamboo](../records/60/608d452485ab127721265963bc1d745c7b6b2fca7171d0a394a8d7f0b15b272c.json) · `bnbc:2020:p06:chapter:4:clause:4.4.4`
+- [Grouping](../records/45/4520ac80cfef703c13dd42d7059838ec47b8f79642d0be68d442bcd2114c447a.json) · `bnbc:2020:p06:chapter:4:clause:4.4.2`

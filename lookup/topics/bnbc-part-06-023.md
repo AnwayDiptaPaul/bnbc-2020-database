@@ -1,0 +1,42 @@
+# bnbc-part-06
+
+- [Shear strength provided by shear reinforcement](../records/48/4820b20f42cb22cb84b09d60a0a70027b200186948b466807e3dd8b85e37b272.json) · `bnbc:2020:p06:appendix:J:clause:J.2.7.4`
+- [Shear strength Vc may be computed more accurately by](../records/ff/ffa42ba7583c0ee2297a24aef74d2f2fe50caecf3f81706298a82345dfc0294e.json) · `bnbc:2020:p06:appendix:J:clause:J.8.4.7`
+- [Shear strengths provided by concrete and the limiting maximum strengths for](../records/2a/2aa4f83f4ca5e2f7b3ab68d79232ff86b25020b26cf7630c18cbde8748f03bce.json) · `bnbc:2020:p06:appendix:J:clause:J.9.4.1`
+- [Shear-friction provision of Sec 6.4.5 shall be applied with limiting maximum](../records/4c/4cab4c81d6fdf52f1a726a51c32d2f1a3d9941422a754c536e68b44249aeebfb.json) · `bnbc:2020:p06:appendix:J:clause:J.13.4`
+- [Shell and Auger Boring](../records/bb/bbc9a8c429a7d1811352749cb8c4df86c3f69c7a9707f0f5b1800c7aa3ed84b6.json) · `bnbc:2020:p06:appendix:D:clause:D.1.3`
+- [Shells and Folded Plates](../records/76/76fb3d6c621b7b3da159a36d9a345d5cf5843de091253c886337973411fa6d78.json) · `bnbc:2020:p06:appendix:J:clause:J.12`
+- [Shielding effect](../records/7e/7eee311cf910d57cbd7020a5965fd15a9c39a1adaebbf61f5b647fb6ed4b2a5e.json) · `bnbc:2020:p06:chapter:1:clause:1.5.3.3`
+- [Shop Drawings](../records/b2/b28fe1601254596094dceaa201889ccbb7d4a07a74cfe58fc040721f0e7b1cef.json) · `bnbc:2020:p06:appendix:S:clause:S.2.2`
+- [Similarity of Brace Test Specimen and Prototype](../records/8f/8fa18a8062e7e71bb4df4edc39ce0aff2231a9754197c0b9798dadd94126521d.json) · `bnbc:2020:p06:appendix:R:clause:R.5.3`
+- [Size of Members](../records/d8/d8c2b98687f09ca99e06635af44ad8d62ebeb3abdc6793520631fa65fe1c0167.json) · `bnbc:2020:p06:appendix:Q:clause:Q.5.2`
+- [Slenderness Effects](../records/4b/4b94d5e3fe4b9547feb617566907f7446dfb780967ce589cdb0f97d2add07149.json) · `bnbc:2020:p06:appendix:J:clause:J.3.4`
+- [Slenderness effects shall be included in accordance with the requirements of](../records/93/93030f6e008517713e0e0c8833c3bb67ee6aaa1f5c878c4bc4975ed3ea749740.json) · `bnbc:2020:p06:appendix:J:clause:J.3.4.1`
+- [Soil Capacities](../records/a7/a7cdc0686de8d909bd254c20333ece08012039199e5fc1411aa3e3963a7cd852.json) · `bnbc:2020:p06:chapter:1:clause:1.8.2`
+- [Soil Classification based on CPT Results](../records/87/87d0947ee680885003c1f5fac6a1bcb5643f9b3c4b328b097e7c29b6e49e1b87.json) · `bnbc:2020:p06:appendix:D:clause:D.7.13`
+- [Soil-structure interaction](../records/74/7411bde77f3f61ae35b8ae80c37ea0134e91975efd2941ca3601ac5d2f14c495.json) · `bnbc:2020:p06:chapter:1:clause:1.2.7.3`
+- [Solid or ribbed slabs built integrally with supports, with clear span not more](../records/76/7643cc9740a9438485080a5e2db09642eb5075c92590e0333b9b488358898dcf.json) · `bnbc:2020:p06:appendix:J:clause:J.1.6.4`
+- [Sounding/Probing](../records/b7/b7c282710cc866d8b5a20c548002bcc331d2badfe71bf91b894e3f9bdca9a708.json) · `bnbc:2020:p06:appendix:D:clause:D.1.5`
+- [Sources of Inelastic Rotation](../records/de/de2a4309413d5af9e27388c877143ca6d46aed52ab5a522e7dbf3014c3ed60a7.json) · `bnbc:2020:p06:appendix:Q:clause:Q.5.1`
+- [Span and Geometry](../records/d9/d98f18d706aea8bb311dfcd4479989993e61f92b17164fca537194fc7074f488.json) · `bnbc:2020:p06:appendix:M:clause:M.1.1`
+- [Span Length](../records/b2/b241745085c5e06bcf3e9da9d01ef612f0864024511e34e7075c4391f89420ea.json) · `bnbc:2020:p06:appendix:J:clause:J.1.6`
+- [Span Length](../records/67/6733cf23e4c8e16bdaaddeeb6c8552998800577d7b0e1d24b82ba014f6caaf5f.json) · `bnbc:2020:p06:appendix:J:clause:J.2.2`
+- [Span length of members not built integrally with supports shall be considered as](../records/14/14d9b3bcab62d0b22123eb684217c5a4795f9997ff4940b1678105aba2ed27fe.json) · `bnbc:2020:p06:appendix:J:clause:J.1.6.1`
+- [Special Considerations](../records/7b/7b4bb904c62f2e0593a0cd5d7a84a25dbb8f665ea0d50676b2558a7c2aaf0eda.json) · `bnbc:2020:p06:chapter:1:clause:1.4.7`
+- [Special structural system](../records/aa/aa85df83dc1a6912608d0a6fc7cca2eab8175183cb7d9b130abf2379e6742d7f.json) · `bnbc:2020:p06:chapter:1:clause:1.3.2.5`
+- [SPT Value and Density Index Relations](../records/10/1044eacb95087dfa3c2f9c7d657d09b2691bd670dd60ba439f384f8fb1d385bd.json) · `bnbc:2020:p06:appendix:D:clause:D.5.4`
+- [Stability Against Overturning and Sliding](../records/5f/5fa1435bbae37edd340ccb5ec948f6390612f02eddfa47f8fd3daca46b1c5bca.json) · `bnbc:2020:p06:chapter:1:clause:1.2.10`
+- [Stairs](../records/96/96ecde6661ca523ab0cc424663643e934e274de174febd5906d407e8705f7147.json) · `bnbc:2020:p06:appendix:J:clause:J.11`
+- [Standard Penetration Test](../records/2d/2d561f4ae2655e789e3e272daa5834355dd3f97fd459ad43ade2a09337c44dbd.json) · `bnbc:2020:p06:appendix:D:clause:D.5`
+- [Static Cone Penetration Test (Cpt)](../records/ed/edea8c7e64b0793d671469229fad06d4ab77ff8f82611c0cce92eae69ab643ee.json) · `bnbc:2020:p06:appendix:D:clause:D.7`
+- [Steel Strength of Anchor in Shear](../records/a7/a7ecd31fafbb38e7b0d3ffa89d130e664f65c5c450cf7d08223c909eecb113e3.json) · `bnbc:2020:p06:appendix:K:clause:K.6.1`
+- [Steel strength of anchor in tension](../records/d5/d57f80e05de2bd83cf17528a13b456c5f7439099930a9977f536595e4ecd75a9.json) · `bnbc:2020:p06:appendix:K:clause:K.5.1`
+- [Stiffness](../records/f4/f4c1dedac6cd3d113dc74d29dc6d8296bd0e2e6b87ee18a1a6bfa10636a5cc9c.json) · `bnbc:2020:p06:appendix:J:clause:J.1.5`
+- [Strength design of anchors shall be based either on computation using design](../records/92/92257bb7057071eae16249cb201dba6512f02a61c74770e0164749be3a7105f0.json) · `bnbc:2020:p06:appendix:K:clause:K.4.1`
+- [Strength of Nodal Zones](../records/bc/bcb36a9810f0cf209661fab122929cd89fc26aa7d7e84a4dcb4599e7019ad70a.json) · `bnbc:2020:p06:appendix:I:clause:I.5`
+- [Strength of Struts](../records/f6/f6597ec08c941469df1056758db9936d3c0bbd97564ee2d66479da928fc1bac4.json) · `bnbc:2020:p06:appendix:I:clause:I.3`
+- [Strength of Ties](../records/8d/8d5a9b2db62401994585cb6d62816d4b0ea4ef70a51055ca4fd4c08cb43fa5ab.json) · `bnbc:2020:p06:appendix:I:clause:I.4`
+- [Stress Reversal and Fatigue](../records/20/209923852793488346159757d6132f359df0c387b1624203a5cf22d995c43efa.json) · `bnbc:2020:p06:chapter:1:clause:1.6.3`
+- [Structural Configurations](../records/31/31a1ea92caabf303edfd193138b4808d62709da1ffd6fe203ac74dc5b60b3081.json) · `bnbc:2020:p06:chapter:1:clause:1.3.4`
+- [Structural Design Drawings and Specifications](../records/0f/0f6dbf5c3557655583685db0bd1e57476b811d62ecef957cbd697df211e793dc.json) · `bnbc:2020:p06:appendix:S:clause:S.2.1`
+- [STRUCTURAL DESIGN DRAWINGS AND SPECIFICATIONS,](../records/59/59944f26125369e4f5df2561e60da3f35b6ce4a5c1a00efa4e37638b379c1661.json) · `bnbc:2020:p06:appendix:S:clause:S.2`

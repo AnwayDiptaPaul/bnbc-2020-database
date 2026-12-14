@@ -1,0 +1,42 @@
+# lifts-and-escalators
+
+- [A car position indicator shall be provided above the car operating panel or over](../records/cb/cb52cbb9f17f6a9f6dfd5a44165975b6c2278a5d94a8fadd37beac0e68e57090.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.16`
+- [A handrail shall be provided on at least one wall of the car, preferably the rear.](../records/a1/a10432403284e65656b9de0c69ae04e6d795d7ebf888c5645abe4ab74fcce34a.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.6`
+- [A lift pit shall be provided at the bottom of every lift well. The minimum depth](../records/09/090ac5002ed1c3886d68d7522a8bc70a0ccaf8870650dfd696b97a9183df140c.json) · `bnbc:2020:p08:chapter:4:clause:4.2.6.1`
+- [A lift, escalator or moving walk, in which repair and/or maintenance work has](../records/e2/e23609c31bdd47b71b0dbde3f840b7e73a1f5eb1561ea9eda274b648c82f9abb.json) · `bnbc:2020:p08:chapter:4:clause:4.7.4`
+- [A suitable battery operated alarm system shall be installed inside the lift car so](../records/4a/4a086a6570a846955997ff60086e14e2119f5c301fcb2b8067d3acde83c86ce6.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.15`
+- [A thorough investigation shall be carried out for assessing the most suitable](../records/03/0330d1667bd100cfbe6e46d760eb166028a6d6764b2b35805feb5a8d4f6645cf.json) · `bnbc:2020:p08:chapter:4:clause:4.3.3.1`
+- [Access to Machine Room](../records/96/96749be89aabb77a2fb04c4645d60a827bf80feff963e57fc564696e7b0d5411.json) · `bnbc:2020:p08:chapter:4:clause:4.2.8.9`
+- [ADA (American Disabilities Act) Approved Type Lift](../records/5c/5c1dec44f6ccdfdf795e83777741305afa4baf6e7cc6ddc4255040c92346589b.json) · `bnbc:2020:p08:chapter:4:clause:4.2.1.4`
+- [Additions, alterations, repairs and replacement of equipment or systems shall](../records/7f/7f46a7a1a6f9d0d5b32e403a541f8fb0f2bdbd613de4ff500c718239912750c1.json) · `bnbc:2020:p08:chapter:4:clause:4.1.2.2`
+- [Adequate artificial light shall be provided in the machine room. A 15 amps 3](../records/e1/e1c83f0454fde396094400e3142915e8c294964f050d918e4ad783acf4c0b021.json) · `bnbc:2020:p08:chapter:4:clause:4.2.8.8`
+- [Adequate precaution shall be taken to guard against any possibility of a lift](../records/0e/0e034ff79cff6a5d2e25791f00ea7bd11dff93330f4a2cdf976b6dd3abe2e921.json) · `bnbc:2020:p08:chapter:4:clause:4.8.6.1`
+- [After proper testing, the Authority shall issue certificate regarding suitability of](../records/6b/6baf30403a47e97760f780842928844c2b8e67c6d084a9582f05f1eb171bc54e.json) · `bnbc:2020:p08:chapter:4:clause:4.7.5`
+- [All electrical lines, control lines and earthings of lift, escalator and moving walk](../records/3b/3bd7aa6da7723ae21c1ed8e86b2398c485261a343b7be4d599fa36340f9d2432.json) · `bnbc:2020:p08:chapter:4:clause:4.7.2`
+- [All machines, pulleys, over speed governors and similar units shall be securely](../records/84/848db88a9a7b452eae772df477daa2dba2fd327b1c5b31e0b452766c9b48fc32.json) · `bnbc:2020:p08:chapter:4:clause:4.2.8.7`
+- [All new lifts, escalators and moving walks, after installation, shall be inspected](../records/70/70cb63ad9bacc9da8185fbc26c9bca7d706fe82a4bab965396b52cfcb4076338.json) · `bnbc:2020:p08:chapter:4:clause:4.7.1`
+- [All relevant aspects of lift, escalator or moving walk installations shall be](../records/ad/ad3fbebe0003454f25e878b20ec96b12983a60b52017532eda12fd17edc8e961.json) · `bnbc:2020:p08:chapter:4:clause:4.1.4.1`
+- [An emergency stop switch shall be located near the comb plate or at some](../records/e4/e4105075001fbb7b2beebb59f2563061310e774e655677685db85d2e5a2b1671.json) · `bnbc:2020:p08:chapter:4:clause:4.5.6.2`
+- [Angle of incline of moving walks shall be no more than 15o. A moving walk](../records/9b/9b506e4a0fc4ed87274588d1488d51e26048119ec6a31106b80940b3b42c640e.json) · `bnbc:2020:p08:chapter:4:clause:4.5.1.1`
+- [Angle of incline of the escalator shall not be more than 30⁰∞ from the](../records/6e/6e25eb82c7244b359861b25e5fcd1aca9eee26b71bf394c2d4268cd0525375c5.json) · `bnbc:2020:p08:chapter:4:clause:4.4.2.1`
+- [Any vision panel in a car door shall be fire resisting and shall be of safety wired](../records/84/84d687f188c2f2366e36dff3c6628f4f28e05bdd8801b37592feb85313486e2a.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.12`
+- [Appropriate steps shall be taken during the planning stage of the building to](../records/11/11a2abdbb5084169d8798544faeb9229d444d3eb53ed8d4c7a72ac7d15bb2d6a.json) · `bnbc:2020:p08:chapter:4:clause:4.1.4.2`
+- [Arrangement of lifts](../records/50/50d7b4266786973ab0d2c73602113c0e3c35f0964ffaa3b6bacf77781a191ba1.json) · `bnbc:2020:p08:chapter:4:clause:4.3.3.3`
+- [Average Interval shall not be more than shown in Table 8.4.7. Travel time shall](../records/0b/0b3c18420ed90816c0894fe861eedccb5fba6dbd9a75d1624bee7a1629cd403c.json) · `bnbc:2020:p08:chapter:4:clause:4.3.1.2`
+- [Balustrades](../records/e9/e92069c4216f7f800705377bd3c0ebcb512488fa89b147bbabc5d28100c3b46d.json) · `bnbc:2020:p08:chapter:4:clause:4.4.2.3`
+- [Balustrades](../records/4a/4a87389635a0e24e4e425f7f40d4bcd3e55944065db370d737170845853435c7.json) · `bnbc:2020:p08:chapter:4:clause:4.5.2`
+- [Beams at all other floor slabs which correspond to the beam at machine room](../records/84/84dab7b22e0f1fde591d49c86872965432721b85aebe521a639ded188e50b1f7.json) · `bnbc:2020:p08:chapter:4:clause:4.3.5.5`
+- [Bottom car clearance, goods lift](../records/0d/0d837de2bb1668c7c86405314caa71be183837f45220fb04248dc715e34ebd60.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.39`
+- [Bottom car clearance, passenger and service lift](../records/c8/c87c13fa0f7b97a5c867704a379fc3c9349a74aa18d2f35b9e33f5db24e2b3d8.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.33`
+- [Bottom runby for cars and counterweights, passenger and service lift](../records/21/21c69f06f380e019a83f8016e347005cd81538667ffd2e1a95d0c13cf2750609.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.35`
+- [Buffers](../records/f7/f7d4525381be8e153edee020b5717160092cbbf73a3dd8011fe338922c218abd.json) · `bnbc:2020:p08:chapter:4:clause:4.2.7`
+- [Buffers of spring or oil shall be used for safety. Buffers shall be fitted under the](../records/e0/e0890b0ebde93ba87beada75554fffeabd9e5d778320b90d4a2b749e88e1c83e.json) · `bnbc:2020:p08:chapter:4:clause:4.2.7.1`
+- [Car door safeties](../records/c4/c440a72157d007e9cfb70e01bdfdeeb165d3182e09b2f693a2b7f7376b700bfa.json) · `bnbc:2020:p08:chapter:4:clause:4.2.2.11`
+- [Car operating panels shall be conveniently located on the side near the door so](../records/e2/e29200b8e0317bd6693fe5a27323ca5da1bf1290c37ea1bb9fcdd70c1d6c637d.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.14`
+- [Car speed and acceleration](../records/5c/5c5b126a521360485d8e7ac2d348efd93d31541cd6e442cf315158182d79a58c.json) · `bnbc:2020:p08:chapter:4:clause:4.3.1.5`
+- [Careful analysis shall be performed during selection of shape and size of lifts so](../records/66/66e906494cb0799441d2c9db083b5593a5bc741926773444de9e802ac687b538.json) · `bnbc:2020:p08:chapter:4:clause:4.3.2.1`
+- [Closing and opening of car doors and landing doors shall be fully automatic and](../records/e9/e9f9aa2cf26b752fec32a4fa949d2f3599ff321b681f7dadd4ef94b92c89280a.json) · `bnbc:2020:p08:chapter:4:clause:4.3.6.5`
+- [Comb plates](../records/9d/9d67e72f4c099ca61dd9e073fe9c4f707df0d3c275c49715c0bfd5ff46caa729.json) · `bnbc:2020:p08:chapter:4:clause:4.4.2.9`
+- [Comb Plates](../records/8f/8f838ffc257c94a9d198c245b4b8ef9203f717f03cd36de4bb96df8d17ab788a.json) · `bnbc:2020:p08:chapter:4:clause:4.5.6`
+- [Conformity with Bangladesh electricity act](../records/6d/6dfa515d5a6c9ae532239cac914446ce2734500cd1fab11a016077ea65f889a7.json) · `bnbc:2020:p08:chapter:4:clause:4.2.1.6`
+- [Construction, installation and maintenance of all electrical supply lines and](../records/1e/1ef904221859f686621178bdbf1e742834d533789a016f3841fe87b0d6500113.json) · `bnbc:2020:p08:chapter:4:clause:4.2.10.1`

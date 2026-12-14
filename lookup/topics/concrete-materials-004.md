@@ -1,0 +1,42 @@
+# concrete-materials
+
+- [Forms supporting prestressed concrete members shall not be removed](../records/c2/c202ff47e6b7b6bfba7f4d58ec4595c31ef235f7b4c48a893e16d1bb17be05c0.json) · `bnbc:2020:p06:chapter:5:clause:5.16.2.5`
+- [Formwork](../records/34/34b3ef618f50920be5706f34fa07fe42ae9ec931f2d18c809a4728a60923904b.json) · `bnbc:2020:p06:chapter:5:clause:5.16`
+- [Frequency of Testing](../records/41/41066a08eae8fc4b9aa9f00fa07a9aa8bf0bb04966cbacfaa5fbac546171a519.json) · `bnbc:2020:p06:chapter:5:clause:5.12.2`
+- [Galvanized reinforcing bars shall comply with "Standard Specification for](../records/fb/fbb13b6fe5d689dab4a9fa5f26e98f619bc7d1c563cd7e687655d81f0a81fd0f.json) · `bnbc:2020:p06:chapter:5:clause:5.3.2.3`
+- [General](../records/d3/d369bb8be66d612b6f6482f358e909ed790b0e61e50048de35618064623ab35d.json) · `bnbc:2020:p06:chapter:5:clause:5.1`
+- [General](../records/05/05a6d4d024498eab05182ed58e9b95d694734a800004fa8056710d04d172da73.json) · `bnbc:2020:p06:chapter:5:clause:5.12.1`
+- [General](../records/cb/cba92619a9b07bad363f728d6d592d7b5f623b254f8769c54a8a2d614c9d4bfc.json) · `bnbc:2020:p06:chapter:5:clause:5.17.1`
+- [General](../records/5b/5bfe5c7d36ffb48019de86570d8344f7c2c4370480bfec37b2698bdfc2a4a8cf.json) · `bnbc:2020:p06:chapter:5:clause:5.3.1`
+- [General](../records/ef/ef3aa01f0047c6f942b7c3cbb2be4931144e83378872beb7be11052c3e87563c.json) · `bnbc:2020:p06:chapter:5:clause:5.6.1`
+- [Ground granulated blast-furnace slag used as an admixture shall conform to](../records/f7/f76633450a760f8e0a6cda89f32efa46ae20b50b595b652865b2860370901e69.json) · `bnbc:2020:p06:chapter:5:clause:5.2.4.7`
+- [High early strength concrete shall be maintained above 10oC and in a moist](../records/db/db253578bd4055036ae6620b9678417c1412d44174a1b36306161010040b5480.json) · `bnbc:2020:p06:chapter:5:clause:5.11.2`
+- [If concrete in the structure is expected to be dry under service](../records/97/9730fc59c4a05e38c4277f58dc3a902dd90a4e792c25c2a2cbdcc49036710d50.json) · `bnbc:2020:p06:chapter:5:clause:5.12.5.3`
+- [If either of the requirements of Sec 5.12.3.3 are not met, steps shall be](../records/6d/6de37d3cd512b3ccb8ddfbab3ae2a6369ed8cf35b840278aba62d28cd4c7af18.json) · `bnbc:2020:p06:chapter:5:clause:5.12.3.4`
+- [If the criteria of Sec 5.12.5.4 above are not met, and if structural](../records/12/12da0469993d01b46430e1358c24aa15c22aeccc01b1ba904e735f06ba39eab2.json) · `bnbc:2020:p06:chapter:5:clause:5.12.5.5`
+- [If the data required in Sec 5.6.2 are not available, concrete proportions shall](../records/04/04459b17b2e5e4ca2b3a41d321e42223ca2b98d3e2a4439d113b06841ce9899c.json) · `bnbc:2020:p06:chapter:5:clause:5.6.3.1`
+- [If the likelihood of low strength concrete is confirmed and computations](../records/94/94b2136973b60ddd1f2e4e4eff77fc5e84ce95f8af030d2c95f82f1e7c11407d.json) · `bnbc:2020:p06:chapter:5:clause:5.12.5.2`
+- [If the result of any strength test (Sec 5.12.2.4) of laboratory cured](../records/a3/a37a42b02673cfd1bb11b2a598764ec3002f4725b9890e1e949f758383b7ab50.json) · `bnbc:2020:p06:chapter:5:clause:5.12.5.1`
+- [Immediately before new concrete is placed, all construction joints shall](../records/67/675b09e337c16db5fb0789424fcfbd9c41ae3d1ec48760ccd03052daaa5f9f0f.json) · `bnbc:2020:p06:chapter:5:clause:5.16.4.2`
+- [In solid slabs, piping, unless it is for radiant heating, shall be placed](../records/24/24c29b5cb79a3e6d06e9ef6be23055c609eaabe9a6de139d0f27e9df63d18dd9.json) · `bnbc:2020:p06:chapter:5:clause:5.16.3.9`
+- [Inspection and Making Good](../records/66/66f9cc493b4df096f0c39db5d7e77398d670bd015a422598ca8b3af180d8b4c4.json) · `bnbc:2020:p06:chapter:5:clause:5.15.5`
+- [Inspection during placement](../records/24/24fba98a05c58f878b7f5cb390e15b5f6bde09579525d842f2458aaf4788ff48.json) · `bnbc:2020:p06:chapter:5:clause:5.17.11.1`
+- [Inspections](../records/75/755ea2f49aeb710cab91b3b10fbaba9e49f44a7ed910da389fb669ef9db89158.json) · `bnbc:2020:p06:chapter:5:clause:5.17.11`
+- [Investigation of Low Strength Test Results](../records/bf/bf1b81338c3ff071e5b201f40bb1df165ec34b9df3a739d4ae07392e6eefd99b.json) · `bnbc:2020:p06:chapter:5:clause:5.12.5`
+- [Job mixed concrete shall be mixed in accordance with the following:](../records/27/27556ca2bcdddde47426ee2ad1bffd342762d21164d45d1140e34fe9b59ccf72.json) · `bnbc:2020:p06:chapter:5:clause:5.8.3`
+- [Joints](../records/b5/b5a48c4ce4ddcc170fcac9120fa24655d9e7958f7f6e344b15183a27654e3911.json) · `bnbc:2020:p06:chapter:5:clause:5.17.7`
+- [Laboratory Cured Specimens](../records/c5/c5c6dcf7e1170300d65b4886d6990de276aac5695211b7ed402c7e37c161719d.json) · `bnbc:2020:p06:chapter:5:clause:5.12.3`
+- [Maximum nominal size of coarse aggregate shall be the minimum of the](../records/05/05023590f9ec69c14109bff2bd2a93348a95b5ed37c8af5a7c9c56d3d5e7c8e4.json) · `bnbc:2020:p06:chapter:5:clause:5.2.2.2`
+- [Minimum Concrete Strength](../records/43/43eeb4e4009cb6d5d3832031f6c1c59e83dc8a89aa8dda35f845a6e10ded6b97.json) · `bnbc:2020:p06:chapter:5:clause:5.5.4`
+- [Mixing](../records/a6/a69e5fcac26518b882d945a99a48be5d2414e8bad27936c83bd79edb612c00b3.json) · `bnbc:2020:p06:chapter:5:clause:5.8`
+- [Modulus of Elasticity](../records/ef/efc6d45cd07169f2afdb059fad052bf2c2546b0567cdd91e3c12620c6ba26115.json) · `bnbc:2020:p06:chapter:5:clause:5.13.2`
+- [Modulus of elasticity for brick aggregate concrete may be taken as](../records/b6/b6e713b2dce2bbe8bf13f9fd13855f2829c7f6579be69b27ea82414bd93f8c79.json) · `bnbc:2020:p06:chapter:5:clause:5.13.2.2`
+- [Modulus of elasticity for reinforcement shall be taken as 200 kN/mm2.](../records/75/75d81e688da3cd8e3eff12a8b9e82cd118cac8cb9caf3d3f7aa08d808b441403.json) · `bnbc:2020:p06:chapter:5:clause:5.3.1.2`
+- [Modulus of elasticity for stone aggregate concrete may be taken as](../records/dc/dc69fa8e138c19181d296e32e81b47bdaec715dd4fde6b8d4f4ef0cf7a83c763.json) · `bnbc:2020:p06:chapter:5:clause:5.13.2.1`
+- [No construction loads exceeding the combinations of superimposed](../records/ab/abee378b5e12a05bddefcc9d4906f4fe45dfd2066ad028364811fd2c98a79c03.json) · `bnbc:2020:p06:chapter:5:clause:5.16.2.3`
+- [No construction loads shall be supported on, nor any shoring removed](../records/26/26d6d7fb8f8e68e591cf0cb7a7c302d8ab15434479be96d79e837c9df37b1492.json) · `bnbc:2020:p06:chapter:5:clause:5.16.2.1`
+- [No liquid, gas, or vapour, except water not exceeding 30oC nor 0.3](../records/10/102a66f90fbf9efa743df85015b39bab32637d15d991312d04c9f687bc2fb261.json) · `bnbc:2020:p06:chapter:5:clause:5.16.3.8`
+- [Nonpotable water shall not be used in concrete except the following](../records/b7/b7e13e771c81fb5e83662336e5652a95f4bd72c29f67d0df354942af473de733.json) · `bnbc:2020:p06:chapter:5:clause:5.2.3.3`
+- [Notation](../records/a4/a46e5ad67d10002f4cceeaf16c5f32aebf55c78ce1492997f61811d74486666b.json) · `bnbc:2020:p06:chapter:5:clause:5.1.2`
+- [On a given project, if the total volume of concrete is such that frequency](../records/39/398abc7e423766a8dabe61ab984ddd02edc1a8f105f46d0c91003b10de9d6937.json) · `bnbc:2020:p06:chapter:5:clause:5.12.2.2`
+- [Pipes and fittings shall be designed to resist effects of the material,](../records/83/8388d499512005b38edb95d63f7a64cb165c47ee79016e7905c69fd5e25f171a.json) · `bnbc:2020:p06:chapter:5:clause:5.16.3.7`

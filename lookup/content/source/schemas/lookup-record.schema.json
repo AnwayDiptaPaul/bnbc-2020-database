@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "bnbc:lookup-record:v1",
+  "title": "BNBC and related source lookup record",
+  "type": "object",
+  "required": ["id", "kind", "title", "source", "source_sha256", "review_status", "numeric_use"],
+  "properties": {
+    "id": {"$ref": "#/$defs/label"},
+    "kind": {"$ref": "#/$defs/label"},
+    "title": {"$ref": "#/$defs/label"},
+    "source": {"$ref": "#/$defs/label"},
+    "source_sha256": {"$ref": "#/$defs/sha256"},
+    "part": {"type": ["integer", "null"], "minimum": 1, "maximum": 10},
+    "pages": {
+      "description": "Inclusive first and last one-based PDF file page. Consult the record's spans or panels for exact regions in that range.",
+      "type": "array", "minItems": 2, "maxItems": 2, "items": {"$ref": "#/$defs/page"}
+    },
+    "printed_id": {"type": ["string", "null"]},
+    "figure_reference_alias": {
+      "description": "Alternate figure number used in the original prose and its one-based PDF page.",
+      "type": "object",
+      "required": ["label", "pdf_page"],
+      "properties": {
+        "label": {"$ref": "#/$defs/label"},
+        "pdf_page": {"$ref": "#/$defs/page"}
+      }
+    },
+    "subsections": {
+      "description": "Source-bound direct children of a section heading, in printed order.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "required": ["printed_id", "title", "pages", "file"],
+        "properties": {
+          "printed_id": {"$ref": "#/$defs/label"},
+          "title": {"$ref": "#/$defs/label"},
+          "pages": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"$ref": "#/$defs/page"}},
+          "file": {"$ref": "#/$defs/label"}
+        }
+      }
+    },
+    "printed_page": {"description": "Page label printed in the source.", "type": ["integer", "string", "null"]},
+    "citation": {"$ref": "#/$defs/label"},
+    "review_status": {"$ref": "#/$defs/label"},
+    "numeric_use": {"const": "prohibited"},
+    "availability": {"$ref": "#/$defs/label"},
+    "source_region_bbox": {"$ref": "#/$defs/bbox"},
+    "spans": {"type": "array", "items": {"$ref": "#/$defs/span"}},
+    "source_panels": {"type": "array", "items": {"$ref": "#/$defs/panel"}},
+    "figures": {"type": "array", "items": {"$ref": "#/$defs/panel"}},
+    "source_pdf": {"description": "Package-relative original PDF. Use file pages in the record to view full source context.", "$ref": "#/$defs/label"},
+    "use_full_source_page": {"type": "boolean", "description": "The full original page is the primary visual evidence. Any provisional crop is a locator."},
+    "missing_text_source_pages": {
+      "description": "Shared original-page evidence for DAP pages without extracted text.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["pdf_page", "file"],
+        "properties": {
+          "pdf_page": {"$ref": "#/$defs/page"},
+          "file": {"$ref": "#/$defs/label"}
+        }
+      }
+    },
+    "figure_source_pages": {
+      "description": "Full source-page images for a continued figure. Each image role resolves through the record's artifacts.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["pdf_page", "image_role"],
+        "properties": {
+          "pdf_page": {"$ref": "#/$defs/page"},
+          "image_role": {"$ref": "#/$defs/label"}
+        }
+      }
+    },
+    "table": {"$ref": "#/$defs/table"},
+    "table_structure": {"$ref": "#/$defs/table"},
+    "equation": {"type": "object", "required": ["latex"], "properties": {"latex": {"type": "string"}}},
+    "mandatory_evidence": {"type": "array", "items": {"$ref": "#/$defs/dependency"}}
+  },
+  "if": {"properties": {"kind": {"not": {"const": "map_sheet"}}}},
+  "then": {"required": ["pages"]},
+  "$defs": {
+    "label": {"type": "string", "minLength": 1},
+    "page": {"type": "integer", "minimum": 1},
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "bbox": {
+      "description": "Source rectangle [left, top, right, bottom] in PDF points measured from the top-left, unless the record declares a different coordinate space.",
+      "type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "number"}
+    },
+    "span": {
+      "type": "object", "required": ["pdf_page"],
+      "properties": {
+        "pdf_page": {"$ref": "#/$defs/page"},
+        "bbox": {"$ref": "#/$defs/bbox"},
+        "label_bbox": {"$ref": "#/$defs/bbox"},
+        "description_bbox": {"$ref": "#/$defs/bbox"},
+        "line": {"$ref": "#/$defs/page"},
+        "first_line": {"$ref": "#/$defs/page"},
+        "last_line": {"$ref": "#/$defs/page"}
+      },
+      "anyOf": [
+        {"required": ["bbox", "line"]},
+        {"required": ["bbox", "first_line", "last_line"]},
+        {"required": ["label_bbox", "description_bbox"]}
+      ]
+    },
+    "panel": {
+      "type": "object", "required": ["pdf_page", "webp", "sha256"],
+      "properties": {
+        "pdf_page": {"$ref": "#/$defs/page"},
+        "webp": {"$ref": "#/$defs/label"},
+        "sha256": {"$ref": "#/$defs/sha256"},
+        "bbox": {"$ref": "#/$defs/bbox"},
+        "pixel_bbox": {
+          "description": "Source raster crop in pixels for the bound source PNG.",
+          "type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "integer"}
+        }
+      },
+      "anyOf": [{"required": ["bbox"]}, {"required": ["pixel_bbox"]}]
+    },
+    "table": {
+      "type": "object",
+      "properties": {
+        "headers": {"type": "array"},
+        "columns": {"type": "array"},
+        "rows": {"type": "array"},
+        "notes": {"type": "array"},
+        "matrix": {"type": "object"},
+        "sections": {"type": "array"}
+      }
+    },
+    "dependency": {
+      "type": "object", "required": ["record_id", "source", "source_sha256", "pdf_page", "relation", "review_status"],
+      "properties": {
+        "record_id": {"$ref": "#/$defs/label"},
+        "source": {"$ref": "#/$defs/label"},
+        "source_sha256": {"$ref": "#/$defs/sha256"},
+        "pdf_page": {"$ref": "#/$defs/page"},
+        "relation": {"$ref": "#/$defs/label"},
+        "review_status": {"$ref": "#/$defs/label"}
+      }
+    }
+  }
+}

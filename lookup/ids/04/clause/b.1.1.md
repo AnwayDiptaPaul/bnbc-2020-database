@@ -1,0 +1,1 @@
+- [This Appendix covers venting requirements in industrial buildings.](../../../records/1e/1e6db773e224dc6640c8dfb6ad568e374307d559e1ff3210d9645be5ec01f7d9.json) · PDF 95

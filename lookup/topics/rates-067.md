@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 26.50.1 · 12 mm PP-R Gate-Valve](../records/26/26e61ed9c5cc7e87a5255b94ad25d6384127ffbe66ad74a5360e11435079c0eb.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0267:table:1:row:26`
+- [PWD item 26.50.2 · 19 mm PP-R Gate-Valve](../records/7f/7f63744e69d00337721a35baf384443291bf32bd76241a7007ced6ed9161ba44.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0267:table:1:row:28`
+- [PWD item 26.50.3 · 25 mm PP-R Gate-Valve](../records/0d/0d916ae21493170879adefeab6f429ad942797a504df3a4ba08818733b90063f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0267:table:1:row:30`
+- [PWD item 26.50.4 · 32 mm PP-R Gate-Valve](../records/fd/fd747e4d4fe012bd634c41e8e103c6e77bdcad17415ca6337dcf91a713586187.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0267:table:1:row:32`
+- [PWD item 26.50.5 · 37 mm PP-R Gate-Valve](../records/49/499da3e98adce8653765ceab8eee2a58216efc727bd20ac9bc8a7a5f8f87e637.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0267:table:1:row:34`
+- [PWD item 26.50.6 · 50 mm PP-R Gate-Valve](../records/01/01d98ee95e2ec0c86d8ff49f10712e230cdb282f7a557375d657c35f4b4cdb15.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0267:table:1:row:36`
+- [PWD item 26.51.1 · 12 mm dia G.I. Union](../records/cc/cc50cc775df8795ebbd7e05464b409bf63882e48037540e8b35c02c9f9dd6c58.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0267:table:1:row:41`
+- [PWD item 26.51.2 · 20 mm dia G.I. Union](../records/7b/7b3d4daef1883635e59774adb1afaa27e795ed2556cdba1b67c013f7ea559830.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0267:table:1:row:43`
+- [PWD item 26.51.3 · 25 mm dia G.I. Union](../records/f3/f374bcfc17329a053d0a2cb28f5b35297d3fffecbc3b31284a7f3fde6272c108.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0267:table:1:row:45`
+- [PWD item 26.51.4 · 32 mm dia G.I. Union](../records/79/798b1320c7ea30b5c77c1917924ebad949958dccc7d0eed0f4d8e67627721916.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0267:table:1:row:47`
+- [PWD item 26.51.5 · 40 mm dia G.I. Union](../records/16/16c5c35c36e493fe9dcd3faf69cdb5b6e1b6f73670c2a4d50915d8579ed49281.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0267:table:1:row:49`
+- [PWD item 26.51.6 · 50 mm dia G.I. Union](../records/86/86dcc7238edf7b2f2a74da485e0b9f0c56b174869313375cde27c8d370007249.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0267:table:1:row:51`
+- [PWD item 26.51.7 · 62 mm dia G.I. Union](../records/b9/b952720771210ef505ec7c9b00fa328e94c4b81f2a038801471573429d534fcd.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0267:table:1:row:53`
+- [PWD item 26.51.8 · 75 mm dia G.I. Union](../records/f3/f3bd76479409976b0ecbc4b86f161059e8c373eb54f307d46ee59038e661a370.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0267:table:1:row:55`
+- [PWD item 26.51.9 · 100 mm dia G.I. Union](../records/6f/6f69dc7b79d24239a6c8bb10b5fba48ce5a8fe6216e432f356606a7681608af0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0267:table:1:row:57`
+- [PWD item 26.52.1 · 12 mm brass gate valve](../records/7a/7a6c8e3dd1c4c1fb73d2b4fcf5926f360f882f871f827d68854bf50a65d81810.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0268:table:1:row:8`
+- [PWD item 26.52.2 · 20 mm brass gate valve](../records/a4/a4217c5ee24613c9bb490f9a6d276ecdbe3ad277f252b8ce3703cfdbf4022008.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0268:table:1:row:10`
+- [PWD item 26.52.3 · 25 mm brass gate valve](../records/09/0938bf1a3c33a120c0141e4e8613644b57fa23d1a418704a7476056b7a994b21.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0268:table:1:row:12`
+- [PWD item 26.52.4 · 32 mm brass gate valve](../records/a5/a544680d1e6356709bf377955ccac10c7e8c5bd84de36f7d12fc011a69e6251f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0268:table:1:row:14`
+- [PWD item 26.52.5 · 40 mm brass gate valve](../records/10/10645163268c1f0f5c75e388bfcf1846408c13fd3913a00f35f4ff578921834b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0268:table:1:row:16`
+- [PWD item 26.52.6 · 50 mm brass gate valve](../records/da/da32cc687a56c17f45650e35194acc3753ca1f25e36c97d6ee42437c4815b353.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0268:table:1:row:18`
+- [PWD item 26.52.7 · 62 mm brass gate valve](../records/bb/bb4ff56fcf99b904ed983aa4f987ec681c385316bf6cc040b36df440274c3893.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0268:table:1:row:20`
+- [PWD item 26.52.8 · 75 mm brass gate valve](../records/7a/7a3c7dee232439d733f96557c3488606add011fb4907f3bd851133da52401a1f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0268:table:1:row:22`
+- [PWD item 26.52.9 · 100 mm brass gate valve](../records/bb/bbd5553196683e092277212af7652ad64870a782defb66df23a2ab3e2d73a420.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0268:table:1:row:24`
+- [PWD item 26.53.1 · 12 mm dia brass globe valve](../records/70/7082a6a1955ab0e2e2bf4a872b1403cb9a07f7909bcd4e555fe9e2c7f39be6d7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0268:table:1:row:29`
+- [PWD item 26.53.2 · 20 mm dia brass globe valve](../records/fa/fa54c7b1ca68c58589403d14cda2023ec03143fd252db19ceced7076d6fdef68.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0268:table:1:row:31`
+- [PWD item 26.53.3 · 25 mm dia brass globe valve](../records/b7/b7b6168db1ab6a84e346643ea2cea0cf281566e5ab95f0b7f0df846b6a59acc9.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0268:table:1:row:33`
+- [PWD item 26.53.4 · 32 mm dia brass globe valve](../records/b1/b190c936548241774be09c60925a1135b9f549a2432f5863f6962938fcd8c3ce.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0268:table:1:row:35`
+- [PWD item 26.53.5 · 40 mm dia brass globe valve](../records/1e/1ee5c1277db622183b549b2478b4708978665d09a22da8e4320607bbe32de2b2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0268:table:1:row:37`
+- [PWD item 26.53.6 · 50 mm dia brass globe valve](../records/08/084a278528113aea288835d7c1ccf682f4b1cf7a11946a7236abf322cbdb1397.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0268:table:1:row:39`
+- [PWD item 26.53.7 · 62 mm dia brass globe valve](../records/6e/6e23d794ebe981f3d655bf1e6b577d3fa8732ea4dfbec5c34fbfbcd83be7f87b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0268:table:1:row:41`
+- [PWD item 26.53.8 · 75 mm dia brass globe valve](../records/34/34a8c2ce346d66e92163edd6e49f8afab01eba2bf93b9b91fed81630889fdd41.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0268:table:1:row:43`
+- [PWD item 26.53.9 · 100 mm dia brass globe valve](../records/fd/fdff2f234afea4e80128ad8368c46b6ca307851ba45781d882f898e090655279.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0268:table:1:row:45`
+- [PWD item 26.54.1 · 12 mm brass check valve](../records/69/692b1808ce759cbc6deb5773af97e1442132d6d788b23406f552d50b3b1a5318.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0268:table:1:row:50`
+- [PWD item 26.54.2 · 20 mm brass check valve](../records/d5/d5832f0b500a91801f421c3514fc97f84d565dc71563670acbc746283052cce4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0268:table:1:row:52`
+- [PWD item 26.54.3 · 25 mm brass check valve](../records/aa/aadc22d28d98f3a9d94dc736901f5013c6c615d503b718d63ec51248d047e29e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0268:table:1:row:54`
+- [PWD item 26.54.4 · 32 mm brass check valve](../records/45/450386b8590bb2b039aaab9f705baa9a863530265863247cdef2b60f5879677b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0268:table:1:row:56`
+- [PWD item 26.54.5 · 40 mm brass check valve](../records/90/90163ba4d6d9a176aa20be382216958f8161202e71d2a62d4c53ed17d542be2a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0268:table:1:row:58`
+- [PWD item 26.54.6 · 50 mm brass check valve](../records/7b/7b02cdf99adee3318ad86177a977b9e6396864a0aa0846d59458a4a6ceb61e7a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0269:table:1:row:5`
+- [PWD item 26.54.7 · 62 mm brass check valve](../records/40/4095711e8b66fb70e34c437e2d0d60551e6deadc502a0f5adcc9d385c3e54162.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0269:table:1:row:7`

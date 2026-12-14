@@ -1,0 +1,36 @@
+- [4.2.5.8 · Precast Reinforced Concrete](../records/38/38fd77eb3f2a86060c30d979870bb815d1ef83043d1e0f912aea3b7757da2e84.json) · PDF 94
+- [4.2.5.9 · Suspended Floor, Roof and Cantilevered Structure](../records/51/512d954d82ec098153623dcc331fc09b2405665ca3a54d700e08b3f9901050bb.json) · PDF 94
+- [4.2.6 · Mechanical Demolition](../records/0c/0c2e6ab1f9968f60110dfe9227183b5727b9cd957efa47616b88686353e54e96.json) · PDF 94
+- [4.2.7 · Miscellaneous](../records/ca/caa69a2ad39a647184cb132e3b1137a4dc10345f86e3abba59674d53f231ae19.json) · PDF 94
+- [4.3 · Blasting Operation and Use of Explosives](../records/a6/a69416683a965aeccc8c2f2d0960c5469fdf8715b30731ecdae7e8f1578d625a.json) · PDF 95
+- [4.3.1 · General](../records/48/48c45ce3bb1e9f78de3e3668c008830466a479f2c38551063cea651163fce714.json) · PDF 95
+- [4.3.2 · Code of Signal](../records/10/10c6c7c41b32cfa027d104efb0bcf48fc4729d94a67cb6a8599bb269ea5059a1.json) · PDF 95
+- [4.3.3 · Supervision and Responsibility](../records/09/0922ca1353a4d055ff891b4bee2f52be8de3b11dbe459441b2298f0a6a9c2f61.json) · PDF 95
+- [4.3.4 · Protection of site Personnel and Installations](../records/5c/5c83c708bb931303e08a0315cb513f9570d745464c87414346c7ce5a511cad9f.json) · PDF 96
+- [4.3.5 · Safety of Third Parties](../records/1d/1d88e106bdbf9a740809d115f1cc54b3df364c2db72296c5d76a2a6996bdfbc3.json) · PDF 96
+- [4.3.6 · Use of Explosives](../records/65/6513ec176e7bdc781d646a096b4e6ed23aad0a7988fc2e00f401319a6719d202.json) · PDF 97
+- [4.3.7 · Blasting Accessories](../records/81/8149c256b18dcd13340d2eb293f8247cb197ed7e812fefaf7dc14ac0487f29a4.json) · PDF 97
+- [4.4 · Lowering, Removal and Disposal of Materials](../records/77/77c3aacbef99363f9651d6ed1ba384ed8767f3f2c05b146ebc98d7060772cde5.json) · PDF 99
+- [4.4.1 · General](../records/9e/9e151138ac7168f275c651a81b47147c8397d7059d4270b69736e665fabbc733.json) · PDF 99
+- [4.4.2 · Use of Chutes](../records/00/001ef63f24296eb2c90d87fd4464374e567b32f27097d5df56838d215de471e3.json) · PDF 99
+- [4.4.3 · Removal of Debris](../records/89/89bc9d61890306869b0b62c41bd142eba06b4524229a215d863192b24d2bb750.json) · PDF 99
+- [4.4.4 · Disposal of Materials](../records/9b/9bb1505c036e274b936f7dcc7b9fa436945c95315c20787489c52b89e1264e57.json) · PDF 99
+- [4.4.5 · Regularization of Plots](../records/d9/d9f7126f7a1f4868aa865dd76741a483a4c4f59848c0503e53a9385548cf37c0.json) · PDF 99
+- [5.1 · Maintenance Management](../records/bd/bd90bfab257801ba2f5e60e06e4e2da44303f5d1f0993814a8bb130bf30c8ee9.json) · PDF 100
+- [5.2 · Terminology](../records/18/1804680a3db3c501a63c66cfbd019343ae602b222390d241ec4a208f4889f946.json) · PDF 100
+- [5.3 · Building Maintenance](../records/c1/c15ab688482ce8c4f8f75b9a57eb6ce19cb0a74248e70a9cbbf4b80d09f4bfce.json) · PDF 101
+- [5.3.1 · General](../records/99/99584b6b6be8d43063106b9495bbdc2180277744ffbc4a96d46121d1c5bb95d4.json) · PDF 101
+- [5.3.1(a) · General (a)](../records/6f/6ff15d77d5e8377c4f4f3b1804393ad3a3b0ef1c71891a1c21e57dc993f868b1.json) · PDF 101
+- [5.3.1(b) · General (b)](../records/09/0996a1d3071e6de6f796ea9437b7a888ee6ddc6c05f717771943984842e72f82.json) · PDF 101
+- [5.3.1(c) · General (c)](../records/78/7895b598979d4211229662d3fedeb830d78efa577df12fc3313bccecbcef2324.json) · PDF 101
+- [5.3.2 · Factors Affecting Maintenance](../records/62/629945138843bb4fbcaa7329235172d2066edfb6912a716b573aba23a8e40393.json) · PDF 102
+- [5.3.2(a) · Factors Affecting Maintenance (a)](../records/f4/f419c815259e25a48e2daf69e4cb77f4d220ec772c919cda7c6f5da20eb2fb56.json) · PDF 102
+- [5.3.2(b) · Factors Affecting Maintenance (b)](../records/28/28a5c627e5a11beeff28b32d48e58de154548470ea74b786e238d59893f4d4ce.json) · PDF 102
+- [5.3.2(c) · Factors Affecting Maintenance (c)](../records/c8/c8127547c23b6892301a56e38b90170154507acf8f13ddd5fe7129d54b29aa73.json) · PDF 102
+- [5.3.2(d) · Factors Affecting Maintenance (d)](../records/5a/5ab8fdaeca7168960141111bd34546f46837710da3ba1f5ef5542f69945892df.json) · PDF 102
+- [5.3.2.1 · Influence of design](../records/ae/ae153084cc28c91ac483562259bcf3e340a9d6569ba9ffca0f5f56f0df678ef8.json) · PDF 102
+- [5.3.2.1(a) · Influence of design (a)](../records/a7/a7c072eaf43a4e1e7f3e8b2d11fb5f5f5eaeee209aaf80c60666543a7eb84113.json) · PDF 102
+- [5.3.2.1(b) · Influence of design (b)](../records/99/99aa1064b82cd8d55549236d1740380fdc7363b49d45411d3c1dbff7c5be9bfd.json) · PDF 102
+- [5.3.3 · Maintenance Policy](../records/b3/b3e6e913cd065e8e54fba50e2aae6bae1418db0dd3093bc1acbe0cabd62691bc.json) · PDF 103
+- [5.3.3(a) · Maintenance Policy (a)](../records/2c/2c107197364b07101247f987b6cdfb5bba79db7ff2204a155abc5d55584543f9.json) · PDF 103
+- [5.3.3(b) · Maintenance Policy (b)](../records/bb/bbcae9dd02dd02bc9fc29f934d7f905f6dbefa49b96607cfa506ee4bb2a24cfd.json) · PDF 103

@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    168.95981,
+    638.2921,
+    443.4148,
+    647.2923
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 11,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.8.19:at:pdf-0650-line-0011-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.8.19",
+  "official_reference_id": "bnbc:2020:p06:figure:6.8.19",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 650,
+  "raw_line_sha256": "a92d905b3df841129797c4dfa66c3195b0afea6e60137a730d58e8452f9002f7",
+  "raw_page": "raw/part-06/page-0650.json",
+  "raw_page_sha256": "0c725e8ab0c7be16373f2889a3a684f9692bff8c6881bff50e695acb1710cb2b",
+  "raw_text": "Figure 6.8.19 Transverse reinforcement requirements for columns (IMF)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0650-l0011-72d5ce2b7f5e.png",
+    "pdf_page": 650,
+    "pixel_bbox": [
+      485,
+      792,
+      1356,
+      1942
+    ],
+    "pixels": [
+      871,
+      1150
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "c5c5cf4782b3978dd01e01faff10f59e5f5caa9cd77e7f2aaab6decd022e016f",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    161.76,
+    264.0,
+    451.68,
+    647.2923
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:8:clause:8.3.10.6"
+  ],
+  "text_offset": 0
+}

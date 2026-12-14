@@ -1,0 +1,1 @@
+- [For structural slabs of uniform thickness, minimum area and maximum spacing](../../../records/41/414454f7aa9f928ed19acb07e74671e795b6b1a95b9c6a931ebc3c4b24da1479.json) · PDF 1244

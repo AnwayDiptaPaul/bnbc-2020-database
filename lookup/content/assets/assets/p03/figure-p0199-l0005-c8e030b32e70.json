@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    211.43954,
+    631.9016,
+    400.60935,
+    641.8616
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 5,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.12:at:pdf-0199-line-0005-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.12",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.12",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 199,
+  "raw_line_sha256": "ef47e3e30a7a3a5a9d53816b1651c08a03ab9fcac0fb66ca57966ae26463f18c",
+  "raw_page": "raw/part-03/page-0199.json",
+  "raw_page_sha256": "2326319a9774f5fd2487ee17e9b0ecb71e352ac3b8c62b11c6e8762989908967",
+  "raw_text": "Figure 3.D.12 Access provision for turnstiles",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0199-l0005-c8e030b32e70.png",
+    "pdf_page": 199,
+    "pixel_bbox": [
+      549,
+      1460,
+      1289,
+      1926
+    ],
+    "pixels": [
+      740,
+      466
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "401ffa2f5929360a12a8ba659036e012f189a5bedccbf7651f747e1604a3bcb0",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    183.0,
+    486.84,
+    429.6,
+    641.8616
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.8.6"
+  ],
+  "text_offset": 0
+}

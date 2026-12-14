@@ -1,0 +1,243 @@
+{
+  "bbox": [
+    449.28334,
+    485.0215,
+    486.07467,
+    494.9815
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 36,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.13.25:at:pdf-1118-line-0036",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.13.25",
+  "official_reference_id": "bnbc:2020:p06:equation:6.13.25",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 1118,
+  "raw_line_sha256": "916b2d79d412c81416eaa8b948a9463aed20154572eee08598e6396c997d5cd4",
+  "raw_page": "raw/part-06/page-1118.json",
+  "raw_page_sha256": "f08c1fe9dd2f0ae4c4914ae5484440f7be4fb5455c7f608f45a00dc412eeaa36",
+  "raw_text": "(6.13.25)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99886,
+        396.9416,
+        391.51768,
+        406.9016
+      ],
+      "line": 31,
+      "text": "direction of maximum moment for a simply supported beam), mm"
+    },
+    {
+      "bbox": [
+        142.55904,
+        417.1934,
+        411.66974,
+        427.9016
+      ],
+      "line": 32,
+      "text": "= weight of concrete per unit volume ( kg/m3)"
+    },
+    {
+      "bbox": [
+        125.99986,
+        431.54708,
+        382.27842,
+        442.10708
+      ],
+      "line": 33,
+      "text": "g(cid:22) 1500≤g(cid:22) ≤2500"
+    },
+    {
+      "bbox": [
+        125.99188,
+        447.3415,
+        320.43935,
+        457.3016
+      ],
+      "line": 34,
+      "text": "13.3.2.4.4 Strength of channel shear connectors"
+    },
+    {
+      "bbox": [
+        125.99232,
+        464.7415,
+        485.34887,
+        474.7015
+      ],
+      "line": 35,
+      "text": "The nominal strength of one channel shear connector embedded in a solid concrete slab is"
+    },
+    {
+      "bbox": [
+        449.28334,
+        485.0215,
+        486.07467,
+        494.9815
+      ],
+      "line": 36,
+      "text": "(6.13.25)"
+    },
+    {
+      "bbox": [
+        317.88004,
+        493.86298,
+        320.56629,
+        501.42298
+      ],
+      "line": 37,
+      "text": "&"
+    },
+    {
+      "bbox": [
+        198.00024,
+        498.62698,
+        330.69045,
+        509.66698
+      ],
+      "line": 38,
+      "text": "s(cid:31) =0.3L}(cid:12)+0.5}”Nl‹i%(cid:22)(cid:1)(cid:22)"
+    },
+    {
+      "bbox": [
+        125.99376,
+        503.8615,
+        155.11973,
+        513.8215
+      ],
+      "line": 39,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        162.60058,
+        522.2215,
+        365.83487,
+        532.1815
+      ],
+      "line": 40,
+      "text": "= flange thickness of channel shear connector, mm"
+    },
+    {
+      "bbox": [
+        143.99949,
+        535.82698,
+        152.00724,
+        546.38698
+      ],
+      "line": 41,
+      "text": "}(cid:12)"
+    },
+    {
+      "bbox": [
+        162.36113,
+        541.7815,
+        357.3147,
+        551.7415
+      ],
+      "line": 42,
+      "text": "= web thickness of channel shear connector, mm"
+    },
+    {
+      "bbox": [
+        144.00048,
+        555.38698,
+        154.25305,
+        565.94698
+      ],
+      "line": 43,
+      "text": "}”"
+    },
+    {
+      "bbox": [
+        161.6405,
+        560.0215,
+        325.15025,
+        569.9815
+      ],
+      "line": 44,
+      "text": "= length of channel shear connector, mm"
+    },
+    {
+      "bbox": [
+        144.00048,
+        573.62698,
+        153.45129,
+        584.18698
+      ],
+      "line": 45,
+      "text": "l(cid:22)"
+    },
+    {
+      "bbox": [
+        125.99975,
+        577.5415,
+        485.97332,
+        587.5015
+      ],
+      "line": 46,
+      "text": "The strength of the channel shear connector shall be developed by welding the channel to"
+    },
+    {
+      "bbox": [
+        125.99935,
+        589.9015,
+        455.39164,
+        599.8615
+      ],
+      "line": 47,
+      "text": "the beam flange for a force equal to , considering eccentricity on the connector."
+    },
+    {
+      "bbox": [
+        270.71797,
+        603.50698,
+        282.45696,
+        614.06698
+      ],
+      "line": 48,
+      "text": "s(cid:31)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p1118-l0036-8a9ba3cc179d.png",
+    "pdf_page": 1118,
+    "pixel_bbox": [
+      367,
+      1383,
+      1506,
+      1533
+    ],
+    "pixels": [
+      1139,
+      150
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "a4aed119969bd5f79fd3fce38196eda542a1c93917a3978813ad6868b22b752c",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    461.0215,
+    501.84,
+    510.9815
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:13:clause:13.3.2.4.4"
+  ],
+  "transcription_status": "not_transcribed"
+}

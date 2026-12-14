@@ -1,0 +1,28 @@
+# Plumbing fixtures, vents and sanitary drainage
+
+- Plumbing vent stack termination height above the roof · [Evidence](../records/cb/cb23d4ff00cdbca2d6a7d1581fea6ce452962d4ff612d030777d7603e6d5da6f.json)
+- Septic tank sizing formula and printed discrepancies · [Evidence](../records/44/441d23ac05181c77eaf93d9de9915c7d67989abcaab9baeddeb9f264c4af33bc.json)
+- Plumbing fixtures for hotel residents and residential staff · [Evidence](../records/d6/d69542b1a59ae7cea979d973ec6dc833c7026c4c79ff4a73afea155029e8a88f.json)
+- Plumbing fixtures for hotel staff who do not live on site · [Evidence](../records/98/9870156ab0d17a2398e79a01283e2d780d34b365b22b5ae38640c4a1043e6901.json)
+- Public-use plumbing fixtures for a cinema, theatre or concert hall · [Evidence](../records/1e/1e49812a49129eff2bc7aa118d3b54f885bfdb70a01b6cd91a715faca12dfd68.json)
+- Permanent-employee plumbing fixtures for a cinema, theatre or concert hall · [Evidence](../records/09/093fbed375a3db24696edd404b2a52d31b4bdb20efe2e5d4e37dc87b6d791bbb.json)
+- Public-use plumbing fixtures for a library, museum or art gallery · [Evidence](../records/81/8145a76e50a8d39297e48d55f3cb0dbab85a68f1363677d879e6a3af08b90b94.json)
+- Permanent-employee plumbing fixtures for a library, museum or art gallery · [Evidence](../records/40/40646754e33f81c3ea3f2e634694bd88b35ab799cf35f7390331290e0201e692.json)
+- Domestic airport plumbing fixtures and printed passenger tiers · [Evidence](../records/fa/fadfbce9b16c035be442cb63fc98f093bc48dc25249b9dcc7d054f1c751b016c.json) · Identify the applicable passenger tier.
+- International airport plumbing fixtures and printed passenger tiers · [Evidence](../records/1d/1de3e88543c530c8cfb6736225c7296f659414caf9f633c220ce549abafc8694.json) · Identify the applicable passenger tier.
+- Plumbing fixtures for hotel public rooms · [Evidence](../records/7c/7c2bc835cdab711e5bfbf22e4a3e669ba55abbbd37113964818bfabe068be645.json)
+- Public plumbing fixture location and elevator condition · [Evidence](../records/60/60e899f9acc8f3c73c2a7d701e107c5b0832a63e5831fa56b4dc9810aac2d8e9.json) · Identify the floor served, elevator availability and the accessible facilities required for the building.
+- Building sewer start and points of discharge · [Evidence](../records/0b/0b0c4921780be9bf757fbbefeb64a33e4054af489e1736f594bc962cbb2cadb5.json)
+- Plumbing fixtures for an inpatient ward · [Evidence](../records/25/259a62223a34a9885a64c3d34b1ef8a831c1e9e000b55a77b8311ed293a10cdb.json)
+- Plumbing fixtures for outpatient or emergency medical facilities · [Evidence](../records/8b/8bfdb47d67bc71ffc0ad03d9cd4f7a86bf6f1e69d3066a6e56f72b652f41712d.json)
+- Minimum plumbing fixtures for a single-family dwelling or apartment · [Evidence](../records/dd/dda48aa56a0a70ebf7b3d2179ad9fe73a00a4a9ae4ae553770cf131e47497feb.json)
+- Minimum plumbing fixtures for a two-family dwelling · [Evidence](../records/27/271020c302a53547bf6a49f12bd2e2a8e452c9749a3f92d295d5c5618bd18d5d.json)
+- Mosque plumbing fixtures and ablution condition · [Evidence](../records/33/339015776b35179ee86a46fa3a855a01b3c40576a4023e1f932c317255329e5e.json)
+- Wash basin waste outlet diameter · [Evidence](../records/7a/7a33c12aafa8cc46b45ceb7152628c80eeb9798ca8b91e420cdcbc07d0db1649.json)
+- Floor trap waste outlet diameter · [Evidence](../records/1c/1caeb6e5c5cd2770d0c386cabdd341ee2bc620d9ce7f4ff39fae378b86152270.json)
+- Sanitary appliance waste outlet minimum internal diameter · [Evidence](../records/29/2922124f3a0ffbc2c8caf19c57b8b6644dffc22116d2d798fbf61b6cfd9978d3.json)
+- Hospital plumbing fixtures when the ward is unspecified · [Indoor patient ward](../records/25/259a62223a34a9885a64c3d34b1ef8a831c1e9e000b55a77b8311ed293a10cdb.json) · [Outpatient or emergency facility](../records/8b/8bfdb47d67bc71ffc0ad03d9cd4f7a86bf6f1e69d3066a6e56f72b652f41712d.json) · Identify whether the fixtures serve an inpatient ward, an outpatient ward or an emergency facility.
+- Cinema, theatre and concert hall plumbing fixtures by users served · [Public use](../records/1e/1e49812a49129eff2bc7aa118d3b54f885bfdb70a01b6cd91a715faca12dfd68.json) · [Permanent employees](../records/09/093fbed375a3db24696edd404b2a52d31b4bdb20efe2e5d4e37dc87b6d791bbb.json) · Identify whether the fixtures serve the public or permanent employees.
+- Library, museum and art gallery plumbing fixtures by users served · [Public use](../records/81/8145a76e50a8d39297e48d55f3cb0dbab85a68f1363677d879e6a3af08b90b94.json) · [Permanent employees](../records/40/40646754e33f81c3ea3f2e634694bd88b35ab799cf35f7390331290e0201e692.json) · Identify whether the fixtures serve the public or permanent employees.
+- Airport plumbing fixtures when the terminal type is unspecified · [Domestic airport](../records/fa/fadfbce9b16c035be442cb63fc98f093bc48dc25249b9dcc7d054f1c751b016c.json) · [International airport](../records/1d/1de3e88543c530c8cfb6736225c7296f659414caf9f633c220ce549abafc8694.json) · Identify the terminal type and the applicable passenger tier.
+- Hotel plumbing fixtures by the area served · [Residents and residential staff](../records/d6/d69542b1a59ae7cea979d973ec6dc833c7026c4c79ff4a73afea155029e8a88f.json) · [Public rooms](../records/7c/7c2bc835cdab711e5bfbf22e4a3e669ba55abbbd37113964818bfabe068be645.json) · [Nonresidential staff](../records/98/9870156ab0d17a2398e79a01283e2d780d34b365b22b5ae38640c4a1043e6901.json) · Identify who uses the area and the number of people served.

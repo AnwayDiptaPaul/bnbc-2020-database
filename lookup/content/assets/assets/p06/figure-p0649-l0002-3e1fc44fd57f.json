@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    172.56126,
+    335.172,
+    439.69472,
+    344.172
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.8.18:at:pdf-0649-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.8.18",
+  "official_reference_id": "bnbc:2020:p06:figure:6.8.18",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 649,
+  "raw_line_sha256": "4f1ebeb27aa7424d79283db06722768371ae2b844d34499724d2def6d131b02f",
+  "raw_page": "raw/part-06/page-0649.json",
+  "raw_page_sha256": "9989f2fcaa7d2aba802d62dcd38b2e61add4b35cb59192980d14564a43834cc8",
+  "raw_text": "Figure 6.8.18 Transverse reinforcement requirements for beams (IMF)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0649-l0002-3e1fc44fd57f.png",
+    "pdf_page": 649,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "cc3adbd8483bd09cfe8cd06cfc599e0ea42c32a6d6f813152c2c6b0056782198",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:8:clause:8.3.10.5"
+  ],
+  "text_offset": 0
+}

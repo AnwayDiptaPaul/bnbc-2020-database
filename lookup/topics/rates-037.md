@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 160 · Line welding (at field)](../records/92/92ec91a312e0025bf793c98ae2119aa3dbe82c120b8d3a99398848eb71e6e967.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:37`
+- [PWD item 1600 · 20 mm dia check-valve](../records/8d/8d2d7e2a729a94af8751f09c9946d56163af69b21d27c63652c5f2186f4abddc.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0061:table:1:row:34`
+- [PWD item 1601 · 25 mm dia check-valve](../records/fc/fc5dc9db9ccab871ca14d4aa794376de58464f8a6a99263e3e1a7a4266886e51.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0061:table:1:row:35`
+- [PWD item 1602 · 32 mm dia check-valve](../records/06/06b273292341be7db93f77c3e781bad73e66162aa5c054b73250129f3dcc1508.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0061:table:1:row:36`
+- [PWD item 1603 · 40 mm dia check-valve](../records/14/1438dab532cd1ab3c65a1a95fb9b8de54c658318c36a2665a0171b6488aaff16.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0061:table:1:row:37`
+- [PWD item 1604 · 50 mm dia check-valve](../records/4d/4d1fb8a33fa4d8fc8e08baae9ca7f2bab246eac081d52268a88a0d50ee5306a2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0061:table:1:row:38`
+- [PWD item 1605 · 62 mm dia check-valve](../records/f2/f270af0fa7560cc4c6a6a1e65cd95356f30f94fc4d1c9756baaae6abedef34dd.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0061:table:1:row:39`
+- [PWD item 1606 · 75 mm dia check-valve](../records/f9/f99d7dbb4aa873a1a2f1430e4942efa4d083ea5e0bb6890de741a25c747e2986.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0061:table:1:row:40`
+- [PWD item 1607 · 100 mm dia check-valve](../records/f1/f11f15f9345298ff8adc9ad6b9d68b108fea79518f791cbf5d51665145f97abb.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0061:table:1:row:41`
+- [PWD item 1608 · 12 mm dia float-valve](../records/92/9267f33f3b74892cb9b6fd4526d052f83499148475797c264ef2d4fa59bbcc4c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0061:table:1:row:44`
+- [PWD item 1609 · 20 mm dia float-valve](../records/15/15014eab8e7484e8e0633e18f9669c6c80ea62095ac7c88a91cbaa61b8e3c103.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:3`
+- [PWD item 161 · Bituminous coating (for damp proof course (D.P.C)](../records/50/50d212f65bbbfee31a638e101371763b5666f07858a072a7ac9b614298b24b35.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:38`
+- [PWD item 1610 · 25 mm dia float-valve](../records/bc/bc3b30d891260ce28283edd894a8a198e0d682fbade2b2cce39238ad1ce42dda.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:4`
+- [PWD item 1611 · 32 mm dia float-valve](../records/99/9982b5b3ed18cc072c0593bf3e0cf40408f45e340164e75d2e7a7aaf22a124fb.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:5`
+- [PWD item 1612 · 40 mm dia float-valve](../records/fb/fb45aa78714d7607eaff99d28f9fc8340dcbdf39259de1b5201afb4b37944a86.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:6`
+- [PWD item 1613 · 50 mm plastic Y or T-Y cleanout](../records/cb/cb17e795eb2435ea72b6384192fcd5a6298c60902d8fb689b2438fef4579b831.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:9`
+- [PWD item 1614 · 50 mm plastic "P" or "S" trap](../records/40/40def12baba2bc77ba5b08e4b21d77cb8ebfcbc4f6318144176c5bcad508f067.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:10`
+- [PWD item 1615 · 100 mm "Y" or "T-Y" plastic cleanout](../records/e7/e78f135e9599effb1267d6c2488278b32f1111819e5a7386b25c9dd550ec164e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:11`
+- [PWD item 1616 · 100 mm plastic P or S trap](../records/55/554601b55f3f4a31453eaddc6c1caecd0648de09b55afa6a253a8e875d0f1cdb.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:12`
+- [PWD item 1617 · 12 mm dia water pressure reducing valve (MS)](../records/8d/8d07ec5ed543e6c11e98f8d9cdf5d52d745e9b9925c710dcd0a641faf482e415.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:15`
+- [PWD item 1618 · 19 mm dia water pressure reducing valve (MS)](../records/79/79e4fc5e37f0d3c62f667cd39a76175af54192ed74e9e1688fe755596f207c25.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:16`
+- [PWD item 1619 · 25 mm dia water pressure reducing valve (MS)](../records/cb/cbf53447e0120790a6349f1dd8f87a9b19b40c701be62615a3ac7c6362cdf499.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:17`
+- [PWD item 162 · Coal-tar (over timber surface)](../records/4a/4aea419d0dfbcffb7b9f55b23a409191c38880b5b6f6e4a0c00bd9e238dec746.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:39`
+- [PWD item 1620 · 32 mm dia water pressure reducing valve (MS)](../records/66/66703a4a123b6e269ae880dcd8e0b4be5c574c72faf6da310eac8858164bfe9a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:18`
+- [PWD item 1621 · 38 mm dia water pressure reducing valve (MS)](../records/26/2678a4f7130561ea8f7865ffa768b466eafb2d5470de74c1fc06114f41696863.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:19`
+- [PWD item 1622 · 50 mm dia water pressure reducing valve (MS)](../records/fe/fe00730fcfecd313dbb96bc620ff48395873c552699a2d3687212e41a89e002d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:20`
+- [PWD item 1623 · 62 mm dia water pressure reducing valve (MS)](../records/49/499ed1f27068ec4ea1218ac86ce66effc5a5f03b35670ea1c28748daf86af7f0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:21`
+- [PWD item 1624 · 75 mm dia water pressure reducing valve (MS)](../records/3c/3cd763b98db2dfc582e34538560d436c01b53a3cc8a3aee35fb02911ffe734a1.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:22`
+- [PWD item 1625 · 19 mm dia water pressure reducing valve (Brass double net)](../records/83/83652f62242bb34707155a8a20ad55a305dd954f4628e2249bf78e4be8d2646b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:23`
+- [PWD item 1626 · 25 mm dia water pressure reducing valve (Brass double net)](../records/15/15d3079967662c83528d610ddcff5c329dc5f10542bc08f4e04f712731a81bf6.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:24`
+- [PWD item 1627 · 38 mm dia water pressure reducing valve (Brass double net)](../records/1f/1fdcf39a722838db833e0c4342a6063fde2c2e85ce30a29080138c13ddb33a78.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:25`
+- [PWD item 1628 · 50 mm dia water pressure reducing valve (Brass double net)](../records/4d/4d57e39f04b415d378fa3d84e66e439937c238bbb25a3188ba3b686ef4e46054.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:26`
+- [PWD item 1629 · 1000 liter capacity](../records/47/47709cc517f90361d4ad128ff36d2a3686d36f5de4ceee998769b95d1a772bf5.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:29`
+- [PWD item 163 · Glass pan fitting including putty](../records/98/9879af765f7e0fda1b3fb75e7d6c7a2ea7cc31191002559f492081f37d5c415c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:40`
+- [PWD item 1630 · 1500 liter capacity](../records/ec/ec506151cc19f571e8a662007d84098fd84d65ae0fa054ab5bd863574b348fcd.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:30`
+- [PWD item 1631 · 2000 liter capacity](../records/81/819e483f5e7c36ddf522d87d5afe1884458f1668e7641762d942a521e6a25295.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:31`
+- [PWD item 1632 · 3000 liter capacity](../records/71/71a955049189a013ea1d93313cce4f4501add9587078c8ae2b2793bf43bb1205.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:32`
+- [PWD item 1633 · 5000 liter capacity](../records/4e/4eb0d2c01812205dd6cef0b3a54eda93371506996abc327cfd3cd658f117ef2c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:33`
+- [PWD item 1634 · 150 liter capacity](../records/da/daf9da448dabe2c31a04ddc8bd8feabe493bfac300ea190e986cb74a081f871c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:36`
+- [PWD item 1635 · 300 liter capacity](../records/9c/9cd47ec198c8329da00b38a6e3df4d158cec4586247b65399edd6260a82ba833.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0062:table:1:row:37`

@@ -1,0 +1,203 @@
+{
+  "bbox": [
+    444.36129,
+    567.9415,
+    486.0751,
+    577.9015
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 35,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.201:at:pdf-0881-line-0035",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.201",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.201",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 881,
+  "raw_line_sha256": "8daf746cf294365aa826397c6c9945b6918ad5d4e8315cedc47048585186b76a",
+  "raw_page": "raw/part-06/page-0881.json",
+  "raw_page_sha256": "c92d1ffdb72d9d41c771e24f8daf6c94d26a16de940712b6bc8c541815dea4f7",
+  "raw_text": "(6.10.201)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        235.31917,
+        473.5015,
+        375.42981,
+        483.4615
+      ],
+      "line": 30,
+      "text": "(LRFD) (ASD)"
+    },
+    {
+      "bbox": [
+        197.99931,
+        484.9105,
+        346.51908,
+        495.4705
+      ],
+      "line": 31,
+      "text": "{ =1.0 Ω=1.50"
+    },
+    {
+      "bbox": [
+        125.99239,
+        497.1415,
+        486.24255,
+        507.1015
+      ],
+      "line": 32,
+      "text": "Where, k = outside corner radius of the HSS, which is permitted to be taken as 1.5t if"
+    },
+    {
+      "bbox": [
+        125.99355,
+        514.4215,
+        186.08045,
+        524.3815
+      ],
+      "line": 33,
+      "text": "unknown, mm."
+    },
+    {
+      "bbox": [
+        125.99355,
+        537.7015,
+        378.85909,
+        547.6615
+      ],
+      "line": 34,
+      "text": "For the limit state of sidewall local crippling, in T-connections,"
+    },
+    {
+      "bbox": [
+        444.36129,
+        567.9415,
+        486.0751,
+        577.9015
+      ],
+      "line": 35,
+      "text": "(6.10.201)"
+    },
+    {
+      "bbox": [
+        244.3193,
+        571.2937,
+        345.80882,
+        584.16214
+      ],
+      "line": 36,
+      "text": "(cid:21) × \" Ê.Ì"
+    },
+    {
+      "bbox": [
+        197.99947,
+        579.5137,
+        271.99436,
+        590.6737
+      ],
+      "line": 37,
+      "text": "J(cid:11) =1.6(cid:18) È1+"
+    },
+    {
+      "bbox": [
+        274.43896,
+        583.6537,
+        301.64976,
+        592.0537
+      ],
+      "line": 38,
+      "text": "(.E×(cid:12))"
+    },
+    {
+      "bbox": [
+        301.6799,
+        579.5137,
+        358.21428,
+        590.6737
+      ],
+      "line": 39,
+      "text": "ÉÃ(cid:31) %Ä I(cid:8)"
+    },
+    {
+      "bbox": [
+        241.19867,
+        599.3815,
+        405.55016,
+        609.3415
+      ],
+      "line": 40,
+      "text": "(LRFD) (ASD)"
+    },
+    {
+      "bbox": [
+        197.999,
+        610.7905,
+        376.63918,
+        621.3505
+      ],
+      "line": 41,
+      "text": "{ =0.75 Ω=2.0"
+    },
+    {
+      "bbox": [
+        125.99208,
+        625.1815,
+        404.85346,
+        635.1415
+      ],
+      "line": 42,
+      "text": "Where, the Equations for is given in Sec 10.11.2.3 (Eq. 6.10.218)."
+    },
+    {
+      "bbox": [
+        229.07955,
+        636.5905,
+        240.44691,
+        647.1505
+      ],
+      "line": 43,
+      "text": "I(cid:8)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0881-l0035-e139a0b1e7a5.png",
+    "pdf_page": 881,
+    "pixel_bbox": [
+      367,
+      1631,
+      1506,
+      1782
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "4072b82c4993a43b248d4f2dc4e93df0995748aa9e604addf531ba29b0b55d24",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    543.9415,
+    501.84,
+    593.9015
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.11.1.3.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

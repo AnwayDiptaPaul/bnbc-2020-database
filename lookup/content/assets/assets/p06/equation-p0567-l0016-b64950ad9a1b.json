@@ -1,0 +1,203 @@
+{
+  "bbox": [
+    197.99749,
+    353.39348,
+    450.05294,
+    364.31348
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 16,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.7.44:at:pdf-0567-line-0016",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.7.44",
+  "official_reference_id": "bnbc:2020:p06:equation:6.7.44",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 567,
+  "raw_line_sha256": "d66a6eadb4ea768d7d3b17304a323f19a2e4d26cfdf6ad11e3277bde36dc9916",
+  "raw_page": "raw/part-06/page-0567.json",
+  "raw_page_sha256": "29959c8b02d5ebfd7079db0682bfc3bb9d8532fa9cd9534e4a6e5d6d007adee1",
+  "raw_text": "Žo =0.85(cid:6)f(-!−-(cid:4))+(cid:6)(cid:8)-(cid:4) (6.7.44)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        149.99854,
+        267.86948,
+        449.52016,
+        282.23348
+      ],
+      "line": 11,
+      "text": "(c) (cid:6)f r shall not be less than 7 N/mm2 or greater than 20 N/mm2."
+    },
+    {
+      "bbox": [
+        125.99623,
+        293.75348,
+        232.73821,
+        304.31348
+      ],
+      "line": 12,
+      "text": "7.7.2.4 Axial Strength"
+    },
+    {
+      "bbox": [
+        125.99655,
+        315.71348,
+        486.10508,
+        326.27348
+      ],
+      "line": 13,
+      "text": "The nominal axial strength of shear walls supporting axial loads only shall be"
+    },
+    {
+      "bbox": [
+        125.99655,
+        331.67348,
+        231.11888,
+        342.23348
+      ],
+      "line": 14,
+      "text": "calculated by Eq 6.7.44."
+    },
+    {
+      "bbox": [
+        247.3196,
+        349.94948,
+        250.00585,
+        357.50948
+      ],
+      "line": 15,
+      "text": "r"
+    },
+    {
+      "bbox": [
+        197.99749,
+        353.39348,
+        450.05294,
+        364.31348
+      ],
+      "line": 16,
+      "text": "Žo =0.85(cid:6)f(-!−-(cid:4))+(cid:6)(cid:8)-(cid:4) (6.7.44)"
+    },
+    {
+      "bbox": [
+        125.99855,
+        374.87348,
+        424.52339,
+        385.43348
+      ],
+      "line": 17,
+      "text": "The shear wall shall be designed for the axial strengthP u, such that"
+    },
+    {
+      "bbox": [
+        197.99805,
+        395.51348,
+        450.0542,
+        406.43348
+      ],
+      "line": 18,
+      "text": "Žk ≤ (0.80)Ž² (6.7.45)"
+    },
+    {
+      "bbox": [
+        221.64105,
+        402.04052,
+        228.26013,
+        412.60052
+      ],
+      "line": 19,
+      "text": "∅"
+    },
+    {
+      "bbox": [
+        125.99911,
+        416.87348,
+        235.13918,
+        427.43348
+      ],
+      "line": 20,
+      "text": "7.7.2.5 Shear strength"
+    },
+    {
+      "bbox": [
+        149.99894,
+        437.87348,
+        486.10027,
+        448.43348
+      ],
+      "line": 21,
+      "text": "(a) The nominal shear strength shall be determined by the provisions as"
+    },
+    {
+      "bbox": [
+        173.99925,
+        452.87348,
+        486.0634,
+        463.43348
+      ],
+      "line": 22,
+      "text": "specified in (b) or (c) below. The maximum nominal shear strength"
+    },
+    {
+      "bbox": [
+        173.99925,
+        467.87348,
+        316.92434,
+        478.43348
+      ],
+      "line": 23,
+      "text": "values are given in Table 6.7.14."
+    },
+    {
+      "bbox": [
+        126.1184,
+        500.99348,
+        368.13518,
+        511.55348
+      ],
+      "line": 24,
+      "text": "Table 6.7.14: Maximum Nominal Shear Strength Values"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0567-l0016-b64950ad9a1b.png",
+    "pdf_page": 567,
+    "pixel_bbox": [
+      367,
+      988,
+      1506,
+      1141
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "a414c60c33e9a801e4c9edd73fa4967637e5d060c4e02d12ec48bd26565643be",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    329.39348,
+    501.84,
+    380.31348
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.7.2.4"
+  ],
+  "transcription_status": "not_transcribed"
+}

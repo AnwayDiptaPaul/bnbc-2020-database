@@ -1,0 +1,42 @@
+# maps-and-planning
+
+- [2.5.17 কেরানীগঞ্জ উপ-অঞ্চল ০৭ এর সমন্বিত উন্নয়ন পরিকল্পনা](../records/8f/8f1874429ccd4708a583bc630fdd3e16f78817e47770a4bcf6cccd35f2d82840.json) · `dap:2022-2035:v2:pdf:0492:region:001`
+- [All public transport terminal and stoppages shall have dedicated planning for](../records/99/9921b82fc6fc32c07d718b86e1a33eef553b23bd60ca2fbaad248cd315d3c44b.json) · `bnbc:2020:p03:appendix:F:clause:F.4.4`
+- [Constitution of Authority.(1) The Authority shall consist of the following 5 (c) · (c) a planner having professional experience of 30 years in planning/](../records/f9/f9ab8a2bd63eeb90c73299e06404a1fec834b65906180d7fb96789e8067f51eb.json) · `bnbc:2020:p02:chapter:2:clause:12:marker:c:pdf-0006-line-0017`
+- [DAP Figure 6.29 · Possible sites for low- and lower-middle-income housing](../records/fb/fb5c0468802cf4deef175b5648f962f59838efd0cec00067f4a0947c3bf5444d.json) · `dap:2022-2035:v1:pdf:0386:region:001`
+- [DAP Map Dhaka · ঢাকা মহানগর অঞ্চল: সমন্বিত মহাপরিকল্পনা](../records/7c/7c666ea4c4b6a0a12fbd94e528c932d8bc817d4934aa64dd42c5e9ff4cfb7856.json) · `related-DAP Map Dhaka:image`
+- [Figure 8.R.1 Figure 8.R.1 One-hour rainfall (in mm) map for Bangladesh](../records/5d/5dda010386b078e27bfa2fac28d97eef1835255cfe73599424375fd32acb5e21.json) · `bnbc:2020:p08:figure:8.R.1:at:pdf-0490-line-0015-char-0000`
+- [General Guidelines For Residential Density Planning](../records/cd/cd18c47856558370a395c33703e7e1c805878bbb0aea97c854088a65068e26c2.json) · `bnbc:2020:p03:appendix:A:clause:A.3`
+- [General Planning Guidelines For Open Space Requirements](../records/c2/c2f484e11ba069f6a6fe371cf41234487bcf2c04294407807cfa72293610976c.json) · `bnbc:2020:p03:appendix:A:clause:A.4`
+- [In general, authority having jurisdiction for planning and development, shall](../records/b1/b173ff9dc8fa42ca95f35db16ed54f37d3475c9d9f7b7fcff33d317eecb578ee.json) · `bnbc:2020:p09:chapter:3:clause:3.8.2.6`
+- [Objectives of Conservation (i) · (i) Adopt human settlement planning policies, including transport and other](../records/c9/c968efaceeae26ea78446bb55e3d0f1e6a6a9f1fa3da6ba8af0a71f0e42966c0.json) · `bnbc:2020:p09:chapter:3:clause:3.4:marker:i:pdf-0013-line-0018`
+- [Only government bodies or public agencies should be responsible for planning](../records/ea/eac30058be59e5ee9ad0e7a33d7ef0c605a2ed6895e678f2ead16d8989773096.json) · `bnbc:2020:p03:appendix:B:clause:B.1.4`
+- [Planning](../records/88/8815e64f9a81eb14874f92c3a8abd8c81424d4db96c2532c8c50995237d51e7e.json) · `bnbc:2020:p03:appendix:B:clause:B.3`
+- [Planning](../records/20/20d33bdfa386fe2f2fc279e56c9dedc9b2fb324ec5aa224bae7f556d1afc23e5.json) · `bnbc:2020:p06:chapter:12:clause:12.5.1.1`
+- [Planning](../records/5f/5f3419641dc5f1133cb1f2aeda64de3a2eed924da62c429239e7eb0a6b58842a.json) · `bnbc:2020:p07:chapter:1:clause:1.4`
+- [Planning](../records/e6/e61b05025b807af0360052b97a59dfb037cb4a6b994c045a5678e4719f8e2633.json) · `bnbc:2020:p07:chapter:4:clause:4.1.2`
+- [Planning of Maintenance Work](../records/14/14710706076dff98e39c45ceb16b43edffd1684ef2568dfd5e7b39047aec5d77.json) · `bnbc:2020:p07:chapter:5:clause:5.3.6`
+- [Planning of Maintenance Work](../records/4e/4e775835bd4333cb04017e67583c9392852c09e908c05ad9956efc8586736e00.json) · `bnbc:2020:p07:chapter:5:clause:5.7.1`
+- [Planning Requirements](../records/4f/4f9884840de7929351bc1f33eba70d4a5c8aebd408b4f26c5166cbff76cb0da0.json) · `bnbc:2020:p09:chapter:2:clause:2.1.1`
+- [Requirement of certification of work.Any planning, design, supervision of](../records/c2/c268c1f00420c7c86e40131b5133f9eb8bab7b77cfcf7ccbd588b3c36f060972.json) · `bnbc:2020:p02:chapter:2:clause:23`
+- [কেরানীগঞ্জ (দক্ষিণ-পশ্চিমাঞ্চল) এলাকার উপ-অঞ্চলসমূহ](../records/dc/dc11f74bac5e3526bc6fa356d038f1b8c113d3ee80f3b5b9d0790efac4f7d742.json) · `dap:2022-2035:v2:figure:2.5.1`
+- [কেরানীগঞ্জ (দক্ষিণ-পশ্চিমাঞ্চল) বর্ধিষ্ণু নগর এলাকার উপ-অঞ্চলসমূহ](../records/29/29c5ee69816f7db5a2d969387c5775b456e202edf927447a8175e4a0a2a05fae.json) · `dap:2022-2035:v2:figure:2.5.3`
+- [কেরানীগঞ্জ উপ-অঞ্চল ০১ এর বিদ্যমান ভূমি ব্যবহার](../records/79/795fafa023ed674637352ac9b83a0d665f28ffdf8d9a8a9bf57dbacb3091b4b4.json) · `dap:2022-2035:v2:figure:2.5.4`
+- [কেরানীগঞ্জ উপ-অঞ্চল ০১ এর সমন্বিত উন্নয়ন পরিকল্পনা](../records/c5/c595112c3cbf4cb25b65c5477dfcbade9b4de91a75a469abc8a84e5d8fd45505.json) · `dap:2022-2035:v2:figure:2.5.5`
+- [কেরানীগঞ্জ উপ-অঞ্চল ০২ এর সমন্বিত উন্নয়ন পরিকল্পনা](../records/fe/fe04f05397b1563c696b4981833d99328b7e5374b88bb4d4d1cbf68ea4cfe97f.json) · `dap:2022-2035:v2:figure:2.5.7`
+- [কেরানীগঞ্জ উপ-অঞ্চল ০৩ এর সমন্বিত উন্নয়ন পরিকল্পনা](../records/4a/4adf894ad7495a7834d45f452cd6909ed4d9bc0b1a5fb0c0d044ce39b5111dd4.json) · `dap:2022-2035:v2:figure:2.5.9`
+- [কেরানীগঞ্জ উপ-অঞ্চল ০৪ এর সমন্বিত উন্নয়ন পরিকল্পনা](../records/99/99cbe85eafd276763a06410125a23ff10cc3960ceff6a953c886397e913f8060.json) · `dap:2022-2035:v2:figure:2.5.11`
+- [কেরানীগঞ্জ উপ-অঞ্চল ০৬ এর সমন্বিত উন্নয়ন পরিকল্পনা](../records/d1/d173494f83267531fd6e858ee8b2e26a2d15a73dd2b70b07bdc4e25742f00b9d.json) · `dap:2022-2035:v2:figure:2.5.15`
+- [কেরানীগঞ্জ উপ-অঞ্চল ০৮ এর সমন্বিত উন্নয়ন পরিকল্পনা](../records/eb/ebd49b4cf20b5f0d73a178621dbb0385036322ab71b8a34c269ed09bd1d3e0b0.json) · `dap:2022-2035:v2:figure:2.5.2`
+- [কেরানীগঞ্জ উপ-অঞ্চল-০৪ এর বিদ্যমান ভূমি ব্যবহার](../records/20/205aba45bb6bd7abc6f69c01ca98b110ef79ef9e353b3e3b0e9c771fb6df4a0f.json) · `dap:2022-2035:v2:figure:2.5.10`
+- [কেরানীগঞ্জ উপ-অঞ্চল-০৫ এর বিদ্যমান ভূমি ব্যবহার](../records/76/76048213c793841e246ecf65a57eb2c7c97de363009f7c590a81f24bd36e5620.json) · `dap:2022-2035:v2:figure:2.5.12`
+- [কেরানীগঞ্জ উপ-অঞ্চল-০৫ এর সমন্বিত উন্নয়ন পরিকল্পনা](../records/f1/f1283a4ec4bd55c5af71ad1e14c56a14f82d4c5962e4f8ab49415e077bd0030c.json) · `dap:2022-2035:v2:figure:2.5.13`
+- [কেরানীগঞ্জ উপ-অঞ্চল-০৬ এর বিদ্যমান ভূমি ব্যবহার](../records/4c/4c8bb1d8484e5500e5d4c48bf20059dbd2d4e873763f658146780a1c2435312c.json) · `dap:2022-2035:v2:figure:2.5.14`
+- [কেরানীগঞ্জ উপ-অঞ্চল-০৭ এর বিদ্যমান ভূমি ব্যবহার](../records/0c/0ccbb88dc06dfffa2728701b3e22b6c8704965b05e1d1acb6be4ea659b4240cb.json) · `dap:2022-2035:v2:figure:2.5.16`
+- [গাজীপুর (উত্তর) অঞ্চলের উপ-অঞ্চলসমূহ](../records/e2/e225ac56c56b44b899f196d80289dcd1b93602cc365843b3fc25e01e6ed5bfc8.json) · `dap:2022-2035:v2:figure:2.2.1`
+- [গাজীপুর (উত্তর) বহিঃস্থ নগর এলাকার উপ-অঞ্চলসমূহ](../records/7f/7f5a2fab93f0af777f1c5927fa7c6cf0a1b62dc3027dfa880e43ba89c814e56c.json) · `dap:2022-2035:v2:figure:2.2.2`
+- [গাজীপুর উপ-অঞ্চল ০১ এর প্রস্তাবিত ভূমি ব্যবহার](../records/84/840afd05fa3a894ae93228b64797a3c23acca6adf86378635bd45f4b74cf9808.json) · `dap:2022-2035:v2:figure:2.2.11`
+- [গাজীপুর উপ-অঞ্চল ০১ এর বিদ্যমান ভূমি ব্যবহার](../records/1b/1b46e03d290bb2e21cb56487449083361483fd383560ab1c169030e18ac86ad0.json) · `dap:2022-2035:v2:figure:2.2.10`
+- [গাজীপুর উপ-অঞ্চল ০২ এর প্রস্তাবিত ভূমি ব্যবহার](../records/8a/8a073ea7ca40ad62d408803de0b1d05f3bf0b832f0d0c542d795b8d42d0150dd.json) · `dap:2022-2035:v2:figure:2.2.13`
+- [গাজীপুর উপ-অঞ্চল ০২ এর বিদ্যমান ভূমি ব্যবহার](../records/90/9016dcce5c4c8dbc6e70dbdf46c566e331e26570dc53f4d47fd1485966c0f96e.json) · `dap:2022-2035:v2:figure:2.2.12`
+- [গাজীপুর উপ-অঞ্চল ০৩ এর প্রস্তাবিত ভূমি ব্যবহার](../records/bd/bd0425799a6a27c0d467f54ddcb115783895cc833efbd1766683af7d4ff26bac.json) · `dap:2022-2035:v2:figure:2.2.4`

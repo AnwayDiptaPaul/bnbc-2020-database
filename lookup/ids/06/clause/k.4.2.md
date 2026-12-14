@@ -1,0 +1,1 @@
+- [For any anchor or group of anchors, the nominal strength shall be based on](../../../records/24/241d239116cadcc91ed1b011058516311368427b0dc7c520360a72f94e8d3eb2.json) · PDF 1268

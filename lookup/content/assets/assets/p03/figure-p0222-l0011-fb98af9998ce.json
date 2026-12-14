@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    197.51676,
+    625.0951,
+    414.39204,
+    634.0952
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 11,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.45:at:pdf-0222-line-0011-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.45",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.45",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 222,
+  "raw_line_sha256": "c29157b94e4a932215547c9c5f62e651c91f9e0a0b739ba3ed97cd09eda06f9d",
+  "raw_page": "raw/part-03/page-0222.json",
+  "raw_page_sha256": "9600bbdd1851ba034bdc3846ad29c180028a3b8514b211c4d443b0bb52a40182",
+  "raw_text": "Figure 3.D.45 Use of tactile indicators in accessible route",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0222-l0011-fb98af9998ce.png",
+    "pdf_page": 222,
+    "pixel_bbox": [
+      438,
+      1219,
+      1392,
+      1903
+    ],
+    "pixels": [
+      954,
+      684
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "24f93239dab1d5f343a56fc10e68c9c6332d27578f9f9a89f0bab04eed223d16",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    146.28,
+    406.44,
+    463.8,
+    634.0952
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.29.2"
+  ],
+  "text_offset": 0
+}

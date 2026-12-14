@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 1552 · 2" PP-R reducer](../records/1b/1b490a9491ec9e72222bef964d7caec8ccf36465da44148c14666108cf6bfe40.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:11`
+- [PWD item 1553 · 2" PP-R socket](../records/c7/c79d718482d792e3622354f43a7ee5edd067eb76eae101ab0e0a323c758b4788.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:12`
+- [PWD item 1554 · 1/2" PP-R union](../records/1e/1e7d98133de381b7693359ac4b947db4a12999aece229e24f29059cc896f9961.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:15`
+- [PWD item 1555 · 3/4" PP-R union](../records/82/82bd8ee356863facd6f618ce771ee17aa20646fcab5b8ef1010e340bc5a2d865.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:16`
+- [PWD item 1556 · 1" PP-R union](../records/c8/c802e900a461f6214a5b2ccc9570a3eed8d42fc033b71e2c34d1498b91544024.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:17`
+- [PWD item 1557 · 1.25" PP-R union](../records/2b/2ba378bccea2c239a800b4dd30d00bdc40206db5643d5180e4388ee0c2abbe9c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:18`
+- [PWD item 1558 · 1.5" PP-R union](../records/37/371e3e799474c74795972d3a15210e8ba3aa92c70a4ad9b744cb41298926a35e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:19`
+- [PWD item 1559 · 2" PP-R union](../records/b8/b884d3468056aa062b4c2806cf5345cedcd75c48ac4fcb9e56199873e03e8ae2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:20`
+- [PWD item 156 · Fitting and fixing of safety net framing system](../records/99/99c92dfdb8f3f3eaccb4f5d69b1ad993ec4bf843ddd5b3984c825fc0b683b029.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:31`
+- [PWD item 1560 · 1/2" PP-R Gate-valve](../records/b4/b4f64fb4869f2d42ea8e286c70c803438399087343417d4209a376254dc232ff.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:23`
+- [PWD item 1561 · 3/4" PP-R Gate-valve](../records/c9/c960fbf11205bc900ae4c38d686d407ab9e28f942215a275a987578740b06607.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:24`
+- [PWD item 1562 · 1" PP-R Gate-valve](../records/00/0032c99d79bbc128927f18449ccc48072b8701ea35d4d59811d7f8abeeeb600d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:25`
+- [PWD item 1563 · 1.25" PP-R Gate-valve](../records/a6/a6d71dd0320ec3ae2211caf32c95e282f60b79df43cd390cafa8b89bcda4ffe5.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:26`
+- [PWD item 1564 · 1.5" PP-R Gate-valve](../records/3f/3fdcd0dd25ec640865ed9e92c297a7b7b1d07cd4397c65d4b5e4aaeac46740bc.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:27`
+- [PWD item 1565 · 2" PP-R Gate-valve](../records/ce/ceb2ffa1b43d743535ff68e7ee64b2a115081f9a646a3ece6b6fb04bb481151e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:28`
+- [PWD item 1566 · 150 mm dia RCC pipe (stone-chips, 40 mm thickness. 6'-0" long)](../records/67/67c36ab111055c5e850b957609ee965c294919d9f17317041d2fd49977046fe2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:31`
+- [PWD item 1567 · 225 mm dia RCC pipe (stone-chips, 40 mm thickness. 6'-0" long)](../records/02/02fcf64ab8f1be28272cf5d05ad764f0d98228afa13da7814c92ec05378c10a8.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:32`
+- [PWD item 1568 · 300 mm dia RCC pipe (stone-chips, 50 mm thickness. 6'-0" long)](../records/8c/8cbbaed1878a00df527c44392feefb447010432fa6112e4ea88baa249d32752d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:33`
+- [PWD item 1569 · 375 mm dia RCC pipe (stone-chips, 50 mm thickness. 6'-0" long)](../records/52/52ce4a49cf71ca5bbf9fdd1cbf80067662eaf25dac3bcc678df00a4e13a8c7d2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:34`
+- [PWD item 157 · Fabrication of safety net](../records/69/69acfa7a28be314095b8a06ec0b0a228d25be74dca443a440c4a07137d217d8f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:32`
+- [PWD item 1570 · 900 mm dia RCC pipe (stone-chips, 100 mm thickness. 6'-0" long)](../records/54/543ee7f574b3553bb98798a25cb62d6ea5d947fcb16c9a7c55ad878f9dcffb74.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:35`
+- [PWD item 1571 · 900mm dia. RCC Socket](../records/c9/c9a4c3a7bf1aaa8a9e6600b473acf7680d64c0204f331e23129be12be6e36fcb.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:36`
+- [PWD item 1572 · 12 mm dia union](../records/81/8128bebe855eebff6c806b87c374cfbe05a25f3edc67381c57fae0fa37540d60.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:39`
+- [PWD item 1573 · 20 mm dia union](../records/8f/8f362bb857768dde8a3843f1d5524d892e84b5200493b3ea263db549d6f74750.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:40`
+- [PWD item 1574 · 25 mm dia union](../records/33/33c2bebf345eac1f7b3cf68c01e50b10eb60da701be08a35776f125e6fe35e3c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0060:table:1:row:41`
+- [PWD item 1575 · 32 mm dia union](../records/00/0021f274db1163a77753c0fffb2aed4e91739172c93bbc55f0be71a303423299.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0061:table:1:row:3`
+- [PWD item 1576 · 40 mm dia union](../records/ef/ef76e8269f7037e850841035dfb4aa01dceb868a9fcc6db88c9a5e7356539f17.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0061:table:1:row:4`
+- [PWD item 1577 · 50 mm dia union](../records/8b/8b9bd6e484c632d0391e47c55aeb0ca443833e8c419a8fc421c205546f930c36.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0061:table:1:row:5`
+- [PWD item 1578 · 62 mm dia union](../records/33/33b90ef9aaa3d5183945d04c538dcca5f1e67ddc2a4040f171d55defc9ba4c57.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0061:table:1:row:6`
+- [PWD item 1579 · 75 mm dia union](../records/84/84836df73627c1da80e2023ebdb444dd03f6c193ee38d920845e3153a03f5bbf.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0061:table:1:row:7`
+- [PWD item 158 · Fabrication of light section steel](../records/fe/fec045dd1289724bbdd878cf333d37614a165665606eb9ca616d86346c0c7384.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:33`
+- [PWD item 1580 · 100 mm dia union](../records/31/3153a5f61bd097bcb03dbc33f2237192cd56778091f49f5e5578e63b7fc3b27c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0061:table:1:row:8`
+- [PWD item 1581 · 12 mm dia gate-valve](../records/93/935dd8367345926046f1fbc41e2dc3e6b7f94e05eb0870066a745f45e17a3397.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0061:table:1:row:11`
+- [PWD item 1582 · 20 mm dia gate-valve](../records/55/55fd794a67c5d235c49106584e610d17c14b973346dac27bb345bb85508976e9.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0061:table:1:row:12`
+- [PWD item 1583 · 25 mm dia gate-valve](../records/ed/ed869d5ae0893ca5e69d44e83b81f4447dc224bf8ad2943828e9a5cebf5709ea.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0061:table:1:row:13`
+- [PWD item 1584 · 32 mm dia gate-valve](../records/bb/bbf57e5477de716a8a9d7ef40a50ef6bd1a793d74e02bdd2cf0cef1f086b9d95.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0061:table:1:row:14`
+- [PWD item 1585 · 40 mm dia gate-valve](../records/d6/d60b4b767dbe7da49d40bc0f9a0d7d600aeccc06230205481dc3f8636303e3c5.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0061:table:1:row:15`
+- [PWD item 1586 · 50 mm dia gate-valve](../records/0c/0c55e88ba2ef551c10f0f7481953bb56d37408454487fa160f3d86cce1479bdd.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0061:table:1:row:16`
+- [PWD item 1587 · 62 mm dia gate-valve](../records/53/535ebdedf66249b9440fbaf580513e1e5188d5d29541da1dc4111d5f62d5d342.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0061:table:1:row:17`
+- [PWD item 1588 · 75 mm dia gate-valve](../records/94/949820fc8b74ddefec06690e8037ce1121c293d33371cc8dc397ab49914e625f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0061:table:1:row:18`

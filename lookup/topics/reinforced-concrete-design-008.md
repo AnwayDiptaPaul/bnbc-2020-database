@@ -1,0 +1,42 @@
+# reinforced-concrete-design
+
+- [Loads and their combinations shall be in accordance with the](../records/ca/ca7c5a329b5d6ea65f5ec3ab39a89d022e48132c48764c416fdae6c6bf8df15f.json) · `bnbc:2020:p06:chapter:6:clause:6.1.4.1:at:pdf-0423-line-0028`
+- [Locations and sizes of the reinforcing bars, welded wire](../records/ab/ab8bc238396bab7f2c3e8524ace9d7880573d07d0131ffe713ea757671f206fa.json) · `bnbc:2020:p06:chapter:6:clause:6.11.2.2`
+- [Longitudinal and transverse ties required by Sec 8.1.12.3 shall](../records/07/0794b83a57fb2f483acd7c00a6a2d8219f2144a0c73f4298888ad5e62ea9deb8.json) · `bnbc:2020:p06:chapter:6:clause:6.10.5.1.1`
+- [Longitudinal and transverse ties shall be provided in floor and roof](../records/20/20cf93963a4b3b6e78755a6a003d8c2736cdb7f1260cc0ea620d8f25feb901f0.json) · `bnbc:2020:p06:chapter:6:clause:6.10.5.2.1`
+- [Longitudinal bars located within the spiral shall be not less than 0.01](../records/a5/a5af8b8177f98669770b7bb03438add903445f29842c96597ee597ed2520c350.json) · `bnbc:2020:p06:chapter:6:clause:6.3.13.7.3`
+- [Longitudinal bars located within the ties shall be not less than 0.01 nor](../records/c5/c5c07e00b2c177dea0826a872c7007ad429eb17bec06031f1861d13b9d4fac4c.json) · `bnbc:2020:p06:chapter:6:clause:6.3.13.8.5`
+- [Longitudinal skin reinforcement shall be uniformly distributed along both](../records/1a/1a05aa6a8a4f8ccc511574047f60f5c0b933eeab5790eb497d1b69a931204fc0.json) · `bnbc:2020:p06:chapter:6:clause:6.3.6.7`
+- [Marking and Identification](../records/1a/1a35f8dc80454ff86c544c68d0f64a112f35cf42e7b2e848b34d7705bc5490a4.json) · `bnbc:2020:p06:chapter:6:clause:6.10.8`
+- [math context · bnbc:2020:p06:graphics-context:math:pdf-0449](../records/24/249d35293123884bea0484184b29d2ecf115963348d4de1ed79842a7964f2a3b.json) · `graphics:bnbc:2020:p06:graphics-context:math:pdf-0449`
+- [math context · bnbc:2020:p06:graphics-context:math:pdf-0457](../records/93/93146d848dfffd94f668032487412fbd265c11024b69101dd54140bfce77235f.json) · `graphics:bnbc:2020:p06:graphics-context:math:pdf-0457`
+- [math context · bnbc:2020:p06:graphics-context:math:pdf-0471](../records/56/56b9a76e6227715466e522e2ff7a117fcc949462b44cdbd061f42bf24c983b1b.json) · `graphics:bnbc:2020:p06:graphics-context:math:pdf-0471`
+- [math context · bnbc:2020:p06:graphics-context:math:pdf-0474](../records/b9/b9f8d81d483fb732bac0336ce63b77c116f11571f1142329f3d519d9c809825b.json) · `graphics:bnbc:2020:p06:graphics-context:math:pdf-0474`
+- [Member Design](../records/f3/f35b5b3de6ba00668fbf833ded3da45f7ec3aaf73fcbfeb9b78a30f7a318b864.json) · `bnbc:2020:p06:chapter:6:clause:6.10.4`
+- [Member design shall consider forces and distortions during curing,](../records/15/155369c9be73bab2526c45b8fe40065f6f8da75d915b9b999c1ce8651a6772de.json) · `bnbc:2020:p06:chapter:6:clause:6.10.9.1`
+- [Members also shall meet all other requirements of this Code to ensure](../records/34/3414672debeb41ee84fa1b6ed5b9c23571860b405102c944d706fbd3e5829fd4.json) · `bnbc:2020:p06:chapter:6:clause:6.2.1.2`
+- [Members of frames or continuous construction (beams or one-way](../records/b3/b3802fb676d472cdd6fa4bd8a3dd6ee8e47bf83f94d256327e62ae049083b479.json) · `bnbc:2020:p06:chapter:6:clause:6.1.4.1:at:pdf-0423-line-0035`
+- [Members shall also meet all the other requirements of this Code to](../records/d1/d16a36648457a4e2e90c1c2ae75456a53bade45e155b7874b4826f8cdac0158a.json) · `bnbc:2020:p06:chapter:6:clause:6.1.3.4`
+- [Members shall be designed for adequate strength in accordance with the](../records/52/5214157992f30fb51e0f750d64b037a2063ddc304822db674107a856b1028431.json) · `bnbc:2020:p06:chapter:6:clause:6.1.3.1`
+- [Members subject to compressive axial load shall be designed for the](../records/fb/fb0727427e7a26424d9fa8e11c76309ffbc4b84469044cd4b9fb4d2b8f4f7aaa.json) · `bnbc:2020:p06:chapter:6:clause:6.3.3.7`
+- [Methods of Analysis](../records/8a/8a0cdb6a029f6b06866db9a84dbf3f304db98ce6c1550fa8e6be4981b5477c90.json) · `bnbc:2020:p06:chapter:6:clause:6.1.4:at:pdf-0423-line-0034`
+- [Minimum horizontal and vertical reinforcement in the side faces of deep](../records/46/46a77ce6b34684a4df6fd8d2b6cc319145d5db52b96aa8a4ee0a03708e26760c.json) · `bnbc:2020:p06:chapter:6:clause:6.3.7.4`
+- [Minimum ratio of horizontal reinforcement area to gross concrete area,](../records/bc/bcd7f0ccd6bcb71883db824f41563a8997f8a41639ef042432273520cb0434aa.json) · `bnbc:2020:p06:chapter:6:clause:6.6.3.3`
+- [Minimum ratio of vertical reinforcement area to gross concrete area, (cid:13)e,](../records/e3/e31a7ebd52600a8bb4460da538f0d18af98b0649094615ecc0218549138aeb93.json) · `bnbc:2020:p06:chapter:6:clause:6.6.3.2`
+- [Minimum reinforcement](../records/89/89ac813c3513fdace78c3246dbb4bb6ff51ef2b44f6a33be33ecdab2ffa5119c.json) · `bnbc:2020:p06:chapter:6:clause:6.6.3`
+- [Minimum thickness of walls designed by empirical design method](../records/21/21f9ae1487c8341b43bde2ccbb37e953b001b5158e65074b373ac1a9bd7bce0a.json) · `bnbc:2020:p06:chapter:6:clause:6.6.5.3`
+- [Minimum vertical and horizontal reinforcement shall be in accordance with](../records/7c/7c0fb9d67a3126b77ab23adbd0c62163739009df3eb54cca1bf0b90598a142d6.json) · `bnbc:2020:p06:chapter:6:clause:6.6.3.1`
+- [Modification of factored moments](../records/1a/1a453a3de01d165b1303827e7190ade3746fe32adb43f38c762d4f4ff37c7ffd.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.7`
+- [Modulus of Elasticity](../records/4c/4cfae966074be6fb92937467fc409d3442ba5d5efe75db2039e11f00e96d18b5.json) · `bnbc:2020:p06:chapter:6:clause:6.1.7`
+- [Negative and positive factored moments](../records/0e/0e446902cf5858c91272e64f5f94dc1a560d2a97ecff2825c903ac1d10165168.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.3`
+- [Negative factored moments shall be located at face of rectangular](../records/7d/7d515b0f6c5ddee4fdc04433350bfbe2be22b23c7c050b74e0984910e565ab7d.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.3.1`
+- [Negative moment reinforcement perpendicular to a discontinuous edge](../records/51/51a463bf6c3faae10f36bcbbf8ec8f2e2d8538e51abdfeaee86f077522b8ba04.json) · `bnbc:2020:p06:chapter:6:clause:6.5.8.6.4`
+- [Negative moment reinforcement perpendicular to a discontinuous edge shall](../records/3e/3e32cd55c4110b4b24f3f4b99f67ab80f89243fa66553555f38d3df3518b0c13.json) · `bnbc:2020:p06:chapter:6:clause:6.5.3.4`
+- [Negative moment sections shall be designed to resist the larger of the](../records/c5/c5b684ad192f72281698a1d8098877202cc5bc4b245db7ced218e266f34285aa.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.3.4`
+- [Net tensile strain in the extreme tension steel at nominal strength, shall](../records/0e/0e51ac724e2c675f3d881883da6fbbc471ede3c3f9cc243642be53a164339b08.json) · `bnbc:2020:p06:chapter:6:clause:6.3.3.5`
+- [Nonbearing Walls](../records/22/223319d83b4ef644f8fc464892d2d8d7471ad4f6293bb1c736099f1981ff3d43.json) · `bnbc:2020:p06:chapter:6:clause:6.6.6`
+- [Nonlinear second-order analysis](../records/01/01d1f11a38e08da9709b136d68129b7d8987981bb89d3d695444d993772c0e0e.json) · `bnbc:2020:p06:chapter:6:clause:6.3.10.3`
+- [Notation and Symbols](../records/2c/2cc2b4472378511eb02b81fe22cbf8658f265cb9c8b836aefd7b0baee57f1d4d.json) · `bnbc:2020:p06:chapter:6:clause:6.1.2`
+- [numbered asset context · bnbc:2020:p06:figure:6.6.14](../records/f1/f173ae4e629af4e5bfe39d87a4ffaaf57778b5680d29b76c1a8b7ea7ec0668b9.json) · `grids:bnbc:2020:p06:figure:6.6.14`
+- [numbered asset context · bnbc:2020:p06:figure:6.6.15](../records/6c/6cc2617a28f2cdce61b012ed9e56f3311ec3e2a7e19096a9837e579a3bc8bcaa.json) · `grids:bnbc:2020:p06:figure:6.6.15`
+- [numbered asset context · bnbc:2020:p06:figure:6.6.16](../records/58/58eb06d5debf78b5786aeb8957967db6378bd9da1ae85d323936f885e6b57be5.json) · `grids:bnbc:2020:p06:figure:6.6.16`

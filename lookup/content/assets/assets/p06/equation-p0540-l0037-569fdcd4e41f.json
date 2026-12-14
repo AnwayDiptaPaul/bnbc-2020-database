@@ -1,0 +1,153 @@
+{
+  "bbox": [
+    209.8799,
+    625.82122,
+    450.05315,
+    638.9761
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 37,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.7.11:at:pdf-0540-line-0037",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.7.11",
+  "official_reference_id": "bnbc:2020:p06:equation:6.7.11",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 540,
+  "raw_line_sha256": "a063bfe31e87f61fb9c196a2d37f0a0c1e58859db48651da308d556d5e49f89d",
+  "raw_page": "raw/part-06/page-0540.json",
+  "raw_page_sha256": "f88bf0e9d67addbe5e6963dbbccf6e3c1374b8a4a78c9d9e7e33c488f08cd5f3",
+  "raw_text": "+ (cid:30) ≤ 1 (6.7.11)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        202.5581,
+        535.47658,
+        450.05512,
+        548.51338
+      ],
+      "line": 31,
+      "text": "ƒ(cid:4)(cid:2) =0.5(cid:6)(cid:8) ≤165 N/mm2 (6.7.10)"
+    },
+    {
+      "bbox": [
+        126.11661,
+        557.15338,
+        295.16897,
+        567.71338
+      ],
+      "line": 32,
+      "text": "7.3.7 Combined Compressive Stress"
+    },
+    {
+      "bbox": [
+        125.99684,
+        575.99338,
+        486.0073,
+        586.55338
+      ],
+      "line": 33,
+      "text": "Members subject to combined axial and flexural stresses shall be designed in"
+    },
+    {
+      "bbox": [
+        125.99877,
+        588.95338,
+        486.10654,
+        599.51338
+      ],
+      "line": 34,
+      "text": "accordance with accepted principles of mechanics or in accordance with the"
+    },
+    {
+      "bbox": [
+        125.99877,
+        602.03338,
+        208.94114,
+        612.59338
+      ],
+      "line": 35,
+      "text": "following formula:"
+    },
+    {
+      "bbox": [
+        198.24025,
+        619.93786,
+        226.7418,
+        628.59658
+      ],
+      "line": 36,
+      "text": "`» `"
+    },
+    {
+      "bbox": [
+        209.8799,
+        625.82122,
+        450.05315,
+        638.9761
+      ],
+      "line": 37,
+      "text": "+ (cid:30) ≤ 1 (6.7.11)"
+    },
+    {
+      "bbox": [
+        202.08093,
+        634.71658,
+        206.77001,
+        641.67658
+      ],
+      "line": 38,
+      "text": "»"
+    },
+    {
+      "bbox": [
+        198.0007,
+        637.99354,
+        231.26647,
+        646.51354
+      ],
+      "line": 39,
+      "text": "5 5(cid:30)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0540-l0037-569fdcd4e41f.png",
+    "pdf_page": 540,
+    "pixel_bbox": [
+      367,
+      1805,
+      1506,
+      1952
+    ],
+    "pixels": [
+      1139,
+      147
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "4686dfb94ee21d9e163950e522606ed922d858afbb85e060138d59b2085f49f6",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    601.82122,
+    501.84,
+    650.51354
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.3.7"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,1142 @@
+{
+  "clean_text": "2630 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nOccupancy Subdivision Nature of Use or Occupancy Fire\nType Index*\nC: Institution for C1 Institution for care of children 1\nCare\nC2 Custodial institution for physically capable 1\nadults\nC3 Custodial institution for the incapable adults 1\nC4 Penal and mental institutions for children 1\nC5 Penal and mental institutions for adults 1\nD: Healthcare D1 Normal medical facilities 2\nFacilities\nD2 Emergency medical facilities 2\nE: Business E1 Offices 2\nE2 Research and testing laboratories 2\nE3 Essential services 2\nF: Mercantile F1 Small shops and market 2\nF2 Large shops and market 2\nF3 Refueling station 2\nG: Industrial G1 Low hazard industries 3\nBuildings\nG2 Moderate hazard industries 3\nH: Storage H1 Low fire risk storage 3\nBuildings\nH2 Moderate fire risk storage 3\nI: Assembly I1 Large assembly with fixed seats 1\nI2 Small assembly with fixed seats 1\nI3 Large assembly without fixed seats 1\nI4 Small assembly without fixed seats 1\nI5 Sports facilities 1\nJ: Hazardous J1 Explosion hazard building 4\nBuilding\nJ2 Chemical hazard building 4\nJ3 Biological hazard building 4\nJ4 Radiation hazard building 4\nBNBC 2020 Part III Chapter 1",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        72.3123,
+        397.25666,
+        84.3123
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            72.3123,
+            397.25666,
+            84.3123
+          ],
+          "font": "UDCHAT+SutonnyMJ",
+          "size": 12.0,
+          "text": "2630evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "UDCHAT+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "2630 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        141.4797,
+        101.0214,
+        478.78282,
+        111.1017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            141.4797,
+            101.0214,
+            478.78282,
+            111.1017
+          ],
+          "font": "LRPEVR+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "OccupancySubdivisionNatureofUseorOccupancyFire"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 46,
+          "font": "LRPEVR+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Occupancy Subdivision Nature of Use or Occupancy Fire"
+    },
+    {
+      "bbox": [
+        154.5598,
+        114.1014,
+        484.49649,
+        124.0617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            154.5598,
+            114.1014,
+            484.49649,
+            124.0617
+          ],
+          "font": "LRPEVR+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "TypeIndex*"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "LRPEVR+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Type Index*"
+    },
+    {
+      "bbox": [
+        127.0799,
+        132.3417,
+        472.40254,
+        142.3017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            127.0799,
+            132.3417,
+            472.40254,
+            142.3017
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "C:InstitutionforC1Institutionforcareofchildren1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 47,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "C: Institution for C1 Institution for care of children 1"
+    },
+    {
+      "bbox": [
+        140.40054,
+        146.3817,
+        159.21477,
+        156.3417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            140.40054,
+            146.3817,
+            159.21477,
+            156.3417
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "Care"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "Care"
+    },
+    {
+      "bbox": [
+        224.0399,
+        150.9417,
+        472.37716,
+        160.9017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            224.0399,
+            150.9417,
+            472.37716,
+            160.9017
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "C2Custodialinstitutionforphysicallycapable1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 43,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "C2 Custodial institution for physically capable 1"
+    },
+    {
+      "bbox": [
+        258.36057,
+        164.8617,
+        282.1553,
+        174.8217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            258.36057,
+            164.8617,
+            282.1553,
+            174.8217
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "adults"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "adults"
+    },
+    {
+      "bbox": [
+        224.0399,
+        183.3417,
+        472.42028,
+        193.3017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            224.0399,
+            183.3417,
+            472.42028,
+            193.3017
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "C3Custodialinstitutionfortheincapableadults1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "C3 Custodial institution for the incapable adults 1"
+    },
+    {
+      "bbox": [
+        224.0399,
+        201.9417,
+        472.40931,
+        211.9017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            224.0399,
+            201.9417,
+            472.40931,
+            211.9017
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "C4Penalandmentalinstitutionsforchildren1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 40,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "C4 Penal and mental institutions for children 1"
+    },
+    {
+      "bbox": [
+        224.0399,
+        220.4217,
+        472.37716,
+        230.3817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            224.0399,
+            220.4217,
+            472.37716,
+            230.3817
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "C5Penalandmentalinstitutionsforadults1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "C5 Penal and mental institutions for adults 1"
+    },
+    {
+      "bbox": [
+        127.07648,
+        239.6217,
+        472.37716,
+        249.5817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            127.07648,
+            239.6217,
+            472.37716,
+            249.5817
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "D:HealthcareD1Normalmedicalfacilities2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "D: Healthcare D1 Normal medical facilities 2"
+    },
+    {
+      "bbox": [
+        140.39712,
+        254.6217,
+        177.04289,
+        264.5817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            140.39712,
+            254.6217,
+            177.04289,
+            264.5817
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "Facilities"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "Facilities"
+    },
+    {
+      "bbox": [
+        223.6799,
+        259.0616,
+        472.37748,
+        269.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            223.6799,
+            259.0616,
+            472.37748,
+            269.0216
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "D2Emergencymedicalfacilities2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "D2 Emergency medical facilities 2"
+    },
+    {
+      "bbox": [
+        127.07779,
+        278.6216,
+        472.37748,
+        288.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            127.07779,
+            278.6216,
+            472.37748,
+            288.5816
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "E:BusinessE1Offices2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "E: Business E1 Offices 2"
+    },
+    {
+      "bbox": [
+        224.2799,
+        298.0616,
+        472.37762,
+        308.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            224.2799,
+            298.0616,
+            472.37762,
+            308.0216
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "E2Researchandtestinglaboratories2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 33,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "E2 Research and testing laboratories 2"
+    },
+    {
+      "bbox": [
+        224.2799,
+        317.6216,
+        472.37662,
+        327.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            224.2799,
+            317.6216,
+            472.37662,
+            327.5816
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "E3Essentialservices2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "E3 Essential services 2"
+    },
+    {
+      "bbox": [
+        127.07694,
+        337.0616,
+        472.37762,
+        347.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            127.07694,
+            337.0616,
+            472.37762,
+            347.0216
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "F:MercantileF1Smallshopsandmarket2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "F: Mercantile F1 Small shops and market 2"
+    },
+    {
+      "bbox": [
+        224.5199,
+        356.6216,
+        472.37807,
+        366.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            224.5199,
+            356.6216,
+            472.37807,
+            366.5816
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "F2Largeshopsandmarket2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "F2 Large shops and market 2"
+    },
+    {
+      "bbox": [
+        224.5199,
+        376.0616,
+        472.37707,
+        386.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            224.5199,
+            376.0616,
+            472.37707,
+            386.0216
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "F3Refuelingstation2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 19,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "F3 Refueling station 2"
+    },
+    {
+      "bbox": [
+        127.07739,
+        395.6216,
+        472.37807,
+        405.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            127.07739,
+            395.6216,
+            472.37807,
+            405.5816
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "G:IndustrialG1Lowhazardindustries3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "G: Industrial G1 Low hazard industries 3"
+    },
+    {
+      "bbox": [
+        140.39804,
+        410.6216,
+        179.19668,
+        420.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            140.39804,
+            410.6216,
+            179.19668,
+            420.5816
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "Buildings"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "Buildings"
+    },
+    {
+      "bbox": [
+        223.6799,
+        414.3415,
+        472.37748,
+        424.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            223.6799,
+            414.3415,
+            472.37748,
+            424.3015
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "G2Moderatehazardindustries3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "G2 Moderate hazard industries 3"
+    },
+    {
+      "bbox": [
+        127.07779,
+        433.6615,
+        472.37847,
+        443.6215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            127.07779,
+            433.6615,
+            472.37847,
+            443.6215
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "H:StorageH1Lowfireriskstorage3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "H: Storage H1 Low fire risk storage 3"
+    },
+    {
+      "bbox": [
+        140.39844,
+        448.5415,
+        179.19708,
+        458.5015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            140.39844,
+            448.5415,
+            179.19708,
+            458.5015
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "Buildings"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "Buildings"
+    },
+    {
+      "bbox": [
+        223.6799,
+        453.1015,
+        472.37748,
+        463.0615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            223.6799,
+            453.1015,
+            472.37748,
+            463.0615
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "H2Moderatefireriskstorage3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "H2 Moderate fire risk storage 3"
+    },
+    {
+      "bbox": [
+        127.07779,
+        472.6615,
+        472.37847,
+        482.6215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            127.07779,
+            472.6615,
+            472.37847,
+            482.6215
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "I:AssemblyI1Largeassemblywithfixedseats1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 40,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "I: Assembly I1 Large assembly with fixed seats 1"
+    },
+    {
+      "bbox": [
+        225.7199,
+        492.1015,
+        472.37736,
+        502.0615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            225.7199,
+            492.1015,
+            472.37736,
+            502.0615
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "I2Smallassemblywithfixedseats1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "I2 Small assembly with fixed seats 1"
+    },
+    {
+      "bbox": [
+        225.7199,
+        511.6615,
+        472.37736,
+        521.6215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            225.7199,
+            511.6615,
+            472.37736,
+            521.6215
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "I3Largeassemblywithoutfixedseats1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 33,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "I3 Large assembly without fixed seats 1"
+    },
+    {
+      "bbox": [
+        225.7199,
+        531.1015,
+        472.37736,
+        541.0615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            225.7199,
+            531.1015,
+            472.37736,
+            541.0615
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "I4Smallassemblywithoutfixedseats1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 33,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "I4 Small assembly without fixed seats 1"
+    },
+    {
+      "bbox": [
+        225.7199,
+        550.6615,
+        472.37736,
+        560.6215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            225.7199,
+            550.6615,
+            472.37736,
+            560.6215
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "I5Sportsfacilities1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 19,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "I5 Sports facilities 1"
+    },
+    {
+      "bbox": [
+        127.07668,
+        570.1015,
+        472.37736,
+        580.0615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            127.07668,
+            570.1015,
+            472.37736,
+            580.0615
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "J:HazardousJ1Explosionhazardbuilding4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 37,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "J: Hazardous J1 Explosion hazard building 4"
+    },
+    {
+      "bbox": [
+        140.39732,
+        585.1015,
+        175.37929,
+        595.0615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            140.39732,
+            585.1015,
+            175.37929,
+            595.0615
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "Building"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "Building"
+    },
+    {
+      "bbox": [
+        225.3599,
+        589.6615,
+        472.37767,
+        599.6215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            225.3599,
+            589.6615,
+            472.37767,
+            599.6215
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "J2Chemicalhazardbuilding4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "J2 Chemical hazard building 4"
+    },
+    {
+      "bbox": [
+        225.3599,
+        609.1015,
+        472.37767,
+        619.0615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            225.3599,
+            609.1015,
+            472.37767,
+            619.0615
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "J3Biologicalhazardbuilding4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "J3 Biological hazard building 4"
+    },
+    {
+      "bbox": [
+        225.3599,
+        628.6615,
+        472.37767,
+        638.6215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            225.3599,
+            628.6615,
+            472.37767,
+            638.6215
+          ],
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96,
+          "text": "J4Radiationhazardbuilding4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "RVSJSG+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "J4 Radiation hazard building 4"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartIIIChapter1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 36,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part III Chapter 1"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 3,
+  "pdf_page": 14,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "2630 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021  Occupancy Type Subdivision Nature of Use or Occupancy Fire Index* C: Institution for Care C1 Institution for care of children 1 C2 Custodial institution for physically capable adults 1 C3 Custodial institution for the incapable adults 1 C4 Penal and mental institutions for children 1 C5 Penal and mental institutions for adults 1 D: Healthcare Facilities D1 Normal medical facilities 2 D2 Emergency medical facilities 2 E: Business E1 Offices  2 E2 Research and testing laboratories 2 E3 Essential services 2 F: Mercantile F1 Small shops and market 2 F2 Large shops and market  2 F3 Refueling station 2 G: Industrial Buildings G1 Low hazard industries  3 G2 Moderate hazard industries 3 H: Storage Buildings H1 Low fire risk storage  3 H2 Moderate fire risk storage  3 I: Assembly I1 Large assembly with fixed seats  1 I2 Small assembly with fixed seats  1 I3 Large assembly without fixed seats 1 I4 Small assembly without fixed seats  1 I5 Sports facilities 1 J: Hazardous Building J1 Explosion hazard building 4 J2 Chemical hazard building 4 J3 Biological hazard building 4 J4 Radiation hazard building 4 BNBC 2020Part IIIChapter 1",
+  "raw_text": "2630 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nOccupancy Subdivision Nature of Use or Occupancy Fire\nType Index*\nC: Institution for C1 Institution for care of children 1\nCare\nC2 Custodial institution for physically capable 1\nadults\nC3 Custodial institution for the incapable adults 1\nC4 Penal and mental institutions for children 1\nC5 Penal and mental institutions for adults 1\nD: Healthcare D1 Normal medical facilities 2\nFacilities\nD2 Emergency medical facilities 2\nE: Business E1 Offices 2\nE2 Research and testing laboratories 2\nE3 Essential services 2\nF: Mercantile F1 Small shops and market 2\nF2 Large shops and market 2\nF3 Refueling station 2\nG: Industrial G1 Low hazard industries 3\nBuildings\nG2 Moderate hazard industries 3\nH: Storage H1 Low fire risk storage 3\nBuildings\nH2 Moderate fire risk storage 3\nI: Assembly I1 Large assembly with fixed seats 1\nI2 Small assembly with fixed seats 1\nI3 Large assembly without fixed seats 1\nI4 Small assembly without fixed seats 1\nI5 Sports facilities 1\nJ: Hazardous J1 Explosion hazard building 4\nBuilding\nJ2 Chemical hazard building 4\nJ3 Biological hazard building 4\nJ4 Radiation hazard building 4\nBNBC 2020 Part III Chapter 1",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p03",
+  "source_pdf": "Sources/BNBC_2020_Part-III.pdf",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "width": 612.0
+}

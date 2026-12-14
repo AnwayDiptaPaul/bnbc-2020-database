@@ -1,0 +1,36 @@
+- [3.5.6.6 · Fragile Materials](../records/b9/b9482341400a91964e9827e354e742c1894d0eefb417c48b6725643b0f436875.json) · PDF 58
+- [3.6 · Construction of Floors](../records/89/89ff73e671748e736c545f23a318210ac99ff21d878c615177330560c4c7038c.json) · PDF 58
+- [3.6.1 · General](../records/ab/ab30d7ed894b12b69eec87543a7a11b8987bbf4a61bfd4cac2ad1311f8b5fb75.json) · PDF 58
+- [3.6.2 · Use of Sheets](../records/ea/ea20befeed687e92767bceb83e725d34261cd82cd40fe44eead0ff3187878f2a.json) · PDF 58
+- [3.6.3 · Platforms](../records/ab/ab9791a6e8b72937c0a3b1d1fede045d96d612e04b228760be1984663176ef13.json) · PDF 59
+- [3.6.4 · Flat Roof](../records/31/31634c265cf6fe36bb7a1f9e65e9db88ab6a29f849f783cbfda93db8d34923c0.json) · PDF 59
+- [3.6.5 · Openings and Holes](../records/f5/f5e09b5e8e0655b8f6dadbcdc4aa908ee28d9ba0ea63e341b28eee8065086ed3.json) · PDF 59
+- [3.6.6 · Skeleton Construction](../records/21/215ca00abab5294e4721e770032cb77cc1dac7b8b008c278714bfa9da83a4466.json) · PDF 60
+- [3.7 · Concrete Work](../records/9e/9e8c0b85320315ca996dd04c80b2c2be4011d86545ee43b61c492e972174bf0a.json) · PDF 60
+- [3.7.1 · General](../records/8b/8bbe2a56c2e0836747e2855eeb7d85bd041b7366f887609d93b546e1e4d074a6.json) · PDF 60
+- [3.7.2 · Prestressed Concrete](../records/38/38b2fa8b94e8fc7849cb7d6764555b2681f24c56a8c1f809861e8ae1bca7c009.json) · PDF 60
+- [3.7.3 · Concrete Mixers](../records/12/12013710ea8e90566ab5e639ef84dcd7b18977f324c78a00e830e052d6077dd8.json) · PDF 60
+- [3.7.4 · Concrete Truck and Buckets](../records/9a/9a7ab0f23c01b26565421c285cbbaa8b25d1c5b95b5597cd301794bd2776b3d2.json) · PDF 61
+- [3.8 · Formwork and Scaffold](../records/e1/e16142f42cd31cb31fa13e79b74fdfde7d79d5d4bbd8b71cebc7339f05b8545d.json) · PDF 61
+- [3.8.1 · Scaffold and Centering Materials](../records/85/85c706712636632a666f10b73d6d021e00f2e3ec50d5a3d706f21036a7bffad8.json) · PDF 61
+- [3.8.2 · Formwork for Concrete](../records/77/779f3bf209929d084188709abe612f524470e8d23866725c4e5cc26cba380d57.json) · PDF 62
+- [3.8.3 · Load Capacity](../records/41/4187cb8be846844c386e345b12960cff16d1dae81999e48f82227383f3d07166.json) · PDF 63
+- [3.8.3(a) · Load Capacity (a)](../records/e9/e902e2625b5ec440b66a3769b192ce42d70521e9fb29409bead1708f17065cc6.json) · PDF 63
+- [3.8.3(b) · Load Capacity (b)](../records/6c/6c416c3f60776f88805dd4362122d2a13cfcdbdbf0533885add4b12f6d582472.json) · PDF 63
+- [3.8.3(c) · Load Capacity (c)](../records/d7/d7e8d907e0969e7e94265d9757959855fc7c3f4dc793dee040a003bfd56b6019.json) · PDF 63
+- [3.8.4 · Bamboos](../records/c2/c2d81ecc65a1f4963cf0d9e8596f520f369d6aac397eb3b8f9747d12a1fd1f1a.json) · PDF 63
+- [3.8.5 · Timber Posts](../records/77/77b3d6a817bd274d58519a04d33656ce53b253313020afad7caaa39620a68299.json) · PDF 64
+- [3.8.6 · Steel Centering](../records/4b/4b6690814a5d3b57a4cd6b0fce5047b02a46f4da0215e159b140c117af34857d.json) · PDF 65
+- [3.9 · Erection Operations](../records/56/56ccfc86fb12290dc476f9ba990252f96ba2917491ef05b5933d1174fb532d82.json) · PDF 65
+- [3.9.1 · Erection and Hoisting](../records/76/76533d39a13062c658ac1cfb98e6de90e28c7f7ececa89fd817d2a973a365cfe.json) · PDF 65
+- [3.9.2 · Small Articles](../records/6f/6f5818999519e1da4354645c2114675a9191993047b546b9a02c9463d38ddfc6.json) · PDF 66
+- [3.9.3 · Hoist Protection](../records/ab/abfe31a3c5d53414065b4cc1b928d890375348c7507655f9728aa1aad36ffaaa.json) · PDF 66
+- [3.9.4 · Lifting Gear](../records/91/91b6754941b7f5847f564e96e4cb29c95fa8fee8f8755b4f20fab4b33dcc8dc8.json) · PDF 67
+- [3.9.5 · Cranes](../records/22/224b1e7fb90bd572fc0f932d3f733204796f277c3abdc9b39d122e19b852cd0d.json) · PDF 67
+- [3.9.6 · Slings](../records/13/13ede46bc12bb69b1fcc2af354fb4530fce7192ca70e0e6891cb0d41d43f061d.json) · PDF 68
+- [3.9.7 · Inspection](../records/ae/aeb1205bb01f090ef32b6442e6c71a33a580484e74cf4630f3668a7cdbd7dde5.json) · PDF 68
+- [3.10 · Electrification, Equipment and Operations](../records/fb/fb49332480cb519916f529f03959ba6962946c4a228f37a35192ca11788c39c4.json) · PDF 69
+- [3.10.1 · Wiring System](../records/23/2395f910f33d4a64da9a4e28566e403ea48a30ee7b9b7a12fb9b53cf80627226.json) · PDF 69
+- [3.10.2 · Guarding of Cables](../records/c6/c6598c4ba6b962e555db15cc8f546ea65da8778e15c249f52ba17f233df0821e.json) · PDF 69
+- [3.10.3 · Lifts](../records/d5/d5f3300699b71f8e6cbef4c4e361bce5b918ccfa4c7dffd87286f506f5656bb2.json) · PDF 69
+- [3.10.4 · Construction Machinery](../records/06/06bdcab21a5cc6a9a99366ab8236c44ffaac868ea23c7350ab7ff2b2726b4124.json) · PDF 70

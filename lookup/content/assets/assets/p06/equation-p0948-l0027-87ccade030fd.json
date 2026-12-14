@@ -1,0 +1,183 @@
+{
+  "bbox": [
+    444.36492,
+    536.1415,
+    486.07646,
+    546.1015
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 27,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.284:at:pdf-0948-line-0027",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.284",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.284",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 948,
+  "raw_line_sha256": "69f083612b1a935ce3c3f3f0e86dae949202ed12c630283483477edaf07a9115",
+  "raw_page": "raw/part-06/page-0948.json",
+  "raw_page_sha256": "426effb7adeb50c5b682a0344c510f43e53693a13c30db1b4eeb249982fe947d",
+  "raw_text": "(6.10.284)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        126.00289,
+        445.3017,
+        486.12097,
+        455.2617
+      ],
+      "line": 22,
+      "text": "fire resistance of steel framing subject to the standardized fire testing protocols required by"
+    },
+    {
+      "bbox": [
+        125.9979,
+        460.3017,
+        189.2202,
+        470.2617
+      ],
+      "line": 23,
+      "text": "building Codes."
+    },
+    {
+      "bbox": [
+        126.00289,
+        480.93318,
+        336.07376,
+        491.2617
+      ],
+      "line": 24,
+      "text": "10.18.1.4 Load combinations and required strength"
+    },
+    {
+      "bbox": [
+        126.00389,
+        502.3017,
+        485.91416,
+        512.2617
+      ],
+      "line": 25,
+      "text": "The required strength of the structure and its elements shall be determined from the"
+    },
+    {
+      "bbox": [
+        126.00389,
+        517.3017,
+        270.63961,
+        527.2617
+      ],
+      "line": 26,
+      "text": "following gravity load combination:"
+    },
+    {
+      "bbox": [
+        444.36492,
+        536.1415,
+        486.07646,
+        546.1015
+      ],
+      "line": 27,
+      "text": "(6.10.284)"
+    },
+    {
+      "bbox": [
+        197.99984,
+        547.2339,
+        312.10207,
+        558.7539
+      ],
+      "line": 28,
+      "text": "Î0.9 _ 1.2Ï(cid:30)+P+0.5="
+    },
+    {
+      "bbox": [
+        125.99444,
+        553.35534,
+        224.63346,
+        564.39534
+      ],
+      "line": 29,
+      "text": "Where, I"
+    },
+    {
+      "bbox": [
+        143.99018,
+        571.0615,
+        235.73527,
+        581.0215
+      ],
+      "line": 30,
+      "text": "D = nominal dead load"
+    },
+    {
+      "bbox": [
+        143.99018,
+        588.5815,
+        275.45914,
+        598.5415
+      ],
+      "line": 31,
+      "text": "L = nominal occupancy live load"
+    },
+    {
+      "bbox": [
+        143.99418,
+        606.1015,
+        485.96267,
+        616.0615
+      ],
+      "line": 32,
+      "text": "T = nominal forces and deformations due to the design-basis fire defined in Section"
+    },
+    {
+      "bbox": [
+        143.99517,
+        617.6215,
+        164.08613,
+        627.5815
+      ],
+      "line": 33,
+      "text": "4.2.1"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0948-l0027-87ccade030fd.png",
+    "pdf_page": 948,
+    "pixel_bbox": [
+      367,
+      1536,
+      1506,
+      1687
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "71b9a7cb04ba342f233a2e07d7e0d822218c462c479b570e0e5eef2302f833ec",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    512.1415,
+    501.84,
+    562.1015
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.18.1.4"
+  ],
+  "transcription_status": "not_transcribed"
+}

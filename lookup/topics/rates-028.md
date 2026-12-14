@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 1390 · 25 mm dia stainless steel (1.2 mm thick) pipe](../records/62/620e8c46783372d5700eab5dfd6f9572c1e83811686399439f7dc26f56a9a325.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:8`
+- [PWD item 1391 · 20 mm dia stainless steel (2 mm thick) pipe](../records/53/53aed82157816a4265e4bc712ed33daf7eeb60e12ba5fbfe1c9534d4cf34cbeb.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:9`
+- [PWD item 1392 · 20 mm dia stainless steel (1 mm thick) pipe](../records/f7/f761905988d6fe6947d4815e5bc6765e1f425ad02ff8f8eca18acc6aef774e36.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:10`
+- [PWD item 1393 · 12 mm dia stainless steel (2 mm thick) pipe](../records/96/961f8e2df7fbb21756f79506714d1ca091f72fe97440640a54a777373dd120aa.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:11`
+- [PWD item 1394 · 6 mm dia stainless steel (1.5 mm thick) pipe](../records/5d/5d399414075407a5c4f43f2b906fb622182bc1956e98202e34093cce34e62ee9.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:12`
+- [PWD item 1395 · 12 mm x 12 mm SS hollow (1.5 mm thick) bar](../records/08/08fef89576f2618f804057a925668b6e94b2f54e527a6aeb7d87ea43a82e3fc3.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:13`
+- [PWD item 1396 · 25 mm x 25 mm SS square solid bar](../records/39/3914289ef39c07290b1e2097fd7849476151b4b45b6d3d2e9dc152c670f4af59.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:14`
+- [PWD item 1397 · SS hollow round pipe 1.5mm thickness](../records/7c/7ce5bf166d907bc08a35a068e3a1d8228b0c6487e8b27b0d2974bca8abd7b498.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:15`
+- [PWD item 1398 · Top cap for 40 mm dia SS pipe](../records/cf/cf062e4239073604d4bc3c43091229dbc2b1e37e49f4bf68ec74fba777cef955.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:16`
+- [PWD item 1399 · Bottom cap for 40 mm dia SS pipe](../records/d5/d531cc3782ff5739bbbc266cc894ed0764c559ed1536b25cd7344aec2401dc72.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:17`
+- [PWD item 14 · Painter](../records/e1/e1e3e272c7cf755bcd1f7f159f5a2c36c28ce122d4878d6898d539703bed79ea.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0014:table:1:row:23`
+- [PWD item 14.1.1 · Anodized to bronze colour](../records/e9/e908bb9f38d0b61778c502188b59f696f58bbb8089097b9012e53b31298d5b1e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0166:table:1:row:8`
+- [PWD item 14.1.2 · Powder coated to any colour](../records/d3/d3234e912e86b1789fb9f8f80dbb0d00db567deb1a12a983299652abb866b1fa.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0166:table:1:row:10`
+- [PWD item 14.10.1 · Anodized to any colour](../records/94/9470d839083940f669a20cc571a9da1ea094fa98eff5351820b81e9c2551eeed.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0171:table:1:row:26`
+- [PWD item 14.10.2 · Powder coated to any colour](../records/b7/b78e8ba8325c83ec71162365422a71af08c38bb75567a74062b4f355ae8dccaa.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0171:table:1:row:28`
+- [PWD item 14.11.1 · Anodized to any colour](../records/38/383317fffacfb60c48dae246adce24a861de30f239978a2165ba21ad54fb5d8c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0172:table:1:row:7`
+- [PWD item 14.11.2 · Powder coated to any colour](../records/3b/3ba0be6d335ff6fd1649eec35b7d6e3d9ad4c4b70fb0b39e37406d3924d92dd4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0172:table:1:row:9`
+- [PWD item 14.12.1.1 · Anodized to any colour](../records/9f/9f69d69fcb3c4910e1e4c1e2d25aa865366c8dbcee73262607651391896afee6.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0172:table:1:row:16`
+- [PWD item 14.12.1.2 · Powder coated to any colour](../records/15/154f3d36fe25e8ff405a04b6d7de7de2936f1acfdb6e8c8223c7aa271ddcc1ce.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0172:table:1:row:18`
+- [PWD item 14.12.2.1 · Anodized to any colour](../records/bd/bdcff31aaeb0f8042431d755a893dcb1364bfe1a315707b2f8137c96b55c9778.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0172:table:1:row:22`
+- [PWD item 14.12.2.2 · Powder coated to any colour](../records/12/12bf2cb0994729fbbd0a99b52e2946d2f95a935f22e6264f3b02d7a06395b851.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0172:table:1:row:24`
+- [PWD item 14.13.1 · Anodized to any colour](../records/97/97c53e23ae738e4074ab1c43fa82adeed106a4ea34b4fe7451a56ffef78915b5.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0173:table:1:row:8`
+- [PWD item 14.13.2 · Powder coated to any colour](../records/dd/ddb97c294d1947f0a1023b01b38d03df3649383605f0d6e563d040fed282fce2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0173:table:1:row:10`
+- [PWD item 14.14.1 · Anodized to any colour](../records/f4/f4492af1bce8aab2c4daddc388f9d9a336792f9cc2f9fd26e231dec9551800b4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0173:table:1:row:15`
+- [PWD item 14.14.2 · Powder coated to any colour](../records/14/142481e4b586c5f45415e08e9f450caa571e7418db6ef36f472b1c940d4e1bfe.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0173:table:1:row:17`
+- [PWD item 14.15.1 · Anodized to any colour](../records/42/42bce8afaa14962d6123de7adc18eda39a25768a5f60946876d9d4611f1025ba.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0173:table:1:row:21`
+- [PWD item 14.15.2 · Powder coated to any colour](../records/5f/5fd531a43f96e37d5e177899099802bb67a8d0588ec9e8776e45c103cb393030.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0173:table:1:row:23`
+- [PWD item 14.16.1.1.1 · 5 mm thick tinted glass](../records/c9/c9fd5cc14bec5cfcb0e738719b9aaff7183144869bc41287ad96d59a7d5a7124.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0173:table:1:row:28`
+- [PWD item 14.16.1.1.2 · 5 mm thick tinted tempered glass](../records/0c/0c6ba71ffb28df431eafa94773508fc0c92d266a6b6208b0217bfccc597afd83.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0174:table:1:row:5`
+- [PWD item 14.16.1.2.1 · 5 mm thick clear glass](../records/a6/a631fcad27eb9af6db0c533070fd06c11f8153829a415d4eac35dd1c3943aded.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0174:table:1:row:7`
+- [PWD item 14.16.1.2.2 · 5 mm thick clear tempered glass](../records/b4/b449318e773f86486a6dfe6295e0a90e64566fb11226df437c093c7b963be196.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0174:table:1:row:9`
+- [PWD item 14.16.1.3 · 5 mm thick ambushed glass](../records/82/826e0320edaa0092e81a5f6e62e37c4dc576f4d248295a3d141e1f0580d3c61f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0174:table:1:row:11`
+- [PWD item 14.16.1.4.1 · 5 mm thick reflective glass](../records/27/27a3a7c92e7716a9d1528a603143629ae8571c2648ca2ece0e931c2cbed3ce5e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0174:table:1:row:13`
+- [PWD item 14.16.1.4.2 · 5 mm reflective tempered glass](../records/20/201228aa9314bb6feea6b573cb58d6cbdffe0367665c76165da9b19a449b3bab.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0174:table:1:row:15`
+- [PWD item 14.16.2.1.1 · 6 mm thick clear glass](../records/29/29fbeb30ffe5ba18fe05d4f6c34985ed754a81e28dc1a39fe2e4c4c4e51ed7d5.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0174:table:1:row:17`
+- [PWD item 14.16.2.1.2 · 6 mm thick clear tempered glass](../records/c5/c5c771c99d44a8ead5579a3debc99023e8fa0f7a733d44a929bb6c44aeef2219.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0174:table:1:row:19`
+- [PWD item 14.16.2.2 · 6 mm thick ambushed glass](../records/31/31888416f7b774b4f9921fdf739a11ac7f1cda11eaa5a797a95d901880cab938.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0174:table:1:row:21`
+- [PWD item 14.16.2.3.1 · 6 mm thick reflecting glass](../records/94/94b755e000065c72b5f334c42167a87771d47ed62c1ecbc27925451252156c8c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0174:table:1:row:23`
+- [PWD item 14.16.2.3.2 · 6 mm thick reflecting tempered glass](../records/1b/1bc29bda0c8be6e26456624803158c8bb87a3162547857f5eb904e7ff52b4786.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0174:table:1:row:25`
+- [PWD item 14.16.3.1 · 8 mm thick clear glass](../records/43/4328f3f80c65213a441d5a8ef5c878f94d1e79824b6f51eb7850b898cd54795b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0174:table:1:row:27`

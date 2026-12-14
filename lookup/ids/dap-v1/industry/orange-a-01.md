@@ -1,0 +1,1 @@
+- [Orange A 01 · Cattle farm, up to 10 head in towns or 25 in villages](../../../records/83/83a4bca77a8a670aee5d63833c90e96348373d223dffaff94103f4c2895ea6be.json) · PDF 476

@@ -1,0 +1,769 @@
+{
+  "bbox": [
+    125.9999,
+    97.4214,
+    486.06494,
+    107.3814
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "scoped_source_repair_pending_independent_review",
+  "grid_alternatives": [],
+  "headers": null,
+  "identity_reconciliation": {
+    "case_id": "A45-01",
+    "classification": "caption_candidate",
+    "kind": "table",
+    "occurrence_id": "bnbc:2020:p06:table:6.D.7:at:pdf-1165-line-0002-char-0000",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Caption/formula is a source definition or explicitly repeated source expression.",
+    "review_scope": "source identity/layout only; all values/conditions unreviewed"
+  },
+  "kind": "table",
+  "line": 2,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.D.7:at:pdf-1165-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.D.7",
+  "official_reference_id": "bnbc:2020:p06:table:6.D.7",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1165,
+  "raw_line_sha256": "0e551dfecd638c5662b1c4330c88c292e3681365e4ce2036845d938024011d71",
+  "raw_page": "raw/part-06/page-1165.json",
+  "raw_page_sha256": "d6f23e7489b471196f83f88ae42dc733582dcf991f1769a18a785570dae4bf76",
+  "raw_text": "Table 6.D.7: Penetration Resistance and Soil Properties on the Basis of SPT",
+  "repair_evidence": {
+    "first_reader": "Codex",
+    "independent_review": null,
+    "manifest_entry_sha256": "6d7980879b496032059150757063ca98ae7768513288c5f9139fc8b50f29fdf7",
+    "method": "source_visual_transcription_or_crop_selection",
+    "source_visual_evidence": {
+      "path": "reports/relation-review-v1/part06-page1165.png",
+      "sha256": "db8c124e0c0a13bde3ff726a3fec91bab416d9b9fc89c00b027fc9cf09f75455"
+    }
+  },
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p1165-l0002-eafa412c7474.png",
+    "pdf_page": 1165,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "518b7aabd9899fbe220294f39b66bf52a579148a1b3b1ca219853df0c7fed00b",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612,
+    792
+  ],
+  "source_segments": [],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:D:clause:D.5.4"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        214.6751,
+        79.4214,
+        249.67517,
+        83.8923
+      ],
+      "text": "evsjv‡`k"
+    },
+    {
+      "bbox": [
+        252.96102,
+        79.4214,
+        281.41336,
+        83.8923
+      ],
+      "text": "†M‡RU,"
+    },
+    {
+      "bbox": [
+        284.64322,
+        79.4214,
+        319.6894,
+        83.8923
+      ],
+      "text": "AwZwi³,"
+    },
+    {
+      "bbox": [
+        323.04502,
+        79.4214,
+        355.57699,
+        83.8923
+      ],
+      "text": "†deªæqvwi"
+    },
+    {
+      "bbox": [
+        358.80055,
+        79.4214,
+        372.12519,
+        83.8923
+      ],
+      "text": "11,"
+    },
+    {
+      "bbox": [
+        375.36522,
+        79.4214,
+        397.25666,
+        83.8923
+      ],
+      "text": "2021"
+    },
+    {
+      "bbox": [
+        463.80285,
+        79.4214,
+        486.0022,
+        83.8923
+      ],
+      "text": "4213"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.4214,
+        150.33777,
+        107.3814
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        155.88422,
+        97.4214,
+        181.51522,
+        107.3814
+      ],
+      "text": "6.D.7:"
+    },
+    {
+      "bbox": [
+        192.48524,
+        97.4214,
+        242.53731,
+        107.3814
+      ],
+      "text": "Penetration"
+    },
+    {
+      "bbox": [
+        247.81038,
+        97.4214,
+        292.66873,
+        107.3814
+      ],
+      "text": "Resistance"
+    },
+    {
+      "bbox": [
+        298.21517,
+        97.4214,
+        314.30277,
+        107.3814
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        319.81577,
+        97.4214,
+        335.90336,
+        107.3814
+      ],
+      "text": "Soil"
+    },
+    {
+      "bbox": [
+        341.42345,
+        97.4214,
+        385.85477,
+        107.3814
+      ],
+      "text": "Properties"
+    },
+    {
+      "bbox": [
+        391.34801,
+        97.4214,
+        401.91535,
+        107.3814
+      ],
+      "text": "on"
+    },
+    {
+      "bbox": [
+        407.42845,
+        97.4214,
+        420.72252,
+        107.3814
+      ],
+      "text": "the"
+    },
+    {
+      "bbox": [
+        426.26907,
+        97.4214,
+        448.38055,
+        107.3814
+      ],
+      "text": "Basis"
+    },
+    {
+      "bbox": [
+        453.8734,
+        97.4214,
+        462.22398,
+        107.3814
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        467.79398,
+        97.4214,
+        486.06494,
+        107.3814
+      ],
+      "text": "SPT"
+    },
+    {
+      "bbox": [
+        192.00126,
+        108.9414,
+        233.62027,
+        118.9014
+      ],
+      "text": "(Cohesive"
+    },
+    {
+      "bbox": [
+        236.16708,
+        108.9417,
+        255.56496,
+        118.9017
+      ],
+      "text": "Soil)"
+    },
+    {
+      "bbox": [
+        131.39962,
+        129.9417,
+        141.90851,
+        139.9017
+      ],
+      "text": "N-"
+    },
+    {
+      "bbox": [
+        144.47822,
+        129.9417,
+        167.25614,
+        139.9017
+      ],
+      "text": "value"
+    },
+    {
+      "bbox": [
+        203.40341,
+        129.9417,
+        254.33871,
+        139.9017
+      ],
+      "text": "Consistency"
+    },
+    {
+      "bbox": [
+        302.40409,
+        131.3817,
+        316.78176,
+        141.3417
+      ],
+      "text": "UC"
+    },
+    {
+      "bbox": [
+        319.32452,
+        131.3817,
+        356.53272,
+        141.3417
+      ],
+      "text": "Strength"
+    },
+    {
+      "bbox": [
+        359.04563,
+        131.3817,
+        362.35601,
+        141.3417
+      ],
+      "text": "("
+    },
+    {
+      "bbox": [
+        373.6799,
+        131.3817,
+        379.52525,
+        141.3417
+      ],
+      "text": "),"
+    },
+    {
+      "bbox": [
+        382.08019,
+        130.6335,
+        409.07352,
+        141.3417
+      ],
+      "text": "kN/m2"
+    },
+    {
+      "bbox": [
+        131.3999,
+        152.5017,
+        136.37044,
+        162.4617
+      ],
+      "text": "0"
+    },
+    {
+      "bbox": [
+        138.96011,
+        152.5017,
+        142.27049,
+        162.4617
+      ],
+      "text": "-"
+    },
+    {
+      "bbox": [
+        144.72023,
+        152.5017,
+        149.69076,
+        162.4617
+      ],
+      "text": "2"
+    },
+    {
+      "bbox": [
+        203.40184,
+        152.5017,
+        223.49283,
+        162.4617
+      ],
+      "text": "Very"
+    },
+    {
+      "bbox": [
+        225.84245,
+        152.5017,
+        240.72642,
+        162.4617
+      ],
+      "text": "soft"
+    },
+    {
+      "bbox": [
+        302.40437,
+        153.2217,
+        307.86202,
+        163.1817
+      ],
+      "text": ""
+    },
+    {
+      "bbox": [
+        310.44497,
+        153.2217,
+        320.45561,
+        163.1817
+      ],
+      "text": "25"
+    },
+    {
+      "bbox": [
+        131.3999,
+        172.7816,
+        136.37044,
+        182.7416
+      ],
+      "text": "2"
+    },
+    {
+      "bbox": [
+        138.96011,
+        172.7816,
+        142.27049,
+        182.7416
+      ],
+      "text": "-"
+    },
+    {
+      "bbox": [
+        144.72023,
+        172.7816,
+        149.69076,
+        182.7416
+      ],
+      "text": "4"
+    },
+    {
+      "bbox": [
+        203.40184,
+        172.7816,
+        219.96583,
+        182.7416
+      ],
+      "text": "Soft"
+    },
+    {
+      "bbox": [
+        302.40437,
+        172.7816,
+        312.41502,
+        182.7416
+      ],
+      "text": "25"
+    },
+    {
+      "bbox": [
+        315.00479,
+        172.7816,
+        318.31516,
+        182.7416
+      ],
+      "text": "-"
+    },
+    {
+      "bbox": [
+        320.7648,
+        172.7816,
+        330.77555,
+        182.7416
+      ],
+      "text": "50"
+    },
+    {
+      "bbox": [
+        302.40437,
+        188.2616,
+        312.41502,
+        198.2216
+      ],
+      "text": "50"
+    },
+    {
+      "bbox": [
+        315.00479,
+        188.2616,
+        318.31516,
+        198.2216
+      ],
+      "text": "-"
+    },
+    {
+      "bbox": [
+        320.7648,
+        188.2616,
+        335.81565,
+        198.2216
+      ],
+      "text": "100"
+    },
+    {
+      "bbox": [
+        131.3999,
+        192.2216,
+        136.37044,
+        202.1816
+      ],
+      "text": "4"
+    },
+    {
+      "bbox": [
+        138.96011,
+        192.2216,
+        142.27049,
+        202.1816
+      ],
+      "text": "-"
+    },
+    {
+      "bbox": [
+        144.72023,
+        192.2216,
+        149.69076,
+        202.1816
+      ],
+      "text": "8"
+    },
+    {
+      "bbox": [
+        203.40184,
+        192.2216,
+        237.30025,
+        202.1816
+      ],
+      "text": "Medium"
+    },
+    {
+      "bbox": [
+        131.3999,
+        211.7816,
+        136.37044,
+        221.7416
+      ],
+      "text": "8"
+    },
+    {
+      "bbox": [
+        138.96011,
+        211.7816,
+        142.27049,
+        221.7416
+      ],
+      "text": "-"
+    },
+    {
+      "bbox": [
+        144.72023,
+        211.7816,
+        154.73087,
+        221.7416
+      ],
+      "text": "15"
+    },
+    {
+      "bbox": [
+        203.40189,
+        211.7816,
+        221.11974,
+        221.7416
+      ],
+      "text": "Stiff"
+    },
+    {
+      "bbox": [
+        302.40437,
+        211.7816,
+        317.45522,
+        221.7416
+      ],
+      "text": "100"
+    },
+    {
+      "bbox": [
+        320.04489,
+        211.7816,
+        325.01543,
+        221.7416
+      ],
+      "text": "–"
+    },
+    {
+      "bbox": [
+        327.48513,
+        211.7816,
+        342.41591,
+        221.7416
+      ],
+      "text": "200"
+    },
+    {
+      "bbox": [
+        131.3999,
+        231.2216,
+        141.41054,
+        241.1816
+      ],
+      "text": "15"
+    },
+    {
+      "bbox": [
+        144.00021,
+        231.2216,
+        147.31059,
+        241.1816
+      ],
+      "text": "-"
+    },
+    {
+      "bbox": [
+        149.76033,
+        231.2216,
+        159.77098,
+        241.1816
+      ],
+      "text": "30"
+    },
+    {
+      "bbox": [
+        203.40179,
+        231.2216,
+        223.49269,
+        241.1816
+      ],
+      "text": "Very"
+    },
+    {
+      "bbox": [
+        225.84241,
+        231.2216,
+        241.99672,
+        241.1816
+      ],
+      "text": "stiff"
+    },
+    {
+      "bbox": [
+        302.40437,
+        231.2216,
+        317.45522,
+        241.1816
+      ],
+      "text": "200"
+    },
+    {
+      "bbox": [
+        320.04489,
+        231.2216,
+        323.35527,
+        241.1816
+      ],
+      "text": "-"
+    },
+    {
+      "bbox": [
+        325.80501,
+        231.2216,
+        340.73579,
+        241.1816
+      ],
+      "text": "400"
+    },
+    {
+      "bbox": [
+        131.3999,
+        251.3816,
+        136.85755,
+        261.3416
+      ],
+      "text": ""
+    },
+    {
+      "bbox": [
+        139.44049,
+        251.3816,
+        149.45114,
+        261.3416
+      ],
+      "text": "30"
+    },
+    {
+      "bbox": [
+        203.40184,
+        250.6616,
+        223.37276,
+        260.6216
+      ],
+      "text": "Hard"
+    },
+    {
+      "bbox": [
+        302.40437,
+        251.3816,
+        307.86202,
+        261.3416
+      ],
+      "text": ""
+    },
+    {
+      "bbox": [
+        310.44497,
+        251.3816,
+        325.49582,
+        261.3416
+      ],
+      "text": "400"
+    }
+  ],
+  "text_offset": 0,
+  "transcription": {
+    "caption": "Table 6.D.7: Penetration Resistance and Soil Properties on the Basis of SPT (Cohesive Soil)",
+    "headers": [
+      "N-value",
+      "Consistency",
+      "UC Strength (q_u), kN/m²"
+    ],
+    "notes": [],
+    "rows": [
+      [
+        "0 - 2",
+        "Very soft",
+        "< 25"
+      ],
+      [
+        "2 - 4",
+        "Soft",
+        "25 - 50"
+      ],
+      [
+        "4 - 8",
+        "Medium",
+        "50 - 100"
+      ],
+      [
+        "8 - 15",
+        "Stiff",
+        "100 - 200"
+      ],
+      [
+        "15 - 30",
+        "Very stiff",
+        "200 - 400"
+      ],
+      [
+        "> 30",
+        "Hard",
+        "> 400"
+      ]
+    ],
+    "scope": "six source rows read visually; exact source occurrence required because another different table is also printed 6.D.7",
+    "source_symbol_review": "Overprinted header symbol and all ranges remain pending independent review; original source image retained.",
+    "surrounding_qualifier_text": "The correlation for clays with SPT value is not fully established. Hence, vane shear test is recommended for more reliable information. Even though, SPT values are not considered as a good measure of the strength of clays, it is used extensively as a measure of the consistency of clays.",
+    "units": {
+      "UC_strength": "kN/m²"
+    }
+  },
+  "transcription_status": "visual_transcription_pending_independent_review",
+  "units": null
+}

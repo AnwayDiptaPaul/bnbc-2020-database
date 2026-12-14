@@ -1,0 +1,30 @@
+{
+  "label": "Table 6.10.5",
+  "pdf_page": 848,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/17/p0848.webp",
+  "columns": [
+    "process",
+    "flare bevel ratio to R",
+    "flare V ratio to R"
+  ],
+  "rows": [
+    [
+      "GMAW and FCAW-G",
+      "5/8",
+      "3/4"
+    ],
+    [
+      "SMAW and FCAW-S",
+      "5/16",
+      "5/8"
+    ],
+    [
+      "SAW",
+      "5/16",
+      "1/2"
+    ]
+  ],
+  "notes": "R is the joint surface radius in mm and may be assumed 2t for HSS. For a flare bevel with R <10 mm, use only reinforcing fillet weld on a filled flush joint.",
+  "verification": "Read all six fractions, distinct groove columns and the filled-joint footnote."
+}

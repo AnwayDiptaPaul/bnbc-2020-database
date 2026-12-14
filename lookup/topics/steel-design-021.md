@@ -1,0 +1,42 @@
+# steel-design
+
+- [HBE-to-VBE connections](../records/59/59786ace8af0df1096d2906e00280a5ed394e690ce52ad094023eea8097438d8.json) · `bnbc:2020:p06:chapter:10:clause:10.20.17.4.2`
+- [Heavy section CVN requirements](../records/c7/c743e404a37b8f8eebe42b519f9d38f02ec457a5ee0209bf1cd7002f1d2ff08b.json) · `bnbc:2020:p06:chapter:10:clause:10.20.6.3`
+- [High-strength bolts](../records/79/79ea3d72b55b641027fe96b0394a6dc8b326501e6d13b31d2aa0a72690d46d54.json) · `bnbc:2020:p06:chapter:10:clause:10.10.3.1`
+- [High-strength bolts in combination with rivets](../records/1b/1b658a4831f6edd41589d95af5041f5f0bc670be74e6c3fe143b5e1f256ef658.json) · `bnbc:2020:p06:chapter:10:clause:10.10.1.9`
+- [High-strength bolts in slip-critical connections](../records/e3/e31c3b54ed7390fc1b8e65ecd137fd0ba9c194a91c94a05e700c5e10b90858b4.json) · `bnbc:2020:p06:chapter:10:clause:10.10.3.8`
+- [Hole reductions](../records/b3/b303e070d6af86303fc8a3f2cac60717f03d17ee7b64c51a28f7c64d44fe4a66.json) · `bnbc:2020:p06:chapter:10:clause:10.6.13.1`
+- [Holes for anchor rods](../records/21/21c8930a22d03a2f5de480a87aef0503c821a7fc4f7bf67c18e5e22fb02fc9fe.json) · `bnbc:2020:p06:chapter:10:clause:10.13.4.9`
+- [Horizontal and vertical boundary elements](../records/3d/3d3ec4631610d23af7b4e1d7f96a4ef7fc1d7f191d4b699fbf3002f959c4def8.json) · `bnbc:2020:p06:chapter:10:clause:10.20.17.4`
+- [HSS subject to combined torsion, shear, flexure and axial force](../records/d9/d9787f5056553b7a8911c5e7f3867a45e3f07842304e7d1f9f6288779e37861d.json) · `bnbc:2020:p06:chapter:10:clause:10.8.3.2`
+- [HSS-To-HSS Moment Connections](../records/90/90ffd9bfe6271f632f6e94689442a158a29931279377a60eac667e8c88c7f8d9.json) · `bnbc:2020:p06:chapter:10:clause:10.11.3`
+- [HSS-To-HSS Truss Connections](../records/4d/4d9b643d828b1561699682ef70258f7829a00e8a9eaffde3ee3c885b0124d2b8.json) · `bnbc:2020:p06:chapter:10:clause:10.11.2`
+- [I-Shaped Members and Channels Bent about Their Minor Axis](../records/9a/9a46f3010e9ad0f00efaef046600a3a62c25dff7b840fb4fe80b9c902fd230d8.json) · `bnbc:2020:p06:chapter:10:clause:10.6.6`
+- [Identification of steel](../records/05/053ac525d342e83a964875f66bc6c4f08630feb9af0d9fc643bdbe91f85cee7d.json) · `bnbc:2020:p06:chapter:10:clause:10.13.7.5`
+- [Improved Design for Ponding](../records/3d/3d7b658222768d7465dcc8117dd63c58c98909aa78e5f8c223b3a91d6171d180.json) · `bnbc:2020:p06:chapter:10:clause:10.16.2`
+- [Inaccessible surfaces](../records/fd/fd62ca9be14acd64b2e28f81942adb8d3628a374a0ee55ffebb879572855d89d.json) · `bnbc:2020:p06:chapter:10:clause:10.13.5.2`
+- [Inelastic Analysis and Design](../records/f1/f167540bf1b08facab37ac42ad0651446fe05fdd721c453571126014f8ac45cf.json) · `bnbc:2020:p06:chapter:10:clause:10.15`
+- [Inspection of slip-critical high-strength bolted connections](../records/3a/3a78229acdac0832f93c8bd90a3f84a62ad9de50f6744623453af962485f490e.json) · `bnbc:2020:p06:chapter:10:clause:10.13.7.4`
+- [Inspection of welding](../records/de/de81114b689dd5828226db9f508415f2c4b940633fe85d01bace39ecb3fd3c49.json) · `bnbc:2020:p06:chapter:10:clause:10.13.7.3`
+- [Intermediate Moment Frames (IMF)](../records/a3/a33aea1b8a9161e3a9dbe001901c3f6b773ed648cc6d347a7f440c00b219570e.json) · `bnbc:2020:p06:chapter:10:clause:10.20.10`
+- [K-type bracing](../records/54/54307d57f07ca7516ade5d8605f5f22b460aa9f4f6caedeffb7c91060bfddad3.json) · `bnbc:2020:p06:chapter:10:clause:10.20.13.4.2`
+- [K-type bracing](../records/56/56a4d38cf763ada59cc212ec34f53713485617f19db018b7033f67bd1d4a9519.json) · `bnbc:2020:p06:chapter:10:clause:10.20.14.5.2`
+- [Lateral bracing](../records/87/870404d90d9361cf8a29738399ef142c2ce20756ed000ded6be42254415bbfce.json) · `bnbc:2020:p06:chapter:10:clause:10.19.3.1`
+- [Lateral bracing](../records/b7/b7d0b9a28a4fdcb79c210b427d6ada40c15850f3f59f6d291ae984153dbe0113.json) · `bnbc:2020:p06:chapter:10:clause:10.20.12.6`
+- [Lateral bracing](../records/66/66b3e9bfdd94dda48251a0c86c5a9c32c99e3d4304ca05850cfed8d9aed2bb9c.json) · `bnbc:2020:p06:chapter:10:clause:10.20.17.4.4`
+- [Lateral bracing at beam-to-column connections](../records/6b/6b1957588d4ff84b68b9e9a3d73a4644b234480813d371080109881d1969e01f.json) · `bnbc:2020:p06:chapter:10:clause:10.20.10.7`
+- [Lateral bracing at beam-to-column connections](../records/a6/a69b7be980ba4f6ddbc526677d7d34700078275d51ae3a2524e110f1df1b23e0.json) · `bnbc:2020:p06:chapter:10:clause:10.20.11.7`
+- [Lateral bracing at beam-to-column connections](../records/75/751a7e823dee47cd10dd740df4cb5bd18927f01ca4f277f1fff5cd7422619c55.json) · `bnbc:2020:p06:chapter:10:clause:10.20.9.7`
+- [Lateral bracing of beams](../records/ba/ba25f7fe34ac3cb7e594b07a7a8ddb4381a047c5782d3493fd6a4d6938a27081.json) · `bnbc:2020:p06:chapter:10:clause:10.20.10.8`
+- [Lateral bracing of beams](../records/09/09b702f8026248866011e74830aa962151027828327f36357f62f74e03dc9657.json) · `bnbc:2020:p06:chapter:10:clause:10.20.11.8`
+- [Lateral bracing of beams](../records/65/659cca7e6ebb22baa2c741570f1f803b5ba1ba7f5baa981b60a879cf4b9c2c24.json) · `bnbc:2020:p06:chapter:10:clause:10.20.9.8`
+- [Lateral bracing of link](../records/95/9563d42283f0104a06b54cce7744ec98a614106d65809d49ff829035d293a812.json) · `bnbc:2020:p06:chapter:10:clause:10.20.15.5`
+- [Lateral force distribution](../records/15/153ba17ce5870d90e274557517d06cd1eaed66e8093b58a91bfd2dbc63eb92e6.json) · `bnbc:2020:p06:chapter:10:clause:10.20.13.2.3`
+- [Lateral –torsional buckling](../records/87/878dc43c6fcbafae3ce6b5aaa8d0a675f3a65f0a12fc6b8afc0ee63f12c8563f.json) · `bnbc:2020:p06:chapter:10:clause:10.6.2.2`
+- [Lateral –torsional buckling](../records/1f/1f6dd8603db9f77b12af7f0a2f4d325f5bfbe3e95a80d8fb00994eee653fd541.json) · `bnbc:2020:p06:chapter:10:clause:10.6.3.1`
+- [Lateral-torsional buckling](../records/0f/0fe54761ac49ab07918f6a49c9bc64dc2a18191130778e4273d9f0a9cec8d937.json) · `bnbc:2020:p06:chapter:10:clause:10.6.10.2`
+- [Lateral-torsional buckling](../records/b1/b18d2139957cfea092d7270898b882dea3b4cec11c3c01446b32d8b0ab6646a4.json) · `bnbc:2020:p06:chapter:10:clause:10.6.11.2`
+- [Lateral-torsional buckling](../records/14/14fd7231f8db523c6c9a35f162f92dbd2e017be1ef93cfb9d88073ac3506def5.json) · `bnbc:2020:p06:chapter:10:clause:10.6.12.2`
+- [Lateral-torsional buckling](../records/5e/5eb22ef671f72d321db2c931304ba6524b18f3c6e975b9990df4fbf548aef956.json) · `bnbc:2020:p06:chapter:10:clause:10.6.4.2`
+- [Lateral-torsional buckling](../records/35/35b58fb77f277a992da3a9c5497b9e730935c07ff1bc9865e46e91dc959882be.json) · `bnbc:2020:p06:chapter:10:clause:10.6.5.2`
+- [Lateral-torsional buckling](../records/8a/8a707bd0b56c5ec64e6a264b11347748ed09cd6622d15570b8fab5467cbce60c.json) · `bnbc:2020:p06:chapter:10:clause:10.6.9.2`

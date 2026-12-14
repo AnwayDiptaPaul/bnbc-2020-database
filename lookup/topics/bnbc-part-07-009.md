@@ -1,0 +1,42 @@
+# bnbc-part-07
+
+- [Protection of Public and Workers](../records/c5/c50b4a9837393317a7808c5795aca5f73e7d573623b04316d281513c4237ec86.json) · `bnbc:2020:p07:chapter:1:clause:1.7`
+- [Protection of site Personnel and Installations](../records/5c/5c83c708bb931303e08a0315cb513f9570d745464c87414346c7ce5a511cad9f.json) · `bnbc:2020:p07:chapter:4:clause:4.3.4`
+- [Protection of Soil, Aquifers, and Water Channels against Pollution](../records/33/33db4dd7df96175c49a51ffeffbfbcaf436917354aeba24b70ae436f745ac6fd.json) · `bnbc:2020:p07:chapter:1:clause:1.8.2`
+- [Protection of Soil, Aquifers, and Water Channels against Pollution (a)](../records/ca/caff648dbdfbe37d46d24be73756b730f1c8e1c0ad9dfa734226e3fd3dbda826.json) · `bnbc:2020:p07:chapter:1:clause:1.8.2:marker:a:pdf-0019-line-0024`
+- [Protection of Soil, Aquifers, and Water Channels against Pollution (b)](../records/cd/cd953135f39e454e126764b13b3570adec524d58d07fddff9258935e10e4146c.json) · `bnbc:2020:p07:chapter:1:clause:1.8.2:marker:b:pdf-0019-line-0027`
+- [Protection of Soil, Aquifers, and Water Channels against Pollution (c)](../records/7c/7c58f5917f997e32ead2576965c84e9b9152fd8a79f5a6b57b2d9490c921d941.json) · `bnbc:2020:p07:chapter:1:clause:1.8.2:marker:c:pdf-0020-line-0002`
+- [Protection of Soil, Aquifers, and Water Channels against Pollution (d)](../records/d6/d6fd5b18096fefd0840e5681828211fc03efc9be9d07152445230e2f5eb157c7.json) · `bnbc:2020:p07:chapter:1:clause:1.8.2:marker:d:pdf-0020-line-0006`
+- [Protection of Soil, Aquifers, and Water Channels against Pollution (e)](../records/c0/c0283ffba36f886ca7e40cc97790889bec3b08d5471eaa6f4d39cfc4234cf159.json) · `bnbc:2020:p07:chapter:1:clause:1.8.2:marker:e:pdf-0020-line-0014`
+- [Protection of Utilities](../records/77/773401c39ecd0d80499d6700742182eb7a2591858eb8d7d4835ba06a495492b1.json) · `bnbc:2020:p07:chapter:1:clause:1.7.5`
+- [Protective Devices](../records/1d/1d61eb56386451d7276b1a1b967a8f6a4095d510837499831955fd1ef0cac10a.json) · `bnbc:2020:p07:chapter:1:clause:1.7.7`
+- [Protective Fences and Railings](../records/9c/9c4f4b46e599802fdb696ac86edc3172ca7d554b6917e378af0a159adfaa6a00.json) · `bnbc:2020:p07:chapter:1:clause:1.7.3`
+- [Pulverized Fuel Ash/Fly Ash](../records/19/194d7c57b185e43ab13ea57fba4c2ea2d39814ec81ea6524a69e7891c8a7777f.json) · `bnbc:2020:p07:chapter:2:clause:2.2.3.2`
+- [Quality Management](../records/e9/e99d98be36bf5f1e91e69286e61327effc5ce79e18897975325927a58ee5d1df.json) · `bnbc:2020:p07:chapter:1:clause:1.6.2`
+- [Ramps and Gangways](../records/b7/b7f4965964df057271306a1be25353842414d1e0b020e03129d41f19633156fd.json) · `bnbc:2020:p07:chapter:3:clause:3.12.3`
+- [Records](../records/7c/7cf0de2999d0b4c84545e52c91ae8492bed3538f4ebec90383085b4fe4ac6002.json) · `bnbc:2020:p07:chapter:5:clause:5.5`
+- [Regularization of Plots](../records/d9/d9f7126f7a1f4868aa865dd76741a483a4c4f59848c0503e53a9385548cf37c0.json) · `bnbc:2020:p07:chapter:4:clause:4.4.5`
+- [Related Appendix](../records/dc/dc6a7d9d01a47f8aa24591c6c0c3d908c9206b745ca283441338aadf70c86cae.json) · `bnbc:2020:p07:chapter:5:clause:5.12`
+- [Removal of Debris](../records/89/89bc9d61890306869b0b62c41bd142eba06b4524229a215d863192b24d2bb750.json) · `bnbc:2020:p07:chapter:4:clause:4.4.3`
+- [Removal of Dust](../records/2e/2ee0757fc410f6576418598c6ee8e0a1f7c6717cee9183b51775366ecee88ac9.json) · `bnbc:2020:p07:chapter:3:clause:3.11.3.3`
+- [Responsibilities](../records/e0/e0adeadeff47b4da86587af7b74bf9ae5e7d14958d6ec3ad47149c3a5209c7b0.json) · `bnbc:2020:p07:chapter:1:clause:1.4.1`
+- [Riveting Operation](../records/91/91232e69c0ccea13a2d4a72aa44a209fbe194ec1aeec272a9b247019876fa58b.json) · `bnbc:2020:p07:chapter:3:clause:3.10.7`
+- [Roof Trusses and Steel Structures](../records/b8/b892062d4e590c1fd95ce86ffe93d9ca54e5abf9f9c0871ed55d708393d7ec5d.json) · `bnbc:2020:p07:chapter:4:clause:4.2.5.3`
+- [Routine maintenance](../records/cf/cf46601f029cea0a68331e3530d757bde434915cbcdb4b9e7e6e9558118c25fb.json) · `bnbc:2020:p07:chapter:5:clause:5.7.1.1`
+- [Safety Management](../records/65/656bbf5a731661063c15e899322914d2f0680c640ecb5cdda16d6881f34d79ce.json) · `bnbc:2020:p07:chapter:3:clause:3.1.2`
+- [Safety of Materials](../records/b6/b69426d954b57b89a66b4616f172f4111062abb6fe77b2d9c606b19cc67cc491.json) · `bnbc:2020:p07:chapter:3:clause:3.3.9`
+- [Safety of Materials (a)](../records/af/af63c0963c80ed6c2bc7c5884df3891a0e8e28cf8adb9a497418f1ee2d3772d2.json) · `bnbc:2020:p07:chapter:3:clause:3.3.9:marker:a:pdf-0050-line-0006`
+- [Safety of Materials (b)](../records/6e/6ebfbbb9e75c18292e9051f3348352097fabf8b25232c0f67d1197138f524091.json) · `bnbc:2020:p07:chapter:3:clause:3.3.9:marker:b:pdf-0050-line-0017`
+- [Safety of Materials (c)](../records/90/905332080b198a744d84bfd834be772a205bb1d74a9aa72fbfb908b27507b4e0.json) · `bnbc:2020:p07:chapter:3:clause:3.3.9:marker:c:pdf-0050-line-0020`
+- [Safety of Third Parties](../records/1d/1d88e106bdbf9a740809d115f1cc54b3df364c2db72296c5d76a2a6996bdfbc3.json) · `bnbc:2020:p07:chapter:4:clause:4.3.5`
+- [Safety of Workmen](../records/e1/e14052d31d2c85004f76d07dbae7c544d7b67db4dd47ae049c2be1b0ab37005a.json) · `bnbc:2020:p07:chapter:3:clause:3.2.1`
+- [Sanitary Appliances](../records/ee/eee9670c7205af465d62c9b22ddc655b4dd005baf60aae4b4c77ccbb3d0032d0.json) · `bnbc:2020:p07:chapter:2:clause:2.2.3.6`
+- [Scaffold](../records/fd/fd6048286c982729d8c5657008ad7a92fcf3aafc10fcae0ef130654a7d35c013.json) · `bnbc:2020:p07:chapter:3:clause:3.5.2`
+- [Scaffold and Centering Materials](../records/85/85c706712636632a666f10b73d6d021e00f2e3ec50d5a3d706f21036a7bffad8.json) · `bnbc:2020:p07:chapter:3:clause:3.8.1`
+- [Scope](../records/6b/6be02da947630d77920786ad6a7b231898185f797b97f130e8f2030827685e3f.json) · `bnbc:2020:p07:chapter:1:clause:1.2`
+- [Scope](../records/b6/b6fbc07c9c233e98d72bdbb614d50ec6dc125ab4b5745997060d65a5dc7d890f.json) · `bnbc:2020:p07:chapter:3:clause:3.1.1`
+- [Sequence of Demolition Operation](../records/ed/ed197191bb475ebb237e024880ad7a589ee0e72a258f9903b143a138e277c86b.json) · `bnbc:2020:p07:chapter:4:clause:4.2.2`
+- [Sheets and Boards](../records/d4/d432e79a0ff16f2fd5bd94ccd1ee450c69e4e54a4be8ffa20c9b73f4197ce32b.json) · `bnbc:2020:p07:chapter:2:clause:2.2.3.9`
+- [Sheets and Boards (a)](../records/da/daf6b853b0bee07cb408a01a39e1ab6897b7d79779e81a69bc0d141950e44455.json) · `bnbc:2020:p07:chapter:2:clause:2.2.3.9:marker:a:pdf-0032-line-0036`
+- [Sheets and Boards (b)](../records/f6/f678e7af110b2e3b289992c1631c5f465f6d68a662d9b1c5c2ae5194eb5f4a82.json) · `bnbc:2020:p07:chapter:2:clause:2.2.3.9:marker:b:pdf-0033-line-0002`
+- [Sheets and Boards (c)](../records/fa/fa21c181263b9ef057d609656a9ab76d2e1d1db426cdaca83047fae7dbc9b3ff.json) · `bnbc:2020:p07:chapter:2:clause:2.2.3.9:marker:c:pdf-0033-line-0004`

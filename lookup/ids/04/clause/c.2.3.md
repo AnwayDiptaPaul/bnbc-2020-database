@@ -1,0 +1,1 @@
+- [Rate of Rise Heat Detectors](../../../records/a7/a7a0ae7f3d6036247d57a7ec195c920123d5eb50e1c850540a4ae27de38d0578.json) · PDF 101

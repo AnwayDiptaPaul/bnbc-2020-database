@@ -1,0 +1,62 @@
+{
+  "label": "Table 6.10.10",
+  "pdf_page": 860,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/18/p0860.webp",
+  "columns": [
+    "fastener",
+    "threads excluded from shear planes",
+    "Fnt MPa",
+    "Fnv MPa"
+  ],
+  "rows": [
+    [
+      "A307",
+      "threads permitted",
+      310,
+      165
+    ],
+    [
+      "A325/A325M",
+      false,
+      620,
+      330
+    ],
+    [
+      "A325/A325M",
+      true,
+      620,
+      414
+    ],
+    [
+      "A490/A490M",
+      false,
+      780,
+      414
+    ],
+    [
+      "A490/A490M",
+      true,
+      780,
+      520
+    ],
+    [
+      "§10.1.3.4 threaded part",
+      false,
+      "0.75 Fu",
+      "0.40 Fu"
+    ],
+    [
+      "§10.1.3.4 threaded part",
+      true,
+      "0.75 Fu",
+      "0.50 Fu"
+    ]
+  ],
+  "notes": [
+    "§10.17 applies where note a is cited. For A307, reduce values 1% per 2 mm of grip beyond five diameters.",
+    "For upset rods check the major-thread-area strength against the original rod-area yield strength.",
+    "For the two high strength bolt groups see §10.2.3.9 for tensile fatigue. Reduce affected splice shear values 20% for bearing-type tension splices with fastener patterns longer than 1270 mm along the force line."
+  ],
+  "verification": "Matched seven rows, stress bases, and the six footnotes to the image."
+}

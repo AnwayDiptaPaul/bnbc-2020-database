@@ -1,0 +1,223 @@
+{
+  "bbox": [
+    444.36486,
+    146.6217,
+    486.0781,
+    156.5817
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 4,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.285:at:pdf-0956-line-0004",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.285",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.285",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 956,
+  "raw_line_sha256": "4056c6c2cde0ab2e426e4cab46b62907a13f8f61d229b083f12435a4da4bcf92",
+  "raw_page": "raw/part-06/page-0956.json",
+  "raw_page_sha256": "7656c796b1b9f729b120bd2ddf4892ea6714fa90b0aeab197691468dc73264d7",
+  "raw_text": "(6.10.285)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        100.41288,
+        234.90663,
+        110.7417
+      ],
+      "line": 2,
+      "text": "10.19.2.1 Relative bracing"
+    },
+    {
+      "bbox": [
+        126.0009,
+        121.7817,
+        245.32246,
+        131.7417
+      ],
+      "line": 3,
+      "text": "The required brace strength is"
+    },
+    {
+      "bbox": [
+        444.36486,
+        146.6217,
+        486.0781,
+        156.5817
+      ],
+      "line": 4,
+      "text": "(6.10.285)"
+    },
+    {
+      "bbox": [
+        197.99984,
+        158.1939,
+        265.72508,
+        169.2339
+      ],
+      "line": 5,
+      "text": "H(cid:2)(cid:29) = 0.004 H(cid:29)"
+    },
+    {
+      "bbox": [
+        125.99617,
+        170.0217,
+        246.40073,
+        179.9817
+      ],
+      "line": 6,
+      "text": "The required brace stiffness is"
+    },
+    {
+      "bbox": [
+        444.3609,
+        198.2216,
+        486.07247,
+        208.1816
+      ],
+      "line": 7,
+      "text": "(6.10.286)"
+    },
+    {
+      "bbox": [
+        228.71963,
+        202.2938,
+        361.39332,
+        210.3339
+      ],
+      "line": 8,
+      "text": "(cid:20) (cid:21)M¢ (cid:21)M¢"
+    },
+    {
+      "bbox": [
+        198.00011,
+        209.4338,
+        397.69417,
+        220.8339
+      ],
+      "line": 9,
+      "text": "m(cid:2)(cid:29) = ¯ ±( ) m(cid:2)(cid:29) = Ω¯ ±(A )"
+    },
+    {
+      "bbox": [
+        228.0,
+        214.2938,
+        393.09538,
+        226.47524
+      ],
+      "line": 10,
+      "text": "(cid:6) )Ð LRFD )Ð SD"
+    },
+    {
+      "bbox": [
+        125.99179,
+        226.6616,
+        155.11955,
+        236.6216
+      ],
+      "line": 11,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        207.95995,
+        251.0216,
+        370.27077,
+        260.9816
+      ],
+      "line": 12,
+      "text": "= 0.75 (LRFD) = 2.00 (ASD)"
+    },
+    {
+      "bbox": [
+        197.99971,
+        262.4306,
+        313.15594,
+        272.9906
+      ],
+      "line": 13,
+      "text": "{ Ω"
+    },
+    {
+      "bbox": [
+        125.99399,
+        274.4216,
+        307.28118,
+        284.3816
+      ],
+      "line": 14,
+      "text": "For design according to Sec 10.2.3.3 (LRFD)"
+    },
+    {
+      "bbox": [
+        168.48016,
+        292.7816,
+        451.44624,
+        302.7416
+      ],
+      "line": 15,
+      "text": "required axial compressive strength using LRFD load combinations, N"
+    },
+    {
+      "bbox": [
+        143.99976,
+        304.1906,
+        163.87325,
+        314.7506
+      ],
+      "line": 16,
+      "text": "H(cid:29) ="
+    },
+    {
+      "bbox": [
+        125.99903,
+        310.9016,
+        301.76466,
+        320.8616
+      ],
+      "line": 17,
+      "text": "For design according to Sec 10.2.3.4 (ASD)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0956-l0004-9543abd0512d.png",
+    "pdf_page": 956,
+    "pixel_bbox": [
+      367,
+      367,
+      1506,
+      518
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "30d066b8216d0dc56e3780644a9dd0590a7562760a73df2cab69c381335ee519",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    122.6217,
+    501.84,
+    172.5817
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.19.2.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

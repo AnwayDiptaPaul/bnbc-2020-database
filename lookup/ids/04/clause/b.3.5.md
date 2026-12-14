@@ -1,0 +1,1 @@
+- [The vent area shall be distributed as symmetrically and as evenly as possible.](../../../records/bb/bb5907ddb5c84679e6f320bd9456d799a63fad600e801c2008fd983d7c3cdd62.json) · PDF 97

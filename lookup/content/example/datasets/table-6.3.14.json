@@ -1,0 +1,142 @@
+{
+  "label": "Table 6.3.14",
+  "pdf_page": 303,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/07/p0303.webp",
+  "columns": [
+    "soil",
+    "density or consistency",
+    "printed M range descending (dimensionless)",
+    "stress exponent j"
+  ],
+  "rows": [
+    [
+      "till",
+      "very dense to dense",
+      [
+        1000,
+        300
+      ],
+      1
+    ],
+    [
+      "gravel",
+      null,
+      [
+        400,
+        40
+      ],
+      0.5
+    ],
+    [
+      "sand",
+      "dense",
+      [
+        400,
+        250
+      ],
+      0.5
+    ],
+    [
+      "sand",
+      "medium dense",
+      [
+        250,
+        150
+      ],
+      0.5
+    ],
+    [
+      "sand",
+      "loose",
+      [
+        150,
+        100
+      ],
+      0.5
+    ],
+    [
+      "silt",
+      "dense",
+      [
+        200,
+        80
+      ],
+      0.5
+    ],
+    [
+      "silt",
+      "medium dense",
+      [
+        80,
+        60
+      ],
+      0.5
+    ],
+    [
+      "silt",
+      "loose",
+      [
+        60,
+        40
+      ],
+      0.5
+    ],
+    [
+      "silty clay",
+      "stiff",
+      [
+        60,
+        40
+      ],
+      0.5
+    ],
+    [
+      "silty clay",
+      "medium stiff",
+      [
+        20,
+        10
+      ],
+      0.5
+    ],
+    [
+      "silty clay",
+      "soft",
+      [
+        10,
+        5
+      ],
+      0.5
+    ],
+    [
+      "marine clay",
+      "soft",
+      [
+        20,
+        5
+      ],
+      0
+    ],
+    [
+      "organic clay",
+      "soft",
+      [
+        20,
+        5
+      ],
+      0
+    ],
+    [
+      "peat",
+      null,
+      [
+        5,
+        1
+      ],
+      0
+    ]
+  ],
+  "scope": "Nearby settlement definitions use a 100 kPa reference stress. Read the governing equation for the layer and its effective stresses.",
+  "verification": "Read all fourteen named rows, descending ranges, the dash cells and the three zero exponents."
+}

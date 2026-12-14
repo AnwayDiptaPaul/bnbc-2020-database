@@ -1,0 +1,1 @@
+- [Movie theatres, theatres, stadiums or other places of fixed-seat assemblies](../../../records/10/10311d861843dcd96c97f72e053b217fe113bc26c9f85615667bf06c53115026.json) · PDF 190

@@ -1,0 +1,1255 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3897\nTable 6.10.7: Minimum Size of Fillet Welds\nMaterial Thickness of Thinner Minimum Size of Fillet\nPart Joined (mm) Weld,[a] (mm)\nTo 6 inclusive 3\nOver 6 to 13 5\nOver 13 to 19 6\nOver 19 8\n[a] Leg dimension of fillet welds. Single pass welds must be used.\nNote: See Sec 10.10.2.2.2 for maximum size of fillet welds.\nThe maximum size of fillet welds of connected parts shall be:\nAlong edges of material less than 6 mm thick, not greater than the thickness of the material.\nAlong edges of material 6 mm or more in thickness, not greater than the thickness of the\nmaterial minus 2 mm, unless the weld is especially designated on the drawings to be built\nout to obtain full-throat thickness. In the as-welded condition, the distance between the\nedge of the base metal and the toe of the weld is permitted to be less than 2 mm provided\nthe weld size is clearly verifiable.\nThe minimum effective length of fillet welds designed on the basis of strength shall be not\nless than four times the nominal size, or else the size of the weld shall be considered not to\nexceed 1/4th of its effective length. If longitudinal fillet welds are used alone in end\nconnections of flat-bar tension members, the length of each fillet weld shall be not less than\nthe perpendicular distance between them. For the effect of longitudinal fillet weld length\nin end connections upon the effective area of the connected member, see Sec 10.4.3.3.\nFor end-loaded fillet welds with a length up to 100 times the leg dimension, it is permitted\nto take the effective length equal to the actual length. When the length of the end-loaded\nfillet weld exceeds 100 times the weld size, the effective length shall be determined by\nmultiplying the actual length by the reduction factor, ,\nβ\n(6.10.159)\nm = 1.2−0.002(=⁄d)— 1.0\nWhere,\n= actual length of end-loaded weld, mm\n= = weld leg size, mm\nWhedn the length of the weld exceeds 300 times the leg size, the value of shall be taken\nas 0.60. m\nBNBC 2020 Part VI Chapter 10",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.8926,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.8926,
+            83.8923
+          ],
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213897"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3897"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.5414,
+        310.97659,
+        107.5014
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            97.5414,
+            310.97659,
+            107.5014
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Table6.10.7:MinimumSizeofFilletWelds"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Table 6.10.7: Minimum Size of Fillet Welds"
+    },
+    {
+      "bbox": [
+        150.96038,
+        117.2214,
+        444.93308,
+        127.1817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            150.96038,
+            117.2214,
+            444.93308,
+            127.1817
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "MaterialThicknessofThinnerMinimumSizeofFillet"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 45,
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Material Thickness of Thinner Minimum Size of Fillet"
+    },
+    {
+      "bbox": [
+        178.31722,
+        132.7935,
+        426.43143,
+        143.5017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            178.31722,
+            133.5417,
+            390.57243,
+            143.5017
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "PartJoined(mm)Weld,"
+        },
+        {
+          "bbox": [
+            390.60003,
+            132.7935,
+            398.15403,
+            139.2735
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 6.48,
+          "text": "[a]"
+        },
+        {
+          "bbox": [
+            403.19974,
+            133.5417,
+            426.43143,
+            143.5017
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "(mm)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 6.48
+        },
+        {
+          "characters": 23,
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "Part Joined (mm) Weld,[a] (mm)"
+    },
+    {
+      "bbox": [
+        187.3199,
+        148.9017,
+        398.45598,
+        158.8617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            187.3199,
+            148.9017,
+            398.45598,
+            158.8617
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "To6inclusive3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "To 6 inclusive 3"
+    },
+    {
+      "bbox": [
+        190.7999,
+        166.0616,
+        398.4566,
+        176.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            190.7999,
+            166.0616,
+            398.4566,
+            176.0216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Over6to135"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "Over 6 to 13 5"
+    },
+    {
+      "bbox": [
+        188.2797,
+        183.3416,
+        398.4566,
+        193.3016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            188.2797,
+            183.3416,
+            398.4566,
+            193.3016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Over13to196"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "Over 13 to 19 6"
+    },
+    {
+      "bbox": [
+        199.68,
+        200.6216,
+        399.65622,
+        210.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            199.68,
+            200.6216,
+            399.65622,
+            210.5816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Over198"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Over 19 8"
+    },
+    {
+      "bbox": [
+        131.39798,
+        216.3416,
+        401.04659,
+        226.3016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.39798,
+            216.3416,
+            401.04659,
+            226.3016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "[a]Legdimensionoffilletwelds.Singlepassweldsmustbeused."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 55,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "[a] Leg dimension of fillet welds. Single pass welds must be used."
+    },
+    {
+      "bbox": [
+        131.39399,
+        229.5416,
+        370.67545,
+        239.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.39399,
+            229.5416,
+            370.67545,
+            239.5016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Note:SeeSec10.10.2.2.2formaximumsizeoffilletwelds."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 50,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "Note: See Sec 10.10.2.2.2 for maximum size of fillet welds."
+    },
+    {
+      "bbox": [
+        125.9999,
+        249.2216,
+        372.64621,
+        259.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            249.2216,
+            372.64621,
+            259.1816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Themaximumsizeoffilletweldsofconnectedpartsshallbe:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "The maximum size of fillet welds of connected parts shall be:"
+    },
+    {
+      "bbox": [
+        125.9999,
+        270.1016,
+        486.02582,
+        280.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            270.1016,
+            486.02582,
+            280.0616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Alongedgesofmateriallessthan6mmthick,notgreaterthanthethicknessofthematerial."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "Along edges of material less than 6 mm thick, not greater than the thickness of the material."
+    },
+    {
+      "bbox": [
+        125.9999,
+        291.1016,
+        486.01626,
+        301.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            291.1016,
+            486.01626,
+            301.0616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Alongedgesofmaterial6mmormoreinthickness,notgreaterthanthethicknessofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "Along edges of material 6 mm or more in thickness, not greater than the thickness of the"
+    },
+    {
+      "bbox": [
+        125.9999,
+        306.1016,
+        485.94036,
+        316.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            306.1016,
+            485.94036,
+            316.0616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "materialminus2mm,unlesstheweldisespeciallydesignatedonthedrawingstobebuilt"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "material minus 2 mm, unless the weld is especially designated on the drawings to be built"
+    },
+    {
+      "bbox": [
+        125.9999,
+        320.9816,
+        485.92426,
+        330.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            320.9816,
+            485.92426,
+            330.9416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "outtoobtainfull-throatthickness.Intheas-weldedcondition,thedistancebetweenthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "out to obtain full-throat thickness. In the as-welded condition, the distance between the"
+    },
+    {
+      "bbox": [
+        125.9999,
+        335.9816,
+        485.99534,
+        345.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            335.9816,
+            485.99534,
+            345.9416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "edgeofthebasemetalandthetoeoftheweldispermittedtobelessthan2mmprovided"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "edge of the base metal and the toe of the weld is permitted to be less than 2 mm provided"
+    },
+    {
+      "bbox": [
+        125.9999,
+        350.8616,
+        260.39725,
+        360.8216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            350.8616,
+            260.39725,
+            360.8216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "theweldsizeisclearlyverifiable."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "the weld size is clearly verifiable."
+    },
+    {
+      "bbox": [
+        125.9999,
+        371.8616,
+        485.94051,
+        381.8216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            371.8616,
+            485.94051,
+            381.8216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Theminimumeffectivelengthoffilletweldsdesignedonthebasisofstrengthshallbenot"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "The minimum effective length of fillet welds designed on the basis of strength shall be not"
+    },
+    {
+      "bbox": [
+        125.9999,
+        386.7416,
+        485.99416,
+        396.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            386.7416,
+            485.99416,
+            396.7016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "lessthanfourtimesthenominalsize,orelsethesizeoftheweldshallbeconsiderednotto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "less than four times the nominal size, or else the size of the weld shall be considered not to"
+    },
+    {
+      "bbox": [
+        125.9999,
+        400.9934,
+        485.98925,
+        411.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            401.7416,
+            170.93504,
+            411.7016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "exceed1/4"
+        },
+        {
+          "bbox": [
+            171.00024,
+            400.9934,
+            176.0321,
+            407.4734
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 6.48,
+          "text": "th"
+        },
+        {
+          "bbox": [
+            180.48078,
+            401.7416,
+            485.98925,
+            411.7016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ofitseffectivelength.Iflongitudinalfilletweldsareusedaloneinend"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 6.48
+        },
+        {
+          "characters": 72,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "exceed 1/4th of its effective length. If longitudinal fillet welds are used alone in end"
+    },
+    {
+      "bbox": [
+        125.9989,
+        416.7416,
+        485.99223,
+        426.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            416.7416,
+            485.99223,
+            426.7016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "connectionsofflat-bartensionmembers,thelengthofeachfilletweldshallbenotlessthan"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 79,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "connections of flat-bar tension members, the length of each fillet weld shall be not less than"
+    },
+    {
+      "bbox": [
+        125.99816,
+        431.6216,
+        486.11948,
+        441.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99816,
+            431.6216,
+            486.11948,
+            441.5816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "theperpendiculardistancebetweenthem.Fortheeffectoflongitudinalfilletweldlength"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "the perpendicular distance between them. For the effect of longitudinal fillet weld length"
+    },
+    {
+      "bbox": [
+        125.99816,
+        446.6216,
+        471.11536,
+        456.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99816,
+            446.6216,
+            471.11536,
+            456.5816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "inendconnectionsupontheeffectiveareaoftheconnectedmember,seeSec10.4.3.3."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "in end connections upon the effective area of the connected member, see Sec 10.4.3.3."
+    },
+    {
+      "bbox": [
+        125.99816,
+        467.5016,
+        485.99983,
+        477.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99816,
+            467.5016,
+            485.99983,
+            477.4616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Forend-loadedfilletweldswithalengthupto100timesthelegdimension,itispermitted"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "For end-loaded fillet welds with a length up to 100 times the leg dimension, it is permitted"
+    },
+    {
+      "bbox": [
+        125.99816,
+        482.5016,
+        486.11661,
+        492.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99816,
+            482.5016,
+            486.11661,
+            492.4616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "totaketheeffectivelengthequaltotheactuallength.Whenthelengthoftheend-loaded"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "to take the effective length equal to the actual length. When the length of the end-loaded"
+    },
+    {
+      "bbox": [
+        125.99816,
+        497.3816,
+        486.11201,
+        507.3416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99816,
+            497.3816,
+            486.11201,
+            507.3416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "filletweldexceeds100timestheweldsize,theeffectivelengthshallbedeterminedby"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "fillet weld exceeds 100 times the weld size, the effective length shall be determined by"
+    },
+    {
+      "bbox": [
+        125.99816,
+        513.2216,
+        350.48472,
+        523.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99816,
+            513.2216,
+            350.48472,
+            523.1816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "multiplyingtheactuallengthbythereductionfactor,,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 48,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "multiplying the actual length by the reduction factor, ,"
+    },
+    {
+      "bbox": [
+        339.60215,
+        530.02676,
+        345.45181,
+        540.58676
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            339.60215,
+            530.02676,
+            345.45181,
+            540.58676
+          ],
+          "font": "VPRKZL+CambriaMath",
+          "size": 10.56,
+          "text": "β"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "VPRKZL+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "β"
+    },
+    {
+      "bbox": [
+        444.36312,
+        535.7815,
+        486.07615,
+        545.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            444.36312,
+            535.7815,
+            486.07615,
+            545.7416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.159)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "(6.10.159)"
+    },
+    {
+      "bbox": [
+        197.9991,
+        546.9938,
+        332.14991,
+        558.3938
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.9991,
+            546.9938,
+            332.14991,
+            558.3938
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "m=1.2−0.002(=⁄d)—1.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "m = 1.2−0.002(=⁄d)— 1.0"
+    },
+    {
+      "bbox": [
+        125.99413,
+        555.3415,
+        155.1201,
+        565.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99413,
+            555.3415,
+            155.1201,
+            565.3015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        154.8,
+        569.2615,
+        314.47596,
+        579.2215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            154.8,
+            569.2615,
+            314.47596,
+            579.2215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=actuallengthofend-loadedweld,mm"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "= actual length of end-loaded weld, mm"
+    },
+    {
+      "bbox": [
+        143.99986,
+        580.6705,
+        237.90666,
+        593.3815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99986,
+            580.6705,
+            149.6071,
+            591.2305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            157.07966,
+            583.4215,
+            237.90666,
+            593.3815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=weldlegsize,mm"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 15,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "= = weld leg size, mm"
+    },
+    {
+      "bbox": [
+        125.99912,
+        594.8305,
+        486.0626,
+        607.5415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99912,
+            597.5815,
+            144.81389,
+            607.5415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Whe"
+        },
+        {
+          "bbox": [
+            143.99986,
+            594.8305,
+            151.78887,
+            605.3905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "d"
+        },
+        {
+          "bbox": [
+            144.84064,
+            597.5815,
+            486.0626,
+            607.5415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "nthelengthoftheweldexceeds300timesthelegsize,thevalueofshallbetaken"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 70,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "Whedn the length of the weld exceeds 300 times the leg size, the value of shall be taken"
+    },
+    {
+      "bbox": [
+        125.99149,
+        608.9905,
+        425.42684,
+        620.9815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99149,
+            611.0215,
+            156.91859,
+            620.9815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "as0.60."
+        },
+        {
+          "bbox": [
+            419.03963,
+            608.9905,
+            425.42684,
+            619.5505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "m"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 7,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "as 0.60. m"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 36,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 10"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 849,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3897  Table 6.10.7: Minimum Size of Fillet Welds Material Thickness of Thinner Part Joined (mm) Minimum Size of Fillet Weld,[a]  (mm) To 6 inclusive 3 Over 6 to 13 5 Over 13 to 19 6 Over 19  8 [a]   Leg dimension of fillet welds. Single pass welds must be used. Note: See Sec 10.10.2.2.2 for maximum size of fillet welds. The maximum size of fillet welds of connected parts shall be: Along edges of material less than 6 mm thick, not greater than the thickness of the material. Along edges of material 6 mm or more in thickness, not greater than the thickness of the material minus 2 mm, unless the weld is especially designated on the drawings to be built out to obtain full-throat thickness. In the as-welded condition, the distance between the edge of the base metal and the toe of the weld is permitted to be less than 2 mm provided the weld size is clearly verifiable. The minimum effective length of fillet welds designed on the basis of strength shall be not less than four times the nominal size, or else the size of the weld shall be considered not to exceed 1/4th of its effective length. If longitudinal fillet welds are used alone in end connections of flat-bar tension members, the length of each fillet weld shall be not less than the perpendicular distance between them. For the effect of longitudinal fillet weld length in end connections upon the effective area of the connected member, see Sec 10.4.3.3. For end-loaded fillet welds with a length up to 100 times the leg dimension, it is permitted to take the effective length equal to the actual length. When the length of the end-loaded fillet weld exceeds 100 times the weld size, the effective length shall be determined by multiplying the actual length by the reduction factor, β , m=1.2−0.002(=d⁄)—1.0 (6.10.159) Where, =  = actual length of end-loaded weld, mm d  = weld leg size, mm When the length of the weld exceeds 300 times the leg size, the value of m  shall be taken as 0.60. BNBC 2020Part VIChapter 10",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3897\nTable 6.10.7: Minimum Size of Fillet Welds\nMaterial Thickness of Thinner Minimum Size of Fillet\nPart Joined (mm) Weld,[a] (mm)\nTo 6 inclusive 3\nOver 6 to 13 5\nOver 13 to 19 6\nOver 19 8\n[a] Leg dimension of fillet welds. Single pass welds must be used.\nNote: See Sec 10.10.2.2.2 for maximum size of fillet welds.\nThe maximum size of fillet welds of connected parts shall be:\nAlong edges of material less than 6 mm thick, not greater than the thickness of the material.\nAlong edges of material 6 mm or more in thickness, not greater than the thickness of the\nmaterial minus 2 mm, unless the weld is especially designated on the drawings to be built\nout to obtain full-throat thickness. In the as-welded condition, the distance between the\nedge of the base metal and the toe of the weld is permitted to be less than 2 mm provided\nthe weld size is clearly verifiable.\nThe minimum effective length of fillet welds designed on the basis of strength shall be not\nless than four times the nominal size, or else the size of the weld shall be considered not to\nexceed 1/4th of its effective length. If longitudinal fillet welds are used alone in end\nconnections of flat-bar tension members, the length of each fillet weld shall be not less than\nthe perpendicular distance between them. For the effect of longitudinal fillet weld length\nin end connections upon the effective area of the connected member, see Sec 10.4.3.3.\nFor end-loaded fillet welds with a length up to 100 times the leg dimension, it is permitted\nto take the effective length equal to the actual length. When the length of the end-loaded\nfillet weld exceeds 100 times the weld size, the effective length shall be determined by\nmultiplying the actual length by the reduction factor, ,\nβ\n(6.10.159)\nm = 1.2−0.002(=⁄d)— 1.0\nWhere,\n= actual length of end-loaded weld, mm\n= = weld leg size, mm\nWhedn the length of the weld exceeds 300 times the leg size, the value of shall be taken\nas 0.60. m\nBNBC 2020 Part VI Chapter 10",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    167.40032,
+    527.1721,
+    445.03716,
+    536.1721
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 7,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.8.24:at:pdf-0655-line-0007-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.8.24",
+  "official_reference_id": "bnbc:2020:p06:figure:6.8.24",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 655,
+  "raw_line_sha256": "1f88ef727ca493412a1c707d64275f75fcee97045c97c7f8a986558e4a006c83",
+  "raw_page": "raw/part-06/page-0655.json",
+  "raw_page_sha256": "d3952be56ce953f5afc413fbac1805d19e0e9f4a8d8c444e884fa5673838dd85",
+  "raw_text": "Figure 6.8.24 Spiral details of cast-in-situ pile in seismic zone 4 and SDC D",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0655-l0007-652c80966c97.png",
+    "pdf_page": 655,
+    "pixel_bbox": [
+      453,
+      526,
+      1383,
+      1609
+    ],
+    "pixels": [
+      930,
+      1083
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "8cbca5be67e093d3ca11a9d298a3564e4e39e26c78993ff4fdfb25febd2da72f",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    151.08,
+    175.44,
+    460.8,
+    536.1721
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:8:clause:8.3.11.4"
+  ],
+  "text_offset": 0
+}

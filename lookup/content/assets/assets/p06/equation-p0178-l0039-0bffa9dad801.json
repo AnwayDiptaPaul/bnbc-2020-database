@@ -1,0 +1,133 @@
+{
+  "bbox": [
+    197.99972,
+    650.80042,
+    450.04928,
+    661.72042
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 39,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.56:at:pdf-0178-line-0039",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.56",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.56",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 178,
+  "raw_line_sha256": "4a6a5d0f6b17b925eb8f9baac3155018d2f186ddc67bef37873b9c89475e4b67",
+  "raw_page": "raw/part-06/page-0178.json",
+  "raw_page_sha256": "ac1c560897b0f96229f7d64eaa1491ed990ccc8b9894e6ef7f6e17e253fa2e01",
+  "raw_text": "%¼ 50.50(L3)# (6.2.56)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        173.999,
+        550.48042,
+        486.05528,
+        561.04042
+      ],
+      "line": 33,
+      "text": "motions shall satisfy the conditions stated in Sections 2.5.10.2 or"
+    },
+    {
+      "bbox": [
+        173.999,
+        563.44042,
+        211.80375,
+        574.00042
+      ],
+      "line": 34,
+      "text": "2.5.11.2."
+    },
+    {
+      "bbox": [
+        125.99838,
+        582.14112,
+        304.78191,
+        593.80042
+      ],
+      "line": 35,
+      "text": "2.5.13.2 Vertical earthquake loadingE, v"
+    },
+    {
+      "bbox": [
+        125.99778,
+        603.16042,
+        486.10781,
+        613.72042
+      ],
+      "line": 36,
+      "text": "The maximum vertical ground acceleration shall be taken as 50 percent of the"
+    },
+    {
+      "bbox": [
+        125.99778,
+        617.20042,
+        486.09247,
+        627.76042
+      ],
+      "line": 37,
+      "text": "expected horizontal peak ground acceleration (PGA). The vertical seismic load"
+    },
+    {
+      "bbox": [
+        125.99778,
+        631.24042,
+        268.22174,
+        641.80042
+      ],
+      "line": 38,
+      "text": "effect %¼ may be determined as:"
+    },
+    {
+      "bbox": [
+        197.99972,
+        650.80042,
+        450.04928,
+        661.72042
+      ],
+      "line": 39,
+      "text": "%¼ 50.50(L3)# (6.2.56)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0178-l0039-0bffa9dad801.png",
+    "pdf_page": 178,
+    "pixel_bbox": [
+      367,
+      1880,
+      1506,
+      1973
+    ],
+    "pixels": [
+      1139,
+      93
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "e477e2d1cfb2195a94f2d137ae5fdac38ceead3e07b102175fe053b6a96156c0",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    626.80042,
+    501.84,
+    657.36
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.13.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

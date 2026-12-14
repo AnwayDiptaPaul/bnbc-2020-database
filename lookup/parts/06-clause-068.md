@@ -1,0 +1,36 @@
+- [10.6.13.4 · Built-up beams](../records/ff/ffd468ae9166ee00be49a830105f540191321cb0e3068e1434a3d55016a49597.json) · PDF 824
+- [10.7 · Design Of Members For Shear](../records/b8/b8dd8c39a58eba3af4847eb7c53353ec342c13dfb67af52ef6cf5766b4b610a6.json) · PDF 825
+- [10.7.1 · General Provisions](../records/d0/d02e798828379ac00e77859d8458b95cde0f66be66973b94b92e8096bb7acb0a.json) · PDF 825
+- [10.7.2 · Members with Unstiffened or Stiffened Webs](../records/3e/3e78d221a795512be99b41de3b4b09df51ec9fa00f752baad5a68fa110d3a990.json) · PDF 825
+- [10.7.2.1 · Nominal shear strength](../records/10/10bba166e20bea55aba332ccb1458e9c8e0e753184a963c175e0006da6d64f75.json) · PDF 825
+- [10.7.2.2 · Transverse stiffeners](../records/26/2635b8a95bb445f109ba271d5aa8d05ce451e7d55ea6e684190c0c1d27a7430d.json) · PDF 827
+- [10.7.3 · Tension Field Action](../records/4f/4f17fa44141c87c36de48de4013074889f24028a03d877f2896a02030f20f4f9.json) · PDF 827
+- [10.7.3.1 · Limits on the use of tension field action](../records/91/91548491aa0d3d20ae12cf347fed413ad2bfcfe9fe9a2aaa0b957fefb3e6c586.json) · PDF 827
+- [10.7.3.2 · Nominal shear strength with tension field action](../records/fd/fda07ab1dfb1c0f27d85d1c49c04537f8166beeba218ee61629f94b4da55e724.json) · PDF 828
+- [10.7.3.3 · Transverse stiffeners](../records/cd/cdafdd16999f203503b5d2fc6bf2ba768b10c3f91cdcf278df8204421bd05e96.json) · PDF 828
+- [10.7.4 · Single Angles](../records/11/1168df31f9cc2fa46c43be0044797abeec99557bd2fa613ced7244556974537c.json) · PDF 829
+- [10.7.5 · Rectangular HSS and Box Members](../records/18/18d1bfd862f6204bf603cbb006beadf3e7dacee7c581a445816832054915f586.json) · PDF 829
+- [10.7.6 · Round HSS](../records/5f/5f4d97820fc246f21c054257a6cec16ab74361cb03d3f784c58aecce646bd3ad.json) · PDF 829
+- [10.7.7 · Weak Axis Shear in Singly and Doubly Symmetric Shapes](../records/e6/e6ffd954891123a6d0472e0b427d58206b68b2ee066ac2fb0a3f64f0f96cdc62.json) · PDF 830
+- [10.7.8 · Beams and Girders with Web Openings](../records/d8/d833d6c8206bce1c0a5123c42efef8a893489693a6c12045d7cb7d4ff4036a6a.json) · PDF 830
+- [10.8 · Design of Members for Combined Forces and Torsion](../records/b5/b5c789a57defd6799563c97ef667db06f594b83f9936c9392568fbdb204a69bf.json) · PDF 830
+- [10.8.1 · Doubly and Singly Symmetric Members Subject to Flexure and Axial Force](../records/74/7403e152cf5ed5bfa7bd72c9e367426d5d64c53e9b0d6fb998df775ce82e2582.json) · PDF 831
+- [10.8.1.1 · Doubly and singly symmetric members in flexure and compression](../records/18/18f77e66b11cdb6df29802cc5e62909163c25ecae9caa8c8e52701d221e436e2.json) · PDF 831
+- [10.8.1.2 · Doubly and singly symmetric members in flexure and tension](../records/17/178193b5987d548e4cf9e6cb44eed5057ca1e7fe449c218bb2b656c61ac3c5ac.json) · PDF 832
+- [10.8.1.3 · Doubly symmetric members in single axis flexure and compression](../records/48/48f2db8dd533637574e8d17c0d2bef35b8689f08caec316060f624ebf007d791.json) · PDF 833
+- [10.8.2 · Unsymmetric and Other Members Subject to Flexure and Axial Force](../records/50/504631ed3c8dae4fdc33f3969459d04f5604cab89b8bb13cc0a7939cd1967e52.json) · PDF 834
+- [10.8.3 · Members under Torsion and Combined Torsion, Flexure, Shear and/or](../records/f3/f3922f9dcaf796fab407c48689e96f7b74c7d885ef1a8015366bf89a8863fa86.json) · PDF 836
+- [10.8.3.1 · Torsional strength of round and rectangular HSS](../records/89/8922ba9a37f435f8a7a55c1807bce7a9073cbb6e9e728b0e93ab1ed83e3e527d.json) · PDF 836
+- [10.8.3.2 · HSS subject to combined torsion, shear, flexure and axial force](../records/d9/d9787f5056553b7a8911c5e7f3867a45e3f07842304e7d1f9f6288779e37861d.json) · PDF 837
+- [10.8.3.3 · Strength of non-HSS members under torsion and combined stress](../records/e1/e1d3c7deca25afcd4e5efbc6a59a68aac7e542a800bac4f62ab4e353245c93cb.json) · PDF 838
+- [10.9 · Evaluation of Existing Structures](../records/b7/b74f6a0b564eb7671cf8adc5564145538d40a55e0baa63a1dc2bdfc6d0e52d38.json) · PDF 839
+- [10.9.1 · General Provisions](../records/b2/b29f43f20d155b5a911614d7a78bc731a43d7135cd95334207ee366235d9df34.json) · PDF 839
+- [10.9.2 · Material Properties](../records/8c/8c8eebc8191820388c024f9aba4870f9d2e21c9496355e199e02cd69a38cfebe.json) · PDF 839
+- [10.9.2.1 · Tensile properties](../records/7f/7f9ec4aa815bdf8471badfae3e05a32fd20460165f9d7cb973e6eb73174791b2.json) · PDF 840
+- [10.9.2.2 · Chemical composition](../records/00/006e5ece3d13283d5b08a034408f16bbc65f00a872cfa14828ec358723782a8b.json) · PDF 840
+- [10.9.2.3 · Base metal notch toughness](../records/73/73d978667b75e731b325848809bacf774c23f390032d29149728b923ef01b0cc.json) · PDF 840
+- [10.9.2.4 · Weld metal](../records/91/91d313c11d778f3ac423701f3c4317662ab879e170db2c95629aa2c7c7caf431.json) · PDF 840
+- [10.9.2.5 · Bolts and rivets](../records/c3/c3eca23f9d26f12c9bf0ccd00ddc05a824951d3cbc4848e4ba427ced9c75941d.json) · PDF 840
+- [10.9.3 · Evaluation by Structural Analysis](../records/12/1249be37626b0cc48484b19e1abd8910b659b9c0f98f5791fe0b605016337a62.json) · PDF 841
+- [10.9.3.1 · Dimensional data](../records/12/12386a638aaa48ed469b4fbc68a734c53e252773d2efc823e3d6712cf5bf5651.json) · PDF 841
+- [10.9.3.2 · Strength evaluation](../records/4d/4d6463492298b80a417fbef63be826aa538ada1929a28bc8136bdd9658b2c8e4.json) · PDF 841

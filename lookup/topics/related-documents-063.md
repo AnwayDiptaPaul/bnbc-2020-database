@@ -1,0 +1,42 @@
+# related-documents
+
+- [Table 3(f) · G1–G2, H1–H2, J1–J2 and K1–K2 industrial, storage, hazardous and miscellaneous road width, FAR and ground coverage › Plot >670 to 804 m² (>10 to 12 katha)](../records/f6/f644441e51ac641c1574d074b65e7f208d9a61df771558ac7ca4d840ce393abb.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:51:table:3(f):source-row:010`
+- [Table 3(f) · G1–G2, H1–H2, J1–J2 and K1–K2 industrial, storage, hazardous and miscellaneous road width, FAR and ground coverage › Plot >804 to 938 m² (>12 to 14 katha)](../records/cf/cf510bc240e8066c2f4bd28f4469e3ca052587907cb9b58878a6a0ced627a56a.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:51:table:3(f):source-row:011`
+- [Table 3(f) · G1–G2, H1–H2, J1–J2 and K1–K2 industrial, storage, hazardous and miscellaneous road width, FAR and ground coverage › Plot >938 to 1072 m² (>14 to 16 katha)](../records/3d/3df447f7e999de924168da30a99efadb4877b347b225cb1a06da8f1fb0afafe2.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:51:table:3(f):source-row:012`
+- [Table 3(f) · G1–G2, H1–H2, J1–J2 and K1–K2 industrial, storage, hazardous and miscellaneous road width, FAR and ground coverage › Plot ≤134 m² (≤2 katha)](../records/8e/8ec47383de86b78e46008e8685c362045beb263e0aef498e72e2dcdcd8dab83d.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:51:table:3(f):source-row:001`
+- [TOD বিশেষ প্রণোদনা · FAR incentives and height](../records/69/6980e3cf658765f4783b29d0a01db30f9a0527aabbc7680d845ee9b478bea037.json) · `dap:2022-2035:v1:pdf:0177:region:000`
+- [Utility relocation and clearances](../records/3b/3bdc92011273ed7c096c9b81701c04ec6561fc7672422a83d84f18f5619c1e85.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:59:topic:utilities`
+- [আইবিএ হোস্টেলের পাশে, গ্রীন রোড, ফার্মগেট · DAP affordable housing site 21](../records/5b/5b18a47a0231d199ce748626405e2e6c179a00888ef40f13315a2d1a29b6ae65.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:21`
+- [আবশ্যিক অনাচ্ছাদিত স্থান](../records/2e/2e7b4a0f53a02192e35a40012ee4c37a3402b0b1210d067c2e0ad7276e914f86.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:45`
+- [ইউ সি ই পি এর পাশে, সিটি কলোনি, মিরপুর সেকশন-১ · DAP affordable housing site 16](../records/46/4605f6bf714ec40aec9c787b5d3bc654e5eb207a0fab2fc7091e13a09ab38cc6.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:16`
+- [ইমারত নির্মাণ কমিটি · Building Construction Committee](../records/cf/cff2ce15dcea9b1b71b686d43f47265ae221e898e917e64513e996a2cc67d14b.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:31`
+- [ইমারত নির্মাণ নিয়মাবলী · Site and building controls](../records/e3/e3a7f6e4a2fdba0be9b5392f67f6182593da02987a964578094636a6cb35cd92.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:44`
+- [ইমারত সেবা সংক্রান্ত নকশা · Building services drawings](../records/3d/3d9a0f8bc0029ec6871ddf9892aafee100ac7a3eb3bbe9ecae28e30764fc0c34.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:22`
+- [ইমারতের উচ্চতা](../records/4c/4cce556c1417043fd6b68ad7575fb2b13ccd7d08df6fc812a7032a2bcd45f74e.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:52`
+- [ইমারতের কাঠামো নকশা · Structural design drawings](../records/66/66c7b70d58c71176bb006013a09d20249a41fb04345daf8c282fb537d2e200b0.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:21`
+- [ইমারতের পরিসরের ন্যূনতম চাহিদা · Minimum building-space dimensions](../records/06/063446dc3da0ca4199525c51654cd6786157b2e8ae2ca205fa52284e672790d0.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:58`
+- [উত্তর খান, ঢাকা উত্তর সিটি কর্পোরেশন (শাহ কবির মাজার রোড এর নিকটে) · DAP affordable housing site 40](../records/56/563967104ae7de632abb80beb1e926905757b6479ef90805dc92c18512856a14.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:40`
+- [উত্তরা তৃতীয় পর্ব · DAP affordable housing site 58](../records/7d/7d8ab47d3bb758d8a9fdad00471f4fade14dd47351463f51888a204149edaf2f.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:58`
+- [এরশাদ নগর, গাজীপুর (ঢাকা-ময়মনসিংহ মহাসড়কের পূর্ব পার্শ্বে) · DAP affordable housing site 38](../records/c9/c9179430f2b58c30514ac7db6a65f8219fb0dd1b026bd11da688c4303a0315b8.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:38`
+- [এলাকাভিত্তিক, প্লটভিত্তিক, ভিত্তি ও সর্বোচ্চ FAR](../records/48/48fb1343e8626a3da7e645ea9cd86f7174f938290368c275b9b1c7751be610cc.json) · `dap:2022-2035:v1:pdf:0129:region:003`
+- [ঐতিহ্য সংরক্ষণ · Conservation and preservation](../records/97/9758ee8ed4e4231bc939be1de8c54cde57ff7668f3e746a3b7bc9bd58980706c.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:61`
+- [ঐতিহ্যবাহী নিদর্শন · Heritage construction overlay](../records/78/784483f15ae06bc6eb5194100dd22cb9e81c2488406453d5f4a4103f2a4e1871.json) · `dap:2022-2035:v1:pdf:0162:region:012`
+- [ক ১ · একক (Single) বাসস্থান · Single dwelling](../records/2c/2cf674adaf913cc8f28f8635616a6bfb7add02df9c53a9cbe18e17ea054bafbb.json) · `dap:2022-2035:v1:appendix:3.1:class:ka-01`
+- [ক ২ · বহুভিত্তিক (Multi) বাসস্থান · Multifamily dwelling](../records/ee/ee925c812c3bede1c4dadb5e79883dc9cde6c8711d8c31948740398702ebb343.json) · `dap:2022-2035:v1:appendix:3.1:class:ka-02`
+- [ক ৩ · কোয়ার্টার · Quarters](../records/c1/c1e42d2cbab27f5e24caef92fa7d0bf33ae6e617d6767dfc5cfe4c3357446e71.json) · `dap:2022-2035:v1:appendix:3.1:class:ka-03`
+- [ক ৪ · হোস্টেল · Hostel](../records/c4/c4b7f45a102d505d1fe3237fa0fc4c60f18d1f865a1bcc76035c5d9a03267efd.json) · `dap:2022-2035:v1:appendix:3.1:class:ka-04`
+- [ক ৫ · আবাসিক কেয়ার হোমস · Residential care home](../records/05/053565a2413fc247a59232157d65c2d376a72e68760e5c6a21fcfd34fa4c3b4c.json) · `dap:2022-2035:v1:appendix:3.1:class:ka-05`
+- [ক ৬ · বিবিধ · Miscellaneous residential](../records/5e/5e36248d0f42774f70f5ef79556e0fcf7e97a59be8845e997202e9fa1c5d5ae1.json) · `dap:2022-2035:v1:appendix:3.1:class:ka-06`
+- [কড়াইল বস্তি, গুলশান, ঢাকা উত্তর সিটি কর্পোরেশন · DAP affordable housing site 42](../records/33/33c94384fe76ce5eb427dbcef5bab357ab7331ff49b847065558bb180fcef69f.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:42`
+- [কমিটি গঠন · Establishment of committees](../records/15/15f4a915a18e668a048e67f69f418695974215a061af4060095cd98ed5809c62.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:30`
+- [কল্যাণপুর নতুন বাজার সংলগ্ন এলাকা, কল্যাণপুর · DAP affordable housing site 19](../records/0b/0b188e2584cafeeea601d54e4c03df8572f92986412c7f132f3f1667131fe882.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:19`
+- [কাঁচপুর, নারায়ণগঞ্জ · DAP affordable housing site 53](../records/fe/fe0c8a1d58ecab473eda5bfc0d195dcecffb0b3d4c87d6f94ae12ad470579173.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:53`
+- [কাজী ফুরি, মিরপুর সেকশন-১ · DAP affordable housing site 17](../records/4f/4f27a755551aa309570f8175cb7fab00aeebbbe506921bd10120823e85e03742.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:17`
+- [কারিগরি ব্যক্তির শ্রেণিবিন্যাস · Authorized technical professionals](../records/6f/6fcd22ce8d7954504860f8a2081e2ea7d70ec7feac4b9ce266d9ed40d8194c74.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:43`
+- [কালশি (বালুঘাট-লালঘাটসেকশন ঢুক কলুঘাট), মিরপুর সেকশন-১১ · DAP affordable housing site 05](../records/8b/8beae8db049d322cd94fd99e16aaaf5c4f3321f87093a0d1845220691e709707.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:05`
+- [কালশি মোড়, মিরপুর সেকশন-১১ · DAP affordable housing site 04](../records/ff/ff62d40d7105d7957f7a8ca7e7bdaeba9a51493a015cd499a4eb932ec75f311c.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:04`
+- [কিনারা সরলীকরণ · Corner clearance](../records/5b/5b725e95b89dd76b43e893cf18c51452c70bd1c50d92a94dcd2c4479597ee64c.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:55`
+- [কোনাবাড়ি বিসিক এলাকা, কাশিমপুর · DAP affordable housing site 24](../records/c0/c0519bf2ee88181e7aa0e6960d2f3700a6a2b60600ee48c4829d50634dc502f6.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:24`
+- [খ ১ · কলেজ · College](../records/f8/f8e1ee011291a11af516524201b81328af18d513239f5acf346f86c26f9e0577.json) · `dap:2022-2035:v1:appendix:3.1:class:kha-01`
+- [খ ২ · বিশ্ববিদ্যালয় · University](../records/11/1168ec49eaa631d2a94b799bf27708fd0df809b70b58f7dca7fe6557e055fe96.json) · `dap:2022-2035:v1:appendix:3.1:class:kha-02`
+- [খ ৩ · মাদ্রাসা · Madrasa](../records/75/75badf6991ee316026055c79a2e0fe5f9581c47933b59cadf09987d3b739a2bd.json) · `dap:2022-2035:v1:appendix:3.1:class:kha-03`

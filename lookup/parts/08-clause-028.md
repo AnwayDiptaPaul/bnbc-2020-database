@@ -1,0 +1,36 @@
+- [4.5.3 · Handrails](../records/f3/f3552828c0bb21d6f7b9d6314cdf9e7c5a0f2b467817cc06ac6f987b5b1adff4.json) · PDF 296
+- [4.5.3.1 · Each balustrade shall be provided with a handrail moving in the same direction](../records/0d/0d94ae0320034cd114845f88d81249613717b6425d2842df80efe9950c38ed7b.json) · PDF 296
+- [4.5.3.2 · Each moving handrail shall extend at normal handrail height not less than 300](../records/ec/ececa3cb002f14a6778a5d10ac113e872eec4a0e34c23d6db739783033c54284.json) · PDF 296
+- [4.5.3.3 · Hand or finger guards shall be provided at the point where the handrails enter](../records/d3/d3059d029c0f8a529d851a007d986bfc77a279d378a0807a718c6595449479d6.json) · PDF 296
+- [4.5.3.4 · The horizontal distance between the centre lines of two handrails shall not](../records/a5/a51439bb2aeb2949405c4a53c5dbf52fbc2aa38c18799d1670dcbebbfa03f49e.json) · PDF 297
+- [4.5.4 · Tread Way](../records/ba/baf6b9ceca5bb1b0bb3f11a19bd2a347342e4a9e87f1675a06abd6847dd4758b.json) · PDF 297
+- [4.5.4.1 · The tread surface of the tread way shall be slotted in a direction parallel to t](../records/c6/c65c52ce50b300285607699dc789d16659085ce4ff6e34ec3783619cab7991a5.json) · PDF 297
+- [4.5.4.2 · The clearance on either side of the tread way between the tread way and the](../records/1f/1fc8d82c8e3e4b9e8e14547ad2837bcd75a78729e8f142c31e8b79a5166367d2.json) · PDF 297
+- [4.5.5 · Landings](../records/fc/fcb8c64a5ed14cc5928ba1d0ca222827561ae7dc09c8a42d7a909b7336f5bb22.json) · PDF 297
+- [4.5.6 · Comb Plates](../records/8f/8f838ffc257c94a9d198c245b4b8ef9203f717f03cd36de4bb96df8d17ab788a.json) · PDF 297
+- [4.5.6.1 · There shall be comb plates at the entrance and exit of each moving walk. The](../records/4b/4b5bf866f0da6cdeaa2ae7a8d4ebc4147c6af145cd418c0a6d13af3f3d2cfe63.json) · PDF 297
+- [4.5.6.2 · An emergency stop switch shall be located near the comb plate or at some](../records/e4/e4105075001fbb7b2beebb59f2563061310e774e655677685db85d2e5a2b1671.json) · PDF 297
+- [4.5.6.3 · Adequate illumination shall be provided at comb plates.](../records/4e/4ea6d2b7a395c67d7912c051e559cf570ce48be33e4e98a7cdba4053177cf625.json) · PDF 297
+- [4.6 · Energy Conservation](../records/92/92ba93dce381d71d7a07e47619944fb943da1d0d791013a855fab3a0568b0877.json) · PDF 297
+- [4.6.1 · General](../records/b8/b8609dfa4fa7e29da1669e6f14bafeba062ef3a7349acf3ebfa2bd0c357fd3ec.json) · PDF 297
+- [4.6.2 · Equipment and Controls](../records/9f/9f36db78eb3bb6b57ed24416823168c1fa072fce7c1932a6c4e572121bd77b9e.json) · PDF 297
+- [4.6.2.1 · Lift](../records/bd/bd9d89c6eb56ac6036180710b2e35add8d857c48c714cd8b9ac42a0cc107c271.json) · PDF 297
+- [4.6.2.2 · Escalator](../records/7e/7e7e4533f156e5b0b861af3aeb24711b1e5738173f724f2ae86de453115d489f.json) · PDF 298
+- [4.7 · Inspection and Certification](../records/1d/1d93f7b749348ce1662c4d262057522c6e8125deba830451ed87ce490cb703c8.json) · PDF 298
+- [4.7.1 · All new lifts, escalators and moving walks, after installation, shall be inspect](../records/70/70cb63ad9bacc9da8185fbc26c9bca7d706fe82a4bab965396b52cfcb4076338.json) · PDF 298
+- [4.7.2 · All electrical lines, control lines and earthings of lift, escalator and moving ](../records/3b/3bd7aa6da7723ae21c1ed8e86b2398c485261a343b7be4d599fa36340f9d2432.json) · PDF 298
+- [4.7.3 · Testing: Tests shall be carried out to determine the operational and safety](../records/33/33edb48ebda64c1d3bc863fe779bcd6c00e1269e84506eab0a3ed9d21593da83.json) · PDF 298
+- [4.7.3.1 · Lift](../records/24/24ef51e16122d8cf906cb89be91d3dc383cc922e440f24e1943813337ec8b941.json) · PDF 298
+- [4.7.3.2 · Escalator and moving walk](../records/69/69addfbf61f52ebc2039456eefc101f4d3bc14e01909cfc1945018b8220eba20.json) · PDF 299
+- [4.7.4 · A lift, escalator or moving walk, in which repair and/or maintenance work has](../records/e2/e23609c31bdd47b71b0dbde3f840b7e73a1f5eb1561ea9eda274b648c82f9abb.json) · PDF 299
+- [4.7.5 · After proper testing, the Authority shall issue certificate regarding suitabilit](../records/6b/6baf30403a47e97760f780842928844c2b8e67c6d084a9582f05f1eb171bc54e.json) · PDF 299
+- [4.7.6 · The lift, escalator or moving walk shall be inspected periodically to ensure](../records/96/96efdd350e52f2aef09ff04602188d4abbcf5857035172e55787399e1fefc1a4.json) · PDF 299
+- [4.7.7 · When an inspection reveals an unsafe condition and the Authority finds that the](../records/80/8072d3354d5f1f7a170e8863ae5282052428cab5c1213012a3d7de8dd2ef02a0.json) · PDF 299
+- [4.8 · Operation and Maintenance](../records/8d/8d8068fb63bfdea930921eb8821da5a85dfe38fcf3f75c4fb1ecef0431d3e102.json) · PDF 299
+- [4.8.1 · The owner shall be responsible for the safe operation and maintenance of each](../records/f9/f9539776f754b420a258e4752092714650f11205037ca6e98cf71f3db719b84b.json) · PDF 299
+- [4.8.2 · The lift, escalator or moving walk shall receive regular cleaning and lubricatio](../records/a2/a260463efa30e37d9e977543734d87594dbb6d4cec25daddc25c4c370ac9a164.json) · PDF 299
+- [4.8.3 · In case of lift, periodic examination of wire ropes, components of landing and](../records/db/db1c274e9470d0a949604a10bb12451d5ec7987451992555af2e82f3a7fd4cc4.json) · PDF 300
+- [4.8.4 · Grooves of drums, sheaves and pulleys of lifts shall also be examined when](../records/a9/a95d1a7afda7a8bda2ac8e0f3f9ce225568d39785e8ad914e10c11846c89c6c0.json) · PDF 300
+- [4.8.5 · In case of escalators and moving walks, periodic examination of balustrades,](../records/f1/f15e9724fd97a1acde466b78ae824285e754cffaacf3696f99eba37b79101ef6.json) · PDF 300
+- [4.8.6 · Sundry Precautions](../records/66/66cf88f62ffdd0b80f2a1839c6e5dd6db7e5f49f303725ae6875b52e7aadc014.json) · PDF 300
+- [4.8.6.1 · Adequate precaution shall be taken to guard against any possibility of a lift](../records/0e/0e034ff79cff6a5d2e25791f00ea7bd11dff93330f4a2cdf976b6dd3abe2e921.json) · PDF 300

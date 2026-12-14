@@ -1,0 +1,42 @@
+# bnbc-part-03
+
+- [Figure 3.F.4 Figure 3.F.4 Minimum dimensions for secondary road](../records/16/16626dfcec907c4852db60af886777c0c2797b4442195100d7881fc633706ac8.json) · `bnbc:2020:p03:figure:3.F.4:at:pdf-0230-line-0002-char-0000`
+- [Figure 3.F.5 Figure 3.F.5 Minimum dimensions for Internal/access/local/residential road](../records/af/afdae173f3dfcfd96b5f2cb044e44086a00211c5de81ab9f23d0c03028315ead.json) · `bnbc:2020:p03:figure:3.F.5:at:pdf-0230-line-0003-char-0000`
+- [Figure 3.F.9 Figure 3.F.9 Carriageway ramp width](../records/ba/ba1e85fb1f5cd80b835c6c2b6534260fdcc4edd2f67186af1db57e7776d33c11.json) · `bnbc:2020:p03:figure:3.F.9:at:pdf-0238-line-0028-char-0000`
+- [Fixed partitions](../records/75/755d39a8e85e7a39afc7b986d48c15b5277965878f35fddb3bb6325a66e39cd2.json) · `bnbc:2020:p03:chapter:3:clause:3.1.10.1`
+- [Flashing and counter flashing](../records/3b/3ba929a0aa19d94a5c2b838891460f85953fa415463a4ac04ebd69e2bfba7f93.json) · `bnbc:2020:p03:chapter:3:clause:3.1.13.2`
+- [Flats or Apartments (A3)](../records/18/181c5d1c55db7e4563f37ec257787d5e9a279bba6f19d2302dcf19fd26dfe428.json) · `bnbc:2020:p03:chapter:2:clause:2.1.5.3`
+- [Floor area calculation shall be divided in to two: (a) All Floor areas at and](../records/84/84f8207c2e68c76c822b5b2ce1478628f0fe3bb8dad482c761167c5f55c9ed5c.json) · `bnbc:2020:p03:chapter:2:clause:2.4.2.3`
+- [Floors of bathrooms, toilets or water closets shall be treated with water](../records/67/67c35281f92e4ad01198dd7770c4d93735b5b5ca4a8011d58713ed46fb34d317.json) · `bnbc:2020:p03:chapter:1:clause:1.14.4.6`
+- [Floors: The floors and spaces containing hazardous materials and in areas](../records/c2/c2d7fe52bddeb21812adb1d2e66834bcd8eb8fe04f98c36900b463a4d4efc112.json) · `bnbc:2020:p03:chapter:2:clause:2.14.3.2`
+- [Floors: The floors and spaces where motor vehicles are stored, repaired or](../records/e0/e0a5721c6f65d3c9adde8969a8eae3a092c5417cb6a338ed5ae3f71779600d3d.json) · `bnbc:2020:p03:chapter:2:clause:2.15.1.1`
+- [For all occupancies, the solar or other renewable energy connection shall power](../records/2d/2d19c08ca462b2a79bd1dbca86c71fb0d5381ccf900f03d407b6b16047e2bc3c.json) · `bnbc:2020:p03:chapter:4:clause:4.5.6.3`
+- [For applying the provisions of Sections 1.9.2.1 to 1.9.2.4, the width of the](../records/26/26fd29b9331b36904f11bb602d3ef34f464ca75d9859b68603daf073d72edd4d.json) · `bnbc:2020:p03:chapter:1:clause:1.9.2.5`
+- [For approved row type or cluster type housing or site and service schemes, the](../records/a4/a4b718c977d62b44843ce60622731e5b6fcff51a0b0a479cff446a5b479fe41f.json) · `bnbc:2020:p03:chapter:1:clause:1.8.6`
+- [For buildings in the vicinity of airports or aerodromes, the height shall be](../records/03/0315188a6c4d34ba837f44829378bb0e178f9cd8f6a3d2740d0ccf8522f85cfc.json) · `bnbc:2020:p03:chapter:1:clause:1.9.2.7`
+- [For buildings more than six storeys or 20 m high, the following arrangements](../records/18/182fb94682f612bd37fbf79371862ba9baf51a0e1efaa4e8900587b58c96853f.json) · `bnbc:2020:p03:chapter:1:clause:1.9.2.6`
+- [For Buildings of Occupancy A5, B, C, E1 and E2, photoelectric sensors shall be](../records/e6/e696048495cc974194416a1ed8957c1038319a3f9ad0f97fb03abdefde1f62f2.json) · `bnbc:2020:p03:chapter:4:clause:4.5.1.3`
+- [For buildings of occupancy B, C, D, E and I, ceiling/wall mounted fans shall be](../records/a0/a0aa30a49124adbe0720d255f113ba31842ef4e8296b82fac4a5027add3bf19e.json) · `bnbc:2020:p03:chapter:4:clause:4.5.4.2`
+- [For car parks a minimum 2/3rd of the lighting shall be controlled by occupancy](../records/41/4182e0e8e5d4c6dd8863d7ac5a6e9b64285814c72226fcfd30ccfc402f6cc091.json) · `bnbc:2020:p03:chapter:4:clause:4.5.3.2`
+- [For mechanically ventilated and cooled buildings of all occupancies, other than](../records/de/de3bc62bcd3784bcdd5fd3b14483b69d076116a46e83d7ca4b66bc8eae068ef7.json) · `bnbc:2020:p03:chapter:4:clause:4.4.1.1`
+- [For naturally ventilated buildings of all occupancies, horizontal sunshades shall](../records/88/889b6d73ab34aad247f1827427909eb1f111a789d5fffdb74aa8e456b186446a.json) · `bnbc:2020:p03:chapter:4:clause:4.4.3.1`
+- [For naturally ventilated buildings of occupancy A, ceiling/wall mounted fans](../records/ea/ea7b99c783103e97a076d8f481ae3a27476fb842d22d67442d3c11fa0e7bc056.json) · `bnbc:2020:p03:chapter:4:clause:4.5.4.1`
+- [For naturally ventilated buildings, window size shall be based on Sec 4.4.2.](../records/f8/f889f31e5a7a434370a13067add4cb076fb4424e85f9b47db67fbcf5515f313b.json) · `bnbc:2020:p03:chapter:4:clause:4.4.1.4`
+- [For one or two storied buildings with flat or pitched roof, rain water may be](../records/1c/1c77f48e0512b5480e236fb4d22bbc4a0caa820628c28139a4c89244c9715963.json) · `bnbc:2020:p03:chapter:1:clause:1.14.13.3`
+- [For other buildings, gutters or parapets shall be provided to direct the water](../records/8a/8ad86f9ac29da417633c895b65915c317edab31519fe71057195fce7ebc72c6f.json) · `bnbc:2020:p03:chapter:1:clause:1.14.13.4`
+- [For plots having front road width not less than 23 m in an approved residential](../records/c2/c29d83dc746664d497dc0d4a2f2a01fd807a51ab7f2408564a5571a95e27f291.json) · `bnbc:2020:p03:chapter:1:clause:1.9.2.2`
+- [For road width above 8.8 m, the building form shall be contained within the](../records/22/22a506188296ddf2ee5d75662f04b3ef48acdd8ffc205e79b4ac2639da1a4ede.json) · `bnbc:2020:p03:chapter:1:clause:1.9.2.9`
+- [For semi-detached buildings approved by the city or development authority,](../records/ca/ca20f02f49577a1ca8609deb9b283d410b69aef1b1cf0ac70a9187d7e9bb20d0.json) · `bnbc:2020:p03:chapter:1:clause:1.8.9.3`
+- [For sites above ten (10) acres, an irrigation plan with construction details shall](../records/e6/e6b4a40361c3b439a44ca94fc9856135d2f2d81a276b3775d6f3aebcde77a4f5.json) · `bnbc:2020:p03:chapter:4:clause:4.3.4.1`
+- [For sustainable development, building may have rain water harvesting](../records/bf/bfa82da751fd3511e78d48e237c894a19ea6f13d836662921e84f6bc97b8a900.json) · `bnbc:2020:p03:chapter:1:clause:1.14.13.6`
+- [For the purpose of calculating FAR, the area of any floor including basement,](../records/af/afd48e8413b2f7e5a39640c74016b4b0733081442c5284c49aa74005b5c80bc1.json) · `bnbc:2020:p03:chapter:1:clause:1.9.3.3`
+- [For the purpose of Sec 1.8.2, Sec 1.8.3 and Sec 1.8.4, the total open area shall](../records/26/26aae9e575c82e44a4004d869c1bf5d38117a58fa2e6a6e43c18f8f1bc816053.json) · `bnbc:2020:p03:chapter:1:clause:1.8.5`
+- [For these sites a retention pond of ≥ 3% of site area shall be provided. This shall](../records/15/157d0c463250b021a7c087b8578b37ee06254edf7c55f15779e6e9a55a0ddfd6.json) · `bnbc:2020:p03:chapter:4:clause:4.3.4.2`
+- [For Type I-C construction, the maximum permissible height of the building](../records/61/613ae3cc3f6730d6c81353c31a73c3a11cbc245865282d4e2b2a30c74e298f95.json) · `bnbc:2020:p03:chapter:1:clause:1.9.2.3`
+- [For Type I-D and I-E of Group I construction and all types of Group II](../records/b1/b113b018e2a5e2d5cb68abe81f6fda7c06bb6a6eea0905cafe242bfb90ef250d.json) · `bnbc:2020:p03:chapter:1:clause:1.9.2.4`
+- [Forms of Occupancy Separations](../records/3b/3b21db221162fc5b96fe7a0078afa068b3062808e8ccb3207fc7417c71ea4a92.json) · `bnbc:2020:p03:chapter:2:clause:2.3.2`
+- [Front Open Space for All Buildings](../records/af/afaf8dc5a2a47bd3148ce47f3c5aa29cb0bd53ae651cbc852a2ab5b299f899c0.json) · `bnbc:2020:p03:chapter:1:clause:1.8.8`
+- [General](../records/b2/b2fce09cf7f891ffa8fa821252597eca66696646c633cc40675803fc7b4469b6.json) · `bnbc:2020:p03:appendix:B:clause:B.1`
+- [General](../records/30/3064b35b61f24fe9bc12684c293571eabe1173f178570680765c1eaaaa549c0e.json) · `bnbc:2020:p03:appendix:C:clause:C.1`
+- [General](../records/a8/a89108322a10f3986946847a0ffe1ebcbef8057a23fb1d6a4b43ad86d4443f53.json) · `bnbc:2020:p03:appendix:D:clause:D.10.1`
+- [General](../records/4b/4bddc4533f4fe838d077c8dd3390ee8c42c76b6f2a824dc69fb357e193905c6f.json) · `bnbc:2020:p03:appendix:D:clause:D.12.1`

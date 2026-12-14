@@ -1,0 +1,1 @@
+- [Effective Span](../../../records/5c/5cce71e538f6df14b7d8faf044d38e9ef7d40976ee1cfd6826ab837784df4a34.json) · PDF 1310

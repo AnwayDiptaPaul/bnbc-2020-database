@@ -1,0 +1,36 @@
+- [J.8.4.8 · Where shear force exceeds shear strength , shear reinforcement shall be](../records/e4/e4048cc2dd706539768ce906755f1769044b83f9a08ade7268fc629a37a24704.json) · PDF 1253
+- [J.8.4.9 · Area of shear reinforcement shall not be less than 0.0015 , and s shall](../records/9c/9ce9e43ad9ace08fdf709903b352ff292b5d3d0d07a6dc2bd6aea202a00b3d76.json) · PDF 1253
+- [J.8.4.10 · The area of horizontal shear reinforcement shall not be less than 0.0025](../records/33/33e2b43dbf2e9fb4f4a9694083a4835a6ee5779772221c8a37f361a5acd3b175.json) · PDF 1253
+- [J.8.4.11 · Shear reinforcement required at the critical section defined in Sec J.8.4.5 shal](../records/62/628ab760e60c10246760cd23886eaed14777ea65dc001b53c0878bbe2b4ee9ad.json) · PDF 1253
+- [J.9 · Reinforced Concrete Walls](../records/13/134ff61f9cf323694264f94aa6183ca908604ec3f3841861b93cf66783fd6feb.json) · PDF 1254
+- [J.9.1 · General requirements for and analysis of reinforced concrete walls for design by](../records/29/29a90c29773218b87fe3f79c6a3ee0627f11ec09015a8ac39e9cbc1bda6452f1.json) · PDF 1254
+- [J.9.2 · Walls shall be designed in accordance with Sec 6.6 with flexural and axial load](../records/dd/dd95158fecba53dedcadca92570675df4f5a718669eb770bdaf1eed92c858d19.json) · PDF 1254
+- [J.9.3 · In computing the effect of slenderness, the quantity shall be taken as 2.5P](../records/11/11957e48ce8baefe76f45abf4c284b2a97eee0fd7bef08a06ed0a063a46aaf9c.json) · PDF 1254
+- [J.9.4 · Design of walls for shear shall be in accordance with the provisions of Sec 6.4.](../records/12/128d628281174e9a77c8fda48bf9e732fc8bc0710d984b0226042180894c97dc.json) · PDF 1254
+- [J.9.4.1 · Shear strengths provided by concrete and the limiting maximum strengths for](../records/2a/2aa4f83f4ca5e2f7b3ab68d79232ff86b25020b26cf7630c18cbde8748f03bce.json) · PDF 1254
+- [J.9.4.2 · In Sec 6.4.8.6, shall be replaced by 2 times the design axial load for tension](../records/7b/7be6dc611c680ec8a7ab57a93c986038b54a750c5f51ed3fdcecd0654d976e8c.json) · PDF 1254
+- [J.9.4.3 · The terms and shall be replaced by their working load values and](../records/c4/c4513855c6a19ef39192d2cb94bd65a3612cdea583e579f886250f03ae4e0408.json) · PDF 1254
+- [J.10 · Footings](../records/35/358e99229a4b83a70ccdf79323fafca2b960b4b6b547c61cfc0f12afe9527beb.json) · PDF 1254
+- [J.10.1 · General requirements for the design of footings by the working stress design](../records/28/28ba00662a22f0535f57568d36a101aa264f538e9f7c46172c11a580cf1adfd0.json) · PDF 1254
+- [J.10.2 · In using the provisions of Sec 6.4.10 and 6.8, the word factored shall be read a](../records/e4/e4ccd177c4cd4f2fe8c230fe9674d13ccc62e2bbfa2b57f09a0adbb8de994738.json) · PDF 1254
+- [J.10.3 · Footings (combined or isolated), mats or pile caps shall be designed to resist t](../records/1a/1a8adf6da03683a39e2ce32dd6f880c6a521599cba543594dc0017db3a06b524.json) · PDF 1254
+- [J.10.4 · For flexural design of footings, the provisions of Sec 6.8.4 shall be applicable](../records/ee/ee3a4c188101bf3b9002bb6c5c7e61df59a6d5427c4d9922e59b7cae86c53377.json) · PDF 1254
+- [J.10.5 · Development of reinforcement shall be provided in accordance with Sec 6.8.6.](../records/9e/9e19d6f3d8503adcc2afdffb9889aabee782cc4382fb65392decac61f363d129.json) · PDF 1255
+- [J.10.6 · The requirements of Sec 6.8.8 for transfer of force at base shall be applicable](../records/9e/9eaef8e52242669441bbbe95ac92578e25d4d58064d22af01e1ba4089128b456.json) · PDF 1255
+- [J.10.6.1 · The limiting bearing stress in Sec 6.8.8.1.1 and 6.3.14.1 shall be instead](../records/ad/ad39db64a6403d4017a5a228ddd63633bc5babafb3bdbe9dba85d47df7b9c335.json) · PDF 1255
+- [J.10.6.2 · When supporting surface is wider on all sides than the loaded area, the limiting](../records/e0/e06b18fdeed2ebd3d6c8cca0c5eae6bbe24b33737bef02e104a9607e618cc212.json) · PDF 1255
+- [J.10.7 · The provisions of Sec 6.8.9 for sloped or stepped footings and Sec 6.8.10 for](../records/44/441d38c4b75e05788ee3af723567f61140f10a3244b8bfaa4e352eb68dd20b7c.json) · PDF 1255
+- [J.10.8 · Shear in Footings](../records/d0/d0555ac72560207d80fcf337f865fc73ca4f904666489852f498ddd0d0b0dcd6.json) · PDF 1255
+- [J.10.8.1 · Shear capacity of footings in the vicinity of concentrated loads or reactions is](../records/8d/8d9d331d90f54b9c67d6c2f0db7319c1c0748e9442a616963789b57200166b03.json) · PDF 1255
+- [J.10.8.2 · Design shear stress v shall be computed by](../records/a2/a28404fe89c10c4cbf3c1b264c4e9a18adc279e9667ca3f5a76f3563c8cfee0c.json) · PDF 1255
+- [J.10.8.3 · Design shear stress shall not exceed given by Eq. 6.J.40 unless shear](../records/fb/fb0301b6e7110309eec8f7c37c1dd70ca55849777907f12a404787ea9187e287.json) · PDF 1255
+- [J.10.8.4 · If shear reinforcement consisting of bars or wires is provided in the footings,](../records/06/06a09dca45e703cc468c1d61701726b2c8dc2ecb57c061737d7fb7c924cd867f.json) · PDF 1255
+- [J.10.9 · Pile Caps](../records/e8/e8dd027653bbc73512d6b5316f8b3882708535f79bd29309b738a05c50245f70.json) · PDF 1256
+- [J.10.9.1 · Pile caps shall be designed either by bending theory or by truss analogy.](../records/47/47eb07c3a680fd9c52d6e3aee70efda3bf9cc9d3e2246deef1ff7bfbec547901.json) · PDF 1256
+- [J.10.9.2 · Truss analogy method](../records/64/648a934dbf42baa3ac6b21f16a1c81619ef2d97e39565f03cecf570c5b9e30ec.json) · PDF 1256
+- [J.10.9.3 · Beam shear in pile cap shall be checked at critical sections extending across](../records/7b/7bca8afb45cadc7d8d778c8b136f935edd0db0706abf22258a3a104cbba5d02b.json) · PDF 1256
+- [J.10.9.4 · Punching Shear: A check shall be made to ensure that the shear stress](../records/01/0146a98b3b7320dd4289382a192ed2507b02e13d8dd5dfb38c775c731098122a.json) · PDF 1256
+- [J.10.9.5 · Anchorage: The tension reinforcement shall be provided with full anchorage](../records/87/873fedf1d94f61f4f60a697e504983be4cf9725b286ce8bcd1d5010b0e0eb45f.json) · PDF 1256
+- [J.11 · Stairs](../records/96/96ecde6661ca523ab0cc424663643e934e274de174febd5906d407e8705f7147.json) · PDF 1257
+- [J.12 · Shells and Folded Plates](../records/76/76fb3d6c621b7b3da159a36d9a345d5cf5843de091253c886337973411fa6d78.json) · PDF 1257
+- [J.13 · Precast and Composite Construction](../records/69/6919a35c00389a291620d2ff209746d47abd36e8ec42f691acf935a88b029bf6.json) · PDF 1257

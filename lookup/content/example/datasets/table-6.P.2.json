@@ -1,0 +1,25 @@
+{
+  "label": "Table 6.P.2",
+  "pdf_page": 1323,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/27/p1323.webp",
+  "columns": [
+    "system",
+    "Cr",
+    "x"
+  ],
+  "rows": [
+    [
+      "buckling-restrained braced frames",
+      0.03,
+      0.75
+    ],
+    [
+      "special plate shear walls",
+      0.02,
+      0.75
+    ]
+  ],
+  "reconciled_grid": "layout/27/p1323-grid-02.json",
+  "verification": "Matched the 2×2 values and the distinct period coefficient for each system."
+}

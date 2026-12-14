@@ -1,0 +1,293 @@
+{
+  "bbox": [
+    416.76334,
+    418.94279,
+    450.13863,
+    429.46179
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 27,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.75:at:pdf-0207-line-0027",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.75",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.75",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 207,
+  "raw_line_sha256": "24db036f8e5437e7b40cab18ed00b3fa301081cdbabfd2dc8d98202d3d0761c8",
+  "raw_page": "raw/part-06/page-0207.json",
+  "raw_page_sha256": "9463a32ed194b41b1e5fd87fa16f5509a8443f6a0c66ad87074ef3c48e874378",
+  "raw_text": "(6.2.75)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        416.76287,
+        318.86279,
+        450.13861,
+        329.38179
+      ],
+      "line": 20,
+      "text": "(6.2.74)"
+    },
+    {
+      "bbox": [
+        198.00031,
+        326.86676,
+        204.11347,
+        337.42676
+      ],
+      "line": 21,
+      "text": "(cid:11)"
+    },
+    {
+      "bbox": [
+        204.12066,
+        333.16052,
+        255.81585,
+        343.72052
+      ],
+      "line": 22,
+      "text": "(cid:26) 50.65-\\"
+    },
+    {
+      "bbox": [
+        125.99775,
+        350.90279,
+        398.89196,
+        361.42179
+      ],
+      "line": 23,
+      "text": "2.6.3.4.1 Breaking wave loads on vertical pilings and columns"
+    },
+    {
+      "bbox": [
+        125.99875,
+        370.94279,
+        485.85144,
+        381.46179
+      ],
+      "line": 24,
+      "text": "The net force resulting from a breaking wave acting on a rigid vertical pile or column"
+    },
+    {
+      "bbox": [
+        125.99884,
+        384.86279,
+        485.99991,
+        395.38179
+      ],
+      "line": 25,
+      "text": "shall be assumed to act at the still water elevation and shall be calculated by the"
+    },
+    {
+      "bbox": [
+        125.99884,
+        398.90279,
+        169.71749,
+        409.42179
+      ],
+      "line": 26,
+      "text": "following:"
+    },
+    {
+      "bbox": [
+        416.76334,
+        418.94279,
+        450.13863,
+        429.46179
+      ],
+      "line": 27,
+      "text": "(6.2.75)"
+    },
+    {
+      "bbox": [
+        203.27973,
+        427.44452,
+        279.64959,
+        437.09876
+      ],
+      "line": 28,
+      "text": "3 3 4(cid:15)"
+    },
+    {
+      "bbox": [
+        197.99978,
+        433.24052,
+        274.90927,
+        443.80052
+      ],
+      "line": 29,
+      "text": "& 50.5ð>(cid:30) #-"
+    },
+    {
+      "bbox": [
+        125.99699,
+        438.86269,
+        156.70172,
+        449.38169
+      ],
+      "line": 30,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        157.91927,
+        459.02269,
+        264.82375,
+        469.54169
+      ],
+      "line": 31,
+      "text": "= net wave force, in kN."
+    },
+    {
+      "bbox": [
+        149.27967,
+        469.25866,
+        154.68234,
+        476.81866
+      ],
+      "line": 32,
+      "text": "3"
+    },
+    {
+      "bbox": [
+        143.99972,
+        473.32042,
+        486.094,
+        487.42169
+      ],
+      "line": 33,
+      "text": "& = unit weight of water, in kN/m3 = 9.80 kN/m3 for fresh water and 10.05"
+    },
+    {
+      "bbox": [
+        143.99972,
+        490.41811,
+        254.98963,
+        501.76042
+      ],
+      "line": 34,
+      "text": "ð> kN/m3 or salt water."
+    },
+    {
+      "bbox": [
+        157.91946,
+        508.94269,
+        486.11616,
+        519.46168
+      ],
+      "line": 35,
+      "text": "= coefficient of drag for breaking waves, = 1.75 for round piles or columns,"
+    },
+    {
+      "bbox": [
+        149.75999,
+        519.17866,
+        155.16267,
+        526.73866
+      ],
+      "line": 36,
+      "text": "3"
+    },
+    {
+      "bbox": [
+        143.99995,
+        522.98269,
+        335.63667,
+        533.80042
+      ],
+      "line": 37,
+      "text": "(cid:30) and = 2.25 for square piles or columns."
+    },
+    {
+      "bbox": [
+        154.19499,
+        540.86269,
+        485.98829,
+        551.38169
+      ],
+      "line": 38,
+      "text": "= pile or column diameter, in meter for circular sections, or for a square pile"
+    },
+    {
+      "bbox": [
+        144.0004,
+        555.02269,
+        430.66811,
+        565.72042
+      ],
+      "line": 39,
+      "text": "# or column, 1.4 times the width of the pile or column in meter."
+    },
+    {
+      "bbox": [
+        158.76027,
+        573.02269,
+        304.30468,
+        583.54169
+      ],
+      "line": 40,
+      "text": "= breaking wave height, in meter."
+    },
+    {
+      "bbox": [
+        151.07984,
+        583.25866,
+        155.59968,
+        590.81866
+      ],
+      "line": 41,
+      "text": "4"
+    },
+    {
+      "bbox": [
+        144.00032,
+        587.32042,
+        151.67339,
+        597.88042
+      ],
+      "line": 42,
+      "text": "-"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0207-l0027-52be7d1465ca.png",
+    "pdf_page": 207,
+    "pixel_bbox": [
+      367,
+      1184,
+      1506,
+      1337
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "2bea2c62df1714030c31884b1039d72c3adfefc21dd20ccdf99ca4e7cfa50b6d",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    394.94279,
+    501.84,
+    445.46179
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.6.3.4.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

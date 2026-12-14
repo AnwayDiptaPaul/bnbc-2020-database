@@ -1,0 +1,36 @@
+- [1.7.6(d) · Use of Road and Footpath (d)](../records/23/23a172ba92cb19eddd027004581e53abcbd3dfe696447338de19cec3896e8f8f.json) · PDF 17
+- [1.7.6(e) · Use of Road and Footpath (e)](../records/67/675a0b3ee5b9d75b05cfc22463cfed551bb9f9e840cf4b787255e69c2bc9b7c5.json) · PDF 17
+- [1.7.6(f) · Use of Road and Footpath (f)](../records/c9/c9abf3e22f9a96f8086f835200875c5402b4bf9027734dff7fd51b693c644896.json) · PDF 17
+- [1.7.6(g) · Use of Road and Footpath (g)](../records/da/da66018dbb10b8c4fe71068e73888af673e92451342efb9224349bfe5b7a56c5.json) · PDF 17
+- [1.7.7 · Protective Devices](../records/1d/1d61eb56386451d7276b1a1b967a8f6a4095d510837499831955fd1ef0cac10a.json) · PDF 18
+- [1.7.8 · Notices and Signs](../records/a9/a937e838cc6085c9917f52bc2fc9df3cb14da4537589d8526fb54ed070dc92c0.json) · PDF 18
+- [1.7.9 · Watchman and Auditory Signal](../records/24/240ca76aef9fedf71ddd1a3a04def05f72bf84f05db62e85e7444c3cd3e226c7.json) · PDF 18
+- [1.7.10 · Safe Load](../records/c4/c433710a02f6a5fddb56be053a83453c73a589d20912b57aa346499a868da5d8.json) · PDF 18
+- [1.8 · Environmental Protection](../records/8d/8d0f93d5ac24dc1ade3f1af1cb5b6858c7c91fbf75e5c270f7b8c4f0a4ab7a38.json) · PDF 19
+- [1.8(a) · Environmental Protection (a)](../records/27/27d376bd32c5a2e8d18711d7da7ce1dd01ea09376e88aa9daff0a7cf84a853ec.json) · PDF 19
+- [1.8(b) · Environmental Protection (b)](../records/44/44f472a66fba43f9a9796ec45a3fe5ff1b8ea96b9163e34821fa5b6aa4f5134c.json) · PDF 19
+- [1.8(c) · Environmental Protection (c)](../records/ef/ef2d8a11203578de17612977194dd3c93e755b7259bcd01d95e02a88ad806946.json) · PDF 19
+- [1.8(d) · Environmental Protection (d)](../records/a0/a0be71b179c423e0934d3c580a70d065c8f24bfb8290544e39d6a80375faa41c.json) · PDF 19
+- [1.8.1 · Protection of Existing Drainage Systems and Utilities](../records/38/3865345152355c1c300f4d9d71b56639908aff9ab03fe20b7ee77b46360a26f3.json) · PDF 19
+- [1.8.2 · Protection of Soil, Aquifers, and Water Channels against Pollution](../records/33/33db4dd7df96175c49a51ffeffbfbcaf436917354aeba24b70ae436f745ac6fd.json) · PDF 19
+- [1.8.2(a) · Protection of Soil, Aquifers, and Water Channels against Pollution (a)](../records/ca/caff648dbdfbe37d46d24be73756b730f1c8e1c0ad9dfa734226e3fd3dbda826.json) · PDF 19
+- [1.8.2(b) · Protection of Soil, Aquifers, and Water Channels against Pollution (b)](../records/cd/cd953135f39e454e126764b13b3570adec524d58d07fddff9258935e10e4146c.json) · PDF 19
+- [1.8.2(c) · Protection of Soil, Aquifers, and Water Channels against Pollution (c)](../records/7c/7c58f5917f997e32ead2576965c84e9b9152fd8a79f5a6b57b2d9490c921d941.json) · PDF 19
+- [1.8.2(d) · Protection of Soil, Aquifers, and Water Channels against Pollution (d)](../records/d6/d6fd5b18096fefd0840e5681828211fc03efc9be9d07152445230e2f5eb157c7.json) · PDF 19
+- [1.8.2(e) · Protection of Soil, Aquifers, and Water Channels against Pollution (e)](../records/c0/c0283ffba36f886ca7e40cc97790889bec3b08d5471eaa6f4d39cfc4234cf159.json) · PDF 19
+- [1.8.3 · Protection of Air Quality from Obnoxious Emissions](../records/08/081d1b2a8eefcb0e8427900aa1acf5f5aa998c39db30291f78f2342862cb3691.json) · PDF 20
+- [1.8.4 · Protection from Sound Pollution](../records/f2/f2222f6e7555a8de7a16f976edac732da83cb3235264df5697491ead543551a7.json) · PDF 20
+- [1.8.4(a) · Protection from Sound Pollution (a)](../records/97/97f1ea365a5c670bc055c82822a7b954fb6b068a9d7d52dacee622e7adda476e.json) · PDF 20
+- [1.8.4(b) · Protection from Sound Pollution (b)](../records/30/308e9eeaf26a89e456f5c783ca15791599c1155e47833730c7888bd00e5a0caa.json) · PDF 20
+- [1.8.5 · Site Reinstatement](../records/1a/1a638ca851cd13f5d1e3b9505accb54e913fb1e4d930b2214f85afc1dc94c751.json) · PDF 21
+- [2.1 · General Practices](../records/5b/5b74f005b0d42a397ae59b37cd19d04d7e43047b75b1cc66f5aeb838fb991431.json) · PDF 22
+- [2.1.1 · General Requirements and Restrictions on Storage and Handling](../records/70/70dc77cd7e3fe5635c50f0ea98664b6b8c6381dcaf83e443cad4bdc9573c26ed.json) · PDF 22
+- [2.1.2 · Manual Handling](../records/13/13bb5e4416c8fb4bb35bbb47b612d2da12d2a9fe6ada9b502ca6a64ec8c6cc0d.json) · PDF 22
+- [2.1.3 · Protection against Fire](../records/6c/6c8046848f917c9dc5d3775a953de25c5eaa99fda2cb64bbcc4b3a160cbb7035.json) · PDF 23
+- [2.1.4 · Housekeeping](../records/8d/8d45200d3d8e34916f8f1ec5dc0aa2407b4eb28d24de5ffc743aa87c9cb197f8.json) · PDF 23
+- [2.2 · Storage Requirement by Classification of Materials](../records/59/5951c12f8091b62d6841bfb974a2d48f30fecb26cbc95179c7bf9b8dcd8dfe89.json) · PDF 23
+- [2.2(a) · Storage Requirement by Classification of Materials a)](../records/f4/f469814f70d146edc251657a0df6dfc8e6be6e2be81587c13f07accca30d003a.json) · PDF 23
+- [2.2(b) · Storage Requirement by Classification of Materials b)](../records/f9/f9e57917cf9dd4860283cb3fe15da76e047b06485c4f5fc1876a4eb824974d88.json) · PDF 23
+- [2.2(c) · Storage Requirement by Classification of Materials c)](../records/28/28386a4974f529011a5b8a9ab4f2db1ffd70956c9a5b62112538efb98ccede48.json) · PDF 23
+- [2.2(d) · Storage Requirement by Classification of Materials d)](../records/06/063521f73a47201762b07ba05bded6367059cd6ac254033a06c360dc1a319938.json) · PDF 23
+- [2.2(e) · Storage Requirement by Classification of Materials e)](../records/f8/f89aa6a7b2240ec65a46b2ff826aeb671877353b5fedc10b3df74a940d90e082.json) · PDF 23

@@ -1,0 +1,2259 @@
+{
+  "clean_text": "3150 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nTopographic Multipliers for Exposure B\nH/Lh K1 Multiplier x/Lh K2 Multiplier z/Lh K3 Multiplier\n2-D 2-D 3-D 2- D All 2-D 2-D 3-D\nRidge Escarp. Axisym. Escarp. Other Ridge Escarp. Axisym.\nHill Cases Hill\n0.20 0.29 0.17 0.21 0.00 1.0 0 1.00 0.00 1.00 1.00 1.00\n0.25 0.36 0.21 0.26 0.50 0.8 8 0.67 0.10 0.74 0.78 0.67\n0.30 0.43 0.26 0.32 1.00 0.7 5 0.33 0.20 0.55 0.61 0.45\n0.35 0.51 0.30 0.37 1.50 0.6 3 0.00 0.30 0.41 0.47 0.30\n0.40 0.58 0.34 0.42 2.00 0.50 0.00 0.40 0.30 0.37 0.20\n0.45 0.65 0.38 0.47 2.50 0.38 0.00 0.50 0.22 0.29 0.14\n0.50 0.72 0.43 0.53 3.00 0.25 0.00 0.60 0.17 0.22 0.09\n3.50 0.13 0.00 0.70 0.12 0.17 0.06\n4.00 0.00 0.00 0.80 0.09 0.14 0.04\n0.90 0.07 0.11 0.03\n1.00 0.05 0.08 0.02\n1.50 0.01 0.02 0.00\n2.00 0.00 0.00 0.00\nNotes:\n1. For values of H/Lh, x/Lh and z/Lh other than t hose shown, linear interpolation is permitted.\n2. For H/Lh > 0.5, assume H/Lh = 0.5 for evaluating K1 and substitute 2H for Lh for evaluating K2 and\nK3.\n3. Multipliers are based on the assumption tha t wind approaches the hill or escarpment along the\ndirection of maximum slope.\n4. Notation:\nH: Height of hill or escarpment relative to th e upwind terrain, in meters.\nLh: Distance upwind of crest to where the d ifference in ground elevation is half the height of hill\nor escarpment, in meters.\nK1: Factor to account for shape of topographic feature and maximum speed-up effect.\nK2: Factor to account for reduction in speed -up with distance upwind or downwind of crest.\nK3: Factor to account for reduction in speed -up with height above local terrain.\nx: Distance (upwind or downwind) from the crest to the building site, in meters.\nz: Height above local ground level, in meters.\nW: Horizontal attenuation factor.\nγ: Height attenuation factor\nEquation: (cid:15) |(cid:27)|\n0 Ò /\" ë/ 5 /BÁ (1+01 0(cid:15) 02 ) K; 1 determined from Table below; 0(cid:15)5¸1− êBÁ ¹ ; 025\nP\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25666,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25666,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "3150evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "3150 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        232.92015,
+        214.8152,
+        388.31684,
+        223.8152
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            232.92015,
+            214.8152,
+            388.31684,
+            223.8152
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.0,
+          "text": "TopographicMultipliersforExposureB"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.0
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Topographic Multipliers for Exposure B"
+    },
+    {
+      "bbox": [
+        144.9559,
+        227.5688,
+        448.64363,
+        235.6088
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.9559,
+            227.5688,
+            158.38232,
+            235.6088
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 8.04,
+          "text": "H/L"
+        },
+        {
+          "bbox": [
+            158.3999,
+            230.4038,
+            161.19654,
+            235.4438
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 5.04,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            193.44065,
+            227.5688,
+            198.79314,
+            235.6088
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 8.04,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            198.8399,
+            230.4038,
+            201.35486,
+            235.4438
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 5.04,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            203.39991,
+            227.5688,
+            238.52371,
+            235.6088
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 8.04,
+          "text": "Multiplier"
+        },
+        {
+          "bbox": [
+            270.11801,
+            227.5688,
+            281.38128,
+            235.6088
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 8.04,
+          "text": "x/L"
+        },
+        {
+          "bbox": [
+            281.3999,
+            230.4038,
+            284.19654,
+            235.4438
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 5.04,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            298.80022,
+            227.5688,
+            304.15271,
+            235.6088
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 8.04,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            304.1999,
+            230.4038,
+            306.71486,
+            235.4438
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 5.04,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            308.75991,
+            227.5688,
+            343.88382,
+            235.6088
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 8.04,
+          "text": "Multiplier"
+        },
+        {
+          "bbox": [
+            359.03731,
+            227.5688,
+            369.34209,
+            235.6088
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 8.04,
+          "text": "z/L"
+        },
+        {
+          "bbox": [
+            369.3599,
+            230.4038,
+            372.15654,
+            235.4438
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 5.04,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            404.40065,
+            227.5688,
+            409.75314,
+            235.6088
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 8.04,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            409.7998,
+            230.4038,
+            412.31476,
+            235.4438
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 5.04,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            413.6398,
+            227.5688,
+            448.64363,
+            235.6088
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 8.04,
+          "text": "Multiplier"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 5.04
+        },
+        {
+          "characters": 12,
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 8.04
+        },
+        {
+          "characters": 30,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 8.04
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "H/Lh K1 Multiplier x/Lh K2 Multiplier z/Lh K3 Multiplier"
+    },
+    {
+      "bbox": [
+        175.6799,
+        239.4488,
+        462.87378,
+        247.4888
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            175.6799,
+            239.4488,
+            462.87378,
+            247.4888
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 8.04,
+          "text": "2-D2-D3-D2-DAll2-D2-D3-D"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 8.04
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "2-D 2-D 3-D 2- D All 2-D 2-D 3-D"
+    },
+    {
+      "bbox": [
+        171.84021,
+        247.4888,
+        470.4876,
+        256.4888
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            171.84021,
+            247.4888,
+            470.4876,
+            256.4888
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 8.04,
+          "text": "RidgeEscarp.Axisym.Escarp.OtherRidgeEscarp.Axisym."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 50,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 8.04
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "Ridge Escarp. Axisym. Escarp. Other Ridge Escarp. Axisym."
+    },
+    {
+      "bbox": [
+        240.1199,
+        257.4488,
+        463.1541,
+        265.4888
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            240.1199,
+            257.4488,
+            463.1541,
+            265.4888
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 8.04,
+          "text": "HillCasesHill"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 8.04
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "Hill Cases Hill"
+    },
+    {
+      "bbox": [
+        145.0799,
+        269.2952,
+        464.4611,
+        278.2952
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            145.0799,
+            269.2952,
+            464.4611,
+            278.2952
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "0.200.290.170.210.001.001.000.001.001.001.00"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "0.20 0.29 0.17 0.21 0.00 1.0 0 1.00 0.00 1.00 1.00 1.00"
+    },
+    {
+      "bbox": [
+        145.0799,
+        281.7752,
+        464.45952,
+        290.7752
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            145.0799,
+            281.7752,
+            464.45952,
+            290.7752
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "0.250.360.210.260.500.880.670.100.740.780.67"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "0.25 0.36 0.21 0.26 0.50 0.8 8 0.67 0.10 0.74 0.78 0.67"
+    },
+    {
+      "bbox": [
+        145.0799,
+        294.3752,
+        464.46093,
+        303.3752
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            145.0799,
+            294.3752,
+            464.46093,
+            303.3752
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "0.300.430.260.321.000.750.330.200.550.610.45"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "0.30 0.43 0.26 0.32 1.00 0.7 5 0.33 0.20 0.55 0.61 0.45"
+    },
+    {
+      "bbox": [
+        145.0799,
+        306.8552,
+        464.46052,
+        315.8552
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            145.0799,
+            306.8552,
+            464.46052,
+            315.8552
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "0.350.510.300.371.500.630.000.300.410.470.30"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "0.35 0.51 0.30 0.37 1.50 0.6 3 0.00 0.30 0.41 0.47 0.30"
+    },
+    {
+      "bbox": [
+        145.0799,
+        319.3352,
+        464.46052,
+        328.3352
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            145.0799,
+            319.3352,
+            464.46052,
+            328.3352
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "0.400.580.340.422.000.500.000.400.300.370.20"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "0.40 0.58 0.34 0.42 2.00 0.50 0.00 0.40 0.30 0.37 0.20"
+    },
+    {
+      "bbox": [
+        145.0799,
+        331.8152,
+        464.46152,
+        340.8152
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            145.0799,
+            331.8152,
+            464.46152,
+            340.8152
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "0.450.650.380.472.500.380.000.500.220.290.14"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "0.45 0.65 0.38 0.47 2.50 0.38 0.00 0.50 0.22 0.29 0.14"
+    },
+    {
+      "bbox": [
+        145.0799,
+        344.2952,
+        464.45952,
+        353.2952
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            145.0799,
+            344.2952,
+            464.45952,
+            353.2952
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "0.500.720.430.533.000.250.000.600.170.220.09"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "0.50 0.72 0.43 0.53 3.00 0.25 0.00 0.60 0.17 0.22 0.09"
+    },
+    {
+      "bbox": [
+        269.16377,
+        356.7752,
+        464.4606,
+        365.7752
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            269.16377,
+            356.7752,
+            464.4606,
+            365.7752
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "3.500.130.000.700.120.170.06"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "3.50 0.13 0.00 0.70 0.12 0.17 0.06"
+    },
+    {
+      "bbox": [
+        269.16377,
+        369.3752,
+        464.46101,
+        378.3752
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            269.16377,
+            369.3752,
+            464.46101,
+            378.3752
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "4.000.000.000.800.090.140.04"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "4.00 0.00 0.00 0.80 0.09 0.14 0.04"
+    },
+    {
+      "bbox": [
+        357.60671,
+        381.8552,
+        464.46101,
+        390.8552
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            357.60671,
+            381.8552,
+            464.46101,
+            390.8552
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "0.900.070.110.03"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "0.90 0.07 0.11 0.03"
+    },
+    {
+      "bbox": [
+        357.60671,
+        394.3352,
+        464.46118,
+        403.3352
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            357.60671,
+            394.3352,
+            464.46118,
+            403.3352
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "1.000.050.080.02"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "1.00 0.05 0.08 0.02"
+    },
+    {
+      "bbox": [
+        357.60671,
+        406.8152,
+        464.4606,
+        415.8152
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            357.60671,
+            406.8152,
+            464.4606,
+            415.8152
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "1.500.010.020.00"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "1.50 0.01 0.02 0.00"
+    },
+    {
+      "bbox": [
+        357.60671,
+        419.2951,
+        464.4606,
+        428.2951
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            357.60671,
+            419.2951,
+            464.4606,
+            428.2951
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "2.000.000.000.00"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "2.00 0.00 0.00 0.00"
+    },
+    {
+      "bbox": [
+        130.7999,
+        434.3701,
+        152.04864,
+        443.3701
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            130.7999,
+            434.3701,
+            152.04864,
+            443.3701
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": "Notes:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "Notes:"
+    },
+    {
+      "bbox": [
+        150.00035,
+        445.4311,
+        452.53371,
+        454.5301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            150.00035,
+            445.5301,
+            205.20998,
+            454.5301
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": "1.Forvaluesof"
+        },
+        {
+          "bbox": [
+            207.24238,
+            445.4311,
+            218.66247,
+            454.4311
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0,
+          "text": "H/L"
+        },
+        {
+          "bbox": [
+            218.6399,
+            448.3141,
+            221.37043,
+            454.3141
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 6.0,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            221.3999,
+            445.5301,
+            223.448,
+            454.5301
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": ","
+        },
+        {
+          "bbox": [
+            225.47614,
+            445.4311,
+            235.34057,
+            454.4311
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0,
+          "text": "x/L"
+        },
+        {
+          "bbox": [
+            235.3199,
+            448.3141,
+            238.05043,
+            454.3141
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 6.0,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            240.23979,
+            445.5301,
+            252.49626,
+            454.5301
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": "and"
+        },
+        {
+          "bbox": [
+            254.5206,
+            445.4311,
+            264.38066,
+            454.4311
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0,
+          "text": "z/L"
+        },
+        {
+          "bbox": [
+            264.3599,
+            448.3141,
+            267.09043,
+            454.3141
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 6.0,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            269.16002,
+            445.5301,
+            452.53371,
+            454.5301
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": "otherthanthoseshown,linearinterpolationispermitted."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 6.0
+        },
+        {
+          "characters": 9,
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 68,
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "1. For values of H/Lh, x/Lh and z/Lh other than t hose shown, linear interpolation is permitted."
+    },
+    {
+      "bbox": [
+        149.99586,
+        456.3511,
+        480.85617,
+        465.4501
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.99586,
+            456.4501,
+            173.68865,
+            465.4501
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": "2.For"
+        },
+        {
+          "bbox": [
+            175.79674,
+            456.3511,
+            187.21683,
+            465.3511
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0,
+          "text": "H/L"
+        },
+        {
+          "bbox": [
+            187.1999,
+            459.2341,
+            189.93043,
+            465.2341
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 6.0,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            192.11979,
+            456.4501,
+            238.8174,
+            465.4501
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": ">0.5,assume"
+        },
+        {
+          "bbox": [
+            241.08158,
+            456.3511,
+            252.50166,
+            465.3511
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0,
+          "text": "H/L"
+        },
+        {
+          "bbox": [
+            252.4799,
+            459.2341,
+            255.21043,
+            465.2341
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 6.0,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            257.39979,
+            456.4501,
+            320.77816,
+            465.4501
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": "=0.5forevaluating"
+        },
+        {
+          "bbox": [
+            322.92206,
+            456.3511,
+            327.83571,
+            465.3511
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            327.8399,
+            459.3001,
+            330.57043,
+            465.3001
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 6.0,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            332.75969,
+            456.4501,
+            378.73745,
+            465.4501
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": "andsubstitute"
+        },
+        {
+          "bbox": [
+            380.88118,
+            456.3511,
+            390.2792,
+            465.3511
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0,
+          "text": "2H"
+        },
+        {
+          "bbox": [
+            392.40119,
+            456.4501,
+            401.09373,
+            465.4501
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": "for"
+        },
+        {
+          "bbox": [
+            403.20169,
+            456.3511,
+            407.2979,
+            465.3511
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0,
+          "text": "L"
+        },
+        {
+          "bbox": [
+            407.3998,
+            459.2341,
+            410.13033,
+            465.2341
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 6.0,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            412.31959,
+            456.4501,
+            456.61725,
+            465.4501
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": "forevaluating"
+        },
+        {
+          "bbox": [
+            458.76128,
+            456.3511,
+            463.67493,
+            465.3511
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            463.6798,
+            459.3001,
+            466.41033,
+            465.3001
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 6.0,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            468.59969,
+            456.4501,
+            480.85617,
+            465.4501
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": "and"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 6.0
+        },
+        {
+          "characters": 11,
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 2,
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 6.0
+        },
+        {
+          "characters": 65,
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "2. For H/Lh > 0.5, assume H/Lh = 0.5 for evaluating K1 and substitute 2H for Lh for evaluating K2 and"
+    },
+    {
+      "bbox": [
+        162.58922,
+        465.4711,
+        172.328,
+        474.5701
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.58922,
+            465.4711,
+            167.50286,
+            474.4711
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            167.5199,
+            468.4201,
+            170.25043,
+            474.4201
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 6.0,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            170.2799,
+            465.5701,
+            172.328,
+            474.5701
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": "."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 1,
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 6.0
+        },
+        {
+          "characters": 1,
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "K3."
+    },
+    {
+      "bbox": [
+        149.99951,
+        476.4901,
+        480.86619,
+        485.4901
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.99951,
+            476.4901,
+            480.86619,
+            485.4901
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": "3.Multipliersarebasedontheassumptionthatwindapproachesthehillorescarpmentalongthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 81,
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "3. Multipliers are based on the assumption tha t wind approaches the hill or escarpment along the"
+    },
+    {
+      "bbox": [
+        162.59952,
+        485.6101,
+        254.41062,
+        494.6101
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.59952,
+            485.6101,
+            254.41062,
+            494.6101
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": "directionofmaximumslope."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "direction of maximum slope."
+    },
+    {
+      "bbox": [
+        149.99951,
+        496.5301,
+        192.00873,
+        505.5301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.99951,
+            496.5301,
+            192.00873,
+            505.5301
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": "4.Notation:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "4. Notation:"
+    },
+    {
+      "bbox": [
+        162.60052,
+        507.3511,
+        395.17625,
+        516.4501
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.60052,
+            507.3511,
+            167.9184,
+            516.3511
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0,
+          "text": "H"
+        },
+        {
+          "bbox": [
+            167.88047,
+            507.4501,
+            395.17625,
+            516.4501
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": ":Heightofhillorescarpmentrelativetotheupwindterrain,inmeters."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 61,
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "H: Height of hill or escarpment relative to th e upwind terrain, in meters."
+    },
+    {
+      "bbox": [
+        162.60052,
+        518.3911,
+        481.04469,
+        527.4901
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.60052,
+            518.3911,
+            166.69672,
+            527.3911
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0,
+          "text": "L"
+        },
+        {
+          "bbox": [
+            166.6799,
+            521.2741,
+            169.41043,
+            527.2741
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 6.0,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            169.4399,
+            518.4901,
+            481.04469,
+            527.4901
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": ":Distanceupwindofcresttowherethedifferenceingroundelevationishalftheheightofhill"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 6.0
+        },
+        {
+          "characters": 1,
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 80,
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "Lh: Distance upwind of crest to where the d ifference in ground elevation is half the height of hill"
+    },
+    {
+      "bbox": [
+        162.59992,
+        527.6101,
+        246.25077,
+        536.6101
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.59992,
+            527.6101,
+            246.25077,
+            536.6101
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": "orescarpment,inmeters."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "or escarpment, in meters."
+    },
+    {
+      "bbox": [
+        162.59992,
+        538.4311,
+        443.4167,
+        547.5301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.59992,
+            538.4311,
+            167.51357,
+            547.4311
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            167.5199,
+            541.3141,
+            170.25043,
+            547.3141
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 6.0,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            170.2799,
+            538.5301,
+            443.4167,
+            547.5301
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": ":Factortoaccountforshapeoftopographicfeatureandmaximumspeed-upeffect."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 6.0
+        },
+        {
+          "characters": 1,
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 69,
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "K1: Factor to account for shape of topographic feature and maximum speed-up effect."
+    },
+    {
+      "bbox": [
+        162.59952,
+        549.3511,
+        459.0175,
+        558.4501
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.59952,
+            549.3511,
+            167.51317,
+            558.3511
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            167.5199,
+            552.2341,
+            170.25043,
+            558.2341
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 6.0,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            170.2799,
+            549.4501,
+            459.0175,
+            558.4501
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": ":Factortoaccountforreductioninspeed-upwithdistanceupwindordownwindofcrest."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 6.0
+        },
+        {
+          "characters": 1,
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 74,
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "K2: Factor to account for reduction in speed -up with distance upwind or downwind of crest."
+    },
+    {
+      "bbox": [
+        162.60052,
+        560.3911,
+        418.81602,
+        569.4901
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.60052,
+            560.3911,
+            167.51416,
+            569.3911
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            167.5199,
+            563.2741,
+            170.25043,
+            569.2741
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 6.0,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            170.2799,
+            560.4901,
+            418.81602,
+            569.4901
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": ":Factortoaccountforreductioninspeed-upwithheightabovelocalterrain."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 6.0
+        },
+        {
+          "characters": 1,
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 66,
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "K3: Factor to account for reduction in speed -up with height above local terrain."
+    },
+    {
+      "bbox": [
+        162.60052,
+        571.4311,
+        424.21774,
+        580.5301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.60052,
+            571.4311,
+            166.28351,
+            580.4311
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0,
+          "text": "x"
+        },
+        {
+          "bbox": [
+            166.32044,
+            571.5301,
+            424.21774,
+            580.5301
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": ":Distance(upwindordownwind)fromthecresttothebuildingsite,inmeters."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 66,
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "x: Distance (upwind or downwind) from the crest to the building site, in meters."
+    },
+    {
+      "bbox": [
+        162.60152,
+        582.3511,
+        315.97464,
+        591.4501
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.60152,
+            582.3511,
+            166.28451,
+            591.3511
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0,
+          "text": "z"
+        },
+        {
+          "bbox": [
+            166.32144,
+            582.4501,
+            315.97464,
+            591.4501
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": ":Heightabovelocalgroundlevel,inmeters."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 38,
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "z: Height above local ground level, in meters."
+    },
+    {
+      "bbox": [
+        162.60152,
+        593.3911,
+        270.01275,
+        602.4901
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.60152,
+            593.3911,
+            169.55428,
+            602.3911
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0,
+          "text": "W"
+        },
+        {
+          "bbox": [
+            169.56127,
+            593.4901,
+            270.01275,
+            602.4901
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": ":Horizontalattenuationfactor."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 29,
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "W: Horizontal attenuation factor."
+    },
+    {
+      "bbox": [
+        162.60152,
+        604.4311,
+        256.97677,
+        613.5301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.60152,
+            604.4311,
+            166.28451,
+            613.4311
+          ],
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0,
+          "text": "γ"
+        },
+        {
+          "bbox": [
+            166.32144,
+            604.5301,
+            256.97677,
+            613.5301
+          ],
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0,
+          "text": ":Heightattenuationfactor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGFADF+ArialNarrow,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 24,
+          "font": "ZZPPOI+ArialNarrow",
+          "size": 9.0
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "γ: Height attenuation factor"
+    },
+    {
+      "bbox": [
+        162.60152,
+        627.7081,
+        446.28417,
+        638.62666
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.60152,
+            627.7081,
+            199.7742,
+            636.7081
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.0,
+          "text": "Equation:"
+        },
+        {
+          "bbox": [
+            244.7999,
+            629.86666,
+            446.28417,
+            638.62666
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.48,
+          "text": "(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)|(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)|"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.0
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "Equation: (cid:15) |(cid:27)|"
+    },
+    {
+      "bbox": [
+        162.5999,
+        635.5921,
+        483.59002,
+        647.50666
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.5999,
+            636.8281,
+            168.86996,
+            645.8281
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.0,
+          "text": "0"
+        },
+        {
+          "bbox": [
+            167.5199,
+            637.18666,
+            179.58144,
+            647.50666
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.48,
+          "text": "Ò/\"ë/"
+        },
+        {
+          "bbox": [
+            177.4799,
+            636.8281,
+            184.19013,
+            645.8281
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.0,
+          "text": "5"
+        },
+        {
+          "bbox": [
+            179.7599,
+            641.02666,
+            186.41772,
+            647.50666
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.48,
+          "text": "/B"
+        },
+        {
+          "bbox": [
+            186.4799,
+            641.52298,
+            189.84995,
+            646.56298
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 5.04,
+          "text": "Á"
+        },
+        {
+          "bbox": [
+            186.7199,
+            636.3481,
+            212.42996,
+            645.8281
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.0,
+          "text": "(1+0"
+        },
+        {
+          "bbox": [
+            211.4399,
+            637.18666,
+            215.18469,
+            643.66666
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.48,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            217.6799,
+            636.8281,
+            223.94996,
+            645.8281
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.0,
+          "text": "0"
+        },
+        {
+          "bbox": [
+            223.1999,
+            637.18666,
+            226.94469,
+            643.66666
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.48,
+          "text": "(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        },
+        {
+          "bbox": [
+            229.4399,
+            636.8281,
+            235.70996,
+            645.8281
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.0,
+          "text": "0"
+        },
+        {
+          "bbox": [
+            234.9599,
+            637.18666,
+            238.70469,
+            643.66666
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.48,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            241.0799,
+            636.3481,
+            244.8078,
+            645.3481
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.0,
+          "text": ")"
+        },
+        {
+          "bbox": [
+            250.40964,
+            636.82825,
+            259.13213,
+            645.82852
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.00026,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            250.9199,
+            636.8281,
+            253.29138,
+            645.8281
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.0,
+          "text": ";"
+        },
+        {
+          "bbox": [
+            260.8799,
+            635.5921,
+            264.19725,
+            641.5921
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.0,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            270.2399,
+            636.8281,
+            401.30986,
+            645.8281
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.0,
+          "text": "determinedfromTablebelow;0"
+        },
+        {
+          "bbox": [
+            400.5598,
+            637.18666,
+            404.30459,
+            643.66666
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.48,
+          "text": "(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        },
+        {
+          "bbox": [
+            407.2798,
+            636.8281,
+            434.51002,
+            645.8281
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.0,
+          "text": "5¸1−"
+        },
+        {
+          "bbox": [
+            436.5598,
+            639.94666,
+            444.53762,
+            646.42666
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.48,
+          "text": "êB"
+        },
+        {
+          "bbox": [
+            444.5998,
+            640.44298,
+            447.96984,
+            645.48298
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 5.04,
+          "text": "Á"
+        },
+        {
+          "bbox": [
+            448.1998,
+            636.8281,
+            471.02986,
+            645.8281
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.0,
+          "text": "¹;0"
+        },
+        {
+          "bbox": [
+            470.2798,
+            637.18666,
+            474.02459,
+            643.66666
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.48,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            476.8798,
+            636.8281,
+            483.59002,
+            645.8281
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.0,
+          "text": "5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 5.04
+        },
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.0
+        },
+        {
+          "characters": 28,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 44,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.0
+        },
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.00026
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "0 Ò /\" ë/ 5 /BÁ (1+01 0(cid:15) 02 ) K; 1 determined from Table below; 0(cid:15)5¸1− êBÁ ¹ ; 025"
+    },
+    {
+      "bbox": [
+        162.5999,
+        645.7081,
+        167.05542,
+        654.7081
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.5999,
+            645.7081,
+            167.05542,
+            654.7081
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.0,
+          "text": "P"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.0
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "P"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 40,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 102,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "3150 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021                                            Topographic Multipliers for Exposure B H/Lh K1 Multiplier x/Lh K2 Multiplier z/Lh K3 Multiplier 2-D Ridge 2-D Escarp. 3-D Axisym. Hill 2-D Escarp. All Other Cases 2-D Ridge 2-D Escarp. 3-D Axisym. Hill 0.20 0.29 0.17 0.21 0.00 1.00 1.00 0.00 1.00 1.00 1.00 0.25 0.36 0.21 0.26 0.50 0.88 0.67 0.10 0.74 0.78 0.67 0.30 0.43 0.26 0.32 1.00 0.75 0.33 0.20 0.55 0.61 0.45 0.35 0.51 0.30 0.37 1.50 0.63 0.00 0.30 0.41 0.47 0.30 0.40 0.58 0.34 0.42 2.00 0.50 0.00 0.40 0.30 0.37 0.20 0.45 0.65 0.38 0.47 2.50 0.38 0.00 0.50 0.22 0.29 0.14 0.50 0.72 0.43 0.53 3.00 0.25 0.00 0.60 0.17 0.22 0.09     3.50 0.13 0.00 0.70 0.12 0.17 0.06     4.00 0.00 0.00 0.80 0.09 0.14 0.04        0.90 0.07 0.11 0.03        1.00 0.05 0.08 0.02        1.50 0.01 0.02 0.00        2.00 0.00 0.00 0.00 Notes:       1.   For values of H/Lh, x/Lh and z/Lh other than those shown, linear interpolation is permitted.  2.   For H/Lh > 0.5, assume H/Lh = 0.5 for evaluating K1 and substitute 2H for Lh for evaluating K2 and K3. 3.  Multipliers are based on the assumption that wind approaches the hill or escarpment along the direction of maximum slope.   4.   Notation:       H:  Height of hill or escarpment relative to the upwind terrain, in meters.  Lh:  Distance upwind of crest to where the difference in ground elevation is half the height of hill or escarpment, in meters.   K1:  Factor to account for shape of topographic feature and maximum speed-up effect.   K2:  Factor to account for reduction in speed-up with distance upwind or downwind of crest.   K3:  Factor to account for reduction in speed-up with height above local terrain.   x:    Distance (upwind or downwind) from the crest to the building site, in meters.   z:    Height above local ground level, in meters.   W:  Horizontal attenuation factor.   γ:    Height attenuation factor Equation:  0/\"5(1+01 0(cid:15) 02 )(cid:15) ; K1   determined from Table below;    0(cid:15)5¸1−|(cid:27)|êBÁ¹ ;    025PÒë//BÁ  BNBC 2020Part VIChapter 2",
+  "raw_text": "3150 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nTopographic Multipliers for Exposure B\nH/Lh K1 Multiplier x/Lh K2 Multiplier z/Lh K3 Multiplier\n2-D 2-D 3-D 2- D All 2-D 2-D 3-D\nRidge Escarp. Axisym. Escarp. Other Ridge Escarp. Axisym.\nHill Cases Hill\n0.20 0.29 0.17 0.21 0.00 1.0 0 1.00 0.00 1.00 1.00 1.00\n0.25 0.36 0.21 0.26 0.50 0.8 8 0.67 0.10 0.74 0.78 0.67\n0.30 0.43 0.26 0.32 1.00 0.7 5 0.33 0.20 0.55 0.61 0.45\n0.35 0.51 0.30 0.37 1.50 0.6 3 0.00 0.30 0.41 0.47 0.30\n0.40 0.58 0.34 0.42 2.00 0.50 0.00 0.40 0.30 0.37 0.20\n0.45 0.65 0.38 0.47 2.50 0.38 0.00 0.50 0.22 0.29 0.14\n0.50 0.72 0.43 0.53 3.00 0.25 0.00 0.60 0.17 0.22 0.09\n3.50 0.13 0.00 0.70 0.12 0.17 0.06\n4.00 0.00 0.00 0.80 0.09 0.14 0.04\n0.90 0.07 0.11 0.03\n1.00 0.05 0.08 0.02\n1.50 0.01 0.02 0.00\n2.00 0.00 0.00 0.00\nNotes:\n1. For values of H/Lh, x/Lh and z/Lh other than t hose shown, linear interpolation is permitted.\n2. For H/Lh > 0.5, assume H/Lh = 0.5 for evaluating K1 and substitute 2H for Lh for evaluating K2 and\nK3.\n3. Multipliers are based on the assumption tha t wind approaches the hill or escarpment along the\ndirection of maximum slope.\n4. Notation:\nH: Height of hill or escarpment relative to th e upwind terrain, in meters.\nLh: Distance upwind of crest to where the d ifference in ground elevation is half the height of hill\nor escarpment, in meters.\nK1: Factor to account for shape of topographic feature and maximum speed-up effect.\nK2: Factor to account for reduction in speed -up with distance upwind or downwind of crest.\nK3: Factor to account for reduction in speed -up with height above local terrain.\nx: Distance (upwind or downwind) from the crest to the building site, in meters.\nz: Height above local ground level, in meters.\nW: Horizontal attenuation factor.\nγ: Height attenuation factor\nEquation: (cid:15) |(cid:27)|\n0 Ò /\" ë/ 5 /BÁ (1+01 0(cid:15) 02 ) K; 1 determined from Table below; 0(cid:15)5¸1− êBÁ ¹ ; 025\nP\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

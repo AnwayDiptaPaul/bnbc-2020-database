@@ -1,0 +1,42 @@
+# bnbc-part-06
+
+- [Instead of K.3.3.4, the attachment that the anchor is connecting to the structure](../records/54/548ce8366d133331f422ecba12abeec36da319f44729953136511d5928f04356.json) · `bnbc:2020:p06:appendix:K:clause:K.3.3.5`
+- [Instrumentation](../records/2d/2d2cda826e182c2be60a04e110c0b9cc38b2c5a257368810b59e93d8ad1d1cd0.json) · `bnbc:2020:p06:appendix:Q:clause:Q.7`
+- [Instrumentation](../records/85/8553b9047b1d733cd9f0be4afef489db3fe4c92c68359b6e3badbd69ae424247.json) · `bnbc:2020:p06:appendix:R:clause:R.7`
+- [Interaction effects shall be considered in accordance with Sec K.4.3, when both](../records/6c/6ca5844257b258fd53ab34165924b886160bb22f57c9af801741632e8a1da7e9.json) · `bnbc:2020:p06:appendix:K:clause:K.4.1.3`
+- [Interaction of Tensile and Shear Forces](../records/b7/b79758ba48ffa1cf904734c3fdef6f459449dff0a15d1a088844ba15d1f7968c.json) · `bnbc:2020:p06:appendix:K:clause:K.7`
+- [Intermixed Filler Metals](../records/5e/5e9a5370c03c92660544ffec0a15f17d689e098cb9ed8bf30234d5d3c217b042.json) · `bnbc:2020:p06:appendix:S:clause:S.6.1`
+- [Introduction](../records/ca/ca031243d1da832c0099418e2e8b8da5ed86627069e1ee4c27b9c6792bee423d.json) · `bnbc:2020:p06:appendix:F:clause:F.1`
+- [Introduction](../records/de/de71ca00caf5c30e7f62cf0b6d2558993555739bb1380ea84592ed98ee6d6362.json) · `bnbc:2020:p06:chapter:1:clause:1.1`
+- [Irregular structures](../records/5e/5e3e2a78dff075230d31ccddce1e019a1a833450cb153a02fb81a59c70c53fbb.json) · `bnbc:2020:p06:chapter:1:clause:1.3.4.2`
+- [It is allowed to consider all concrete floor finishes as part of required cover or](../records/be/bebbea6741f0d3c8672eea316b41bd659fa4baef8f2e2bdc9fdc546ee720e1ec.json) · `bnbc:2020:p06:appendix:J:clause:J.1.8.2`
+- [It shall be allowed to design structural concrete members, or D-regions in such](../records/f9/f9149a7289da0bc8f8de539477e26110546c3913068ae62f0ef03d191783382b.json) · `bnbc:2020:p06:appendix:I:clause:I.2.1`
+- [Limitations of Bentonite Method](../records/ec/ec4532d970b8b5bc8418274db548eda1ee0fcda89a776d185b8bd45d5a457013.json) · `bnbc:2020:p06:appendix:F:clause:F.10.2`
+- [Magnetic Particle Testing](../records/5d/5da894f2ac6b7602ea1b12ac95f5426763b65a96a1a64559d9b37aa8ce228426.json) · `bnbc:2020:p06:appendix:S:clause:S.5.2`
+- [Manufacture of Brace Test Specimen](../records/4b/4b8f917bcf902d315ebc9f5f8d5a543121c26e138dd637bf7b23b181d96fc615.json) · `bnbc:2020:p06:appendix:R:clause:R.5.2`
+- [Masonry construction in high-wind regions](../records/f2/f25ac587ee134362beaf3c16a49e6b680830efdb8ff8009b768297b48607fdc1.json) · `bnbc:2020:p06:chapter:1:clause:1.5.3.7`
+- [Material Strength](../records/6e/6eb32e2c7c806eb1ac601aeb282318a3006255b2e1891771363d50a1a0597e05.json) · `bnbc:2020:p06:appendix:Q:clause:Q.5.5`
+- [Materials](../records/57/57916670ae59ebdf18ab84d82609abc2843dfe3664d4c2d251987068848e28f8.json) · `bnbc:2020:p06:appendix:R:clause:R.5.5`
+- [Materials Testing Requirements](../records/c8/c859dceed85c12cadc001f36aedc5c1a795b38d344c5c60464a1e1b2e7d78d42.json) · `bnbc:2020:p06:appendix:Q:clause:Q.8`
+- [Materials Testing Requirements T](../records/9b/9bef815d8aff1e78663099ca1db0732e341a32777655596da08b23d3e41921f2.json) · `bnbc:2020:p06:appendix:R:clause:R.8`
+- [math context · bnbc:2020:p06:graphics-context:math:pdf-1179](../records/a7/a7f8d37e2ba4a3d12b1a3b9b59117c1995f39f8c01bbb6009374e599948db0c3.json) · `graphics:bnbc:2020:p06:graphics-context:math:pdf-1179`
+- [math context · bnbc:2020:p06:graphics-context:math:pdf-1180](../records/47/4741d280e533cf10278245d421c15e957a906238d6fb1f572eb220bc5090936a.json) · `graphics:bnbc:2020:p06:graphics-context:math:pdf-1180`
+- [math context · bnbc:2020:p06:graphics-context:math:pdf-1233](../records/bf/bf79b3bd5d4b63c5a5fd31f9ba14aea1113e19b6f7d374d1ed953d86ceb40765.json) · `graphics:bnbc:2020:p06:graphics-context:math:pdf-1233`
+- [math context · bnbc:2020:p06:graphics-context:math:pdf-1238](../records/a9/a907db2a32f61ddaa1bbdc25a07269f6fd59241cc53fa9d03f8d2d485b05380f.json) · `graphics:bnbc:2020:p06:graphics-context:math:pdf-1238`
+- [math context · bnbc:2020:p06:graphics-context:math:pdf-1248](../records/b0/b0c5c2054043c6ef904ec9d9d281e207c65221051bd25fd7c74fc05059728d4c.json) · `graphics:bnbc:2020:p06:graphics-context:math:pdf-1248`
+- [math context · bnbc:2020:p06:graphics-context:math:pdf-1249](../records/6c/6cfe255f7aa2a1073e3f8c8cdc4da2a2afdf1d03a61908d506a7a7c097949b78.json) · `graphics:bnbc:2020:p06:graphics-context:math:pdf-1249`
+- [math context · bnbc:2020:p06:graphics-context:math:pdf-1257](../records/34/345e3aad296811398c142b821dec58198155be9537e5f2adf9a1d26756f8fd69.json) · `graphics:bnbc:2020:p06:graphics-context:math:pdf-1257`
+- [math context · bnbc:2020:p06:graphics-context:math:pdf-1282](../records/f0/f0e1ec634597fb16c9309a6d54938d188b0010f6f94fe59d02a61d3b3bfeb7f5.json) · `graphics:bnbc:2020:p06:graphics-context:math:pdf-1282`
+- [math context · bnbc:2020:p06:source-schedule:appendix-a-equivalence](../records/19/19d005ae234cec1d73338dc5c291641d2e25ef775e5983da67f9ff184c98be78.json) · `graphics:bnbc:2020:p06:source-schedule:appendix-a-equivalence`
+- [Mathematical model](../records/05/051cf0a25954080590db811995d90a203a6e163a19074590c06d9138220e574f.json) · `bnbc:2020:p06:chapter:1:clause:1.2.7.1`
+- [Maximum Interpass Temperatures](../records/79/7900442758b7e56d173dc791e58fe7e0e263630f4aad5afc00c1b7a360f76e30.json) · `bnbc:2020:p06:appendix:S:clause:S.6.4`
+- [Mechanical Penetrometer](../records/b2/b2ca8db8cae28a81326315de7ae50a1bad3c505e0094691cb17de2e05368c106.json) · `bnbc:2020:p06:appendix:D:clause:D.7.2`
+- [Method of Analysis](../records/12/1295f77a355974c5805395bc126e2a862f0a3f41be7c433ba2078d04511a383d.json) · `bnbc:2020:p06:appendix:J:clause:J.7.5`
+- [Methods of analysis](../records/73/73171e65210213331f607c38bf44b8f3fe6f69cee234c967fdbf8ff517ab2fbc.json) · `bnbc:2020:p06:appendix:J:clause:J.2.5.2`
+- [Methods of analysis](../records/fa/fab01a86a5f4d9802313a5e63266aaa897a877fb7e761e8a96a694ff3da15289.json) · `bnbc:2020:p06:chapter:1:clause:1.5.4.4`
+- [Methods of Soil Exploration](../records/39/3996f2070f43012120f5e0d238b7cadaf9738b17a71d48cd6538608826986b2e.json) · `bnbc:2020:p06:appendix:D:clause:D.1`
+- [Methods of Tension Testing](../records/9a/9ac1356b241cb00c5c16f91c846e30014cd43a51438aa1b72b33859d725b9672.json) · `bnbc:2020:p06:appendix:R:clause:R.8.2`
+- [Methods of Tension Testing for Structural Steel](../records/bf/bfdf9a25b7ba1904cbbca0fd2812ec597d775a688055f43787409c1f5736af46.json) · `bnbc:2020:p06:appendix:Q:clause:Q.8.2`
+- [Minimum flexural tension reinforcement shall conform to Sec J.2.8.](../records/e3/e338ceb8dc89e975b923b911876a63da5398b69c492981204f0bef3636f1fdb4.json) · `bnbc:2020:p06:appendix:J:clause:J.8.2.3`
+- [Minimum horizontal and vertical reinforcement in the side faces of deep beams](../records/53/531d0b8ad8779dd5bc1a8bf7c12c005c449070573bedc26a922a7575abf8ce3d.json) · `bnbc:2020:p06:appendix:J:clause:J.8.2.4`
+- [Minimum thickness stipulated in Table 6.2.5.1 of Chapter 6 shall apply for](../records/ef/ef9ddc69001ceacb8b22488cc48a2409195c5091c6e45894ee9becbd60b5d2ef.json) · `bnbc:2020:p06:appendix:J:clause:J.2.10.2`

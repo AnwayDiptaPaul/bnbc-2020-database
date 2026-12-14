@@ -1,0 +1,1 @@
+- [Slenderness Effects](../../../records/4b/4b94d5e3fe4b9547feb617566907f7446dfb780967ce589cdb0f97d2add07149.json) · PDF 1247

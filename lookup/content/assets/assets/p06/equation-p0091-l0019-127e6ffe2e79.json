@@ -1,0 +1,223 @@
+{
+  "bbox": [
+    197.99965,
+    383.68052,
+    450.05095,
+    394.60052
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 19,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.20:at:pdf-0091-line-0019",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.20",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.20",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 91,
+  "raw_line_sha256": "cb0a9ad2f2508a070fa446aedd590cd91592cfcb2f68f497079fa20054b76c76",
+  "raw_page": "raw/part-06/page-0091.json",
+  "raw_page_sha256": "e6542c773854468dfc7b62072007a73919d7a1dafdf0adaa497ca118d10c8618",
+  "raw_text": "W 5X3àÔ,(cid:30)!(cid:25)Õ−Ô,(cid:30)!(cid:11)Õá (kN⁄m ) (6.2.20)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9997,
+        296.92052,
+        486.10411,
+        307.48052
+      ],
+      "line": 13,
+      "text": "X and X(cid:11) shall be evaluated using exposure defined in Sec 2.4.6.3. Pressure shall"
+    },
+    {
+      "bbox": [
+        125.99843,
+        312.04052,
+        486.08886,
+        322.60052
+      ],
+      "line": 14,
+      "text": "be applied simultaneously on windward and leeward walls and on roof surfaces"
+    },
+    {
+      "bbox": [
+        125.99872,
+        327.04052,
+        288.24711,
+        337.60052
+      ],
+      "line": 15,
+      "text": "as defined in Figures 6.2.6 and 6.2.8."
+    },
+    {
+      "bbox": [
+        125.99872,
+        348.04052,
+        486.01896,
+        358.60052
+      ],
+      "line": 16,
+      "text": "Low-Rise Building: Alternatively, design wind pressures for the MWFRS of low-"
+    },
+    {
+      "bbox": [
+        125.99872,
+        363.04052,
+        397.70687,
+        373.60052
+      ],
+      "line": 17,
+      "text": "rise buildings shall be determined by the following equation:"
+    },
+    {
+      "bbox": [
+        344.64051,
+        378.48452,
+        349.00943,
+        386.04452
+      ],
+      "line": 18,
+      "text": "(cid:15)"
+    },
+    {
+      "bbox": [
+        197.99965,
+        383.68052,
+        450.05095,
+        394.60052
+      ],
+      "line": 19,
+      "text": "W 5X3àÔ,(cid:30)!(cid:25)Õ−Ô,(cid:30)!(cid:11)Õá (kN⁄m ) (6.2.20)"
+    },
+    {
+      "bbox": [
+        125.99824,
+        404.32052,
+        158.27509,
+        414.88052
+      ],
+      "line": 20,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        161.99871,
+        422.20048,
+        486.10289,
+        432.76052
+      ],
+      "line": 21,
+      "text": "X3 5 velocity pressure evaluated at mean roof heighth using exposure"
+    },
+    {
+      "bbox": [
+        161.99774,
+        436.36052,
+        256.27874,
+        446.92052
+      ],
+      "line": 22,
+      "text": "defined in Sec 2.4.6.3"
+    },
+    {
+      "bbox": [
+        161.99774,
+        454.36052,
+        411.07786,
+        464.92052
+      ],
+      "line": 23,
+      "text": ",(cid:30)!(cid:25) 5 external pressure coefficient from Figure 6.2.10"
+    },
+    {
+      "bbox": [
+        161.99974,
+        472.36042,
+        401.95924,
+        482.92052
+      ],
+      "line": 24,
+      "text": ",(cid:30)!(cid:11) 5 internal pressure coefficient from Figure 6.2.5"
+    },
+    {
+      "bbox": [
+        126.00009,
+        492.28042,
+        486.0971,
+        502.84042
+      ],
+      "line": 25,
+      "text": "Flexible Buildings: Design wind pressures for the MWFRS of flexible buildings"
+    },
+    {
+      "bbox": [
+        125.99903,
+        506.20042,
+        345.26509,
+        516.76042
+      ],
+      "line": 26,
+      "text": "shall be determined from the following equation:"
+    },
+    {
+      "bbox": [
+        334.91933,
+        520.68442,
+        339.28825,
+        528.24442
+      ],
+      "line": 27,
+      "text": "(cid:15)"
+    },
+    {
+      "bbox": [
+        197.99997,
+        525.88042,
+        450.05076,
+        536.80042
+      ],
+      "line": 28,
+      "text": "W 5X,(cid:25)(cid:30)!−X(cid:11)Ô,(cid:30)!(cid:11)Õ (kN⁄m ) (6.2.21)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0091-l0019-127e6ffe2e79.png",
+    "pdf_page": 91,
+    "pixel_bbox": [
+      367,
+      1079,
+      1506,
+      1232
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "85e826a606884b2ddf110e05ed2c80322d33f823ae1fc9751f0e3f4902dc5d16",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    359.68052,
+    501.84,
+    410.60052
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.4.11.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

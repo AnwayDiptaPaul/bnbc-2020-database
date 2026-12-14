@@ -1,0 +1,119 @@
+{
+  "clean_text": "Bangladesh National Building Code (BNBC) 2020\nPART – IV\nFIRE PROTECTION",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        145.1,
+        165.46736,
+        484.33,
+        181.42736
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            145.1,
+            165.46736,
+            484.33,
+            181.42736
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "size": 15.96,
+          "text": "BangladeshNationalBuildingCode(BNBC)2020"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 40,
+          "font": "TimesNewRomanPS-BoldMT",
+          "size": 15.96
+        }
+      ],
+      "line": 1,
+      "margin_candidate": null,
+      "text": "Bangladesh National Building Code (BNBC) 2020"
+    },
+    {
+      "bbox": [
+        368.35,
+        224.684,
+        484.198,
+        248.684
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            368.35,
+            224.684,
+            484.198,
+            248.684
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "size": 24.0,
+          "text": "PART–IV"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "TimesNewRomanPS-BoldMT",
+          "size": 24.0
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "PART – IV"
+    },
+    {
+      "bbox": [
+        259.61,
+        258.314,
+        484.25,
+        282.314
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            259.61,
+            258.314,
+            484.25,
+            282.314
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "size": 24.0,
+          "text": "FIREPROTECTION"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "TimesNewRomanPS-BoldMT",
+          "size": 24.0
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "FIRE PROTECTION"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 4,
+  "pdf_page": 1,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "Bangladesh National Building Code (BNBC) 2020  PART – IV FIRE PROTECTION   ",
+  "raw_text": "Bangladesh National Building Code (BNBC) 2020\nPART – IV\nFIRE PROTECTION",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p04",
+  "source_pdf": "Sources/BNBC_2020_Part-IV.pdf",
+  "source_pdf_sha256": "424375fd72f2db6f01111398a41fb13c88d841323299c34d3d49bdba53464a05",
+  "width": 612.0
+}

@@ -1,0 +1,1 @@
+- [Analysis by the Coefficient Method](../../../records/d4/d4f22998eb85d074df2de234b907076b264c56a1e50cf1646b023d590fa63168.json) · PDF 1249

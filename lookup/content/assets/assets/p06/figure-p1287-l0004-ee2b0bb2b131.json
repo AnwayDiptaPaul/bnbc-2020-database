@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    131.3999,
+    610.4215,
+    452.09815,
+    620.3815
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 4,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.K.8(c):at:pdf-1287-line-0004-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.K.8(c)",
+  "official_reference_id": "bnbc:2020:p06:figure:6.K.8(c)",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": "c",
+  "part": 6,
+  "pdf_page": 1287,
+  "raw_line_sha256": "1683b59cb163f5de3000ba2022c030bf78edc2a2ab1ce22e0025d66e8a060f26",
+  "raw_page": "raw/part-06/page-1287.json",
+  "raw_page_sha256": "e8d253714d899977270e9cb320c515f9da434fdab4699a16cada984fa1206d89",
+  "raw_text": "Figure 6.K.8(c) Shear force parallel Figure 6.K.8(d) Shear force near a",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1287-l0004-ee2b0bb2b131.png",
+    "pdf_page": 1287,
+    "pixel_bbox": [
+      394,
+      1444,
+      1357,
+      1862
+    ],
+    "pixels": [
+      963,
+      418
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "52b1332c5d7451c31f2b336d23883f11fdba9ca26d15ed590c3c60ec34d3ae7c",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    131.3999,
+    481.56,
+    452.09815,
+    620.3815
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:K:clause:K.6.2.2"
+  ],
+  "text_offset": 0
+}

@@ -1,0 +1,23 @@
+# Savar subregion maps
+
+- [Figure 2.6.1 · সাভার (পশ্চিম) এলাকার উপ-অঞ্চলসমূহ](../../../records/42/4264d9ba046359a76678f923305bb717744a0d86e02c63af75983cf753e93a29.json) · PDF 496
+- [Figure 2.6.2 · সাভার (পশ্চিম) বহিঃস্থ নগর এলাকার উপ-অঞ্চল](../../../records/0b/0b32eaf3d3aa4b86e3fa49325c6d55d0fb2990c31be876e5ce2f95dbaea2ffd8.json) · PDF 498
+- [Figure 2.6.3 · সাভার উপ-অঞ্চল ০৫ এর বিদ্যমান ভূমি ব্যবহার](../../../records/30/3001592c40780a82e7e5406b58a7e816058311f6977dfcf5f74e0789b05e7950.json) · PDF 502
+- [Figure 2.6.4 · সাভার উপ-অঞ্চল ০৫ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/e6/e65fea41a20577f5d81e31be883f415b7f13b23fd433e03a4c369a7e736a9ce1.json) · PDF 505
+- [Figure 2.6.5 · সাভার (পশ্চিম) বর্ধিষ্ণু নগর এলাকার উপ-অঞ্চলসমূহ](../../../records/a5/a59ac553155d63f38a7bfe40fcb4800954d5b658853988f54bfef21031d35a35.json) · PDF 507
+- [Figure 2.6.6 · সাভার উপ-অঞ্চল ০১-এর বিদ্যমান ভূমি ব্যবহার](../../../records/6f/6f4d0f440fa0ef76dd3655129699461eaedc52203341c36b7f487a05c4e13108.json) · PDF 511
+- [Figure 2.6.7 · সাভার উপ-অঞ্চল-০১ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/e0/e00f9026b6499c0d6cae600ecabc2a66a72790ebe8e58b91db209c1381c4edef.json) · PDF 514
+- [Figure 2.6.8 · সাভার উপ-অঞ্চল ০২-এর বিদ্যমান ভূমি ব্যবহার](../../../records/b7/b7c20814cff0fd3889dab41985020ed002b8fa5aa2a74de6a475573bdf262f73.json) · PDF 518
+- [Figure 2.6.9 · সাভার উপ-অঞ্চল-০২ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/c5/c50cb512c4199cce5f62c43a174c343052b2fbed2d8c034551240c91000dbae7.json) · PDF 521
+- [Figure 2.6.10 · সাভার উপ-অঞ্চল ০৩ এর বিদ্যমান ভূমি ব্যবহার](../../../records/45/45dc1e6d5f9f638dc753a3ccdd8ca0fa428eb97bd458f6cd40044df9622f0faa.json) · PDF 524
+- [Figure 2.6.11 · সাভার উপ-অঞ্চল ০৩ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/db/dba42d698cc690824f9d705ca58af15c30dd311821782fb89b472b5724de4d25.json) · PDF 527
+- [Figure 2.6.12 · সাভার উপ-অঞ্চল ০৪ এর বিদ্যমান ভূমি ব্যবহার](../../../records/0f/0fb3c5dd055cffb2fc8d8eb2b5b810417ae8dc4a77b2de6d0341fa51cb313d4e.json) · PDF 531
+- [Figure 2.6.13 · সাভার উপ-অঞ্চল ০৪ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/88/8805be6b4ccbe00d3524174cfce71fc4d50dcbe205a24c65899562d7c1fd9df6.json) · PDF 533
+- [Figure 2.6.14 · সাভার উপ-অঞ্চল ০৬ এর বিদ্যমান ভূমি ব্যবহার](../../../records/f6/f65a8ee027f7dda488c0cd9d5e337c61f192132d16a82893e206fdcbad7a05eb.json) · PDF 536
+- [Figure 2.6.15 · সাভার উপ-অঞ্চল ০৬ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/77/7748cf346834c1df852473469cf4141a0357e6604b0d16ef82a7574bca714d4a.json) · PDF 539
+- [Figure 2.6.16 · সাভার উপ-অঞ্চল ০৭ এর বিদ্যমান ভূমি ব্যবহার](../../../records/1c/1c4367f46a53db9fabf0670418e11375f08c51836e3e1d517b9eccede7dcaf87.json) · PDF 542
+- [Figure 2.6.17 · সাভার উপ-অঞ্চল ০৭ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/1d/1d8078c2d05868b2d2989ba3991db07038c66b036da37d2b5410bcca5c942d96.json) · PDF 545
+- [Figure 2.6.18 · সাভার উপ-অঞ্চল ০৮ এর বিদ্যমান ভূমি ব্যবহার](../../../records/8a/8a98d902d7ab09e1a6b3b2b3ddfc53e5898e01cbbff0e04121d78176a3a15e41.json) · PDF 549
+- [Figure 2.6.19 · সাভার উপ-অঞ্চল-০৮ এর সমন্বিত উন্নয়ন পরিকল্পনা](../../../records/30/3095f9edc3e1a5fe206c971702ac2579350d68c23cc8b57851668d8034b3227c.json) · PDF 551
+- [Figure 2.6.20 · সাভার উপ-অঞ্চল ০৯ এর বিদ্যমান ভূমি ব্যবহার](../../../records/d8/d880dae2696cf60d1ade4d63ca61702e73112c4bc1004c18828c77431bba6e64.json) · PDF 555
+- [Figure 2.6.21 · Integrated development plan for Savar subregion 09](../../../records/8f/8f38042a6674b2e8bcfb8a132d6f243f270c1b1932a45197715b1e3114f28f8e.json) · PDF 557

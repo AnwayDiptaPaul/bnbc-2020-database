@@ -1,0 +1,223 @@
+{
+  "bbox": [
+    198.00079,
+    203.20062,
+    474.05272,
+    214.51518
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 8,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.3:at:pdf-0080-line-0008",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.3",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 80,
+  "raw_line_sha256": "ac0025393d7bc7aff1ccccc2c8c98a1c8f8e68ec76c32303ed3accecc5d39c4c",
+  "raw_page": "raw/part-06/page-0080.json",
+  "raw_page_sha256": "57f6a7971790c728a89e71d4f3a4fe4604e021ff816248fb011e908610f8d665",
+  "raw_text": "W(cid:26) 5 h0/\".W(cid:26)2= (6.2.3)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        113.32032,
+        484.68515,
+        123.88062
+      ],
+      "line": 2,
+      "text": "2.4.2.4.1 Main wind-force resisting system: Simplified design wind pressures,"
+    },
+    {
+      "bbox": [
+        125.9989,
+        127.24062,
+        484.64781,
+        137.80062
+      ],
+      "line": 3,
+      "text": "W(cid:26), for the MWFRSs of low-rise simple diaphragm buildings represent the net"
+    },
+    {
+      "bbox": [
+        125.9999,
+        141.16062,
+        484.65208,
+        151.72062
+      ],
+      "line": 4,
+      "text": "pressures (sum of internal and external) to be applied to the horizontal and"
+    },
+    {
+      "bbox": [
+        125.9994,
+        155.20062,
+        484.66757,
+        165.76062
+      ],
+      "line": 5,
+      "text": "vertical projections of building surfaces as shown in Figure 6.2.2. For the"
+    },
+    {
+      "bbox": [
+        125.9994,
+        169.24062,
+        484.6501,
+        179.80062
+      ],
+      "line": 6,
+      "text": "horizontal pressures (zones A, B, C, D), W(cid:26) is the combination of the windward"
+    },
+    {
+      "bbox": [
+        125.99741,
+        183.16062,
+        469.94443,
+        193.72062
+      ],
+      "line": 7,
+      "text": "and leeward net pressures. W(cid:26) shall be determined by the following equation:"
+    },
+    {
+      "bbox": [
+        198.00079,
+        203.20062,
+        474.05272,
+        214.51518
+      ],
+      "line": 8,
+      "text": "W(cid:26) 5 h0/\".W(cid:26)2= (6.2.3)"
+    },
+    {
+      "bbox": [
+        125.99885,
+        223.24052,
+        158.27609,
+        233.80062
+      ],
+      "line": 9,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        161.99949,
+        243.16052,
+        486.1095,
+        254.47508
+      ],
+      "line": 10,
+      "text": "h 5 adjustment factor for building height and exposure from Figure"
+    },
+    {
+      "bbox": [
+        161.99977,
+        257.20052,
+        183.7997,
+        267.76052
+      ],
+      "line": 11,
+      "text": "6.2.2"
+    },
+    {
+      "bbox": [
+        161.99977,
+        277.24052,
+        486.07947,
+        288.55508
+      ],
+      "line": 12,
+      "text": "0/\" 5 topographic factor as defined in Sec 2.4.7 evaluated at mean roof"
+    },
+    {
+      "bbox": [
+        161.99977,
+        291.16052,
+        200.73136,
+        301.72052
+      ],
+      "line": 13,
+      "text": "height, ℎ"
+    },
+    {
+      "bbox": [
+        161.99925,
+        311.20052,
+        360.079,
+        322.51508
+      ],
+      "line": 14,
+      "text": ". 5 importance factor as defined in Sec 2.4.5"
+    },
+    {
+      "bbox": [
+        161.99925,
+        331.24052,
+        486.00845,
+        342.55508
+      ],
+      "line": 15,
+      "text": "W(cid:26)2= 5 simplified design wind pressure for Exposure (cid:1), at ℎ 59.1 m,"
+    },
+    {
+      "bbox": [
+        161.99925,
+        345.16052,
+        377.77083,
+        355.72052
+      ],
+      "line": 16,
+      "text": "and for . 51.0, refer to Figure 6-2 of ASCE 7-05."
+    },
+    {
+      "bbox": [
+        125.99921,
+        365.20052,
+        486.09583,
+        375.76052
+      ],
+      "line": 17,
+      "text": "Minimum Pressures: The load effects of the design wind pressures from this"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0080-l0008-d7937ffb4b8c.png",
+    "pdf_page": 80,
+    "pixel_bbox": [
+      367,
+      537,
+      1506,
+      692
+    ],
+    "pixels": [
+      1139,
+      155
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "2a02d15b99023013592ec1b94f7d3ad181187bd9bba6ee47e11c949f5668c367",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    179.20062,
+    501.84,
+    230.51518
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.4.2.4.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

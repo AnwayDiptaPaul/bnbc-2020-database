@@ -1,0 +1,1 @@
+- [Nodal zones shall develop the difference between the tie force on one side of th](../../../records/15/15a8d319f09723edd8fe1ed4f24ec1f62b4af2e936f1ff2e9bdef08b4d46c5a4.json) · PDF 1226

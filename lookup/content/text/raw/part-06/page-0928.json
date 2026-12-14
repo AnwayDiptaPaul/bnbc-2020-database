@@ -1,0 +1,1879 @@
+{
+  "clean_text": "3976 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n10.16.2 Improved Design for Ponding\nThe provisions given below are permitted to be used when a more exact determination of\nframing stiffness is needed than that given in Sec 10.16.1.\nFor primary members, the stress index shall be\n(6.10.274)\nÊ.ÍK”E (cid:8)â\nQ(cid:14) = ¯ ±\n(cid:8)â\n(cid:14)\nFor secondary members, the stress index shall be\n(6.10.275)\nÊ.ÍK”E (cid:8)â\nQ(cid:15) = ¯ ±\n(cid:8)â\n(cid:15)\nWhere,\n= stress due to the load combination (D + R)\nWF\n= nominal dead load\n(cid:30)\nR = nominal load due to rainwater or snow, exclusive of the ponding contribution,\nMPa.\nFor roof framing consisting of primary and secondary members, the combined stiffness\nshall be evaluated as follows: enter Figure 6.10.1 at the level of the computed stress index\ndetermined for the primary beam; move horizontally to the computed value of the\ns Q e(cid:14)condary beams and then downward to the abscissa scale. The combined (cid:25) st(cid:15)iffness of the\nprimary and secondary framing is sufficient to prevent ponding if the flexibility constant\nread from this latter scale is more than the value of computed for the given primary\nmember; if not, a stiffer primary or secondary beam, o (cid:25) r (cid:14)combination of both, is required.\nA similar procedure must be followed using Figure 6.10.2.\nFor roof framing consisting of a series of equally spaced wall-bearing beams, the stiffness\nshall be evaluated as follows. The beams are considered as secondary members supported\non an infinitely stiff primary member. For this case, enter Figure 6.10.2 with the computed\nstress index . The limiting value of is determined by the intercept of a horizontal line\nQ(cid:15) (cid:25)(cid:15)\nrepresenting the value and the curve for .\nQ(cid:15) (cid:25)(cid:14) =0\nFor roof framing consisting of metal deck spanning between beams supported on columns,\nthe stiffness shall be evaluated as follows. Employ Figure 6.10.1 or 6.10.2 using as the\n(cid:25)(cid:15)\nflexibility constant for a 1 m width of the roof deck (S = 1.0).\nBNBC 2020 Part VI Chapter 10",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.26076,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.26076,
+            83.8923
+          ],
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0,
+          "text": "3976evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "3976 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        101.0214,
+        288.9027,
+        110.9814
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            101.0214,
+            288.9027,
+            110.9814
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "10.16.2ImprovedDesignforPonding"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "10.16.2 Improved Design for Ponding"
+    },
+    {
+      "bbox": [
+        125.9999,
+        121.7814,
+        485.99796,
+        131.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            121.7814,
+            485.99796,
+            131.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Theprovisionsgivenbelowarepermittedtobeusedwhenamoreexactdeterminationof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "The provisions given below are permitted to be used when a more exact determination of"
+    },
+    {
+      "bbox": [
+        125.9999,
+        136.7817,
+        357.70632,
+        146.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            136.7817,
+            357.70632,
+            146.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "framingstiffnessisneededthanthatgiveninSec10.16.1."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 50,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "framing stiffness is needed than that given in Sec 10.16.1."
+    },
+    {
+      "bbox": [
+        125.9999,
+        154.1817,
+        313.07639,
+        164.1417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            154.1817,
+            313.07639,
+            164.1417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Forprimarymembers,thestressindexshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 39,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "For primary members, the stress index shall be"
+    },
+    {
+      "bbox": [
+        444.36464,
+        182.8616,
+        486.0774,
+        192.8216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            444.36464,
+            182.8616,
+            486.0774,
+            192.8216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.274)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "(6.10.274)"
+    },
+    {
+      "bbox": [
+        232.67982,
+        186.2139,
+        267.35422,
+        194.2539
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            232.67982,
+            186.2139,
+            248.62912,
+            194.2539
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "Ê.ÍK"
+        },
+        {
+          "bbox": [
+            247.5595,
+            187.3635,
+            252.00927,
+            193.8435
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "”"
+        },
+        {
+          "bbox": [
+            252.35936,
+            186.2139,
+            264.73632,
+            194.2539
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "E(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)"
+        },
+        {
+          "bbox": [
+            263.27957,
+            187.3635,
+            267.35422,
+            193.8435
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "â"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 12,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "Ê.ÍK”E (cid:8)â"
+    },
+    {
+      "bbox": [
+        197.99984,
+        194.4338,
+        273.11922,
+        205.4739
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99984,
+            194.4339,
+            205.59195,
+            205.4739
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "Q"
+        },
+        {
+          "bbox": [
+            204.83982,
+            195.6939,
+            209.88737,
+            203.7339
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)"
+        },
+        {
+          "bbox": [
+            213.60014,
+            194.4338,
+            273.11922,
+            205.4739
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "=¯±"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 4,
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Q(cid:14) = ¯ ±"
+    },
+    {
+      "bbox": [
+        246.24001,
+        198.9339,
+        253.67426,
+        206.9739
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            246.24001,
+            198.9339,
+            251.05484,
+            206.9739
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)"
+        },
+        {
+          "bbox": [
+            249.59961,
+            200.0835,
+            253.67426,
+            206.5635
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "â"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 7,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "(cid:8)â"
+    },
+    {
+      "bbox": [
+        273.11962,
+        202.4138,
+        278.16717,
+        210.4538
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            273.11962,
+            202.4138,
+            278.16717,
+            210.4538
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "(cid:14)"
+    },
+    {
+      "bbox": [
+        125.99548,
+        214.4216,
+        322.06883,
+        224.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99548,
+            214.4216,
+            322.06883,
+            224.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Forsecondarymembers,thestressindexshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "For secondary members, the stress index shall be"
+    },
+    {
+      "bbox": [
+        444.36358,
+        243.1016,
+        486.07706,
+        253.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            444.36358,
+            243.1016,
+            486.07706,
+            253.0616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.275)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "(6.10.275)"
+    },
+    {
+      "bbox": [
+        231.59945,
+        246.4538,
+        266.27384,
+        254.4938
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            231.59945,
+            246.4538,
+            247.54875,
+            254.4938
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "Ê.ÍK"
+        },
+        {
+          "bbox": [
+            246.47912,
+            247.6034,
+            250.92889,
+            254.0834
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "”"
+        },
+        {
+          "bbox": [
+            251.27898,
+            246.4538,
+            263.65594,
+            254.4938
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "E(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)"
+        },
+        {
+          "bbox": [
+            262.1992,
+            247.6034,
+            266.27384,
+            254.0834
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "â"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 12,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "Ê.ÍK”E (cid:8)â"
+    },
+    {
+      "bbox": [
+        197.99941,
+        254.6738,
+        272.03922,
+        265.7138
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99941,
+            254.6738,
+            205.59152,
+            265.7138
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "Q"
+        },
+        {
+          "bbox": [
+            204.83939,
+            255.9338,
+            208.72335,
+            263.9738
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        },
+        {
+          "bbox": [
+            212.399,
+            254.6738,
+            272.03922,
+            265.7138
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "=¯±"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 4,
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "Q(cid:15) = ¯ ±"
+    },
+    {
+      "bbox": [
+        245.15963,
+        259.1738,
+        252.59388,
+        267.2138
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            245.15963,
+            259.1738,
+            249.97447,
+            267.2138
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)"
+        },
+        {
+          "bbox": [
+            248.51924,
+            260.3234,
+            252.59388,
+            266.8034
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "â"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 7,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "(cid:8)â"
+    },
+    {
+      "bbox": [
+        272.03962,
+        262.6538,
+        275.92359,
+        270.6938
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            272.03962,
+            262.6538,
+            275.92359,
+            270.6938
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "(cid:15)"
+    },
+    {
+      "bbox": [
+        125.99514,
+        273.2216,
+        155.12121,
+        283.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99514,
+            273.2216,
+            155.12121,
+            283.1816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        155.28039,
+        291.5816,
+        333.31616,
+        301.5416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            155.28039,
+            291.5816,
+            160.88716,
+            301.5416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "="
+        },
+        {
+          "bbox": [
+            163.43586,
+            291.5816,
+            186.14671,
+            301.5416
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "stress"
+        },
+        {
+          "bbox": [
+            188.64088,
+            291.5816,
+            305.97539,
+            301.5416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "duetotheloadcombination("
+        },
+        {
+          "bbox": [
+            305.99948,
+            291.5816,
+            313.17693,
+            301.5416
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "D"
+        },
+        {
+          "bbox": [
+            315.72496,
+            291.5816,
+            321.33173,
+            301.5416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "+"
+        },
+        {
+          "bbox": [
+            323.88543,
+            291.5816,
+            329.95943,
+            301.5416
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "R"
+        },
+        {
+          "bbox": [
+            330.00578,
+            291.5816,
+            333.31616,
+            301.5416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": ")"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 8,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "= stress due to the load combination (D + R)"
+    },
+    {
+      "bbox": [
+        143.99986,
+        302.9906,
+        152.16416,
+        313.5506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99986,
+            302.9906,
+            149.79683,
+            313.5506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "W"
+        },
+        {
+          "bbox": [
+            147.71978,
+            304.1306,
+            152.16416,
+            311.6906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "F"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "WF"
+    },
+    {
+      "bbox": [
+        154.07967,
+        309.9416,
+        236.10025,
+        319.9016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            154.07967,
+            309.9416,
+            236.10025,
+            319.9016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=nominaldeadload"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "= nominal dead load"
+    },
+    {
+      "bbox": [
+        143.99986,
+        321.3506,
+        151.2935,
+        331.9106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99986,
+            321.3506,
+            151.2935,
+            331.9106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "(cid:30)"
+    },
+    {
+      "bbox": [
+        143.99558,
+        327.3416,
+        486.01319,
+        337.3016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99558,
+            327.3416,
+            150.06958,
+            337.3016
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "R"
+        },
+        {
+          "bbox": [
+            153.72107,
+            327.3416,
+            486.01319,
+            337.3016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=nominalloadduetorainwaterorsnow,exclusiveofthepondingcontribution,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "R = nominal load due to rainwater or snow, exclusive of the ponding contribution,"
+    },
+    {
+      "bbox": [
+        144.00029,
+        338.8616,
+        165.4461,
+        348.8216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00029,
+            338.8616,
+            165.4461,
+            348.8216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "MPa."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "MPa."
+    },
+    {
+      "bbox": [
+        125.99956,
+        361.9016,
+        485.93394,
+        371.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99956,
+            361.9016,
+            485.93394,
+            371.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Forroofframingconsistingofprimaryandsecondarymembers,thecombinedstiffness"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "For roof framing consisting of primary and secondary members, the combined stiffness"
+    },
+    {
+      "bbox": [
+        125.99956,
+        375.9416,
+        485.98718,
+        385.9016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99956,
+            375.9416,
+            485.98718,
+            385.9016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "shallbeevaluatedasfollows:enterFigure6.10.1atthelevelofthecomputedstressindex"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "shall be evaluated as follows: enter Figure 6.10.1 at the level of the computed stress index"
+    },
+    {
+      "bbox": [
+        140.88023,
+        388.6616,
+        485.86239,
+        398.6216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            140.88023,
+            388.6616,
+            485.86239,
+            398.6216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "determinedfortheprimarybeam;movehorizontallytothecomputedvalueofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "determined for the primary beam; move horizontally to the computed value of the"
+    },
+    {
+      "bbox": [
+        125.99157,
+        400.0706,
+        485.87495,
+        413.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99157,
+            403.9016,
+            129.85865,
+            413.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "s"
+        },
+        {
+          "bbox": [
+            125.99956,
+            400.0706,
+            133.26157,
+            410.6306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "Q"
+        },
+        {
+          "bbox": [
+            129.83071,
+            403.9016,
+            134.24454,
+            413.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "e"
+        },
+        {
+          "bbox": [
+            132.71976,
+            401.2106,
+            137.46597,
+            408.7706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)"
+        },
+        {
+          "bbox": [
+            134.2713,
+            403.9016,
+            423.78275,
+            413.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "condarybeamsandthendownwardtotheabscissascale.Thecombined"
+        },
+        {
+          "bbox": [
+            425.16007,
+            400.0706,
+            431.45241,
+            410.6306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)"
+        },
+        {
+          "bbox": [
+            426.61237,
+            403.9016,
+            433.21611,
+            413.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "st"
+        },
+        {
+          "bbox": [
+            430.92011,
+            401.2106,
+            434.57219,
+            408.7706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        },
+        {
+          "bbox": [
+            433.21611,
+            403.9016,
+            485.87495,
+            413.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "iffnessofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 9,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 73,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "s Q e(cid:14)condary beams and then downward to the abscissa scale. The combined (cid:25) st(cid:15)iffness of the"
+    },
+    {
+      "bbox": [
+        125.98604,
+        417.9416,
+        485.9309,
+        427.9016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98604,
+            417.9416,
+            485.9309,
+            427.9016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "primaryandsecondaryframingissufficienttopreventpondingiftheflexibilityconstant"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "primary and secondary framing is sufficient to prevent ponding if the flexibility constant"
+    },
+    {
+      "bbox": [
+        125.99004,
+        430.6616,
+        486.06112,
+        440.6216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99004,
+            430.6616,
+            486.06112,
+            440.6216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "readfromthislatterscaleismorethanthevalueofcomputedforthegivenprimary"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "read from this latter scale is more than the value of computed for the given primary"
+    },
+    {
+      "bbox": [
+        125.99303,
+        442.0706,
+        480.35834,
+        455.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99303,
+            445.9015,
+            343.26142,
+            455.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "member;ifnot,astifferprimaryorsecondarybeam,o"
+        },
+        {
+          "bbox": [
+            341.15944,
+            442.0706,
+            347.45178,
+            452.6306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)"
+        },
+        {
+          "bbox": [
+            343.33098,
+            445.9015,
+            346.64136,
+            455.8615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "r"
+        },
+        {
+          "bbox": [
+            346.91947,
+            443.2106,
+            351.66568,
+            450.7706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)"
+        },
+        {
+          "bbox": [
+            349.21117,
+            445.9015,
+            480.35834,
+            455.8615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "combinationofboth,isrequired."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 75,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "member; if not, a stiffer primary or secondary beam, o (cid:25) r (cid:14)combination of both, is required."
+    },
+    {
+      "bbox": [
+        125.99328,
+        468.9415,
+        360.70661,
+        478.9015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99328,
+            468.9415,
+            360.70661,
+            478.9015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "AsimilarproceduremustbefollowedusingFigure6.10.2."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 49,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "A similar procedure must be followed using Figure 6.10.2."
+    },
+    {
+      "bbox": [
+        125.99328,
+        493.1815,
+        485.94254,
+        503.1415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99328,
+            493.1815,
+            485.94254,
+            503.1415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Forroofframingconsistingofaseriesofequallyspacedwall-bearingbeams,thestiffness"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "For roof framing consisting of a series of equally spaced wall-bearing beams, the stiffness"
+    },
+    {
+      "bbox": [
+        125.99328,
+        509.2615,
+        486.07935,
+        519.2215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99328,
+            509.2615,
+            486.07935,
+            519.2215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "shallbeevaluatedasfollows.Thebeamsareconsideredassecondarymemberssupported"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "shall be evaluated as follows. The beams are considered as secondary members supported"
+    },
+    {
+      "bbox": [
+        125.99328,
+        525.2215,
+        485.96653,
+        535.1815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99328,
+            525.2215,
+            485.96653,
+            535.1815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "onaninfinitelystiffprimarymember.Forthiscase,enterFigure6.10.2withthecomputed"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "on an infinitely stiff primary member. For this case, enter Figure 6.10.2 with the computed"
+    },
+    {
+      "bbox": [
+        125.99328,
+        541.1815,
+        485.89209,
+        551.1415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99328,
+            541.1815,
+            485.89209,
+            551.1415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "stressindex.Thelimitingvalueofisdeterminedbytheinterceptofahorizontalline"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "stress index . The limiting value of is determined by the intercept of a horizontal line"
+    },
+    {
+      "bbox": [
+        175.07794,
+        552.5905,
+        286.97288,
+        563.1505
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            175.07794,
+            552.5905,
+            182.33996,
+            563.1505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "Q"
+        },
+        {
+          "bbox": [
+            181.80005,
+            553.7305,
+            185.45214,
+            561.2905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        },
+        {
+          "bbox": [
+            277.56076,
+            552.5905,
+            283.8531,
+            563.1505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)"
+        },
+        {
+          "bbox": [
+            283.32079,
+            553.7305,
+            286.97288,
+            561.2905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 9,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "Q(cid:15) (cid:25)(cid:15)"
+    },
+    {
+      "bbox": [
+        125.99628,
+        557.2615,
+        335.84568,
+        567.2215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99628,
+            557.2615,
+            335.84568,
+            567.2215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "representingthevalueandthecurvefor."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 35,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "representing the value and the curve for ."
+    },
+    {
+      "bbox": [
+        192.60036,
+        568.6705,
+        333.31885,
+        579.2305
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            192.60036,
+            568.6705,
+            199.86238,
+            579.2305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "Q"
+        },
+        {
+          "bbox": [
+            199.32057,
+            569.8105,
+            202.97266,
+            577.3705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        },
+        {
+          "bbox": [
+            302.99731,
+            568.6705,
+            309.28965,
+            579.2305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)"
+        },
+        {
+          "bbox": [
+            308.76024,
+            569.8105,
+            313.50644,
+            577.3705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)"
+        },
+        {
+          "bbox": [
+            316.79993,
+            568.6705,
+            333.31885,
+            579.2305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "=0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 11,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "Q(cid:15) (cid:25)(cid:14) =0"
+    },
+    {
+      "bbox": [
+        125.99415,
+        582.2215,
+        485.99824,
+        592.1815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99415,
+            582.2215,
+            485.99824,
+            592.1815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Forroofframingconsistingofmetaldeckspanningbetweenbeamssupportedoncolumns,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "For roof framing consisting of metal deck spanning between beams supported on columns,"
+    },
+    {
+      "bbox": [
+        125.99365,
+        598.1815,
+        485.85793,
+        608.1415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99365,
+            598.1815,
+            485.85793,
+            608.1415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "thestiffnessshallbeevaluatedasfollows.EmployFigure6.10.1or6.10.2usingasthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "the stiffness shall be evaluated as follows. Employ Figure 6.10.1 or 6.10.2 using as the"
+    },
+    {
+      "bbox": [
+        459.12052,
+        609.5905,
+        468.53162,
+        620.1505
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            459.12052,
+            609.5905,
+            465.41287,
+            620.1505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)"
+        },
+        {
+          "bbox": [
+            464.87954,
+            610.7305,
+            468.53162,
+            618.2905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "(cid:25)(cid:15)"
+    },
+    {
+      "bbox": [
+        125.99065,
+        614.2615,
+        371.98867,
+        624.2215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99065,
+            614.2615,
+            371.98867,
+            624.2215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "flexibilityconstantfora1mwidthoftheroofdeck(S=1.0)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "flexibility constant for a 1 m width of the roof deck (S = 1.0)."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 43,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 10"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 928,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "3976 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   10.16.2 Improved Design for Ponding The provisions given below are permitted to be used when a more exact determination of framing stiffness is needed than that given in Sec 10.16.1. For primary members, the stress index shall be Q(cid:14)= ¯Ê.ÍK”E (cid:8)â(cid:8)â±(cid:14) (6.10.274) For secondary members, the stress index shall be Q(cid:15)= ¯Ê.ÍK”E (cid:8)â(cid:8)â±(cid:15) (6.10.275) Where, WF = stress due to the load combination (D + R) (cid:30) = nominal dead load R = nominal load due to rainwater or snow, exclusive of the ponding contribution, MPa. For roof framing consisting of primary and secondary members, the combined stiffness shall be evaluated as follows: enter Figure 6.10.1 at the level of the computed stress index Q(cid:14) determined for the primary beam; move horizontally to the computed (cid:25)(cid:15) value of the secondary beams and then downward to the abscissa scale. The combined stiffness of the primary and secondary framing is sufficient to prevent ponding if the flexibility constant read from this latter scale is more than the value of (cid:25)(cid:14) computed for the given primary member; if not, a stiffer primary or secondary beam, or combination of both, is required. A similar procedure must be followed using Figure 6.10.2. For roof framing consisting of a series of equally spaced wall-bearing beams, the stiffness shall be evaluated as follows. The beams are considered as secondary members supported on an infinitely stiff primary member. For this case, enter Figure 6.10.2 with the computed stress index Q(cid:15). The limiting value of (cid:25)(cid:15) is determined by the intercept of a horizontal line representing the Q(cid:15)  value and the curve for (cid:25)(cid:14)=0. For roof framing consisting of metal deck spanning between beams supported on columns, the stiffness shall be evaluated as follows. Employ Figure 6.10.1 or 6.10.2 using as (cid:25)(cid:15)  the flexibility constant for a 1 m width of the roof deck (S = 1.0). BNBC 2020Part VIChapter 10",
+  "raw_text": "3976 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n10.16.2 Improved Design for Ponding\nThe provisions given below are permitted to be used when a more exact determination of\nframing stiffness is needed than that given in Sec 10.16.1.\nFor primary members, the stress index shall be\n(6.10.274)\nÊ.ÍK”E (cid:8)â\nQ(cid:14) = ¯ ±\n(cid:8)â\n(cid:14)\nFor secondary members, the stress index shall be\n(6.10.275)\nÊ.ÍK”E (cid:8)â\nQ(cid:15) = ¯ ±\n(cid:8)â\n(cid:15)\nWhere,\n= stress due to the load combination (D + R)\nWF\n= nominal dead load\n(cid:30)\nR = nominal load due to rainwater or snow, exclusive of the ponding contribution,\nMPa.\nFor roof framing consisting of primary and secondary members, the combined stiffness\nshall be evaluated as follows: enter Figure 6.10.1 at the level of the computed stress index\ndetermined for the primary beam; move horizontally to the computed value of the\ns Q e(cid:14)condary beams and then downward to the abscissa scale. The combined (cid:25) st(cid:15)iffness of the\nprimary and secondary framing is sufficient to prevent ponding if the flexibility constant\nread from this latter scale is more than the value of computed for the given primary\nmember; if not, a stiffer primary or secondary beam, o (cid:25) r (cid:14)combination of both, is required.\nA similar procedure must be followed using Figure 6.10.2.\nFor roof framing consisting of a series of equally spaced wall-bearing beams, the stiffness\nshall be evaluated as follows. The beams are considered as secondary members supported\non an infinitely stiff primary member. For this case, enter Figure 6.10.2 with the computed\nstress index . The limiting value of is determined by the intercept of a horizontal line\nQ(cid:15) (cid:25)(cid:15)\nrepresenting the value and the curve for .\nQ(cid:15) (cid:25)(cid:14) =0\nFor roof framing consisting of metal deck spanning between beams supported on columns,\nthe stiffness shall be evaluated as follows. Employ Figure 6.10.1 or 6.10.2 using as the\n(cid:25)(cid:15)\nflexibility constant for a 1 m width of the roof deck (S = 1.0).\nBNBC 2020 Part VI Chapter 10",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

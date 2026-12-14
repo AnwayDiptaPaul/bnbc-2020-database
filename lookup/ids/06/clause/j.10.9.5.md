@@ -1,0 +1,1 @@
+- [Anchorage: The tension reinforcement shall be provided with full anchorage](../../../records/87/873fedf1d94f61f4f60a697e504983be4cf9725b286ce8bcd1d5010b0e0eb45f.json) · PDF 1256

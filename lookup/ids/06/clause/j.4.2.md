@@ -1,0 +1,1 @@
+- [The shear strength of slabs in the vicinity of columns, concentrated loads or](../../../records/cb/cbef25b5efa5fa4809cb37c8b40b97a40c76648f7900fda317bafd01996ddec4.json) · PDF 1248

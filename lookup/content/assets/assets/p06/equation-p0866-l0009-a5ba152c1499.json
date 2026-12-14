@@ -1,0 +1,253 @@
+{
+  "bbox": [
+    439.32346,
+    214.7816,
+    486.07664,
+    224.7416
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 9,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.173b:at:pdf-0866-line-0009",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.173b",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.173b",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 866,
+  "raw_line_sha256": "52d56811cecc30d6055decb33dc59323880dd46d021838b5cf107f84093d8013",
+  "raw_page": "raw/part-06/page-0866.json",
+  "raw_page_sha256": "f2853812eeac69a0a0c90f2710087154b21c9695d558acdd5cb4094e3646b449",
+  "raw_text": "(6.10.173b)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        115.7814,
+        486.06255,
+        125.7417
+      ],
+      "line": 3,
+      "text": "the direction of loading, or a long-slotted hole with the slot parallel to the direction of the"
+    },
+    {
+      "bbox": [
+        125.99491,
+        130.7817,
+        181.68848,
+        140.7417
+      ],
+      "line": 4,
+      "text": "bearing force:"
+    },
+    {
+      "bbox": [
+        144.00063,
+        151.7817,
+        460.78242,
+        161.7417
+      ],
+      "line": 5,
+      "text": "(a) When deformation at the bolt hole at service load is a design consideration"
+    },
+    {
+      "bbox": [
+        439.92331,
+        172.7816,
+        486.07649,
+        182.7417
+      ],
+      "line": 6,
+      "text": "(6.10.173a)"
+    },
+    {
+      "bbox": [
+        197.99984,
+        184.3539,
+        314.44813,
+        195.3939
+      ],
+      "line": 7,
+      "text": "J(cid:11) =1.2=(cid:5)(cid:18) (cid:24) — 2.4(cid:17)(cid:18) (cid:24)"
+    },
+    {
+      "bbox": [
+        143.99466,
+        193.7816,
+        478.66488,
+        203.7416
+      ],
+      "line": 8,
+      "text": "(b) When deformation at the bolt hole at service load is not a design consideration"
+    },
+    {
+      "bbox": [
+        439.32346,
+        214.7816,
+        486.07664,
+        224.7416
+      ],
+      "line": 9,
+      "text": "(6.10.173b)"
+    },
+    {
+      "bbox": [
+        197.99985,
+        226.3538,
+        314.44814,
+        237.3938
+      ],
+      "line": 10,
+      "text": "J(cid:11) =1.5=(cid:5)(cid:18) (cid:24) — 3.0(cid:17)(cid:18) (cid:24)"
+    },
+    {
+      "bbox": [
+        125.99492,
+        236.7416,
+        486.13394,
+        246.7016
+      ],
+      "line": 11,
+      "text": "For a bolt in a connection with long-slotted holes with the slot perpendicular to the direction"
+    },
+    {
+      "bbox": [
+        125.99492,
+        252.7016,
+        160.07945,
+        262.6616
+      ],
+      "line": 12,
+      "text": "of force:"
+    },
+    {
+      "bbox": [
+        439.92332,
+        272.7416,
+        486.07649,
+        282.7016
+      ],
+      "line": 13,
+      "text": "(6.10.173c)"
+    },
+    {
+      "bbox": [
+        197.99985,
+        284.3138,
+        314.44814,
+        295.3538
+      ],
+      "line": 14,
+      "text": "J(cid:11) =1.0=(cid:5)(cid:18) (cid:24) — 2.0(cid:17)(cid:18) (cid:24)"
+    },
+    {
+      "bbox": [
+        125.99492,
+        294.7016,
+        485.87384,
+        304.6616
+      ],
+      "line": 15,
+      "text": "For connections made using bolts that pass completely through an unstiffened box member"
+    },
+    {
+      "bbox": [
+        125.99492,
+        310.7816,
+        294.44435,
+        320.7416
+      ],
+      "line": 16,
+      "text": "or HSS see Sec 10.10.7 and Eq. 6.10.180,"
+    },
+    {
+      "bbox": [
+        125.99492,
+        330.7016,
+        155.12089,
+        340.6616
+      ],
+      "line": 17,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        157.92025,
+        350.7416,
+        274.87878,
+        360.7016
+      ],
+      "line": 18,
+      "text": "= nominal bolt diameter, mm"
+    },
+    {
+      "bbox": [
+        143.99965,
+        362.1506,
+        150.11281,
+        372.7106
+      ],
+      "line": 19,
+      "text": "(cid:17)"
+    },
+    {
+      "bbox": [
+        158.87982,
+        370.6616,
+        435.62377,
+        380.6216
+      ],
+      "line": 20,
+      "text": "= specified minimum tensile strength of the connected material, MPa"
+    },
+    {
+      "bbox": [
+        148.4392,
+        383.2106,
+        153.33631,
+        390.7706
+      ],
+      "line": 21,
+      "text": "(cid:24)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0866-l0009-a5ba152c1499.png",
+    "pdf_page": 866,
+    "pixel_bbox": [
+      367,
+      572,
+      1506,
+      723
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "a4b683e9d1ec4810515ea9eafd926e92d57d7cfd5538c387181ce6516cd2db5b",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    190.7816,
+    501.84,
+    240.7416
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.10.3.10"
+  ],
+  "transcription_status": "not_transcribed"
+}

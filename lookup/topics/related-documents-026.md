@@ -1,0 +1,42 @@
+# related-documents
+
+- [DAP Table 6.14 detention and retention areas · WSR-001](../records/04/0469d52450353dcbdb64d8be2396602d4ec3e2dfe406ffec18edef2a9d627750.json) · `dap:2022-2035:v1:table:6.14:wsr-001`
+- [DAP Table 6.14 detention and retention areas · WSR-002](../records/3f/3fe2e006d34ece52087b42d50e6c9d4b070b81ca2d76f5576c1ad6861dca0d05.json) · `dap:2022-2035:v1:table:6.14:wsr-002`
+- [DAP Table 6.14 detention and retention areas · WSR-003](../records/e8/e8c7b3c51cab98d6643e73b436d515cb064963c00e1c5c6ad2175d1b97c060ce.json) · `dap:2022-2035:v1:table:6.14:wsr-003`
+- [DAP Table 6.14 detention and retention areas · WSR-004](../records/dd/dd602133cadbf0a6bbb1b7e46c9aa5f88a3c6d4794669370ca3f177ee84945bc.json) · `dap:2022-2035:v1:table:6.14:wsr-004`
+- [DAP Table 6.14 detention and retention areas · WSR-005](../records/d7/d7e4713325acfa3345641376d76e12db47e97b69063f120107053291f306bc02.json) · `dap:2022-2035:v1:table:6.14:wsr-005`
+- [DAP Table 6.14 detention and retention areas · WSR-006](../records/32/327491808cfe25c4641a9f188fe08a82d009124ab2516869e934bea08ba21776.json) · `dap:2022-2035:v1:table:6.14:wsr-006`
+- [DAP Table 6.14 detention and retention areas · WSR-007](../records/d8/d8bcbb0928d7086de1474e13e3829a44f9c4a7bea83cec2f353b9dab0b58cf37.json) · `dap:2022-2035:v1:table:6.14:wsr-007`
+- [DAP Table 6.14 detention and retention areas · WSR-008](../records/b2/b29b0480b64f528c0e987bbc3536da0c1eff194a6e6bc0b6f5fa2c26da94a8bf.json) · `dap:2022-2035:v1:table:6.14:wsr-008`
+- [DAP Table 6.14 detention and retention areas · WSR-009](../records/66/6617c7dc4bcd8c6e44c2ce9ed40288b802fbc73bcb9e6048279cc78936af02c1.json) · `dap:2022-2035:v1:table:6.14:wsr-009`
+- [DAP Table 6.14 detention and retention areas · WSR-TOTAL](../records/58/58129987307b835d9c93643e9a247970e9eca09d0d0eae3857227a8ee34dee04.json) · `dap:2022-2035:v1:table:6.14:wsr-total`
+- [Development within 250 m of a heritage or conservation designation](../records/38/3814f561630dcf9f920960d9f13a79f9cb068c06ee764dd95232dfd2ddcb9f8f.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:61:topic:nearby-work`
+- [Dhaka Metropolitan Area subregion extents · কেরানীগঞ্জ উপ-অঞ্চল -০০১](../records/49/498beb8ddcad2bb9ecd34ba31c94bba01ed577e3ba2ae7e29f3121226b8ed997.json) · `dap:2022-2035:v2:table:1.3:row:47`
+- [Dhaka Metropolitan Area subregion extents · কেরানীগঞ্জ উপ-অঞ্চল -০০২](../records/fb/fbce507143a3131ac04b3d5072aabe90d09964b22115a68e6c08199e9f07b297.json) · `dap:2022-2035:v2:table:1.3:row:48`
+- [Dhaka Metropolitan Area subregion extents · কেরানীগঞ্জ উপ-অঞ্চল -০০৩](../records/52/524cf21236d1e2907bfc17ecdd83221f48fec1fdc8647b6a89367685950e39f4.json) · `dap:2022-2035:v2:table:1.3:row:49`
+- [Dhaka Metropolitan Area subregion extents · কেরানীগঞ্জ উপ-অঞ্চল -০০৪](../records/1e/1ec7c050193a8b5da5e054886e76e0edc03c0e1700122393e73ced7f6bff52eb.json) · `dap:2022-2035:v2:table:1.3:row:50`
+- [Dhaka Metropolitan Area subregion extents · কেরানীগঞ্জ উপ-অঞ্চল -০০৫](../records/13/131b503e0fdbeba5abdff83e57e6c996b46c51b6185bc104d694c67a0aed38f1.json) · `dap:2022-2035:v2:table:1.3:row:51`
+- [Dhaka Metropolitan Area subregion extents · কেরানীগঞ্জ উপ-অঞ্চল -০০৬](../records/89/89b8a35cee83240559a20c1ca55fe7c4a30bd9450a61edd5622d6644fca5ed27.json) · `dap:2022-2035:v2:table:1.3:row:52`
+- [Dhaka Metropolitan Area subregion extents · কেরানীগঞ্জ উপ-অঞ্চল -০০৭](../records/4b/4b12e43c8b7dd14a997cf6a7170ce85bb23d7beca6dc3b15dc786a0e28564eef.json) · `dap:2022-2035:v2:table:1.3:row:53`
+- [Dhaka Metropolitan Area subregion extents · কেরানীগঞ্জ উপ-অঞ্চল -০০৮](../records/45/455620ab0a778d06648a144825cb37b14ad24168cc7bea8b0da6e7e870d2aa10.json) · `dap:2022-2035:v2:table:1.3:row:54`
+- [Dhaka Metropolitan Area subregion extents · গাজীপরু উপ-অঞ্চল-০০১](../records/39/39c23c1f210b2312564fc42e829fd01041ad157acce68bfae97e204328ec1e88.json) · `dap:2022-2035:v2:table:1.3:row:37`
+- [Dhaka Metropolitan Area subregion extents · গাজীপরু উপ-অঞ্চল-০০২](../records/7c/7cb19ee5f066d01f2431dd4b77809466a9589d58f492c78ffb71e92e59f3fdc6.json) · `dap:2022-2035:v2:table:1.3:row:38`
+- [Dhaka Metropolitan Area subregion extents · গাজীপরু উপ-অঞ্চল-০০৩](../records/a4/a4b06335e6289caac94029afb502e7cb9a06a334cfd98e16a86cc496b0be3191.json) · `dap:2022-2035:v2:table:1.3:row:39`
+- [Dhaka Metropolitan Area subregion extents · গাজীপরু উপ-অঞ্চল-০০৪](../records/99/9952b6d5c91a59c9a5147c5f52c908be17b20f6a492e6e14568b64b963849cf6.json) · `dap:2022-2035:v2:table:1.3:row:40`
+- [Dhaka Metropolitan Area subregion extents · গাজীপরু উপ-অঞ্চল-০০৫](../records/d9/d90c37aa7b9c441db0006f1d8ec83487d90cb9bf2b0e01e65cf38750f2495fbc.json) · `dap:2022-2035:v2:table:1.3:row:41`
+- [Dhaka Metropolitan Area subregion extents · গাজীপরু উপ-অঞ্চল-০০৬](../records/b6/b6bdc8c1d2476ecfe881dcbc098b0b4bb0558960e9fdd73b4257a872972a468e.json) · `dap:2022-2035:v2:table:1.3:row:42`
+- [Dhaka Metropolitan Area subregion extents · গাজীপরু উপ-অঞ্চল-০০৭](../records/c8/c8d69c0b7e08e1d8091113cf357785e233699226e8d28ac3e14e4aafae141c99.json) · `dap:2022-2035:v2:table:1.3:row:43`
+- [Dhaka Metropolitan Area subregion extents · গাজীপরু উপ-অঞ্চল-০০৮](../records/bc/bce54a5c6ebf54d20aaed709e8e097c03bb745a768594575dd6ff46b06ad8b63.json) · `dap:2022-2035:v2:table:1.3:row:44`
+- [Dhaka Metropolitan Area subregion extents · গাজীপরু উপ-অঞ্চল-০০৯](../records/94/94dae6420413674602091a11afc3ef6552e9106b5d42b10c79e8814842685cfa.json) · `dap:2022-2035:v2:table:1.3:row:45`
+- [Dhaka Metropolitan Area subregion extents · গাজীপরু উপ-অঞ্চল-০১০](../records/db/db6e43acbb7b2c17af5af7069332fdc6483a38c7c86d6bedac3f66c8541f2196.json) · `dap:2022-2035:v2:table:1.3:row:46`
+- [Dhaka Metropolitan Area subregion extents · ঢাকা উপ-অঞ্চল-সংরক্ষিত এলাকা](../records/30/30fa50c989bd6fb4f2a2fa83b551bfe6e1997e026c2f69fd2b8dae51596fde36.json) · `dap:2022-2035:v2:table:1.3:row:27`
+- [Dhaka Metropolitan Area subregion extents · ঢাকা উপ-অঞ্চল-০০১](../records/0e/0e2e33a10713f8afeae1d839170ea2d39a9838847cd418b6822e00e86de03ed4.json) · `dap:2022-2035:v2:table:1.3:row:1`
+- [Dhaka Metropolitan Area subregion extents · ঢাকা উপ-অঞ্চল-০০২](../records/09/0928bb7958bd80dd18b8b174ab9cb6c0ae0667273316b3785f0e40d1e57c4f0b.json) · `dap:2022-2035:v2:table:1.3:row:2`
+- [Dhaka Metropolitan Area subregion extents · ঢাকা উপ-অঞ্চল-০০৩](../records/c8/c8a695aaee192e58112ed4a1dd1bb1056bf92a1eb0719bf1165d2a723df6dbb2.json) · `dap:2022-2035:v2:table:1.3:row:3`
+- [Dhaka Metropolitan Area subregion extents · ঢাকা উপ-অঞ্চল-০০৪](../records/6f/6ffad01484e5ef4baa2493d860191e5a5d830dc78f1d940ab32c59a6b07c199c.json) · `dap:2022-2035:v2:table:1.3:row:4`
+- [Dhaka Metropolitan Area subregion extents · ঢাকা উপ-অঞ্চল-০০৫](../records/42/42c8a5ad625fbf23221ac01f4ce681c75fcba92b611ea76069cae9388d3c57e9.json) · `dap:2022-2035:v2:table:1.3:row:5`
+- [Dhaka Metropolitan Area subregion extents · ঢাকা উপ-অঞ্চল-০০৬](../records/8b/8b078260c5ce8ac20d7d82c81ce402ed58aaea548ad685dd09c44322aa0be788.json) · `dap:2022-2035:v2:table:1.3:row:6`
+- [Dhaka Metropolitan Area subregion extents · ঢাকা উপ-অঞ্চল-০০৭](../records/15/15cfededd0ab42d3f118487878b088145e3cb35a816fd44e90a8fd038033b05a.json) · `dap:2022-2035:v2:table:1.3:row:7`
+- [Dhaka Metropolitan Area subregion extents · ঢাকা উপ-অঞ্চল-০০৮](../records/29/298a62110c66126ae38a7a6a5c1a54cf95ac89ee057128403a053c5b12ed4985.json) · `dap:2022-2035:v2:table:1.3:row:8`
+- [Dhaka Metropolitan Area subregion extents · ঢাকা উপ-অঞ্চল-০০৯](../records/83/8321551692138ea2bfc8416388c70892804b10ce8205ca781eb8ba96ed9b3b95.json) · `dap:2022-2035:v2:table:1.3:row:9`
+- [Dhaka Metropolitan Area subregion extents · ঢাকা উপ-অঞ্চল-০১০](../records/4d/4d81c42fdfe5cda9cf1c4b30ec5041c5e6916509697994c6ba8dbc4e78b5ffb8.json) · `dap:2022-2035:v2:table:1.3:row:10`

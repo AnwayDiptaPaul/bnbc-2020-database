@@ -1,0 +1,1 @@
+- [Erection Drawings](../../../records/f7/f7401d89b44bec1119e1cb466864f18b0c7a22e2eb164e7a6b77525f626c3bd5.json) · PDF 1338

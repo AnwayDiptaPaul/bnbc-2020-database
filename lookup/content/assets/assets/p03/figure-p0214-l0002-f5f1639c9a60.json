@@ -1,0 +1,74 @@
+{
+  "bbox": [
+    184.44011,
+    346.3014,
+    427.44548,
+    356.2614
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "identity_reconciliation": {
+    "case_id": "A05-02",
+    "classification": "caption_candidate",
+    "kind": "figure",
+    "occurrence_id": "bnbc:2020:p03:figure:3.D.33:at:pdf-0214-line-0002-char-0000",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Caption/formula is a source definition or explicitly repeated source expression.",
+    "review_scope": "source identity/layout only; all values/conditions unreviewed"
+  },
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.33:at:pdf-0214-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.33",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.33",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 214,
+  "raw_line_sha256": "1688fc380d27430ab25685a37e7958a35a07ba614dcf825b9ff13b86e0e52c96",
+  "raw_page": "raw/part-03/page-0214.json",
+  "raw_page_sha256": "153eab55819654f4d81cb4e7e5308ddef13d9f12470b15dfae52cb7603f1d5aa",
+  "raw_text": "Figure 3.D.33 Accessible shower stall for wheelchair user",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0214-l0002-f5f1639c9a60.png",
+    "pdf_page": 214,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "2e9f0220f4f331d502f39cdc84bbefb8ad7edea6311e68a5abd446934633d260",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.20.3"
+  ],
+  "text_offset": 0
+}

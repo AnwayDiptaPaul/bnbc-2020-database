@@ -1,0 +1,1 @@
+- [SRSS · Square Root of the Sum of the Squares](../../../records/77/77d45365b08e58e4b17fffd3a5956ae3fe6a2bc12b09d6d16c0fbc83cdb47954.json) · PDF 14

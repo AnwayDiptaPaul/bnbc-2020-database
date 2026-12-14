@@ -1,0 +1,42 @@
+# concrete-materials
+
+- [A strength test shall be the average of the strengths of at least two 150](../records/2c/2c7e00b9990970e8b86982107002962f0c38f478aacfaa8e1136f8686a4e2f9c.json) · `bnbc:2020:p06:chapter:5:clause:5.12.2.4`
+- [Accelerated Curing](../records/f6/f61b2c2caaed57290075f84851aad695e1b5cc2dbd5dd45eb25db40bdfc3e517.json) · `bnbc:2020:p06:chapter:5:clause:5.11.3`
+- [Accelerated curing shall provide a compressive strength of the concrete at](../records/f2/f2ea0f366736764e6c8cc6d29ec2ca3f6e4785a7764908badfee13aebdcbc207.json) · `bnbc:2020:p06:chapter:5:clause:5.11.3.2`
+- [Admixture used in the work shall be the same as that used in the concrete](../records/d5/d5cf460d6653f6622d4c9ca6527b3016f8fb9dbbb6eac4adb4d8476528db6f9d.json) · `bnbc:2020:p06:chapter:5:clause:5.2.4.2`
+- [Admixtures](../records/b8/b8623ced2ded2435eb2f10318f44dfc620a8ac6cd2d18f714bf553b106e50a3c.json) · `bnbc:2020:p06:chapter:5:clause:5.2.4`
+- [Admixtures containing chloride other than impurities from admixture](../records/01/01a07c4c3e5fea2ae34cee6a6f4f97a60e162d2e7fe39084b237d5096c7f8381.json) · `bnbc:2020:p06:chapter:5:clause:5.2.4.3`
+- [After concreting is started, it shall be carried on as a continuous operation](../records/9d/9d6f95708e56ffb496c09a70644ce9cf1992381c9284b7d290a0ce68488021fb.json) · `bnbc:2020:p06:chapter:5:clause:5.10.5`
+- [Aggregate](../records/d0/d083ef3e199157b09d664ad4192586d4c27952afccdb091b7d2b8b40715ade62.json) · `bnbc:2020:p06:chapter:5:clause:5.17.3`
+- [Aggregates](../records/f9/f904ae0c4de6a8ee3e626562ead5e202addd5813c747d3c862c604e8ebe731fd.json) · `bnbc:2020:p06:chapter:5:clause:5.2.2`
+- [Air entraining admixtures, if used in concrete, shall conform to](../records/b9/b9f0db693dd419de07ae42b74f724e5a3da29fa4f5ed49205d6324ba47718194.json) · `bnbc:2020:p06:chapter:5:clause:5.2.4.4`
+- [All concrete shall be mixed thoroughly until there is a uniform distribution](../records/29/294af3dc198b7596478a61c1573de8d7b03e4903a1688e6db3f31deecdcdfe9e.json) · `bnbc:2020:p06:chapter:5:clause:5.8.1`
+- [All concrete shall be thoroughly consolidated by suitable means during](../records/7d/7d818cef4d2279f4532c320fba5f0bd4c0f8e9d039781ee4e5fa603239dbd758.json) · `bnbc:2020:p06:chapter:5:clause:5.10.8`
+- [Average Strength Reduction](../records/c4/c4374c1de70ac49e4680907e4389d37c0dfeaae473e1b17901e99197e291a786.json) · `bnbc:2020:p06:chapter:5:clause:5.6.4`
+- [Beams, girders, haunches, drop panels and capitals shall be placed](../records/3c/3c378516870ad9b57151be0f15e678ada15dda8725ca78920b0f70c4d86508e9.json) · `bnbc:2020:p06:chapter:5:clause:5.16.4.6`
+- [Beams, girders, or slabs supported by columns or walls shall not be cast](../records/62/6233cce2d6de1a1267b8fd665790ef25808aa86d88289b8c02935c25771bf3fd.json) · `bnbc:2020:p06:chapter:5:clause:5.16.4.5`
+- [Calcium chloride shall not be used as an admixture in concrete exposed to](../records/b2/b2bc94aced9d3e19a9e3570896bad76df9bfafc59628ea936d8f80f4a17fd643.json) · `bnbc:2020:p06:chapter:5:clause:5.5.2.2`
+- [Cement](../records/c3/c330cc8240403b7ef83025e85b83d10727bd2002223ee6977e6ff870e2fa1722.json) · `bnbc:2020:p06:chapter:5:clause:5.2.1`
+- [Cement shall conform to one of the following specifications:](../records/a1/a1bd1a62c5b9d4217cd15f835e77aa913cd6c2a73e1412ae9bf364d2edd566f5.json) · `bnbc:2020:p06:chapter:5:clause:5.2.1.1`
+- [Cement used in the construction shall be the same as that used in the](../records/c5/c517f24603f6ba288dc1484f6573141552fb8bd6795c6b171b01a200ca71a7b9.json) · `bnbc:2020:p06:chapter:5:clause:5.2.1.2`
+- [Coarse aggregate made from Grade A brick as specified in BDS 208](../records/00/0072c6bbc5e133d31ed0eda3311458a184794072eb74f5c20e0b52c09b91773a.json) · `bnbc:2020:p06:chapter:5:clause:5.2.2.3`
+- [Concrete (other than high early strength) shall be maintained above 10oC](../records/2b/2bf3ed56b92387d1714b878fc9fe93b4bfd3a96b296e8a149b2caf41fda9210f.json) · `bnbc:2020:p06:chapter:5:clause:5.11.1`
+- [Concrete aggregates shall conform to the standards “Coarse and Fine](../records/62/624b857fa63aafff7a954f348c4f550af869664043604fff77caeb58ed193507.json) · `bnbc:2020:p06:chapter:5:clause:5.2.2.1`
+- [Concrete cover for pipes, conduits, and fittings shall be not less than 40](../records/86/868d8b06e4600592e64991934b396091c86ca68c841b21b0984902817eb1f5ff.json) · `bnbc:2020:p06:chapter:5:clause:5.16.3.10`
+- [Concrete in an area represented by core tests shall be considered](../records/62/628c09fe7cba774a230450ee236349b440be4530fddc2d09a28fe4e1349ae6e3.json) · `bnbc:2020:p06:chapter:5:clause:5.12.5.4`
+- [Concrete Mix Proportion](../records/fb/fbca1cde70ef7e0dc28cc1f38d7636ffbaf523a98017fe34dd17553370ba15ed.json) · `bnbc:2020:p06:chapter:5:clause:5.6`
+- [Concrete proportioned by water cement ratio limits prescribed in Table 6.5.6](../records/54/5462f23f745dedede6d57ede4339680aa529097ff791ff15126b2a3f27588029.json) · `bnbc:2020:p06:chapter:5:clause:5.6.3.3`
+- [Concrete shall be conveyed from the mixer to the place of final deposit by](../records/60/60b57a3cd91c8d8b3e3662b91f3cffd1217e2860afd034771f65bac2ebad8a5c.json) · `bnbc:2020:p06:chapter:5:clause:5.9.1`
+- [Concrete shall be deposited as near its final position as practical to avoid](../records/c9/c9fbef8f153641f352bf1587dfe51d5d0c8162b0f23003fdf519e60aa4a5b72f.json) · `bnbc:2020:p06:chapter:5:clause:5.10.1`
+- [Concrete shall be proportioned to provide an average compressive](../records/69/69d0b347a1ce4f856633b4dacf9e002df7d7ca4d2b122ea221b2e606a91791f8.json) · `bnbc:2020:p06:chapter:5:clause:5.12.1.1`
+- [Concrete that has partially hardened or been contaminated by foreign](../records/4f/4f44cffeeb72818f3e6a52f0b53e8f051def696af8bc8ca5110e65e29f28a10e.json) · `bnbc:2020:p06:chapter:5:clause:5.10.3`
+- [Concrete to be exposed to sulphate containing solutions or soils shall](../records/3a/3a9bcdaf48b9630e65aae2ab406b61a98b89dc2441cf357cd5f82da88e226550.json) · `bnbc:2020:p06:chapter:5:clause:5.5.2.1`
+- [Concreting in Adverse Weather](../records/31/311d3a7220018f2798329753543f9c513b1fd0ca9f487798ab746a7703bfa241.json) · `bnbc:2020:p06:chapter:5:clause:5.14`
+- [Concreting shall be avoided during periods of near freezing weather.](../records/62/62267d31804a251ecc4b8007aaab57dbac0e9a687b928b3ae2ad70d9d585ee8b.json) · `bnbc:2020:p06:chapter:5:clause:5.14.1`
+- [Concreting shall be carried on at such a rate that concrete is at all times](../records/f7/f7d0dabedbb2cffa436912664c8c0a9887b728c2057046514416f315121d852f.json) · `bnbc:2020:p06:chapter:5:clause:5.10.2`
+- [Conduits and Pipes Embedded in Concrete](../records/4a/4a61dc008d0d2f50855c0acf70e5962832d9e50e79a77c52c2576d367a56b8e3.json) · `bnbc:2020:p06:chapter:5:clause:5.16.3`
+- [Conduits and pipes of aluminium shall not be embedded in structural](../records/5f/5f06b9ed0c243226121af7273f690a66ed4051944082b73660b9ce21b4a5c553.json) · `bnbc:2020:p06:chapter:5:clause:5.16.3.2`
+- [Conduits and pipes, with their fittings, embedded within a column shall](../records/5a/5a70bee4a2702c07d6edcb92c4bccee2be3c4374b4a4cb802832c83b814402eb.json) · `bnbc:2020:p06:chapter:5:clause:5.16.3.4`
+- [Conduits, pipes and sleeves of any materials not harmful to concrete and](../records/b3/b3dd0991f65c5a4f25621cdf5136905a145bcff447c1559718ac3b0d072ca803.json) · `bnbc:2020:p06:chapter:5:clause:5.16.3.1`
+- [Conduits, pipes, and sleeves passing through a slab, wall, or beam shall](../records/a9/a986a50793ecd94ff40d72560929abc264ddf179b6748db3c28e6292e0a04351.json) · `bnbc:2020:p06:chapter:5:clause:5.16.3.3`
+- [Constituents Of Concrete](../records/75/759ab610838df0da452c41c17b0b0b003f2a53b490b3da1197c2a0467faecc6b.json) · `bnbc:2020:p06:chapter:5:clause:5.2`

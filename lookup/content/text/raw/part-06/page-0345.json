@@ -1,0 +1,1652 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3393\nFigure 6.3.6. Machine foundation supported on a soil mass\n3.20.2.5 Determination of parameters for vibration analysis\nFor vibration analysis of a machine foundation, the parameters m, c and k are required.\nThese parameters can be determined as under.\nMass (m):\nWhen a machine vibrates, some portion of the supporting soil mass also vibrates. The\nvibrating soil is known as the participating mass or in-phase soil mass. Therefore, the\ntotal mass of the system is equal to the mass of the foundation block and machine\n5\nand the mass of the participating soil. Thus Ô (cid:25)Õ\n5\n( (cid:26))\n(6.3.51)\n5 5 5\n5 (cid:25)+ (cid:26)\nUnfortunately, there is no rational method to determine the magnitude of . It is usually\n5\nrelated to the mass of the soil in the pressure bulb. The value of ge(cid:26)nerally varies\n5\nbetween zero and . In other words, the total mass varies betwe(cid:26)e n and in\n5 5 5 5\nmost cases. (cid:25) ( ) (cid:25) 2 (cid:25)\nSpring Stiffness (k):\nThe spring stiffness depends upon the type of soil, embedment of the foundation block,\nthe contact area and the contact pressure distribution. The following are the common\nmethods.\nLaboratory Test:\nA triaxial test with vertical vibrations is conducted to determine Young’s modulus .\nAlternatively, the modulus of rigidity is determined conducting the test u n(%de)r\ntorsional vibration, and is obtained indi(r,ec)tly from the relation, , where\nC\nµ is Poisson’s ratio. The% stiffness is determined as % 52,(1+ )\n(m)\n(cid:13)TH (6.3.52)\nw\nm 5\nB\nBNBC 2020 Part VI Chapter 3",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.88794,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.88794,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213393"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3393"
+    },
+    {
+      "bbox": [
+        192.71989,
+        244.095,
+        419.18198,
+        253.095
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            192.71989,
+            244.095,
+            419.18198,
+            253.095
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.0,
+          "text": "Figure6.3.6.Machinefoundationsupportedonasoilmass"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 49,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.0
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Figure 6.3.6. Machine foundation supported on a soil mass"
+    },
+    {
+      "bbox": [
+        125.9999,
+        268.72263,
+        371.50679,
+        278.60463
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            268.72263,
+            371.50679,
+            278.60463
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "3.20.2.5Determinationofparametersforvibrationanalysis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "3.20.2.5 Determination of parameters for vibration analysis"
+    },
+    {
+      "bbox": [
+        126.0019,
+        287.68263,
+        485.81325,
+        297.56483
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0019,
+            287.68263,
+            485.81325,
+            297.56483
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "Forvibrationanalysisofamachinefoundation,theparametersm,candkarerequired."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "For vibration analysis of a machine foundation, the parameters m, c and k are required."
+    },
+    {
+      "bbox": [
+        126.00213,
+        300.64283,
+        310.61545,
+        310.52483
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00213,
+            300.64283,
+            310.61545,
+            310.52483
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "Theseparameterscanbedeterminedasunder."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "These parameters can be determined as under."
+    },
+    {
+      "bbox": [
+        126.00213,
+        319.72283,
+        166.65714,
+        329.60483
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00213,
+            319.72283,
+            166.65714,
+            329.60483
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "Mass(m):"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "Mass (m):"
+    },
+    {
+      "bbox": [
+        125.9999,
+        338.68283,
+        485.90831,
+        348.56483
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            338.68283,
+            485.90831,
+            348.56483
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "Whenamachinevibrates,someportionofthesupportingsoilmassalsovibrates.The"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "When a machine vibrates, some portion of the supporting soil mass also vibrates. The"
+    },
+    {
+      "bbox": [
+        125.9999,
+        351.64283,
+        485.78338,
+        361.52483
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            351.64283,
+            485.78338,
+            361.52483
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "vibratingsoilisknownastheparticipatingmassorin-phasesoilmass.Therefore,the"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "vibrating soil is known as the participating mass or in-phase soil mass. Therefore, the"
+    },
+    {
+      "bbox": [
+        125.9999,
+        364.72283,
+        461.20141,
+        374.60483
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            364.72283,
+            461.20141,
+            374.60483
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "totalmassofthesystemisequaltothemassofthefoundationblockandmachine"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "total mass of the system is equal to the mass of the foundation block and machine"
+    },
+    {
+      "bbox": [
+        468.96004,
+        372.24116,
+        477.29066,
+        382.20116
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            468.96004,
+            372.24116,
+            477.29066,
+            382.20116
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 9.96,
+          "text": "5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "IIZKYS+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "5"
+    },
+    {
+      "bbox": [
+        126.01487,
+        377.68283,
+        486.02359,
+        388.13732
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.01487,
+            377.68283,
+            321.23157,
+            387.56483
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "andthemassoftheparticipatingsoil.Thus"
+        },
+        {
+          "bbox": [
+            464.39972,
+            378.17732,
+            468.86326,
+            388.13732
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "Ô"
+        },
+        {
+          "bbox": [
+            476.76019,
+            378.50132,
+            480.92825,
+            385.46132
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)"
+        },
+        {
+          "bbox": [
+            481.56005,
+            378.17732,
+            486.02359,
+            388.13732
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "Õ"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 37,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "and the mass of the participating soil. Thus Ô (cid:25)Õ"
+    },
+    {
+      "bbox": [
+        184.31908,
+        385.20116,
+        192.64971,
+        395.16116
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            184.31908,
+            385.20116,
+            192.64971,
+            395.16116
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 9.96,
+          "text": "5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "IIZKYS+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "5"
+    },
+    {
+      "bbox": [
+        180.11908,
+        390.77732,
+        200.8051,
+        400.73732
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            180.11908,
+            390.77732,
+            184.24463,
+            400.73732
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "("
+        },
+        {
+          "bbox": [
+            192.71909,
+            391.46132,
+            196.08133,
+            398.42132
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        },
+        {
+          "bbox": [
+            196.67955,
+            390.77732,
+            200.8051,
+            400.73732
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": ")"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "( (cid:26))"
+    },
+    {
+      "bbox": [
+        418.31265,
+        396.64283,
+        450.03807,
+        406.52483
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            418.31265,
+            396.64283,
+            450.03807,
+            406.52483
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "(6.3.51)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "(6.3.51)"
+    },
+    {
+      "bbox": [
+        198.00004,
+        404.16116,
+        252.41094,
+        414.12116
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00004,
+            404.16116,
+            252.41094,
+            414.12116
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 9.96,
+          "text": "555"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "IIZKYS+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "5 5 5"
+    },
+    {
+      "bbox": [
+        209.28057,
+        410.09732,
+        255.84157,
+        420.05732
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            209.28057,
+            410.09732,
+            216.70655,
+            420.05732
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "5"
+        },
+        {
+          "bbox": [
+            227.40007,
+            410.42132,
+            231.56814,
+            417.38132
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)"
+        },
+        {
+          "bbox": [
+            234.35983,
+            410.09732,
+            241.78581,
+            420.05732
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "+"
+        },
+        {
+          "bbox": [
+            252.47933,
+            410.42132,
+            255.84157,
+            417.38132
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "5 (cid:25)+ (cid:26)"
+    },
+    {
+      "bbox": [
+        126.0052,
+        415.72283,
+        485.88501,
+        425.60483
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0052,
+            415.72283,
+            485.88501,
+            425.60483
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "Unfortunately,thereisnorationalmethodtodeterminethemagnitudeof.Itisusually"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "Unfortunately, there is no rational method to determine the magnitude of . It is usually"
+    },
+    {
+      "bbox": [
+        421.4398,
+        423.24116,
+        429.77043,
+        433.20116
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            421.4398,
+            423.24116,
+            429.77043,
+            433.20116
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 9.96,
+          "text": "5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "IIZKYS+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "5"
+    },
+    {
+      "bbox": [
+        126.01318,
+        428.68273,
+        485.8761,
+        438.56483
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.01318,
+            428.68273,
+            430.25945,
+            438.56483
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "relatedtothemassofthesoilinthepressurebulb.Thevalueofge"
+        },
+        {
+          "bbox": [
+            429.83981,
+            429.50132,
+            433.20205,
+            436.46132
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        },
+        {
+          "bbox": [
+            430.32014,
+            428.68273,
+            485.8761,
+            438.56473
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "nerallyvaries"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 68,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "related to the mass of the soil in the pressure bulb. The value of ge(cid:26)nerally varies"
+    },
+    {
+      "bbox": [
+        403.31982,
+        436.20106,
+        411.65044,
+        446.16106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            403.31982,
+            436.20106,
+            411.65044,
+            446.16106
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 9.96,
+          "text": "5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "IIZKYS+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "5"
+    },
+    {
+      "bbox": [
+        126.00772,
+        441.64273,
+        485.89139,
+        451.52473
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00772,
+            441.64273,
+            412.61482,
+            451.52473
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "betweenzeroand.Inotherwords,thetotalmassvariesbetwe"
+        },
+        {
+          "bbox": [
+            411.71983,
+            442.46122,
+            415.08207,
+            449.42122
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        },
+        {
+          "bbox": [
+            412.6754,
+            441.64273,
+            485.89139,
+            451.52473
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "enandin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 58,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "between zero and . In other words, the total mass varies betwe(cid:26)e n and in"
+    },
+    {
+      "bbox": [
+        199.55926,
+        449.16106,
+        471.77056,
+        459.12106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            199.55926,
+            449.16106,
+            471.77056,
+            459.12106
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 9.96,
+          "text": "5555"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "IIZKYS+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "5 5 5 5"
+    },
+    {
+      "bbox": [
+        126.01426,
+        454.72273,
+        475.40815,
+        465.05722
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.01426,
+            454.72273,
+            171.42931,
+            464.60473
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "mostcases."
+        },
+        {
+          "bbox": [
+            207.35941,
+            455.42122,
+            211.52748,
+            462.38122
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)"
+        },
+        {
+          "bbox": [
+            342.71974,
+            454.73722,
+            359.4453,
+            464.69722
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "()"
+        },
+        {
+          "bbox": [
+            433.1995,
+            455.42122,
+            437.36757,
+            462.38122
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)"
+        },
+        {
+          "bbox": [
+            457.79967,
+            455.09722,
+            463.30703,
+            465.05722
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            471.24009,
+            455.42122,
+            475.40815,
+            462.38122
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 3,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 10,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "most cases. (cid:25) ( ) (cid:25) 2 (cid:25)"
+    },
+    {
+      "bbox": [
+        126.01423,
+        473.68273,
+        206.99155,
+        483.56473
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.01423,
+            473.68273,
+            206.99155,
+            483.56473
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "SpringStiffness(k):"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 19,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "Spring Stiffness (k):"
+    },
+    {
+      "bbox": [
+        125.9999,
+        492.64273,
+        485.80556,
+        502.52473
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            492.64273,
+            485.80556,
+            502.52473
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "Thespringstiffnessdependsuponthetypeofsoil,embedmentofthefoundationblock,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "The spring stiffness depends upon the type of soil, embedment of the foundation block,"
+    },
+    {
+      "bbox": [
+        125.9999,
+        505.72273,
+        485.99972,
+        515.60473
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            505.72273,
+            485.99972,
+            515.60473
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "thecontactareaandthecontactpressuredistribution.Thefollowingarethecommon"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "the contact area and the contact pressure distribution. The following are the common"
+    },
+    {
+      "bbox": [
+        125.9999,
+        518.68273,
+        162.30194,
+        528.56473
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            518.68273,
+            162.30194,
+            528.56473
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "methods."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "methods."
+    },
+    {
+      "bbox": [
+        125.9999,
+        537.64273,
+        192.81752,
+        547.52473
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            537.64273,
+            192.81752,
+            547.52473
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "LaboratoryTest:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "Laboratory Test:"
+    },
+    {
+      "bbox": [
+        125.9999,
+        556.72273,
+        486.06597,
+        566.60473
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            556.72273,
+            486.06597,
+            566.60473
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "AtriaxialtestwithverticalvibrationsisconductedtodetermineYoung’smodulus."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "A triaxial test with vertical vibrations is conducted to determine Young’s modulus ."
+    },
+    {
+      "bbox": [
+        126.01487,
+        569.68273,
+        485.91576,
+        580.13722
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.01487,
+            569.68273,
+            473.16243,
+            579.56473
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "Alternatively,themodulusofrigidityisdeterminedconductingthetestun"
+        },
+        {
+          "bbox": [
+            468.71949,
+            569.81722,
+            479.0129,
+            580.13722
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "(%"
+        },
+        {
+          "bbox": [
+            473.15075,
+            569.68273,
+            482.57033,
+            579.56473
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "de"
+        },
+        {
+          "bbox": [
+            479.40016,
+            569.81722,
+            483.52571,
+            579.77722
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": ")"
+        },
+        {
+          "bbox": [
+            482.63131,
+            569.68273,
+            485.91576,
+            579.56473
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "r"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 68,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "Alternatively, the modulus of rigidity is determined conducting the test u n(%de)r"
+    },
+    {
+      "bbox": [
+        126.00752,
+        582.64273,
+        485.81793,
+        593.09722
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00752,
+            582.64273,
+            294.33799,
+            592.52473
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "torsionalvibration,andisobtainedindi"
+        },
+        {
+          "bbox": [
+            293.15933,
+            582.77722,
+            297.28487,
+            592.73722
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "("
+        },
+        {
+          "bbox": [
+            294.35595,
+            582.64273,
+            297.6404,
+            592.52473
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "r"
+        },
+        {
+          "bbox": [
+            297.23956,
+            583.13722,
+            303.50244,
+            593.09722
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": ","
+        },
+        {
+          "bbox": [
+            297.71595,
+            582.64273,
+            306.53508,
+            592.52473
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "ec"
+        },
+        {
+          "bbox": [
+            303.95977,
+            582.77722,
+            308.08531,
+            592.73722
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": ")"
+        },
+        {
+          "bbox": [
+            306.59577,
+            582.64273,
+            485.81793,
+            592.52473
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "tlyfromtherelation,,where"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 64,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "torsional vibration, and is obtained indi(r,ec)tly from the relation, , where"
+    },
+    {
+      "bbox": [
+        446.28197,
+        590.16106,
+        451.72968,
+        600.12106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            446.28197,
+            590.16106,
+            451.72968,
+            600.12106
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 9.96,
+          "text": "C"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "IIZKYS+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "C"
+    },
+    {
+      "bbox": [
+        126.01324,
+        595.72273,
+        456.16755,
+        606.05722
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.01324,
+            595.72273,
+            223.13842,
+            605.60473
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "µisPoisson’sratio.The"
+        },
+        {
+          "bbox": [
+            222.59977,
+            596.09722,
+            228.81295,
+            606.05722
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "%"
+        },
+        {
+          "bbox": [
+            225.71901,
+            595.72273,
+            342.95296,
+            605.60473
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882,
+          "text": "stiffnessisdeterminedas"
+        },
+        {
+          "bbox": [
+            392.75816,
+            595.73722,
+            456.16755,
+            606.05722
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "%52,(1+)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 44,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.882
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "µ is Poisson’s ratio. The% stiffness is determined as % 52,(1+ )"
+    },
+    {
+      "bbox": [
+        261.48032,
+        608.81722,
+        275.44613,
+        619.13722
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            261.48032,
+            608.81722,
+            275.44613,
+            619.13722
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96,
+          "text": "(m)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "FSPHCB+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "(m)"
+    },
+    {
+      "bbox": [
+        226.20048,
+        626.18268,
+        450.1386,
+        636.70168
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            226.20048,
+            628.15306,
+            234.4253,
+            635.11306
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)T"
+        },
+        {
+          "bbox": [
+            234.84003,
+            626.43562,
+            240.27397,
+            634.95562
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 8.52,
+          "text": "H"
+        },
+        {
+          "bbox": [
+            416.76255,
+            626.18268,
+            450.1386,
+            636.70168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "(6.3.52)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "IIZKYS+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "IIZKYS+CambriaMath",
+          "size": 8.52
+        },
+        {
+          "characters": 8,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "(cid:13)TH (6.3.52)"
+    },
+    {
+      "bbox": [
+        220.56022,
+        631.51354,
+        226.18974,
+        640.03354
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            220.56022,
+            631.51354,
+            226.18974,
+            640.03354
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.52,
+          "text": "w"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.52
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "w"
+    },
+    {
+      "bbox": [
+        198.00016,
+        641.3041,
+        217.27018,
+        653.3041
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00016,
+            641.3041,
+            217.27018,
+            653.3041
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 12.0,
+          "text": "m5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 12.0
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "m 5"
+    },
+    {
+      "bbox": [
+        228.11982,
+        645.31354,
+        232.77141,
+        653.83354
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            228.11982,
+            645.31354,
+            232.77141,
+            653.83354
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.52,
+          "text": "B"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 8.52
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "B"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 39,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 3"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 345,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3393             Figure 6.3.6.  Machine foundation supported on a soil mass 3.20.2.5 Determination of parameters for vibration analysis For vibration analysis of a machine foundation, the parameters m, c and k are required. These parameters can be determined as under. Mass (m):  When a machine vibrates, some portion of the supporting soil mass also vibrates. The vibrating soil is known as the participating mass or in-phase soil mass. Therefore, the total mass of the system is equal to the mass of the foundation block and machine Ô5(cid:25)Õ and the mass (5(cid:26)) of the participating soil. Thus  555(cid:25)+5(cid:26) (6.3.51) Unfortunately, there is no rational method to determine the magnitude of 5(cid:26). It is usually related to the mass of the soil in the pressure bulb. The value of 5(cid:26)  generally varies between zero and 5(cid:25). In other words, the total mass (5) varies between 5(cid:25) and 25(cid:25) in most cases. Spring Stiffness (k):  The spring stiffness depends upon the type of soil, embedment of the foundation block, the contact area and the contact pressure distribution. The following are the common methods. Laboratory Test:  A triaxial test with vertical vibrations is conducted to determine Young’s modulus (%). Alternatively, the modulus of rigidity (,) is determined conducting the test under torsional vibration, and % is obtained indirectly from the relation, %52,(1+C), where µ is Poisson’s ratio. The stiffness (m) is determined as  m5w(cid:13)THB (6.3.52) BNBC 2020Part VIChapter 3",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3393\nFigure 6.3.6. Machine foundation supported on a soil mass\n3.20.2.5 Determination of parameters for vibration analysis\nFor vibration analysis of a machine foundation, the parameters m, c and k are required.\nThese parameters can be determined as under.\nMass (m):\nWhen a machine vibrates, some portion of the supporting soil mass also vibrates. The\nvibrating soil is known as the participating mass or in-phase soil mass. Therefore, the\ntotal mass of the system is equal to the mass of the foundation block and machine\n5\nand the mass of the participating soil. Thus Ô (cid:25)Õ\n5\n( (cid:26))\n(6.3.51)\n5 5 5\n5 (cid:25)+ (cid:26)\nUnfortunately, there is no rational method to determine the magnitude of . It is usually\n5\nrelated to the mass of the soil in the pressure bulb. The value of ge(cid:26)nerally varies\n5\nbetween zero and . In other words, the total mass varies betwe(cid:26)e n and in\n5 5 5 5\nmost cases. (cid:25) ( ) (cid:25) 2 (cid:25)\nSpring Stiffness (k):\nThe spring stiffness depends upon the type of soil, embedment of the foundation block,\nthe contact area and the contact pressure distribution. The following are the common\nmethods.\nLaboratory Test:\nA triaxial test with vertical vibrations is conducted to determine Young’s modulus .\nAlternatively, the modulus of rigidity is determined conducting the test u n(%de)r\ntorsional vibration, and is obtained indi(r,ec)tly from the relation, , where\nC\nµ is Poisson’s ratio. The% stiffness is determined as % 52,(1+ )\n(m)\n(cid:13)TH (6.3.52)\nw\nm 5\nB\nBNBC 2020 Part VI Chapter 3",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

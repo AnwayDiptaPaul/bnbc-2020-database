@@ -1,0 +1,36 @@
+- [7.8.6 · Flushing out First Rainwater](../records/2f/2ff4db79d5c3753e0f476bf001940ef3d9075ef02c0b194a6839b30ba55069bf.json) · PDF 410
+- [7.8.7 · Precautions for Rainwater Storage](../records/69/6964ae7214787b2302dd67fb4d04714388809e53700db4b6d7bf34e547e626dc.json) · PDF 410
+- [7.8.8 · Rainwater Treatment](../records/63/634856ed6212503e5a04790ed78dffc77602a18b0ecfa7eded7341086e08bd10.json) · PDF 410
+- [7.8.8.1 · Chlorination](../records/6f/6f73f57dbe07b62c2acc2d324bd2dc590c27212b93f3dc85d6796401c71b8d6a.json) · PDF 410
+- [7.8.9 · Determining Volume of Rainwater Storage](../records/0b/0b50821543d8e494a06afe099e53dc0ea99ee8ac239236fa44794ea27afbebd7.json) · PDF 411
+- [7.8.10 · Sizing of Rainwater Down Piping](../records/41/41a1e0d6c8e40d7a5ef528f792ea5ca805f28f78bef855d26d22724fa6f2ae95.json) · PDF 411
+- [7.8.11 · Inlet of Leaders](../records/75/752c1bb08ef544e68e95a436384ed9ba8f47d6da14533475eacb017fbcf37e25.json) · PDF 411
+- [7.8.12 · Design of Rainwater Distribution System](../records/83/83c9fc5af4720a7c0e8f327a17c4582ea4b11a2cb4d980c94b3b4b4a963886c9.json) · PDF 411
+- [7.9 · Artificial Ground Water Recharge](../records/a8/a88913775567923d2e752266fb88903f1662a6b6fa5bbfa44f2c6bac2bb36923.json) · PDF 412
+- [7.9.1 · General](../records/8f/8fcf84f2b7d2894e610073cad0bc10dec0a2f954421716524a7d8c5571440b2d.json) · PDF 412
+- [7.9.2 · Designing Recharge Pit](../records/8f/8f0b2462765cde08fc8371cc832b0a4a8271322368e1be8eee22ecdab36d5bdb.json) · PDF 413
+- [7.10 · Drainage and Sanitation Requirement](../records/95/95558cdb1383ab86857c4809c3925d86327441b0b1a6fc8ba98b28ae8a2531a5.json) · PDF 414
+- [7.10.1 · General](../records/49/4970c5d61142f2b114c0fdf9760724367fadadf9553df6e7536a801245d36c5a.json) · PDF 414
+- [7.10.2 · Design Factors](../records/8c/8cdf02560cec36303fa23f0fa5043cbdfcd869c5eb4a5ec708e29eb149e26b8a.json) · PDF 414
+- [7.10.3 · Imperviousness of the Surface](../records/a3/a36e9da155a9082474921aed0b9f12eaf3d364de60c576d899ae42c031d5d2d7.json) · PDF 415
+- [7.10.4 · Time of Concentration](../records/2d/2d68d651ada89360c1a796ad6cf7180d7691cea6fd8e117c4286260df3f3c345.json) · PDF 415
+- [7.10.5 · Intensity of the Rainfall](../records/db/db415cdc4f42414e1ddbaed7c7b2cce97ae03521a53cfdf644471660b5f3db8a.json) · PDF 415
+- [7.10.6 · Rainwater Disposal](../records/78/782c11aa106fd413dad35ad00027b781e333a47fdf74ac4ce2d647a7b2260086.json) · PDF 415
+- [7.10.6.1 · Individual rain water traps shall be installed on the rainwater drain branch](../records/e7/e7cc0ca6637307cc5deb6b010c1855c46ac602a39d69ec1ec49565f29b660154.json) · PDF 415
+- [7.10.6.2 · No traps shall be required for rainwater drains which will be used for rainwater](../records/f5/f5e9825ce3e8321fc1ef2efaa8b9fa6ab4813f49072ef91f9295352e08147eb0.json) · PDF 415
+- [7.10.6.3 · Subsurface drainage pipings for rainwater drainage shall not be less than 100](../records/9c/9c35953dc9021b822fce4449dcca542cce20fada9ed523d983f20b8735cd352c.json) · PDF 415
+- [7.10.6.4 · Rainwater pipes shall not be used as soil, waste or vent pipes.](../records/fe/fed8f613ac71f7c9e1d48846cefe5e57c043baeaa48c50eea92f9ed1ede5138f.json) · PDF 416
+- [7.10.6.5 · All roof areas, except those draining to hanging gutters, shall be equipped with](../records/ee/ee4f7749e4495561631f7a5cc635ad95c02a9d2ac5767c5c9b180b25d753e7e4.json) · PDF 416
+- [7.10.6.6 · It is recommended to have more than one rainwater drainage pipe for primary](../records/bf/bfcb2888a1b9f422e0a0367f06f3a68b7c968440ccacf1e6adafc88f8a12a1f4.json) · PDF 416
+- [7.10.6.7 · It is recommended to provide secondary rainwater drainage system at a suitable](../records/20/205edd70cb534ca24b2cfd0649991c60761d6c67d8e551c613bf8f1ad5f2dc9f.json) · PDF 416
+- [7.10.6.8 · French drains may be employed as surface water drains for drainage of unpaved](../records/04/0445e61a8e3e1eb18e21fbb37b2d98283c55795f0edd541604bd96ed631ab28b.json) · PDF 416
+- [7.10.6.9 · The design of such system shall be on the basis of location with respect to well](../records/10/108b1430f6b4f6bbcbc2cbca35e4827d4fc1946e3f2da3b065aa5f3e5a5ece4a.json) · PDF 416
+- [7.11 · Materials and Appliances](../records/ba/ba20a400f2b18692abb2483007c164456644ac34fd76ba3b197dc1af57e11dd5.json) · PDF 416
+- [7.12 · Construction of Rainwater Storage Tank](../records/a6/a6f9797773fc23acebd59ec4cd5eeae57b8182ed9e591f7cd68a99878259514a.json) · PDF 416
+- [7.13 · Installation and Construction of Rainwater Harvesting and Drainage](../records/be/bee8bd89c2f6a5788c74c70abf43d6330795b04efe84cf3b1bf0799b712584e6.json) · PDF 416
+- [7.13.1 · All junctions and joints of rainwater harvesting and drainage piping shall be](../records/6d/6d0b721c717efcfd3018df1800f0d3911999528ce1025d35aeaa9f768926616a.json) · PDF 416
+- [7.13.2 · Roof gutters shall be of suitable material of required thickness. All joints sha](../records/64/64aade0987fa591c3c2abd528426dca94a2c62bde31a915154f31e9272889b58.json) · PDF 416
+- [7.13.3 · The depth of cover shall be in accordance with Sec 6.9.9 Chapter 6 Part 8.](../records/3a/3a816a1c5060ab57666b45442dfc07b6af6b2eb7a8583ce1adac533b940d779a.json) · PDF 417
+- [7.13.4 · The pipe shall be laid to even gradients and change of gradient shall be](../records/9f/9f3c24698c023dd3098aebaae7f2480857009a70ab9175de02002649d4305ead.json) · PDF 417
+- [7.13.5 · The joints and connection in drainage and venting system shall be gastight and](../records/c5/c5d40a03410bfb1309c5e4b834752e6271760206829a6f012c3a9349933fec83.json) · PDF 417
+- [7.13.6 · Piping in rainwater drainage and harvesting system shall be installed without](../records/ce/ce75e7d247af777674036e2a52be00adcbf054a58059a8c76a638bf3a6f54336.json) · PDF 417

@@ -1,0 +1,1383 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3677\n8.3.5.2 Minimum flexural strength of columns\n(a) Flexural strength of any column designed to resist a factored axial\nr\ncompressive force exceeding 0.1-U(cid:6)(cid:2) shall satisfy (b) or (c) below.\nLateral strength and stiffness of columns not satisfying (b) below\nshall be ignored in calculating the strength and stiffness of the\nstructure but shall conform to Sec 8.3.9.\n(b) The flexural strength of the columns shall satisfy the following\nrelation:\n∑p(cid:2) ≥1.2∑pU (6.8.5)\nWhere,\n∑p(cid:2) = sum of nominal flexural strengths of columns framing into the\njoint, evaluated at the face of the joint. Column flexural strength shall be\ncalculated for the factored axial force, consistent with the direction of\nlateral forces considered, resulting in the lowest flexural strength.\n∑pU = sum of nominal flexural strength of the beams framing into the\njoint evaluated at the face of the joint.\nFlexural strengths shall be summed such that the column moments oppose\nthe beam moments. Eq. 6.8.5 shall be satisfied for beam moments acting in\nboth directions in the vertical plane of the frame considered.\n(c) If the requirements of (b) above is not satisfied at a joint, columns\nsupporting reactions from that joint shall be provided with\ntransverse reinforcement as specified in Sec 8.3.5.4 over their entire\nheight.\n8.3.5.3 Longitudinal reinforcement\nThe provisions of longitudinal reinforcement are as shown in Figure 6.8.7 and\nstated as under.\n(a) The reinforcement ratio, (cid:13)U shall not be less than 0.01 and shall not\nexceed 0.06.\n(b) Lap splices are permitted only within the centre half of the member\nlength and shall be designed as tension splices. Welded splices and\nmechanical connections conforming to Sections 8.2.12.3(a) to\n8.2.12.3(d) are allowed for splicing the reinforcement at any section\nprovided not more than alternate longitudinal bars are spliced at a\nsection and the distance between splices is 600 mm or more along\nthe longitudinal axis of the reinforcement.\nBNBC 2020 Part VI Chapter 8",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.67011,
+        71.8923,
+        486.0034,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.67011,
+            71.8923,
+            486.0034,
+            83.8923
+          ],
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213677"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3677"
+    },
+    {
+      "bbox": [
+        126.11967,
+        106.31328,
+        341.13838,
+        116.99328
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.11967,
+            106.31328,
+            341.13838,
+            116.99328
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "8.3.5.2Minimumflexuralstrengthofcolumns"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 39,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "8.3.5.2 Minimum flexural strength of columns"
+    },
+    {
+      "bbox": [
+        150.00044,
+        125.27358,
+        486.10529,
+        135.83358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            150.00044,
+            125.27358,
+            486.10529,
+            135.83358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(a)Flexuralstrengthofanycolumndesignedtoresistafactoredaxial"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "(a) Flexural strength of any column designed to resist a factored axial"
+    },
+    {
+      "bbox": [
+        342.11972,
+        134.54958,
+        344.80597,
+        142.10958
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            342.11972,
+            134.54958,
+            344.80597,
+            142.10958
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "r"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "r"
+    },
+    {
+      "bbox": [
+        174.00075,
+        138.35358,
+        486.11753,
+        148.91358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            174.00075,
+            138.35358,
+            330.6819,
+            148.91358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "compressiveforceexceeding0.1-"
+        },
+        {
+          "bbox": [
+            330.11956,
+            140.54958,
+            335.09968,
+            148.10958
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "U"
+        },
+        {
+          "bbox": [
+            335.64005,
+            138.35358,
+            341.43702,
+            148.91358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            339.35997,
+            140.54958,
+            343.17052,
+            148.10958
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            348.9578,
+            138.35358,
+            486.11753,
+            148.91358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "shallsatisfy(b)or(c)below."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 62,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "compressive force exceeding 0.1-U(cid:6)(cid:2) shall satisfy (b) or (c) below."
+    },
+    {
+      "bbox": [
+        173.99876,
+        151.31358,
+        486.12765,
+        161.87358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99876,
+            151.31358,
+            486.12765,
+            161.87358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Lateralstrengthandstiffnessofcolumnsnotsatisfying(b)below"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "Lateral strength and stiffness of columns not satisfying (b) below"
+    },
+    {
+      "bbox": [
+        173.99865,
+        164.27358,
+        486.1098,
+        174.83358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99865,
+            164.27358,
+            486.1098,
+            174.83358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "shallbeignoredincalculatingthestrengthandstiffnessofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 55,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "shall be ignored in calculating the strength and stiffness of the"
+    },
+    {
+      "bbox": [
+        173.99865,
+        177.35358,
+        351.84173,
+        187.91358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99865,
+            177.35358,
+            351.84173,
+            187.91358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "structurebutshallconformtoSec8.3.9."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 35,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "structure but shall conform to Sec 8.3.9."
+    },
+    {
+      "bbox": [
+        149.99834,
+        197.03358,
+        452.32969,
+        207.59358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.99834,
+            197.03358,
+            452.32969,
+            207.59358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(b)Theflexuralstrengthofthecolumnsshallsatisfythefollowing"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "(b) The flexural strength of the columns shall satisfy the following"
+    },
+    {
+      "bbox": [
+        173.99865,
+        211.07358,
+        212.30275,
+        221.63358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99865,
+            211.07358,
+            212.30275,
+            221.63358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "relation:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "relation:"
+    },
+    {
+      "bbox": [
+        197.99896,
+        236.63358,
+        450.05057,
+        247.55358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99896,
+            236.63358,
+            216.20886,
+            247.55358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "∑p"
+        },
+        {
+          "bbox": [
+            215.64038,
+            239.18958,
+            219.45093,
+            246.74958
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            222.84067,
+            236.63358,
+            267.33054,
+            247.55358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "≥1.2∑p"
+        },
+        {
+          "bbox": [
+            266.28098,
+            239.18958,
+            271.2611,
+            246.74958
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "U"
+        },
+        {
+          "bbox": [
+            419.51728,
+            236.99358,
+            450.05057,
+            247.55358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(6.8.5)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 15,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "∑p(cid:2) ≥1.2∑pU (6.8.5)"
+    },
+    {
+      "bbox": [
+        143.99876,
+        263.03348,
+        176.28056,
+        273.59358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99876,
+            263.03348,
+            176.28056,
+            273.59358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        161.99892,
+        283.55348,
+        486.11022,
+        294.47348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99892,
+            283.55348,
+            180.20881,
+            294.47348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "∑p"
+        },
+        {
+          "bbox": [
+            179.63934,
+            286.10948,
+            183.44988,
+            293.66948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            186.23668,
+            283.91348,
+            486.11022,
+            294.47348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=sumofnominalflexuralstrengthsofcolumnsframingintothe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 55,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "∑p(cid:2) = sum of nominal flexural strengths of columns framing into the"
+    },
+    {
+      "bbox": [
+        161.99892,
+        298.91348,
+        486.11247,
+        309.47348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99892,
+            298.91348,
+            486.11247,
+            309.47348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "joint,evaluatedatthefaceofthejoint.Columnflexuralstrengthshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "joint, evaluated at the face of the joint. Column flexural strength shall be"
+    },
+    {
+      "bbox": [
+        161.99993,
+        313.91348,
+        486.07744,
+        324.47348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99993,
+            313.91348,
+            486.07744,
+            324.47348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "calculatedforthefactoredaxialforce,consistentwiththedirectionof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "calculated for the factored axial force, consistent with the direction of"
+    },
+    {
+      "bbox": [
+        161.99993,
+        328.91348,
+        456.48532,
+        339.47348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99993,
+            328.91348,
+            456.48532,
+            339.47348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "lateralforcesconsidered,resultinginthelowestflexuralstrength."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "lateral forces considered, resulting in the lowest flexural strength."
+    },
+    {
+      "bbox": [
+        161.99993,
+        349.55348,
+        486.11299,
+        360.47348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99993,
+            349.55348,
+            180.20983,
+            360.47348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "∑p"
+        },
+        {
+          "bbox": [
+            179.16027,
+            352.10948,
+            184.14038,
+            359.66948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "U"
+        },
+        {
+          "bbox": [
+            186.83854,
+            349.91348,
+            486.11299,
+            360.47348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=sumofnominalflexuralstrengthofthebeamsframingintothe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 55,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "∑pU = sum of nominal flexural strength of the beams framing into the"
+    },
+    {
+      "bbox": [
+        161.99993,
+        364.91348,
+        330.00261,
+        375.47348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99993,
+            364.91348,
+            330.00261,
+            375.47348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "jointevaluatedatthefaceofthejoint."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "joint evaluated at the face of the joint."
+    },
+    {
+      "bbox": [
+        143.99934,
+        383.51348,
+        486.11023,
+        394.07348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99934,
+            383.51348,
+            486.11023,
+            394.07348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Flexuralstrengthsshallbesummedsuchthatthecolumnmomentsoppose"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "Flexural strengths shall be summed such that the column moments oppose"
+    },
+    {
+      "bbox": [
+        143.99934,
+        395.51348,
+        486.12855,
+        406.07348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99934,
+            395.51348,
+            486.12855,
+            406.07348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "thebeammoments.Eq.6.8.5shallbesatisfiedforbeammomentsactingin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "the beam moments. Eq. 6.8.5 shall be satisfied for beam moments acting in"
+    },
+    {
+      "bbox": [
+        143.99934,
+        407.51348,
+        414.36766,
+        418.07348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99934,
+            407.51348,
+            414.36766,
+            418.07348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "bothdirectionsintheverticalplaneoftheframeconsidered."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "both directions in the vertical plane of the frame considered."
+    },
+    {
+      "bbox": [
+        149.99992,
+        425.51348,
+        486.09882,
+        436.07348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.99992,
+            425.51348,
+            486.09882,
+            436.07348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(c)Iftherequirementsof(b)aboveisnotsatisfiedatajoint,columns"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "(c) If the requirements of (b) above is not satisfied at a joint, columns"
+    },
+    {
+      "bbox": [
+        174.00023,
+        437.51348,
+        486.06288,
+        448.07348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            174.00023,
+            437.51348,
+            486.06288,
+            448.07348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "supportingreactionsfromthatjointshallbeprovidedwith"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "supporting reactions from that joint shall be provided with"
+    },
+    {
+      "bbox": [
+        174.00023,
+        449.51348,
+        486.11328,
+        460.07348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            174.00023,
+            449.51348,
+            486.11328,
+            460.07348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "transversereinforcementasspecifiedinSec8.3.5.4overtheirentire"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "transverse reinforcement as specified in Sec 8.3.5.4 over their entire"
+    },
+    {
+      "bbox": [
+        174.00023,
+        461.51348,
+        204.60121,
+        472.07348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            174.00023,
+            461.51348,
+            204.60121,
+            472.07348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "height."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "height."
+    },
+    {
+      "bbox": [
+        126.11938,
+        485.51338,
+        293.00683,
+        496.19348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.11938,
+            485.51338,
+            293.00683,
+            496.19348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "8.3.5.3Longitudinalreinforcement"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "8.3.5.3 Longitudinal reinforcement"
+    },
+    {
+      "bbox": [
+        126.00013,
+        503.51338,
+        486.09902,
+        514.07338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00013,
+            503.51338,
+            486.09902,
+            514.07338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "TheprovisionsoflongitudinalreinforcementareasshowninFigure6.8.7and"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "The provisions of longitudinal reinforcement are as shown in Figure 6.8.7 and"
+    },
+    {
+      "bbox": [
+        126.00013,
+        515.51338,
+        197.16149,
+        526.07338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00013,
+            515.51338,
+            197.16149,
+            526.07338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "statedasunder."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "stated as under."
+    },
+    {
+      "bbox": [
+        150.00044,
+        533.51338,
+        486.08682,
+        544.07338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            150.00044,
+            533.51338,
+            295.26824,
+            544.07338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(a)Thereinforcementratio,(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        },
+        {
+          "bbox": [
+            294.95949,
+            535.70938,
+            299.93961,
+            543.26938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "U"
+        },
+        {
+          "bbox": [
+            302.03902,
+            533.51338,
+            486.08682,
+            544.07338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "shallnotbelessthan0.01andshallnot"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 66,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "(a) The reinforcement ratio, (cid:13)U shall not be less than 0.01 and shall not"
+    },
+    {
+      "bbox": [
+        173.99776,
+        545.51338,
+        229.08058,
+        556.07338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99776,
+            545.51338,
+            229.08058,
+            556.07338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "exceed0.06."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "exceed 0.06."
+    },
+    {
+      "bbox": [
+        149.99833,
+        563.51338,
+        486.16513,
+        574.07338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.99833,
+            563.51338,
+            486.16513,
+            574.07338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(b)Lapsplicesarepermittedonlywithinthecentrehalfofthemember"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "(b) Lap splices are permitted only within the centre half of the member"
+    },
+    {
+      "bbox": [
+        173.99864,
+        575.51338,
+        486.09679,
+        586.07338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99864,
+            575.51338,
+            486.09679,
+            586.07338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "lengthandshallbedesignedastensionsplices.Weldedsplicesand"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "length and shall be designed as tension splices. Welded splices and"
+    },
+    {
+      "bbox": [
+        173.99864,
+        587.51338,
+        486.08584,
+        598.07338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99864,
+            587.51338,
+            486.08584,
+            598.07338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "mechanicalconnectionsconformingtoSections8.2.12.3(a)to"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 54,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "mechanical connections conforming to Sections 8.2.12.3(a) to"
+    },
+    {
+      "bbox": [
+        173.99864,
+        599.51338,
+        486.12385,
+        610.07338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99864,
+            599.51338,
+            486.12385,
+            610.07338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "8.2.12.3(d)areallowedforsplicingthereinforcementatanysection"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "8.2.12.3(d) are allowed for splicing the reinforcement at any section"
+    },
+    {
+      "bbox": [
+        173.99864,
+        611.51338,
+        486.10934,
+        622.07338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99864,
+            611.51338,
+            486.10934,
+            622.07338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "providednotmorethanalternatelongitudinalbarsaresplicedata"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "provided not more than alternate longitudinal bars are spliced at a"
+    },
+    {
+      "bbox": [
+        173.99864,
+        623.51338,
+        486.17121,
+        634.07338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99864,
+            623.51338,
+            486.17121,
+            634.07338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "sectionandthedistancebetweensplicesis600mmormorealong"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "section and the distance between splices is 600 mm or more along"
+    },
+    {
+      "bbox": [
+        173.99864,
+        635.51338,
+        361.80477,
+        646.07338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99864,
+            635.51338,
+            361.80477,
+            646.07338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "thelongitudinalaxisofthereinforcement."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "the longitudinal axis of the reinforcement."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter8"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 38,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 8"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 629,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3677   8.3.5.2 Minimum flexural strength of columns  (a) Flexural strength of any column designed to resist a factored axial compressive force exceeding 0.1-U(cid:6)(cid:2)r shall satisfy (b) or (c) below.  Lateral strength and stiffness of columns not satisfying (b) below shall be ignored in calculating the strength and stiffness of the structure but shall conform to Sec 8.3.9. (b) The flexural strength of the columns shall satisfy the following relation:  ∑p(cid:2)≥1.2∑pU  (6.8.5)     Where, ∑p(cid:2) = sum of nominal flexural strengths of columns framing into the joint, evaluated at the face of the joint. Column flexural strength shall be calculated for the factored axial force, consistent with the direction of lateral forces considered, resulting in the lowest flexural strength. ∑pU =  sum of nominal flexural strength of the beams framing into the joint evaluated at the face of the joint. Flexural strengths shall be summed such that the column moments oppose the beam moments. Eq. 6.8.5 shall be satisfied for beam moments acting in both directions in the vertical plane of the frame considered. (c) If  the requirements of (b) above is not satisfied at a joint, columns supporting reactions from that joint shall be provided with transverse reinforcement as specified in  Sec 8.3.5.4 over their entire height. 8.3.5.3 Longitudinal reinforcement The provisions of longitudinal reinforcement are as shown in Figure 6.8.7 and stated as under.  (a) The reinforcement ratio, (cid:13)U shall not be less than 0.01 and shall not exceed 0.06. (b) Lap splices are permitted only within the centre half of the member length and shall be designed as tension splices. Welded splices and mechanical connections conforming to Sections 8.2.12.3(a) to 8.2.12.3(d) are allowed for splicing the reinforcement at any section provided not more than alternate longitudinal bars are spliced at a section and the distance between splices is 600 mm or more along the longitudinal axis of the reinforcement. BNBC 2020Part VIChapter 8",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3677\n8.3.5.2 Minimum flexural strength of columns\n(a) Flexural strength of any column designed to resist a factored axial\nr\ncompressive force exceeding 0.1-U(cid:6)(cid:2) shall satisfy (b) or (c) below.\nLateral strength and stiffness of columns not satisfying (b) below\nshall be ignored in calculating the strength and stiffness of the\nstructure but shall conform to Sec 8.3.9.\n(b) The flexural strength of the columns shall satisfy the following\nrelation:\n∑p(cid:2) ≥1.2∑pU (6.8.5)\nWhere,\n∑p(cid:2) = sum of nominal flexural strengths of columns framing into the\njoint, evaluated at the face of the joint. Column flexural strength shall be\ncalculated for the factored axial force, consistent with the direction of\nlateral forces considered, resulting in the lowest flexural strength.\n∑pU = sum of nominal flexural strength of the beams framing into the\njoint evaluated at the face of the joint.\nFlexural strengths shall be summed such that the column moments oppose\nthe beam moments. Eq. 6.8.5 shall be satisfied for beam moments acting in\nboth directions in the vertical plane of the frame considered.\n(c) If the requirements of (b) above is not satisfied at a joint, columns\nsupporting reactions from that joint shall be provided with\ntransverse reinforcement as specified in Sec 8.3.5.4 over their entire\nheight.\n8.3.5.3 Longitudinal reinforcement\nThe provisions of longitudinal reinforcement are as shown in Figure 6.8.7 and\nstated as under.\n(a) The reinforcement ratio, (cid:13)U shall not be less than 0.01 and shall not\nexceed 0.06.\n(b) Lap splices are permitted only within the centre half of the member\nlength and shall be designed as tension splices. Welded splices and\nmechanical connections conforming to Sections 8.2.12.3(a) to\n8.2.12.3(d) are allowed for splicing the reinforcement at any section\nprovided not more than alternate longitudinal bars are spliced at a\nsection and the distance between splices is 600 mm or more along\nthe longitudinal axis of the reinforcement.\nBNBC 2020 Part VI Chapter 8",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

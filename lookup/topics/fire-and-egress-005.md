@@ -1,0 +1,42 @@
+# fire-and-egress
+
+- [A fire safety plan shall be developed in line with the details elaborated as below](../records/26/26d0da3f20c1bb1347fde5b0d3f2047bbeff448fd0c0eafc4b4b3b320287eafe.json) · `bnbc:2020:p04:appendix:A:clause:A.6.1`
+- [A floor is subdivided by fire or smoke barriers and allows relocation of](../records/40/4001f4bc1da2e2f6679c9d2402c5a247020d92fc41ff73f57e72776ab526fcea.json) · `bnbc:2020:p04:chapter:4:clause:4.6.2.3`
+- [A means of egress is an evacuation system with the provisions of reentry for](../records/96/964644966a3adfb66d97cc63e15ecc2ae44c0dc2cc085b8f057ce509e10b68ab.json) · `bnbc:2020:p04:chapter:3:clause:3.2.1`
+- [Access and Exit Facilities and Egress System](../records/3f/3fbad59b6cec6212510b7388c804d026dbfae8ce0f749cc3bff115616cc96927.json) · `bnbc:2020:p03:chapter:2:clause:2.11.3`
+- [Access and Exit Facilities and Egress System](../records/e3/e3d953d8225613cc928a46792aee33eb48ac345b3393b8abdab1668bf8110017.json) · `bnbc:2020:p03:chapter:2:clause:2.12.3`
+- [Access and Exit Facilities and Egress System](../records/4d/4dfc5113ed39bf78677a9ae0b2791c573b6887d83e04e8f6889960a56bf593e2.json) · `bnbc:2020:p03:chapter:2:clause:2.13.3`
+- [Access and Exit Facilities and Egress System](../records/42/42edda2dc402a281df4db40b6588da434d48d91d4eeab2934c92274dbec374ef.json) · `bnbc:2020:p03:chapter:2:clause:2.16.3`
+- [Access and Exit Facilities and Egress System](../records/ca/cacb2a843fc52be9d079a0a53f3b0f59658c92d10830168c804028db615d3901.json) · `bnbc:2020:p03:chapter:2:clause:2.5.3`
+- [Access and Exit Facilities and Egress System](../records/da/dae67bc058fac13552149a735a6dc20b0f27fc416a685c43c496156f7a5a6e9f.json) · `bnbc:2020:p03:chapter:2:clause:2.6.3`
+- [Access and Exit Facilities and Egress System](../records/03/030accaf565c19013f341f2d5a59b8e5dd2aba547594a11143dc565a5419f887.json) · `bnbc:2020:p03:chapter:2:clause:2.7.3`
+- [Access and Exit Facilities and Egress System](../records/0b/0b9655d323fb720aa83cea7a792c0686137146c4e7547d69bf3e660b1270ead6.json) · `bnbc:2020:p03:chapter:2:clause:2.8.3`
+- [Access and Exit Facilities and Egress System](../records/eb/eb9091f414c0563902cff3d3259a3d6cb0ec2c38187392e07c4dd47346557def.json) · `bnbc:2020:p03:chapter:2:clause:2.9.3`
+- [Access and Exit Facilities and Emergency Escapes](../records/4e/4e5731ac9461baa9df889398d1d271dc3e4959fb64c3f2072e103809788ec0e3.json) · `bnbc:2020:p03:chapter:2:clause:2.10.3`
+- [Access and Exit Facilities and Emergency Escapes](../records/05/054055dd1f448297162bad1afe81d554b177f3c11d7de0cc9a3ad4583d28e7d6.json) · `bnbc:2020:p03:chapter:2:clause:2.14.5`
+- [Access and Exit Facilities and Emergency Escapes](../records/74/74a44bb6a8cb5d4be0a035bf9bd7cc031e5e03f673b081cb6b5a0a40eaf76f21.json) · `bnbc:2020:p03:chapter:2:clause:2.15.3`
+- [Access and Exit Facilities and Emergency Escapes](../records/df/df1206e9104178822ba0da78913ee3b1c98b06d5226d355c8c188bbbdb49263f.json) · `bnbc:2020:p03:chapter:2:clause:2.17.3`
+- [Access Facilities for Fire Service](../records/a4/a4e535fa6f8c9c7b1634e044a83cef338bd99a765c5183ffc2fe55cba321e2eb.json) · `bnbc:2020:p04:chapter:1:clause:1.3.3`
+- [Access for firefighting equipment vehicles](../records/f7/f70642f3879b8c532ad143c8080040e96554a4aa8d1044a6b97277aba5c83890.json) · `bnbc:2020:p07:chapter:1:clause:1.4.5.3`
+- [Activation of fire extinguishment system shall have a supervisory alarm. An](../records/d6/d6b131adf16a560b9c702d4e89f836a24b37120282920a991e01ecaafbc1c34c.json) · `bnbc:2020:p04:chapter:4:clause:4.6.2.7`
+- [Active fire protection systems](../records/7d/7df9770b2694dc456292c55ef5e7c9c84f1abb5c5a22b16b66a96b7cfd88f085.json) · `bnbc:2020:p06:chapter:10:clause:10.18.2.1.5`
+- [Alarm annunciation at the fire command center shall be by means of audible and](../records/5f/5fca07301e2e66fcd1177bf9b5075e81ae0bfcdee7ae60dec47620408c598765.json) · `bnbc:2020:p04:chapter:4:clause:4.6.2.6`
+- [All entry points to the assembly occupancy shall serve as Exits and shall have](../records/19/19d390ea22fb8b1efab9f73194e0c63505cbd0a09d71f10a865a8d5578e80aeb.json) · `bnbc:2020:p04:chapter:3:clause:3.4.4`
+- [All exit access doors shall be of a side-swinging type. When the occupant load](../records/be/bee37f08571e90faaf77bd4abbb9582275a30010d51a0166679d30d3b56edfed.json) · `bnbc:2020:p04:chapter:3:clause:3.9.5`
+- [All exit corridors or passages shall have a fire resistance rating of 1 hour or](../records/44/44199e1126fdcbd09e956048aa7f554a50d1c0cab2a28d0c4522b30d652b8492.json) · `bnbc:2020:p04:chapter:3:clause:3.7.4`
+- [All exit doors shall be operable without the using a detachable key from the side](../records/87/8727267c3557e62b8821bfe643ee7a153a8df3cd9973d454ed6cadd46b3f6d3c.json) · `bnbc:2020:p04:chapter:3:clause:3.9.7.5`
+- [All exit signs shall be illuminated while in use at night, or during dark periods](../records/2e/2e0e78853fceff62fdd024c3c1528977c653f8fba0a99a72229aff0d53d6b17f.json) · `bnbc:2020:p04:chapter:3:clause:3.16.3`
+- [All exit stairways mentioned above shall be protected by a smoke proof](../records/04/04c96aafb9fe3eb1da05dd33c549e4d8dd0d519ae7ba25bf348bd9eb5a0c1a09.json) · `bnbc:2020:p04:chapter:3:clause:3.13.2`
+- [All exit stairways shall be constructed by materials that conform to the fire](../records/7c/7ca170ec3e780567628977c71530f50a408001ca24aa7b1b7c48a3f42396f6d7.json) · `bnbc:2020:p04:chapter:3:clause:3.10.9`
+- [All exits shall be so located and arranged that they shall provide continuous and](../records/aa/aabf2cc776e58c72bc12a34ef6ab53d497397f4ba2b3184a955ea6851673d81c.json) · `bnbc:2020:p04:chapter:3:clause:3.4.5`
+- [All rechargeable-type fire extinguishers shall be recharged after any use or as](../records/85/85824203f7b1ebf96a9652b95d161ce583709c56713dd450de43eff343d5cb4d.json) · `bnbc:2020:p04:chapter:4:clause:4.4.8`
+- [All required means of exit or exit access in buildings or areas requiring more](../records/23/239bccbe6cdf04ecfde580ee987a18d145cd41be30c7aee75141a390f3c54c15.json) · `bnbc:2020:p04:chapter:3:clause:3.16.1`
+- [Amusement Building Exit Marking: Approved exit direction marking and exit](../records/5f/5f8b4f06e81715802e23ff5690874449eba40f7a58cfeeca9c54b5b188797d10.json) · `bnbc:2020:p04:chapter:3:clause:3.16.2`
+- [Amusement Building Fire Protection System](../records/d3/d30775f5e500d2653b682e97b636d5155bd8418fb679ffa3f38ac9c726de459f.json) · `bnbc:2020:p03:chapter:2:clause:2.13.9`
+- [An exit stairway shall not be built around a lift shaft unless both of them are](../records/eb/eba8cfd34c3a690587a70b41a1ffb7975d8e6f5a9ef3cfb30dfdc244fd741185.json) · `bnbc:2020:p04:chapter:3:clause:3.10.10`
+- [As far as possible hazardous areas shall be segregated be means of fire walls or](../records/8c/8cdd806e9d9c6b6a80f7b47ae3aead99a03a5aae0c604391a8c65293faf4a38f.json) · `bnbc:2020:p04:appendix:B:clause:B.3.20`
+- [Before demolishing a building of construction Type 1 Part 4 Fire Protection the](../records/f3/f32ad10edf65e001a70af1821bb37dc159d9c79c56ab2e62d9be5fee79e14aa4.json) · `bnbc:2020:p09:chapter:1:clause:1.2.6.2`
+- [Buildings on overlapping fire zones](../records/73/73800cae771d72aad8780f627b7433ea84d1c29b0168e6d1e84b7e8564782104.json) · `bnbc:2020:p03:chapter:3:clause:3.1.5.5`
+- [Capacity of Exit Components](../records/a9/a9259cdc04bbb4799d870893763cc4b765e70a3b24b783a5dd07c1ca0c67c73e.json) · `bnbc:2020:p04:chapter:3:clause:3.6`
+- [Capacity of exits shall be measured in unit of width of 560 mm and the number](../records/3d/3d599366e77079d261bdf84012cedb4ebaa320cdd4f6ad0c67f175970221d81e.json) · `bnbc:2020:p04:chapter:3:clause:3.15.4`
+- [Change in Fire Zone Boundaries](../records/7b/7b97c4864e5caf8ebbb99f6d7daf4ae4a6c2056c5ce29c8548f434527426ef9c.json) · `bnbc:2020:p03:chapter:3:clause:3.1.5.4`

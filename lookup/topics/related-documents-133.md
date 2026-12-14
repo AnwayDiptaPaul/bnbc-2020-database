@@ -1,0 +1,42 @@
+# related-documents
+
+- [প্রস্তাবিত রাস্তার নেটওয়ার্ক](../records/d2/d2f3edd77907443aa305dc88433a9fce0f744c57ac1e0f56152bda8a5258bc4a.json) · `dap:2022-2035:v2:pdf:0422`
+- [প্রস্তাবিত রাস্তার নেটওয়ার্ক](../records/9f/9f4c3a090fc78f6ea4b207add9fe89c4f18b86e744e80fc5b988904f800299d4.json) · `dap:2022-2035:v2:pdf:0429`
+- [প্রস্তাবিত রাস্তার নেটওয়ার্ক](../records/32/32bd5d007c7a9ad956dc6498dc68013dbd251994f79cb1e50fcdd1b7e173987b.json) · `dap:2022-2035:v2:pdf:0491`
+- [প্রস্তাবিত রাস্তার নেটওয়ার্ক](../records/a6/a6be4a8788c0a3748c45ff88bc1db76a17e29d0d4aa596e949f30ab246802328.json) · `dap:2022-2035:v2:pdf:0504`
+- [প্রস্তাবিত রাস্তার নেটওয়ার্ক](../records/2c/2cab65d5043c53010c1c41dcf7c29d332398f17a38deafd688bdbeae9b28e585.json) · `dap:2022-2035:v2:pdf:0513`
+- [প্রস্তাবিত রাস্তার নেটওয়ার্ক](../records/03/03cd4ce3716e980dec09fefeb06f1e32b1f994d10de4dc47f4a58f0dc47e92e4.json) · `dap:2022-2035:v2:pdf:0520`
+- [প্রস্তাবিত রাস্তার নেটওয়ার্ক](../records/c1/c134749c87e83ddfcd13e9088e1caf523f4eac1ae4ee5d5c9fca451932dbcb7a.json) · `dap:2022-2035:v2:pdf:0526`
+- [প্রস্তাবিত রাস্তার নেটওয়ার্ক](../records/03/0311f7800c631bfa8a1cc53df2d224c0938ec4e2ca3778400877b4cd51b36453.json) · `dap:2022-2035:v2:pdf:0538`
+- [প্রস্তাবিত রাস্তার নেটওয়ার্ক:](../records/92/92c163c29100e184b762969e565835e227b24930ce27034fcadb518f78e65998.json) · `dap:2022-2035:v2:pdf:0319`
+- [প্রস্তাবিত রিং র�োড এবং সংগ্রাহক র্যাডিযাল র�োড](../records/15/1559f3634ca9e6885f13fbf6fe0b605cc729a2e05f6f76b32695465baf6e9d3f.json) · `dap:2022-2035:v1:pdf:0367`
+- [প্রাতিষ্ঠানিক কাঠাম�ো ও বিধিবিধান](../records/aa/aa60ace11c5a3c231987c3dcbf3f22ae72d7c319b151363fbef5c09937cc3282.json) · `dap:2022-2035:v1:pdf:0445`
+- [প্রেক্ষাপট](../records/6d/6d67570ed1a08a772825f3160e60c34962d6e5b987f3034ce611fa1d78ba53f7.json) · `dap:2022-2035:v1:pdf:0298`
+- [প্লটভিত্তিক উন্নয়নে FAR, স্থাপনার উচ্চতা এবং আবাসিক ইউনিট সংখ্যা নির্ণয়ের নমু না](../records/ec/eca3ab6550f1895290f575be92510f7d475040270ac81b27e3e292f318ce563e.json) · `dap:2022-2035:v1:pdf:0499`
+- [প্লটের সম্মু খ, পার্শ্ব ও পশ্চাৎ নির্ধারণ](../records/b0/b0fb87a94f6c606a716c5de135718162b85fa7a035d12caabded559e6de90266.json) · `dap:2022-2035:v1:pdf:0484`
+- [বন্যা নিয়ন্ত্রণ বনাম বন্যার সাথে সহাবস্থানঃ খননের মাধ্যমে উন্নয়ন (Dig & Mound) ক�ৌশল](../records/9d/9d5ded5aa770d6ebb319261ab73e407fa74950faa718c5e6c6da8e9cf49afabe.json) · `dap:2022-2035:v1:pdf:0152`
+- [বর্ধিষ্ণু নগর এলাকা (ঢাকা) ও বর্ধিষ্ণু নগর এলাকা (বহিঃস্থ নগর এলাকা)](../records/fd/fdeb6ceb9fefba4fb7f084f2e232de9aaae409826cb971d88b7676b780a7dcb0.json) · `dap:2022-2035:v1:pdf:0309`
+- [বহিঃস্থ নগর এলাকার জন্য প্রস্তাবিত বিদ্যালয়ের নকশার হিসাব:](../records/d4/d4ef13dbd9861ce2d38b722730078db69c2e77f2e7c041e7be2f10b7445f0078.json) · `dap:2022-2035:v1:pdf:0310`
+- [বাংলাদেশের সাপেক্ষে ঢাকা মহানগর এলাকার অবস্থা](../records/7a/7af5a9e69ca8bb319c853401a89b02176e066921210f191a6cc09bad9c9bdd90.json) · `dap:2022-2035:v1:pdf:0048`
+- [বাস বে এর ক্ষেত্রে আন্তঃ/অভ্যন্তরীন আঞ্চলিক সড়কের নমুনা প্রস্থচ্ছেদ অনুযায়ী প্ল্যান](../records/c3/c321295447db02f3c1a3e838358ffc6c9eb2a4727aa1acc8181c540137a82526.json) · `dap:2022-2035:v1:pdf:0194`
+- [বাস্তব উদাহরণ:](../records/84/84532bff91ba050b98bf32d79f98e2f2628026d51ca6f0a0a50b874b8847c86c.json) · `dap:2022-2035:v1:pdf:0217`
+- [বাস্তবায়ন পরিকল্পনা](../records/78/78cf21f844987167236f0f6d6253eb0b5db158ca07b6fe861299138d5f5de8f0.json) · `dap:2022-2035:v1:pdf:0389`
+- [বিকেন্দ্রিক তরল পয়�োবর্জ্য পরিশ�োধন ব্যবস্থা 13](../records/fa/fa5ea43ba0ed857c92e84978c76161310f8d4e5715d857dff9af3647e8630bac.json) · `dap:2022-2035:v1:pages-0241-0248:pictures/0`
+- [বিকেন্দ্রিক পয়�োবর্জ্য ব্যবস্থাপনার উপযু ক্ত স্থান](../records/4d/4d81651f5ed15e19ef9d86d2e3db8ddf7508cc3172e96c68e2c8ba69f9df1ce4.json) · `dap:2022-2035:v1:pdf:0332`
+- [বিদ্যমান ভূ মি ব্যবহার](../records/fb/fbcc9684a6e435d38ac16849ee7ec0eb754c159cef0f934b8f6bfdb69f1868d4.json) · `dap:2022-2035:v2:pdf:0042`
+- [বিদ্যমান ভূ মি ব্যবহার](../records/7b/7b88da79155618407ab0a750af0f02d5ad9998aefd01deeac3565e04efcb9885.json) · `dap:2022-2035:v2:pdf:0049`
+- [বিদ্যমান ভূ মি ব্যবহার](../records/e2/e28cee625aaf18d82de2d2da1dfc19622f2378aab4dc69fcadf87ed88fc0100d.json) · `dap:2022-2035:v2:pdf:0063`
+- [বিদ্যমান ভূ মি ব্যবহার](../records/4e/4e22b7da6818ef43edbd9cad620f27db2ce50b55ac5550e4cc03b797e1a3c75b.json) · `dap:2022-2035:v2:pdf:0070`
+- [বিদ্যমান ভূ মি ব্যবহার](../records/b8/b828f0e01a914c328869f4e70e3725c2af8549b62c3c75d016ec45fd58010867.json) · `dap:2022-2035:v2:pdf:0077`
+- [বিদ্যমান ভূ মি ব্যবহার](../records/4a/4a01741869ec10dbd7c847f2ecc86277b38188af25e6b84d2ff92e64373fa568.json) · `dap:2022-2035:v2:pdf:0084`
+- [বিদ্যমান ভূ মি ব্যবহার](../records/85/85b8f6e35a27cbe414e3c825667e8818f28d2d057c0763187d60869056ee4e8a.json) · `dap:2022-2035:v2:pdf:0098`
+- [বিদ্যমান ভূ মি ব্যবহার](../records/3f/3fa762bc481c8ed8e59654a02f061ea4d6b4c514601c4cc37da4261b536a6efd.json) · `dap:2022-2035:v2:pdf:0105`
+- [বিদ্যমান ভূ মি ব্যবহার](../records/89/89b5e2bd17e87ae7cb179261b854488e0dd4d71631bf3a4aa8e0611179e0686b.json) · `dap:2022-2035:v2:pdf:0111`
+- [বিদ্যমান ভূ মি ব্যবহার](../records/c0/c003905c25ac35a8582d1cffbab08d3621d1e4f06a068ad409b21358da148cea.json) · `dap:2022-2035:v2:pdf:0117`
+- [বিদ্যমান ভূ মি ব্যবহার](../records/09/09ab86a932dc673c1f433b372b80ebfc2f894c870775fd895b7ecaa58d5744a7.json) · `dap:2022-2035:v2:pdf:0124`
+- [বিদ্যমান ভূ মি ব্যবহার](../records/ec/ec33a5f9d60d30c61821d519b90624ba489a1e36e13c6a04d296d8e928f0cca2.json) · `dap:2022-2035:v2:pdf:0131`
+- [বিদ্যমান ভূ মি ব্যবহার](../records/ff/ffec51d119ccd32f580556d17c12a8a35a1e290eb5973fe46e570ac29bed60fe.json) · `dap:2022-2035:v2:pdf:0138`
+- [বিদ্যমান ভূ মি ব্যবহার](../records/c0/c0f2c7e47d4707f1b6e4f6185799c988ab73c3ae63d8c729976b036433858943.json) · `dap:2022-2035:v2:pdf:0145`
+- [বিদ্যমান ভূ মি ব্যবহার](../records/b8/b89b36e7b8de2c373259d246cd2bf06a2a6dc8a99e9b48bbcfea76f770de3781.json) · `dap:2022-2035:v2:pdf:0151`
+- [বিদ্যমান ভূ মি ব্যবহার](../records/f9/f9e069e823018893e9f238e269dd6be7a05d633c110a80966bd2e96d162ce0fe.json) · `dap:2022-2035:v2:pdf:0157`
+- [বিদ্যমান ভূ মি ব্যবহার](../records/7b/7b7cd3687ddf52d5f6486f6fe007167eb00d405264d2f43e769a60b145ef76bf.json) · `dap:2022-2035:v2:pdf:0168`

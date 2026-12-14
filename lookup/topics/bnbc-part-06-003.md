@@ -1,0 +1,42 @@
+# bnbc-part-06
+
+- [BDS ISO 6935-2 Reinforcing Bar Dimensions, Mass and Permissible Deviations › 25 mm bar](../records/fa/fa554cea17866e1e31d85a5ba1f81c788be90a4fdf261a45bbc078cdb736ba76.json) · `bnbc:2020:p06:table:6.L.5:at:pdf-1303-line-0021-char-0000:source-row:008`
+- [BDS ISO 6935-2 Reinforcing Bar Dimensions, Mass and Permissible Deviations › 28 mm bar](../records/9e/9e9532ebaf0c05ba5a08b7f22dc6a4227c4f5c734208482875e39e4c49b23cf4.json) · `bnbc:2020:p06:table:6.L.5:at:pdf-1303-line-0021-char-0000:source-row:009`
+- [BDS ISO 6935-2 Reinforcing Bar Dimensions, Mass and Permissible Deviations › 32 mm bar](../records/d5/d53eece596d99c72701188b9be1698008ab1571291d3857ecbad98b125891095.json) · `bnbc:2020:p06:table:6.L.5:at:pdf-1303-line-0021-char-0000:source-row:010`
+- [BDS ISO 6935-2 Reinforcing Bar Dimensions, Mass and Permissible Deviations › 40 mm bar](../records/b9/b92ae59f0cbcb5b8a331ead4a43731b64f62a561102f4378680a84316c94fd5e.json) · `bnbc:2020:p06:table:6.L.5:at:pdf-1303-line-0021-char-0000:source-row:011`
+- [BDS ISO 6935-2 Reinforcing Bar Dimensions, Mass and Permissible Deviations › 50 mm bar](../records/5b/5bc721423fb5ad1974f416b1d36388b158448af1cb28171eeb9cd12ca5070915.json) · `bnbc:2020:p06:table:6.L.5:at:pdf-1303-line-0021-char-0000:source-row:012`
+- [BDS ISO 6935-2 Reinforcing Bar Dimensions, Mass and Permissible Deviations › 6 mm bar](../records/9b/9b5b9e817dbeb58086564f6134a945d39b0774326d2866a3ff274aa931237133.json) · `bnbc:2020:p06:table:6.L.5:at:pdf-1303-line-0021-char-0000:source-row:001`
+- [BDS ISO 6935-2 Reinforcing Bar Dimensions, Mass and Permissible Deviations › 8 mm bar](../records/d8/d828b4eb8c66ac5ffb89d2d99921bd7781a1f6b9f3ab61f7b3e47d64fbfc7d2b.json) · `bnbc:2020:p06:table:6.L.5:at:pdf-1303-line-0021-char-0000:source-row:002`
+- [Bottle-shaped strut](../records/18/18c4da5e4e73407ef1f99edf67e8b1b58cb9209c8acb186052c2a2f5c590a58f.json) · `bnbc:2020:p06:figure:6.I.8:at:pdf-1220-line-0012-char-0000`
+- [Bottle-shaped strut transverse reinforcement ratio](../records/dd/dd75110dfc276d90333390b0ff6ef36669dd8c0cd774f32c79ef410f9b426a23.json) · `bnbc:2020:p06:equation:6.I.4:at:pdf-1224-line-0015`
+- [Classification of nodes](../records/73/733eea4368339dc43f2db20b4052eb96899ced49c629ff7854cede9b83664626.json) · `bnbc:2020:p06:figure:6.I.7:at:pdf-1219-source-region`
+- [Concrete shear breakout strength for an anchor group](../records/17/17e1227380a32a9154f1ca258716bc6f7ce4b8c635a2bbe1751ee4dc182ae77b.json) · `bnbc:2020:p06:equation:6.K.22:at:pdf-1284-line-0017`
+- [Concrete shear breakout strength for one anchor](../records/4b/4b1188ccbeae47bbad8e5ba9fc777df8df67776093242766f4b64c11605a1b6e.json) · `bnbc:2020:p06:equation:6.K.21:at:pdf-1284-line-0011`
+- [Concrete shear pryout strength for an anchor group](../records/b0/b047e5e0f69659da307f242269797abf8acb3e319cc9954a967f6c473edf1084.json) · `bnbc:2020:p06:equation:6.K.31:at:pdf-1293-line-0014`
+- [Concrete shear pryout strength for one anchor](../records/ee/eec27eecb415b2b1890575a2f67e54ee3a149413c91faf1c0bb8be731d3e3ffa.json) · `bnbc:2020:p06:equation:6.K.30:at:pdf-1293-line-0011`
+- [Cone penetration friction ratio](../records/5c/5c757f2cd11336a5eed68e341548610f7ea2557a140bb318de16e5d6442ee2bb.json) · `bnbc:2020:p06:equation:6.D.11:at:pdf-1173-line-0028`
+- [Cone penetration resistance](../records/c8/c8ef8ed44842f803fb597efe43b67cf34914dbde06736e874ade7f80356758c5.json) · `bnbc:2020:p06:equation:6.D.9:at:pdf-1173-line-0007`
+- [Cone resistance and relative density for quartz sand](../records/2b/2b4bac5953f03e99586e14331210d1e845c6510aa6df21fb666cbeae010521bb.json) · `bnbc:2020:p06:figure:6.D.14:at:pdf-1174-source-region`
+- [CPT cone resistance and undrained clay shear strength](../records/07/073804a0c79cf5b99b4842e0acc8fa3a8460de4f9c9a1f387eaebbf06d9cb8ab.json) · `bnbc:2020:p06:equation:6.D.12:at:pdf-1174-line-0015`
+- [CPT Soil Classification by Friction Ratio](../records/03/03fccbd83a0798eb9e7873292f7e5679214cac6eadb98367ff5e9546a274d353.json) · `bnbc:2020:p06:table:6.D.8:at:pdf-1175-line-0034-char-0000`
+- [CPT Soil Classification by Friction Ratio › Clay sand mixtures and silts](../records/cc/ccc0f8078437d4c1233ef67c4e9fe345acdc1d2f05e5fb5005d9b6ec040843c8.json) · `bnbc:2020:p06:table:6.D.8:at:pdf-1175-line-0034-char-0000:source-row:003`
+- [CPT Soil Classification by Friction Ratio › Clays, peats etc.](../records/fa/faaad0b1c01cc596f9478746cde236d774387531b618fbafc4a1d3ddd0280e87.json) · `bnbc:2020:p06:table:6.D.8:at:pdf-1175-line-0034-char-0000:source-row:004`
+- [CPT Soil Classification by Friction Ratio › Loose gravel fill](../records/86/8663a3bf2c63ce103d768735471e3f9daef300281cb52a6ea56fef1a5a48de53.json) · `bnbc:2020:p06:table:6.D.8:at:pdf-1175-line-0034-char-0000:source-row:001`
+- [CPT Soil Classification by Friction Ratio › Sands and gravels](../records/16/167aa37971a291909c4b846b6eb1315e06eb23119417be8547fecd23c470b1a7.json) · `bnbc:2020:p06:table:6.D.8:at:pdf-1175-line-0034-char-0000:source-row:002`
+- [Cracking of a bottle-shaped strut](../records/10/10a719cfa706e32ce0dc9614ac7e356d5fc1d6b7e3221f3b4986f528510499af.json) · `bnbc:2020:p06:figure:6.I.8(a):at:pdf-1220-source-region`
+- [Cross-hole survey shear-wave velocity](../records/cd/cdc2e7d324596298985e813c60de763d59734363d95f915e3567f3b2d275ecb6.json) · `bnbc:2020:p06:equation:6.D.18a:at:pdf-1180-line-0024`
+- [D-Regions and discontinuities](../records/65/6523763375a3e6c170ed85abb59506495cd0d68febdaebee019d01014945f5c0.json) · `bnbc:2020:p06:figure:6.I.1:at:pdf-1216-line-0002-char-0000`
+- [Description of deep and slender beams](../records/9a/9ad34a588f1c13b7501e29fb6f93010182ce2345766ce5f2f8360b25b88617fa.json) · `bnbc:2020:p06:figure:6.I.2:at:pdf-1216-source-region`
+- [Description of strut-and-tie model](../records/fa/faebb680b72bf698a6303b37b16344decb6254289bb792ad7941255933c562df.json) · `bnbc:2020:p06:figure:6.I.3:at:pdf-1216-line-0004-char-0000`
+- [Driving-system components and their positions](../records/8d/8d496e7ce598c8ffe9a434ad83a9d61707a07850a42e4f44ad0f5326d96d1343.json) · `bnbc:2020:p06:figure:6.F.4:at:pdf-1193-source-region`
+- [Edge and anchor reinforcement for shear](../records/da/da0a88eae63aaa90606e8e0850bf84e8ac5d4cc6503bed4b2115a8517e7df850.json) · `bnbc:2020:p06:figure:6.K.11(b):at:pdf-1292-source-region`
+- [Effective compressive stress limit at a nodal-zone face](../records/33/33be6578ba3cb30e5f3557fc9aeadaaa0601fb03f96b7c9bd7362a795ddc81d4.json) · `bnbc:2020:p06:equation:6.I.8:at:pdf-1227-line-0038`
+- [Effective concrete compressive strength in a strut](../records/0c/0c64acc94afc75abf1e37597a402e9a925b4bf62b588e1e48b046466eb29bc5f.json) · `bnbc:2020:p06:equation:6.I.3:at:pdf-1222-line-0010`
+- [Extended nodal zone showing the effect of the distribution of the force](../records/d2/d2fe74e28cdeb480fb21f5a68f0cb86e11bb21619bf07741dd8fc465b544f2b7.json) · `bnbc:2020:p06:figure:6.I.5:at:pdf-1218-source-region`
+- [Extended nodal zone with distributed steel](../records/8e/8e5bbe238ae6e3989c7bdf0c3477ca1a38f240f0305e21f203d80d6644db2818.json) · `bnbc:2020:p06:figure:6.I.5(b):at:pdf-1218-source-region`
+- [Extended nodal zone with one layer of steel](../records/4d/4d0983f14065b37e839609bcc2b4facc6291f9c3559d19c8c11c23a33a5f3f26.json) · `bnbc:2020:p06:figure:6.I.5(a):at:pdf-1218-source-region`
+- [Figure 6.B.1 Figure 6.B.1 Movement of Indian plate relative to Eurasian plate](../records/00/00698068d95024e43fdfd564cd62ffb98b244d1e6005457de80f734e27f5e4f7.json) · `bnbc:2020:p06:figure:6.B.1:at:pdf-1145-line-0017-char-0000`
+- [Figure 6.D.1 Figure 6.D.1 Dimensions of a tube sample r and terms used to define geometry of](../records/70/706f13b7798770845e1a0b2a2f5a4eca5ee67c5ba3d0d4a5e16c5ed4d40b69d5.json) · `bnbc:2020:p06:figure:6.D.1:at:pdf-1154-line-0019-char-0000`
+- [Figure 6.D.10 Figure 6.D.10 Steps in cone penetration testing](../records/08/0897c6cbbc51450bc176c3122b423fa5b3fb2abb4755690965dbf23c7d0a95c3.json) · `bnbc:2020:p06:figure:6.D.10:at:pdf-1171-line-0018-char-0000`
+- [Figure 6.D.12 Figure 6.D.12 Details of piezocone](../records/fc/fc9ee7c8ff7fcc00a6fa315015a67020f5a9f6380943358cf33e8cea28ef0a38.json) · `bnbc:2020:p06:figure:6.D.12:at:pdf-1172-line-0010-char-0000`
+- [Figure 6.D.13 Figure 6.D.13 Relationship between Figure 6.D.14 Relationship between](../records/00/00d27783deaf5683d9edcb6820405abd61c1699f55876b3370138398a72b8351.json) · `bnbc:2020:p06:figure:6.D.13:at:pdf-1174-line-0002-char-0000`

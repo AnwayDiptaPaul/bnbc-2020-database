@@ -1,0 +1,36 @@
+- [6.13.12 · Stud shear connector embedded in solid concrete of composite column](../records/25/25c672b2660e42f3535314f7371d26d3dc8730cfc49e4c6a6dcbbc6b74319eeb.json) · PDF 1109
+- [6.13.13 · Concrete-filled HSS column squash load](../records/d1/d1fcbf03f86de4a4d57e535560a102631e37fea6754e0e94a8b1b3b5d2c5b584.json) · PDF 1110
+- [6.13.14 · Concrete-filled HSS column effective flexural stiffness](../records/20/203d25723c285d7512003cc3ca18c6576d7d62718dd0ebddfe8718159e1bff6a.json) · PDF 1110
+- [6.13.15 · Concrete-filled HSS concrete stiffness coefficient](../records/82/8228550515f31724229a98c7abcb46ac33b2a408e2aada665cdd2b5958152b7f.json) · PDF 1110
+- [6.13.16 · Concrete-filled HSS column tensile yield strength](../records/23/2379752e03126ce279ce9e56c0294fdaff61727f3145e139488cf88b736041ae.json) · PDF 1110
+- [6.13.17 · Concrete direct bearing load transfer in encased or filled composite columns](../records/f4/f4ff46f5be32ffc7042eef4bf8b87017a659651af3273d54ed23df2f3b9285fb.json) · PDF 1111
+- [6.13.18 · Composite beam effective inertia for partial shear connection and slip](../records/74/74c7a3f81e7bc10b4f82f9e412d3e489fd1948c7725441a16a0b92c32722ba69.json) · PDF 1112
+- [6.13.19 · Simply supported composite beam deflection from concrete shrinkage](../records/d8/d81e3b27cf0af30b7fb4dedc06b0e8dd9b78dff922f1ee11c63a5561ab7e5e5c.json) · PDF 1112
+- [6.13.20 · Age-adjusted effective modulus of concrete for composite shrinkage](../records/22/220b7118631acee4a08b857397aa91954f3dc3285364caa4b19f07ba28e9e053.json) · PDF 1113
+- [6.13.21 · Composite effective inertia using age-adjusted modular ratio](../records/34/346f234bbaa70eaf13f697c0873582f869960f85b2108f64bd274694cb2c89fb.json) · PDF 1113
+- [6.13.22a · Composite beam positive moment shear transfer concrete crushing](../records/42/4299fb07f2dad3753b5222f43b03b4b5c82b16df2dac7cc7f5af26cfaeaeb14b.json) · PDF 1116
+- [6.13.22b · Composite beam positive moment shear transfer steel tensile yielding](../records/1c/1c3f5a19c6ebea586043b80e28b8ee8905b1b262d0a4074b4496066e327795f4.json) · PDF 1116
+- [6.13.22c · Composite beam positive moment shear transfer connector strength](../records/cf/cfa781bb4c4b93defb615832f004bda2862b7482c9c3dd22ee06d874c3a15f85.json) · PDF 1116
+- [6.13.23a · Composite beam negative moment shear transfer reinforcement yielding](../records/62/6294856cb20c1cae6bfd32e265bfa73c6c0c500070407c6afb0b0a15000ea02b.json) · PDF 1117
+- [6.13.23b · Composite beam negative moment shear transfer connector strength](../records/96/963ffdfb4677786ea91d0998ea784fcbc31219f0083afc8ab221bd1c9dfb6a06.json) · PDF 1117
+- [6.13.24 · Composite beam stud shear connector strength and deck group factors](../records/6a/6ac0b5ca53d3a37e41f9d1c2e4b8c4062020e91ad810ef2faae1fc1dbcceb69e.json) · PDF 1117
+- [6.13.25 · Composite beam channel shear connector strength](../records/8a/8a9ba3cc179d590fb927dd1efea21d152e39949ba561acf48be0d77dbd4e8648.json) · PDF 1118
+- [6.13.26 · Composite special moment frame beam maximum plastic neutral axis depth](../records/0e/0e1ddc40e0a20af4181a596b197febd474b693e5ae5cb1658e22761f08663019.json) · PDF 1125
+- [6.13.27 · Special seismic encased composite column minimum hoop reinforcement and exceptio](../records/d9/d9b6db4728836dcc610893cf5b90d4151ec923be7aa282ddd1bbc7c6f690e74b.json) · PDF 1129
+- [6.13.28 · Composite steel plate shear wall nominal shear strength and unstiffened plate br](../records/32/32f6486a8e7bd2dbb0c9dfc12aa4119c8c3d7ba524b00a8d4e4189a3d273bbf5.json) · PDF 1132
+- [6.D.1 · SPT correction for field equipment and release method](../records/be/be5ef884a8541b75fbd75cd33d8299335cc95c6ee3c2a0d28b734f1831b5ea7c.json) · PDF 1161
+- [6.D.2 · SPT effective overburden correction factor](../records/ae/ae02cac0c70d37611b8495b5a24847b811c2f000001bea328d39d73cc65d67eb.json) · PDF 1163
+- [6.D.3 · SPT overburden-normalized value and printed operator](../records/3b/3b427a4eb66c7c3c495e32de228e16e65271ed1c83868d26e16cb0ec5012d8a5.json) · PDF 1163
+- [6.D.4 · SPT dilatancy correction below the water table](../records/a9/a9241fa19d48e4ca6e091bd77a8ee4488507c84c403112c69e7f53249a5901c8.json) · PDF 1164
+- [6.D.5 · Linear SPT correlation for peak internal friction angle](../records/e6/e67849718dfd94020c6b7ed3eb33f6657abb9537cf261dd38bceb8423d621cdc.json) · PDF 1164
+- [6.D.6 · Square-root SPT correlation for peak internal friction angle](../records/67/674f73eb9ace9b8a2a8c9ae99f6e7026ed01064b9acaefdd884162ba8d80c2c9.json) · PDF 1164
+- [6.D.7 · Approximate clay unconfined compressive strength from SPT](../records/4d/4daebdfdafb14a6d923e98d702657942d7299051d49316c40c2d38fb7b30713b.json) · PDF 1165
+- [6.D.8 · Approximate unconfined compressive strength from SPT for highly plastic clay](../records/9b/9b84b3176c54069669f4334ba59cc724b644a47ae7168c4e7b04789210ad50c4.json) · PDF 1166
+- [6.D.9 · Cone penetration resistance](../records/c8/c8ef8ed44842f803fb597efe43b67cf34914dbde06736e874ade7f80356758c5.json) · PDF 1173
+- [6.D.10 · Local side friction from the cone friction jacket](../records/4a/4a636ec3ef1775f779c016973da211a93b876e05d0e58b4bd7a06cf304e2679f.json) · PDF 1173
+- [6.D.11 · Cone penetration friction ratio](../records/5c/5c757f2cd11336a5eed68e341548610f7ea2557a140bb318de16e5d6442ee2bb.json) · PDF 1173
+- [6.D.12 · CPT cone resistance and undrained clay shear strength](../records/07/073804a0c79cf5b99b4842e0acc8fa3a8460de4f9c9a1f387eaebbf06d9cb8ab.json) · PDF 1174
+- [6.D.13 · Normalize cone resistance for the Douglas CPT chart](../records/c5/c595689fdf350e2e8c1e364420eea81442820844c97ef9a0b0895705ba5a4ede.json) · PDF 1175
+- [6.D.14 · Meyerhof relation between cone resistance and SPT value in sand](../records/24/24d9692e4e4f63ecb6b058d22857968ce1740112f13c6c7ea348ee3694725cc7.json) · PDF 1176
+- [6.D.15 · P-wave velocity from elastic properties of a medium](../records/17/171c6f152b61a18db88a00fb72130e3b4f9cf52f692617f2f11c9d9e7a3b8f71.json) · PDF 1179
+- [6.D.16 · Seismic refraction thickness of the first layer](../records/0c/0c12a289faca4f42f5c3ea2f35d72942e226da3c3b9b97f98c0cf23efc44f305.json) · PDF 1179

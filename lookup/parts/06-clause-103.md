@@ -1,0 +1,36 @@
+- [Q.7 · Instrumentation](../records/2d/2d2cda826e182c2be60a04e110c0b9cc38b2c5a257368810b59e93d8ad1d1cd0.json) · PDF 1329
+- [Q.8 · Materials Testing Requirements](../records/c8/c859dceed85c12cadc001f36aedc5c1a795b38d344c5c60464a1e1b2e7d78d42.json) · PDF 1329
+- [Q.8.1 · Tension Testing Requirements for Structural Steel](../records/f2/f25e31180c5eda1279a14bb2bbc7c9e4689d5992395a9abbc9213a503b632cf7.json) · PDF 1329
+- [Q.8.2 · Methods of Tension Testing for Structural Steel](../records/bf/bfdf9a25b7ba1904cbbca0fd2812ec597d775a688055f43787409c1f5736af46.json) · PDF 1330
+- [Q.8.3 · Weld Metal Testing Requirements](../records/95/95cb77d53442337780bd72200ffbf8c2b7ceef19b1f7e1635d6fbc9e9d3aac0e.json) · PDF 1330
+- [Q.9 · Test Reporting Requirements](../records/6f/6fa2fff5883d4ed39c68b1e5b082c10b1e2d71e0358ffc094684e6e130e9d104.json) · PDF 1330
+- [Q.10 · Acceptance Criteria](../records/0f/0f25c9c6e8fbdae78f445bcf606a23442a69b59d4dd620b70e01b459bbcc6214.json) · PDF 1331
+- [R.1 · Scope](../records/5a/5ace960c20ab2121902c7a0089ce2ff66d21c777fa6f003aff07da384e8b1e2d.json) · PDF 1332
+- [R.2 · Symbols](../records/6f/6fe4f164b7b1e9afc723ec6f9f3cf4fffe869a9fb705069a59360e83e435bc70.json) · PDF 1332
+- [R.3 · Definitions](../records/6f/6f9820a374a936445d94230e6e85097dd063c2edd095965c2b77d607c3a161fa.json) · PDF 1332
+- [R.4 · Subassemblage Test Specimen](../records/38/3807ccf63ac82c3698e0d3e5552df8baac76268a033f5abb915e75aa38ccaa9c.json) · PDF 1333
+- [R.5 · Brace Test Specimen](../records/69/691f5685b4c6f186b3a899bd5eafad3986ded06c187288c7f10d0308b23c1346.json) · PDF 1334
+- [R.5.1 · Design of Brace Test Specimen](../records/57/573394413630e749232de80eb19ec33581df1530d50c5df753ed6a176cf4d7df.json) · PDF 1334
+- [R.5.2 · Manufacture of Brace Test Specimen](../records/4b/4b8f917bcf902d315ebc9f5f8d5a543121c26e138dd637bf7b23b181d96fc615.json) · PDF 1334
+- [R.5.3 · Similarity of Brace Test Specimen and Prototype](../records/8f/8fa18a8062e7e71bb4df4edc39ce0aff2231a9754197c0b9798dadd94126521d.json) · PDF 1334
+- [R.5.4 · Connection Details](../records/f2/f28b18b1e5470443cdcd379e5cc0d4b5acd25493f4c1aa465cb290069dbff85e.json) · PDF 1334
+- [R.5.5 · Materials](../records/57/57916670ae59ebdf18ab84d82609abc2843dfe3664d4c2d251987068848e28f8.json) · PDF 1334
+- [R.5.6 · Connections](../records/5c/5ca8348018008d8bc3db9a05bbc7274607bb06b68c2c84c55accba4d8c7ffc11.json) · PDF 1335
+- [R.6 · Loading History](../records/a4/a496c37735a7e950f9bfa4a5e5c6652c77baac3d437181c63a7a119c1a2d4b4f.json) · PDF 1335
+- [R.6.1 · General Requirements](../records/8c/8c099e1a850fb5a8df0fb8d570066c04f5d55d66f225735150bd83a5b24e76ec.json) · PDF 1335
+- [R.6.2 · Test Control](../records/c2/c2f9b85ab7ca696b82f3429c840da03c017a405502d9f59b407032b4a2ed54c8.json) · PDF 1335
+- [R.6.3 · Loading Sequence](../records/ce/ceed0569ce5d98eecdb26e3ebb5a2da44e62de9179f3352f06dbd06fc5d4bd17.json) · PDF 1335
+- [R.7 · Instrumentation](../records/85/8553b9047b1d733cd9f0be4afef489db3fe4c92c68359b6e3badbd69ae424247.json) · PDF 1336
+- [R.8 · Materials Testing Requirements T](../records/9b/9bef815d8aff1e78663099ca1db0732e341a32777655596da08b23d3e41921f2.json) · PDF 1336
+- [R.8.1 · Tension Testing Requirements](../records/24/24650b0f98bb3387bdeaf719e617edd5c5ec2bb9de70d9a5d0d0f26ad4bb926d.json) · PDF 1336
+- [R.8.2 · Methods of Tension Testing](../records/9a/9ac1356b241cb00c5c16f91c846e30014cd43a51438aa1b72b33859d725b9672.json) · PDF 1336
+- [R.9 · Test Reporting Requirements](../records/d4/d432e7487c78b483c4f8ae0eb5a07d5eff3e8632c14d9a708aa3e7096c6aa770.json) · PDF 1336
+- [R.10 · Acceptance Criteria](../records/e6/e62a339740b04b4725005199e0b8afd4b57b570e5c71b78ed7f02f87015e6436.json) · PDF 1337
+- [S.1 · Scope](../records/19/19a00b708940bc2f69dbc052c4665b3f536f6a41bfa81827b85900e77e298a66.json) · PDF 1338
+- [S.2 · STRUCTURAL DESIGN DRAWINGS AND SPECIFICATIONS,](../records/59/59944f26125369e4f5df2561e60da3f35b6ce4a5c1a00efa4e37638b379c1661.json) · PDF 1338
+- [S.2.1 · Structural Design Drawings and Specifications](../records/0f/0f6dbf5c3557655583685db0bd1e57476b811d62ecef957cbd697df211e793dc.json) · PDF 1338
+- [S.2.2 · Shop Drawings](../records/b2/b28fe1601254596094dceaa201889ccbb7d4a07a74cfe58fc040721f0e7b1cef.json) · PDF 1338
+- [S.2.3 · Erection Drawings](../records/f7/f7401d89b44bec1119e1cb466864f18b0c7a22e2eb164e7a6b77525f626c3bd5.json) · PDF 1338
+- [S.3 · Personnel](../records/ce/ce4ac8c481bcf4d7cd95c81835397a9266b2b587a24dd890dfddd1eaf36ab943.json) · PDF 1339
+- [S.3.1 · QC Welding Inspectors](../records/33/3382801aae95e1ae941e461bd8fb2c2efc5c40e83203a53326ae51e56de30322.json) · PDF 1339
+- [S.3.2 · QA Welding Inspectors](../records/54/54465723916bc21789d6b81806e4b8f52ec041cf6af916239397fc3b4b56d802.json) · PDF 1339

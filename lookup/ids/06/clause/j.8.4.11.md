@@ -1,0 +1,1 @@
+- [Shear reinforcement required at the critical section defined in Sec J.8.4.5 shal](../../../records/62/628ab760e60c10246760cd23886eaed14777ea65dc001b53c0878bbe2b4ee9ad.json) · PDF 1253

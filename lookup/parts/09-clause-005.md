@@ -1,0 +1,14 @@
+- [3.8.4.2 · For all new developments in area conservation and for the conservation of any](../records/67/67f024e74d0399e9425f4acc0d5ee35ddf315d6adf3d793e9f96eacf65be2c3d.json) · PDF 18
+- [3.8.5 · Upgrading and Adaptive Reuse](../records/96/968916a02b882070c8c64f32423cf5aa4077612e845457fad44be553d547f139.json) · PDF 18
+- [3.8.5.1 · Adaptive reuse shall follow logical consequence considering public](../records/fa/fa9705e5d1a41b2fbb0d8774800f8d8ab9cf3d947235308c799a31dfb1c931d3.json) · PDF 18
+- [3.8.5.2 · The decision of including different functions shall be made only after thorough](../records/52/52975c9e6bceb641d2caa95b752a85677420eb135616a778882864dfa010c69d.json) · PDF 18
+- [3.9 · Incentives to Private Owners Affected by Conservation](../records/6a/6ab08a99cf02edd995513f54dcf5fac6f82a52de3f2b664552ba7fc259404532.json) · PDF 18
+- [3.9.1 · Listed historic buildings, sites and areas are usually under huge pressure from](../records/fb/fbd60cf8e78e9ceedc652b0cc631582852340af82f90de7446022dbff134cf63.json) · PDF 18
+- [3.9.2 · Transfer of Development Rights (TDR) is a market-based mechanism that](../records/cd/cd3f06bbdaae20fed01f277e1e3172189f21f1000699c31e5100b7dde3202d18.json) · PDF 19
+- [3.9.3 · Local Governments may use TDR to direct development in specific zones. They](../records/2e/2e490ea07e89ebae0e86ee789fb484e8cb38a0cdf705c7d065456ada3fac29de.json) · PDF 19
+- [3.9.4 · In implementing TDR, a Development Rights Certificate (DRC) is a certificate](../records/5b/5b0822d8b0c2549157573fe47930e0f8cb2de524c787664362dd123c7f4efc73.json) · PDF 19
+- [3.9.5 · The DRC certificate shall state clearly the following issues-](../records/98/9823952ab9d3af1a207dcf5b13c58ddc49efc98c25136be4d8db75ce32dd763c.json) · PDF 19
+- [3.9.5(a) · The DRC certificate shall state clearly the following issues- (a) · (a) The extr](../records/29/293be8204d79f923307448f1f3b7ee0dd7542301046655093e7cb17308c2fe65.json) · PDF 19
+- [3.9.5(b) · The DRC certificate shall state clearly the following issues- (b) · (b) The plac](../records/4e/4ea8e7b6d69b60ee250ae8fb03e29ab67d1c1dba19830f60b5ee90d2d5adb7e8.json) · PDF 19
+- [3.9.5(c) · The DRC certificate shall state clearly the following issues- (c) · (c) The area](../records/25/25a9ab6c4682d4bc8c9b516e700b757a66ba26b9748b59598ee4e7a78690fe35.json) · PDF 19
+- [3.9.6 · To control the unplanned density, this TDR should be used only in the planned](../records/8a/8a911d29de18f6f0540a5662ac9a3da570c8af0397d09896daac37f7e669aa42.json) · PDF 19

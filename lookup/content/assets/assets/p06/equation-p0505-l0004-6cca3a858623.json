@@ -1,0 +1,243 @@
+{
+  "bbox": [
+    198.00084,
+    127.07328,
+    450.05358,
+    137.63358
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 4,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.6.95:at:pdf-0505-line-0004",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.6.95",
+  "official_reference_id": "bnbc:2020:p06:equation:6.6.95",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 505,
+  "raw_line_sha256": "5b7b54aba1ae15b325d6798f7598303603ec67f90ca9285349c209f2d373af45",
+  "raw_page": "raw/part-06/page-0505.json",
+  "raw_page_sha256": "e811b3d9df8f9834e0b470516b98cc0cefb4811a3673aee75ef57da6259eaf90",
+  "raw_text": "(cid:129)(cid:2)(cid:7) = Ì-(cid:4)+ Ó(0−$) + (6.6.95)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        107.03328,
+        158.28084,
+        117.59328
+      ],
+      "line": 2,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        223.56018,
+        120.86928,
+        354.56276,
+        130.82958
+      ],
+      "line": 3,
+      "text": "\"& ªà Z q eâ(cid:2)(cid:29)"
+    },
+    {
+      "bbox": [
+        198.00084,
+        127.07328,
+        450.05358,
+        137.63358
+      ],
+      "line": 4,
+      "text": "(cid:129)(cid:2)(cid:7) = Ì-(cid:4)+ Ó(0−$) + (6.6.95)"
+    },
+    {
+      "bbox": [
+        223.4399,
+        132.38958,
+        348.76882,
+        139.9683
+      ],
+      "line": 5,
+      "text": "\"± `Ïqw ½"
+    },
+    {
+      "bbox": [
+        125.9983,
+        151.43358,
+        360.36802,
+        161.99358
+      ],
+      "line": 6,
+      "text": "And, the value of (cid:3)(cid:4)/(cid:3)(cid:2)shall not be taken less than 6."
+    },
+    {
+      "bbox": [
+        125.9983,
+        169.43358,
+        486.17155,
+        179.99358
+      ],
+      "line": 7,
+      "text": "6.6.8.4 Maximum out-of-plane deflection, £(cid:4), due to service loads, including"
+    },
+    {
+      "bbox": [
+        125.99767,
+        181.43348,
+        279.35932,
+        191.99358
+      ],
+      "line": 8,
+      "text": "Ž∆effects, shall not exceed ‡(cid:2)/150."
+    },
+    {
+      "bbox": [
+        126.00003,
+        199.43348,
+        486.09336,
+        209.99348
+      ],
+      "line": 9,
+      "text": "If p{, maximum moment at midheight of wall due to service lateral and"
+    },
+    {
+      "bbox": [
+        126.00101,
+        211.43348,
+        486.10379,
+        221.99348
+      ],
+      "line": 10,
+      "text": "eccentric vertical loads, including Ž∆effects, exceeds (2/3)p(cid:2)(cid:7), £(cid:4)shall be"
+    },
+    {
+      "bbox": [
+        125.99747,
+        223.43348,
+        231.07614,
+        233.99348
+      ],
+      "line": 11,
+      "text": "calculated by Eq. 6.6.96"
+    },
+    {
+      "bbox": [
+        272.04023,
+        236.78948,
+        326.17134,
+        244.3682
+      ],
+      "line": 12,
+      "text": "(¹»Ø(q/½)¹±º)"
+    },
+    {
+      "bbox": [
+        197.99817,
+        242.99348,
+        269.5932,
+        253.55348
+      ],
+      "line": 13,
+      "text": "∆(cid:4)=(2/3)∆(cid:2)(cid:7)+"
+    },
+    {
+      "bbox": [
+        271.91921,
+        247.82948,
+        326.17134,
+        255.8882
+      ],
+      "line": 14,
+      "text": "(¹ËØ(q/½)¹±º)"
+    },
+    {
+      "bbox": [
+        327.8399,
+        242.99348,
+        450.05222,
+        253.55348
+      ],
+      "line": 15,
+      "text": "(∆h−(2/3)∆(cid:2)(cid:7)) (6.6.96)"
+    },
+    {
+      "bbox": [
+        125.99713,
+        263.03348,
+        429.44097,
+        273.59348
+      ],
+      "line": 16,
+      "text": "If p{does not exceed (2/3 )p(cid:2)(cid:7), £(cid:4) shall be calculated by Eq. 6.6.97"
+    },
+    {
+      "bbox": [
+        225.71932,
+        282.86948,
+        236.0018,
+        290.4482
+      ],
+      "line": 17,
+      "text": "¹»"
+    },
+    {
+      "bbox": [
+        197.99809,
+        289.07348,
+        450.05275,
+        299.75348
+      ],
+      "line": 18,
+      "text": "∆(cid:4)=¸ ¼∆(cid:2)(cid:7) (6.6.97)"
+    },
+    {
+      "bbox": [
+        224.3999,
+        294.38948,
+        237.28099,
+        301.9682
+      ],
+      "line": 19,
+      "text": "¹±º"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0505-l0004-6cca3a858623.png",
+    "pdf_page": 505,
+    "pixel_bbox": [
+      367,
+      309,
+      1506,
+      461
+    ],
+    "pixels": [
+      1139,
+      152
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "be016b30dc5e3aa4445fb1925c98393b6c8c1a825e66ec5fce08bf99a1f684ec",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    103.07328,
+    501.84,
+    153.63358
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.6.8.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

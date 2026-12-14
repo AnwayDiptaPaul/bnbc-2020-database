@@ -1,0 +1,42 @@
+# fuel-gas-supply
+
+- [Cylinders shall not be installed at a place where they are likely to cause an](../records/2b/2b0fb5f99ade93cde3bddaae902c62bf0df8230cdd37816578dbf02d9513d5e0.json) · `bnbc:2020:p08:chapter:8:clause:8.3.2.14`
+- [Cylinders shall not be installed below ground level and shall be at least 1 m](../records/c0/c07009515102b28fc7bff8ef48b6daaa4c68559e74d061bb81bbc6684be13b41.json) · `bnbc:2020:p08:chapter:8:clause:8.3.2.13`
+- [Cylinders shall not be placed close to steam pipes or any other source of heat](../records/d5/d5c94972506a4fd02aea4379d11f18477a2c37bd49e23542ff76691e48a31568.json) · `bnbc:2020:p08:chapter:8:clause:8.3.2.11`
+- [Cylinders which have safety relief valve or similar devices incorporated in](../records/50/5061b80f6d3715b9d0bf9d68f0a4798d7c29397b6e5d6a03a78b1713584b6414.json) · `bnbc:2020:p08:chapter:8:clause:8.3.2.15`
+- [Distance from Electrical Wiring: The distance between the gas piping and](../records/05/05275584bd0f3071eaa4425a77eb4ebfeb9c87c79e044832a822ea5e560fb6c5.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5.19`
+- [Distance from Steam Piping: The gas piping and steam piping, if installed](../records/af/afa3d9662a024b8fb69d063a66fda0017e751d7bc51aa8f9dacc473ab2e99be9.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5.20`
+- [Diversity factor](../records/92/92e74d987e60182b1d7e6de994e0c310025491a9a054e934ec567ed5962724a7.json) · `bnbc:2020:p08:chapter:8:clause:8.2.2.7`
+- [Documentation shall be maintained for all gas supply installations.](../records/b7/b76ef56ab207511255bbec4095968b9b7d3311e21b8bb2aeba629d8810a39bfb.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5.23`
+- [Domestic cooking appliances shall be installed be listed and labeled as](../records/51/510f9f864750698e7ac718522927c9043c3d153a73c7cad923b2376af7bcbf81.json) · `bnbc:2020:p08:chapter:8:clause:8.5.2.1`
+- [Electrical Bonding and Grounding: The gas piping shall be electrically](../records/e6/e66a7c247d03867783d107c23e4491ab653a8a6db2ba749efbd53e51c5684fb1.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5.18`
+- [Electrical connection between gas appliances and the building wiring shall](../records/50/5049a3788598e5f77877d18cfcc958d55a8e65c42210d69bb2ba7cb281772cd7.json) · `bnbc:2020:p08:chapter:8:clause:8.5.1.19`
+- [Every gas outlet shall have an individual shutoff valve. The shutoff valve shall](../records/0f/0f92418677794920bb1dd7e390c5989a4b24d6b3465165bdbc35a6b6ba541beb.json) · `bnbc:2020:p08:chapter:8:clause:8.2.7.5`
+- [Existing Work](../records/30/3042ad89da7bcef34f1bf4b844f4767412f676f321954c6976f802f838baa285.json) · `bnbc:2020:p08:chapter:8:clause:8.2.8`
+- [Fabrication of Piping for Installation](../records/96/96bd01e9368dfa1e84d039c4c0271bf884a64571ac08c9456b771c29c05959e3.json) · `bnbc:2020:p08:chapter:8:clause:8.2.4`
+- [Fire extinguishers of dry power or carbon dioxide type conforming to accepted](../records/09/0955b9c7c2190d46ad1e0e71517cac1c59dec9ffe408f794eaa1093fbf230b20.json) · `bnbc:2020:p08:chapter:8:clause:8.3.1.3`
+- [Fittings shall be of an approved type and material for gas piping systems](../records/5a/5ae4426b317f9221ddad0b0f8b6d2268883bd2e3f74296cac402d7be97d7f3e5.json) · `bnbc:2020:p08:chapter:8:clause:8.2.3.2`
+- [Flexible metal pipes or heavy rubber pressure tubing acceptable to the gas](../records/d8/d831c572966853274858e70501b7ab4dae697cd8d0e0d6977b36c6e2badaefff.json) · `bnbc:2020:p08:chapter:8:clause:8.2.3.4`
+- [For any thread joint proper sealant shall be used on the made threads only.](../records/65/65fd4fdc3a25976f5c1746851525f55da813f5aa5e04938577752bf21e3eeccc.json) · `bnbc:2020:p08:chapter:8:clause:8.2.4.6`
+- [For detailed information regarding installation of LPG cylinders in commercial,](../records/52/520633b449482091d12ceb2f26e0939045ad66f360c82258d0719700a09acfa1.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3.23`
+- [Gas appliances shall be firmly supported. They shall not exert undue strain on](../records/86/8632a490df54c031378ee0c74e5727928da9dd9519f8938576d73d2e2679f337.json) · `bnbc:2020:p08:chapter:8:clause:8.5.1.6`
+- [Gas appliances shall not be installed in any location where flammable vapours](../records/f5/f5cfdab8197ccee64710a569974b26e573a6e9b6b3303298005ac6118e41863a.json) · `bnbc:2020:p08:chapter:8:clause:8.5.1.4`
+- [Gas appliances, accessories, and equipment shall be "Approved". Listed and](../records/30/30d3366c6558c995337e9300fd73f332ce99745464a95eb67cd6b4a105b90229.json) · `bnbc:2020:p08:chapter:8:clause:8.5.1.1`
+- [Gas pipe or tubing and fittings shall be clean and free from cutting burrs and](../records/ac/acd221284b96711d9a7fe432e76206bc44565efefead60f40fedb9d1c9b5aa5a.json) · `bnbc:2020:p08:chapter:8:clause:8.2.4.1`
+- [Gas pipes smaller than 12 mm in diameter shall not be used.](../records/47/470c12fdd522a136cf957ce10947ce35f01cebaf74e038547eb17061a1091839.json) · `bnbc:2020:p08:chapter:8:clause:8.2.2.9`
+- [Gas piping at multiple meter installations shall be clearly marked by a metal tag](../records/d2/d29fe1907a8724d38231f4582d7d0ccfb074b31e8e8bf9a883a87436921a67dc.json) · `bnbc:2020:p08:chapter:8:clause:8.2.14.3`
+- [Gas piping inside any building shall not be run in or through an air duct,](../records/4c/4c3ff51abfdab77330093caea10a0c2e27a8f46b6c9be98442b87cfc0bb938f0.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5.13`
+- [Gas Piping Installation](../records/ec/ec6ac7634c83243e665130d3529ea659b92dfd36ae4c22efd8056f6acace2692.json) · `bnbc:2020:p08:chapter:8:clause:8.2`
+- [Gas piping shall be of such size and so installed to ensure adequate supply of](../records/44/44a52efc07e455abd3f61d54d3c92739231a6ac657b53b4c40693dcc09c8a03c.json) · `bnbc:2020:p08:chapter:8:clause:8.2.2.1`
+- [Gas Piping to be Graded: All gas piping shall be graded not less than 1 in 750](../records/d6/d687edaae03abb44cfa7adaf94adfa19e1e31c23e1af164240f4b7795648f508.json) · `bnbc:2020:p08:chapter:8:clause:8.2.5.21`
+- [Gas shall not be turned on at any branch line valve if any of the conditions](../records/d2/d23e86282dc71f5a0b0e372bbd9361fda2d5c09921ac0049cde4b5cdc3ef891f.json) · `bnbc:2020:p08:chapter:8:clause:8.2.12.8`
+- [Gas shall not be turned on at any meter valve without specific permission from](../records/0d/0db822bc3d3996c3c2fd63c2938ec9a103b7244e32b8b7b4e8b165fa97818bfe.json) · `bnbc:2020:p08:chapter:8:clause:8.2.12.2`
+- [Gas shall not be turned on at either the meter valve or the service line unless all](../records/77/7756f839d8e188f3ab192c867c9d7c9459201efdede1fc405a2d602192f285c1.json) · `bnbc:2020:p08:chapter:8:clause:8.2.12.9`
+- [General](../records/f0/f02106af019f85e38066dc5ed0d3f8e0ee250d493edceec75fc7e7eec36ec9f0.json) · `bnbc:2020:p08:chapter:8:clause:8.1`
+- [General](../records/50/50c90783d3dcb1fb44da7f100b00fcdca664956204f67ec56e8af13a122aeb1a.json) · `bnbc:2020:p08:chapter:8:clause:8.5.1`
+- [General Precautions](../records/a9/a9abf582745db5e0f3ef641600597cce03a248bb76df2e6b09d8727a87cc119b.json) · `bnbc:2020:p08:chapter:8:clause:8.1.3`
+- [Handling Liquid from Drips: Liquid which is removed from a drip in an](../records/87/8724cf1e50a64fe4d77bdf3c45d05fd20b39ffda825891b2a9398f24f3c2c5de.json) · `bnbc:2020:p08:chapter:8:clause:8.1.3.7`
+- [Handling of Flammable Liquids: Flammable liquids used by the installer shall](../records/38/38a95ec20ed75e7f586024b37dd7550fad69f44c9e6750b8c21901b9892bc4c1.json) · `bnbc:2020:p08:chapter:8:clause:8.1.3.9`
+- [How to recognize and detect gas leakage;](../records/29/29417e30f680f72474fdc80dd6412922fc313fc586899a6948fc1262656dc8a4.json) · `bnbc:2020:p08:chapter:8:clause:8.3.3.19`
+- [If an installation is found to be such as to seriously endanger life and property;](../records/1d/1d64931d3bf63cee7d385b8e255cc0a623176a5af250e7132f4e001dc6a2603b.json) · `bnbc:2020:p08:chapter:8:clause:8.2.13.4`
+- [If any condition exists which threatens interruption of gas supply that may](../records/62/621a1dac060528ad659cb8b2a3ee70ebe171deb3a1ecdc2258f67b6bc257bba5.json) · `bnbc:2020:p08:chapter:8:clause:8.2.13.5`

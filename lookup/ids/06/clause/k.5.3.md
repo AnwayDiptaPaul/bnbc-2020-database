@@ -1,0 +1,1 @@
+- [Pullout Strength of Anchor in Tension](../../../records/ee/ee503103c7fefc809a5348227f939b24fec3d0a39e41f7c87ee029fbbf6656ca.json) · PDF 1281

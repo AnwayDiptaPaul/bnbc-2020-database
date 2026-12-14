@@ -1,0 +1,36 @@
+- [6.9.11 · Oil Interceptors](../records/b1/b1939a80d97d10174a72a6382b03dc49c49e6ee4112a6c64dde11021067fd400.json) · PDF 381
+- [6.9.12 · Septic Tank](../records/4a/4a69c63f9f555362c55a4525fa81a80e97e5a402796718e191a00983b44a7814.json) · PDF 381
+- [6.9.12.1 · Septic tank (Figures 8.6.13 and 8.6.14) discharging into either a subsurface](../records/af/af689eac0e9ee17795e833b505f4e05332166e6a38459b6967d12ca4925ad003.json) · PDF 381
+- [6.9.12.2 · Such disposal method shall be designed by a licensed professional in accordance](../records/89/8997d580c458de8b92caff753162da8a20c4ac8df0b1adaadf9e7b6d42f2053a.json) · PDF 383
+- [6.9.12.3 · The design of such system shall be on the basis of location with respect to well](../records/ce/ce61dcc97358d9cca206e37d2e9fcd520db9354e9a25a172162f58d08622b2cc.json) · PDF 383
+- [6.9.12.4 · Sullage water shall not be discharged into the septic tank.](../records/43/436c314bdd3e65a034fbafcf079093c1ec94fa104227f13047c07ef2a230d737.json) · PDF 383
+- [6.9.12.5 · Effluent from septic tank(s) shall not discharge into open water courses.](../records/f7/f7af09e58071b14bf6356c61d2966697d12d222e2111ca1117bba29b6eede7a0.json) · PDF 383
+- [6.9.12.6 · The minimum distance for various components of the disposal system shall be in](../records/8a/8a290c70aa872c92ae60245aca447233ec75ade323aa8308ed156213e98312a9.json) · PDF 383
+- [6.9.12.7 · The flow into a septic tank may be calculated on the basis of plumbing fixtures](../records/3f/3f320c58cac2ae102c25aa3eece640ade8e93fe069de9ec587697f87b39f18fa.json) · PDF 383
+- [6.9.12.8 · The septic tank shall have a minimum liquid capacity of 2000 liters, minimum](../records/f9/f9f6687d0074c1a4fe1da4ffa30b4389380c6e4b784ff2637ed07cb94a6ec1b0.json) · PDF 383
+- [6.9.12.9 · The maximum size of a septic tank shall be limited to the number of users not](../records/31/317cb7282d4046e03409325fdad743d6e9a5cfc9d902defdba41c25986fc1534.json) · PDF 383
+- [6.9.12.10 · The volume required for digested sludge and scum may be computed on the](../records/68/68cb6673e6f0f60b58e4484422a27b83351be8211040c03326c5e636d456d58b.json) · PDF 383
+- [6.9.12.11 · The liquid retention time of a septic tank shall be at least 1 day.](../records/20/207be494119474a92a5b0a35ccbc7c883bf88c16cc4d99546ada3ac36003f4f4.json) · PDF 383
+- [6.9.12.12 · The desludgging frequency of a septic tank shall be at least 6 months interval](../records/00/00a0b65d064167edc5c54862820dbe69baf9536d7f37728775924320595c8717.json) · PDF 383
+- [6.9.12.13 · It is recommended to use a two chamber septic tank when the capacity of a](../records/7d/7dec57c97ed85f4480edbcff64f9faa52ca0b85264b72545eaf407735711a362.json) · PDF 383
+- [6.9.12.14 · The septic tank shall be constructed of corrosion resistant material and be of](../records/59/59905c084aab3be4f918d6bf4d3d76a4a9996737b09d55c2dd2f67d93909a117.json) · PDF 384
+- [6.9.13 · Imhoff tank(s)](../records/d1/d15514a77373d991362cc85a6b9ce712d5c1eb226a88004d5a90f7d8b1083481.json) · PDF 384
+- [6.9.13.1 · Imhoff tank (Figure 8.6.15) discharging into either a subsurface disposal field ](../records/e4/e4e8005e35bcf60b934d826a766e8bc7ef607ac6f5147c945615cc75d7135b0e.json) · PDF 384
+- [6.9.13.2 · Imhoff tank shall be used where more than 300 peoples of residential buildings](../records/49/493733b13775a43b8dcfa30515ed4fb6119bbc207079b999969e4317fe9d9deb.json) · PDF 384
+- [6.9.13.3 · The settling chamber shall be designed for a detention period of 1.5 to 4.0 hour](../records/9f/9f8add66cc354b6e542e6babde674d2ae9f2815447799576fa15a884e4cd2a26.json) · PDF 384
+- [6.9.13.4 · The Capacity found in Sec. 6.9.12.3 is true for residential buildings. For other](../records/f4/f4cc3d45953af9b0f600d41411016dffe120ec9eeab4ce11accf38745e26b82d.json) · PDF 384
+- [6.9.14 · Installation](../records/15/155a9d79900276e3ba117677600825e361b72adfeb08214050b878fcbd9dc156.json) · PDF 385
+- [6.9.15 · Disposal Field and Seepage Pit](../records/62/62d039b6a95f43d52686396d6ccbcc9afe0fc12c15983941b673ee8d64a0f9c9.json) · PDF 385
+- [6.9.15.1 · A distribution box shall be provided to receive the effluent from the septic](../records/35/35f93cda1230e021068b6d0bbcb980cd33c0a9a2dcb59d6c727ad157fb3d6f3a.json) · PDF 385
+- [6.9.15.2 · Soil percolation tests (at least for three holes) shall be performed at the site](../records/59/591f305517ea167c5e75e3f7aa1b14ade10ccb601a29a8a4a09e3dac53da3302.json) · PDF 385
+- [6.9.15.3 · The liquid capacity (volume below inlet line) of seepage units (disposal field o](../records/84/847d0efcad1422efd2759ddeca741d19300c3027899821cd72c1b555fb5f9225.json) · PDF 385
+- [6.9.15.4 · No seepage unit shall be extended into water table directly. The bottom of](../records/01/01253c09b7b2036202bda655b8f1a312601a74e3c49e3c94e77c9a20b7949848.json) · PDF 386
+- [6.9.15.5 · Each disposal field shall have at least two outlet distribution lines from the](../records/78/78d2cdf45b0cdc38e94218d78faf9b20663cf7db36efa6fd7779db0991907345.json) · PDF 386
+- [6.9.15.6 · Minimum standards for disposal field construction shall be as shown in Table](../records/e5/e560a0bff8edf33e619a0911c762f0c779b05a4b98167d87efa6d8833694fbbe.json) · PDF 386
+- [6.9.15.7 · Seepage pit (soak pit) shall be lined with stone, brick or concrete blocks laid ](../records/71/719f76bb1aa917b6ed0695e516757117a753f04af38fd0cacf4520f5889ae51c.json) · PDF 386
+- [6.9.15.8 · Large dry well shall be constructed in accordance with the requirements for](../records/6c/6c30dbf3435c48890404a31b5b968b2d01db76e4903ae4191c64eb9a5177bac2.json) · PDF 386
+- [6.9.15.9 · French drains may be employed as surface water drains for drainage of unpaved](../records/3a/3a09eecb58c47f3ded612332cd11e8a26f140d3bf5849d6a93d8c2ba5ed3a4d5.json) · PDF 386
+- [6.10 · Design of Drainage and Sanitation System](../records/e6/e648ad3799040e1e9f00dcf920017b475c98d378df3bf3d0bbdedf0e78414978.json) · PDF 389
+- [6.10.1 · Estimation of Maximum Load Weight of Waste Water](../records/6b/6b6c9ff3732ff6893214e153d4cccbd3fc3eb3b9798f8f7927b8059264b2a649.json) · PDF 389
+- [6.10.2 · Gradient and Size of Pipe](../records/7f/7f469e0d6958a9671e82e2a2c09a614fc6ebfae20bc5b61701c83568794a8ab3.json) · PDF 390
+- [6.10.2.1 · The building drains and sewer shall be designed to discharge the peak](../records/d3/d3d9e89fa896e21f90d97dfe40a7ebadc424adde80c97987bb1a9eeb128dc215.json) · PDF 390

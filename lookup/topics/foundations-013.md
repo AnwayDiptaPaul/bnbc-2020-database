@@ -1,0 +1,42 @@
+# foundations
+
+- [Pile caps](../records/bb/bb338443e2ee58918d096bcf7e6a325501e45a8477d913e0836654776f4b1c9a.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.20`
+- [Pile caps shall be designed either by bending theory or by truss analogy.](../records/47/47eb07c3a680fd9c52d6e3aee70efda3bf9cc9d3e2246deef1ff7bfbec547901.json) · `bnbc:2020:p06:appendix:J:clause:J.10.9.1`
+- [Pile driving equipment](../records/ae/ae42c84b883c5d3eb74e895a291879f4b41bf7f9bfc45db10c56fc92abf0feec.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.8`
+- [Pile Driving Leads](../records/c1/c13c451043dcad80f84f2f835ef3b92b3c736b632aaecf9da2a74f29ccbc4840.json) · `bnbc:2020:p06:appendix:F:clause:F.4`
+- [Pile Hammer Selection Guidelines](../records/2a/2a7a45a61df41c1fe9f75f6e4f2a7ee671be9be0ab564873a21a7153f32e60c5.json) · `bnbc:2020:p06:appendix:F:clause:F.8`
+- [Pile Rig](../records/93/934edb9b8fa68c7619bfc062073313e8fbc4dad70bcf3dc56d08da1f74feeeeb.json) · `bnbc:2020:p07:chapter:3:clause:3.4`
+- [Pile spacing, clearance and embedment in driven precast pile](../records/bc/bc648bc96787baf5d382661f66189e51fe5bea655acefbe2cd9e8defc52fd257.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.30`
+- [Piles](../records/ba/ba8fec779ae46cc6f39d10469db5c733d4e300d4bfeb1d8313a3697eeeac4bc0.json) · `bnbc:2020:p07:chapter:3:clause:3.4.3`
+- [Piles and caissons](../records/b5/b50dac3291402b49063f0b8f4be246cbc28739162c2da0fbd17a9ce40e37c909.json) · `bnbc:2020:p06:chapter:1:clause:1.8.5.1`
+- [Piles, piers, and caissons](../records/9a/9a173a3ddf4648d0702f1e02ee3c30dba00379086fc2c5e790fd546f0cfc1605.json) · `bnbc:2020:p06:chapter:8:clause:8.3.11.4`
+- [Piling and Deep Foundation](../records/91/917a1cac799c4a8be59c80fdf1c7e6f74d64232d43aa8fa147ef422d7c3da68f.json) · `bnbc:2020:p07:chapter:3:clause:3.3.10`
+- [Placement of backfill](../records/71/719cc76c5d6a9def01fcfb7626aca000a44f6ce5d9b5505648ee112fc76c71a5.json) · `bnbc:2020:p06:chapter:3:clause:3.17.2.1`
+- [Placement of Fill](../records/c7/c7fdedde90165a161e3f560510f41989b583c32556e5a9a3fe64720a6c3f3f5e.json) · `bnbc:2020:p06:chapter:3:clause:3.15.2`
+- [Placing of construction material](../records/9e/9e4e378f6f58e6efc43aa5a1477a35ca153106d2dec1d12dbb27753633cf0e6e.json) · `bnbc:2020:p06:chapter:3:clause:3.12.2.2`
+- [Prestressed Concrete Piles](../records/1c/1c713cc0d32f8e0eb377ee266aea0f7ac17f181991b902b02428357408d34150.json) · `bnbc:2020:p06:chapter:3:clause:3.10.3`
+- [Presumptive bearing capacity for preliminary design](../records/a6/a659eee2e41e6b46d309270fb27569f936ae16a417a05b7f7f4af976b19cedef.json) · `bnbc:2020:p06:chapter:3:clause:3.9.3.1`
+- [Primary consolidation settlement](../records/42/42c9108d9876aca3e550591e5d5875c68354a8d92b3b0f99c387179945f05890.json) · `bnbc:2020:p06:chapter:3:clause:3.9.4.4`
+- [Protection against corrosion and abrasion in driven precast pile](../records/59/5955af1b3090f3056ac534e9cef17989d06069ef3f983fcd703d5ed3f82b75a4.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.25`
+- [Protection against Deterioration of Driven Precast Piles](../records/26/26775c458d505ad625aecf083e1f3289fcca3da0dadab0b381d829c0f531fa5c.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.29`
+- [Protective Retaining Structures for Foundations/ Shore Piles](../records/7a/7a3629d53e41571a56a76844741340572f3d1365441eccd6e01917bd46ba7671.json) · `bnbc:2020:p06:chapter:3:clause:3.16`
+- [Provisions for Footings and Slabs](../records/c1/c10404bdb622b6d686d79800fac16c28f57d5f93381b9398d2aaafb24dd5316e.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10`
+- [Provisions of Sec. 6.8 shall apply for design of isolated footings and,](../records/36/36a17668fd395bf467f2539eb17bf310e50c07118f18c6703a9e265f4ae2bed9.json) · `bnbc:2020:p06:chapter:6:clause:6.8.1.1`
+- [Quality of Fill](../records/3d/3d10c64e59dbdcde0aa4dd5550179e5a7831497c375ba8b1eb29930af5279985.json) · `bnbc:2020:p06:chapter:3:clause:3.15.1`
+- [Raft foundation reactions](../records/57/57ff804b7da16e9a2abc4ea5bb0d921bc3e90b3d732ba0b5ae77936971d1efdb.json) · `bnbc:2020:p06:chapter:3:clause:3.9.6.3`
+- [Raft/Mat](../records/0e/0e2ed111ea001862928a03a25cef5c2cfd4cc320417f8baef492d40bc75819d2.json) · `bnbc:2020:p06:chapter:3:clause:3.7.3`
+- [Reaction from any pile with its center located or more inside](../records/f9/f970461ff8e58726fd63bab96dc5a8ae68be3c7323cc181f63f53e3c937af004.json) · `bnbc:2020:p06:chapter:6:clause:6.8.5.4.2`
+- [Reinforcement](../records/d6/d60092082a5bfeb58de18de635c0edfca2d20c687ded9435164455ae484dbd17.json) · `bnbc:2020:p06:chapter:3:clause:3.10.3.2`
+- [Reinforcement](../records/02/02da4862763600e6e6242fd173f2725ef5267b4567e06d89b24eaba5e16ff158.json) · `bnbc:2020:p06:chapter:3:clause:3.9.6.8`
+- [Reinforcement cover](../records/05/058f6ab06c4737bcbfa03d87075de24e941abfd4f2f959c7cfd82e8fb44b91c0.json) · `bnbc:2020:p06:chapter:3:clause:3.10.2.7`
+- [Reinforcement in superstructure](../records/1a/1a3aa274bbcbafd7fc947cdf25ad13a0837a2cf93da2464ce543c9071176e39f.json) · `bnbc:2020:p06:chapter:3:clause:3.10.2.4`
+- [Required borehole log and sample identification](../records/3f/3fbf159f4a9b2fbc67f738b408d9d05b8b69a381008d06b77d17a8b4526dae77.json) · `bnbc:2020:p06:appendix:D:clause:D.3:boring-log`
+- [Requirements for Foundation](../records/4b/4be876adc53589b1d27c22f1679b7472fd5e7689c42098eea135f50b480556fe.json) · `bnbc:2020:p06:chapter:8:clause:8.3.11`
+- [Rigidity of Foundation](../records/bc/bc9d9a641936663624b688eb70c35f12649decc1fff27e1607a17f52245401ee.json) · `bnbc:2020:p06:chapter:3:clause:3.8.10.3`
+- [Rotation and tilt of shallow foundation](../records/ae/aec280afcd6f672c9b3b9b37ed4218529be454e828306cabdcfb78a8dd2cd969.json) · `bnbc:2020:p06:chapter:3:clause:3.9.4.7`
+- [Safety regulations](../records/04/0445e6c4d9219897b432f599045a20c2604e7b2541cc6ff004affe37ac0cf464.json) · `bnbc:2020:p06:chapter:3:clause:3.12.2.3`
+- [Scope](../records/ed/edb1de78f6aa4694179fdb27fd0f2f9cc0beb0142220ba2f5de3b331e1fa7a11.json) · `bnbc:2020:p06:chapter:3:clause:3.2`
+- [Scour](../records/cd/cd2e76af3a224f368b9e19f775e96cacb460f82b7eb4db9b5fcea9ef5ce061a4.json) · `bnbc:2020:p06:chapter:3:clause:3.8.7`
+- [Secondary consolidation settlement](../records/25/250f4669d4295988742ef34f780a786cfd73dffd333e3bb177e3643290a84096.json) · `bnbc:2020:p06:chapter:3:clause:3.9.4.5`
+- [Selection of factor of safety for bored pile](../records/37/374ce942bd1078751c976a830d0fbf9993e39e600034c51b8f78efe844f88aa2.json) · `bnbc:2020:p06:chapter:3:clause:3.10.4.10`
+- [Selection of factor of safety for driven precast pile](../records/94/944d0fa5e368585b52784fdd0e367d1f054ce2fc4b9e7cef0fb1fea36f370e75.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.18`

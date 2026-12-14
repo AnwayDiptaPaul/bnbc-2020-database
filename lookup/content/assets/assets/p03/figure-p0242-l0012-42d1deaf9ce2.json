@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    136.31926,
+    630.8217,
+    475.61997,
+    640.7817
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 12,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.F.13:at:pdf-0242-line-0012-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.F.13",
+  "official_reference_id": "bnbc:2020:p03:figure:3.F.13",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 242,
+  "raw_line_sha256": "2bd025a7a9d381b490164eacd81d5e5947d2868f1d8ab1e198b3c3bece0102ba",
+  "raw_page": "raw/part-03/page-0242.json",
+  "raw_page_sha256": "d33924cfe4afe67bb2f6e506b73a22c387444196ddf64855a48e72ad4cc654c4",
+  "raw_text": "Figure 3.F.13 Queuing space and loading from and unloading to different roads",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0242-l0012-42d1deaf9ce2.png",
+    "pdf_page": 242,
+    "pixel_bbox": [
+      408,
+      1203,
+      1427,
+      1923
+    ],
+    "pixels": [
+      1019,
+      720
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "bc73dc382e06057ffc9ba5ff4aac149da47e7c3856126f5c798498a8e056f3ee",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    136.31926,
+    401.04,
+    475.61997,
+    640.7817
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:F:clause:F.10.3"
+  ],
+  "text_offset": 0
+}

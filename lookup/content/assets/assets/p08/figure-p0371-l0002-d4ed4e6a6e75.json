@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    219.83246,
+    605.3815,
+    392.04854,
+    615.3415
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p08:figure:8.6.3:at:pdf-0371-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "8.6.3",
+  "official_reference_id": "bnbc:2020:p08:figure:8.6.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 8,
+  "pdf_page": 371,
+  "raw_line_sha256": "a32f4a2879f951f9464bb7d5e83623056a53e8152e76410b42619464ecda273b",
+  "raw_page": "raw/part-08/page-0371.json",
+  "raw_page_sha256": "61c1175745efcc9f17b071cbca432a92448134c5043696f6e5087b732e2cc077",
+  "raw_text": "Figure 8.6.3 Diagram of two pipe system",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p08/figure-p0371-l0002-d4ed4e6a6e75.png",
+    "pdf_page": 371,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "79a605bad0ef93926ebf9991ea57bc041d1f8ed35f021bcbada69f74ab5f8ae1",
+    "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p08",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p08:chapter:6:clause:6.9.5.6"
+  ],
+  "text_offset": 0
+}

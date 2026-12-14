@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    218.51978,
+    391.29318,
+    393.57613,
+    401.25318
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 14,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.B.3:at:pdf-0171-line-0014-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.B.3",
+  "official_reference_id": "bnbc:2020:p03:figure:3.B.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 171,
+  "raw_line_sha256": "df05595905fc10593fd02116b1578bc63c8d1fd5c2ef597ae521526ff8899b3d",
+  "raw_page": "raw/part-03/page-0171.json",
+  "raw_page_sha256": "4c81d7c6b9b84a1c0907135ad23b799c9fe11e4de5b1ee97b6178ffcf16afe4f",
+  "raw_text": "Figure 3.B.3 Perimeter block development",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0171-l0014-8718f3ae5219.png",
+    "pdf_page": 171,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "d4f07df13049aa792d872e0f6f3550d72518f9cfffe33ac173a8031309ec12c8",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:B:clause:B.2.5"
+  ],
+  "text_offset": 0
+}

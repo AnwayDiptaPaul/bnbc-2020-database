@@ -1,0 +1,293 @@
+{
+  "bbox": [
+    444.84549,
+    420.4615,
+    486.07755,
+    430.4216
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 22,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.13.22a:at:pdf-1116-line-0022",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.13.22a",
+  "official_reference_id": "bnbc:2020:p06:equation:6.13.22a",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 1116,
+  "raw_line_sha256": "86c9a317bb152d82ff77e88e65bad645aeccbe2b4019e1e6b735c01f9bea6806",
+  "raw_page": "raw/part-06/page-1116.json",
+  "raw_page_sha256": "3c49632ef4da02a6c93210011e642af94b2d390f7967cf2f7d4444fbf295f14d",
+  "raw_text": "(6.13.22a)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99243,
+        331.7816,
+        485.87454,
+        341.7416
+      ],
+      "line": 16,
+      "text": "compression, the total horizontal shear force, , between the point of maximum positive"
+    },
+    {
+      "bbox": [
+        316.08158,
+        339.90308,
+        318.76782,
+        347.46308
+      ],
+      "line": 17,
+      "text": "&"
+    },
+    {
+      "bbox": [
+        125.99643,
+        345.38708,
+        486.02438,
+        356.7416
+      ],
+      "line": 18,
+      "text": "moment and the point of zero moment shall b(cid:11)e taken as the lowest value according to the"
+    },
+    {
+      "bbox": [
+        125.99446,
+        361.7816,
+        485.92285,
+        371.7416
+      ],
+      "line": 19,
+      "text": "limit states of concrete crushing, tensile yielding of the steel section, or strength of the"
+    },
+    {
+      "bbox": [
+        125.99446,
+        376.7816,
+        195.32513,
+        386.7416
+      ],
+      "line": 20,
+      "text": "shear connectors."
+    },
+    {
+      "bbox": [
+        125.99446,
+        396.2216,
+        201.72365,
+        406.1816
+      ],
+      "line": 21,
+      "text": "Concrete crushing:"
+    },
+    {
+      "bbox": [
+        444.84549,
+        420.4615,
+        486.07755,
+        430.4216
+      ],
+      "line": 22,
+      "text": "(6.13.22a)"
+    },
+    {
+      "bbox": [
+        205.20068,
+        428.58308,
+        250.72638,
+        436.14308
+      ],
+      "line": 23,
+      "text": "& &"
+    },
+    {
+      "bbox": [
+        198.00039,
+        434.06708,
+        262.45306,
+        444.62708
+      ],
+      "line": 24,
+      "text": "(cid:11) =0.85%(cid:22)(cid:21)‹"
+    },
+    {
+      "bbox": [
+        125.99578,
+        443.9815,
+        270.63523,
+        453.9415
+      ],
+      "line": 25,
+      "text": "Tensile yielding of the steel section:"
+    },
+    {
+      "bbox": [
+        444.36473,
+        468.4615,
+        486.078,
+        478.4215
+      ],
+      "line": 26,
+      "text": "(6.13.22b)"
+    },
+    {
+      "bbox": [
+        205.20001,
+        476.58298,
+        207.88625,
+        484.14298
+      ],
+      "line": 27,
+      "text": "&"
+    },
+    {
+      "bbox": [
+        197.99971,
+        482.06698,
+        242.37192,
+        492.62698
+      ],
+      "line": 28,
+      "text": "(cid:11) =Q'(cid:21)Œ"
+    },
+    {
+      "bbox": [
+        125.99617,
+        493.0615,
+        242.77363,
+        503.0215
+      ],
+      "line": 29,
+      "text": "Strength of shear connectors:"
+    },
+    {
+      "bbox": [
+        444.84521,
+        513.3415,
+        486.07808,
+        523.3015
+      ],
+      "line": 30,
+      "text": "(6.13.22c)"
+    },
+    {
+      "bbox": [
+        205.2004,
+        521.46298,
+        207.88665,
+        529.02298
+      ],
+      "line": 31,
+      "text": "&"
+    },
+    {
+      "bbox": [
+        198.00011,
+        526.58698,
+        242.85715,
+        537.50698
+      ],
+      "line": 32,
+      "text": "(cid:11) =∑s(cid:31)"
+    },
+    {
+      "bbox": [
+        125.99731,
+        536.5015,
+        155.12338,
+        546.4615
+      ],
+      "line": 33,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        161.99878,
+        553.1533,
+        395.03317,
+        563.8615
+      ],
+      "line": 34,
+      "text": "A = area of concrete slab within effective width, mm2"
+    },
+    {
+      "bbox": [
+        168.12013,
+        557.5933,
+        170.99178,
+        564.0733
+      ],
+      "line": 35,
+      "text": "c"
+    },
+    {
+      "bbox": [
+        161.99279,
+        570.5533,
+        323.9934,
+        581.2615
+      ],
+      "line": 36,
+      "text": "A = area of steel cross section, mm2"
+    },
+    {
+      "bbox": [
+        168.11614,
+        574.9933,
+        170.63207,
+        581.4733
+      ],
+      "line": 37,
+      "text": "s"
+    },
+    {
+      "bbox": [
+        185.88022,
+        589.6615,
+        485.98033,
+        599.6215
+      ],
+      "line": 38,
+      "text": "= sum of nominal strengths of shear connectors between the point of"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p1116-l0022-4299fb07f2da.png",
+    "pdf_page": 1116,
+    "pixel_bbox": [
+      367,
+      1189,
+      1506,
+      1340
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "997aa946e626e746bb0e90f9c0ff11ed0ac75c37dd1a991d7bc8ad918647b4f9",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    396.4615,
+    501.84,
+    446.4216
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:13:clause:13.3.2.4.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

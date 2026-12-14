@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    224.8799,
+    588.8215,
+    385.72567,
+    598.7815
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 26,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.11.2:at:pdf-1036-line-0026-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.11.2",
+  "official_reference_id": "bnbc:2020:p06:figure:6.11.2",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1036,
+  "raw_line_sha256": "75802f09ad1df61350c185430533ebc465acfff1eca9c08431ba7f49dfccd374",
+  "raw_page": "raw/part-06/page-1036.json",
+  "raw_page_sha256": "39145a676ebd71d24f48f2001eed75bbb258c6adfa2257d8de9f5f311760074d",
+  "raw_text": "Figure 6.11.2 Position of end bearings",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1036-l0026-aef32dc6d35f.png",
+    "pdf_page": 1036,
+    "pixel_bbox": [
+      534,
+      1339,
+      1297,
+      1797
+    ],
+    "pixels": [
+      763,
+      458
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "a454b637f9bebaf87959c253d0f9d9533a0375badf3ca5e29f56474a83a1df41",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    178.32,
+    446.4,
+    432.12,
+    598.7815
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:11:clause:11.6.6.8.3"
+  ],
+  "text_offset": 0
+}

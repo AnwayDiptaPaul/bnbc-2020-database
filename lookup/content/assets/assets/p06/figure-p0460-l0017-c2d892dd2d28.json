@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    125.9997,
+    256.40924,
+    484.65593,
+    268.37224
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 17,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.6.9:at:pdf-0460-line-0017-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.6.9",
+  "official_reference_id": "bnbc:2020:p06:figure:6.6.9",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 460,
+  "raw_line_sha256": "b30dc9b9519372d15904b6f3b5559fb5901d66aed05a6cd503adb8e815e6f88e",
+  "raw_page": "raw/part-06/page-0460.json",
+  "raw_page_sha256": "fbbe53d2c08345ac99be4e1b4ce297496efc552255e24e5360ab2f8e779f1dca",
+  "raw_text": "Figure 6.6.9, the maximum T shall be permitted to be reduced to the values given",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0460-l0017-c2d892dd2d28.png",
+    "pdf_page": 460,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "cbe5c88811d84dbddcb52edc59a1cbec857ba7997a1d029d0e0fa1f60eea786e",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.4.4.2.2"
+  ],
+  "text_offset": 0
+}

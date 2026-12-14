@@ -1,0 +1,521 @@
+{
+  "bbox": [
+    125.9999,
+    100.1814,
+    486.00522,
+    110.1414
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 2,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:table:3.2.3:at:pdf-0059-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.2.3",
+  "official_reference_id": "bnbc:2020:p03:table:3.2.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 59,
+  "raw_line_sha256": "ef889c0433b2b9a5c749f6b3cc1492c6915d6291e25e5fd0464d66a7d5c35b40",
+  "raw_page": "raw/part-03/page-0059.json",
+  "raw_page_sha256": "825779c926227ffb8cb5aae94234ad8545d7b67fc182c950074844cfc5c7cba0",
+  "raw_text": "Table 3.2.3: Requirements for Opening Protection Assembly Based on Fire",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/table-p0059-l0002-bb75d7bc7bbd.png",
+    "pdf_page": 59,
+    "pixel_bbox": [
+      361,
+      246,
+      1506,
+      979
+    ],
+    "pixels": [
+      1145,
+      733
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "f18683bed05d448e14b02138b7b2141a337e8f2c818d316f89379deae1a63df7",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    120.4,
+    82.1814,
+    501.84,
+    326.1416
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:chapter:2:clause:2.4.2.3"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        214.6751,
+        82.1814,
+        249.67517,
+        83.8923
+      ],
+      "text": "evsjv‡`k"
+    },
+    {
+      "bbox": [
+        252.96102,
+        82.1814,
+        281.41336,
+        83.8923
+      ],
+      "text": "†M‡RU,"
+    },
+    {
+      "bbox": [
+        284.64322,
+        82.1814,
+        319.6894,
+        83.8923
+      ],
+      "text": "AwZwi³,"
+    },
+    {
+      "bbox": [
+        323.04502,
+        82.1814,
+        355.57699,
+        83.8923
+      ],
+      "text": "†deªæqvwi"
+    },
+    {
+      "bbox": [
+        358.80065,
+        82.1814,
+        372.12519,
+        83.8923
+      ],
+      "text": "11,"
+    },
+    {
+      "bbox": [
+        375.36522,
+        82.1814,
+        397.25666,
+        83.8923
+      ],
+      "text": "2021"
+    },
+    {
+      "bbox": [
+        462.37856,
+        82.1814,
+        485.91047,
+        83.8923
+      ],
+      "text": "2675"
+    },
+    {
+      "bbox": [
+        125.9999,
+        100.1814,
+        150.33777,
+        110.1414
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        157.44425,
+        100.1814,
+        180.91515,
+        110.1414
+      ],
+      "text": "3.2.3:"
+    },
+    {
+      "bbox": [
+        188.04508,
+        100.1814,
+        247.71723,
+        110.1414
+      ],
+      "text": "Requirements"
+    },
+    {
+      "bbox": [
+        254.89047,
+        100.1814,
+        267.7045,
+        110.1414
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        274.81108,
+        100.1814,
+        311.34601,
+        110.1414
+      ],
+      "text": "Opening"
+    },
+    {
+      "bbox": [
+        318.4958,
+        100.1814,
+        362.90846,
+        110.1414
+      ],
+      "text": "Protection"
+    },
+    {
+      "bbox": [
+        369.86161,
+        100.1814,
+        410.83547,
+        110.1414
+      ],
+      "text": "Assembly"
+    },
+    {
+      "bbox": [
+        417.98605,
+        100.1814,
+        443.55384,
+        110.1414
+      ],
+      "text": "Based"
+    },
+    {
+      "bbox": [
+        450.62698,
+        100.1814,
+        461.19432,
+        110.1414
+      ],
+      "text": "on"
+    },
+    {
+      "bbox": [
+        468.26746,
+        100.1814,
+        486.00522,
+        110.1414
+      ],
+      "text": "Fire"
+    },
+    {
+      "bbox": [
+        125.9999,
+        115.1814,
+        170.85875,
+        125.1417
+      ],
+      "text": "Resistance"
+    },
+    {
+      "bbox": [
+        173.4051,
+        115.1817,
+        202.25971,
+        125.1417
+      ],
+      "text": "Rating"
+    },
+    {
+      "bbox": [
+        204.84938,
+        115.1817,
+        213.19987,
+        125.1417
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        215.76967,
+        115.1817,
+        251.7479,
+        125.1417
+      ],
+      "text": "Exterior"
+    },
+    {
+      "bbox": [
+        254.29426,
+        115.1817,
+        278.68902,
+        125.1417
+      ],
+      "text": "Walls"
+    },
+    {
+      "bbox": [
+        135.47985,
+        137.8617,
+        153.21762,
+        147.8217
+      ],
+      "text": "Fire"
+    },
+    {
+      "bbox": [
+        155.76397,
+        137.8617,
+        200.62252,
+        147.8217
+      ],
+      "text": "Resistance"
+    },
+    {
+      "bbox": [
+        203.16888,
+        137.8617,
+        235.96033,
+        147.8217
+      ],
+      "text": "Ratings"
+    },
+    {
+      "bbox": [
+        238.45339,
+        137.8617,
+        246.80387,
+        147.8217
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        249.37368,
+        137.8617,
+        285.47207,
+        147.8217
+      ],
+      "text": "Exterior"
+    },
+    {
+      "bbox": [
+        311.76428,
+        137.8617,
+        329.50204,
+        147.8217
+      ],
+      "text": "Fire"
+    },
+    {
+      "bbox": [
+        332.0484,
+        137.8617,
+        376.90684,
+        147.8217
+      ],
+      "text": "Resistance"
+    },
+    {
+      "bbox": [
+        379.4532,
+        137.8617,
+        412.24476,
+        147.8217
+      ],
+      "text": "Ratings"
+    },
+    {
+      "bbox": [
+        417.25791,
+        137.8617,
+        430.07194,
+        147.8217
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        432.61829,
+        137.8617,
+        469.15333,
+        147.8217
+      ],
+      "text": "Opening"
+    },
+    {
+      "bbox": [
+        176.04064,
+        151.9017,
+        200.43541,
+        161.8617
+      ],
+      "text": "Walls"
+    },
+    {
+      "bbox": [
+        202.92846,
+        151.9017,
+        214.5794,
+        161.8617
+      ],
+      "text": "(in"
+    },
+    {
+      "bbox": [
+        217.09241,
+        151.9017,
+        244.76342,
+        161.8617
+      ],
+      "text": "hours)"
+    },
+    {
+      "bbox": [
+        347.64497,
+        151.9017,
+        388.61992,
+        161.8617
+      ],
+      "text": "Assembly"
+    },
+    {
+      "bbox": [
+        391.20959,
+        151.9017,
+        402.86063,
+        161.8617
+      ],
+      "text": "(in"
+    },
+    {
+      "bbox": [
+        405.37355,
+        151.9017,
+        433.04465,
+        161.8617
+      ],
+      "text": "hours)"
+    },
+    {
+      "bbox": [
+        207.9599,
+        179.8616,
+        212.93044,
+        189.8216
+      ],
+      "text": "4"
+    },
+    {
+      "bbox": [
+        362.52367,
+        179.8616,
+        377.52591,
+        189.8216
+      ],
+      "text": "Not"
+    },
+    {
+      "bbox": [
+        380.04112,
+        179.8616,
+        418.26455,
+        189.8216
+      ],
+      "text": "permitted"
+    },
+    {
+      "bbox": [
+        207.9599,
+        205.9016,
+        212.93044,
+        215.8616
+      ],
+      "text": "3"
+    },
+    {
+      "bbox": [
+        384.24432,
+        205.9016,
+        396.77508,
+        215.8616
+      ],
+      "text": "3.0"
+    },
+    {
+      "bbox": [
+        207.9599,
+        231.8216,
+        212.93044,
+        241.7816
+      ],
+      "text": "2"
+    },
+    {
+      "bbox": [
+        384.24432,
+        231.8216,
+        396.77508,
+        241.7816
+      ],
+      "text": "1.5"
+    },
+    {
+      "bbox": [
+        207.9599,
+        257.8616,
+        212.93044,
+        267.8216
+      ],
+      "text": "1"
+    },
+    {
+      "bbox": [
+        384.24432,
+        257.8616,
+        396.77508,
+        267.8216
+      ],
+      "text": "0.5"
+    },
+    {
+      "bbox": [
+        206.8799,
+        283.9016,
+        214.05736,
+        293.8616
+      ],
+      "text": "N"
+    },
+    {
+      "bbox": [
+        356.99713,
+        283.9016,
+        369.17268,
+        293.8616
+      ],
+      "text": "No"
+    },
+    {
+      "bbox": [
+        371.76245,
+        283.9016,
+        423.87442,
+        293.8616
+      ],
+      "text": "requirements"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

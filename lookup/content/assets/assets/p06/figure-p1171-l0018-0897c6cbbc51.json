@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    206.51303,
+    629.9815,
+    405.30323,
+    639.9415
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 18,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.D.10:at:pdf-1171-line-0018-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.D.10",
+  "official_reference_id": "bnbc:2020:p06:figure:6.D.10",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1171,
+  "raw_line_sha256": "9663a98b98c427dbde396df02fe5c27372cb7fcaff88c8cf4eec9ee1f0c5c7e2",
+  "raw_page": "raw/part-06/page-1171.json",
+  "raw_page_sha256": "5999a003f08a4b56ac9e250857b09a5145597454187312b159177d0974c08b36",
+  "raw_text": "Figure 6.D.10 Steps in cone penetration testing",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1171-l0018-0897c6cbbc51.png",
+    "pdf_page": 1171,
+    "pixel_bbox": [
+      514,
+      954,
+      1350,
+      1920
+    ],
+    "pixels": [
+      836,
+      966
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "cda5a232bb80f222bd75b0207fc9ffe117a1bc66e74de094008f3a4716c0dc03",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    171.6,
+    318.0,
+    450.0,
+    639.9415
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:D:clause:D.7.6"
+  ],
+  "text_offset": 0
+}

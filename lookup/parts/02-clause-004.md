@@ -1,0 +1,36 @@
+- [12(3) · Constitution of Authority.(1) The Authority shall consist of the following 5 (3](../records/ae/ae137a94f9feac0d69cbf141a241cf67fd1255f8ba34397022ec97a6ff625176.json) · PDF 6
+- [13 · Responsibilities of the Authority.The Authority shall](../records/2d/2da4f5b292dddf11249a77aef4840fc3a05c4b489b737edcb368c9d2c0582e56.json) · PDF 6
+- [13(a) · Responsibilities of the Authority.The Authority shall (a) · (a) be the organiz](../records/ed/edd61df38a97b763721a0c805abbdbc74efa7967c4c36a999ded0f667e7e8864.json) · PDF 6
+- [13(b) · Responsibilities of the Authority.The Authority shall (b) · (b) develop buildi](../records/51/51ae7132b3a4fd83cd207b7e25cdce1afd5d2b2abed4aa1c71e37bd46ded8be4.json) · PDF 6
+- [13(c) · Responsibilities of the Authority.The Authority shall (c) · (c) streamline and](../records/03/03eafa4360fafe8325356c9460d06ba93ee80ba16cb70a2287975977eb7ba267.json) · PDF 6
+- [13(d) · Responsibilities of the Authority.The Authority shall (d) · (d) develop an eff](../records/56/5604f71d3b24c418b2a96f6fbdc95ad4a383222c2d2033c8de40b359e809ee52.json) · PDF 6
+- [13(e) · Responsibilities of the Authority.The Authority shall (e) · (e) update the req](../records/8f/8ffbd0556965a9fbe18c3d961697cfc39232034832d5361a70ede97fa60152d4.json) · PDF 6
+- [13(f) · Responsibilities of the Authority.The Authority shall (f) · (f) require the ow](../records/39/3900954668bb126878b503527f506ea92c7da6ea30dfeeb6d4c33b9ce9fc239c.json) · PDF 6
+- [13(g) · Responsibilities of the Authority.The Authority shall (g) · (g) introduce IT b](../records/1a/1a4e4b83705573f2c3280e19203146c3c995e5b1a55c0caaa7b06bd321cf5e4e.json) · PDF 6
+- [13(h) · Responsibilities of the Authority.The Authority shall (h) · (h) establish an i](../records/59/593a3072ee26c1b0e6c6de502cfcc82406ef9527c367ed5ba6ea14ea8a87982c.json) · PDF 6
+- [13(i) · Responsibilities of the Authority.The Authority shall (i) · (i) recommend puni](../records/06/067e08b2fcd2d531b02418279ef625e1b3d427cc32feaee9b1741dbcfdfc4005.json) · PDF 6
+- [13(j) · Responsibilities of the Authority.The Authority shall (j) · (j) take measures ](../records/60/602c5d30d671ac3568490a80febc32ad9e9899ce0f54205089bca7691a07c369.json) · PDF 6
+- [13(k) · Responsibilities of the Authority.The Authority shall (k) · (k) advise the Gov](../records/30/30373cb39e951315e7912b6e2aa84dc3f487ff499b1b8bf4377465e58486254c.json) · PDF 6
+- [13(l) · Responsibilities of the Authority.The Authority shall (l) · (l) take up matter](../records/2d/2dd2468c636c87f9f7276084de73f0bbce8346fb5add5a2ed246ed4cfface225.json) · PDF 6
+- [14 · Office of the Building Officials, etc.(1) The Authority shall designate](../records/c4/c4d9163f1dddb37ba091cfdadbdd005b830e0fa414e2d679c1b95579df19d26e.json) · PDF 7
+- [14(1) · Office of the Building Officials, etc.(1) The Authority shall designate (1) · 1](../records/bc/bcf20bfb48e33988d1d469519d27965072764c5b1742b2f7985491c3cd195b78.json) · PDF 7
+- [14(2) · Office of the Building Officials, etc.(1) The Authority shall designate (2) · (](../records/81/813314cc44a82c8de87839a9496fd73f9f38378b6fec40b0538e20f762fe963d.json) · PDF 7
+- [14(3) · Office of the Building Officials, etc.(1) The Authority shall designate (3) · (](../records/3c/3ca8ff515d66bc2378f406c5a5f7fe32282874c7a8b17a45147d1207371163a1.json) · PDF 7
+- [14(4) · Office of the Building Officials, etc.(1) The Authority shall designate (4) · (](../records/7d/7db0d3e1162942b8312a68c10ad884417cf7f415d2d37bbc7f7eed669f8e8d96.json) · PDF 7
+- [14(5) · Office of the Building Officials, etc.(1) The Authority shall designate (5) · (](../records/a5/a586a3f808c226da9e8ebc6ae2b0f61b8b08c40bb3c6c5e47fea2edc04a96e58.json) · PDF 7
+- [15 · Building Construction Committee.(1) The Building Official shall exercise](../records/90/90b209865421c7e5c337cd0ef4c419d89f9a8aa8a75825128c32560bcfab4c37.json) · PDF 8
+- [15(1) · Building Construction Committee.(1) The Building Official shall exercise (1) · ](../records/4b/4b10379344eae51e5b341776fdf87025098b13b16b3d60661850d87d3cf4435b.json) · PDF 8
+- [15(2) · Building Construction Committee.(1) The Building Official shall exercise (2) · ](../records/c6/c65aec6aac95633d81ecb617e8feff8ead9611c01d4bf972bd424f773c09695b.json) · PDF 8
+- [15(3) · Building Construction Committee.(1) The Building Official shall exercise (3) · ](../records/0c/0cc187b07c58dff477220c9757fef3525e88586bc2c7b57841611651ad38de7c.json) · PDF 8
+- [16 · Qualifications of Building Official.The person to be designated as the](../records/06/0608499c411cc62439ee47d159e109dc71f52a33b68d8f97219e10174a05b8a2.json) · PDF 8
+- [17 · Administrative jurisdiction of Building Official.(1) The areas delineated](../records/eb/eb23f20c8f166e579d24b037fdebc434604a1165e314e766c05d63ef820f4083.json) · PDF 8
+- [17(1) · Administrative jurisdiction of Building Official.(1) The areas delineated (1) ·](../records/18/18cea33a577feaf0d3097576b9823f3c6329ded2373d231887f06adf084b1b99.json) · PDF 8
+- [17(2) · Administrative jurisdiction of Building Official.(1) The areas delineated (2) ·](../records/9f/9f85c18fd023124444a5be90867064458ddf1356068204c2048b6ca31a1d79e5.json) · PDF 8
+- [18 · Merging the Jurisdictions under small local bodies.Small local bodies like](../records/cb/cb598bba9969f2b8b4aff6c0a53ba51fe702ebc70ea333cdd47bf3543ddced9f.json) · PDF 9
+- [19 · Restrictions on the Building Official.(1) The Building Official or any](../records/c8/c8f8acb3de187f013053580a4be63fb380e29592177eb345d65248f399c9f197.json) · PDF 9
+- [19(1) · Restrictions on the Building Official.(1) The Building Official or any (1) · 19](../records/f1/f1ce56d63d1487c7aa6a7d668fb1930a15dd9abf47c5b46110be2af247219ae0.json) · PDF 9
+- [19(2) · Restrictions on the Building Official.(1) The Building Official or any (2) · (2](../records/ae/ae2f8ab83aed1f44da9a8fce4d32cebba34378d86b3fdf8c7a962d8fc2e92836.json) · PDF 9
+- [19(3) · Restrictions on the Building Official.(1) The Building Official or any (3) · (3](../records/3b/3bf756131da6580476d530fde8ad3e0a2c48c974f5b73fd7a257666b70a888e7.json) · PDF 9
+- [20 · Damage Suit.(1) In the process of discharging the official duties as required](../records/0c/0c9c14495e42604e7c68536df89e014697728e755e3ad8d7d46c66b53b4e982b.json) · PDF 9
+- [20(1) · Damage Suit.(1) In the process of discharging the official duties as required (](../records/d1/d103a86904063dc3f636371530d8a5c6cc076676d803a0e7a5482ce932e52e28.json) · PDF 9
+- [20(2) · Damage Suit.(1) In the process of discharging the official duties as required (](../records/0b/0b329e5774edee5208a30f38fd4d576c821327d952b24fb1c1cfabd00753ba71.json) · PDF 9

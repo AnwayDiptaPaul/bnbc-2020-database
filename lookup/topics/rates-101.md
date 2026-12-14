@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 819 · Wall grade 1"/ 25 mm dia pipe, 1.2mm thick](../records/ca/cab9d90a85b419f2f87fb27561d19f8f4a4a2414fcecc436e897c03d10e17d32.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:39`
+- [PWD item 82 · Hire charge of vibratory (ride on) roller with 2 steel drum compactor (3-5 tons)](../records/ea/eafd8725e1cec39fd77833c905f1a4165b167cd7af81838ef65c33cffcc8eebf.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:27`
+- [PWD item 820 · Roof grade 3/4"/19 mm dia pipe, 1.5mm thick](../records/f7/f7b36b8274d26b5cfd63ae914d05b87fba938f9c77021f055941d0f4207627ae.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:40`
+- [PWD item 821 · Roof grade 1"/ 25 mm dia pipe, 1.5mm thick](../records/28/286f2ac3b2208da8a3fa0f07333e744e33759aaa2a0075cf1207fe4a28122759.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:41`
+- [PWD item 822 · Roof grade 1.25"/ 32 mm dia pipe, 1.5mm thick](../records/9c/9c7ed6a81ea8dd05ca2bbb1b89de11b294f62cbc756d79ce229031e6405f60c2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0039:table:1:row:42`
+- [PWD item 823 · 3/4"/19 mm Socket](../records/43/43ddd8f2b37d72a9100c6cd2b2327f8d28a81ccbb9587b337742c8d7f139ab90.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:4`
+- [PWD item 824 · 1" / 25 mm Socket](../records/2b/2b580681e7e9cfa4e06f0c80ccb94b63dcd591f43767dda844a18c447a9242f0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:5`
+- [PWD item 825 · 1.25"/ 32 mm Socket](../records/63/63fd3f547943f58c6fd39e24873b0f6cee00c02f168e29c776ec764bdd2f9def.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:6`
+- [PWD item 826 · 3/4" / 19 mm Plain bend](../records/06/06f8ccd8723d4982eee6bcbbc4c2af52a96636e7ae10b96e0359bae6fab96b38.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:7`
+- [PWD item 827 · 1"/ 25 mm Plain bend](../records/68/68b06f9cef1070c045a214cd1c1660cb829067fb74a27b1d1f38bd68fb2ed201.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:8`
+- [PWD item 828 · 1.25"/ 32 mm Plain bend](../records/16/16ed2ac9ee17aba1b522b9f5b93e14a25cc1472e092ce689a4c3dd1b9ca0318c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:9`
+- [PWD item 829 · 3/4"/ 19 mm Circular box single](../records/3a/3a3d520d1aef0b21b95a7224a35687847330e3cd1caec9feafcc818b771c9493.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:10`
+- [PWD item 83 · Hire charge of pneumatic multiple tired roller (7 tires, 8-10 tons)](../records/b8/b831e4fdac44ca441192d3ffc153a02826da08dd298ca2a99540928dc94031ce.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:28`
+- [PWD item 830 · 3/4" / 19 mm Circular box double](../records/fc/fc2235a9cd37fe91e56d64fc64c8e8cdfa0777ffab6c71576d94af74580d49d2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:11`
+- [PWD item 831 · 1"/ 25 mm Circular box single](../records/9c/9cd9e504cb3df43a569e800bd46c6a3b75f066e675d0a2003a8a29932ef83f05.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:12`
+- [PWD item 832 · 1"/ 25 mm Circular box double](../records/85/85c75dfd6aebbe219f7b699766345e84e2667844840aaed27cfe2fd8f581c155.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:13`
+- [PWD item 833 · Solvent cement for jointing](../records/c8/c8e750ad9fae952aa0b1cf98b99e27e8e6b38078d058779a8b2cf369f8d27737.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:14`
+- [PWD item 834 · uPVC plastic door shutter with uPVC plastic frame with panel wall thickness 1.7 mm-2.2 mm (size: 750mm X 2100mm)](../records/c3/c3a28008789a4f2b536c209a24a53e7846270a0be53aaebf33ea5f0f59f5d2a5.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:17`
+- [PWD item 835 · uPVC plastic door shutter with uPVC plastic frame with panel wall thickness 2.4 mm-2.76 mm (size: 750mm X 2100mm)](../records/45/45b11c69a66980ad4885b05fd1801fa6a1b58b1ec33fe61741a660b4812f8bff.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:18`
+- [PWD item 836 · PVC door frame thickness min 2.5 mm](../records/89/89a411e3444361d9d66ca95976a2a3d5344eca518d7ffa9b7c0436a2dda2e31f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:19`
+- [PWD item 837 · G.I inner joint (76.2 mm x 38.1 mm) clamp](../records/17/171dbc0b2ac5aa763bcfbc398579c205ffe61027242fe3c24d70786ebf03a2aa.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:20`
+- [PWD item 838 · G.I inner joint (72.2 mm x 76.2 mm) clamp](../records/f2/f2d196088e58bca6ff0978fd4856216f81f974b2cdc1f6c502533f7bcf227246.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:21`
+- [PWD item 839 · G.I outer clamp](../records/ef/ef690097e259a25a61b0a8faae1249b592219d51ecb969671de07ff4bfc0e65d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:22`
+- [PWD item 84 · Hire charge of asphalt plant](../records/58/58abe0459ec27b4712a61e3114006a4ea0664a88ae60179f3e7d5879d7bafec1.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:29`
+- [PWD item 840 · G.I. wall clamp (216 x 19 mm)](../records/2b/2beee1e82147d75d36c60d5c720f3dc1a5159142fe24addf5b7fdcb64a5b5acb.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:23`
+- [PWD item 841 · Garjan wood 25.4 x 22.22 mm](../records/62/62774d3cc62b2f6ea59d6c885063a43a5baae80a8c34a37a6267c1794dc898ad.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:24`
+- [PWD item 842 · uPVC hollow section wall thickness 2.5 mm](../records/a5/a5ec58e07bcaf2ffb7869e6acb067ce7338614777d9e72d429e6a5d4b15ff449.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:25`
+- [PWD item 843 · uPVC side clip 2.5mm](../records/41/41181289a32a87682705eb4016df6d1f7b04b148297478a7eb91b5f37da6f819.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:26`
+- [PWD item 844 · Screw 25.5 mm](../records/c4/c4ae505524614a13ca3947445347bda9ea3e876106b01bda5ee22ed8bb56d001.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:27`
+- [PWD item 845 · Tower bolt Ø 9.38 x 152.4mm](../records/65/655c5fc69404f1972e62d50c013c60b662b7e11316b6cf25ab0285fdf62c6319.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:28`
+- [PWD item 846 · Plastic handle 146 mm long](../records/26/266d015c917ed464b803e6b1569d01916a9dc07d3b93959b90f5df8e95938b5b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:29`
+- [PWD item 847 · Hinges 76.2 x 57.15 mm](../records/8a/8a61cc7ba1d598cb3645b0217a04520188d41fc744aae96b8b398592bc4c2057.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:30`
+- [PWD item 848 · Hasp bolt Ø 25 x ↔ 254 mm](../records/ba/ba7061ad8f04395829df203139d53535bbb2b842915227b4bc3cf7cfda6f8804.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:31`
+- [PWD item 849 · Round lock normal (China/Korea/Taiwan)](../records/eb/eb8559ce1d335dd09ba0400a3f50589693ccf55d166b4b15af1fa32159d32084.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:32`
+- [PWD item 85 · Hire charge of AC paver](../records/02/02a0867daf04d043374730ba046f85f70c5f49585d476d493f3352d41db7f549.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:30`
+- [PWD item 850 · Rod Ø 9.52 mm x 3 Pcs.](../records/6c/6c18cc242c7c9a33ae77fa11d49a850d25071938a8851a563f72a39fd9ad8206.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:33`
+- [PWD item 851 · Nut with washer 6 Pcs.](../records/a0/a0ded87bd0ebffb5f3007b194241dd9c3ed1b7133ec9a0f1665c22f7fff83c3f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:34`
+- [PWD item 852 · Rowel plug](../records/c6/c6df26e2216212c5b151d8410f5960b622dc0faba698e2a7df7f76ee15d7966e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:35`
+- [PWD item 853 · T-frame](../records/6a/6aa35039b0b0d706b838df0ddd6506c3410365a2bc8634b83d06a9df1f92eedc.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:36`
+- [PWD item 854 · L-frame](../records/09/0989174d0b029afe4259a7f67a7ccaffb9efd9b72c3de54b0242707b05c12dc9.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0040:table:1:row:37`

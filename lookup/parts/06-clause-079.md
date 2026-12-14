@@ -1,0 +1,36 @@
+- [10.20.15.6.2 · Beam outside link](../records/74/745b7dff0925128085ca32e1b8e6dd3bf271782edd4553c4de8a5687dc22ee74.json) · PDF 1002
+- [10.20.15.6.3 · Bracing connections](../records/7e/7e5da0aa0450aef8d2177d976d8cbb2c373c8a46fdbd015893022684e3fa6d84.json) · PDF 1002
+- [10.20.15.7 · Beam-to-column connections](../records/a2/a2da90704698813b4a6031d3dbf37ad488dfa96d6b1d4f7cfbe624ca975b4a35.json) · PDF 1002
+- [10.20.15.8 · Required strength of columns](../records/10/10cc01dba5c113c8b744e854a3f8940237c67a28b9e989aad10c1d370c495315.json) · PDF 1003
+- [10.20.15.9 · Protected zone](../records/36/36bed05a44aaf840a4365115298382b477dddbd4b00f4d3654bd29ed86814b0f.json) · PDF 1003
+- [10.20.15.10 · Demand critical welds](../records/51/513389362ab8cad6a0599cd0a659b59ea3400dd239593521249b0c4188f18fe5.json) · PDF 1003
+- [10.20.16 · Buckling-Restrained Braced Frames (BRBF)](../records/86/8688a763b518981082ce2738177fb8e865f46fd455a2ade6bc73d238bc6b2f3b.json) · PDF 1003
+- [10.20.16.1 · Scope](../records/ec/eca67507e021f603fd65fb006070c7b5b9917533832ffaa6097f233d0ced2601.json) · PDF 1003
+- [10.20.16.2 · Bracing members](../records/a4/a47eef9b14d581912e885dcc0950fc635f529154db2ce5926cdeefcb4f677534.json) · PDF 1003
+- [10.20.16.2.1 · Steel core](../records/9f/9fd91623612a138f740445f823ea321526da9e7718ac47dcaba3f597461e2aab.json) · PDF 1004
+- [10.20.16.2.2 · Buckling-restraining system](../records/d3/d357cb058dbc9dd801c261f4a77367175b51295a46317c71bbcf227aba6113c2.json) · PDF 1004
+- [10.20.16.2.3 · Testing](../records/11/11b0117a2526f3548f866a02ca29c938c16e2de50ab65ff37bbdcb42f7e95b83.json) · PDF 1004
+- [10.20.16.2.4 · Adjusted brace strength](../records/bc/bc99f27ac7933b272dca106889bf25114c2472884601d85696ee7bebcacdb75c.json) · PDF 1005
+- [10.20.16.3 · Bracing connections](../records/01/0126ee933cae2c19513a357162bae8d9ac1c7ceec8c608b1895a24cda7141162.json) · PDF 1006
+- [10.20.16.3.1 · Required strength](../records/0e/0e1ced2106d383c5dcf839d261c11297abbddd7c715ec936fa4881da1ad799e5.json) · PDF 1006
+- [10.20.16.3.2 · Gusset plates](../records/32/322398a86114a7405d54f53ea404411d5691bc9c74e105212a038fe8d0a562ae.json) · PDF 1006
+- [10.20.16.4 · Special requirements related to bracing configuration](../records/18/1813e84a63676b3fee5beffcd765138bdb841f411973e70e0df46e9b08de2772.json) · PDF 1006
+- [10.20.16.5 · Beams and columns](../records/be/be81a5e9202823c11298fd6f76834215bddc146e843e3e3b05fef9f33f4c41d1.json) · PDF 1006
+- [10.20.16.5.1 · Width-thickness limitations](../records/fc/fc45198f0f92df54b4a6634a481ab4e14415d69d57e03e19b375b037070b2000.json) · PDF 1007
+- [10.20.16.5.2 · Required strength](../records/71/7157f0f3fe6a80d0766c447439c3cc70c5aea42594fa9e1d6d6e7fbc1665943d.json) · PDF 1007
+- [10.20.16.5.3 · Splices](../records/4b/4bbb522326b5e1fb874e0484111db9c250449635b57ac2f23ec76f00f0367c7d.json) · PDF 1007
+- [10.20.16.6 · Protected zone](../records/d2/d213a8966f05e290686aaf587c7cfce00d716f11d9a0226553a2037dfb30e063.json) · PDF 1007
+- [10.20.17 · Special Plate Shear Walls (SPSW)](../records/75/75660b535be14b3fed45c9fb79382ed403b76f57714e123ed3fcae2033bafe29.json) · PDF 1007
+- [10.20.17.1 · Scope](../records/9f/9fac78a226891e255c117ae907da5b4c414f51c7d343374a5e2b0b12b0c43bb4.json) · PDF 1007
+- [10.20.17.2 · Webs](../records/03/03bf38a9e97c1a5e7c42ca226ba44096737ef94634a2c2921c8ed136a609165a.json) · PDF 1008
+- [10.20.17.2.1 · Shear strength](../records/08/0830c70efb3e672b7f3a77aa2dda8470741a556ea6606829b66387e313816cb5.json) · PDF 1008
+- [10.20.17.2.2 · Panel aspect ratio](../records/3d/3de0de7704bf849109ee09c24cadfb4d912c29cca49d0a228fa7d07a8c5da9b6.json) · PDF 1008
+- [10.20.17.2.3 · Openings in webs](../records/e3/e3b2a38742409df43e822582f44771c654ecf7e7851e8809fe7969a0914ce646.json) · PDF 1009
+- [10.20.17.3 · Connections of webs to boundary elements](../records/78/78a371159ddda685f98e17c19f4ad42f0c76f750ad417ebed8a1f9f5d9366291.json) · PDF 1009
+- [10.20.17.4 · Horizontal and vertical boundary elements](../records/3d/3d3ec4631610d23af7b4e1d7f96a4ef7fc1d7f191d4b699fbf3002f959c4def8.json) · PDF 1009
+- [10.20.17.4.1 · Required strength](../records/68/686387620fff62d02134141fc25a333872fd488fb913c73e67b6ab0460141ceb.json) · PDF 1009
+- [10.20.17.4.2 · HBE-to-VBE connections](../records/59/59786ace8af0df1096d2906e00280a5ed394e690ce52ad094023eea8097438d8.json) · PDF 1009
+- [10.20.17.4.3 · Width-thickness limitations](../records/af/afd5d259bb4bd5505e6a09fb8506825c8abe361616ca0c3edfd7ac4155c45057.json) · PDF 1009
+- [10.20.17.4.4 · Lateral bracing](../records/66/66b3e9bfdd94dda48251a0c86c5a9c32c99e3d4304ca05850cfed8d9aed2bb9c.json) · PDF 1010
+- [10.20.17.4.5 · VBE splices](../records/7c/7c2c66e001bd6f41e5830ac8174cb7c7e8a0854efd7a23a7225ef326d97c979b.json) · PDF 1010
+- [10.20.17.4.6 · Panel zones](../records/88/88939a40fc0e318dc2e1e32c7d1fe6178f7e77fb7eeee4ec0e6bef358a99a3e9.json) · PDF 1010

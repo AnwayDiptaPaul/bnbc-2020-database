@@ -1,0 +1,36 @@
+- [6.5.6.2 · Total factored static moment for a span](../records/5b/5bcc85e9d7aaf40e3cc91dfbeeb4e191c888a2e0eb76a311df3eb7385740a6bb.json) · PDF 484
+- [6.5.6.2.1 · Total factored static moment, M ,for a span shall be determined in a](../records/07/0735028bb5fd65569b29f2006483395c42ef4fa353caff82bdced26aa826fbe6.json) · PDF 484
+- [6.5.6.2.2 · Absolute sum of positive and average negative factored moments in](../records/25/258b28b6ec0346224f44ecb83df83f748baf67c83f950f6224f0ad0c5f5679cf.json) · PDF 484
+- [6.5.6.2.3 · Where the transverse span of panels on either side of the centerline of](../records/e3/e30cc8b6671cc0d0f6935931f5f2cbb6ba6022347575c130ce4f768b86f267b7.json) · PDF 485
+- [6.5.6.2.4 · When the span adjacent and parallel to an edge is being considered, the](../records/b5/b53bce7b2fbf6f99377d9b50493a1bba051aab96675604088d52d37c00dbc366.json) · PDF 485
+- [6.5.6.2.5 · Clear span l shall extend from face to face of columns, capitals,](../records/24/24f05167281f8212e3a74dec2792df4a3f7a4fb3973b2dcd26e8a8d3840866f2.json) · PDF 485
+- [6.5.6.3 · Negative and positive factored moments](../records/0e/0e446902cf5858c91272e64f5f94dc1a560d2a97ecff2825c903ac1d10165168.json) · PDF 485
+- [6.5.6.3.1 · Negative factored moments shall be located at face of rectangular](../records/7d/7d515b0f6c5ddee4fdc04433350bfbe2be22b23c7c050b74e0984910e565ab7d.json) · PDF 485
+- [6.5.6.3.2 · In an interior span, total static moment, M ,shall be distributed as](../records/b2/b2564efe191260a752396ae9851faad5c407b9f969b6b574efd6c55cd9476ae5.json) · PDF 485
+- [6.5.6.3.3 · In an end span, total factored static moment, M ,shall be distributed as](../records/07/073db4af9d1f3665ce53c49e3df26db122be52f98b33abad7cc363456c6ebfc2.json) · PDF 485
+- [6.5.6.3.4 · Negative moment sections shall be designed to resist the larger of the](../records/c5/c5b684ad192f72281698a1d8098877202cc5bc4b245db7ced218e266f34285aa.json) · PDF 485
+- [6.5.6.3.5 · Edge beams or edges of slab shall be proportioned to resist in torsion](../records/77/779a4d04d48363e34780ecebe98f8fc5e29e8da49eaa6ee05c9623b0f2f46794.json) · PDF 486
+- [6.5.6.3.6 · The gravity load moment to be transferred between slab and edge](../records/2f/2f4b984183ac4d663f21a2000437e3e91849f021501eb1515da60bf94a6c9db7.json) · PDF 486
+- [6.5.6.4 · Factored moments in column strips](../records/e5/e5a7820a07e40a7b48025b662f7c42a549c1ef18c24b834cf333a1f370f6be77.json) · PDF 486
+- [6.5.6.4.1 · Column strips shall be proportioned to resist the portions in percent of](../records/ea/eae744864f8d83147bf082812f22b129babfd6141c7c5038bac2b5bffddac904.json) · PDF 486
+- [6.5.6.4.2 · Column strips shall be proportioned to resist the portions in percent of](../records/35/35c61f17855f470c94618d0843acad28fc5d0bc698f8086ca3047fc7ce9b160f.json) · PDF 486
+- [6.5.6.4.3 · Where supports consist of columns or walls extending for a distance](../records/ba/bacca9b410ab474caac1eab53ad75983bd26f5c713a36d00f95ad5aa6caa24b0.json) · PDF 487
+- [6.5.6.4.4 · Column strips shall be proportioned to resist the portions in percent of](../records/f1/f12b3c2b271eebb2a52252c8ab9d8b1ff690d36f5a7e3ba7313345d44187ef6e.json) · PDF 487
+- [6.5.6.4.5 · For slabs with beams between supports, the slab portion of column](../records/87/876195f377b287d721489bfb56cc1f88e1ed6d89fa64168d11be56b6dd2d81b1.json) · PDF 487
+- [6.5.6.5 · Factored moments in beams](../records/5e/5e4991178429d0dc17708dc358adc38828e248c909517d62a4fd486864b7aed1.json) · PDF 487
+- [6.5.6.5.1 · Beams between supports shall be proportioned to resist 85 percent of](../records/a2/a2cec62f4a35cd98688b7866d4a307f40b1ce696c805631934df7e1655449ce6.json) · PDF 487
+- [6.5.6.5.2 · For values of α l 2 /l 1 between 1.0 and zero, proportion of column strip](../records/66/668bedc95bcca3ce0dcfbdbab66b0009c05fa345f61980785e8cad8dea22d835.json) · PDF 487
+- [6.5.6.5.3 · In addition to moments calculated for uniform loads according to](../records/a1/a14da7fe690e573ec722796c9c228128ce6f80fc88742f896b9617acee4abaef.json) · PDF 487
+- [6.5.6.6 · Factored moments in middle strips](../records/dc/dc593898a5a542cd816d5922fa81ef3d72f624f5e34daee4adb637a96ebabf71.json) · PDF 488
+- [6.5.6.6.1 · That portion of negative and positive factored moments not resisted by](../records/09/0955823e1236170a1356fdf13e7a46343120b151294482e2ae5840c8e44f232d.json) · PDF 488
+- [6.5.6.6.2 · Each middle strip shall be proportioned to resist the sum of the](../records/de/de0bfdd468980fdeea1d127aa5eefaaca156fc84c81b989097b29f8197a4578d.json) · PDF 488
+- [6.5.6.6.3 · A middle strip adjacent to and parallel with a wall-supported edge shall](../records/a5/a5d321c314ba0d6ea83ca95af2b7553a4a45de0e98aeae972ec03ca7873631f1.json) · PDF 488
+- [6.5.6.7 · Modification of factored moments](../records/1a/1a453a3de01d165b1303827e7190ade3746fe32adb43f38c762d4f4ff37c7ffd.json) · PDF 488
+- [6.5.6.8 · Factored shear in slab systems with beams](../records/ba/ba1c6f46c4cd072dd1dfbe753413a275021210e9c5cfa56c8e7bd19ab881f4fe.json) · PDF 488
+- [6.5.6.8.1 · Beams with α l 2 /l 1 equal to or greater than 1.0 shall be proportioned](../records/3d/3d27b332b14478255a2d77776e1095aae8c1de71a01f7b035053853d924b314b.json) · PDF 488
+- [6.5.6.8.2 · In proportioning beams with α l 2 /l 1 less than 1.0 to resist shear, linear](../records/90/90f1809f1dd4fb02ad2dc9fdb4ffe73e18dbbd1fe675d5c2f1447b71383c9a0f.json) · PDF 488
+- [6.5.6.8.3 · In addition to shears calculated according to Sections 6.5.6.8.1 and](../records/be/be0dc93b4a13baf46ba8ebfe1d5645b213c576ec355ebda35148204235aa18da.json) · PDF 489
+- [6.5.6.8.4 · Computation of slab shear strength on the assumption that load is](../records/3d/3d29327c09072e56accc8586b59f37c15f763d92f2e0815d352c0c77a8492b6e.json) · PDF 489
+- [6.5.6.8.5 · Shear strength shall satisfy the requirements of Sec. 6.4.](../records/c6/c6647231fef13463e5ae25f033824f8b68da5dfe649afd34f53b5f90ba313a71.json) · PDF 489
+- [6.5.6.9 · Factored moments in columns and walls](../records/4e/4e397570181f17ec228a18a4165524576069cf12155691a18634b3b94a8eaaf2.json) · PDF 489
+- [6.5.6.9.1 · Columns and walls built integrally with a slab system shall resist](../records/ca/cafc0bf204cb800cddf50ebd360d494d828f1e71020cbf73a76b88c6f51b84bf.json) · PDF 489

@@ -1,0 +1,1 @@
+- [Area-based FAR · Rupganj and Kaliganj unions › Rupganj Union-S · Rupganj and Kal](../../../records/d2/d2509601812de16325ded4b24a0efbda1c13594866cc521f84628920b8e26a3d.json) · PDF 497

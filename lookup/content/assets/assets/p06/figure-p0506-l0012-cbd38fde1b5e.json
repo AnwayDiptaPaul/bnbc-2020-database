@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    161.63694,
+    494.51338,
+    450.45568,
+    505.07338
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 3,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 12,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.6.24:at:pdf-0506-line-0012-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.6.24",
+  "official_reference_id": "bnbc:2020:p06:figure:6.6.24",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 506,
+  "raw_line_sha256": "4dceab7025585377b5d3b8f285079e81433842f01f39b03d504fb82d191e191c",
+  "raw_page": "raw/part-06/page-0506.json",
+  "raw_page_sha256": "3f598e6aa9dcf80d0ada43cc1ba829c893be10f72223bb2a0a81ed5d012162e3",
+  "raw_text": "Figure 6.6.24 Different forms of stairs and landing arrangements",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0506-l0012-cbd38fde1b5e.png",
+    "pdf_page": 506,
+    "pixel_bbox": [
+      435,
+      619,
+      1401,
+      1516
+    ],
+    "pixels": [
+      966,
+      897
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "a6d2134a5605dc81b8fe82397c7b488c6d02f4a11e77d1e04939ff91577c57b6",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    145.08,
+    206.4,
+    466.92,
+    505.07338
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.7.1.1"
+  ],
+  "text_offset": 0
+}

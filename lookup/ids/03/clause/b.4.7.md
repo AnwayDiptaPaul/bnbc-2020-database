@@ -1,0 +1,1 @@
+- [Balcony and Corridor](../../../records/12/12203e42bdb950df861a86fe427be2fb9b803a26ccd864420c030b5c10dac862.json) · PDF 180

@@ -1,0 +1,1 @@
+- [A floor finish shall not be included as part of a structural member unless place](../../../records/49/49d2a8bc12fae5cc8e597c259bb42e1fec1b452e517028be6cbd4eb0eb1a9658.json) · PDF 1233

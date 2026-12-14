@@ -1,0 +1,36 @@
+- [1.14.5.4 · The minimum clear head room between flights of a staircase shall be 2.15 m.](../records/b3/b32d654659d955c173391c9919cba830d4eecf68b6fd5438fc454f534fc65d5e.json) · PDF 35
+- [1.14.5.5 · The minimum clear height of any passage below a landing providing access to](../records/c4/c49ea39c6cd74da11451adf3d51d277fc23ef126b1d94796355ff8c0d39443e4.json) · PDF 35
+- [1.14.5.6 · Handrails shall have a minimum height of 0.9 m measured from the nose of](../records/69/69aadf6b44f1a65505ca9a3bd03696d45594af8e63aa287d808b3970e8a8d066.json) · PDF 35
+- [1.14.6 · Mezzanine Floor](../records/30/30ee181679d6c8f3b4437ea95242a3f2115272ceae2edb34fe9cb6b75581f3b1.json) · PDF 35
+- [1.14.6.1 · Each mezzanine floor area in a space shall not exceed one-third of the main](../records/9c/9cf5a398b0707f425d339d9a3d18cfc9098f719ddaa8bff960b4b6773af67b96.json) · PDF 35
+- [1.14.6.2 · The clear headroom both over and under the mezzanine floor shall be at least](../records/01/0101c8e049ca67f9e447fa67bdb12d945117d2192133314d6e88e21affeccba3.json) · PDF 35
+- [1.14.6.3 · The lighting and ventilation of the space both over and under the mezzanine](../records/31/31b717626b69f9fd01d0fc309d7376f42eec84d7e7181dc2df029318f172e362.json) · PDF 35
+- [1.14.7 · Lofts](../records/49/49f379deb3adb2cd10f6f1291a84e756c920d320d7dcd5088656a32b5951e52f.json) · PDF 35
+- [1.14.7.1 · Space under slope roof termed lofts shall not be used as a habitable space](../records/21/21b3e1ca18176a306b001cac08f221b414007a0eaa58517a3dfd6d398a1e0d5c.json) · PDF 35
+- [1.14.7.2 · The minimum ceiling height requirements for various rooms specified under](../records/dc/dc1d35330d1020c178ab51f6e9b9ddd0a6940b7baa62db47e39ef77569e243a9.json) · PDF 35
+- [1.14.7.3 · A maximum of 25% of the floor area of any room may be covered by a loft,](../records/3d/3d1fa35aa2b8f43e78edfa0c7df8675acdbc064d11064758e1b63cc0b051666f.json) · PDF 35
+- [1.14.7.4 · The loft shall not interfere with the lighting and ventilation of any room.](../records/34/34ed8c88dcad6d18546cc786f1de20ddb7de52e2a163d5fb46d302471b67b3c7.json) · PDF 35
+- [1.14.8 · Cabins or Chambers](../records/d1/d1e0f0912be26d368dde6a05abe4061fef2f298de2b89572eaa65f0ed8a676ae.json) · PDF 36
+- [1.14.8.1 · Cabins or Chambers created by removable partitions on open floor shall have](../records/55/55ab6b76c7951b7baec8b0d768b92afc274365e324e75173a2ee6d4054522582.json) · PDF 36
+- [1.14.8.2 · Clear passages at least 0.75 m wide (or as stipulated in Part 4) shall be](../records/51/5126f07ba5d5f26c18d9e570551862636b7c863941f1f6ec90e5f17817508f70.json) · PDF 36
+- [1.14.8.3 · A clear gap of at least 300 mm shall be maintained between the top of the](../records/63/636b7bb9a2dfbc0ea58772d70b965b9e1fa6f03d29a9cf1430a941ae10be5485.json) · PDF 36
+- [1.14.9 · Store Room](../records/2c/2c33726ce4bca636f51aeb792481e40138e3cc6ce12768a88605bd12e25decf6.json) · PDF 36
+- [1.14.10 · Private Garage](../records/7f/7fdee65017f3d044b8e02cff3215b80d59d0afa9c627a5b0f228a3fc9be09e4c.json) · PDF 36
+- [1.14.11 · Basement](../records/b2/b2d2ae748e7b85520b878c248cf796177466ad350582fdf7a04f01cc64e71673.json) · PDF 36
+- [1.14.11.1 · Subject to the provision of Sec 1.9.3.3, the area of the basement shall be](../records/5e/5e9b46c0fcc81cc2aa24616fd9660e568a776bee2a75c281cd2eb96d9b628a98.json) · PDF 36
+- [1.14.11.2 · The walls and floors of the basement shall be damp-proof and water-proof as](../records/e5/e541a1ce4f36374ba1aeed10d0ab2fb8036c865f56e36aa9dcf7828b1d72aa15.json) · PDF 36
+- [1.14.11.3 · The basement shall be lighted and ventilated as per provision of this Code.](../records/5c/5ca684d90dbf2ef392852baf2f19ef600232f8a45a8e88ef58733d904efa0d22.json) · PDF 36
+- [1.14.11.4 · The staircases of a building serving above grade level also entering into below](../records/4a/4a9a9ca7c988bfa23f566d59b074f8a8c38967845c2206ab958871832ba051c3.json) · PDF 36
+- [1.14.11.5 · Ramp provided as walkways shall not be steeper than 1 vertical in 8](../records/70/702e7e46f7b334ece946f0f5ab65e4ac9692a553decf2eda28cebf0e0bd17a90.json) · PDF 36
+- [1.14.11.6 · The clear height of the basement below soffit of beams shall not be less than](../records/0f/0fdbcffaf6156e9bcb88cda7664e0c692b34684931572a9ac6b71a89d7a29fc6.json) · PDF 36
+- [1.14.12 · Entrance to the Building](../records/4e/4e0935f9b16f0b774c1a8f46f5476465121caee66c58797baf3b9ef8169ac0f8.json) · PDF 37
+- [1.14.13 · Roof Drainage](../records/ad/ad5ba38375a51bd9ecabe1f738c850b4639e631bd424190102e038dfed3e39e6.json) · PDF 37
+- [1.14.13.1 · The roof of a building shall be constructed in such a manner that rain water is](../records/6c/6ce7481bab1ba63fe41c6832ec022952bcf56f99fed09377e079abf3eca4fa16.json) · PDF 37
+- [1.14.13.2 · Water from the roof shall not be discharged into the adjacent property or](../records/4e/4e09524c200823ad0e47de3ac658678643213fe11344449eee77a2c7fd6d0841.json) · PDF 37
+- [1.14.13.3 · For one or two storied buildings with flat or pitched roof, rain water may be](../records/1c/1c77f48e0512b5480e236fb4d22bbc4a0caa820628c28139a4c89244c9715963.json) · PDF 37
+- [1.14.13.4 · For other buildings, gutters or parapets shall be provided to direct the water](../records/8a/8ad86f9ac29da417633c895b65915c317edab31519fe71057195fce7ebc72c6f.json) · PDF 37
+- [1.14.13.5 · The roof shall be impermeable or shall be treated with an impervious](../records/09/09864d8595e4bcacaff0835e17f907d56e0b60a6056eb019abeb6fabee78d31f.json) · PDF 37
+- [1.14.13.6 · For sustainable development, building may have rain water harvesting](../records/bf/bfa82da751fd3511e78d48e237c894a19ea6f13d836662921e84f6bc97b8a900.json) · PDF 37
+- [1.14.14 · Parapet](../records/b8/b81bea8f5249271d9e121a7f15b6f5bedbb1cbfde4ba52f10a5643a488a424f8.json) · PDF 37
+- [1.14.15 · Septic Tank](../records/84/84db6e9652237768f47a03cdf67c266bd8d720ca5348a818249443e5ad68725d.json) · PDF 37
+- [1.15 · Landscaping](../records/42/42870b96809080d1c91f4a22d66853a2f016f75d73c018046b771ee3c5d47d22.json) · PDF 38

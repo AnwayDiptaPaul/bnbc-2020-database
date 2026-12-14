@@ -1,0 +1,42 @@
+# timber-design
+
+- [Nails](../records/c9/c98a0383589c2a6e7d9717b9b14b4f8b52f57eee75e71c48fe291425dcf2317e.json) · `bnbc:2020:p06:chapter:11:clause:11.18.2`
+- [Nails shall, as far as practicable, be arranged so that the line of force in a](../records/bf/bf6da38a864c19eef0ce5c55127c0906dd6380f1ff0428c15df11015a2184019.json) · `bnbc:2020:p06:chapter:11:clause:11.7.7.2`
+- [Net Section](../records/bf/bf3bb819734d59ce8a0c04f3bc21205bb53c9dbe29b7c4a38a2fd448e5466c0a.json) · `bnbc:2020:p06:chapter:11:clause:11.6.4`
+- [No lengthening joint shall preferably be located at a panel point. Generally not](../records/bc/bc98b9a1cb035111df30de9a5db27619c34072c0aadb5f2b26d973b248222278.json) · `bnbc:2020:p06:chapter:11:clause:11.7.3`
+- [Node joints](../records/f8/f8c27c9d72b07fa2f1c17196c5e83b906c8fe2c4926bbc974fa4f6457b11b44f.json) · `bnbc:2020:p06:chapter:11:clause:11.7.5.2`
+- [Notches shall be in no case remove more than one quarter of the section.](../records/e6/e6a21d6a4c4dec5bae479551f2c35a9fd5ced09a7748d08b7acd874b691d195f.json) · `bnbc:2020:p06:chapter:11:clause:11.6.4.3`
+- [numbered asset context · bnbc:2020:p06:table:6.11.8](../records/2e/2e28e6840f0e97e5a9510b6b27c0f099f9e8579ed12b4dd258d7c51b15df1007.json) · `grids:bnbc:2020:p06:table:6.11.8`
+- [Outline for Design of Bolted Joints](../records/8c/8c17552ea3c142e7d0fb8a635894bba1a8a8149fc4f78e7f443833f0516b5f3f.json) · `bnbc:2020:p06:chapter:11:clause:11.9.4`
+- [Penetration of Nails](../records/37/377e18ae68297a3c56bbd3b117ffb5a1a62abe5b2ebfdabc6d01440bafe0ff2d.json) · `bnbc:2020:p06:chapter:11:clause:11.7.6`
+- [Permissible defects](../records/c1/c14952c0b37ff7f415d9f1e390e85b0dc781ef94551a965bc067680383307ec8.json) · `bnbc:2020:p06:chapter:11:clause:11.12.1.2`
+- [Permissible lateral strength of mild steel wire nails shall be as given in Tables](../records/52/528a5bc35f4e5e5665416f84a9439fbd9067817fca916c7964775052046bb95a.json) · `bnbc:2020:p06:chapter:11:clause:11.8.3.2`
+- [Permissible Stresses](../records/73/7379615c4e786fc6c50e6a22db51a8ed5d5386c29f025bc3f1748891359995f5.json) · `bnbc:2020:p06:chapter:11:clause:11.5`
+- [Plywood](../records/86/868032cb87fc92529a72286ae2e28ff4fd55dec42bcf33a0929b23d488537570.json) · `bnbc:2020:p06:chapter:11:clause:11.15.4`
+- [Prohibited defects](../records/3e/3e4a42c989ba022f598f5bac381f9c3197e147468e12a3efda7f3667f3a5413f.json) · `bnbc:2020:p06:chapter:11:clause:11.4.6.2.1`
+- [Protection Against Termite Attack in Buildings](../records/cd/cd33a146c9ed9fb32e1f986ad2d12d87645cddf218058602300c0402c7ed3bd2.json) · `bnbc:2020:p06:chapter:11:clause:11.19`
+- [Sawn Timber](../records/7e/7ebaf03d4565c0cdff47dafe7d02b40aaef4275f9b05c69b438d0ba0031ba8e3.json) · `bnbc:2020:p06:chapter:11:clause:11.4.6`
+- [Scope](../records/0a/0aa855f101968d2649f13d1fc6f6731b6b6d2d032280b4f4ff4d45b5e8fda560.json) · `bnbc:2020:p06:chapter:11:clause:11.1`
+- [Screw](../records/11/11aa57ece43413a8f58fae41cd46b7bb0c8b1ec3aa6fb75a4132fefc4daf98ff.json) · `bnbc:2020:p06:chapter:11:clause:11.18.3`
+- [Second choice](../records/75/751805ab55a9bacf78032e4a6a70594c928af8c788ae022a9250c3b341e184d9.json) · `bnbc:2020:p06:chapter:11:clause:11.4.7.1.2`
+- [Self-weight of beam shall be considered in design.](../records/ad/ad2bc6882d0f47f0abdc970df6dc6e324f253b439b085fbd623ef2efb2ee20c1.json) · `bnbc:2020:p06:chapter:11:clause:11.6.6.9.3`
+- [Shear](../records/d6/d65cad1150925521521666843d218bca3c9cc723d7b466ad17f959d65ef406cb.json) · `bnbc:2020:p06:chapter:11:clause:11.6.6.7`
+- [Shear shall be calculated at various points of the beam and ［the number of nails](../records/a6/a6deae8af5960aba597947c951872916769992d1f1baa9a0a384ec49231c6a7c.json) · `bnbc:2020:p06:chapter:11:clause:11.8.3.3.2`
+- [Sizes of Planks and Beams](../records/d2/d2a5db004c2439850e82be86960c0b5b8f84da76e65349bc78d14668d6698d7b.json) · `bnbc:2020:p06:chapter:11:clause:11.8.2`
+- [Sizes: Preferred cut sizes of timber for use in structural components shall be as](../records/5b/5bf4e839594dbbbbf58bed01bcc0862efa6ef673cc4a3e5d0479b98bad3caef9.json) · `bnbc:2020:p06:chapter:11:clause:11.4.6.1`
+- [Solid columns](../records/cf/cfdbdfec2b744fbeb0e075b7b7569cea56b3f3d67391326b0bf25e0a5c66d931.json) · `bnbc:2020:p06:chapter:11:clause:11.6.7.1`
+- [Spaced columns](../records/ad/ad55de91567426a841375b71881b680f131d2393cca7e5b392c4114f8b5db61a.json) · `bnbc:2020:p06:chapter:11:clause:11.6.7.3`
+- [Special Consideration in Nail-Jointed Truss Construction](../records/7f/7f436458dce0ec91c8bf38e10764df45fdeeb1b8cadfa870c75acf050f9de27f.json) · `bnbc:2020:p06:chapter:11:clause:11.7.8`
+- [Species of Timber](../records/d8/d8ffbc52ef31d51767914f796f5eee5488f928e90f2438e1a7a92cee676f8f18.json) · `bnbc:2020:p06:chapter:11:clause:11.4.1`
+- [Specification and Diameter of Nails](../records/83/8349594fb5621afe0122181df95e9428d2f5113db5e25aa311620d0d5b16479b.json) · `bnbc:2020:p06:chapter:11:clause:11.7.4`
+- [Staggering of bolts shall be avoided as far as possible in case of members loaded](../records/15/15c863ed1f4c489d357a0912183dadf486714a4c8433a30799b53f2fa47a339e.json) · `bnbc:2020:p06:chapter:11:clause:11.9.3.4`
+- [Stiffening](../records/fb/fb87fa14bdcbf8a1c15b1745221e43f1788822329565d7bdc7790d5ff2e91673.json) · `bnbc:2020:p06:chapter:11:clause:11.6.6.6.1`
+- [Strength](../records/2d/2d4a36a7a47514ed35c0e74a5fbcb912c669956eba4884ddad2529f326c38993.json) · `bnbc:2020:p06:chapter:11:clause:11.11.2.5`
+- [Strength requirements](../records/6a/6a92a7c42ad4554435ad3c97abac1070d78103022fe684e10cd979c285030723.json) · `bnbc:2020:p06:chapter:11:clause:11.12.1.3`
+- [Structural Members Subject to Bending and Axial Stresses](../records/44/44ed1b9f4abd95a9cf7b4bcb424ce77052f66db5a9b43713d2507fa52238b627.json) · `bnbc:2020:p06:chapter:11:clause:11.6.8`
+- [Structural members subjected both to bending and axial compression shall be](../records/d3/d37f75f6f229bdfe2ef962592ec20853dff3e9a9a10e9e47b07c64c0f5ea4a51.json) · `bnbc:2020:p06:chapter:11:clause:11.6.8.1`
+- [Structural members subjected both to bending and axial tension shall be](../records/75/751a80e97145eea5c9a1fe0abdf399253f1eaa7ddd8ff66eb340d0b61f734411.json) · `bnbc:2020:p06:chapter:11:clause:11.6.8.2`
+- [Structural plywood is also very efficient as cladding material in wood frame](../records/ad/ad4553bfa5df631b43e0155ae25c83c0709b9c95ff5186a97daf50c8b005be51.json) · `bnbc:2020:p06:chapter:11:clause:11.14.3`
+- [Structural Purpose Definitions](../records/66/669bb844d3d7777595ac98648c26134c69dbad47ed4559e2e5a50fac1f4378c2.json) · `bnbc:2020:p06:chapter:11:clause:11.2.2`
+- [Structural Sandwiches](../records/da/daba892f7490a60f50ee8a9788d32e5b29376cb6a154589f44f38e8fcd24a756.json) · `bnbc:2020:p06:chapter:11:clause:11.16`
+- [Structural Use of Plywood](../records/73/73fc718456b8d5ecc3e73e9a1d99d88167617288cde9bd73d22e76f0366b78d4.json) · `bnbc:2020:p06:chapter:11:clause:11.14`

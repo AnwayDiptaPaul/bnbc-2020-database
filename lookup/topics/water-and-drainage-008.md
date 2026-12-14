@@ -1,0 +1,42 @@
+# water-and-drainage
+
+- [For residential buildings, the requirements of water shall be based on the actual](../records/fe/fe5c963685a8814adbaa6d01b83e8e0ce0f3fee00449d62a42bb771556454089.json) · `bnbc:2020:p08:chapter:5:clause:5.6.3`
+- [Frequency of Cleaning](../records/76/76c1d894788f9067826cc717e97798614975e0b7b0877e03b68e72f3752325f3.json) · `bnbc:2020:p08:chapter:5:clause:5.22.1`
+- [Galvanic action](../records/93/936f7dd4b1f2f17eb57a23025a1deb14467fc7de70cffc45fc484f43b2572fc3.json) · `bnbc:2020:p08:chapter:5:clause:5.17.1`
+- [General](../records/26/2601aa042ccce0427d506ad1ba39baae0e2b87e15d95ba449557a7a43e01631c.json) · `bnbc:2020:p08:chapter:5:clause:5.20.1`
+- [General](../records/be/be81feb03f99cb0cd3a474206cf8e461a7225d405dd19145c500e2fde6574eac.json) · `bnbc:2020:p08:chapter:5:clause:5.23.1`
+- [General](../records/15/159703cc4352905ae97ff21b8bf1a5a53a9bc705b78286e09186bdb66c0cc9c3.json) · `bnbc:2020:p08:chapter:5:clause:5.5.1`
+- [General](../records/c4/c4a4edf36ceaa668ac71926c48b68e3d5603420e676f1f04c87e3c9b2c8fd94c.json) · `bnbc:2020:p08:chapter:5:clause:5.9.2.1`
+- [General Features of Distribution System Design](../records/7d/7de737db0cd23a2d23b05aeb659640581c3d6bca17b701c3ecaa2877fd126f16.json) · `bnbc:2020:p08:chapter:5:clause:5.10.4`
+- [General Requirement](../records/00/0048625284f96109927e8f0684d88106158820969eeaaeccd04f32c0302e5847.json) · `bnbc:2020:p08:chapter:5:clause:5.19.1`
+- [General Requirement for Pipe Work](../records/df/df53f106f207b1d4f85876e53019c62e9b613528b326e2a8b9019c25a1443454.json) · `bnbc:2020:p08:chapter:5:clause:5.14`
+- [Ground or underground storage tank](../records/3d/3dc8168c91660ca4478e4aa0a399b0fec4c7d26d1b7907c94674acce0ba854dd.json) · `bnbc:2020:p08:chapter:5:clause:5.9.2.3`
+- [Guide to Maintenance](../records/bd/bd214148adcd7b383b666c984b457b90a036e310e16eb7b3bc97d3ae36136606.json) · `bnbc:2020:p08:chapter:5:clause:5.22`
+- [Hanger Spacing](../records/b5/b599e434492e4395c33e8e0905cc722707725be486a0f1540f8826970fe64490.json) · `bnbc:2020:p08:chapter:5:clause:5.17.2`
+- [Hangers and Support](../records/c7/c786dcda0fc0c561c632680a024ef60a0a255908956de2baf7d09f452b4b8044.json) · `bnbc:2020:p08:chapter:5:clause:5.17`
+- [Health Care Water Supply](../records/89/89b46b530453b96960f3a4d6d9c22b81fa0bf878a35762eb3835e105aef6cf13.json) · `bnbc:2020:p08:chapter:5:clause:5.19`
+- [Hot Water Distribution Piping](../records/ed/ed8dd423ffb924751830c68e4db85e50a3cf60b9bc8405ab426b38aa0f06384a.json) · `bnbc:2020:p08:chapter:5:clause:5.12.6`
+- [Hot Water Heater](../records/90/90ed3430b2af8de130b4deb1b2f43453a46dc95f5edb7f6e5fdb89ddaf1b043d.json) · `bnbc:2020:p08:chapter:5:clause:5.12.4`
+- [Hot Water Requirements](../records/da/da02d18083561bd3f5b25f4443c5a28172e894f6dda185aa9de7650ee54456f1.json) · `bnbc:2020:p08:chapter:5:clause:5.12.1`
+- [Hot Water Supply](../records/58/58c4e46a62fef8b8c47ae0e95749cef1ec05275c4977a3302bd555455bc16c68.json) · `bnbc:2020:p08:chapter:5:clause:5.19.2`
+- [HOT WATER SUPPLY INSTALLATION](../records/85/8535c5ce7faaf24260f759e9c798836a134bc3b90c520667264804b4d792fad7.json) · `bnbc:2020:p08:chapter:5:clause:5.12`
+- [In making assessment of water supply requirements of large complexes, the](../records/07/0728345cea7550f007dd83ff8167f9cb0f5194bc7e44c29a00de0d29723e9eec.json) · `bnbc:2020:p08:chapter:5:clause:5.6.2`
+- [Individual Water Supply](../records/89/8908257ac93c515a511d1b652c507b34cafde20cadc8251b474533274283cdae.json) · `bnbc:2020:p08:chapter:5:clause:5.8.4`
+- [Individual Water Supply System](../records/f5/f5e62e40ac59fb002d54da0812dd06419c2d8955f750df617c51df3b3e3ced3e.json) · `bnbc:2020:p08:chapter:5:clause:5.23`
+- [Inspection](../records/b0/b0749f58a170dbce7eede35da14e61c5a9a8ecc4ccc9a4a18178e90f43b110e7.json) · `bnbc:2020:p08:chapter:5:clause:5.21.1`
+- [Inspection, Testing and Completion Certificate](../records/19/196c110fa5a523a9fa7c095f93f846b3d0af6510217d375eef54e7d45024da9e.json) · `bnbc:2020:p08:chapter:5:clause:5.21`
+- [Interconnection Pipes from Water Main](../records/9b/9bb05423dd25713a4a509f6ac84f483805c0c6eb32611472b1b7ae9ab624dd3a.json) · `bnbc:2020:p08:chapter:5:clause:5.14.2`
+- [Jointing of Pipes](../records/a4/a4c59bb30844137959431c9096c89985aaa7edf5be98cfb5c67af2668c847424.json) · `bnbc:2020:p08:chapter:5:clause:5.16.5`
+- [Justification of Requirement](../records/3d/3d06b05e28efa7a82a0cf8d8e45ff8b685624c35d9d17f2b393c3c55a3073428.json) · `bnbc:2020:p08:chapter:5:clause:5.3.4`
+- [Lagged Piping](../records/66/666c24224edba56edbfbaa3a9c85df09a684deb58c5bac9ff7f91da474c38757.json) · `bnbc:2020:p08:chapter:5:clause:5.16.4`
+- [Laying of Pipe](../records/49/49cfd69081617f9580771d9e3cc83b5b97946781b484d83c0f5d449c1ace6a1c.json) · `bnbc:2020:p08:chapter:5:clause:5.16.2`
+- [Laying of Pipe Through Ducts, Chases, Notches or Holes](../records/2b/2b31e76e1fdf410f50295f3448ccafa26e68a6de2ac018c1bf8841edb4a65702.json) · `bnbc:2020:p08:chapter:5:clause:5.16.3`
+- [Laying of Pipes on Site](../records/a8/a8384c8434eea89b1cb5cbdd56641f555c1230dbb3a847c361aaae76d9d2005a.json) · `bnbc:2020:p08:chapter:5:clause:5.16`
+- [License Requirement](../records/93/933da5253f65148bd42082b3e82f9c07ee446b6c69ffaabb5e932519a693f4d2.json) · `bnbc:2020:p08:chapter:5:clause:5.4.1`
+- [Licensing/Registration of Plumbers](../records/f9/f9403ac2815d7e7d903ae9e6fc2841f066d35e8f2af618881a11ddab23257148.json) · `bnbc:2020:p08:chapter:5:clause:5.4`
+- [List of Related Appendices](../records/21/21b6e58f1892d02796e49095117bf9be00c1d96ae39aa1aa7e8e6df38961eaf7.json) · `bnbc:2020:p08:chapter:5:clause:5.24`
+- [Location of Water Source](../records/de/deea34bbc750591b6f608255d9501d459cb56467a597029c97a850d7099bc874.json) · `bnbc:2020:p08:chapter:5:clause:5.23.5`
+- [Location of water table](../records/86/8662eada35bf76dcd5c8d3bac5b7c13bcb7b31ba1bc186a2c6927eec24e99e81.json) · `bnbc:2020:p08:chapter:5:clause:5.23.6.1`
+- [Materials, Fittings and Appliances](../records/4e/4ecc28d5d6bb4020ae26f03f5ab0e4497afd3a9ea8b8d816b72412e41b4594d0.json) · `bnbc:2020:p08:chapter:5:clause:5.13`
+- [Non-potable water may be used for flushing water closets and urinals provided](../records/97/97725797eb35bd718db65b9cfb211d284fe675e911ce2afced3512aed10d3206.json) · `bnbc:2020:p08:chapter:5:clause:5.5.1.2`
+- [Non-potable water supply system shall have to be painted and marked by a tag.](../records/ec/ec1546ff45440d73d3ed8239bc77211cd478db72d3cc25e1042431db9b583cd7.json) · `bnbc:2020:p08:chapter:5:clause:5.18.9`

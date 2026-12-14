@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    186.00068,
+    400.53318,
+    424.584,
+    410.49318
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 4,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.K.12:at:pdf-1294-line-0004-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.K.12",
+  "official_reference_id": "bnbc:2020:p06:figure:6.K.12",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1294,
+  "raw_line_sha256": "3bd8be205c7ac379b3782c4f60b6b0c97e4e2a6a8f1d8979ca772a9a9470d8a2",
+  "raw_page": "raw/part-06/page-1294.json",
+  "raw_page_sha256": "2e8dd56ae9033df05f646accd44f477903368f536c715f871b84aa65d43abe21",
+  "raw_text": "Figure 6.K.12 Shear and tensile load interaction equation.",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1294-l0004-f7a2c84442c6.png",
+    "pdf_page": 1294,
+    "pixel_bbox": [
+      558,
+      432,
+      1274,
+      1232
+    ],
+    "pixels": [
+      716,
+      800
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "a0b97dc4bfbe2a3e2fa40dc463859216b0d950d74910fdc88428ca180e30f2a2",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    186.00068,
+    144.0,
+    424.584,
+    410.49318
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:K:clause:K.7"
+  ],
+  "text_offset": 0
+}

@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    223.79973,
+    615.5817,
+    388.16534,
+    625.5417
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 15,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.B.4:at:pdf-0171-line-0015-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.B.4",
+  "official_reference_id": "bnbc:2020:p03:figure:3.B.4",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 171,
+  "raw_line_sha256": "7207649d3a514eb3275fa85d3e7dbdc22c9e8bc2c6c4b449cdfd8ebdb227fdf1",
+  "raw_page": "raw/part-03/page-0171.json",
+  "raw_page_sha256": "4c81d7c6b9b84a1c0907135ad23b799c9fe11e4de5b1ee97b6178ffcf16afe4f",
+  "raw_text": "Figure 3.B.4 Cluster type development",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0171-l0015-58587c6aee4d.png",
+    "pdf_page": 171,
+    "pixel_bbox": [
+      447,
+      1265,
+      1390,
+      1877
+    ],
+    "pixels": [
+      943,
+      612
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "ca4123ee16a1ced797fc23ab3f7ce10f551c367acb3f4ea8a7764555956c4caf",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    149.28,
+    421.92,
+    463.32,
+    625.5417
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:B:clause:B.2.5"
+  ],
+  "text_offset": 0
+}

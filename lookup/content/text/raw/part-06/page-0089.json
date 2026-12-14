@@ -1,0 +1,1874 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3137\n2.4.9.5 Velocity pressure\nVelocity pressure, X/ evaluated at heightz shall be calculated by the following\nequation:\n(cid:15) 2\nX/ 50.0006130/0/\"0(cid:31)(cid:21) . ; (kN/m )V, in m/s (6.2.17)\nWhere 0(cid:31) is the wind directionality factor, 0/ is the velocity pressure exposure\ncoefficient defined in Sec 2.4.6.6, 0/\" is the topographic factor defined in Sec\n2.4.7.2, and X/ is the velocity pressure calculated using Eq. 6.2.17 at mean roof\nheight ℎ. The numerical coefficient 0.000613 shall be used except where\nsufficient climatic data are available to justify the selection of a different value of\nthis factor for a design application.\n2.4.10 Pressure And Force Coefficients\n2.4.10.1 Internal pressure coefficients\nInternal Pressure Coefficient. Internal pressure coefficients, ,(cid:30)!(cid:11) shall be\ndetermined from Figure 6.2.5 based on building enclosure classifications\ndetermined from Sec 2.4.9.\nReduction Factor for Large Volume Buildings, @:(cid:11) For a partially enclosed\nbuilding containing a single, unpartitioned large volume, the internal pressure\ncoefficient, ,(cid:30)!(cid:11) shall be multiplied by the following reduction factor, @(cid:11):\n1\n@(cid:11) 51.0 or, @(cid:11) 50.5Æ1+ ÙÚ Ê≤1.0 (6.2.18)\nÇ1³ÃÛÏÍÜÝÞ\nWhere, (cid:1)(cid:2)(cid:7) 5 total area of openings in the building envelope (walls and roof, in\n2\nm )\n3\n(cid:21)(cid:11)5 unpartitioned internal volume, in m\n2.4.10.2 External pressure coefficients\nMain Wind-Force Resisting Systems: External pressure coefficients for MWFRSs\n(cid:30)! are given in Figures 6.2.6 to 6.2.8. Combined gust effect factor and external\npressure coefficients, ,(cid:30)!(cid:25) are given in Figure 6.2.10 for low-rise buildings. The\npressure coefficient values and gust effect factor in Figure 6.2.10 shall not be\nseparated.\nComponents and Cladding: Combined gust effect factor and external pressure\ncoefficients for components and cladding ,(cid:30)! are given in Figures 6.2.11 to\n6.2.17. The pressure coefficient values and gust-effect factor shall not be\nseparated.\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        486.00749,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            486.00749,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213137"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3137"
+    },
+    {
+      "bbox": [
+        125.9999,
+        113.20032,
+        240.34436,
+        123.76032
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            113.20032,
+            240.34436,
+            123.76032
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.4.9.5Velocitypressure"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "2.4.9.5 Velocity pressure"
+    },
+    {
+      "bbox": [
+        125.9999,
+        133.24032,
+        486.16366,
+        143.80062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            133.24032,
+            216.52287,
+            143.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Velocitypressure,X"
+        },
+        {
+          "bbox": [
+            216.24012,
+            133.68462,
+            220.23176,
+            141.24462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "/"
+        },
+        {
+          "bbox": [
+            224.27802,
+            133.24062,
+            312.20126,
+            143.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "evaluatedatheight"
+        },
+        {
+          "bbox": [
+            309.93436,
+            133.24058,
+            318.33402,
+            143.80051
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993,
+          "text": "z"
+        },
+        {
+          "bbox": [
+            323.75771,
+            133.24062,
+            486.16366,
+            143.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "shallbecalculatedbythefollowing"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Velocity pressure, X/ evaluated at heightz shall be calculated by the following"
+    },
+    {
+      "bbox": [
+        125.99797,
+        147.16062,
+        168.62214,
+        157.72062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99797,
+            147.16062,
+            168.62214,
+            157.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "equation:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "equation:"
+    },
+    {
+      "bbox": [
+        273.23968,
+        161.64462,
+        329.04828,
+        169.58142
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            273.23968,
+            161.64462,
+            277.6086,
+            169.20462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)(cid:15)"
+        },
+        {
+          "bbox": [
+            325.19976,
+            162.62142,
+            329.04828,
+            169.58142
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "(cid:15) 2"
+    },
+    {
+      "bbox": [
+        161.99844,
+        167.20058,
+        450.0564,
+        177.76062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99844,
+            167.20062,
+            167.67946,
+            177.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "X"
+        },
+        {
+          "bbox": [
+            167.40015,
+            167.64462,
+            171.39179,
+            175.20462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "/"
+        },
+        {
+          "bbox": [
+            174.95976,
+            167.20062,
+            236.08011,
+            177.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "50.0006130"
+        },
+        {
+          "bbox": [
+            235.20009,
+            167.64462,
+            239.19173,
+            175.20462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "/"
+        },
+        {
+          "bbox": [
+            239.76041,
+            167.20062,
+            247.11728,
+            177.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "0"
+        },
+        {
+          "bbox": [
+            246.24007,
+            167.64462,
+            253.52025,
+            175.20462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "/\""
+        },
+        {
+          "bbox": [
+            254.16,
+            167.20062,
+            261.51687,
+            177.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "0"
+        },
+        {
+          "bbox": [
+            260.63966,
+            167.64462,
+            265.46132,
+            175.20462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)"
+        },
+        {
+          "bbox": [
+            266.03938,
+            167.20062,
+            333.41353,
+            177.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21).;(kN/m)"
+        },
+        {
+          "bbox": [
+            332.25436,
+            167.20058,
+            342.22446,
+            177.76051
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993,
+          "text": "V"
+        },
+        {
+          "bbox": [
+            333.4795,
+            167.20062,
+            450.0564,
+            177.76062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ",inm/s(6.2.17)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 12,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 43,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "X/ 50.0006130/0/\"0(cid:31)(cid:21) . ; (kN/m )V, in m/s (6.2.17)"
+    },
+    {
+      "bbox": [
+        125.99743,
+        187.24062,
+        486.10334,
+        197.80062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99743,
+            187.24062,
+            166.35056,
+            197.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Where0"
+        },
+        {
+          "bbox": [
+            165.48027,
+            187.68462,
+            170.30193,
+            195.24462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)"
+        },
+        {
+          "bbox": [
+            173.87848,
+            187.24062,
+            329.67775,
+            197.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "isthewinddirectionalityfactor,0"
+        },
+        {
+          "bbox": [
+            328.80037,
+            187.68462,
+            332.79201,
+            195.24462
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "/"
+        },
+        {
+          "bbox": [
+            336.23851,
+            187.24062,
+            486.10334,
+            197.80062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "isthevelocitypressureexposure"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "Where 0(cid:31) is the wind directionality factor, 0/ is the velocity pressure exposure"
+    },
+    {
+      "bbox": [
+        125.99842,
+        201.16052,
+        486.08991,
+        211.72062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99842,
+            201.16052,
+            290.07863,
+            211.72062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "coefficientdefinedinSec2.4.6.6,0"
+        },
+        {
+          "bbox": [
+            289.19996,
+            201.60452,
+            296.48014,
+            209.16452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "/\""
+        },
+        {
+          "bbox": [
+            301.19773,
+            201.16052,
+            486.08991,
+            211.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "isthetopographicfactordefinedinSec"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 66,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "coefficient defined in Sec 2.4.6.6, 0/\" is the topographic factor defined in Sec"
+    },
+    {
+      "bbox": [
+        125.99864,
+        215.20052,
+        486.07754,
+        225.76052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99864,
+            215.20052,
+            186.7623,
+            225.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.4.7.2,andX"
+        },
+        {
+          "bbox": [
+            186.47952,
+            215.64452,
+            190.47116,
+            223.20452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "/"
+        },
+        {
+          "bbox": [
+            193.67981,
+            215.20052,
+            486.07754,
+            225.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "isthevelocitypressurecalculatedusingEq.6.2.17atmeanroof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 67,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "2.4.7.2, and X/ is the velocity pressure calculated using Eq. 6.2.17 at mean roof"
+    },
+    {
+      "bbox": [
+        125.99865,
+        229.24052,
+        486.10738,
+        239.80052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99865,
+            229.24052,
+            486.10738,
+            239.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "heightℎ.Thenumericalcoefficient0.000613shallbeusedexceptwhere"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "height ℎ. The numerical coefficient 0.000613 shall be used except where"
+    },
+    {
+      "bbox": [
+        125.99874,
+        243.16052,
+        486.07775,
+        253.72052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99874,
+            243.16052,
+            486.07775,
+            253.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "sufficientclimaticdataareavailabletojustifytheselectionofadifferentvalueof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "sufficient climatic data are available to justify the selection of a different value of"
+    },
+    {
+      "bbox": [
+        125.99874,
+        257.20052,
+        280.92345,
+        267.76052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99874,
+            257.20052,
+            280.92345,
+            267.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "thisfactorforadesignapplication."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "this factor for a design application."
+    },
+    {
+      "bbox": [
+        126.11951,
+        277.36052,
+        302.37585,
+        287.92052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.11951,
+            277.36052,
+            302.37585,
+            287.92052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.4.10PressureAndForceCoefficients"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "2.4.10 Pressure And Force Coefficients"
+    },
+    {
+      "bbox": [
+        125.99974,
+        297.16052,
+        305.61479,
+        307.72052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99974,
+            297.16052,
+            305.61479,
+            307.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.4.10.1Internalpressurecoefficients"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "2.4.10.1 Internal pressure coefficients"
+    },
+    {
+      "bbox": [
+        125.99824,
+        317.20052,
+        486.10126,
+        327.76052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99824,
+            317.20052,
+            437.09816,
+            327.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "InternalPressureCoefficient.Internalpressurecoefficients,,(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)"
+        },
+        {
+          "bbox": [
+            436.56005,
+            317.64452,
+            443.8887,
+            325.20452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "!(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            446.75754,
+            317.20052,
+            486.10126,
+            327.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "shallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 73,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "Internal Pressure Coefficient. Internal pressure coefficients, ,(cid:30)!(cid:11) shall be"
+    },
+    {
+      "bbox": [
+        125.99725,
+        331.24052,
+        486.09536,
+        341.80052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99725,
+            331.24052,
+            486.09536,
+            341.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "determinedfromFigure6.2.5basedonbuildingenclosureclassifications"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "determined from Figure 6.2.5 based on building enclosure classifications"
+    },
+    {
+      "bbox": [
+        125.9973,
+        345.16052,
+        246.23758,
+        355.72052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9973,
+            345.16052,
+            246.23758,
+            355.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "determinedfromSec2.4.9."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "determined from Sec 2.4.9."
+    },
+    {
+      "bbox": [
+        125.9973,
+        365.20048,
+        486.08968,
+        375.76052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9973,
+            365.20052,
+            357.59345,
+            375.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "ReductionFactorforLargeVolumeBuildings,@"
+        },
+        {
+          "bbox": [
+            355.05436,
+            365.20048,
+            361.44091,
+            375.76041
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993,
+          "text": ":"
+        },
+        {
+          "bbox": [
+            357.35987,
+            365.64452,
+            360.00839,
+            373.20452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            369.59775,
+            365.20052,
+            486.08968,
+            375.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Forapartiallyenclosed"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 61,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "Reduction Factor for Large Volume Buildings, @:(cid:11) For a partially enclosed"
+    },
+    {
+      "bbox": [
+        125.99797,
+        379.24052,
+        486.11537,
+        389.80052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99797,
+            379.24052,
+            486.11537,
+            389.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "buildingcontainingasingle,unpartitionedlargevolume,theinternalpressure"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "building containing a single, unpartitioned large volume, the internal pressure"
+    },
+    {
+      "bbox": [
+        125.99797,
+        393.16052,
+        449.06182,
+        403.72052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99797,
+            393.16052,
+            190.01281,
+            403.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "coefficient,,(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)"
+        },
+        {
+          "bbox": [
+            189.48013,
+            393.60452,
+            196.92875,
+            401.16452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "!(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            199.67782,
+            393.16052,
+            443.15721,
+            403.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "shallbemultipliedbythefollowingreductionfactor,@"
+        },
+        {
+          "bbox": [
+            442.91968,
+            393.60452,
+            445.5682,
+            401.16452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            446.27928,
+            393.16052,
+            449.06182,
+            403.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ":"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 17,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 70,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "coefficient, ,(cid:30)!(cid:11) shall be multiplied by the following reduction factor, @(cid:11):"
+    },
+    {
+      "bbox": [
+        311.9999,
+        411.24452,
+        316.36882,
+        418.80452
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            311.9999,
+            411.24452,
+            316.36882,
+            418.80452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "1"
+    },
+    {
+      "bbox": [
+        155.99687,
+        419.20052,
+        450.05993,
+        429.88052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            155.99687,
+            419.20052,
+            162.71081,
+            429.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "@"
+        },
+        {
+          "bbox": [
+            162.47953,
+            419.64452,
+            165.12805,
+            427.20452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            168.71965,
+            419.20052,
+            235.17817,
+            429.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "51.0or,@"
+        },
+        {
+          "bbox": [
+            234.95955,
+            419.64452,
+            237.60807,
+            427.20452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            241.19967,
+            419.20052,
+            290.71657,
+            429.88052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "50.5Æ1+"
+        },
+        {
+          "bbox": [
+            318.4799,
+            420.1922,
+            325.04474,
+            428.2322
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.0,
+          "text": "ÙÚ"
+        },
+        {
+          "bbox": [
+            335.3999,
+            419.20052,
+            450.05993,
+            429.88052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Ê≤1.0(6.2.18)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.0
+        },
+        {
+          "characters": 16,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 29,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "@(cid:11) 51.0 or, @(cid:11) 50.5Æ1+ ÙÚ Ê≤1.0 (6.2.18)"
+    },
+    {
+      "bbox": [
+        293.03999,
+        426.24452,
+        335.22289,
+        436.3922
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            293.03999,
+            426.24452,
+            308.49599,
+            434.40452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "Ç1³"
+        },
+        {
+          "bbox": [
+            308.51986,
+            429.1922,
+            335.22289,
+            436.3922
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.0,
+          "text": "ÃÛÏÍÜÝÞ"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.0
+        },
+        {
+          "characters": 3,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "Ç1³ÃÛÏÍÜÝÞ"
+    },
+    {
+      "bbox": [
+        125.99752,
+        445.24052,
+        485.04926,
+        455.80052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99752,
+            445.24052,
+            171.78402,
+            455.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Where,(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            171.84025,
+            445.68452,
+            181.26046,
+            453.24452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)"
+        },
+        {
+          "bbox": [
+            183.95829,
+            445.24052,
+            485.04926,
+            455.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5totalareaofopeningsinthebuildingenvelope(wallsandroof,in"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 70,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "Where, (cid:1)(cid:2)(cid:7) 5 total area of openings in the building envelope (walls and roof, in"
+    },
+    {
+      "bbox": [
+        134.76084,
+        454.58132,
+        138.60935,
+        461.54132
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            134.76084,
+            454.58132,
+            138.60935,
+            461.54132
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        126.00052,
+        459.16052,
+        142.9746,
+        469.72052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00052,
+            459.16052,
+            142.9746,
+            469.72052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "m)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "m )"
+    },
+    {
+      "bbox": [
+        345.47971,
+        474.62132,
+        349.32823,
+        481.58132
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            345.47971,
+            474.62132,
+            349.32823,
+            481.58132
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96,
+          "text": "3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "3"
+    },
+    {
+      "bbox": [
+        166.56031,
+        479.20052,
+        345.49517,
+        489.76052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            166.56031,
+            479.20052,
+            173.14777,
+            489.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)(cid:21)"
+        },
+        {
+          "bbox": [
+            171.72048,
+            479.64452,
+            174.369,
+            487.20452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            175.08009,
+            479.20052,
+            345.49517,
+            489.76052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5unpartitionedinternalvolume,inm"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 40,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "(cid:21)(cid:11)5 unpartitioned internal volume, in m"
+    },
+    {
+      "bbox": [
+        125.99752,
+        499.24042,
+        301.53452,
+        509.80052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99752,
+            499.24042,
+            301.53452,
+            509.80052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.4.10.2Externalpressurecoefficients"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "2.4.10.2 External pressure coefficients"
+    },
+    {
+      "bbox": [
+        125.99802,
+        520.00042,
+        486.09798,
+        530.56042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99802,
+            520.00042,
+            486.09798,
+            530.56042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "MainWind-ForceResistingSystems:ExternalpressurecoefficientsforMWFRSs"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "Main Wind-Force Resisting Systems: External pressure coefficients for MWFRSs"
+    },
+    {
+      "bbox": [
+        125.99802,
+        535.00042,
+        486.10842,
+        545.56042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99802,
+            535.00042,
+            132.29036,
+            545.56042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)"
+        },
+        {
+          "bbox": [
+            131.76005,
+            535.44442,
+            136.50626,
+            543.00442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "!"
+        },
+        {
+          "bbox": [
+            140.15797,
+            535.00042,
+            486.10842,
+            545.56042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "aregiveninFigures6.2.6to6.2.8.Combinedgusteffectfactorandexternal"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 73,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "(cid:30)! are given in Figures 6.2.6 to 6.2.8. Combined gust effect factor and external"
+    },
+    {
+      "bbox": [
+        126.00002,
+        550.00042,
+        486.1068,
+        560.56042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00002,
+            550.00042,
+            237.29257,
+            560.56042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "pressurecoefficients,,(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)"
+        },
+        {
+          "bbox": [
+            236.75984,
+            550.44442,
+            246.08733,
+            558.00442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "!(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)"
+        },
+        {
+          "bbox": [
+            249.11812,
+            550.00042,
+            486.1068,
+            560.56042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "aregiveninFigure6.2.10forlow-risebuildings.The"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 76,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "pressure coefficients, ,(cid:30)!(cid:25) are given in Figure 6.2.10 for low-rise buildings. The"
+    },
+    {
+      "bbox": [
+        125.99869,
+        565.00042,
+        486.10995,
+        575.56042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99869,
+            565.00042,
+            486.10995,
+            575.56042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "pressurecoefficientvaluesandgusteffectfactorinFigure6.2.10shallnotbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "pressure coefficient values and gust effect factor in Figure 6.2.10 shall not be"
+    },
+    {
+      "bbox": [
+        125.99825,
+        580.00042,
+        172.79935,
+        590.56042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99825,
+            580.00042,
+            172.79935,
+            590.56042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "separated."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "separated."
+    },
+    {
+      "bbox": [
+        125.99825,
+        601.00042,
+        486.1084,
+        611.68042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99825,
+            601.00042,
+            486.1084,
+            611.68042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "ComponentsandCladding:Combinedgusteffectfactorandexternalpressure"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "Components and Cladding: Combined gust effect factor and external pressure"
+    },
+    {
+      "bbox": [
+        125.9997,
+        616.00042,
+        486.07644,
+        626.56042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9997,
+            616.00042,
+            336.17775,
+            626.56042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "coefficientsforcomponentsandcladding,(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)(cid:30)"
+        },
+        {
+          "bbox": [
+            335.63963,
+            616.44442,
+            340.38584,
+            624.00442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "!"
+        },
+        {
+          "bbox": [
+            345.35763,
+            616.00042,
+            486.07644,
+            626.56042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "aregiveninFigures6.2.11to"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 70,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "coefficients for components and cladding ,(cid:30)! are given in Figures 6.2.11 to"
+    },
+    {
+      "bbox": [
+        125.99771,
+        631.00042,
+        486.10669,
+        641.56042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99771,
+            631.00042,
+            486.10669,
+            641.56042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "6.2.17.Thepressurecoefficientvaluesandgust-effectfactorshallnotbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "6.2.17. The pressure coefficient values and gust-effect factor shall not be"
+    },
+    {
+      "bbox": [
+        125.9978,
+        646.00042,
+        172.7989,
+        656.56042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9978,
+            646.00042,
+            172.7989,
+            656.56042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "separated."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "separated."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 39,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 89,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3137       2.4.9.5 Velocity pressure Velocity pressure, X/ evaluated at height z shall be calculated by the following equation: X/50.0006130/0/\"0(cid:31)(cid:21)(cid:15). ;   (kN/m2), V in m/s    (6.2.17) Where 0(cid:31) is the wind directionality factor, 0/ is the velocity pressure exposure coefficient defined in Sec 2.4.6.6, 0/\" is the topographic factor defined in Sec 2.4.7.2, and X/ is the velocity pressure calculated using Eq. 6.2.17 at mean roof height ℎ. The numerical coefficient 0.000613 shall be used except where sufficient climatic data are available to justify the selection of a different value of this factor for a design application.  2.4.10 Pressure And Force Coefficients 2.4.10.1 Internal pressure coefficients Internal Pressure Coefficient. Internal pressure coefficients, ,(cid:30)!(cid:11) shall be determined from Figure 6.2.5 based on building enclosure classifications determined from Sec 2.4.9. Reduction Factor for Large Volume Buildings, @(cid:11): For a partially enclosed building containing a single, unpartitioned large volume, the internal pressure coefficient, ,(cid:30)!(cid:11) shall be multiplied by the following reduction factor, @(cid:11): @(cid:11)51.0     or,     @(cid:11)50.5Æ1+1Ç1³ÙÚÃÛÏÍÜÝÞÊ≤1.0 (6.2.18) Where,   (cid:1)(cid:2)(cid:7) 5 total area of openings in the building envelope (walls and roof, in m2) (cid:21)(cid:11)5 unpartitioned internal volume, in m3 2.4.10.2 External pressure coefficients Main Wind-Force Resisting Systems: External pressure coefficients for MWFRSs (cid:30)! are given in Figures 6.2.6 to 6.2.8. Combined gust effect factor and external pressure coefficients, ,(cid:30)!(cid:25) are given in Figure 6.2.10 for low-rise buildings. The pressure coefficient values and gust effect factor in Figure 6.2.10 shall not be separated. Components and Cladding: Combined gust effect factor and external pressure coefficients for components and cladding ,(cid:30)! are given in Figures 6.2.11 to 6.2.17. The pressure coefficient values and gust-effect factor shall not be separated. BNBC 2020Part VIChapter 2",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3137\n2.4.9.5 Velocity pressure\nVelocity pressure, X/ evaluated at heightz shall be calculated by the following\nequation:\n(cid:15) 2\nX/ 50.0006130/0/\"0(cid:31)(cid:21) . ; (kN/m )V, in m/s (6.2.17)\nWhere 0(cid:31) is the wind directionality factor, 0/ is the velocity pressure exposure\ncoefficient defined in Sec 2.4.6.6, 0/\" is the topographic factor defined in Sec\n2.4.7.2, and X/ is the velocity pressure calculated using Eq. 6.2.17 at mean roof\nheight ℎ. The numerical coefficient 0.000613 shall be used except where\nsufficient climatic data are available to justify the selection of a different value of\nthis factor for a design application.\n2.4.10 Pressure And Force Coefficients\n2.4.10.1 Internal pressure coefficients\nInternal Pressure Coefficient. Internal pressure coefficients, ,(cid:30)!(cid:11) shall be\ndetermined from Figure 6.2.5 based on building enclosure classifications\ndetermined from Sec 2.4.9.\nReduction Factor for Large Volume Buildings, @:(cid:11) For a partially enclosed\nbuilding containing a single, unpartitioned large volume, the internal pressure\ncoefficient, ,(cid:30)!(cid:11) shall be multiplied by the following reduction factor, @(cid:11):\n1\n@(cid:11) 51.0 or, @(cid:11) 50.5Æ1+ ÙÚ Ê≤1.0 (6.2.18)\nÇ1³ÃÛÏÍÜÝÞ\nWhere, (cid:1)(cid:2)(cid:7) 5 total area of openings in the building envelope (walls and roof, in\n2\nm )\n3\n(cid:21)(cid:11)5 unpartitioned internal volume, in m\n2.4.10.2 External pressure coefficients\nMain Wind-Force Resisting Systems: External pressure coefficients for MWFRSs\n(cid:30)! are given in Figures 6.2.6 to 6.2.8. Combined gust effect factor and external\npressure coefficients, ,(cid:30)!(cid:25) are given in Figure 6.2.10 for low-rise buildings. The\npressure coefficient values and gust effect factor in Figure 6.2.10 shall not be\nseparated.\nComponents and Cladding: Combined gust effect factor and external pressure\ncoefficients for components and cladding ,(cid:30)! are given in Figures 6.2.11 to\n6.2.17. The pressure coefficient values and gust-effect factor shall not be\nseparated.\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

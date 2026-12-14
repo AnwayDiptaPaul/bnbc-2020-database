@@ -1,0 +1,31 @@
+---
+clause: "10.20.15.7"
+title: "Beam-to-column connections"
+part: 6
+chapter: "10"
+chapter_title: "Steel Structures"
+record_id: "bnbc:2020:p06:chapter:10:clause:10.20.15.7"
+official_reference_id: "bnbc:2020:p06:chapter:10:clause:10.20.15.7"
+source_numbering_ambiguity: false
+source_pdf: "Sources/BNBC_2020_Part-VI.pdf"
+source_pdf_sha256: "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416"
+pdf_page_start: 1002
+pdf_page_end: 1003
+printed_page_start: null
+extraction_status: "machine_extracted"
+review_status: "unreviewed"
+availability: "available_as_unreviewed_locator"
+related_tables: []
+related_diagrams: []
+related_flowcharts: []
+validation_warnings: ["candidate_segmentation_not_reviewed", "assets_not_reconstructed", "equations_not_verified"]
+---
+
+10.20.15.7 Beam-to-column connections
+If the EBF system factors in the Code require moment resisting connections away from the
+link, then the beam-to-column connections away from the link shall meet the requirements
+for beam-to-column connections for OMF specified in Sections 10.20.11.2 and
+10.20.11.5.
+If EBF system factors in the Code do not require moment resisting connections away from
+the link, then the beam-to-column connections away from the link are permitted to be
+designed as pinned in the plane of the web.

@@ -1,0 +1,42 @@
+{
+  "label": "Table 6.2.24",
+  "pdf_page": 192,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/04/p0192.webp",
+  "columns": [
+    "effective isolation-system damping βD or βM (percent)",
+    "BD or BM"
+  ],
+  "rows": [
+    [
+      "≤2",
+      0.8
+    ],
+    [
+      5,
+      1.0
+    ],
+    [
+      10,
+      1.2
+    ],
+    [
+      20,
+      1.5
+    ],
+    [
+      30,
+      1.7
+    ],
+    [
+      40,
+      1.9
+    ],
+    [
+      "≥50",
+      2.0
+    ]
+  ],
+  "notes": "Use effective damping of the isolation system and linearly interpolate between listed damping levels.",
+  "verification": "Read each of the seven rendered damping/coefficient pairs, endpoint inequalities, percent heading and both notes."
+}

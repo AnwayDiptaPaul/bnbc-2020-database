@@ -1,0 +1,1 @@
+- [Scope](../../../records/7d/7d1cf856693eb2679c7359003f4c654c1280d14034ec94e249a9ff616924e6ea.json) · PDF 1343

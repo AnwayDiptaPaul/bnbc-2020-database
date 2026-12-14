@@ -1,0 +1,36 @@
+- [1.6.1 · Restricted Sign Zone](../records/02/02b966efe697b03c6286b55fc44c227ef4be707e7c6c1fa99ed64ea64741d5fb.json) · PDF 12
+- [1.6.1.1 · The Authority may, in the interest of aesthetics, moral values or public welfare](../records/70/709580ed54cf10ca4821a909d6f6916778958ee7417b3fd6c8b23c7b2c7b5f7c.json) · PDF 12
+- [1.6.1.2 · The erection or display of signs within the restricted sign zone shall be prohib](../records/22/22eddb6f5961d10fbbaef02f62d6280b8c12e88b12c7f6ea076e319a90d714ac.json) · PDF 13
+- [1.6.1.3 · The wording on any sign in the restricted sign zone shall be limited to messages](../records/67/67a6374f6d97af1e80b795beb46e72896c3511ceeffd4347f97f4244b989b961.json) · PDF 13
+- [1.6.1.4 · The restriction on signs in a restricted sign zone shall apply within a distance](../records/77/77616a62a78a61fe6ed94f4ce610d8dca275f7cb8e95c5be5d9dd8c46890e318.json) · PDF 13
+- [1.6.2 · Prohibition of Advertisement](../records/50/50ab36f5d7010ee61e2b7a576397145865b4f8475eabf099abe10b941c698501.json) · PDF 13
+- [1.6.2(a) · Prohibition of Advertisement (a) · (a) the site is unsuitable for display of adv](../records/6a/6a3336e68efbc6697fe22bfa9b6f5a7a2dd3dcad3ac0c2dc122500be6b80a91d.json) · PDF 13
+- [1.6.2(b) · Prohibition of Advertisement (b) · (b) the display of an advertising sign is lik](../records/46/46cae94a9d2670ac7367218fd31314710e6a553b95f517778fca9ed587d20ee5.json) · PDF 13
+- [1.6.3 · Signs on Highways and Roads](../records/a2/a217f6349973e73642e2356a5d3ed273c5b4947e6fd1e3dc6b83e06a08dc1b4f.json) · PDF 13
+- [1.6.3(a) · Signs on Highways and Roads (a) · (a) No sign shall obscure or otherwise hinder ](../records/50/503c467742d4ce6fbc3d9d2977439ffcd11d58501270111bcbca4fcd9bfb343c.json) · PDF 13
+- [1.6.3(b) · Signs on Highways and Roads (b) · (b) Signs on the sides of over-bridges or flyo](../records/03/031b98f07dba7be50d6d78754658ca20e9a0d76693c7dc9f7b36aa9eb7c4b942.json) · PDF 13
+- [1.6.3(c) · Signs on Highways and Roads (c) · (c) No sign shall be erected within the right ](../records/60/60d28c7c030323db5b500523ff869eb890fbf9719fc2e5c78de19ba3331ba891.json) · PDF 13
+- [1.6.3(d) · Signs on Highways and Roads (d) · (d) No sign shall be erected in such manner or](../records/84/84ac72fbef1c7e26d536a67c7c5bdc28b037be221fd08ad53be9a1f6d3d7c734.json) · PDF 13
+- [1.6.3(e) · Signs on Highways and Roads (e) · (e) No sign shall be erected within 100 m of a](../records/01/01e314723bb4b763ec40ead4f853e068a3a14b54a5ba83dcd7e4c1620e3be4db.json) · PDF 13
+- [1.6.3(f) · Signs on Highways and Roads (f) · (f) No sign shall be erected in such a way as ](../records/f2/f2bbf5747e23dcef58930df5523e5d590de0deb3bada617845289fb011707664.json) · PDF 13
+- [1.6.4 · Illuminated Displays](../records/5c/5ca1e9b74cd2ff815f9da9a448e7d9b60944213159dd4cbb6336ae6de7413e2c.json) · PDF 14
+- [1.6.4(a) · Illuminated Displays (a) · (a) Illuminated or electric advertisements of such br](../records/12/12d0e8ef764d6ec27a2684035d9d3af81c3efcee32ff0c0b82817da34c30cd7f.json) · PDF 14
+- [1.6.4(b) · Illuminated Displays (b) · (b) Advertisements containing flashing or intermitten](../records/43/43d6a9be0f706b6e0ec8078641006efeef9b1c1944a07a9bdd13263ab8aebd68.json) · PDF 14
+- [1.6.4(c) · Illuminated Displays (c) · (c) Advertisements containing lights of such colour, ](../records/aa/aa871bc9ac69fb6544a8b491ff33c3d5ea5972218cb2f9510ef6a7932788b8d1.json) · PDF 14
+- [1.7 · Maintenance and Inspections](../records/14/1495e75f278ee63d29d83f79a330a2f779fa85e0747d1e15a8349930d33d9893.json) · PDF 14
+- [1.7.1 · Maintenance](../records/28/281be6ed6159b8a94974ef1e03debff353086c833aff546f88224efa26af4df7.json) · PDF 14
+- [1.7.2 · Inspection](../records/cb/cbd09f3d807c8f1fbb85f5f6174ea77b7804d880b91d9d1bdbf8b20dff2dee17.json) · PDF 14
+- [1.8 · Location Restrictions](../records/9b/9b663d40c8974b1b76e63a4eeb80c51fa02dd3bfee95c2d9e628e157634362a0.json) · PDF 14
+- [1.8.1 · An outdoor display sign shall not be erected, constructed or maintained so as to](../records/de/de8953a2bb1e97dd81a1fb3a773d68ce2fe7f6eaa565b3e7deb3ff61ce3ddffd.json) · PDF 14
+- [1.8.2 · A sign shall not be attached in any form, shape or manner to a fire escape, nor ](../records/40/40df9594a2bba1944cf395c37fb18bd6b224e27ac244e287385494b3852ad65e.json) · PDF 14
+- [1.9 · Projection Over Public Property](../records/97/9714b5bb257b5660b2fe1d48362e61580fc3ec26f57de65c24e0277be62c58fb.json) · PDF 14
+- [1.9.1 · No part of a sign or sign structure shall project into a private property not ow](../records/28/2804103cdc9fbda3dc4338f24422afa6059ecbe0c75a8312aa6957ffd4607ac0.json) · PDF 14
+- [1.9.2 · Signs and sign structures shall project neither into public property nor into ro](../records/14/1475b4b33c1f40e38b00f33fc5dbf2ec6e092d21dcfee0772f6a99e97d9382be.json) · PDF 15
+- [1.9.3 · No sign or part thereof shall project into public passages. Projection of signs ](../records/a3/a3ceddfc6c59e191be458b9719e25e96e367df10c48dc54dcd3fdccaad2dbe79.json) · PDF 15
+- [1.10 · CLEARANCE FROM POWER LINES](../records/40/406b713026fe6b7dfcb4426b43edafb77ce313a932965e767f8d524c545d75af.json) · PDF 15
+- [1.11 · Related Appendix](../records/6d/6d60908422ca9f61464397442ba1579429160ce04c53c6fa6643c3fa68db84cf.json) · PDF 15
+- [2.1 · Design](../records/c4/c401e594b9cf3368a7d2bc37923291874e58e74e92cc6427535e0a6c740a6451.json) · PDF 16
+- [2.1.1 · Loads](../records/ec/ecc1e3048803be0977224bca3285f951971d14a5e529fe803b99b87b62bee0fa.json) · PDF 16
+- [2.1.2 · Use of Materials](../records/70/7057c4655bdf54f77f8b3f53eced93c7fdf796b363498cf476f1ea8067be021f.json) · PDF 16
+- [2.1.2 · Design Consideration](../records/cd/cdbad73e633029058a6bd6864cdde36b38a2130d5144a23952d27b18a18e2fa5.json) · PDF 16
+- [2.2 · Construction](../records/ff/ff79e7e6d638bafe9f903e39cb1568bb72b0026c6a1dd2b786d8c19c929b3a3f.json) · PDF 16

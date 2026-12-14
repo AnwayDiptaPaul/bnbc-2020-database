@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    179.3999,
+    577.0615,
+    432.72152,
+    587.0215
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 2,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 5,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.11.8:at:pdf-1054-line-0005-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.11.8",
+  "official_reference_id": "bnbc:2020:p06:figure:6.11.8",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1054,
+  "raw_line_sha256": "9b85d76225d31e41f26e7c302476aa5fbcb1f5c9b8bf89727dc5de0a77977159",
+  "raw_page": "raw/part-06/page-1054.json",
+  "raw_page_sha256": "a3d082b51f1c0565acd7227bbf65f7325b50d69e567e5de95f77d3dcd8f82f1f",
+  "raw_text": "Figure 6.11.8 Stress Distribution In A Split Ring Connector",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1054-l0005-e0db067988c0.png",
+    "pdf_page": 1054,
+    "pixel_bbox": [
+      394,
+      393,
+      1454,
+      1762
+    ],
+    "pixels": [
+      1060,
+      1369
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "7ffb8aa219edd34effdfc54cef0b6c1801c903cd8629265893df86b0fb853900",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    131.64,
+    131.04,
+    484.44,
+    587.0215
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:11:clause:11.9.3.1"
+  ],
+  "text_offset": 0
+}

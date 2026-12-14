@@ -1,0 +1,1 @@
+- [WSD · Working Stress Design](../../../records/ce/ce65321ba8786848f24e071a069063576a9b0611d910e4b29ddccb97e80fe38c.json) · PDF 14

@@ -1,0 +1,1536 @@
+{
+  "clean_text": "3226 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n2.5.13.1 Horizontal earthquake loadingE, h\nThe horizontal seismic load effect,E h, shall be taken as the horizontal load\neffects of seismic base shearV (Sec 2.5.7 or 2.5.9) or component forcesF c (Sec\n2.5.15).\nThe directions of application of horizontal seismic forces for design shall be\nthose which will produce the most critical load effects. Earthquake forces act in\nboth principal directions of the building simultaneously. In order to account for\nthat,\n(a) For structures of Seismic Design Category B, the design horizontal\nseismic forces are permitted to be applied independently in each of\ntwo orthogonal directions and orthogonal interaction effects are\npermitted to be neglected\n(b) Structures of Seismic Design Category C and D shall, as a minimum,\nconform to the requirements of (a) for Seismic Design Category B and\nin addition the requirements of this Section. The structure of Seismic\nDesign Category C with plan irregularity type V and Seismic Design\nCategory D shall be designed for 100% of the horizontal seismic\nforces in one principal direction combined with 30% of the\nhorizontal seismic forces in the orthogonal direction. Possible\ncombinations are:\n \n“ 100% in x-direction 30% in y-direction” or\n \n“ 30% in x-direction 100% in y-direction”\nThe combination which produces most unfavourable effect for the\nparticular action effect shall be considered. This approach may be\napplied to equivalent static analysis, response spectrum analysis and\nlinear time history analysis procedure.\n(c) Where three-dimensional analysis of a spatial structure model is\nperformed as in 3D time history analysis, simultaneous application of\naccelerations in two directions shall be considered where the ground\nmotions shall satisfy the conditions stated in Sections 2.5.10.2 or\n2.5.11.2.\n2.5.13.2 Vertical earthquake loadingE, v\nThe maximum vertical ground acceleration shall be taken as 50 percent of the\nexpected horizontal peak ground acceleration (PGA). The vertical seismic load\neffect %¼ may be determined as:\n%¼ 50.50(L3)# (6.2.56)\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25667,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25667,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "3226evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "3226 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        111.38132,
+        318.07532,
+        123.04051
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            112.48032,
+            305.08621,
+            123.04032
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.5.13.1Horizontalearthquakeloading"
+        },
+        {
+          "bbox": [
+            303.81436,
+            112.48058,
+            313.4788,
+            123.04051
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993,
+          "text": "E"
+        },
+        {
+          "bbox": [
+            305.0395,
+            112.48032,
+            307.20019,
+            123.04032
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ","
+        },
+        {
+          "bbox": [
+            311.86586,
+            111.38132,
+            318.07532,
+            118.34115
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.95983,
+          "text": "h"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.95983
+        },
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 36,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "2.5.13.1 Horizontal earthquake loadingE, h"
+    },
+    {
+      "bbox": [
+        125.99814,
+        130.34132,
+        486.09435,
+        142.00062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99814,
+            131.44062,
+            288.60163,
+            142.00062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Thehorizontalseismicloadeffect,"
+        },
+        {
+          "bbox": [
+            287.61436,
+            131.44058,
+            297.2788,
+            142.00051
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993,
+          "text": "E"
+        },
+        {
+          "bbox": [
+            295.66586,
+            130.34132,
+            301.87532,
+            137.30115
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.95983,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            303.2399,
+            131.44062,
+            486.09435,
+            142.00062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ",shallbetakenasthehorizontalload"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.95983
+        },
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 63,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "The horizontal seismic load effect,E h, shall be taken as the horizontal load"
+    },
+    {
+      "bbox": [
+        125.9983,
+        143.42132,
+        486.08587,
+        155.08062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9983,
+            144.52062,
+            255.40295,
+            155.08062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "effectsofseismicbaseshear"
+        },
+        {
+          "bbox": [
+            252.81436,
+            144.52058,
+            262.78446,
+            155.08051
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993,
+          "text": "V"
+        },
+        {
+          "bbox": [
+            267.95767,
+            144.52062,
+            451.89426,
+            155.08062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(Sec2.5.7or2.5.9)orcomponentforces"
+        },
+        {
+          "bbox": [
+            449.37426,
+            144.52058,
+            458.63819,
+            155.08051
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993,
+          "text": "F"
+        },
+        {
+          "bbox": [
+            456.94576,
+            143.42132,
+            462.38423,
+            150.38115
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.95983,
+          "text": "c"
+        },
+        {
+          "bbox": [
+            466.79759,
+            144.52062,
+            486.08587,
+            155.08062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(Sec"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.95983
+        },
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 63,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "effects of seismic base shearV (Sec 2.5.7 or 2.5.9) or component forcesF c (Sec"
+    },
+    {
+      "bbox": [
+        125.99685,
+        157.48062,
+        160.19853,
+        168.04062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99685,
+            157.48062,
+            160.19853,
+            168.04062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.5.15)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "2.5.15)."
+    },
+    {
+      "bbox": [
+        125.99685,
+        176.44062,
+        486.10413,
+        187.00062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99685,
+            176.44062,
+            486.10413,
+            187.00062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Thedirectionsofapplicationofhorizontalseismicforcesfordesignshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "The directions of application of horizontal seismic forces for design shall be"
+    },
+    {
+      "bbox": [
+        125.99685,
+        189.52062,
+        486.12326,
+        200.08062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99685,
+            189.52062,
+            486.12326,
+            200.08062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "thosewhichwillproducethemostcriticalloadeffects.Earthquakeforcesactin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "those which will produce the most critical load effects. Earthquake forces act in"
+    },
+    {
+      "bbox": [
+        125.99685,
+        202.48062,
+        486.16918,
+        213.04062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99685,
+            202.48062,
+            486.16918,
+            213.04062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "bothprincipaldirectionsofthebuildingsimultaneously.Inordertoaccountfor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "both principal directions of the building simultaneously. In order to account for"
+    },
+    {
+      "bbox": [
+        125.99685,
+        215.44062,
+        146.2777,
+        226.00062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99685,
+            215.44062,
+            146.2777,
+            226.00062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "that,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "that,"
+    },
+    {
+      "bbox": [
+        149.99716,
+        234.52062,
+        486.09679,
+        245.08062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.99716,
+            234.52062,
+            486.09679,
+            245.08062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(a)ForstructuresofSeismicDesignCategoryB,thedesignhorizontal"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "(a) For structures of Seismic Design Category B, the design horizontal"
+    },
+    {
+      "bbox": [
+        173.99747,
+        247.48062,
+        486.07719,
+        258.04062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99747,
+            247.48062,
+            486.07719,
+            258.04062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "seismicforcesarepermittedtobeappliedindependentlyineachof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "seismic forces are permitted to be applied independently in each of"
+    },
+    {
+      "bbox": [
+        173.99747,
+        260.44062,
+        486.10584,
+        271.00062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99747,
+            260.44062,
+            486.10584,
+            271.00062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "twoorthogonaldirectionsandorthogonalinteractioneffectsare"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "two orthogonal directions and orthogonal interaction effects are"
+    },
+    {
+      "bbox": [
+        173.99747,
+        273.52062,
+        289.2893,
+        284.08062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99747,
+            273.52062,
+            289.2893,
+            284.08062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "permittedtobeneglected"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "permitted to be neglected"
+    },
+    {
+      "bbox": [
+        149.99716,
+        292.48062,
+        486.1235,
+        303.04062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.99716,
+            292.48062,
+            486.1235,
+            303.04062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(b)StructuresofSeismicDesignCategoryCandDshall,asaminimum,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "(b) Structures of Seismic Design Category C and D shall, as a minimum,"
+    },
+    {
+      "bbox": [
+        173.99747,
+        305.44062,
+        486.09072,
+        316.00062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99747,
+            305.44062,
+            486.09072,
+            316.00062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "conformtotherequirementsof(a)forSeismicDesignCategoryBand"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "conform to the requirements of (a) for Seismic Design Category B and"
+    },
+    {
+      "bbox": [
+        173.99747,
+        318.52062,
+        486.09161,
+        329.08062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99747,
+            318.52062,
+            486.09161,
+            329.08062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "inadditiontherequirementsofthisSection.ThestructureofSeismic"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "in addition the requirements of this Section. The structure of Seismic"
+    },
+    {
+      "bbox": [
+        173.99747,
+        331.48062,
+        486.12531,
+        342.04062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99747,
+            331.48062,
+            486.12531,
+            342.04062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "DesignCategoryCwithplanirregularitytypeVandSeismicDesign"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "Design Category C with plan irregularity type V and Seismic Design"
+    },
+    {
+      "bbox": [
+        173.99747,
+        344.44062,
+        486.08622,
+        355.00062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99747,
+            344.44062,
+            486.08622,
+            355.00062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "CategoryDshallbedesignedfor100%ofthehorizontalseismic"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "Category D shall be designed for 100% of the horizontal seismic"
+    },
+    {
+      "bbox": [
+        173.99747,
+        357.52062,
+        486.10494,
+        368.08062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99747,
+            357.52062,
+            486.10494,
+            368.08062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "forcesinoneprincipaldirectioncombinedwith30%ofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 49,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "forces in one principal direction combined with 30% of the"
+    },
+    {
+      "bbox": [
+        173.99747,
+        370.48062,
+        486.10845,
+        381.04062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99747,
+            370.48062,
+            486.10845,
+            381.04062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "horizontalseismicforcesintheorthogonaldirection.Possible"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "horizontal seismic forces in the orthogonal direction. Possible"
+    },
+    {
+      "bbox": [
+        173.99747,
+        383.44062,
+        254.78196,
+        394.00062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99747,
+            383.44062,
+            254.78196,
+            394.00062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "combinationsare:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "combinations are:"
+    },
+    {
+      "bbox": [
+        189.96009,
+        388.22289,
+        293.4041,
+        398.74189
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            189.96009,
+            388.22289,
+            293.4041,
+            398.74189
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.519,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "WTYBWF+Symbol",
+          "size": 10.519
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": " "
+    },
+    {
+      "bbox": [
+        185.99763,
+        402.52062,
+        393.52694,
+        413.08062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            185.99763,
+            402.52062,
+            393.52694,
+            413.08062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "“100%inx-direction30%iny-direction”or"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 37,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "“ 100% in x-direction 30% in y-direction” or"
+    },
+    {
+      "bbox": [
+        189.95909,
+        420.14279,
+        287.52379,
+        430.66189
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            189.95909,
+            420.14279,
+            287.52379,
+            430.66189
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.519,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "WTYBWF+Symbol",
+          "size": 10.519
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": " "
+    },
+    {
+      "bbox": [
+        185.99863,
+        434.44052,
+        381.23941,
+        445.00062
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            185.99863,
+            434.44052,
+            381.23941,
+            445.00062
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "“30%inx-direction100%iny-direction”"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 35,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "“ 30% in x-direction 100% in y-direction”"
+    },
+    {
+      "bbox": [
+        173.99897,
+        453.52042,
+        486.10809,
+        464.08052
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99897,
+            453.52042,
+            486.10809,
+            464.08052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Thecombinationwhichproducesmostunfavourableeffectforthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 55,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "The combination which produces most unfavourable effect for the"
+    },
+    {
+      "bbox": [
+        173.999,
+        466.48042,
+        486.10726,
+        477.04042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.999,
+            466.48042,
+            486.10726,
+            477.04042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "particularactioneffectshallbeconsidered.Thisapproachmaybe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "particular action effect shall be considered. This approach may be"
+    },
+    {
+      "bbox": [
+        173.999,
+        479.44042,
+        486.09592,
+        490.00042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.999,
+            479.44042,
+            486.09592,
+            490.00042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "appliedtoequivalentstaticanalysis,responsespectrumanalysisand"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "applied to equivalent static analysis, response spectrum analysis and"
+    },
+    {
+      "bbox": [
+        173.999,
+        492.52042,
+        346.92368,
+        503.08042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.999,
+            492.52042,
+            346.92368,
+            503.08042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "lineartimehistoryanalysisprocedure."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 35,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "linear time history analysis procedure."
+    },
+    {
+      "bbox": [
+        152.27645,
+        511.48042,
+        486.09726,
+        522.04042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            152.27645,
+            511.48042,
+            486.09726,
+            522.04042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "(c)Wherethree-dimensionalanalysisofaspatialstructuremodelis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "(c) Where three-dimensional analysis of a spatial structure model is"
+    },
+    {
+      "bbox": [
+        173.999,
+        524.44042,
+        486.07845,
+        535.00042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.999,
+            524.44042,
+            486.07845,
+            535.00042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "performedasin3Dtimehistoryanalysis,simultaneousapplicationof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "performed as in 3D time history analysis, simultaneous application of"
+    },
+    {
+      "bbox": [
+        173.999,
+        537.52042,
+        486.0963,
+        548.08042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.999,
+            537.52042,
+            486.0963,
+            548.08042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "accelerationsintwodirectionsshallbeconsideredwheretheground"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "accelerations in two directions shall be considered where the ground"
+    },
+    {
+      "bbox": [
+        173.999,
+        550.48042,
+        486.05528,
+        561.04042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.999,
+            550.48042,
+            486.05528,
+            561.04042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "motionsshallsatisfytheconditionsstatedinSections2.5.10.2or"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "motions shall satisfy the conditions stated in Sections 2.5.10.2 or"
+    },
+    {
+      "bbox": [
+        173.999,
+        563.44042,
+        211.80375,
+        574.00042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.999,
+            563.44042,
+            211.80375,
+            574.00042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.5.11.2."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "2.5.11.2."
+    },
+    {
+      "bbox": [
+        125.99838,
+        582.14112,
+        304.78191,
+        593.80042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99838,
+            583.24042,
+            292.12908,
+            593.80042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "2.5.13.2Verticalearthquakeloading"
+        },
+        {
+          "bbox": [
+            290.85436,
+            583.24038,
+            300.5188,
+            593.80031
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993,
+          "text": "E"
+        },
+        {
+          "bbox": [
+            292.08248,
+            583.24042,
+            294.24316,
+            593.80042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ","
+        },
+        {
+          "bbox": [
+            298.90586,
+            582.14112,
+            304.78191,
+            589.10095
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.95983,
+          "text": "v"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 6.95983
+        },
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 34,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "2.5.13.2 Vertical earthquake loadingE, v"
+    },
+    {
+      "bbox": [
+        125.99778,
+        603.16042,
+        486.10781,
+        613.72042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99778,
+            603.16042,
+            486.10781,
+            613.72042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "Themaximumverticalgroundaccelerationshallbetakenas50percentofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "The maximum vertical ground acceleration shall be taken as 50 percent of the"
+    },
+    {
+      "bbox": [
+        125.99778,
+        617.20042,
+        486.09247,
+        627.76042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99778,
+            617.20042,
+            486.09247,
+            627.76042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "expectedhorizontalpeakgroundacceleration(PGA).Theverticalseismicload"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "expected horizontal peak ground acceleration (PGA). The vertical seismic load"
+    },
+    {
+      "bbox": [
+        125.99778,
+        631.24042,
+        268.22174,
+        641.80042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99778,
+            631.24042,
+            159.70549,
+            641.80042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "effect%"
+        },
+        {
+          "bbox": [
+            159.11973,
+            631.68442,
+            163.38302,
+            639.24442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "¼"
+        },
+        {
+          "bbox": [
+            166.31713,
+            631.24042,
+            268.22174,
+            641.80042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "maybedeterminedas:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 25,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "effect %¼ may be determined as:"
+    },
+    {
+      "bbox": [
+        197.99972,
+        650.80042,
+        450.04928,
+        661.72042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99972,
+            651.16042,
+            204.58718,
+            661.72042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "%"
+        },
+        {
+          "bbox": [
+            203.9993,
+            651.60442,
+            208.26258,
+            659.16442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "¼"
+        },
+        {
+          "bbox": [
+            211.79945,
+            650.80042,
+            252.46995,
+            661.72042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "50.50(L"
+        },
+        {
+          "bbox": [
+            252.47901,
+            651.60442,
+            257.1724,
+            659.16442
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            257.75896,
+            650.80042,
+            450.04928,
+            661.72042
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": ")#(6.2.56)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 18,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "%¼ 50.50(L3)# (6.2.56)"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 40,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 178,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "3226 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   2.5.13.1 Horizontal earthquake loading, Eh  The horizontal seismic load effect, Eh, shall be taken as the horizontal load effects of seismic base shear V (Sec 2.5.7 or 2.5.9) or component forces Fc (Sec 2.5.15). The directions of application of horizontal seismic forces for design shall be those which will produce the most critical load effects. Earthquake forces act in both principal directions of the building simultaneously. In order to account for that,  (a) For structures of Seismic Design Category B, the design horizontal seismic forces are permitted to be applied independently in each of two orthogonal directions and orthogonal interaction effects are permitted to be neglected (b) Structures of Seismic Design Category C and D shall, as a minimum, conform to the requirements of (a) for Seismic Design Category B and in addition the requirements of this Section. The structure of Seismic Design Category C with plan irregularity type V and Seismic Design Category D shall be designed for 100% of the horizontal seismic forces in one principal direction combined with 30% of the horizontal seismic forces in the orthogonal direction. Possible combinations are:                                 “100% in x-direction 30% in y-direction” or                                        “30% in x-direction 100% in y-direction”  The combination which produces most unfavourable effect for the particular action effect shall be considered. This approach may be applied to equivalent static analysis, response spectrum analysis and linear time history analysis procedure.  (c)  Where three-dimensional analysis of a spatial structure model is performed as in 3D time history analysis, simultaneous application of accelerations in two directions shall be considered where the ground motions shall satisfy the conditions stated in Sections 2.5.10.2 or 2.5.11.2. 2.5.13.2 Vertical earthquake loading, Ev The maximum vertical ground acceleration shall be taken as 50 percent of the expected horizontal peak ground acceleration (PGA). The vertical seismic load effect %¼ may be determined as: %¼50.50(L3)# (6.2.56) BNBC 2020Part VIChapter 2",
+  "raw_text": "3226 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n2.5.13.1 Horizontal earthquake loadingE, h\nThe horizontal seismic load effect,E h, shall be taken as the horizontal load\neffects of seismic base shearV (Sec 2.5.7 or 2.5.9) or component forcesF c (Sec\n2.5.15).\nThe directions of application of horizontal seismic forces for design shall be\nthose which will produce the most critical load effects. Earthquake forces act in\nboth principal directions of the building simultaneously. In order to account for\nthat,\n(a) For structures of Seismic Design Category B, the design horizontal\nseismic forces are permitted to be applied independently in each of\ntwo orthogonal directions and orthogonal interaction effects are\npermitted to be neglected\n(b) Structures of Seismic Design Category C and D shall, as a minimum,\nconform to the requirements of (a) for Seismic Design Category B and\nin addition the requirements of this Section. The structure of Seismic\nDesign Category C with plan irregularity type V and Seismic Design\nCategory D shall be designed for 100% of the horizontal seismic\nforces in one principal direction combined with 30% of the\nhorizontal seismic forces in the orthogonal direction. Possible\ncombinations are:\n \n“ 100% in x-direction 30% in y-direction” or\n \n“ 30% in x-direction 100% in y-direction”\nThe combination which produces most unfavourable effect for the\nparticular action effect shall be considered. This approach may be\napplied to equivalent static analysis, response spectrum analysis and\nlinear time history analysis procedure.\n(c) Where three-dimensional analysis of a spatial structure model is\nperformed as in 3D time history analysis, simultaneous application of\naccelerations in two directions shall be considered where the ground\nmotions shall satisfy the conditions stated in Sections 2.5.10.2 or\n2.5.11.2.\n2.5.13.2 Vertical earthquake loadingE, v\nThe maximum vertical ground acceleration shall be taken as 50 percent of the\nexpected horizontal peak ground acceleration (PGA). The vertical seismic load\neffect %¼ may be determined as:\n%¼ 50.50(L3)# (6.2.56)\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

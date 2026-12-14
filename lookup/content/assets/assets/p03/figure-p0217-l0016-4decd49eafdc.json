@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    194.52046,
+    552.8216,
+    417.27498,
+    562.7816
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 16,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.38:at:pdf-0217-line-0016-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.38",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.38",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 217,
+  "raw_line_sha256": "32a40afcdc9d7faaf5e8db34aedf1f3270671a552cd91c138296c62b0b1f9bd0",
+  "raw_page": "raw/part-03/page-0217.json",
+  "raw_page_sha256": "c85bc4fe07de74e33598d2d749c5ead3fe5d1ddf00a794bc3beb029692bb67d4",
+  "raw_text": "Figure 3.D.38 Accessible parking stall and approach",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0217-l0016-4decd49eafdc.png",
+    "pdf_page": 217,
+    "pixel_bbox": [
+      488,
+      1015,
+      1345,
+      1689
+    ],
+    "pixels": [
+      857,
+      674
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "047a10bb13e8c26a68013ee19a3a60fdd2ac407d4c10044254bcc910c7297a09",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    162.96,
+    338.52,
+    448.2,
+    562.7816
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.25"
+  ],
+  "text_offset": 0
+}

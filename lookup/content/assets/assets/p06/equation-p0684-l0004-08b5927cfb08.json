@@ -1,0 +1,183 @@
+{
+  "bbox": [
+    197.99751,
+    143.87358,
+    462.05253,
+    154.43358
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 4,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.9.10:at:pdf-0684-line-0004",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.9.10",
+  "official_reference_id": "bnbc:2020:p06:equation:6.9.10",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 684,
+  "raw_line_sha256": "f7685a3059d698ccf7c854878cdb8735e0712e0ca03a89e375450b14197afdbc",
+  "raw_page": "raw/part-06/page-0684.json",
+  "raw_page_sha256": "cdfaad95dda495b534e5bb5c1d0b773b0f293e3832e2aa067ab9f58b38ae1b3f",
+  "raw_text": "-(cid:4) =0.00075-(cid:2)` (6.9.10)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        107.87328,
+        486.10053,
+        118.43328
+      ],
+      "line": 2,
+      "text": "(c) In negative moment areas at column supports, the minimum area of bonded"
+    },
+    {
+      "bbox": [
+        143.9999,
+        122.87358,
+        477.68262,
+        133.43394
+      ],
+      "line": 3,
+      "text": "reinforcementA s in the top of the slab in each direction shall be computed by"
+    },
+    {
+      "bbox": [
+        197.99751,
+        143.87358,
+        462.05253,
+        154.43358
+      ],
+      "line": 4,
+      "text": "-(cid:4) =0.00075-(cid:2)` (6.9.10)"
+    },
+    {
+      "bbox": [
+        125.99857,
+        164.87358,
+        486.08165,
+        175.43358
+      ],
+      "line": 5,
+      "text": "Where, -(cid:2)` is the larger gross cross-sectional area of the slab-beam strips in two"
+    },
+    {
+      "bbox": [
+        125.99984,
+        179.87358,
+        451.56481,
+        190.43358
+      ],
+      "line": 6,
+      "text": "orthogonal equivalent frames intersecting at a column in a two-way slab."
+    },
+    {
+      "bbox": [
+        125.99939,
+        200.87358,
+        486.09884,
+        211.43358
+      ],
+      "line": 7,
+      "text": "9.9.4.4 Bonded reinforcement required by Eq. 6.9.10 shall be distributed"
+    },
+    {
+      "bbox": [
+        125.99939,
+        215.87358,
+        486.08926,
+        226.43358
+      ],
+      "line": 8,
+      "text": "between lines that are 1.5ℎ outside opposite faces of the column support. At"
+    },
+    {
+      "bbox": [
+        125.99939,
+        230.87358,
+        486.09591,
+        241.43358
+      ],
+      "line": 9,
+      "text": "least four bars or wires shall be provided in each direction. Spacing of bonded"
+    },
+    {
+      "bbox": [
+        125.99939,
+        245.87358,
+        306.12306,
+        256.43358
+      ],
+      "line": 10,
+      "text": "reinforcement shall not exceed 300 mm."
+    },
+    {
+      "bbox": [
+        125.99939,
+        266.87358,
+        486.0877,
+        277.43358
+      ],
+      "line": 11,
+      "text": "9.9.4.5 Minimum length of bonded reinforcement required by Sections 9.9.4.2"
+    },
+    {
+      "bbox": [
+        125.99939,
+        281.87358,
+        397.44781,
+        292.43358
+      ],
+      "line": 12,
+      "text": "and 9.9.4.3 shall be as required in Sec 9.9.4.5 (a), (b) and (c)."
+    },
+    {
+      "bbox": [
+        143.99912,
+        302.87358,
+        486.09327,
+        313.43358
+      ],
+      "line": 13,
+      "text": "(a) In positive moment areas, minimum length of bonded reinforcement"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0684-l0004-08b5927cfb08.png",
+    "pdf_page": 684,
+    "pixel_bbox": [
+      367,
+      359,
+      1506,
+      512
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "c585920c05caaf01a68b2bad2db5f94598d4b0272a45a5ffd692a9ab18164934",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    119.87358,
+    501.84,
+    170.43358
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:9:clause:9.9.4.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

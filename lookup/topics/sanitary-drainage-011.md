@@ -1,0 +1,42 @@
+# sanitary-drainage
+
+- [Special Fixtures and Equipment](../records/e4/e491bffca82f49475d338cd27f77ef12aae275bd39394bd5466edc55afb294a9.json) · `bnbc:2020:p08:chapter:6:clause:6.14.2`
+- [Sterilizer Vent Stack](../records/16/16d905a96e2f3e998dd1d46b2056c5bcf027ff0827ca2d87b8743c6e9c34b7c3.json) · `bnbc:2020:p08:chapter:6:clause:6.14.4`
+- [Such disposal method shall be designed by a licensed professional in accordance](../records/89/8997d580c458de8b92caff753162da8a20c4ac8df0b1adaadf9e7b6d42f2053a.json) · `bnbc:2020:p08:chapter:6:clause:6.9.12.2`
+- [Sullage water shall not be discharged into the septic tank.](../records/43/436c314bdd3e65a034fbafcf079093c1ec94fa104227f13047c07ef2a230d737.json) · `bnbc:2020:p08:chapter:6:clause:6.9.12.4`
+- [Terminology](../records/9f/9f84f0c65c03670d88913f0db94a7a1628aa3e7d6aa1ca9aca2c4f5695311ae1.json) · `bnbc:2020:p08:chapter:6:clause:6.3`
+- [Testing](../records/63/63d1c0982fb855677461fd4052832c7baa94fbb1d3002f3332b49933859ff261.json) · `bnbc:2020:p08:chapter:6:clause:6.15.2`
+- [The branch vent pipe on a soil pipe shall not be less than 32 mm in diameter.](../records/2b/2bd1d14ee188b04805f8bc50fd1c642ba3b21a3ee771ed9ba31ad40bde0d62ee.json) · `bnbc:2020:p08:chapter:6:clause:6.9.6.6`
+- [The branch vent shall be sized in accordance with Table 8.6.17.](../records/06/066c883c769d8662bf617531ae8bebc69a6e7cbf919ff03525e376184260d419.json) · `bnbc:2020:p08:chapter:6:clause:6.10.3.2`
+- [The building drain intended for carrying waste water and sewage from a](../records/7d/7d9f75acce3aea3abffe63e2f0e4340e5687e570e801535e48a0818f82d09ca0.json) · `bnbc:2020:p08:chapter:6:clause:6.9.6.16`
+- [The building drains and sewer shall be designed to discharge the peak](../records/d3/d3d9e89fa896e21f90d97dfe40a7ebadc424adde80c97987bb1a9eeb128dc215.json) · `bnbc:2020:p08:chapter:6:clause:6.10.2.1`
+- [The Capacity found in Sec. 6.9.12.3 is true for residential buildings. For other](../records/f4/f4cc3d45953af9b0f600d41411016dffe120ec9eeab4ce11accf38745e26b82d.json) · `bnbc:2020:p08:chapter:6:clause:6.9.13.4`
+- [The collection chamber shall be of suitable size and located at ground level.](../records/6a/6ad39610ee47430a1347071cf2bc157e7798c3e983b365b1044756dfe7fe386a.json) · `bnbc:2020:p08:chapter:6:clause:6.13.5`
+- [The depth of cover shall be in accordance with Sec 6.9.9.](../records/91/91e8073fc260afba218597088cb2033f79bc851c9fc9491f3bea399e69765492.json) · `bnbc:2020:p08:chapter:6:clause:6.11.4`
+- [The design and arrangement of the system shall be in accordance with](../records/2e/2e79be9c8f013e2cae317d22d59b7a951b87b62d61a99ab91e8f8c57e22b4e00.json) · `bnbc:2020:p08:chapter:6:clause:6.13.6`
+- [The design of such system shall be on the basis of location with respect to wells](../records/ce/ce61dcc97358d9cca206e37d2e9fcd520db9354e9a25a172162f58d08622b2cc.json) · `bnbc:2020:p08:chapter:6:clause:6.9.12.3`
+- [The desludgging frequency of a septic tank shall be at least 6 months interval](../records/00/00a0b65d064167edc5c54862820dbe69baf9536d7f37728775924320595c8717.json) · `bnbc:2020:p08:chapter:6:clause:6.9.12.12`
+- [The diameter of a branch vent pipe on a waste pipe shall not be less than](../records/d9/d9798b0ce16b0b41529d5f4497ef1c594265b48b26b5038900930e767d858a34.json) · `bnbc:2020:p08:chapter:6:clause:6.9.6.5`
+- [The diameter of a vent stack shall not be less than 50 mm.](../records/53/537a425ce99340a361ce696f49f9cb516191ea42a4cb7a5fb69ed0ca67c5feba.json) · `bnbc:2020:p08:chapter:6:clause:6.9.6.4`
+- [The diameter of the chute shall not be less than 300 mm. It shall be adequately](../records/8f/8ff66a1e1fd8f2fb62b2ca1aaee3a54e2bc72599e8673d780c7fd2dcc6fdd7e3.json) · `bnbc:2020:p08:chapter:6:clause:6.12.4`
+- [The disposal of wastes from industries, nuclear plants, slaughter houses, etc. are](../records/46/4610a684fe37ec8e5d8a2d0f9478f71081c82794bb3def537c61b8805acdb501.json) · `bnbc:2020:p08:chapter:6:clause:6.2.3`
+- [The drainage and sanitation system shall be maintained in a sanitary and safe](../records/c2/c2a01493b66e83affa537cdf1d5b3f2439e27f20cb091b15cc16cb377b26ec32.json) · `bnbc:2020:p08:chapter:6:clause:6.16.1`
+- [The excavation, where necessary, shall be made in accordance with Table](../records/f8/f8a6b4f0eea431742e35f960dddcb361d8eb5746e5c1c2209a993cd15f71f751.json) · `bnbc:2020:p08:chapter:6:clause:6.11.3`
+- [The flow into a septic tank may be calculated on the basis of plumbing fixtures](../records/3f/3f320c58cac2ae102c25aa3eece640ade8e93fe069de9ec587697f87b39f18fa.json) · `bnbc:2020:p08:chapter:6:clause:6.9.12.7`
+- [The following operations shall be carried out during periodical cleaning of a](../records/20/203e52fe99b8e018561e8e9515378a2cf4e9c683ff1bf1be99cbd0399f78632f.json) · `bnbc:2020:p08:chapter:6:clause:6.16.2`
+- [The hopper shall be self-cleaning and shall be fitted with self-closing shutter to](../records/24/24a7f5a55ff4c18eb41b2174d6c15dcd3d2576bac1d84f4d089a80af98a1787c.json) · `bnbc:2020:p08:chapter:6:clause:6.12.3`
+- [The joints and connection in drainage and venting system shall be gastight and](../records/ec/ece13e15469beefd68acf8844595d6b656f3e72b0b99abe02e03fdcf0fa893a0.json) · `bnbc:2020:p08:chapter:6:clause:6.11.6`
+- [The layout of drainage systems shall be simple. Change of direction and](../records/8b/8b22d1fe04a742b11ee072e1e56bc2fe3a95eba5f49b61902a211e92a00a9415.json) · `bnbc:2020:p08:chapter:6:clause:6.11.2`
+- [The liquid capacity (volume below inlet line) of seepage units (disposal field or](../records/84/847d0efcad1422efd2759ddeca741d19300c3027899821cd72c1b555fb5f9225.json) · `bnbc:2020:p08:chapter:6:clause:6.9.15.3`
+- [The liquid retention time of a septic tank shall be at least 1 day.](../records/20/207be494119474a92a5b0a35ccbc7c883bf88c16cc4d99546ada3ac36003f4f4.json) · `bnbc:2020:p08:chapter:6:clause:6.9.12.11`
+- [The maximum number of fixture units that may be connected to a given size of](../records/0c/0cd2ebd0527a5afa95f97465b217d69d97db3dc4cf14943bae57dfabd6f82359.json) · `bnbc:2020:p08:chapter:6:clause:6.10.2.2`
+- [The maximum size of a septic tank shall be limited to the number of users not](../records/31/317cb7282d4046e03409325fdad743d6e9a5cfc9d902defdba41c25986fc1534.json) · `bnbc:2020:p08:chapter:6:clause:6.9.12.9`
+- [The minimum distance for various components of the disposal system shall be in](../records/8a/8a290c70aa872c92ae60245aca447233ec75ade323aa8308ed156213e98312a9.json) · `bnbc:2020:p08:chapter:6:clause:6.9.12.6`
+- [The pipe shall be laid to even gradients and change of gradient shall be](../records/89/8954d192e77e0de38e69412aa2dc8838e5f80436cb4ce7aa29dcb2f411cbc968.json) · `bnbc:2020:p08:chapter:6:clause:6.11.5`
+- [The refuse chute, inlet hopper and collection chamber shall be constructed with](../records/d9/d981402f215b4287977998e3070fb744a58929e326c6f785b0ad52ea88446712.json) · `bnbc:2020:p08:chapter:6:clause:6.12.2`
+- [The septic tank shall be constructed of corrosion resistant material and be of](../records/59/59905c084aab3be4f918d6bf4d3d76a4a9996737b09d55c2dd2f67d93909a117.json) · `bnbc:2020:p08:chapter:6:clause:6.9.12.14`
+- [The septic tank shall have a minimum liquid capacity of 2000 liters, minimum](../records/f9/f9f6687d0074c1a4fe1da4ffa30b4389380c6e4b784ff2637ed07cb94a6ec1b0.json) · `bnbc:2020:p08:chapter:6:clause:6.9.12.8`
+- [The settling chamber shall be designed for a detention period of 1.5 to 4.0 hours](../records/9f/9f8add66cc354b6e542e6babde674d2ae9f2815447799576fa15a884e4cd2a26.json) · `bnbc:2020:p08:chapter:6:clause:6.9.13.3`
+- [The size of drainage pipe of fixtures shall be provided as shown in Table 8.6.2.](../records/68/68cc8f53ade34a8a23282052f88d37c474fb6b765e98faa89792e95d86002088.json) · `bnbc:2020:p08:chapter:6:clause:6.6.2.1`
+- [The size of vent piping shall be determined from its length and the total number](../records/3c/3c7ac1957f5b0c2da87a14cb1c0578010220318b947a935d14827e0cd244b6af.json) · `bnbc:2020:p08:chapter:6:clause:6.10.3.1`
+- [The soil and waste stack shall be continued upward undiminished in size 0.6 m](../records/40/40e6c2fe74cd70bcd149a022074df1f5c31610b417bb895bd9ddb019824884f9.json) · `bnbc:2020:p08:chapter:6:clause:6.9.5.5`

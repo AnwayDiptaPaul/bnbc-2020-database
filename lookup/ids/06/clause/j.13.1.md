@@ -1,0 +1,1 @@
+- [For design of composite concrete flexural members, allowable horizontal shear](../../../records/33/334a3ee788ebe07148d9cd72160b2786075dad466410748a8c94dee89542b9b3.json) · PDF 1257

@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 1948 · Ready made beech wood shutter: minimum 36 mm thick & 400 kg/cum](../records/4a/4aa0721001d04c689cf4d0d01477922631458ba73de22f2790e40308f98fd104.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0071:table:1:row:33`
+- [PWD item 1949 · Wood plastic composite (WPC) door shutter & door frame (Door size: 6'9" x 2'6")](../records/70/70a22d1de6ad159a5170513361ee2e94c03739391a08b281ddd56a90ed0e1964.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0071:table:1:row:34`
+- [PWD item 195 · Stone dust (2.38 mm down grade)](../records/4b/4be0477d9143869ee7c14a7e1342a64709c15d8e3bfe44bcf91bcaa288439bb0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0020:table:1:row:17`
+- [PWD item 1950 · Wood plastic composite (WPC) door shutter & door frame (Door size: 6'9" x 3'0")](../records/0a/0ae33f5cfffddc8e7d5b0e33b854f6f18803bf453f46a4a95fbe6994eee9ca15.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0071:table:1:row:35`
+- [PWD item 1951 · Wood plastic composite (WPC) door shutter & door frame (Door size: 6'9" x 3'4")](../records/ca/ca1bc18546e6f61486751f9eaafc6cd3c0b5e897fcdb274bc5c663c7fbf139ff.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0071:table:1:row:36`
+- [PWD item 1952 · perforated aluminium board](../records/69/690025f7a0350734e406579c3d32dcd1fd97a843db1fe565e7409f500db00f2c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0071:table:1:row:37`
+- [PWD item 1953 · Lubricants](../records/b7/b77dd73df432a8e2c5b823e831aa51ddd72b5dcc313aaa2eb2f763f56c1201e2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0071:table:1:row:38`
+- [PWD item 1954 · Glass Fiber Mesh (10mm X 10mm grid and weight 110 gm/sqm)](../records/f8/f804e83de16a6b978512d4d0f85ca595478bcb286c9b1c38fb66e4c9b978fcde.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:3`
+- [PWD item 1955 · Water proof, damp proof, dry & breathable cement STN-EN - 1015-11 , compressive strength 34 MPa), Max depth of water penetration into hardened plaster is < 1 mm (25 kg bag) (Only for plaster work)](../records/66/66295e151a250e5f9371c0bdb18f5f974b36a65fb5cc19387577715ef532e1ab.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:4`
+- [PWD item 1956 · Fire rated door complying standard specification](../records/79/7943ce0b7b13416adf3d1de0df0a0c60c9bac9a24f3f653d54f0f10bc517f7b0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:5`
+- [PWD item 1957 · Installation charge of fire rated door](../records/a5/a5ca109a0c93abe28899bdafa9d142ae06ca512c5339d5a82e43615de097c7f0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:6`
+- [PWD item 1958 · Nut-bolts, J-hooks etc.](../records/cf/cf166615b2a01ccdae7b45bf6f6dfc10e7b7cb98b959ef592cf094b13e15c0d4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:7`
+- [PWD item 1959 · Empty gunny bags/ Polymer bag to fill sand for load test](../records/3d/3d9d1cb49cf5ced3cabbd6bed4190a7036c8b2df31e36c441c7f1e928cb00b80.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:8`
+- [PWD item 196 · Pea-gravel](../records/3b/3bdec8fb8c6234aee786da430946ba7d7e25396a2954c99aac360228b142e66e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0020:table:1:row:18`
+- [PWD item 1960 · Salballah for driving](../records/24/2435a67716254e46c6bbb40645a2fdd79568fee0645860db42cf74392b224568.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:9`
+- [PWD item 1961 · Counter-sunk rivets for shoe-plate](../records/1f/1f6d78749727bd63a78df99b97ee13f69c0f3e2fd78eb7454eaee774b8bdb40f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:10`
+- [PWD item 1962 · 20 mesh 24 BWG wire mesh](../records/a6/a6454d36c9af8fabfe9c6c0c76f0c525fe0591c1d78f434b1bb2d49c17aa7b7f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:11`
+- [PWD item 1963 · 18 BWG galvanized wire mesh (2 mesh per 25mm)](../records/f1/f18aa22c9339afe2a4b9856b4eed8e4ab993c3c5d6f65a6d5fb8b2c37f6f3f98.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:12`
+- [PWD item 1964 · 225 mm dia RCC pipe](../records/53/5377d12590403afe2b3b076edc237e79853edcd0b5679f863d985ec15f0b3f80.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:13`
+- [PWD item 1965 · 300 mm dia RCC pipe](../records/15/1507dd08206cb1fbcda890b3d2305e4edfd1d533424d3dd19636e5652c9bead0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:14`
+- [PWD item 1966 · 12 BWG barbed wire](../records/02/020bd685662922348fa8dbb2e76c08d92a3954ba4d8ad1401b9ee319404f7344.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:15`
+- [PWD item 1967 · Rivet, washer, wire nails etc.](../records/90/905c45aceb9e1ca1ff84f970200dc65c85c899d2f38c8fc4800f3ef7e90e7d1b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:16`
+- [PWD item 1968 · 38 mm dia M.S. wheel for collapsible gate](../records/66/66517de7b728918f3bc6949527fd093fdc35f3dd98f908086f721e39d7271b70.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:17`
+- [PWD item 1969 · 75 mm - 150 mm M.S. clamp](../records/1d/1debb7b554a55e4eee0b01cf2164e408f31d7ccb90a57de8d54d13ff0a03c15b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:18`
+- [PWD item 197 · Slaked lime](../records/45/45df09256441d3ca8d218212a947f2f7fa8330100ce27cd46f619f6918f86c3e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0020:table:1:row:19`
+- [PWD item 1970 · Electrodes including electricity](../records/34/3430ae4b771595774d77766187af500b260b24187abef0185188be124c84c2af.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:19`
+- [PWD item 1971 · Grease/lubricant etc.](../records/d9/d9c79baa0319105217cf10a1e626e6bb912fcf99873dc13921a651cde8ce1fb0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:20`
+- [PWD item 1972 · 38 mm dia iron ring](../records/5e/5e905be3d8d9838c7d58d51fd4b82fde45386d9a8287d73b438afa2faf51d69d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:21`
+- [PWD item 1973 · 38 mm dia heavy type gate wheel](../records/d5/d5f11f2b6e027cadc0782e7f44384e299ce242c89c444264e03949ec55bcd768.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:22`
+- [PWD item 1974 · Clamp with huskel dumney](../records/32/3244f9a6029d9f12396531d3537f0be8dc7c0125c06749d7ce48db715e4f0b4f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:23`
+- [PWD item 1975 · Heavy duty gate locking arrangement](../records/b0/b03804f14cf8869e3aa61092d757b090b3dfeb838cdcb59227bacce17db20ddf.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:24`
+- [PWD item 1976 · MS box holder](../records/b8/b848733dfa7c37dd144b51bc876b8ce7379fcae9d4b6ff22e5a3a2f0aa6dda7e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:25`
+- [PWD item 1977 · 125 mm M.S. hinges](../records/70/706a86394268add34d80838d13d8fbee56a284eb9c07b1652ac9ce121d1a9815.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:26`
+- [PWD item 1978 · High performance elastomeric cementitious waterproof coating](../records/75/75472be19829098233feb496b27c1c6fbc102b32065cf762030fddd2a00dd7dc.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:27`
+- [PWD item 1979 · Acrylic based fiber reinforced elastomeric liquid](../records/e6/e6ed272755832d60e00528c76a142d468aaa948bb3764b9ff4d5da0badbb1dfa.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:28`
+- [PWD item 1980 · 15.62 mm socket bolt](../records/a5/a54ce7e4d9e79ed180107be1f55e0db440e754b9ec9ec62e6661f84eec0edbed.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:29`
+- [PWD item 1981 · China made spring for rolling shutter](../records/0d/0dd7a0cbc0f1f11eea55cd63c07cd177df626c03b091d5ad226ab925c251ee22.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:30`
+- [PWD item 1982 · Spring box for rolling shutter](../records/e5/e527a4b9a3893dbb4c275b80e542f840d5edb9ad81ad0862fda757665f113c20.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:31`
+- [PWD item 1983 · 12 mm dia nut-bolt](../records/aa/aa16d30cc8a6541611ca13ba42bc637987ac50834017d74a05c2a7bbc0258c3b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:32`
+- [PWD item 1984 · Coal-tar](../records/98/9845f29f6610da6e39806f6a70df0d2e4614d3657a2ca929a62cdb4cc4095c78.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0072:table:1:row:33`

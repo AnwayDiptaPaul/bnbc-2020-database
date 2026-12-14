@@ -1,0 +1,42 @@
+# steel-design
+
+- [Stud shear connectors](../records/00/00dc2bd17f51edbe1f5e8d6315c4322686556c361612062618cd0eab2734b0b7.json) · `bnbc:2020:p06:chapter:10:clause:10.1.3.6`
+- [Surfaces adjacent to field welds](../records/42/42a307dca8127c1222926050a558f015872b713657aa7ccdbe8e921fbf5d1725.json) · `bnbc:2020:p06:chapter:10:clause:10.13.5.5`
+- [Symbols](../records/13/13115aa20f030bd27458780d5be2829be748d732e143249e3fb38c87e5a2aa8f.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1`
+- [Symbols, Glossary and Referenced Specifications, Codes and Standards](../records/43/4367baf239987e2d79ff0908be68111cd383800569d84ff1f1082d7f68473d2e.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2`
+- [System stability design requirements](../records/ed/eda72e3ff44437139b42b143b180ae61b530cf1722d9c4aa85e8d5f7fc21a880.json) · `bnbc:2020:p06:chapter:10:clause:10.3.1.2`
+- [Tees and Double Angles Loaded in the Plane of Symmetry](../records/33/338e01a36daaaa4794805d7d29094a0ffe5f342d1809163ee72f3481da463d12.json) · `bnbc:2020:p06:chapter:10:clause:10.6.9`
+- [Tensile properties](../records/7f/7f9ec4aa815bdf8471badfae3e05a32fd20460165f9d7cb973e6eb73174791b2.json) · `bnbc:2020:p06:chapter:10:clause:10.9.2.1`
+- [Tensile Strength](../records/f1/f11ece3ae046510406d83b9016f5c958ff8f25b6fe4ff7a1722b9fe63b15a8ac.json) · `bnbc:2020:p06:chapter:10:clause:10.4.2`
+- [Tensile strength](../records/81/810d67b951f52e9d771a18bcaeef5079c407dde1e140369c9224d6ff6ea3070b.json) · `bnbc:2020:p06:chapter:10:clause:10.4.5.1`
+- [Tensile strength](../records/bc/bc8deb6af5b52ed90412114ef59e6e8193b4d74d85024ce12eae389c69069f09.json) · `bnbc:2020:p06:chapter:10:clause:10.4.6.1`
+- [Tension and shear strength of bolts and threaded parts](../records/0f/0ff1bae050051ecc201409e27a9b2b226ca50424131f73116f95b9ceb8d5378b.json) · `bnbc:2020:p06:chapter:10:clause:10.10.3.6`
+- [Tension fasteners](../records/bb/bb016c5b0e3dc818e10f74a5af8972dcc44d189ce5ba084237990bce71fe9295.json) · `bnbc:2020:p06:chapter:10:clause:10.10.3.12`
+- [Tension Field Action](../records/4f/4f17fa44141c87c36de48de4013074889f24028a03d877f2896a02030f20f4f9.json) · `bnbc:2020:p06:chapter:10:clause:10.7.3`
+- [Tension flange yielding](../records/51/51ec54862c6c74ee13ce843e9e4fb6028f81157df03a5dd1a44402459e547192.json) · `bnbc:2020:p06:chapter:10:clause:10.6.4.4`
+- [Tension flange yielding](../records/05/055e9b578f73d05f298f30646fcfb025f65f2e60b722e51aeaa18605f993e017.json) · `bnbc:2020:p06:chapter:10:clause:10.6.5.4`
+- [Testing](../records/11/11b0117a2526f3548f866a02ca29c938c16e2de50ab65ff37bbdcb42f7e95b83.json) · `bnbc:2020:p06:chapter:10:clause:10.20.16.2.3`
+- [The RFI process](../records/43/439cf185bc4cc4c5dc69c9472755da4aa1fd4cd8d0d8e3de2573f90a3d838fbe.json) · `bnbc:2020:p06:chapter:10:clause:10.13.2.6`
+- [Thermal cutting](../records/33/33053992e9df60eed0f71631c8144a71916dcca86c48c50e687699dcaa6a9694.json) · `bnbc:2020:p06:chapter:10:clause:10.13.4.2`
+- [Thermal elongation](../records/fd/fdd93b4d2b48333fde69da21765aa6a04c33d629a123e5bf3647507c7f4897bd.json) · `bnbc:2020:p06:chapter:10:clause:10.18.2.3.1`
+- [Torsional bracing](../records/2d/2d17964fe31cb5d35d324f4442c19ae93a6e6efa5bac25f7b3c8d2f9ef19d3d8.json) · `bnbc:2020:p06:chapter:10:clause:10.19.3.2`
+- [Torsional strength of round and rectangular HSS](../records/89/8922ba9a37f435f8a7a55c1807bce7a9073cbb6e9e728b0e93ab1ed83e3e527d.json) · `bnbc:2020:p06:chapter:10:clause:10.8.3.1`
+- [Transverse stiffeners](../records/26/2635b8a95bb445f109ba271d5aa8d05ce451e7d55ea6e684190c0c1d27a7430d.json) · `bnbc:2020:p06:chapter:10:clause:10.7.2.2`
+- [Transverse stiffeners](../records/cd/cdafdd16999f203503b5d2fc6bf2ba768b10c3f91cdcf278df8204421bd05e96.json) · `bnbc:2020:p06:chapter:10:clause:10.7.3.3`
+- [Unbraced connections](../records/8f/8f1613c43e2797aeb7d84ef3c9b5a71c88a5d40544b5f4b08ccbc5ab6f0db8f4.json) · `bnbc:2020:p06:chapter:10:clause:10.20.9.7.2`
+- [Unframed ends of beams and girders](../records/98/98abf65ad32e6ae91ef85bc1d26477fa02f05357c769944621ef4e1c20061107.json) · `bnbc:2020:p06:chapter:10:clause:10.10.10.7`
+- [Unrestrained construction](../records/21/21d12a5fbb658a756019ce7dc018d0e2f0b5e09bd4053cc29924db7e301c3615.json) · `bnbc:2020:p06:chapter:10:clause:10.18.3.3`
+- [Unstiffened elements](../records/67/67fba698d926e81f183806a5050df8d760f8ee745ab2b737779925d9103c3695.json) · `bnbc:2020:p06:chapter:10:clause:10.2.4.1`
+- [Unsymmetric and Other Members Subject to Flexure and Axial Force](../records/50/504631ed3c8dae4fdc33f3969459d04f5604cab89b8bb13cc0a7939cd1967e52.json) · `bnbc:2020:p06:chapter:10:clause:10.8.2`
+- [Unsymmetrical Shapes](../records/5d/5d2dcbc8d42f86b71bda0281d8131533d139f6730633aebccc46ba7f780ebf0b.json) · `bnbc:2020:p06:chapter:10:clause:10.6.12`
+- [Use of CAD files and/or copies of design drawings](../records/62/62cf445b4aafffe989bdb30fe35375c73038670acd1bd570eaed54e772916422.json) · `bnbc:2020:p06:chapter:10:clause:10.13.2.3`
+- [V-type and inverted-V-type bracing](../records/fb/fb4253d451c421bcef64260fe0cad23c88cbfcbc5f497a4630758ff9a89a0d13.json) · `bnbc:2020:p06:chapter:10:clause:10.20.13.4.1`
+- [V-type and inverted-V-type bracing](../records/13/13ef7ecce29978418321896de843131ecbb5fb3fcd6abd008de741fbef3ed032.json) · `bnbc:2020:p06:chapter:10:clause:10.20.14.5.3`
+- [VBE splices](../records/7c/7c2c66e001bd6f41e5830ac8174cb7c7e8a0854efd7a23a7225ef326d97c979b.json) · `bnbc:2020:p06:chapter:10:clause:10.20.17.4.5`
+- [Vibration](../records/48/488f0dc49c36d6e4cbdb84df7ce86f6438ec5cf67ebe353d4620a8504619e927.json) · `bnbc:2020:p06:chapter:10:clause:10.12.5`
+- [Weak Axis Shear in Singly and Doubly Symmetric Shapes](../records/e6/e6ffd954891123a6d0472e0b427d58206b68b2ee066ac2fb0a3f64f0f96cdc62.json) · `bnbc:2020:p06:chapter:10:clause:10.7.7`
+- [Web Crippling](../records/d1/d110499955f156adb08bd6036ac5ebd965b959a1eb8030c7b243fb76104151a9.json) · `bnbc:2020:p06:chapter:10:clause:10.10.10.3`
+- [Web local buckling](../records/e5/e5ed791103a2d7234b5bde48be484720a307983ae6d230c46a4f76a261626f6d.json) · `bnbc:2020:p06:chapter:10:clause:10.6.7.3`
+- [Web local yielding](../records/d8/d8cb2c62af98c7503e4b3c86a4bfc4187eb00ed20dcf7225bb0f057f371096a7.json) · `bnbc:2020:p06:chapter:10:clause:10.10.10.2`
+- [Web panel zone shear](../records/69/69a8784811f5807e5fbaebbdc0d3b64abb19ce330d3a3c75822d4c171c9279c5.json) · `bnbc:2020:p06:chapter:10:clause:10.10.10.6`
+- [Webs](../records/03/03bf38a9e97c1a5e7c42ca226ba44096737ef94634a2c2921c8ed136a609165a.json) · `bnbc:2020:p06:chapter:10:clause:10.20.17.2`

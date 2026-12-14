@@ -1,0 +1,2 @@
+- [রূপগঞ্জ-কালিগঞ্জ উপঅঞ্চল-০৭ এলাকার বিদ্যমান ভূমি ব্যবহার](../../../records/29/2917905c2d403d6127916a21a79593877be82566baaf4bd0b35cde26a8202cf1.json) · PDF 349
+- [Integrated development plan for Rupganj–Kaliganj subregion 07](../../../records/7f/7f9f71db7d5c5648c42136ca2114c10fed9e7c15431da837d220bde6c1120565.json) · PDF 352

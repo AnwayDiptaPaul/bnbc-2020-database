@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 14.8.2.2 · Powder coated to any colour](../records/0e/0eeb469cd8882b120b2e97a0d3e6edbeaf8733cfcb1595a4c6be1e13bca5d4d5.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0170:table:1:row:18`
+- [PWD item 14.8.3.1 · Anodized to any colour](../records/4a/4a921283b8eaea3624149d130e7078a663b8e54f4804f7216caab6b6217cdf85.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0170:table:1:row:22`
+- [PWD item 14.8.3.2 · Powder coated to any colour](../records/a5/a55cd2ca741f873a8d1e16f4629ef235350d7a72466df5e42965c57d355c36e4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0170:table:1:row:24`
+- [PWD item 14.9.1.1 · Anodized to any colour](../records/1c/1c9e566b10888e329ab6c382fce49e237858403b55a174b7315bf78012eced4d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0171:table:1:row:7`
+- [PWD item 14.9.1.2 · Powder coated to any colour](../records/7b/7b9540332896ac0f4b4298e912c1057028d5f4d122ac5d3ba7955730c10832de.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0171:table:1:row:9`
+- [PWD item 14.9.2.1 · Anodized to any colour](../records/8f/8faf57932b1fae8981e24e2f3e578ef51e20a9ef560dffcf04af36546d692538.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0171:table:1:row:13`
+- [PWD item 14.9.2.2 · Powder coated to any colour](../records/a3/a37660bb3f2dc4b3dda3036fabc834a95c3f809e3532423d5c8a4946692b0377.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0171:table:1:row:15`
+- [PWD item 14.9.3.1 · Anodized to any colour](../records/27/27e543f656d151c440a849477a3e2e35bc1a83a59a763fae9bd042dd004c986a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0171:table:1:row:19`
+- [PWD item 14.9.3.2 · Powder coated to any colour](../records/54/548dbeae1f07ef7fa57ee2d151f6881bff8ce9365239edbb6ec3397bc53a9109.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0171:table:1:row:21`
+- [PWD item 140 · Breaking of 50 mm down brick chips](../records/ee/ee252b77bcb98e1ae5321658fd6c2b15d3ac67ccdec4898f055d8a0e8915e009.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:15`
+- [PWD item 1400 · 65 mm x 55 mm x 6 mm SS plate](../records/a6/a6ef82e0adfb91c2646509cce9f4a910596737d17c303d1dfe2f64fc50f4e05e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:18`
+- [PWD item 1401 · 75 mm x 75 mm x 2 mm SS box (grade A304)](../records/4f/4f83cfa8dfbc053a057ccc611cbb8ba04f1982818ef0dc065168fbf26c354ea4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:19`
+- [PWD item 1402 · 75 mm x 75 mm x 2 mm SS box (grade A201)](../records/d7/d747ed5d7b08ce1129198223976e2f8fd392a7b9542f71d4b2d9d712d8eb0a27.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:20`
+- [PWD item 1403 · 62 mm x 25 mm x 2 mm SS Box for hand-rail](../records/b5/b57e53cda2f8bbfb1c2281b1b358ffdc0a73093eeb4e718c171a7d3ea50b6128.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:21`
+- [PWD item 1404 · 50 mm x 50 mm x 1.5 mm SS box (grade A304)](../records/5d/5de843b0c7e45816520628efb7c3647ed03cdbfd888b84c5bbf19bae0e6b3539.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:22`
+- [PWD item 1405 · 50 mm x 50 mm x 1.5 mm SS box (grade A201)](../records/3b/3b9bdc28ee8e7a197d653201971072e24079e477000d50a852a621a028c01683.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:23`
+- [PWD item 1406 · 50 mm x 38 mm, 1.5 mm thick SS box](../records/ba/ba9a934cfec6376e94ef5a27b5981ae37203c0ddc39023fe99b3a12cce292f32.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:24`
+- [PWD item 1407 · 50mm x 25mm, 2 mm thick S.S. Box](../records/55/5551a7ac5c9f363c6fd4be979641be5ff42a807e31a529dcd873adcb0ffbe086.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:25`
+- [PWD item 1408 · 50 mm x 12 mm, 1.5 mm thick SS box](../records/2d/2d60a8522efeffd580ba505021e4f1edf3acfa90b2a4497e472f47332ef99d3e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:26`
+- [PWD item 1409 · 50 mm x 18 mm, 2 mm thick SS Box](../records/b3/b3084312d155a5ae244c9cce6b89c107240d1bd96491a71c4da909d39a32c633.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:27`
+- [PWD item 141 · Breaking of 20 mm down brick chips](../records/2b/2b480ed034a8213c14d5adb41a51e33aa10275a32d99123b0c38e655a37c0d78.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:16`
+- [PWD item 1410 · 38 mm x 38 mm, 1.5 mm thick SS box (grade A304)](../records/65/65e5c47c044217cd3040c6f231b2e619877595794edfa187aa00b1d3069b5e38.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:28`
+- [PWD item 1411 · 38 mm x 38 mm, 1.5 mm thick SS box (grade A201)](../records/22/22d7619c0ca9aa7d9fd58d9f750ac1a5e1f29e12da829fce50ec464926f3e5c4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:29`
+- [PWD item 1412 · 38 mm x 12 mm, 1.5 mm thick SS box (grade A304)](../records/0a/0a3cfea5663d0664456fba31b58f05601b203c7d338a534a105c0c2abfd6247f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:30`
+- [PWD item 1413 · 38 mm x 12 mm, 1.5 mm thick SS box (grade A201)](../records/d0/d07e772a6cc764dc8065144603077022333cbf9baf4587e1361102546af1ff4b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:31`
+- [PWD item 1414 · 25 mm x 25 mm, 1.5mm thick SS square box (grade A304)](../records/1a/1a01b4cd2e456fe5e6e47c25ec35b6c5d020ce9e09c2f5948d99396a8a859523.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:32`
+- [PWD item 1415 · 25 mm x 25 mm, 1.5mm thick SS square box (grade A201 )](../records/3d/3d3216f2236a2141d53d304fc12ac0ee62d502e54cb5f37abfe04f50b0fe5e6b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:33`
+- [PWD item 1416 · 50 mm x 25 mm x 2 mm SS box:](../records/31/3121da308fef41b07115a1d4ff4f16c83a39fc6aaa260d0749a420351bf83a70.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:34`
+- [PWD item 1417 · 50 mm x 25 mm x 1.5 mm SS box:(grade A304)](../records/d3/d3894b7600d6b95fc38d8757cda18e59543e0c0251a317b3ebbc0668c13515ee.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:35`
+- [PWD item 1418 · 50 mm x 25 mm x 1.5 mm SS box:(grade A201 )](../records/c3/c35ad3ac5ec041c8dde29b9ff3285766d499b250c49050ce095fd8093420b5f7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:36`
+- [PWD item 1419 · 19 mm x 19 mm x 3 mm SS angle (grade A304)](../records/b5/b50f53c864af6948d3c595f7fb9c501f59997c4d7c5ad6c46914e8ea19f5534d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:37`
+- [PWD item 142 · Breaking of 12 mm (1/2") down brick chips](../records/2f/2f883fabcf891cd802844e8dba59a50d7bcd1fba58e4dffe95915ef882338f8b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:17`
+- [PWD item 1420 · 19 mm x 19 mm x 3 mm SS angle (grade A201)](../records/b3/b3299c9227536309b581a4cf748eecac8227408c359c9ebeaae666d55efc0cdd.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:38`
+- [PWD item 1421 · 19 mm x 19 mm x 1.5 mm SS angle (grade A304)](../records/ab/ab8085ef3ae3896029adfc419a9465a9f2e4e909d10ad17436fd74a909ff55e1.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:39`
+- [PWD item 1422 · 19 mm x 19 mm x 1.5 mm SS angle (grade A201)](../records/d0/d045cfca467faa8737eb08937f649ef2b630141ac27689bdf32e8aabeedb6c72.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:40`
+- [PWD item 1423 · 25 mm x 25 mm x 3 mm SS angle (grade A304)](../records/63/634085d423a1e8078b489a74e7f810549d7339c7c81faa19af362b228b98a629.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:41`
+- [PWD item 1424 · 25 mm x 25 mm x 3 mm SS angle (grade A201)](../records/64/64351a5e5afd5aac1fba5a16ba2223ada99e2378ad62d803775130d71eaadc64.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:42`
+- [PWD item 1425 · 25 mm x 25 mm x 6 mm SS angle](../records/52/5267c829a03f36effc4acca2f37aba3947076992fc9d472bc068f7a4d577f66c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0056:table:1:row:43`
+- [PWD item 1426 · 30 mm x 30 mm x 6 mm SS angle](../records/bd/bd48592e202b4cbd6b01076b3856ab77625847e8656a5132e6273f1a7651ba82.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:3`
+- [PWD item 1427 · 38 mm x 38 mm x 3 mm SS angle](../records/3b/3b8cb018834a402e960d6d715a7112162c5e52006339dc81d47faa734e93c5c3.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:4`

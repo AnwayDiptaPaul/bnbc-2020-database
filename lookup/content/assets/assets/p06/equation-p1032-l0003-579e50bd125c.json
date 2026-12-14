@@ -1,0 +1,243 @@
+{
+  "bbox": [
+    454.32882,
+    120.8217,
+    486.05946,
+    130.7817
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 3,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.11.1:at:pdf-1032-line-0003",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.11.1",
+  "official_reference_id": "bnbc:2020:p06:equation:6.11.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 1032,
+  "raw_line_sha256": "d4e6b1ca4af99ba55a7a5c2e3fca679b32e3626c23351a55b583675eb6704038",
+  "raw_page": "raw/part-06/page-1032.json",
+  "raw_page_sha256": "39073581810a66d3265fae74ecfa026d6a484515da607d20489aac96c0711321",
+  "raw_text": "(6.11.1)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        100.41288,
+        392.16274,
+        110.7417
+      ],
+      "line": 2,
+      "text": "11.6.6.3 Usual formula for flexural strength shall apply in design:"
+    },
+    {
+      "bbox": [
+        454.32882,
+        120.8217,
+        486.05946,
+        130.7817
+      ],
+      "line": 3,
+      "text": "(6.11.1)"
+    },
+    {
+      "bbox": [
+        212.7608,
+        125.1267,
+        218.87396,
+        132.0867
+      ],
+      "line": 4,
+      "text": "\""
+    },
+    {
+      "bbox": [
+        197.9999,
+        132.0267,
+        210.44166,
+        141.9867
+      ],
+      "line": 5,
+      "text": "W(cid:26)(cid:2)"
+    },
+    {
+      "bbox": [
+        213.96052,
+        136.0467,
+        217.63536,
+        143.0067
+      ],
+      "line": 6,
+      "text": "$"
+    },
+    {
+      "bbox": [
+        221.8799,
+        132.0267,
+        240.32084,
+        141.9867
+      ],
+      "line": 7,
+      "text": "—W(cid:2)"
+    },
+    {
+      "bbox": [
+        125.9999,
+        150.21318,
+        300.3707,
+        160.5417
+      ],
+      "line": 8,
+      "text": "11.6.6.4 Form factors for flexural members"
+    },
+    {
+      "bbox": [
+        125.99855,
+        171.5817,
+        387.00493,
+        181.5417
+      ],
+      "line": 9,
+      "text": "The following form factors shall be applied to the bending stress:"
+    },
+    {
+      "bbox": [
+        125.99855,
+        192.5816,
+        467.36881,
+        202.5417
+      ],
+      "line": 10,
+      "text": "(a) Rectangular Section - For rectangular sections, for different depths of beams, the"
+    },
+    {
+      "bbox": [
+        143.9999,
+        207.5816,
+        272.75144,
+        217.5416
+      ],
+      "line": 11,
+      "text": "form factor K shall be taken as:"
+    },
+    {
+      "bbox": [
+        198.3599,
+        211.2734,
+        201.59374,
+        217.7534
+      ],
+      "line": 12,
+      "text": "3"
+    },
+    {
+      "bbox": [
+        316.56047,
+        223.4216,
+        486.05494,
+        234.6866
+      ],
+      "line": 13,
+      "text": "(cid:6)©ÁÍÕ˜ÊÊ (6.11.2)"
+    },
+    {
+      "bbox": [
+        143.9911,
+        234.6266,
+        470.79939,
+        251.3816
+      ],
+      "line": 14,
+      "text": "Form factor ( ) shall not be ap < p × li = ed 0 f . o 8 r 1 b ¯ e(cid:6)a © mÁsÌ ÌhÊaÊvÊ ± ing depth less than or equal to"
+    },
+    {
+      "bbox": [
+        143.99673,
+        256.4216,
+        179.34771,
+        266.3816
+      ],
+      "line": 15,
+      "text": "300 mm."
+    },
+    {
+      "bbox": [
+        197.2799,
+        252.6266,
+        207.42243,
+        262.5866
+      ],
+      "line": 16,
+      "text": "<×"
+    },
+    {
+      "bbox": [
+        125.99556,
+        271.4216,
+        485.90023,
+        281.3816
+      ],
+      "line": 17,
+      "text": "(b) Box Beams and I-Beams - For box beams and I-beams, the form factor obtained"
+    },
+    {
+      "bbox": [
+        143.98179,
+        286.4216,
+        229.65876,
+        296.3816
+      ],
+      "line": 18,
+      "text": "by using the formula:"
+    },
+    {
+      "bbox": [
+        437.9998,
+        282.8306,
+        448.84839,
+        293.3906
+      ],
+      "line": 19,
+      "text": "<˜"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p1032-l0003-579e50bd125c.png",
+    "pdf_page": 1032,
+    "pixel_bbox": [
+      367,
+      290,
+      1506,
+      441
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "e5b08ec2e08ee95a5a546412d95442d69217f04c9991e6d25ab927557bc93bc3",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    96.8217,
+    501.84,
+    146.7817
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:11:clause:11.6.6.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

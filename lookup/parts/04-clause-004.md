@@ -1,0 +1,36 @@
+- [3.9.7.1 · Revolving doors shall be positioned with a dispersal area at a distance of 3m or](../records/d9/d90b56138f8e3e36c8700c32da9b5d0743ea2addc76f763fc0b61ff84d66795e.json) · PDF 35
+- [3.9.7.2 · Revolving doors shall stop rotating and stand still in a book-fold position at a](../records/70/708dfd04f3e6d51d9aac4d21c8f3bd0165ff11bce30a4e8d591ad97d19fb7326.json) · PDF 35
+- [3.9.7.3 · A manual control switch shall be installed in an approved location.](../records/1b/1b9e4d6b29af947c13bed399926ba0ee6a536e3a591e1849a3b15f833a57049d.json) · PDF 35
+- [3.9.7.4 · Speed of revolving door shall not exceed the revolution per minute shown](../records/d3/d31d2b96500364ccfade775e70113db06c8c42911ab0135add8dd47fcacd00de.json) · PDF 35
+- [3.9.7.5 · All exit doors shall be operable without the using a detachable key from the sid](../records/87/8727267c3557e62b8821bfe643ee7a153a8df3cd9973d454ed6cadd46b3f6d3c.json) · PDF 35
+- [3.10 · Stairways](../records/7f/7fa6084da7481c890ebbbd5c7e75958eef9ada59b27db6e939c451477a475dc2.json) · PDF 36
+- [3.10.1 · The required width of exit stairways shall be computed in accordance with the](../records/66/6615ad948631732de7a1cf33e97fedf8e187c71d6d3202d90e5950353be2f1f8.json) · PDF 36
+- [3.10.2 · The least dimension of landings or platforms in exit stairways shall not be less](../records/4e/4ee3082fb1ef7138165e10b761d716f2b6f33df9bbc70d7b7ec3de04d9e21efa.json) · PDF 36
+- [3.10.3 · The rise and tread dimensions in a stairway shall be identical and the headroom](../records/bc/bc3d1eca7e61099a4792463e19379e843f13ae2e8e062a82ac325922d0a57b1b.json) · PDF 39
+- [3.10.4 · Handrails height on stair shall be not less than 860 mm and not more than 960](../records/35/352559e3c2e144e01d132457521891d60aa3e750f0b438929f2b985ef46aa0a1.json) · PDF 39
+- [3.10.5 · The height of guards shall not be less than 105 mm measured vertically from the](../records/0f/0f29708755c0840bd329d0ef1bb5a8f972aca38f9f29ec57df8a5ae01bc2997e.json) · PDF 39
+- [3.10.6 · There shall be no variation in excess of 5 mm in depth of adjacent treads or in](../records/0c/0cc9bb7f307025f0ada87b1c3ed2ddd776a41017f0af924acd890dd8700ea6f1.json) · PDF 40
+- [3.10.7 · Monumental stairs, Circular stairs, Curved stairs, Spirals and winders, stepped](../records/c1/c1c51ef9fc42d178ec7dd24403a3c0bf4563366a3e1140fe3e3eeb938f6eaa34.json) · PDF 40
+- [3.10.7.1 · When the width of stairways exceeded 4475 mm termed as Monumental or](../records/f4/f44f9d63dce95a37cc4799a4f4ffb3dddaa26a454e3fe9bfa15860d4b2aba915.json) · PDF 40
+- [3.10.7.2 · Curved stairs or circular stairs shall be permitted as a component of means of](../records/e7/e76475a33ad5012f38e0db6779492eeed610804f02e6385e352096b1c2775e3b.json) · PDF 40
+- [3.10.7.3 · Spiral stairways shall be permitted where occupant load shall not more than](../records/a5/a57c945dd88febe2955c1d329bd6b8231ec617bfc83424edcca4639d7fac54ca.json) · PDF 40
+- [3.10.7.4 · Winders shall be permitted in stairs where occupant load shall not be more than](../records/ab/ab064c01476d8f4242f82516e334e92526aba1defa0ba2f9be31fbee88353e4d.json) · PDF 40
+- [3.10.7.5 · Stepped ladders and Rung ladders shall be installed with pitch that exceeds 75](../records/2c/2c03c434111cfc91bc96e03fe2d561e4eedbf6e54e04cfb8a6e94b080138f649.json) · PDF 40
+- [3.10.7.6 · Alternate tread device](../records/8f/8fb6563b7050bf0101af0b358b2def7815d6bb8e851b7ed3f37b2b6aa74b4c51.json) · PDF 41
+- [3.10.8 · Stairways shall have continuous guards on both side along the direction of trave](../records/2d/2d5096d070d3c937d7d501cfb17b99683b464e40324307563f7a192cb5a31716.json) · PDF 41
+- [3.10.9 · All exit stairways shall be constructed by materials that conform to the fire](../records/7c/7ca170ec3e780567628977c71530f50a408001ca24aa7b1b7c48a3f42396f6d7.json) · PDF 41
+- [3.10.10 · An exit stairway shall not be built around a lift shaft unless both of them are](../records/eb/eba8cfd34c3a690587a70b41a1ffb7975d8e6f5a9ef3cfb30dfdc244fd741185.json) · PDF 41
+- [3.10.11 · Exterior stairways used as fire stair shall not be considered as a component of](../records/89/89961e0cddff51f752bba359ed45d5f058ac52458ef39278af00ed5e4243b410.json) · PDF 41
+- [3.11 · Ramps](../records/9d/9d4c208768b17978da5e2e5a518ee403918dc1371e1909dcfa1f0ea0945af2fd.json) · PDF 42
+- [3.11.1 · Ramp is a sloping surface steeper than 1 in 20 but not steeper than 1 in 8 used ](../records/13/13b4e61841d2cf2fc405a4bc01a48c86ea7f23005f014a1644988651d770a804.json) · PDF 42
+- [3.11.2 · The minimum width of exit ramps shall not be less than that width required for](../records/20/204657328ea9630b06a1aba3988d4dae9ac31294e30b84dc3adb7f41022681bc.json) · PDF 42
+- [3.11.3 · The slope of an exit ramp shall not exceed 1 in 8, but for slopes steeper than 1](../records/c6/c667763eada6745dc7aa473879a72ec9771999cf39dab9be8c4661df6aadfcd8.json) · PDF 42
+- [3.11.4 · Guards and handrails shall be provided on both sides of ramps having slope](../records/d1/d12190d8839bef8a87d9a456fdfdb136ddc80643cae54ce57ae8033cadd46a93.json) · PDF 42
+- [3.11.5 · Ramps shall be straight, in case of changes in the travel direction that shall b](../records/e3/e3bf09b59405e0c2b794509f389c639f8fda1b5774eef1b8c1947fbf786e83db.json) · PDF 42
+- [3.11.6 · Length of the sloping portion of ramps shall be at least 915 mm but not more](../records/f1/f108b583a8d6d8c5369867588097b34a78afd4546f1387e30cd554e35061c401.json) · PDF 42
+- [3.11.7 · Level platforms or landings shall be at least as wide as the ramps and shall be](../records/c6/c6c9472c39855b0d219ef6c9a23f0b9d4c9f569e148bd8606ffd2f6c15bb8d99.json) · PDF 42
+- [3.11.8 · Doors on ramps shall not be opened on sloping surface shall be complied with](../records/75/7501a612a67fad5582d760fad5c1a220881513b3ee14b02b55be4f8062a3e0e2.json) · PDF 42
+- [3.11.9 · Sloping or ramp driveway approaching basements or any parking structures](../records/7a/7af96e9d41c9534b68517d3773c55a0eb4d09072d9b1621e6752675c3b596896.json) · PDF 42
+- [3.12 · Horizontal Exits](../records/69/6942ede297cdfbd68d48ecb9299f0a0594376fc4afdfeaed815791defd647302.json) · PDF 42
+- [3.12.1 · The connection between two separated areas of a building or connection](../records/fb/fb507c00c224099726e1700608c3734fd016690c91fd0857ccbc3836ba9b98c5.json) · PDF 42
+- [3.12.2 · The horizontal exits shall be protected from the area of incidence by](../records/63/639b723368b530a60df0c5de1e84350b33049a083c09a79271886e02656be9c3.json) · PDF 43

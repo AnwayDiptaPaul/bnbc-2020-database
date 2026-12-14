@@ -1,0 +1,44 @@
+{
+  "label": "Table 6.6.4",
+  "pdf_page": 485,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/10/p0485.webp",
+  "columns": [
+    "moment magnitude",
+    "exterior unrestrained",
+    "beams all supports",
+    "no interior beams, no edge beam",
+    "no interior beams, with edge beam",
+    "exterior fully restrained"
+  ],
+  "rows": [
+    [
+      "interior negative",
+      0.75,
+      0.7,
+      0.7,
+      0.7,
+      0.65
+    ],
+    [
+      "positive",
+      0.63,
+      0.57,
+      0.52,
+      0.5,
+      0.35
+    ],
+    [
+      "exterior negative",
+      0,
+      0.16,
+      0.26,
+      0.3,
+      0.65
+    ]
+  ],
+  "notes": "These tabulated fractions multiply end-span Mo. The adjacent provisions govern the total static moment and common-support moment.",
+  "reconciled_grid": "layout/10/p0485-grid-01.json",
+  "grid_review": "The grid omitted the moment labels and the fully restrained exterior column. The remaining numeric columns were merged vertically. The corrected matrix restores all three moment rows and five support cases.",
+  "verification": "Read all 15 fractions, support group headings and moment labels directly from the image."
+}

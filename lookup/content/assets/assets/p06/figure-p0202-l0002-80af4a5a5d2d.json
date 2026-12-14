@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    159.72071,
+    648.65881,
+    452.50053,
+    657.57281
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.2.30:at:pdf-0202-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.30",
+  "official_reference_id": "bnbc:2020:p06:figure:6.2.30",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 202,
+  "raw_line_sha256": "07eb1da22911b7b90c6d164faf7ff3a6c235ca6187f57336ae222aeb75286f29",
+  "raw_page": "raw/part-06/page-0202.json",
+  "raw_page_sha256": "0b6e9f9d3a85abe8085ffeae271f249ba5366a5c4b455431c5fd831742a66811",
+  "raw_text": "Figure 6.2.30 Coastal risk areas (RA) and high risk areas (HRA) of Bangladesh",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0202-l0002-80af4a5a5d2d.png",
+    "pdf_page": 202,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "e9b9c41cccfe0d76044753d540fbb1d35eb4941003adcdf0d9e1fe2bfbc4c10d",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.6.3.2.1"
+  ],
+  "text_offset": 0
+}

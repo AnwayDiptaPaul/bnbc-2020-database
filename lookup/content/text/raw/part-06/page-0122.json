@@ -1,0 +1,2080 @@
+{
+  "clean_text": "3170 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nOpen Buildings: Monoslope free roofs (q < 45,  = 0, 180)\nRoof Load Wind Direction,  = 0 Wind Direction,  = 180\nAngle Case Clear Wind Obstructed Clear Wind Obstructed Wind\n Flow Wind Flow Flow Flow\nC C C C C C C C\nNW NL NW NL NW NL NW NL\nA 1.2 0.3 -0.5 -1.2 1.2 0.3 -0.5 -1.2\n0\nB -1.1 -0.1 -1.1 -0.6 -1.1 -0.1 -1.1 -0.6\nA -0.6 -1 -1 -1.5 0.9 1.5 -0.2 -1.2\n7.5\nB -1.4 0 -1.7 -0.8 1.6 0.3 0.8 -0.3\nA -0.3 -1.3 -1.1 -1.5 1.3 1.6 0.4 -1.1\n15\nB -1.9 0 -2.1 -0.6 1.8 0.6 1.2 -0.3\nA -1.5 -1.6 -1.5 -1.7 1.7 1.8 0.5 -1\n22.5\nB -2.4 -0.3 -2.3 -0.9 2.2 0.7 1.3 0\nA -1.8 -1.8 -1.5 -1.8 2.1 2.1 0.6 -1\n30\nB -2.5 -0.6 -2.3 -1.1 2.6 1 1.6 0.1\nA -1.8 -1.8 -1.5 -1.8 2.1 2.2 0.7 -0.9\n37.5\nB -2.4 -0.6 -2.2 -1.1 2.7 1.1 1.9 0.3\nA -1.6 -1.8 -1.3 -1.8 2.2 2.5 0.8 -0.9\n45\nB -2.3 -0.7 -1.9 -1.2 2.6 1.4 2.1 0.4\nNotes:\n1. CNW and CNL denote net pressures (contributions from top and bottom surfaces) for\nwindward and leeward half of roof surfaces, respectively.\n2. Clear wind flow denotes relatively unobstructed wind flow with blockage less than or equal\nto 50%. Obstructed wind flow denotes objects below roof inhibiting wind flow (>50%\nblockage).\n3. For values of e between 7.5° and 45°, linear interpolation is permitted. For values of e less\nthan 7.5°, use Monoslope roof load coefficients.\n4. Plus and minus signs signify pressures acting towards and away from the top roof surface,\nrespectively.\n5. All load cases shown for each roof angle shall be investigated.\n6. Notation:\nL : horizontal dimension of roof, measured in the along wind direction, m\nh : mean roof height, m\n : direction of wind, degrees\n : angle of plane of roof from horizontal, degrees\nFigure 6.2.18(a) Net pressure coefficient, C for main wind force resisting system\nN\n(0.25< h/L < 1.0)\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25666,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25666,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "3170evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "3170 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        131.0403,
+        102.8214,
+        387.55233,
+        112.9017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.0403,
+            102.8214,
+            299.24928,
+            112.7814
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "OpenBuildings:Monoslopefreeroofs("
+        },
+        {
+          "bbox": [
+            299.16526,
+            102.8214,
+            304.1358,
+            112.7814
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 9.96,
+          "text": "q"
+        },
+        {
+          "bbox": [
+            306.72587,
+            102.8214,
+            324.89927,
+            112.7814
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "<45"
+        },
+        {
+          "bbox": [
+            324.96614,
+            102.9414,
+            328.94257,
+            112.9014
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 9.96,
+          "text": ""
+        },
+        {
+          "bbox": [
+            328.92661,
+            102.8214,
+            331.41187,
+            112.7814
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": ","
+        },
+        {
+          "bbox": [
+            333.22906,
+            102.94177,
+            340.71405,
+            112.90168
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 9.95991,
+          "text": ""
+        },
+        {
+          "bbox": [
+            343.08001,
+            102.8217,
+            356.21081,
+            112.7817
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "=0"
+        },
+        {
+          "bbox": [
+            356.28018,
+            102.9417,
+            360.25661,
+            112.9017
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 9.96,
+          "text": ""
+        },
+        {
+          "bbox": [
+            360.24064,
+            102.8217,
+            380.09255,
+            112.7817
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": ",180"
+        },
+        {
+          "bbox": [
+            380.28149,
+            102.9417,
+            384.25792,
+            112.9017
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 9.96,
+          "text": ""
+        },
+        {
+          "bbox": [
+            384.24195,
+            102.8217,
+            387.55233,
+            112.7817
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": ")"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 9.96
+        },
+        {
+          "characters": 44,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 9.95991
+        },
+        {
+          "characters": 3,
+          "font": "WTYBWF+Symbol",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Open Buildings: Monoslope free roofs (q < 45,  = 0, 180)"
+    },
+    {
+      "bbox": [
+        140.88022,
+        230.7416,
+        463.21623,
+        240.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            140.88022,
+            230.7416,
+            297.46037,
+            240.8216
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "RoofLoadWindDirection,"
+        },
+        {
+          "bbox": [
+            300.1199,
+            230.9816,
+            304.20568,
+            240.9416
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 9.96,
+          "text": ""
+        },
+        {
+          "bbox": [
+            306.72,
+            230.8616,
+            319.8507,
+            240.8216
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "=0"
+        },
+        {
+          "bbox": [
+            320.0399,
+            230.9816,
+            324.01633,
+            240.9416
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 9.96,
+          "text": ""
+        },
+        {
+          "bbox": [
+            361.92148,
+            230.8616,
+            426.82277,
+            240.8216
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "WindDirection,"
+        },
+        {
+          "bbox": [
+            429.3598,
+            230.8616,
+            433.44558,
+            240.8216
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 9.96,
+          "text": ""
+        },
+        {
+          "bbox": [
+            435.9599,
+            230.8616,
+            459.17136,
+            240.8216
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "=180"
+        },
+        {
+          "bbox": [
+            459.2398,
+            230.8616,
+            463.21623,
+            240.8216
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 9.96,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 4,
+          "font": "WTYBWF+Symbol",
+          "size": 9.96
+        },
+        {
+          "characters": 18,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Roof Load Wind Direction,  = 0 Wind Direction,  = 180"
+    },
+    {
+      "bbox": [
+        138.72034,
+        240.7016,
+        475.10501,
+        253.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            138.72034,
+            240.7016,
+            330.52753,
+            253.1816
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "AngleCaseClearWindObstructed"
+        },
+        {
+          "bbox": [
+            355.6799,
+            243.2216,
+            475.10501,
+            253.1816
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "ClearWindObstructedWind"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 23,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "Angle Case Clear Wind Obstructed Clear Wind Obstructed Wind"
+    },
+    {
+      "bbox": [
+        149.0399,
+        251.8616,
+        453.51129,
+        263.1416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.0399,
+            251.8616,
+            153.624,
+            261.8216
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 9.96,
+          "text": ""
+        },
+        {
+          "bbox": [
+            231.23976,
+            253.1816,
+            330.17426,
+            263.1416
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "FlowWindFlow"
+        },
+        {
+          "bbox": [
+            367.20071,
+            253.1816,
+            453.51129,
+            263.1416
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "FlowFlow"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 12,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 9.96
+        },
+        {
+          "characters": 8,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": " Flow Wind Flow Flow Flow"
+    },
+    {
+      "bbox": [
+        215.1599,
+        265.7816,
+        461.67144,
+        275.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            215.1599,
+            265.7816,
+            326.25752,
+            275.7416
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "CCCC"
+        },
+        {
+          "bbox": [
+            352.20003,
+            265.7816,
+            461.67144,
+            275.7416
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "CCCC"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 4,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "C C C C C C C C"
+    },
+    {
+      "bbox": [
+        222.36019,
+        268.9934,
+        470.39188,
+        275.9534
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            222.36019,
+            268.9934,
+            335.27357,
+            275.4734
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 6.48,
+          "text": "NWNLNWNL"
+        },
+        {
+          "bbox": [
+            358.79647,
+            269.4734,
+            470.39188,
+            275.9534
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.48,
+          "text": "NWNLNWNL"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 6.48
+        },
+        {
+          "characters": 8,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "NW NL NW NL NW NL NW NL"
+    },
+    {
+      "bbox": [
+        186.00197,
+        279.2216,
+        470.57848,
+        289.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            186.00197,
+            279.2216,
+            470.57848,
+            289.1816
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "A1.20.3-0.5-1.21.20.3-0.5-1.2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "A 1.2 0.3 -0.5 -1.2 1.2 0.3 -0.5 -1.2"
+    },
+    {
+      "bbox": [
+        146.6399,
+        284.9816,
+        155.65674,
+        294.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            146.6399,
+            284.9816,
+            151.61044,
+            294.9416
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "0"
+        },
+        {
+          "bbox": [
+            151.68031,
+            284.9816,
+            155.65674,
+            294.9416
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 9.96,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "0"
+    },
+    {
+      "bbox": [
+        186.2399,
+        292.5416,
+        470.57054,
+        302.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            186.2399,
+            292.5416,
+            470.57054,
+            302.5016
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "B-1.1-0.1-1.1-0.6-1.1-0.1-1.1-0.6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 33,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "B -1.1 -0.1 -1.1 -0.6 -1.1 -0.1 -1.1 -0.6"
+    },
+    {
+      "bbox": [
+        185.9999,
+        304.0616,
+        470.57054,
+        314.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            185.9999,
+            304.0616,
+            470.57054,
+            314.0216
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "A-0.6-1-1-1.50.91.5-0.2-1.2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "A -0.6 -1 -1 -1.5 0.9 1.5 -0.2 -1.2"
+    },
+    {
+      "bbox": [
+        142.9199,
+        309.8216,
+        159.49634,
+        319.7816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            142.9199,
+            309.8216,
+            155.45065,
+            319.7816
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "7.5"
+        },
+        {
+          "bbox": [
+            155.51991,
+            309.8216,
+            159.49634,
+            319.7816
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 9.96,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 9.96
+        },
+        {
+          "characters": 3,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "7.5"
+    },
+    {
+      "bbox": [
+        186.2399,
+        315.5816,
+        470.57054,
+        325.5416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            186.2399,
+            315.5816,
+            470.57054,
+            325.5416
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "B-1.40-1.7-0.81.60.30.8-0.3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "B -1.4 0 -1.7 -0.8 1.6 0.3 0.8 -0.3"
+    },
+    {
+      "bbox": [
+        185.9999,
+        326.9816,
+        470.57054,
+        336.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            185.9999,
+            326.9816,
+            470.57054,
+            336.9416
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "A-0.3-1.3-1.1-1.51.31.60.4-1.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "A -0.3 -1.3 -1.1 -1.5 1.3 1.6 0.4 -1.1"
+    },
+    {
+      "bbox": [
+        144.1199,
+        332.7416,
+        158.17714,
+        342.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.1199,
+            332.7416,
+            154.13054,
+            342.7016
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "15"
+        },
+        {
+          "bbox": [
+            154.20071,
+            332.7416,
+            158.17714,
+            342.7016
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 9.96,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 9.96
+        },
+        {
+          "characters": 2,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "15"
+    },
+    {
+      "bbox": [
+        186.2399,
+        338.5016,
+        470.57054,
+        348.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            186.2399,
+            338.5016,
+            470.57054,
+            348.4616
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "B-1.90-2.1-0.61.80.61.2-0.3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "B -1.9 0 -2.1 -0.6 1.8 0.6 1.2 -0.3"
+    },
+    {
+      "bbox": [
+        185.9999,
+        350.0216,
+        466.73034,
+        359.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            185.9999,
+            350.0216,
+            466.73034,
+            359.9816
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "A-1.5-1.6-1.5-1.71.71.80.5-1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "A -1.5 -1.6 -1.5 -1.7 1.7 1.8 0.5 -1"
+    },
+    {
+      "bbox": [
+        140.3999,
+        355.7816,
+        162.01675,
+        365.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            140.3999,
+            355.7816,
+            157.97075,
+            365.7416
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "22.5"
+        },
+        {
+          "bbox": [
+            158.04032,
+            355.7816,
+            162.01675,
+            365.7416
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 9.96,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 9.96
+        },
+        {
+          "characters": 4,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "22.5"
+    },
+    {
+      "bbox": [
+        186.2399,
+        361.5416,
+        465.17034,
+        371.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            186.2399,
+            361.5416,
+            465.17034,
+            371.5016
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "B-2.4-0.3-2.3-0.92.20.71.30"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "B -2.4 -0.3 -2.3 -0.9 2.2 0.7 1.3 0"
+    },
+    {
+      "bbox": [
+        185.9999,
+        373.0616,
+        466.73034,
+        383.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            185.9999,
+            373.0616,
+            466.73034,
+            383.0216
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "A-1.8-1.8-1.5-1.82.12.10.6-1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "A -1.8 -1.8 -1.5 -1.8 2.1 2.1 0.6 -1"
+    },
+    {
+      "bbox": [
+        144.1199,
+        378.8216,
+        158.17714,
+        388.7816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.1199,
+            378.8216,
+            154.13054,
+            388.7816
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "30"
+        },
+        {
+          "bbox": [
+            154.20071,
+            378.8216,
+            158.17714,
+            388.7816
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 9.96,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 9.96
+        },
+        {
+          "characters": 2,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "30"
+    },
+    {
+      "bbox": [
+        186.2399,
+        384.5816,
+        469.01054,
+        394.5416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            186.2399,
+            384.5816,
+            469.01054,
+            394.5416
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "B-2.5-0.6-2.3-1.12.611.60.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "B -2.5 -0.6 -2.3 -1.1 2.6 1 1.6 0.1"
+    },
+    {
+      "bbox": [
+        185.9999,
+        395.9816,
+        470.57054,
+        405.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            185.9999,
+            395.9816,
+            470.57054,
+            405.9416
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "A-1.8-1.8-1.5-1.82.12.20.7-0.9"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "A -1.8 -1.8 -1.5 -1.8 2.1 2.2 0.7 -0.9"
+    },
+    {
+      "bbox": [
+        140.3999,
+        401.7416,
+        162.01675,
+        411.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            140.3999,
+            401.7416,
+            157.97075,
+            411.7016
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "37.5"
+        },
+        {
+          "bbox": [
+            158.04032,
+            401.7416,
+            162.01675,
+            411.7016
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 9.96,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 9.96
+        },
+        {
+          "characters": 4,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "37.5"
+    },
+    {
+      "bbox": [
+        186.2399,
+        407.5016,
+        469.01054,
+        417.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            186.2399,
+            407.5016,
+            469.01054,
+            417.4616
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "B-2.4-0.6-2.2-1.12.71.11.90.3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "B -2.4 -0.6 -2.2 -1.1 2.7 1.1 1.9 0.3"
+    },
+    {
+      "bbox": [
+        185.9999,
+        419.0215,
+        470.57054,
+        428.9815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            185.9999,
+            419.0215,
+            470.57054,
+            428.9815
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "A-1.6-1.8-1.3-1.82.22.50.8-0.9"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "A -1.6 -1.8 -1.3 -1.8 2.2 2.5 0.8 -0.9"
+    },
+    {
+      "bbox": [
+        144.1199,
+        426.5815,
+        158.17714,
+        436.5415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.1199,
+            426.5815,
+            154.13054,
+            436.5415
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "45"
+        },
+        {
+          "bbox": [
+            154.20071,
+            426.5815,
+            158.17714,
+            436.5415
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 9.96,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 9.96
+        },
+        {
+          "characters": 2,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "45"
+    },
+    {
+      "bbox": [
+        186.2399,
+        432.3415,
+        469.01815,
+        442.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            186.2399,
+            432.3415,
+            469.01815,
+            442.3015
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96,
+          "text": "B-2.3-0.7-1.9-1.22.61.42.10.4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "B -2.3 -0.7 -1.9 -1.2 2.6 1.4 2.1 0.4"
+    },
+    {
+      "bbox": [
+        131.0399,
+        446.4151,
+        155.39194,
+        455.4151
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.0399,
+            446.4151,
+            155.39194,
+            455.4151
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.0,
+          "text": "Notes:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.0
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "Notes:"
+    },
+    {
+      "bbox": [
+        134.4005,
+        458.4151,
+        479.5201,
+        467.4151
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            134.4005,
+            458.4151,
+            141.20638,
+            467.4151
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "1."
+        },
+        {
+          "bbox": [
+            147.84092,
+            458.4151,
+            153.83251,
+            467.4151
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "C"
+        },
+        {
+          "bbox": [
+            153.8369,
+            461.2501,
+            162.78766,
+            467.2501
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.0,
+          "text": "NW"
+        },
+        {
+          "bbox": [
+            167.88007,
+            458.4151,
+            180.8918,
+            467.4151
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "and"
+        },
+        {
+          "bbox": [
+            186.00058,
+            458.4151,
+            191.99218,
+            467.4151
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "C"
+        },
+        {
+          "bbox": [
+            191.9969,
+            461.2501,
+            199.28609,
+            467.2501
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.0,
+          "text": "NL"
+        },
+        {
+          "bbox": [
+            204.3603,
+            458.4151,
+            479.5201,
+            467.4151
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "denotenetpressures(contributionsfromtopandbottomsurfaces)for"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.0
+        },
+        {
+          "characters": 2,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 9.0
+        },
+        {
+          "characters": 65,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "1. CNW and CNL denote net pressures (contributions from top and bottom surfaces) for"
+    },
+    {
+      "bbox": [
+        147.8379,
+        468.3751,
+        354.81077,
+        477.3751
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            147.8379,
+            468.3751,
+            354.81077,
+            477.3751
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "windwardandleewardhalfofroofsurfaces,respectively."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 50,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "windward and leeward half of roof surfaces, respectively."
+    },
+    {
+      "bbox": [
+        134.39749,
+        478.3351,
+        479.74472,
+        487.3351
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            134.39749,
+            478.3351,
+            479.74472,
+            487.3351
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "2.Clearwindflowdenotesrelativelyunobstructedwindflowwithblockagelessthanorequal"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 79,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "2. Clear wind flow denotes relatively unobstructed wind flow with blockage less than or equal"
+    },
+    {
+      "bbox": [
+        147.8379,
+        488.4151,
+        479.6903,
+        497.4151
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            147.8379,
+            488.4151,
+            479.6903,
+            497.4151
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "to50%.Obstructedwindflowdenotesobjectsbelowroofinhibitingwindflow(>50%"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "to 50%. Obstructed wind flow denotes objects below roof inhibiting wind flow (>50%"
+    },
+    {
+      "bbox": [
+        147.83291,
+        498.3751,
+        185.48424,
+        507.3751
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            147.83291,
+            498.3751,
+            185.48424,
+            507.3751
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "blockage)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "blockage)."
+    },
+    {
+      "bbox": [
+        134.39649,
+        508.3351,
+        479.53682,
+        517.3351
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            134.39649,
+            508.3351,
+            479.53682,
+            517.3351
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "3.Forvaluesofebetween7.5°and45°,linearinterpolationispermitted.Forvaluesofeless"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 79,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "3. For values of e between 7.5° and 45°, linear interpolation is permitted. For values of e less"
+    },
+    {
+      "bbox": [
+        147.8369,
+        518.4151,
+        321.20751,
+        527.4151
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            147.8369,
+            518.4151,
+            321.20751,
+            527.4151
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "than7.5°,useMonosloperoofloadcoefficients."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 42,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "than 7.5°, use Monoslope roof load coefficients."
+    },
+    {
+      "bbox": [
+        134.39649,
+        528.3751,
+        479.49314,
+        537.3751
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            134.39649,
+            528.3751,
+            479.49314,
+            537.3751
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "4.Plusandminussignssignifypressuresactingtowardsandawayfromthetoproofsurface,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "4. Plus and minus signs signify pressures acting towards and away from the top roof surface,"
+    },
+    {
+      "bbox": [
+        147.8369,
+        538.3351,
+        193.40405,
+        547.3351
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            147.8369,
+            538.3351,
+            193.40405,
+            547.3351
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "respectively."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "respectively."
+    },
+    {
+      "bbox": [
+        134.39649,
+        548.4151,
+        372.44958,
+        557.4151
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            134.39649,
+            548.4151,
+            372.44958,
+            557.4151
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "5.Allloadcasesshownforeachroofangleshallbeinvestigated."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 55,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "5. All load cases shown for each roof angle shall be investigated."
+    },
+    {
+      "bbox": [
+        134.39649,
+        558.3751,
+        181.89665,
+        567.3751
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            134.39649,
+            558.3751,
+            181.89665,
+            567.3751
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "6.Notation:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "6. Notation:"
+    },
+    {
+      "bbox": [
+        147.8369,
+        570.3751,
+        414.39413,
+        579.3751
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            147.8369,
+            570.3751,
+            414.39413,
+            579.3751
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "L:horizontaldimensionofroof,measuredinthealongwinddirection,m"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "L : horizontal dimension of roof, measured in the along wind direction, m"
+    },
+    {
+      "bbox": [
+        147.8369,
+        582.3751,
+        234.50827,
+        591.3751
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            147.8369,
+            582.3751,
+            234.50827,
+            591.3751
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": "h:meanroofheight,m"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "h : mean roof height, m"
+    },
+    {
+      "bbox": [
+        147.8369,
+        594.3751,
+        255.37444,
+        603.3751
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            147.8369,
+            594.3751,
+            151.52888,
+            603.3751
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 9.0,
+          "text": ""
+        },
+        {
+          "bbox": [
+            153.83688,
+            594.3751,
+            255.37444,
+            603.3751
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": ":directionofwind,degrees"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 9.0
+        },
+        {
+          "characters": 24,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 43,
+      "margin_candidate": null,
+      "text": " : direction of wind, degrees"
+    },
+    {
+      "bbox": [
+        147.8369,
+        607.3351,
+        329.77974,
+        616.3351
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            147.8369,
+            607.3351,
+            152.51699,
+            616.3351
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 9.0,
+          "text": ""
+        },
+        {
+          "bbox": [
+            154.7999,
+            607.3351,
+            329.77974,
+            616.3351
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0,
+          "text": ":angleofplaneofrooffromhorizontal,degrees"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 9.0
+        },
+        {
+          "characters": 41,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 9.0
+        }
+      ],
+      "line": 44,
+      "margin_candidate": null,
+      "text": " : angle of plane of roof from horizontal, degrees"
+    },
+    {
+      "bbox": [
+        125.9999,
+        620.8615,
+        486.13627,
+        630.8215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            620.8615,
+            313.42173,
+            630.8215
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Figure6.2.18(a)Netpressurecoefficient,"
+        },
+        {
+          "bbox": [
+            316.20482,
+            620.8615,
+            322.83552,
+            630.8215
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 9.96,
+          "text": "C"
+        },
+        {
+          "bbox": [
+            330.24041,
+            620.8615,
+            486.13627,
+            630.8215
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "formainwindforceresistingsystem"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 9.96
+        },
+        {
+          "characters": 69,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 45,
+      "margin_candidate": null,
+      "text": "Figure 6.2.18(a) Net pressure coefficient, C for main wind force resisting system"
+    },
+    {
+      "bbox": [
+        322.80027,
+        624.0733,
+        327.46994,
+        630.5533
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            322.80027,
+            624.0733,
+            327.46994,
+            630.5533
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 6.48,
+          "text": "N"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 6.48
+        }
+      ],
+      "line": 46,
+      "margin_candidate": null,
+      "text": "N"
+    },
+    {
+      "bbox": [
+        209.997,
+        631.7815,
+        280.0315,
+        641.7415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            209.997,
+            631.7815,
+            236.66392,
+            641.7415
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "(0.25<"
+        },
+        {
+          "bbox": [
+            239.15849,
+            631.7815,
+            253.51115,
+            641.7415
+          ],
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 9.96,
+          "text": "h/L"
+        },
+        {
+          "bbox": [
+            256.07882,
+            631.7815,
+            280.0315,
+            641.7415
+          ],
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "<1.0)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "KBXMNJ+TimesNewRoman,BoldItalic",
+          "size": 9.96
+        },
+        {
+          "characters": 11,
+          "font": "VETELW+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 47,
+      "margin_candidate": null,
+      "text": "(0.25< h/L < 1.0)"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 48,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 122,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "3170 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   Open Buildings: Monoslope free roofs (q < 45,   = 0, 180)      Roof Angle  Load Case Wind Direction,  = 0 Wind Direction,  = 180 Clear Wind Flow Obstructed Wind Flow Clear Wind Flow Obstructed Wind Flow CNW CNL CNW CNL CNW CNL CNW CNL 0 A 1.2 0.3 -0.5 -1.2 1.2 0.3 -0.5 -1.2 B -1.1 -0.1 -1.1 -0.6 -1.1 -0.1 -1.1 -0.6 7.5 A -0.6 -1 -1 -1.5 0.9 1.5 -0.2 -1.2 B -1.4 0 -1.7 -0.8 1.6 0.3 0.8 -0.3 15 A -0.3 -1.3 -1.1 -1.5 1.3 1.6 0.4 -1.1 B -1.9 0 -2.1 -0.6 1.8 0.6 1.2 -0.3 22.5 A -1.5 -1.6 -1.5 -1.7 1.7 1.8 0.5 -1 B -2.4 -0.3 -2.3 -0.9 2.2 0.7 1.3 0 30 A -1.8 -1.8 -1.5 -1.8 2.1 2.1 0.6 -1 B -2.5 -0.6 -2.3 -1.1 2.6 1 1.6 0.1 37.5 A -1.8 -1.8 -1.5 -1.8 2.1 2.2 0.7 -0.9 B -2.4 -0.6 -2.2 -1.1 2.7 1.1 1.9 0.3 45 A -1.6 -1.8 -1.3 -1.8 2.2 2.5 0.8 -0.9 B -2.3 -0.7 -1.9 -1.2 2.6 1.4 2.1 0.4 Notes:  1. CNW and CNL denote net pressures (contributions from top and bottom surfaces) for windward and leeward half of roof surfaces, respectively.  2. Clear wind flow denotes relatively unobstructed wind flow with blockage less than or equal to 50%. Obstructed wind flow denotes objects below roof inhibiting wind flow (>50% blockage).  3. For values of e between 7.5° and 45°, linear interpolation is permitted. For values of e less than 7.5°, use Monoslope roof load coefficients.  4. Plus and minus signs signify pressures acting towards and away from the top roof surface, respectively.  5. All load cases shown for each roof angle shall be investigated.  6. Notation:  L :  horizontal dimension of roof, measured in the along wind direction, m h :  mean roof height, m   :  direction of wind, degrees   :  angle of plane of roof from horizontal, degrees Figure 6.2.18(a)  Net pressure coefficient, CN for main wind force resisting system  (0.25< h/L < 1.0) BNBC 2020Part VIChapter 2",
+  "raw_text": "3170 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nOpen Buildings: Monoslope free roofs (q < 45,  = 0, 180)\nRoof Load Wind Direction,  = 0 Wind Direction,  = 180\nAngle Case Clear Wind Obstructed Clear Wind Obstructed Wind\n Flow Wind Flow Flow Flow\nC C C C C C C C\nNW NL NW NL NW NL NW NL\nA 1.2 0.3 -0.5 -1.2 1.2 0.3 -0.5 -1.2\n0\nB -1.1 -0.1 -1.1 -0.6 -1.1 -0.1 -1.1 -0.6\nA -0.6 -1 -1 -1.5 0.9 1.5 -0.2 -1.2\n7.5\nB -1.4 0 -1.7 -0.8 1.6 0.3 0.8 -0.3\nA -0.3 -1.3 -1.1 -1.5 1.3 1.6 0.4 -1.1\n15\nB -1.9 0 -2.1 -0.6 1.8 0.6 1.2 -0.3\nA -1.5 -1.6 -1.5 -1.7 1.7 1.8 0.5 -1\n22.5\nB -2.4 -0.3 -2.3 -0.9 2.2 0.7 1.3 0\nA -1.8 -1.8 -1.5 -1.8 2.1 2.1 0.6 -1\n30\nB -2.5 -0.6 -2.3 -1.1 2.6 1 1.6 0.1\nA -1.8 -1.8 -1.5 -1.8 2.1 2.2 0.7 -0.9\n37.5\nB -2.4 -0.6 -2.2 -1.1 2.7 1.1 1.9 0.3\nA -1.6 -1.8 -1.3 -1.8 2.2 2.5 0.8 -0.9\n45\nB -2.3 -0.7 -1.9 -1.2 2.6 1.4 2.1 0.4\nNotes:\n1. CNW and CNL denote net pressures (contributions from top and bottom surfaces) for\nwindward and leeward half of roof surfaces, respectively.\n2. Clear wind flow denotes relatively unobstructed wind flow with blockage less than or equal\nto 50%. Obstructed wind flow denotes objects below roof inhibiting wind flow (>50%\nblockage).\n3. For values of e between 7.5° and 45°, linear interpolation is permitted. For values of e less\nthan 7.5°, use Monoslope roof load coefficients.\n4. Plus and minus signs signify pressures acting towards and away from the top roof surface,\nrespectively.\n5. All load cases shown for each roof angle shall be investigated.\n6. Notation:\nL : horizontal dimension of roof, measured in the along wind direction, m\nh : mean roof height, m\n : direction of wind, degrees\n : angle of plane of roof from horizontal, degrees\nFigure 6.2.18(a) Net pressure coefficient, C for main wind force resisting system\nN\n(0.25< h/L < 1.0)\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

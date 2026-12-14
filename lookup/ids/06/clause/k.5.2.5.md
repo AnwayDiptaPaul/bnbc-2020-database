@@ -1,0 +1,1 @@
+- [For single anchors or anchor groups loaded in tension, the modification factor](../../../records/2a/2a8cf0de0c87abae7be9e99cc651138c80828eb0024d6459caf26b9099399d75.json) · PDF 1277

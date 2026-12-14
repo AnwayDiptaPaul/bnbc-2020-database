@@ -1,0 +1,36 @@
+- [6.10.145 · Round steel HSS nominal shear strength](../records/3c/3c80f4cd9525f194639938ea4fa2ea59c2fc50cd90eef25b3a7137c09e432284.json) · PDF 829
+- [6.10.146a · Round steel HSS shear buckling stress based on shear span](../records/86/861d170794f78c5f0d71845d2fd890349f470da1faaecbeacc448edf75b43fda.json) · PDF 830
+- [6.10.146b · Round steel HSS shear buckling stress based on diameter to thickness](../records/85/85a1628ef03ec14f07c0dacaa1f26d2f3c21c34b28a7f925b6f9098a2ea4234c.json) · PDF 830
+- [6.10.147a · Steel axial force and flexure interaction for axial strength ratio at least 0.2](../records/bb/bb9ce0ee4a3b1080cb7cb67e96c23e1b7385b79ad6da513d2d299fc39451767d.json) · PDF 831
+- [6.10.147b · Steel axial force and flexure interaction for axial strength ratio below 0.2](../records/a9/a963a58c85c114f6272963490ec504f4dd9a31968f82b26c5c05c032aea55d9d.json) · PDF 831
+- [6.10.148 · Doubly symmetric steel beam-column out-of-plane buckling under primarily single-](../records/09/0903fbeef4c6eb736ef0246245756ac0dcf5abd4c12444de8cae48e32840192d.json) · PDF 834
+- [6.10.149 · Steel axial and flexural stress interaction at a critical point](../records/0f/0fb595d641e39b1c1e0053288a30d6dc8d6015044e02063456c8bd8123f72818.json) · PDF 834
+- [6.10.150 · Nominal torsional strength of round and rectangular steel HSS](../records/8d/8d8724ab6c7b4bc270f9d077f37c30c6a87f1468a01ace4a4459ee9e63a7ae6c.json) · PDF 836
+- [6.10.151a · Length-dependent round steel HSS torsional buckling stress](../records/c1/c19df875523165ad76d7509939d83201f6ad8bfbc6fc24fd9166c9b87c10ef29.json) · PDF 836
+- [6.10.151b · Diameter-to-thickness round steel HSS torsional buckling stress](../records/95/9521636aa6c0424707c2c1f77520f9a09aff47e1ac9d6c116e9e9d4724afc096.json) · PDF 836
+- [6.10.152 · Rectangular steel HSS torsional stress at the lowest wall slenderness](../records/a1/a18fe974db3bcf093be20a872b46d283df39308c1b1e416fbbbc3bb26107595f.json) · PDF 837
+- [6.10.153 · Rectangular steel HSS torsional stress at intermediate wall slenderness](../records/91/91ad8ceb6b4120a1e51cadd482b2cfd4cf8f8e37ad7a198ce0b719b550bcbdd9.json) · PDF 837
+- [6.10.154 · Rectangular steel HSS torsional buckling stress at high wall slenderness](../records/f5/f5e573aae81fc05506f8b828626d39dd1e2ba4555be21de12005fab58bd4e3b9.json) · PDF 837
+- [6.10.155 · Steel HSS combined axial force flexure shear and torsion interaction](../records/ca/ca6a10e945300a796e1729911586733fa58973ef374de01cab9dcdf1f89f3458.json) · PDF 837
+- [6.10.156 · Non-HSS steel torsion and combined stress limit for normal yielding](../records/c6/c668338bbb9ba7f27e8d7ac615970bb7360f8304ffdd0462a7d61820ec177453.json) · PDF 839
+- [6.10.157 · Non-HSS steel torsion and combined stress limit for shear yielding](../records/f5/f579c76990a835bd3232dbdf4159cd39d4117747d159b7c018e789bd4d817591.json) · PDF 839
+- [6.10.158 · Non-HSS steel torsion and combined stress limit for buckling](../records/2f/2fb26cd2603fbf517712fb7c0530558407126b0f0a4fad2f89a62edc7c15d2fb.json) · PDF 839
+- [6.10.159 · End-loaded fillet weld effective length factor](../records/29/2989ee82dd1f7313ddcd0f64b20b2678670517f49c051add04bf0b6532237d26.json) · PDF 849
+- [6.10.160 · Welded joint base-metal nominal strength](../records/cc/cc2f1d68ecba7eea0e342e55f8702563fa3b773dcee5041ba4afa996cf0e29b2.json) · PDF 855
+- [6.10.161 · Welded joint weld-metal nominal strength](../records/d3/d3580da500f37142aca6d318ea09b817c52a4f7892628eed8b2faef0fa891e06.json) · PDF 855
+- [6.10.162 · In-plane concentric linear fillet weld group nominal strength](../records/f8/f8ea166d1d97624eaa0da0e3ca5e3da4977b8dcda2a316d64180423feffe770f.json) · PDF 855
+- [6.10.163 · Directional stress for an in-plane concentric linear fillet weld group](../records/09/09da92313994d94b54045177d402815623191438ad4913bd441723970ad09d93.json) · PDF 855
+- [6.10.164 · Instantaneous centre weld group nominal strength components](../records/5c/5c194514cc798eaa700208507ce92a9643a2792da3d25cbc1c195ae913f198c2.json) · PDF 856
+- [6.10.165 · In-plane weld element stress by the instantaneous centre method](../records/00/00bf2de77a1e702201d708b04e46adfe2e22c9f36d1c2018fc61160a9fbc2cc7.json) · PDF 856
+- [6.10.166 · Instantaneous centre weld element deformation factor](../records/5f/5f5623352fed8ff30eb66f9850ec5bbf656e56115ab5e17fc3c9705eefde9317.json) · PDF 856
+- [6.10.167a · Direct sum for longitudinal and transverse fillet welds](../records/2b/2bce541762845a7a8a7e3e8065db1a09b34a966d6048a64c592eeeb1439c791b.json) · PDF 857
+- [6.10.167b · Weighted sum for longitudinal and transverse fillet welds](../records/14/14b1ffde24ab733f44476c2c8080532efd38535eee4c248679084948730c98a8.json) · PDF 857
+- [6.10.168 · Snug-tight or pretensioned bolt tension or shear rupture strength](../records/b7/b749d6dbdcdf0ae7b3ddec5139e1fe0f171d4c969c42085650f74e237df8d35c.json) · PDF 863
+- [6.10.169 · Bearing-type bolt tensile strength under combined shear and tension](../records/cb/cb4e40670be5426bbe868190f24719bb6d87b8f92e775c542ced6151a31e71b8.json) · PDF 863
+- [6.10.170a · LRFD bolt tension stress with concurrent shear](../records/15/15446531e416c000bbcbd71d74c1b7c098d91b0961d9d6ee9e1b94d54f0f1449.json) · PDF 863
+- [6.10.170b · ASD bolt tension stress with concurrent shear](../records/c9/c9502546c4ad7209894fbcaa3f8dde7b815babeac28101b2ce1807d875bed976.json) · PDF 863
+- [6.10.171 · High-strength bolt nominal slip resistance](../records/f1/f18fde374bcdf001fff102c6ab5300e19143e9609c394fd962b6d3b1852fdb1e.json) · PDF 864
+- [6.10.172a · LRFD slip resistance reduction for applied bolt tension](../records/ad/ada16956349afe68ba03ee58be04b25b14d9c161f54fd3b54d68618e63f0145f.json) · PDF 865
+- [6.10.172b · ASD slip resistance reduction for applied bolt tension](../records/db/db35a985298d965d8fb287f5453b692a65613396697a0d43af45bf7368a66eb4.json) · PDF 865
+- [6.10.173a · Bolt-hole bearing strength when service deformation matters](../records/b7/b79bc4576e22e15b08230e3b7458db1eaff6ece09997f99cd6a5a1399d7d753c.json) · PDF 866
+- [6.10.173b · Bolt-hole bearing strength when service deformation does not govern](../records/a5/a5ba152c1499f217e0f268b4ba6c31c48d45d967f90a125eb2e50a4f96784ba2.json) · PDF 866

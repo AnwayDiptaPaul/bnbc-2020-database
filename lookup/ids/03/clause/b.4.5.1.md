@@ -1,0 +1,1 @@
+- [Criteria for kitchen shall follow the basic guidelines of Part 3 Chapter 1.](../../../records/bf/bf1286eae7f76ea19548f78d1a507a85337fbfbff1384c0b058ee12460d32121.json) · PDF 179

@@ -1,0 +1,42 @@
+# terms-and-abbreviations
+
+- [ROAD](../records/03/03e85956da730a36bb00e4912bec52568754947c462bbfc5b978760365c801df.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:road`
+- [Road Level](../records/5e/5e6c4ce1a65b53362ca033d531377ed4b770516a9e65a4fd74cb8b695a875d4b.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:road-level:pdf-0010-line-0033`
+- [ROAD LINE](../records/32/323fe9be4c0ca3b3d7e63c6501d6749b02a2ce0b42e65dd561e3e7adbd527601.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:road-line`
+- [Roof](../records/03/0300f0badbdd70a94b26cebcd2f0d7f4c9a0a23d21b05a4b77ba56392c0f1eeb.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:roof:pdf-0010-line-0036`
+- [ROOM HEIGHT](../records/a7/a7e87d98e9bbe22a11c52519513b64913262ef7bbf3abf2938386ddb9cee13e9.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:room-height`
+- [ROOT OF JOINT](../records/f3/f371fef64fddbb8b16e14dc5679818f94f9bfff5ea223fe30bb642f0337278d0.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:root-of-joint:pdf-0760-line-0016`
+- [ROPING MULTIPLE](../records/dc/dcc6f8aef3b8846f5c840d744078ffd73abe0b5d99bbad8e67485bf53a2bf5a6.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:roping-multiple:pdf-0255-line-0023`
+- [ROTATION CAPACITY](../records/ef/efdc620cd3af2903102ef2c8030fedb6861036fe7be36e504d6f93d51535e21b.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:rotation-capacity:pdf-0760-line-0018`
+- [RS · Rolled Steel](../records/c5/c563f0799ac48a3b57af1c4ba59447812055dad7aea6f243bd01562b8beb2c5e.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:RS`
+- [RSJ · Rolled Steel Joist](../records/86/86b759001aff54d391b5cd23cf77605afdb784b7e218b8c6af6b79cb7650b9f2.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:RSJ`
+- [RUPTURE STRENGTH](../records/ce/ce1687dcf86ee47d1ee8beb3a6ec1d03364980d1dea24cceef2e9d715c49c4b1.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:rupture-strength:pdf-0760-line-0022`
+- [SAFETY FACTOR, |](../records/4e/4e73f1b9ebe8f655d4a9a3beb34f8ad10b277f8d3756b59e475d7ad899f0a712.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:safety-factor:pdf-0760-line-0024`
+- [SAFETY GEAR](../records/10/1008caae3f4ca6928f40f5ae5147b7864ec0e0fdb2b1be3abbc5be18fd303005.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:safety-gear:pdf-0255-line-0028`
+- [SANCTIONED PLAN](../records/10/1054fed5cc50ec15b0d2535e21a836041d137c434845cbe6c0daec516c60e4a6.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:sanctioned-plan`
+- [SECOND-ORDER ANALYSIS](../records/60/60b0f7706e53d0b4b2d943e17f39835bd955101fe7f536f86be3a65feac79f50.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:second-order-analysis:pdf-0760-line-0029`
+- [SECOND-ORDER EFFECT](../records/42/42267aeddefa95abed89b26e3349c2d42c986c8c69f96752f56ffe96e053eb1f.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:second-order-effect:pdf-0760-line-0033`
+- [SEISMIC DESIGN CATEGORY](../records/15/15970dab168681e3225cd48cb0cdc87ad2f0a94363e5761cb801bf1590664c3d.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:seismic-design-category:pdf-0760-line-0036`
+- [SEISMIC DESIGN CATEGORY](../records/b7/b754af1567f631664f065240af01dda3bca338fb7ab2c65dcb2320cb88c0cdd3.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:seismic-design-category:pdf-0053-line-0018`
+- [SEISMIC LOAD RESISTING SYSTEM (SLRS)](../records/17/17dedcc345abe8f4faf18d73c33c194c9a0d8ade4bf07ec90c3a65e75a63997c.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:seismic-load-resisting-system-slrs:pdf-0760-line-0039`
+- [SEISMIC RESPONSE MODIFICATION COEFFICIENT](../records/cd/cd6e665806b4f928156a0fe49db84ab733aded5634852d09dee3fe1627b20b46.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:seismic-response-modification-coefficient:pdf-0761-line-0002`
+- [SEISMIC USE GROUP](../records/81/81b4497f6860f8460c9bff7156d5c508edad3451dff4e944d5245902dedb0c63.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:seismic-use-group:pdf-0761-line-0004`
+- [SEISMIC-FORCE-RESISTING SYSTEM](../records/6e/6eda59b1191f7f5678f6bdb1ab6ecf428325a6bbf770884bf15591e244cd0518.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:seismic-force-resisting-system:pdf-0053-line-0021`
+- [Separate Space Condition](../records/6f/6fbc4b5a1ba020b17773b70adf535a817d8e78f3893c6a23b658ca6e129bd3fa.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:separate-space-condition:pdf-0011-line-0005`
+- [Separated Occupancy](../records/b9/b9ce730f77292e93eaca4f64a87c1f42e3da040f12d76b1cc234ca63e1623237.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:separated-occupancy:pdf-0011-line-0002`
+- [Separation Wall](../records/77/77de89262c462792c62cc6867709ecfd6e9dcd76d32bdfbf0a21f2663c6656b2.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:separation-wall:pdf-0011-line-0007`
+- [SERVICE LIFT](../records/4d/4daa754dd2b2458e58ef51f86af0b72965d941eda5f8e3700ab8a910dcf3ae97.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:service-lift:pdf-0255-line-0034`
+- [SERVICE LOAD](../records/24/2460594d4ebf286674e80bcbfb377728795822c964b8c634a145cf15c3ec0a0e.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:service-load:pdf-0761-line-0008`
+- [SERVICE LOAD COMBINATION](../records/f3/f31e7ca4a8362d81c00817ef2009cf07d59393013e8167c3f478051d3e1fa2f4.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:service-load-combination:pdf-0761-line-0006`
+- [SERVICE ROAD](../records/51/518939c176176425584c14cab9f96dc4fa140b576ad395e1acf3bd44123675e2.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:service-road`
+- [SERVICEABILITY LIMIT STATE](../records/cb/cb6f9581320db7787db068e8b1bd6d03343b9c7a84150e97194dbd1cca560d1e.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:serviceability-limit-state:pdf-0761-line-0010`
+- [SETBACK LINE](../records/bb/bbd2888053ac4af6415a9ffd04998d7599a3b7799b2a66fe2f44395f6ed54b5d.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:setback-line`
+- [SHEAR BUCKLING](../records/10/1009c32533cf71d3a2553574e0db0f0921ea0f6bb8c8bc90468e55ed59a9c918.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:shear-buckling:pdf-0761-line-0015`
+- [SHEAR CONNECTOR](../records/4d/4d8f8fd31ebf10de187432e31a64b951e05adcdf0a0d7471ed5cbc67b23c0e5e.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:shear-connector:pdf-0761-line-0018`
+- [SHEAR CONNECTOR STRENGTH](../records/2f/2fd5d59f368abf15033e14045200167aa5f31a076905e29a6803cd424dddd047.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:shear-connector-strength:pdf-0761-line-0022`
+- [SHEAR RUPTURE](../records/41/4115906bf99429c5d5cb729abd85988197a0ba5669faa1c9f20cddee3f77734e.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:shear-rupture:pdf-0761-line-0026`
+- [SHEAR WALL](../records/ae/aeaa095a9a64437aa80b248a6fdd912cab173941d6c271694c8f7128bbbc59ac.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:shear-wall:pdf-0761-line-0027`
+- [SHEAR WALL](../records/7e/7e25c8ec9c91764b5966df40ea8613fc30f8375b7ce1794004fa9537e43558a0.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:shear-wall:pdf-0053-line-0024`
+- [SHEAR YIELDING](../records/92/92859e811f6acc1c0cd4b33fea65615c2ec9830e0364b9d07fc04135ca03cfce.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:shear-yielding:pdf-0761-line-0030`
+- [SHEAR YIELDING (PUNCHING)](../records/7b/7b51604ba48b7712792f53b5323a454e906d8677c590023a060bd97cc6eb7280.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:shear-yielding-punching:pdf-0761-line-0031`
+- [SHEAVE](../records/cb/cb0a54c1e1d3091de66fee87df0e0e3d7acf0dbcc7503d99d1da0b21ad3b2da7.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:sheave:pdf-0256-line-0002`

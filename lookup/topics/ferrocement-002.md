@@ -1,0 +1,42 @@
+# ferrocement
+
+- [Admixture](../records/10/1038a807c97ce9bfd948143340cb90b6abf73a281acfe6d811081a5fda3e150b.json) · `bnbc:2020:p06:chapter:12:clause:12.7.4.3`
+- [Admixtures](../records/44/44fdfe99e3e27a17b29ebecf5d5d8c6d1b02f65d5961dafb0f4622cb68c8ba92.json) · `bnbc:2020:p06:chapter:12:clause:12.3.4`
+- [Aggregates](../records/04/043d6208bbf4476600eecd508cd112ad2639c66eabfe8ff870de523e71bd66d9.json) · `bnbc:2020:p06:chapter:12:clause:12.3.2`
+- [All members shall also be designed to satisfy serviceability criteria in](../records/fa/fa861af3449977360f8746a2b948b7185b3aaed401ee9b7ac8fd937b6a8f8171.json) · `bnbc:2020:p06:chapter:12:clause:12.4.1.4`
+- [Allowable compressive stress](../records/3a/3a3790869c1c8d697b5e9d0935a73d57ecbb5f4b5824f21fa216b1d749d1b8c7.json) · `bnbc:2020:p06:chapter:12:clause:12.4.3.3`
+- [Allowable tensile stress](../records/b5/b5df0c195bd7eba7706c6a16bbd3636cbf96c6f8d552ac45e691c83a1f7bfd16.json) · `bnbc:2020:p06:chapter:12:clause:12.4.3.2`
+- [Armature system](../records/18/18bccf01ed5d0179831da87e38b3bfbc3cfcf0ce8dbd54978b1da487e80ff1ea.json) · `bnbc:2020:p06:chapter:12:clause:12.5.2.1`
+- [Bars, wires and prestressing strands](../records/0c/0cfb1006e8c334e3f71a0218086d58a32ccf3fcfa44ea12419ba0522c65ba4cc.json) · `bnbc:2020:p06:chapter:12:clause:12.3.6.4`
+- [Blemish and Stain Removal](../records/1a/1a3d6e418b90a007a44f7812fa7cbbb84aa94350f45a5342962c9d31b886959e.json) · `bnbc:2020:p06:chapter:12:clause:12.6.2`
+- [Cement](../records/59/596876340088c9a3b2a74861cafc22d7cbc2a956212012aa1efe1d5ddb03b41a.json) · `bnbc:2020:p06:chapter:12:clause:12.3.1`
+- [Cleaning](../records/04/046fd52fa28522f36ac986bcac97ed5dec686e0a91f180867120e811d2a42093.json) · `bnbc:2020:p06:chapter:12:clause:12.7.3.4`
+- [Closed-mould system](../records/42/421cc12be11fc37e44573588b837c008b98f09f7d7ee25fc291ce635665ecbba.json) · `bnbc:2020:p06:chapter:12:clause:12.5.2.2`
+- [Coatings](../records/6e/6e168069426ca1fe5c6481fd920efa82d1d73698207ca8b7fc1484699dc7284e.json) · `bnbc:2020:p06:chapter:12:clause:12.6.3.3`
+- [Common Types of Damage](../records/c1/c1306945c8ce6354970a367715c087e14f2aa15a7639a9b653657c4d8ed7bcc8.json) · `bnbc:2020:p06:chapter:12:clause:12.7.1`
+- [Compression](../records/43/4316c431c5037771b4f6023b8f2417f01771bf58aaf7a80b1b8300667cf13f83.json) · `bnbc:2020:p06:chapter:12:clause:12.4.2.3`
+- [Compressive strength and static modulus of elasticity of mortar](../records/1e/1e6af5272b52c188e08dd9d2b41918d2f7f7678bc2de1e3b5bf5756a4283b8ed.json) · `bnbc:2020:p06:chapter:12:clause:12.8.2.1`
+- [Construction blemishes](../records/9d/9df815fc89b37139f38132ab9199d7899f893d351592dbb04377297a139088b4.json) · `bnbc:2020:p06:chapter:12:clause:12.6.2.2`
+- [Construction Methods](../records/18/1821c01fa12f4847c66f2a61f1435df0d392142ef09df13d8f865ac9c48914f8.json) · `bnbc:2020:p06:chapter:12:clause:12.5.2`
+- [Corrosion durability](../records/3c/3ce794508ad0645fcda420e0cbe6f8c964279e9d81682a05f3d3cb2ed9b87bb3.json) · `bnbc:2020:p06:chapter:12:clause:12.4.4.3`
+- [Crack width limitations](../records/2d/2ddff4ff3efdc20a7389c643e9d43b8c2288446788563bfbb83770199358f7e3.json) · `bnbc:2020:p06:chapter:12:clause:12.4.4.1`
+- [Cracks](../records/bd/bdd53b8a33004af3045c2d8d3b5b12e5df153f453fa2dc08984073266fe74537.json) · `bnbc:2020:p06:chapter:12:clause:12.7.3.5`
+- [Cracks and local fractures](../records/1e/1ef9206475f3fec2909e303ec56a6b36cbad76664f3f1b110d9e3b7a75bb9b5f.json) · `bnbc:2020:p06:chapter:12:clause:12.7.1.4`
+- [Curing](../records/2b/2bf0d72f042f4c78406c2f15f281810e692b11d7f5ad223fa7104ec696bf83bc.json) · `bnbc:2020:p06:chapter:12:clause:12.5.1.5`
+- [Curing](../records/aa/aa394bbf594e8a51901ecd058a9cd2506a1af7eed1b780a1bc2006656ff50ae2.json) · `bnbc:2020:p06:chapter:12:clause:12.7.5.6`
+- [Damage Repair](../records/c8/c8334f6d77c5c0ba6edb8cf8d36eb6a67f21495bb19dfd103ac64b22fc72a869.json) · `bnbc:2020:p06:chapter:12:clause:12.7`
+- [Deflection limitation](../records/21/213819231269f2b8e1b6bf81cc291edaa87752f0bff2a42f7727ed1bd9c86798.json) · `bnbc:2020:p06:chapter:12:clause:12.4.4.4`
+- [Delaminations](../records/f1/f12dd9fd21dbc19893f0b70974206881a963d0988393ac4a2c4c8adaa38cf3d0.json) · `bnbc:2020:p06:chapter:12:clause:12.7.1.1`
+- [Design](../records/18/18ca6632267dbc2826f4b43391b85e827cc556f50403fcfcbe32c6ffdbb7a4ae.json) · `bnbc:2020:p06:chapter:12:clause:12.4`
+- [Design Aids](../records/50/5015d4d6861f1398e70781906772cb80eedca5bcb9d65cbcea749d1561829875.json) · `bnbc:2020:p06:chapter:12:clause:12.4.6`
+- [Discontinuous fibres and nonmetallic reinforcement](../records/da/dad75c4bffa5f7290681c45e0395920f8c5af91ac7c091afa13dd744f7b10f05.json) · `bnbc:2020:p06:chapter:12:clause:12.3.6.5`
+- [Efflorescence:](../records/9e/9ef5b0318c49494550aeab71d05e37ac5b314d991528f3707521d81817ec6560.json) · `bnbc:2020:p06:chapter:12:clause:12.6.2.4`
+- [Evaluation of Damage](../records/14/1404a6fa6151fbbc4bb5a00a9163c9b0e784ac9a6d668fcce1f23719be7d1b72.json) · `bnbc:2020:p06:chapter:12:clause:12.7.2`
+- [Evaluation of damage shall take into consideration its extent, cause, and](../records/eb/ebaaa77fa5bd15e0ce6d34f5a9efcea8bb185bc13013bdfafa10ffd161252c82.json) · `bnbc:2020:p06:chapter:12:clause:12.7.2.1`
+- [Expanded metal mesh reinforcement](../records/7e/7e2ecf08974fff57b8dc817a861f749853213c6c0463ebb2b0c70c38469b819c.json) · `bnbc:2020:p06:chapter:12:clause:12.3.6.3`
+- [Fabrication](../records/22/2214d26d04dc277c0297260aa6072239b5f3cb2b1ec3b1e137f855fa931c73f5.json) · `bnbc:2020:p06:chapter:12:clause:12.5`
+- [Fatigue stress range](../records/c7/c757d5aeba7ff95c35ff34509e77c00d82c582c846b2613597ff0255e050a23f.json) · `bnbc:2020:p06:chapter:12:clause:12.4.4.2`
+- [Ferrocement members may alternatively be designed using service loads and](../records/71/711b12743a7b6c072e23e18d0e6941da90d333eedd17045d4c50b69b5cf2405e.json) · `bnbc:2020:p06:chapter:12:clause:12.4.1.3`
+- [Finishing](../records/78/789d7b39779ed5104ac042c7b290b6ebaa29cadd35432508088b57f1531b25d0.json) · `bnbc:2020:p06:chapter:12:clause:12.5.1.4`
+- [Flexural strength of ferrocement](../records/f5/f57aebf89979786c39bd0dff44fcdca82ec87bd46975e3dd3527229b0e33dbf9.json) · `bnbc:2020:p06:chapter:12:clause:12.8.2.2`
+- [Flexure](../records/d8/d84fd2061d8919680049d0c0710ea3ab648dff9352c3b9716d97f3358599f68e.json) · `bnbc:2020:p06:chapter:12:clause:12.4.2.1`

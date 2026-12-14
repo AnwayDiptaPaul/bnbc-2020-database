@@ -1,0 +1,1 @@
+- [Size of Plot](../../../records/c4/c47025c42c1b2afbda170f58e3c54f7ec14886462a090d037abea7370d1d13df.json) · PDF 177

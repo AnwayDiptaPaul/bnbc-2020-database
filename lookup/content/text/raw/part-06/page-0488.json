@@ -1,0 +1,1181 @@
+{
+  "clean_text": "3536 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n6.5.6.6 Factored moments in middle strips\n6.5.6.6.1 That portion of negative and positive factored moments not resisted by\ncolumn strips shall be proportionately assigned to corresponding half middle strips.\n6.5.6.6.2 Each middle strip shall be proportioned to resist the sum of the\nmoments assigned to its two half middle strips.\n6.5.6.6.3 A middle strip adjacent to and parallel with a wall-supported edge shall\nbe proportioned to resist twice the moment assigned to the half middle strip\ncorresponding to the first row of interior supports.\n6.5.6.7 Modification of factored moments\nModification of negative and positive factored moments by 10 percent shall be\npermitted provided the total static moment for a panel, , in the direction\nconsidered is not less than that required by Eq. 6.6.84.\npo\n6.5.6.8 Factored shear in slab systems with beams\n6.5.6.8.1 Beams with α l 2 /l 1 equal to or greater than 1.0 shall be proportioned\nf1\nto resist shear caused by factored loads on tributary areas which are bounded by 45o\nlines drawn from the corners of the panels and the centerlines of the adjacent panels\nparallel to the long sides (Figure 6.6.21).\nFigure 6.6.21 Tributary area for shear on an interior beam\n6.5.6.8.2 In proportioning beams with α l 2 /l 1 less than 1.0 to resist shear, linear\nf1\ninterpolation, assuming beams carry no load at α 0, shall be permitted.\nf1\nBNBC 2020 Part VI Chapter 6",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25507,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25507,
+            83.8923
+          ],
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0,
+          "text": "3536evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "3536 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.33159,
+        307.80776,
+        107.8646
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            97.33159,
+            307.80776,
+            107.8646
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "6.5.6.6Factoredmomentsinmiddlestrips"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "6.5.6.6 Factored moments in middle strips"
+    },
+    {
+      "bbox": [
+        125.9989,
+        114.91968,
+        484.65405,
+        125.8646
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            114.91968,
+            163.26295,
+            125.47968
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.5.6.6.1"
+        },
+        {
+          "bbox": [
+            179.99911,
+            115.33159,
+            484.65405,
+            125.8646
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Thatportionofnegativeandpositivefactoredmomentsnotresistedby"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "6.5.6.6.1 That portion of negative and positive factored moments not resisted by"
+    },
+    {
+      "bbox": [
+        125.9989,
+        127.33159,
+        476.2649,
+        137.86489
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            127.33159,
+            476.2649,
+            137.86489
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "columnstripsshallbeproportionatelyassignedtocorrespondinghalfmiddlestrips."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "column strips shall be proportionately assigned to corresponding half middle strips."
+    },
+    {
+      "bbox": [
+        125.9997,
+        145.75998,
+        484.54617,
+        156.70489
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9997,
+            145.75998,
+            163.26374,
+            156.31998
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.5.6.6.2"
+        },
+        {
+          "bbox": [
+            179.9999,
+            146.17189,
+            484.54617,
+            156.70489
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Eachmiddlestripshallbeproportionedtoresistthesumofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "6.5.6.6.2 Each middle strip shall be proportioned to resist the sum of the"
+    },
+    {
+      "bbox": [
+        125.9997,
+        159.13189,
+        323.74554,
+        169.6649
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9997,
+            159.13189,
+            323.74554,
+            169.6649
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "momentsassignedtoitstwohalfmiddlestrips."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 40,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "moments assigned to its two half middle strips."
+    },
+    {
+      "bbox": [
+        125.9997,
+        177.79998,
+        484.71995,
+        188.7449
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9997,
+            177.79998,
+            163.26374,
+            188.35998
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.5.6.6.3"
+        },
+        {
+          "bbox": [
+            182.63992,
+            178.2119,
+            484.71995,
+            188.7449
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Amiddlestripadjacenttoandparallelwithawall-supportededgeshall"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "6.5.6.6.3 A middle strip adjacent to and parallel with a wall-supported edge shall"
+    },
+    {
+      "bbox": [
+        125.99371,
+        191.17179,
+        484.52763,
+        201.7049
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99371,
+            191.17179,
+            484.52763,
+            201.7049
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "beproportionedtoresisttwicethemomentassignedtothehalfmiddlestrip"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "be proportioned to resist twice the moment assigned to the half middle strip"
+    },
+    {
+      "bbox": [
+        125.9987,
+        204.1318,
+        336.58608,
+        214.6648
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9987,
+            204.1318,
+            336.58608,
+            214.6648
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "correspondingtothefirstrowofinteriorsupports."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 45,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "corresponding to the first row of interior supports."
+    },
+    {
+      "bbox": [
+        125.9987,
+        223.2118,
+        306.24747,
+        233.7448
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9987,
+            223.2118,
+            306.24747,
+            233.7448
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "6.5.6.7Modificationoffactoredmoments"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "6.5.6.7 Modification of factored moments"
+    },
+    {
+      "bbox": [
+        125.9987,
+        242.17179,
+        486.10491,
+        252.7048
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9987,
+            242.17179,
+            486.10491,
+            252.7048
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Modificationofnegativeandpositivefactoredmomentsby10percentshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "Modification of negative and positive factored moments by 10 percent shall be"
+    },
+    {
+      "bbox": [
+        125.99444,
+        255.1318,
+        486.09486,
+        265.6648
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99444,
+            255.1318,
+            486.09486,
+            265.6648
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "permittedprovidedthetotalstaticmomentforapanel,,inthedirection"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "permitted provided the total static moment for a panel, , in the direction"
+    },
+    {
+      "bbox": [
+        125.99544,
+        268.2118,
+        353.86405,
+        278.7448
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99544,
+            268.2118,
+            353.86405,
+            278.7448
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "consideredisnotlessthanthatrequiredbyEq.6.6.84."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 47,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "considered is not less than that required by Eq. 6.6.84."
+    },
+    {
+      "bbox": [
+        392.39931,
+        263.27348,
+        405.2437,
+        273.83348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            392.39931,
+            263.27348,
+            401.36879,
+            273.83348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            400.79932,
+            265.46948,
+            405.2437,
+            273.02948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "o"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "po"
+    },
+    {
+      "bbox": [
+        125.99629,
+        287.1718,
+        340.32774,
+        297.7048
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99629,
+            287.1718,
+            340.32774,
+            297.7048
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "6.5.6.8Factoredshearinslabsystemswithbeams"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 42,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "6.5.6.8 Factored shear in slab systems with beams"
+    },
+    {
+      "bbox": [
+        125.99928,
+        304.52197,
+        484.5339,
+        316.79997
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99928,
+            305.71988,
+            163.26333,
+            316.27988
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.5.6.8.1"
+        },
+        {
+          "bbox": [
+            179.99949,
+            306.1318,
+            230.49559,
+            316.6648
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Beamswith"
+        },
+        {
+          "bbox": [
+            235.55937,
+            304.52197,
+            252.77041,
+            316.79997
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 12.278,
+          "text": "αl"
+        },
+        {
+          "bbox": [
+            253.67933,
+            308.53803,
+            257.25353,
+            315.70003
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 7.162,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            258.23955,
+            304.52197,
+            265.05314,
+            316.79997
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 12.278,
+          "text": "/l"
+        },
+        {
+          "bbox": [
+            265.1993,
+            308.53803,
+            268.77349,
+            315.70003
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 7.162,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            273.8392,
+            306.1318,
+            484.5339,
+            316.6648
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "equaltoorgreaterthan1.0shallbeproportioned"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 7.162
+        },
+        {
+          "characters": 51,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        },
+        {
+          "characters": 4,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 12.278
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "6.5.6.8.1 Beams with α l 2 /l 1 equal to or greater than 1.0 shall be proportioned"
+    },
+    {
+      "bbox": [
+        243.11933,
+        311.64233,
+        249.93336,
+        318.82433
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            243.11933,
+            311.64233,
+            245.11213,
+            318.82433
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 7.182,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            246.35916,
+            311.65803,
+            249.93336,
+            318.82003
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 7.162,
+          "text": "1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 7.162
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 7.182
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "f1"
+    },
+    {
+      "bbox": [
+        125.99728,
+        318.5366,
+        484.43262,
+        329.7448
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99728,
+            319.21179,
+            480.93223,
+            329.7448
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "toresistshearcausedbyfactoredloadsontributaryareaswhichareboundedby45"
+        },
+        {
+          "bbox": [
+            480.95923,
+            318.5366,
+            484.43262,
+            325.4966
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 6.96,
+          "text": "o"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 6.96
+        },
+        {
+          "characters": 69,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "to resist shear caused by factored loads on tributary areas which are bounded by 45o"
+    },
+    {
+      "bbox": [
+        125.99395,
+        332.17179,
+        484.56156,
+        342.70479
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99395,
+            332.17179,
+            484.56156,
+            342.70479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "linesdrawnfromthecornersofthepanelsandthecenterlinesoftheadjacentpanels"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "lines drawn from the corners of the panels and the centerlines of the adjacent panels"
+    },
+    {
+      "bbox": [
+        125.98938,
+        345.1318,
+        297.22126,
+        355.66479
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98938,
+            345.1318,
+            297.22126,
+            355.66479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "paralleltothelongsides(Figure6.6.21)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 37,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "parallel to the long sides (Figure 6.6.21)."
+    },
+    {
+      "bbox": [
+        184.55489,
+        594.8518,
+        427.57231,
+        605.38479
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            184.55489,
+            594.8518,
+            427.57231,
+            605.38479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Figure6.6.21Tributaryareaforshearonaninteriorbeam"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 49,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "Figure 6.6.21 Tributary area for shear on an interior beam"
+    },
+    {
+      "bbox": [
+        126.00036,
+        613.28197,
+        484.58056,
+        625.55997
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00036,
+            614.47988,
+            163.26441,
+            625.03988
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.5.6.8.2"
+        },
+        {
+          "bbox": [
+            180.00056,
+            614.8918,
+            300.09606,
+            625.4248
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "Inproportioningbeamswith"
+        },
+        {
+          "bbox": [
+            304.5611,
+            613.28197,
+            321.77214,
+            625.55997
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 12.278,
+          "text": "αl"
+        },
+        {
+          "bbox": [
+            322.68106,
+            617.29803,
+            326.25526,
+            624.46003
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 7.162,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            327.24127,
+            613.28197,
+            334.05487,
+            625.55997
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 12.278,
+          "text": "/l"
+        },
+        {
+          "bbox": [
+            334.20103,
+            617.29803,
+            337.77522,
+            624.46003
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 7.162,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            342.24097,
+            614.8918,
+            484.58056,
+            625.4248
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "lessthan1.0toresistshear,linear"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 7.162
+        },
+        {
+          "characters": 55,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        },
+        {
+          "characters": 4,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 12.278
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "6.5.6.8.2 In proportioning beams with α l 2 /l 1 less than 1.0 to resist shear, linear"
+    },
+    {
+      "bbox": [
+        312.12106,
+        620.40233,
+        318.93509,
+        627.58433
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            312.12106,
+            620.40233,
+            314.11386,
+            627.58433
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 7.182,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            315.36089,
+            620.41803,
+            318.93509,
+            627.58003
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 7.162,
+          "text": "1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 7.162
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 7.182
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "f1"
+    },
+    {
+      "bbox": [
+        125.99836,
+        627.32187,
+        443.86749,
+        639.59987
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99836,
+            628.93169,
+            322.35624,
+            639.46479
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "interpolation,assumingbeamscarrynoloadat"
+        },
+        {
+          "bbox": [
+            326.52029,
+            627.32187,
+            332.95399,
+            639.59987
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 12.278,
+          "text": "α"
+        },
+        {
+          "bbox": [
+            343.9199,
+            627.32187,
+            350.64771,
+            639.59987
+          ],
+          "font": "HLMZKI+Symbol",
+          "size": 12.278,
+          "text": ""
+        },
+        {
+          "bbox": [
+            352.91932,
+            627.32187,
+            362.11032,
+            639.59987
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 12.278,
+          "text": "0,"
+        },
+        {
+          "bbox": [
+            366.11986,
+            628.93169,
+            443.86749,
+            639.4647
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533,
+          "text": "shallbepermitted."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "HLMZKI+Symbol",
+          "size": 12.278
+        },
+        {
+          "characters": 57,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.533
+        },
+        {
+          "characters": 2,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 12.278
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 12.278
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "interpolation, assuming beams carry no load at α 0, shall be permitted."
+    },
+    {
+      "bbox": [
+        334.0799,
+        634.44223,
+        340.89321,
+        641.62423
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            334.0799,
+            634.44223,
+            336.0727,
+            641.62423
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 7.182,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            337.31901,
+            634.45793,
+            340.89321,
+            641.61993
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 7.162,
+          "text": "1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 7.162
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 7.182
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "f1"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 26,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 6"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 488,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "3536 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   6.5.6.6 Factored moments in middle strips 6.5.6.6.1 That portion of negative and positive factored moments not resisted by column strips shall be proportionately assigned to corresponding half middle strips. 6.5.6.6.2 Each middle strip shall be proportioned to resist the sum of the moments assigned to its two half middle strips. 6.5.6.6.3  A middle strip adjacent to and parallel with a wall-supported edge shall be proportioned to resist twice the moment assigned to the half middle strip corresponding to the first row of interior supports. 6.5.6.7 Modification of factored moments Modification of negative and positive factored moments by 10 percent shall be permitted provided the total static moment for a panel, po, in the direction considered is not less than that required by Eq. 6.6.84. 6.5.6.8 Factored shear in slab systems with beams 6.5.6.8.1 Beams with 121/llαf equal to or greater than 1.0 shall be proportioned to resist shear caused by factored loads on tributary areas which are bounded by 45o lines drawn from the corners of the panels and the centerlines of the adjacent panels parallel to the long sides (Figure 6.6.21).  Figure 6.6.21 Tributary area for shear on an interior beam 6.5.6.8.2 In proportioning beams with 121/llαf less than 1.0 to resist shear, linear interpolation, assuming beams carry no load at 0,1fα shall be permitted. BNBC 2020Part VIChapter 6",
+  "raw_text": "3536 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n6.5.6.6 Factored moments in middle strips\n6.5.6.6.1 That portion of negative and positive factored moments not resisted by\ncolumn strips shall be proportionately assigned to corresponding half middle strips.\n6.5.6.6.2 Each middle strip shall be proportioned to resist the sum of the\nmoments assigned to its two half middle strips.\n6.5.6.6.3 A middle strip adjacent to and parallel with a wall-supported edge shall\nbe proportioned to resist twice the moment assigned to the half middle strip\ncorresponding to the first row of interior supports.\n6.5.6.7 Modification of factored moments\nModification of negative and positive factored moments by 10 percent shall be\npermitted provided the total static moment for a panel, , in the direction\nconsidered is not less than that required by Eq. 6.6.84.\npo\n6.5.6.8 Factored shear in slab systems with beams\n6.5.6.8.1 Beams with α l 2 /l 1 equal to or greater than 1.0 shall be proportioned\nf1\nto resist shear caused by factored loads on tributary areas which are bounded by 45o\nlines drawn from the corners of the panels and the centerlines of the adjacent panels\nparallel to the long sides (Figure 6.6.21).\nFigure 6.6.21 Tributary area for shear on an interior beam\n6.5.6.8.2 In proportioning beams with α l 2 /l 1 less than 1.0 to resist shear, linear\nf1\ninterpolation, assuming beams carry no load at α 0, shall be permitted.\nf1\nBNBC 2020 Part VI Chapter 6",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

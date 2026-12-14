@@ -1,0 +1,237 @@
+{
+  "label": "Figure 6.2.6",
+  "pdf_page": 105,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/03/p0105.webp",
+  "source_pages": [
+    104,
+    105
+  ],
+  "normal_to_ridge_for_pitch_degrees_at_least_10": {
+    "windward_angle_deg": [
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      45,
+      ">60"
+    ],
+    "windward_rows": [
+      [
+        "≤0.25",
+        [
+          [
+            -0.7,
+            -0.18
+          ],
+          [
+            -0.5,
+            "0.0*"
+          ],
+          [
+            -0.3,
+            0.2
+          ],
+          [
+            -0.2,
+            0.3
+          ],
+          [
+            -0.2,
+            0.3
+          ],
+          [
+            "0.0*",
+            0.4
+          ],
+          [
+            0.4
+          ],
+          [
+            "0.01θ"
+          ]
+        ]
+      ],
+      [
+        0.5,
+        [
+          [
+            -0.9,
+            -0.18
+          ],
+          [
+            -0.7,
+            -0.18
+          ],
+          [
+            -0.4,
+            "0.0*"
+          ],
+          [
+            -0.3,
+            0.2
+          ],
+          [
+            -0.2,
+            0.2
+          ],
+          [
+            -0.2,
+            0.3
+          ],
+          [
+            "0.0*",
+            0.4
+          ],
+          [
+            "0.01θ"
+          ]
+        ]
+      ],
+      [
+        "≥1.0",
+        [
+          [
+            "−1.3**",
+            -0.18
+          ],
+          [
+            -1,
+            -0.18
+          ],
+          [
+            -0.7,
+            -0.18
+          ],
+          [
+            -0.5,
+            "0.0*"
+          ],
+          [
+            -0.3,
+            0.2
+          ],
+          [
+            -0.2,
+            0.2
+          ],
+          [
+            "0.0*",
+            0.3
+          ],
+          [
+            "0.01θ"
+          ]
+        ]
+      ]
+    ],
+    "leeward_angle_deg": [
+      10,
+      15,
+      ">20"
+    ],
+    "leeward_rows": [
+      [
+        "≤0.25",
+        -0.3,
+        -0.5,
+        -0.6
+      ],
+      [
+        0.5,
+        -0.5,
+        -0.5,
+        -0.6
+      ],
+      [
+        "≥1.0",
+        -0.7,
+        -0.6,
+        -0.6
+      ]
+    ]
+  },
+  "parallel_to_ridge_or_normal_with_pitch_below_10": {
+    "columns": [
+      "h/L",
+      "distance from windward edge",
+      "Cp cases"
+    ],
+    "rows": [
+      [
+        "≤0.5",
+        "0–h/2",
+        [
+          -0.9,
+          -0.18
+        ]
+      ],
+      [
+        "≤0.5",
+        "h/2–h",
+        [
+          -0.9,
+          -0.18
+        ]
+      ],
+      [
+        "≤0.5",
+        "h–2h",
+        [
+          -0.5,
+          -0.18
+        ]
+      ],
+      [
+        "≤0.5",
+        ">2h",
+        [
+          -0.3,
+          -0.18
+        ]
+      ],
+      [
+        "≥1.0",
+        "0–h/2",
+        [
+          "−1.3**",
+          -0.18
+        ]
+      ],
+      [
+        "≥1.0",
+        ">h/2",
+        [
+          -0.7,
+          -0.18
+        ]
+      ]
+    ]
+  },
+  "area_reduction_for_double_asterisk": [
+    [
+      "≤9.3 m²",
+      1
+    ],
+    [
+      "23.2 m²",
+      0.9
+    ],
+    [
+      "≥92.9 m²",
+      0.8
+    ]
+  ],
+  "notes": [
+    "All roof values use qh. Positive pressure acts toward the surface. Evaluate both conditions when two coefficients are printed.",
+    "Interpolate L/B, h/L and pitch with the same coefficient sign. Use zero where no coefficient of the relevant sign is given. Single-asterisk zeroes are interpolation controls.",
+    "For slopes exceeding 80° use 0.8. For monoslope use the appropriate windward or leeward surface values over the full roof.",
+    "For mansard roofs the top horizontal and leeward inclined faces use leeward values. See Figures 6.2.7 and 6.2.8 for domed and arched roofs.",
+    "Except for roof MWFRS consisting of moment frames, the note sets a horizontal shear lower bound by neglecting roof forces. Flexible building gust effect is set by §2.4.8."
+  ],
+  "reconciled_grid": "layout/03/p0105-grid-01.json",
+  "grid_review": "Reconstructed the wind-angle axes, grouped h/L cases, separate near-edge distances and area-reduction entries.",
+  "verification": "Checked each row, sign branch, interpolation marker and angular cutoff against the full-size image."
+}

@@ -1,0 +1,36 @@
+- [9.18.2 · Performance Verification Method](../records/71/71356bedcf9c09158e0808b7409107fab714d4cd412017406624616de1738e7c.json) · PDF 697
+- [9.18.3 · Partial Factors](../records/84/847976153fc67933653d117a8fd08dcc48a26d438c78f6b16810eac15b570e3d.json) · PDF 699
+- [9.19 · Materials](../records/25/25dfbb3dde9cf581607308f9fecef6168c6bbf936c537157c4d8eaa11b76a3f7.json) · PDF 700
+- [9.19.1 · Concrete Ingredients and Applicable ASTM Standards](../records/0e/0e8abf32d94ee343934793c3e2168971f7a112dcdbc2f247d12ead906f55008f.json) · PDF 700
+- [9.19.2 · Reinforcing Steel and Applicable Standards](../records/2b/2b541a652c56e03f8c785964d20f257b9a36f8fb20a3421fe66c4a0c3c393ee2.json) · PDF 701
+- [9.19.3 · Prestressing Steel and Applicable ASTM Standards](../records/3f/3fb9c05fdb2421d7d426370850aa6c3f5cd372f43771165e39e0a7d4f50460db.json) · PDF 702
+- [9.20 · Construction of Prestressed Concrete Structures](../records/f6/f60020d658ae2eeae13a63bbef6adaca2055c7cd9833d7d92227239df5598e76.json) · PDF 702
+- [9.20.1 · Corrosion Protection for Unbonded Tendons](../records/a2/a225aac2f994ce83acc0f7f993d3298c6c9cc3a12960ecf8291ec1bdda6ccb2e.json) · PDF 702
+- [9.20.1.1 · Unbonded prestressing steel shall be encased with sheathing. The](../records/32/3275b3dc6c3879e6bdcac460cb23509b862f36079b6131e018978578d87dc187.json) · PDF 702
+- [9.20.1.2 · Sheathing shall be watertight and continuous over entire length to](../records/12/12ccca531ab66c0f62d3ac75237c5d4956a77fcbc68b15be98708f13ff6079d0.json) · PDF 702
+- [9.20.1.3 · For applications in corrosive environments, the sheathing shall be](../records/a1/a1e396c14b99077e1019838102d0125eae1ef50c3fdf57e4f19b25c48b8d789e.json) · PDF 703
+- [9.20.1.4 · Unbonded single-strand tendons shall be protected against corrosion in](../records/f5/f5859a05bac0928b3399245df8f28a4f593d30a61d156d77887af4880030686d.json) · PDF 703
+- [9.20.2 · Post-tensioning Ducts](../records/ef/efd3cfc1b5677c0c0baf61003cd76e506f575df77019b936bf3fe4994969b2fc.json) · PDF 703
+- [9.20.2.1 · Ducts for grouted tendons shall be mortar- tight and nonreactive](../records/cb/cb139662093bd229ffee3c63e6441a898b74f2a8d515e1c39ae7a5c61cb094b6.json) · PDF 703
+- [9.20.2.2 · Ducts for grouted single-wire, single-strand, or single-bar tendons](../records/88/888141043ec9578d3d0a1e1782ca1e6e610c9b90d001596fee069ef9bb890bb3.json) · PDF 703
+- [9.20.2.3 · Ducts for grouted multiple wire, multiple strand, or multiple bar](../records/ba/ba50c27445d711122bf5d57e4322f9a1b845dd9c8c4aaf3408209bc7d246de3c.json) · PDF 703
+- [9.20.2.4 · Ducts shall be maintained free of ponded water if members to be](../records/6c/6ca3aa4a5f58745a074514de05d1add5086d1d4e508b518ba90ddde982bc2619.json) · PDF 703
+- [9.20.3 · Grout for Bonded Tendons](../records/bf/bfc44ad5b5a89d28b4813b04b21d8fcf27a348584c0c672745615634d885e569.json) · PDF 703
+- [9.20.3.1 · Grout shall consist of Portland cement and water; or Portland](../records/8d/8dfc5429103e9ef7af9a8ac14eef0279882ec9ecc4aacaf5b357034718c5f2c4.json) · PDF 703
+- [9.20.3.2 · Materials for grout shall conform to Sections 9.20.3.3 to 9.20.3.5.](../records/77/771f023498700659069d6b514c4955d79ed0ecfbb0aca88e508c7adbc989fee6.json) · PDF 703
+- [9.20.3.3 · Portland cement shall conform to Sec 9.19.1.](../records/f2/f2c95d21e6e7b09c30a5754b3a9e03679f4ef22398d164ccb580f10843bf4166.json) · PDF 703
+- [9.20.3.4 · Water shall conform to Sec 9.19.1.](../records/27/270d4abf12f47b90e3bdec482ac662ab8b9a6ca7fcd1c02a2146fb08cab6f025.json) · PDF 703
+- [9.20.3.5 · Sand, if used, shall conform to Sec 9.19.1 except that gradation shall](../records/bf/bf00d558144ea7e153c5a756c327e2708871fc0477664f4027d0e9669663fda9.json) · PDF 703
+- [9.20.3.6 · Admixtures conforming to Sec 9.19.1 and known to have no injurious](../records/9c/9c43f6cf4f82b13fb5271abf59ee16c83ad487fe4e927ef21d6d6c3a5ab98f9e.json) · PDF 703
+- [9.20.4 · Selection of Grout Proportions](../records/5f/5fbaf5af9ee4b1e528d27dcf6550588fe62fd9a469e9f80e3b2e3fd691c5d5e1.json) · PDF 703
+- [9.20.4.1 · Proportions of materials for grout shall be based on either (a) or (b)](../records/33/33580f2a4e38323ac2f86f68abb225cee0731931d1af581c084b30badabe06e0.json) · PDF 703
+- [9.20.4.2 · Cement used in the Work shall correspond to that on which selection](../records/f0/f003cd303ef24d23687548f9f8643e5cc60c2581c1ea6ef0222ff456b56da577.json) · PDF 704
+- [9.20.4.3 · Water content shall be minimum necessary for proper pumping of](../records/57/57a29e366e535aa5f47d86524a300f59fe7d813b38d0804b7e3f4894f0df3fd0.json) · PDF 704
+- [9.20.4.4 · Water shall not be added to increase grout flowability that has been](../records/29/2902ba346e294effe8953c8a28f7c1472ecbad5c12a5f3f4805e6623cec6b407.json) · PDF 704
+- [9.20.5 · Mixing and Pumping of Grout](../records/9d/9d2ba7e62bcc176dfc04279fedd13269a9773751120fc5405051279a7bf4a1af.json) · PDF 704
+- [9.20.5.1 · Grout shall be mixed in equipment capable of continuous mechanical](../records/66/66803db5e8112d2c9dd8e2ebf11ee470797758c5d175495f88b5a5691f203dc8.json) · PDF 704
+- [9.20.5.2 · Temperature of members at time of grouting shall be above 2 C and](../records/3e/3e75e2b60b0ef423371ef06c7e7577bab118655b1facecc3532818ed5a1e3eb2.json) · PDF 704
+- [9.20.5.3 · Grout temperatures shall not be above 32 C during mixing and](../records/fa/fa54e97e883e61c21a5ba4b6769af0ec1c034b5f3e9e9a7cd6e15db2bd63a448.json) · PDF 704
+- [9.20.6 · Protection for Prestressing Steel During Welding](../records/9a/9a69590a026cf24a1d733c4ea7716f0a823509c7caa5f7f558f93c0a3ed12c46.json) · PDF 704
+- [9.20.7 · Application and Measurement of Prestressing Force](../records/2b/2bf1532d76cf6f9d1ca2596273422b547e75680639bd632f2e0f7443fecb878a.json) · PDF 704
+- [9.20.7.1 · Prestressing force shall be determined by both of (a) and (b):](../records/14/14c0651177ef276535a62949c6b4e6f08cb5d8738bca67455364f3422207484f.json) · PDF 704

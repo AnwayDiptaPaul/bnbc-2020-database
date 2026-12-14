@@ -1,0 +1,1 @@
+- [Concrete Breakout Strength of Anchor in Shear](../../../records/58/58d02c81e3560ce99358421918594046a165dfdbe021b65115816708be2c881d.json) · PDF 1284

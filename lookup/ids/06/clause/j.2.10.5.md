@@ -1,0 +1,1 @@
+- [For continuous members, effective moment of inertia may be taken as the](../../../records/3c/3c16b6a2eef625ac9720c2e4f462a5a910878b541bae60f7e077d85e859b01da.json) · PDF 1245

@@ -1,0 +1,1 @@
+- [When an enclosure is subdivided into compartments by walls, partitions, floors,](../../../records/25/25c3e88b8de3be01174ee4c9cf0010e8cc2dd8085c933371e80ccb8967af92d6.json) · PDF 98

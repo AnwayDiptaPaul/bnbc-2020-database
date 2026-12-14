@@ -1,0 +1,42 @@
+# timber-design
+
+- [For the purpose of this Section, the following symbols shall have the meaning](../records/3c/3c0fb01529d2cbb73c0a3f772054da3a2608e931bdba85b71a2f214d8e80a349.json) · `bnbc:2020:p06:chapter:11:clause:11.3.1`
+- [Form factors for flexural members](../records/dc/dcf53d5c37222d905ebbbf4de85cb303db48a6562522a9abdfb0f37b675565a6.json) · `bnbc:2020:p06:chapter:11:clause:11.6.6.4`
+- [General](../records/df/df09c6d821b531b033fe0ac3f7581aa051e4b3ca1dd9ffeb13e0d13a1bb0f344.json) · `bnbc:2020:p06:chapter:11:clause:11.13.1`
+- [General](../records/4a/4ab36384a390481b4c2719186b08f2e9320fe150b8ddedbe52cbed600dc75ef6.json) · `bnbc:2020:p06:chapter:11:clause:11.15.1`
+- [General](../records/10/10c4367166d1f0eba11a238bd136849ad339fbde3a4fcd28a84bc56e8093e4df.json) · `bnbc:2020:p06:chapter:11:clause:11.16.1`
+- [General](../records/e6/e6fabb18f1847b4bc51ac82e71b3929b7887e81cf7b854b2d55d089c5b2280ea.json) · `bnbc:2020:p06:chapter:11:clause:11.17.1`
+- [General](../records/e6/e678685147e585be319d40925102a34f78fc88cef1d1374a175bd88dfca69225.json) · `bnbc:2020:p06:chapter:11:clause:11.18.1`
+- [General](../records/d4/d42fbecd2265e4d1bafbe4b63f21fe196557ae24452e620761425e04e023bf8b.json) · `bnbc:2020:p06:chapter:11:clause:11.7.1`
+- [General](../records/05/0549a547c96f236716db854ab22354dd14ee341daf493f96b7ad5218fa6f49ec.json) · `bnbc:2020:p06:chapter:11:clause:11.9.1`
+- [Glued Laminated Construction and Finger Joints](../records/51/51df3443549caabe65fb43b80ae765d6bcf5efc81fcc2d5d80b970763065076d.json) · `bnbc:2020:p06:chapter:11:clause:11.11`
+- [Grading of Structural Timber](../records/59/5959c3e51852edc0dde28f0d80e976b7c66c322b5976c1ea5797b4e035256838.json) · `bnbc:2020:p06:chapter:11:clause:11.4.5`
+- [If the depth of the beam is more, then the vertical intermediate spacing of nails](../records/dd/dd90ca8f1a680477dc0787d07d65f88833cb6808d32b9c7e25b3a7a1034aded2.json) · `bnbc:2020:p06:chapter:11:clause:11.8.3.3.3`
+- [If the nails required at a point are more than that can be accommodated in a](../records/b6/b6a34e677bfab95b99cef298ecec04cac13615b035abf7278b65c2fa2afd0585.json) · `bnbc:2020:p06:chapter:11:clause:11.8.3.3.4`
+- [If there are several duration of loads (in addition to the continuous) to be](../records/42/42abcf719bc4b2e70b8876f3bc9b30313cbf18ffc37eb6a8bb2c525a6775f535.json) · `bnbc:2020:p06:chapter:11:clause:11.5.3.2.2`
+- [In case of nailed laminated timber beam the maximum depth and length of planks](../records/01/01ae65f414688be9949c2f51e1c1bc7b1163a734407d875a242fb102e0cd0c6c.json) · `bnbc:2020:p06:chapter:11:clause:11.8.2.2`
+- [In case of solid columns of timber, ratio shall not exceed 50.](../records/14/14280dd36402b8385ebdaa1c54802b74d6e52b6b51120add85db339aa96cfa8d.json) · `bnbc:2020:p06:chapter:11:clause:11.6.7.1.4`
+- [In determinin](../records/97/97424fb076cdbe00eee741d6493189d6bdb4ac66e1f557992f7918efcedf0068.json) · `bnbc:2020:p06:chapter:11:clause:11.6.6.7.3`
+- [In finger joints the glued surfaces are on the side grain rather than on the end](../records/15/1551da1c10186fdd00bee2fd8021befe7f51ad4801b1c45804befd269acca1d0.json) · `bnbc:2020:p06:chapter:11:clause:11.11.2.1`
+- [In glued plywood construction, structural plywood is glued to timber resulting in](../records/6e/6e2bb66e9fbdcf18a918d9f9a87c29b908d98002f648f1bffc1406cd973b74f3.json) · `bnbc:2020:p06:chapter:11:clause:11.14.2`
+- [In large span structures, the members have to transmit very heavy stresses](../records/ce/ce97ee220593a9dd936215854119e68c9b0cec693aba149f898417b4902af19c.json) · `bnbc:2020:p06:chapter:11:clause:11.10.1`
+- [In order to allow the effect of long duration loading on E, for checking](../records/79/79c677aebf3fe5ad5ae24060acda6fef62c860d7c405882bbff26014e07e28e1.json) · `bnbc:2020:p06:chapter:11:clause:11.6.6.9.2`
+- [In order to obtain the overall width of the beam, the number and thickness of](../records/a4/a441974ad554d2048c85e2befc08da003e9efdc701180d4b9db2cad717ff74d8.json) · `bnbc:2020:p06:chapter:11:clause:11.8.2.3`
+- [In the design of an intermediate or a long column, gross section shall be used](../records/62/621a4afa908d73bc7bcd46d43ae0f31bbedf028a7f9d0505639da09fbfa746ef.json) · `bnbc:2020:p06:chapter:11:clause:11.6.4.4`
+- [It is a circular hardwood disc general］ y tapered each way from the middle so](../records/2b/2bae2da359710cd5f13ec7b447c4b98e598bc9addd0f6c09a266e076391726d5.json) · `bnbc:2020:p06:chapter:11:clause:11.10.2.1`
+- [Lamella Roofing](../records/e1/e1d7bc80cafedae25d9b1c2bff348db45572fed0c86946b7c738ef052c793c83.json) · `bnbc:2020:p06:chapter:11:clause:11.17`
+- [Lamellas](../records/77/77f0d1cb1ad17e4c6eecc08f9b557a9bdf928323852babfec6f250cd2bec38f9.json) · `bnbc:2020:p06:chapter:11:clause:11.17.2`
+- [Laminated Veneer Lumber](../records/19/19f6200f2f3d518296cd100a36b69f085187763ccdb4e446f3acec509fccbc8c.json) · `bnbc:2020:p06:chapter:11:clause:11.12`
+- [Lengthening joints](../records/cc/cc30948dd80be30c6850d325252b86abb37312c2a99a843634fbedebe5d725e0.json) · `bnbc:2020:p06:chapter:11:clause:11.7.5.1`
+- [Loads](../records/68/6835b6e58dd98341c4a7436c5c980eecdb0ddb23a22bbfbd25ea794a5ad1f068.json) · `bnbc:2020:p06:chapter:11:clause:11.6.5`
+- [Location of defects](../records/08/089ce1186d1ff764b2bb4371d73bba09aa1cd25970f63720582eae4c142e355e.json) · `bnbc:2020:p06:chapter:11:clause:11.4.6.3`
+- [Manufacturing process](../records/28/28aac1e9f8c9371e38885f355c90e2db36c157c8eae9a40932ea3c61da18d2d2.json) · `bnbc:2020:p06:chapter:11:clause:11.11.2.4`
+- [Manufacturing schedule](../records/15/15ccc064fc937316bd2ea27afbaa8b73eefc91f0574a3f4bb6c99ebcacd87766.json) · `bnbc:2020:p06:chapter:11:clause:11.11.1.2`
+- [Material](../records/02/021c50c37fcc80ebdd81b892abc441061eb4d2956e151fbbe1d641b3fde884e9.json) · `bnbc:2020:p06:chapter:11:clause:11.13.3`
+- [Materials](../records/86/86f10282ef03d54e0840d9ff3ea34d090f0c600be7a4ea53f774cfc77a90d8ac.json) · `bnbc:2020:p06:chapter:11:clause:11.4`
+- [Method of Arrangement](../records/df/df413672a938eb4bdd143443e8ec83e8c2dc7a42d1bb745c802ca762c9cd8876.json) · `bnbc:2020:p06:chapter:11:clause:11.8.1`
+- [Modification factor K shall also be applied to allowable loads for mechanical](../records/ff/ff40afdc68a970b96cd7ceacf94635707787226f5c86883c28c7da4303ed2247.json) · `bnbc:2020:p06:chapter:11:clause:11.5.3.2.3`
+- [Modification Factors for Permissible Stresses](../records/15/15598a8f19e8ff145b90b881ca3f508d5cb99689373ddbaaf4ebab81903635a7.json) · `bnbc:2020:p06:chapter:11:clause:11.5.3`
+- [Moisture Content in Timber The permissible moisture content of timber for](../records/ce/ce4f661c93c44bfd88b4389647cf3c60f9c21165f6760e5e109d870c59af1e38.json) · `bnbc:2020:p06:chapter:11:clause:11.4.4`
+- [Nail and Screw Holding Power of Timber](../records/ce/ce9eaa9713391fa10927b05cb717b341b5115edb06c94e1549f3bf5e1cd15cf8.json) · `bnbc:2020:p06:chapter:11:clause:11.18`
+- [Nail laminated beams shall be designed in accordance with Sec 11.6.](../records/7b/7b57484980ae3d94a08d053cfaabd4c4a67f5841bd971b78c2868758f476eba7.json) · `bnbc:2020:p06:chapter:11:clause:11.8.3.1`

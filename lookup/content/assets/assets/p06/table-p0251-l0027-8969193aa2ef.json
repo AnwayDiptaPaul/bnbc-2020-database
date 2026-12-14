@@ -1,0 +1,305 @@
+{
+  "bbox": [
+    125.9999,
+    537.3415,
+    283.2757,
+    547.3015
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 27,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.3.6b:at:pdf-0251-line-0027-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.3.6b",
+  "official_reference_id": "bnbc:2020:p06:table:6.3.6b",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 251,
+  "raw_line_sha256": "7cedb5fd2964d68c282644a2eedd807d6e134c7a88ce0335c4d4e9a5e68bc29d",
+  "raw_page": "raw/part-06/page-0251.json",
+  "raw_page_sha256": "fccbd348ea4fc6be816debd3a41cd4c89b97fae19a36c849ee3ea802bc598515",
+  "raw_text": "Table 6.3.6b: Soil Corrosivity Rating",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p0251-l0027-8969193aa2ef.png",
+    "pdf_page": 251,
+    "pixel_bbox": [
+      361,
+      1558,
+      1506,
+      1943
+    ],
+    "pixels": [
+      1145,
+      385
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "3465470d2ce497f26048e93efa881cab1231e6b8423e0006cae3baa34f621313",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    519.3415,
+    501.84,
+    647.3351
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:3:clause:3.6.2"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.9999,
+        537.3415,
+        150.33777,
+        547.3015
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.88413,
+        537.3415,
+        181.87518,
+        547.3015
+      ],
+      "text": "6.3.6b:"
+    },
+    {
+      "bbox": [
+        184.44499,
+        537.3415,
+        200.53248,
+        547.3015
+      ],
+      "text": "Soil"
+    },
+    {
+      "bbox": [
+        203.05258,
+        537.3415,
+        251.83122,
+        547.3015
+      ],
+      "text": "Corrosivity"
+    },
+    {
+      "bbox": [
+        254.42099,
+        537.3415,
+        283.2757,
+        547.3015
+      ],
+      "text": "Rating"
+    },
+    {
+      "bbox": [
+        131.39962,
+        557.1415,
+        182.53168,
+        567.1015
+      ],
+      "text": "Score/Mark"
+    },
+    {
+      "bbox": [
+        259.80319,
+        557.1415,
+        308.70209,
+        567.1015
+      ],
+      "text": "Corrosivity"
+    },
+    {
+      "bbox": [
+        311.29186,
+        557.1415,
+        340.14657,
+        567.1015
+      ],
+      "text": "Rating"
+    },
+    {
+      "bbox": [
+        131.3999,
+        577.3351,
+        135.89135,
+        586.3351
+      ],
+      "text": "0"
+    },
+    {
+      "bbox": [
+        138.24017,
+        577.3351,
+        151.2519,
+        586.3351
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        153.48066,
+        577.3351,
+        174.98961,
+        586.3351
+      ],
+      "text": "above"
+    },
+    {
+      "bbox": [
+        259.79948,
+        577.3351,
+        311.7949,
+        586.3351
+      ],
+      "text": "Non-corrosive"
+    },
+    {
+      "bbox": [
+        131.3999,
+        596.4151,
+        135.89135,
+        605.4151
+      ],
+      "text": "0"
+    },
+    {
+      "bbox": [
+        138.24017,
+        596.4151,
+        145.25162,
+        605.4151
+      ],
+      "text": "to"
+    },
+    {
+      "bbox": [
+        147.48048,
+        596.4151,
+        154.97192,
+        605.4151
+      ],
+      "text": "-4"
+    },
+    {
+      "bbox": [
+        259.80447,
+        596.4151,
+        288.41678,
+        605.4151
+      ],
+      "text": "Slightly"
+    },
+    {
+      "bbox": [
+        290.52556,
+        596.4151,
+        324.03487,
+        605.4151
+      ],
+      "text": "corrosive"
+    },
+    {
+      "bbox": [
+        131.3999,
+        615.3751,
+        138.89144,
+        624.3751
+      ],
+      "text": "-5"
+    },
+    {
+      "bbox": [
+        141.24016,
+        615.3751,
+        148.25171,
+        624.3751
+      ],
+      "text": "to"
+    },
+    {
+      "bbox": [
+        150.48047,
+        615.3751,
+        162.41216,
+        624.3751
+      ],
+      "text": "-10"
+    },
+    {
+      "bbox": [
+        259.80347,
+        615.3751,
+        295.3529,
+        624.3751
+      ],
+      "text": "Corrosive"
+    },
+    {
+      "bbox": [
+        131.3999,
+        634.3351,
+        143.45156,
+        643.3351
+      ],
+      "text": "-10"
+    },
+    {
+      "bbox": [
+        145.68031,
+        634.3351,
+        153.23173,
+        643.3351
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        155.52068,
+        634.3351,
+        168.97536,
+        643.3351
+      ],
+      "text": "less"
+    },
+    {
+      "bbox": [
+        259.80447,
+        634.3351,
+        284.81665,
+        643.3351
+      ],
+      "text": "Highly"
+    },
+    {
+      "bbox": [
+        286.92533,
+        634.3351,
+        320.43474,
+        643.3351
+      ],
+      "text": "corrosive"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

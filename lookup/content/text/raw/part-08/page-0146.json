@@ -1,0 +1,1522 @@
+{
+  "clean_text": "4650 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nOccupancy Classification Outdoor Outdoor Default Exhaust\nAirflow Rate in Airflow Occupant Airflow\nBreathing Rate in Densitya Ratea\nZone Breathing\nZonea\nl/s per person l/s per m2 No./100 m2 l/s per m2\nWorkrooms\nBank vaults/safe deposit 2.5 0.3 5 -\nDarkrooms - - - 5.0\nCopy, printing rooms 2.5 0.3 4 2.5\nMeat processingc 7.5 - 10 -\nPharmacy (prep. area) 2.5 0.9 10 -\nPhoto studios 2.5 0.6 10 -\nComputer (without printing) 2.5 0.3 4 -\na Based upon net occupiable floor area.\nb Mechanical exhaust required and the recirculation of air from such spaces is\nprohibited. All air supplied to such spaces shall be exhausted, including any air in\nexcess of that required by this table.\nc Spaces unheated or maintained below 50°F are not covered by these requirements\nunless the occupancy is continuous.\nd Ventilation systems in enclosed parking garages shall comply with Sec 2.11.3.8.\ne Rates are per water closet or urinal. The higher rate shall be provided where periods\nof heavy use are expected to occur, such as toilets in theaters, schools and sports\nfacilities. The lower rate shall be permitted where periods of heavy use are not\nexpected.\nf Rates are per room unless otherwise indicated. The higher rate shall be provided\nwhere the exhaust system is designed to operate intermittently. The lower rate shall\nbe permitted where the exhaust system is designed to operate continuously during\nnormal hours of use.\ng Mechanical exhaust is required and recirculation is prohibited except that\nrecirculation shall be permitted where the resulting supply air-stream consists of not\nmore than 10 percent air re-circulated from these spaces (see Sec 2.11.3.6, items a\nand c).\nh For nail salons, the required exhaust shall include ventilation tables or other systems\nthat capture the contaminants and odors at their source and are capable of exhausting\na minimum of 25 l/s per station.\nBNBC 2020 Part VIII Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        73.5603,
+        397.26076,
+        85.5603
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            73.5603,
+            397.26076,
+            85.5603
+          ],
+          "font": "PNZPFQ+SutonnyMJ",
+          "size": 12.0,
+          "text": "4650evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "PNZPFQ+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "4650 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        133.5599,
+        99.9417,
+        473.95279,
+        109.9017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            133.5599,
+            99.9417,
+            473.95279,
+            109.9017
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "OccupancyClassificationOutdoorOutdoorDefaultExhaust"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Occupancy Classification Outdoor Outdoor Default Exhaust"
+    },
+    {
+      "bbox": [
+        250.9199,
+        111.4617,
+        472.90586,
+        121.4217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            250.9199,
+            111.4617,
+            472.90586,
+            121.4217
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "AirflowRateinAirflowOccupantAirflow"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 35,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Airflow Rate in Airflow Occupant Airflow"
+    },
+    {
+      "bbox": [
+        262.5599,
+        122.1135,
+        468.23405,
+        132.8217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            262.5599,
+            122.8617,
+            409.25462,
+            132.8217
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "BreathingRateinDensity"
+        },
+        {
+          "bbox": [
+            409.31958,
+            122.1135,
+            412.55342,
+            128.5935
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 6.48,
+          "text": "a"
+        },
+        {
+          "bbox": [
+            444.96035,
+            122.8617,
+            464.97459,
+            132.8217
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Rate"
+        },
+        {
+          "bbox": [
+            465.0002,
+            122.1135,
+            468.23405,
+            128.5935
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 6.48,
+          "text": "a"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 2,
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 6.48
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "Breathing Rate in Densitya Ratea"
+    },
+    {
+      "bbox": [
+        273.1198,
+        134.3817,
+        361.85506,
+        144.3417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            273.1198,
+            134.3817,
+            361.85506,
+            144.3417
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ZoneBreathing"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "Zone Breathing"
+    },
+    {
+      "bbox": [
+        328.0799,
+        145.1535,
+        352.91363,
+        155.8617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            328.0799,
+            145.9017,
+            349.65424,
+            155.8617
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Zone"
+        },
+        {
+          "bbox": [
+            349.67978,
+            145.1535,
+            352.91363,
+            151.6335
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 6.48,
+          "text": "a"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 6.48
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "Zonea"
+    },
+    {
+      "bbox": [
+        254.9999,
+        161.4734,
+        476.63403,
+        172.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            254.9999,
+            162.2216,
+            264.38584,
+            172.1816
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 9.96,
+          "text": "l/s"
+        },
+        {
+          "bbox": [
+            266.88015,
+            162.2216,
+            312.72843,
+            172.1816
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "perperson"
+        },
+        {
+          "bbox": [
+            320.28163,
+            162.2216,
+            329.66755,
+            172.1816
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 9.96,
+          "text": "l/s"
+        },
+        {
+          "bbox": [
+            332.16188,
+            162.2216,
+            357.48327,
+            172.1816
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "perm"
+        },
+        {
+          "bbox": [
+            357.36005,
+            161.4734,
+            360.59389,
+            167.9534
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 6.48,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            371.6399,
+            162.2216,
+            415.08547,
+            172.1816
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "No./100m"
+        },
+        {
+          "bbox": [
+            414.83966,
+            161.4734,
+            418.07351,
+            167.9534
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 6.48,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            436.31977,
+            162.2216,
+            445.70621,
+            172.1816
+          ],
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 9.96,
+          "text": "l/s"
+        },
+        {
+          "bbox": [
+            448.20056,
+            162.2216,
+            473.52188,
+            172.1816
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "perm"
+        },
+        {
+          "bbox": [
+            473.40019,
+            161.4734,
+            476.63403,
+            167.9534
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 6.48,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 6.48
+        },
+        {
+          "characters": 25,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 9,
+          "font": "RMBRCJ+TimesNewRoman,BoldItalic",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "l/s per person l/s per m2 No./100 m2 l/s per m2"
+    },
+    {
+      "bbox": [
+        125.99052,
+        184.4216,
+        177.49992,
+        194.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99052,
+            184.4216,
+            177.49992,
+            194.3816
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Workrooms"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Workrooms"
+    },
+    {
+      "bbox": [
+        125.9999,
+        209.0216,
+        457.87981,
+        218.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            209.0216,
+            457.87981,
+            218.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Bankvaults/safedeposit2.50.35-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "Bank vaults/safe deposit 2.5 0.3 5 -"
+    },
+    {
+      "bbox": [
+        125.9999,
+        227.0216,
+        462.53886,
+        236.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            227.0216,
+            462.53886,
+            236.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Darkrooms---5.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "Darkrooms - - - 5.0"
+    },
+    {
+      "bbox": [
+        125.9989,
+        245.0216,
+        462.53986,
+        254.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            245.0216,
+            462.53986,
+            254.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Copy,printingrooms2.50.342.5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "Copy, printing rooms 2.5 0.3 4 2.5"
+    },
+    {
+      "bbox": [
+        125.9999,
+        262.2734,
+        457.8777,
+        272.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            263.0216,
+            191.81924,
+            272.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Meatprocessing"
+        },
+        {
+          "bbox": [
+            191.75972,
+            262.2734,
+            194.63137,
+            268.7534
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "c"
+        },
+        {
+          "bbox": [
+            277.44261,
+            263.0216,
+            457.8777,
+            272.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "7.5-10-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "Meat processingc 7.5 - 10 -"
+    },
+    {
+      "bbox": [
+        125.9978,
+        281.0216,
+        457.8777,
+        290.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9978,
+            281.0216,
+            457.8777,
+            290.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Pharmacy(prep.area)2.50.910-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "Pharmacy (prep. area) 2.5 0.9 10 -"
+    },
+    {
+      "bbox": [
+        125.9978,
+        299.0216,
+        457.8777,
+        308.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9978,
+            299.0216,
+            457.8777,
+            308.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Photostudios2.50.610-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "Photo studios 2.5 0.6 10 -"
+    },
+    {
+      "bbox": [
+        125.9978,
+        317.0216,
+        457.8777,
+        326.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9978,
+            317.0216,
+            457.8777,
+            326.9816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Computer(withoutprinting)2.50.34-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 33,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "Computer (without printing) 2.5 0.3 4 -"
+    },
+    {
+      "bbox": [
+        129.5999,
+        338.5016,
+        295.18386,
+        348.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.5999,
+            339.2552,
+            134.09135,
+            348.2552
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "a"
+        },
+        {
+          "bbox": [
+            143.99949,
+            338.5016,
+            295.18386,
+            348.4616
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Baseduponnetoccupiablefloorarea."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.0
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "a Based upon net occupiable floor area."
+    },
+    {
+      "bbox": [
+        129.5999,
+        356.5016,
+        485.94828,
+        366.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.5999,
+            357.2552,
+            134.09135,
+            366.2552
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "b"
+        },
+        {
+          "bbox": [
+            143.99949,
+            356.5016,
+            485.94828,
+            366.4616
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Mechanicalexhaustrequiredandtherecirculationofairfromsuchspacesis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.0
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "b Mechanical exhaust required and the recirculation of air from such spaces is"
+    },
+    {
+      "bbox": [
+        143.9945,
+        368.5016,
+        485.99076,
+        378.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9945,
+            368.5016,
+            485.99076,
+            378.4616
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "prohibited.Allairsuppliedtosuchspacesshallbeexhausted,includinganyairin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "prohibited. All air supplied to such spaces shall be exhausted, including any air in"
+    },
+    {
+      "bbox": [
+        143.9999,
+        380.5016,
+        288.11014,
+        390.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            380.5016,
+            288.11014,
+            390.4616
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "excessofthatrequiredbythistable."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "excess of that required by this table."
+    },
+    {
+      "bbox": [
+        129.60031,
+        398.5016,
+        486.05876,
+        408.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.60031,
+            399.2552,
+            133.58872,
+            408.2552
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "c"
+        },
+        {
+          "bbox": [
+            143.9999,
+            398.5016,
+            486.05876,
+            408.4616
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Spacesunheatedormaintainedbelow50°Farenotcoveredbytheserequirements"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.0
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "c Spaces unheated or maintained below 50°F are not covered by these requirements"
+    },
+    {
+      "bbox": [
+        143.9999,
+        410.5016,
+        286.89788,
+        420.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            410.5016,
+            286.89788,
+            420.4616
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "unlesstheoccupancyiscontinuous."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "unless the occupancy is continuous."
+    },
+    {
+      "bbox": [
+        129.60031,
+        428.5016,
+        465.73034,
+        438.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.60031,
+            429.2552,
+            134.09176,
+            438.2552
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "d"
+        },
+        {
+          "bbox": [
+            143.9999,
+            428.5016,
+            465.73034,
+            438.4616
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "VentilationsystemsinenclosedparkinggaragesshallcomplywithSec2.11.3.8."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.0
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "d Ventilation systems in enclosed parking garages shall comply with Sec 2.11.3.8."
+    },
+    {
+      "bbox": [
+        129.60031,
+        446.5016,
+        486.19991,
+        456.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.60031,
+            447.2552,
+            133.58872,
+            456.2552
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "e"
+        },
+        {
+          "bbox": [
+            143.9999,
+            446.5016,
+            486.19991,
+            456.4616
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Ratesareperwaterclosetorurinal.Thehigherrateshallbeprovidedwhereperiods"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.0
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "e Rates are per water closet or urinal. The higher rate shall be provided where periods"
+    },
+    {
+      "bbox": [
+        143.9999,
+        458.5015,
+        485.94943,
+        468.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            458.5015,
+            485.94943,
+            468.4616
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "ofheavyuseareexpectedtooccur,suchastoiletsintheaters,schoolsandsports"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "of heavy use are expected to occur, such as toilets in theaters, schools and sports"
+    },
+    {
+      "bbox": [
+        143.9999,
+        470.5015,
+        486.05238,
+        480.4615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            470.5015,
+            486.05238,
+            480.4615
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "facilities.Thelowerrateshallbepermittedwhereperiodsofheavyusearenot"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "facilities. The lower rate shall be permitted where periods of heavy use are not"
+    },
+    {
+      "bbox": [
+        143.9999,
+        482.5015,
+        182.0097,
+        492.4615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            482.5015,
+            182.0097,
+            492.4615
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "expected."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "expected."
+    },
+    {
+      "bbox": [
+        129.60031,
+        500.5015,
+        486.09578,
+        510.4615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.60031,
+            501.2551,
+            132.09756,
+            510.2551
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            143.9999,
+            500.5015,
+            486.09578,
+            510.4615
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Ratesareperroomunlessotherwiseindicated.Thehigherrateshallbeprovided"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.0
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "f Rates are per room unless otherwise indicated. The higher rate shall be provided"
+    },
+    {
+      "bbox": [
+        143.9999,
+        512.5015,
+        485.94771,
+        522.4615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            512.5015,
+            485.94771,
+            522.4615
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "wheretheexhaustsystemisdesignedtooperateintermittently.Thelowerrateshall"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "where the exhaust system is designed to operate intermittently. The lower rate shall"
+    },
+    {
+      "bbox": [
+        143.99491,
+        524.5015,
+        485.98329,
+        534.4615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99491,
+            524.5015,
+            485.98329,
+            534.4615
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "bepermittedwheretheexhaustsystemisdesignedtooperatecontinuouslyduring"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "be permitted where the exhaust system is designed to operate continuously during"
+    },
+    {
+      "bbox": [
+        143.9989,
+        536.5015,
+        226.04988,
+        546.4615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9989,
+            536.5015,
+            226.04988,
+            546.4615
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "normalhoursofuse."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 17,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "normal hours of use."
+    },
+    {
+      "bbox": [
+        129.60031,
+        554.5015,
+        486.06317,
+        564.4615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            129.60031,
+            555.2551,
+            134.09176,
+            564.2551
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "g"
+        },
+        {
+          "bbox": [
+            143.9999,
+            554.5015,
+            486.06317,
+            564.4615
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Mechanicalexhaustisrequiredandrecirculationisprohibitedexceptthat"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.0
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "g Mechanical exhaust is required and recirculation is prohibited except that"
+    },
+    {
+      "bbox": [
+        143.9999,
+        566.5015,
+        485.9437,
+        576.4615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            566.5015,
+            485.9437,
+            576.4615
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "recirculationshallbepermittedwheretheresultingsupplyair-streamconsistsofnot"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "recirculation shall be permitted where the resulting supply air-stream consists of not"
+    },
+    {
+      "bbox": [
+        143.9999,
+        578.5015,
+        485.89176,
+        588.4615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            578.5015,
+            485.89176,
+            588.4615
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "morethan10percentairre-circulatedfromthesespaces(seeSec2.11.3.6,itemsa"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "more than 10 percent air re-circulated from these spaces (see Sec 2.11.3.6, items a"
+    },
+    {
+      "bbox": [
+        143.9999,
+        590.5015,
+        171.20588,
+        600.4615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            590.5015,
+            171.20588,
+            600.4615
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "andc)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "and c)."
+    },
+    {
+      "bbox": [
+        126.00016,
+        608.5015,
+        485.85395,
+        618.4615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00016,
+            609.2551,
+            130.49161,
+            618.2551
+          ],
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            143.9999,
+            608.5015,
+            485.85395,
+            618.4615
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "Fornailsalons,therequiredexhaustshallincludeventilationtablesorothersystems"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "XSZOTA+TimesNewRoman,Italic",
+          "size": 9.0
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "h For nail salons, the required exhaust shall include ventilation tables or other systems"
+    },
+    {
+      "bbox": [
+        143.9999,
+        620.5015,
+        486.09084,
+        630.4615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            620.5015,
+            486.09084,
+            630.4615
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "thatcapturethecontaminantsandodorsattheirsourceandarecapableofexhausting"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "that capture the contaminants and odors at their source and are capable of exhausting"
+    },
+    {
+      "bbox": [
+        143.9999,
+        632.5015,
+        272.02994,
+        642.4615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            632.5015,
+            272.02994,
+            642.4615
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "aminimumof25l/sperstation."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "a minimum of 25 l/s per station."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIIIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 38,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VIII Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 8,
+  "pdf_page": 146,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "4650 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 Occupancy Classification Outdoor Airflow Rate in Breathing  Zone Outdoor Airflow Rate in Breathing Zonea Default Occupant  Densitya Exhaust Airflow  Ratea l/s per person l/s per m2 No./100 m2 l/s per m2 Workrooms     Bank vaults/safe deposit 2.5 0.3 5 - Darkrooms - - - 5.0 Copy, printing rooms 2.5 0.3 4 2.5 Meat processingc 7.5 - 10 - Pharmacy (prep. area) 2.5 0.9 10 - Photo studios 2.5 0.6 10 - Computer (without printing) 2.5 0.3 4 - a Based upon net occupiable floor area. b Mechanical exhaust required and the recirculation of air from such spaces is prohibited. All air supplied to such spaces shall be exhausted, including any air in excess of that required by this table. c Spaces unheated or maintained below 50°F are not covered by these requirements unless the occupancy is continuous. d Ventilation systems in enclosed parking garages shall comply with Sec 2.11.3.8. e Rates are per water closet or urinal. The higher rate shall be provided where periods of heavy use are expected to occur, such as toilets in theaters, schools and sports facilities. The lower rate shall be permitted where periods of heavy use are not expected. f Rates are per room unless otherwise indicated. The higher rate shall be provided where the exhaust system is designed to operate intermittently. The lower rate shall be permitted where the exhaust system is designed to operate continuously during normal hours of use. g Mechanical exhaust is required and recirculation is prohibited except that recirculation shall be permitted where the resulting supply air-stream consists of not more than 10 percent air re-circulated from these spaces (see Sec 2.11.3.6, items a and c). h For nail salons, the required exhaust shall include ventilation tables or other systems that capture the contaminants and odors at their source and are capable of exhausting a minimum of 25 l/s per station. BNBC 2020Part VIIIChapter 2",
+  "raw_text": "4650 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nOccupancy Classification Outdoor Outdoor Default Exhaust\nAirflow Rate in Airflow Occupant Airflow\nBreathing Rate in Densitya Ratea\nZone Breathing\nZonea\nl/s per person l/s per m2 No./100 m2 l/s per m2\nWorkrooms\nBank vaults/safe deposit 2.5 0.3 5 -\nDarkrooms - - - 5.0\nCopy, printing rooms 2.5 0.3 4 2.5\nMeat processingc 7.5 - 10 -\nPharmacy (prep. area) 2.5 0.9 10 -\nPhoto studios 2.5 0.6 10 -\nComputer (without printing) 2.5 0.3 4 -\na Based upon net occupiable floor area.\nb Mechanical exhaust required and the recirculation of air from such spaces is\nprohibited. All air supplied to such spaces shall be exhausted, including any air in\nexcess of that required by this table.\nc Spaces unheated or maintained below 50°F are not covered by these requirements\nunless the occupancy is continuous.\nd Ventilation systems in enclosed parking garages shall comply with Sec 2.11.3.8.\ne Rates are per water closet or urinal. The higher rate shall be provided where periods\nof heavy use are expected to occur, such as toilets in theaters, schools and sports\nfacilities. The lower rate shall be permitted where periods of heavy use are not\nexpected.\nf Rates are per room unless otherwise indicated. The higher rate shall be provided\nwhere the exhaust system is designed to operate intermittently. The lower rate shall\nbe permitted where the exhaust system is designed to operate continuously during\nnormal hours of use.\ng Mechanical exhaust is required and recirculation is prohibited except that\nrecirculation shall be permitted where the resulting supply air-stream consists of not\nmore than 10 percent air re-circulated from these spaces (see Sec 2.11.3.6, items a\nand c).\nh For nail salons, the required exhaust shall include ventilation tables or other systems\nthat capture the contaminants and odors at their source and are capable of exhausting\na minimum of 25 l/s per station.\nBNBC 2020 Part VIII Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p08",
+  "source_pdf": "Sources/BNBC_2020_Part-VIII.pdf",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "width": 612.0
+}

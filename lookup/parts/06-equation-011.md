@@ -1,0 +1,36 @@
+- [6.10.8a · Elastic story sidesway buckling resistance by summing moment-frame columns](../records/f1/f1b8bab42293a68996541b6b4a15e7f72b701c4fd4c1956ba379b274328aa09b.json) · PDF 784
+- [6.10.8b · Elastic story sidesway buckling resistance from story drift](../records/82/8278a40bb956a081d4dd529d0c2274e515251e9127fc825246f4e1347a90021b.json) · PDF 784
+- [6.10.9 · Compression eligibility criterion for first-order steel frame analysis](../records/17/17e4c4b886a4cc63076ce039c9155a1ccccd6bef297e3d77c1d7db5f23a632e5.json) · PDF 786
+- [6.10.10 · Required additional lateral load for first-order steel frame analysis](../records/a5/a5e8d5b7add66454f03c9c5902c1d2ba48173c6823fa7b300ac0737382001a4a.json) · PDF 786
+- [6.10.11 · Nominal steel tension strength for gross-section yielding](../records/3e/3ed1b647f2fcf35a5d78a10d46e79d170b7b30ee2d1ee7a9588ab28c1671be19.json) · PDF 787
+- [6.10.12 · Nominal steel tension strength for effective net-section rupture](../records/46/46c3c62c8342119e7003c5091b869a55632dbf9c9209907be7522af932c9df3d.json) · PDF 787
+- [6.10.13 · Effective net area of a steel tension member with shear lag](../records/c9/c9c1b2c4be4d8ec1a4bf2183aaf51d801f41318968d4d7b1373ca0b40172f6d6.json) · PDF 788
+- [6.10.14 · Pin-connected steel plate tensile rupture strength](../records/f2/f2cc98afe3e63c074f1fccdffb9c6213b6c7847c4adbc64c688aa9b27989bd6d.json) · PDF 791
+- [6.10.15 · Pin-connected steel plate shear rupture strength](../records/92/9257c3147e3fd98ec4d324adc35be5be544874c9acd893db43262fe632ae7d23.json) · PDF 791
+- [6.10.16 · Nominal steel compression strength for flexural buckling without slender element](../records/fd/fd5d8966063f37a47d2a0cd2c2f0a09ec1b12e534888654fe627a5d3dab2c43f.json) · PDF 793
+- [6.10.17 · Steel compression flexural buckling stress at low slenderness](../records/ff/ff7004da4a016ae4f55dfb1f742f014678c2f549b74590ec9f3cc02b65e71d20.json) · PDF 793
+- [6.10.18 · Steel compression flexural buckling stress at high slenderness](../records/ef/ef82856b4b212de86df525a212a8aa96fc9846f1e249452ee91ebe0c864f9cfd.json) · PDF 793
+- [6.10.19 · Euler elastic critical buckling stress for a steel compression member](../records/b5/b525ee40833a2f2c08b61f67b5b541e279473289f6901637ba36c324b9618902.json) · PDF 793
+- [6.10.20 · Nominal steel compression strength for torsional or flexural-torsional buckling](../records/b6/b638f40c84681ff9b5fe10cb09148486df87411a623c38d3a7e9dcc7ff07fcee.json) · PDF 794
+- [6.10.21 · Steel flexural-torsional buckling stress for tees and double angles](../records/a4/a407169c36d77f130793a406665c7f54a9f6db03636c8d7ca44aa033c962073a.json) · PDF 794
+- [6.10.22 · Torsional buckling stress component for steel tees and double angles](../records/4c/4cd5cd41f65b305ccf9ecd7689d2b782a7265e811c7561756ffca85d8f17b6f7.json) · PDF 794
+- [6.10.23 · Torsional elastic buckling stress of doubly symmetric steel members](../records/da/da3d3940a010647f9cec1dda19d3ba0c50a00edc34d55b1fb68c0007ae03d1dc.json) · PDF 794
+- [6.10.24 · Elastic flexural-torsional buckling stress of singly symmetric steel members](../records/67/67999cbc61fa1c13b8dfce699aa4198de8a61bf5ccf1452d71aeb7d02a5ad075.json) · PDF 794
+- [6.10.25 · Elastic critical buckling cubic equation for unsymmetric steel members](../records/0d/0df7072bbc72551aff57acfa1ef56c281067efa70a1b998dac627ec656aa1a9f.json) · PDF 794
+- [6.10.26 · Squared polar radius of gyration of steel about the shear centre](../records/94/945abdad7d1de4ec4e342d0a9cf1b85ce22354383733a7a61a3949801c3dbe16.json) · PDF 795
+- [6.10.27 · Section symmetry constant H for steel flexural-torsional buckling](../records/67/67fb2db6d88eac7ab400ed17fec604941e1afa8e15157a8137d2fc6dd984d98b.json) · PDF 795
+- [6.10.28 · Elastic steel flexural buckling stress about the x-axis](../records/a1/a1a24018f17d0fbbdecb5a914e5592553ef275fd4a6876f8fa2d316fbce8b3de.json) · PDF 795
+- [6.10.29 · Elastic steel flexural buckling stress about the y-axis](../records/f1/f11ede402d49ae4e3b315cb63456e6e1a8c8c0d2e86217908726572029fbd203.json) · PDF 795
+- [6.10.30 · Torsional elastic critical buckling stress component for steel](../records/0e/0e313c1a81c959060a68f90823cfdcb4cdc40b8238905b03185fbfafc964d4a1.json) · PDF 795
+- [6.10.31 · Single-angle individual or planar truss compression slenderness for L/rx at most](../records/eb/eb155492926741bc0e6e4890537dd4de8f5474af711918ccfc1fd2079c5b2134.json) · PDF 796
+- [6.10.32 · Single-angle individual or planar truss compression slenderness for L/rx above 8](../records/8c/8c4b1df50e1d3b92741c320cf82c756277f22fbbf77cf8dde48b69810693ae28.json) · PDF 796
+- [6.10.33a · Single-angle box or space truss compression slenderness for L/rx at most 75](../records/84/8469efca561ba4cff44f26639e112a75b34eaf75546a8497a46a93c64245efab.json) · PDF 796
+- [6.10.33b · Single-angle box or space truss compression slenderness for L/rx above 75](../records/99/9900ce54821cadbd179026caa05fca4edc029d76f523e70f61ea797c84c93008.json) · PDF 796
+- [6.10.34 · Modified built-up steel column slenderness for snug-tight bolted connectors](../records/20/209265e70e905558f47cfb1113bb19b14b745015012e9044f795e4ec8fd19ba9.json) · PDF 797
+- [6.10.35 · Modified built-up steel column slenderness for welded or pretensioned intermedia](../records/30/30c52bad1156523435b06454c6ab4c11202f54f730adb5ab2f65ee5726cefdab.json) · PDF 797
+- [6.10.36 · Nominal compressive strength of steel members with slender elements](../records/6e/6ed0100808ad5dd05377e2abb9169bbb25a91b20ba0be7ba9b1d666e1138d056.json) · PDF 799
+- [6.10.37 · Steel slender-element column inelastic critical stress](../records/e2/e2740b22857c4ea8ceaaea0cf33e9779c0a602f8e9f5de01b574a2603de20f0d.json) · PDF 799
+- [6.10.38 · Steel slender-element column elastic critical stress](../records/cd/cda514cc30a71001135565ee763dc5b6add96ed48040838165048bdb4237dad5.json) · PDF 799
+- [6.10.39 · Steel rolled compression element unstiffened reduction factor below lower limit](../records/a3/a3873f263a58dc1173ac705bf869b36ee53ff60f8cabbcd28af179156f484506.json) · PDF 800
+- [6.10.40 · Steel rolled compression element unstiffened reduction factor in transition rang](../records/84/8423a7ab20ccf5226930646ac2a525dc2d1594339d6d36fa9042926fa3547637.json) · PDF 800
+- [6.10.41 · Steel rolled compression element unstiffened reduction factor at high width-to-t](../records/ca/caa060731cfbe7db3cbb3e3190daf191f4442f8f0e09f277888047049f7e83f3.json) · PDF 800

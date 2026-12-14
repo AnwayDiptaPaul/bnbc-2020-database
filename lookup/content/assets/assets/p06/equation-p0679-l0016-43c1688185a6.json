@@ -1,0 +1,333 @@
+{
+  "bbox": [
+    431.51934,
+    242.99348,
+    462.05313,
+    253.55348
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 16,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.9.2:at:pdf-0679-line-0016",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.9.2",
+  "official_reference_id": "bnbc:2020:p06:equation:6.9.2",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 679,
+  "raw_line_sha256": "bc11e1df81cc5e763cce89ac3c4c0427e20944b06637119a363970624f80d0bf",
+  "raw_page": "raw/part-06/page-0679.json",
+  "raw_page_sha256": "f760fac97c24d3e45a1c7149f745f3152f4ce2f4308afec656303aea12b35590",
+  "raw_text": "(6.9.2)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        173.99797,
+        155.03358,
+        486.10994,
+        165.59358
+      ],
+      "line": 5,
+      "text": "tensioning tendons and the surrounding concrete or any fixture"
+    },
+    {
+      "bbox": [
+        173.99797,
+        169.07358,
+        320.15999,
+        179.63358
+      ],
+      "line": 6,
+      "text": "attached to the steel or concrete."
+    },
+    {
+      "bbox": [
+        149.99765,
+        188.99358,
+        486.10212,
+        199.55358
+      ],
+      "line": 7,
+      "text": "(b) The value of prestressing force Žv at a distance ‡v metre from the"
+    },
+    {
+      "bbox": [
+        173.99797,
+        203.03348,
+        486.08402,
+        213.59358
+      ],
+      "line": 8,
+      "text": "jacking end and acting in the direction of the tangent to the curve of"
+    },
+    {
+      "bbox": [
+        173.99756,
+        217.07348,
+        380.18326,
+        227.63348
+      ],
+      "line": 9,
+      "text": "the cable shall be calculated from the relation:"
+    },
+    {
+      "bbox": [
+        198.7195,
+        242.98772,
+        237.6642,
+        254.02772
+      ],
+      "line": 10,
+      "text": "Žv = Ž.(cid:127)"
+    },
+    {
+      "bbox": [
+        238.31912,
+        238.94372,
+        247.53319,
+        246.98372
+      ],
+      "line": 11,
+      "text": "Ø("
+    },
+    {
+      "bbox": [
+        247.55953,
+        243.63908,
+        253.33733,
+        251.67908
+      ],
+      "line": 12,
+      "text": "#"
+    },
+    {
+      "bbox": [
+        253.43933,
+        238.94372,
+        266.6004,
+        247.12244
+      ],
+      "line": 13,
+      "text": "eð'"
+    },
+    {
+      "bbox": [
+        268.43878,
+        243.63908,
+        273.62275,
+        251.67908
+      ],
+      "line": 14,
+      "text": "\\"
+    },
+    {
+      "bbox": [
+        273.59896,
+        238.94372,
+        282.33088,
+        246.98372
+      ],
+      "line": 15,
+      "text": "Ö)"
+    },
+    {
+      "bbox": [
+        431.51934,
+        242.99348,
+        462.05313,
+        253.55348
+      ],
+      "line": 16,
+      "text": "(6.9.2)"
+    },
+    {
+      "bbox": [
+        143.99867,
+        269.03348,
+        428.76821,
+        279.59348
+      ],
+      "line": 17,
+      "text": "When ((cid:9)‡v+ ¦u) is greater than 0.3, Žv may be computed from"
+    },
+    {
+      "bbox": [
+        238.20088,
+        287.90372,
+        243.38485,
+        295.94372
+      ],
+      "line": 18,
+      "text": "ª"
+    },
+    {
+      "bbox": [
+        198.0004,
+        293.38676,
+        462.0548,
+        306.10772
+      ],
+      "line": 19,
+      "text": "Žv = ] (6.9.3)"
+    },
+    {
+      "bbox": [
+        222.36103,
+        300.62372,
+        232.88627,
+        308.66372
+      ],
+      "line": 20,
+      "text": "(cid:28)'"
+    },
+    {
+      "bbox": [
+        232.92093,
+        305.31908,
+        238.69873,
+        313.35908
+      ],
+      "line": 21,
+      "text": "#"
+    },
+    {
+      "bbox": [
+        238.80073,
+        300.62372,
+        251.9628,
+        308.80244
+      ],
+      "line": 22,
+      "text": "eð'"
+    },
+    {
+      "bbox": [
+        252.00061,
+        305.31908,
+        257.18458,
+        313.35908
+      ],
+      "line": 23,
+      "text": "\\"
+    },
+    {
+      "bbox": [
+        257.16078,
+        300.62372,
+        262.50525,
+        308.66372
+      ],
+      "line": 24,
+      "text": "Ö"
+    },
+    {
+      "bbox": [
+        173.99702,
+        321.83348,
+        486.12233,
+        332.39348
+      ],
+      "line": 25,
+      "text": "For use in Equations 6.9.2 and 6.9.3, the values of wobble friction"
+    },
+    {
+      "bbox": [
+        173.99702,
+        336.83348,
+        486.1037,
+        347.39348
+      ],
+      "line": 26,
+      "text": "coefficient (cid:9) and curvature friction coefficient shall be"
+    },
+    {
+      "bbox": [
+        422.85426,
+        343.00048,
+        432.19197,
+        353.56041
+      ],
+      "line": 27,
+      "text": "µ"
+    },
+    {
+      "bbox": [
+        173.99728,
+        351.83348,
+        486.12646,
+        362.39348
+      ],
+      "line": 28,
+      "text": "experimentally determined or obtained from the tendon"
+    },
+    {
+      "bbox": [
+        173.99728,
+        366.83348,
+        456.12758,
+        377.39348
+      ],
+      "line": 29,
+      "text": "manufacturer, and verified during tendon stressing operations."
+    },
+    {
+      "bbox": [
+        149.99697,
+        385.43348,
+        486.12787,
+        395.99348
+      ],
+      "line": 30,
+      "text": "(c) Values of (cid:9) and ¦ used in the design shall be shown on design"
+    },
+    {
+      "bbox": [
+        173.99728,
+        397.43348,
+        215.96882,
+        407.99348
+      ],
+      "line": 31,
+      "text": "drawings"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0679-l0016-43c1688185a6.png",
+    "pdf_page": 679,
+    "pixel_bbox": [
+      367,
+      656,
+      1506,
+      809
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "2a7b2a521333029249d192fcefb49a975539379b796a74be89c7779cc524738c",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    218.99348,
+    501.84,
+    269.55348
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:9:clause:9.6.8"
+  ],
+  "transcription_status": "not_transcribed"
+}

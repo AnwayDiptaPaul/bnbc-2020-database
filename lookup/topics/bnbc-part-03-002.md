@@ -1,0 +1,42 @@
+# bnbc-part-03
+
+- [8](../records/5e/5e7f14c14d1cb384295c89fb78a585fcee6d16faeb44b1144bc12fde159f702f.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r017`
+- [9](../records/7d/7d311473670ef02afc8fa8d00810be47b9c1e288463e44f47d0bf27dfb66d33e.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r018`
+- [9](../records/4c/4c3980fd75e5f84e936f97ee7b907fb38bb73654f06a2ca9653c48f04065b846.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r019`
+- [9](../records/a9/a917e440a87a2c75cc2d37494d9d7d50253a8f5572ffb91a39ee6d6c083c49f7.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r020`
+- [9](../records/dc/dcf0301bcb3e1a5c8d682e59757e34aa9c7481e75fded404abb370607c18cb82.json) · `bnbc:2020:p03:table:3.2.5(a):at:pdf-0078-line-0007-char-0000:row:r021`
+- [9.0m or more](../records/0d/0d2361bb2a2af8c4265e780f798f5535287561ff536b1c9d4cac145f3eb6ffc7.json) · `bnbc:2020:p03:table:3.3.1(a):at:pdf-0133-line-0022-char-0000:row:r007`
+- [9.0m or more](../records/ed/eddae09e1d0971b5bc7f691d4156fa207eab293c5e8405a31d63bc6db1c345ce.json) · `bnbc:2020:p03:table:3.3.1(a):at:pdf-0133-line-0022-char-0000:row:r008`
+- [9.0m or more](../records/d9/d95ac0935691c09590b9de751c640a202cfe98aa5fe34fe11a096e3d9d6c320d.json) · `bnbc:2020:p03:table:3.3.1(b):at:pdf-0135-line-0018-char-0000:row:r007`
+- [9.0m or more](../records/31/3138b68418d96b82a7e1fb089c3e112df152c13fc811e7bb041a0246d23ab0d6.json) · `bnbc:2020:p03:table:3.3.1(b):at:pdf-0135-line-0018-char-0000:row:r008`
+- [Above](../records/28/28208dbfd6e1d085206d9b72a35d6989530c63d67fbf5e90d765f7682e933c83.json) · `bnbc:2020:p03:table:3.2.5(c):at:pdf-0081-line-0002-char-0000:row:r001`
+- [Above](../records/a7/a784e93ae7126a4007b0b2b31d7098ed7dcde03e3d8b4889681dded294b22e30.json) · `bnbc:2020:p03:table:3.2.5(c):at:pdf-0081-line-0002-char-0000:row:r002`
+- [Above](../records/46/466c310d00b664dfe6b1711475146a69b276a07500dfce0b5ac4801e1bca7d6a.json) · `bnbc:2020:p03:table:3.2.5(c):at:pdf-0081-line-0002-char-0000:row:r003`
+- [Above](../records/00/00c77b0afec6426b70e2b45f20e47ae925c8bd5862a0c7f46da77b3f869d28bc.json) · `bnbc:2020:p03:table:3.2.5(c):at:pdf-0081-line-0002-char-0000:row:r004`
+- [Above](../records/a0/a02cea08ded3e31a3ef046359b3a3037fcfcdf476d2e633c6af07ea46feac23e.json) · `bnbc:2020:p03:table:3.2.5(c):at:pdf-0081-line-0002-char-0000:row:r005`
+- [Above](../records/ba/ba1630427018bfef20ae09c79f75d465b4740507729a4adbf1bcece2708af18e.json) · `bnbc:2020:p03:table:3.2.5(c):at:pdf-0081-line-0002-char-0000:row:r006`
+- [Above](../records/10/103c62fed394c697f63a0aef2d20ba73d6d8ad0406699a9b514ad977f63904a1.json) · `bnbc:2020:p03:table:3.2.5(c):at:pdf-0081-line-0002-char-0000:row:r007`
+- [Above](../records/b1/b1b524efdc1f851cc7d72d0080fb692e1459951539c95bc409fa5e229a9bb631.json) · `bnbc:2020:p03:table:3.2.5(c):at:pdf-0081-line-0002-char-0000:row:r008`
+- [Bathroom Space Standards](../records/8f/8f7b97406feb353501a0e5871c3574c1feeba40f7c31e61b3c52e65d1c0a58f0.json) · `bnbc:2020:p03:table:3.1.10:at:pdf-0033-line-0030-char-0000`
+- [Bathroom Space Standards › Adaptable toilets](../records/5b/5becfa1664031f4166d02355e6799bbe9b478dec00d379c09930998ce91b3919.json) · `bnbc:2020:p03:table:3.1.10:at:pdf-0033-line-0030-char-0000:source-row:005`
+- [Bathroom Space Standards › Bathing only](../records/60/607c32a11f1ce677ab573c5959b76ede736332e2a16b2c3ebdf1dd87f5d3248f.json) · `bnbc:2020:p03:table:3.1.10:at:pdf-0033-line-0030-char-0000:source-row:003`
+- [Bathroom Space Standards › Water closet + bathing](../records/79/7950c19c5589570f62795d9106eb882fc7b34644a2dafec5012a38fac466b384.json) · `bnbc:2020:p03:table:3.1.10:at:pdf-0033-line-0030-char-0000:source-row:002`
+- [Bathroom Space Standards › Water closet + bathing + hand washing](../records/ab/ab3af6f1598d64945f1ac4c514f4afa71a303188bb4045e4999434081a84e61c.json) · `bnbc:2020:p03:table:3.1.10:at:pdf-0033-line-0030-char-0000:source-row:001`
+- [Bathroom Space Standards › Water closet only](../records/eb/ebc46feb547d35bb18150c1535c09b67b7e9bbcfcc3801cd897e318fbbcc8bd8.json) · `bnbc:2020:p03:table:3.1.10:at:pdf-0033-line-0030-char-0000:source-row:004`
+- [Below](../records/f6/f6feecb9d1efb8e6ed2e546bf57183805119584223000a05cb8548eb370ac2eb.json) · `bnbc:2020:p03:table:3.2.5(c):at:pdf-0081-line-0002-char-0000:row:r009`
+- [Below](../records/43/439a4e293c7799b9e002b592a4cff1f782b6bcdf1deef65742073f67ae995886.json) · `bnbc:2020:p03:table:3.2.5(c):at:pdf-0081-line-0002-char-0000:row:r010`
+- [Below](../records/27/27f2535e80ec20ffd020f645e5324d4dfe4f26b518a5c5ac1490422580cd5900.json) · `bnbc:2020:p03:table:3.2.5(c):at:pdf-0081-line-0002-char-0000:row:r011`
+- [Ceiling heights (a) · Habitable room ceiling heights](../records/f9/f9379b72f4c78983b8f6d7727c6b2fdbeeebab76d52dd69759d1f917a8cf138c.json) · `bnbc:2020:p03:chapter:1:clause:1.14.2.1:marker:a:pdf-0032-line-0008`
+- [Columnsᵏ, girders, trusses (other than roof trusses) and framing](../records/ae/aeb614423f4759e0e5c71c5af5e1101a04e849404140a921bdeb3c927f6ec146.json) · `bnbc:2020:p03:table:3.3.1(a):at:pdf-0133-line-0022-char-0000:row:r012`
+- [Columnsᵏ, girders, trusses (other than roof trusses) and framing](../records/c6/c6077712920f668a5057ea0c8025e5f80b8e2364a77d4e0c818e9da2f8661121.json) · `bnbc:2020:p03:table:3.3.1(a):at:pdf-0133-line-0022-char-0000:row:r013`
+- [Columnsᵏ, girders, trusses (other than roof trusses) and framing](../records/d2/d25857bd990657476f147c90eb1fbb5a59d0841ad30b316af71e673569536aa6.json) · `bnbc:2020:p03:table:3.3.1(b):at:pdf-0135-line-0018-char-0000:row:r012`
+- [Columnsᵏ, girders, trusses (other than roof trusses) and framing](../records/50/505b65ab0418c585fcf472e774c25873380bffc258263ef5826d954725bc5fe9.json) · `bnbc:2020:p03:table:3.3.1(b):at:pdf-0135-line-0018-char-0000:row:r013`
+- [Construction Type II-B](../records/61/61556bc6b47a36e160d4ffea87eea89b803256b9905881774d91cd1084bab9f3.json) · `bnbc:2020:p03:chapter:3:clause:3.1.3.2`
+- [Corrosive](../records/8c/8cfd06c6a6a32570105f53b792230b6e23aa62abd31f0a14855bb695f731a20d.json) · `bnbc:2020:p03:table:3.2.5(b):at:pdf-0080-line-0029-char-0000:row:r001`
+- [Detail of water closet compartment in group toilet](../records/33/331693f24df825c2d41a5977499cd83cd36b591cec5634a8d6aaa714eb039039.json) · `bnbc:2020:p03:figure:3.D.30:at:pdf-0212-line-0002-char-0000`
+- [Dimension of Openings for Different Uses](../records/18/18b74cce89f3cc2e08e5b1ecda9aa62a0565d5eb0327f0ed3dcbec4abc093f3e.json) · `bnbc:2020:p03:table:3.1.12:at:pdf-0040-line-0002-char-0000`
+- [Dimension of Openings for Different Uses › Habitable rooms such as those used for sleeping, living, study, dining etc.](../records/28/28c1248b4ad37ff985fa9cfd60846eeb83d8525b29911ec2f01305e7d88bacac.json) · `bnbc:2020:p03:table:3.1.12:at:pdf-0040-line-0002-char-0000:source-row:001`
+- [Dimension of Openings for Different Uses › Kitchens*](../records/1a/1aaecb924d6ff1fdd88d852401df7b3234d793228800d563b7fd11bfafeec87f.json) · `bnbc:2020:p03:table:3.1.12:at:pdf-0040-line-0002-char-0000:source-row:002`
+- [Dimension of Openings for Different Uses › Non-habitable spaces such as bathrooms, store, staircase and other utility](../records/0c/0cda650b8606c2c012f4851e3b4d2a34af08a3c883d1d3a735c12b1089ab6b6e.json) · `bnbc:2020:p03:table:3.1.12:at:pdf-0040-line-0002-char-0000:source-row:003`
+- [Figure 3.1.3 Figure 3.1.3 Restrictions for corner-plots](../records/1d/1d26f077517261ba40f227548f743bfca1590903c445299c711b746688212091.json) · `bnbc:2020:p03:figure:3.1.3:at:pdf-0021-line-0007-char-0000`
+- [Flame Spread Classification](../records/ed/ed04299250d50c24b5a146951366534ef32195a46892b80c79a8d146979aa1a9.json) · `bnbc:2020:p03:table:3.3.2:at:pdf-0142-line-0017-char-0000`

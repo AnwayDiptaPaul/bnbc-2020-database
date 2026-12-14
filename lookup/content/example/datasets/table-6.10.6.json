@@ -1,0 +1,42 @@
+{
+  "label": "Table 6.10.6",
+  "pdf_page": 848,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/17/p0848.webp",
+  "columns": [
+    "thinner part thickness mm",
+    "minimum effective throat mm"
+  ],
+  "rows": [
+    [
+      "≤6",
+      3
+    ],
+    [
+      "6<t≤13",
+      5
+    ],
+    [
+      "13<t≤19",
+      6
+    ],
+    [
+      "19<t≤38",
+      8
+    ],
+    [
+      "38<t≤57",
+      10
+    ],
+    [
+      "57<t≤150",
+      13
+    ],
+    [
+      ">150",
+      16
+    ]
+  ],
+  "notes": "Read the accompanying PJP throat provisions and Table 6.10.4.",
+  "verification": "Checked all seven cut points, the paired dimensions and the footnote."
+}

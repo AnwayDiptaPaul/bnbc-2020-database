@@ -1,0 +1,36 @@
+- [1.3.40 · Installation of Electronic Security Systems](../records/ed/ed301490cf8ea07690d95040b1fe52fda17287a5e40be0835232815231b9e1ef.json) · PDF 110
+- [1.3.41 · Qualification of the Contractor of Electrical and Electronic Engineering](../records/4c/4c41f9e5f3e9eda5aa682f8ca21ffc25ba804dee436b49e84ef457cc77d0d113.json) · PDF 110
+- [1.3.42 · Inspection and Testing](../records/74/74438ed246e85e086cae6aa44c4a4c3509afadab248ca1d388aeb3c3d1d5027a.json) · PDF 111
+- [1.3.42.1 · General](../records/cc/cc6b18fe4524c27ad2e0405a15a2283ae0bb4774b420606f41b2b497abeda8d6.json) · PDF 111
+- [1.3.42.2 · Periodic inspection and testing](../records/15/15061ca05522f70fc4c6d744a5a1300d4c677f67aba04249b9031bdb75b10bb2.json) · PDF 111
+- [1.3.42.3 · Checking the conformity with the Bangladesh Standard](../records/68/6861d295b59adf04c2874abe3e95aa4d961eb2ef14635c266591eef5be1a1e07.json) · PDF 111
+- [1.3.42.3(i) · Inspection of the colour identification of cables of wiring](../records/4a/4a24facc97a972228d6ffb0a2ffcad19badcd48657d9ce4023b5595b607f4597.json) · PDF 111
+- [1.3.42.3(ii) · Inspection of earthing terminal, earthing bus](../records/fd/fda04a37f323b9defec189278c5d844ae28350129865488071f38883fc37732c.json) · PDF 111
+- [1.3.42.3(iii) · Insulation Tests](../records/ce/ce87a10ac88144e1a1cb75575bb33bf6e7b39fc87c675e2a5b0a60980d7dba2a.json) · PDF 111
+- [1.3.42.3(iv) · Earth Resistance Test and the Continuity Resistance Test](../records/e0/e0dce38ee947217df92036ca9200be4aed9828799374425eb06fb281f373efff.json) · PDF 112
+- [1.3.42.3(v) · Inspection of the Installation](../records/b9/b907f5180114ecb0076f1ffb0afb73b8376915028e3f6692b8c77f4d7ab7fa71.json) · PDF 113
+- [1.4 · Related Codes and Standards](../records/d5/d5f1c8ee5bbb5fea5fa3cc5cf7e36f4a1ddaf6028c43ec8d2ba6d438b8092bc1.json) · PDF 118
+- [1.5 · List Of Related Appendices](../records/b1/b17a9353cfb0151d3597735b59b9da791ab4b98748ef38e7cad81c6fc275e016.json) · PDF 119
+- [2.1 · General](../records/02/022491e6bf79eda85b54f450b252bf1f37d8757a56a769afc277a465742aea29.json) · PDF 120
+- [2.1.1 · Purpose](../records/e0/e0f810f3a8dd456c47227d190b72a84a1531b069653f9b530ff77ef7bdcae63b.json) · PDF 120
+- [2.2 · Scope](../records/98/98ad7e0bbffcc4362f13c294fee588d530412247a3716b26824d12c051aa49e1.json) · PDF 120
+- [2.2.1 · The provisions of this Code shall apply to erection, installation, alteration,](../records/6e/6e423d1b591b9e56a85f31087bc368127772339cbc6bdef04d03685a29aac8d2.json) · PDF 120
+- [2.2.2 · Additions, alterations, repairs and replacement of equipment or systems shall](../records/12/12b8eca12292f9b1e1c9f5a616cd6d9da276921ebd74140156ab7f5f157aa2ac.json) · PDF 120
+- [2.2.3 · Where, in any specific case, different sections of this Code specify different](../records/b3/b32202ae0c637c5d2f96bf05495270b1c949cb0683b0ceb982ae9c5e79dbe5f6.json) · PDF 120
+- [2.2.4 · The regulations of this Code are not intended, and shall not be understood to](../records/da/da555fc68e9a9f0b0bc9bb93a5a4597aa7cf2b28ede8c1858a9733c0a98b23dd.json) · PDF 120
+- [2.3 · Application](../records/4c/4cb2827a9d2f92ce7d3c104cdb80be926dda4630ae4ced4c4da93d366a97be68.json) · PDF 120
+- [2.3.1 · Existing Systems](../records/d3/d3e2d5ea8dc82a6e8c3a15b43bbe78b11ae4759393d282b54ff66463f919fc26.json) · PDF 120
+- [2.3.2 · Alternative Materials and Methods of Construction](../records/41/41a9e021da6bd68502eec494d7e3a555650b3a82db32e84d06df4ab4309fa979.json) · PDF 121
+- [2.3.3 · Modifications](../records/de/de548f704a14784783d6469bd2b86c9994a5781751add941b35742238f959bb7.json) · PDF 121
+- [2.4 · Terminology](../records/f0/f04958041cfd5eb29ccea8f4e67b8d068a4d1c76d9db1598df94dd30cc0459d8.json) · PDF 122
+- [2.5 · General Provisions](../records/80/801582aa0f719b9f534edd871693f7da3d6e6f589744d34f2e9258dd207e76c9.json) · PDF 128
+- [2.5.1 · Air conditioning, heating and ventilation system shall be designed, constructed,](../records/61/6160610d22e969adf2fdcff8c0f33ee1d32ebfef9e1c50b792ea1d7b7661a6fb.json) · PDF 128
+- [2.5.2 · All electrical work in connection with air-conditioning, heating and ventilation](../records/d1/d1f6da32e11901881f8b012b8e5367716987305c96630e679187463bec1de5d8.json) · PDF 128
+- [2.5.3 · All plumbing work in connection with air-conditioning, heating and ventilation](../records/e0/e0054b90a013e200117ff7e96e20eea0a6a015489b39b667bcb41f4437d5693a.json) · PDF 129
+- [2.5.4 · All gas and fuel piping in connection with air-conditioning, heating and](../records/51/510b29a548c471d1d7e0e6a22f354ff40f020a8735b430b9d7cde25d4ef2bef1.json) · PDF 129
+- [2.5.5 · Fire Safety: Installations of equipment of air-conditioning, heating and](../records/1d/1d02b59f4e90724c1519384936c7bd6304e2898e1101c0e42d342a262d997235.json) · PDF 129
+- [2.6 · Planning](../records/95/953219384a682e7d7fcf4f71967ddd95688dd8637b1d5efbc090d4e2ffd84768.json) · PDF 129
+- [2.6.1 · General](../records/3b/3b57c6bbb4135cc79762c6358871a5934bfb3be339bedc38ac60e49767d4c414.json) · PDF 129
+- [2.6.1.1 · All relevant aspects of air-conditioning, heating and ventilation system](../records/7c/7c1428734963c30a7ca0c0d53f84024eb8d62a4cc6761b66f3a8705dab0d48fe.json) · PDF 129
+- [2.6.1.2 · Necessary particulars of electrical requirements of air-conditioning, heating or](../records/6c/6cd59fe6f6c6cc51f3650f50af27a2aa171f9d10b73a5fad570c1de9777308b1.json) · PDF 129
+- [2.6.1.3 · Where necessary, all plans, calculations, specifications and data for air-](../records/e4/e4e0c7ed67c4a032356120e0d0823752595c52ac211c82abafbac7b9141be517.json) · PDF 129

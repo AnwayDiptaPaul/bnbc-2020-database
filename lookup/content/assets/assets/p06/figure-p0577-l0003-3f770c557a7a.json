@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    148.43906,
+    641.78362,
+    463.93278,
+    649.82372
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 3,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 3,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.7.3:at:pdf-0577-line-0003-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.7.3",
+  "official_reference_id": "bnbc:2020:p06:figure:6.7.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 577,
+  "raw_line_sha256": "a906cba18682dd9a5ba8efb93aace7687ceba846fc0d9c5a5cf8e0ca766d6a91",
+  "raw_page": "raw/part-06/page-0577.json",
+  "raw_page_sha256": "5cc07a858fe1b00e8c64434d56862fcd07de022a60c18156045ea2ab9c0024b2",
+  "raw_text": "Figure 6.7.3 Minimum reinforcement in walls and around openings in Seismic ones 2, 3 and 4",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0577-l0003-3f770c557a7a.png",
+    "pdf_page": 577,
+    "pixel_bbox": [
+      393,
+      792,
+      1438,
+      1950
+    ],
+    "pixels": [
+      1045,
+      1158
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "7cc1d3b19cc7d4479a81909fab2d6750adc7441a13645e8ca0c72838bdc908cc",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    131.28,
+    264.24,
+    479.04,
+    649.82372
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.8.6.6"
+  ],
+  "text_offset": 0
+}

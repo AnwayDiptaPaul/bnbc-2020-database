@@ -1,0 +1,42 @@
+# masonry-design
+
+- [A trussed roofing may not provide lateral support unless special](../records/3e/3ef0957e2262a145006df3b57348b4348cb6ab235d14339bebf445c8a9b7ffc6.json) · `bnbc:2020:p06:chapter:7:clause:7.4.4.3`
+- [A trussed roofing may not provide lateral support unless special](../records/67/67b095a6ed7404c591b74ab93d488f44492c544ef0f5e3a29cff0a2eb5c744f7.json) · `bnbc:2020:p06:chapter:7:clause:7.4.4.5`
+- [Additional Requirements](../records/79/795388b77c6711e92e62b576b21dc399de822518c5a19e1e44939104b8d188e0.json) · `bnbc:2020:p06:chapter:7:clause:7.8.6`
+- [All walls shall be laterally supported at the top and bottom. The](../records/2e/2e56479a559d352a9352c70a404eedd290f00a74a31e6ebb1a4bc5d823838d1d.json) · `bnbc:2020:p06:chapter:7:clause:7.9.6.2`
+- [Allowable loads and placement requirements for anchor bolts shall be](../records/41/4176944a8775ea206d18650264abad9a210e9c092467d04dba10414a62957cba.json) · `bnbc:2020:p06:chapter:7:clause:7.3.9.1`
+- [Allowable shear force](../records/b7/b7a6cd4653ffac3acfdff6f25bb571e85ee342714d1b8b5fbc2c44a250dc6a34.json) · `bnbc:2020:p06:chapter:7:clause:7.3.9.3`
+- [Allowable Stresses](../records/63/6356f53a8432a8e4f7d337f44c066cb198f5e2e8a6d4df68c5e8d7809532a6d3.json) · `bnbc:2020:p06:chapter:7:clause:7.3`
+- [Allowable Stresses in Masonry](../records/ea/ea5cbc4bfef15c2575ca3acf0611a0a8ab05ada31d50bf4a61e09916c2e06592.json) · `bnbc:2020:p06:chapter:7:clause:7.3.5`
+- [Allowable Stresses in Reinforcement](../records/2a/2a706d3353fcf74beee5fed9ce34c5cb2ddde0b3bc7af4b03428c6bcbb0e881a.json) · `bnbc:2020:p06:chapter:7:clause:7.3.6`
+- [Allowable tension](../records/2d/2d3bc9e4e05376fa3fac8dc58c215ead5a26b0df11b9f09ff7974e36c5bd9987.json) · `bnbc:2020:p06:chapter:7:clause:7.3.9.4`
+- [Anchorage of Flexural Reinforcement](../records/da/dac0c48822bf52fde42be64723a1439d8e87b62d829a7c1af5bfd0c12fcb2d96.json) · `bnbc:2020:p06:chapter:7:clause:7.6.6.4`
+- [Anchorage of shear reinforcement](../records/99/99ebed62024e8458fba79ebaf413f2e81145784333ae7b000c82ddc0c91af4e1.json) · `bnbc:2020:p06:chapter:7:clause:7.6.6.5`
+- [Anchors between walls and floors or roofs shall be embedded in](../records/5d/5d8eeea7f5f911051fac58e35b7cc52da2cdd47d434ab56ce20e6dc90880bdcd.json) · `bnbc:2020:p06:chapter:7:clause:7.9.6.5`
+- [Architectural Guideline](../records/a5/a5ba9f6c3c899b418c23d1e650a91e7836011a44650e5fd369d558b7ecdbb31e.json) · `bnbc:2020:p06:chapter:7:clause:7.11.7`
+- [Assumptions](../records/91/916038f415a366f8e99b75127ef1725b89c52a8d7637731dd4be1de970e240db.json) · `bnbc:2020:p06:chapter:7:clause:7.6.1.1`
+- [Axial Strength](../records/e1/e16c90eb68b656df924c7051fdf9cdb9be04c6577835180f0a5ccd324d0692bc.json) · `bnbc:2020:p06:chapter:7:clause:7.7.2.4`
+- [Bands](../records/26/26f3c07aa6f874452a4973b83372af575afefa275ee552aee92cf151793bc37f.json) · `bnbc:2020:p06:chapter:7:clause:7.8.6.3`
+- [Basic Design Requirements](../records/5b/5bc8446414fd891455753c6f3162fb73a999be2de7432e3404b9d7149fdee43e.json) · `bnbc:2020:p06:chapter:7:clause:7.4`
+- [Bond](../records/03/03c7a1e81e3d79e71219c91d7ca0bd25224cb354424414aa0c49a4af13fed0ce.json) · `bnbc:2020:p06:chapter:7:clause:7.6.5.5`
+- [Boundary member](../records/51/513b170f2b0aa39b652ca822b44e56786022c9cd30645c5f615d9ff494e23b13.json) · `bnbc:2020:p06:chapter:7:clause:7.7.2.7`
+- [Building Height](../records/33/336edf813271c4c3037ab408afcc7f6b3ce6d25f4f061c1c52ab1d44d297342e.json) · `bnbc:2020:p06:chapter:7:clause:7.11.7.3`
+- [Building Layout](../records/d8/d810d4aeb9312e4d95563c920abf542c35b4cab1177dd9c7345f0339946d1b91.json) · `bnbc:2020:p06:chapter:7:clause:7.11.7.1`
+- [Chases, Recesses and Holes](../records/d9/d932068367d5339da5e662ac1e39fb25876642a0c7785164ac64988833269199.json) · `bnbc:2020:p06:chapter:7:clause:7.10.7`
+- [Column reinforcement](../records/3b/3b933ebe036f28323925f93d5284ac85c69154be02fee9eed397a22c9954eb3c.json) · `bnbc:2020:p06:chapter:7:clause:7.6.6.1`
+- [Column reinforcement](../records/c8/c8b1fb241b7e2ea34a2a6bde82e8dd9c8af9ae9f680a66d129726e18b630cef7.json) · `bnbc:2020:p06:chapter:7:clause:7.8.5.2`
+- [Columns](../records/05/050831a61a6bb51aa8d1bdffe2836d788b936ac310a8050d5f7a8371f9ee2c4e.json) · `bnbc:2020:p06:chapter:7:clause:7.8.4.3`
+- [Combined Compressive Stress](../records/ab/abebd3a04842865175c40277b0e548f24c3fcb85b34a092f66d08086bbd17ec8.json) · `bnbc:2020:p06:chapter:7:clause:7.3.7`
+- [Combined shear and tension](../records/3a/3a466b2145986af9920bf9eca5d75d7891305e007de28cc0eccaf4fbae2667f9.json) · `bnbc:2020:p06:chapter:7:clause:7.3.9.5`
+- [Compliance with (cid:23)](../records/6f/6f07f42bef00a141b1fc8d33c94c80fc6d4a02eca421170b01fed1dbe808e84e.json) · `bnbc:2020:p06:chapter:7:clause:7.3.3`
+- [Concrete in the tie-columns can be poured once the desired wall](../records/01/01b42dfbb32191b9a634f7b14d855fb57a169daeffacf17adb7958964cf99604.json) · `bnbc:2020:p06:chapter:7:clause:7.11.8.14`
+- [Confined Masonry](../records/f9/f98844691a7219d2ec2fcbd003d0aa558544c50b483aca37223e278cf1781414.json) · `bnbc:2020:p06:chapter:7:clause:7.11`
+- [Confined Masonry Details](../records/10/10880d193605156155be7bd1eb46f9efc0888b9a8c44e2101f99eb0383512232.json) · `bnbc:2020:p06:chapter:7:clause:7.11.8`
+- [Confined Masonry Members](../records/aa/aa9b915733d52a98af434f8bebb46d9e1696a0971ed04ac07296d8b131809013.json) · `bnbc:2020:p06:chapter:7:clause:7.11.6`
+- [Confined masonry members shall not exhibit flexural cracking nor](../records/e5/e52c8919866bf6390b7efa4e4a6d51a6d7786e36f6719cff4af50cfd819fadc0.json) · `bnbc:2020:p06:chapter:7:clause:7.11.6.1`
+- [Confined masonry walls shall be provided with vertical and](../records/40/400474e5a1ac071cf6e935ccc74996d73dc4d23f0b9d90c6bda0797a7d756c82.json) · `bnbc:2020:p06:chapter:7:clause:7.11.8.1`
+- [Confining elements should have a cross-sectional area not less than](../records/3a/3a4bd072a571cf36d51d15583a7502d68d20ed680c7ad96534b64a52522e2cae.json) · `bnbc:2020:p06:chapter:7:clause:7.11.8.5`
+- [Construction](../records/2b/2b46c8dfc366c674ab0d1f50046b52c3c99579e12f96cc1ca7d6958afcf80d36.json) · `bnbc:2020:p06:chapter:7:clause:7.10`
+- [Construction Requirements](../records/3d/3dd3d18c58199dbcf680b4f2a59dfd13a8cad158bb8f2515d54becaac9c6e6ac.json) · `bnbc:2020:p06:chapter:7:clause:7.9.3`
+- [Decrease in thickness](../records/c4/c46806664724fca3af0d74b9d387ba95c58a7a76d58e9e713de7c30ffa284540.json) · `bnbc:2020:p06:chapter:7:clause:7.4.9.3`
+- [Definitions](../records/05/05136a3e128a7363cf98dfc18b1edc5b55407e0db7a02cbbe6fab583d0b76abc.json) · `bnbc:2020:p06:chapter:7:clause:7.1.2`

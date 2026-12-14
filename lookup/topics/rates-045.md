@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 1822 · Nitrate-Nitrogen (NO3-N)](../records/e9/e9c6ac0949dfce564b9dd17e76c18346e956ecd6db53511f333408f3de77b857.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:6`
+- [PWD item 1823 · Total Alkalinity](../records/5c/5c9ae79bf42b9eabe1564915e0190028c90ee7300b9b00e9eeffd01fa1e18be8.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:7`
+- [PWD item 1824 · Total hardness](../records/39/39a672870f5ffce176798bbdd6abee91da6f698ad00f5c1d756a2e12fa88a1f2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:8`
+- [PWD item 1825 · Total dissolved solids (TDS)](../records/48/48c65807dc1d0ccb4d47313c8309087f7937a185f9dd0f41d2f578365bb4e5d1.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:9`
+- [PWD item 1826 · Arsenic (As)](../records/43/431ce0bb59e233f87de60cc8a6e9951a28e4a8ff98be22e6cc3c7c6b4738dd0f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:10`
+- [PWD item 1827 · Turbidity](../records/6d/6d35ba7abc6efc290853dc38dbf5a2360c2c2ac291766876d1f745c4aecb6a1c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:11`
+- [PWD item 1828 · Sieve analysis for sand from different layer](../records/ea/ea98893bb8ea90490112215ff48f6bc612bcf726458bb37e3d95ce04a2015e8a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:12`
+- [PWD item 1829 · Truck fare within 20 km including loading & un-loading](../records/66/66a2a716fa693b0cd83bae70a70ff49cf0d39b3ea2a035fe96e6beb705075abc.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:16`
+- [PWD item 183 · 8'' x 4.75'' x 4''/ 200 mm x 118.75 mm x 100 mm fancy screen block](../records/53/53cd02c5edc29f6c71e44611b7aee268c704a1f28042fd2095d3d05319ed93de.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0019:table:1:row:22`
+- [PWD item 1830 · Temporary camp at site for soil investigation work](../records/71/71d08abd89b3485ab70dbcaa35681eda3cea4f9a42e07a8e99595d3f587e804e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:17`
+- [PWD item 1831 · Field Engineer including site allowances: 1-3yrs Exp, Membership with IEB](../records/d0/d0ac494d5611667c64c1127378dd405161cb1485c7ecb8a3dc1c6e63bcd1767a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:18`
+- [PWD item 1832 · Foundation Engineer: 5-10yrs exp , Membership with IEB](../records/c3/c3f2d2d51605ef68a4c30f1ab30793b17da5a84945a7a9d9641343b3e30e1748.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:19`
+- [PWD item 1833 · Foreman including site allowances](../records/c5/c5c8e982c978a8785eca8cd43880c0ba81cbfb3175205833a0ccd24c3db79810.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:20`
+- [PWD item 1834 · Rig operators including site allowances](../records/89/896e465a1797c359ae2e45690b8c80107403a23c9e9492c1b173bddf1857802d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:21`
+- [PWD item 1835 · Helper to rig operator/c site allowances](../records/62/62d64912edf9fdf865332e357c894ae70ba4ab61473c4a33b9d23d45ce9a2a9b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:22`
+- [PWD item 1836 · Unskilled labour including site allowances](../records/7a/7a8d3c855671e020e79fa1674db0b5be5a71e9d1b632876dfd77e520f784164c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:23`
+- [PWD item 1837 · Asstt laboratory technician](../records/9b/9b6c4727d2f625cd9f10bc8bbbfbddb445d403af559ee9df8ff40e7880f3e197.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:24`
+- [PWD item 1838 · Laboratory technician](../records/f8/f88a85121e75e4e43b047175c395ea6cfa947cf7bb1d4ccba843e3fabcc6dfde.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:25`
+- [PWD item 1839 · Laboratory engineer](../records/7d/7dddc87fcc1d957b6860563d47b422f42cb3a788a4abacd815bfcf3cb4cfa8c6.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:26`
+- [PWD item 184 · 6" x 6" x 6" / 150 mm x 150 mm x 150 mm fancy screen block](../records/ea/eab3e51d7882272629893755f7a50f7b67ee3f391330a23ccde2cb3f9eb507ab.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0019:table:1:row:23`
+- [PWD item 1840 · Conveyance within 25 km](../records/93/93053f0c1030c5e8d7cc632564d2dfdcb042a712aa67bcf98bcf6b2b54d95920.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:27`
+- [PWD item 1841 · Wooden plank (mango)](../records/8e/8e3bf0f4f8e911693c2ca48d6ea9900bc434a908dc001c331780f3e93bfa46ff.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:28`
+- [PWD item 1842 · Rope](../records/88/886f3a194d7b1cc77670621f747537fd12b0d5d77448090ed65846b22018057f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:29`
+- [PWD item 1843 · Small boat](../records/b2/b2c199b6b1f1670aa98a9bd6a9f4df4361237302ebbffd74e1275257be065506.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:30`
+- [PWD item 1844 · Drum (defects free)](../records/50/50727c403ec7fa4a4e435a165b9a356a2d8db82e9152e9f11ac9fe4d63f757ce.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:31`
+- [PWD item 1845 · Hire charge of boring rig](../records/ee/ee70a1e8951a081dde71d45dce3de59226f4e8385679214cff7d694464e1289c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:32`
+- [PWD item 1846 · Sp. gr. test](../records/70/7042bdb05100a3f18a83c5d7005b168f91dad7d6beb04cac82c162733bc42e0f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:35`
+- [PWD item 1847 · Hydrometer, sieve analysis & sp. gr.,& Classification according to ASTM](../records/d8/d833779fa4837ce98f558801d230f76ac78fdf520e5be8f8f17b5795722a6592.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:36`
+- [PWD item 1848 · Linear shrinkage](../records/7c/7c4a59c8de50aa80b96cdbd97cae18a5902d7ae641b3671cdd2153bd7b28453a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:37`
+- [PWD item 1849 · Shrinkage limit](../records/0f/0fa292118f4296af2055e24b59b2da34ea20226555ac04e3d51ce2fcfe41eb12.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:38`
+- [PWD item 185 · 9.5'' x 4.5'' x 2.75''/ 237.5 mm x 112.5 mm x 68.75 mm fancy screen block](../records/d3/d36d78c12d45382c8680e7afaeea61b82b3af7ee057ab4ea77eb057635d347fd.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0019:table:1:row:24`
+- [PWD item 1850 · Liquid limit](../records/24/2474bc436cedd9893c159ed46b57bc3554689978d46f1e6b19049f61f68cac46.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:39`
+- [PWD item 1851 · Plastic limit](../records/09/090e367adf3b58c2d302c1ccdc6b23ab51f1817d5e1b6dcfc884dc1c9d87d712.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:40`
+- [PWD item 1852 · Unit weight (wet & dry)](../records/a1/a18338c0b05fab1036ad94c8bc4e0d632a827320ed8d7d23744f1790f636d73a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:41`
+- [PWD item 1853 · Void ratio](../records/fa/faf946873489d2ecf15bb5fe9715c7843bb7e07e66c1902d5417f47f528c2851.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0068:table:1:row:42`
+- [PWD item 1854 · Moisture content](../records/64/6425a82eb1169ae38f5858fe02bc875b7fac8467776a4d0e9394907286c0e443.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:3`
+- [PWD item 1855 · Organic matter content](../records/f2/f28950e36cafaa59596d83c2601e4e1a1a30bf311865c4d883b82353cce89203.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:4`
+- [PWD item 1856 · Consolidated quick test (direct shear test)](../records/6b/6b35b7f104df0157e53fecff8fced0d0956cbd48b061df2b250f9c84a0a21556.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:5`
+- [PWD item 1857 · Unconfined compression](../records/a5/a5fe76c475644c56c74341c91024511736bca5baa6cb4ac2fe46b14260160b29.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:6`
+- [PWD item 1858 · Ground water level location](../records/d9/d9b12d6cb952f5c380d592448d7f24f59b793da9c698eb1d0505ebd0bf9a3c4d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0069:table:1:row:7`

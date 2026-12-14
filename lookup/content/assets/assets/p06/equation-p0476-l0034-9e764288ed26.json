@@ -1,0 +1,343 @@
+{
+  "bbox": [
+    251.63952,
+    451.2117,
+    474.1423,
+    465.12442
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 34,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.6.80b:at:pdf-0476-line-0034",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.6.80b",
+  "official_reference_id": "bnbc:2020:p06:equation:6.6.80b",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 476,
+  "raw_line_sha256": "78f36bc0aa48621ee1ff01a090ee3bc43eb1065688a4b7adf55ff9be3e5410fb",
+  "raw_page": "raw/part-06/page-0476.json",
+  "raw_page_sha256": "7dabe9cb334718e864255937c5eac85d695bd85bba2cd3986282b849ed6004cb",
+  "raw_text": "(cid:26)÷¹à(cid:2)º (6.6.80b)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99949,
+        353.2918,
+        486.13705,
+        363.82479
+      ],
+      "line": 21,
+      "text": "The maximum factored shear stress may be obtained from the combined shear"
+    },
+    {
+      "bbox": [
+        125.99983,
+        367.2118,
+        485.86593,
+        377.7448
+      ],
+      "line": 22,
+      "text": "stresses on the left and right faces of the column (Figure 6.6.17) as given by the"
+    },
+    {
+      "bbox": [
+        125.99983,
+        381.2518,
+        214.48176,
+        391.7848
+      ],
+      "line": 23,
+      "text": "following Equations:"
+    },
+    {
+      "bbox": [
+        197.99977,
+        421.43348,
+        220.03106,
+        431.99348
+      ],
+      "line": 24,
+      "text": "(cid:157)e ="
+    },
+    {
+      "bbox": [
+        225.35969,
+        415.22948,
+        233.31342,
+        422.8082
+      ],
+      "line": 25,
+      "text": "sà"
+    },
+    {
+      "bbox": [
+        238.43768,
+        421.43338,
+        246.31101,
+        431.99338
+      ],
+      "line": 26,
+      "text": "−"
+    },
+    {
+      "bbox": [
+        250.91952,
+        415.22948,
+        273.09045,
+        427.20442
+      ],
+      "line": 27,
+      "text": "(cid:26)÷¹à(cid:2)"
+    },
+    {
+      "bbox": [
+        273.1199,
+        420.3122,
+        275.39534,
+        426.3122
+      ],
+      "line": 28,
+      "text": "(cid:18)"
+    },
+    {
+      "bbox": [
+        436.08148,
+        413.2917,
+        474.14195,
+        423.82469
+      ],
+      "line": 29,
+      "text": "(6.6.80a)"
+    },
+    {
+      "bbox": [
+        225.2399,
+        426.74938,
+        266.37546,
+        438.72442
+      ],
+      "line": 30,
+      "text": "ß± (cid:27)±"
+    },
+    {
+      "bbox": [
+        197.9997,
+        459.35338,
+        220.87058,
+        469.91338
+      ],
+      "line": 31,
+      "text": "(cid:157)(cid:7) ="
+    },
+    {
+      "bbox": [
+        226.19902,
+        453.14938,
+        234.15342,
+        460.7281
+      ],
+      "line": 32,
+      "text": "sà"
+    },
+    {
+      "bbox": [
+        239.15768,
+        459.35338,
+        247.03101,
+        469.91338
+      ],
+      "line": 33,
+      "text": "+"
+    },
+    {
+      "bbox": [
+        251.63952,
+        451.2117,
+        474.1423,
+        465.12442
+      ],
+      "line": 34,
+      "text": "(cid:26)÷¹à(cid:2)º (6.6.80b)"
+    },
+    {
+      "bbox": [
+        226.0799,
+        464.66938,
+        267.57546,
+        476.64442
+      ],
+      "line": 35,
+      "text": "ß± (cid:27)±"
+    },
+    {
+      "bbox": [
+        125.99796,
+        495.2517,
+        374.20681,
+        505.78469
+      ],
+      "line": 36,
+      "text": "Where, = area of concrete of assumed critical section ="
+    },
+    {
+      "bbox": [
+        161.99943,
+        503.39338,
+        457.73661,
+        513.95338
+      ],
+      "line": 37,
+      "text": "-(cid:2) 20($(cid:28)+ $q +20)"
+    },
+    {
+      "bbox": [
+        169.91935,
+        515.2917,
+        484.69963,
+        525.8247
+      ],
+      "line": 38,
+      "text": ", distances from centroid of critical section to left and right face of"
+    },
+    {
+      "bbox": [
+        161.99943,
+        523.43338,
+        198.4319,
+        533.99338
+      ],
+      "line": 39,
+      "text": "$e $(cid:7) ="
+    },
+    {
+      "bbox": [
+        126.00042,
+        529.21169,
+        209.13462,
+        539.7447
+      ],
+      "line": 40,
+      "text": "section respectively"
+    },
+    {
+      "bbox": [
+        171.11932,
+        549.25169,
+        325.41482,
+        559.78469
+      ],
+      "line": 41,
+      "text": ", = width and depth of the column"
+    },
+    {
+      "bbox": [
+        161.99968,
+        557.39338,
+        185.32852,
+        567.95338
+      ],
+      "line": 42,
+      "text": "$(cid:28) $q"
+    },
+    {
+      "bbox": [
+        186.00004,
+        569.29169,
+        484.45929,
+        579.8247
+      ],
+      "line": 43,
+      "text": "= property of assumed critical section analogous to polar moment of"
+    },
+    {
+      "bbox": [
+        179.04025,
+        579.62938,
+        182.85079,
+        587.18938
+      ],
+      "line": 44,
+      "text": "(cid:2)"
+    },
+    {
+      "bbox": [
+        175.55987,
+        583.21169,
+        399.96932,
+        594.16042
+      ],
+      "line": 45,
+      "text": "(cid:28) inertia. For an interior column, the quantity is"
+    },
+    {
+      "bbox": [
+        386.04007,
+        593.54938,
+        389.85062,
+        601.10938
+      ],
+      "line": 46,
+      "text": "(cid:2)"
+    },
+    {
+      "bbox": [
+        382.5597,
+        597.52042,
+        386.58596,
+        608.08042
+      ],
+      "line": 47,
+      "text": "(cid:28)"
+    },
+    {
+      "bbox": [
+        212.16008,
+        620.18938,
+        474.14037,
+        631.7847
+      ],
+      "line": 48,
+      "text": "qw((cid:2)Ð 'w)(cid:29) q((cid:2)Ð 'w)w(cid:29) (cid:2)Ð 'w q (6.6.80c)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0476-l0034-9e764288ed26.png",
+    "pdf_page": 476,
+    "pixel_bbox": [
+      367,
+      1281,
+      1506,
+      1444
+    ],
+    "pixels": [
+      1139,
+      163
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "cdbc965e542d563ff225d86115b507c5b2d0d8e4d2632db4f862e96bcf40ac71",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    427.2117,
+    501.84,
+    481.12442
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.4.10.7.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

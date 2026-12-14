@@ -1,0 +1,42 @@
+# lifts-and-escalators
+
+- [Lift and Escalator Efficiencies](../records/3f/3f4d873005315a34e3d2a755ff7e6820ba82fd2d538b8fef35e009b450389d8a.json) · `bnbc:2020:p03:chapter:4:clause:4.5.5`
+- [Lift car and counterweight guide rails shall be continuous throughout the entire](../records/05/057684d4a0d0ac704eaee930ef3d9a8ccd7c3fc8844276abbfbed6cf07f595cc.json) · `bnbc:2020:p08:chapter:4:clause:4.2.5.2`
+- [Lift car doors, when closed, shall cover the opening fully except in the case of](../records/3c/3c04d20adba74928a91a5f1f0b139b575a3a50997f84bcb3fff02f7ab281e39d.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.10`
+- [Lift car frame shall be of steel construction having sufficient strength to](../records/ce/ceb8008acbc3722c62bfffa55d8fa6bd60c789902491545825796a2341ca8790.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.2`
+- [Lift Cars](../records/2c/2c1f53216c5dcfdd1acaa645e334f0cbd2f42a383868bf9f1ddff78dff7e648d.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3`
+- [Lift cars shall have net maximum inside area for different loading](../records/6e/6e93d2fffa404fdd36857ecd2387462f4ede9052b7c68c8c1235f92f29993334.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.1`
+- [Lift door safeties](../records/94/9448b70b07bd76ec05cdd14512db26bf4c80cfcb3d99be25b68a69812259ff38.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.9`
+- [Lift machine room and other associated equipment rooms shall be fire proof,](../records/c0/c02bedf19dcb581fa14c6f2f1fe19cb98e7c9966c270f34d4ca2cde1b72da5ba.json) · `bnbc:2020:p08:chapter:4:clause:4.2.8.2`
+- [Lift Pits](../records/20/2073885413c73b43864c3938fbf206ac52b118f75a54a21b2a5a67af6d83d9ff.json) · `bnbc:2020:p08:chapter:4:clause:4.2.6`
+- [Lift pits having depth more than 1.6 m shall be provided with a suitable](../records/d1/d19c1c967f886149f968949ef2933871e910b137f6b1826f1135fb39af9a6ba3.json) · `bnbc:2020:p08:chapter:4:clause:4.2.6.3`
+- [Lift pits shall be of sound construction and shall be maintained in dry and clean](../records/1f/1f05be2d27c7f240b04db36fdfd503b0a209aceee298d0cfbfcb226279240639.json) · `bnbc:2020:p08:chapter:4:clause:4.2.6.2`
+- [Lift well and lift well enclosures](../records/95/95bf787ad3cf2668c388d6c09266db6f5eaf003d2b438df0a26dbdc9c55cf715.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.20`
+- [Lift well dimensions](../records/03/038d9d87ac05505bb27bbbd828ed8bc15d65aaeec11d160dcbb9783614d07527.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.44`
+- [Lift well enclosures, lift pits, machine rooms and machine supports, besides](../records/b4/b494a5c6847bc02ff74ae517f3ae81c475f25cbf1c79fd9f67e258243b63f89c.json) · `bnbc:2020:p08:chapter:4:clause:4.3.5.1`
+- [Lift well shall not be located above any room, passage or thoroughfare.](../records/bb/bb65bffcb5922b8ca778475d91f1eafe0469664652194fb2cabe7e0a6361faae.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.23`
+- [Lifts](../records/bf/bf32bf58c431c71171d8af52607d59dbc900d98959b59f8fcf58ffe17eff13dc.json) · `bnbc:2020:p03:appendix:D:clause:D.22`
+- [Lifts](../records/d5/d5f3300699b71f8e6cbef4c4e361bce5b918ccfa4c7dffd87286f506f5656bb2.json) · `bnbc:2020:p07:chapter:3:clause:3.10.3`
+- [Lifts shall be provided in buildings more than six storeys or 20 m in height.](../records/44/44d57fc819dfde51d685a1fb36ad0bb8031680b6234cc99d727ba130aa23a630.json) · `bnbc:2020:p08:chapter:4:clause:4.2.1.1`
+- [Light points shall be provided in all lift pits for facility of repair and](../records/cc/cccd329312abfa650e2a5fb4eb59ebac73fbfde3e7d621d1ef2132250daa2f42.json) · `bnbc:2020:p08:chapter:4:clause:4.2.6.4`
+- [Location and Arrangement of Lifts](../records/f1/f117c6054f8690e9150551efa2d621a9df15100f2f0696f0476dbdb171b9d53d.json) · `bnbc:2020:p08:chapter:4:clause:4.3.3`
+- [Location of Machine Room](../records/46/46efd5273b9040cf5e23f17414fe740fc233a412293fa2d82adde70a0606c3ed.json) · `bnbc:2020:p08:chapter:4:clause:4.3.4`
+- [Machine room](../records/2a/2a8a9a5dad8d29d9d18a24f95ef5b7e32c366a84c4db3e7b4b14b4588768b3bd.json) · `bnbc:2020:p08:chapter:4:clause:4.3.5.2`
+- [Machine Room and Overhead Structures](../records/70/702ed0b87f30fe01cff3d2272697325a96cf1d3e046286cb6e6ef028892eb480.json) · `bnbc:2020:p08:chapter:4:clause:4.2.8`
+- [Machine room floor shall not have holes/punches in it except for necessary](../records/9c/9ca497f43ba39d3530d57413e068f6f28c66c6059f65f3ab9e611d3422facba8.json) · `bnbc:2020:p08:chapter:4:clause:4.2.8.6`
+- [Machine room shall not be located adjacent to or above sleeping rooms (bed](../records/13/133ff7a727e814f793e9fc9e9e3383a0defbb95c0cdb1b87e72852ba53b3a818.json) · `bnbc:2020:p08:chapter:4:clause:4.3.4.4`
+- [Manual cranking system](../records/e4/e4cdc144610c7b98ded9dcee0d9b6dbacc812ecf70256f2c3a5b1ea3e23661ef.json) · `bnbc:2020:p08:chapter:4:clause:4.2.2.7`
+- [Maximum bottom runby, goods lift](../records/bc/bc51312d760d8a97583e49049e7d05cc7e8c6c2af20ca6160065e303a802f91f.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.42`
+- [Maximum bottom runby, passenger and service lift](../records/3f/3f4712fb836750faeb95591abc5f96e56ceb424b7d292af8a8f8412365e792ef.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.36`
+- [Maximum clearance between the inner surface of well enclosure on the landing](../records/1e/1e83449359c72753cf485f9b5033fb0005759f280bfd8471c414f06aef17d377.json) · `bnbc:2020:p08:chapter:4:clause:4.2.3.31`
+- [Minimum amount of information to be collected for lifts during such meetings](../records/7b/7ba3c6d338f592c3c836bba4b31a1bb5511a2152cbbb2071ef48693d21f87e5a.json) · `bnbc:2020:p08:chapter:4:clause:4.1.4.3`
+- [Minimum amount of information to be collected for the escalators shall be the](../records/d9/d94d460dfce02643f6d40ee7f2c65c3591bcaa31559c82faf693b65071bdafcf.json) · `bnbc:2020:p08:chapter:4:clause:4.1.4.4`
+- [Minimum amount of information to be collected for the moving walks shall be](../records/4c/4cc50c10dae7af834b43cb614c174b17148f4408a3f5562b943ee225c7afc864.json) · `bnbc:2020:p08:chapter:4:clause:4.1.4.5`
+- [Minimum head room above the escalator (minimum vertical clearance between](../records/2f/2fd6ef4739bbdb252d7966a1263117fe128a58fe67e65b55d01cf67891fa1d87.json) · `bnbc:2020:p08:chapter:4:clause:4.4.1.5`
+- [Moving Walks](../records/b3/b38bc233983520187dbdd38ac6d313b04e45e837c024180d471bf92da30c91a9.json) · `bnbc:2020:p08:chapter:4:clause:4.5`
+- [Near the place of escalator installation, one lift with wheel chair facility shall be](../records/c0/c07f32de26b5f5547e5ed9cddba03409139a9b8580d7d7dd5b96116fdb65e206.json) · `bnbc:2020:p08:chapter:4:clause:4.4.1.6`
+- [Necessary particulars of electrical requirements of lifts, escalators or moving](../records/f1/f1a8fa701c7336bd219271c864eb1e24e56b2ba9056f5391a9da103eca6af50f.json) · `bnbc:2020:p08:chapter:4:clause:4.1.4.10`
+- [No automatic fire door or shutter which operates by means of a fusible link or](../records/54/545a375bcb55c45320a91b5fc7f628523ea18995dd21ae84188f93bba7c948c1.json) · `bnbc:2020:p08:chapter:4:clause:4.2.4.3`
+- [No person shall remain in the pit while the lift is working. Adequate precautions](../records/d1/d126a3d015fbcd8eea682a46e1c08f8151a64180a4f7e8c7716ff124bc173ecf.json) · `bnbc:2020:p08:chapter:4:clause:4.8.6.2`
+- [No such explosive or other inflammable material shall be carried in the lift car](../records/64/64a26a8766831ac4d7c356bbe3b3d2670dd2408f551e0548558ba19bfe3e1647.json) · `bnbc:2020:p08:chapter:4:clause:4.8.6.4`
+- [Number of Lifts and Capacity](../records/2a/2a6a18792360ac6f2c347b02c9e19a398513b2a5b5a62b6e79a6447163ddf84e.json) · `bnbc:2020:p08:chapter:4:clause:4.3.1`

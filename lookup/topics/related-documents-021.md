@@ -1,0 +1,42 @@
+# related-documents
+
+- [Collector roads · Uttar RAJUK Project · row 77](../records/f1/f1e830a60c6d88dc3902a5424c325efe5d7b28a2d49b4f68a9d08e8dd832661e.json) · `dap:2022-2035:v1:pdf:0426:region:000:road:77`
+- [Collector roads · Uttara RAJUK project · row 65](../records/f8/f8ff2404bbf1395cea24341f68d7b1d983585da1db1ceec396b5781ba9e28132.json) · `dap:2022-2035:v1:pdf:0426:region:000:road:65`
+- [Collector roads · Uttara Rajuk project · row 74](../records/e8/e824464b25821d54f6072e2190c8f3896a37f7042c92cb5daa7585a876f9c0ad.json) · `dap:2022-2035:v1:pdf:0426:region:000:road:74`
+- [Collector roads · Uttara Sector-7 RA Road · row 271](../records/99/994a84cb17d34ec2d9d491deb7687d55d229b95a4b5d4947fa6a04993d32a4ed.json) · `dap:2022-2035:v1:pdf:0426:region:000:road:271`
+- [Collector roads · Uttara Sector-7 RA Road · row 273](../records/fb/fb85bc8e29eff45c2acb6aaf8060b6a5b03b5dce4ab58b63d3349cbb0de3721d.json) · `dap:2022-2035:v1:pdf:0426:region:000:road:273`
+- [Collector roads · Vasha Shoinik M. A. Latif Road · row 136](../records/91/91796d27aa3e0926616ca3ff3971159c19e3cfd8f96b924810a8e348175f3b2e.json) · `dap:2022-2035:v1:pdf:0426:region:000:road:136`
+- [Collector roads · VashanTech Road · row 85](../records/7f/7f11eb9bfae62ef32b8fc97eba4ca721539a1a3acd55976b3424c83580633988.json) · `dap:2022-2035:v1:pdf:0426:region:000:road:85`
+- [Collector roads · VIP Road · row 35](../records/dc/dc68e479a3a26a42971b98a86da3754a3289baa60021eb726a8e2a45eeb1ba80.json) · `dap:2022-2035:v1:pdf:0426:region:000:road:35`
+- [Collector roads · West Birashrom Road · row 165](../records/8d/8d79eb8d4ee2f7e79b5a5c9bc08c3a7f25bb9996af93bda191dc79476255bcf8.json) · `dap:2022-2035:v1:pdf:0426:region:000:road:165`
+- [Collector roads · Zia saroni road · row 341](../records/17/17c076250e9c442274498bd157609597c41d2f72bed75c0b17c8cf3f18f76c31.json) · `dap:2022-2035:v1:pdf:0426:region:000:road:341`
+- [Collector roads · Zila Parishad Gazipur Road · row 172](../records/6d/6d3604b7d9cbcd267fca92de43160363ef1608caa58c0b71dac3598226d703d6.json) · `dap:2022-2035:v1:pdf:0426:region:000:road:172`
+- [Collector roads · Zinzira Bus Road · row 175](../records/d1/d11e9bb189e19f12fd6642bc722f756e4aba16c885581bdc4de68f6f360996a4.json) · `dap:2022-2035:v1:pdf:0426:region:000:road:175`
+- [Collector roads · Zirani Kashimpur Road · row 157](../records/eb/eb3dfb02bb845986cdbc684741813a1cb1624f0d3c26fd28904e92089475fe5a.json) · `dap:2022-2035:v1:pdf:0426:region:000:road:157`
+- [Collector roads · Zirani Kashimpur Road · row 158](../records/97/97ae23b8b1548e5ba12b8e3636b0fa3c3b902a0f48e01d9c73b2e584763c7e31.json) · `dap:2022-2035:v1:pdf:0426:region:000:road:158`
+- [Collector roads · Zirani Kashimpur Road · row 169](../records/8a/8a1eee25fe8da7f117bd215f84eb7e1ac27768e993ccdd2a919b2715b23b8ad1.json) · `dap:2022-2035:v1:pdf:0426:region:000:road:169`
+- [Collector roads · Zoo Road · row 43](../records/5e/5ecdb37bd84eebf76cd6ecb6f7d728f4948e029459ed22ed0af7e747c7caa33c.json) · `dap:2022-2035:v1:pdf:0426:region:000:road:43`
+- [Comparison of the 2010–2015 and 2022–2035 plans](../records/6e/6ea14cfe1f80bb861777464644378db7de7732e6f6d9bcc7604a9efb6ddaca46.json) · `dap:2022-2035:v1:appendix:3.3`
+- [Comparison of the 2010–2015 and 2022–2035 plans · Dig & Mound ক�ৌশল](../records/4e/4ece4d0e80edbf9f11fc722360e9ad54a1dcf54a6d26e54bc48285744f49a604.json) · `dap:2022-2035:v1:appendix:3.3:row:22`
+- [Comparison of the 2010–2015 and 2022–2035 plans · KPI এবং Heritage Zone](../records/ba/ba7a5880f08cd36ce434cbb5f0a0ab3e21762258b62326e8f27d41bcca40390e.json) · `dap:2022-2035:v1:appendix:3.3:row:19`
+- [Comparison of the 2010–2015 and 2022–2035 plans · আওতাভু ক্ত এলাকা](../records/30/3064e1dee2df425a3c2a26ab10e3a11cb1eda0671e5f2a03e59cd19a4c13b5ea.json) · `dap:2022-2035:v1:appendix:3.3:row:2`
+- [Comparison of the 2010–2015 and 2022–2035 plans · আঞ্চলিক (Regional) পার্ক নির্মাণ](../records/0e/0e4d1ea79d561529a3645fa4ef5e330d589aba09814e34cb162950a038171d47.json) · `dap:2022-2035:v1:appendix:3.3:row:18`
+- [Comparison of the 2010–2015 and 2022–2035 plans · উন্নয়ন স্বত্ব বিনিময় পদ্ধতি (Transfer of Development Rights, TDR)](../records/ee/ee5bc46c1fec0f4c29f15162d313cde73fcc8093d24124aa4923b2adfb315a0c.json) · `dap:2022-2035:v1:appendix:3.3:row:23`
+- [Comparison of the 2010–2015 and 2022–2035 plans · উপ অঞ্চল](../records/71/7164dc5217648b896a85cc48e99a853d012369e17b48aa6c13ddebebb665f281.json) · `dap:2022-2035:v1:appendix:3.3:row:4`
+- [Comparison of the 2010–2015 and 2022–2035 plans · জনসংখ্যা](../records/7f/7fbcb8826f3b058fb3747984397db07c74b3eebf9f978dcc0a423ed69dcc7a61.json) · `dap:2022-2035:v1:appendix:3.3:row:3`
+- [Comparison of the 2010–2015 and 2022–2035 plans · জরিপ কাজ প্রণয়ন পদ্ধতি](../records/ab/ab42a7de37cdb9d25b396e9a7ceeb44b3f28c191d8d21c5dbda2737bba0f719a.json) · `dap:2022-2035:v1:appendix:3.3:row:8`
+- [Comparison of the 2010–2015 and 2022–2035 plans · নগর জীবনরেখা (Urban Lifeline)](../records/99/9923f9018ad4dd8e25248af31254901a972e33f624bddb2b64965e8860db09cc.json) · `dap:2022-2035:v1:appendix:3.3:row:12`
+- [Comparison of the 2010–2015 and 2022–2035 plans · নদী ও খালের মৌজা ডেটাবেইজ](../records/ae/ae4e596bf2031c0654bda8270721699d9bf0f09e7199788ef100b7c586728bc5.json) · `dap:2022-2035:v1:appendix:3.3:row:9`
+- [Comparison of the 2010–2015 and 2022–2035 plans · নিম্ন ও নিম্নমধ্যবিত্তের সাশ্রয়ী আবাসনের](../records/dc/dcabcb4ac29939e99adc8545ad19d0be9903d51cb786ccae43ba1c246b7626de.json) · `dap:2022-2035:v1:appendix:3.3:row:14`
+- [Comparison of the 2010–2015 and 2022–2035 plans · পরিকল্পনা এলাকা](../records/45/45d740ca360e77289676dc0e3d90d9d330a7142f5e4637f3553133c5a1afd7b2.json) · `dap:2022-2035:v1:appendix:3.3:row:1`
+- [Comparison of the 2010–2015 and 2022–2035 plans · পরিকল্পনার মলূ নীতি](../records/f6/f6aca340a0267808d9c14702a8c8f2ff0f7d73d03a8ec849f86fdeba991bd5c5.json) · `dap:2022-2035:v1:appendix:3.3:row:5`
+- [Comparison of the 2010–2015 and 2022–2035 plans · পরিকল্পনার মেয়াদ](../records/86/8661f09049ace720a5eddf3e24ed76dd4b73a5ccba77ced80778857bade743c4.json) · `dap:2022-2035:v1:appendix:3.3:row:7`
+- [Comparison of the 2010–2015 and 2022–2035 plans · পরিবহণ ও যোগাযোগ](../records/cf/cf33487a254ea055df6f510a344d48df8cd984b4ce1867ec810c5d4b38c3a44a.json) · `dap:2022-2035:v1:appendix:3.3:row:16`
+- [Comparison of the 2010–2015 and 2022–2035 plans · প্রকল্পের ধাপসমহূ](../records/59/592f6cdedeb9369f3684e8a37db67cabce367a683d2c89adce536ae15506a6f3.json) · `dap:2022-2035:v1:appendix:3.3:row:6`
+- [Comparison of the 2010–2015 and 2022–2035 plans · প্লাবন ভূ মি](../records/c2/c20efca84d0e3f1f042b594d65e709905c69102f1dcd7cadd74a3a99850fad95.json) · `dap:2022-2035:v1:appendix:3.3:row:11`
+- [Comparison of the 2010–2015 and 2022–2035 plans · বিদ্যালয়ভিত্তিক (School District) অঞ্চলের ধারনা ও স্বাস্থ্যসেবার প্রস্তাবনা](../records/e0/e071e148013550ad5143f5dcf694c7ae7012ae0fbfe0d2acfc6cc5f12976895d.json) · `dap:2022-2035:v1:appendix:3.3:row:17`
+- [Comparison of the 2010–2015 and 2022–2035 plans · ব্লকভিত্তিক আবাসন পদ্ধতি](../records/ec/ec7e839c599643c37252aa9030b419511771d705d4b263d6997b6374951bdc65.json) · `dap:2022-2035:v1:appendix:3.3:row:15`
+- [Comparison of the 2010–2015 and 2022–2035 plans · সমন্বিত ভূগর্ভস্থ ইউটিলিটি ডাক্ট](../records/90/90a44f44cdfd59b7ca689974139db7c1de21eec7bbc7cce53da16826c5d4e03e.json) · `dap:2022-2035:v1:appendix:3.3:row:21`
+- [Completion report forms and occupancy before certificate](../records/85/855e1758fa1647c375a7ad24ae3abd760d873ee12a3e8c24e362587d08e2caa6.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:19:topic:filing`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-001](../records/dd/dd44a4a38c84952d6e13c729b2ff7ce047cd4b12e333442866d34990933d0a15.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-001`
+- [DAP Appendix 6.1 water-retention schedule · DCSR-002](../records/5a/5ab86c712babb26508ea2a6e2bde26fedfce694184080294e99133cab0fc0387.json) · `dap:2022-2035:v1:appendix:6.1:retention:dcsr-002`

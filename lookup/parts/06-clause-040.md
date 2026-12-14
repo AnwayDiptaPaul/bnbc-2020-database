@@ -1,0 +1,36 @@
+- [6.6.2.8 · Transfer of force to footing at base of wall shall be in accordance with Sec](../records/41/41bea7dd9042836aea11073368fee75f0a0699401d62ba5b8ac3709fc4886237.json) · PDF 501
+- [6.6.3 · Minimum reinforcement](../records/89/89ac813c3513fdace78c3246dbb4bb6ff51ef2b44f6a33be33ecdab2ffa5119c.json) · PDF 501
+- [6.6.3.1 · Minimum vertical and horizontal reinforcement shall be in accordance with](../records/7c/7c0fb9d67a3126b77ab23adbd0c62163739009df3eb54cca1bf0b90598a142d6.json) · PDF 501
+- [6.6.3.2 · Minimum ratio of vertical reinforcement area to gross concrete area, (cid:13)e,](../records/e3/e31a7ebd52600a8bb4460da538f0d18af98b0649094615ecc0218549138aeb93.json) · PDF 502
+- [6.6.3.3 · Minimum ratio of horizontal reinforcement area to gross concrete area,](../records/bc/bcd7f0ccd6bcb71883db824f41563a8997f8a41639ef042432273520cb0434aa.json) · PDF 502
+- [6.6.3.4 · Walls more than 250 mm thick, except basement walls, shall have](../records/90/900d4fcfb21c6725d7b1d148a592bf27b8d7055b6863ce8dd522ce361082eb96.json) · PDF 502
+- [6.6.3.5 · Vertical and horizontal reinforcement shall not be spaced farther apart](../records/99/9906c1338d648399d0d29e5e3244291f2aa22661de5aea3efbeb7597763e4d5a.json) · PDF 502
+- [6.6.3.6 · Vertical reinforcement need not be enclosed by lateral ties if vertical](../records/6c/6c3b992e809119a21fb1514e9eb4e66a10d14060a6917ca2ad1fec4e68b53ef2.json) · PDF 502
+- [6.6.3.7 · In addition to the minimum reinforcement required by Sec 6.6.3.1, not](../records/2e/2e954ee13c2a3a9de7c29b286235e9c89e2a12e3d2e8fa6c0de9345c67c066cb.json) · PDF 502
+- [6.6.4 · Design of Walls as Compression Members](../records/0a/0ac5e641d68d23f237a4fba24610363a2faf320f448fc6bcb1391a3dea432089.json) · PDF 503
+- [6.6.5 · Empirical Method of Design](../records/f9/f9a0841e2724fa806d8932d797c2feed2f1d5bd0a2b86eecb95b524e40cb57bb.json) · PDF 503
+- [6.6.5.1 · Walls of solid rectangular cross section shall be permitted to be](../records/1a/1afd7a36ebdd54c90f68a6c842746cac4ac640390d52596360355363c4d24976.json) · PDF 503
+- [6.6.5.2 · Design axial strength (cid:141)Žh of a wall satisfying limitations of Sec 6.6.5.](../records/da/dac3db8d2443b1502694df5dbb29bf45e7dab7bd669c2d8ac5de45688ca4ae19.json) · PDF 503
+- [6.6.5.3 · Minimum thickness of walls designed by empirical design method](../records/21/21f9ae1487c8341b43bde2ccbb37e953b001b5158e65074b373ac1a9bd7bce0a.json) · PDF 503
+- [6.6.5.3.1 · Thickness of bearing walls shall not be less than 1/25 the](../records/a4/a4511be4cd1ff6fcf4d76bf546481251a665f7d0cba555cbb00ef5105524c7ab.json) · PDF 503
+- [6.6.5.3.2 · Thickness of exterior basement walls and foundation walls shall not](../records/02/027aeb7b9e2581ad0badb4b0c9f5f15a3f7b4faaa05745781f1bb24f781c157f.json) · PDF 503
+- [6.6.6 · Nonbearing Walls](../records/22/223319d83b4ef644f8fc464892d2d8d7471ad4f6293bb1c736099f1981ff3d43.json) · PDF 503
+- [6.6.6.1 · Thickness of nonbearing walls shall not be less than 100 mm, nor less](../records/6f/6f229a74e7a639156b25bbdbaa6f8896879ad38dbe89577285b20f49c97cf944.json) · PDF 503
+- [6.6.7 · Walls as Grade Beams](../records/cc/cc3029c587b4e0ebf5ac22286671cca59bff46d2ac9a6a08a0bca365d5e0ef7e.json) · PDF 503
+- [6.6.7.1 · Walls designed as grade beams shall have top and bottom](../records/99/99f2436b1bdcbb5348b653c37ce70f778bbacd5829eb67cd0a4d926a2822c609.json) · PDF 503
+- [6.6.7.2 · Portions of grade beam walls exposed above grade shall also meet](../records/0d/0d878e8f941fcfb3725232ce1c7ca5899acdd4d432343876d088f9b9781fbe4f.json) · PDF 503
+- [6.6.8 · Alternative Design of Slender Walls](../records/6d/6dd2e5dfc3664dfcf5f325b24387f79e015e8c1318cb65d22e749564d017be08.json) · PDF 504
+- [6.6.8.1 · When flexural tension controls the out-of-plane design of a wall, the](../records/fb/fba77905fccef85d1558ca465ea3c5538bae9f7badca07e5d4d1d9371fd95bef.json) · PDF 504
+- [6.6.8.2 · Walls designed by the provisions of Sec 6.6.8 shall satisfy Sections](../records/dc/dca77c0a4967b0adcafdc08bd399ba6e41b3240ccd83f01e7c43511caad1e430.json) · PDF 504
+- [6.6.8.2.1 · The wall panel shall be designed as a simply supported, axially](../records/74/7439ef1f0151c89108ef0cfcd42bf5299d8a161784e99756e1cec23b62c98131.json) · PDF 504
+- [6.6.8.2.2 · The cross section shall be constant over the height of the panel.](../records/6e/6e308f5bc28920d2a5c70678ba3549695660308d9dcf8c0a5ff7cea8f76e3c21.json) · PDF 504
+- [6.6.8.2.3 · The wall shall be tension-controlled.](../records/33/339970eeda04eee359d3f9a6a301b6997bb77103c8a204df5599823c58f1a8d8.json) · PDF 504
+- [6.6.8.2.4 · Reinforcement shall provide a design Strength](../records/fc/fc3e132211a2670672a8fa5414df1128348d2df561c0f02dc08ff72427ed7e34.json) · PDF 504
+- [6.6.8.2.5 · Concentrated gravity loads applied to the wall above the design](../records/06/06fe6832dfaf28c8070237526555bbd5dbec4aae253e079f9e867a345d08d797.json) · PDF 504
+- [6.6.8.2.6 · P /A](../records/04/0405a86b417f4ca328ca40df3d8375d1641212b97e92efffe2214fae34a1e205.json) · PDF 504
+- [6.6.8.3 · Design moment strength ¨ph for combined flexure and axial loads at](../records/87/8734bfbcd6335760e761c5d30be3e20dd6705414c187c505cb7503bd255d39b5.json) · PDF 504
+- [6.6.8.4 · Maximum out-of-plane deflection, £(cid:4), due to service loads, including](../records/b0/b0d7d4dbd0349ad63f8b9b493247fa52b3b13936449b2b70e16b7fb57474cbab.json) · PDF 505
+- [6.7 · Stairs](../records/21/214495b3fc08fa066283a3269c7e867e99558eeaee1dad33831670614162c93e.json) · PDF 505
+- [6.7.1 · Stairs Supported at Floor and Landing Level](../records/c3/c38e161330f4f44bb9e5ec62261564eb85ac936d21dfd5f907385e02699e27eb.json) · PDF 505
+- [6.7.1.1 · Effective span](../records/45/45df5ec804f17a027a73eb59828350387a030b2118788622aceeeb4eee8aa93a.json) · PDF 505
+- [6.7.1.2 · Loading](../records/cb/cbe7cf15f724134e1fa591b9ceeedfd4489654c3fddb937ddbd8ff9fbf195b92.json) · PDF 506

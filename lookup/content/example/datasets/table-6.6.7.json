@@ -1,0 +1,27 @@
+{
+  "label": "Table 6.6.7",
+  "pdf_page": 487,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/10/p0487.webp",
+  "l2_over_l1": [
+    0.5,
+    1,
+    2
+  ],
+  "rows": [
+    [
+      "alpha_f1*l2/l1 = 0",
+      60,
+      60,
+      60
+    ],
+    [
+      "alpha_f1*l2/l1 ≥ 1",
+      90,
+      75,
+      45
+    ]
+  ],
+  "interpolation_as_printed": "60 + 30*(alpha_f1*l2/l1)*(1.5-l2/l1)",
+  "verification": "Checked all six percentages, the heading order and printed linear interpolation note."
+}

@@ -1,0 +1,313 @@
+{
+  "bbox": [
+    416.7614,
+    188.18289,
+    450.13869,
+    198.70189
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 8,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.3.48:at:pdf-0308-line-0008",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.3.48",
+  "official_reference_id": "bnbc:2020:p06:equation:6.3.48",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 308,
+  "raw_line_sha256": "cd4b57644dfdce8010baffbc361d7dc1015691c1c0cd0705261976963e61d74d",
+  "raw_page": "raw/part-06/page-0308.json",
+  "raw_page_sha256": "10332e6c71e284eb4365cefabdd40376862adc8f64da9761d0736cb488a12451",
+  "raw_text": "(6.3.48)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        98.18259,
+        486.00162,
+        108.70159
+      ],
+      "line": 2,
+      "text": "The unit end bearing capacity for drilled shaft in cohesionless soils will be less than"
+    },
+    {
+      "bbox": [
+        125.9999,
+        111.14259,
+        486.13152,
+        121.66188
+      ],
+      "line": 3,
+      "text": "that for driven piles because of various reasons like soil disturbance during augering,"
+    },
+    {
+      "bbox": [
+        125.9999,
+        124.22289,
+        485.99336,
+        134.74189
+      ],
+      "line": 4,
+      "text": "temporary stress relief while the hole is open, larger diameter and depth of influence"
+    },
+    {
+      "bbox": [
+        125.9999,
+        137.18289,
+        485.99762,
+        147.70189
+      ],
+      "line": 5,
+      "text": "etc. The reasons are not well defined, as such the following empirical formula"
+    },
+    {
+      "bbox": [
+        125.9999,
+        150.14289,
+        485.86905,
+        160.66189
+      ],
+      "line": 6,
+      "text": "developed by Reese and O’ Nell (1989) may be suggested to use to estimate end"
+    },
+    {
+      "bbox": [
+        125.99391,
+        163.22289,
+        186.11596,
+        173.74189
+      ],
+      "line": 7,
+      "text": "bearing stress."
+    },
+    {
+      "bbox": [
+        416.7614,
+        188.18289,
+        450.13869,
+        198.70189
+      ],
+      "line": 8,
+      "text": "(6.3.48)"
+    },
+    {
+      "bbox": [
+        197.99984,
+        196.18686,
+        246.76561,
+        206.74686
+      ],
+      "line": 9,
+      "text": "B4 D"
+    },
+    {
+      "bbox": [
+        210.11977,
+        202.48062,
+        319.175,
+        213.04062
+      ],
+      "line": 10,
+      "text": "50.60 7: ≤ 4500 kPa"
+    },
+    {
+      "bbox": [
+        125.99646,
+        207.14279,
+        156.70119,
+        217.66179
+      ],
+      "line": 11,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        173.51999,
+        226.22279,
+        278.98956,
+        236.74179
+      ],
+      "line": 12,
+      "text": "= Unit bearing resistance"
+    },
+    {
+      "bbox": [
+        161.99992,
+        234.22676,
+        170.59999,
+        244.78676
+      ],
+      "line": 13,
+      "text": "B4"
+    },
+    {
+      "bbox": [
+        168.72013,
+        243.6656,
+        343.95209,
+        255.70178
+      ],
+      "line": 14,
+      "text": "′ = Reference stress = 100 kPa = 2000 psf"
+    },
+    {
+      "bbox": [
+        161.99992,
+        253.18676,
+        168.16578,
+        263.74676
+      ],
+      "line": 15,
+      "text": "D"
+    },
+    {
+      "bbox": [
+        167.39964,
+        259.92452,
+        171.39128,
+        267.48452
+      ],
+      "line": 16,
+      "text": "7"
+    },
+    {
+      "bbox": [
+        161.99393,
+        264.14279,
+        486.09995,
+        274.66179
+      ],
+      "line": 17,
+      "text": "N = Mean SPT value for the soil between the base of the shaft and a depth"
+    },
+    {
+      "bbox": [
+        179.99925,
+        277.22279,
+        486.09603,
+        287.74179
+      ],
+      "line": 18,
+      "text": "equal to two times the base diameter below the base. No overburden"
+    },
+    {
+      "bbox": [
+        179.99925,
+        290.18279,
+        310.09542,
+        300.70179
+      ],
+      "line": 19,
+      "text": "correction is required (N= N )"
+    },
+    {
+      "bbox": [
+        299.6395,
+        293.97821,
+        306.56672,
+        300.8852
+      ],
+      "line": 20,
+      "text": "60"
+    },
+    {
+      "bbox": [
+        125.99605,
+        309.14279,
+        486.08877,
+        319.66179
+      ],
+      "line": 21,
+      "text": "If the base diameter is more than 1200 mm, the value of from Eq. 6.3.48 could"
+    },
+    {
+      "bbox": [
+        125.98971,
+        317.14676,
+        486.04604,
+        332.74178
+      ],
+      "line": 22,
+      "text": "produce settlements greater than 25 mm, which would b B e4 unacceptable for most"
+    },
+    {
+      "bbox": [
+        125.98998,
+        335.18278,
+        486.10523,
+        345.70179
+      ],
+      "line": 23,
+      "text": "buildings. To keep settlement within tolerable limits, the value of should be"
+    },
+    {
+      "bbox": [
+        125.99397,
+        346.3856,
+        336.763,
+        358.66179
+      ],
+      "line": 24,
+      "text": "reduced to ′ by multiplying a factor such that:"
+    },
+    {
+      "bbox": [
+        429.23971,
+        343.18676,
+        437.83977,
+        353.74676
+      ],
+      "line": 25,
+      "text": "B4"
+    },
+    {
+      "bbox": [
+        172.68023,
+        356.14676,
+        181.2803,
+        366.70676
+      ],
+      "line": 26,
+      "text": "B4"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0308-l0008-e393e5d99fa4.png",
+    "pdf_page": 308,
+    "pixel_bbox": [
+      367,
+      492,
+      1506,
+      645
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "b9cdaa44284fd9167d99e914905b5d3debb6d713af95e3c58697e16dd40566c9",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    164.18289,
+    501.84,
+    214.70189
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:3:clause:3.10.6.7"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,1585 @@
+{
+  "clean_text": "3836 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n10.4.3.2 Net area\nThe net area, A , of a member is the sum of the products of the thickness and the net width\nn\nof each element computed as follows:\nIn computing net area for tension and shear, the width of a bolt hole shall be taken as\n2 mm greater than the nominal dimension of the hole.\nFor a chain of holes extending across a part in any diagonal or zigzag line, the net width of\nthe part shall be obtained by deducting from the gross width the sum of the diameters or\nslot dimensions as provided in Sec10.10.3.2, of all holes in the chain, and adding, for each\ngage space in the chain, the quantity s2/(4g)\nWhere,\ns = longitudinal center-to-center spacing (pitch) of any two consecutive holes, mm.\ng= transverse center-to-center spacing (gage) between fastener gage lines, mm.\nFor angles, the gage for holes in opposite adjacent legs shall be the sum of the gages from\nthe back of the angles less the thickness.\nFor slotted HSS welded to a gusset plate, the net area, A , is the gross area minus the product\nn\nof the thickness and the total width of material that is removed to form the slot.\nIn determining net area across plug or slot welds, the weld metal shall not be considered as\nadding to net area.\n10.4.3.3 Effective net area\nThe effective area of tension members shall be determined as follows:\nAe = AnU (6.10.13)\nWhere, is the shear lag factor as obtained from Table 6.10.2.\nQ\nMembers such as single angles, double angles and WT sections shall have connections\nproportioned such that U is equal to or greater than 0.60. Alternatively, a lesser value of U\nis permitted if these tension members are designed for the effect of eccentricity in\naccordance with Sections 10.8.1.2 or 10.8.2.\n10.4.4 Built-Up Members\nFor limitations on the longitudinal spacing of connectors between elements in continuous\ncontact consisting of a plate and a shape or two plates, Sec10.10.3.5.\nEither perforated cover plates or tie plates without lacing are permitted to be used on the\nopen sides of built-up tension members. Tie plates shall have a length not less than\ntwo-thirds the distance between the lines of welds or fasteners connecting them to the\ncomponents of the member. The thickness of such tie plates shall not be less than\none-fiftieth of the distance between these lines. The longitudinal spacing of intermittent\nwelds or fasteners at tie plates shall not exceed 150 mm.\nBNBC 2020 Part VI Chapter 10",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25895,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25895,
+            83.8923
+          ],
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0,
+          "text": "3836evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "3836 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.05288,
+        204.58255,
+        107.3814
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            97.05288,
+            158.7607,
+            107.01288
+          ],
+          "font": "MVZVLT+Calibri",
+          "size": 9.96,
+          "text": "10.4.3.2"
+        },
+        {
+          "bbox": [
+            170.99724,
+            97.4214,
+            204.58255,
+            107.3814
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Netarea"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "MVZVLT+Calibri",
+          "size": 9.96
+        },
+        {
+          "characters": 7,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "10.4.3.2 Net area"
+    },
+    {
+      "bbox": [
+        126.0009,
+        108.8214,
+        486.08435,
+        118.7817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            108.8214,
+            177.69109,
+            118.7817
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Thenetarea,"
+        },
+        {
+          "bbox": [
+            180.12287,
+            108.8217,
+            186.19687,
+            118.7817
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "A"
+        },
+        {
+          "bbox": [
+            189.48006,
+            108.8217,
+            486.08435,
+            118.7817
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": ",ofamemberisthesumoftheproductsofthethicknessandthenetwidth"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "The net area, A , of a member is the sum of the products of the thickness and the net width"
+    },
+    {
+      "bbox": [
+        186.24023,
+        112.5135,
+        189.47407,
+        118.9935
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            186.24023,
+            112.5135,
+            189.47407,
+            118.9935
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "n"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "n"
+    },
+    {
+      "bbox": [
+        125.9989,
+        120.3417,
+        277.22634,
+        130.3017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            120.3417,
+            277.22634,
+            130.3017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ofeachelementcomputedasfollows:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "of each element computed as follows:"
+    },
+    {
+      "bbox": [
+        125.99874,
+        137.8617,
+        485.96287,
+        147.8217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99874,
+            137.8617,
+            485.96287,
+            147.8217
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Incomputingnetareafortensionandshear,thewidthofaboltholeshallbetakenas"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "In computing net area for tension and shear, the width of a bolt hole shall be taken as"
+    },
+    {
+      "bbox": [
+        125.99874,
+        149.3817,
+        340.91085,
+        159.3417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99874,
+            149.3817,
+            340.91085,
+            159.3417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "2mmgreaterthanthenominaldimensionofthehole."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 43,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "2 mm greater than the nominal dimension of the hole."
+    },
+    {
+      "bbox": [
+        125.99874,
+        166.9017,
+        486.12689,
+        176.8617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99874,
+            166.9017,
+            486.12689,
+            176.8617
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Forachainofholesextendingacrossapartinanydiagonalorzigzagline,thenetwidthof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "For a chain of holes extending across a part in any diagonal or zigzag line, the net width of"
+    },
+    {
+      "bbox": [
+        125.99874,
+        178.3017,
+        485.88457,
+        188.2617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99874,
+            178.3017,
+            485.88457,
+            188.2617
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "thepartshallbeobtainedbydeductingfromthegrosswidththesumofthediametersor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "the part shall be obtained by deducting from the gross width the sum of the diameters or"
+    },
+    {
+      "bbox": [
+        125.99874,
+        189.8217,
+        485.9756,
+        199.7817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99874,
+            189.8217,
+            485.9756,
+            199.7817
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "slotdimensionsasprovidedinSec10.10.3.2,ofallholesinthechain,andadding,foreach"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "slot dimensions as provided in Sec10.10.3.2, of all holes in the chain, and adding, for each"
+    },
+    {
+      "bbox": [
+        125.99874,
+        200.5935,
+        300.3116,
+        211.3017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99874,
+            201.3417,
+            271.26807,
+            211.3017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "gagespaceinthechain,thequantity"
+        },
+        {
+          "bbox": [
+            273.72253,
+            201.3417,
+            277.58961,
+            211.3017
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "s"
+        },
+        {
+          "bbox": [
+            277.56023,
+            200.5935,
+            280.79407,
+            207.0735
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            280.80006,
+            201.3417,
+            283.56368,
+            211.3017
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "/"
+        },
+        {
+          "bbox": [
+            283.56368,
+            201.3417,
+            286.87406,
+            211.3017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "("
+        },
+        {
+          "bbox": [
+            286.92041,
+            201.3417,
+            296.92636,
+            211.3017
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "4g"
+        },
+        {
+          "bbox": [
+            297.00122,
+            201.3417,
+            300.3116,
+            211.3017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": ")"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 33,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 6.48
+        },
+        {
+          "characters": 4,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "gage space in the chain, the quantity s2/(4g)"
+    },
+    {
+      "bbox": [
+        125.99675,
+        218.8617,
+        155.1243,
+        228.8217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99675,
+            218.8617,
+            155.1243,
+            228.8217
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        143.99233,
+        236.3816,
+        476.29167,
+        246.3416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99233,
+            236.3816,
+            147.85941,
+            246.3416
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "s"
+        },
+        {
+          "bbox": [
+            150.35721,
+            236.3816,
+            476.29167,
+            246.3416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=longitudinalcenter-to-centerspacing(pitch)ofanytwoconsecutiveholes,mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "s = longitudinal center-to-center spacing (pitch) of any two consecutive holes, mm."
+    },
+    {
+      "bbox": [
+        143.99732,
+        253.9016,
+        460.19671,
+        263.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99732,
+            253.9016,
+            148.96786,
+            263.8616
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "g"
+        },
+        {
+          "bbox": [
+            149.03772,
+            253.9016,
+            460.19671,
+            263.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=transversecenter-to-centerspacing(gage)betweenfastenergagelines,mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "g= transverse center-to-center spacing (gage) between fastener gage lines, mm."
+    },
+    {
+      "bbox": [
+        125.99659,
+        271.3016,
+        486.1001,
+        281.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99659,
+            271.3016,
+            486.1001,
+            281.2616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Forangles,thegageforholesinoppositeadjacentlegsshallbethesumofthegagesfrom"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "For angles, the gage for holes in opposite adjacent legs shall be the sum of the gages from"
+    },
+    {
+      "bbox": [
+        125.99659,
+        282.8216,
+        287.50472,
+        292.7816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99659,
+            282.8216,
+            287.50472,
+            292.7816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "thebackoftheangleslessthethickness."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 35,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "the back of the angles less the thickness."
+    },
+    {
+      "bbox": [
+        125.99659,
+        300.3416,
+        486.13859,
+        310.3016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99659,
+            300.3416,
+            283.56343,
+            310.3016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ForslottedHSSweldedtoagussetplate"
+        },
+        {
+          "bbox": [
+            283.56343,
+            300.3416,
+            286.0487,
+            310.3016
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": ","
+        },
+        {
+          "bbox": [
+            288.0009,
+            300.3416,
+            335.25462,
+            310.3016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "thenetarea,"
+        },
+        {
+          "bbox": [
+            337.20253,
+            300.3416,
+            343.27653,
+            310.3016
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "A"
+        },
+        {
+          "bbox": [
+            346.55972,
+            300.3416,
+            486.13859,
+            310.3016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": ",isthegrossareaminustheproduct"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 2,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "For slotted HSS welded to a gusset plate, the net area, A , is the gross area minus the product"
+    },
+    {
+      "bbox": [
+        343.31989,
+        304.0334,
+        346.55373,
+        310.5134
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            343.31989,
+            304.0334,
+            346.55373,
+            310.5134
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "n"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "n"
+    },
+    {
+      "bbox": [
+        125.99359,
+        311.8616,
+        442.58491,
+        321.8216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99359,
+            311.8616,
+            442.58491,
+            321.8216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ofthethicknessandthetotalwidthofmaterialthatisremovedtoformtheslot."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "of the thickness and the total width of material that is removed to form the slot."
+    },
+    {
+      "bbox": [
+        125.99377,
+        329.3816,
+        486.08117,
+        339.3416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99377,
+            329.3816,
+            486.08117,
+            339.3416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Indeterminingnetareaacrossplugorslotwelds,theweldmetalshallnotbeconsideredas"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "In determining net area across plug or slot welds, the weld metal shall not be considered as"
+    },
+    {
+      "bbox": [
+        125.99377,
+        340.9016,
+        199.77168,
+        350.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99377,
+            340.9016,
+            199.77168,
+            350.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "addingtonetarea."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "adding to net area."
+    },
+    {
+      "bbox": [
+        125.99377,
+        364.17308,
+        241.4215,
+        374.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99377,
+            364.17308,
+            158.75457,
+            374.13308
+          ],
+          "font": "MVZVLT+Calibri",
+          "size": 9.96,
+          "text": "10.4.3.3"
+        },
+        {
+          "bbox": [
+            170.99511,
+            364.5416,
+            241.4215,
+            374.5016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Effectivenetarea"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "MVZVLT+Calibri",
+          "size": 9.96
+        },
+        {
+          "characters": 16,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "10.4.3.3 Effective net area"
+    },
+    {
+      "bbox": [
+        125.99377,
+        382.0616,
+        406.35777,
+        392.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99377,
+            382.0616,
+            406.35777,
+            392.0216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Theeffectiveareaoftensionmembersshallbedeterminedasfollows:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "The effective area of tension members shall be determined as follows:"
+    },
+    {
+      "bbox": [
+        197.99571,
+        399.7016,
+        486.0785,
+        410.2088
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99571,
+            399.7016,
+            204.06971,
+            409.6616
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "A"
+        },
+        {
+          "bbox": [
+            204.12005,
+            402.1688,
+            207.68303,
+            410.2088
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 8.04,
+          "text": "e"
+        },
+        {
+          "bbox": [
+            210.2403,
+            399.7016,
+            225.54972,
+            409.6616
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "=A"
+        },
+        {
+          "bbox": [
+            225.60016,
+            402.1688,
+            229.61252,
+            410.2088
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 8.04,
+          "text": "n"
+        },
+        {
+          "bbox": [
+            229.68039,
+            399.7016,
+            236.85785,
+            409.6616
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "U"
+        },
+        {
+          "bbox": [
+            449.28635,
+            399.7016,
+            486.0785,
+            409.6616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.13)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 2,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 8.04
+        },
+        {
+          "characters": 4,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "Ae = AnU (6.10.13)"
+    },
+    {
+      "bbox": [
+        125.99727,
+        418.4216,
+        377.99647,
+        428.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99727,
+            418.4216,
+            377.99647,
+            428.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,istheshearlagfactorasobtainedfromTable6.10.2."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "Where, is the shear lag factor as obtained from Table 6.10.2."
+    },
+    {
+      "bbox": [
+        157.67996,
+        429.8306,
+        164.94198,
+        440.3906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.67996,
+            429.8306,
+            164.94198,
+            440.3906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "Q"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "Q"
+    },
+    {
+      "bbox": [
+        125.99927,
+        436.5415,
+        485.9482,
+        446.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99927,
+            436.5415,
+            485.9482,
+            446.5016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Memberssuchassingleangles,doubleanglesandWTsectionsshallhaveconnections"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "Members such as single angles, double angles and WT sections shall have connections"
+    },
+    {
+      "bbox": [
+        125.99372,
+        448.5415,
+        485.98655,
+        458.5015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99372,
+            448.5415,
+            215.77508,
+            458.5015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "proportionedsuchthat"
+        },
+        {
+          "bbox": [
+            218.16127,
+            448.5415,
+            225.33873,
+            458.5015
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "U"
+        },
+        {
+          "bbox": [
+            227.7616,
+            448.5415,
+            476.38485,
+            458.5015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "isequaltoorgreaterthan0.60.Alternatively,alesservalueof"
+        },
+        {
+          "bbox": [
+            478.8091,
+            448.5415,
+            485.98655,
+            458.5015
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "U"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 2,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "proportioned such that U is equal to or greater than 0.60. Alternatively, a lesser value of U"
+    },
+    {
+      "bbox": [
+        125.99971,
+        460.5415,
+        485.98314,
+        470.5015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99971,
+            460.5415,
+            485.98314,
+            470.5015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ispermittedifthesetensionmembersaredesignedfortheeffectofeccentricityin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "is permitted if these tension members are designed for the effect of eccentricity in"
+    },
+    {
+      "bbox": [
+        125.99971,
+        472.5415,
+        303.58113,
+        482.5015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99971,
+            472.5415,
+            303.58113,
+            482.5015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "accordancewithSections10.8.1.2or10.8.2."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 39,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "accordance with Sections 10.8.1.2 or 10.8.2."
+    },
+    {
+      "bbox": [
+        125.99971,
+        497.3815,
+        242.19644,
+        507.3415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99971,
+            497.3815,
+            242.19644,
+            507.3415
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "10.4.4Built-UpMembers"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "10.4.4 Built-Up Members"
+    },
+    {
+      "bbox": [
+        125.99871,
+        516.3415,
+        485.96619,
+        526.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99871,
+            516.3415,
+            485.96619,
+            526.3015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Forlimitationsonthelongitudinalspacingofconnectorsbetweenelementsincontinuous"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "For limitations on the longitudinal spacing of connectors between elements in continuous"
+    },
+    {
+      "bbox": [
+        125.99871,
+        529.3015,
+        400.55713,
+        539.2615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99871,
+            529.3015,
+            400.55713,
+            539.2615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "contactconsistingofaplateandashapeortwoplates,Sec10.10.3.5."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "contact consisting of a plate and a shape or two plates, Sec10.10.3.5."
+    },
+    {
+      "bbox": [
+        125.99871,
+        548.3815,
+        486.04366,
+        558.3415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99871,
+            548.3815,
+            486.04366,
+            558.3415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Eitherperforatedcoverplatesortieplateswithoutlacingarepermittedtobeusedonthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "Either perforated cover plates or tie plates without lacing are permitted to be used on the"
+    },
+    {
+      "bbox": [
+        125.99871,
+        561.3415,
+        485.99306,
+        571.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99871,
+            561.3415,
+            485.99306,
+            571.3015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "opensidesofbuilt-uptensionmembers.Tieplatesshallhavealengthnotlessthan"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "open sides of built-up tension members. Tie plates shall have a length not less than"
+    },
+    {
+      "bbox": [
+        125.99871,
+        574.3015,
+        485.89502,
+        584.2615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99871,
+            574.3015,
+            485.89502,
+            584.2615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "two-thirdsthedistancebetweenthelinesofweldsorfastenersconnectingthemtothe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "two-thirds the distance between the lines of welds or fasteners connecting them to the"
+    },
+    {
+      "bbox": [
+        125.99871,
+        587.3815,
+        486.10272,
+        597.3415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99871,
+            587.3815,
+            486.10272,
+            597.3415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "componentsofthemember.Thethicknessofsuchtieplatesshallnotbelessthan"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "components of the member. The thickness of such tie plates shall not be less than"
+    },
+    {
+      "bbox": [
+        125.99871,
+        600.3415,
+        485.94657,
+        610.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99871,
+            600.3415,
+            485.94657,
+            610.3015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "one-fiftiethofthedistancebetweentheselines.Thelongitudinalspacingofintermittent"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 79,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "one-fiftieth of the distance between these lines. The longitudinal spacing of intermittent"
+    },
+    {
+      "bbox": [
+        125.99871,
+        613.3015,
+        351.12584,
+        623.2615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99871,
+            613.3015,
+            351.12584,
+            623.2615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "weldsorfastenersattieplatesshallnotexceed150mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 47,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "welds or fasteners at tie plates shall not exceed 150 mm."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 40,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 10"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 788,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "3836 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   10.4.3.2 Net area The net area, An, of a member is the sum of the products of the thickness and the net width of each element computed as follows: In computing net area for tension and shear, the width of a bolt hole shall be taken as  2 mm greater than the nominal dimension of the hole. For a chain of holes extending across a part in any diagonal or zigzag line, the net width of the part shall be obtained by deducting from the gross width the sum of the diameters or slot dimensions as provided in Sec10.10.3.2, of all holes in the chain, and adding, for each gage space in the chain, the quantity s2/(4g) Where, s = longitudinal center-to-center spacing (pitch) of any two consecutive holes, mm. g= transverse center-to-center spacing (gage) between fastener gage lines, mm.  For angles, the gage for holes in opposite adjacent legs shall be the sum of the gages from the back of the angles less the thickness. For slotted HSS welded to a gusset plate, the net area, An, is the gross area minus the product of the thickness and the total width of material that is removed to form the slot. In determining net area across plug or slot welds, the weld metal shall not be considered as adding to net area. 10.4.3.3 Effective net area The effective area of tension members shall be determined as follows: Ae = AnU (6.10.13) Where, Q is the shear lag factor as obtained from Table 6.10.2. Members such as single angles, double angles and WT sections shall have connections proportioned such that U is equal to or greater than 0.60. Alternatively, a lesser value of U is permitted if these tension members are designed for the effect of eccentricity in accordance with Sections 10.8.1.2 or 10.8.2. 10.4.4 Built-Up Members For limitations on the longitudinal spacing of connectors between elements in continuous contact consisting of a plate and a shape or two plates, Sec10.10.3.5. Either perforated cover plates or tie plates without lacing are permitted to be used on the open sides of built-up tension members. Tie plates shall have a length not less than  two-thirds the distance between the lines of welds or fasteners connecting them to the components of the member. The thickness of such tie plates shall not be less than  one-fiftieth of the distance between these lines. The longitudinal spacing of intermittent welds or fasteners at tie plates shall not exceed 150 mm. BNBC 2020Part VIChapter 10",
+  "raw_text": "3836 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n10.4.3.2 Net area\nThe net area, A , of a member is the sum of the products of the thickness and the net width\nn\nof each element computed as follows:\nIn computing net area for tension and shear, the width of a bolt hole shall be taken as\n2 mm greater than the nominal dimension of the hole.\nFor a chain of holes extending across a part in any diagonal or zigzag line, the net width of\nthe part shall be obtained by deducting from the gross width the sum of the diameters or\nslot dimensions as provided in Sec10.10.3.2, of all holes in the chain, and adding, for each\ngage space in the chain, the quantity s2/(4g)\nWhere,\ns = longitudinal center-to-center spacing (pitch) of any two consecutive holes, mm.\ng= transverse center-to-center spacing (gage) between fastener gage lines, mm.\nFor angles, the gage for holes in opposite adjacent legs shall be the sum of the gages from\nthe back of the angles less the thickness.\nFor slotted HSS welded to a gusset plate, the net area, A , is the gross area minus the product\nn\nof the thickness and the total width of material that is removed to form the slot.\nIn determining net area across plug or slot welds, the weld metal shall not be considered as\nadding to net area.\n10.4.3.3 Effective net area\nThe effective area of tension members shall be determined as follows:\nAe = AnU (6.10.13)\nWhere, is the shear lag factor as obtained from Table 6.10.2.\nQ\nMembers such as single angles, double angles and WT sections shall have connections\nproportioned such that U is equal to or greater than 0.60. Alternatively, a lesser value of U\nis permitted if these tension members are designed for the effect of eccentricity in\naccordance with Sections 10.8.1.2 or 10.8.2.\n10.4.4 Built-Up Members\nFor limitations on the longitudinal spacing of connectors between elements in continuous\ncontact consisting of a plate and a shape or two plates, Sec10.10.3.5.\nEither perforated cover plates or tie plates without lacing are permitted to be used on the\nopen sides of built-up tension members. Tie plates shall have a length not less than\ntwo-thirds the distance between the lines of welds or fasteners connecting them to the\ncomponents of the member. The thickness of such tie plates shall not be less than\none-fiftieth of the distance between these lines. The longitudinal spacing of intermittent\nwelds or fasteners at tie plates shall not exceed 150 mm.\nBNBC 2020 Part VI Chapter 10",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

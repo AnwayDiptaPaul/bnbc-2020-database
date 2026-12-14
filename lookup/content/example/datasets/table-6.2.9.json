@@ -1,0 +1,37 @@
+{
+  "label": "Table 6.2.9",
+  "pdf_page": 134,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/03/p0134.webp",
+  "columns": [
+    "occupancy_category",
+    "I_non_cyclone_or_cyclone_prone_V_38_to_44_m_per_s",
+    "I_cyclone_prone_V_greater_than_44_m_per_s"
+  ],
+  "rows": [
+    [
+      "I",
+      0.87,
+      0.77
+    ],
+    [
+      "II",
+      1.0,
+      1.0
+    ],
+    [
+      "III",
+      1.15,
+      1.15
+    ],
+    [
+      "IV",
+      1.15,
+      1.15
+    ]
+  ],
+  "factor_units": "dimensionless",
+  "verification": "Eight values, two region/speed group headings and the occupancy footnote checked against the printed table; numeric rows also match PDF text.",
+  "source_defect": "The source rendering prints V = 38–44 m/s in the middle column. The extracted text prints a spurious 5 for the equality sign.",
+  "footnote": "Use Table 6.1.1 for building and structure occupancy categories."
+}

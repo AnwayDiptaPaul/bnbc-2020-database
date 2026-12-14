@@ -1,0 +1,1 @@
+- [Battery cells should be inspected for shedding of active material, sedimentation](../../../records/3a/3a1ec25b5f87dd38c929d16d182f27eaa14609e5aad7af42d44c5562bc41413c.json) · PDF 119

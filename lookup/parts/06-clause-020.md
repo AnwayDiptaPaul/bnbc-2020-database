@@ -1,0 +1,36 @@
+- [5.2.4.7 · Ground granulated blast-furnace slag used as an admixture shall conform to](../records/f7/f76633450a760f8e0a6cda89f32efa46ae20b50b595b652865b2860370901e69.json) · PDF 375
+- [5.3 · Steel Reinforcement](../records/87/87e0bc9dd48dafb4bd3a3b9af025bdde3ce67fa146daa4dccabada3c3849f12f.json) · PDF 375
+- [5.3.1 · General](../records/5b/5bfe5c7d36ffb48019de86570d8344f7c2c4370480bfec37b2698bdfc2a4a8cf.json) · PDF 375
+- [5.3.1.1 · Steel reinforcement for concrete shall conform to the provisions of this](../records/4e/4efc90a013b56fcfc5ac384c740bf93d329b941c16e9f60e3eaa93cbfdff3d4d.json) · PDF 375
+- [5.3.1.2 · Modulus of elasticity for reinforcement shall be taken as 200 kN/mm2.](../records/75/75d81e688da3cd8e3eff12a8b9e82cd118cac8cb9caf3d3f7aa08d808b441403.json) · PDF 375
+- [5.3.1.3 · Reinforcing bars to be welded shall be indicated on the drawings and](../records/4e/4eda8453c77d2febc9dde86371a229fde6d8cf201e651acc3f9e618a9607c583.json) · PDF 375
+- [5.3.2 · Deformed Reinforcement](../records/c7/c7684bba7e541df382e02e9ad22527d7996ac5f816299ee3db69aac9b0073fb2.json) · PDF 376
+- [5.3.2.1 · Deformed reinforcing bars shall conform to one of the following](../records/a4/a464d0f7572d3a861492aea7cef516d22c31f54ac610470c2474fd97f8975fbb.json) · PDF 376
+- [5.3.2.2 · Deformed reinforcing bars with a specified yield strength exceeding 420](../records/23/2361b60f7f9b5071841da6a05c3ebb554e92bcd463188f09bf402356864444e1.json) · PDF 376
+- [5.3.2.3 · Galvanized reinforcing bars shall comply with "Standard Specification for](../records/fb/fbb13b6fe5d689dab4a9fa5f26e98f619bc7d1c563cd7e687655d81f0a81fd0f.json) · PDF 376
+- [5.3.3 · Plain Reinforcement](../records/13/1363e13f33921aace800574dc0da0e36ca125bc05762a0f2eecf77739891c8df.json) · PDF 376
+- [5.3.3.1 · Plain bars shall conform to one of the specifications listed in Section 5.3.2.1](../records/1c/1c37eadcb3d52b04b31e6487d5d950f059359a7599f89243b7472bb0e965d4c4.json) · PDF 376
+- [5.3.3.2 · Plain wire shall conform to "Standard Specification for Steel Wire, Plain, for](../records/02/02b477cd078a84072d026bc96519f1d26061d83f039eaa75d67e629d96d19997.json) · PDF 376
+- [5.3.3.3 · Plain bars and wire may be used as ties, stirrups and spirals for all structural](../records/b2/b2f5a230cff329fa7507d7d77d03cc4d6601bf6bcfec5157e295201da442e595.json) · PDF 376
+- [5.3.4 · Structural Steel, Steel Pipe or Tubing](../records/8b/8bdd11b3d36afde72b233439ff8cec2ea6001b62f2f2466f2319e5015d363a7a.json) · PDF 377
+- [5.3.4.1 · Structural steel used with reinforcing bars in composite compression](../records/f7/f7998711de6453053c1520e906a223ca956d50ae1f61e6c0dc521620744ca66d.json) · PDF 377
+- [5.3.4.2 · Steel pipe or tubing for composite compression members composed of a](../records/91/9153afd82f0ee9cf1da407041cc906cb12b42bff9729af2f2e7a887447886ccb.json) · PDF 377
+- [5.4 · Workability Of Concrete](../records/14/14a0598190da0fb30b9af016d28e6a23c8bb2df982ae3681b033fdffca4d6477.json) · PDF 377
+- [5.5 · Durability Of Concrete](../records/2f/2f0220536db3506de0889f67f95369e18e10a5b03cb5ad56ca728f182069ca18.json) · PDF 377
+- [5.5.1 · Special Exposures](../records/69/696f27f15cb97d8d5d1e5c370f099d8428f49d6706dd112f12e48acca8af1f88.json) · PDF 377
+- [5.5.1.1 · For concrete intended to have low permeability when exposed to water, the](../records/74/74c24675b380b74d1b04891fb835dac3612d0372da8d48fa0fe2c578db8631ea.json) · PDF 377
+- [5.5.1.2 · For corrosion protection of reinforced concrete exposed to brackish water,](../records/a2/a2895c554627be22cb823d3625c5613e0cbd9c1e063ff50c5b24c0ab00c47fa7.json) · PDF 378
+- [5.5.1.3 · The water cement ratio required in Sections 5.5.1.1 and 5.5.1.2 above and](../records/8b/8b62c728fb6cbd828e761bfb1aeeca8aa34ad26104abbaf8f215c8ab1ace42a8.json) · PDF 378
+- [5.5.2 · Sulphate Exposures](../records/75/7554b5fe1a29f9177794cf6235cf428d10b92d25eac257a3f760e2e706520ad0.json) · PDF 378
+- [5.5.2.1 · Concrete to be exposed to sulphate containing solutions or soils shall](../records/3a/3a9bcdaf48b9630e65aae2ab406b61a98b89dc2441cf357cd5f82da88e226550.json) · PDF 378
+- [5.5.2.2 · Calcium chloride shall not be used as an admixture in concrete exposed to](../records/b2/b2bc94aced9d3e19a9e3570896bad76df9bfafc59628ea936d8f80f4a17fd643.json) · PDF 378
+- [5.5.3 · Corrosion of Reinforcement](../records/5d/5d02bb8c800c7a79660830bb81c2b006cd1b78064f05f8b91e52f300d6e32b72.json) · PDF 379
+- [5.5.3.1 · For corrosion protection, maximum water soluble chloride ion](../records/16/1631b131cc5b7c900fe3870549cfda56861fc6bd60ca7d40cf59834071b3de99.json) · PDF 379
+- [5.5.3.2 · When reinforced concrete will be exposed to brackish water, sea water, or](../records/08/081c7fca29f5ffbfbc36cae1e140413d180f527765b80183a733eba788ef7e78.json) · PDF 380
+- [5.5.4 · Minimum Concrete Strength](../records/43/43eeb4e4009cb6d5d3832031f6c1c59e83dc8a89aa8dda35f845a6e10ded6b97.json) · PDF 380
+- [5.6 · Concrete Mix Proportion](../records/fb/fbca1cde70ef7e0dc28cc1f38d7636ffbaf523a98017fe34dd17553370ba15ed.json) · PDF 380
+- [5.6.1 · General](../records/ef/ef3aa01f0047c6f942b7c3cbb2be4931144e83378872beb7be11052c3e87563c.json) · PDF 380
+- [5.6.1.1 · Proportions of materials for concrete shall be such that :](../records/fd/fdbec0016dedfb8ce3f9fa0db84809619220e9df8d07634b67abb2fc4cb57b37.json) · PDF 380
+- [5.6.1.2 · Where different materials are to be used for different portions of the](../records/5c/5c3112a812782389a15ef17fc09bd76f34cd2e067ba729df928b165ef92f982a.json) · PDF 380
+- [5.6.1.3 · Concrete proportions, including water cement ratio, shall be established on](../records/fc/fc467e55864593ed6016d6bc285757e615d058de845a50f62c8bafc97b635418.json) · PDF 380
+- [5.6.2 · Proportioning Concrete Mix on the Basis of Field Experience and/or](../records/95/959248db935cfee05d688936a097623b17aa15802af6626b7e520b97ce0a69a3.json) · PDF 380

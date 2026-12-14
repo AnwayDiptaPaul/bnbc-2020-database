@@ -1,0 +1,1 @@
+- [The calculated effective compressive stress, f , on a face of a nodal zone due t](../../../records/09/099fce7192d19a4aca9abb465be6cce82ec97ac565131bf01e7bf2cf592bced8.json) · PDF 1227

@@ -1,0 +1,42 @@
+# related-documents
+
+- [Orange B 38 · Tea processing](../records/42/42e4d2c794a3a2d4eedadf16d01de0db41028501da4fb78876413c1523b6d91e.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-38`
+- [Orange B 39 · Milk powder manufacture, condensed milk and dairy](../records/2e/2ed22cefe25d82b5161adfb951ad1e6579df6babf28185fc6154ad0c480559e6.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-39`
+- [Orange B 40 · Re-rolling](../records/f9/f95da75a6c20af21d721192208619bd4ba5d6331ac28e9eed905931bb6b5a718.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-40`
+- [Orange B 41 · Wood processing](../records/d0/d0dc5b9be9dccb408b580d3a7c9274890be513bfe26448439d99a54ca4d4347c.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-41`
+- [Orange B 42 · Soap](../records/b7/b7d92990bc8c4b2020134eb71bb27ad40138d17bdabfaf740817921be7ec3f54.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-42`
+- [Orange B 43 · Refrigerator repair](../records/e9/e9a253a764ccc99301255cbb2a817efd2b7d3540d8663732949e4f08c1e38989.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-43`
+- [Orange B 44 · Metal vessel repair](../records/c0/c04eebf8766fe2c6ef38aa8134415aff9cac668d30f94cab6c30b272656ef8e4.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-44`
+- [Orange B 45 · Engineering works, up to Tk 10 lakh capital](../records/37/373aebb2f03f3ae4c831e3ca049854b4a928b3578cefe33c49325d89ff0354e3.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-45`
+- [Orange B 46 · Yarn production or spinning mill](../records/19/191cf6697ff85eb2a10cfba100a07007d1b06fc32bb5bf6fc51fef5fbd084d11.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-46`
+- [Orange B 48 · *** as printed; see the amendment footnote](../records/7b/7bf8f6957699c4cc82cda5dda3703132345ffb409c76111ebad9945f9f1171ef.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-48`
+- [Orange B 49 · Tyre retreading](../records/52/523375ac579fafc2698ead131ac1ba578610469192f47cb699af775070a4c94a.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-49`
+- [Orange B 50 · Motor vehicle repair works, up to Tk 10 lakh capital](../records/e0/e0df7ce5c48951b0025582f46a2d5a082fa8a4114780b4e7dbb43692ebe5e069.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-50`
+- [Orange B 51 · Cattle farm, over 10 head in towns or over 25 in villages](../records/ea/ea27c5d0a12925350139ef7fdfc3dfd5c07a2761a6d647dcda64532219f8aaf2.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-51`
+- [Orange B 52 · Poultry farm, over 250 birds in towns or over 1,000 in villages](../records/35/351253ab982fd5755dffae0435a426a4aec532375d7f0cd65526de69f132c640.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-52`
+- [Orange B 53 · Milling flour or rice, grinding turmeric or chilli, and grinding or breaking pulses, over 20 horsepower](../records/32/3248520afd5a616d113638fd70e0b403f1f9cff9da9e128794d97350dfe12438.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-53`
+- [Orange B 54 · Shoes and leather goods, over Tk 5 lakh capital](../records/f8/f8d05e2bb36b925c597c15359ba0b13d5fcdd9ded7961e22422fc45e515e82ac.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-54`
+- [Orange B 55 · Wood, iron or aluminium furniture, over Tk 5 lakh capital](../records/01/0177db4ef26aea6481fe76c8c9c53cda73d68339637342627961e870bfdae89a.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-55`
+- [Orange B 56 · Artificial leather goods, over Tk 5 lakh capital](../records/9a/9aa9470bb4d7e42912f819615daccf47572bf72357bb14805473fb569ec7563c.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-56`
+- [Orange B 57 · Salt manufacture, over Tk 10 lakh capital](../records/94/9435dbbfb99636957831195a996e862312fd37b53f2bf1af44a43d99f2cf0e74.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-57`
+- [Orange B 58 · Biscuits and bread factory, up to Tk 5 lakh capital as printed](../records/c7/c72b3d1ed895067b49c68ef2cfb92cb78ca10c2ec5e5befdca42ab9a3b6c583c.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-58`
+- [Orange B 59 · Chocolate and lozenge factory, up to Tk 5 lakh capital as printed](../records/9b/9ba053ab6449e28330c1c12c1aea6f8d1c8b893eba60bcd52de0de3a312e63f8.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-59`
+- [Orange B 60 · Garment and sweater manufacture](../records/59/59f2267a37ae7bcceccd6f9411d64d8543d7aaa9de4b4a9edd3e16af6f5b985f.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-60`
+- [Orange B 61 · Textile washing](../records/3b/3b7bf04852dc46ec8da6c0adc1bb7ed09691fdb0ea97457a983b4afefe76b978.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-61`
+- [Orange B 62 · Power looms](../records/30/30f1b874fb1a33bfff42f4a3df81d97f0469fff64e1a77084a987881fabdc0a4.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-62`
+- [Orange B 63 · Feeder or local road construction, reconstruction or widening](../records/0f/0f6c5bf79da3ef7c0dfbab6ee8a0ae4752032a29c2e6a252e4750c9d0c0546f4.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-63`
+- [Orange B 64 · Bridge construction, reconstruction or widening, under 100 m in length](../records/87/87f8b52edcb1c1023587aa660865867d18b1e10e4e4113a436c50b25046ff543.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-64`
+- [Orange B 65 · Public toilets](../records/f4/f487ae989952f5bc8e4b76657e38bcb4b44ed93ffecb06f53005126c1008ae71.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-65`
+- [Orange B 66 · Shipbreaking](../records/91/917256ec2e2faa12869fa7172b629fdcd85f532a7a48cff02586322dd39059b9.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-66`
+- [Orange B 67 · GI wire](../records/db/db1ba808dd938712b80276248d154a502745c4022a731174be60dd3490127190.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-67`
+- [Orange B 68 · Battery assembly](../records/69/69ad10b26bd9dba9d1b46c6517736233f66ec5bc4c34a2d03b3a0234e7e7663a.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-68`
+- [Orange B 69 · Dairy and food](../records/f8/f84c0830bfdb6d7b9905242a0ad2e43d34263662e2f832b6fd92e366a89ae94d.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-69`
+- [Orange B 70 · Solar power plant above 1 MW](../records/0d/0d74e94cf436568b0423bc24cde3c87559395d1de39ca5df1435a98187f709e0.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-70`
+- [Orange B 71 · Power transmission line above 50 km](../records/29/2905ab49bb41e47f68ec34cfc37856129408a241e22ff4a6a0a58afdf57208dd.json) · `dap:2022-2035:v1:appendix:3.2:industry:orange-b-71`
+- [Plot-based FAR and building height worked examples](../records/be/be5fbbf14eec46c5ba5ee603d09cbeb9ef75ee44f3f0f1ed3b0419bc5498bcc4.json) · `dap:2022-2035:v1:appendix:3.7`
+- [Prohibited building and industrial uses in the heritage buffers](../records/a1/a1f99515b59271284f522c2655fcabac422aaf5af29816670f29d1ab3c8e4855.json) · `dap:2022-2035:v1:pdf:0162:region:012:topic:land-use`
+- [Proposed civic facilities · Central Eidgah](../records/be/beb232ec6d2df731fddaa0c1c1140da2a0534e1d970c1c60f768a911ed1cc70f.json) · `dap:2022-2035:v1:table:5.26:band:8`
+- [Proposed civic facilities · Children Park](../records/9c/9c321310d93303c1857704eb4467064b0f5dc504285bab63e483de6ad6fba9cf.json) · `dap:2022-2035:v1:table:5.26:band:24`
+- [Proposed civic facilities · Community Center](../records/e8/e89d7451358050d3ebd69c12f13dc3270383017a5fa9d9b5b209a0e19cb86bba.json) · `dap:2022-2035:v1:table:5.26:band:6`
+- [Proposed civic facilities · Crematorium](../records/83/83588f1a776a74d53ed6759250dbe6fb6bb0a6700cbccacb0b76c9e0cde99d1c.json) · `dap:2022-2035:v1:table:5.26:band:11`
+- [Proposed civic facilities · Cultural center](../records/60/605704783c5ed44410c26bd13822f43e5d4dea10e56e4a0bae3a6d967202a513.json) · `dap:2022-2035:v1:table:5.26:band:27`

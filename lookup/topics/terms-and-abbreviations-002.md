@@ -1,0 +1,42 @@
+# terms-and-abbreviations
+
+- [CABLE](../records/d4/d40b8beb29c3f8cd7c1cf47a47a7af67aacc43d028ea4961a9fbfcb8e2c479cf.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:cable:pdf-0009-line-0016`
+- [CARBON DIOXIDE EXTINGUISHING SYSTEM](../records/e7/e7c46429556619708af2c00131d425bd92304c5a4f17a916c7d71921d17224e7.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:carbon-dioxide-extinguishing-system:1`
+- [CARTRIDGE](../records/63/631e5a4dbb7b5587c8795da786a4b2148ed27c47c24febb833368dc97be650c7.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:cartridge:pdf-0005-line-0004`
+- [CELING ROSE](../records/5d/5dfb926aedbf74d82fce45aa1882b0cf2b0663515b9e9231860e45cec508eef2.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:celing-rose:pdf-0009-line-0022`
+- [CIRCUIT](../records/4f/4ff645a0259c41e10d5f1a4674caf2738bde0728cbc88bc130bc3b056c9e862a.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:circuit:pdf-0009-line-0027`
+- [CIRCUIT BREAKER](../records/ec/ec4144eae1d3fc57b0d6a59d073111effdce4e6ea3ec0f149e63a334ed1d1795.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:circuit-breaker:pdf-0010-line-0002`
+- [CIRCUIT BREAKER](../records/9a/9aab5fbf5aaccc133633ccf922698bfb1c8d497b716df9e7e0e00ba545a29324.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:circuit-breaker:pdf-0010-line-0006`
+- [COMBINATION SIGN](../records/a4/a4f6bce1e5a8a83eb7228e97b101428980ea84996b6186c733c689273e37597c.json) · `bnbc:2020:p10:chapter:1:clause:1.3:definition:combination-sign:pdf-0005-line-0007`
+- [COMBUSTIBLE MATERIAL](../records/b6/b607cf838e5b464fc55a6910f603382d9cd9c8bebdf5e352983fd4a9869b85b2.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:combustible-material:1`
+- [Common Space Condition](../records/26/26b2c15ac3da833e017f4f5de5b0f7c8b50ee9d4fdd078e3f2a52826a7152a08.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:common-space-condition:pdf-0007-line-0030`
+- [CONCRETE](../records/99/99c04464ea5e7454bb9d3fa354e7189ef39c7b769a51dab7ca82b6f8d207a201.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:concrete:pdf-0004-line-0002`
+- [CONCRETE, PLAIN](../records/94/94597d1858e9aa87048b4319321d0520df94f8ff586c331f695f6511a6f0ac72.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:concrete-plain:pdf-0004-line-0005`
+- [CONCRETE, PRECAST](../records/96/96708ce7ee9471a1eabeaa77be745d2975e5f9235cece00101d49e380254a431.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:concrete-precast:pdf-0004-line-0007`
+- [CONCRETE, PRESTRESSED](../records/6c/6cd664a4ff73622f5b4ee2ff5bb26255e4ef11d258aef2b691ec0d0e095316cc.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:concrete-prestressed:pdf-0004-line-0009`
+- [CONCRETE, REINFORCED](../records/3f/3f35eb374e798e97a3337522b3476459cbe8acf6af4aae9314a9f08d77905e96.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:concrete-reinforced:pdf-0004-line-0012`
+- [CONFINED SPACE](../records/d6/d6fc23aebac6690fe37d0a6c97b74406c4ebae853dc3ba83c8b580f59981db37.json) · `bnbc:2020:p07:chapter:5:clause:5.2:definition:confined-space:pdf-0100-line-0022`
+- [CONSTRUCTION EQUIPMENT](../records/42/429f772b8c478b60d4afa7a2683afc645cbcb561325c1407ca7d1658be8418fb.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:construction-equipment:pdf-0005-line-0010`
+- [CONSTRUCTION EQUIPMENT](../records/19/190fa5c121fab37a45eb53e3dea969a67e64ed5c337e3e406c2d7d6e799a6930.json) · `bnbc:2020:p07:chapter:3:clause:3.2:definition:construction-equipment:pdf-0044-line-0034`
+- [CONSULTANT](../records/7c/7cf9c4587d263899a1573ab4c332a33f4f2ec32a40ae71e73a49e0c497d54e1c.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:consultant:pdf-0005-line-0006`
+- [CONTRACTORS](../records/1d/1dcdd4243a498023922aa07c9adc89fa4b62811823d393ab6c6dca2b21a0ad3a.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:contractors:pdf-0005-line-0014`
+- [CORD, FLEXIBLE CABLE](../records/be/beaf4084a5f0c549fdfaf19e9410633b5f2950d436b87953c0a5bfc9426e4293.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:cord-flexible-cable:pdf-0010-line-0010`
+- [CUTOUT](../records/3c/3ceb58a6432d40613c896711e069d62d98a56c21e09df9dbcf935df31e6d5592.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:cutout:pdf-0010-line-0016`
+- [DB](../records/16/16ff0547d6275970410e6f02915a44591e430ed8a8377c3ae03ef7029d975d7e.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:db:pdf-0010-line-0022`
+- [DEMAND FACTOR](../records/c1/c19c070ec8dbf84cbc22963ecede29f3e79c81037c98bb2a139d7905c7e03179.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:demand-factor:pdf-0010-line-0025`
+- [DESIGN LOAD*](../records/16/1657cd880e61a0d45b2843ee8b3e68cbde302683cfc2218f40fb558580627495.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:design-load:pdf-0747-line-0016`
+- [DESIGN STRENGTH*](../records/97/9754e93682bbe9aec3cdd66df76ce04a265cb8ccf8ac18f54a1576250b217af1.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:design-strength:pdf-0747-line-0019`
+- [DESIGN STRESS*](../records/25/257965cc91caa4cb279237cf4e3fa30ad5da31b4ffbb8b1b9c4bd9bf2c60914d.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:design-stress:pdf-0747-line-0026`
+- [DETONATOR](../records/87/87cacb2ae3e4fcb52c6c8e55319ff415a0feba76357e80ecd59e134a9c3e60d0.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:detonator:pdf-0005-line-0019`
+- [DIRECTION SIGN](../records/be/be6d96d15ea029786f8cbf2bf563ca914c542898305666deba64f80a43d267ba.json) · `bnbc:2020:p10:chapter:1:clause:1.2:definition:direction-sign:pdf-0004-line-0006`
+- [DISPLAY SURFACE](../records/6b/6bee1d54a5dc83aaabd631afcad55983630e041391efa8ec49a58a75515f4058.json) · `bnbc:2020:p10:chapter:1:clause:1.2:definition:display-surface:pdf-0004-line-0008`
+- [DRY RISER](../records/01/01d855da64203cf9a2df18ac36b29248dbe6bad04c721c567da70fb41dc2f297.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:dry-riser:1`
+- [DRY-CHEMICAL EXTINGUISHING SYSTEM](../records/fe/fec70205f051a25e30b48038bf3c16cc3b178da8b69774f40887cc827c587bdb.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:dry-chemical-extinguishing-system:1`
+- [DUCT](../records/47/47f77de25ade82a6c965ef615b24913e17390f9409b57d270bcc26f4f5650200.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:duct:pdf-0010-line-0028`
+- [EARTH](../records/2e/2ea6c647e19bcd070a864a10271a365c24276b204c27973064eb32f4d9bd4d94.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:earth:pdf-0010-line-0030`
+- [EARTH CONTINUITY CONDUCTOR (ECC)](../records/70/7024d9663651688f1c30e2c305c85d0c11b26aec8058c24bc09e99d05089bc4f.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:earth-continuity-conductor-ecc:pdf-0011-line-0002`
+- [EARTH ELECTRODE](../records/19/19dd02b9f929efe8b5a252803c8694aee889a05f370abae0c602e08edadd38c6.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:earth-electrode:pdf-0010-line-0032`
+- [EARTH LEAD WIRE](../records/bd/bdd4ea9cd99da6631f1115aca816b91e51d9c3603ffc5b20c337431e4d4859f3.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:earth-lead-wire:pdf-0010-line-0034`
+- [EDB](../records/d4/d4472149844a6c1a41a762494b29489b2071c42adb948f59c50941e130f762a2.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:edb:pdf-0011-line-0013`
+- [EFDB](../records/67/6737f03e9663a860d26e12cb0774ca4a928ff145d7ea8ceab2a04471ccece276.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:efdb:pdf-0011-line-0016`
+- [ELECTRIC SIGN](../records/ce/ce1cceede0c5d0eaf9822a1fd55be8463630bc419b638f6d992d27042b20fd3b.json) · `bnbc:2020:p10:chapter:1:clause:1.3:definition:electric-sign:pdf-0005-line-0009`

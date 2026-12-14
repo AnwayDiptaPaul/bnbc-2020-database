@@ -1,0 +1,1 @@
+- [For all other cases, β = 0.60λ](../../../records/91/91a9a912aaf2543343f4195e1b79ff83f42240223a033e06a1c4dbbea29b0484.json) · PDF 1223

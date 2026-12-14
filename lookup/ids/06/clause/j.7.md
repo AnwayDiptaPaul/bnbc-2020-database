@@ -1,0 +1,1 @@
+- [Framed Structures](../../../records/ef/efdefd2e950f2ea6e916bf8d9e441681c656e0f5fd06e6f5be4327b7e207833b.json) · PDF 1250

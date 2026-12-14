@@ -1,0 +1,1 @@
+- [Area-based FAR · Rupganj and Kaliganj unions › Tumulia Union · Rupganj and Kalig](../../../records/e4/e41f0b38d259534737886bc0c7e09ae4eac9a78f8f55de64d555ade5a98ee4c2.json) · PDF 497

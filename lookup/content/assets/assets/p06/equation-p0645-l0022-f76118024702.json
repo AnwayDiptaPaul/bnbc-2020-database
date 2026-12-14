@@ -1,0 +1,293 @@
+{
+  "bbox": [
+    197.99827,
+    400.91348,
+    450.04794,
+    411.95348
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 22,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.8.13:at:pdf-0645-line-0022",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.8.13",
+  "official_reference_id": "bnbc:2020:p06:equation:6.8.13",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 645,
+  "raw_line_sha256": "59ed4cf9a0f97f353e8bf1b9293f1ae38d8eba7b0ca36b49c16717f57fa5ea40",
+  "raw_page": "raw/part-06/page-0645.json",
+  "raw_page_sha256": "636eadc37fd62f583b2d81b2d961bf1aea10c9e6d3480b4a4b7c117c3ee0f96f",
+  "raw_text": "’h =-(cid:2)MÕ0.17¥(cid:30)(cid:6)(cid:2) +(cid:13)h(cid:6)(cid:8)Ù (6.8.13)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        126.11979,
+        301.91348,
+        426.937,
+        312.59348
+      ],
+      "line": 16,
+      "text": "8.3.8.3 Shear strength of special structural walls and diaphragms"
+    },
+    {
+      "bbox": [
+        150.00044,
+        322.91348,
+        486.10831,
+        333.47348
+      ],
+      "line": 17,
+      "text": "(a) Nominal shear strength of structural walls and diaphragms shall be"
+    },
+    {
+      "bbox": [
+        174.00075,
+        337.91348,
+        358.80444,
+        348.47348
+      ],
+      "line": 18,
+      "text": "determined using either (b) or (c) below."
+    },
+    {
+      "bbox": [
+        150.00044,
+        358.90772,
+        486.09332,
+        369.94772
+      ],
+      "line": 19,
+      "text": "(b) Nominal shear strength, ’h of structural walls and diaphragms shall"
+    },
+    {
+      "bbox": [
+        173.99876,
+        373.91348,
+        429.9708,
+        384.47348
+      ],
+      "line": 20,
+      "text": "be assumed not to exceed the shear force calculated from"
+    },
+    {
+      "bbox": [
+        280.67988,
+        397.82948,
+        283.36613,
+        405.38948
+      ],
+      "line": 21,
+      "text": "r"
+    },
+    {
+      "bbox": [
+        197.99827,
+        400.91348,
+        450.04794,
+        411.95348
+      ],
+      "line": 22,
+      "text": "’h =-(cid:2)MÕ0.17¥(cid:30)(cid:6)(cid:2) +(cid:13)h(cid:6)(cid:8)Ù (6.8.13)"
+    },
+    {
+      "bbox": [
+        405.60017,
+        421.46372,
+        416.29981,
+        429.64244
+      ],
+      "line": 23,
+      "text": "Zâ"
+    },
+    {
+      "bbox": [
+        149.99895,
+        427.91338,
+        486.12003,
+        438.47348
+      ],
+      "line": 24,
+      "text": "(c) For walls and wall segments having a ratio of less than 2.0,"
+    },
+    {
+      "bbox": [
+        406.68012,
+        433.46372,
+        415.21886,
+        441.64244
+      ],
+      "line": 25,
+      "text": "eâ"
+    },
+    {
+      "bbox": [
+        173.9977,
+        442.91338,
+        486.09378,
+        453.47338
+      ],
+      "line": 26,
+      "text": "nominal shear strength of wall and diaphragm shall be determined"
+    },
+    {
+      "bbox": [
+        173.9977,
+        457.91338,
+        195.96706,
+        468.47338
+      ],
+      "line": 27,
+      "text": "from"
+    },
+    {
+      "bbox": [
+        271.91929,
+        481.82938,
+        274.60554,
+        489.38938
+      ],
+      "line": 28,
+      "text": "r"
+    },
+    {
+      "bbox": [
+        197.99801,
+        484.91338,
+        450.04806,
+        495.95338
+      ],
+      "line": 29,
+      "text": "’h =-(cid:2)MÕu(cid:2)¥(cid:30)(cid:6)(cid:2) +(cid:13)h(cid:6)(cid:8)Ù (6.8.14)"
+    },
+    {
+      "bbox": [
+        332.27984,
+        505.46362,
+        434.41919,
+        513.64234
+      ],
+      "line": 30,
+      "text": "Zâ Zâ"
+    },
+    {
+      "bbox": [
+        173.99958,
+        511.90762,
+        485.75795,
+        522.94762
+      ],
+      "line": 31,
+      "text": "Where the coefficient u(cid:2) is 0.25 for ≤ 1.5, is 0.17 for ≥ 2.0, and"
+    },
+    {
+      "bbox": [
+        333.35979,
+        517.46362,
+        433.33825,
+        528.64234
+      ],
+      "line": 32,
+      "text": "eâ Zâ eâ"
+    },
+    {
+      "bbox": [
+        173.9999,
+        526.91338,
+        465.36286,
+        537.47338
+      ],
+      "line": 33,
+      "text": "varies linearly between 0.25 and 0.17 for between 1.5 and 2.0."
+    },
+    {
+      "bbox": [
+        360.71946,
+        532.46362,
+        369.2582,
+        540.64234
+      ],
+      "line": 34,
+      "text": "eâ"
+    },
+    {
+      "bbox": [
+        237.00037,
+        541.46362,
+        247.70001,
+        549.64234
+      ],
+      "line": 35,
+      "text": "Zâ"
+    },
+    {
+      "bbox": [
+        149.99999,
+        547.91338,
+        486.07398,
+        558.47338
+      ],
+      "line": 36,
+      "text": "(d) Value of ratio used in (c) above for determining ’h for segments of"
+    },
+    {
+      "bbox": [
+        238.08032,
+        553.46362,
+        246.61906,
+        561.64234
+      ],
+      "line": 37,
+      "text": "eâ"
+    },
+    {
+      "bbox": [
+        173.99885,
+        562.91338,
+        486.09484,
+        573.47338
+      ],
+      "line": 38,
+      "text": "a wall or diaphragm shall be the larger of the ratios for the entire wall"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0645-l0022-f76118024702.png",
+    "pdf_page": 645,
+    "pixel_bbox": [
+      367,
+      1130,
+      1506,
+      1284
+    ],
+    "pixels": [
+      1139,
+      154
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "e31c963bc75edcab755bc9f346b67bb74bb993d8ef5c2c230266b1866a8818f0",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    376.91348,
+    501.84,
+    427.95348
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:8:clause:8.3.8.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

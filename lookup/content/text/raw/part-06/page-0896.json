@@ -1,0 +1,1528 @@
+{
+  "clean_text": "3944 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n10.11.3 HSS-To-HSS Moment Connections\nHSS-to-HSS moment connections are defined as connections that consist of one or two\nbranch members that are directly welded to a continuous chord that passes through the\nconnection, with the branch or branches loaded by bending moments. A connection shall\nbe classified\nAs a T-connection when there is one branch and it is perpendicular to the chord and as a\nY-connection when there is one branch but not perpendicular to the chord.\nAs a cross-connection when there is a branch on each (opposite) side of the chord.\nFor the purposes of this Specification, the centerlines of the branch member(s) and the\nchord member shall lie in a common plane.\n10.11.3.1 Notation and definitions\nThe notation and their definitions related to this Section are given in Sec 10.1.2.\n10.11.3.2 Criteria for round HSS\nThe interaction of stress due to chord member forces and local branch connection forces\nshall be incorporated through the chord-stress interaction parameter .\nI(cid:8)\nWhen the chord is in tension,\nI(cid:8) =1\nWhen the chord is in compression,\n(6.10.241)\nI(cid:8) = 1.0−0.3Q(1+Q)\nWhere, is the utilization ratio given by\nQ\n(6.10.242)\nM¢ \"¢\nQ = +\n(?ÆK’ +K’(\nAnd,\n= required axial strength in chord, N.\nH(cid:29) = required flexural strength in chord, N-mm.\n(cid:23)(cid:29) = chord gross area, mm2\n(cid:1)(cid:10)\n= available stress, MPa.\n(cid:5) = chord elastic section modulus, mm3\nO\nBNBC 2020 Part VI Chapter 10",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.26076,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.26076,
+            83.8923
+          ],
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0,
+          "text": "3944evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "3944 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        100.4214,
+        312.03582,
+        110.3814
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            100.4214,
+            312.03582,
+            110.3814
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "10.11.3HSS-To-HSSMomentConnections"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "10.11.3 HSS-To-HSS Moment Connections"
+    },
+    {
+      "bbox": [
+        125.9999,
+        120.7014,
+        485.96941,
+        130.6617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            120.7014,
+            485.96941,
+            130.6617
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "HSS-to-HSSmomentconnectionsaredefinedasconnectionsthatconsistofoneortwo"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "HSS-to-HSS moment connections are defined as connections that consist of one or two"
+    },
+    {
+      "bbox": [
+        125.99491,
+        135.2217,
+        485.89638,
+        145.1817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99491,
+            135.2217,
+            485.89638,
+            145.1817
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "branchmembersthataredirectlyweldedtoacontinuouschordthatpassesthroughthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "branch members that are directly welded to a continuous chord that passes through the"
+    },
+    {
+      "bbox": [
+        125.9999,
+        149.7417,
+        486.04321,
+        159.7017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            149.7417,
+            486.04321,
+            159.7017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "connection,withthebranchorbranchesloadedbybendingmoments.Aconnectionshall"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "connection, with the branch or branches loaded by bending moments. A connection shall"
+    },
+    {
+      "bbox": [
+        125.99591,
+        164.1417,
+        175.62311,
+        174.1017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99591,
+            164.1417,
+            175.62311,
+            174.1017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "beclassified"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 12,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "be classified"
+    },
+    {
+      "bbox": [
+        126.0009,
+        184.6617,
+        485.89723,
+        194.6217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            184.6617,
+            485.89723,
+            194.6217
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "AsaT-connectionwhenthereisonebranchanditisperpendiculartothechordandasa"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "As a T-connection when there is one branch and it is perpendicular to the chord and as a"
+    },
+    {
+      "bbox": [
+        126.0009,
+        199.1817,
+        423.72728,
+        209.1417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            199.1817,
+            423.72728,
+            209.1417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Y-connectionwhenthereisonebranchbutnotperpendiculartothechord."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Y-connection when there is one branch but not perpendicular to the chord."
+    },
+    {
+      "bbox": [
+        126.0009,
+        219.7017,
+        455.15758,
+        229.6617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            219.7017,
+            455.15758,
+            229.6617
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Asacross-connectionwhenthereisabranchoneach(opposite)sideofthechord."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "As a cross-connection when there is a branch on each (opposite) side of the chord."
+    },
+    {
+      "bbox": [
+        126.0009,
+        237.2217,
+        486.01751,
+        247.1817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            237.2217,
+            486.01751,
+            247.1817
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ForthepurposesofthisSpecification,thecenterlinesofthebranchmember(s)andthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "For the purposes of this Specification, the centerlines of the branch member(s) and the"
+    },
+    {
+      "bbox": [
+        126.0009,
+        254.3817,
+        299.1486,
+        264.3417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            254.3817,
+            299.1486,
+            264.3417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "chordmembershalllieinacommonplane."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "chord member shall lie in a common plane."
+    },
+    {
+      "bbox": [
+        126.0009,
+        277.53318,
+        266.3335,
+        287.8617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            277.53318,
+            163.92189,
+            287.49318
+          ],
+          "font": "MVZVLT+Calibri",
+          "size": 9.96,
+          "text": "10.11.3.1"
+        },
+        {
+          "bbox": [
+            169.19767,
+            277.9017,
+            266.3335,
+            287.8617
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Notationanddefinitions"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "MVZVLT+Calibri",
+          "size": 9.96
+        },
+        {
+          "characters": 22,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "10.11.3.1 Notation and definitions"
+    },
+    {
+      "bbox": [
+        126.0009,
+        301.0617,
+        446.06892,
+        311.0217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            301.0617,
+            446.06892,
+            311.0217
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ThenotationandtheirdefinitionsrelatedtothisSectionaregiveninSec10.1.2."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "The notation and their definitions related to this Section are given in Sec 10.1.2."
+    },
+    {
+      "bbox": [
+        126.0009,
+        324.21318,
+        260.54288,
+        334.5417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            324.21318,
+            163.92189,
+            334.17318
+          ],
+          "font": "MVZVLT+Calibri",
+          "size": 9.96,
+          "text": "10.11.3.2"
+        },
+        {
+          "bbox": [
+            169.20266,
+            324.5817,
+            260.54288,
+            334.5417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "CriteriaforroundHSS"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "MVZVLT+Calibri",
+          "size": 9.96
+        },
+        {
+          "characters": 19,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "10.11.3.2 Criteria for round HSS"
+    },
+    {
+      "bbox": [
+        126.0019,
+        347.7417,
+        485.9548,
+        357.7017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0019,
+            347.7417,
+            485.9548,
+            357.7017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Theinteractionofstressduetochordmemberforcesandlocalbranchconnectionforces"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "The interaction of stress due to chord member forces and local branch connection forces"
+    },
+    {
+      "bbox": [
+        126.0019,
+        365.8617,
+        415.16444,
+        375.8217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0019,
+            365.8617,
+            415.16444,
+            375.8217
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "shallbeincorporatedthroughthechord-stressinteractionparameter."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "shall be incorporated through the chord-stress interaction parameter ."
+    },
+    {
+      "bbox": [
+        399.11709,
+        377.2707,
+        410.48635,
+        387.8307
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            399.11709,
+            377.2707,
+            406.24209,
+            387.8307
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "I"
+        },
+        {
+          "bbox": [
+            405.95897,
+            378.4107,
+            410.48635,
+            385.9707
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "I(cid:8)"
+    },
+    {
+      "bbox": [
+        125.99092,
+        393.8216,
+        243.09679,
+        403.7817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99092,
+            393.8216,
+            243.09679,
+            403.7817
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Whenthechordisintension,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "When the chord is in tension,"
+    },
+    {
+      "bbox": [
+        197.99947,
+        432.2306,
+        229.39766,
+        442.7906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99947,
+            432.2306,
+            205.12447,
+            442.7906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "I"
+        },
+        {
+          "bbox": [
+            204.83945,
+            433.3706,
+            209.36683,
+            440.9306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)"
+        },
+        {
+          "bbox": [
+            212.87914,
+            432.2306,
+            229.39766,
+            442.7906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "=1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 3,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "I(cid:8) =1"
+    },
+    {
+      "bbox": [
+        125.99654,
+        448.7815,
+        264.69911,
+        458.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99654,
+            448.7815,
+            264.69911,
+            458.7416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Whenthechordisincompression,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "When the chord is in compression,"
+    },
+    {
+      "bbox": [
+        444.36377,
+        470.6215,
+        486.07672,
+        480.5815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            444.36377,
+            470.6215,
+            486.07672,
+            480.5815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.241)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "(6.10.241)"
+    },
+    {
+      "bbox": [
+        197.99975,
+        481.8337,
+        310.81459,
+        493.2337
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99975,
+            482.1937,
+            205.44861,
+            493.2337
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "I"
+        },
+        {
+          "bbox": [
+            205.07927,
+            483.4537,
+            209.89411,
+            491.4937
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)"
+        },
+        {
+          "bbox": [
+            213.59905,
+            481.8337,
+            310.81459,
+            493.2337
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "=1.0−0.3Q(1+Q)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 15,
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "I(cid:8) = 1.0−0.3Q(1+Q)"
+    },
+    {
+      "bbox": [
+        125.9947,
+        493.3015,
+        290.12978,
+        503.2615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9947,
+            493.3015,
+            290.12978,
+            503.2615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,istheutilizationratiogivenby"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "Where, is the utilization ratio given by"
+    },
+    {
+      "bbox": [
+        157.68038,
+        504.7105,
+        164.9424,
+        515.2705
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.68038,
+            504.7105,
+            164.9424,
+            515.2705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "Q"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "Q"
+    },
+    {
+      "bbox": [
+        444.36526,
+        520.4215,
+        486.07786,
+        530.3815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            444.36526,
+            520.4215,
+            486.07786,
+            530.3815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.242)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "(6.10.242)"
+    },
+    {
+      "bbox": [
+        228.4806,
+        524.4937,
+        265.75405,
+        532.5337
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            228.4806,
+            524.4937,
+            233.66458,
+            532.5337
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "M"
+        },
+        {
+          "bbox": [
+            232.80038,
+            525.6433,
+            236.47403,
+            532.1233
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "¢"
+        },
+        {
+          "bbox": [
+            255.47997,
+            524.4937,
+            262.54173,
+            532.5337
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "\""
+        },
+        {
+          "bbox": [
+            262.08041,
+            525.6433,
+            265.75405,
+            532.1233
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "¢"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "M¢ \"¢"
+    },
+    {
+      "bbox": [
+        198.00063,
+        531.9937,
+        252.19111,
+        543.0337
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00063,
+            531.9937,
+            252.19111,
+            543.0337
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "Q=+"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "Q = +"
+    },
+    {
+      "bbox": [
+        220.08059,
+        536.4937,
+        270.55904,
+        548.79514
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            220.08059,
+            537.75514,
+            223.63974,
+            548.79514
+          ],
+          "font": "VPRKZL+CambriaMath",
+          "size": 11.04,
+          "text": "("
+        },
+        {
+          "bbox": [
+            223.68074,
+            536.4937,
+            228.99311,
+            544.5337
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "?"
+        },
+        {
+          "bbox": [
+            228.96069,
+            537.6433,
+            233.43633,
+            544.1233
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "Æ"
+        },
+        {
+          "bbox": [
+            233.76055,
+            536.4937,
+            238.78403,
+            544.5337
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            237.72101,
+            537.6433,
+            241.19416,
+            544.1233
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "’"
+        },
+        {
+          "bbox": [
+            254.64057,
+            536.4937,
+            264.22628,
+            544.5337
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "+K"
+        },
+        {
+          "bbox": [
+            263.16035,
+            537.6433,
+            266.6335,
+            544.1233
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "’"
+        },
+        {
+          "bbox": [
+            266.9999,
+            537.75514,
+            270.55904,
+            548.79514
+          ],
+          "font": "VPRKZL+CambriaMath",
+          "size": 11.04,
+          "text": "("
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 4,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 2,
+          "font": "VPRKZL+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "(?ÆK’ +K’("
+    },
+    {
+      "bbox": [
+        125.99594,
+        544.0615,
+        145.64167,
+        554.0215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99594,
+            544.0615,
+            145.64167,
+            554.0215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "And,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "And,"
+    },
+    {
+      "bbox": [
+        163.20032,
+        568.1815,
+        311.50369,
+        578.1415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            163.20032,
+            568.1815,
+            311.50369,
+            578.1415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=requiredaxialstrengthinchord,N."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "= required axial strength in chord, N."
+    },
+    {
+      "bbox": [
+        143.99967,
+        579.5905,
+        340.6695,
+        592.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99967,
+            579.5905,
+            150.53443,
+            590.1505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "H"
+        },
+        {
+          "bbox": [
+            148.55999,
+            580.7305,
+            152.55163,
+            588.2905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)"
+        },
+        {
+          "bbox": [
+            162.001,
+            582.3415,
+            340.6695,
+            592.3015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=requiredflexuralstrengthinchord,N-mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 38,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "H(cid:29) = required flexural strength in chord, N-mm."
+    },
+    {
+      "bbox": [
+        144.00067,
+        593.7505,
+        258.11503,
+        606.4615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00067,
+            593.7505,
+            152.97015,
+            604.3105
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            152.40068,
+            594.8905,
+            156.39232,
+            602.4505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)"
+        },
+        {
+          "bbox": [
+            160.80098,
+            596.5015,
+            254.93757,
+            606.4615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=chordgrossarea,mm"
+        },
+        {
+          "bbox": [
+            254.88119,
+            595.7533,
+            258.11503,
+            602.2333
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 6.48,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 6.48
+        },
+        {
+          "characters": 18,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "(cid:23)(cid:29) = chord gross area, mm2"
+    },
+    {
+      "bbox": [
+        144.00026,
+        607.9105,
+        155.2205,
+        618.4705
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00026,
+            607.9105,
+            150.67204,
+            618.4705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            150.24038,
+            609.0505,
+            155.2205,
+            616.6105
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 7,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "(cid:1)(cid:10)"
+    },
+    {
+      "bbox": [
+        157.92046,
+        611.8615,
+        253.18253,
+        621.8215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.92046,
+            611.8615,
+            253.18253,
+            621.8215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=availablestress,MPa."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "= available stress, MPa."
+    },
+    {
+      "bbox": [
+        148.44081,
+        624.4105,
+        307.67369,
+        635.9815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            148.44081,
+            624.4105,
+            152.25135,
+            631.9705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            157.32041,
+            626.0215,
+            304.51972,
+            635.9815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=chordelasticsectionmodulus,mm"
+        },
+        {
+          "bbox": [
+            304.43984,
+            625.2733,
+            307.67369,
+            631.7533
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 6.48,
+          "text": "3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 6.48
+        },
+        {
+          "characters": 30,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "(cid:5) = chord elastic section modulus, mm3"
+    },
+    {
+      "bbox": [
+        144.00026,
+        637.4305,
+        149.57589,
+        647.9905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00026,
+            637.4305,
+            149.57589,
+            647.9905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "O"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "O"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 37,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 10"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 896,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "3944 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   10.11.3 HSS-To-HSS Moment Connections HSS-to-HSS moment connections are defined as connections that consist of one or two branch members that are directly welded to a continuous chord that passes through the connection, with the branch or branches loaded by bending moments. A connection shall be classified As a T-connection when there is one branch and it is perpendicular to the chord and as a Y-connection when there is one branch but not perpendicular to the chord. As a cross-connection when there is a branch on each (opposite) side of the chord. For the purposes of this Specification, the centerlines of the branch member(s) and the chord member shall lie in a common plane. 10.11.3.1 Notation and definitions The notation and their definitions related to this Section are given in Sec 10.1.2.  10.11.3.2 Criteria for round HSS  The interaction of stress due to chord member forces and local branch connection forces shall be incorporated through the chord-stress interaction parameter I(cid:8) . When the chord is in tension, I(cid:8)=1  When the chord is in compression, I(cid:8)=1.0−0.3Q(1+Q) (6.10.241) Where, Q is the utilization ratio given by Q=(M¢?ÆK’+\"¢+K’( (6.10.242) And, H(cid:29)    = required axial strength in chord, N. (cid:23)(cid:29)  = required flexural strength in chord, N-mm. (cid:1)(cid:10)  = chord gross area, mm2  (cid:5)  = available stress, MPa. O   = chord elastic section modulus, mm3 BNBC 2020Part VIChapter 10",
+  "raw_text": "3944 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n10.11.3 HSS-To-HSS Moment Connections\nHSS-to-HSS moment connections are defined as connections that consist of one or two\nbranch members that are directly welded to a continuous chord that passes through the\nconnection, with the branch or branches loaded by bending moments. A connection shall\nbe classified\nAs a T-connection when there is one branch and it is perpendicular to the chord and as a\nY-connection when there is one branch but not perpendicular to the chord.\nAs a cross-connection when there is a branch on each (opposite) side of the chord.\nFor the purposes of this Specification, the centerlines of the branch member(s) and the\nchord member shall lie in a common plane.\n10.11.3.1 Notation and definitions\nThe notation and their definitions related to this Section are given in Sec 10.1.2.\n10.11.3.2 Criteria for round HSS\nThe interaction of stress due to chord member forces and local branch connection forces\nshall be incorporated through the chord-stress interaction parameter .\nI(cid:8)\nWhen the chord is in tension,\nI(cid:8) =1\nWhen the chord is in compression,\n(6.10.241)\nI(cid:8) = 1.0−0.3Q(1+Q)\nWhere, is the utilization ratio given by\nQ\n(6.10.242)\nM¢ \"¢\nQ = +\n(?ÆK’ +K’(\nAnd,\n= required axial strength in chord, N.\nH(cid:29) = required flexural strength in chord, N-mm.\n(cid:23)(cid:29) = chord gross area, mm2\n(cid:1)(cid:10)\n= available stress, MPa.\n(cid:5) = chord elastic section modulus, mm3\nO\nBNBC 2020 Part VI Chapter 10",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

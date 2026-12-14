@@ -1,0 +1,36 @@
+- [1.2.8(x) · Solar PV Cell Powered LED Lights](../records/d7/d7826ed909f94ac386f352f9b6a317fa787ac7435590b72f81387ad2cb4d26ff.json) · PDF 37
+- [1.3 · ELECTRICAL AND ELECTRONIC INSTALLATIONS IN BUILDINGS](../records/b8/b805caf6d5781fcf89a347c1da939a57c30250a4a71280e333332e6a54d46104.json) · PDF 38
+- [1.3.1 · List of Symbols used for Electrical Drawings](../records/a9/a950cc6db3f1456a2de8315d5258c892c1ee75c955854064ad980c1003ba7593.json) · PDF 38
+- [1.3.2 · Estimating the Load of a Building/Complex](../records/eb/ebc2090294b85a66e71d48a111bfa7923cba64f863e9ef438a6f5ebd4a144c29.json) · PDF 40
+- [1.3.2.1 · Maximum demand and diversity](../records/98/98c598f8170280762a9533da9d898de34cd3681147d90ca7874a0ed6e3d6a802.json) · PDF 41
+- [1.3.2.2 · Estimation of load in kW, in kVA and in Amperes](../records/1f/1f3f4a0f52ab61b7fb729c6d1b728b8e2d427c3a45f425fcb7b5f1bc305161bb.json) · PDF 41
+- [1.3.2.3 · Estimation of electrical load in Watts](../records/67/67a44e23bc8b210c4c35d01a47947cff1fff96a997d15fb94bd52eee75a5c3ad.json) · PDF 41
+- [1.3.2.4 · Calculation of current](../records/f7/f7f6b48c4da9836e47c8d8f3349802944a9cbdc351eba06029a4079c590d37ae.json) · PDF 42
+- [1.3.2.5 · Minimum load densities](../records/a5/a54c39c3f0edceff8a432598e320d8138912ac8b4f9dab5cd577d7692db29c4f.json) · PDF 42
+- [1.3.3 · Fittings, Fixtures and Accessories](../records/39/39b411e323d5f10a9b79d7320f319a1e34a1f0121fda5a866809f45b91934fba.json) · PDF 43
+- [1.3.3.1 · Switch boards](../records/8d/8d163eea78a004c61e20cef3c29c17310cb742524e3f810b04284a1196dbbab7.json) · PDF 43
+- [1.3.3.2 · Socket outlets and plugs](../records/d6/d6ab4471f3c379989211b2e6d27a19c6ee6a3d6ee50df37f1aaff6fe6b157cce.json) · PDF 44
+- [1.3.3.2(a) · General requirements of socket outlets](../records/30/303218c48cf826ff1b31debef918116ed1106fbf10bbd06085a4fbff1e50d9b9.json) · PDF 44
+- [1.3.3.2(b) · 15 A/20 A rated socket outlets](../records/16/16b4e735f649fe71fa741903403a1092a330605c59cd963e82e142aa9ac98ff6.json) · PDF 45
+- [1.3.3.2(c) · Round pin socket outlets of 15 A/20 A rating](../records/2a/2a808214c06e4e61ed2bbf46f65fba3101f67f697efcafc53c4c05279b674b82.json) · PDF 45
+- [1.3.3.2(d) · Earth Continuity Conductor (ECC) for a socket](../records/e5/e51559638ca37c8aa641143cfaa32328c141293b002ba3fd971d423cf7aee5e0.json) · PDF 45
+- [1.3.3.2(e) · Mounting height of a three pin switched socket outlet](../records/18/1883e4dd5eb22ab0335b8877080bd81644149fdff1e51287130861d5e569c194.json) · PDF 45
+- [1.3.3.2(f) · Restriction on mounting socket outlets in wet places](../records/1f/1f75db0a71197450df079d260d00b1b4b48221c1353cbbe0714ed5512bf7435f.json) · PDF 46
+- [1.3.3.2(g) · 5 A rated 2 pin socket outlets](../records/10/103148cef6b44fa288b0a2e4de445b47f3ef21ed5f0b93bc1669eecd3754b4b7.json) · PDF 46
+- [1.3.3.2(h) · Number of socket outlets in a room/in a building](../records/92/92ff6242a836108c096fa9df1bc69600ccb58a1b95463acb95c72ad46471de48.json) · PDF 46
+- [1.3.3.2(i) · Restriction on installation of two socket outlets in room fed from two phases](../records/ad/adf568012e51d99600c1415f38821039c0b69f8def4ad3685808cd741aafd782.json) · PDF 47
+- [1.3.3.2(j) · Exterior/outdoor sockets](../records/e9/e908ac99867eadd494fd3f932422dd0a9c340d923d14b96075c4aa497e5bd26d.json) · PDF 47
+- [1.3.3.2(k) · Exterior/outdoor switches](../records/d9/d961f5ccf7592b41ed166aaac961946003fd9f898c5159d712fb9af72bb9fc90.json) · PDF 47
+- [1.3.3.3 · Ceiling rose](../records/b2/b2dc10adf30b11c36ba13945808c6bfc486d567698de636481b75dea7dde61a3.json) · PDF 47
+- [1.3.3.3(a) · Voltage scope](../records/95/95d78c5e4c381e5a7652d7ac57806f58ce2fc7040d9e80d2c79acb3c28fd8830.json) · PDF 47
+- [1.3.3.3(b) · Pendant and cord limit](../records/a3/a38219f19fb191f12a5171877004eebe09deeba4a7583c0f12047e7078f7332e.json) · PDF 47
+- [1.3.3.3(c) · Fuse terminal restriction](../records/f7/f74a60b23480ddd657ede1883a20141aa0bec83818416b3ed91cc5cfd3e2315d.json) · PDF 47
+- [1.3.3.3(d) · BS 67 conformity](../records/73/73503861b21dc79f6687e6824efca63ad63308e27408a5cb329690ce427bb489.json) · PDF 47
+- [1.3.3.3(e) · Luminaire supporting coupler restriction](../records/53/53aa1270869a30d9ea3c85fd76da74b04f8ce3d3d378c50ab75de71b83ccbe15.json) · PDF 47
+- [1.3.3.4 · Light fitting](../records/b4/b4a11fd86be8f50f8835388dee11154ea0eadded7deb894c0e36cef7680b95ea.json) · PDF 47
+- [1.3.3.4(a) · Lighting point](../records/1c/1c8e1980f1f6a0be5dd648b7790dbfb96e4b09d7506b03a4700f87e8e9956c1a.json) · PDF 48
+- [1.3.3.4(a)(i) · Ceiling rose](../records/dc/dcb52d58b563333de7c00dc3436e9f9af08029009809011852ed690c135e76ba.json) · PDF 48
+- [1.3.3.4(a)(ii) · Luminaire supporting coupler](../records/fb/fbf953d122546bcd3476a3872d2e1643e6184aeee957a526df10084d6e63f4e2.json) · PDF 48
+- [1.3.3.4(a)(iii) · Batten lamp holder](../records/63/636f6afb638e7d38ffdda688924c547feb34ee2f9512b66ad10bf6fbfc9a2942.json) · PDF 48
+- [1.3.3.4(a)(iv) · Luminaire designed for direct wiring](../records/56/560095a76d7a34d15a99054c8d88ecca71d8ed2d9b0c6dd218e9e5c312d55c0b.json) · PDF 48
+- [1.3.3.4(a)(v) · Suitable socket-outlet](../records/d6/d6e1fa86f63c77f53d77f1d216017045090d719e0f184f7a2ac67da883d501f8.json) · PDF 48

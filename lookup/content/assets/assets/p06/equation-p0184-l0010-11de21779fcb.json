@@ -1,0 +1,243 @@
+{
+  "bbox": [
+    242.28028,
+    187.791,
+    449.9338,
+    203.80052
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 10,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.57:at:pdf-0184-line-0010",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.57",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.57",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 184,
+  "raw_line_sha256": "430db446223dc4821e58bca8a2b04d4b0988017b1446ce3b7cfba384fc4f8ee6",
+  "raw_page": "raw/part-06/page-0184.json",
+  "raw_page_sha256": "1a52a899ed7d46641c5b70eb4afc93e83c1ac254fd619633ad31f64b7e9a1476",
+  "raw_text": "R c  h (6.2.57)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        113.20032,
+        265.06527,
+        123.76062
+      ],
+      "line": 2,
+      "text": "2.5.15.3 Seismic design force"
+    },
+    {
+      "bbox": [
+        125.9999,
+        132.14142,
+        486.09212,
+        143.80062
+      ],
+      "line": 3,
+      "text": "The seismic design force, Fc, applied in the horizontal direction shall be centered"
+    },
+    {
+      "bbox": [
+        479.16122,
+        140.86686,
+        481.65918,
+        151.42686
+      ],
+      "line": 4,
+      "text": "'"
+    },
+    {
+      "bbox": [
+        125.9989,
+        147.16062,
+        486.09382,
+        157.72062
+      ],
+      "line": 5,
+      "text": "at the component’s center of gravity and distributed relative to the components"
+    },
+    {
+      "bbox": [
+        125.9985,
+        161.20062,
+        365.06433,
+        171.76062
+      ],
+      "line": 6,
+      "text": "mass distribution and shall be determined as follows:"
+    },
+    {
+      "bbox": [
+        222.42212,
+        172.03945,
+        313.78257,
+        184.8907
+      ],
+      "line": 7,
+      "text": " c a h W c I c  z"
+    },
+    {
+      "bbox": [
+        199.68037,
+        179.4792,
+        313.78257,
+        190.5592
+      ],
+      "line": 8,
+      "text": "F  12 "
+    },
+    {
+      "bbox": [
+        205.44041,
+        183.6587,
+        209.18825,
+        192.3307
+      ],
+      "line": 9,
+      "text": "c"
+    },
+    {
+      "bbox": [
+        242.28028,
+        187.791,
+        449.9338,
+        203.80052
+      ],
+      "line": 10,
+      "text": "R c  h (6.2.57)"
+    },
+    {
+      "bbox": [
+        125.99829,
+        219.16052,
+        158.27922,
+        229.72052
+      ],
+      "line": 11,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        161.99875,
+        239.20052,
+        293.37147,
+        249.76052
+      ],
+      "line": 12,
+      "text": "0.75L3I+.+ ≤&+ ≤1.5L3I+.+"
+    },
+    {
+      "bbox": [
+        161.99975,
+        259.24052,
+        486.10989,
+        269.80052
+      ],
+      "line": 13,
+      "text": "a+ 5 component amplification factor which varies from 1.0 to 2.5 (Table"
+    },
+    {
+      "bbox": [
+        162.00075,
+        273.16052,
+        265.6798,
+        283.72052
+      ],
+      "line": 14,
+      "text": "6.2.22 or Table 6.2.23)."
+    },
+    {
+      "bbox": [
+        161.99969,
+        293.20052,
+        486.07956,
+        303.76052
+      ],
+      "line": 15,
+      "text": "L 3 5 expected horizontal peak ground acceleration (in g) for design 5"
+    },
+    {
+      "bbox": [
+        162.00031,
+        307.24052,
+        192.54903,
+        317.80052
+      ],
+      "line": 16,
+      "text": "0.67Z S"
+    },
+    {
+      "bbox": [
+        161.9999,
+        327.16052,
+        281.48005,
+        337.72052
+      ],
+      "line": 17,
+      "text": "I+ 5 weight of component"
+    },
+    {
+      "bbox": [
+        161.9999,
+        347.20052,
+        486.08386,
+        357.76052
+      ],
+      "line": 18,
+      "text": "@+ 5 component response reduction factor which varies from 1.0 to"
+    },
+    {
+      "bbox": [
+        161.9989,
+        361.24052,
+        317.09536,
+        371.80052
+      ],
+      "line": 19,
+      "text": "12.0 (Table 6.2.22 or Table 6.2.23)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0184-l0010-11de21779fcb.png",
+    "pdf_page": 184,
+    "pixel_bbox": [
+      367,
+      491,
+      1506,
+      660
+    ],
+    "pixels": [
+      1139,
+      169
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "ee26db7d02dae7fed92efcbfe5877755aa3c85a9c2cf570c9fbf1eea6778880e",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    163.791,
+    501.84,
+    219.80052
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.15.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

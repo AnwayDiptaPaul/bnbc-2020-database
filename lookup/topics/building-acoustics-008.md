@@ -1,0 +1,42 @@
+# building-acoustics
+
+- [Figure 8.J.1, Appendix J shows a Speech Privacy Analysis Sheet, which shall be](../records/b5/b58e7a0e4473d68c4cc8bbe032f65cfed89f8053e8560ac25a1b005da8ab76ce.json) · `bnbc:2020:p08:chapter:3:clause:3.7.3.1`
+- [Following factors are involved in speech privacy rating of enclosed-space:](../records/03/03e2bbda0de1fed3913d4c6ad2e5991b2ba68093849c833375ddcb02621c4e77.json) · `bnbc:2020:p08:chapter:3:clause:3.7.3.2`
+- [Following provisions shall be applicable for road traffic noise:](../records/de/de0a2665f2a47ed1127e142d292d9ccf90c92f3b9421e885406115c9e17c6f2f.json) · `bnbc:2020:p08:chapter:3:clause:3.5.3.12`
+- [Following special provisions shall be applicable for air traffic noise:](../records/f7/f71b88b9a04af54644aed79b002d83215047cefa211e1ed9f51305b92d06abc3.json) · `bnbc:2020:p08:chapter:3:clause:3.5.3.11`
+- [Following special provisions shall be applicable for rail traffic noise:](../records/5a/5af4ae33b65595b6d0e409c928d96f10b2584c186e9d5e8f015183446d8ba073.json) · `bnbc:2020:p08:chapter:3:clause:3.5.3.13`
+- [For speech sound, a descriptive scale is shown in Table 8.3.6](../records/86/86720f9945ec923217911d0c7b77afab1b1355dfde7b6f31702f3c3f900cf15b.json) · `bnbc:2020:p08:chapter:3:clause:3.7.2.1`
+- [For various types of building acoustics, as stated in Sec 3.4.1, the effects of](../records/a8/a89cf91810ad93684f3d76f4d1dfb5d6afe1cc023d969240de42304dea2013eb.json) · `bnbc:2020:p08:chapter:3:clause:3.4.3.2`
+- [Form G, Checklist: Acoustical Planning, Design and Post-occupancy](../records/d0/d0444640c1cba50f3678970c82903ed36e4a63f98c0d590f63081f4ca7969e8d.json) · `bnbc:2020:p08:chapter:3:clause:3.4.4.14`
+- [General](../records/e8/e8e2f93313a4dc802e78752ffcb91d83daaa6975be1b22c6c1845a1f54db0a38.json) · `bnbc:2020:p08:chapter:3:clause:3.12.1`
+- [General](../records/ca/ca2bbaf86aa5f62ac79867163ec0c62cabf09bdf9977be806055ae021c723382.json) · `bnbc:2020:p08:chapter:3:clause:3.13.1`
+- [General Considerations](../records/59/59bc0512ae1cb2e6d420e8dbf3a762df70aa33897df555d7d4abe4cbe0089df3.json) · `bnbc:2020:p08:chapter:3:clause:3.6.1`
+- [General Considerations and Provisions for Planning, Design, Assessment](../records/71/71a537d3a027606c94c37398f585e867885c323e93ffe08e89eac7f194ef10ff.json) · `bnbc:2020:p08:chapter:3:clause:3.4.4`
+- [General Noise Levels](../records/99/99919655e8dc8fd08c3d1b7875b90c2787bab7d3270314f483b88d7bd6673fb9.json) · `bnbc:2020:p08:chapter:3:clause:3.14.1`
+- [Halls and Circulation Areas: The lobby, lounge areas etc. or other circulation](../records/d4/d4ed5bf9d731728f12468a8c7e962da3dc2cbdb9c6b7b6fa3699b18e65a0bae6.json) · `bnbc:2020:p08:chapter:3:clause:3.10.2.3`
+- [Hearing Damage Risk Criteria](../records/c8/c8c23d7b8d2b04c266a0e5b844887afd4ceea736bcba73345afd6ef3f6944cb9.json) · `bnbc:2020:p08:chapter:3:clause:3.14.2`
+- [If noise barriers (as stated in Sec 3.5.3.9) is neither attainable nor adequate, a](../records/1c/1c7f9fec81cd25736584c9d2d47c4f419cdd692afc6cc3a88d97d615cd628000.json) · `bnbc:2020:p08:chapter:3:clause:3.5.3.10`
+- [Impact noise problems can be controlled in following ways:](../records/ec/ec06380200c5156e4dd26ac6bd21f98304fc7859b5b367fefe2643a1c0a2fe87.json) · `bnbc:2020:p08:chapter:3:clause:3.5.6.1`
+- [In Appendix F, a flow diagram summarises activities required for planning,](../records/8c/8c7ba7ffb149193693d9459d707dfdb08d73695a0d2cb963a23ab12d2020eda2.json) · `bnbc:2020:p08:chapter:3:clause:3.4.4.1`
+- [In case of an airtight barrier between two rooms, the sound intensity level of the](../records/25/258ad88e7914e1091b60aa8501545480eb2ddee123cae579376cef1179f01d75.json) · `bnbc:2020:p08:chapter:3:clause:3.7.1.3`
+- [In order to achieve noise control effectively, measures should be taken in the](../records/8b/8b20b77c50bdb2b948f184042ad0b78a05ca58fa6c6ab1ec139396092f0fb677.json) · `bnbc:2020:p08:chapter:3:clause:3.5.1.1:at:pdf-0210-line-0023`
+- [In the assessment of indoor noise levels, direct sound shall be separated from](../records/01/0175d4af29bbf34742cb75f11f8d49f6f14e325e5546aed63de1729e94ed9d8d.json) · `bnbc:2020:p08:chapter:3:clause:3.5.4.4`
+- [Indoor Noise:](../records/78/7863c7d5cd7f1a9e23c9f217902bc10b61fdf92f37a48504e37bd136efc7e282.json) · `bnbc:2020:p08:chapter:3:clause:3.10.1.2`
+- [Indoor Noise: Indoor noise sources include mechanical and mobile equipment](../records/38/3881062490bfdf63cf20deddeb368c1f7cb56248b1583a5909b1090bfe46cf5b.json) · `bnbc:2020:p08:chapter:3:clause:3.11.1.2`
+- [Indoor Noise: The following indoor noise sources shall be taken into account in](../records/c6/c6491eeca7ca4067a93986a327d5f024e54f8da4efe456ceee950b7dc5e8458b.json) · `bnbc:2020:p08:chapter:3:clause:3.12.2.2`
+- [Indoor Noise: The following sources of indoor noise shall be identified for](../records/99/9953f60553c40d1c4874fe2c066debf50f8be533e4f7e9a729c64050d1698e4e.json) · `bnbc:2020:p08:chapter:3:clause:3.13.2.2`
+- [Interference with Communication](../records/42/4264a26b5babc4be7fa79709ad986837a4089775d6f435a53be1401cab895612.json) · `bnbc:2020:p08:chapter:3:clause:3.14.3`
+- [Intermittent Noises : Intermittent noise in the form of isolated explosions, and](../records/32/328355ab5f559517ff451cdd05357845fd53be588588ee3d5fd33753ea1850a8.json) · `bnbc:2020:p08:chapter:3:clause:3.14.1.1`
+- [Isolator Specifications](../records/e4/e468d3ebbff06a274af21b734e6b06e4a0187a5b554d3ede5d6634d73ec2a3d0.json) · `bnbc:2020:p08:chapter:3:clause:3.14.4.3`
+- [It is recommended to conduct peer supervisions and periodic assessments at](../records/59/59c86cad1887acd29ab2d21a7ba77202f847788622766fd4dfa4a707db651938.json) · `bnbc:2020:p08:chapter:3:clause:3.4.4.11`
+- [It might be a preferable option to place a noise tolerant buffer zone, developing](../records/61/61c151ed82ede3c464ef0eea3ac6a5a8a3ef67da6bbd789c5ab173f9412686be.json) · `bnbc:2020:p08:chapter:3:clause:3.5.3.8`
+- [Law courts and council chambers](../records/2a/2a7fff5e680a3e68205cd2fb2e05983e3e2999c4c616397a6789cc6b90949923.json) · `bnbc:2020:p08:chapter:3:clause:3.15.1.5`
+- [Libraries](../records/f3/f3a6d85248e731741be033f8984edd9fcab1b1887e946b9913a274c5394e2587.json) · `bnbc:2020:p08:chapter:3:clause:3.15.1.4`
+- [List of Related Appendices](../records/a0/a0f4615848dbc0660096ccf02bda2fd43d685c22b38f13e4cee5845c881d2776.json) · `bnbc:2020:p08:chapter:3:clause:3.17`
+- [Masking Noise: The artificial noise produced by electronically created](../records/4c/4ce670ea20fa16da79a2816c95e6263772492ef9c8cfebff76df8b1245b89a68.json) · `bnbc:2020:p08:chapter:3:clause:3.12.3.5`
+- [Mechanical noise is generated from mechanical devices like air-conditioning](../records/e6/e616c0021d82b11613933de3f37d30bb35abd7f7f78574c14efb17375dd43faa.json) · `bnbc:2020:p08:chapter:3:clause:3.5.7.1`
+- [Mechanical noise problems can be controlled in following ways:](../records/91/9118a68775a4a11b79014981eae6f9b069dcf4e8f9ca8270cedcefb8b861d351.json) · `bnbc:2020:p08:chapter:3:clause:3.5.7.2`
+- [Music rooms](../records/58/5845ce538b178bf7db7d8d1f9b3e11b95493294b1b6fa6901efa0a5ac9548517.json) · `bnbc:2020:p08:chapter:3:clause:3.15.1.3`
+- [Necessary planning and design measures shall be taken for achieving these](../records/b1/b1b3e3c835885a2029a4389f57f1c0e7856be622919fb41f1c8965e78ad15721.json) · `bnbc:2020:p08:chapter:3:clause:3.4.2.2:at:pdf-0208-line-0014`
+- [Noise barriers might be provided by placing buildings and occupancies less](../records/05/0535ccc0d9f422057a9498ea3ade69a2218fea78821cde62a80413044fd00c22.json) · `bnbc:2020:p08:chapter:3:clause:3.5.3.9`
+- [Noise causes more disturbances to people at rest than those at work. For this](../records/94/94614c7138176ea0c8f222a8854458172d07b0e79585cc0c0d2b208355ad97ab.json) · `bnbc:2020:p08:chapter:3:clause:3.5.3.2`

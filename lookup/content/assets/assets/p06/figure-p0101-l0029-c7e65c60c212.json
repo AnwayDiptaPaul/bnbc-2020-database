@@ -1,0 +1,74 @@
+{
+  "bbox": [
+    128.7599,
+    601.3015,
+    483.07375,
+    611.2615
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": true,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "identity_reconciliation": {
+    "case_id": "A25-02",
+    "classification": "caption_candidate",
+    "kind": "figure",
+    "occurrence_id": "bnbc:2020:p06:figure:6.2.3:at:pdf-0101-line-0029-char-0000",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Caption/formula is a source definition or explicitly repeated source expression.",
+    "review_scope": "source identity/layout only; all values/conditions unreviewed"
+  },
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 29,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.2.3:at:pdf-0101-line-0029-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.3",
+  "official_reference_id": "bnbc:2020:p06:figure:6.2.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 101,
+  "raw_line_sha256": "b5268892400d3758beed92c260e9a64c6c0e3852e11bf6e039a13a4a808d01c2",
+  "raw_page": "raw/part-06/page-0101.json",
+  "raw_page_sha256": "ba033c60416edd1e5c00682c2db743979c5958e1db5058b97d5254f3eca53413",
+  "raw_text": "Figure 6.2.3 (Contd.) Design wind pressure for components and cladding-Method 1",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0101-l0029-c7e65c60c212.png",
+    "pdf_page": 101,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "0698e11a74a1fd52aa6b3411e812b036b0df1864d3eb9ab870d480d7261c85c6",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.4.17"
+  ],
+  "text_offset": 0
+}

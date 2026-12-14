@@ -1,0 +1,1449 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3973\n10.15.5 Stability and Second-Order Effects\nContinuous beams not subjected to axial loads and that do not contribute to lateral stability\nof framed structures may be designed based on a first-order inelastic analysis or a plastic\nmechanism analysis.\nBraced frames and moment frames may be designed based on a first-order inelastic analysis\nor a plastic mechanism analysis provided that stability and second-order effects are taken\ninto account.\nStructures may be designed on the basis of a second-order inelastic analysis. For beam-\ncolumns, connections and connected members, the required strengths shall be determined\nfrom a second-order inelastic analysis, where equilibrium is satisfied on deformed\ngeometry, taking into account the change in stiffness due to yielding\n10.15.5.1 Braced frames\nIn braced frames designed on the basis of inelastic analysis, braces shall be designed to\nremain elastic under the design loads. The required axial strength for columns and\ncompression braces shall not exceed ,\n{(cid:5)0.85 %(cid:1)(cid:10)\nWhere, (LRFD)\n{(cid:5) =0.90\n10.15.5.2 Moment frames\nIn moment frames designed on the basis of inelastic analysis, the required axial strength of\ncolumns shall not exceed\n{(cid:5)0.75 %(cid:1)(cid:10)\nWhere, = 0.90 (LRFD)\n{(cid:5)\n10.15.6 Columns and Other Compression Members\nIn addition to the limits set in Sections 10.15.5.1 and 10.15.5.2, the required axial strength\nof columns designed on the basis of inelastic analysis shall not exceed the design strength,\n, determined according to the provisions of Sec 10.5.3.\n{(cid:5)H(cid:11)\nDesign by inelastic analysis is permitted if the column slenderness ratio, L/r, does not\nexceed ,\n4.71(cid:143)(cid:31)⁄ %\nWhere,\nL = laterally unbraced length of a member, mm.\nr = governing radius of gyration, mm.\nBNBC 2020 Part VI Chapter 10",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.90188,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.90188,
+            83.8923
+          ],
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213973"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3973"
+    },
+    {
+      "bbox": [
+        125.9999,
+        101.0214,
+        311.68337,
+        110.9814
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            101.0214,
+            311.68337,
+            110.9814
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "10.15.5StabilityandSecond-OrderEffects"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "10.15.5 Stability and Second-Order Effects"
+    },
+    {
+      "bbox": [
+        125.9999,
+        121.7814,
+        486.00914,
+        131.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            121.7814,
+            486.00914,
+            131.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Continuousbeamsnotsubjectedtoaxialloadsandthatdonotcontributetolateralstability"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 79,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Continuous beams not subjected to axial loads and that do not contribute to lateral stability"
+    },
+    {
+      "bbox": [
+        125.9999,
+        136.7817,
+        486.02356,
+        146.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            136.7817,
+            486.02356,
+            146.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "offramedstructuresmaybedesignedbasedonafirst-orderinelasticanalysisoraplastic"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "of framed structures may be designed based on a first-order inelastic analysis or a plastic"
+    },
+    {
+      "bbox": [
+        125.9999,
+        151.7817,
+        208.64741,
+        161.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            151.7817,
+            208.64741,
+            161.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "mechanismanalysis."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "mechanism analysis."
+    },
+    {
+      "bbox": [
+        125.9999,
+        172.7817,
+        485.94246,
+        182.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            172.7817,
+            485.94246,
+            182.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Bracedframesandmomentframesmaybedesignedbasedonafirst-orderinelasticanalysis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "Braced frames and moment frames may be designed based on a first-order inelastic analysis"
+    },
+    {
+      "bbox": [
+        125.9999,
+        187.7817,
+        485.98401,
+        197.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            187.7817,
+            485.98401,
+            197.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "oraplasticmechanismanalysisprovidedthatstabilityandsecond-ordereffectsaretaken"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "or a plastic mechanism analysis provided that stability and second-order effects are taken"
+    },
+    {
+      "bbox": [
+        125.9999,
+        202.7817,
+        177.5771,
+        212.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            202.7817,
+            177.5771,
+            212.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "intoaccount."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 12,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "into account."
+    },
+    {
+      "bbox": [
+        125.9999,
+        223.7817,
+        486.10776,
+        233.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            223.7817,
+            486.10776,
+            233.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Structuresmaybedesignedonthebasisofasecond-orderinelasticanalysis.Forbeam-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "Structures may be designed on the basis of a second-order inelastic analysis. For beam-"
+    },
+    {
+      "bbox": [
+        125.9999,
+        238.7817,
+        485.97694,
+        248.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            238.7817,
+            485.97694,
+            248.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "columns,connectionsandconnectedmembers,therequiredstrengthsshallbedetermined"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "columns, connections and connected members, the required strengths shall be determined"
+    },
+    {
+      "bbox": [
+        125.9999,
+        253.7817,
+        485.85282,
+        263.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            253.7817,
+            485.85282,
+            263.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "fromasecond-orderinelasticanalysis,whereequilibriumissatisfiedondeformed"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "from a second-order inelastic analysis, where equilibrium is satisfied on deformed"
+    },
+    {
+      "bbox": [
+        125.9999,
+        268.7817,
+        399.55177,
+        278.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            268.7817,
+            399.55177,
+            278.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "geometry,takingintoaccountthechangeinstiffnessduetoyielding"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "geometry, taking into account the change in stiffness due to yielding"
+    },
+    {
+      "bbox": [
+        125.9999,
+        289.41318,
+        227.19027,
+        299.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            289.41318,
+            163.92089,
+            299.37318
+          ],
+          "font": "MVZVLT+Calibri",
+          "size": 9.96,
+          "text": "10.15.5.1"
+        },
+        {
+          "bbox": [
+            169.20166,
+            289.7817,
+            227.19027,
+            299.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Bracedframes"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "MVZVLT+Calibri",
+          "size": 9.96
+        },
+        {
+          "characters": 12,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "10.15.5.1 Braced frames"
+    },
+    {
+      "bbox": [
+        126.0009,
+        310.7817,
+        486.10134,
+        320.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            310.7817,
+            486.10134,
+            320.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Inbracedframesdesignedonthebasisofinelasticanalysis,bracesshallbedesignedto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "In braced frames designed on the basis of inelastic analysis, braces shall be designed to"
+    },
+    {
+      "bbox": [
+        126.0009,
+        325.7817,
+        485.98767,
+        335.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            325.7817,
+            485.98767,
+            335.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "remainelasticunderthedesignloads.Therequiredaxialstrengthforcolumnsand"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "remain elastic under the design loads. The required axial strength for columns and"
+    },
+    {
+      "bbox": [
+        126.0009,
+        339.4617,
+        328.52537,
+        349.4217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            339.4617,
+            328.52537,
+            349.4217
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "compressionbracesshallnotexceed,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "compression braces shall not exceed ,"
+    },
+    {
+      "bbox": [
+        273.7178,
+        350.8707,
+        325.49973,
+        361.4307
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            273.7178,
+            350.8707,
+            280.91658,
+            361.4307
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "{"
+        },
+        {
+          "bbox": [
+            280.55968,
+            352.0107,
+            284.37022,
+            359.5707
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            284.99923,
+            350.8707,
+            304.64216,
+            361.4307
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "0.85"
+        },
+        {
+          "bbox": [
+            308.99954,
+            352.0107,
+            313.77593,
+            359.5707
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "%"
+        },
+        {
+          "bbox": [
+            314.39926,
+            350.8707,
+            321.07104,
+            361.4307
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            320.51961,
+            352.0107,
+            325.49973,
+            359.5707
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 12,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "{(cid:5)0.85 %(cid:1)(cid:10)"
+    },
+    {
+      "bbox": [
+        125.99491,
+        361.7816,
+        239.23137,
+        371.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99491,
+            361.7816,
+            239.23137,
+            371.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,(LRFD)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 12,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "Where, (LRFD)"
+    },
+    {
+      "bbox": [
+        157.67959,
+        373.1906,
+        202.28177,
+        383.7507
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.67959,
+            373.1907,
+            164.87837,
+            383.7507
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "{"
+        },
+        {
+          "bbox": [
+            164.51957,
+            374.3307,
+            168.33012,
+            381.8907
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            171.83964,
+            373.1906,
+            202.28177,
+            383.7507
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "=0.90"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 6,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "{(cid:5) =0.90"
+    },
+    {
+      "bbox": [
+        125.9977,
+        382.41308,
+        232.71276,
+        392.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9977,
+            382.41308,
+            163.91849,
+            392.37308
+          ],
+          "font": "MVZVLT+Calibri",
+          "size": 9.96,
+          "text": "10.15.5.2"
+        },
+        {
+          "bbox": [
+            169.19946,
+            382.7816,
+            232.71276,
+            392.7416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Momentframes"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "MVZVLT+Calibri",
+          "size": 9.96
+        },
+        {
+          "characters": 12,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "10.15.5.2 Moment frames"
+    },
+    {
+      "bbox": [
+        125.99896,
+        403.7816,
+        486.11486,
+        413.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99896,
+            403.7816,
+            486.11486,
+            413.7416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Inmomentframesdesignedonthebasisofinelasticanalysis,therequiredaxialstrengthof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "In moment frames designed on the basis of inelastic analysis, the required axial strength of"
+    },
+    {
+      "bbox": [
+        125.99896,
+        417.4616,
+        226.62286,
+        427.4216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99896,
+            417.4616,
+            226.62286,
+            427.4216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "columnsshallnotexceed"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "columns shall not exceed"
+    },
+    {
+      "bbox": [
+        229.32027,
+        428.8706,
+        281.1003,
+        439.4306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            229.32027,
+            428.8706,
+            236.51905,
+            439.4306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "{"
+        },
+        {
+          "bbox": [
+            236.16025,
+            430.0106,
+            239.9708,
+            437.5706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            240.5998,
+            428.8706,
+            260.24273,
+            439.4306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "0.75"
+        },
+        {
+          "bbox": [
+            264.60011,
+            430.0106,
+            269.3765,
+            437.5706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "%"
+        },
+        {
+          "bbox": [
+            269.99983,
+            428.8706,
+            276.67161,
+            439.4306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            276.12018,
+            430.0106,
+            281.1003,
+            437.5706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 12,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "{(cid:5)0.75 %(cid:1)(cid:10)"
+    },
+    {
+      "bbox": [
+        125.99497,
+        437.0215,
+        231.67264,
+        446.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99497,
+            437.0215,
+            184.61061,
+            446.9816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,=0"
+        },
+        {
+          "bbox": [
+            184.68147,
+            437.0215,
+            187.16674,
+            446.9815
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "."
+        },
+        {
+          "bbox": [
+            187.20167,
+            437.0215,
+            231.67264,
+            446.9815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "90(LRFD)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "Where, = 0.90 (LRFD)"
+    },
+    {
+      "bbox": [
+        157.67965,
+        448.4306,
+        168.33017,
+        458.9906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.67965,
+            448.4306,
+            164.87843,
+            458.9906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "{"
+        },
+        {
+          "bbox": [
+            164.51963,
+            449.5706,
+            168.33017,
+            457.1306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "{(cid:5)"
+    },
+    {
+      "bbox": [
+        125.99918,
+        458.3815,
+        348.64031,
+        468.3415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99918,
+            458.3815,
+            348.64031,
+            468.3415
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "10.15.6ColumnsandOtherCompressionMembers"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 40,
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "10.15.6 Columns and Other Compression Members"
+    },
+    {
+      "bbox": [
+        125.99968,
+        479.1415,
+        486.00098,
+        489.1015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99968,
+            479.1415,
+            486.00098,
+            489.1015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "InadditiontothelimitssetinSections10.15.5.1and10.15.5.2,therequiredaxialstrength"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 80,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "In addition to the limits set in Sections 10.15.5.1 and 10.15.5.2, the required axial strength"
+    },
+    {
+      "bbox": [
+        125.99968,
+        494.1415,
+        485.90158,
+        504.1015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99968,
+            494.1415,
+            485.90158,
+            504.1015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ofcolumnsdesignedonthebasisofinelasticanalysisshallnotexceedthedesignstrength,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "of columns designed on the basis of inelastic analysis shall not exceed the design strength,"
+    },
+    {
+      "bbox": [
+        147.11948,
+        509.1415,
+        366.113,
+        519.1015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            147.11948,
+            509.1415,
+            366.113,
+            519.1015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": ",determinedaccordingtotheprovisionsofSec10.5.3."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 47,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": ", determined according to the provisions of Sec 10.5.3."
+    },
+    {
+      "bbox": [
+        125.99968,
+        520.5505,
+        146.73664,
+        531.1105
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99968,
+            520.5505,
+            133.19846,
+            531.1105
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "{"
+        },
+        {
+          "bbox": [
+            132.83966,
+            521.6905,
+            136.65021,
+            529.2505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            137.39998,
+            520.5505,
+            143.93474,
+            531.1105
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "H"
+        },
+        {
+          "bbox": [
+            141.83953,
+            521.6905,
+            146.73664,
+            529.2505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "{(cid:5)H(cid:11)"
+    },
+    {
+      "bbox": [
+        125.99868,
+        530.1415,
+        486.06145,
+        540.1015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99868,
+            530.1415,
+            486.06145,
+            540.1015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Designbyinelasticanalysisispermittedifthecolumnslendernessratio,L/r,doesnot"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "Design by inelastic analysis is permitted if the column slenderness ratio, L/r, does not"
+    },
+    {
+      "bbox": [
+        125.99911,
+        543.9415,
+        210.92527,
+        553.9015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99911,
+            543.9415,
+            210.92527,
+            553.9015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "exceed,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "exceed ,"
+    },
+    {
+      "bbox": [
+        156.11808,
+        554.9905,
+        205.53718,
+        566.7505
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            156.11808,
+            554.9905,
+            196.40033,
+            566.7505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "4.71(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)(cid:143)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)⁄"
+        },
+        {
+          "bbox": [
+            200.76079,
+            556.4905,
+            205.53718,
+            564.0505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "%"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 22,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "4.71(cid:143)(cid:31)⁄ %"
+    },
+    {
+      "bbox": [
+        125.99804,
+        562.7815,
+        155.12408,
+        572.7415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99804,
+            562.7815,
+            155.12408,
+            572.7415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        143.99877,
+        580.3015,
+        336.10355,
+        590.2615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99877,
+            580.3015,
+            336.10355,
+            590.2615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "L=laterallyunbracedlengthofamember,mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "L = laterally unbraced length of a member, mm."
+    },
+    {
+      "bbox": [
+        143.99877,
+        597.7015,
+        294.93529,
+        607.6615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99877,
+            597.7015,
+            294.93529,
+            607.6615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "r=governingradiusofgyration,mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "r = governing radius of gyration, mm."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 37,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 10"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 925,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3973  10.15.5 Stability and Second-Order Effects Continuous beams not subjected to axial loads and that do not contribute to lateral stability of framed structures may be designed based on a first-order inelastic analysis or a plastic mechanism analysis.  Braced frames and moment frames may be designed based on a first-order inelastic analysis or a plastic mechanism analysis provided that stability and second-order effects are taken into account. Structures may be designed on the basis of a second-order inelastic analysis. For beam-columns, connections and connected members, the required strengths shall be determined from a second-order inelastic analysis, where equilibrium is satisfied on deformed geometry, taking into account the change in stiffness due to yielding 10.15.5.1 Braced frames In braced frames designed on the basis of inelastic analysis, braces shall be designed to remain elastic under the design loads. The required axial strength for columns and compression braces shall not exceed {(cid:5)0.85 %(cid:1)(cid:10), Where, {(cid:5)=0.90  (LRFD) 10.15.5.2 Moment frames In moment frames designed on the basis of inelastic analysis, the required axial strength of columns shall not exceed {(cid:5)0.75 %(cid:1)(cid:10) Where, {(cid:5) = 0.90 (LRFD) 10.15.6 Columns and Other Compression Members In addition to the limits set in Sections 10.15.5.1 and 10.15.5.2, the required axial strength of columns designed on the basis of inelastic analysis shall not exceed the design strength, {(cid:5)H(cid:11), determined according to the provisions of Sec 10.5.3. Design by inelastic analysis is permitted if the column slenderness ratio, L/r, does not exceed 4.71(cid:143)(cid:31) %⁄ , Where, L = laterally unbraced length of a member, mm. r = governing radius of gyration, mm. BNBC 2020Part VIChapter 10",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3973\n10.15.5 Stability and Second-Order Effects\nContinuous beams not subjected to axial loads and that do not contribute to lateral stability\nof framed structures may be designed based on a first-order inelastic analysis or a plastic\nmechanism analysis.\nBraced frames and moment frames may be designed based on a first-order inelastic analysis\nor a plastic mechanism analysis provided that stability and second-order effects are taken\ninto account.\nStructures may be designed on the basis of a second-order inelastic analysis. For beam-\ncolumns, connections and connected members, the required strengths shall be determined\nfrom a second-order inelastic analysis, where equilibrium is satisfied on deformed\ngeometry, taking into account the change in stiffness due to yielding\n10.15.5.1 Braced frames\nIn braced frames designed on the basis of inelastic analysis, braces shall be designed to\nremain elastic under the design loads. The required axial strength for columns and\ncompression braces shall not exceed ,\n{(cid:5)0.85 %(cid:1)(cid:10)\nWhere, (LRFD)\n{(cid:5) =0.90\n10.15.5.2 Moment frames\nIn moment frames designed on the basis of inelastic analysis, the required axial strength of\ncolumns shall not exceed\n{(cid:5)0.75 %(cid:1)(cid:10)\nWhere, = 0.90 (LRFD)\n{(cid:5)\n10.15.6 Columns and Other Compression Members\nIn addition to the limits set in Sections 10.15.5.1 and 10.15.5.2, the required axial strength\nof columns designed on the basis of inelastic analysis shall not exceed the design strength,\n, determined according to the provisions of Sec 10.5.3.\n{(cid:5)H(cid:11)\nDesign by inelastic analysis is permitted if the column slenderness ratio, L/r, does not\nexceed ,\n4.71(cid:143)(cid:31)⁄ %\nWhere,\nL = laterally unbraced length of a member, mm.\nr = governing radius of gyration, mm.\nBNBC 2020 Part VI Chapter 10",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

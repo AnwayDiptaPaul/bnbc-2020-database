@@ -1,0 +1,243 @@
+{
+  "bbox": [
+    197.99963,
+    378.16052,
+    450.05368,
+    389.08052
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 19,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.38:at:pdf-0160-line-0019",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.38",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.38",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 160,
+  "raw_line_sha256": "61750390cd84a8051f5250500c531a150b5f84698a5948d4b40bfaa028c76ade",
+  "raw_page": "raw/part-06/page-0160.json",
+  "raw_page_sha256": "3d9c653314afe4ca2b3b68f9db9ab325279e3097b4a9a23006fcb6c65c4d4e8f",
+  "raw_text": "E 5(cid:30)\"(ℎ)) (6.2.38)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        161.99803,
+        282.04052,
+        486.10687,
+        292.60052
+      ],
+      "line": 12,
+      "text": "characteristics of resisting elements, may be used to determine the"
+    },
+    {
+      "bbox": [
+        161.99803,
+        297.04052,
+        486.1699,
+        307.60052
+      ],
+      "line": 13,
+      "text": "fundamental period T of the building in the direction under"
+    },
+    {
+      "bbox": [
+        161.99803,
+        312.04052,
+        486.10678,
+        322.60052
+      ],
+      "line": 14,
+      "text": "consideration. This period shall not exceed the approximate"
+    },
+    {
+      "bbox": [
+        161.99803,
+        327.04052,
+        480.24438,
+        337.60052
+      ],
+      "line": 15,
+      "text": "fundamental period determined by Eq. 6.2.38 by more than 40 percent."
+    },
+    {
+      "bbox": [
+        143.9973,
+        346.48048,
+        486.16675,
+        357.04052
+      ],
+      "line": 16,
+      "text": "(b) The building periodT (in sec) may be approximated by the following"
+    },
+    {
+      "bbox": [
+        161.99916,
+        359.44052,
+        200.54201,
+        370.00052
+      ],
+      "line": 17,
+      "text": "formula:"
+    },
+    {
+      "bbox": [
+        247.79982,
+        372.96452,
+        254.85499,
+        380.52452
+      ],
+      "line": 18,
+      "text": "\\"
+    },
+    {
+      "bbox": [
+        197.99963,
+        378.16052,
+        450.05368,
+        389.08052
+      ],
+      "line": 19,
+      "text": "E 5(cid:30)\"(ℎ)) (6.2.38)"
+    },
+    {
+      "bbox": [
+        161.99816,
+        417.04052,
+        194.27591,
+        427.60052
+      ],
+      "line": 20,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        179.99836,
+        437.20052,
+        486.07932,
+        447.76052
+      ],
+      "line": 21,
+      "text": "ℎ) 5 Height of building in metres from foundation or from top of"
+    },
+    {
+      "bbox": [
+        206.99996,
+        451.24042,
+        486.10857,
+        461.80052
+      ],
+      "line": 22,
+      "text": "rigid basement. This excludes the basement storeys, where"
+    },
+    {
+      "bbox": [
+        206.99998,
+        465.16042,
+        486.1693,
+        475.72042
+      ],
+      "line": 23,
+      "text": "basement walls are connected with the ground floor deck or"
+    },
+    {
+      "bbox": [
+        206.99998,
+        479.20042,
+        486.11117,
+        489.76042
+      ],
+      "line": 24,
+      "text": "fitted between the building columns. But it includes the"
+    },
+    {
+      "bbox": [
+        206.99998,
+        493.24038,
+        484.06521,
+        503.80042
+      ],
+      "line": 25,
+      "text": "basement storeys, when they are not so connected. (cid:30) \" and m"
+    },
+    {
+      "bbox": [
+        206.99691,
+        507.16042,
+        345.07802,
+        517.72042
+      ],
+      "line": 26,
+      "text": "are obtained from Table 6.2.20"
+    },
+    {
+      "bbox": [
+        143.99584,
+        527.20042,
+        486.10287,
+        537.76042
+      ],
+      "line": 27,
+      "text": "(c) For masonry or concrete shear wall structures, the approximate"
+    },
+    {
+      "bbox": [
+        161.99658,
+        541.24038,
+        437.29903,
+        551.80042
+      ],
+      "line": 28,
+      "text": "fundamental periodT, (in sec) may be determined as follows:"
+    },
+    {
+      "bbox": [
+        216.7195,
+        544.90301,
+        246.47887,
+        556.11756
+      ],
+      "line": 29,
+      "text": "0.0062"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0160-l0019-587c260f043f.png",
+    "pdf_page": 160,
+    "pixel_bbox": [
+      367,
+      1062,
+      1506,
+      1216
+    ],
+    "pixels": [
+      1139,
+      154
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "73e67c443e7bb643272460d433b89b21696b6d96b7c1246958677eff25f8ad2f",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    354.16052,
+    501.84,
+    405.08052
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.7.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

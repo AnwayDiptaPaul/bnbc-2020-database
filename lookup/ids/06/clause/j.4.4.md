@@ -1,0 +1,1 @@
+- [Design shear stress shall not exceed given by Eq. 6.J.34 unless shear](../../../records/c1/c1e917a55d9194b6f454979228945aa93011ad3c0a3eea2e29522538b8aa0ea7.json) · PDF 1248

@@ -1,0 +1,1 @@
+- [For struts located such that the width of the midsection of the strut is larger ](../../../records/2b/2b6e34a10d22328c17026ab240e695c01f32ecec25cd6f49cc4d56b39fb0bda8.json) · PDF 1222

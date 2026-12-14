@@ -1,0 +1,42 @@
+# bnbc-part-06
+
+- [Building frame system](../records/f0/f0206e1b3d64e6155e191e7ecb20eadcac9b0ee72469fc3148eabb02d404860f.json) · `bnbc:2020:p06:chapter:1:clause:1.3.2.2`
+- [Building Separation](../records/c8/c824f87fd9318d6ef598d9e13bb81e7e9f405c46ad37a9ff08a7ec40feda8328.json) · `bnbc:2020:p06:chapter:1:clause:1.5.7`
+- [Buildings and Structures](../records/60/6083bfbb8d5ea8bc8308971c1964d178d9ed06a66dba1a82ad6c52f9a722d95d.json) · `bnbc:2020:p06:chapter:1:clause:1.2.2`
+- [Calculation of Volume Fraction of Reinforcement](../records/36/36ca79411e7a323f25b4e4d80c4fa21e456c7312bd1e6b467a1047362d29a4bf.json) · `bnbc:2020:p06:appendix:U:clause:U.1`
+- [Choice of Method](../records/af/afc047c57f1184bad0a7c44b9094fd6532a9844e01adf4dc386f14b23351493a.json) · `bnbc:2020:p06:appendix:D:clause:D.2`
+- [Collector elements](../records/05/05f0e8f31b1a4bd77a0fec6616c6bf44deb02ffddd4db5e4afc19ea10afdc684.json) · `bnbc:2020:p06:chapter:1:clause:1.7.3.4`
+- [Columns](../records/20/2016593ca368fee2f1f50df2e6da859080b0c6a290a0fa2dfb18aad40f5a14a0.json) · `bnbc:2020:p06:appendix:J:clause:J.3`
+- [Combination of Structural Systems](../records/a7/a7c2e8cc6a1c3a8439b822e5e112c497b5d5f262a85ae0c973082a225b8047f5.json) · `bnbc:2020:p06:chapter:1:clause:1.3.3`
+- [Combined shear and torsion](../records/9f/9fe93eb469d76f2ea1fb6bfc997424e164705bf7a250d5b8ca87c310d8562f94.json) · `bnbc:2020:p06:appendix:J:clause:J.2.7.5`
+- [COMMON TYPES AND SIZES OF STEEL MESHES USED IN](../records/73/73a374d7eefb95177b8abcf5e402e2bc67c0eeaeb4519cf45631d8a8e17e0b16.json) · `bnbc:2020:p06:appendix:U:clause:U.2`
+- [Compression reinforcement in conjunction with additional tension](../records/8c/8caf2827d8286a87415dc2f96951aa54d772c058c6d33acd1374cb08162747ef.json) · `bnbc:2020:p06:appendix:J:clause:J.2.4.2`
+- [Concrete Breakout Strength of Anchor in Shear](../records/58/58d02c81e3560ce99358421918594046a165dfdbe021b65115816708be2c881d.json) · `bnbc:2020:p06:appendix:K:clause:K.6.2`
+- [Concrete Breakout Strength of Anchor in Tension](../records/f5/f5b0c56094b661213d4cb9d876866ad9581522675eda362cafca27bffd24ad0a.json) · `bnbc:2020:p06:appendix:K:clause:K.5.2`
+- [Concrete frames](../records/66/663cc1ae2863cf365bf1e445821aa9fc01f46e262344fb0d5c50fb282213b8fd.json) · `bnbc:2020:p06:chapter:1:clause:1.7.3.5`
+- [Concrete Pryout Strength of Anchor in Shear](../records/c0/c04dc9679c98aa4255669ac274865fce33716d246713520850da35492c752c23.json) · `bnbc:2020:p06:appendix:K:clause:K.6.3`
+- [Concrete Side-Face Blowout Strength of a Headed Anchor in Tension](../records/a8/a859a82bdb914021cbfbddc259cf465f687985d6476fdef3899d6304140bafe0.json) · `bnbc:2020:p06:appendix:K:clause:K.5.4`
+- [Cone Resistance q and Local Side Friction fc](../records/b9/b935600317774fa624f094c6e621e40e538810265b571013f79877bb122c4725.json) · `bnbc:2020:p06:appendix:D:clause:D.7.9`
+- [Connection Details](../records/bb/bbd5d20ee6d9c4156714e996b4e5dc92eede258e4db86f3be91da2dec5a1b8c1.json) · `bnbc:2020:p06:appendix:Q:clause:Q.5.3`
+- [Connection Details](../records/f2/f28b18b1e5470443cdcd379e5cc0d4b5acd25493f4c1aa465cb290069dbff85e.json) · `bnbc:2020:p06:appendix:R:clause:R.5.4`
+- [Connections](../records/5c/5ca8348018008d8bc3db9a05bbc7274607bb06b68c2c84c55accba4d8c7ffc11.json) · `bnbc:2020:p06:appendix:R:clause:R.5.6`
+- [Construction Observation](../records/7f/7f0968487a8ed5808eb0eb3faa94203692cae9ef5441d173fce6cfa22d210c73.json) · `bnbc:2020:p06:chapter:1:clause:1.9.5`
+- [Continuity](../records/f1/f14c83ab81a2fa474555bda58e4b6ada974f1332ce1e226825b5c45fbb4a2b98.json) · `bnbc:2020:p06:appendix:J:clause:J.7.2`
+- [Continuity Plates](../records/6b/6b2e4d35a5fd37d806e3eea0f960b29fb593156036a866d96a3eb12be20c5eca.json) · `bnbc:2020:p06:appendix:Q:clause:Q.5.4`
+- [Continuous Beams](../records/ca/cafe22cc451d28cc0fd9abb2d4b45d0a8d3d4a88f5b63ccc729b2532c1e1a4d6.json) · `bnbc:2020:p06:appendix:J:clause:J.2.5`
+- [Contractor Documents](../records/06/06a862aec9d6ca1fe953d99faaabb0f9ef3fcdb352635b00b799fdb8dc02c89b.json) · `bnbc:2020:p06:appendix:O:clause:O.3`
+- [Corrections of SPT Value for Overburden Pressure for all Types of](../records/c7/c798f5787d0b228435480a50fdeabc3fb54d06be9594164b54c037950d73f27d.json) · `bnbc:2020:p06:appendix:D:clause:D.5.2`
+- [Corrections of SPT Value for Water Table (Dilatancy) in case of Fine Sand](../records/d0/d06d417b12739d09b7c8beb70e195de0f4d84118d161dd2ff256a13130c595c0.json) · `bnbc:2020:p06:appendix:D:clause:D.5.3`
+- [Corrections/Standarization of SPT Value for Field Procedures for all Soil](../records/b8/b878d88e28b33636a6f43293d85fafcf50a1aefd687c0360980ad9d1ddf801ac.json) · `bnbc:2020:p06:appendix:D:clause:D.5.1`
+- [Correlation between SPT and CPT](../records/10/10b0e5e00e386df81c1183db376a82dcf5bf61c8edf57117f43948c4e8f2a541.json) · `bnbc:2020:p06:appendix:D:clause:D.7.14`
+- [Crack Control](../records/c8/c80d74006ba32c9e25630f02d0041bb069f54ce32a604f0f72c754b6c8a8348f.json) · `bnbc:2020:p06:appendix:J:clause:J.2.9`
+- [Critical section for shear shall be taken at a distance of 0.15 n for uniformly](../records/26/2663d11d94ac909feb84398ac7fad95ff9210a1c4e971387e0ab907bd2923769.json) · `bnbc:2020:p06:appendix:J:clause:J.8.4.5`
+- [Cross Hole Survey](../records/23/2341989047b118ad96a57fc006d2f8068983938d05eb22e7eb507eddf13598e3.json) · `bnbc:2020:p06:appendix:D:clause:D.8.2`
+- [Deep Beams](../records/87/877d5eaa6848dea46cee03d5ec58a7aa823184b8f7974828d552586df7e83104.json) · `bnbc:2020:p06:appendix:J:clause:J.8`
+- [Definitions](../records/d6/d68aaa5981d645ed8e749a1c20599585afbc9521cd284ca9cf71f9448dac2fbb.json) · `bnbc:2020:p06:appendix:K:clause:K.1`
+- [Definitions](../records/68/68d8c8b48c82eaf8a7706d1420d6d48a9785ee5eaf66f57461428e486e69ba5c.json) · `bnbc:2020:p06:appendix:Q:clause:Q.3`
+- [Definitions](../records/6f/6f9820a374a936445d94230e6e85097dd063c2edd095965c2b77d607c3a161fa.json) · `bnbc:2020:p06:appendix:R:clause:R.3`
+- [Definitions](../records/cc/cc744e27520b8ecc344a4bbe0dd0f75ce949ab29297043486066ecc52d5f6e36.json) · `bnbc:2020:p06:chapter:1:clause:1.1.2`
+- [Definitions and Notation](../records/cf/cfa51cdef5bf954940968c37eb271e8b818808bc18569809ddb748cd29ec88a9.json) · `bnbc:2020:p06:appendix:J:clause:J.3.1`
+- [Definitions: The definitions given in Chapter 6 shall apply to this section. In](../records/81/81c33eb6897084c2207ea22650e03d84e98514e55e61f811574e016cdf41e162.json) · `bnbc:2020:p06:appendix:J:clause:J.3.1.2`
+- [Deflection](../records/d3/d37da6279684fe38ba544bddf022e193af9d45ed654a07da69902075936caec1.json) · `bnbc:2020:p06:appendix:J:clause:J.2.10`

@@ -1,0 +1,1 @@
+- [Differentiate upper limit of Maximum Ground Coverage (MGC) and Floor Area Ratio ](../../../records/6e/6effea6eb1b6e0b3f2920befc644653b3aa82d7fb3ab0b2a900bf0b0b1ae6dbd.json) · PDF 87

@@ -1,0 +1,36 @@
+- [3.9.4.7 · Rotation and tilt of shallow foundation](../records/ae/aec280afcd6f672c9b3b9b37ed4218529be454e828306cabdcfb78a8dd2cd969.json) · PDF 265
+- [3.9.5 · Dynamic Ground Stability or Liquefaction Potential for Foundation Soils](../records/f1/f1491cf62232311bf5cca822892cfbabf7efd3e7dc522082ca22d70a8260985e.json) · PDF 266
+- [3.9.6 · Structural Design of Shallow Foundations](../records/d5/d59ee59f2b2e6025b86761b30d2046424cade6437b3458001aa13c6f062a5f54.json) · PDF 268
+- [3.9.6.1 · Loads and reactions](../records/c7/c7cda656941b6b3ff8d4eecd732931dc8fd6af624ff076f39332e27cd207d24a.json) · PDF 268
+- [3.9.6.2 · Isolated and multiple footing reactions](../records/ae/ae3a26124949c0d1d5c9cacd1e3ff2cc0c3aef29f8305a5481d82c8b14e67de3.json) · PDF 269
+- [3.9.6.3 · Raft foundation reactions](../records/57/57ff804b7da16e9a2abc4ea5bb0d921bc3e90b3d732ba0b5ae77936971d1efdb.json) · PDF 269
+- [3.9.6.4 · Critical section for moment](../records/37/377dfe0f23200e31505ac566b15087090f7f6faf7daacc1362ca24870591156f.json) · PDF 270
+- [3.9.6.5 · Critical section for shear](../records/2f/2f1e5177848e15d1228a52c46ae39b93e2fcf7c9d11d33a846f887a81f0134d3.json) · PDF 270
+- [3.9.6.6 · Critical section for footings on driven piles/bored piles/drilled piers](../records/72/72ca1492fef82a08c69f0909c1b3e38a159fe38ffc2399c85db80dfd2d19d1bf.json) · PDF 270
+- [3.9.6.7 · Transfer of Forces at the Base of Column.](../records/d8/d89525a8c29ddfbfd23151d778b731e909c02b91ae41dbae8c740289ace9a4f1.json) · PDF 271
+- [3.9.6.8 · Reinforcement](../records/02/02da4862763600e6e6242fd173f2725ef5267b4567e06d89b24eaba5e16ff158.json) · PDF 271
+- [3.9.6.9 · Development length and splicing](../records/38/38262ef6ee2efdf3df56bd09a29072c00e95cd13c750779329c3ecc286c93bb4.json) · PDF 272
+- [3.9.6.10 · Dowel size](../records/27/27a06df45f952be74e41cb1ab31072f4f7c595dc06db59b1ddfd7e0b19336ccb.json) · PDF 272
+- [3.10 · Geotechnical Design of Deep Foundations](../records/ae/aefa3b611942cd0ce5e45abd302918a0d02c4b6231c838b21a0eceb8dae54433.json) · PDF 272
+- [3.10.1 · Driven Precast Piles](../records/58/582990e4c48169bd4960ea209065fa34a1ec0eb8cbfeca359c00ce18c7f991c0.json) · PDF 272
+- [3.10.1.1 · Application](../records/1b/1b2b6452c9ddcdbf9c54447a6b531d165d0cc90bdeb76c50e3c04be254fc9884.json) · PDF 273
+- [3.10.1.2 · Materials](../records/61/61e9939b55fd1e0182810a083a59d37eadb2d63b92ceea140494171587f2f804.json) · PDF 273
+- [3.10.1.3 · Penetration](../records/13/137d76185ddd5da17e737c9e17d7c2003f904d1ed610ce01325d42ac9ee7da2a.json) · PDF 273
+- [3.10.1.4 · Estimated pile length](../records/fd/fd508f69413453b528573c256abcfa2a6d23d1e70eedf0b2a3d26d3db653db34.json) · PDF 273
+- [3.10.1.5 · Types of driven piles](../records/4e/4e96f7409dae4b8455d71305f4782a0b3777ea2e11fd8c9df8c121dc193126a1.json) · PDF 274
+- [3.10.1.6 · Batter piles](../records/e0/e0aabb17eb7c8faa9937efaa22a58c0bdfb1b9a3df20afc314f41cdd375c9e3a.json) · PDF 274
+- [3.10.1.7 · Selection of soil and rock properties](../records/8d/8d8a5220b1bd5e7c25acd3653aa013ff4138baba9e1dcb874995166187e22319.json) · PDF 274
+- [3.10.1.8 · Pile driving equipment](../records/ae/ae42c84b883c5d3eb74e895a291879f4b41bf7f9bfc45db10c56fc92abf0feec.json) · PDF 274
+- [3.10.1.9 · Design capacity of driven precast pile](../records/8b/8b67d72413a04b293b5f7d1344b53b091bdaf2ee56bf623d33058b477080b000.json) · PDF 275
+- [3.10.1.10 · Ultimate Geotechnical Capacity of Driven Precast Pile for Axial Load](../records/e0/e0be04723d30cb9091beac13e19edbe717ba81be040d743b7b76447687a5c079.json) · PDF 276
+- [3.10.1.11 · Static bearing capacity equations for driven precast pile capacity](../records/e6/e6d4bd6f6d51e972f66fb6c53fb71150cfa6ed731cf6686b0628df2bdd8a19b8.json) · PDF 276
+- [3.10.1.12 · Axial capacity of driven precast pile in cohesive soil using static bearing](../records/1b/1b5a60cd7b9d049c31d6872d9a0df6a0edbc5b2f08254168129eafefab31acaa.json) · PDF 278
+- [3.10.1.13 · Axial Capacity of driven precast pile in cohesive soil using SPT values](../records/52/5221c37656ab0a4197cc83051f977c465fafc562863a6c989653ca1dafcf7f1b.json) · PDF 280
+- [3.10.1.14 · Axial capacity of driven precast pile in cohesionless soil using static](../records/fb/fb1734d80ed7ed32cd98621db08006c51a7b62c8f59ff4d81ff18e12ee2b9ce8.json) · PDF 280
+- [3.10.1.15 · Critical depth for end bearing and skin friction](../records/3b/3b164a810ef5b37a1d7f4939022ddff086f2b0cd58d4ac4f8d26bc78a7e8fe1e.json) · PDF 281
+- [3.10.1.16 · Axial Capacity of Driven Precast Pile in Cohesionless Soil using SPT](../records/36/363988858c0f9f6d26d254b5bb13e688ac93281df788fe776abbfd28d4ce4d67.json) · PDF 281
+- [3.10.1.17 · Axial capacity of driven precast pile using pile load Test](../records/30/30d817298d825eb6814c14f1d22899085624758bc3577fd6d61d9ed8c2fd0d10.json) · PDF 282
+- [3.10.1.18 · Selection of factor of safety for driven precast pile](../records/94/944d0fa5e368585b52784fdd0e367d1f054ce2fc4b9e7cef0fb1fea36f370e75.json) · PDF 283
+- [3.10.1.19 · Group piles and group capacity of driven precast piles](../records/0a/0af9b7dc2ff02a0fe892b77c8985a3d70b77d4742ec1df1f859016b63fb961f9.json) · PDF 284
+- [3.10.1.20 · Pile caps](../records/bb/bb338443e2ee58918d096bcf7e6a325501e45a8477d913e0836654776f4b1c9a.json) · PDF 284
+- [3.10.1.21 · Lateral load capacity on driven precast piles](../records/ab/ab077a0aa933ce623a72663b4f57c205c90cc459be167dfd947fc872c43918c1.json) · PDF 285

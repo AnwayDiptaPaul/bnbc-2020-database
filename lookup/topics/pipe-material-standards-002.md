@@ -1,0 +1,42 @@
+# pipe-material-standards
+
+- [ASTM D2729](../records/01/016ba1ccd896d7574ca26ff6c69832087876f4846d198b3ca0d741dfb5e5258a.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:astm-d2729:pdf-0077-line-0032`
+- [ASTM D2737](../records/93/9368c280ff386cf81a11ca3b8b92259cf44c030869ede6f3c32b4ca4fd761086.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:astm-d2737:pdf-0078-line-0002`
+- [ASTM D2751](../records/34/342414524fe7aa0521ac53f54d6cb0e66f1e2d1b2c153a5bd28497c120403457.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:astm-d2751:pdf-0078-line-0003`
+- [ASTM D2846/D2846M](../records/a6/a6978830fc62033f636407f22afd490ee202593835e54f098295cc4005ef1a4e.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:astm-d2846-d2846m:pdf-0078-line-0005`
+- [ASTM D2949](../records/7e/7eef9d79a82894cae4b6b7150d2108d140d0c1be2a80e1124af38c6328eafcaa.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:astm-d2949:pdf-0078-line-0007`
+- [ASTM D3034](../records/4e/4e25aeca1622fa64d78321034be828fdde37791cdf1dd7db64c88025961663f7.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:astm-d3034:pdf-0078-line-0010`
+- [ASTM F405](../records/6b/6b8d4c363cd968cfe1f633269c9e1610d83da487ead47f892b6c89b3124d42bb.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:astm-f405:pdf-0078-line-0012`
+- [ASTM F409](../records/d1/d10ffc47d729719a0e44d1c01fdac97f701bfa1fcea8780a02ea5855b7bc3c06.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:astm-f409:pdf-0078-line-0014`
+- [ASTM F437](../records/5c/5ceba9dad51f1b149ada56068994f668345a4b1e26b05b8fe96543a9a06ca4fa.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:astm-f437:pdf-0078-line-0016`
+- [ASTM F438](../records/7a/7a3f444a580071a25bd8b743ae6f0863d02e25888407860ace1bd8c1c2b1927b.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:astm-f438:pdf-0078-line-0018`
+- [ASTM F441/F441M](../records/4f/4fa2e58d3c202ec6e6c86e6831784a56e3126171b9183c27dc2060a5d70be98f.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:astm-f441-f441m:pdf-0078-line-0022`
+- [ASTM F442/F442M](../records/82/82029a8ebe5c576dbcba929156663c29be46f765f709a1a857b34a783a4c1f06.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:astm-f442-f442m:pdf-0078-line-0024`
+- [ASTM F628](../records/bf/bf816727eee5864f9444d73b58b3ab76d046b4436b99876578a61442b741012d.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:astm-f628:pdf-0078-line-0026`
+- [ASTM F891](../records/7a/7a02a6205f64ce25b507d0250a5cd2714b4761e787e8afafac9b6d44159b1b20.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:astm-f891:pdf-0078-line-0029`
+- [AWWA C110](../records/db/db622cd7d109293f2d912287432b46cc19d7d901e5282f201a0e1d7d0b3424c3.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:awwa-c110:pdf-0079-line-0029`
+- [BDS 1111](../records/a8/a84e12ea94b8c542447e817fe3a74e7e729fa462addb3488a213a4222163dff7.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-1111:pdf-0071-line-0005`
+- [BDS 1356](../records/38/38c3f3a461a1cb24fb589064312f98834cafdd9ff565cc79566be3437360d4fc.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-1356:pdf-0071-line-0007`
+- [BDS 1357](../records/65/658a66866399c01ac34d239e9d27db905ec5d056d5798b8a861a667952b7e2fe.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-1357:pdf-0071-line-0008`
+- [BDS 1361](../records/31/31a157d659e59d7d03ee6e56d57d14ff7f5f4966b24160970eb912bd4dcb8fbe.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-1361:pdf-0071-line-0009`
+- [BDS 1562](../records/86/86df12ab61a2eac2e1e5790b6157364ebeec8e0784895ccab0f60c0fe1a8360f.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-1562:pdf-0071-line-0012`
+- [BDS 1593](../records/2b/2b1662298313a6b91dfd0cbd8b9253a67677c91b11e5b234f5a15c34e8956225.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-1593:pdf-0071-line-0014`
+- [BDS EN 1254‐2](../records/d8/d8bf10b98e762f3c242c2e6dde089317c9fd1a33b7c589ec697411cf96e95a9f.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-en-1254-2:pdf-0071-line-0019`
+- [BDS EN 14506](../records/c0/c029426a5fde7cca989e90682610609ccf146bdbc484a9223dc0c287bbf43efa.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-en-14506:pdf-0071-line-0024`
+- [BDS EN 1717](../records/c4/c4214a156743a6f9b23b011f258fed3fed8657ea01f1032d296bba3f0fdabe0b.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-en-1717:pdf-0071-line-0021`
+- [BDS ISO /TR 4191](../records/74/747fcd439177850f43c598e73331a9a7d5edca7a04afc6525fa134680bc9bdeb.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-tr-4191:pdf-0073-line-0017`
+- [BDS ISO 11413](../records/b9/b92ebb38f8f358acc2d1441ea15c7cb02c9146c011a4cda0922b3ae8bf823f67.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-11413:pdf-0074-line-0021`
+- [BDS ISO 1167-1](../records/a9/a9444036736cdd0331d8a796b69f392629493ba28672e064b279f1493e47e64d.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-1167-1:pdf-0072-line-0017`
+- [BDS ISO 1167-2](../records/1a/1abba4b62dc577503318e8819a183e28e48a41e8a1dc26366f041f045dc7369f.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-1167-2:pdf-0072-line-0020`
+- [BDS ISO 12176-2](../records/fc/fc0bedd94392969371bc8c7d564b7086f6be84956a9d8704f545f8efeb37d6fc.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-12176-2:pdf-0074-line-0026`
+- [BDS ISO 12176-3](../records/d2/d2633b17c3529ad9414f49e9c4abc2c55fc78464e7bed0bc256295e1320e89d3.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-12176-3:pdf-0074-line-0028`
+- [BDS ISO 12176-4](../records/73/73a6cd83de8e4fdb4470b4813ee179841f6979034be5a36f0653778b7deb4340.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-12176-4:pdf-0074-line-0030`
+- [BDS ISO 13479](../records/7e/7eab0edbf66fc42da85221e881474a99d421d9860275919ffcf056c1a05e0cd1.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-13479:pdf-0074-line-0032`
+- [BDS ISO 13761](../records/98/98bbfb10cbd178d2bf305e13106545e4a097beec7b27010225d00ce8cf0aed20.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-13761:pdf-0075-line-0002`
+- [BDS ISO 13951](../records/41/41de104d74aaacf4a8b5b617413b0b9f076005972d8e802e39399950e9d6790f.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-13951:pdf-0075-line-0005`
+- [BDS ISO 13953](../records/2c/2c68c84ccf8264a6d6a79a7d14cc3417102c27f03d75ee3f5a33da4ffb62fc11.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-13953:pdf-0075-line-0007`
+- [BDS ISO 13954](../records/d4/d40e16d459295ae56afd11c9547feb50aa3ab6dd026f7a0de3ca60963d91fd9a.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-13954:pdf-0075-line-0009`
+- [BDS ISO 13955](../records/d0/d0787298bf600167e346c812960656fb2c4d7e73804433b0d6d9a38f3c77f073.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-13955:pdf-0075-line-0012`
+- [BDS ISO 13957](../records/13/136b54ad690b051a38a90a59d72abd282483aabfcbdafdb56acfa630178cbcc3.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-13957:pdf-0075-line-0014`
+- [BDS ISO 14236](../records/b3/b3c5d3e927fada5caba07e18e5d1f6ba4dc18a5dd32d96e6bd5e0bd30b90d602.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-14236:pdf-0075-line-0016`
+- [BDS ISO 161-1](../records/45/4595268e2dade650ad29e1f916d5d7f1d055c9e533c5472f7c7049142e5d8738.json) · `bnbc:2020:p05:chapter:2:clause:2.15.2:standard:bds-iso-161-1:pdf-0072-line-0009`

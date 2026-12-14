@@ -1,0 +1,39 @@
+{
+  "label": "Table 6.7.4",
+  "pdf_page": 540,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/11/p0540.webp",
+  "columns": [
+    "shear-resisting component",
+    "r=M/(Vd)",
+    "Fv N/mm²",
+    "cap N/mm²"
+  ],
+  "rows": [
+    [
+      "masonry",
+      "<1",
+      "(4-r)*sqrt(fm_prime)/36",
+      "0.4-0.2*r"
+    ],
+    [
+      "masonry",
+      "≥1",
+      "0.083*sqrt(fm_prime)",
+      0.17
+    ],
+    [
+      "reinforcement",
+      "<1",
+      "(4-r)*sqrt(fm_prime)/24",
+      "0.6-0.2*r"
+    ],
+    [
+      "reinforcement",
+      "≥1",
+      "0.125*sqrt(fm_prime)",
+      0.37
+    ]
+  ],
+  "verification": "Read each radical, divisor, ratio inequality and cap from the image."
+}

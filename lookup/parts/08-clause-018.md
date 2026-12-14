@@ -1,0 +1,36 @@
+- [2.14.3 · Maintenance](../records/e5/e58abcccf16398e773c929f9ba2993cbcf65748716ca1d0ea6750ec21cd65039.json) · PDF 201
+- [3.1 · Purpose](../records/60/602d3e0fffa0f733e30f3d2e9170459a0211620d2ee9892c68608de214d0fffd.json) · PDF 202
+- [3.2 · Scope](../records/92/92f611e64eacb3320dd6d6453b5cecd9bea89845c7c8a3eff444e5c5865af5e5.json) · PDF 202
+- [3.3 · Terminology](../records/a1/a169be598ce6551b39f51ec6bc4492e13308ea58d4fb6b9d960806d05a41b8e1.json) · PDF 202
+- [3.4 · Building Acoustics: General Considerations and Provisions](../records/31/319cec8ab0a934da0771e37b09b0fb334b86310fbd4bfd4fef6e38d2b3b64ce5.json) · PDF 206
+- [3.4.1 · Classifications of Building Acoustics](../records/a5/a5e7f32dd8268b46968a4920b7142f39fff18af5e2a1115b6a99fd7bc2179b52.json) · PDF 206
+- [3.4.1.1 · Considering diversity of desired objectives and salient design features, buildin](../records/b8/b81fd389ff809a7a1d84b07ca122ccc85a28e57302e3b1247b4fde0a19d3c90c.json) · PDF 206
+- [3.4.1.2 · A building or a building complex is usually a group of spaces or rooms](../records/3c/3c850e17048dded673c821c39e7f72f1e1be352ba444533327c24afe90780745.json) · PDF 207
+- [3.4.1.3 · Spaces or rooms of a building or a building complex, if those even have](../records/40/4056b5f6cecee9c395c469a239d2c410de0d0905d557b12afcea1426b321a565.json) · PDF 208
+- [3.4.2 · Acoustical Planning and Design Targets](../records/1d/1dc5b67436e782fa5fedf842f3cf6a98febd2017cb63f5c8ccd47ce91c6483cb.json) · PDF 208
+- [3.4.2.1 · A space, involving either of the acoustical types stated in Sec 3.4.1, must](../records/f7/f76ef2db35ac1ab24174559cd1efdd240e00324024fb4e620e3b927fc97f37d1.json) · PDF 208
+- [3.4.2.2 · Necessary planning and design measures shall be taken for achieving these](../records/b1/b1b3e3c835885a2029a4389f57f1c0e7856be622919fb41f1c8965e78ad15721.json) · PDF 208
+- [3.4.2.2 · Basing on transmission path, noise can be classified as](../records/f9/f9b8963dccff2f6f729644edddc6db7f588d472e566d5451bc1e1277c4da1e41.json) · PDF 210
+- [3.4.3 · Factors Affecting Acoustical Planning and Design](../records/b0/b02bcac8b1163896ffa68de0f6a8bddaef4d5cfeca9214d0965dd46234dfc72a.json) · PDF 208
+- [3.4.3.1 · Among many, following are the most significant factors affecting acoustical](../records/81/81c44899651b69099047327be68fd887a8a3a7b2f9d0cc573867cfb9a0fb1f73.json) · PDF 208
+- [3.4.3.2 · For various types of building acoustics, as stated in Sec 3.4.1, the effects of](../records/a8/a89cf91810ad93684f3d76f4d1dfb5d6afe1cc023d969240de42304dea2013eb.json) · PDF 208
+- [3.4.4 · General Considerations and Provisions for Planning, Design, Assessment](../records/71/71a537d3a027606c94c37398f585e867885c323e93ffe08e89eac7f194ef10ff.json) · PDF 208
+- [3.4.4.1 · In Appendix F, a flow diagram summarises activities required for planning,](../records/8c/8c7ba7ffb149193693d9459d707dfdb08d73695a0d2cb963a23ab12d2020eda2.json) · PDF 208
+- [3.4.4.2 · Acoustical planning and design, including all parts and details, shall be](../records/5f/5f5a8d03931b7cb7a2e871e18e2ec840ead4184a060cffb07d79c7c61ae36f83.json) · PDF 208
+- [3.4.4.3 · During planning and design phase, the expected results for acoustical](../records/a0/a0886fd29e0e25492a26251a6919d7fda6daf39d7ba02119a172c49b72ae3294.json) · PDF 209
+- [3.4.4.4 · Acoustical planning and design targets and expected results shall be clearly](../records/81/8162b4a282837acccbfb74682874ed54866df1a3edeba2be6fe60d9e01e33f83.json) · PDF 209
+- [3.4.4.5 · Acoustical planning and design measures shall be compatible with](../records/ba/ba84168538fef85af555317923e78e41e2cb7cd698d051b7296f631003a5c252.json) · PDF 209
+- [3.4.4.6 · Acoustical planning and design measures shall be congenial to other design](../records/85/853de2ebc3094f3d4418795802e90f951eaca46f5bbb109177b3106947a33d62.json) · PDF 209
+- [3.4.4.7 · The proposal for acoustical design, materials, devices, supporting structures](../records/d6/d64ff46bf08690589a677c5b371d9387db643aa44097f8f2ed0003d058eec4b1.json) · PDF 209
+- [3.4.4.8 · Acoustical materials, devices and supporting structures shall be safe in case of](../records/0b/0b669f206bbc932735e1b36d2c7fc2976c943d8a8e743420f4e51fe894a3cbdb.json) · PDF 209
+- [3.4.4.9 · The acoustical design measures and materials shall be reasonably energy](../records/33/330ba757487d6c0518a6b0f705bdd007748ce8165fe9ab996e73afbe6d414b9f.json) · PDF 209
+- [3.4.4.10 · Acoustical materials shall be eco-friendly, recyclable and should require](../records/ef/ef079b7daa03fe82bb05a6317338a63a35cbc3f8b39bcf41065d852e672da602.json) · PDF 209
+- [3.4.4.11 · It is recommended to conduct peer supervisions and periodic assessments at](../records/59/59c86cad1887acd29ab2d21a7ba77202f847788622766fd4dfa4a707db651938.json) · PDF 209
+- [3.4.4.12 · Post-construction and post-occupancy assessments shall be conducted and](../records/4d/4d8434e60be96a43e66ad3fbb593d3bc97ca86f332cb79bbfba6db27d97de1f2.json) · PDF 209
+- [3.4.4.13 · Preceding provisions shall be applicable for modifications of a space to](../records/5b/5b064a94059ef18acb85cb09cd8bd81a85d33d538c7a0a7cf11a746c48a0bd90.json) · PDF 209
+- [3.4.4.14 · Form G, Checklist: Acoustical Planning, Design and Post-occupancy](../records/d0/d0444640c1cba50f3678970c82903ed36e4a63f98c0d590f63081f4ca7969e8d.json) · PDF 209
+- [3.5 · Planning and Design For Noise Control](../records/61/6134612d32b12d3290a54a3b696065fe089673898b646055d00ddb13c991beed.json) · PDF 210
+- [3.5.1 · Types of Noise](../records/6d/6d8cb79ed7c8e1453a7f34c21c31d90c4d5e15d6b5b88b46bcf80604b10e018d.json) · PDF 210
+- [3.5.1.1 · Depending on location of source, noise might be of two types:](../records/63/63ac6b3f579e7e10d4e60377641a0ac792041113e6372226be44fd7b34475aaf.json) · PDF 210
+- [3.5.1.1 · In order to achieve noise control effectively, measures should be taken in the](../records/8b/8b20b77c50bdb2b948f184042ad0b78a05ca58fa6c6ab1ec139396092f0fb677.json) · PDF 210
+- [3.5.2 · Design Sequence for Noise Control](../records/24/245b67def51ca0001bc73424cb418613cc4325e4894ba591f21257cdcd7f9653.json) · PDF 210

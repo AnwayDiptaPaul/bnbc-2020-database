@@ -1,0 +1,1478 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3605\n7.6.3 Design of Members Subjected to Combined Bending and Axial\nCompression\nStress due to combined bending and axial loads shall satisfy the requirements of\nSec 7.3.5. Columns and walls subjected to bending with or without axial loads\nshall meet all applicable requirements for flexural design.\nThe design of walls with an (h//t) ratio larger than 30 shall be based on forces\nand moments determined from analysis of structure. Such analysis shall take\ninto account influence of axial loads and variable moment of inertia on member\nstiffness and fixed end moments, effect of deflections on moments and forces,\nand the effects of duration of loads.\n7.6.4 Design of Members Subjected to Shear Force\nShearing stresses in flexural members and shear walls shall be computed by\nV\nf \nν bjd (6.7.26)\nWhen the computed shear stress exceeds the allowable value, web\nreinforcement shall be provided and designed to carry the total shear force.\nBoth vertical and horizontal shear stresses shall be considered. The area\nrequired for shear reinforcement placed perpendicular to the longitudinal\nreinforcement shall be computed by Eq. 6.7.27 below:\nsV\nA \nν F d (6.7.27)\ns\nSpacing of vertical shear reinforcement shall not exceed d/2, nor 600 mm.\nInclined shear reinforcement shall have a maximum spacing of 0.3750(1+\n$ ›u), but not greater than 600 mm, where is the acute angle between inclined\n(cid:5) α\nbar and the horizontal.\n7.6.5 Design of Members Subjected to Flexural Stress\n7.6.5.1 Rectangular elements\nRectangular flexural elements shall be designed in accordance with the\nfollowing equations or other methods based on the simplified assumptions.\n(a) Compressive stress in the masonry:\nM  2 \nf b  bd 2    jk    (6.7.28)\nBNBC 2020 Part VI Chapter 7",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.67011,
+        71.8923,
+        486.02435,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.67011,
+            71.8923,
+            486.02435,
+            83.8923
+          ],
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213605"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3605"
+    },
+    {
+      "bbox": [
+        126.11967,
+        108.59328,
+        486.10259,
+        119.15328
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.11967,
+            108.59328,
+            486.10259,
+            119.15328
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "7.6.3DesignofMembersSubjectedtoCombinedBendingandAxial"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 54,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "7.6.3 Design of Members Subjected to Combined Bending and Axial"
+    },
+    {
+      "bbox": [
+        162.12114,
+        123.59328,
+        220.08085,
+        134.15358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.12114,
+            123.59328,
+            220.08085,
+            134.15358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Compression"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Compression"
+    },
+    {
+      "bbox": [
+        126.00013,
+        144.47358,
+        485.96013,
+        155.03358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00013,
+            144.47358,
+            485.96013,
+            155.03358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Stressduetocombinedbendingandaxialloadsshallsatisfytherequirementsof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "Stress due to combined bending and axial loads shall satisfy the requirements of"
+    },
+    {
+      "bbox": [
+        125.99911,
+        159.47358,
+        486.0933,
+        170.03358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99911,
+            159.47358,
+            486.0933,
+            170.03358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Sec7.3.5.Columnsandwallssubjectedtobendingwithorwithoutaxialloads"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "Sec 7.3.5. Columns and walls subjected to bending with or without axial loads"
+    },
+    {
+      "bbox": [
+        125.99911,
+        174.47358,
+        382.9234,
+        185.03358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99911,
+            174.47358,
+            382.9234,
+            185.03358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "shallmeetallapplicablerequirementsforflexuraldesign."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 52,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "shall meet all applicable requirements for flexural design."
+    },
+    {
+      "bbox": [
+        125.99911,
+        192.99678,
+        486.10077,
+        206.03358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99911,
+            195.47358,
+            264.65641,
+            206.03358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Thedesignofwallswithan(h"
+        },
+        {
+          "bbox": [
+            264.72003,
+            192.99678,
+            268.12395,
+            199.95678
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "/"
+        },
+        {
+          "bbox": [
+            268.07964,
+            195.47358,
+            486.10077,
+            206.03358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "/t)ratiolargerthan30shallbebasedonforces"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 64,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "The design of walls with an (h//t) ratio larger than 30 shall be based on forces"
+    },
+    {
+      "bbox": [
+        125.99811,
+        210.47348,
+        486.11254,
+        221.03358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99811,
+            210.47348,
+            486.11254,
+            221.03358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "andmomentsdeterminedfromanalysisofstructure.Suchanalysisshalltake"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "and moments determined from analysis of structure. Such analysis shall take"
+    },
+    {
+      "bbox": [
+        125.99837,
+        225.47348,
+        486.1721,
+        236.03348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99837,
+            225.47348,
+            486.1721,
+            236.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "intoaccountinfluenceofaxialloadsandvariablemomentofinertiaonmember"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "into account influence of axial loads and variable moment of inertia on member"
+    },
+    {
+      "bbox": [
+        125.99837,
+        240.47348,
+        486.13014,
+        251.03348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99837,
+            240.47348,
+            486.13014,
+            251.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "stiffnessandfixedendmoments,effectofdeflectionsonmomentsandforces,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "stiffness and fixed end moments, effect of deflections on moments and forces,"
+    },
+    {
+      "bbox": [
+        125.99837,
+        255.47348,
+        283.08296,
+        266.03348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99837,
+            255.47348,
+            283.08296,
+            266.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "andtheeffectsofdurationofloads."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "and the effects of duration of loads."
+    },
+    {
+      "bbox": [
+        126.11814,
+        276.59348,
+        360.10513,
+        287.15348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.11814,
+            276.59348,
+            360.10513,
+            287.15348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "7.6.4DesignofMembersSubjectedtoShearForce"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "7.6.4 Design of Members Subjected to Shear Force"
+    },
+    {
+      "bbox": [
+        125.99837,
+        297.47348,
+        466.1138,
+        308.03348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99837,
+            297.47348,
+            466.1138,
+            308.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Shearingstressesinflexuralmembersandshearwallsshallbecomputedby"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "Shearing stresses in flexural members and shear walls shall be computed by"
+    },
+    {
+      "bbox": [
+        225.2395,
+        307.55474,
+        231.48975,
+        317.80374
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            225.2395,
+            307.55474,
+            231.48975,
+            317.80374
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 10.249,
+          "text": "V"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 10.249
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "V"
+    },
+    {
+      "bbox": [
+        201.72028,
+        314.03474,
+        217.53587,
+        324.28374
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            201.72028,
+            315.37552,
+            204.09016,
+            323.91652
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 8.541,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            211.91986,
+            314.03474,
+            217.53587,
+            324.28374
+          ],
+          "font": "HLMZKI+Symbol",
+          "size": 10.249,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "HLMZKI+Symbol",
+          "size": 10.249
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 8.541
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "f "
+    },
+    {
+      "bbox": [
+        204.84034,
+        319.79348,
+        450.05341,
+        332.44374
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            204.84034,
+            320.02747,
+            207.48953,
+            326.00547
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 5.978,
+          "text": "ν"
+        },
+        {
+          "bbox": [
+            221.8799,
+            322.19474,
+            234.95324,
+            332.44374
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 10.249,
+          "text": "bjd"
+        },
+        {
+          "bbox": [
+            413.75864,
+            319.79348,
+            450.05341,
+            330.35348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(6.7.26)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 5.978
+        },
+        {
+          "characters": 3,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 10.249
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "ν bjd (6.7.26)"
+    },
+    {
+      "bbox": [
+        125.99888,
+        352.43348,
+        486.12758,
+        362.99348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99888,
+            352.43348,
+            486.12758,
+            362.99348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Whenthecomputedshearstressexceedstheallowablevalue,web"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 54,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "When the computed shear stress exceeds the allowable value, web"
+    },
+    {
+      "bbox": [
+        125.99888,
+        366.35348,
+        486.12627,
+        376.91348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99888,
+            366.35348,
+            486.12627,
+            376.91348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "reinforcementshallbeprovidedanddesignedtocarrythetotalshearforce."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "reinforcement shall be provided and designed to carry the total shear force."
+    },
+    {
+      "bbox": [
+        125.99888,
+        380.39348,
+        486.11077,
+        390.95348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99888,
+            380.39348,
+            486.11077,
+            390.95348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Bothverticalandhorizontalshearstressesshallbeconsidered.Thearea"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "Both vertical and horizontal shear stresses shall be considered. The area"
+    },
+    {
+      "bbox": [
+        125.99888,
+        394.43348,
+        486.10271,
+        404.99348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99888,
+            394.43348,
+            486.10271,
+            404.99348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "requiredforshearreinforcementplacedperpendiculartothelongitudinal"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "required for shear reinforcement placed perpendicular to the longitudinal"
+    },
+    {
+      "bbox": [
+        125.99888,
+        408.35348,
+        366.50416,
+        418.91348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99888,
+            408.35348,
+            366.50416,
+            418.91348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "reinforcementshallbecomputedbyEq.6.7.27below:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 45,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "reinforcement shall be computed by Eq. 6.7.27 below:"
+    },
+    {
+      "bbox": [
+        226.79989,
+        424.67464,
+        237.02942,
+        434.92363
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            226.79989,
+            424.67464,
+            237.02942,
+            434.92363
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 10.249,
+          "text": "sV"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 10.249
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "sV"
+    },
+    {
+      "bbox": [
+        200.76046,
+        431.03464,
+        219.93566,
+        441.28364
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            200.76046,
+            431.03464,
+            207.0107,
+            441.28364
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 10.249,
+          "text": "A"
+        },
+        {
+          "bbox": [
+            214.31965,
+            431.03464,
+            219.93566,
+            441.28364
+          ],
+          "font": "HLMZKI+Symbol",
+          "size": 10.249,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "HLMZKI+Symbol",
+          "size": 10.249
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 10.249
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "A "
+    },
+    {
+      "bbox": [
+        207.12035,
+        436.79338,
+        450.05306,
+        449.20363
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            207.12035,
+            437.02737,
+            209.76954,
+            443.00537
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 5.978,
+          "text": "ν"
+        },
+        {
+          "bbox": [
+            225.24035,
+            438.95463,
+            240.31466,
+            449.20363
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 10.249,
+          "text": "Fd"
+        },
+        {
+          "bbox": [
+            413.75799,
+            436.79338,
+            450.05306,
+            447.35338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(6.7.27)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 5.978
+        },
+        {
+          "characters": 2,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 10.249
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "ν F d (6.7.27)"
+    },
+    {
+      "bbox": [
+        231.71953,
+        444.82737,
+        234.04055,
+        450.80537
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            231.71953,
+            444.82737,
+            234.04055,
+            450.80537
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 5.978,
+          "text": "s"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 5.978
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "s"
+    },
+    {
+      "bbox": [
+        125.99851,
+        467.75338,
+        486.12675,
+        478.31338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99851,
+            467.75338,
+            486.12675,
+            478.31338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Spacingofverticalshearreinforcementshallnotexceedd/2,nor600mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "Spacing of vertical shear reinforcement shall not exceed d/2, nor 600 mm."
+    },
+    {
+      "bbox": [
+        125.99851,
+        479.63338,
+        486.07782,
+        490.55338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99851,
+            479.63338,
+            486.07782,
+            490.55338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Inclinedshearreinforcementshallhaveamaximumspacingof0.3750(1+"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "Inclined shear reinforcement shall have a maximum spacing of 0.3750(1+"
+    },
+    {
+      "bbox": [
+        125.99851,
+        491.99338,
+        486.09414,
+        502.91338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99851,
+            491.99338,
+            486.09414,
+            502.91338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "$›u),butnotgreaterthan600mm,whereistheacuteanglebetweeninclined"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "$ ›u), but not greater than 600 mm, where is the acute angle between inclined"
+    },
+    {
+      "bbox": [
+        130.79837,
+        498.52042,
+        327.17,
+        509.08042
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            130.79837,
+            498.52042,
+            327.17,
+            509.08042
+          ],
+          "font": "URLMJW+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)α"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "URLMJW+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "(cid:5) α"
+    },
+    {
+      "bbox": [
+        125.99851,
+        504.59338,
+        228.11707,
+        515.15338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99851,
+            504.59338,
+            228.11707,
+            515.15338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "barandthehorizontal."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 20,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "bar and the horizontal."
+    },
+    {
+      "bbox": [
+        126.11828,
+        523.07338,
+        370.77402,
+        533.63338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.11828,
+            523.07338,
+            370.77402,
+            533.63338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "7.6.5DesignofMembersSubjectedtoFlexuralStress"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 45,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "7.6.5 Design of Members Subjected to Flexural Stress"
+    },
+    {
+      "bbox": [
+        125.99851,
+        541.31338,
+        266.61383,
+        551.87338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99851,
+            541.31338,
+            266.61383,
+            551.87338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "7.6.5.1Rectangularelements"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "7.6.5.1 Rectangular elements"
+    },
+    {
+      "bbox": [
+        125.99779,
+        559.55338,
+        486.10782,
+        570.11338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99779,
+            559.55338,
+            486.10782,
+            570.11338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Rectangularflexuralelementsshallbedesignedinaccordancewiththe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "Rectangular flexural elements shall be designed in accordance with the"
+    },
+    {
+      "bbox": [
+        125.99779,
+        571.91338,
+        462.72364,
+        582.47338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99779,
+            571.91338,
+            462.72364,
+            582.47338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "followingequationsorothermethodsbasedonthesimplifiedassumptions."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "following equations or other methods based on the simplified assumptions."
+    },
+    {
+      "bbox": [
+        149.99811,
+        590.15338,
+        333.14491,
+        600.71338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.99811,
+            590.15338,
+            333.14491,
+            600.71338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(a)Compressivestressinthemasonry:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 33,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "(a) Compressive stress in the masonry:"
+    },
+    {
+      "bbox": [
+        225.36111,
+        608.1045,
+        265.61393,
+        618.3845
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            225.36111,
+            608.1045,
+            233.80831,
+            618.2645
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 10.16,
+          "text": "M"
+        },
+        {
+          "bbox": [
+            242.64022,
+            608.2245,
+            246.53425,
+            618.3845
+          ],
+          "font": "HLMZKI+Symbol",
+          "size": 10.16,
+          "text": ""
+        },
+        {
+          "bbox": [
+            252.24094,
+            609.4335,
+            256.4664,
+            617.9005
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 8.467,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            261.7199,
+            608.2245,
+            265.61393,
+            618.3845
+          ],
+          "font": "HLMZKI+Symbol",
+          "size": 10.16,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "HLMZKI+Symbol",
+          "size": 10.16
+        },
+        {
+          "characters": 1,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 8.467
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 10.16
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "M  2 "
+    },
+    {
+      "bbox": [
+        201.72111,
+        614.5845,
+        450.05355,
+        634.7045
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            201.72111,
+            615.9135,
+            204.07047,
+            624.3805
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 8.467,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            204.60063,
+            620.42819,
+            207.558,
+            626.35419
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 5.926,
+          "text": "b"
+        },
+        {
+          "bbox": [
+            211.9207,
+            614.5845,
+            217.48794,
+            624.7445
+          ],
+          "font": "HLMZKI+Symbol",
+          "size": 10.16,
+          "text": ""
+        },
+        {
+          "bbox": [
+            221.88074,
+            622.6245,
+            232.02143,
+            632.7845
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 10.16,
+          "text": "bd"
+        },
+        {
+          "bbox": [
+            235.5607,
+            621.38819,
+            238.51807,
+            627.31419
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 5.926,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            242.64022,
+            614.7045,
+            246.53425,
+            634.7045
+          ],
+          "font": "HLMZKI+Symbol",
+          "size": 10.16,
+          "text": ""
+        },
+        {
+          "bbox": [
+            251.52032,
+            623.9535,
+            257.62188,
+            632.42051
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 8.467,
+          "text": "jk"
+        },
+        {
+          "bbox": [
+            261.7199,
+            614.7045,
+            265.61393,
+            634.7045
+          ],
+          "font": "HLMZKI+Symbol",
+          "size": 10.16,
+          "text": ""
+        },
+        {
+          "bbox": [
+            413.76047,
+            620.15338,
+            450.05355,
+            630.71338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(6.7.28)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 7,
+          "font": "HLMZKI+Symbol",
+          "size": 10.16
+        },
+        {
+          "characters": 2,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 5.926
+        },
+        {
+          "characters": 3,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 8.467
+        },
+        {
+          "characters": 2,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 10.16
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "f b  bd 2    jk    (6.7.28)"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter7"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 38,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 7"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 557,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3605   7.6.3 Design of Members Subjected to Combined Bending and Axial Compression  Stress due to combined bending and axial loads shall satisfy the requirements of Sec 7.3.5. Columns and walls subjected to bending with or without axial loads shall meet all applicable requirements for flexural design.  The design of walls with an (h//t) ratio larger than 30 shall be based on forces and moments determined from analysis of structure. Such analysis shall take into account influence of axial loads and variable moment of inertia on member stiffness and fixed end moments, effect of deflections on moments and forces, and the effects of duration of loads. 7.6.4 Design of Members Subjected to Shear  Force Shearing stresses in flexural members and shear walls shall be computed by bjdVνf (6.7.26)   When the computed shear stress exceeds the allowable value, web reinforcement shall be provided and designed to carry the total shear force. Both vertical and horizontal shear stresses shall be considered. The area required for shear reinforcement placed perpendicular to the longitudinal reinforcement shall be computed by Eq. 6.7.27 below: dFsVAsν (6.7.27)   Spacing of vertical shear reinforcement shall not exceed d/2, nor 600 mm. Inclined shear reinforcement shall have a maximum spacing of 0.3750(1+$(cid:5)›u), but not greater than 600 mm, where α is the acute angle between inclined bar and the horizontal. 7.6.5 Design of Members Subjected to Flexural Stress  7.6.5.1 Rectangular elements  Rectangular flexural elements shall be designed in accordance with the following equations or other methods based on the simplified assumptions. (a) Compressive stress in the masonry: jkf2bbdM2 (6.7.28)   BNBC 2020Part VIChapter 7",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3605\n7.6.3 Design of Members Subjected to Combined Bending and Axial\nCompression\nStress due to combined bending and axial loads shall satisfy the requirements of\nSec 7.3.5. Columns and walls subjected to bending with or without axial loads\nshall meet all applicable requirements for flexural design.\nThe design of walls with an (h//t) ratio larger than 30 shall be based on forces\nand moments determined from analysis of structure. Such analysis shall take\ninto account influence of axial loads and variable moment of inertia on member\nstiffness and fixed end moments, effect of deflections on moments and forces,\nand the effects of duration of loads.\n7.6.4 Design of Members Subjected to Shear Force\nShearing stresses in flexural members and shear walls shall be computed by\nV\nf \nν bjd (6.7.26)\nWhen the computed shear stress exceeds the allowable value, web\nreinforcement shall be provided and designed to carry the total shear force.\nBoth vertical and horizontal shear stresses shall be considered. The area\nrequired for shear reinforcement placed perpendicular to the longitudinal\nreinforcement shall be computed by Eq. 6.7.27 below:\nsV\nA \nν F d (6.7.27)\ns\nSpacing of vertical shear reinforcement shall not exceed d/2, nor 600 mm.\nInclined shear reinforcement shall have a maximum spacing of 0.3750(1+\n$ ›u), but not greater than 600 mm, where is the acute angle between inclined\n(cid:5) α\nbar and the horizontal.\n7.6.5 Design of Members Subjected to Flexural Stress\n7.6.5.1 Rectangular elements\nRectangular flexural elements shall be designed in accordance with the\nfollowing equations or other methods based on the simplified assumptions.\n(a) Compressive stress in the masonry:\nM  2 \nf b  bd 2    jk    (6.7.28)\nBNBC 2020 Part VI Chapter 7",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

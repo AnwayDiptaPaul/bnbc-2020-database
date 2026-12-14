@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    190.44069,
+    347.7417,
+    421.58485,
+    357.7017
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.F.4:at:pdf-0230-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.F.4",
+  "official_reference_id": "bnbc:2020:p03:figure:3.F.4",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 230,
+  "raw_line_sha256": "25b5f5f808962c1048db4e15d44c2e2c6563263c88231757f0b2dbf616fd05c3",
+  "raw_page": "raw/part-03/page-0230.json",
+  "raw_page_sha256": "0599bae3629cd04de516ddd14b49d4f5dc3ab9693923789d2932c4dbef420624",
+  "raw_text": "Figure 3.F.4 Minimum dimensions for secondary road",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0230-l0002-16626dfcec90.png",
+    "pdf_page": 230,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "f3ff855c66db973ad2ec65d9e0132eb87209f4f000402360158f98a37684de7c",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:F:clause:F.3"
+  ],
+  "text_offset": 0
+}

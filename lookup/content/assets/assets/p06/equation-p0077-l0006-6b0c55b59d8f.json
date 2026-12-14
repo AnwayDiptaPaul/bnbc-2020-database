@@ -1,0 +1,253 @@
+{
+  "bbox": [
+    458.03982,
+    156.8307,
+    486.14115,
+    167.3907
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 6,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.2:at:pdf-0077-line-0006",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.2",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.2",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 77,
+  "raw_line_sha256": "4119a59cdd30f9458e468218b23ba72ce35bc657e071ea69befe57f7b1a26fcd",
+  "raw_page": "raw/part-06/page-0077.json",
+  "raw_page_sha256": "53eefdef24067e4344443117cc632c9c0a031c6d71bf812ae5ab96a6bdccd92f",
+  "raw_text": "(6.2.2)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        98.1504,
+        486.14646,
+        108.7104
+      ],
+      "line": 2,
+      "text": "such as greenhouses, where special scaffolding is used as a work surface for"
+    },
+    {
+      "bbox": [
+        125.9999,
+        111.1104,
+        485.9864,
+        121.6707
+      ],
+      "line": 3,
+      "text": "workmen and materials during maintenance and repair operations, a lower roof load"
+    },
+    {
+      "bbox": [
+        125.9999,
+        124.1907,
+        485.98054,
+        134.7507
+      ],
+      "line": 4,
+      "text": "than specified in Eq. 6.2.2 shall not be used unless approved by the authority having"
+    },
+    {
+      "bbox": [
+        125.99391,
+        136.4967,
+        466.55561,
+        147.7107
+      ],
+      "line": 5,
+      "text": "jurisdiction. On such structures, the minimum roof live load shall be 0.60 kN/m2."
+    },
+    {
+      "bbox": [
+        458.03982,
+        156.8307,
+        486.14115,
+        167.3907
+      ],
+      "line": 6,
+      "text": "(6.2.2)"
+    },
+    {
+      "bbox": [
+        197.99784,
+        170.80062,
+        375.17297,
+        181.72062
+      ],
+      "line": 7,
+      "text": "67 56(cid:2)@1@(cid:15) (0.60≤67 ≤1.00)"
+    },
+    {
+      "bbox": [
+        125.99824,
+        176.8707,
+        156.71406,
+        187.4307
+      ],
+      "line": 8,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        311.15971,
+        199.10132,
+        467.16757,
+        206.06132
+      ],
+      "line": 9,
+      "text": "2 2"
+    },
+    {
+      "bbox": [
+        161.99836,
+        203.68052,
+        463.33455,
+        214.24062
+      ],
+      "line": 10,
+      "text": "6 75 reduced roof live load per m of horizontal projection in kN/m"
+    },
+    {
+      "bbox": [
+        161.99666,
+        221.68052,
+        445.46014,
+        232.24052
+      ],
+      "line": 11,
+      "text": "The reduction factors @1 and @(cid:15) shall be determined as follows:"
+    },
+    {
+      "bbox": [
+        268.6795,
+        235.10132,
+        272.52801,
+        242.06132
+      ],
+      "line": 12,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        161.99848,
+        239.68048,
+        268.68699,
+        250.24052
+      ],
+      "line": 13,
+      "text": "@1 5 1 for (cid:1) \"≤ 18.58 m"
+    },
+    {
+      "bbox": [
+        300.23973,
+        253.10132,
+        380.04824,
+        260.06132
+      ],
+      "line": 14,
+      "text": "2 2"
+    },
+    {
+      "bbox": [
+        173.39738,
+        257.68048,
+        376.20702,
+        268.24052
+      ],
+      "line": 15,
+      "text": "5 1.2 − 0.011(cid:1)\" for 18.58 m< (cid:1) \"< 55.74 m"
+    },
+    {
+      "bbox": [
+        272.51973,
+        271.10132,
+        276.36824,
+        278.06132
+      ],
+      "line": 16,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        173.39599,
+        275.68048,
+        272.52702,
+        286.24052
+      ],
+      "line": 17,
+      "text": "5 0.6 for (cid:1)\"≥ 55.74 m"
+    },
+    {
+      "bbox": [
+        269.87998,
+        289.10132,
+        273.72849,
+        296.06132
+      ],
+      "line": 18,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        161.99812,
+        293.68052,
+        460.65118,
+        304.24052
+      ],
+      "line": 19,
+      "text": "(cid:1) \"5 tributary area in m supported by any structural member and"
+    },
+    {
+      "bbox": [
+        161.99835,
+        311.68052,
+        234.43915,
+        322.24052
+      ],
+      "line": 20,
+      "text": "@(cid:15) 5 1 for & ≤ 4"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0077-l0006-6b0c55b59d8f.png",
+    "pdf_page": 77,
+    "pixel_bbox": [
+      367,
+      398,
+      1506,
+      551
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "0a975bdd07006564ac84d6f784a1ca3ba65233d1a9d9b60cd36984073518403f",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    132.8307,
+    501.84,
+    183.3907
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.3.14.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

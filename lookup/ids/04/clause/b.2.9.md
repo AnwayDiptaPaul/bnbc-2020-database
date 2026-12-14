@@ -1,0 +1,1 @@
+- [The total vent area per curtained area shall be sized to meet the design objecti](../../../records/1a/1a5e3f94929ef3e01d7b45005d83a0e443cb6ca5f3ab29cce432770ea0017c74.json) · PDF 96

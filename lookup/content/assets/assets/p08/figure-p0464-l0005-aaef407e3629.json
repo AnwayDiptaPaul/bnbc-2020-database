@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    214.4399,
+    605.1415,
+    397.40943,
+    615.1015
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 3,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 5,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p08:figure:8.J.1:at:pdf-0464-line-0005-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "8.J.1",
+  "official_reference_id": "bnbc:2020:p08:figure:8.J.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 8,
+  "pdf_page": 464,
+  "raw_line_sha256": "2a1fb877475279ff9ae5b411c7a428e8003f7ee4175e11e803a905eb8896e871",
+  "raw_page": "raw/part-08/page-0464.json",
+  "raw_page_sha256": "5dc87145c92f35562028cfaa959dbba270b88f180e5797813ab3563fa0572a4e",
+  "raw_text": "Figure 8.J.1 Speech Privacy Analysis Sheet",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p08/figure-p0464-l0005-aaef407e3629.png",
+    "pdf_page": 464,
+    "pixel_bbox": [
+      386,
+      447,
+      1457,
+      1846
+    ],
+    "pixels": [
+      1071,
+      1399
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "4c1e27205d6980463eb5b2bc48ab13febf3f0024f5b9ff8dd8ff9da12fea1d00",
+    "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p08",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "source_region_bbox": [
+    128.76,
+    149.16,
+    485.52,
+    615.1015
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p08:appendix:J:unit:J"
+  ],
+  "text_offset": 0
+}

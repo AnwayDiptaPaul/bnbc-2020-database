@@ -1,0 +1,42 @@
+# related-documents
+
+- [4.3.1.1 · iii. পথচারী পারাপারের পথ](../records/b3/b31e8789137c920428b2dc5d91c7bd66be9747134d174068e4a9a887d79ba7b0.json) · `dap:2022-2035:v1:pdf:0188:region:016:native-heading:097`
+- [4.3.1.1 · iii. সংগ্রাহক রাস্তা](../records/23/23fc94a5bb9fdfdfd9dc6258e6c214b728ad0029bdb68f84f784fdc5ad43ca7b.json) · `dap:2022-2035:v1:pdf:0188:region:016:native-heading:047`
+- [4.3.1.1 · iv. য�ৌথ অঞ্চল (Shared Zone)](../records/12/120d2ad007c34f482becb324efcda44149d551f029cfd43228e446e23ef0f5a5.json) · `dap:2022-2035:v1:pdf:0188:region:016:native-heading:100`
+- [4.3.1.1 · iv. স্থানীয় রাস্তা](../records/0a/0a444cdb71aaf5c1b6f30ebff110141b3926c4bace9ef4c3ed02089468383a54.json) · `dap:2022-2035:v1:pdf:0188:region:016:native-heading:050`
+- [4.3.1.1 · Space Syntax Analysis এর ফলাফল এবং](../records/5b/5b920aea1a84747bc82597db135d34b63ef160bf272d1199a5339ae0d346ec93.json) · `dap:2022-2035:v1:pdf:0188:region:016:native-heading:006`
+- [4.3.1.1 · ক রাস্তার শ্রেণিক্রম নির্ণয় পদ্ধতি](../records/e9/e96643ba0d155498c951dbc0f3c45c079f9f2059317f7d958cb9f84bebdc0ca9.json) · `dap:2022-2035:v1:pdf:0188:region:016:native-heading:009`
+- [4.3.1.1 · গ সংগ্রাহক রাস্তা শনাক্তকরণের এবং প্রশস্তকরণের শর্তাবলি](../records/44/444e81d67be29dfbb3d7253b1effeb0120c090ce0cba2a4703f4ba5415ac34e2.json) · `dap:2022-2035:v1:pdf:0188:region:016:native-heading:055`
+- [4.3.1.1 · চ পথচারী চলাচল সংক্রান্ত অবকাঠাম�োর নকশা নির্দেশনা](../records/49/49a07c69936bf3917047b37f8ba94c31e2271e86fa9e0690a516b788f3fb9f2e.json) · `dap:2022-2035:v1:pdf:0188:region:016:native-heading:081`
+- [4.3.1.1 · ছ নতুন সড়ক অবকাঠাম�ো নির্মাণে বিবেচ্য বিষয়সমূহ](../records/85/856543fd1295c0c895b05fae154ba893bd5f6c02e48701dfbce82cecdae88d4d.json) · `dap:2022-2035:v1:pdf:0188:region:016:native-heading:107`
+- [4.3.1.1 · নগরজীবন রেখা অনু যায়ী সড়কপথের বর্তমান অবস্থার পরিবর্তিত রূপ](../records/51/51ac7c86a6cd89d8c5cb5454a08ba58adc034285911ad39f05b2b8c35ee8bda8.json) · `dap:2022-2035:v1:pdf:0188:region:016:native-heading:077`
+- [4.3.1.1 · প্রস্তাব:](../records/9d/9d1889005b2b15a0dbec52beb8266eacdd607a18dcd8e2fd5fb29a0cf41cc63b.json) · `dap:2022-2035:v1:pdf:0188:region:016:native-heading:064`
+- [4.3.1.1 · বাস বে এর ক্ষেত্রে আন্তঃ/অভ্যন্তরীন আঞ্চলিক সড়কের নমুনা প্রস্থচ্ছেদ অনুযায়ী প্ল্যান](../records/40/404a773ec6c4c8be8cb6c4cfbac5bf4f9937629d2080a538ec8fd4507162db86.json) · `dap:2022-2035:v1:pdf:0188:region:016:native-heading:075`
+- [4.3.1.1 · রাস্তা নির্মাণের বিকল্প ক�ৌশল](../records/c8/c8eae6d9c95753a6fe20edbe33b5c02c5baab1ed2243c5cf2be9b7de4ad6c70a.json) · `dap:2022-2035:v1:pdf:0188:region:016:native-heading:117`
+- [4.3.1.1 · সিদ্ধান্ত:](../records/09/09bd1fe28dda5d06def22757968c58204201102d153d9884b987f938a7a76810.json) · `dap:2022-2035:v1:pdf:0188:region:016:native-heading:060`
+- [4.3.1.1 রাস্তার শ্রেণিক্রমভিত্তিক উন্নয়ন ও ব্যবস্থাপনা নির্দেশনা](../records/b6/b6ae3cbc8656362dd689fb2ffbdcb80af4d50d72f1461be306a7313055a6a66d.json) · `dap:2022-2035:v1:pdf:0188:region:016`
+- [4.3.1.2 অযান্ত্রিক যানবাহন চলাচলের নির্দেশনা](../records/19/1965802a1c6dff9ed7232f902f9b8e673d14d4e29819c926f5316f5247948fcb.json) · `dap:2022-2035:v1:pdf:0200:region:006`
+- [4.3.1.3 ট্রানজিটভিত্তিক উন্নয়ন (TOD)](../records/aa/aab5751f4ecfcb147d21c6f7bced8e83e61931fcdddf7e01c1586ffd3ca9d57a.json) · `dap:2022-2035:v1:pdf:0201`
+- [4.3.1.3 ট্রানজিটভিত্তিক উন্নয়ন (TOD)](../records/9c/9c791a902a5cb79743d3344a51b058dbfdddf1ad7ac79490f443e21349a5b91f.json) · `dap:2022-2035:v1:pdf:0201:region:002`
+- [4.3.1.4 হকার ব্যবস্থাপনা নির্দেশনা](../records/bf/bf4717994ba30b7df8cf3109a44e5cd20bb06aa3f6bdce1d8bf2defc3ca34f34.json) · `dap:2022-2035:v1:pdf:0203:region:024`
+- [4.3.1.6 আন্তঃশহর বাস ডিপ�ো](../records/71/7190f14bed656f11fc4513a1a01c3483e91428e94b11eb09624d2d0211fc2bac.json) · `dap:2022-2035:v1:pdf:0205`
+- [4.3.1.6 আন্তঃশহর বাস ডিপ�ো](../records/1c/1c4bd09121d7953a94c77bbd7cf8c33304ebd2dbbbdeac9754ff561675e670d4.json) · `dap:2022-2035:v1:pdf:0205:region:000`
+- [4.3.1.7 সমন্বিত ভূ গর্ভস্থ ইউটিলিটি ডাক্ট](../records/af/af990bace6ea7d04918a904a8ab86c8f4e84ccd8a2143d01500c56fe5d72de93.json) · `dap:2022-2035:v1:pdf:0206:region:005`
+- [4.3.2 ন�ৌপথ](../records/32/323163da3b5477e3d6616648bf6268f399001e448c38891a527257b65ad0df8d.json) · `dap:2022-2035:v1:pdf:0207`
+- [4.3.2 ন�ৌপথ](../records/07/07644aad62d7c832e9f415cbd341eb52df28ef4851e0c8880fcf21604d5f8e59.json) · `dap:2022-2035:v1:pdf:0207:region:002`
+- [4.3.2.1 ন�ৌপথকে সঠিকভাবে ব্যবহার উপয�োগী করার জন্য নীতিমালা](../records/ca/ca700126dd13fed770c905ee54b10fde4d63abf746084d1bfebc73e798e7c754.json) · `dap:2022-2035:v1:pdf:0207:region:008`
+- [4.3.2.2 ন�ৌপথের শ্রেণিক্রম](../records/d1/d18328747840cdd4388071936075d6c1c7d2beb29bb4679bb3dd2cf1fa5ef537.json) · `dap:2022-2035:v1:pdf:0208`
+- [4.3.2.2 ন�ৌপথের শ্রেণিক্রম](../records/d8/d835c9de94ffe451ae40b0bb36392f9fd7320bf6e10e0c518783aa0b144d2891.json) · `dap:2022-2035:v1:pdf:0208:region:002`
+- [4.3.3 রেলপথ](../records/3b/3b0c404423a8fa33fa694acb4ebec0bd23238efa7572aa9387b5c06579f97653.json) · `dap:2022-2035:v1:pdf:0208:region:013`
+- [4.3.4 সমন্বিত পরিবহন ব্যবস্থাপনা নীতিমালা](../records/05/05c0fe1061d8c43a43b1753b6eca916556cc3a2d0e8cf28555ea7edfba6c77f1.json) · `dap:2022-2035:v1:pdf:0209`
+- [4.3.4 সমন্বিত পরিবহন ব্যবস্থাপনা নীতিমালা](../records/39/3949b8b51b21a86216e052043f41a5b3d14d3fd1a5f4ef319cf1bce6991cdcf0.json) · `dap:2022-2035:v1:pdf:0209:region:011`
+- [4.3.4.1 বাস চলাচল পরিষেবা](../records/c0/c0bb74c1483702079f8d52ab5149a6df1af4134649079808e68ba4e1f2b04d0b.json) · `dap:2022-2035:v1:pdf:0209:region:013`
+- [4.3.4.2 পথচারী চলাচল](../records/f9/f908ddef21a6f7de3240316525a6a16bcc84feff54e668321cd68c0d59879530.json) · `dap:2022-2035:v1:pdf:0210`
+- [4.3.4.2 পথচারী চলাচল](../records/3c/3c45b16c7e8a0ca68620a60d89878cef5c293a4a148c2ab6583e038fd4080a5e.json) · `dap:2022-2035:v1:pdf:0210:region:004`
+- [4.3.4.3 অযান্ত্রিক যান চলাচল](../records/69/69fa97a4f7ff3391f571b71b5ed4c7d7f0156fe20c2528ed9d676d190a20ef37.json) · `dap:2022-2035:v1:pdf:0210:region:010`
+- [4.3.4.4 ট্রাফিক ব্যবস্থাপনা](../records/ea/eac1b7db7de6075553891f5960e28062045536d8d3c26745a12389c8b6c87987.json) · `dap:2022-2035:v1:pdf:0210:region:019`
+- [4.3.4.5 জলযান পরিষেবা](../records/5a/5a79f41fbb0ae3e425742c897772c20bb4e05a966775f743c001436f37fd0c01.json) · `dap:2022-2035:v1:pdf:0210:region:021`
+- [4.3.4.6 রেল পরিষেবা](../records/ba/ba2cd5c8bff1d3bf889f7e34ea216fb5fa22393e427ae6a31dd2e59be917a0ed.json) · `dap:2022-2035:v1:pdf:0210:region:030`
+- [4.3.4.7 মাল্টিম�োডাল নেটওয়ার্কিং সিস্টেম](../records/54/54ecb689e54c99a9b082ce670fff1497489815e33e0d114db8620216e70bd37e.json) · `dap:2022-2035:v1:pdf:0211`
+- [4.3.4.7 মাল্টিম�োডাল নেটওয়ার্কিং সিস্টেম](../records/dc/dc394fc755df88ffb0fd87630758aa441d9d7cda3dda62cdd8666c88fc226716.json) · `dap:2022-2035:v1:pdf:0211:region:001`
+- [4.4 নগর জীবনরেখা](../records/d5/d55e1c57a56ac91821ca6b58cda9b63ea22030bbb657ed6e100e38b61835be17.json) · `dap:2022-2035:v1:pdf:0213`

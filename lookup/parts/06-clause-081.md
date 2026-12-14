@@ -1,0 +1,36 @@
+- [11.5.3.2 · Duration of load](../records/fb/fb40b206a14f3bd0c83ba7accfd2afa40f4712e6bdc435570c6970ee60ca770a.json) · PDF 1029
+- [11.5.3.2.1 · The factor K is applicable to modulus of elasticity when used to design timber](../records/41/414200b0ba4c110c52db8a105acaa07b3ba10c76485ba69ce8370cd8cc345955.json) · PDF 1029
+- [11.5.3.2.2 · If there are several duration of loads (in addition to the continuous) to be](../records/42/42abcf719bc4b2e70b8876f3bc9b30313cbf18ffc37eb6a8bb2c525a6775f535.json) · PDF 1030
+- [11.5.3.2.3 · Modification factor K shall also be applied to allowable loads for mechanical](../records/ff/ff40afdc68a970b96cd7ceacf94635707787226f5c86883c28c7da4303ed2247.json) · PDF 1030
+- [11.6 · Design Considerations](../records/bc/bc2b4a91e6528965ee7107f619acb502cd47335cf30c2c477a28f22c29642f22.json) · PDF 1030
+- [11.6.1 · All structural members, assemblies or framework in a building, in combination](../records/53/537a60da63cc8a0b28a7146fbe4d4b5e6dc228345338c4bc7012c3437b1c34b3.json) · PDF 1030
+- [11.6.2 · Buildings shall be designed for all dead and imposed loads or forces assumed to](../records/ac/acff735e068b8add27bba0b4ec9c405c0e8f92b54beb1ef988dc11cdaebc13b0.json) · PDF 1030
+- [11.6.3 · connections shall be proportioned to provide a sound and stable structure with](../records/7d/7d7f5456bb2ca157d6fa507ce67875b3eeb731ea1ef2a32c3c92d4b8cec6665a.json) · PDF 1031
+- [11.6.4 · Net Section](../records/bf/bf3bb819734d59ce8a0c04f3bc21205bb53c9dbe29b7c4a38a2fd448e5466c0a.json) · PDF 1031
+- [11.6.4.1 · The net section is obtained by deducting from the gross sectional area of timber](../records/21/21bcfd4348266bc62a2b044c74d14b16d73f4a1d2b62bf8c711a3c980901d28c.json) · PDF 1031
+- [11.6.4.2 · The net section used in calculating load carrying capacity of a member shall be](../records/71/714a5bee52c6c401f9932feb7b80b558dc8cfd744b58cea91f5be904ed6dcfa5.json) · PDF 1031
+- [11.6.4.3 · Notches shall be in no case remove more than one quarter of the section.](../records/e6/e6a21d6a4c4dec5bae479551f2c35a9fd5ced09a7748d08b7acd874b691d195f.json) · PDF 1031
+- [11.6.4.4 · In the design of an intermediate or a long column, gross section shall be used](../records/62/621a4afa908d73bc7bcd46d43ae0f31bbedf028a7f9d0505639da09fbfa746ef.json) · PDF 1031
+- [11.6.5 · Loads](../records/68/6835b6e58dd98341c4a7436c5c980eecdb0ddb23a22bbfbd25ea794a5ad1f068.json) · PDF 1031
+- [11.6.5.1 · The loads shall conform to those given in Chapter 2 Part 6 of this Code.](../records/be/be5d5953044f402bdb2e14fb8001b32b5c63ba08fa1701e7ef231b05a89b8bd2.json) · PDF 1031
+- [11.6.5.2 · The worst combination and location of loads shall be considered for design. Wind](../records/52/52c6667951088783509609acf1ba841333e089ff9ac3d5cb7cf6845464326647.json) · PDF 1031
+- [11.6.6 · Flexural Members](../records/56/56481349d2e6b2b201e5e0d3adcc7304443f7f6de5f40d6f9f4a2f43dc34d67d.json) · PDF 1031
+- [11.6.6.1 · Such structural members shall be investigated for the following:](../records/7d/7d9ffdf2e2e5e3f1b19c3d2f4d9ed5978130fbbbcdbcdd41b50a76f4cad33a4b.json) · PDF 1031
+- [11.6.6.2 · Effective span](../records/5a/5ace87ae56a0c9f66203c7dcb9217b6186e3deb9429d3207a0112408719c1cfb.json) · PDF 1031
+- [11.6.6.3 · Usual formula for flexural strength shall apply in design:](../records/5a/5a47374fc185f94c31e99bdcb12c0c81be6fc5787ed44fe15ed55cda4e7c9694.json) · PDF 1032
+- [11.6.6.4 · Form factors for flexural members](../records/dc/dcf53d5c37222d905ebbbf4de85cb303db48a6562522a9abdfb0f37b675565a6.json) · PDF 1032
+- [11.6.6.5 · Width](../records/e4/e401fd1aee97f2c14e52bf71c2e6412789aab506bddc39f9a2deb2bee7b0a74e.json) · PDF 1032
+- [11.6.6.6 · Depth](../records/80/801833d567513664cb62a5ee7f21635fff3348ce5289d23fa80a93d41eafcd2d.json) · PDF 1032
+- [11.6.6.6.1 · Stiffening](../records/fb/fb87fa14bdcbf8a1c15b1745221e43f1788822329565d7bdc7790d5ff2e91673.json) · PDF 1033
+- [11.6.6.7 · Shear](../records/d6/d65cad1150925521521666843d218bca3c9cc723d7b466ad17f959d65ef406cb.json) · PDF 1033
+- [11.6.6.7.1 · The following formulae shall apply:](../records/c9/c95d8fe2f507a86dbfab1677e0b6951876a049794940efa882e1d65d81f8dfae.json) · PDF 1033
+- [11.6.6.7.2 · For concentrated loads:](../records/f1/f10f544cb3b50e4cb69f2b31ee0e662682866fc8209a59ba2d6f73ca25f932cc.json) · PDF 1033
+- [11.6.6.7.3 · In determinin](../records/97/97424fb076cdbe00eee741d6493189d6bdb4ac66e1f557992f7918efcedf0068.json) · PDF 1034
+- [11.6.6.7.4 · Unless the local stress is calculated and found to be within the permissible](../records/aa/aaf30743dfeda6260840fba6f6d770086051aac04308dec0c1ce1b5b3e83bebc.json) · PDF 1034
+- [11.6.6.8 · Bearing](../records/fe/fe790794531fac3061542e5528f0ccee6c4c679e074c71ab422c6216fb6c3c14.json) · PDF 1035
+- [11.6.6.8.1 · The ends of flexural members shall be supported in recesses which provide](../records/f3/f3fbbfe4792af176430eb637e6e8fad619be59d8b04938869db4e6874f11444f.json) · PDF 1035
+- [11.6.6.8.2 · Timber joists or floor planks shall not be supported on the top flange of steel](../records/11/1139d1347e5842abe0eb84e1bcf5ec7c9249b8245f77b9ee0eba318e2b8d18d2.json) · PDF 1035
+- [11.6.6.8.3 · Bearing stress](../records/1b/1b568695e97a87bd7d3dbd133c123b041854a4b9e98b2dab85b08b54986f83de.json) · PDF 1036
+- [11.6.6.9 · Deflection](../records/44/447d6a5786b7f0e12626cc189703d8c5f09522f2d084d442b74b74b5215e4a65.json) · PDF 1037
+- [11.6.6.9.1 · Usual formula for deflection shall apply (ignoring deflection due to shear](../records/ea/ea5d4753b720d76c96713f4559abb4dcc8536704b2604707d05ef673225ce79d.json) · PDF 1037
+- [11.6.6.9.2 · In order to allow the effect of long duration loading on E, for checking](../records/79/79c677aebf3fe5ad5ae24060acda6fef62c860d7c405882bbff26014e07e28e1.json) · PDF 1037

@@ -1,0 +1,75 @@
+{
+  "label": "Table 6.11.18",
+  "pdf_page": 1061,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/22/p1061.webp",
+  "columns": [
+    "property",
+    "bound",
+    "value",
+    "unit"
+  ],
+  "rows": [
+    [
+      "modulus of rupture",
+      "min",
+      50,
+      "N/mm²"
+    ],
+    [
+      "modulus of elasticity",
+      "min",
+      7500,
+      "N/mm²"
+    ],
+    [
+      "compressive strength parallel to grain",
+      "min",
+      35,
+      "N/mm²"
+    ],
+    [
+      "compressive strength perpendicular to grain",
+      "min",
+      50,
+      "N/mm²"
+    ],
+    [
+      "horizontal shear parallel to laminae",
+      "min",
+      6,
+      "N/mm²"
+    ],
+    [
+      "horizontal shear perpendicular to laminae",
+      "min",
+      8,
+      "N/mm²"
+    ],
+    [
+      "tensile strength parallel to grain",
+      "min",
+      55,
+      "N/mm²"
+    ],
+    [
+      "edge screw holding",
+      "min",
+      2300,
+      "N"
+    ],
+    [
+      "face screw holding",
+      "min",
+      2700,
+      "N"
+    ],
+    [
+      "thickness swelling from 2 h soak",
+      "max",
+      3,
+      "%"
+    ]
+  ],
+  "verification": "Checked the ten property limits, load directions, units and single upper bound."
+}

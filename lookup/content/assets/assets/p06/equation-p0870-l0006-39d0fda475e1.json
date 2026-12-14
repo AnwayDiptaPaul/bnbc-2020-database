@@ -1,0 +1,213 @@
+{
+  "bbox": [
+    444.36584,
+    161.5016,
+    486.0777,
+    171.4617
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 6,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.180:at:pdf-0870-line-0006",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.180",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.180",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 870,
+  "raw_line_sha256": "23897402670057c7f9c26f2d4ded5713f909a1b6f950e4780f9e119889911148",
+  "raw_page": "raw/part-06/page-0870.json",
+  "raw_page_sha256": "e8b9e0a755cad995fad5815888dc74d9bcba6a704fffa09c5872b9d459e7d07f",
+  "raw_text": "(6.10.180)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        100.7814,
+        478.8347,
+        110.7414
+      ],
+      "line": 2,
+      "text": "The nominal bearing strength, , is defined as follows for the various types of bearing:"
+    },
+    {
+      "bbox": [
+        248.99976,
+        112.1904,
+        260.37654,
+        122.7504
+      ],
+      "line": 3,
+      "text": "J(cid:11)"
+    },
+    {
+      "bbox": [
+        125.99691,
+        121.7814,
+        486.1009,
+        131.7417
+      ],
+      "line": 4,
+      "text": "For milled surfaces, pins in reamed, drilled, or bored holes, and ends of fitted bearing"
+    },
+    {
+      "bbox": [
+        125.99789,
+        136.7817,
+        165.84968,
+        146.7417
+      ],
+      "line": 5,
+      "text": "stiffeners:"
+    },
+    {
+      "bbox": [
+        444.36584,
+        161.5016,
+        486.0777,
+        171.4617
+      ],
+      "line": 6,
+      "text": "(6.10.180)"
+    },
+    {
+      "bbox": [
+        198.00083,
+        173.0739,
+        266.64805,
+        184.1139
+      ],
+      "line": 7,
+      "text": "J(cid:11) =1.8 %(cid:1)M(cid:2)"
+    },
+    {
+      "bbox": [
+        125.99577,
+        190.0616,
+        155.12184,
+        200.0216
+      ],
+      "line": 8,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        158.75911,
+        209.8616,
+        315.47139,
+        219.8216
+      ],
+      "line": 9,
+      "text": "= specified minimum yield stress, MPa"
+    },
+    {
+      "bbox": [
+        148.43905,
+        222.4106,
+        153.21544,
+        229.9706
+      ],
+      "line": 10,
+      "text": "%"
+    },
+    {
+      "bbox": [
+        160.67875,
+        231.3134,
+        281.39296,
+        242.0216
+      ],
+      "line": 11,
+      "text": "= projected bearing area, mm2"
+    },
+    {
+      "bbox": [
+        143.9985,
+        243.4706,
+        160.15864,
+        254.0306
+      ],
+      "line": 12,
+      "text": "(cid:1)M(cid:2)"
+    },
+    {
+      "bbox": [
+        125.99478,
+        259.0616,
+        262.5758,
+        269.0216
+      ],
+      "line": 13,
+      "text": "For expansion rollers and rockers:"
+    },
+    {
+      "bbox": [
+        125.99596,
+        282.4616,
+        183.6521,
+        292.4216
+      ],
+      "line": 14,
+      "text": "If d ≤ 635 mm"
+    },
+    {
+      "bbox": [
+        444.36391,
+        308.1416,
+        486.07715,
+        318.1016
+      ],
+      "line": 15,
+      "text": "(6.10.181)"
+    },
+    {
+      "bbox": [
+        197.99989,
+        319.7138,
+        312.7059,
+        330.8738
+      ],
+      "line": 16,
+      "text": "J(cid:11) =1.2Ã % −90Ä\\(cid:17)/20"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0870-l0006-39d0fda475e1.png",
+    "pdf_page": 870,
+    "pixel_bbox": [
+      367,
+      412,
+      1506,
+      563
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "c456f7fdeb6f59b30758b50ed12ff997441be919f1ccddb7a5c59f6a5e75adbd",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    137.5016,
+    501.84,
+    187.4617
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.10.7"
+  ],
+  "transcription_status": "not_transcribed"
+}

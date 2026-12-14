@@ -1,0 +1,153 @@
+{
+  "bbox": [
+    454.32269,
+    624.2215,
+    486.07391,
+    634.1815
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 44,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.13.6:at:pdf-1106-line-0044",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.13.6",
+  "official_reference_id": "bnbc:2020:p06:equation:6.13.6",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 1106,
+  "raw_line_sha256": "d86a968fb2a01b2a626757e43a55d0f57d6cd0e7cc503cc887ccc9bd0d13eff1",
+  "raw_page": "raw/part-06/page-1106.json",
+  "raw_page_sha256": "4009de0e1545aeffeee853f3f384ca84e832c11f20167d5db7f3dfc902032f5e",
+  "raw_text": "(6.13.6)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        198.00125,
+        525.8215,
+        386.84204,
+        535.7815
+      ],
+      "line": 37,
+      "text": "= laterally unbraced length of the member, mm"
+    },
+    {
+      "bbox": [
+        180.00056,
+        539.42708,
+        185.60781,
+        549.98708
+      ],
+      "line": 38,
+      "text": "l"
+    },
+    {
+      "bbox": [
+        198.2395,
+        549.5533,
+        460.67422,
+        560.2615
+      ],
+      "line": 39,
+      "text": "= weight of concrete per unit volume kg/m3"
+    },
+    {
+      "bbox": [
+        180.00052,
+        563.90698,
+        434.59907,
+        574.46698
+      ],
+      "line": 40,
+      "text": "g(cid:22) 1500≤g(cid:22) ≤2500"
+    },
+    {
+      "bbox": [
+        161.9918,
+        573.9415,
+        191.11895,
+        583.9015
+      ],
+      "line": 41,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        223.31964,
+        597.1933,
+        421.79382,
+        607.9015
+      ],
+      "line": 42,
+      "text": "= effective stiffness of composite section, N-mm2"
+    },
+    {
+      "bbox": [
+        198.00025,
+        611.54698,
+        221.12762,
+        622.10698
+      ],
+      "line": 43,
+      "text": "(cid:1)jX(cid:12)(cid:12)"
+    },
+    {
+      "bbox": [
+        454.32269,
+        624.2215,
+        486.07391,
+        634.1815
+      ],
+      "line": 44,
+      "text": "(6.13.6)"
+    },
+    {
+      "bbox": [
+        197.99984,
+        638.09002,
+        349.77213,
+        649.13002
+      ],
+      "line": 45,
+      "text": "(cid:1)jX(cid:12)(cid:12) = (cid:1)(cid:23)j(cid:23)+0.5(cid:1)(cid:23)j(cid:23)(cid:2) +(cid:29)(cid:27)(cid:1)(cid:22)j(cid:22)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p1106-l0044-a84177886600.png",
+    "pdf_page": 1106,
+    "pixel_bbox": [
+      367,
+      1800,
+      1506,
+      1951
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "d78dd08cc6f368b7c7e89df7545e56acb8db0a19e61ef59d30ca6292ea3ae2fb",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    600.2215,
+    501.84,
+    650.1815
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:13:clause:13.2.1.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

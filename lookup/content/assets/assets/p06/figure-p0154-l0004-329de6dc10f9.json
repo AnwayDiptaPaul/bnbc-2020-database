@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    169.79975,
+    376.49732,
+    442.65347,
+    386.45732
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 4,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.2.28:at:pdf-0154-line-0004-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.28",
+  "official_reference_id": "bnbc:2020:p06:figure:6.2.28",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 154,
+  "raw_line_sha256": "c2ae40be2f913194c60621352d4a3dc4b8e783b523d7fa3ec2bf4d04fb6bf535",
+  "raw_page": "raw/part-06/page-0154.json",
+  "raw_page_sha256": "28822240f7cb9c78fb9a515cee791db846fa3b18650588ef29fb574d8857fcde",
+  "raw_text": "Figure 6.2.28 Different types of vertical irregularities of buildings",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0154-l0004-329de6dc10f9.png",
+    "pdf_page": 154,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "285a513e1fae9eb737f80332128b0d7de83ebe409a26719a20c3b0bdff68a8b4",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.5.4"
+  ],
+  "text_offset": 0
+}

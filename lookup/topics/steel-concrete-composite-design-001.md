@@ -1,0 +1,33 @@
+# steel-concrete-composite-design
+
+- [Age-adjusted effective modulus of concrete for composite shrinkage](../records/22/220b7118631acee4a08b857397aa91954f3dc3285364caa4b19f07ba28e9e053.json) · `bnbc:2020:p06:equation:6.13.20:at:pdf-1113-line-0014`
+- [Composite beam channel shear connector strength](../records/8a/8a9ba3cc179d590fb927dd1efea21d152e39949ba561acf48be0d77dbd4e8648.json) · `bnbc:2020:p06:equation:6.13.25:at:pdf-1118-line-0036`
+- [Composite beam effective inertia for partial shear connection and slip](../records/74/74c7a3f81e7bc10b4f82f9e412d3e489fd1948c7725441a16a0b92c32722ba69.json) · `bnbc:2020:p06:equation:6.13.18:at:pdf-1112-line-0005`
+- [Composite beam negative moment shear transfer connector strength](../records/96/963ffdfb4677786ea91d0998ea784fcbc31219f0083afc8ab221bd1c9dfb6a06.json) · `bnbc:2020:p06:equation:6.13.23b:at:pdf-1117-line-0018`
+- [Composite beam negative moment shear transfer reinforcement yielding](../records/62/6294856cb20c1cae6bfd32e265bfa73c6c0c500070407c6afb0b0a15000ea02b.json) · `bnbc:2020:p06:equation:6.13.23a:at:pdf-1117-line-0009`
+- [Composite beam positive moment shear transfer concrete crushing](../records/42/4299fb07f2dad3753b5222f43b03b4b5c82b16df2dac7cc7f5af26cfaeaeb14b.json) · `bnbc:2020:p06:equation:6.13.22a:at:pdf-1116-line-0022`
+- [Composite beam positive moment shear transfer connector strength](../records/cf/cfa781bb4c4b93defb615832f004bda2862b7482c9c3dd22ee06d874c3a15f85.json) · `bnbc:2020:p06:equation:6.13.22c:at:pdf-1116-line-0030`
+- [Composite beam positive moment shear transfer steel tensile yielding](../records/1c/1c3f5a19c6ebea586043b80e28b8ee8905b1b262d0a4074b4496066e327795f4.json) · `bnbc:2020:p06:equation:6.13.22b:at:pdf-1116-line-0026`
+- [Composite beam stud shear connector strength and deck group factors](../records/6a/6ac0b5ca53d3a37e41f9d1c2e4b8c4062020e91ad810ef2faae1fc1dbcceb69e.json) · `bnbc:2020:p06:equation:6.13.24:at:pdf-1117-line-0024`
+- [Composite column elastic buckling load](../records/27/27a4a7ef1dbd5e9564a1fe8d2c17e997482fd56c78fe091c1e8111a9c6dbc352.json) · `bnbc:2020:p06:equation:6.13.5:at:pdf-1106-line-0006`
+- [Composite column flexural buckling when elastic load is at least 0.44 times squash load](../records/00/005e9270db871811d26d4ae97f532d3cece5279968a70302f2d5cb8c2c0371bf.json) · `bnbc:2020:p06:equation:6.13.2:at:pdf-1105-line-0031`
+- [Composite column flexural buckling when elastic load is below 0.44 times squash load](../records/44/44824ae1bef1cb6ab9d1c92d232a74a745825bcbe2d0632711e6c7e2687313ca.json) · `bnbc:2020:p06:equation:6.13.3:at:pdf-1105-line-0037`
+- [Composite effective inertia using age-adjusted modular ratio](../records/34/346f234bbaa70eaf13f697c0873582f869960f85b2108f64bd274694cb2c89fb.json) · `bnbc:2020:p06:equation:6.13.21:at:pdf-1113-line-0026`
+- [Composite special moment frame beam maximum plastic neutral axis depth](../records/0e/0e1ddc40e0a20af4181a596b197febd474b693e5ae5cb1658e22761f08663019.json) · `bnbc:2020:p06:equation:6.13.26:at:pdf-1125-line-0029`
+- [Composite steel plate shear wall nominal shear strength and unstiffened plate branch](../records/32/32f6486a8e7bd2dbb0c9dfc12aa4119c8c3d7ba524b00a8d4e4189a3d273bbf5.json) · `bnbc:2020:p06:equation:6.13.28:at:pdf-1132-line-0011`
+- [Concrete direct bearing load transfer in encased or filled composite columns](../records/f4/f4ff46f5be32ffc7042eef4bf8b87017a659651af3273d54ed23df2f3b9285fb.json) · `bnbc:2020:p06:equation:6.13.17:at:pdf-1111-line-0005`
+- [Concrete-filled HSS column effective flexural stiffness](../records/20/203d25723c285d7512003cc3ca18c6576d7d62718dd0ebddfe8718159e1bff6a.json) · `bnbc:2020:p06:equation:6.13.14:at:pdf-1110-line-0011`
+- [Concrete-filled HSS column squash load](../records/d1/d1fcbf03f86de4a4d57e535560a102631e37fea6754e0e94a8b1b3b5d2c5b584.json) · `bnbc:2020:p06:equation:6.13.13:at:pdf-1110-line-0006`
+- [Concrete-filled HSS column tensile yield strength](../records/23/2379752e03126ce279ce9e56c0294fdaff61727f3145e139488cf88b736041ae.json) · `bnbc:2020:p06:equation:6.13.16:at:pdf-1110-line-0021`
+- [Concrete-filled HSS concrete stiffness coefficient](../records/82/8228550515f31724229a98c7abcb46ac33b2a408e2aada665cdd2b5958152b7f.json) · `bnbc:2020:p06:equation:6.13.15:at:pdf-1110-line-0013`
+- [Encased column concrete stiffness coefficient](../records/2d/2dfbdb6c947b0b5a7cbf0bbb04cc9aa0de34cc3ae569b7349851072eddb30547.json) · `bnbc:2020:p06:equation:6.13.7:at:pdf-1107-line-0003`
+- [Encased column nominal axial compressive strength without length effects](../records/da/da50ff8ce7b511051a6ff9b2063be45792345c47cabdf471796b1768ede3d33f.json) · `bnbc:2020:p06:equation:6.13.4:at:pdf-1106-line-0003`
+- [Encased composite column concrete direct bearing strength](../records/a0/a059fe52d4d17fad868eaccc454ddf4044f9986301bb33accb6033bcbed866f4.json) · `bnbc:2020:p06:equation:6.13.11:at:pdf-1108-line-0006`
+- [Encased composite column effective flexural stiffness](../records/a8/a841778866002a3a86577d6eea82e9a48bbd22873448608031a087abaec2e292.json) · `bnbc:2020:p06:equation:6.13.6:at:pdf-1106-line-0044`
+- [Encased composite column minimum longitudinal reinforcement ratio](../records/16/16b6c56161f5e90198496e22575f2764815d6eb3e6ff5a7ddca175cd3bb0a913.json) · `bnbc:2020:p06:equation:6.13.1:at:pdf-1105-line-0014`
+- [Encased composite column shear transfer when force enters concrete](../records/17/1744fba64d1eb9f315b9e59f3eb3f9ea4c067f82e51e11daefc17a05225b3393.json) · `bnbc:2020:p06:equation:6.13.10:at:pdf-1107-line-0039`
+- [Encased composite column shear transfer when force enters steel](../records/73/73c9aa0639a02e8eb51177a2bde44f6d787f686a60bac2b927736ed11f9f630e.json) · `bnbc:2020:p06:equation:6.13.9:at:pdf-1107-line-0025`
+- [Encased composite column tensile yield strength](../records/84/84726b6d137ab423d2be20f37c1faf28f0a987a310ab8e2c245c46a39e309000.json) · `bnbc:2020:p06:equation:6.13.8:at:pdf-1107-line-0010`
+- [Nominal shear strength](../records/58/5860437e6529233cbecc0c6082198a98950580efcc1d0b50e313365fa92a01ef.json) · `bnbc:2020:p06:chapter:13:clause:13.5.6.2.1`
+- [Simply supported composite beam deflection from concrete shrinkage](../records/d8/d81e3b27cf0af30b7fb4dedc06b0e8dd9b78dff922f1ee11c63a5561ab7e5e5c.json) · `bnbc:2020:p06:equation:6.13.19:at:pdf-1112-line-0025`
+- [Stud shear connector embedded in solid concrete of composite column](../records/25/25c672b2660e42f3535314f7371d26d3dc8730cfc49e4c6a6dcbbc6b74319eeb.json) · `bnbc:2020:p06:equation:6.13.12:at:pdf-1109-line-0016`

@@ -1,0 +1,1 @@
+- [STC, Aural Field and Proportion of Space](../../../records/e6/e615950d88447d10819298617ac7073c7b1f8c6e6a4c96576390131e5b1718b9.json) · PDF 454

@@ -1,0 +1,42 @@
+# foundations
+
+- [Additional requirements for design of combined footings and mats are](../records/0b/0b3a22b433a7116f0af4eb57606af22b380d7150f4af877bca159d025a819c46.json) · `bnbc:2020:p06:chapter:6:clause:6.8.1.2`
+- [Application](../records/1b/1b2b6452c9ddcdbf9c54447a6b531d165d0cc90bdeb76c50e3c04be254fc9884.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.1`
+- [Application of drilled shaft](../records/97/97c0b5e327b8fb8f3a60d689b5fe40f9f98e815b00847e42e9ca4f13c247625d.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.1`
+- [At footings, it shall be permitted to lap splice 43 mm diameter and](../records/7d/7d8d5a7728712015d08075cd710b1a14d7319f69fc48a5d0b17a7aee5a72a7bb.json) · `bnbc:2020:p06:chapter:6:clause:6.8.8.2.3`
+- [Atmospheric corrosion of steel piles](../records/c9/c91fd37ce74492fa97ff5a2a25a33656fc9fdaa2fa2ebdc2cfb64eb4bc00fa46.json) · `bnbc:2020:p06:chapter:3:clause:3.6.2:atmospheric`
+- [Axial capacity of bored pile using pile load test](../records/26/2626d9bb2e1814dc47a269054700859e091557689350fc35ed29eeab2ce4ce48.json) · `bnbc:2020:p06:chapter:3:clause:3.10.4.8`
+- [Axial capacity of bored piles in cohesionless soil using SPT values](../records/82/82c2d2d755b92c0d688ca9c098df68cf31bf1db8491d633b9660b3fb88384f3a.json) · `bnbc:2020:p06:chapter:3:clause:3.10.4.7`
+- [Axial capacity of bored piles in cohesionless soil using static bearing](../records/c5/c505b34291c32c9d59f1bb1726c776f649a7dbce163a55bfa0ad34cfad49a24b.json) · `bnbc:2020:p06:chapter:3:clause:3.10.4.6`
+- [Axial capacity of bored piles in cohesive soil using SPT values](../records/0e/0ec80d790af4cf35203b657ca9c75d456bc301cbcc05c6d65f3487dc9a044f50.json) · `bnbc:2020:p06:chapter:3:clause:3.10.4.5`
+- [Axial capacity of bored piles in cohesive soil using static bearing capacity](../records/05/05091c032d35627f70ec5d700f1a79af5ac64f9b7f72573fc557a7320a747b8b.json) · `bnbc:2020:p06:chapter:3:clause:3.10.4.4`
+- [Axial Capacity of Driven Precast Pile in Cohesionless Soil using SPT](../records/36/363988858c0f9f6d26d254b5bb13e688ac93281df788fe776abbfd28d4ce4d67.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.16`
+- [Axial capacity of driven precast pile in cohesionless soil using static](../records/fb/fb1734d80ed7ed32cd98621db08006c51a7b62c8f59ff4d81ff18e12ee2b9ce8.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.14`
+- [Axial Capacity of driven precast pile in cohesive soil using SPT values](../records/52/5221c37656ab0a4197cc83051f977c465fafc562863a6c989653ca1dafcf7f1b.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.13`
+- [Axial capacity of driven precast pile in cohesive soil using static bearing](../records/1b/1b5a60cd7b9d049c31d6872d9a0df6a0edbc5b2f08254168129eafefab31acaa.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.12`
+- [Axial capacity of driven precast pile using pile load Test](../records/30/30d817298d825eb6814c14f1d22899085624758bc3577fd6d61d9ed8c2fd0d10.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.17`
+- [Axial Load Tests for Compression](../records/0c/0ce9137e7d1ce9840897721546d690f8afebda544ed5b7ff383ec43543ea456e.json) · `bnbc:2020:p06:chapter:3:clause:3.11.2`
+- [Base area of footing or number and arrangement of piles shall be](../records/a6/a638aa501c67b79b8615816d21ec1ba6a90e0c518553984eade7c7ba7530ac3f.json) · `bnbc:2020:p06:chapter:6:clause:6.8.2.2`
+- [Batter drilled shaft](../records/0d/0deaf40f0e019c7fc1110562f7fa10f94b79bb886add297f7b4e24b49f5faad5.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.4`
+- [Batter piles](../records/e0/e0aabb17eb7c8faa9937efaa22a58c0bdfb1b9a3df20afc314f41cdd375c9e3a.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.6`
+- [Batter Piles.](../records/aa/aafd8f4f77ed4bb1bf006d5344eae1aeeb16a3403cbcb5f708f7128f6f81b909.json) · `bnbc:2020:p06:chapter:2:clause:2.5.5.6.4`
+- [Battered H-piles](../records/1b/1b0cc81476dd29b9ea100e663d72ef3c3b3a5333748118709c438c358a6f70f7.json) · `bnbc:2020:p06:chapter:10:clause:10.20.8.6.2`
+- [Beam shear in pile cap shall be checked at critical sections extending across](../records/7b/7bca8afb45cadc7d8d778c8b136f935edd0db0706abf22258a3a104cbba5d02b.json) · `bnbc:2020:p06:appendix:J:clause:J.10.9.3`
+- [Bearing capacity equations for drilled shaft](../records/17/17f82f1dd3485922685323b40e200d3b6558cb4643b29bdc0479f9e85d6e4b76.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.7`
+- [Bearing Capacity of Shallow Foundations](../records/55/5511956dd947a3b30c5532c3a381ce7967d8a0a72dffe857d359bd86f2e83183.json) · `bnbc:2020:p06:chapter:3:clause:3.9.3`
+- [Bored Piles](../records/73/7379b577f0cc70506202fe5afc4a7fab578a2579391acf977f7ffac8f728135f.json) · `bnbc:2020:p06:chapter:3:clause:3.10.4`
+- [Bored Piles/Cast-in-Situ Piles](../records/ff/ff20321e70729d14826cb6cb623c88102495cac578fc369e45f687804ff35ffa.json) · `bnbc:2020:p06:chapter:3:clause:3.7.6`
+- [Borehole soil sample representativeness and sources of disturbance](../records/fa/fae2b130ff172301c039b234c685569c8e4b06069fde8b0b143b0bed8cd9cebb.json) · `bnbc:2020:p06:appendix:D:clause:D.3:disturbance`
+- [Borehole stability and drilling-fluid head above groundwater](../records/56/565ea74fa9ccf9c7d63073bd884105a113d5c8659e0a8e9586a3c1e4ede698b4.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.23:excavation-stability`
+- [Caisson/Well](../records/46/461a29b6e840bcd1d9c86a3ab6c97cbdb2ae8f8825f979180b13bdd36cb3c1e6.json) · `bnbc:2020:p06:chapter:3:clause:3.7.8`
+- [Cathodic protection and the half-tide limit](../records/2b/2bf76bf90f58f4206b69f95d934de9fbc950cfc388d5f9b702f4a08c7c08e12d.json) · `bnbc:2020:p06:chapter:3:clause:3.6.2:cathodic`
+- [Columns having their bases monolithically cast in a substantial foundation,](../records/70/703cbe44e4673de1b17dac3cf0d9b2b1dc511eef1b5eebf2f5ea936d2d9f0b82.json) · `bnbc:2020:p06:appendix:J:clause:J.7.4.5`
+- [Combined Footings and Mats](../records/57/578e51499543fb913b51e27425b95f83945e76bfe020bfbd38899621d2c6c0da.json) · `bnbc:2020:p06:chapter:6:clause:6.8.10`
+- [Concrete](../records/bc/bc1dee8d21a3a9070232296b51fd065ec0531276e99dc16eddf59ee86ca51789.json) · `bnbc:2020:p06:chapter:3:clause:3.6.1`
+- [Concreting](../records/ec/ece0479341ae136a5588f5a13e56e1cabb0387b5072a7e8cf17e45f195b110bb.json) · `bnbc:2020:p06:chapter:3:clause:3.10.2.9`
+- [Concreting of drilled shaft](../records/c2/c2a99226815f33d853e7b6ca8214509c4149a653f7944569cf235c9b123906d0.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.24`
+- [Concreting of Piles](../records/e7/e75de04a7c4cee99c57c47de63d87706a35065672662ff08c0af26cc3105492f.json) · `bnbc:2020:p06:appendix:F:clause:F.10.4`
+- [Consideration of vertical ground movement](../records/33/330511b6b797e5b90f236b16013e3c97cb20c04b92fc8539d4d08555d5702bcc.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.17`
+- [Construction of Bored Cast-In-Situ Pile/ Drilled Shaft](../records/a4/a4d1dab7d3c19a422e458a21f6e00808713b2faa42443b5f27044b1d35b475b7.json) · `bnbc:2020:p06:appendix:F:clause:F.10`
+- [Construction of drilled shaft](../records/27/27f403981005c7f0bc1738bbd4859553fc030efe739932be595bc1b0993128ee.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.23`
+- [Critical depth for end bearing and skin friction](../records/3b/3b164a810ef5b37a1d7f4939022ddff086f2b0cd58d4ac4f8d26bc78a7e8fe1e.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.15`

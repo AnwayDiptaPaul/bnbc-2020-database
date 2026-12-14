@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    170.75767,
+    635.13093,
+    440.62053,
+    644.49293
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 39,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.M.3:at:pdf-1307-line-0039-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.M.3",
+  "official_reference_id": "bnbc:2020:p06:figure:6.M.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1307,
+  "raw_line_sha256": "bff0885ff819a6ce5b3df3be94a9fd85229ee9437ad21c1dbb39938aa71d5eb8",
+  "raw_page": "raw/part-06/page-1307.json",
+  "raw_page_sha256": "74d2acae4dc137e68f780c5f21fdc01a2a954a96f6fdcae0b9118668a332f319",
+  "raw_text": "Figure 6.M.3 Elements of saw-tooth stair and typical reinforcement",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1307-l0039-64784cf55860.png",
+    "pdf_page": 1307,
+    "pixel_bbox": [
+      512,
+      1340,
+      1322,
+      1934
+    ],
+    "pixels": [
+      810,
+      594
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "87d60b43cf4bc82a83f55c115ec1dfe19606a5c91b2fab6c5c0cc8408051a9d1",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    170.75767,
+    446.76,
+    440.62053,
+    644.49293
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:M:clause:M.2.2"
+  ],
+  "text_offset": 0
+}

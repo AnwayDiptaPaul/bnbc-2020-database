@@ -1,0 +1,183 @@
+{
+  "bbox": [
+    449.28416,
+    528.2215,
+    486.07765,
+    538.1815
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 24,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.56:at:pdf-0806-line-0024",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.56",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.56",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 806,
+  "raw_line_sha256": "13bb21bb5a58a322e68f600866ca05282b5671d2e4d840b884c9fe7d039a6917",
+  "raw_page": "raw/part-06/page-0806.json",
+  "raw_page_sha256": "a4af7e23da2f618a39fd62009dae48b57f1295a0826d1545c15cd3dc943df884",
+  "raw_text": "(6.10.56)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9989,
+        435.3416,
+        442.43446,
+        445.3016
+      ],
+      "line": 19,
+      "text": "major axis, having compact webs and compact flanges as defined in Sec10.2.4."
+    },
+    {
+      "bbox": [
+        125.9989,
+        458.3816,
+        486.05576,
+        468.3416
+      ],
+      "line": 20,
+      "text": "The nominal flexural strength, , shall be the lower value obtained according to the limit"
+    },
+    {
+      "bbox": [
+        247.5595,
+        469.7906,
+        260.85662,
+        480.3506
+      ],
+      "line": 21,
+      "text": "(cid:23)(cid:11)"
+    },
+    {
+      "bbox": [
+        125.99491,
+        475.4215,
+        387.49797,
+        485.3816
+      ],
+      "line": 22,
+      "text": "states of yielding (plastic moment) and lateral-torsional buckling."
+    },
+    {
+      "bbox": [
+        125.99558,
+        508.05298,
+        205.97893,
+        518.3815
+      ],
+      "line": 23,
+      "text": "10.6.2.1 Yielding"
+    },
+    {
+      "bbox": [
+        449.28416,
+        528.2215,
+        486.07765,
+        538.1815
+      ],
+      "line": 24,
+      "text": "(6.10.56)"
+    },
+    {
+      "bbox": [
+        197.99951,
+        539.6305,
+        272.89889,
+        550.1905
+      ],
+      "line": 25,
+      "text": "(cid:23)(cid:11) =(cid:23)(cid:14) = %T&"
+    },
+    {
+      "bbox": [
+        125.99642,
+        552.8215,
+        155.12249,
+        562.7815
+      ],
+      "line": 26,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        156.23975,
+        578.7415,
+        435.36602,
+        588.7015
+      ],
+      "line": 27,
+      "text": "= specified minimum yield stress of the type of steel being used, MPa"
+    },
+    {
+      "bbox": [
+        148.4397,
+        591.2905,
+        153.21609,
+        598.8505
+      ],
+      "line": 28,
+      "text": "%"
+    },
+    {
+      "bbox": [
+        159.95947,
+        606.1933,
+        351.95329,
+        616.9015
+      ],
+      "line": 29,
+      "text": "= plastic section modulus about the x-axis, mm3"
+    },
+    {
+      "bbox": [
+        143.99915,
+        618.3505,
+        154.33843,
+        628.9105
+      ],
+      "line": 30,
+      "text": "T&"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0806-l0024-f722fa204b01.png",
+    "pdf_page": 806,
+    "pixel_bbox": [
+      367,
+      1512,
+      1506,
+      1663
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "2527d2bb19a97c15be748f7506f1e7d92df9a702b6e1627ef957df78f8867338",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    504.2215,
+    501.84,
+    554.1815
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.6.2.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,1489 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3695\n8.3.10 Requirements for Intermediate Moment Frames\n8.3.10.1 Scope\nFor structures assigned to SDC C, structural frames proportioned to resist forces\ninduced by earthquake motions shall satisfy the requirements of Sec 8.3.10 in\naddition to those of Chapter 6.\n8.3.10.2 Reinforcement requirements\nReinforcement details in a frame member shall satisfy 8.3.10.4 below if the\nr\nfactored compressive axial load for the member does not exceed 0.1-U(cid:6)(cid:2). If the\nfactored compressive axial load is larger, frame reinforcement details shall\nsatisfy Sec 8.3.10.5 below unless the member has spiral reinforcement\naccording to Eq. 6.6.12. If a two-way slab system without beams is treated as\npart of a frame resisting earthquake effect, reinforcement details in any span\nresisting moments caused by lateral force shall satisfy Sec 8.3.10.6 below.\n8.3.10.3 Shear requirements\nDesign shear strength of beams and columns resisting earthquake effect,E , shall\nnot be less than the smaller of (i) sum of the shear associated with development\nof nominal moment strengths of the member at each restrained end of clear\nspan and the shear calculated for factored gravity loads, or (ii) maximum shear\nobtained from design load combinations that includeE , with the E assumed to\nbe twice that prescribed by this Code.\n8.3.10.4 Beams\n(a) The positive moment strength at the face of the joint shall not be less\nthan one-third the negative moment strength provided at that face\n(Figure 6.8.17). Neither the negative nor positive moment strength at\nany section along the length of the member shall be less than one-\nfifth of the maximum moment strength provided at the face of either\njoint.\n(b) At both ends of the member, stirrups shall be provided over lengths\nequal to twice the member depth measured from the face of the\nsupporting member toward midspan (Figure 6.8.18). The first stirrup\nshall be located not more than 50 mm from the face of the supporting\nw\nmember. Maximum stirrup spacing shall not exceed (a) (b) 8\nî\ntimes the diameter of the smallest longitudinal bar enclosed, (c) 24\ntimes the diameter of the stirrup bar, and (d) 300 mm.\nw\n(c) Stirrups shall be placed at not more than throughout the length of\nq\nthe member.\nBNBC 2020 Part VI Chapter 8",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.67011,
+        71.8923,
+        485.89633,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.67011,
+            71.8923,
+            485.89633,
+            83.8923
+          ],
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213695"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3695"
+    },
+    {
+      "bbox": [
+        126.11967,
+        105.83328,
+        373.53859,
+        116.39328
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.11967,
+            105.83328,
+            373.53859,
+            116.39328
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "8.3.10RequirementsforIntermediateMomentFrames"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 45,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "8.3.10 Requirements for Intermediate Moment Frames"
+    },
+    {
+      "bbox": [
+        126.12067,
+        124.07328,
+        195.70478,
+        134.75328
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.12067,
+            124.07328,
+            195.70478,
+            134.75328
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "8.3.10.1Scope"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "8.3.10.1 Scope"
+    },
+    {
+      "bbox": [
+        126.00013,
+        142.31358,
+        486.09868,
+        152.87358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00013,
+            142.31358,
+            486.09868,
+            152.87358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "ForstructuresassignedtoSDCC,structuralframesproportionedtoresistforces"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "For structures assigned to SDC C, structural frames proportioned to resist forces"
+    },
+    {
+      "bbox": [
+        126.00013,
+        154.67358,
+        486.12986,
+        165.23358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00013,
+            154.67358,
+            486.12986,
+            165.23358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "inducedbyearthquakemotionsshallsatisfytherequirementsofSec8.3.10in"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "induced by earthquake motions shall satisfy the requirements of Sec 8.3.10 in"
+    },
+    {
+      "bbox": [
+        126.00013,
+        166.91358,
+        261.24335,
+        177.47358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00013,
+            166.91358,
+            261.24335,
+            177.47358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "additiontothoseofChapter6."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "addition to those of Chapter 6."
+    },
+    {
+      "bbox": [
+        126.1199,
+        185.27348,
+        299.25578,
+        195.95358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.1199,
+            185.27348,
+            299.25578,
+            195.95358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "8.3.10.2Reinforcementrequirements"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 33,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "8.3.10.2 Reinforcement requirements"
+    },
+    {
+      "bbox": [
+        126.00013,
+        204.83348,
+        486.11018,
+        215.39348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00013,
+            204.83348,
+            486.11018,
+            215.39348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Reinforcementdetailsinaframemembershallsatisfy8.3.10.4belowifthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Reinforcement details in a frame member shall satisfy 8.3.10.4 below if the"
+    },
+    {
+      "bbox": [
+        453.84005,
+        215.06948,
+        456.52629,
+        222.62948
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            453.84005,
+            215.06948,
+            456.52629,
+            222.62948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "r"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "r"
+    },
+    {
+      "bbox": [
+        126.00013,
+        218.87348,
+        486.10253,
+        229.43348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00013,
+            218.87348,
+            442.40032,
+            229.43348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "factoredcompressiveaxialloadforthememberdoesnotexceed0.1-"
+        },
+        {
+          "bbox": [
+            441.83989,
+            221.06948,
+            446.82001,
+            228.62948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "U"
+        },
+        {
+          "bbox": [
+            447.48015,
+            218.87348,
+            453.27712,
+            229.43348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            451.20007,
+            221.06948,
+            455.01062,
+            228.62948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            456.84033,
+            218.87348,
+            486.10253,
+            229.43348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": ".Ifthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 70,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "factored compressive axial load for the member does not exceed 0.1-U(cid:6)(cid:2). If the"
+    },
+    {
+      "bbox": [
+        125.99713,
+        232.91348,
+        486.09724,
+        243.47348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99713,
+            232.91348,
+            486.09724,
+            243.47348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "factoredcompressiveaxialloadislarger,framereinforcementdetailsshall"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "factored compressive axial load is larger, frame reinforcement details shall"
+    },
+    {
+      "bbox": [
+        125.9966,
+        246.83348,
+        486.08354,
+        257.39348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9966,
+            246.83348,
+            486.08354,
+            257.39348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "satisfySec8.3.10.5belowunlessthememberhasspiralreinforcement"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "satisfy Sec 8.3.10.5 below unless the member has spiral reinforcement"
+    },
+    {
+      "bbox": [
+        125.9966,
+        260.87348,
+        486.0908,
+        271.43348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9966,
+            260.87348,
+            486.0908,
+            271.43348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "accordingtoEq.6.6.12.Ifatwo-wayslabsystemwithoutbeamsistreatedas"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "according to Eq. 6.6.12. If a two-way slab system without beams is treated as"
+    },
+    {
+      "bbox": [
+        125.9966,
+        274.91348,
+        486.13005,
+        285.47348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9966,
+            274.91348,
+            486.13005,
+            285.47348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "partofaframeresistingearthquakeeffect,reinforcementdetailsinanyspan"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "part of a frame resisting earthquake effect, reinforcement details in any span"
+    },
+    {
+      "bbox": [
+        125.9966,
+        288.83348,
+        454.3203,
+        299.39348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9966,
+            288.83348,
+            454.3203,
+            299.39348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "resistingmomentscausedbylateralforceshallsatisfySec8.3.10.6below."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "resisting moments caused by lateral force shall satisfy Sec 8.3.10.6 below."
+    },
+    {
+      "bbox": [
+        126.11637,
+        308.87348,
+        258.33441,
+        319.55348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.11637,
+            308.87348,
+            258.33441,
+            319.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "8.3.10.3Shearrequirements"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "8.3.10.3 Shear requirements"
+    },
+    {
+      "bbox": [
+        126.00013,
+        328.91348,
+        486.09407,
+        339.47348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00013,
+            328.91348,
+            451.81163,
+            339.47348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Designshearstrengthofbeamsandcolumnsresistingearthquakeeffect,"
+        },
+        {
+          "bbox": [
+            450.63901,
+            328.91348,
+            462.52373,
+            339.47341
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.55993,
+          "text": "E,"
+        },
+        {
+          "bbox": [
+            464.99761,
+            328.91348,
+            486.09407,
+            339.47348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "shall"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 67,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "Design shear strength of beams and columns resisting earthquake effect,E , shall"
+    },
+    {
+      "bbox": [
+        125.99634,
+        342.83348,
+        486.0837,
+        353.39348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99634,
+            342.83348,
+            486.0837,
+            353.39348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "notbelessthanthesmallerof(i)sumoftheshearassociatedwithdevelopment"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "not be less than the smaller of (i) sum of the shear associated with development"
+    },
+    {
+      "bbox": [
+        125.99634,
+        356.87348,
+        486.16828,
+        367.43348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99634,
+            356.87348,
+            486.16828,
+            367.43348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "ofnominalmomentstrengthsofthememberateachrestrainedendofclear"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "of nominal moment strengths of the member at each restrained end of clear"
+    },
+    {
+      "bbox": [
+        125.99634,
+        370.91348,
+        486.16451,
+        381.47348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99634,
+            370.91348,
+            486.16451,
+            381.47348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "spanandtheshearcalculatedforfactoredgravityloads,or(ii)maximumshear"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "span and the shear calculated for factored gravity loads, or (ii) maximum shear"
+    },
+    {
+      "bbox": [
+        125.99634,
+        384.83348,
+        486.07596,
+        395.39348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99634,
+            384.83348,
+            368.50821,
+            395.39348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "obtainedfromdesignloadcombinationsthatinclude"
+        },
+        {
+          "bbox": [
+            368.19911,
+            384.83348,
+            377.86356,
+            395.39341
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.55993,
+          "text": "E"
+        },
+        {
+          "bbox": [
+            377.8798,
+            384.83348,
+            486.07596,
+            395.39348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": ",withtheEassumedto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.55993
+        },
+        {
+          "characters": 63,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "obtained from design load combinations that includeE , with the E assumed to"
+    },
+    {
+      "bbox": [
+        125.99729,
+        398.87348,
+        293.9973,
+        409.43348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99729,
+            398.87348,
+            293.9973,
+            409.43348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "betwicethatprescribedbythisCode."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "be twice that prescribed by this Code."
+    },
+    {
+      "bbox": [
+        126.11706,
+        418.91348,
+        199.17383,
+        429.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.11706,
+            418.91348,
+            199.17383,
+            429.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "8.3.10.4Beams"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "8.3.10.4 Beams"
+    },
+    {
+      "bbox": [
+        150.00059,
+        438.83338,
+        486.09772,
+        449.39348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            150.00059,
+            438.83338,
+            486.09772,
+            449.39348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(a)Thepositivemomentstrengthatthefaceofthejointshallnotbeless"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "(a) The positive moment strength at the face of the joint shall not be less"
+    },
+    {
+      "bbox": [
+        174.00075,
+        452.87338,
+        486.11036,
+        463.43338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            174.00075,
+            452.87338,
+            486.11036,
+            463.43338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "thanone-thirdthenegativemomentstrengthprovidedatthatface"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "than one-third the negative moment strength provided at that face"
+    },
+    {
+      "bbox": [
+        174.00075,
+        466.91338,
+        486.09006,
+        477.47338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            174.00075,
+            466.91338,
+            486.09006,
+            477.47338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(Figure6.8.17).Neitherthenegativenorpositivemomentstrengthat"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "(Figure 6.8.17). Neither the negative nor positive moment strength at"
+    },
+    {
+      "bbox": [
+        174.00075,
+        480.83338,
+        486.14762,
+        491.39338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            174.00075,
+            480.83338,
+            486.14762,
+            491.39338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "anysectionalongthelengthofthemembershallbelessthanone-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 54,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "any section along the length of the member shall be less than one-"
+    },
+    {
+      "bbox": [
+        174.00075,
+        494.87338,
+        486.16959,
+        505.43338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            174.00075,
+            494.87338,
+            486.16959,
+            505.43338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "fifthofthemaximummomentstrengthprovidedatthefaceofeither"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "fifth of the maximum moment strength provided at the face of either"
+    },
+    {
+      "bbox": [
+        174.00075,
+        508.91338,
+        196.92288,
+        519.47338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            174.00075,
+            508.91338,
+            196.92288,
+            519.47338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "joint."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "joint."
+    },
+    {
+      "bbox": [
+        150.00044,
+        527.51338,
+        486.09787,
+        538.07338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            150.00044,
+            527.51338,
+            486.09787,
+            538.07338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(b)Atbothendsofthemember,stirrupsshallbeprovidedoverlengths"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "(b) At both ends of the member, stirrups shall be provided over lengths"
+    },
+    {
+      "bbox": [
+        174.00075,
+        539.87338,
+        486.10531,
+        550.43338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            174.00075,
+            539.87338,
+            486.10531,
+            550.43338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "equaltotwicethememberdepthmeasuredfromthefaceofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 50,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "equal to twice the member depth measured from the face of the"
+    },
+    {
+      "bbox": [
+        174.00075,
+        552.23338,
+        486.10494,
+        562.79338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            174.00075,
+            552.23338,
+            486.10494,
+            562.79338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "supportingmembertowardmidspan(Figure6.8.18).Thefirststirrup"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "supporting member toward midspan (Figure 6.8.18). The first stirrup"
+    },
+    {
+      "bbox": [
+        174.00075,
+        564.47338,
+        486.17206,
+        575.03338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            174.00075,
+            564.47338,
+            486.17206,
+            575.03338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "shallbelocatednotmorethan50mmfromthefaceofthesupporting"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 55,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "shall be located not more than 50 mm from the face of the supporting"
+    },
+    {
+      "bbox": [
+        446.75952,
+        573.74362,
+        451.88732,
+        581.78362
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            446.75952,
+            573.74362,
+            451.88732,
+            581.78362
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "w"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "w"
+    },
+    {
+      "bbox": [
+        174.00075,
+        580.18762,
+        486.07919,
+        591.22762
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            174.00075,
+            580.19338,
+            432.94848,
+            590.75338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "member.Maximumstirrupspacingshallnotexceed(a"
+        },
+        {
+          "bbox": [
+            432.95979,
+            580.18762,
+            437.53269,
+            591.22762
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": ")"
+        },
+        {
+          "bbox": [
+            461.27994,
+            580.19338,
+            486.07919,
+            590.75338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(b)8"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 48,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "member. Maximum stirrup spacing shall not exceed (a) (b) 8"
+    },
+    {
+      "bbox": [
+        447.11984,
+        585.74362,
+        451.76615,
+        593.78362
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            447.11984,
+            585.74362,
+            451.76615,
+            593.78362
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "î"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "î"
+    },
+    {
+      "bbox": [
+        173.99731,
+        595.67338,
+        486.08311,
+        606.23338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99731,
+            595.67338,
+            486.08311,
+            606.23338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "timesthediameterofthesmallestlongitudinalbarenclosed,(c)24"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "times the diameter of the smallest longitudinal bar enclosed, (c) 24"
+    },
+    {
+      "bbox": [
+        173.99731,
+        608.03338,
+        417.60268,
+        618.59338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99731,
+            608.03338,
+            417.60268,
+            618.59338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "timesthediameterofthestirrupbar,and(d)300mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "times the diameter of the stirrup bar, and (d) 300 mm."
+    },
+    {
+      "bbox": [
+        364.43979,
+        623.30362,
+        369.56758,
+        631.34362
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            364.43979,
+            623.30362,
+            369.56758,
+            631.34362
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "w"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "w"
+    },
+    {
+      "bbox": [
+        149.998,
+        629.75338,
+        486.0759,
+        640.31338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.998,
+            629.75338,
+            486.0759,
+            640.31338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(c)Stirrupsshallbeplacedatnotmorethanthroughoutthelengthof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "(c) Stirrups shall be placed at not more than throughout the length of"
+    },
+    {
+      "bbox": [
+        364.8001,
+        635.30362,
+        369.44641,
+        643.34362
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            364.8001,
+            635.30362,
+            369.44641,
+            643.34362
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "q"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "q"
+    },
+    {
+      "bbox": [
+        173.99771,
+        645.23338,
+        230.87889,
+        655.79338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99771,
+            645.23338,
+            230.87889,
+            655.79338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "themember."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "the member."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter8"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 43,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 8"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 647,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3695   8.3.10 Requirements for Intermediate Moment Frames  8.3.10.1 Scope For structures assigned to SDC C, structural frames proportioned to resist forces induced by earthquake motions shall satisfy the requirements of Sec 8.3.10 in addition to those of Chapter 6. 8.3.10.2 Reinforcement requirements Reinforcement details in a frame member shall satisfy 8.3.10.4 below if the factored compressive axial load for the member does not exceed 0.1-U(cid:6)(cid:2)r. If the factored compressive axial load is larger, frame reinforcement details shall satisfy Sec 8.3.10.5 below unless the member has spiral reinforcement according to Eq. 6.6.12. If a two-way slab system without beams is treated as part of a frame resisting earthquake effect, reinforcement details in any span resisting moments caused by lateral force shall satisfy Sec 8.3.10.6 below. 8.3.10.3 Shear requirements Design shear strength of beams and columns resisting earthquake effect, E, shall not be less than the smaller of (i) sum of the shear associated with development of nominal moment strengths of the member at each restrained end of clear span and the shear calculated for factored gravity loads, or (ii) maximum shear obtained from design load combinations that include E, with the E assumed to be twice that prescribed by this Code. 8.3.10.4 Beams (a) The positive moment strength at the face of the joint shall not be less than one-third the negative moment strength provided at that face (Figure 6.8.17). Neither the negative nor positive moment strength at any section along the length of the member shall be less than one-fifth of the maximum moment strength provided at the face of either joint.  (b) At both ends of the member, stirrups shall be provided over lengths equal to twice the member depth measured from the face of the supporting member toward midspan (Figure 6.8.18). The first stirrup shall be located not more than 50 mm from the face of the supporting member. Maximum stirrup spacing shall not exceed (a)  wî  (b) 8 times the diameter of the smallest longitudinal bar enclosed, (c) 24 times the diameter of the stirrup bar, and (d) 300 mm. (c) Stirrups shall be placed at not more than  wq  throughout the length of the member. BNBC 2020Part VIChapter 8",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3695\n8.3.10 Requirements for Intermediate Moment Frames\n8.3.10.1 Scope\nFor structures assigned to SDC C, structural frames proportioned to resist forces\ninduced by earthquake motions shall satisfy the requirements of Sec 8.3.10 in\naddition to those of Chapter 6.\n8.3.10.2 Reinforcement requirements\nReinforcement details in a frame member shall satisfy 8.3.10.4 below if the\nr\nfactored compressive axial load for the member does not exceed 0.1-U(cid:6)(cid:2). If the\nfactored compressive axial load is larger, frame reinforcement details shall\nsatisfy Sec 8.3.10.5 below unless the member has spiral reinforcement\naccording to Eq. 6.6.12. If a two-way slab system without beams is treated as\npart of a frame resisting earthquake effect, reinforcement details in any span\nresisting moments caused by lateral force shall satisfy Sec 8.3.10.6 below.\n8.3.10.3 Shear requirements\nDesign shear strength of beams and columns resisting earthquake effect,E , shall\nnot be less than the smaller of (i) sum of the shear associated with development\nof nominal moment strengths of the member at each restrained end of clear\nspan and the shear calculated for factored gravity loads, or (ii) maximum shear\nobtained from design load combinations that includeE , with the E assumed to\nbe twice that prescribed by this Code.\n8.3.10.4 Beams\n(a) The positive moment strength at the face of the joint shall not be less\nthan one-third the negative moment strength provided at that face\n(Figure 6.8.17). Neither the negative nor positive moment strength at\nany section along the length of the member shall be less than one-\nfifth of the maximum moment strength provided at the face of either\njoint.\n(b) At both ends of the member, stirrups shall be provided over lengths\nequal to twice the member depth measured from the face of the\nsupporting member toward midspan (Figure 6.8.18). The first stirrup\nshall be located not more than 50 mm from the face of the supporting\nw\nmember. Maximum stirrup spacing shall not exceed (a) (b) 8\nî\ntimes the diameter of the smallest longitudinal bar enclosed, (c) 24\ntimes the diameter of the stirrup bar, and (d) 300 mm.\nw\n(c) Stirrups shall be placed at not more than throughout the length of\nq\nthe member.\nBNBC 2020 Part VI Chapter 8",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

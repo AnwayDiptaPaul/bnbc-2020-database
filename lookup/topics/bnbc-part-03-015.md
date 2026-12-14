@@ -1,0 +1,42 @@
+# bnbc-part-03
+
+- [Mezzanine Floors](../records/ae/ae93190971fae4624bb2b8214f1b38a50806797078188c9a388951467744a11e.json) · `bnbc:2020:p03:chapter:3:clause:3.1.20`
+- [Minimum Dimension for Carriageway Ramps](../records/eb/ebc659993033a7b9ca219cc57fdb52d6d0030343e30f0dd3a7d05bed5e74efb2.json) · `bnbc:2020:p03:appendix:F:clause:F.7.3`
+- [Minimum Dimension of Habitable and Non-habitable Rooms](../records/55/552fdd3952e27e8983cf7049e7d441c5502fbcca6e7653a0220f158883a172c0.json) · `bnbc:2020:p03:chapter:2:clause:2.5.6`
+- [Minimum Dimensions of Class Rooms, Common Toilets and Staircases](../records/4a/4acf8c2e4dc726733216ff7ced816f7c29e40eaef617d60cce0a75a7e3ae8554.json) · `bnbc:2020:p03:chapter:2:clause:2.6.5`
+- [Minimum Head Room: Criteria for minimum clearance of head room shall](../records/e7/e73a2f26c4edb8a0d754cac42e8e85a8b6d6326472e340080b7dcf7efc7f78f5.json) · `bnbc:2020:p03:appendix:B:clause:B.4.8.4`
+- [Minimum Headroom](../records/52/5243ba5fa93d3e054ed70ec309dd0f73ff9e095cefaa49b10a936a8bbd1cd17b.json) · `bnbc:2020:p03:appendix:F:clause:F.7.4`
+- [Minimum open space requirements for the sides, rear and frontages of a plot](../records/2d/2dfd4026a1d1106a75b07b2abcab66d7220a67348ed82d6ae46986c0ebc2fc80.json) · `bnbc:2020:p03:chapter:1:clause:1.8.1`
+- [Minimum Space Allowances](../records/f9/f9fcdfece861ed8cf8b7cf8e777766f5568ad401a5cf84ad8e26affec19f55ee.json) · `bnbc:2020:p03:appendix:D:clause:D.4`
+- [Minimum Space Requirement for Wheel Chair Users](../records/5b/5ba070ae681918141ffd9ab5e0e85ea2aad3abf1a390b84e8d3468772aed4f2a.json) · `bnbc:2020:p03:appendix:D:clause:D.4.1`
+- [Minimum standard community housing](../records/08/08d56a63f3f1b59af2101c87f8c9dbe2e8c88c135898ee82dbc509bc5e901364.json) · `bnbc:2020:p03:appendix:B:clause:B.3.4.1`
+- [Minimum Standard Of A Dwelling](../records/78/78f5836f0b1e31170a63cd290b43df4a8cad4a782c0839507999d14601ebdc76.json) · `bnbc:2020:p03:chapter:1:clause:1.13`
+- [Minimum standard transitional housing](../records/b8/b8e317bd38bd55b2018c7e43f07014a6935101393c2802a21be4336e43adb9bc.json) · `bnbc:2020:p03:appendix:B:clause:B.3.4.2`
+- [Minimum Standard Transitional Housings are housing facilities on a transient](../records/17/17e21aa162bce58ed654c8d0f60c6cdbbfeceed0b85b4ca135e3d21d29ba2d38.json) · `bnbc:2020:p03:appendix:B:clause:B.1.3`
+- [Minimum Tread Depth: Criteria for minimum tread depth shall follow the](../records/6f/6f06024a5727ff1cc7d15cc623d9b261df200224c53078cb6691950867dc55fa.json) · `bnbc:2020:p03:appendix:B:clause:B.4.8.3`
+- [Minimum Width of Driveway](../records/71/71d2f97ce3f5896776e5597e3fc79c75f374824d880477a4c3b993e6689d92f0.json) · `bnbc:2020:p03:appendix:F:clause:F.7.2`
+- [Minimum Width: Criteria for minimum width of stairs shall follow basic](../records/56/564abb0ae62a76a9c8d0343fcde9f08d08e125c4b2c91c18629cf2846ced72e9.json) · `bnbc:2020:p03:appendix:B:clause:B.4.8.1`
+- [Mixed Occupancy](../records/31/31ca88b2ece5103982af075c3ee07216671de1718361d4f77598922366082c9d.json) · `bnbc:2020:p03:chapter:2:clause:2.3`
+- [Moderate Hazard Industry (G2)](../records/77/77f3426f489967b112348a4317e5e74fb07c6e515adfca15278876150f23beb2.json) · `bnbc:2020:p03:chapter:2:clause:2.1.11.2`
+- [More than one building in a plot shall comply with the requirements of means](../records/a5/a532bc1fc037057a9bf0e037fb9686d4f221f404cb6487b22d7a1997829c1cad.json) · `bnbc:2020:p03:chapter:1:clause:1.8.7.1`
+- [Motion Picture Projection Rooms](../records/0c/0ccac4f6ce79a33ddb466dd3cda57960a5c7292cc7a15cc087c4cb26c630fe0c.json) · `bnbc:2020:p03:chapter:2:clause:2.13.7`
+- [Movie theatres, theatres, stadiums or other places of fixed-seat assemblies](../records/10/10311d861843dcd96c97f72e053b217fe113bc26c9f85615667bf06c53115026.json) · `bnbc:2020:p03:appendix:D:clause:D.3.2.5`
+- [Multi-Storied Flats of Row Type Housing](../records/59/5942c2f3280cd90a1f20e586c1919a5d91ad6dcc42b3b2dfe279ba6c5235d5a5.json) · `bnbc:2020:p03:appendix:B:clause:B.2.2`
+- [Naturally ventilated buildings of all occupancies, other than hazardous and](../records/a8/a8d526a6c6073283ecfa23ba413a0894473b33ff2fb97e2a6a77660ddb5f0604.json) · `bnbc:2020:p03:chapter:4:clause:4.4.2.1`
+- [New buildings](../records/00/003ad030b8bf3f7b304d8a718571bb1c229d0d6b3406adfe0446e1740029b97c.json) · `bnbc:2020:p03:chapter:3:clause:3.1.6.1`
+- [No bathroom or toilet containing water closet shall open directly into any](../records/ed/ed415c8fb9b9e27e0e5b9a01232a056431006ed3670510792ec9e6529a21b4ef.json) · `bnbc:2020:p03:chapter:1:clause:1.14.4.4`
+- [No building shall be constructed on any site which is water logged, or on any](../records/a6/a6e849f9674ccaa0396344d50aaffb7f649b2d2490d9c03b676702d94a3901c4.json) · `bnbc:2020:p03:chapter:1:clause:1.5.1.1`
+- [Non-Crossing of Parti/Property Line](../records/08/082b6bc8e291b45d1c1772d24d0515eadea451e7c7e512ce3d777a38be2bcd8d.json) · `bnbc:2020:p03:appendix:E:clause:E.3.4`
+- [Normal Medical Facilities (D1)](../records/c3/c3c5c9fb03dc19d11e3e5fc1e34b7bbb2cfd148871f16a8ec9f990241f42fd03.json) · `bnbc:2020:p03:chapter:2:clause:2.1.8.1`
+- [numbered asset context · bnbc:2020:p03:figure:3.D.36](../records/12/12e126070e25ee09238c60bbd7e4b76a13de0070944cb04c435fa1a797c86cd2.json) · `grids:bnbc:2020:p03:figure:3.D.36`
+- [numbered asset context · bnbc:2020:p03:figure:3.D.37](../records/3b/3b38baed7c5b99a400bf73296388966e36bda813fa6f28fab654b9069b06f076.json) · `grids:bnbc:2020:p03:figure:3.D.37`
+- [numbered asset context · bnbc:2020:p03:table:3.2.5(a)](../records/75/75bb66c652ea136bb6bfeb7129422dd77ec5bd576ab06ae22bb550749162ee5d.json) · `grids:bnbc:2020:p03:table:3.2.5(a)`
+- [numbered asset context · bnbc:2020:p03:table:3.2.6](../records/1c/1c692cde6cc31eab3b34c2497e308ab8db02d45cd78f990dd97193235f7c0df8.json) · `grids:bnbc:2020:p03:table:3.2.6`
+- [numbered asset context · bnbc:2020:p03:table:3.3.1(a)](../records/30/308d04dd746b9d07cb11b48a6700cef00c8784e31d71b314f2e8a806dd2e7199.json) · `grids:bnbc:2020:p03:table:3.3.1(a)`
+- [numbered asset context · bnbc:2020:p03:table:3.3.1(b)](../records/42/429715290b4513e3ee2ae39fd570d8c76dcbf9726a0a3e28e129fcd4a484c2bb.json) · `grids:bnbc:2020:p03:table:3.3.1(b)`
+- [numbered asset context · bnbc:2020:p03:table:3.F.3](../records/6d/6d3cd0a15150f909d2ed96c0f29c330034ebbe4232d3b20992b334d18fed28de.json) · `grids:bnbc:2020:p03:table:3.F.3`
+- [Occupancy A: Residential Buildings](../records/97/97cf7e532f1a8564ca2e6cd802690489ba43d9eb29d24007306140fdc8d02806.json) · `bnbc:2020:p03:chapter:2:clause:2.1.5`
+- [Occupancy and Construction Classification of Buildings](../records/79/79f3b05a8437b6793bb9694d011434c1edce2e2920102b91b7e7b06b3b2ed75d.json) · `bnbc:2020:p03:chapter:1:clause:1.4`
+- [Occupancy B: Educational Facilities](../records/c8/c833d6fd22055bac044a8a3a74388669c5ebf4f605b6c4a0cefe8c90191a2675.json) · `bnbc:2020:p03:chapter:2:clause:2.1.6`
+- [Occupancy C: Institution for Care](../records/38/3885f053539b17dce972ee0f91d3504a6afaf4e17681a86f0f5cae9f8aa33d26.json) · `bnbc:2020:p03:chapter:2:clause:2.1.7`
+- [Occupancy Classification](../records/1f/1f4a2f0ce05d426adfcb00dde07c2a69c2e2ff9fd73a2fa9b4677175af287bce.json) · `bnbc:2020:p03:chapter:2:clause:2.1`

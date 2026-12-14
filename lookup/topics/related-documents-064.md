@@ -1,0 +1,42 @@
+# related-documents
+
+- [খ ৪ · মেডিকেল কলেজ · Medical college](../records/95/95c78ac840d2c6e44861520e790a5feade4264ef143c2e80b396782380c0a19e.json) · `dap:2022-2035:v1:appendix:3.1:class:kha-04`
+- [খ ৫ · গবেষণা প্রতিষ্ঠান · Research institution](../records/05/05be3953e507d317a8aaabc47f7a8d9a935d469822a7b9fb3ed3670755004337.json) · `dap:2022-2035:v1:appendix:3.1:class:kha-05`
+- [খ ৬ · বিদ্যালয় · School](../records/af/aff93ffdc7a8ccf9b50eb5fff7a451c8cbdae59722266d41daf3f197dac3b24d.json) · `dap:2022-2035:v1:appendix:3.1:class:kha-06`
+- [খ ৭ · প্রশিক্ষণ ইনস্টিটিউট · Training institute](../records/e3/e318ce2cb44a9e27297027e014b6e57f754256cef007cf553c179b72f4f899a1.json) · `dap:2022-2035:v1:appendix:3.1:class:kha-07`
+- [গ ১ · সরকারি কার্যালয় · Government office](../records/ca/caa7e56251e1d4299f92fff032b4407559f37a142a451d74134dc9ba988b8d42.json) · `dap:2022-2035:v1:appendix:3.1:class:ga-01`
+- [গ ২ · স্থানীয় সরকার কার্যালয় · Local government office](../records/02/024b48b5825d18bb028201462daeb0f9380577e7aab19f40cf43f7e7e2c4458a.json) · `dap:2022-2035:v1:appendix:3.1:class:ga-02`
+- [গ ৩ · আদালত · Court](../records/af/af417740a99a5fa091782a25d745ae7bcb9b0fbcb7c08dc1de8b1cf6b9bf99e6.json) · `dap:2022-2035:v1:appendix:3.1:class:ga-03`
+- [গ ৪ · দূতাবাস · Embassy](../records/5b/5bc9a35afc142be1652791e9fa4b560c9ad80e334d037dbf939bebc5bce61769.json) · `dap:2022-2035:v1:appendix:3.1:class:ga-04`
+- [গ ৫ · বিবিধ প্রাতিষ্ঠানিক · Miscellaneous institutional](../records/81/81ec8341dba936495b71674383b7aa3a57762f8ec7e7266a643ee25051eaa4a3.json) · `dap:2022-2035:v1:appendix:3.1:class:ga-05`
+- [গাবতলি সুইপার কলোনি, বেড়ি বাঁধ সংলগ্ন · DAP affordable housing site 20](../records/9b/9b31d4b21b2fde1eeebcc952a4f14209d353b43a47f3645b2a4789d73533d744.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:20`
+- [ঘ ১ · হাসপাতাল · Hospital](../records/ae/aebf8366d8ad2fda2dcd4fcb777e1c312fd795a674f6905be19598752a0cc86b.json) · `dap:2022-2035:v1:appendix:3.1:class:gha-01`
+- [ঘ ২ · পুনর্বাসন কেন্দ্র · Rehabilitation centre](../records/c7/c79115eac6368ebd5024bf1d6d72286468a428823c72e9b7ab5182ff19b32db6.json) · `dap:2022-2035:v1:appendix:3.1:class:gha-02`
+- [ঘ ৩ · নগর স্বাস্থ্য কেন্দ্র · Urban health centre](../records/84/84399157e95a4b02fb43ceb0a9ba2fe6e89e88a4c2264ea53332315fb34546ad.json) · `dap:2022-2035:v1:appendix:3.1:class:gha-03`
+- [ঘ ৪ · পশু হাসপাতাল · Veterinary hospital](../records/27/276246afc737e0839e2eb78860ea6d91f0cdcab1ccf552e879fbf11f079e83d3.json) · `dap:2022-2035:v1:appendix:3.1:class:gha-04`
+- [ঙ ১ · সামাজিক ও বিনোদন · Social and recreational uses](../records/48/48eccabd0b4284d785f780f8ac626f368717fcdd220c351ec3967b5790c3d288.json) · `dap:2022-2035:v1:appendix:3.1:class:nga-01`
+- [ঙ ২ · ক্রীড়া সুবিধাদি · Sports facilities](../records/5a/5a730f62db1e9fb59b5e55c574238c83c32a556f9482e7df5462d7146f195d44.json) · `dap:2022-2035:v1:appendix:3.1:class:nga-02`
+- [চ ১ · মার্কেট / বাজার · Market](../records/dd/dd769de47a0c3c93317482cd3c3da86b321f9c4c09cf537f2dd98c79826b7cb9.json) · `dap:2022-2035:v1:appendix:3.1:class:cha-01`
+- [চ ১০ · আর্থিক সেবা · Financial services](../records/7a/7a7228d94155d848ef446c99cade6573b9f625f2f2171bbc656057ca8e5c8846.json) · `dap:2022-2035:v1:appendix:3.1:class:cha-10`
+- [চ ১১ · অফিস · Office](../records/b2/b29744b0b85ab126d4caf48402f4dc36ee278158629d65f2fd63a528f3089b26.json) · `dap:2022-2035:v1:appendix:3.1:class:cha-11`
+- [চ ১২ · প্রশিক্ষণ কেন্দ্র · Training centre](../records/45/4567f6fca0f2809121ef9be445b00ae10e735fd026acebd18ca8c006c49d31ce.json) · `dap:2022-2035:v1:appendix:3.1:class:cha-12`
+- [চ ১৩ · পরিবহণ সংক্রান্ত · Transport-related commercial uses](../records/cf/cf622804dd06d72316d2f61b59d563c32dba63d4b8a9c2c4bd203f393360a69f.json) · `dap:2022-2035:v1:appendix:3.1:class:cha-13`
+- [চ ১৪ · অন্যান্য · Other commercial uses](../records/58/58c76f3f311fca337e7ca87d41b6025c5833af9e679cc4f118ab30ae9ad5e77b.json) · `dap:2022-2035:v1:appendix:3.1:class:cha-14`
+- [চ ২ · খুচরা বিক্রয়/প্রদর্শন · Retail sales or display](../records/0d/0df3ffb39bd0a91a3a7f5825242b9da8e41a39853c5f22de4360cfc1bbb19c99.json) · `dap:2022-2035:v1:appendix:3.1:class:cha-02`
+- [চ ৩ · খুচরা বিক্রয়/প্রদর্শন (ভারী) · Heavy retail sales or display](../records/64/649ede2b8f859839878a0c54eabff87f0223963b236c47524c1404a9ffae13e4.json) · `dap:2022-2035:v1:appendix:3.1:class:cha-03`
+- [চ ৪ · পরিষেবাদি · Services](../records/9c/9cabd8d8741799b9d5c8b3017015117346cdbd13e40b649eef02e18f89f2f223.json) · `dap:2022-2035:v1:appendix:3.1:class:cha-04`
+- [চ ৫ · পরিষেবাদি (ভারী) · Heavy services](../records/28/2850775185c6daf94ec715eff397b6196f6bb3861ae5ffd3fee68600603eac94.json) · `dap:2022-2035:v1:appendix:3.1:class:cha-05`
+- [চ ৬ · খাবার ও পানীয় দোকান · Food and beverage shops](../records/e9/e90f134fa92ba63c018d774fb444de9b189d222fd1ded2154c0de2f3d2fa13e0.json) · `dap:2022-2035:v1:appendix:3.1:class:cha-06`
+- [চ ৭ · নির্মাণ সামগ্রী বিক্রয় · Building materials sales](../records/1e/1ebdf278aa086316e11d5c646cc5cb39d8ee8e1dad1a570f307f631a0feea8d1.json) · `dap:2022-2035:v1:appendix:3.1:class:cha-07`
+- [চ ৮ · হোটেল · Hotel](../records/76/76f8ca6e370dd2c812420bad51a039efe7e34631b98d6e801d0ae6b11a24a048.json) · `dap:2022-2035:v1:appendix:3.1:class:cha-08`
+- [চ ৯ · পাইকারী ও সংরক্ষণাগার · Wholesale and storage](../records/6f/6f7849f027d61f5b933079bce08a79563964c7c66a4c93b068de04adee8d7129.json) · `dap:2022-2035:v1:appendix:3.1:class:cha-09`
+- [চানপাড়া বস্তি, চানপাড়া, ডেমরা · DAP affordable housing site 50](../records/f7/f7dcde436c0b3c8ddb2bc5e3daeae69b5ec1d3dc7e943613ad86617405133467.json) · `dap:2022-2035:v1:pages-0377-0384:tables/1:site:50`
+- [ছ ১ · কৃষিভিত্তিক শিল্প · Agriculture-based industry](../records/22/22cbdc54238337bb7edcb3a2507fad2cd3b656b798287937a611827a5eb7c55f.json) · `dap:2022-2035:v1:appendix:3.1:class:chha-01`
+- [ছ ১০ · ইট · Bricks](../records/e0/e028cf488e057283e9b949510cb61932b584cd3b6c9fd1921d2311bc0b540618.json) · `dap:2022-2035:v1:appendix:3.1:class:chha-10`
+- [ছ ১১ · সিমেন্ট · Cement](../records/ab/ab405a44645aeeca1056bc1e328fd9ac60271bda54e6c199cf8e4ac67a2cfc42.json) · `dap:2022-2035:v1:appendix:3.1:class:chha-11`
+- [ছ ১২ · কাঁচ ও সিরামিক · Glass and ceramics](../records/07/07f56199ed67c47c861207eabdba5b358c6b1252d6a5ee56b11aa027d2c03f84.json) · `dap:2022-2035:v1:appendix:3.1:class:chha-12`
+- [ছ ১৩ · প্লাস্টিক ও রাবার · Plastic and rubber](../records/c3/c330cdffbb0c67cb55cf0a4e6ea75d271ead94f120711af2fd2767cff7513736.json) · `dap:2022-2035:v1:appendix:3.1:class:chha-13`
+- [ছ ১৪ · বস্ত্র · Textiles](../records/a4/a478154989cf9367753390fc1f2e877c6bddfa4863613fa07d9a1bf48884b6d9.json) · `dap:2022-2035:v1:appendix:3.1:class:chha-14`
+- [ছ ১৫ · অটোমোবাইল · Automobile industry](../records/e3/e3beab5321dcaed2087004e8087c4e81a319de8c8b8ad1af04942468926fa8bc.json) · `dap:2022-2035:v1:appendix:3.1:class:chha-15`
+- [ছ ১৬ · মুদ্রণ ও প্যাকেজিং · Printing and packaging](../records/8a/8ac153e20649931ae201e64e0b6182368a68da942f56d0652267ac30fd68ae53.json) · `dap:2022-2035:v1:appendix:3.1:class:chha-16`
+- [ছ ১৭ · বিবিধ শিল্প · Miscellaneous industry](../records/01/016a4cfa4f07382e6845c35b64dc9b5b066307761da2fbc3ba774aef31c1b1f4.json) · `dap:2022-2035:v1:appendix:3.1:class:chha-17`

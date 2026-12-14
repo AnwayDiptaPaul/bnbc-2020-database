@@ -1,0 +1,42 @@
+# timber-design
+
+- [A minimum number of four nails in a vertical row at regular interval not](../records/35/35820cd22b0e0ca5eff87375c4fd4643cea197c3781b2d31bdbc9df9b6548e3d.json) · `bnbc:2020:p06:chapter:11:clause:11.8.3.3.1`
+- [Adjacent nails shall preferably be driven from opposite faces, that is, the nails](../records/79/79e8209b859e93a7afd7ba6d4f0f7894ddf52adaa095b0dfcc5d5e27489e60b2.json) · `bnbc:2020:p06:chapter:11:clause:11.7.7.3`
+- [All structural members, assemblies or framework in a building, in combination](../records/53/537a60da63cc8a0b28a7146fbe4d4b5e6dc228345338c4bc7012c3437b1c34b3.json) · `bnbc:2020:p06:chapter:11:clause:11.6.1`
+- [Arrangement of Bolts](../records/28/28ab56d8bcc9db8e8e2c72f53990552e41da7e3c85b4bbed96ccdbfebf973039.json) · `bnbc:2020:p06:chapter:11:clause:11.9.3`
+- [Arrangement of nails](../records/f9/f94d9c9695fd6c3ebb79aa17cb05469ebde0e6a17746a196891341d9116c609c.json) · `bnbc:2020:p06:chapter:11:clause:11.8.3.3`
+- [Arrangement of Nails in the Joints](../records/6c/6c4ccedb3c459480927c2d30bac04d179016cff9954b97115a4c8eaade853461.json) · `bnbc:2020:p06:chapter:11:clause:11.7.5`
+- [Bearing](../records/fe/fe790794531fac3061542e5528f0ccee6c4c679e074c71ab422c6216fb6c3c14.json) · `bnbc:2020:p06:chapter:11:clause:11.6.6.8`
+- [Bearing stress](../records/1b/1b568695e97a87bd7d3dbd133c123b041854a4b9e98b2dab85b08b54986f83de.json) · `bnbc:2020:p06:chapter:11:clause:11.6.6.8.3`
+- [Bolt bearing strength of wood](../records/78/78d4030c1a4791d4d94efed798ac59e73ccd4d943162f05a879a78b821572025.json) · `bnbc:2020:p06:chapter:11:clause:11.9.2.2`
+- [Bolted timber construction shall be designed in accordance with 6. The concept](../records/54/54d8732359a700c3dcd8e0547fc1b2800a4f876b2b8be37451229cf1bde3ef15.json) · `bnbc:2020:p06:chapter:11:clause:11.9.2.1`
+- [Bolting](../records/73/733d522109405021826c219548509c55f29fe12c24212c1cb49b41a3b8af7486.json) · `bnbc:2020:p06:chapter:11:clause:11.9.3.5`
+- [Bolts and bolting](../records/7b/7baf4485f1210e21e4efe23e4c12e16f610ab56020b548f7c006a3270bc9b442.json) · `bnbc:2020:p06:chapter:11:clause:11.9.2.3`
+- [Bolts shall be tightened after one year of completion of structure and](../records/74/74bdfc18bee2178d8e0c9c78ca7aacc3791ed0b1d79b3624a2b2c12bc3fb976c.json) · `bnbc:2020:p06:chapter:11:clause:11.9.3.5.1`
+- [Box column](../records/58/5832260103a63f0e2b85b9a7ca213eab6fdb4540226e17efd72b999164ae1a73.json) · `bnbc:2020:p06:chapter:11:clause:11.6.7.2.1`
+- [Buildings shall be designed for all dead and imposed loads or forces assumed to](../records/ac/acff735e068b8add27bba0b4ec9c405c0e8f92b54beb1ef988dc11cdaebc13b0.json) · `bnbc:2020:p06:chapter:11:clause:11.6.2`
+- [Built-up columns](../records/1f/1f899037edc2fbc067b437d64bc7a692b93a6b589226f89b98320cb6c3bb4d87.json) · `bnbc:2020:p06:chapter:11:clause:11.6.7.2`
+- [Certain reconstituted lignocellulosic products with fibre oriented along a specific](../records/18/1864e1800e9d5c49183cff3866357e1761fdb1de37d7c4ae77229802d599fd96.json) · `bnbc:2020:p06:chapter:11:clause:11.12.1`
+- [Change in slope of grain](../records/2f/2f14585e9240db7e19184af77519b573e95421ef36bbdbe312dfb64c44979f78.json) · `bnbc:2020:p06:chapter:11:clause:11.5.3.1`
+- [Chemical Methods](../records/30/308ba60faea912d5da896689bf2db4825e690928f0e7e7e1cfed51efce69dc5b.json) · `bnbc:2020:p06:chapter:11:clause:11.19.2`
+- [Choice of glue](../records/18/1893e4712350f7e63072fb8bdf8d9535b372d19a5516bc9b3290fbb47aef2c29.json) · `bnbc:2020:p06:chapter:11:clause:11.11.1.1`
+- [Choice of load bearing temporary structures or semi-structural components at](../records/f4/f4c66cfe14a8ba60f4afac110ae4959195d46a8715f4b8abbb10a34fc186b5d8.json) · `bnbc:2020:p06:chapter:11:clause:11.4.7.2`
+- [Choice of species](../records/3a/3ac37299f694e6aea6f593c4d4378419833f391d9a46f8ab1f93d433824dc5dc.json) · `bnbc:2020:p06:chapter:11:clause:11.10.2.3`
+- [Columns](../records/3d/3d2f80a708844159614d2d99d6d4bcfd4cd0903e6c657880e7e121c9e8a62a07.json) · `bnbc:2020:p06:chapter:11:clause:11.6.7`
+- [Compression members shall not be notched. Wh](../records/c5/c5645ba301ca587b6437e4c173576e3db9066553aa54a067cc81a6eda3187703.json) · `bnbc:2020:p06:chapter:11:clause:11.6.7.4`
+- [connections shall be proportioned to provide a sound and stable structure with](../records/7d/7d7f5456bb2ca157d6fa507ce67875b3eeb731ea1ef2a32c3c92d4b8cec6665a.json) · `bnbc:2020:p06:chapter:11:clause:11.6.3`
+- [Construction](../records/bf/bf48f46cf0e0d78c89e6b4386fe0a9aa03d4de7040706b1273d046029058dc47.json) · `bnbc:2020:p06:chapter:11:clause:11.17.3`
+- [Constructional Method](../records/1f/1f0a317265af72856dba82690554ddf0d018b771e39bfaebd9090be91da61b3a.json) · `bnbc:2020:p06:chapter:11:clause:11.19.4`
+- [Control measures consist in isolating or sealing off the building from termites](../records/74/7433e98908d95abd84153eba9ecf38c538cbf6242bcbc164d1abe2b9c19db10b.json) · `bnbc:2020:p06:chapter:11:clause:11.19.1.1`
+- [Cores](../records/43/43f0b2a2f0d05bf15eac8b3b023315b6bddf3118c9ff55c0e9728b2525489188.json) · `bnbc:2020:p06:chapter:11:clause:11.16.2`
+- [Defects to the extent specified in Table 6.11.8 shall be permissible.](../records/03/03adbd584947e1098257c8dea659e646ddbab3335edfb6bd08237c0a08e1f62b.json) · `bnbc:2020:p06:chapter:11:clause:11.4.6.2.2`
+- [Definitions Related to Defects in Timber](../records/c1/c1ae0fe1dbae746ce86e74bab5a410d3b944b04ecd98e962ef7e2368b779496c.json) · `bnbc:2020:p06:chapter:11:clause:11.2.3`
+- [Deflection](../records/44/447d6a5786b7f0e12626cc189703d8c5f09522f2d084d442b74b74b5215e4a65.json) · `bnbc:2020:p06:chapter:11:clause:11.6.6.9`
+- [Depth](../records/80/801833d567513664cb62a5ee7f21635fff3348ce5289d23fa80a93d41eafcd2d.json) · `bnbc:2020:p06:chapter:11:clause:11.6.6.6`
+- [Design](../records/bd/bd46c88eb4fd1c700e80315cc3545a6611a1dd302d96c23f98e42a006737aba6.json) · `bnbc:2020:p06:chapter:11:clause:11.13.2`
+- [Design](../records/12/12de2519bb5f7a4d44778af07dfcce1c0e78d44154a470257481a6b45ca511ab.json) · `bnbc:2020:p06:chapter:11:clause:11.15.2`
+- [Design Considerations](../records/7a/7a53c6ef2bd42061d0a0982e5398b93b8c1462a3cbd7d85c17f7810779af9979.json) · `bnbc:2020:p06:chapter:11:clause:11.10.1.4`
+- [Design considerations](../records/60/60858203102fc64453d8d300da211fd4f7632a5f63e62405d412ca0dfbbffdfd.json) · `bnbc:2020:p06:chapter:11:clause:11.10.2.4`
+- [Design Considerations](../records/bc/bc2b4a91e6528965ee7107f619acb502cd47335cf30c2c477a28f22c29642f22.json) · `bnbc:2020:p06:chapter:11:clause:11.6`
+- [Design Considerations](../records/74/7495d50e6e376a974b23e597e3e9bcb208c342ace4e861fb9073f82f081d6e93.json) · `bnbc:2020:p06:chapter:11:clause:11.7.7`
+- [Design Considerations](../records/fa/fa43a0f79fef9314b0f488bf7ef176b7651263a408862da7b36ec0f3d36e3516.json) · `bnbc:2020:p06:chapter:11:clause:11.8.3`

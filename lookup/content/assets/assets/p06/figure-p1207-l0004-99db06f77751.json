@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    125.99456,
+    623.6823,
+    486.00957,
+    632.6823
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 4,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.G.4:at:pdf-1207-line-0004-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.G.4",
+  "official_reference_id": "bnbc:2020:p06:figure:6.G.4",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1207,
+  "raw_line_sha256": "43baedd5443a9041e67732fb0e639565812c164506738bc170bbe5299a603150",
+  "raw_page": "raw/part-06/page-1207.json",
+  "raw_page_sha256": "df752615e82e586da1c39b54f171867bbe7b133423c11cc200a29a3c4f3669f3",
+  "raw_text": "Figure 6.G.4 Normalised Curves for Load Transfer in End Bearing vs Settlement for Drilled",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1207-l0004-99db06f77751.png",
+    "pdf_page": 1207,
+    "pixel_bbox": [
+      377,
+      1140,
+      1459,
+      1899
+    ],
+    "pixels": [
+      1082,
+      759
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "fb1bd3ff108c15151100b9c70c5b0be1e0b456c007624d6bdcd0dc539f75fd02",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    125.99456,
+    380.04,
+    486.00957,
+    632.6823
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:G:clause:G.4"
+  ],
+  "text_offset": 0
+}

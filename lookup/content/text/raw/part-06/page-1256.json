@@ -1,0 +1,1557 @@
+{
+  "clean_text": "4304 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nJ.10.9 Pile Caps\nJ.10.9.1 Pile caps shall be designed either by bending theory or by truss analogy.\nJ.10.9.2 Truss analogy method\n(a) When truss method is used, the truss shall be of triangulated form, with a node at the\ncentre of loaded area. The lower nodes of the truss shall lie at the intersections of the\ncentre lines of the piles with the tensile reinforcement.\n(b) Where the truss method is used with widely spaced piles (spacing exceeding three\ntimes the pile diameter), only the reinforcement within a band width of 1.5 times the\npile diameter from the centre of a pile shall be considered to constitute a tension\nmember of the truss.\nJ.10.9.3 Beam shear in pile cap shall be checked at critical sections extending across\nthe full width of the cap. Critical sections shall be assumed to be located at 20% of the\ndiameter of the pile inside the face of the pile. The total force from all the piles with\ncentres lying outside this line shall be considered to constitute the shear force on this\nsection.\nThe shear force on the critical section shall not exceed , where\n; ;4\nV 0.4 fbd2d/a  (6.J.41)\nc c v\nin which shall be greater than or equal to 1.0, is the distance from the face of\n2D/(cid:26)! (cid:26)!\nthe column to the critical section as defined above, and shall be taken as the full width\nB\nof the critical section if the spacing of the piles is less than or equal to 3 times the pile\ndiameter , otherwise shall be equal to 3 times the pile diameter.\nD{ B\nJ.10.9.4 Punching Shear: A check shall be made to ensure that the shear stress\ncalculated at the perimeter of the column for the working loads does not exceed 0.4 f \nc\nor 2.5 N/mm2, whichever is the smaller. In addition, if the spacing of the piles is greater\nthan 3 times the pile diameter, punching shear shall be checked on the perimeter defined\nin Sec. J.10.9.3, in accordance with Sec 6.4.10.\nJ.10.9.5 Anchorage: The tension reinforcement shall be provided with full anchorage\nin accordance with Sec 8.2.\nBNBC 2020 Part VI Appendix",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.25666,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.25666,
+            83.8923
+          ],
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0,
+          "text": "4304evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "4304 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        101.0214,
+        202.23566,
+        110.9814
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            101.0214,
+            202.23566,
+            110.9814
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "J.10.9PileCaps"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "J.10.9 Pile Caps"
+    },
+    {
+      "bbox": [
+        125.9999,
+        123.04891,
+        451.0181,
+        132.92321
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            123.04891,
+            451.0181,
+            132.92321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "J.10.9.1Pilecapsshallbedesignedeitherbybendingtheoryorbytrussanalogy."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "J.10.9.1 Pile caps shall be designed either by bending theory or by truss analogy."
+    },
+    {
+      "bbox": [
+        126.0009,
+        145.12921,
+        250.68688,
+        155.00321
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            145.12921,
+            250.68688,
+            155.00321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "J.10.9.2Trussanalogymethod"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "J.10.9.2 Truss analogy method"
+    },
+    {
+      "bbox": [
+        126.00043,
+        166.15998,
+        485.80772,
+        176.96321
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00043,
+            166.15998,
+            137.47409,
+            176.71998
+          ],
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56,
+          "text": "(a)"
+        },
+        {
+          "bbox": [
+            144.00016,
+            167.08921,
+            485.80772,
+            176.96321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "Whentrussmethodisused,thetrussshallbeoftriangulatedform,withanodeatthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 3,
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "(a) When truss method is used, the truss shall be of triangulated form, with a node at the"
+    },
+    {
+      "bbox": [
+        144.00016,
+        183.04911,
+        485.80609,
+        192.92321
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00016,
+            183.04911,
+            485.80609,
+            192.92321
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "centreofloadedarea.Thelowernodesofthetrussshalllieattheintersectionsofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "centre of loaded area. The lower nodes of the truss shall lie at the intersections of the"
+    },
+    {
+      "bbox": [
+        143.9999,
+        199.12911,
+        361.25937,
+        209.00311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            199.12911,
+            361.25937,
+            209.00311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "centrelinesofthepileswiththetensilereinforcement."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 49,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "centre lines of the piles with the tensile reinforcement."
+    },
+    {
+      "bbox": [
+        126.00016,
+        220.15988,
+        485.92444,
+        230.96311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00016,
+            220.15988,
+            137.95386,
+            230.71988
+          ],
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56,
+          "text": "(b)"
+        },
+        {
+          "bbox": [
+            143.9999,
+            221.08911,
+            485.92444,
+            230.96311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "Wherethetrussmethodisusedwithwidelyspacedpiles(spacingexceedingthree"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 3,
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "(b) Where the truss method is used with widely spaced piles (spacing exceeding three"
+    },
+    {
+      "bbox": [
+        143.9999,
+        237.04911,
+        485.80633,
+        246.92311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            237.04911,
+            485.80633,
+            246.92311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "timesthepilediameter),onlythereinforcementwithinabandwidthof1.5timesthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "times the pile diameter), only the reinforcement within a band width of 1.5 times the"
+    },
+    {
+      "bbox": [
+        143.99491,
+        253.12911,
+        485.99929,
+        263.00311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99491,
+            253.12911,
+            485.99929,
+            263.00311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "pilediameterfromthecentreofapileshallbeconsideredtoconstituteatension"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "pile diameter from the centre of a pile shall be considered to constitute a tension"
+    },
+    {
+      "bbox": [
+        143.9999,
+        269.08911,
+        226.02182,
+        278.96311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            269.08911,
+            226.02182,
+            278.96311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "memberofthetruss."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 17,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "member of the truss."
+    },
+    {
+      "bbox": [
+        126.00016,
+        291.04911,
+        485.86582,
+        300.92311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00016,
+            291.04911,
+            485.86582,
+            300.92311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "J.10.9.3Beamshearinpilecapshallbecheckedatcriticalsectionsextendingacross"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "J.10.9.3 Beam shear in pile cap shall be checked at critical sections extending across"
+    },
+    {
+      "bbox": [
+        126.00016,
+        307.12911,
+        485.9242,
+        317.00311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00016,
+            307.12911,
+            485.9242,
+            317.00311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "thefullwidthofthecap.Criticalsectionsshallbeassumedtobelocatedat20%ofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "the full width of the cap. Critical sections shall be assumed to be located at 20% of the"
+    },
+    {
+      "bbox": [
+        125.99885,
+        323.08911,
+        485.99889,
+        332.96311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99885,
+            323.08911,
+            485.99889,
+            332.96311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "diameterofthepileinsidethefaceofthepile.Thetotalforcefromallthepileswith"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "diameter of the pile inside the face of the pile. The total force from all the piles with"
+    },
+    {
+      "bbox": [
+        125.99885,
+        339.04911,
+        485.86395,
+        348.92311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99885,
+            339.04911,
+            485.86395,
+            348.92311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "centreslyingoutsidethislineshallbeconsideredtoconstitutetheshearforceonthis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "centres lying outside this line shall be considered to constitute the shear force on this"
+    },
+    {
+      "bbox": [
+        125.99885,
+        355.12911,
+        156.66202,
+        365.00311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99885,
+            355.12911,
+            156.66202,
+            365.00311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "section."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "section."
+    },
+    {
+      "bbox": [
+        125.99885,
+        377.08911,
+        400.73424,
+        386.96311
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99885,
+            377.08911,
+            355.2034,
+            386.96311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "Theshearforceonthecriticalsectionshallnotexceed"
+        },
+        {
+          "bbox": [
+            371.51848,
+            377.08911,
+            373.98229,
+            386.96311
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.874,
+          "text": ","
+        },
+        {
+          "bbox": [
+            376.55898,
+            377.08911,
+            400.73424,
+            386.96311
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "where"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 52,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.874
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "The shear force on the critical section shall not exceed , where"
+    },
+    {
+      "bbox": [
+        190.67873,
+        384.71348,
+        365.84907,
+        395.27348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            190.67873,
+            384.71348,
+            364.54575,
+            395.27348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": ";;"
+        },
+        {
+          "bbox": [
+            362.03852,
+            386.90948,
+            365.84907,
+            394.46948
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 2,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "; ;4"
+    },
+    {
+      "bbox": [
+        198.60331,
+        413.33409,
+        484.59996,
+        426.92301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.60331,
+            415.99392,
+            204.79195,
+            426.14192
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.148,
+          "text": "V"
+        },
+        {
+          "bbox": [
+            212.6389,
+            416.03451,
+            218.19957,
+            426.18251
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.148,
+          "text": ""
+        },
+        {
+          "bbox": [
+            220.91914,
+            415.99392,
+            225.9835,
+            426.14192
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 10.148,
+          "text": "0"
+        },
+        {
+          "bbox": [
+            226.19909,
+            413.92373,
+            234.64644,
+            424.07173
+          ],
+          "font": "LBTENR+Arial,Italic",
+          "size": 10.148,
+          "text": ".4"
+        },
+        {
+          "bbox": [
+            244.80124,
+            415.99392,
+            247.61703,
+            426.14192
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.148,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            250.43894,
+            415.43451,
+            252.94074,
+            425.58251
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 10.148,
+          "text": ""
+        },
+        {
+          "bbox": [
+            253.56078,
+            415.99392,
+            263.6895,
+            426.14192
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.148,
+          "text": "bd"
+        },
+        {
+          "bbox": [
+            265.1999,
+            413.33409,
+            268.66928,
+            426.78609
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 13.452,
+          "text": ""
+        },
+        {
+          "bbox": [
+            268.55845,
+            415.99392,
+            273.62281,
+            426.14192
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 10.148,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            273.95986,
+            415.99392,
+            279.02422,
+            426.14192
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.148,
+          "text": "d"
+        },
+        {
+          "bbox": [
+            279.23912,
+            413.92373,
+            282.0549,
+            424.07173
+          ],
+          "font": "LBTENR+Arial,Italic",
+          "size": 10.148,
+          "text": "/"
+        },
+        {
+          "bbox": [
+            282.23941,
+            415.99392,
+            287.30377,
+            426.14192
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.148,
+          "text": "a"
+        },
+        {
+          "bbox": [
+            293.2799,
+            413.33409,
+            296.74928,
+            426.78609
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 13.452,
+          "text": ""
+        },
+        {
+          "bbox": [
+            453.95852,
+            417.04901,
+            484.59996,
+            426.92301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "(6.J.41)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 2,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 10.148
+        },
+        {
+          "characters": 3,
+          "font": "LBTENR+Arial,Italic",
+          "size": 10.148
+        },
+        {
+          "characters": 6,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 10.148
+        },
+        {
+          "characters": 2,
+          "font": "VYVCCJ+Symbol",
+          "size": 10.148
+        },
+        {
+          "characters": 2,
+          "font": "VYVCCJ+Symbol",
+          "size": 13.452
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "V 0.4 fbd2d/a  (6.J.41)"
+    },
+    {
+      "bbox": [
+        204.95952,
+        420.50547,
+        291.13276,
+        428.11647
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            204.95952,
+            420.50547,
+            291.13276,
+            428.11647
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.611,
+          "text": "ccv"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.611
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "c c v"
+    },
+    {
+      "bbox": [
+        126.00256,
+        451.12901,
+        484.47728,
+        461.00301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00256,
+            451.12901,
+            484.47728,
+            461.00301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "inwhichshallbegreaterthanorequalto1.0,isthedistancefromthefaceof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "in which shall be greater than or equal to 1.0, is the distance from the face of"
+    },
+    {
+      "bbox": [
+        163.8016,
+        458.75338,
+        356.10493,
+        469.31338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            163.8016,
+            458.75338,
+            187.07745,
+            469.31338
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "2D/(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        },
+        {
+          "bbox": [
+            187.08129,
+            460.94938,
+            191.34457,
+            468.50938
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "!"
+        },
+        {
+          "bbox": [
+            345.96184,
+            458.75338,
+            351.83258,
+            469.31338
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)"
+        },
+        {
+          "bbox": [
+            351.84164,
+            460.94938,
+            356.10493,
+            468.50938
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "!"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 19,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "2D/(cid:26)! (cid:26)!"
+    },
+    {
+      "bbox": [
+        126.00195,
+        467.08901,
+        484.44578,
+        476.96301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00195,
+            467.08901,
+            484.44578,
+            476.96301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "thecolumntothecriticalsectionasdefinedabove,andshallbetakenasthefullwidth"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "the column to the critical section as defined above, and shall be taken as the full width"
+    },
+    {
+      "bbox": [
+        351.72126,
+        474.71338,
+        357.40229,
+        485.27338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            351.72126,
+            474.71338,
+            357.40229,
+            485.27338
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "B"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "B"
+    },
+    {
+      "bbox": [
+        126.00195,
+        483.04901,
+        484.36616,
+        492.92301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00195,
+            483.04901,
+            484.36616,
+            492.92301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "ofthecriticalsectionifthespacingofthepilesislessthanorequalto3timesthepile"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "of the critical section if the spacing of the piles is less than or equal to 3 times the pile"
+    },
+    {
+      "bbox": [
+        126.00078,
+        499.12901,
+        401.10061,
+        509.00301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00078,
+            499.12901,
+            401.10061,
+            509.00301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "diameter,otherwiseshallbeequalto3timesthepilediameter."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 54,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "diameter , otherwise shall be equal to 3 times the pile diameter."
+    },
+    {
+      "bbox": [
+        163.43951,
+        506.75338,
+        229.36172,
+        517.31338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            163.43951,
+            506.75338,
+            169.55267,
+            517.31338
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "D"
+        },
+        {
+          "bbox": [
+            169.55986,
+            508.94938,
+            174.30606,
+            516.50938
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "{"
+        },
+        {
+          "bbox": [
+            223.6807,
+            506.75338,
+            229.36172,
+            517.31338
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "B"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 2,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "D{ B"
+    },
+    {
+      "bbox": [
+        126.00064,
+        521.08901,
+        485.86534,
+        530.96301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00064,
+            521.08901,
+            485.86534,
+            530.96301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "J.10.9.4PunchingShear:Acheckshallbemadetoensurethattheshearstress"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "J.10.9.4 Punching Shear: A check shall be made to ensure that the shear stress"
+    },
+    {
+      "bbox": [
+        125.99904,
+        537.04901,
+        482.25454,
+        547.1881
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99904,
+            537.04901,
+            449.75701,
+            546.92301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "calculatedattheperimeterofthecolumnfortheworkingloadsdoesnotexceed"
+        },
+        {
+          "bbox": [
+            454.07966,
+            539.9881,
+            457.67246,
+            547.1881
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 7.2,
+          "text": "0"
+        },
+        {
+          "bbox": [
+            458.9998,
+            538.5193,
+            460.9974,
+            545.7193
+          ],
+          "font": "LBTENR+Arial,Italic",
+          "size": 7.2,
+          "text": "."
+        },
+        {
+          "bbox": [
+            461.6398,
+            539.4094,
+            465.13594,
+            545.7094
+          ],
+          "font": "LBTENR+Arial,Italic",
+          "size": 6.3,
+          "text": "4"
+        },
+        {
+          "bbox": [
+            475.4398,
+            539.9881,
+            477.4374,
+            547.1881
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.2,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            480.4797,
+            539.6569,
+            482.25454,
+            546.8569
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 7.2,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 7.2
+        },
+        {
+          "characters": 66,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        },
+        {
+          "characters": 1,
+          "font": "LBTENR+Arial,Italic",
+          "size": 6.3
+        },
+        {
+          "characters": 1,
+          "font": "LBTENR+Arial,Italic",
+          "size": 7.2
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 7.2
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 7.2
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "calculated at the perimeter of the column for the working loads does not exceed 0.4 f "
+    },
+    {
+      "bbox": [
+        478.7998,
+        543.2011,
+        481.19284,
+        548.6011
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            478.7998,
+            543.2011,
+            481.19284,
+            548.6011
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 5.4,
+          "text": "c"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 5.4
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "c"
+    },
+    {
+      "bbox": [
+        125.9999,
+        552.3133,
+        485.79303,
+        563.00301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            553.12901,
+            178.42621,
+            563.00301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "or2.5N/mm"
+        },
+        {
+          "bbox": [
+            178.44007,
+            552.3133,
+            181.67392,
+            558.7933
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            181.67991,
+            553.12901,
+            485.79303,
+            563.00301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": ",whicheveristhesmaller.Inaddition,ifthespacingofthepilesisgreater"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        },
+        {
+          "characters": 74,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "or 2.5 N/mm2, whichever is the smaller. In addition, if the spacing of the piles is greater"
+    },
+    {
+      "bbox": [
+        125.9999,
+        569.08901,
+        485.87858,
+        578.96301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            569.08901,
+            485.87858,
+            578.96301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "than3timesthepilediameter,punchingshearshallbecheckedontheperimeterdefined"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "than 3 times the pile diameter, punching shear shall be checked on the perimeter defined"
+    },
+    {
+      "bbox": [
+        126.00089,
+        585.04901,
+        314.58105,
+        594.92301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00089,
+            585.04901,
+            314.58105,
+            594.92301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "inSec.J.10.9.3,inaccordancewithSec6.4.10."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "in Sec. J.10.9.3, in accordance with Sec 6.4.10."
+    },
+    {
+      "bbox": [
+        126.00089,
+        607.12901,
+        485.80904,
+        617.00301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00089,
+            607.12901,
+            485.80904,
+            617.00301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "J.10.9.5Anchorage:Thetensionreinforcementshallbeprovidedwithfullanchorage"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "J.10.9.5 Anchorage: The tension reinforcement shall be provided with full anchorage"
+    },
+    {
+      "bbox": [
+        126.00089,
+        623.08901,
+        235.9802,
+        632.96301
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00089,
+            623.08901,
+            235.9802,
+            632.96301
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874,
+          "text": "inaccordancewithSec8.2."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.874
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "in accordance with Sec 8.2."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.00301,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.00301,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIAppendix"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 36,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Appendix"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 1256,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "4304 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   J.10.9 Pile Caps J.10.9.1 Pile caps shall be designed either by bending theory or by truss analogy.   J.10.9.2 Truss analogy method (a) When truss method is used, the truss shall be of triangulated form, with a node at the centre of loaded area. The lower nodes of the truss shall lie at the intersections of the centre lines of the piles with the tensile reinforcement. (b) Where the truss method is used with widely spaced piles (spacing exceeding three times the pile diameter), only the reinforcement within a band width of 1.5 times the pile diameter from the centre of a pile shall be considered to constitute a tension member of the truss.  J.10.9.3 Beam shear in pile cap shall be checked at critical sections extending across the full width of the cap. Critical sections shall be assumed to be located at 20% of the diameter of the pile inside the face of the pile. The total force from all the piles with centres lying outside this line shall be considered to constitute the shear force on this section. The shear force ;  on the critical section shall not exceed ;4  , where  vccadbdfV/.420 (6.J.41) in which 2D/(cid:26)!  shall be greater than or equal to 1.0, (cid:26)! is the distance from the face of the column to the critical section as defined above, and B shall be taken as the full width of the critical section if the spacing of the piles is less than or equal to 3 times the pile diameter D{ , otherwise B shall be equal to 3 times the pile diameter. J.10.9.4 Punching Shear: A check shall be made to ensure that the shear stress calculated at the perimeter of the column for the working loads does not exceed cf4.0or 2.5 N/mm2, whichever is the smaller. In addition, if the spacing of the piles is greater than 3 times the pile diameter, punching shear shall be checked on the perimeter defined in Sec. J.10.9.3, in accordance with Sec 6.4.10. J.10.9.5 Anchorage:  The tension reinforcement shall be provided with full anchorage in accordance with Sec 8.2. BNBC 2020Part VIAppendix",
+  "raw_text": "4304 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nJ.10.9 Pile Caps\nJ.10.9.1 Pile caps shall be designed either by bending theory or by truss analogy.\nJ.10.9.2 Truss analogy method\n(a) When truss method is used, the truss shall be of triangulated form, with a node at the\ncentre of loaded area. The lower nodes of the truss shall lie at the intersections of the\ncentre lines of the piles with the tensile reinforcement.\n(b) Where the truss method is used with widely spaced piles (spacing exceeding three\ntimes the pile diameter), only the reinforcement within a band width of 1.5 times the\npile diameter from the centre of a pile shall be considered to constitute a tension\nmember of the truss.\nJ.10.9.3 Beam shear in pile cap shall be checked at critical sections extending across\nthe full width of the cap. Critical sections shall be assumed to be located at 20% of the\ndiameter of the pile inside the face of the pile. The total force from all the piles with\ncentres lying outside this line shall be considered to constitute the shear force on this\nsection.\nThe shear force on the critical section shall not exceed , where\n; ;4\nV 0.4 fbd2d/a  (6.J.41)\nc c v\nin which shall be greater than or equal to 1.0, is the distance from the face of\n2D/(cid:26)! (cid:26)!\nthe column to the critical section as defined above, and shall be taken as the full width\nB\nof the critical section if the spacing of the piles is less than or equal to 3 times the pile\ndiameter , otherwise shall be equal to 3 times the pile diameter.\nD{ B\nJ.10.9.4 Punching Shear: A check shall be made to ensure that the shear stress\ncalculated at the perimeter of the column for the working loads does not exceed 0.4 f \nc\nor 2.5 N/mm2, whichever is the smaller. In addition, if the spacing of the piles is greater\nthan 3 times the pile diameter, punching shear shall be checked on the perimeter defined\nin Sec. J.10.9.3, in accordance with Sec 6.4.10.\nJ.10.9.5 Anchorage: The tension reinforcement shall be provided with full anchorage\nin accordance with Sec 8.2.\nBNBC 2020 Part VI Appendix",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

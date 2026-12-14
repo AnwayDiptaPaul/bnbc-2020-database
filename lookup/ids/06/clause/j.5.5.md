@@ -1,0 +1,1 @@
+- [Shear Strength of Slabs](../../../records/38/385f537c2819ee6c20e278b4fb40d52ca920dc2ea5882a164ac361218f22a550.json) · PDF 1249

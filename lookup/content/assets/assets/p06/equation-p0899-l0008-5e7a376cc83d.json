@@ -1,0 +1,293 @@
+{
+  "bbox": [
+    275.99962,
+    219.8216,
+    486.07206,
+    229.7816
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 8,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.247:at:pdf-0899-line-0008",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.247",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.247",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 899,
+  "raw_line_sha256": "fbf74ceaf46a7fa1d873b6cf8815b88bdaa6e15b8a350f6b542bd2525f2672f0",
+  "raw_page": "raw/part-06/page-0899.json",
+  "raw_page_sha256": "61e7c64a8a67a29325ba53b47a69a912ec2e6a171464df9db6b0a305bad35554",
+  "raw_text": "(cid:21) (6.10.247)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9989,
+        137.6217,
+        485.97519,
+        147.5817
+      ],
+      "line": 4,
+      "text": "Connections subject to branch axial load, branch in-plane bending moment, and branch"
+    },
+    {
+      "bbox": [
+        125.9989,
+        154.9017,
+        486.01873,
+        164.8617
+      ],
+      "line": 5,
+      "text": "out-of-plane bending moment, or any combination of these load effects, should satisfy the"
+    },
+    {
+      "bbox": [
+        125.9989,
+        172.1817,
+        167.25581,
+        182.1417
+      ],
+      "line": 6,
+      "text": "following."
+    },
+    {
+      "bbox": [
+        125.9989,
+        192.4617,
+        325.58566,
+        202.4217
+      ],
+      "line": 7,
+      "text": "For design according to Section 10.2.3.3 (LRFD):"
+    },
+    {
+      "bbox": [
+        275.99962,
+        219.8216,
+        486.07206,
+        229.7816
+      ],
+      "line": 8,
+      "text": "(cid:21) (6.10.247)"
+    },
+    {
+      "bbox": [
+        206.39985,
+        223.8938,
+        267.23601,
+        231.9339
+      ],
+      "line": 9,
+      "text": "M¢ \"¢ b§"
+    },
+    {
+      "bbox": [
+        255.35917,
+        228.35468,
+        260.19054,
+        234.83468
+      ],
+      "line": 10,
+      "text": "."
+    },
+    {
+      "bbox": [
+        197.99984,
+        231.3938,
+        404.38621,
+        242.4339
+      ],
+      "line": 11,
+      "text": "¯ ±+¯ ± +((cid:23)(cid:29)EFM/∅(cid:23)(cid:11)EFM)— 1.0"
+    },
+    {
+      "bbox": [
+        203.39956,
+        235.8938,
+        270.11672,
+        243.9339
+      ],
+      "line": 12,
+      "text": "∅M¨ ∅\"¨ b§"
+    },
+    {
+      "bbox": [
+        258.24069,
+        240.35468,
+        263.07205,
+        246.83468
+      ],
+      "line": 13,
+      "text": "."
+    },
+    {
+      "bbox": [
+        125.99118,
+        245.7416,
+        155.11914,
+        255.7016
+      ],
+      "line": 14,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        179.15897,
+        266.8616,
+        460.20987,
+        276.8216
+      ],
+      "line": 15,
+      "text": "= required axial strength in branch, using LRFD load combinations, N"
+    },
+    {
+      "bbox": [
+        143.9989,
+        278.2706,
+        176.25593,
+        288.8306
+      ],
+      "line": 16,
+      "text": "H(cid:29) =H(cid:24)"
+    },
+    {
+      "bbox": [
+        163.80058,
+        288.3416,
+        356.11063,
+        298.3016
+      ],
+      "line": 17,
+      "text": "= design strength obtained from Sec 10.11.2.2.2"
+    },
+    {
+      "bbox": [
+        146.52048,
+        299.7506,
+        163.41775,
+        310.3106
+      ],
+      "line": 18,
+      "text": "ϕH(cid:11)"
+    },
+    {
+      "bbox": [
+        170.04046,
+        309.8216,
+        485.88745,
+        319.7816
+      ],
+      "line": 19,
+      "text": "= required in-plane flexural strength in branch, using LRFD load combinations,"
+    },
+    {
+      "bbox": [
+        144.00003,
+        321.2306,
+        169.51601,
+        331.7906
+      ],
+      "line": 20,
+      "text": "(cid:23)(cid:29)E(cid:3)M"
+    },
+    {
+      "bbox": [
+        144.00003,
+        327.4616,
+        172.40343,
+        337.4216
+      ],
+      "line": 21,
+      "text": "N-mm."
+    },
+    {
+      "bbox": [
+        180.83924,
+        348.5816,
+        373.14923,
+        358.5416
+      ],
+      "line": 22,
+      "text": "= design strength obtained from Sec 10.11.3.2.2"
+    },
+    {
+      "bbox": [
+        143.99904,
+        359.9906,
+        177.79396,
+        370.5506
+      ],
+      "line": 23,
+      "text": "ϕ(cid:23)(cid:11)E(cid:3)M"
+    },
+    {
+      "bbox": [
+        177.95962,
+        369.9416,
+        485.96352,
+        379.9016
+      ],
+      "line": 24,
+      "text": "= required out-of-plane flexural strength in branch, using LRFD load"
+    },
+    {
+      "bbox": [
+        143.99947,
+        381.3506,
+        171.31549,
+        391.9106
+      ],
+      "line": 25,
+      "text": "(cid:23)(cid:29)EFM"
+    },
+    {
+      "bbox": [
+        143.99847,
+        387.5816,
+        231.33653,
+        397.5416
+      ],
+      "line": 26,
+      "text": "combinations, N-mm."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0899-l0008-5e7a376cc83d.png",
+    "pdf_page": 899,
+    "pixel_bbox": [
+      367,
+      587,
+      1506,
+      738
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "e478aed9db9fc72991dd8bffc76db5a00aabe927bb0bf7ff0984242d9db931ea",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    195.8216,
+    501.84,
+    245.7816
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.11.3.2.4"
+  ],
+  "transcription_status": "not_transcribed"
+}

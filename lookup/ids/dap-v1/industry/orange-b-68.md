@@ -1,0 +1,1 @@
+- [Orange B 68 · Battery assembly](../../../records/69/69ad10b26bd9dba9d1b46c6517736233f66ec5bc4c34a2d03b3a0234e7e7663a.json) · PDF 478

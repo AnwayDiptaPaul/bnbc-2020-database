@@ -1,0 +1,42 @@
+# related-documents
+
+- [7.2.2 পরিকল্পনা হালনাগাদকরণ (Plan Review and Update)](../records/09/092110400c7a9c387b21b9e694e40c4250467dc966e8981a97745e9a41311d46.json) · `dap:2022-2035:v1:pdf:0391`
+- [7.2.2 পরিকল্পনা হালনাগাদকরণ (Plan Review and Update)](../records/c5/c57f960163b47f34fa4d910bbfbcbd0bc83d71bdbca55fbb13e5d6008ede6893.json) · `dap:2022-2035:v1:pdf:0391:region:008`
+- [7.2.3 ডেটাবেস হালনাগাদকরণ](../records/8b/8b646e9361faf90f287831aa984063cf67708669ac424b5114f7c98d48e9f932.json) · `dap:2022-2035:v1:pdf:0392`
+- [7.2.3 ডেটাবেস হালনাগাদকরণ](../records/aa/aaea7de70f071df49c16e9cc947caf973688682cad8569a04eddd41199479c91.json) · `dap:2022-2035:v1:pdf:0392:region:003`
+- [7.3 জনমত যাচাই (PUBLIC HEARING)](../records/6d/6d3cfa06882461a622d631435ca5ceefbbc2e9c6eff4c03b6755b711fa55b714.json) · `dap:2022-2035:v1:pdf:0392:region:008`
+- [7.4 সংবেদনশীল এলাকা সংরক্ষণে উন্নয়ন স্বত্ব বিনিময় (TRANSFER OF DEVELOPMENT RIGHTS)](../records/fc/fce85822c1699130d375ad9e895dd1b3070693edaf586bf460547041f6c9d94b.json) · `dap:2022-2035:v1:pdf:0393`
+- [7.4 সংবেদনশীল এলাকা সংরক্ষণে উন্নয়ন স্বত্ব বিনিময় (TRANSFER OF DEVELOPMENT RIGHTS)](../records/2b/2bd69e36cde2855484d514d2b6aba39a26eb721ba28782571d4ef3ade532819a.json) · `dap:2022-2035:v1:pdf:0393:region:000`
+- [7.4.1 উন্নয়ন স্বত্ব বিনিময়: মূ ল ধারণা](../records/91/91b0ca7cfad6d83ea0842c71be73737b9be07de4c40333cdc4bd5d8e33ee6cf1.json) · `dap:2022-2035:v1:pdf:0393:region:003`
+- [7.4.2 উন্নয়ন স্বত্ব বিনিময় পদ্ধতি](../records/dd/dd9c2391a67f171bf36184876b98d9fb6119b705137b004d42200633ffcc36ae.json) · `dap:2022-2035:v1:pdf:0393:region:007`
+- [7.4.3 উন্নয়ন স্বত্ব বিনিময় প্রয়�োগ ক�ৌশল](../records/f9/f9a4b6ef8196ba7c0ffea461e500d775aeeb2b2a41259116a0f481ff9f7cc0b2.json) · `dap:2022-2035:v1:pdf:0394`
+- [7.4.3 উন্নয়ন স্বত্ব বিনিময় প্রয়�োগ ক�ৌশল](../records/7a/7a6a4a332803d1b8204e99f74a41ff30aebddae28924d2dfb7ec38756ee90b10.json) · `dap:2022-2035:v1:pdf:0394:region:002`
+- [7.4.3.1 উন্নয়ন স্বত্ব বিনিময় নীতি](../records/49/49ddbc24f7f2d55e5c58e8247e3d4d1785684202e7e7678ae09f40494e66ed9c.json) · `dap:2022-2035:v1:pdf:0394:region:003`
+- [7.4.3.2 কৃ ষি এলাকায় উন্নয়ন স্বত্ব বিক্রির প্রক্রিয়া](../records/29/29f33b00decd781fe519dfe295e5345a634d7804853a28f251b5d3b67ac89c90.json) · `dap:2022-2035:v1:pdf:0395:region:002`
+- [7.4.3.4 উন্নয়ন স্বত্ব ক্রয়ের প্রক্রিয়া](../records/9e/9eba4c3bdd36193a354122a8b89c94bea391d2860fd64e046ba48b21fc5e844e.json) · `dap:2022-2035:v1:pdf:0397`
+- [7.4.3.4 উন্নয়ন স্বত্ব ক্রয়ের প্রক্রিয়া](../records/e9/e99f898d2e522b8b4699ab3637288b2129ff0ad0d7f1c1ce095cdaf5237f99e9.json) · `dap:2022-2035:v1:pdf:0397:region:000`
+- [7.4.3.5 সু পারিশ](../records/34/346ad26ad1befd49d81f64e8acf7868322f50333f38f88233217866ae4d0c145.json) · `dap:2022-2035:v1:pdf:0397:region:024`
+- [7.5 পরিকল্পনা বাস্তবায়নের বিভিন্ন সহায়ক ক�ৌশল](../records/0d/0d0915ba48212c64175ec74e869a638718cac9a0bcd3bb55306ee5e90234110f.json) · `dap:2022-2035:v1:pdf:0398`
+- [7.5 পরিকল্পনা বাস্তবায়নের বিভিন্ন সহায়ক ক�ৌশল](../records/50/50c113b9ace2b4448619e942735f2b027ac1d48729dda5606b5fdef618c9b20a.json) · `dap:2022-2035:v1:pdf:0398:region:004`
+- [7.5.1 ভূ মি পু নর্বিন্যাস (Land Readjustment)](../records/10/1023e0a3e88296171adc2a52242242e22c1e7c5c334eb829cc973394565a68c9.json) · `dap:2022-2035:v1:pdf:0398:region:006`
+- [7.5.2 · 7.5.2 সংস্কৃত ি সংবেদনশীল নগর এলাকা পু নর্গঠন (Culture-sensitive Urban Regeneration)](../records/87/87ba42ae0640eb8ff8e0b434004d4ea5b669fcf4aba2509621b6ed4fc4d1ae9e.json) · `dap:2022-2035:v1:pdf:0400:region:013:native-heading:000`
+- [7.5.2 ·   ভবন](../records/44/449fe049b6d89676a572f4d84c7b35fb207ac144f0ea64970ed3a25f891256b2.json) · `dap:2022-2035:v1:pdf:0400:region:013:native-heading:054`
+- [7.5.2 · অভীষ্ট জনগ�োষ্ঠী (Target Group):](../records/1b/1b3098d2da446aea6bc69100629ba552cd44916e230927f48172711dd64da09c.json) · `dap:2022-2035:v1:pdf:0400:region:013:native-heading:038`
+- [7.5.2 · জন্য বিশেষ নির্দেশনা অনুসরণ করতে হবে-](../records/a7/a7fe52e2b8a827e83f4f9b9413dece97b4e7e70f62f8255778f4e885900b9693.json) · `dap:2022-2035:v1:pdf:0400:region:013:native-heading:086`
+- [7.5.2 · নগর পুনঃউন্নয়ন প্রকল্পের ভ�ৌত ও ভ�ৌগ�োলিক বৈশিষ্ট্য:](../records/2f/2f85fd187ab347be26e0978f1fdef1354435e059ac0c5254c7359c0b25a7a8dc.json) · `dap:2022-2035:v1:pdf:0400:region:013:native-heading:044`
+- [7.5.2 · পরিবেশগত প্রভাব মূল্যায়ন (EIA):](../records/34/3468926526d8dbba4138b8d8179c01241ec9341a07b0c1db9dc5ef636386849a.json) · `dap:2022-2035:v1:pdf:0400:region:013:native-heading:040`
+- [7.5.2 · সম্ভাব্যতা যাচাই (Feasibility Study):](../records/d8/d89813906f1020ab1b4bcdd080719a46e95272da443b2be9e183b6d447068cdf.json) · `dap:2022-2035:v1:pdf:0400:region:013:native-heading:023`
+- [7.5.2 · ১.সম্ভাব্য এলাকা নির্বাচন এবং সম্ভাব্যতা যাচাই](../records/7f/7f6edeebe900eda9e2863426c136e9c8317a81ec8223cdf1cc08190700fce3b8.json) · `dap:2022-2035:v1:pdf:0400:region:013:native-heading:017`
+- [7.5.2 · ১০. সম্পত্তি হস্তান্তর:](../records/a8/a8c8c8124491fc701e9dee0b75b28d85d2e301c57c889db77fc19cfafe570128.json) · `dap:2022-2035:v1:pdf:0400:region:013:native-heading:090`
+- [7.5.2 · ১১. প্রকল্পের শেষে, পর্যবেক্ষণ এবং মূল্যায়ন:](../records/ee/ee89fe2208e025172fde279d6027b3f37a0238461522cac1705c204a71f8c3a6.json) · `dap:2022-2035:v1:pdf:0400:region:013:native-heading:092`
+- [7.5.2 · ৪. নগর পুনঃ উন্নয়ন পরিকল্পনা প্রতিষ্ঠা করা](../records/4c/4c7310cc435b0c6eb1a120e51c5412f9e779d723338d3f7a6d9f8c9dd084709b.json) · `dap:2022-2035:v1:pdf:0400:region:013:native-heading:042`
+- [7.5.2 · ৭. প্রকল্প ব্যবস্থাপনা কমিটির অনুম�োদন:](../records/27/270b15665e51da22d97335ecf48032443537036f2448c4e25ae12ce7dfe159ea.json) · `dap:2022-2035:v1:pdf:0400:region:013:native-heading:075`
+- [7.5.2 · ৮. চু ক্তি স্বাক্ষর:](../records/46/46afbfa13988f880019ae1345d4af2ec927acdc35607be2043d2c99d04f65280.json) · `dap:2022-2035:v1:pdf:0400:region:013:native-heading:077`
+- [7.5.2 · ৯. নির্মাণকাজ সম্পাদনা:](../records/31/3132dcd28be3bc5496f73752ad54eba37f3f3e3cba6aae71a06efa932eacaee0.json) · `dap:2022-2035:v1:pdf:0400:region:013:native-heading:083`
+- [7.5.2 সংস্কৃত ি সংবেদনশীল নগর এলাকা পু নর্গঠন (Culture-sensitive Urban Regeneration)](../records/49/49a30bb05fcc84338b000ac414deea5ed7a979f4a4c41e3057f11ac8ec22cfbf.json) · `dap:2022-2035:v1:pdf:0400:region:013`
+- [7.5.3 ভূ মি অধিগ্রহণ (Land Acquisition)](../records/0a/0a4fa00eefc737579f68a322a114bf620c8ddffb27d46193088c0968126a34f1.json) · `dap:2022-2035:v1:pdf:0403:region:014`
+- [7.5.4 প্রণ�োদক (Bonus or Incentive) অঞ্চলীকরণ](../records/13/133c0bcd6b96bb5e17ceebc9f07c98e6b07b4f8e7ec2b0b1894c099339438edd.json) · `dap:2022-2035:v1:pdf:0403:region:019`
+- [7.5.5 উন্নতি সাধন ফি (Betterment Fee)](../records/65/6502dd86104fcdfe927cc7669c8c195e3d82207efb813525aa69aa5c79eebd29.json) · `dap:2022-2035:v1:pdf:0404`
+- [7.5.5 উন্নতি সাধন ফি (Betterment Fee)](../records/70/70a3a494e82a0462e5a1d055c04e9b9c5ac61cf4eda7ccaf108a01caa9d3f664.json) · `dap:2022-2035:v1:pdf:0404:region:000`
+- [7.6 এলাকাভিত্তিক কর্মপরিকল্পনা প্রক্রিয়া](../records/0c/0cdaae9516e0b80620d0dabd300e62232f6c98b1b64cbef905119dfa39e45dcf.json) · `dap:2022-2035:v1:pdf:0405:region:002`
+- [7.7 অনু ম�োদনবিহীন ইমারত ব্যবস্থাপনা](../records/60/60c496f18be790baf323bf55c67d9b4d7ccbf036e13c83e1888146161b5d17c1.json) · `dap:2022-2035:v1:pdf:0407`

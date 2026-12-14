@@ -1,0 +1,42 @@
+# related-documents
+
+- [DAP infrastructure project 15 · ব্রিজ সংস্কার/পনঃ ু নির্মাণ](../records/3d/3d0bd3050123df95d250613e1bcfd55679416ed6bbd04211f780da7fbeeb26c0.json) · `dap:2022-2035:v1:pdf:0411:region:011:project:15`
+- [DAP infrastructure project 2 · অগ্রাধিকার ভিত্তিক হাসপাতাল নির্মাণ](../records/ff/ff82b1159d2978da3d5987d444b28d7bdf9b323794df68d2c0bb3935a9fdfdd3.json) · `dap:2022-2035:v1:pdf:0411:region:011:project:2`
+- [DAP infrastructure project 3 · নগর জীবনরেখা](../records/a6/a644e380a0f1b674442df742aa3431776970d897fe5e11ce7788003b88a2a363.json) · `dap:2022-2035:v1:pdf:0411:region:011:project:3`
+- [DAP infrastructure project 4 · আঞ্চলিক পার্ক](../records/00/00fe58fc3b6c514bb1d3899be93d017abb87089e4b68d3e915f5cf4e2ec7c7dc.json) · `dap:2022-2035:v1:pdf:0411:region:011:project:4`
+- [DAP infrastructure project 5 · জলকেন্দ্রিক পার্ক](../records/1e/1eb5e5d4aa32d48ac20e1ad301e4db87064337132c4dc096b0acc0d83e3a1676.json) · `dap:2022-2035:v1:pdf:0411:region:011:project:5`
+- [DAP infrastructure project 6 · ইক�ো পার্ক](../records/5d/5dcf75d1ade131d704861ac67aacd12349670613b34cf13fb8554fd4bf3f3f63.json) · `dap:2022-2035:v1:pdf:0411:region:011:project:6`
+- [DAP infrastructure project 7 · অন্যান্য পার্ক](../records/10/101b2de7d43e3579478eb76f9fea2bd6f0435c90d6fced598a1b4f56d8393668.json) · `dap:2022-2035:v1:pdf:0411:region:011:project:7`
+- [DAP infrastructure project 8 · পকুু র](../records/6b/6b1c31beb4a29b218aea1c298acf95dd1fb309d8b537bc2d1c2631c2c2500453.json) · `dap:2022-2035:v1:pdf:0411:region:011:project:8`
+- [DAP infrastructure project 9 · জলপথ](../records/77/7751e516189ccfcbd4efcebcc7496f3e8b8ed222ecd2d2196fbdee7980655f52.json) · `dap:2022-2035:v1:pdf:0411:region:011:project:9`
+- [DAP Table 6.14 detention and retention areas · DCSR-001](../records/a2/a2f7c267dda659590901d8e242aa6e0abd52eaa4c867e84f4baf4bd1670e53f2.json) · `dap:2022-2035:v1:table:6.14:dcsr-001`
+- [DAP Table 6.14 detention and retention areas · DCSR-002](../records/7e/7e160d6830ca27897d3f678c9c8c85addcd70bf4dc28821cc86b80d3ff4d35c3.json) · `dap:2022-2035:v1:table:6.14:dcsr-002`
+- [DAP Table 6.14 detention and retention areas · DCSR-003](../records/23/2301e6a46992fa2f2dd68c08157b49bde707daf239d250e0a07060ea5faa7bf0.json) · `dap:2022-2035:v1:table:6.14:dcsr-003`
+- [DAP Table 6.14 detention and retention areas · DCSR-004](../records/c1/c1cb73d92de8dbde5efcf41b43885a842698c937e010ecc5fc3de53d93ffc8a6.json) · `dap:2022-2035:v1:table:6.14:dcsr-004`
+- [DAP Table 6.14 detention and retention areas · DCSR-005](../records/1f/1f4d948d0434d7ccf89ea99786ace7b32308c9dad8980af78f3ab7bc769a840b.json) · `dap:2022-2035:v1:table:6.14:dcsr-005`
+- [DAP Table 6.14 detention and retention areas · DCSR-006](../records/5a/5adff980357e3848e8d6336a4cd143d1a37683f88090b65af3ed70a9f1e4d59b.json) · `dap:2022-2035:v1:table:6.14:dcsr-006`
+- [DAP Table 6.14 detention and retention areas · DCSR-007](../records/91/912acd096ea96549059187435f7709402d4c1eb7452a3a3e7960630fa3a536e3.json) · `dap:2022-2035:v1:table:6.14:dcsr-007`
+- [DAP Table 6.14 detention and retention areas · DCSR-008](../records/4d/4dcc902542773991741f5c264dc5ee87052e258bb526c7e154bb8f48275222fd.json) · `dap:2022-2035:v1:table:6.14:dcsr-008`
+- [DAP Table 6.14 detention and retention areas · DCSR-009](../records/fb/fb8835de2de4cab1fd016e2b59b31f89b3ea4ba8036dabb87fa01ed758343c5c.json) · `dap:2022-2035:v1:table:6.14:dcsr-009`
+- [DAP Table 6.14 detention and retention areas · DCSR-010](../records/8a/8ac63758a8ef752a9d2aa7fc3bb8bbc5ac615aedb4096ce369f2f5ec0500199c.json) · `dap:2022-2035:v1:table:6.14:dcsr-010`
+- [DAP Table 6.14 detention and retention areas · DCSR-011](../records/09/095a397b5ad048c58fbd1117da90399f6ba0a1a6606dd3d98aba1a73dcf226d5.json) · `dap:2022-2035:v1:table:6.14:dcsr-011`
+- [DAP Table 6.14 detention and retention areas · DCSR-012](../records/0a/0a0f7f29ded31bc3a6d82f21c3660eaeb44f264812046e329103749b75f4fc02.json) · `dap:2022-2035:v1:table:6.14:dcsr-012`
+- [DAP Table 6.14 detention and retention areas · DCSR-013](../records/84/8461861615e844cd0f57e7b6923f736afa3890555535236888959c9f48515ea8.json) · `dap:2022-2035:v1:table:6.14:dcsr-013`
+- [DAP Table 6.14 detention and retention areas · DCSR-014](../records/3a/3ab032a905b1318a5fcaa9d598734d2722b64aebc4da364cd695a7ce130234fb.json) · `dap:2022-2035:v1:table:6.14:dcsr-014`
+- [DAP Table 6.14 detention and retention areas · DCSR-015](../records/ba/bafb1824af84bbde53089ef596f4074320822f56a8729007449ea6bb3a26df3e.json) · `dap:2022-2035:v1:table:6.14:dcsr-015`
+- [DAP Table 6.14 detention and retention areas · DCSR-016](../records/fe/fed85b843f304fb0571e86a06cb0a5bb8bd079fef3b55608acb0795f62ec6507.json) · `dap:2022-2035:v1:table:6.14:dcsr-016`
+- [DAP Table 6.14 detention and retention areas · DCSR-017](../records/d1/d1e734c6ab4e187ac337b8a28d9d2215c378990c9a7ab7e8ecb2c78aa62b900f.json) · `dap:2022-2035:v1:table:6.14:dcsr-017`
+- [DAP Table 6.14 detention and retention areas · DCSR-018](../records/91/910f46fe0d341101ea0796597814a509fb8e28400abcdd58b4566e22baa8fcf6.json) · `dap:2022-2035:v1:table:6.14:dcsr-018`
+- [DAP Table 6.14 detention and retention areas · DCSR-019](../records/d0/d0784e0eaf8772886ca440727dcf8a79f29866810817e6c01f97e8eb79ab272c.json) · `dap:2022-2035:v1:table:6.14:dcsr-019`
+- [DAP Table 6.14 detention and retention areas · DCSR-020](../records/b3/b327b1c64f9d9d28f2afc708784d977a19afac4cca49e8ef983642c2ee7a448e.json) · `dap:2022-2035:v1:table:6.14:dcsr-020`
+- [DAP Table 6.14 detention and retention areas · DCSR-021](../records/34/3475936bb2e9b5383ac2170fbb82f53e3bc14f6c548c4e05516a271a5ec298b0.json) · `dap:2022-2035:v1:table:6.14:dcsr-021`
+- [DAP Table 6.14 detention and retention areas · DCSR-022](../records/b6/b6c153d229b9aff28c7f98e6d3687d4ad22f1e255830cb4936f2115a850e200c.json) · `dap:2022-2035:v1:table:6.14:dcsr-022`
+- [DAP Table 6.14 detention and retention areas · DCSR-023](../records/ec/ec8c9811622bf602fa1ee2287ce3e7f9ef5185417becd33a808cfc8ce2529473.json) · `dap:2022-2035:v1:table:6.14:dcsr-023`
+- [DAP Table 6.14 detention and retention areas · DCSR-024](../records/9e/9ed8f57a511a9809d778eb83b5374a72c7dd614afa72eae4b06542e18a336321.json) · `dap:2022-2035:v1:table:6.14:dcsr-024`
+- [DAP Table 6.14 detention and retention areas · DCSR-025](../records/c1/c1bc684a8bf24ca0141ce600507dc45fe8b8eb16df354c6bd8d95080170dc220.json) · `dap:2022-2035:v1:table:6.14:dcsr-025`
+- [DAP Table 6.14 detention and retention areas · DCSR-026](../records/44/44fce9ab45d3defcfc2686b467e90b8a92fcadbc57710573cf2cc0bc99dd7611.json) · `dap:2022-2035:v1:table:6.14:dcsr-026`
+- [DAP Table 6.14 detention and retention areas · DCSR-TOTAL](../records/50/502a8654f571eae3c02940af8cc15cfdaca62280e577986352b99da88685dba1.json) · `dap:2022-2035:v1:table:6.14:dcsr-total`
+- [DAP Table 6.14 detention and retention areas · ESR-001](../records/3c/3c8096f5557d7bebcb3e59d181e0da6832f7675b0fbd3b638166273b8cf66748.json) · `dap:2022-2035:v1:table:6.14:esr-001`
+- [DAP Table 6.14 detention and retention areas · ESR-002](../records/df/df2bc8954b5da08518f46847ae6c5c1019d06dfba536f90f4ae37f25f53b8a68.json) · `dap:2022-2035:v1:table:6.14:esr-002`
+- [DAP Table 6.14 detention and retention areas · ESR-003](../records/a7/a716a20683e73f2452b6aa063e77550d8c0f552ba7e2bb545c47131ac3284dff.json) · `dap:2022-2035:v1:table:6.14:esr-003`
+- [DAP Table 6.14 detention and retention areas · ESR-004](../records/0a/0abfed6f651a4ede9b4056ee2a8f7ce1e7e11a4508246d84d522f5bd916353ef.json) · `dap:2022-2035:v1:table:6.14:esr-004`

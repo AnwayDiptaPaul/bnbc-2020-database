@@ -1,0 +1,41 @@
+# Timber nail strength by species and nail size
+
+- Babla · 3.55 mm diameter × 80 mm long nail in double shear · [Evidence](../records/8f/8f7351873bdf919850d59735bd8683854bb80163243608e8bc7f7b3d05826575.json)
+- Pitraj · 3.55 mm diameter × 80 mm long nail in double shear · [Evidence](../records/24/24c3e594b0e37cd9f8d4ac05d35897ebc5a4f49ce70b98621af2d11259683f79.json)
+- White dhup · 3.55 mm diameter × 80 mm long nail in double shear · [Evidence](../records/4c/4ccb6fa518ea861023c9cf1aa2796522768614adb871ad0b8ec811a82e4681d2.json)
+- Chestanut · 3.55 mm diameter × 80 mm long nail in double shear · [Evidence](../records/b5/b5c4c6e51a62df59a47a8c425718f7d8b19261b361d8b1d46a6fd266a6b8ef5a.json)
+- Chickrassy · 3.55 mm diameter × 80 mm long nail in double shear · [Evidence](../records/5a/5ac169552dffc0a7e9637ddbecf70ba6b32405dde2292108905a66873ca72bfb.json)
+- Dillenia · 3.55 mm diameter × 80 mm long nail in double shear · [Evidence](../records/a5/a510918f68c10ca6b69cb59ea11358736b767766f05b0f7ef360a03cd5a2169f.json)
+- Hollong · 3.55 mm diameter × 80 mm long nail in double shear · [Evidence](../records/d9/d9baaa3a76abdcc434ea6bca873d8b97b3f24325c8b7c6c8516fb02e617987aa.json)
+- Dhaman · 3.55 mm diameter × 80 mm long nail in double shear · [Evidence](../records/96/96f19a98710ce9d613e7f66ed725e020dbf24d6fce3010940f942d89a8a14456.json)
+- Telsur · 3.55 mm diameter × 80 mm long nail in double shear · [Evidence](../records/ab/abfdd0585b8d050bbbea349733302ff09da4923db748282e09a78000b279d93b.json)
+- Jarul · 3.55 mm diameter × 80 mm long nail in double shear · [Evidence](../records/9a/9a15c78c2854321637ccdf59cee66e3e822ca32c5e309917e2965cfedf0b4ed0.json)
+- Ping · 3.55 mm diameter × 80 mm long nail in double shear · [Evidence](../records/b3/b394608913430bb1a13b33cc005774842de7aae5f26c1b3247fe585c8c1ae165.json)
+- Mesua · 3.55 mm diameter × 80 mm long nail in double shear · [Evidence](../records/ba/bac097fa995036f4aeb185246ec4e3bbb9a4df420150bf61dfc73112bb38dbec.json)
+- Champ · 3.55 mm diameter × 80 mm long nail in double shear · [Evidence](../records/cd/cd9708f979f8603def92d807d5f17e958adf356f34c6b812beb4a061fcbf8e14.json)
+- Bonsum · 3.55 mm diameter × 80 mm long nail in double shear · [Evidence](../records/7c/7c8906d4f1da56d8e4f17ac660a49297d28c177e428c9af2c0c6ed10d444ee54.json)
+- Sal · 3.55 mm diameter × 80 mm long nail in double shear · [Evidence](../records/6c/6c61b0738da01d0207ebb460ea9b8e54abe2582d0a8f994bf100af5f21f91add.json)
+- Jam · 3.55 mm diameter × 80 mm long nail in double shear · [Evidence](../records/de/dec2ff86fbe22b7a577208ece66f4ee55a7d6e4eb6ac8a7a946937850889dd44.json)
+- Teak · 3.55 mm diameter × 80 mm long nail in double shear · [Evidence](../records/f2/f2ce327b5d6f31c22112a5dbe75c316dd156ad5553a08ce9af3435b89c64c436.json)
+- Hollock · 3.55 mm diameter × 80 mm long nail in double shear · [Evidence](../records/26/26b09ae47094ab47c962c1667313273ef05a1e77cec314a027e44788eb35c4ea.json)
+- Toon · 3.55 mm diameter × 80 mm long nail in double shear · [Evidence](../records/ff/ff129a06c804570507a20688c176ea877765a324a796c2215ba4a1928171ef56.json)
+- Babla · 5 mm diameter × 125 mm or 150 mm long nail in double shear · [Evidence](../records/a5/a5c7ccb6860bef6416b2dfb94327b6fd5430478b79a69ae06f8086d900c6406f.json)
+- Sissoo · 5 mm diameter × 125 mm or 150 mm long nail in double shear · [Evidence](../records/12/12343618e620e89d42cb55aeb0a666f5033decadbced8c8cd8ec0c9cb263daa8.json)
+- Mesua · 5 mm diameter × 125 mm or 150 mm long nail in double shear · [Evidence](../records/11/11c48ad686514ad6fbe70c96db9eca60cf59ba59a0277b258a7d30cf46f0a3de.json)
+- Champ · 5 mm diameter × 125 mm or 150 mm long nail in double shear · [Evidence](../records/0c/0c991b7df865463fb0a5b8f577665ab53f06a9b7861ea0a8fda70d4f88a880bd.json)
+- Bonsum · 5 mm diameter × 125 mm or 150 mm long nail in double shear · [Evidence](../records/62/627c0fb039e52168c4a0b56293295112263a5ee6bce29c5206acc72813c87cbe.json)
+- Sal · 5 mm diameter × 125 mm or 150 mm long nail in double shear · [Evidence](../records/52/521870f3970c21d9fabcff83dccc958c52db3a86d3bf8994275a84e20b7d6906.json)
+- Jam · 5 mm diameter × 125 mm or 150 mm long nail in double shear · [Evidence](../records/a4/a4ac5cade8b959173c74032668248b8ebcf541639b0da736518e1daea6d7cbd2.json)
+- Teak · 5 mm diameter × 125 mm or 150 mm long nail in double shear · [Evidence](../records/73/7384eeab78eb0e0ef6568edda8976d92fabe470231f229d0914f8db0eaa092f1.json)
+- Hollock · 5 mm diameter × 125 mm or 150 mm long nail in double shear · [Evidence](../records/99/994116b37121dd9f93fbb6773aab05f443d0124cd77975b002839129f27685ee.json)
+- Babla nail strength by nail size · [3.55 × 80 mm or 4 × 100 mm](../records/8f/8f7351873bdf919850d59735bd8683854bb80163243608e8bc7f7b3d05826575.json) · [5 × 125 mm or 5 × 150 mm](../records/a5/a5c7ccb6860bef6416b2dfb94327b6fd5430478b79a69ae06f8086d900c6406f.json) · Specify the nail diameter and length. For permanent construction, distinguish lengthening and node joints.
+- Mesua nail strength by nail size · [3.55 × 80 mm or 4 × 100 mm](../records/ba/bac097fa995036f4aeb185246ec4e3bbb9a4df420150bf61dfc73112bb38dbec.json) · [5 × 125 mm or 5 × 150 mm](../records/11/11c48ad686514ad6fbe70c96db9eca60cf59ba59a0277b258a7d30cf46f0a3de.json) · Specify the nail diameter and length. For permanent construction, distinguish lengthening and node joints.
+- Champ nail strength by nail size · [3.55 × 80 mm or 4 × 100 mm](../records/cd/cd9708f979f8603def92d807d5f17e958adf356f34c6b812beb4a061fcbf8e14.json) · [5 × 125 mm or 5 × 150 mm](../records/0c/0c991b7df865463fb0a5b8f577665ab53f06a9b7861ea0a8fda70d4f88a880bd.json) · Specify the nail diameter and length. For permanent construction, distinguish lengthening and node joints.
+- Bonsum nail strength by nail size · [3.55 × 80 mm or 4 × 100 mm](../records/7c/7c8906d4f1da56d8e4f17ac660a49297d28c177e428c9af2c0c6ed10d444ee54.json) · [5 × 125 mm or 5 × 150 mm](../records/62/627c0fb039e52168c4a0b56293295112263a5ee6bce29c5206acc72813c87cbe.json) · Specify the nail diameter and length. For permanent construction, distinguish lengthening and node joints.
+- Sal nail strength by nail size · [3.55 × 80 mm or 4 × 100 mm](../records/6c/6c61b0738da01d0207ebb460ea9b8e54abe2582d0a8f994bf100af5f21f91add.json) · [5 × 125 mm or 5 × 150 mm](../records/52/521870f3970c21d9fabcff83dccc958c52db3a86d3bf8994275a84e20b7d6906.json) · Specify the nail diameter and length. For permanent construction, distinguish lengthening and node joints.
+- Jam nail strength by nail size · [3.55 × 80 mm or 4 × 100 mm](../records/de/dec2ff86fbe22b7a577208ece66f4ee55a7d6e4eb6ac8a7a946937850889dd44.json) · [5 × 125 mm or 5 × 150 mm](../records/a4/a4ac5cade8b959173c74032668248b8ebcf541639b0da736518e1daea6d7cbd2.json) · Specify the nail diameter and length. For permanent construction, distinguish lengthening and node joints.
+- Teak nail strength by nail size · [3.55 × 80 mm or 4 × 100 mm](../records/f2/f2ce327b5d6f31c22112a5dbe75c316dd156ad5553a08ce9af3435b89c64c436.json) · [5 × 125 mm or 5 × 150 mm](../records/73/7384eeab78eb0e0ef6568edda8976d92fabe470231f229d0914f8db0eaa092f1.json) · Specify the nail diameter and length. For permanent construction, distinguish lengthening and node joints.
+- Hollock nail strength by nail size · [3.55 × 80 mm or 4 × 100 mm](../records/26/26b09ae47094ab47c962c1667313273ef05a1e77cec314a027e44788eb35c4ea.json) · [5 × 125 mm or 5 × 150 mm](../records/99/994116b37121dd9f93fbb6773aab05f443d0124cd77975b002839129f27685ee.json) · Specify the nail diameter and length. For permanent construction, distinguish lengthening and node joints.
+- Permissible timber nail strength for 3.55 mm diameter × 80 mm long · [Evidence](../records/07/07f88002c3aaf641fea3842ef0634a3563cfbd8fd552c44df66dd4ee9a6769dc.json)
+- Permissible timber nail strength for 5 mm diameter × 125 mm or 150 mm long · [Evidence](../records/20/20b66081317278fd4fc88565bf8f4df15ddda883cdc100f11b0b0ec644fc7984.json)
+- Timber nail strength by species and nail size · [3.55 × 80 mm or 4 × 100 mm](../records/07/07f88002c3aaf641fea3842ef0634a3563cfbd8fd552c44df66dd4ee9a6769dc.json) · [5 × 125 mm or 5 × 150 mm](../records/20/20b66081317278fd4fc88565bf8f4df15ddda883cdc100f11b0b0ec644fc7984.json) · Specify timber species, nail diameter and length, permanent or temporary construction, and joint type for permanent construction.

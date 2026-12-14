@@ -1,0 +1,467 @@
+{
+  "bbox": [
+    125.9999,
+    229.3017,
+    343.9735,
+    239.2617
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 10,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p10:table:10.1.2:at:pdf-0015-line-0010-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "10.1.2",
+  "official_reference_id": "bnbc:2020:p10:table:10.1.2",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 10,
+  "pdf_page": 15,
+  "raw_line_sha256": "d76b1ce6d7ae8d42ce709488cf1900864634dbf2c1b4c36aa790fa8953757307",
+  "raw_page": "raw/part-10/page-0015.json",
+  "raw_page_sha256": "1032b6d119d71fa2b5aca8b639fb3233adf4df35ef5e31e8f8aeaa18cad50743",
+  "raw_text": "Table 10.1.2: Projection of Signs over Public Alleys",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p10/table-p0015-l0010-5ac181de2893.png",
+    "pdf_page": 15,
+    "pixel_bbox": [
+      361,
+      633,
+      1506,
+      1039
+    ],
+    "pixels": [
+      1145,
+      406
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "ff7262284fca91d7a93ae862408c3fb8466ca2e14be67ac4dec5c417ec2031ba",
+    "source_pdf_sha256": "682c4ba350e183f8f1a30618a8c6099349ba4b04a325404e0b8231f7fe1a7b38",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p10",
+  "source_pdf_sha256": "682c4ba350e183f8f1a30618a8c6099349ba4b04a325404e0b8231f7fe1a7b38",
+  "source_region_bbox": [
+    120.4,
+    211.3017,
+    501.84,
+    346.1816
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p10:chapter:1:clause:1.9.3"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.9999,
+        211.3017,
+        142.61439,
+        213.3417
+      ],
+      "text": "sign"
+    },
+    {
+      "bbox": [
+        145.08399,
+        211.3017,
+        183.99551,
+        213.3417
+      ],
+      "text": "structures"
+    },
+    {
+      "bbox": [
+        186.48866,
+        211.3017,
+        204.19938,
+        213.3417
+      ],
+      "text": "over"
+    },
+    {
+      "bbox": [
+        206.76439,
+        211.3017,
+        231.71071,
+        213.3417
+      ],
+      "text": "public"
+    },
+    {
+      "bbox": [
+        234.25706,
+        211.3017,
+        257.57177,
+        213.3417
+      ],
+      "text": "alleys"
+    },
+    {
+      "bbox": [
+        260.06482,
+        211.3017,
+        278.91249,
+        213.3417
+      ],
+      "text": "shall"
+    },
+    {
+      "bbox": [
+        281.4277,
+        211.3017,
+        290.88653,
+        213.3417
+      ],
+      "text": "be"
+    },
+    {
+      "bbox": [
+        293.43289,
+        211.3017,
+        321.69473,
+        213.3417
+      ],
+      "text": "limited"
+    },
+    {
+      "bbox": [
+        324.2843,
+        211.3017,
+        332.01846,
+        213.3417
+      ],
+      "text": "to"
+    },
+    {
+      "bbox": [
+        334.60813,
+        211.3017,
+        346.70572,
+        213.3417
+      ],
+      "text": "the"
+    },
+    {
+      "bbox": [
+        349.37245,
+        211.3017,
+        374.84417,
+        213.3417
+      ],
+      "text": "values"
+    },
+    {
+      "bbox": [
+        377.33233,
+        211.3017,
+        412.91211,
+        213.3417
+      ],
+      "text": "provided"
+    },
+    {
+      "bbox": [
+        415.50178,
+        211.3017,
+        423.23594,
+        213.3417
+      ],
+      "text": "in"
+    },
+    {
+      "bbox": [
+        425.70564,
+        211.3017,
+        448.60347,
+        213.3417
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        451.02986,
+        211.3017,
+        471.03558,
+        213.3417
+      ],
+      "text": "10.1."
+    },
+    {
+      "bbox": [
+        125.9999,
+        229.3017,
+        150.33777,
+        239.2617
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.88413,
+        229.3017,
+        181.39513,
+        239.2617
+      ],
+      "text": "10.1.2:"
+    },
+    {
+      "bbox": [
+        183.84497,
+        229.3017,
+        228.25323,
+        239.2617
+      ],
+      "text": "Projection"
+    },
+    {
+      "bbox": [
+        230.76625,
+        229.3017,
+        239.11673,
+        239.2617
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        241.68654,
+        229.3017,
+        264.27757,
+        239.2617
+      ],
+      "text": "Signs"
+    },
+    {
+      "bbox": [
+        266.77073,
+        229.3017,
+        285.70497,
+        239.2617
+      ],
+      "text": "over"
+    },
+    {
+      "bbox": [
+        288.25132,
+        229.3017,
+        315.35281,
+        239.2617
+      ],
+      "text": "Public"
+    },
+    {
+      "bbox": [
+        317.89917,
+        229.3017,
+        343.9735,
+        239.2617
+      ],
+      "text": "Alleys"
+    },
+    {
+      "bbox": [
+        168.00095,
+        255.8217,
+        196.87553,
+        265.7817
+      ],
+      "text": "Height"
+    },
+    {
+      "bbox": [
+        199.44533,
+        255.8217,
+        226.65975,
+        265.7817
+      ],
+      "text": "Above"
+    },
+    {
+      "bbox": [
+        229.2061,
+        255.8217,
+        265.70131,
+        265.7817
+      ],
+      "text": "Finished"
+    },
+    {
+      "bbox": [
+        268.3343,
+        255.8217,
+        295.42874,
+        265.7817
+      ],
+      "text": "Grade"
+    },
+    {
+      "bbox": [
+        297.9751,
+        255.8217,
+        312.8058,
+        265.7817
+      ],
+      "text": "(m)"
+    },
+    {
+      "bbox": [
+        324.13582,
+        255.8217,
+        368.53774,
+        265.7817
+      ],
+      "text": "Maximum"
+    },
+    {
+      "bbox": [
+        370.93717,
+        255.8217,
+        415.46899,
+        265.7817
+      ],
+      "text": "Projection"
+    },
+    {
+      "bbox": [
+        417.98201,
+        255.8217,
+        432.81271,
+        265.7817
+      ],
+      "text": "(m)"
+    },
+    {
+      "bbox": [
+        217.6799,
+        276.5816,
+        235.9474,
+        286.5416
+      ],
+      "text": "Less"
+    },
+    {
+      "bbox": [
+        238.44046,
+        276.5816,
+        255.65491,
+        286.5416
+      ],
+      "text": "than"
+    },
+    {
+      "bbox": [
+        258.12451,
+        276.5816,
+        263.09505,
+        286.5416
+      ],
+      "text": "4"
+    },
+    {
+      "bbox": [
+        330.47818,
+        276.5816,
+        342.65377,
+        286.5416
+      ],
+      "text": "No"
+    },
+    {
+      "bbox": [
+        345.23859,
+        276.5816,
+        385.86209,
+        286.5416
+      ],
+      "text": "projection"
+    },
+    {
+      "bbox": [
+        388.3269,
+        276.5816,
+        426.43394,
+        286.5416
+      ],
+      "text": "permitted"
+    },
+    {
+      "bbox": [
+        229.0802,
+        296.6216,
+        234.05074,
+        306.5816
+      ],
+      "text": "4"
+    },
+    {
+      "bbox": [
+        236.6404,
+        296.6216,
+        244.37455,
+        306.5816
+      ],
+      "text": "to"
+    },
+    {
+      "bbox": [
+        246.96421,
+        296.6216,
+        251.93475,
+        306.5816
+      ],
+      "text": "5"
+    },
+    {
+      "bbox": [
+        372.24467,
+        296.6216,
+        384.77542,
+        306.5816
+      ],
+      "text": "0.3"
+    },
+    {
+      "bbox": [
+        227.75971,
+        316.5416,
+        245.47047,
+        326.5016
+      ],
+      "text": "over"
+    },
+    {
+      "bbox": [
+        248.04028,
+        316.5416,
+        253.01082,
+        326.5016
+      ],
+      "text": "5"
+    },
+    {
+      "bbox": [
+        372.24467,
+        316.5416,
+        384.77542,
+        326.5016
+      ],
+      "text": "0.6"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

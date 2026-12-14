@@ -1,0 +1,282 @@
+{
+  "bbox": [
+    449.88918,
+    167.7416,
+    486.06005,
+    177.7016
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "identity_reconciliation": {
+    "case_id": "A19-02",
+    "classification": "numbered_equation_candidate",
+    "kind": "equation",
+    "occurrence_id": "bnbc:2020:p06:equation:6.11.5a:at:pdf-1034-line-0008",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Caption/formula is a source definition or explicitly repeated source expression.",
+    "review_scope": "source identity/layout only; all values/conditions unreviewed"
+  },
+  "kind": "equation",
+  "latex": null,
+  "line": 8,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.11.5a:at:pdf-1034-line-0008",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.11.5a",
+  "official_reference_id": "bnbc:2020:p06:equation:6.11.5a",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 1034,
+  "raw_line_sha256": "16a68b54144337402196dc5822902a70c9f4b40a0032a6164c7dea634b25fafb",
+  "raw_page": "raw/part-06/page-1034.json",
+  "raw_page_sha256": "0d0ebc20aaefe9e732bf111b04850ca68c6ff445f0a194b811b4144b784b69ce",
+  "raw_text": "(6.11.5a)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        101.7417,
+        270.91799,
+        111.7017
+      ],
+      "line": 2,
+      "text": "and, for uniformly distributed loads,"
+    },
+    {
+      "bbox": [
+        449.28805,
+        122.6217,
+        486.05892,
+        132.5817
+      ],
+      "line": 3,
+      "text": "(6.11.6b)"
+    },
+    {
+      "bbox": [
+        217.55967,
+        126.9267,
+        257.69617,
+        133.8867
+      ],
+      "line": 4,
+      "text": "# (cid:21)(cid:6)"
+    },
+    {
+      "bbox": [
+        197.9999,
+        133.8267,
+        262.75103,
+        143.7867
+      ],
+      "line": 5,
+      "text": "R = ¯1− ±"
+    },
+    {
+      "bbox": [
+        218.99992,
+        137.8467,
+        254.47566,
+        144.8067
+      ],
+      "line": 6,
+      "text": "(cid:21) L"
+    },
+    {
+      "bbox": [
+        125.99498,
+        147.7017,
+        426.71827,
+        157.6617
+      ],
+      "line": 7,
+      "text": "After arriving at the value of V, its value will be substituted in the formula:"
+    },
+    {
+      "bbox": [
+        449.88918,
+        167.7416,
+        486.06005,
+        177.7016
+      ],
+      "line": 8,
+      "text": "(6.11.5a)"
+    },
+    {
+      "bbox": [
+        221.03984,
+        172.0466,
+        230.44893,
+        179.0066
+      ],
+      "line": 9,
+      "text": "ýÒ"
+    },
+    {
+      "bbox": [
+        200.5199,
+        178.9466,
+        218.26591,
+        188.9066
+      ],
+      "line": 10,
+      "text": "2 ="
+    },
+    {
+      "bbox": [
+        125.99607,
+        188.0216,
+        224.7811,
+        197.9816
+      ],
+      "line": 11,
+      "text": "11.6.6.7.3 In determinin"
+    },
+    {
+      "bbox": [
+        222.23955,
+        182.9666,
+        224.95574,
+        189.9266
+      ],
+      "line": 12,
+      "text": "L"
+    },
+    {
+      "bbox": [
+        224.76216,
+        188.0216,
+        229.70132,
+        197.9816
+      ],
+      "line": 13,
+      "text": "g"
+    },
+    {
+      "bbox": [
+        224.99936,
+        182.9666,
+        229.16048,
+        189.9266
+      ],
+      "line": 14,
+      "text": "(cid:2)"
+    },
+    {
+      "bbox": [
+        231.96242,
+        188.0216,
+        485.88378,
+        197.9816
+      ],
+      "line": 15,
+      "text": "the vertical reaction following deductions in loads maybe made:"
+    },
+    {
+      "bbox": [
+        125.99797,
+        217.3016,
+        486.13072,
+        227.2616
+      ],
+      "line": 16,
+      "text": "(a) Consideration shall be given to the possible distribution of load to adjacent parallel"
+    },
+    {
+      "bbox": [
+        143.99494,
+        234.5816,
+        200.27074,
+        244.5416
+      ],
+      "line": 17,
+      "text": "beams, if any;"
+    },
+    {
+      "bbox": [
+        125.99873,
+        251.7416,
+        486.02625,
+        261.7016
+      ],
+      "line": 18,
+      "text": "(b) All uniformly distributed loads within a distance equal to the depth of the beam from"
+    },
+    {
+      "bbox": [
+        143.9999,
+        269.0216,
+        486.03817,
+        278.9816
+      ],
+      "line": 19,
+      "text": "the edge of the earnest support may be neglected except in case of beam hanging"
+    },
+    {
+      "bbox": [
+        143.9999,
+        286.3016,
+        311.66835,
+        296.2616
+      ],
+      "line": 20,
+      "text": "downwards from a particular support, and"
+    },
+    {
+      "bbox": [
+        125.99873,
+        303.5816,
+        485.91782,
+        313.5416
+      ],
+      "line": 21,
+      "text": "(c) All concentrated loads in the vicinity of the supports may be reduced by the reduction"
+    },
+    {
+      "bbox": [
+        143.9999,
+        320.7416,
+        323.3568,
+        330.7016
+      ],
+      "line": 22,
+      "text": "factor applicable according to Table 6.11.12."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p1034-l0008-27610f8a932c.png",
+    "pdf_page": 1034,
+    "pixel_bbox": [
+      367,
+      431,
+      1506,
+      582
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "0fa156076bd2a7fd222b33b03bcabcc16cccb853ad792bd9bd1f9da218112db1",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    143.7416,
+    501.84,
+    193.7016
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:11:clause:11.6.6.7.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

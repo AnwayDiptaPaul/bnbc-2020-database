@@ -1,0 +1,494 @@
+{
+  "bbox": [
+    125.99887,
+    512.8615,
+    293.92447,
+    522.8215
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 35,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.D.4:at:pdf-1161-line-0035-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.D.4",
+  "official_reference_id": "bnbc:2020:p06:table:6.D.4",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1161,
+  "raw_line_sha256": "739db4558a00cad8c4fc796ff06ad4b9dadd63affcacd15eee785eee9af6de02",
+  "raw_page": "raw/part-06/page-1161.json",
+  "raw_page_sha256": "9ef73dfbf618a2c57e3b661c7b2d1a39069faf3cea0e0c05b20421c593703ca9",
+  "raw_text": "Table 6.D.4: SPT Hammer Efficiencies",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p1161-l0035-e97f724366de.png",
+    "pdf_page": 1161,
+    "pixel_bbox": [
+      361,
+      1484,
+      1506,
+      1935
+    ],
+    "pixels": [
+      1145,
+      451
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "c77ed6698e06bff473da834e6e97dcb74fdd021d2127b4c276e7c3e0dc0f3730",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    494.8615,
+    501.84,
+    644.7815
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:D:clause:D.5.1"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.99819,
+        494.8615,
+        143.7906,
+        499.0616
+      ],
+      "text": "This"
+    },
+    {
+      "bbox": [
+        146.28355,
+        494.8615,
+        186.90159,
+        499.0616
+      ],
+      "text": "correction"
+    },
+    {
+      "bbox": [
+        189.37129,
+        494.8615,
+        196.00199,
+        499.0615
+      ],
+      "text": "is"
+    },
+    {
+      "bbox": [
+        198.49514,
+        494.8615,
+        206.2293,
+        499.0615
+      ],
+      "text": "to"
+    },
+    {
+      "bbox": [
+        208.81408,
+        494.8615,
+        218.27291,
+        499.0615
+      ],
+      "text": "be"
+    },
+    {
+      "bbox": [
+        220.81927,
+        494.8615,
+        240.23345,
+        499.0615
+      ],
+      "text": "done"
+    },
+    {
+      "bbox": [
+        242.77981,
+        494.8615,
+        289.20555,
+        499.0615
+      ],
+      "text": "irrespective"
+    },
+    {
+      "bbox": [
+        291.7521,
+        494.8615,
+        300.10259,
+        499.0615
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        302.55263,
+        494.8615,
+        314.7667,
+        499.0615
+      ],
+      "text": "the"
+    },
+    {
+      "bbox": [
+        317.31326,
+        494.8615,
+        334.44726,
+        499.0615
+      ],
+      "text": "type"
+    },
+    {
+      "bbox": [
+        336.99381,
+        494.8615,
+        345.3442,
+        499.0615
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        347.91391,
+        494.8615,
+        362.32128,
+        499.0615
+      ],
+      "text": "soil"
+    },
+    {
+      "bbox": [
+        364.84158,
+        494.8615,
+        416.17191,
+        499.0615
+      ],
+      "text": "encountered."
+    },
+    {
+      "bbox": [
+        125.99887,
+        512.8615,
+        150.33675,
+        522.8215
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.8831,
+        512.8615,
+        178.51411,
+        522.8215
+      ],
+      "text": "6.D.4:"
+    },
+    {
+      "bbox": [
+        183.60392,
+        512.8615,
+        201.87498,
+        522.8215
+      ],
+      "text": "SPT"
+    },
+    {
+      "bbox": [
+        204.36455,
+        512.8615,
+        242.49927,
+        522.8215
+      ],
+      "text": "Hammer"
+    },
+    {
+      "bbox": [
+        245.16569,
+        512.8615,
+        293.92447,
+        522.8215
+      ],
+      "text": "Efficiencies"
+    },
+    {
+      "bbox": [
+        153.83988,
+        531.2215,
+        191.9746,
+        541.1815
+      ],
+      "text": "Hammer"
+    },
+    {
+      "bbox": [
+        194.64102,
+        531.2215,
+        216.21528,
+        541.1815
+      ],
+      "text": "Type"
+    },
+    {
+      "bbox": [
+        248.40248,
+        531.2215,
+        286.53731,
+        541.1815
+      ],
+      "text": "Hammer"
+    },
+    {
+      "bbox": [
+        340.32488,
+        531.2215,
+        372.58294,
+        541.1815
+      ],
+      "text": "Release"
+    },
+    {
+      "bbox": [
+        383.40587,
+        531.2215,
+        428.61953,
+        541.1815
+      ],
+      "text": "Efficiency,"
+    },
+    {
+      "bbox": [
+        248.40187,
+        543.2215,
+        297.96745,
+        553.1815
+      ],
+      "text": "Mechanism"
+    },
+    {
+      "bbox": [
+        153.8399,
+        558.8215,
+        195.94547,
+        568.7815
+      ],
+      "text": "Automatic"
+    },
+    {
+      "bbox": [
+        248.40289,
+        558.8215,
+        265.60885,
+        568.7815
+      ],
+      "text": "Trip"
+    },
+    {
+      "bbox": [
+        383.40689,
+        558.8215,
+        400.97774,
+        568.7815
+      ],
+      "text": "0.70"
+    },
+    {
+      "bbox": [
+        153.8399,
+        576.8215,
+        178.68411,
+        586.7815
+      ],
+      "text": "Donut"
+    },
+    {
+      "bbox": [
+        248.40289,
+        576.8215,
+        269.93387,
+        586.7815
+      ],
+      "text": "Hand"
+    },
+    {
+      "bbox": [
+        272.52354,
+        576.8215,
+        305.33489,
+        586.7815
+      ],
+      "text": "dropped"
+    },
+    {
+      "bbox": [
+        383.40689,
+        576.8215,
+        400.97784,
+        586.7815
+      ],
+      "text": "0.60"
+    },
+    {
+      "bbox": [
+        153.8399,
+        594.8215,
+        178.68411,
+        604.7815
+      ],
+      "text": "Donut"
+    },
+    {
+      "bbox": [
+        248.40289,
+        594.8215,
+        280.97782,
+        604.7815
+      ],
+      "text": "Cathead"
+    },
+    {
+      "bbox": [
+        283.56749,
+        594.8215,
+        289.17425,
+        604.7815
+      ],
+      "text": "+"
+    },
+    {
+      "bbox": [
+        291.72769,
+        594.8215,
+        296.69823,
+        604.7815
+      ],
+      "text": "2"
+    },
+    {
+      "bbox": [
+        299.288,
+        594.8215,
+        319.23912,
+        604.7815
+      ],
+      "text": "turns"
+    },
+    {
+      "bbox": [
+        383.40689,
+        594.8215,
+        400.97784,
+        604.7815
+      ],
+      "text": "0.50"
+    },
+    {
+      "bbox": [
+        153.8399,
+        612.8215,
+        179.33099,
+        622.7815
+      ],
+      "text": "Safety"
+    },
+    {
+      "bbox": [
+        248.40289,
+        612.8215,
+        280.97782,
+        622.7815
+      ],
+      "text": "Cathead"
+    },
+    {
+      "bbox": [
+        283.56749,
+        612.8215,
+        289.17425,
+        622.7815
+      ],
+      "text": "+"
+    },
+    {
+      "bbox": [
+        291.72769,
+        612.8215,
+        316.71902,
+        622.7815
+      ],
+      "text": "2turns"
+    },
+    {
+      "bbox": [
+        383.40689,
+        612.8215,
+        421.73831,
+        622.7815
+      ],
+      "text": "0.55-0.60"
+    },
+    {
+      "bbox": [
+        153.8399,
+        630.8215,
+        177.24413,
+        640.7815
+      ],
+      "text": "Drop/"
+    },
+    {
+      "bbox": [
+        179.76423,
+        630.8215,
+        193.1385,
+        640.7815
+      ],
+      "text": "Pin"
+    },
+    {
+      "bbox": [
+        248.40289,
+        630.8215,
+        269.93387,
+        640.7815
+      ],
+      "text": "Hand"
+    },
+    {
+      "bbox": [
+        272.52354,
+        630.8215,
+        305.33489,
+        640.7815
+      ],
+      "text": "dropped"
+    },
+    {
+      "bbox": [
+        383.40689,
+        630.8215,
+        400.97774,
+        640.7815
+      ],
+      "text": "0.45"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

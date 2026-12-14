@@ -1,0 +1,42 @@
+# steel-design
+
+- [Maximum steel slender web depth to thickness for wider transverse stiffeners](../records/c7/c7950d08b053bf23d32660f9ccf56e40c4e2c9513015effd1ceea41ffdcbf7f1.json) · `bnbc:2020:p06:equation:6.10.132:at:pdf-0823-line-0031`
+- [Mechanical properties at elevated temperatures](../records/27/276918b0712a0f0ed0d699c5e41086c43ec690400a4f482846b3ca7917a18a9e.json) · `bnbc:2020:p06:chapter:10:clause:10.18.2.3.2`
+- [Minimum Bolt Pretension](../records/74/746bf7605a8918383487cb245d30e60ac33bbd3ad4e26aa665467c19f5f8a43d.json) · `bnbc:2020:p06:table:6.10.9:at:pdf-0858-line-0018-char-0000`
+- [Minimum Bolt Pretension › M16](../records/be/bed18df7b8f2351637780ce7f8684f170a0ad478a032a4e373de7284156feb75.json) · `bnbc:2020:p06:table:6.10.9:at:pdf-0858-line-0018-char-0000:source-row:001`
+- [Minimum Bolt Pretension › M20](../records/41/41047ba638e8fb37d08488664644ccabcef620d081cdcc2b29792cd1253668dc.json) · `bnbc:2020:p06:table:6.10.9:at:pdf-0858-line-0018-char-0000:source-row:002`
+- [Minimum Bolt Pretension › M22](../records/01/0158952e17feb3d43393f04dbf2fac4925f90838290d00d30ce61839e671121f.json) · `bnbc:2020:p06:table:6.10.9:at:pdf-0858-line-0018-char-0000:source-row:003`
+- [Minimum Bolt Pretension › M24](../records/c6/c6f499b16f5f80e309037500ce37ca24395fedb29456d72a6ab689bea19443d0.json) · `bnbc:2020:p06:table:6.10.9:at:pdf-0858-line-0018-char-0000:source-row:004`
+- [Minimum Bolt Pretension › M27](../records/d1/d1b20e6a20bb0665404b5d2dfdf1d13ffd1793815d82f4d9060e114b25d20f65.json) · `bnbc:2020:p06:table:6.10.9:at:pdf-0858-line-0018-char-0000:source-row:005`
+- [Minimum Bolt Pretension › M30](../records/b2/b2242238b825c0accf568787470d4d56407a26f3d865aa0bfd2dc225fd1e570a.json) · `bnbc:2020:p06:table:6.10.9:at:pdf-0858-line-0018-char-0000:source-row:006`
+- [Minimum Bolt Pretension › M36](../records/5c/5c8d27719be113856a41f7262244af9be5378cb24c1f84f3ae99db15ea44fe09.json) · `bnbc:2020:p06:table:6.10.9:at:pdf-0858-line-0018-char-0000:source-row:007`
+- [Minimum Edge Distance from a Standard Bolt Hole](../records/02/026a27250e05121a2ce031e7c7ba43ca9ef7a6f940cf9cd91ba9da88385718e3.json) · `bnbc:2020:p06:table:6.10.12:at:pdf-0861-line-0029-char-0000`
+- [Minimum Edge Distance from a Standard Bolt Hole › Bolt diameter 16 mm](../records/7c/7c66875a375de0de99fe01ea920cb60713b269a6832500a2c9bc004bbc28bc36.json) · `bnbc:2020:p06:table:6.10.12:at:pdf-0861-line-0029-char-0000:source-row:001`
+- [Minimum Edge Distance from a Standard Bolt Hole › Bolt diameter 20 mm](../records/91/91961bf25ff56a52317c762b1316e1e06d38f0b1249cbc87f48dfe5c4363585c.json) · `bnbc:2020:p06:table:6.10.12:at:pdf-0861-line-0029-char-0000:source-row:002`
+- [Minimum Edge Distance from a Standard Bolt Hole › Bolt diameter 22 mm](../records/8e/8efaa5500d70641d943d4c9065617e037723e570e897fec064d4d0d47ad21fe2.json) · `bnbc:2020:p06:table:6.10.12:at:pdf-0861-line-0029-char-0000:source-row:003`
+- [Minimum Edge Distance from a Standard Bolt Hole › Bolt diameter 24 mm](../records/de/de96c8cda4bd34bdedc448c01d8762679f4395e8167c03edcf82fe163a66a17b.json) · `bnbc:2020:p06:table:6.10.12:at:pdf-0861-line-0029-char-0000:source-row:004`
+- [Minimum Edge Distance from a Standard Bolt Hole › Bolt diameter 27 mm](../records/8b/8b8a8fd4d697323e3d94f478b9a4f48a878de830a1020206b685c920e7643a78.json) · `bnbc:2020:p06:table:6.10.12:at:pdf-0861-line-0029-char-0000:source-row:005`
+- [Minimum Edge Distance from a Standard Bolt Hole › Bolt diameter 30 mm](../records/4c/4c3ca3451d53d498a9ffaecc06b9c496fef6c1f88e5b2de2f4aecd36009e42c3.json) · `bnbc:2020:p06:table:6.10.12:at:pdf-0861-line-0029-char-0000:source-row:006`
+- [Minimum Edge Distance from a Standard Bolt Hole › Bolt diameter 36 mm](../records/0b/0bb9118405fe87a660378b93459b461da93f899ac5c2048475f2e14c88202b0b.json) · `bnbc:2020:p06:table:6.10.12:at:pdf-0861-line-0029-char-0000:source-row:007`
+- [Minimum Edge Distance from a Standard Bolt Hole › Bolt diameter over 36 mm](../records/a7/a71e115f5f84496d3d30591e6c2b1da97c9e6de39b716356d7fe1615853bf8a4.json) · `bnbc:2020:p06:table:6.10.12:at:pdf-0861-line-0029-char-0000:source-row:008`
+- [Minimum Effective Throat Thickness of Partial-Joint-Penetration Groove Welds](../records/d4/d4e8e2e5a2522b9e54101762b9082cde766011260d227f6719d306f9da34d7c1.json) · `bnbc:2020:p06:table:6.10.6:at:pdf-0848-line-0029-char-0000`
+- [Minimum flexural strength from yielding and buckling for unsymmetrical steel shapes](../records/57/576d60cde5f1917765a0b8d50489bba893662f55d8c17bbfed9965e15448ca4a.json) · `bnbc:2020:p06:equation:6.10.125:at:pdf-0822-line-0007`
+- [Minimum individual web and doubler plate thickness for special moment frame panel zones](../records/72/723b5aa0578cca3e0e3df4d4e59d172293f4940e051e9caf58f622cdcd58dd14.json) · `bnbc:2020:p06:equation:6.10.299:at:pdf-0976-line-0030`
+- [Minimum Size of Fillet Welds](../records/da/da5b1e75617c05cc8c6c93a38329ca3e9671200983b76a3eb76262d878a569d4.json) · `bnbc:2020:p06:table:6.10.7:at:pdf-0849-line-0002-char-0000`
+- [Minimum steel transverse stiffener area when using tension field action](../records/b4/b46e52c6631d53c9acdc474bd991e41a04ada8625179ae7830a64b6af1c6f63f.json) · `bnbc:2020:p06:equation:6.10.144:at:pdf-0828-line-0036`
+- [Minimum transverse steel web stiffener inertia factor](../records/5a/5aebe3e414e48d699a765cf0fd1ab2f3b36fee83274992ccb9441dd2a88c0c0a.json) · `bnbc:2020:p06:equation:6.10.141:at:pdf-0827-line-0013`
+- [Minor-axis slender steel flange local buckling stress](../records/46/46960309ed75808984fe4d3870f1aaead17185d72457fdb9411193290b20cc0d.json) · `bnbc:2020:p06:equation:6.10.94:at:pdf-0815-line-0015`
+- [Minor-axis steel I-shape or channel noncompact flange local buckling strength](../records/28/288cf9aea01ce1623b032510ebdb81eec39a7f17e45af9db3a38695bc85e55eb.json) · `bnbc:2020:p06:equation:6.10.92:at:pdf-0815-line-0007`
+- [Minor-axis steel I-shape or channel slender flange local buckling strength](../records/c8/c84b16a3da3a96aa350a58976d695866ecd5aaf5501d97ef70d522b337403594.json) · `bnbc:2020:p06:equation:6.10.93:at:pdf-0815-line-0012`
+- [Modified built-up steel column slenderness for snug-tight bolted connectors](../records/20/209265e70e905558f47cfb1113bb19b14b745015012e9044f795e4ec8fd19ba9.json) · `bnbc:2020:p06:equation:6.10.34:at:pdf-0797-line-0018`
+- [Modified built-up steel column slenderness for welded or pretensioned intermediate connectors](../records/30/30c52bad1156523435b06454c6ab4c11202f54f730adb5ab2f65ee5726cefdab.json) · `bnbc:2020:p06:equation:6.10.35:at:pdf-0797-line-0023`
+- [Net tensile area for fatigue of bolts and threaded rods](../records/d3/d3b8543a2fad19853e84bb1e2f040800569bddacee9230247368366922e6a650.json) · `bnbc:2020:p06:equation:6.10.283:at:pdf-0933-line-0015`
+- [Nominal Bolt Hole Dimensions](../records/d1/d1e3a119b20d92d5bf5be92680ca7daa7f10ec67ceff7ad0d9dc26217bf35544.json) · `bnbc:2020:p06:table:6.10.11:at:pdf-0861-line-0002-char-0000`
+- [Nominal Bolt Hole Dimensions › M16](../records/8f/8f8770315be22979fce4f444693475106c966d5759166c26509c4946a17148fb.json) · `bnbc:2020:p06:table:6.10.11:at:pdf-0861-line-0002-char-0000:source-row:001`
+- [Nominal Bolt Hole Dimensions › M20](../records/dd/ddbc98d794a383d889e037f02740a008ba2005cc377330c331665c4574df0d17.json) · `bnbc:2020:p06:table:6.10.11:at:pdf-0861-line-0002-char-0000:source-row:002`
+- [Nominal Bolt Hole Dimensions › M22](../records/e9/e973009f8a17aa546d5980abb63ecdca1bda22c161965ff58a174b69c7b94577.json) · `bnbc:2020:p06:table:6.10.11:at:pdf-0861-line-0002-char-0000:source-row:003`
+- [Nominal Bolt Hole Dimensions › M24](../records/33/33b54f33d48878bd49cd49348b1f82aa19e893b7b4869d599c73d04484ef6750.json) · `bnbc:2020:p06:table:6.10.11:at:pdf-0861-line-0002-char-0000:source-row:004`
+- [Nominal Bolt Hole Dimensions › M27](../records/9f/9fe7cd99dbfd6af8fc2f327c41d9812b5b39f8004e639fbb658d953a729509d7.json) · `bnbc:2020:p06:table:6.10.11:at:pdf-0861-line-0002-char-0000:source-row:005`
+- [Nominal Bolt Hole Dimensions › M30](../records/1e/1ea675d28c1288d6e7ad1b41b48a508d8e544f68ed09bce1296291e3716b666a.json) · `bnbc:2020:p06:table:6.10.11:at:pdf-0861-line-0002-char-0000:source-row:006`
+- [Nominal Bolt Hole Dimensions › ≥M36](../records/4a/4afae4ec0db48c7ef794c517978c8644f9eeacba70dc8acc62c7a081b70236e5.json) · `bnbc:2020:p06:table:6.10.11:at:pdf-0861-line-0002-char-0000:source-row:007`
+- [Nominal compressive strength of steel members with slender elements](../records/6e/6ed0100808ad5dd05377e2abb9169bbb25a91b20ba0be7ba9b1d666e1138d056.json) · `bnbc:2020:p06:equation:6.10.36:at:pdf-0799-line-0026`

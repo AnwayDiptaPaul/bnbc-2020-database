@@ -1,0 +1,2022 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3491\n6.3.9 Limits of Reinforcement for Compression Members\n6.3.9.1 For noncomposite compression members, the area of longitudinal\nreinforcement, , shall be not less than or more than . To avoid\n-(cid:4)(cid:5) 0.01-U 0.06-U\npractical difficulties in placing and compacting of concrete as well as to deliver\nductility to noncomposite compression members, area of longitudinal reinforcement,\n, is preferred not to exceed unless absolutely essential.\n-(cid:4)(cid:5) 0.04-U\n6.3.9.2 Minimum number of longitudinal bars in compression members shall be 4\nfor bars within rectangular or circular ties, 3 for bars within triangular ties, and 6 for\nbars enclosed by spirals conforming to Sec 6.3.9.3.\n6.3.9.3 Volumetric spiral reinforcement ratio, , shall be not less than the value\n(cid:13)(cid:4)\ngiven by\n′\nßÁ `± (6.6.12)\n(cid:13)(cid:4) = 0.45¸ ℎ−1¼\nß± `Ï#\nWhere the value of used in Eq. 6.6.12 shall not exceed 700 MPa. For\n(cid:6)(cid:8)(cid:5)\ngreater than 420 MPa, lap splices according to 8.1.9.3(e) shall not be\n(cid:6)(cid:8)(cid:5)\nused.\n6.3.10 Slenderness Effects in Compression Members\n6.3.10.1 Slenderness effects shall be permitted to be neglected in the following\ncases:\n(a) for compression members not braced against side sway when:\n(‡à (6.6.13)\n≤ 22\n(cid:7)\n(b) for compression members braced against side sway when:\n(‡à (6.6.14)\n≤ 34−12(p(cid:28)⁄pq)≤ 40\n(cid:7)\nWhere, is positive if the column is bent in single curvature, and negative if\np(cid:28)⁄pq\nthe member is bent in double curvature.\nCompression members may be considered to be braced against side sway when\nbracing elements have a total stiffness, resisting lateral movement of that story, of at\nleast 12 times the gross stiffness of the columns within the story.\nThe Jackson and Moreland Alignment Charts (Figure 6.6.5), which allow a graphical\ndetermination of for a column of constant cross section in a multibay frame may\n*\nbe used as the primary design aid to estimate the effective length factor .\n*\nBNBC 2020 Part VI Chapter 6",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.67011,
+        71.8923,
+        485.94351,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.67011,
+            71.8923,
+            485.94351,
+            83.8923
+          ],
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213491"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3491"
+    },
+    {
+      "bbox": [
+        125.9999,
+        98.47968,
+        394.43863,
+        109.4304
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            98.47968,
+            147.66376,
+            109.03968
+          ],
+          "font": "LVJELN+Calibri,Bold",
+          "size": 10.56,
+          "text": "6.3.9"
+        },
+        {
+          "bbox": [
+            162.00037,
+            98.8704,
+            394.43863,
+            109.4304
+          ],
+          "font": "DGSKBM+TimesNewRoman,Bold",
+          "size": 10.56,
+          "text": "LimitsofReinforcementforCompressionMembers"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 42,
+          "font": "DGSKBM+TimesNewRoman,Bold",
+          "size": 10.56
+        },
+        {
+          "characters": 5,
+          "font": "LVJELN+Calibri,Bold",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "6.3.9 Limits of Reinforcement for Compression Members"
+    },
+    {
+      "bbox": [
+        125.9989,
+        118.9104,
+        486.04723,
+        129.4707
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            118.9104,
+            486.04723,
+            129.4707
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "6.3.9.1Fornoncompositecompressionmembers,theareaoflongitudinal"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "6.3.9.1 For noncomposite compression members, the area of longitudinal"
+    },
+    {
+      "bbox": [
+        125.9999,
+        132.8307,
+        485.86405,
+        143.3907
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            132.8307,
+            485.86405,
+            143.3907
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "reinforcement,,shallbenotlessthanormorethan.Toavoid"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "reinforcement, , shall be not less than or more than . To avoid"
+    },
+    {
+      "bbox": [
+        192.00026,
+        140.99358,
+        438.90045,
+        151.55358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            192.00026,
+            140.99358,
+            198.67204,
+            151.55358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "-"
+        },
+        {
+          "bbox": [
+            198.71947,
+            143.18958,
+            205.63963,
+            150.74958
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            312.60068,
+            140.99358,
+            338.95662,
+            151.55358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "0.01-"
+        },
+        {
+          "bbox": [
+            338.39957,
+            143.18958,
+            343.37969,
+            150.74958
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "U"
+        },
+        {
+          "bbox": [
+            408.00067,
+            140.99358,
+            434.35651,
+            151.55358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "0.06-"
+        },
+        {
+          "bbox": [
+            433.92033,
+            143.18958,
+            438.90045,
+            150.74958
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "U"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 11,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "-(cid:4)(cid:5) 0.01-U 0.06-U"
+    },
+    {
+      "bbox": [
+        125.99298,
+        146.8707,
+        486.02976,
+        157.4307
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99298,
+            146.8707,
+            486.02976,
+            157.4307
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "practicaldifficultiesinplacingandcompactingofconcreteaswellastodeliver"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "practical difficulties in placing and compacting of concrete as well as to deliver"
+    },
+    {
+      "bbox": [
+        125.99725,
+        160.9107,
+        485.86914,
+        171.4707
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99725,
+            160.9107,
+            485.86914,
+            171.4707
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "ductilitytononcompositecompressionmembers,areaoflongitudinalreinforcement,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "ductility to noncomposite compression members, area of longitudinal reinforcement,"
+    },
+    {
+      "bbox": [
+        140.15929,
+        174.8306,
+        401.74803,
+        185.3907
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            140.15929,
+            174.8306,
+            401.74803,
+            185.3907
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": ",ispreferrednottoexceedunlessabsolutelyessential."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 49,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": ", is preferred not to exceed unless absolutely essential."
+    },
+    {
+      "bbox": [
+        125.99725,
+        182.99358,
+        285.65991,
+        193.55358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99725,
+            182.99358,
+            132.66903,
+            193.55358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "-"
+        },
+        {
+          "bbox": [
+            132.71945,
+            185.18958,
+            139.63961,
+            192.74958
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            254.76013,
+            182.99358,
+            281.23623,
+            193.55358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "0.04-"
+        },
+        {
+          "bbox": [
+            280.67979,
+            185.18958,
+            285.65991,
+            192.74958
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "U"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 6,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "-(cid:4)(cid:5) 0.04-U"
+    },
+    {
+      "bbox": [
+        125.99786,
+        194.8706,
+        485.98952,
+        205.4306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99786,
+            194.8706,
+            485.98952,
+            205.4306
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "6.3.9.2Minimumnumberoflongitudinalbarsincompressionmembersshallbe4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "6.3.9.2 Minimum number of longitudinal bars in compression members shall be 4"
+    },
+    {
+      "bbox": [
+        125.99786,
+        208.9106,
+        485.90431,
+        219.4706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99786,
+            208.9106,
+            485.90431,
+            219.4706
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "forbarswithinrectangularorcircularties,3forbarswithintriangularties,and6for"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "for bars within rectangular or circular ties, 3 for bars within triangular ties, and 6 for"
+    },
+    {
+      "bbox": [
+        125.99287,
+        222.8306,
+        340.39202,
+        233.3906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99287,
+            222.8306,
+            340.39202,
+            233.3906
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "barsenclosedbyspiralsconformingtoSec6.3.9.3."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "bars enclosed by spirals conforming to Sec 6.3.9.3."
+    },
+    {
+      "bbox": [
+        125.99786,
+        242.8706,
+        485.99429,
+        253.4306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99786,
+            242.8706,
+            485.99429,
+            253.4306
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "6.3.9.3Volumetricspiralreinforcementratio,,shallbenotlessthanthevalue"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "6.3.9.3 Volumetric spiral reinforcement ratio, , shall be not less than the value"
+    },
+    {
+      "bbox": [
+        331.07947,
+        251.03348,
+        340.37182,
+        261.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            331.07947,
+            251.03348,
+            337.02399,
+            261.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        },
+        {
+          "bbox": [
+            336.71973,
+            253.22948,
+            340.37182,
+            260.78948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "(cid:13)(cid:4)"
+    },
+    {
+      "bbox": [
+        125.99786,
+        256.9106,
+        162.58714,
+        267.4706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99786,
+            256.9106,
+            162.58714,
+            267.4706
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "givenby"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "given by"
+    },
+    {
+      "bbox": [
+        296.27974,
+        276.5534,
+        297.69616,
+        283.0334
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            296.27974,
+            276.5534,
+            297.69616,
+            283.0334
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 6.48,
+          "text": "′"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "′"
+    },
+    {
+      "bbox": [
+        251.51986,
+        282.8306,
+        450.13932,
+        293.3906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            251.51986,
+            283.82372,
+            256.83222,
+            291.86372
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "ß"
+        },
+        {
+          "bbox": [
+            256.7998,
+            285.52244,
+            261.27544,
+            292.00244
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.48,
+          "text": "Á"
+        },
+        {
+          "bbox": [
+            291.24033,
+            284.54372,
+            296.05516,
+            292.58372
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "`"
+        },
+        {
+          "bbox": [
+            294.59993,
+            286.24244,
+            298.07308,
+            292.72244
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.48,
+          "text": "±"
+        },
+        {
+          "bbox": [
+            416.75932,
+            282.8306,
+            450.13932,
+            293.3906
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "(6.6.12)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 2,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 8,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "ßÁ `± (6.6.12)"
+    },
+    {
+      "bbox": [
+        197.9998,
+        290.98772,
+        287.40188,
+        302.02772
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.9998,
+            290.98772,
+            204.21453,
+            302.02772
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": "(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        },
+        {
+          "bbox": [
+            203.75983,
+            293.30372,
+            207.6438,
+            301.34372
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)"
+        },
+        {
+          "bbox": [
+            211.31944,
+            290.98772,
+            250.32096,
+            302.02772
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": "=0.45¸"
+        },
+        {
+          "bbox": [
+            259.08046,
+            293.2334,
+            262.31431,
+            299.7134
+          ],
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "ℎ"
+        },
+        {
+          "bbox": [
+            265.1999,
+            290.98772,
+            287.40188,
+            302.02772
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": "−1¼"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 17,
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04
+        },
+        {
+          "characters": 1,
+          "font": "XRCZYT+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "(cid:13)(cid:4) = 0.45¸ ℎ−1¼"
+    },
+    {
+      "bbox": [
+        250.32014,
+        296.54372,
+        300.05922,
+        304.72244
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            250.32014,
+            296.54372,
+            255.63251,
+            304.58372
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "ß"
+        },
+        {
+          "bbox": [
+            255.60009,
+            298.24244,
+            259.07324,
+            304.72244
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.48,
+          "text": "±"
+        },
+        {
+          "bbox": [
+            289.20021,
+            296.54372,
+            294.01505,
+            304.58372
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "`"
+        },
+        {
+          "bbox": [
+            292.55982,
+            298.24244,
+            300.05922,
+            304.72244
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.48,
+          "text": "Ï#"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 2,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "ß± `Ï#"
+    },
+    {
+      "bbox": [
+        170.99716,
+        308.8706,
+        486.0098,
+        319.4306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            170.99716,
+            308.8706,
+            486.0098,
+            319.4306
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "WherethevalueofusedinEq.6.6.12shallnotexceed700MPa.For"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 54,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "Where the value of used in Eq. 6.6.12 shall not exceed 700 MPa. For"
+    },
+    {
+      "bbox": [
+        256.67853,
+        317.03348,
+        268.87999,
+        327.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            256.67853,
+            317.03348,
+            262.4755,
+            327.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            260.75976,
+            319.22948,
+            268.87999,
+            326.78948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "(cid:6)(cid:8)(cid:5)"
+    },
+    {
+      "bbox": [
+        187.32027,
+        322.9106,
+        485.98685,
+        333.4706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            187.32027,
+            322.9106,
+            485.98685,
+            333.4706
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "greaterthan420MPa,lapsplicesaccordingto8.1.9.3(e)shallnotbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "greater than 420 MPa, lap splices according to 8.1.9.3(e) shall not be"
+    },
+    {
+      "bbox": [
+        170.99963,
+        331.07348,
+        183.20009,
+        341.63348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            170.99963,
+            331.07348,
+            176.7966,
+            341.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            175.07987,
+            333.26948,
+            183.20009,
+            340.82948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:8)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "(cid:6)(cid:8)(cid:5)"
+    },
+    {
+      "bbox": [
+        170.99963,
+        336.8306,
+        192.95452,
+        347.3906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            170.99963,
+            336.8306,
+            192.95452,
+            347.3906
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "used."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "used."
+    },
+    {
+      "bbox": [
+        125.9993,
+        356.47988,
+        366.7222,
+        367.4306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9993,
+            356.47988,
+            152.94175,
+            367.03988
+          ],
+          "font": "LVJELN+Calibri,Bold",
+          "size": 10.56,
+          "text": "6.3.10"
+        },
+        {
+          "bbox": [
+            161.99848,
+            356.8706,
+            366.7222,
+            367.4306
+          ],
+          "font": "DGSKBM+TimesNewRoman,Bold",
+          "size": 10.56,
+          "text": "SlendernessEffectsinCompressionMembers"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "DGSKBM+TimesNewRoman,Bold",
+          "size": 10.56
+        },
+        {
+          "characters": 6,
+          "font": "LVJELN+Calibri,Bold",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "6.3.10 Slenderness Effects in Compression Members"
+    },
+    {
+      "bbox": [
+        125.99801,
+        376.9106,
+        485.87025,
+        387.4706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99801,
+            376.9106,
+            485.87025,
+            387.4706
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "6.3.10.1Slendernesseffectsshallbepermittedtobeneglectedinthefollowing"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "6.3.10.1 Slenderness effects shall be permitted to be neglected in the following"
+    },
+    {
+      "bbox": [
+        125.99801,
+        390.8306,
+        151.12736,
+        401.3906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99801,
+            390.8306,
+            151.12736,
+            401.3906
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "cases:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "cases:"
+    },
+    {
+      "bbox": [
+        149.99832,
+        410.47988,
+        434.17264,
+        421.4306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.99832,
+            410.47988,
+            161.47198,
+            421.03988
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "(a)"
+        },
+        {
+          "bbox": [
+            173.99863,
+            410.8706,
+            434.17264,
+            421.4306
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "forcompressionmembersnotbracedagainstsideswaywhen:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 50,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        },
+        {
+          "characters": 3,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "(a) for compression members not braced against side sway when:"
+    },
+    {
+      "bbox": [
+        197.99994,
+        442.9105,
+        450.13993,
+        453.4705
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99994,
+            444.62372,
+            202.8549,
+            452.66372
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "("
+        },
+        {
+          "bbox": [
+            202.91958,
+            444.61796,
+            205.60678,
+            453.13796
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52,
+          "text": "‡"
+        },
+        {
+          "bbox": [
+            205.55955,
+            446.32244,
+            210.13221,
+            452.80244
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.48,
+          "text": "à"
+        },
+        {
+          "bbox": [
+            416.75993,
+            442.9105,
+            450.13993,
+            453.4705
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "(6.6.13)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52
+        },
+        {
+          "characters": 8,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "(‡à (6.6.13)"
+    },
+    {
+      "bbox": [
+        213.4799,
+        451.06762,
+        236.98444,
+        462.10762
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            213.4799,
+            451.06762,
+            236.98444,
+            462.10762
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": "≤22"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "≤ 22"
+    },
+    {
+      "bbox": [
+        201.95941,
+        456.62372,
+        206.20449,
+        464.66372
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            201.95941,
+            456.62372,
+            206.20449,
+            464.66372
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "(cid:7)"
+    },
+    {
+      "bbox": [
+        149.99974,
+        468.43978,
+        418.09905,
+        479.3905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.99974,
+            468.43978,
+            161.95344,
+            478.99978
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "(b)"
+        },
+        {
+          "bbox": [
+            174.00005,
+            468.8305,
+            418.09905,
+            479.3905
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "forcompressionmembersbracedagainstsideswaywhen:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 47,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        },
+        {
+          "characters": 3,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "(b) for compression members braced against side sway when:"
+    },
+    {
+      "bbox": [
+        197.99937,
+        494.8705,
+        450.13935,
+        505.4305
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99937,
+            496.58362,
+            202.85433,
+            504.62362
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "("
+        },
+        {
+          "bbox": [
+            202.919,
+            496.57786,
+            205.60621,
+            505.09786
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52,
+          "text": "‡"
+        },
+        {
+          "bbox": [
+            205.55898,
+            498.28234,
+            210.13163,
+            504.76234
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.48,
+          "text": "à"
+        },
+        {
+          "bbox": [
+            416.75893,
+            494.8705,
+            450.13935,
+            505.4305
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "(6.6.14)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.52
+        },
+        {
+          "characters": 8,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "(‡à (6.6.14)"
+    },
+    {
+      "bbox": [
+        213.4799,
+        502.66762,
+        331.42506,
+        514.06762
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            213.4799,
+            502.66762,
+            276.25843,
+            514.06762
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": "≤34−12(p"
+        },
+        {
+          "bbox": [
+            275.40003,
+            505.34362,
+            280.04634,
+            513.38362
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)"
+        },
+        {
+          "bbox": [
+            280.44043,
+            502.66762,
+            295.93697,
+            514.06762
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": "⁄p"
+        },
+        {
+          "bbox": [
+            295.32011,
+            505.34362,
+            299.96642,
+            513.38362
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "q"
+        },
+        {
+          "bbox": [
+            300.36378,
+            502.66762,
+            331.42506,
+            514.06762
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": ")≤40"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 14,
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "≤ 34−12(p(cid:28)⁄pq)≤ 40"
+    },
+    {
+      "bbox": [
+        201.95883,
+        508.58362,
+        206.20391,
+        516.62362
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            201.95883,
+            508.58362,
+            206.20391,
+            516.62362
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)(cid:7)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "(cid:7)"
+    },
+    {
+      "bbox": [
+        125.99843,
+        520.9105,
+        486.02571,
+        531.4705
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99843,
+            520.9105,
+            486.02571,
+            531.4705
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "Where,ispositiveifthecolumnisbentinsinglecurvature,andnegativeif"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "Where, is positive if the column is bent in single curvature, and negative if"
+    },
+    {
+      "bbox": [
+        160.07902,
+        528.71338,
+        191.56732,
+        539.63338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            160.07902,
+            529.07338,
+            169.04851,
+            539.63338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            168.23849,
+            531.26938,
+            172.60741,
+            538.82938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)"
+        },
+        {
+          "bbox": [
+            172.91858,
+            528.71338,
+            187.76787,
+            539.63338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "⁄p"
+        },
+        {
+          "bbox": [
+            187.1984,
+            531.26938,
+            191.56732,
+            538.82938
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "q"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 3,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "p(cid:28)⁄pq"
+    },
+    {
+      "bbox": [
+        125.99922,
+        534.8305,
+        293.0038,
+        545.3905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99922,
+            534.8305,
+            293.0038,
+            545.3905
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "thememberisbentindoublecurvature."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 33,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "the member is bent in double curvature."
+    },
+    {
+      "bbox": [
+        125.99922,
+        554.8705,
+        485.99172,
+        565.4305
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99922,
+            554.8705,
+            485.99172,
+            565.4305
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "Compressionmembersmaybeconsideredtobebracedagainstsideswaywhen"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "Compression members may be considered to be braced against side sway when"
+    },
+    {
+      "bbox": [
+        125.99423,
+        568.9105,
+        486.04172,
+        579.4705
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99423,
+            568.9105,
+            486.04172,
+            579.4705
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "bracingelementshaveatotalstiffness,resistinglateralmovementofthatstory,ofat"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "bracing elements have a total stiffness, resisting lateral movement of that story, of at"
+    },
+    {
+      "bbox": [
+        125.99922,
+        582.8305,
+        397.62138,
+        593.3905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99922,
+            582.8305,
+            397.62138,
+            593.3905
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "least12timesthegrossstiffnessofthecolumnswithinthestory."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "least 12 times the gross stiffness of the columns within the story."
+    },
+    {
+      "bbox": [
+        125.99922,
+        602.8705,
+        486.04099,
+        613.4305
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99922,
+            602.8705,
+            486.04099,
+            613.4305
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "TheJacksonandMorelandAlignmentCharts(Figure6.6.5),whichallowagraphical"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "The Jackson and Moreland Alignment Charts (Figure 6.6.5), which allow a graphical"
+    },
+    {
+      "bbox": [
+        125.99922,
+        616.9105,
+        485.99185,
+        627.4705
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99922,
+            616.9105,
+            485.99185,
+            627.4705
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "determinationofforacolumnofconstantcrosssectioninamultibayframemay"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 43,
+      "margin_candidate": null,
+      "text": "determination of for a column of constant cross section in a multibay frame may"
+    },
+    {
+      "bbox": [
+        201.95772,
+        625.07338,
+        207.77577,
+        635.63338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            201.95772,
+            625.07338,
+            207.77577,
+            635.63338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "*"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 44,
+      "margin_candidate": null,
+      "text": "*"
+    },
+    {
+      "bbox": [
+        125.99423,
+        630.8305,
+        436.55803,
+        641.3905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99423,
+            630.8305,
+            436.55803,
+            641.3905
+          ],
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56,
+          "text": "beusedastheprimarydesignaidtoestimatetheeffectivelengthfactor."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "TVGWBQ+TimesNewRoman",
+          "size": 10.56
+        }
+      ],
+      "line": 45,
+      "margin_candidate": null,
+      "text": "be used as the primary design aid to estimate the effective length factor ."
+    },
+    {
+      "bbox": [
+        427.8027,
+        638.99338,
+        433.62075,
+        649.55338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            427.8027,
+            638.99338,
+            433.62075,
+            649.55338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "*"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 46,
+      "margin_candidate": null,
+      "text": "*"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 47,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 6"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 443,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3491   6.3.9 Limits of Reinforcement for Compression Members 6.3.9.1 For noncomposite compression members, the area of longitudinal reinforcement, -(cid:4)(cid:5), shall be not less than 0.01-U or more than 0.06-U. To avoid practical difficulties in placing and compacting of concrete as well as to deliver ductility to noncomposite compression members, area of longitudinal reinforcement, -(cid:4)(cid:5), is preferred not to exceed 0.04-U unless absolutely essential. 6.3.9.2 Minimum number of longitudinal bars in compression members shall be 4 for bars within rectangular or circular ties, 3 for bars within triangular ties, and 6 for bars enclosed by spirals conforming to Sec 6.3.9.3. 6.3.9.3 Volumetric spiral reinforcement ratio, (cid:13)(cid:4), shall be not less than the value given by (cid:13)(cid:4)=0.45¸ßÁß±ℎ−1¼`±′`Ï# (6.6.12) Where the value of (cid:6)(cid:8)(cid:5) used in Eq. 6.6.12 shall not exceed 700 MPa. For (cid:6)(cid:8)(cid:5) greater than 420 MPa, lap splices according to 8.1.9.3(e) shall not be used. 6.3.10 Slenderness Effects in Compression Members 6.3.10.1 Slenderness effects shall be permitted to be neglected in the following cases: (a) for compression members not braced against side sway when: (‡à(cid:7)≤22 (6.6.13) (b) for compression members braced against side sway when: (‡à(cid:7)≤34−12(p(cid:28)pq⁄)≤40 (6.6.14) Where, p(cid:28)pq⁄ is positive if the column is bent in single curvature, and negative if the member is bent in double curvature. Compression members may be considered to be braced against side sway when bracing elements have a total stiffness, resisting lateral movement of that story, of at least 12 times the gross stiffness of the columns within the story. The Jackson and Moreland Alignment Charts (Figure 6.6.5), which allow a graphical determination of  * for  a column of constant cross section in a multibay frame may be used as the primary design aid to estimate the effective length factor *. BNBC 2020Part VIChapter 6",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3491\n6.3.9 Limits of Reinforcement for Compression Members\n6.3.9.1 For noncomposite compression members, the area of longitudinal\nreinforcement, , shall be not less than or more than . To avoid\n-(cid:4)(cid:5) 0.01-U 0.06-U\npractical difficulties in placing and compacting of concrete as well as to deliver\nductility to noncomposite compression members, area of longitudinal reinforcement,\n, is preferred not to exceed unless absolutely essential.\n-(cid:4)(cid:5) 0.04-U\n6.3.9.2 Minimum number of longitudinal bars in compression members shall be 4\nfor bars within rectangular or circular ties, 3 for bars within triangular ties, and 6 for\nbars enclosed by spirals conforming to Sec 6.3.9.3.\n6.3.9.3 Volumetric spiral reinforcement ratio, , shall be not less than the value\n(cid:13)(cid:4)\ngiven by\n′\nßÁ `± (6.6.12)\n(cid:13)(cid:4) = 0.45¸ ℎ−1¼\nß± `Ï#\nWhere the value of used in Eq. 6.6.12 shall not exceed 700 MPa. For\n(cid:6)(cid:8)(cid:5)\ngreater than 420 MPa, lap splices according to 8.1.9.3(e) shall not be\n(cid:6)(cid:8)(cid:5)\nused.\n6.3.10 Slenderness Effects in Compression Members\n6.3.10.1 Slenderness effects shall be permitted to be neglected in the following\ncases:\n(a) for compression members not braced against side sway when:\n(‡à (6.6.13)\n≤ 22\n(cid:7)\n(b) for compression members braced against side sway when:\n(‡à (6.6.14)\n≤ 34−12(p(cid:28)⁄pq)≤ 40\n(cid:7)\nWhere, is positive if the column is bent in single curvature, and negative if\np(cid:28)⁄pq\nthe member is bent in double curvature.\nCompression members may be considered to be braced against side sway when\nbracing elements have a total stiffness, resisting lateral movement of that story, of at\nleast 12 times the gross stiffness of the columns within the story.\nThe Jackson and Moreland Alignment Charts (Figure 6.6.5), which allow a graphical\ndetermination of for a column of constant cross section in a multibay frame may\n*\nbe used as the primary design aid to estimate the effective length factor .\n*\nBNBC 2020 Part VI Chapter 6",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

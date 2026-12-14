@@ -1,0 +1,36 @@
+- [10.20.17.4.7 · Stiffness of vertical boundary elements](../records/16/168675347489fab76e8483a5a8c8b5216e85e318c1e02fbe52910377df09132b.json) · PDF 1010
+- [10.20.18 · Quality Assurance Plan](../records/f9/f9566b9eb7e4ad0ec808c8d2aae519e8c489b4238e7ca49fac3dd817df356c7a.json) · PDF 1010
+- [10.20.18.1 · Scope](../records/f1/f1728beab804bce3d0eaa4e7c2c25ad8be7ebf04340b3af430bf58f8c78bc387.json) · PDF 1010
+- [10.21 · List of Related Appendices](../records/1d/1d69c3a722015c3d665baec899963051370ae040f61851b784b93ed0ea72fdd8.json) · PDF 1010
+- [11.1 · Scope](../records/0a/0aa855f101968d2649f13d1fc6f6731b6b6d2d032280b4f4ff4d45b5e8fda560.json) · PDF 1011
+- [11.1.1 · This Section relates to the use of structural timber in structures or elements o](../records/af/af9f0b6a5db12c2f31b3a56f14c36b7b52cbfb6b5983d69397aa6cec90858c28.json) · PDF 1011
+- [11.1.2 · This shall not be interpreted to prevent the use of material or methods of desig](../records/33/334a4319673bb9e999ec2dd647ff793b1977e842112ad7235214c2e1c499b745.json) · PDF 1011
+- [11.2 · Terminology](../records/cd/cd9938d8af6c36fa170f968eb1b353fbc31df4d2ce19a11ccfb5e403b1f0eef1.json) · PDF 1011
+- [11.2.1 · This Section provides an alphabetical list of the terms used in this Chapter of ](../records/c8/c8267d9648f8f68f45f3cfa6f33c24858765ea00572147082fc9e21341ccda8e.json) · PDF 1011
+- [11.2.2 · Structural Purpose Definitions](../records/66/669bb844d3d7777595ac98648c26134c69dbad47ed4559e2e5a50fac1f4378c2.json) · PDF 1011
+- [11.2.3 · Definitions Related to Defects in Timber](../records/c1/c1ae0fe1dbae746ce86e74bab5a410d3b944b04ecd98e962ef7e2368b779496c.json) · PDF 1013
+- [11.3 · Symbols](../records/47/4732e2da6664b767f3d4263057cdee2e96e988388e6c9e3f023f2ada5c3230c4.json) · PDF 1015
+- [11.3.1 · For the purpose of this Section, the following symbols shall have the meaning](../records/3c/3c0fb01529d2cbb73c0a3f772054da3a2608e931bdba85b71a2f214d8e80a349.json) · PDF 1015
+- [11.4 · Materials](../records/86/86f10282ef03d54e0840d9ff3ea34d090f0c600be7a4ea53f774cfc77a90d8ac.json) · PDF 1018
+- [11.4.1 · Species of Timber](../records/d8/d8ffbc52ef31d51767914f796f5eee5488f928e90f2438e1a7a92cee676f8f18.json) · PDF 1018
+- [11.4.2 · The general characteristics like durability and treat ability of the species are](../records/c3/c35d286fe5a588b97dc4f9f13cfb01b7c21fe87396e38e8a3f859264910ad993.json) · PDF 1021
+- [11.4.3 · The permissible lateral strength (in double shear) of mild steel wire shall be a](../records/69/69a1a73c0d5dcb0cebd9e4f9297bc1b661df05d6b81717cfe326e09f885826ea.json) · PDF 1021
+- [11.4.4 · Moisture Content in Timber The permissible moisture content of timber for](../records/ce/ce4f661c93c44bfd88b4389647cf3c60f9c21165f6760e5e109d870c59af1e38.json) · PDF 1021
+- [11.4.5 · Grading of Structural Timber](../records/59/5959c3e51852edc0dde28f0d80e976b7c66c322b5976c1ea5797b4e035256838.json) · PDF 1022
+- [11.4.6 · Sawn Timber](../records/7e/7ebaf03d4565c0cdff47dafe7d02b40aaef4275f9b05c69b438d0ba0031ba8e3.json) · PDF 1022
+- [11.4.6.1 · Sizes: Preferred cut sizes of timber for use in structural components shall be a](../records/5b/5bf4e839594dbbbbf58bed01bcc0862efa6ef673cc4a3e5d0479b98bad3caef9.json) · PDF 1022
+- [11.4.6.2 · The prohibited defects given in Sec 11.4.6.2.1 and permissible defects given in](../records/32/320596a27878c98130cae2a5348a6e10a84314be19f132c1588854537c03479c.json) · PDF 1022
+- [11.4.6.2.1 · Prohibited defects](../records/3e/3e4a42c989ba022f598f5bac381f9c3197e147468e12a3efda7f3667f3a5413f.json) · PDF 1022
+- [11.4.6.2.2 · Defects to the extent specified in Table 6.11.8 shall be permissible.](../records/03/03adbd584947e1098257c8dea659e646ddbab3335edfb6bd08237c0a08e1f62b.json) · PDF 1022
+- [11.4.6.3 · Location of defects](../records/08/089ce1186d1ff764b2bb4371d73bba09aa1cd25970f63720582eae4c142e355e.json) · PDF 1022
+- [11.4.7 · Suitability](../records/94/94fbcc550470d0290efab44b9d49941aa74d11b72c70a1752c5a782b1adc9c5f.json) · PDF 1025
+- [11.4.7.1 · Suitability in respect of durability and treatability for permanent structures](../records/b2/b2dbfb079a283466dfdc3d953148a1d38dca935a187c36c2d206fca5dd026133.json) · PDF 1025
+- [11.4.7.1.1 · First choice](../records/10/1087c276cb0da6c10df2610d3591dd271ca2e47747cb7dc380b0d2abfda06be7.json) · PDF 1026
+- [11.4.7.1.2 · Second choice](../records/75/751805ab55a9bacf78032e4a6a70594c928af8c788ae022a9250c3b341e184d9.json) · PDF 1026
+- [11.4.7.2 · Choice of load bearing temporary structures or semi-structural components at](../records/f4/f4c66cfe14a8ba60f4afac110ae4959195d46a8715f4b8abbb10a34fc186b5d8.json) · PDF 1026
+- [11.4.8 · Fastenings](../records/17/1756db3d8dd957092c35c2c3be73f1c166a0414c633c4f0e8934113e1fa887e1.json) · PDF 1028
+- [11.5 · Permissible Stresses](../records/73/7379615c4e786fc6c50e6a22db51a8ed5d5386c29f025bc3f1748891359995f5.json) · PDF 1028
+- [11.5.1 · The permissible stresses for Groups A, B and C for different locations applicabl](../records/9e/9e27569949806697ee116d04b3557980ec047aed8f04c6d007e9794e9d9371c1.json) · PDF 1028
+- [11.5.2 · The permissible stresses (excepting E) given in Table 6.11.9 shall be multiplied](../records/2d/2da8b8909bb1402c4948a7d430c3803170d9da933d4eb888e4bcf8faa9e76d98.json) · PDF 1028
+- [11.5.3 · Modification Factors for Permissible Stresses](../records/15/15598a8f19e8ff145b90b881ca3f508d5cb99689373ddbaaf4ebab81903635a7.json) · PDF 1028
+- [11.5.3.1 · Change in slope of grain](../records/2f/2f14585e9240db7e19184af77519b573e95421ef36bbdbe312dfb64c44979f78.json) · PDF 1028

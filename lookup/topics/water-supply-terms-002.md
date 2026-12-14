@@ -1,0 +1,42 @@
+# water-supply-terms
+
+- [ACCESSIBLE](../records/4a/4ac10baefb15bbf97d3f2e00665608eb6f4d24abf462fba4ac2d3216c80585b9.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:accessible:pdf-0301-line-0018`
+- [AIRGAP](../records/30/30c82edf647958666f067ca8ca0cb38555e761bd851d3741b6a22e1b475254de.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:airgap:pdf-0301-line-0023`
+- [AVAILABLE HEAD](../records/b0/b045b61146c378d3844fdd341018131e477186fc984f1c864d55545cf7fc9dc7.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:available-head:pdf-0301-line-0027`
+- [BACK SIPHONAGE](../records/79/79771492e6c7452b88b456028e6391f3e08ba64a87cc8954bb47015a02daf298.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:back-siphonage:pdf-0301-line-0030`
+- [BACKFLOW](../records/23/231fdfd57e9d7b20712b842822f57563de60312b171886794bb2b36946ffe29b.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:backflow:pdf-0301-line-0033`
+- [BACKFLOW CONNECTION OR CONDITION](../records/b8/b807614e78ba7c170cf5f31685944cace17146134636b1475e5d4a81b2214b06.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:backflow-connection-or-condition:pdf-0302-line-0002`
+- [BACKFLOW PREVENTER](../records/40/40feb7eedb45ace58530ae86f3229c9e1e04b5467991d02be20c31b6c7cb87dd.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:backflow-preventer:pdf-0302-line-0005`
+- [BALL COCK](../records/31/318a8af8c6fab92995a9b37060f8b4f17101c6c3aa201fa8ed3d9b627b06bd9d.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:ball-cock:pdf-0302-line-0007`
+- [BEDPAN WASHER AND STERILIZER](../records/7a/7ab5d771bf763f4a4811fdf7193489f736f26833fadd323f76e6ccdc80e9d9cd.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:bedpan-washer-and-sterilizer:pdf-0302-line-0011`
+- [BRANCH](../records/9f/9f3a75fd8a6c12a67737a54a9c97e3216aa66cc23cdec7f6e70fede473e9b93e.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:branch:pdf-0302-line-0016`
+- [BRANCH CONNECTOR](../records/4c/4c878c1389bb2ab4f15802803f6f583821b9587e91054671e20e07ab16410e8e.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:branch-connector:pdf-0302-line-0017`
+- [BUILDING SUPPLY](../records/89/89c5ab9a5dfa308eedbe59b5c00d13930bc145d4b3962ebe71f1a9e31fb27a7a.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:building-supply:pdf-0302-line-0020`
+- [CONTAMINATION](../records/af/aff458e862c5601f0668d8ab76c289c3ba72886563d78002617ce2c66b3cd731.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:contamination:pdf-0302-line-0023`
+- [CRITICAL LEVEL](../records/76/76cdffe01d31dea417608d96e7cbe3f1ce53ec5a16beba33a5273c02d7315766.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:critical-level:pdf-0302-line-0026`
+- [CROSS-CONNECTION](../records/f2/f2e828a3a2ee3800c1b79069e9c908894c9d5941f983767abaa753551693f555.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:cross-connection:pdf-0302-line-0030`
+- [CYLINDER](../records/83/83d2b058f28c857286b4e5f12e6eb135f14c626126da1a02ec452ec18a52e318.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:cylinder:pdf-0303-line-0002`
+- [DEVELOPED LENGTH](../records/a3/a358e076deb593ee70a41ee4663e4b419e4fd05aeab51a99e19fe021b8456fc4.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:developed-length:pdf-0303-line-0004`
+- [DISTRIBUTION PIPE](../records/5f/5f610f8635c359ea487b80a3aa23091ec4f0a7d939a7fc3b0d7b89c81949aa34.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:distribution-pipe:pdf-0303-line-0006`
+- [EFFECTIVE OPENING](../records/26/2640cfb6793f21d7ef87e6fa5db43c0301d95505fea7ae14898f31356d4b88d0.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:effective-opening:pdf-0303-line-0009`
+- [FAUCET](../records/56/56ac0fefdf3a65342ba88e83de82f6ecddb456b0a6c1961ac7d80584c162038b.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:faucet:pdf-0303-line-0014`
+- [FEED CISTERN](../records/5f/5f4798b44517328b9f39e9edfb5edc6b2fbe85851b91f57496b24afc63036161.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:feed-cistern:pdf-0303-line-0016`
+- [FITTING](../records/68/68788780816eb5e8c5fa633448c3ac95003eb113815665568085949266ccb3c5.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:fitting:pdf-0303-line-0018`
+- [FIXTURE BRANCH](../records/65/659fda1e4b406ea7c9aab4e20bd8bfa953fe741783842367d0570d33dcba38b2.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:fixture-branch:pdf-0303-line-0025`
+- [FIXTURE SUPPLY](../records/8f/8fc500ce1e6d6b630fa3b07fab279e15227330415265f0ecfeabeefb855c51bd.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:fixture-supply:pdf-0303-line-0027`
+- [FIXTURE UNIT](../records/c1/c177ae097b836107db5b81aac47358484aa3994e97266791abbc3278c29a46d0.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:fixture-unit:pdf-0303-line-0029`
+- [FLOOD LEVEL RIM](../records/3f/3f176858b12e2981732df9363023679ebb12d08ff4b5efb2bd1b217d0e9422e0.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:flood-level-rim:pdf-0303-line-0034`
+- [FLUSH TANK](../records/44/44aefc05e3b77b53c124c36c8894ce031edeb72ce98d06479f54233156307355.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:flush-tank:pdf-0304-line-0002`
+- [FLUSHOMETER VALVE](../records/0c/0c92f12d73dcad7790f3d78fb830480233358560f766525346b67dfd783e1202.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:flushometer-valve:pdf-0304-line-0011`
+- [FULL FACILITIES](../records/e8/e8b9bf8ff91af1690330c8155174e71cca2a9b3812d867e95c675a65764d1d8c.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:full-facilities:pdf-0304-line-0015`
+- [GEYSER](../records/25/25596b36617cdea78dd46d1736e70db42abd870c787b5284d4a9e797d8d7610c.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:geyser:pdf-0304-line-0021`
+- [GRADE](../records/d9/d949508e88586bf4e04eae109867d979380465ce8367ebb41b7288b51038ce9c.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:grade:pdf-0304-line-0023`
+- [HORIZONTAL PIPE](../records/07/07ded9b3e774ff51f94bed9ad6f9562f1db8786bbc3565bb8cc4f0d4ab35c249.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:horizontal-pipe:pdf-0304-line-0026`
+- [HOT WATER TANK](../records/4b/4b1f0e103f3af36838e774c62675d012265d5f6f3e80ad69e9ce9b07262d1191.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:hot-water-tank:pdf-0304-line-0029`
+- [INDIVIDUAL WATER SUPPLY](../records/9e/9e3872f9389a626aa160956e4d37553da1791d81941b583df085c23cfff35ed1.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:individual-water-supply:pdf-0304-line-0031`
+- [LAGGING](../records/5a/5adcf23856f5fbf776e2d7a6e91f6762774f379658b27623b9b6ac1132815e8e.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:lagging:pdf-0304-line-0033`
+- [LIQUID WASTE](../records/3a/3a1ddb7958bd62d026ccd717bf9fb32d684001c2b14e7f33121a89dea29ca8b8.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:liquid-waste:pdf-0305-line-0002`
+- [MAIN](../records/aa/aa08f90789e35abb9f820fb76ec0d028eb97c6f8b7b93f450a5f7da545d3149a.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:main:pdf-0305-line-0005`
+- [MECHANICAL JOINT](../records/ad/ad428d2f3cb6469ee19fa4c63c3909a8654829e565a9d13ff15d5424330a13ca.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:mechanical-joint:pdf-0305-line-0008`
+- [OFFSET](../records/2d/2de311874f0f124d91491a52f7a12df366bfa1cf18ee585e12a1b1c1bf469269.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:offset:pdf-0305-line-0011`
+- [PLUMBING](../records/4c/4c5ceea4f25bead4a78944247dd2f97ee81d110d39f195258cea5fba2640bb75.json) · `bnbc:2020:p08:chapter:5:clause:5.2:definition:plumbing:pdf-0305-line-0013`

@@ -1,0 +1,42 @@
+# electrical
+
+- [Guarding of Cables](../records/c6/c6598c4ba6b962e555db15cc8f546ea65da8778e15c249f52ba17f233df0821e.json) · `bnbc:2020:p07:chapter:3:clause:3.10.2`
+- [Guidelines for the Maintenance of Electrical Appliances](../records/5d/5da08926d9d6454146fc50b0463d4dc6a9bafc0adcf62bb2ba83f96d48155a7a.json) · `bnbc:2020:p07:chapter:5:clause:5.7.2`
+- [Halogen lamp](../records/97/9705de6928a2268922af7634cf55af5562ad84cb260b2b9ce2883fa0e1792cf2.json) · `bnbc:2020:p08:chapter:1:clause:1.2.8:marker:v:pdf-0037-line-0008`
+- [Height of structure](../records/ea/ea295462a451b4925bc0bd104a800789a61fd94e11c62fabc6e0c7db6e6a4baa.json) · `bnbc:2020:p08:chapter:1:clause:1.3.33.3`
+- [Height, area, floor level and other requirements of a substation room](../records/32/323cb9fb534b89b4ebd63754e7eb652b9710cc8d1bc9f0e8824ec87848bbb9eb.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.3`
+- [Height, area, floor level and other requirements of a substation room 1.3.18.3(a)](../records/f4/f441c01ced4716833b2f90e34581f2590882d63dc2f5bfd355eeae2eabbfbefd.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.3:marker:a:pdf-0074-line-0026`
+- [Height, area, floor level and other requirements of a substation room 1.3.18.3(b)](../records/35/356b8d79f4b286589d00de0a1718dc890024058ed472f570982decbc8df5104a.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.3:marker:b:pdf-0074-line-0028`
+- [Height, area, floor level and other requirements of a substation room 1.3.18.3(b)(i)](../records/d1/d1a5c3d828e0487ffba3b05d95c46b0489a7f305a868fe0056f03d5df2c251fd.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.3:marker:i:pdf-0074-line-0031`
+- [Height, area, floor level and other requirements of a substation room 1.3.18.3(b)(ii)](../records/38/3895f5c6fb3432a0fcb4a7ad44776aa954b5bcda5e8fb7883657d8026eb1ab28.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.3:marker:ii:pdf-0074-line-0032`
+- [Height, area, floor level and other requirements of a substation room 1.3.18.3(b)(iii)](../records/0d/0de21e53052d98af7b94cbdaed7ebadfea9edf3741b27e104edef9b28f4004a7.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.3:marker:iii:pdf-0074-line-0033`
+- [Height, area, floor level and other requirements of a substation room 1.3.18.3(b)(iv)](../records/2a/2ad61da3b2c435bfdb6232dae63f99a83fee55aee24314e0f9dbd4d6c3705ce7.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.3:marker:iv:pdf-0074-line-0034`
+- [Height, area, floor level and other requirements of a substation room 1.3.18.3(c)](../records/b0/b06fbb17482f3d525abb7e887e6bb361b2e7ad6d90323081c04c4384b249fe00.json) · `bnbc:2020:p08:chapter:1:clause:1.3.18.3:marker:c:pdf-0075-line-0002`
+- [HP Sodium Lamp](../records/fc/fc295a5027c19b8d3473d54772410860fbef81724db48f1ca58c89e85896058d.json) · `bnbc:2020:p08:chapter:1:clause:1.2.8:marker:viii:pdf-0037-line-0022`
+- [In case of cable boxes and terminations, security of mounting and earthing should](../records/a4/a47a5018aa7f9011b8a642fc79871cd02bf2e451bcc3cb0992cf77da8630d187.json) · `bnbc:2020:p07:appendix:A:clause:A.20`
+- [In case of electrical appliances, manufacturer’s instructions for the usage and](../records/f8/f8b13fe248d763e79041caf149dafac60586febe42cecf65f3c78d48fde3aff0.json) · `bnbc:2020:p07:appendix:A:clause:A.1`
+- [In order to be reasonably sure that circuit breaker is capable of operation when](../records/2e/2ef014c370ce4ca7f30fad22acb3ef856f0f8b3596b53a33f0d29c14e59f8721.json) · `bnbc:2020:p07:appendix:A:clause:A.18`
+- [In order to determine the necessary number of lamps and luminaires for a](../records/64/646f100bff5df094ad8a287df877d6184324ca6238c08a60dd6e1330f21fccfc.json) · `bnbc:2020:p08:chapter:1:clause:1.2.3.1`
+- [Indirect fittings](../records/ef/ef1b8f18199a1e08b6d9835467c9a5a03331495cda8fc103ef5bd24b51f7bee9.json) · `bnbc:2020:p08:chapter:1:clause:1.2.6.2:marker:e:pdf-0035-line-0006`
+- [Inspection and Testing](../records/74/74438ed246e85e086cae6aa44c4a4c3509afadab248ca1d388aeb3c3d1d5027a.json) · `bnbc:2020:p08:chapter:1:clause:1.3.42`
+- [Installation of a Solar Photovoltaic System on the exterior Glass of a](../records/aa/aa121a058e3d70b49ba131be85781e5cf1838e058aa35f86af2fae1910a31e00.json) · `bnbc:2020:p08:chapter:1:clause:1.3.19.7`
+- [Installation of a solar photovoltaic system on top of a building](../records/6a/6adf2a45878209b023bec6fb4ac04748240d4cb0c7985e5afbe4899d5700bb7d.json) · `bnbc:2020:p08:chapter:1:clause:1.3.19.6`
+- [Installation of an IPS or a UPS](../records/d1/d159ab887902f165cc58a55db2a83246c7b895820f2f25bf946572eaf2d6334d.json) · `bnbc:2020:p08:chapter:1:clause:1.3.19.5`
+- [Installation of an IPS or a UPS 1.3.19.5(a)](../records/86/86db2c6293dcdde773699350c98095624ed64f1166e0ed580988bb846749d881.json) · `bnbc:2020:p08:chapter:1:clause:1.3.19.5:marker:a:pdf-0079-line-0023`
+- [Installation of an IPS or a UPS 1.3.19.5(b)](../records/71/710e9719e1e2c43fad29ce531447032ed46c39f39ab13db00c8209c4a7556e13.json) · `bnbc:2020:p08:chapter:1:clause:1.3.19.5:marker:b:pdf-0079-line-0024`
+- [Installation of an IPS or a UPS 1.3.19.5(c)](../records/22/22823f55eef9ed04946a8c668fc031984927bd28b9e5cb5b58d0f193b55ff21d.json) · `bnbc:2020:p08:chapter:1:clause:1.3.19.5:marker:c:pdf-0079-line-0029`
+- [Installation of an IPS or a UPS 1.3.19.5(d)](../records/06/06b6beab180c8500f58a69027617a2ea6599949abc9fd0ebaa3b7a4446fd8901.json) · `bnbc:2020:p08:chapter:1:clause:1.3.19.5:marker:d:pdf-0080-line-0002`
+- [Installation of an IPS or a UPS 1.3.19.5(e)](../records/9f/9f75dfc58643be3794999a27a92dd03042a5d9f92d1c5e7de8e95d2dcb7e048f.json) · `bnbc:2020:p08:chapter:1:clause:1.3.19.5:marker:e:pdf-0080-line-0006`
+- [Installation of an IPS or a UPS 1.3.19.5(f)](../records/10/107c3611a66324ab30fe4136fbc7a0a1210869878475f9d5a3ed429fbd05af0f.json) · `bnbc:2020:p08:chapter:1:clause:1.3.19.5:marker:f:pdf-0080-line-0012`
+- [Installation of Electronic Security Systems](../records/ed/ed301490cf8ea07690d95040b1fe52fda17287a5e40be0835232815231b9e1ef.json) · `bnbc:2020:p08:chapter:1:clause:1.3.40`
+- [Installation/mounting of ceiling fans](../records/ed/edc42030f1d10258f3de9ddb3af7ae32117613125c72146dc449976455724178.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.5:marker:e:pdf-0050-line-0014`
+- [Installation/mounting of ventilating fans or exhaust fans](../records/97/9754625e78f3d0877a56b3d74a0647eba24b7f72b13e1c0104439bd38c72f847.json) · `bnbc:2020:p08:chapter:1:clause:1.3.3.5:marker:d:pdf-0050-line-0005`
+- [Integral parts of an earthing system](../records/ec/ecd14d6565c43e774dbb11062cf0d167c817ee09cfc1931702f433aed5d25739.json) · `bnbc:2020:p08:chapter:1:clause:1.3.32.4`
+- [Introduction](../records/33/3329cf5d108012dee6bb1ce872475c97608e4e114f2444cb677378c75e95f653.json) · `bnbc:2020:p08:chapter:1:clause:1.1`
+- [Inverter](../records/27/27f20f9ccd913b7708a120f397295ae0d8af5da48a404b5764cc32129ca37d53.json) · `bnbc:2020:p08:chapter:1:clause:1.3.19.6:marker:c:pdf-0080-line-0027`
+- [It should be ensured that the earthing connections are sound and all contact screws](../records/5d/5d17af35665b62472e5e7a4f8b6808c01ec20ff54e52f07c500f3686f4a7c16a.json) · `bnbc:2020:p07:appendix:A:clause:A.9`
+- [Jointing of cables in wiring](../records/fe/fe8f90679eed659758fff3bb4f69878f11eea74c9c874aabbda242ab62ba2d2b.json) · `bnbc:2020:p08:chapter:1:clause:1.3.9.2:marker:e:pdf-0065-line-0015`
+- [L T Main Incoming Cable and Service Connection](../records/1a/1a1feaff44fb21ddd891ff5b0ddee24d69f093b88caede829a2cf657643b1a79.json) · `bnbc:2020:p08:chapter:1:clause:1.3.14`
+- [L T Main Incoming Cable and Service Connection 1.3.14(a)](../records/3e/3eadb39fc94f37ce736d514616c975b3e6b12acb5ba327e6202de01e2de59df3.json) · `bnbc:2020:p08:chapter:1:clause:1.3.14:marker:a:pdf-0070-line-0003`
+- [L T Main Incoming Cable and Service Connection 1.3.14(b)](../records/17/176e4d904639ad039e5fee984e7c1bb8159d4c1f934130aadb4b7c973a3a9f4d.json) · `bnbc:2020:p08:chapter:1:clause:1.3.14:marker:b:pdf-0070-line-0009`
+- [L T Main Incoming Cable and Service Connection 1.3.14(c)](../records/41/41481a5382be402142d5e311274180938ae655792b665629ec52dbb2752748ae.json) · `bnbc:2020:p08:chapter:1:clause:1.3.14:marker:c:pdf-0070-line-0016`

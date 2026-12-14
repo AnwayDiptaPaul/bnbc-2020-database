@@ -1,0 +1,1 @@
+- [Design of T-beams: A T-beam, where the flange is on the compression side,](../../../records/b9/b99527052a14de753586e45b263ddcafdf5223b34dba8167a5aebf3e5c88b710.json) · PDF 1237

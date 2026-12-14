@@ -1,0 +1,1667 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4005\n10.19.3 Beams\nAt points of support for beams, girders and trusses, restraint against rotation about their\nlongitudinal axis shall be provided. Beam bracing shall prevent the relative displacement\nof the top and bottom flanges, in other words, twist of the section. Lateral stability of beams\nshall be provided by lateral bracing, torsional bracing or a combination of the two. In\nmembers subjected to double curvature bending, the inflection point shall not be considered\na brace point.\n10.19.3.1 Lateral bracing\nBracing shall be attached near the compression flange, except for a cantilevered member,\nwhere an end brace shall be attached near the top (tension) flange. Lateral bracing shall be\nattached to both flanges at the brace point nearest the inflection point for beams subjected\nto double curvature bending along the length to be braced.\n(a) Relative bracing\nThe required brace strength is\n(6.10.289)\nH(cid:2)(cid:29) = 0.008 (cid:23)(cid:29)(cid:25)(cid:27)/ℎF\nThe required brace stiffness is\n(6.10.290)\n(cid:20) ˜\"¢@Ø ˜\"¢@Ø\nm(cid:2)(cid:29) = ¯ ±( ) m(cid:2)(cid:29) = Ω¯ ±(A )\n(cid:6) )Ð/â LRFD )Ð/â SD\nWhere, = 0.75 (LRFD) = 2.00 (ASD)\n{ Ω\n= distance between flange centroids, mm.\nℎF\n= 1.0 for bending in single curvature; 2.0 for double curvature; = 2.0 only\na (cid:25) p(cid:27)plies to the brace closest to the inflection point. (cid:25)(cid:27)\n= laterally unbraced length, mm.\n=(cid:2)\nFor design according to Section 10.2.3.3 (LRFD):\n= required flexural strength using LRFD load combinations, N-mm\n(cid:23)(cid:29)\nFor design according to Section 10.2.3.4 (ASD):\n= required flexural strength using ASD load combinations, N-mm\n(cid:23)(cid:29)\nBNBC 2020 Part VI Chapter 10",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        486.03523,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            486.03523,
+            83.8923
+          ],
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20214005"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4005"
+    },
+    {
+      "bbox": [
+        125.9999,
+        101.0214,
+        190.22911,
+        110.9814
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            101.0214,
+            190.22911,
+            110.9814
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "10.19.3Beams"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 12,
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "10.19.3 Beams"
+    },
+    {
+      "bbox": [
+        125.9999,
+        121.7814,
+        486.13398,
+        131.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            121.7814,
+            486.13398,
+            131.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Atpointsofsupportforbeams,girdersandtrusses,restraintagainstrotationabouttheir"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "At points of support for beams, girders and trusses, restraint against rotation about their"
+    },
+    {
+      "bbox": [
+        125.9999,
+        136.7817,
+        485.94079,
+        146.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            136.7817,
+            485.94079,
+            146.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "longitudinalaxisshallbeprovided.Beambracingshallpreventtherelativedisplacement"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "longitudinal axis shall be provided. Beam bracing shall prevent the relative displacement"
+    },
+    {
+      "bbox": [
+        125.9999,
+        151.7817,
+        485.97456,
+        161.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            151.7817,
+            485.97456,
+            161.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ofthetopandbottomflanges,inotherwords,twistofthesection.Lateralstabilityofbeams"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 79,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "of the top and bottom flanges, in other words, twist of the section. Lateral stability of beams"
+    },
+    {
+      "bbox": [
+        125.9999,
+        166.7817,
+        486.11361,
+        176.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            166.7817,
+            486.11361,
+            176.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "shallbeprovidedbylateralbracing,torsionalbracingoracombinationofthetwo.In"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "shall be provided by lateral bracing, torsional bracing or a combination of the two. In"
+    },
+    {
+      "bbox": [
+        125.9999,
+        181.7817,
+        486.11063,
+        191.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            181.7817,
+            486.11063,
+            191.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "memberssubjectedtodoublecurvaturebending,theinflectionpointshallnotbeconsidered"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 79,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "members subjected to double curvature bending, the inflection point shall not be considered"
+    },
+    {
+      "bbox": [
+        125.9999,
+        196.7817,
+        180.09365,
+        206.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            196.7817,
+            180.09365,
+            206.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "abracepoint."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 12,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "a brace point."
+    },
+    {
+      "bbox": [
+        125.9999,
+        217.41318,
+        232.50443,
+        227.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            217.41318,
+            163.92089,
+            227.37318
+          ],
+          "font": "MVZVLT+Calibri",
+          "size": 9.96,
+          "text": "10.19.3.1"
+        },
+        {
+          "bbox": [
+            171.72176,
+            217.7817,
+            232.50443,
+            227.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Lateralbracing"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "MVZVLT+Calibri",
+          "size": 9.96
+        },
+        {
+          "characters": 14,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "10.19.3.1 Lateral bracing"
+    },
+    {
+      "bbox": [
+        126.0009,
+        238.7817,
+        485.90047,
+        248.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            238.7817,
+            485.90047,
+            248.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Bracingshallbeattachednearthecompressionflange,exceptforacantileveredmember,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "Bracing shall be attached near the compression flange, except for a cantilevered member,"
+    },
+    {
+      "bbox": [
+        126.0009,
+        253.7817,
+        486.02161,
+        263.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            253.7817,
+            486.02161,
+            263.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "whereanendbraceshallbeattachednearthetop(tension)flange.Lateralbracingshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "where an end brace shall be attached near the top (tension) flange. Lateral bracing shall be"
+    },
+    {
+      "bbox": [
+        126.0009,
+        268.7817,
+        486.11898,
+        278.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            268.7817,
+            486.11898,
+            278.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "attachedtobothflangesatthebracepointnearesttheinflectionpointforbeamssubjected"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "attached to both flanges at the brace point nearest the inflection point for beams subjected"
+    },
+    {
+      "bbox": [
+        126.0009,
+        283.7817,
+        359.39064,
+        293.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            283.7817,
+            359.39064,
+            293.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "todoublecurvaturebendingalongthelengthtobebraced."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 49,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "to double curvature bending along the length to be braced."
+    },
+    {
+      "bbox": [
+        126.0009,
+        304.7817,
+        209.70351,
+        314.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            304.7817,
+            209.70351,
+            314.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(a)Relativebracing"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "(a) Relative bracing"
+    },
+    {
+      "bbox": [
+        125.9999,
+        325.7817,
+        245.32146,
+        335.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            325.7817,
+            245.32146,
+            335.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Therequiredbracestrengthis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "The required brace strength is"
+    },
+    {
+      "bbox": [
+        444.36186,
+        350.6216,
+        486.07623,
+        360.5817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            444.36186,
+            350.6216,
+            486.07623,
+            360.5817
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.289)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "(6.10.289)"
+    },
+    {
+      "bbox": [
+        197.99984,
+        362.1939,
+        298.48511,
+        373.2339
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99984,
+            362.1939,
+            204.83163,
+            373.2339
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "H"
+        },
+        {
+          "bbox": [
+            203.6401,
+            363.4539,
+            212.68531,
+            371.4939
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)"
+        },
+        {
+          "bbox": [
+            216.47966,
+            362.1939,
+            266.17653,
+            373.2339
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "=0.008(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            265.55923,
+            363.4539,
+            269.80431,
+            371.4939
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)"
+        },
+        {
+          "bbox": [
+            270.47887,
+            362.1939,
+            277.05722,
+            373.2339
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)"
+        },
+        {
+          "bbox": [
+            276.47845,
+            363.4539,
+            281.60625,
+            371.4939
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            282.23848,
+            362.1939,
+            293.75336,
+            373.2339
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "/ℎ"
+        },
+        {
+          "bbox": [
+            293.75855,
+            363.4539,
+            298.48511,
+            371.4939
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "F"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 32,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 25,
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "H(cid:2)(cid:29) = 0.008 (cid:23)(cid:29)(cid:25)(cid:27)/ℎF"
+    },
+    {
+      "bbox": [
+        125.99531,
+        374.0216,
+        246.39986,
+        383.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99531,
+            374.0216,
+            246.39986,
+            383.9816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Therequiredbracestiffnessis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "The required brace stiffness is"
+    },
+    {
+      "bbox": [
+        444.36022,
+        402.2216,
+        486.07168,
+        412.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            444.36022,
+            402.2216,
+            486.07168,
+            412.1816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.290)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "(6.10.290)"
+    },
+    {
+      "bbox": [
+        228.71976,
+        406.2938,
+        392.60277,
+        414.3338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            228.71976,
+            406.2938,
+            253.30462,
+            414.3338
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)(cid:20)˜\""
+        },
+        {
+          "bbox": [
+            252.83915,
+            407.4434,
+            256.5128,
+            413.9234
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "¢"
+        },
+        {
+          "bbox": [
+            256.91938,
+            406.2938,
+            261.78236,
+            414.3338
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "@"
+        },
+        {
+          "bbox": [
+            261.71924,
+            407.4434,
+            266.12374,
+            413.9234
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "Ø"
+        },
+        {
+          "bbox": [
+            367.91888,
+            406.2938,
+            379.66388,
+            414.3338
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "˜\""
+        },
+        {
+          "bbox": [
+            379.1984,
+            407.4434,
+            382.87205,
+            413.9234
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "¢"
+        },
+        {
+          "bbox": [
+            383.27864,
+            406.2938,
+            388.14162,
+            414.3338
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "@"
+        },
+        {
+          "bbox": [
+            388.19827,
+            407.4434,
+            392.60277,
+            413.9234
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "Ø"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 14,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "(cid:20) ˜\"¢@Ø ˜\"¢@Ø"
+    },
+    {
+      "bbox": [
+        198.00024,
+        413.4338,
+        428.89407,
+        424.8338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.00024,
+            413.7938,
+            204.67777,
+            424.8338
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "m"
+        },
+        {
+          "bbox": [
+            203.99982,
+            415.0538,
+            213.04502,
+            423.0938
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)"
+        },
+        {
+          "bbox": [
+            216.71961,
+            413.4338,
+            329.94532,
+            424.8338
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "=¯±()m"
+        },
+        {
+          "bbox": [
+            329.27943,
+            415.0538,
+            338.32463,
+            423.0938
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)"
+        },
+        {
+          "bbox": [
+            341.99922,
+            413.4338,
+            428.89407,
+            424.8338
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "=Ω¯±(A)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 14,
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "m(cid:2)(cid:29) = ¯ ±( ) m(cid:2)(cid:29) = Ω¯ ±(A )"
+    },
+    {
+      "bbox": [
+        228.00013,
+        418.2938,
+        424.29528,
+        430.47524
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            228.00013,
+            422.40224,
+            234.13102,
+            430.44224
+          ],
+          "font": "VPRKZL+CambriaMath",
+          "size": 8.04,
+          "text": "(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            244.79945,
+            418.2938,
+            249.18898,
+            426.3338
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": ")"
+        },
+        {
+          "bbox": [
+            249.239,
+            419.4434,
+            253.39773,
+            425.9234
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "Ð"
+        },
+        {
+          "bbox": [
+            253.79932,
+            418.2938,
+            258.7907,
+            426.3338
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "/"
+        },
+        {
+          "bbox": [
+            258.83973,
+            419.4434,
+            262.91437,
+            425.9234
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "â"
+        },
+        {
+          "bbox": [
+            278.16074,
+            419.43524,
+            304.05829,
+            430.47524
+          ],
+          "font": "VPRKZL+CambriaMath",
+          "size": 11.04,
+          "text": "LRFD"
+        },
+        {
+          "bbox": [
+            371.27848,
+            418.2938,
+            375.668,
+            426.3338
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": ")"
+        },
+        {
+          "bbox": [
+            375.71803,
+            419.4434,
+            379.87675,
+            425.9234
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "Ð"
+        },
+        {
+          "bbox": [
+            380.27835,
+            418.2938,
+            385.26973,
+            426.3338
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "/"
+        },
+        {
+          "bbox": [
+            385.19798,
+            419.4434,
+            389.27263,
+            425.9234
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48,
+          "text": "â"
+        },
+        {
+          "bbox": [
+            411.48062,
+            419.43524,
+            424.29528,
+            430.47524
+          ],
+          "font": "VPRKZL+CambriaMath",
+          "size": 11.04,
+          "text": "SD"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 4,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 7,
+          "font": "VPRKZL+CambriaMath",
+          "size": 8.04
+        },
+        {
+          "characters": 6,
+          "font": "VPRKZL+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "(cid:6) )Ð/â LRFD )Ð/â SD"
+    },
+    {
+      "bbox": [
+        125.99108,
+        428.2616,
+        406.27041,
+        438.2216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99108,
+            428.2616,
+            406.27041,
+            438.2216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,=0.75(LRFD)=2.00(ASD)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "Where, = 0.75 (LRFD) = 2.00 (ASD)"
+    },
+    {
+      "bbox": [
+        233.99955,
+        439.6706,
+        349.15558,
+        450.2306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            233.99955,
+            439.6706,
+            349.15558,
+            450.2306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "{Ω"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "{ Ω"
+    },
+    {
+      "bbox": [
+        157.31842,
+        449.2616,
+        323.62581,
+        459.2216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.31842,
+            449.2616,
+            323.62581,
+            459.2216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=distancebetweenflangecentroids,mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 35,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "= distance between flange centroids, mm."
+    },
+    {
+      "bbox": [
+        143.99888,
+        460.6706,
+        154.32306,
+        471.2306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99888,
+            460.6706,
+            149.84854,
+            471.2306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "ℎ"
+        },
+        {
+          "bbox": [
+            149.87868,
+            461.8106,
+            154.32306,
+            469.3706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "F"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "ℎF"
+    },
+    {
+      "bbox": [
+        158.99772,
+        470.2616,
+        486.16883,
+        480.2216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            158.99772,
+            470.2616,
+            486.16883,
+            480.2216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=1.0forbendinginsinglecurvature;2.0fordoublecurvature;=2.0only"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "= 1.0 for bending in single curvature; 2.0 for double curvature; = 2.0 only"
+    },
+    {
+      "bbox": [
+        143.98889,
+        481.6706,
+        438.01901,
+        495.2216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.98889,
+            485.2616,
+            148.40273,
+            495.2216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "a"
+        },
+        {
+          "bbox": [
+            143.99788,
+            481.6706,
+            150.29022,
+            492.2306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)"
+        },
+        {
+          "bbox": [
+            148.42749,
+            485.2616,
+            153.39802,
+            495.2216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "p"
+        },
+        {
+          "bbox": [
+            149.75791,
+            482.8106,
+            154.57957,
+            490.3706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            153.46789,
+            485.2615,
+            342.48939,
+            495.2216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "pliestothebraceclosesttotheinflectionpoint."
+        },
+        {
+          "bbox": [
+            427.43732,
+            481.6706,
+            433.72966,
+            492.2306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)(cid:25)"
+        },
+        {
+          "bbox": [
+            433.19735,
+            482.8106,
+            438.01901,
+            490.3706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 16,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 45,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "a (cid:25) p(cid:27)plies to the brace closest to the inflection point. (cid:25)(cid:27)"
+    },
+    {
+      "bbox": [
+        157.20137,
+        506.2615,
+        287.62455,
+        516.2215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.20137,
+            506.2615,
+            287.62455,
+            516.2215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=laterallyunbracedlength,mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "= laterally unbraced length, mm."
+    },
+    {
+      "bbox": [
+        144.0006,
+        517.6705,
+        154.1607,
+        528.2305
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.0006,
+            517.6705,
+            149.60785,
+            528.2305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            149.64087,
+            518.8105,
+            154.1607,
+            526.3705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "=(cid:2)"
+    },
+    {
+      "bbox": [
+        126.00087,
+        527.2615,
+        325.58665,
+        537.2215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.00087,
+            527.2615,
+            325.58665,
+            537.2215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "FordesignaccordingtoSection10.2.3.3(LRFD):"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 42,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "For design according to Section 10.2.3.3 (LRFD):"
+    },
+    {
+      "bbox": [
+        159.48076,
+        548.2615,
+        428.60915,
+        558.2215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            159.48076,
+            548.2615,
+            428.60915,
+            558.2215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=requiredflexuralstrengthusingLRFDloadcombinations,N-mm"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 55,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "= required flexural strength using LRFD load combinations, N-mm"
+    },
+    {
+      "bbox": [
+        144.00023,
+        559.6705,
+        156.39188,
+        570.2305
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00023,
+            559.6705,
+            152.96972,
+            570.2305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            152.40024,
+            560.8105,
+            156.39188,
+            568.3705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "(cid:23)(cid:29)"
+    },
+    {
+      "bbox": [
+        125.9985,
+        569.2615,
+        320.06602,
+        579.2215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9985,
+            569.2615,
+            320.06602,
+            579.2215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "FordesignaccordingtoSection10.2.3.4(ASD):"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "For design according to Section 10.2.3.4 (ASD):"
+    },
+    {
+      "bbox": [
+        159.4801,
+        590.2615,
+        423.08925,
+        600.2215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            159.4801,
+            590.2615,
+            423.08925,
+            600.2215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=requiredflexuralstrengthusingASDloadcombinations,N-mm"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 54,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "= required flexural strength using ASD load combinations, N-mm"
+    },
+    {
+      "bbox": [
+        143.99957,
+        601.6705,
+        156.39122,
+        612.2305
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99957,
+            601.6705,
+            152.96906,
+            612.2305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            152.39958,
+            602.8105,
+            156.39122,
+            610.3705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "(cid:23)(cid:29)"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 37,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 10"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 957,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4005  10.19.3 Beams At points of support for beams, girders and trusses, restraint against rotation about their longitudinal axis shall be provided. Beam bracing shall prevent the relative displacement of the top and bottom flanges, in other words, twist of the section. Lateral stability of beams shall be provided by lateral bracing, torsional bracing or a combination of the two. In members subjected to double curvature bending, the inflection point shall not be considered a brace point. 10.19.3.1  Lateral bracing Bracing shall be attached near the compression flange, except for a cantilevered member, where an end brace shall be attached near the top (tension) flange. Lateral bracing shall be attached to both flanges at the brace point nearest the inflection point for beams subjected to double curvature bending along the length to be braced. (a) Relative bracing The required brace strength is H(cid:2)(cid:29)=0.008 (cid:23)(cid:29)(cid:25)(cid:27)/ℎF (6.10.289) The required brace stiffness is m(cid:2)(cid:29)=(cid:20)(cid:6)¯˜\"¢@Ø)Ð/â±(LRFD)      m(cid:2)(cid:29)=Ω¯˜\"¢@Ø)Ð/â±(ASD)  (6.10.290) Where,    { = 0.75 (LRFD)  Ω = 2.00 (ASD) ℎF = distance between flange centroids, mm. (cid:25)(cid:27) = 1.0 for bending in single curvature; 2.0 for double curvature; (cid:25)(cid:27) = 2.0 only applies to the brace closest to the inflection point. =(cid:2) = laterally unbraced length, mm. For design according to Section 10.2.3.3 (LRFD): (cid:23)(cid:29) = required flexural strength using LRFD load combinations, N-mm For design according to Section 10.2.3.4 (ASD): (cid:23)(cid:29) = required flexural strength using ASD load combinations, N-mm   BNBC 2020Part VIChapter 10",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4005\n10.19.3 Beams\nAt points of support for beams, girders and trusses, restraint against rotation about their\nlongitudinal axis shall be provided. Beam bracing shall prevent the relative displacement\nof the top and bottom flanges, in other words, twist of the section. Lateral stability of beams\nshall be provided by lateral bracing, torsional bracing or a combination of the two. In\nmembers subjected to double curvature bending, the inflection point shall not be considered\na brace point.\n10.19.3.1 Lateral bracing\nBracing shall be attached near the compression flange, except for a cantilevered member,\nwhere an end brace shall be attached near the top (tension) flange. Lateral bracing shall be\nattached to both flanges at the brace point nearest the inflection point for beams subjected\nto double curvature bending along the length to be braced.\n(a) Relative bracing\nThe required brace strength is\n(6.10.289)\nH(cid:2)(cid:29) = 0.008 (cid:23)(cid:29)(cid:25)(cid:27)/ℎF\nThe required brace stiffness is\n(6.10.290)\n(cid:20) ˜\"¢@Ø ˜\"¢@Ø\nm(cid:2)(cid:29) = ¯ ±( ) m(cid:2)(cid:29) = Ω¯ ±(A )\n(cid:6) )Ð/â LRFD )Ð/â SD\nWhere, = 0.75 (LRFD) = 2.00 (ASD)\n{ Ω\n= distance between flange centroids, mm.\nℎF\n= 1.0 for bending in single curvature; 2.0 for double curvature; = 2.0 only\na (cid:25) p(cid:27)plies to the brace closest to the inflection point. (cid:25)(cid:27)\n= laterally unbraced length, mm.\n=(cid:2)\nFor design according to Section 10.2.3.3 (LRFD):\n= required flexural strength using LRFD load combinations, N-mm\n(cid:23)(cid:29)\nFor design according to Section 10.2.3.4 (ASD):\n= required flexural strength using ASD load combinations, N-mm\n(cid:23)(cid:29)\nBNBC 2020 Part VI Chapter 10",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

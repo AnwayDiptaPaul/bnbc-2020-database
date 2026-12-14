@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    126.1199,
+    409.44068,
+    486.19599,
+    419.40068
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.8.1:at:pdf-0625-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.8.1",
+  "official_reference_id": "bnbc:2020:p06:figure:6.8.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 625,
+  "raw_line_sha256": "20b8b12fb6818d15d2d4ac1680bf06f582060fcf7c414db475939a94b8458150",
+  "raw_page": "raw/part-06/page-0625.json",
+  "raw_page_sha256": "957a40b539ad729efec105f31001a6feba75fcf7533f3323f946f1c66303bec1",
+  "raw_text": "Figure 6.8.1. General requirement for flexural members of special moment frames",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0625-l0002-3dd96ee4af24.png",
+    "pdf_page": 625,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "75b39655634824f2f4b8fcfb40f9e703b3d97b4cd3cb20ffa913e51e32078a47",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:8:clause:8.3.4.2"
+  ],
+  "text_offset": 0
+}

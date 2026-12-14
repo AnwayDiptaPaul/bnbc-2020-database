@@ -1,0 +1,29 @@
+# masonry-design
+
+- [Strengthening of jambs of openings](../records/70/7014c8ab86f704f16ea49dce22d4bcab37a7712b7fcfb7ac565d28e206c9769e.json) · `bnbc:2020:p06:chapter:7:clause:7.8.6.5`
+- [Structural Continuity](../records/fa/fa7d23d8e7070471bbcaf591cc75994e4a819b01172d3b30b95ae62f98d41621.json) · `bnbc:2020:p06:chapter:7:clause:7.4.5`
+- [Supports](../records/51/51bc02fbd3fb36b0848537c594797ac3f8dbbb591c8b7bd36f48cc120758384f.json) · `bnbc:2020:p06:chapter:7:clause:7.4.3`
+- [Symbols and Notation](../records/21/21ef8442017b2db3b4bbc3c461819aa4acf7ad1a2bdb7f08a7e7a9ad626e483e.json) · `bnbc:2020:p06:chapter:7:clause:7.1.3`
+- [The effective embedment length, ‡1 for bent bar anchors shall be the](../records/5b/5bf257649946adc002e3ba006471f433cae054fb9c5f0906230786ca2ba8a77f.json) · `bnbc:2020:p06:chapter:7:clause:7.3.9.2`
+- [The longitudinal reinforcement of confining elements may not have a](../records/84/8453ac69530fee453d69b1dcb208571baf5d2823b25daca5ae185147935b5b37.json) · `bnbc:2020:p06:chapter:7:clause:7.11.8.6`
+- [The minimum wall thickness should not be less than 100 mm. The](../records/bf/bf18b4c7803118b9cfd395b4b06145d3d4f3ab393a86bb18e63aefabb9d4a521.json) · `bnbc:2020:p06:chapter:7:clause:7.11.8.12`
+- [The span of lintels over openings shall not exceed 3.5 m. All lintels shall](../records/96/960898f2696424aed59883ddfb1738a44591541b9eb120988f6c6d75d8985b47.json) · `bnbc:2020:p06:chapter:7:clause:7.9.6.3`
+- [The verification of confined masonry members at the serviceability](../records/9c/9c30f582e58390f7045767a41eab0d971ef4ff09a619dca11af10b026558e16a.json) · `bnbc:2020:p06:chapter:7:clause:7.11.6.2`
+- [Tie-columns](../records/18/18c9b5a24efc6bab2f28b73656dbfc6e3d67f2122f22a91116fe66e131200ba0.json) · `bnbc:2020:p06:chapter:7:clause:7.11.4.3`
+- [Toothed edges should be left on each side of the wall, as shown in](../records/ce/ce9283600d7f374fded61dd256a211cc1d1fd649d1f64fa86c18e0f7382510a3.json) · `bnbc:2020:p06:chapter:7:clause:7.11.8.13`
+- [Top and sides confining elements shall be cast after the masonry has](../records/35/353c679846e80753036238181cacfc9fb004a6bea908710671be5701c1a13da2.json) · `bnbc:2020:p06:chapter:7:clause:7.11.8.2`
+- [uality Control](../records/77/7798ad728fcb269d1d4a8152bcf785a9a5925e3789609047560b8ceb4f7c54ac.json) · `bnbc:2020:p06:chapter:7:clause:7.3.4`
+- [Variation in thickness](../records/14/14008624858065e9c34197b624c8fddb3e92bb11be2a8380b5b65562daaed1ab.json) · `bnbc:2020:p06:chapter:7:clause:7.4.9.2`
+- [Verification of Members](../records/a5/a5eb8cf4d67e958395508b4be2b23b370692550de06a6a2c56927ff5e011ad99.json) · `bnbc:2020:p06:chapter:7:clause:7.11.5`
+- [Vertical confining elements should be placed:](../records/f7/f771b4b580872325337b8d1e493576cd579bf55fa071139a1522dd063ebf2e0c.json) · `bnbc:2020:p06:chapter:7:clause:7.11.8.3`
+- [Vertical deflection](../records/28/28edb96b1be3195eaf3f0b59e12a3827c07c1488df6afa5abf546a4ad8c8a670.json) · `bnbc:2020:p06:chapter:7:clause:7.4.3.2`
+- [Vertical support](../records/32/3215ca6b9c10efbc26e622d4f16bc75fcb64cf323a09e4dd0a86eed24e50d327.json) · `bnbc:2020:p06:chapter:7:clause:7.4.3.1`
+- [Verticality and Alignment](../records/44/44019261e2ee698f52672618118e1ef7ac4e46066d965d7eecb1ecc84e6b27e5.json) · `bnbc:2020:p06:chapter:7:clause:7.10.4`
+- [Wall Construction](../records/d4/d46a4094a397eb5bddf1eb3805be199f6da1840d4370102a76ac87add58cca9c.json) · `bnbc:2020:p06:chapter:7:clause:7.9.6`
+- [Wall density](../records/dc/dcef3f2b942227fc7b24217ff2f0d6db5f555385a3974c771f86a37aaaf7e484.json) · `bnbc:2020:p06:chapter:7:clause:7.11.4.1`
+- [Wall Reinforcement](../records/5b/5b64228533c343f688ba6d36374fc1f054433a57489634baa26b5b9f60dbc76e.json) · `bnbc:2020:p06:chapter:7:clause:7.8.4.1`
+- [Wall reinforcement](../records/c8/c8cb2394d5810b3ddc98bb87b48d0de6f46d1530bdf955933efe6af643cc2f61.json) · `bnbc:2020:p06:chapter:7:clause:7.8.5.1`
+- [Walls](../records/93/937f3d64cf210679a33f08b969e42fe56aef8c7dbadc47fd561b5a0944313509.json) · `bnbc:2020:p06:chapter:7:clause:7.11.7.2`
+- [Walls adjoining structural framing](../records/f2/f2f95df48d11f10281d985a3cf52c29b1a0c5fb9c2f2174c351b376930a0bcf2.json) · `bnbc:2020:p06:chapter:7:clause:7.8.6.6`
+- [Walls shall be adequately reinforced.](../records/fc/fc2890d79680ef014780ef2fe3c6ff4ea81218ef3ff55c763ce7cffe9b22f524.json) · `bnbc:2020:p06:chapter:7:clause:7.9.6.4`
+- [When required interior cross wall shall be at least 1.8 m long and](../records/7d/7d3e1c781c62255da1f5d81e736824e616265d6f20a27ecb252be0cd7ef2cb8e.json) · `bnbc:2020:p06:chapter:7:clause:7.9.8.4`

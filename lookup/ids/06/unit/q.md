@@ -1,0 +1,1 @@
+- [Qualifying Cyclic Tests of Beam-to-Column and Link-to-Column Connections](../../../records/17/174291fd3062dba91fb064bcbce2278e0c3b474bac277533b1e1210989b843ab.json) · PDF 1324

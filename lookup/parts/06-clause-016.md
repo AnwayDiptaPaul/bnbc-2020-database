@@ -1,0 +1,36 @@
+- [3.12.1 · Notice to Adjoining Property](../records/0d/0d2f1c160d134cbc69eafce2a2cda16b04ea91c55deb889d637d6c95cba289b7.json) · PDF 330
+- [3.12.2 · Excavation Work](../records/fc/fc0769e27cac4d0cbcc180f5d122bb8a417952cbbcf5c3967e11cde95d4d7dc8.json) · PDF 331
+- [3.12.2.1 · Methods of protection](../records/9a/9a0334fbddc8b5dbbf5dd2669b946f13a0f8fca8322cbc05a46acdfcd9b1768b.json) · PDF 331
+- [3.12.2.2 · Placing of construction material](../records/9e/9e4e378f6f58e6efc43aa5a1477a35ca153106d2dec1d12dbb27753633cf0e6e.json) · PDF 332
+- [3.12.2.3 · Safety regulations](../records/04/0445e6c4d9219897b432f599045a20c2604e7b2541cc6ff004affe37ac0cf464.json) · PDF 332
+- [3.13 · Dewatering](../records/11/114164d604b179ef3df931839c34ebb58dd9a02e5aa065910d9e7e64ee0e3f4d.json) · PDF 333
+- [3.14 · Slope Stability of Adjoining Buildings](../records/1a/1a93f46dd19301d0a946f0008bb8eea553ad8c91be2550e5ce34ed09819405e7.json) · PDF 333
+- [3.15 · Fills](../records/3e/3e1303458ddd3f3d450e271b12f9f9fb460f06ba6f841874e2b91ff8959b6c64.json) · PDF 334
+- [3.15.1 · Quality of Fill](../records/3d/3d10c64e59dbdcde0aa4dd5550179e5a7831497c375ba8b1eb29930af5279985.json) · PDF 334
+- [3.15.2 · Placement of Fill](../records/c7/c7fdedde90165a161e3f560510f41989b583c32556e5a9a3fe64720a6c3f3f5e.json) · PDF 334
+- [3.15.3 · Specifications](../records/7d/7ddf834aa8175c17f45ebda6b7e358fcc6fc5fe6ee3e4a7aeb5615caa24d82cc.json) · PDF 335
+- [3.16 · Protective Retaining Structures for Foundations/ Shore Piles](../records/7a/7a3629d53e41571a56a76844741340572f3d1365441eccd6e01917bd46ba7671.json) · PDF 335
+- [3.17 · Waterproofing and Damp-Proofing](../records/a6/a678186a54f953e17da0fb4bd9fb508e58ab0ea46e8a51e26cd5add981d8be6c.json) · PDF 336
+- [3.17.1 · General](../records/7f/7f8407ba296ad88375f272be968bf351061d2b24c08d4614384bf63ff5685b21.json) · PDF 336
+- [3.17.1.1 · Waterproofing where hydrostatic pressure occurs](../records/56/56c59554ed523ee3c2bfdd7b54ef3c14ae2a5cfa70c4899a868fd0e7b796c343.json) · PDF 336
+- [3.17.1.2 · Floor waterproofing](../records/3b/3b24c355a18fe61390621d85967b8bc8c04c0fa2fe08dfc0e93034ade9b1a723.json) · PDF 336
+- [3.17.1.3 · Wall waterproofing](../records/66/66eb49e4004b346de7e82dcd9b30000b4e61545b24816b1107334a3e8f4af546.json) · PDF 337
+- [3.17.1.4 · Damp-proofing with no hydrostatic pressure](../records/d9/d970f2a5cb192aad5fab9c6d5c93c1d8f9362905c25427e91f22c50cc2414f9b.json) · PDF 337
+- [3.17.1.5 · Floor damp-proofing](../records/da/dab48bfacc14d155dec4f71a97499f8b93f8c7047ac21726d7cef6a71ec65d0e.json) · PDF 337
+- [3.17.1.6 · Wall damp-proofing](../records/bd/bd7b84a22e7ce5e7c217fa08d37a26c017de4b2b3f6f361a8fe80df9820e90e7.json) · PDF 338
+- [3.17.1.7 · Perimeter drain](../records/4e/4ed73026a8826a0257b8c1875ce1083c17d9e64534850072fb3950fb8d039b60.json) · PDF 338
+- [3.17.2 · Other Damp-proofing and Waterproofing Requirements](../records/85/8598a39bbd44ab0aab4db5169bb898b8a4a1e02ee9a2cae878e9ccf41510a6f1.json) · PDF 339
+- [3.17.2.1 · Placement of backfill](../records/71/719cc76c5d6a9def01fcfb7626aca000a44f6ce5d9b5505648ee112fc76c71a5.json) · PDF 339
+- [3.17.2.2 · Site grading](../records/ed/ed04103252befc617a4145358364249ab5386c8989a820ebe6379949ad4b4b28.json) · PDF 339
+- [3.17.2.3 · Erosion protection](../records/c6/c6770e456e86b49e0f718f0073f7dbd433b147d8507ecd311c2a90a38ca558d0.json) · PDF 339
+- [3.18 · Foundation on Slopes](../records/cc/ccff06d73f97fd024f1f73566c84f12d810611cc98ea96ce0d5a79a151dae71f.json) · PDF 339
+- [3.19 · Foundations on Fills and Problematic Soils](../records/dc/dcd9d3305797ec4ec50da5756792c5299488d8854fcc04a975f0bc96285dac37.json) · PDF 339
+- [3.19.1 · Footings on Filled up Ground](../records/47/47158c33e31c5312cdac537eccc0a42127bd81d763950bfd16e3aa3818673358.json) · PDF 339
+- [3.19.2 · Ground Improvement](../records/8f/8fd1f0189d8dead6e6b850e1820ce1c750d958462d30dc971418fdbdc71d6816.json) · PDF 340
+- [3.19.3 · Soil Reinforcement](../records/fb/fb7abdefd4fcb42fa3e8379e043a7f2b0d8c895620dda476f884c2245bc456f4.json) · PDF 340
+- [3.20 · Foundation Design for Dynamic Forces](../records/e8/e858544dc7d02c0495050860fd3523e881cbd152596aca4b8b0e32aeb897372c.json) · PDF 340
+- [3.20.1 · Effect of Dynamic Forces](../records/80/809feada28a974c633a932c08949eaa52b6b675b217c90b464625df30e82805a.json) · PDF 340
+- [3.20.2 · Machine Foundation](../records/df/df734c8c09d1953d42c1f9bb2983108b1c8e180c3934a5e1db67f2149262d441.json) · PDF 340
+- [3.20.2.1 · Types of machine foundations](../records/7f/7f993d80ff77c4bf2e838eeea59235c43af5a22c6d54cbf5d4bf811ca3bbed7e.json) · PDF 340
+- [3.20.2.2 · Design considerations](../records/0f/0f5ec3d9899e0211899580c1b14273b1f2d663ff37b0566570df43d864113935.json) · PDF 342
+- [3.20.2.3 · Design methods](../records/9b/9b6089ccc13a11df5db84d0b15d62f09adc0738a7f9132d77e8c017052040b61.json) · PDF 343

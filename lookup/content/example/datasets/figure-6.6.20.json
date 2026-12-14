@@ -1,0 +1,28 @@
+{
+  "label": "Figure 6.6.20",
+  "pdf_page": 481,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/10/p0481.webp",
+  "column_strip": {
+    "top_half_span_multipliers": {
+      "without_drop": 0.3,
+      "with_drop": 0.33
+    },
+    "top_remainder_multiplier": 0.2,
+    "bottom_percent": 100,
+    "exterior_embedment_marked_mm": 150
+  },
+  "middle_strip": {
+    "top_percent": 100,
+    "top_span_multiplier": 0.22,
+    "bottom_continuous_percent": 50,
+    "bottom_remaining_maximum_span_gap_each_side": 0.15,
+    "marked_mm": 150
+  },
+  "notes": [
+    "The diagram distinguishes clear span from centre-to-centre span and shows exterior supports without slab continuity and a continuous interior support.",
+    "The bottom column-strip bars are shown continuous with permitted splice region bounded by the dashed rectangle. At least two bars or wires are singled out.",
+    "The drawing's two-bar callout cites 13.3.8.5. The adjacent BNBC clause on the page is §6.5.3.8.5. Use the drawing for the actual support-face and symbol locations."
+  ],
+  "verification": "Checked the full bar-extension matrix, grouped top and bottom fractions, both drop configurations, marked splice zone and the support datum lines."
+}

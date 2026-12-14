@@ -1,0 +1,293 @@
+{
+  "bbox": [
+    233.04051,
+    500.3456,
+    450.14006,
+    512.38179
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 28,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.3.23:at:pdf-0280-line-0028",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.3.23",
+  "official_reference_id": "bnbc:2020:p06:equation:6.3.23",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 280,
+  "raw_line_sha256": "3e489da1cdf5a2d7b9540cf06f5fef8761665898194b9e37c5bf1e40ffbe9d56",
+  "raw_page": "raw/part-06/page-0280.json",
+  "raw_page_sha256": "610504550f11ffeaaaaa81f3d867c501fdaad2b409e8a3b8b44fa08765e41036",
+  "raw_text": "′ (6.3.23)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99927,
+        405.86279,
+        485.99655,
+        416.38179
+      ],
+      "line": 22,
+      "text": "soils may also be calculated using empirical effective stress method or from in-situ"
+    },
+    {
+      "bbox": [
+        125.99927,
+        419.90279,
+        486.0127,
+        430.42179
+      ],
+      "line": 23,
+      "text": "methods and analysis such as the cone penetration or pressure meter tests. Dynamic"
+    },
+    {
+      "bbox": [
+        125.99927,
+        433.94279,
+        486.13718,
+        444.46179
+      ],
+      "line": 24,
+      "text": "formula may be used for driven piles in cohesionless soils such as gravels, coarse"
+    },
+    {
+      "bbox": [
+        125.99927,
+        447.86279,
+        486.00895,
+        458.38179
+      ],
+      "line": 25,
+      "text": "sand and deposits where pore pressure developed due to driving is quickly dissipated."
+    },
+    {
+      "bbox": [
+        125.99927,
+        461.90279,
+        486.13774,
+        472.42179
+      ],
+      "line": 26,
+      "text": "For piles in cohesionless soil, the ultimate side resistance may be estimated using the"
+    },
+    {
+      "bbox": [
+        125.99927,
+        475.94279,
+        205.47786,
+        486.46179
+      ],
+      "line": 27,
+      "text": "following formula:"
+    },
+    {
+      "bbox": [
+        233.04051,
+        500.3456,
+        450.14006,
+        512.38179
+      ],
+      "line": 28,
+      "text": "′ (6.3.23)"
+    },
+    {
+      "bbox": [
+        198.00021,
+        509.86676,
+        232.48517,
+        520.42676
+      ],
+      "line": 29,
+      "text": "B D"
+    },
+    {
+      "bbox": [
+        201.72013,
+        516.16052,
+        235.71166,
+        526.72052
+      ],
+      "line": 30,
+      "text": "(cid:26) 5c /"
+    },
+    {
+      "bbox": [
+        125.99883,
+        538.5055,
+        486.02372,
+        550.54168
+      ],
+      "line": 31,
+      "text": "Where, ′ is the effective vertical stress at the level under consideration. The values"
+    },
+    {
+      "bbox": [
+        159.71964,
+        548.02666,
+        165.8855,
+        558.58666
+      ],
+      "line": 32,
+      "text": "D"
+    },
+    {
+      "bbox": [
+        125.99883,
+        553.94268,
+        202.30868,
+        564.46168
+      ],
+      "line": 33,
+      "text": "for β are a/s under."
+    },
+    {
+      "bbox": [
+        171.35571,
+        573.8305,
+        302.06988,
+        584.3905
+      ],
+      "line": 34,
+      "text": "= 0.10 for ="
+    },
+    {
+      "bbox": [
+        316.43953,
+        582.60442,
+        320.88391,
+        590.16442
+      ],
+      "line": 35,
+      "text": "(cid:2)"
+    },
+    {
+      "bbox": [
+        162.00052,
+        588.16042,
+        316.3902,
+        598.72042
+      ],
+      "line": 36,
+      "text": "c k 33"
+    },
+    {
+      "bbox": [
+        171.35272,
+        593.8705,
+        302.06882,
+        604.4305
+      ],
+      "line": 37,
+      "text": "= 0.20 for ="
+    },
+    {
+      "bbox": [
+        316.43946,
+        602.64442,
+        320.88384,
+        610.20442
+      ],
+      "line": 38,
+      "text": "(cid:2)"
+    },
+    {
+      "bbox": [
+        161.99752,
+        608.20042,
+        316.38855,
+        618.76042
+      ],
+      "line": 39,
+      "text": "c k 35"
+    },
+    {
+      "bbox": [
+        171.35265,
+        613.9105,
+        302.06882,
+        624.4705
+      ],
+      "line": 40,
+      "text": "= 0.35 for ="
+    },
+    {
+      "bbox": [
+        316.43946,
+        622.68442,
+        320.88384,
+        630.24442
+      ],
+      "line": 41,
+      "text": "(cid:2)"
+    },
+    {
+      "bbox": [
+        161.99746,
+        628.24042,
+        316.38855,
+        638.80042
+      ],
+      "line": 42,
+      "text": "c k 37"
+    },
+    {
+      "bbox": [
+        125.99899,
+        633.86268,
+        430.54827,
+        644.38168
+      ],
+      "line": 43,
+      "text": "For uncemented calcareous sand the value of varies from 0.05 to 0.10."
+    },
+    {
+      "bbox": [
+        317.51941,
+        648.16042,
+        323.90661,
+        658.72042
+      ],
+      "line": 44,
+      "text": "c"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0280-l0028-6e0f6ec3faf8.png",
+    "pdf_page": 280,
+    "pixel_bbox": [
+      367,
+      1429,
+      1506,
+      1586
+    ],
+    "pixels": [
+      1139,
+      157
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "c92470bfb56f6ad3a1745fd6029958fc2decfcb69875f144a51248cb7c085c52",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    476.3456,
+    501.84,
+    528.38179
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:3:clause:3.10.1.14"
+  ],
+  "transcription_status": "not_transcribed"
+}

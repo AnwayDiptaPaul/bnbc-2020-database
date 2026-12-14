@@ -1,0 +1,1 @@
+- [Strength of Struts](../../../records/f6/f6597ec08c941469df1056758db9936d3c0bbd97564ee2d66479da928fc1bac4.json) · PDF 1221

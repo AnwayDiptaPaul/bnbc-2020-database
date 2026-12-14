@@ -1,0 +1,36 @@
+- [4.1.4.8 · Specifications for lifts, escalators and moving walks shall include detailed](../records/75/755f06832cea25589c1b93e0ae4654a1321d5a40add23c2db9a9f691347f716e.json) · PDF 258
+- [4.1.4.9 · For the purpose of effective installation of lifts, escalators or moving walks,](../records/6f/6fc19872318a1c700b59ab205c2078164de3ee322855dffdb763e90fdafd64b7.json) · PDF 259
+- [4.1.4.10 · Necessary particulars of electrical requirements of lifts, escalators or moving](../records/f1/f1a8fa701c7336bd219271c864eb1e24e56b2ba9056f5391a9da103eca6af50f.json) · PDF 259
+- [4.2 · Essential Requirements for Lifts](../records/b0/b04822b865f75a17d1e5fc2ada9e93d14db432fd2df135f435ec2222fb3d6b84.json) · PDF 259
+- [4.2.1 · General](../records/ff/ff77fb97c166c6922308def86eb06a25d94b8694dd1db28359dbdde015ae53f5.json) · PDF 259
+- [4.2.1.1 · Lifts shall be provided in buildings more than six storeys or 20 m in height.](../records/44/44d57fc819dfde51d685a1fb36ad0bb8031680b6234cc99d727ba130aa23a630.json) · PDF 259
+- [4.2.1.2 · Stretcher Facility in Lifts](../records/cc/ccdf1ed86d2318cea9f661e4f384ea7d46d0001743ec7f1153b1fc898e567e60.json) · PDF 259
+- [4.2.1.3 · Standby power](../records/48/48fd79202d8ad7db193216332666a45258ac54242d9c6c3e88dbe1a556f4ccda.json) · PDF 259
+- [4.2.1.4 · ADA (American Disabilities Act) Approved Type Lift](../records/5c/5c1dec44f6ccdfdf795e83777741305afa4baf6e7cc6ddc4255040c92346589b.json) · PDF 260
+- [4.2.1.5 · Responsibility of the owner](../records/17/17601214abf1c924ad201b1241315678c759210731f71ed09f26f242e88cc6c9.json) · PDF 262
+- [4.2.1.6 · Conformity with Bangladesh electricity act](../records/6d/6dfa515d5a6c9ae532239cac914446ce2734500cd1fab11a016077ea65f889a7.json) · PDF 262
+- [4.2.1.7 · For detailed specifications of lifts, escalators and moving walks reference shal](../records/66/6680402ba7511664a61a2acc3b26e6fa0862cb7c93809d0dbaaee659c1ad5b74.json) · PDF 262
+- [4.2.2 · Safety Considerations](../records/c1/c16958cb6559ac951aaac832621998e53de566ef3f17f44e2b1677e0ae94dbbe.json) · PDF 263
+- [4.2.2.1 · Fire protection](../records/8f/8f9c7b85dde55d9cf848297ed30931d9a6fb8860274a4c1d827c85c308da717b.json) · PDF 263
+- [4.2.2.2 · Fire switch](../records/6d/6de6d12331a492aebedc6b11673ac396c069593be6d1b2d029a6202b8038e7cc.json) · PDF 263
+- [4.2.2.3 · Fireman's lift](../records/01/01f0dff5981a226603702d45023ad04b55e978be52077f6965964d98eff4f14a.json) · PDF 263
+- [4.2.2.4 · Warning signs](../records/94/9403ba6fd663f842b8355791843b09276f6fa56172ff13d6ae52b1861fc08650.json) · PDF 263
+- [4.2.2.5 · Over speed safety](../records/89/897e0469ad33cfd221e6e90aca918ddb3ff260500e1999769a1691bd6c905f06.json) · PDF 263
+- [4.2.2.6 · Over travel safety](../records/d4/d464991b16b918439030f139f8212f0b070fcc16e974c3f428c7fd57ea02231a.json) · PDF 264
+- [4.2.2.7 · Manual cranking system](../records/e4/e4cdc144610c7b98ded9dcee0d9b6dbacc812ecf70256f2c3a5b1ea3e23661ef.json) · PDF 264
+- [4.2.2.8 · Emergency evacuation system](../records/1b/1b08230ddd96ddc0d627d7d206a810d385f224873846276dfe782a77f9177231.json) · PDF 264
+- [4.2.2.9 · Protection of rope breakage](../records/42/4240386c658649dae3317c091526a9f7a642beecdc51ec58df41183009f9bc94.json) · PDF 264
+- [4.2.2.10 · Safe working environment](../records/8a/8a9a64bf1ca4cbbb64428c03597deff1cdd011f44cb21f20b50f3de38741942b.json) · PDF 264
+- [4.2.2.11 · Car door safeties](../records/c4/c440a72157d007e9cfb70e01bdfdeeb165d3182e09b2f693a2b7f7376b700bfa.json) · PDF 265
+- [4.2.3 · Lift Cars](../records/2c/2c1f53216c5dcfdd1acaa645e334f0cbd2f42a383868bf9f1ddff78dff7e648d.json) · PDF 265
+- [4.2.3.1 · Lift cars shall have net maximum inside area for different loading](../records/6e/6e93d2fffa404fdd36857ecd2387462f4ede9052b7c68c8c1235f92f29993334.json) · PDF 265
+- [4.2.3.2 · Lift car frame shall be of steel construction having sufficient strength to](../records/ce/ceb8008acbc3722c62bfffa55d8fa6bd60c789902491545825796a2341ca8790.json) · PDF 265
+- [4.2.3.3 · There shall be provisions for elastic isolators between metal parts to ensure lo](../records/13/13ecfd8fc8d960beb3b25de52a8f2644bbdf1a7c8b29fa9cf792eb58907a83df.json) · PDF 265
+- [4.2.3.4 · The car bodywork shall be of sufficient mechanical strength to resist accidental](../records/be/be37ae7f5d698d58110149bb68c4a6bdfcfbce60e3bd231277533b368bf5cd01.json) · PDF 266
+- [4.2.3.5 · The floor shall be a smooth nonslip surface. If carpeting is used, it shall be](../records/36/36727f3cb33d3ea311d4d1127dec2e655982b86e938f96a636a48d1ab0fc69b5.json) · PDF 266
+- [4.2.3.6 · A handrail shall be provided on at least one wall of the car, preferably the rea](../records/a1/a10432403284e65656b9de0c69ae04e6d795d7ebf888c5645abe4ab74fcce34a.json) · PDF 266
+- [4.2.3.7 · Height of the entrance to the lift car shall not be less than 2 m.](../records/f9/f9e7e7728d08ccf8300d443cf1763da25f68c42ff9404ffa64b1945aa518d177.json) · PDF 266
+- [4.2.3.8 · The lift car doors, shall be power operated horizontally sliding type (non-](../records/b2/b2f1f1ad4cd7cc73ad980863219c88ff90230193ab36851c1a6c7b6c7d5a934a.json) · PDF 266
+- [4.2.3.9 · Lift door safeties](../records/94/9448b70b07bd76ec05cdd14512db26bf4c80cfcb3d99be25b68a69812259ff38.json) · PDF 266
+- [4.2.3.10 · Lift car doors, when closed, shall cover the opening fully except in the case of](../records/3c/3c04d20adba74928a91a5f1f0b139b575a3a50997f84bcb3fff02f7ab281e39d.json) · PDF 266
+- [4.2.3.11 · Where the lift car has solid enclosure and doors, provision shall be made for a](../records/1e/1ef33e5ef561f9e3176e3f7eaa6c315d54cb4d1ba6644df73dcad63513157861.json) · PDF 266

@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    131.3999,
+    619.4215,
+    473.18364,
+    629.3815
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 17,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.K.11(a):at:pdf-1292-line-0017-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.K.11(a)",
+  "official_reference_id": "bnbc:2020:p06:figure:6.K.11(a)",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": "a",
+  "part": 6,
+  "pdf_page": 1292,
+  "raw_line_sha256": "eb6989f62b8e849ae14d15242d2b97200fe16ec7abfe9bceba90fc56ec65ef7c",
+  "raw_page": "raw/part-06/page-1292.json",
+  "raw_page_sha256": "796aea4f79eab5898f3e72418f6491fa9b2e0563f7aa638b21cf41a036e52f98",
+  "raw_text": "Figure 6.K.11(a) Hairpin anchor Figure 6.K.11(b) Edge reinforcement and",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1292-l0017-a771f34365df.png",
+    "pdf_page": 1292,
+    "pixel_bbox": [
+      394,
+      885,
+      1450,
+      1889
+    ],
+    "pixels": [
+      1056,
+      1004
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "af3c19cf02dae4505fd83b33d6e750f0386c05c155bf5e7c70866114eccd355d",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    131.3999,
+    295.08,
+    483.24,
+    629.3815
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:K:clause:K.6.2.9"
+  ],
+  "text_offset": 0
+}

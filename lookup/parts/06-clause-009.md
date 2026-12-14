@@ -1,0 +1,36 @@
+- [2.5.14.3 · Separation between adjacent structures](../records/f4/f40465b0d4c90a0325532597c195a268eef4c58986f26de7045fdd351f4cfdc2.json) · PDF 181
+- [2.5.14.4 · Special deformation requirement for seismic design category D](../records/2d/2ddd8c685ebb8e6cf5f1c04ef8dedde5684c6b4f4a35c13234b9278d3ecfe087.json) · PDF 182
+- [2.5.15 · Seismic Design For Nonstructural Components](../records/e8/e8d7984d0135bc7f73d3622a840c0685f57a52ad35875d3b66c1cf2357a2c757.json) · PDF 182
+- [2.5.15.1 · Component importance factor](../records/cc/ccb8f74ecd34f480a2b21caf017155da2a700b8d6abb73a2202fdb314870fa3e.json) · PDF 183
+- [2.5.15.2 · Component force transfer](../records/aa/aaca9f66b9cac00e5eab2ddfee8e9c7f3fcf75413e61202e2331f402315a9e80.json) · PDF 183
+- [2.5.15.3 · Seismic design force](../records/25/2578b452a0198c7b3a17bbbd56bca480570c55c5c1a0237c0696a7dea5c8ebd5.json) · PDF 184
+- [2.5.15.4 · Seismic relative displacements](../records/70/7085e33eaf5b472bf3515ad6d549e9587df33f9a62c8fa6f5bc41131a33263cc.json) · PDF 184
+- [2.5.16 · Design For Seismically Isolated Buildings](../records/22/2239cc983895c3eea93da13bfd03a9a16bfb34ad2f0dbabc6c9c1f70fda7f5d4.json) · PDF 185
+- [2.5.16.1 · General requirements for isolation system](../records/91/91525734619ea951fdd182c7baf6e0a6d508dd3c3557c64d1f1bc6f50d41366e.json) · PDF 186
+- [2.5.16.1(1) · Isolator material properties over the design life](../records/94/94886649f5b9a80df48eb9c05a47eadb33d9d2774b08a21aa91517bd4d7ab0a0.json) · PDF 186
+- [2.5.16.1(2) · Wind resistance and movement restraint at the isolation interface](../records/8a/8a0931ad82bcf652c31ba69819e0004f3ad04d470de3a7506ba14bde728d639c.json) · PDF 186
+- [2.5.16.1(3) · Fire resistance of the isolation system](../records/e0/e0e90f77def265036fee1e49138e886a84d2acf8d619f2b4edcaa2fe93283522.json) · PDF 186
+- [2.5.16.1(4) · Lateral restoring force of the isolation system](../records/68/686891eb4c35eccc4f462864dfa8d33b66077d1f195aca33ff8ffbe5c26be4ee.json) · PDF 186
+- [2.5.16.1(5) · Maximum-earthquake displacement restraint and analysis exception](../records/1b/1be123fead94209860d6b986c1f623e306c4c2bfe9fd639e6a7c75ab9f2f5582.json) · PDF 186
+- [2.5.16.1(6) · Isolator stability under simultaneous vertical load and maximum displacement](../records/54/5475319d61f0a6405008a96fcd09dcf7560a4f89ca50197c172bf38e50599a33.json) · PDF 186
+- [2.5.16.1(7) · Global overturning at the isolation interface](../records/75/75ab96ecd85896a11245f9b66296985bfbaf8ed6b7f4bb4c7d2323c388ceed82.json) · PDF 186
+- [2.5.16.1(8) · Local uplift, overstress and instability](../records/9d/9d805a25fc69d9b4dfdc2d2c1af741c0150d207a10a37563fdb7710e167c0b49.json) · PDF 186
+- [2.5.16.1(9) · Access for isolation system inspection and replacement](../records/98/9849647767f4ca35812a4523ea8394c2caf9eb938d7e765fb0681cf014ac0cd6.json) · PDF 187
+- [2.5.16.1(10) · Preinstallation testing and quality control of isolator units](../records/dd/dd7c4dd865c62616ed571e584e63bbe6b9b163615f3d242a87d9d3780c717091.json) · PDF 187
+- [2.5.16.1(11) · Final inspection of separations and isolation interface crossings](../records/98/98ce3d8876f7bc425e47857c41c44b4b36f3f6234a0c04b2e632b9de4e8c3495.json) · PDF 187
+- [2.5.16.1(12) · Periodic inspection and maintenance of the isolation system](../records/91/91043be353acb05b28d7d49a7fbed728aa76d60de8e6d528d9f8468c16dd141b.json) · PDF 187
+- [2.5.16.1(13) · Professional direction for retrofit or repair at the isolation interface](../records/70/70d676d5502183ede6ff260fed2af4bdd427f0a0f9a00a310294ced9cb475079.json) · PDF 187
+- [2.5.16.2 · Equivalent static analysis](../records/2e/2eedf0aedf76a0503dee7867c659e710bd55ccd47105bd33c33cfbdcce345fe8.json) · PDF 191
+- [2.5.16.2.1 · Displacement of isolation system: The isolation system shall be](../records/10/1025fc560285c4fa942daf4e923c1e956abd8aa9671730e19c51bec329aed906.json) · PDF 191
+- [2.5.16.2.2 · Lateral seismic forces: The structure above the isolation system shall be](../records/ae/aed33c8dcc8a545af87b004ad256147711c7ce257cb33c7d971659b8009d6cc6.json) · PDF 193
+- [2.5.16.2.3 · Vertical distribution of lateral forces: The total lateral force shall be](../records/3d/3d0d81b9077e1e4b13ade9db3c63ff3ccadf5f1abc804d379800a1a21bc672d1.json) · PDF 194
+- [2.5.16.2.4 · Storey drift: The storey drift shall be calculated as in Sec 2.5.7.7 except](../records/81/81ba9b5a1af1423b5e4056682838501a42d42a38164905d3ccebbeaea9dab9fd.json) · PDF 195
+- [2.5.16.3 · Dynamic analysis](../records/18/1884ad7804a50c593e3130850ada9e2fe826ac3c08b0793f0db233b5c883a83a.json) · PDF 195
+- [2.5.16.3.1 · Response Spectrum Analysis: Response spectrum analysis shall be](../records/e4/e418b3e3c21c2e55ad13c6f4048abe09f03afadcefb1cb722d36d3e96d5a7433.json) · PDF 196
+- [2.5.16.3.2 · Nonlinear Time History Analysis: Where a time history analysis](../records/a6/a6ff05f3f1cd139867b0e9b506c58a90bd12fe54e1e53af58e0379c1ad0f4e86.json) · PDF 196
+- [2.5.16.3.3 · Storey drift: Maximum story drift corresponding to the design lateral](../records/bf/bf4a1697cb8719b329eb9d1da7f002652e373a8c50fda43cc054f7674fdfc726.json) · PDF 197
+- [2.5.16.4 · Testing](../records/e1/e1804de7a062f70d01df32def3b4256bf1062a29effd61203cf6b09ee7bafd82.json) · PDF 198
+- [2.5.16.5 · Design review](../records/e9/e9bb7972fdd65038ac55baca920100f9f645710cb929ab37cb68d2b4d110df93.json) · PDF 198
+- [2.5.17 · Buildings with Soft Storey](../records/d6/d6c20fbbe46214a9384960e6e3ccb4aa8ae1549e878904f5107506c8059d0267.json) · PDF 199
+- [2.5.18 · Non-Building Structures](../records/78/78de82a78087a3d6e0d4d4020dd0715fbe401ef55b1ec0cd45089020d86383d9.json) · PDF 199
+- [2.6 · Miscellaneous Loads](../records/00/0009f7601b835d900af8431f573cb38a6854584475f4914f40b285591f269ca1.json) · PDF 200

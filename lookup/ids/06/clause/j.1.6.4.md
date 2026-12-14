@@ -1,0 +1,1 @@
+- [Solid or ribbed slabs built integrally with supports, with clear span not more](../../../records/76/7643cc9740a9438485080a5e2db09642eb5075c92590e0333b9b488358898dcf.json) · PDF 1232

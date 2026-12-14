@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    125.9999,
+    500.8616,
+    200.2325,
+    510.8216
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "standalone_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 12,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.34(B):at:pdf-0214-line-0012-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.34(B)",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.34(B)",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": "B",
+  "part": 3,
+  "pdf_page": 214,
+  "raw_line_sha256": "8b35b32094dcedf335ac4ed4d5f1ed59575539b160da8a2a4719df91924c2a78",
+  "raw_page": "raw/part-03/page-0214.json",
+  "raw_page_sha256": "153eab55819654f4d81cb4e7e5308ddef13d9f12470b15dfae52cb7603f1d5aa",
+  "raw_text": "Figure 3.D.34 (B).",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0214-l0012-a26855f872d6.png",
+    "pdf_page": 214,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "2e9f0220f4f331d502f39cdc84bbefb8ad7edea6311e68a5abd446934633d260",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.21"
+  ],
+  "text_offset": 0
+}

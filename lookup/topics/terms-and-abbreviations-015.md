@@ -1,0 +1,42 @@
+# terms-and-abbreviations
+
+- [INTENSITY OF EARTHQUAKE](../records/8c/8c97bc166d30d51093eb56d0648abb54990b4604ab3d16ba77bfb15953faa010.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:intensity-of-earthquake:pdf-0050-line-0026`
+- [INTERMEDIATE MOMENT FRAME (IMF)](../records/1f/1fd0878ffca629b733bb371928903f17322eca59b12e4cb06db77fdff2fc2ef1.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:intermediate-moment-frame-imf:pdf-0753-line-0009`
+- [INTERMEDIATE MOMENT FRAME (IMF)](../records/b1/b1d677791e72f3a6fe58bb2857d1cfc9366936909177435ec2a284525a7bfae3.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:intermediate-moment-frame-imf:pdf-0050-line-0028`
+- [INTERSTORY DRIFT ANGLE](../records/fe/fedb1fa8b51746803c58c703e2e83dc40a6eff41f8e023f70d10087599a8197c.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:interstory-drift-angle:pdf-0753-line-0011`
+- [INTERVAL](../records/74/741221314cecbe27b29c67a308ab5e5b5aba85b09e2771d4c7c32c74cfea2273.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:interval:pdf-0250-line-0035`
+- [INVERTED-V-BRACED FRAME](../records/da/dab902b917d3a399123f8cecc5acbc1dba562334e390c3200357512ba40e4710.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:inverted-v-braced-frame:pdf-0753-line-0013`
+- [IS · Indian Standard](../records/a8/a8d7147be947f257a19a67dab394a6e4da38d0a90690b14147ba777d1250d0d3.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:IS`
+- [JOINT](../records/65/6525deed8ee179a52d3f14dbecf8457f808c742c1850c4ddf85b5b088716b232.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:joint:pdf-0753-line-0017`
+- [JOINT ECCENTRICITY](../records/d6/d6555b584a8751527eb4968a8fc1a7ad70b4d82586a864d315fa270b11ae1b61.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:joint-eccentricity:pdf-0753-line-0014`
+- [K-AREA](../records/82/823d0c067ddaabf7e7a4606621a220f7369118f4106f779896c2ec18869e09de.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:k-area:pdf-0753-line-0020`
+- [K-BRACED FRAME](../records/c1/c13d0e1c7bff7f982db2678ff4b362d6dff35a57eb62721c22957d918407c958.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:k-braced-frame:pdf-0753-line-0024`
+- [K-CONNECTION](../records/ae/ae402058eb1e08011cdaef80cb1b0c68d22acbe8e4ae178746f833415cf3b4f0.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:k-connection:pdf-0753-line-0027`
+- [KSI](../records/32/32da518a69a7794d66beeb82e3ba39e083cf150e825b78aaa26bce1d676f4741.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:ksi:pdf-0753-line-0032`
+- [LACING](../records/8b/8baefeaa940a1a44ac58fec140f6aad981fd6e9c140891b06255e8db9d212728.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:lacing:pdf-0754-line-0004`
+- [LANDING](../records/00/006255953e2e7599d7e99586224da54434a51c566dadaa6f106fab6cdea464a3.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:landing:pdf-0251-line-0002`
+- [LANDING CALL PUSH BUTTON (LIFT)](../records/2b/2b95d04542a559c21031b0e623f3f4d59ded108b4fdfe306bc402de9358af1dd.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:landing-call-push-button-lift:pdf-0251-line-0005`
+- [LANDING DOOR (LIFT)](../records/d1/d14f379fd8d4daca15f352e7fb48d16b6190b4169ee5033a76b42b0506c00511.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:landing-door-lift:pdf-0251-line-0007`
+- [LANDING PLATE](../records/74/74bcee6c9704805ae5432c57a8393991acc4f05c95409abc03d996ba73d44ab6.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:landing-plate:pdf-0251-line-0009`
+- [LANDING ZONE](../records/a7/a7d564e1370609169ea486df6a5f93592d185c1d239ea5001d7c24db6358441f.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:landing-zone:pdf-0251-line-0013`
+- [LAP JOINT](../records/de/deb42b1e4b643d1b26549075e412fe702c294ff793fe7ef66d306d9261691d47.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:lap-joint:pdf-0754-line-0007`
+- [LATERAL BRACING](../records/b7/b7b7a5733dddbe3cb068796dfd96efd194569774e5f9f16f1eabf2fd6407a47c.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:lateral-bracing:pdf-0754-line-0009`
+- [LATERAL BRACING MEMBER](../records/cb/cb7c9dcbc559a7e49979bacafcf99a9d52ab678cca93e6295a1db6ea03536fba.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:lateral-bracing-member:pdf-0754-line-0011`
+- [LATERAL LOAD](../records/ec/ec01aa0a957e4c5554331aa6df8992fe51b9e4675e71c90ce08077306ae634d0.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:lateral-load:pdf-0754-line-0016`
+- [LATERAL LOAD RESISTING SYSTEM](../records/8e/8ef74d0881c959b0a73095b0ba9b4d3b60bae607bbc78c4a77f8cdc3971b50b2.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:lateral-load-resisting-system:pdf-0754-line-0014`
+- [LATERAL-TORSIONAL BUCKLING](../records/70/705af126f5df2ee2054fff28da3454c97a1bd8740231525dc568533b82fed748.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:lateral-torsional-buckling:pdf-0754-line-0018`
+- [LEANING COLUMN](../records/4c/4c88ee3a43309aea749c2dabeb5573a152bd2cd26edb91849ca9afd023d02dda.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:leaning-column:pdf-0754-line-0022`
+- [LENGTH EFFECTS](../records/54/54a5961d4ad77632a965d5e8dcca6f42845cb48c980f004c8c63a4eab946576a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:length-effects:pdf-0754-line-0025`
+- [LEVELING DEVICE, LIFT CAR](../records/cc/cca878edf348e00e4c44f2a47cf9c578df52ffdb964faeadb6d689cc2b45a4da.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:leveling-device-lift-car:pdf-0251-line-0015`
+- [LEVELING DEVICE, ONE WAY AUTOMATIC](../records/9e/9e3bd1d0d26560d6f6ecdd36463179878be30dc2c2873c82d08c17bc20531975.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:leveling-device-one-way-automatic:pdf-0251-line-0019`
+- [LEVELING DEVICE, TWO WAY AUTOMATIC NON-MAINTAINING](../records/f0/f002b853e7e7b56b05780c96ab1081c3c1ecc1b21ac68a8864e4e05db2a2c9eb.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:leveling-device-two-way-automatic-non-maintaining:pdf-0251-line-0026`
+- [LEVELING DEVICE, TWO-WAY AUTOMATIC MAINTAINING](../records/f9/f97c0bb35fb3aea74c230799f4b2037849da76dbc3efa0b2018a67675af13d1c.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:leveling-device-two-way-automatic-maintaining:pdf-0251-line-0022`
+- [LEVELING ZONE](../records/ca/ca38229f088321331fbab94fbce7ae7d89256315d5896ef0d20ea7dd10936abe.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:leveling-zone:pdf-0251-line-0030`
+- [LFD · Load Factor Design](../records/bc/bc56c2001bde6a46cff0dda7e3c0c1ae5b209a1776a1ae485f216fc163437baf.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:LFD`
+- [LIFT](../records/4d/4d667f14c8ab8efdfcf07a613a6524336c6c7ccf0f7f1a9cea0f6f0413812763.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:lift:pdf-0251-line-0033`
+- [LIFT CAR](../records/26/2606662916d384500a4f842c6f45681357f628518c0ed03acf84f52943358c60.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:lift-car:pdf-0252-line-0002`
+- [LIFT LANDING](../records/ac/ac8fa05011427e178251aefae3734df56fcee5f63029d0dc68ce4c0483300194.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:lift-landing:pdf-0252-line-0004`
+- [LIFT MACHINE](../records/8e/8e316a39f7dc7898608d3abf28570bb1e5a6dafcce33b6ff5149b13a49805d6e.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:lift-machine:pdf-0252-line-0006`
+- [LIFT PIT](../records/3c/3ccf29e33f051a9a95700fb168f3e8ff1b48c852f097de743334f5404a182b35.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:lift-pit:pdf-0252-line-0010`
+- [LIFT SYSTEM](../records/20/2052d6e58ee128e48c37c8a1191696ed815e2f9aeaf98f8891ffed54dd89e808.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:lift-system:pdf-0252-line-0012`
+- [LIFT WELL](../records/af/afd10daadb04e175ffb1690f0a214c24deec01c336237211e8a5dafe566d4c27.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:lift-well:pdf-0252-line-0013`

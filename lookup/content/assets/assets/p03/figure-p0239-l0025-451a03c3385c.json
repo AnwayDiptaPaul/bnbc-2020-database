@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    131.3999,
+    618.9415,
+    423.57598,
+    628.9015
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 25,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.F.10:at:pdf-0239-line-0025-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.F.10",
+  "official_reference_id": "bnbc:2020:p03:figure:3.F.10",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 239,
+  "raw_line_sha256": "ffc06d5c1b50fb33e194cf6d595f2b5e64b338bc52335c754bbc2a3d5ffa37e8",
+  "raw_page": "raw/part-03/page-0239.json",
+  "raw_page_sha256": "0b8ff862ba57d1113d9bd51fe3b45302408bbf1ac5132b9df886b3c60f04e845",
+  "raw_text": "Figure 3.F.10 Ramps with (a) Same gradient; (b) Change in gradient",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0239-l0025-451a03c3385c.png",
+    "pdf_page": 239,
+    "pixel_bbox": [
+      394,
+      1571,
+      1446,
+      1887
+    ],
+    "pixels": [
+      1052,
+      316
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "d652414e55cfb565f3c2090d91cf7cfc2be462dba7e466a5e9de1f8ce9ab9030",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    131.3999,
+    523.92,
+    481.92,
+    628.9015
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:F:clause:F.7.4"
+  ],
+  "text_offset": 0
+}

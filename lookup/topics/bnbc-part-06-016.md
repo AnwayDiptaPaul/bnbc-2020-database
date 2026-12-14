@@ -1,0 +1,42 @@
+# bnbc-part-06
+
+- [Deflection and Camber](../records/7c/7ca265a930939c1f84077382b0112e14ea07d4bbff308044414c2147b9570be0.json) · `bnbc:2020:p06:chapter:1:clause:1.4.8`
+- [Deflections computed in accordance with Sec J.2.10.3 through J.2.10.6 shall not](../records/72/726bacd040dfbab0a1000831b79468402b353e93a4520f6914d1425d33cb310f.json) · `bnbc:2020:p06:appendix:J:clause:J.2.10.7`
+- [Deflections, when computed, shall be those which occur immediately on](../records/ee/eeaf657ded8621e60d7b7f6b576cc56afa59f94398cfac772b8e9f8c66ce5f9e.json) · `bnbc:2020:p06:appendix:J:clause:J.2.10.3`
+- [Deformation compatibility](../records/c3/c32ab76e7a29039435a74ca3ca9b137aea78ef14c970f4e82c84c0325c60f2ff.json) · `bnbc:2020:p06:chapter:1:clause:1.7.3.2`
+- [Depth of Section](../records/40/409f9fac25028509be4a91a2ef85becc8fd8477fd4ee5be4ed4f84574c096748.json) · `bnbc:2020:p06:appendix:M:clause:M.3.4`
+- [Design](../records/3b/3bae28df0a5f360ad803e8364ca21d9937a85050ce8c56017244369d64e0fe2b.json) · `bnbc:2020:p06:appendix:J:clause:J.7.6`
+- [Design](../records/64/64a9955cfa152605a1c6ecff0e86db2d4ccd49eff1378b31fd4cc62dba7abf34.json) · `bnbc:2020:p06:appendix:M:clause:M.1.3`
+- [Design](../records/9f/9f56830e971264f671be9da9598b692436f02d876fb9e22bbc272285208bbba2.json) · `bnbc:2020:p06:appendix:M:clause:M.2.3.1`
+- [Design](../records/22/227f012ded715e46204d6f3b0d545e2e6a1f0409e54deb794f4f3c3feb15c999.json) · `bnbc:2020:p06:appendix:M:clause:M.3.5`
+- [Design and Construction Review](../records/8c/8ca1c104007a9afc26bc1bd7ba6eb008eb09896d910552e00e4299d67652f113.json) · `bnbc:2020:p06:chapter:1:clause:1.9`
+- [Design Assumptions](../records/bf/bf1f330d231c7fc6e7d8637aedfca58ebb3b295497f3f0e26d6505007924b38f.json) · `bnbc:2020:p06:appendix:J:clause:J.1.3`
+- [Design Assumptions](../records/e9/e96a35cb09af379eb3996cb78aca46cb5fef367ff03977d4d93d7f139d1f7ff2.json) · `bnbc:2020:p06:appendix:J:clause:J.2.3`
+- [Design Assumptions](../records/fd/fdb870af473318fee5e0f533bc437e035d048363474ac9de62ee7bf1ccdaa6ed.json) · `bnbc:2020:p06:appendix:J:clause:J.3.2`
+- [Design considerations](../records/73/73bd77478b6b440af0f975468de6c409db732ba8d13b1363e5d0e0e480398310.json) · `bnbc:2020:p06:chapter:1:clause:1.5.3.2`
+- [Design Document](../records/3f/3fd7088c51d78e9f7c421645374cc75442f15ad8906532dabfebdfbb6f2426b9.json) · `bnbc:2020:p06:chapter:1:clause:1.9.1`
+- [Design for Flexure](../records/42/424bcebaad60414425e758dbd30eac2c890e8f021952869ecb26d5bf7ada64a2.json) · `bnbc:2020:p06:appendix:J:clause:J.2.6`
+- [Design for flexure shall be in accordance with Sec J.2.6.](../records/c6/c65f0b3045c676d6208b61c424e49117e8e25b07cecb778c2324c1260e5cae89.json) · `bnbc:2020:p06:appendix:J:clause:J.13.3`
+- [Design Methods](../records/d5/d597cb5e17389e08fdf5401555446b8d8a5a9683f02ef724d97936b8fd3c35f4.json) · `bnbc:2020:p06:appendix:J:clause:J.1.2`
+- [Design of Brace Test Specimen](../records/57/573394413630e749232de80eb19ec33581df1530d50c5df753ed6a176cf4d7df.json) · `bnbc:2020:p06:appendix:R:clause:R.5.1`
+- [Design of T-beams: A T-beam, where the flange is on the compression side,](../records/b9/b99527052a14de753586e45b263ddcafdf5223b34dba8167a5aebf3e5c88b710.json) · `bnbc:2020:p06:appendix:J:clause:J.2.6.4`
+- [Design of walls for shear shall be in accordance with the provisions of Sec 6.4.8](../records/12/128d628281174e9a77c8fda48bf9e732fc8bc0710d984b0226042180894c97dc.json) · `bnbc:2020:p06:appendix:J:clause:J.9.4`
+- [Design Procedure](../records/f7/f74d248bda8a94eef83b2165c87403a34515a91d467dbdf2d467d8c6eb723ced.json) · `bnbc:2020:p06:appendix:N:clause:N.5`
+- [Design Procedure for Strut-and-Tie Model](../records/75/7598444ec054a523dde1312e7d64fc77ef96ce5614e5fca23362083a05e25902.json) · `bnbc:2020:p06:appendix:I:clause:I.2`
+- [Design provisions of this Chapter based on the assumption that structures shall](../records/a2/a208ad951d38ea17a3b86aa077c16b3253b57d37573e438720858171644afd82.json) · `bnbc:2020:p06:appendix:J:clause:J.1.4.1`
+- [Design Report](../records/e5/e511277fc778a882d8944afe8b5ff271a0b09703238a684ec29841b4437c0a64.json) · `bnbc:2020:p06:chapter:1:clause:1.9.2`
+- [Design Review](../records/67/67d18509efe30231ac1612562f4cb0d029a39076844acee12552053f00febfb8.json) · `bnbc:2020:p06:chapter:1:clause:1.9.4`
+- [Design shear stress shall be computed by](../records/66/66a1e79a6c82e60d5b6cfdbfdde44a2d0be2c22631b097b3d05ef499f9434909.json) · `bnbc:2020:p06:appendix:J:clause:J.4.3`
+- [Design shear stress shall not exceed given by Eq. 6.J.34 unless shear](../records/c1/c1e917a55d9194b6f454979228945aa93011ad3c0a3eea2e29522538b8aa0ea7.json) · `bnbc:2020:p06:appendix:J:clause:J.4.4`
+- [Design shear stress shall not exceed given by Eq. 6.J.40 unless shear](../records/fb/fb0301b6e7110309eec8f7c37c1dd70ca55849777907f12a404787ea9187e287.json) · `bnbc:2020:p06:appendix:J:clause:J.10.8.3`
+- [Design shear stress v shall be computed by](../records/a2/a28404fe89c10c4cbf3c1b264c4e9a18adc279e9667ca3f5a76f3563c8cfee0c.json) · `bnbc:2020:p06:appendix:J:clause:J.10.8.2`
+- [Detailed Design Requirements](../records/54/54b156d7a1a58d5c5143b4bf84cf4a2bf5a7261017546fc55d9221bd2eb9e0c9.json) · `bnbc:2020:p06:chapter:1:clause:1.7`
+- [Detailing](../records/89/8941dbb3762e9fe9ddd7bff8af00110befd0c4ae107be2639a5b15c8d1e7698b.json) · `bnbc:2020:p06:appendix:M:clause:M.2.4`
+- [Detailing Requirements for Combinations of Structural Systems](../records/32/321a466faf464c3a8ed4ce191435395c832202948106d85658755a44b21f93f3.json) · `bnbc:2020:p06:chapter:1:clause:1.7.3`
+- [Development and Splices of Reinforcement](../records/d9/d9b4874cbfc1aa49449772439c609644b40a040412fad3aee911958471ff2046.json) · `bnbc:2020:p06:appendix:J:clause:J.1.12`
+- [Development and splices of reinforcement shall be in accordance with Chapter](../records/2e/2ec19e0777adc86ad5e4bfebbd8333f3c853b8dcbbce03e5621d7c2cbeba0e62.json) · `bnbc:2020:p06:appendix:J:clause:J.1.12.1`
+- [Development of reinforcement shall be provided in accordance with Sec 6.8.6.](../records/9e/9e19d6f3d8503adcc2afdffb9889aabee782cc4382fb65392decac61f363d129.json) · `bnbc:2020:p06:appendix:J:clause:J.10.5`
+- [Direction of wind](../records/7e/7e1cdc022ac2321f395f7add7288dbf0a03f8d54f9cc7b758bc1ee23265e32e3.json) · `bnbc:2020:p06:chapter:1:clause:1.5.3.1`
+- [Distribution of Horizontal Shear](../records/14/145711ecb6aba8b6b081cfdd4e42a2816b45cf2e7ca0b84f9d9843bfe11f31bd.json) · `bnbc:2020:p06:chapter:1:clause:1.2.8`
+- [Drift and Building Separation](../records/53/53ef5e1c3c71321595f466edef68ac9d44baf05f716d726d20b155e5d5c4b8b7.json) · `bnbc:2020:p06:chapter:1:clause:1.5.6`
+- [Driving Procedures](../records/fb/fbadd541c2f4b30845750eacbad982c903827801969928e7cf9767081a355bc4.json) · `bnbc:2020:p06:appendix:F:clause:F.7`

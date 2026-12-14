@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    131.39962,
+    424.3318,
+    480.58551,
+    434.8648
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 21,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.6.7(a):at:pdf-0459-line-0021-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.6.7(a)",
+  "official_reference_id": "bnbc:2020:p06:figure:6.6.7(a)",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": "a",
+  "part": 6,
+  "pdf_page": 459,
+  "raw_line_sha256": "faa0a22eb1414ae4a0279cbb2be9f2093918f6058426ecb23968be136a66c42d",
+  "raw_page": "raw/part-06/page-0459.json",
+  "raw_page_sha256": "c133ab675bda1c175509228875725d7e6dfa1c5babad42940ecff19c5c9708fa",
+  "raw_text": "Figure 6.6.7 (a) Torsional resistance by thin-walled tube; (b) Ineffective inner area",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0459-l0021-9b4746820c18.png",
+    "pdf_page": 459,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "45257b2b246307a69a563732ceece640b71282276f22ec756d4a4bfe55e1530b",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.4.4"
+  ],
+  "text_offset": 0
+}

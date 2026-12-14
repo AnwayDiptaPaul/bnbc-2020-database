@@ -1,0 +1,1 @@
+- [Alternative to K.3.3.4 and K.3.3.5, it shall be allowed to take the design stren](../../../records/11/114c08ad259fe3a56f5d73dc964fa1eac92e004c5cf8ffcf450b201579c868dc.json) · PDF 1266

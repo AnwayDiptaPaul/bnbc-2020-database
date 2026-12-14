@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    198.12061,
+    376.3016,
+    413.69835,
+    386.2616
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 5,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.31:at:pdf-0213-line-0005-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.31",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.31",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 213,
+  "raw_line_sha256": "9609e29159cd8a148274bdf3e4ccb389aa1880fbe2077bac6eccd3f2f40efea7",
+  "raw_page": "raw/part-03/page-0213.json",
+  "raw_page_sha256": "f987ddd0d9ae6ab67fd53fb7a79605b09a54b1dca72bf706bd875a339dad821d",
+  "raw_text": "Figure 3.D.31 Bathtub for persons with disabilities",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0213-l0005-1fa55aa232ad.png",
+    "pdf_page": 213,
+    "pixel_bbox": [
+      442,
+      451,
+      1397,
+      1159
+    ],
+    "pixels": [
+      955,
+      708
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "2446c5e17bb738e79eef79a09f6d7661e9ffd5cd8320045bd2ed4f4a87bc81d9",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    147.36,
+    150.6,
+    465.48,
+    386.2616
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.20.3"
+  ],
+  "text_offset": 0
+}

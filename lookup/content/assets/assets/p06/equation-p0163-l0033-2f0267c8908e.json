@@ -1,0 +1,183 @@
+{
+  "bbox": [
+    198.00049,
+    546.52714,
+    450.05326,
+    558.55498
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 33,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.44:at:pdf-0163-line-0033",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.44",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.44",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 163,
+  "raw_line_sha256": "0595f3ef9288a6d8c95e72504950685089a2da50b81e0f3926f199eccfc543fd",
+  "raw_page": "raw/part-06/page-0163.json",
+  "raw_page_sha256": "4ab1c7e51b4bbdce5a6cfd12bc5fb8e4451129dda4b1d824c18c0ddefd91b7d5",
+  "raw_text": "(cid:1)(cid:27) 5 &(cid:29) ≤ 3.0 (6.2.44)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        126.00004,
+        470.08042,
+        484.71917,
+        480.64042
+      ],
+      "line": 27,
+      "text": "Where torsional irregularity exists (Sec 2.5.5.3.1) for Seismic Design Category"
+    },
+    {
+      "bbox": [
+        126.00004,
+        485.08042,
+        484.67177,
+        495.64042
+      ],
+      "line": 28,
+      "text": "C or D, the irregularity effects shall be accounted for by increasing the"
+    },
+    {
+      "bbox": [
+        126.00004,
+        500.08042,
+        484.6493,
+        510.64042
+      ],
+      "line": 29,
+      "text": "accidental torsion 9\"' at each level by a torsional amplification factor, (cid:1)(cid:27) as"
+    },
+    {
+      "bbox": [
+        125.99605,
+        515.08042,
+        429.74325,
+        525.64042
+      ],
+      "line": 30,
+      "text": "illustrated in Figure 6.2.29 determined from the following equation:"
+    },
+    {
+      "bbox": [
+        233.03978,
+        534.27898,
+        266.36622,
+        542.72458
+      ],
+      "line": 31,
+      "text": "&(cid:28)(cid:29)(cid:30) (cid:15)"
+    },
+    {
+      "bbox": [
+        224.64077,
+        541.05514,
+        261.69611,
+        552.09514
+      ],
+      "line": 32,
+      "text": "% '"
+    },
+    {
+      "bbox": [
+        198.00049,
+        546.52714,
+        450.05326,
+        558.55498
+      ],
+      "line": 33,
+      "text": "(cid:1)(cid:27) 5 &(cid:29) ≤ 3.0 (6.2.44)"
+    },
+    {
+      "bbox": [
+        228.83978,
+        551.31898,
+        257.19396,
+        559.35898
+      ],
+      "line": 34,
+      "text": "1.(cid:15) ·Þ"
+    },
+    {
+      "bbox": [
+        125.99827,
+        591.16042,
+        158.27597,
+        601.72042
+      ],
+      "line": 35,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        153.00028,
+        611.20042,
+        469.08138,
+        622.51498
+      ],
+      "line": 36,
+      "text": "(cid:23)\\'(cid:27) 5 Maximum displacement at level-x computed assuming (cid:1)(cid:28) 51."
+    },
+    {
+      "bbox": [
+        153.00128,
+        631.24042,
+        486.05705,
+        642.55498
+      ],
+      "line": 37,
+      "text": "(cid:23)'¼(cid:7) 5 Average displacements at extreme points of the building at level-x"
+    },
+    {
+      "bbox": [
+        153.00128,
+        645.16042,
+        279.23984,
+        656.47498
+      ],
+      "line": 38,
+      "text": "computed assuming (cid:1)(cid:28) 51."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0163-l0033-2f0267c8908e.png",
+    "pdf_page": 163,
+    "pixel_bbox": [
+      367,
+      1567,
+      1506,
+      1724
+    ],
+    "pixels": [
+      1139,
+      157
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "92d435c2b4b62d37950a0a865bdcf4545b31f19a3a4a18756ce0ffacaa98c9f3",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    522.52714,
+    501.84,
+    574.55498
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.7.6.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

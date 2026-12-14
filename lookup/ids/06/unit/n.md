@@ -1,0 +1,1 @@
+- [Prequalification of Beam-Column and Link-to-Column Connections](../../../records/07/07a3b7523e34f9ab1e7644f0afa5c70eef523316cf0f407de6cfd33afb90ca0c.json) · PDF 1312

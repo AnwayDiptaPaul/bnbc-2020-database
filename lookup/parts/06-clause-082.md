@@ -1,0 +1,36 @@
+- [11.6.6.9.3 · Self-weight of beam shall be considered in design.](../records/ad/ad2bc6882d0f47f0abdc970df6dc6e324f253b439b085fbd623ef2efb2ee20c1.json) · PDF 1037
+- [11.6.7 · Columns](../records/3d/3d2f80a708844159614d2d99d6d4bcfd4cd0903e6c657880e7e121c9e8a62a07.json) · PDF 1037
+- [11.6.7.1 · Solid columns](../records/cf/cfdbdfec2b744fbeb0e075b7b7569cea56b3f3d67391326b0bf25e0a5c66d931.json) · PDF 1038
+- [11.6.7.1.1 · For short columns, the permissible compressive stress shall be calculated as](../records/59/59472bd01c3294b4a891c7e945ac4948a9c1f829654c85a40a9d9991f261c6e9.json) · PDF 1038
+- [11.6.7.1.2 · For intermediate columns, the permissible compressive stress is calculated by](../records/57/57232714864fc0d0f6d8b7c2e014ac1055ddc6cd7db0475dd302cf6eb3f58f8b.json) · PDF 1038
+- [11.6.7.1.3 · For long columns, the permissible compressive stress shall be calculated by](../records/14/14303f18704c04deb95fc4283464fcdd5de9bb26629079033c916347cbec0cc5.json) · PDF 1038
+- [11.6.7.1.4 · In case of solid columns of timber, ratio shall not exceed 50.](../records/14/14280dd36402b8385ebdaa1c54802b74d6e52b6b51120add85db339aa96cfa8d.json) · PDF 1038
+- [11.6.7.1.5 · The permissible load on a column of circular cross-section shall not exceed that](../records/f8/f880c9fb344b8951ccaac4540ed6f7ce4dab929cec9de1c8d32f6add0d5971a8.json) · PDF 1038
+- [11.6.7.1.6 · For determining ratio of a tapered column, its least dimension shall be](../records/30/3087cabfa9b8dc4c1cc7d789c65ee7d3d5d8cad6abc83e52c093bbe4707f3e1b.json) · PDF 1038
+- [11.6.7.2 · Built-up columns](../records/1f/1f899037edc2fbc067b437d64bc7a692b93a6b589226f89b98320cb6c3bb4d87.json) · PDF 1039
+- [11.6.7.2.1 · Box column](../records/58/5832260103a63f0e2b85b9a7ca213eab6fdb4540226e17efd72b999164ae1a73.json) · PDF 1039
+- [11.6.7.2.2 · For short columns, the permissible compressive stress shall be calculated as](../records/83/8382d9f6118ade7d9570f8af5173d4649220dc7d42ed5318b5d834fdf9e00b6c.json) · PDF 1039
+- [11.6.7.2.3 · For intermediate columns, the permissible compressive stress shall be obtained](../records/ca/ca9cbde58ca51be84a2cae01cb5f9623f93f403a1ff9e4a3cc076d76fbcdc186.json) · PDF 1039
+- [11.6.7.2.4 · For long columns, the permissible compressive stress shall be calculated by](../records/7c/7c2891b160739507b90edf42af98f36caab80814cf7eb0e12a255c2764d6b53c.json) · PDF 1039
+- [11.6.7.2.5 · The following values of U and q, depending upon plank thickness (t) in Sections](../records/a7/a7f4aab94351fe84fa2278bc6e0adc65002edb2a8ab8026e243c873f59914531.json) · PDF 1039
+- [11.6.7.3 · Spaced columns](../records/ad/ad55de91567426a841375b71881b680f131d2393cca7e5b392c4114f8b5db61a.json) · PDF 1040
+- [11.6.7.3.1 · The formulae for solid columns as specified in Sec 11.6.6.1 are applicable to](../records/be/bef65be5353aa5020cbbd9aa76f7fe6fcb36e1bb0270007258e7a29f09d22ba6.json) · PDF 1040
+- [11.6.7.3.2 · For intermediate spaced column, the permissible compressive stress shall be:](../records/14/141a07e9bc62f94ae9bd9231ace67b226fe0dec29f3e72f8da0b68d7b3107904.json) · PDF 1040
+- [11.6.7.3.3 · For long spaced columns, the formula shall be:](../records/7b/7b4fd25b88d5cb7672815ba26c5709c8e9674183cbe2ae7c28145804918a24da.json) · PDF 1040
+- [11.6.7.3.4 · For individual members of spaced columns, ratio shall not exceed 80.](../records/eb/eb55d9b3637926283230a36f157c0f1048023d4e4e5be69fd3b7802a22fb32a6.json) · PDF 1040
+- [11.6.7.4 · Compression members shall not be notched. Wh](../records/c5/c5645ba301ca587b6437e4c173576e3db9066553aa54a067cc81a6eda3187703.json) · PDF 1040
+- [11.6.8 · Structural Members Subject to Bending and Axial Stresses](../records/44/44ed1b9f4abd95a9cf7b4bcb424ce77052f66db5a9b43713d2507fa52238b627.json) · PDF 1040
+- [11.6.8.1 · Structural members subjected both to bending and axial compression shall be](../records/d3/d37f75f6f229bdfe2ef962592ec20853dff3e9a9a10e9e47b07c64c0f5ea4a51.json) · PDF 1040
+- [11.6.8.2 · Structural members subjected both to bending and axial tension shall be](../records/75/751a80e97145eea5c9a1fe0abdf399253f1eaa7ddd8ff66eb340d0b61f734411.json) · PDF 1040
+- [11.7 · Design of Common Steel Wire Nail Joints](../records/00/00da9e864568ddf1c1b186de7a3742e0ab37a10c0b6bbcb9ec805c4c29b70e75.json) · PDF 1041
+- [11.7.1 · General](../records/d4/d42fbecd2265e4d1bafbe4b63f21fe196557ae24452e620761425e04e023bf8b.json) · PDF 1041
+- [11.7.2 · Dimensions of Members](../records/27/277c19b4e4da0c44b0a1d21ce648d0d9945fdfb884b3326ea2e14d615c40918a.json) · PDF 1041
+- [11.7.2.1 · The dimension of art individual piece of timber (that is, any single member) sha](../records/5a/5a525f86f2538aa0099734f5536f8cf89351e422144bab091eab8f7c904b0799.json) · PDF 1041
+- [11.7.3 · No lengthening joint shall preferably be located at a panel point. Generally not](../records/bc/bc98b9a1cb035111df30de9a5db27619c34072c0aadb5f2b26d973b248222278.json) · PDF 1041
+- [11.7.4 · Specification and Diameter of Nails](../records/83/8349594fb5621afe0122181df95e9428d2f5113db5e25aa311620d0d5b16479b.json) · PDF 1041
+- [11.7.4.1 · The nails used for timber joints shall conform to Part 5 ‘Building Materials’.](../records/17/17bf7db69cb833938af0bad916f9daac529fe77728cd2e537401061e0caddf68.json) · PDF 1041
+- [11.7.4.2 · The diameter of nail shall be within the limits of one-eleventh to one-sixth of](../records/8c/8c96c3fccc35168d6ef71b2d97edbd01469f2229bcb9f625f82be0f6d7d4fbb7.json) · PDF 1041
+- [11.7.4.3 · Where the nails are exposed to be saline conditions, common wire nails shall](../records/d1/d11a8b5fc1e05db11bc7695a5cb4981211a0eee2316b1943cc0501b0f6801fb4.json) · PDF 1041
+- [11.7.5 · Arrangement of Nails in the Joints](../records/6c/6c4ccedb3c459480927c2d30bac04d179016cff9954b97115a4c8eaade853461.json) · PDF 1041
+- [11.7.5.1 · Lengthening joints](../records/cc/cc30948dd80be30c6850d325252b86abb37312c2a99a843634fbedebe5d725e0.json) · PDF 1041
+- [11.7.5.2 · Node joints](../records/f8/f8c27c9d72b07fa2f1c17196c5e83b906c8fe2c4926bbc974fa4f6457b11b44f.json) · PDF 1042

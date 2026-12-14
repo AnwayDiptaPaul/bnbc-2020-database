@@ -1,0 +1,42 @@
+# fire-and-egress
+
+- [Changes in level in the elevation along the direction of the horizontal exit shall](../records/27/271d57690e2d884acd6ee00c1e1af8df9ba9b8f52e8500ca283cbda4479403c5.json) · `bnbc:2020:p04:chapter:3:clause:3.12.4`
+- [Choice of Fire Detectors](../records/fc/fc04ff0d092c0ea1468a8ed5100fe84c4ee41efa1b0bed5ff80a9d265bfa9551.json) · `bnbc:2020:p04:appendix:C:clause:C.2`
+- [Community open space shall not be less than 1 m² per occupant.](../records/aa/aa7b2cff1837b1e23c3d007a2c7b472609f42d2f5046e5e2b25fd529bbd6e472.json) · `bnbc:2020:p03:appendix:B:clause:B.3.3.2`
+- [Components of Means of Egress](../records/5c/5c1823c507bad9b07c3fa90bb616c10a760fe58d812e3f30e6259706b215be76.json) · `bnbc:2020:p04:chapter:3:clause:3.2`
+- [Deflagration is the propagation of a fire or smoke at a velocity less than the](../records/69/69a26b44f0134316921dd44b7b65ac6202e62bda6d310edd8d33e896ecdf310a.json) · `bnbc:2020:p04:appendix:B:clause:B.3.1`
+- [Design for fire conditions](../records/e1/e14d6f335b3dd9056a7d046d79ce36f280c2b6aa0f7a1869776e456fc7749f96.json) · `bnbc:2020:p06:chapter:10:clause:10.2.3.10`
+- [Design Occupant Load](../records/27/27343eab0c3ab68f9b31b9923e32f26bb7e553b50b06b230587f34b5881267a8.json) · `bnbc:2020:p04:chapter:3:clause:3.5.1`
+- [Design-basis fire](../records/70/70190a9017967422e03b810f40007bbb6d6d6e7e8ed52b4a42d17195673a119a.json) · `bnbc:2020:p06:chapter:10:clause:10.18.2.1`
+- [Egress Requirements](../records/dd/dd607a85cf4f972c91ec21ea382be26573525f17d28417a29c7afe5897a95124.json) · `bnbc:2020:p09:chapter:2:clause:2.1.3`
+- [Electrical, Gas and Hvac Services (b) · (b) Properly designed fire dampers shall be installed within the air-conditioning and](../records/64/648d49ffa50ffd036b73760f0e30e87c49e4438c0da587557fce0981021ade08.json) · `bnbc:2020:p04:chapter:2:clause:2.7:marker:b:pdf-0016-line-0008`
+- [Exceptions to Fire Resistance Requirements](../records/6f/6f2db700ab60af2c4fba4010a08b266179b7c61d337136d292670ed6a5621607.json) · `bnbc:2020:p03:chapter:3:clause:3.1.10`
+- [Exit doorways shall not open directly on a flight of stairway. A clear area which](../records/f7/f7577b3def54c54e1b21a83b5c5168729bd790a0515bee565188d242d5e758da.json) · `bnbc:2020:p04:chapter:3:clause:3.9.6`
+- [Exit from any room or space shall not open into an adjoining or intervening](../records/8c/8c96eb2d1e7337fe2dcac14f81561cbcb18c5cc65864869c622c5be9bdd0cdd1.json) · `bnbc:2020:p04:chapter:3:clause:3.4.2`
+- [Exit sign location and exceptions](../records/8e/8e96b7e61d6e42a2c0d4ac54a7c5aa424a5c12ae41e5dd3d5c59a058ee03e1e9.json) · `bnbc:derived:exit-sign-location`
+- [Exits shall not be used for any other purpose at any time that would obstruct the](../records/4d/4dcc9a13f51996321e4ced3b89d81d39769738e942937735acbdeaea86fd5414.json) · `bnbc:2020:p04:chapter:3:clause:3.3.3`
+- [Exterior fires](../records/ba/bac21df258aeb1a9292646a49f3cdcd1cc4e2a6699ac27a123005d5857f9c500.json) · `bnbc:2020:p06:chapter:10:clause:10.18.2.1.3`
+- [Exterior stairways used as fire stair shall not be considered as a component of](../records/89/89961e0cddff51f752bba359ed45d5f058ac52458ef39278af00ed5e4243b410.json) · `bnbc:2020:p04:chapter:3:clause:3.10.11`
+- [Facilities for access and exit and egress or escape shall comply with the](../records/84/84bb74eae5c5a9c9b8659860f18098190b334bb226da714febd8d5e5e73f8600.json) · `bnbc:2020:p03:chapter:2:clause:2.5.3.1`
+- [Figure 4.4.3 Figure 4.4.3 Typical diagram for gravity roof tank with adequate domestic and fire](../records/6f/6f4becd50512bafbec1a73018a3c865eeadf53ce72a71c3dfc708ce9ba5f6057.json) · `bnbc:2020:p04:figure:4.4.3:at:pdf-0053-line-0005-char-0000`
+- [Figure 4.4.4 Figure 4.4.4 Typical diagram for gravity roof tank with adequate domestic and fire](../records/ef/effdfcf224834f61e2c33570c58f93e236dba93db767f4983463935f006d95ac.json) · `bnbc:2020:p04:figure:4.4.4:at:pdf-0054-line-0006-char-0000`
+- [Figure 4.4.5 Figure 4.4.5 Typical diagram for fire protection with ground tank and automatic fire pump](../records/65/6546d698bc188dfc01dbe6ef4f7b5ff554ab3084047ba974e1870718b1ce935b.json) · `bnbc:2020:p04:figure:4.4.5:at:pdf-0055-line-0033-char-0000`
+- [Figure 4.4.6 Figure 4.4.6 Typical diagram for storage tank (ground or overhead) with domestic and fire](../records/10/10b3763315575a97a760a2e10fc3f72cc713bce0e5fe22e20eefd0bc6540b71f.json) · `bnbc:2020:p04:figure:4.4.6:at:pdf-0056-line-0002-char-0000`
+- [Figure 4.4.7 Figure 4.4.7 Typical diagram for fire protection in different water supply zones of a](../records/7b/7b1ce167488d57a501a0dd7a2e258b547dfafce9fa31562c203e7b584e965d60.json) · `bnbc:2020:p04:figure:4.4.7:at:pdf-0067-line-0016-char-0000`
+- [Figure 4.4.8 Figure 4.4.8 Typical diagram for fire protection in different water supply zones of a](../records/62/62a55897acd1787b46e528e9db46a00862852c58ec78c561ac65898c6d28162a.json) · `bnbc:2020:p04:figure:4.4.8:at:pdf-0068-line-0002-char-0000`
+- [Fire Alarm System](../records/b5/b5c0e7251813f12334933133f62a9fe90a73ef56fa84e6d535f5b0000dd95f6a.json) · `bnbc:2020:p04:chapter:4:clause:4.6.2`
+- [Fire class shall be determined for all movables in each room and all control](../records/c3/c3c508f33e6f9dddbd8b58b753886ac0517738db7fc462379090c20ce4571462.json) · `bnbc:2020:p04:chapter:5:clause:5.1.5`
+- [Fire Classification](../records/52/520a80feb2a78a20bada26247f3351cf247bf01b4b6add48c220e78deac2fe81.json) · `bnbc:2020:p04:chapter:4:clause:4.1.4`
+- [Fire damage](../records/1b/1bf97dc6190e2e40fd7c0e40d06ef76b3ab7f5e74300a186a857ef80c652a164.json) · `bnbc:2020:p06:chapter:12:clause:12.7.1.3`
+- [Fire Detection and Alarm System](../records/d6/d6af153749165e4df28ad271e88492d42ddb2b0a70824794f43d87f8041c1788.json) · `bnbc:2020:p04:chapter:4:clause:4.6`
+- [Fire Detection Shall be Done by the Following Ways](../records/1c/1c6353b61fa22fbd82b56c50546908b5de982391745ba907ca09e303f107e386.json) · `bnbc:2020:p04:chapter:4:clause:4.6.1`
+- [Fire detection, Alarm, Evacuation and Extinguishment](../records/a0/a037f348e2b70d207a1f728768153ed38a8af6cfb6d2cb76e2c89423eee50b07.json) · `bnbc:2020:p03:chapter:2:clause:2.5.7`
+- [Fire Detection, Alarm, Evacuation and Extinguishment System](../records/77/779200b66a49389c690e4294ccb48e903c393a2a46448b16e21eb1ce6433bc2c.json) · `bnbc:2020:p03:chapter:2:clause:2.10.6`
+- [Fire Detection, Alarm, Evacuation and Extinguishment System](../records/19/19f6c182a442ee2d10a20023b49400a3498258a0e0f191ba3141cb12c1533a50.json) · `bnbc:2020:p03:chapter:2:clause:2.11.6`
+- [Fire Detection, Alarm, Evacuation and Extinguishment System](../records/de/de265eeca850311fd62d11b67a73bc07f8dc3835d1bde3aecb25241af6f8d4e4.json) · `bnbc:2020:p03:chapter:2:clause:2.12.6`
+- [Fire Detection, Alarm, Evacuation and Extinguishment System](../records/f5/f5c021984c298a6faf0ffce01bd788a3ca603c916308588157376baa6472fbfc.json) · `bnbc:2020:p03:chapter:2:clause:2.13.6`
+- [Fire Detection, Alarm, Evacuation and Extinguishment System](../records/23/2363e6a81435abddf6b47c3b4a2fab27a415bd7b35b72f43b90d5b059a21fa45.json) · `bnbc:2020:p03:chapter:2:clause:2.14.9`
+- [Fire Detection, Alarm, Evacuation and Extinguishment System](../records/92/92583d3d1f83e989eba9997bb7a503f9b5b2c8ef76c054735a3b1261c5adcb05.json) · `bnbc:2020:p03:chapter:2:clause:2.15.6`
+- [Fire detection, alarm, evacuation and extinguishment system](../records/66/666c43f58f2bf535be7c605d5b47ae3b40eb518547ed323feb30d43cff12fe07.json) · `bnbc:2020:p03:chapter:2:clause:2.4.4.3`
+- [Fire Detection, Alarm, Evacuation and Extinguishment System](../records/f2/f258784ec3935b1b8b2180cae61478ecedcc9b2afe0b680593a9f496fae4c47a.json) · `bnbc:2020:p03:chapter:2:clause:2.6.7`
+- [Fire Detection, Alarm, Evacuation and Extinguishment System](../records/05/05832dafd76d83e02310c52b43f73f5dba33c82bfafd5a0703cf23b285ae532e.json) · `bnbc:2020:p03:chapter:2:clause:2.7.6`

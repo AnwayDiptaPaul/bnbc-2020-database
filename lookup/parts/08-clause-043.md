@@ -1,0 +1,36 @@
+- [8.3.1.3 · Fire extinguishers of dry power or carbon dioxide type conforming to accepted](../records/09/0955b9c7c2190d46ad1e0e71517cac1c59dec9ffe408f794eaa1093fbf230b20.json) · PDF 434
+- [8.3.1.4 · Liquefied petroleum gas shall not be transferred from the cylinders in which it](../records/7f/7ff4961e8453542802978310a2bd62d9ec0e08dd9df7c67e6ff22fe508c0704c.json) · PDF 434
+- [8.3.2 · Cylinder Location](../records/73/739aa64083aa6b68c05c26b6148db3a3dcdad83a9c07d85359c2332a8085140e.json) · PDF 435
+- [8.3.2.1 · Stationary Installations](../records/d0/d0592ce534952aab2f476a23d5ac48a9c6bfa98557faff9d6dd281f24ed8dac6.json) · PDF 435
+- [8.3.2.2 · Stationary installation not exceeding 40 kg of LPG may be installed indoors on](../records/27/27a83ea9615e4f4ebd5f3279a421fc7b2df68d17ad3a10a838d498306c402357.json) · PDF 435
+- [8.3.2.3 · Stationary installations each not exceeding 40 kg of LPG may be installed](../records/01/0181fbbc48ddb892a215a64dd9d826b54ea38e494d26eac600e3c3987e664b55.json) · PDF 435
+- [8.3.2.4 · Stationary installation not exceeding 80 kg of LPG may be installed indoors on](../records/3c/3c651405fdf9476493b5632b15a598fddb6ae031bc4889fda745fa75ebfe9b19.json) · PDF 435
+- [8.3.2.5 · Stationary installations each not exceeding 80 kg of LPG may be installed](../records/c1/c18f8de79512721b6fecc5c5b21e31d551dfdaf6c5042ecca47128472b35638a.json) · PDF 435
+- [8.3.2.6 · Stationary installation not exceeding 320 kg of LPG may be installed indoors in](../records/d4/d4abe3af8b507385e9254180e5797695aeb7bf96eda923c9645c8d5f5b9f363f.json) · PDF 435
+- [8.3.2.7 · Stationary installation above 320 kg (200 kg in case provision as in (e) above i](../records/69/69b8ef3c581425d500f04a6312bf5dbec030e1440688c3f1899ebb501d19eb83.json) · PDF 435
+- [8.3.2.8 · The position of the cylinders shall facilitate: Changing and quick removal of](../records/86/86fbedaa00062bc8b942794984cae9b8a945d9d0590000b1b84ec0959bf39fa5.json) · PDF 435
+- [8.3.2.9 · Cylinders shall be placed upright with the valve uppermost.](../records/b2/b2688df5c026d9ae934941af0e3592b15d55a5b590575223335e6edeb5a00b16.json) · PDF 435
+- [8.3.2.10 · Cylinders shall be placed on a firm and dry base such as concrete or brick floor](../records/c8/c8d6096aa2ce08ce96b823d752c153fcaf25ca67808f2b2edac59f7db6d0acd7.json) · PDF 435
+- [8.3.2.11 · Cylinders shall not be placed close to steam pipes or any other source of heat](../records/d5/d5c94972506a4fd02aea4379d11f18477a2c37bd49e23542ff76691e48a31568.json) · PDF 435
+- [8.3.2.12 · When cylinders are being connected or disconnected, there shall be no open](../records/29/29619123f095a06aa02abefa1298ec48849fe97ea57f78f7d724e3bf18d6bfb5.json) · PDF 436
+- [8.3.2.13 · Cylinders shall not be installed below ground level and shall be at least 1 m](../records/c0/c07009515102b28fc7bff8ef48b6daaa4c68559e74d061bb81bbc6684be13b41.json) · PDF 436
+- [8.3.2.14 · Cylinders shall not be installed at a place where they are likely to cause an](../records/2b/2b0fb5f99ade93cde3bddaae902c62bf0df8230cdd37816578dbf02d9513d5e0.json) · PDF 436
+- [8.3.2.15 · Cylinders which have safety relief valve or similar devices incorporated in](../records/50/5061b80f6d3715b9d0bf9d68f0a4798d7c29397b6e5d6a03a78b1713584b6414.json) · PDF 436
+- [8.3.2.16 · Portable Installations](../records/c7/c7eb0a2b764dbba038abce613127c8ad40ab7d6afad419837ff54731673fa23d.json) · PDF 436
+- [8.3.2.17 · When portability of cylinders is desired, the following requirements shall be](../records/76/766b534f9011c2049413c6c96c1a471ff6785b38702b2c83664d79899b195baf.json) · PDF 436
+- [8.3.2.18 · The sum total capacity of the cylinders connected to each manifold shall not](../records/d1/d17dfc878315c9850a4af008cd8cae08504ef5e77cbb3afe5d4f8422007a7afa.json) · PDF 436
+- [8.3.2.19 · The regulator shall be connected directly to the cylinder valve or to a manifold](../records/b2/b2077b03a08e08c67c519a2a533ece474fc7dc2e2b4e38cefc6bb2ebd95b0925.json) · PDF 436
+- [8.3.2.20 · At any time the total quantity of gas at portable installations shall not exceed](../records/d4/d46165d06a0a5afed7034ca2a4a0ce42f2147c829a7f88aeff2be002344f5971.json) · PDF 436
+- [8.3.2.21 · If cylinders are mounted on a trolley shall be stable, where necessary the](../records/9b/9baf1e7724b49dfff2ee678d94bc029337a14a83d48ff3979d7c9d164b21d9fe.json) · PDF 436
+- [8.3.3 · Manifolds and Pressure Regulators](../records/9e/9eecdd6a78353087f10f5f71cf9be5c638cd09a07a0170674268539bd09bff2b.json) · PDF 436
+- [8.3.3.1 · If pressure regulators, manifold headers, automatic change over devices, etc.](../records/ce/ce18da729855fd6c42538cbe98f8176b51e6d543ebf6d00d3656a81e0cf32663.json) · PDF 436
+- [8.3.3.2 · Pressure regulator fitted with a safety valve shall be either:](../records/fd/fd346f2ca9089d0321102e3befc671dac0b0fcd8193cb6f15b1687c113a3a63e.json) · PDF 436
+- [8.3.3.3 · Installed in the open air or](../records/00/006c8f0b227f6ae3e50418394bef41da26ae9ed051fdc54e299cfe97288416c5.json) · PDF 436
+- [8.3.3.4 · Vented to the open air by means of a metal vent pipe connected to the safety](../records/60/60e7eec2c077244fb8560c59016afd8901c95d0c3c2cdff929a6f53c1b54b3de.json) · PDF 436
+- [8.3.3.5 · Precautions shall be taken that safety valve outlets do not get blocked with dus](../records/08/08b3c7a21e949a93e84d2ad1ae06676f383244d76fff7a746be3e2aab30c8796.json) · PDF 437
+- [8.3.3.6 · Suitable line shutoff valves shall be provided with each appliance or burner](../records/a6/a6c1462e4b6f191a020280673c9cc0c95f8360fbde078aea6645954c99b93709.json) · PDF 437
+- [8.3.3.7 · The manifold headers which do not have to be taken off in normal use should](../records/e1/e1c0c82d63ca5e0797c3a84cb266cabd12806ba2ab3d6c56d79ae109c68b7a3e.json) · PDF 437
+- [8.3.3.8 · All materials, fittings, etc. used in cylinder manifold system shall comply with](../records/6d/6d9c4cdde92204c6f36961d71059aedf274dd7aac54704e7bd8cceeeee2db219.json) · PDF 437
+- [8.3.3.9 · The individual component parts of manifolds, that is, piping, fittings, pigtails](../records/a1/a126511d8b5eb491b7651c07f3f9bd59a3dc27916fa07924d5c6e6d53c8389ca.json) · PDF 437
+- [8.3.3.10 · Where cylinder installations are made up with service and reserve batteries of](../records/6c/6cb57283fcd038d352f1723547eca3509a48364436fcd33fcbbad45ebf87b996.json) · PDF 437
+- [8.3.3.11 · It is recommended that joints in manifold headers which do not have to be](../records/28/2867a2c9418bfba848f70c95303b7679dd48db7742c2680ddf4162c83932b357.json) · PDF 437

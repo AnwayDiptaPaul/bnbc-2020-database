@@ -1,0 +1,36 @@
+- [2.3.13.4 · Special occupancies](../records/fa/fadde236fec060ffeb785435a18cde31f4fad86cef118d264061a3ea633d2478.json) · PDF 76
+- [2.3.13.5 · Limitations on one-way slabs](../records/63/634ca1077aeacc5059698b297eb07936398ebe069d6e1bb2fe2f3b0fffd41a84.json) · PDF 76
+- [2.3.14 · Reduction in Roof Live Loads](../records/d2/d2f4f37369eb967ef33988254cdbc013fb798da5713fdbad04ef299040beb7a9.json) · PDF 76
+- [2.3.14.1 · Flat, pitched, and curved roofs.](../records/c4/c486e0bd81e2b7b7c1317779e3bf1afc644e1e5f7e351b18db05541c90c98892.json) · PDF 76
+- [2.3.14.2 · Special purpose roofs.](../records/c3/c385618eb5271ad56acf13b65604d72625ab7446e2ad924b059e2bd9bfb0cedc.json) · PDF 77
+- [2.4 · Wind Loads](../records/ac/ace9a22be9296cd45a505ebf58ead78cdc1f51c43044822e60329eb2db272385.json) · PDF 77
+- [2.4.1 · General](../records/a1/a1d58d143225e0e7931bc8aaa077f80820cb89d3e2a092d464b5291af740175d.json) · PDF 77
+- [2.4.2 · Method 1: Simplified Procedure](../records/bc/bcbf53a11f2555347352301581f5f1b5ea65826dfc88af449103ba5040e5e1fd.json) · PDF 78
+- [2.4.2.1 · Scope](../records/f8/f8a6e9b52d6200541dfd10a8013357fa844275cf3ff6e064d0319c576cae18e9.json) · PDF 78
+- [2.4.2.2 · Main wind-force resisting systems](../records/bf/bf6d63aedb7d9efad7de15f3529917b1085970b3180dba3d95b40bc370733201.json) · PDF 78
+- [2.4.2.3 · Components and cladding](../records/d0/d01e30e43c6318a00e1bc57001d82916eb638a58363c0123c8c91fddf257466f.json) · PDF 79
+- [2.4.2.4 · Design procedure](../records/c1/c167858211e7071cdb1cfcccd6443cda6ade24bf02e4d5ceb807765364c11143.json) · PDF 79
+- [2.4.2.4.1 · Main wind-force resisting system: Simplified design wind pressures,](../records/3a/3ad712c4a0c078cbe389315bdaf65f7892e48978e29c4ec01a8365fd59df7fec.json) · PDF 80
+- [2.4.2.4.2 · Components and cladding: Net design wind pressures, W)<", for the](../records/91/913de7311020deb5dfa797a6698f5d73d17206d952b889f98b3f5c0652474fb6.json) · PDF 80
+- [2.4.2.4.3 · Air permeable cladding](../records/ff/ff6ac5287b888ad39b105ac23ec350d794315def1cd43388e9fd99c0bc20baa8.json) · PDF 81
+- [2.4.3 · Method 2: Analytical Procedure](../records/bb/bbf7b2c82ddae2ee04660c1148b5e9382ed0d2437351db16a348fe6b3e0fcce0.json) · PDF 81
+- [2.4.3.1 · Scopes and limitations](../records/ad/ad01005eb7c7c324adfb7eb372893b10969f8f5b78e7895138cf93e11a6f4569.json) · PDF 81
+- [2.4.3.2 · Shielding](../records/17/176d078ea4c110d02a622c2d292288871b0508d2cbc3b6a477a5b3b1e14383e1.json) · PDF 81
+- [2.4.3.3 · Air permeable cladding](../records/25/25cf15709aee18616b804b9a13b52fb1b31a251ec448ac957ba9ec52dba2314b.json) · PDF 81
+- [2.4.3.4 · Design procedure](../records/7b/7bba46a6674159e1a39bfc92e2ec77cf80c23c7444e901f3513efdf2adba1f35.json) · PDF 82
+- [2.4.4 · Basic Wind Speed](../records/be/be05a8811c17ba5def02d01b0cad5ca1bba7680452b10e4daa1fbce1f3099df2.json) · PDF 82
+- [2.4.4.1 · Special wind regions](../records/7f/7ff6fd20d655f9276d5633fbd8ac8976da8385396139f012cbff41a1840e7b13.json) · PDF 82
+- [2.4.4.2 · Limitation](../records/3e/3e848d11cd4d4e5f7902efcc054f62be8bc231e49c1ceea62daf57cfacb348ca.json) · PDF 82
+- [2.4.4.3 · Wind directionality factor](../records/c0/c01ee95e24f93920a5b09886092a352bd0aef27a1fa0844276d8c21c1a4fcf99.json) · PDF 83
+- [2.4.5 · Importance Factor](../records/24/24fc89182a643c8ca63e961c5bf4cff552f726d6eaf04770b83a8f9a1822c888.json) · PDF 84
+- [2.4.6 · Exposure](../records/c0/c0aa2a67e085bebc7e3afb1c290e486d07f7803ee7fd35dc29e0d4bfce24ac84.json) · PDF 84
+- [2.4.6.1 · Wind directions and sectors](../records/9a/9a63d40c25f8774d4866a986f2eb470970dbf95f42909bdce39920f78335bdec.json) · PDF 84
+- [2.4.6.2 · Surface roughness categories](../records/7f/7fb2142cceef595a02afa707081e6ae5c68e0867c925f27aa6b82f60798bed63.json) · PDF 84
+- [2.4.6.3 · Exposure categories](../records/05/056490209204786df6648f71408e44b6923d6db7c1dab9f7b8cdfa9f432cda7a.json) · PDF 84
+- [2.4.6.4 · Exposure category for main wind-force resisting system](../records/dd/ddfd21f78e03bba8c645bac80cd7febc4e01cbdc59aded024a2f82979867bdbe.json) · PDF 85
+- [2.4.6.5 · Exposure category for components and cladding](../records/d6/d60eaaff0417dbb2d859e18a7386653cff0cd96ff8ab13a62e6da04e015508b1.json) · PDF 85
+- [2.4.6.6 · Velocity pressure exposure coefficient](../records/e9/e9965126044b1aa7a003b65e91f19d00bcda6352d8dce105d68e8305c05096a7.json) · PDF 85
+- [2.4.7 · Effects](../records/47/47327efcfd59d7f25e0628d5e95165335fb14e8eb77df52dd11db973e934dbbb.json) · PDF 86
+- [2.4.7.1 · Wind speed-up over hills, ridges and escarpments](../records/7a/7a894050579ec5c2c8c0f5208a9287d1771deceeaa66d48dc4a4b0a4660c7572.json) · PDF 86
+- [2.4.7.2 · Topographic factor](../records/ca/ca933ba70db84d25c68fd2c309eba1f8ef19c0af4516e372d63d6ed2e8464a5d.json) · PDF 86
+- [2.4.8 · Gust Effect Factor](../records/e4/e49cb70a598fc10da1a6a63bece4706fde758f44916df5970115a8062d9e98ae.json) · PDF 86

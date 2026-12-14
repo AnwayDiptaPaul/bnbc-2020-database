@@ -1,0 +1,1502 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3551\n6.6.4\nDesign of Walls as Compression Members\nExcept as provided in Sec 6.6.5, walls subject to axial load or combined flexure\nand axial load shall be designed as compression members in accordance with\nprovisions of Sections 6.3.2, 6.3.3, 6.3.10, 6.3.11, 6.3.14, 6.6.2, and 6.6.3.\n6.6.5\nEmpirical Method of Design\n6.6.5.1 Walls of solid rectangular cross section shall be permitted to be\ndesigned by the empirical provisions of Sec 6.6.5 if the resultant of all factored\nloads is located within the middle third of the overall thickness of the wall and\nall limits of Sections 6.6.2, 6.6.3, and 6.6.5 are satisfied.\n6.6.5.2 Design axial strength (cid:141)Žh of a wall satisfying limitations of Sec 6.6.5.1\nshall be computed by Eq. 6.6.89 unless designed in accordance with 6.6.4.\n(cid:141)Žh =0.55(cid:141)(cid:6)(cid:2) r -U¾1−¸# e± ¼ q ¿ (6.6.89)\n½qZ\nWhere, (cid:141) shall correspond to compression-controlled sections in accordance\nwith Sec 6.2.3.2.2 and effective length factor * shall be:\n(a) For walls braced top and bottom against lateral translation and\nRestrained against rotation at one or both ends (top, bottom, or 0.8\nUnrestrained against rotation at both ends 1.0\n(b) For walls not braced against lateral translation 2.0\n6.6.5.3 Minimum thickness of walls designed by empirical design method\n6.6.5.3.1\nThickness of bearing walls shall not be less than 1/25 the\nsupported height or length, whichever is shorter, nor less than 100 mm.\n6.6.5.3.2\nThickness of exterior basement walls and foundation walls shall not\nbe less than 190 mm.\n6.6.6\nNonbearing Walls\n6.6.6.1 Thickness of nonbearing walls shall not be less than 100 mm, nor less\nthan 1/30 the least distance between members that provide lateral support.\n6.6.7\nWalls as Grade Beams\n6.6.7.1 Walls designed as grade beams shall have top and bottom\nreinforcement as required for moment in accordance with provisions of\nSections 6.3.2 to 6.3.7. Design for shear shall be in accordance with provisions of\nSec. 6.4.\n6.6.7.2 Portions of grade beam walls exposed above grade shall also meet\nrequirements of Sec 6.6.3.\nBNBC 2020 Part VI Chapter 6",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.67011,
+        71.8923,
+        485.9445,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.67011,
+            71.8923,
+            485.9445,
+            83.8923
+          ],
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213551"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3551"
+    },
+    {
+      "bbox": [
+        125.9999,
+        98.47968,
+        147.66376,
+        109.03968
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            98.47968,
+            147.66376,
+            109.03968
+          ],
+          "font": "LVJELN+Calibri,Bold",
+          "size": 10.56,
+          "text": "6.6.4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "LVJELN+Calibri,Bold",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "6.6.4"
+    },
+    {
+      "bbox": [
+        162.12014,
+        107.15328,
+        345.45688,
+        117.71358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.12014,
+            107.15328,
+            345.45688,
+            117.71358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "DesignofWallsasCompressionMembers"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 33,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Design of Walls as Compression Members"
+    },
+    {
+      "bbox": [
+        125.9999,
+        127.07358,
+        486.10801,
+        137.63358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            127.07358,
+            486.10801,
+            137.63358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "ExceptasprovidedinSec6.6.5,wallssubjecttoaxialloadorcombinedflexure"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "Except as provided in Sec 6.6.5, walls subject to axial load or combined flexure"
+    },
+    {
+      "bbox": [
+        125.99825,
+        140.99358,
+        486.06259,
+        151.55358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99825,
+            140.99358,
+            486.06259,
+            151.55358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "andaxialloadshallbedesignedascompressionmembersinaccordancewith"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "and axial load shall be designed as compression members in accordance with"
+    },
+    {
+      "bbox": [
+        125.99825,
+        155.03358,
+        444.25472,
+        165.59358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99825,
+            155.03358,
+            444.25472,
+            165.59358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "provisionsofSections6.3.2,6.3.3,6.3.10,6.3.11,6.3.14,6.6.2,and6.6.3."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "provisions of Sections 6.3.2, 6.3.3, 6.3.10, 6.3.11, 6.3.14, 6.6.2, and 6.6.3."
+    },
+    {
+      "bbox": [
+        125.99825,
+        166.51998,
+        147.66211,
+        177.07998
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99825,
+            166.51998,
+            147.66211,
+            177.07998
+          ],
+          "font": "LVJELN+Calibri,Bold",
+          "size": 10.56,
+          "text": "6.6.5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "LVJELN+Calibri,Bold",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "6.6.5"
+    },
+    {
+      "bbox": [
+        162.11749,
+        175.19358,
+        284.03986,
+        185.75358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.11749,
+            175.19358,
+            284.03986,
+            185.75358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "EmpiricalMethodofDesign"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Empirical Method of Design"
+    },
+    {
+      "bbox": [
+        125.99725,
+        194.99348,
+        485.98929,
+        205.55358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99725,
+            194.99348,
+            485.98929,
+            205.55358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "6.6.5.1Wallsofsolidrectangularcrosssectionshallbepermittedtobe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "6.6.5.1 Walls of solid rectangular cross section shall be permitted to be"
+    },
+    {
+      "bbox": [
+        125.99886,
+        209.03348,
+        486.09491,
+        219.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99886,
+            209.03348,
+            486.09491,
+            219.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "designedbytheempiricalprovisionsofSec6.6.5iftheresultantofallfactored"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "designed by the empirical provisions of Sec 6.6.5 if the resultant of all factored"
+    },
+    {
+      "bbox": [
+        125.99886,
+        223.07348,
+        486.09419,
+        233.63348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99886,
+            223.07348,
+            486.09419,
+            233.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "loadsislocatedwithinthemiddlethirdoftheoverallthicknessofthewalland"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "loads is located within the middle third of the overall thickness of the wall and"
+    },
+    {
+      "bbox": [
+        125.99886,
+        236.99348,
+        370.20699,
+        247.55348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99886,
+            236.99348,
+            370.20699,
+            247.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "alllimitsofSections6.6.2,6.6.3,and6.6.5aresatisfied."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 52,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "all limits of Sections 6.6.2, 6.6.3, and 6.6.5 are satisfied."
+    },
+    {
+      "bbox": [
+        125.99886,
+        257.03348,
+        486.08114,
+        267.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99886,
+            257.03348,
+            276.17648,
+            267.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "6.6.5.2Designaxialstrength(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)Ž"
+        },
+        {
+          "bbox": [
+            274.19974,
+            259.22948,
+            279.09686,
+            266.78948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            282.8393,
+            257.03348,
+            486.08114,
+            267.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "ofawallsatisfyinglimitationsofSec6.6.5.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 76,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "6.6.5.2 Design axial strength (cid:141)Žh of a wall satisfying limitations of Sec 6.6.5.1"
+    },
+    {
+      "bbox": [
+        125.99786,
+        271.07348,
+        454.2049,
+        281.63348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99786,
+            271.07348,
+            454.2049,
+            281.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "shallbecomputedbyEq.6.6.89unlessdesignedinaccordancewith6.6.4."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "shall be computed by Eq. 6.6.89 unless designed in accordance with 6.6.4."
+    },
+    {
+      "bbox": [
+        197.9994,
+        287.78948,
+        450.05231,
+        307.67348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.9994,
+            296.99348,
+            211.73294,
+            307.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)Ž"
+        },
+        {
+          "bbox": [
+            209.76002,
+            299.18948,
+            214.65713,
+            306.74948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            218.04025,
+            296.99348,
+            261.51922,
+            307.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=0.55(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)(cid:6)"
+        },
+        {
+          "bbox": [
+            259.44044,
+            293.18948,
+            264.88644,
+            306.74948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)r"
+        },
+        {
+          "bbox": [
+            265.32025,
+            296.99348,
+            271.99203,
+            307.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "-"
+        },
+        {
+          "bbox": [
+            271.56037,
+            299.18948,
+            276.54049,
+            306.74948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "U"
+        },
+        {
+          "bbox": [
+            278.76067,
+            296.99348,
+            306.24475,
+            307.67348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "¾1−¸"
+        },
+        {
+          "bbox": [
+            307.19953,
+            295.20452,
+            312.63239,
+            302.76452
+          ],
+          "font": "URLMJW+CambriaMath",
+          "size": 7.56,
+          "text": "#"
+        },
+        {
+          "bbox": [
+            312.59925,
+            290.78948,
+            315.26286,
+            298.34948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "e"
+        },
+        {
+          "bbox": [
+            315.2399,
+            292.3682,
+            318.45546,
+            298.3682
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.0,
+          "text": "±"
+        },
+        {
+          "bbox": [
+            319.7999,
+            297.11348,
+            324.96447,
+            307.67348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "¼"
+        },
+        {
+          "bbox": [
+            324.96008,
+            287.78948,
+            329.329,
+            295.34948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "q"
+        },
+        {
+          "bbox": [
+            329.75994,
+            296.99348,
+            450.05231,
+            307.67348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "¿(6.6.89)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.0
+        },
+        {
+          "characters": 12,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 46,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "URLMJW+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "(cid:141)Žh =0.55(cid:141)(cid:6)(cid:2) r -U¾1−¸# e± ¼ q ¿ (6.6.89)"
+    },
+    {
+      "bbox": [
+        306.2399,
+        302.30948,
+        319.57342,
+        309.86948
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            306.2399,
+            302.30948,
+            319.57342,
+            309.86948
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56,
+          "text": "½qZ"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "GGKQBV+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "½qZ"
+    },
+    {
+      "bbox": [
+        125.99778,
+        322.31348,
+        486.10958,
+        332.87348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99778,
+            322.31348,
+            486.10958,
+            332.87348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Where,(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)(cid:141)shallcorrespondtocompression-controlledsectionsinaccordance"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "Where, (cid:141) shall correspond to compression-controlled sections in accordance"
+    },
+    {
+      "bbox": [
+        125.99778,
+        335.27348,
+        372.86386,
+        345.83348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99778,
+            335.27348,
+            372.86386,
+            345.83348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "withSec6.2.3.2.2andeffectivelengthfactor*shallbe:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 49,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "with Sec 6.2.3.2.2 and effective length factor * shall be:"
+    },
+    {
+      "bbox": [
+        149.9981,
+        354.35348,
+        456.57254,
+        364.91348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.9981,
+            354.35348,
+            456.57254,
+            364.91348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(a)Forwallsbracedtopandbottomagainstlateraltranslationand"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "(a) For walls braced top and bottom against lateral translation and"
+    },
+    {
+      "bbox": [
+        173.99602,
+        373.31348,
+        475.88337,
+        383.87348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99602,
+            373.31348,
+            475.88337,
+            383.87348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Restrainedagainstrotationatoneorbothends(top,bottom,or0.8"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "Restrained against rotation at one or both ends (top, bottom, or 0.8"
+    },
+    {
+      "bbox": [
+        173.99602,
+        392.27348,
+        475.87604,
+        402.83348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.99602,
+            392.27348,
+            475.87604,
+            402.83348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Unrestrainedagainstrotationatbothends1.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 40,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "Unrestrained against rotation at both ends 1.0"
+    },
+    {
+      "bbox": [
+        149.9981,
+        411.35348,
+        475.87903,
+        421.91348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.9981,
+            411.35348,
+            475.87903,
+            421.91348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(b)Forwallsnotbracedagainstlateraltranslation2.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 48,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "(b) For walls not braced against lateral translation 2.0"
+    },
+    {
+      "bbox": [
+        125.99779,
+        429.47348,
+        456.6969,
+        440.03348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99779,
+            429.47348,
+            456.6969,
+            440.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "6.6.5.3Minimumthicknessofwallsdesignedbyempiricaldesignmethod"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "6.6.5.3 Minimum thickness of walls designed by empirical design method"
+    },
+    {
+      "bbox": [
+        125.99779,
+        438.91988,
+        163.26183,
+        449.47988
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99779,
+            438.91988,
+            163.26183,
+            449.47988
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.6.5.3.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "6.6.5.3.1"
+    },
+    {
+      "bbox": [
+        179.99799,
+        447.47348,
+        484.66932,
+        458.03348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.99799,
+            447.47348,
+            484.66932,
+            458.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Thicknessofbearingwallsshallnotbelessthan1/25the"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 48,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "Thickness of bearing walls shall not be less than 1/25 the"
+    },
+    {
+      "bbox": [
+        125.99679,
+        459.47348,
+        446.88275,
+        470.03348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99679,
+            459.47348,
+            446.88275,
+            470.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "supportedheightorlength,whicheverisshorter,norlessthan100mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "supported height or length, whichever is shorter, nor less than 100 mm."
+    },
+    {
+      "bbox": [
+        125.99679,
+        468.91988,
+        163.26084,
+        479.47988
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99679,
+            468.91988,
+            163.26084,
+            479.47988
+          ],
+          "font": "UEIWBX+Calibri",
+          "size": 10.56,
+          "text": "6.6.5.3.2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "UEIWBX+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "6.6.5.3.2"
+    },
+    {
+      "bbox": [
+        179.99699,
+        477.47348,
+        484.6457,
+        488.03348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            179.99699,
+            477.47348,
+            484.6457,
+            488.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Thicknessofexteriorbasementwallsandfoundationwallsshallnot"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "Thickness of exterior basement walls and foundation walls shall not"
+    },
+    {
+      "bbox": [
+        125.99679,
+        489.47348,
+        220.67961,
+        500.03348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99679,
+            489.47348,
+            220.67961,
+            500.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "belessthan190mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "be less than 190 mm."
+    },
+    {
+      "bbox": [
+        125.99679,
+        498.91988,
+        147.66065,
+        509.47988
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99679,
+            498.91988,
+            147.66065,
+            509.47988
+          ],
+          "font": "LVJELN+Calibri,Bold",
+          "size": 10.56,
+          "text": "6.6.6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "LVJELN+Calibri,Bold",
+          "size": 10.56
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "6.6.6"
+    },
+    {
+      "bbox": [
+        162.11703,
+        507.59348,
+        241.05105,
+        518.15348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.11703,
+            507.59348,
+            241.05105,
+            518.15348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "NonbearingWalls"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "Nonbearing Walls"
+    },
+    {
+      "bbox": [
+        125.99679,
+        525.47338,
+        486.10004,
+        536.03348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99679,
+            525.47338,
+            486.10004,
+            536.03348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "6.6.6.1Thicknessofnonbearingwallsshallnotbelessthan100mm,norless"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "6.6.6.1 Thickness of nonbearing walls shall not be less than 100 mm, nor less"
+    },
+    {
+      "bbox": [
+        125.99851,
+        537.47338,
+        465.96832,
+        548.03338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99851,
+            537.47338,
+            465.96832,
+            548.03338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "than1/30theleastdistancebetweenmembersthatprovidelateralsupport."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "than 1/30 the least distance between members that provide lateral support."
+    },
+    {
+      "bbox": [
+        125.99851,
+        546.91978,
+        147.66237,
+        557.47978
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99851,
+            546.91978,
+            147.66237,
+            557.47978
+          ],
+          "font": "LVJELN+Calibri,Bold",
+          "size": 10.56,
+          "text": "6.6.7"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "LVJELN+Calibri,Bold",
+          "size": 10.56
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "6.6.7"
+    },
+    {
+      "bbox": [
+        162.11875,
+        555.59338,
+        258.81172,
+        566.15338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.11875,
+            555.59338,
+            258.81172,
+            566.15338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "WallsasGradeBeams"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 17,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "Walls as Grade Beams"
+    },
+    {
+      "bbox": [
+        125.99851,
+        573.47338,
+        486.13465,
+        584.03338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99851,
+            573.47338,
+            486.13465,
+            584.03338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "6.6.7.1Wallsdesignedasgradebeamsshallhavetopandbottom"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "6.6.7.1 Walls designed as grade beams shall have top and bottom"
+    },
+    {
+      "bbox": [
+        125.99832,
+        585.47338,
+        486.07694,
+        596.03338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99832,
+            585.47338,
+            486.07694,
+            596.03338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "reinforcementasrequiredformomentinaccordancewithprovisionsof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "reinforcement as required for moment in accordance with provisions of"
+    },
+    {
+      "bbox": [
+        125.99832,
+        597.47338,
+        485.95751,
+        608.03338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99832,
+            597.47338,
+            485.95751,
+            608.03338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Sections6.3.2to6.3.7.Designforshearshallbeinaccordancewithprovisionsof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "Sections 6.3.2 to 6.3.7. Design for shear shall be in accordance with provisions of"
+    },
+    {
+      "bbox": [
+        125.99832,
+        609.47338,
+        161.52069,
+        620.03338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99832,
+            609.47338,
+            161.52069,
+            620.03338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Sec.6.4."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "Sec. 6.4."
+    },
+    {
+      "bbox": [
+        125.99832,
+        629.03338,
+        486.08242,
+        639.59338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99832,
+            629.03338,
+            486.08242,
+            639.59338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "6.6.7.2Portionsofgradebeamwallsexposedabovegradeshallalsomeet"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "6.6.7.2 Portions of grade beam walls exposed above grade shall also meet"
+    },
+    {
+      "bbox": [
+        125.99832,
+        643.07338,
+        241.80007,
+        653.63338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99832,
+            643.07338,
+            241.80007,
+            653.63338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "requirementsofSec6.6.3."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "requirements of Sec 6.6.3."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 42,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 6"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 503,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3551   6.6.4 Design of Walls as Compression Members Except as provided in Sec 6.6.5, walls subject to axial load or combined flexure and axial load shall be designed as compression members in accordance with provisions of Sections 6.3.2, 6.3.3, 6.3.10, 6.3.11, 6.3.14, 6.6.2, and 6.6.3. 6.6.5 Empirical Method of Design  6.6.5.1 Walls of solid rectangular cross section shall be permitted to be designed by the empirical provisions of Sec 6.6.5 if the resultant of all factored loads is located within the middle third of the overall thickness of the wall and all limits of Sections 6.6.2, 6.6.3, and 6.6.5 are satisfied. 6.6.5.2 Design axial strength (cid:141)Žh  of a wall satisfying limitations of Sec 6.6.5.1 shall be computed by Eq. 6.6.89 unless designed in accordance with 6.6.4. (cid:141)Žh=0.55(cid:141)(cid:6)(cid:2)r-U¾1−¸#e±½qZ¼q¿ (6.6.89) Where, (cid:141) shall correspond to compression-controlled sections in accordance with Sec 6.2.3.2.2 and effective length factor *  shall be: (a) For walls braced top and bottom against lateral translation and  Restrained against rotation at one or both ends (top, bottom, or  0.8  Unrestrained against rotation at both ends 1.0 (b) For walls not braced against lateral translation 2.0 6.6.5.3 Minimum thickness of walls designed by empirical design method 6.6.5.3.1 Thickness of bearing walls shall not be less than 1/25 the supported height or length, whichever is shorter, nor less than 100 mm. 6.6.5.3.2 Thickness of exterior basement walls and foundation walls shall not be less than 190 mm. 6.6.6 Nonbearing Walls 6.6.6.1 Thickness of nonbearing walls shall not be less than 100 mm, nor less than 1/30 the least distance between members that provide lateral support. 6.6.7 Walls as Grade Beams 6.6.7.1 Walls designed as grade beams shall have top and bottom reinforcement as required for moment in accordance with provisions of Sections 6.3.2 to 6.3.7. Design for shear shall be in accordance with provisions of Sec. 6.4. 6.6.7.2 Portions of grade beam walls exposed above grade shall also meet requirements of Sec 6.6.3. BNBC 2020Part VIChapter 6",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3551\n6.6.4\nDesign of Walls as Compression Members\nExcept as provided in Sec 6.6.5, walls subject to axial load or combined flexure\nand axial load shall be designed as compression members in accordance with\nprovisions of Sections 6.3.2, 6.3.3, 6.3.10, 6.3.11, 6.3.14, 6.6.2, and 6.6.3.\n6.6.5\nEmpirical Method of Design\n6.6.5.1 Walls of solid rectangular cross section shall be permitted to be\ndesigned by the empirical provisions of Sec 6.6.5 if the resultant of all factored\nloads is located within the middle third of the overall thickness of the wall and\nall limits of Sections 6.6.2, 6.6.3, and 6.6.5 are satisfied.\n6.6.5.2 Design axial strength (cid:141)Žh of a wall satisfying limitations of Sec 6.6.5.1\nshall be computed by Eq. 6.6.89 unless designed in accordance with 6.6.4.\n(cid:141)Žh =0.55(cid:141)(cid:6)(cid:2) r -U¾1−¸# e± ¼ q ¿ (6.6.89)\n½qZ\nWhere, (cid:141) shall correspond to compression-controlled sections in accordance\nwith Sec 6.2.3.2.2 and effective length factor * shall be:\n(a) For walls braced top and bottom against lateral translation and\nRestrained against rotation at one or both ends (top, bottom, or 0.8\nUnrestrained against rotation at both ends 1.0\n(b) For walls not braced against lateral translation 2.0\n6.6.5.3 Minimum thickness of walls designed by empirical design method\n6.6.5.3.1\nThickness of bearing walls shall not be less than 1/25 the\nsupported height or length, whichever is shorter, nor less than 100 mm.\n6.6.5.3.2\nThickness of exterior basement walls and foundation walls shall not\nbe less than 190 mm.\n6.6.6\nNonbearing Walls\n6.6.6.1 Thickness of nonbearing walls shall not be less than 100 mm, nor less\nthan 1/30 the least distance between members that provide lateral support.\n6.6.7\nWalls as Grade Beams\n6.6.7.1 Walls designed as grade beams shall have top and bottom\nreinforcement as required for moment in accordance with provisions of\nSections 6.3.2 to 6.3.7. Design for shear shall be in accordance with provisions of\nSec. 6.4.\n6.6.7.2 Portions of grade beam walls exposed above grade shall also meet\nrequirements of Sec 6.6.3.\nBNBC 2020 Part VI Chapter 6",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

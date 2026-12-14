@@ -1,0 +1,42 @@
+# sanitary-drainage
+
+- [It is recommended to use a two chamber septic tank when the capacity of a](../records/7d/7dec57c97ed85f4480edbcff64f9faa52ca0b85264b72545eaf407735711a362.json) · `bnbc:2020:p08:chapter:6:clause:6.9.12.13`
+- [Large dry well shall be constructed in accordance with the requirements for](../records/6c/6c30dbf3435c48890404a31b5b968b2d01db76e4903ae4191c64eb9a5177bac2.json) · `bnbc:2020:p08:chapter:6:clause:6.9.15.8`
+- [License Requirement](../records/0e/0e3384ed80662538eef1c1b9afabe317c10923579822a31cb94dac7ab4a231c9.json) · `bnbc:2020:p08:chapter:6:clause:6.5.1`
+- [Licensing of Plumber](../records/93/935d9f8828188068786a20fc560333ac07052f4d54f6dad6fa9a522166aacf50.json) · `bnbc:2020:p08:chapter:6:clause:6.5`
+- [List of Related Appendices](../records/38/38f6017b581793254eba93fc5a7d450b5bf62489ee42809ddaefa26052473549.json) · `bnbc:2020:p08:chapter:6:clause:6.17`
+- [Materials and Appliances](../records/53/5356af132903fe14bc991be79ea96d6510f3d0cfcda7bd6c70727bf24488a250.json) · `bnbc:2020:p08:chapter:6:clause:6.7`
+- [Mental Health Care Centre and Prisoners Cell](../records/79/79cb566fe960882c0a328e689b0710c520958e158d8b835607c1eb922a6a4ea8.json) · `bnbc:2020:p08:chapter:6:clause:6.14.7`
+- [Minimum Number of Fixtures](../records/90/90c48f21475a37c0de8f7806c469cc9064c27b8dc7b9b56caa18d3fa5d96b3c6.json) · `bnbc:2020:p08:chapter:6:clause:6.6.2`
+- [Minimum standards for disposal field construction shall be as shown in Table](../records/e5/e560a0bff8edf33e619a0911c762f0c779b05a4b98167d87efa6d8833694fbbe.json) · `bnbc:2020:p08:chapter:6:clause:6.9.15.6`
+- [No seepage unit shall be extended into water table directly. The bottom of](../records/01/01253c09b7b2036202bda655b8f1a312601a74e3c49e3c94e77c9a20b7949848.json) · `bnbc:2020:p08:chapter:6:clause:6.9.15.4`
+- [Non-pressure sterilizers](../records/dc/dcd61413d48ea0b3932854b5c86135fa6fef0790dfb58e2670f99c6e25ae9751.json) · `bnbc:2020:p08:chapter:6:clause:6.14.4.3`
+- [numbered asset context · bnbc:2020:p08:table:8.6.1](../records/9e/9e3881154e4915818df7a65face6b36a72df8076fd365fc16ae5521fc6865651.json) · `grids:bnbc:2020:p08:table:8.6.1`
+- [numbered asset context · bnbc:2020:p08:table:8.6.16](../records/8d/8d2c1e20064db783eed9cd0efe4b3cac1ea4f96eb34116facde31c79abffacc3.json) · `grids:bnbc:2020:p08:table:8.6.16`
+- [numbered asset context · bnbc:2020:p08:table:8.6.17](../records/8f/8fb995d2147d50312db4ac60221125007ff4e31286b858ffc920e38488e31c4b.json) · `grids:bnbc:2020:p08:table:8.6.17`
+- [Objective](../records/6f/6f674f70bd56bd1b997411c4838f2c7c79b9908cd55c418cedf2443f48cc979f.json) · `bnbc:2020:p08:chapter:6:clause:6.9.1`
+- [Offset in the stack vent portion of soil or waste stack, offset in vent stack and](../records/19/195854b1b3f5881f129c8d9f4ff984daa8a7d7fbb4af78571efde744e766552f.json) · `bnbc:2020:p08:chapter:6:clause:6.9.6.11`
+- [Oil Interceptors](../records/b1/b1939a80d97d10174a72a6382b03dc49c49e6ee4112a6c64dde11021067fd400.json) · `bnbc:2020:p08:chapter:6:clause:6.9.11`
+- [Permits and Approvals](../records/18/18efb68b7503b743baf0096b591f8b03c90ca08f4c29406adc381c130599f19f.json) · `bnbc:2020:p08:chapter:6:clause:6.4.5`
+- [Physically handicapped plumbing facilities](../records/5f/5f06e5f8b4e9135ec6e197c000e355ca139ac377cac7dd98a849d04e847c95f9.json) · `bnbc:2020:p08:chapter:6:clause:6.6.2.4`
+- [Pipe Joints](../records/f4/f48e45255e54515da8bf5c9a51a7f6b5ae12a277447d793da396a70bd487dcde.json) · `bnbc:2020:p08:chapter:6:clause:6.8.2`
+- [Piping in drainage and venting system shall be installed without undue strains](../records/20/209210cbaa1bab22e54e8394b3bea62e4e1c825586efe1f77534ddff31a146a2.json) · `bnbc:2020:p08:chapter:6:clause:6.11.7`
+- [Pressure instrument washer sterilizers](../records/50/50ef6316513e5f81c3e10dc4d286c97fe032b33bcbc8e40306436af45dcaa060.json) · `bnbc:2020:p08:chapter:6:clause:6.14.4.2`
+- [Pressure sterilizers](../records/ab/ab12c73b7b1aea94acf8e5683401f14d9e080e8071402e241199c61564b43ece.json) · `bnbc:2020:p08:chapter:6:clause:6.14.4.1`
+- [Protection Against Rodent](../records/71/71eb40373cca306cb37a7ed963fb9ba00c23d56b84876f3572273416a62d18b3.json) · `bnbc:2020:p08:chapter:6:clause:6.9.8`
+- [Provision for Ambulant Disabled People](../records/ba/ba339d2d1ac80e405d035cbb4416f2ffcbb9b0a0cf8f71c8d44f8d2e1cffd4ac.json) · `bnbc:2020:p08:chapter:6:clause:6.9.4.2`
+- [Provision for Wheelchair Users](../records/97/971e10ca83d1436f7d1848ca95733a7d8f8a8b4e15fe001a27b6961b2b005be8.json) · `bnbc:2020:p08:chapter:6:clause:6.9.4.1`
+- [Purpose](../records/48/480ae4444eb0cf9d5e1280df786908a67aad3f252d9416962ef8c1f6d8aa6fed.json) · `bnbc:2020:p08:chapter:6:clause:6.1`
+- [Refuse Chute System](../records/10/108c9b0efdcae2304a93d93418dd81f09f5c7789896c55aa5117b221a13afc80.json) · `bnbc:2020:p08:chapter:6:clause:6.12`
+- [Requirement of Permit](../records/03/0399995ece561d4523ffc90e71564a0191ce0437fd637915744073d9f5bf3d44.json) · `bnbc:2020:p08:chapter:6:clause:6.4.1`
+- [Scope](../records/02/02ec34053fd0b68c180632c678b7d3196efcea80c4000a690cfca0f8bd41454f.json) · `bnbc:2020:p08:chapter:6:clause:6.2`
+- [Seepage pit (soak pit) shall be lined with stone, brick or concrete blocks laid up](../records/71/719f76bb1aa917b6ed0695e516757117a753f04af38fd0cacf4520f5889ae51c.json) · `bnbc:2020:p08:chapter:6:clause:6.9.15.7`
+- [Septic Tank](../records/4a/4a69c63f9f555362c55a4525fa81a80e97e5a402796718e191a00983b44a7814.json) · `bnbc:2020:p08:chapter:6:clause:6.9.12`
+- [Septic tank (Figures 8.6.13 and 8.6.14) discharging into either a subsurface](../records/af/af689eac0e9ee17795e833b505f4e05332166e6a38459b6967d12ca4925ad003.json) · `bnbc:2020:p08:chapter:6:clause:6.9.12.1`
+- [Size of Vent Piping](../records/35/353e2d5355dfe2dddb03925f0c3d55c4fcf1fcc36979c7d8bf97f70bce159d42.json) · `bnbc:2020:p08:chapter:6:clause:6.10.3`
+- [Soil and waste stack shall be firmly attached to the wall with a minimum](../records/60/60625637b762e657d5a9157a68824ac96d43b4af55583d548d88a4d7c6e39009.json) · `bnbc:2020:p08:chapter:6:clause:6.9.5.6`
+- [Soil and waste stacks in a building having more than 10 branch intervals shall](../records/4d/4d0d638a5583495f8721557775ecebd1897a0157f65f40427b89f9f9876ebd07.json) · `bnbc:2020:p08:chapter:6:clause:6.9.6.14`
+- [Soil percolation tests (at least for three holes) shall be performed at the site of a](../records/59/591f305517ea167c5e75e3f7aa1b14ade10ccb601a29a8a4a09e3dac53da3302.json) · `bnbc:2020:p08:chapter:6:clause:6.9.15.2`
+- [Soil pipe conveying any solid or liquid filth to a drain shall be circular with a](../records/43/43e205444c6a4ea0cecc9c51aed5b19bd49ec2a70b71fd72dbd48b344ebe73ed.json) · `bnbc:2020:p08:chapter:6:clause:6.9.5.4`
+- [Spacing of manholes](../records/b6/b6727d83b18af50cdc832d59760c79e25b2ced7c2e6ea26764ede67e96bf17df.json) · `bnbc:2020:p08:chapter:6:clause:6.9.7.5`
+- [Special Fixture Drainage](../records/7b/7bad5d4d148ad286d826fd47b5a0a524813b4e2e7714dd1a1e3440e417a1dd3c.json) · `bnbc:2020:p08:chapter:6:clause:6.14.6`

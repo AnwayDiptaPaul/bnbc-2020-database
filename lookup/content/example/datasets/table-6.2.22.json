@@ -1,0 +1,141 @@
+{
+  "label": "Table 6.2.22",
+  "pdf_page": 187,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/04/p0187.webp",
+  "continuation_page": 188,
+  "columns": [
+    "component or attachment",
+    "alpha_c",
+    "R_c"
+  ],
+  "rows": [
+    [
+      "interior unreinforced masonry wall",
+      1,
+      1.5
+    ],
+    [
+      "other interior walls and partitions",
+      1,
+      2.5
+    ],
+    [
+      "unbraced or below-centre-of-mass braced parapets and interior cantilever walls",
+      2.5,
+      2.5
+    ],
+    [
+      "chimneys and stacks laterally braced or supported by frame in below-centre-of-mass group",
+      2.5,
+      2.5
+    ],
+    [
+      "parapet braced above centre of mass",
+      1,
+      2.5
+    ],
+    [
+      "chimney or stack braced above centre of mass",
+      1,
+      2.5
+    ],
+    [
+      "exterior nonstructural wall (listed with above-centre-of-mass group)",
+      1,
+      2.5
+    ],
+    [
+      "exterior nonstructural wall element",
+      1,
+      2.5
+    ],
+    [
+      "wall panel connection body",
+      1,
+      2.5
+    ],
+    [
+      "connecting-system fastener",
+      1.25,
+      1
+    ],
+    [
+      "limited-deformability veneer",
+      1,
+      2.5
+    ],
+    [
+      "low-deformability veneer",
+      1,
+      1.5
+    ],
+    [
+      "penthouse not framed by building-frame extension",
+      2.5,
+      3.5
+    ],
+    [
+      "ceiling",
+      1,
+      2.5
+    ],
+    [
+      "storage cabinet or laboratory equipment",
+      1,
+      2.5
+    ],
+    [
+      "special access floor",
+      1,
+      2.5
+    ],
+    [
+      "other access floor",
+      1,
+      1.5
+    ],
+    [
+      "appendage or ornamentation",
+      2.5,
+      2.5
+    ],
+    [
+      "sign or billboard",
+      2.5,
+      2.5
+    ],
+    [
+      "other rigid, high deformability",
+      1,
+      3.5
+    ],
+    [
+      "other rigid, limited deformability",
+      1,
+      2.5
+    ],
+    [
+      "other rigid, low deformability",
+      1,
+      1.5
+    ],
+    [
+      "other flexible, high deformability",
+      2.5,
+      3.5
+    ],
+    [
+      "other flexible, limited deformability",
+      2.5,
+      2.5
+    ],
+    [
+      "other flexible, low deformability",
+      2.5,
+      1.5
+    ]
+  ],
+  "notes": "A lower alpha_c may be justified by detailed dynamics, with a floor of 1.0. Alpha_c 1.0 describes rigid components with rigid attachments and 2.5 describes flexible components or attachments.",
+  "verification": "Read the 25 factor pairs and section groupings in both rendered pages and the continued explanatory note."
+}

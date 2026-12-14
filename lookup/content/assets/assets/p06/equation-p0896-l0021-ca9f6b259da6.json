@@ -1,0 +1,263 @@
+{
+  "bbox": [
+    444.36377,
+    470.6215,
+    486.07672,
+    480.5815
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 21,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.241:at:pdf-0896-line-0021",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.241",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.241",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 896,
+  "raw_line_sha256": "925d564c5d0b8c1670d81bb1529ebcfe5643c088d0340d39559a08ffadaff3e8",
+  "raw_page": "raw/part-06/page-0896.json",
+  "raw_page_sha256": "030d22f7e3e8a98743a1c2afc366323d0e057d21688dceaa352b5fc172767415",
+  "raw_text": "(6.10.241)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        399.11709,
+        377.2707,
+        410.48635,
+        387.8307
+      ],
+      "line": 17,
+      "text": "I(cid:8)"
+    },
+    {
+      "bbox": [
+        125.99092,
+        393.8216,
+        243.09679,
+        403.7817
+      ],
+      "line": 18,
+      "text": "When the chord is in tension,"
+    },
+    {
+      "bbox": [
+        197.99947,
+        432.2306,
+        229.39766,
+        442.7906
+      ],
+      "line": 19,
+      "text": "I(cid:8) =1"
+    },
+    {
+      "bbox": [
+        125.99654,
+        448.7815,
+        264.69911,
+        458.7416
+      ],
+      "line": 20,
+      "text": "When the chord is in compression,"
+    },
+    {
+      "bbox": [
+        444.36377,
+        470.6215,
+        486.07672,
+        480.5815
+      ],
+      "line": 21,
+      "text": "(6.10.241)"
+    },
+    {
+      "bbox": [
+        197.99975,
+        481.8337,
+        310.81459,
+        493.2337
+      ],
+      "line": 22,
+      "text": "I(cid:8) = 1.0−0.3Q(1+Q)"
+    },
+    {
+      "bbox": [
+        125.9947,
+        493.3015,
+        290.12978,
+        503.2615
+      ],
+      "line": 23,
+      "text": "Where, is the utilization ratio given by"
+    },
+    {
+      "bbox": [
+        157.68038,
+        504.7105,
+        164.9424,
+        515.2705
+      ],
+      "line": 24,
+      "text": "Q"
+    },
+    {
+      "bbox": [
+        444.36526,
+        520.4215,
+        486.07786,
+        530.3815
+      ],
+      "line": 25,
+      "text": "(6.10.242)"
+    },
+    {
+      "bbox": [
+        228.4806,
+        524.4937,
+        265.75405,
+        532.5337
+      ],
+      "line": 26,
+      "text": "M¢ \"¢"
+    },
+    {
+      "bbox": [
+        198.00063,
+        531.9937,
+        252.19111,
+        543.0337
+      ],
+      "line": 27,
+      "text": "Q = +"
+    },
+    {
+      "bbox": [
+        220.08059,
+        536.4937,
+        270.55904,
+        548.79514
+      ],
+      "line": 28,
+      "text": "(?ÆK’ +K’("
+    },
+    {
+      "bbox": [
+        125.99594,
+        544.0615,
+        145.64167,
+        554.0215
+      ],
+      "line": 29,
+      "text": "And,"
+    },
+    {
+      "bbox": [
+        163.20032,
+        568.1815,
+        311.50369,
+        578.1415
+      ],
+      "line": 30,
+      "text": "= required axial strength in chord, N."
+    },
+    {
+      "bbox": [
+        143.99967,
+        579.5905,
+        340.6695,
+        592.3015
+      ],
+      "line": 31,
+      "text": "H(cid:29) = required flexural strength in chord, N-mm."
+    },
+    {
+      "bbox": [
+        144.00067,
+        593.7505,
+        258.11503,
+        606.4615
+      ],
+      "line": 32,
+      "text": "(cid:23)(cid:29) = chord gross area, mm2"
+    },
+    {
+      "bbox": [
+        144.00026,
+        607.9105,
+        155.2205,
+        618.4705
+      ],
+      "line": 33,
+      "text": "(cid:1)(cid:10)"
+    },
+    {
+      "bbox": [
+        157.92046,
+        611.8615,
+        253.18253,
+        621.8215
+      ],
+      "line": 34,
+      "text": "= available stress, MPa."
+    },
+    {
+      "bbox": [
+        148.44081,
+        624.4105,
+        307.67369,
+        635.9815
+      ],
+      "line": 35,
+      "text": "(cid:5) = chord elastic section modulus, mm3"
+    },
+    {
+      "bbox": [
+        144.00026,
+        637.4305,
+        149.57589,
+        647.9905
+      ],
+      "line": 36,
+      "text": "O"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0896-l0021-ca9f6b259da6.png",
+    "pdf_page": 896,
+    "pixel_bbox": [
+      367,
+      1339,
+      1506,
+      1490
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "8f653cce42a2bc193db7f0b464d1b1f9d752cde08c02aad5056ca907e73489bc",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    446.6215,
+    501.84,
+    496.5815
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.11.3.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

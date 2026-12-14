@@ -1,0 +1,1 @@
+- [A minimum standard community housing is a housing that confirms to the basic](../../../records/fc/fc27bf7aced8a0be52ac702067392617232acdbd2d2e4db5d211fd0bacad6496.json) · PDF 167

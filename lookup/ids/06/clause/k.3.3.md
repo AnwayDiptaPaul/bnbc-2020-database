@@ -1,0 +1,1 @@
+- [When anchor design includes earthquake forces for structures assigned to](../../../records/83/8358835a79af1dd8124d6486fd0fe85a09fd7dd821ca7cd4d70fd46fd768d08d.json) · PDF 1264

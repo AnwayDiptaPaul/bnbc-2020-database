@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    125.9999,
+    285.7017,
+    485.89515,
+    295.6617
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 12,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.I.4(a):at:pdf-1215-line-0012-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.I.4(a)",
+  "official_reference_id": "bnbc:2020:p06:figure:6.I.4(a)",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": "a",
+  "part": 6,
+  "pdf_page": 1215,
+  "raw_line_sha256": "7fffd0f6a0cd17058690ba54b1917d18b2c93e9a3174250e1bc837ee84fd897f",
+  "raw_page": "raw/part-06/page-1215.json",
+  "raw_page_sha256": "b7a8375fca290d9741971d7a976d738f445d5477b9589b0c151c2fb96632415d",
+  "raw_text": "Figure 6.I.4(a). If the stresses on the face of the nodal zone are the same in all three struts,",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1215-l0012-8fb8468418a6.png",
+    "pdf_page": 1215,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "4128ca5802c75919b6f99578643de51965c3bc7afb83e6bd042b042eaf870659",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:I:clause:I.1"
+  ],
+  "text_offset": 0
+}

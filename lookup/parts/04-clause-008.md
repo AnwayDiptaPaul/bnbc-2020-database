@@ -1,0 +1,36 @@
+- [4.6 · Fire Detection and Alarm System](../records/d6/d6af153749165e4df28ad271e88492d42ddb2b0a70824794f43d87f8041c1788.json) · PDF 66
+- [4.6.1 · Fire Detection Shall be Done by the Following Ways](../records/1c/1c6353b61fa22fbd82b56c50546908b5de982391745ba907ca09e303f107e386.json) · PDF 66
+- [4.6.2 · Fire Alarm System](../records/b5/b5c0e7251813f12334933133f62a9fe90a73ef56fa84e6d535f5b0000dd95f6a.json) · PDF 66
+- [4.6.2.1 · In a fire incident, panic management shall be the prime concern for a successful](../records/eb/eb6587acf674ca4f453b86873e9c918de9e81e59bda0a73b3331c0df66b11485.json) · PDF 66
+- [4.6.2.2 · Each floor shall be separated as zone for the purpose of alarm annunciation.](../records/45/455f1350cd53a4c578fb191c91d1d167f978d4fad29e324ebb542d1ba981eb92.json) · PDF 68
+- [4.6.2.3 · A floor is subdivided by fire or smoke barriers and allows relocation of](../records/40/4001f4bc1da2e2f6679c9d2402c5a247020d92fc41ff73f57e72776ab526fcea.json) · PDF 68
+- [4.6.2.4 · Notification zones shall be consistent with emergency response or evacuation](../records/39/39253370b7e003284352c54a150fab1ee1a589bd0f46ffe40722b0a7a3574069.json) · PDF 68
+- [4.6.2.5 · If required by the authorities having jurisdiction, the alarm system be allowed](../records/fb/fb67c0d52051eb83d53a3e927f1824596fab7233f4064c1f3df79f34f16a1b08.json) · PDF 69
+- [4.6.2.6 · Alarm annunciation at the fire command center shall be by means of audible and](../records/5f/5fca07301e2e66fcd1177bf9b5075e81ae0bfcdee7ae60dec47620408c598765.json) · PDF 69
+- [4.6.2.7 · Activation of fire extinguishment system shall have a supervisory alarm. An](../records/d6/d6b131adf16a560b9c702d4e89f836a24b37120282920a991e01ecaafbc1c34c.json) · PDF 69
+- [4.7 · Related Appendix](../records/88/88ec257dee05875d8a455906894719a640f005016b44de2b5af7a6e7ac1c93ac.json) · PDF 69
+- [5.1 · Scope](../records/88/884fdc7d4d12de40fb3a109b094bda10acab552ba86dbb8a090ede56b9b3ce95.json) · PDF 70
+- [5.1.1 · Performance based fire protection system which includes “Passive” that is](../records/4e/4e4187c2fa21997123662d7403e74c00d33853afe35606939f3b416eb427c0f3.json) · PDF 70
+- [5.1.2 · Design Scenario I](../records/1a/1a2f1c134ce3fe9cc233bc4b04dbdcf07ddc4d3f948d7d8f7410ff932f96cfeb.json) · PDF 71
+- [5.1.3 · Design Scenario II](../records/8e/8e718c0f263827fc798c2c530b3e12cfb0aaa1da4e69ad37007fc6789c94139e.json) · PDF 71
+- [5.1.4 · Design Scenario III](../records/65/65e4fa5ddd319ff9c8b1d36cd8d99af775a8a81948376b2b9d57877717fcc652.json) · PDF 72
+- [5.1.5 · Fire class shall be determined for all movables in each room and all control](../records/c3/c3c508f33e6f9dddbd8b58b753886ac0517738db7fc462379090c20ce4571462.json) · PDF 72
+- [5.1.6 · Fire Protection Plan](../records/a5/a5309dce26a4cc6de11592fb9639dd54a4696151efdc7e53d2352e1abb61e9fa.json) · PDF 73
+- [5.2 · Specific Recommendations](../records/1a/1a997c3ef98a4612ba777e84e75602cacc0c7b272ae579a81e7113d3a03cbfe7.json) · PDF 74
+- [5.2.1 · All building constructed monolithically as per provisions of this Code as an](../records/c1/c12788dc3a95c683a2a686923ce199acf08389bae2096de586ec2bb24589113e.json) · PDF 74
+- [5.2.2 · All surface finishes shall be Class-I within the range of zero to twenty five fl](../records/fd/fdc52d4804e192b461904fa2e929d93862cd7e91c77a7e0f280a64dbf8a64a46.json) · PDF 74
+- [5.2.3 · Any offsite construction, pre-stressed, pre-fabricated or steel structure encase](../records/07/07b243e0ce5086e9d811f9b20ccc1115f899986cf6713b1c5050825a8e955a95.json) · PDF 74
+- [5.2.4 · The following recommendations for fire protection system specified in Sections](../records/98/989970160c0a78845cdcf50880a19361e967c1e788d3107a7e90656248028fe2.json) · PDF 74
+- [5.2.5 · All buildings of any occupancy type and construction type as per provisions of](../records/2a/2ae0d6546c6783b85234196e01380ddbe65c0baf4082947a6c67edc75022c236.json) · PDF 74
+- [5.3 · Occupancy A: Residential](../records/03/03f4b5f57177be817e56f9ee68668f52487c4d7957e57ceef61331135f9e1f2d.json) · PDF 74
+- [5.3.1 · Occupancy A1 and A2: Single Family Dwelling and Two Families Dwelling](../records/52/522976bb4ab45d82dced5d713d83f78ef051133bace6a983d28d56fa5a8a1eb8.json) · PDF 74
+- [5.3.2 · Occupancy A3: Flats and Apartments](../records/3f/3f141871dcc547a4c50a53d11582bbe42b7505bf1dba74d1b0076d83086c20ba.json) · PDF 75
+- [5.3.3 · Occupancy A4: Mess, Boarding House and Hostels](../records/2d/2d202e622338f04e223eadcda71968c76c49b74c4169ec0b526fd5fe45966e43.json) · PDF 75
+- [5.3.4 · Occupancy A5: Hotels and Lodging Houses](../records/5b/5b384892277a990b7e76cbaa9a5af3394f2f2581b92e676b3773409fac1c1227.json) · PDF 75
+- [5.4 · Occupancy B: Educational](../records/ae/aec793bb3f565ab814741b4c38ab03611a7aa51043073c6e2e8bfcd4ed4e89c2.json) · PDF 76
+- [5.4.1 · Low rise buildings with open corridor of 3m width fire detection and fixed](../records/b7/b70e05a337c61f59a792cc79f2ba21379f611cc5a23c5bb0848864e5f9b0c0d0.json) · PDF 76
+- [5.4.2 · High rise building or building having central corridor with classrooms on both](../records/25/25bb4ea55b90ab31d95db6bcb8af3e8b9aa40b3563f72876aff87bdddcaea571.json) · PDF 76
+- [5.4.3 · Where hydrants cannot be used to extinguish fire in those areas appropriate](../records/4d/4dda08b5d1402a58d568998f2f1b8ac67cfdb764892b2d379312b2e000aead54.json) · PDF 76
+- [5.5 · Occupancy C: Institution For Care](../records/5d/5d9ed90bbd2dc1453d5199f2ab87c95ecbe5b788699758417303786e26d9bed1.json) · PDF 76
+- [5.5.1 · Occupancy C1: Institution for Care of Children:](../records/39/395de8c17e32e620b95ce3634e240f800ef7e5ba4f099cb868bf2a03ed77d182.json) · PDF 76
+- [5.5.2 · Occupancy C2: Custodial Institution for the Physically Capable adults:](../records/68/68f292e1b7342dc3938b179bc0f99070543d6fb703cc9d5478b2d68358c91a5f.json) · PDF 76

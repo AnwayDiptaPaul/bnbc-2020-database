@@ -1,0 +1,233 @@
+{
+  "bbox": [
+    197.99952,
+    299.27348,
+    462.05409,
+    309.83348
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 15,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.9.8:at:pdf-0683-line-0015",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.9.8",
+  "official_reference_id": "bnbc:2020:p06:equation:6.9.8",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 683,
+  "raw_line_sha256": "5b6e0e3a7213c532b984fd33209f0cfac77a4da7b87f15469b6cae557ba00d96",
+  "raw_page": "raw/part-06/page-0683.json",
+  "raw_page_sha256": "fc77a5bbdf8126150d214f70600335d5d12838dd2a21335af8325c2e6a02a8df",
+  "raw_text": "-(cid:4) =0.004-(cid:2)(cid:5) (6.9.8)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        126.11857,
+        203.39358,
+        308.84779,
+        213.95358
+      ],
+      "line": 9,
+      "text": "9.9.4 Minimum Bonded Reinforcement"
+    },
+    {
+      "bbox": [
+        125.99879,
+        222.35348,
+        486.10193,
+        232.91358
+      ],
+      "line": 10,
+      "text": "9.9.4.1 A minimum area of bonded reinforcement shall be provided in all"
+    },
+    {
+      "bbox": [
+        125.99858,
+        235.31348,
+        486.09705,
+        245.87348
+      ],
+      "line": 11,
+      "text": "flexural members with unbonded tendons as required by Sections 9.9.4.2 and"
+    },
+    {
+      "bbox": [
+        125.99858,
+        248.27348,
+        158.04086,
+        258.83348
+      ],
+      "line": 12,
+      "text": "9.9.4.3."
+    },
+    {
+      "bbox": [
+        125.99858,
+        267.35348,
+        486.09591,
+        277.91348
+      ],
+      "line": 13,
+      "text": "9.9.4.2 Except as provided in Sec 9.9.4.3, minimum area of bonded"
+    },
+    {
+      "bbox": [
+        125.99858,
+        280.31348,
+        287.91347,
+        290.87348
+      ],
+      "line": 14,
+      "text": "reinforcement shall be computed by"
+    },
+    {
+      "bbox": [
+        197.99952,
+        299.27348,
+        462.05409,
+        309.83348
+      ],
+      "line": 15,
+      "text": "-(cid:4) =0.004-(cid:2)(cid:5) (6.9.8)"
+    },
+    {
+      "bbox": [
+        125.99858,
+        318.35348,
+        486.10955,
+        328.91348
+      ],
+      "line": 16,
+      "text": "Where,A ct is area of that part of cross-section between the flexural tension face"
+    },
+    {
+      "bbox": [
+        125.99967,
+        331.31348,
+        294.24516,
+        341.87348
+      ],
+      "line": 17,
+      "text": "and center of gravity of gross-section."
+    },
+    {
+      "bbox": [
+        143.99941,
+        350.27348,
+        486.15755,
+        360.83348
+      ],
+      "line": 18,
+      "text": "(a) Bonded reinforcement required by Eq. 6.9.8 shall be uniformly"
+    },
+    {
+      "bbox": [
+        161.99915,
+        363.35348,
+        486.07977,
+        373.91348
+      ],
+      "line": 19,
+      "text": "distributed over pre-compressed tensile zone as close as practicable to"
+    },
+    {
+      "bbox": [
+        161.99915,
+        376.31348,
+        260.64538,
+        386.87348
+      ],
+      "line": 20,
+      "text": "extreme tension fibre."
+    },
+    {
+      "bbox": [
+        143.99941,
+        395.27348,
+        485.97534,
+        405.83348
+      ],
+      "line": 21,
+      "text": "(b) Bonded reinforcement shall be required regardless of service load"
+    },
+    {
+      "bbox": [
+        162.00014,
+        408.35348,
+        240.36395,
+        418.91348
+      ],
+      "line": 22,
+      "text": "stress conditions."
+    },
+    {
+      "bbox": [
+        125.99967,
+        427.31348,
+        486.07511,
+        437.87348
+      ],
+      "line": 23,
+      "text": "9.9.4.3 For two-way flat slab systems, minimum area and distribution of"
+    },
+    {
+      "bbox": [
+        125.99967,
+        440.27348,
+        429.6079,
+        450.83348
+      ],
+      "line": 24,
+      "text": "bonded reinforcement shall be as required in (a), (b) and (c) below."
+    },
+    {
+      "bbox": [
+        143.99941,
+        460.07348,
+        486.09774,
+        470.63348
+      ],
+      "line": 25,
+      "text": "(a) Bonded reinforcement shall not be required in positive moment areas"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0683-l0015-65b80edaaebe.png",
+    "pdf_page": 683,
+    "pixel_bbox": [
+      367,
+      825,
+      1506,
+      978
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "7a2350ee51290738f508f55315b8ef06a80dbdf7094e111500c26a38e00e8fc6",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    275.27348,
+    501.84,
+    325.83348
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:9:clause:9.9.4.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

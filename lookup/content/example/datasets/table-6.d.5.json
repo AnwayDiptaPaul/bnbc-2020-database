@@ -1,0 +1,60 @@
+{
+  "label": "Table 6.D.5",
+  "pdf_page": 1162,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/24/p1162.webp",
+  "columns": [
+    "factor",
+    "condition as printed",
+    "value"
+  ],
+  "rows": [
+    [
+      "CB",
+      "65–115 mm",
+      1
+    ],
+    [
+      "CB",
+      "150 mm",
+      1.05
+    ],
+    [
+      "CB",
+      "200 mm",
+      1.15
+    ],
+    [
+      "CS",
+      "standard sampler",
+      1
+    ],
+    [
+      "CS",
+      "without liner",
+      1.2
+    ],
+    [
+      "CR",
+      "3–4 m",
+      0.75
+    ],
+    [
+      "CR",
+      "4–6 m",
+      0.85
+    ],
+    [
+      "CR",
+      "6–10 m",
+      0.95
+    ],
+    [
+      "CR",
+      ">10 m",
+      1
+    ]
+  ],
+  "notes": "Printed CR ranges share 4 m and 6 m endpoints. The transcription preserves those ranges for review before selecting boundary values.",
+  "verification": "Checked all nine factors and the original length bands. The verification covers the printed data."
+}

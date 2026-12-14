@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    137.51972,
+    616.9351,
+    474.26392,
+    625.9351
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p08:figure:8.O.3(b):at:pdf-0481-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "8.O.3(b)",
+  "official_reference_id": "bnbc:2020:p08:figure:8.O.3(b)",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": "b",
+  "part": 8,
+  "pdf_page": 481,
+  "raw_line_sha256": "2a4372dced15ae4cc4bfb054ccc924f6726b29b11d01477a522870aa55109b03",
+  "raw_page": "raw/part-08/page-0481.json",
+  "raw_page_sha256": "d67754ee0afa5362c1652ca10d80aadc1aed5194eef636ae581c1ba4101ce2fc",
+  "raw_text": "Figure 8.O.3(b) Zoning floors (5) by intermediate tanks supplied by independent pumps",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p08/figure-p0481-l0002-c51ddd66aa77.png",
+    "pdf_page": 481,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "c26845298f9e6e14708a9db68ead34c65015912aaf8a218247e5865bb7c806a0",
+    "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p08",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p08:appendix:O:clause:O.10"
+  ],
+  "text_offset": 0
+}

@@ -1,0 +1,36 @@
+- [2.5.1.3 · Storage or laundry rooms in Occupancy A2, A3, A4 or A5 that are used in](../records/b4/b46f3ef80d4a492d5e4c9361c0b81177daa111f1ae701d7c2dee001d9b345fd5.json) · PDF 61
+- [2.5.1.4 · When a basement or a ground floor of a building of Occupancy A3 or A5 is](../records/55/555dcf3f02592b823e22ae79c2837333fb5bb37a6a41bca17b8256ec3d42ae20.json) · PDF 62
+- [2.5.1.5 · When the basement or ground floor of a building of Occupancy A is used](../records/13/138f582578396ae19e0b456bd663a3273ca4c2f8b48c5468b64b10d35dde0dfa.json) · PDF 62
+- [2.5.2 · Location on Property](../records/89/8926fc8b52f0147cbfe254cd03151fa94d932e5353c7f1856174d08accb9ac90.json) · PDF 62
+- [2.5.3 · Access and Exit Facilities and Egress System](../records/ca/cacb2a843fc52be9d079a0a53f3b0f59658c92d10830168c804028db615d3901.json) · PDF 62
+- [2.5.3.1 · Facilities for access and exit and egress or escape shall comply with the](../records/84/84bb74eae5c5a9c9b8659860f18098190b334bb226da714febd8d5e5e73f8600.json) · PDF 62
+- [2.5.3.2 · Every sleeping room in ground, first and second floors shall have at least one](../records/80/8085273a11b77e0a5dba662a374ad6b5e69ac2e85d9736baa7253a0b0804f060.json) · PDF 62
+- [2.5.4 · Lighting and Ventilation](../records/5a/5adfca710e11fda54828f291047fb4df51074bd9fe32b204b72334e86822ed0e.json) · PDF 62
+- [2.5.5 · Sanitation](../records/76/767195f6350867729eb91b7a5a15785c3935632984b474d0f7a13d3824a00cb9.json) · PDF 62
+- [2.5.6 · Minimum Dimension of Habitable and Non-habitable Rooms](../records/55/552fdd3952e27e8983cf7049e7d441c5502fbcca6e7653a0220f158883a172c0.json) · PDF 62
+- [2.5.7 · Fire detection, Alarm, Evacuation and Extinguishment](../records/a0/a037f348e2b70d207a1f728768153ed38a8af6cfb6d2cb76e2c89423eee50b07.json) · PDF 62
+- [2.5.8 · Shaft and Exit Enclosure](../records/78/78d2b22d037ed2c7138424b4ec841852b1e8ab5e3e6c4b0f28d10ba203cd0973.json) · PDF 62
+- [2.6 · Requirements For Occupancy B - Educational Buildings](../records/0c/0c6892e1b681b8d5a220da3ff361e2fbae6b632bff42b7861aa4cce21461df86.json) · PDF 63
+- [2.6.1 · Construction, Height and Allowable Area](../records/3c/3cb3af2bc18d7983d56dc24c0db6c42613cbe375da06417adb28d90c31f2053a.json) · PDF 63
+- [2.6.1.1 · Rooms or groups of rooms sharing a common space where flammable liquids,](../records/27/275e7ea0436716db2f6fe8d41061e651f762eab46431b6d7b6383bbe3806bb3a.json) · PDF 63
+- [2.6.1.2 · Rooms or groups of rooms, sharing a common space or having separate](../records/1a/1aef7048f2a78c4bd84441dbf3958466618f94b96f2a4c6055fe9d4b7452322e.json) · PDF 63
+- [2.6.1.3 · Buildings of Occupancy B situated outside the jurisdiction of any municipality](../records/c1/c1bfc64616c90577f662a829ad589d5b27aaae9004c4b197ac4139d8a90abd0e.json) · PDF 63
+- [2.6.2 · Location on Property](../records/5a/5aa30847b1028356e1175f4b8c39c0e5bbd7c528407182de86483916efbc7948.json) · PDF 63
+- [2.6.3 · Access and Exit Facilities and Egress System](../records/da/dae67bc058fac13552149a735a6dc20b0f27fc416a685c43c496156f7a5a6e9f.json) · PDF 63
+- [2.6.4 · Lighting, Ventilation and Sanitation](../records/92/92aab0c557c75e0ff9521313985a1d83a09c977fd283c967bedef146d537fca6.json) · PDF 63
+- [2.6.5 · Minimum Dimensions of Class Rooms, Common Toilets and Staircases](../records/4a/4acf8c2e4dc726733216ff7ced816f7c29e40eaef617d60cce0a75a7e3ae8554.json) · PDF 63
+- [2.6.6 · Shaft and Exit Enclosure](../records/fc/fce95e12992361bd7612980d25297f20fc62f878392a3c79cde07b93eb02f7d6.json) · PDF 64
+- [2.6.7 · Fire Detection, Alarm, Evacuation and Extinguishment System](../records/f2/f258784ec3935b1b8b2180cae61478ecedcc9b2afe0b680593a9f496fae4c47a.json) · PDF 64
+- [2.7 · Requirements For Occupancy C- Institutional Buildings](../records/a2/a2ae413eb02a296ff4aef629e508f0949c2ddb1dbaa16f584a9f28b43f373996.json) · PDF 64
+- [2.7.1 · Construction, Height and Allowable Area](../records/ea/ea8c46d81c5624731c571ea5735ff3b16c91053863d6b7d148045d01b1154d18.json) · PDF 64
+- [2.7.2 · Location on Property](../records/fb/fb09b7b7cf9e2c072afe31bf87f8b536e9f019c3b0938474321fb6ac0cc99f71.json) · PDF 64
+- [2.7.3 · Access and Exit Facilities and Egress System](../records/03/030accaf565c19013f341f2d5a59b8e5dd2aba547594a11143dc565a5419f887.json) · PDF 64
+- [2.7.4 · Lighting, Ventilation and Sanitation](../records/43/439f0ec3d14c003ed2cb02023b212b307a862e97f30fcd3ebc37ef5cc5b5a711.json) · PDF 64
+- [2.7.5 · Shaft and Enclosure](../records/44/44399402c689f0e2d65c3c7b72a1aa7cd4b959a1c3a9f6ae768b81e63d310231.json) · PDF 64
+- [2.7.6 · Fire Detection, Alarm, Evacuation and Extinguishment System](../records/05/05832dafd76d83e02310c52b43f73f5dba33c82bfafd5a0703cf23b285ae532e.json) · PDF 64
+- [2.8 · Requirements For Occupancy D–Health Care Facilities](../records/cb/cb5f181fc3bc95eca1f1b4bce4105ccdfae5d0bb6d0c2e96d38f0c6cce8add25.json) · PDF 65
+- [2.8.1 · Construction, Height and Allowable Area](../records/99/993e8fa92a768f083c10596ea6d518d5f9c5fa6d6e1efca47e3c230ed33a94bf.json) · PDF 65
+- [2.8.2 · Location on Property](../records/c3/c3db5a718fdd463d555bb8d078bd1dbb1f5c85bc7aff74709c3bd34fff1dad77.json) · PDF 65
+- [2.8.3 · Access and Exit Facilities and Egress System](../records/0b/0b9655d323fb720aa83cea7a792c0686137146c4e7547d69bf3e660b1270ead6.json) · PDF 65
+- [2.8.4 · Lighting, Ventilation and Sanitation](../records/29/290f2e506d1520ce0c32876fdf92b8b7f913c07348f5e3eecfb6b657fe5b1546.json) · PDF 65
+- [2.8.5 · Shaft and Enclosure](../records/63/63308fa109759fea9951c50fd3292c1ddb4cd4c24eb1a81651c52788ae72c29f.json) · PDF 65

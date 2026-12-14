@@ -1,0 +1,42 @@
+# terms-and-abbreviations
+
+- [CAPACITY CURVE](../records/06/06744ae0b4db7a9d6fdee2a774412eaff2a5906736d991ed72f669999ec16070.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:capacity-curve:pdf-0047-line-0030`
+- [CAR BODY WORK](../records/77/779bbc7d33d84defe8e71e892846ccccd02267140cc1d46262ed7eae9dce6c9f.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:car-body-work:pdf-0246-line-0005`
+- [CAR DOOR ELECTRIC CONTACT](../records/08/081b6e0f07ad05d23d0155c4f1e875e30c414938ee1cb68f2204d9a872b6005e.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:car-door-electric-contact:pdf-0246-line-0007`
+- [CAR FRAME](../records/23/23f56c4f5ab4f3a5b5cc448050748279b67282d6120545a76669c8c2d00e138a.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:car-frame:pdf-0246-line-0010`
+- [CAR PLATFORM](../records/68/68fc8c51c27a1f14578ad9dc0696d5c3564644c7518cebaa785003a5fd17d655.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:car-platform:pdf-0246-line-0013`
+- [CAR SPEED](../records/e8/e81548a77e09bc13c902132b574958fe9382e20bbb52701c830469d5aef5258f.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:car-speed:pdf-0246-line-0015`
+- [Carriageway](../records/9d/9d10c80558c869c96a39380172d8d8294d1e7c29316901b1bcdb02b0e05865a0.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:carriageway:pdf-0007-line-0021`
+- [CASING](../records/b8/b830c80e3085f4123e64d352d9c955fb1ab3d33fd4dd229edc533ae4d927c21d.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:casing:pdf-0745-line-0024`
+- [CBF · Concentric Braced Frame](../records/26/2673e2bac87cd9e94acc3082656d1edc6c5d7fe7e96fbc36ee3516efc114262a.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:CBF`
+- [Ceiling Height](../records/5b/5ba1f7013107e4228899d1a116e79df8813a555f89f46158114ba23a520a75ae.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:ceiling-height:pdf-0007-line-0024`
+- [CFC · Chlorofluorocarbon](../records/29/296a180baa5d0cfde050897013a073ec12703229d4c5844ceda3bf10bdae39c3.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:CFC`
+- [CGI · Corrugated Galvanized Iron](../records/40/4028fc166fd3b871a332f87d647f198179086550a1140a3cb7e83ee8fb008809.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:CGI`
+- [CHARPY V-NOTCH IMPACT TEST](../records/b6/b6b0c038f7a0a2806b1dcf436ac380a7881466a6eed9c06a05bd5919e24569fe.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:charpy-v-notch-impact-test:pdf-0745-line-0030`
+- [CHORD MEMBER](../records/f2/f2f9ded22423bbe8474fff149fcfc9eafa1af09ec0d94c4a37ac8a1260164ef3.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:chord-member:pdf-0745-line-0032`
+- [CLADDING](../records/49/492ae65a62522e0088f2330354e8fcae8fc33f1bb9025719353fb11bcc4a46cb.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:cladding:pdf-0745-line-0034`
+- [COLD-FORMED STEEL STRUCTURAL MEMBER](../records/a9/a98237b1261788c5da80ebda8a2602323f5cd5f3b6aa891524898bdc14975af5.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:cold-formed-steel-structural-member:pdf-0745-line-0035`
+- [COLUMN](../records/ac/acafc57b8b028722efc338b79a947984032553315ed9698cd919199548db2900.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:column:pdf-0745-line-0042`
+- [COLUMN BASE](../records/4e/4e55c4bda01f698553e20c91335f20229a046393d22942bd8e5c4267c110d1b7.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:column-base:pdf-0746-line-0002`
+- [COMB PLATE](../records/ab/aba97b0109090daaa6418f71bc10db8861f21840dc5afd43ee2f00af7d9b43cc.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:comb-plate:pdf-0246-line-0016`
+- [COMBINED SYSTEM](../records/a4/a4c28dfdc8b26ed28705ab1e02edc619d5adc6be3589549c24d33cb989d835bd.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:combined-system:pdf-0746-line-0006`
+- [COMMITTEE](../records/ab/abead541e1332b844441ed3b8c8b8f012bc68c827088a68c97263248f696cc2e.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:committee`
+- [COMPACT SECTION](../records/06/066d5785604e5169ec859593c0169f2b3ac4bcce20ce7a36d17f043216d63198.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:compact-section:pdf-0746-line-0008`
+- [COMPARTMENTATION](../records/0b/0b5eae1cda5b9680c9d44fc465b823b8703aa712b4d55121a665c3f9d3127851.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:compartmentation:pdf-0746-line-0012`
+- [COMPLETE-JOINT-PENETRATION GROOVE WELD (CJP)](../records/64/64553d42c6457a19d8949d94c7250ccf3b46d2dcb92335da7230f5fa9bc1b56f.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:complete-joint-penetration-groove-weld-cjp:pdf-0746-line-0014`
+- [COMPONENTS AND CLADDING](../records/79/7965690ab212691e764e998e54d265f3f135bbb5a563740438e9ac88e7720a15.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:components-and-cladding:pdf-0047-line-0033`
+- [COMPOSITE](../records/65/6530cb89c420864b12787f6bd6b06195162e8c8beec3e9b8044c03ab11e2c0a3.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:composite:pdf-0746-line-0017`
+- [CONCRETE CRUSHING](../records/7d/7dcdf61509a0091221da870c366f7f6404601226ef6e07bc16f647e727a5b546.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:concrete-crushing:pdf-0746-line-0020`
+- [CONCRETE HAUNCH](../records/84/8428c937d6b1bf26462a64ef5075ad888907eee4565e5a106a12070278afa4d2.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:concrete-haunch:pdf-0746-line-0022`
+- [CONCRETE-ENCASED BEAM](../records/a7/a7197fba2fae3adcacea00da5b70327d7e5ccddef4f1359ef49b57a44711e02d.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:concrete-encased-beam:pdf-0746-line-0025`
+- [CONNECTION](../records/f1/f1a53a3a79abe7d562592a77e40f8d75fd67a167587e7b4deed041ce55ca6c37.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:connection:pdf-0746-line-0027`
+- [CONSTRUCT](../records/98/985e4ccf73356c38f94a3582e8629f19284d41b33f4eb0503a57f62e75f5b213.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:construct`
+- [CONTINUITY PLATES](../records/2c/2ce2c00e27f1ca568eccea09648db80d5a2fd8204cdc60c253d417ec01a314e8.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:continuity-plates:pdf-0746-line-0032`
+- [CONTRACTOR](../records/6b/6b754e2c6424ff560ca550ddda9b2898b7c24f9532dc59f1d860fc697d0882be.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:contractor:pdf-0746-line-0034`
+- [Control Area](../records/ad/ad2c3d3b094fa5e0f282b22df9bb443ce3f3c04dc53bc6d2a806dc78755940e5.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:control-area:pdf-0007-line-0032`
+- [CONTROL POINT](../records/eb/eb3416579e301ba40426b623cfaeb727490c8794e66271ac7e99b6845f7bbc3f.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:control-point:pdf-0047-line-0035`
+- [CONTROL SYSTEM](../records/02/02a1a3a1156125f842373ebd236849ab585b661b411322e196829aa7fc998f6f.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:control-system:pdf-0246-line-0019`
+- [CONTROL, ALTERNATING CURRENT VARIABLE VOLTAGE (ACW)](../records/78/781f39b6a8a5a8094b2030d99bdc01f684ad908bf6f5d79c2986599e0c7f7ef3.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:control-alternating-current-variable-voltage-acw:pdf-0247-line-0005`
+- [CONTROL, ALTERNATING CURRENT VARIABLE VOLTAGE VARIABLE FREQUENCY (ACVVVF)](../records/f0/f0cc242bda29b45ee13acdbbe8fdd1e4fa5c8283e7dbe30896269c649f84d585.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:control-alternating-current-variable-voltage-variable-frequency-acvvvf:pdf-0247-line-0009`
+- [CONTROL, ELECTRONIC DEVICES](../records/45/4542a3d8689339ca5a7dfd3dbe63f4e7148ea385cae7973e969a1fa3061fbd68.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:control-electronic-devices:pdf-0247-line-0002`
+- [CONTROL, RHEOSTATIC](../records/53/533c80516e708c1efa33390fb541bb9c7c96df7981e6a364e007b9fa4d79526b.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:control-rheostatic:pdf-0246-line-0029`

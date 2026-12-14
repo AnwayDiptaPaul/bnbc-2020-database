@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 747 · 6 mm thick Fiber cement board](../records/9f/9fcbac6bb429b2e57fd00e4e44e5c5bb285779bf2722fd5ff5930c89463f7ed4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:41`
+- [PWD item 748 · 38x12.5x0.5 mm U bar/ Furring channel](../records/23/2393718bc8fed6a6e60756f1146d686c1b102cad5441f3cd70db5b2fff2d6736.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:42`
+- [PWD item 749 · 19 mm x 19 mm x 0.5 mm G.I. angle](../records/a4/a4c917b8a486ffe76d8f9ea5022412279d6f08a43046a750eb027289c9d83e1e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:43`
+- [PWD item 75 · Hire charge of water bowser for auger boring](../records/54/542660318f0fa00a0b3620ef28ac2f311a8f965b85992f0e3c459649d77e3720.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:20`
+- [PWD item 750 · 12 mm thick solid PVC board](../records/18/182b5395a36c69239b737847196f8485273d0393b4be843ede5df2dcc6d25d99.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:3`
+- [PWD item 751 · Wall paper](../records/c6/c6355d547d2ba74aa1926c19df077293adbe417dd0e80856b171d7a494367e6f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:4`
+- [PWD item 752 · Head rail, Aluminium](../records/37/3781d23515f6f2ad953626d86c6f6e78fe69dee2ee7cec38e9f8d5e3be76050a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:7`
+- [PWD item 753 · Rod tilt / Hexagon Aluminium Rod](../records/5c/5c7edb0881e25255b72d0ab421c548acf0a20ea0579aa3e952db879418b63eca.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:8`
+- [PWD item 754 · End cap set / End closure set](../records/cb/cb7b984e55d15a032a68ab37bc62ed79bf64cb9f4d8f5a21843a22714790b515.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:9`
+- [PWD item 755 · Weight plate / Weight bar](../records/c5/c5b39cd0e153951060128d68d1e26646ea244be7e95719a4bc376110c9b06db8.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:10`
+- [PWD item 756 · Link Chain / Weight Chain](../records/3b/3baa8f149a49f7bbf74d365efee5237a3cca116ed961d3f33a14f9f450f72376.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:11`
+- [PWD item 757 · Ball Chain / Plastic Chain](../records/9c/9c5f1e3112e419b2096ebc4bd595409068a96358533c518f948c3fa8283c9513.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:12`
+- [PWD item 758 · Plastic Washer / Fabric upper clip](../records/a0/a098069b122761190b2f426085c6ee50fcd80bdd44e8b3e98639e0bfb7c921e7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:13`
+- [PWD item 759 · Spacer (Link) / Plastic Runner Spring](../records/3d/3d9976920a8e9fee66d7a67a23ed7ab7a70b17370a2626b803b9de517ca1893c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:14`
+- [PWD item 76 · Hire charge of hydraulic static pile driver complete rig set](../records/32/32e61b591fe0e988c799a1376c93ad536395e0da9d5a0614814a65954c2f5252.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:21`
+- [PWD item 760 · Handling Cord /Nylon Cord](../records/6c/6c571099d0acc03862ac46703572ee0fd6a4f94244207654ebbdae807b2c3411.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:15`
+- [PWD item 761 · Thread bar](../records/d3/d3849e1643c74f9db41ec4b6405f342c1f1636e32a4b63176bf55ad017d3b6e3.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:16`
+- [PWD item 762 · Angle Clip](../records/54/54379c46a462b1dcd153e5ee7d1cfe2058ab75ed626c9da6322d4ddd98c5cb00.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:17`
+- [PWD item 763 · Plastic Runner](../records/8a/8a59f8df980d3b89c51d90bafa4bb896e14255a94e5fc30c972f7dfbcea33a4b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:18`
+- [PWD item 764 · Glass fiber Fabrics (special quality, foreign made)](../records/40/409c9eaf2637b2ebb51ecaf8752ddd829ffe83abd5875aa909839ff885193f68.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:19`
+- [PWD item 765 · Angle](../records/0e/0ef5f14ed3b7f70f3adf542fa7892e73af332df8f2d041e5e6f553912954e06b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:20`
+- [PWD item 766 · Fitting-fixing charge](../records/cb/cbaf8f2280cad85999632e17e9c90b41f838a14075c3b7395f980d8dd0982ca7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:21`
+- [PWD item 767 · Head rail](../records/15/1584f576b964391c7c27ebc9080e1e0bf661c68e3b7e5e01eba4afdf34d29226.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:24`
+- [PWD item 768 · Bottom rail](../records/96/964cad7cafaaee238423843522641277efe6d0664abf61dca26691b016be28d7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:25`
+- [PWD item 769 · Aluminium Strips (special quality, foreign made)](../records/35/35588f25139dbf8cd6ba1fb01125e4f6baddc6fedc690fb5f87f72d96dcd05b8.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:26`
+- [PWD item 77 · Generator, fuel, lubricant for hydraulic static pile driver](../records/fb/fb5186e816bd6beea9fe74aff9d013bc4df1c0cc1e7702b3ec258976636b0af0.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:22`
+- [PWD item 770 · synthetic net](../records/a6/a6597f5bd76674610ced07dcb6a3020a38e5ae906c5e30ab11f7e8addadfc6db.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:27`
+- [PWD item 771 · 50 mm thick polyester/fibreglass insulation](../records/24/24159656f798dae56bafa41fe9f9a4e9157f77c4f3a5cb76e73e380b532cfecd.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:28`
+- [PWD item 772 · Air tight fabrics in/c heat stitching](../records/2a/2a0a5b054683a27c085321e8d339ef3fffd0a7015086ad826171dd2a3735602b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:29`
+- [PWD item 773 · polyester fabrics](../records/a7/a7f8fac33a0a95b124a99314e382a763e02cb55d6181f391ce95b93fdf142986.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:30`
+- [PWD item 774 · vinyl or PVC coated strip](../records/14/143f64858ba19e9e1e04bd399ade052bd3bd25b1cdd85aeb148a8c6bb3a7f40f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:31`
+- [PWD item 775 · Rod till / hexagon aluminium Rod](../records/2e/2efe44e9d86eb1f2042feeccd3c1eafe1a3aeef568fbbbec1aa3b5207e61a899.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:32`
+- [PWD item 776 · Gear box /tilter](../records/07/079a9d7c9afef73aa50432bc667fb263e6712e231e73a0baf3547930c90fbf53.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:33`
+- [PWD item 777 · Support and cord drum](../records/fd/fd5c4a2acacbff5ab80fe97fcdc63d280575a31984d957ee74c0f035a362693f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:34`
+- [PWD item 778 · Cord lock](../records/e5/e53b97159bdbee925701a1b656abd27c20a5bd26eba33b417780d7f76c2de526.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:35`
+- [PWD item 779 · Stop ring](../records/18/1887850ae3906ea23ae31cf8385567c99cbc718206a5c52d9abe39adc9bbdfc8.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:36`
+- [PWD item 78 · Hire charge of 3HP mud pump](../records/4d/4d7725a50009fd84543ce750c18e32bc9130a4e3585f922588723f803a55ce27.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:23`
+- [PWD item 780 · Tassel](../records/e6/e6a3330c28a4ea0dd326b647addfd70bdc3749cb410efc9c072d8bb745a47f33.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:37`
+- [PWD item 781 · Ladder cord](../records/1c/1c52ca07b1d42c05571520ec05b88aa3ca0c19711d0d9d52fa45d0df487c6317.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:38`
+- [PWD item 782 · Stick / tilt wand](../records/79/797c4db99e6dd57bd94a0814f8b1d79f9720b26aac4f2fab0735681b4da98529.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0038:table:1:row:39`

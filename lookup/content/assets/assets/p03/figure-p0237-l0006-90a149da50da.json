@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    179.52002,
+    633.4617,
+    432.30242,
+    643.4217
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 6,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.F.8:at:pdf-0237-line-0006-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.F.8",
+  "official_reference_id": "bnbc:2020:p03:figure:3.F.8",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 237,
+  "raw_line_sha256": "7379c75b737f26ac2ef09b3c8c1bea2fb00b49c54e2fa6db5517386945fe5ee4",
+  "raw_page": "raw/part-03/page-0237.json",
+  "raw_page_sha256": "5947c38b2b1375906b2f910b35f79eac71eaf828e6202829a09768e43af6096e",
+  "raw_text": "Figure 3.F.8 Parking stall size variation due to obstructions",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0237-l0006-90a149da50da.png",
+    "pdf_page": 237,
+    "pixel_bbox": [
+      402,
+      1091,
+      1430,
+      1931
+    ],
+    "pixels": [
+      1028,
+      840
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "c56d2fc73ff9289076a4c58a1c55429f51c311dd2648b9052dbf065ac4b7b5bb",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    134.04,
+    363.84,
+    476.4,
+    643.4217
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:F:clause:F.7.2"
+  ],
+  "text_offset": 0
+}

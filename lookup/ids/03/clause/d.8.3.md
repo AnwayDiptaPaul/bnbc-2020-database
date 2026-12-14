@@ -1,0 +1,1 @@
+- [Unobstructed Spaces for Operating Doors](../../../records/5d/5d61b4271cb9110edde950586f054db6047ba3f1de17f969dbd48ee3594385e5.json) · PDF 197

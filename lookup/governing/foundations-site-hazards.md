@@ -1,0 +1,13 @@
+# Seismic and flood hazards
+
+- DAP floodplain development diagrams for building and site works · [Evidence](../records/1b/1be7b9996ec4c3e2a379a2e6653067d7983650b6c3627346ad4670c1b60b06aa.json)
+- DAP Main Flood Flow restriction on raising the ground level · [Evidence](../records/10/10f23d436e7dc6879bedefcd05f5c9dd5e2d1d64cda6db5add4acf1a747fafcd.json)
+- DAP General Flood Flow excavation area and boundary width · [Evidence](../records/c9/c9c5b4b389b368c55d5c54a0a2fc7354db6bc7e0b5327c7ea3166c7af788847c.json)
+- DAP General Flood Flow approval, Dig and Mound and Table 3.35 · [Evidence](../records/c3/c3a7f0ed0657e3b5e94705f2a1b08682c38547172ca595fcf15bb7ce350237a4.json) · Identify applicant type, holding area and whether the project is designated large or special.
+- DAP General Flood Plane retention and Appendix 6.1 · [Evidence](../records/42/42acf7a557a2bfc53f806429cb1f71f3c0ddeec31fae78200fb4983c2e6bccc8.json) · Identify the constituent subzone, applicant type and holding area, and whether the project is designated large or special.
+- DAP Flood Free Area retention and Appendix 6.1 · [Evidence](../records/7e/7e86b48c15454df7a23aeb26a82e23b3df7ddbc42d43ab433bf0d28d4a133dcf.json) · Identify the constituent subzone, applicant type and holding area, and whether the project is designated large or special.
+- DAP flood land-cover categories and area distribution · [Evidence](../records/c5/c5508e6393c99ca485de111d85bd4eed6f49522082a9fc6671eec269fbf4d538.json)
+- DAP active fault buffer and seismic design condition · [Evidence](../records/fc/fc2d346d4e3cfc06cdbe6260c71bd5bf8768d7df269362e78299541d4cb55b20.json)
+- Seismic site classification by measured soil properties · [Evidence](../records/ce/cec569df3fc3ac21b5a07a5ab969caaef259b179a09ce94c444b7a3ac0a0403c.json)
+- DAP flood-zone land development when the mapped class is unspecified · [Main Flood Flow](../records/10/10f23d436e7dc6879bedefcd05f5c9dd5e2d1d64cda6db5add4acf1a747fafcd.json) · [General Flood Flow](../records/c3/c3a7f0ed0657e3b5e94705f2a1b08682c38547172ca595fcf15bb7ce350237a4.json) · [General Flood Plane](../records/42/42acf7a557a2bfc53f806429cb1f71f3c0ddeec31fae78200fb4983c2e6bccc8.json) · [Flood Free Area](../records/7e/7e86b48c15454df7a23aeb26a82e23b3df7ddbc42d43ab433bf0d28d4a133dcf.json) · Identify the site's mapped flood class, applicant type and holding area, and whether the project is designated large or special.
+- DAP foundation suitability by mapped classification · [Evidence](../records/f2/f21c2357aed3743e80bbb334bb3ae6ee3604bdea8d2e4ee0aa6a4affcb2299d8.json) · Identify the mapped suitability class and building height. Check the site's fault buffer and soil conditions.

@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    131.39962,
+    312.2214,
+    482.63485,
+    322.1814
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.K.3(a):at:pdf-1270-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.K.3(a)",
+  "official_reference_id": "bnbc:2020:p06:figure:6.K.3(a)",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": "a",
+  "part": 6,
+  "pdf_page": 1270,
+  "raw_line_sha256": "579b8f536f9ad49a3413e817288a13afee655cea8629e1919f01992d996b9374",
+  "raw_page": "raw/part-06/page-1270.json",
+  "raw_page_sha256": "af5efeb7fa2c02083e19c452625f9a55a4f378a7326db45d13562e261061004e",
+  "raw_text": "Figure 6.K.3(a) Breakout cone for tension Figure 6.K.3(b) Breakout cone for",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1270-l0002-01ee92f2cb42.png",
+    "pdf_page": 1270,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "e5e07472a7d16be9bc044858ad514ef7c95fd7a3e174fbc0b15c4fcd6cd6bd94",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:K:clause:K.4.2.2"
+  ],
+  "text_offset": 0
+}

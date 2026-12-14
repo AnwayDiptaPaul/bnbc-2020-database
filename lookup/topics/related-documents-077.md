@@ -1,0 +1,42 @@
+# related-documents
+
+- [4.4 নগর জীবনরেখা](../records/2d/2dbec87bbcaf764553cf5ddabec40cc82c9e9061ad66e62b249e6b136cd7ba7c.json) · `dap:2022-2035:v1:pdf:0213:region:000`
+- [4.4.1 নগর জীবনরেখার সু বিধা](../records/d4/d4936eda3aa53e8d23a3284352cffb048298d1e9006640e1d6d68c355cb06efc.json) · `dap:2022-2035:v1:pdf:0214`
+- [4.4.1 নগর জীবনরেখার সু বিধা](../records/d1/d164f6fdd7b93fe6e88e76b4328858c4a63d31ac917bf4d5abe12dedab89cff5.json) · `dap:2022-2035:v1:pdf:0214:region:000`
+- [4.4.2 নগর জীবনরেখায় রূপান্তরের সম্ভাব্য স্থানসমূ হ](../records/fc/fc6df63aa51d052f6f20b4620589e5973074caf0ddf03c66883452d0a9b05bf0.json) · `dap:2022-2035:v1:pdf:0214:region:010`
+- [4.4.3 নগর জীবনরেখার উপাদানসমূ হ](../records/29/295aac40a35dbebd7a9b7a4d4a3b00b1ee9107b44f07b6ab0e626b17e581d6d3.json) · `dap:2022-2035:v1:pdf:0216`
+- [4.4.3 নগর জীবনরেখার উপাদানসমূ হ](../records/d7/d783b5d801ae10cdd7b6e567743fcf1b6c1775ebc7c38de43d38e70fd04a1dfa.json) · `dap:2022-2035:v1:pdf:0216:region:000`
+- [4.4.3.1 সড়কপথ](../records/1e/1e2368d38cab568c84230ff408c15bb3bb399fe3dc6aeb0d84bb579ff7271e97.json) · `dap:2022-2035:v1:pdf:0218`
+- [4.4.3.1 সড়কপথ](../records/78/78180dd6e79ec6a6d978db1507cb4663c338aa6fa59c36285ffc19987c6685f5.json) · `dap:2022-2035:v1:pdf:0218:region:000`
+- [4.4.3.2 ন�ৌপথ](../records/22/224176e49667ebb8f5b556e0c3495450ad18ed0521a03103de358f9e415a0a71.json) · `dap:2022-2035:v1:pdf:0221:region:020`
+- [4.4.3.3 রেলপথ](../records/a8/a8a68ba8c0b4c9ed8ee0542cfe5491e3c4a0c4552e12fc81d391071039611386.json) · `dap:2022-2035:v1:pdf:0223:region:005`
+- [4.5 পরিবেশ সংক্রান্ত নির্দেশনা](../records/d2/d2599f8fcff2baba95675cd07b9742ac658dfc787f8f9d5b03d51689fe90bd53.json) · `dap:2022-2035:v1:pdf:0223:region:007`
+- [4.5.1 বায়� দূ ষণ](../records/d7/d70f61684ffbe93bc5829048ef0f3b483abbd13af38e749172f7a46e682a0475.json) · `dap:2022-2035:v1:pdf:0223:region:011`
+- [4.5.1.1 প্রধান দূ ষণকারী পদার্থ এবং এদের উৎস](../records/5e/5ef6e2d0fe7c83507cbbbd68289660bdebeb8b0bb4dcd96c1070cc6ab3bb6af6.json) · `dap:2022-2035:v1:pdf:0225`
+- [4.5.1.1 প্রধান দূ ষণকারী পদার্থ এবং এদের উৎস](../records/68/68014ec1926adf54b5a8921e94a5586ccbd020b5b7aa620b875b23fdd5d78259.json) · `dap:2022-2035:v1:pdf:0225:region:000`
+- [4.5.1.2 রাজউক এলাকায় অবস্থিত দূ ষণকারী শিল্পকারখানার উৎস](../records/41/41badf32bd6ee42d8a7584844205c216bd368f97fae220436dc3c9d577ccb6b5.json) · `dap:2022-2035:v1:pdf:0225:region:025`
+- [4.5.1.3 বায়� র গুণগত মানের সূ চক](../records/14/14ce1b2164b8b8a41b7ebfa0becb390e26e7c8842da19386a548d3a335f73992.json) · `dap:2022-2035:v1:pdf:0226`
+- [4.5.1.3 বায়� র গুণগত মানের সূ চক](../records/ef/ef6fc13647e883754cbb87b1de051121ff8a0948dbb9ec188f323ca0fb1ab1a3.json) · `dap:2022-2035:v1:pdf:0226:region:000`
+- [4.5.1.4 বায়� দূ ষণ হ্রাসের নির্দেশিকা](../records/55/5592123d31e3bbc2a7bced417bd3ba4357b380f4213b26f77a88b963dd591a49.json) · `dap:2022-2035:v1:pdf:0226:region:006`
+- [4.5.2 পানিদূ ষণ](../records/c8/c8c48c198ed97f26a4ce64ab305e707052531329281728f39ea53958e69b2fd4.json) · `dap:2022-2035:v1:pdf:0226:region:010`
+- [4.5.2.1 পানির গুণগত মানের নির্দেশিকা](../records/ed/ed96df538443b4b2ad40af42d4e9acf7602b1abd19b88258c7bc0dd50e85f611.json) · `dap:2022-2035:v1:pdf:0227:region:008`
+- [4.5.2.2 পৃ ষ্ঠের পানিদূ ষণের বর্তমান অবস্থা](../records/80/80f24ddb8605538e3b355bb0a4b7a905ff5ecef31e3550671321782259bb6c98.json) · `dap:2022-2035:v1:pdf:0227:region:015`
+- [4.5.2.3 পানিদূ ষণ হ্রাসের জন্য পদক্ষেপ /নির্দেশিকা](../records/31/31ba19f1d1c7b8417597f2d3f3645e222ee6998ed7f4c66339380e2bb81385cb.json) · `dap:2022-2035:v1:pdf:0227:region:011`
+- [4.5.3 হিট আইল্যান্ড (Heat Island)](../records/12/12a6d689b1d14253a11c67ca8123a4d7633af91c84e9d67cd7d6aec117387c39.json) · `dap:2022-2035:v1:pdf:0229:region:007`
+- [4.5.3.1 নগর পরিবেশের ওপর গাছের প্রভাব](../records/62/623ee679089f73558e561e17f58485b4a0183dc02ac6151a85601ea48dd2280c.json) · `dap:2022-2035:v1:pdf:0229:region:008`
+- [4.5.3.2 ঢাকা শহরের ওপর আরবান হিট আইল্যান্ড এর প্রভাব](../records/f5/f5e088695c3fb346cbf1c33003b6acc57fabeb81d860792b667070492fbebb3c.json) · `dap:2022-2035:v1:pdf:0230`
+- [4.5.3.2 ঢাকা শহরের ওপর আরবান হিট আইল্যান্ড এর প্রভাব](../records/42/42ff8c5d8c0fd41dc7dff8425313064bfe025a70630a50840d3a6922bee07733.json) · `dap:2022-2035:v1:pdf:0230:region:004`
+- [4.5.3.3 গাছপালা লাগান�োর সু বিধা](../records/d8/d8a720db690abc14463cae93547a085e01309a5d0633a0a67f17327bdc9c5845.json) · `dap:2022-2035:v1:pdf:0231`
+- [4.5.3.3 গাছপালা লাগান�োর সু বিধা](../records/bf/bfdc7835e27df454c78d8a5b95978460eeedb11b66733d2411c5bb81ecf10c10.json) · `dap:2022-2035:v1:pdf:0231:region:002`
+- [4.5.3.4 সু পারিশ](../records/71/715e66ada9090369b05db5186e752b60aad785a9f428284eb161a1e365d696e3.json) · `dap:2022-2035:v1:pdf:0231:region:010`
+- [4.5.4 শব্দদূ ষণ](../records/14/1428c18bfc62d1d267b7febf6d7d1ae764224bce998f5455c02839bfc0dc3a7c.json) · `dap:2022-2035:v1:pdf:0232`
+- [4.5.4 শব্দদূ ষণ](../records/f0/f01505d6f271d0c6cc2a451cdcb8570b1eaafc741a4fb80f25b57c53228f4946.json) · `dap:2022-2035:v1:pdf:0232:region:003`
+- [4.5.4.1 নির্দেশনা](../records/b2/b233f17617b99e4fbb3bb8b37b936a99451e18b003effae09b97e995f20f6446.json) · `dap:2022-2035:v1:pdf:0232:region:008`
+- [4.6 বর্জ্য ব্যবস্থাপনা](../records/a2/a28c398238e2d0d1f061332cb020563371b5a5827e7f7bef1ef2fffed5ac6417.json) · `dap:2022-2035:v1:pdf:0233`
+- [4.6 বর্জ্য ব্যবস্থাপনা](../records/ba/ba6310b335cd07d0b96cddd774ae3f6e002b2c57cee3d53be2c00dc861e6891b.json) · `dap:2022-2035:v1:pdf:0233:region:000`
+- [4.6.1 লক্ষ্য ও উদ্দেশ্য](../records/3d/3d4c621e4dfb397760e6261fbd3c47a9693353e9a8b8d95f00f254918b109864.json) · `dap:2022-2035:v1:pdf:0233:region:001`
+- [4.6.2 বর্জ্যের শ্রেণিবিভাগ](../records/ee/eeb1606ac78cf09afc2a4e2aefda1842ae89cb2ee32264eae2ee74d1ced7f95e.json) · `dap:2022-2035:v1:pdf:0236`
+- [4.6.2 বর্জ্যের শ্রেণিবিভাগ](../records/b2/b2e6a0d6e52830fd782c04d5eb9bc3873936d0a400fe4cada8809b5d143381fa.json) · `dap:2022-2035:v1:pdf:0236:region:000`
+- [4.6.2.1 বর্জ্য ব্যবস্থাপনায় নীতিমালা প্রণয়নের জন্য নির্বাচিত বর্জ্যের তালিকা](../records/a8/a88e24d70f54e3547d755fdbc103a3dfee211191ff2c27e8178cb8a60e42ebbb.json) · `dap:2022-2035:v1:pdf:0236:region:003`
+- [4.6.3 কঠিন বর্জ্য ব্যবস্থাপনা](../records/59/59b0cad99c1f74ecbf0bac45d4742423cfa33f270e113e6a1144ac1d35869ae7.json) · `dap:2022-2035:v1:pdf:0236:region:010`
+- [4.6.3.1 নির্দেশনা](../records/ce/ce2687054dd679e54dd42e942d9e3a8bfc8d1b30c608e2f25392397021138289.json) · `dap:2022-2035:v1:pdf:0237`

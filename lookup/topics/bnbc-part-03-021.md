@@ -1,0 +1,42 @@
+# bnbc-part-03
+
+- [The drains shall be designed with adequate slope and section to carry the](../records/09/0905464e0f4c605425739d8ae7f822e2d39772e463bd853c3c4005a9c8f458d5.json) · `bnbc:2020:p03:chapter:2:clause:2.14.3.5`
+- [The floor area of a projection room shall not be less than 8 m² for a single](../records/b5/b570b583cdf50d11975dd324d45b8e62bf8cbad5377227838a52deb6c438926e.json) · `bnbc:2020:p03:chapter:2:clause:2.13.7.2`
+- [The floor area of the mezzanines shall be included in the area of the respective](../records/da/da00c3fa45dfd35ef0f4cddefec81dde3936945a9a97bc656e2b89c7a66182ac.json) · `bnbc:2020:p03:chapter:2:clause:2.4.2.2`
+- [The floor of the kitchen shall be slip-resistant and water tight.](../records/bc/bcce6bd4cddfaeed73a4181eba785b45bfb848e144ff545b2c4e1bd22ae25072.json) · `bnbc:2020:p03:chapter:1:clause:1.14.3.4`
+- [The following occupancies shall not be required to designate as a separated](../records/b3/b3802bc8f6e3cc16a0afa57c87f8d9b4036722e0e608103fe334112304ddb7d5.json) · `bnbc:2020:p03:chapter:2:clause:2.3.1`
+- [The following shall not be included in Occupancy J but shall be classified in](../records/b2/b2852a2e229430779d29fbbbd79a41af39d1476591e97632783647c649843b6c.json) · `bnbc:2020:p03:chapter:2:clause:2.14.2.1`
+- [The formation level of a plot shall not be lower than the adjacent road levels,](../records/50/5049910feb78919164715e51e286123c479f7af8165c4a283163e33661aa65ef.json) · `bnbc:2020:p03:chapter:1:clause:1.5.3.2`
+- [The guidelines and requirements regarding design and construction of buildings](../records/92/9222ad22f8b59b91c966113577a9cd92d55f464dc7893eeb87a5cd4ecf41a8f1.json) · `bnbc:2020:p03:appendix:B:clause:B.1.5`
+- [The height of any bathroom, toilet or water closet shall not be less than 2.15 m](../records/c2/c2fed94c6c20327c48b797947b13f4fbf265b1c4d263a94cd05611cdba42cbf1.json) · `bnbc:2020:p03:chapter:1:clause:1.14.4.1`
+- [The Height of Letters](../records/c9/c931f2c7a2cba984c05fb674cc438c0a0c3aa34a8431e063ca1522d52e83db0d.json) · `bnbc:2020:p03:appendix:D:clause:D.27.3`
+- [The height of the projection room shall have a minimum clear space of 2.5 m.](../records/fd/fd332830ecb88d844360cded3b666eb0bb95c544399175f69e303adb1cec18ef.json) · `bnbc:2020:p03:chapter:2:clause:2.13.7.3`
+- [The lighting and ventilation of the space both over and under the mezzanine](../records/31/31b717626b69f9fd01d0fc309d7376f42eec84d7e7181dc2df029318f172e362.json) · `bnbc:2020:p03:chapter:1:clause:1.14.6.3`
+- [The loft shall not interfere with the lighting and ventilation of any room.](../records/34/34ed8c88dcad6d18546cc786f1de20ddb7de52e2a163d5fb46d302471b67b3c7.json) · `bnbc:2020:p03:chapter:1:clause:1.14.7.4`
+- [The maximum allowable density of a residential development shall be guided by](../records/3d/3dc300a9411042d981ca43486a89de343643f7447c5b0231cdd510d2166ae085.json) · `bnbc:2020:p03:appendix:A:clause:A.3.3`
+- [The maximum flight height between landings shall not be more than 3660](../records/f8/f80a195ace372ca86f4d3f6224cab515dcbec7adbfe7ba23285c792d1cfb102c.json) · `bnbc:2020:p03:chapter:1:clause:1.14.5.3`
+- [The maximum height of any building of Type I-A and Type I-B construction](../records/a9/a90e182e5796ea1d85f81dff29430bf83c29d3a79cdd53019d6905c7b132c22e.json) · `bnbc:2020:p03:chapter:1:clause:1.9.2.1`
+- [The mechanical ventilation of all hazardous uses shall be segregated or](../records/d3/d31320f5da1829fbe09e3b5842c429331f452634019b3941de0e8eb79ba96c6f.json) · `bnbc:2020:p03:chapter:2:clause:2.14.6.3`
+- [The minimum ceiling height requirements for various rooms specified under](../records/dc/dc1d35330d1020c178ab51f6e9b9ddd0a6940b7baa62db47e39ef77569e243a9.json) · `bnbc:2020:p03:chapter:1:clause:1.14.7.2`
+- [The minimum clear head room between flights of a staircase shall be 2.15 m.](../records/b3/b32d654659d955c173391c9919cba830d4eecf68b6fd5438fc454f534fc65d5e.json) · `bnbc:2020:p03:chapter:1:clause:1.14.5.4`
+- [The minimum clear height of any passage below a landing providing access to](../records/c4/c49ea39c6cd74da11451adf3d51d277fc23ef126b1d94796355ff8c0d39443e4.json) · `bnbc:2020:p03:chapter:1:clause:1.14.5.5`
+- [The minimum clear height of bathrooms and water closets shall be 2.15 m.](../records/dc/dcbcab29a2c2a0d74c86e1315f358abdaad14d485c0bd2244c5dead41da962b5.json) · `bnbc:2020:p03:appendix:B:clause:B.4.6.4`
+- [The minimum clear height of kitchen measured from the finished surface of](../records/70/704946cc7a3e07778e014eefc50ec5dd34bb33b96cd7500e999fff024be00e43.json) · `bnbc:2020:p03:chapter:1:clause:1.14.3.1`
+- [The minimum floor area of kitchen without provision for dining shall be 4 m²](../records/08/08eef94a5baa12188079be7062047243641120f2367d5617bea40fc40ab00738.json) · `bnbc:2020:p03:chapter:1:clause:1.14.3.2`
+- [The minimum requirement of floor area and width of a bathroom with 3](../records/48/48157044383592d3e7a07f804c0f92ad9d77fb90df7526b59fef65ab49d585c8.json) · `bnbc:2020:p03:chapter:1:clause:1.14.4.2`
+- [The minimum side and rear open space, as defined as Figure 3.1.2,](../records/47/47dd74fb58ee8aface4bb2ec13f6d5f8ae439bcf30cb26792f4147315d80e1d4.json) · `bnbc:2020:p03:chapter:1:clause:1.8.9.1`
+- [The minimum size of a combined bathroom and water closet shall be 1.8 m²](../records/c8/c84fe9b6aa63375e6c3f7dccdf404335f007f409ef060d2ee55d31801a2b532b.json) · `bnbc:2020:p03:appendix:B:clause:B.4.6.3`
+- [The minimum width of a pedestrian walkway which is not enclosed by adjacent](../records/a9/a9dc32deefbcd213596ffac5e80d610a0a6af294ae3d3db4057a9d2da632d785.json) · `bnbc:2020:p03:appendix:F:clause:F.4.3`
+- [The minimum width of individual balcony shall be 0.9 m. Corridors for use of](../records/ff/ff5f2fbd7648e4786149aded81373e45a2931ec9229ac2e7393109785ac38b58.json) · `bnbc:2020:p03:appendix:B:clause:B.4.7.1`
+- [The minimum width of the pedestrian path shall not be less than the calculated](../records/5f/5f39db23222e7fd3384fc67fc6452d1ddd5f977d5bb8c62e97384d6877e2684d.json) · `bnbc:2020:p03:chapter:1:clause:1.7.2.3`
+- [The overflow from secondary containment system shall be directed to a safe](../records/7d/7dd3c40376b36882352656e70f85649f0be6a938d6866de53d6204b81ab39a39.json) · `bnbc:2020:p03:chapter:2:clause:2.14.3.8`
+- [The plinth level of a building shall be at least 450 mm above the surface level](../records/ae/ae93a0fd7a880ff6959b60ea565a665ec6ab7ccef3078e0b996ce3f2873928c3.json) · `bnbc:2020:p03:chapter:1:clause:1.5.3.3`
+- [The rainwater reservoir may be placed under the roof or at lower levels,](../records/1d/1dc1999e841e526175f4fc41dffd1a03c9b6377e4b4a933906eb32753bd9ca4e.json) · `bnbc:2020:p03:chapter:4:clause:4.3.5.2`
+- [The required intensity of illumination for various tasks in a building shall be](../records/26/26bb3c798f5dd3de8a73418a11bc316c1fea785d4d9d9423bf8d793ad45de3c2.json) · `bnbc:2020:p03:chapter:1:clause:1.19.7.1`
+- [The required minimum average intensity of illumination in a habitable space at](../records/c3/c32d5809abcaa9c7afb615e7cd96b5aa6f39ba02670d1bc971f25d66373f981a.json) · `bnbc:2020:p03:chapter:1:clause:1.19.7`
+- [The requirements of opening areas specified in Sec 1.19.6 shall suffice for](../records/12/12328fd45f16ee44ae2241464e15d9cfe7e259ac98ed3a676734acce6dc3eddd.json) · `bnbc:2020:p03:chapter:1:clause:1.19.9`
+- [The roof of a building shall be constructed in such a manner that rain water is](../records/6c/6ce7481bab1ba63fe41c6832ec022952bcf56f99fed09377e079abf3eca4fa16.json) · `bnbc:2020:p03:chapter:1:clause:1.14.13.1`
+- [The roof shall be impermeable or shall be treated with an impervious](../records/09/09864d8595e4bcacaff0835e17f907d56e0b60a6056eb019abeb6fabee78d31f.json) · `bnbc:2020:p03:chapter:1:clause:1.14.13.5`
+- [The Size of Symbols](../records/3b/3b17bc33a44d638fdd8568e852f246f21478747b01fc858c70fee7825ab41d9d.json) · `bnbc:2020:p03:appendix:D:clause:D.27.2`
+- [The staircases of a building serving above grade level also entering into below](../records/4a/4a9a9ca7c988bfa23f566d59b074f8a8c38967845c2206ab958871832ba051c3.json) · `bnbc:2020:p03:chapter:1:clause:1.14.11.4`
+- [The total area of the building shall comply with Sec 1.8.3 Chapter 1 of this](../records/57/5788be817ec99b6b17992255d7c29035fc96151cef3bbaec398d753f4bd24528.json) · `bnbc:2020:p03:chapter:2:clause:2.4.2.1`

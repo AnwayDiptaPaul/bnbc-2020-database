@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    125.9999,
+    634.9352,
+    476.12552,
+    643.9352
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 33,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p04:figure:4.4.5:at:pdf-0055-line-0033-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "4.4.5",
+  "official_reference_id": "bnbc:2020:p04:figure:4.4.5",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 4,
+  "pdf_page": 55,
+  "raw_line_sha256": "899416009631502ba6a2d54db13362a9c6cf8a6433f272a7aea0e890e31a5c55",
+  "raw_page": "raw/part-04/page-0055.json",
+  "raw_page_sha256": "0e180a95793f901d8ee6bbd28ef8a5eb45a9c8932b75c03304dec8d55c2b776c",
+  "raw_text": "Figure 4.4.5 Typical diagram for fire protection with ground tank and automatic fire pump",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p04/figure-p0055-l0033-6546d698bc18.png",
+    "pdf_page": 55,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "bd3c2f448a252c743a8f9b83ceede089939c4d29222e9ea9e176557032b417c6",
+    "source_pdf_sha256": "424375fd72f2db6f01111398a41fb13c88d841323299c34d3d49bdba53464a05",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p04",
+  "source_pdf_sha256": "424375fd72f2db6f01111398a41fb13c88d841323299c34d3d49bdba53464a05",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p04:chapter:4:clause:4.2.3.7"
+  ],
+  "text_offset": 0
+}

@@ -1,0 +1,233 @@
+{
+  "bbox": [
+    197.99953,
+    221.03348,
+    450.05232,
+    231.59348
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 10,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.7.37:at:pdf-0564-line-0010",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.7.37",
+  "official_reference_id": "bnbc:2020:p06:equation:6.7.37",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 564,
+  "raw_line_sha256": "f44da1f1b7af39cd0ac440c2d609d48d581a2a366850951b244220f10ea8ea4b",
+  "raw_page": "raw/part-06/page-0564.json",
+  "raw_page_sha256": "1766c32f5a199a6069f6f0b1f0cb67c93479e0db09a0012975d91caf5c3fa9f1",
+  "raw_text": "pk = +Žk +ÕŽk^+Žk`Ù∆k (6.7.37)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        150.00021,
+        123.47328,
+        486.0612,
+        134.03358
+      ],
+      "line": 3,
+      "text": "(a) Loads: Factored loads shall be determined in accordance with"
+    },
+    {
+      "bbox": [
+        174.00053,
+        135.47358,
+        251.28256,
+        146.03358
+      ],
+      "line": 4,
+      "text": "Chapter 2, Loads."
+    },
+    {
+      "bbox": [
+        150.00021,
+        153.47358,
+        486.11028,
+        164.03358
+      ],
+      "line": 5,
+      "text": "(b) Required Moment: Required moment and axial force shall be"
+    },
+    {
+      "bbox": [
+        174.00053,
+        165.47358,
+        486.12448,
+        176.03358
+      ],
+      "line": 6,
+      "text": "determined at the mid-height of the wall and shall be used for design."
+    },
+    {
+      "bbox": [
+        174.00053,
+        177.47348,
+        486.10347,
+        188.03358
+      ],
+      "line": 7,
+      "text": "The factored moment, Mu, at the mid-height of the wall shall be"
+    },
+    {
+      "bbox": [
+        173.99922,
+        189.47348,
+        288.12009,
+        200.03348
+      ],
+      "line": 8,
+      "text": "determined by Eq. 6.7.37."
+    },
+    {
+      "bbox": [
+        225.48022,
+        212.0882,
+        272.89029,
+        222.4082
+      ],
+      "line": 9,
+      "text": "^àZë !"
+    },
+    {
+      "bbox": [
+        197.99953,
+        221.03348,
+        450.05232,
+        231.59348
+      ],
+      "line": 10,
+      "text": "pk = +Žk +ÕŽk^+Žk`Ù∆k (6.7.37)"
+    },
+    {
+      "bbox": [
+        232.9199,
+        226.34948,
+        273.16948,
+        233.90948
+      ],
+      "line": 11,
+      "text": "Í q"
+    },
+    {
+      "bbox": [
+        154.67794,
+        247.07348,
+        186.95954,
+        257.63348
+      ],
+      "line": 12,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        179.99797,
+        266.99348,
+        486.14578,
+        277.55348
+      ],
+      "line": 13,
+      "text": "∆k = horizontal deflection at mid-height under factored load; P -"
+    },
+    {
+      "bbox": [
+        207.00056,
+        281.03348,
+        451.56797,
+        291.59348
+      ],
+      "line": 14,
+      "text": "Delta effects shall be included in deflection calculation."
+    },
+    {
+      "bbox": [
+        180.00006,
+        301.07348,
+        284.81864,
+        313.67348
+      ],
+      "line": 15,
+      "text": "(cid:127) = eccentricity of Pu"
+    },
+    {
+      "bbox": [
+        180.00006,
+        320.99348,
+        486.09946,
+        331.55348
+      ],
+      "line": 16,
+      "text": "Žk = axial load at mid-height of wall, including tributary wall"
+    },
+    {
+      "bbox": [
+        207.00066,
+        335.03348,
+        239.99819,
+        345.59348
+      ],
+      "line": 17,
+      "text": "weight."
+    },
+    {
+      "bbox": [
+        197.9974,
+        355.07348,
+        251.60756,
+        365.63348
+      ],
+      "line": 18,
+      "text": "= Žk^+Žk`"
+    },
+    {
+      "bbox": [
+        125.99943,
+        380.99348,
+        486.13379,
+        391.55348
+      ],
+      "line": 19,
+      "text": "(c) Design Strength: Design strength in flexure is the nominal moment strength,"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0564-l0010-3443d60e5733.png",
+    "pdf_page": 564,
+    "pixel_bbox": [
+      367,
+      591,
+      1506,
+      743
+    ],
+    "pixels": [
+      1139,
+      152
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "005363af378c01758dfe5304198751d72ea4377c70fe5f0492a90754eab243b9",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    197.03348,
+    501.84,
+    247.59348
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.7.1.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

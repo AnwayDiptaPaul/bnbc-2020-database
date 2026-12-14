@@ -1,0 +1,1 @@
+- [In the strut-and-tie model, the axis of the reinforcement in a tie shall coincid](../../../records/16/168b930c5d3b82a0ee2e634f3166e5c13176e75c77df79d9a4acc93c569e9ffd.json) · PDF 1225

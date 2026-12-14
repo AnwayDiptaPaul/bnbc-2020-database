@@ -1,0 +1,36 @@
+- [2.1.9 · Occupancy E: Business](../records/7c/7c777353a07d08a3dbd5bf54686897c7288b5e3ddd7858bf3e35ed47c3575a37.json) · PDF 50
+- [2.1.9.1 · Office (E1)](../records/48/48972edc165b5771cb5f8424982142eacb7626600aca1beda095650456e0e1f7.json) · PDF 50
+- [2.1.9.2 · Research and Testing Laboratories (E2)](../records/5b/5b816fc0a2cd29c107652bb35c33fce485d305826da6d59126a65c2661f0c8e6.json) · PDF 51
+- [2.1.9.3 · Essential Services (E3)](../records/0c/0c4843538a0ed84000320759e650d3eca803038d445195686154a1d6b365b65d.json) · PDF 51
+- [2.1.10 · Occupancy F: Mercantile](../records/9e/9e6fb2eefb8008e672513dce7bcf294d0c0c1e271b4e3743e1b5ee877c61db51.json) · PDF 51
+- [2.1.10.1 · Small Shops and Market (F1)](../records/1b/1bcf7a7bff427c87b5fa4b4da64e5da5f016f270cdb3d4b5c79ed5e3b8fed09d.json) · PDF 51
+- [2.1.10.2 · Large Shops and Market (F2)](../records/8d/8d2873abc72ea2635da506ab93e8e3ccc61d1e84b7d9507afee13ad21a567c19.json) · PDF 51
+- [2.1.10.3 · Refueling Station (F3)](../records/d5/d5160c3644607e4faffc7d5212cc23613f23c142c9e7ea517e9455604ceef0f1.json) · PDF 51
+- [2.1.11 · Occupancy G: Industrial Buildings](../records/7b/7bb9cbdf8cdfe9cacaa2bf70a5d7ae6282aeaf958faf729bac05adac475725d9.json) · PDF 51
+- [2.1.11.1 · Low Hazard Industry (G1)](../records/c2/c23b3f37d0aea86d1a81cc05f46590e5b19a2f3ed1cf0fcb82981ce9ded6f49d.json) · PDF 52
+- [2.1.11.2 · Moderate Hazard Industry (G2)](../records/77/77f3426f489967b112348a4317e5e74fb07c6e515adfca15278876150f23beb2.json) · PDF 52
+- [2.1.12 · Occupancy H: Storage Buildings](../records/95/954968ce0af98816402d797eb3faa228e6d4f4c683c2bea46114f416dca1b96a.json) · PDF 52
+- [2.1.12.1 · Low Fire-risk Storage (H1)](../records/2e/2e55ae14ba4ea16875add2f497fa735aee0db61606e1033b8f0c5b1b3ddee74d.json) · PDF 52
+- [2.1.12.2 · Moderate Fire-risk Storage (H2)](../records/26/2630496a947a40c8257da18ed6392a6d927cea808a35f3faf763b38d91c97238.json) · PDF 52
+- [2.1.13 · Occupancy I: Assembly](../records/15/156da77be9796a087ed08510b6f34cbc1d31f073c6d26edfa4cbae273174ea85.json) · PDF 52
+- [2.1.13.1 · Large Assembly with Fixed Seats (I1)](../records/7a/7aa74d0617eca07933c0a30e52ffeb76074bfc64ec712c61d15c4d31bef8c466.json) · PDF 53
+- [2.1.13.2 · Small Assembly with Fixed Seats (I2)](../records/a3/a3d31574e44b4bef83f74cbf081b942ad23b8f8d24657bf66f1d4014f351c436.json) · PDF 53
+- [2.1.13.3 · Large Assembly without Fixed Seats (I3)](../records/e3/e3f3e4eed748a4608b672181dd266f3e858e653a5555ae576c191d29df022967.json) · PDF 53
+- [2.1.13.4 · Small Assembly without Fixed Seats (I4)](../records/34/3495a190cf966557d777cdee9ea8c99ca5af4e30e390e37768d2d70684961bf5.json) · PDF 53
+- [2.1.13.5 · Sports Facilities (I5)](../records/95/9515e744b2e4fdf312d03efae7e18ab73b9d13e2bb54c67df0e13a3683dd134e.json) · PDF 53
+- [2.1.14 · Occupancy J: Hazardous Buildings](../records/68/68dfbbd3c9ebae671eaed2c13659f9ca69c05d8612d897f1b00e52d7b0aca259.json) · PDF 53
+- [2.1.14.1 · Explosion Hazard Buildings (J1)](../records/6b/6bd728d78fe1c813b8ee4e85d51d39743c12f0fd913f4f20f8138e1e69188564.json) · PDF 53
+- [2.1.14.2 · Chemical Hazard Buildings (J2)](../records/51/51e55477a9e827fe2740dcede54235055604d1de0ecf00fc51375d027c1df5b0.json) · PDF 54
+- [2.1.14.3 · Biological Hazard Buildings (J3)](../records/a6/a6c81a875540efaeafbd69bdf67bf3e9caa9cea296bea21da925c6db204697e9.json) · PDF 54
+- [2.1.14.4 · Radiation Hazard Buildings (J4)](../records/d9/d90665f7260c84a4f887206f0c69ebcb47724b9accbf15720bddf5178ec2fdb1.json) · PDF 54
+- [2.1.15 · Occupancy K: Garage](../records/9a/9a360380f019d1462568d80a79b2dceaab642c4ed3f21457629f8353bb79b39e.json) · PDF 54
+- [2.1.15.1 · Parking Garage (K1)](../records/9c/9ce18f8459950845ae055c752adabaef2c67fa619d191b17fede92d2380d6d44.json) · PDF 54
+- [2.1.15.2 · Private Garage (K2)](../records/09/09cd11a45102530cb66faaa44048de9c6ba34f15f8e0f5323eaf4f7821a1d361.json) · PDF 54
+- [2.1.15.3 · Repair Garage and Showrooms (K3)](../records/81/8135c5f9c6794c63d9771a9c9244f2a7aa58fa31053842574103ae2cb20a23b8.json) · PDF 54
+- [2.1.16 · Occupancy L: Utility](../records/cd/cd878ddd6a2e402e642ac3472e45be1dae7adad0f6afdeb220de089bea5760ed.json) · PDF 54
+- [2.1.17 · Occupancy M: Miscellaneous](../records/3e/3e23ba0e13933f8c2c7b765b80ba602d73916e83380e603b1ef3b4601299755e.json) · PDF 55
+- [2.1.17.1 · Special Structure (M1)](../records/0a/0ae34f17360a8b947e886f1bc9568bf9ef6f76d78d4c4f0c6b35f0bdaf199501.json) · PDF 55
+- [2.1.17.2 · Fences, Tanks and Towers (M2)](../records/24/240d61437d8195ca712c8c5755a09cfb254ca5a9e0427f593c6dbcf0e20d17bf.json) · PDF 55
+- [2.2 · Change of Use](../records/4f/4fb86204073e1e7cfa611ec11070923c491c2ada4b652414c9df05c1888d2751.json) · PDF 55
+- [2.2.1 · Without prior permission from the Authorities having jurisdiction no change](../records/c6/c634740ebccd98d393456c973412433f0db77f67184e04cd0b480965c9243772.json) · PDF 55
+- [2.3 · Mixed Occupancy](../records/31/31ca88b2ece5103982af075c3ee07216671de1718361d4f77598922366082c9d.json) · PDF 55

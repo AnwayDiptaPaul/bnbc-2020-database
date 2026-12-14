@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    129.5999,
+    462.9415,
+    472.46313,
+    472.9015
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 12,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.I.8:at:pdf-1220-line-0012-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.I.8",
+  "official_reference_id": "bnbc:2020:p06:figure:6.I.8",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1220,
+  "raw_line_sha256": "ab92885da5e7e9241d2ddf97f089f520427367d0058ccc50b7d4310921b9dd96",
+  "raw_page": "raw/part-06/page-1220.json",
+  "raw_page_sha256": "1be806dcc3298365678960413cbb25276ff7ff9bbd2d9ba6107ae40b2225bbd0",
+  "raw_text": "Figure 6.I.8 Bottle-shaped strut: Figure 6.I.9 Resolution of forces on a nodal",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1220-l0012-18c4da5e4e73.png",
+    "pdf_page": 1220,
+    "pixel_bbox": [
+      388,
+      749,
+      1457,
+      1419
+    ],
+    "pixels": [
+      1069,
+      670
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "8ccdf46f4c495fbbf80889bc4804b2a2c9d3ac769d1368f6eaef20779ab57a17",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    129.5999,
+    249.96,
+    485.64,
+    472.9015
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:I:clause:I.2.3"
+  ],
+  "text_offset": 0
+}

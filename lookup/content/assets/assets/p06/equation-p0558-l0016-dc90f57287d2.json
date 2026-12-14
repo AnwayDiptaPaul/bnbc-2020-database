@@ -1,0 +1,263 @@
+{
+  "bbox": [
+    205.19971,
+    253.78772,
+    450.1332,
+    264.82772
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 16,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.7.32:at:pdf-0558-line-0016",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.7.32",
+  "official_reference_id": "bnbc:2020:p06:equation:6.7.32",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 558,
+  "raw_line_sha256": "5b4ba56939f2ee1d769b5961b036310a96f0acd9bc758d56cfd236af618e8970",
+  "raw_page": "raw/part-06/page-0558.json",
+  "raw_page_sha256": "6448c7de7d24f686f74d9f45f36f3ea69ae974c6f5a5a6ed5e4924675c515c77",
+  "raw_text": "= 1− (6.7.32)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        149.99939,
+        161.75358,
+        263.18558,
+        172.31358
+      ],
+      "line": 7,
+      "text": "(c) Design coefficients :"
+    },
+    {
+      "bbox": [
+        244.31984,
+        183.26382,
+        298.04768,
+        191.30382
+      ],
+      "line": 8,
+      "text": "q (cid:28)/q"
+    },
+    {
+      "bbox": [
+        198.00001,
+        186.82782,
+        450.12938,
+        198.34782
+      ],
+      "line": 9,
+      "text": "* = [((cid:144)”) +2(cid:144)”] −(cid:144)” (6.7.30)"
+    },
+    {
+      "bbox": [
+        228.2401,
+        208.34372,
+        232.88642,
+        216.38372
+      ],
+      "line": 10,
+      "text": "(cid:28)"
+    },
+    {
+      "bbox": [
+        125.99773,
+        214.78772,
+        450.01262,
+        225.82772
+      ],
+      "line": 11,
+      "text": "Or, * = Î& (6.7.31)"
+    },
+    {
+      "bbox": [
+        218.76015,
+        222.14372,
+        229.28499,
+        230.18372
+      ],
+      "line": 12,
+      "text": "(cid:28)'"
+    },
+    {
+      "bbox": [
+        229.32005,
+        226.24244,
+        237.98761,
+        232.72244
+      ],
+      "line": 13,
+      "text": "ËÎ"
+    },
+    {
+      "bbox": [
+        237.9606,
+        232.18676,
+        242.11932,
+        238.66676
+      ],
+      "line": 14,
+      "text": "(cid:30)"
+    },
+    {
+      "bbox": [
+        235.67969,
+        247.34372,
+        240.53465,
+        255.38372
+      ],
+      "line": 15,
+      "text": "("
+    },
+    {
+      "bbox": [
+        205.19971,
+        253.78772,
+        450.1332,
+        264.82772
+      ],
+      "line": 16,
+      "text": "= 1− (6.7.32)"
+    },
+    {
+      "bbox": [
+        197.99942,
+        259.34372,
+        240.44578,
+        271.27508
+      ],
+      "line": 17,
+      "text": "/ ½"
+    },
+    {
+      "bbox": [
+        126.00028,
+        281.87348,
+        278.8574,
+        292.43348
+      ],
+      "line": 18,
+      "text": "7.6.5.2 Nonrectangular sections"
+    },
+    {
+      "bbox": [
+        126.00028,
+        300.83348,
+        486.13009,
+        311.39348
+      ],
+      "line": 19,
+      "text": "Flexural elements of nonrectangular cross-section shall be designed in"
+    },
+    {
+      "bbox": [
+        125.9999,
+        313.91348,
+        416.04712,
+        324.47348
+      ],
+      "line": 20,
+      "text": "accordance with the assumptions given in Sec 7.4.2.1 and 7.6.1.1."
+    },
+    {
+      "bbox": [
+        125.9999,
+        332.87348,
+        238.7637,
+        343.43348
+      ],
+      "line": 21,
+      "text": "7.6.5.3 Lateral support"
+    },
+    {
+      "bbox": [
+        125.9999,
+        351.83348,
+        486.09546,
+        362.39348
+      ],
+      "line": 22,
+      "text": "The clear distance between lateral supports of a beam shall not exceed 32 times"
+    },
+    {
+      "bbox": [
+        125.9999,
+        364.91348,
+        287.76333,
+        375.47348
+      ],
+      "line": 23,
+      "text": "the least depth of compression area."
+    },
+    {
+      "bbox": [
+        125.9999,
+        383.87348,
+        236.81713,
+        394.43348
+      ],
+      "line": 24,
+      "text": "7.6.5.4 Effective width"
+    },
+    {
+      "bbox": [
+        125.9999,
+        402.83348,
+        486.11054,
+        413.39348
+      ],
+      "line": 25,
+      "text": "In computing flexural stresses in walls where reinforcement occurs, the"
+    },
+    {
+      "bbox": [
+        125.9999,
+        415.91348,
+        486.11065,
+        426.47348
+      ],
+      "line": 26,
+      "text": "effective width assumed for running bond masonry shall not exceed 6 times the"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0558-l0016-dc90f57287d2.png",
+    "pdf_page": 558,
+    "pixel_bbox": [
+      367,
+      689,
+      1506,
+      843
+    ],
+    "pixels": [
+      1139,
+      154
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "432a48c019785b24f7736548afa0b9b7b05428d2e8b18b933ac6578d9cef50a7",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    229.78772,
+    501.84,
+    280.82772
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.6.5.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

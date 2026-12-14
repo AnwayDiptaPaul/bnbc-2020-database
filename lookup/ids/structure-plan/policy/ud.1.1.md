@@ -1,0 +1,1 @@
+- [Ensure Clarity in Movement Pattern and Orientation by Identifying Major Spatial ](../../../records/7c/7ced27190993c0f507dd813225194378219ac809f00329603e6d6cceb9566ff5.json) · PDF 248

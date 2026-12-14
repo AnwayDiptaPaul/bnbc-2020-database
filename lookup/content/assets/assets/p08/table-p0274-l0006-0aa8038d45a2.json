@@ -1,0 +1,449 @@
+{
+  "bbox": [
+    125.9999,
+    156.5817,
+    486.12493,
+    166.5417
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "identity_reconciliation": {
+    "case_id": "A54-01",
+    "classification": "caption_candidate",
+    "kind": "table",
+    "occurrence_id": "bnbc:2020:p08:table:8.4.2:at:pdf-0274-line-0006-char-0000",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Caption/formula is a source definition or explicitly repeated source expression.",
+    "review_scope": "source identity/layout only; all values/conditions unreviewed"
+  },
+  "kind": "table",
+  "line": 6,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p08:table:8.4.2:at:pdf-0274-line-0006-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "8.4.2",
+  "official_reference_id": "bnbc:2020:p08:table:8.4.2",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 8,
+  "pdf_page": 274,
+  "raw_line_sha256": "d1bfee07679d4396685413d9010873922599b2a8dc204b31dc24bcb9293ad336",
+  "raw_page": "raw/part-08/page-0274.json",
+  "raw_page_sha256": "c31836e87b44dd8f220dd207d9adad998c77130ff751b23a3f54b99c971cdad5",
+  "raw_text": "Table 8.4.2: Minimum Pit Depths, Overhead Heights and Machine Room sizes for",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p08/table-p0274-l0006-0aa8038d45a2.png",
+    "pdf_page": 274,
+    "pixel_bbox": [
+      361,
+      415,
+      1506,
+      601
+    ],
+    "pixels": [
+      1145,
+      186
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "1e27adacae0e059b4988f599fac2ae0cfa95c773a1166e6ca3c94520bdda74db",
+    "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p08",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "source_region_bbox": [
+    120.4,
+    138.5817,
+    501.84,
+    200.2616
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p08:chapter:4:clause:4.2.4.4"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        125.99491,
+        138.5817,
+        161.57459,
+        147.5817
+      ],
+      "text": "provided"
+    },
+    {
+      "bbox": [
+        164.16426,
+        138.5817,
+        171.89841,
+        147.5817
+      ],
+      "text": "in"
+    },
+    {
+      "bbox": [
+        174.36802,
+        138.5817,
+        191.50227,
+        147.5817
+      ],
+      "text": "case"
+    },
+    {
+      "bbox": [
+        194.04862,
+        138.5817,
+        202.39911,
+        147.5817
+      ],
+      "text": "of"
+    },
+    {
+      "bbox": [
+        204.84405,
+        138.5817,
+        241.96757,
+        147.5817
+      ],
+      "text": "buildings"
+    },
+    {
+      "bbox": [
+        244.58059,
+        138.5817,
+        268.43507,
+        147.5817
+      ],
+      "text": "above"
+    },
+    {
+      "bbox": [
+        270.98143,
+        138.5817,
+        275.95197,
+        147.5817
+      ],
+      "text": "8"
+    },
+    {
+      "bbox": [
+        278.54164,
+        138.5817,
+        306.653,
+        147.5817
+      ],
+      "text": "storeys"
+    },
+    {
+      "bbox": [
+        309.14605,
+        138.5817,
+        317.49654,
+        147.5817
+      ],
+      "text": "or"
+    },
+    {
+      "bbox": [
+        320.06634,
+        138.5817,
+        330.07709,
+        147.5817
+      ],
+      "text": "26"
+    },
+    {
+      "bbox": [
+        332.78653,
+        138.5817,
+        340.52069,
+        147.5817
+      ],
+      "text": "m"
+    },
+    {
+      "bbox": [
+        342.86682,
+        138.5817,
+        350.60098,
+        147.5817
+      ],
+      "text": "in"
+    },
+    {
+      "bbox": [
+        353.19065,
+        138.5817,
+        380.52023,
+        147.5817
+      ],
+      "text": "height."
+    },
+    {
+      "bbox": [
+        125.9999,
+        156.5817,
+        150.33777,
+        166.5417
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        153.8442,
+        156.5817,
+        177.3151,
+        166.5417
+      ],
+      "text": "8.4.2:"
+    },
+    {
+      "bbox": [
+        180.72491,
+        156.5817,
+        223.57032,
+        166.5417
+      ],
+      "text": "Minimum"
+    },
+    {
+      "bbox": [
+        226.92972,
+        156.5817,
+        239.2439,
+        166.5417
+      ],
+      "text": "Pit"
+    },
+    {
+      "bbox": [
+        242.89364,
+        156.5817,
+        275.25973,
+        166.5417
+      ],
+      "text": "Depths,"
+    },
+    {
+      "bbox": [
+        278.77463,
+        156.5817,
+        321.02294,
+        166.5417
+      ],
+      "text": "Overhead"
+    },
+    {
+      "bbox": [
+        324.49593,
+        156.5817,
+        357.28729,
+        166.5417
+      ],
+      "text": "Heights"
+    },
+    {
+      "bbox": [
+        360.98046,
+        156.5817,
+        377.06836,
+        166.5417
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        380.54134,
+        156.5817,
+        417.83956,
+        166.5417
+      ],
+      "text": "Machine"
+    },
+    {
+      "bbox": [
+        421.34589,
+        156.5817,
+        447.0273,
+        166.5417
+      ],
+      "text": "Room"
+    },
+    {
+      "bbox": [
+        450.3868,
+        156.5817,
+        469.73771,
+        166.5417
+      ],
+      "text": "sizes"
+    },
+    {
+      "bbox": [
+        473.3108,
+        156.5817,
+        486.12493,
+        166.5417
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        125.9999,
+        169.6617,
+        163.21149,
+        179.6217
+      ],
+      "text": "Traction"
+    },
+    {
+      "bbox": [
+        165.72451,
+        169.6617,
+        185.67563,
+        179.6217
+      ],
+      "text": "Lifts"
+    },
+    {
+      "bbox": [
+        188.16869,
+        169.6617,
+        191.47906,
+        179.6217
+      ],
+      "text": "-"
+    },
+    {
+      "bbox": [
+        194.04877,
+        169.6617,
+        236.29698,
+        179.6217
+      ],
+      "text": "Overhead"
+    },
+    {
+      "bbox": [
+        238.69003,
+        169.6617,
+        279.76161,
+        179.6217
+      ],
+      "text": "Machines"
+    },
+    {
+      "bbox": [
+        145.20035,
+        191.2617,
+        170.64817,
+        200.2616
+      ],
+      "text": "Speed"
+    },
+    {
+      "bbox": [
+        173.16109,
+        191.2617,
+        194.83199,
+        200.2616
+      ],
+      "text": "(m/s)"
+    },
+    {
+      "bbox": [
+        219.00236,
+        191.2617,
+        231.72981,
+        200.2616
+      ],
+      "text": "Up"
+    },
+    {
+      "bbox": [
+        234.24273,
+        191.2617,
+        242.57345,
+        200.2616
+      ],
+      "text": "to"
+    },
+    {
+      "bbox": [
+        252.48412,
+        191.2617,
+        275.69523,
+        200.2616
+      ],
+      "text": ">0.70"
+    },
+    {
+      "bbox": [
+        285.60507,
+        191.2617,
+        308.81618,
+        200.2616
+      ],
+      "text": ">1.00"
+    },
+    {
+      "bbox": [
+        318.72602,
+        191.2617,
+        341.93713,
+        200.2616
+      ],
+      "text": ">1.50"
+    },
+    {
+      "bbox": [
+        351.96675,
+        191.2617,
+        375.17786,
+        200.2616
+      ],
+      "text": ">1.75"
+    },
+    {
+      "bbox": [
+        385.0877,
+        191.2617,
+        408.29881,
+        200.2616
+      ],
+      "text": ">2.00"
+    },
+    {
+      "bbox": [
+        418.32842,
+        191.2617,
+        441.53954,
+        200.2616
+      ],
+      "text": ">2.50"
+    },
+    {
+      "bbox": [
+        454.5598,
+        191.2616,
+        477.77091,
+        200.2616
+      ],
+      "text": ">3.00"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

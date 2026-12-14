@@ -1,0 +1,42 @@
+# related-documents
+
+- [Existing and additional colleges by subregion · নারায়ণগঞ্জ উপ- অঞ্চল-০১](../records/6c/6c78486e608cb200bd560d039071c789ed204390823a5809ba41c0c5c11fae30.json) · `dap:2022-2035:v1:table:6.10:band:52`
+- [Existing and additional colleges by subregion · নারায়ণগঞ্জ উপ- অঞ্চল-০২](../records/9e/9e0a9d1d28f6485b0e4e24f9e97d0871df7f8c4dda5fd3abe3c14e3c596c93fe.json) · `dap:2022-2035:v1:table:6.10:band:53`
+- [Existing and additional colleges by subregion · নারায়ণগঞ্জ উপ- অঞ্চল-০৩](../records/9f/9f3cca219c741db436b151cb3efc4cd3281ba7c3d72d0c3872618faf59e9c1ff.json) · `dap:2022-2035:v1:table:6.10:band:48`
+- [Existing and additional colleges by subregion · নারায়ণগঞ্জ উপ- অঞ্চল-০৪](../records/b1/b10058af718c5d743f488e3e235b3f563d80005e77b01f459ef0adbf8cef5c39.json) · `dap:2022-2035:v1:table:6.10:band:54`
+- [Existing and additional colleges by subregion · নারায়ণগঞ্জ উপ- অঞ্চল-০৫](../records/15/15b3bbb51cfb796fd88e384df6df0a254fb7b59b6d89986590d358ecc2210b55.json) · `dap:2022-2035:v1:table:6.10:band:49`
+- [Existing and additional colleges by subregion · নারায়ণগঞ্জ উপ- অঞ্চল-০৬](../records/21/2198f804593b00aa77d22954b0e8f655ed3625c89a14a33eee4cb9a1affa2d8b.json) · `dap:2022-2035:v1:table:6.10:band:50`
+- [Existing and additional colleges by subregion · নারায়ণগঞ্জ উপ- অঞ্চল-০৭](../records/24/241e5a6b67acd271a3551556b4c4aa7663ea71d6f32ee019647c332d3b601323.json) · `dap:2022-2035:v1:table:6.10:band:51`
+- [Existing and additional colleges by subregion · নারায়ণগঞ্জ উপ- অঞ্চল-০৮](../records/28/2878276b2d4f5e6fa3d38d72aa05b3a7c26b50a5a26e540bbaa265e0d321516d.json) · `dap:2022-2035:v1:table:6.10:band:55`
+- [Existing and additional colleges by subregion · নারায়ণগঞ্জ উপ- অঞ্চল-০৯](../records/48/485cd15ac7525ca4647e83641ef707682ee0cace51b4d206b51798c80a216238.json) · `dap:2022-2035:v1:table:6.10:band:56`
+- [Existing and additional colleges by subregion · নারায়ণগঞ্জ উপ- অঞ্চল-১০](../records/9d/9deb2b3542f6e038a95536a87c141da4accb8d2ee230c31778a219b2871e1f7c.json) · `dap:2022-2035:v1:table:6.10:band:57`
+- [Existing and additional colleges by subregion · নারায়ণগঞ্জ উপ- অঞ্চল-১১](../records/21/216411d9f7752fa007b21885f5a0518b9e30f4e0d59aff195d1bd22653e5f066.json) · `dap:2022-2035:v1:table:6.10:band:58`
+- [Existing and additional colleges by subregion · নারায়ণগঞ্জ উপ- অঞ্চল-১২](../records/fb/fb07b043e7b87eaf303151342c742f3e88cdad945eea6429adb1b5e721422ed2.json) · `dap:2022-2035:v1:table:6.10:band:59`
+- [Existing and additional colleges by subregion · মোট (কেরানীগঞ্জ)](../records/64/640278516bc1603de79aee58d84191201983c76ad266e3de2d4566ea7f9f08ba.json) · `dap:2022-2035:v1:table:6.10:band:68`
+- [Existing and additional colleges by subregion · মোট (গাজীপরু অঞ্চল)](../records/59/592b01fc1132b6c114de8399813cb2bcc51eb9cebee68ae2b87360dd1c4d2046.json) · `dap:2022-2035:v1:table:6.10:band:38`
+- [Existing and additional colleges by subregion · মোট (ঢাকা কেন্দ্রীয় অঞ্চল)](../records/92/92e184e4d02dd28df9a73fc3a3d815324768cf903cf118b6c4f4848cc7ac69c6.json) · `dap:2022-2035:v1:table:6.10:band:27`
+- [Existing and additional colleges by subregion · মোট (নারায়ণগঞ্জ এবং অন্যান্য এলাকা)](../records/9e/9e0ec295daadbbec1eb250f0cef3ffe8df19d4395807faf5548e0503b507357b.json) · `dap:2022-2035:v1:table:6.10:band:60`
+- [Existing and additional colleges by subregion · মোট (পশ্চিম অঞ্চল)](../records/5b/5b7d09d8d8d2c6db3677ccf201cd5938f0668ddd5272915eb05841e13c3f17ec.json) · `dap:2022-2035:v1:table:6.10:band:78`
+- [Existing and additional colleges by subregion · মোট (রূপগঞ্জ-কালীগঞ্জ)](../records/56/56cc0bbf9a1973d9f9b9f29be113a5b6b0f8019086d4acfab10aa7e672a56322.json) · `dap:2022-2035:v1:table:6.10:band:47`
+- [Existing and additional colleges by subregion · রূপগঞ্জ-কালীগঞ্জ উপ-অঞ্চল-০১](../records/81/81df1535f29b4343167e539263b5b23fd46d05041131c49df268dbf43b50b819.json) · `dap:2022-2035:v1:table:6.10:band:41`
+- [Existing and additional colleges by subregion · রূপগঞ্জ-কালীগঞ্জ উপ-অঞ্চল-০২](../records/a7/a759e3ab11597cbb03e2c0825830ff396104f8918192b7a6baac7e7eb754664e.json) · `dap:2022-2035:v1:table:6.10:band:42`
+- [Existing and additional colleges by subregion · রূপগঞ্জ-কালীগঞ্জ উপ-অঞ্চল-০৩](../records/f1/f163bf1c740654d8c978e0f72957d658c2cadc8953fca87bb08cb188faf93f69.json) · `dap:2022-2035:v1:table:6.10:band:43`
+- [Existing and additional colleges by subregion · রূপগঞ্জ-কালীগঞ্জ উপ-অঞ্চল-০৫](../records/28/286d78f5d320e0a3400af42a7b560db9be0ea82a89fa630c94b308558c756e93.json) · `dap:2022-2035:v1:table:6.10:band:44`
+- [Existing and additional colleges by subregion · রূপগঞ্জ-কালীগঞ্জ উপ-অঞ্চল-০৬](../records/41/41c1855df58d9fb5cdb04772e99812cc8cbfb8d7e9f3bb2c99fc29c888096091.json) · `dap:2022-2035:v1:table:6.10:band:45`
+- [Existing and additional colleges by subregion · রূপগঞ্জ-কালীগঞ্জ উপ-অঞ্চল-০৭](../records/81/81c2f66e52cd381135228b9af08ba3ff5769733de9dcaeccf46d5106bc7ff4e3.json) · `dap:2022-2035:v1:table:6.10:band:46`
+- [Existing and additional colleges by subregion · রূপগঞ্জ-কালীগঞ্জ উপ-অঞ্চল-০৮](../records/3c/3c5fb82cc0626e73bc79003ea5018c41d1acbc1d6930d1437d38e520c1b14b51.json) · `dap:2022-2035:v1:table:6.10:band:39`
+- [Existing and additional colleges by subregion · রূপগঞ্জ-কালীগঞ্জ উপ-অঞ্চল-০৯](../records/0a/0adb4dd98ced827623c8dd78c40134b3fbc84c1a28bff9a8cea8e792c5b516a7.json) · `dap:2022-2035:v1:table:6.10:band:40`
+- [Existing and additional colleges by subregion · সর্বমোট](../records/b6/b627be7b3d9e408984ca1b7d6b05f752c68789e96cab5872fc95d630bc0b90e5.json) · `dap:2022-2035:v1:table:6.10:band:79`
+- [Existing and additional colleges by subregion · সাভার উপ-অঞ্চল-০১](../records/b7/b7694826e31fd5afc932860fcd700166701f0e5342b66b5cbe349c02ac18c749.json) · `dap:2022-2035:v1:table:6.10:band:70`
+- [Existing and additional colleges by subregion · সাভার উপ-অঞ্চল-০২](../records/68/6818e87e8f63647c8b2c0507899521607b6607b264eb272c81541ffef1505c89.json) · `dap:2022-2035:v1:table:6.10:band:71`
+- [Existing and additional colleges by subregion · সাভার উপ-অঞ্চল-০৩](../records/80/80b8cdee46469c043a453556b6147bc6bab479a797ec6198d5e0810bb1a25dd3.json) · `dap:2022-2035:v1:table:6.10:band:72`
+- [Existing and additional colleges by subregion · সাভার উপ-অঞ্চল-০৪](../records/b8/b8f896daefc6c326cce7b3c95d2705ebe62e411432a70572b4307b4762e7ca38.json) · `dap:2022-2035:v1:table:6.10:band:73`
+- [Existing and additional colleges by subregion · সাভার উপ-অঞ্চল-০৫](../records/ed/edc4ae787fd4f046bf441a5c39e0d0ee4ebcad744ef507b2795ca03ed8ca4cdb.json) · `dap:2022-2035:v1:table:6.10:band:69`
+- [Existing and additional colleges by subregion · সাভার উপ-অঞ্চল-০৬](../records/e3/e387e6287feb4da5976805b05045b6c75c25bdebb545a69a076527ee97d3e505.json) · `dap:2022-2035:v1:table:6.10:band:74`
+- [Existing and additional colleges by subregion · সাভার উপ-অঞ্চল-০৭](../records/9c/9ce372299d693a00dcb228e783d21ee4b23481e3f2cf99e5e5d99c8c6c7f40ea.json) · `dap:2022-2035:v1:table:6.10:band:75`
+- [Existing and additional colleges by subregion · সাভার উপ-অঞ্চল-০৮](../records/7e/7e97d7924da233fef3ca46deed5e957ec151de8e6ca8d2928b1cd00d733759fe.json) · `dap:2022-2035:v1:table:6.10:band:76`
+- [Existing and additional colleges by subregion · সাভার উপ-অঞ্চল-০৯](../records/29/29590867c772d841e54b6287f5979bb098ec4783893104b1d7ff9958d93f8713.json) · `dap:2022-2035:v1:table:6.10:band:77`
+- [Existing and additional park and playground area by subregion · DCSR 01](../records/46/46f1feaa63fe7f6c9a0ac71776abfe7b2be4acc7cdc013c71b8614b2026e066b.json) · `dap:2022-2035:v1:table:6.11:band:1`
+- [Existing and additional park and playground area by subregion · DCSR 02](../records/6e/6ed6ed39254d2c532aa88a888e539f610eee39d10dfbc3ff7c0fa74c992b89a3.json) · `dap:2022-2035:v1:table:6.11:band:2`
+- [Existing and additional park and playground area by subregion · DCSR 03](../records/2e/2ed85b70c01a3ff00002565a2f15cfbec5efbc2120e8a474127018c1fdad25d8.json) · `dap:2022-2035:v1:table:6.11:band:3`
+- [Existing and additional park and playground area by subregion · DCSR 04](../records/27/27de96aaf0feafe23f669fd85193fb594537860787495f9c0528958d35cb27f7.json) · `dap:2022-2035:v1:table:6.11:band:4`

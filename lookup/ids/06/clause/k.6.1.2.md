@@ -1,0 +1,1 @@
+- [For a single anchor or group of anchors in shear, the nominal strength, , shall](../../../records/fb/fb3ee96d4eb71fd1630fe515460f21af786df783ccfff55f19abe8a3dd672bdf.json) · PDF 1283

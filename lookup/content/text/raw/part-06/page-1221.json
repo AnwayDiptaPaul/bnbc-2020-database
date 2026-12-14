@@ -1,0 +1,1564 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4269\nTransverse reinforcement may be required to restrain vertical splitting in the plane of the\nnode when the width of the support in the direction perpendicular to the member is less\nthan the width of the member. This can be modeled using a transverse strut-and-tie\nmodel.\nI.2.4 Ties shall be permitted to cross struts. Struts shall cross or overlap only at nodes.\nI.2.5 The angle, θ, between the axes of any strut and any tie entering a single node\nshall not be taken as less than 25o.\nClarification for Section I.2.5: In order to mitigate cracking and to avoid\nincompatibilities due to shortening of the struts and lengthening of the ties occurring in\nalmost the same directions, the angle between the axes of struts and ties acting on a node\nshould be large enough. This limitation on the angle prevents modeling the shear spans in\nslender beams using struts inclined at less than 25o from the longitudinal steel (Reference\nI.6 of Sec I.6).\nI.2.6 Struts, ties, and nodal zones shall be designed based on\n(6.I.1)\n(cid:12)/0 ≥/2\nWhere, F is the factored force acting in a strut, in a tie, or on one face of a nodal zone; F\nu n\nis the nominal strength of the strut, tie, or nodal zone; and φ is specified in Sec 6.2.3.2.6.\nClarification for Section I.2.6: The forces in all the struts, ties, and nodal zones are\ncomputed after applying factored loads to the strut-and-tie model. If several loading cases\nexist, each should be investigated. The strut-and-tie model, or models, are analyzed for\nthe loading cases and, for a given strut, tie, or nodal zone, Fu is the largest force in that\nelement for all loading cases.\nI.3 Strength of Struts\nI.3.1 For a strut without longitudinal reinforcement, the nominal compressive\nstrength, Fns, shall be taken as the smaller value of\nF  f A (6.I.2)\nns ce cs\nat the two ends of the strut, where A is the cross-sectional area at one end of the strut,\ncs\nand f is the smaller of (a) and (b):\nce\n(a) the effective compressive strength of the concrete in the strut given in Sec I.3.2;\n(b) the effective compressive strength of the concrete in the nodal zone given in Sec\nI.5.2.\nBNBC 2020 Part VI Appendix",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.93442,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.93442,
+            83.8923
+          ],
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20214269"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4269"
+    },
+    {
+      "bbox": [
+        125.9999,
+        100.7814,
+        485.91777,
+        110.7414
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            100.7814,
+            485.91777,
+            110.7414
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Transversereinforcementmayberequiredtorestrainverticalsplittingintheplaneofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Transverse reinforcement may be required to restrain vertical splitting in the plane of the"
+    },
+    {
+      "bbox": [
+        125.9999,
+        115.7814,
+        485.96718,
+        125.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            115.7814,
+            485.96718,
+            125.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "nodewhenthewidthofthesupportinthedirectionperpendiculartothememberisless"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "node when the width of the support in the direction perpendicular to the member is less"
+    },
+    {
+      "bbox": [
+        125.9999,
+        130.7817,
+        486.02366,
+        140.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            130.7817,
+            486.02366,
+            140.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "thanthewidthofthemember.Thiscanbemodeledusingatransversestrut-and-tie"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "than the width of the member. This can be modeled using a transverse strut-and-tie"
+    },
+    {
+      "bbox": [
+        125.9999,
+        145.7817,
+        153.32938,
+        155.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            145.7817,
+            153.32938,
+            155.7417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "model."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "model."
+    },
+    {
+      "bbox": [
+        125.9999,
+        163.1817,
+        485.30112,
+        173.1417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            163.1817,
+            144.89078,
+            173.1417
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "I.2.4"
+        },
+        {
+          "bbox": [
+            162.00056,
+            163.1817,
+            485.30112,
+            173.1417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Tiesshallbepermittedtocrossstruts.Strutsshallcrossoroverlaponlyatnodes."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 5,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "I.2.4 Ties shall be permitted to cross struts. Struts shall cross or overlap only at nodes."
+    },
+    {
+      "bbox": [
+        125.9989,
+        180.7017,
+        486.01137,
+        190.6617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            180.7017,
+            144.88978,
+            190.6617
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "I.2.5"
+        },
+        {
+          "bbox": [
+            161.99956,
+            180.7017,
+            486.01137,
+            190.6617
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Theangle,θ,betweentheaxesofanystrutandanytieenteringasinglenode"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 5,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "I.2.5 The angle, θ, between the axes of any strut and any tie entering a single node"
+    },
+    {
+      "bbox": [
+        125.9989,
+        191.4735,
+        262.64478,
+        202.1817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            192.2217,
+            256.87421,
+            202.1817
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "shallnotbetakenaslessthan25"
+        },
+        {
+          "bbox": [
+            256.91968,
+            191.4735,
+            260.15352,
+            197.9535
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "o"
+        },
+        {
+          "bbox": [
+            260.15951,
+            192.2217,
+            262.64478,
+            202.1817
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        },
+        {
+          "characters": 28,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "shall not be taken as less than 25o."
+    },
+    {
+      "bbox": [
+        125.99591,
+        213.2216,
+        485.96129,
+        223.1817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99591,
+            213.2216,
+            268.02869,
+            223.1817
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ClarificationforSectionI.2.5"
+        },
+        {
+          "bbox": [
+            268.07982,
+            213.2216,
+            485.96129,
+            223.1816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":Inordertomitigatecrackingandtoavoid"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 28,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "Clarification for Section I.2.5: In order to mitigate cracking and to avoid"
+    },
+    {
+      "bbox": [
+        125.9963,
+        228.2216,
+        486.11058,
+        238.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9963,
+            228.2216,
+            486.11058,
+            238.1816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "incompatibilitiesduetoshorteningofthestrutsandlengtheningofthetiesoccurringin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "incompatibilities due to shortening of the struts and lengthening of the ties occurring in"
+    },
+    {
+      "bbox": [
+        125.9963,
+        243.2216,
+        486.01363,
+        253.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9963,
+            243.2216,
+            486.01363,
+            253.1816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "almostthesamedirections,theanglebetweentheaxesofstrutsandtiesactingonanode"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "almost the same directions, the angle between the axes of struts and ties acting on a node"
+    },
+    {
+      "bbox": [
+        125.9963,
+        258.2216,
+        485.97649,
+        268.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9963,
+            258.2216,
+            485.97649,
+            268.1816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "shouldbelargeenough.Thislimitationontheanglepreventsmodelingtheshearspansin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "should be large enough. This limitation on the angle prevents modeling the shear spans in"
+    },
+    {
+      "bbox": [
+        125.9963,
+        272.4734,
+        485.9993,
+        283.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9963,
+            273.2216,
+            327.08156,
+            283.1816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "slenderbeamsusingstrutsinclinedatlessthan25"
+        },
+        {
+          "bbox": [
+            327.11943,
+            272.4734,
+            330.35328,
+            278.9534
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "o"
+        },
+        {
+          "bbox": [
+            333.11932,
+            273.2216,
+            485.9993,
+            283.1816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "fromthelongitudinalsteel(Reference"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        },
+        {
+          "characters": 77,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "slender beams using struts inclined at less than 25o from the longitudinal steel (Reference"
+    },
+    {
+      "bbox": [
+        125.9933,
+        288.2216,
+        183.80124,
+        298.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9933,
+            288.2216,
+            183.80124,
+            298.1816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "I.6ofSecI.6)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "I.6 of Sec I.6)."
+    },
+    {
+      "bbox": [
+        125.99393,
+        309.2216,
+        382.87672,
+        319.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99393,
+            309.2216,
+            144.88481,
+            319.1816
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "I.2.6"
+        },
+        {
+          "bbox": [
+            161.99459,
+            309.2216,
+            382.87672,
+            319.1816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Struts,ties,andnodalzonesshallbedesignedbasedon"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 47,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 5,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "I.2.6 Struts, ties, and nodal zones shall be designed based on"
+    },
+    {
+      "bbox": [
+        461.04612,
+        330.2216,
+        486.07662,
+        340.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            461.04612,
+            330.2216,
+            486.07662,
+            340.1816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.I.1)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "(6.I.1)"
+    },
+    {
+      "bbox": [
+        197.99986,
+        337.91348,
+        238.17782,
+        348.47348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99986,
+            337.91348,
+            211.87868,
+            348.47348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)(cid:12)/"
+        },
+        {
+          "bbox": [
+            209.88025,
+            340.10948,
+            214.77736,
+            347.66948
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "0"
+        },
+        {
+          "bbox": [
+            218.16048,
+            337.91348,
+            235.2802,
+            348.47348
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56,
+          "text": "≥/"
+        },
+        {
+          "bbox": [
+            233.2807,
+            340.10948,
+            238.17782,
+            347.66948
+          ],
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "SWEKKN+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 11,
+          "font": "SWEKKN+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "(cid:12)/0 ≥/2"
+    },
+    {
+      "bbox": [
+        125.99593,
+        351.2216,
+        482.69836,
+        361.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99593,
+            351.2216,
+            155.12213,
+            361.1816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,"
+        },
+        {
+          "bbox": [
+            157.6771,
+            351.2216,
+            163.7511,
+            361.1816
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "F"
+        },
+        {
+          "bbox": [
+            169.55938,
+            351.2216,
+            482.69836,
+            361.1816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "isthefactoredforceactinginastrut,inatie,orononefaceofanodalzone;F"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "Where, F is the factored force acting in a strut, in a tie, or on one face of a nodal zone; F"
+    },
+    {
+      "bbox": [
+        163.79944,
+        354.9134,
+        485.87334,
+        361.3934
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            163.79944,
+            354.9134,
+            167.03329,
+            361.3934
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "u"
+        },
+        {
+          "bbox": [
+            482.63949,
+            354.9134,
+            485.87334,
+            361.3934
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "n"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "u n"
+    },
+    {
+      "bbox": [
+        125.98942,
+        365.7416,
+        481.41569,
+        376.01036
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98942,
+            365.7416,
+            357.20732,
+            375.7016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "isthenominalstrengthofthestrut,tie,ornodalzone;and"
+        },
+        {
+          "bbox": [
+            359.76216,
+            366.05036,
+            366.26362,
+            376.01036
+          ],
+          "font": "PKOTMZ+Sylfaen",
+          "size": 9.96,
+          "text": "φ"
+        },
+        {
+          "bbox": [
+            368.87666,
+            365.7416,
+            481.41569,
+            375.7016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "isspecifiedinSec6.2.3.2.6."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "PKOTMZ+Sylfaen",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "is the nominal strength of the strut, tie, or nodal zone; and φ is specified in Sec 6.2.3.2.6."
+    },
+    {
+      "bbox": [
+        125.99012,
+        387.2216,
+        485.88346,
+        397.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99012,
+            387.2216,
+            255.66185,
+            397.1816
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ClarificationforSectionI.2.6"
+        },
+        {
+          "bbox": [
+            255.71418,
+            387.2216,
+            485.88346,
+            397.1816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":Theforcesinallthestruts,ties,andnodalzonesare"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 46,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 28,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "Clarification for Section I.2.6: The forces in all the struts, ties, and nodal zones are"
+    },
+    {
+      "bbox": [
+        125.99012,
+        402.2216,
+        486.08434,
+        412.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99012,
+            402.2216,
+            486.08434,
+            412.1816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "computedafterapplyingfactoredloadstothestrut-and-tiemodel.Ifseveralloadingcases"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 79,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "computed after applying factored loads to the strut-and-tie model. If several loading cases"
+    },
+    {
+      "bbox": [
+        125.99012,
+        417.2216,
+        485.99005,
+        427.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99012,
+            417.2216,
+            485.99005,
+            427.1816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "exist,eachshouldbeinvestigated.Thestrut-and-tiemodel,ormodels,areanalyzedfor"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "exist, each should be investigated. The strut-and-tie model, or models, are analyzed for"
+    },
+    {
+      "bbox": [
+        125.99012,
+        432.2216,
+        486.05157,
+        442.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99012,
+            432.2216,
+            486.05157,
+            442.1816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "theloadingcasesand,foragivenstrut,tie,ornodalzone,Fuisthelargestforceinthat"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "the loading cases and, for a given strut, tie, or nodal zone, Fu is the largest force in that"
+    },
+    {
+      "bbox": [
+        125.99012,
+        447.2216,
+        242.73983,
+        457.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99012,
+            447.2216,
+            242.73983,
+            457.1816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "elementforallloadingcases."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "element for all loading cases."
+    },
+    {
+      "bbox": [
+        125.99012,
+        482.9816,
+        220.69989,
+        492.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99012,
+            482.9816,
+            220.69989,
+            492.9416
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "I.3StrengthofStruts"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 19,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "I.3 Strength of Struts"
+    },
+    {
+      "bbox": [
+        125.9999,
+        506.9815,
+        485.91099,
+        516.9415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            506.9815,
+            144.89078,
+            516.9415
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "I.3.1"
+        },
+        {
+          "bbox": [
+            162.00137,
+            506.9815,
+            485.91099,
+            516.9415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Forastrutwithoutlongitudinalreinforcement,thenominalcompressive"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 5,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "I.3.1 For a strut without longitudinal reinforcement, the nominal compressive"
+    },
+    {
+      "bbox": [
+        125.9999,
+        521.9815,
+        330.10425,
+        531.9415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            521.9815,
+            330.10425,
+            531.9415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "strength,Fns,shallbetakenasthesmallervalueof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 44,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "strength, Fns, shall be taken as the smaller value of"
+    },
+    {
+      "bbox": [
+        200.15934,
+        540.6713,
+        486.08009,
+        552.39802
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            200.15934,
+            540.6713,
+            207.28226,
+            552.3513
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 11.68,
+          "text": "F"
+        },
+        {
+          "bbox": [
+            217.19982,
+            540.71802,
+            223.59996,
+            552.39802
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 11.68,
+          "text": ""
+        },
+        {
+          "bbox": [
+            228.59969,
+            540.6713,
+            247.48265,
+            552.3513
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 11.68,
+          "text": "fA"
+        },
+        {
+          "bbox": [
+            461.04909,
+            541.7815,
+            486.08009,
+            551.7415
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.I.2)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 3,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 11.68
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 11.68
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "F  f A (6.I.2)"
+    },
+    {
+      "bbox": [
+        206.75969,
+        547.49189,
+        252.50337,
+        554.30489
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            206.75969,
+            547.49189,
+            252.50337,
+            554.30489
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.813,
+          "text": "nscecs"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.813
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "ns ce cs"
+    },
+    {
+      "bbox": [
+        125.9999,
+        564.7015,
+        486.11605,
+        574.6615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            564.7015,
+            266.75248,
+            574.6615
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "atthetwoendsofthestrut,where"
+        },
+        {
+          "bbox": [
+            270.00377,
+            564.7015,
+            276.07777,
+            574.6615
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "A"
+        },
+        {
+          "bbox": [
+            284.75968,
+            564.7015,
+            486.11605,
+            574.6615
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "isthecross-sectionalareaatoneendofthestrut,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "at the two ends of the strut, where A is the cross-sectional area at one end of the strut,"
+    },
+    {
+      "bbox": [
+        276.12013,
+        568.3933,
+        281.513,
+        574.8733
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            276.12013,
+            568.3933,
+            281.513,
+            574.8733
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "cs"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "cs"
+    },
+    {
+      "bbox": [
+        125.99491,
+        578.2615,
+        266.29682,
+        588.2215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99491,
+            578.2615,
+            266.29682,
+            588.2215
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "andfisthesmallerof(a)and(b):"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "and f is the smaller of (a) and (b):"
+    },
+    {
+      "bbox": [
+        146.15952,
+        581.9533,
+        151.91171,
+        588.4333
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            146.15952,
+            581.9533,
+            151.91171,
+            588.4333
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "ce"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "ce"
+    },
+    {
+      "bbox": [
+        143.99969,
+        596.83978,
+        481.72106,
+        607.6615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99969,
+            596.83978,
+            155.47334,
+            607.39978
+          ],
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56,
+          "text": "(a)"
+        },
+        {
+          "bbox": [
+            161.99942,
+            597.7015,
+            481.72106,
+            607.6615
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "theeffectivecompressivestrengthoftheconcreteinthestrutgiveninSecI.3.2;"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 3,
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "(a) the effective compressive strength of the concrete in the strut given in Sec I.3.2;"
+    },
+    {
+      "bbox": [
+        143.99969,
+        616.39978,
+        485.89124,
+        627.2215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99969,
+            616.39978,
+            155.95339,
+            626.95978
+          ],
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56,
+          "text": "(b)"
+        },
+        {
+          "bbox": [
+            161.99942,
+            617.2615,
+            485.89124,
+            627.2215
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "theeffectivecompressivestrengthoftheconcreteinthenodalzonegiveninSec"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 3,
+          "font": "ZRHEZW+Calibri",
+          "size": 10.56
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "(b) the effective compressive strength of the concrete in the nodal zone given in Sec"
+    },
+    {
+      "bbox": [
+        161.99942,
+        630.7015,
+        182.96599,
+        640.6615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99942,
+            630.7015,
+            182.96599,
+            640.6615
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "I.5.2."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "I.5.2."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.00301,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.00301,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIAppendix"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 38,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Appendix"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 1221,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4269  Transverse reinforcement may be required to restrain vertical splitting in the plane of the node when the width of the support in the direction perpendicular to the member is less than the width of the member. This can be modeled using a transverse strut-and-tie model. I.2.4 Ties shall be permitted to cross struts. Struts shall cross or overlap only at nodes. I.2.5 The angle, θ, between the axes of any strut and any tie entering a single node shall not be taken as less than 25o. Clarification for Section I.2.5: In order to mitigate cracking and to avoid incompatibilities due to shortening of the struts and lengthening of the ties occurring in almost the same directions, the angle between the axes of struts and ties acting on a node should be large enough. This limitation on the angle prevents modeling the shear spans in slender beams using struts inclined at less than 25o from the longitudinal steel (Reference I.6 of Sec I.6). I.2.6 Struts, ties, and nodal zones shall be designed based on (cid:12)/0≥/2 (6.I.1) Where, Fu is the factored force acting in a strut, in a tie, or on one face of a nodal zone; Fn is the nominal strength of the strut, tie, or nodal zone; and φ is specified in Sec 6.2.3.2.6. Clarification for Section I.2.6: The forces in all the struts, ties, and nodal zones are computed after applying factored loads to the strut-and-tie model. If several loading cases exist, each should be investigated. The strut-and-tie model, or models, are analyzed for the loading cases and, for a given strut, tie, or nodal zone, Fu is the largest force in that element for all loading cases. I.3 Strength of Struts I.3.1 For a strut without longitudinal reinforcement, the nominal compressive strength, Fns, shall be taken as the smaller value of    (6.I.2) at the two ends of the strut, where Acs is the cross-sectional area at one end of the strut, and fce is the smaller of (a) and (b): (a) the effective compressive strength of the concrete in the strut given in Sec I.3.2; (b) the effective compressive strength of the concrete in the nodal zone given in Sec I.5.2. cscensAfFBNBC 2020Part VIAppendix",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4269\nTransverse reinforcement may be required to restrain vertical splitting in the plane of the\nnode when the width of the support in the direction perpendicular to the member is less\nthan the width of the member. This can be modeled using a transverse strut-and-tie\nmodel.\nI.2.4 Ties shall be permitted to cross struts. Struts shall cross or overlap only at nodes.\nI.2.5 The angle, θ, between the axes of any strut and any tie entering a single node\nshall not be taken as less than 25o.\nClarification for Section I.2.5: In order to mitigate cracking and to avoid\nincompatibilities due to shortening of the struts and lengthening of the ties occurring in\nalmost the same directions, the angle between the axes of struts and ties acting on a node\nshould be large enough. This limitation on the angle prevents modeling the shear spans in\nslender beams using struts inclined at less than 25o from the longitudinal steel (Reference\nI.6 of Sec I.6).\nI.2.6 Struts, ties, and nodal zones shall be designed based on\n(6.I.1)\n(cid:12)/0 ≥/2\nWhere, F is the factored force acting in a strut, in a tie, or on one face of a nodal zone; F\nu n\nis the nominal strength of the strut, tie, or nodal zone; and φ is specified in Sec 6.2.3.2.6.\nClarification for Section I.2.6: The forces in all the struts, ties, and nodal zones are\ncomputed after applying factored loads to the strut-and-tie model. If several loading cases\nexist, each should be investigated. The strut-and-tie model, or models, are analyzed for\nthe loading cases and, for a given strut, tie, or nodal zone, Fu is the largest force in that\nelement for all loading cases.\nI.3 Strength of Struts\nI.3.1 For a strut without longitudinal reinforcement, the nominal compressive\nstrength, Fns, shall be taken as the smaller value of\nF  f A (6.I.2)\nns ce cs\nat the two ends of the strut, where A is the cross-sectional area at one end of the strut,\ncs\nand f is the smaller of (a) and (b):\nce\n(a) the effective compressive strength of the concrete in the strut given in Sec I.3.2;\n(b) the effective compressive strength of the concrete in the nodal zone given in Sec\nI.5.2.\nBNBC 2020 Part VI Appendix",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

@@ -1,0 +1,42 @@
+# concrete-materials
+
+- [Piping and conduit shall be so fabricated and installed that cutting,](../records/04/042acb844b512b09bcf661033e4ea05559b16c1bd50166b54212fc3c8166c370.json) · `bnbc:2020:p06:chapter:5:clause:5.16.3.12`
+- [Plain bars and wire may be used as ties, stirrups and spirals for all structural](../records/b2/b2f5a230cff329fa7507d7d77d03cc4d6601bf6bcfec5157e295201da442e595.json) · `bnbc:2020:p06:chapter:5:clause:5.3.3.3`
+- [Plain bars shall conform to one of the specifications listed in Section 5.3.2.1](../records/1c/1c37eadcb3d52b04b31e6487d5d950f059359a7599f89243b7472bb0e965d4c4.json) · `bnbc:2020:p06:chapter:5:clause:5.3.3.1`
+- [Plain Reinforcement](../records/13/1363e13f33921aace800574dc0da0e36ca125bc05762a0f2eecf77739891c8df.json) · `bnbc:2020:p06:chapter:5:clause:5.3.3`
+- [Plain wire shall conform to "Standard Specification for Steel Wire, Plain, for](../records/02/02b477cd078a84072d026bc96519f1d26061d83f039eaa75d67e629d96d19997.json) · `bnbc:2020:p06:chapter:5:clause:5.3.3.2`
+- [Preconstruction Tests](../records/c6/c6839337881b3f9c4cf7aa58e9500f548db48815aa7c8865f67c6b3439cc7d31.json) · `bnbc:2020:p06:chapter:5:clause:5.17.5`
+- [Preparation of Equipment and Place of Deposit](../records/92/9267e063a02b886add975d4c5167eecf7ba583b00e67fec34db03987c6bf992c.json) · `bnbc:2020:p06:chapter:5:clause:5.7`
+- [Prior approval of the engineer shall be required for the use of admixtures in](../records/a9/a96190c1a9c3d3765039a650af3173a27d7e852b40f91635e67146cf1d2be4b3.json) · `bnbc:2020:p06:chapter:5:clause:5.2.4.1`
+- [Procedures for protecting and curing concrete shall be improved when](../records/43/43d8fa59c7134ca772d33ffdf09f09a0512fc97881bbbd7993a7cd84e5d9314d.json) · `bnbc:2020:p06:chapter:5:clause:5.12.4.4`
+- [Production](../records/b5/b55e5993f992f27a4d99770cc130e24353eef3062892c028d189789a7fd00baa.json) · `bnbc:2020:p06:chapter:5:clause:5.15.4`
+- [Properties of Concrete](../records/3c/3ce204fed38d94c3a6556b1138fbd9fca7546a40da325a0e9fce5908f5e0ab61.json) · `bnbc:2020:p06:chapter:5:clause:5.13`
+- [Proportioning by Water Cement Ratio](../records/25/259750a4ae5be05d3a57b57e5ccb5dfdbd778659b258a2374e96653f0efb0bc3.json) · `bnbc:2020:p06:chapter:5:clause:5.6.3`
+- [Proportioning Concrete Mix on the Basis of Field Experience and/or](../records/95/959248db935cfee05d688936a097623b17aa15802af6626b7e520b97ce0a69a3.json) · `bnbc:2020:p06:chapter:5:clause:5.6.2`
+- [Proportions and Materials](../records/7c/7ca6b240486a63925d542299ea977971569eab3643922ac3a8537afcade7463d.json) · `bnbc:2020:p06:chapter:5:clause:5.17.2`
+- [Proportions of materials for concrete shall be such that :](../records/fd/fdbec0016dedfb8ce3f9fa0db84809619220e9df8d07634b67abb2fc4cb57b37.json) · `bnbc:2020:p06:chapter:5:clause:5.6.1.1`
+- [Protection](../records/93/93a80c034f8ab3aef22735a74e6802a8d6fc36d95cd7e84d4933576d7865a871.json) · `bnbc:2020:p06:chapter:5:clause:5.15.6`
+- [Quality of Finish](../records/01/01b1c32183db638396199d73a04fb417bb728a66a34b2b35ef71d372c966b164.json) · `bnbc:2020:p06:chapter:5:clause:5.15.2`
+- [Ready mixed concrete shall be mixed and delivered in accordance with the](../records/93/9336abbbcf81c3f48c16513436f6026aaaef0a1a2d790364023eff582a89da97.json) · `bnbc:2020:p06:chapter:5:clause:5.8.2`
+- [Rebound](../records/3b/3b4c4b78ab05b83369b689344685f4b57ce2e8887f7aff47caaeb7233b928db4.json) · `bnbc:2020:p06:chapter:5:clause:5.17.6`
+- [Reinforcement](../records/70/700c83488b659c381c46062f73dd569c469079869917023475fc520c430d5405.json) · `bnbc:2020:p06:chapter:5:clause:5.17.4`
+- [Reinforcement with an area not less than 0.002 times the area of](../records/d9/d957dccc23c738b19362fe019c18c6fb73bf2084a7069fd92c5c6d2b1e668e07.json) · `bnbc:2020:p06:chapter:5:clause:5.16.3.11`
+- [Reinforcing bars to be welded shall be indicated on the drawings and](../records/4e/4eda8453c77d2febc9dde86371a229fde6d8cf201e651acc3f9e618a9607c583.json) · `bnbc:2020:p06:chapter:5:clause:5.3.1.3`
+- [Removal of Forms and Shores](../records/c8/c89cf4287d7fc993d18d4caa1e9b11e99aea39cca350f275619ffcd7d3c07607.json) · `bnbc:2020:p06:chapter:5:clause:5.16.2`
+- [Required average strength](../records/1f/1f894b8d0fa98ce7b18dce86b854ec15fd960c84ee690bc2782c38fc06502a59.json) · `bnbc:2020:p06:chapter:5:clause:5.6.2.2`
+- [Requirements of shall be based on tests of cylinders made and tested as](../records/82/824320f9c494ec8841dfbd4bc3ab22414e5436368c559c02eb19d3fcdc1b4459.json) · `bnbc:2020:p06:chapter:5:clause:5.12.1.2`
+- [Retempered concrete or concrete that has been remixed after initial set shall](../records/0f/0f1a84485efed0ac18870cf1b5e40925b43a1f1ab47b14aec268e6d068dede8e.json) · `bnbc:2020:p06:chapter:5:clause:5.10.4`
+- [Samples for strength tests of each class of concrete placed each day shall](../records/c7/c75bb92bc51ce6b7452bbcd27dc5946634651028f4659b6cd015ee69d20f272f.json) · `bnbc:2020:p06:chapter:5:clause:5.12.2.1`
+- [Samples for strength tests shall be taken in accordance with "Method of](../records/f6/f6ee79d815fb119835626341a2f24387cc2355efa2f2db4aa08b6e989d0efcf7.json) · `bnbc:2020:p06:chapter:5:clause:5.12.3.1`
+- [Scope](../records/76/76a2a214e1188a6397cafb2c733051ff9aa83ab47efdb12c574917f5b1084e7a.json) · `bnbc:2020:p06:chapter:5:clause:5.1.1`
+- [Shotcrete](../records/33/33314ba997e32f2af360de2413a3905ce4347c7ffb1c6aa9d87dfd6c7cc0ce7b.json) · `bnbc:2020:p06:chapter:5:clause:5.17`
+- [Shrinkage](../records/2c/2c90a92996828151e766d45d2537527493d3dc97f16f2818f8426d2ce0da1ba5.json) · `bnbc:2020:p06:chapter:5:clause:5.13.4`
+- [Special Exposures](../records/69/696f27f15cb97d8d5d1e5c370f099d8428f49d6706dd112f12e48acca8af1f88.json) · `bnbc:2020:p06:chapter:5:clause:5.5.1`
+- [Splitting tensile strength tests shall not be used as a basis for field](../records/28/28b34160053245fddd92dd388a1c3e769dd9769386ad569760b055c744055967.json) · `bnbc:2020:p06:chapter:5:clause:5.12.1.4`
+- [Steel pipe or tubing for composite compression members composed of a](../records/91/9153afd82f0ee9cf1da407041cc906cb12b42bff9729af2f2e7a887447886ccb.json) · `bnbc:2020:p06:chapter:5:clause:5.3.4.2`
+- [Steel Reinforcement](../records/87/87e0bc9dd48dafb4bd3a3b9af025bdde3ce67fa146daa4dccabada3c3849f12f.json) · `bnbc:2020:p06:chapter:5:clause:5.3`
+- [Steel reinforcement for concrete shall conform to the provisions of this](../records/4e/4efc90a013b56fcfc5ac384c740bf93d329b941c16e9f60e3eaa93cbfdff3d4d.json) · `bnbc:2020:p06:chapter:5:clause:5.3.1.1`
+- [Strength](../records/2d/2d9ac39ce64e4a265e7dd319ff8265b9b5777d6dac9f5384fe18b4d11d45d5ac.json) · `bnbc:2020:p06:chapter:5:clause:5.13.1`
+- [Strength level of an individual class of concrete shall be considered](../records/ab/abcaa8b8f58c93dfa772a48e18c48b6512630a0a52a26352516819cbc483bb41.json) · `bnbc:2020:p06:chapter:5:clause:5.12.3.3`
+- [Strength Test](../records/b6/b6a76e0a4e7a88146867f27b441880ac6cda3f465fcd294687ead66f5b3addc6.json) · `bnbc:2020:p06:chapter:5:clause:5.17.10`
+- [Structural steel used with reinforcing bars in composite compression](../records/f7/f7998711de6453053c1520e906a223ca956d50ae1f61e6c0dc521620744ca66d.json) · `bnbc:2020:p06:chapter:5:clause:5.3.4.1`

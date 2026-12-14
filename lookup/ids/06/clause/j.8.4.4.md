@@ -1,0 +1,1 @@
+- [Shear strength for deep beams shall not be taken greater than ′](../../../records/75/75cf93711fdc59010ae932481fca6e937a7cc182d485146ab2f82b57cea6ed17.json) · PDF 1253

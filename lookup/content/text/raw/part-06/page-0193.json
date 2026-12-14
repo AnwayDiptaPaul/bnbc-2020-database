@@ -1,0 +1,2275 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3241\nThe maximum displacement of the isolation system, D , in the most critical direction\nM\nof horizontal response shall be calculated in accordance with the following formula:\nS gT 2 \nD  aM  M  (6.2.64)\nM 4 2   B M  \nWhere:\nS = Maximum spectral acceleration (in units of g), calculated using Eq.\naM\n6.2.34 for period T and assuming R=1, I=1, =1 (Sec 2.5.4.3) for\nD\nthe maximum considered earthquake (MCE).\nB = numerical coefficient related to the effective damping β of the\nM M\nisolation system at the maximum displacement, as set forth in Table\n6.2.24.\nT = effective period of seismic-isolated structure at the maximum\nM\ndisplacement in the direction under consideration as prescribed by:\nW\nT 2 (6.2.65)\nM\nk g\nMmin\nWhere,\nminimum effective stiffness of the isolation system at the\n2\nmma x\\im(cid:11))u5m displacement in the horizontal direction under\nconsideration.\nThe total design displacement, D , and the total maximum displacement, D , of\nTD TM\nelements of the isolation system shall include additional displacement due to inherent\nand accidental torsion calculated considering the spatial distribution of the lateral\nstiffness of the isolation system and the most disadvantageous location of eccentric\nmass.\n2.5.16.2.2 Lateral seismic forces: The structure above the isolation system shall be\ndesigned and constructed to withstand a minimum lateral force, V, using all of the\ns\nappropriate provisions for a non-isolated structure. The importance factor for all\nisolated structures shall be considered as 1.0, also the response reduction factor R\nI\nconsidered here (for computing design seismic forces) is in the range of 1.0 to 2.0.\nV shall be determined in accordance with Eq. 6.2.66 as follows:\ns\nk D\nV  Dmax D (6.2.66)\ns\nR\nI\nBNBC 2020 Part VI Chapter 2",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.9493,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.9493,
+            83.8923
+          ],
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213241"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "MUUHTR+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3241"
+    },
+    {
+      "bbox": [
+        125.9999,
+        98.90258,
+        485.97351,
+        109.42158
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            98.90258,
+            485.97351,
+            109.42158
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Themaximumdisplacementoftheisolationsystem,D,inthemostcriticaldirection"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "The maximum displacement of the isolation system, D , in the most critical direction"
+    },
+    {
+      "bbox": [
+        356.03999,
+        102.698,
+        362.16865,
+        109.60501
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            356.03999,
+            102.698,
+            362.16865,
+            109.60501
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.907,
+          "text": "M"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.907
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "M"
+    },
+    {
+      "bbox": [
+        125.99591,
+        112.94258,
+        479.08235,
+        123.46188
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99591,
+            112.94258,
+            479.08235,
+            123.46188
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "ofhorizontalresponseshallbecalculatedinaccordancewiththefollowingformula:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "of horizontal response shall be calculated in accordance with the following formula:"
+    },
+    {
+      "bbox": [
+        224.16068,
+        137.31702,
+        274.08487,
+        150.38728
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            224.16068,
+            140.35528,
+            246.90739,
+            150.38728
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.032,
+          "text": "Sg"
+        },
+        {
+          "bbox": [
+            248.64002,
+            137.80518,
+            252.48499,
+            147.83718
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.032,
+          "text": ""
+        },
+        {
+          "bbox": [
+            254.51983,
+            140.35528,
+            260.26725,
+            150.38728
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.032,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            261.72012,
+            137.31702,
+            265.81632,
+            145.52502
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.208,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            270.2399,
+            137.80518,
+            274.08487,
+            147.83718
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.032,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.032
+        },
+        {
+          "characters": 2,
+          "font": "WTYBWF+Symbol",
+          "size": 10.032
+        },
+        {
+          "characters": 1,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.208
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "S gT 2 "
+    },
+    {
+      "bbox": [
+        199.68122,
+        144.16518,
+        450.13821,
+        156.86728
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            199.68122,
+            146.83528,
+            206.14958,
+            156.86728
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.032,
+          "text": "D"
+        },
+        {
+          "bbox": [
+            215.76061,
+            146.80518,
+            221.25771,
+            156.83718
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.032,
+          "text": ""
+        },
+        {
+          "bbox": [
+            229.3195,
+            144.30164,
+            240.11709,
+            152.50964
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.208,
+          "text": "aM"
+        },
+        {
+          "bbox": [
+            248.64002,
+            144.16518,
+            252.48499,
+            154.19718
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.032,
+          "text": ""
+        },
+        {
+          "bbox": [
+            259.79977,
+            144.30164,
+            266.28816,
+            152.50964
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.208,
+          "text": "M"
+        },
+        {
+          "bbox": [
+            270.2399,
+            144.16518,
+            274.08487,
+            154.19718
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.032,
+          "text": ""
+        },
+        {
+          "bbox": [
+            416.76217,
+            144.86289,
+            450.13821,
+            155.38189
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "(6.2.64)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.208
+        },
+        {
+          "characters": 1,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.032
+        },
+        {
+          "characters": 3,
+          "font": "WTYBWF+Symbol",
+          "size": 10.032
+        },
+        {
+          "characters": 8,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "D  aM  M  (6.2.64)"
+    },
+    {
+      "bbox": [
+        205.92134,
+        150.78164,
+        274.08487,
+        169.31718
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            205.92134,
+            150.78164,
+            212.40972,
+            158.98964
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.208,
+          "text": "M"
+        },
+        {
+          "bbox": [
+            227.15991,
+            156.52518,
+            232.16638,
+            166.55718
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.032,
+          "text": "4"
+        },
+        {
+          "bbox": [
+            230.98378,
+            156.52531,
+            239.90459,
+            166.55715
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.03184,
+          "text": ""
+        },
+        {
+          "bbox": [
+            238.92052,
+            153.39702,
+            243.01672,
+            161.60502
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.208,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            248.64002,
+            152.80518,
+            252.48499,
+            169.31718
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.032,
+          "text": ""
+        },
+        {
+          "bbox": [
+            254.51983,
+            154.75528,
+            260.48754,
+            164.78728
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.032,
+          "text": "B"
+        },
+        {
+          "bbox": [
+            260.64017,
+            158.70164,
+            267.12856,
+            166.90964
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.208,
+          "text": "M"
+        },
+        {
+          "bbox": [
+            270.2399,
+            152.80518,
+            274.08487,
+            169.31718
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.032,
+          "text": ""
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.208
+        },
+        {
+          "characters": 1,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.032
+        },
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 10.03184
+        },
+        {
+          "characters": 4,
+          "font": "WTYBWF+Symbol",
+          "size": 10.032
+        },
+        {
+          "characters": 1,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 8.208
+        },
+        {
+          "characters": 1,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.032
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "M 4 2   B M  "
+    },
+    {
+      "bbox": [
+        125.99768,
+        176.90288,
+        156.99798,
+        187.42188
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99768,
+            176.90288,
+            156.99798,
+            187.42188
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Where:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Where:"
+    },
+    {
+      "bbox": [
+        162.00014,
+        196.1907,
+        486.10905,
+        206.7507
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00014,
+            196.1907,
+            167.27011,
+            206.7507
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "S"
+        },
+        {
+          "bbox": [
+            179.16053,
+            196.22289,
+            378.26034,
+            206.74189
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "=Maximumspectralacceleration(inunitsof"
+        },
+        {
+          "bbox": [
+            382.44051,
+            196.1907,
+            387.71047,
+            206.7507
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "g"
+        },
+        {
+          "bbox": [
+            387.72046,
+            196.22289,
+            486.10905,
+            206.74189
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "),calculatedusingEq."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 58,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "S = Maximum spectral acceleration (in units of g), calculated using Eq."
+    },
+    {
+      "bbox": [
+        167.28009,
+        200.01831,
+        176.49957,
+        206.92531
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            167.28009,
+            200.01831,
+            176.49957,
+            206.92531
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907,
+          "text": "aM"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "aM"
+    },
+    {
+      "bbox": [
+        189.35706,
+        209.1506,
+        486.13622,
+        219.7106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            189.35706,
+            209.18278,
+            262.7654,
+            219.70189
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "6.2.34forperiod"
+        },
+        {
+          "bbox": [
+            266.76006,
+            209.1506,
+            272.62027,
+            219.7106
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            281.64028,
+            209.18278,
+            340.17384,
+            219.70178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "andassuming"
+        },
+        {
+          "bbox": [
+            344.15573,
+            209.1506,
+            388.06128,
+            219.7106
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "R=1,I=1,"
+        },
+        {
+          "bbox": [
+            391.26493,
+            209.15065,
+            401.22449,
+            219.71059
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.55993,
+          "text": ""
+        },
+        {
+          "bbox": [
+            398.3998,
+            209.1506,
+            410.74979,
+            219.7106
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "=1"
+        },
+        {
+          "bbox": [
+            414.72028,
+            209.18278,
+            486.13622,
+            219.70178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "(Sec2.5.4.3)for"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 10.55993
+        },
+        {
+          "characters": 41,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "6.2.34 for period T and assuming R=1, I=1, =1 (Sec 2.5.4.3) for"
+    },
+    {
+      "bbox": [
+        272.63987,
+        212.97821,
+        277.61725,
+        219.88521
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            272.63987,
+            212.97821,
+            277.61725,
+            219.88521
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907,
+          "text": "D"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "D"
+    },
+    {
+      "bbox": [
+        189.35674,
+        222.14279,
+        379.30447,
+        232.66179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            189.35674,
+            222.14279,
+            379.30447,
+            232.66179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "themaximumconsideredearthquake(MCE)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "the maximum considered earthquake (MCE)."
+    },
+    {
+      "bbox": [
+        161.99934,
+        241.1906,
+        486.10055,
+        251.7506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99934,
+            241.1906,
+            168.43925,
+            251.7506
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "B"
+        },
+        {
+          "bbox": [
+            176.87907,
+            241.22279,
+            486.10055,
+            251.74179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "=numericalcoefficientrelatedtotheeffectivedampingβofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 55,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "B = numerical coefficient related to the effective damping β of the"
+    },
+    {
+      "bbox": [
+        168.47901,
+        245.01821,
+        452.64739,
+        251.92521
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            168.47901,
+            245.01821,
+            174.22161,
+            251.92521
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907,
+          "text": "M"
+        },
+        {
+          "bbox": [
+            446.51873,
+            245.01821,
+            452.64739,
+            251.92521
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.907,
+          "text": "M"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907
+        },
+        {
+          "characters": 1,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.907
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "M M"
+    },
+    {
+      "bbox": [
+        189.35427,
+        254.18278,
+        485.98814,
+        264.70179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            189.35427,
+            254.18278,
+            485.98814,
+            264.70179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "isolationsystematthemaximumdisplacement,assetforthinTable"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 57,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "isolation system at the maximum displacement, as set forth in Table"
+    },
+    {
+      "bbox": [
+        189.35499,
+        267.14279,
+        218.37971,
+        277.66179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            189.35499,
+            267.14279,
+            218.37971,
+            277.66179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "6.2.24."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "6.2.24."
+    },
+    {
+      "bbox": [
+        162.00007,
+        286.1906,
+        486.02362,
+        296.7506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00007,
+            286.1906,
+            167.86027,
+            296.7506
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            176.27994,
+            286.22279,
+            486.02362,
+            296.74179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "=effectiveperiodofseismic-isolatedstructureatthemaximum"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 55,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "T = effective period of seismic-isolated structure at the maximum"
+    },
+    {
+      "bbox": [
+        167.87987,
+        290.01821,
+        173.62247,
+        296.92521
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            167.87987,
+            290.01821,
+            173.62247,
+            296.92521
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907,
+          "text": "M"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "M"
+    },
+    {
+      "bbox": [
+        189.35998,
+        299.18279,
+        470.33061,
+        309.70179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            189.35998,
+            299.18279,
+            470.33061,
+            309.70179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "displacementinthedirectionunderconsiderationasprescribedby:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "displacement in the direction under consideration as prescribed by:"
+    },
+    {
+      "bbox": [
+        255.47971,
+        313.30325,
+        264.69366,
+        323.60625
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            255.47971,
+            313.30325,
+            264.69366,
+            323.60625
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.303,
+          "text": "W"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.303
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "W"
+    },
+    {
+      "bbox": [
+        198.9593,
+        318.86279,
+        450.13816,
+        330.32625
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.9593,
+            320.02325,
+            204.86199,
+            330.32625
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.303,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            215.27966,
+            319.99235,
+            220.92526,
+            330.29534
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.303,
+          "text": ""
+        },
+        {
+          "bbox": [
+            223.5599,
+            319.99235,
+            228.70161,
+            330.29534
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.303,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            227.48362,
+            319.99199,
+            236.64705,
+            330.29544
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 10.30346,
+          "text": ""
+        },
+        {
+          "bbox": [
+            416.76212,
+            318.86279,
+            450.13816,
+            329.38179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "(6.2.65)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.303
+        },
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 10.303
+        },
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 10.30346
+        },
+        {
+          "characters": 1,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.303
+        },
+        {
+          "characters": 8,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "T 2 (6.2.65)"
+    },
+    {
+      "bbox": [
+        204.60211,
+        324.00794,
+        211.26532,
+        332.43794
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            204.60211,
+            324.00794,
+            211.26532,
+            332.43794
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.43,
+          "text": "M"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.43
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "M"
+    },
+    {
+      "bbox": [
+        243.59997,
+        328.18325,
+        278.60785,
+        338.48625
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            243.59997,
+            328.18325,
+            278.60785,
+            338.48625
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.303,
+          "text": "kg"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 10.303
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "k g"
+    },
+    {
+      "bbox": [
+        249.1199,
+        332.28794,
+        271.91246,
+        340.71794
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            249.1199,
+            332.28794,
+            255.78311,
+            340.71794
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.43,
+          "text": "M"
+        },
+        {
+          "bbox": [
+            257.87935,
+            332.28794,
+            271.91246,
+            340.71794
+          ],
+          "font": "JIMYSC+Cambria",
+          "size": 8.43,
+          "text": "min"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 8.43
+        },
+        {
+          "characters": 3,
+          "font": "JIMYSC+Cambria",
+          "size": 8.43
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "Mmin"
+    },
+    {
+      "bbox": [
+        161.99809,
+        365.90279,
+        192.70459,
+        376.42179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.99809,
+            365.90279,
+            192.70459,
+            376.42179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        233.15998,
+        383.78278,
+        485.98912,
+        394.30179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            233.15998,
+            383.78278,
+            485.98912,
+            394.30179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "minimumeffectivestiffnessoftheisolationsystematthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 50,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "minimum effective stiffness of the isolation system at the"
+    },
+    {
+      "bbox": [
+        194.8802,
+        394.01876,
+        201.52036,
+        401.57876
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            194.8802,
+            394.01876,
+            201.52036,
+            401.57876
+          ],
+          "font": "IIZKYS+CambriaMath",
+          "size": 7.56,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "IIZKYS+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        188.99909,
+        398.08052,
+        486.13477,
+        409.30179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            188.99909,
+            398.78278,
+            197.16733,
+            409.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "m"
+        },
+        {
+          "bbox": [
+            189.00039,
+            398.08052,
+            194.81844,
+            408.64052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "m"
+        },
+        {
+          "bbox": [
+            197.03887,
+            398.78278,
+            206.9685,
+            409.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "ax"
+        },
+        {
+          "bbox": [
+            203.27851,
+            398.52452,
+            210.33368,
+            406.08452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "\\"
+        },
+        {
+          "bbox": [
+            206.99895,
+            398.78278,
+            218.16746,
+            409.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "im"
+        },
+        {
+          "bbox": [
+            210.35863,
+            398.52452,
+            217.89579,
+            406.08452
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11))"
+        },
+        {
+          "bbox": [
+            218.03889,
+            398.78278,
+            223.2884,
+            409.30178
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "u"
+        },
+        {
+          "bbox": [
+            221.27994,
+            398.08052,
+            229.15328,
+            408.64052
+          ],
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56,
+          "text": "5"
+        },
+        {
+          "bbox": [
+            223.43861,
+            398.78278,
+            486.13477,
+            409.30179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "mdisplacementinthehorizontaldirectionunder"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "FSPHCB+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 2,
+          "font": "FSPHCB+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 48,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "mma x\\im(cid:11))u5m displacement in the horizontal direction under"
+    },
+    {
+      "bbox": [
+        188.9992,
+        413.78279,
+        248.268,
+        424.30179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            188.9992,
+            413.78279,
+            248.268,
+            424.30179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "consideration."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "consideration."
+    },
+    {
+      "bbox": [
+        125.99813,
+        440.78279,
+        486.01722,
+        451.30179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99813,
+            440.78279,
+            486.01722,
+            451.30179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "Thetotaldesigndisplacement,D,andthetotalmaximumdisplacement,D,of"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 64,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "The total design displacement, D , and the total maximum displacement, D , of"
+    },
+    {
+      "bbox": [
+        269.88023,
+        444.57821,
+        470.52987,
+        451.48521
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            269.88023,
+            444.57821,
+            470.52987,
+            451.48521
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.907,
+          "text": "TDTM"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.907
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "TD TM"
+    },
+    {
+      "bbox": [
+        125.99513,
+        455.78269,
+        486.16657,
+        466.30179
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99513,
+            455.78269,
+            486.16657,
+            466.30179
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "elementsoftheisolationsystemshallincludeadditionaldisplacementduetoinherent"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "elements of the isolation system shall include additional displacement due to inherent"
+    },
+    {
+      "bbox": [
+        125.99387,
+        470.78269,
+        486.04412,
+        481.30169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99387,
+            470.78269,
+            486.04412,
+            481.30169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "andaccidentaltorsioncalculatedconsideringthespatialdistributionofthelateral"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "and accidental torsion calculated considering the spatial distribution of the lateral"
+    },
+    {
+      "bbox": [
+        125.99387,
+        485.78269,
+        486.00334,
+        496.30169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99387,
+            485.78269,
+            486.00334,
+            496.30169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "stiffnessoftheisolationsystemandthemostdisadvantageouslocationofeccentric"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "stiffness of the isolation system and the most disadvantageous location of eccentric"
+    },
+    {
+      "bbox": [
+        125.99387,
+        500.78269,
+        149.50687,
+        511.30169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99387,
+            500.78269,
+            149.50687,
+            511.30169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "mass."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "mass."
+    },
+    {
+      "bbox": [
+        125.99387,
+        521.78269,
+        484.44957,
+        532.30169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99387,
+            521.78269,
+            484.44957,
+            532.30169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "2.5.16.2.2Lateralseismicforces:Thestructureabovetheisolationsystemshallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "2.5.16.2.2 Lateral seismic forces: The structure above the isolation system shall be"
+    },
+    {
+      "bbox": [
+        125.99886,
+        536.78269,
+        484.54544,
+        547.30169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99886,
+            536.78269,
+            484.54544,
+            547.30169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "designedandconstructedtowithstandaminimumlateralforce,V,usingallofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "designed and constructed to withstand a minimum lateral force, V, using all of the"
+    },
+    {
+      "bbox": [
+        410.52008,
+        540.57811,
+        413.2018,
+        547.4851
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            410.52008,
+            540.57811,
+            413.2018,
+            547.4851
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.907,
+          "text": "s"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.907
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "s"
+    },
+    {
+      "bbox": [
+        125.99471,
+        551.78269,
+        484.48883,
+        562.30169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99471,
+            551.78269,
+            484.48883,
+            562.30169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "appropriateprovisionsforanon-isolatedstructure.Theimportancefactorforall"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "appropriate provisions for a non-isolated structure. The importance factor for all"
+    },
+    {
+      "bbox": [
+        125.99468,
+        566.7505,
+        482.35946,
+        577.3105
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99468,
+            566.78269,
+            472.12279,
+            577.30169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "isolatedstructuresshallbeconsideredas1.0,alsotheresponsereductionfactor"
+        },
+        {
+          "bbox": [
+            475.91956,
+            566.7505,
+            482.35946,
+            577.3105
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56,
+          "text": "R"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 10.56
+        },
+        {
+          "characters": 71,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "isolated structures shall be considered as 1.0, also the response reduction factor R"
+    },
+    {
+      "bbox": [
+        482.39922,
+        570.57811,
+        484.69488,
+        577.4851
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            482.39922,
+            570.57811,
+            484.69488,
+            577.4851
+          ],
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907,
+          "text": "I"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GANSJA+TimesNewRoman,Italic",
+          "size": 6.907
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "I"
+    },
+    {
+      "bbox": [
+        125.99268,
+        581.78269,
+        484.558,
+        592.30169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99268,
+            581.78269,
+            484.558,
+            592.30169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "consideredhere(forcomputingdesignseismicforces)isintherangeof1.0to2.0."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 43,
+      "margin_candidate": null,
+      "text": "considered here (for computing design seismic forces) is in the range of 1.0 to 2.0."
+    },
+    {
+      "bbox": [
+        125.99337,
+        596.78269,
+        397.25043,
+        607.30169
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99337,
+            596.78269,
+            397.25043,
+            607.30169
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "VshallbedeterminedinaccordancewithEq.6.2.66asfollows:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 44,
+      "margin_candidate": null,
+      "text": "V shall be determined in accordance with Eq. 6.2.66 as follows:"
+    },
+    {
+      "bbox": [
+        133.67974,
+        600.57811,
+        136.36146,
+        607.4851
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            133.67974,
+            600.57811,
+            136.36146,
+            607.4851
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.907,
+          "text": "s"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 6.907
+        }
+      ],
+      "line": 45,
+      "margin_candidate": null,
+      "text": "s"
+    },
+    {
+      "bbox": [
+        218.75767,
+        619.58048,
+        250.79785,
+        629.06848
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            218.75767,
+            619.58048,
+            250.79785,
+            629.06848
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 9.488,
+          "text": "kD"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 9.488
+        }
+      ],
+      "line": 46,
+      "margin_candidate": null,
+      "text": "k D"
+    },
+    {
+      "bbox": [
+        198.83851,
+        622.94268,
+        450.13859,
+        635.18848
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.83851,
+            625.70048,
+            204.28375,
+            635.18848
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 9.488,
+          "text": "V"
+        },
+        {
+          "bbox": [
+            210.60012,
+            625.67202,
+            215.79914,
+            635.16002
+          ],
+          "font": "WTYBWF+Symbol",
+          "size": 9.488,
+          "text": ""
+        },
+        {
+          "bbox": [
+            223.79769,
+            623.32943,
+            228.80306,
+            631.09243
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 7.763,
+          "text": "D"
+        },
+        {
+          "bbox": [
+            230.04012,
+            623.32943,
+            244.01021,
+            631.09243
+          ],
+          "font": "JIMYSC+Cambria",
+          "size": 7.763,
+          "text": "max"
+        },
+        {
+          "bbox": [
+            250.56006,
+            623.32943,
+            255.56543,
+            631.09243
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 7.763,
+          "text": "D"
+        },
+        {
+          "bbox": [
+            416.76267,
+            622.94268,
+            450.13859,
+            633.46168
+          ],
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519,
+          "text": "(6.2.66)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 7.763
+        },
+        {
+          "characters": 1,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 9.488
+        },
+        {
+          "characters": 3,
+          "font": "JIMYSC+Cambria",
+          "size": 7.763
+        },
+        {
+          "characters": 1,
+          "font": "WTYBWF+Symbol",
+          "size": 9.488
+        },
+        {
+          "characters": 8,
+          "font": "XYDRYX+TimesNewRoman",
+          "size": 10.519
+        }
+      ],
+      "line": 47,
+      "margin_candidate": null,
+      "text": "V  Dmax D (6.2.66)"
+    },
+    {
+      "bbox": [
+        204.35901,
+        629.44943,
+        207.31884,
+        637.21243
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            204.35901,
+            629.44943,
+            207.31884,
+            637.21243
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 7.763,
+          "text": "s"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 7.763
+        }
+      ],
+      "line": 48,
+      "margin_candidate": null,
+      "text": "s"
+    },
+    {
+      "bbox": [
+        232.79986,
+        633.26048,
+        238.38715,
+        642.74848
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            232.79986,
+            633.26048,
+            238.38715,
+            642.74848
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 9.488,
+          "text": "R"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 9.488
+        }
+      ],
+      "line": 49,
+      "margin_candidate": null,
+      "text": "R"
+    },
+    {
+      "bbox": [
+        238.5599,
+        637.00943,
+        241.03934,
+        644.77243
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            238.5599,
+            637.00943,
+            241.03934,
+            644.77243
+          ],
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 7.763,
+          "text": "I"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GPYNCP+Cambria,Italic",
+          "size": 7.763
+        }
+      ],
+      "line": 50,
+      "margin_candidate": null,
+      "text": "I"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 51,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 2"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 193,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3241       The maximum displacement of the isolation system, DM, in the most critical direction of horizontal response shall be calculated in accordance with the following formula: MMaMMBTgSD224 (6.2.64) Where: SaM =  Maximum spectral acceleration (in units of g), calculated using Eq. 6.2.34 for period TD and assuming R=1, I=1, =1 (Sec 2.5.4.3) for the maximum considered earthquake (MCE). BM =  numerical coefficient related to the effective damping βM of the isolation system at the maximum displacement, as set forth in Table 6.2.24.  TM =  effective period of seismic-isolated structure at the maximum displacement in the direction under consideration as prescribed by: gkWTMMmin2 (6.2.65) Where, m2 \\(cid:11))5 minimum effective stiffness of the isolation system at the maximum displacement in the horizontal direction under consideration. The total design displacement, DTD, and the total maximum displacement, DTM, of elements of the isolation system shall include additional displacement due to inherent and accidental torsion calculated considering the spatial distribution of the lateral stiffness of the isolation system and the most disadvantageous location of eccentric mass. 2.5.16.2.2 Lateral seismic forces: The structure above the isolation system shall be designed and constructed to withstand a minimum lateral force, Vs, using all of the appropriate provisions for a non-isolated structure. The importance factor for all isolated structures shall be considered as 1.0, also the response reduction factor RI considered here (for computing design seismic forces) is in the range of 1.0 to 2.0. Vs shall be determined in accordance with Eq. 6.2.66 as follows: IDDsRDkVmax  (6.2.66) BNBC 2020Part VIChapter 2",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3241\nThe maximum displacement of the isolation system, D , in the most critical direction\nM\nof horizontal response shall be calculated in accordance with the following formula:\nS gT 2 \nD  aM  M  (6.2.64)\nM 4 2   B M  \nWhere:\nS = Maximum spectral acceleration (in units of g), calculated using Eq.\naM\n6.2.34 for period T and assuming R=1, I=1, =1 (Sec 2.5.4.3) for\nD\nthe maximum considered earthquake (MCE).\nB = numerical coefficient related to the effective damping β of the\nM M\nisolation system at the maximum displacement, as set forth in Table\n6.2.24.\nT = effective period of seismic-isolated structure at the maximum\nM\ndisplacement in the direction under consideration as prescribed by:\nW\nT 2 (6.2.65)\nM\nk g\nMmin\nWhere,\nminimum effective stiffness of the isolation system at the\n2\nmma x\\im(cid:11))u5m displacement in the horizontal direction under\nconsideration.\nThe total design displacement, D , and the total maximum displacement, D , of\nTD TM\nelements of the isolation system shall include additional displacement due to inherent\nand accidental torsion calculated considering the spatial distribution of the lateral\nstiffness of the isolation system and the most disadvantageous location of eccentric\nmass.\n2.5.16.2.2 Lateral seismic forces: The structure above the isolation system shall be\ndesigned and constructed to withstand a minimum lateral force, V, using all of the\ns\nappropriate provisions for a non-isolated structure. The importance factor for all\nisolated structures shall be considered as 1.0, also the response reduction factor R\nI\nconsidered here (for computing design seismic forces) is in the range of 1.0 to 2.0.\nV shall be determined in accordance with Eq. 6.2.66 as follows:\ns\nk D\nV  Dmax D (6.2.66)\ns\nR\nI\nBNBC 2020 Part VI Chapter 2",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

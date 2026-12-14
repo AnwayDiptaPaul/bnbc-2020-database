@@ -1,0 +1,10 @@
+{
+  "label": "Figure 6.2.29",
+  "pdf_page": 164,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/04/p0164.webp",
+  "equation": "delta_avg = (delta_A + delta_B)/2; Ax = (delta_max/(1.2 delta_avg))²",
+  "geometry": "Irregular plan with opposing end-displacement arrows. Solid outline is undeformed and dotted outline shows displaced geometry.",
+  "scope": "Read adjacent §2.5.7.6 for load-case and accidental torsion applicability and limits. The preceding text caps Ax at 3.0 and gives a light-frame exception.",
+  "verification": "Read both end labels, average parentheses, factor 1.2 and the exponent 2 from the figure."
+}

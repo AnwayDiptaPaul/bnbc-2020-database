@@ -1,0 +1,21 @@
+# reinforced-concrete-design
+
+- [When removal of formwork is based on a specific modulus of elasticity](../records/5f/5f66ce127527b6f34637cf486334f42f822de2e6f532be6c3bd2889107f7dc56.json) · `bnbc:2020:p06:chapter:6:clause:6.9.5.1`
+- [When the loading pattern is known, the equivalent frame shall be](../records/bd/bd95cd15f5862c0183f09e4509d31700a18e6b3ca04e5bae555412ef5bc6ed82.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.6.1`
+- [When the span adjacent and parallel to an edge is being considered, the](../records/b5/b53bce7b2fbf6f99377d9b50493a1bba051aab96675604088d52d37c00dbc366.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.2.4`
+- [When the unfactored live load is variable but does not exceed three-](../records/29/292437e41fe9e2335c80260e42b4e253116c9e32e9eda911c844c75e4ec69b8a.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.6.2`
+- [When used to reduce the amount of negative moment reinforcement over a](../records/01/01f1a249e99fcf7bfaa69e69aaf8b7e7e465eb6a961f398205e4c58eb979ef53.json) · `bnbc:2020:p06:chapter:6:clause:6.5.2.5`
+- [Where adjacent spans are unequal, extensions of negative moment](../records/61/61ef8ef14159738874c051242e10f2a7557d39323689993b50a6c94dd8d2d4c2.json) · `bnbc:2020:p06:chapter:6:clause:6.5.3.8.2`
+- [Where an entire composite member is assumed to resist vertical](../records/1f/1ff4dceab3c57c8f22c484e3144488bba6d4a0fe177bd0b621b211bf4c6abe47.json) · `bnbc:2020:p06:chapter:6:clause:6.12.4.1`
+- [Where contact surfaces are clean, free of laitance, and intentionally](../records/bc/bce969284db6885945c52d0c8c230689d701effe437c725983c24a1bcbe1ddf8.json) · `bnbc:2020:p06:chapter:6:clause:6.12.5.3.1`
+- [Where minimum ties are provided in accordance with Sec 6.12.6,](../records/fb/fb6660fce917e05a84441e24bb2c5a0ee8c1d9fd65c63fea4799abf3cc54b055.json) · `bnbc:2020:p06:chapter:6:clause:6.12.5.3.2`
+- [Where precast elements form floor or roof diaphragms, the](../records/d0/d09c0b6a8471db498eb010fa6715abfd8ae66c7717d6d82156ecfa60fd24b673.json) · `bnbc:2020:p06:chapter:6:clause:6.10.5.1.2`
+- [Where tension exists across any contact surface between](../records/6c/6c1232ce92bbab25b5de20b90fd71e17a1bd164c521238bc3510e5c93a2ef312.json) · `bnbc:2020:p06:chapter:6:clause:6.12.5.5`
+- [Where tension forces occur, a continuous path of steel or steel](../records/93/939367666146424c35ca768cf01c9fa55653162a0b93e6e79db8bbdda7e35ece.json) · `bnbc:2020:p06:chapter:6:clause:6.10.3.2.2`
+- [Where the magnitude of the principal tensile membrane stress within](../records/64/648deb8c1890260efc9e4d079c08a9b0a5b43d3716c96f56be95cab5e3ffb9d4.json) · `bnbc:2020:p06:chapter:6:clause:6.9.4.8`
+- [Where the system behavior requires in-plane forces to be transferred](../records/5f/5f8b30874007d7e7641bb82202aa03eb608072806fc423c202d6ce1ab7376f8e.json) · `bnbc:2020:p06:chapter:6:clause:6.10.3.2`
+- [Where the transverse span of panels on either side of the centerline of](../records/e3/e30cc8b6671cc0d0f6935931f5f2cbb6ba6022347575c130ce4f768b86f267b7.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.2.3`
+- [Where ties are provided in accordance with Sec 6.12.6, and contact](../records/e1/e182116b99b53add1fc5bac4e3c48e7b5043503b2812a904208c8d628148aac1.json) · `bnbc:2020:p06:chapter:6:clause:6.12.5.3.3`
+- [Width of ribs shall not be less than 100 mm, and the ribs shall have a](../records/28/28bc06b30258e739ec0877f50d4ba65a47d40894b8d22ee7606a75753921b96f.json) · `bnbc:2020:p06:chapter:6:clause:6.1.14.2`
+- [§6.2.5.2.1](../records/b7/b776e629d47d21c77bf9c2ff477f871f08b1e9eb634952b191b35aa732a7f483.json) · `bnbc:2020:p06:chapter:6:clause:6.2.5.2.1`
+- [§6.2.5.2.2](../records/2e/2e0fffb8079e288d338cea1cded563e50551a9e4219aab88f17e3b8d05713109.json) · `bnbc:2020:p06:chapter:6:clause:6.2.5.2.2`

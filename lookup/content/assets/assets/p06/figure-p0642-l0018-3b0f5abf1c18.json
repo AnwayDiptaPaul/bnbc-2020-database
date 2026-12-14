@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    126.11953,
+    629.6521,
+    486.1544,
+    638.6521
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 18,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.8.15:at:pdf-0642-line-0018-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.8.15",
+  "official_reference_id": "bnbc:2020:p06:figure:6.8.15",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 642,
+  "raw_line_sha256": "d5f174e2edc81ea19433fcc3aba87b5c5f47b8b88c36169ab5179bffb91761fb",
+  "raw_page": "raw/part-06/page-0642.json",
+  "raw_page_sha256": "3a85eb870df1d3db2da25702568591014a9bb842fac6305c6b03c625ea447e32",
+  "raw_text": "Figure 6.8.15 General requirements and transverse reinforcement requirements for joints not",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0642-l0018-3b0f5abf1c18.png",
+    "pdf_page": 642,
+    "pixel_bbox": [
+      378,
+      888,
+      1459,
+      1916
+    ],
+    "pixels": [
+      1081,
+      1028
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "7c450e43bc63903f3494de57e7082cbd376038b6ba457f9f4d7966585ce7b12b",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    126.11953,
+    296.04,
+    486.1544,
+    638.6521
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:8:clause:8.3.7.2"
+  ],
+  "text_offset": 0
+}

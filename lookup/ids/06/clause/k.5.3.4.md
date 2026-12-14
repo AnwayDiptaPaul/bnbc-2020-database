@@ -1,0 +1,1 @@
+- [For a single headed stud or headed bolt, the pullout strength in tension, , for](../../../records/88/885e64c6a54962cf3b73fad3575c8b00d16785b90ffaa597ba27c2bbc181e1ae.json) · PDF 1281

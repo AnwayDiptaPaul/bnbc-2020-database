@@ -1,0 +1,1746 @@
+{
+  "clean_text": "3834 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n10.3.2.2.2 Design by first-order analysis\nRequired strengths are permitted to be determined by a first-order analysis, with all\nmembers designed using K = 1.0, provided that\n(a) The required compressive strengths of all members whose flexural stiffnesses are\nconsidered to contribute to the lateral stability of the structure satisfy the following\nlimitation:\n(6.10.9)\nWhere, iH(cid:29) —0.5H%\n(LRFD) (ASD)\ni =1.0 α=1.6\n= required axial compressive strength under LRFD or ASD load combinations\nH(cid:29)\n= member yield strength (= ), N.\nH% (cid:1) %\n(b) All load combinations include an additional lateral load, Ni , applied in combination\nwith other loads at each level of the structure, where\n(6.10.10)\n∆\n3(cid:3) =2.1¯ ±S(cid:3) œ0.0042S(cid:3)\n)\nY = gravity load from the LRFD load combination or 1.6 times the ASD load\ni\ncombination applied at level i, N\nΔ/L = the maximum ratio of ∆ to L for all stories in the structure\n∆ = first-order interstory drift due to the design loads, mm. Where ∆ varies over the\nplan area of the structure, ∆ shall be average drift weighted in proportion to vertical\nload or, alternatively, maximum drift.\nL = story height, mm\nThis additional lateral load shall be considered independently in two orthogonal\ndirections.\n(c) The non-sway amplification of beam-column moments is considered by applying the\nB1 amplifier of Sec10.3.2.1 to the total member moments.\n10.4 Design of Members for Tension\nThis Section applies to steel members subject to axial tension caused by static forces acting\nthrough the centroidal axis.\n10.4.1 Slenderness Limitations\nThe maximum slenderness limit for design of structural members (except cables\nand hanger rods) in tension s(h<a=ll/ b_e) 300 unless it is justified by a comprehensive dynamic\nanalysis (including 2nd order effects if applicable) that a higher slenderness ratio is\nsatisfactory.\nBNBC 2020 Part VI Chapter 10",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.26076,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.26076,
+            83.8923
+          ],
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0,
+          "text": "3834evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "3834 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.1814,
+        294.04329,
+        107.1417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            97.1814,
+            294.04329,
+            107.1417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "10.3.2.2.2Designbyfirst-orderanalysis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 37,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "10.3.2.2.2 Design by first-order analysis"
+    },
+    {
+      "bbox": [
+        125.9999,
+        114.7017,
+        485.93076,
+        124.6617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            114.7017,
+            485.93076,
+            124.6617
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Requiredstrengthsarepermittedtobedeterminedbyafirst-orderanalysis,withall"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Required strengths are permitted to be determined by a first-order analysis, with all"
+    },
+    {
+      "bbox": [
+        125.9999,
+        126.2217,
+        317.77568,
+        136.1817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            126.2217,
+            224.81997,
+            136.1817
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "membersdesignedusing"
+        },
+        {
+          "bbox": [
+            229.8023,
+            126.2217,
+            236.433,
+            136.1817
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "K"
+        },
+        {
+          "bbox": [
+            238.92284,
+            126.2217,
+            317.77568,
+            136.1817
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=1.0,providedthat"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 37,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "members designed using K = 1.0, provided that"
+    },
+    {
+      "bbox": [
+        125.9999,
+        143.6217,
+        486.00853,
+        153.5817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            143.6217,
+            486.00853,
+            153.5817
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(a)Therequiredcompressivestrengthsofallmemberswhoseflexuralstiffnessesare"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "(a) The required compressive strengths of all members whose flexural stiffnesses are"
+    },
+    {
+      "bbox": [
+        143.99964,
+        155.1417,
+        486.00395,
+        165.1017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99964,
+            155.1417,
+            486.00395,
+            165.1017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "consideredtocontributetothelateralstabilityofthestructuresatisfythefollowing"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "considered to contribute to the lateral stability of the structure satisfy the following"
+    },
+    {
+      "bbox": [
+        143.99964,
+        166.6617,
+        185.54204,
+        176.6217
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99964,
+            166.6617,
+            185.54204,
+            176.6217
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "limitation:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "limitation:"
+    },
+    {
+      "bbox": [
+        454.32689,
+        184.5417,
+        486.07813,
+        194.5017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            454.32689,
+            184.5417,
+            486.07813,
+            194.5017
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.9)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "(6.10.9)"
+    },
+    {
+      "bbox": [
+        143.99741,
+        195.7467,
+        247.63803,
+        206.9816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99741,
+            197.0216,
+            173.12348,
+            206.9816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,"
+        },
+        {
+          "bbox": [
+            198.00084,
+            195.7467,
+            210.40831,
+            205.7067
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 9.96,
+          "text": "iH"
+        },
+        {
+          "bbox": [
+            208.43997,
+            196.7667,
+            212.11481,
+            203.7267
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)"
+        },
+        {
+          "bbox": [
+            215.64026,
+            195.7467,
+            245.20778,
+            205.7067
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 9.96,
+          "text": "—0.5H"
+        },
+        {
+          "bbox": [
+            243.24072,
+            196.7667,
+            247.63803,
+            203.7267
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.96,
+          "text": "%"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 7,
+          "font": "PVDFMC+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 6,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "Where, iH(cid:29) —0.5H%"
+    },
+    {
+      "bbox": [
+        196.08027,
+        215.3816,
+        320.83205,
+        225.3416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            196.08027,
+            215.3816,
+            320.83205,
+            225.3416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(LRFD)(ASD)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "(LRFD) (ASD)"
+    },
+    {
+      "bbox": [
+        162.00014,
+        226.7906,
+        292.04075,
+        237.3506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00014,
+            226.7906,
+            292.04075,
+            237.3506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "i=1.0α=1.6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "i =1.0 α=1.6"
+    },
+    {
+      "bbox": [
+        171.12178,
+        233.7416,
+        484.38329,
+        243.7016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            171.12178,
+            233.7416,
+            484.38329,
+            243.7016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=requiredaxialcompressivestrengthunderLRFDorASDloadcombinations"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "= required axial compressive strength under LRFD or ASD load combinations"
+    },
+    {
+      "bbox": [
+        162.00114,
+        245.1506,
+        170.5531,
+        255.7106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00114,
+            245.1506,
+            168.5359,
+            255.7106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "H"
+        },
+        {
+          "bbox": [
+            166.56146,
+            246.2906,
+            170.5531,
+            253.8506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)(cid:29)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "H(cid:29)"
+    },
+    {
+      "bbox": [
+        171.84241,
+        252.1016,
+        315.92822,
+        262.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            171.84241,
+            252.1016,
+            315.92822,
+            262.0616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=memberyieldstrength(=),N."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 26,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "= member yield strength (= ), N."
+    },
+    {
+      "bbox": [
+        162.00214,
+        263.5106,
+        297.33899,
+        274.0706
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            162.00214,
+            263.5106,
+            168.5369,
+            274.0706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "H"
+        },
+        {
+          "bbox": [
+            166.56246,
+            264.6506,
+            171.33885,
+            272.2106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "%"
+        },
+        {
+          "bbox": [
+            281.39786,
+            263.5106,
+            288.06964,
+            274.0706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            292.5626,
+            264.6506,
+            297.33899,
+            272.2106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "%"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "H% (cid:1) %"
+    },
+    {
+      "bbox": [
+        125.99768,
+        270.7016,
+        486.00858,
+        280.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99768,
+            270.7016,
+            486.00858,
+            280.6616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(b)Allloadcombinationsincludeanadditionallateralload,Ni,appliedincombination"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "(b) All load combinations include an additional lateral load, Ni , applied in combination"
+    },
+    {
+      "bbox": [
+        143.99576,
+        282.2216,
+        353.28486,
+        292.1816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99576,
+            282.2216,
+            353.28486,
+            292.1816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "withotherloadsateachlevelofthestructure,where"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 45,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "with other loads at each level of the structure, where"
+    },
+    {
+      "bbox": [
+        449.28398,
+        303.8216,
+        486.07623,
+        313.7816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            449.28398,
+            303.8216,
+            486.07623,
+            313.7816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.10)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "(6.10.10)"
+    },
+    {
+      "bbox": [
+        242.52021,
+        307.9706,
+        247.01741,
+        315.5306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            242.52021,
+            307.9706,
+            247.01741,
+            315.5306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "∆"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "∆"
+    },
+    {
+      "bbox": [
+        197.99996,
+        315.2306,
+        314.04898,
+        325.9106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.99996,
+            315.2306,
+            205.71519,
+            325.7906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            204.83994,
+            316.3706,
+            207.48845,
+            323.9306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:3)(cid:3)(cid:3)(cid:3)(cid:3)(cid:3)(cid:3)"
+        },
+        {
+          "bbox": [
+            211.08006,
+            315.2306,
+            260.27546,
+            325.9106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "=2.1¯±S"
+        },
+        {
+          "bbox": [
+            258.59997,
+            316.3706,
+            261.24849,
+            323.9306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:3)(cid:3)(cid:3)(cid:3)(cid:3)(cid:3)(cid:3)"
+        },
+        {
+          "bbox": [
+            264.72032,
+            315.2306,
+            313.19977,
+            325.7906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "œ0.0042S"
+        },
+        {
+          "bbox": [
+            311.40046,
+            316.3706,
+            314.04898,
+            323.9306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:3)(cid:3)(cid:3)(cid:3)(cid:3)(cid:3)(cid:3)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 16,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "3(cid:3) =2.1¯ ±S(cid:3) œ0.0042S(cid:3)"
+    },
+    {
+      "bbox": [
+        242.52021,
+        319.4906,
+        246.64767,
+        327.0506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            242.52021,
+            319.4906,
+            246.64767,
+            327.0506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": ")"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": ")"
+    },
+    {
+      "bbox": [
+        143.99474,
+        324.5816,
+        485.96893,
+        334.5416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99474,
+            324.5816,
+            149.52198,
+            334.5416
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "Y"
+        },
+        {
+          "bbox": [
+            159.24052,
+            324.5816,
+            485.96893,
+            334.5416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=gravityloadfromtheLRFDloadcombinationor1.6timestheASDload"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "Y = gravity load from the LRFD load combination or 1.6 times the ASD load"
+    },
+    {
+      "bbox": [
+        149.52022,
+        328.2734,
+        151.31824,
+        334.7534
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            149.52022,
+            328.2734,
+            151.31824,
+            334.7534
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "i"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "i"
+    },
+    {
+      "bbox": [
+        143.99973,
+        336.1016,
+        275.04669,
+        346.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99973,
+            336.1016,
+            257.5502,
+            346.0616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "combinationappliedatlevel"
+        },
+        {
+          "bbox": [
+            260.0703,
+            336.1016,
+            262.83392,
+            346.0616
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "i"
+        },
+        {
+          "bbox": [
+            262.83392,
+            336.1016,
+            275.04669,
+            346.0616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": ",N"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "combination applied at level i, N"
+    },
+    {
+      "bbox": [
+        143.99923,
+        353.6216,
+        402.13907,
+        363.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99923,
+            353.6216,
+            402.13907,
+            363.5816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Δ/L=themaximumratioof∆toLforallstoriesinthestructure"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 52,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "Δ/L = the maximum ratio of ∆ to L for all stories in the structure"
+    },
+    {
+      "bbox": [
+        143.99923,
+        371.1416,
+        485.89479,
+        381.1016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99923,
+            371.1416,
+            485.89479,
+            381.1016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "∆=first-orderinterstorydriftduetothedesignloads,mm.Where∆variesoverthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "∆ = first-order interstory drift due to the design loads, mm. Where ∆ varies over the"
+    },
+    {
+      "bbox": [
+        143.99524,
+        382.5416,
+        486.1871,
+        392.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99524,
+            382.5416,
+            486.1871,
+            392.5016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "planareaofthestructure,∆shallbeaveragedriftweightedinproportiontovertical"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "plan area of the structure, ∆ shall be average drift weighted in proportion to vertical"
+    },
+    {
+      "bbox": [
+        144.00023,
+        394.0616,
+        294.71438,
+        404.0216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00023,
+            394.0616,
+            294.71438,
+            404.0216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "loador,alternatively,maximumdrift."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "load or, alternatively, maximum drift."
+    },
+    {
+      "bbox": [
+        143.99524,
+        411.5816,
+        238.26779,
+        421.5416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99524,
+            411.5816,
+            149.52248,
+            421.5416
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "L"
+        },
+        {
+          "bbox": [
+            162.12074,
+            411.5816,
+            238.26779,
+            421.5416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=storyheight,mm"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "L = story height, mm"
+    },
+    {
+      "bbox": [
+        144.00023,
+        429.1016,
+        486.06786,
+        439.0616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00023,
+            429.1016,
+            486.06786,
+            439.0616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Thisadditionallateralloadshallbeconsideredindependentlyintwoorthogonal"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "This additional lateral load shall be considered independently in two orthogonal"
+    },
+    {
+      "bbox": [
+        144.00023,
+        440.6216,
+        185.8571,
+        450.5816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00023,
+            440.6216,
+            185.8571,
+            450.5816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "directions."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "directions."
+    },
+    {
+      "bbox": [
+        125.9995,
+        458.1416,
+        485.88807,
+        468.1016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9995,
+            458.1416,
+            485.88807,
+            468.1016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(c)Thenon-swayamplificationofbeam-columnmomentsisconsideredbyapplyingthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "(c) The non-sway amplification of beam-column moments is considered by applying the"
+    },
+    {
+      "bbox": [
+        143.99923,
+        469.5416,
+        377.15155,
+        479.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99923,
+            469.5416,
+            377.15155,
+            479.5016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "B1amplifierofSec10.3.2.1tothetotalmembermoments."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 48,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "B1 amplifier of Sec10.3.2.1 to the total member moments."
+    },
+    {
+      "bbox": [
+        125.9985,
+        493.4216,
+        296.41778,
+        503.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9985,
+            493.4216,
+            296.41778,
+            503.3816
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "10.4DesignofMembersforTension"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 29,
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "10.4 Design of Members for Tension"
+    },
+    {
+      "bbox": [
+        125.9999,
+        512.1415,
+        486.12857,
+        522.1015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            512.1415,
+            486.12857,
+            522.1015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ThisSectionappliestosteelmemberssubjecttoaxialtensioncausedbystaticforcesacting"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 79,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "This Section applies to steel members subject to axial tension caused by static forces acting"
+    },
+    {
+      "bbox": [
+        125.9999,
+        523.5415,
+        235.30579,
+        533.5015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            523.5415,
+            235.30579,
+            533.5015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "throughthecentroidalaxis."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "through the centroidal axis."
+    },
+    {
+      "bbox": [
+        125.9999,
+        541.3015,
+        264.40077,
+        551.2615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            541.3015,
+            264.40077,
+            551.2615
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "10.4.1SlendernessLimitations"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "10.4.1 Slenderness Limitations"
+    },
+    {
+      "bbox": [
+        125.9989,
+        553.4215,
+        485.94596,
+        563.3815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9989,
+            553.4215,
+            485.94596,
+            563.3815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Themaximumslendernesslimitfordesignofstructuralmembers(exceptcables"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "The maximum slenderness limit for design of structural members (except cables"
+    },
+    {
+      "bbox": [
+        125.99591,
+        564.8305,
+        486.02816,
+        575.3905
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99591,
+            564.9415,
+            241.47925,
+            574.9015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "andhangerrods)intensions"
+        },
+        {
+          "bbox": [
+            237.72023,
+            564.8305,
+            242.0943,
+            575.3905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "("
+        },
+        {
+          "bbox": [
+            241.57227,
+            564.9415,
+            246.54281,
+            574.9015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "h"
+        },
+        {
+          "bbox": [
+            242.15988,
+            564.8305,
+            249.51676,
+            575.3905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "<"
+        },
+        {
+          "bbox": [
+            246.61247,
+            564.9415,
+            251.02631,
+            574.9015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "a"
+        },
+        {
+          "bbox": [
+            249.47993,
+            564.8305,
+            255.08717,
+            575.3905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            251.05257,
+            564.9415,
+            256.5798,
+            574.9015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ll"
+        },
+        {
+          "bbox": [
+            255.23998,
+            564.8305,
+            260.40455,
+            575.3905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "/"
+        },
+        {
+          "bbox": [
+            259.21498,
+            564.9415,
+            264.18552,
+            574.9015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "b"
+        },
+        {
+          "bbox": [
+            260.39756,
+            564.8305,
+            265.41457,
+            575.3905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "_"
+        },
+        {
+          "bbox": [
+            264.26008,
+            564.9415,
+            268.67392,
+            574.9015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "e"
+        },
+        {
+          "bbox": [
+            265.562,
+            564.8305,
+            269.93607,
+            575.3905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": ")"
+        },
+        {
+          "bbox": [
+            271.22027,
+            564.9415,
+            486.02816,
+            574.9015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "300unlessitisjustifiedbyacomprehensivedynamic"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 75,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "and hanger rods) in tension s(h<a=ll/ b_e) 300 unless it is justified by a comprehensive dynamic"
+    },
+    {
+      "bbox": [
+        125.9958,
+        575.5933,
+        485.94983,
+        586.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9958,
+            576.3415,
+            214.37586,
+            586.3015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "analysis(including2"
+        },
+        {
+          "bbox": [
+            214.43944,
+            575.5933,
+            220.91341,
+            582.0733
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 6.48,
+          "text": "nd"
+        },
+        {
+          "bbox": [
+            225.95921,
+            576.3415,
+            485.94983,
+            586.3015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ordereffectsifapplicable)thatahigherslendernessratiois"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 6.48
+        },
+        {
+          "characters": 73,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "analysis (including 2nd order effects if applicable) that a higher slenderness ratio is"
+    },
+    {
+      "bbox": [
+        125.9968,
+        587.8615,
+        174.45555,
+        597.8215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9968,
+            587.8615,
+            174.45555,
+            597.8215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "satisfactory."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 13,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "satisfactory."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 42,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 10"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 786,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "3834 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   10.3.2.2.2 Design by first-order analysis  Required strengths are permitted to be determined by a first-order analysis, with all members designed using  K = 1.0, provided that (a) The required compressive strengths of all members whose flexural stiffnesses are considered to contribute to the lateral stability of the structure satisfy the following limitation: iH(cid:29)—0.5H% (6.10.9) Where, i=1.0(LRFD)            α=1.6 (ASD) H(cid:29)= required axial compressive strength under LRFD or ASD load combinations H%= member yield strength (=(cid:1) %), N. (b) All load combinations include an additional lateral load, Ni , applied in combination with other loads at each level of the structure, where 3(cid:3)=2.1¯∆)±S(cid:3)œ0.0042S(cid:3) (6.10.10) Yi  = gravity load from the LRFD load combination or 1.6 times the ASD load combination applied at level i, N Δ/L = the maximum ratio of ∆ to L for all stories in the structure ∆ = first-order interstory drift due to the design loads, mm. Where ∆ varies over the plan area of the structure, ∆ shall be average drift weighted in proportion to vertical load or, alternatively, maximum drift. L     = story height, mm This additional lateral load shall be considered independently in two orthogonal directions. (c) The non-sway amplification of beam-column moments is considered by applying the B1 amplifier of Sec10.3.2.1 to the total member moments. 10.4 Design of Members for Tension This Section applies to steel members subject to axial tension caused by static forces acting through the centroidal axis. 10.4.1 Slenderness Limitations The maximum slenderness (<=/_)limit for design of structural members (except cables and hanger rods) in tension shall be 300 unless it is justified by a comprehensive dynamic analysis (including 2nd order effects if applicable) that a higher slenderness ratio is satisfactory.    BNBC 2020Part VIChapter 10",
+  "raw_text": "3834 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n10.3.2.2.2 Design by first-order analysis\nRequired strengths are permitted to be determined by a first-order analysis, with all\nmembers designed using K = 1.0, provided that\n(a) The required compressive strengths of all members whose flexural stiffnesses are\nconsidered to contribute to the lateral stability of the structure satisfy the following\nlimitation:\n(6.10.9)\nWhere, iH(cid:29) —0.5H%\n(LRFD) (ASD)\ni =1.0 α=1.6\n= required axial compressive strength under LRFD or ASD load combinations\nH(cid:29)\n= member yield strength (= ), N.\nH% (cid:1) %\n(b) All load combinations include an additional lateral load, Ni , applied in combination\nwith other loads at each level of the structure, where\n(6.10.10)\n∆\n3(cid:3) =2.1¯ ±S(cid:3) œ0.0042S(cid:3)\n)\nY = gravity load from the LRFD load combination or 1.6 times the ASD load\ni\ncombination applied at level i, N\nΔ/L = the maximum ratio of ∆ to L for all stories in the structure\n∆ = first-order interstory drift due to the design loads, mm. Where ∆ varies over the\nplan area of the structure, ∆ shall be average drift weighted in proportion to vertical\nload or, alternatively, maximum drift.\nL = story height, mm\nThis additional lateral load shall be considered independently in two orthogonal\ndirections.\n(c) The non-sway amplification of beam-column moments is considered by applying the\nB1 amplifier of Sec10.3.2.1 to the total member moments.\n10.4 Design of Members for Tension\nThis Section applies to steel members subject to axial tension caused by static forces acting\nthrough the centroidal axis.\n10.4.1 Slenderness Limitations\nThe maximum slenderness limit for design of structural members (except cables\nand hanger rods) in tension s(h<a=ll/ b_e) 300 unless it is justified by a comprehensive dynamic\nanalysis (including 2nd order effects if applicable) that a higher slenderness ratio is\nsatisfactory.\nBNBC 2020 Part VI Chapter 10",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

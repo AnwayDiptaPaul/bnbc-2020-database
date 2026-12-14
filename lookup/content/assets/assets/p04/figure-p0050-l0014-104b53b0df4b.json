@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    125.9999,
+    510.9417,
+    485.96088,
+    520.9017
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 14,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p04:figure:4.4.1:at:pdf-0050-line-0014-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "4.4.1",
+  "official_reference_id": "bnbc:2020:p04:figure:4.4.1",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 4,
+  "pdf_page": 50,
+  "raw_line_sha256": "101052e441dceb950851fdb682fb7fb01fa4d10068851e9fee2e20cbf8834ff3",
+  "raw_page": "raw/part-04/page-0050.json",
+  "raw_page_sha256": "dde5c4b82bfe053c69294225138add7c53b0a750f6fae0f40c9b7f9eba2dc8ce",
+  "raw_text": "Figure 4.4.1 Typical diagram for standpipe and hose system connected directly to",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p04/figure-p0050-l0014-104b53b0df4b.png",
+    "pdf_page": 50,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "2a697ca16f897ddc92a7fa068a01ee66f355bc29c7be321641d5841e7ae9cbcb",
+    "source_pdf_sha256": "424375fd72f2db6f01111398a41fb13c88d841323299c34d3d49bdba53464a05",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p04",
+  "source_pdf_sha256": "424375fd72f2db6f01111398a41fb13c88d841323299c34d3d49bdba53464a05",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p04:chapter:4:clause:4.2.2.1"
+  ],
+  "text_offset": 0
+}

@@ -1,0 +1,36 @@
+- [2.7(c) · Electrical, Gas and Hvac Services (c) · (c) For large assembly areas, department](../records/3e/3e9696c37af36fe1842e33f5ec785d21f280d0580d8c4b6824401c07907caa29.json) · PDF 16
+- [2.8 · Surface Finishes](../records/ff/ffa8a3417a9d99d15875611d29bfd0d2ea51f3494205c44b955c87f4d82e3c1f.json) · PDF 16
+- [2.8(a) · Surface Finishes (a) · (a) The fire susceptibility of various types of surface f](../records/8f/8fe1b574799949e62dfb9f5fb1fcd2443e15740a1abe8e94d98b7a214df7643a.json) · PDF 16
+- [2.8(b) · Surface Finishes (b) · (b) Interior finish of walls and ceilings shall have a fl](../records/6b/6bb6ef87d1f2ed5c7773b318eb8912a8e44131275d40ff15586a1e8997e26787.json) · PDF 16
+- [2.9 · Glazing Assemblies](../records/f6/f66e73a93258eca63f6e273f5a1bb1100d898e14069d6d416ac04b616d0e436e.json) · PDF 18
+- [2.10 · Skylights](../records/b9/b99866f7fb7872eb34117d56519aa60cc205bec8b07d1e1ba68242c5cac45659.json) · PDF 19
+- [2.11 · Fire Lifts](../records/71/71bbeb3477777965d24ecd93a5f6b66736de686f8810f667f8161a6075396d04.json) · PDF 20
+- [2.12 · Utilities (Occupancy L) and Exempted Quantities of Hazardous](../records/b1/b1b570cea17f8bc1d91a3ef8d8014311a5d102d115c1a18cf181208a5d310f19.json) · PDF 21
+- [2.12.1 · Occupancy A: Residential](../records/8f/8fd07bbd79d1273709c3e3cab010396d026601351ca827930db968102f22b899.json) · PDF 21
+- [2.12.2 · Occupancy B: Educational](../records/b6/b667330d9b0e532630bcaf284877652867ca09af49d6952f4ce457cc65aeca8f.json) · PDF 21
+- [2.12.3 · Occupancy C: Institutional](../records/85/859d1fdacdf0e3ce9fa229cc50f291177c697080b206a21946cc9758e2e79755.json) · PDF 22
+- [2.12.4 · Occupancy D: Health Care](../records/e6/e60db6178400af238f7b358df7db632d39af3b0435e78917d7e36a58a0449e09.json) · PDF 22
+- [2.12.5 · Occupancy E: Business](../records/91/918b9159c28f1b57a5ad81c7b6b3514766ff1b01b2bed15cf57e69b39c98ea1c.json) · PDF 22
+- [2.12.6 · Occupancy F: Mercantile](../records/a9/a9b828a2c0e0fef57f5bad56e2282e6a605b55f9dc8591774936c59a71c8c7a3.json) · PDF 22
+- [2.12.7 · Occupancy G: Industrial](../records/8a/8a81b2e34817ebbf4b9a1aa5557fc4ba8485ecf7e081d0969761997eec35ff6a.json) · PDF 22
+- [2.12.8 · Occupancy H: Storage](../records/1f/1fb6a8ea2be631d0015146d90a5873e862dd8e0d5de03647c2d1f2d6e889c7f9.json) · PDF 23
+- [2.12.9 · Occupancy I: Assembly](../records/c0/c0a70f2387d86b0a48a3ed8082070255ff534da6fe47a49e8366d2a349190666.json) · PDF 23
+- [2.12.10 · Occupancy J: Hazardous](../records/61/617428e165b3f83221f771cc3479715550c70101f128950149b9430059014114.json) · PDF 24
+- [2.12.11 · Occupancy K: Garage](../records/de/de6c1a0e3a3b31dc0f67bfef944ddde06fcd32f2fa873fbabedf196b209170e2.json) · PDF 24
+- [2.12.12 · Occupancy L: Utility](../records/25/252cae640f2ba69016ff0782bfe80cd0f9180e0ed0299f217aa5720012eaf2a6.json) · PDF 24
+- [2.12.13 · Occupancy M: Miscellaneous Buildings](../records/43/434d92414f15443c7fe376ab5a9b7ae88557373b148619bb0ad58a1df220864f.json) · PDF 24
+- [2.13 · RELATED APPENDIX](../records/24/242023b7ac57a86d70d2c10e9f3325ce5d4ad7abaf0c48ff7f0998cfe5579fdd.json) · PDF 24
+- [3.1 · scope](../records/33/33d44d1d5b042bed18b4dd8cfec472bee3dbc4f294b48979b00bc5fc24d17730.json) · PDF 25
+- [3.2 · Components of Means of Egress](../records/5c/5c1823c507bad9b07c3fa90bb616c10a760fe58d812e3f30e6259706b215be76.json) · PDF 25
+- [3.2.1 · A means of egress is an evacuation system with the provisions of reentry for](../records/96/964644966a3adfb66d97cc63e15ecc2ae44c0dc2cc085b8f057ce509e10b68ab.json) · PDF 25
+- [3.2.2 · The parts of the means of egress consist of any of the following exit](../records/9b/9ba1d3ac7a009341b70cc383fe0915bc5dd071e73ce6df87ce5638ec3014de30.json) · PDF 26
+- [3.2.3 · Generally lifts, escalators and moving walks shall not be regarded as](../records/c4/c4020c2fee8cee26c112059f03d5819046a99cb74bf25bfeebc41dbffa82aafa.json) · PDF 26
+- [3.2.4 · Means of Escape: A way out of a building or structure that does not conform to](../records/10/10f683d79f12a3e1694fea64fca1e6fb4738cfcf6db40026456eed6a51738b40.json) · PDF 26
+- [3.3 · General Requirements](../records/c2/c2c6f303f4005a5b7c7cc840e219fe5c6a2096340bd384a8e2d99742fba46759.json) · PDF 26
+- [3.3.1 · Design considerations or assumptions:](../records/35/3519b3e0831d34a0e874854684ad326a223d0e6c1b96d34b7e34f6466979e4ad.json) · PDF 26
+- [3.3.2 · All buildings constructed for human occupancy or control areas or storages shall](../records/24/24909effcd9adbed2031ffc72aba2a6fbaaf853c070ed00ec8f9ddd73e915fc1.json) · PDF 27
+- [3.3.3 · Exits shall not be used for any other purpose at any time that would obstruct th](../records/4d/4dcc9a13f51996321e4ced3b89d81d39769738e942937735acbdeaea86fd5414.json) · PDF 27
+- [3.3.4 · Where corridors or passages are components of exits shall not be designed or](../records/88/8891b495ff13258ec0a5820462b5a1a732cd0cdc83b43bbff183059a58a681be.json) · PDF 27
+- [3.3.5 · Preferences of levels of walking surfaces in the means of egress shall be more](../records/66/667cfcb5641cb0b7fb793e4a7418db2eee45d659567b49273d8ae7c16017bc0c.json) · PDF 27
+- [3.3.6 · From the exit access all exits shall be clearly visible. Corridors and passages](../records/0b/0b17d92ab7af88211fbe877af80137997bcb4cc140c859f8d1dac9febe8bb6a0.json) · PDF 28
+- [3.3.7 · The owner or lessee of all new and existing buildings shall be responsible to](../records/53/53038d4dec9d1d1f0b3b08c9ce13b2e105e50d2716251f814e3805447af8fe03.json) · PDF 28

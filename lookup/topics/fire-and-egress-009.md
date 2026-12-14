@@ -1,0 +1,42 @@
+# fire-and-egress
+
+- [Protective opening leads to an exit shall be fire doors or fire windows or a fire](../records/8e/8e7d0ff00da6e34c52fdc06a269ac0ca8d36dd8673cad732a6373450d3fa3d3f.json) · `bnbc:2020:p04:chapter:3:clause:3.7.5`
+- [Rate of Water Flow For Fire Protection In Tall Building](../records/64/6496958f4b063448a046c36da60363d1fee91627a54c8e466447e0d09ef97c15.json) · `bnbc:2020:p04:chapter:4:clause:4.5`
+- [Restricting Horizontal and Vertical Spread of Fire](../records/86/86a45e5f811f20a042e2c7bc28d0bf85489f10f351d4069b7c58730752abbdcc.json) · `bnbc:2020:p03:chapter:3:clause:3.1.9`
+- [Revolving doors shall not be used as a means of exit in assembly, educational or](../records/13/131a35e4a2a279057692635ba1d7ef914951faef7dbc7e35003c8dfa4911cc45.json) · `bnbc:2020:p04:chapter:3:clause:3.9.7`
+- [Shaft and Exit Enclosure](../records/78/78d2b22d037ed2c7138424b4ec841852b1e8ab5e3e6c4b0f28d10ba203cd0973.json) · `bnbc:2020:p03:chapter:2:clause:2.5.8`
+- [Shaft and Exit Enclosure](../records/fc/fce95e12992361bd7612980d25297f20fc62f878392a3c79cde07b93eb02f7d6.json) · `bnbc:2020:p03:chapter:2:clause:2.6.6`
+- [Shaft and Exit Enclosures](../records/a9/a9266e5cf53ecf678d7fe3f04a26313d2d48c799ff729eda0837ac3ba1264803.json) · `bnbc:2020:p03:chapter:2:clause:2.14.8`
+- [Shaft and Exit Enclosures](../records/15/15b359cbd05832dac93db17f5be1d926afd3f046539b211576b564f44ba60eae.json) · `bnbc:2020:p03:chapter:2:clause:2.17.5`
+- [Smoke and Heat Vents (b) · (b) Where exit access travel distance is more than 23 m, smoke and heat vents](../records/c4/c4b848de3689bfdd523a05b1577c71d2df902c2bd36ecddcee5901c14404cf66.json) · `bnbc:2020:p04:chapter:2:clause:2.6:marker:b:pdf-0015-line-0012`
+- [Smoke and Heat Vents (f) · (f) Fire Vents requirements for Industrial and Storage Buildings are given in](../records/79/791758d8a1ab653097cb5cd3ec48fd30c52137d87267b5f9b483d4f621ad4487.json) · `bnbc:2020:p04:chapter:2:clause:2.6:marker:f:pdf-0015-line-0024`
+- [Source of Power: Supply of power to one of the lamps for exit signs shall be](../records/52/527cc721875d6f88fb2821a6455098da89bf69bd6f169a1a0707db52245bf0f7.json) · `bnbc:2020:p04:chapter:3:clause:3.16.1.4`
+- [Spiral stairways shall be permitted where occupant load shall not more than](../records/a5/a57c945dd88febe2955c1d329bd6b8231ec617bfc83424edcca4639d7fac54ca.json) · `bnbc:2020:p04:chapter:3:clause:3.10.7.3`
+- [Structural Design for Fire Conditions](../records/6c/6c548e14bae4e71de17dfb7f9d358b8e8b29d295f42458749a62dd24d6128481.json) · `bnbc:2020:p06:chapter:10:clause:10.18`
+- [Structural Design for Fire Conditions by Analysis](../records/d3/d32805880971692d151d5036879faa21c074863fe08a8e7b16003e52d189948b.json) · `bnbc:2020:p06:chapter:10:clause:10.18.2`
+- [Supervision of Fire Safety and Emergency Action and Plans](../records/27/279cb6dc94425afbf89d3a5c59be2cd41800211081ab20d84e51df9dd7f188de.json) · `bnbc:2020:p04:appendix:A:clause:A.3`
+- [Surface Finishes (a) · (a) The fire susceptibility of various types of surface finishes shall be determined](../records/8f/8fe1b574799949e62dfb9f5fb1fcd2443e15740a1abe8e94d98b7a214df7643a.json) · `bnbc:2020:p04:chapter:2:clause:2.8:marker:a:pdf-0016-line-0021`
+- [Temperatures in structural systems under fire conditions](../records/15/15a6bd99815f9437b76c4e0841ade5f202ded7e6622e28d0f238e345df7d3ce7.json) · `bnbc:2020:p06:chapter:10:clause:10.18.2.2`
+- [The ability to suppress fire based on the installation of automatic sprinkler and](../records/e1/e1d5e374810ba04b23a44a4b60bfdd51da5df7cab73b6509da8919f7af2daf44.json) · `bnbc:2020:p09:chapter:2:clause:2.1.2.14`
+- [The capacity of egress components shall be complied with the occupant load of](../records/f4/f4ac0b7e47a3fa2b65069283f75e663391a4ad10acdf8c973708afaf3b2ee245.json) · `bnbc:2020:p04:chapter:3:clause:3.6.1`
+- [The configuration, characteristics and support features for means of egress in](../records/d8/d8f14074ba6431dc2c14303de4db9c32e175759d732a86f716f258eadb3471ca.json) · `bnbc:2020:p09:chapter:2:clause:2.1.2.11`
+- [The exterior walls of a building shall have a fire resistance and opening](../records/69/698ffe73ed8ce716e4f1fa5e5c81a218381b12f2114276ee9d16780e32236633.json) · `bnbc:2020:p03:chapter:2:clause:2.4.1.3`
+- [The fire door between compartments serving as horizontal exit shall be so](../records/11/1162395709ef95745ab5b04c00af9894c4ca3811ce56be268bc710aa3c637e9c.json) · `bnbc:2020:p09:chapter:2:clause:2.1.2.5`
+- [The fire protection system shall be designed for their effective use either by](../records/90/90b30258992694bdb7d5e4277b2e3b66e78e2902fe89f932fdae3df961ff9460.json) · `bnbc:2020:p04:chapter:4:clause:4.2.3.1`
+- [The fire resistance of the wall used for compartmentalization of a building shall](../records/5b/5b03cc774658a8fc8ff1e9917b4f55dd1526333ce32e9ba04dcca9c99a9ec04c.json) · `bnbc:2020:p09:chapter:2:clause:2.1.2.3`
+- [The fire safety and evacuation plan shall designate a fire safety director, a number](../records/ef/efca87ba91a316a43376ee6193faa7a39429f4bca78ea8b328bc4413f29ce4c9.json) · `bnbc:2020:p04:appendix:A:clause:A.4.1`
+- [The fire safety requirement shall take into consideration the structural fire](../records/22/2274d44edee17168411bde460119a4321ff7e3a273fb08f60708c878cfc645b3.json) · `bnbc:2020:p09:chapter:2:clause:2.1.2.2`
+- [The floor/ceiling shall be of such construction that the fire resistive integrity](../records/ac/ac755c128215baa6976309e38c894f1985d8d4678bf584f0a5ca8f8fcd29a0aa.json) · `bnbc:2020:p09:chapter:2:clause:2.1.2.6`
+- [The following recommendations for fire protection system specified in Sections](../records/98/989970160c0a78845cdcf50880a19361e967c1e788d3107a7e90656248028fe2.json) · `bnbc:2020:p04:chapter:5:clause:5.2.4`
+- [The horizontal exits shall be protected from the area of incidence by](../records/63/639b723368b530a60df0c5de1e84350b33049a083c09a79271886e02656be9c3.json) · `bnbc:2020:p04:chapter:3:clause:3.12.2`
+- [The least dimension of landings or platforms in exit stairways shall not be less](../records/4e/4ee3082fb1ef7138165e10b761d716f2b6f33df9bbc70d7b7ec3de04d9e21efa.json) · `bnbc:2020:p04:chapter:3:clause:3.10.2`
+- [The lettering, arrows and other symbols of exit signs shall be written with](../records/16/16229e7c9bc8535bb745447123faf451c44d19417171c648aa1d90dd4cecca05.json) · `bnbc:2020:p04:appendix:A:clause:A.5.1`
+- [The means of exit and exit access in buildings requiring more than one exit shall](../records/b7/b7fb980ca182d999e3e5c5bbdd666d6d15c932964df47eab220255b80e03f5f3.json) · `bnbc:2020:p04:chapter:3:clause:3.16.4`
+- [The minimum fire resistance rating of the walls forming a smoke proof](../records/f6/f686822bc6075bdf2379cf4fec12037ab4b9b78b1acce34b207b35c869f777a1.json) · `bnbc:2020:p04:chapter:3:clause:3.13.4`
+- [The minimum width of exit ramps shall not be less than that width required for](../records/20/204657328ea9630b06a1aba3988d4dae9ac31294e30b84dc3adb7f41022681bc.json) · `bnbc:2020:p04:chapter:3:clause:3.11.2`
+- [The number of exits shall be determined as per provisions of Sec 3.6, Tables](../records/b6/b65877f0a88121edc200aab70c4e1c993e46ca69fe66d19b37e3c4c543eb029c.json) · `bnbc:2020:p04:chapter:3:clause:3.14.1`
+- [The owner or designated agent or occupant of a property in which fire portable](../records/1a/1a5bbd2e8118c886467db596f1950537aabb81c6d5625539b75112aaa710a038.json) · `bnbc:2020:p04:chapter:4:clause:4.4.6`
+- [The parts of the means of egress consist of any of the following exit](../records/9b/9ba1d3ac7a009341b70cc383fe0915bc5dd071e73ce6df87ce5638ec3014de30.json) · `bnbc:2020:p04:chapter:3:clause:3.2.2`
+- [The presence of and reliability of means of egress emergency lighting system](../records/83/8373644e6c8905c9b49c37869032c27880bfcc1b9e0bca40499cd4d153117cf7.json) · `bnbc:2020:p09:chapter:2:clause:2.1.2.13`
+- [The required width of exit stairways shall be computed in accordance with the](../records/66/6615ad948631732de7a1cf33e97fedf8e187c71d6d3202d90e5950353be2f1f8.json) · `bnbc:2020:p04:chapter:3:clause:3.10.1`
+- [The shaft and exit enclosures shall satisfy the fire protection requirements as](../records/d1/d1e9da9ab5673a3861b1db43757fc5b5992d025b4e79dfd72fe18899b41f2264.json) · `bnbc:2020:p09:chapter:2:clause:2.1.2.10`

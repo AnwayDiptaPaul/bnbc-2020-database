@@ -1,0 +1,36 @@
+- [8.1.6.3 · For compression members, the clear distance between longitudinal](../records/ba/baa5f7b89bc0add3a23b7ff2dd186fb9d60d5e3a6ba3dba6e55abe65c9ecbef4.json) · PDF 601
+- [8.1.6.4 · Clear distance limitation between bars shall apply also to the clear](../records/e8/e810f16a581d7613e32f013a6bc57c328e7f60e09c85855e160fa4f1b1a5e5e5.json) · PDF 601
+- [8.1.6.5 · In walls and one-way slabs the maximum bar spacing shall not be](../records/09/09be6603d2e1048d1ea53df5d41d96d5b21b456bf19b7189e65bfa954443a3d4.json) · PDF 601
+- [8.1.6.6 · For two-way slabs, maximum spacing of bars shall not exceed twice](../records/8b/8b5bb29381c01bc369b5569ec52974b655095cde7c4651e73f1de633ae79163f.json) · PDF 601
+- [8.1.6.7 · For temperature steel, maximum spacing shall not exceed 5 times the](../records/4b/4ba3deb1aa2cd77e00ad90361a523d89883c6e0437a605827bed1dbfbb6a8341.json) · PDF 601
+- [8.1.6.8 · Bundled bars](../records/60/606118ec261e8787a14703337e0a8dca41c5b27d82f842850f8645ceaeb342e6.json) · PDF 601
+- [8.1.7 · Exposure Condition and Cover to Reinforcement](../records/03/036b85c0d4aaf849856d81da414041c994daabec211f0fce67662e57dabe2567.json) · PDF 602
+- [8.1.7.1 · The nominal concrete cover to all reinforcement (including links),](../records/fe/fe0dea36def4265325c8f73807ef1ff54afa37b85d88e2833de45a2555a9e905.json) · PDF 602
+- [8.1.7.2 · Cast-in-place concrete](../records/92/9289047f0a61229ce411aa68894f13cbf07716686c2ca31cf49de0b7fa2c40c0.json) · PDF 602
+- [8.1.7.3 · Precast concrete (manufactured under plant control conditions) :](../records/cc/cc83df5b9a190bcb53be2c691213033f17c63a243365ca064fe97aa01d5cfc96.json) · PDF 603
+- [8.1.7.4 · For concrete cast against and permanently exposed to earth, minimum](../records/96/96ad2bb33a0ddc9ea8f77f6cbec87b9c01abac5c7ef81187b7da3ff801a3b1c8.json) · PDF 604
+- [8.1.7.5 · Bundled Bars: Minimum concrete cover shall be equal to the](../records/5d/5d4a196bed54e61035f3a03bdd2e185019d290008221d5fc0b4d83c6edb57bea.json) · PDF 604
+- [8.1.7.6 · Future Extension: Exposed reinforcement, inserts, and plates intended](../records/cc/ccf7c122da91c36374673fa4965c831b27a027de2aa543b720437304a6ca6fdc.json) · PDF 604
+- [8.1.7.7 · Fire Protection: If a thickness of cover for fire protection greater than](../records/31/317818748ca4cb1fb06d15cefdd699a7db5d56be0a44b50fbcc71901ff6be8d3.json) · PDF 604
+- [8.1.7.8 · Corrosive Environments: If a thickness of cover for corrosive](../records/5b/5bde37f018cdec0d54f393850e32d531ad43166bea2a1adcfc2a165fd583e57d.json) · PDF 604
+- [8.1.8 · Reinforcement Details for Columns](../records/c4/c4825b2bc7e4ac7ebd8503fbd0be9d3fac6c03e744b6c46d0ceb61f614c718fa.json) · PDF 605
+- [8.1.8.1 · Offset Bars: Offset bent longitudinal bars shall conform to the](../records/01/01878c71b6c0729d209b1ab73a7a417b158bf52b6ef0c7a8c6e2926d28c359f5.json) · PDF 605
+- [8.1.8.2 · Steel Cores: Load transfer in structural steel cores of composite](../records/d6/d66c2735d3999bfd4ba2447ec41e3b734ec08406fa3ffca9e5939539b091c111.json) · PDF 605
+- [8.1.9 · Lateral Reinforcement for Columns](../records/12/12dcdfa8b0c64579d01a895ab37337484233b2c86eb94a78ffd07abc42bedb7e.json) · PDF 606
+- [8.1.9.1 · Lateral reinforcement for compression members shall conform to the](../records/66/668799a53e594f05d01428a95ebdd5346f00df92f7545853eed5f320a86fe79d.json) · PDF 606
+- [8.1.9.2 · Lateral reinforcement requirements for composite columns shall](../records/3f/3f36619bc76bdfdc525e65c7421aa79e0f23a8a70b322def52ea3d2e2c231eeb.json) · PDF 606
+- [8.1.9.3 · Spirals: Spiral reinforcement for columns shall conform to Sec 6.3.9.3](../records/ff/ff579f506c3c5c2bf59a67cba391d8acf6c27c72eb37451a091ff27663aafc84.json) · PDF 606
+- [8.1.9.4 · Ties: Tie reinforcement for compression members shall conform to the](../records/6e/6e5a917eb20ea5cf23490ce1a112ab3ba796a341fc56578351165a0e0867675f.json) · PDF 606
+- [8.1.10 · Lateral Reinforcement for Beams](../records/b0/b0ac5aec4b632296f16e97c337e013c6f7364cbf3b57d0e591fe86eea0c05b04.json) · PDF 607
+- [8.1.10.1 · Compression reinforcement in beams shall be enclosed by ties or](../records/bf/bfbc2138b10784639fe9a250231fc28e1e4d2f735780860d6ffbfd3209a0a422.json) · PDF 607
+- [8.1.10.2 · Lateral reinforcement for flexural framing members subject to stress](../records/81/819c1cfab9595c5166790ded2a9095559a1bc70e1ab76de092ec95b797b45d33.json) · PDF 607
+- [8.1.10.3 · Closed ties or stirrups shall be formed in one piece by overlapping](../records/75/7551d610d3cf7fa307729626e4cad88c36baee184e8246e7703cc8dab278572f.json) · PDF 607
+- [8.1.11 · Shrinkage and Temperature Reinforcement](../records/f6/f65ad545ed297e6ea11ad201cd0ae244f8c883e205e1e2d3541b1fd538ffc262.json) · PDF 607
+- [8.1.11.1 · Where the flexural reinforcement extends in one direction only,](../records/32/322968cc7ec960a149a0730fe27057d6dc7a3b37fb0941e5f9ee2b3a54b92b3d.json) · PDF 607
+- [8.1.11.2 · Deformed reinforcement conforming to Sec 5.3.2 Chapter 5 shall be](../records/6b/6b1b26f20e3d4b17dcf94cd62e432f855aa8f6f549d4d2fe14fd4527e355543e.json) · PDF 608
+- [8.1.12 · Requirements for Structural Integrity](../records/c7/c7718458fd3614c740fea53123e6871759aec1f730719ff4860283e7e9d5b696.json) · PDF 608
+- [8.1.12.1 · In the detailing of reinforcement and connections, members of a](../records/a0/a03ff4ad71205257b7afe680d8d65308ae7a296236d7ab9592dd60a9d5df5105.json) · PDF 608
+- [8.1.12.2 · The minimum requirements for cast-in-place construction shall be:](../records/3a/3aa3c717e7b8a14ac826103ab0d77263b3d43c5bb87824cd5e4ad089cf98381d.json) · PDF 608
+- [8.1.12.3 · To effectively tie elements together, tension ties shall be provided in](../records/09/09b61d28b9a555aaed99ba0140dcd5e94eb4f66de0b0fcc97c5d248bfe0e72d1.json) · PDF 609
+- [8.1.13 · Connections](../records/2a/2a06331effceb88095f12d4d8845c78c053dc84253f2a9cb54125e93590da9c1.json) · PDF 609
+- [8.1.13.1 · Enclosure shall be provided for splices of continuing reinforcement](../records/1d/1dbc3f54db13973fe769a9d431522aac7b7c107ce124826655988d2af590dc0d.json) · PDF 609

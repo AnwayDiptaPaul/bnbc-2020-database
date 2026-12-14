@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    231.23956,
+    624.8215,
+    380.71035,
+    634.7815
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 17,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.23:at:pdf-0206-line-0017-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.23",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.23",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 206,
+  "raw_line_sha256": "eb31e82205d2a60a9763c4571a9e672ab46c70741f903543f21405025e602683",
+  "raw_page": "raw/part-03/page-0206.json",
+  "raw_page_sha256": "2fb3841aa3a89d295960bf87e0882db6a4c17a35524ecb925b29d09f7ed8fe4f",
+  "raw_text": "Figure 3.D.23 Handrail in stairway",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0206-l0017-5d7f7d7c28fd.png",
+    "pdf_page": 206,
+    "pixel_bbox": [
+      383,
+      1460,
+      1443,
+      1905
+    ],
+    "pixels": [
+      1060,
+      445
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "6eee1e4d32f659795182b289c584efef07743c36938de077ab2b9b6d6863df80",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    127.8,
+    486.96,
+    480.96,
+    634.7815
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.13"
+  ],
+  "text_offset": 0
+}

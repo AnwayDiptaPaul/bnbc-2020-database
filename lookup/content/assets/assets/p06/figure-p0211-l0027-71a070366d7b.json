@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    128.3999,
+    607.6951,
+    486.16034,
+    616.6951
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 27,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.2.31:at:pdf-0211-line-0027-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.31",
+  "official_reference_id": "bnbc:2020:p06:figure:6.2.31",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 211,
+  "raw_line_sha256": "1ec5fa82840052c16ab02ce6324a1a08c9b7ef59420de01562a701bad6f911de",
+  "raw_page": "raw/part-06/page-0211.json",
+  "raw_page_sha256": "01d241a3725777e3b387f63c03fa2027ad2018165da061b9a7dc4c064c9ab722",
+  "raw_text": "Figure 6.2.31 Normally incident breaking wave pressures against a vertical wall (space",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0211-l0027-71a070366d7b.png",
+    "pdf_page": 211,
+    "pixel_bbox": [
+      385,
+      1406,
+      1459,
+      1851
+    ],
+    "pixels": [
+      1074,
+      445
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "15ce1f49c3da7f49c98d03e4148c6580972cfaecdde45e33edefe1c7f4ee7b60",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    128.3999,
+    468.96,
+    486.16034,
+    616.6951
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.6.4"
+  ],
+  "text_offset": 0
+}

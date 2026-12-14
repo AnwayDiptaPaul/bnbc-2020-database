@@ -1,0 +1,29 @@
+{
+  "label": "Table 6.7.20",
+  "pdf_page": 586,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/12/p0586.webp",
+  "columns": [
+    "component",
+    "confined masonry",
+    "RC frame"
+  ],
+  "rows": [
+    [
+      "gravity and lateral system",
+      "masonry walls carry gravity and lateral demand with smaller confining tie members",
+      "frame beams, columns and connections carry gravity and lateral demand; infills do not carry gravity"
+    ],
+    [
+      "typical foundations",
+      "strip footing below wall and RC plinth band",
+      "isolated footings beneath columns"
+    ],
+    [
+      "sequence",
+      "masonry walls first, cast tie columns second, cast tie beams atop walls alongside floor or roof slab",
+      "frame first, then masonry infill placed later without bonding to frame members"
+    ]
+  ],
+  "verification": "Read three comparative rows, including all numbered construction stages."
+}

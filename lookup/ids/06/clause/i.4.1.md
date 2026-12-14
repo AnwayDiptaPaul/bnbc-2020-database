@@ -1,0 +1,1 @@
+- [The nominal strength of a tie, F , shall be taken as](../../../records/f4/f4d37bcbafb635993de165d39e862ef72cb88cb3e1b58ab7360b82ffea5e3794.json) · PDF 1225

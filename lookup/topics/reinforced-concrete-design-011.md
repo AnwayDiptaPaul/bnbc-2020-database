@@ -1,0 +1,42 @@
+# reinforced-concrete-design
+
+- [Structural members tested shall not have cracks indicating the](../records/b8/b82f237dc0d71f6dd3ccc8fcd4e50f44d8f8ac71d94572492b92cbe938079204.json) · `bnbc:2020:p06:chapter:6:clause:6.11.5.3`
+- [Structures and structural members shall be designed to have design](../records/ca/ca28fda19e2e6b8a059102c487de78e97ab15113412c7c31e6b4f79f80942125.json) · `bnbc:2020:p06:chapter:6:clause:6.1.3.3`
+- [Structures and structural members shall be designed to have design](../records/5d/5d56264d30a5eb7a6976081907cd64005cb1ff9978f1ede1f678e577c768cc92.json) · `bnbc:2020:p06:chapter:6:clause:6.2.1.1`
+- [Structures shall be designed to resist all applicable loads.](../records/5c/5c2f00d2a861c2db9e10f2de1b7f205e6bc95c586ce034ecaeb65d7daccca8f2.json) · `bnbc:2020:p06:chapter:6:clause:6.1.4.2:at:pdf-0423-line-0030`
+- [Successive span lengths center-to-center of supports in each direction](../records/05/053824b17eeee7a8a8043afd37fb24ff191816cdc9c3e359a76f1b6bfb578a0a.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.1.3`
+- [Tensile reinforcement shall be provided in two or more directions and](../records/01/01c17606e8e5681624a594a306ae06191d2c69491661f93779ad2c70e35aed05.json) · `bnbc:2020:p06:chapter:6:clause:6.9.4.2`
+- [Test load shall be applied in not less than four approximately equal](../records/02/027b2821d8a90e36d86f1d24f9acc2340a3788d3b1cabea967ae57a24d5b607c.json) · `bnbc:2020:p06:chapter:6:clause:6.11.4.2`
+- [That portion of negative and positive factored moments not resisted by](../records/09/0955823e1236170a1356fdf13e7a46343120b151294482e2ae5840c8e44f232d.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.6.1`
+- [The adequacy of connections to transfer forces between members](../records/6a/6a98340a1e14ef82ccb526810670b7d026685ccabad94f6014686d5f2d6bf602.json) · `bnbc:2020:p06:chapter:6:clause:6.10.6.1.1`
+- [The allowable bearing stress at the contact surface between](../records/e8/e82de49102cad42c67bdd06cca3298d155722ad98e03f04aa429e586938e1059.json) · `bnbc:2020:p06:chapter:6:clause:6.10.6.2.1`
+- [The area of shell reinforcement at any section as measured in two](../records/1c/1c9c610e7d2a6d054b282a6ef7966c5a300d605e5d0c3717d282dfd8fd96651b.json) · `bnbc:2020:p06:chapter:6:clause:6.9.4.3`
+- [The area of shell tension reinforcement shall be limited so that the](../records/93/93037ab3269176abcc17a144497ea4017e2c97c9658e338d2314bea872cdc0c6.json) · `bnbc:2020:p06:chapter:6:clause:6.9.4.5`
+- [The assumptions given in Sections 6.3.2.2 to 6.3.2.7, and satisfaction of](../records/3c/3c4df47c1188137bd44c96d8b23e36f5eae098e51d3c3cc8c5ff8d99f8061d12.json) · `bnbc:2020:p06:chapter:6:clause:6.3.2.1`
+- [The concrete is properly consolidated around the embedded item.](../records/26/26782a4c9c58ca10ef1eb7a699929cdaae8af1f94f924931f57e86d7dd2892f0.json) · `bnbc:2020:p06:chapter:6:clause:6.10.7.1.3`
+- [The cross section shall be constant over the height of the panel.](../records/6e/6e308f5bc28920d2a5c70678ba3549695660308d9dcf8c0a5ff7cea8f76e3c21.json) · `bnbc:2020:p06:chapter:6:clause:6.6.8.2.2`
+- [The direct design method of Sec. 6.5 shall not be used for design of](../records/af/af9eec1ff78ab0a480a59ebfe3c33aeb084ab0d11de7958e7c3c8ad1a6de6e2c.json) · `bnbc:2020:p06:chapter:6:clause:6.8.10.2`
+- [The effective length of a cantilever is its length to the face of the support](../records/4d/4dcd2402e47f4846fc0c3028443755b76452455532790f98c946c096fd7da1ca.json) · `bnbc:2020:p06:chapter:6:clause:6.1.6.5`
+- [The initial value for all applicable response measurements (such as](../records/80/804d3aed1ded7a0e8f502f163e96ae6cfbf1bb105e39744f8eb94239bd7679f4.json) · `bnbc:2020:p06:chapter:6:clause:6.11.4.1`
+- [The maximum usable strain at extreme concrete compression fiber shall be](../records/7f/7f7b10b7318b4b94f156e1cf03594601dc5ac4d07dd6e6a2bf4cac28f06c028c.json) · `bnbc:2020:p06:chapter:6:clause:6.3.2.3`
+- [The moment magnifier  shall be calculated as](../records/ab/ab761844d8a93d76029018f743f8500351a7120a5b0fed3401dda8d2635a3a5f.json) · `bnbc:2020:p06:chapter:6:clause:6.3.10.7.3`
+- [The moment shall be assumed to be about an axis perpendicular to the](../records/93/934b6427431d9716c84e6d63fc1098ef0a55d95c2065fc02728a5c3c28ec7e23.json) · `bnbc:2020:p06:chapter:6:clause:6.5.3.6.2`
+- [The portion of the structure tested shall show no evidence of failure.](../records/df/df667c529358c52f9d31af27f8a36a6688546a83b1db63f994192a3cf92e8fd3.json) · `bnbc:2020:p06:chapter:6:clause:6.11.5.1`
+- [The provisions of this section may be used as alternative to those of](../records/45/45c50501ef37d19def74c296f1de33aa1bfe128557a2c6f9def30285004fd3ea.json) · `bnbc:2020:p06:chapter:6:clause:6.5.8.2.1`
+- [The relationship between concrete compressive stress distribution and](../records/60/602a8ebe05972d5bda6e4e71b3e326b9c2d5e780fe5500dbad768bc88cdeee59.json) · `bnbc:2020:p06:chapter:6:clause:6.3.2.6`
+- [The requirements of Sec 8.2.8.1 shall not apply to the positive](../records/ab/ab8276e9dc1d5abdd70226513c8d2ccf9899e5888def782c9f924c3135bdcba0.json) · `bnbc:2020:p06:chapter:6:clause:6.10.6.2.3`
+- [The spacing of reinforcement closest to the tension face, , shall be less than](../records/7a/7a0b57507267c1a00d9b18bc7323a000d54752bb5127cc40424e3f08c646a57f.json) · `bnbc:2020:p06:chapter:6:clause:6.3.6.4`
+- [The span length of a simply supported beam shall be taken as the](../records/9c/9c4b4c0db292a97682e3ff7b704459b9fd3ab65a63031ea994081200d07980dd.json) · `bnbc:2020:p06:chapter:6:clause:6.1.6.1`
+- [The strains in reinforcement and concrete hall be assumed to be directly](../records/c3/c3457ef821d52cd05d5cff7ac7863531054793abc4dc57be7940ecb53076f60c.json) · `bnbc:2020:p06:chapter:6:clause:6.3.2.2`
+- [The structure shall be considered to be made up of equivalent frames on](../records/a5/a56198531a14b956f0ec79fd6811d32e2023dc197c040b1402b8a80df23a1e0f.json) · `bnbc:2020:p06:chapter:6:clause:6.5.7.2.1`
+- [The term  shall be taken as the ratio of maximum factored axial](../records/e1/e1c9e166a1808be44f02632d0661f9514df4acab71ae946ede90b13a4d97ae1d.json) · `bnbc:2020:p06:chapter:6:clause:6.3.10.6.2`
+- [The thickness of a shell and its reinforcement shall be proportioned for](../records/02/02defd5cd394c9c48ee3ec8b0df024d180acad80f627f89740b214bc60fe4e44.json) · `bnbc:2020:p06:chapter:6:clause:6.9.2.6`
+- [The use of an entire composite member or portions thereof for](../records/3a/3a680d92ff28378edc288c0bd9f3db23f2e53ab2002d3f2a58b701440f35a1b2.json) · `bnbc:2020:p06:chapter:6:clause:6.12.2.1`
+- [The value of ¸ (cid:23) !(cid:22)(cid:11)¼ shall be greater than or equal to 1.](../records/ce/ce3f7eb30f84da450f2af0f3457372c775f9fe88256d43211faffbdab0189484.json) · `bnbc:2020:p06:chapter:6:clause:6.5.8.2.3`
+- [The values of E c and I given in Sec 6.3.10.4 shall be used for](../records/f8/f8d099365354da4a041cd720aa51d8d8dd1dadf1d61be52e876190998a0ee596.json) · `bnbc:2020:p06:chapter:6:clause:6.3.10.7.2`
+- [The wall panel shall be designed as a simply supported, axially](../records/74/7439ef1f0151c89108ef0cfcd42bf5299d8a161784e99756e1cec23b62c98131.json) · `bnbc:2020:p06:chapter:6:clause:6.6.8.2.1`
+- [The wall shall be tension-controlled.](../records/33/339970eeda04eee359d3f9a6a301b6997bb77103c8a204df5599823c58f1a8d8.json) · `bnbc:2020:p06:chapter:6:clause:6.6.8.2.3`
+- [There shall be a minimum of three continuous spans in each direction.](../records/52/521655efd720b6368cf66f4fb7bdb6e347efd2559ea0597d1b1878e7ab2077df.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.1.1`
+- [Thickness of bearing walls shall not be less than 1/25 the](../records/a4/a4511be4cd1ff6fcf4d76bf546481251a665f7d0cba555cbb00ef5105524c7ab.json) · `bnbc:2020:p06:chapter:6:clause:6.6.5.3.1`
+- [Thickness of nonbearing walls shall not be less than 100 mm, nor less](../records/6f/6f229a74e7a639156b25bbdbaa6f8896879ad38dbe89577285b20f49c97cf944.json) · `bnbc:2020:p06:chapter:6:clause:6.6.6.1`
+- [Thin shells](../records/a8/a8a401b6139498778aff46c74f92d943b526dfc0049ff630447aaf9ea809064c.json) · `bnbc:2020:p06:chapter:6:clause:6.9.1.3`

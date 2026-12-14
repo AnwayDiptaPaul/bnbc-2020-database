@@ -1,0 +1,42 @@
+# terms-and-abbreviations
+
+- [ELEVATOR EVACUATION SYSTEM](../records/61/616a150b4b4b006994e6340016c6726a454097dd9305415f46d38bf2dc0d63b6.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:elevator-evacuation-system:1`
+- [ELEVATOR LOBBY](../records/a7/a7bb5cbb0664d99ea5841398f8e08d332c39f551bac0f651b89b3b6d2eaf8a73.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:elevator-lobby:1`
+- [EMPLOYER](../records/fa/fac0a375a326fe38b4c8a796d5aa7b9a8508193316c2c1740715560260f73b67.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:employer:pdf-0005-line-0022`
+- [ENGINEER-IN-CHARGE](../records/df/df020b2c9c3d6c61c7326c04a286242a650ca7d9e3671b0603db41146dba0001.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:engineer-in-charge:pdf-0011-line-0018`
+- [EXPECTED TENSILE STRENGTH *](../records/28/2898569e320983046cf400e3d8321bc4337e0b72e5d736f10e5a77a17ca10979.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:expected-tensile-strength:pdf-0749-line-0037`
+- [EXPLOSIVE](../records/7e/7e8647f61dfcd1a43f5a7328702a8f44e9571ea629a1299214a68fbdaf582ee6.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:explosive:pdf-0005-line-0024`
+- [EXTERIOR STAIRWAY](../records/30/30d27c094499fad9f0019bbb31474fda27d209d7f1a3828f0b84b2d343c43a2a.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:exterior-stairway:1`
+- [FDB](../records/a5/a5fa7c5dfbc566eda1fa35921e5ff8283ae10eb3828ebd9430ec331a1eddf245.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:fdb:pdf-0011-line-0024`
+- [FIBRE BOARD](../records/13/135fa500185785329ff5d243ca9821c63361d13d08498d52f93f5eb250cb0da0.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:fibre-board:pdf-0004-line-0015`
+- [FIN SIGN](../records/6f/6f32f9e23875eff7ab0e36f94da74520842ebbbb4b4f77b7da1a369f135de068.json) · `bnbc:2020:p10:chapter:1:clause:1.3:definition:fin-sign:pdf-0005-line-0016`
+- [FIRE BARRIER](../records/4e/4ef11e1810e5dd515da7c82f4f4cf4d8c9a55c5a847dd9173a1d3b0d8e502504.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:fire-barrier:1`
+- [FIRE COMPARTMENT](../records/df/df56302b1814c2117e9edfa90939b4f94f6e4b0598840db997c99c1b10316e3e.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:fire-compartment:1`
+- [FIRE DAMPER](../records/19/19277f563c264c91dc40fea4e3cddfefdc19207e12160d9be940b55ae9570e62.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:fire-damper:1`
+- [FIRE DOOR](../records/83/834b2108593cf353af6d765762b39ac8cbb7c3d28141e593ccd91fa86b3314e0.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:fire-door:1`
+- [FIRE DOOR ASSEMBLY](../records/cb/cb80738eaa7f7ce6c056797ce1de8c71e4a94ec1190664e5b3de28bf11e20d74.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:fire-door-assembly:1`
+- [FIRE RESISTANCE RATING](../records/34/346d6b568f8981678b94aa13634d808897dea17ebd72b910192d1b81d5980780.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:fire-resistance-rating:1`
+- [FIRE SEPARATION](../records/59/5932592af1ffca03ba6b0fcf73277939b4c49b19cfeeeaca3978dc99efb4d447.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:fire-separation:1`
+- [FIRE TOWER](../records/48/48a99dc4b8e5fca91e75d02b23dba4d749a961f9f389738805833b5ea4067207.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:fire-tower:1`
+- [FLOOR AREA, GROSS](../records/39/3921562fa5541fd91271fdf56add7f0edd350ea12b7e04841ce5677d59159b22.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:floor-area-gross:1`
+- [FLOOR AREA, NET](../records/ca/ca2f5123de5e95bc30f385a49249f8321d03910ed2b4bb2582703d113a68fe84.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:floor-area-net:1`
+- [FLOOR HOLE](../records/cb/cb7e6594a2f87942b9787272eab1b1170a8cf4eb9b6d9a7ad1c777c6228459fb.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:floor-hole:pdf-0005-line-0026`
+- [FLOOR HOLE](../records/f8/f8e30d8cebf3e7bd01ffed18c597e2111a31cbf2617ed773ebcacfc9c74093d8.json) · `bnbc:2020:p07:chapter:3:clause:3.2:definition:floor-hole:pdf-0045-line-0002`
+- [FLOOR OPENING](../records/a5/a5d689a5a95e3620b7f569ea00db6698f962171e34aae1c1b93b802536a62471.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:floor-opening:pdf-0005-line-0030`
+- [FLOOR OPENING](../records/5d/5df03b1041b3bb57777f2830f209f5e60bc3f615d9cb235e1527f64398c374e2.json) · `bnbc:2020:p07:chapter:3:clause:3.2:definition:floor-opening:pdf-0045-line-0006`
+- [FOAM EXTINGUISHING SYSTEM](../records/bd/bdf41cda452892f01ee8267595bf2783620cd4d06efda9a8932b100b0696b39f.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:foam-extinguishing-system:1`
+- [FUSE](../records/2d/2da4b5edcff4c33c9714cdaac968c6dfbc504a162776a4a057602288abca435e.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:fuse:pdf-0011-line-0026`
+- [FUSE SWITCH](../records/9b/9b053f8009236e6e376eddfa321669c5f7bc2d662c245663fb9c7ebaba931952.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:fuse-switch:pdf-0011-line-0032`
+- [GROUND SIGN](../records/58/58f96c4f5702acfc158fb95b3052f9bf680ed807a0b05ce6fde6f5611277e491.json) · `bnbc:2020:p10:chapter:1:clause:1.3:definition:ground-sign:pdf-0005-line-0020`
+- [GUARD RAILING](../records/47/47d826f96c24e749214a4d98c8d2d730dede66600ddf02752d6a4d0f987710f1.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:guard-railing:pdf-0005-line-0034`
+- [GUARD RAILING](../records/fe/fea064b3f4714bad8da0d91f4636cc6716bc9d23568055532ed47e23e93b8e3a.json) · `bnbc:2020:p07:chapter:3:clause:3.2:definition:guard-railing:pdf-0045-line-0010`
+- [HARD BOARD](../records/06/060cfa71562a13bdf56f73b6ebfcb94a96b9b008c22e6a68c6466eec205c679d.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:hard-board:pdf-0004-line-0018`
+- [HOISTS](../records/19/199d0c62934d055b6914a3bac536fe074706e9332f694e745cb0b16a8609f811.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:hoists:pdf-0006-line-0002`
+- [HORIZONTAL EXIT](../records/0a/0a90fa22865a2802af4e8653d7bf458e9b00b3b56ed39cf4f8dfe6bdff50ddbf.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:horizontal-exit:1`
+- [HOUSEKEEPING](../records/fb/fb9ff58b773b8bd6be43ed970ec3972d73f6949c5c8f65512d2154069b3c2d4b.json) · `bnbc:2020:p07:chapter:5:clause:5.2:definition:housekeeping:pdf-0100-line-0027`
+- [IDENTIFICATION SIGN](../records/4a/4a50fdd7bf2bab5c22ce0829e9435cfe72cbc947dc044256eb70c00859297515.json) · `bnbc:2020:p10:chapter:1:clause:1.2:definition:identification-sign:pdf-0004-line-0010`
+- [ILLUMINATED SIGN](../records/71/712ba0a61e488029a68cec885fdb982fb3bf949e047ede8ab464b3ef0e28e987.json) · `bnbc:2020:p10:chapter:1:clause:1.2:definition:illuminated-sign:pdf-0004-line-0013`
+- [INFORMATIONAL SIGN](../records/8d/8d89b10293ba17fd91d7b972f73cd4569e653e04b892fe9ee3a22582962eb7db.json) · `bnbc:2020:p10:chapter:1:clause:1.2:definition:informational-sign:pdf-0004-line-0016`
+- [INSULATION](../records/16/16436658afd4be05c785c8621816c64205f02e0ddb514f7a06398f355a74ce21.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:insulation:pdf-0012-line-0002`
+- [INTERIOR STAIRWAY](../records/b2/b21d4b3c09942eeba0ed85eef77e2d8c60dd33623b7d5246ea35f9a9c65bddae.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:interior-stairway:1`
+- [INTERIOR STAIRWAY](../records/35/35812123c4850214bbab9a7c9bddc50572ad1afb9b8127d8fbab46869a1e0009.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:interior-stairway:2`

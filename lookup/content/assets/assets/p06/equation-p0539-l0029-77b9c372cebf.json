@@ -1,0 +1,163 @@
+{
+  "bbox": [
+    197.99749,
+    554.18938,
+    450.05513,
+    568.31338
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 29,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.7.5:at:pdf-0539-line-0029",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.7.5",
+  "official_reference_id": "bnbc:2020:p06:equation:6.7.5",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 539,
+  "raw_line_sha256": "52358723d09c4bbacffc9459683c180927e8209ddb56fe003b3951dc4df97e39",
+  "raw_page": "raw/part-06/page-0539.json",
+  "raw_page_sha256": "0fc78c192bcb7f7c765e078d898158898ab18ecd3d668b4ebe693de4971f490c",
+  "raw_text": "ƒM =0.25(cid:30)(cid:6)f r ≤0.75 N/mm2 (6.7.5)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        161.99937,
+        459.39658,
+        283.80833,
+        472.91338
+      ],
+      "line": 24,
+      "text": "Deformed Bars: 1.0 N/mm2"
+    },
+    {
+      "bbox": [
+        125.9979,
+        481.31338,
+        311.34287,
+        491.87338
+      ],
+      "line": 25,
+      "text": "(e) Shear Stress for Flexural Members, ƒM"
+    },
+    {
+      "bbox": [
+        143.99803,
+        500.27338,
+        329.49446,
+        510.83338
+      ],
+      "line": 26,
+      "text": "(i) When no shear reinforcement is used"
+    },
+    {
+      "bbox": [
+        197.99869,
+        516.26938,
+        450.05433,
+        530.39338
+      ],
+      "line": 27,
+      "text": "ƒM =0.083(cid:30)(cid:6)f r ≤0.25 N/mm2 (6.7.4)"
+    },
+    {
+      "bbox": [
+        143.99682,
+        538.31338,
+        451.91078,
+        548.87338
+      ],
+      "line": 28,
+      "text": "(ii) When shear reinforcement is designed to take entire shear force"
+    },
+    {
+      "bbox": [
+        197.99749,
+        554.18938,
+        450.05513,
+        568.31338
+      ],
+      "line": 29,
+      "text": "ƒM =0.25(cid:30)(cid:6)f r ≤0.75 N/mm2 (6.7.5)"
+    },
+    {
+      "bbox": [
+        125.99789,
+        576.35338,
+        283.02304,
+        586.91338
+      ],
+      "line": 30,
+      "text": "(f) Shear Stress for Shear Walls, ƒM"
+    },
+    {
+      "bbox": [
+        143.99829,
+        595.31338,
+        263.4353,
+        605.87338
+      ],
+      "line": 31,
+      "text": "(i) Unreinforced masonry"
+    },
+    {
+      "bbox": [
+        162.0003,
+        614.26762,
+        228.632,
+        625.30762
+      ],
+      "line": 32,
+      "text": "For clay units:"
+    },
+    {
+      "bbox": [
+        198.00077,
+        630.26938,
+        450.05433,
+        644.39338
+      ],
+      "line": 33,
+      "text": "ƒM =0.025(cid:30)(cid:6)f r ≤0.40 N/mm2 (6.7.6)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0539-l0029-77b9c372cebf.png",
+    "pdf_page": 539,
+    "pixel_bbox": [
+      367,
+      1590,
+      1506,
+      1753
+    ],
+    "pixels": [
+      1139,
+      163
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "286ee2744d89a8d980ddbff6dfb05b2032962eeb20122c7251fcd9c7d392f9d8",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    530.18938,
+    501.84,
+    584.31338
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.3.5"
+  ],
+  "transcription_status": "not_transcribed"
+}

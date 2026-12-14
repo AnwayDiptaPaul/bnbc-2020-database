@@ -1,0 +1,395 @@
+{
+  "bbox": [
+    125.9999,
+    395.3816,
+    392.57506,
+    405.3416
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "spatial_tokens_only_grid_unresolved",
+  "grid_alternatives": [],
+  "headers": null,
+  "kind": "table",
+  "line": 25,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.11.4:at:pdf-1024-line-0025-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.11.4",
+  "official_reference_id": "bnbc:2020:p06:table:6.11.4",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1024,
+  "raw_line_sha256": "f55a284739a649c7e42bcdee951fd285379d4645bd36869cb180a2ddc606e116",
+  "raw_page": "raw/part-06/page-1024.json",
+  "raw_page_sha256": "355ab4f70f25c919d32a790063b05d413ff140ffc75c953a48e36956676fe48f",
+  "raw_text": "Table 6.11.4: Permissible Percentage Moisture Content Values",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p1024-l0025-3d7e363220e1.png",
+    "pdf_page": 1024,
+    "pixel_bbox": [
+      361,
+      1132,
+      1506,
+      1557
+    ],
+    "pixels": [
+      1145,
+      425
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "ff34f521e8ab6e9ef598a076728358d8ad5608c20825efd0d66f78f454d12665",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    377.3816,
+    501.84,
+    518.9815
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:11:clause:11.4.6.3"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        136.7999,
+        377.3816,
+        183.36683,
+        378.1016
+      ],
+      "text": "myriocarpa"
+    },
+    {
+      "bbox": [
+        125.9999,
+        395.3816,
+        150.33777,
+        405.3416
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        152.88413,
+        395.3816,
+        181.39513,
+        405.3416
+      ],
+      "text": "6.11.4:"
+    },
+    {
+      "bbox": [
+        183.84497,
+        395.3816,
+        233.15065,
+        405.3416
+      ],
+      "text": "Permissible"
+    },
+    {
+      "bbox": [
+        235.69701,
+        395.3816,
+        282.95207,
+        405.3416
+      ],
+      "text": "Percentage"
+    },
+    {
+      "bbox": [
+        285.37846,
+        395.3816,
+        324.35674,
+        405.3416
+      ],
+      "text": "Moisture"
+    },
+    {
+      "bbox": [
+        326.9031,
+        395.3816,
+        361.29387,
+        405.3416
+      ],
+      "text": "Content"
+    },
+    {
+      "bbox": [
+        363.7437,
+        395.3816,
+        392.57506,
+        405.3416
+      ],
+      "text": "Values"
+    },
+    {
+      "bbox": [
+        211.68179,
+        415.9016,
+        237.21619,
+        425.8616
+      ],
+      "text": "Usage"
+    },
+    {
+      "bbox": [
+        340.56506,
+        415.9016,
+        389.86375,
+        425.8616
+      ],
+      "text": "Permissible"
+    },
+    {
+      "bbox": [
+        392.41011,
+        415.9016,
+        431.38849,
+        425.8616
+      ],
+      "text": "Moisture"
+    },
+    {
+      "bbox": [
+        433.93485,
+        415.9016,
+        468.32602,
+        425.8616
+      ],
+      "text": "Content"
+    },
+    {
+      "bbox": [
+        131.3999,
+        433.4215,
+        170.74762,
+        443.3815
+      ],
+      "text": "Structural"
+    },
+    {
+      "bbox": [
+        173.28167,
+        433.4215,
+        208.80567,
+        443.3815
+      ],
+      "text": "elements"
+    },
+    {
+      "bbox": [
+        395.2911,
+        433.4215,
+        413.60017,
+        443.3815
+      ],
+      "text": "17%"
+    },
+    {
+      "bbox": [
+        131.3999,
+        450.4615,
+        155.88342,
+        460.4215
+      ],
+      "text": "Doors"
+    },
+    {
+      "bbox": [
+        158.40349,
+        450.4615,
+        172.7031,
+        460.4215
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        175.44423,
+        450.4615,
+        214.07438,
+        460.4215
+      ],
+      "text": "windows:"
+    },
+    {
+      "bbox": [
+        144.96078,
+        464.3815,
+        154.94015,
+        474.3415
+      ],
+      "text": "50"
+    },
+    {
+      "bbox": [
+        157.56136,
+        464.3815,
+        172.92698,
+        474.3415
+      ],
+      "text": "mm"
+    },
+    {
+      "bbox": [
+        175.44208,
+        464.3815,
+        189.74159,
+        474.3415
+      ],
+      "text": "and"
+    },
+    {
+      "bbox": [
+        192.36272,
+        464.3815,
+        216.1895,
+        474.3415
+      ],
+      "text": "above"
+    },
+    {
+      "bbox": [
+        218.76381,
+        464.3815,
+        226.46314,
+        474.3415
+      ],
+      "text": "in"
+    },
+    {
+      "bbox": [
+        228.96426,
+        464.3815,
+        266.17086,
+        474.3415
+      ],
+      "text": "thickness"
+    },
+    {
+      "bbox": [
+        395.2911,
+        464.3815,
+        413.60017,
+        474.3415
+      ],
+      "text": "14%"
+    },
+    {
+      "bbox": [
+        144.96078,
+        478.4215,
+        176.45145,
+        488.3815
+      ],
+      "text": "Thinner"
+    },
+    {
+      "bbox": [
+        179.04217,
+        478.4215,
+        196.22189,
+        488.3815
+      ],
+      "text": "than"
+    },
+    {
+      "bbox": [
+        198.72301,
+        478.4215,
+        208.7024,
+        488.3815
+      ],
+      "text": "50"
+    },
+    {
+      "bbox": [
+        211.44354,
+        478.4215,
+        226.80926,
+        488.3815
+      ],
+      "text": "mm"
+    },
+    {
+      "bbox": [
+        395.2911,
+        478.4215,
+        413.60017,
+        488.3815
+      ],
+      "text": "12%"
+    },
+    {
+      "bbox": [
+        131.3999,
+        495.4615,
+        165.74032,
+        505.4215
+      ],
+      "text": "Flooring"
+    },
+    {
+      "bbox": [
+        168.24143,
+        495.4615,
+        189.96486,
+        505.4215
+      ],
+      "text": "strips"
+    },
+    {
+      "bbox": [
+        192.48502,
+        495.4615,
+        204.05482,
+        505.4215
+      ],
+      "text": "for"
+    },
+    {
+      "bbox": [
+        206.6456,
+        495.4615,
+        236.03282,
+        505.4215
+      ],
+      "text": "general"
+    },
+    {
+      "bbox": [
+        238.56212,
+        495.4615,
+        274.21336,
+        505.4215
+      ],
+      "text": "purposes"
+    },
+    {
+      "bbox": [
+        395.2911,
+        495.4615,
+        413.60021,
+        505.4215
+      ],
+      "text": "10%"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

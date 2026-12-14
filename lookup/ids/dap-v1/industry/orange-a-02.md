@@ -1,0 +1,1 @@
+- [Orange A 02 · Poultry farm, up to 250 birds in towns or 1,000 in villages](../../../records/7c/7c727f5dd218e84317b2f6f83cf979cbd21f6577bdfc0de657fa9f6f6f8acfa4.json) · PDF 476

@@ -1,0 +1,42 @@
+# terms-and-abbreviations
+
+- [LIGHTING FITTING](../records/2f/2fd35b0539e03dea5f74615d9bde1fc62e6f2870049e65568669f75390f94675.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:lighting-fitting:pdf-0011-line-0034`
+- [LIVE](../records/25/257e649e90a1b9607d51e0c8a3193eb34b5641344c920755123c4803ff0c4f66.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:live:pdf-0012-line-0005`
+- [LOCAL BENDING**](../records/2a/2a3a021b57befd43b851c6e40235dc4154c63b5ac649450632c72de24ea420bb.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:local-bending:pdf-0755-line-0019`
+- [LOCAL BUCKLING**](../records/cd/cdc06d2a255b14a2e08ec47d4fab132dd13b05e5ca69e9e004ab14274a578040.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:local-buckling:pdf-0755-line-0021`
+- [LOCAL CRIPPLING**](../records/10/106ccadd2fd9ad5798896f8eeab8cc3e98fbfb0dc0a11b786a500b9511afc439.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:local-crippling:pdf-0755-line-0023`
+- [LOCAL YIELDING**](../records/d9/d90f19a4546d4b35ead94bf8f470cf1531b0bb85fcc4faefc4dfbf30a4cb021a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:local-yielding:pdf-0755-line-0026`
+- [LT / LV and HT/ HV](../records/45/45c832eb6a188b812a31f551d3f0e2e6a4cca1546186f29fdc3104845d4f7be6.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:lt-lv-and-ht-hv:pdf-0012-line-0009`
+- [LUMINAIRE](../records/3e/3ef6a1a2b1b60d64ff0c8441c1b7bc321744bb25bff8057b5d602a13b4736047.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:luminaire:pdf-0012-line-0007`
+- [MAGAZINE](../records/47/472eb26eb0c0e00c7ebff883c3416f60f6445d84582b04fe3e51036876a991f1.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:magazine:pdf-0006-line-0006`
+- [MAINTENANCE](../records/4b/4bbb5dc5f6a1a8141681fa1526a9c22d9d1864ed02305d1464884c9966ad73d9.json) · `bnbc:2020:p07:chapter:5:clause:5.2:definition:maintenance:pdf-0100-line-0031`
+- [MAINTENANCE MANAGEMENT](../records/49/49da2e10b584ebbbdb4fac5fee23c42b2ee8d8aa78e1bf807610a7f94a302867.json) · `bnbc:2020:p07:chapter:5:clause:5.2:definition:maintenance-management:pdf-0100-line-0034`
+- [MARQUEE](../records/52/52e917bdef6507d9f27ee4622110b4f3581338ed51c48557856a55fea3f57fd3.json) · `bnbc:2020:p10:chapter:1:clause:1.2:definition:marquee:pdf-0004-line-0019`
+- [MARQUEE SIGN](../records/62/62e1ae8ff7a2f20eb6112af675225e45baa40b4e3b121e61d540641c29e9c797.json) · `bnbc:2020:p10:chapter:1:clause:1.3:definition:marquee-sign:pdf-0005-line-0024`
+- [MASONRY UNIT](../records/39/395a94eadae634d614c816aca9c3e7385e3e70e2fe61ed12124eccca566ab2f4.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:masonry-unit:pdf-0004-line-0021`
+- [MASONRY UNIT, GROUTED HOLLOW](../records/c6/c64c7e9179bcea310524904e15df958fdb2dade5b425addd7b6bd60cd46edfed.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:masonry-unit-grouted-hollow:pdf-0004-line-0023`
+- [MASONRY UNIT, HOLLOW](../records/4a/4a342b77127ef0dfa81c12a02ec671cbea966c2ba56baf881e9c5bcb76c53ba9.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:masonry-unit-hollow:pdf-0004-line-0026`
+- [MASONRY UNIT, SOLID](../records/9a/9a357550333528375e7b210df09ea431f57502dbd82ebf02309cbb5994b3ad87.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:masonry-unit-solid:pdf-0004-line-0029`
+- [MATERIALS HANDLING HOISTS](../records/5f/5f14f3b8d0cf679d521ed40b0e5e84d25a35bee9b084d69ede8f7e53144d461f.json) · `bnbc:2020:p07:chapter:3:clause:3.2:definition:materials-handling-hoists:pdf-0045-line-0013`
+- [MDB](../records/9b/9be2474f51b6a61a96a4c0feafa1dfbb2f779e86825a638cf927635001a5860e.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:mdb:pdf-0012-line-0012`
+- [NOMINAL DIMENSIONS](../records/bc/bcbde5102f97d76bf9aa626969b658557853738f0d4525a2b5ef3e404870955b.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:nominal-dimensions:pdf-0004-line-0032`
+- [NOMINAL STRENGTH*](../records/6d/6dc2760f94e51b98cf1c6c4d05d43b858873809594a67562b99f5d1882c6c652.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:nominal-strength:pdf-0756-line-0024`
+- [NONCOMBUSTIBLE MATERIAL](../records/ad/ad747a34c53498ca43a21e4680c8aebcf5a45e2ff15a9e0aec7ba39f09e4ec70.json) · `bnbc:2020:p10:chapter:1:clause:1.2:definition:noncombustible-material:pdf-0004-line-0021`
+- [OVER-CURRENT](../records/2d/2df660ae498ec9fe60594e092ea7f71bf22e64d343cd4aa2e6a7b8241126c51e.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:over-current:pdf-0012-line-0016`
+- [OWNER](../records/24/243e69dc8f88c480fe9e1c64e4f7b471a5e177684cca8a2e2eab3e73db01c16e.json) · `bnbc:2020:p07:chapter:5:clause:5.2:definition:owner:pdf-0101-line-0002`
+- [PANEL BOARD](../records/84/848f0f1979089a465d045d9fe722967781df01c14a8f5bc42ddd38c918caa92a.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:panel-board:pdf-0012-line-0018`
+- [PARTICLE BOARD](../records/40/4003d00ff10fcbb3c5d323774ce3d81f0f4df42a693b35ad1d68de78ae6f95c7.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:particle-board:pdf-0005-line-0002`
+- [PARTY WALL](../records/f0/f09bb8f66ec71d58a13a759ec0e7d26d943436bd19c59235e1acbcca0c181cd0.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:party-wall:1`
+- [PILE RIG](../records/79/79fc6a7d6382f4b9468c9ce850faf2170cc8f6771d5efd30cabe55e374d741fb.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:pile-rig:pdf-0006-line-0008`
+- [PILE RIG](../records/95/95204bf18b7df5644b228ad61a4bdc6b83bf745f7cdcd4887bd759d8cfacd2c9.json) · `bnbc:2020:p07:chapter:3:clause:3.2:definition:pile-rig:pdf-0045-line-0016`
+- [PLATFORM](../records/80/803b7839d3d6c54fc068fe71c2039c1ccf65f0daeb7bfe9237aaa98850124aaa.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:platform:pdf-0006-line-0013`
+- [PLATFORM](../records/3e/3e70fe0db530dbb2bbd310c0cf312a3ca90d0e337c195ce83fe04ab684380165.json) · `bnbc:2020:p07:chapter:3:clause:3.2:definition:platform:pdf-0045-line-0021`
+- [PLUG](../records/00/0066af9c2158b5469d5852877c2a88df1394d7b0c243143c1463c27ef3894162.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:plug:pdf-0012-line-0024`
+- [PLYWOOD](../records/72/722464f5da2bdfb08a929b0d1a0c4d4ffff534e09df4bf92346928e54523daa4.json) · `bnbc:2020:p05:chapter:1:clause:1.2:definition:plywood:pdf-0005-line-0006`
+- [POINT (in wiring)](../records/40/40097028745c26a31cb507a50fece8dc5e6a30313ed04f0f636370ab4c86008c.json) · `bnbc:2020:p08:chapter:1:clause:1.1.3:definition:point-in-wiring:pdf-0012-line-0028`
+- [PRIMER](../records/aa/aaa955fdab3220d871aebb0c2226f620f2d24800ee8f29888d77555d0aa65590.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:primer:pdf-0006-line-0016`
+- [PROFESSIONALS](../records/8c/8cc4b685d83b7efe8ff1ee3ce2b2cba0c9fbd7f71df48918ef3e68684e35e34f.json) · `bnbc:2020:p07:chapter:1:clause:1.3:definition:professionals:pdf-0006-line-0019`
+- [PROJECTING SIGN](../records/3c/3cea518c3209c89a9ff80fb42639834aa07305e197b82e6dd0168796278027ee.json) · `bnbc:2020:p10:chapter:1:clause:1.3:definition:projecting-sign:pdf-0005-line-0027`
+- [PUBLIC PASSAGE](../records/11/11f9d5166bb6fc8456f87d6ce0826caacae448f9b711ddf8e5f37271ccd27db0.json) · `bnbc:2020:p10:chapter:1:clause:1.2:definition:public-passage:pdf-0004-line-0024`
+- [PUBLIC PROPERTY](../records/d3/d3e829d8bb9722dac0ae49815723ca46d313c0f1a7025fc9efb03632dbc34d17.json) · `bnbc:2020:p10:chapter:1:clause:1.2:definition:public-property:pdf-0004-line-0025`
+- [PUBLIC WAY](../records/cd/cdcdf62fb25d56ddf23db80b4d08e28b78a379263e8227d6925b7ed010ff0eef.json) · `bnbc:2020:p04:chapter:1:clause:1.2:definition:public-way:1`

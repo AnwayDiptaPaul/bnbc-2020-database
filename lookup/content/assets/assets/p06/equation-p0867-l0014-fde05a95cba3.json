@@ -1,0 +1,263 @@
+{
+  "bbox": [
+    444.36492,
+    331.9016,
+    486.07823,
+    341.8616
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 14,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.174:at:pdf-0867-line-0014",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.174",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.174",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 867,
+  "raw_line_sha256": "cec5ebaaf42d0b97114a1182225f4694b5baeb1e83a624fea57d3aa3d508e0b8",
+  "raw_page": "raw/part-06/page-0867.json",
+  "raw_page_sha256": "2679e678b290f760304a52d983e8dcc06edaf7f382509dc6f2ad13ecbf36ce18",
+  "raw_text": "(6.10.174)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        249.1016,
+        485.9408,
+        259.0617
+      ],
+      "line": 9,
+      "text": "The design strength, and the allowable strength, , of affected and connecting"
+    },
+    {
+      "bbox": [
+        212.04011,
+        260.5107,
+        371.95394,
+        271.0707
+      ],
+      "line": 10,
+      "text": "{J(cid:11) J(cid:11)/Ω"
+    },
+    {
+      "bbox": [
+        125.99248,
+        266.7416,
+        485.98328,
+        276.7016
+      ],
+      "line": 11,
+      "text": "elements loaded in tension shall be the lower value obtained according to the limit states"
+    },
+    {
+      "bbox": [
+        125.99297,
+        284.0216,
+        277.55778,
+        293.9816
+      ],
+      "line": 12,
+      "text": "of tensile yielding and tensile rupture."
+    },
+    {
+      "bbox": [
+        125.99297,
+        307.3016,
+        301.71044,
+        317.2616
+      ],
+      "line": 13,
+      "text": "For tensile yielding of connecting elements:"
+    },
+    {
+      "bbox": [
+        444.36492,
+        331.9016,
+        486.07823,
+        341.8616
+      ],
+      "line": 14,
+      "text": "(6.10.174)"
+    },
+    {
+      "bbox": [
+        197.9999,
+        343.4738,
+        246.97607,
+        354.5138
+      ],
+      "line": 15,
+      "text": "J(cid:11) = %(cid:1)(cid:10)"
+    },
+    {
+      "bbox": [
+        207.95918,
+        353.5016,
+        339.31004,
+        363.4616
+      ],
+      "line": 16,
+      "text": "= 0.90 (LRFD) = 1.67 (ASD)"
+    },
+    {
+      "bbox": [
+        197.99924,
+        364.9106,
+        282.19521,
+        375.4706
+      ],
+      "line": 17,
+      "text": "{ Ω"
+    },
+    {
+      "bbox": [
+        125.99332,
+        372.9416,
+        297.86439,
+        382.9016
+      ],
+      "line": 18,
+      "text": "For tensile rupture of connecting elements:"
+    },
+    {
+      "bbox": [
+        444.36605,
+        393.5816,
+        486.07877,
+        403.5416
+      ],
+      "line": 19,
+      "text": "(6.10.175)"
+    },
+    {
+      "bbox": [
+        198.00003,
+        405.1538,
+        246.62914,
+        416.1938
+      ],
+      "line": 20,
+      "text": "J(cid:11) = (cid:24)(cid:1)(cid:7)"
+    },
+    {
+      "bbox": [
+        203.51918,
+        413.7416,
+        344.23082,
+        423.7016
+      ],
+      "line": 21,
+      "text": "= 0.75 (LRFD) = 2.00 (ASD)"
+    },
+    {
+      "bbox": [
+        193.55924,
+        425.1506,
+        284.71595,
+        435.7106
+      ],
+      "line": 22,
+      "text": "{ Ω"
+    },
+    {
+      "bbox": [
+        125.99486,
+        433.1816,
+        155.12341,
+        443.1416
+      ],
+      "line": 23,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        157.80031,
+        452.3533,
+        485.9664,
+        463.0616
+      ],
+      "line": 24,
+      "text": "= effective net area as defined in Sec 10.4.3.3, mm2; for bolted splice plates, ="
+    },
+    {
+      "bbox": [
+        143.99958,
+        464.5105,
+        474.96911,
+        477.2215
+      ],
+      "line": 25,
+      "text": "(cid:1)(cid:7) ≤ 0.85 A (cid:1)(cid:7)"
+    },
+    {
+      "bbox": [
+        195.35986,
+        470.9533,
+        198.5937,
+        477.4333
+      ],
+      "line": 26,
+      "text": "g"
+    },
+    {
+      "bbox": [
+        143.99963,
+        478.6705,
+        155.61695,
+        489.2305
+      ],
+      "line": 27,
+      "text": "(cid:1)(cid:11)"
+    },
+    {
+      "bbox": [
+        125.99989,
+        498.45298,
+        287.48997,
+        508.7815
+      ],
+      "line": 28,
+      "text": "10.10.4.2 Strength of elements in shear"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0867-l0014-fde05a95cba3.png",
+    "pdf_page": 867,
+    "pixel_bbox": [
+      367,
+      923,
+      1506,
+      1074
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "fa4604ead51133c3d2a2147d8bd260e6bc54dbbe5b707b64d43ed2c720385221",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    307.9016,
+    501.84,
+    357.8616
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.10.4.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,42 @@
+{
+  "label": "Table 6.12.3",
+  "pdf_page": 1083,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/22/p1083.webp",
+  "columns": [
+    "direction",
+    "woven square mesh",
+    "welded square mesh",
+    "hexagonal mesh",
+    "expanded metal mesh",
+    "longitudinal bars"
+  ],
+  "rows": [
+    [
+      "longitudinal",
+      0.5,
+      0.5,
+      0.45,
+      0.65,
+      1
+    ],
+    [
+      "transverse",
+      0.5,
+      0.5,
+      0.3,
+      0.2,
+      0
+    ],
+    [
+      45,
+      0.35,
+      0.35,
+      0.3,
+      0.3,
+      0.7
+    ]
+  ],
+  "applicability": "Uniaxial tension or bending. The last row is loading 45° to the longitudinal axis.",
+  "verification": "Checked all 15 factors, including the zero for transverse bars."
+}

@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    151.08062,
+    231.3417,
+    460.79801,
+    241.3017
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.E.2:at:pdf-0224-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.E.2",
+  "official_reference_id": "bnbc:2020:p03:figure:3.E.2",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 224,
+  "raw_line_sha256": "a59631c04cbf1f8cb2547806f123d9c30ee7cf62f2cf61532ab2399c113c3f7f",
+  "raw_page": "raw/part-03/page-0224.json",
+  "raw_page_sha256": "807f06ffea04217b31bad8ae736fc1da0c88b672bdff89e30331673a1de2f597",
+  "raw_text": "Figure 3.E.2 Semi-detached building (not abutting neighboring building)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0224-l0002-4d5d4adb4bfa.png",
+    "pdf_page": 224,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "ced54c701d57bbcb204c1062a9017a3e275185a47303061fcb81eea90b42179e",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:E:clause:E.2.2"
+  ],
+  "text_offset": 0
+}

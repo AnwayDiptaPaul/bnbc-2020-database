@@ -1,0 +1,1 @@
+- [In computing the effect of slenderness, the quantity shall be taken as 2.5P](../../../records/11/11957e48ce8baefe76f45abf4c284b2a97eee0fd7bef08a06ed0a063a46aaf9c.json) · PDF 1254

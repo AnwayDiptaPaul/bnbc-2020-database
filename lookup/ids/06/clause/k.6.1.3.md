@@ -1,0 +1,1 @@
+- [Where anchors are used with built-up grout pads, the nominal strengths of Sec](../../../records/30/303372b16fcb608084c73ad5d10bfb4a7925454fab12c592e4a96c3f9f528c59.json) · PDF 1284

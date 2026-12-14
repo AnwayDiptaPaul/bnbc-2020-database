@@ -1,0 +1,1 @@
+- [When design yield strength for tension reinforcement exceeds 275 N/mm2,](../../../records/a2/a2d68516ee344c841a7a36500bc63503624ee82a8633ad538e867c0ab42f623d.json) · PDF 1244

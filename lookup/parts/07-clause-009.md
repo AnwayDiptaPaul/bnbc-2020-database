@@ -1,0 +1,36 @@
+- [3.12.4(a) · Materials Hoists (a)](../records/31/31d9b771e3e54594a273dca488e2c9e2d70ed8e10e9f13a7e9fbc960219ebea8.json) · PDF 81
+- [3.12.4(b) · Materials Hoists (b)](../records/64/649e15468dd2840868ed980f23b6c9dfcda09dc5f4221e05b7cd1459352253d7.json) · PDF 81
+- [3.12.5 · Prestressed Concrete](../records/45/4584fe09ac0a686d1fd5845d148fa7ec9c4ab4b6e5d3579b75dc969ff0973634.json) · PDF 82
+- [3.12.6 · Erection of Prefabricated Members](../records/e7/e74d4cae0f9bd22442bd29374a0598c20c41614baa83a9261b08811cc72993fb.json) · PDF 82
+- [3.12.7 · Heated Concrete](../records/11/11d959eaca543c475ccb2bde334d97ee7207af07faffe82f0c0f02d15d9f46bc.json) · PDF 83
+- [3.12.8 · Structural Connections](../records/5b/5bedc1c909eada3655b10fb668f524f7318b596f0de0539f27db68db3a5fd121.json) · PDF 83
+- [3.13 · Miscellaneous](../records/9a/9a7073628b8fe73fff364300b1744532891a7b74e11af588137d9ecb49d0a0ad.json) · PDF 83
+- [3.13.1 · Stair , Ramp and Gangway](../records/79/79027555f963bab7e054beb7e465c483750a008a308ea0db3e8d83729a9410f9.json) · PDF 83
+- [3.13.2 · Fragile Fixture](../records/92/920a1632fd0c382101d85c60efc1926b521e95a92d90f4dc779c6616feac09cf.json) · PDF 84
+- [3.13.3 · Hand Tools](../records/62/6245bb5791c72ddf2bfaf9f2ea859d1eaadbf68059e1099c2532e498c0489e5d.json) · PDF 84
+- [3.13.4 · Steel Structure](../records/6f/6f6ba4c1aae382991b193c8b52ccfea164ae89a92c22e2725a110125ce9384f5.json) · PDF 85
+- [3.13.5 · Finish Works](../records/07/0747cb50ea2d7651c7c6f24e135859742a6a64eb542c3ca134ba6e8b7cbf1d9f.json) · PDF 85
+- [3.13.5.1 · Painting](../records/2e/2ed267b7ed4dacdd38dd2f60dc36af238ce48a8fdebbfa70a675e4593d2e879b.json) · PDF 85
+- [3.13.5.2 · Polishing](../records/32/321711eba66ee30edc2de1faf0284c3d6fe3b17adb501bf514b6a9c5e41bdfaa.json) · PDF 86
+- [3.13.5.3 · Pavements](../records/4f/4ff9769eb579e4e5a39f1214e218895684b6326803dcecaa0f073585f6d57e53.json) · PDF 86
+- [3.13.5.4 · Terracing](../records/db/dbd3480fd97efe7f88732d1e266686b27dc07cc77c02d33823757d412b4e9051.json) · PDF 86
+- [4.1 · Preliminary Procedure](../records/cf/cfc35df9c604f831165770a6e892a9636edcd0decc6698b0e692e3e8a073c88c.json) · PDF 87
+- [4.1.1 · General](../records/8c/8cd324368f5cbdca5c66e05b9f8c79ebf674420e852c3507c9c1602fb7d2aad1.json) · PDF 87
+- [4.1.2 · Planning](../records/e6/e61b05025b807af0360052b97a59dfb037cb4a6b994c045a5678e4719f8e2633.json) · PDF 87
+- [4.1.3 · Protection of Adjoining Property](../records/68/68c1368c6a7afc324aa89e859f58b56dbd98a7d4d6e4b192b533af2f7db230c0.json) · PDF 87
+- [4.1.4 · Precautions prior to Demolition](../records/8d/8d3f5d934d104809928c3b362246516207e3ae001bb6e493ff8a63cb707f37d0.json) · PDF 88
+- [4.1.5 · Protection of Public](../records/12/122be02f565d231d026c4fab65fc30330b3a4941fc6e8a5e201e097e289f1c57.json) · PDF 88
+- [4.1.6 · Sidewalk Shed and Canopies](../records/da/da076032cf1cbc5b0cdc96057b2b56fff45b92464da70af2060a475d036c3549.json) · PDF 89
+- [4.2 · Precautions During Demolotion](../records/06/06bc10ff7bbf9ef8a4134dc47416fccf3cc425195d0af4f675352be67cf3a3e6.json) · PDF 89
+- [4.2.1 · General](../records/d5/d533929688b109440b2833cb65804ba23c1c1cacc0bc04c50d73ccdaa1166299.json) · PDF 89
+- [4.2.2 · Sequence of Demolition Operation](../records/ed/ed197191bb475ebb237e024880ad7a589ee0e72a258f9903b143a138e277c86b.json) · PDF 89
+- [4.2.3 · Wall](../records/ba/ba76bc8933f12825ef1225f609516abaf7600d2ef0bc667023adf5fa31fd5ea2.json) · PDF 91
+- [4.2.4 · Floor](../records/30/30722c53cd3ed8f1f243456b329c43596317ff765a27c14e3520492bbd26cbf0.json) · PDF 91
+- [4.2.5 · Special Elements](../records/f7/f704ae547969dd10e73322f5644931818045b30aa7d73f473719255f1e6e096a.json) · PDF 91
+- [4.2.5.1 · Catch Platform](../records/3b/3b6888e14c846a6dd45cff24f752072a0f6cc282f4ffcbdd0af9e1b2ef974ee0.json) · PDF 91
+- [4.2.5.2 · Stairs, Passageways and Ladders](../records/94/947eae87e41242945b2a7eca48bf1a49d5776761ebc7463d09fdc5996c0519fe.json) · PDF 92
+- [4.2.5.3 · Roof Trusses and Steel Structures](../records/b8/b892062d4e590c1fd95ce86ffe93d9ca54e5abf9f9c0871ed55d708393d7ec5d.json) · PDF 92
+- [4.2.5.4 · Heavy Floor Beam](../records/cc/cc65e2ae65da445845859d87006749eb963408ead86d966f45a0f49a01452f13.json) · PDF 92
+- [4.2.5.5 · Jack Arch](../records/f8/f8c541817a0ee38b0f47351ad66b3cae2db7bae699d053c99ab1a68ada58c56e.json) · PDF 92
+- [4.2.5.6 · Brick Arch](../records/71/71af56818d51ed762a98f49efb42f57e20ecf98db9f94bedb4275dd16281e5e2.json) · PDF 93
+- [4.2.5.7 · Cast-in-Situ RC](../records/d5/d5d8707f515d637e73b4d8f84ee28ed8110c4d8780fb7f1572fd73e0b03a4917.json) · PDF 93

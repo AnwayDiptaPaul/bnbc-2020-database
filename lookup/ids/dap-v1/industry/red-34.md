@@ -1,0 +1,1 @@
+- [Red 34 · Arms and military equipment](../../../records/87/87d18ba278c44e6afa8ba51d2a06662e20e60af6201630969814191930ff9cf2.json) · PDF 480

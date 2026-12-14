@@ -1,0 +1,1 @@
+- [Allowable Stresses in Concrete](../../../records/cd/cdfb49ebbe9cb2a344e505c319f749e58e8c6fcfc043524756663b450eeb3d96.json) · PDF 1233

@@ -1,0 +1,303 @@
+{
+  "bbox": [
+    454.32493,
+    414.5815,
+    486.07675,
+    424.5415
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 25,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.13.9:at:pdf-1107-line-0025",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.13.9",
+  "official_reference_id": "bnbc:2020:p06:equation:6.13.9",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 1107,
+  "raw_line_sha256": "86c2026f954da18435c3a103cfef5d7d7938f3778c7d1123a76e8e1f59a06f5e",
+  "raw_page": "raw/part-06/page-1107.json",
+  "raw_page_sha256": "0698e1ef732c25aca4e33505b12f48be0dafad3e2168712439a3e12c2abe5169",
+  "raw_text": "(6.13.9)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        321.21308,
+        222.67692,
+        331.5416
+      ],
+      "line": 18,
+      "text": "13.2.1.5 Load transfer"
+    },
+    {
+      "bbox": [
+        125.99591,
+        340.7816,
+        485.98794,
+        350.7416
+      ],
+      "line": 19,
+      "text": "Loads applied to axially loaded encased composite columns shall be transferred between"
+    },
+    {
+      "bbox": [
+        126.0009,
+        354.1016,
+        403.84443,
+        364.0616
+      ],
+      "line": 20,
+      "text": "the steel and concrete in accordance with the following requirements:"
+    },
+    {
+      "bbox": [
+        144.00063,
+        373.3016,
+        480.9263,
+        383.2616
+      ],
+      "line": 21,
+      "text": "(a) When the external force is applied directly to the steel section, shear connectors"
+    },
+    {
+      "bbox": [
+        162.00037,
+        387.2216,
+        437.65279,
+        397.1816
+      ],
+      "line": 22,
+      "text": "shall be provided to transfer the required shear force, , as follows:"
+    },
+    {
+      "bbox": [
+        383.64045,
+        395.34308,
+        386.3267,
+        402.90308
+      ],
+      "line": 23,
+      "text": "&"
+    },
+    {
+      "bbox": [
+        376.44016,
+        400.82708,
+        383.02762,
+        411.38708
+      ],
+      "line": 24,
+      "text": "(cid:11)"
+    },
+    {
+      "bbox": [
+        454.32493,
+        414.5815,
+        486.07675,
+        424.5415
+      ],
+      "line": 25,
+      "text": "(6.13.9)"
+    },
+    {
+      "bbox": [
+        205.20113,
+        419.70308,
+        270.15964,
+        430.26308
+      ],
+      "line": 26,
+      "text": "& STo/"
+    },
+    {
+      "bbox": [
+        198.00084,
+        428.18708,
+        275.64447,
+        438.86708
+      ],
+      "line": 27,
+      "text": "(cid:11) =(cid:11)[1− _"
+    },
+    {
+      "bbox": [
+        161.99601,
+        431.82298,
+        265.97234,
+        442.5415
+      ],
+      "line": 28,
+      "text": "Where p]"
+    },
+    {
+      "bbox": [
+        189.47969,
+        452.5015,
+        382.67639,
+        462.4615
+      ],
+      "line": 29,
+      "text": "= required shear force introduced to column, N"
+    },
+    {
+      "bbox": [
+        179.99973,
+        466.10698,
+        186.58719,
+        476.66698
+      ],
+      "line": 30,
+      "text": "(cid:11)"
+    },
+    {
+      "bbox": [
+        193.44055,
+        471.9133,
+        328.55436,
+        482.6215
+      ],
+      "line": 31,
+      "text": "= area of steel cross section, mm2"
+    },
+    {
+      "bbox": [
+        179.99973,
+        486.26698,
+        190.37203,
+        496.82698
+      ],
+      "line": 32,
+      "text": "(cid:21)(cid:23)"
+    },
+    {
+      "bbox": [
+        192.71994,
+        492.8215,
+        485.97754,
+        502.7815
+      ],
+      "line": 33,
+      "text": "= nominal axial compressive strength without consideration of length"
+    },
+    {
+      "bbox": [
+        180.00015,
+        506.2615,
+        241.29858,
+        516.98698
+      ],
+      "line": 34,
+      "text": "V(cid:7) effects, N"
+    },
+    {
+      "bbox": [
+        143.99868,
+        525.4615,
+        468.95764,
+        535.4215
+      ],
+      "line": 35,
+      "text": "(b) When the external force is applied directly to the concrete encasement, shear"
+    },
+    {
+      "bbox": [
+        161.99938,
+        539.3815,
+        483.37277,
+        549.3415
+      ],
+      "line": 36,
+      "text": "connectors shall be provided to transfer the required shear force, , as follows:"
+    },
+    {
+      "bbox": [
+        429.36043,
+        547.50298,
+        432.04667,
+        555.06298
+      ],
+      "line": 37,
+      "text": "&"
+    },
+    {
+      "bbox": [
+        422.16013,
+        552.98698,
+        428.74759,
+        563.54698
+      ],
+      "line": 38,
+      "text": "(cid:11)"
+    },
+    {
+      "bbox": [
+        449.28557,
+        568.7815,
+        486.07804,
+        578.7415
+      ],
+      "line": 39,
+      "text": "(6.13.10)"
+    },
+    {
+      "bbox": [
+        205.20114,
+        573.90298,
+        251.79964,
+        584.46298
+      ],
+      "line": 40,
+      "text": "& STo/"
+    },
+    {
+      "bbox": [
+        198.00085,
+        582.38698,
+        257.28447,
+        593.06698
+      ],
+      "line": 41,
+      "text": "(cid:11) =(cid:11)[ _"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p1107-l0025-73c9aa0639a0.png",
+    "pdf_page": 1107,
+    "pixel_bbox": [
+      367,
+      1171,
+      1506,
+      1322
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "b00f3c980e43e736990320a84b08804a181fad8c629a41bcb96bb5572a98fc98",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    390.5815,
+    501.84,
+    440.5415
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:13:clause:13.2.1.5"
+  ],
+  "transcription_status": "not_transcribed"
+}

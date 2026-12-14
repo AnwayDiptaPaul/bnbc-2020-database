@@ -1,0 +1,42 @@
+# related-documents
+
+- [5.1.5.4 বর্জ্য ব্যবস্থাপনা](../records/9c/9ccc4f32e81fc266a098b043f1dce8252fe03f7c19c10cc57cc4a23d9edf9db9.json) · `dap:2022-2035:v1:pdf:0264:region:000`
+- [5.1.5.5 দু র্য োগ ব্যবস্থাপনা](../records/fd/fd90f491658a65bb5b566b10a004af274cdeb6417f99069480ae6b9f428cdba6.json) · `dap:2022-2035:v1:pdf:0267`
+- [5.1.5.5 দু র্য োগ ব্যবস্থাপনা](../records/86/86f3dc646c5c089dce5d75392b4a8f1f6215856a648449bf129b760941bb5743.json) · `dap:2022-2035:v1:pdf:0267:region:000`
+- [5.1.5.6 সাশ্রয়ী আবাসন](../records/c9/c98aee4642aacee7bef3f41c792fa20275e0c796371c819b643cffdbd5343069.json) · `dap:2022-2035:v1:pdf:0269`
+- [5.1.5.6 সাশ্রয়ী আবাসন](../records/a5/a51cfbdc8e1a725aa7190c58206151138626c660b7bf493a36107cbd3156dca3.json) · `dap:2022-2035:v1:pdf:0269:region:000`
+- [5.13 আল�োচ্য এলাকার অবস্থান চিত্র](../records/9b/9bf4c78d0674684ebdc5dcd0af55a7bad0612c4dae8567e8e78f15d972c41b25.json) · `dap:2022-2035:v1:pdf:0272`
+- [5.13 আল�োচ্য এলাকার অবস্থান চিত্র](../records/89/89c17d3cd0cca5b048e6b1d008514af3f812ab505696d1b07a7d74896731e006.json) · `dap:2022-2035:v1:pdf:0272:region:001`
+- [5.2 স্থানীয় পরিবহন ব্যবস্থাপনাভিত্তিক এলাকা উন্নয়ন পরিকল্পনা](../records/82/82f3389821f3c23804a96691ca442f4a631318a601b37497b26b29b7318f63e6.json) · `dap:2022-2035:v1:pdf:0270`
+- [5.2 স্থানীয় পরিবহন ব্যবস্থাপনাভিত্তিক এলাকা উন্নয়ন পরিকল্পনা](../records/8f/8f19e199ff84fd57bae35f841af52677bca8892233518b3efcafffa613a02243.json) · `dap:2022-2035:v1:pdf:0270:region:000`
+- [5.2.1 প্রেক্ষাপট](../records/9b/9b1c1dab0a9473933703b56c48f203daa9fe512e8a095b396b19bf6bfaf5d03e.json) · `dap:2022-2035:v1:pdf:0270:region:001`
+- [5.2.2 কর্মপদ্ধতি](../records/d6/d6fdc3c5b453f5418d7786889c77fb798e5460f18b65de6aa90b19c34decb0b1.json) · `dap:2022-2035:v1:pdf:0270:region:005`
+- [5.2.3 এলাকা নির্বাচন](../records/99/99f3f19a9988920168ff8f98e53d80deb5da0eb0ddf1ef01fb9587fe3bf01ed2.json) · `dap:2022-2035:v1:pdf:0271`
+- [5.2.3 এলাকা নির্বাচন](../records/26/264d802cf3ed69a39564010453046c92ae5508adc7a5b35bfbf7ede17f36d252.json) · `dap:2022-2035:v1:pdf:0271:region:001`
+- [5.2.4 উদ্দেশ্য](../records/d8/d8576772b394068c4554631412bbeba94bba66aa01a941afb2678919cb0d6ea4.json) · `dap:2022-2035:v1:pdf:0272:region:002`
+- [5.2.5 উপাত্ত সংগ্রহ](../records/aa/aa4c01d90213f138e4c9ed3547018a0aae49c4815fdad5ba36f3ecea3777d8f7.json) · `dap:2022-2035:v1:pdf:0272:region:004`
+- [5.2.6 স্থানীয় এলাকার সড়কসমূ হে যানবাহন ব্যবস্থাপনা পরিকল্পনা](../records/d4/d4c82b82b64bca7ca5a36a90fdd021a5112b133b0ac776443375f266b01594d0.json) · `dap:2022-2035:v1:pdf:0276`
+- [5.2.6 স্থানীয় এলাকার সড়কসমূ হে যানবাহন ব্যবস্থাপনা পরিকল্পনা](../records/01/012e3247bf8101b3e0e3b10f7465878e4c9181b17bebd42a5f67579d54669886.json) · `dap:2022-2035:v1:pdf:0276:region:000`
+- [5.3 নগর জীবনরেখা ভিত্তিক জলপথ উন্নয়ন পরিকল্পনা](../records/01/01f97d135abe7ad6c7b156d4dc9e2dfe8e8cc853dfa9c89684bd825e3e5212eb.json) · `dap:2022-2035:v1:pdf:0280`
+- [5.3 নগর জীবনরেখা ভিত্তিক জলপথ উন্নয়ন পরিকল্পনা](../records/0f/0f6670da946bf037ffcd18cd38098070d0918d4feaa8514c9b9274a3463aa0ed.json) · `dap:2022-2035:v1:pdf:0280:region:000`
+- [5.3.1 প্রেক্ষাপট](../records/d3/d33c623de0f5eab77a51fb8da36e0a6344fe31fc698a1e9e49745d765d6b064b.json) · `dap:2022-2035:v1:pdf:0280:region:001`
+- [5.3.10 রায়েরবাজার খালের প্রকল্প ব্যয়](../records/64/648b8aaebb13bad08f096a6112b3b781647a7a17a263cd144ef221de3e0e1a10.json) · `dap:2022-2035:v1:pdf:0291`
+- [5.3.10 রায়েরবাজার খালের প্রকল্প ব্যয়](../records/88/883aa439e971924248514524f48e16d4cf894460b44cc674f3e5c7e48e17337c.json) · `dap:2022-2035:v1:pdf:0291:region:000`
+- [5.3.11 কল্যাণপু র খালের প্রকল্প ব্যয়](../records/db/db8d59dfaf5793501e4228fe8fe6afd8943b5f78545d7f4059d90ff55755e48d.json) · `dap:2022-2035:v1:pdf:0291:region:003`
+- [5.3.12 উপসংহার](../records/1e/1e42363ccd36fa19984e34105064f96c5b72de11091572d71b1224c949d9c1a4.json) · `dap:2022-2035:v1:pdf:0291:region:006`
+- [5.3.2 প্রস্তাবিত স্থাপত্য নকশার পেছনের দর্শন](../records/99/99d58b86a635f99c6f7763c1ca86dd1fd28131efe024532d089c5433ddb05ea9.json) · `dap:2022-2035:v1:pdf:0280:region:007`
+- [5.3.3 প্রস্তাবিত স্থাপত্য নকশার উদ্দেশ্য](../records/d0/d02cb9353961af53647fafc7a17e415cb4b4a3ebc8c69306ff0d8556016877bc.json) · `dap:2022-2035:v1:pdf:0280:region:009`
+- [5.3.4 প্রস্তাবিত স্থাপত্য নকশা প্রণয়নের নির্ণায়কসমূ হ](../records/3e/3e5b6e688ae5dd6a710dbe44c1196d6330dd10fb86c73e7950c7d39fe9acf608.json) · `dap:2022-2035:v1:pdf:0280:region:011`
+- [5.3.5 প্রকল্প পরিচিতি](../records/e9/e985de76ec782dd835e3fddf2eedcf8cd4928a18773a1435a470d5ee1b47ed4a.json) · `dap:2022-2035:v1:pdf:0281:region:016`
+- [5.3.5.1 রায়েরবাজার খাল](../records/6b/6bed0b55de615cda7be69371f2e0fd7cdc43f70b6caa8d5548dbbb4ff1c22e36.json) · `dap:2022-2035:v1:pdf:0281`
+- [5.3.5.1 রায়েরবাজার খাল](../records/a0/a0101fdfc9ccd0a5e3e05451ce747ed6c0dd7c98e553598107ca0a00738f0a25.json) · `dap:2022-2035:v1:pdf:0281:region:011`
+- [5.3.5.2 কল্যাণপু র খাল](../records/07/07537205371eeca107ca720e48f74ab7262cca4730020528ea34d6fd526599ec.json) · `dap:2022-2035:v1:pdf:0281:region:013`
+- [5.3.6 প্রস্তাবিত স্থাপত্য নকশায় প্রদেয় সু বিধাসমূ হ](../records/79/792c3ed9064996b61e1fd1015c9bbb2cfc8b788d1834a649ba4235822ec036b3.json) · `dap:2022-2035:v1:pdf:0284`
+- [5.3.6 প্রস্তাবিত স্থাপত্য নকশায় প্রদেয় সু বিধাসমূ হ](../records/3f/3f25a953f60f4348257daa6505156f843ec38aafc466e17bdb4a0b799b515eaa.json) · `dap:2022-2035:v1:pdf:0284:region:000`
+- [5.3.7 এলাকার নকশা/ প্রতিকৃ তি](../records/3f/3f4158cb91ea9474f3282e2d19c64e12e28abc884f4a4a11a42c4f440a99399c.json) · `dap:2022-2035:v1:pdf:0285`
+- [5.3.7 এলাকার নকশা/ প্রতিকৃ তি](../records/09/094b3627b290836038de8eaf2224f1304b28d5945e38e419fc1699682180b6b6.json) · `dap:2022-2035:v1:pdf:0285:region:000`
+- [5.3.8 সাধারণ সিভিল কন্সট্রাকশন নির্দেশিকা](../records/14/1439d76a55209c0b37b78cc84e895962210ce599847d028dcbdefe9815be2f34.json) · `dap:2022-2035:v1:pdf:0285:region:023`
+- [5.3.9 প্রস্তাবিত শর্তসমূ হের মূ ল্য নির্ধারণ](../records/cd/cda811eb9a27ed8772f11568b7f0ff32ac105fd41b8358637fd46b06fe9d162a.json) · `dap:2022-2035:v1:pdf:0286`
+- [5.3.9 প্রস্তাবিত শর্তসমূ হের মূ ল্য নির্ধারণ](../records/32/32aa49c10b731d9c4fa99c31b0055113c7d9a6ec91051f9366c95c7e78e3e683.json) · `dap:2022-2035:v1:pdf:0286:region:000`
+- [5.3.9.1 উপাদান 01: ভূ মি অধিগ্রহণ](../records/e3/e34c88cbb3c3edddb84ee2c5285ee8b7cc057ff8f01d029315a760c24670b278.json) · `dap:2022-2035:v1:pdf:0286:region:001`
+- [5.3.9.2 উপাদান 02: ভবন অধিগ্রহণ](../records/97/97b3696a9559cea272497f937227b243802bd3578aef93a4d68ac6937ea451e0.json) · `dap:2022-2035:v1:pdf:0287:region:005`

@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    191.39239,
+    572.0215,
+    420.64071,
+    581.9815
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 3,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p08:figure:8.6.6:at:pdf-0373-line-0003-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "8.6.6",
+  "official_reference_id": "bnbc:2020:p08:figure:8.6.6",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 8,
+  "pdf_page": 373,
+  "raw_line_sha256": "d4b3c9f81e6d3ff503ea0c5648d448fcdf234f902a41e57ec8d736760c565640",
+  "raw_page": "raw/part-08/page-0373.json",
+  "raw_page_sha256": "56cb250f4d47cd806c25fee74a85cc986924d650cd675c9173174710e987518b",
+  "raw_text": "Figure 8.6.6 Circuit vent for a battery of water closets",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p08/figure-p0373-l0003-552340255f2e.png",
+    "pdf_page": 373,
+    "pixel_bbox": [
+      461,
+      1362,
+      1375,
+      1746
+    ],
+    "pixels": [
+      914,
+      384
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "1464afb4336040a6ddfa29248cf86cc357e43d78304ff659bb56b14c4e2dc491",
+    "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p08",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "source_region_bbox": [
+    153.84,
+    454.2,
+    458.04,
+    581.9815
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p08:chapter:6:clause:6.9.5.6"
+  ],
+  "text_offset": 0
+}

@@ -1,0 +1,119 @@
+{
+  "clean_text": "BANGLADESH NATIONAL\nBUILDING CODE\n2020",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        145.46,
+        169.30712,
+        466.27304,
+        197.26712
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            145.46,
+            169.30712,
+            466.27304,
+            197.26712
+          ],
+          "font": "BCDEEE+Cambria-Bold",
+          "size": 27.96,
+          "text": "BANGLADESHNATIONAL"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 18,
+          "font": "BCDEEE+Cambria-Bold",
+          "size": 27.96
+        }
+      ],
+      "line": 1,
+      "margin_candidate": null,
+      "text": "BANGLADESH NATIONAL"
+    },
+    {
+      "bbox": [
+        202.7,
+        202.18712,
+        409.17596,
+        230.14712
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            202.7,
+            202.18712,
+            409.17596,
+            230.14712
+          ],
+          "font": "BCDEEE+Cambria-Bold",
+          "size": 27.96,
+          "text": "BUILDINGCODE"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 12,
+          "font": "BCDEEE+Cambria-Bold",
+          "size": 27.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "BUILDING CODE"
+    },
+    {
+      "bbox": [
+        272.81,
+        234.97712,
+        339.04232,
+        262.93712
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            272.81,
+            234.97712,
+            339.04232,
+            262.93712
+          ],
+          "font": "BCDEEE+Cambria-Bold",
+          "size": 27.96,
+          "text": "2020"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "BCDEEE+Cambria-Bold",
+          "size": 27.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "2020"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": null,
+  "pdf_page": 1,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " BANGLADESH NATIONAL BUILDING CODE  2020  ",
+  "raw_text": "BANGLADESH NATIONAL\nBUILDING CODE\n2020",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:index",
+  "source_pdf": "Sources/BNBC_2020_Index.pdf",
+  "source_pdf_sha256": "79276ec9c21f2d36d726e101ca0521e4d9de99d1cbd0050686754c2de5c01721",
+  "width": 612.0
+}

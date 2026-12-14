@@ -1,0 +1,36 @@
+- [3.20.2.4 · Vibration analysis of a machine foundation:](../records/bd/bdcfc57d9694f31622bf0bb7a3e815fde1d451c1914aa9d6a1e69ce19326f2ec.json) · PDF 344
+- [3.20.2.5 · Determination of parameters for vibration analysis](../records/fd/fd1ecaa5da5bf35f81733a913201472ec09c00007229b62b004977ee4f8fb54e.json) · PDF 345
+- [3.21 · Geo-Hazard Analysis for Buildings](../records/da/da297f4e07ddba80f2a1ed4d76a39ff9087fd62bc0937196acc88ab3bf57e790.json) · PDF 347
+- [3.22 · List of Related Appendices](../records/3e/3ee43f3eb516c48480c35d0283ac6002beef257e59a28a0c349a43fcc071ead6.json) · PDF 347
+- [4.1 · Scope](../records/20/20084c2796fdc32affe01c05b50f0a781f86c82a48d2c83cd419251c4bdcc9c9.json) · PDF 348
+- [4.2 · Terminology](../records/ab/ab1fb19de917d2f1ecdd4b910d09aaddb13ac8b272850b78484542e65f323a92.json) · PDF 348
+- [4.2.1 · Anatomical Purpose Definitions](../records/c4/c4f1603a0dab30d518a41e5550db7557951756ea0a3ad09a45a4bd480498f949.json) · PDF 348
+- [4.2.2 · Structural Purpose Definitions](../records/a9/a9bf2b2716f32abc87514d770b15a12425dbe10fc7c9b1e2a4f2c97bd820d07a.json) · PDF 349
+- [4.2.3 · Definitions Relating to Defects](../records/e9/e9fa694ffe6f19b55cfdc61faedfc507d1fb655bb0fbbd13dd30f709f64281a3.json) · PDF 352
+- [4.2.4 · Definitions Relating to Drying Degrades](../records/f6/f6cf039eda91ae6cd5473ebdf438cf9ef25364b602d3af1b91fc7410d59721ba.json) · PDF 352
+- [4.3 · Symbols](../records/f6/f68375c604334bca69abbcf7d55c27fa10da8b182a9d0a2f2b94d332db1e22ef.json) · PDF 353
+- [4.4 · Materials](../records/00/000534990591dd0c7f5b5a657e1df7e69245f5100b2d75ba500011a30d0256db.json) · PDF 353
+- [4.4.1 · Species of Bamboo](../records/39/395d5516a8ccaa2599b12d017691a6a67ad07905d6b22d44479a5805144d8cf2.json) · PDF 353
+- [4.4.2 · Grouping](../records/45/4520ac80cfef703c13dd42d7059838ec47b8f79642d0be68d442bcd2114c447a.json) · PDF 355
+- [4.4.3 · Moisture Content in Bamboo](../records/20/2002cd61dfa9131387819a0cc88b07b30f2dbf8a6e0222e233a794906e6b8a1b.json) · PDF 355
+- [4.4.3.1 · Air seasoning of split or half-round bamboo does not pose much problem](../records/35/355c1368f5dff02e4d65880a7e337f3cc91b0b5e5fb9bcd81b3610327920900d.json) · PDF 356
+- [4.4.3.2 · Accelerated air seasoning method gives good results. In this method, the](../records/38/3873ece6e40672e9c344462fe28a0d18e48d8b285b171268818e73073a4efad4.json) · PDF 357
+- [4.4.4 · Grading of Structural Bamboo](../records/60/608d452485ab127721265963bc1d745c7b6b2fca7171d0a394a8d7f0b15b272c.json) · PDF 357
+- [4.4.4.1 · Diameter and length](../records/e4/e4344a30d569047d1ea3956909e726e8b74e8e427086bb53ed78f029daf2571f.json) · PDF 359
+- [4.4.4.1.1 · Gradation according to the Mean Outer Diameter](../records/01/0126dc1aa2cbef76ff58f12a15e9491560aa9cfcc95d8054cb800d9a6fdbbf7c.json) · PDF 359
+- [4.4.4.1.2 · The minimum length of culms shall be preferably 6 m for facilitating close](../records/57/57754353ac493c0115e28650a52676b8118b1a9b05a4ea821d3d5da269b6f46c.json) · PDF 359
+- [4.4.5 · Taper](../records/3b/3bb8a24ac55162eb7624d5cb9b6f5bccddde8f7f8da2101affafb14df0e5b219.json) · PDF 359
+- [4.4.5.1 · Curvature](../records/2f/2fe1e1a1f0a8dc8357586ae0b82b57f1dbe71583cc49407092c067ba123e7a19.json) · PDF 359
+- [4.4.5.2 · Wall thickness](../records/78/7836ec0369ef66d314a2f4856261ef42ea9289b47190ce3f3009743fd0bb1ebc.json) · PDF 359
+- [4.4.5.3 · Defects and permissible characteristics](../records/b0/b0b95c31dcfb5dcf678acdce91c464fcaa7a80cc8a8a9a348943a56708cd7723.json) · PDF 360
+- [4.4.5.3.1 · Dead and immature bamboos, bore/GHOON holes, decay, collapse,](../records/08/085221150a16dc46c90b9799beb015be4fd70c55e186ec15b2b621b21e9b0abc.json) · PDF 360
+- [4.4.5.3.2 · Protruded portion of the nodes shall be flushed smooth. Bamboo shall be](../records/b2/b221f8c22e757a5e97e1baa6ccaae4bdbcedc0a8d2547887d537db3f8ddfbdf2.json) · PDF 360
+- [4.4.5.3.3 · Broken, damaged and discolored bamboo shall be rejected.](../records/30/306287d670a2664a2d10c1d67842dbd305b5b36c1a82bb0b7c691a360b161849.json) · PDF 360
+- [4.4.5.3.4 · Matured bamboo of at least 4 years of age shall be used.](../records/2a/2a5826662733db55e87d46fce93ddf219fc3e630ad7b6573f2e7b7177e896bac.json) · PDF 360
+- [4.4.6 · Durability and Treatability](../records/61/619bc8e55e2b6136ccfc5bd5df29c343a8ec4c5a02be1c11f9578699cee21556.json) · PDF 360
+- [4.4.6.1 · Durability](../records/82/82cd3950edb1c791ef867943b638de676bd27c1b47024d8c2cc0b26d39339e65.json) · PDF 360
+- [4.4.6.2 · Treatability](../records/fe/fe294ef5793dea214139351accc369f1bb4208361134e0e4ba2e0598d7ade394.json) · PDF 360
+- [4.4.6.3 · Boucherie Process](../records/a1/a1129fc9aa6e9e956ee7b8c2cba735f18d6635b4c1792bc7b1cfa31a39adb173.json) · PDF 360
+- [4.4.6.3.1 · Performance of treated bamboo](../records/1d/1da06f56be0f69ed52628a4288f8e7ae56efc96d1897ee489a05a7f6ae7d401c.json) · PDF 360
+- [4.4.6.3.2 · For provisions on safety of bamboo structures against fire, see Part 7.](../records/ce/ce1f449b8f40945af196c64c402e92a96a234f8e8ecab326ae98e9acce1c3686.json) · PDF 360
+- [4.5 · Permissible Stresses](../records/c8/c8ca2905fff74025756be5c404924d7dceaebb2fea2901ca9b211c47a08606ca.json) · PDF 361

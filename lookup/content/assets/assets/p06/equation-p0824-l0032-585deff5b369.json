@@ -1,0 +1,193 @@
+{
+  "bbox": [
+    444.36614,
+    503.3815,
+    486.07846,
+    513.3415
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 32,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.135:at:pdf-0824-line-0032",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.135",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.135",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 824,
+  "raw_line_sha256": "c1797b32cef5dd9bac7625ae63bd8ce5a4ecdf4a4eede1626b50960e24e72933",
+  "raw_page": "raw/part-06/page-0824.json",
+  "raw_page_sha256": "0667dfe050786390251de91c77abe527a67556d788d9ed1b1e9590194a5f6950",
+  "raw_text": "(6.10.135)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        143.99732,
+        408.7016,
+        296.13738,
+        418.6616
+      ],
+      "line": 26,
+      "text": "Where, w = width of cover plate, mm."
+    },
+    {
+      "bbox": [
+        125.99659,
+        429.7016,
+        485.96485,
+        439.6616
+      ],
+      "line": 27,
+      "text": "(b) When there is a continuous weld smaller than three-fourths of the plate thickness"
+    },
+    {
+      "bbox": [
+        143.99732,
+        444.7016,
+        248.02457,
+        454.6616
+      ],
+      "line": 28,
+      "text": "across the end of the plate"
+    },
+    {
+      "bbox": [
+        444.36554,
+        463.5415,
+        486.07872,
+        473.5016
+      ],
+      "line": 29,
+      "text": "(6.10.134)"
+    },
+    {
+      "bbox": [
+        197.99952,
+        475.1138,
+        243.58424,
+        486.1538
+      ],
+      "line": 30,
+      "text": "U’ = 1.5d"
+    },
+    {
+      "bbox": [
+        125.9968,
+        484.5415,
+        340.55075,
+        494.5015
+      ],
+      "line": 31,
+      "text": "(c) When there is no weld across the end of the plate"
+    },
+    {
+      "bbox": [
+        444.36614,
+        503.3815,
+        486.07846,
+        513.3415
+      ],
+      "line": 32,
+      "text": "(6.10.135)"
+    },
+    {
+      "bbox": [
+        197.99973,
+        514.9537,
+        235.18208,
+        525.9937
+      ],
+      "line": 33,
+      "text": "U’ = 2d"
+    },
+    {
+      "bbox": [
+        125.99724,
+        524.13298,
+        232.35772,
+        534.4615
+      ],
+      "line": 34,
+      "text": "10.6.13.4 Built-up beams"
+    },
+    {
+      "bbox": [
+        125.99724,
+        543.4615,
+        485.99337,
+        553.4215
+      ],
+      "line": 35,
+      "text": "Where two or more beams or channels are used side-by-side to form a flexural member,"
+    },
+    {
+      "bbox": [
+        125.99724,
+        556.4215,
+        485.95798,
+        566.3815
+      ],
+      "line": 36,
+      "text": "they shall be connected together in compliance with Sec 10.5.6.2. When concentrated loads"
+    },
+    {
+      "bbox": [
+        125.99724,
+        569.3815,
+        485.97046,
+        579.3415
+      ],
+      "line": 37,
+      "text": "are carried from one beam to another, or distributed between the beams, diaphragms having"
+    },
+    {
+      "bbox": [
+        125.99724,
+        582.4615,
+        468.74564,
+        592.4215
+      ],
+      "line": 38,
+      "text": "sufficient stiffness to distribute the load shall be welded or bolted between the beams."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0824-l0032-585deff5b369.png",
+    "pdf_page": 824,
+    "pixel_bbox": [
+      367,
+      1438,
+      1506,
+      1589
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "0a3ba44e28bcfab26bb973ec609e82c1bb765a8e03419a224167fe256fec6874",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    479.3815,
+    501.84,
+    529.3415
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.6.13.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

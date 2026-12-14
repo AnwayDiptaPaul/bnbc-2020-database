@@ -1,0 +1,36 @@
+- [6.15 · Inspection, Testing and Completion Certificate](../records/a5/a5a6cef8ccb006d2db5bc1f16ca7315050d12e22c0cbcf66343bf4835881a078.json) · PDF 400
+- [6.15.1 · Inspection](../records/b4/b43f4be745323e4d1fee30b214b13bbcdf67689fb08671fddcb87e38ca69fc6b.json) · PDF 400
+- [6.15.2 · Testing](../records/63/63d1c0982fb855677461fd4052832c7baa94fbb1d3002f3332b49933859ff261.json) · PDF 400
+- [6.15.2.1 · Drainage and venting system](../records/53/532626968e700dbadbd68221c5a5d2e911bab982281563760743d015f587e0da.json) · PDF 400
+- [6.15.2.2 · Building sewer](../records/00/003903dd3e592a408c482a0d8190aa139ef9731e82a54cc652d7c51e4adfacf7.json) · PDF 401
+- [6.15.3 · Completion Certificate](../records/40/40337aba773b462f9261a873462f6218d4c468b99432eb66ed0b53f8f225c70f.json) · PDF 401
+- [6.16 · Guide to Maintenance](../records/dc/dcdc677ad8d1828c93dded4ef4b38d6ea254f061c26fe895ed8495c99e12be44.json) · PDF 401
+- [6.16.1 · The drainage and sanitation system shall be maintained in a sanitary and safe](../records/c2/c2a01493b66e83affa537cdf1d5b3f2439e27f20cb091b15cc16cb377b26ec32.json) · PDF 401
+- [6.16.2 · The following operations shall be carried out during periodical cleaning of a](../records/20/203e52fe99b8e018561e8e9515378a2cf4e9c683ff1bf1be99cbd0399f78632f.json) · PDF 401
+- [6.17 · List of Related Appendices](../records/38/38f6017b581793254eba93fc5a7d450b5bf62489ee42809ddaefa26052473549.json) · PDF 401
+- [7.1 · Purpose](../records/56/56327053b03fc447375484d872d5e2ac3f20eecd659e3f0164d80c8e9f4d4641.json) · PDF 402
+- [7.2 · Scope](../records/1f/1fd8d6325ac632ab4b028d9ca685f44d3dede44e1f04ca250aa838bae9b8e844.json) · PDF 402
+- [7.2.1 · This Chapter specifies the general requirements for rain water harvesting for](../records/99/99e9d7d8b4be00412eadc692a6407c7f07253daa157c418b76aefaca6afa82ae.json) · PDF 402
+- [7.2.2 · This Chapter also covers the design, installation and maintenance of elements](../records/6b/6b55e8a140cacce6ba14e44ba5001eb5362c7c12929879ab6f3bafc83845fa6e.json) · PDF 402
+- [7.2.3 · The storm water drainage on ground is not covered by this Code.](../records/79/79f6c5658432a81bf5d717f26fa957d49e98f20942cebbd67d45cba3af556330.json) · PDF 402
+- [7.3 · Terminology](../records/a5/a50817ebbee0df48ba11ac10af205be87df6fec7849ba31cf0c8ab4a663735da.json) · PDF 402
+- [7.4 · Rainwater Harvesting Requirements](../records/68/689f709ffaa55d2bb6cd950f87fb19d1b748d87097c9867b158f987d43d2ba20.json) · PDF 406
+- [7.4.1 · General](../records/31/317b0c92e99491b191b2dd693317427a58c9f0a04675e269cce8ccb7b45e3c70.json) · PDF 406
+- [7.5 · Rainwater Harvesting Plans](../records/bc/bc5b260e7cb03474bdf385d86effe1862146fbdbadc60089defc7886e853e499.json) · PDF 406
+- [7.5.1 · Requirement of Permit](../records/89/893be40bb57a7cb89860dd8e74955c527c156eb6a13c1a86955397bcdfbac761.json) · PDF 406
+- [7.5.2 · Application for Permit](../records/ac/ac30addadef5fcdaa0c7685e422ec3614de2c86bac3b70bd65cfa1b584dc6025.json) · PDF 406
+- [7.5.3 · In addition to rainwater harvesting and drainage plan a separate site plan of th](../records/71/71e38b59fe742beb57a96f6c18d4218e30ef95ee565280326d0db5c8d00d6570.json) · PDF 407
+- [7.5.4 · For high rise and public buildings, design calculations and specifications for](../records/19/19f35aea1ecf30d259e1040812ff97933cdc7b063302fbdb58d0b845a0e18033.json) · PDF 407
+- [7.5.5 · Permits and Approvals](../records/e8/e82256bb829c0f7c616fd49d67483df9cc4ee137179a7d2f6885424cedaea423.json) · PDF 407
+- [7.6 · Licensing of Plumber](../records/ca/ca5704d9a133239e38ce49c919002078d7e597fbdabdaeaa7af01e04cbf49775.json) · PDF 407
+- [7.6.1 · License Requirement](../records/88/885d768521dab878795249650df3a8341bc0777483acddcbafe96accca2657fc.json) · PDF 407
+- [7.6.2 · Examination and Certification](../records/1d/1def637ede44447c7c7c38c82eefea9388d3485a9b0f180f2aa8bd6d9cbc1e6b.json) · PDF 408
+- [7.6.3 · Annulment of License](../records/51/51aa1df06b0a7e299a09110dc8aa47613b664699669d2786dda323c72c172877.json) · PDF 408
+- [7.7 · Rain-Water Harvesting](../records/8a/8a38032c0cbe825e9cbb7a7e4d4eb9fef5f14e158d1d69850ac85553a55d0ec9.json) · PDF 408
+- [7.7.1 · General](../records/51/5169cbe6251a18b031d10b5225de66b76bd2e1adf50df63ba914e495b4296721.json) · PDF 408
+- [7.8 · Roof Top Rainwater Harvesting](../records/7c/7c5cda5cd623e7b44a51a246946a5ca1fc3c63ca90cefdcf0fdfb45258f1d7ed.json) · PDF 408
+- [7.8.1 · Precautions in Rainwater Harvesting](../records/6a/6ab51eab17b72e8d86279ab723778013b5b95358c5c37b69a8434d66a36f2a24.json) · PDF 408
+- [7.8.2 · Qualifying Rainwater for Harvesting.](../records/a8/a85c61486eab94d7f0fd463a40e6caced4d9fcd131b7dcbd5252312193edba2c.json) · PDF 409
+- [7.8.3 · Catchments area for Collecting Rainwater](../records/f7/f7fd442db7e76d8e8112c3623e31c83b647474c0a2cbfbafada7347920d39358.json) · PDF 409
+- [7.8.4 · Determining Catchment Area](../records/e1/e16afa3bbc219fdfa58e7dc1b41811156c38e94b27e465aab8d0b2589a0da980.json) · PDF 409
+- [7.8.5 · Storing Rainwater](../records/51/5143bb44bc1124db93f6215e71100a27c9b676240eb34898b6a2e0c0036a7317.json) · PDF 409

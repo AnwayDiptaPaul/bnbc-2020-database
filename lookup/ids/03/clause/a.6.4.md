@@ -1,0 +1,1 @@
+- [Plots for Community Centers](../../../records/95/95afa3cabfd802a8b3f77f3499591344bf86aeaabd30af6ecd362dc2290be05c.json) · PDF 166

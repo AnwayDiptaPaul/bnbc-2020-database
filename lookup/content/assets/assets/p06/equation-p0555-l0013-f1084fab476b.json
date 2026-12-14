@@ -1,0 +1,273 @@
+{
+  "bbox": [
+    413.75725,
+    255.83348,
+    450.05203,
+    266.39348
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 13,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.7.22:at:pdf-0555-line-0013",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.7.22",
+  "official_reference_id": "bnbc:2020:p06:equation:6.7.22",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 555,
+  "raw_line_sha256": "b9a0439e0e4a80f28e09ce2ee34c6486d155aca73a15e4b751623399aeedeb9d",
+  "raw_page": "raw/part-06/page-0555.json",
+  "raw_page_sha256": "7fd8d60e1f9f5585b6fd2fee1735592ca840fa1f97b28a7798443bc9437ead40",
+  "raw_text": "(6.7.22)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99876,
+        162.59358,
+        301.92011,
+        173.15358
+      ],
+      "line": 5,
+      "text": "addition to the requirements of Sec 7.4."
+    },
+    {
+      "bbox": [
+        126.11854,
+        182.63358,
+        387.72185,
+        193.19358
+      ],
+      "line": 6,
+      "text": "7.5.2 Design of Members Subjected to Axial Compression"
+    },
+    {
+      "bbox": [
+        125.99876,
+        202.55348,
+        486.09309,
+        213.11358
+      ],
+      "line": 7,
+      "text": "The stresses due to compressive forces applied at the centroid of any load"
+    },
+    {
+      "bbox": [
+        125.99779,
+        216.59348,
+        486.12119,
+        227.15348
+      ],
+      "line": 8,
+      "text": "bearing wall, column and pilaster may be computed by Eq. 6.7.22 below"
+    },
+    {
+      "bbox": [
+        125.99779,
+        230.51348,
+        367.32437,
+        241.07348
+      ],
+      "line": 9,
+      "text": "assuming uniform distribution over the effective area."
+    },
+    {
+      "bbox": [
+        228.71949,
+        234.91119,
+        236.02903,
+        246.89719
+      ],
+      "line": 10,
+      "text": "P"
+    },
+    {
+      "bbox": [
+        204.35987,
+        242.59119,
+        222.56752,
+        254.57719
+      ],
+      "line": 11,
+      "text": "f "
+    },
+    {
+      "bbox": [
+        208.20056,
+        249.51226,
+        234.82931,
+        264.05719
+      ],
+      "line": 12,
+      "text": "a A"
+    },
+    {
+      "bbox": [
+        413.75725,
+        255.83348,
+        450.05203,
+        266.39348
+      ],
+      "line": 13,
+      "text": "(6.7.22)"
+    },
+    {
+      "bbox": [
+        233.7599,
+        258.99226,
+        236.85801,
+        265.98326
+      ],
+      "line": 14,
+      "text": "e"
+    },
+    {
+      "bbox": [
+        126.11881,
+        280.91348,
+        486.09897,
+        291.47348
+      ],
+      "line": 15,
+      "text": "7.5.3 Design of Members Subjected to Combined Bending and Axial"
+    },
+    {
+      "bbox": [
+        162.11975,
+        293.99348,
+        220.08165,
+        304.55348
+      ],
+      "line": 16,
+      "text": "Compression"
+    },
+    {
+      "bbox": [
+        125.99966,
+        312.83348,
+        486.15738,
+        323.39348
+      ],
+      "line": 17,
+      "text": "(a) Compressive stresses due to combined bending and axial load shall satisfy"
+    },
+    {
+      "bbox": [
+        143.9995,
+        325.79348,
+        276.60176,
+        336.35348
+      ],
+      "line": 18,
+      "text": "the requirements of Sec 7.3.5."
+    },
+    {
+      "bbox": [
+        125.99976,
+        344.87348,
+        486.09152,
+        355.43348
+      ],
+      "line": 19,
+      "text": "(b) Resultant tensile stress due to combined bending and axial load shall not"
+    },
+    {
+      "bbox": [
+        144.0005,
+        357.83348,
+        449.88115,
+        368.39348
+      ],
+      "line": 20,
+      "text": "exceed the allowable flexural tensile stress, ƒ(cid:5) as specified in Sec 7.3."
+    },
+    {
+      "bbox": [
+        126.11854,
+        376.91348,
+        338.98463,
+        387.47348
+      ],
+      "line": 21,
+      "text": "7.5.4 Design of Members Subjected to Flexure"
+    },
+    {
+      "bbox": [
+        125.99811,
+        395.87348,
+        486.09528,
+        406.43348
+      ],
+      "line": 22,
+      "text": "Stresses due to flexure calculated by Eq. 6.7.23 below shall not exceed the values"
+    },
+    {
+      "bbox": [
+        125.99792,
+        408.83348,
+        205.08249,
+        419.39348
+      ],
+      "line": 23,
+      "text": "given in Sec 7.3.5."
+    },
+    {
+      "bbox": [
+        222.12044,
+        414.24892,
+        236.32938,
+        425.39692
+      ],
+      "line": 24,
+      "text": "Mc"
+    },
+    {
+      "bbox": [
+        201.48073,
+        421.13837,
+        219.12965,
+        434.51637
+      ],
+      "line": 25,
+      "text": "f "
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0555-l0013-f1084fab476b.png",
+    "pdf_page": 555,
+    "pixel_bbox": [
+      367,
+      695,
+      1506,
+      848
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "9d89ec76c121ee7617101492cb106b9270238069f53a68eb11347558dc05d2fe",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    231.83348,
+    501.84,
+    282.39348
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:7:clause:7.5.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

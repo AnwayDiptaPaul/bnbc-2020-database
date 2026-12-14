@@ -1,0 +1,36 @@
+- [6.1.4.1 · Loads and their combinations shall be in accordance with the](../records/ca/ca7c5a329b5d6ea65f5ec3ab39a89d022e48132c48764c416fdae6c6bf8df15f.json) · PDF 423
+- [6.1.4.2 · Structures shall be designed to resist all applicable loads.](../records/5c/5c2f00d2a861c2db9e10f2de1b7f205e6bc95c586ce034ecaeb65d7daccca8f2.json) · PDF 423
+- [6.1.4.2 · Frame analysis by approximate methods shall be permitted for](../records/b8/b8767700f744b00bc77dc4ae06447bcc795c321ebe8fdc6295cb8fa9733dc167.json) · PDF 423
+- [6.1.4.3 · Effects of forces due to crane loads, vibration, impact, shrinkage,](../records/83/836c364972e23328d44f1c4d74154df43a9a538a603b65ebcdb152677c87bbd0.json) · PDF 423
+- [6.1.4.3 · Provided (a) to (e) below are satisfied, the approximate moments and](../records/5e/5e3cfee41bb17bef5afa433efe6e11151fe8f257f378ab3029fbda7a0a9f9914.json) · PDF 424
+- [6.1.4.4 · Strut-and-tie models, provided in Appendix I, shall be permitted to be](../records/3e/3e475796243110726ce9cdaf2938dd9797365049c1616837d881406a4e6cde0c.json) · PDF 425
+- [6.1.5 · Redistribution of Moments in Continuous Flexural Members](../records/fe/feaf0926bfc238594d591332f06401c9f962dcb32d1545984ec05fffc63e1125.json) · PDF 425
+- [6.1.5.1 · It shall be permitted to decrease factored moments calculated by elastic](../records/47/476d2cfebdc27a1115ee71f60178ece6bcadb0b95bccdc4d9ed05e304f968396.json) · PDF 425
+- [6.1.5.2 · Redistribution of moments shall be made only when (cid:12)(cid:5) is equal to or](../records/de/de8fa1a1ebf87f80fa555943900a8e2f88a3fe70ec39e5f5b6c7a8420713f5c0.json) · PDF 425
+- [6.1.5.3 · At all other sections within the spans, the reduced moment shall be used](../records/03/0363702b7d027395340d5e93a589aa54d201ca369c5c356c784fb309561ab800.json) · PDF 425
+- [6.1.6 · Span Length](../records/92/9221a39685a3bc891f2d6cd0302fc6b11e515812bde5becc772b8cbee3159e79.json) · PDF 425
+- [6.1.6.1 · The span length of a simply supported beam shall be taken as the](../records/9c/9c4b4c0db292a97682e3ff7b704459b9fd3ab65a63031ea994081200d07980dd.json) · PDF 425
+- [6.1.6.2 · For determination of moments in analysis of frames or continuous](../records/53/533d0ac34109f601eaccbba51ec7c425413dd7b32b71fd0d8c318e79128eb1dd.json) · PDF 425
+- [6.1.6.3 · Design on the basis of moments at faces of support shall be permitted](../records/68/688a96dde2df8e8ca70151e16e8f0fe89c0fac07eccb376a31110e8e9623b103.json) · PDF 425
+- [6.1.6.4 · It shall be permitted to analyze solid or ribbed slabs built integrally with](../records/79/79bb3b98d767a076332430dddae920b91f668f63e22669859139a8edf21e3a7d.json) · PDF 425
+- [6.1.6.5 · The effective length of a cantilever is its length to the face of the support](../records/4d/4dcd2402e47f4846fc0c3028443755b76452455532790f98c946c096fd7da1ca.json) · PDF 425
+- [6.1.7 · Modulus of Elasticity](../records/4c/4cfae966074be6fb92937467fc409d3442ba5d5efe75db2039e11f00e96d18b5.json) · PDF 425
+- [6.1.7.1 · Modulus of elasticity, (cid:3)(cid:2), for concrete shall be permitted to be tak](../records/f6/f6eaf697ede6522ece6bca8bca2629a0a3012dfd7c1d1b20abd9c46b85590e47.json) · PDF 425
+- [6.1.7.2 · Modulus of elasticity, (cid:3)(cid:4), for reinforcement shall be permitted to b](../records/19/198ddb6efd6086dcba0c0c3c959e61c9e977dda1d959e0c8dc183199c14fe2cf.json) · PDF 425
+- [6.1.8 · Lightweight Concrete](../records/99/992374db5640ce3aaf63dd07e41aa694d15491e8e0163df95115b0256de3467d.json) · PDF 426
+- [6.1.8.1 · To account for the use of lightweight concrete, unless specifically noted](../records/74/74d144098d31506be8a71bc4bccf85bf91d43d63fead8b91fd7dff255e7de0bf.json) · PDF 426
+- [6.1.9 · Stiffness](../records/c8/c86333432567d86d49bf33d378f41bc94374f29103f6892eb5d6593316c067ce.json) · PDF 426
+- [6.1.9.1 · For computing relative flexural and torsional stiffnesses of columns,](../records/37/37e66eadd4d4d6fa575fe5ef21e89bc3c7af44a4acd5e86f4ec6c665171b71c5.json) · PDF 426
+- [6.1.9.2 · Both in determining moments and in design of members, effect of](../records/81/81094cdf8fc0aae965de53dd161d1a053546f63f5f19f520e10e3f6cfb8f9aff.json) · PDF 426
+- [6.1.10 · Effective Stiffness for Determining Lateral Deflections](../records/14/1450805a673311ebb42e7aac005d9c1f2c8671dc41a0a29712c9a8d109fe0bb9.json) · PDF 426
+- [6.1.10.1 · Lateral deflections resulting from service lateral loads for](../records/f6/f6fd5c618b11b4f57119ddb716e1c628651c44e844203a09ad443a2ebbbc45bf.json) · PDF 426
+- [6.1.10.2 · Lateral deflections resulting from factored lateral loads for](../records/a7/a7ecc50a2cab980040f44b828c343f2770819e70421ec915e9552f2df2337416.json) · PDF 426
+- [6.1.10.3 · Lateral deflections resulting from factored lateral loads shall be](../records/4f/4f14275358b59264854a9dede92fc9b66eb188e730debe0c0c7db013f97d17f6.json) · PDF 426
+- [6.1.11 · Considerations for Columns](../records/e7/e76a8ba9815a3c96cda02080db7a3d131b57c2ae94b32361f149c135dafaaf4f.json) · PDF 427
+- [6.1.11.1 · Columns shall be designed to resist the axial forces from factored loads](../records/74/741734d301501eedd6ecfd4c635a421798e72b91698b02650c56c3989c2d5a35.json) · PDF 427
+- [6.1.11.2 · In frames or continuous construction, consideration shall be given to](../records/d0/d0a7efd163d7cacee9e846945bfc61aceb512a81cf3e8c6c466277705f38a406.json) · PDF 427
+- [6.1.11.3 · It shall be permitted to assume far ends of columns built integrally](../records/e2/e2ba1d1dfa0dc3bb79641a40756d40aea2c4f9aeee1fdb4e7e39254a32dbe7d1.json) · PDF 427
+- [6.1.11.4 · Resistance to moments at any floor or roof level shall be provided by](../records/41/4185d53a839186a281c9a16e3d5cd031f88b3c7a32c82a7d9518a90e9d1e00d4.json) · PDF 427
+- [6.1.12 · Live Load Arrangement](../records/86/86d4e9a4ed232c17f755999d4900961f9de3cd441db39a642a7983ad5a86e7d6.json) · PDF 427
+- [6.1.12.1 · The following shall be permitted to assume:](../records/dc/dc9f61511a87c0515a5c8f770292366ae7cd9e5c4da07d85d757c01802dcf360.json) · PDF 427
+- [6.1.12.2 · Arrangement of live load shall be permitted to be assumed to be](../records/d8/d823a021c2b6542425c93e8819c38725439c89e24890ca1190b7e05b7e877424.json) · PDF 427

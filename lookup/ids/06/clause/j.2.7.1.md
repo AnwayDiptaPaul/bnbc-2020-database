@@ -1,0 +1,1 @@
+- [The design shear force shall not exceed the sum of the shear strength provided](../../../records/70/70ab3f219bfe0cfee9932ddbac2f81b4029df80fa22b97502b284b2c86cce486.json) · PDF 1238

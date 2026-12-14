@@ -1,0 +1,1 @@
+- [At nodal zones anchoring one tie, the tie force shall be developed at the point](../../../records/13/13a09f8df5b3cefa861e5e114ea13c1b4c73aa8abb6a96000e5a650065b61f56.json) · PDF 1226

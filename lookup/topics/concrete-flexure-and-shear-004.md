@@ -1,0 +1,42 @@
+# concrete-flexure-and-shear
+
+- [Distribution of Flexural Reinforcement in One-Way Slabs and Beams](../records/b1/b1668576ce1b6ee908607d523a8488d0e66cdb8e467cf4bb3f39d39ec31d5322.json) · `bnbc:2020:p06:chapter:6:clause:6.3.6`
+- [Distribution of flexural reinforcement in two-way slabs shall be as required](../records/0c/0c7aa43fa1adf898b18e8d44ed84f43a8e8b06c1d61f07d6a98fdfb366161b64.json) · `bnbc:2020:p06:chapter:6:clause:6.3.6.2`
+- [Each shearhead shall consist of steel shapes fabricated by welding with](../records/2f/2fa96c70088b20486c25382f1502be1c50b81a7274e3541ac5723356af078ddc.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.4.1`
+- [Edge beams or edges of slab shall be proportioned to resist in torsion](../records/77/779a4d04d48363e34780ecebe98f8fc5e29e8da49eaa6ee05c9623b0f2f46794.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.3.5`
+- [Evaluation of factored torsional moment](../records/6b/6bbf8d19c82188cbbe5ea5334501585593b1c2068c3c834a8d8c7efa057a4cfb.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.2`
+- [Except for members designed in accordance with Appendix I, design of](../records/32/3271ae93d2849cef68f7d576fdc2e174bb510a1a8439c0b3167043cdab92e255.json) · `bnbc:2020:p06:chapter:6:clause:6.4.1.1`
+- [Factored shear in slab systems with beams](../records/ba/ba1c6f46c4cd072dd1dfbe753413a275021210e9c5cfa56c8e7bd19ab881f4fe.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.8`
+- [Flexural members shall be designed for the total magnified end](../records/c8/c80b6c31f9c0f624bb3b9a026317c0dbf7cc4587179ee87ce42395237d750ca9.json) · `bnbc:2020:p06:chapter:6:clause:6.3.10.7.1`
+- [For circular members, the area used to compute shall be taken as the](../records/fb/fb7b081ca39393c402e1c2c410f524e232271e06458bc7adadcd02b7a4f8d360.json) · `bnbc:2020:p06:chapter:6:clause:6.4.2.3`
+- [For computing relative flexural and torsional stiffnesses of columns,](../records/37/37e66eadd4d4d6fa575fe5ef21e89bc3c7af44a4acd5e86f4ec6c665171b71c5.json) · `bnbc:2020:p06:chapter:6:clause:6.1.9.1`
+- [For computing V , Eq. 6.6.48 shall be used and V shall not be taken](../records/d8/d8dfb83aebc20a180cead2b5e3b2066a15e5fed9b60d9fb46f775374ee807b8c.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.3.1`
+- [for deep beams shall not exceed ′ .](../records/c6/c6c9063d095957e77a52f651b5a0d3ea7660af2036bddea5ac55d49c44874f83.json) · `bnbc:2020:p06:chapter:6:clause:6.4.6.3`
+- [For design for horizontal shear forces in plane of wall, shall be taken equal](../records/e6/e68345d835ae39f78e920ab0971f22a9556bcfdeeebbc174386978816bdf55dd.json) · `bnbc:2020:p06:chapter:6:clause:6.4.8.4`
+- [For hollow sections in torsion, the distance from the centerline of the](../records/4d/4d638861d6bd8e54d810425c282b2c05b8889f710877a88cea8f4b4bf5529f86.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.4.4`
+- [For members cast monolithically with a slab and for isolated members](../records/e8/e8327f451e74e46d838c41bc8400a2cf02944b16343c7bcb90b5b9c068d06579.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.1.1`
+- [For members subject to axial compression,](../records/2a/2abb0ce24bee48b8e618dc474b31ffc393ad1299f0aa64bf717e1cedb85fa8bb.json) · `bnbc:2020:p06:chapter:6:clause:6.4.2.1.2`
+- [For members subject to shear and flexure only,](../records/31/31309375ee7e97c31fe67582615ef7e32cd805b91d3dddbc0ae8889bc382b473.json) · `bnbc:2020:p06:chapter:6:clause:6.4.2.1.1`
+- [For members subject to shear and flexure only,](../records/f5/f520e36a0fa9e414ae53ff6045e13f768d702f051a80c79b9dc531f7765fd67a.json) · `bnbc:2020:p06:chapter:6:clause:6.4.2.2.1`
+- [For members subject to significant axial tension,](../records/17/172b290f37f37595f8a5b9ec250619464c0651a085126806f5cad6b51f692459.json) · `bnbc:2020:p06:chapter:6:clause:6.4.2.2.3`
+- [For members subject to significant axial tension, V shall be taken as](../records/7d/7d7d3e3f31d2c381a24372597f248c3e61ea61a4a1ca2a0fcd079b4fe828432a.json) · `bnbc:2020:p06:chapter:6:clause:6.4.2.1.3`
+- [For normal weight concrete either placed monolithically or placed against](../records/d3/d3ee39171db2f31ac8a703a5ce4cacf7c5ed0b6cb9a7d871bae3fff1d20f1b47.json) · `bnbc:2020:p06:chapter:6:clause:6.4.5.5`
+- [For shear and negative moment strength computations, the vertical](../records/d4/d4a0c1cf108f661810c2c921faac4d0edff05ef58383688ae81e06331b1212f9.json) · `bnbc:2020:p06:chapter:6:clause:6.1.14.5.1`
+- [For slabs with shearheads, the ineffective portion of the perimeter shall](../records/d1/d1942895a024fc9fe10bc117af60541e89889b458fa0d7ba0f4de6aea306a84d.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.6.2`
+- [For slabs without shearheads, that part of the perimeter of the critical](../records/a8/a87228abc8e6ec6e710201ea91862cd2fa7d69702f0073677fe60895c3e6a516.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.6.1`
+- [For square or rectangular columns, concentrated loads, or reaction areas,](../records/07/07585636b3be719134ece70aa0c967a0a0440d5fba259ad43cd03518101a0532.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.1.3`
+- [For the critical section defined in Sec 6.4.10.1.2, V shall be computed](../records/48/48c27b34c6b2f5aa226e228cca55082fcb6a5946fccc602d698f6f83d65c45f8.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.5.1`
+- [For the purpose of Sec 6.4.5, when concrete is placed against previously](../records/71/71416929d258ce77dd913ac0232efc461e92d8679781f13f2d224f3ecf4e2316.json) · `bnbc:2020:p06:chapter:6:clause:6.4.5.9`
+- [For two-way action, each of the critical sections to be investigated](../records/ff/ff7ac6ba61c801ee46946cf3bc4ea64988a8a80eccb00b2e8057fb81b971a1c0.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.1.2`
+- [Headed shear stud reinforcement, placed perpendicular to the plane of a](../records/95/9512bacf2fb205cbf862340fb40f639a522d69630aac469527b94558af8b5334.json) · `bnbc:2020:p06:chapter:6:clause:6.4.10.5`
+- [Horizontal Shear Strength](../records/74/74df702a652b24f03a93603225e6a88bfc9411b49cde64a7a92d3d6685e37124.json) · `bnbc:2020:p06:chapter:6:clause:6.12.5`
+- [If a more detailed calculation is not made in accordance with Sec 6.4.8.6,](../records/0a/0aaa306ff529884f7a7fdb1d89896f45953d8f5e552220242ca9f1c1d3b42dbc.json) · `bnbc:2020:p06:chapter:6:clause:6.4.8.5`
+- [If the factored torsional moment, T , in a member is required to](../records/27/27f5fef7376be3be1d4348df2ea4f1e615c3bcc31203dca7e7871aaa26235806.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.2.1`
+- [If the wall thickness is less thanA / p , the second term in Eq. 6.4.14](../records/bb/bb6753f30be6ef16aa98157f21d151c15d58778e7f7cc53f2a5f79e9438cb16b.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.3.3`
+- [If the wall thickness varies around the perimeter of a hollow section,](../records/f0/f059efeecb75aa7f8fd98f79f48826048df7047af71779aabd263466ed6f3f2e.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.3.2`
+- [In a composite member, full transfer of horizontal shear forces shall](../records/37/3785e24732b2cc3c1c04209380908dbb9f5f9dfb6fb5f2d695e776ac07a77583.json) · `bnbc:2020:p06:chapter:6:clause:6.12.5.1`
+- [In a statically indeterminate structure where reduction of the torsional](../records/88/88c641abbdd9b335fae3296ed3a879ccd4a2d7cbd209ae3b64d8d6e8bf9c58e9.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.2.2`
+- [In all design calculations in accordance with Sec 6.4.7,  shall be taken](../records/16/166fbdd4a726135789a92c4def08958ce362a7dd9026333ef93f500c45d379d1.json) · `bnbc:2020:p06:chapter:6:clause:6.4.7.3.1`
+- [In axial and flexural calculations of reinforced concrete, the tensile strength](../records/a2/a2a47aae140495dee41683c26d8e187c8be19bad507c60d77bcb30bfce5844d0.json) · `bnbc:2020:p06:chapter:6:clause:6.3.2.5`
+- [In evaluating V , whenever applicable, effects of axial tension due to](../records/c4/c478b17b4aa2b382ff9ebe74e51abd787081604e2f1232a22f72f4ff4890d3e9.json) · `bnbc:2020:p06:chapter:6:clause:6.4.1.1.2`
+- [In proportioning beams with α l 2 /l 1 less than 1.0 to resist shear, linear](../records/90/90f1809f1dd4fb02ad2dc9fdb4ffe73e18dbbd1fe675d5c2f1447b71383c9a0f.json) · `bnbc:2020:p06:chapter:6:clause:6.5.6.8.2`

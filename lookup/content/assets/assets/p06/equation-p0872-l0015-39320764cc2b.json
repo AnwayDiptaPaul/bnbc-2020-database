@@ -1,0 +1,253 @@
+{
+  "bbox": [
+    444.36611,
+    320.6216,
+    486.07792,
+    330.5816
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 15,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.185:at:pdf-0872-line-0015",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.185",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.185",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 872,
+  "raw_line_sha256": "22df90e075200992f80c676f7877c8f70996c49d94478376243c280d1dc39385",
+  "raw_page": "raw/part-06/page-0872.json",
+  "raw_page_sha256": "3243c6d11905a520a466ea70f8390377185622fd04b08242415826ef316c3a4f",
+  "raw_text": "(6.10.185)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        224.49318,
+        254.82817,
+        234.8217
+      ],
+      "line": 9,
+      "text": "10.10.10.1 Flange local bending"
+    },
+    {
+      "bbox": [
+        125.9999,
+        246.8217,
+        486.02092,
+        256.7817
+      ],
+      "line": 10,
+      "text": "This Section applies to tensile single-concentrated forces and the tensile component of"
+    },
+    {
+      "bbox": [
+        125.9999,
+        262.6617,
+        236.9788,
+        272.6217
+      ],
+      "line": 11,
+      "text": "double-concentrated forces."
+    },
+    {
+      "bbox": [
+        125.9999,
+        284.6217,
+        485.87872,
+        294.5817
+      ],
+      "line": 12,
+      "text": "The design strength, and the allowable strength, for the limit state of flange"
+    },
+    {
+      "bbox": [
+        211.44025,
+        296.0307,
+        371.27663,
+        306.5907
+      ],
+      "line": 13,
+      "text": "{J(cid:11) J(cid:11)/Ω,"
+    },
+    {
+      "bbox": [
+        125.99391,
+        300.4616,
+        306.98951,
+        310.4217
+      ],
+      "line": 14,
+      "text": "local bending shall be determined as follows:"
+    },
+    {
+      "bbox": [
+        444.36611,
+        320.6216,
+        486.07792,
+        330.5816
+      ],
+      "line": 15,
+      "text": "(6.10.185)"
+    },
+    {
+      "bbox": [
+        250.44027,
+        326.7338,
+        255.08659,
+        334.7738
+      ],
+      "line": 16,
+      "text": "(cid:21)"
+    },
+    {
+      "bbox": [
+        198.0001,
+        332.1938,
+        270.9759,
+        343.2338
+      ],
+      "line": 17,
+      "text": "J(cid:11) =6.25(cid:18)(cid:8) %(cid:8)"
+    },
+    {
+      "bbox": [
+        207.95887,
+        344.2616,
+        341.82983,
+        354.2216
+      ],
+      "line": 18,
+      "text": "= 0.90 (LRFD) = 1.67 (ASD)"
+    },
+    {
+      "bbox": [
+        197.99893,
+        355.6706,
+        282.1949,
+        366.2306
+      ],
+      "line": 19,
+      "text": "{ Ω"
+    },
+    {
+      "bbox": [
+        125.993,
+        366.2216,
+        155.12265,
+        376.1816
+      ],
+      "line": 20,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        161.64025,
+        392.8616,
+        371.39692,
+        402.8216
+      ],
+      "line": 21,
+      "text": "= specified minimum yield stress of the flange, MPa"
+    },
+    {
+      "bbox": [
+        149.27967,
+        405.4106,
+        158.607,
+        412.9706
+      ],
+      "line": 22,
+      "text": "%(cid:8)"
+    },
+    {
+      "bbox": [
+        162.00085,
+        420.9416,
+        310.03311,
+        430.9016
+      ],
+      "line": 23,
+      "text": "= thickness of the loaded flange, mm"
+    },
+    {
+      "bbox": [
+        143.99983,
+        432.3506,
+        152.00758,
+        442.9106
+      ],
+      "line": 24,
+      "text": "(cid:18)(cid:8)"
+    },
+    {
+      "bbox": [
+        126.00009,
+        448.9015,
+        486.10163,
+        458.8616
+      ],
+      "line": 25,
+      "text": "If the length of loading across the member flange is less than , where is the"
+    },
+    {
+      "bbox": [
+        385.79693,
+        460.3105,
+        459.08731,
+        470.8705
+      ],
+      "line": 26,
+      "text": "0.15(cid:9)(cid:8) (cid:9)(cid:8)"
+    },
+    {
+      "bbox": [
+        125.9904,
+        472.1815,
+        353.97342,
+        482.1415
+      ],
+      "line": 27,
+      "text": "member flange width, Eq. 6.10.185 need not be checked."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0872-l0015-39320764cc2b.png",
+    "pdf_page": 872,
+    "pixel_bbox": [
+      367,
+      889,
+      1506,
+      1040
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "ef69cb1e1c5e9a0641935c30a23f1816d3d899ed8f00f6cb132e649665dd077d",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    296.6216,
+    501.84,
+    346.5816
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.10.10.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

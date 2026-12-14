@@ -1,0 +1,42 @@
+# foundations
+
+- [Lateral forces shall be transferred to supporting pedestal or footing](../records/d4/d4974eae5ebc96fc681136e0ce4bf1307ae2c8baa474ad8651e232b5cd5bb124.json) · `bnbc:2020:p06:chapter:6:clause:6.8.8.1.4`
+- [Lateral load capacity on driven precast piles](../records/ab/ab077a0aa933ce623a72663b4f57c205c90cc459be167dfd947fc872c43918c1.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.21`
+- [Lateral loads on drilled shaft](../records/94/949c87df209bb3b3803c6d2c925c601997716ccccdda860bec547af01494d646.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.15`
+- [List of Related Appendices](../records/3e/3ee43f3eb516c48480c35d0283ac6002beef257e59a28a0c349a43fcc071ead6.json) · `bnbc:2020:p06:chapter:3:clause:3.22`
+- [Load test evaluation methods for axial compressive](../records/27/27de01ceebd8715314620ebe204ed8156a6efc3a52e17f35c560c47bb3a9e988.json) · `bnbc:2020:p06:chapter:3:clause:3.11.2.1`
+- [Load Test for Uplift Capacity of Driven Pile, Bored Pile and Drilled](../records/dc/dc2ba1672bfae9570b13ebe11272ebdd93c7a2be8204457d16813b8ec0d2443d.json) · `bnbc:2020:p06:chapter:3:clause:3.11.3`
+- [Load Tests for Lateral Load Capacity](../records/79/7908501fde81d9d267ab32dae24abbd8c2e72105df4f4c188eeee3a9c7d76f5a.json) · `bnbc:2020:p06:chapter:3:clause:3.11.4`
+- [Loads and reactions](../records/c7/c7cda656941b6b3ff8d4eecd732931dc8fd6af624ff076f39332e27cd207d24a.json) · `bnbc:2020:p06:chapter:3:clause:3.9.6.1`
+- [Machine Foundation](../records/df/df734c8c09d1953d42c1f9bb2983108b1c8e180c3934a5e1db67f2149262d441.json) · `bnbc:2020:p06:chapter:3:clause:3.20.2`
+- [Mass Movement of Ground in Unstable Areas](../records/ec/ec154296674998cab9fb0d2b3cb52ec38f2fe45d1a297d6f68e04202b1eb8a36.json) · `bnbc:2020:p06:chapter:3:clause:3.8.8`
+- [Materials](../records/61/61e9939b55fd1e0182810a083a59d37eadb2d63b92ceea140494171587f2f804.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.2`
+- [Materials](../records/4e/4ee33e1e9196c89e53110823a4e1ae83419698c59e500f60b1531e8bf9c5beee.json) · `bnbc:2020:p06:chapter:3:clause:3.6`
+- [Materials for drilled shaft](../records/33/3339baa14ad305e798f223f2790690d797b97ada41b6f235fd106e22dee4beba.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.2`
+- [Maximum allowable driving stresses in driven precast pile](../records/ec/ece9a2a3d889439d493da494a0911a87382b70bc1b285f41d13c0b33ec6e38c2.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.27`
+- [Maximum factored moment, pk, for an isolated footing shall be](../records/68/68be726d5fa20f3bf5a72f4002229d1507cdf059aa8efa78cd9a420dccb086b4.json) · `bnbc:2020:p06:chapter:6:clause:6.8.4.2`
+- [Method Based on the Standard Penetration Test (Canadian Foundation](../records/15/15032b57351e4bd3cbb10468c03c182659927bf1cc3c880ceb7842484115a8a7.json) · `bnbc:2020:p06:appendix:G:clause:G.1`
+- [Method Based on the Theory of Plasticity (Canadian Foundation](../records/ee/eeb66629097d1ca4e26d86f80ca5eae5fbedc5ef835f1a7dde887a82f114bbc9.json) · `bnbc:2020:p06:appendix:G:clause:G.2`
+- [Method of Advancing the Hole for Bored Pile/Drilled Shaft](../records/81/81e8555bf0e7c1666a52c83de8f3ff67917362d0d75f28dbc92736f30be1884d.json) · `bnbc:2020:p06:appendix:F:clause:F.10.1`
+- [Methods of Analysis](../records/af/af220c991e5b426b17bad2ee7c8de79c0869002d1f75c755bfe21bd2d02563bc.json) · `bnbc:2020:p06:chapter:3:clause:3.8.10.4`
+- [Methods of Exploration](../records/ed/ede0abe6696b46ec1d0b410df04641f34ece430aa3d0e9e67510cd4133a13aba.json) · `bnbc:2020:p06:chapter:3:clause:3.4.3`
+- [Methods of increasing the effective life of steel piles](../records/88/881e215d1b7905bb9e0ec079006d2ebf2d930bbf48b3bd4ef9f49ceb70b30d02.json) · `bnbc:2020:p06:chapter:3:clause:3.6.2:protection`
+- [Methods of protection](../records/9a/9a0334fbddc8b5dbbf5dd2669b946f13a0f8fca8322cbc05a46acdfcd9b1768b.json) · `bnbc:2020:p06:chapter:3:clause:3.12.2.1`
+- [Minimum area](../records/f4/f4a1e00890d5acdff386efd69676540903f67999b14761148d08ee7137f94e50.json) · `bnbc:2020:p06:chapter:3:clause:3.10.2.2`
+- [Minimum Depth of Foundation](../records/1a/1a90f3ed3e7b79d24ff5d7e40c7d5bc4308fc60a1f181b29b00fae45f62d21a7.json) · `bnbc:2020:p06:chapter:3:clause:3.8.6`
+- [Minimum Footing Depth](../records/ab/ab397ee53bd12309d4afe1455fcf4cde4b89f226e955b7585c2201072bcee2bb.json) · `bnbc:2020:p06:chapter:6:clause:6.8.7`
+- [Minimum reinforcing steel in mat foundations shall meet the](../records/84/84593dd9a9bbe14347d27afb5b3811bf2c1ca9530cdadf874c74c49eb95804a8.json) · `bnbc:2020:p06:chapter:6:clause:6.8.10.4`
+- [Moment in Footings](../records/7c/7c12611c6e6adcb9a909046a79f5e65c15bfb9385f35a47482820338fccdde20.json) · `bnbc:2020:p06:chapter:6:clause:6.8.4`
+- [Negative skin friction](../records/d9/d915da76e9d5685703d9e424d2037ee9e8cc071d3605f0a2cf983ee6d61043cc.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.18`
+- [Noise Level In Pile Driving](../records/3b/3b16c4339a97699d6d3f338000893367461a50ac255754033aad42ba13b6cc70.json) · `bnbc:2020:p06:appendix:F:clause:F.9`
+- [Notice to Adjoining Property](../records/0d/0d2f1c160d134cbc69eafce2a2cda16b04ea91c55deb889d637d6c95cba289b7.json) · `bnbc:2020:p06:chapter:3:clause:3.12.1`
+- [Number and Location of Investigation Points](../records/c1/c17a9485a7f1b43c6aa261cbaf270a25c48e6d57772e640248f1b9c429f5d915.json) · `bnbc:2020:p06:chapter:3:clause:3.4.4`
+- [numbered asset context · bnbc:2020:p06:figure:6.3.2](../records/a5/a5da39b4eabe373962a8578e40c9de15d1bd2f99b763829fd400616814b79c45.json) · `grids:bnbc:2020:p06:figure:6.3.2`
+- [numbered asset context · bnbc:2020:p06:table:6.3.2](../records/90/90745b653e0e3a7639c549fd6800ac79662326c5857a8b855797053fef5f6a46.json) · `grids:bnbc:2020:p06:table:6.3.2`
+- [Operation of Pile Rig](../records/d9/d97be901f10ac47ae1311896bbab9fe9cfb3e0c702034f98bb2c09a1977ab112.json) · `bnbc:2020:p07:chapter:3:clause:3.4.2`
+- [Other Damp-proofing and Waterproofing Requirements](../records/85/8598a39bbd44ab0aab4db5169bb898b8a4a1e02ee9a2cae878e9ccf41510a6f1.json) · `bnbc:2020:p06:chapter:3:clause:3.17.2`
+- [Other methods of evaluating axial load capacity of drilled shaft](../records/51/51cb99ebb250e73a4105c575270fa5ba1bc07c6389172659c8e5c01d3ee53172.json) · `bnbc:2020:p06:chapter:3:clause:3.10.6.8`
+- [Particle Size Classification of Soils](../records/26/26a984965f3235bbaabafe290d88c2d7c1cd55c1d7639a5c478c95059cbf05cd.json) · `bnbc:2020:p06:chapter:3:clause:3.5.2`
+- [Penetration](../records/13/137d76185ddd5da17e737c9e17d7c2003f904d1ed610ce01325d42ac9ee7da2a.json) · `bnbc:2020:p06:chapter:3:clause:3.10.1.3`
+- [Perimeter drain](../records/4e/4ed73026a8826a0257b8c1875ce1083c17d9e64534850072fb3950fb8d039b60.json) · `bnbc:2020:p06:chapter:3:clause:3.17.1.7`
+- [Pile Caps](../records/e8/e8dd027653bbc73512d6b5316f8b3882708535f79bd29309b738a05c50245f70.json) · `bnbc:2020:p06:appendix:J:clause:J.10.9`

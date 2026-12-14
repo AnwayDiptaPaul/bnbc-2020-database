@@ -1,0 +1,36 @@
+- [5.5.3 · Occupancy C3, C4, C5: Custodial Institution for the Physically Incapable,](../records/cc/ccd8b532b0b42e6270892d977b44d1c294b9c28dcedb7cf05e78852eb1ecc50f.json) · PDF 76
+- [5.6 · Occupancy D: Health Care Facilities](../records/3f/3f68632f8589f7fae8db3d3db2f427e8b7eef464272b9cb593309dd80a194662.json) · PDF 76
+- [5.6.1 · Occupancy D1: Normal and Emergency Medical Facilities:](../records/bb/bb0aecad539de16b19c3de94d947f70e1058bcf83c9fba93db918c7604d7fec0.json) · PDF 76
+- [5.7 · Occupancy E: Business](../records/6b/6b9c1f6f8cc056651b2318cc55b764eccc3c18c23357878bb57cd2832ea3807b.json) · PDF 77
+- [5.8 · Occupancy F: Mercantile](../records/cb/cb4457158d53e38f5785bb611e417d0508170b8f27077801b8b01717b5e490bf.json) · PDF 78
+- [5.8.1 · Occupancy F1: Small Shops and Markets](../records/3b/3b7eb5a480d4971de07648a0e4660d770840faaecefd5355bc3ac4871fc2dde7.json) · PDF 78
+- [5.8.2 · Occupancy F2: Large Shops and Markets](../records/83/83241cb11e329ea46fb853deff8079fc7583b0e7a5533fd8db0a4b039178107e.json) · PDF 78
+- [5.8.3 · Occupancy F3: Petrol and CNG Stations](../records/9b/9bd2b50839867e58505d22854288aee448f04e518dc0ffcba7a7029ef751161c.json) · PDF 79
+- [5.9 · Occupancy G: Industrial](../records/df/df21b9c4357f0a72b4edb8b4869c2d222ecb6e8534083621e96c1a43b6cb5429.json) · PDF 79
+- [5.9.1 · Occupancy G1: Low Hazard Industries](../records/81/81f95d4f441b08a14eb4a77f44f458c25e998e503501ac99073125af97e11fd2.json) · PDF 79
+- [5.9.2 · Occupancy G2: Moderate Hazard Industries](../records/b8/b8f94ae4e0f055013f8fd570122bb99e4d546ad79ee81db94b0b3987bf857741.json) · PDF 79
+- [5.10 · Occupancy H: Storage](../records/38/386dfc7c1883a7b3ae0fa2d9e35e6982ae51a173b3660914f47249dcc21b5a8e.json) · PDF 81
+- [5.10.1 · Occupancy H1: Low Fire Risk Storage](../records/ee/ee2e0d06891f3ca04895a5eeb88afbcaa4676f9a6ddeb740622824074fa8f1f3.json) · PDF 81
+- [5.10.2 · Occupancy H2: Moderate Fire Risk Storage](../records/7c/7c7e19cf481076d8b351ff36d622501f82d120167bc3a3cec9d4f80717c1e2cb.json) · PDF 81
+- [5.11 · Occupancy I: Assembly](../records/b0/b00d83bff992d244a0107991933862826e7be0cc839fffa180c6b376d0a5e7f5.json) · PDF 81
+- [5.11.1 · Occupancy I1: Large Assembly with Fixed Seats](../records/8c/8c43e22e3a908853ee1342db93457c64c739eca8b176d45eb107d1e85a72164a.json) · PDF 81
+- [5.11.2 · Occupancy I2: Small Assembly with Fixed Seats](../records/bd/bd450dd8047605eaaec3575df72d33bec6be3a9d53d1f7c378d3ab3c8750c865.json) · PDF 81
+- [5.11.3 · Occupancy I3: Large Assembly without Fixed Seats](../records/ba/bab3f55b7917e643c903aa07ce1fb1d34f64d7e29f1518467550e6d9902982cc.json) · PDF 81
+- [5.11.4 · Occupancy I4: Small Assembly without Fixed Seats](../records/b7/b73177806320d845d7e43d68f0840855141911116e0a7b74d0682877b6a07a8e.json) · PDF 81
+- [5.11.5 · Occupancy I5: Sports Facilities](../records/fa/fa576f191e1ecf1502ad53cf3ec35f065e5516d1fd69f27beea30f4c684111ac.json) · PDF 81
+- [5.12 · Occupancy J: Hazardous](../records/a2/a2be4bb8e9523ef19425a7cd5ca5f4f1f6ffaceb2b5a088d129a1cde681da744.json) · PDF 82
+- [5.13 · Occupancy K: Garages](../records/82/82855eddafd53cbaf5d13156a6dbacfe341b74d4f609592fecf2da6d3e73efcd.json) · PDF 82
+- [5.14 · Occupancy L: Utilities](../records/40/400b6ce3acb8e87fa9d9b0b066439d49c66f1fd30e5e7e5abc15ed5eaf5106b4.json) · PDF 82
+- [5.15 · Occupancy M: Miscellaneous](../records/a2/a2cb1081ba2cec624e3f1c9f90e28fdd2e0ef1dfbfa97c3916d34f54a57291a6.json) · PDF 82
+- [A.1 · Introduction](../records/bf/bf99ec172b047b942712bced24d304144ca760038893c7a0d1c01abc8ed71818.json) · PDF 83
+- [A.2 · Fire Reporting](../records/b8/b82cfd6e9190d7bbc23f51909a8295570a6325b617cf088f21de0b5769b033d4.json) · PDF 83
+- [A.3 · Supervision of Fire Safety and Emergency Action and Plans](../records/27/279cb6dc94425afbf89d3a5c59be2cd41800211081ab20d84e51df9dd7f188de.json) · PDF 83
+- [A.4 · Fire Safety Staff](../records/58/580e6db40aee77748982ef2b960210d9b7a7b7bfa364fec8c0939a8ccea04be1.json) · PDF 83
+- [A.4.1 · The fire safety and evacuation plan shall designate a fire safety director, a nu](../records/ef/efca87ba91a316a43376ee6193faa7a39429f4bca78ea8b328bc4413f29ce4c9.json) · PDF 83
+- [A.4.2 · Fire Safety Director](../records/08/087f570c6f8491717ef5f6f12e30671f3447397fac7fc638d1d9610e6254062f.json) · PDF 83
+- [A.4.3 · Fire Safety Deputy Director](../records/55/55e173240bee2b56ea685843a4f3b3fe938f89fa48c46e9331342268735f09c7.json) · PDF 85
+- [A.5 · Signs And Floor Plans](../records/e9/e9a31136ee2892c8f474aff581c39d26a9ea89df46fb6d62cffdc7e26684c307.json) · PDF 87
+- [A.5.1 · The lettering, arrows and other symbols of exit signs shall be written with](../records/16/16229e7c9bc8535bb745447123faf451c44d19417171c648aa1d90dd4cecca05.json) · PDF 87
+- [A.5.2 · Sign Depicting Floor Number](../records/e1/e1a3f783f94cf9d6fe19960b6a6a0c85623359b2a9a22450be5cb6172e9d0fe6.json) · PDF 88
+- [A.5.3 · Stairs and Elevators Identification](../records/7c/7c68b41bac8c0566ef08bb421f2c9991ad86a46a4981840e79ae897922e73010.json) · PDF 88
+- [A.5.4 · Stair re-entry Provision](../records/35/35e7552fb35e733518aad3c0787ed464e3856f1486ea0107c21ded86da7413b7.json) · PDF 88

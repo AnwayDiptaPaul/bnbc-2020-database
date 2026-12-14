@@ -1,0 +1,36 @@
+- [6.5.8.1 · General](../records/14/140eb89745c40a665a3afa0934bc9a3469d5c38d49247fc29617747e92bedba0.json) · PDF 493
+- [6.5.8.2 · Scope and limitations](../records/48/48acc37d29b8e628efbe507dc399e6f3d21f90c12069f0a2328789ea94dd3bb0.json) · PDF 493
+- [6.5.8.2.1 · The provisions of this section may be used as alternative to those of](../records/45/45c50501ef37d19def74c296f1de33aa1bfe128557a2c6f9def30285004fd3ea.json) · PDF 494
+- [6.5.8.2.2 · Panels shall be rectangular with a longer to shorter centre to centre](../records/8f/8f109476e963a5f520c635df4c13bd8a07fd4ed5f7365b6ce7e52e3eda903039.json) · PDF 494
+- [6.5.8.2.3 · The value of ¸ (cid:23) !(cid:22)(cid:11)¼ shall be greater than or equal to 1.](../records/ce/ce3f7eb30f84da450f2af0f3457372c775f9fe88256d43211faffbdab0189484.json) · PDF 494
+- [6.5.8.3 · Analysis by the Coefficient Method](../records/fb/fb194fa38fc2cd44e8d1af02e3ecfdef59a8069e0765e9d7f275ae6f7efe0c71.json) · PDF 494
+- [6.5.8.3.1 · The negative moments and dead load and live load positive moments in](../records/48/48279d99c5736eeb59fdeed153400e16265761b3bb5461e8b10d5307d0ba5cdf.json) · PDF 494
+- [6.5.8.4 · Shear on Supporting Beam](../records/e9/e9d3547722f3d4190411984f95d8cdf971acb1a84840d6c8542127c2837dfa63.json) · PDF 499
+- [6.5.8.5 · Deflection](../records/fc/fcfb67ad246ee64bc3be0f6116128bbb07f49fdda61992d0ff34c13b1c2cbdda.json) · PDF 499
+- [6.5.8.6 · Reinforcement](../records/53/53b58263df150b7a947e33e5369e3931e65096719b7c918d17db25918366ed89.json) · PDF 499
+- [6.5.8.6.1 · Area of reinforcement in each direction shall be determined from](../records/91/918931fcd51d170f18995818d444f82c5dba6a99ddc060e76d7565cfe2e19b7c.json) · PDF 499
+- [6.5.8.6.2 · Spacing of reinforcement at critical sections shall not exceed two times](../records/43/43251fb6e71be3764bb0330afa4cc899e7229d04eb01422c02bb3e01ffcbea12.json) · PDF 499
+- [6.5.8.6.3 · Positive moment reinforcement perpendicular to a discontinuous edge](../records/41/419c9e56ca29548daf6b8a120f23d9ac28c495bb3d30982543711f564b229974.json) · PDF 499
+- [6.5.8.6.4 · Negative moment reinforcement perpendicular to a discontinuous edge](../records/51/51a463bf6c3faae10f36bcbbf8ec8f2e2d8538e51abdfeaee86f077522b8ba04.json) · PDF 499
+- [6.5.8.6.5 · Corner reinforcement](../records/60/60af8f12420b9253e8bc1de0cc8f06d0f2f49e9613888b2c9d398c8385c41e98.json) · PDF 499
+- [6.5.9 · Ribbed and Hollow Slabs](../records/ce/ceb3077fa7c31cdcdb55b0ba6bfd913396ef377c7fb01f2197b8951b5b54c255.json) · PDF 499
+- [6.5.9.1 · General](../records/bf/bfed4033fa0a209ee82a4cafdb8cb36170c2036af8700fc7d421d42b629b6648.json) · PDF 499
+- [6.5.9.2 · Analysis and design](../records/61/613e7f5f0c939f0cbc5f76e154135673237984bdc0ef3a2ce60fdf9ddefe0bd7.json) · PDF 500
+- [6.5.9.3 · Shear](../records/c2/c2135786a13308933cecea877d9765479e3ca334bc2856549adb92e861c089eb.json) · PDF 500
+- [6.5.9.3.1 · When burnt tile or concrete tile fillers of material having the same](../records/9c/9c6b4db146217bde556da0fe0fb42cae8f85f0d8da4e03a9681da6215b273f59.json) · PDF 500
+- [6.5.9.4 · Deflection](../records/00/00bc0fa37e94ac46f5c2d69231c2a14b95874ecd19dd8e618c6cb5a57e0e6a9e.json) · PDF 500
+- [6.5.9.5 · Size and Position of Ribs](../records/6f/6f1b6ed50df5066da55efffd7b47808abe0f31a18fa8a9504855d81e33f03d38.json) · PDF 500
+- [6.5.9.6 · Reinforcement](../records/e1/e1969124ae0f34d123044e1f8bb739198a0bd553e8e8f10adb19f394d7c28d19.json) · PDF 500
+- [6.5.9.6.1 · Adequate shear strength of slabs shall be provided in accordance](../records/b4/b4d7d777a419378c93b3419694a9e632ef4c79879ea2a3fed62126a5289f669b.json) · PDF 501
+- [6.6 · Walls](../records/e4/e4db80cd7d79a5c5800220e740e95cec21e0788906dfeeab6eb819e97a9e782c.json) · PDF 501
+- [6.6.1 · Scope](../records/79/793282c3fe1453f7f866b69099f1c3e2b871d0af061ff98f81ded2c242309d7d.json) · PDF 501
+- [6.6.1.1 · Provisions of Sec. 6.6 shall apply for design of walls subjected to axial load,](../records/98/98099081a7c64df76bbfcbc72ffa7b9bb58e4ff13140c94bd4b2409157a0f3e7.json) · PDF 501
+- [6.6.1.2 · Cantilever retaining walls are designed according to flexural design](../records/d6/d652114d2ea6f41bee7e594bfde06995c12afa6ffc9fc29d76708bf878482de5.json) · PDF 501
+- [6.6.2 · General](../records/94/94ae7d215520f8d0aed0fe7c3e97d67d507a1e0134108c22b35480e23d7feb52.json) · PDF 501
+- [6.6.2.1 · Walls shall be designed for eccentric loads and any lateral or other loads to](../records/7e/7ea72e2cc246be54cf44db9779ec79dedac8a8ddaed9a448cd3e9246d321305f.json) · PDF 501
+- [6.6.2.2 · Walls subject to axial loads shall be designed in accordance with Sections](../records/98/988f51ae1bc3decdc8f756a0ad5062d9a97b91a20e7aa098cfcc4f72feb1a5c5.json) · PDF 501
+- [6.6.2.3 · Design for shear shall be in accordance with Sec 6.4.8.](../records/03/037c0a914bc2b22422e4b8548f61876e518b8e4d3c9b3d29b2199217c7243fe2.json) · PDF 501
+- [6.6.2.4 · Unless otherwise demonstrated by an analysis, the horizontal length of wall](../records/76/76072b1c7555cf6723c865b33e316b61804e75094179c34d0f7a86cd9df7ec25.json) · PDF 501
+- [6.6.2.5 · Compression members built integrally with walls shall conform to Sec](../records/12/12036f14cc59b7ee6fb18491a32849a5d49f0b7271e4b0ee2e54d3b836f203b3.json) · PDF 501
+- [6.6.2.6 · Walls shall be anchored to intersecting elements, such as floors and roofs; or](../records/3e/3e2b1ae84dbdfbfe53d92b5fd3f89a56144cd923d063f7b00c047c48b7527eb7.json) · PDF 501
+- [6.6.2.7 · Quantity of reinforcement and limits of thickness required by Sections 6.6.3](../records/a3/a3a3d7cdf3fb775e9d363f55b17eac9cd8ed96770a8f7d970d29d24ddb73d838.json) · PDF 501

@@ -1,0 +1,253 @@
+{
+  "bbox": [
+    197.99907,
+    501.34762,
+    450.05037,
+    512.50762
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 12,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.8.9:at:pdf-0634-line-0012",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.8.9",
+  "official_reference_id": "bnbc:2020:p06:equation:6.8.9",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 634,
+  "raw_line_sha256": "cd868a49daa15c1c53ac9c018756ae108dc80734e26e2786cf956c52072c943e",
+  "raw_page": "raw/part-06/page-0634.json",
+  "raw_page_sha256": "d7f5d6f885bad06e6832c9401282a0d617bd42a850ddd9a46d0eb551ea949fc8",
+  "raw_text": "’h =-(cid:2)MÕu(cid:2)¥(cid:30)(cid:6)(cid:2) +(cid:13)(cid:5)(cid:6)(cid:8)Ù (6.8.9)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        126.11979,
+        402.7322,
+        484.85358,
+        411.7322
+      ],
+      "line": 5,
+      "text": "Figure 6.8.9 Transverse reinforcement requirements- spiral hoop (SMF) (Sections 8.1.9.3,"
+    },
+    {
+      "bbox": [
+        126.11979,
+        414.7322,
+        154.92906,
+        423.7322
+      ],
+      "line": 6,
+      "text": "8.3.7.2)"
+    },
+    {
+      "bbox": [
+        126.1209,
+        432.59338,
+        486.12541,
+        443.27348
+      ],
+      "line": 7,
+      "text": "8.3.6.3 Design forces: ’k shall be obtained from the lateral load analysis in"
+    },
+    {
+      "bbox": [
+        125.99913,
+        444.59338,
+        343.32167,
+        455.15338
+      ],
+      "line": 8,
+      "text": "accordance with the factored load combinations."
+    },
+    {
+      "bbox": [
+        126.11831,
+        463.43338,
+        235.13947,
+        474.11338
+      ],
+      "line": 9,
+      "text": "8.3.6.4 Shear strength"
+    },
+    {
+      "bbox": [
+        149.99944,
+        482.38762,
+        341.72625,
+        493.42762
+      ],
+      "line": 10,
+      "text": "(a) ’h of structural walls shall not exceed"
+    },
+    {
+      "bbox": [
+        275.75904,
+        497.42362,
+        278.61585,
+        505.46362
+      ],
+      "line": 11,
+      "text": "r"
+    },
+    {
+      "bbox": [
+        197.99907,
+        501.34762,
+        450.05037,
+        512.50762
+      ],
+      "line": 12,
+      "text": "’h =-(cid:2)MÕu(cid:2)¥(cid:30)(cid:6)(cid:2) +(cid:13)(cid:5)(cid:6)(cid:8)Ù (6.8.9)"
+    },
+    {
+      "bbox": [
+        173.99835,
+        519.59338,
+        484.65148,
+        530.15338
+      ],
+      "line": 13,
+      "text": "Where, the coefficient u(cid:2) is 0.25 for ℎ^/‡^ ≤ 1.5, is 0.17 for ℎ^/‡^ ≥"
+    },
+    {
+      "bbox": [
+        173.99651,
+        531.59338,
+        484.75611,
+        542.15338
+      ],
+      "line": 14,
+      "text": "2.0, and varies linearly between 0.25 and 0.17 for ℎ^/‡^ between 1.5"
+    },
+    {
+      "bbox": [
+        173.99603,
+        543.59338,
+        207.59891,
+        554.15338
+      ],
+      "line": 15,
+      "text": "and 2.0."
+    },
+    {
+      "bbox": [
+        149.99672,
+        560.74762,
+        486.04074,
+        571.78762
+      ],
+      "line": 16,
+      "text": "(b) In Sec 8.3.6.4(a), the value of ratio ℎ^/‡^ used for determining ’h for"
+    },
+    {
+      "bbox": [
+        173.99686,
+        571.67338,
+        486.09727,
+        582.23338
+      ],
+      "line": 17,
+      "text": "segments of a wall shall be the larger of the ratios for the entire wall"
+    },
+    {
+      "bbox": [
+        173.99735,
+        582.71338,
+        334.56109,
+        593.27338
+      ],
+      "line": 18,
+      "text": "and the segment of wall considered."
+    },
+    {
+      "bbox": [
+        149.99704,
+        600.83338,
+        486.17075,
+        611.39338
+      ],
+      "line": 19,
+      "text": "(c) Walls shall have distributed shear reinforcement providing"
+    },
+    {
+      "bbox": [
+        173.99735,
+        613.07338,
+        485.95734,
+        623.63338
+      ],
+      "line": 20,
+      "text": "resistance in two orthogonal directions in the plane of the wall. If"
+    },
+    {
+      "bbox": [
+        173.99735,
+        626.02762,
+        486.09103,
+        637.06762
+      ],
+      "line": 21,
+      "text": "ℎ^/‡^ does not exceed 2.0, reinforcement ratio (cid:13)e shall not be less"
+    },
+    {
+      "bbox": [
+        173.99835,
+        638.26762,
+        299.16127,
+        649.30762
+      ],
+      "line": 22,
+      "text": "than reinforcement ratio (cid:13) ."
+    },
+    {
+      "bbox": [
+        293.40044,
+        642.26362,
+        296.57021,
+        650.30362
+      ],
+      "line": 23,
+      "text": "›"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0634-l0012-c8ffa79b2335.png",
+    "pdf_page": 634,
+    "pixel_bbox": [
+      367,
+      1432,
+      1506,
+      1586
+    ],
+    "pixels": [
+      1139,
+      154
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "f40219006f0f42bf433ef8ea7a06635758fb90cd01b99c10ac05a13a8ca65e89",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    477.34762,
+    501.84,
+    528.50762
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:8:clause:8.3.6.4"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,1 @@
+- [Shop Drawings](../../../records/b2/b28fe1601254596094dceaa201889ccbb7d4a07a74cfe58fc040721f0e7b1cef.json) · PDF 1338

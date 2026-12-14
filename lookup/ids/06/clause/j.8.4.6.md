@@ -1,0 +1,1 @@
+- [Unless a more detailed calculation is made in accordance with Sec J.8.4.7,](../../../records/e0/e0eb34df9afe69a959f1df47a905b8ee9acbd8a71e993a2934feae4871e6daf8.json) · PDF 1253

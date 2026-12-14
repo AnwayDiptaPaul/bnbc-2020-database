@@ -1,0 +1,36 @@
+- [6.2.3.2 · Strength reduction factor (cid:141) is given in Sections 6.2.3.2.1 to 6.2.3.2.6:](../records/f9/f9c1059ef14857e6c56889f4a0c389a95eff0be430a62738347939253c0604e5.json) · PDF 430
+- [6.2.3.2.1 · Tension-controlled strength reduction factor](../records/cf/cf8e4c48eaea38bf74820297596777173b17de534534434ab33e8f3fd2a85670.json) · PDF 430
+- [6.2.3.2.2 · Compression-controlled and transition strength reduction factors](../records/d5/d5050d9b8c034584d83702c7bff14950ccd02b8d5d44f406f117718178abd785.json) · PDF 430
+- [6.2.3.2.3 · It shall be permitted for compression-controlled sections, as defined](../records/e3/e3c32920844a324a8adebb35aa02ea85e714d2d88e7be429b5046e939e98c69f.json) · PDF 430
+- [6.2.3.2.4 · Strength reduction factor for shear and torsion](../records/87/878fad101b1f49c452da9e73301897a4cb351da5f35460085ee3453b39f559bc.json) · PDF 431
+- [6.2.3.2.5 · Strength reduction factor for concrete bearing](../records/36/369353c90e067cbed68829987e78707cef79db3f3f291ca2a4b6927cc6e2aa5b.json) · PDF 431
+- [6.2.3.2.6 · Strength reduction factor for strut-and-tie models](../records/38/383e7e4af236c13df5a749f0325f55be03ab9de6fbd194c32a2ff3340ef8ce6f.json) · PDF 431
+- [6.2.3.2.7 · No strength reduction factor for development length](../records/f0/f00a00272cb66d59027fa08decb03b71c8952980e36bc4dbaf69e0cbb121a753.json) · PDF 431
+- [6.2.3.3 · For structures relying on intermediate precast structural walls in](../records/a9/a980876cd182208ce8101d605d4bc279b93370aa65f53ca04b5362ec28d05b26.json) · PDF 431
+- [6.2.3.4 · Strength reduction factor (cid:141) shall be 0.60 for flexure, compression,](../records/4e/4e75c26272ddba25b47648a451c9c99d450627bbf7c1cc5738a288258316e50a.json) · PDF 432
+- [6.2.4 · Design Strength for Reinforcement](../records/04/04e4c1cca4a1b387998350b32654a70b5eadaf13b0d4ff0d176100e2bc178478.json) · PDF 432
+- [6.2.5 · Control of Deflections](../records/0f/0f8170463ed423398274778c25fe2d1b1e97744b536490efe319384ed53ed6fc.json) · PDF 432
+- [6.2.5.1 · Reinforced concrete members subjected to flexure shall be designed to](../records/95/95510ac5e4946d17883207bf194c13c959f1eb109b4e9e4756378f95215c1019.json) · PDF 432
+- [6.2.5.2 · One-way construction (non prestressed)](../records/17/173d3517146565d2c226dcf70e7e90ca7912ed23eed10f1eb6d1e8e4f4967b77.json) · PDF 432
+- [6.2.5.2.1 · §6.2.5.2.1](../records/b7/b776e629d47d21c77bf9c2ff477f871f08b1e9eb634952b191b35aa732a7f483.json) · PDF 432
+- [6.2.5.2.2 · §6.2.5.2.2](../records/2e/2e0fffb8079e288d338cea1cded563e50551a9e4219aab88f17e3b8d05713109.json) · PDF 433
+- [6.2.5.2.3 · §6.2.5.2.3](../records/38/389d0db60fe29ff3576f2fc0988b1c7811a042b11a5e042180acc61562ada9ae.json) · PDF 433
+- [6.2.5.2.4 · Ie](../records/5c/5c59c2d927143ac19b6e55503340bbe14405e5e1b05b68c225453a0dbeb6eec4.json) · PDF 434
+- [6.2.5.2.5 · If the values are not obtained by a more comprehensive analysis,](../records/45/45f6c94164165bb35faf385a2c72edc5a43efdb7d305c2c9c0a88ab84692b4c5.json) · PDF 434
+- [6.2.5.2.6 · The value of deflection computed in accordance with Sections](../records/fb/fb5f6e1aa86da570d69d55c41a6d21789be49a292ae2c2ffe40fba1909926f05.json) · PDF 434
+- [6.2.5.3 · Two-way construction (non prestressed)](../records/a9/a999271b744890c7edc5837e8266e22ddc0f5dcb3803d4922191afc8f0bba8fc.json) · PDF 434
+- [6.2.5.3.1 · The minimum thickness of slabs or other two-way construction](../records/f1/f1f45a633d6b4015e6ff0518d54b8c9531a0d04b7ebba939349aa9f3be06e77a.json) · PDF 434
+- [6.2.5.3.2 · If slabs are without interior beams spanning between the supports](../records/8c/8c04a4633f3ce029ffca067cf75485ca8ebc6b8cf62d3ffc69c9213b0e9c4e09.json) · PDF 434
+- [6.2.5.3.3 · h](../records/15/15c419f481e9a2fececfdf3806100a8b0c184f1c84a7842141e0efc7df569eb7.json) · PDF 436
+- [6.2.5.3.4 · When computed deflections do not exceed the limits of Table 6.6.2, slab](../records/e4/e4c0f2ee5182f4a559ab466633f7cdf427d7e06cccc76ab0021fd1e9c09d229b.json) · PDF 436
+- [6.2.5.4 · Composite construction](../records/03/03c0d97290195e8e6834022a1c6b4d40e5938571dc218bf6cf515bd0224af672.json) · PDF 437
+- [6.2.5.4.1 · Shored construction](../records/97/97bb3b627c573da67079fb26ac096d8e01270afdcde9836e4949e5273a6ac361.json) · PDF 437
+- [6.2.5.4.2 · Unshored construction](../records/6e/6e13dccaf4e103ae7f2543c810d550c02bfd2dda40333591cf4cf98840e33834.json) · PDF 437
+- [6.2.5.4.3 · The computed deflection in accordance with Sec 6.2.5.4.1 or](../records/7d/7dd9a9e584219e83c7afc7d34da70bdc2b794bc8bd7d7ef6683314b3bb7f4ed4.json) · PDF 437
+- [6.3 · Axial Loads and Flexure](../records/37/378557e1deb609402cd62fd6023808c2492f50185415840afda8c00857afe729.json) · PDF 437
+- [6.3.1 · Scope](../records/bb/bb06fdad9b3b610374bcdf0e9f2e8422548b686e2e50c4102a7a968250242a39.json) · PDF 437
+- [6.3.2 · Design Assumptions](../records/5e/5e76cd1a360d62ed1fa681a4ba424437504708ee56795e5c5b2e13c856c4d089.json) · PDF 437
+- [6.3.2.1 · The assumptions given in Sections 6.3.2.2 to 6.3.2.7, and satisfaction of](../records/3c/3c4df47c1188137bd44c96d8b23e36f5eae098e51d3c3cc8c5ff8d99f8061d12.json) · PDF 437
+- [6.3.2.2 · The strains in reinforcement and concrete hall be assumed to be directly](../records/c3/c3457ef821d52cd05d5cff7ac7863531054793abc4dc57be7940ecb53076f60c.json) · PDF 437
+- [6.3.2.3 · The maximum usable strain at extreme concrete compression fiber shall be](../records/7f/7f7b10b7318b4b94f156e1cf03594601dc5ac4d07dd6e6a2bf4cac28f06c028c.json) · PDF 437
+- [6.3.2.4 · For stress in reinforcement below , it shall be taken as times steel](../records/fd/fd66cb720d3d354b43375ecc1d161e1cb8bac62dd89b2a61ef6002efe9958bee.json) · PDF 437

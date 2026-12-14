@@ -1,0 +1,1 @@
+- [For f′ not exceeding 40 MPa, the requirement of Sec I.3.3 shall be permitted to](../../../records/37/375189b1fd52cc33831b2313583d66951c90d9eb6560716dd8d6232bdb9f62e0.json) · PDF 1224

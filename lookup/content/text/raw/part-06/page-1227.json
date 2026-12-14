@@ -1,0 +1,1563 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4275\nI.5 Strength of Nodal Zones\nI.5.1 The Nominal compression strength of a nodal zone, F , shall be\nnn\nF  f A\nnn ce nz (6.I.7)\nWhere f is the effective compressive strength of the concrete in the nodal zone as given\nce\nin Sec I.5.2, and A is the smaller of (a) and (b):\nnz\n(a) The area of the face of the nodal zone on which F acts, taken perpendicular to\nu\nthe line of action of F ;\nu\n(b) The area of a section through the nodal zone, taken perpendicular to the line of\naction of the resultant force on the section.\nClarification for Section I.5.1: A hydrostatic nodal zone can be used, if the stresses in\nall the struts meeting at a node are equal. The faces of such a nodal zone are\nperpendicular to the axes of the struts, and the widths of the faces of the nodal zone are\nproportional to the forces in the struts.\nAssuming the principal stresses in the struts and ties act parallel to the axes of the struts\nand ties, the stresses on faces perpendicular to these axes are principal stresses, and Sec\nI.5.1(a) is used. If, as shown in Figure 6.I.5(b), the face of a nodal zone is not\nperpendicular to the axis of the strut, there will be both shear stresses and normal stresses\non the face of the nodal zone. Typically, these stresses are replaced by the normal\n(principal compression) stress acting on the cross-sectional area Ac of the strut, taken\nperpendicular to the axis of the strut as given in Sec I.5.1(a).\nSec I.5.1(b) requires in some cases that the stresses be checked on a section through a\nsubdivided nodal zone. The stresses are checked on the least area section which is\nperpendicular to a resultant force in the nodal zone. In Figure 6.I.6(b), the vertical face\nwhich divide the nodal zone into two parts is stressed by the resultant force acting along\nA-B. The design of the nodal zone is governed by the critical section from Sec I.5.1(a) or\nSec I.5.1(b), whichever gives the highest stress.\nI.5.2 The calculated effective compressive stress, f , on a face of a nodal zone due to\nce\nthe strut-and-tie forces shall not exceed the value given by\nf 0.85 f '\nce n c (6.I.8)\nUnless confining reinforcement is provided within the nodal zone and its effect is\nsupported by tests and analysis. The value of β for Eq. 6.I.8 is given in Sections I.5.2.1\nn\nto I.5.2.3.\nBNBC 2020 Part VI Appendix",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.91107,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.91107,
+            83.8923
+          ],
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20214275"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "DZIHCI+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4275"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.5414,
+        248.07424,
+        107.5014
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            97.5414,
+            248.07424,
+            107.5014
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "I.5StrengthofNodalZones"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "I.5 Strength of Nodal Zones"
+    },
+    {
+      "bbox": [
+        125.9999,
+        121.5417,
+        419.50127,
+        131.5017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            121.5417,
+            144.89078,
+            131.5017
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "I.5.1"
+        },
+        {
+          "bbox": [
+            162.00052,
+            121.5417,
+            419.50127,
+            131.5017
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "TheNominalcompressionstrengthofanodalzone,F,shallbe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 5,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "I.5.1 The Nominal compression strength of a nodal zone, F , shall be"
+    },
+    {
+      "bbox": [
+        377.15979,
+        125.2335,
+        383.63376,
+        131.7135
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            377.15979,
+            125.2335,
+            383.63376,
+            131.7135
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "nn"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "nn"
+    },
+    {
+      "bbox": [
+        200.15873,
+        139.9971,
+        247.26478,
+        151.56318
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            200.15873,
+            139.9971,
+            207.18407,
+            151.5171
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 11.52,
+          "text": "F"
+        },
+        {
+          "bbox": [
+            217.3199,
+            140.04318,
+            223.63236,
+            151.56318
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 11.52,
+          "text": ""
+        },
+        {
+          "bbox": [
+            228.83926,
+            139.9971,
+            247.26478,
+            151.5171
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 11.52,
+          "text": "fA"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 11.52
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 11.52
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "F  f A"
+    },
+    {
+      "bbox": [
+        206.51757,
+        146.6451,
+        486.07671,
+        156.9417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            206.51757,
+            146.6451,
+            252.56205,
+            153.3651
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.72,
+          "text": "nncenz"
+        },
+        {
+          "bbox": [
+            461.04567,
+            146.9817,
+            486.07671,
+            156.9417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.I.7)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 6,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.72
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "nn ce nz (6.I.7)"
+    },
+    {
+      "bbox": [
+        125.99647,
+        166.5417,
+        485.96976,
+        176.5017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99647,
+            166.5417,
+            485.96976,
+            176.5017
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Wherefistheeffectivecompressivestrengthoftheconcreteinthenodalzoneasgiven"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "Where f is the effective compressive strength of the concrete in the nodal zone as given"
+    },
+    {
+      "bbox": [
+        158.64033,
+        170.2335,
+        164.39212,
+        176.7135
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            158.64033,
+            170.2335,
+            164.39212,
+            176.7135
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "ce"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "ce"
+    },
+    {
+      "bbox": [
+        125.99947,
+        180.5816,
+        321.13703,
+        190.5417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99947,
+            180.5816,
+            321.13703,
+            190.5417
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "inSecI.5.2,andAisthesmallerof(a)and(b):"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 39,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "in Sec I.5.2, and A is the smaller of (a) and (b):"
+    },
+    {
+      "bbox": [
+        200.63914,
+        184.2734,
+        206.75093,
+        190.7534
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            200.63914,
+            184.2734,
+            206.75093,
+            190.7534
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "nz"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "nz"
+    },
+    {
+      "bbox": [
+        143.99797,
+        200.5016,
+        485.95199,
+        210.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99797,
+            200.5016,
+            485.95199,
+            210.4616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "(a)TheareaofthefaceofthenodalzoneonwhichFacts,takenperpendicularto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "(a) The area of the face of the nodal zone on which F acts, taken perpendicular to"
+    },
+    {
+      "bbox": [
+        367.44003,
+        204.1934,
+        370.67387,
+        210.6734
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            367.44003,
+            204.1934,
+            370.67387,
+            210.6734
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "u"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "u"
+    },
+    {
+      "bbox": [
+        161.39426,
+        214.5416,
+        253.6825,
+        224.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.39426,
+            214.5416,
+            253.6825,
+            224.5016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "thelineofactionofF;"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 19,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "the line of action of F ;"
+    },
+    {
+      "bbox": [
+        247.67905,
+        218.2334,
+        250.91289,
+        224.7134
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            247.67905,
+            218.2334,
+            250.91289,
+            224.7134
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "u"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "u"
+    },
+    {
+      "bbox": [
+        143.99542,
+        234.5816,
+        485.99283,
+        244.5416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99542,
+            234.5816,
+            485.99283,
+            244.5416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "(b)Theareaofasectionthroughthenodalzone,takenperpendiculartothelineof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "(b) The area of a section through the nodal zone, taken perpendicular to the line of"
+    },
+    {
+      "bbox": [
+        161.39732,
+        248.5016,
+        331.9128,
+        258.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            161.39732,
+            248.5016,
+            331.9128,
+            258.4616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "actionoftheresultantforceonthesection."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "action of the resultant force on the section."
+    },
+    {
+      "bbox": [
+        125.99671,
+        274.5416,
+        485.96929,
+        284.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99671,
+            274.5416,
+            253.14833,
+            284.5016
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ClarificationforSectionI.5.1"
+        },
+        {
+          "bbox": [
+            253.20056,
+            274.5416,
+            485.96929,
+            284.5016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": ":Ahydrostaticnodalzonecanbeused,ifthestressesin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 47,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 28,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "Clarification for Section I.5.1: A hydrostatic nodal zone can be used, if the stresses in"
+    },
+    {
+      "bbox": [
+        125.99671,
+        288.5816,
+        486.0132,
+        298.5416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99671,
+            288.5816,
+            486.0132,
+            298.5416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "allthestrutsmeetingatanodeareequal.Thefacesofsuchanodalzoneare"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "all the struts meeting at a node are equal. The faces of such a nodal zone are"
+    },
+    {
+      "bbox": [
+        125.99172,
+        302.5016,
+        486.1373,
+        312.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99172,
+            302.5016,
+            486.1373,
+            312.4616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "perpendiculartotheaxesofthestruts,andthewidthsofthefacesofthenodalzoneare"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "perpendicular to the axes of the struts, and the widths of the faces of the nodal zone are"
+    },
+    {
+      "bbox": [
+        125.99172,
+        316.5416,
+        278.87416,
+        326.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99172,
+            316.5416,
+            278.87416,
+            326.5016
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "proportionaltotheforcesinthestruts."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 35,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "proportional to the forces in the struts."
+    },
+    {
+      "bbox": [
+        125.99671,
+        337.4216,
+        486.09394,
+        347.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99671,
+            337.4216,
+            486.09394,
+            347.3816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Assumingtheprincipalstressesinthestrutsandtiesactparalleltotheaxesofthestruts"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "Assuming the principal stresses in the struts and ties act parallel to the axes of the struts"
+    },
+    {
+      "bbox": [
+        125.99671,
+        352.4216,
+        486.01995,
+        362.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99671,
+            352.4216,
+            486.01995,
+            362.3816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "andties,thestressesonfacesperpendiculartotheseaxesareprincipalstresses,andSec"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "and ties, the stresses on faces perpendicular to these axes are principal stresses, and Sec"
+    },
+    {
+      "bbox": [
+        125.99671,
+        367.4216,
+        485.90398,
+        377.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99671,
+            367.4216,
+            485.90398,
+            377.3816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "I.5.1(a)isused.If,asshowninFigure6.I.5(b),thefaceofanodalzoneisnot"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "I.5.1(a) is used. If, as shown in Figure 6.I.5(b), the face of a nodal zone is not"
+    },
+    {
+      "bbox": [
+        125.99172,
+        382.4216,
+        485.96017,
+        392.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99172,
+            382.4216,
+            485.96017,
+            392.3816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "perpendiculartotheaxisofthestrut,therewillbebothshearstressesandnormalstresses"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "perpendicular to the axis of the strut, there will be both shear stresses and normal stresses"
+    },
+    {
+      "bbox": [
+        125.99671,
+        397.4216,
+        485.91955,
+        407.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99671,
+            397.4216,
+            485.91955,
+            407.3816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "onthefaceofthenodalzone.Typically,thesestressesarereplacedbythenormal"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "on the face of the nodal zone. Typically, these stresses are replaced by the normal"
+    },
+    {
+      "bbox": [
+        125.99671,
+        412.4216,
+        485.97629,
+        422.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99671,
+            412.4216,
+            485.97629,
+            422.3816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "(principalcompression)stressactingonthecross-sectionalareaAcofthestrut,taken"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "(principal compression) stress acting on the cross-sectional area Ac of the strut, taken"
+    },
+    {
+      "bbox": [
+        125.99172,
+        427.4216,
+        367.67433,
+        437.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99172,
+            427.4216,
+            367.67433,
+            437.3816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "perpendiculartotheaxisofthestrutasgiveninSecI.5.1(a)."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "perpendicular to the axis of the strut as given in Sec I.5.1(a)."
+    },
+    {
+      "bbox": [
+        125.99671,
+        448.4216,
+        485.89342,
+        458.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99671,
+            448.4216,
+            485.89342,
+            458.3816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "SecI.5.1(b)requiresinsomecasesthatthestressesbecheckedonasectionthrougha"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "Sec I.5.1(b) requires in some cases that the stresses be checked on a section through a"
+    },
+    {
+      "bbox": [
+        125.99671,
+        463.4216,
+        485.9498,
+        473.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99671,
+            463.4216,
+            485.9498,
+            473.3816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "subdividednodalzone.Thestressesarecheckedontheleastareasectionwhichis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "subdivided nodal zone. The stresses are checked on the least area section which is"
+    },
+    {
+      "bbox": [
+        125.99172,
+        478.4216,
+        486.02773,
+        488.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99172,
+            478.4216,
+            486.02773,
+            488.3816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "perpendiculartoaresultantforceinthenodalzone.InFigure6.I.6(b),theverticalface"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 77,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "perpendicular to a resultant force in the nodal zone. In Figure 6.I.6(b), the vertical face"
+    },
+    {
+      "bbox": [
+        125.99671,
+        493.4216,
+        485.99067,
+        503.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99671,
+            493.4216,
+            485.99067,
+            503.3816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "whichdividethenodalzoneintotwopartsisstressedbytheresultantforceactingalong"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "which divide the nodal zone into two parts is stressed by the resultant force acting along"
+    },
+    {
+      "bbox": [
+        125.99671,
+        508.4216,
+        486.10657,
+        518.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99671,
+            508.4216,
+            486.10657,
+            518.3816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "A-B.ThedesignofthenodalzoneisgovernedbythecriticalsectionfromSecI.5.1(a)or"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "A-B. The design of the nodal zone is governed by the critical section from Sec I.5.1(a) or"
+    },
+    {
+      "bbox": [
+        125.99671,
+        523.4216,
+        316.42197,
+        533.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99671,
+            523.4216,
+            316.42197,
+            533.3816
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "SecI.5.1(b),whichevergivesthehigheststress."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 43,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "Sec I.5.1(b), whichever gives the highest stress."
+    },
+    {
+      "bbox": [
+        125.99671,
+        543.5816,
+        485.94082,
+        553.5416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99671,
+            543.5816,
+            144.88758,
+            553.5416
+          ],
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "I.5.2"
+        },
+        {
+          "bbox": [
+            161.99717,
+            543.5816,
+            485.94082,
+            553.5416
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Thecalculatedeffectivecompressivestress,f,onafaceofanodalzonedueto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 5,
+          "font": "IWUFYQ+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "I.5.2 The calculated effective compressive stress, f , on a face of a nodal zone due to"
+    },
+    {
+      "bbox": [
+        344.15941,
+        547.2734,
+        349.9112,
+        553.7534
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            344.15941,
+            547.2734,
+            349.9112,
+            553.7534
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48,
+          "text": "ce"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 6.48
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "ce"
+    },
+    {
+      "bbox": [
+        125.99271,
+        557.5015,
+        359.60002,
+        567.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99271,
+            557.5015,
+            359.60002,
+            567.4616
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "thestrut-and-tieforcesshallnotexceedthevaluegivenby"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 51,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "the strut-and-tie forces shall not exceed the value given by"
+    },
+    {
+      "bbox": [
+        201.95956,
+        576.4369,
+        267.86969,
+        588.0031
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            201.95956,
+            576.4369,
+            205.15603,
+            587.9569
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 11.52,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            215.2799,
+            576.48298,
+            221.59236,
+            588.00298
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 11.52,
+          "text": ""
+        },
+        {
+          "bbox": [
+            224.03935,
+            576.4369,
+            244.29757,
+            587.9569
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 11.52,
+          "text": "0.85"
+        },
+        {
+          "bbox": [
+            243.81855,
+            576.48257,
+            254.06439,
+            588.0031
+          ],
+          "font": "VYVCCJ+Symbol",
+          "size": 11.52053,
+          "text": ""
+        },
+        {
+          "bbox": [
+            257.76034,
+            576.4369,
+            260.95681,
+            587.9569
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 11.52,
+          "text": "f"
+        },
+        {
+          "bbox": [
+            265.80003,
+            576.4369,
+            267.86969,
+            587.9569
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 11.52,
+          "text": "'"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 11.52
+        },
+        {
+          "characters": 2,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 11.52
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 11.52
+        },
+        {
+          "characters": 1,
+          "font": "VYVCCJ+Symbol",
+          "size": 11.52053
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "f 0.85 f '"
+    },
+    {
+      "bbox": [
+        205.67748,
+        583.0849,
+        486.07644,
+        593.3815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            205.67748,
+            583.0849,
+            264.45827,
+            589.8049
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.72,
+          "text": "cenc"
+        },
+        {
+          "bbox": [
+            461.0454,
+            583.4215,
+            486.07644,
+            593.3815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.I.8)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 4,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.72
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "ce n c (6.I.8)"
+    },
+    {
+      "bbox": [
+        125.9962,
+        601.4215,
+        486.06613,
+        611.3815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9962,
+            601.4215,
+            486.06613,
+            611.3815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "Unlessconfiningreinforcementisprovidedwithinthenodalzoneanditseffectis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "Unless confining reinforcement is provided within the nodal zone and its effect is"
+    },
+    {
+      "bbox": [
+        125.9962,
+        613.4215,
+        486.06932,
+        623.3815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9962,
+            613.4215,
+            309.80571,
+            623.3815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "supportedbytestsandanalysis.Thevalueof"
+        },
+        {
+          "bbox": [
+            312.84152,
+            613.4215,
+            317.79217,
+            623.3815
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "β"
+        },
+        {
+          "bbox": [
+            324.24012,
+            613.4215,
+            486.06932,
+            623.3815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "forEq.6.I.8isgiveninSectionsI.5.2.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "supported by tests and analysis. The value of β for Eq. 6.I.8 is given in Sections I.5.2.1"
+    },
+    {
+      "bbox": [
+        317.76016,
+        617.1133,
+        320.994,
+        623.5933
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            317.76016,
+            617.1133,
+            320.994,
+            623.5933
+          ],
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "n"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "NATZJZ+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "n"
+    },
+    {
+      "bbox": [
+        125.9942,
+        625.4215,
+        164.72509,
+        635.3815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9942,
+            625.4215,
+            164.72509,
+            635.3815
+          ],
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96,
+          "text": "toI.5.2.3."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 10,
+          "font": "ILIRVB+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "to I.5.2.3."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.00301,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.00301,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIAppendix"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 43,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Appendix"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 1227,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4275  I.5 Strength of Nodal Zones I.5.1 The Nominal compression strength of a nodal zone, Fnn, shall be  nzcennAfF (6.I.7) Where fce is the effective compressive strength of the concrete in the nodal zone as given in Sec I.5.2, and Anz is the smaller of (a) and (b): (a) The area of the face of the nodal zone on which Fu acts, taken perpendicular to the line of action of Fu; (b) The area of a section through the nodal zone, taken perpendicular to the line of action of the resultant force on the section. Clarification for Section I.5.1: A hydrostatic nodal zone can be used, if the stresses in all the struts meeting at a node are equal. The faces of such a nodal zone are perpendicular to the axes of the struts, and the widths of the faces of the nodal zone are proportional to the forces in the struts. Assuming the principal stresses in the struts and ties act parallel to the axes of the struts and ties, the stresses on faces perpendicular to these axes are principal stresses, and Sec I.5.1(a) is used. If, as shown in Figure 6.I.5(b), the face of a nodal zone is not perpendicular to the axis of the strut, there will be both shear stresses and normal stresses on the face of the nodal zone. Typically, these stresses are replaced by the normal (principal compression) stress acting on the cross-sectional area Ac of the strut, taken perpendicular to the axis of the strut as given in Sec I.5.1(a). Sec I.5.1(b) requires in some cases that the stresses be checked on a section through a subdivided nodal zone. The stresses are checked on the least area section which is perpendicular to a resultant force in the nodal zone. In Figure 6.I.6(b), the vertical face which divide the nodal zone into two parts is stressed by the resultant force acting along A-B. The design of the nodal zone is governed by the critical section from Sec I.5.1(a) or Sec I.5.1(b), whichever gives the highest stress. I.5.2 The calculated effective compressive stress, fce , on a face of a nodal zone due to the strut-and-tie forces shall not exceed the value given by  '85.0cnceff (6.I.8) Unless confining reinforcement is provided within the nodal zone and its effect is supported by tests and analysis. The value of βn for Eq. 6.I.8 is given in Sections I.5.2.1 to I.5.2.3. BNBC 2020Part VIAppendix",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 4275\nI.5 Strength of Nodal Zones\nI.5.1 The Nominal compression strength of a nodal zone, F , shall be\nnn\nF  f A\nnn ce nz (6.I.7)\nWhere f is the effective compressive strength of the concrete in the nodal zone as given\nce\nin Sec I.5.2, and A is the smaller of (a) and (b):\nnz\n(a) The area of the face of the nodal zone on which F acts, taken perpendicular to\nu\nthe line of action of F ;\nu\n(b) The area of a section through the nodal zone, taken perpendicular to the line of\naction of the resultant force on the section.\nClarification for Section I.5.1: A hydrostatic nodal zone can be used, if the stresses in\nall the struts meeting at a node are equal. The faces of such a nodal zone are\nperpendicular to the axes of the struts, and the widths of the faces of the nodal zone are\nproportional to the forces in the struts.\nAssuming the principal stresses in the struts and ties act parallel to the axes of the struts\nand ties, the stresses on faces perpendicular to these axes are principal stresses, and Sec\nI.5.1(a) is used. If, as shown in Figure 6.I.5(b), the face of a nodal zone is not\nperpendicular to the axis of the strut, there will be both shear stresses and normal stresses\non the face of the nodal zone. Typically, these stresses are replaced by the normal\n(principal compression) stress acting on the cross-sectional area Ac of the strut, taken\nperpendicular to the axis of the strut as given in Sec I.5.1(a).\nSec I.5.1(b) requires in some cases that the stresses be checked on a section through a\nsubdivided nodal zone. The stresses are checked on the least area section which is\nperpendicular to a resultant force in the nodal zone. In Figure 6.I.6(b), the vertical face\nwhich divide the nodal zone into two parts is stressed by the resultant force acting along\nA-B. The design of the nodal zone is governed by the critical section from Sec I.5.1(a) or\nSec I.5.1(b), whichever gives the highest stress.\nI.5.2 The calculated effective compressive stress, f , on a face of a nodal zone due to\nce\nthe strut-and-tie forces shall not exceed the value given by\nf 0.85 f '\nce n c (6.I.8)\nUnless confining reinforcement is provided within the nodal zone and its effect is\nsupported by tests and analysis. The value of β for Eq. 6.I.8 is given in Sections I.5.2.1\nn\nto I.5.2.3.\nBNBC 2020 Part VI Appendix",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

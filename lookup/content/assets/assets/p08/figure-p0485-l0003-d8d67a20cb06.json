@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    173.03183,
+    617.5015,
+    438.77663,
+    627.4615
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 2,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 3,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p08:figure:8.O.6:at:pdf-0485-line-0003-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "8.O.6",
+  "official_reference_id": "bnbc:2020:p08:figure:8.O.6",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 8,
+  "pdf_page": 485,
+  "raw_line_sha256": "4910e0528af27cd518f09b53b50bf5d8a1436d2d7685f2c5865e0d4b657a10e7",
+  "raw_page": "raw/part-08/page-0485.json",
+  "raw_page_sha256": "1368c38000d7e1c6cd35d2659f29d0f3eaa0f8c0da4d03babc1ba69e2af95e2a",
+  "raw_text": "Figure 8.O.6 Loss of pressure through disc - type meter in kPa",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p08/figure-p0485-l0003-d8d67a20cb06.png",
+    "pdf_page": 485,
+    "pixel_bbox": [
+      465,
+      1140,
+      1371,
+      1883
+    ],
+    "pixels": [
+      906,
+      743
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "47e0ffde56256aecb741da397f2cc35294c4259843380699bc7a123921d02c1d",
+    "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p08",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "source_region_bbox": [
+    155.16,
+    380.28,
+    456.72,
+    627.4615
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p08:appendix:O:clause:O.10"
+  ],
+  "text_offset": 0
+}

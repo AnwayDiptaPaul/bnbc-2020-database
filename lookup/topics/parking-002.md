@@ -1,0 +1,29 @@
+# parking
+
+- [Accessible Parking Area](../records/11/11ab49c89f5410461925d30ace119ecb4dcbecaabf49d6d20d2d57cacf76cf26.json) · `bnbc:2020:p03:appendix:D:clause:D.24`
+- [Accessible Vehicle Parking Stalls](../records/dc/dc55343ef70faf1437782dbe4a928b076540c52e9cf5ff8ff814a1988f989e41.json) · `bnbc:2020:p03:appendix:D:clause:D.25`
+- [Car Parking Layout Guidelines](../records/bc/bc81be37ec86d6d57f67ec92f376b5918d824f0e61e2dbda8b13d18d5ec53cc0.json) · `bnbc:2020:p03:appendix:F:clause:F.7`
+- [Figure 3.F.2 Figure 3.F.2 Parking beside primary/arterial road](../records/12/12b78cb30c262a4222316b08fad4575b1f37694a06f0ec3594f98adc0f3cddba.json) · `bnbc:2020:p03:figure:3.F.2:at:pdf-0229-line-0012-char-0000`
+- [Figure 3.F.5 Figure 3.F.5 Parking stall requirements](../records/09/0912f89e03a0a870461d117e412864375ce89c0cc2a64a98c1888248d230c934.json) · `bnbc:2020:p03:figure:3.F.5:at:pdf-0237-line-0005-char-0000`
+- [Figure 3.F.6 Figure 3.F.6 Provision for on-street parking beside primary road](../records/9d/9d2b58f9f04dc5697d6fc5f1b1e680fe36075ebba9053d59d07185f7b919f2bb.json) · `bnbc:2020:p03:figure:3.F.6:at:pdf-0233-line-0011-char-0000`
+- [Figure 3.F.8 Figure 3.F.8 Parking stall size variation due to obstructions](../records/90/90a149da50dafa8fa246d7df3afb6c86cb8363dab5c5838655e728b5e37523b3.json) · `bnbc:2020:p03:figure:3.F.8:at:pdf-0237-line-0006-char-0000`
+- [Ground floor or basement of a building used for car parking and utilities within](../records/49/498dd9f0453370a1811ecd17e54d6e6aa6ba366211e0a88b31dc6411fa87e1a8.json) · `bnbc:2020:p03:chapter:2:clause:2.4.3.3`
+- [Guidelines for car lifts in a parking](../records/a2/a2994579c083016a97adb89a300bc83d263e3a596e4030eb356628fa99f0f540.json) · `bnbc:2020:p03:appendix:F:clause:F.10.2`
+- [Guidelines for Mechanized Parking](../records/c9/c9d717edba1369bc4dc0fc58ccde36bc802c54e472a23cafd911b7f8fe5f66ab.json) · `bnbc:2020:p03:appendix:F:clause:F.10.3`
+- [Guidelines For On-Street Parking](../records/df/df96aad87f17df0620ae7579e2772d0bbc52a160c54e3ef41c9f832a61d1cd99.json) · `bnbc:2020:p03:appendix:F:clause:F.5`
+- [Minimum Requirement For off-Street Parking](../records/68/6873d0ea01a605af70d0d78013e9c9486371fdb17dd2915821e3a55c850e0702.json) · `bnbc:2020:p03:appendix:F:clause:F.6`
+- [Motorcycle Parking Provisions](../records/8d/8dc10d2e264acd82f3007f800c3cd0ef683688ce7ec7d4cef465a24511d1373f.json) · `bnbc:2020:p03:appendix:F:clause:F.8`
+- [Motorcycle Parking Stall Dimensions](../records/66/667d024df0bb03b96aa42109fe4f8a60730657437d5dab788ffa7e6926b7d2b3.json) · `bnbc:2020:p03:appendix:F:clause:F.8.1`
+- [Off street parking requirement for a building or an area shall be decided by the](../records/1d/1d3064992c449a7af4e78e4a6e51b432dd58408f4a4109e6e4480112323eb3fb.json) · `bnbc:2020:p03:chapter:1:clause:1.10.1`
+- [Off Street Parking Spaces](../records/bf/bf798de9ee685edfa039d1104f6c364f3772daf37ceed25792109fae70efd462.json) · `bnbc:2020:p03:chapter:1:clause:1.10`
+- [Omission and Conversion of Existing Parking](../records/f9/f99248010c27d649a8ea26aa751cb8545d65fc5710d96f8d62ca3db7865f5d49.json) · `bnbc:2020:p03:appendix:F:clause:F.5.4`
+- [Parking along Non-Primary Roads](../records/fb/fb8e7227fe6bef9cd500da19d1b6345aa54eeedf0cbf13725f4daaa45764dd1b.json) · `bnbc:2020:p03:appendix:F:clause:F.5.2`
+- [Parking along Primary Road](../records/76/7689d6ca9dc9e45f08066ae78f679c4761427fea312138621ca4f9fd8d56ee3d.json) · `bnbc:2020:p03:appendix:F:clause:F.5.1`
+- [Parking Design Considerations](../records/91/919f8aef7f773a6788247b64c9eeeea16a580b858395e1d14c0a90c463c332de.json) · `bnbc:2020:p03:appendix:F:clause:F.5.5`
+- [Parking for Service Vehicles](../records/91/912f7097b6104115647ca93760638b755986cb38effbe172923f13672b055bc1.json) · `bnbc:2020:p03:appendix:F:clause:F.5.3`
+- [Parking Garage (K1)](../records/9c/9ce18f8459950845ae055c752adabaef2c67fa619d191b17fede92d2380d6d44.json) · `bnbc:2020:p03:chapter:2:clause:2.1.15.1`
+- [Parking Provision](../records/c0/c05ae814d1f209c1551ca3282e81719ccbd866a1686651905433b2a561402b1f.json) · `bnbc:2020:p03:appendix:D:clause:D.24.1`
+- [Parking ramp](../records/5a/5a07262b7213fcd3aa14fe13369c3f9944d6e51c9c1d227cee203c81a0d9d66c.json) · `bnbc:2020:p03:appendix:F:clause:F.7.3.3`
+- [Parking Stalls](../records/ea/ea7fb99cbb194def70e00c9466fe42084b09af567d9c47a5c0d77b1600800199.json) · `bnbc:2020:p03:appendix:F:clause:F.7.1`
+- [Provisions For Car Lift and Mechanized Parking](../records/76/761bdb5a598bc600ee9b047a56adee15238e641168e1cc1e868bd53cd2b8c929.json) · `bnbc:2020:p03:appendix:F:clause:F.10`
+- [Sloping or ramp driveway approaching basements or any parking structures](../records/7a/7af96e9d41c9534b68517d3773c55a0eb4d09072d9b1621e6752675c3b596896.json) · `bnbc:2020:p04:chapter:3:clause:3.11.9`

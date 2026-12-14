@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    126.23142,
+    583.4215,
+    486.08409,
+    593.3815
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 10,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.D.20:at:pdf-1183-line-0010-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.D.20",
+  "official_reference_id": "bnbc:2020:p06:figure:6.D.20",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1183,
+  "raw_line_sha256": "d6d9f0b8fbe00d6e12ce5fc1a5b4cd22bdcc49fa7609d06f6616d8281bb52b52",
+  "raw_page": "raw/part-06/page-1183.json",
+  "raw_page_sha256": "a95b9cf9c65bdd32007d72933de6dcfb29bec7bbb9b6ca464e5d4c44ecf9fe60",
+  "raw_text": "Figure 6.D.20 Electrical resistivity survey; (a) Wenner method of placing",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1183-l0010-01d9e6a6ac4e.png",
+    "pdf_page": 1183,
+    "pixel_bbox": [
+      378,
+      777,
+      1459,
+      1781
+    ],
+    "pixels": [
+      1081,
+      1004
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "aad4bec9a9fbb2c026ad601b07bde53c20de3bfdfe7ea10a7b79098385b34c26",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    126.23142,
+    259.08,
+    486.08409,
+    593.3815
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:D:clause:D.8.3"
+  ],
+  "text_offset": 0
+}

@@ -1,0 +1,42 @@
+# bnbc-part-03
+
+- [A clear gap of at least 300 mm shall be maintained between the top of the](../records/63/636b7bb9a2dfbc0ea58772d70b965b9e1fa6f03d29a9cf1430a941ae10be5485.json) · `bnbc:2020:p03:chapter:1:clause:1.14.8.3`
+- [A maximum of 25% of the floor area of any room may be covered by a loft,](../records/3d/3d1fa35aa2b8f43e78edfa0c7df8675acdbc064d11064758e1b63cc0b051666f.json) · `bnbc:2020:p03:chapter:1:clause:1.14.7.3`
+- [A maximum of 50 percent of the open space in a plot required by the](../records/ea/ea0d38158dcbd7de28214b6350d93dabfbd2dee998157605338d90cb8ba1b902.json) · `bnbc:2020:p03:chapter:1:clause:1.8.11.2`
+- [A minimum standard community housing is a housing that confirms to the basic](../records/fc/fc27bf7aced8a0be52ac702067392617232acdbd2d2e4db5d211fd0bacad6496.json) · `bnbc:2020:p03:appendix:B:clause:B.1.2`
+- [A minimum standard housing shall ensure quality living for all its inhabitants.](../records/52/52d347a6beb9db0d3e46c694504927c0f1c322723d397ac064dff1e2e58766e5.json) · `bnbc:2020:p03:appendix:B:clause:B.3.1`
+- [Access to Building](../records/aa/aa468b75e7fbdbcac9f4670f2f70e97a55b9fad84f06196c3f74805ffa2c8868.json) · `bnbc:2020:p03:appendix:D:clause:D.6.3`
+- [Air-Conditioning and Heating](../records/52/52ed2069df23bfb6c787fb85da1ca55be9b7c47b8247a0c1059c20871f940611.json) · `bnbc:2020:p03:chapter:1:clause:1.20`
+- [All Building (except Occupancies G, H, M and J) shall have universal](../records/57/57e67b0a2759aa6c82863f4cb01f525fe1073c50d4f018ae20952bb54fe202e8.json) · `bnbc:2020:p03:chapter:2:clause:2.4.6.1`
+- [All buildings and structures, both new and existing shall be maintained in a safe](../records/5a/5ab109a9fb9304f29be6f226227911377f861b437ea7c3ecde9c0d49dd2cfbb9.json) · `bnbc:2020:p03:chapter:1:clause:1.17.3`
+- [All buildings shall have water and sanitation facilities as per provisions of this](../records/c8/c8e9a2253809606384d6d572c5636be7de787a17751cb70924f0474242273395.json) · `bnbc:2020:p03:chapter:1:clause:1.19.2`
+- [All dimension stated in this Section do not include area or dimension required](../records/2f/2f142c957133270b7159eb0c99ea5c67656e4510fb5fef4f519e118ab719a268.json) · `bnbc:2020:p03:appendix:B:clause:B.4.4.1`
+- [All habitable and non-habitable spaces within a building shall have the](../records/b9/b9faf1104093385d49b85dabbd6b0af5e08cdeea4ff255026ed2a3cd82b65685.json) · `bnbc:2020:p03:chapter:1:clause:1.19.6`
+- [All naturally ventilated and illuminated interior spaces, staircases and other](../records/90/905c4313aa1336ff427c2f685c686dbea39ceddae0ead168d5f5978d776bc98c.json) · `bnbc:2020:p03:chapter:1:clause:1.19.5`
+- [All plots for building construction shall have access to a public road from at](../records/81/81763091f1dcfe925166c75b1864d5e35b0798154d108ddff8a9cb0e51963501.json) · `bnbc:2020:p03:chapter:2:clause:2.4.1.1`
+- [All public buildings shall have adaptable toilet as per requirement of the](../records/0c/0cf3312846638def3b944f77a24dd9c5a45e98a837fb6b0b52fdc7471bc3ef8c.json) · `bnbc:2020:p03:chapter:1:clause:1.14.4.7`
+- [All rooms and interior spaces designated for human occupancy shall be](../records/89/89a9f1800d6adea334b152663f2ab30cd2646e39b2836c06e9520e9208d1e08d.json) · `bnbc:2020:p03:chapter:1:clause:1.19.1`
+- [All spaces and rooms customarily occupied by human beings shall be provided](../records/c3/c36734c4c8f4990ae49a9073d218b31d6b6c879e78d4b7f052ffc0958c137a2e.json) · `bnbc:2020:p03:chapter:2:clause:2.14.6.1`
+- [All the openable windows above ground should be designed with safety](../records/c1/c1424e473797f954d845dd0d851b1b844a7bffa4fa44de3cdc2119bcc938ce2d.json) · `bnbc:2020:p03:chapter:4:clause:4.4.2.2`
+- [Allowable Floor Areas](../records/ad/ad2cce99e60046f9ad8600252dd127267c298453d7025fd43ae61bacfd5831e0.json) · `bnbc:2020:p03:chapter:2:clause:2.4.2`
+- [Along with this integrated approach, the following factors shall also guide the](../records/d6/d606742507fb7165efa9d6b96f0a4cc2ec3715241419a850639ba17e80351bf9.json) · `bnbc:2020:p03:appendix:A:clause:A.3.2`
+- [An enclosed staircase shall have windows not less than 1 m² in area on](../records/4c/4c493b7cabab3365ff24dcac1edc310b76188a454d5efd08afc53149650776f2.json) · `bnbc:2020:p03:chapter:1:clause:1.19.6.1`
+- [An uncovered paved pedestrian path that links buildings and the approach road](../records/d3/d3610b944303ee9e52a1387741008ce0504f2563833980bcb324525a08e84f59.json) · `bnbc:2020:p03:chapter:1:clause:1.7.2.1`
+- [Any occupancy or use type not mentioned specifically in Table 3.2.6 (A-Z list)](../records/41/41655c7bfac53de9796f69587f617030b6c98606634c9217b168dfaa7dbbe3d9.json) · `bnbc:2020:p03:chapter:2:clause:2.1.3`
+- [Any outward projected elements from the peripheral wall of a building line](../records/c9/c9ebf955d072728ee143caa92263d8ba9f1b45d82109beaf52e106b68dea7182.json) · `bnbc:2020:p03:chapter:2:clause:2.4.1.4`
+- [Any pedestrian path should be part of a pedestrian network connecting building](../records/3f/3f2ff70c6e795c0b2253a8459330e136c9e8e7996be9e4a11fabe414c7b8912c.json) · `bnbc:2020:p03:appendix:F:clause:F.4.1`
+- [Any substance including mixtures and solutions shall be assigned to one of the](../records/61/61186279207865efc6c6a77e39486648d4b83b49b12f80ca396638ab24e68c30.json) · `bnbc:2020:p03:chapter:1:clause:1.28.1`
+- [Approaches](../records/4f/4f50fa03da4d608c552d40ac578bc01b5bef3de184ae354012c4e48a444698d6.json) · `bnbc:2020:p03:appendix:D:clause:D.6`
+- [Area Limitations based on FAR](../records/ed/ed13279674b8344cde7c53599808b893c9f764ff6726fc5309412132d8620ad8.json) · `bnbc:2020:p03:chapter:1:clause:1.9.3`
+- [At least 50 percent of the minimum open space in a plot shall remain unpaved](../records/93/939aaf6a72a562ff751c721988c02c0b144866d771503f9f408da60e0ef1254f.json) · `bnbc:2020:p03:chapter:1:clause:1.8.2`
+- [Atrium](../records/85/85929b1830deca6268415774a2eb9936584f178f2a9412772aa1fe9744e0a461.json) · `bnbc:2020:p03:chapter:3:clause:3.1.19`
+- [Aviation approval](../records/58/58ec9156ee2d65530eafd9efdc6d9bfba280db4ccd02a1cb6417e7d050805b54.json) · `bnbc:2020:p03:chapter:2:clause:2.4.5.4`
+- [Balconies at levels higher than 6 m may project into the mandatory open space](../records/a3/a3c16a09f77b8e0fb31834615c105d730a67d12c8d2be1d04235281bc3a51126.json) · `bnbc:2020:p03:chapter:1:clause:1.8.11.6`
+- [Balcony and Corridor](../records/12/12203e42bdb950df861a86fe427be2fb9b803a26ccd864420c030b5c10dac862.json) · `bnbc:2020:p03:appendix:B:clause:B.4.7`
+- [Banks, ticketing offices and counter services](../records/54/544a41dbed5f39c47bf5bd64a1244be21df949819d3f1726fcda36408eb9c7d6.json) · `bnbc:2020:p03:appendix:D:clause:D.3.2.3`
+- [Basement](../records/b2/b2d2ae748e7b85520b878c248cf796177466ad350582fdf7a04f01cc64e71673.json) · `bnbc:2020:p03:chapter:1:clause:1.14.11`
+- [Basement Floor](../records/7e/7ee441dc6b5fc9520d750facbc0e672bb0b3ea7e70cc3c4e5a0f04350a1f0030.json) · `bnbc:2020:p03:chapter:3:clause:3.1.8`
+- [Basic minimum sanitary waste and excreta disposal facility shall be created on](../records/1c/1c66d244783a5baf1b90e96f45bf3548d3ecb9b96deffdb321695edf6deec468.json) · `bnbc:2020:p03:chapter:1:clause:1.5.1.3`
+- [Basic Requirements for Community Facilities and Facilities for Locality](../records/5f/5fe6f0782a64a624c1d3c45514c90d95cc1888925eb371f4f128eef5394e4a1b.json) · `bnbc:2020:p03:appendix:B:clause:B.3.3`
+- [Bath Facilities](../records/c8/c8bbc6bba4887c78eac96918f66d0bcec8ee0d6a772ebbbdcd6634b74cd9b293.json) · `bnbc:2020:p03:appendix:D:clause:D.20`
+- [Bathroom and Toilets](../records/f1/f1f5143091b57a9a1c8e863b6913cdd95ba6f97a5deff4b4f17db297d2c30cf2.json) · `bnbc:2020:p03:chapter:1:clause:1.14.4`

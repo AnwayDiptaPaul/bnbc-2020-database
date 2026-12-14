@@ -1,0 +1,42 @@
+# related-documents
+
+- [8.2.2 মহানগর সরকার (Metropolitan Government) প্রতিষ্ঠা](../records/b8/b81e4419c6dbf22c416cfd5940631777302be21a79b4cc3d02470071256c3858.json) · `dap:2022-2035:v1:pdf:0450:region:051`
+- [8.3 আইনের বিধিবিধান](../records/ac/ac39e6fa5338f92508026e573e19deae4b339439c04a1edaa4f3e6164939f991.json) · `dap:2022-2035:v1:pdf:0452`
+- [8.3 আইনের বিধিবিধান](../records/56/5664d665b71c8f4baae46483e8eb44974c74ce9dd6a98c53d74de10a16899aad.json) · `dap:2022-2035:v1:pdf:0452:region:000`
+- [bnAbnDHAbnYAc2bnmAAbnYxA bnAbnBAbnKAbnmAAbnTTHAbnmAAbnmEbnMAbnmAA bnmEbnSAbnBAbnmAA bnO bnAbnNAbnYAc2bnmAAbnNAbnYAc2 bnUbnNNAbnYxAbnNA bnBAbnYAc2bnBAbnSTHAbnmAAbnPAbnNAbnmAA bnZerobnFour](../records/d4/d482a68dae3b7e2898dafd021670d7275c099f2db9c448448a8ea6e1fc0340a9.json) · `dap:2022-2035:v1:pdf:0179`
+- [bnAbnDHAbnYAc2bnmAAbnYxA bnBAbnmAAbnSTAbnBAbnmAAbnYxAbnNA bnPAbnmIbnRAbnKAbnLPAbnNAbnmAA bnZerobnSeven](../records/d5/d50d6993ae1905e8e5ecb63915559fa1899ba39d756c7f7d5414907844181454.json) · `dap:2022-2035:v1:pdf:0387`
+- [bnAbnDHAbnYAc2bnmAAbnYxA bnEbnLAbnmAAbnKAbnmAA-bnmIbnBHAbnmIbnTTAbnKA bnKAbnMAbnReph bnPAbnmIbnRAbnKAbnLPAbnNAbnmAA bnZerobnFive](../records/19/193ac7bb02acdd4ec1da15a30304bc569c9511bb6a9edb0cad56cd3e6eae84d0.json) · `dap:2022-2035:v1:pdf:0249`
+- [bnAbnDHAbnYAc2bnmAAbnYxA bnKAbnmAAbnTTHAbnmAAbnmEbnMAbnmAA bnO bnmIbnBAbnmIbnDHAbnmIbnBAbnDHAbnmAAbnNA bnZerobnEight](../records/ed/ed780fe7bfbea3f0ef8e31039b0c647da7ec5ec73c95f67a393977beb05864f9.json) · `dap:2022-2035:v1:pdf:0443`
+- [bnAbnDHAbnYAc2bnmAAbnYxA bnPAbnmIbnRAbnKAbnLPAbnNAbnmAAbnRA bnmIbnBHAbnTA bnZerobnTwo](../records/a7/a7d3a84fc88657d51ad6e4afa00f166c712a6d509acfda2ae175a6e4359fff4c.json) · `dap:2022-2035:v1:pdf:0055`
+- [bnAbnDHAbnYAc2bnmAAbnYxA bnSAbnmUU bnCAbnNAbnmAA bnZerobnOne](../records/45/458746e80a1ca74cac92378f21ce785d64b0637b9c85e427304090e34fc1b9db.json) · `dap:2022-2035:v1:pdf:0043`
+- [bnAbnDHAbnYAc2bnmAAbnYxA bnZerobnSix](../records/fc/fc0692407466e4577cd5275d3efb14af38c5a19cab0d28165b443870bab06a21.json) · `dap:2022-2035:v1:pdf:0301`
+- [bnAbnNYCAbnLAbnmIbnBHAbnmIbnTTAbnKA bnBAbnNNAbnReph bnNAbnmAA](../records/0a/0a297253c3e3b02bc66c05d9e44fce9222e6420ed0469ad50e631980b50bb31e.json) · `dap:2022-2035:v2:pdf:0031`
+- [BNBC index PDF page 1](../records/4d/4d1b43fdeec8867a1238b5f20659b14821d3d337242cded6f620fcdbeb576c25.json) · `bnbc:2020:index:pdf:0001`
+- [BNBC index PDF page 2](../records/6a/6a0f0904f98543b5cc93d7b0981f0e5547b5a44eea81b61504d56f16e3de6260.json) · `bnbc:2020:index:pdf:0002`
+- [BNBC index PDF page 3](../records/75/752d0b1e2bc93861b99539db6b597962596d78279b3bc9b34b84a79c751113a8.json) · `bnbc:2020:index:pdf:0003`
+- [bnDDHAbnmAAbnKAbnmAA (bnmEbnKAbnNDRAbnmIIbnYxA) bnAbnNYCAbnLA](../records/eb/ebdd1124001c7c93215d3920f995a2c37cf4ef8957f5153304d3dfe493412230.json) · `dap:2022-2035:v2:pdf:0033`
+- [bnDDHAbnmAAbnKAbnmAA bnBAbnmIRephbnDHAbnNull bnSSNNAbnmU bnNAbnGAbnRA bnEbnLAbnmAAbnKAbnmAA](../records/ac/acc703cc811880c3412bc069b79dc2628849b69392b5b0c986c6158b080d0125.json) · `dap:2022-2035:v2:pdf:0163`
+- [bnDDHAbnmAAbnKAbnmAA bnmEbnKAbnNDRAbnmIIbnYxA bnNAbnGAbnRA bnEbnLAbnmAAbnKAbnmAA](../records/d0/d0b96d6a7dea5f7abcbef3dd22bc068dafdbbe929cd53b0c2ab169303be335a9.json) · `dap:2022-2035:v2:pdf:0037`
+- [bnGAbnmAAbnJAbnmIIbnPAbnmU bnRA bnAbnNYCAbnLA (bnUbnTTAbnRA)](../records/10/10dfd37f826d54d732848f84ac02b8b5f7c17d3a60a8fe033c98ee2b37da9a99.json) · `dap:2022-2035:v2:pdf:0219`
+- [bnmEbnKAbnRAbnmAAbnNAbnmIIbnGAbnNYJA (bnDAbnmIbnKSSAbnNNA-bnPAbnmIbnSHCAbnMAbnmAAbnNYCAbnLA)](../records/a8/a82e8b3becd89fe7e7f6c7d9936b54c12afd78108b65c3b4991c47bf3e122abe.json) · `dap:2022-2035:v2:pdf:0439`
+- [bnNAbnmAAbnRAbnmAAbnYxAbnNNAbnGAbnNYJA bnAbnNYCAbnLA (bnDAbnmIbnKSSAbnNNA) bnTwo.bnFour](../records/e4/e460b80ce5886652148a69e59f529c8345e4239ecd9d0f1f15d0587f0a64c62a.json) · `dap:2022-2035:v2:pdf:0353`
+- [bnPAbnmIbnRAbnmIbnSHAbnSSTTA bnTwobnZerobnTwobnTwo-bnTwobnZerobnThreebnFive](../records/8c/8c22dab23c8317357e5a9a92eeb09417fdbccca8f0d37cd36a2fe8727dfd9dfb.json) · `dap:2022-2035:v1:pdf:0459`
+- [bnSTHAbnmAAbnPAbnNAbnmAA bnUbnNNAbnYxAbnNA bnBAbnYAc2bnBAbnSTHAbnmAAbnPAbnNAbnmAA](../records/a1/a11ac03ca2e5d251fa7c035f2fd0b3b296a9981fd6e0c67bf071bd1b15d76504.json) · `dap:2022-2035:v1:pdf:0073`
+- [bnTwo.bnSix](../records/17/17917f9f41b3b6dce9e6448a7026b48697dc6fe06a035cd5ea5e0aaa7678c041.json) · `dap:2022-2035:v2:pdf:0493`
+- [bnZerobnOne](../records/33/3350ab7e28360d86579b4d0f52b45eb2511579ee6ae74bb3f945bc3048e509c2.json) · `dap:2022-2035:v2:pdf:0011`
+- [CONSULTANTS (PART-B): DEVELOPMENT DESIGN CONSULTANTS LTD. (DDC)](../records/0d/0d85ced9912d820c4ab7586d50ce36523f638144bca72f2d63f4627a893b2bcd.json) · `dap:2022-2035:v1:pdf:0462`
+- [DAP volume 1 picture, PDF 1](../records/94/94994ee4be69fe1c43d0a342068416d2b5ec90f69f036c0a4f2f2aeb7aeb159d.json) · `dap:2022-2035:v1:pages-0001-0008:pictures/0`
+- [DAP volume 1 picture, PDF 1](../records/a8/a878684016151ebadd6c55991fa424521f54ec444150679dcd150f94006891c6.json) · `dap:2022-2035:v1:pages-0001-0008:pictures/1`
+- [DAP volume 1 picture, PDF 100](../records/bc/bcb095bcb93bd15d58cde1928095e7526d0db34aeba29a9bbce61b9261ef8fc4.json) · `dap:2022-2035:v1:pages-0097-0104:pictures/1`
+- [DAP volume 1 picture, PDF 101](../records/d0/d0bf0119ed0bb36aaf6274fca0ca215da5ffa049181efc363a1b99a4c22bcf48.json) · `dap:2022-2035:v1:pages-0097-0104:pictures/2`
+- [DAP volume 1 picture, PDF 103](../records/ff/ffd242bd6f9de2551c8fc4d4979c9963c731d3d98fc9576e569906612833fe88.json) · `dap:2022-2035:v1:pages-0097-0104:pictures/3`
+- [DAP volume 1 picture, PDF 104](../records/98/98e2904b0650a350e566a0e526dbe630534ae2f93b5533c667fe4266694a4d82.json) · `dap:2022-2035:v1:pages-0097-0104:pictures/4`
+- [DAP volume 1 picture, PDF 106](../records/79/793d773f15eb92a90d7a8ff0da08c9e1510e2126889ab04b2bb97c9683752cb2.json) · `dap:2022-2035:v1:pages-0105-0112:pictures/0`
+- [DAP volume 1 picture, PDF 107](../records/5b/5ba746583198a824143662fca7836c318da5201b107a23239353ecea254238b9.json) · `dap:2022-2035:v1:pages-0105-0112:pictures/1`
+- [DAP volume 1 picture, PDF 107](../records/68/688459d590a9edcc70ef3f23a3af7934f9f6107b4e1cf6817fa08dee8e56afbb.json) · `dap:2022-2035:v1:pages-0105-0112:pictures/2`
+- [DAP volume 1 picture, PDF 108](../records/01/01bc5c71cb8cd89aafbef3bd9889114ba4c1c904f32062264d39b2ef20ec3a5d.json) · `dap:2022-2035:v1:pages-0105-0112:pictures/3`
+- [DAP volume 1 picture, PDF 109](../records/2d/2dcf6c97c94b1bf3e58784fdfc16299aab09ddce3cea4d5e277b8a17eb7f0c08.json) · `dap:2022-2035:v1:pages-0105-0112:pictures/4`
+- [DAP volume 1 picture, PDF 109](../records/7e/7ed26aed5ce05bff93a544abb29e26e4d9020c95798ec699ac8c768211e446b3.json) · `dap:2022-2035:v1:pages-0105-0112:pictures/5`
+- [DAP volume 1 picture, PDF 110](../records/dd/ddbc285b5baf50e37dd4f58e6d7ad96641d980be1f1d0a83d8fa1bdedd6aae67.json) · `dap:2022-2035:v1:pages-0105-0112:pictures/6`
+- [DAP volume 1 picture, PDF 111](../records/27/271bfa11bee9a2d7dee5a907cab8d1e3c0f86614115a0dff0a8e5a0eda492aa9.json) · `dap:2022-2035:v1:pages-0105-0112:pictures/7`
+- [DAP volume 1 picture, PDF 113](../records/75/75db56f28a1824188bc069e32a00f35bfae7cf3b4b796635c7f891dd5c5cf3bf.json) · `dap:2022-2035:v1:pages-0113-0120:pictures/0`

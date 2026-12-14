@@ -1,0 +1,1 @@
+- [Ensure Minimization of Waste Generation](../../../records/03/032b4541013fb1ec58cbb4fda2df0f571f2d8d096d8a945ed3fb46e23e46720f.json) · PDF 181

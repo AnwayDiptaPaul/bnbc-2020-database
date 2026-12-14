@@ -1,0 +1,42 @@
+# bnbc-part-02
+
+- [Damage Suit.(1) In the process of discharging the official duties as required (3) · (3) In no case shall the Building Official or any employee be liable for costs in any](../records/45/45bc0f206f3c72d4e33fc5535bd1e30da3f189f7144309c71c70ac1489193923.json) · `bnbc:2020:p02:chapter:2:clause:20:marker:3:pdf-0009-line-0038`
+- [Demolition of Buildings](../records/d0/d0a60a9f7c41e34fc3bc2601f90c5bd39908fc2559d6a5b29efa3e9f5bdec031.json) · `bnbc:2020:p02:chapter:3:clause:3.12`
+- [Disposal of Application](../records/1b/1b75c587de0c9b933ffdc597419807b632886216f0f6a7f1c1dc190efe3e9925.json) · `bnbc:2020:p02:chapter:3:clause:3.5`
+- [Disregard of Notice](../records/86/86c56733d355b6b8cce33d91ff84a8c0888bbed87b019bf1ec39f48ccae24530.json) · `bnbc:2020:p02:chapter:3:clause:3.11.4`
+- [Documents at Site](../records/38/3821777041715482685a51ed81d436620a291ffe201866b0f865229920202822.json) · `bnbc:2020:p02:chapter:3:clause:3.8.8`
+- [Each committee will have specific Terms of Reference and Work](../records/94/9439fc5873a791cddd96e92520dcd980f5f8524cd7392d4cd534d24152faa04a.json) · `bnbc:2020:p02:chapter:3:clause:3.3.2`
+- [Employment of Technical Personnel](../records/d7/d76e9cd72a979cb2d87307353b29e60d4f4c5ebcf1bd059c4eb4c7bc74f759a2.json) · `bnbc:2020:p02:chapter:3:clause:3.8.2`
+- [Establishment of Authority.The Government may, with the approval of the](../records/13/136b076d8899459cf69ad2c309bab5138b469bc3e71c7870562b25849cc7f8fb.json) · `bnbc:2020:p02:chapter:2:clause:10`
+- [Examination](../records/3c/3c4f7e4167b0c08937abfd9cb318e58480b659cbf3e3eeb19010d71c7d14bf2e.json) · `bnbc:2020:p02:chapter:3:clause:3.11.2`
+- [Fees](../records/da/da40936fc8a28787b0d50e85bd717476c842f31aeb51d096d6794f31a8ea3a0f.json) · `bnbc:2020:p02:chapter:3:clause:3.7`
+- [General](../records/93/93dd8450eefeace3b0cd416687cf32524fe6c8f76293efbcc760ea8a080147f6.json) · `bnbc:2020:p02:chapter:3:clause:3.11.1`
+- [General](../records/ed/ed99ae095747914d13b8f173c2491d2c1412c7c9a1807c11dc63bb7fdc0b87d7.json) · `bnbc:2020:p02:chapter:3:clause:3.8.1`
+- [Head office of the Authority.The head office of the Authority shall be in](../records/79/79992e8cdbafc383eb5e55dda249db6f805d3c156ff7f3a9b9625723ba9b04e1.json) · `bnbc:2020:p02:chapter:2:clause:11`
+- [Information on Progressive Work](../records/1d/1d9067138135587d6facd5fbf0c0b8ccc7bc2314b416e8a720f99dee8f55455f.json) · `bnbc:2020:p02:chapter:3:clause:3.8.5`
+- [Inspection](../records/8d/8d41a327cd808f0795950f3c0fb7bea94812a3e2c989fe05e495ecdc59081417.json) · `bnbc:2020:p02:chapter:3:clause:3.10`
+- [Limits of professional conduct.(1) Any licensed architect, engineer or](../records/f3/f3028f9880576f253fc972d5da7d9fd915b2da332d9a057a2eccdd001ae026ad.json) · `bnbc:2020:p02:chapter:2:clause:24`
+- [Limits of professional conduct.(1) Any licensed architect, engineer or (1) · 24. Limits of professional conduct.(1) Any licensed architect, engineer or](../records/37/375d6e1f4bfc3196831033a1a01700f61649596c804b53a735c1a30ced10b8f1.json) · `bnbc:2020:p02:chapter:2:clause:24:marker:1:pdf-0012-line-0031`
+- [Limits of professional conduct.(1) Any licensed architect, engineer or (2) · (2) In case of any violation of the Code the licensed professionals who shall certify](../records/2a/2a05fe198a83d599e7ca35de4d9734eb6068fff6557b901ba3d23ceee41d1a5f.json) · `bnbc:2020:p02:chapter:2:clause:24:marker:2:pdf-0013-line-0002`
+- [List of Related Appendices](../records/15/15d448504d7b23ca58d97be6818999c2fac96f097dde93dc647da25387417b84.json) · `bnbc:2020:p02:chapter:3:clause:3.16`
+- [Making Implementation Procedures](../records/ce/ce4d7621ccc8854f6c68895410e2c1175a5f2d6cd0f42ef59312672e637f04a7.json) · `bnbc:2020:p02:chapter:3:clause:3.15`
+- [Merging the Jurisdictions under small local bodies.Small local bodies like](../records/cb/cb598bba9969f2b8b4aff6c0a53ba51fe702ebc70ea333cdd47bf3543ddced9f.json) · `bnbc:2020:p02:chapter:2:clause:18`
+- [Notice of Completion](../records/31/31c35321ad2a628b08ee7ba8f32b6eac64efa5f05ffdda8defec3c714ac103f5.json) · `bnbc:2020:p02:chapter:3:clause:3.8.7`
+- [Notification](../records/8a/8a6bcccba00a20b2eb6aa1e577ab83f2436a44138f9c54dbfb6fc69e5ade09e0.json) · `bnbc:2020:p02:chapter:3:clause:3.11.3`
+- [Obligation of offender.A person shall not be relieved from the duty of](../records/6a/6a5e87deb0dcd515aecd16690f31bd50fa08345a092e00bb8a9742ac9c98b856.json) · `bnbc:2020:p02:chapter:2:clause:27`
+- [Office of the Building Officials, etc.(1) The Authority shall designate](../records/c4/c4d9163f1dddb37ba091cfdadbdd005b830e0fa414e2d679c1b95579df19d26e.json) · `bnbc:2020:p02:chapter:2:clause:14`
+- [Office of the Building Officials, etc.(1) The Authority shall designate (1) · 14. Office of the Building Officials, etc.(1) The Authority shall designate](../records/bc/bcf20bfb48e33988d1d469519d27965072764c5b1742b2f7985491c3cd195b78.json) · `bnbc:2020:p02:chapter:2:clause:14:marker:1:pdf-0007-line-0033`
+- [Office of the Building Officials, etc.(1) The Authority shall designate (2) · (2) The Office of the Building Official shall be established at various local or](../records/81/813314cc44a82c8de87839a9496fd73f9f38378b6fec40b0538e20f762fe963d.json) · `bnbc:2020:p02:chapter:2:clause:14:marker:2:pdf-0007-line-0035`
+- [Office of the Building Officials, etc.(1) The Authority shall designate (3) · (3) The Authority may, in order to proper functioning of it, subject to the](../records/3c/3ca8ff515d66bc2378f406c5a5f7fe32282874c7a8b17a45147d1207371163a1.json) · `bnbc:2020:p02:chapter:2:clause:14:marker:3:pdf-0008-line-0002`
+- [Office of the Building Officials, etc.(1) The Authority shall designate (4) · (4) The administrative and operational chief of the Code enforcing office shall be](../records/7d/7db0d3e1162942b8312a68c10ad884417cf7f415d2d37bbc7f7eed669f8e8d96.json) · `bnbc:2020:p02:chapter:2:clause:14:marker:4:pdf-0008-line-0006`
+- [Office of the Building Officials, etc.(1) The Authority shall designate (5) · (5) The Building Official may designated an employee or employees who shall carry](../records/a5/a586a3f808c226da9e8ebc6ae2b0f61b8b08c40bb3c6c5e47fea2edc04a96e58.json) · `bnbc:2020:p02:chapter:2:clause:14:marker:5:pdf-0008-line-0008`
+- [Only technical professionals qualified under Sec 3.9.1 shall design, execute and](../records/a9/a9faee28faa8a824e95a56ff7ddea4c8f9c753c38ae5413122a72d26956f4f36.json) · `bnbc:2020:p02:chapter:3:clause:3.9.2`
+- [Operation and Maintenance of Utility Services](../records/4a/4a1f5df3849c86a77adc56843094a6e0d714168717c17cef7bb030a4ca8853e1.json) · `bnbc:2020:p02:chapter:3:clause:3.4.4`
+- [Operation and Maintenance of Utility Services (a) · (a) Railways](../records/ae/ae9cb98a453803a7f421b577c699b76d15bc17c65c8ec8a0387f19d32070b03c.json) · `bnbc:2020:p02:chapter:3:clause:3.4.4:marker:a:pdf-0016-line-0014`
+- [Operation and Maintenance of Utility Services (b) · (b) National Highways](../records/30/30a1dc25dc71f46a9f6047f54b6e3dc4fa941b78bc2d6720d7ca05d30483252c.json) · `bnbc:2020:p02:chapter:3:clause:3.4.4:marker:b:pdf-0016-line-0015`
+- [Operation and Maintenance of Utility Services (c) · (c) National Waterways](../records/9a/9a66f544465ebe1a31d7f805a98c418e0180dae6b95ff9cfd7c4bb21c1a69938.json) · `bnbc:2020:p02:chapter:3:clause:3.4.4:marker:c:pdf-0016-line-0016`
+- [Operation and Maintenance of Utility Services (d) · (d) National Gas grid](../records/4e/4eb9c151cae19a3b4d23c9df092c10aa09d0898eb85b140f8a719593a975c894.json) · `bnbc:2020:p02:chapter:3:clause:3.4.4:marker:d:pdf-0016-line-0017`
+- [Operation and Maintenance of Utility Services (e) · (e) National Power grid](../records/23/23904abd7304a73f082e881a9a3d4ca2b745a87578f3ec17075baf84bd0ea7cf.json) · `bnbc:2020:p02:chapter:3:clause:3.4.4:marker:e:pdf-0016-line-0018`
+- [Operation and Maintenance of Utility Services (f) · (f) Major Ports](../records/43/433a7f70aad4b4247aa759ee9da3a20d8fa10d73e7fa6c614c913135db6f7b88.json) · `bnbc:2020:p02:chapter:3:clause:3.4.4:marker:f:pdf-0016-line-0019`
+- [Operation and Maintenance of Utility Services (g) · (g) Airways and Aerodromes](../records/a0/a0e7f794789b5bff0b2cebaf99da7a95e5059f4e84b39c7dd11489d220e90321.json) · `bnbc:2020:p02:chapter:3:clause:3.4.4:marker:g:pdf-0016-line-0020`
+- [Operation and Maintenance of Utility Services (h) · (h) Telecommunications](../records/34/349798493b500a73a64f3396bb2a72e75635ccc7c87c47f4f878def8cb3133b9.json) · `bnbc:2020:p02:chapter:3:clause:3.4.4:marker:h:pdf-0016-line-0021`

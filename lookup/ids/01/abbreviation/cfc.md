@@ -1,0 +1,1 @@
+- [CFC · Chlorofluorocarbon](../../../records/29/296a180baa5d0cfde050897013a073ec12703229d4c5844ceda3bf10bdae39c3.json) · PDF 13

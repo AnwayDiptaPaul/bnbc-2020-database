@@ -1,0 +1,31 @@
+- [6.K.12 · Tension splitting factor at sufficient edge distance](../records/2f/2fe811b5050856c12be1da0ae45fe80bcfb79befeb154deaf6870971ffb05220.json) · PDF 1279
+- [6.K.13 · Tension splitting factor at reduced edge distance](../records/fb/fbeee6adf185286a51232811dfe528e154f83415e22664f5e924367008f5fc27.json) · PDF 1279
+- [6.K.14 · Nominal anchor pullout strength in tension](../records/30/3007062553d9bdc33c0d879dcdb5e1ddcc5bfb02e55ec1b3095acff6c834f258.json) · PDF 1281
+- [6.K.15 · Pullout strength for cast-in headed studs and bolts](../records/15/153f31e2d458fd7f2852ecc2c300c8db4fa47dbc06737f18c548ae1e5b555ae8.json) · PDF 1281
+- [6.K.16 · Pullout strength for cast-in hooked bolts](../records/7d/7d5c303fee0c21616377ec568c0ec399b7c632bd5442becfe4ed7848dbecdc06.json) · PDF 1281
+- [6.K.17 · Single headed anchor side-face blowout strength](../records/0b/0bd90291871c76cb73905077e6c4f3c4d495b043086a453ee7bfaa64dcb81070.json) · PDF 1282
+- [6.K.18 · Headed anchor group side-face blowout strength](../records/41/417ef492eb6192e5c5ceb94326e4dcb999d8f396c63af80da841e94511f89ae8.json) · PDF 1282
+- [6.K.19 · Steel shear strength for cast-in headed studs](../records/18/1875b8ca8dcb49c385c657c78da6d70a9297e2b504d3d2edc9372ae1ed5d5d10.json) · PDF 1283
+- [6.K.20 · Steel shear strength for headed or hooked bolts and qualifying post-installed an](../records/d3/d357f642064afc695b18b6bca8fd08c562ab8a455427c387faec5b453ed95004.json) · PDF 1283
+- [6.K.21 · Concrete shear breakout strength for one anchor](../records/4b/4b1188ccbeae47bbad8e5ba9fc777df8df67776093242766f4b64c11605a1b6e.json) · PDF 1284
+- [6.K.22 · Concrete shear breakout strength for an anchor group](../records/17/17e1227380a32a9154f1ca258716bc6f7ce4b8c635a2bbe1751ee4dc182ae77b.json) · PDF 1284
+- [6.K.23 · Reference concrete shear breakout area for one anchor](../records/70/704d71ec797e6d578ac24b078a34e34de8a45a137691d84d328efedda34449e2.json) · PDF 1284
+- [6.K.24 · Basic concrete shear breakout strength near an edge](../records/4e/4ec520f137689edaafabbb809c2bb1894c990eca5ddb747ad9cad44ae1091df1.json) · PDF 1286
+- [6.K.25 · Basic shear breakout strength for qualifying cast-in anchors](../records/91/91deff6a1b89660afab174beba2179788baf146d7c1ee7067fac715a567ae711.json) · PDF 1288
+- [6.K.26 · Shear breakout eccentricity factor](../records/3f/3fe509af8bd494f494868bae25ba2af4e68c94e9c3aa25eccd1b2e416922bd9d.json) · PDF 1289
+- [6.K.27 · Shear breakout edge factor at sufficient side clearance](../records/da/da2a9d70da8194a41c669e0284734b151016b91604520cc7064b8ab9558b1c33.json) · PDF 1290
+- [6.K.28 · Shear breakout edge factor near a side edge](../records/12/125a4cb37e759a12694de162e7f8e498a8846cc3f6bbde33612f1efc8340aee0.json) · PDF 1290
+- [6.K.29 · Shear breakout correction for a thin concrete member](../records/fb/fbbf0d58bfa15cd61c17a03d630a34129d43c6d8d9cfc3010b3cb94790535c57.json) · PDF 1291
+- [6.K.30 · Concrete shear pryout strength for one anchor](../records/ee/eec27eecb415b2b1890575a2f67e54ee3a149413c91faf1c0bb8be731d3e3ffa.json) · PDF 1293
+- [6.K.31 · Concrete shear pryout strength for an anchor group](../records/b0/b047e5e0f69659da307f242269797abf8acb3e319cc9954a967f6c473edf1084.json) · PDF 1293
+- [6.K.32 · Anchor interaction under combined tension and shear](../records/be/be253329f1a421fc35eca4ff5001b66ce0086612e50879fac167bd03731843e8.json) · PDF 1294
+- [6.M.1 · Sawtooth stair support moment](../records/9b/9bae1d3f0c9cb0f131aa4b27772bffccdc46d90876619bc426089f9e18f0fd53.json) · PDF 1308
+- [6.M.2 · Helicoidal stair lateral in-plane moment](../records/11/11a47023e23ac81f66b2b52186f7d0d469008281e642bdd75d726ef0895f9fcc.json) · PDF 1310
+- [6.M.3 · Helicoidal stair torsional moment](../records/69/69b59dddda89e3c788be91c7f2e4c3a7b2ca9e34a1a3d9319339b7eec73f6af2.json) · PDF 1310
+- [6.M.4 · Helicoidal stair vertical bending moment](../records/a7/a71ce63ba05241f50990d3134d0239253924b90383151dbb898c127752604642.json) · PDF 1310
+- [6.M.5 · Helicoidal stair thrust](../records/27/2763635d073750efce190a41020cb14c8ebc83826dbfd3f551e5dc18e2e75bb7.json) · PDF 1310
+- [6.M.6 · Helicoidal stair lateral shear across the stair](../records/2d/2d7cfaa5e38ce9109e3ec12a7451b3f47e93a803085a858cf099baa5a3d73063.json) · PDF 1310
+- [6.M.7 · Helicoidal stair radial horizontal shear](../records/eb/ebad43f4d2a12859b8d53bd0194a5761b353ea8543acf3c7cc65b9f2699aa20e.json) · PDF 1310
+- [6.M.8 · Helicoidal stair tangential midspan redundant moment](../records/1b/1b48adbb52b8aa1620821576c4f916263b88578f7be14cce795761e501eb3253.json) · PDF 1310
+- [6.M.9 · Helicoidal stair horizontal midspan redundant force](../records/b9/b9311ca731aad00314fccdc725d2845bcb8b79daf0f686b5e0ec1f437f4c67c1.json) · PDF 1310
+- [6.M.10 · Helicoidal stair vertical moment at supports](../records/74/74591c7cf1d0111bbba43a3344102697cc022e55c50f6da8381388a378e8e78a.json) · PDF 1310

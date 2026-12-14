@@ -1,0 +1,1 @@
+- [Green 24 · Solar power plant, 50 kW to 1 MW](../../../records/6e/6e3bb65720e5754ccf06d90828cf0a46d51f4673d17363d8e1318a41d32b7fdf.json) · PDF 475

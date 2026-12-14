@@ -1,0 +1,42 @@
+# bnbc-part-04
+
+- [In accordance with the occupancy hazard, specification of the manufacturer and](../records/e4/e4778012bcc24c3501dd15d46236247d14a60f2e0720865d441448fd714081d9.json) · `bnbc:2020:p04:chapter:4:clause:4.4.2`
+- [In any assembly occupancy spectators are allowed to wait in the lobby or similar](../records/ef/ef69ea1ea27acda8c103d4ebe28f517065b246bf45df510866273307b9810575.json) · `bnbc:2020:p04:chapter:3:clause:3.8.7`
+- [In industrial buildings exterior wall windows alone shall not be accepted as](../records/e4/e4d822e1e0ef798fea5326814b8174148f11939aca0a322c463723be8c70f9dc.json) · `bnbc:2020:p04:appendix:B:clause:B.2.13`
+- [Inspection](../records/37/37a2922a557395452f62e735e62090532fe667e6e582f19b342cead9bd3b8ae5.json) · `bnbc:2020:p04:chapter:4:clause:4.2.12.1`
+- [Inspection, Testing and Maintenance](../records/2c/2c0ddf206fecdadf381988fc9c17aa1e6bd8765fec5f1aba9948fb9bfc649062.json) · `bnbc:2020:p04:chapter:4:clause:4.2.12`
+- [Instruction to Inmates of The Building](../records/95/95e094be10b17062e8a8d1152ddca58a3d6ec5f1bfc68c4c7c2bb3c77aaa5fe4.json) · `bnbc:2020:p04:appendix:A:clause:A.9`
+- [Introduction](../records/bf/bf99ec172b047b942712bced24d304144ca760038893c7a0d1c01abc8ed71818.json) · `bnbc:2020:p04:appendix:A:clause:A.1`
+- [Ionization chamber smoke detectors](../records/d1/d1b3da26a10f91c6df2e550cb8e836c51b24e37b45b8482720aab02272b09049.json) · `bnbc:2020:p04:appendix:C:clause:C.2.4.2`
+- [It is possible to isolate hazardous operations and equipment outside of buildings](../records/dd/dd123ecc20fa60d7f8bb5e22dc382302fd2f45a6f7eda1e24a2c00b43028741a.json) · `bnbc:2020:p04:appendix:B:clause:B.3.9`
+- [Length of the sloping portion of ramps shall be at least 915 mm but not more](../records/f1/f108b583a8d6d8c5369867588097b34a78afd4546f1387e30cd554e35061c401.json) · `bnbc:2020:p04:chapter:3:clause:3.11.6`
+- [Level platforms or landings shall be at least as wide as the ramps and shall be](../records/c6/c6c9472c39855b0d219ef6c9a23f0b9d4c9f569e148bd8606ffd2f6c15bb8d99.json) · `bnbc:2020:p04:chapter:3:clause:3.11.7`
+- [Localized Fixed](../records/40/4054e7139688055e661512e0312845d98df003a6808934ffb78eb7e9c77c2b7a.json) · `bnbc:2020:p04:chapter:4:clause:4.3.2`
+- [Maintenance](../records/d3/d3a2a6030a6985bbffc82c26d30a2847a9a7846f7ada1a862c87f50a44e61a5b.json) · `bnbc:2020:p04:chapter:4:clause:4.2.12.3`
+- [Maintenance, servicing and recharging shall be performed by trained persons](../records/f9/f910e2c9372c9ad69a1ce313119f24173f36cfaf54c0e69b35cd9ab3410afca0.json) · `bnbc:2020:p04:chapter:4:clause:4.4.7`
+- [Materials used in hinges, hatches and other related parts in vents shall be](../records/80/80a19ee5612ea5bbbf368a164a8ea8e8d5390784fa640b84ba8f7a6cfe31c3a1.json) · `bnbc:2020:p04:appendix:B:clause:B.2.18`
+- [Means of Escape: A way out of a building or structure that does not conform to](../records/10/10f683d79f12a3e1694fea64fca1e6fb4738cfcf6db40026456eed6a51738b40.json) · `bnbc:2020:p04:chapter:3:clause:3.2.4`
+- [Mezzanine Floors](../records/e0/e05541a5edba50ea5d98ade865cf9c14d43ab5fd3a293071f3757f95a9b0ca58.json) · `bnbc:2020:p04:chapter:3:clause:3.5.4`
+- [Minimum vent opening shall not be less than 1250 mm in any direction.](../records/c2/c20f0113d6695f6f6a55520a51b50995ef45662421b611b4a94cd81b92b6ec3f.json) · `bnbc:2020:p04:appendix:B:clause:B.2.21`
+- [Mixed or Separated or Detached Occupancy](../records/e9/e98c088f4b002dd8adc07be8a1b17718d8ea26197d19b9dec161957f53c04b1f.json) · `bnbc:2020:p04:chapter:2:clause:2.4`
+- [Monumental stairs, Circular stairs, Curved stairs, Spirals and winders, stepped](../records/c1/c1c51ef9fc42d178ec7dd24403a3c0bf4563366a3e1140fe3e3eeb938f6eaa34.json) · `bnbc:2020:p04:chapter:3:clause:3.10.7`
+- [Notification zones shall be consistent with emergency response or evacuation](../records/39/39253370b7e003284352c54a150fab1ee1a589bd0f46ffe40722b0a7a3574069.json) · `bnbc:2020:p04:chapter:4:clause:4.6.2.4`
+- [numbered asset context · bnbc:2020:p04:table:4.3.7](../records/e1/e14e9148bfb472f7bbc897f2df940bcb31b09ddca0de794ad8f5bae67b5a97a9.json) · `grids:bnbc:2020:p04:table:4.3.7`
+- [Objective of the plan is to provide continued education to the inmates and the](../records/5c/5c73c70b153f9c1ae6cdd7e1d68fdf4d9a3ec7a0bfde40fa43c058554e080e32.json) · `bnbc:2020:p04:appendix:A:clause:A.6.5`
+- [Occupancy A1 and A2: Single Family Dwelling and Two Families Dwelling](../records/52/522976bb4ab45d82dced5d713d83f78ef051133bace6a983d28d56fa5a8a1eb8.json) · `bnbc:2020:p04:chapter:5:clause:5.3.1`
+- [Occupancy A3: Flats and Apartments](../records/3f/3f141871dcc547a4c50a53d11582bbe42b7505bf1dba74d1b0076d83086c20ba.json) · `bnbc:2020:p04:chapter:5:clause:5.3.2`
+- [Occupancy A4: Mess, Boarding House and Hostels](../records/2d/2d202e622338f04e223eadcda71968c76c49b74c4169ec0b526fd5fe45966e43.json) · `bnbc:2020:p04:chapter:5:clause:5.3.3`
+- [Occupancy A5: Hotels and Lodging Houses](../records/5b/5b384892277a990b7e76cbaa9a5af3394f2f2581b92e676b3773409fac1c1227.json) · `bnbc:2020:p04:chapter:5:clause:5.3.4`
+- [Occupancy A: Residential](../records/8f/8fd07bbd79d1273709c3e3cab010396d026601351ca827930db968102f22b899.json) · `bnbc:2020:p04:chapter:2:clause:2.12.1`
+- [Occupancy A: Residential](../records/03/03f4b5f57177be817e56f9ee68668f52487c4d7957e57ceef61331135f9e1f2d.json) · `bnbc:2020:p04:chapter:5:clause:5.3`
+- [Occupancy B: Educational](../records/b6/b667330d9b0e532630bcaf284877652867ca09af49d6952f4ce457cc65aeca8f.json) · `bnbc:2020:p04:chapter:2:clause:2.12.2`
+- [Occupancy B: Educational](../records/ae/aec793bb3f565ab814741b4c38ab03611a7aa51043073c6e2e8bfcd4ed4e89c2.json) · `bnbc:2020:p04:chapter:5:clause:5.4`
+- [Occupancy C1: Institution for Care of Children:](../records/39/395de8c17e32e620b95ce3634e240f800ef7e5ba4f099cb868bf2a03ed77d182.json) · `bnbc:2020:p04:chapter:5:clause:5.5.1`
+- [Occupancy C2: Custodial Institution for the Physically Capable adults:](../records/68/68f292e1b7342dc3938b179bc0f99070543d6fb703cc9d5478b2d68358c91a5f.json) · `bnbc:2020:p04:chapter:5:clause:5.5.2`
+- [Occupancy C3, C4, C5: Custodial Institution for the Physically Incapable,](../records/cc/ccd8b532b0b42e6270892d977b44d1c294b9c28dcedb7cf05e78852eb1ecc50f.json) · `bnbc:2020:p04:chapter:5:clause:5.5.3`
+- [Occupancy C: Institution For Care](../records/5d/5d9ed90bbd2dc1453d5199f2ab87c95ecbe5b788699758417303786e26d9bed1.json) · `bnbc:2020:p04:chapter:5:clause:5.5`
+- [Occupancy C: Institutional](../records/85/859d1fdacdf0e3ce9fa229cc50f291177c697080b206a21946cc9758e2e79755.json) · `bnbc:2020:p04:chapter:2:clause:2.12.3`
+- [Occupancy Classification](../records/32/324fdc24a5dabf388fd3f15cf1d713807fca6e6ad8273e6e279074447fee4211.json) · `bnbc:2020:p04:chapter:2:clause:2.1`
+- [Occupancy D1: Normal and Emergency Medical Facilities:](../records/bb/bb0aecad539de16b19c3de94d947f70e1058bcf83c9fba93db918c7604d7fec0.json) · `bnbc:2020:p04:chapter:5:clause:5.6.1`
+- [Occupancy D: Health Care](../records/e6/e60db6178400af238f7b358df7db632d39af3b0435e78917d7e36a58a0449e09.json) · `bnbc:2020:p04:chapter:2:clause:2.12.4`
+- [Occupancy D: Health Care Facilities](../records/3f/3f68632f8589f7fae8db3d3db2f427e8b7eef464272b9cb593309dd80a194662.json) · `bnbc:2020:p04:chapter:5:clause:5.6`

@@ -1,0 +1,1 @@
+- [Red 38 · Nonmetals not otherwise specified](../../../records/8b/8bc4092d2a6d137cceb65f4ee191d42300d68ad403d419e7061a60e35ede2a22.json) · PDF 479

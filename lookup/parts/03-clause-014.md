@@ -1,0 +1,36 @@
+- [3.1.8 · Basement Floor](../records/7e/7ee441dc6b5fc9520d750facbc0e672bb0b3ea7e70cc3c4e5a0f04350a1f0030.json) · PDF 141
+- [3.1.9 · Restricting Horizontal and Vertical Spread of Fire](../records/86/86a45e5f811f20a042e2c7bc28d0bf85489f10f351d4069b7c58730752abbdcc.json) · PDF 141
+- [3.1.9.1 · Interior or barrier or enclosure wall](../records/61/61d5f32b1a0d3e79b09b3e639e00d7e9d770343e3a05ac7d47d845975b044315.json) · PDF 141
+- [3.1.9.2 · Exterior walls](../records/dd/dde3ee8f1254978ba530d7315640db13fe6bb9b8f887a9fcbbbead2fc544b968.json) · PDF 141
+- [3.1.10 · Exceptions to Fire Resistance Requirements](../records/6f/6f2db700ab60af2c4fba4010a08b266179b7c61d337136d292670ed6a5621607.json) · PDF 141
+- [3.1.10.1 · Fixed partitions](../records/75/755d39a8e85e7a39afc7b986d48c15b5277965878f35fddb3bb6325a66e39cd2.json) · PDF 141
+- [3.1.11 · Shaft Enclosures](../records/78/78ed7bba39f1ef1aff0aa79b8e968c75387d9ff41e82c042da081118dc58592a.json) · PDF 143
+- [3.1.11.1 · General](../records/88/88a8b9b35ac94a2f9d98ed258f7cff6bf664239e978ba5746f99d7f3acc8a27e.json) · PDF 143
+- [3.1.11.2 · Extent of enclosures](../records/4e/4e7e703277dfcef63d012b38720d5ee2926c483d7880bd528714778ad3e2ce58.json) · PDF 143
+- [3.1.11.3 · Special provision](../records/3e/3e236ce74b4d20978726c10e78be2514ed46c6b4c9a290f6d66c5235bff6ac18.json) · PDF 143
+- [3.1.11.4 · Protection of openings](../records/65/65c0e0fa7d2cf5ab52f639e5a83e17e53a2935b8cf801d9e77dc6af659f590a8.json) · PDF 143
+- [3.1.11.5 · Rubbish and linen chute termination rooms:](../records/22/220e4880ff54a617a303c27598ca9077b8f2354bdde56cfb7bb6635eb8bac17d.json) · PDF 144
+- [3.1.12 · Expansion and Contraction Joints](../records/10/10647ff8af97af6ee3fea3e814530fbe39191bf5b2b433b569bd2a0909f5236c.json) · PDF 144
+- [3.1.13 · Weather Protection](../records/46/46b147df4e254712dc9ae1c8cc59b7304ea51985d36de233c82edcc24c0c8a30.json) · PDF 144
+- [3.1.13.1 · Weather resistive barrier](../records/e8/e85639c3929da4b50fa2eb75f7d6114e6508f83cf90052f080d40243cea32f73.json) · PDF 144
+- [3.1.13.2 · Flashing and counter flashing](../records/3b/3ba929a0aa19d94a5c2b838891460f85953fa415463a4ac04ebd69e2bfba7f93.json) · PDF 144
+- [3.1.13.3 · Waterproofing weather-exposed areas](../records/cc/ccadd4ea54a330c4e99cb549ac8f248e2d557123c78a8e96c0c920161fe456bb.json) · PDF 144
+- [3.1.13.4 · Damp-proofing foundation walls](../records/81/81e2e28db2b0c773c623c96be82fe288c1becd6bccf8ff76237b39ba47ef8254.json) · PDF 144
+- [3.1.14 · Members Carrying Walls](../records/ab/ab21d21a396b70dd3b5276e1cf4de09011b121b2cd0922cd5aa071bafde7288b.json) · PDF 145
+- [3.1.15 · Parapets](../records/82/826e4014e526f2cf446bcc4267d7d627509433f1216172b9e9a6f35d4b087faf.json) · PDF 145
+- [3.1.16 · Projections](../records/3c/3ccea66ef5cf6268ce816fa0a72fc86dca386e27a4658f224eff2007b2708fd4.json) · PDF 145
+- [3.1.17 · Guards and Stoppers](../records/cd/cd1033472d2b2629d8fce860837a28dc052b3c611e5477f056cba08bf62db8ae.json) · PDF 145
+- [3.1.17.1 · Guards](../records/a2/a297af7f17299ad1324c0603ead6d9c249cd8c5ed7d5a0e4042c3ec4420e9a90.json) · PDF 145
+- [3.1.17.2 · Stoppers](../records/7f/7fabb68a26fd2e68c5bf39de101d84fdb87803c61ba10e3a19d693dbfa287717.json) · PDF 145
+- [3.1.18 · Insulation](../records/17/1703a0725bf4ebb366b975dd95ad347de790eaed462fd539e84744ca8772a493.json) · PDF 145
+- [3.1.19 · Atrium](../records/85/85929b1830deca6268415774a2eb9936584f178f2a9412772aa1fe9744e0a461.json) · PDF 145
+- [3.1.19.1 · General](../records/db/db8e96203b2f0ca05c1ee3be39d37f92a4b81c6e3e7781e8ff397260c82afbde.json) · PDF 145
+- [3.1.19.2 · Smoke control system](../records/22/2231b51e3fcce1c50ff883790c3dab143a4a983bf187354d20cd4eb187b2142f.json) · PDF 146
+- [3.1.20 · Mezzanine Floors](../records/ae/ae93190971fae4624bb2b8214f1b38a50806797078188c9a388951467744a11e.json) · PDF 147
+- [4.1 · Scope](../records/6c/6cf5d82b21d1bc47afd2b8fd49422b319636559742856014b4f946fd37197b5e.json) · PDF 148
+- [4.1.1 · Rationale for Sustainable/Green Buildings](../records/c5/c5f958344fd86e64e6cdf9de32c176705bd1601868450e5a9df49e06e3776654.json) · PDF 148
+- [4.2 · Definitions](../records/f7/f72ed9ab49e68d19e15f4963ceedf8637a1a55361c56586f934f2a8b5600867b.json) · PDF 149
+- [4.3 · Site Sustainability](../records/82/824775b84a3e7bcea835c71a5753edc93664c7747e9cffd428721ef2653f5fde.json) · PDF 150
+- [4.3.1 · Mandatory Unpaved Area](../records/3d/3d64cf3bf2efa9e2a1a18b6c0101fd480a584eb89d13355cca9797b6f8374bd8.json) · PDF 150
+- [4.3.2 · Site Drainage and Run-Off Coefficient](../records/72/72c4376aa0c4580cbe62a094cb306137694aa77f7a7ccdc82da9e96fa556476b.json) · PDF 150
+- [4.3.3 · Vegetation Plan](../records/28/28eecb99a47081544c7d499a73d9d7ddcffe5c7b77b65ae0d9afa082826048a9.json) · PDF 150

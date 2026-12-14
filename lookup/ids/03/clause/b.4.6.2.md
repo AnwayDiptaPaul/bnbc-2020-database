@@ -1,0 +1,1 @@
+- [Independent bathroom without water closet shall have a minimum width of](../../../records/68/68d15a4f9324808e8028d50adb62f86faa668f54a76ab034728b9d6e5ecef91c.json) · PDF 179

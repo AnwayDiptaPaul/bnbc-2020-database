@@ -1,0 +1,42 @@
+# loads
+
+- [Roofs › Ordinary flat roof](../records/f7/f79e47306d94fbd2947e24191892718fb61581170b78f79f3fd3c89802900326.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r067`
+- [Roofs › Pitched and curved roofs](../records/5f/5ffce2b174c99023a6a7e0e9d3d9f662fd8387829aa2b9d4eff2481cc9d283ba.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r068`
+- [Roofs › Primary roof members exposed to a work floor › All other occupancies](../records/5d/5dcba755c46581b987a8d0cd5dd978876ffa2a91a4825a19baeeb2c3949c3def.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r077`
+- [Roofs › Primary roof members exposed to a work floor › Single panel point of lower chord of roof trusses or any point along primary structural members supporting roofs over manufacturing, storage warehouses, and repair garages](../records/08/083d6649869febc6a179da1c236b171233c6b0e10bcd4d90db422b955f1e98cc.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r076`
+- [Roofs › Roofs used for other special purposes](../records/9c/9c1aa1fe879f8daa62a4324878213fbd379428280d7d560f60d76359d5566c88.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r071`
+- [Roofs › Roofs used for promenade purposes](../records/ad/ad061f07ef63d9199cab8a6a50b0a938ae7f948790d4b76c1629c97869649a1c.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r069`
+- [Roofs › Roofs used for roof gardens or assembly purposes](../records/8c/8cd6f75732374668d997aed32018a2f2417f7ee288b6b63f0a6cbd91dade9de3.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r070`
+- [Schools › Classrooms](../records/dd/dd5d4bed25faf9b03d411c016977c222fb9013d998e72cfe81feff9e1368a71a.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r080`
+- [Schools › Corridors above first floor](../records/ee/ee3e18bdd4150876bf8b18b4c8b7b15511d8f27ffd25e549d81084a4bb8e614d.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r081`
+- [Schools › First-floor corridors](../records/85/8599e1f0e1a83041cec1f635869646ee3409f3da7ba710d3033adef7cee41533.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r082`
+- [Separate external pressure coefficients for MWFRS](../records/a6/a6e6f60b88fdb6192e1d8ea4d706c36537fb67cde3fd465db73a840374b4c66a.json) · `bnbc:2020:p06:chapter:2:clause:2.4.10.2:scope:mwfrs-external`
+- [Shear-wall coefficient for the building-period estimate](../records/73/7303260b65df01c881a8cb21fd6fcb1d2e108bd4a52d9d5dd7a7ee1c6fe077e1.json) · `bnbc:2020:p06:equation:6.2.40:at:pdf-0160-line-0038`
+- [Sidewalks, vehicular driveways, and yards subject to trucking](../records/fd/fd47e679d2860227d96d91f99e7bb81e8dde35ec78c6f2972e0c9ae481a31462.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r084`
+- [Site Classification Based on Soil Properties](../records/ce/cec569df3fc3ac21b5a07a5ab969caaef259b179a09ce94c444b7a3ac0a0403c.json) · `bnbc:2020:p06:table:6.2.13:at:pdf-0142-line-0021-char-0000`
+- [Site Classification Based on Soil Properties › S1](../records/a3/a3ad614777a4b85ab1c95097807a9df3f1bf6a57faf2e222e436ac61d4e9f0ac.json) · `bnbc:2020:p06:table:6.2.13:at:pdf-0142-line-0021-char-0000:source-row:006`
+- [Site Classification Based on Soil Properties › S2](../records/28/28bfcb32c46d7332d4a575012f1fa7f3597faa76948998f273e3e2e51849a351.json) · `bnbc:2020:p06:table:6.2.13:at:pdf-0142-line-0021-char-0000:source-row:007`
+- [Site Classification Based on Soil Properties › SA](../records/54/5488bb2e6d95d23e1e03bcf60e25a87b2ddd758792693de942aa2936f1bdfd31.json) · `bnbc:2020:p06:table:6.2.13:at:pdf-0142-line-0021-char-0000:source-row:001`
+- [Site Classification Based on Soil Properties › SB](../records/35/352b1473337c59e37ed6b21c5a76b2b25471638a5c809d03be4839556f468ee5.json) · `bnbc:2020:p06:table:6.2.13:at:pdf-0142-line-0021-char-0000:source-row:002`
+- [Site Classification Based on Soil Properties › SC](../records/1d/1d1f46aa4ff82d3672ac240a0e2dbd30274a3bd2739dc5a208f91b0b9c45da17.json) · `bnbc:2020:p06:table:6.2.13:at:pdf-0142-line-0021-char-0000:source-row:003`
+- [Site Classification Based on Soil Properties › SD](../records/24/249cf5c9700974e7e61ea0683385d2fefebb49523a0822611f82b6e8c038125f.json) · `bnbc:2020:p06:table:6.2.13:at:pdf-0142-line-0021-char-0000:source-row:004`
+- [Site Classification Based on Soil Properties › SE](../records/ad/ad1802b0efde0e0e75bb596a93c4af507d221b464b88e65e1732b9031435b6c9.json) · `bnbc:2020:p06:table:6.2.13:at:pdf-0142-line-0021-char-0000:source-row:005`
+- [Special purpose roofs.](../records/c3/c385618eb5271ad56acf13b65604d72625ab7446e2ad924b059e2bd9bfb0cedc.json) · `bnbc:2020:p06:chapter:2:clause:2.3.14.2`
+- [Stadiums and arenas › Bleachers](../records/36/364b0a08a51fd46f4c3d2eb6be955a41ee2e4aece6e75c8a43700bab7f5d81fb.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r086`
+- [Stadiums and arenas › Fixed seats (fastened to floor)](../records/16/160d430a67a143b12e91b00e2ee21eeefd2287c3ce370652513f6c842c150e59.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r087`
+- [Storage areas above ceilings](../records/85/85f864787e76f3b9fd72c9f1e3d0476379ae1397369bb704a92c97315da1823e.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r090`
+- [Storage warehouses (shall be designed for heavier loads if required for anticipated storage) › Heavy](../records/43/4334c0beaf33be3f1dc7188db8a080922084435784f0ff8e669fec7ba04fa64e.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r093`
+- [Storage warehouses (shall be designed for heavier loads if required for anticipated storage) › Light](../records/1e/1ef3f560bd3f87071d2f668444cebd6d9c639e7657970f87f3df7675331e6c7a.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r092`
+- [Stores › Retail › First floor](../records/1e/1ee0ec127d6ff1652e6b080ede3aad365216678107d3352887253712923d3f55.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r096`
+- [Stores › Retail › Upper floors](../records/78/78a486b6d1411e39e7d7ae610f011d9f7e0cbcf36cd945fd40f5da4312a20d6b.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r097`
+- [Stores › Wholesale, all floors](../records/37/370a98125a78779f38149359c375a051deea371f3eff14daac91688a11baa5a4.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r098`
+- [Storey drift limit](../records/b3/b37e10bf0766ee4ab5eee0dd59dda5881f1273e3a3e1e1fc7798b40a46070048.json) · `bnbc:2020:p06:chapter:2:clause:2.5.14.1`
+- [Storey drift: Maximum story drift corresponding to the design lateral](../records/bf/bf4a1697cb8719b329eb9d1da7f002652e373a8c50fda43cc054f7674fdfc726.json) · `bnbc:2020:p06:chapter:2:clause:2.5.16.3.3`
+- [Storey drift: The storey drift shall be calculated as in Sec 2.5.7.7 except](../records/81/81ba9b5a1af1423b5e4056682838501a42d42a38164905d3ccebbeaea9dab9fd.json) · `bnbc:2020:p06:chapter:2:clause:2.5.16.2.4`
+- [Table 6.2.19: Response Reduction Factor, Deflection Amplification Factor and Height Limitations for Different Structural Systems](../records/69/69fb9d443188a35d0e4685c71565de6e1208106757495dec12fd053f4825b5f9.json) · `bnbc:2020:p06:table:6.2.19:at:pdf-0154-line-0005-char-0000`
+- [Table 6.2.3: Minimum Uniformly Distributed and Concentrated Live Loadsᵃ](../records/66/66eec9c44ae052e6e1e38beb0400e75caa4725fba84f50b70ea4b53acb9deb4f.json) · `bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000`
+- [Target displacement for nonlinear static analysis](../records/6b/6b632b591590f83f89334598e0c72caf98a3d620d49ed8c8452319ba3e121c01.json) · `bnbc:2020:p06:equation:6.2.52:at:pdf-0176-line-0009`
+- [Unit Weight of Basic Materials](../records/24/24ccf3aaa9907270975dd71b21d54f30d11d8053a846e6673f732d9cc94ec9bc.json) · `bnbc:2020:p06:table:6.2.1:at:pdf-0062-line-0024-char-0000`
+- [Unit Weight of Basic Materials › Aluminium](../records/e3/e3091aebdd012ef3d13bbb1c404018231a507196113f4ea4374ad1631fffbcdb.json) · `bnbc:2020:p06:table:6.2.1:at:pdf-0062-line-0024-char-0000:source-row:001`
+- [Unit Weight of Basic Materials › Asphalt](../records/df/dfc9557785cc09bac76f56f9985ac8d0731c8f8231822ecbcab4f651fe9bc292.json) · `bnbc:2020:p06:table:6.2.1:at:pdf-0062-line-0024-char-0000:source-row:002`
+- [Unit Weight of Basic Materials › Brass](../records/5e/5e5c583cba90f585516905727ea1b49ca6c86b9707e0768895f9fa5b0c6dfab0.json) · `bnbc:2020:p06:table:6.2.1:at:pdf-0062-line-0024-char-0000:source-row:003`

@@ -1,0 +1,1 @@
+- [Seismic Design Parameters for Alternative Method of Base Shear Calculation](../../../records/1b/1b18096f963a80661535683089285171fa5f3cd659266ea5390dd173efb5c55a.json) · PDF 1148

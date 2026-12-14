@@ -1,0 +1,42 @@
+# timber-design
+
+- [Design Considerations](../records/10/10320016a17927333580d6452dd25c290ca0b6947f30e6d2eb321f62640711fc.json) · `bnbc:2020:p06:chapter:11:clause:11.9.2`
+- [Design of Bolted Construction Joints](../records/e4/e45c308eec8d89e38abc129f49196c1c98970b5b2cd081a3fa6e539b8ddd2bb1.json) · `bnbc:2020:p06:chapter:11:clause:11.9`
+- [Design of Common Steel Wire Nail Joints](../records/00/00da9e864568ddf1c1b186de7a3742e0ab37a10c0b6bbcb9ec805c4c29b70e75.json) · `bnbc:2020:p06:chapter:11:clause:11.7`
+- [Design of Glued Laminated Beams](../records/17/17067df137ab91ca5a144e3f6b23a40b8b34e8f0e81fa644a2935ef7e9e42cec.json) · `bnbc:2020:p06:chapter:11:clause:11.13`
+- [DESIGN OF NAIL LAMINATED TIMBER BEAMS](../records/1c/1c5d6dd537beadafbd899be7e05e73cdfe2c058596b5231136ea070d20e78eba.json) · `bnbc:2020:p06:chapter:11:clause:11.8`
+- [Design of Timber Connector Joints](../records/a6/a642bfe8d2bf2e9295a556503d06f19afe1bc59d2a67612c59ab01275838f180.json) · `bnbc:2020:p06:chapter:11:clause:11.10`
+- [Designing](../records/8d/8d1b7702665216826274d3e028b18bfc561b2ce78845989642b44d24b2d1cf47.json) · `bnbc:2020:p06:chapter:11:clause:11.16.4`
+- [Developments in the field of synthetic adhesive have brought gluing techniques](../records/01/01609799db0535b06eb9d9367d8c59bd4eb72f80ce9f3853c97a081025287171.json) · `bnbc:2020:p06:chapter:11:clause:11.11.1`
+- [Dimensions](../records/74/74bba469e5bb5072627304523d2dc3e6e6beb5dc4804d67634be6b5940e66aef.json) · `bnbc:2020:p06:chapter:11:clause:11.12.1.1`
+- [Dimensions of members](../records/a4/a45f561169ddc9a13568a3104b864efdc895aaaad5d30118fc081066e5e3cbe4.json) · `bnbc:2020:p06:chapter:11:clause:11.10.2.2`
+- [Dimensions of Members](../records/27/277c19b4e4da0c44b0a1d21ce648d0d9945fdfb884b3326ea2e14d615c40918a.json) · `bnbc:2020:p06:chapter:11:clause:11.7.2`
+- [Dimensions of members](../records/0f/0fd8262e64f37a19ad25834b8e55f19f54c8f817e4563ce7d2b8074c329d3df6.json) · `bnbc:2020:p06:chapter:11:clause:11.9.2.2.3`
+- [Dimensions of Members Variation of thickness of central (main) and side](../records/65/65503d9775e0673a02c2bf64457a6f6215fed16e60a69cdf9bc80662dd144374.json) · `bnbc:2020:p06:chapter:11:clause:11.10.1.1`
+- [Duration of load](../records/fb/fb40b206a14f3bd0c83ba7accfd2afa40f4712e6bdc435570c6970ee60ca770a.json) · `bnbc:2020:p06:chapter:11:clause:11.5.3.2`
+- [Effective span](../records/5a/5ace87ae56a0c9f66203c7dcb9217b6186e3deb9429d3207a0112408719c1cfb.json) · `bnbc:2020:p06:chapter:11:clause:11.6.6.2`
+- [End joints shall be scattered in adjacent laminations, which shall not be located](../records/55/55049a455fb6556546ee944664eb535a34d4ae25d109ca66f43d149952479bd9.json) · `bnbc:2020:p06:chapter:11:clause:11.11.2.5.1`
+- [Fabrication/Manufacture](../records/86/86a4b369ee8e40b1d2393672bc3d09a9e90bd971d4c6ddb3504e7933ff24c7b9.json) · `bnbc:2020:p06:chapter:11:clause:11.13.4`
+- [Facings](../records/28/28a987ace7e8504d46febad26d0da6c8e03741e8cbb65dc6c6ecd19990a4d8d4.json) · `bnbc:2020:p06:chapter:11:clause:11.16.3`
+- [Fastenings](../records/17/1756db3d8dd957092c35c2c3be73f1c166a0414c633c4f0e8934113e1fa887e1.json) · `bnbc:2020:p06:chapter:11:clause:11.4.8`
+- [figure · bnbc:2020:p06:figure:6.11.3](../records/a7/a7dc951ecf48cf3a66f4d3fa96e783f7b4a270883eeb566b656b44e3c727efe8.json) · `graphics:bnbc:2020:p06:figure:6.11.3`
+- [Finger joints are glued joints connecting timber members end-to-end (Figure](../records/b8/b898c941d7ddddc5d1004268a1a005f8f6835731f28ec984a77ce946555a4743.json) · `bnbc:2020:p06:chapter:11:clause:11.11.2`
+- [First choice](../records/10/1087c276cb0da6c10df2610d3591dd271ca2e47747cb7dc380b0d2abfda06be7.json) · `bnbc:2020:p06:chapter:11:clause:11.4.7.1.1`
+- [Flexural Members](../records/56/56481349d2e6b2b201e5e0d3adcc7304443f7f6de5f40d6f9f4a2f43dc34d67d.json) · `bnbc:2020:p06:chapter:11:clause:11.6.6`
+- [For a lap joint when the nails are driven from the side of the thinner member,](../records/97/970d844667a99a686ac33669c7c918ab40fc378c6d298b957393c5de5ea2d4ac.json) · `bnbc:2020:p06:chapter:11:clause:11.7.6.1`
+- [For a rigid joint, a minimum of 2 nails for nodal joints and 4 nails for](../records/d5/d5145c1cdbba5eb09069b6b4a5a0679b4b334265e015529c1c3d007547b4a7f2.json) · `bnbc:2020:p06:chapter:11:clause:11.7.7.4`
+- [For butt joints the nails shall be driven through the entire thickness of the joint.](../records/85/854fdff7de39b0ad4893320c09b5015ac031dfbf84183df6bd8826be2e347299.json) · `bnbc:2020:p06:chapter:11:clause:11.7.6.2`
+- [For concentrated loads:](../records/f1/f10f544cb3b50e4cb69f2b31ee0e662682866fc8209a59ba2d6f73ca25f932cc.json) · `bnbc:2020:p06:chapter:11:clause:11.6.6.7.2`
+- [For determining ratio of a tapered column, its least dimension shall be](../records/30/3087cabfa9b8dc4c1cc7d789c65ee7d3d5d8cad6abc83e52c093bbe4707f3e1b.json) · `bnbc:2020:p06:chapter:11:clause:11.6.7.1.6`
+- [For inclined members, the spacing given above for perpendicular and parallel to](../records/ba/ba996e607acd1bdf15d59833e96f8fb83182567889ca54854d41b558ea768049.json) · `bnbc:2020:p06:chapter:11:clause:11.9.3.2`
+- [For individual members of spaced columns, ratio shall not exceed 80.](../records/eb/eb55d9b3637926283230a36f157c0f1048023d4e4e5be69fd3b7802a22fb32a6.json) · `bnbc:2020:p06:chapter:11:clause:11.6.7.3.4`
+- [For intermediate columns, the permissible compressive stress is calculated by](../records/57/57232714864fc0d0f6d8b7c2e014ac1055ddc6cd7db0475dd302cf6eb3f58f8b.json) · `bnbc:2020:p06:chapter:11:clause:11.6.7.1.2`
+- [For intermediate columns, the permissible compressive stress shall be obtained](../records/ca/ca9cbde58ca51be84a2cae01cb5f9623f93f403a1ff9e4a3cc076d76fbcdc186.json) · `bnbc:2020:p06:chapter:11:clause:11.6.7.2.3`
+- [For intermediate spaced column, the permissible compressive stress shall be:](../records/14/141a07e9bc62f94ae9bd9231ace67b226fe0dec29f3e72f8da0b68d7b3107904.json) · `bnbc:2020:p06:chapter:11:clause:11.6.7.3.2`
+- [For long columns, the permissible compressive stress shall be calculated by](../records/14/14303f18704c04deb95fc4283464fcdd5de9bb26629079033c916347cbec0cc5.json) · `bnbc:2020:p06:chapter:11:clause:11.6.7.1.3`
+- [For long columns, the permissible compressive stress shall be calculated by](../records/7c/7c2891b160739507b90edf42af98f36caab80814cf7eb0e12a255c2764d6b53c.json) · `bnbc:2020:p06:chapter:11:clause:11.6.7.2.4`
+- [For long spaced columns, the formula shall be:](../records/7b/7b4fd25b88d5cb7672815ba26c5709c8e9674183cbe2ae7c28145804918a24da.json) · `bnbc:2020:p06:chapter:11:clause:11.6.7.3.3`
+- [For nailed laminated beam minimum depth of 100 mm for 3.55 mm and 4 mm](../records/ed/ed0325e47654a4b5eab83d7f0b54a6dcbf452b091b1856d01d2555dc80a6f80f.json) · `bnbc:2020:p06:chapter:11:clause:11.8.3.3.5`
+- [For short columns, the permissible compressive stress shall be calculated as](../records/59/59472bd01c3294b4a891c7e945ac4948a9c1f829654c85a40a9d9991f261c6e9.json) · `bnbc:2020:p06:chapter:11:clause:11.6.7.1.1`
+- [For short columns, the permissible compressive stress shall be calculated as](../records/83/8382d9f6118ade7d9570f8af5173d4649220dc7d42ed5318b5d834fdf9e00b6c.json) · `bnbc:2020:p06:chapter:11:clause:11.6.7.2.2`
+- [For structural finger jointed members for interior dry locations, adhesives](../records/3c/3c1dd90464eb37096aa85da30d978b769acd6b10a5eb71c149dc14888a4d13d5.json) · `bnbc:2020:p06:chapter:11:clause:11.11.2.3`

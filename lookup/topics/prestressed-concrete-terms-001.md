@@ -1,0 +1,42 @@
+# prestressed-concrete-terms
+
+- [ACTION](../records/e0/e0ba102f7b181c7f929328102a1da4d421b3da3185abce0484876fc4aa6343f3.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:action:pdf-0658-line-0021`
+- [ANALYSIS](../records/e7/e7a3685d123895c3f4ca95bd49d670ea81e827d32e1a4619833f5a2ae3e2c8c5.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:analysis:pdf-0658-line-0023`
+- [ANCHORAGE](../records/24/244df8b41f138f4e0aa1ab52fd7f1c356fcfa3dacc1da79d842188ce97ff1244.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:anchorage:pdf-0658-line-0026`
+- [ANCHORAGE BLISTER](../records/f0/f0a2b71e277b58c14fd753eea15b0fea907302e5254c86575644f217b1ea3d03.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:anchorage-blister:pdf-0659-line-0002`
+- [ANCHORAGE ZONE](../records/f7/f784194d69947bb4ce3956bf62eed884f5543ddb43083a29b8ae252f0f23271e.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:anchorage-zone:pdf-0659-line-0005`
+- [AT JACKING](../records/d6/d6781eb7355336c44366114fb4523c60428b8b924d2b13471674931eca79cba5.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:at-jacking:pdf-0659-line-0010`
+- [AT LOADING](../records/98/982735c28cb44467beb7d4b4a74829aedb07d4c3c117e28da1516c4d81740343.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:at-loading:pdf-0659-line-0011`
+- [AT TRANSFER](../records/fe/fe4c252cc263cac8b0862647d06bab88103d67ec7112ed5f026742576afb3602.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:at-transfer:pdf-0659-line-0014`
+- [AUTOGENEOUS SHRINKAGE](../records/62/626535f536aa78a991651f9ed35505aca6c24afded47794f3a854a5beb05bc83.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:autogeneous-shrinkage:pdf-0659-line-0016`
+- [BIOLOGICAL DEGRADATION](../records/00/005ceb3024761392bdf9e7f61a41962742b6140133a5ec731e9700773d988360.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:biological-degradation:pdf-0659-line-0018`
+- [BONDED MEMBER](../records/1b/1b485f0f7e4ebba55d4bec36a1c4c73d0bd3982bcb1df9b7e3c689186708a218.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:bonded-member:pdf-0659-line-0021`
+- [BONDED POST-TENSIONING](../records/92/921cc0f286a9a5fb209cd85ed036807691ae681028fd99017bfa6a4fb93dd313.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:bonded-post-tensioning:pdf-0659-line-0024`
+- [BONDED TENDON](../records/cd/cd4a15267916b4da8517ca13a49f4b091f16b1d7e0cb015e523e83cb74ccd914.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:bonded-tendon:pdf-0659-line-0027`
+- [BURSTING FORCE](../records/6b/6b6459b25ad98765344084a498400f0162d8fb1a95a5d5721a36fcb2801eebeb.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:bursting-force:pdf-0659-line-0029`
+- [CAST-IN-PLACE CONCRETE](../records/4f/4fbc376a1fd9c872f1bc9662baae7264542b77953f5cab80ca051a5f8ef3ff51.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:cast-in-place-concrete:pdf-0659-line-0031`
+- [CHARACTERISTIC STRENGTH](../records/e8/e8d2350524b0b4f0c179dff96bb2061b39870b1838db289877498dc2f6713a65.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:characteristic-strength:pdf-0659-line-0033`
+- [CHEMICAL ADMIXTUREs](../records/b1/b16b42b78abf29d4288b093d107187eee2a902aa69a749f5256e765ebcc0bbce.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:chemical-admixtures:pdf-0660-line-0002`
+- [CLOSELY SPACED ANCHORAGES](../records/b5/b5418fa0a61e68834cc16597a27a40e85388afd50f921ae060453e7f6487feb6.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:closely-spaced-anchorages:pdf-0660-line-0008`
+- [CLOSURE](../records/5e/5e206e9c3870a7cc8ca670839d175182c9b382eb2d507899de40ccec60bd4dea.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:closure:pdf-0660-line-0013`
+- [COMPOSITE CONSTRUCTION](../records/42/4282bf37100702d2a8c1039b41da593f7ced9f3129558d20c957fb22a84c3a13.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:composite-construction:pdf-0660-line-0015`
+- [COMPRESSION-CONTROLLED SECTION](../records/ed/ed507fad28397a4aeb511218f7b4852b1c60a9117930bc3f8cda47d8a0a95099.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:compression-controlled-section:pdf-0660-line-0017`
+- [COMPRESSION-CONTROLLED STRAIN LIMIT](../records/37/37491f171450cec50c7fc49ddc32a63de43afbbbba90491e30b454804ce52529.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:compression-controlled-strain-limit:pdf-0660-line-0020`
+- [CONCRETE COVER](../records/b7/b7eb5e5acb473cc7bfe41b43add013bb0de1c1d01c0cdfed3c3e84853d33bba9.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:concrete-cover:pdf-0660-line-0023`
+- [CONFINEMENT](../records/d8/d8ffde2500681f03e21f1e9f2e8bd1cbefa25d99c21d017ceb83bf1921f239c3.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:confinement:pdf-0660-line-0027`
+- [CONFINEMENT ANCHORAGE](../records/b9/b996067fcc1c660e75d4374d013cd089e14e0e57b208af918d6bd17a8ceb8afb.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:confinement-anchorage:pdf-0660-line-0032`
+- [CREEP](../records/c6/c6a0e6d0201d130aee0624e92536e67a4dfc97eda4cd82712110640366bd53d2.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:creep:pdf-0660-line-0035`
+- [CREEP COEFFICIENT](../records/ad/ad335967a26a75936fc95e53fe6b0bbb59cc4e927d92b521b6a53e7094618cbf.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:creep-coefficient:pdf-0660-line-0037`
+- [CREEP IN CONCRETE](../records/c6/c69ff63af4050e364b64e5ba6787431f9d610ad8e40aeb51680c3ba2fbebfe40.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:creep-in-concrete:pdf-0660-line-0039`
+- [CURVATURE FRICTION](../records/75/7551b8bf520848afd675c0f740d3c21289d94cf200bd2617418ae80d45a750da.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:curvature-friction:pdf-0661-line-0002`
+- [DAMAGE CONTROL](../records/20/20f429556e2725b694aa018f9073a68722567139abecf2bac3d67487e2161dce.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:damage-control:pdf-0661-line-0005`
+- [DECOMPRESSION](../records/e7/e7e51ee4ed493d451edeb481438b1f6497eac664cc1f546a33790a355d6b47e5.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:decompression:pdf-0661-line-0007`
+- [DEFORMABILITY](../records/2b/2b1e0944dabfc8c68ec7368b14d3cef41b9ba448d0c07bd2816725fd01417d54.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:deformability:pdf-0661-line-0009`
+- [DEGREE OF DETERIORATION](../records/5d/5dc09c8efe586fb092e668ff3c0e9ba8a08e812d98066806873991ccccf06424.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:degree-of-deterioration:pdf-0661-line-0011`
+- [DESIGN LIFE](../records/17/17e015a8c88243bd5598e30946214a2acd5e54d64bd45260e459de0273a6362b.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:design-life:pdf-0661-line-0015`
+- [DETERIORATION INDEX](../records/35/357f74affcd2a7f9413f0c49374b7ee59eef4ea8c0364ebfb4c78b89962a2d4e.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:deterioration-index:pdf-0661-line-0019`
+- [DETERIORATION PREDICTION](../records/28/28d78339b4469ee3a0d778f41c09358e69e22694306e34fbcee5a076a5fd8795.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:deterioration-prediction:pdf-0661-line-0022`
+- [DEVIATION SADDLE](../records/e0/e010e70ac55096c93680b9675d4066b034c6e552566f8578856b5ec20aabaa64.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:deviation-saddle:pdf-0661-line-0025`
+- [DRYING SHRINKAGE](../records/60/60d0ec287d4d41885b421af42d320969b539e24e3d17bc33ba3bdfa8ea3ed2d8.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:drying-shrinkage:pdf-0661-line-0028`
+- [DURABILITY DESIGN](../records/e8/e8c9b93e65cc7b7035a29c0ab3b9f49fd5769441bd76b6c9d5388829e7d4fbb2.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:durability-design:pdf-0661-line-0032`
+- [DURABILITY GRADE](../records/29/296b11433332b1a657df2db2e1a2265435a88ead9b1cff8226a050f60e65a4b4.json) · `bnbc:2020:p06:chapter:9:clause:9.3.1:definition:durability-grade:pdf-0661-line-0036`

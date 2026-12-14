@@ -1,0 +1,26 @@
+# bnbc-part-08
+
+- [Table 8.6.4 · suggested grid](../records/13/133e62a503640814537a68bf5c2bd6b8df0dccdd83df5cca871483509ff624dd.json) · `grids:bnbc:2020:p08:table:8.6.4:at:pdf-0368-line-0002-char-0000:unreviewed`
+- [Table 8.6.5 · suggested grid](../records/9e/9e9ffd7db16798a3935fd873f481432a698f2315b4196fda84c348ebb6af1ed3.json) · `grids:bnbc:2020:p08:table:8.6.5:at:pdf-0376-line-0002-char-0000:unreviewed`
+- [Table 8.6.6 · suggested grid](../records/7a/7a54b974e90c00d1a64f71afcffa827bd480f4fb227768bc60200cdd14255401.json) · `grids:bnbc:2020:p08:table:8.6.6:at:pdf-0376-line-0012-char-0000:unreviewed`
+- [Table 8.6.7 · suggested grid](../records/d6/d6497c525948b612382d29fe1469014d90e12b05e95b45cce780fe56cc549fa8.json) · `grids:bnbc:2020:p08:table:8.6.7:at:pdf-0379-line-0005-char-0000:unreviewed`
+- [Table 8.6.8 · suggested grid](../records/e9/e978c97955540c72fd97df081a5b82c0062e48b4c0f7aff5a966052079edc2d1.json) · `grids:bnbc:2020:p08:table:8.6.8:at:pdf-0383-line-0031-char-0000:unreviewed`
+- [Table 8.6.9 · suggested grid](../records/6f/6fdce67bb78984bf6d7514af519ec8369aa92ae26542b96b83677d9075152510.json) · `grids:bnbc:2020:p08:table:8.6.9:at:pdf-0385-line-0009-char-0000:unreviewed`
+- [Table 8.7.1 · suggested grid](../records/bd/bd06024f6befe6e1ee5294384e6128a081645084a8ee7637e3f757906b474149.json) · `grids:bnbc:2020:p08:table:8.7.1:at:pdf-0411-line-0005-char-0000:unreviewed`
+- [Table 8.7.2 · suggested grid](../records/fd/fdefed30cd2723c051a38632de37ac915b95c6ff0c57b7c1cfb6c64a4bb9b916.json) · `grids:bnbc:2020:p08:table:8.7.2:at:pdf-0412-line-0015-char-0000:unreviewed`
+- [Table 8.7.3 · suggested grid](../records/c2/c26451f6deb88df75da063724f978eca570fb88773142a1e11180fcb0660854c.json) · `grids:bnbc:2020:p08:table:8.7.3:at:pdf-0413-line-0002-char-0000:unreviewed`
+- [Table 8.7.4 · suggested grid](../records/5b/5bf6ef809a7d980d5e5f89e3f31ef3d89728747b4bd8c433df7600d99980f435.json) · `grids:bnbc:2020:p08:table:8.7.4:at:pdf-0418-line-0015-char-0000:unreviewed`
+- [Table 8.8.1 · suggested grid](../records/30/306046cbeb624a45d7867441adc74ae26113c5e555030aedcf9ff01795bdcfad.json) · `grids:bnbc:2020:p08:table:8.8.1:at:pdf-0426-line-0012-char-0000:unreviewed`
+- [Table 8.A.1 · suggested grid](../records/9f/9f7dc06548401e3600759d476468d9cdcbc5343bd3c6b37d99f40e9e0f5cfe72.json) · `grids:bnbc:2020:p08:table:8.A.1:at:pdf-0444-line-0022-char-0000:unreviewed`
+- [Table 8.A.2 · suggested grid](../records/02/022198f4dbd9e7b0e89dc749088fc3fd4531ee7806da4b76d1841108c268b021.json) · `grids:bnbc:2020:p08:table:8.A.2:at:pdf-0445-line-0023-char-0000:unreviewed`
+- [Table 8.B.1 · suggested grid](../records/48/4869c59a27c837364227f7c75efe66fb1680d29dc6a39aef5ea0a22e0f55e552.json) · `grids:bnbc:2020:p08:table:8.B.1:at:pdf-0446-line-0005-char-0000:unreviewed`
+- [Table 8.B.2 · suggested grid](../records/c0/c0fda2ea5a84f8fa50154ad98d678c70bb19d8ca39c07481a5639b156bc70f83.json) · `grids:bnbc:2020:p08:table:8.B.2:at:pdf-0446-line-0020-char-0000:unreviewed`
+- [Table 8.B.3 · suggested grid](../records/a4/a462964185c13fc96ad35212d8736fc4eeedbc289b5885cc240faabcc9375d37.json) · `grids:bnbc:2020:p08:table:8.B.3:at:pdf-0447-line-0002-char-0000:unreviewed`
+- [Table 8.E.1 · suggested grid](../records/91/911a5bbaea2af595fc1cae4317954bff5639c90fc539fb3ff1a6fe3504fddc88.json) · `grids:bnbc:2020:p08:table:8.E.1:at:pdf-0454-line-0005-char-0000:unreviewed`
+- [Table 8.K.1 · source illustrations](../records/e3/e34e6dac34c1521ccfdfbec979aa4c86073a98870ae1241d87e3b1aa18e3d533.json) · `graphics:bnbc:2020:p08:table:8.K.1`
+- [Table 8.K.1 · suggested grid](../records/ec/ec6c7456b1c8a4d65cea9412904650fa933c33dc5cdfc2b4e3387986b90e7c8d.json) · `grids:bnbc:2020:p08:table:8.K.1:at:pdf-0465-line-0005-char-0000:unreviewed`
+- [Table 8.O.1 · suggested grid](../records/70/70930392004c017557884f6bbc0324eb1d591316f06c92f5923fdf028117c5aa.json) · `grids:bnbc:2020:p08:table:8.O.1:at:pdf-0473-line-0012-char-0000:unreviewed`
+- [Table 8.P.1 · suggested grid](../records/3b/3b29a4a14d9a46f64853ec39c3ac76616b49e47884a5d3275c437cc1554839bb.json) · `grids:bnbc:2020:p08:table:8.P.1:at:pdf-0488-line-0005-char-0000:unreviewed`
+- [Table 8.S.1 · suggested grid](../records/fe/fe28b4f970523cb145a5f931556047fa553a530925ef4141707227baa0fa990d.json) · `grids:bnbc:2020:p08:table:8.S.1:at:pdf-0491-line-0022-char-0000:unreviewed`
+- [Useful Tables Relating to Conductor Sizes](../records/5f/5f28701c63bfa779fb8302b3231af0366c043bc89c1c0dae4a4fbf4fa8410135.json) · `bnbc:2020:p08:appendix:B:unit:B`
+- [Work on the Gas Supply System](../records/f8/f883e233c3c0c9d29b12548bd1701e6f0f1e1edc39428de3745288b7ab0f1269.json) · `bnbc:2020:p08:appendix:V:unit:V`

@@ -1,0 +1,33 @@
+{
+  "label": "Figure 6.6.1",
+  "pdf_page": 431,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/09/p0431.webp",
+  "columns": [
+    "εt",
+    "c/dt",
+    "spiral phi",
+    "other phi"
+  ],
+  "transition_endpoints": [
+    [
+      0.002,
+      0.6,
+      0.75,
+      0.65
+    ],
+    [
+      0.005,
+      0.375,
+      0.9,
+      0.9
+    ]
+  ],
+  "printed_interpolations": {
+    "other_in_strain": "0.4833 + 83.3333 εt",
+    "spiral_in_c_over_dt": "1.1500 - 0.6667(c/dt)",
+    "other_in_c_over_dt": "1.3167 - 1.1111(c/dt)"
+  },
+  "notes": "Spiral (dashed) and other (solid) are flat outside the transition and linear through it. Figure 6.6.2 is the optional reduced compression-controlled case in §6.2.3.2.3, subject to the stated engineering judgement.",
+  "verification": "Read plotted plateaus, both strain and depth-ratio thresholds, line styles, transition geometry and annotated interpolations."
+}

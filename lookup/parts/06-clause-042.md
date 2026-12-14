@@ -1,0 +1,36 @@
+- [6.8.8.1 · Forces and moments at base of column, wall, or pedestal shall be](../records/61/61205c626405db41a457da2cc1cf4afbb0e7f1d42326c8f474f3562e94bd2735.json) · PDF 511
+- [6.8.8.1.1 · Bearing stress on concrete at contact surface between supported](../records/31/314b6d576244f5bb43f2548b6a2bc7b254051a7efbf1b7603084b9e9bc57b77b.json) · PDF 511
+- [6.8.8.1.2 · Reinforcement, dowels, or mechanical connectors between](../records/c3/c3c2430840990c8d4d507e05a5e7199223fe4846ba00d46697c4e8c028cf260d.json) · PDF 511
+- [6.8.8.1.3 · If calculated moments are transferred to supporting pedestal or](../records/0c/0cd611513dc639f05ae091087cb987de9e62a1ac34a31e41aed6a3f7f1de7ef6.json) · PDF 511
+- [6.8.8.1.4 · Lateral forces shall be transferred to supporting pedestal or footing](../records/d4/d4974eae5ebc96fc681136e0ce4bf1307ae2c8baa474ad8651e232b5cd5bb124.json) · PDF 511
+- [6.8.8.2 · In cast-in-place construction, reinforcement required to satisfy Sec](../records/00/0082ca63970818a18c778bbe5e42a289ea5f0da1886a85bec95876438d59d6db.json) · PDF 512
+- [6.8.8.2.1 · For cast-in-place columns and pedestals, area of reinforcement](../records/9f/9f6cdf8c1ad9788b38cc6f5a8722e8df80b58f7c60154505f0efbe00e59addbc.json) · PDF 512
+- [6.8.8.2.2 · For cast-in-place walls, area of reinforcement across interface shall](../records/11/11d6f1ea1bc8f63e20c09f7c96b55c8e47c0bbf026db2c224e145b934cee554e.json) · PDF 512
+- [6.8.8.2.3 · At footings, it shall be permitted to lap splice 43 mm diameter and](../records/7d/7d8d5a7728712015d08075cd710b1a14d7319f69fc48a5d0b17a7aee5a72a7bb.json) · PDF 512
+- [6.8.8.2.4 · If a pinned or rocker connection is provided in cast-in-place](../records/ab/abbc5e3c42a414885387aa0393a96b473dc78a80f977f697bb520ef6ae1c509a.json) · PDF 512
+- [6.8.8.3 · In precast construction, anchor bolts or suitable mechanical connectors](../records/9e/9e403ca5347f81e154c5d110b4b0b070da4f4fcdbb42e8aa903246696c95b7ef.json) · PDF 512
+- [6.8.8.3.1 · Connection between precast columns or pedestals and supporting](../records/43/4346af2afe25899bf6d845374773a0553863ff5f1900573a47cfc164002e50e0.json) · PDF 512
+- [6.8.8.3.2 · Connection between precast walls and supporting members shall](../records/68/686488965459acc9f320877d7ca00b7d35ee9c605bdb110f48f2ad2b23cfaf62.json) · PDF 512
+- [6.8.8.3.3 · Anchor bolts and mechanical connections shall be designed to reach](../records/f9/f9ca6c90d288a5438ebb4145ac13814b5890e7d66a981fd8ed192e1674123199.json) · PDF 512
+- [6.8.9 · Stepped or Sloped Footings](../records/71/7114914ee030870891e1ca0e718b5814949da320f664006fc42dd6975c66e2bc.json) · PDF 512
+- [6.8.9.1 · In sloped or stepped footings, angle of slope or depth and location of](../records/bb/bba378b1e6a5a88eea80c9bd7e1e264acc77c16f63e895b7255acd3d8e971a58.json) · PDF 512
+- [6.8.9.2 · Sloped or stepped footings designed as a unit shall be constructed to](../records/68/68c4bd0627ea87f456578a4eb36a8c02997f7e22461efb6a70310aedf704cbc6.json) · PDF 512
+- [6.8.10 · Combined Footings and Mats](../records/57/578e51499543fb913b51e27425b95f83945e76bfe020bfbd38899621d2c6c0da.json) · PDF 513
+- [6.8.10.1 · Footings supporting more than one column, pedestal, or wall](../records/25/253a50cc50786dface2752891bd497309115185e90542b77e4faad408f841574.json) · PDF 513
+- [6.8.10.2 · The direct design method of Sec. 6.5 shall not be used for design of](../records/af/af9eec1ff78ab0a480a59ebfe3c33aeb084ab0d11de7958e7c3c8ad1a6de6e2c.json) · PDF 513
+- [6.8.10.3 · Distribution of soil pressure under combined footings and mats](../records/65/6531bb9a5e5a52c25da647ff276ad03a6ab37979fddeff71e1d34369f113f00b.json) · PDF 513
+- [6.8.10.4 · Minimum reinforcing steel in mat foundations shall meet the](../records/84/84593dd9a9bbe14347d27afb5b3811bf2c1ca9530cdadf874c74c49eb95804a8.json) · PDF 513
+- [6.9 · Folded Plates and Shells](../records/8b/8bf8cd326842c85b447e14575626ec0cacb87df0fe1ad3d2cafd9690e809f909.json) · PDF 513
+- [6.9.1 · Scope and Definitions](../records/36/36fc8c1c746ca71900bd044bfcb5b4c7622d71f136bae16e599e0bd0ff24dd8d.json) · PDF 513
+- [6.9.1.1 · Provisions of Sec. 6.9 shall apply to thin shell and folded plate concrete](../records/aa/aa9c95ae586d2c876a971fbb3ac87d0fd604510e3f35d9c211cbd4124de5c378.json) · PDF 513
+- [6.9.1.2 · All provisions of this Code not specifically excluded, and not in conflict](../records/a4/a44fba8ef72c9334cc0358a8963350835155cd9e070f30709919b910b2d5f787.json) · PDF 513
+- [6.9.1.3 · Thin shells](../records/a8/a8a401b6139498778aff46c74f92d943b526dfc0049ff630447aaf9ea809064c.json) · PDF 513
+- [6.9.1.4 · Folded plates](../records/b0/b07a6188f9c7b79f742c10cf6079aec35f6395a289852c9a573866c4bb58f72f.json) · PDF 513
+- [6.9.1.5 · Ribbed shells](../records/e1/e1cb717b35467273c2d4c73f4f2996bebcdced374d88d30f612dba7246ca4469.json) · PDF 513
+- [6.9.1.6 · Auxiliary members](../records/04/044aa42eccead89ab5a91940dcf6ceb05cd6e475c3873e3b1093d5b4ed14938c.json) · PDF 513
+- [6.9.1.7 · Elastic analysis](../records/39/39f99dc489d1a3504fb99d44337b7d3da7defb9628d23e1fdad7f7e27e4c6f3a.json) · PDF 514
+- [6.9.1.8 · Inelastic analysis](../records/0a/0a6d57887f9c8f76779223210a39cccf5c16caf889538e838d3253a0ea79c303.json) · PDF 514
+- [6.9.1.9 · Experimental analysis](../records/cb/cbb5cb97c997a6f1a763253ff8d4e2d74cab306f0cc9cef0ad71401741cc59de.json) · PDF 514
+- [6.9.2 · Analysis and Design](../records/59/597cf446be783f5879d2649f4461cfc88b282e750af3aa40022de0fc55c2696d.json) · PDF 514
+- [6.9.2.1 · Elastic behavior shall be an accepted basis for determining internal](../records/81/811f9fc9d98d5ed3bf569e071330712d6a8140290c76baef4ee8696bc3d92677.json) · PDF 514
+- [6.9.2.2 · Inelastic analyses shall be permitted to be used where it can be shown](../records/6c/6c524698d01cbd69dbd57fc7fb30ba7b02b468d655208b3c3d3e6f2fd9aad0b9.json) · PDF 514

@@ -1,0 +1,273 @@
+{
+  "bbox": [
+    197.99954,
+    480.88052,
+    462.0548,
+    491.80052
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 26,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.5:at:pdf-0086-line-0026",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.5",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.5",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 86,
+  "raw_line_sha256": "20b8e5e90d48790ebac583063e7e6ba0d589ead3987d54991cbe75d3db1cbd2d",
+  "raw_page": "raw/part-06/page-0086.json",
+  "raw_page_sha256": "e058d1f2a8bd6aebebb9912694ea2daaef69adb12edffeea19ab69dc886cf30f",
+  "raw_text": "0/\" 5(1+010(cid:15)02) (6.2.5)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        143.99972,
+        393.16052,
+        483.41093,
+        403.72062
+      ],
+      "line": 20,
+      "text": "(v) - is greater than or equal to 4.5 m for Exposures B and C and 18.3 m for"
+    },
+    {
+      "bbox": [
+        162.00007,
+        407.20052,
+        215.40121,
+        417.76052
+      ],
+      "line": 21,
+      "text": "Exposure A."
+    },
+    {
+      "bbox": [
+        125.9996,
+        427.24052,
+        247.96439,
+        437.80052
+      ],
+      "line": 22,
+      "text": "2.4.7.2 Topographic factor"
+    },
+    {
+      "bbox": [
+        125.9996,
+        447.16052,
+        463.89542,
+        457.72052
+      ],
+      "line": 23,
+      "text": "The wind speed-up effect shall be included in the calculation of design wind"
+    },
+    {
+      "bbox": [
+        125.9996,
+        461.20052,
+        254.78229,
+        471.76052
+      ],
+      "line": 24,
+      "text": "loads by using the factor 0/\":"
+    },
+    {
+      "bbox": [
+        286.7995,
+        475.68452,
+        291.16842,
+        483.24452
+      ],
+      "line": 25,
+      "text": "(cid:15)"
+    },
+    {
+      "bbox": [
+        197.99954,
+        480.88052,
+        462.0548,
+        491.80052
+      ],
+      "line": 26,
+      "text": "0/\" 5(1+010(cid:15)02) (6.2.5)"
+    },
+    {
+      "bbox": [
+        125.9974,
+        501.16042,
+        486.08313,
+        511.72042
+      ],
+      "line": 27,
+      "text": "Where, 01, 0(cid:15), and 02 are given in Figure 6.2.4. If site conditions and locations of"
+    },
+    {
+      "bbox": [
+        125.9984,
+        515.20042,
+        475.92206,
+        525.76042
+      ],
+      "line": 28,
+      "text": "struc tures do not meet all the conditions specified in Sec 2.4.7.1 then 0/\"5 1.0."
+    },
+    {
+      "bbox": [
+        126.11734,
+        535.36042,
+        240.28136,
+        545.92042
+      ],
+      "line": 29,
+      "text": "2.4.8 Gust Effect Factor"
+    },
+    {
+      "bbox": [
+        125.99789,
+        555.16042,
+        233.97263,
+        565.72042
+      ],
+      "line": 30,
+      "text": "2.4.8.1 Rigid structures"
+    },
+    {
+      "bbox": [
+        125.99914,
+        575.20042,
+        486.00975,
+        585.76042
+      ],
+      "line": 31,
+      "text": "For rigid structures as defined in Sec 2.1.3, the gust-effect factor shall be taken"
+    },
+    {
+      "bbox": [
+        125.99914,
+        589.24042,
+        288.50322,
+        599.80042
+      ],
+      "line": 32,
+      "text": "as 0.85 or calculated by the formula:"
+    },
+    {
+      "bbox": [
+        245.87994,
+        606.72442,
+        287.38675,
+        614.28442
+      ],
+      "line": 33,
+      "text": "1³1.s(cid:7)´µ¶FR"
+    },
+    {
+      "bbox": [
+        198.00008,
+        615.16042,
+        462.05378,
+        625.72042
+      ],
+      "line": 34,
+      "text": ", 50.925 (6.2.6)"
+    },
+    {
+      "bbox": [
+        249.23949,
+        618.72442,
+        283.92516,
+        626.28442
+      ],
+      "line": 35,
+      "text": "1³1.s(cid:7)·µ¶F"
+    },
+    {
+      "bbox": [
+        231.72012,
+        633.24442,
+        240.40916,
+        640.80442
+      ],
+      "line": 36,
+      "text": "1="
+    },
+    {
+      "bbox": [
+        245.52008,
+        627.72442,
+        257.20907,
+        640.56442
+      ],
+      "line": 37,
+      "text": "1»º"
+    },
+    {
+      "bbox": [
+        197.99931,
+        641.20042,
+        231.72451,
+        651.88042
+      ],
+      "line": 38,
+      "text": "./̅ 5O¸"
+    },
+    {
+      "bbox": [
+        233.99978,
+        644.64442,
+        237.99142,
+        652.32442
+      ],
+      "line": 39,
+      "text": "/̅"
+    },
+    {
+      "bbox": [
+        240.3599,
+        641.20042,
+        462.05401,
+        651.88042
+      ],
+      "line": 40,
+      "text": "¹ (6.2.7)"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0086-l0026-a92ca381ae9f.png",
+    "pdf_page": 86,
+    "pixel_bbox": [
+      367,
+      1370,
+      1506,
+      1524
+    ],
+    "pixels": [
+      1139,
+      154
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "47a291e35f26801e09151c05733f7f710269403d67b5c300f6b86b381f759917",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    456.88052,
+    501.84,
+    507.80052
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.4.7.2"
+  ],
+  "transcription_status": "not_transcribed"
+}

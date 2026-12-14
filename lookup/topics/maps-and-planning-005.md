@@ -1,0 +1,9 @@
+# maps-and-planning
+
+- [৩.৭.৬.২ সাধারণ নির্দেশনা · General policies direct lookup to Figures 3.15 and 3.16](../records/ad/ad044e15f6abe3ba70d448fc43a5aed0eccaacb017d0e0207c02d01d64948c54.json) · `dap:2022-2035:v1:reviewed-context:3.7.6.2`
+- [৩.৯.১ বিশেষ গুরুত্বপূর্ণ স্থাপনা (Key Point Installations কেপিআই-KPI) · The printed KPI Security Policy 2013 overlay is classified by the designated facility and distance from…](../records/02/026e39b3ed7c889843f750c108afe2982841f59f8ac4f704f5c4e2efa7b93dd6.json) · `dap:2022-2035:v1:reviewed-context:3.9.1`
+- [৩.৯.২ ঐতিহ্যবাহী নিদর্শন (Heritage Site) · The source cites Building Rules 2008 sub-rule 61 and a 6 September 2020 gazette listing 74 heritage…](../records/28/28338fadc2269ccf74a841ec5325d321d191e8042649870ab18f046c07649b92.json) · `dap:2022-2035:v1:reviewed-context:3.9.2`
+- [৩.৯.৩ হাতিরঝিল প্রকল্প সংলগ্ন এলাকার নির্দেশনা · The Hatirjheel adjoining area extends approximately 300 m from the project boundary wall](../records/7a/7adaccc1b515f5e7a884c14b64b30e6d79a82e2c464a1e3de2ff53a0a2265261.json) · `dap:2022-2035:v1:reviewed-context:3.9.3`
+- [৩.৯.৪ হাজারীবাগ ট্যানারী শিল্প ও সংলগ্ন এলাকা · The source describes contamination around the Hazaribagh tannery area and a proposed regeneration study](../records/35/3555b325ee078975cc0f6c0bfe0523ea104b2b6465a31b772ff8a492c13c5cf0.json) · `dap:2022-2035:v1:reviewed-context:3.9.4`
+- [৪.২.২.২ ব্লকভিত্তিক উন্নয়নের সম্ভাব্য এলাকা · Candidate sites include TOD influence areas, terminals/stations, employment centres, aging public…](../records/cc/cc1c353e389d98d7db0a97d6c1114c8044d82eae50f3b50b11bc094c834950a3.json) · `dap:2022-2035:v1:reviewed-context:4.2.2.2`
+- [৪.৩.১.১ রাস্তার শ্রেণিক্রমভিত্তিক উন্নয়ন ও ব্যবস্থাপনা নির্দেশনা · The DAP identifies inter-regional, intra-regional, collector/distributor and local/access roads](../records/4a/4a75d40abbfcdfc7ae41079e7c760358275f4bfafeb677ff0c7ed6b1dbbc0f39.json) · `dap:2022-2035:v1:reviewed-context:4.3.1.1`

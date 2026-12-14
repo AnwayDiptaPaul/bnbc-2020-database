@@ -1,0 +1,42 @@
+# bnbc-part-06
+
+- [Structural Drawings and Material Specifications](../records/5d/5d56ee0ca97fd55828fa9a9a7a8a94dbffd229627a92aa74c2afe69b207002a4.json) · `bnbc:2020:p06:chapter:1:clause:1.9.3`
+- [Structural Framing Systems](../records/f5/f56febfea45c306d93a232fad8a3060e12f220da41183a23b724fdb8de663017.json) · `bnbc:2020:p06:chapter:1:clause:1.7.2`
+- [Structural system and configuration requirements](../records/5a/5ac52dc41dbb998ffa11563a41b0a06084f745e4a8a4d159a6a2852f4c80c8ca.json) · `bnbc:2020:p06:chapter:1:clause:1.5.4.3`
+- [Structural Systems](../records/81/817af8f1be763fb4f13c7877d6d8963be79bf770dc388b92e86e330e04a6c1e8.json) · `bnbc:2020:p06:chapter:1:clause:1.3`
+- [Struts, ties, and nodal zones shall be designed based on](../records/20/20e3ff3f57b289179c8c7b750945bb1ce6a85f76d6fb6beaf660df93aeb9fe21.json) · `bnbc:2020:p06:appendix:I:clause:I.2.6`
+- [Subassemblage Test Specimen](../records/38/3807ccf63ac82c3698e0d3e5552df8baac76268a033f5abb915e75aa38ccaa9c.json) · `bnbc:2020:p06:appendix:R:clause:R.4`
+- [Sway limitation](../records/ae/ae474af1deef00b847aedbe995b318b2622d1c90fdaa3af7407e71652e6f294b.json) · `bnbc:2020:p06:chapter:1:clause:1.5.6.2`
+- [Symbols](../records/db/db5e3af79a25951140ed84864587c993566b3fe4d7fd86bdebf4c42cc69d52c7.json) · `bnbc:2020:p06:appendix:P:clause:P.2`
+- [Symbols](../records/a3/a342d080f6200e9f4fefafaede414da3e0fe13c2c1ca198453fd66528a2d7067.json) · `bnbc:2020:p06:appendix:Q:clause:Q.2`
+- [Symbols](../records/6f/6fe4f164b7b1e9afc723ec6f9f3cf4fffe869a9fb705069a59360e83e435bc70.json) · `bnbc:2020:p06:appendix:R:clause:R.2`
+- [Symbols and Notation](../records/d6/d64ef1d811ccfe1ba2004cc86ad8f159000833924eb5d0f4dc0effff5f2a1e6b.json) · `bnbc:2020:p06:chapter:1:clause:1.1.3`
+- [Tack Welds](../records/8e/8e0f9ff2459a6c2517f52b049c6d12193d4772927c6f4967be4a0f4ac15b687a.json) · `bnbc:2020:p06:appendix:S:clause:S.7.4`
+- [Temperature Cone](../records/e5/e5fce6db3b1d0614e161f5e75677a3c9b21244bd32f3d0290e4eeabc25acf370.json) · `bnbc:2020:p06:appendix:D:clause:D.7.7`
+- [Tension Testing Requirements](../records/24/24650b0f98bb3387bdeaf719e617edd5c5ec2bb9de70d9a5d0d0f26ad4bb926d.json) · `bnbc:2020:p06:appendix:R:clause:R.8.1`
+- [Tension Testing Requirements for Structural Steel](../records/f2/f25e31180c5eda1279a14bb2bbc7c9e4689d5992395a9abbc9213a503b632cf7.json) · `bnbc:2020:p06:appendix:Q:clause:Q.8.1`
+- [Test Conditions](../records/74/7483540c21e288b0f2832136ff0fedbf635b11e0ee3552cbe5dd72393ff975cb.json) · `bnbc:2020:p06:appendix:T:clause:T.2`
+- [Test Control](../records/c2/c2f9b85ab7ca696b82f3429c840da03c017a405502d9f59b407032b4a2ed54c8.json) · `bnbc:2020:p06:appendix:R:clause:R.6.2`
+- [Test Reporting Requirements](../records/6f/6fa2fff5883d4ed39c68b1e5b082c10b1e2d71e0358ffc094684e6e130e9d104.json) · `bnbc:2020:p06:appendix:Q:clause:Q.9`
+- [Test Reporting Requirements](../records/d4/d432e7487c78b483c4f8ae0eb5a07d5eff3e8632c14d9a708aa3e7096c6aa770.json) · `bnbc:2020:p06:appendix:R:clause:R.9`
+- [Test Specimens](../records/2e/2efaaa27b938633b7dbc2fbd2076d93c105a3924f2eda570f5dd6f02a084499e.json) · `bnbc:2020:p06:appendix:T:clause:T.3`
+- [Test Subassemblage Requirements](../records/45/45f4f907ae1cc0ed8fcef843d92b8b71cb282955c8e69ba69db00bfcd8bbb5a6.json) · `bnbc:2020:p06:appendix:Q:clause:Q.4`
+- [Testing Requirements](../records/3d/3d8cf3c44c852970821fcf78a163defab3ed75ff591496e6636dd28a604fc853.json) · `bnbc:2020:p06:appendix:N:clause:N.3`
+- [The angle, θ, between the axes of any strut and any tie entering a single node](../records/a8/a8928f5048022bc2f377b6645428720a912f1cadac6130f8d7c242ea50a743d1.json) · `bnbc:2020:p06:appendix:I:clause:I.2.5`
+- [The area of horizontal shear reinforcement shall not be less than 0.0025](../records/33/33e2b43dbf2e9fb4f4a9694083a4835a6ee5779772221c8a37f361a5acd3b175.json) · `bnbc:2020:p06:appendix:J:clause:J.8.4.10`
+- [The basic concrete breakout strength of a single anchor in tension in cracked](../records/1e/1ebc01dc9014d9cc75376863f755c362251e9c89b9bfd6f3b2be29bd5e375395.json) · `bnbc:2020:p06:appendix:K:clause:K.5.2.2`
+- [The calculated effective compressive stress, f , on a face of a nodal zone due to](../records/09/099fce7192d19a4aca9abb465be6cce82ec97ac565131bf01e7bf2cf592bced8.json) · `bnbc:2020:p06:appendix:I:clause:I.5.2`
+- [The compressive stress developed in compression reinforcement of doubly](../records/b8/b8d5c0d98a37bfbeb5e8ad6e1b18beef43eaaeb592b2db22f3c4446cb571ef1e.json) · `bnbc:2020:p06:appendix:J:clause:J.1.3.7`
+- [The design assumptions specified in Sec J.1.3 are valid for this section.](../records/8f/8fb13ebef523a9b5268671b2290fe3ead38ced67420311770535f7c61ab1c98f.json) · `bnbc:2020:p06:appendix:J:clause:J.3.2.1`
+- [The design of continuous deep beams for shear shall be based on Sections](../records/8d/8d6a1c7c1f3a63e44ef98d39d3d4bdc2391c1b1370f3865b9f62897a1671eff0.json) · `bnbc:2020:p06:appendix:J:clause:J.8.4.3`
+- [The design of simply supported deep beams for shear shall be based on Sec](../records/fb/fb705d9794211df4de6131d6e121017e575cb0fb523199fd794f376eaa0b59a1.json) · `bnbc:2020:p06:appendix:J:clause:J.8.4.2`
+- [The design shear force shall not exceed the sum of the shear strength provided](../records/70/70ab3f219bfe0cfee9932ddbac2f81b4029df80fa22b97502b284b2c86cce486.json) · `bnbc:2020:p06:appendix:J:clause:J.2.7.1`
+- [The design strength of anchors associated with concrete failure modes shall be](../records/0f/0fd96e5672a9e3b968b18563faacb1bd3aa183f0697b76905d6241a06dbc4895.json) · `bnbc:2020:p06:appendix:K:clause:K.3.3.3`
+- [The design strength of anchors shall equal or exceed the largest required](../records/10/10321b7bd6c6b9a956c4cd02152ec826096a25dcaf5ea94114dc2981a27b70ee.json) · `bnbc:2020:p06:appendix:K:clause:K.3.2`
+- [The dimensions of the struts, ties, and nodal zones shall be taken into account in](../records/a5/a51badaa0c25bbdd993a916a4259b596a1be42c1df913df5c1e7dd8e9e8aca3f.json) · `bnbc:2020:p06:appendix:I:clause:I.2.3`
+- [The effect of reinforcement provided to restrain the concrete breakout shall be](../records/87/87b4fc16ceccfb31203ea2ed7048bfd2f3164c919a7178c04a9ec1e4d43dca93.json) · `bnbc:2020:p06:appendix:K:clause:K.4.2.1`
+- [The effective compressive strength of the concrete, f , in a strut shall be taken as](../records/be/befbc6d69c071a7910a309ea0b97811408abe1477a2c94a7d896fc3e44f09a34.json) · `bnbc:2020:p06:appendix:I:clause:I.3.2`
+- [The effective depth, d, of a beam or slab shall be taken as the distance from the](../records/24/2493c496723e1de813c34520b5513511ea9059a7a1cae7082cf6dbdd51d32488.json) · `bnbc:2020:p06:appendix:J:clause:J.2.4.3`
+- [The Electric Penetrometer](../records/bf/bf9a93e13d8d216b5f9503ceeacf7c6642d01542b994e5ccd02c23567d68f53f.json) · `bnbc:2020:p06:appendix:D:clause:D.7.4`
+- [The empirical expressions of forces and moments given above provide](../records/c1/c196d338944f58ac16e6ebac3345d7680e4b3c7a2dad97bde001e3e0706fa5fa.json) · `bnbc:2020:p06:appendix:M:clause:M.1.3.2`
+- [The following equations are applicable to singly and doubly reinforced](../records/d4/d45af4280c35b4059deb6ac49f7e15ef2a80ba844a9219a3b99be4e8d11e4957.json) · `bnbc:2020:p06:appendix:J:clause:J.2.6.1`

@@ -1,0 +1,1330 @@
+{
+  "clean_text": "4372 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nPART VI\nAppendix Q\nQualifying Cyclic Tests of Beam-to-Column and\nLink-to-Column Connections\nQ.1 Scope\nThis Appendix includes requirements for qualifying cyclic tests of beam-to-\ncolumn moment connections in special and intermediate moment frames and link-\nto-column connections in eccentrically braced frames, when required in these\nProvisions. The purpose of the testing described in this Appendix is to provide\nevidence that a beam-to-column connection or a link-to-column connection satisfies\nthe requirements for strength and interstory drift angle or link rotation angle in these\nProvisions. Alternative testing requirements are permitted when approved by the\nengineer of record and the authority having jurisdiction.\nThis Appendix provides minimum recommendations for simplified test conditions.\nQ.2 Symbols\nThe numbers in parentheses after the definition of a symbol refers to the Section\nnumber in which the symbol is first used.\n Interstory drift angle (Q.6)\nγtotal Total link rotation angle (Q.6)\nQ.3 Definitions\nComplete loading cycle: A cycle of rotation taken from zero force to zero force,\nincluding one positive and one negative peak.\nInterstory drift angle: Interstory displacement divided by story height, radians.\nInelastic rotation: The permanent or plastic portion of the rotation angle between a\nbeam and the column or between a link and the column of the test specimen,\nmeasured in radians. The inelastic rotation shall be computed based on an\nanalysis of test specimen deformations. Sources of inelastic rotation include\nyielding of members, yielding of connection elements and connectors, and slip\nbetween members and connection elements. For beam-to-column moment\nconnections in special and intermediate moment frames, inelastic rotation is\ncomputed based upon the assumption that inelastic action is concentrated at a single\npoint located at the intersection of the centerline of the beam with the centerline of\nthe column. For link-to-column connections in eccentrically braced frames,\ninelastic rotation shall be computed based upon the assumption that inelastic action\nis concentrated at a single point located at the intersection of the centerline of the link\nwith the face of the column.\nPrototype : The connections, member sizes, steel properties, and other design,\ndetailing, and construction features to be used in the actual building frame.\nBNBC 2020 Part VI Appendix",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        144.3599,
+        67.59078,
+        399.50523,
+        78.87078
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            67.59078,
+            399.50523,
+            78.87078
+          ],
+          "font": "XXRQHY+SutonnyMJ",
+          "size": 11.28,
+          "text": "4372evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "XXRQHY+SutonnyMJ",
+          "size": 11.28
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "4372 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        424.91982,
+        91.69405,
+        467.1078,
+        102.07105
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            424.91982,
+            91.69405,
+            467.1078,
+            102.07105
+          ],
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 10.377,
+          "text": "PARTVI"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 10.377
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "PART VI"
+    },
+    {
+      "bbox": [
+        413.39975,
+        103.81405,
+        467.17268,
+        114.19105
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            413.39975,
+            103.81405,
+            467.17268,
+            114.19105
+          ],
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 10.377,
+          "text": "AppendixQ"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 10.377
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Appendix Q"
+    },
+    {
+      "bbox": [
+        253.56002,
+        116.05405,
+        465.7047,
+        126.43135
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            253.56002,
+            116.05405,
+            465.7047,
+            126.43135
+          ],
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 10.377,
+          "text": "QualifyingCyclicTestsofBeam-to-Columnand"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 40,
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 10.377
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "Qualifying Cyclic Tests of Beam-to-Column and"
+    },
+    {
+      "bbox": [
+        336.23961,
+        128.17435,
+        465.77674,
+        138.55135
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            336.23961,
+            128.17435,
+            465.77674,
+            138.55135
+          ],
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 10.377,
+          "text": "Link-to-ColumnConnections"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 10.377
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "Link-to-Column Connections"
+    },
+    {
+      "bbox": [
+        144.35988,
+        153.33113,
+        187.98741,
+        162.69313
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35988,
+            153.33113,
+            187.98741,
+            162.69313
+          ],
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 9.362,
+          "text": "Q.1Scope"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 9.362
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "Q.1 Scope"
+    },
+    {
+      "bbox": [
+        144.3599,
+        173.49103,
+        465.70128,
+        182.85303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            173.49103,
+            465.70128,
+            182.85303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "ThisAppendixincludesrequirementsforqualifyingcyclictestsofbeam-to-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "This Appendix includes requirements for qualifying cyclic tests of beam-to-"
+    },
+    {
+      "bbox": [
+        144.3599,
+        186.57103,
+        465.70054,
+        195.93303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            186.57103,
+            465.70054,
+            195.93303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "columnmomentconnectionsinspecialandintermediatemomentframesandlink-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "column moment connections in special and intermediate moment frames and link-"
+    },
+    {
+      "bbox": [
+        144.3599,
+        199.77103,
+        465.65738,
+        209.13303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            199.77103,
+            465.65738,
+            209.13303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "to-columnconnectionsineccentricallybracedframes,whenrequiredinthese"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "to-column connections in eccentrically braced frames, when required in these"
+    },
+    {
+      "bbox": [
+        144.3599,
+        212.97103,
+        465.53745,
+        222.33303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            212.97103,
+            465.53745,
+            222.33303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "Provisions.ThepurposeofthetestingdescribedinthisAppendixistoprovide"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "Provisions. The purpose of the testing described in this Appendix is to provide"
+    },
+    {
+      "bbox": [
+        144.3599,
+        226.05103,
+        465.61967,
+        235.41303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            226.05103,
+            465.61967,
+            235.41303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "evidencethatabeam-to-columnconnectionoralink-to-columnconnectionsatisfies"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "evidence that a beam-to-column connection or a link-to-column connection satisfies"
+    },
+    {
+      "bbox": [
+        144.3599,
+        239.25103,
+        465.657,
+        248.61303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            239.25103,
+            465.657,
+            248.61303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "therequirementsforstrengthandinterstorydriftangleorlinkrotationangleinthese"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "the requirements for strength and interstory drift angle or link rotation angle in these"
+    },
+    {
+      "bbox": [
+        144.3599,
+        252.45103,
+        465.53795,
+        261.81303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            252.45103,
+            465.53795,
+            261.81303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "Provisions.Alternativetestingrequirementsarepermittedwhenapprovedbythe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "Provisions. Alternative testing requirements are permitted when approved by the"
+    },
+    {
+      "bbox": [
+        144.3599,
+        265.53103,
+        354.52925,
+        274.89303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            265.53103,
+            354.52925,
+            274.89303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "engineerofrecordandtheauthorityhavingjurisdiction."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 50,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "engineer of record and the authority having jurisdiction."
+    },
+    {
+      "bbox": [
+        144.3599,
+        284.37103,
+        453.88613,
+        293.73303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            284.37103,
+            453.88613,
+            293.73303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "ThisAppendixprovidesminimumrecommendationsforsimplifiedtestconditions."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "This Appendix provides minimum recommendations for simplified test conditions."
+    },
+    {
+      "bbox": [
+        144.3599,
+        307.00618,
+        212.07333,
+        318.21303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            307.00618,
+            159.45079,
+            317.38318
+          ],
+          "font": "EIGORJ+Calibri,Bold",
+          "size": 10.377,
+          "text": "Q.2"
+        },
+        {
+          "bbox": [
+            178.19948,
+            308.85103,
+            212.07333,
+            318.21303
+          ],
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 9.362,
+          "text": "Symbols"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 9.362
+        },
+        {
+          "characters": 3,
+          "font": "EIGORJ+Calibri,Bold",
+          "size": 10.377
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "Q.2 Symbols"
+    },
+    {
+      "bbox": [
+        144.3589,
+        326.85103,
+        465.82304,
+        336.21303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3589,
+            326.85103,
+            465.82304,
+            336.21303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "ThenumbersinparenthesesafterthedefinitionofasymbolreferstotheSection"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "The numbers in parentheses after the definition of a symbol refers to the Section"
+    },
+    {
+      "bbox": [
+        144.35932,
+        339.21103,
+        299.68999,
+        348.57303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35932,
+            339.21103,
+            299.68999,
+            348.57303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "numberinwhichthesymbolisfirstused."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "number in which the symbol is first used."
+    },
+    {
+      "bbox": [
+        156.39267,
+        356.97045,
+        286.78767,
+        366.33319
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            156.39267,
+            356.97045,
+            164.4578,
+            366.33319
+          ],
+          "font": "QFLSJM+Symbol",
+          "size": 9.36274,
+          "text": ""
+        },
+        {
+          "bbox": [
+            186.71931,
+            356.97103,
+            286.78767,
+            366.33303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "Interstorydriftangle(Q.6)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 25,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        },
+        {
+          "characters": 1,
+          "font": "QFLSJM+Symbol",
+          "size": 9.36274
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": " Interstory drift angle (Q.6)"
+    },
+    {
+      "bbox": [
+        158.8799,
+        373.38308,
+        299.38917,
+        384.61508
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            158.8799,
+            373.38308,
+            163.2969,
+            384.61508
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 11.232,
+          "text": "γ"
+        },
+        {
+          "bbox": [
+            163.31996,
+            374.8526,
+            180.45358,
+            384.2126
+          ],
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 9.36,
+          "text": "total"
+        },
+        {
+          "bbox": [
+            186.71981,
+            374.85103,
+            299.38917,
+            384.21303
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "Totallinkrotationangle(Q.6)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 9.36
+        },
+        {
+          "characters": 1,
+          "font": "DYVDIL+TimesNewRoman,Italic",
+          "size": 11.232
+        },
+        {
+          "characters": 27,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "γtotal Total link rotation angle (Q.6)"
+    },
+    {
+      "bbox": [
+        144.35914,
+        399.21103,
+        222.0316,
+        408.57303
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35914,
+            399.21103,
+            222.0316,
+            408.57303
+          ],
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 9.362,
+          "text": "Q.3Definitions"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "ALMQSZ+TimesNewRoman,Bold",
+          "size": 9.362
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "Q.3 Definitions"
+    },
+    {
+      "bbox": [
+        144.3599,
+        420.21093,
+        465.52531,
+        429.57293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            420.21093,
+            465.52531,
+            429.57293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "Completeloadingcycle:Acycleofrotationtakenfromzeroforcetozeroforce,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "Complete loading cycle: A cycle of rotation taken from zero force to zero force,"
+    },
+    {
+      "bbox": [
+        144.3599,
+        433.41093,
+        315.41453,
+        442.77293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            433.41093,
+            315.41453,
+            442.77293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "includingonepositiveandonenegativepeak."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 39,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "including one positive and one negative peak."
+    },
+    {
+      "bbox": [
+        144.3599,
+        452.13093,
+        438.52076,
+        461.49293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            452.13093,
+            438.52076,
+            461.49293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "Interstorydriftangle:Interstorydisplacementdividedbystoryheight,radians."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "Interstory drift angle: Interstory displacement divided by story height, radians."
+    },
+    {
+      "bbox": [
+        144.3599,
+        469.41093,
+        465.53793,
+        478.77293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            469.41093,
+            465.53793,
+            478.77293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "Inelasticrotation:Thepermanentorplasticportionoftherotationanglebetweena"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "Inelastic rotation: The permanent or plastic portion of the rotation angle between a"
+    },
+    {
+      "bbox": [
+        144.35491,
+        480.69093,
+        465.64434,
+        490.05293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35491,
+            480.69093,
+            465.64434,
+            490.05293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "beamandthecolumnorbetweenalinkandthecolumnofthetestspecimen,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "beam and the column or between a link and the column of the test specimen,"
+    },
+    {
+      "bbox": [
+        144.3599,
+        491.97093,
+        465.70072,
+        501.33293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            491.97093,
+            465.70072,
+            501.33293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "measuredinradians.Theinelasticrotationshallbecomputedbasedonan"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "measured in radians. The inelastic rotation shall be computed based on an"
+    },
+    {
+      "bbox": [
+        144.3599,
+        503.25093,
+        465.53775,
+        512.61293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            503.25093,
+            465.53775,
+            512.61293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "analysisoftestspecimendeformations.Sourcesofinelasticrotationinclude"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "analysis of test specimen deformations. Sources of inelastic rotation include"
+    },
+    {
+      "bbox": [
+        144.3599,
+        514.53093,
+        465.69662,
+        523.89293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            514.53093,
+            465.69662,
+            523.89293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "yieldingofmembers,yieldingofconnectionelementsandconnectors,andslip"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "yielding of members, yielding of connection elements and connectors, and slip"
+    },
+    {
+      "bbox": [
+        144.35491,
+        525.81093,
+        465.66636,
+        535.17293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35491,
+            525.81093,
+            465.66636,
+            535.17293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "betweenmembersandconnectionelements.Forbeam-to-columnmoment"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "between members and connection elements. For beam-to-column moment"
+    },
+    {
+      "bbox": [
+        144.3599,
+        537.09093,
+        465.62364,
+        546.45293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            537.09093,
+            465.62364,
+            546.45293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "connectionsinspecialandintermediatemomentframes,inelasticrotationis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "connections in special and intermediate moment frames, inelastic rotation is"
+    },
+    {
+      "bbox": [
+        144.3599,
+        548.37093,
+        465.53428,
+        557.73293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3599,
+            548.37093,
+            465.53428,
+            557.73293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "computedbasedupontheassumptionthatinelasticactionisconcentratedatasingle"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "computed based upon the assumption that inelastic action is concentrated at a single"
+    },
+    {
+      "bbox": [
+        144.35591,
+        559.65093,
+        465.581,
+        569.01293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.35591,
+            559.65093,
+            465.581,
+            569.01293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "pointlocatedattheintersectionofthecenterlineofthebeamwiththecenterlineof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 72,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "point located at the intersection of the centerline of the beam with the centerline of"
+    },
+    {
+      "bbox": [
+        144.3609,
+        570.93093,
+        465.64513,
+        580.29293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3609,
+            570.93093,
+            465.64513,
+            580.29293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "thecolumn.Forlink-to-columnconnectionsineccentricallybracedframes,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "the column. For link-to-column connections in eccentrically braced frames,"
+    },
+    {
+      "bbox": [
+        144.3609,
+        582.21093,
+        465.70231,
+        591.57293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3609,
+            582.21093,
+            465.70231,
+            591.57293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "inelasticrotationshallbecomputedbasedupontheassumptionthatinelasticaction"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "inelastic rotation shall be computed based upon the assumption that inelastic action"
+    },
+    {
+      "bbox": [
+        144.3609,
+        593.49093,
+        465.82181,
+        602.85293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3609,
+            593.49093,
+            465.82181,
+            602.85293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "isconcentratedatasinglepointlocatedattheintersectionofthecenterlineofthelink"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 76,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "is concentrated at a single point located at the intersection of the centerline of the link"
+    },
+    {
+      "bbox": [
+        144.3609,
+        604.77093,
+        249.53339,
+        614.13293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3609,
+            604.77093,
+            249.53339,
+            614.13293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "withthefaceofthecolumn."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "with the face of the column."
+    },
+    {
+      "bbox": [
+        144.3609,
+        622.53093,
+        465.52685,
+        631.89293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3609,
+            622.53093,
+            465.52685,
+            631.89293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "Prototype:Theconnections,membersizes,steelproperties,andotherdesign,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "Prototype : The connections, member sizes, steel properties, and other design,"
+    },
+    {
+      "bbox": [
+        144.3609,
+        634.77093,
+        425.20715,
+        644.13293
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.3609,
+            634.77093,
+            425.20715,
+            644.13293
+          ],
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362,
+          "text": "detailing,andconstructionfeaturestobeusedintheactualbuildingframe."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "NGQGNN+TimesNewRoman",
+          "size": 9.362
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "detailing, and construction features to be used in the actual building frame."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.00301,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.00301,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIAppendix"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 40,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Appendix"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 1324,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "4372 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021  PART VI Appendix Q Qualifying Cyclic Tests of Beam-to-Column and  Link-to-Column Connections Q.1 Scope This Appendix includes requirements for qualifying cyclic tests of beam-to-column moment connections in special and intermediate moment frames and link-to-column connections in eccentrically braced frames, when required in these Provisions. The purpose of the testing described in this Appendix is to provide evidence that a beam-to-column connection or a link-to-column connection satisfies the requirements for strength and interstory drift angle or link rotation angle in these Provisions. Alternative testing requirements are permitted when approved by the engineer of record and the authority having jurisdiction. This Appendix provides minimum recommendations for simplified test conditions. Q.2 Symbols The numbers in parentheses after the definition of a symbol refers to the Section number in which the symbol is first used.   Interstory drift angle (Q.6) totalγ Total link rotation angle (Q.6) Q.3 Definitions Complete loading cycle: A cycle of rotation taken from zero force to zero force, including one positive and one negative peak. Interstory drift angle: Interstory displacement divided by story height, radians. Inelastic rotation: The permanent or plastic portion of the rotation angle between a beam and the column or between a link and the column of the test specimen, measured in radians. The inelastic rotation shall be computed based on an analysis of test specimen deformations. Sources of inelastic rotation include yielding of members, yielding of connection elements and connectors, and slip between members and connection elements. For beam-to-column moment connections in special and intermediate moment frames, inelastic rotation is computed based upon the assumption that inelastic action is concentrated at a single point located at the intersection of the centerline of the beam with the centerline of the column. For link-to-column connections in eccentrically braced frames, inelastic rotation shall be computed based upon the assumption that inelastic action is concentrated at a single point located at the intersection of the centerline of the link with the face of the column. Prototype : The connections, member sizes, steel properties, and other design, detailing, and construction features to be used in the actual building frame. BNBC 2020Part VIAppendix",
+  "raw_text": "4372 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nPART VI\nAppendix Q\nQualifying Cyclic Tests of Beam-to-Column and\nLink-to-Column Connections\nQ.1 Scope\nThis Appendix includes requirements for qualifying cyclic tests of beam-to-\ncolumn moment connections in special and intermediate moment frames and link-\nto-column connections in eccentrically braced frames, when required in these\nProvisions. The purpose of the testing described in this Appendix is to provide\nevidence that a beam-to-column connection or a link-to-column connection satisfies\nthe requirements for strength and interstory drift angle or link rotation angle in these\nProvisions. Alternative testing requirements are permitted when approved by the\nengineer of record and the authority having jurisdiction.\nThis Appendix provides minimum recommendations for simplified test conditions.\nQ.2 Symbols\nThe numbers in parentheses after the definition of a symbol refers to the Section\nnumber in which the symbol is first used.\n Interstory drift angle (Q.6)\nγtotal Total link rotation angle (Q.6)\nQ.3 Definitions\nComplete loading cycle: A cycle of rotation taken from zero force to zero force,\nincluding one positive and one negative peak.\nInterstory drift angle: Interstory displacement divided by story height, radians.\nInelastic rotation: The permanent or plastic portion of the rotation angle between a\nbeam and the column or between a link and the column of the test specimen,\nmeasured in radians. The inelastic rotation shall be computed based on an\nanalysis of test specimen deformations. Sources of inelastic rotation include\nyielding of members, yielding of connection elements and connectors, and slip\nbetween members and connection elements. For beam-to-column moment\nconnections in special and intermediate moment frames, inelastic rotation is\ncomputed based upon the assumption that inelastic action is concentrated at a single\npoint located at the intersection of the centerline of the beam with the centerline of\nthe column. For link-to-column connections in eccentrically braced frames,\ninelastic rotation shall be computed based upon the assumption that inelastic action\nis concentrated at a single point located at the intersection of the centerline of the link\nwith the face of the column.\nPrototype : The connections, member sizes, steel properties, and other design,\ndetailing, and construction features to be used in the actual building frame.\nBNBC 2020 Part VI Appendix",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

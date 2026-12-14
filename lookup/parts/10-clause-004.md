@@ -1,0 +1,36 @@
+- [2.2.2 · Use of Combustible Materials](../records/74/74ab6fc47b8ad33ef5f02ace2397365e52bc47b851206189daf40b388cf54f73.json) · PDF 16
+- [2.2.2(a) · Use of Combustible Materials (a) · (a) On roofs of combustible construction, the](../records/81/819e17411e934084dea667ec30a60e9df9156942835ed303b716bcedbf389634.json) · PDF 16
+- [2.2.2(b) · Use of Combustible Materials (b) · (b) On roofs of any type of construction, roo](../records/12/12c5883bcffe267e069e9ba53fe85e65710917718580849d8b1ba7448b82e2e5.json) · PDF 16
+- [2.2.2(c) · Use of Combustible Materials (c) · (c) On walls of combustible construction, wal](../records/8b/8b53132bf26dc37000ee49220143c4afccf7d755cf5ea8c4ae48f587725a65aa.json) · PDF 16
+- [2.2.3 · Anchorage](../records/f3/f3e0e76440469dae6cfe5b5f0ea3e032248d8a9f54b4f3b76877524e9d86af8c.json) · PDF 17
+- [2.2.4 · Display Surfaces](../records/c4/c46c04eb4f83e88810893c8d940efa4e74c9cf399d8b125f06ef2e853e54d24a.json) · PDF 17
+- [2.2.5 · Approved Plastics](../records/30/30034e63e0a294204d99d9020f0c24fb16f08e5e870d4710fbaac304f5b6531c.json) · PDF 17
+- [2.2.6 · Draining Arrangements](../records/0f/0f82e4cca2272a01e955fa749ec9b6ee2bebe85b56d1bdb4fbb7ea1ef241ce8e.json) · PDF 17
+- [2.3 · Use of Glass In Signs](../records/31/31f49d907567de729a550ddff6f6582336f46bc872c232f83d190c9bb562eaaa.json) · PDF 18
+- [2.4 · Servicing Devices](../records/ef/ef9cd858179558f10a32026391ede948a1077b05248959f003ccca8dd56e877a.json) · PDF 18
+- [2.5 · Interference by Signs](../records/51/51d19c880c231e0b129476466906b2ff6c4c94fe8f0f50120a68370e26d91566.json) · PDF 18
+- [2.6 · Hours of Operations](../records/9e/9ecc2a0a2b2ea6f65618c403625f07da3d9ce859be7bbf628b4d0f77caaf8e0a.json) · PDF 18
+- [3.1 · Electric Signs](../records/0a/0a5983150a342452e65ff0b9e4211f9ffc8d07a0ed104044c88e6359b997ce0d.json) · PDF 19
+- [3.1.1 · Materials](../records/a9/a9be9391d387a4bca9ee1d26d4ec8196674436699771240c58b6c0669323d567.json) · PDF 19
+- [3.1.2 · Location](../records/e4/e4adfd1b51a3c4df9516ff8d4164cefb4712db3ef6945bbf3385910c6eecbb1b.json) · PDF 19
+- [3.1.3 · Installation](../records/f2/f2cd8fc2d973fcbfce05e4dc3adaf1f45bf3e5ee912326940bba5c2726c93e62.json) · PDF 19
+- [3.1.4 · Illumination](../records/cc/cc1486c3a3b2ff6e2f480cb8d0ee651374ad1b070f86d76c9ccb783464d9dca4.json) · PDF 19
+- [3.1.5 · Operational Hours](../records/85/852141ea0d24c48d7c07fdfb243e0b65ddb8b3d8492f6b08ff77d58279c70a0a.json) · PDF 19
+- [3.2 · Ground Sign](../records/73/7303bc26fc8bead9809ab582307587dee5a017c0e502ce1763e596b0d5c36de0.json) · PDF 19
+- [3.2.1 · Material](../records/a9/a93dcd8663f07f063aeb3853ba47f89646cd337e6e796de77cd8c68f22778e69.json) · PDF 19
+- [3.2.2 · Height](../records/17/1707dee6d845cf56a6df7c82d4a0a14533df01a0daf2dd468ea97571a5e840ed.json) · PDF 19
+- [3.2.3 · Design](../records/5f/5f4d8e1bf5eb5fdb994c1a06bf3ae074f3253ee616bf05a7680442ac12072491.json) · PDF 19
+- [3.2.4 · Clearance](../records/3e/3e72d76a482838b6d079e1dd5fb824594cd81ce2cbe8ea354ce96e608ca739ea.json) · PDF 20
+- [3.2.5 · Visual Obstruction](../records/35/3528e6c4d9d4fa36cc50fc7978336599591f44ade22ad9c0978e1aa1bea474a9.json) · PDF 20
+- [3.3 · Roof Signs](../records/ba/bacf2f3d1f77aeefba2d62971e890e05c66be949bde91ea076f49c159881adb1.json) · PDF 20
+- [3.3.1 · Material](../records/7e/7efa40a446f121be72826f8336b4bd385b01a6f1d78a4a7949e6c4e027a59eca.json) · PDF 20
+- [3.3.2 · Design](../records/23/23c9c8bd056454b2220591fe0f29384722154a83c9c43093ff9ea43c5ae26c25.json) · PDF 20
+- [3.3.3 · Clearance](../records/b2/b237ddf7de20d5181c0339c76e3f483393dae973b1c6a94c9d67f6f5cec6be5d.json) · PDF 20
+- [3.3.4 · Projection](../records/9d/9d985a1eee1caedcda8166f45b297696ce295eb1e356912712ca2967a466944b.json) · PDF 20
+- [3.4 · Projecting Signs](../records/55/55b862f1e46247d1808b3db4a4173a1af0def23aa608988124f1802b518ac41c.json) · PDF 20
+- [3.4.1 · Material](../records/b2/b2835a24dbeaafdd417c4ee30719d715efed3b0d9c6ac878a6fbefddef1daea1.json) · PDF 20
+- [3.4.2 · Design](../records/28/28b626fb990c7a94237bcf26f87c40b8ba84aa6fa73013bbc8a3398645ca3b80.json) · PDF 20
+- [3.4.3 · Height and Clearance](../records/06/065e2fdad06320f29a64c1e67ed6abc5022d983f351c3cdecaca819cb276cf23.json) · PDF 21
+- [3.4.4 · Projection](../records/db/db473979d7c4445b26e1d509a7818f9989b268a64385277512bc966403317015.json) · PDF 21
+- [3.4.5 · Attachment](../records/de/de1e441de1174cc976b3b7355feba509b7234fa5960de512fad92b2dbc5ff2e2.json) · PDF 21
+- [3.4.6 · Visual Obstruction](../records/69/6961d36ad5bfedd8530b1caea4ca5e3fefc522adae57e5909b1853e1b64a1bd4.json) · PDF 21

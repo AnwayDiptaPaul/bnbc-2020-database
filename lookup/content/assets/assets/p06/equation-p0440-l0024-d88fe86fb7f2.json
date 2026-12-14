@@ -1,0 +1,303 @@
+{
+  "bbox": [
+    241.0799,
+    360.8306,
+    450.13471,
+    372.48068
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 24,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.6.10b:at:pdf-0440-line-0024",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.6.10b",
+  "official_reference_id": "bnbc:2020:p06:equation:6.6.10b",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 440,
+  "raw_line_sha256": "fb69fcc245c5b4f9e53e9c803237cb36711206b7c330b3117eda516c84dfc112",
+  "raw_page": "raw/part-06/page-0440.json",
+  "raw_page_sha256": "43d89c05b479118a7d1891a7da9e42624d29f798d1f19a64e40b0491e216bdb1",
+  "raw_text": "1.4y(cid:27)0 (6.6.10b)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.99991,
+        271.1907,
+        485.90363,
+        281.7507
+      ],
+      "line": 16,
+      "text": "6.3.5.1 At every section of a flexural member where tensile reinforcement is"
+    },
+    {
+      "bbox": [
+        125.99991,
+        284.1507,
+        486.11019,
+        294.7107
+      ],
+      "line": 17,
+      "text": "required by analysis, except as provided in Sections 6.3.5.2 to 6.3.5.4, provided"
+    },
+    {
+      "bbox": [
+        125.99791,
+        297.1106,
+        403.61027,
+        307.6707
+      ],
+      "line": 18,
+      "text": "shall not be less than that given by Equations 6.6.10a and 6.6.10b."
+    },
+    {
+      "bbox": [
+        434.16329,
+        292.31358,
+        444.53159,
+        302.87358
+      ],
+      "line": 19,
+      "text": "-(cid:4)"
+    },
+    {
+      "bbox": [
+        267.71943,
+        319.2734,
+        269.13585,
+        325.7534
+      ],
+      "line": 20,
+      "text": "′"
+    },
+    {
+      "bbox": [
+        241.07914,
+        326.66372,
+        450.14013,
+        339.4706
+      ],
+      "line": 21,
+      "text": "².q(cid:29)Þ`± (6.6.10a)"
+    },
+    {
+      "bbox": [
+        198.00015,
+        337.06772,
+        290.91126,
+        348.10772
+      ],
+      "line": 22,
+      "text": "-(cid:4),fgh = y^0"
+    },
+    {
+      "bbox": [
+        251.2799,
+        342.62372,
+        259.08927,
+        350.80244
+      ],
+      "line": 23,
+      "text": "`Ï"
+    },
+    {
+      "bbox": [
+        241.0799,
+        360.8306,
+        450.13471,
+        372.48068
+      ],
+      "line": 24,
+      "text": "1.4y(cid:27)0 (6.6.10b)"
+    },
+    {
+      "bbox": [
+        198.00093,
+        368.98772,
+        238.03161,
+        380.02772
+      ],
+      "line": 25,
+      "text": "-(cid:4),fgh ="
+    },
+    {
+      "bbox": [
+        251.16011,
+        374.52068,
+        256.63099,
+        384.48068
+      ],
+      "line": 26,
+      "text": "(cid:6)"
+    },
+    {
+      "bbox": [
+        125.99899,
+        386.1506,
+        486.05078,
+        396.7106
+      ],
+      "line": 27,
+      "text": "6.3.5.2 For statically determinate members with a flange in tension, shall not"
+    },
+    {
+      "bbox": [
+        125.99192,
+        394.31348,
+        486.11412,
+        409.6706
+      ],
+      "line": 28,
+      "text": "be less than the value given by Equations 6.6.10, except that - is(cid:4) ,freghplaced by"
+    },
+    {
+      "bbox": [
+        125.99641,
+        412.1906,
+        358.27413,
+        422.7506
+      ],
+      "line": 29,
+      "text": "either or the width of flange, whichever is smaller."
+    },
+    {
+      "bbox": [
+        408.47967,
+        407.27348,
+        419.93195,
+        417.83348
+      ],
+      "line": 30,
+      "text": "y^"
+    },
+    {
+      "bbox": [
+        152.15501,
+        420.35348,
+        169.49169,
+        430.91348
+      ],
+      "line": 31,
+      "text": "2y^"
+    },
+    {
+      "bbox": [
+        125.99983,
+        431.1505,
+        486.16863,
+        441.7106
+      ],
+      "line": 32,
+      "text": "6.3.5.3 If, at every section, provided is at least one-third greater than that"
+    },
+    {
+      "bbox": [
+        125.99874,
+        439.31338,
+        486.09055,
+        454.6705
+      ],
+      "line": 33,
+      "text": "required by analysis, the requi - re(cid:4)ments of Sections 6.3.5.1 and 6.3.5.2 need not be"
+    },
+    {
+      "bbox": [
+        125.99882,
+        457.1905,
+        159.59859,
+        467.7505
+      ],
+      "line": 34,
+      "text": "applied."
+    },
+    {
+      "bbox": [
+        125.99882,
+        475.3105,
+        486.12106,
+        485.8705
+      ],
+      "line": 35,
+      "text": "6.3.5.4 For structural slabs and footings including raft that help support the structure"
+    },
+    {
+      "bbox": [
+        125.99882,
+        487.3105,
+        485.87858,
+        497.8705
+      ],
+      "line": 36,
+      "text": "vertically of uniform thickness, in the direction of the span shall be the same"
+    },
+    {
+      "bbox": [
+        125.99882,
+        495.47338,
+        486.15594,
+        509.8705
+      ],
+      "line": 37,
+      "text": "as that required by Sec 8.1.11. - M(cid:4),faxghimum spacing of this reinforcement shall not"
+    },
+    {
+      "bbox": [
+        125.99817,
+        511.3105,
+        320.23151,
+        521.8705
+      ],
+      "line": 38,
+      "text": "exceed three times the thickness, nor 450 mm."
+    },
+    {
+      "bbox": [
+        125.99817,
+        528.91978,
+        473.51121,
+        539.8705
+      ],
+      "line": 39,
+      "text": "6.3.6 Distribution of Flexural Reinforcement in One-Way Slabs and Beams"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0440-l0024-d88fe86fb7f2.png",
+    "pdf_page": 440,
+    "pixel_bbox": [
+      367,
+      1010,
+      1506,
+      1166
+    ],
+    "pixels": [
+      1139,
+      156
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "1fd0c67c55debfc0fb74323397508cd4ae6182fcd3458de863ea6cd3dadbfafb",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    336.8306,
+    501.84,
+    388.48068
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.3.5.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

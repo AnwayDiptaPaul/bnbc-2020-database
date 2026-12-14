@@ -1,0 +1,253 @@
+{
+  "bbox": [
+    235.68111,
+    197.6216,
+    486.07569,
+    213.12234
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 8,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.276:at:pdf-0931-line-0008",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.276",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.276",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 931,
+  "raw_line_sha256": "eb90105740ec1c64f297467915db24d4c4bd99d7ace4e4bfd9311366841cd829",
+  "raw_page": "raw/part-06/page-0931.json",
+  "raw_page_sha256": "5521c77dc7f2f6bfaccf639e44ce98b5c11f433c91928ccc50032d5619bb61dd",
+  "raw_text": "@Ù× ×(cid:21)Õ Ê.××× (6.10.276)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        101.0214,
+        248.62103,
+        110.9814
+      ],
+      "line": 2,
+      "text": "10.17.3 Design Stress Range"
+    },
+    {
+      "bbox": [
+        125.9999,
+        121.7814,
+        485.95762,
+        131.7417
+      ],
+      "line": 3,
+      "text": "The range of stress at service loads shall not exceed the design stress range computed as"
+    },
+    {
+      "bbox": [
+        125.9999,
+        136.7817,
+        158.37307,
+        146.7417
+      ],
+      "line": 4,
+      "text": "follows."
+    },
+    {
+      "bbox": [
+        125.9999,
+        157.7817,
+        485.94252,
+        167.7417
+      ],
+      "line": 5,
+      "text": "(a) For stress categories A, B, B’, C, D, E and E’ (see Table 6.10.14) the design stress"
+    },
+    {
+      "bbox": [
+        143.99964,
+        172.7817,
+        389.74592,
+        182.7417
+      ],
+      "line": 6,
+      "text": "range, F , shall be determined by Eq. 10.17.3.1 or 10.17.3.2."
+    },
+    {
+      "bbox": [
+        177.24036,
+        176.4735,
+        184.42596,
+        182.9535
+      ],
+      "line": 7,
+      "text": "SR"
+    },
+    {
+      "bbox": [
+        235.68111,
+        197.6216,
+        486.07569,
+        213.12234
+      ],
+      "line": 8,
+      "text": "@Ù× ×(cid:21)Õ Ê.××× (6.10.276)"
+    },
+    {
+      "bbox": [
+        203.16101,
+        209.1938,
+        324.02628,
+        220.2339
+      ],
+      "line": 9,
+      "text": "+, = ¯ ± œ -."
+    },
+    {
+      "bbox": [
+        143.9945,
+        217.80234,
+        252.90656,
+        228.7016
+      ],
+      "line": 10,
+      "text": "Where, \""
+    },
+    {
+      "bbox": [
+        179.28133,
+        236.9816,
+        289.29544,
+        246.9416
+      ],
+      "line": 11,
+      "text": "= design stress range, MPa."
+    },
+    {
+      "bbox": [
+        167.04063,
+        249.5306,
+        176.19819,
+        257.0906
+      ],
+      "line": 12,
+      "text": "+,"
+    },
+    {
+      "bbox": [
+        173.88061,
+        255.3416,
+        360.79451,
+        265.3016
+      ],
+      "line": 13,
+      "text": "= constant from Table 6.10.14 for the category"
+    },
+    {
+      "bbox": [
+        162.00022,
+        266.7506,
+        171.68778,
+        277.3106
+      ],
+      "line": 14,
+      "text": "(cid:25)(cid:8)"
+    },
+    {
+      "bbox": [
+        171.72049,
+        274.9016,
+        374.99712,
+        284.8616
+      ],
+      "line": 15,
+      "text": "= number of stress range fluctuations in design life"
+    },
+    {
+      "bbox": [
+        162.0,
+        291.70676,
+        465.36778,
+        302.3816
+      ],
+      "line": 16,
+      "text": "N = number of stress range fluctuations per day × 365 × years of design life"
+    },
+    {
+      "bbox": [
+        180.12011,
+        310.7816,
+        486.01183,
+        320.7416
+      ],
+      "line": 17,
+      "text": "= threshold fatigue stress (MPa) range, maximum stress range for indefinite"
+    },
+    {
+      "bbox": [
+        161.99961,
+        322.1816,
+        286.18407,
+        332.1416
+      ],
+      "line": 18,
+      "text": "de-s.i gn life from Table 6.10.14."
+    },
+    {
+      "bbox": [
+        125.99793,
+        349.3016,
+        485.97905,
+        359.2616
+      ],
+      "line": 19,
+      "text": "(b) For stress category F, the design stress range, , shall be determined by Eq."
+    },
+    {
+      "bbox": [
+        143.99367,
+        361.8506,
+        360.51749,
+        374.2616
+      ],
+      "line": 20,
+      "text": "6.10.277. +,"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0931-l0008-dff4434e4924.png",
+    "pdf_page": 931,
+    "pixel_bbox": [
+      367,
+      520,
+      1506,
+      688
+    ],
+    "pixels": [
+      1139,
+      168
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "0bc5b8919c78505285497c3f666482f6371c32002550b0d65dc636adbc72442c",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    173.6216,
+    501.84,
+    229.12234
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.17.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

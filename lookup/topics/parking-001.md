@@ -1,0 +1,22 @@
+# parking
+
+- [Accessible parking stall and approach](../records/4d/4decd49eafdc078a8e73ed46e82ec7f24819cdd8da5f19d7ea65bb259f33aa3a.json) · `bnbc:2020:p03:figure:3.D.38:at:pdf-0217-line-0016-char-0000`
+- [Accessible parking width and required count](../records/39/3937146380a7ff196bc9755f53a432a5f85598fab20569cb7c1478c2de83d5fd.json) · `related-dhaka-imarat-nirman-bidhimala-2008:appendix:2:topic:parking`
+- [Minimum Large Vehicle Parking and Maneuvering Dimensions](../records/57/57a86815036e833e2f6291bcc449470e531479f5b6faeb04107a2c4861942c6c.json) · `bnbc:2020:p03:table:3.F.6:at:pdf-0241-line-0005-char-0000`
+- [Minimum Large Vehicle Parking and Maneuvering Dimensions › Articulated vehicles such as container carriers and trailers](../records/b2/b2961a4e99432c473ebc6fd417d5864e5000f85403178b3bc7a17da67c46be9f.json) · `bnbc:2020:p03:table:3.F.6:at:pdf-0241-line-0005-char-0000:source-row:005`
+- [Minimum Large Vehicle Parking and Maneuvering Dimensions › Buses](../records/ba/ba2cacaebd77f1fb156ebf5d7cbcc6d82409ec645e28f1e7dec552429f254b5c.json) · `bnbc:2020:p03:table:3.F.6:at:pdf-0241-line-0005-char-0000:source-row:003`
+- [Minimum Large Vehicle Parking and Maneuvering Dimensions › Heavy goods vehicles such as trucks](../records/33/336de43fb0ba9ff50b552e54a935f44326a56472ce1c4438b2239994fc74dd51.json) · `bnbc:2020:p03:table:3.F.6:at:pdf-0241-line-0005-char-0000:source-row:004`
+- [Minimum Large Vehicle Parking and Maneuvering Dimensions › Light goods vehicles such as pickups and vans](../records/d0/d0a7434cc52d0d8b72ee5233c3f55d5a5dc08874a3a24e67733d47a5b0f03f3f.json) · `bnbc:2020:p03:table:3.F.6:at:pdf-0241-line-0005-char-0000:source-row:001`
+- [Minimum Large Vehicle Parking and Maneuvering Dimensions › Mini buses](../records/17/17d1bff4e8a9053dd4f6971fc0ea790b745ce559442e450be70cbd7625cc21a3.json) · `bnbc:2020:p03:table:3.F.6:at:pdf-0241-line-0005-char-0000:source-row:002`
+- [Minimum Number of Accessible Parking Stalls](../records/c4/c486d58fa40741e8851f1c54d9e7ec84ae724fa8a1cc3862f903a2d812972b22.json) · `bnbc:2020:p03:table:3.D.3:at:pdf-0216-line-0023-char-0000`
+- [Minimum Off-Street Parking Requirements by Occupancy](../records/57/57d40ea75a84b2ba1b5d946453adc270e1aaef52b0ae12f455b0c300ac4a7229.json) · `bnbc:2020:p03:table:3.F.3:at:pdf-0234-line-0002-char-0000`
+- [Minimum Parking Aisle and Driveway Width](../records/1c/1c5883f21363d3f740990604d26b8168e7e7839386c69649830ab5408b89a7df.json) · `bnbc:2020:p03:table:3.F.4:at:pdf-0238-line-0002-char-0000`
+- [Occupant Load Factors › K Garages and open parking structures](../records/dc/dceb63ddbbad3a998bd336e386eaf28d9fecdf37c54d0e3193801fc20cda040d.json) · `bnbc:2020:p04:table:4.3.1:at:pdf-0029-line-0016-char-0000:source-row:017`
+- [Planning requirements and printed references › Off street (on-site) parking spaces](../records/b3/b35f4ecbc81939f3186a31746ccfa4488704dbcd433235f6ee4a541c68616810.json) · `grids:bnbc:2020:p09:source-schedule:planning-requirement-references:main:row:009`
+- [Proposed civic facilities · Parking Space (off Street or On-Street)](../records/1c/1cddf83767408fb679a23ac4823af3dd3eff2a77341da82b4c409b7f3aeaac68.json) · `dap:2022-2035:v1:table:5.26:band:33`
+- [Table 4 · Minimum parking by occupancy](../records/bb/bbb64957269fa193c14ef6dd9c7b21b5a4ade3c55410ba890fc9efcb76bc5d77.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:56:table:minimum-parking`
+- [গাড়ী পার্কিং ব্যবস্থা](../records/64/64834c606166ec55a489d7c4cdcfedb7e804e6614154aa89771919fa6e17d096.json) · `related-dhaka-imarat-nirman-bidhimala-2008:rule:56`
+- [বিভিন্ন শ্রেণীর ভবনের জন্য ন্যূনতম প্রয়োজনীয় পার্কিং স্থান](../records/71/71c6e33a0e6b6ea5e4ef3b34b3421b1e65b3f4c3d00909021163406d30738272.json) · `dap:2022-2035:v1:pages-0137-0144:tables/0`
+- [বিভিন্ন শ্রেণীর ভবনের জন্য ন্যূনতম প্রয়োজনীয় পার্কিং স্থান › A1 একক পরিবার, রো হাউস ও অর্ধবিচ্ছিন্ন আবাসিক ভবনের পার্কিং](../records/b4/b4a808c25dfe8a709e483690012be0a05f3e51a0b1300ae117e0b8d7e9e883cf.json) · `dap:2022-2035:v1:pages-0137-0144:tables/0:source-row:002`
+- [বিভিন্ন শ্রেণীর ভবনের জন্য ন্যূনতম প্রয়োজনীয় পার্কিং স্থান › A6 সাশ্রয়ী আবাসনের পার্কিং](../records/be/bedb8cf61a0dd272bb3939b258893401e5e6b158d9661432e66a68d03b5be419.json) · `dap:2022-2035:v1:pages-0137-0144:tables/0:source-row:003`
+- [বিভিন্ন শ্রেণীর ভবনের জন্য ন্যূনতম প্রয়োজনীয় পার্কিং স্থান › টাইপ A আবাসিক ভবনের সরু রাস্তার পার্কিং](../records/5a/5ac2a1be95c99d82f8befbeb53f6d1857ffebf68b09edd0bf930ea65d956dcf5.json) · `dap:2022-2035:v1:pages-0137-0144:tables/0:source-row:001`

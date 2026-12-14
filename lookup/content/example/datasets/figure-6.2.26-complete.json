@@ -1,0 +1,7088 @@
+{
+  "label": "Figure 6.2.26",
+  "pdf_page": 149,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/03/p0149.webp",
+  "source_pages": [
+    145,
+    146,
+    149
+  ],
+  "axes": {
+    "T_s": [
+      0,
+      4
+    ],
+    "Cs": [
+      0,
+      4
+    ]
+  },
+  "damping_percent": 5,
+  "source_equations": [
+    "6.2.35a",
+    "6.2.35b",
+    "6.2.35c",
+    "6.2.35d",
+    "6.2.36"
+  ],
+  "curves": {
+    "SA": [
+      {
+        "T_s": 0.0,
+        "Cs_equation": 1.0,
+        "raster_exclusion": "plot border"
+      },
+      {
+        "T_s": 0.025,
+        "Cs_equation": 1.25,
+        "Cs_nearest_ink": 1.25253,
+        "raster_xy": [
+          343,
+          669
+        ]
+      },
+      {
+        "T_s": 0.05,
+        "Cs_equation": 1.5,
+        "Cs_nearest_ink": 1.49495,
+        "raster_xy": [
+          347,
+          651
+        ]
+      },
+      {
+        "T_s": 0.075,
+        "Cs_equation": 1.75,
+        "Cs_nearest_ink": 1.75084,
+        "raster_xy": [
+          351,
+          632
+        ]
+      },
+      {
+        "T_s": 0.1,
+        "Cs_equation": 2.0,
+        "Cs_nearest_ink": 2.00673,
+        "raster_xy": [
+          354,
+          613
+        ]
+      },
+      {
+        "T_s": 0.125,
+        "Cs_equation": 2.25,
+        "Cs_nearest_ink": 2.24916,
+        "raster_xy": [
+          358,
+          595
+        ]
+      },
+      {
+        "T_s": 0.15,
+        "Cs_equation": 2.5,
+        "Cs_nearest_ink": 2.49158,
+        "raster_xy": [
+          362,
+          577
+        ]
+      },
+      {
+        "T_s": 0.175,
+        "Cs_equation": 2.5,
+        "Cs_nearest_ink": 2.49158,
+        "raster_xy": [
+          366,
+          577
+        ]
+      },
+      {
+        "T_s": 0.2,
+        "Cs_equation": 2.5,
+        "Cs_nearest_ink": 2.49158,
+        "raster_xy": [
+          370,
+          577
+        ]
+      },
+      {
+        "T_s": 0.225,
+        "Cs_equation": 2.5,
+        "Cs_nearest_ink": 2.49158,
+        "raster_xy": [
+          374,
+          577
+        ]
+      },
+      {
+        "T_s": 0.25,
+        "Cs_equation": 2.5,
+        "Cs_nearest_ink": 2.49158,
+        "raster_xy": [
+          378,
+          577
+        ]
+      },
+      {
+        "T_s": 0.275,
+        "Cs_equation": 2.5,
+        "Cs_nearest_ink": 2.49158,
+        "raster_xy": [
+          381,
+          577
+        ]
+      },
+      {
+        "T_s": 0.3,
+        "Cs_equation": 2.5,
+        "Cs_nearest_ink": 2.49158,
+        "raster_xy": [
+          385,
+          577
+        ]
+      },
+      {
+        "T_s": 0.325,
+        "Cs_equation": 2.5,
+        "Cs_nearest_ink": 2.49158,
+        "raster_xy": [
+          389,
+          577
+        ]
+      },
+      {
+        "T_s": 0.35,
+        "Cs_equation": 2.5,
+        "Cs_nearest_ink": 2.49158,
+        "raster_xy": [
+          393,
+          577
+        ]
+      },
+      {
+        "T_s": 0.375,
+        "Cs_equation": 2.5,
+        "Cs_nearest_ink": 2.49158,
+        "raster_xy": [
+          397,
+          577
+        ]
+      },
+      {
+        "T_s": 0.4,
+        "Cs_equation": 2.5,
+        "Cs_nearest_ink": 2.49158,
+        "raster_xy": [
+          401,
+          577
+        ]
+      },
+      {
+        "T_s": 0.425,
+        "Cs_equation": 2.35294,
+        "Cs_nearest_ink": 2.3569,
+        "raster_xy": [
+          405,
+          587
+        ]
+      },
+      {
+        "T_s": 0.45,
+        "Cs_equation": 2.22222,
+        "Cs_nearest_ink": 2.22222,
+        "raster_xy": [
+          409,
+          597
+        ]
+      },
+      {
+        "T_s": 0.475,
+        "Cs_equation": 2.10526,
+        "Cs_nearest_ink": 2.12795,
+        "raster_xy": [
+          412,
+          604
+        ]
+      },
+      {
+        "T_s": 0.5,
+        "Cs_equation": 2.0,
+        "Cs_nearest_ink": 2.00673,
+        "raster_xy": [
+          416,
+          613
+        ]
+      },
+      {
+        "T_s": 0.525,
+        "Cs_equation": 1.90476,
+        "Cs_nearest_ink": 1.89899,
+        "raster_xy": [
+          420,
+          621
+        ]
+      },
+      {
+        "T_s": 0.55,
+        "Cs_equation": 1.81818,
+        "Cs_nearest_ink": 1.81818,
+        "raster_xy": [
+          424,
+          627
+        ]
+      },
+      {
+        "T_s": 0.575,
+        "Cs_equation": 1.73913,
+        "Cs_nearest_ink": 1.73737,
+        "raster_xy": [
+          428,
+          633
+        ]
+      },
+      {
+        "T_s": 0.6,
+        "Cs_equation": 1.66667,
+        "Cs_nearest_ink": 1.67003,
+        "raster_xy": [
+          432,
+          638
+        ]
+      },
+      {
+        "T_s": 0.625,
+        "Cs_equation": 1.6,
+        "Cs_nearest_ink": 1.60269,
+        "raster_xy": [
+          436,
+          643
+        ]
+      },
+      {
+        "T_s": 0.65,
+        "Cs_equation": 1.53846,
+        "Cs_nearest_ink": 1.53535,
+        "raster_xy": [
+          439,
+          648
+        ]
+      },
+      {
+        "T_s": 0.675,
+        "Cs_equation": 1.48148,
+        "Cs_nearest_ink": 1.48148,
+        "raster_xy": [
+          443,
+          652
+        ]
+      },
+      {
+        "T_s": 0.7,
+        "Cs_equation": 1.42857,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.725,
+        "Cs_equation": 1.37931,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.75,
+        "Cs_equation": 1.33333,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.775,
+        "Cs_equation": 1.29032,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.8,
+        "Cs_equation": 1.25,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.825,
+        "Cs_equation": 1.21212,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.85,
+        "Cs_equation": 1.17647,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.875,
+        "Cs_equation": 1.14286,
+        "Cs_nearest_ink": 1.14478,
+        "raster_xy": [
+          474,
+          677
+        ]
+      },
+      {
+        "T_s": 0.9,
+        "Cs_equation": 1.11111,
+        "Cs_nearest_ink": 1.11785,
+        "raster_xy": [
+          478,
+          679
+        ]
+      },
+      {
+        "T_s": 0.925,
+        "Cs_equation": 1.08108,
+        "Cs_nearest_ink": 1.07744,
+        "raster_xy": [
+          482,
+          682
+        ]
+      },
+      {
+        "T_s": 0.95,
+        "Cs_equation": 1.05263,
+        "Cs_nearest_ink": 1.05051,
+        "raster_xy": [
+          486,
+          684
+        ]
+      },
+      {
+        "T_s": 0.975,
+        "Cs_equation": 1.02564,
+        "Cs_nearest_ink": 1.02357,
+        "raster_xy": [
+          490,
+          686
+        ]
+      },
+      {
+        "T_s": 1.0,
+        "Cs_equation": 1.0,
+        "Cs_nearest_ink": 0.99663,
+        "raster_xy": [
+          494,
+          688
+        ]
+      },
+      {
+        "T_s": 1.025,
+        "Cs_equation": 0.97561,
+        "Cs_nearest_ink": 0.9697,
+        "raster_xy": [
+          497,
+          690
+        ]
+      },
+      {
+        "T_s": 1.05,
+        "Cs_equation": 0.95238,
+        "Cs_nearest_ink": 0.95623,
+        "raster_xy": [
+          501,
+          691
+        ]
+      },
+      {
+        "T_s": 1.075,
+        "Cs_equation": 0.93023,
+        "Cs_nearest_ink": 0.92929,
+        "raster_xy": [
+          505,
+          693
+        ]
+      },
+      {
+        "T_s": 1.1,
+        "Cs_equation": 0.90909,
+        "Cs_nearest_ink": 0.91582,
+        "raster_xy": [
+          509,
+          694
+        ]
+      },
+      {
+        "T_s": 1.125,
+        "Cs_equation": 0.88889,
+        "Cs_nearest_ink": 0.88889,
+        "raster_xy": [
+          513,
+          696
+        ]
+      },
+      {
+        "T_s": 1.15,
+        "Cs_equation": 0.86957,
+        "Cs_nearest_ink": 0.87542,
+        "raster_xy": [
+          517,
+          697
+        ]
+      },
+      {
+        "T_s": 1.175,
+        "Cs_equation": 0.85106,
+        "Cs_nearest_ink": 0.84848,
+        "raster_xy": [
+          521,
+          699
+        ]
+      },
+      {
+        "T_s": 1.2,
+        "Cs_equation": 0.83333,
+        "Cs_nearest_ink": 0.83502,
+        "raster_xy": [
+          524,
+          700
+        ]
+      },
+      {
+        "T_s": 1.225,
+        "Cs_equation": 0.81633,
+        "Cs_nearest_ink": 0.82155,
+        "raster_xy": [
+          528,
+          701
+        ]
+      },
+      {
+        "T_s": 1.25,
+        "Cs_equation": 0.8,
+        "Cs_nearest_ink": 0.79461,
+        "raster_xy": [
+          532,
+          703
+        ]
+      },
+      {
+        "T_s": 1.275,
+        "Cs_equation": 0.78431,
+        "Cs_nearest_ink": 0.78114,
+        "raster_xy": [
+          536,
+          704
+        ]
+      },
+      {
+        "T_s": 1.3,
+        "Cs_equation": 0.76923,
+        "Cs_nearest_ink": 0.76768,
+        "raster_xy": [
+          540,
+          705
+        ]
+      },
+      {
+        "T_s": 1.325,
+        "Cs_equation": 0.75472,
+        "Cs_nearest_ink": 0.75421,
+        "raster_xy": [
+          544,
+          706
+        ]
+      },
+      {
+        "T_s": 1.35,
+        "Cs_equation": 0.74074,
+        "Cs_nearest_ink": 0.74074,
+        "raster_xy": [
+          548,
+          707
+        ]
+      },
+      {
+        "T_s": 1.375,
+        "Cs_equation": 0.72727,
+        "Cs_nearest_ink": 0.72727,
+        "raster_xy": [
+          551,
+          708
+        ]
+      },
+      {
+        "T_s": 1.4,
+        "Cs_equation": 0.71429,
+        "Cs_nearest_ink": 0.7138,
+        "raster_xy": [
+          555,
+          709
+        ]
+      },
+      {
+        "T_s": 1.425,
+        "Cs_equation": 0.70175,
+        "Cs_nearest_ink": 0.70034,
+        "raster_xy": [
+          559,
+          710
+        ]
+      },
+      {
+        "T_s": 1.45,
+        "Cs_equation": 0.68966,
+        "Cs_nearest_ink": 0.68687,
+        "raster_xy": [
+          563,
+          711
+        ]
+      },
+      {
+        "T_s": 1.475,
+        "Cs_equation": 0.67797,
+        "Cs_nearest_ink": 0.6734,
+        "raster_xy": [
+          567,
+          712
+        ]
+      },
+      {
+        "T_s": 1.5,
+        "Cs_equation": 0.66667,
+        "Cs_nearest_ink": 0.6734,
+        "raster_xy": [
+          571,
+          712
+        ]
+      },
+      {
+        "T_s": 1.525,
+        "Cs_equation": 0.65574,
+        "Cs_nearest_ink": 0.65993,
+        "raster_xy": [
+          575,
+          713
+        ]
+      },
+      {
+        "T_s": 1.55,
+        "Cs_equation": 0.64516,
+        "Cs_nearest_ink": 0.64646,
+        "raster_xy": [
+          578,
+          714
+        ]
+      },
+      {
+        "T_s": 1.575,
+        "Cs_equation": 0.63492,
+        "Cs_nearest_ink": 0.633,
+        "raster_xy": [
+          582,
+          715
+        ]
+      },
+      {
+        "T_s": 1.6,
+        "Cs_equation": 0.625,
+        "Cs_nearest_ink": 0.61953,
+        "raster_xy": [
+          586,
+          716
+        ]
+      },
+      {
+        "T_s": 1.625,
+        "Cs_equation": 0.61538,
+        "Cs_nearest_ink": 0.61953,
+        "raster_xy": [
+          590,
+          716
+        ]
+      },
+      {
+        "T_s": 1.65,
+        "Cs_equation": 0.60606,
+        "Cs_nearest_ink": 0.60606,
+        "raster_xy": [
+          594,
+          717
+        ]
+      },
+      {
+        "T_s": 1.675,
+        "Cs_equation": 0.59701,
+        "Cs_nearest_ink": 0.59259,
+        "raster_xy": [
+          598,
+          718
+        ]
+      },
+      {
+        "T_s": 1.7,
+        "Cs_equation": 0.58824,
+        "Cs_nearest_ink": 0.59259,
+        "raster_xy": [
+          602,
+          718
+        ]
+      },
+      {
+        "T_s": 1.725,
+        "Cs_equation": 0.57971,
+        "Cs_nearest_ink": 0.57912,
+        "raster_xy": [
+          606,
+          719
+        ]
+      },
+      {
+        "T_s": 1.75,
+        "Cs_equation": 0.57143,
+        "Cs_nearest_ink": 0.56566,
+        "raster_xy": [
+          609,
+          720
+        ]
+      },
+      {
+        "T_s": 1.775,
+        "Cs_equation": 0.56338,
+        "Cs_nearest_ink": 0.56566,
+        "raster_xy": [
+          613,
+          720
+        ]
+      },
+      {
+        "T_s": 1.8,
+        "Cs_equation": 0.55556,
+        "Cs_nearest_ink": 0.55219,
+        "raster_xy": [
+          617,
+          721
+        ]
+      },
+      {
+        "T_s": 1.825,
+        "Cs_equation": 0.54795,
+        "Cs_nearest_ink": 0.55219,
+        "raster_xy": [
+          621,
+          721
+        ]
+      },
+      {
+        "T_s": 1.85,
+        "Cs_equation": 0.54054,
+        "Cs_nearest_ink": 0.53872,
+        "raster_xy": [
+          625,
+          722
+        ]
+      },
+      {
+        "T_s": 1.875,
+        "Cs_equation": 0.53333,
+        "Cs_nearest_ink": 0.53872,
+        "raster_xy": [
+          629,
+          722
+        ]
+      },
+      {
+        "T_s": 1.9,
+        "Cs_equation": 0.52632,
+        "Cs_nearest_ink": 0.52525,
+        "raster_xy": [
+          633,
+          723
+        ]
+      },
+      {
+        "T_s": 1.925,
+        "Cs_equation": 0.51948,
+        "Cs_nearest_ink": 0.52525,
+        "raster_xy": [
+          636,
+          723
+        ]
+      },
+      {
+        "T_s": 1.95,
+        "Cs_equation": 0.51282,
+        "Cs_nearest_ink": 0.51178,
+        "raster_xy": [
+          640,
+          724
+        ]
+      },
+      {
+        "T_s": 1.975,
+        "Cs_equation": 0.50633,
+        "Cs_nearest_ink": 0.51178,
+        "raster_xy": [
+          644,
+          724
+        ]
+      },
+      {
+        "T_s": 2.0,
+        "Cs_equation": 0.5,
+        "Cs_nearest_ink": 0.49832,
+        "raster_xy": [
+          648,
+          725
+        ]
+      },
+      {
+        "T_s": 2.025,
+        "Cs_equation": 0.48773,
+        "Cs_nearest_ink": 0.48485,
+        "raster_xy": [
+          652,
+          726
+        ]
+      },
+      {
+        "T_s": 2.05,
+        "Cs_equation": 0.47591,
+        "Cs_nearest_ink": 0.47138,
+        "raster_xy": [
+          656,
+          727
+        ]
+      },
+      {
+        "T_s": 2.075,
+        "Cs_equation": 0.46451,
+        "Cs_nearest_ink": 0.45791,
+        "raster_xy": [
+          660,
+          728
+        ]
+      },
+      {
+        "T_s": 2.1,
+        "Cs_equation": 0.45351,
+        "Cs_nearest_ink": 0.45791,
+        "raster_xy": [
+          663,
+          728
+        ]
+      },
+      {
+        "T_s": 2.125,
+        "Cs_equation": 0.44291,
+        "Cs_nearest_ink": 0.44444,
+        "raster_xy": [
+          667,
+          729
+        ]
+      },
+      {
+        "T_s": 2.15,
+        "Cs_equation": 0.43267,
+        "Cs_nearest_ink": 0.43098,
+        "raster_xy": [
+          671,
+          730
+        ]
+      },
+      {
+        "T_s": 2.175,
+        "Cs_equation": 0.42278,
+        "Cs_nearest_ink": 0.41751,
+        "raster_xy": [
+          675,
+          731
+        ]
+      },
+      {
+        "T_s": 2.2,
+        "Cs_equation": 0.41322,
+        "Cs_nearest_ink": 0.41751,
+        "raster_xy": [
+          679,
+          731
+        ]
+      },
+      {
+        "T_s": 2.225,
+        "Cs_equation": 0.40399,
+        "Cs_nearest_ink": 0.40404,
+        "raster_xy": [
+          683,
+          732
+        ]
+      },
+      {
+        "T_s": 2.25,
+        "Cs_equation": 0.39506,
+        "Cs_nearest_ink": 0.39057,
+        "raster_xy": [
+          687,
+          733
+        ]
+      },
+      {
+        "T_s": 2.275,
+        "Cs_equation": 0.38643,
+        "Cs_nearest_ink": 0.39057,
+        "raster_xy": [
+          690,
+          733
+        ]
+      },
+      {
+        "T_s": 2.3,
+        "Cs_equation": 0.37807,
+        "Cs_nearest_ink": 0.3771,
+        "raster_xy": [
+          694,
+          734
+        ]
+      },
+      {
+        "T_s": 2.325,
+        "Cs_equation": 0.36998,
+        "Cs_nearest_ink": 0.36364,
+        "raster_xy": [
+          698,
+          735
+        ]
+      },
+      {
+        "T_s": 2.35,
+        "Cs_equation": 0.36215,
+        "Cs_nearest_ink": 0.36364,
+        "raster_xy": [
+          702,
+          735
+        ]
+      },
+      {
+        "T_s": 2.375,
+        "Cs_equation": 0.35457,
+        "Cs_nearest_ink": 0.35017,
+        "raster_xy": [
+          706,
+          736
+        ]
+      },
+      {
+        "T_s": 2.4,
+        "Cs_equation": 0.34722,
+        "Cs_nearest_ink": 0.35017,
+        "raster_xy": [
+          710,
+          736
+        ]
+      },
+      {
+        "T_s": 2.425,
+        "Cs_equation": 0.3401,
+        "Cs_nearest_ink": 0.3367,
+        "raster_xy": [
+          714,
+          737
+        ]
+      },
+      {
+        "T_s": 2.45,
+        "Cs_equation": 0.33319,
+        "Cs_nearest_ink": 0.3367,
+        "raster_xy": [
+          718,
+          737
+        ]
+      },
+      {
+        "T_s": 2.475,
+        "Cs_equation": 0.3265,
+        "Cs_nearest_ink": 0.32323,
+        "raster_xy": [
+          721,
+          738
+        ]
+      },
+      {
+        "T_s": 2.5,
+        "Cs_equation": 0.32,
+        "Cs_nearest_ink": 0.32323,
+        "raster_xy": [
+          725,
+          738
+        ]
+      },
+      {
+        "T_s": 2.525,
+        "Cs_equation": 0.31369,
+        "Cs_nearest_ink": 0.30976,
+        "raster_xy": [
+          729,
+          739
+        ]
+      },
+      {
+        "T_s": 2.55,
+        "Cs_equation": 0.30757,
+        "Cs_nearest_ink": 0.30976,
+        "raster_xy": [
+          733,
+          739
+        ]
+      },
+      {
+        "T_s": 2.575,
+        "Cs_equation": 0.30163,
+        "Cs_nearest_ink": 0.2963,
+        "raster_xy": [
+          737,
+          740
+        ]
+      },
+      {
+        "T_s": 2.6,
+        "Cs_equation": 0.29586,
+        "Cs_nearest_ink": 0.2963,
+        "raster_xy": [
+          741,
+          740
+        ]
+      },
+      {
+        "T_s": 2.625,
+        "Cs_equation": 0.29025,
+        "Cs_nearest_ink": 0.28283,
+        "raster_xy": [
+          745,
+          741
+        ]
+      },
+      {
+        "T_s": 2.65,
+        "Cs_equation": 0.2848,
+        "Cs_nearest_ink": 0.28283,
+        "raster_xy": [
+          748,
+          741
+        ]
+      },
+      {
+        "T_s": 2.675,
+        "Cs_equation": 0.2795,
+        "Cs_nearest_ink": 0.28283,
+        "raster_xy": [
+          752,
+          741
+        ]
+      },
+      {
+        "T_s": 2.7,
+        "Cs_equation": 0.27435,
+        "Cs_nearest_ink": 0.26936,
+        "raster_xy": [
+          756,
+          742
+        ]
+      },
+      {
+        "T_s": 2.725,
+        "Cs_equation": 0.26934,
+        "Cs_nearest_ink": 0.26936,
+        "raster_xy": [
+          760,
+          742
+        ]
+      },
+      {
+        "T_s": 2.75,
+        "Cs_equation": 0.26446,
+        "Cs_nearest_ink": 0.26936,
+        "raster_xy": [
+          764,
+          742
+        ]
+      },
+      {
+        "T_s": 2.775,
+        "Cs_equation": 0.25972,
+        "Cs_nearest_ink": 0.25589,
+        "raster_xy": [
+          768,
+          743
+        ]
+      },
+      {
+        "T_s": 2.8,
+        "Cs_equation": 0.2551,
+        "Cs_nearest_ink": 0.25589,
+        "raster_xy": [
+          772,
+          743
+        ]
+      },
+      {
+        "T_s": 2.825,
+        "Cs_equation": 0.25061,
+        "Cs_nearest_ink": 0.25589,
+        "raster_xy": [
+          775,
+          743
+        ]
+      },
+      {
+        "T_s": 2.85,
+        "Cs_equation": 0.24623,
+        "Cs_nearest_ink": 0.24242,
+        "raster_xy": [
+          779,
+          744
+        ]
+      },
+      {
+        "T_s": 2.875,
+        "Cs_equation": 0.24197,
+        "Cs_nearest_ink": 0.24242,
+        "raster_xy": [
+          783,
+          744
+        ]
+      },
+      {
+        "T_s": 2.9,
+        "Cs_equation": 0.23781,
+        "Cs_nearest_ink": 0.24242,
+        "raster_xy": [
+          787,
+          744
+        ]
+      },
+      {
+        "T_s": 2.925,
+        "Cs_equation": 0.23376,
+        "Cs_nearest_ink": 0.22896,
+        "raster_xy": [
+          791,
+          745
+        ]
+      },
+      {
+        "T_s": 2.95,
+        "Cs_equation": 0.22982,
+        "Cs_nearest_ink": 0.22896,
+        "raster_xy": [
+          795,
+          745
+        ]
+      },
+      {
+        "T_s": 2.975,
+        "Cs_equation": 0.22597,
+        "Cs_nearest_ink": 0.22896,
+        "raster_xy": [
+          799,
+          745
+        ]
+      },
+      {
+        "T_s": 3.0,
+        "Cs_equation": 0.22222,
+        "Cs_nearest_ink": 0.22896,
+        "raster_xy": [
+          802,
+          745
+        ]
+      },
+      {
+        "T_s": 3.025,
+        "Cs_equation": 0.21856,
+        "Cs_nearest_ink": 0.21549,
+        "raster_xy": [
+          806,
+          746
+        ]
+      },
+      {
+        "T_s": 3.05,
+        "Cs_equation": 0.215,
+        "Cs_nearest_ink": 0.21549,
+        "raster_xy": [
+          810,
+          746
+        ]
+      },
+      {
+        "T_s": 3.075,
+        "Cs_equation": 0.21151,
+        "Cs_nearest_ink": 0.21549,
+        "raster_xy": [
+          814,
+          746
+        ]
+      },
+      {
+        "T_s": 3.1,
+        "Cs_equation": 0.20812,
+        "Cs_nearest_ink": 0.20202,
+        "raster_xy": [
+          818,
+          747
+        ]
+      },
+      {
+        "T_s": 3.125,
+        "Cs_equation": 0.2048,
+        "Cs_nearest_ink": 0.20202,
+        "raster_xy": [
+          822,
+          747
+        ]
+      },
+      {
+        "T_s": 3.15,
+        "Cs_equation": 0.20156,
+        "Cs_nearest_ink": 0.20202,
+        "raster_xy": [
+          826,
+          747
+        ]
+      },
+      {
+        "T_s": 3.175,
+        "Cs_equation": 0.1984,
+        "Cs_nearest_ink": 0.20202,
+        "raster_xy": [
+          830,
+          747
+        ]
+      },
+      {
+        "T_s": 3.2,
+        "Cs_equation": 0.19531,
+        "Cs_nearest_ink": 0.20202,
+        "raster_xy": [
+          833,
+          747
+        ]
+      },
+      {
+        "T_s": 3.225,
+        "Cs_equation": 0.1923,
+        "Cs_nearest_ink": 0.18855,
+        "raster_xy": [
+          837,
+          748
+        ]
+      },
+      {
+        "T_s": 3.25,
+        "Cs_equation": 0.18935,
+        "Cs_nearest_ink": 0.18855,
+        "raster_xy": [
+          841,
+          748
+        ]
+      },
+      {
+        "T_s": 3.275,
+        "Cs_equation": 0.18647,
+        "Cs_nearest_ink": 0.18855,
+        "raster_xy": [
+          845,
+          748
+        ]
+      },
+      {
+        "T_s": 3.3,
+        "Cs_equation": 0.18365,
+        "Cs_nearest_ink": 0.18855,
+        "raster_xy": [
+          849,
+          748
+        ]
+      },
+      {
+        "T_s": 3.325,
+        "Cs_equation": 0.1809,
+        "Cs_nearest_ink": 0.17508,
+        "raster_xy": [
+          853,
+          749
+        ]
+      },
+      {
+        "T_s": 3.35,
+        "Cs_equation": 0.17821,
+        "Cs_nearest_ink": 0.17508,
+        "raster_xy": [
+          857,
+          749
+        ]
+      },
+      {
+        "T_s": 3.375,
+        "Cs_equation": 0.17558,
+        "Cs_nearest_ink": 0.17508,
+        "raster_xy": [
+          860,
+          749
+        ]
+      },
+      {
+        "T_s": 3.4,
+        "Cs_equation": 0.17301,
+        "Cs_nearest_ink": 0.17508,
+        "raster_xy": [
+          864,
+          749
+        ]
+      },
+      {
+        "T_s": 3.425,
+        "Cs_equation": 0.17049,
+        "Cs_nearest_ink": 0.17508,
+        "raster_xy": [
+          868,
+          749
+        ]
+      },
+      {
+        "T_s": 3.45,
+        "Cs_equation": 0.16803,
+        "Cs_nearest_ink": 0.16162,
+        "raster_xy": [
+          872,
+          750
+        ]
+      },
+      {
+        "T_s": 3.475,
+        "Cs_equation": 0.16562,
+        "Cs_nearest_ink": 0.16162,
+        "raster_xy": [
+          876,
+          750
+        ]
+      },
+      {
+        "T_s": 3.5,
+        "Cs_equation": 0.16327,
+        "Cs_nearest_ink": 0.16162,
+        "raster_xy": [
+          880,
+          750
+        ]
+      },
+      {
+        "T_s": 3.525,
+        "Cs_equation": 0.16096,
+        "Cs_nearest_ink": 0.16162,
+        "raster_xy": [
+          884,
+          750
+        ]
+      },
+      {
+        "T_s": 3.55,
+        "Cs_equation": 0.1587,
+        "Cs_nearest_ink": 0.16162,
+        "raster_xy": [
+          887,
+          750
+        ]
+      },
+      {
+        "T_s": 3.575,
+        "Cs_equation": 0.15649,
+        "Cs_nearest_ink": 0.16162,
+        "raster_xy": [
+          891,
+          750
+        ]
+      },
+      {
+        "T_s": 3.6,
+        "Cs_equation": 0.15432,
+        "Cs_nearest_ink": 0.14815,
+        "raster_xy": [
+          895,
+          751
+        ]
+      },
+      {
+        "T_s": 3.625,
+        "Cs_equation": 0.1522,
+        "Cs_nearest_ink": 0.14815,
+        "raster_xy": [
+          899,
+          751
+        ]
+      },
+      {
+        "T_s": 3.65,
+        "Cs_equation": 0.15012,
+        "Cs_nearest_ink": 0.14815,
+        "raster_xy": [
+          903,
+          751
+        ]
+      },
+      {
+        "T_s": 3.675,
+        "Cs_equation": 0.14809,
+        "Cs_nearest_ink": 0.14815,
+        "raster_xy": [
+          907,
+          751
+        ]
+      },
+      {
+        "T_s": 3.7,
+        "Cs_equation": 0.14609,
+        "Cs_nearest_ink": 0.14815,
+        "raster_xy": [
+          911,
+          751
+        ]
+      },
+      {
+        "T_s": 3.725,
+        "Cs_equation": 0.14414,
+        "Cs_nearest_ink": 0.14815,
+        "raster_xy": [
+          915,
+          751
+        ]
+      },
+      {
+        "T_s": 3.75,
+        "Cs_equation": 0.14222,
+        "Cs_nearest_ink": 0.14815,
+        "raster_xy": [
+          918,
+          751
+        ]
+      },
+      {
+        "T_s": 3.775,
+        "Cs_equation": 0.14034,
+        "Cs_nearest_ink": 0.13468,
+        "raster_xy": [
+          922,
+          752
+        ]
+      },
+      {
+        "T_s": 3.8,
+        "Cs_equation": 0.1385,
+        "Cs_nearest_ink": 0.13468,
+        "raster_xy": [
+          926,
+          752
+        ]
+      },
+      {
+        "T_s": 3.825,
+        "Cs_equation": 0.1367,
+        "Cs_nearest_ink": 0.13468,
+        "raster_xy": [
+          930,
+          752
+        ]
+      },
+      {
+        "T_s": 3.85,
+        "Cs_equation": 0.13493,
+        "Cs_nearest_ink": 0.13468,
+        "raster_xy": [
+          934,
+          752
+        ]
+      },
+      {
+        "T_s": 3.875,
+        "Cs_equation": 0.13319,
+        "Cs_nearest_ink": 0.13468,
+        "raster_xy": [
+          938,
+          752
+        ]
+      },
+      {
+        "T_s": 3.9,
+        "Cs_equation": 0.13149,
+        "Cs_nearest_ink": 0.13468,
+        "raster_xy": [
+          942,
+          752
+        ]
+      },
+      {
+        "T_s": 3.925,
+        "Cs_equation": 0.12982,
+        "Cs_nearest_ink": 0.13468,
+        "raster_xy": [
+          945,
+          752
+        ]
+      },
+      {
+        "T_s": 3.95,
+        "Cs_equation": 0.12818,
+        "Cs_nearest_ink": 0.13468,
+        "raster_xy": [
+          949,
+          752
+        ]
+      },
+      {
+        "T_s": 3.975,
+        "Cs_equation": 0.12658,
+        "Cs_nearest_ink": 0.12121,
+        "raster_xy": [
+          953,
+          753
+        ]
+      },
+      {
+        "T_s": 4.0,
+        "Cs_equation": 0.125,
+        "raster_exclusion": "plot border"
+      }
+    ],
+    "SB": [
+      {
+        "T_s": 0.0,
+        "Cs_equation": 1.2,
+        "raster_exclusion": "plot border"
+      },
+      {
+        "T_s": 0.025,
+        "Cs_equation": 1.5,
+        "Cs_nearest_ink": 1.49495,
+        "raster_xy": [
+          343,
+          651
+        ]
+      },
+      {
+        "T_s": 0.05,
+        "Cs_equation": 1.8,
+        "Cs_nearest_ink": 1.80471,
+        "raster_xy": [
+          347,
+          628
+        ]
+      },
+      {
+        "T_s": 0.075,
+        "Cs_equation": 2.1,
+        "Cs_nearest_ink": 2.10101,
+        "raster_xy": [
+          351,
+          606
+        ]
+      },
+      {
+        "T_s": 0.1,
+        "Cs_equation": 2.4,
+        "Cs_nearest_ink": 2.39731,
+        "raster_xy": [
+          354,
+          584
+        ]
+      },
+      {
+        "T_s": 0.125,
+        "Cs_equation": 2.7,
+        "Cs_nearest_ink": 2.6936,
+        "raster_xy": [
+          358,
+          562
+        ]
+      },
+      {
+        "T_s": 0.15,
+        "Cs_equation": 3.0,
+        "Cs_nearest_ink": 2.9899,
+        "raster_xy": [
+          362,
+          540
+        ]
+      },
+      {
+        "T_s": 0.175,
+        "Cs_equation": 3.0,
+        "Cs_nearest_ink": 3.00337,
+        "raster_xy": [
+          366,
+          539
+        ]
+      },
+      {
+        "T_s": 0.2,
+        "Cs_equation": 3.0,
+        "Cs_nearest_ink": 3.00337,
+        "raster_xy": [
+          370,
+          539
+        ]
+      },
+      {
+        "T_s": 0.225,
+        "Cs_equation": 3.0,
+        "Cs_nearest_ink": 3.00337,
+        "raster_xy": [
+          374,
+          539
+        ]
+      },
+      {
+        "T_s": 0.25,
+        "Cs_equation": 3.0,
+        "Cs_nearest_ink": 3.00337,
+        "raster_xy": [
+          378,
+          539
+        ]
+      },
+      {
+        "T_s": 0.275,
+        "Cs_equation": 3.0,
+        "Cs_nearest_ink": 3.00337,
+        "raster_xy": [
+          381,
+          539
+        ]
+      },
+      {
+        "T_s": 0.3,
+        "Cs_equation": 3.0,
+        "Cs_nearest_ink": 3.00337,
+        "raster_xy": [
+          385,
+          539
+        ]
+      },
+      {
+        "T_s": 0.325,
+        "Cs_equation": 3.0,
+        "Cs_nearest_ink": 3.00337,
+        "raster_xy": [
+          389,
+          539
+        ]
+      },
+      {
+        "T_s": 0.35,
+        "Cs_equation": 3.0,
+        "Cs_nearest_ink": 3.00337,
+        "raster_xy": [
+          393,
+          539
+        ]
+      },
+      {
+        "T_s": 0.375,
+        "Cs_equation": 3.0,
+        "Cs_nearest_ink": 3.00337,
+        "raster_xy": [
+          397,
+          539
+        ]
+      },
+      {
+        "T_s": 0.4,
+        "Cs_equation": 3.0,
+        "Cs_nearest_ink": 3.00337,
+        "raster_xy": [
+          401,
+          539
+        ]
+      },
+      {
+        "T_s": 0.425,
+        "Cs_equation": 3.0,
+        "Cs_nearest_ink": 3.00337,
+        "raster_xy": [
+          405,
+          539
+        ]
+      },
+      {
+        "T_s": 0.45,
+        "Cs_equation": 3.0,
+        "Cs_nearest_ink": 3.00337,
+        "raster_xy": [
+          409,
+          539
+        ]
+      },
+      {
+        "T_s": 0.475,
+        "Cs_equation": 3.0,
+        "Cs_nearest_ink": 3.00337,
+        "raster_xy": [
+          412,
+          539
+        ]
+      },
+      {
+        "T_s": 0.5,
+        "Cs_equation": 3.0,
+        "Cs_nearest_ink": 3.00337,
+        "raster_xy": [
+          416,
+          539
+        ]
+      },
+      {
+        "T_s": 0.525,
+        "Cs_equation": 2.85714,
+        "Cs_nearest_ink": 2.85522,
+        "raster_xy": [
+          420,
+          550
+        ]
+      },
+      {
+        "T_s": 0.55,
+        "Cs_equation": 2.72727,
+        "Cs_nearest_ink": 2.73401,
+        "raster_xy": [
+          424,
+          559
+        ]
+      },
+      {
+        "T_s": 0.575,
+        "Cs_equation": 2.6087,
+        "Cs_nearest_ink": 2.61279,
+        "raster_xy": [
+          428,
+          568
+        ]
+      },
+      {
+        "T_s": 0.6,
+        "Cs_equation": 2.5,
+        "Cs_nearest_ink": 2.50505,
+        "raster_xy": [
+          432,
+          576
+        ]
+      },
+      {
+        "T_s": 0.625,
+        "Cs_equation": 2.4,
+        "Cs_nearest_ink": 2.39731,
+        "raster_xy": [
+          436,
+          584
+        ]
+      },
+      {
+        "T_s": 0.65,
+        "Cs_equation": 2.30769,
+        "Cs_nearest_ink": 2.30303,
+        "raster_xy": [
+          439,
+          591
+        ]
+      },
+      {
+        "T_s": 0.675,
+        "Cs_equation": 2.22222,
+        "Cs_nearest_ink": 2.22222,
+        "raster_xy": [
+          443,
+          597
+        ]
+      },
+      {
+        "T_s": 0.7,
+        "Cs_equation": 2.14286,
+        "Cs_nearest_ink": 2.14141,
+        "raster_xy": [
+          447,
+          603
+        ]
+      },
+      {
+        "T_s": 0.725,
+        "Cs_equation": 2.06897,
+        "Cs_nearest_ink": 2.07407,
+        "raster_xy": [
+          451,
+          608
+        ]
+      },
+      {
+        "T_s": 0.75,
+        "Cs_equation": 2.0,
+        "Cs_nearest_ink": 2.00673,
+        "raster_xy": [
+          455,
+          613
+        ]
+      },
+      {
+        "T_s": 0.775,
+        "Cs_equation": 1.93548,
+        "Cs_nearest_ink": 1.93939,
+        "raster_xy": [
+          459,
+          618
+        ]
+      },
+      {
+        "T_s": 0.8,
+        "Cs_equation": 1.875,
+        "Cs_nearest_ink": 1.87205,
+        "raster_xy": [
+          463,
+          623
+        ]
+      },
+      {
+        "T_s": 0.825,
+        "Cs_equation": 1.81818,
+        "Cs_nearest_ink": 1.81818,
+        "raster_xy": [
+          466,
+          627
+        ]
+      },
+      {
+        "T_s": 0.85,
+        "Cs_equation": 1.76471,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.875,
+        "Cs_equation": 1.71429,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.9,
+        "Cs_equation": 1.66667,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.925,
+        "Cs_equation": 1.62162,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.95,
+        "Cs_equation": 1.57895,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.975,
+        "Cs_equation": 1.53846,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 1.0,
+        "Cs_equation": 1.5,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 1.025,
+        "Cs_equation": 1.46341,
+        "Cs_nearest_ink": 1.46801,
+        "raster_xy": [
+          497,
+          653
+        ]
+      },
+      {
+        "T_s": 1.05,
+        "Cs_equation": 1.42857,
+        "Cs_nearest_ink": 1.42761,
+        "raster_xy": [
+          501,
+          656
+        ]
+      },
+      {
+        "T_s": 1.075,
+        "Cs_equation": 1.39535,
+        "Cs_nearest_ink": 1.40067,
+        "raster_xy": [
+          505,
+          658
+        ]
+      },
+      {
+        "T_s": 1.1,
+        "Cs_equation": 1.36364,
+        "Cs_nearest_ink": 1.36027,
+        "raster_xy": [
+          509,
+          661
+        ]
+      },
+      {
+        "T_s": 1.125,
+        "Cs_equation": 1.33333,
+        "Cs_nearest_ink": 1.33333,
+        "raster_xy": [
+          513,
+          663
+        ]
+      },
+      {
+        "T_s": 1.15,
+        "Cs_equation": 1.30435,
+        "Cs_nearest_ink": 1.3064,
+        "raster_xy": [
+          517,
+          665
+        ]
+      },
+      {
+        "T_s": 1.175,
+        "Cs_equation": 1.2766,
+        "Cs_nearest_ink": 1.26599,
+        "raster_xy": [
+          521,
+          668
+        ]
+      },
+      {
+        "T_s": 1.2,
+        "Cs_equation": 1.25,
+        "Cs_nearest_ink": 1.25253,
+        "raster_xy": [
+          524,
+          669
+        ]
+      },
+      {
+        "T_s": 1.225,
+        "Cs_equation": 1.22449,
+        "Cs_nearest_ink": 1.22559,
+        "raster_xy": [
+          528,
+          671
+        ]
+      },
+      {
+        "T_s": 1.25,
+        "Cs_equation": 1.2,
+        "Cs_nearest_ink": 1.19865,
+        "raster_xy": [
+          532,
+          673
+        ]
+      },
+      {
+        "T_s": 1.275,
+        "Cs_equation": 1.17647,
+        "Cs_nearest_ink": 1.17172,
+        "raster_xy": [
+          536,
+          675
+        ]
+      },
+      {
+        "T_s": 1.3,
+        "Cs_equation": 1.15385,
+        "Cs_nearest_ink": 1.15825,
+        "raster_xy": [
+          540,
+          676
+        ]
+      },
+      {
+        "T_s": 1.325,
+        "Cs_equation": 1.13208,
+        "Cs_nearest_ink": 1.13131,
+        "raster_xy": [
+          544,
+          678
+        ]
+      },
+      {
+        "T_s": 1.35,
+        "Cs_equation": 1.11111,
+        "Cs_nearest_ink": 1.11785,
+        "raster_xy": [
+          548,
+          679
+        ]
+      },
+      {
+        "T_s": 1.375,
+        "Cs_equation": 1.09091,
+        "Cs_nearest_ink": 1.09091,
+        "raster_xy": [
+          551,
+          681
+        ]
+      },
+      {
+        "T_s": 1.4,
+        "Cs_equation": 1.07143,
+        "Cs_nearest_ink": 1.07744,
+        "raster_xy": [
+          555,
+          682
+        ]
+      },
+      {
+        "T_s": 1.425,
+        "Cs_equation": 1.05263,
+        "Cs_nearest_ink": 1.05051,
+        "raster_xy": [
+          559,
+          684
+        ]
+      },
+      {
+        "T_s": 1.45,
+        "Cs_equation": 1.03448,
+        "Cs_nearest_ink": 1.03704,
+        "raster_xy": [
+          563,
+          685
+        ]
+      },
+      {
+        "T_s": 1.475,
+        "Cs_equation": 1.01695,
+        "Cs_nearest_ink": 1.02357,
+        "raster_xy": [
+          567,
+          686
+        ]
+      },
+      {
+        "T_s": 1.5,
+        "Cs_equation": 1.0,
+        "Cs_nearest_ink": 0.99663,
+        "raster_xy": [
+          571,
+          688
+        ]
+      },
+      {
+        "T_s": 1.525,
+        "Cs_equation": 0.98361,
+        "Cs_nearest_ink": 0.98316,
+        "raster_xy": [
+          575,
+          689
+        ]
+      },
+      {
+        "T_s": 1.55,
+        "Cs_equation": 0.96774,
+        "Cs_nearest_ink": 0.9697,
+        "raster_xy": [
+          578,
+          690
+        ]
+      },
+      {
+        "T_s": 1.575,
+        "Cs_equation": 0.95238,
+        "Cs_nearest_ink": 0.95623,
+        "raster_xy": [
+          582,
+          691
+        ]
+      },
+      {
+        "T_s": 1.6,
+        "Cs_equation": 0.9375,
+        "Cs_nearest_ink": 0.94276,
+        "raster_xy": [
+          586,
+          692
+        ]
+      },
+      {
+        "T_s": 1.625,
+        "Cs_equation": 0.92308,
+        "Cs_nearest_ink": 0.92929,
+        "raster_xy": [
+          590,
+          693
+        ]
+      },
+      {
+        "T_s": 1.65,
+        "Cs_equation": 0.90909,
+        "Cs_nearest_ink": 0.91582,
+        "raster_xy": [
+          594,
+          694
+        ]
+      },
+      {
+        "T_s": 1.675,
+        "Cs_equation": 0.89552,
+        "Cs_nearest_ink": 0.88889,
+        "raster_xy": [
+          598,
+          696
+        ]
+      },
+      {
+        "T_s": 1.7,
+        "Cs_equation": 0.88235,
+        "Cs_nearest_ink": 0.88889,
+        "raster_xy": [
+          602,
+          696
+        ]
+      },
+      {
+        "T_s": 1.725,
+        "Cs_equation": 0.86957,
+        "Cs_nearest_ink": 0.87542,
+        "raster_xy": [
+          606,
+          697
+        ]
+      },
+      {
+        "T_s": 1.75,
+        "Cs_equation": 0.85714,
+        "Cs_nearest_ink": 0.86195,
+        "raster_xy": [
+          609,
+          698
+        ]
+      },
+      {
+        "T_s": 1.775,
+        "Cs_equation": 0.84507,
+        "Cs_nearest_ink": 0.84848,
+        "raster_xy": [
+          613,
+          699
+        ]
+      },
+      {
+        "T_s": 1.8,
+        "Cs_equation": 0.83333,
+        "Cs_nearest_ink": 0.83502,
+        "raster_xy": [
+          617,
+          700
+        ]
+      },
+      {
+        "T_s": 1.825,
+        "Cs_equation": 0.82192,
+        "Cs_nearest_ink": 0.82155,
+        "raster_xy": [
+          621,
+          701
+        ]
+      },
+      {
+        "T_s": 1.85,
+        "Cs_equation": 0.81081,
+        "Cs_nearest_ink": 0.80808,
+        "raster_xy": [
+          625,
+          702
+        ]
+      },
+      {
+        "T_s": 1.875,
+        "Cs_equation": 0.8,
+        "Cs_nearest_ink": 0.79461,
+        "raster_xy": [
+          629,
+          703
+        ]
+      },
+      {
+        "T_s": 1.9,
+        "Cs_equation": 0.78947,
+        "Cs_nearest_ink": 0.79461,
+        "raster_xy": [
+          633,
+          703
+        ]
+      },
+      {
+        "T_s": 1.925,
+        "Cs_equation": 0.77922,
+        "Cs_nearest_ink": 0.78114,
+        "raster_xy": [
+          636,
+          704
+        ]
+      },
+      {
+        "T_s": 1.95,
+        "Cs_equation": 0.76923,
+        "Cs_nearest_ink": 0.76768,
+        "raster_xy": [
+          640,
+          705
+        ]
+      },
+      {
+        "T_s": 1.975,
+        "Cs_equation": 0.75949,
+        "Cs_nearest_ink": 0.75421,
+        "raster_xy": [
+          644,
+          706
+        ]
+      },
+      {
+        "T_s": 2.0,
+        "Cs_equation": 0.75,
+        "Cs_nearest_ink": 0.75421,
+        "raster_xy": [
+          648,
+          706
+        ]
+      },
+      {
+        "T_s": 2.025,
+        "Cs_equation": 0.7316,
+        "Cs_nearest_ink": 0.72727,
+        "raster_xy": [
+          652,
+          708
+        ]
+      },
+      {
+        "T_s": 2.05,
+        "Cs_equation": 0.71386,
+        "Cs_nearest_ink": 0.7138,
+        "raster_xy": [
+          656,
+          709
+        ]
+      },
+      {
+        "T_s": 2.075,
+        "Cs_equation": 0.69676,
+        "Cs_nearest_ink": 0.70034,
+        "raster_xy": [
+          660,
+          710
+        ]
+      },
+      {
+        "T_s": 2.1,
+        "Cs_equation": 0.68027,
+        "Cs_nearest_ink": 0.68687,
+        "raster_xy": [
+          663,
+          711
+        ]
+      },
+      {
+        "T_s": 2.125,
+        "Cs_equation": 0.66436,
+        "Cs_nearest_ink": 0.65993,
+        "raster_xy": [
+          667,
+          713
+        ]
+      },
+      {
+        "T_s": 2.15,
+        "Cs_equation": 0.649,
+        "Cs_nearest_ink": 0.64646,
+        "raster_xy": [
+          671,
+          714
+        ]
+      },
+      {
+        "T_s": 2.175,
+        "Cs_equation": 0.63417,
+        "Cs_nearest_ink": 0.633,
+        "raster_xy": [
+          675,
+          715
+        ]
+      },
+      {
+        "T_s": 2.2,
+        "Cs_equation": 0.61983,
+        "Cs_nearest_ink": 0.61953,
+        "raster_xy": [
+          679,
+          716
+        ]
+      },
+      {
+        "T_s": 2.225,
+        "Cs_equation": 0.60598,
+        "Cs_nearest_ink": 0.60606,
+        "raster_xy": [
+          683,
+          717
+        ]
+      },
+      {
+        "T_s": 2.25,
+        "Cs_equation": 0.59259,
+        "Cs_nearest_ink": 0.59259,
+        "raster_xy": [
+          687,
+          718
+        ]
+      },
+      {
+        "T_s": 2.275,
+        "Cs_equation": 0.57964,
+        "Cs_nearest_ink": 0.57912,
+        "raster_xy": [
+          690,
+          719
+        ]
+      },
+      {
+        "T_s": 2.3,
+        "Cs_equation": 0.56711,
+        "Cs_nearest_ink": 0.56566,
+        "raster_xy": [
+          694,
+          720
+        ]
+      },
+      {
+        "T_s": 2.325,
+        "Cs_equation": 0.55498,
+        "Cs_nearest_ink": 0.55219,
+        "raster_xy": [
+          698,
+          721
+        ]
+      },
+      {
+        "T_s": 2.35,
+        "Cs_equation": 0.54323,
+        "Cs_nearest_ink": 0.53872,
+        "raster_xy": [
+          702,
+          722
+        ]
+      },
+      {
+        "T_s": 2.375,
+        "Cs_equation": 0.53186,
+        "Cs_nearest_ink": 0.52525,
+        "raster_xy": [
+          706,
+          723
+        ]
+      },
+      {
+        "T_s": 2.4,
+        "Cs_equation": 0.52083,
+        "Cs_nearest_ink": 0.52525,
+        "raster_xy": [
+          710,
+          723
+        ]
+      },
+      {
+        "T_s": 2.425,
+        "Cs_equation": 0.51015,
+        "Cs_nearest_ink": 0.51178,
+        "raster_xy": [
+          714,
+          724
+        ]
+      },
+      {
+        "T_s": 2.45,
+        "Cs_equation": 0.49979,
+        "Cs_nearest_ink": 0.49832,
+        "raster_xy": [
+          718,
+          725
+        ]
+      },
+      {
+        "T_s": 2.475,
+        "Cs_equation": 0.48975,
+        "Cs_nearest_ink": 0.48485,
+        "raster_xy": [
+          721,
+          726
+        ]
+      },
+      {
+        "T_s": 2.5,
+        "Cs_equation": 0.48,
+        "Cs_nearest_ink": 0.48485,
+        "raster_xy": [
+          725,
+          726
+        ]
+      },
+      {
+        "T_s": 2.525,
+        "Cs_equation": 0.47054,
+        "Cs_nearest_ink": 0.47138,
+        "raster_xy": [
+          729,
+          727
+        ]
+      },
+      {
+        "T_s": 2.55,
+        "Cs_equation": 0.46136,
+        "Cs_nearest_ink": 0.45791,
+        "raster_xy": [
+          733,
+          728
+        ]
+      },
+      {
+        "T_s": 2.575,
+        "Cs_equation": 0.45245,
+        "Cs_nearest_ink": 0.44444,
+        "raster_xy": [
+          737,
+          729
+        ]
+      },
+      {
+        "T_s": 2.6,
+        "Cs_equation": 0.44379,
+        "Cs_nearest_ink": 0.44444,
+        "raster_xy": [
+          741,
+          729
+        ]
+      },
+      {
+        "T_s": 2.625,
+        "Cs_equation": 0.43537,
+        "Cs_nearest_ink": 0.43098,
+        "raster_xy": [
+          745,
+          730
+        ]
+      },
+      {
+        "T_s": 2.65,
+        "Cs_equation": 0.4272,
+        "Cs_nearest_ink": 0.43098,
+        "raster_xy": [
+          748,
+          730
+        ]
+      },
+      {
+        "T_s": 2.675,
+        "Cs_equation": 0.41925,
+        "Cs_nearest_ink": 0.41751,
+        "raster_xy": [
+          752,
+          731
+        ]
+      },
+      {
+        "T_s": 2.7,
+        "Cs_equation": 0.41152,
+        "Cs_nearest_ink": 0.41751,
+        "raster_xy": [
+          756,
+          731
+        ]
+      },
+      {
+        "T_s": 2.725,
+        "Cs_equation": 0.40401,
+        "Cs_nearest_ink": 0.40404,
+        "raster_xy": [
+          760,
+          732
+        ]
+      },
+      {
+        "T_s": 2.75,
+        "Cs_equation": 0.39669,
+        "Cs_nearest_ink": 0.39057,
+        "raster_xy": [
+          764,
+          733
+        ]
+      },
+      {
+        "T_s": 2.775,
+        "Cs_equation": 0.38958,
+        "Cs_nearest_ink": 0.39057,
+        "raster_xy": [
+          768,
+          733
+        ]
+      },
+      {
+        "T_s": 2.8,
+        "Cs_equation": 0.38265,
+        "Cs_nearest_ink": 0.3771,
+        "raster_xy": [
+          772,
+          734
+        ]
+      },
+      {
+        "T_s": 2.825,
+        "Cs_equation": 0.37591,
+        "Cs_nearest_ink": 0.3771,
+        "raster_xy": [
+          775,
+          734
+        ]
+      },
+      {
+        "T_s": 2.85,
+        "Cs_equation": 0.36934,
+        "Cs_nearest_ink": 0.36364,
+        "raster_xy": [
+          779,
+          735
+        ]
+      },
+      {
+        "T_s": 2.875,
+        "Cs_equation": 0.36295,
+        "Cs_nearest_ink": 0.36364,
+        "raster_xy": [
+          783,
+          735
+        ]
+      },
+      {
+        "T_s": 2.9,
+        "Cs_equation": 0.35672,
+        "Cs_nearest_ink": 0.35017,
+        "raster_xy": [
+          787,
+          736
+        ]
+      },
+      {
+        "T_s": 2.925,
+        "Cs_equation": 0.35065,
+        "Cs_nearest_ink": 0.35017,
+        "raster_xy": [
+          791,
+          736
+        ]
+      },
+      {
+        "T_s": 2.95,
+        "Cs_equation": 0.34473,
+        "Cs_nearest_ink": 0.35017,
+        "raster_xy": [
+          795,
+          736
+        ]
+      },
+      {
+        "T_s": 2.975,
+        "Cs_equation": 0.33896,
+        "Cs_nearest_ink": 0.3367,
+        "raster_xy": [
+          799,
+          737
+        ]
+      },
+      {
+        "T_s": 3.0,
+        "Cs_equation": 0.33333,
+        "Cs_nearest_ink": 0.3367,
+        "raster_xy": [
+          802,
+          737
+        ]
+      },
+      {
+        "T_s": 3.025,
+        "Cs_equation": 0.32785,
+        "Cs_nearest_ink": 0.32323,
+        "raster_xy": [
+          806,
+          738
+        ]
+      },
+      {
+        "T_s": 3.05,
+        "Cs_equation": 0.32249,
+        "Cs_nearest_ink": 0.32323,
+        "raster_xy": [
+          810,
+          738
+        ]
+      },
+      {
+        "T_s": 3.075,
+        "Cs_equation": 0.31727,
+        "Cs_nearest_ink": 0.32323,
+        "raster_xy": [
+          814,
+          738
+        ]
+      },
+      {
+        "T_s": 3.1,
+        "Cs_equation": 0.31217,
+        "Cs_nearest_ink": 0.30976,
+        "raster_xy": [
+          818,
+          739
+        ]
+      },
+      {
+        "T_s": 3.125,
+        "Cs_equation": 0.3072,
+        "Cs_nearest_ink": 0.30976,
+        "raster_xy": [
+          822,
+          739
+        ]
+      },
+      {
+        "T_s": 3.15,
+        "Cs_equation": 0.30234,
+        "Cs_nearest_ink": 0.2963,
+        "raster_xy": [
+          826,
+          740
+        ]
+      },
+      {
+        "T_s": 3.175,
+        "Cs_equation": 0.2976,
+        "Cs_nearest_ink": 0.2963,
+        "raster_xy": [
+          830,
+          740
+        ]
+      },
+      {
+        "T_s": 3.2,
+        "Cs_equation": 0.29297,
+        "Cs_nearest_ink": 0.2963,
+        "raster_xy": [
+          833,
+          740
+        ]
+      },
+      {
+        "T_s": 3.225,
+        "Cs_equation": 0.28844,
+        "Cs_nearest_ink": 0.28283,
+        "raster_xy": [
+          837,
+          741
+        ]
+      },
+      {
+        "T_s": 3.25,
+        "Cs_equation": 0.28402,
+        "Cs_nearest_ink": 0.28283,
+        "raster_xy": [
+          841,
+          741
+        ]
+      },
+      {
+        "T_s": 3.275,
+        "Cs_equation": 0.2797,
+        "Cs_nearest_ink": 0.28283,
+        "raster_xy": [
+          845,
+          741
+        ]
+      },
+      {
+        "T_s": 3.3,
+        "Cs_equation": 0.27548,
+        "Cs_nearest_ink": 0.26936,
+        "raster_xy": [
+          849,
+          742
+        ]
+      },
+      {
+        "T_s": 3.325,
+        "Cs_equation": 0.27136,
+        "Cs_nearest_ink": 0.26936,
+        "raster_xy": [
+          853,
+          742
+        ]
+      },
+      {
+        "T_s": 3.35,
+        "Cs_equation": 0.26732,
+        "Cs_nearest_ink": 0.26936,
+        "raster_xy": [
+          857,
+          742
+        ]
+      },
+      {
+        "T_s": 3.375,
+        "Cs_equation": 0.26337,
+        "Cs_nearest_ink": 0.26936,
+        "raster_xy": [
+          860,
+          742
+        ]
+      },
+      {
+        "T_s": 3.4,
+        "Cs_equation": 0.25952,
+        "Cs_nearest_ink": 0.25589,
+        "raster_xy": [
+          864,
+          743
+        ]
+      },
+      {
+        "T_s": 3.425,
+        "Cs_equation": 0.25574,
+        "Cs_nearest_ink": 0.25589,
+        "raster_xy": [
+          868,
+          743
+        ]
+      },
+      {
+        "T_s": 3.45,
+        "Cs_equation": 0.25205,
+        "Cs_nearest_ink": 0.25589,
+        "raster_xy": [
+          872,
+          743
+        ]
+      },
+      {
+        "T_s": 3.475,
+        "Cs_equation": 0.24843,
+        "Cs_nearest_ink": 0.24242,
+        "raster_xy": [
+          876,
+          744
+        ]
+      },
+      {
+        "T_s": 3.5,
+        "Cs_equation": 0.2449,
+        "Cs_nearest_ink": 0.24242,
+        "raster_xy": [
+          880,
+          744
+        ]
+      },
+      {
+        "T_s": 3.525,
+        "Cs_equation": 0.24144,
+        "Cs_nearest_ink": 0.24242,
+        "raster_xy": [
+          884,
+          744
+        ]
+      },
+      {
+        "T_s": 3.55,
+        "Cs_equation": 0.23805,
+        "Cs_nearest_ink": 0.24242,
+        "raster_xy": [
+          887,
+          744
+        ]
+      },
+      {
+        "T_s": 3.575,
+        "Cs_equation": 0.23473,
+        "Cs_nearest_ink": 0.22896,
+        "raster_xy": [
+          891,
+          745
+        ]
+      },
+      {
+        "T_s": 3.6,
+        "Cs_equation": 0.23148,
+        "Cs_nearest_ink": 0.22896,
+        "raster_xy": [
+          895,
+          745
+        ]
+      },
+      {
+        "T_s": 3.625,
+        "Cs_equation": 0.2283,
+        "Cs_nearest_ink": 0.22896,
+        "raster_xy": [
+          899,
+          745
+        ]
+      },
+      {
+        "T_s": 3.65,
+        "Cs_equation": 0.22518,
+        "Cs_nearest_ink": 0.22896,
+        "raster_xy": [
+          903,
+          745
+        ]
+      },
+      {
+        "T_s": 3.675,
+        "Cs_equation": 0.22213,
+        "Cs_nearest_ink": 0.21549,
+        "raster_xy": [
+          907,
+          746
+        ]
+      },
+      {
+        "T_s": 3.7,
+        "Cs_equation": 0.21914,
+        "Cs_nearest_ink": 0.21549,
+        "raster_xy": [
+          911,
+          746
+        ]
+      },
+      {
+        "T_s": 3.725,
+        "Cs_equation": 0.21621,
+        "Cs_nearest_ink": 0.21549,
+        "raster_xy": [
+          915,
+          746
+        ]
+      },
+      {
+        "T_s": 3.75,
+        "Cs_equation": 0.21333,
+        "Cs_nearest_ink": 0.21549,
+        "raster_xy": [
+          918,
+          746
+        ]
+      },
+      {
+        "T_s": 3.775,
+        "Cs_equation": 0.21052,
+        "Cs_nearest_ink": 0.21549,
+        "raster_xy": [
+          922,
+          746
+        ]
+      },
+      {
+        "T_s": 3.8,
+        "Cs_equation": 0.20776,
+        "Cs_nearest_ink": 0.20202,
+        "raster_xy": [
+          926,
+          747
+        ]
+      },
+      {
+        "T_s": 3.825,
+        "Cs_equation": 0.20505,
+        "Cs_nearest_ink": 0.20202,
+        "raster_xy": [
+          930,
+          747
+        ]
+      },
+      {
+        "T_s": 3.85,
+        "Cs_equation": 0.2024,
+        "Cs_nearest_ink": 0.20202,
+        "raster_xy": [
+          934,
+          747
+        ]
+      },
+      {
+        "T_s": 3.875,
+        "Cs_equation": 0.19979,
+        "Cs_nearest_ink": 0.20202,
+        "raster_xy": [
+          938,
+          747
+        ]
+      },
+      {
+        "T_s": 3.9,
+        "Cs_equation": 0.19724,
+        "Cs_nearest_ink": 0.20202,
+        "raster_xy": [
+          942,
+          747
+        ]
+      },
+      {
+        "T_s": 3.925,
+        "Cs_equation": 0.19473,
+        "Cs_nearest_ink": 0.18855,
+        "raster_xy": [
+          945,
+          748
+        ]
+      },
+      {
+        "T_s": 3.95,
+        "Cs_equation": 0.19228,
+        "Cs_nearest_ink": 0.18855,
+        "raster_xy": [
+          949,
+          748
+        ]
+      },
+      {
+        "T_s": 3.975,
+        "Cs_equation": 0.18987,
+        "Cs_nearest_ink": 0.18855,
+        "raster_xy": [
+          953,
+          748
+        ]
+      },
+      {
+        "T_s": 4.0,
+        "Cs_equation": 0.1875,
+        "raster_exclusion": "plot border"
+      }
+    ],
+    "SC": [
+      {
+        "T_s": 0.0,
+        "Cs_equation": 1.15,
+        "raster_exclusion": "plot border"
+      },
+      {
+        "T_s": 0.025,
+        "Cs_equation": 1.36562,
+        "Cs_nearest_ink": 1.36027,
+        "raster_xy": [
+          343,
+          661
+        ]
+      },
+      {
+        "T_s": 0.05,
+        "Cs_equation": 1.58125,
+        "Cs_nearest_ink": 1.57576,
+        "raster_xy": [
+          347,
+          645
+        ]
+      },
+      {
+        "T_s": 0.075,
+        "Cs_equation": 1.79687,
+        "Cs_nearest_ink": 1.79125,
+        "raster_xy": [
+          351,
+          629
+        ]
+      },
+      {
+        "T_s": 0.1,
+        "Cs_equation": 2.0125,
+        "Cs_nearest_ink": 2.00673,
+        "raster_xy": [
+          354,
+          613
+        ]
+      },
+      {
+        "T_s": 0.125,
+        "Cs_equation": 2.22812,
+        "Cs_nearest_ink": 2.22222,
+        "raster_xy": [
+          358,
+          597
+        ]
+      },
+      {
+        "T_s": 0.15,
+        "Cs_equation": 2.44375,
+        "Cs_nearest_ink": 2.43771,
+        "raster_xy": [
+          362,
+          581
+        ]
+      },
+      {
+        "T_s": 0.175,
+        "Cs_equation": 2.65937,
+        "Cs_nearest_ink": 2.6532,
+        "raster_xy": [
+          366,
+          565
+        ]
+      },
+      {
+        "T_s": 0.2,
+        "Cs_equation": 2.875,
+        "Cs_nearest_ink": 2.86869,
+        "raster_xy": [
+          370,
+          549
+        ]
+      },
+      {
+        "T_s": 0.225,
+        "Cs_equation": 2.875,
+        "Cs_nearest_ink": 2.86869,
+        "raster_xy": [
+          374,
+          549
+        ]
+      },
+      {
+        "T_s": 0.25,
+        "Cs_equation": 2.875,
+        "Cs_nearest_ink": 2.86869,
+        "raster_xy": [
+          378,
+          549
+        ]
+      },
+      {
+        "T_s": 0.275,
+        "Cs_equation": 2.875,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.3,
+        "Cs_equation": 2.875,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.325,
+        "Cs_equation": 2.875,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.35,
+        "Cs_equation": 2.875,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.375,
+        "Cs_equation": 2.875,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.4,
+        "Cs_equation": 2.875,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.425,
+        "Cs_equation": 2.875,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.45,
+        "Cs_equation": 2.875,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.475,
+        "Cs_equation": 2.875,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.5,
+        "Cs_equation": 2.875,
+        "Cs_nearest_ink": 2.86869,
+        "raster_xy": [
+          416,
+          549
+        ]
+      },
+      {
+        "T_s": 0.525,
+        "Cs_equation": 2.875,
+        "Cs_nearest_ink": 2.86869,
+        "raster_xy": [
+          420,
+          549
+        ]
+      },
+      {
+        "T_s": 0.55,
+        "Cs_equation": 2.875,
+        "Cs_nearest_ink": 2.86869,
+        "raster_xy": [
+          424,
+          549
+        ]
+      },
+      {
+        "T_s": 0.575,
+        "Cs_equation": 2.875,
+        "Cs_nearest_ink": 2.86869,
+        "raster_xy": [
+          428,
+          549
+        ]
+      },
+      {
+        "T_s": 0.6,
+        "Cs_equation": 2.875,
+        "Cs_nearest_ink": 2.86869,
+        "raster_xy": [
+          432,
+          549
+        ]
+      },
+      {
+        "T_s": 0.625,
+        "Cs_equation": 2.76,
+        "Cs_nearest_ink": 2.76094,
+        "raster_xy": [
+          436,
+          557
+        ]
+      },
+      {
+        "T_s": 0.65,
+        "Cs_equation": 2.65385,
+        "Cs_nearest_ink": 2.6532,
+        "raster_xy": [
+          439,
+          565
+        ]
+      },
+      {
+        "T_s": 0.675,
+        "Cs_equation": 2.55556,
+        "Cs_nearest_ink": 2.55892,
+        "raster_xy": [
+          443,
+          572
+        ]
+      },
+      {
+        "T_s": 0.7,
+        "Cs_equation": 2.46429,
+        "Cs_nearest_ink": 2.46465,
+        "raster_xy": [
+          447,
+          579
+        ]
+      },
+      {
+        "T_s": 0.725,
+        "Cs_equation": 2.37931,
+        "Cs_nearest_ink": 2.38384,
+        "raster_xy": [
+          451,
+          585
+        ]
+      },
+      {
+        "T_s": 0.75,
+        "Cs_equation": 2.3,
+        "Cs_nearest_ink": 2.30303,
+        "raster_xy": [
+          455,
+          591
+        ]
+      },
+      {
+        "T_s": 0.775,
+        "Cs_equation": 2.22581,
+        "Cs_nearest_ink": 2.22222,
+        "raster_xy": [
+          459,
+          597
+        ]
+      },
+      {
+        "T_s": 0.8,
+        "Cs_equation": 2.15625,
+        "Cs_nearest_ink": 2.15488,
+        "raster_xy": [
+          463,
+          602
+        ]
+      },
+      {
+        "T_s": 0.825,
+        "Cs_equation": 2.09091,
+        "Cs_nearest_ink": 2.08754,
+        "raster_xy": [
+          466,
+          607
+        ]
+      },
+      {
+        "T_s": 0.85,
+        "Cs_equation": 2.02941,
+        "Cs_nearest_ink": 2.03367,
+        "raster_xy": [
+          470,
+          611
+        ]
+      },
+      {
+        "T_s": 0.875,
+        "Cs_equation": 1.97143,
+        "Cs_nearest_ink": 1.96633,
+        "raster_xy": [
+          474,
+          616
+        ]
+      },
+      {
+        "T_s": 0.9,
+        "Cs_equation": 1.91667,
+        "Cs_nearest_ink": 1.91246,
+        "raster_xy": [
+          478,
+          620
+        ]
+      },
+      {
+        "T_s": 0.925,
+        "Cs_equation": 1.86486,
+        "Cs_nearest_ink": 1.85859,
+        "raster_xy": [
+          482,
+          624
+        ]
+      },
+      {
+        "T_s": 0.95,
+        "Cs_equation": 1.81579,
+        "Cs_nearest_ink": 1.81818,
+        "raster_xy": [
+          486,
+          627
+        ]
+      },
+      {
+        "T_s": 0.975,
+        "Cs_equation": 1.76923,
+        "Cs_nearest_ink": 1.76431,
+        "raster_xy": [
+          490,
+          631
+        ]
+      },
+      {
+        "T_s": 1.0,
+        "Cs_equation": 1.725,
+        "Cs_nearest_ink": 1.72391,
+        "raster_xy": [
+          494,
+          634
+        ]
+      },
+      {
+        "T_s": 1.025,
+        "Cs_equation": 1.68293,
+        "Cs_nearest_ink": 1.6835,
+        "raster_xy": [
+          497,
+          637
+        ]
+      },
+      {
+        "T_s": 1.05,
+        "Cs_equation": 1.64286,
+        "Cs_nearest_ink": 1.6431,
+        "raster_xy": [
+          501,
+          640
+        ]
+      },
+      {
+        "T_s": 1.075,
+        "Cs_equation": 1.60465,
+        "Cs_nearest_ink": 1.60269,
+        "raster_xy": [
+          505,
+          643
+        ]
+      },
+      {
+        "T_s": 1.1,
+        "Cs_equation": 1.56818,
+        "Cs_nearest_ink": 1.56229,
+        "raster_xy": [
+          509,
+          646
+        ]
+      },
+      {
+        "T_s": 1.125,
+        "Cs_equation": 1.53333,
+        "Cs_nearest_ink": 1.53535,
+        "raster_xy": [
+          513,
+          648
+        ]
+      },
+      {
+        "T_s": 1.15,
+        "Cs_equation": 1.5,
+        "Cs_nearest_ink": 1.49495,
+        "raster_xy": [
+          517,
+          651
+        ]
+      },
+      {
+        "T_s": 1.175,
+        "Cs_equation": 1.46809,
+        "Cs_nearest_ink": 1.46801,
+        "raster_xy": [
+          521,
+          653
+        ]
+      },
+      {
+        "T_s": 1.2,
+        "Cs_equation": 1.4375,
+        "Cs_nearest_ink": 1.44108,
+        "raster_xy": [
+          524,
+          655
+        ]
+      },
+      {
+        "T_s": 1.225,
+        "Cs_equation": 1.40816,
+        "Cs_nearest_ink": 1.41414,
+        "raster_xy": [
+          528,
+          657
+        ]
+      },
+      {
+        "T_s": 1.25,
+        "Cs_equation": 1.38,
+        "Cs_nearest_ink": 1.37374,
+        "raster_xy": [
+          532,
+          660
+        ]
+      },
+      {
+        "T_s": 1.275,
+        "Cs_equation": 1.35294,
+        "Cs_nearest_ink": 1.3468,
+        "raster_xy": [
+          536,
+          662
+        ]
+      },
+      {
+        "T_s": 1.3,
+        "Cs_equation": 1.32692,
+        "Cs_nearest_ink": 1.33333,
+        "raster_xy": [
+          540,
+          663
+        ]
+      },
+      {
+        "T_s": 1.325,
+        "Cs_equation": 1.30189,
+        "Cs_nearest_ink": 1.3064,
+        "raster_xy": [
+          544,
+          665
+        ]
+      },
+      {
+        "T_s": 1.35,
+        "Cs_equation": 1.27778,
+        "Cs_nearest_ink": 1.27946,
+        "raster_xy": [
+          548,
+          667
+        ]
+      },
+      {
+        "T_s": 1.375,
+        "Cs_equation": 1.25455,
+        "Cs_nearest_ink": 1.25253,
+        "raster_xy": [
+          551,
+          669
+        ]
+      },
+      {
+        "T_s": 1.4,
+        "Cs_equation": 1.23214,
+        "Cs_nearest_ink": 1.22559,
+        "raster_xy": [
+          555,
+          671
+        ]
+      },
+      {
+        "T_s": 1.425,
+        "Cs_equation": 1.21053,
+        "Cs_nearest_ink": 1.21212,
+        "raster_xy": [
+          559,
+          672
+        ]
+      },
+      {
+        "T_s": 1.45,
+        "Cs_equation": 1.18966,
+        "Cs_nearest_ink": 1.18519,
+        "raster_xy": [
+          563,
+          674
+        ]
+      },
+      {
+        "T_s": 1.475,
+        "Cs_equation": 1.16949,
+        "Cs_nearest_ink": 1.17172,
+        "raster_xy": [
+          567,
+          675
+        ]
+      },
+      {
+        "T_s": 1.5,
+        "Cs_equation": 1.15,
+        "Cs_nearest_ink": 1.14478,
+        "raster_xy": [
+          571,
+          677
+        ]
+      },
+      {
+        "T_s": 1.525,
+        "Cs_equation": 1.13115,
+        "Cs_nearest_ink": 1.13131,
+        "raster_xy": [
+          575,
+          678
+        ]
+      },
+      {
+        "T_s": 1.55,
+        "Cs_equation": 1.1129,
+        "Cs_nearest_ink": 1.11785,
+        "raster_xy": [
+          578,
+          679
+        ]
+      },
+      {
+        "T_s": 1.575,
+        "Cs_equation": 1.09524,
+        "Cs_nearest_ink": 1.09091,
+        "raster_xy": [
+          582,
+          681
+        ]
+      },
+      {
+        "T_s": 1.6,
+        "Cs_equation": 1.07812,
+        "Cs_nearest_ink": 1.07744,
+        "raster_xy": [
+          586,
+          682
+        ]
+      },
+      {
+        "T_s": 1.625,
+        "Cs_equation": 1.06154,
+        "Cs_nearest_ink": 1.06397,
+        "raster_xy": [
+          590,
+          683
+        ]
+      },
+      {
+        "T_s": 1.65,
+        "Cs_equation": 1.04545,
+        "Cs_nearest_ink": 1.05051,
+        "raster_xy": [
+          594,
+          684
+        ]
+      },
+      {
+        "T_s": 1.675,
+        "Cs_equation": 1.02985,
+        "Cs_nearest_ink": 1.02357,
+        "raster_xy": [
+          598,
+          686
+        ]
+      },
+      {
+        "T_s": 1.7,
+        "Cs_equation": 1.01471,
+        "Cs_nearest_ink": 1.0101,
+        "raster_xy": [
+          602,
+          687
+        ]
+      },
+      {
+        "T_s": 1.725,
+        "Cs_equation": 1.0,
+        "Cs_nearest_ink": 0.99663,
+        "raster_xy": [
+          606,
+          688
+        ]
+      },
+      {
+        "T_s": 1.75,
+        "Cs_equation": 0.98571,
+        "Cs_nearest_ink": 0.98316,
+        "raster_xy": [
+          609,
+          689
+        ]
+      },
+      {
+        "T_s": 1.775,
+        "Cs_equation": 0.97183,
+        "Cs_nearest_ink": 0.9697,
+        "raster_xy": [
+          613,
+          690
+        ]
+      },
+      {
+        "T_s": 1.8,
+        "Cs_equation": 0.95833,
+        "Cs_nearest_ink": 0.95623,
+        "raster_xy": [
+          617,
+          691
+        ]
+      },
+      {
+        "T_s": 1.825,
+        "Cs_equation": 0.94521,
+        "Cs_nearest_ink": 0.94276,
+        "raster_xy": [
+          621,
+          692
+        ]
+      },
+      {
+        "T_s": 1.85,
+        "Cs_equation": 0.93243,
+        "Cs_nearest_ink": 0.92929,
+        "raster_xy": [
+          625,
+          693
+        ]
+      },
+      {
+        "T_s": 1.875,
+        "Cs_equation": 0.92,
+        "Cs_nearest_ink": 0.91582,
+        "raster_xy": [
+          629,
+          694
+        ]
+      },
+      {
+        "T_s": 1.9,
+        "Cs_equation": 0.90789,
+        "Cs_nearest_ink": 0.90236,
+        "raster_xy": [
+          633,
+          695
+        ]
+      },
+      {
+        "T_s": 1.925,
+        "Cs_equation": 0.8961,
+        "Cs_nearest_ink": 0.90236,
+        "raster_xy": [
+          636,
+          695
+        ]
+      },
+      {
+        "T_s": 1.95,
+        "Cs_equation": 0.88462,
+        "Cs_nearest_ink": 0.88889,
+        "raster_xy": [
+          640,
+          696
+        ]
+      },
+      {
+        "T_s": 1.975,
+        "Cs_equation": 0.87342,
+        "Cs_nearest_ink": 0.87542,
+        "raster_xy": [
+          644,
+          697
+        ]
+      },
+      {
+        "T_s": 2.0,
+        "Cs_equation": 0.8625,
+        "Cs_nearest_ink": 0.86195,
+        "raster_xy": [
+          648,
+          698
+        ]
+      },
+      {
+        "T_s": 2.025,
+        "Cs_equation": 0.84134,
+        "Cs_nearest_ink": 0.83502,
+        "raster_xy": [
+          652,
+          700
+        ]
+      },
+      {
+        "T_s": 2.05,
+        "Cs_equation": 0.82094,
+        "Cs_nearest_ink": 0.82155,
+        "raster_xy": [
+          656,
+          701
+        ]
+      },
+      {
+        "T_s": 2.075,
+        "Cs_equation": 0.80128,
+        "Cs_nearest_ink": 0.79461,
+        "raster_xy": [
+          660,
+          703
+        ]
+      },
+      {
+        "T_s": 2.1,
+        "Cs_equation": 0.78231,
+        "Cs_nearest_ink": 0.78114,
+        "raster_xy": [
+          663,
+          704
+        ]
+      },
+      {
+        "T_s": 2.125,
+        "Cs_equation": 0.76401,
+        "Cs_nearest_ink": 0.76768,
+        "raster_xy": [
+          667,
+          705
+        ]
+      },
+      {
+        "T_s": 2.15,
+        "Cs_equation": 0.74635,
+        "Cs_nearest_ink": 0.75421,
+        "raster_xy": [
+          671,
+          706
+        ]
+      },
+      {
+        "T_s": 2.175,
+        "Cs_equation": 0.72929,
+        "Cs_nearest_ink": 0.72727,
+        "raster_xy": [
+          675,
+          708
+        ]
+      },
+      {
+        "T_s": 2.2,
+        "Cs_equation": 0.71281,
+        "Cs_nearest_ink": 0.7138,
+        "raster_xy": [
+          679,
+          709
+        ]
+      },
+      {
+        "T_s": 2.225,
+        "Cs_equation": 0.69688,
+        "Cs_nearest_ink": 0.70034,
+        "raster_xy": [
+          683,
+          710
+        ]
+      },
+      {
+        "T_s": 2.25,
+        "Cs_equation": 0.68148,
+        "Cs_nearest_ink": 0.68687,
+        "raster_xy": [
+          687,
+          711
+        ]
+      },
+      {
+        "T_s": 2.275,
+        "Cs_equation": 0.66659,
+        "Cs_nearest_ink": 0.65993,
+        "raster_xy": [
+          690,
+          713
+        ]
+      },
+      {
+        "T_s": 2.3,
+        "Cs_equation": 0.65217,
+        "Cs_nearest_ink": 0.64646,
+        "raster_xy": [
+          694,
+          714
+        ]
+      },
+      {
+        "T_s": 2.325,
+        "Cs_equation": 0.63822,
+        "Cs_nearest_ink": 0.633,
+        "raster_xy": [
+          698,
+          715
+        ]
+      },
+      {
+        "T_s": 2.35,
+        "Cs_equation": 0.62472,
+        "Cs_nearest_ink": 0.61953,
+        "raster_xy": [
+          702,
+          716
+        ]
+      },
+      {
+        "T_s": 2.375,
+        "Cs_equation": 0.61163,
+        "Cs_nearest_ink": 0.60606,
+        "raster_xy": [
+          706,
+          717
+        ]
+      },
+      {
+        "T_s": 2.4,
+        "Cs_equation": 0.59896,
+        "Cs_nearest_ink": 0.59259,
+        "raster_xy": [
+          710,
+          718
+        ]
+      },
+      {
+        "T_s": 2.425,
+        "Cs_equation": 0.58667,
+        "Cs_nearest_ink": 0.59259,
+        "raster_xy": [
+          714,
+          718
+        ]
+      },
+      {
+        "T_s": 2.45,
+        "Cs_equation": 0.57476,
+        "Cs_nearest_ink": 0.57912,
+        "raster_xy": [
+          718,
+          719
+        ]
+      },
+      {
+        "T_s": 2.475,
+        "Cs_equation": 0.56321,
+        "Cs_nearest_ink": 0.56566,
+        "raster_xy": [
+          721,
+          720
+        ]
+      },
+      {
+        "T_s": 2.5,
+        "Cs_equation": 0.552,
+        "Cs_nearest_ink": 0.55219,
+        "raster_xy": [
+          725,
+          721
+        ]
+      },
+      {
+        "T_s": 2.525,
+        "Cs_equation": 0.54112,
+        "Cs_nearest_ink": 0.53872,
+        "raster_xy": [
+          729,
+          722
+        ]
+      },
+      {
+        "T_s": 2.55,
+        "Cs_equation": 0.53057,
+        "Cs_nearest_ink": 0.52525,
+        "raster_xy": [
+          733,
+          723
+        ]
+      },
+      {
+        "T_s": 2.575,
+        "Cs_equation": 0.52031,
+        "Cs_nearest_ink": 0.52525,
+        "raster_xy": [
+          737,
+          723
+        ]
+      },
+      {
+        "T_s": 2.6,
+        "Cs_equation": 0.51036,
+        "Cs_nearest_ink": 0.51178,
+        "raster_xy": [
+          741,
+          724
+        ]
+      },
+      {
+        "T_s": 2.625,
+        "Cs_equation": 0.50068,
+        "Cs_nearest_ink": 0.49832,
+        "raster_xy": [
+          745,
+          725
+        ]
+      },
+      {
+        "T_s": 2.65,
+        "Cs_equation": 0.49128,
+        "Cs_nearest_ink": 0.48485,
+        "raster_xy": [
+          748,
+          726
+        ]
+      },
+      {
+        "T_s": 2.675,
+        "Cs_equation": 0.48214,
+        "Cs_nearest_ink": 0.48485,
+        "raster_xy": [
+          752,
+          726
+        ]
+      },
+      {
+        "T_s": 2.7,
+        "Cs_equation": 0.47325,
+        "Cs_nearest_ink": 0.47138,
+        "raster_xy": [
+          756,
+          727
+        ]
+      },
+      {
+        "T_s": 2.725,
+        "Cs_equation": 0.46461,
+        "Cs_nearest_ink": 0.45791,
+        "raster_xy": [
+          760,
+          728
+        ]
+      },
+      {
+        "T_s": 2.75,
+        "Cs_equation": 0.4562,
+        "Cs_nearest_ink": 0.45791,
+        "raster_xy": [
+          764,
+          728
+        ]
+      },
+      {
+        "T_s": 2.775,
+        "Cs_equation": 0.44802,
+        "Cs_nearest_ink": 0.44444,
+        "raster_xy": [
+          768,
+          729
+        ]
+      },
+      {
+        "T_s": 2.8,
+        "Cs_equation": 0.44005,
+        "Cs_nearest_ink": 0.44444,
+        "raster_xy": [
+          772,
+          729
+        ]
+      },
+      {
+        "T_s": 2.825,
+        "Cs_equation": 0.4323,
+        "Cs_nearest_ink": 0.43098,
+        "raster_xy": [
+          775,
+          730
+        ]
+      },
+      {
+        "T_s": 2.85,
+        "Cs_equation": 0.42475,
+        "Cs_nearest_ink": 0.43098,
+        "raster_xy": [
+          779,
+          730
+        ]
+      },
+      {
+        "T_s": 2.875,
+        "Cs_equation": 0.41739,
+        "Cs_nearest_ink": 0.41751,
+        "raster_xy": [
+          783,
+          731
+        ]
+      },
+      {
+        "T_s": 2.9,
+        "Cs_equation": 0.41023,
+        "Cs_nearest_ink": 0.40404,
+        "raster_xy": [
+          787,
+          732
+        ]
+      },
+      {
+        "T_s": 2.925,
+        "Cs_equation": 0.40324,
+        "Cs_nearest_ink": 0.40404,
+        "raster_xy": [
+          791,
+          732
+        ]
+      },
+      {
+        "T_s": 2.95,
+        "Cs_equation": 0.39644,
+        "Cs_nearest_ink": 0.39057,
+        "raster_xy": [
+          795,
+          733
+        ]
+      },
+      {
+        "T_s": 2.975,
+        "Cs_equation": 0.3898,
+        "Cs_nearest_ink": 0.39057,
+        "raster_xy": [
+          799,
+          733
+        ]
+      },
+      {
+        "T_s": 3.0,
+        "Cs_equation": 0.38333,
+        "Cs_nearest_ink": 0.3771,
+        "raster_xy": [
+          802,
+          734
+        ]
+      },
+      {
+        "T_s": 3.025,
+        "Cs_equation": 0.37702,
+        "Cs_nearest_ink": 0.3771,
+        "raster_xy": [
+          806,
+          734
+        ]
+      },
+      {
+        "T_s": 3.05,
+        "Cs_equation": 0.37087,
+        "Cs_nearest_ink": 0.3771,
+        "raster_xy": [
+          810,
+          734
+        ]
+      },
+      {
+        "T_s": 3.075,
+        "Cs_equation": 0.36486,
+        "Cs_nearest_ink": 0.36364,
+        "raster_xy": [
+          814,
+          735
+        ]
+      },
+      {
+        "T_s": 3.1,
+        "Cs_equation": 0.359,
+        "Cs_nearest_ink": 0.36364,
+        "raster_xy": [
+          818,
+          735
+        ]
+      },
+      {
+        "T_s": 3.125,
+        "Cs_equation": 0.35328,
+        "Cs_nearest_ink": 0.35017,
+        "raster_xy": [
+          822,
+          736
+        ]
+      },
+      {
+        "T_s": 3.15,
+        "Cs_equation": 0.34769,
+        "Cs_nearest_ink": 0.35017,
+        "raster_xy": [
+          826,
+          736
+        ]
+      },
+      {
+        "T_s": 3.175,
+        "Cs_equation": 0.34224,
+        "Cs_nearest_ink": 0.3367,
+        "raster_xy": [
+          830,
+          737
+        ]
+      },
+      {
+        "T_s": 3.2,
+        "Cs_equation": 0.33691,
+        "Cs_nearest_ink": 0.3367,
+        "raster_xy": [
+          833,
+          737
+        ]
+      },
+      {
+        "T_s": 3.225,
+        "Cs_equation": 0.33171,
+        "Cs_nearest_ink": 0.3367,
+        "raster_xy": [
+          837,
+          737
+        ]
+      },
+      {
+        "T_s": 3.25,
+        "Cs_equation": 0.32663,
+        "Cs_nearest_ink": 0.32323,
+        "raster_xy": [
+          841,
+          738
+        ]
+      },
+      {
+        "T_s": 3.275,
+        "Cs_equation": 0.32166,
+        "Cs_nearest_ink": 0.32323,
+        "raster_xy": [
+          845,
+          738
+        ]
+      },
+      {
+        "T_s": 3.3,
+        "Cs_equation": 0.3168,
+        "Cs_nearest_ink": 0.32323,
+        "raster_xy": [
+          849,
+          738
+        ]
+      },
+      {
+        "T_s": 3.325,
+        "Cs_equation": 0.31206,
+        "Cs_nearest_ink": 0.30976,
+        "raster_xy": [
+          853,
+          739
+        ]
+      },
+      {
+        "T_s": 3.35,
+        "Cs_equation": 0.30742,
+        "Cs_nearest_ink": 0.30976,
+        "raster_xy": [
+          857,
+          739
+        ]
+      },
+      {
+        "T_s": 3.375,
+        "Cs_equation": 0.30288,
+        "Cs_nearest_ink": 0.2963,
+        "raster_xy": [
+          860,
+          740
+        ]
+      },
+      {
+        "T_s": 3.4,
+        "Cs_equation": 0.29844,
+        "Cs_nearest_ink": 0.2963,
+        "raster_xy": [
+          864,
+          740
+        ]
+      },
+      {
+        "T_s": 3.425,
+        "Cs_equation": 0.2941,
+        "Cs_nearest_ink": 0.2963,
+        "raster_xy": [
+          868,
+          740
+        ]
+      },
+      {
+        "T_s": 3.45,
+        "Cs_equation": 0.28986,
+        "Cs_nearest_ink": 0.2963,
+        "raster_xy": [
+          872,
+          740
+        ]
+      },
+      {
+        "T_s": 3.475,
+        "Cs_equation": 0.2857,
+        "Cs_nearest_ink": 0.28283,
+        "raster_xy": [
+          876,
+          741
+        ]
+      },
+      {
+        "T_s": 3.5,
+        "Cs_equation": 0.28163,
+        "Cs_nearest_ink": 0.28283,
+        "raster_xy": [
+          880,
+          741
+        ]
+      },
+      {
+        "T_s": 3.525,
+        "Cs_equation": 0.27765,
+        "Cs_nearest_ink": 0.28283,
+        "raster_xy": [
+          884,
+          741
+        ]
+      },
+      {
+        "T_s": 3.55,
+        "Cs_equation": 0.27376,
+        "Cs_nearest_ink": 0.26936,
+        "raster_xy": [
+          887,
+          742
+        ]
+      },
+      {
+        "T_s": 3.575,
+        "Cs_equation": 0.26994,
+        "Cs_nearest_ink": 0.26936,
+        "raster_xy": [
+          891,
+          742
+        ]
+      },
+      {
+        "T_s": 3.6,
+        "Cs_equation": 0.2662,
+        "Cs_nearest_ink": 0.26936,
+        "raster_xy": [
+          895,
+          742
+        ]
+      },
+      {
+        "T_s": 3.625,
+        "Cs_equation": 0.26254,
+        "Cs_nearest_ink": 0.25589,
+        "raster_xy": [
+          899,
+          743
+        ]
+      },
+      {
+        "T_s": 3.65,
+        "Cs_equation": 0.25896,
+        "Cs_nearest_ink": 0.25589,
+        "raster_xy": [
+          903,
+          743
+        ]
+      },
+      {
+        "T_s": 3.675,
+        "Cs_equation": 0.25545,
+        "Cs_nearest_ink": 0.25589,
+        "raster_xy": [
+          907,
+          743
+        ]
+      },
+      {
+        "T_s": 3.7,
+        "Cs_equation": 0.25201,
+        "Cs_nearest_ink": 0.25589,
+        "raster_xy": [
+          911,
+          743
+        ]
+      },
+      {
+        "T_s": 3.725,
+        "Cs_equation": 0.24864,
+        "Cs_nearest_ink": 0.24242,
+        "raster_xy": [
+          915,
+          744
+        ]
+      },
+      {
+        "T_s": 3.75,
+        "Cs_equation": 0.24533,
+        "Cs_nearest_ink": 0.24242,
+        "raster_xy": [
+          918,
+          744
+        ]
+      },
+      {
+        "T_s": 3.775,
+        "Cs_equation": 0.24209,
+        "Cs_nearest_ink": 0.24242,
+        "raster_xy": [
+          922,
+          744
+        ]
+      },
+      {
+        "T_s": 3.8,
+        "Cs_equation": 0.23892,
+        "Cs_nearest_ink": 0.24242,
+        "raster_xy": [
+          926,
+          744
+        ]
+      },
+      {
+        "T_s": 3.825,
+        "Cs_equation": 0.23581,
+        "Cs_nearest_ink": 0.24242,
+        "raster_xy": [
+          930,
+          744
+        ]
+      },
+      {
+        "T_s": 3.85,
+        "Cs_equation": 0.23275,
+        "Cs_nearest_ink": 0.22896,
+        "raster_xy": [
+          934,
+          745
+        ]
+      },
+      {
+        "T_s": 3.875,
+        "Cs_equation": 0.22976,
+        "Cs_nearest_ink": 0.22896,
+        "raster_xy": [
+          938,
+          745
+        ]
+      },
+      {
+        "T_s": 3.9,
+        "Cs_equation": 0.22682,
+        "Cs_nearest_ink": 0.22896,
+        "raster_xy": [
+          942,
+          745
+        ]
+      },
+      {
+        "T_s": 3.925,
+        "Cs_equation": 0.22394,
+        "Cs_nearest_ink": 0.22896,
+        "raster_xy": [
+          945,
+          745
+        ]
+      },
+      {
+        "T_s": 3.95,
+        "Cs_equation": 0.22112,
+        "Cs_nearest_ink": 0.21549,
+        "raster_xy": [
+          949,
+          746
+        ]
+      },
+      {
+        "T_s": 3.975,
+        "Cs_equation": 0.21835,
+        "Cs_nearest_ink": 0.21549,
+        "raster_xy": [
+          953,
+          746
+        ]
+      },
+      {
+        "T_s": 4.0,
+        "Cs_equation": 0.21562,
+        "raster_exclusion": "plot border"
+      }
+    ],
+    "SD": [
+      {
+        "T_s": 0.0,
+        "Cs_equation": 1.35,
+        "raster_exclusion": "plot border"
+      },
+      {
+        "T_s": 0.025,
+        "Cs_equation": 1.60313,
+        "Cs_nearest_ink": 1.60269,
+        "raster_xy": [
+          343,
+          643
+        ]
+      },
+      {
+        "T_s": 0.05,
+        "Cs_equation": 1.85625,
+        "Cs_nearest_ink": 1.85859,
+        "raster_xy": [
+          347,
+          624
+        ]
+      },
+      {
+        "T_s": 0.075,
+        "Cs_equation": 2.10938,
+        "Cs_nearest_ink": 2.11448,
+        "raster_xy": [
+          351,
+          605
+        ]
+      },
+      {
+        "T_s": 0.1,
+        "Cs_equation": 2.3625,
+        "Cs_nearest_ink": 2.3569,
+        "raster_xy": [
+          354,
+          587
+        ]
+      },
+      {
+        "T_s": 0.125,
+        "Cs_equation": 2.61563,
+        "Cs_nearest_ink": 2.61279,
+        "raster_xy": [
+          358,
+          568
+        ]
+      },
+      {
+        "T_s": 0.15,
+        "Cs_equation": 2.86875,
+        "Cs_nearest_ink": 2.86869,
+        "raster_xy": [
+          362,
+          549
+        ]
+      },
+      {
+        "T_s": 0.175,
+        "Cs_equation": 3.12188,
+        "Cs_nearest_ink": 3.12458,
+        "raster_xy": [
+          366,
+          530
+        ]
+      },
+      {
+        "T_s": 0.2,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          370,
+          512
+        ]
+      },
+      {
+        "T_s": 0.225,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          374,
+          512
+        ]
+      },
+      {
+        "T_s": 0.25,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          378,
+          512
+        ]
+      },
+      {
+        "T_s": 0.275,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          381,
+          512
+        ]
+      },
+      {
+        "T_s": 0.3,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          385,
+          512
+        ]
+      },
+      {
+        "T_s": 0.325,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          389,
+          512
+        ]
+      },
+      {
+        "T_s": 0.35,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          393,
+          512
+        ]
+      },
+      {
+        "T_s": 0.375,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          397,
+          512
+        ]
+      },
+      {
+        "T_s": 0.4,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          401,
+          512
+        ]
+      },
+      {
+        "T_s": 0.425,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          405,
+          512
+        ]
+      },
+      {
+        "T_s": 0.45,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          409,
+          512
+        ]
+      },
+      {
+        "T_s": 0.475,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          412,
+          512
+        ]
+      },
+      {
+        "T_s": 0.5,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          416,
+          512
+        ]
+      },
+      {
+        "T_s": 0.525,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.38047,
+        "raster_xy": [
+          420,
+          511
+        ]
+      },
+      {
+        "T_s": 0.55,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          424,
+          512
+        ]
+      },
+      {
+        "T_s": 0.575,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          428,
+          512
+        ]
+      },
+      {
+        "T_s": 0.6,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          432,
+          512
+        ]
+      },
+      {
+        "T_s": 0.625,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          436,
+          512
+        ]
+      },
+      {
+        "T_s": 0.65,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          439,
+          512
+        ]
+      },
+      {
+        "T_s": 0.675,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          443,
+          512
+        ]
+      },
+      {
+        "T_s": 0.7,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          447,
+          512
+        ]
+      },
+      {
+        "T_s": 0.725,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          451,
+          512
+        ]
+      },
+      {
+        "T_s": 0.75,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          455,
+          512
+        ]
+      },
+      {
+        "T_s": 0.775,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          459,
+          512
+        ]
+      },
+      {
+        "T_s": 0.8,
+        "Cs_equation": 3.375,
+        "Cs_nearest_ink": 3.367,
+        "raster_xy": [
+          463,
+          512
+        ]
+      },
+      {
+        "T_s": 0.825,
+        "Cs_equation": 3.27273,
+        "Cs_nearest_ink": 3.27273,
+        "raster_xy": [
+          466,
+          519
+        ]
+      },
+      {
+        "T_s": 0.85,
+        "Cs_equation": 3.17647,
+        "Cs_nearest_ink": 3.17845,
+        "raster_xy": [
+          470,
+          526
+        ]
+      },
+      {
+        "T_s": 0.875,
+        "Cs_equation": 3.08571,
+        "Cs_nearest_ink": 3.08418,
+        "raster_xy": [
+          474,
+          533
+        ]
+      },
+      {
+        "T_s": 0.9,
+        "Cs_equation": 3.0,
+        "Cs_nearest_ink": 3.00337,
+        "raster_xy": [
+          478,
+          539
+        ]
+      },
+      {
+        "T_s": 0.925,
+        "Cs_equation": 2.91892,
+        "Cs_nearest_ink": 2.92256,
+        "raster_xy": [
+          482,
+          545
+        ]
+      },
+      {
+        "T_s": 0.95,
+        "Cs_equation": 2.84211,
+        "Cs_nearest_ink": 2.84175,
+        "raster_xy": [
+          486,
+          551
+        ]
+      },
+      {
+        "T_s": 0.975,
+        "Cs_equation": 2.76923,
+        "Cs_nearest_ink": 2.77441,
+        "raster_xy": [
+          490,
+          556
+        ]
+      },
+      {
+        "T_s": 1.0,
+        "Cs_equation": 2.7,
+        "Cs_nearest_ink": 2.6936,
+        "raster_xy": [
+          494,
+          562
+        ]
+      },
+      {
+        "T_s": 1.025,
+        "Cs_equation": 2.63415,
+        "Cs_nearest_ink": 2.63973,
+        "raster_xy": [
+          497,
+          566
+        ]
+      },
+      {
+        "T_s": 1.05,
+        "Cs_equation": 2.57143,
+        "Cs_nearest_ink": 2.57239,
+        "raster_xy": [
+          501,
+          571
+        ]
+      },
+      {
+        "T_s": 1.075,
+        "Cs_equation": 2.51163,
+        "Cs_nearest_ink": 2.50505,
+        "raster_xy": [
+          505,
+          576
+        ]
+      },
+      {
+        "T_s": 1.1,
+        "Cs_equation": 2.45455,
+        "Cs_nearest_ink": 2.45118,
+        "raster_xy": [
+          509,
+          580
+        ]
+      },
+      {
+        "T_s": 1.125,
+        "Cs_equation": 2.4,
+        "Cs_nearest_ink": 2.39731,
+        "raster_xy": [
+          513,
+          584
+        ]
+      },
+      {
+        "T_s": 1.15,
+        "Cs_equation": 2.34783,
+        "Cs_nearest_ink": 2.34343,
+        "raster_xy": [
+          517,
+          588
+        ]
+      },
+      {
+        "T_s": 1.175,
+        "Cs_equation": 2.29787,
+        "Cs_nearest_ink": 2.28956,
+        "raster_xy": [
+          521,
+          592
+        ]
+      },
+      {
+        "T_s": 1.2,
+        "Cs_equation": 2.25,
+        "Cs_nearest_ink": 2.24916,
+        "raster_xy": [
+          524,
+          595
+        ]
+      },
+      {
+        "T_s": 1.225,
+        "Cs_equation": 2.20408,
+        "Cs_nearest_ink": 2.20875,
+        "raster_xy": [
+          528,
+          598
+        ]
+      },
+      {
+        "T_s": 1.25,
+        "Cs_equation": 2.16,
+        "Cs_nearest_ink": 2.15488,
+        "raster_xy": [
+          532,
+          602
+        ]
+      },
+      {
+        "T_s": 1.275,
+        "Cs_equation": 2.11765,
+        "Cs_nearest_ink": 2.11448,
+        "raster_xy": [
+          536,
+          605
+        ]
+      },
+      {
+        "T_s": 1.3,
+        "Cs_equation": 2.07692,
+        "Cs_nearest_ink": 2.07407,
+        "raster_xy": [
+          540,
+          608
+        ]
+      },
+      {
+        "T_s": 1.325,
+        "Cs_equation": 2.03774,
+        "Cs_nearest_ink": 2.03367,
+        "raster_xy": [
+          544,
+          611
+        ]
+      },
+      {
+        "T_s": 1.35,
+        "Cs_equation": 2.0,
+        "Cs_nearest_ink": 2.00673,
+        "raster_xy": [
+          548,
+          613
+        ]
+      },
+      {
+        "T_s": 1.375,
+        "Cs_equation": 1.96364,
+        "Cs_nearest_ink": 1.96633,
+        "raster_xy": [
+          551,
+          616
+        ]
+      },
+      {
+        "T_s": 1.4,
+        "Cs_equation": 1.92857,
+        "Cs_nearest_ink": 1.92593,
+        "raster_xy": [
+          555,
+          619
+        ]
+      },
+      {
+        "T_s": 1.425,
+        "Cs_equation": 1.89474,
+        "Cs_nearest_ink": 1.89899,
+        "raster_xy": [
+          559,
+          621
+        ]
+      },
+      {
+        "T_s": 1.45,
+        "Cs_equation": 1.86207,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 1.475,
+        "Cs_equation": 1.83051,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 1.5,
+        "Cs_equation": 1.8,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 1.525,
+        "Cs_equation": 1.77049,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 1.55,
+        "Cs_equation": 1.74194,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 1.575,
+        "Cs_equation": 1.71429,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 1.6,
+        "Cs_equation": 1.6875,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 1.625,
+        "Cs_equation": 1.66154,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 1.65,
+        "Cs_equation": 1.63636,
+        "Cs_nearest_ink": 1.6431,
+        "raster_xy": [
+          594,
+          640
+        ]
+      },
+      {
+        "T_s": 1.675,
+        "Cs_equation": 1.61194,
+        "Cs_nearest_ink": 1.61616,
+        "raster_xy": [
+          598,
+          642
+        ]
+      },
+      {
+        "T_s": 1.7,
+        "Cs_equation": 1.58824,
+        "Cs_nearest_ink": 1.58923,
+        "raster_xy": [
+          602,
+          644
+        ]
+      },
+      {
+        "T_s": 1.725,
+        "Cs_equation": 1.56522,
+        "Cs_nearest_ink": 1.56229,
+        "raster_xy": [
+          606,
+          646
+        ]
+      },
+      {
+        "T_s": 1.75,
+        "Cs_equation": 1.54286,
+        "Cs_nearest_ink": 1.54882,
+        "raster_xy": [
+          609,
+          647
+        ]
+      },
+      {
+        "T_s": 1.775,
+        "Cs_equation": 1.52113,
+        "Cs_nearest_ink": 1.52189,
+        "raster_xy": [
+          613,
+          649
+        ]
+      },
+      {
+        "T_s": 1.8,
+        "Cs_equation": 1.5,
+        "Cs_nearest_ink": 1.49495,
+        "raster_xy": [
+          617,
+          651
+        ]
+      },
+      {
+        "T_s": 1.825,
+        "Cs_equation": 1.47945,
+        "Cs_nearest_ink": 1.48148,
+        "raster_xy": [
+          621,
+          652
+        ]
+      },
+      {
+        "T_s": 1.85,
+        "Cs_equation": 1.45946,
+        "Cs_nearest_ink": 1.45455,
+        "raster_xy": [
+          625,
+          654
+        ]
+      },
+      {
+        "T_s": 1.875,
+        "Cs_equation": 1.44,
+        "Cs_nearest_ink": 1.44108,
+        "raster_xy": [
+          629,
+          655
+        ]
+      },
+      {
+        "T_s": 1.9,
+        "Cs_equation": 1.42105,
+        "Cs_nearest_ink": 1.41414,
+        "raster_xy": [
+          633,
+          657
+        ]
+      },
+      {
+        "T_s": 1.925,
+        "Cs_equation": 1.4026,
+        "Cs_nearest_ink": 1.40067,
+        "raster_xy": [
+          636,
+          658
+        ]
+      },
+      {
+        "T_s": 1.95,
+        "Cs_equation": 1.38462,
+        "Cs_nearest_ink": 1.38721,
+        "raster_xy": [
+          640,
+          659
+        ]
+      },
+      {
+        "T_s": 1.975,
+        "Cs_equation": 1.36709,
+        "Cs_nearest_ink": 1.36027,
+        "raster_xy": [
+          644,
+          661
+        ]
+      },
+      {
+        "T_s": 2.0,
+        "Cs_equation": 1.35,
+        "Cs_nearest_ink": 1.3468,
+        "raster_xy": [
+          648,
+          662
+        ]
+      },
+      {
+        "T_s": 2.025,
+        "Cs_equation": 1.31687,
+        "Cs_nearest_ink": 1.31987,
+        "raster_xy": [
+          652,
+          664
+        ]
+      },
+      {
+        "T_s": 2.05,
+        "Cs_equation": 1.28495,
+        "Cs_nearest_ink": 1.27946,
+        "raster_xy": [
+          656,
+          667
+        ]
+      },
+      {
+        "T_s": 2.075,
+        "Cs_equation": 1.25417,
+        "Cs_nearest_ink": 1.26599,
+        "raster_xy": [
+          660,
+          668
+        ]
+      },
+      {
+        "T_s": 2.1,
+        "Cs_equation": 1.22449,
+        "Cs_nearest_ink": 1.23906,
+        "raster_xy": [
+          663,
+          670
+        ]
+      },
+      {
+        "T_s": 2.125,
+        "Cs_equation": 1.19585,
+        "Cs_nearest_ink": 1.21212,
+        "raster_xy": [
+          667,
+          672
+        ]
+      },
+      {
+        "T_s": 2.15,
+        "Cs_equation": 1.1682,
+        "Cs_nearest_ink": 1.18519,
+        "raster_xy": [
+          671,
+          674
+        ]
+      },
+      {
+        "T_s": 2.175,
+        "Cs_equation": 1.1415,
+        "Cs_nearest_ink": 1.15825,
+        "raster_xy": [
+          675,
+          676
+        ]
+      },
+      {
+        "T_s": 2.2,
+        "Cs_equation": 1.1157,
+        "Cs_nearest_ink": 1.11785,
+        "raster_xy": [
+          679,
+          679
+        ]
+      },
+      {
+        "T_s": 2.225,
+        "Cs_equation": 1.09077,
+        "Cs_nearest_ink": 1.09091,
+        "raster_xy": [
+          683,
+          681
+        ]
+      },
+      {
+        "T_s": 2.25,
+        "Cs_equation": 1.06667,
+        "Cs_nearest_ink": 1.06397,
+        "raster_xy": [
+          687,
+          683
+        ]
+      },
+      {
+        "T_s": 2.275,
+        "Cs_equation": 1.04335,
+        "Cs_nearest_ink": 1.05051,
+        "raster_xy": [
+          690,
+          684
+        ]
+      },
+      {
+        "T_s": 2.3,
+        "Cs_equation": 1.02079,
+        "Cs_nearest_ink": 1.02357,
+        "raster_xy": [
+          694,
+          686
+        ]
+      },
+      {
+        "T_s": 2.325,
+        "Cs_equation": 0.99896,
+        "Cs_nearest_ink": 0.99663,
+        "raster_xy": [
+          698,
+          688
+        ]
+      },
+      {
+        "T_s": 2.35,
+        "Cs_equation": 0.97782,
+        "Cs_nearest_ink": 0.98316,
+        "raster_xy": [
+          702,
+          689
+        ]
+      },
+      {
+        "T_s": 2.375,
+        "Cs_equation": 0.95734,
+        "Cs_nearest_ink": 0.95623,
+        "raster_xy": [
+          706,
+          691
+        ]
+      },
+      {
+        "T_s": 2.4,
+        "Cs_equation": 0.9375,
+        "Cs_nearest_ink": 0.94276,
+        "raster_xy": [
+          710,
+          692
+        ]
+      },
+      {
+        "T_s": 2.425,
+        "Cs_equation": 0.91827,
+        "Cs_nearest_ink": 0.91582,
+        "raster_xy": [
+          714,
+          694
+        ]
+      },
+      {
+        "T_s": 2.45,
+        "Cs_equation": 0.89963,
+        "Cs_nearest_ink": 0.90236,
+        "raster_xy": [
+          718,
+          695
+        ]
+      },
+      {
+        "T_s": 2.475,
+        "Cs_equation": 0.88154,
+        "Cs_nearest_ink": 0.87542,
+        "raster_xy": [
+          721,
+          697
+        ]
+      },
+      {
+        "T_s": 2.5,
+        "Cs_equation": 0.864,
+        "Cs_nearest_ink": 0.86195,
+        "raster_xy": [
+          725,
+          698
+        ]
+      },
+      {
+        "T_s": 2.525,
+        "Cs_equation": 0.84698,
+        "Cs_nearest_ink": 0.84848,
+        "raster_xy": [
+          729,
+          699
+        ]
+      },
+      {
+        "T_s": 2.55,
+        "Cs_equation": 0.83045,
+        "Cs_nearest_ink": 0.83502,
+        "raster_xy": [
+          733,
+          700
+        ]
+      },
+      {
+        "T_s": 2.575,
+        "Cs_equation": 0.8144,
+        "Cs_nearest_ink": 0.80808,
+        "raster_xy": [
+          737,
+          702
+        ]
+      },
+      {
+        "T_s": 2.6,
+        "Cs_equation": 0.79882,
+        "Cs_nearest_ink": 0.79461,
+        "raster_xy": [
+          741,
+          703
+        ]
+      },
+      {
+        "T_s": 2.625,
+        "Cs_equation": 0.78367,
+        "Cs_nearest_ink": 0.78114,
+        "raster_xy": [
+          745,
+          704
+        ]
+      },
+      {
+        "T_s": 2.65,
+        "Cs_equation": 0.76896,
+        "Cs_nearest_ink": 0.76768,
+        "raster_xy": [
+          748,
+          705
+        ]
+      },
+      {
+        "T_s": 2.675,
+        "Cs_equation": 0.75465,
+        "Cs_nearest_ink": 0.75421,
+        "raster_xy": [
+          752,
+          706
+        ]
+      },
+      {
+        "T_s": 2.7,
+        "Cs_equation": 0.74074,
+        "Cs_nearest_ink": 0.74074,
+        "raster_xy": [
+          756,
+          707
+        ]
+      },
+      {
+        "T_s": 2.725,
+        "Cs_equation": 0.72721,
+        "Cs_nearest_ink": 0.72727,
+        "raster_xy": [
+          760,
+          708
+        ]
+      },
+      {
+        "T_s": 2.75,
+        "Cs_equation": 0.71405,
+        "Cs_nearest_ink": 0.7138,
+        "raster_xy": [
+          764,
+          709
+        ]
+      },
+      {
+        "T_s": 2.775,
+        "Cs_equation": 0.70124,
+        "Cs_nearest_ink": 0.70034,
+        "raster_xy": [
+          768,
+          710
+        ]
+      },
+      {
+        "T_s": 2.8,
+        "Cs_equation": 0.68878,
+        "Cs_nearest_ink": 0.68687,
+        "raster_xy": [
+          772,
+          711
+        ]
+      },
+      {
+        "T_s": 2.825,
+        "Cs_equation": 0.67664,
+        "Cs_nearest_ink": 0.6734,
+        "raster_xy": [
+          775,
+          712
+        ]
+      },
+      {
+        "T_s": 2.85,
+        "Cs_equation": 0.66482,
+        "Cs_nearest_ink": 0.65993,
+        "raster_xy": [
+          779,
+          713
+        ]
+      },
+      {
+        "T_s": 2.875,
+        "Cs_equation": 0.65331,
+        "Cs_nearest_ink": 0.65993,
+        "raster_xy": [
+          783,
+          713
+        ]
+      },
+      {
+        "T_s": 2.9,
+        "Cs_equation": 0.64209,
+        "Cs_nearest_ink": 0.64646,
+        "raster_xy": [
+          787,
+          714
+        ]
+      },
+      {
+        "T_s": 2.925,
+        "Cs_equation": 0.63116,
+        "Cs_nearest_ink": 0.633,
+        "raster_xy": [
+          791,
+          715
+        ]
+      },
+      {
+        "T_s": 2.95,
+        "Cs_equation": 0.62051,
+        "Cs_nearest_ink": 0.61953,
+        "raster_xy": [
+          795,
+          716
+        ]
+      },
+      {
+        "T_s": 2.975,
+        "Cs_equation": 0.61013,
+        "Cs_nearest_ink": 0.60606,
+        "raster_xy": [
+          799,
+          717
+        ]
+      },
+      {
+        "T_s": 3.0,
+        "Cs_equation": 0.6,
+        "Cs_nearest_ink": 0.60606,
+        "raster_xy": [
+          802,
+          717
+        ]
+      },
+      {
+        "T_s": 3.025,
+        "Cs_equation": 0.59012,
+        "Cs_nearest_ink": 0.59259,
+        "raster_xy": [
+          806,
+          718
+        ]
+      },
+      {
+        "T_s": 3.05,
+        "Cs_equation": 0.58049,
+        "Cs_nearest_ink": 0.57912,
+        "raster_xy": [
+          810,
+          719
+        ]
+      },
+      {
+        "T_s": 3.075,
+        "Cs_equation": 0.57109,
+        "Cs_nearest_ink": 0.56566,
+        "raster_xy": [
+          814,
+          720
+        ]
+      },
+      {
+        "T_s": 3.1,
+        "Cs_equation": 0.56191,
+        "Cs_nearest_ink": 0.56566,
+        "raster_xy": [
+          818,
+          720
+        ]
+      },
+      {
+        "T_s": 3.125,
+        "Cs_equation": 0.55296,
+        "Cs_nearest_ink": 0.55219,
+        "raster_xy": [
+          822,
+          721
+        ]
+      },
+      {
+        "T_s": 3.15,
+        "Cs_equation": 0.54422,
+        "Cs_nearest_ink": 0.53872,
+        "raster_xy": [
+          826,
+          722
+        ]
+      },
+      {
+        "T_s": 3.175,
+        "Cs_equation": 0.53568,
+        "Cs_nearest_ink": 0.53872,
+        "raster_xy": [
+          830,
+          722
+        ]
+      },
+      {
+        "T_s": 3.2,
+        "Cs_equation": 0.52734,
+        "Cs_nearest_ink": 0.52525,
+        "raster_xy": [
+          833,
+          723
+        ]
+      },
+      {
+        "T_s": 3.225,
+        "Cs_equation": 0.5192,
+        "Cs_nearest_ink": 0.52525,
+        "raster_xy": [
+          837,
+          723
+        ]
+      },
+      {
+        "T_s": 3.25,
+        "Cs_equation": 0.51124,
+        "Cs_nearest_ink": 0.51178,
+        "raster_xy": [
+          841,
+          724
+        ]
+      },
+      {
+        "T_s": 3.275,
+        "Cs_equation": 0.50347,
+        "Cs_nearest_ink": 0.49832,
+        "raster_xy": [
+          845,
+          725
+        ]
+      },
+      {
+        "T_s": 3.3,
+        "Cs_equation": 0.49587,
+        "Cs_nearest_ink": 0.49832,
+        "raster_xy": [
+          849,
+          725
+        ]
+      },
+      {
+        "T_s": 3.325,
+        "Cs_equation": 0.48844,
+        "Cs_nearest_ink": 0.48485,
+        "raster_xy": [
+          853,
+          726
+        ]
+      },
+      {
+        "T_s": 3.35,
+        "Cs_equation": 0.48118,
+        "Cs_nearest_ink": 0.48485,
+        "raster_xy": [
+          857,
+          726
+        ]
+      },
+      {
+        "T_s": 3.375,
+        "Cs_equation": 0.47407,
+        "Cs_nearest_ink": 0.47138,
+        "raster_xy": [
+          860,
+          727
+        ]
+      },
+      {
+        "T_s": 3.4,
+        "Cs_equation": 0.46713,
+        "Cs_nearest_ink": 0.47138,
+        "raster_xy": [
+          864,
+          727
+        ]
+      },
+      {
+        "T_s": 3.425,
+        "Cs_equation": 0.46033,
+        "Cs_nearest_ink": 0.45791,
+        "raster_xy": [
+          868,
+          728
+        ]
+      },
+      {
+        "T_s": 3.45,
+        "Cs_equation": 0.45369,
+        "Cs_nearest_ink": 0.45791,
+        "raster_xy": [
+          872,
+          728
+        ]
+      },
+      {
+        "T_s": 3.475,
+        "Cs_equation": 0.44718,
+        "Cs_nearest_ink": 0.44444,
+        "raster_xy": [
+          876,
+          729
+        ]
+      },
+      {
+        "T_s": 3.5,
+        "Cs_equation": 0.44082,
+        "Cs_nearest_ink": 0.44444,
+        "raster_xy": [
+          880,
+          729
+        ]
+      },
+      {
+        "T_s": 3.525,
+        "Cs_equation": 0.43459,
+        "Cs_nearest_ink": 0.43098,
+        "raster_xy": [
+          884,
+          730
+        ]
+      },
+      {
+        "T_s": 3.55,
+        "Cs_equation": 0.42849,
+        "Cs_nearest_ink": 0.43098,
+        "raster_xy": [
+          887,
+          730
+        ]
+      },
+      {
+        "T_s": 3.575,
+        "Cs_equation": 0.42251,
+        "Cs_nearest_ink": 0.41751,
+        "raster_xy": [
+          891,
+          731
+        ]
+      },
+      {
+        "T_s": 3.6,
+        "Cs_equation": 0.41667,
+        "Cs_nearest_ink": 0.41751,
+        "raster_xy": [
+          895,
+          731
+        ]
+      },
+      {
+        "T_s": 3.625,
+        "Cs_equation": 0.41094,
+        "Cs_nearest_ink": 0.41751,
+        "raster_xy": [
+          899,
+          731
+        ]
+      },
+      {
+        "T_s": 3.65,
+        "Cs_equation": 0.40533,
+        "Cs_nearest_ink": 0.40404,
+        "raster_xy": [
+          903,
+          732
+        ]
+      },
+      {
+        "T_s": 3.675,
+        "Cs_equation": 0.39983,
+        "Cs_nearest_ink": 0.40404,
+        "raster_xy": [
+          907,
+          732
+        ]
+      },
+      {
+        "T_s": 3.7,
+        "Cs_equation": 0.39445,
+        "Cs_nearest_ink": 0.39057,
+        "raster_xy": [
+          911,
+          733
+        ]
+      },
+      {
+        "T_s": 3.725,
+        "Cs_equation": 0.38917,
+        "Cs_nearest_ink": 0.39057,
+        "raster_xy": [
+          915,
+          733
+        ]
+      },
+      {
+        "T_s": 3.75,
+        "Cs_equation": 0.384,
+        "Cs_nearest_ink": 0.39057,
+        "raster_xy": [
+          918,
+          733
+        ]
+      },
+      {
+        "T_s": 3.775,
+        "Cs_equation": 0.37893,
+        "Cs_nearest_ink": 0.3771,
+        "raster_xy": [
+          922,
+          734
+        ]
+      },
+      {
+        "T_s": 3.8,
+        "Cs_equation": 0.37396,
+        "Cs_nearest_ink": 0.3771,
+        "raster_xy": [
+          926,
+          734
+        ]
+      },
+      {
+        "T_s": 3.825,
+        "Cs_equation": 0.36909,
+        "Cs_nearest_ink": 0.36364,
+        "raster_xy": [
+          930,
+          735
+        ]
+      },
+      {
+        "T_s": 3.85,
+        "Cs_equation": 0.36431,
+        "Cs_nearest_ink": 0.36364,
+        "raster_xy": [
+          934,
+          735
+        ]
+      },
+      {
+        "T_s": 3.875,
+        "Cs_equation": 0.35963,
+        "Cs_nearest_ink": 0.36364,
+        "raster_xy": [
+          938,
+          735
+        ]
+      },
+      {
+        "T_s": 3.9,
+        "Cs_equation": 0.35503,
+        "Cs_nearest_ink": 0.35017,
+        "raster_xy": [
+          942,
+          736
+        ]
+      },
+      {
+        "T_s": 3.925,
+        "Cs_equation": 0.35052,
+        "Cs_nearest_ink": 0.35017,
+        "raster_xy": [
+          945,
+          736
+        ]
+      },
+      {
+        "T_s": 3.95,
+        "Cs_equation": 0.3461,
+        "Cs_nearest_ink": 0.35017,
+        "raster_xy": [
+          949,
+          736
+        ]
+      },
+      {
+        "T_s": 3.975,
+        "Cs_equation": 0.34176,
+        "Cs_nearest_ink": 0.3367,
+        "raster_xy": [
+          953,
+          737
+        ]
+      },
+      {
+        "T_s": 4.0,
+        "Cs_equation": 0.3375,
+        "raster_exclusion": "plot border"
+      }
+    ],
+    "SE": [
+      {
+        "T_s": 0.0,
+        "Cs_equation": 1.4,
+        "raster_exclusion": "plot border"
+      },
+      {
+        "T_s": 0.025,
+        "Cs_equation": 1.75,
+        "Cs_nearest_ink": 1.75084,
+        "raster_xy": [
+          343,
+          632
+        ]
+      },
+      {
+        "T_s": 0.05,
+        "Cs_equation": 2.1,
+        "Cs_nearest_ink": 2.10101,
+        "raster_xy": [
+          347,
+          606
+        ]
+      },
+      {
+        "T_s": 0.075,
+        "Cs_equation": 2.45,
+        "Cs_nearest_ink": 2.45118,
+        "raster_xy": [
+          351,
+          580
+        ]
+      },
+      {
+        "T_s": 0.1,
+        "Cs_equation": 2.8,
+        "Cs_nearest_ink": 2.80135,
+        "raster_xy": [
+          354,
+          554
+        ]
+      },
+      {
+        "T_s": 0.125,
+        "Cs_equation": 3.15,
+        "Cs_nearest_ink": 3.15152,
+        "raster_xy": [
+          358,
+          528
+        ]
+      },
+      {
+        "T_s": 0.15,
+        "Cs_equation": 3.5,
+        "Cs_nearest_ink": 3.48822,
+        "raster_xy": [
+          362,
+          503
+        ]
+      },
+      {
+        "T_s": 0.175,
+        "Cs_equation": 3.5,
+        "Cs_nearest_ink": 3.48822,
+        "raster_xy": [
+          366,
+          503
+        ]
+      },
+      {
+        "T_s": 0.2,
+        "Cs_equation": 3.5,
+        "Cs_nearest_ink": 3.48822,
+        "raster_xy": [
+          370,
+          503
+        ]
+      },
+      {
+        "T_s": 0.225,
+        "Cs_equation": 3.5,
+        "Cs_nearest_ink": 3.48822,
+        "raster_xy": [
+          374,
+          503
+        ]
+      },
+      {
+        "T_s": 0.25,
+        "Cs_equation": 3.5,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.275,
+        "Cs_equation": 3.5,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.3,
+        "Cs_equation": 3.5,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.325,
+        "Cs_equation": 3.5,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.35,
+        "Cs_equation": 3.5,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.375,
+        "Cs_equation": 3.5,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.4,
+        "Cs_equation": 3.5,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.425,
+        "Cs_equation": 3.5,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.45,
+        "Cs_equation": 3.5,
+        "raster_exclusion": "inline site-class label"
+      },
+      {
+        "T_s": 0.475,
+        "Cs_equation": 3.5,
+        "Cs_nearest_ink": 3.48822,
+        "raster_xy": [
+          412,
+          503
+        ]
+      },
+      {
+        "T_s": 0.5,
+        "Cs_equation": 3.5,
+        "Cs_nearest_ink": 3.48822,
+        "raster_xy": [
+          416,
+          503
+        ]
+      },
+      {
+        "T_s": 0.525,
+        "Cs_equation": 3.33333,
+        "Cs_nearest_ink": 3.34007,
+        "raster_xy": [
+          420,
+          514
+        ]
+      },
+      {
+        "T_s": 0.55,
+        "Cs_equation": 3.18182,
+        "Cs_nearest_ink": 3.17845,
+        "raster_xy": [
+          424,
+          526
+        ]
+      },
+      {
+        "T_s": 0.575,
+        "Cs_equation": 3.04348,
+        "Cs_nearest_ink": 3.04377,
+        "raster_xy": [
+          428,
+          536
+        ]
+      },
+      {
+        "T_s": 0.6,
+        "Cs_equation": 2.91667,
+        "Cs_nearest_ink": 2.92256,
+        "raster_xy": [
+          432,
+          545
+        ]
+      },
+      {
+        "T_s": 0.625,
+        "Cs_equation": 2.8,
+        "Cs_nearest_ink": 2.80135,
+        "raster_xy": [
+          436,
+          554
+        ]
+      },
+      {
+        "T_s": 0.65,
+        "Cs_equation": 2.69231,
+        "Cs_nearest_ink": 2.6936,
+        "raster_xy": [
+          439,
+          562
+        ]
+      },
+      {
+        "T_s": 0.675,
+        "Cs_equation": 2.59259,
+        "Cs_nearest_ink": 2.59933,
+        "raster_xy": [
+          443,
+          569
+        ]
+      },
+      {
+        "T_s": 0.7,
+        "Cs_equation": 2.5,
+        "Cs_nearest_ink": 2.50505,
+        "raster_xy": [
+          447,
+          576
+        ]
+      },
+      {
+        "T_s": 0.725,
+        "Cs_equation": 2.41379,
+        "Cs_nearest_ink": 2.41077,
+        "raster_xy": [
+          451,
+          583
+        ]
+      },
+      {
+        "T_s": 0.75,
+        "Cs_equation": 2.33333,
+        "Cs_nearest_ink": 2.32997,
+        "raster_xy": [
+          455,
+          589
+        ]
+      },
+      {
+        "T_s": 0.775,
+        "Cs_equation": 2.25806,
+        "Cs_nearest_ink": 2.26263,
+        "raster_xy": [
+          459,
+          594
+        ]
+      },
+      {
+        "T_s": 0.8,
+        "Cs_equation": 2.1875,
+        "Cs_nearest_ink": 2.18182,
+        "raster_xy": [
+          463,
+          600
+        ]
+      },
+      {
+        "T_s": 0.825,
+        "Cs_equation": 2.12121,
+        "Cs_nearest_ink": 2.12795,
+        "raster_xy": [
+          466,
+          604
+        ]
+      },
+      {
+        "T_s": 0.85,
+        "Cs_equation": 2.05882,
+        "Cs_nearest_ink": 2.06061,
+        "raster_xy": [
+          470,
+          609
+        ]
+      },
+      {
+        "T_s": 0.875,
+        "Cs_equation": 2.0,
+        "Cs_nearest_ink": 2.00673,
+        "raster_xy": [
+          474,
+          613
+        ]
+      },
+      {
+        "T_s": 0.9,
+        "Cs_equation": 1.94444,
+        "Cs_nearest_ink": 1.93939,
+        "raster_xy": [
+          478,
+          618
+        ]
+      },
+      {
+        "T_s": 0.925,
+        "Cs_equation": 1.89189,
+        "Cs_nearest_ink": 1.88552,
+        "raster_xy": [
+          482,
+          622
+        ]
+      },
+      {
+        "T_s": 0.95,
+        "Cs_equation": 1.84211,
+        "Cs_nearest_ink": 1.84512,
+        "raster_xy": [
+          486,
+          625
+        ]
+      },
+      {
+        "T_s": 0.975,
+        "Cs_equation": 1.79487,
+        "Cs_nearest_ink": 1.79125,
+        "raster_xy": [
+          490,
+          629
+        ]
+      },
+      {
+        "T_s": 1.0,
+        "Cs_equation": 1.75,
+        "Cs_nearest_ink": 1.75084,
+        "raster_xy": [
+          494,
+          632
+        ]
+      },
+      {
+        "T_s": 1.025,
+        "Cs_equation": 1.70732,
+        "Cs_nearest_ink": 1.71044,
+        "raster_xy": [
+          497,
+          635
+        ]
+      },
+      {
+        "T_s": 1.05,
+        "Cs_equation": 1.66667,
+        "Cs_nearest_ink": 1.67003,
+        "raster_xy": [
+          501,
+          638
+        ]
+      },
+      {
+        "T_s": 1.075,
+        "Cs_equation": 1.62791,
+        "Cs_nearest_ink": 1.62963,
+        "raster_xy": [
+          505,
+          641
+        ]
+      },
+      {
+        "T_s": 1.1,
+        "Cs_equation": 1.59091,
+        "Cs_nearest_ink": 1.58923,
+        "raster_xy": [
+          509,
+          644
+        ]
+      },
+      {
+        "T_s": 1.125,
+        "Cs_equation": 1.55556,
+        "Cs_nearest_ink": 1.56229,
+        "raster_xy": [
+          513,
+          646
+        ]
+      },
+      {
+        "T_s": 1.15,
+        "Cs_equation": 1.52174,
+        "Cs_nearest_ink": 1.52189,
+        "raster_xy": [
+          517,
+          649
+        ]
+      },
+      {
+        "T_s": 1.175,
+        "Cs_equation": 1.48936,
+        "Cs_nearest_ink": 1.48148,
+        "raster_xy": [
+          521,
+          652
+        ]
+      },
+      {
+        "T_s": 1.2,
+        "Cs_equation": 1.45833,
+        "Cs_nearest_ink": 1.45455,
+        "raster_xy": [
+          524,
+          654
+        ]
+      },
+      {
+        "T_s": 1.225,
+        "Cs_equation": 1.42857,
+        "Cs_nearest_ink": 1.42761,
+        "raster_xy": [
+          528,
+          656
+        ]
+      },
+      {
+        "T_s": 1.25,
+        "Cs_equation": 1.4,
+        "Cs_nearest_ink": 1.40067,
+        "raster_xy": [
+          532,
+          658
+        ]
+      },
+      {
+        "T_s": 1.275,
+        "Cs_equation": 1.37255,
+        "Cs_nearest_ink": 1.37374,
+        "raster_xy": [
+          536,
+          660
+        ]
+      },
+      {
+        "T_s": 1.3,
+        "Cs_equation": 1.34615,
+        "Cs_nearest_ink": 1.3468,
+        "raster_xy": [
+          540,
+          662
+        ]
+      },
+      {
+        "T_s": 1.325,
+        "Cs_equation": 1.32075,
+        "Cs_nearest_ink": 1.31987,
+        "raster_xy": [
+          544,
+          664
+        ]
+      },
+      {
+        "T_s": 1.35,
+        "Cs_equation": 1.2963,
+        "Cs_nearest_ink": 1.29293,
+        "raster_xy": [
+          548,
+          666
+        ]
+      },
+      {
+        "T_s": 1.375,
+        "Cs_equation": 1.27273,
+        "Cs_nearest_ink": 1.27946,
+        "raster_xy": [
+          551,
+          667
+        ]
+      },
+      {
+        "T_s": 1.4,
+        "Cs_equation": 1.25,
+        "Cs_nearest_ink": 1.25253,
+        "raster_xy": [
+          555,
+          669
+        ]
+      },
+      {
+        "T_s": 1.425,
+        "Cs_equation": 1.22807,
+        "Cs_nearest_ink": 1.22559,
+        "raster_xy": [
+          559,
+          671
+        ]
+      },
+      {
+        "T_s": 1.45,
+        "Cs_equation": 1.2069,
+        "Cs_nearest_ink": 1.21212,
+        "raster_xy": [
+          563,
+          672
+        ]
+      },
+      {
+        "T_s": 1.475,
+        "Cs_equation": 1.18644,
+        "Cs_nearest_ink": 1.18519,
+        "raster_xy": [
+          567,
+          674
+        ]
+      },
+      {
+        "T_s": 1.5,
+        "Cs_equation": 1.16667,
+        "Cs_nearest_ink": 1.17172,
+        "raster_xy": [
+          571,
+          675
+        ]
+      },
+      {
+        "T_s": 1.525,
+        "Cs_equation": 1.14754,
+        "Cs_nearest_ink": 1.14478,
+        "raster_xy": [
+          575,
+          677
+        ]
+      },
+      {
+        "T_s": 1.55,
+        "Cs_equation": 1.12903,
+        "Cs_nearest_ink": 1.13131,
+        "raster_xy": [
+          578,
+          678
+        ]
+      },
+      {
+        "T_s": 1.575,
+        "Cs_equation": 1.11111,
+        "Cs_nearest_ink": 1.11785,
+        "raster_xy": [
+          582,
+          679
+        ]
+      },
+      {
+        "T_s": 1.6,
+        "Cs_equation": 1.09375,
+        "Cs_nearest_ink": 1.09091,
+        "raster_xy": [
+          586,
+          681
+        ]
+      },
+      {
+        "T_s": 1.625,
+        "Cs_equation": 1.07692,
+        "Cs_nearest_ink": 1.07744,
+        "raster_xy": [
+          590,
+          682
+        ]
+      },
+      {
+        "T_s": 1.65,
+        "Cs_equation": 1.06061,
+        "Cs_nearest_ink": 1.06397,
+        "raster_xy": [
+          594,
+          683
+        ]
+      },
+      {
+        "T_s": 1.675,
+        "Cs_equation": 1.04478,
+        "Cs_nearest_ink": 1.05051,
+        "raster_xy": [
+          598,
+          684
+        ]
+      },
+      {
+        "T_s": 1.7,
+        "Cs_equation": 1.02941,
+        "Cs_nearest_ink": 1.02357,
+        "raster_xy": [
+          602,
+          686
+        ]
+      },
+      {
+        "T_s": 1.725,
+        "Cs_equation": 1.01449,
+        "Cs_nearest_ink": 1.0101,
+        "raster_xy": [
+          606,
+          687
+        ]
+      },
+      {
+        "T_s": 1.75,
+        "Cs_equation": 1.0,
+        "Cs_nearest_ink": 0.99663,
+        "raster_xy": [
+          609,
+          688
+        ]
+      },
+      {
+        "T_s": 1.775,
+        "Cs_equation": 0.98592,
+        "Cs_nearest_ink": 0.98316,
+        "raster_xy": [
+          613,
+          689
+        ]
+      },
+      {
+        "T_s": 1.8,
+        "Cs_equation": 0.97222,
+        "Cs_nearest_ink": 0.9697,
+        "raster_xy": [
+          617,
+          690
+        ]
+      },
+      {
+        "T_s": 1.825,
+        "Cs_equation": 0.9589,
+        "Cs_nearest_ink": 0.95623,
+        "raster_xy": [
+          621,
+          691
+        ]
+      },
+      {
+        "T_s": 1.85,
+        "Cs_equation": 0.94595,
+        "Cs_nearest_ink": 0.94276,
+        "raster_xy": [
+          625,
+          692
+        ]
+      },
+      {
+        "T_s": 1.875,
+        "Cs_equation": 0.93333,
+        "Cs_nearest_ink": 0.92929,
+        "raster_xy": [
+          629,
+          693
+        ]
+      },
+      {
+        "T_s": 1.9,
+        "Cs_equation": 0.92105,
+        "Cs_nearest_ink": 0.91582,
+        "raster_xy": [
+          633,
+          694
+        ]
+      },
+      {
+        "T_s": 1.925,
+        "Cs_equation": 0.90909,
+        "Cs_nearest_ink": 0.91582,
+        "raster_xy": [
+          636,
+          694
+        ]
+      },
+      {
+        "T_s": 1.95,
+        "Cs_equation": 0.89744,
+        "Cs_nearest_ink": 0.90236,
+        "raster_xy": [
+          640,
+          695
+        ]
+      },
+      {
+        "T_s": 1.975,
+        "Cs_equation": 0.88608,
+        "Cs_nearest_ink": 0.88889,
+        "raster_xy": [
+          644,
+          696
+        ]
+      },
+      {
+        "T_s": 2.0,
+        "Cs_equation": 0.875,
+        "Cs_nearest_ink": 0.87542,
+        "raster_xy": [
+          648,
+          697
+        ]
+      },
+      {
+        "T_s": 2.025,
+        "Cs_equation": 0.85353,
+        "Cs_nearest_ink": 0.84848,
+        "raster_xy": [
+          652,
+          699
+        ]
+      },
+      {
+        "T_s": 2.05,
+        "Cs_equation": 0.83284,
+        "Cs_nearest_ink": 0.83502,
+        "raster_xy": [
+          656,
+          700
+        ]
+      },
+      {
+        "T_s": 2.075,
+        "Cs_equation": 0.81289,
+        "Cs_nearest_ink": 0.80808,
+        "raster_xy": [
+          660,
+          702
+        ]
+      },
+      {
+        "T_s": 2.1,
+        "Cs_equation": 0.79365,
+        "Cs_nearest_ink": 0.79461,
+        "raster_xy": [
+          663,
+          703
+        ]
+      },
+      {
+        "T_s": 2.125,
+        "Cs_equation": 0.77509,
+        "Cs_nearest_ink": 0.78114,
+        "raster_xy": [
+          667,
+          704
+        ]
+      },
+      {
+        "T_s": 2.15,
+        "Cs_equation": 0.75717,
+        "Cs_nearest_ink": 0.75421,
+        "raster_xy": [
+          671,
+          706
+        ]
+      },
+      {
+        "T_s": 2.175,
+        "Cs_equation": 0.73986,
+        "Cs_nearest_ink": 0.74074,
+        "raster_xy": [
+          675,
+          707
+        ]
+      },
+      {
+        "T_s": 2.2,
+        "Cs_equation": 0.72314,
+        "Cs_nearest_ink": 0.72727,
+        "raster_xy": [
+          679,
+          708
+        ]
+      },
+      {
+        "T_s": 2.225,
+        "Cs_equation": 0.70698,
+        "Cs_nearest_ink": 0.70034,
+        "raster_xy": [
+          683,
+          710
+        ]
+      },
+      {
+        "T_s": 2.25,
+        "Cs_equation": 0.69136,
+        "Cs_nearest_ink": 0.68687,
+        "raster_xy": [
+          687,
+          711
+        ]
+      },
+      {
+        "T_s": 2.275,
+        "Cs_equation": 0.67625,
+        "Cs_nearest_ink": 0.6734,
+        "raster_xy": [
+          690,
+          712
+        ]
+      },
+      {
+        "T_s": 2.3,
+        "Cs_equation": 0.66163,
+        "Cs_nearest_ink": 0.65993,
+        "raster_xy": [
+          694,
+          713
+        ]
+      },
+      {
+        "T_s": 2.325,
+        "Cs_equation": 0.64747,
+        "Cs_nearest_ink": 0.64646,
+        "raster_xy": [
+          698,
+          714
+        ]
+      },
+      {
+        "T_s": 2.35,
+        "Cs_equation": 0.63377,
+        "Cs_nearest_ink": 0.633,
+        "raster_xy": [
+          702,
+          715
+        ]
+      },
+      {
+        "T_s": 2.375,
+        "Cs_equation": 0.6205,
+        "Cs_nearest_ink": 0.61953,
+        "raster_xy": [
+          706,
+          716
+        ]
+      },
+      {
+        "T_s": 2.4,
+        "Cs_equation": 0.60764,
+        "Cs_nearest_ink": 0.60606,
+        "raster_xy": [
+          710,
+          717
+        ]
+      },
+      {
+        "T_s": 2.425,
+        "Cs_equation": 0.59517,
+        "Cs_nearest_ink": 0.59259,
+        "raster_xy": [
+          714,
+          718
+        ]
+      },
+      {
+        "T_s": 2.45,
+        "Cs_equation": 0.58309,
+        "Cs_nearest_ink": 0.57912,
+        "raster_xy": [
+          718,
+          719
+        ]
+      },
+      {
+        "T_s": 2.475,
+        "Cs_equation": 0.57137,
+        "Cs_nearest_ink": 0.56566,
+        "raster_xy": [
+          721,
+          720
+        ]
+      },
+      {
+        "T_s": 2.5,
+        "Cs_equation": 0.56,
+        "Cs_nearest_ink": 0.56566,
+        "raster_xy": [
+          725,
+          720
+        ]
+      },
+      {
+        "T_s": 2.525,
+        "Cs_equation": 0.54897,
+        "Cs_nearest_ink": 0.55219,
+        "raster_xy": [
+          729,
+          721
+        ]
+      },
+      {
+        "T_s": 2.55,
+        "Cs_equation": 0.53825,
+        "Cs_nearest_ink": 0.53872,
+        "raster_xy": [
+          733,
+          722
+        ]
+      },
+      {
+        "T_s": 2.575,
+        "Cs_equation": 0.52785,
+        "Cs_nearest_ink": 0.52525,
+        "raster_xy": [
+          737,
+          723
+        ]
+      },
+      {
+        "T_s": 2.6,
+        "Cs_equation": 0.51775,
+        "Cs_nearest_ink": 0.51178,
+        "raster_xy": [
+          741,
+          724
+        ]
+      },
+      {
+        "T_s": 2.625,
+        "Cs_equation": 0.50794,
+        "Cs_nearest_ink": 0.51178,
+        "raster_xy": [
+          745,
+          724
+        ]
+      },
+      {
+        "T_s": 2.65,
+        "Cs_equation": 0.4984,
+        "Cs_nearest_ink": 0.49832,
+        "raster_xy": [
+          748,
+          725
+        ]
+      },
+      {
+        "T_s": 2.675,
+        "Cs_equation": 0.48913,
+        "Cs_nearest_ink": 0.48485,
+        "raster_xy": [
+          752,
+          726
+        ]
+      },
+      {
+        "T_s": 2.7,
+        "Cs_equation": 0.48011,
+        "Cs_nearest_ink": 0.48485,
+        "raster_xy": [
+          756,
+          726
+        ]
+      },
+      {
+        "T_s": 2.725,
+        "Cs_equation": 0.47134,
+        "Cs_nearest_ink": 0.47138,
+        "raster_xy": [
+          760,
+          727
+        ]
+      },
+      {
+        "T_s": 2.75,
+        "Cs_equation": 0.46281,
+        "Cs_nearest_ink": 0.45791,
+        "raster_xy": [
+          764,
+          728
+        ]
+      },
+      {
+        "T_s": 2.775,
+        "Cs_equation": 0.45451,
+        "Cs_nearest_ink": 0.45791,
+        "raster_xy": [
+          768,
+          728
+        ]
+      },
+      {
+        "T_s": 2.8,
+        "Cs_equation": 0.44643,
+        "Cs_nearest_ink": 0.44444,
+        "raster_xy": [
+          772,
+          729
+        ]
+      },
+      {
+        "T_s": 2.825,
+        "Cs_equation": 0.43856,
+        "Cs_nearest_ink": 0.44444,
+        "raster_xy": [
+          775,
+          729
+        ]
+      },
+      {
+        "T_s": 2.85,
+        "Cs_equation": 0.4309,
+        "Cs_nearest_ink": 0.43098,
+        "raster_xy": [
+          779,
+          730
+        ]
+      },
+      {
+        "T_s": 2.875,
+        "Cs_equation": 0.42344,
+        "Cs_nearest_ink": 0.41751,
+        "raster_xy": [
+          783,
+          731
+        ]
+      },
+      {
+        "T_s": 2.9,
+        "Cs_equation": 0.41617,
+        "Cs_nearest_ink": 0.41751,
+        "raster_xy": [
+          787,
+          731
+        ]
+      },
+      {
+        "T_s": 2.925,
+        "Cs_equation": 0.40909,
+        "Cs_nearest_ink": 0.40404,
+        "raster_xy": [
+          791,
+          732
+        ]
+      },
+      {
+        "T_s": 2.95,
+        "Cs_equation": 0.40218,
+        "Cs_nearest_ink": 0.40404,
+        "raster_xy": [
+          795,
+          732
+        ]
+      },
+      {
+        "T_s": 2.975,
+        "Cs_equation": 0.39545,
+        "Cs_nearest_ink": 0.39057,
+        "raster_xy": [
+          799,
+          733
+        ]
+      },
+      {
+        "T_s": 3.0,
+        "Cs_equation": 0.38889,
+        "Cs_nearest_ink": 0.39057,
+        "raster_xy": [
+          802,
+          733
+        ]
+      },
+      {
+        "T_s": 3.025,
+        "Cs_equation": 0.38249,
+        "Cs_nearest_ink": 0.3771,
+        "raster_xy": [
+          806,
+          734
+        ]
+      },
+      {
+        "T_s": 3.05,
+        "Cs_equation": 0.37624,
+        "Cs_nearest_ink": 0.3771,
+        "raster_xy": [
+          810,
+          734
+        ]
+      },
+      {
+        "T_s": 3.075,
+        "Cs_equation": 0.37015,
+        "Cs_nearest_ink": 0.36364,
+        "raster_xy": [
+          814,
+          735
+        ]
+      },
+      {
+        "T_s": 3.1,
+        "Cs_equation": 0.3642,
+        "Cs_nearest_ink": 0.36364,
+        "raster_xy": [
+          818,
+          735
+        ]
+      },
+      {
+        "T_s": 3.125,
+        "Cs_equation": 0.3584,
+        "Cs_nearest_ink": 0.35017,
+        "raster_xy": [
+          822,
+          736
+        ]
+      },
+      {
+        "T_s": 3.15,
+        "Cs_equation": 0.35273,
+        "Cs_nearest_ink": 0.35017,
+        "raster_xy": [
+          826,
+          736
+        ]
+      },
+      {
+        "T_s": 3.175,
+        "Cs_equation": 0.3472,
+        "Cs_nearest_ink": 0.35017,
+        "raster_xy": [
+          830,
+          736
+        ]
+      },
+      {
+        "T_s": 3.2,
+        "Cs_equation": 0.3418,
+        "Cs_nearest_ink": 0.3367,
+        "raster_xy": [
+          833,
+          737
+        ]
+      },
+      {
+        "T_s": 3.225,
+        "Cs_equation": 0.33652,
+        "Cs_nearest_ink": 0.3367,
+        "raster_xy": [
+          837,
+          737
+        ]
+      },
+      {
+        "T_s": 3.25,
+        "Cs_equation": 0.33136,
+        "Cs_nearest_ink": 0.32323,
+        "raster_xy": [
+          841,
+          738
+        ]
+      },
+      {
+        "T_s": 3.275,
+        "Cs_equation": 0.32632,
+        "Cs_nearest_ink": 0.32323,
+        "raster_xy": [
+          845,
+          738
+        ]
+      },
+      {
+        "T_s": 3.3,
+        "Cs_equation": 0.3214,
+        "Cs_nearest_ink": 0.32323,
+        "raster_xy": [
+          849,
+          738
+        ]
+      },
+      {
+        "T_s": 3.325,
+        "Cs_equation": 0.31658,
+        "Cs_nearest_ink": 0.30976,
+        "raster_xy": [
+          853,
+          739
+        ]
+      },
+      {
+        "T_s": 3.35,
+        "Cs_equation": 0.31187,
+        "Cs_nearest_ink": 0.30976,
+        "raster_xy": [
+          857,
+          739
+        ]
+      },
+      {
+        "T_s": 3.375,
+        "Cs_equation": 0.30727,
+        "Cs_nearest_ink": 0.30976,
+        "raster_xy": [
+          860,
+          739
+        ]
+      },
+      {
+        "T_s": 3.4,
+        "Cs_equation": 0.30277,
+        "Cs_nearest_ink": 0.2963,
+        "raster_xy": [
+          864,
+          740
+        ]
+      },
+      {
+        "T_s": 3.425,
+        "Cs_equation": 0.29836,
+        "Cs_nearest_ink": 0.2963,
+        "raster_xy": [
+          868,
+          740
+        ]
+      },
+      {
+        "T_s": 3.45,
+        "Cs_equation": 0.29406,
+        "Cs_nearest_ink": 0.2963,
+        "raster_xy": [
+          872,
+          740
+        ]
+      },
+      {
+        "T_s": 3.475,
+        "Cs_equation": 0.28984,
+        "Cs_nearest_ink": 0.28283,
+        "raster_xy": [
+          876,
+          741
+        ]
+      },
+      {
+        "T_s": 3.5,
+        "Cs_equation": 0.28571,
+        "Cs_nearest_ink": 0.28283,
+        "raster_xy": [
+          880,
+          741
+        ]
+      },
+      {
+        "T_s": 3.525,
+        "Cs_equation": 0.28168,
+        "Cs_nearest_ink": 0.28283,
+        "raster_xy": [
+          884,
+          741
+        ]
+      },
+      {
+        "T_s": 3.55,
+        "Cs_equation": 0.27772,
+        "Cs_nearest_ink": 0.28283,
+        "raster_xy": [
+          887,
+          741
+        ]
+      },
+      {
+        "T_s": 3.575,
+        "Cs_equation": 0.27385,
+        "Cs_nearest_ink": 0.26936,
+        "raster_xy": [
+          891,
+          742
+        ]
+      },
+      {
+        "T_s": 3.6,
+        "Cs_equation": 0.27006,
+        "Cs_nearest_ink": 0.26936,
+        "raster_xy": [
+          895,
+          742
+        ]
+      },
+      {
+        "T_s": 3.625,
+        "Cs_equation": 0.26635,
+        "Cs_nearest_ink": 0.26936,
+        "raster_xy": [
+          899,
+          742
+        ]
+      },
+      {
+        "T_s": 3.65,
+        "Cs_equation": 0.26271,
+        "Cs_nearest_ink": 0.26936,
+        "raster_xy": [
+          903,
+          742
+        ]
+      },
+      {
+        "T_s": 3.675,
+        "Cs_equation": 0.25915,
+        "Cs_nearest_ink": 0.25589,
+        "raster_xy": [
+          907,
+          743
+        ]
+      },
+      {
+        "T_s": 3.7,
+        "Cs_equation": 0.25566,
+        "Cs_nearest_ink": 0.25589,
+        "raster_xy": [
+          911,
+          743
+        ]
+      },
+      {
+        "T_s": 3.725,
+        "Cs_equation": 0.25224,
+        "Cs_nearest_ink": 0.25589,
+        "raster_xy": [
+          915,
+          743
+        ]
+      },
+      {
+        "T_s": 3.75,
+        "Cs_equation": 0.24889,
+        "Cs_nearest_ink": 0.24242,
+        "raster_xy": [
+          918,
+          744
+        ]
+      },
+      {
+        "T_s": 3.775,
+        "Cs_equation": 0.2456,
+        "Cs_nearest_ink": 0.24242,
+        "raster_xy": [
+          922,
+          744
+        ]
+      },
+      {
+        "T_s": 3.8,
+        "Cs_equation": 0.24238,
+        "Cs_nearest_ink": 0.24242,
+        "raster_xy": [
+          926,
+          744
+        ]
+      },
+      {
+        "T_s": 3.825,
+        "Cs_equation": 0.23922,
+        "Cs_nearest_ink": 0.24242,
+        "raster_xy": [
+          930,
+          744
+        ]
+      },
+      {
+        "T_s": 3.85,
+        "Cs_equation": 0.23613,
+        "Cs_nearest_ink": 0.24242,
+        "raster_xy": [
+          934,
+          744
+        ]
+      },
+      {
+        "T_s": 3.875,
+        "Cs_equation": 0.23309,
+        "Cs_nearest_ink": 0.22896,
+        "raster_xy": [
+          938,
+          745
+        ]
+      },
+      {
+        "T_s": 3.9,
+        "Cs_equation": 0.23011,
+        "Cs_nearest_ink": 0.22896,
+        "raster_xy": [
+          942,
+          745
+        ]
+      },
+      {
+        "T_s": 3.925,
+        "Cs_equation": 0.22719,
+        "Cs_nearest_ink": 0.22896,
+        "raster_xy": [
+          945,
+          745
+        ]
+      },
+      {
+        "T_s": 3.95,
+        "Cs_equation": 0.22432,
+        "Cs_nearest_ink": 0.22896,
+        "raster_xy": [
+          949,
+          745
+        ]
+      },
+      {
+        "T_s": 3.975,
+        "Cs_equation": 0.22151,
+        "Cs_nearest_ink": 0.21549,
+        "raster_xy": [
+          953,
+          746
+        ]
+      },
+      {
+        "T_s": 4.0,
+        "Cs_equation": 0.21875,
+        "raster_exclusion": "plot border"
+      }
+    ]
+  },
+  "absolute_tolerance_Cs": 0.045,
+  "verification": "Reconstructed five continuous curves with the printed equations and site parameters. Checked each visible trace against source pixels every 0.025 s. Inline lettering and border positions are explicitly excluded. Coincident or crossing strokes are identified by their analytical branches."
+}

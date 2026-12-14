@@ -1,0 +1,1 @@
+- [Allowable Stresses in Reinforcement](../../../records/00/009ee64545af81c8d5ec6602801ecbc1ab5caab0501f745e5f36d220d390a971.json) · PDF 1234

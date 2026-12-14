@@ -1,0 +1,1 @@
+- [The effective depth, d, of a beam or slab shall be taken as the distance from th](../../../records/24/2493c496723e1de813c34520b5513511ea9059a7a1cae7082cf6dbdd51d32488.json) · PDF 1235

@@ -1,0 +1,74 @@
+{
+  "bbox": [
+    201.3599,
+    318.4616,
+    421.41399,
+    328.4216
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "identity_reconciliation": {
+    "case_id": "A21-01",
+    "classification": "caption_candidate",
+    "kind": "figure",
+    "occurrence_id": "bnbc:2020:p06:figure:6.11.3:at:pdf-1044-line-0004-char-0000",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Caption/formula is a source definition or explicitly repeated source expression.",
+    "review_scope": "source identity/layout only; all values/conditions unreviewed"
+  },
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 4,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.11.3:at:pdf-1044-line-0004-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.11.3",
+  "official_reference_id": "bnbc:2020:p06:figure:6.11.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1044,
+  "raw_line_sha256": "ebe6c652ca22d2baaa14c1c842305a29751ad398a429a26e4438c7a6e3e483b1",
+  "raw_page": "raw/part-06/page-1044.json",
+  "raw_page_sha256": "8a28faeb13a7e2e5293bb99e74c7c3b276689efa4ec8632c66c4a332a1d440ff",
+  "raw_text": "Figure 6.11.3 Spacing of nails In a lengthening joint",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1044-l0004-ee91548be71f.png",
+    "pdf_page": 1044,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "87176ddf5df42ad91b223f79f2f358888b2823e73a343376a6e4093a6cd51c5a",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:11:clause:11.7.8.3"
+  ],
+  "text_offset": 0
+}

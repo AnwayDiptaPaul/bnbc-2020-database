@@ -1,0 +1,1532 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3837\nTable 6.10.2:Shear Lag Factors for Connections to Tension Members\nCase Description of Element Shear Lag Factor, U Example\n1 All tension members where the U = 1.0 -\ntension load is transmitted directly to\neach of cross-sectional elements by\nfasteners or welds. (except as in\nCases 3, 4, 5 and 6)\n2 All tension members, except plates\nand HSS, where the tension load is\nQ=1−³´/:\ntransmitted to some but not all of the\ncross-sectional elements by fasteners\nor longitudinal welds (Alternatively,\nfor W, M, S and HP, Case 7 may be\nused.)\n3 All tension members where the U = 1.0 and, -\ntension load is transmitted by A = area of the\nn\ntransverse welds to some but not all directly connected\nof the cross-sectional elements. elements\n4 Plates where the tension load is I ≥ 2w … U = 1.0\ntransmitted by longitudinal welds 2w > I ≥ 1.5w…U =\nonly. 0.87\n1.5w > I ≥ w…U = 0.75\n5 Round HSS with a single concentric I ≥ 1.3D … U = 1.0\ngusset plate D ≤ I < 1.3D …U = 1- =\nD/π\n³´\n6 Rectangular with a single I ≥ H … U = 1 - /L\nHSS concentric gusset ³c\nplate\n(cid:22)\n2\n+2(cid:22)2\n³c =\n4((cid:22)+2)\nBNBC 2020 Part VI Chapter 10",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.6751,
+        71.8923,
+        485.8921,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.6751,
+            71.8923,
+            485.8921,
+            83.8923
+          ],
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213837"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3837"
+    },
+    {
+      "bbox": [
+        125.9999,
+        97.3014,
+        420.40457,
+        107.2617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            97.3014,
+            178.01519,
+            107.2614
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Table6.10.2"
+        },
+        {
+          "bbox": [
+            178.08176,
+            97.3014,
+            180.84538,
+            107.2614
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": ":"
+        },
+        {
+          "bbox": [
+            180.84538,
+            97.3014,
+            420.40457,
+            107.2617
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "ShearLagFactorsforConnectionstoTensionMembers"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "Table 6.10.2:Shear Lag Factors for Connections to Tension Members"
+    },
+    {
+      "bbox": [
+        128.63987,
+        120.2217,
+        465.22536,
+        130.1817
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            128.63987,
+            120.2217,
+            390.82148,
+            130.1817
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "CaseDescriptionofElementShearLagFactor,"
+        },
+        {
+          "bbox": [
+            393.0057,
+            120.2217,
+            400.18316,
+            130.1817
+          ],
+          "font": "UXLTZG+TimesNewRoman,BoldItalic",
+          "size": 9.96,
+          "text": "U"
+        },
+        {
+          "bbox": [
+            427.56704,
+            120.2217,
+            465.22536,
+            130.1817
+          ],
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "Example"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 46,
+          "font": "EJNWUM+TimesNewRoman,Bold",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "UXLTZG+TimesNewRoman,BoldItalic",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Case Description of Element Shear Lag Factor, U Example"
+    },
+    {
+      "bbox": [
+        136.5599,
+        139.7817,
+        448.76027,
+        149.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            136.5599,
+            139.7817,
+            304.55597,
+            149.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "1Alltensionmemberswherethe"
+        },
+        {
+          "bbox": [
+            315.36552,
+            139.7817,
+            322.54298,
+            149.7417
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "U"
+        },
+        {
+          "bbox": [
+            325.08602,
+            139.7817,
+            448.76027,
+            149.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=1.0-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "1 All tension members where the U = 1.0 -"
+    },
+    {
+      "bbox": [
+        157.56092,
+        152.9817,
+        304.41078,
+        162.9417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.56092,
+            152.9817,
+            304.41078,
+            162.9417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "tensionloadistransmitteddirectlyto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "tension load is transmitted directly to"
+    },
+    {
+      "bbox": [
+        157.56092,
+        166.1817,
+        304.63313,
+        176.1417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.56092,
+            166.1817,
+            304.63313,
+            176.1417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "eachofcross-sectionalelementsby"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "each of cross-sectional elements by"
+    },
+    {
+      "bbox": [
+        157.56092,
+        179.3817,
+        304.50607,
+        189.3417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.56092,
+            179.3817,
+            304.50607,
+            189.3417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "fastenersorwelds.(exceptasin"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "fasteners or welds. (except as in"
+    },
+    {
+      "bbox": [
+        157.56092,
+        192.7017,
+        236.23343,
+        202.6617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.56092,
+            192.7017,
+            236.23343,
+            202.6617
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Cases3,4,5and6)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "Cases 3, 4, 5 and 6)"
+    },
+    {
+      "bbox": [
+        136.5599,
+        212.3816,
+        304.61287,
+        222.3416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            136.5599,
+            212.3816,
+            304.61287,
+            222.3416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "2Alltensionmembers,exceptplates"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "2 All tension members, except plates"
+    },
+    {
+      "bbox": [
+        157.56092,
+        225.5816,
+        304.60628,
+        235.5416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.56092,
+            225.5816,
+            304.60628,
+            235.5416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "andHSS,wherethetensionloadis"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "and HSS, where the tension load is"
+    },
+    {
+      "bbox": [
+        335.1599,
+        221.1002,
+        382.84432,
+        231.7802
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            335.1599,
+            221.1002,
+            382.84432,
+            231.7802
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 9.0,
+          "text": "Q=1−³´/:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 9.0
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "Q=1−³´/:"
+    },
+    {
+      "bbox": [
+        157.56092,
+        238.7816,
+        304.44714,
+        248.7416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.56092,
+            238.7816,
+            304.44714,
+            248.7416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "transmittedtosomebutnotallofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "transmitted to some but not all of the"
+    },
+    {
+      "bbox": [
+        157.56092,
+        251.9816,
+        304.4931,
+        261.9416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.56092,
+            251.9816,
+            304.4931,
+            261.9416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "cross-sectionalelementsbyfasteners"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "cross-sectional elements by fasteners"
+    },
+    {
+      "bbox": [
+        157.56092,
+        265.3016,
+        304.44547,
+        275.2616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.56092,
+            265.3016,
+            304.44547,
+            275.2616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "orlongitudinalwelds(Alternatively,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 34,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "or longitudinal welds (Alternatively,"
+    },
+    {
+      "bbox": [
+        157.56092,
+        278.5016,
+        304.41886,
+        288.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.56092,
+            278.5016,
+            304.41886,
+            288.4616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "forW,M,SandHP,Case7maybe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "for W, M, S and HP, Case 7 may be"
+    },
+    {
+      "bbox": [
+        157.56092,
+        291.7016,
+        181.63188,
+        301.6616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.56092,
+            291.7016,
+            181.63188,
+            301.6616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "used.)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "used.)"
+    },
+    {
+      "bbox": [
+        136.5599,
+        356.1416,
+        448.75347,
+        366.1016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            136.5599,
+            356.1416,
+            304.55597,
+            366.1016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "3Alltensionmemberswherethe"
+        },
+        {
+          "bbox": [
+            315.36552,
+            356.1416,
+            322.54298,
+            366.1016
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "U"
+        },
+        {
+          "bbox": [
+            325.08589,
+            356.1416,
+            448.75347,
+            366.1016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=1.0and,-"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 35,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "3 All tension members where the U = 1.0 and, -"
+    },
+    {
+      "bbox": [
+        157.56092,
+        369.4616,
+        402.93916,
+        382.4216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.56092,
+            369.4616,
+            304.64373,
+            379.4216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "tensionloadistransmittedby"
+        },
+        {
+          "bbox": [
+            315.36552,
+            372.4616,
+            321.43952,
+            382.4216
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "A"
+        },
+        {
+          "bbox": [
+            333.60001,
+            372.4616,
+            402.93916,
+            382.4216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=areaofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "tension load is transmitted by A = area of the"
+    },
+    {
+      "bbox": [
+        321.47988,
+        376.1534,
+        324.71373,
+        382.6334
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            321.47988,
+            376.1534,
+            324.71373,
+            382.6334
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 6.48,
+          "text": "n"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 6.48
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "n"
+    },
+    {
+      "bbox": [
+        157.56092,
+        382.6616,
+        402.90358,
+        395.6216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.56092,
+            382.6616,
+            402.90358,
+            395.6216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "transverseweldstosomebutnotalldirectlyconnected"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 47,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "transverse welds to some but not all directly connected"
+    },
+    {
+      "bbox": [
+        157.56092,
+        395.8616,
+        350.79477,
+        408.8216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.56092,
+            395.8616,
+            350.79477,
+            408.8216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "ofthecross-sectionalelements.elements"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 37,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "of the cross-sectional elements. elements"
+    },
+    {
+      "bbox": [
+        136.5599,
+        418.3351,
+        379.13324,
+        428.5015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            136.5599,
+            418.5415,
+            304.60924,
+            428.5015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "4Plateswherethetensionloadis"
+        },
+        {
+          "bbox": [
+            315.35554,
+            418.3351,
+            379.13324,
+            427.3351
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "I≥2w…U=1.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 10,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.0
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "4 Plates where the tension load is I ≥ 2w … U = 1.0"
+    },
+    {
+      "bbox": [
+        157.56092,
+        431.8615,
+        403.02611,
+        442.3351
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.56092,
+            431.8615,
+            304.50028,
+            441.8215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "transmittedbylongitudinalwelds"
+        },
+        {
+          "bbox": [
+            315.35953,
+            433.3351,
+            403.02611,
+            442.3351
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "2w>I≥1.5w…U="
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 12,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.0
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "transmitted by longitudinal welds 2w > I ≥ 1.5w…U ="
+    },
+    {
+      "bbox": [
+        157.56092,
+        445.0615,
+        331.13067,
+        455.0215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.56092,
+            445.0615,
+            177.68666,
+            455.0215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "only."
+        },
+        {
+          "bbox": [
+            315.35889,
+            445.2151,
+            331.13067,
+            454.2151
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "0.87"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 4,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.0
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "only. 0.87"
+    },
+    {
+      "bbox": [
+        315.35889,
+        460.0951,
+        402.53294,
+        469.0951
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            315.35889,
+            460.0951,
+            402.53294,
+            469.0951
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.0,
+          "text": "1.5w>I≥w…U=0.75"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.0
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "1.5w > I ≥ w…U = 0.75"
+    },
+    {
+      "bbox": [
+        136.5599,
+        478.3687,
+        378.53336,
+        488.6215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            136.5599,
+            478.6615,
+            304.43248,
+            488.6215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "5RoundHSSwithasingleconcentric"
+        },
+        {
+          "bbox": [
+            315.35554,
+            478.3687,
+            378.53336,
+            486.4087
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 8.04,
+          "text": "I≥1.3D…U=1.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 30,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 12,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 8.04
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "5 Round HSS with a single concentric I ≥ 1.3D … U = 1.0"
+    },
+    {
+      "bbox": [
+        157.56092,
+        491.8615,
+        403.2165,
+        501.8215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.56092,
+            491.8615,
+            204.34655,
+            501.8215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "gussetplate"
+        },
+        {
+          "bbox": [
+            315.35554,
+            492.1687,
+            403.2165,
+            500.2087
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 8.04,
+          "text": "D≤I<1.3D…U=1-="
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 14,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 8.04
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "gusset plate D ≤ I < 1.3D …U = 1- ="
+    },
+    {
+      "bbox": [
+        315.35386,
+        502.9687,
+        327.41839,
+        511.0087
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            315.35386,
+            502.9687,
+            327.41839,
+            511.0087
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 8.04,
+          "text": "D/π"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 8.04
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "D/π"
+    },
+    {
+      "bbox": [
+        390.3598,
+        499.6537,
+        395.53575,
+        509.2537
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            390.3598,
+            499.6537,
+            395.53575,
+            509.2537
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04,
+          "text": "³´"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 8.04
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "³´"
+    },
+    {
+      "bbox": [
+        136.5599,
+        534.3415,
+        397.32566,
+        545.6215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            136.5599,
+            534.3415,
+            302.98988,
+            544.3015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "6Rectangularwithasingle"
+        },
+        {
+          "bbox": [
+            315.36053,
+            535.6615,
+            397.32566,
+            545.6215
+          ],
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96,
+          "text": "I≥H…U=1-/L"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        },
+        {
+          "characters": 10,
+          "font": "WMAOSG+TimesNewRoman,Italic",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "6 Rectangular with a single I ≥ H … U = 1 - /L"
+    },
+    {
+      "bbox": [
+        157.56092,
+        545.9137,
+        388.97179,
+        557.5015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            157.56092,
+            547.5415,
+            303.0162,
+            557.5015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "HSSconcentricgusset"
+        },
+        {
+          "bbox": [
+            382.5598,
+            546.8665,
+            388.97179,
+            556.8265
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 9.96,
+          "text": "³"
+        },
+        {
+          "bbox": [
+            382.6798,
+            545.9137,
+            388.92759,
+            556.9537
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "c"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04
+        },
+        {
+          "characters": 19,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "HSS concentric gusset ³c"
+    },
+    {
+      "bbox": [
+        224.63823,
+        560.7415,
+        244.0645,
+        570.7015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            224.63823,
+            560.7415,
+            244.0645,
+            570.7015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "plate"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "plate"
+    },
+    {
+      "bbox": [
+        347.8799,
+        564.5065,
+        354.40125,
+        574.4665
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            347.8799,
+            564.5065,
+            354.40125,
+            574.4665
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "(cid:22)"
+    },
+    {
+      "bbox": [
+        354.35957,
+        559.4065,
+        358.20808,
+        566.3665
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            354.35957,
+            559.4065,
+            358.20808,
+            566.3665
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.96,
+          "text": "2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        361.19954,
+        564.5065,
+        390.39945,
+        574.4665
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            361.19954,
+            564.5065,
+            390.39945,
+            574.4665
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 9.96,
+          "text": "+2(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "PVDFMC+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "+2(cid:22)2"
+    },
+    {
+      "bbox": [
+        327.8399,
+        571.9537,
+        344.74588,
+        582.9937
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            327.8399,
+            572.9065,
+            334.25189,
+            582.8665
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 9.96,
+          "text": "³"
+        },
+        {
+          "bbox": [
+            327.9599,
+            571.9537,
+            334.20769,
+            582.9937
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "c"
+        },
+        {
+          "bbox": [
+            337.3199,
+            572.9065,
+            344.74588,
+            582.8665
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 9.96,
+          "text": "="
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "³c ="
+    },
+    {
+      "bbox": [
+        348.7199,
+        580.3465,
+        389.53269,
+        591.3937
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            348.7199,
+            580.3465,
+            354.22725,
+            590.3065
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 9.96,
+          "text": "4"
+        },
+        {
+          "bbox": [
+            354.3599,
+            580.3537,
+            358.93279,
+            591.3937
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": "("
+        },
+        {
+          "bbox": [
+            358.9199,
+            580.3465,
+            384.9969,
+            590.3065
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)(cid:22)+2"
+        },
+        {
+          "bbox": [
+            384.9598,
+            580.3537,
+            389.53269,
+            591.3937
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04,
+          "text": ")"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 11,
+          "font": "PVDFMC+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "4((cid:22)+2)"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 38,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 10"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 789,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3837  Table 6.10.2:Shear Lag Factors for Connections to Tension Members Case Description of Element Shear Lag Factor, U Example 1 All tension members where the tension load is transmitted directly to each of cross-sectional elements by fasteners or welds. (except as in Cases 3, 4, 5 and 6) U = 1.0 - 2 All tension members, except plates and HSS, where the tension load is transmitted to some but not all of the cross-sectional elements by fasteners or longitudinal welds (Alternatively, for W, M, S and HP, Case 7 may be used.) Q=1−³´/:  3 All tension members where the tension load is transmitted by transverse welds to some but not all of the cross-sectional elements.   U = 1.0 and, An = area of the directly connected elements - 4 Plates where the tension load is transmitted by longitudinal welds only. I ≥ 2w … U = 1.0 2w > I ≥ 1.5w…U = 0.87 1.5w > I ≥ w…U = 0.75 5 Round HSS with a single concentric gusset plate  I ≥ 1.3D … U = 1.0 D ≤ I < 1.3D …U = 1- ³´ = D/π  6 Rectangular HSS   with a single concentric gusset plate I ≥ H … U = 1 - ³c/L ³c=(cid:22)2+2(cid:22)24((cid:22)+2)  BNBC 2020Part VIChapter 10",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3837\nTable 6.10.2:Shear Lag Factors for Connections to Tension Members\nCase Description of Element Shear Lag Factor, U Example\n1 All tension members where the U = 1.0 -\ntension load is transmitted directly to\neach of cross-sectional elements by\nfasteners or welds. (except as in\nCases 3, 4, 5 and 6)\n2 All tension members, except plates\nand HSS, where the tension load is\nQ=1−³´/:\ntransmitted to some but not all of the\ncross-sectional elements by fasteners\nor longitudinal welds (Alternatively,\nfor W, M, S and HP, Case 7 may be\nused.)\n3 All tension members where the U = 1.0 and, -\ntension load is transmitted by A = area of the\nn\ntransverse welds to some but not all directly connected\nof the cross-sectional elements. elements\n4 Plates where the tension load is I ≥ 2w … U = 1.0\ntransmitted by longitudinal welds 2w > I ≥ 1.5w…U =\nonly. 0.87\n1.5w > I ≥ w…U = 0.75\n5 Round HSS with a single concentric I ≥ 1.3D … U = 1.0\ngusset plate D ≤ I < 1.3D …U = 1- =\nD/π\n³´\n6 Rectangular with a single I ≥ H … U = 1 - /L\nHSS concentric gusset ³c\nplate\n(cid:22)\n2\n+2(cid:22)2\n³c =\n4((cid:22)+2)\nBNBC 2020 Part VI Chapter 10",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

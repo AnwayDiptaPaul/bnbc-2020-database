@@ -1,0 +1,36 @@
+- [6.7.1.3 · Distribution of loading](../records/6d/6d3401f24c6a2b2e4ab4c82e0556b997ba664143c009a9b27a88c268fa2ec17e.json) · PDF 506
+- [6.7.1.4 · Depth of section](../records/a1/a1727cddb06e381843e1af758958e58bcb71d6c9f52f9738afcb3bda19ebdc56.json) · PDF 507
+- [6.7.1.5 · Design](../records/a8/a8e47766bac7e720f1bd5fa7e4ad49b6aeb1edaab2f2aa2db9d6190faf0499fe.json) · PDF 507
+- [6.7.1.5.1 · Strength, deflection and crack control](../records/e4/e48554c31fa6bc7c8ca61753bcd5a8bda2b0e6ac614a6f32544807a0b5fd3ca3.json) · PDF 507
+- [6.7.1.5.2 · Permissible span/effective depth ratio for staircase without](../records/a0/a045e0cb874fb3e9f12d99e3cdc80765d3aac7e11c7923f5afd78c0730b62a75.json) · PDF 507
+- [6.7.2 · Special Types of Stairs](../records/a4/a4aba766d9db71c23b60b39354759866ddbf5faa1aeee6c82b1e885989638c31.json) · PDF 507
+- [6.8 · Footings](../records/17/176f96fde0eff76c28f12f96a1c7dcff280c0a13c64f631424aab5f353560d90.json) · PDF 508
+- [6.8.1 · Scope](../records/09/09980c2ebbae23fc288e2932ad5b83032736fbed879e24d96799630c5566fed8.json) · PDF 508
+- [6.8.1.1 · Provisions of Sec. 6.8 shall apply for design of isolated footings and,](../records/36/36a17668fd395bf467f2539eb17bf310e50c07118f18c6703a9e265f4ae2bed9.json) · PDF 508
+- [6.8.1.2 · Additional requirements for design of combined footings and mats are](../records/0b/0b3a22b433a7116f0af4eb57606af22b380d7150f4af877bca159d025a819c46.json) · PDF 508
+- [6.8.2 · Loads and Reactions](../records/77/770e7238fc8b9a5e012fb70d8646600215258289843f9acf82061e2641a87fc1.json) · PDF 508
+- [6.8.2.1 · Footings shall be proportioned to resist the factored loads and induced](../records/1d/1de6d049a3196a3c4eaa406cb4601ae5244ff2fdf89b039a59e787d1288fcaec.json) · PDF 508
+- [6.8.2.2 · Base area of footing or number and arrangement of piles shall be](../records/a6/a638aa501c67b79b8615816d21ec1ba6a90e0c518553984eade7c7ba7530ac3f.json) · PDF 509
+- [6.8.2.3 · For footings on piles, computations for moments and shears shall be](../records/fe/fe4debfef3aaa5ed727084a4f5a284fa38bdf1b195a43be6118ede4aaf4b14a2.json) · PDF 509
+- [6.8.3 · Equivalent Square Shapes for Circular or Regular Polygon-Shaped](../records/c2/c2ae9f1092b2d7d90aaf8fcd339f50685d407b9693daa70c6c7bd9bf3bdddc27.json) · PDF 509
+- [6.8.4 · Moment in Footings](../records/7c/7c12611c6e6adcb9a909046a79f5e65c15bfb9385f35a47482820338fccdde20.json) · PDF 509
+- [6.8.4.1 · External moment on any section of a footing shall be determined by](../records/82/82a2b27c6f8afc90b9ff2efc69a1b2fed512c6bf374d6e6151567eed8a1996db.json) · PDF 509
+- [6.8.4.2 · Maximum factored moment, pk, for an isolated footing shall be](../records/68/68be726d5fa20f3bf5a72f4002229d1507cdf059aa8efa78cd9a420dccb086b4.json) · PDF 509
+- [6.8.4.3 · In one-way footings and two-way square footings, reinforcement shall](../records/f1/f15fcd343fb4f86037583d3f8dc9812bcb42d5d11dfa55c8851457d43628b19e.json) · PDF 509
+- [6.8.4.4 · In two-way rectangular footings, reinforcement shall be distributed in](../records/4a/4ade2678fe1251c64a2b656e76555ecc262df9e1333007e9a486f2f7139dba76.json) · PDF 509
+- [6.8.4.4.1 · Reinforcement in long direction shall be distributed uniformly](../records/45/45f9b8b060ed659c4d9516d6fce2d27b78a3ab3e9500e2c4b73b0124eb73931f.json) · PDF 509
+- [6.8.4.4.2 · For reinforcement in short direction, a portion of the total](../records/12/12febe9a31240d3caa8ebfbe8641c2ee2d70d55254fb8556b569352792d4c74e.json) · PDF 509
+- [6.8.5 · Shear in Footings](../records/70/70f774bccbb7d1d58f5a61b45ecc3ab39374c5a06a79c7461afc8810abb3d690.json) · PDF 510
+- [6.8.5.1 · Shear strength of footings supported on soil or rock shall be in](../records/4e/4e9c109efa9dbb1fa1bb939edcf065ec95152764c5463b78114b0a8831ab2ff7.json) · PDF 510
+- [6.8.5.2 · Location of critical section for shear in accordance with Sec. 6.4 shall be](../records/d7/d75b9ae8278eea7112ba6bedc99dfff4ab93b3df3d9cfd7d436d4afea07138bb.json) · PDF 510
+- [6.8.5.3 · Where the distance between axis of any pile to the axis of the column is](../records/1d/1d3059dc75ba46afba075e1c83de23cdad4aebf9237139919017af948ea15165.json) · PDF 510
+- [6.8.5.4 · Computation of shear on any section through a footing supported on](../records/bd/bdc4833b97de361ef5b03f9dfb23399d02a28b257cd68b524c0212ccb489f4a9.json) · PDF 510
+- [6.8.5.4.1 · Entire reaction from any pile with its center located or more](../records/99/99ae12e65dcef29545fc2a2dd8bdcc6d3a048fde9292100ca60ae8872e4e270d.json) · PDF 510
+- [6.8.5.4.2 · Reaction from any pile with its center located or more inside](../records/f9/f970461ff8e58726fd63bab96dc5a8ae68be3c7323cc181f63f53e3c937af004.json) · PDF 510
+- [6.8.5.4.3 · For intermediate positions of pile center, the portion of the pile](../records/21/218da2a555f810e0aa189e053b8ce03fab8fe1dbc5ed9b9756f3e1ba29f3b4ed.json) · PDF 510
+- [6.8.6 · Development of Reinforcement in Footings](../records/a0/a089b7f641d03d53769faa368025bf374c787c9fd1759773a637d612cedcac60.json) · PDF 511
+- [6.8.6.1 · Development of reinforcement in footings shall be in accordance with](../records/86/869c24cf5903a5fba66e4174b6efbb8115f76468b0c497614b24e445bd4f4207.json) · PDF 511
+- [6.8.6.2 · Calculated tension or compression in reinforcement at each section](../records/d5/d59aa6ddfa1dd8934dfbd10e4dcdab6c9073f0930dbd4cce593e0113d6cb6ff5.json) · PDF 511
+- [6.8.6.3 · Critical sections for development of reinforcement shall be assumed at](../records/64/64ca60fcd2f6ccc7fa00d53b2ab2a954ba44351702c14a194914620f25077315.json) · PDF 511
+- [6.8.7 · Minimum Footing Depth](../records/ab/ab397ee53bd12309d4afe1455fcf4cde4b89f226e955b7585c2201072bcee2bb.json) · PDF 511
+- [6.8.8 · Force Transfer at Base of Column, Wall, or Reinforced Pedestal](../records/22/22b11cb3740aea1e35791de98f796527b95f38b7446ba28e221aee2df65c0fc7.json) · PDF 511

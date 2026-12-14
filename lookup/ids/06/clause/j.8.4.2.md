@@ -1,0 +1,1 @@
+- [The design of simply supported deep beams for shear shall be based on Sec](../../../records/fb/fb705d9794211df4de6131d6e121017e575cb0fb523199fd794f376eaa0b59a1.json) · PDF 1252

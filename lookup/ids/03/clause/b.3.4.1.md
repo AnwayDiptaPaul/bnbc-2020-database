@@ -1,0 +1,1 @@
+- [Minimum standard community housing](../../../records/08/08d56a63f3f1b59af2101c87f8c9dbe2e8c88c135898ee82dbc509bc5e901364.json) · PDF 177

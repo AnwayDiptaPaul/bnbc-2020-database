@@ -1,0 +1,233 @@
+{
+  "bbox": [
+    444.36516,
+    180.9416,
+    486.07846,
+    190.9017
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 7,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.168:at:pdf-0863-line-0007",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.168",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.168",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 863,
+  "raw_line_sha256": "b0f2cbc590b6cdabcfe20b9657dddc3d26ad29d5f07ecd86f00511bd4462bf9c",
+  "raw_page": "raw/part-06/page-0863.json",
+  "raw_page_sha256": "43bb0621c2db9abb9e85d20152f5dd0bf0130552f010065340bd02fee5099a07",
+  "raw_text": "(6.10.168)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        97.05288,
+        387.17721,
+        107.3817
+      ],
+      "line": 2,
+      "text": "10.10.3.6 Tension and shear strength of bolts and threaded parts"
+    },
+    {
+      "bbox": [
+        125.9999,
+        121.4217,
+        485.84489,
+        131.3817
+      ],
+      "line": 3,
+      "text": "The design tension or shear strength, R and the allowable tension or shear strength, R /,"
+    },
+    {
+      "bbox": [
+        284.15982,
+        125.1135,
+        472.91351,
+        131.5935
+      ],
+      "line": 4,
+      "text": "n n"
+    },
+    {
+      "bbox": [
+        125.98992,
+        138.9417,
+        485.97914,
+        148.9017
+      ],
+      "line": 5,
+      "text": "of a snug-tightened or pretensioned high-strength bolt or threaded part shall be determined"
+    },
+    {
+      "bbox": [
+        125.99022,
+        156.2217,
+        425.33255,
+        166.1817
+      ],
+      "line": 6,
+      "text": "according to the limit states of tensile rupture and shear rupture as follows:"
+    },
+    {
+      "bbox": [
+        444.36516,
+        180.9416,
+        486.07846,
+        190.9017
+      ],
+      "line": 7,
+      "text": "(6.10.168)"
+    },
+    {
+      "bbox": [
+        198.00014,
+        192.5139,
+        247.08666,
+        203.5539
+      ],
+      "line": 8,
+      "text": "J(cid:11) = (cid:11)(cid:1)(cid:2)"
+    },
+    {
+      "bbox": [
+        171.95894,
+        205.6616,
+        303.3098,
+        215.6216
+      ],
+      "line": 9,
+      "text": "= 0.75 (LRFD) = 2.00 (ASD)"
+    },
+    {
+      "bbox": [
+        161.999,
+        217.0706,
+        246.19497,
+        227.6306
+      ],
+      "line": 10,
+      "text": "{ Ω"
+    },
+    {
+      "bbox": [
+        125.99454,
+        229.3016,
+        155.12409,
+        239.2616
+      ],
+      "line": 11,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        178.55951,
+        250.4216,
+        470.37891,
+        260.3816
+      ],
+      "line": 12,
+      "text": "= nominal tensile stress , or shear stress, from Table 6.10.10, MPa"
+    },
+    {
+      "bbox": [
+        166.43955,
+        262.9706,
+        367.02259,
+        270.5306
+      ],
+      "line": 13,
+      "text": "(cid:11) (cid:11)(cid:12) (cid:11)(cid:13)"
+    },
+    {
+      "bbox": [
+        178.56011,
+        271.9016,
+        486.01105,
+        281.8616
+      ],
+      "line": 14,
+      "text": "= nominal unthreaded body area of bolt or threaded part (for upset rods, see"
+    },
+    {
+      "bbox": [
+        161.99903,
+        283.3106,
+        173.23908,
+        293.8706
+      ],
+      "line": 15,
+      "text": "(cid:1)(cid:2)"
+    },
+    {
+      "bbox": [
+        161.99903,
+        288.6734,
+        286.91315,
+        299.3816
+      ],
+      "line": 16,
+      "text": "footnote d, Table 6.10.10, mm2"
+    },
+    {
+      "bbox": [
+        161.99595,
+        309.7016,
+        485.98053,
+        319.6616
+      ],
+      "line": 17,
+      "text": "The required tensile strength shall include any tension resulting from prying"
+    },
+    {
+      "bbox": [
+        161.99671,
+        326.9816,
+        383.02597,
+        336.9416
+      ],
+      "line": 18,
+      "text": "action produced by deformation of the connected parts."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0863-l0007-b749d6dbdcdf.png",
+    "pdf_page": 863,
+    "pixel_bbox": [
+      367,
+      470,
+      1506,
+      621
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "3991f9a2d80161e8f6d02bca92155ef01cbea6aa0075109aa64977cfd693808c",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    156.9416,
+    501.84,
+    206.9017
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.10.3.6"
+  ],
+  "transcription_status": "not_transcribed"
+}

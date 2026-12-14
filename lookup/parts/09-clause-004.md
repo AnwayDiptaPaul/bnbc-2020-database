@@ -1,0 +1,36 @@
+- [3.6(d) · Guidelines for Conservation (d) · (d) allow the maximum amount of existing mater](../records/6b/6b37726c574453f411e59cfb497f44f75bca837b1b9a4363848cdfc57e879746.json) · PDF 14
+- [3.6(e) · Guidelines for Conservation (e) · (e) be harmonious in color, tone, texture, for](../records/c7/c71adcd5c3e97893ce844c713a181f158303f925e0e9c4f4c7030ddb304d2aa4.json) · PDF 14
+- [3.6(f) · Guidelines for Conservation (f) · (f) not be undertaken by conservator/restorer ](../records/23/23ad5b4b3d5bb9577749a7773364ec32cd89d164639aebd1da983dd87d47297f.json) · PDF 14
+- [3.7 · Listing of Heritage Building or Area](../records/d2/d247489f576550894a6a334a305fceecdb75b369e5c71a16c3c1261ff11afc32.json) · PDF 14
+- [3.7.1 · Aim and Objectives of Listing](../records/7d/7dde74d8092e8f6572ed5b69b074540725fcb94b6529f1b32aefd5fc1a4c46e5.json) · PDF 14
+- [3.7.2 · Listing and Protection of Buildings or Area of Historic Value](../records/5f/5fa92fa4e15db786a5252b90c9bd89331b49ce1c2229bda62d01fc31a03061fe.json) · PDF 14
+- [3.7.3 · Listing of Projects or Work of Architectural Value](../records/91/917825e7cb47de8ca3bcc8c4eebeeb17c4ab0eba136bc2571720313b8504a301.json) · PDF 15
+- [3.7.4 · Publication and Web Notification](../records/6c/6ce7d4241994c7d2065913b35d45c28aaf6e90d653aa7d4baf1bb7596ffabce4.json) · PDF 15
+- [3.7.5 · Selection Criteria for Listing](../records/31/3109a729c531e79f9b5becb0b1b06f96fa6d101990e94cc4dbad99040fd84cce.json) · PDF 15
+- [3.7.6 · Detailed Format for all Listed Properties](../records/8f/8fd74561ba5a837cb0d8309ce5b817f2fc9c48d2e3299654cfe4b08fe2803a29.json) · PDF 16
+- [3.7.6(a) · Detailed Format for all Listed Properties (a) · (a) Each proforma shall contain ](../records/15/158219fc3f51b3ef1eb94a831226deb845c3cf357690766fec2b9b9a7b6a52a3.json) · PDF 16
+- [3.7.6(b) · Detailed Format for all Listed Properties (b) · (b) At least one photograph of t](../records/f8/f83fc7664fc466e68b6922a9a190728400d324bfa98ce852de5df05305aff251.json) · PDF 16
+- [3.7.6(c) · Detailed Format for all Listed Properties (c) · (c) A conceptual plan (if availa](../records/9a/9a1b3666c33e68dfef0451c7985c0d64cc8eaeeff35c92e2d7d77041c8086c41.json) · PDF 16
+- [3.7.6(d) · Detailed Format for all Listed Properties (d) · (d) Any additional information r](../records/0f/0fa37e175d36f74eadc34e5cb9c8a48ad5083f01cbe47aa02dc48a775fd22c9a.json) · PDF 16
+- [3.7.7 · Grading of Historic Buildings](../records/16/16428ebb9162d7f2d810fab60bac033241e74159913852725caa318b6f256649.json) · PDF 16
+- [3.7.7(i) · Grading of Historic Buildings (i) · (i) Grade 1 and I* – Buildings of outstandin](../records/cf/cf03c9733d07e67335d0557b42e9cf46a41635e30577b10a20db2a229ccfb0b7.json) · PDF 16
+- [3.7.7(ii) · Grading of Historic Buildings (ii) · (ii) Grade II – Buildings of special merits](../records/80/8032aa9540ad707d8c9059fd6b2da6741281bbe582f561edad56eea4c1b1d2f8.json) · PDF 16
+- [3.7.7(iii) · Grading of Historic Buildings (iii) · (iii) Grade III – Buildings of some merit;](../records/86/86eadb8c2526aa20d57b9f81ecfe9278fefd0843401d606175aa9c011f8b8f0e.json) · PDF 16
+- [3.7.8 · Upgrading of the List](../records/0b/0b782b723ed74c24046bbd7fe905054611e6f55b4fa0fb8a81eb564f2057b1cf.json) · PDF 17
+- [3.8 · Implementation Strategy](../records/06/065851f155fb337baff42f7f322a04981817de571385580c1544388f1097065a.json) · PDF 17
+- [3.8.1 · Community Participation](../records/5a/5aec912e7f2f230340b7ea9ecafddf44b8fd153a9e89275661ffc2b05b32aea6.json) · PDF 17
+- [3.8.2 · Protection of the Building or Site](../records/8e/8e7b290278b778e8648e66b1fa0b0804243c87a4f68533f9b2666dac494e2b23.json) · PDF 17
+- [3.8.2.1 · A clear space around each monument shall be formed as an immediate](../records/a9/a984dff44efd10de05bac409cf9afb89e9297439399e036ebb8c93adb4938ad0.json) · PDF 17
+- [3.8.2.2 · In rural or suburban setting no new structures/built forms of any size, shape](../records/ae/ae088a72404eabc5ecd38e03d2c50783ef240592dbaa1e108c5e6d7355e19556.json) · PDF 17
+- [3.8.2.3 · In rural or suburban settings, a parcel of land representing approximately a](../records/28/281ccb37d3d22f961bed2bb9fcdf8f76fd29ccd075a60ee11697af945422156a.json) · PDF 17
+- [3.8.2.4 · In urban areas or metropolitan cities the radius of this protected zone shall be](../records/c4/c4c9dfb37207956db668c8cc1babf1e75f5ab001762899b5d4da8e05cdf3170e.json) · PDF 17
+- [3.8.2.5 · In both rural and urban areas, an immediate buffer zone shall beset by the](../records/05/05e75ba6197a04c88c812e52216de65d933a7acdcc5428e227bac8096b96d372.json) · PDF 17
+- [3.8.2.6 · In general, authority having jurisdiction for planning and development, shall](../records/b1/b173ff9dc8fa42ca95f35db16ed54f37d3475c9d9f7b7fcff33d317eecb578ee.json) · PDF 17
+- [3.8.2.7 · To protect the monument against human impact, movement of visitors within the](../records/4b/4bae055b4b76c62cd07751c1c2e2ab460a768e6ee3e099ef517b0adcf749c05f.json) · PDF 17
+- [3.8.2.8 · Signage shall be installed within the site and building premises to guide visito](../records/5c/5c0fe7284b931492762a1a493a72d5a3ef26bb8232219f10742f020de03d7ba4.json) · PDF 17
+- [3.8.3 · Original Elements](../records/61/615cd9727d345cec703efd5e9633ceb631badc74848336642a7e40fd2d0918c1.json) · PDF 18
+- [3.8.3.1 · Structures that impinge directly on the monument/s, identified to be additions,](../records/bb/bb51da35917ed2bf61b36f643b3f5b3134a24b78a67beff265ff928a6ccdcfff.json) · PDF 18
+- [3.8.3.2 · All original structures and architectural elements are to be retained and restor](../records/3a/3a30764d2d584550941b1deeb6e87647f98007c4b302d01352b3bc41a1ca76a3.json) · PDF 18
+- [3.8.3.3 · In the event that such elements have to be repaired, their features are to be](../records/3a/3a590f466dcea457fc3e8e3bb9aab481cf6113acef793dcb6a88dd867173eff0.json) · PDF 18
+- [3.8.4 · Land Use, Building Height, Setback and Ground Coverage in the Listed](../records/d9/d9ec9ddb2423e0f03df7e49c7efc93ce249e15978830d175031dd07f3e2aeb68.json) · PDF 18
+- [3.8.4.1 · For area conservation, to retain the urban fabric of the area, the height, setba](../records/0a/0adbf2490e20325bafdb2d98257037e2dfa6ca4c467682828da0d30b0b26f8ff.json) · PDF 18

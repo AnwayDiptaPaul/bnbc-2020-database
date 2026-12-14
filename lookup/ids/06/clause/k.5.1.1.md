@@ -1,0 +1,1 @@
+- [The nominal strength of an anchor in tension as governed by the steel, , shall](../../../records/04/04d0faeced1fe53b8450c75b909042f41c693e3b2c21f4dec3aa5d16fa2355f3.json) · PDF 1272

@@ -1,0 +1,2381 @@
+{
+  "clean_text": "4026 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n10.20.9.6 Column-beam moment ratio\nThe following relationship shall be satisfied at beam-to-column connections:\n∑\"“ ∗ ’ (6.10.300)\n∑\"“ ∗ Ð >1.0\nthe sum of the moments in the column above and below the joint at the\n∗\n∑(cid:23)(cid:14)(cid:5) =\nintersection of the beam and column centerlines. is determined by summing the\n∗\n∑(cid:23)(cid:14)(cid:5)\nprojections of the nominal flexural strengths of the columns (including haunches where\nused) above and below the joint to the beam centerline with a reduction for the axial force\nin the column. It is permitted to take (LRFD) or\n∗\n∑(cid:23)(cid:14)(cid:5) =∑T(cid:5)Ã %(cid:5)−H(cid:24)(cid:5)⁄(cid:1)(cid:10)Ä\n(ASD), as appropriate. When the centerlines of opposing beams\n∑T(cid:5)Ã %(cid:5)⁄1.5−H(cid:26)(cid:5)⁄(cid:1)(cid:10)Ä\nin the same joint do not coincide, the mid-line between centerlines shall be used.\nthe sum of the moments in the beams at the intersection of the beam and column\n∗\n∑(cid:23)(cid:14)(cid:2) =\ncenterlines. is determined by summing the projections of the expected flexural\n∗\n∑(cid:23)(cid:14)(cid:2)\nstrengths of the beams at the plastic hinge locations to the column centerline. It is permitted\nto take (LRFD) or\n∗ ∗\n∑(cid:23)(cid:14)(cid:2) =∑Ã1.1J% %(cid:2)T(cid:2)+(cid:23)(cid:24)(cid:13)Ä ∑(cid:23)(cid:14)(cid:2) =∑ð(1.1/1.5)J% %(cid:2)T(cid:2)+\n(ASD), as appropriate. Alternatively, it is permitted to determine consistent\n∗\n(cid:23)(cid:26)(cid:13)ò ∑(cid:23)(cid:14)(cid:2)\nwith a prequalified connection design as designated in ANSI/AISC 358, or as otherwise\ndetermined in a connection prequalification in accordance with Appendix N, or in a\nprogram of qualification testing in accordance with Appendix Q. When connections with\nreduced beam sections are used, it is permitted to take\n∗\n∑(cid:23)(cid:14)(cid:2) =∑Ã1.1J% %(cid:2)T,!++\n(LRFD) or (ASD), as appropriate.\n∗\n(cid:23)(cid:24)(cid:13)Ä ∑(cid:23)(cid:14)(cid:2) =∑ð(1.1/1.5)J% %(cid:2)T,!++(cid:23)(cid:26)(cid:13)ò\nWhere,\n= gross area of column, mm\n(cid:1)(cid:10)\n= specified minimum yield stress of column, MPa\n%(cid:5)\n= the additional moment due to shear amplification from the location of the plastic\n(cid:23)(cid:26)(cid:13) hinge to the column centerline, based on ASD load combinations,\nN-mm.\nBNBC 2020 Part VI Chapter 10",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        71.8923,
+        397.26076,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            71.8923,
+            397.26076,
+            83.8923
+          ],
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0,
+          "text": "4026evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "FULJVL+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "4026 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        125.9999,
+        100.41288,
+        282.43119,
+        110.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            100.41288,
+            163.92089,
+            110.37288
+          ],
+          "font": "MVZVLT+Calibri",
+          "size": 9.96,
+          "text": "10.20.9.6"
+        },
+        {
+          "bbox": [
+            169.20166,
+            100.7814,
+            282.43119,
+            110.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Column-beammomentratio"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "MVZVLT+Calibri",
+          "size": 9.96
+        },
+        {
+          "characters": 22,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "10.20.9.6 Column-beam moment ratio"
+    },
+    {
+      "bbox": [
+        126.0009,
+        121.7817,
+        433.14013,
+        131.7417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0009,
+            121.7817,
+            433.14013,
+            131.7417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Thefollowingrelationshipshallbesatisfiedatbeam-to-columnconnections:"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "The following relationship shall be satisfied at beam-to-column connections:"
+    },
+    {
+      "bbox": [
+        198.36015,
+        143.5017,
+        486.07706,
+        154.4403
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            198.36015,
+            146.9667,
+            210.59367,
+            154.1667
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.96,
+          "text": "∑\""
+        },
+        {
+          "bbox": [
+            210.2399,
+            144.2403,
+            217.53528,
+            154.4403
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "“∗’"
+        },
+        {
+          "bbox": [
+            444.36555,
+            143.5017,
+            486.07706,
+            153.4617
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(6.10.300)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0
+        },
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 10,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "∑\"“ ∗ ’ (6.10.300)"
+    },
+    {
+      "bbox": [
+        197.9999,
+        154.7067,
+        244.30829,
+        166.8003
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            197.9999,
+            158.4867,
+            210.23341,
+            165.6867
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.96,
+          "text": "∑\""
+        },
+        {
+          "bbox": [
+            209.8799,
+            155.5203,
+            217.81001,
+            166.8003
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0,
+          "text": "“∗Ð"
+        },
+        {
+          "bbox": [
+            220.9199,
+            154.7067,
+            244.30829,
+            164.6667
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 9.96,
+          "text": ">1.0"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.0
+        },
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 4,
+          "font": "PVDFMC+CambriaMath",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "∑\"“ ∗ Ð >1.0"
+    },
+    {
+      "bbox": [
+        168.36046,
+        173.5017,
+        485.89231,
+        183.4617
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            168.36046,
+            173.5017,
+            485.89231,
+            183.4617
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "thesumofthemomentsinthecolumnaboveandbelowthejointatthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 55,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "the sum of the moments in the column above and below the joint at the"
+    },
+    {
+      "bbox": [
+        144.48041,
+        180.0507,
+        148.12495,
+        187.6107
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.48041,
+            180.0507,
+            148.12495,
+            187.6107
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "∗"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "∗"
+    },
+    {
+      "bbox": [
+        125.99959,
+        184.5507,
+        163.5135,
+        195.4707
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99959,
+            184.5507,
+            144.20949,
+            195.4707
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "∑(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            143.64001,
+            186.0507,
+            152.13069,
+            193.6107
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            155.64017,
+            184.9107,
+            163.5135,
+            195.4707
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 10,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "∑(cid:23)(cid:14)(cid:5) ="
+    },
+    {
+      "bbox": [
+        125.99959,
+        192.5816,
+        485.86839,
+        202.5417
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99959,
+            192.5816,
+            485.86839,
+            202.5417
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "intersectionofthebeamandcolumncenterlines.isdeterminedbysummingthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "intersection of the beam and column centerlines. is determined by summing the"
+    },
+    {
+      "bbox": [
+        349.5606,
+        199.1306,
+        353.20514,
+        206.6906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            349.5606,
+            199.1306,
+            353.20514,
+            206.6906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "∗"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "∗"
+    },
+    {
+      "bbox": [
+        331.07978,
+        203.6306,
+        357.33085,
+        214.5506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            331.07978,
+            203.6306,
+            349.28967,
+            214.5506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "∑(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            348.7202,
+            205.1306,
+            357.33085,
+            212.6906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 9,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "∑(cid:23)(cid:14)(cid:5)"
+    },
+    {
+      "bbox": [
+        125.98919,
+        211.5416,
+        485.89773,
+        221.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98919,
+            211.5416,
+            485.89773,
+            221.5016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "projectionsofthenominalflexuralstrengthsofthecolumns(includinghauncheswhere"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "projections of the nominal flexural strengths of the columns (including haunches where"
+    },
+    {
+      "bbox": [
+        125.99359,
+        230.5016,
+        486.02436,
+        240.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99359,
+            230.5016,
+            486.02436,
+            240.4616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "used)aboveandbelowthejointtothebeamcenterlinewithareductionfortheaxialforce"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 75,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "used) above and below the joint to the beam centerline with a reduction for the axial force"
+    },
+    {
+      "bbox": [
+        125.99359,
+        249.5816,
+        486.07122,
+        259.5416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99359,
+            249.5816,
+            486.07122,
+            259.5416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "inthecolumn.Itispermittedtotake(LRFD)or"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 39,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "in the column. It is permitted to take (LRFD) or"
+    },
+    {
+      "bbox": [
+        325.0796,
+        256.1306,
+        328.72415,
+        263.6906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            325.0796,
+            256.1306,
+            328.72415,
+            263.6906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "∗"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "∗"
+    },
+    {
+      "bbox": [
+        306.71955,
+        260.6306,
+        432.41272,
+        271.5506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            306.71955,
+            260.6306,
+            324.80868,
+            271.5506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "∑(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            324.2392,
+            262.1306,
+            332.84985,
+            269.6906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            336.23936,
+            260.6306,
+            361.31914,
+            271.5506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "=∑T"
+        },
+        {
+          "bbox": [
+            360.9593,
+            262.1306,
+            364.76985,
+            269.6906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            365.51962,
+            260.9906,
+            370.25205,
+            271.5506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "Ã"
+        },
+        {
+          "bbox": [
+            374.63926,
+            262.1306,
+            383.12987,
+            269.6906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "%(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            386.03956,
+            260.9906,
+            402.77363,
+            271.5506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "−H"
+        },
+        {
+          "bbox": [
+            400.79946,
+            262.1306,
+            409.53008,
+            269.6906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            410.03987,
+            260.6306,
+            422.59146,
+            271.5506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "⁄(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            422.1598,
+            262.1306,
+            427.13992,
+            269.6906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        },
+        {
+          "bbox": [
+            427.68029,
+            260.9906,
+            432.41272,
+            271.5506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "Ä"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 24,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "∑(cid:23)(cid:14)(cid:5) =∑T(cid:5)Ã %(cid:5)−H(cid:24)(cid:5)⁄(cid:1)(cid:10)Ä"
+    },
+    {
+      "bbox": [
+        233.87892,
+        268.5416,
+        486.05208,
+        278.5016
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            233.87892,
+            268.5416,
+            486.05208,
+            278.5016
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(ASD),asappropriate.Whenthecenterlinesofopposingbeams"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 53,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "(ASD), as appropriate. When the centerlines of opposing beams"
+    },
+    {
+      "bbox": [
+        125.99958,
+        279.5906,
+        232.01221,
+        290.5106
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99958,
+            279.5906,
+            141.47963,
+            290.5106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "∑T"
+        },
+        {
+          "bbox": [
+            141.11979,
+            281.0906,
+            144.93034,
+            288.6506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            145.68011,
+            279.9506,
+            150.41254,
+            290.5106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "Ã"
+        },
+        {
+          "bbox": [
+            154.79975,
+            281.0906,
+            163.29036,
+            288.6506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "%(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            163.92039,
+            279.5906,
+            202.49468,
+            290.5106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "⁄1.5−H"
+        },
+        {
+          "bbox": [
+            200.51972,
+            281.0906,
+            209.01005,
+            288.6506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            209.51959,
+            279.5906,
+            222.07117,
+            290.5106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "⁄(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            221.63951,
+            281.0906,
+            226.61963,
+            288.6506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        },
+        {
+          "bbox": [
+            227.27978,
+            279.9506,
+            232.01221,
+            290.5106
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "Ä"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 38,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 18,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "∑T(cid:5)Ã %(cid:5)⁄1.5−H(cid:26)(cid:5)⁄(cid:1)(cid:10)Ä"
+    },
+    {
+      "bbox": [
+        125.99629,
+        287.5016,
+        448.34853,
+        297.4616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99629,
+            287.5016,
+            448.34853,
+            297.4616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "inthesamejointdonotcoincide,themid-linebetweencenterlinesshallbeused."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "in the same joint do not coincide, the mid-line between centerlines shall be used."
+    },
+    {
+      "bbox": [
+        166.55977,
+        309.4616,
+        485.97899,
+        319.4216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            166.55977,
+            309.4616,
+            485.97899,
+            319.4216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "thesumofthemomentsinthebeamsattheintersectionofthebeamandcolumn"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 63,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "the sum of the moments in the beams at the intersection of the beam and column"
+    },
+    {
+      "bbox": [
+        144.4802,
+        315.7706,
+        148.12474,
+        323.3306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.4802,
+            315.7706,
+            148.12474,
+            323.3306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "∗"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "∗"
+    },
+    {
+      "bbox": [
+        125.99938,
+        320.5106,
+        164.11315,
+        331.4306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99938,
+            320.5106,
+            144.20928,
+            331.4306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "∑(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            143.6398,
+            322.3706,
+            152.83976,
+            329.9306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            156.23981,
+            320.8706,
+            164.11315,
+            331.4306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 10,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "∑(cid:23)(cid:14)(cid:2) ="
+    },
+    {
+      "bbox": [
+        125.99838,
+        325.4216,
+        485.9237,
+        335.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99838,
+            325.4216,
+            485.9237,
+            335.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "centerlines.isdeterminedbysummingtheprojectionsoftheexpectedflexural"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "centerlines. is determined by summing the projections of the expected flexural"
+    },
+    {
+      "bbox": [
+        194.40033,
+        331.7306,
+        198.04488,
+        339.2906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            194.40033,
+            331.7306,
+            198.04488,
+            339.2906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "∗"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "∗"
+    },
+    {
+      "bbox": [
+        176.04028,
+        336.4706,
+        202.87987,
+        347.3906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            176.04028,
+            336.4706,
+            194.12941,
+            347.3906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "∑(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            193.55993,
+            338.3306,
+            202.87987,
+            345.8906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 15,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 9,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "∑(cid:23)(cid:14)(cid:2)"
+    },
+    {
+      "bbox": [
+        125.99755,
+        342.8216,
+        485.87564,
+        352.7816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99755,
+            342.8216,
+            485.87564,
+            352.7816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "strengthsofthebeamsattheplastichingelocationstothecolumncenterline.Itispermitted"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 80,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "strengths of the beams at the plastic hinge locations to the column centerline. It is permitted"
+    },
+    {
+      "bbox": [
+        125.99758,
+        357.4616,
+        342.07182,
+        367.4216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99758,
+            357.4616,
+            342.07182,
+            367.4216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "totake(LRFD)or"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "to take (LRFD) or"
+    },
+    {
+      "bbox": [
+        175.32069,
+        363.7706,
+        367.24464,
+        371.3306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            175.32069,
+            363.7706,
+            367.24464,
+            371.3306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "∗∗"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "∗ ∗"
+    },
+    {
+      "bbox": [
+        156.83987,
+        368.5106,
+        485.95251,
+        379.4306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            156.83987,
+            368.5106,
+            175.04977,
+            379.4306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "∑(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            174.48029,
+            370.3706,
+            183.80023,
+            377.9306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            187.20008,
+            368.5106,
+            229.55809,
+            379.4306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "=∑Ã1.1J"
+        },
+        {
+          "bbox": [
+            229.20013,
+            370.0106,
+            249.20027,
+            377.5706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "%%(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            249.84083,
+            368.8706,
+            256.08048,
+            379.4306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            255.72064,
+            370.0106,
+            260.24048,
+            377.5706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            263.04071,
+            368.8706,
+            282.20959,
+            379.4306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "+(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            281.6403,
+            370.0106,
+            290.82306,
+            377.5706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        },
+        {
+          "bbox": [
+            291.48057,
+            368.5106,
+            363.32918,
+            379.4306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "Ä∑(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            362.7597,
+            370.3706,
+            372.07964,
+            377.9306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            375.47949,
+            368.5106,
+            444.47287,
+            379.4306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "=∑ð(1.1/1.5)J"
+        },
+        {
+          "bbox": [
+            444.23959,
+            370.0106,
+            464.23924,
+            377.5706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "%%(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            464.8793,
+            368.8706,
+            471.11895,
+            379.4306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            470.63934,
+            370.0106,
+            475.15918,
+            377.5706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            478.07918,
+            368.8706,
+            485.95251,
+            379.4306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "+"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 78,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 51,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "∑(cid:23)(cid:14)(cid:2) =∑Ã1.1J% %(cid:2)T(cid:2)+(cid:23)(cid:24)(cid:13)Ä ∑(cid:23)(cid:14)(cid:2) =∑ð(1.1/1.5)J% %(cid:2)T(cid:2)+"
+    },
+    {
+      "bbox": [
+        150.4801,
+        373.4216,
+        485.89083,
+        383.3816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            150.4801,
+            373.4216,
+            485.89083,
+            383.3816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(ASD),asappropriate.Alternatively,itispermittedtodetermineconsistent"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "(ASD), as appropriate. Alternatively, it is permitted to determine consistent"
+    },
+    {
+      "bbox": [
+        434.1591,
+        379.7306,
+        437.80364,
+        387.2906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            434.1591,
+            379.7306,
+            437.80364,
+            387.2906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "∗"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "∗"
+    },
+    {
+      "bbox": [
+        125.99641,
+        384.4706,
+        442.63564,
+        395.3906
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99641,
+            384.8306,
+            134.96589,
+            395.3906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            134.39941,
+            385.9706,
+            143.34309,
+            393.5306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        },
+        {
+          "bbox": [
+            143.99914,
+            384.4706,
+            433.88817,
+            395.3906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "ò∑(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            433.3187,
+            386.3306,
+            442.63564,
+            393.8906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 31,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 18,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "(cid:23)(cid:26)(cid:13)ò ∑(cid:23)(cid:14)(cid:2)"
+    },
+    {
+      "bbox": [
+        125.98973,
+        390.8216,
+        485.89747,
+        400.7816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98973,
+            390.8216,
+            485.89747,
+            400.7816
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "withaprequalifiedconnectiondesignasdesignatedinANSI/AISC358,orasotherwise"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 73,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 33,
+      "margin_candidate": null,
+      "text": "with a prequalified connection design as designated in ANSI/AISC 358, or as otherwise"
+    },
+    {
+      "bbox": [
+        125.99057,
+        406.9016,
+        486.14087,
+        416.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99057,
+            406.9016,
+            486.14087,
+            416.8616
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "determinedinaconnectionprequalificationinaccordancewithAppendixN,orina"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 34,
+      "margin_candidate": null,
+      "text": "determined in a connection prequalification in accordance with Appendix N, or in a"
+    },
+    {
+      "bbox": [
+        125.98558,
+        422.8616,
+        486.0875,
+        432.8216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.98558,
+            422.8616,
+            486.0875,
+            432.8216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "programofqualificationtestinginaccordancewithAppendixQ.Whenconnectionswith"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 74,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 35,
+      "margin_candidate": null,
+      "text": "program of qualification testing in accordance with Appendix Q. When connections with"
+    },
+    {
+      "bbox": [
+        125.99057,
+        437.3816,
+        358.0825,
+        447.3416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99057,
+            437.3816,
+            358.0825,
+            447.3416
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "reducedbeamsectionsareused,itispermittedtotake"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 46,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 36,
+      "margin_candidate": null,
+      "text": "reduced beam sections are used, it is permitted to take"
+    },
+    {
+      "bbox": [
+        380.75959,
+        443.6906,
+        384.40413,
+        451.2506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            380.75959,
+            443.6906,
+            384.40413,
+            451.2506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "∗"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 37,
+      "margin_candidate": null,
+      "text": "∗"
+    },
+    {
+      "bbox": [
+        362.27976,
+        448.4306,
+        485.95366,
+        459.3506
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            362.27976,
+            448.4306,
+            380.48966,
+            459.3506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "∑(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            379.91919,
+            450.2906,
+            389.11915,
+            457.8506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            392.5192,
+            448.4306,
+            434.99848,
+            459.3506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "=∑Ã1.1J"
+        },
+        {
+          "bbox": [
+            434.64002,
+            449.9306,
+            454.64036,
+            457.4906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "%%(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            455.28073,
+            448.7906,
+            461.52037,
+            459.3506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            461.16053,
+            449.9306,
+            475.29431,
+            457.4906
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": ",!+"
+        },
+        {
+          "bbox": [
+            478.08032,
+            448.7906,
+            485.95366,
+            459.3506
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "+"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 27,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 18,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 38,
+      "margin_candidate": null,
+      "text": "∑(cid:23)(cid:14)(cid:2) =∑Ã1.1J% %(cid:2)T,!++"
+    },
+    {
+      "bbox": [
+        151.32135,
+        453.4615,
+        464.13351,
+        463.4216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            151.32135,
+            453.4615,
+            464.13351,
+            463.4216
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "(LRFD)or(ASD),asappropriate."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 28,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 39,
+      "margin_candidate": null,
+      "text": "(LRFD) or (ASD), as appropriate."
+    },
+    {
+      "bbox": [
+        215.28119,
+        459.7705,
+        218.92574,
+        467.3305
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            215.28119,
+            459.7705,
+            218.92574,
+            467.3305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "∗"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 40,
+      "margin_candidate": null,
+      "text": "∗"
+    },
+    {
+      "bbox": [
+        125.99756,
+        464.5105,
+        371.19076,
+        475.4306
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99756,
+            464.8706,
+            134.96704,
+            475.4306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            134.40056,
+            466.0106,
+            143.58352,
+            473.5706
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:24)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        },
+        {
+          "bbox": [
+            144.12106,
+            464.5105,
+            215.01027,
+            475.4306
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "Ä∑(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            214.44079,
+            466.3705,
+            223.64076,
+            473.9305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:14)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            227.16058,
+            464.5105,
+            296.15297,
+            475.4305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "=∑ð(1.1/1.5)J"
+        },
+        {
+          "bbox": [
+            295.91969,
+            466.0105,
+            315.79956,
+            473.5705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "%%(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            316.43963,
+            464.8705,
+            322.67927,
+            475.4305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "T"
+        },
+        {
+          "bbox": [
+            322.31943,
+            466.0105,
+            336.57328,
+            473.5705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": ",!+"
+        },
+        {
+          "bbox": [
+            339.359,
+            464.8705,
+            358.40861,
+            475.4305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "+(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            357.83882,
+            466.0105,
+            366.7825,
+            473.5705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        },
+        {
+          "bbox": [
+            367.43855,
+            464.8705,
+            371.19076,
+            475.4305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "ò"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 42,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 41,
+      "margin_candidate": null,
+      "text": "(cid:23)(cid:24)(cid:13)Ä ∑(cid:23)(cid:14)(cid:2) =∑ð(1.1/1.5)J% %(cid:2)T,!++(cid:23)(cid:26)(cid:13)ò"
+    },
+    {
+      "bbox": [
+        125.99248,
+        484.3015,
+        155.12094,
+        494.2615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.99248,
+            484.3015,
+            155.12094,
+            494.2615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "Where,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 42,
+      "margin_candidate": null,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        158.28002,
+        502.6615,
+        275.10075,
+        512.6215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            158.28002,
+            502.6615,
+            275.10075,
+            512.6215
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=grossareaofcolumn,mm"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 21,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 43,
+      "margin_candidate": null,
+      "text": "= gross area of column, mm"
+    },
+    {
+      "bbox": [
+        143.99921,
+        514.0705,
+        155.21945,
+        524.6305
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99921,
+            514.0705,
+            150.67099,
+            524.6305
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)(cid:1)"
+        },
+        {
+          "bbox": [
+            150.23933,
+            515.2105,
+            155.21945,
+            522.7705
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)(cid:10)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 7,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 44,
+      "margin_candidate": null,
+      "text": "(cid:1)(cid:10)"
+    },
+    {
+      "bbox": [
+        160.07969,
+        522.3415,
+        362.88471,
+        532.3015
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            160.07969,
+            522.3415,
+            362.88471,
+            532.3015
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=specifiedminimumyieldstressofcolumn,MPa"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 40,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 45,
+      "margin_candidate": null,
+      "text": "= specified minimum yield stress of column, MPa"
+    },
+    {
+      "bbox": [
+        148.43965,
+        534.8905,
+        157.05023,
+        542.4505
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            148.43965,
+            534.8905,
+            157.05023,
+            542.4505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "%(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        }
+      ],
+      "line": 46,
+      "margin_candidate": null,
+      "text": "%(cid:5)"
+    },
+    {
+      "bbox": [
+        163.7993,
+        541.7815,
+        485.93038,
+        551.7415
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            163.7993,
+            541.7815,
+            485.93038,
+            551.7415
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "=theadditionalmomentduetoshearamplificationfromthelocationoftheplastic"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 47,
+      "margin_candidate": null,
+      "text": "= the additional moment due to shear amplification from the location of the plastic"
+    },
+    {
+      "bbox": [
+        143.99929,
+        553.1905,
+        485.89152,
+        563.7505
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99929,
+            553.1905,
+            152.96877,
+            563.7505
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56,
+          "text": "(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)(cid:23)"
+        },
+        {
+          "bbox": [
+            152.3993,
+            554.3305,
+            161.34267,
+            561.8905
+          ],
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56,
+          "text": "(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:26)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)(cid:13)"
+        },
+        {
+          "bbox": [
+            179.99976,
+            553.3015,
+            485.89152,
+            563.2615
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "hingetothecolumncenterline,basedonASDloadcombinations,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 16,
+          "font": "PVDFMC+CambriaMath",
+          "size": 7.56
+        },
+        {
+          "characters": 8,
+          "font": "PVDFMC+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 54,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 48,
+      "margin_candidate": null,
+      "text": "(cid:23)(cid:26)(cid:13) hinge to the column centerline, based on ASD load combinations,"
+    },
+    {
+      "bbox": [
+        182.52051,
+        564.8215,
+        210.92479,
+        574.7815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            182.52051,
+            564.8215,
+            210.92479,
+            574.7815
+          ],
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96,
+          "text": "N-mm."
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 5,
+          "font": "SHPPBE+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 49,
+      "margin_candidate": null,
+      "text": "N-mm."
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 23,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 50,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 10"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 978,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "4026 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021   10.20.9.6 Column-beam moment ratio The following relationship shall be satisfied at beam-to-column connections: ∑\"“’∗∑\"“Ð∗>1.0 (6.10.300) ∑(cid:23)(cid:14)(cid:5)∗= the sum of the moments in the column above and below the joint at the intersection of the beam and column centerlines. ∑(cid:23)(cid:14)(cid:5)∗ is determined by summing the projections of the nominal flexural strengths of the columns (including haunches where used) above and below the joint to the beam centerline with a reduction for the axial force in the column. It is permitted to take ∑(cid:23)(cid:14)(cid:5)∗=∑T(cid:5)Ã %(cid:5)−H(cid:24)(cid:5)(cid:1)(cid:10)⁄Ä (LRFD) or ∑T(cid:5)Ã %(cid:5)1.5⁄−H(cid:26)(cid:5)(cid:1)(cid:10)⁄Ä (ASD), as appropriate. When the centerlines of opposing beams in the same joint do not coincide, the mid-line between centerlines shall be used.   ∑(cid:23)(cid:14)(cid:2)∗= the sum of the moments in the beams at the intersection of the beam and column centerlines. ∑(cid:23)(cid:14)(cid:2)∗ is determined by summing the projections of the expected flexural strengths of the beams at the plastic hinge locations to the column centerline. It is permitted to take ∑(cid:23)(cid:14)(cid:2)∗=∑Ã1.1J% %(cid:2)T(cid:2)+(cid:23)(cid:24)(cid:13)Ä (LRFD) or ∑(cid:23)(cid:14)(cid:2)∗=∑ð(1.1/1.5)J% %(cid:2)T(cid:2)+(cid:23)(cid:26)(cid:13)ò (ASD), as appropriate. Alternatively, it is permitted to determine ∑(cid:23)(cid:14)(cid:2)∗ consistent with a prequalified connection design as designated in ANSI/AISC 358, or as otherwise determined in a connection prequalification in accordance with Appendix N, or in a program of qualification testing in accordance with Appendix Q. When connections with reduced beam sections are used, it is permitted to take ∑(cid:23)(cid:14)(cid:2)∗=∑Ã1.1J% %(cid:2)T,!++(cid:23)(cid:24)(cid:13)Ä (LRFD) or ∑(cid:23)(cid:14)(cid:2)∗=∑ð(1.1/1.5)J% %(cid:2)T,!++(cid:23)(cid:26)(cid:13)ò (ASD), as appropriate. Where,  (cid:1)(cid:10) =  gross area of column, mm  %(cid:5) =  specified minimum yield stress of column, MPa (cid:23)(cid:26)(cid:13) = the additional moment due to shear amplification from the location of the plastic hinge to the column centerline, based on ASD load combinations,  N-mm.   BNBC 2020Part VIChapter 10",
+  "raw_text": "4026 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\n10.20.9.6 Column-beam moment ratio\nThe following relationship shall be satisfied at beam-to-column connections:\n∑\"“ ∗ ’ (6.10.300)\n∑\"“ ∗ Ð >1.0\nthe sum of the moments in the column above and below the joint at the\n∗\n∑(cid:23)(cid:14)(cid:5) =\nintersection of the beam and column centerlines. is determined by summing the\n∗\n∑(cid:23)(cid:14)(cid:5)\nprojections of the nominal flexural strengths of the columns (including haunches where\nused) above and below the joint to the beam centerline with a reduction for the axial force\nin the column. It is permitted to take (LRFD) or\n∗\n∑(cid:23)(cid:14)(cid:5) =∑T(cid:5)Ã %(cid:5)−H(cid:24)(cid:5)⁄(cid:1)(cid:10)Ä\n(ASD), as appropriate. When the centerlines of opposing beams\n∑T(cid:5)Ã %(cid:5)⁄1.5−H(cid:26)(cid:5)⁄(cid:1)(cid:10)Ä\nin the same joint do not coincide, the mid-line between centerlines shall be used.\nthe sum of the moments in the beams at the intersection of the beam and column\n∗\n∑(cid:23)(cid:14)(cid:2) =\ncenterlines. is determined by summing the projections of the expected flexural\n∗\n∑(cid:23)(cid:14)(cid:2)\nstrengths of the beams at the plastic hinge locations to the column centerline. It is permitted\nto take (LRFD) or\n∗ ∗\n∑(cid:23)(cid:14)(cid:2) =∑Ã1.1J% %(cid:2)T(cid:2)+(cid:23)(cid:24)(cid:13)Ä ∑(cid:23)(cid:14)(cid:2) =∑ð(1.1/1.5)J% %(cid:2)T(cid:2)+\n(ASD), as appropriate. Alternatively, it is permitted to determine consistent\n∗\n(cid:23)(cid:26)(cid:13)ò ∑(cid:23)(cid:14)(cid:2)\nwith a prequalified connection design as designated in ANSI/AISC 358, or as otherwise\ndetermined in a connection prequalification in accordance with Appendix N, or in a\nprogram of qualification testing in accordance with Appendix Q. When connections with\nreduced beam sections are used, it is permitted to take\n∗\n∑(cid:23)(cid:14)(cid:2) =∑Ã1.1J% %(cid:2)T,!++\n(LRFD) or (ASD), as appropriate.\n∗\n(cid:23)(cid:24)(cid:13)Ä ∑(cid:23)(cid:14)(cid:2) =∑ð(1.1/1.5)J% %(cid:2)T,!++(cid:23)(cid:26)(cid:13)ò\nWhere,\n= gross area of column, mm\n(cid:1)(cid:10)\n= specified minimum yield stress of column, MPa\n%(cid:5)\n= the additional moment due to shear amplification from the location of the plastic\n(cid:23)(cid:26)(cid:13) hinge to the column centerline, based on ASD load combinations,\nN-mm.\nBNBC 2020 Part VI Chapter 10",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

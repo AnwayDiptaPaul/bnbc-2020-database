@@ -1,0 +1,42 @@
+# bnbc-part-05
+
+- [Portland cement grouts](../records/19/19c573a127776817df51d935e426ffa4f7ebebd9bb38eef79691ed72420d4ff8.json) · `bnbc:2020:p05:chapter:2:clause:2.2.7.7`
+- [Potability](../records/75/75e67e4fc0214021be96b1420a9b871c53cd14f6e3cd130130f8e8037c552447.json) · `bnbc:2020:p05:chapter:2:clause:2.3.4.2`
+- [Pozzolanas](../records/9c/9c2b316bc4baf95cf6e507912f2abc90edc2f8d2b5912c0ad3699d292d846b0a.json) · `bnbc:2020:p05:chapter:2:clause:2.3.5.3`
+- [Pre-Stressed Concrete](../records/ff/ff5b72936985697b115112fbbd48499dcc2f13c004247179419ec5fd29ce30c8.json) · `bnbc:2020:p05:chapter:2:clause:2.4`
+- [Properties of Lime](../records/74/740a0d389b4d45ecec55acdfdd8210f92f00d9c04eeed47c3a76367b5dcf1431.json) · `bnbc:2020:p05:chapter:2:clause:2.5.2`
+- [Ready Mixed Paints, Enamels and Powder Coatings](../records/c0/c0a598941b893960ee602cdc323cf6b9dc5aecb910167cf4c09dd932369f1ac5.json) · `bnbc:2020:p05:chapter:2:clause:2.14.2`
+- [Recovering and Replacement of Roof Coverings](../records/68/68d1bf4855be4b7a0371aa6c33ea17c637b3fad3f4c15458d95f5838718817e6.json) · `bnbc:2020:p05:chapter:2:clause:2.13.12`
+- [Refractories](../records/09/09e75588349b88edef03a2e10d472c6edf8caf2e8b80b7c03b1e464257a7bb91.json) · `bnbc:2020:p05:chapter:2:clause:2.16.9`
+- [Reinforcement](../records/04/04307edc54295ff374bb70d3ca8867647b411b081b3e831842a0579ea05ebf6c.json) · `bnbc:2020:p05:chapter:2:clause:2.2.9`
+- [Reinforcing Steel](../records/b5/b5a4a7140ebd9334b2679d140d681ff76842a42e731cccb5f9096a6ebd8cc25d.json) · `bnbc:2020:p05:chapter:2:clause:2.8.1`
+- [Reuse of Materials](../records/9c/9ca5a84ba707ed8c71cf53c1d1a748ec3722ddb8ccb3565015be744eba6f5f9a.json) · `bnbc:2020:p05:chapter:2:clause:2.13.13`
+- [Roof Coverings](../records/28/28af2abe1bad04322a531286343f4352c393225303b5be460aba2ac421b6063a.json) · `bnbc:2020:p05:chapter:2:clause:2.13`
+- [Roof Insulation](../records/3b/3bfdaf199b8adad1a9e18e8de09c709c350f1083efc429b305be2f9fe3d0a2cc.json) · `bnbc:2020:p05:chapter:2:clause:2.13.11`
+- [Rubber Tiles](../records/a9/a9f46636a141573d3129d0e40fe456e58799b86e7b74c2e62117c0837abc55f9.json) · `bnbc:2020:p05:chapter:2:clause:2.7.7`
+- [Sanitary Appliances](../records/24/2455cdab1c930d4d057d4e3e52ca9620d3806198869f8fa5c6221aa4bc0488c2.json) · `bnbc:2020:p05:chapter:2:clause:2.15.1`
+- [Sanitary Appliances and Water Fittings](../records/df/df4a8a0ac260999c91769a3be2c9b50738993312d152012bb7bdc3c434236cb9.json) · `bnbc:2020:p05:chapter:2:clause:2.15`
+- [Scope](../records/ba/bafee6852ac2d268030baf946b696b6de5213e083c51a4423a9603e9979a49e7.json) · `bnbc:2020:p05:chapter:1:clause:1.1`
+- [Scope](../records/4e/4e39941e721b9e3ba6faa735a37a9543d7f97ff4edc1711552053ddd5b94af75.json) · `bnbc:2020:p05:chapter:2:clause:2.13.1`
+- [Screw Threads and Rivets](../records/de/de829dea6228c939f9eaafc218483f042fa63cc7b5dcaba4d42723a1ebe59560.json) · `bnbc:2020:p05:chapter:2:clause:2.16.11`
+- [Sealants](../records/70/700579aa3a0506adfa5e1887bc9f7511ac93d900bede7dae3dadc7078bc94ce5.json) · `bnbc:2020:p05:chapter:2:clause:2.16.12`
+- [Special tests](../records/70/70c4cf054cb95fc17bceb7dbcbb33359f0d98289c3971c4b1220a46195e988cf.json) · `bnbc:2020:p05:chapter:2:clause:2.3.2.1`
+- [Standards](../records/80/8085fd44df45df4438de40373557119bf505a2fb27078598617996f75a3316df.json) · `bnbc:2020:p05:chapter:2:clause:2.3.5.2`
+- [Steel](../records/b5/b54b5c3884912549741aea767ce8947f61eff5246503d5f8a6518f565cb236a3.json) · `bnbc:2020:p05:chapter:2:clause:2.8`
+- [Steel Bars, Wire and Wire Rods](../records/6c/6c2576b70b68f8bd8b262441179e6b5338472ac183e8498253f9ae6f1fd44aab.json) · `bnbc:2020:p05:chapter:2:clause:2.8.5`
+- [Steel Fasteners](../records/b8/b8f05bb99f883b1631f2486f73fa6727cbb2e831ed547f6e8e285a1dca6c1c1e.json) · `bnbc:2020:p05:chapter:2:clause:2.8.6`
+- [Steel for Pre-stressed Concrete](../records/0d/0da67efbb8232a7dc8cef2c00308c823db639e2a9e932ad3d56b84c31417e9ce.json) · `bnbc:2020:p05:chapter:2:clause:2.4.2`
+- [Steel Pipe, Tube and Fittings](../records/ee/eeb62c667086dfce2e9f0c00af889dfa74fc00a45f3bf0a597609c0951fe7a87.json) · `bnbc:2020:p05:chapter:2:clause:2.8.4`
+- [Steel Plate, Sheet and Strips](../records/69/699655e8b5e2b857bd0c7df3ec4d1ac08232532447f381517476a1027a981095.json) · `bnbc:2020:p05:chapter:2:clause:2.8.3`
+- [Storage of Materials](../records/d4/d470c4ebea960f4c6abfb7313fa9f0ce803afc0939c3ed0182a77d13341f4320.json) · `bnbc:2020:p05:chapter:2:clause:2.1.3`
+- [Structural Steel](../records/b5/b5fa1c680a8c88a125a2e7a0f0477432579d337d24723bd490b8be6bf3ff69fd.json) · `bnbc:2020:p05:chapter:2:clause:2.8.2`
+- [Taps and Valves](../records/dd/dd5ed4dc09ba351b5ef33d46cf22fa78a86c96e7c60cc13232e7fd00181b1219.json) · `bnbc:2020:p05:chapter:2:clause:2.15.4`
+- [Terminology](../records/49/4997035ee86ff3d85f1d93a00d1804667abb8d2895f35000ae3e1cf016cce610.json) · `bnbc:2020:p05:chapter:1:clause:1.2`
+- [Thermal Insulating Materials](../records/1f/1f51aee614141c925e038ff00ac244689f8ea3b402d4816c627012f8370c8448.json) · `bnbc:2020:p05:chapter:2:clause:2.16.10`
+- [Thinners and Solvents](../records/90/9074b710912e90e20ec1d6b44c31fdfe594cfab04fa4cf4e4c64eecad2161324.json) · `bnbc:2020:p05:chapter:2:clause:2.14.3`
+- [Timber & Wood Products](../records/83/83ac4d0bf4aa69f29c6630f1bb5dd7ce5bd218fadadaa4b33363c5d078355fb4.json) · `bnbc:2020:p05:chapter:2:clause:2.9`
+- [Types of Lime](../records/05/057b455996b368f60f7deaa935efbd894ed4f67376ae436ec7b4d8b6d8cda384.json) · `bnbc:2020:p05:chapter:2:clause:2.5.1`
+- [Used Materials](../records/8a/8a2fe2220b994e685a3a8bef32163381f0945a38d6217bdef8e5cd7324369b1f.json) · `bnbc:2020:p05:chapter:2:clause:2.1.2`
+- [Varnishes and Lacquers](../records/11/1140bd1b3aa40366fe40545620daac4b9d99aba5708f84abb3b3023a59e64fd7.json) · `bnbc:2020:p05:chapter:2:clause:2.14.4`
+- [Vinyl Tiles](../records/59/59ffdcacb334caab5418563fffdc71c21f58c70ecb930b5c135b492a3cfd1d3a.json) · `bnbc:2020:p05:chapter:2:clause:2.7.6`
+- [Water](../records/c7/c7526a9f9c5e97f6a77b8d17d54ec3be9395815484b9d87d583f143f7e5699ba.json) · `bnbc:2020:p05:chapter:2:clause:2.2.10`

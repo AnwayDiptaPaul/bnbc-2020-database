@@ -1,0 +1,987 @@
+{
+  "clean_text": "4972 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nPART VIII\nAppendix L\nParticulars of Lifts, Escalators and Moving Walks\nFormat for Particulars of Lifts, Escalators and Moving Walks\nLIFT\na) Use (Tick as appropriate): Passenger/Goods/Services/Hospital\nb) Number of lifts required: ______________________________________\nc) Capacity per lift: Number of passengers ________________Kg_____________\nd) Rated Speed: ____________________m/s\ne) Travel height: ____________________m\nf) Size and type of car doors: __________________________________________\ng) Number of car doors: ______________________________________________\nh) Number of stops: _________________________________________________\ni) Size and type of landing doors: _______________________________________\nj) Number of stops:__________________________________________________\nk) Type of Drive system: _____________________________________________\nl) Method of control(s): _____________________________________________\nm) Size(s) and location(s) of lift well(s):__________________________________\nn) Available Over Head Height: ________________________________________\no) Pit Depth :_ ____________________________________________\np) Location and size of machine room: ___________________________________\nq) Position of counter weight: _________________________________________\nr) Size of car platform: ______________________________________________\ns) Construction, design and finish of car bodywork: ________________________\nt) Construction, design and finish of car platform: _________________________\nu) Particulars of ventilation of the car: __________________________________\nv) Particulars of control buttons in car: __________________________________\nw) Particulars of position indicators in car: _______________________________\nx) Particulars of call buttons in landing: _________________________________\nBNBC 2020 Part VIII Appendix",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        125.9999,
+        73.5603,
+        397.26076,
+        85.5603
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            73.5603,
+            397.26076,
+            85.5603
+          ],
+          "font": "PNZPFQ+SutonnyMJ",
+          "size": 12.0,
+          "text": "4972evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,2021"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "PNZPFQ+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "4972 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021"
+    },
+    {
+      "bbox": [
+        432.4798,
+        97.5339,
+        486.0816,
+        108.5739
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            432.4798,
+            97.5339,
+            486.0816,
+            108.5739
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 11.04,
+          "text": "PARTVIII"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 11.04
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "PART VIII"
+    },
+    {
+      "bbox": [
+        424.92019,
+        110.2203,
+        486.06381,
+        122.2203
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            424.92019,
+            110.2203,
+            486.06381,
+            122.2203
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 12.0,
+          "text": "AppendixL"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 9,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 12.0
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "Appendix L"
+    },
+    {
+      "bbox": [
+        229.078,
+        124.0203,
+        486.0601,
+        136.0203
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            229.078,
+            124.0203,
+            486.0601,
+            136.0203
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 12.0,
+          "text": "ParticularsofLifts,EscalatorsandMovingWalks"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 43,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 12.0
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "Particulars of Lifts, Escalators and Moving Walks"
+    },
+    {
+      "bbox": [
+        173.88068,
+        145.5417,
+        437.92897,
+        155.5017
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.88068,
+            145.5417,
+            437.92897,
+            155.5017
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "FormatforParticularsofLifts,EscalatorsandMovingWalks"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 52,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "Format for Particulars of Lifts, Escalators and Moving Walks"
+    },
+    {
+      "bbox": [
+        125.9999,
+        171.5816,
+        149.31107,
+        181.5416
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            125.9999,
+            171.5816,
+            149.31107,
+            181.5416
+          ],
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96,
+          "text": "LIFT"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "QAHIJX+TimesNewRoman,Bold",
+          "size": 9.96
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "LIFT"
+    },
+    {
+      "bbox": [
+        143.9999,
+        190.9016,
+        411.40378,
+        200.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            190.9016,
+            411.40378,
+            200.8616
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "a)Use(Tickasappropriate):Passenger/Goods/Services/Hospital"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "a) Use (Tick as appropriate): Passenger/Goods/Services/Hospital"
+    },
+    {
+      "bbox": [
+        143.99591,
+        209.8616,
+        482.34743,
+        219.8216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99591,
+            209.8616,
+            482.34743,
+            219.8216
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "b)Numberofliftsrequired:______________________________________"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 62,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "b) Number of lifts required: ______________________________________"
+    },
+    {
+      "bbox": [
+        143.9999,
+        228.8216,
+        481.51341,
+        238.7816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            228.8216,
+            481.51341,
+            238.7816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "c)Capacityperlift:Numberofpassengers________________Kg_____________"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "c) Capacity per lift: Number of passengers ________________Kg_____________"
+    },
+    {
+      "bbox": [
+        144.0009,
+        247.9016,
+        331.96402,
+        257.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.0009,
+            247.9016,
+            331.96402,
+            257.8616
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "d)RatedSpeed:____________________m/s"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "d) Rated Speed: ____________________m/s"
+    },
+    {
+      "bbox": [
+        144.0009,
+        266.8616,
+        328.75449,
+        276.8216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.0009,
+            266.8616,
+            328.75449,
+            276.8216
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "e)Travelheight:____________________m"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 36,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "e) Travel height: ____________________m"
+    },
+    {
+      "bbox": [
+        144.0009,
+        285.8216,
+        481.5042,
+        295.7816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.0009,
+            285.8216,
+            481.5042,
+            295.7816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "f)Sizeandtypeofcardoors:__________________________________________"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "f) Size and type of car doors: __________________________________________"
+    },
+    {
+      "bbox": [
+        144.0009,
+        304.9016,
+        480.41909,
+        314.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.0009,
+            304.9016,
+            480.41909,
+            314.8616
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "g)Numberofcardoors:______________________________________________"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "g) Number of car doors: ______________________________________________"
+    },
+    {
+      "bbox": [
+        144.0009,
+        323.8616,
+        484.0232,
+        333.8216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.0009,
+            323.8616,
+            484.0232,
+            333.8216
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "h)Numberofstops:_________________________________________________"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "h) Number of stops: _________________________________________________"
+    },
+    {
+      "bbox": [
+        144.0009,
+        342.8216,
+        484.27056,
+        352.7816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.0009,
+            342.8216,
+            484.27056,
+            352.7816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "i)Sizeandtypeoflandingdoors:_______________________________________"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "i) Size and type of landing doors: _______________________________________"
+    },
+    {
+      "bbox": [
+        143.99591,
+        361.9016,
+        481.49951,
+        371.8616
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99591,
+            361.9016,
+            481.49951,
+            371.8616
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "j)Numberofstops:__________________________________________________"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "j) Number of stops:__________________________________________________"
+    },
+    {
+      "bbox": [
+        144.0009,
+        380.8616,
+        481.86693,
+        390.8216
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.0009,
+            380.8616,
+            481.86693,
+            390.8216
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "k)TypeofDrivesystem:_____________________________________________"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 65,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "k) Type of Drive system: _____________________________________________"
+    },
+    {
+      "bbox": [
+        143.9999,
+        399.8216,
+        483.1901,
+        409.7816
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            399.8216,
+            483.1901,
+            409.7816
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "l)Methodofcontrol(s):_____________________________________________"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "l) Method of control(s): _____________________________________________"
+    },
+    {
+      "bbox": [
+        143.9999,
+        418.9015,
+        482.72449,
+        428.8615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            418.9015,
+            482.72449,
+            428.8615
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "m)Size(s)andlocation(s)ofliftwell(s):__________________________________"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 71,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "m) Size(s) and location(s) of lift well(s):__________________________________"
+    },
+    {
+      "bbox": [
+        144.0009,
+        437.8615,
+        484.63794,
+        447.8215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.0009,
+            437.8615,
+            484.63794,
+            447.8215
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "n)AvailableOverHeadHeight:________________________________________"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "n) Available Over Head Height: ________________________________________"
+    },
+    {
+      "bbox": [
+        143.9999,
+        456.8215,
+        485.34669,
+        466.7815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            456.8215,
+            485.34669,
+            466.7815
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "o)PitDepth:_____________________________________________"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "o) Pit Depth :_ ____________________________________________"
+    },
+    {
+      "bbox": [
+        143.9949,
+        475.9015,
+        483.79006,
+        485.8615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9949,
+            475.9015,
+            483.79006,
+            485.8615
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "p)Locationandsizeofmachineroom:___________________________________"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "p) Location and size of machine room: ___________________________________"
+    },
+    {
+      "bbox": [
+        143.99989,
+        494.8615,
+        478.15689,
+        504.8215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99989,
+            494.8615,
+            478.15689,
+            504.8215
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "q)Positionofcounterweight:_________________________________________"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 67,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "q) Position of counter weight: _________________________________________"
+    },
+    {
+      "bbox": [
+        143.99989,
+        513.8215,
+        477.06938,
+        523.7815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99989,
+            513.8215,
+            477.06938,
+            523.7815
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "r)Sizeofcarplatform:______________________________________________"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 66,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "r) Size of car platform: ______________________________________________"
+    },
+    {
+      "bbox": [
+        143.99989,
+        532.9015,
+        481.04056,
+        542.8615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99989,
+            532.9015,
+            481.04056,
+            542.8615
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "s)Construction,designandfinishofcarbodywork:________________________"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 68,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "s) Construction, design and finish of car bodywork: ________________________"
+    },
+    {
+      "bbox": [
+        143.99989,
+        551.8615,
+        479.84827,
+        561.8215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.99989,
+            551.8615,
+            479.84827,
+            561.8215
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "t)Construction,designandfinishofcarplatform:_________________________"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "t) Construction, design and finish of car platform: _________________________"
+    },
+    {
+      "bbox": [
+        144.00089,
+        570.8215,
+        479.00516,
+        580.7815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            144.00089,
+            570.8215,
+            479.00516,
+            580.7815
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "u)Particularsofventilationofthecar:__________________________________"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "u) Particulars of ventilation of the car: __________________________________"
+    },
+    {
+      "bbox": [
+        143.9999,
+        589.9015,
+        478.7637,
+        599.8615
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            589.9015,
+            478.7637,
+            599.8615
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "v)Particularsofcontrolbuttonsincar:__________________________________"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "v) Particulars of control buttons in car: __________________________________"
+    },
+    {
+      "bbox": [
+        143.9999,
+        608.8615,
+        477.68698,
+        618.8215
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            608.8615,
+            477.68698,
+            618.8215
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "w)Particularsofpositionindicatorsincar:_______________________________"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 70,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "w) Particulars of position indicators in car: _______________________________"
+    },
+    {
+      "bbox": [
+        143.9999,
+        627.8215,
+        482.73174,
+        637.7815
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            143.9999,
+            627.8215,
+            482.73174,
+            637.7815
+          ],
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96,
+          "text": "x)Particularsofcallbuttonsinlanding:_________________________________"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 69,
+          "font": "KHJEWY+TimesNewRoman",
+          "size": 9.96
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "x) Particulars of call buttons in landing: _________________________________"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.00301,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.00301,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIIIAppendix"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 31,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VIII Appendix"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 8,
+  "pdf_page": 468,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": "4972 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 PART VIII Appendix L Particulars of Lifts, Escalators and Moving Walks Format for Particulars of Lifts, Escalators and Moving Walks LIFT a) Use (Tick as appropriate): Passenger/Goods/Services/Hospital b) Number of lifts required:            ______________________________________       c) Capacity per lift: Number of passengers ________________Kg_____________ d) Rated Speed: ____________________m/s e) Travel height: ____________________m f) Size and type of car doors: __________________________________________ g) Number of car doors: ______________________________________________ h) Number of stops:   _________________________________________________ i) Size and type of landing doors: _______________________________________ j) Number of stops:__________________________________________________ k) Type of Drive system:  _____________________________________________ l) Method of control(s):    _____________________________________________ m)  Size(s) and location(s) of lift well(s):__________________________________ n) Available Over Head Height:  ________________________________________ o) Pit Depth :_                      ____________________________________________ p) Location and size of machine room: ___________________________________ q) Position of counter weight: _________________________________________ r) Size of car platform: ______________________________________________ s) Construction, design and finish of car bodywork: ________________________ t) Construction, design and finish of car platform: _________________________ u) Particulars of ventilation of the car:  __________________________________ v) Particulars of control buttons in car: __________________________________ w) Particulars of position indicators in car: _______________________________ x) Particulars of call buttons in landing:   _________________________________ BNBC 2020Part VIIIAppendix",
+  "raw_text": "4972 evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021\nPART VIII\nAppendix L\nParticulars of Lifts, Escalators and Moving Walks\nFormat for Particulars of Lifts, Escalators and Moving Walks\nLIFT\na) Use (Tick as appropriate): Passenger/Goods/Services/Hospital\nb) Number of lifts required: ______________________________________\nc) Capacity per lift: Number of passengers ________________Kg_____________\nd) Rated Speed: ____________________m/s\ne) Travel height: ____________________m\nf) Size and type of car doors: __________________________________________\ng) Number of car doors: ______________________________________________\nh) Number of stops: _________________________________________________\ni) Size and type of landing doors: _______________________________________\nj) Number of stops:__________________________________________________\nk) Type of Drive system: _____________________________________________\nl) Method of control(s): _____________________________________________\nm) Size(s) and location(s) of lift well(s):__________________________________\nn) Available Over Head Height: ________________________________________\no) Pit Depth :_ ____________________________________________\np) Location and size of machine room: ___________________________________\nq) Position of counter weight: _________________________________________\nr) Size of car platform: ______________________________________________\ns) Construction, design and finish of car bodywork: ________________________\nt) Construction, design and finish of car platform: _________________________\nu) Particulars of ventilation of the car: __________________________________\nv) Particulars of control buttons in car: __________________________________\nw) Particulars of position indicators in car: _______________________________\nx) Particulars of call buttons in landing: _________________________________\nBNBC 2020 Part VIII Appendix",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p08",
+  "source_pdf": "Sources/BNBC_2020_Part-VIII.pdf",
+  "source_pdf_sha256": "d17414da3d890eb71dcc9a3456626e89d4b79a20abc860d242838cf04d654a13",
+  "width": 612.0
+}

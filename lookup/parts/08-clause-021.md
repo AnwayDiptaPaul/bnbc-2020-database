@@ -1,0 +1,36 @@
+- [3.11.1 · Sources of Disturbing Noise](../records/95/959b3ae79742852a97d8dff2298ccc52e01956564f0b81528c2a0dc9c9fde79e.json) · PDF 228
+- [3.11.1.1 · Outdoor Noise: Sources of outdoor noise specified in Sec 3.4 shall be taken into](../records/60/600b1620bd4145b9132833b3f68393a55aa8535f3256b2b8760883e8b6876873.json) · PDF 228
+- [3.11.1.2 · Indoor Noise: Indoor noise sources include mechanical and mobile equipment](../records/38/3881062490bfdf63cf20deddeb368c1f7cb56248b1583a5909b1090bfe46cf5b.json) · PDF 228
+- [3.11.2 · Planning and Design Requirements](../records/2a/2accc8b918f03ea0c1ddfebe38a8ab5cc25facce575d26c26328088ce1e29d82.json) · PDF 228
+- [3.11.2.1 · Site Planning: Site shall be selected to keep adequate distance from traffic noi](../records/3f/3ffbd4dd6391378972b01ff82cef5163958dd3272732b98eaa426b98a151f3d8.json) · PDF 228
+- [3.11.2.2 · Activities and Space Layout: The following points might be given due](../records/6f/6ff4e181b532bdee08e054074f1f358afc2a40992db4cae1956316ef5081a997.json) · PDF 229
+- [3.11.2.3 · Noise Reduction in the Sensitive Area: In health care buildings, many](../records/c2/c26d5563ac600abb59bd3ce1b4a5668e704d6e8e3f0119a49203da62c4e210cd.json) · PDF 229
+- [3.11.2.4 · Sound Insulation Factors: The rooms and indoor spaces of a health care](../records/31/3187f6d6942cb57d15b44ad3e1e4ce3561ad3c7417f8abbccd508b83f6c611db.json) · PDF 230
+- [3.12 · Occupancy I: Assembly](../records/2a/2a8685db1d02aedfca792439fc8b008f09b2c220cdcc59c49bfe43adb63d35f8.json) · PDF 231
+- [3.12.1 · General](../records/e8/e8e2f93313a4dc802e78752ffcb91d83daaa6975be1b22c6c1845a1f54db0a38.json) · PDF 231
+- [3.12.2 · Sources of Noise](../records/8e/8e90f8ffd51a7c1b0bbb8b954bb6a2926b59f07275ec26c71141eac03d6d5f76.json) · PDF 231
+- [3.12.2.1 · Outdoor Noise: The following sources of noise shall be taken into account in](../records/09/098672f9be1658209544188bcb4352d8ef743c5f905b98755f321ef5f0efd427.json) · PDF 231
+- [3.12.2.2 · Indoor Noise: The following indoor noise sources shall be taken into account in](../records/c6/c6491eeca7ca4067a93986a327d5f024e54f8da4efe456ceee950b7dc5e8458b.json) · PDF 231
+- [3.12.3 · Planning and Design Requirements](../records/c1/c184edba0c7a43ed7ffc7d5a7eb3757864ce2c5cee2f18bcb7d3edbab91a88e4.json) · PDF 231
+- [3.12.3.1 · Site Planning and Acoustical Requirements: The noise control of auditoria or](../records/0b/0b5e693409eed72037d9682f4db12b7e922ca99bede2cce43488dd139d363819.json) · PDF 231
+- [3.12.3.2 · Activities and Space Layout in Divisible and Multi-purpose Auditoria](../records/c7/c7aaa1e1fe8d792429aff0e3327b458accb8996b008d1a6d481768e32ee1b5b7.json) · PDF 232
+- [3.12.3.3 · Noise Reduction within Rooms](../records/92/9218f945e5cf0704ea0e8a90e24476d41e59adcb09a581d5d9d414978dbb0d48.json) · PDF 232
+- [3.12.3.4 · Sound Insulation Factors](../records/19/1990551bf9a3e590e1372ea90a82aaa59ebed7cb4e78478186b93a9c1a6df243.json) · PDF 232
+- [3.12.3.5 · Masking Noise: The artificial noise produced by electronically created](../records/4c/4ce670ea20fa16da79a2816c95e6263772492ef9c8cfebff76df8b1245b89a68.json) · PDF 233
+- [3.12.3.6 · The maximum permissible background noise levels in various occupancies are](../records/c7/c75546f30025ba9833defc2a88eb352f58edb3f2d99ef8a878812f1636edf9b7.json) · PDF 234
+- [3.13 · Occupancy E: Business and Occupancy F: Mercantile Buildings](../records/12/12d7c35ae7f5fd999037df39ba755c6027348074ddbaa848af3093cc86d5bba6.json) · PDF 234
+- [3.13.1 · General](../records/ca/ca2bbaf86aa5f62ac79867163ec0c62cabf09bdf9977be806055ae021c723382.json) · PDF 234
+- [3.13.2 · Sources of Disturbing Noise](../records/43/43e265a1dc26324b1f2521b33ba8a80019397f2e3f121524696b197948cd73cb.json) · PDF 234
+- [3.13.2.1 · Outdoor Noise: The following sources of outdoor noise and those specified in](../records/bd/bda6e995871edaa4cd85b9f6afdcead66698a37ed198cb11dd0a627536a3633b.json) · PDF 234
+- [3.13.2.2 · Indoor Noise: The following sources of indoor noise shall be identified for](../records/99/9953f60553c40d1c4874fe2c066debf50f8be533e4f7e9a729c64050d1698e4e.json) · PDF 234
+- [3.13.3 · Planning and Design Requirements](../records/70/706b13ca3506e614633430ee585e73dc195666ed6313cdccbd65b0dec15ef8ce.json) · PDF 235
+- [3.13.3.1 · Site Planning: Rooms susceptible to noise shall be located away from the](../records/47/47161f8456276154080a3ec518eb4b384e1294da7034c192023b3b30ae327f25.json) · PDF 235
+- [3.13.3.2 · Activities and Space Layout: Spaces producing noise and those susceptible to](../records/70/709ca23444ec9549fb6db1ea7f73861f3fdaaff3b7b7f62cf9b155814ff1bab4.json) · PDF 235
+- [3.13.3.3 · Noise Reduction in the Sensitive Areas](../records/7d/7d523749491fefe9a16d23c5c720bcc7017142622fd75eeb76106993ef60244e.json) · PDF 235
+- [3.13.3.4 · Reduction of Noise at Source: The following measures shall be undertaken to](../records/98/98445e47891cb82b1e150ef91e50fc5d5c237f15b46b6737d9d51f10603b3732.json) · PDF 235
+- [3.13.3.5 · Sound Insulation Factors: The acoustical performance of the partitions dividing](../records/0a/0abf8b01233aa03923c663c010451ccc9d41feafbd79f3c8b4419e33538e1ff1.json) · PDF 236
+- [3.14 · Occupancy G: Industrial Buildings](../records/95/954f9e513383aefc1032485c34b55d664bd785e09ecbf19109d68de8359f3750.json) · PDF 237
+- [3.14.1 · General Noise Levels](../records/99/99919655e8dc8fd08c3d1b7875b90c2787bab7d3270314f483b88d7bd6673fb9.json) · PDF 237
+- [3.14.1.1 · Intermittent Noises : Intermittent noise in the form of isolated explosions, and](../records/32/328355ab5f559517ff451cdd05357845fd53be588588ee3d5fd33753ea1850a8.json) · PDF 237
+- [3.14.1.2 · Sources of Noise: The following sources of noise in industrial buildings and](../records/df/df14270416a6718133be11d527dec78cdb05cd91a389e8a5eb71c016ae9db4ab.json) · PDF 237
+- [3.14.2 · Hearing Damage Risk Criteria](../records/c8/c8c23d7b8d2b04c266a0e5b844887afd4ceea736bcba73345afd6ef3f6944cb9.json) · PDF 238

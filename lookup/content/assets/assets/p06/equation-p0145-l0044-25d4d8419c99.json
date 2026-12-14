@@ -1,0 +1,463 @@
+{
+  "bbox": [
+    423.00139,
+    473.93722,
+    461.92371,
+    483.89722
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 44,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.35c:at:pdf-0145-line-0044",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.35c",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.35c",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 145,
+  "raw_line_sha256": "1427c0a84fc389d3e578ee6cd691df79ba25e18ad58154cf04387a805d112eeb",
+  "raw_page": "raw/part-06/page-0145.json",
+  "raw_page_sha256": "2d552ef87d54249cd9f3b2219a37a748a858c95dae1fbd680400b559483532b6",
+  "raw_text": "(6.2.35c)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        189.35986,
+        375.76052,
+        486.09492,
+        386.32052
+      ],
+      "line": 22,
+      "text": "of structure (building) period and soil type (site class) as defined"
+    },
+    {
+      "bbox": [
+        189.36005,
+        386.80052,
+        332.16344,
+        397.36052
+      ],
+      "line": 23,
+      "text": "by Equations 6.2.35a to 6.2.35d."
+    },
+    {
+      "bbox": [
+        243.12002,
+        398.4074,
+        325.22344,
+        408.4874
+      ],
+      "line": 24,
+      "text": " "
+    },
+    {
+      "bbox": [
+        228.35959,
+        404.18032,
+        382.84264,
+        417.14832
+      ],
+      "line": 25,
+      "text": "       "
+    },
+    {
+      "bbox": [
+        243.12002,
+        411.4874,
+        325.22344,
+        422.55884
+      ],
+      "line": 26,
+      "text": " T η "
+    },
+    {
+      "bbox": [
+        206.45166,
+        417.9674,
+        388.29127,
+        430.08539
+      ],
+      "line": 27,
+      "text": "Cs S 1 2.5 1  for 0 T T"
+    },
+    {
+      "bbox": [
+        386.45156,
+        422.76504,
+        394.44219,
+        431.16529
+      ],
+      "line": 28,
+      "text": "B"
+    },
+    {
+      "bbox": [
+        422.52076,
+        417.29732,
+        461.92309,
+        427.25732
+      ],
+      "line": 29,
+      "text": "(6.2.35a)"
+    },
+    {
+      "bbox": [
+        258.53166,
+        427.08504,
+        266.37137,
+        435.48529
+      ],
+      "line": 30,
+      "text": "T"
+    },
+    {
+      "bbox": [
+        264.53166,
+        430.80504,
+        272.52229,
+        439.20529
+      ],
+      "line": 31,
+      "text": "B"
+    },
+    {
+      "bbox": [
+        228.12155,
+        435.20261,
+        337.88439,
+        444.11661
+      ],
+      "line": 32,
+      "text": "  "
+    },
+    {
+      "bbox": [
+        250.47058,
+        441.98616,
+        258.34409,
+        450.9003
+      ],
+      "line": 33,
+      "text": "η"
+    },
+    {
+      "bbox": [
+        206.05735,
+        447.29891,
+        301.25571,
+        458.85313
+      ],
+      "line": 34,
+      "text": "Cs 2.5S for T"
+    },
+    {
+      "bbox": [
+        298.81735,
+        453.41899,
+        307.29586,
+        462.33313
+      ],
+      "line": 35,
+      "text": "B"
+    },
+    {
+      "bbox": [
+        317.29734,
+        447.29899,
+        343.37571,
+        456.21313
+      ],
+      "line": 36,
+      "text": "T T"
+    },
+    {
+      "bbox": [
+        340.21734,
+        451.37899,
+        348.2688,
+        460.29313
+      ],
+      "line": 37,
+      "text": "C"
+    },
+    {
+      "bbox": [
+        421.92189,
+        446.93722,
+        461.92421,
+        456.89722
+      ],
+      "line": 38,
+      "text": "(6.2.35b)"
+    },
+    {
+      "bbox": [
+        259.56045,
+        456.75498,
+        284.77223,
+        466.49398
+      ],
+      "line": 39,
+      "text": " "
+    },
+    {
+      "bbox": [
+        206.48454,
+        462.99498,
+        322.41839,
+        486.39748
+      ],
+      "line": 40,
+      "text": "Cs  2.5S η    T C    for T"
+    },
+    {
+      "bbox": [
+        320.00454,
+        479.4821,
+        327.33539,
+        487.59748
+      ],
+      "line": 41,
+      "text": "C"
+    },
+    {
+      "bbox": [
+        336.12085,
+        464.86982,
+        363.93839,
+        483.99748
+      ],
+      "line": 42,
+      "text": " T  T"
+    },
+    {
+      "bbox": [
+        362.36454,
+        479.3621,
+        370.49729,
+        487.47748
+      ],
+      "line": 43,
+      "text": "D"
+    },
+    {
+      "bbox": [
+        423.00139,
+        473.93722,
+        461.92371,
+        483.89722
+      ],
+      "line": 44,
+      "text": "(6.2.35c)"
+    },
+    {
+      "bbox": [
+        263.48454,
+        483.5621,
+        271.05839,
+        491.67748
+      ],
+      "line": 45,
+      "text": "T"
+    },
+    {
+      "bbox": [
+        259.31938,
+        490.19951,
+        297.03851,
+        499.06651
+      ],
+      "line": 46,
+      "text": " "
+    },
+    {
+      "bbox": [
+        206.87411,
+        495.83951,
+        279.53051,
+        517.17638
+      ],
+      "line": 47,
+      "text": "Cs  2.5S η    T C T"
+    },
+    {
+      "bbox": [
+        274.31411,
+        511.70689,
+        280.92287,
+        519.09638
+      ],
+      "line": 48,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        278.63411,
+        495.83951,
+        332.57051,
+        515.01638
+      ],
+      "line": 49,
+      "text": "D    for T"
+    },
+    {
+      "bbox": [
+        331.67411,
+        510.74689,
+        339.07942,
+        518.13638
+      ],
+      "line": 50,
+      "text": "D"
+    },
+    {
+      "bbox": [
+        347.40069,
+        497.59974,
+        461.91966,
+        515.01638
+      ],
+      "line": 51,
+      "text": " T  4sec (6.2.35d)"
+    },
+    {
+      "bbox": [
+        265.91411,
+        515.66689,
+        272.81051,
+        523.05638
+      ],
+      "line": 52,
+      "text": "T"
+    },
+    {
+      "bbox": [
+        125.99119,
+        532.82112,
+        486.0967,
+        544.48042
+      ],
+      "line": 53,
+      "text": "(cid:30)(cid:26) depends onS and values ofT B,T C andT D, (Figure 6.2.25) which are all"
+    },
+    {
+      "bbox": [
+        125.99831,
+        544.82112,
+        484.71162,
+        556.48042
+      ],
+      "line": 54,
+      "text": "functions of the site class. Constant Cs value between periods TB and TC"
+    },
+    {
+      "bbox": [
+        125.99611,
+        557.92042,
+        313.07975,
+        568.48042
+      ],
+      "line": 55,
+      "text": "represents constant spectral acceleration."
+    },
+    {
+      "bbox": [
+        156.33436,
+        573.88038,
+        484.76583,
+        584.44042
+      ],
+      "line": 56,
+      "text": "S 5 Soil factor which depends on site class and is given in Table 6.2.16"
+    },
+    {
+      "bbox": [
+        156.33436,
+        589.84038,
+        420.32427,
+        600.40042
+      ],
+      "line": 57,
+      "text": "T 5 Structure (building) period as defined in Sec 2.5.7.2"
+    },
+    {
+      "bbox": [
+        156.33436,
+        604.70112,
+        486.12455,
+        616.36042
+      ],
+      "line": 58,
+      "text": "TB 5 Lower limit of the period of the constant spectral acceleration"
+    },
+    {
+      "bbox": [
+        189.36069,
+        617.92042,
+        430.69044,
+        628.48042
+      ],
+      "line": 59,
+      "text": "branch given in Table 6.2.16 as a function of site class."
+    },
+    {
+      "bbox": [
+        189.36023,
+        627.58666,
+        196.19011,
+        638.14666
+      ],
+      "line": 60,
+      "text": "U"
+    },
+    {
+      "bbox": [
+        156.33436,
+        632.78112,
+        486.12506,
+        644.44042
+      ],
+      "line": 61,
+      "text": "TC 5 pper limit of the period of the constant spectral acceleration"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0145-l0044-25d4d8419c99.png",
+    "pdf_page": 145,
+    "pixel_bbox": [
+      367,
+      1349,
+      1506,
+      1500
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "4c2771d925b304fcf321d7ca1642797174e08a2804e45f66bdbc56313884655c",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    449.93722,
+    501.84,
+    499.89722
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.4.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

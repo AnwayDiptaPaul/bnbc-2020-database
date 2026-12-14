@@ -1,0 +1,36 @@
+{
+  "label": "Table 6.6.2",
+  "pdf_page": 435,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/09/p0435.webp",
+  "rows": [
+    [
+      "flat roof without deflection-sensitive attachment",
+      "immediate live load",
+      180
+    ],
+    [
+      "floor without deflection-sensitive attachment",
+      "immediate live load",
+      360
+    ],
+    [
+      "roof or floor with deflection-sensitive attachment",
+      "post-attachment sustained and immediate additional live-load deflection",
+      480
+    ],
+    [
+      "roof or floor with attachment tolerant of deflection",
+      "post-attachment sustained and immediate additional live-load deflection",
+      240
+    ]
+  ],
+  "denominator_basis": "span divided by the stated denominator",
+  "notes": [
+    "The flat-roof entry requires a separate ponding check including relevant long-term effects, camber, tolerances and drainage.",
+    "Long-term deflection can deduct the justified portion occurring before attachment. See §6.2.5.2.5.",
+    "The sensitive-attachment limit can be exceeded when adequate measures prevent damage.",
+    "The tolerant-attachment limit cannot exceed the attachment tolerance. With camber, total deflection less camber must stay within the limit."
+  ],
+  "verification": "Read all four member rows, the merged load-response cells, all span divisors and notes marked *, dagger, double dagger and section mark."
+}

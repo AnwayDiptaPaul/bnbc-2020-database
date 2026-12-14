@@ -1,0 +1,10 @@
+%% Derived from BNBC 2020 Part VI Chapter 2, Table 6.2.3, PDF 68 and 70, and §§2.3.3 and 2.3.5, PDF 66.
+flowchart TD
+    A["Identify library room use · PDF 68"] --> B{"Stack room?"}
+    B -->|No| C["Use the applicable library row · PDF 68"]
+    B -->|Yes| D{"Non-mobile double-faced stacks, nominal stack-unit height ≤ 2290 mm, nominal shelf depth ≤ 300 mm per face, aisles ≥ 900 mm? · note d, PDF 70"}
+    D -->|No or unknown| E["Note d does not establish applicability. Obtain project-specific evidence. · PDF 70"]
+    D -->|Yes| F["Table row lists 7.20 kN/m² uniform and 4.50 kN concentrated · PDF 68"]
+    F --> G["Use the actual maximum probable weight and loading pattern if the average weight exceeds the table load · note a, PDF 70"]
+    G --> H["Evaluate uniform and concentrated loads separately. Unless specified otherwise, place the concentrated load over 300 × 300 mm where it produces maximum stress · §2.3.5, PDF 66"]
+    H --> I["Apply §2.3.3 to use the greatest actual imposed loads and the most critical effect from the separate prescribed cases · PDF 66"]

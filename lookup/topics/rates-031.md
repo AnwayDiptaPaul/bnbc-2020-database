@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 1428 · 38 mm x 38 mm x 6 mm Angle (grade A304 )](../records/d0/d06a1ca8eaf8b4b6c5d65d5e1b1b07bbc92745272bace791d82542a6d01b2413.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:5`
+- [PWD item 1429 · 38 mm x 38 mm x 6 mm SS angle (grade A201 )](../records/44/44616393c5db09eaadaee51b5e573885db4353662f19c5021b5901492245d7fb.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:6`
+- [PWD item 143 · Breaking of 20 mm down stone chips](../records/69/69b3c78212f88118ab0ef5177bf44ea6e6d4c2b74cdf0b24d065c22a5072207f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:18`
+- [PWD item 1430 · 50 mm x 50 mm x 3 mm SS angle](../records/e5/e59fdfab6684d30c204febc46eb5a2ca8e10fbf4f0a43e3421ee8dfd412bce79.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:7`
+- [PWD item 1431 · 50 mm x 50 mm x 5 mm SS angle](../records/82/8203fa9a2a533c59c0f2ff319f407144d29bcb84cb6c37e8eade0194af307ef1.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:8`
+- [PWD item 1432 · 50 mm x 50 mm x 6 mm SS angle](../records/1c/1c908b7d3faed2b8258dd8d24efedf9576231ad97c4cda205947b966c2076ff4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:9`
+- [PWD item 1433 · SS galvanized barbed wire (dia 2.5 mm)](../records/f2/f2b5fc1364ebab2c29554a8a7042726a143104f38d4625469ccaffd3174cb861.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:10`
+- [PWD item 1434 · SS rod (grade A304 )](../records/a9/a913c25ccc4a984f54eceb49d943824de5c69f67a05b517b5c13672b0c68b8b7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:11`
+- [PWD item 1435 · SS rod (grade A201 )](../records/8f/8fe29919544f8d32054de5f6ca3a57e7a38cffbebf5821d50663d97c53c38dbe.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:12`
+- [PWD item 1436 · 4mm thick SS base plate](../records/58/58c304ebbc490e834963214dd8e8f4c16c4d0579b9af47e94d412df13fb5e086.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:13`
+- [PWD item 1437 · 100 mm x 100 mm x 6 mm SS base plate](../records/79/79f9d12ea86b30ba40617b69164c86efd5f007e4e53f6c09693a517521b3f978.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:14`
+- [PWD item 1438 · 65mm x 55mm, 6 mm thick SS Plate](../records/06/06936a62f84410b3205ff2e7e6e889ab359f0d7d081957adc434134d019ea95f.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:15`
+- [PWD item 1439 · Solid SS royal bolt with cap](../records/04/04978a8aa67124704f22ebbcd15ecdc0116f470d16250795c26889eff913fdc4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:16`
+- [PWD item 144 · Breaking of 12 mm down stone chips](../records/d9/d9750203106194a1c4348355b39ddc0b56fc0280f9f05ea55034372e13dde87c.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:19`
+- [PWD item 1440 · 75mm dia SS Wheel](../records/3c/3c062b3e322ccdf33b7af7d7f86ea50c6d7a4fe25ef1b2f1f4d0cb16d8c31228.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:17`
+- [PWD item 1441 · 19 mm x 3 mm SS flat bar (grade A304)](../records/3d/3d4066047fde82cb08d2d81d215dceba7e1bb9414a4166717af8f307d160ab23.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:18`
+- [PWD item 1442 · 19 mm x 3 mm SS flat bar (grade A201)](../records/0e/0e4fc92b62e4702dce016329035306a3cf0893f7432682f4623c96051fa0e2f7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:19`
+- [PWD item 1443 · 25 mm x 3 mm SS flat bar (grade A304)](../records/6a/6aa4fbb2c6e9e644e589d0441c6777e0690f4ffb2be477912f9dd3d46492ff77.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:20`
+- [PWD item 1444 · 25 mm x 3 mm SS flat bar (grade A201)](../records/53/53dc40a55b07cc66d9172c36afe17a10ee26ec0a3fc90f772f13767bf3b8de95.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:21`
+- [PWD item 1445 · 38 mm x 3 mm SS flat bar](../records/8e/8e3e9dcdf51d3adc848437905f7985d8fb9d7790828d2551e6056ce806a66c94.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:22`
+- [PWD item 1446 · 50 mm x 3 mm SS flat bar](../records/bb/bb4f89a637cf393f9f2a05c8056023c625f6138770f8bc01c34321d6392f25f1.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:23`
+- [PWD item 1447 · 50 mm x 5 mm SS flat bar](../records/a6/a634d46019aa334ce930b2e3e8efbd074a52dac51a9b958b3567b29e5dd0a0e7.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:24`
+- [PWD item 1448 · 50 mm x 6 mm SS flat bar (grade A304)](../records/b0/b0d4ff48ad936bf2aa5b6ed30236c06e52e26b0860791667e3819d0a3e6b59af.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:25`
+- [PWD item 1449 · 50 mm x 6 mm SS flat bar (grade A201)](../records/6c/6c82a5a65158f1991d47b639f1b61c985f63ebf1a3ee13f0bf29b47b648cc9aa.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:26`
+- [PWD item 145 · Placing and removing of shutter for formwork](../records/f1/f1be8c33d86c11321d9ed4c796c4114ff584421f2c4ebba891e68ce29aeac21d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:20`
+- [PWD item 1450 · SS 12mm dia Royal Bolt cap](../records/b5/b58f453259eb02087cbd70ef9f80640b562d755caabca9b8ac4a5d6cf6c6101d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:27`
+- [PWD item 1451 · SS 62mm dia end cap](../records/db/db723c2b3b9b4bc0acd0e198e8015a05d97a52cbfeb8e137856a1fbae5e10ec8.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:28`
+- [PWD item 1452 · SS 20mm dia end cap](../records/f1/f180ad75ea6fb8bc2f9e509af8ba1bed11c5f7c2e0b119698edfa8644ea14385.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:29`
+- [PWD item 1453 · 25 mm dia SS knob](../records/0f/0fd2cceca8c5b2f28b89bde4fc4ca99bbf2b50fc08c821063711fc3144965086.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:30`
+- [PWD item 1454 · 75mm x 75 mm, 3mm thick SS vertical Post](../records/7c/7ca92a13f3e619dfb691d4ccea92ad39f0daff1500c5346aa0b6d55cc6ad9c5d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:31`
+- [PWD item 1455 · 75mm x 75 mm, 2mm thick SS vertical Post](../records/39/39f42c9d8297a5752c830b194d1e6091e3dcd5f35d2d764e470d8eed8d09e1d9.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:32`
+- [PWD item 1456 · 50mm dia 2mm thick SS vertical Post](../records/99/99a9a0d4fce834ae25d09858968e12a923e2c3693b1643ad7694d5adf3454611.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:33`
+- [PWD item 1457 · 50mm dia 3mm thick SS vertical Post](../records/0b/0b717ec4ca9c3119e96371c5b848ce9987254f0b300afdcd24e774d602c6f8c4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:34`
+- [PWD item 1458 · 50mm dia x 25mm dia, 2mm thick SS post](../records/ff/ff58158b9242feaf1873d31e7a8bfb9292bb432e0d55a2a9ff984f0064fe4f8b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:35`
+- [PWD item 1459 · MS Glass Holder](../records/03/03d890a3354ae93397908e175ba4004c0d76522c2763cba439266e5b60278fab.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:36`
+- [PWD item 146 · Making steel shutter for formwork](../records/7b/7be33dc1707b1f1473df53703a335f5cc826e28345c54c07b7b8fa6e370321f6.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0018:table:1:row:21`
+- [PWD item 1460 · SS Glass Holder](../records/72/72153c177ddd4388ff0fac4a272d056f2f6db27223af83adebff86f0e8a13567.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:37`
+- [PWD item 1461 · 6" x 6" x 1/4" thick S.S. plate](../records/f8/f836c65888326084387b8fa4306fd1c3970eaabb3e3acb3a24d879d7a53a96f5.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:38`
+- [PWD item 1462 · 6" x 4" x 1/4" thick S.S. plate](../records/35/359e49b6c9ee982edb3955bb80b7bcf98cc974e6a96206a5833d4d2e61ba3798.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:39`
+- [PWD item 1463 · 4" x 4" x 1/4" thick S.S. plate](../records/a8/a86f76e936602fa801ede24e342210181dcea11c8d04954d1bb5a45702c1fd4b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0057:table:1:row:40`

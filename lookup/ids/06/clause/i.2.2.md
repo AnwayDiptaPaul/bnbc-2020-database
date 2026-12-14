@@ -1,0 +1,1 @@
+- [Under the applied loads and the reactions, the strut-and-tie model shall be in](../../../records/f8/f8ef32f019844ef48631c0ad458281a211b7fd028b974f3d0ccbf3f1b45ead4f.json) · PDF 1220

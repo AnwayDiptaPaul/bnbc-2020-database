@@ -1,0 +1,42 @@
+# steel-notation
+
+- [Notation for Nominal axial strength](../records/a5/a5cc665f83ff2940b6e75f9df6cd30fcf47069746db2fcfb2ea5239f37abc0ab.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0728-line-0009`
+- [Notation for Nominal axial strength of a column](../records/af/afcf169c63f637a9f09b129bd8109f38cb1dbc7e3eb2f3fefc6b6f575c5db054.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0728-line-0011`
+- [Notation for Nominal axial tensile strength of diagonal members of special](../records/90/90b1abc5c07c57da3e20269b08896e6d99a1c7aa691a2ae508b7a8de5227a557.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0728-line-0016`
+- [Notation for Nominal axial yield strength of a member](../records/79/79cff73b7fa097e884580bae738f3fc6dcbe02b90045f6d07d1698dea73545e7.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0728-line-0049`
+- [Notation for Nominal dead load](../records/22/22b42fb0b9b3b876c17ddcf5e563b42f17f8c90e47bc47d448569f982dbb8c2c.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0718-line-0037`
+- [Notation for Nominal diameter (body or shank diameter)](../records/d5/d578059d9a9b7d26bcf22fbf6834c2a19b949d502d9b9791bdb6659c9f6d1bab.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0734-line-0013`
+- [Notation for Nominal fastener diameter](../records/f6/f68ac2c059da97ebd8ee0b3117d51017ddf0dfa315a6a2fa362899a027928990.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0734-line-0003`
+- [Notation for Nominal fastener diameter](../records/54/54ea93974b2c399f38507a7f7719568a10779106f188c8b725bdd2dff3d95b95.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0734-line-0009`
+- [Notation for Nominal flexural strength](../records/44/44f3c1fc381e0366ce993a7faabea9c694af521f03bf0b3e4612000bb5ae4b90.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0725-line-0043`
+- [Notation for Nominal flexural strength](../records/1e/1e77b3bce0f608f9f4d08a708acebf816a3767c2bf50566e799673f81d6cad71.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0725-line-0045`
+- [Notation for Nominal flexural strength of the chord member of special](../records/5c/5c9d60de9672b0636a12a9f0ff0f6e654157188bc5d2797437bde5a573cf1811.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0725-line-0047`
+- [Notation for Nominal forces and deformations due to design-basis fire](../records/7b/7bfe5f8b212eeb800541e4301d4ad968f8b8f768107232ae2204f3b75486b3e4.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0730-line-0045`
+- [Notation for Nominal load due to rainwater or snow](../records/42/42f73fe408ffb48d273c8af8d86dd956bf14def31c5b74e6e6bae359983e03b6.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0729-line-0021`
+- [Notation for Nominal occupancy live load](../records/c4/c4f5d13e278b56477e108c59d455c896972d38e9c8cc02499882f9f62d4c516c.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0724-line-0007`
+- [Notation for Nominal plastic flexural strength](../records/6c/6c306530434f2e29c68c0d9af68b9c92a92ab32169edd7eec6065f3457ac7a87.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0726-line-0005`
+- [Notation for Nominal plastic flexural strength modified by axial load](../records/68/6838daa4362b67bb4fcd24961f74f913cf6e0b844d03b84fd8b2b09394d1f77a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0726-line-0007`
+- [Notation for Nominal plastic flexural strength of the beam](../records/b4/b4bc7329e8be8783f41e6220af7b735a35162aa0ddc0bcff68945e91a2e84073.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0726-line-0010`
+- [Notation for Nominal plastic flexural strength of the column](../records/17/17c6da209f23ed06d7becd38fa8f1f11e3aef029214677629541fef47464bc77.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0726-line-0012`
+- [Notation for Nominal shear strength](../records/14/14fe9150b37eecd2e8d2d22bc981ce68f6300a8eb275a2b1f8b5307e99bd32e7.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0731-line-0028`
+- [Notation for Nominal shear strength of a member](../records/2d/2dbe52a4dc7d33b82dabfcc17e07ed951e463abf9e4cd30e8d0fe08106af2caa.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0731-line-0030`
+- [Notation for Nominal shear strength of an active link](../records/a5/a5319b90fa06ab6dd1056f089063a27f0838d0a9cc94cefd3cd976d4b270c3db.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0731-line-0032`
+- [Notation for Nominal shear strength of an active link modified by axial load](../records/c3/c34e076b75b55eded94ef4ff3e3ca76a594579f4474b209bc56cd8799ee4a985.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0731-line-0034`
+- [Notation for Nominal shear stress from Table 6.10.10](../records/a9/a94698d9d65fd2bc0cbfdc05d6b04b841e07aeca10e7fc58571c4a15cb29eceb.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0720-line-0030`
+- [Notation for Nominal slip resistance](../records/94/94e77ae359a9609e3b47c61792c5b0871cc386fd03cbe05f35e736f3a8f8fc89.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0729-line-0037`
+- [Notation for Nominal strength](../records/f7/f7e6e03ad0709942649a3be46f2e875a2ba5528a887add315e6fa4e289940729.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0729-line-0033`
+- [Notation for Nominal strength](../records/07/07e2623fd7e37df5338b94ec21cc078a7b72892d24b5ea7e8c5e68724bdf0016.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0729-line-0035`
+- [Notation for Nominal strength of the base metal per unit area](../records/0a/0a27fddf607709a48745a971c99d0866e5641727e18d3c4cf971d51dec9983af.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0719-line-0034`
+- [Notation for Nominal strength of the weld metal per unit area](../records/44/44021226540720eb3503eef6c22a62fa29f78af1ab1dc0d5ce187597d5c67971.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0721-line-0008`
+- [Notation for Nominal stress in any weld element](../records/d9/d9c02bafba73eed03838977959ac511f0b586142eb023c88ee1364c56d05f939.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0721-line-0010`
+- [Notation for Nominal tensile stress](../records/1e/1e18dcb194f473e8223617f2d844f5e6ceab0ee0b1442ef0c815599a56152d76.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0720-line-0022`
+- [Notation for Nominal tensile stress from Table 6.10.10](../records/32/327c6a311e9123f35caf310257312ba5031acd0cabab94b06d66ee7a41d7d3e3.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0720-line-0025`
+- [Notation for Nominal tensile stress modified to include the effects of](../records/fe/febd9b25b4e1ea5d8cf6acb6521a84c5db17bbd8aaf9f469f71ce3e5a6cfb05d.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0720-line-0027`
+- [Notation for Nominal torsional strength](../records/cc/cc6db13b2d8dd4948ebd05aadb3c92f77a0e0450048abda91be75bc76dd80056.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0720-line-0020`
+- [Notation for Nominal torsional strength](../records/2c/2c5ca728c6bbf725c89e2e6b82e706768c092d1859cf6a160e39ef4b8c9db3c4.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0731-line-0007`
+- [Notation for Nominal unthreaded body area of bolt or threaded part](../records/34/342d3ed8c2aaece14e84ee9b422a9eede9c80b4ee0c40258138b8124225bce89.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0716-line-0006`
+- [Notation for Notional lateral load Applied at level](../records/54/54064d28c9599095a5b1a16ea2993a8f95d66371e73df3f1dffb045d27531b8c.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0727-line-0015`
+- [Notation for Number of bolts carrying the Applied tension](../records/e5/e54448282bc9bdd0f198d9f798aeac2d74e09416544078bdc6fc396d470fe724.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0727-line-0011`
+- [Notation for Number of nodal braced points within the span](../records/82/8216cc2a8eae35461b70982b7774ad282cacf8b398dfae6d50761bfb270a5ea7.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0736-line-0003`
+- [Notation for Number of slip planes](../records/07/07eba44d6c063513281a3735573ffd62eb331cce1486879a1b195cc7dd1f039d.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0727-line-0017`
+- [Notation for Number of stress range fluctuations in design life](../records/9a/9addb86c48c86c6e1979cdf683ec662c772f03ffb9e5f216aadfbf0d7d88bcc5.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.1:notation:pdf-0727-line-0009`

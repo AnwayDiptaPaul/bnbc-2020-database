@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    204.83982,
+    305.175,
+    407.12112,
+    314.175
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.6.3:at:pdf-0439-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.6.3",
+  "official_reference_id": "bnbc:2020:p06:figure:6.6.3",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 439,
+  "raw_line_sha256": "2c718eeeaec7f5a408d4ec52d7ac0256d517483c6a0e2c21cfbbc87dc663a90a",
+  "raw_page": "raw/part-06/page-0439.json",
+  "raw_page_sha256": "ca202acdb0c6bde2b44ad50fa19beca8be8cbf1e2f48048fda465fd7e24f8d3d",
+  "raw_text": "Figure 6.6.3 Strain distribution and net tensile strain",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0439-l0002-246e394030c1.png",
+    "pdf_page": 439,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "9a28515d76493d88b2500c637a9173e8951ce249c6b748181f4dec539abb797a",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.3.3.3"
+  ],
+  "text_offset": 0
+}

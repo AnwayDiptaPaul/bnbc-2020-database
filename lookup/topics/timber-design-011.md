@@ -1,0 +1,42 @@
+# timber-design
+
+- [Such structural members shall be investigated for the following:](../records/7d/7d9ffdf2e2e5e3f1b19c3d2f4d9ed5978130fbbbcdbcdd41b50a76f4cad33a4b.json) · `bnbc:2020:p06:chapter:11:clause:11.6.6.1`
+- [Suitability](../records/94/94fbcc550470d0290efab44b9d49941aa74d11b72c70a1752c5a782b1adc9c5f.json) · `bnbc:2020:p06:chapter:11:clause:11.4.7`
+- [Suitability in respect of durability and treatability for permanent structures](../records/b2/b2dbfb079a283466dfdc3d953148a1d38dca935a187c36c2d206fca5dd026133.json) · `bnbc:2020:p06:chapter:11:clause:11.4.7.1`
+- [Symbols](../records/47/4732e2da6664b767f3d4263057cdee2e96e988388e6c9e3f023f2ada5c3230c4.json) · `bnbc:2020:p06:chapter:11:clause:11.3`
+- [Terminology](../records/cd/cd9938d8af6c36fa170f968eb1b353fbc31df4d2ce19a11ccfb5e403b1f0eef1.json) · `bnbc:2020:p06:chapter:11:clause:11.2`
+- [Tests](../records/78/78ca13fff74684d2ffe0bf4a096cb9b4405f2804bd1cf41f7eae984314f92e99.json) · `bnbc:2020:p06:chapter:11:clause:11.16.5`
+- [The advantage in laminations lies in dimensional stability, dispersal of defects](../records/a9/a95af893c2a257b3f8f6fd915c2a06641e3a9969a6d57c8b8e5e3406eb66a802.json) · `bnbc:2020:p06:chapter:11:clause:11.8.1.2`
+- [The beam is made up of 20 mm to 30 mm thick planks placed vertically with](../records/b3/b304aa5b725f40078ceccf1a2a4fc527bc878284fd127b4d60df7c59610b1fe7.json) · `bnbc:2020:p06:chapter:11:clause:11.8.1.1`
+- [The bolts shall be arranged in such a manner so as to pass the centre of resistance](../records/cd/cdeafdcd569153082e1dfd422f8dd0954573c99b5074072b7121b17ef1d3604f.json) · `bnbc:2020:p06:chapter:11:clause:11.9.3.3`
+- [The deflection in the case of nailed laminated timber beams, joists, purlins,](../records/8e/8e420c95a82a45f0e8d6c2533ef52c2725a410304a61b5145fa264764b6db1be.json) · `bnbc:2020:p06:chapter:11:clause:11.8.3.1.1`
+- [The diameter of nail shall be within the limits of one-eleventh to one-sixth of](../records/8c/8c96c3fccc35168d6ef71b2d97edbd01469f2229bcb9f625f82be0f6d7d4fbb7.json) · `bnbc:2020:p06:chapter:11:clause:11.7.4.2`
+- [The dimension of art individual piece of timber (that is, any single member) shall](../records/5a/5a525f86f2538aa0099734f5536f8cf89351e422144bab091eab8f7c904b0799.json) · `bnbc:2020:p06:chapter:11:clause:11.7.2.1`
+- [The ends of flexural members shall be supported in recesses which provide](../records/f3/f3fbbfe4792af176430eb637e6e8fad619be59d8b04938869db4e6874f11444f.json) · `bnbc:2020:p06:chapter:11:clause:11.6.6.8.1`
+- [The factor K is applicable to modulus of elasticity when used to design timber](../records/41/414200b0ba4c110c52db8a105acaa07b3ba10c76485ba69ce8370cd8cc345955.json) · `bnbc:2020:p06:chapter:11:clause:11.5.3.2.1`
+- [The factors for different bolt diameter used in calculating safe bearing stress](../records/56/56258a9f49e9a3773286afd1bc2cb1001bed55387433248d5c4aeb30264bbb8f.json) · `bnbc:2020:p06:chapter:11:clause:11.9.2.2.2`
+- [The fingers can be cut from edge-to-edge or from face-to-face. The difference](../records/a3/a3415e5cc492582a034ed8895548960f4d67036c2ea227c686ac996e4a41c811.json) · `bnbc:2020:p06:chapter:11:clause:11.11.2.2`
+- [The following formulae shall apply:](../records/c9/c95d8fe2f507a86dbfab1677e0b6951876a049794940efa882e1d65d81f8dfae.json) · `bnbc:2020:p06:chapter:11:clause:11.6.6.7.1`
+- [The following spacing in bolted joints shall be followed (see Figure 6.11.8):](../records/65/65560dd2471ed5f197e0b6ea9227eca8bb6046b2ab3a0ed45275028021cb8113.json) · `bnbc:2020:p06:chapter:11:clause:11.9.3.1`
+- [The following values of U and q, depending upon plank thickness (t) in Sections](../records/a7/a7f4aab94351fe84fa2278bc6e0adc65002edb2a8ab8026e243c873f59914531.json) · `bnbc:2020:p06:chapter:11:clause:11.6.7.2.5`
+- [The formulae for solid columns as specified in Sec 11.6.6.1 are applicable to](../records/be/bef65be5353aa5020cbbd9aa76f7fe6fcb36e1bb0270007258e7a29f09d22ba6.json) · `bnbc:2020:p06:chapter:11:clause:11.6.7.3.1`
+- [The initial upward camber provided at the centre of the lower chord of nail-jointed](../records/f3/f3ff22994dfbaa7030bec1302f2b7c86ecb2a93cd87bcbc27488be864fda0754.json) · `bnbc:2020:p06:chapter:11:clause:11.7.8.1`
+- [The loads shall conform to those given in Chapter 2 Part 6 of this Code.](../records/be/be5d5953044f402bdb2e14fb8001b32b5c63ba08fa1701e7ef231b05a89b8bd2.json) · `bnbc:2020:p06:chapter:11:clause:11.6.5.1`
+- [The metallic connector shall be so placed that the loaded edge distance is not](../records/1a/1a8d011ce7c247f0701b0d6f740b921940ee465ff61dc9a249c86e3dd4f5a601.json) · `bnbc:2020:p06:chapter:11:clause:11.10.1.3`
+- [The nails used for timber joints shall conform to Part 5 ‘Building Materials’.](../records/17/17bf7db69cb833938af0bad916f9daac529fe77728cd2e537401061e0caddf68.json) · `bnbc:2020:p06:chapter:11:clause:11.7.4.1`
+- [The net section is obtained by deducting from the gross sectional area of timber](../records/21/21bcfd4348266bc62a2b044c74d14b16d73f4a1d2b62bf8c711a3c980901d28c.json) · `bnbc:2020:p06:chapter:11:clause:11.6.4.1`
+- [The net section used in calculating load carrying capacity of a member shall be](../records/71/714a5bee52c6c401f9932feb7b80b558dc8cfd744b58cea91f5be904ed6dcfa5.json) · `bnbc:2020:p06:chapter:11:clause:11.6.4.2`
+- [The permissible lateral strength (in double shear) of mild steel wire shall be as](../records/69/69a1a73c0d5dcb0cebd9e4f9297bc1b661df05d6b81717cfe326e09f885826ea.json) · `bnbc:2020:p06:chapter:11:clause:11.4.3`
+- [The permissible load on a column of circular cross-section shall not exceed that](../records/f8/f880c9fb344b8951ccaac4540ed6f7ce4dab929cec9de1c8d32f6add0d5971a8.json) · `bnbc:2020:p06:chapter:11:clause:11.6.7.1.5`
+- [The permissible stresses for Groups A, B and C for different locations applicable](../records/9e/9e27569949806697ee116d04b3557980ec047aed8f04c6d007e9794e9d9371c1.json) · `bnbc:2020:p06:chapter:11:clause:11.5.1`
+- [The plank thickness for fabrication of nailed laminated beams recommended are](../records/00/005a90d68dca6b8c34451a4b71d0cfe476ae30677d592e612078670a321eb5ef.json) · `bnbc:2020:p06:chapter:11:clause:11.8.2.1`
+- [The plywood has a high strength to weight ratio, and is dimensionally stable](../records/6a/6addf7a80451acee8e40d02f93e1388d1e7abc3196bbc82d4bb0d4ddc946fcca.json) · `bnbc:2020:p06:chapter:11:clause:11.14.1`
+- [The prohibited defects given in Sec 11.4.6.2.1 and permissible defects given in](../records/32/320596a27878c98130cae2a5348a6e10a84314be19f132c1588854537c03479c.json) · `bnbc:2020:p06:chapter:11:clause:11.4.6.2`
+- [The thickness of main member shall be at least 57 mm and that of side member](../records/02/02fb6e689939346ecfbb1b39cbad7b59381d81df3d1d004ec75e43f252d5cf0c.json) · `bnbc:2020:p06:chapter:11:clause:11.10.1.2`
+- [The total combined thickness of all spacer blocks or plates or both including outer](../records/ea/ea8b1010672ee0c1714e6f8cc96bb454c4b4c48585c8363dc15a39a60377c16f.json) · `bnbc:2020:p06:chapter:11:clause:11.7.8.3`
+- [The total combined thickness of the gusset or splice plates on either side of the](../records/11/115d233dc41633c92dc4709e7399bbeb3f7bfdc231c901a07eda4d8d6f0312fd.json) · `bnbc:2020:p06:chapter:11:clause:11.7.8.2`
+- [The worst combination and location of loads shall be considered for design. Wind](../records/52/52c6667951088783509609acf1ba841333e089ff9ac3d5cb7cf6845464326647.json) · `bnbc:2020:p06:chapter:11:clause:11.6.5.2`
+- [This Section provides an alphabetical list of the terms used in this Chapter of the](../records/c8/c8267d9648f8f68f45f3cfa6f33c24858765ea00572147082fc9e21341ccda8e.json) · `bnbc:2020:p06:chapter:11:clause:11.2.1`
+- [This Section relates to the use of structural timber in structures or elements of](../records/af/af9f0b6a5db12c2f31b3a56f14c36b7b52cbfb6b5983d69397aa6cec90858c28.json) · `bnbc:2020:p06:chapter:11:clause:11.1.1`
+- [This shall not be interpreted to prevent the use of material or methods of design](../records/33/334a4319673bb9e999ec2dd647ff793b1977e842112ad7235214c2e1c499b745.json) · `bnbc:2020:p06:chapter:11:clause:11.1.2`
+- [Timber](../records/93/936fc2cb1f1fb9f9805be76e05d6d7b03a50398d2284180b0d29540cda572025.json) · `bnbc:2020:p06:chapter:11:clause:11.15.3`

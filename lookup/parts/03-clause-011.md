@@ -1,0 +1,36 @@
+- [2.13.2 · Location on Property](../records/dd/dd228b2a08265434cc0a5cb89f8d582bd0d96cd7c83258ada16f2f144b5a55a9.json) · PDF 70
+- [2.13.3 · Access and Exit Facilities and Egress System](../records/4d/4dfc5113ed39bf78677a9ae0b2791c573b6887d83e04e8f6889960a56bf593e2.json) · PDF 70
+- [2.13.4 · Lighting, Ventilation and Sanitation](../records/44/4496f4b0717c9577529a012d6415347b0950f831bf1cd33b44380beea01e6d92.json) · PDF 70
+- [2.13.5 · Shaft and Enclosure](../records/9f/9ffb596095f00158a416cae04062fcc9075821140adc223baed43306722471f7.json) · PDF 70
+- [2.13.6 · Fire Detection, Alarm, Evacuation and Extinguishment System](../records/f5/f5c021984c298a6faf0ffce01bd788a3ca603c916308588157376baa6472fbfc.json) · PDF 70
+- [2.13.6.1 · Legitimate Stage](../records/ab/ab214d14f95ecc7141a81b016f7afb272429e24a2d4c73efd52d50f92bfbfd0d.json) · PDF 71
+- [2.13.6.2 · Regular and Thrust Stages](../records/30/3062c2ecec9f47b26aabc8346d6309aa7861d15ababa6da4181504be8d263e66.json) · PDF 71
+- [2.13.6.3 · Trap doors](../records/ea/ea5c29e2d26080dc5da87674fb40ca985f0f90b672b38534001843613326a534.json) · PDF 71
+- [2.13.6.4 · Stage rigging loft](../records/95/95b334fe63df2be008af95391bf65b8fde3ba40b0e884a68ddf61d6cca78f255.json) · PDF 71
+- [2.13.6.5 · Foot lights and stage electrical equipment](../records/ec/ec1f60ed6e09147f77267d18eee72d40164128c912251e4a32a1823c8b1021ef.json) · PDF 71
+- [2.13.6.6 · Trim, finish and decorative hangings](../records/6f/6f02200c00d55d4f0dcf17d9eddf64e2ac03fc49ae3a5c727fc1a31fd3d599bb.json) · PDF 71
+- [2.13.6.7 · Proscenium curtain](../records/05/05bc2f00c32d7793d9a5d182afbd70129b3a5f4bd69c22bfe5aefe52e98f250c.json) · PDF 71
+- [2.13.7 · Motion Picture Projection Rooms](../records/0c/0ccac4f6ce79a33ddb466dd3cda57960a5c7292cc7a15cc087c4cb26c630fe0c.json) · PDF 71
+- [2.13.7.1 · Every projection room shall be constructed in conformity with the construction](../records/db/db30ed20c34b685cbd8c982c3b7042bab7e8d0a1712d7239e778c9f0be4ed5d4.json) · PDF 71
+- [2.13.7.2 · The floor area of a projection room shall not be less than 8 m² for a single](../records/b5/b570b583cdf50d11975dd324d45b8e62bf8cbad5377227838a52deb6c438926e.json) · PDF 72
+- [2.13.7.3 · The height of the projection room shall have a minimum clear space of 2.5 m.](../records/fd/fd332830ecb88d844360cded3b666eb0bb95c544399175f69e303adb1cec18ef.json) · PDF 72
+- [2.13.8 · Sports Facilities](../records/a7/a70024ab5d13ee910c617ade6d09292537614f342eb751e23960bf5b0f5ba29d.json) · PDF 72
+- [2.13.8.1 · Vomiters, aisles and exits of seating galleries](../records/42/421fbd45b735ce0492fb3d31a1364c4a46beca1ca578a89d1be3bceae53952df.json) · PDF 72
+- [2.13.8.2 · Swimming pools](../records/d8/d8dd6bcb914c1d2d891e0886f5b49dbb10fa51cf5a88f8c4cbd079a675013731.json) · PDF 72
+- [2.13.9 · Amusement Building Fire Protection System](../records/d3/d30775f5e500d2653b682e97b636d5155bd8418fb679ffa3f38ac9c726de459f.json) · PDF 73
+- [2.14 · Requirements For Occupancy J–Hazardous Buildings](../records/ca/ca9bc533646baa0f2f147894813f6f23c210695715dc3708d4b86e5bafdf9458.json) · PDF 73
+- [2.14.1 · General](../records/3f/3fbe3c3dddfc65a8b92f57f1f8016c5b3eb0396e9c7c555a8d9538741aec8485.json) · PDF 73
+- [2.14.1.1 · Occupancy J1](../records/72/72dfbe5382c8d4cf90dec44a2d81d10575dc1ba214b0c40ee502b841767f359f.json) · PDF 74
+- [2.14.1.2 · Occupancy J2](../records/2c/2c23b6cd21aaef143fc6671299cad4ac319833076376b964ed4351e952eb555b.json) · PDF 75
+- [2.14.1.3 · Occupancy J3](../records/da/da9aa9ab1a057bc1b95f11c04f39cb3bfb8204b56d62593239236f7f82fb5de1.json) · PDF 76
+- [2.14.1.4 · Occupancy J4](../records/09/0993d9e4f9efd4da0a8a9f43cda804cc3e5dc33688a02939506f30f812673e13.json) · PDF 76
+- [2.14.2 · Special Provisions](../records/23/23f4d9d3a186c570d69b61f024cecf9946355f931d653c3557ca9009119ad875.json) · PDF 76
+- [2.14.2.1 · The following shall not be included in Occupancy J but shall be classified in](../records/b2/b2852a2e229430779d29fbbbd79a41af39d1476591e97632783647c649843b6c.json) · PDF 76
+- [2.14.3 · Construction, Height and Allowable Area](../records/1b/1b590fa90437f9360b4257949cefee755cc937273a7848467c78fe4db307cde6.json) · PDF 77
+- [2.14.3.1 · The buildings or parts thereof classified as Occupancy J shall be limited to the](../records/d6/d64fc1be88602048da1d6e01e4e49a77434ca4c7c098e7466e454c5dae2c41fd.json) · PDF 77
+- [2.14.3.2 · Floors: The floors and spaces containing hazardous materials and in areas](../records/c2/c2d7fe52bddeb21812adb1d2e66834bcd8eb8fe04f98c36900b463a4d4efc112.json) · PDF 77
+- [2.14.3.3 · Spill Control: The floors containing hazardous repair or other works shall be](../records/33/3313475da5286290853e54afd58575254744d41abd66a06af056a2d3bfff0840.json) · PDF 78
+- [2.14.3.4 · Drainage: The buildings and areas shall be provided with approved drainage](../records/a7/a73a02e836b505ea8dacb2e7ca8bcc64b6fe99e7db8b1bc493b521903ef11996.json) · PDF 78
+- [2.14.3.5 · The drains shall be designed with adequate slope and section to carry the](../records/09/0905464e0f4c605425739d8ae7f822e2d39772e463bd853c3c4005a9c8f458d5.json) · PDF 81
+- [2.14.3.6 · Separate drainage system shall be designed for materials which react with each](../records/56/562a062a154bad90416f0f17615e8baa8eff2c68388dd66254a271aedb4202e2.json) · PDF 81
+- [2.14.3.7 · Containment: The outflow from the drains shall be directed to a containment](../records/f1/f1b9cf240d99617bab81db7cc4f0b2d41911863ca45a4d807d856a8607485575.json) · PDF 81

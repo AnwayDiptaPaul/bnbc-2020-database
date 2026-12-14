@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    203.03971,
+    249.3414,
+    408.66657,
+    259.3014
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p03:figure:3.D.17:at:pdf-0204-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "3.D.17",
+  "official_reference_id": "bnbc:2020:p03:figure:3.D.17",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 3,
+  "pdf_page": 204,
+  "raw_line_sha256": "90b5b927079cd0561e22b5e234d36bbef541bf254ceb264b067863d666b4963d",
+  "raw_page": "raw/part-03/page-0204.json",
+  "raw_page_sha256": "32686b0e988755bc6a038b6b49620576e6d8dcb3cd930d3d68140bf2a42177d3",
+  "raw_text": "Figure 3.D.17 Plan of straight ramp and landing",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p03/figure-p0204-l0002-ae569ea72960.png",
+    "pdf_page": 204,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "4f36da33735a3886093eddfaeb2e10b5637d6385ccc9f63c6e206df03a8eedb8",
+    "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p03",
+  "source_pdf_sha256": "3d011334e5489770b953776e931afda5f6ec0b3bb681b8556b404faa4d690187",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p03:appendix:D:clause:D.12.1"
+  ],
+  "text_offset": 0
+}

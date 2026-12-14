@@ -1,0 +1,42 @@
+# bnbc-part-04
+
+- [Release mechanism of vent closure shall be simple in operation and shall not be](../records/04/04b0afdf68f2770f79c1a3f127cd122b79871d7c70d2806007037877b8ee7fe0.json) · `bnbc:2020:p04:appendix:B:clause:B.2.15`
+- [Revolving doors shall be positioned with a dispersal area at a distance of 3m or](../records/d9/d90b56138f8e3e36c8700c32da9b5d0743ea2addc76f763fc0b61ff84d66795e.json) · `bnbc:2020:p04:chapter:3:clause:3.9.7.1`
+- [Revolving doors shall stop rotating and stand still in a book-fold position at a](../records/70/708dfd04f3e6d51d9aac4d21c8f3bd0165ff11bce30a4e8d591ad97d19fb7326.json) · `bnbc:2020:p04:chapter:3:clause:3.9.7.2`
+- [Roof gravity tanks](../records/4e/4ec7e00f097539f595a7b69f302c52f8bdae1a57d0f1488b75a3a4b6beb73fc3.json) · `bnbc:2020:p04:chapter:4:clause:4.2.2.2`
+- [Roof vents covered with weather hoods shall be as light as possible and attached](../records/84/842b823d175c703eaa9c2ebb32b32113bfbec5e363e496760944870d85bf39f9.json) · `bnbc:2020:p04:appendix:B:clause:B.3.13`
+- [Roofs](../records/a0/a08f8fe757514c184ca11b6a7d518511e3308ccdab2e3ab21685a539dac3858e.json) · `bnbc:2020:p04:chapter:3:clause:3.5.5`
+- [Scope](../records/82/8221f04e50f19ee65bfeae64a4d51f1405ba84b60020d16e3658768a3e5fd0d2.json) · `bnbc:2020:p04:appendix:B:clause:B.1`
+- [Scope](../records/ba/ba5533a8fd3ecbebef09f76caafb366c918352308e52ea9f9366204af8df5864.json) · `bnbc:2020:p04:chapter:1:clause:1.1`
+- [scope](../records/33/33d44d1d5b042bed18b4dd8cfec472bee3dbc4f294b48979b00bc5fc24d17730.json) · `bnbc:2020:p04:chapter:3:clause:3.1`
+- [Scope](../records/ec/ece597f8474941bb24114f572d074bd997822fe8bceaf1292ddc2c3e08e00323.json) · `bnbc:2020:p04:chapter:4:clause:4.1`
+- [Scope](../records/88/884fdc7d4d12de40fb3a109b094bda10acab552ba86dbb8a090ede56b9b3ce95.json) · `bnbc:2020:p04:chapter:5:clause:5.1`
+- [Sign Depicting Floor Number](../records/e1/e1a3f783f94cf9d6fe19960b6a6a0c85623359b2a9a22450be5cb6172e9d0fe6.json) · `bnbc:2020:p04:appendix:A:clause:A.5.2`
+- [Signs And Floor Plans](../records/e9/e9a31136ee2892c8f474aff581c39d26a9ea89df46fb6d62cffdc7e26684c307.json) · `bnbc:2020:p04:appendix:A:clause:A.5`
+- [Siting Of Detectors](../records/4e/4e104ab28c149cb479a243c4e9bc5cc8f6919f1c6c43ce650e229cda0ee97550.json) · `bnbc:2020:p04:appendix:C:clause:C.3`
+- [Skylight with moveable sash that opens outward or fixed sash having panes of](../records/14/14b28d687a9de628ae6afb83027320c33d5bc5f9b14450b0ddcf6094a41d97b9.json) · `bnbc:2020:p04:appendix:B:clause:B.3.18`
+- [Skylights](../records/b9/b99866f7fb7872eb34117d56519aa60cc205bec8b07d1e1ba68242c5cac45659.json) · `bnbc:2020:p04:chapter:2:clause:2.10`
+- [Smoke and heat venting systems and mechanical exhaust systems shall be](../records/4d/4d1c5f211129d67583e459a79d0120ff0260d9cda951c708ca371280fed01396.json) · `bnbc:2020:p04:appendix:B:clause:B.2.11`
+- [Smoke and Heat Vents](../records/3a/3ab4968d52b38c53ba1307aba2053fdbe61450f2ace4e32d545f3244e8665561.json) · `bnbc:2020:p04:chapter:2:clause:2.6`
+- [Smoke and Heat Vents (a) · (a) Smoke and heat vents shall be installed in areas of restricted ventilation such](../records/21/215bc8ef76ea5ec598fabb8843011409c46693fb41a2db66c29a1adeb4e781a2.json) · `bnbc:2020:p04:chapter:2:clause:2.6:marker:a:pdf-0015-line-0009`
+- [Smoke and Heat Vents (c) · (c) The vent area and spacing of the vents shall comply with Table 4.2.1.](../records/af/affd93e9ee23128842f67655859e808a76da0f2bf32dd2b3ad7dd01836c579f8.json) · `bnbc:2020:p04:chapter:2:clause:2.6:marker:c:pdf-0015-line-0014`
+- [Smoke and Heat Vents (d) · (d) Closures of natural draft, smoke and heat vents shall be installed in such a](../records/c8/c84dbe1a6eead583a74b4243852fce5fe811fab7bd8b1f543a4dcdaa27bb5160.json) · `bnbc:2020:p04:chapter:2:clause:2.6:marker:d:pdf-0015-line-0015`
+- [Smoke and Heat Vents (e) · (e) Smoke and heat vents on roof or ceiling or wall shall normally be kept open.](../records/82/82afe3331bb2ce7074a674260a3cd0f3534306406a8c2cbc1dcc1eda1b64bf83.json) · `bnbc:2020:p04:chapter:2:clause:2.6:marker:e:pdf-0015-line-0017`
+- [Smoke Detectors](../records/2d/2df448f08f15ad2cca69cc32b159c8b439412100083f09ffb2ba8c32af508993.json) · `bnbc:2020:p04:appendix:C:clause:C.2.4`
+- [Smoke Proof Enclosure](../records/64/64ce6be9a8aa6f87d9fee3cb525e5cbe723fd6cee237ba7c0b83e52fb23c40eb.json) · `bnbc:2020:p04:chapter:3:clause:3.13`
+- [Sometimes it may not be possible to house hazardous operations and equipment](../records/94/9457f9d87ca9ed2358b51b62ffdc007622c67e863bc16cc476c30c6bca2f1529.json) · `bnbc:2020:p04:appendix:B:clause:B.3.10`
+- [Specific Recommendations](../records/1a/1a997c3ef98a4612ba777e84e75602cacc0c7b272ae579a81e7113d3a03cbfe7.json) · `bnbc:2020:p04:chapter:5:clause:5.2`
+- [Speed of revolving door shall not exceed the revolution per minute shown](../records/d3/d31d2b96500364ccfade775e70113db06c8c42911ab0135add8dd47fcacd00de.json) · `bnbc:2020:p04:chapter:3:clause:3.9.7.4`
+- [Stair re-entry Provision](../records/35/35e7552fb35e733518aad3c0787ed464e3856f1486ea0107c21ded86da7413b7.json) · `bnbc:2020:p04:appendix:A:clause:A.5.4`
+- [Stairways](../records/7f/7fa6084da7481c890ebbbd5c7e75958eef9ada59b27db6e939c451477a475dc2.json) · `bnbc:2020:p04:chapter:3:clause:3.10`
+- [Stairways shall have continuous guards on both side along the direction of travel](../records/2d/2d5096d070d3c937d7d501cfb17b99683b464e40324307563f7a192cb5a31716.json) · `bnbc:2020:p04:chapter:3:clause:3.10.8`
+- [Stepped ladders and Rung ladders shall be installed with pitch that exceeds 75](../records/2c/2c03c434111cfc91bc96e03fe2d561e4eedbf6e54e04cfb8a6e94b080138f649.json) · `bnbc:2020:p04:chapter:3:clause:3.10.7.5`
+- [Storage tank](../records/8f/8f142afa79f30b48e70075cde60c8b4ad4d8fb0c5dc255ac991b14d55eccafb6.json) · `bnbc:2020:p04:chapter:4:clause:4.2.2.3`
+- [Surface Finishes](../records/ff/ffa8a3417a9d99d15875611d29bfd0d2ea51f3494205c44b955c87f4d82e3c1f.json) · `bnbc:2020:p04:chapter:2:clause:2.8`
+- [Surface Finishes (b) · (b) Interior finish of walls and ceilings shall have a flame spread rating not](../records/6b/6bb6ef87d1f2ed5c7773b318eb8912a8e44131275d40ff15586a1e8997e26787.json) · `bnbc:2020:p04:chapter:2:clause:2.8:marker:b:pdf-0016-line-0034`
+- [Terminology](../records/5c/5c2e08b53f243913307745584868fb4fa5c19d650f266fdf6ee9fd640f65bcd0.json) · `bnbc:2020:p04:chapter:1:clause:1.2`
+- [Testing](../records/cf/cfa5ba9dd10461acf4389e40e52a9ef05f2003dd14fb7faefd303cce06046e31.json) · `bnbc:2020:p04:chapter:4:clause:4.2.12.2`
+- [The area of unit vent shall not exceed 2d2, where d is the design depth of the](../records/e3/e32b6f6a043844e550888813af1b6ab0bee8909778e4d30b6b00a295214d039e.json) · `bnbc:2020:p04:appendix:B:clause:B.2.6`
+- [The automatic operation of vents can be achieved by actuation of fusible links or](../records/8f/8f5961b355867d8fded3e5f7c30dd50cdc476785a356a71ce9078327c1d7bdea.json) · `bnbc:2020:p04:appendix:B:clause:B.2.16`
+- [The center-to-center spacing of vents within a curtained area shall not exceed](../records/04/0484ac07433a076d270ac0ec3bb762272d2a28ecb80ea8f0f163b0bd70697fee.json) · `bnbc:2020:p04:appendix:B:clause:B.2.7`
+- [The connection between two separated areas of a building or connection](../records/fb/fb507c00c224099726e1700608c3734fd016690c91fd0857ccbc3836ba9b98c5.json) · `bnbc:2020:p04:chapter:3:clause:3.12.1`

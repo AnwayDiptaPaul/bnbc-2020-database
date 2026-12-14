@@ -1,0 +1,233 @@
+{
+  "bbox": [
+    220.91877,
+    501.5377,
+    450.05696,
+    512.80042
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 28,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.2.42:at:pdf-0162-line-0028",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.2.42",
+  "official_reference_id": "bnbc:2020:p06:equation:6.2.42",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 162,
+  "raw_line_sha256": "c5694d4a206979ab3d0b0cfd9f375415534bc3d9e6c98692b0b14d8897df5fb9",
+  "raw_page": "raw/part-06/page-0162.json",
+  "raw_page_sha256": "2346c24b2be319228690ce6c5acb3ea5c14b4c0cb16805ab35ad3dd29fce91ce",
+  "raw_text": "ix (6.2.42)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        170.99837,
+        402.16052,
+        425.88684,
+        412.72052
+      ],
+      "line": 20,
+      "text": "5 linear interpolation between 1 and 2 for other periods."
+    },
+    {
+      "bbox": [
+        156.33436,
+        422.20048,
+        259.89182,
+        432.76052
+      ],
+      "line": 21,
+      "text": "n 5 number of stories"
+    },
+    {
+      "bbox": [
+        125.99962,
+        442.24052,
+        355.32123,
+        452.80052
+      ],
+      "line": 22,
+      "text": "2.5.7.5 Storey shear and its horizontal distribution"
+    },
+    {
+      "bbox": [
+        125.99962,
+        462.16052,
+        486.08219,
+        472.72052
+      ],
+      "line": 23,
+      "text": "The design storey shear (cid:21)(cid:27), at any storey (cid:28) is the sum of the forces &(cid:27) in that"
+    },
+    {
+      "bbox": [
+        125.99763,
+        476.20042,
+        375.38683,
+        486.76052
+      ],
+      "line": 24,
+      "text": "storey and all other stories above it, given by Eq. 6.2.42:"
+    },
+    {
+      "bbox": [
+        225.6014,
+        479.72362,
+        230.21501,
+        488.36362
+      ],
+      "line": 25,
+      "text": "n"
+    },
+    {
+      "bbox": [
+        198.95961,
+        487.9297,
+        239.17207,
+        501.3697
+      ],
+      "line": 26,
+      "text": "V  F"
+    },
+    {
+      "bbox": [
+        205.31954,
+        492.68362,
+        241.01749,
+        501.32362
+      ],
+      "line": 27,
+      "text": "x i"
+    },
+    {
+      "bbox": [
+        220.91877,
+        501.5377,
+        450.05696,
+        512.80042
+      ],
+      "line": 28,
+      "text": "ix (6.2.42)"
+    },
+    {
+      "bbox": [
+        125.9995,
+        534.16038,
+        485.76503,
+        544.72042
+      ],
+      "line": 29,
+      "text": "Where, &(cid:11) 5 Portion of base shear induced at leveil , as determined by Eq. 6.2.41."
+    },
+    {
+      "bbox": [
+        125.99821,
+        554.20042,
+        486.09856,
+        564.76042
+      ],
+      "line": 30,
+      "text": "If the floor diaphragms can be considered to be infinitely rigid in the horizontal"
+    },
+    {
+      "bbox": [
+        125.99821,
+        568.24042,
+        485.98131,
+        578.80042
+      ],
+      "line": 31,
+      "text": "plane, the shear (cid:21)(cid:27) shall be distributed to the various elements of the lateral"
+    },
+    {
+      "bbox": [
+        126.00021,
+        582.16042,
+        486.11268,
+        592.72042
+      ],
+      "line": 32,
+      "text": "force resisting system in proportion to their relative lateral stiffness. For flexible"
+    },
+    {
+      "bbox": [
+        125.99943,
+        596.20042,
+        486.16945,
+        606.76042
+      ],
+      "line": 33,
+      "text": "diaphragms, the distribution of forces to the vertical elements shall account for"
+    },
+    {
+      "bbox": [
+        125.99943,
+        610.24042,
+        368.1648,
+        620.80042
+      ],
+      "line": 34,
+      "text": "the position and distribution of the masses supported."
+    },
+    {
+      "bbox": [
+        125.99943,
+        630.16042,
+        486.09479,
+        640.72042
+      ],
+      "line": 35,
+      "text": "Allowance shall also be made for the increased shear arising due to horizontal"
+    },
+    {
+      "bbox": [
+        125.99943,
+        644.20042,
+        321.08648,
+        654.76042
+      ],
+      "line": 36,
+      "text": "torsional moment as specified in Sec 2.5.7.6"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0162-l0028-ad4243a64b83.png",
+    "pdf_page": 162,
+    "pixel_bbox": [
+      367,
+      1432,
+      1506,
+      1587
+    ],
+    "pixels": [
+      1139,
+      155
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "e04bd717fe7d43bc95bb078566733fc9e3dc61d95e770371b1a64324e6eee25a",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    477.5377,
+    501.84,
+    528.80042
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.7.5"
+  ],
+  "transcription_status": "not_transcribed"
+}

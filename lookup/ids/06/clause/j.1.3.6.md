@@ -1,0 +1,1 @@
+- [The modular ratio 8H may be taken as the nearest whole number, but not](../../../records/58/58002bb566f27f8cb76cad219936f72830e8c60fe6c0b204e1987ee1c737c580.json) · PDF 1231

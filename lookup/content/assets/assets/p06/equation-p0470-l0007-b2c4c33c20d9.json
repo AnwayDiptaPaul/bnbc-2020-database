@@ -1,0 +1,273 @@
+{
+  "bbox": [
+    416.75979,
+    142.81189,
+    450.14032,
+    153.34489
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 7,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.6.71:at:pdf-0470-line-0007",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.6.71",
+  "official_reference_id": "bnbc:2020:p06:equation:6.6.71",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 470,
+  "raw_line_sha256": "3fea877fcfff8f9cc6f5be864e9ac44b93a59a9361acc0d04f513890c12ef931",
+  "raw_page": "raw/part-06/page-0470.json",
+  "raw_page_sha256": "f840bf2c66bc121a7a75ed42088603c06dc070031805b69d52a8aea679cd6c21",
+  "raw_text": "(6.6.71)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        98.47968,
+        484.57884,
+        109.42459
+      ],
+      "line": 2,
+      "text": "6.4.8.9.4 Ratio of vertical shear reinforcement area to gross concrete area of"
+    },
+    {
+      "bbox": [
+        125.9989,
+        112.93159,
+        484.54652,
+        123.46489
+      ],
+      "line": 3,
+      "text": "horizontal section, shall not be less than the larger of 0.0025 and the value"
+    },
+    {
+      "bbox": [
+        218.64034,
+        118.72257,
+        220.57654,
+        125.70057
+      ],
+      "line": 4,
+      "text": "t"
+    },
+    {
+      "bbox": [
+        125.99948,
+        126.85189,
+        188.08161,
+        137.38489
+      ],
+      "line": 5,
+      "text": "obtained from:"
+    },
+    {
+      "bbox": [
+        311.27977,
+        138.92689,
+        315.03912,
+        146.45989
+      ],
+      "line": 6,
+      "text": "ℎ"
+    },
+    {
+      "bbox": [
+        416.75979,
+        142.81189,
+        450.14032,
+        153.34489
+      ],
+      "line": 7,
+      "text": "(6.6.71)"
+    },
+    {
+      "bbox": [
+        315.1199,
+        146.3283,
+        320.3594,
+        152.3283
+      ],
+      "line": 8,
+      "text": "â"
+    },
+    {
+      "bbox": [
+        197.99942,
+        150.95358,
+        389.6975,
+        161.63358
+      ],
+      "line": 9,
+      "text": "(cid:13)e =0.0025+0.5¸2.5− ¼((cid:13)(cid:5)−0.0025)"
+    },
+    {
+      "bbox": [
+        311.8799,
+        156.26958,
+        319.7594,
+        163.8483
+      ],
+      "line": 10,
+      "text": "eâ"
+    },
+    {
+      "bbox": [
+        125.99665,
+        166.21189,
+        485.8671,
+        176.74489
+      ],
+      "line": 11,
+      "text": "The value of calculated by Eq. 6.6.71 need not be greater than required by Sec"
+    },
+    {
+      "bbox": [
+        125.99545,
+        174.35358,
+        485.92115,
+        189.70489
+      ],
+      "line": 12,
+      "text": "6.4.8.9.1. In E (cid:13)eq. 6.6.71, is the overall length of the wall, and (cid:13) (cid:5) is the overall"
+    },
+    {
+      "bbox": [
+        125.99442,
+        192.2518,
+        202.42192,
+        202.7848
+      ],
+      "line": 13,
+      "text": "height of the wall."
+    },
+    {
+      "bbox": [
+        234.71945,
+        187.31348,
+        426.0513,
+        197.87348
+      ],
+      "line": 14,
+      "text": "‡^ ℎ^"
+    },
+    {
+      "bbox": [
+        126.00022,
+        210.79988,
+        479.77887,
+        221.7448
+      ],
+      "line": 15,
+      "text": "6.4.8.9.5 Spacing of vertical shear reinforcement shall not exceed the smallest of"
+    },
+    {
+      "bbox": [
+        136.0799,
+        223.04925,
+        390.22618,
+        235.01225
+      ],
+      "line": 16,
+      "text": ",3h, and 450 mm, where l is the overall length of the wall."
+    },
+    {
+      "bbox": [
+        128.27988,
+        227.6882,
+        251.96499,
+        238.08452
+      ],
+      "line": 17,
+      "text": "(cid:22)ö w"
+    },
+    {
+      "bbox": [
+        125.99945,
+        242.04452,
+        311.88064,
+        253.7906
+      ],
+      "line": 18,
+      "text": "6(cid:14).4.9 Transfer of Moments to Columns"
+    },
+    {
+      "bbox": [
+        125.99945,
+        262.2118,
+        486.13826,
+        272.7448
+      ],
+      "line": 19,
+      "text": "6.4.9.1 When gravity load, wind, earthquake, or other lateral forces cause transfer of"
+    },
+    {
+      "bbox": [
+        125.9989,
+        275.17179,
+        486.13585,
+        285.7048
+      ],
+      "line": 20,
+      "text": "moment at connections of framing elements to columns, the shear resulting from"
+    },
+    {
+      "bbox": [
+        125.99943,
+        288.25179,
+        485.98459,
+        298.78479
+      ],
+      "line": 21,
+      "text": "moment transfer shall be considered in the design of lateral reinforcement in the"
+    },
+    {
+      "bbox": [
+        125.99943,
+        301.21179,
+        164.14739,
+        311.74479
+      ],
+      "line": 22,
+      "text": "columns."
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0470-l0007-b2c4c33c20d9.png",
+    "pdf_page": 470,
+    "pixel_bbox": [
+      367,
+      356,
+      1506,
+      509
+    ],
+    "pixels": [
+      1139,
+      153
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "f3632ba681f94cb0ee80588553f0929077f653b175451035984273f84c48533a",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    118.81189,
+    501.84,
+    169.34489
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.4.8.9.4"
+  ],
+  "transcription_status": "not_transcribed"
+}

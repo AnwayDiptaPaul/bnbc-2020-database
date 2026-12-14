@@ -1,0 +1,313 @@
+{
+  "bbox": [
+    226.68018,
+    219.1318,
+    450.1417,
+    229.6648
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 10,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.6.27:at:pdf-0448-line-0010",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.6.27",
+  "official_reference_id": "bnbc:2020:p06:equation:6.6.27",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 448,
+  "raw_line_sha256": "7bc9f597b9aee04ddca54de372b5336b616943ac0106f4be15883ed4a7057ba3",
+  "raw_page": "raw/part-06/page-0448.json",
+  "raw_page_sha256": "c342c1a629b158f3ad37f4d83c7b6cb0512d2b6da5547f5c3dca0881dbcb7d4f",
+  "raw_text": "(cid:28) (6.6.27)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9989,
+        118.51968,
+        484.54857,
+        129.4707
+      ],
+      "line": 4,
+      "text": "6.3.10.7.1 Flexural members shall be designed for the total magnified end"
+    },
+    {
+      "bbox": [
+        125.99962,
+        132.8307,
+        338.24412,
+        143.3907
+      ],
+      "line": 5,
+      "text": "moments of the compression members at the joint."
+    },
+    {
+      "bbox": [
+        125.99962,
+        152.6779,
+        484.69914,
+        168.10489
+      ],
+      "line": 6,
+      "text": "6.3.10.7.2 The values of E c and I given in Sec 6.3.10.4 shall be used for"
+    },
+    {
+      "bbox": [
+        125.99716,
+        170.24925,
+        435.34701,
+        182.21225
+      ],
+      "line": 7,
+      "text": "determining the effective length factor Kand it shall not be less than 1.0."
+    },
+    {
+      "bbox": [
+        126.00007,
+        189.55988,
+        387.24885,
+        201.3502
+      ],
+      "line": 8,
+      "text": "6.3.10.7.3 The moment magnifier  shall be calculated as"
+    },
+    {
+      "bbox": [
+        289.5599,
+        195.17879,
+        292.7956,
+        203.5118
+      ],
+      "line": 9,
+      "text": "s"
+    },
+    {
+      "bbox": [
+        226.68018,
+        219.1318,
+        450.1417,
+        229.6648
+      ],
+      "line": 10,
+      "text": "(cid:28) (6.6.27)"
+    },
+    {
+      "bbox": [
+        197.99977,
+        227.27348,
+        256.03891,
+        237.83348
+      ],
+      "line": 11,
+      "text": "¢(cid:4) = ≥1"
+    },
+    {
+      "bbox": [
+        221.28046,
+        232.58948,
+        236.39329,
+        240.14948
+      ],
+      "line": 12,
+      "text": "(cid:28)Øï"
+    },
+    {
+      "bbox": [
+        125.9983,
+        239.17179,
+        486.25886,
+        249.70479
+      ],
+      "line": 13,
+      "text": "If calculated by Equation 6.6.27 exceeds 1.5, shall be calculated using second-"
+    },
+    {
+      "bbox": [
+        136.08011,
+        247.31348,
+        342.2916,
+        257.87348
+      ],
+      "line": 14,
+      "text": "¢(cid:4) ¢(cid:4)"
+    },
+    {
+      "bbox": [
+        125.9963,
+        253.21179,
+        272.86456,
+        263.74479
+      ],
+      "line": 15,
+      "text": "order elastic analysis or 6.3.10.7.4."
+    },
+    {
+      "bbox": [
+        125.99991,
+        272.8202,
+        407.05008,
+        284.8202
+      ],
+      "line": 16,
+      "text": "6.3.10.7.4 Alternatively, it shall be permitted to calculate  as"
+    },
+    {
+      "bbox": [
+        387.11984,
+        277.3902,
+        391.00245,
+        287.3902
+      ],
+      "line": 17,
+      "text": "s"
+    },
+    {
+      "bbox": [
+        237.00061,
+        303.1318,
+        450.14276,
+        313.66479
+      ],
+      "line": 18,
+      "text": "(cid:28) (6.6.28)"
+    },
+    {
+      "bbox": [
+        198.00085,
+        311.27348,
+        276.55891,
+        321.83348
+      ],
+      "line": 19,
+      "text": "¢(cid:4) = ∑æà ≥1"
+    },
+    {
+      "bbox": [
+        221.28053,
+        318.26948,
+        231.09586,
+        325.82948
+      ],
+      "line": 20,
+      "text": "(cid:28)Ø"
+    },
+    {
+      "bbox": [
+        231.11992,
+        321.7682,
+        256.77351,
+        329.3282
+      ],
+      "line": 21,
+      "text": "Ò.çè∑æ±"
+    },
+    {
+      "bbox": [
+        125.99736,
+        329.1718,
+        485.88853,
+        339.70479
+      ],
+      "line": 22,
+      "text": "Where, is the summation for all the factored vertical loads in a story and is"
+    },
+    {
+      "bbox": [
+        159.47962,
+        336.95348,
+        475.41001,
+        347.87348
+      ],
+      "line": 23,
+      "text": "∑Žk ∑Ž(cid:2)"
+    },
+    {
+      "bbox": [
+        125.99437,
+        343.2118,
+        485.97554,
+        353.7448
+      ],
+      "line": 24,
+      "text": "the summation for all sway-resisting columns in a storey. is calculated using"
+    },
+    {
+      "bbox": [
+        389.99959,
+        351.35348,
+        398.37045,
+        361.91348
+      ],
+      "line": 25,
+      "text": "Ž(cid:2)"
+    },
+    {
+      "bbox": [
+        125.99615,
+        357.1318,
+        477.34674,
+        367.6648
+      ],
+      "line": 26,
+      "text": "Equation 6.6.20 with determined from Sec 6.3.10.7.2 and from Sec 6.3.10.6.1."
+    },
+    {
+      "bbox": [
+        216.71956,
+        365.27348,
+        388.83896,
+        375.83348
+      ],
+      "line": 27,
+      "text": "* (cid:3)(cid:129)"
+    },
+    {
+      "bbox": [
+        125.99926,
+        376.75988,
+        374.05708,
+        387.7048
+      ],
+      "line": 28,
+      "text": "6.3.11 Axially Loaded Members Supporting Slab System"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0448-l0010-b763be209865.png",
+    "pdf_page": 448,
+    "pixel_bbox": [
+      367,
+      585,
+      1506,
+      737
+    ],
+    "pixels": [
+      1139,
+      152
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "662a3e66790c4b14c6527b5d9e92d3b739a8ab2d3458a2fa7a32f78e68232f8b",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    195.1318,
+    501.84,
+    245.6648
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:6:clause:6.3.10.7.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,153 @@
+{
+  "label": "Table 6.10.3",
+  "pdf_page": 805,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/17/p0805.webp",
+  "source_pages": [
+    805,
+    806
+  ],
+  "columns": [
+    "subsection",
+    "section type in icon",
+    "flange slenderness",
+    "web slenderness",
+    "limit states"
+  ],
+  "rows": [
+    [
+      "10.6.2",
+      "I or channel bent about major axis",
+      "C",
+      "C",
+      [
+        "Y",
+        "LTB"
+      ]
+    ],
+    [
+      "10.6.3",
+      "I, doubly symmetric",
+      "NC or S",
+      "C",
+      [
+        "LTB",
+        "FLB"
+      ]
+    ],
+    [
+      "10.6.4",
+      "I, doubly or singly symmetric",
+      "C, NC or S",
+      "C or NC",
+      [
+        "Y",
+        "LTB",
+        "FLB",
+        "TFY"
+      ]
+    ],
+    [
+      "10.6.5",
+      "I, doubly or singly symmetric",
+      "C, NC or S",
+      "S",
+      [
+        "Y",
+        "LTB",
+        "FLB",
+        "TFY"
+      ]
+    ],
+    [
+      "10.6.6",
+      "I or channel bent about minor axis",
+      "C, NC or S",
+      null,
+      [
+        "Y",
+        "FLB"
+      ]
+    ],
+    [
+      "10.6.7",
+      "rectangular hollow section",
+      "C, NC or S",
+      "C or NC",
+      [
+        "Y",
+        "FLB",
+        "WLB"
+      ]
+    ],
+    [
+      "10.6.8",
+      "round hollow section",
+      null,
+      null,
+      [
+        "Y",
+        "LB"
+      ]
+    ],
+    [
+      "10.6.9",
+      "double angle or tee",
+      "C, NC or S",
+      null,
+      [
+        "Y",
+        "LTB",
+        "FLB"
+      ]
+    ],
+    [
+      "10.6.10",
+      "single angle, two depicted orientations",
+      null,
+      null,
+      [
+        "Y",
+        "LTB",
+        "LLB"
+      ]
+    ],
+    [
+      "10.6.11",
+      "solid round or rectangular bar",
+      null,
+      null,
+      [
+        "Y",
+        "LTB"
+      ]
+    ],
+    [
+      "10.6.12",
+      "unsymmetrical shapes",
+      null,
+      null,
+      [
+        "all"
+      ]
+    ]
+  ],
+  "legend": {
+    "Y": "yielding",
+    "LTB": "lateral-torsional buckling",
+    "FLB": "flange local buckling",
+    "WLB": "web local buckling",
+    "TFY": "tension flange yielding",
+    "LLB": "leg local buckling",
+    "LB": "local buckling",
+    "C": "compact",
+    "NC": "noncompact",
+    "S": "slender"
+  },
+  "reconciled_grid": "layout/17/p0805-grid-01.json",
+  "additional_reconciled_grids": [
+    "layout/17/p0806-grid-01.json"
+  ],
+  "grid_review": "Recovered the cross-section icons as section descriptions and joined the continuation and abbreviation legend.",
+  "verification": "Checked all 11 section rows, section orientation, slenderness codes and limit state lists."
+}

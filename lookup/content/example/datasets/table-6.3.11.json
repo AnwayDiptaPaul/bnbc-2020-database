@@ -1,0 +1,102 @@
+{
+  "label": "Table 6.3.11",
+  "pdf_page": 297,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/06/p0297.webp",
+  "rows": [
+    [
+      400,
+      16,
+      6,
+      8,
+      200
+    ],
+    [
+      450,
+      16,
+      6,
+      8,
+      200
+    ],
+    [
+      500,
+      16,
+      8,
+      8,
+      250
+    ],
+    [
+      600,
+      16,
+      8,
+      8,
+      250
+    ],
+    [
+      750,
+      16,
+      10,
+      10,
+      300
+    ],
+    [
+      900,
+      16,
+      10,
+      10,
+      300
+    ],
+    [
+      1050,
+      16,
+      12,
+      10,
+      300
+    ],
+    [
+      1200,
+      16,
+      12,
+      10,
+      300
+    ],
+    [
+      1500,
+      20,
+      12,
+      10,
+      400
+    ],
+    [
+      1800,
+      20,
+      12,
+      10,
+      400
+    ],
+    [
+      2100,
+      20,
+      16,
+      10,
+      400
+    ],
+    [
+      2400,
+      25,
+      16,
+      12,
+      500
+    ]
+  ],
+  "columns": [
+    "pile diameter mm",
+    "longitudinal bar diameter mm",
+    "longitudinal bar count",
+    "hoop diameter mm",
+    "hoop pitch mm"
+  ],
+  "scope": "Buildability guidance for bored cast-in-place piles with 420 MPa steel. Design for the actual tensile and bending forces, alignment tolerances and very soft alluvium with cu below 10 kPa.",
+  "notes": "For simple bearing the minimum reinforcement depth is 3 m below cutoff. For lateral loading extend below the bending zone using the moment profile. The cage normally extends at least 1 m below temporary casing. Protect the pile during cutoff and traffic. Read the adjacent vertical-load guidance on PDF page 298.",
+  "verification": "All twelve visible rows, the five ordered fields and the four lettered notes reconciled with the source."
+}

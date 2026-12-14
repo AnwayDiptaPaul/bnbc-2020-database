@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    130.9199,
+    632.0215,
+    481.05042,
+    642.2215
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "source_image_component_candidate",
+  "image_tile_count": 1,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 28,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.I.10:at:pdf-1223-line-0028-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.I.10",
+  "official_reference_id": "bnbc:2020:p06:figure:6.I.10",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1223,
+  "raw_line_sha256": "08b162fa566fdf12d124cb67feaacdecefb4bbe47e54bdf29ceb86a081f4a0b0",
+  "raw_page": "raw/part-06/page-1223.json",
+  "raw_page_sha256": "26b0bee9647adafdb1fec687bc77fe4093e287fc6b17618f00798505f12ad184",
+  "raw_text": "Figure 6.I.10 Types of struts Figure 6.I.11 Reinforcement crossing a strut",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1223-l0028-039465f01225.png",
+    "pdf_page": 1223,
+    "pixel_bbox": [
+      392,
+      1221,
+      1444,
+      1927
+    ],
+    "pixels": [
+      1052,
+      706
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "985f5b2360e25360802467ac62f165a4ef623546076f22576ce2ec7ffd64b125",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    130.9199,
+    407.04,
+    481.05042,
+    642.2215
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:appendix:I:clause:I.3.3"
+  ],
+  "text_offset": 0
+}

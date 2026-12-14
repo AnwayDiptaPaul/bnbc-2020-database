@@ -1,0 +1,42 @@
+# steel-design
+
+- [Round HSS gapped K-truss branch punching shear](../records/ae/aed5f7e9cb092ecbc609bbd1d295174ee5c59da9202c6e2dccc6c3149de936e5.json) · `bnbc:2020:p06:equation:6.10.217:at:pdf-0888-line-0020`
+- [Round HSS in-plane moment chord plastification](../records/4a/4a32ce7536ef534ac8ca5b49774e4aade17401b860766682bc6b116faf621a75.json) · `bnbc:2020:p06:equation:6.10.243:at:pdf-0898-line-0007`
+- [Round HSS in-plane moment punching shear](../records/f8/f8c181cd116338f5e6e530434900c29ed79cb60d558c7ccbcd8b54f890d919fb.json) · `bnbc:2020:p06:equation:6.10.244:at:pdf-0898-line-0014`
+- [Round HSS K-truss compression branch chord plastification](../records/0c/0cd4f7b318a56655eab213352d74ffd03ef9424de8a4a2ad53091d9532d83a7d.json) · `bnbc:2020:p06:equation:6.10.214:at:pdf-0888-line-0003`
+- [Round HSS K-truss gap or overlap strength modifier](../records/1f/1f2b1bd6c56b0c38bcf8ed514b8a79c19ca53983e52eaa0b4f07f88a1e4a4d49.json) · `bnbc:2020:p06:equation:6.10.215:at:pdf-0888-line-0009`
+- [Round HSS K-truss tension branch chord plastification](../records/39/39cdab5a4d3227f50a9c644939aef49f3e6255289cc0e2b4d17f7360b315bee1.json) · `bnbc:2020:p06:equation:6.10.216:at:pdf-0888-line-0017`
+- [Round HSS local yielding under a transversely distributed concentrated force](../records/5d/5df1bc4088c97d0c1fbdbb6842ac6cf44d59814ae5fde41d514a2ff72fc960a4.json) · `bnbc:2020:p06:equation:6.10.197:at:pdf-0880-line-0015`
+- [Round HSS moment connection chord compression modifier](../records/ca/ca9f6b259da621eb19f1df65253cfc5ec80d7614ee312432738f48e864375e01.json) · `bnbc:2020:p06:equation:6.10.241:at:pdf-0896-line-0021`
+- [Round HSS moment connection chord utilization ratio](../records/94/9496400e8826aed018a78d401a6625bdf3621fe6972f78e911d0b9aa93b22252.json) · `bnbc:2020:p06:equation:6.10.242:at:pdf-0896-line-0025`
+- [Round HSS out-of-plane moment chord plastification](../records/40/40cccd0224831f43310559075467e9eb12b21c631860b0d6a08665727516da03.json) · `bnbc:2020:p06:equation:6.10.245:at:pdf-0898-line-0027`
+- [Round HSS out-of-plane moment punching shear](../records/e8/e8de602fc9f0c0c2583793dc7585823111be1e611df5c6e2ec8a8b9b33a9437b.json) · `bnbc:2020:p06:equation:6.10.246:at:pdf-0898-line-0034`
+- [Round HSS T- and Y-truss connection chord plastification under branch axial load](../records/93/934ed69d2a10b77e06201d11cc2ffc31272b5c284560edf07ba4923ecd02b224.json) · `bnbc:2020:p06:equation:6.10.211:at:pdf-0887-line-0013`
+- [Round HSS truss chord utilization under axial force and bending](../records/07/07a20d4ce6920eb68a7d90e1c507da8f4f3692aa268d24775c7af90a035b2cb7.json) · `bnbc:2020:p06:equation:6.10.210:at:pdf-0885-line-0014`
+- [Round steel HSS nominal shear strength](../records/3c/3c80f4cd9525f194639938ea4fa2ea59c2fc50cd90eef25b3a7137c09e432284.json) · `bnbc:2020:p06:equation:6.10.145:at:pdf-0829-line-0038`
+- [Round steel HSS shear buckling stress based on diameter to thickness](../records/85/85a1628ef03ec14f07c0dacaa1f26d2f3c21c34b28a7f925b6f9098a2ea4234c.json) · `bnbc:2020:p06:equation:6.10.146b:at:pdf-0830-line-0012`
+- [Round steel HSS shear buckling stress based on shear span](../records/86/861d170794f78c5f0d71845d2fd890349f470da1faaecbeacc448edf75b43fda.json) · `bnbc:2020:p06:equation:6.10.146a:at:pdf-0830-line-0005`
+- [Second-order steel frame axial strength by amplified first-order analysis](../records/bb/bb7cb628a2c129a8eaa73b50618451a7ac58790f98d115cec193d160512612fb.json) · `bnbc:2020:p06:equation:6.10.3b:at:pdf-0782-line-0035`
+- [Second-order steel frame flexural strength by amplified first-order analysis](../records/b9/b97ff08ba8c2c110a9690083a1f9173c051c0c1d8a5e9c208aa29fa1cce959a3.json) · `bnbc:2020:p06:equation:6.10.3a:at:pdf-0782-line-0033`
+- [Section symmetry constant H for steel flexural-torsional buckling](../records/67/67fb2db6d88eac7ab400ed17fec604941e1afa8e15157a8137d2fc6dd984d98b.json) · `bnbc:2020:p06:equation:6.10.27:at:pdf-0795-line-0011`
+- [Shear rupture of steel connecting elements](../records/59/59f236ff86f5ad54b96715d75baa9e6f6488d09cc8e92da5e1bfaa78c8d50ac1.json) · `bnbc:2020:p06:equation:6.10.177:at:pdf-0868-line-0003`
+- [Shear yielding of steel connecting elements](../records/c1/c1fe940d3cd5a99bb0c2e1d8cae9ba110d0cba39444a568d52a7a348a4a46066.json) · `bnbc:2020:p06:equation:6.10.176:at:pdf-0867-line-0032`
+- [Sign and geometry factor B for steel tee lateral-torsional buckling](../records/24/24fd6c18d403a632c73e87e4a681ddbe3f198c27ce7c40d47fb899955be16ead.json) · `bnbc:2020:p06:equation:6.10.108:at:pdf-0817-line-0036`
+- [Simplified roof ponding check for combined framing flexibility](../records/18/18f5116910ae04067b2390455d2d26b782bc5c11c45917e9400b3734152de16d.json) · `bnbc:2020:p06:equation:6.10.272:at:pdf-0927-line-0012`
+- [Simplified steel roof ponding check for deck moment of inertia](../records/b7/b7201e523904931c7e609ad406c5c9551bc3e1c7cd49d118455b5a8a14514d1d.json) · `bnbc:2020:p06:equation:6.10.273:at:pdf-0927-line-0014`
+- [Single steel angle lateral-torsional buckling strength at Me above My](../records/58/5874763da0d2bc3f2e3d09a5b4fed115205fc0e9d45a319335616faf31c9da46.json) · `bnbc:2020:p06:equation:6.10.114:at:pdf-0819-line-0012`
+- [Single steel angle lateral-torsional buckling strength at Me at most My](../records/f1/f1d6d1443a8a39f79f9a212a577e17bbb94a571e4150848b33573fc48549c578.json) · `bnbc:2020:p06:equation:6.10.113:at:pdf-0819-line-0006`
+- [Single steel angle unstiffened reduction factor at high width-to-thickness ratio](../records/88/881292529e6ce1e916280a60ef20b0495e5675aaae60fdfa2bb293cc90fd5567.json) · `bnbc:2020:p06:equation:6.10.47:at:pdf-0801-line-0040`
+- [Single steel angle unstiffened reduction factor below lower limit](../records/6c/6ccc48d6a50b1e00a41a3ee954574ad0e3bf518abf4b1b62e4c792f8c440a7e9.json) · `bnbc:2020:p06:equation:6.10.45:at:pdf-0801-line-0030`
+- [Single steel angle unstiffened reduction factor in transition range](../records/f4/f4bf66633e651a1f53af4476d146298900c41203e38276b11f0b5eb64f37f243.json) · `bnbc:2020:p06:equation:6.10.46:at:pdf-0801-line-0034`
+- [Single-angle box or space truss compression slenderness for L/rx above 75](../records/99/9900ce54821cadbd179026caa05fca4edc029d76f523e70f61ea797c84c93008.json) · `bnbc:2020:p06:equation:6.10.33b:at:pdf-0796-line-0040`
+- [Single-angle box or space truss compression slenderness for L/rx at most 75](../records/84/8469efca561ba4cff44f26639e112a75b34eaf75546a8497a46a93c64245efab.json) · `bnbc:2020:p06:equation:6.10.33a:at:pdf-0796-line-0032`
+- [Single-angle individual or planar truss compression slenderness for L/rx above 80](../records/8c/8c4b1df50e1d3b92741c320cf82c756277f22fbbf77cf8dde48b69810693ae28.json) · `bnbc:2020:p06:equation:6.10.32:at:pdf-0796-line-0017`
+- [Single-angle individual or planar truss compression slenderness for L/rx at most 80](../records/eb/eb155492926741bc0e6e4890537dd4de8f5474af711918ccfc1fd2079c5b2134.json) · `bnbc:2020:p06:equation:6.10.31:at:pdf-0796-line-0009`
+- [Singly symmetric steel I-member proportioning limit](../records/ca/ca2603bb63b9fb8de826493e636a8d4eda850499542a36b2099e30cd1f508190.json) · `bnbc:2020:p06:equation:6.10.130:at:pdf-0823-line-0012`
+- [Slender compression flange local buckling strength for other steel I-shapes](../records/7c/7c77bcdcf9bc14c34c1ed0819f81732a9740ef107d6fd452c0e99cfd8929f5fd.json) · `bnbc:2020:p06:equation:6.10.78:at:pdf-0811-line-0037`
+- [Slenderness reduction for axially loaded circular steel sections](../records/76/769f0ae28860ef300e5e55202a9d679607e7c09b4d03ae5325d640e0ab98728a.json) · `bnbc:2020:p06:equation:6.10.54:at:pdf-0803-line-0023`
+- [Snug-tight or pretensioned bolt tension or shear rupture strength](../records/b7/b749d6dbdcdf0ae7b3ddec5139e1fe0f171d4c969c42085650f74e237df8d35c.json) · `bnbc:2020:p06:equation:6.10.168:at:pdf-0863-line-0007`
+- [Special Fabrication and Erection Requirements](../records/13/13e0ffe611f448bce0a27aeda773a0617892711cd2b39b8f1fd0c0ae9c2c52cb.json) · `bnbc:2020:p06:chapter:10:clause:10.17.5`
+- [Special plate shear wall panel nominal shear yielding strength](../records/f9/f937c4d2301b0b76f42788a2d5ca2e0a3ccfada1efffc8e4410989cb8c021ce9.json) · `bnbc:2020:p06:equation:6.10.307:at:pdf-1008-line-0006`
+- [Special plate shear wall yielding angle from boundary member stiffness](../records/bc/bc89b61813373cf3c2e3ef80962d7d068b863635040a8500f78b3f9d420c82cc.json) · `bnbc:2020:p06:equation:6.10.308:at:pdf-1008-line-0020`

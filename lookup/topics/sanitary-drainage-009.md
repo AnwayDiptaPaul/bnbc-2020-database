@@ -1,0 +1,42 @@
+# sanitary-drainage
+
+- [Figure 8.6.17 Figure 8.6.17 Typical seepage pit](../records/85/852411d0acf5c9a0f4f0a4ccb09062654ad0f5f14f130d0550f0679502aa2c4d.json) · `bnbc:2020:p08:figure:8.6.17:at:pdf-0388-line-0002-char-0000`
+- [Figure 8.6.18 Figure 8.6.18 Typical location of a dry wall](../records/f5/f5f575defa1f8f5802eb6e067e165aca0b9acf7f600a09541e26770a153513e3.json) · `bnbc:2020:p08:figure:8.6.18:at:pdf-0388-line-0003-char-0000`
+- [Figure 8.6.19 Figure 8.6.19 Installation details of a dry wall](../records/20/203b5e231f77b516a43e2e72f443c78a77f88ecf48ff86c183d9ce093624df1f.json) · `bnbc:2020:p08:figure:8.6.19:at:pdf-0389-line-0002-char-0000`
+- [Figure 8.6.2 Figure 8.6.2 Diagram of one - pipe system](../records/e3/e305026dd5f581ec8c80e60e75fd0240cf717cf0c5a6e735ff51b6eb6e66f746.json) · `bnbc:2020:p08:figure:8.6.2:at:pdf-0370-line-0002-char-0000`
+- [Figure 8.6.3 Figure 8.6.3 Diagram of two pipe system](../records/d4/d4ed4e6a6e750953ed2b477f00a97454b01f33bd31e897d37f00aeb9c0d017e1.json) · `bnbc:2020:p08:figure:8.6.3:at:pdf-0371-line-0002-char-0000`
+- [Figure 8.6.4 Figure 8.6.4 Water closet compartment for wheelchair user](../records/b8/b89f277dfb1d97cb44da8ab9ad0d4cfb845c229d21696ef3942203f1450f9f1f.json) · `bnbc:2020:p08:figure:8.6.4:at:pdf-0372-line-0002-char-0000`
+- [Figure 8.6.5 Figure 8.6.5 Water closet stall for ambulant disabled people](../records/27/271a19975b919481214c60346ea6555b4f284909f11c3dee968994b369ce700f.json) · `bnbc:2020:p08:figure:8.6.5:at:pdf-0373-line-0002-char-0000`
+- [Figure 8.6.6 Figure 8.6.6 Circuit vent for a battery of water closets](../records/55/552340255f2ef52e991253f44d405603eaa6fd1726b7de0bdb57d6723f19b5ee.json) · `bnbc:2020:p08:figure:8.6.6:at:pdf-0373-line-0003-char-0000`
+- [Figure 8.6.7 Figure 8.6.7 Relief vents for stack of more than ten branch intervals](../records/36/364ed33a471be7cb0a0de0db1b884d0e43ead21a52ab7945488b682be209ca93.json) · `bnbc:2020:p08:figure:8.6.7:at:pdf-0375-line-0016-char-0000`
+- [Figure 8.6.8 Figure 8.6.8 Detail of Manhole (Depth 1m and Below)](../records/c9/c98832af642b929b43d5e4ccb5f7a2b27a8a0829b60df807369c42d8fe44c57c.json) · `bnbc:2020:p08:figure:8.6.8:at:pdf-0377-line-0018-char-0000`
+- [Figure 8.6.9 Figure 8.6.9 Detail of manhole (depth more than 1 m)](../records/17/1770662d35d614f7a85c3d24b48a0f6c13af08c544b2e8baa6031eb3e096f267.json) · `bnbc:2020:p08:figure:8.6.9:at:pdf-0378-line-0002-char-0000`
+- [Floor drains](../records/4f/4fb2b9c201d533b256760b9c011d79087fe44cbbf0e09ebef2d76f5818db4e8b.json) · `bnbc:2020:p08:chapter:6:clause:6.6.2.3`
+- [For high rise buildings, design calculations and specifications for various items](../records/63/6335c637d618984986bd07cac9180536bdd8b6518a1247098286e196b34d2c85.json) · `bnbc:2020:p08:chapter:6:clause:6.4.4`
+- [For more than one sump pit, pits shall be connected to a master sump pit from](../records/0a/0ac58bd847dcb00e42959aa5b4ef0a80538814c5bae720e77aebb8f2c228ef85.json) · `bnbc:2020:p08:chapter:6:clause:6.13.3`
+- [For wastewater and sewage drainage from basement floor separate drainage](../records/51/518f785b0d6dc20e15fb4c670db7bf1edd55a73f01faf773706be336f38c1d59.json) · `bnbc:2020:p08:chapter:6:clause:6.13.4`
+- [French drains may be employed as surface water drains for drainage of unpaved](../records/3a/3a09eecb58c47f3ded612332cd11e8a26f140d3bf5849d6a93d8c2ba5ed3a4d5.json) · `bnbc:2020:p08:chapter:6:clause:6.9.15.9`
+- [General](../records/1b/1ba01d7ce4e5489c88ccc70d410f8d30b509ea3c1dddafc683eadeacae4b19d7.json) · `bnbc:2020:p08:chapter:6:clause:6.14.1`
+- [General](../records/27/277d60d2257f36bc96c718af5ce6b72d0e1f3b9a3204a1f2469bb372d73b1c26.json) · `bnbc:2020:p08:chapter:6:clause:6.6.1`
+- [General](../records/c3/c3e1389837c5368806c7403314742cb1c421d1cef47ca41b916890f315a26d80.json) · `bnbc:2020:p08:chapter:6:clause:6.9.2`
+- [Gradient and Size of Pipe](../records/7f/7f469e0d6958a9671e82e2a2c09a614fc6ebfae20bc5b61701c83568794a8ab3.json) · `bnbc:2020:p08:chapter:6:clause:6.10.2`
+- [Grease Traps](../records/a3/a35dbccc5878112cbb1976f4cf2af4b5d16ee13f17e2f6e02ff6d53705d4c568.json) · `bnbc:2020:p08:chapter:6:clause:6.9.10`
+- [Guide to Maintenance](../records/dc/dcdc677ad8d1828c93dded4ef4b38d6ea254f061c26fe895ed8495c99e12be44.json) · `bnbc:2020:p08:chapter:6:clause:6.16`
+- [Hangers and Support](../records/fb/fb6b195eb51c5559b7bf4fef8d41bfc873bc48ddf0e3705356e039382ac3f083.json) · `bnbc:2020:p08:chapter:6:clause:6.8.1`
+- [Hangers and Support and Pipe Jointing](../records/70/7019f49f5d6300ee910206ed69042ef53ace75220f6caa6267d9c66ee33abd43.json) · `bnbc:2020:p08:chapter:6:clause:6.8`
+- [Health Care Drainage System](../records/bf/bf0cc6cfb759741008c7d8306423428d9f033f194368a7c8cddf09ef6d9e7c8e.json) · `bnbc:2020:p08:chapter:6:clause:6.14`
+- [Imhoff tank (Figure 8.6.15) discharging into either a subsurface disposal field or](../records/e4/e4e8005e35bcf60b934d826a766e8bc7ef607ac6f5147c945615cc75d7135b0e.json) · `bnbc:2020:p08:chapter:6:clause:6.9.13.1`
+- [Imhoff tank shall be used where more than 300 peoples of residential buildings](../records/49/493733b13775a43b8dcfa30515ed4fb6119bbc207079b999969e4317fe9d9deb.json) · `bnbc:2020:p08:chapter:6:clause:6.9.13.2`
+- [Imhoff tank(s)](../records/d1/d15514a77373d991362cc85a6b9ce712d5c1eb226a88004d5a90f7d8b1083481.json) · `bnbc:2020:p08:chapter:6:clause:6.9.13`
+- [In addition to drainage plan a separate site plan of the building shall be](../records/02/02777e07de3c6fb48a2428719dedb9db7e1bcb8066cfb1f87031efb009acef38.json) · `bnbc:2020:p08:chapter:6:clause:6.4.3`
+- [In case huge number of fixtures are installed in battery to a single branch](../records/a3/a31c8bea7f674632895676e0e6369091ebd4eb75ce96bd59735fa0577c1c213e.json) · `bnbc:2020:p08:chapter:6:clause:6.9.6.10`
+- [In case of offsetting of stacks a relief vent shall be provided at the base of upper](../records/46/46910a7a6aa6e19c71eaf1ae278fc2da4ef3d43380f2d59a5f49c3438199c4ee.json) · `bnbc:2020:p08:chapter:6:clause:6.9.6.8`
+- [In case of straight run of pipes, access points shall be provided at intervals of 15](../records/a6/a60e5cae3d5f19401d1620884a660c8d8bd9d94928bef8fa754195dc9d94b20c.json) · `bnbc:2020:p08:chapter:6:clause:6.9.7.2`
+- [In case the adjoining building is taller, the ventilating pipe shall be carried](../records/6e/6e564ba802f7b08ff0ab7ab35540f6b922053e458acb3af30df4d3920dda5968.json) · `bnbc:2020:p08:chapter:6:clause:6.9.6.15`
+- [In high rise buildings yoke vent shall be provided at 10 storey intervals counting](../records/9d/9d61d52935c54578c971e56812dc966fa29272b48e18c04ceb20ecb227d27c84.json) · `bnbc:2020:p08:chapter:6:clause:6.9.6.9`
+- [Inspection](../records/b4/b43f4be745323e4d1fee30b214b13bbcdf67689fb08671fddcb87e38ca69fc6b.json) · `bnbc:2020:p08:chapter:6:clause:6.15.1`
+- [Inspection chambers and manholes shall have removable non-ventilating covers](../records/5c/5ca47608b61ea57daa7ddaa4aa9f278e4f89615a3946cd0690c3ad00b1fbd381.json) · `bnbc:2020:p08:chapter:6:clause:6.9.7.4`
+- [Inspection, Testing and Completion Certificate](../records/a5/a5a6cef8ccb006d2db5bc1f16ca7315050d12e22c0cbcf66343bf4835881a078.json) · `bnbc:2020:p08:chapter:6:clause:6.15`
+- [Installation](../records/15/155a9d79900276e3ba117677600825e361b72adfeb08214050b878fcbd9dc156.json) · `bnbc:2020:p08:chapter:6:clause:6.9.14`
+- [Installation of Drainage System](../records/2a/2abb65540d1a69164c78d58e99e47354f7feab2e53e87ac23fe59f99f29e0365.json) · `bnbc:2020:p08:chapter:6:clause:6.9.5`
+- [Installation of Venting System](../records/ec/ec171393ec0b61dcfb0521830215dbbd28dfbbac584da49eea7e313da07f58c6.json) · `bnbc:2020:p08:chapter:6:clause:6.9.6`

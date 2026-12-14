@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    205.6799,
+    631.01722,
+    406.78141,
+    640.97722
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "scoped_source_repair_pending_independent_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.2.24:at:pdf-0147-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.2.24",
+  "official_reference_id": "bnbc:2020:p06:figure:6.2.24",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 147,
+  "raw_line_sha256": "2dfb9302b6a9ba3302ffb031bfe07daca317b9d5bb77d557672e57a6201c67dc",
+  "raw_page": "raw/part-06/page-0147.json",
+  "raw_page_sha256": "2727b503ae265f21ba38628932c6cf275e09b211e20d2dab0924d44c1d5ee41b",
+  "raw_text": "Figure 6.2.24 Seismic zoning map of Bangladesh",
+  "repair_evidence": {
+    "first_reader": "Codex",
+    "independent_review": null,
+    "manifest_entry_sha256": "825f5e558a40c126c3f0149289867042162b887589e950ed7d8ecc43860b2599",
+    "method": "source_visual_transcription_or_crop_selection",
+    "source_visual_evidence": {
+      "path": "reports/asset-repair-review/part06-page0147.png",
+      "sha256": "f7f5a29b2efca6c055b95325fe7322da11df42ede5e1751e04087fdbb8760f13"
+    }
+  },
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p0147-l0002-edc33e2cf99f.png",
+    "pdf_page": 147,
+    "pixel_bbox": [
+      369,
+      288,
+      1464,
+      1932
+    ],
+    "pixels": [
+      1095,
+      1644
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "758ee942ddba8c3e20a15430d6e3e17f2769d42b73168ec4b27c7b4ba8689385",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    123,
+    96,
+    488,
+    644
+  ],
+  "source_segments": [],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:2:clause:2.5.4.3"
+  ],
+  "text_offset": 0,
+  "transcription": null,
+  "transcription_status": "not_transcribed"
+}

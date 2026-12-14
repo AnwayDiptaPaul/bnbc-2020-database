@@ -1,0 +1,36 @@
+- [3.14.3 · Interference with Communication](../records/42/4264a26b5babc4be7fa79709ad986837a4089775d6f435a53be1401cab895612.json) · PDF 238
+- [3.14.4 · Requirements for Noise Reduction](../records/ce/ce003b019d30e8f5e340cc32f0ceac909a2b84b0dcb9201610ed913a1f136247.json) · PDF 238
+- [3.14.4.1 · Noise Reduction by Layout and Location: Considerable noise reduction may be](../records/fd/fd5d2cf0264aff97965df597d59cfe7cc57783c91b6eb81d8d553aff5df7a36d.json) · PDF 238
+- [3.14.4.2 · Noise Reduction at Source: In order to suppress the noise at the source](../records/c0/c016d370dba2a9b46cc085d0a3433010dd9dafedbe0673f9b6fa086c6c981f39.json) · PDF 239
+- [3.14.4.3 · Isolator Specifications](../records/e4/e468d3ebbff06a274af21b734e6b06e4a0187a5b554d3ede5d6634d73ec2a3d0.json) · PDF 239
+- [3.14.4.4 · Noise Reduction by Enclosures and Barriers: When the plant is large in which](../records/38/3856fc57e8d1fa08c1a8d23ac1cc743b050b80d16caf81c75e08aab9afdcc0ed.json) · PDF 240
+- [3.15 · Acoustical Requirements of Special Occupancies](../records/5a/5accd2c217eb76c855a051d0aaccf477f80ea92cfe3bc6c5edb3d8cefa80051a.json) · PDF 240
+- [3.15.1 · Susceptible Buildings](../records/bc/bcde2dc582e4196b36a9b4dc63dc5d69ff5018b1e3d73c1688b96e81bc7fdf39.json) · PDF 240
+- [3.15.1.1 · Recording and radio studios](../records/f2/f27fc0ef72273bbf0f6b55eee4b1842146b49b3e4aa09239753651c4eb451723.json) · PDF 240
+- [3.15.1.2 · Research laboratories](../records/dc/dc0f8608e2a4e2155ae65c966982fade713c318dac10949b4022c37475c863fb.json) · PDF 241
+- [3.15.1.3 · Music rooms](../records/58/5845ce538b178bf7db7d8d1f9b3e11b95493294b1b6fa6901efa0a5ac9548517.json) · PDF 241
+- [3.15.1.4 · Libraries](../records/f3/f3a6d85248e731741be033f8984edd9fcab1b1887e946b9913a274c5394e2587.json) · PDF 242
+- [3.15.1.5 · Law courts and council chambers](../records/2a/2a7fff5e680a3e68205cd2fb2e05983e3e2999c4c616397a6789cc6b90949923.json) · PDF 242
+- [3.15.2 · Public Address System](../records/a9/a9a197f3b418df4b1f289af05ee48c4719ea214c6df2f184ad2ad9ca1841b1ae.json) · PDF 242
+- [3.15.2.1 · Design of public address systems shall take care of equipment choice,](../records/d2/d2065a08a33e94c1eee2bed9fe413a1749293e42583d8a3ff724ed84da1581c9.json) · PDF 242
+- [3.15.2.2 · Passenger terminals and other public places equipped with public address](../records/69/6941485fd187a97175424613a9a3e41e0efe5f7c54aa7702843fcf3152567ad7.json) · PDF 242
+- [3.15.2.3 · Reverberation built-up sound level shall not be relied upon. Direct sound shall](../records/19/192d1f0844aa0685cb69011a81464ca0bef3475652d62d4e65e06c19156ee633.json) · PDF 242
+- [3.15.2.4 · Sound levels of the public address system in the areas covered shall be](../records/88/889b6b1a6aeec296fadb55ebfa16b7924f812bfee9751d84efc33fc5c582061d.json) · PDF 242
+- [3.16 · Related References](../records/ac/ac16fc2bcfe896a062eaad47149024d605c78b854afd3f56a92d5c4867f00cc6.json) · PDF 243
+- [3.17 · List of Related Appendices](../records/a0/a0f4615848dbc0660096ccf02bda2fd43d685c22b38f13e4cee5845c881d2776.json) · PDF 243
+- [4.1 · General](../records/68/685e09a25b5af2a7b0448be7b1b08b5bac0a538c0bc83b122446edd7c44dc028.json) · PDF 244
+- [4.1.1 · Purpose](../records/49/49f58bc1912bca315fec2f4cd5dffcb8847aaf5e82388149668125cb85b6a927.json) · PDF 244
+- [4.1.2 · Scope](../records/aa/aaa53cfa4edf9226dbf9f1254c223dfac242788aa3bb3cb9fa42d85146c55b65.json) · PDF 244
+- [4.1.2.1 · The provisions of this Chapter shall apply to the erection, installation, altera](../records/77/77f05a041863cbedfe20b097c666cfed0f6bd165711c5e5ac89e32f8ab88be2f.json) · PDF 244
+- [4.1.2.2 · Additions, alterations, repairs and replacement of equipment or systems shall](../records/7f/7f46a7a1a6f9d0d5b32e403a541f8fb0f2bdbd613de4ff500c718239912750c1.json) · PDF 244
+- [4.1.2.3 · Where, in any specific case, different sections of the Code specify different](../records/01/01b207d407afcc464b123944860ca89b04537aba8be14878d1f2f65515b875bb.json) · PDF 244
+- [4.1.2.4 · It shall be unlawful to install, extend, alter, repair or maintain lift, escalat](../records/54/5401b17b6c17c7a8343f9ae2629a3b829989de9c899292e725ced0a468c2dfc9.json) · PDF 244
+- [4.1.3 · Terminology](../records/66/663e8f2b065798a25b97331a3cce8d56c9b6848badb198305a12bab99de6592d.json) · PDF 244
+- [4.1.4 · Preliminary Design Particulars](../records/97/976ad16cfe7cabd976528dc24f81296320efba69ad5bdcef43b1c49e57bfb440.json) · PDF 257
+- [4.1.4.1 · All relevant aspects of lift, escalator or moving walk installations shall be](../records/ad/ad3fbebe0003454f25e878b20ec96b12983a60b52017532eda12fd17edc8e961.json) · PDF 257
+- [4.1.4.2 · Appropriate steps shall be taken during the planning stage of the building to](../records/11/11a2abdbb5084169d8798544faeb9229d444d3eb53ed8d4c7a72ac7d15bb2d6a.json) · PDF 257
+- [4.1.4.3 · Minimum amount of information to be collected for lifts during such meetings](../records/7b/7ba3c6d338f592c3c836bba4b31a1bb5511a2152cbbb2071ef48693d21f87e5a.json) · PDF 257
+- [4.1.4.4 · Minimum amount of information to be collected for the escalators shall be the](../records/d9/d94d460dfce02643f6d40ee7f2c65c3591bcaa31559c82faf693b65071bdafcf.json) · PDF 258
+- [4.1.4.5 · Minimum amount of information to be collected for the moving walks shall be](../records/4c/4cc50c10dae7af834b43cb614c174b17148f4408a3f5562b943ee225c7afc864.json) · PDF 258
+- [4.1.4.6 · For the safety considerations of lift installations and effective utilization of](../records/09/098fba2be2bcde39fe7a00cd6d50f48002fbf0580d8415e50c05148d60a2e27c.json) · PDF 258
+- [4.1.4.7 · The building plan submitted with the application for seeking permission of](../records/df/df36ef4ba93882e64740734c731121806166243f7271244ebce978f0c0437835.json) · PDF 258

@@ -1,0 +1,213 @@
+{
+  "bbox": [
+    444.36519,
+    160.3016,
+    486.07761,
+    170.2617
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 6,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.157:at:pdf-0839-line-0006",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.157",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.157",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 839,
+  "raw_line_sha256": "a3f263ffd792e10ee70d80e03b71ff890d56858a648afb50f1b7245c0ec11262",
+  "raw_page": "raw/part-06/page-0839.json",
+  "raw_page_sha256": "baac88b468eb659474dc8271981d8ee93ed12c39a574c955d56593530ca67e90",
+  "raw_text": "(6.10.157)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        125.9999,
+        100.1814,
+        341.70801,
+        110.1414
+      ],
+      "line": 2,
+      "text": "(a) For the limit state of yielding under normal stress"
+    },
+    {
+      "bbox": [
+        444.36585,
+        119.5014,
+        486.07916,
+        129.4617
+      ],
+      "line": 3,
+      "text": "(6.10.156)"
+    },
+    {
+      "bbox": [
+        202.43939,
+        130.9104,
+        230.736,
+        141.4704
+      ],
+      "line": 4,
+      "text": "(cid:11) = %"
+    },
+    {
+      "bbox": [
+        125.99724,
+        141.2217,
+        358.02334,
+        151.1817
+      ],
+      "line": 5,
+      "text": "(b) For the limit state of shear yielding under shear stress"
+    },
+    {
+      "bbox": [
+        444.36519,
+        160.3016,
+        486.07761,
+        170.2617
+      ],
+      "line": 6,
+      "text": "(6.10.157)"
+    },
+    {
+      "bbox": [
+        202.56049,
+        171.8739,
+        246.88045,
+        182.9139
+      ],
+      "line": 7,
+      "text": "(cid:11) = 0.6 %"
+    },
+    {
+      "bbox": [
+        125.99608,
+        182.7416,
+        263.11789,
+        192.7016
+      ],
+      "line": 8,
+      "text": "(c) For the limit state of buckling"
+    },
+    {
+      "bbox": [
+        444.36573,
+        203.7416,
+        486.07836,
+        213.7016
+      ],
+      "line": 9,
+      "text": "(6.10.158)"
+    },
+    {
+      "bbox": [
+        202.56033,
+        215.3138,
+        235.60549,
+        226.3538
+      ],
+      "line": 10,
+      "text": "(cid:11) = (cid:5)(cid:29)"
+    },
+    {
+      "bbox": [
+        125.99684,
+        224.7416,
+        155.12291,
+        234.7016
+      ],
+      "line": 11,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        143.8795,
+        245.7416,
+        403.31328,
+        255.7016
+      ],
+      "line": 12,
+      "text": "= buckling stress for the section as determined by analysis, MPa."
+    },
+    {
+      "bbox": [
+        130.43938,
+        258.2906,
+        138.27111,
+        265.8506
+      ],
+      "line": 13,
+      "text": "(cid:5)(cid:29)"
+    },
+    {
+      "bbox": [
+        125.99883,
+        266.7416,
+        451.95666,
+        276.7016
+      ],
+      "line": 14,
+      "text": "Some constrained local yielding is permitted adjacent to areas that remain elastic."
+    },
+    {
+      "bbox": [
+        125.99934,
+        302.5016,
+        306.72231,
+        312.4616
+      ],
+      "line": 15,
+      "text": "10.9 Evaluation of Existing Structures"
+    },
+    {
+      "bbox": [
+        125.9999,
+        324.4616,
+        485.95862,
+        334.4216
+      ],
+      "line": 16,
+      "text": "This Section applies to the evaluation of the strength and stiffness under static vertical"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0839-l0006-f579c76990a8.png",
+    "pdf_page": 839,
+    "pixel_bbox": [
+      367,
+      408,
+      1506,
+      559
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "8021bdae47e1425c958801edfea1e97ed343db76324df67104a93b4a57876f14",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    136.3016,
+    501.84,
+    186.2617
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.8.3.3"
+  ],
+  "transcription_status": "not_transcribed"
+}

@@ -1,0 +1,1 @@
+- [The design strength of anchors shall equal or exceed the largest required](../../../records/10/10321b7bd6c6b9a956c4cd02152ec826096a25dcaf5ea94114dc2981a27b70ee.json) · PDF 1264

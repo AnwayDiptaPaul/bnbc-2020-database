@@ -1,0 +1,1 @@
+- [Orange B 47 · Electrical cable](../../../records/92/92a067746c958ff3e0d5e7b4faeaf7c58d327e0d86d57d330ff43fb4ddf5b22e.json) · PDF 477

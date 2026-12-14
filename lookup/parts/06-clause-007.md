@@ -1,0 +1,36 @@
+- [2.5.2.1 · General principles](../records/38/3871c308eada3363574cdbe3738f962537ba981e331da420944d89b10b019145.json) · PDF 137
+- [2.5.2.2 · Characteristics of Earthquake Resistant Buildings](../records/1a/1aae9d9bee19256deb1bd3c4f813f9d4d9d24f67c6e5619404e560060a99ce80.json) · PDF 138
+- [2.5.3 · Investigation and Assessment of Site Conditions](../records/ac/ac85c4fe325bf81a24fb526c4e3797991d194cddad33e4f36c404295847c8582.json) · PDF 140
+- [2.5.3.1 · Site investigation](../records/02/02a8960a2716fcf125c919315655975d2bcf35be3ca5b31a3f1e00f22d481236.json) · PDF 140
+- [2.5.3.2 · Site classification](../records/5e/5e1523abf14852d20c4ce57a6f3ad7df07b42ecfef3011da7e652b1e20ceefbb.json) · PDF 141
+- [2.5.4 · Earthquake Ground Motion](../records/81/8155553bf5050741f67319b93b304ed39f96b00b99fee5f84f03aba163334e21.json) · PDF 144
+- [2.5.4.1 · Regional seismicity](../records/0f/0fb70547a782b85710242092ca3daf747c368cbc0270e402d5123393f5c1ef5a.json) · PDF 144
+- [2.5.4.2 · Seismic zoning](../records/3c/3c694274c114cff258963156d91294844f4d2812288982ad7d561ba9661b4623.json) · PDF 144
+- [2.5.4.3 · Design response spectrum](../records/0f/0f896258e754351fa287253bc7d1a363f702bb749095448bfbd68767e07d4378.json) · PDF 144
+- [2.5.5 · Building Categories](../records/02/02bdf8ca1c3087bca5dbe70430a42e05a9540c17d62cd727ecad1dd7ab987ea9.json) · PDF 149
+- [2.5.5.1 · Importance factor](../records/04/0400f0fb6722dc732b9bfa72b713f8780729eab729ec7a90098f935ea256292f.json) · PDF 149
+- [2.5.5.2 · Seismic design category](../records/b4/b42de6f948a382746fc60d2b70405c18701a5b70bc3039d59287b7c2c0ee07e0.json) · PDF 150
+- [2.5.5.3 · Building irregularity](../records/11/114128488271eb452e631cbb71cc46156eaee9c28ab25be0bfa5f2d9d054d8eb.json) · PDF 150
+- [2.5.5.3.1 · Plan irregularity: Following are the different types of irregularities](../records/77/7711c166aeed7671219241f7d363fa54b3e2bba74bd89a4d69adcaeab86b0d2a.json) · PDF 150
+- [2.5.5.3.2 · Vertical Irregularity: Following are different types of irregularities](../records/61/6105af5df75487f70775236950c0c8053dd4adee26551c1fd9d928f6de3660c8.json) · PDF 151
+- [2.5.5.4 · Type of structural systems](../records/c1/c1c9698f1b3145ee067cd981d7fc06464686de81fe99f05714eeeea560b66f5f.json) · PDF 152
+- [2.5.5.5 · Combination of structural systems](../records/78/786ea7671dbc69743b62fc0e4f1adeb87056252ee3caf7b80bb97029e0a99d01.json) · PDF 157
+- [2.5.5.5.1 · Combinations of Structural Systems in Different Directions: Different](../records/8b/8b101d8540d8c03ebb64220f6a0430057d57c4744c1468e591056a549c569868.json) · PDF 157
+- [2.5.5.5.2 · Combinations of Structural Systems in the Same Direction: Where](../records/1c/1c4064910806f1fa3bfdcfd08c8c5d2a167800fa47b8258e2bcf353d92ab7a76.json) · PDF 158
+- [2.5.5.6 · Provisions for sing System Overstrength Factor, Ω(cid:2)](../records/c8/c8a9fe937bf27963e356758d67825ce5bb60e04eb9503057568d0eb5d484af7d.json) · PDF 158
+- [2.5.5.6.1 · Combinations of Elements Supporting Discontinuous Walls or](../records/28/28717aa3454af2781f2dbdc5e1dd824297708604cebf3fed89e96f73e41a0e07.json) · PDF 158
+- [2.5.5.6.2 · Increase in Forces Due to Irregularities for Seismic Design Category D.](../records/e7/e721d9a2beb05add8e790d7d0007003aab39755df3e50faf903b91649dd7f655.json) · PDF 158
+- [2.5.5.6.3 · Collector Elements Requiring Load Combinations with Overstrength](../records/f8/f83fd4152a66c51d734382166807e542ef0f3362a8216477e855a07d9686361c.json) · PDF 158
+- [2.5.5.6.4 · Batter Piles.](../records/aa/aafd8f4f77ed4bb1bf006d5344eae1aeeb16a3403cbcb5f708f7128f6f81b909.json) · PDF 159
+- [2.5.6 · Static Analysis Procedure](../records/5e/5e6d58f5439ea06f7597c678790e3c86e9c4b529240039dcd59042aaafda346f.json) · PDF 159
+- [2.5.7 · Equivalent Static Analysis](../records/bc/bc78033340c7c6ad30ba154e66d671a6c9283d936d10b5534e3d7ce7027ab23f.json) · PDF 159
+- [2.5.7.1 · Design base shear](../records/9a/9a063c6d7e6790a123ec87391bbe513811c74095021905cfcc3bcbaa5e711bb8.json) · PDF 159
+- [2.5.7.2 · Building period](../records/0c/0c3a109251200232da99a6b442fa1480ea35e6ccc50579dd470017d82dfdf991.json) · PDF 160
+- [2.5.7.3 · Seismic weight](../records/45/45f299de0fedd5c18f1f050501a7debca25f1907a3b14f014c1238383bda87ae.json) · PDF 161
+- [2.5.7.4 · Vertical distribution of lateral forces](../records/8b/8bcbc37d49099a31bdf3a798dbebbb09fbfa0bbab5b0046146e2ff17e1828dba.json) · PDF 162
+- [2.5.7.5 · Storey shear and its horizontal distribution](../records/9e/9e29cac31958e50c079b5427a994c68bf262fd2f92b0c116ff71d255b038e23a.json) · PDF 162
+- [2.5.7.6 · Horizontal torsional moments](../records/5d/5d0692edc7dc7a1bd7746b740a19c509fdea4c1aa841bd677c417ce5810a38d6.json) · PDF 163
+- [2.5.7.6.1 · In-built torsional effects: When there is in-built eccentricity between](../records/03/03cbacbaa9786b6bdc55dda415f2e925fdc4cb5d84d82556ae88eb68874dbaa6.json) · PDF 163
+- [2.5.7.6.2 · Accidental torsional effects: In order to account for uncertainties in](../records/8b/8bc58e17967e7588cf51f632d1e7445391b05cf661db563802a633bbe8c54b4d.json) · PDF 163
+- [2.5.7.6.3 · Design for torsional effects: The torsional design moment at a given](../records/a9/a93f931a274760c2756265145677a3f7c88855368a209d188b0174848d79765a.json) · PDF 164
+- [2.5.7.7 · Deflection and storey drift](../records/5a/5a33d8a541c2867afe7cc588d8e7c719883d21c645abd33245ce882b90b57e8a.json) · PDF 164

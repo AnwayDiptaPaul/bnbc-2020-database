@@ -1,0 +1,1 @@
+- [The modification factor for edge effect for a single anchor or group of anchors](../../../records/34/343d745931cc156a66a874fba7c87b5712cdd7c532db958802123a9ec17667a0.json) · PDF 1290

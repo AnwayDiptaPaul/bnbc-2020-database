@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    125.99936,
+    485.0217,
+    481.77165,
+    494.9817
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p04:figure:4.4.8:at:pdf-0068-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "4.4.8",
+  "official_reference_id": "bnbc:2020:p04:figure:4.4.8",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 4,
+  "pdf_page": 68,
+  "raw_line_sha256": "18d69f980bab2ced2a563ec27c83c459118e92a883d32fe3d179056d2985bbc5",
+  "raw_page": "raw/part-04/page-0068.json",
+  "raw_page_sha256": "7c499c4feb59c5cb419f0653a9d539557339c6ad5615ca148e81ccc82460dfd1",
+  "raw_text": "Figure 4.4.8 Typical diagram for fire protection in different water supply zones of a",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p04/figure-p0068-l0002-62a55897acd1.png",
+    "pdf_page": 68,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "4061f73cd06ff69752f5aaf0f3c2a2e2af8b54b359571162ecfac2174dcde175",
+    "source_pdf_sha256": "424375fd72f2db6f01111398a41fb13c88d841323299c34d3d49bdba53464a05",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p04",
+  "source_pdf_sha256": "424375fd72f2db6f01111398a41fb13c88d841323299c34d3d49bdba53464a05",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p04:chapter:4:clause:4.6.2.1"
+  ],
+  "text_offset": 0
+}

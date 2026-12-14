@@ -1,0 +1,70 @@
+{
+  "label": "Figure 6.2.21",
+  "pdf_page": 131,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/03/p0131.webp",
+  "h_over_D": [
+    1,
+    7,
+    25
+  ],
+  "rows": [
+    [
+      "square, normal to face",
+      "all",
+      1.3,
+      1.4,
+      2.0
+    ],
+    [
+      "square, diagonal",
+      "all",
+      1.0,
+      1.1,
+      1.5
+    ],
+    [
+      "hexagonal or octagonal",
+      "all",
+      1.0,
+      1.2,
+      1.4
+    ],
+    [
+      "round, D√qz > 5.3",
+      "moderately smooth",
+      0.5,
+      0.6,
+      0.7
+    ],
+    [
+      "round, D√qz > 5.3",
+      "rough D′/D = 0.02",
+      0.7,
+      0.8,
+      0.9
+    ],
+    [
+      "round, D√qz > 5.3",
+      "very rough D′/D = 0.08",
+      0.8,
+      1.0,
+      0.2
+    ],
+    [
+      "round, D√qz ≤ 5.3",
+      "all",
+      0.7,
+      0.8,
+      1.2
+    ]
+  ],
+  "notes": [
+    "Force is parallel to wind and based on area projected normal to wind. Linear interpolation in h/D is permitted.",
+    "D is the circular diameter or least horizontal dimension of the other listed shapes at the applicable elevation, in metres. D′ is protrusion depth, H is height and qz is velocity pressure in N/m².",
+    "The visible very-rough value at h/D=25 is 0.2. Preserve that printed value and review applicability before use."
+  ],
+  "reconciled_grid": "layout/03/p0131-grid-01.json",
+  "grid_review": "The grid mixes the round and hexagonal descriptions and combines the rough and very rough coefficients. The rendered table separates all seven rows, restores the symbols and confirms the printed 0.2.",
+  "verification": "Read all rows, three height ratios, roughness conditions, formula symbols and notes from the image."
+}

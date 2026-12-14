@@ -1,0 +1,42 @@
+# bnbc-part-07
+
+- [Notices and Signs](../records/a9/a937e838cc6085c9917f52bc2fc9df3cb14da4537589d8526fb54ed070dc92c0.json) · `bnbc:2020:p07:chapter:1:clause:1.7.8`
+- [Opening in Walls](../records/90/90402f7eea7604d5af5ba46ec250894f448b5b843092d9ec31c2e6e28456a1f9.json) · `bnbc:2020:p07:chapter:3:clause:3.5.4`
+- [Openings and Holes](../records/f5/f5e09b5e8e0655b8f6dadbcdc4aa908ee28d9ba0ea63e341b28eee8065086ed3.json) · `bnbc:2020:p07:chapter:3:clause:3.6.5`
+- [Operating and Maintenance Manuals](../records/41/418863c40ff85aa41fd40b58bc2207f25b84e301d8d6cac5461cfe826d37ef11.json) · `bnbc:2020:p07:chapter:5:clause:5.8`
+- [Organizational structure](../records/9a/9acf86f509aa371690d0ea19297beb6f0687546eaf3183bc4390f2420693d026.json) · `bnbc:2020:p07:chapter:1:clause:1.4.5.1`
+- [Other Precautions](../records/61/616e5a9e40ed5002e2df064cbc4279e8cdd69b162ae04fa398c130fdf2db57ad.json) · `bnbc:2020:p07:chapter:3:clause:3.10.5.3`
+- [Overhang, Slopes and Cavities](../records/55/552e556df8776acc90d7b0167dcb70ae649b0b255725b653ed9ac4f2e52fb010.json) · `bnbc:2020:p07:chapter:3:clause:3.3.6`
+- [Painting](../records/2e/2ed267b7ed4dacdd38dd2f60dc36af238ce48a8fdebbfa70a675e4593d2e879b.json) · `bnbc:2020:p07:chapter:3:clause:3.13.5.1`
+- [Paints, Varnishes, Thinners, Bitumen and Road Tar](../records/78/786b6cc37ca5f336a6eb9f61d1c2d82b11dae622b393f93a6fe4fe488b75f8de.json) · `bnbc:2020:p07:chapter:2:clause:2.2.4.2`
+- [Particle Board](../records/43/439a19cc1fbb28afeb9a39c7603ec4154d7bec19acf2a1abd51d1ef0ea46f66e.json) · `bnbc:2020:p07:chapter:2:clause:2.2.1.5`
+- [Pavements](../records/4f/4ff9769eb579e4e5a39f1214e218895684b6326803dcecaa0f073585f6d57e53.json) · `bnbc:2020:p07:chapter:3:clause:3.13.5.3`
+- [Plastic and Rubber sheets](../records/7c/7c6ce4840a08bc9640757a6cf59d48d9ef2270bb228333e2d55e787a528ada6a.json) · `bnbc:2020:p07:chapter:2:clause:2.2.4.1`
+- [Platforms](../records/ab/ab9791a6e8b72937c0a3b1d1fede045d96d612e04b228760be1984663176ef13.json) · `bnbc:2020:p07:chapter:3:clause:3.6.3`
+- [Polishing](../records/32/321711eba66ee30edc2de1faf0284c3d6fe3b17adb501bf514b6a9c5e41bdfaa.json) · `bnbc:2020:p07:chapter:3:clause:3.13.5.2`
+- [Post fault maintenance](../records/7d/7dc9d89caa9b15a231e9e048da796c657f387e391dbc054d4a7aad16457b3dd8.json) · `bnbc:2020:p07:chapter:5:clause:5.7.1.2`
+- [Precast Reinforced Concrete](../records/38/38fd77eb3f2a86060c30d979870bb815d1ef83043d1e0f912aea3b7757da2e84.json) · `bnbc:2020:p07:chapter:4:clause:4.2.5.8`
+- [Precautions During Demolotion](../records/06/06bc10ff7bbf9ef8a4134dc47416fccf3cc425195d0af4f675352be67cf3a3e6.json) · `bnbc:2020:p07:chapter:4:clause:4.2`
+- [Precautions prior to Demolition](../records/8d/8d3f5d934d104809928c3b362246516207e3ae001bb6e493ff8a63cb707f37d0.json) · `bnbc:2020:p07:chapter:4:clause:4.1.4`
+- [Preconstruction Phase](../records/45/450fe42496fead2c1e87d392a0eac0c8b2a67785ee78fd6ca5cd337e39e603f6.json) · `bnbc:2020:p07:chapter:1:clause:1.4.4`
+- [Preconstruction Phase (a)](../records/f6/f6177d0dd1ba02d6d1d09a41355821f1cfbcba020f7941f6030692f1d1f8d4fe.json) · `bnbc:2020:p07:chapter:1:clause:1.4.4:marker:a:pdf-0009-line-0007`
+- [Preconstruction Phase (b)](../records/9a/9a22d2e070cbf6da11444b7556cf9622b06b65b364551c9065a0f701b44b4779.json) · `bnbc:2020:p07:chapter:1:clause:1.4.4:marker:b:pdf-0009-line-0008`
+- [Preconstruction Phase (c)](../records/6d/6d09a6d93852ce633ca7c07b0131dc1311c3db85309314ec62fb563d5a4841d7.json) · `bnbc:2020:p07:chapter:1:clause:1.4.4:marker:c:pdf-0009-line-0009`
+- [Preconstruction Phase (d)](../records/cc/cc81c45329766ad81e498e85c546b3708e430676aaf29965e7a29922b8620755.json) · `bnbc:2020:p07:chapter:1:clause:1.4.4:marker:d:pdf-0009-line-0010`
+- [Preconstruction Phase (e)](../records/08/08b763ef4705f8a349c959ba1fe44178702ad7946c4f8615b7c0f89e87092cc0.json) · `bnbc:2020:p07:chapter:1:clause:1.4.4:marker:e:pdf-0009-line-0012`
+- [Preconstruction Phase (f)](../records/2b/2badf66aa1a467ab971b50b7ad9bb78d33cdaab2d713b4ade5e2c1c3b8496cb2.json) · `bnbc:2020:p07:chapter:1:clause:1.4.4:marker:f:pdf-0009-line-0015`
+- [Preconstruction Phase (g)](../records/e1/e143694657188e67ba0991624ad6f3ed7bf48cbcebfeb1a5e53652900509580a.json) · `bnbc:2020:p07:chapter:1:clause:1.4.4:marker:g:pdf-0009-line-0016`
+- [Preconstruction Phase (h)](../records/36/3612b2b40c43c3ee3dc226f922be0f4f9ea11a18a74e9580814c2cad89d86fa8.json) · `bnbc:2020:p07:chapter:1:clause:1.4.4:marker:h:pdf-0009-line-0017`
+- [Preliminary Procedure](../records/cf/cfc35df9c604f831165770a6e892a9636edcd0decc6698b0e692e3e8a073c88c.json) · `bnbc:2020:p07:chapter:4:clause:4.1`
+- [Prestressed Concrete](../records/45/4584fe09ac0a686d1fd5845d148fa7ec9c4ab4b6e5d3579b75dc969ff0973634.json) · `bnbc:2020:p07:chapter:3:clause:3.12.5`
+- [Prestressed Concrete](../records/38/38b2fa8b94e8fc7849cb7d6764555b2681f24c56a8c1f809861e8ae1bca7c009.json) · `bnbc:2020:p07:chapter:3:clause:3.7.2`
+- [Prevention of Cracks](../records/25/2598fa48d08777761ffc284a310d609d95ddad8ed737e52e98a4d71964d7d7cf.json) · `bnbc:2020:p07:chapter:5:clause:5.9`
+- [Professional Services and Responsibilities](../records/32/322f22128d294a716b20a6770b04fe47ddb36b383732c3093ba22995a5c76b30.json) · `bnbc:2020:p07:chapter:1:clause:1.5.2`
+- [Projection from Walls](../records/96/963a8194990314ddd6112657537121ee6116f329d6a7231bcef05554a102346e.json) · `bnbc:2020:p07:chapter:3:clause:3.5.5`
+- [Protection from Sound Pollution](../records/f2/f2222f6e7555a8de7a16f976edac732da83cb3235264df5697491ead543551a7.json) · `bnbc:2020:p07:chapter:1:clause:1.8.4`
+- [Protection from Sound Pollution (a)](../records/97/97f1ea365a5c670bc055c82822a7b954fb6b068a9d7d52dacee622e7adda476e.json) · `bnbc:2020:p07:chapter:1:clause:1.8.4:marker:a:pdf-0021-line-0003`
+- [Protection from Sound Pollution (b)](../records/30/308e9eeaf26a89e456f5c783ca15791599c1155e47833730c7888bd00e5a0caa.json) · `bnbc:2020:p07:chapter:1:clause:1.8.4:marker:b:pdf-0021-line-0009`
+- [Protection of Adjoining Property](../records/68/68c1368c6a7afc324aa89e859f58b56dbd98a7d4d6e4b192b533af2f7db230c0.json) · `bnbc:2020:p07:chapter:4:clause:4.1.3`
+- [Protection of Air Quality from Obnoxious Emissions](../records/08/081d1b2a8eefcb0e8427900aa1acf5f5aa998c39db30291f78f2342862cb3691.json) · `bnbc:2020:p07:chapter:1:clause:1.8.3`
+- [Protection of Existing Drainage Systems and Utilities](../records/38/3865345152355c1c300f4d9d71b56639908aff9ab03fe20b7ee77b46360a26f3.json) · `bnbc:2020:p07:chapter:1:clause:1.8.1`
+- [Protection of Public](../records/12/122be02f565d231d026c4fab65fc30330b3a4941fc6e8a5e201e097e289f1c57.json) · `bnbc:2020:p07:chapter:4:clause:4.1.5`

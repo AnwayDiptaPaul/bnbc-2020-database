@@ -1,0 +1,223 @@
+{
+  "bbox": [
+    449.28143,
+    204.4616,
+    486.0742,
+    214.4216
+  ],
+  "classification_basis": "right_aligned_or_standalone_three_level_equation_tag",
+  "conditions_status": "not_fully_transcribed",
+  "coordinate_system": "top_left_pdf_points",
+  "extraction_status": "source_formula_band_unreviewed",
+  "kind": "equation",
+  "latex": null,
+  "line": 8,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:equation:6.10.55:at:pdf-0804-line-0008",
+  "occurrence_type": "numbered_equation_candidate",
+  "official_id": "6.10.55",
+  "official_reference_id": "bnbc:2020:p06:equation:6.10.55",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "part": 6,
+  "pdf_page": 804,
+  "raw_line_sha256": "00e751257476d1158a33ebf9c39ff3d0d28d34b01d8fb52e1f6bde14560637bc",
+  "raw_page": "raw/part-06/page-0804.json",
+  "raw_page_sha256": "507c6c287e0ae48d39046ed01a64de387772cb52fa32d84c12731b1ac38187d1",
+  "raw_text": "(6.10.55)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_context": [
+    {
+      "bbox": [
+        143.99664,
+        117.7014,
+        455.30693,
+        127.6617
+      ],
+      "line": 3,
+      "text": "beams and girders are restrained against rotation about their longitudinal axis."
+    },
+    {
+      "bbox": [
+        144.00106,
+        139.7817,
+        486.0613,
+        149.7417
+      ],
+      "line": 4,
+      "text": "The following terms are common to the Equations in this Chapter except where noted:"
+    },
+    {
+      "bbox": [
+        159.12067,
+        161.7417,
+        486.09034,
+        171.7017
+      ],
+      "line": 5,
+      "text": "= lateral-torsional buckling modification factor for non-uniform moment diagrams"
+    },
+    {
+      "bbox": [
+        144.00006,
+        173.1507,
+        154.27993,
+        183.7107
+      ],
+      "line": 6,
+      "text": "(cid:25)(cid:2)"
+    },
+    {
+      "bbox": [
+        144.00006,
+        177.7016,
+        364.02801,
+        187.6617
+      ],
+      "line": 7,
+      "text": "when both ends of the unsupported segment are braced"
+    },
+    {
+      "bbox": [
+        449.28143,
+        204.4616,
+        486.0742,
+        214.4216
+      ],
+      "line": 8,
+      "text": "(6.10.55)"
+    },
+    {
+      "bbox": [
+        259.4407,
+        208.097,
+        299.00575,
+        216.617
+      ],
+      "line": 9,
+      "text": "(cid:20)(cid:21).Ì\" Ýš"
+    },
+    {
+      "bbox": [
+        198.00166,
+        216.3602,
+        382.4779,
+        228.3602
+      ],
+      "line": 10,
+      "text": "(cid:25)(cid:2) = J(cid:28) — 3.0"
+    },
+    {
+      "bbox": [
+        225.96044,
+        221.177,
+        332.6927,
+        229.697
+      ],
+      "line": 11,
+      "text": "(cid:21).Ì\" ÝšÁ×\"ÞÁ˜\"ßÁ×\"à"
+    },
+    {
+      "bbox": [
+        143.99271,
+        231.4616,
+        173.11868,
+        241.4216
+      ],
+      "line": 12,
+      "text": "Where,"
+    },
+    {
+      "bbox": [
+        218.39986,
+        250.3016,
+        486.09886,
+        260.2616
+      ],
+      "line": 13,
+      "text": "= absolute value of maximum moment in the unbraced segment, N-"
+    },
+    {
+      "bbox": [
+        187.19946,
+        261.8216,
+        213.30271,
+        272.9138
+      ],
+      "line": 14,
+      "text": "(cid:23)mm(cid:28) (cid:26)&"
+    },
+    {
+      "bbox": [
+        204.12045,
+        288.3416,
+        485.89039,
+        298.3016
+      ],
+      "line": 15,
+      "text": "= absolute value of moment at quarter point of the unbraced segment,"
+    },
+    {
+      "bbox": [
+        187.19946,
+        299.9138,
+        213.29181,
+        313.3016
+      ],
+      "line": 16,
+      "text": "(cid:23) N-?mm"
+    },
+    {
+      "bbox": [
+        204.47972,
+        336.3416,
+        470.76194,
+        346.3016
+      ],
+      "line": 17,
+      "text": "= absolute value of moment at centerline of the unbraced segment,"
+    },
+    {
+      "bbox": [
+        187.19961,
+        347.9138,
+        213.29223,
+        361.3016
+      ],
+      "line": 18,
+      "text": "(cid:23) N-!mm"
+    }
+  ],
+  "source_crop": {
+    "path": "assets/p06/equation-p0804-l0008-1a5c1a0629ef.png",
+    "pdf_page": 804,
+    "pixel_bbox": [
+      367,
+      541,
+      1506,
+      692
+    ],
+    "pixels": [
+      1139,
+      151
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "cc2de7d873f88945b6d1850f5e72e5055be92b2c7cd913b7847552e0235dd84a",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    122.4,
+    180.4616,
+    501.84,
+    230.4216
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.6.1"
+  ],
+  "transcription_status": "not_transcribed"
+}

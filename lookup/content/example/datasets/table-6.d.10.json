@@ -1,0 +1,81 @@
+{
+  "label": "Table 6.D.10",
+  "pdf_page": 1181,
+  "source_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_page_image": "../pages/24/p1181.webp",
+  "columns": [
+    "group",
+    "material",
+    "m/s min",
+    "m/s max",
+    "ft/s min",
+    "ft/s max"
+  ],
+  "rows": [
+    [
+      "soil",
+      "sand, dry silt and fine-grained topsoil",
+      200,
+      1000,
+      650,
+      3300
+    ],
+    [
+      "soil",
+      "alluvium",
+      500,
+      2000,
+      1650,
+      6600
+    ],
+    [
+      "soil",
+      "compacted clays, clayey gravel and dense clayey sand",
+      1000,
+      2500,
+      3300,
+      8200
+    ],
+    [
+      "soil",
+      "loess",
+      250,
+      750,
+      800,
+      2450
+    ],
+    [
+      "rock",
+      "slate and shale",
+      2500,
+      5000,
+      8200,
+      16400
+    ],
+    [
+      "rock",
+      "sandstone",
+      1500,
+      5000,
+      4900,
+      16400
+    ],
+    [
+      "rock",
+      "granite",
+      4000,
+      6000,
+      13100,
+      19700
+    ],
+    [
+      "rock",
+      "sound limestone",
+      5000,
+      10000,
+      16400,
+      32800
+    ]
+  ],
+  "verification": "Checked both systems and all eight rows. The published imperial limits are approximate conversions."
+}

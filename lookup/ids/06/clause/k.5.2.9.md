@@ -1,0 +1,1 @@
+- [Where anchor reinforcement is developed in accordance with Sec. 8.3 on both](../../../records/9b/9b17fc91bd8455524e7092c0799c908c090a3b1359f6cd2e57542c2b3fe0efaa.json) · PDF 1280

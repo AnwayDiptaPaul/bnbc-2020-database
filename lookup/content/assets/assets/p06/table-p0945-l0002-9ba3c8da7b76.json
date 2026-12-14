@@ -1,0 +1,472 @@
+{
+  "bbox": [
+    129.71982,
+    100.4214,
+    445.78714,
+    110.3814
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "explicit_caption_separator",
+  "continuation_status": "not_inferred_requires_source_reconciliation",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "grid_alternatives_unreviewed",
+  "grid_alternatives": [
+    {
+      "bbox": [
+        125.288,
+        116.67,
+        485.28,
+        632.4
+      ],
+      "cell_bboxes": [
+        [
+          [
+            125.288,
+            116.66999999999999,
+            129.0,
+            140.33999999999997
+          ],
+          [
+            129.0,
+            116.66999999999999,
+            481.79999999999995,
+            140.33999999999997
+          ],
+          [
+            481.79999999999995,
+            116.66999999999999,
+            485.28,
+            140.33999999999997
+          ]
+        ],
+        [
+          [
+            125.288,
+            140.33999999999997,
+            485.28,
+            200.04000000000002
+          ],
+          null,
+          null
+        ],
+        [
+          [
+            125.288,
+            200.04000000000002,
+            485.28,
+            277.20000000000005
+          ],
+          null,
+          null
+        ],
+        [
+          [
+            125.288,
+            277.20000000000005,
+            485.28,
+            355.8
+          ],
+          null,
+          null
+        ],
+        [
+          [
+            125.288,
+            355.8,
+            485.28,
+            429.24
+          ],
+          null,
+          null
+        ],
+        [
+          [
+            125.288,
+            429.24,
+            485.28,
+            540.6
+          ],
+          null,
+          null
+        ],
+        [
+          [
+            125.288,
+            540.6,
+            485.28,
+            632.4
+          ],
+          null,
+          null
+        ]
+      ],
+      "method": "pdfplumber_line_grid",
+      "numeric_use": "prohibited",
+      "review_status": "unreviewed",
+      "rows": [
+        [
+          "",
+          "SECTION 5 – WELDED JOINTS TRANSVERSE TO DIRECTION OF STRESS",
+          ""
+        ],
+        [
+          "",
+          null,
+          null
+        ],
+        [
+          "5.2",
+          null,
+          null
+        ],
+        [
+          "5.3",
+          null,
+          null
+        ],
+        [
+          "",
+          null,
+          null
+        ],
+        [
+          "5.5",
+          null,
+          null
+        ],
+        [
+          "5.6",
+          null,
+          null
+        ]
+      ]
+    }
+  ],
+  "headers": null,
+  "identity_reconciliation": {
+    "case_id": "A36-03",
+    "classification": "caption_candidate",
+    "kind": "table",
+    "occurrence_id": "bnbc:2020:p06:table:6.10.14b:at:pdf-0945-line-0002-char-0000",
+    "policy_sha256": "464a74ed0bf6480a960a6f8cfdbc92df2822122886ce22c8e528959f9d8b2fc3",
+    "reason": "Caption/formula is a source definition or explicitly repeated source expression.",
+    "review_scope": "source identity/layout only; all values/conditions unreviewed"
+  },
+  "kind": "table",
+  "line": 2,
+  "logical_rows": null,
+  "notes": null,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:table:6.10.14b:at:pdf-0945-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.10.14b",
+  "official_reference_id": "bnbc:2020:p06:table:6.10.14b",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 945,
+  "raw_line_sha256": "6b806e4eb9309c88e116045f8b6178eaa33d9ad0685a70e44c6c6693f525f8f3",
+  "raw_page": "raw/part-06/page-0945.json",
+  "raw_page_sha256": "70e1d10e3a3c36675b02de45a1b34e0a18ce8a794e83a5a495ab84ff30580549",
+  "raw_text": "Table 6.10.14b: Fatigue Design Parameters (Illustrated Typical Examples)",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/table-p0945-l0002-9ba3c8da7b76.png",
+    "pdf_page": 945,
+    "pixel_bbox": [
+      361,
+      247,
+      1506,
+      1891
+    ],
+    "pixels": [
+      1145,
+      1644
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "de5e0814152df79a2f1251a2b1e71427ffa031d349c78f75b7f12742437b2c86",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    120.4,
+    82.4214,
+    501.84,
+    630.0215
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:10:clause:10.17.5"
+  ],
+  "spatial_tokens": [
+    {
+      "bbox": [
+        214.6751,
+        82.4214,
+        249.67517,
+        83.8923
+      ],
+      "text": "evsjv‡`k"
+    },
+    {
+      "bbox": [
+        252.96102,
+        82.4214,
+        281.41336,
+        83.8923
+      ],
+      "text": "†M‡RU,"
+    },
+    {
+      "bbox": [
+        284.64322,
+        82.4214,
+        319.6894,
+        83.8923
+      ],
+      "text": "AwZwi³,"
+    },
+    {
+      "bbox": [
+        323.04502,
+        82.4214,
+        355.57699,
+        83.8923
+      ],
+      "text": "†deªæqvwi"
+    },
+    {
+      "bbox": [
+        358.80484,
+        82.4214,
+        372.12938,
+        83.8923
+      ],
+      "text": "11,"
+    },
+    {
+      "bbox": [
+        375.36942,
+        82.4214,
+        397.26076,
+        83.8923
+      ],
+      "text": "2021"
+    },
+    {
+      "bbox": [
+        460.45446,
+        82.4214,
+        485.89293,
+        83.8923
+      ],
+      "text": "3993"
+    },
+    {
+      "bbox": [
+        129.71982,
+        100.4214,
+        154.05769,
+        110.3814
+      ],
+      "text": "Table"
+    },
+    {
+      "bbox": [
+        156.60405,
+        100.4214,
+        195.67531,
+        110.3814
+      ],
+      "text": "6.10.14b:"
+    },
+    {
+      "bbox": [
+        198.24512,
+        100.4214,
+        230.02494,
+        110.3814
+      ],
+      "text": "Fatigue"
+    },
+    {
+      "bbox": [
+        232.45123,
+        100.4214,
+        261.26262,
+        110.3814
+      ],
+      "text": "Design"
+    },
+    {
+      "bbox": [
+        263.41562,
+        100.4214,
+        312.76402,
+        110.3814
+      ],
+      "text": "Parameters"
+    },
+    {
+      "bbox": [
+        315.25707,
+        100.4214,
+        363.63096,
+        110.3814
+      ],
+      "text": "(Illustrated"
+    },
+    {
+      "bbox": [
+        366.14388,
+        100.4214,
+        398.43199,
+        110.3814
+      ],
+      "text": "Typical"
+    },
+    {
+      "bbox": [
+        400.9521,
+        100.4214,
+        445.78714,
+        110.3814
+      ],
+      "text": "Examples)"
+    },
+    {
+      "bbox": [
+        130.3199,
+        124.1817,
+        175.17847,
+        134.1417
+      ],
+      "text": "SECTION"
+    },
+    {
+      "bbox": [
+        177.72123,
+        124.1817,
+        182.69176,
+        134.1417
+      ],
+      "text": "5"
+    },
+    {
+      "bbox": [
+        185.28144,
+        124.1817,
+        190.25197,
+        134.1417
+      ],
+      "text": "–"
+    },
+    {
+      "bbox": [
+        192.84164,
+        124.1817,
+        237.1002,
+        134.1417
+      ],
+      "text": "WELDED"
+    },
+    {
+      "bbox": [
+        239.64296,
+        124.1817,
+        275.89107,
+        134.1417
+      ],
+      "text": "JOINTS"
+    },
+    {
+      "bbox": [
+        278.40399,
+        124.1817,
+        345.63637,
+        134.1417
+      ],
+      "text": "TRANSVERSE"
+    },
+    {
+      "bbox": [
+        348.12593,
+        124.1817,
+        362.46035,
+        134.1417
+      ],
+      "text": "TO"
+    },
+    {
+      "bbox": [
+        365.04643,
+        124.1817,
+        422.74527,
+        134.1417
+      ],
+      "text": "DIRECTION"
+    },
+    {
+      "bbox": [
+        425.28813,
+        124.1817,
+        439.16236,
+        134.1417
+      ],
+      "text": "OF"
+    },
+    {
+      "bbox": [
+        441.72858,
+        124.1817,
+        478.93668,
+        134.1417
+      ],
+      "text": "STRESS"
+    },
+    {
+      "bbox": [
+        128.9999,
+        207.3416,
+        141.53065,
+        217.3016
+      ],
+      "text": "5.2"
+    },
+    {
+      "bbox": [
+        128.9999,
+        339.4616,
+        141.53065,
+        349.4216
+      ],
+      "text": "5.3"
+    },
+    {
+      "bbox": [
+        128.9999,
+        436.5415,
+        141.53065,
+        446.5015
+      ],
+      "text": "5.5"
+    },
+    {
+      "bbox": [
+        128.9999,
+        616.0615,
+        141.53065,
+        626.0215
+      ],
+      "text": "5.6"
+    }
+  ],
+  "text_offset": 0,
+  "units": null
+}

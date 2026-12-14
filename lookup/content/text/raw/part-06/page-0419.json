@@ -1,0 +1,1775 @@
+{
+  "clean_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3467\n’kU = Factored shear force on critical section of two-way slab action due to\ngravity loads, N, Sec 8.3.12\n’k(cid:4) = Factored horizontal shear in a story, N, Sec 6.3\n(cid:27) = Uniform load, Sec 6.5.8\n(cid:27)‡(cid:2) = Density (unit weight) of normal weight concrete or equilibrium\ndensity of light weight concrete, kg/m3, Sections 6.1, 6.2\n(cid:27)k = Factored load per unit length of beam or one way slab, Sec 6.1\n(cid:11) = Wind load, or related internal moments and forces, Sec 6.2\nŸ = Shorter overall dimension of rectangular part of cross section, mm,\nSec 6.5\n= Longer overall dimension of rectangular part of cross section, mm,\nSec 6.5\n(cid:5) = Distance from centroidal axis of gross section, neglecting\nreinforcement, to tension face, mm, Sections 6.2, 6.4\nu = Angle defining the orientation of reinforcement, Sections 6.4, I.3.3\nu(cid:2) = Coefficient defining the relative contribution of concrete strength to\nnominal wall shear strength, Sec 8.3.6\nu` = Ratio of flexural stiffness of beam section to flexural stiffness of a\nwidth of slab bounded laterally by centerlines of adjacent panels\n(if any) on each side of the beam, Sections 6.2, 6.4.2, 6.5.6, 6.5.8\nu`f = Average value of u`for all beams on edges of a panel, Sec 6.2\nu`(cid:28) = u`in direction of ‡1, Sec 6.5\nu`q = u`in direction of ‡q, Sec 6.5\nu g = Angle between the axis of a strut and the bars in the i-th layer of\nreinforcement crossing that strut, Sec I.3.3\nu(cid:4) = Constant used to compute ’(cid:2) in slabs and footings, Sec 6.4\nuM = Ratio of flexural stiffness of shear head arm to that of the\nsurrounding composite slab section, Sec 6.4.10\n† = Ratio of long to short dimensions: clear spans for two-way slabs, Sec\n6.2.5 sides of column, concentrated load or reaction area, Sec 6.4.10;\nor sides of a footing, Sections 6.2, 6.4, 6.8.4\nBNBC 2020 Part VI Chapter 6",
+  "cleanup_transformations": [],
+  "coordinate_system": "pdf_points_top_left",
+  "extractor": {
+    "pdfminer.six": "20251230",
+    "pdfplumber": "0.11.9"
+  },
+  "height": 792.0,
+  "lines": [
+    {
+      "bbox": [
+        214.67011,
+        71.8923,
+        485.88263,
+        83.8923
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            214.67011,
+            71.8923,
+            485.88263,
+            83.8923
+          ],
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0,
+          "text": "evsjv‡`k†M‡RU,AwZwi³,†deªæqvwi11,20213467"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "GHLYTB+SutonnyMJ",
+          "size": 12.0
+        }
+      ],
+      "line": 1,
+      "margin_candidate": "gazette_header_font_and_position",
+      "text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3467"
+    },
+    {
+      "bbox": [
+        131.3999,
+        113.03358,
+        484.27642,
+        123.59358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            113.04078,
+            137.61307,
+            123.00078
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "’"
+        },
+        {
+          "bbox": [
+            135.2399,
+            115.11678,
+            144.38503,
+            122.07678
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "kU"
+        },
+        {
+          "bbox": [
+            160.7999,
+            113.03358,
+            484.27642,
+            123.59358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Factoredshearforceoncriticalsectionoftwo-wayslabactiondueto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 2,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 60,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 2,
+      "margin_candidate": null,
+      "text": "’kU = Factored shear force on critical section of two-way slab action due to"
+    },
+    {
+      "bbox": [
+        173.8799,
+        127.07358,
+        292.76202,
+        137.63358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            127.07358,
+            292.76202,
+            137.63358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "gravityloads,N,Sec8.3.12"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 24,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 3,
+      "margin_candidate": null,
+      "text": "gravity loads, N, Sec 8.3.12"
+    },
+    {
+      "bbox": [
+        131.3999,
+        146.99358,
+        380.96531,
+        157.55358
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            147.00078,
+            137.61307,
+            156.96078
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "’"
+        },
+        {
+          "bbox": [
+            135.2399,
+            149.07678,
+            143.1624,
+            156.03678
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "k(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)"
+        },
+        {
+          "bbox": [
+            160.7999,
+            146.99358,
+            380.96531,
+            157.55358
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Factoredhorizontalshearinastory,N,Sec6.3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 41,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 4,
+      "margin_candidate": null,
+      "text": "’k(cid:4) = Factored horizontal shear in a story, N, Sec 6.3"
+    },
+    {
+      "bbox": [
+        131.3999,
+        167.03348,
+        276.56309,
+        177.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            167.04068,
+            138.74635,
+            177.00068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            160.7999,
+            167.03348,
+            276.56309,
+            177.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Uniformload,Sec6.5.8"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 21,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 5,
+      "margin_candidate": null,
+      "text": "(cid:27) = Uniform load, Sec 6.5.8"
+    },
+    {
+      "bbox": [
+        131.3999,
+        187.07348,
+        484.33282,
+        197.63348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            187.08068,
+            141.86148,
+            197.04068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)‡"
+        },
+        {
+          "bbox": [
+            141.8399,
+            189.15668,
+            145.34802,
+            196.11668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            160.7999,
+            187.07348,
+            484.33282,
+            197.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Density(unitweight)ofnormalweightconcreteorequilibrium"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 9,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 55,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 6,
+      "margin_candidate": null,
+      "text": "(cid:27)‡(cid:2) = Density (unit weight) of normal weight concrete or equilibrium"
+    },
+    {
+      "bbox": [
+        173.8799,
+        198.51668,
+        423.92109,
+        211.55348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            200.99348,
+            343.93674,
+            211.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "densityoflightweightconcrete,kg/m"
+        },
+        {
+          "bbox": [
+            343.9199,
+            198.51668,
+            347.76841,
+            205.47668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            347.7599,
+            200.99348,
+            423.92109,
+            211.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": ",Sections6.1,6.2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 49,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 7,
+      "margin_candidate": null,
+      "text": "density of light weight concrete, kg/m3, Sections 6.1, 6.2"
+    },
+    {
+      "bbox": [
+        131.3999,
+        221.03348,
+        450.32514,
+        231.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            221.04068,
+            138.74635,
+            231.00068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)(cid:27)"
+        },
+        {
+          "bbox": [
+            138.1199,
+            223.11668,
+            142.62836,
+            230.07668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "k"
+        },
+        {
+          "bbox": [
+            160.7999,
+            221.03348,
+            450.32514,
+            231.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Factoredloadperunitlengthofbeamoronewayslab,Sec6.1"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 51,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 8,
+      "margin_candidate": null,
+      "text": "(cid:27)k = Factored load per unit length of beam or one way slab, Sec 6.1"
+    },
+    {
+      "bbox": [
+        131.3999,
+        241.07348,
+        435.20669,
+        251.63348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            241.08068,
+            140.84392,
+            251.04068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)(cid:11)"
+        },
+        {
+          "bbox": [
+            160.7999,
+            241.07348,
+            435.20669,
+            251.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Windload,orrelatedinternalmomentsandforces,Sec6.2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 8,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 50,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 9,
+      "margin_candidate": null,
+      "text": "(cid:11) = Wind load, or related internal moments and forces, Sec 6.2"
+    },
+    {
+      "bbox": [
+        131.3999,
+        260.99348,
+        484.32786,
+        271.55348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            261.00068,
+            136.68855,
+            270.96068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "Ÿ"
+        },
+        {
+          "bbox": [
+            160.7999,
+            260.99348,
+            484.32786,
+            271.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Shorteroveralldimensionofrectangularpartofcrosssection,mm,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 59,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 10,
+      "margin_candidate": null,
+      "text": "Ÿ = Shorter overall dimension of rectangular part of cross section, mm,"
+    },
+    {
+      "bbox": [
+        173.8799,
+        275.03348,
+        205.03997,
+        285.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            275.03348,
+            205.03997,
+            285.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Sec6.5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 11,
+      "margin_candidate": null,
+      "text": "Sec 6.5"
+    },
+    {
+      "bbox": [
+        160.7999,
+        295.07348,
+        484.32916,
+        305.63348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            160.7999,
+            295.07348,
+            484.32916,
+            305.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Longeroveralldimensionofrectangularpartofcrosssection,mm,"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 58,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 12,
+      "margin_candidate": null,
+      "text": "= Longer overall dimension of rectangular part of cross section, mm,"
+    },
+    {
+      "bbox": [
+        173.8799,
+        308.99348,
+        205.03997,
+        319.55348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            308.99348,
+            205.03997,
+            319.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "Sec6.5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 6,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 13,
+      "margin_candidate": null,
+      "text": "Sec 6.5"
+    },
+    {
+      "bbox": [
+        136.5599,
+        329.03348,
+        484.24934,
+        339.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            136.5599,
+            331.11668,
+            139.61648,
+            338.07668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)(cid:5)"
+        },
+        {
+          "bbox": [
+            160.7999,
+            329.03348,
+            484.24934,
+            339.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Distancefromcentroidalaxisofgrosssection,neglecting"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 52,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 14,
+      "margin_candidate": null,
+      "text": "(cid:5) = Distance from centroidal axis of gross section, neglecting"
+    },
+    {
+      "bbox": [
+        173.8799,
+        343.07348,
+        406.1702,
+        353.63348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            343.07348,
+            406.1702,
+            353.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "reinforcement,totensionface,mm,Sections6.2,6.4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 46,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 15,
+      "margin_candidate": null,
+      "text": "reinforcement, to tension face, mm, Sections 6.2, 6.4"
+    },
+    {
+      "bbox": [
+        131.3999,
+        362.98772,
+        467.61369,
+        374.02772
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            362.98772,
+            138.01131,
+            374.02772
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": "u"
+        },
+        {
+          "bbox": [
+            160.7999,
+            362.99348,
+            467.61369,
+            373.55348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Angledefiningtheorientationofreinforcement,Sections6.4,I.3.3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 61,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 16,
+      "margin_candidate": null,
+      "text": "u = Angle defining the orientation of reinforcement, Sections 6.4, I.3.3"
+    },
+    {
+      "bbox": [
+        131.3999,
+        383.03348,
+        484.28696,
+        393.59348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            383.04068,
+            137.36455,
+            393.00068
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "u"
+        },
+        {
+          "bbox": [
+            137.3999,
+            385.11668,
+            140.90802,
+            392.07668
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            160.7999,
+            383.03348,
+            484.28696,
+            393.59348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Coefficientdefiningtherelativecontributionofconcretestrengthto"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 7,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 63,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 17,
+      "margin_candidate": null,
+      "text": "u(cid:2) = Coefficient defining the relative contribution of concrete strength to"
+    },
+    {
+      "bbox": [
+        173.8799,
+        397.07348,
+        343.15971,
+        407.63348
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            397.07348,
+            343.15971,
+            407.63348
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "nominalwallshearstrength,Sec8.3.6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 33,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 18,
+      "margin_candidate": null,
+      "text": "nominal wall shear strength, Sec 8.3.6"
+    },
+    {
+      "bbox": [
+        131.3999,
+        416.99338,
+        484.30713,
+        427.55338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            417.00058,
+            137.36455,
+            426.96058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "u"
+        },
+        {
+          "bbox": [
+            136.7999,
+            419.07658,
+            140.96797,
+            426.03658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "`"
+        },
+        {
+          "bbox": [
+            160.7999,
+            416.99338,
+            484.30713,
+            427.55338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Ratioofflexuralstiffnessofbeamsectiontoflexuralstiffnessofa"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 60,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 19,
+      "margin_candidate": null,
+      "text": "u` = Ratio of flexural stiffness of beam section to flexural stiffness of a"
+    },
+    {
+      "bbox": [
+        173.8799,
+        431.03338,
+        484.29735,
+        441.59338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            431.03338,
+            484.29735,
+            441.59338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "widthofslabboundedlaterallybycenterlinesofadjacentpanels"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 20,
+      "margin_candidate": null,
+      "text": "width of slab bounded laterally by centerlines of adjacent panels"
+    },
+    {
+      "bbox": [
+        173.8799,
+        445.07338,
+        456.20985,
+        455.63338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            445.07338,
+            456.20985,
+            455.63338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "(ifany)oneachsideofthebeam,Sections6.2,6.4.2,6.5.6,6.5.8"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 56,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 21,
+      "margin_candidate": null,
+      "text": "(if any) on each side of the beam, Sections 6.2, 6.4.2, 6.5.6, 6.5.8"
+    },
+    {
+      "bbox": [
+        131.3999,
+        464.99338,
+        441.56306,
+        475.55338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            465.00058,
+            137.36455,
+            474.96058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "u"
+        },
+        {
+          "bbox": [
+            136.7999,
+            467.07658,
+            147.49534,
+            474.03658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "`f"
+        },
+        {
+          "bbox": [
+            160.7999,
+            464.99338,
+            248.23412,
+            475.55338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Averagevalueof"
+        },
+        {
+          "bbox": [
+            250.4399,
+            465.00058,
+            256.40454,
+            474.96058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "u"
+        },
+        {
+          "bbox": [
+            255.8399,
+            467.07658,
+            260.00796,
+            474.03658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "`"
+        },
+        {
+          "bbox": [
+            260.6399,
+            464.99338,
+            441.56306,
+            475.55338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "forallbeamsonedgesofapanel,Sec6.2"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 3,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 2,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 48,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 22,
+      "margin_candidate": null,
+      "text": "u`f = Average value of u`for all beams on edges of a panel, Sec 6.2"
+    },
+    {
+      "bbox": [
+        131.3999,
+        485.03338,
+        292.04002,
+        495.59338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            485.04058,
+            137.36455,
+            495.00058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "u"
+        },
+        {
+          "bbox": [
+            136.7999,
+            487.11658,
+            145.02208,
+            494.07658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "`(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)(cid:28)"
+        },
+        {
+          "bbox": [
+            160.7999,
+            485.03338,
+            168.67323,
+            495.59338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            173.8799,
+            485.04058,
+            179.84454,
+            495.00058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "u"
+        },
+        {
+          "bbox": [
+            179.2799,
+            487.11658,
+            183.44796,
+            494.07658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "`"
+        },
+        {
+          "bbox": [
+            184.0799,
+            485.03338,
+            252.57052,
+            495.59338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "indirectionof‡"
+        },
+        {
+          "bbox": [
+            250.65418,
+            485.56234,
+            256.44916,
+            492.04234
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.48,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            256.4399,
+            485.03338,
+            292.04002,
+            495.59338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": ",Sec6.5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.48
+        },
+        {
+          "characters": 10,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 2,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 22,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 23,
+      "margin_candidate": null,
+      "text": "u`(cid:28) = u`in direction of ‡1, Sec 6.5"
+    },
+    {
+      "bbox": [
+        131.3999,
+        505.07338,
+        292.52002,
+        515.63338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            505.08058,
+            137.36455,
+            515.04058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "u"
+        },
+        {
+          "bbox": [
+            136.7999,
+            507.15658,
+            145.02208,
+            514.11658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "`q"
+        },
+        {
+          "bbox": [
+            160.7999,
+            505.07338,
+            168.67323,
+            515.63338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "="
+        },
+        {
+          "bbox": [
+            173.8799,
+            505.08058,
+            179.84454,
+            515.04058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "u"
+        },
+        {
+          "bbox": [
+            179.2799,
+            507.15658,
+            183.44796,
+            514.11658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "`"
+        },
+        {
+          "bbox": [
+            184.0799,
+            505.07338,
+            247.03652,
+            515.63338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "indirectionof"
+        },
+        {
+          "bbox": [
+            249.2399,
+            505.08058,
+            252.38128,
+            515.04058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "‡"
+        },
+        {
+          "bbox": [
+            252.3599,
+            507.15658,
+            256.38208,
+            514.11658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "q"
+        },
+        {
+          "bbox": [
+            256.9199,
+            505.07338,
+            292.52002,
+            515.63338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": ",Sec6.5"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 4,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 3,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 21,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 24,
+      "margin_candidate": null,
+      "text": "u`q = u`in direction of ‡q, Sec 6.5"
+    },
+    {
+      "bbox": [
+        131.3999,
+        524.99338,
+        484.15382,
+        535.55338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            525.00058,
+            137.36455,
+            534.96058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "u"
+        },
+        {
+          "bbox": [
+            137.3999,
+            527.07658,
+            139.83822,
+            534.03658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "g"
+        },
+        {
+          "bbox": [
+            160.7999,
+            524.99338,
+            424.90823,
+            535.55338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Anglebetweentheaxisofastrutandthebarsinthe"
+        },
+        {
+          "bbox": [
+            425.64134,
+            525.00058,
+            431.80418,
+            534.9605
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.95991,
+          "text": "i"
+        },
+        {
+          "bbox": [
+            431.7598,
+            524.99338,
+            484.15382,
+            535.55338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "-thlayerof"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.95991
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 53,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 25,
+      "margin_candidate": null,
+      "text": "u g = Angle between the axis of a strut and the bars in the i-th layer of"
+    },
+    {
+      "bbox": [
+        173.8799,
+        539.03338,
+        363.68471,
+        549.59338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            539.03338,
+            363.68471,
+            549.59338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "reinforcementcrossingthatstrut,SecI.3.3"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 39,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 26,
+      "margin_candidate": null,
+      "text": "reinforcement crossing that strut, Sec I.3.3"
+    },
+    {
+      "bbox": [
+        131.3999,
+        558.35338,
+        429.56334,
+        568.91338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            558.36058,
+            137.36455,
+            568.32058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "u"
+        },
+        {
+          "bbox": [
+            137.3999,
+            560.43658,
+            140.76214,
+            567.39658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)(cid:4)"
+        },
+        {
+          "bbox": [
+            160.7999,
+            558.35338,
+            290.50566,
+            568.91338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Constantusedtocompute"
+        },
+        {
+          "bbox": [
+            292.6799,
+            558.36058,
+            298.89307,
+            568.32058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "’"
+        },
+        {
+          "bbox": [
+            296.5199,
+            560.43658,
+            300.02802,
+            567.39658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)(cid:2)"
+        },
+        {
+          "bbox": [
+            302.2799,
+            558.35338,
+            429.56334,
+            568.91338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "inslabsandfootings,Sec6.4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 14,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 2,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 47,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 27,
+      "margin_candidate": null,
+      "text": "u(cid:4) = Constant used to compute ’(cid:2) in slabs and footings, Sec 6.4"
+    },
+    {
+      "bbox": [
+        131.3999,
+        577.31338,
+        484.30596,
+        587.87338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            577.32058,
+            137.36455,
+            587.28058
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96,
+          "text": "u"
+        },
+        {
+          "bbox": [
+            137.3999,
+            579.39658,
+            141.32483,
+            586.35658
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96,
+          "text": "M"
+        },
+        {
+          "bbox": [
+            160.7999,
+            577.31338,
+            484.30596,
+            587.87338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Ratioofflexuralstiffnessofshearheadarmtothatofthe"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 6.96
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 9.96
+        },
+        {
+          "characters": 50,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 28,
+      "margin_candidate": null,
+      "text": "uM = Ratio of flexural stiffness of shear head arm to that of the"
+    },
+    {
+      "bbox": [
+        173.8799,
+        590.27338,
+        383.12481,
+        600.83338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            590.27338,
+            383.12481,
+            600.83338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "surroundingcompositeslabsection,Sec6.4.10"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 41,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 29,
+      "margin_candidate": null,
+      "text": "surrounding composite slab section, Sec 6.4.10"
+    },
+    {
+      "bbox": [
+        131.3999,
+        609.34762,
+        479.00693,
+        620.38762
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            131.3999,
+            609.34762,
+            138.07743,
+            620.38762
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04,
+          "text": "†"
+        },
+        {
+          "bbox": [
+            160.7999,
+            609.35338,
+            479.00693,
+            619.91338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "=Ratiooflongtoshortdimensions:clearspansfortwo-wayslabs,Sec"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 59,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        },
+        {
+          "characters": 1,
+          "font": "GGKQBV+CambriaMath",
+          "size": 11.04
+        }
+      ],
+      "line": 30,
+      "margin_candidate": null,
+      "text": "† = Ratio of long to short dimensions: clear spans for two-way slabs, Sec"
+    },
+    {
+      "bbox": [
+        173.8799,
+        622.31338,
+        484.3511,
+        632.87338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            622.31338,
+            484.3511,
+            632.87338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "6.2.5sidesofcolumn,concentratedloadorreactionarea,Sec6.4.10;"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 60,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 31,
+      "margin_candidate": null,
+      "text": "6.2.5 sides of column, concentrated load or reaction area, Sec 6.4.10;"
+    },
+    {
+      "bbox": [
+        173.8799,
+        635.27338,
+        364.16734,
+        645.83338
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            173.8799,
+            635.27338,
+            364.16734,
+            645.83338
+          ],
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56,
+          "text": "orsidesofafooting,Sections6.2,6.4,6.8.4"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 39,
+          "font": "GGKQBV+CambriaMath",
+          "size": 10.56
+        }
+      ],
+      "line": 32,
+      "margin_candidate": null,
+      "text": "or sides of a footing, Sections 6.2, 6.4, 6.8.4"
+    },
+    {
+      "bbox": [
+        126.0,
+        667.01206,
+        486.001,
+        677.01206
+      ],
+      "font_runs": [
+        {
+          "bbox": [
+            126.0,
+            667.01206,
+            486.001,
+            677.01206
+          ],
+          "font": "Times-Roman",
+          "size": 10.0,
+          "text": "BNBC2020PartVIChapter6"
+        }
+      ],
+      "fonts": [
+        {
+          "characters": 22,
+          "font": "Times-Roman",
+          "size": 10.0
+        }
+      ],
+      "line": 33,
+      "margin_candidate": "repeated_bnbc_footer",
+      "text": "BNBC 2020 Part VI Chapter 6"
+    }
+  ],
+  "page_disposition": "text_present",
+  "part": 6,
+  "pdf_page": 419,
+  "printed_page_label": null,
+  "printed_page_status": "not_reviewed",
+  "raw_character_stream": " evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3467   ’kU =Factored shear force on critical section of two-way slab action due to gravity loads, N, Sec 8.3.12 ’k(cid:4) =Factored horizontal shear in a story, N, Sec 6.3 (cid:27) =Uniform load, Sec 6.5.8  (cid:27)‡(cid:2) =Density (unit weight) of normal weight concrete or equilibrium density of light weight concrete, kg/m3, Sections 6.1, 6.2 (cid:27)k =Factored load per unit length of beam or one way slab, Sec 6.1 (cid:11) =Wind load, or related internal moments and forces, Sec 6.2 Ÿ =Shorter overall dimension of rectangular part of cross section, mm, Sec 6.5   =Longer overall dimension of rectangular part of cross section, mm, Sec 6.5  (cid:5) =Distance from centroidal axis of gross section, neglecting reinforcement, to tension face, mm, Sections 6.2, 6.4 u =Angle defining the orientation of reinforcement, Sections 6.4, I.3.3  u(cid:2) =Coefficient defining the relative contribution of concrete strength to nominal wall shear strength, Sec 8.3.6 u` =Ratio of flexural stiffness of beam section to flexural stiffness of a width of slab bounded laterally by centerlines of adjacent panels (if any) on each side of the beam, Sections 6.2, 6.4.2, 6.5.6, 6.5.8  u`f =Average value of u`for all beams on edges of a panel, Sec 6.2 u`(cid:28) =u`in direction of ‡1, Sec 6.5 u`q =u`in direction of ‡q, Sec 6.5 ug =Angle between the axis of a strut and the bars in the i-th layer of reinforcement crossing that strut, Sec I.3.3  u(cid:4) =Constant used to compute ’(cid:2) in slabs and footings, Sec 6.4 uM =Ratio of flexural stiffness of shear head arm to that of the surrounding composite slab section, Sec 6.4.10 † =Ratio of long to short dimensions: clear spans for two-way slabs, Sec    6.2.5 sides of column, concentrated load or reaction area, Sec 6.4.10; or sides of a footing, Sections 6.2, 6.4, 6.8.4 BNBC 2020Part VIChapter 6",
+  "raw_text": "evsjv‡`k †M‡RU, AwZwi³, †deªæqvwi 11, 2021 3467\n’kU = Factored shear force on critical section of two-way slab action due to\ngravity loads, N, Sec 8.3.12\n’k(cid:4) = Factored horizontal shear in a story, N, Sec 6.3\n(cid:27) = Uniform load, Sec 6.5.8\n(cid:27)‡(cid:2) = Density (unit weight) of normal weight concrete or equilibrium\ndensity of light weight concrete, kg/m3, Sections 6.1, 6.2\n(cid:27)k = Factored load per unit length of beam or one way slab, Sec 6.1\n(cid:11) = Wind load, or related internal moments and forces, Sec 6.2\nŸ = Shorter overall dimension of rectangular part of cross section, mm,\nSec 6.5\n= Longer overall dimension of rectangular part of cross section, mm,\nSec 6.5\n(cid:5) = Distance from centroidal axis of gross section, neglecting\nreinforcement, to tension face, mm, Sections 6.2, 6.4\nu = Angle defining the orientation of reinforcement, Sections 6.4, I.3.3\nu(cid:2) = Coefficient defining the relative contribution of concrete strength to\nnominal wall shear strength, Sec 8.3.6\nu` = Ratio of flexural stiffness of beam section to flexural stiffness of a\nwidth of slab bounded laterally by centerlines of adjacent panels\n(if any) on each side of the beam, Sections 6.2, 6.4.2, 6.5.6, 6.5.8\nu`f = Average value of u`for all beams on edges of a panel, Sec 6.2\nu`(cid:28) = u`in direction of ‡1, Sec 6.5\nu`q = u`in direction of ‡q, Sec 6.5\nu g = Angle between the axis of a strut and the bars in the i-th layer of\nreinforcement crossing that strut, Sec I.3.3\nu(cid:4) = Constant used to compute ’(cid:2) in slabs and footings, Sec 6.4\nuM = Ratio of flexural stiffness of shear head arm to that of the\nsurrounding composite slab section, Sec 6.4.10\n† = Ratio of long to short dimensions: clear spans for two-way slabs, Sec\n6.2.5 sides of column, concentrated load or reaction area, Sec 6.4.10;\nor sides of a footing, Sections 6.2, 6.4, 6.8.4\nBNBC 2020 Part VI Chapter 6",
+  "review_status": "unreviewed",
+  "rotation": 0,
+  "schema_version": 1,
+  "source_id": "bnbc:2020:p06",
+  "source_pdf": "Sources/BNBC_2020_Part-VI.pdf",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "width": 612.0
+}

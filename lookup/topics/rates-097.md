@@ -1,0 +1,42 @@
+# rates
+
+- [PWD item 675 · 1/2" x 2.5" nut-bolt](../records/e9/e9089933f677372d2b501d837e3ec97d0f81f357f07eda6c783175d775ec5253.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:10`
+- [PWD item 676 · Sliding door lock](../records/8b/8b95596bcf158cc513d60a0ed090dede7646ea7a90dd89029e2470ab6d8b0f99.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:11`
+- [PWD item 677 · Sliding door show lock](../records/9d/9d8625820cdcf0fdca51f8a6f3caa1c53dd3e0d1cc13900123088d5209965956.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:12`
+- [PWD item 678 · Sliding door /window wheel](../records/52/52493bc9761238eae8f0c3857ccabc2ddac2f42ce98ba2e8746dc14d9e062fff.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:13`
+- [PWD item 679 · Sliding door /window Mohiar](../records/31/31961f52c625ad73c8d19d95b27a1f19e7f70e4c9deabb9b16f29250ea9f7c6e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:14`
+- [PWD item 68 · Hire charge of vibratory hammer for driving sheet pile](../records/70/70a05fa464e907e155b1ab5b78bb18e5a3c42b34f357b6194e45fd5c053a01a9.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:13`
+- [PWD item 680 · Sliding Neoprene](../records/40/40fccb6edabfa987531ee0fa0ae92abb0f87a9aa002eee05ea2eb2e9abb0106d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:15`
+- [PWD item 681 · Sealant](../records/ff/ff9891d9de5d14efd0939e024cc74fccf2cab5a58b073fb5d70d51c7f37e0d7a.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:16`
+- [PWD item 682 · Sliding window key lock](../records/68/6853199f627deb1e1ceeda7731680a0ee80712a9b306e6684825d2a673923037.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:17`
+- [PWD item 683 · Bolts and Screws including sealants](../records/db/dbb94ee79a98940338296219295110829ef65eaf91c31cf95f76134baa7b9e5d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:18`
+- [PWD item 684 · 4-bar hinge](../records/50/50ae4439ed67deed3bdf5c9a81fb46db314c93e79eaa80528d08ec4354cbf085.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:19`
+- [PWD item 685 · Casement handle](../records/f5/f59349244383ac0ce0c11941604bf46b433f4cd73677805d9bc179f000899c0e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:20`
+- [PWD item 686 · Rivet](../records/99/9905c6beb56cef02f34c9c679a754bab70f156520c96e5fd99f2fe25f9005a86.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:21`
+- [PWD item 687 · Rivets (normal)](../records/67/675dba4ce3be772cd9980e247e6f0ff7ca6ed86b6681670feb889a23cbf3f7d2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:22`
+- [PWD item 688 · S.S. screws](../records/6c/6ccd64e147f7de81966d719050513925bdb18dff58d760efa341203e36b86a4b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:23`
+- [PWD item 689 · Screws](../records/61/6175a0fef74c532071414e22c41aacde0e55693e0f79a1b5c5a5206d42e10463.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:24`
+- [PWD item 69 · Hire charge of air compressor for auger boring](../records/d6/d6730d0135a9d3aeca3f92e2ef4b74de831b9b1f96274fc46fa4908d1c7c62dd.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:14`
+- [PWD item 690 · 5 mm tinted glass](../records/b7/b7d59dd0f0082565ed5407e99fdfca7d8958cea0d9cdd2dc9cf48a774831abe2.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:25`
+- [PWD item 691 · 5 mm tinted tempered glass](../records/b0/b03f2bc0c9a638b776579ce944dd54833ffb76a4cb44cd54fda4620db5050833.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:26`
+- [PWD item 692 · 5 mm clear glass](../records/e3/e38ac6b0115e06748401f189a79036500661bdeeefaff48a85f00cf0aaa38deb.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:27`
+- [PWD item 693 · 5 mm clear tempered glass](../records/59/5941592d4594486b846b713a21b91cd334c6854159c0c96bea2c36ad0e96e7ad.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:28`
+- [PWD item 694 · 5 mm ambushed glass](../records/27/275f7d47dbe52ac1b7bf8414d9fea92ea1f236f59d646593128327135d3945ad.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:29`
+- [PWD item 695 · 5 mm reflective glass](../records/ef/ef529175e6aaf9d3bedaba6c799e599eacaa4e025788bdb6699fad14d8476481.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:30`
+- [PWD item 696 · 5 mm reflective tempered glass](../records/94/94b90614de9c1f7d4c388d32b5460ba994a2b79b2a3ac6772d455c1be6f0d55b.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:31`
+- [PWD item 697 · 6 mm clear glass](../records/0f/0fb73db6b933c21ca70791314d6d0cde34b1672bd20ecc0beaeee9752eb01d75.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:32`
+- [PWD item 698 · 6 mm clear tempered glass](../records/13/1393c5f7e5a74e684c9fb57a0527313c84440bb03e4a53193e37bc45c11ef845.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:33`
+- [PWD item 699 · 6 mm ambushed glass](../records/ca/cadfca8cb4e407e04f7732e00b5a7f0c93ed37d0ce3045e3d4ca32b78bf06d17.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:34`
+- [PWD item 7 · Semi skilled technician](../records/e1/e14e93a991ed8b58743fd4110a386b28a31f35376bd629db255f0279c751bb6e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0014:table:1:row:16`
+- [PWD item 70 · Hire charge of concreting equipment for auger boring](../records/5e/5e4ffd27d429f3c7ac3555510ed2729ed7125498dde8e764418c357446ee521d.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:15`
+- [PWD item 700 · 6 mm reflective glass](../records/0e/0e6cc01f99fd9cde0052a3d155c2f5502bbd9554dfa049e64aaa8f1372bdeef4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:35`
+- [PWD item 701 · 6 mm reflective tempered glass](../records/1c/1c3eb7a02290c9daf2f309711d5c28717c807b44f0447c22441d1494cab07d54.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:36`
+- [PWD item 702 · 6 mm low-E clear glass](../records/be/be05462b45208fec519a14f7e309d878c883e669c6013a8aa7241cb7729c34a4.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:37`
+- [PWD item 703 · 6 mm low-E clear tempered glass](../records/86/8655eb1eb8ec547375f68845a72bf4e5f2081f076993afb5fafcf7b5d91ea5dd.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:38`
+- [PWD item 704 · 8 mm clear glass](../records/f7/f71675a9a9c20f3c1835b2f3f616cfe067bf6c2ea6fba16ad99919dde58cc37e.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:39`
+- [PWD item 705 · 8 mm clear tempered glass](../records/c2/c25251c062fc5c4ab8c3d2c8300f4fab65e7ff84a5e90fea5b0c203ff77b33b8.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:40`
+- [PWD item 706 · 8 mm low-E clear glass](../records/53/5361b42892574c3a5ec336255437f79eb27256deb762ce51717f27dce230d432.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:41`
+- [PWD item 707 · 8 mm low-E clear tempered glass](../records/e5/e53ccb5cc2c47dd762f8105fb026f5263c1f599d55c647b934589970ce437305.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:42`
+- [PWD item 708 · 10 mm clear glass](../records/ee/ee8f57e6b62854118999a59646ebaf31297fe4f0b2147edad793aa69d6436203.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0036:table:1:row:43`
+- [PWD item 709 · 10 mm clear tempered glass](../records/9b/9bd960132413d1594ebad4e576b348c5e5bd824570e788a48c2357a3d4e77e83.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0037:table:1:row:3`
+- [PWD item 71 · Hire charge of generator for auger boring](../records/9b/9b4ca523e8427cb099b509c7b81bbb27236305584ebff3e03581f261268b2a56.json) · `related-PWDSoR2022-Revised-2.3.23-Website:pdf:0016:table:1:row:16`

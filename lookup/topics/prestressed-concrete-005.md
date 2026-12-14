@@ -1,0 +1,42 @@
+# prestressed-concrete
+
+- [General](../records/c0/c08c7dd7ca714199f90d6c78f67dfb81aae8ecdb7b7351e0d0410b7dcb13f70d.json) · `bnbc:2020:p06:chapter:9:clause:9.26.1.1`
+- [General](../records/17/177321156ea57b6fd60f431c8ff127841d8934d7a533242e2800e8d663291ed9.json) · `bnbc:2020:p06:chapter:9:clause:9.26.2.1`
+- [General](../records/34/3491af0c3700f5dfe98886999c50e8de85950f526b4fd654247ff0b4a7334da9.json) · `bnbc:2020:p06:chapter:9:clause:9.27.1`
+- [General](../records/d3/d373930dc35ea34df5ea8d0ddf9a3b4a9df14e0c96b0fee1d272699b9f7effd1.json) · `bnbc:2020:p06:chapter:9:clause:9.27.3.1`
+- [General](../records/e1/e1e08511050319ff006e33443758cbf1aa0188636af62f29eb0b37f32e6ffbcb.json) · `bnbc:2020:p06:chapter:9:clause:9.27.4.1`
+- [General](../records/e7/e73aa9fdcafad3d880e9ed0cf6334618113e39107558cf1ae310735e40d695c5.json) · `bnbc:2020:p06:chapter:9:clause:9.27.5.1`
+- [General](../records/9f/9fc7d9590cdeaf107eff69554f22d5e86498b790159f5a67ea17d46ee7f95fa9.json) · `bnbc:2020:p06:chapter:9:clause:9.4.1`
+- [General one](../records/30/3055f78522017abd048048590b83574a57fc79bff096dbc5b442b8c78f517d40.json) · `bnbc:2020:p06:chapter:9:clause:9.13.3`
+- [General one Design](../records/fd/fdcbd3b9a7fe470714e050cc008c6631b843804dcfe36d6015dd9dec39ec60ea.json) · `bnbc:2020:p06:chapter:9:clause:9.15.3`
+- [General one Design for Groups of Monostrand Tendons in Beams and](../records/9d/9d32a01c989f5dc049d2df4be94b86db501f405e3fb50b4b46dad6b46836670d.json) · `bnbc:2020:p06:chapter:9:clause:9.14.3`
+- [General one Design for Slab Tendons](../records/1f/1fe4f663a80cd464b7307c17b01c70fc6551aba48de8fcdf3a086e5b8882cb8a.json) · `bnbc:2020:p06:chapter:9:clause:9.14.2`
+- [General-zone reinforcement shall be provided where required to](../records/1b/1bd1ae1b81949665ec1fd345fee31fc2a6c770d63fc04206b2dc0b67dce6ceaf.json) · `bnbc:2020:p06:chapter:9:clause:9.13.3.2`
+- [Grout for Bonded Tendons](../records/bf/bfc44ad5b5a89d28b4813b04b21d8fcf27a348584c0c672745615634d885e569.json) · `bnbc:2020:p06:chapter:9:clause:9.20.3`
+- [Grout shall be mixed in equipment capable of continuous mechanical](../records/66/66803db5e8112d2c9dd8e2ebf11ee470797758c5d175495f88b5a5691f203dc8.json) · `bnbc:2020:p06:chapter:9:clause:9.20.5.1`
+- [Grout shall consist of Portland cement and water; or Portland](../records/8d/8dfc5429103e9ef7af9a8ac14eef0279882ec9ecc4aacaf5b357034718c5f2c4.json) · `bnbc:2020:p06:chapter:9:clause:9.20.3.1`
+- [Grout temperatures shall not be above 32 C during mixing and](../records/fa/fa54e97e883e61c21a5ba4b6769af0ec1c034b5f3e9e9a7cd6e15db2bd63a448.json) · `bnbc:2020:p06:chapter:9:clause:9.20.5.3`
+- [Identification of deterioration mechanisms](../records/1a/1a9377c743820e70878c88f2dc2e63d126aa48a13ecdd8a6711f673e622f0f24.json) · `bnbc:2020:p06:chapter:9:clause:9.26.1.2`
+- [If nonprestressed reinforcement conforming to Sec 5.3.2 is used then,](../records/a1/a109e52bca6e5b626d4c727e2487915119b5a600622ecce29f57f917e9ef3271.json) · `bnbc:2020:p06:chapter:9:clause:9.4.2.3`
+- [If the center-to-center spacing of anchorage devices is 300 mm or](../records/d3/d39a9080af89c84d262ed400fd65135643a38615b29725064cf12f0840bf7340.json) · `bnbc:2020:p06:chapter:9:clause:9.14.2.3`
+- [Immediate Losses](../records/64/64b1341b0ce622ae95375e3039eacf43d21c7df6c2812a663af00d1e2c1d7245.json) · `bnbc:2020:p06:chapter:9:clause:9.6.1`
+- [In computing section properties before bonding of prestressing steel,](../records/93/9349e0275c229c4bd04057f7f037c9c1e352c755db95d2da324ad926401883ba.json) · `bnbc:2020:p06:chapter:9:clause:9.4.1.7`
+- [In evaluating the slenderness effects during lifting of slender beams,](../records/f4/f43efe8e18435ae9ae15e60dd42fad7022035f1aa4b611a98bf1f60997f6f5ee.json) · `bnbc:2020:p06:chapter:9:clause:9.4.1.9`
+- [In slabs with unbonded tendons, bonded reinforcement shall be](../records/41/41ce2b9ee65650b5a3b6f6212ab69c8aeb36a16e6dad4d32cbfc92fc26c8a5a7.json) · `bnbc:2020:p06:chapter:9:clause:9.12.5`
+- [In unbonded construction subject to repetitive loads, attention shall](../records/f7/f721165b5f0c5d02508923ef5435604855dd4c077fffccf479f48c1c37345986.json) · `bnbc:2020:p06:chapter:9:clause:9.20.8.3`
+- [Initial Inspection](../records/36/36fbeaf0da06b3d2ed5e732fbdd0e0773f8dc8a2928d79f38e463afa7416f435.json) · `bnbc:2020:p06:chapter:9:clause:9.25.2`
+- [Inspection](../records/66/666457bb700f7e988435f0ca4f0a61267010b28b862512eff5051b2c52dda815.json) · `bnbc:2020:p06:chapter:9:clause:9.25`
+- [Limits For Flexural Reinforcement](../records/78/78199c5c6ec9b5b35eaf3ac291acc3c86c0d68776284f1c57f312495ac81fbcc.json) · `bnbc:2020:p06:chapter:9:clause:9.9`
+- [Limits for Reinforcement of Prestressed Compression Members](../records/b4/b43590c70ff896fb644d2bce5945e323bdfaebe9f56a1160b97607e01edb0ef4.json) · `bnbc:2020:p06:chapter:9:clause:9.11.2`
+- [Local one](../records/6d/6d87ddc0ef1b71aa43ca39fbeab97c3a10671ab72da81fbe3d5509c9ca9f596f.json) · `bnbc:2020:p06:chapter:9:clause:9.13.2`
+- [Local one Design](../records/bd/bd354f59ab26e0e276c035c2337fc826b3194121db779ebb890156608c9afe83.json) · `bnbc:2020:p06:chapter:9:clause:9.14.1`
+- [Local one Design](../records/90/90cf3902296d941e9d48f8ebdf05fd24894ed9b3cff8a689a33800a75f8f55d3.json) · `bnbc:2020:p06:chapter:9:clause:9.15.1`
+- [Local-zone reinforcement shall be provided where required for](../records/f5/f5b42e7bf8def29ad8346904d86a1871db46c7948e11494d7ea69241cec0adeb.json) · `bnbc:2020:p06:chapter:9:clause:9.13.2.3`
+- [Long lengths of exposed pretensioned strand shall be cut near the](../records/d4/d49c0e6389ec9199a173cea4670ea40aa4c9a6a1e7e5dd3769b054ba0bf1ce5a.json) · `bnbc:2020:p06:chapter:9:clause:9.20.7.3`
+- [Long-term Losses](../records/fa/fad4002d4b86f2989332b58396963812a5103938a7390bfefe670c073d8ed37c.json) · `bnbc:2020:p06:chapter:9:clause:9.6.2`
+- [Loss due to Creep of Concrete](../records/ca/ca3b8a41f360f886855eb87cf49b59f7f25bb0e52fc797975b3f6a0cf7ede4a5.json) · `bnbc:2020:p06:chapter:9:clause:9.6.6`
+- [Loss due to Elastic Shortening of Concrete](../records/91/919f671f968fac785ef44bf5d690e1f6f36693127d526fc32d65aa0ce2977f4a.json) · `bnbc:2020:p06:chapter:9:clause:9.6.3`
+- [Loss due to Friction (For Post-tensioned Tendons Only)](../records/eb/ebb0f7062d32185a9dce40d373776020ca717a461c80a16e804cc18d8e1c1f01.json) · `bnbc:2020:p06:chapter:9:clause:9.6.8`
+- [Loss due to Prestressing Steel Seating at Transfer (Anchorage Slip)](../records/7a/7a2596a1aae87034503fad0ab38c705c69524657d06383385736d1039eca77ed.json) · `bnbc:2020:p06:chapter:9:clause:9.6.4`
+- [Loss due to Relaxation of Prestressing Steel Stress](../records/34/3429ad55ab8c9979086d0bb533f9a75e4257d74195f34d18da3cc2196be2daef.json) · `bnbc:2020:p06:chapter:9:clause:9.6.5`
+- [Loss due to Shrinkage of Concrete](../records/13/13d5e5db312776abac705f08bc2f0b714d31ebe94a8352c2df82ce9ef1f21ede.json) · `bnbc:2020:p06:chapter:9:clause:9.6.7`

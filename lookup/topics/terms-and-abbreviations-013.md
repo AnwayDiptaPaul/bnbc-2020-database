@@ -1,0 +1,42 @@
+# terms-and-abbreviations
+
+- [FIRST-ORDER ANALYSIS](../records/65/652e25c9cffddf240c668c39f53bf4136132fe09ff5d7761235143ab7930951a.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:first-order-analysis:pdf-0751-line-0007`
+- [FITTED BEARING STIFFENER](../records/37/37d1bf2adef71bf25b834edf27ea0fa0b50be0ce88ca1988864d962f05118402.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:fitted-bearing-stiffener:pdf-0751-line-0010`
+- [FLARE BEVEL GROOVE WELD](../records/47/47cbbd3ea0fcc2b05e066c2e21ae6ebe2702dc86f796fc5b486eabc102250a63.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:flare-bevel-groove-weld:pdf-0751-line-0016`
+- [FLARE V-GROOVE WELD](../records/8f/8f8aef741cd66d18cd8390d1e0263f36c75274f49511454504ad92dc367bf196.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:flare-v-groove-weld:pdf-0751-line-0018`
+- [FLASHOVER](../records/73/73a79f2aed9f2c235afd275e7b783a1d5a84609f9771c23c551be6d897e853a9.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:flashover:pdf-0751-line-0013`
+- [FLAT WIDTH](../records/78/78b396d61d8498834b64cc6aa11bb2165da9c83a358eafee2d413c0d9b6c1515.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:flat-width:pdf-0751-line-0020`
+- [FLEXIBLE DIAPHRAGM](../records/e0/e0d60ae26d3c61d78f023965e94ffea2ebf6671a26b70ee27cadc799d15b96cb.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:flexible-diaphragm:pdf-0049-line-0022`
+- [FLEXIBLE ELEMENT OR SYSTEM](../records/32/329939d3743f431257285d1839a9a3fe698d71e84f76488d1a2970df9db01508.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:flexible-element-or-system:pdf-0049-line-0030`
+- [FLEXURAL BUCKLING](../records/ec/ec78f32161ec58dad15091160e7a42ad5cfc031908e9233d3c06e93805b6ad79.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:flexural-buckling:pdf-0751-line-0024`
+- [FLEXURAL-TORSIONAL BUCKLING](../records/3f/3f902bfed7c2af22fb05c66d5e5e1204162e3cbc8cb0ca59180c9378a91ebc29.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:flexural-torsional-buckling:pdf-0751-line-0027`
+- [Flood](../records/f1/f11e5b0732b95d5e86173ce55f1e336f9cba2f7e70ef8c2449fda35c666ae6d4.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:flood:pdf-0008-line-0018`
+- [Flood Level](../records/7e/7e640314c55353fb5f8c6f584b98feb3c85f56dcff118c00c2207ee2cb6a5981.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:flood-level:pdf-0008-line-0020`
+- [Flood Prone Area](../records/80/8032a1161fe95af7243d525a8e4f27dcc0a81b1f9b4d9939811a54faec7103dc.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:flood-prone-area:pdf-0008-line-0023`
+- [FLOOR](../records/22/22c3e375c12ff0f18dfe5669801c80559ae4c918c9d661e6f6e63de6b4eada7f.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:floor:pdf-0249-line-0013`
+- [Floor Height](../records/7e/7e2c542affe25f22a31cfa6d522eb795e47a8d26008afc37292d26b19f8c4cdf.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:floor-height:pdf-0008-line-0026`
+- [FLOOR LEVELING SWITCH](../records/e7/e74249dd6dade1be6442e09f33ddfa7923e3a8bf153472d6522a972ba86ac0f2.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:floor-leveling-switch:pdf-0249-line-0017`
+- [FLOOR SELECTOR](../records/b7/b7e43f6c3e75ec28dcff261412401e19cec5d3e40a46f4610f661ff18ab5f28d.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:floor-selector:pdf-0249-line-0019`
+- [FLOOR STOPPING SWITCH](../records/6f/6f5dd50acdde9d92cf7331700301b9515540f2644dd292ebbe7f22c1255e9158.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:floor-stopping-switch:pdf-0249-line-0022`
+- [FM · Fineness Modulus](../records/60/600730c598fece1277f5d974aae8dcbdf3e897ca8692a6c6d9dc51a910c74833.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:FM`
+- [FORCE](../records/66/66602b2f52e7a8c82eccb9c9467638fe4f4508dbb9bb0caf7c7e1e4e66655d48.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:force:pdf-0751-line-0030`
+- [FORMATION LEVEL](../records/93/936b94fde2fe4fba0a72c714f342d0da829d865b603c89ca7353d93bb494a5ab.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:formation-level`
+- [Formation Level](../records/bc/bc0e6b243b7f2dbfc71c39a1546c8198a279680c065c24fc926668be45ac524b.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:formation-level:pdf-0008-line-0035`
+- [FORMED SECTION](../records/7b/7b72bde2d84c104e62e2b5e5821ccf24711fcc1ff863656fcab0a5952796cac7.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:formed-section:pdf-0751-line-0032`
+- [FORMED STEEL DECK](../records/73/73f67fff1589a053e25b96f718e8007f8097e3eff78c1a067a3348bc3c8b694c.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:formed-steel-deck:pdf-0751-line-0033`
+- [FPA · Flood Prone Area](../records/a4/a44861032d712a675b8dd32f9d7f44a54ddf8b9a57231acb408660349ece96ef.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:FPA`
+- [FREE ROOF](../records/6e/6e34e0de87875e6fcc707f942e4e402971f970b8b223dc7aed9734122b01cb36.json) · `bnbc:2020:p06:chapter:2:clause:2.1.3:definition:free-roof:pdf-0049-line-0033`
+- [Frontage](../records/81/81a810f10224a1d80f70a3647ffe51d3916d5b02cd56d5a32debea58432a3238.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:frontage:pdf-0008-line-0032`
+- [FULLY RESTRAINED MOMENT CONNECTION](../records/e7/e78344dafd703d8e79706f1e6173bb03a45b97cd78ab1ffa313a9e1def7d06ac.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:fully-restrained-moment-connection:pdf-0751-line-0035`
+- [GAGE](../records/8f/8f309fe544e72a4d38819659ea4888e7a25339809dd991665d6408f8243669a0.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:gage:pdf-0751-line-0037`
+- [Gallery](../records/b3/b3f2c2a0abf41ddcf2965413c8bb4e71c6053fee618caf8b6045ee48ba9cf048.json) · `bnbc:2020:p03:chapter:1:clause:1.2:definition:gallery:pdf-0008-line-0037`
+- [GAP CONNECTION](../records/5c/5ca9d343416b736ef6974f9fa6105c50a7b16c0efa07505caf83db5ed6c4d1e0.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:gap-connection:pdf-0751-line-0038`
+- [GEARED MACHINE](../records/43/43559986c836868f1b84dda81bc461c215ca30f4c08cf9d820f5230eaa669a38.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:geared-machine:pdf-0249-line-0025`
+- [GEARLESS MACHINE](../records/5a/5a9075d6e6888e6dab725a04c25bcccf6b9c1455516cfc7ed0108d84179f426b.json) · `bnbc:2020:p08:chapter:4:clause:4.1.3:definition:gearless-machine:pdf-0249-line-0028`
+- [GENERAL COLLAPSE](../records/b0/b0578d21d9f0ad479ba721a661e0f3579d81df45cc7e80859b82d61af7f3e7ab.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:general-collapse:pdf-0752-line-0002`
+- [GEOMETRIC AXIS](../records/77/770c9e68b6bac2d24404a5948f8afeb9f176ea44a4139855e1241b6d09bce6bb.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:geometric-axis:pdf-0752-line-0005`
+- [GEOTECHNICAL ENGINEER](../records/64/64b31e807ea0b902654ee23e450a14be5de18e18c4b047cee024e80239dac354.json) · `bnbc:2020:p01:chapter:2:clause:6:definition:geotechnical-engineer`
+- [GI · Galvanized Iron](../records/17/17dfd1f86ce87af631df70639f38be8665c9338fd7d8d6cc444575a20fa1cce6.json) · `bnbc:2020:p01:chapter:3:clause:7:abbreviation:GI`
+- [GIRDER](../records/43/437ea9c0fc5ab6b94424281f6373d2efe44d1fb6d53880015076d308f748fcd4.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:girder:pdf-0752-line-0010`
+- [GIRDER FILLER](../records/11/114b89c9036747ee58d515fc713cf1ccd15635cff6656de89306aa3979c75008.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:girder-filler:pdf-0752-line-0006`
+- [GIRT](../records/db/db0f6310d14998561af3701ea6aafb3bfd51e6a3c05b3411b30a14b50e72e971.json) · `bnbc:2020:p06:chapter:10:clause:10.1.2.2:definition:girt:pdf-0752-line-0011`

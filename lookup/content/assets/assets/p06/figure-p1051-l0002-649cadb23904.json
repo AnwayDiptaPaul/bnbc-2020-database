@@ -1,0 +1,65 @@
+{
+  "bbox": [
+    185.1599,
+    606.2215,
+    426.90122,
+    616.1815
+  ],
+  "caption_completeness": "first_line_only_wrapping_requires_review",
+  "classification_basis": "title_case_label_requires_review",
+  "continued_label": false,
+  "coordinate_system": "top_left_pdf_points",
+  "definition_confirmed": false,
+  "extraction_status": "context_region_only_requires_crop_review",
+  "image_tile_count": 0,
+  "isolation_review": "unreviewed",
+  "kind": "figure",
+  "line": 2,
+  "numeric_use": "prohibited",
+  "occurrence_id": "bnbc:2020:p06:figure:6.11.7:at:pdf-1051-line-0002-char-0000",
+  "occurrence_type": "caption_candidate",
+  "official_id": "6.11.7",
+  "official_reference_id": "bnbc:2020:p06:figure:6.11.7",
+  "owner_relation_scope": "text segmentation location; not normative applicability",
+  "panel": null,
+  "part": 6,
+  "pdf_page": 1051,
+  "raw_line_sha256": "e6036e8abe7f2bddce550b147b7de7698bc2f785eefff1eecaad491b85885205",
+  "raw_page": "raw/part-06/page-1051.json",
+  "raw_page_sha256": "c028afcc65e7ac1c0f8b2f2bf23fb4afdd74c6e0a799c055e657c625f639d691",
+  "raw_text": "Figure 6.11.7 Typical spacing of bolts in structural joints",
+  "review_status": "unreviewed",
+  "schema_version": 1,
+  "source_crop": {
+    "path": "assets/p06/figure-p1051-l0002-649cadb23904.png",
+    "pdf_page": 1051,
+    "pixel_bbox": [
+      0,
+      0,
+      1836,
+      2376
+    ],
+    "pixels": [
+      1836,
+      2376
+    ],
+    "renderer": "pypdfium2",
+    "renderer_version": "5.13.0",
+    "scale": 3,
+    "sha256": "1110a7971ccbddfec40aad8c38c035712aacdf9feeb203bbcb031043a6925d52",
+    "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+    "status": "rendered_source_unreviewed"
+  },
+  "source_id": "bnbc:2020:p06",
+  "source_pdf_sha256": "4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416",
+  "source_region_bbox": [
+    0,
+    0,
+    612.0,
+    792.0
+  ],
+  "source_text_owners": [
+    "bnbc:2020:p06:chapter:11:clause:11.9.2.2.3"
+  ],
+  "text_offset": 0
+}

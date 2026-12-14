@@ -1,0 +1,36 @@
+- [6.3.18 · Pile end-bearing capacity factor in cohesive soil](../records/24/24bb21af4d3f9e9329a5e4a0cb6eea1fc1fad485f55a74649304a149aabbde0e.json) · PDF 278
+- [6.3.19a · Beta-method unit shaft resistance in cohesive soil](../records/2f/2fc706920b92e2ef585bcd83d116adcbb593a20e64f6a4ef3a0b1f162d489ef0.json) · PDF 278
+- [6.3.19b · Beta coefficient for cohesive-soil shaft resistance](../records/94/94e6008560dde89a8d325f8d116cb39eb9b39bf0187b8f0a38a3a311b676d503.json) · PDF 279
+- [6.3.19c · Long-pile correction to the beta coefficient](../records/91/917976b9b1589b625d4216f0b74d05e3dbb5548a3903a07e5cf324962d96666d.json) · PDF 279
+- [6.3.20 · Unit pile end bearing from effective stress](../records/f8/f85cc0ef227c7a60880dfeb1977ba95ed40d6cf4bb2248953e171095d3177e1c.json) · PDF 279
+- [6.3.21 · SPT estimate of pile shaft resistance in cohesive soil](../records/86/861ac86c3ce58927b4ba360672cc47225165b89fcb9dbfed5f88c112a93a1ad2.json) · PDF 280
+- [6.3.22 · SPT estimate of pile end bearing in cohesive soil](../records/da/da991c7715021bcf84ef19bd75d0309a96c6e4ce7b167d49c69a52fda460e700.json) · PDF 280
+- [6.3.23 · Unit pile side resistance in cohesionless soil](../records/6e/6e0f6ec3faf81cea6c13253e61e1f6a8a364208ef573518be5ebde69c5898ceb.json) · PDF 280
+- [6.3.24 · Unit pile end bearing in sandy soil](../records/0c/0cb8ad46371ba01bdc9ab4b328251d22907b2f6974cea3890799a89d84ad5dcc.json) · PDF 281
+- [6.3.25 · Driven precast pile SPT skin friction in sand](../records/dd/dd79cabd3e84e78f3d1b284d5e4a00704128457507e6667d1086c341e9aa9d39.json) · PDF 282
+- [6.3.26 · Driven precast pile SPT skin friction in non-plastic silt](../records/c4/c4ea872c596a2fe1e687a8b0394a672b37f218b400edc73fd2d4dad84239af8a.json) · PDF 282
+- [6.3.27 · Driven precast pile SPT end bearing in sand](../records/c0/c0bcb12103dd9a4a1ac4ec051726d8e88ecdc7703012fb43eecdaa4a90221062.json) · PDF 282
+- [6.3.28 · Driven precast pile SPT end bearing in non-plastic silt](../records/a1/a1b10856eaf3e949e729c7d60310f603dc59c0cad4fcd11b2ca7ecfbbac41361.json) · PDF 282
+- [6.3.29 · Bored concrete pile SPT skin friction in clay](../records/15/15744740e9571f0dfefff918e1cfae08ae7193f434a3e852e3aa7b7845b4ee15.json) · PDF 295
+- [6.3.30 · Bored concrete pile SPT end bearing in clay](../records/de/de349c3b34f5f26e065969f235ffe6881a2a13c3c8aeb1d514fcbeec653f2012.json) · PDF 295
+- [6.3.31 · Bored concrete pile SPT skin friction in sand](../records/f2/f23f2e038a10b196deff0fd30f136e37ed5bfab3a7beb9d4b19773f328fd7862.json) · PDF 296
+- [6.3.32 · Bored concrete pile SPT skin friction in non-plastic silt](../records/73/731b7c6716d447d2a4c64629b637b34784ca9a6200799dd1ee1fe5d4b117c895.json) · PDF 296
+- [6.3.33 · Bored concrete pile SPT end bearing in sand](../records/fe/fe63ef5be5ae6fbda6f7e08ad7326879f794314517ba8ea8d761aa42affbae42.json) · PDF 296
+- [6.3.34 · Bored concrete pile SPT end bearing in non-plastic silt](../records/53/5359c517043af1236b0f67091c019fbd5420928199ff4913102bb31f6ac50149.json) · PDF 296
+- [6.3.35a · Total settlement of a single driven or bored pile](../records/68/68d73eca2afbd2356e9d1b60b02cda38ce92b50320db9be4af822e71de97083a.json) · PDF 299
+- [6.3.35b · Single-pile axial deformation settlement](../records/1d/1dfa3145c97b99243eac09505b285f1a7bf6c563245f98e59c3cdfc93f2d748d.json) · PDF 300
+- [6.3.35c · Single-pile tip settlement](../records/46/461ac29d022f9321b1b52e8b7079a94f863c33cae68ec31e23c727ffd7e71c2b.json) · PDF 300
+- [6.3.36 · Single-pile skin friction settlement](../records/0f/0f7f55ca289ee6728e625fa407e97d8e1299bad312c5b452cfda3338374dff21.json) · PDF 301
+- [6.3.37 · Short-term pile group settlement from its smallest dimension](../records/1d/1d4976f6145ca12c8988bfe672e83e68e0344c0a02d6dccd8eeb45a5b2da0818.json) · PDF 301
+- [6.3.38 · Short-term pile group settlement ratio from the pile count](../records/ef/ef1af0e576f50709028e815a9c94675bf5c330e05fe91681864a2b52803b63e0.json) · PDF 301
+- [6.3.39 · Long-term pile group consolidation settlement in clay with soil properties](../records/7b/7badc12838358125b47ce2e38981d0372923219c801660333538b6a57377e151.json) · PDF 302
+- [6.3.40 · Long-term pile group settlement in clay by the empirical method](../records/d6/d6d14b7e3fdccf35cf94125c694269142e9fd403c2079bd872b10f76fcfce0ca.json) · PDF 302
+- [6.3.41 · Long-term pile group settlement in sand by the empirical method](../records/bb/bbc03f863fc123f4f8f722acae8138a79c50ff0bb37108af99b1736acbc238e9.json) · PDF 302
+- [6.3.42 · Drilled shaft skin friction in cohesive soil by the adhesion method](../records/12/12e6ec5ae05336579b245ed6d13de43870a3598869542430561a838045cd6faf.json) · PDF 305
+- [6.3.43 · Drilled shaft ultimate end bearing stress in cohesive soil](../records/2e/2e7a2764fc757f372667eb28912de82950a661be5221dd295000d6645e2d5f76.json) · PDF 306
+- [6.3.44a · Cohesive-soil drilled shaft end bearing reduction for a base over 1900 mm](../records/62/62f036b8d5d5ff342c8a0a70bab0a17b96fffc9483ad33c6c4e29a2fd97db63a.json) · PDF 306
+- [6.3.44b · Cohesive-soil drilled shaft settlement reduction factor](../records/0a/0a36c258c024ae70a6fc409605e80f05db7facf57dc62a00e765bafd3c4dbba9.json) · PDF 306
+- [6.3.44c · First coefficient for the cohesive-soil shaft settlement reduction factor](../records/04/04cc8776d74ee4e273dce5719684f9032c255ceae6c244b26c29867501c7c966.json) · PDF 306
+- [6.3.44d · Second coefficient for the cohesive-soil shaft settlement reduction factor](../records/3c/3c1210edb50ad2a5abcf86d45571aa2a09959844678aa7167fe2a1607c2263e7.json) · PDF 306
+- [6.3.45 · Drilled shaft skin friction in cohesionless soil by the beta method](../records/d0/d0cbf0ca8722618b8ebc8b20dce8c06675ad63b18905f323f6ea5284c1a15a15.json) · PDF 307
+- [6.3.46 · Construction-dependent beta factor for a drilled shaft in cohesionless soil](../records/6a/6a7fbbce15f7477381ab5211796406d7a5995b2387c61b850922561a1a497285.json) · PDF 307

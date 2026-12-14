@@ -1,0 +1,1 @@
+- [The basic concrete breakout strength of a single anchor in tension in cracked](../../../records/1e/1ebc01dc9014d9cc75376863f755c362251e9c89b9bfd6f3b2be29bd5e375395.json) · PDF 1274

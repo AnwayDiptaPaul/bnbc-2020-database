@@ -1,0 +1,30 @@
+# concrete-flexure-and-shear
+
+- [Minimum shear reinforcement area in reinforced concrete](../records/1d/1dfd6efbedd189591f97fe7afd6e00a53d8a78c4c665cb43d17cac7c75d74e52.json) · `bnbc:2020:p06:equation:6.6.55:at:pdf-0458-line-0007`
+- [Minimum total longitudinal torsional reinforcement](../records/fe/fe34a871dcdfcc01f694a31c058c2ab2806a866c99f5b68c675d60c98754ad3f.json) · `bnbc:2020:p06:equation:6.6.65:at:pdf-0463-line-0037`
+- [Modified moment for detailed concrete shear strength with axial compression](../records/1d/1d4a96400dd453cefdcad09ad9bb8c88a77e63d2d1fc78baa0c5b426e68ff72a.json) · `bnbc:2020:p06:equation:6.6.52:at:pdf-0456-line-0011`
+- [Nominal concrete member shear resistance from concrete and reinforcement](../records/7b/7b922363a3d753249d56bc32a7f1229511ecf7575839dc69a77fe1eb0874f69b.json) · `bnbc:2020:p06:equation:6.6.48:at:pdf-0454-line-0034`
+- [Nominal moment resisted by the T-beam flange component](../records/fc/fcf617adac43357b3e6d2a7863e0c7fc0f3304bdbc6ebc4f8791751508e4f243.json) · `bnbc:2020:p06:equation:6.6.40:at:pdf-0453-line-0050`
+- [Nominal torsion strength from transverse reinforcement](../records/ac/ac94738bf80f5e31f4ca23881ffa21a9deac3571b309899b82fd5d946a428c18.json) · `bnbc:2020:p06:equation:6.6.62:at:pdf-0462-line-0026`
+- [Punching shear stress capacity with unbalanced moment and no shear reinforcement](../records/06/0643f2b6b9472d3139a4c812c42ec7b989eeb2cb43f9483b59a5ded43d3dd9ef.json) · `bnbc:2020:p06:equation:6.6.78:at:pdf-0476-line-0007`
+- [Punching shear stress capacity with unbalanced moment and shear reinforcement](../records/90/9003562a57402621464ccbd9d16218cd7a6007d195ae17186d3e3228f0e9508a.json) · `bnbc:2020:p06:equation:6.6.79:at:pdf-0476-line-0012`
+- [Remaining nominal moment resisted by the T-beam web component](../records/cc/cce3417c90bf662d7d4f054bb1e503edd3d59f3bc8fab7ad1c2a4763dc0eeb8a.json) · `bnbc:2020:p06:equation:6.6.41:at:pdf-0453-line-0052`
+- [Shear resistance of inclined stirrups in concrete members](../records/43/43cf442a6f78fda7f4670e1668683bf2241234385073fe97bf76d29c2de7fa9d.json) · `bnbc:2020:p06:equation:6.6.57:at:pdf-0458-line-0035`
+- [Shear resistance of one bent-up reinforcing bar or group](../records/53/53f6e12362745f36a8726f56b880d1bd383295c811b17954c3a6ac5ba98a08d5.json) · `bnbc:2020:p06:equation:6.6.58:at:pdf-0458-line-0044`
+- [Shear resistance of perpendicular stirrups in concrete members](../records/47/479544259c281a6bfccce26de71ec12c5fd8d6754aa673c30c139b6701dabbb1.json) · `bnbc:2020:p06:equation:6.6.56:at:pdf-0458-line-0019`
+- [Shearhead arm required plastic moment strength](../records/8d/8d183e3cf0b7088a45b2e954b4f5fc58666c6fdade4a8f8a423a34d2739d8c98.json) · `bnbc:2020:p06:equation:6.6.75:at:pdf-0473-line-0010`
+- [Shearhead moment resistance contribution to slab column strip](../records/6e/6eb35568319f651248490391d3e07e2d36e0c49d7bdfdb49b7a5aa0e977becd3.json) · `bnbc:2020:p06:equation:6.6.76:at:pdf-0473-line-0034`
+- [Singly reinforced beam strength for the doubly reinforced beam check](../records/49/49b72bd6222ccfab74048c1406b1b92b4d595f8fe7222bc667713fffdaa8faba.json) · `bnbc:2020:p06:equation:6.6.35:at:pdf-0452-line-0049`
+- [Singly reinforced rectangular beam tension steel area](../records/32/3232f7b43e3de8ecc13aed8123e3ff39a11af8733f29b84288efc20ffa0f7f4a.json) · `bnbc:2020:p06:equation:6.6.31:at:pdf-0451-line-0028`
+- [Slab-column combined punching shear stress at left critical face](../records/e4/e44e15f1ddd0ff1430b8ea0940feef9a96498a78f616b92023389b6f2b2f44d1.json) · `bnbc:2020:p06:equation:6.6.80a:at:pdf-0476-line-0029`
+- [Slab-column combined punching shear stress at right critical face](../records/9e/9e764288ed2626b200d565abd606ecf4db4fe649dde8f412fdea16b610540f4c.json) · `bnbc:2020:p06:equation:6.6.80b:at:pdf-0476-line-0034`
+- [Strength reduction factor for shear and torsion](../records/87/878fad101b1f49c452da9e73301897a4cb351da5f35460085ee3453b39f559bc.json) · `bnbc:2020:p06:chapter:6:clause:6.2.3.2.4`
+- [T-beam flange component reinforcement ratio](../records/22/22e1ba5d3440f91ddc4b782ced4d6b9be2f6878ace9b1e132529b359faf2c7e0.json) · `bnbc:2020:p06:equation:6.6.46:at:pdf-0454-line-0018`
+- [T-beam reinforcement component balanced by the flange overhang](../records/bf/bf984c0c59157f81720789af973ca42c91b7d38aad8134463255de23e83d1063.json) · `bnbc:2020:p06:equation:6.6.39:at:pdf-0453-line-0047`
+- [T-beam reinforcement component for the remaining web moment](../records/8e/8e8c0fdd38fdaac555106c49b1a5140bb80441a70427c31b048649a326ca3cc7.json) · `bnbc:2020:p06:equation:6.6.42:at:pdf-0453-line-0054`
+- [T-beam total tensile reinforcement ratio based on web width](../records/c3/c32d68129b4eac9462666060135620f6de450cc9d1a2910aa265b292ac433a83.json) · `bnbc:2020:p06:equation:6.6.44:at:pdf-0454-line-0013`
+- [Tension reinforcement ratio at 0.005 strain for double reinforcement check](../records/27/279e5fd8911acf36457cb15e2cbcf13df06d263a7329317c78bb84185478e9a1.json) · `bnbc:2020:p06:equation:6.6.34:at:pdf-0452-line-0042`
+- [Threshold torsion](../records/23/233a7b97619e03e444265ba62fd22be20aeddb1511cf3eeb5011544f9ea91ccb.json) · `bnbc:2020:p06:chapter:6:clause:6.4.4.1`
+- [Torsion idealization as a thin-walled tube](../records/01/0128678e9a6df6ced93f448d5d20ef6f7a5a79089effb275652c7d935959b56c.json) · `bnbc:2020:p06:figure:6.6.7:at:pdf-0459-source-region`
+- [Unbalanced slab-column moment transferred by shear eccentricity](../records/5b/5bfad83e7e4b99f7af4a17ebc65d7659365c0bacb7cab7bffaa6e3c8460d1ebc.json) · `bnbc:2020:p06:equation:6.6.77:at:pdf-0475-line-0031`
+- [Upper bound on detailed concrete shear contribution under axial compression](../records/a2/a268cc886ca6e408d0d6e91176f7d418d0884822742294e9e19c80d62fc7d426.json) · `bnbc:2020:p06:equation:6.6.53:at:pdf-0456-line-0016`

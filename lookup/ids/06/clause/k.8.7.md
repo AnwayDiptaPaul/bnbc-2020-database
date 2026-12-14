@@ -1,0 +1,1 @@
+- [Project drawings and project specifications shall specify use of anchors with a](../../../records/d1/d1f9eab3e8f0bbb41743d4c483903bb37e02ecfe8c5d8a1ecdfea1ebc67a1c59.json) · PDF 1296

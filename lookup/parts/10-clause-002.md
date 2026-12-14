@@ -1,0 +1,36 @@
+- [1.4.2.3(a) · Temporary Signs: Temporary signs of the following character shall not require a ](../records/90/907cb84e7c0fb36b3b7305b72f4a015a9e73f2102654ee9895ee2dfa72e06082.json) · PDF 8
+- [1.4.2.3(b) · Temporary Signs: Temporary signs of the following character shall not require a ](../records/f5/f57b89d7af51faa17e217ba11ad9be9db7d5483f01d60e7288b0f5eca010a008.json) · PDF 8
+- [1.4.2.4 · Other Displays: Signs displayed on the concerned premises meeting the general](../records/a5/a51dc43875d1795c40ae638f234df4db42ffa49037065dbeeaab1fd7a2b74f3e.json) · PDF 8
+- [1.4.3 · Application for Permit](../records/80/8017d95acafeb72cb69dd4a31dd02a9f47210872057166bb3158e8ae90d46609.json) · PDF 8
+- [1.4.3(a) · Application for Permit (a) · (a) Full specification of the sign in a sketch show](../records/c9/c976f5709173c3aeb6bdde263cb4fca6565b6ecebb87f0144ecb9f739a694920.json) · PDF 8
+- [1.4.3(b) · Application for Permit (b) · (b) A location plan showing the position of the sig](../records/01/01d19e6abcbcb529d69f40b9109d56dc1e4e45cd795f84507bce5da6df9ddfb1.json) · PDF 8
+- [1.4.3(c) · Application for Permit (c) · (c) Detail drawings of the sign structure indicatin](../records/13/137a1e90a548a80044f0b3f2c499148406abad25960ad3f18df39c950ff41f36.json) · PDF 8
+- [1.4.3(d) · Application for Permit (d) · (d) Any other information as may be required by the](../records/4a/4aded872af3e13772b6ce4500ab66618fcaf25f811a116e0645a3b88748e9c64.json) · PDF 8
+- [1.4.3(e) · Application for Permit (e) · (e) Required fee as may be decided by the Authority](../records/5b/5ba52a22111b066cb0e1c23a60af8632bcc4e5da0e971ca1b8a3db7472078482.json) · PDF 8
+- [1.4.4 · Condition for Grant of Permit](../records/df/dfa4da320be3014be362457f6117d3a3fa12785eb4af4ea1d407fbaf1d8a9bd6.json) · PDF 9
+- [1.4.4(a) · Condition for Grant of Permit (a) · (a) An application for the grant of permit s](../records/b6/b6371791a61578727bf0fa967234b77e8484db197ccff259e1b762dc616117de.json) · PDF 9
+- [1.4.4(b) · Condition for Grant of Permit (b) · (b) The applicants must possess right over t](../records/b7/b763c6ded892378f0d048383fae90dc33fdf149d07c140016fb36edbbc9973de.json) · PDF 9
+- [1.4.4(c) · Condition for Grant of Permit (c) · Initial sign permit duration and expiry](../records/50/505e4484f09c1ba15ead8eac487197422f03dc1eb014dc9a82e442ad056290b6.json) · PDF 9
+- [1.4.4(d) · Condition for Grant of Permit (d) · Renewal of an existing sign permit](../records/91/91956cc7f51a959f9bd0b6e3ec7d8f9b0ec1b35624b7f1e3548282e9c5a83efa.json) · PDF 9
+- [1.4.4(e) · Condition for Grant of Permit (e) · (e) The permission or the renewal of permiss](../records/11/119cc9ac2747e88a2d8c13f8e8c8877784f6a86e20b0fc8ef7223cbbfc593405.json) · PDF 9
+- [1.4.4(f) · Condition for Grant of Permit (f) · (f) The Authority may, in the interest of th](../records/b9/b9242dce690f860b6b02b2f074bbbc2414d6dc2cb6d3ddbae1caf623048c9aaf.json) · PDF 9
+- [1.4.4(g) · Condition for Grant of Permit (g) · (g) The licensee shall maintain the sign and](../records/9e/9e6e6c4c39c695d4dcc34e341af4823eaf9d2701cfceb462df0a65d7bb1936d9.json) · PDF 9
+- [1.4.4(h) · Condition for Grant of Permit (h) · (h) The sign shall not, in the opinion of th](../records/c1/c13bb58ef54967b5748799d265f88c84742dcf0ed3f447d8d36fd273f66cfdee.json) · PDF 9
+- [1.4.4(i) · Condition for Grant of Permit (i) · (i) No sign other than that pertaining to th](../records/3b/3bba8a981bcab4dcc372f9bc9e08b6993641f47b6dc216f9aac9eb4ce9f0fc7a.json) · PDF 9
+- [1.4.4(j) · Condition for Grant of Permit (j) · (j) No sign or hoarding shall be allowed to ](../records/ea/ea462c6e40ec3251d8ba885c34945a229380436dc8f76c5393a0ad07d30e9d5b.json) · PDF 9
+- [1.4.4(k) · Condition for Grant of Permit (k) · (k) No sign shall bear any objectionable, un](../records/b8/b81a136ad545b185b3f2d84a33188bc81476d765333c1ca7acb2f738817b11e3.json) · PDF 9
+- [1.4.4(l) · Condition for Grant of Permit (l) · (l) Any hoarding or sign erected on the high](../records/67/674ee150d522b3dcced2b6f0deb17568d5665f9080f0f9b671f9308ac5ccca93.json) · PDF 9
+- [1.4.4(m) · Condition for Grant of Permit (m) · (m) In addition, all signs shall at all time](../records/1f/1fb7e93ef1ac9ae01cab515e704518103c7781803b221f914897d95ef0d7c734.json) · PDF 9
+- [1.4.5 · Sanction or Refusal of Permit](../records/59/59412b461e75390ea453e15edb4257357df53331a26402d80cfed2028194ca27.json) · PDF 10
+- [1.4.6 · Application for Alteration of Sign](../records/06/06aac85471ce527d291c15c365bcfc59a880350b690a8cd74423f18fb12df83c.json) · PDF 11
+- [1.4.7 · Existing Signs](../records/48/4858d63709bf2c212ff0e098ea589e0c706d674b2e7f25b0f2f4549e780b9fb4.json) · PDF 12
+- [1.5 · Unsafe and Unlawful Signs](../records/54/54ad7f748317eb35d3f28fb1858f74808ff146db4e18657b40a34d988482bd6f.json) · PDF 12
+- [1.5.1 · Responsibility of the Owner](../records/82/8294bedaa0752498cbb63920efc53436a46f341d22b8a745bb5f2570b07e17e6.json) · PDF 12
+- [1.5.2 · Notice of the Authority](../records/da/dadb5d248bcc3ce813aad72887cfd5102486b5b288c87aa03775e50c15dde67c.json) · PDF 12
+- [1.5.3 · Prohibited Signs](../records/47/47eb27f0348fa087717df1a78d2d29f04eec547df6b84f976f8a0806d1ab83fb.json) · PDF 12
+- [1.5.3(a) · Prohibited Signs (a) · (a) Signs of obscene, repulsive, vulgar, revolting or oth](../records/2d/2d33fdca6a27c1742eb24313974fb80a59b0ad5575993132cbe2f1d5e7e62a9d.json) · PDF 12
+- [1.5.3(b) · Prohibited Signs (b) · (b) Signs displaying messages prejudicial or subversive t](../records/de/dea6b50506605f44f18c549af2572669fabb6da1fca976bcc6e70b06efa8a8c5.json) · PDF 12
+- [1.5.3(c) · Prohibited Signs (c) · (c) Signs producing pernicious or injurious effect on a c](../records/44/4442093f6f344349a81b906642d787308a37e6b389f2a01e8585fd1285e468d4.json) · PDF 12
+- [1.5.3(d) · Prohibited Signs (d) · (d) Signs that disfigure any neighbourhood or destroy its](../records/21/217c9c92fe9419ac371ab77e6dc0c679f5027a7e5b85244221ffe661a151be6e.json) · PDF 12
+- [1.5.3(e) · Prohibited Signs (e) · (e) Signs those are likely to affect the sentiment of pub](../records/d1/d1285bf8c3e50ac22633ff7275c3d5173d419742df7b5b7639a2db824f71d261.json) · PDF 12
+- [1.6 · Restrictions](../records/29/29e5dad0c147468e415c1e2b154e408280b119907b8e022a00517d7cb4dc5e86.json) · PDF 12

@@ -1,0 +1,36 @@
+- [J.1.3 · Design Assumptions](../records/bf/bf1f330d231c7fc6e7d8637aedfca58ebb3b295497f3f0e26d6505007924b38f.json) · PDF 1231
+- [J.1.3.1 · At any cross section, plane sections before bending remain plane after bending;](../records/4b/4b2bddf57aeb91431c166a5a18e394083b785ff15caa0bf8a125024d490dd623.json) · PDF 1231
+- [J.1.3.2 · All tensile stresses are taken up by reinforcement and none by concrete, except](../records/54/547ce37f58b1d6097f3464728eee0a792e130476cf0c9eddf8ab1649e5af849c.json) · PDF 1231
+- [J.1.3.3 · The stress-strain relation for concrete is a straight line under working loads](../records/26/26af0144e29fde35077b37697f072ea6d7865907fc57c6c5146a47ec619c3a7f.json) · PDF 1231
+- [J.1.3.4 · The tension reinforcement area is replaced in design computations with a](../records/5e/5e88cdb9facdfec3046f71377c0257cc2d8502e334148678549d769704611b61.json) · PDF 1231
+- [J.1.3.5 · In doubly reinforced beams the compression reinforcement shall be transformed](../records/13/13cd5976e66cfd0d58303613bd0fd5d42adc9f2c499974dd7f0f6a7e16ae5e89.json) · PDF 1231
+- [J.1.3.6 · The modular ratio 8H may be taken as the nearest whole number, but not](../records/58/58002bb566f27f8cb76cad219936f72830e8c60fe6c0b204e1987ee1c737c580.json) · PDF 1231
+- [J.1.3.7 · The compressive stress developed in compression reinforcement of doubly](../records/b8/b8d5c0d98a37bfbeb5e8ad6e1b18beef43eaaeb592b2db22f3c4446cb571ef1e.json) · PDF 1231
+- [J.1.4 · Loading](../records/33/337b84a93aa9899698c1be6ed2c9a3a09dab6b75c2bb23caecd255a33ff711c9.json) · PDF 1231
+- [J.1.4.1 · Design provisions of this Chapter based on the assumption that structures shall](../records/a2/a208ad951d38ea17a3b86aa077c16b3253b57d37573e438720858171644afd82.json) · PDF 1231
+- [J.1.4.2 · Service loads shall be in accordance with Chapter 2, Loads, with such live load](../records/54/54e932a4cbc0f7b0753c585e7b9adb1faecfab7bdf1f23d90a1a85ede7dac259.json) · PDF 1231
+- [J.1.4.3 · In the design for wind and earthquake loads, integral structural parts shall be](../records/a5/a598c9080185597461a3189216f79e0cd01a327347d73590765ef0e5c7f5c5bb.json) · PDF 1232
+- [J.1.4.4 · Consideration shall be given to effects of forces due to crane loads, vibration,](../records/69/69ec96358ec6215167fdcf2d9a089f968ad49cb0f352e9840d3c764f8d2edaa9.json) · PDF 1232
+- [J.1.4.5 · When dead load reduces effects of other loads, members shall be designed for](../records/65/65d1cc16cb140e2be81d740869d1f3488e03fc1683647e9d21b4dc754962bd9e.json) · PDF 1232
+- [J.1.5 · Stiffness](../records/f4/f4c1dedac6cd3d113dc74d29dc6d8296bd0e2e6b87ee18a1a6bfa10636a5cc9c.json) · PDF 1232
+- [J.1.5.1 · Use of any consistent set of assumptions is permitted for computing relative](../records/de/de154d40505296387e4b0bebc276fa50bc89d12c5376a94f5dc7d51e6ccb6051.json) · PDF 1232
+- [J.1.5.2 · In computing the value of I for relative flexural stiffness of slabs, beams,](../records/2d/2dabd956cf722b36c2ecb1c659416131771d84f7cb7867bc3c60eef659897d6c.json) · PDF 1232
+- [J.1.5.3 · If the total torsional stiffness in the plane of a continuous system at a joint ](../records/c1/c1b31521cc98d8745ee43eef533c3756f575be7e7e690ca3c2e344d06caae037.json) · PDF 1232
+- [J.1.5.4 · Effect of haunches shall be considered both in determining the moments and in](../records/de/defbd5f4ec244f5fdd036a7a684747db8b46846cc05e42a6622ea605cd1bd65c.json) · PDF 1232
+- [J.1.6 · Span Length](../records/b2/b241745085c5e06bcf3e9da9d01ef612f0864024511e34e7075c4391f89420ea.json) · PDF 1232
+- [J.1.6.1 · Span length of members not built integrally with supports shall be considered as](../records/14/14d9b3bcab62d0b22123eb684217c5a4795f9997ff4940b1678105aba2ed27fe.json) · PDF 1232
+- [J.1.6.2 · In determining moments in frames or continuous construction, span lengths shall](../records/9f/9f9561e463a8ade8da78e39d991efd7e2e1418be4e74ebfc8b9900a4970ff72b.json) · PDF 1232
+- [J.1.6.3 · For design of beams built integrally with supports, the use of moments at faces](../records/44/44c8fe201406bb16e79e38b8eae58135cb77a43840fe7816d7b4551b697c3462.json) · PDF 1232
+- [J.1.6.4 · Solid or ribbed slabs built integrally with supports, with clear span not more](../records/76/7643cc9740a9438485080a5e2db09642eb5075c92590e0333b9b488358898dcf.json) · PDF 1232
+- [J.1.6.5 · Effective span of cantilevered beams or slabs shall be taken as its span to the](../records/78/782f04db8d30440cd8dc3bd39355dd093898a6c2a8420c8903fda32e1a5f015c.json) · PDF 1232
+- [J.1.7 · Arrangement of Live Loads](../records/ea/ea04fc2a38a0c523bef5f94315ca5471ad02d7ab3de8a30f62ab95ef1412f235.json) · PDF 1233
+- [J.1.8 · Floor Finish](../records/31/31c2f6ff619ab5bcf29b259b88e17402a76cabdec9291af2bedc6e0dda56afd8.json) · PDF 1233
+- [J.1.8.1 · A floor finish shall not be included as part of a structural member unless place](../records/49/49d2a8bc12fae5cc8e597c259bb42e1fec1b452e517028be6cbd4eb0eb1a9658.json) · PDF 1233
+- [J.1.8.2 · It is allowed to consider all concrete floor finishes as part of required cover ](../records/be/bebbea6741f0d3c8672eea316b41bd659fa4baef8f2e2bdc9fdc546ee720e1ec.json) · PDF 1233
+- [J.1.9 · Allowable Stresses in Concrete](../records/cd/cdfb49ebbe9cb2a344e505c319f749e58e8c6fcfc043524756663b450eeb3d96.json) · PDF 1233
+- [J.1.10 · Allowable Stresses in Reinforcement](../records/00/009ee64545af81c8d5ec6602801ecbc1ab5caab0501f745e5f36d220d390a971.json) · PDF 1234
+- [J.1.11 · Allowable Stresses for Wind and Earthquake Forces](../records/24/244995eaeb3e8f35a59a24e7d3face80b29c3719161163dbf4f841073a9627f7.json) · PDF 1234
+- [J.1.12 · Development and Splices of Reinforcement](../records/d9/d9b4874cbfc1aa49449772439c609644b40a040412fad3aee911958471ff2046.json) · PDF 1234
+- [J.1.12.1 · Development and splices of reinforcement shall be in accordance with Chapter](../records/2e/2ec19e0777adc86ad5e4bfebbd8333f3c853b8dcbbce03e5621d7c2cbeba0e62.json) · PDF 1234
+- [J.1.12.2 · In satisfying requirements of Sec 8.2.8.3, shall be taken as computed](../records/b8/b84307bc4d64d071f49abda2994dbb0f3cf75c96e61ba504b44c157def917019.json) · PDF 1234
+- [J.2 · Beams and One-Way Slabs](../records/2e/2eee266a1c42c26b4d23aefb6c3f897a8750cfb35028c1f7c2e61b9108ce9ae9.json) · PDF 1235

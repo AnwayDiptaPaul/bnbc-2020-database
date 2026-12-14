@@ -1,0 +1,36 @@
+- [5.6.2.1 · Standard deviation](../records/5f/5f5231b12eab7f03b50993a48cdc2e1a4d5d56b0daf9b43a484ad13edd32dbc5.json) · PDF 380
+- [5.6.2.1(a) · Standard deviation from at least 30 tests](../records/b1/b1ae24389e3609797b482129d6a2e6c5133da2d359a369d07c7af8d1b88c1986.json) · PDF 380
+- [5.6.2.1(b) · Standard deviation from 15 to 29 consecutive tests](../records/8b/8b90906cf0cdbfcc008a4b8b8d44ced90c830d1718ab7286f222e90d21b0dead.json) · PDF 381
+- [5.6.2.2 · Required average strength](../records/1f/1f894b8d0fa98ce7b18dce86b854ec15fd960c84ee690bc2782c38fc06502a59.json) · PDF 381
+- [5.6.2.2(b) · Required average concrete strength without qualifying test records](../records/af/afe0065ae3482b297eb85242120ac2fb327c1cee6211e4fefd446d53a9291981.json) · PDF 382
+- [5.6.2.3 · Documentation of average strength](../records/db/db018cba3b8940df0e25341f5b2ee505993b1b9878965fb6e94cb707bb536f9c.json) · PDF 382
+- [5.6.3 · Proportioning by Water Cement Ratio](../records/25/259750a4ae5be05d3a57b57e5ccb5dfdbd778659b258a2374e96653f0efb0bc3.json) · PDF 383
+- [5.6.3.1 · If the data required in Sec 5.6.2 are not available, concrete proportions shall](../records/04/04459b17b2e5e4ca2b3a41d321e42223ca2b98d3e2a4439d113b06841ce9899c.json) · PDF 383
+- [5.6.3.2 · Table 6.5.6 shall be used for concrete to be made with cements meeting](../records/7d/7d87f7776399743e5697b1eb7e6a7ce544cdf5549ba59417ec2186c6162a4e83.json) · PDF 383
+- [5.6.3.3 · Concrete proportioned by water cement ratio limits prescribed in Table 6.5.6](../records/54/5462f23f745dedede6d57ede4339680aa529097ff791ff15126b2a3f27588029.json) · PDF 383
+- [5.6.4 · Average Strength Reduction](../records/c4/c4374c1de70ac49e4680907e4389d37c0dfeaae473e1b17901e99197e291a786.json) · PDF 383
+- [5.7 · Preparation of Equipment and Place of Deposit](../records/92/9267e063a02b886add975d4c5167eecf7ba583b00e67fec34db03987c6bf992c.json) · PDF 384
+- [5.8 · Mixing](../records/a6/a69e5fcac26518b882d945a99a48be5d2414e8bad27936c83bd79edb612c00b3.json) · PDF 385
+- [5.8.1 · All concrete shall be mixed thoroughly until there is a uniform distribution](../records/29/294af3dc198b7596478a61c1573de8d7b03e4903a1688e6db3f31deecdcdfe9e.json) · PDF 385
+- [5.8.2 · Ready mixed concrete shall be mixed and delivered in accordance with the](../records/93/9336abbbcf81c3f48c16513436f6026aaaef0a1a2d790364023eff582a89da97.json) · PDF 385
+- [5.8.3 · Job mixed concrete shall be mixed in accordance with the following:](../records/27/27556ca2bcdddde47426ee2ad1bffd342762d21164d45d1140e34fe9b59ccf72.json) · PDF 385
+- [5.9 · Conveying](../records/bd/bddf1d9921ada8b834071107baccdfc87bdf6cf0b2d779c2e4d8223533222b79.json) · PDF 385
+- [5.9.1 · Concrete shall be conveyed from the mixer to the place of final deposit by](../records/60/60b57a3cd91c8d8b3e3662b91f3cffd1217e2860afd034771f65bac2ebad8a5c.json) · PDF 385
+- [5.9.2 · Conveying equipment shall be capable of providing a supply of concrete to](../records/85/85b55aa7833537e67d83be1615fe5926f4eff39125096814dc0b5fac68e82bc3.json) · PDF 385
+- [5.10 · Depositing](../records/ff/ffe854d8502039e7cd26a5360e6a47e364a9acf05c60f5af4a91fddd66d9b301.json) · PDF 385
+- [5.10.1 · Concrete shall be deposited as near its final position as practical to avoid](../records/c9/c9fbef8f153641f352bf1587dfe51d5d0c8162b0f23003fdf519e60aa4a5b72f.json) · PDF 385
+- [5.10.2 · Concreting shall be carried on at such a rate that concrete is at all times](../records/f7/f7d0dabedbb2cffa436912664c8c0a9887b728c2057046514416f315121d852f.json) · PDF 386
+- [5.10.3 · Concrete that has partially hardened or been contaminated by foreign](../records/4f/4f44cffeeb72818f3e6a52f0b53e8f051def696af8bc8ca5110e65e29f28a10e.json) · PDF 386
+- [5.10.4 · Retempered concrete or concrete that has been remixed after initial set shall](../records/0f/0f1a84485efed0ac18870cf1b5e40925b43a1f1ab47b14aec268e6d068dede8e.json) · PDF 386
+- [5.10.5 · After concreting is started, it shall be carried on as a continuous operation](../records/9d/9d6f95708e56ffb496c09a70644ce9cf1992381c9284b7d290a0ce68488021fb.json) · PDF 386
+- [5.10.6 · Top surfaces of vertically formed lifts shall be generally level.](../records/ee/ee8bcf5e35be2969c529c8be53595c72b698e0b2422e34bb5ed29da40de2d5a5.json) · PDF 386
+- [5.10.7 · When construction joints are required, joints shall be made in accordance](../records/30/30e6253e6ec7a113c8123d9eb7692523c7b05f310e1c9862dffcefc84fcd481e.json) · PDF 386
+- [5.10.8 · All concrete shall be thoroughly consolidated by suitable means during](../records/7d/7d818cef4d2279f4532c320fba5f0bd4c0f8e9d039781ee4e5fa603239dbd758.json) · PDF 386
+- [5.11 · Curing](../records/be/be178a213ed92167a707d9bc884bba14cc6793fa7442805f99eb6049b99d9efa.json) · PDF 386
+- [5.11.1 · Concrete (other than high early strength) shall be maintained above 10oC](../records/2b/2bf3ed56b92387d1714b878fc9fe93b4bfd3a96b296e8a149b2caf41fda9210f.json) · PDF 386
+- [5.11.2 · High early strength concrete shall be maintained above 10oC and in a moist](../records/db/db253578bd4055036ae6620b9678417c1412d44174a1b36306161010040b5480.json) · PDF 386
+- [5.11.3 · Accelerated Curing](../records/f6/f61b2c2caaed57290075f84851aad695e1b5cc2dbd5dd45eb25db40bdfc3e517.json) · PDF 386
+- [5.11.3.1 · Curing by high pressure steam, steam at atmospheric pressure, heat and](../records/6f/6fc5f43da1cfbf9d049864243bfbedad9e332f7ac59017b55144d61ded5147a8.json) · PDF 386
+- [5.11.3.2 · Accelerated curing shall provide a compressive strength of the concrete at](../records/f2/f2ea0f366736764e6c8cc6d29ec2ca3f6e4785a7764908badfee13aebdcbc207.json) · PDF 386
+- [5.11.3.3 · Curing process shall be such as to produce concrete with a durability at](../records/be/be580d9bbf6f4476c727920f927876cee99d3957086c4e8e051e35b4b36ab35f.json) · PDF 386
+- [5.11.4 · When required by the engineer, supplementary strength tests in accordance](../records/ad/ad5c9751ec9f17a78c72a7a474e8a412f599f723c9b466dab6634eabf535eafb.json) · PDF 386
